@@ -1,14 +1,14 @@
 # International Channel Discovery
 
-- Last scan: 2026-11-28T12:54:37+06:00 (Asia/Dhaka)
+- Last scan: 2026-11-29T05:37:07+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12223
-- Existing playlist records: 3328
+- Existing playlist records: 3332
 - Existing logo references localized/repaired: 0
 - Existing logo references removed because no safe local asset was available: 0
-- Exact source URLs already in playlist: 2181
+- Exact source URLs already in playlist: 2185
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 143
+- New eligible source records after URL/policy filtering: 139
 - Adult channels discovered directly into Adult: 0
 - Fashion TV channels discovered directly into Fashion TV: 0
 - Country threshold: 5 unique primary identities for every country except Bangladesh and India, including Pakistan.
@@ -70,10 +70,10 @@ Eligible Movies/Music primary discoveries are staged in New Channels; new Adult 
 - **ATN Music (360p)** — New Channels — BD — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
 - **BRIDGE Classic (576p)** — New Channels — RU — http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8
 - **BRIDGE Hits (576p)** — New Channels — RU — http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
-- **BRIDGE RNB (720p) [Geo-blocked]** — New Channels — RU — https://bridgemedia-hls.cdnvideo.ru/hls/live/6affedb990affe00013a80b2/720p.m3u8
-- **BRIDGE Soul (720p) [Geo-blocked]** — New Channels — RU — https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed7590affe00013a80b0/720p.m3u8
-- **BRIDGE Symphony (720p) [Geo-blocked]** — New Channels — RU — https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d2a81d78600017e02c2/720p.m3u8
-- **BRIDGE Vostok (720p) [Geo-blocked]** — New Channels — RU — https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1b6881d78600017e02c5/720p.m3u8
+- **Concert Channel (720p)** — New Channels — US — https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8
+- **D Music (1280p) [Not 24/7]** — New Channels — KH — http://43.252.18.195:5080/live/streams/WCVNews.playlist.m3u8
+- **Farra Play (576p)** — New Channels — PY — https://stream.farra.com.py/live/farra_low.m3u8
+- **Favorit TV2 (1080i)** — New Channels — RO — http://91.235.165.117:8002/play/a00o/index.m3u8
 
 ## Adult channels added directly to Adult
 
@@ -111,19 +111,19 @@ Eligible Movies/Music primary discoveries are staged in New Channels; new Adult 
 
 ## Stream verification
 
-- Run timestamp: 2026-11-28T12:54:51+06:00
+- Run timestamp: 2026-11-29T05:37:19+06:00
 - Mode: international
-- New entries and discovery queues probed: 98
-- Verified live media responses: 40
-- Verified new primary channels retained in New Channels: 25
+- New entries and discovery queues probed: 102
+- Verified live media responses: 41
+- Verified new primary channels retained in New Channels: 26
 - Verified alternate streams retained in New Backups: 15
-- Inconclusive candidates retained for manual review: 11
+- Inconclusive candidates retained for manual review: 10
 - Unverified backup streams moved to Review: 0
-- Definitively dead new candidates removed: 47
+- Definitively dead new candidates removed: 51
 - Duplicate newly discovered stream entries removed: 0
 - Country-group rows consolidated after stream probing: 0
 - Logo references localized to authentic repository assets: 0
-- Candidates retained without authentic local logos (no placeholder used): 5
+- Candidates retained without authentic local logos (no placeholder used): 2
 
 ### Stream probe details
 - Removed newly discovered 4 Fun TV from New Channels — HTTP 404.
@@ -138,15 +138,15 @@ Eligible Movies/Music primary discoveries are staged in New Channels; new Adult 
 - Retained BRIDGE Jazz [ ] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
 - Retained BRIDGE Rap [ ] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
 - Retained BRIDGE RNB (720p) [Geo-blocked] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
-- Kept BRIDGE RNB (720p) [Geo-blocked] in New Channels without tvg-logo — no authentic local repository asset was available.
 - Retained BRIDGE Soul (720p) [Geo-blocked] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
-- Kept BRIDGE Soul (720p) [Geo-blocked] in New Channels without tvg-logo — no authentic local repository asset was available.
 - Retained BRIDGE Symphony (720p) [Geo-blocked] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
-- Kept BRIDGE Symphony (720p) [Geo-blocked] in New Channels without tvg-logo — no authentic local repository asset was available.
 - Retained BRIDGE Vostok (720p) [Geo-blocked] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
-- Kept BRIDGE Vostok (720p) [Geo-blocked] in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained CinemaWorld Vietnam in New Channels for manual review — stream probe was inconclusive (response did not clearly identify a live media stream).
+- Removed newly discovered Concert Channel (720p) from New Channels — HTTP 404.
+- Removed newly discovered D Music (1280p) [Not 24/7] from New Channels — HTTP 404.
+- Removed newly discovered Farra Play (576p) from New Channels — HTTP 404.
+- Kept Favorit TV2 (1080i) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered Film & Arts (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Film Mania Romania (576i) from New Channels — HTTP 404.
 - Retained Hollywood Ukraine in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: URLError).
 - Removed newly discovered HomePlus from New Channels — HTTP 404.
 - Removed newly discovered ICC plus (1080p) from New Channels — HTTP 404.
@@ -192,13 +192,13 @@ Eligible Movies/Music primary discoveries are staged in New Channels; new Adult 
 
 ## Final validation
 
-- Run timestamp: 2026-11-28T12:54:52+06:00
+- Run timestamp: 2026-11-29T05:37:19+06:00
 - Validation status: PASS
 - M3U entries parsed: 3332
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - Review/New Channels/New Backups/Backup ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 5
+- Discovery entries missing a logo (left blank rather than using a placeholder): 2
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
