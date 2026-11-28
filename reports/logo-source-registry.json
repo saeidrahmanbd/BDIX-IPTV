@@ -8638,5 +8638,10 @@
     "status": "third_party_verified",
     "source_url": "https://github.com/iptv-org/database/issues/27573",
     "notes": "Exact FloRacing 24/7 wordmark from an existing repository-local asset; the approved iptv-org channel record identifies the FloRacing.us@HD feed and lists the broadcaster's official logo URL. Official channel page: https://www.floracing.com/live/27148-floracing-24-7"
+  },
+  "International-Playlist.m3u|FavoritTV2.ro@SD|Favorit TV2 (1080i)|logos/favorit-tv2-1080i-0489c243883b9b20cbf7.webp": {
+    "status": "third_party_verified",
+    "source_url": "https://static.wikia.nocookie.net/logopedia/images/a/a4/Favorit_TV_2_2026.png/revision/latest/scale-to-width-down/1000?cb=20260611201305",
+    "notes": "IPTV-org exact ID: FavoritTV2.ro IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/a/a4/Favorit_TV_2_2026.png/revision/latest/scale-to-width-down/1000?cb=20260611201305"
   }
 }

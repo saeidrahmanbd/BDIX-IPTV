@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5331,
-  "all_explicitly_referenced_logo_files": 2595,
-  "runtime_referenced_logo_files": 2593,
-  "playlist_referenced_logo_files": 2550,
-  "apparently_unreferenced_by_any_text_file": 2736,
-  "apparently_unreferenced_by_runtime_sources": 2738,
+  "logo_image_files": 5332,
+  "all_explicitly_referenced_logo_files": 2597,
+  "runtime_referenced_logo_files": 2595,
+  "playlist_referenced_logo_files": 2552,
+  "apparently_unreferenced_by_any_text_file": 2735,
+  "apparently_unreferenced_by_runtime_sources": 2737,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -290,6 +290,7 @@
     "logos/family-strokes-cdaf97ec86.png",
     "logos/fashion-and-lifestyle-7b3ff05313.png",
     "logos/fashionbox-1c79f5c995.png",
+    "logos/favorit-tv2-1080i-0489c243883b9b20cbf7.webp",
     "logos/fifa-plus-french-68fe723cf8.svg",
     "logos/fifa-plus-french-68fe723cf8e2f7593bac.svg",
     "logos/fifa-plus-german-68fe723cf8.svg",
@@ -1778,6 +1779,9 @@
       "reports/logo-source-registry.json"
     ],
     "logos/fashionbox-1c79f5c995.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/favorit-tv2-1080i-0489c243883b9b20cbf7.webp": [
       "reports/logo-source-registry.json"
     ],
     "logos/fifa-plus-french-68fe723cf8.svg": [
@@ -3915,6 +3919,7 @@
     "logos/family-strokes-cdaf97ec86.png",
     "logos/fashion-and-lifestyle-7b3ff05313.png",
     "logos/fashionbox-1c79f5c995.png",
+    "logos/favorit-tv2-1080i-0489c243883b9b20cbf7.webp",
     "logos/fifa-plus-french-68fe723cf8.svg",
     "logos/fifa-plus-french-68fe723cf8e2f7593bac.svg",
     "logos/fifa-plus-german-68fe723cf8.svg",
@@ -14154,6 +14159,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/favorit-tv2-1080i-0489c243883b9b20cbf7.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/fazal-tv-3fa60cbd5c0da05753bf.png": [
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -14243,7 +14251,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/film-mania-romania-576i-2d4c70546eef48721541.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -17166,6 +17173,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/ndtv-good-times.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -19191,6 +19199,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sristi-tv-772e078ab196764d315f.png": [
+      "IPTV-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/srk.png": [
@@ -20215,6 +20224,9 @@
     ],
     "logos/travelxp-4k-hdr-2160p-geo-blocked-ce9f4d3118.png": [
       "reports/logo-source-registry.json"
+    ],
+    "logos/travelxp-hd-1080p-geo-blocked.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/travelxp.png": [
       "International-Playlist.m3u",
@@ -21964,6 +21976,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/weatherspy-india.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -22358,6 +22371,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/zodiak-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -26075,6 +26089,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/favorit-tv2-1080i-0489c243883b9b20cbf7.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/fazal-tv-3fa60cbd5c0da05753bf.png": [
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -26164,7 +26181,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/film-mania-romania-576i-2d4c70546eef48721541.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -29088,6 +29104,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/ndtv-good-times.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -31117,6 +31134,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sristi-tv-772e078ab196764d315f.png": [
+      "IPTV-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/srk.png": [
@@ -32142,6 +32160,9 @@
     ],
     "logos/travelxp-4k-hdr-2160p-geo-blocked-ce9f4d3118.png": [
       "reports/logo-source-registry.json"
+    ],
+    "logos/travelxp-hd-1080p-geo-blocked.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/travelxp.png": [
       "International-Playlist.m3u",
@@ -33891,6 +33912,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/weatherspy-india.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -34288,6 +34310,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/zodiak-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -36233,7 +36256,6 @@
     "logos/trace-brazuca-hd.png",
     "logos/trace-sport-stars-hd.png",
     "logos/travel-xp-english-eu.png",
-    "logos/travelxp-hd-1080p-geo-blocked.png",
     "logos/trt-m-zik.png",
     "logos/trt-muzik-converted-cd34011c94.png",
     "logos/trt-world.png",
