@@ -176,7 +176,7 @@ jobs:
           print(json.dumps({"candidate_count": len(results), "repository_count": len(current), "summary": counts}, indent=2))
           PY
       - name: Upload audit report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: uploaded-m3u-endpoint-audit
           path: endpoint-audit/
