@@ -97,6 +97,12 @@ def genre_group_policy_error(a, name, group):
     text_blob=" ".join((name,a.get("tvg-name",""),a.get("tvg-id",""),a.get("channel-id",""),a.get("tvg-content",""),group or ""))
     indian_forbidden=re.compile(r"\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\b",re.I)
     if code=="IN":
+        # Exact verified lifestyle identity: the NDTV prefix must not turn
+        # NDTV Good Times into a news channel. Keep this exception narrow to
+        # its canonical ID and correct Indian Entertainment group.
+        identity=(a.get("tvg-id") or a.get("channel-id") or "").strip().casefold()
+        if key=="indian entertainment" and identity=="ndtvgoodtimes.in@sd":
+            return ""
         if key in {"news","religious"} or policy_target in {"News","Religious"} or discovery.NEWS_NAME_RE.search(text_blob) or discovery.NEWS_BRAND_RE.search(text_blob) or discovery.RELIGIOUS_RE.search(text_blob) or discovery.ISLAMIC_RE.search(text_blob):
             return "India excludes News and all Religious channels, including Islamic"
         if key=="documentary & wildlife" or policy_target=="Documentary & Wildlife" or indian_forbidden.search(text_blob):
