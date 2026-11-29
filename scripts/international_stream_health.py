@@ -857,7 +857,7 @@ def reconcile_published_recovery_report(playlist_text, report_text, history):
         ]
     replacement = "## Recovered streams\n" + "\n".join(lines) + next_heading + remainder
     metric_pattern = re.compile(
-        r"(?m)^- Restored from Review to primary/Backup/discovery queue: \\*\\*\\d+\\*\\*$"
+        r"(?m)^- Restored from Review to primary/Backup/discovery queue: \*\*\d+\*\*$"
     )
     if not metric_pattern.search(section[0]):
         raise ValueError("Published recovery total is missing during policy reconciliation")
