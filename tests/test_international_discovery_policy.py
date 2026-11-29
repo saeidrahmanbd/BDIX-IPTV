@@ -109,10 +109,9 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         reorg.register_primary_id(seen, {
             "a": {"tvg-id": "travel.us"}, "key": "travelchanneleast", "name": "Travel Channel East"
         })
-        with self.assertRaisesRegex(SystemExit, "Assign distinct exact IDs"):
-            reorg.register_primary_id(seen, {
-                "a": {"tvg-id": "travel.us"}, "key": "4ktravel", "name": "4K Travel"
-            })
+        self.assertFalse(reorg.register_primary_id(seen, {
+            "a": {"tvg-id": "travel.us"}, "key": "4ktravel", "name": "4K Travel"
+        }))
 
     def test_same_primary_id_for_same_channel_is_not_a_conflicting_identity(self):
         seen = {}
