@@ -320,8 +320,8 @@ def classify(a, name, group, country, promote_backup=False):
         if (NEWS_RE.search(joined) or group_key == "news" or NON_ISLAM_RE.search(joined)
                 or ISLAM_RE.search(joined) or discovery.RELIGIOUS_RE.search(joined)
                 or group_key == "religious" or DOC_RE.search(joined)
-                or group_key == "documentary & wildlife" or FASHION_RE.search(joined)
-                or group_key == "fashion tv" or prohibited.search(joined + " " + group + " " + str(a.get("tvg-content", "")))):
+                or group_key == "documentary & wildlife"
+                or prohibited.search(joined + " " + group + " " + str(a.get("tvg-content", "")))):
             return "Review", None, None
         if KIDS_RE.search(joined) or group_key == "kids":
             return "Kids", None, None
