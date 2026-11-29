@@ -26,7 +26,7 @@ Sources:
 
 Sources:
 - Persiana channel history: https://en.kingofsat.tv/channelhistory.php?ch=26234
-- Persiana satellite listing: https://www.24sat.com/persiana-beats-new-channel-2026/
+- Persiana satellite listing: https://24sat.com/flash/persiana-beats-officially-launches-on-turkmenalem-at-52e/
 - Current DanceTV lineup: https://www.dancetv.net/about.html
 - Previous DanceTV Algorhythm artwork URL: https://www.dancetv.net/img/icons/channels/algorhythm.jpg
 
