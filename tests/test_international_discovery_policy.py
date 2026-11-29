@@ -263,6 +263,24 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             with self.subTest(name=name, country=country):
                 self.assertEqual(reorg.classify(attrs, name, group, country)[0], expected)
 
+    def test_review_recovery_rechecks_primary_rows_against_current_policy(self):
+        from collections import defaultdict
+        import international_stream_health as health
+
+        def recover(name, group, country, ident):
+            info = (
+                f'#EXTINF:-1 tvg-id="{ident}" tvg-country="{country}" '
+                f'tvg-name="{name}" group-title="{group}",{name}'
+            )
+            return health._review_recovery_target(info, group, set(), defaultdict(set))
+
+        self.assertEqual(recover("Pogo", "Kids", "IN", "Pogo.in"), "Kids")
+        self.assertEqual(recover("DD Sports", "Sports", "IN", "DDSports.in"), "Sports")
+        self.assertIsNone(recover("Madani TV", "Religious", "IN", "MadaniTV.in"))
+        self.assertIsNone(recover("BBC News", "News", "GB", "BBCNews.uk"))
+        self.assertEqual(recover("Madani TV", "Religious", "BD", "MadaniTV.bd"), "Religious")
+        self.assertEqual(recover("ARY QTV", "Religious", "PK", "ARYQTV.pk"), "Religious")
+
     def test_aruba_vip_tv_music_exception_is_limited_to_verified_identity(self):
         attrs = {
             "group-title": "Aruba",
