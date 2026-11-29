@@ -192,7 +192,7 @@ DIRECT_LOGO_HINTS = {
     "Eliminatorias CONCACAF": {
         "url": "https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png",
         "format": "PNG",
-        "page": "https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png",
+        "page": "https://www.concacaf.com/en/world-cup-qualifying-men/",
         "source": "Official Concacaf Qualifiers competition mark, published on Concacaf.com",
         "license": "Competition mark; source attribution only, no separate copyright licence asserted",
         "license_url": "",
@@ -200,7 +200,7 @@ DIRECT_LOGO_HINTS = {
     "Arena Life": {
         "url": "https://www.cem.bg/files/176457840753645.png",
         "format": "PNG",
-        "page": "https://www.cem.bg/linear_reg.php?lang=en",
+        "page": "https://www.cem.bg/linear_reg.php?cat=1&fCity=&fRange=0&fSpread=0&fType=1&filter=1&filterName=Arena%20Life&lang=en&page=1",
         "source": "Official Bulgarian Council for Electronic Media public-registry logo for Arena Life",
         "license": "Source attribution only; broadcaster trademark rights remain with Vivacom",
         "license_url": "",
