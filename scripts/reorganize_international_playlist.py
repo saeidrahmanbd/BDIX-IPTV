@@ -446,6 +446,9 @@ def main():
     identity_primary = {}
     primary_ids = {}
     for row in primary:
+        # Review is quarantine, never evidence of an established primary identity.
+        if row["group"] == "Review":
+            continue
         ident = (row["country"], row["key"])
         identity_primary.setdefault(ident, row)
         channel_id = (row["a"].get("tvg-id") or row["a"].get("channel-id") or "").strip().casefold()
