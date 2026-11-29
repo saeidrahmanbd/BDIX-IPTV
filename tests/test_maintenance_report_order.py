@@ -233,7 +233,7 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         workflow = (ROOT / ".github" / "workflows" / "international-stream-health.yml").read_text(encoding="utf-8")
         health = workflow.index("python scripts/international_stream_health.py")
         reorganize = workflow.index("python scripts/reorganize_international_playlist.py")
-        validate = workflow.index("python scripts/validate_international_playlist.py --metadata-only")
+        validate = workflow.index("python scripts/validate_international_playlist.py")
         self.assertLess(health, reorganize)
         self.assertLess(reorganize, validate)
         self.assertIn("reports/international-playlist-audit.md", workflow)
