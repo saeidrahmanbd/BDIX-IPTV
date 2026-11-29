@@ -323,6 +323,13 @@ def classify(a, name, group, country, promote_backup=False):
             return "Indian Music", None, None
         return "Indian Entertainment", None, None
 
+    # Fashion TV is a protected legacy group, not a new-discovery exception.
+    # New candidates are filtered by discovery_eligibility in the queue branch above.
+    if group_key == "fashion tv":
+        if discovery.FASHION_RE.search(joined):
+            return "Fashion TV", None, None
+        return "Review", None, None
+
     # Unknown country or an ineligible/ambiguous foreign genre is quarantined.
     if country not in discovery.ISO_CODES:
         return "Review", None, None
