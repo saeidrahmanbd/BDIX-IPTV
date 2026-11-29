@@ -167,7 +167,7 @@ class LogoRepairSourceTests(unittest.TestCase):
     def test_new_official_logo_sources_are_exact_and_attributed(self):
         direct = logo_source_catalog.DIRECT_LOGO_HINTS
         self.assertEqual(direct["Arena Life"]["url"], "https://www.cem.bg/files/176457840753645.png")
-        self.assertEqual(direct["Sky Sport LaLiga"]["url"], "https://www.tvchannellists.com/wiki/images/3/30/Sky_Sports_LaLiga.svg")
+        self.assertNotIn("Sky Sport LaLiga", direct)  # TVCL file is community-uploaded, not an official broadcaster asset.
         self.assertEqual(direct["Eliminatorias CONCACAF"]["url"], "https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png")
         pages = logo_source_catalog.DIRECT_PAGE_HINTS
         self.assertEqual(pages["Tarab"], ("https://shahid.mbc.net/en/livestream/Tarab/livechannel-49922763510387", True))
