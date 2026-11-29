@@ -81,7 +81,11 @@ def genre_group_policy_error(a, name, group):
         "bangladesh":"BD", "pakistani":"PK", "indian bangla":"IN",
         "indian movies":"IN", "indian music":"IN", "indian entertainment":"IN",
     }
-    code=fixed_country.get(key) or discovery.country_code(a)
+    dynamic_country = {
+        discovery.country_group(code).casefold(): code
+        for code in discovery.ISO_CODES if code not in {"BD", "IN", "PK"} and discovery.country_group(code)
+    }
+    code=fixed_country.get(key) or dynamic_country.get(key) or discovery.country_code(a)
     if code=="ZZ":
         return "country is unknown; keep ambiguous entry in Review"
     text_blob=" ".join((name,a.get("tvg-name",""),a.get("tvg-id",""),a.get("channel-id",""),a.get("tvg-content",""),group or ""))
