@@ -754,6 +754,7 @@
     "logos/rouge-tv-5bb327e21c.png",
     "logos/rtl-102-5-6840fce10f.png",
     "logos/ru-tv-1e1acce47e.svg",
+    "logos/russia-movie.png",
     "logos/russian-night-ff8fe66902.png",
     "logos/salsa-gorda-television-ce7324b2d1.jpg",
     "logos/salto-brasa-music-6617146108.png",
@@ -3188,6 +3189,9 @@
     ],
     "logos/ru-tv-1e1acce47e.svg": [
       "reports/logo-source-registry.json"
+    ],
+    "logos/russia-movie.png": [
+      "tests/test_international_protected_guard.py"
     ],
     "logos/russian-night-ff8fe66902.png": [
       "reports/logo-source-registry.json"
@@ -22407,7 +22411,8 @@
     ],
     "logos/1-international.png": [
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "tests/test_international_protected_guard.py"
     ],
     "logos/13-festival-1080p-c89c0ee60b.png": [
       "International-Playlist.m3u",
