@@ -170,6 +170,8 @@ A visual selection of five featured channels from each playlist group.
 
 ## 🚀 Quick Start
 
+![Quick Start: choose a playlist, add it to a compatible IPTV player, and configure the XMLTV guide](assets/quickstart-flow.svg)
+
 1. **Choose a playlist** from the collection below.
 2. **Add its URL** to a compatible IPTV player using *Add Playlist by URL*.
 3. **Load the shared EPG** in your player's TV Guide settings.
@@ -209,6 +211,8 @@ Add a playlist using its URL; the exact menu names vary by application and devic
 ## Shared XMLTV EPG
 
 A shared XMLTV Electronic Programme Guide is available for compatible players. Programme information appears only where channel identifiers match and schedule data is available.
+
+![Illustrative XMLTV programme guide preview; programme titles are examples, not live schedules](assets/epg-timeline.svg)
 
 **XMLTV URL:**
 <https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml>
