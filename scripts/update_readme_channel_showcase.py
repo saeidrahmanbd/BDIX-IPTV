@@ -173,7 +173,7 @@ def build_section(channels):
             )
         lines.extend(["</tr></table>", ""])
     lines.extend([
-        "[Browse the complete main playlist](IPTV-Playlist.m3u) · [Browse all channel artwork](logos/)",
+        "[Browse all channel artwork](logos/)",
         END,
     ])
     return "\n".join(lines)
