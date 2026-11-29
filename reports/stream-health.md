@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-11-29T01:27:48+00:00**
+Generated: **2026-11-29T01:35:02+00:00**
 Stream URL inventory SHA-256: **fd39782783f0f1275876083bbd3795f9402adaceafca29de1167735c5a55124e**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **1378**
-- Reachable: **1310**
-- Failed this check: **68**
+- Reachable: **1311**
+- Failed this check: **67**
 - Persistent failures (3+ consecutive): **3**
-- Intermittent failures: **65**
+- Intermittent failures: **64**
 - Primary tested: **824**
 - Backup tested: **489**
 - Review-queue entries tested: **65**
@@ -23,7 +23,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Only HTTP 404 and 410 count as definitive failures; all other HTTP statuses and network/authentication errors are inconclusive.
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
-- HTTP 404/410 (definitive): **16**
+- HTTP 404/410 (definitive): **15**
 - Inconclusive HTTP/network failure: **52**
 
 ## Persistent Failures
@@ -38,20 +38,20 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **9X Jalwa** — Backup — streak 0 days — HTTP 403
 - **A Sports** — Backup — streak 0 days — HTTP 403
 - **Aakaash Aath** — Backup — streak 0 days — HTTP 403
-- **Bahrain Sports 2** — Backup — streak 0 days — HTTP 404
 - **Dangal 2** — Backup — streak 0 days — HTTP 403
+- **Discover Pakistan** — Backup — streak 0 days — HTTP 500
 - **ESPN** — Backup — streak 0 days — HTTP 403
 - **Goldmines Bollywood** — Backup — streak 0 days — HTTP 403
 - **Kappa TV** — Backup — streak 0 days — HTTP 403
 - **Kerala Vision** — Backup — streak 0 days — HTTP 403
 - **Mahaa Max** — Backup — streak 0 days — HTTP 403
 - **Mazhavil Manorama** — Backup — streak 0 days — HTTP 403
-- **My TV** — Backup — streak 0 days — HTTP 500
 - **PTV Sports** — Backup — streak 0 days — HTTP 403
-- **RTV** — Backup — streak 0 days — HTTP 500
 - **Shanson TV** — Backup — streak 0 days — HTTP 403
 - **Shubh Cinema TV** — Backup — streak 0 days — HTTP 403
 - **Star Sports 2** — Backup — streak 0 days — HTTP 403
+- **DBC News** — Bangladesh — streak 0 days — HTTP 500
+- **Deshe Bideshe** — Bangladesh — streak 0 days — HTTP 500
 - **Colors Bangla Cinema** — Indian Bangla — streak 0 days — Timeout
 - **Sony Aath** — Indian Bangla — streak 1 days — HTTP 404
 - **Apna Punjab TV** — Indian Entertainment — streak 1 days — HTTP 404
@@ -97,7 +97,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Zee Dil Se** — Review — streak 0 days — HTTP 403
 - **Zee Horror Nights** — Review — streak 0 days — HTTP 403
 - **Zee South Flix** — Review — streak 0 days — HTTP 403
-- **Cricbuzz** — Sports — streak 0 days — 200
 - **Star Sports 1** — Sports — streak 0 days — Timeout
 - **Star Sports 2** — Sports — streak 0 days — HTTP 403
 - **Star Sports Select 1** — Sports — streak 0 days — Timeout
