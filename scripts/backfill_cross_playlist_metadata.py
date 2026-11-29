@@ -43,6 +43,18 @@ COUNTRY_GROUP_CODES = {
     "united states": "US", "uzbekistan": "UZ", "vietnam": "VN",
 }
 
+# Narrow, source-verified International name correction. Keep the stable EPG ID:
+# Bulgarian regulator records the cine.box service (registration 155-04) as renamed
+# to Arena Life; Vivacom's current official channel lineup uses Arena Life.
+VERIFIED_NAME_OVERRIDES = {
+    "cinebox.bg@SD": {
+        "tvg-name": "Arena Life",
+        "display_name": "Arena Life",
+        "reason": "Official Vivacom lineup and Bulgarian regulator's channel-name change record",
+    },
+}
+
+
 
 def attrs(line):
     return dict(ATTR_RE.findall(line))
