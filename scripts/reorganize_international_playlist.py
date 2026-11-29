@@ -315,7 +315,7 @@ def classify(a, name, group, country, promote_backup=False):
     if country == "PK" or group == "Pakistani":
         return "Pakistani", infer_kind(name, group, a), None
 
-    if country == "IN" or group in INDIAN_GROUPS or group_key in {"kids", "sports", "news", "religious", "documentary & wildlife", "fashion tv"}:
+    if country == "IN" or group in INDIAN_GROUPS:
         prohibited = re.compile(r"\\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\\b", re.I)
         if (NEWS_RE.search(joined) or group_key == "news" or NON_ISLAM_RE.search(joined)
                 or ISLAM_RE.search(joined) or discovery.RELIGIOUS_RE.search(joined)
