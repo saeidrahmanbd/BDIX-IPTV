@@ -1,3 +1,4 @@
+import argparse
 #!/usr/bin/env python3
 """Validate International playlist structure, attribution, categories and local logo paths."""
 from collections import Counter
@@ -111,6 +112,10 @@ def genre_group_policy_error(a, name, group):
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Validate International playlist structure and policy.")
+    parser.add_argument("--metadata-only", action="store_true", help="Skip country/genre eligibility checks; use only while another workflow owns International reorganization.")
+    args = parser.parse_args()
+
     if not PLAYLIST.is_file():
         raise SystemExit("International playlist is missing.")
     lines = PLAYLIST.read_text(encoding="utf-8-sig").replace("\r", "").splitlines()
@@ -162,34 +167,35 @@ def main():
         code = country_group_labels.get(group_key)
         if code is None:
             code = discovery.country_code(a)
-        if group_key in country_group_labels or group_key == "pakistani":
-            # Dedicated country labels are checked against the country-specific policy;
-            # Bangladesh, India and Pakistan are exempt from the general Movies/Music-only rule.
-            code = country_group_labels.get(group_key, "PK")
-            reason = foreign_movie_music_error(a, name, code)
-            if reason:
+        if not args.metadata_only:
+            if group_key in country_group_labels or group_key == "pakistani":
+                # Dedicated country labels are checked against the country-specific policy;
+                # Bangladesh, India and Pakistan are exempt from the general Movies/Music-only rule.
+                code = country_group_labels.get(group_key, "PK")
+                reason = foreign_movie_music_error(a, name, code)
+                if reason:
+                    raise SystemExit(
+                        f"Foreign country group violates Movies/Music policy: {name!r} in {group!r} ({reason})."
+                    )
+            if group_key in {"international", "new channels", "new backup", "new backups"}:
+                target, reason, code = discovery.discovery_eligibility(a, name, allow_legacy_group=(group_key == "international"))
+                genre_primary = group_key in {"news", "sports", "kids", "religious", "documentary & wildlife", "fashion tv"}
+                # Existing curated genre groups may contain foreign channels imported
+                # from IPTV-Playlist.m3u. This validator exception does not alter the
+                # separate new-channel discovery policy.
+                if target is None and not genre_primary:
+                    raise SystemExit(f"Channel violates country/content policy in {group}: {name!r} ({reason or 'not eligible'}).")
+                if code not in {"BD", "IN", "PK"} and target not in {"News", "Sports", "Kids", "Religious", "Documentary & Wildlife", "Fashion TV"}:
+                    content = (a.get("tvg-content") or "").strip().casefold()
+                    if content not in {"movies", "movie", "music", "musics"}:
+                        raise SystemExit(f"Non-Bangladesh/India/Pakistan entry is not tagged Movies/Music: {name!r} in {group!r}.")
+            genre_issue = genre_group_policy_error(a, name, group)
+            if genre_issue:
                 raise SystemExit(
-                    f"Foreign country group violates Movies/Music policy: {name!r} in {group!r} ({reason})."
+                    f"Channel violates country/content policy in genre group {group!r}: "
+                    f"{name!r} ({genre_issue})."
                 )
-        if group_key in {"international", "new channels", "new backup", "new backups"}:
-            target, reason, code = discovery.discovery_eligibility(a, name, allow_legacy_group=(group_key == "international"))
-            genre_primary = group_key in {"news", "sports", "kids", "religious", "documentary & wildlife", "fashion tv"}
-            # Existing curated genre groups may contain foreign channels imported
-            # from IPTV-Playlist.m3u. This validator exception does not alter the
-            # separate new-channel discovery policy.
-            if target is None and not genre_primary:
-                raise SystemExit(f"Channel violates country/content policy in {group}: {name!r} ({reason or 'not eligible'}).")
-            if code not in {"BD", "IN", "PK"} and target not in {"News", "Sports", "Kids", "Religious", "Documentary & Wildlife", "Fashion TV"}:
-                content = (a.get("tvg-content") or "").strip().casefold()
-                if content not in {"movies", "movie", "music", "musics"}:
-                    raise SystemExit(f"Non-Bangladesh/India/Pakistan entry is not tagged Movies/Music: {name!r} in {group!r}.")
-        genre_issue = genre_group_policy_error(a, name, group)
-        if genre_issue:
-            raise SystemExit(
-                f"Channel violates country/content policy in genre group {group!r}: "
-                f"{name!r} ({genre_issue})."
-            )
-
+    
         if group and group not in group_set:
             group_set.add(group)
             groups_seen.append(group)
