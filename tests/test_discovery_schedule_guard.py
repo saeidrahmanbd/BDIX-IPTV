@@ -765,7 +765,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         }
         skipped_epg = {
             "id": 141, "status": "completed", "conclusion": "success",
-            "created_at": "2026-11-07T00:00:00Z",
+            "created_at": "2026-11-07T00:15:00Z",
             "jobs": [{
                 "name": "refresh", "status": "completed", "conclusion": "success",
                 "steps": [
