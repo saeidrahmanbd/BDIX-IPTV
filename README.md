@@ -40,7 +40,7 @@ BDIX-IPTV is a playlist project for compatible IPTV players—not a streaming pl
 <!-- CHANNEL_SHOWCASE:START -->
 ## 🖼️ Explore the Channel Collection
 
-A visual preview of the channel groups in the main playlist. Five channel logos are shown per group, followed by a live count of the remaining channels. This section is generated from `IPTV-Playlist.m3u` and checked against repository logo assets.
+A visual preview of the channel groups in the main playlist. Logo samples and remaining-channel counts are generated from the current IPTV playlist.
 
 ### 🇧🇩 Bangladesh · 67 channels
 
@@ -50,7 +50,7 @@ A visual preview of the channel groups in the main playlist. Five channel logos 
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-bangla.png" alt="ATN Bangla channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-bangla-uk.png" alt="ATN Bangla UK channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-news-e0442addb4.png" alt="ATN News channel logo" width="104" height="84"></td>
-<td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><strong><span style="color:#ffffff">+62</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" bgcolor="#20252b" width="20%"><strong><span style="color:#ffffff">+62</span></strong><br><span style="color:#ffffff">more channels</span></td>
 </tr></table>
 
 ### 🇮🇳 Indian Bangla · 36 channels
@@ -61,7 +61,7 @@ A visual preview of the channel groups in the main playlist. Five channel logos 
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla-digital.png" alt="Amar Bangla Digital channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b-prime-bangla.png" alt="B Prime Bangla channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bangla-plus.png" alt="Bangla Plus channel logo" width="104" height="84"></td>
-<td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><strong><span style="color:#ffffff">+31</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" bgcolor="#20252b" width="20%"><strong><span style="color:#ffffff">+31</span></strong><br><span style="color:#ffffff">more channels</span></td>
 </tr></table>
 
 ### 🇮🇳 Indian Movies · 66 channels
@@ -72,7 +72,7 @@ A visual preview of the channel groups in the main playlist. Five channel logos 
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-bhojpuri.png" alt="B4U Bhojpuri channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-bhojpuri.png" alt="B4U Bhojpuri Plus channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-kadak.png" alt="B4U Kadak channel logo" width="104" height="84"></td>
-<td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><strong><span style="color:#ffffff">+61</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" bgcolor="#20252b" width="20%"><strong><span style="color:#ffffff">+61</span></strong><br><span style="color:#ffffff">more channels</span></td>
 </tr></table>
 
 ### 🇮🇳 Indian Music · 59 channels
@@ -83,7 +83,7 @@ A visual preview of the channel groups in the main playlist. Five channel logos 
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jalwa.png" alt="9X Jalwa channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/9x-jhakaas.png" alt="9X Jhakaas channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/9x-tashan.png" alt="9X Tashan channel logo" width="104" height="84"></td>
-<td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><strong><span style="color:#ffffff">+54</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" bgcolor="#20252b" width="20%"><strong><span style="color:#ffffff">+54</span></strong><br><span style="color:#ffffff">more channels</span></td>
 </tr></table>
 
 ### 🇮🇳 Indian Entertainment · 159 channels
@@ -94,7 +94,7 @@ A visual preview of the channel groups in the main playlist. Five channel logos 
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/alright-tv.png" alt="Alright! TV channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amrita-tv.png" alt="Amrita TV channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/anjan-tv.png" alt="Anjan TV channel logo" width="104" height="84"></td>
-<td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><strong><span style="color:#ffffff">+154</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" bgcolor="#20252b" width="20%"><strong><span style="color:#ffffff">+154</span></strong><br><span style="color:#ffffff">more channels</span></td>
 </tr></table>
 
 ### 🇵🇰 Pakistan · 18 channels
@@ -105,7 +105,7 @@ A visual preview of the channel groups in the main playlist. Five channel logos 
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aurlife.png" alt="aur LIFE channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/avt-khyber.png" alt="AVT Khyber channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bol-entertainment.png" alt="Bol Entertainment channel logo" width="104" height="84"></td>
-<td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><strong><span style="color:#ffffff">+13</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" bgcolor="#20252b" width="20%"><strong><span style="color:#ffffff">+13</span></strong><br><span style="color:#ffffff">more channels</span></td>
 </tr></table>
 
 ### 🌐 International · 87 channels
@@ -116,7 +116,7 @@ A visual preview of the channel groups in the main playlist. Five channel logos 
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/action-hollywood-movies.png" alt="Action Hollywood Movies channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/afrobeats.png" alt="Afrobeats channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-jazeera.png" alt="Al Jazeera channel logo" width="104" height="84"></td>
-<td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><strong><span style="color:#ffffff">+82</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" bgcolor="#20252b" width="20%"><strong><span style="color:#ffffff">+82</span></strong><br><span style="color:#ffffff">more channels</span></td>
 </tr></table>
 
 ### 🌿 Documentary & Wildlife · 55 channels
@@ -127,7 +127,7 @@ A visual preview of the channel groups in the main playlist. Five channel logos 
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/alone.png" alt="Alone channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/animal-planet.png" alt="Animal Planet channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/autentic-adventure-earth-english-german.png" alt="Autentic Adventure Earth channel logo" width="104" height="84"></td>
-<td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><strong><span style="color:#ffffff">+50</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" bgcolor="#20252b" width="20%"><strong><span style="color:#ffffff">+50</span></strong><br><span style="color:#ffffff">more channels</span></td>
 </tr></table>
 
 ### 🧸 Kids · 36 channels
@@ -138,7 +138,7 @@ A visual preview of the channel groups in the main playlist. Five channel logos 
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/baby-shark-tv.png" alt="Baby Shark TV channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/cartoon-network-india-720p.png" alt="Cartoon Network channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-channel-india.png" alt="Disney Channel channel logo" width="104" height="84"></td>
-<td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><strong><span style="color:#ffffff">+31</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" bgcolor="#20252b" width="20%"><strong><span style="color:#ffffff">+31</span></strong><br><span style="color:#ffffff">more channels</span></td>
 </tr></table>
 
 ### 🕌 Religious · 32 channels
@@ -149,7 +149,7 @@ A visual preview of the channel groups in the main playlist. Five channel logos 
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-quran-al-kareem-tv.png" alt="Al Quran Al Kareem TV channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sunnah-tv.png" alt="Al Sunnah Al Nabawiyah channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-zahra-tv-turkic.png" alt="Al-Zahra TV Turkic channel logo" width="104" height="84"></td>
-<td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><strong><span style="color:#ffffff">+27</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" bgcolor="#20252b" width="20%"><strong><span style="color:#ffffff">+27</span></strong><br><span style="color:#ffffff">more channels</span></td>
 </tr></table>
 
 ### 🏅 Sports · 195 channels
@@ -160,7 +160,7 @@ A visual preview of the channel groups in the main playlist. Five channel logos 
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/a-sports-65a3e1d8fd.png" alt="A Sports channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/acc-digital-network-dedd5c8f7f.png" alt="ACC Digital Network channel logo" width="104" height="84"></td>
 <td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aci-sport-tv.png" alt="ACI Sport TV channel logo" width="104" height="84"></td>
-<td align="center" valign="middle" bgcolor="#20252b" width="16.66%"><strong><span style="color:#ffffff">+190</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" bgcolor="#20252b" width="20%"><strong><span style="color:#ffffff">+190</span></strong><br><span style="color:#ffffff">more channels</span></td>
 </tr></table>
 
 [Browse the complete main playlist](IPTV-Playlist.m3u) · [Browse all channel artwork](logos/)
