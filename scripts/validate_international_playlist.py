@@ -77,7 +77,7 @@ def genre_group_policy_error(a, name, group):
     code = discovery.country_code(a)
     group_key = (group or "").strip().casefold()
     if code == "IN":
-        reason = discovery.bd_discovery.prohibited_channel(a, name, "IN", iptv_discovery=True)
+        reason = discovery.indian_international_policy_error(a, name)
         if reason:
             return reason
         text = " ".join((name, a.get("tvg-name", ""), a.get("tvg-id", ""), a.get("channel-id", "")))
