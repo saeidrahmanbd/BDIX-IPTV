@@ -458,7 +458,6 @@ def main():
         # Review is quarantine, never evidence of an established primary identity.
         if row["group"] == "Review":
             continue
-            primary.append(row)
         identity_primary.setdefault(ident, row)
         channel_id = (row["a"].get("tvg-id") or row["a"].get("channel-id") or "").strip().casefold()
         if channel_id:
@@ -475,7 +474,7 @@ def main():
         original_group = str(row["original_group"] or "").strip().casefold()
         if row["group"] == "Review":
             unresolved_orphans_retained += 1
-            remaining_backup_rows.append(row)
+            primary.append(row)
             continue
         if row.get("was_review") or row["group"] in {"New Backup", "New Backups"}:
             remaining_backup_rows.append(row)
