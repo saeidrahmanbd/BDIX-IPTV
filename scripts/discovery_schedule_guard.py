@@ -261,6 +261,12 @@ def watchdog_run_blocks_retry(
             local_created = parse_github_timestamp(created_at).astimezone(BD_TZ)
             if (local_created.hour, local_created.minute) < EPG_DAILY_REFRESH_LOCAL:
                 return False
+            if not epg_publication_matches_inputs(".", bangladesh_date(created_at)):
+                print(
+                    f"EPG run {run.get('id')} does not satisfy today's publication obligation: "
+                    "published guide/report is stale against one or both current playlists."
+                )
+                return False
     return run_blocks_retry(run, client, workflow_file)
 
 
