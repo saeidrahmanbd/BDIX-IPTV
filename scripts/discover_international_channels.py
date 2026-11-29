@@ -195,11 +195,11 @@ def is_adult_channel(a,name):
 def discovery_eligibility(a,name,allow_legacy_group=False):
   """Apply the owner's country-specific policy to new International candidates."""
   code=country_code(a)
+  if is_adult_channel(a,name):
+   return ("Adult",None,code) if not BAD_NAME_RE.search(name) else (None,"test/VOD/non-TV name",code)
   base,reason,code=policy(a,name,allow_legacy_group=allow_legacy_group)
   if base is None:
    return None,reason,code
-  if is_adult_channel(a,name):
-   return ("Adult",None,code) if not BAD_NAME_RE.search(name) else (None,"test/VOD/non-TV name",code)
   text_blob=" ".join((name,a.get("tvg-name",""),a.get("tvg-id",""),a.get("channel-id",""),a.get("group-title",""),a.get("tvg-content","")))
   if code=="BD":
    return "Bangladesh",None,code
