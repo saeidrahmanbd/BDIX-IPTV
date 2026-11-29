@@ -10823,7 +10823,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/al-sunnah-tv-d39578df44305df801dd.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/al-zahra-tv-turkic.png": [
       "IPTV-Playlist.m3u",
@@ -13783,6 +13784,7 @@
     ],
     "logos/eliminatorias-concacaf-b06d94cb961301cb08dc.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/eman-channel-e0ed1458f211dbb0deab.png": [
@@ -19744,7 +19746,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/tarab-e06d57815e72e673bfef.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/tarang-music.png": [
       "IPTV-Playlist.m3u",
@@ -22760,7 +22763,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/al-sunnah-tv-d39578df44305df801dd.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/al-zahra-tv-turkic.png": [
       "IPTV-Playlist.m3u",
@@ -25721,6 +25725,7 @@
     ],
     "logos/eliminatorias-concacaf-b06d94cb961301cb08dc.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/eman-channel-e0ed1458f211dbb0deab.png": [
@@ -31687,7 +31692,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/tarab-e06d57815e72e673bfef.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/tarang-music.png": [
       "IPTV-Playlist.m3u",
