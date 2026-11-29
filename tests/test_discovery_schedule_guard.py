@@ -42,7 +42,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
     def test_successful_but_stale_epg_run_does_not_satisfy_watchdog(self):
         run = {
             "id": 901, "event": "schedule", "status": "completed", "conclusion": "success",
-            "created_at": "2026-11-29T00:07:00Z",
+            "created_at": "2026-11-29T00:15:00Z",
             "jobs": [{"name": "refresh", "status": "completed", "conclusion": "success",
                       "steps": [{"name": "Regenerate, validate and publish XMLTV", "conclusion": "success"}]}],
         }
