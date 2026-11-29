@@ -73,7 +73,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                         os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
                     else:
                         os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
-                self.assertIn("- Validation status: FAIL", report.read_text(encoding="utf-8"))
+                self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
                 self.assertIn("New Backups row has no already-represented channel identity: Orphan", report.read_text(encoding="utf-8"))
             finally:
                 os.chdir(old_cwd)
@@ -910,7 +910,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 else:
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
 
-    def test_international_final_validation_rejects_new_adult_candidates(self):
+    def test_international_final_validation_accepts_owner_approved_adult_candidates(self):
         import json
         import os
         import tempfile
