@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 """Regenerate README channel showcase from IPTV-Playlist.m3u."""
 from __future__ import annotations
-import base64
-import mimetypes
 import re
 from collections import Counter
 from pathlib import Path, PurePosixPath
@@ -26,13 +24,12 @@ GROUPS = [
     ("Sports", "🏅 Sports"),
 ]
 RAW_PREFIX = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/"
-SHOWCASE_ASSETS = Path("assets/readme-showcase")
 FEATURED_CHANNELS = {
     "Bangladesh": [
+        "Ananda TV",
         "Channel I",
         "G TV",
-        "Jamuna TV",
-        "NTV",
+        "Bangla Vision",
         "Somoy TV"
     ],
     "Indian Bangla": [
@@ -127,31 +124,10 @@ def local_logo_url(url: str) -> str | None:
     relative = PurePosixPath(parsed.path[len(prefix):])
     if ".." in relative.parts or not relative.parts or relative.parts[0] != "logos":
         return None
-    source_path = Path(str(relative))
-    if not source_path.is_file():
+    if not Path(str(relative)).is_file():
         return None
-
-    # Bake a dark canvas into the logo itself. GitHub sanitizes some table
-    # styling in README views, so image-level backgrounds render consistently
-    # on mobile, desktop, and both light/dark themes.
-    source_bytes = source_path.read_bytes()
-    mime_type = mimetypes.guess_type(source_path.name)[0] or "application/octet-stream"
-    encoded = base64.b64encode(source_bytes).decode("ascii")
-    digest = __import__("hashlib").sha256(str(relative).encode("utf-8")).hexdigest()[:16]
-    wrapper = SHOWCASE_ASSETS / f"{digest}.svg"
-    wrapper.parent.mkdir(parents=True, exist_ok=True)
-    svg = (
-        '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
-        'width="256" height="192" viewBox="0 0 256 192">'
-        '<rect width="256" height="192" rx="14" fill="#252b35"/>'
-        '<rect x="1" y="1" width="254" height="190" rx="13" fill="none" stroke="#566171" stroke-width="2"/>'
-        f'<image x="12" y="12" width="232" height="168" preserveAspectRatio="xMidYMid meet" '
-        f'xlink:href="data:{mime_type};base64,{encoded}"/>'
-        '</svg>'
-    )
-    if not wrapper.exists() or wrapper.read_text(encoding="utf-8") != svg:
-        wrapper.write_text(svg, encoding="utf-8", newline="\n")
-    return RAW_PREFIX + wrapper.as_posix()
+    # Use original artwork directly; featured channels are curated for visibility on white.
+    return RAW_PREFIX + relative.as_posix()
 
 def build_section(channels):
     counts = Counter(group for group, _, _ in channels)
@@ -190,8 +166,8 @@ def build_section(channels):
         if remaining:
             lines.append(
                 '<td align="center" valign="middle" bgcolor="#171b24" width="16.66%">'
-                f'<strong><span style="color:#ffffff">+{remaining}</span></strong><br>'
-                '<span style="color:#ffffff">more channels</span></td>'
+                f'<strong>+{remaining}</strong><br>'
+                'more channels</td>'
             )
         lines.extend(["</tr></table>", ""])
     lines.extend([
