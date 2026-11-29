@@ -698,6 +698,8 @@ class StrictWorldwideDiscoveryTests(unittest.TestCase):
         self.assertIsNone(target)
         self.assertTrue(reason)
         self.assertEqual(code, "FR")
+        legacy = {"group-title": "Fashion TV", "tvg-country": "FR", "tvg-id": "FashionTV.fr"}
+        self.assertEqual(intl_validator.genre_group_policy_error(legacy, "Fashion TV", "Fashion TV"), "")
 
     def test_raw_repository_logo_url_is_resolved_to_a_local_asset(self):
         import tempfile
