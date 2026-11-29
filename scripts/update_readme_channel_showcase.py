@@ -158,7 +158,7 @@ def build_section(channels):
         lines.extend([f"### {label}", "", '<table><tr>'])
         for name, safe_url in featured:
             lines.append(
-                '<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" '
+                '<td align="center" valign="middle" width="16.66%" '
                 'style="padding:12px;">'
                 f'<img src="{safe_url}" alt="{name} channel logo" width="128"></td>'
             )
