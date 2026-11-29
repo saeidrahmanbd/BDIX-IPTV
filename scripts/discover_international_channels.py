@@ -192,6 +192,26 @@ def is_adult_channel(a,name):
  adult_names=re.compile(r'\b(?:xxx|porn|erotic|red\s*light|playboy|penthouse|hustler|brazzers|dorcel|adult\s+(?:channel|entertainment|movies?|tv))\b',re.I)
  return group in {'adult','xxx','adultentertainment','erotic','porn'} or content in {'adult','xxx','porn','erotic','adultentertainment'} or bool(adult_names.search(text))
 
+INDIAN_FARMING_RE = re.compile(r"\\b(?:farming|agriculture|agricultural|krishi|kisan|crop|livestock|dairy farming)\\b", re.I)
+
+def indian_international_policy_error(a,name):
+ # Retain the legacy Indian News/non-Islamic Religious exclusions.
+ reason = bd_discovery.prohibited_channel(a,name,"IN",discovery=True)
+ if reason: return reason
+ text = " ".join((name,a.get("tvg-name",""),a.get("tvg-id",""),a.get("channel-id",""),a.get("tvg-description",""),a.get("tvg-content",""),a.get("group-title","")))
+ if ISLAMIC_RE.search(text):
+  return "Indian Religious channel is prohibited (including Islamic channels)"
+ known = bd_discovery.known_indian_forbidden_category(a,name)
+ if known and known != "kids":
+  return f"Indian {known} channel is prohibited"
+ for category, pattern in bd_discovery.IPTV_FORBIDDEN_CATEGORY_PATTERNS.items():
+  if category == "kids": continue
+  if pattern.search(text):
+   return f"Indian {category} channel is prohibited"
+ if INDIAN_FARMING_RE.search(text):
+  return "Indian Farming/Agriculture channel is prohibited"
+ return None
+
 def discovery_eligibility(a,name,allow_legacy_group=False):
  code=country_code(a)
  # Existing Adult rows are protected by the writer; discovery adds no new Adult rows.
@@ -202,7 +222,7 @@ def discovery_eligibility(a,name,allow_legacy_group=False):
  if code in {'BD','PK'}:
   return ('Bangladesh' if code=='BD' else 'Pakistani'),None,code
  if code=='IN':
-  indian_reason=bd_discovery.prohibited_channel(a,name,'IN',iptv_discovery=True)
+  indian_reason=indian_international_policy_error(a,name)
   if indian_reason: return None,indian_reason,code
   candidate_text=' '.join((name,a.get('tvg-name',''),a.get('tvg-id',''),a.get('channel-id','')))
   if ISLAMIC_RE.search(candidate_text):
