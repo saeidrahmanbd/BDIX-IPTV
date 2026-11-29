@@ -107,7 +107,7 @@ def genre_group_policy_error(a, name, group):
     if code=="BD":
         return "" if key=="bangladesh" else "Bangladesh channels must use the fixed Bangladesh group"
     if code=="PK":
-        return "" if key=="pakistani" else "Pakistan channels must use the fixed Pakistani group"
+        return "" if key in {"pakistani","international"} else "Pakistan channels must use the Pakistani group only when the five-identity threshold is met; otherwise use International"
     genre=discovery.infer_genre(policy_attrs,name)
     if genre not in {"Movies","Music"}:
         return "countries other than Bangladesh, India and Pakistan are Movies/Music only"
