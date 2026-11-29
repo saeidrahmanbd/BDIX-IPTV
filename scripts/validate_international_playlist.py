@@ -70,13 +70,31 @@ def foreign_movie_music_error(a, name, country_code):
     return ""
 
 
-GENRE_GROUPS_WITH_FOREIGN_RESTRICTIONS = set()
-
+GENRE_GROUPS_WITH_FOREIGN_RESTRICTIONS = {"news","religious","kids","sports","documentary & wildlife","fashion tv"}
 
 def genre_group_policy_error(a, name, group):
-    """Genre groups are country-independent; validate classification, not nationality."""
+    """Enforce country-specific genre rules for every primary and queue row."""
+    code = discovery.country_code(a)
+    group_key = (group or "").strip().casefold()
+    if code == "IN":
+        reason = discovery.bd_discovery.prohibited_channel(a, name, "IN", iptv_discovery=True)
+        if reason:
+            return reason
+        text = " ".join((name, a.get("tvg-name", ""), a.get("tvg-id", ""), a.get("channel-id", "")))
+        if discovery.ISLAMIC_RE.search(text):
+            return "Indian Religious channels, including Islamic channels, are prohibited"
+        if group_key in GENRE_GROUPS_WITH_FOREIGN_RESTRICTIONS and group_key not in {"kids","sports"}:
+            return f"Indian {group} channels are prohibited"
+        return ""
+    if code in {"BD","PK"}:
+        return ""
+    if group_key in GENRE_GROUPS_WITH_FOREIGN_RESTRICTIONS:
+        return f"{group} is not allowed for countries outside Bangladesh, India and Pakistan"
+    if group_key not in {"backup","review","new channels","new backups","new backup","adult"}:
+        genre = discovery.infer_genre(a, name)
+        if genre not in {"Movies","Music"} and code != "ZZ":
+            return "non-Bangladesh/India/Pakistan channels must be dedicated Movies or Music"
     return ""
-
 
 def main():
     if not PLAYLIST.is_file():
