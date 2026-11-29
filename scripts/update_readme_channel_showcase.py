@@ -135,7 +135,7 @@ def build_section(channels):
         START,
         "## 🖼️ Explore the Channel Collection",
         "",
-        "A hand-picked preview of five popular channels from each playlist group. The channel totals and remaining counts are generated from the current main playlist.",
+        "A visual selection of five featured channels from each playlist group.",
         "",
     ]
     for group, label in GROUPS:
@@ -154,19 +154,12 @@ def build_section(channels):
             raise SystemExit(
                 f"Expected 5 verified featured logos for {group}, found {len(featured)}."
             )
-        lines.extend([f"### {label} · {total} channels", "", '<table><tr>'])
+        lines.extend([f"### {label}", "", '<table><tr>'])
         for name, safe_url in featured:
             lines.append(
                 '<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" '
                 'style="padding:12px;">'
                 f'<img src="{safe_url}" alt="{name} channel logo" width="128"></td>'
-            )
-        remaining = max(0, total - len(featured))
-        if remaining:
-            lines.append(
-                '<td align="center" valign="middle" bgcolor="#171b24" width="16.66%">'
-                f'<strong><span style="color:#ffffff">+{remaining}</span></strong><br>'
-                '<span style="color:#ffffff">more channels</span></td>'
             )
         lines.extend(["</tr></table>", ""])
     lines.extend([
