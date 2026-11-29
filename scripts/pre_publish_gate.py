@@ -70,6 +70,28 @@ def logo_audit(entries):
         if group not in EXCLUDE and filename.startswith("generated-fallback-"): bad.append((name,group,filename))
         elif is_blocked_logo_basename(filename): bad.append((name,group,filename))
     return missing,review_missing,external,bad
+def primary_identity_conflict_delta(current, baseline):
+    """Block new primary-ID collisions while preserving pre-existing owner debt.
+
+    Compare exact group/URL ownership so evidence-backed name metadata repairs
+    do not create false positives.
+    """
+    def index(entries):
+        result = defaultdict(set)
+        for _, metadata, url in entries:
+            if metadata.get("group-title", "").strip() in EXCLUDE:
+                continue
+            ids = {metadata.get("tvg-id", ""), metadata.get("channel-id", "")} - {""}
+            for value in ids:
+                result[value.strip().casefold()].add((metadata.get("group-title", "").strip(), stream_url_key(url)))
+        return result
+    current_index = index(current)
+    baseline_index = index(baseline)
+    duplicates = {key: rows for key, rows in current_index.items() if len(rows) > 1}
+    new = {key: rows for key, rows in duplicates.items() if baseline_index.get(key) != rows}
+    preserved = {key: rows for key, rows in duplicates.items() if baseline_index.get(key) == rows}
+    return new, preserved, duplicates
+
 def review_state(entries):
     out={}
     for info,a,u in entries:
@@ -151,6 +173,7 @@ def main():
         for cid in {value.strip().casefold() for value in (a.get("tvg-id",""),a.get("channel-id","")) if value.strip()}:
             primary_identity[cid].append((a.get("tvg-name",""),a.get("group-title",""),u))
     duplicate_primary=[k for k,v in primary_identity.items() if len(v)>1]
+    new_duplicate_primary, preexisting_duplicate_primary, _ = primary_identity_conflict_delta(current, old)
     primary_ids={identity_key(value) for value in primary_identity}
     orphan_backups=[]
     incomplete_metadata=[]
@@ -223,7 +246,8 @@ def main():
             "pre-existing owner-curated duplicate channel numbers preserved unchanged: "
             + ", ".join(preexisting_chno_dupes)
         )
-    if duplicate_primary: issues.append(f"duplicate primary identities: {len(duplicate_primary)}")
+    if new_duplicate_primary: issues.append(f"new or changed duplicate primary identities: {len(new_duplicate_primary)}")
+    if preexisting_duplicate_primary: warnings.append(f"pre-existing duplicate primary identities preserved unchanged: {len(preexisting_duplicate_primary)}")
 
     # These findings remain visible in the report, but automation cannot
     # resolve them by moving, deleting or renumbering owner-curated rows.
@@ -255,7 +279,7 @@ def main():
     status="PASS" if not issues else "BLOCK"
     old_by_url={stream_url_key(u):(a.get("tvg-name",""),a.get("group-title","")) for _,a,u in old}; cur_by_url_all={stream_url_key(u):(a.get("tvg-name",""),a.get("group-title","")) for _,a,u in current}
     added=[u for u in cur_by_url_all if u not in old_by_url]; removed_all=[u for u in old_by_url if u not in cur_by_url_all]; modified=[u for u in cur_by_url_all if u in old_by_url and cur_by_url_all[u]!=old_by_url[u]]
-    lines=["# Pre-Publish Safety Gate","",f"Generated: **{datetime.now(timezone.utc).isoformat(timespec='seconds')}**",f"Source playlist SHA-256: **{hashlib.sha256(P.read_bytes()).hexdigest()}**","",f"Status: **{status}**","",f"- Current entries: **{len(current)}**",f"- Duplicate stream URLs: **{len(dup_urls)}**",f"- Primary streams removed: **{len(removed)}**",f"- Primary streams intentionally removed by known-bad or Indian genre policy: **{len(approved_removed)}**",f"- Primary streams quarantined: **{len(quarantined)}**",f"- Review entries reclassified: **{len(review_reclassified)}**",f"- Review entries promoted: **{len(review_promoted)}**",f"- Review entries deleted: **{len(review_removed)}**",f"- Duplicate primary channel numbers (all): **{len(chno_dupes)}**",f"- New/changed duplicate primary channel numbers (blocking): **{len(new_chno_dupes)}**",f"- Pre-existing duplicate primary channel numbers preserved unchanged: **{len(preexisting_chno_dupes)}**",f"- Permanently banned channel entries across all IPTV groups: **{len(permanent_ban_errors)}**",f"- Primary entries missing channel numbers: **{len(missing)}**",f"- Primary channel-number sequence issues (non-blocking; existing row order is protected): **{len(chno_sequence_issues)}**",f"- Numbered review entries: **{len(review_numbered)}**",f"- Same-ID metadata name conflicts: **{len(metadata_conflicts)}**",f"- Orphan Backup entries: **{len(orphan_backups)}**",f"- Active rows with incomplete required metadata: **{len(incomplete_metadata)}**",f"- tvg-id/channel-id inconsistencies: **{len(id_pair_conflicts)}**",f"- Entries missing tvg-language: **{len(missing_languages)}**",f"- Raw resolution/geoblock name tags: **{len(raw_name_issues)}**",f"- Missing logos in active groups: **{len(logo_missing)}**",f"- Missing logos deferred in review groups (Review/New Channels/New Backups): **{len(logo_missing_review)}**",f"- External logo URLs: **{len(logo_external)}**",f"- Incorrect/placeholder/generic logos: **{len(logo_bad)}**",f"- Missing referenced local logo files: **{len(logo_missing_files)}**",f"- Entries added this run: **{len(added)}**",f"- Entries removed this run: **{len(removed_all)}**",f"- Entries modified this run: **{len(modified)}**","","## Protected-queue policy","New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.","","## Channel-Number Sequence Review",f"Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **{len(chno_sequence_issues)}**.","","## Blocking Reasons"]
+    lines=["# Pre-Publish Safety Gate","",f"Generated: **{datetime.now(timezone.utc).isoformat(timespec='seconds')}**",f"Source playlist SHA-256: **{hashlib.sha256(P.read_bytes()).hexdigest()}**","",f"Status: **{status}**","",f"- Current entries: **{len(current)}**",f"- Duplicate stream URLs: **{len(dup_urls)}**",f"- Primary streams removed: **{len(removed)}**",f"- Primary streams intentionally removed by known-bad or Indian genre policy: **{len(approved_removed)}**",f"- Primary streams quarantined: **{len(quarantined)}**",f"- Review entries reclassified: **{len(review_reclassified)}**",f"- Review entries promoted: **{len(review_promoted)}**",f"- Review entries deleted: **{len(review_removed)}**",f"- Duplicate primary identities (all): **{len(duplicate_primary)}**",f"- New/changed duplicate primary identities (blocking): **{len(new_duplicate_primary)}**",f"- Pre-existing duplicate primary identities preserved unchanged: **{len(preexisting_duplicate_primary)}**",f"- Duplicate primary channel numbers (all): **{len(chno_dupes)}**",f"- New/changed duplicate primary channel numbers (blocking): **{len(new_chno_dupes)}**",f"- Pre-existing duplicate primary channel numbers preserved unchanged: **{len(preexisting_chno_dupes)}**",f"- Permanently banned channel entries across all IPTV groups: **{len(permanent_ban_errors)}**",f"- Primary entries missing channel numbers: **{len(missing)}**",f"- Primary channel-number sequence issues (non-blocking; existing row order is protected): **{len(chno_sequence_issues)}**",f"- Numbered review entries: **{len(review_numbered)}**",f"- Same-ID metadata name conflicts: **{len(metadata_conflicts)}**",f"- Orphan Backup entries: **{len(orphan_backups)}**",f"- Active rows with incomplete required metadata: **{len(incomplete_metadata)}**",f"- tvg-id/channel-id inconsistencies: **{len(id_pair_conflicts)}**",f"- Entries missing tvg-language: **{len(missing_languages)}**",f"- Raw resolution/geoblock name tags: **{len(raw_name_issues)}**",f"- Missing logos in active groups: **{len(logo_missing)}**",f"- Missing logos deferred in review groups (Review/New Channels/New Backups): **{len(logo_missing_review)}**",f"- External logo URLs: **{len(logo_external)}**",f"- Incorrect/placeholder/generic logos: **{len(logo_bad)}**",f"- Missing referenced local logo files: **{len(logo_missing_files)}**",f"- Entries added this run: **{len(added)}**",f"- Entries removed this run: **{len(removed_all)}**",f"- Entries modified this run: **{len(modified)}**","","## Protected-queue policy","New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.","","## Channel-Number Sequence Review",f"Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **{len(chno_sequence_issues)}**.","","## Blocking Reasons"]
     lines.extend("- "+x for x in issues) if issues else lines.append("No hard safety blockers detected.")
     lines += ["", "## Channel-number collision review", ""]
     for number in chno_dupes:

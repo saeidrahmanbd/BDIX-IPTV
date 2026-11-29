@@ -144,11 +144,8 @@ def verify(playlist: Path, state: Path):
                 failures.append(f"Unapproved existing group change for {new['name']}: {old_group} -> {new_group}.")
             old_number = str(old.get("number", "")).strip()
             new_number = str(new.get("number", "")).strip()
-            if old_number and old_number != new_number:
+            if old_number != new_number:
                 failures.append(f"Existing channel number changed for {new['name']}.")
-            elif not old_number and new_number:
-                if old_group not in PRIMARY_GROUPS or not new_number.isdigit() or int(new_number) < 1:
-                    failures.append(f"Invalid number fill for {new['name']}: {new_number!r}.")
 
     before_conflicts = saved.get("identity_conflicts", {})
     after_conflicts = primary_identity_conflicts(after)
@@ -172,7 +169,7 @@ def verify(playlist: Path, state: Path):
         raise SystemExit(f"IPTV owner-protection gate failed with {len(failures)} issue(s).")
     print(
         f"IPTV owner-protection passed: {len(before)} existing URL occurrences, row order, "
-        "group assignments and existing channel numbers preserved; missing primary numbers may be filled; no new identity conflicts."
+        "group assignments and existing channel numbers preserved; no new identity conflicts."
     )
 
 

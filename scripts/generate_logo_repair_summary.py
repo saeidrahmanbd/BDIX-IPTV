@@ -27,7 +27,12 @@ def main():
         logo = meta.get("tvg-logo", "").strip()
         if not logo:
             missing += 1
-        elif not logo.startswith("logos/"):
+        elif logo.startswith("logos/"):
+            pass
+        elif logo.startswith("https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"):
+            # Repository-hosted raw URLs are local repository assets, not external hosts.
+            pass
+        else:
             external += 1
 
     generated = datetime.now(timezone.utc).isoformat(timespec="seconds")

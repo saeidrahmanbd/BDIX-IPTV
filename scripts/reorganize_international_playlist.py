@@ -269,141 +269,72 @@ def classify(a, name, group, country, promote_backup=False):
     if discovery.BAD_NAME_RE.search(name):
         return None, None, "test/VOD/non-TV name"
 
-    # Preserve a curated genre destination when a stream returns from Review.
-    # The original group is trusted provenance; a newly reviewed row whose
-    # original group is only Review still has to pass the normal discovery and
-    # country/content policy below.
-    if group_key not in QUEUE_GROUPS:
-        explicit_group = re.sub(r"[^a-z0-9]+", " ", group_key).strip()
-        curated_genres = {
-            "news": "News", "news channel": "News", "news channels": "News",
-            "sports": "Sports", "sport": "Sports",
-            "kids": "Kids", "kid": "Kids", "children": "Kids", "childrens": "Kids",
-            "documentary": "Documentary & Wildlife",
-            "documentaries": "Documentary & Wildlife",
-            "wildlife": "Documentary & Wildlife", "nature": "Documentary & Wildlife",
-            "documentary wildlife": "Documentary & Wildlife",
-            "religious": "Religious", "religion": "Religious",
-            "faith": "Religious", "devotional": "Religious",
-            "fashion tv": "Fashion TV",
-        }
-        if explicit_group in curated_genres:
-            return curated_genres[explicit_group], None, None
-
-    # Enforce regional discovery policy for non-genre rows before Backup
-    # preservation. Policy-ineligible and country-ambiguous rows stay in Review.
-    if group_key in QUEUE_GROUPS:
-        pass  # Discovery queues are filtered by the dedicated queue policy below.
-    elif country == "IN" or group in INDIAN_GROUPS:
-        prohibited = bd_policy.prohibited_channel(a, name, "IN", discovery=True)
-        if prohibited:
-            return "Review", None, None
-    elif country not in {"BD", "PK"}:
-        if country not in discovery.ISO_CODES:
-            if group_key not in QUEUE_GROUPS:
-                return "Review", None, None
-        else:
-            policy_attrs = dict(a)
-            policy_attrs["group-title"] = "International"
-            policy_attrs["tvg-country"] = country
-            eligible, policy_reason, verified_country = discovery.discovery_eligibility(
-                policy_attrs, name, allow_legacy_group=True
-            )
-            original_genre = re.sub(r"[^a-z0-9]+", " ", group_key).strip()
-            prohibited_group = original_genre in {
-                "news", "news channel", "news channels", "sport", "sports",
-                "kid", "kids", "children", "childrens", "religious", "religion",
-                "faith", "devotional", "documentary", "documentaries",
-                "wildlife", "nature", "documentary wildlife", "fashion tv",
-            }
-            if prohibited_group or eligible is None or verified_country != country:
-                return "Review", None, None
-
-    # New discoveries and alternate streams are always held for manual checking.
+    # Country policy precedes genre grouping: Bangladesh/Pakistan are unrestricted;
+    # India has its own exclusions; every other country is Movies/Music only.
     if group_key in QUEUE_GROUPS:
         queue_attrs = dict(a)
         queue_attrs["group-title"] = "New Backups" if group_key in {"new backup", "new backups"} else "New Channels"
         target, reason, code = discovery.discovery_eligibility(queue_attrs, name)
         if target is None:
-            return None, None, reason or "outside discovery policy"
+            # Invalid or country-ambiguous discovery candidates belong in Review,
+            # never Backup or a primary genre/country group.
+            return "Review", None, None
         kind = infer_kind(name, group, a)
         if code not in {"BD", "IN", "PK"} and not kind:
             return None, None, "foreign candidate is not clearly Movies/Music"
-        logo_path = local_logo_path(a.get("tvg-logo", ""))
-        if logo_path is None:
-            # A policy-eligible but unverified-logo candidate is retained for
-            # manual review, never published as a queue entry with remote art.
+        if local_logo_path(a.get("tvg-logo", "")) is None:
             return "Review", kind, None
         return ("New Backups" if group_key in {"new backup", "new backups"} else "New Channels"), kind, None
 
-    # Keep alternates in Backup during ordinary classification. The organizer
-    # opts into reclassification only after proving that no primary identity exists.
+    # Existing alternates remain Backup unless the dedicated orphan-promotion pass
+    # has proved that no primary identity exists.
     if (group_key in BACKUP_GROUPS or group_key == "not playing") and not promote_backup:
         return "Backup", infer_kind(name, group, a), None
 
-    # Thematic genres take precedence over country buckets. A channel's
-    # country never overrides an explicitly identifiable genre in this playlist.
-    # Keep these categories consistent for BD, IN, PK and every other country.
-    explicit_group = re.sub(r"[^a-z0-9]+", " ", group_key).strip()
-    if explicit_group in {"news", "news channel", "news channels"} or NEWS_RE.search(joined):
-        return "News", None, None
-    if explicit_group in {"sports", "sport"} or SPORTS_RE.search(joined):
-        return "Sports", None, None
-    if explicit_group in {"kids", "kid", "children", "childrens"} or KIDS_RE.search(joined):
-        return "Kids", None, None
-    if explicit_group in {"documentary", "documentaries", "wildlife", "nature", "documentary wildlife"} or DOC_RE.search(joined):
-        return "Documentary & Wildlife", None, None
-    if explicit_group in {"religious", "religion", "faith", "devotional"} or NON_ISLAM_RE.search(joined) or ISLAM_RE.search(joined) or discovery.RELIGIOUS_RE.search(joined):
-        return "Religious", None, None
-    if explicit_group == "fashion tv" or FASHION_RE.search(joined):
-        return "Fashion TV", None, None
-
-    # Bangladesh and Pakistan are unrestricted for non-genre channels.
     if country == "BD" or group == "Bangladesh":
-        return "Bangladesh", None, None
+        return "Bangladesh", infer_kind(name, group, a), None
+    if country == "PK" or group == "Pakistani":
+        return "Pakistani", infer_kind(name, group, a), None
 
-    # India follows the approved regional policy for non-genre channels.
     if country == "IN" or group in INDIAN_GROUPS:
-        reason = bd_policy.prohibited_channel(a, name, "IN", discovery=True)
-        if reason:
-            return "Backup", None, None
-        special = discovery.special_group(a, name)
-        if KIDS_RE.search(joined) or group == "Kids" or special == "Kids":
+        prohibited = re.compile(r"\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\b", re.I)
+        if (NEWS_RE.search(joined) or group_key == "news" or NON_ISLAM_RE.search(joined)
+                or ISLAM_RE.search(joined) or discovery.RELIGIOUS_RE.search(joined)
+                or group_key == "religious" or DOC_RE.search(joined)
+                or group_key == "documentary & wildlife"
+                or prohibited.search(joined + " " + group + " " + str(a.get("tvg-content", "")))):
+            return "Review", None, None
+        if KIDS_RE.search(joined) or group_key == "kids":
             return "Kids", None, None
-        if SPORTS_RE.search(joined) or group == "Sports" or special == "Sports":
+        if SPORTS_RE.search(joined) or group_key == "sports":
             return "Sports", None, None
-        kind_hint = infer_kind(name, group, a)
         if group == "Indian Bangla" or re.search(r"\b(?:bengali|bangla)\b", f"{a.get('tvg-language','')} {name}", re.I):
             return "Indian Bangla", None, None
+        kind_hint = infer_kind(name, group, a)
         if group == "Indian Movies" or MOVIE_RE.search(joined) or kind_hint == "movie":
             return "Indian Movies", None, None
         if group == "Indian Music" or MUSIC_RE.search(joined) or kind_hint == "music":
             return "Indian Music", None, None
         return "Indian Entertainment", None, None
 
-    # Pakistan is a regional exception and is not subject to the Movie/Music-only rule.
-    if country == "PK" or group == "Pakistani":
-        return "Pakistani", infer_kind(name, group, a), None
-
-    # Only countries other than Bangladesh, India and Pakistan are strictly Movies/Music.
-    # Run the canonical policy even for legacy rows so a News/general-entertainment
-    # label cannot pass because of a misleading tvg-content tag.
+    # Unknown country or an ineligible/ambiguous foreign genre is quarantined.
+    if country not in discovery.ISO_CODES:
+        return "Review", None, None
     policy_attrs = dict(a)
     policy_attrs["group-title"] = "International"
-    if country in discovery.ISO_CODES:
-        policy_attrs["tvg-country"] = country
+    policy_attrs["tvg-country"] = country
     target, reason, verified_country = discovery.discovery_eligibility(
         policy_attrs, name, allow_legacy_group=True
     )
-    if target is None:
-        return "Backup", None, None
+    if target is None or verified_country != country:
+        return "Review", None, None
+    if target == "Adult":
+        return "Adult", None, None
     genre = discovery.infer_genre(policy_attrs, name)
     kind = "movie" if genre == "Movies" else "music" if genre == "Music" else infer_kind(name, group, a)
-    if verified_country == "PK" or country == "PK" or group == "Pakistani":
-        return "Pakistani", kind, None
-    if kind:
-        return "__FOREIGN__", kind, None
-    return "Backup", None, None
+    if not kind:
+        return "Review", None, None
+    return "__FOREIGN__", kind, None
 
 def set_extinf(block, name, group, country, content_kind, keep_logo, is_queue=False):
     left, _ = split_info(block[0])
@@ -517,6 +448,9 @@ def main():
     identity_primary = {}
     primary_ids = {}
     for row in primary:
+        # Review is quarantine, never evidence of an established primary identity.
+        if row["group"] == "Review":
+            continue
         ident = (row["country"], row["key"])
         identity_primary.setdefault(ident, row)
         channel_id = (row["a"].get("tvg-id") or row["a"].get("channel-id") or "").strip().casefold()
@@ -567,9 +501,14 @@ def main():
         target, kind, reason = classify(
             row["a"], row["name"], row["original_group"], row["country"], promote_backup=True
         )
-        if reason or target == "Backup":
+        if reason or target in {None, "Backup", "Review"}:
             unresolved_orphans_retained += 1
-            remaining_backup_rows.append(row)
+            # A true orphan that cannot be proven eligible is quarantined, not
+            # silently retained in Backup or counted as a primary promotion.
+            row["group"] = "Review"
+            row["was_backup"] = False
+            row["promoted_orphan"] = False
+            primary.append(row)
             continue
         row["group"] = target
         row["kind"] = kind

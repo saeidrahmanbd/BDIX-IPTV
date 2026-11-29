@@ -87,7 +87,7 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
 
         organizer = (ROOT / "scripts/reorganize_international_playlist.py").read_text(encoding="utf-8")
         self.assertIn('TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "New Channels", "New Backups", "Backup"]', organizer)
-        self.assertIn('return "Backup", None, None', organizer)
+        self.assertIn('return "Backup", infer_kind(name, group, a), None', organizer)
         self.assertNotIn('target = "Backups"', organizer)
         self.assertNotIn('emit(row, "Backups"', organizer)
         self.assertIn('emit(row, "New Backups"', organizer)

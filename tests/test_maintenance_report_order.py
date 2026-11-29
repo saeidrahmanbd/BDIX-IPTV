@@ -163,7 +163,7 @@ class MaintenanceReportOrderTests(unittest.TestCase):
             "migrate_owner_requested_main_queues.py",
         ):
             self.assertNotIn(retired, workflow)
-        self.assertIn("python scripts/renumber_active_channels.py IPTV-Playlist.m3u", mutations)
+        self.assertNotIn("python scripts/renumber_active_channels.py IPTV-Playlist.m3u", mutations)
         self.assertIn("python scripts/repair_logo_asset_technical_quality.py --fix", mutations)
         self.assertIn("python scripts/maintenance_helpers.py canonicalize-extinf", mutations)
         policy = (ROOT / "docs" / "PLAYLIST-AUTOMATION-POLICY.md").read_text(encoding="utf-8")

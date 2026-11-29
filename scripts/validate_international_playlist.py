@@ -70,11 +70,43 @@ def foreign_movie_music_error(a, name, country_code):
     return ""
 
 
-GENRE_GROUPS_WITH_FOREIGN_RESTRICTIONS = set()
-
+GENRE_GROUPS_WITH_FOREIGN_RESTRICTIONS = {"news","religious","documentary & wildlife","fashion tv","kids","sports"}
 
 def genre_group_policy_error(a, name, group):
-    """Genre groups are country-independent; validate classification, not nationality."""
+    """Enforce the same country-specific policy used by discovery and recovery."""
+    key=(group or "").strip().casefold()
+    if key in {"backup","review","new channels","new backups","new backup","adult","test"}:
+        return ""
+    fixed_country = {
+        "bangladesh":"BD", "pakistani":"PK", "indian bangla":"IN",
+        "indian movies":"IN", "indian music":"IN", "indian entertainment":"IN",
+    }
+    dynamic_country = {
+        discovery.country_group(code).casefold(): code
+        for code in discovery.ISO_CODES if code not in {"BD", "IN", "PK"} and discovery.country_group(code)
+    }
+    code=fixed_country.get(key) or dynamic_country.get(key) or discovery.country_code(a)
+    if code=="ZZ":
+        return "country is unknown; keep ambiguous entry in Review"
+    policy_attrs=dict(a)
+    policy_attrs["group-title"]="International"
+    policy_attrs["tvg-country"]=code
+    policy_target, policy_reason, _ = discovery.policy(policy_attrs,name,allow_legacy_group=True)
+    text_blob=" ".join((name,a.get("tvg-name",""),a.get("tvg-id",""),a.get("channel-id",""),a.get("tvg-content",""),group or ""))
+    indian_forbidden=re.compile(r"\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\b",re.I)
+    if code=="IN":
+        if key in {"news","religious"} or policy_target in {"News","Religious"} or discovery.NEWS_NAME_RE.search(text_blob) or discovery.NEWS_BRAND_RE.search(text_blob) or discovery.RELIGIOUS_RE.search(text_blob) or discovery.ISLAMIC_RE.search(text_blob):
+            return "India excludes News and all Religious channels, including Islamic"
+        if key=="documentary & wildlife" or policy_target=="Documentary & Wildlife" or indian_forbidden.search(text_blob):
+            return "India excludes Educational/Knowledge, Business/Finance and Farming"
+        return ""
+    if code in {"BD","PK"}:
+        return ""
+    if policy_target not in {"International Movies","International Music"}:
+        return "countries other than Bangladesh, India and Pakistan are Movies/Music only"
+    genre=discovery.infer_genre(policy_attrs,name)
+    if genre not in {"Movies","Music"}:
+        return "countries other than Bangladesh, India and Pakistan are Movies/Music only"
     return ""
 
 
@@ -130,10 +162,7 @@ def main():
         code = country_group_labels.get(group_key)
         if code is None:
             code = discovery.country_code(a)
-        if group_key == "fashion tv":
-            if not discovery.FASHION_RE.search(name):
-                raise SystemExit(f"Invalid Fashion TV exception entry: {name!r}.")
-        elif group_key in country_group_labels or group_key == "pakistani":
+        if group_key in country_group_labels or group_key == "pakistani":
             # Dedicated country labels are checked against the country-specific policy;
             # Bangladesh, India and Pakistan are exempt from the general Movies/Music-only rule.
             code = country_group_labels.get(group_key, "PK")

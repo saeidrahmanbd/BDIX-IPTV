@@ -19,6 +19,8 @@ on:
       - 'scripts/stream_url_identity.py'
       - 'config/discovery-retired-endpoints.json'
       - 'scripts/discovery_schedule_guard.py'
+      - 'scripts/protect_main_playlist.py'
+      - 'tests/test_main_playlist_protection.py'
       - 'scripts/country_verification.py'
       - 'scripts/discover_bd_in_new_queues.py'
       - 'tests/test_channel_discovery_policy.py'
@@ -78,7 +80,9 @@ jobs:
       # Manual retry commits use [manual-new-channel-discovery] so the daily guard can
       # authorize one controlled recovery after an earlier same-day attempt completes.
       - name: Snapshot playlist before discovery
-        run: cp IPTV-Playlist.m3u /tmp/IPTV-Playlist.before.m3u
+        run: |
+          cp IPTV-Playlist.m3u /tmp/IPTV-Playlist.before.m3u
+          python scripts/protect_main_playlist.py snapshot IPTV-Playlist.m3u /tmp/iptv-owner-protection.json
       - name: Test channel discovery policy
         run: python -m unittest discover -s tests -p 'test_channel_discovery_policy.py'
       - name: Test country metadata is advisory
@@ -100,6 +104,8 @@ jobs:
       - name: Record final discovery validation
         if: always()
         run: python scripts/validate_discovery_run.py finalize IPTV-Playlist.m3u reports/iptv-channel-discovery.md /tmp/IPTV-Playlist.before.m3u iptv
+      - name: Verify owner-curated rows before publishing discovery queues
+        run: python scripts/protect_main_playlist.py verify IPTV-Playlist.m3u /tmp/iptv-owner-protection.json
       - name: Commit discovery queue additions only
         shell: bash
         run: |

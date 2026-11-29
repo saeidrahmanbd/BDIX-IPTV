@@ -8,21 +8,22 @@ from discover_bd_in_new_queues import parse as parse_bd_playlist
 
 
 class DiscoveryRunValidationTests(unittest.TestCase):
-    def test_fashion_tv_is_global_exception_but_not_generic_fashion_named_channels(self):
+    def test_fashion_tv_obeys_country_specific_policy(self):
         import discover_international_channels as discovery
 
         target, reason, code = discovery.discovery_eligibility(
-            {"tvg-id": "fashiontv.ru", "tvg-country": "RU"},
+            {"tvg-id": "fashiontv.ru", "tvg-country": "RU", "group-title": "Fashion"},
             "FashionTV Russia",
-        )
-        self.assertEqual((target, reason, code), ("Fashion TV", None, "RU"))
-
-        target, reason, code = discovery.discovery_eligibility(
-            {"tvg-id": "genericfashion.us", "tvg-country": "US"},
-            "Generic Fashion Channel",
         )
         self.assertIsNone(target)
         self.assertTrue(reason)
+        self.assertEqual(code, "RU")
+
+        target, reason, code = discovery.discovery_eligibility(
+            {"tvg-id": "fashiontv.in", "tvg-country": "IN", "group-title": "Fashion"},
+            "FashionTV India",
+        )
+        self.assertEqual((target, reason, code), ("Indian Entertainment", None, "IN"))
 
     def test_discovery_report_timestamps_use_bangladesh_offset(self):
         self.assertTrue(now().endswith("+06:00"))
@@ -875,27 +876,19 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("- Geography/content policy issues: 0", final_report)
 
 
-    def test_international_final_validation_accepts_fashion_tv_exception(self):
+    def test_international_final_validation_rejects_foreign_fashion_tv(self):
         import json
         import os
         import tempfile
         import validate_discovery_run as validation
-
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             playlist = root / "International-Playlist.m3u"
             baseline = root / "baseline.m3u"
             report = root / "report.md"
             registry = ["Fashion TV", "Review", "New Channels", "New Backups", "Backup"]
-            row = (
-                '#EXTINF:-1 tvg-id="FashionTV.fr" tvg-name="Fashion TV" tvg-country="FR" '
-                'group-title="Fashion TV",Fashion TV\n'
-                'https://example.org/fashion-tv.m3u8\n'
-            )
-            playlist.write_text(
-                "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n" + row,
-                encoding="utf-8",
-            )
+            row = ('#EXTINF:-1 tvg-id="FashionTV.fr" tvg-name="Fashion TV" tvg-country="FR" group-title="Fashion TV",Fashion TV\nhttps://example.org/fashion-tv.m3u8\n')
+            playlist.write_text("#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n" + row, encoding="utf-8")
             baseline.write_text("#EXTM3U\n", encoding="utf-8")
             report.write_text("# Report\n", encoding="utf-8")
             previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
@@ -903,11 +896,11 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             try:
                 validation.final_mode(str(playlist), str(report), str(baseline), "international")
             finally:
-                if previous is None:
-                    os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
-                else:
-                    os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
-            self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
+                if previous is None: os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
+                else: os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
+            report_text = report.read_text(encoding="utf-8")
+            self.assertIn("- Validation status: FAIL", report_text)
+            self.assertIn("Fashion TV", report_text)
 
     def test_international_final_validation_accepts_adult_group_exception(self):
         import json

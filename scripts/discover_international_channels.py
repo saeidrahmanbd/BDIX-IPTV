@@ -138,8 +138,6 @@ def policy(a,name,allow_legacy_group=False):
   return "Sports",None,code
  if DOC_NAME_RE.search(text) or any(x in group_parts for x in {"documentary","documentaries","wildlife","nature"}):
   return "Documentary & Wildlife",None,code
- if FASHION_RE.search(text):
-  return "Fashion TV",None,code
 
  if code=="BD":
   return "Bangladesh",None,code
@@ -193,33 +191,38 @@ def is_adult_channel(a,name):
  return group in {'adult','xxx','adultentertainment','erotic','porn'} or content in {'adult','xxx','porn','erotic','adultentertainment'} or bool(adult_names.search(text))
 
 def discovery_eligibility(a,name,allow_legacy_group=False):
- code=country_code(a)
- # Fashion TV is an explicit global exception, not a Movies/Music genre.
- if FASHION_RE.search(f'{name} {a.get("tvg-name","")}'):
-  return 'Fashion TV',None,code
- if is_adult_channel(a,name):
-  if BAD_NAME_RE.search(name): return None,'test/VOD/non-TV name',code
-  return 'Adult',None,code
- target, reason, code = policy(a,name,allow_legacy_group=allow_legacy_group)
- if target is None: return None,reason,code
- if target in {'News','Religious','Kids','Sports','Documentary & Wildlife','Fashion TV'}:
-  label='news' if target=='News' else target.casefold()
-  return None,f'{label} is outside the worldwide Movie/Music-only discovery policy',code
- candidate_text=' '.join((name,a.get('tvg-name',''),a.get('tvg-id',''),a.get('channel-id','')))
- if re.search(r'\b(?:adult|xxx|porn|erotic|redlight|playboy|penthouse|hustler|brazzers|dorcel)\b',candidate_text,re.I):
-  return None,'adult is outside the worldwide Movie/Music-only discovery policy',code
- group_text=(a.get('group-title') or '').strip()
- group_key=norm(group_text)
- if group_text and group_key not in INTERNAL_QUEUE_GROUPS and not (allow_legacy_group and group_key=='international'):
-  group_parts=[norm(part) for part in re.split(r'[;,|/]+',group_text) if part.strip()]
-  if any(part not in MOVIE_CATEGORY_PARTS and part not in MUSIC_CATEGORY_PARTS for part in group_parts):
-   return None,'source category is not Movies or Music',code
- genre=infer_genre(a,name)
- if genre not in {'Movies','Music'}: return None,'channel is not clearly Movies or Music',code
- if code=='BD': return 'Bangladesh',None,code
- if code=='PK': return 'Pakistani',None,code
- if code=='IN': return ('Indian Movies' if genre=='Movies' else 'Indian Music'),None,code
- return ('International Movies' if genre=='Movies' else 'International Music'),None,code
+  """Apply the owner's country-specific policy to new International candidates."""
+  code=country_code(a)
+  if is_adult_channel(a,name):
+   return ("Adult",None,code) if not BAD_NAME_RE.search(name) else (None,"test/VOD/non-TV name",code)
+  base,reason,code=policy(a,name,allow_legacy_group=allow_legacy_group)
+  if base is None:
+   return None,reason,code
+  text_blob=" ".join((name,a.get("tvg-name",""),a.get("tvg-id",""),a.get("channel-id",""),a.get("group-title",""),a.get("tvg-content","")))
+  if code=="BD":
+   return "Bangladesh",None,code
+  if code=="PK":
+   return "Pakistani",None,code
+  if code not in ISO_CODES:
+   return None,"country is unknown or ambiguous",code
+  if code=="IN":
+   prohibited_india=re.compile(r"\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\b",re.I)
+   if base in {"News","Religious","Documentary & Wildlife"} or prohibited_india.search(text_blob):
+    return None,"Indian News/Religious/Educational/Knowledge/Business/Finance/Farming is prohibited",code
+   if base in {"Kids","Sports"}:
+    return base,None,code
+   if base in {"Indian Bangla","Indian Movies","Indian Music","Indian Entertainment"}:
+    return base,None,code
+   genre=infer_genre(a,name)
+   if genre=="Movies": return "Indian Movies",None,code
+   if genre=="Music": return "Indian Music",None,code
+   return "Indian Entertainment",None,code
+  if base not in {"International Movies","International Music"}:
+   return None,(reason or "only Movies/Music are eligible outside Bangladesh, India and Pakistan"),code
+  genre=infer_genre(a,name)
+  if genre not in {"Movies","Music"}:
+   return None,"channel is not clearly Movies or Music",code
+  return base,None,code
 def safe_url(url):
  """Reject credential-bearing streams and proxy/worker relay endpoints."""
  try:
@@ -331,7 +334,7 @@ def queue_policy(a,name):
  genre=infer_genre(a,name)
  if base is None:
   return None,reason,code,genre
- if base not in {"Adult", "Fashion TV"} and code not in {"BD","IN","PK"} and not genre:
+ if base != "Adult" and code not in {"BD","IN","PK"} and not genre:
   return None,"channel is not clearly Movies or Music",code,genre
  return base,None,code,genre
 def special_group(a,name):
@@ -407,15 +410,19 @@ def primary_target(base,code,country_groups):
  if code in country_groups and country_group(code):return country_group(code)
  return "International"
 def existing_international_target(a,name,country_groups):
- # Revalidate legacy catch-all rows. Bangladesh, India and Pakistan retain
- # their country-specific genre rules; Pakistan still needs five primary identities
- # before it receives the dedicated Pakistani group. Other countries are Movie/Music only.
- policy_a=dict(a); policy_a["group-title"]="International"
- base,reason,code=policy(policy_a,name,allow_legacy_group=True)
- genre=infer_genre(policy_a,name)
- if base is None or (code not in {"BD","IN","PK"} and not genre):
-  return None,reason or "entry is not confidently classifiable under country policy",genre
- return primary_target(base,code,country_groups),None,genre
+  """Return a policy-eligible primary target; ineligible/ambiguous rows stay Review."""
+  policy_a=dict(a)
+  policy_a["group-title"]="International"
+  target,reason,code=discovery_eligibility(policy_a,name,allow_legacy_group=True)
+  if target is None:
+   return None,reason or "entry is not eligible under country-specific policy",infer_genre(policy_a,name)
+  if target=="Adult":
+   return "Adult",None,"Adult"
+  if code=="BD": return "Bangladesh",None,infer_genre(policy_a,name)
+  if code=="PK":
+   return ("Pakistani" if code in country_groups else "International"),None,infer_genre(policy_a,name)
+  if code=="IN": return target,None,infer_genre(policy_a,name)
+  return primary_target(target,code,country_groups),None,infer_genre(policy_a,name)
 def existing_primary_index(blocks):
  """Index established identities and discovery queues, but not quarantined Review rows.
 
@@ -468,7 +475,7 @@ def main():
   if base is None:rejected[reason]+=1; continue
   seen.add(stream_url_key(url)); seen_endpoint_families.add(endpoint_family); candidates.append((a,name,url,norm(name),base,code))
  country_groups=qualified_country_groups(country_primary_ids)
- additions=[]; new_rows=[]; adult_rows=[]; fashion_rows=[]; backup_rows=[]; per_group=Counter(); per_country=Counter(); added_primary_ids=defaultdict(set); planned={k:list(v) for k,v in existing_primary.items()}
+ additions=[]; new_rows=[]; adult_rows=[]; backup_rows=[]; per_group=Counter(); per_country=Counter(); added_primary_ids=defaultdict(set); planned={k:list(v) for k,v in existing_primary.items()}
  for a,name,url,key,base,code in candidates:
   if not key:continue
   is_backup=key in planned
@@ -476,8 +483,8 @@ def main():
    if len(backup_rows)>=MAX_NEW_BACKUPS:continue
    target="New Backups"; canonical=planned[key][0]; cname=canonical.get("tvg-name",name).strip(); ccode=country_code(canonical)
   else:
-   if len(new_rows)+len(adult_rows)+len(fashion_rows)>=MAX_NEW_CHANNELS:continue
-   target=base if base in {"Adult", "Fashion TV"} else "New Channels"
+   if len(new_rows)+len(adult_rows)>=MAX_NEW_CHANNELS:continue
+   target="Adult" if base == "Adult" else "New Channels"
    if target=="New Channels" and code in ISO_CODES and code not in {"BD","IN","PK"}:
     if per_country[code]>=MAX_NEW_PER_GROUP:continue
     per_country[code]+=1
@@ -492,8 +499,6 @@ def main():
    if target=="Adult":
     adult_rows.append((cname,target,ccode,url))
     per_group[target]+=1
-   elif target=="Fashion TV":
-    fashion_rows.append((cname,target,ccode,url))
     per_group[target]+=1
    else:
     new_rows.append((cname,target,ccode,url))
@@ -515,51 +520,48 @@ def main():
    normalized.append(b)
    continue
   elif not is_new and FASHION_RE.search(name) and old_key not in {"backup","backups","new backup","new backups"}:
-   group="Fashion TV"
+   target,reason,code=discovery_eligibility(a,name,allow_legacy_group=True)
+   group=target or "Review"
+   migrated.append((name,old,group))
   elif old_key in {"new backup","new backups"} and not is_new:
    policy_a=dict(a); policy_a["group-title"]="New Backups"
    base,reason,policy_code,genre=queue_policy(policy_a,name)
-   if base is None:
-    filtered_existing.append((name,old,reason or "entry is not confidently classifiable under country policy"))
-    continue
-   if not safe_url(url_of(b)):
-    filtered_existing.append((name,old,"unsafe or tokenized URL"))
-    continue
-   queue_logo=localize_existing_logo(a,name) or localize_existing_logo(canonical,cname)
-   if queue_logo:
-    b[0]=set_attr(b[0],"tvg-logo",queue_logo)
+   if base is None or not safe_url(url_of(b)):
+    group="Review"
+    migrated.append((name,old,"Review"))
    else:
-    b[0]=re.sub(r'\s+tvg-logo="[^"]*"', "", b[0], count=1)
-   group="New Backups"
+    queue_logo=localize_existing_logo(a,name)
+    if queue_logo:
+     b[0]=set_attr(b[0],"tvg-logo",queue_logo)
+    else:
+     b[0]=re.sub(r"\s+tvg-logo=\"[^\"]*\"", "", b[0], count=1)
+    group="New Backups"
   elif old_key=="new channels" and not is_new:
    policy_a=dict(a); policy_a["group-title"]="New Channels"
    base,reason,policy_code,genre=queue_policy(policy_a,name)
-   if base is None:
-    filtered_existing.append((name,old,reason or "entry is not confidently classifiable under country policy"))
-    continue
-   if not safe_url(url_of(b)):
-    filtered_existing.append((name,old,"unsafe or tokenized URL"))
-    continue
-   queue_logo=localize_existing_logo(a,name)
-   if queue_logo:
-    b[0]=set_attr(b[0],"tvg-logo",queue_logo)
+   if base is None or not safe_url(url_of(b)):
+    group="Review"
+    migrated.append((name,old,"Review"))
    else:
-    b[0]=re.sub(r'\s+tvg-logo="[^"]*"', "", b[0], count=1)
-   group="New Channels"
+    queue_logo=localize_existing_logo(a,name)
+    if queue_logo:
+     b[0]=set_attr(b[0],"tvg-logo",queue_logo)
+    else:
+     b[0]=re.sub(r"\s+tvg-logo=\"[^\"]*\"", "", b[0], count=1)
+    group="New Channels"
   elif old_key=="international" and not is_new:
    group,reason,genre=existing_international_target(a,name,country_groups)
    if group is None:
-    # Keep non-compliant legacy streams out of active foreign groups without
-    # silently destroying them; place them in the non-primary Backup group.
-    group="Backup"
-    migrated.append((name,old,"Backup"))
+    group="Review"
+    migrated.append((name,old,"Review"))
   elif is_new:
    policy_a=dict(a); policy_a["group-title"]="New Backups" if old_key in {"new backup","new backups"} else "New Channels"
    base,reason,policy_code,genre=queue_policy(policy_a,name)
    if base is None or not safe_url(url_of(b)):
-    filtered_existing.append((name,old,reason or "unsafe or ineligible discovery candidate"))
-    continue
-   group=("New Backups" if old_key in {"new backup","new backups"} else (base if base in {"Adult", "Fashion TV"} else "New Channels"))
+    group="Review"
+    migrated.append((name,old,"Review"))
+   else:
+    group=("New Backups" if old_key in {"new backup","new backups"} else ("Adult" if base == "Adult" else "New Channels"))
   else:
    # Preserve unrelated existing entries. Remove only the two exact false
    # positives from earlier discovery runs; do not broadly reclassify
@@ -624,7 +626,7 @@ def main():
  new_rows=[(n,final_group_by_identity.get((norm(n),c or ""),final_group_by_name.get(norm(n),g)),c,u) for n,g,c,u in new_rows]
  REPORT.parent.mkdir(parents=True,exist_ok=True); report=["# International Channel Discovery","",f"- Last scan: {datetime.now(BD_TZ).isoformat(timespec='seconds')} (Asia/Dhaka)",f"- Source: `{SOURCE_URL}`",f"- Source records parsed: {len(source)}",f"- Existing playlist records: {len(existing)}",
   f"- Existing logo references localized/repaired: {logo_refs_repaired}",
-  f"- Existing logo references removed because no safe local asset was available: {logo_refs_removed}",f"- Exact source URLs already in playlist: {exact_existing}",f"- Duplicate URLs within source feed: {exact_source_duplicates}",f"- New eligible source records after URL/policy filtering: {len(candidates)}",f"- Adult channels discovered directly into Adult: {len(adult_rows)}",f"- Fashion TV channels discovered directly into Fashion TV: {len(fashion_rows)}",f"- Country threshold: {COUNTRY_THRESHOLD} unique primary identities for every country except Bangladesh and India, including Pakistan.","- New discoveries from every country, including Bangladesh, India and Pakistan, may be dedicated Movies or Music channels or Adult channels. Adult channels are placed directly in Adult, not New Channels. News, religious, kids, sports, documentary and general entertainment remain excluded. Fashion TV is also an explicit allowed exception.","- Pakistan uses the Pakistani group only after five unique primary channel identities; below five, eligible Pakistani channels remain in International.","Eligible Movies/Music primary discoveries are staged in New Channels; new Adult and Fashion TV primaries are routed directly to their dedicated groups. Verified alternatives for represented identities are staged in New Backups. Inconclusive new special primaries and alternatives are held in Review; missing authentic logos are left blank rather than invented.","- Only discovery queues are filtered. Eligible orphan Backup rows with no matching primary identity are migrated into their primary group before the five-channel threshold is evaluated; valid alternate streams remain in Backup.","- The workflow probes newly discovered and queued stream URLs; inconclusive candidates remain in review queues for manual checking, and only definitively dead streams are removed.",f"- New Channels staged for manual review: {len(new_rows)}",f"- New Backups staged for manual review: {len(backup_rows)}",f"- Category migrations: {len(migrated)}",f"- Existing discovery-queue entries removed: {len(filtered_existing)}","","## New primary channels",""]
- report += [f"- **{n}** — {g} — {c} — {u}" for n,g,c,u in new_rows]; report += ["","## Adult channels added directly to Adult",""]+[f"- **{n}** — {c} — {u}" for n,_,c,u in adult_rows]; report += ["","## Fashion TV channels added directly to Fashion TV",""]+[f"- **{n}** — {c} — {u}" for n,_,c,u in fashion_rows]; report += ["","## Backup alternates",""]+[f"- **{n}** — {c} — {u}" for n,c,u in backup_rows]; report += ["","## Country Migrations",""]+[f"- **{n}**: `{old}` → `{new}`" for n,old,new in migrated]; report += ["","## Existing discovery-queue entries removed",""]+[f"- **{n}** — `{g}` — {reason}" for n,g,reason in filtered_existing]; report += ["","## Rejections",""]+[f"- {k}: {v}" for k,v in sorted(rejected.items())]; REPORT.write_text("\n".join(report)+"\n",encoding="utf-8")
+  f"- Existing logo references removed because no safe local asset was available: {logo_refs_removed}",f"- Exact source URLs already in playlist: {exact_existing}",f"- Duplicate URLs within source feed: {exact_source_duplicates}",f"- New eligible source records after URL/policy filtering: {len(candidates)}",f"- Adult channels discovered directly into Adult: {len(adult_rows)}",f"- Country threshold: {COUNTRY_THRESHOLD} unique primary identities for every country except Bangladesh and India, including Pakistan.","- Bangladesh and Pakistan accept all genres. India excludes News, all Religious, Educational/Knowledge, Business/Finance and Farming while allowing Kids and Sports. Other countries are Movies/Music only. Protected Adult entries remain in Adult; unknown or ineligible identities are quarantined in Review.","- Pakistan uses the Pakistani group only after five unique primary channel identities; below five, eligible Pakistani channels remain in International.","Eligible new candidates are staged in New Channels/New Backups for manual review. Ineligible or country-ambiguous candidates remain in Review. Protected Adult entries remain in Adult; missing authentic logos are left blank rather than invented.","- Only discovery queues are filtered. Eligible orphan Backup rows with no matching primary identity are migrated into their primary group before the five-channel threshold is evaluated; valid alternate streams remain in Backup.","- The workflow probes newly discovered and queued stream URLs; inconclusive candidates remain in review queues for manual checking, and only definitively dead streams are removed.",f"- New Channels staged for manual review: {len(new_rows)}",f"- New Backups staged for manual review: {len(backup_rows)}",f"- Category migrations: {len(migrated)}",f"- Existing discovery-queue entries removed: {len(filtered_existing)}","","## New primary channels",""]
+ report += [f"- **{n}** — {g} — {c} — {u}" for n,g,c,u in new_rows]; report += ["","## Adult channels added directly to Adult",""]+[f"- **{n}** — {c} — {u}" for n,_,c,u in adult_rows]; report += ["","## Backup alternates",""]+[f"- **{n}** — {c} — {u}" for n,c,u in backup_rows]; report += ["","## Country Migrations",""]+[f"- **{n}**: `{old}` → `{new}`" for n,old,new in migrated]; report += ["","## Existing discovery-queue entries removed",""]+[f"- **{n}** — `{g}` — {reason}" for n,g,reason in filtered_existing]; report += ["","## Rejections",""]+[f"- {k}: {v}" for k,v in sorted(rejected.items())]; REPORT.write_text("\n".join(report)+"\n",encoding="utf-8")
  print(f"International discovery complete: new={len(new_rows)} adult={len(adult_rows)} new_backup={len(backup_rows)} migrations={len(migrated)} qualifying_country_groups={len(country_groups)}")
 if __name__=="__main__":raise SystemExit(main())
