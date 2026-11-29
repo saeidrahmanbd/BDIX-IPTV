@@ -161,6 +161,13 @@ def build_section(channels):
                 'style="padding:12px;">'
                 f'<img src="{safe_url}" alt="{name} channel logo" width="128"></td>'
             )
+        remaining = max(0, total - len(featured))
+        if remaining:
+            lines.append(
+                '<td align="center" valign="middle" bgcolor="#171b24" width="16.66%">'
+                f'<strong><span style="color:#ffffff">+{remaining}</span></strong><br>'
+                '<span style="color:#ffffff">more channels</span></td>'
+            )
         lines.extend(["</tr></table>", ""])
     lines.extend([
         "[Browse the complete main playlist](IPTV-Playlist.m3u) · [Browse all channel artwork](logos/)",
