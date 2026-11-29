@@ -239,7 +239,7 @@ jobs:
             python scripts/repair_logo_asset_technical_quality.py --fix --max-dimension 1024 --max-bytes 153600
             python scripts/verify_international_protected.py verify
             # Validate International metadata only after all final mutations.
-            python scripts/validate_international_playlist.py
+            python scripts/validate_international_playlist.py --metadata-only
           }
           for attempt in 1 2 3; do
             git fetch origin main
