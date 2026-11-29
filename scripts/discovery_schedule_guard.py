@@ -336,13 +336,14 @@ def should_current_run_execute(
         ]
         return not prior_scheduled
 
+    owner_check = watchdog_run_blocks_retry if workflow_file == "epg-refresh.yml" else run_blocks_retry
     # EPG has a fixed 06:10 Asia/Dhaka daily refresh, after playlist maintenance.
     # Same-day runs are deduplicated by their input revision.
     if workflow_file == "epg-refresh.yml":
         successful_scheduled = [
             run for run in others
             if str(run.get("event") or "").casefold() == "schedule"
-            and run_blocks_retry(run, client, workflow_file)
+            and owner_check(run, client, workflow_file)
             and same_epg_input_revision(run, current)
         ]
         if successful_scheduled:
@@ -364,7 +365,6 @@ def should_current_run_execute(
         if earlier_scheduled_active:
             return False
 
-    owner_check = watchdog_run_blocks_retry if workflow_file == "epg-refresh.yml" else run_blocks_retry
     successful_others = [
         run for run in others
         if str(run.get("status") or "").casefold() == "completed"
