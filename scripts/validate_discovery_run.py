@@ -732,7 +732,7 @@ def final_mode(playlist, report, baseline, mode):
     ]
     if wrong_queue:
         errors.append(
-            "new International candidates must remain in New Channels/New Backups, an identified Fashion TV/Adult group, or an approved Review hold: "
+            "new International candidates must remain in New Channels/New Backups, the protected Adult group, or an approved Review hold: "
             + ", ".join(wrong_queue[:20])
         )
 
