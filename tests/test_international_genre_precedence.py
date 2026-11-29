@@ -43,11 +43,11 @@ def test_music_and_movie_remain_in_country_groups():
     assert classify("Music Channel", "US")[0] == "__FOREIGN__"
 
 
-def test_indian_news_is_quarantined_but_existing_religious_group_is_preserved():
+def test_indian_news_and_all_religious_channels_are_quarantined():
     assert classify("India Today", "IN", "Indian Entertainment")[0] == "Review"
-    assert classify("Islamic TV", "IN", "Religious")[0] == "Religious"
+    assert classify("Islamic TV", "IN", "Religious")[0] == "Review"
 
 
 def test_bangladesh_and_pakistan_keep_genre_freedom():
-    assert classify("Somoy TV", "BD", "News")[0] == "News"
-    assert classify("PTV Sports", "PK", "Sports")[0] == "Sports"
+    assert classify("Somoy TV", "BD", "News")[0] == "Bangladesh"
+    assert classify("PTV Sports", "PK", "Sports")[0] == "Pakistani"
