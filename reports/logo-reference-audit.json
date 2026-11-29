@@ -1044,6 +1044,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/ajzsbi.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/al-iraqia-sport-71c10ac19a.png": [
@@ -11402,7 +11403,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ayush-next-communication-network-f7c7f33323dd3095ae15.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/ayush-tv.png": [
       "International-Playlist.m3u",
@@ -14090,7 +14092,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/etv-telugu.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/eu-music-1080p-bd9e22bbe8.png": [
       "International-Playlist.m3u",
@@ -17720,6 +17723,7 @@
     ],
     "logos/parvasi-tv-a9eb84467672ed676df8.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/pasand-tv.png": [
@@ -22417,7 +22421,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-telugu.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-thirai-7ca309bb44820a2b7a4b.png": [
       "International-Playlist.m3u",
@@ -23391,7 +23396,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ayush-next-communication-network-f7c7f33323dd3095ae15.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/ayush-tv.png": [
       "International-Playlist.m3u",
@@ -26080,7 +26086,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/etv-telugu.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/eu-music-1080p-bd9e22bbe8.png": [
       "International-Playlist.m3u",
@@ -29711,6 +29718,7 @@
     ],
     "logos/parvasi-tv-a9eb84467672ed676df8.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/pasand-tv.png": [
@@ -34413,7 +34421,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-telugu.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-thirai-7ca309bb44820a2b7a4b.png": [
       "International-Playlist.m3u",
