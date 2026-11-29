@@ -1,60 +1,25 @@
-# IPTV Playlist Logo Repair Results
+# IPTV Playlist Logo Repair Results — Current Status
 
-Run time: **2026-11-29 14:46 UTC**  
-Repository-first local logo search completed before external lookup.  
-IPTV-org data: loaded  
-Historical mapping index: loaded 336 historical name mappings
+Generated: **2026-11-29T14:52:25+00:00**
+Source playlist SHA-256: **8f7f36f48818cd6f7607b3d13647a12e46081c4e55730950057892d124ef8ec5**
 
-## Results by playlist
+This is the current logo status. The 2026-10-17 repair history is preserved separately in `reports/playlist-logo-repair-history-2026-10-17.md`.
 
-| Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 1379 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
-| International-Playlist.m3u | 3330 | 0 | 9 | 15 | 364 | 372 | 0 | 0 | 24 |
+## Current results
 
-## Repair log
+| Metric | Current |
+|---|---:|
+| Playlist entries | **1379** |
+| Officially verified | **0** |
+| Third-party verified | **23** |
+| Generated fallback | **2** |
+| Needs review | **1354** |
+| Missing logo references | **5** |
+| External/non-repository logo references | **0** |
 
-| Playlist | Line | Channel | Previous logo | Replacement | Source | Attribution | Result |
-|---|---:|---|---|---|---|---|---|
-| IPTV-Playlist.m3u | 1312 | Eliminatorias CONCACAF | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1314 | Eliminatorias CONCACAF | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1316 | Eliminatorias CONCACAF | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1500 | Sky Sport LaLiga | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1504 | Sky Sports GT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 813 | cine.box | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 1043 | DanceTV Algorhythm | (missing) | (none) | Official DanceTV channel artwork URL, corroborated by the broadcaster's public stream listing |  | Download/validation failed: HTTP Error 404: Not Found |
-| International-Playlist.m3u | 1043 | DanceTV Algorhythm | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 1081 | Persiana Vibe | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 1667 | Tarab | (missing) | (none) | Exact external logo asset |  | Download/validation failed: HTTP Error 403: Forbidden |
-| International-Playlist.m3u | 1667 | Tarab | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 2223 | Asia Flix TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 2229 | Bigscreen TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 2381 | Sine Plus | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 2767 | Chikitoonz | (missing) | (none) | IPTV-org exact ID: Chikitoonz.pe |  | Download/validation failed: HTTP Error 404: Not Found |
-| International-Playlist.m3u | 2767 | Chikitoonz | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 3003 | Al Sunnah TV | (missing) | (none) | Exact external logo asset |  | Download/validation failed: source response is not a valid supported image |
-| International-Playlist.m3u | 3003 | Al Sunnah TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 4195 | Abdulmajeed Abdullah | (missing) | (none) | IPTV-org exact ID: AbdulmajeedAbdullah.sa |  | Download/validation failed: HTTP Error 403: Forbidden |
-| International-Playlist.m3u | 4195 | Abdulmajeed Abdullah | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 4343 | Bangla Jago TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 4447 | Cedros TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 4499 | Cinema | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 4569 | DanceTV EDM Mainstage | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 4571 | DanceTV Minimal Tech | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 4913 | Gopal Bhar TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 4973 | Id Investigation Discovery | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 5301 | NewFlix | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 5307 | Nick Jr East | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 5361 | Persiana Latino | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 5803 | Trace Gospel Nigeria and East Africa | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 5805 | Trace Gospel Southern Africa | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 5847 | Travel Channel East | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 5867 | TV 21 International | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+## Policy
 
-## Quality rule
-
-- Exact, clean local assets are searched first; then curated, source-attributed external logo URLs are downloaded and validated.
-- If no exact authentic asset is available, leave the logo unresolved for manual verification; never generate substitute artwork.
-- Contaminated, mismatched, placeholder, generic, and generated-fallback assets are never assigned to tvg-logo.
-- Nvision-branded filenames are prohibited in all maintained playlists.
-- Original playlist entries, channel metadata, categories, and stream URLs are preserved.
+- Exact clean local assets are preferred over external references.
+- Generated fallback artwork is explicitly non-official and remains distinguishable from broadcaster branding.
+- Logo integrity and logo authenticity are separate checks: a readable image is not automatically an authentic broadcaster logo.
+- Playlist stream URLs are never deleted or reclassified by logo repair.

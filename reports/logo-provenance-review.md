@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-11-29T14:35:07+00:00**
+Generated: **2026-11-29T14:52:25+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **cf46c3fec4e9bb7a5bbbf2cd71bacac5b68a2f832cc7a8813ee818b35f9fecc2**
+- IPTV-Playlist.m3u SHA-256: **8f7f36f48818cd6f7607b3d13647a12e46081c4e55730950057892d124ef8ec5**
 - International-Playlist.m3u SHA-256: **8d35224143c712a80de8e6327c66c8e9c706dca0ea17583027333cbf98efc5ff**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 25 | 2 | 1352 |
+| IPTV-Playlist.m3u | 0 | 23 | 2 | 1354 |
 | International-Playlist.m3u | 0 | 994 | 0 | 2336 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **3688**
+- Logos needing attribution review: **3690**
 - Unofficial fallback logos: **2**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 3688 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 3690 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -81,6 +81,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | atn-bangla.png | ATN Bangla | ATNBangla.bd@SD |
 | b4u-bhojpuri.png | B4U Bhojpuri Plus | B4UBhojpuri.in@Plus |
 | b4u-bhojpuri.png | B4U Bhojpuri | B4UBhojpuri.in@SD |
+| bein-sports-xtra.png | beIN SPORTS XTRA | beINSPORTSXTRA.us |
+| bein-sports-xtra.png | beIN SPORTS XTRA en Español | custom.beinsportsxtraenespanol |
 | dangal.png | Dangal | 019de785-3a5f-738e-b2e2-f6110c5e8c09 |
 | dangal.png | Dangal | DangalTV.in@SD |
 | dbc-news.png | DBC News | DBCNews.bd |
@@ -98,9 +100,9 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | espn.png | ESPN Premium | custom.espnpremium |
 | espn.png | ESPN Premium Chile | custom.espnpremiumchile |
 | etv-comedy.png | ETV Comedy | ETVComedy.in |
-| etv-comedy.png | ETV Comedy | ETVComedy.in@HD |
+| etv-comedy.png | ETV Comedy HD | ETVComedy.in@HD |
 | etv-music.png | ETV Music | ETVMusic.in |
-| etv-music.png | ETV Music | ETVMusic.in@SD |
+| etv-music.png | ETV Music SD | ETVMusic.in@SD |
 | eurosport.png | Eurosport | Eurosport.in@HD |
 | eurosport.png | Eurosport 1 | custom.eurosport1 |
 | eurosport.png | Eurosport 1 Germany | custom.eurosport1germany |
@@ -128,8 +130,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | setanta-sports-1-eurasia.png | Setanta Sports | custom.setantasports |
 | setanta-sports-1-eurasia.png | Setanta Sports 1 | custom.setantasports1 |
 | setanta-sports-1-eurasia.png | Setanta Sports 3 | custom.setantasports3 |
-| sony-max.png | Sony Max | SonyMax.in@HD |
-| sony-max.png | Sony Max | SonyMax.in@SD |
+| sony-max.png | Sony Max HD | SonyMax.in@HD |
+| sony-max.png | Sony Max SD | SonyMax.in@SD |
 | sony-sports-ten-2.png | Sony Sports Ten 2 | SonySportsTen2.in@HD |
 | sony-sports-ten-2.png | Sony Sports Ten 2 | SonySportsTen2.in@SD |
 | sport1-d42479c518.png | Sport1 (Czech Republic) | Sport1.cz@SD |
