@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5341,
-  "all_explicitly_referenced_logo_files": 2607,
-  "runtime_referenced_logo_files": 2605,
+  "all_explicitly_referenced_logo_files": 2604,
+  "runtime_referenced_logo_files": 2602,
   "playlist_referenced_logo_files": 2558,
-  "apparently_unreferenced_by_any_text_file": 2734,
-  "apparently_unreferenced_by_runtime_sources": 2736,
+  "apparently_unreferenced_by_any_text_file": 2737,
+  "apparently_unreferenced_by_runtime_sources": 2739,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -1044,7 +1044,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/ajzsbi.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/al-iraqia-sport-71c10ac19a.png": [
@@ -11282,7 +11281,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/atn-music-360p.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/atn-news-e0442addb4.png": [
       "IPTV-Playlist.m3u",
@@ -11425,9 +11425,6 @@
     ],
     "logos/ayush-tv.png": [
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/az-cinema-1080p.png": [
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/azahares-radiovisual-multimedia-720p.png": [
@@ -15417,9 +15414,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/international/amc-united-states-1080p-geo-blocked.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/international/arydigital.png": [
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -17135,9 +17129,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/nan-tv.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/nandighosha-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -18052,6 +18043,7 @@
     ],
     "logos/powran-media-d326e8b214151a457ce1.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/pravasi-channel.png": [
@@ -23284,7 +23276,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/atn-music-360p.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/atn-news-e0442addb4.png": [
       "IPTV-Playlist.m3u",
@@ -23427,9 +23420,6 @@
     ],
     "logos/ayush-tv.png": [
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/az-cinema-1080p.png": [
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/azahares-radiovisual-multimedia-720p.png": [
@@ -27442,9 +27432,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/international/amc-united-states-1080p-geo-blocked.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/international/arydigital.png": [
       "IPTV-Playlist.m3u",
       "README.md",
@@ -29169,9 +29156,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/nan-tv.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/nandighosha-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -30093,6 +30077,7 @@
     ],
     "logos/powran-media-d326e8b214151a457ce1.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/pravasi-channel.png": [
@@ -34598,6 +34583,7 @@
     "logos/axn-black-poland.png",
     "logos/axn.png",
     "logos/axs.png",
+    "logos/az-cinema-1080p.png",
     "logos/bangla-cinema.png",
     "logos/bangla-tv.png",
     "logos/baraza-music-tv.png",
@@ -34764,6 +34750,7 @@
     "logos/international/amc-europe-czech-republic.png",
     "logos/international/amc-europe-romania.png",
     "logos/international/amc-latin-america-1080p.png",
+    "logos/international/amc-united-states-1080p-geo-blocked.png",
     "logos/international/amc-united-states-720p.png",
     "logos/international/amedia-hit-1080p.png",
     "logos/international/amedia-premium-720p.png",
@@ -35858,6 +35845,7 @@
     "logos/muzhskoy-hd-1080p.png",
     "logos/nagorik.png",
     "logos/nakshatra-digital-tv-576p.png",
+    "logos/nan-tv.png",
     "logos/nande-portetepe-tv.png",
     "logos/nasa-tv.png",
     "logos/nashe-hd-576p.png",
