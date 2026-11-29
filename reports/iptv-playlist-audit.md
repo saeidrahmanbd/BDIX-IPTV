@@ -1,14 +1,14 @@
 # IPTV Playlist Audit
-Generated: **2026-11-28T17:55:29.454696+00:00**
-Source playlist SHA-256: **25206445454790f8cf1e4f60acef3d030b563cba93de4c0d68c3603eee1a077c**
+Generated: **2026-11-29T00:19:50.510948+00:00**
+Source playlist SHA-256: **fac9705e68a4636f9a8e393be95c914bd7dc0a83a9e28b90474f093bb10c462a**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1373**
-- Unique channel IDs: **826**
+- Playlist entries: **1378**
+- Unique channel IDs: **831**
 - IDs with multiple streams: **253**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **2**
@@ -21,7 +21,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Logo exceptions requiring repair: **7**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1373**
+- Logo references checked: **1378**
 - Duplicate primary identities: **8**
 - Potential near-duplicate primary name groups (review only): **7**
 - Primary channel-number collisions: **0**
@@ -30,9 +30,9 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Primary entries missing tvg-country: **37**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
-- Category block-order issues: **3**
+- Category block-order issues: **1**
 - Category registry issues: **1**
-- Alphabetical ordering issues: **13**
+- Alphabetical ordering issues: **11**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **14**
@@ -1182,8 +1182,6 @@ None.
 
 ## Ordering
 
-- category block **Indian Bangla** — out of canonical block order
-- category block **Indian Bangla** — out of canonical block order
 - category block **New Channels** — out of canonical block order
 - **Bangladesh** — **31 — Doyel TV** appears after **36 — Deshi TV Bangla**
 - **Indian Bangla** — **Sananda TV** appears after **Zee Bangla**
@@ -1196,8 +1194,6 @@ None.
 - **Sports** — **Sport1 (Czech Republic)** appears after **Sport TV**
 - **Sports** — **Türkmenistan Sport** appears after **TyC Sports USA**
 - **Sports** — **Astrakhan RU Sport** appears after **Xtrem Sports**
-- **Indian Bangla** — **Sananda TV** appears after **Zee Bangla**
-- **Indian Bangla** — **Sananda TV** appears after **Zee Bangla**
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
 
 ## Suspicious URLs
@@ -1239,7 +1235,7 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1366**
+- Healthy/local references: **1371**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T17:56:11+00:00",
+  "generated": "2026-11-29T00:20:32+00:00",
   "channels": {
     "019de785-3a5f-738e-b2e2-f6110c5e8c09": {
       "names": [
@@ -7256,6 +7256,20 @@
       "primary": 1,
       "backup": 0
     },
+    "ndtvgoodtimes": {
+      "names": [
+        "NDTV Good Times (1080p)"
+      ],
+      "ids": [
+        "ndtvgoodtimes.in@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "networkpayyanur": {
       "names": [
         "Network Payyanur"
@@ -9456,6 +9470,20 @@
       "primary": 1,
       "backup": 0
     },
+    "sristitv": {
+      "names": [
+        "Sristi TV (1080p)"
+      ],
+      "ids": [
+        "sristitv.in@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "srk": {
       "names": [
         "SRK"
@@ -10453,6 +10481,20 @@
       "primary": 1,
       "backup": 0
     },
+    "travelxp": {
+      "names": [
+        "Travelxp HD (1080p) [Geo-blocked]"
+      ],
+      "ids": [
+        "travelxp.in@hd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "travelxpenglish": {
       "names": [
         "Travelxp English"
@@ -10961,6 +11003,20 @@
       ],
       "groups": [
         "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "weatherspy": {
+      "names": [
+        "WeatherSpy (India) (720p)"
+      ],
+      "ids": [
+        "weatherspy.in@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -11475,6 +11531,20 @@
       ],
       "groups": [
         "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "zodiaktv": {
+      "names": [
+        "Zodiak TV (1080p)"
+      ],
+      "ids": [
+        "zodiaktv.in@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,

@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-11-28T17:55:30+00:00**
-Source playlist SHA-256: **25206445454790f8cf1e4f60acef3d030b563cba93de4c0d68c3603eee1a077c**
+Generated: **2026-11-29T00:19:51+00:00**
+Source playlist SHA-256: **fac9705e68a4636f9a8e393be95c914bd7dc0a83a9e28b90474f093bb10c462a**
 
 Status: **BLOCK**
 
-- Current entries: **1373**
+- Current entries: **1378**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -24,8 +24,8 @@ Status: **BLOCK**
 - Orphan Backup entries: **7**
 - Active rows with incomplete required metadata: **66**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **2**
-- Raw resolution/geoblock name tags: **1**
+- Entries missing tvg-language: **7**
+- Raw resolution/geoblock name tags: **6**
 - Missing logos in active groups: **7**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
@@ -56,10 +56,10 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 - orphan Backup entries awaiting owner review: 7
 - active entries with incomplete identity/country/logo metadata: 66
-- entries missing tvg-language: 2
+- entries missing tvg-language: 7
 - Backup/Review/discovery entries still numbered: 9
 - same-ID metadata name conflicts: 2
-- raw resolution/geoblock tags in channel names: 1
+- raw resolution/geoblock tags in channel names: 6
 - missing logos: 7
 
 ## Review-queue logo gaps
@@ -76,6 +76,11 @@ None.
 ## Raw name tags
 
 - **MTV (India) (396p)** — New Channels
+- **NDTV Good Times (1080p)** — New Channels
+- **Sristi TV (1080p)** — New Channels
+- **Travelxp HD (1080p) [Geo-blocked]** — New Channels
+- **WeatherSpy (India) (720p)** — New Channels
+- **Zodiak TV (1080p)** — New Channels
 
 ## Queue validation
 
