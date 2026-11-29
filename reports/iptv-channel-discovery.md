@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-11-29T05:27:35+06:00** (Asia/Dhaka)
+Generated: **2026-11-29T09:42:34+06:00** (Asia/Dhaka)
 
 - Sources: Bangladesh + India iptv-org country feeds
 - **Discovery scope: Bangladesh and India source feeds. Feed context sets content-policy scope; country metadata is retained as supplied and is not a discovery gate.**
@@ -13,9 +13,9 @@ Generated: **2026-11-29T05:27:35+06:00** (Asia/Dhaka)
 - Permanent denylist: E-Vidya 4–12, Friends TV, HSTV, and 31 additional channel IDs/names listed in the canonical permanent denylist.
 - Country-group threshold: **5** legitimate primary identities
 - Only discovery queue rows were purged, reclassified or logo-normalized; unrelated primary playlist entries were preserved.
-- New channels: **11**
+- New channels: **7**
 - New backups: **5**
-- Rejected/held candidates: **879**
+- Rejected/held candidates: **885**
 - Country metadata, channel IDs, language and logos are advisory at this stage; retain uncertain values for owner review and repair later.
 
 ## Rejection reasons
@@ -24,13 +24,13 @@ Generated: **2026-11-29T05:27:35+06:00** (Asia/Dhaka)
 - Indian education channel is prohibited: 7
 - Indian kids channel is prohibited: 15
 - Indian knowledge channel is prohibited: 2
-- Indian news channel is prohibited: 308
+- Indian news channel is prohibited: 309
 - Indian religious channel is prohibited: 124
 - channel country CA is outside Bangladesh/India: 1
 - channel country NL is outside Bangladesh/India: 2
 - channel country PK is outside Bangladesh/India: 1
 - duplicate channel identity already staged in a discovery queue: 1
-- duplicate stream URL: 333
+- duplicate stream URL: 338
 - known Indian prohibited MH One Prime channel is prohibited: 1
 - known Indian prohibited brand/category is prohibited: 12
 - permanently banned channel: 32
@@ -43,14 +43,10 @@ Generated: **2026-11-29T05:27:35+06:00** (Asia/Dhaka)
 - ATN Music (360p) (source feed: Bangladesh) — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
 - Green TV (1080p) (source feed: Bangladesh) — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
 - NAN TV (720p) (source feed: Bangladesh) — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
+- Citi Channel Online (720p) (source feed: India) — http://cloud.logichost.in:1935/live/citi/playlist.m3u8
 - Kasargod Vision (576p) (source feed: India) — https://live.skystream.in/live/kasaragodvsn/index.m3u8
-- NDTV Good Times (1080p) (source feed: India) — https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8
 - Punjabi Beats HD (576p) (source feed: India) — https://mumt01.tangotv.in/O5aw8Zn3STVHARYANANEWS/index.m3u8
-- Sristi TV (1080p) (source feed: India) — https://stream.ottlive.co.in/sristitv/index.m3u8
-- Travelxp HD (1080p) [Geo-blocked] (source feed: India) — https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
-- WeatherSpy (India) (720p) (source feed: India) — https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
 - Win TV (576p) (source feed: India) — https://mumbai-edge.smartplaytv.in/WINTV/index.m3u8
-- Zodiak TV (1080p) (source feed: India) — https://ranacable.duckdns.org/ZodiakTv/index.m3u8
 
 ## New Backups
 
@@ -64,10 +60,10 @@ Generated: **2026-11-29T05:27:35+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-11-29T05:27:37+06:00
+- Run timestamp: 2026-11-29T09:42:35+06:00
 - Mode: iptv
-- New entries and discovery queues probed: 16
-- Verified live media responses: 5
+- New entries and discovery queues probed: 12
+- Verified live media responses: 1
 - Verified new primary channels retained in New Channels: 0
 - Verified alternate streams retained in New Backups: 0
 - Inconclusive candidates retained for manual review: 0
@@ -75,7 +71,7 @@ Generated: **2026-11-29T05:27:35+06:00** (Asia/Dhaka)
 - Definitively dead new candidates removed: 11
 - Duplicate newly discovered stream entries removed: 0
 - Country-group rows consolidated after stream probing: 0
-- Logo references localized to authentic repository assets: 4
+- Logo references localized to authentic repository assets: 0
 - Candidates retained without authentic local logos (no placeholder used): 1
 
 ### Stream probe details
@@ -87,16 +83,16 @@ Generated: **2026-11-29T05:27:35+06:00** (Asia/Dhaka)
 - Removed newly discovered ATN Music (360p) from New Channels — HTTP 404.
 - Removed newly discovered Green TV (1080p) from New Channels — HTTP 404.
 - Removed newly discovered NAN TV (720p) from New Channels — HTTP 404.
+- Kept Citi Channel Online (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered Kasargod Vision (576p) from New Channels — HTTP 404.
 - Removed newly discovered Punjabi Beats HD (576p) from New Channels — HTTP 404.
-- Kept Sristi TV (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered Win TV (576p) from New Channels — HTTP 404.
 
 ## Final validation
 
-- Run timestamp: 2026-11-29T05:27:37+06:00
+- Run timestamp: 2026-11-29T09:42:36+06:00
 - Validation status: PASS
-- New manual-review candidates retained: 5
+- New manual-review candidates retained: 1
 - New malformed EXTINF/URL pairs: 0
 - New duplicate stream URL occurrences: 0
 - New candidates missing an authentic local logo: 1 (warning only)
