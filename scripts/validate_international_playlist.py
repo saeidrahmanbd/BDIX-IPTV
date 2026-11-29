@@ -95,8 +95,6 @@ def genre_group_policy_error(a, name, group):
             return "India excludes News and all Religious channels, including Islamic"
         if key=="documentary & wildlife" or indian_forbidden.search(text_blob):
             return "India excludes Educational/Knowledge, Business/Finance and Farming"
-        if key=="fashion tv":
-            return "Fashion TV is not an allowed Indian genre"
         return ""
     if code in {"BD","PK"}:
         return ""
