@@ -248,6 +248,36 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertEqual(self.classify(name, group, "IN", tvg_id)[0], expected)
 
+    def test_country_specific_discovery_policy(self):
+        cases = [
+            ({"group-title":"News","tvg-country":"BD","tvg-id":"Channel24.bd"}, "Channel 24", "Bangladesh"),
+            ({"group-title":"Religious","tvg-country":"PK","tvg-id":"Faith.pk"}, "Faith TV", "Pakistani"),
+            ({"group-title":"Kids","tvg-country":"IN","tvg-id":"Pogo.in"}, "Pogo", "Kids"),
+            ({"group-title":"Sports","tvg-country":"IN","tvg-id":"StarSports.in"}, "Star Sports", "Sports"),
+        ]
+        for attrs, name, expected in cases:
+            with self.subTest(name=name):
+                self.assertEqual(discovery.discovery_eligibility(attrs, name)[0], expected)
+        rejected = [
+            ({"group-title":"News","tvg-country":"IN","tvg-id":"AajTak.in"}, "Aaj Tak"),
+            ({"group-title":"Religious","tvg-country":"IN","tvg-id":"Madani.in"}, "Madani TV"),
+            ({"group-title":"Knowledge","tvg-country":"IN","tvg-id":"Knowledge.in"}, "Knowledge TV"),
+            ({"group-title":"Business","tvg-country":"IN","tvg-id":"Business.in"}, "Business TV"),
+            ({"group-title":"Farming","tvg-country":"IN","tvg-id":"Farming.in"}, "Farming TV"),
+            ({"group-title":"Sports","tvg-country":"US","tvg-id":"Sports.us"}, "World Sports"),
+            ({"group-title":"Fashion","tvg-country":"ES","tvg-id":"Fashion.es"}, "Fashion TV"),
+        ]
+        for attrs, name in rejected:
+            with self.subTest(name=name):
+                self.assertIsNone(discovery.discovery_eligibility(attrs, name)[0])
+
+    def test_validator_enforces_country_specific_genres(self):
+        self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"BD"}, "Bangladesh News", "News"), "")
+        self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"PK"}, "Pakistan Religious", "Religious"), "")
+        self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"IN"}, "Pogo", "Kids"), "")
+        self.assertIn("India excludes", intl_validator.genre_group_policy_error({"tvg-country":"IN"}, "Madani TV", "Religious"))
+        self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"US"}, "World Sports", "Sports"))
+        self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"ES","tvg-content":"Sports"}, "Sports TV", "Spain"))
     def test_aruba_vip_tv_music_exception_is_limited_to_verified_identity(self):
         attrs = {
             "group-title": "Aruba",
