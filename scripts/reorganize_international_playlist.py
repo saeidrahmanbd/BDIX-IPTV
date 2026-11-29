@@ -702,10 +702,11 @@ def main():
         f"- Eligible orphan Backup rows promoted to primary: {promoted_orphans}",
         f"- Clearly identified Adult orphans restored to Adult: {adult_orphans_restored}",
         f"- Ineligible/unclassified orphan Backup rows retained: {unresolved_orphans_retained}",
-        "- Genre groups (News, Sports, Kids, Religious, Documentary & Wildlife, Fashion TV and Adult) take precedence over country groups for every country; country groups contain only eligible non-genre Movies/Music/region-specific channels.",
-        "- Outside the dedicated genre groups, countries other than Bangladesh, India and Pakistan use Movies/Music-only country groups.",
-        "- Every country except Bangladesh and India, including Pakistan, requires five unique primary channel identities before a dedicated country group is used.",
-        "- Eligible orphan Backup rows without a matching primary identity are migrated to their country/genre primary group; matching alternates remain in Backup. Unclassifiable orphans are retained for manual review.",
+        f"- Policy-ineligible matching Backup alternates moved to Review: **{ineligible_backup_rows_reviewed}**",
+        "- Bangladesh and Pakistan use fixed country groups and accept all genres; India uses fixed Indian groups, excludes News/Religious/Education/Knowledge/Business/Finance/Farming, and permits Kids/Sports.",
+        "- All other countries are Movies/Music only. A dedicated non-fixed country group requires at least five unique primary identities; Backup and Review never count.",
+        "- Legacy Fashion TV and Adult entries remain protected; new Fashion TV discoveries are not eligible. Ineligible, ambiguous and unknown-country rows are quarantined in Review.",
+        "- Only policy-eligible orphan Backup rows are promoted; eligible matching working alternates remain in Backup, while ineligible alternates move to Review.",
         "- Adult rows are preserved in Adult; clearly identified Adult orphans are restored to Adult rather than filtered by foreign genre rules.",
         "- New Channels and New Backups remain manual-review queues; candidates are never automatically promoted.",
         "- Retained stream URLs are preserved; playback/availability was not tested.", "",
@@ -725,6 +726,7 @@ def main():
                       "orphan_backup_candidates": orphan_backup_candidates,
                       "promoted_orphans": promoted_orphans,
                       "unresolved_orphans_retained": unresolved_orphans_retained,
+                      "ineligible_backup_rows_reviewed": ineligible_backup_rows_reviewed,
                       "groups": dict(group_counts)}, ensure_ascii=False))
 
 if __name__ == "__main__":
