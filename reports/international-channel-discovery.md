@@ -1,14 +1,14 @@
 # International Channel Discovery
 
-- Last scan: 2026-11-29T21:59:28+06:00 (Asia/Dhaka)
+- Last scan: 2026-11-30T00:18:07+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12245
-- Existing playlist records: 3329
+- Existing playlist records: 3383
 - Existing logo references localized/repaired: 0
 - Existing logo references removed because no safe local asset was available: 0
-- Exact source URLs already in playlist: 2180
+- Exact source URLs already in playlist: 2234
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 278
+- New eligible source records after URL/policy filtering: 224
 - Adult channels discovered directly into Adult: 0
 - Country threshold: 5 unique primary identities for every country except Bangladesh and India, including Pakistan.
 - Bangladesh and Pakistan accept all genres. India excludes News, all Religious, Educational/Knowledge, Business/Finance and Farming while allowing Kids and Sports. Other countries are Movies/Music only. Protected Adult entries remain in Adult; unknown or ineligible identities are quarantined in Review.
@@ -17,100 +17,78 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - Only discovery queues are filtered. Eligible orphan Backup rows with no matching primary identity are migrated into their primary group before the five-channel threshold is evaluated; valid alternate streams remain in Backup.
 - The workflow probes newly discovered and queued stream URLs; inconclusive candidates remain in review queues for manual checking, and only definitively dead streams are removed.
 - New Channels staged for manual review: 50
-- New Backups staged for manual review: 19
-- Category migrations: 10
+- New Backups staged for manual review: 7
+- Category migrations: 0
 - Existing discovery-queue entries removed: 0
 
 ## New primary channels
 
-- **Sony Yay! (1080p)** — New Channels — IN — https://r2.amml.in/sony-yay/live.m3u8
 - **HarPal Geo (360p)** — New Channels — PK — https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
-- **Bol Entertainment HD (720p)** — New Channels — PK — https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8
-- **Bollywood Masala (1080p)** — New Channels — IN — https://lamhas.net/bollywoodmasala/index.m3u8
-- **CC NET (1080p)** — New Channels — IN — https://live.skystream.in/live/ccnet7082/index.m3u8
-- **CCTV Kunnamkulam (720p)** — New Channels — IN — https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/playlist.m3u8
-- **Citi Channel Online (720p)** — New Channels — IN — http://cloud.logichost.in:1935/live/citi/playlist.m3u8
 - **City Channel HD (1080p)** — New Channels — IN — https://live.skystream.in/live/citytv2924/index.m3u8
-- **City Vision Kannur (576p)** — New Channels — IN — https://live.skystream.in/live/citykannurcity/index.m3u8
-- **Drishya TV (576p)** — New Channels — IN — https://live.skystream.in/live/drishya5060/index.m3u8
-- **Drisya TV (576p)** — New Channels — IN — https://live.skystream.in/live/drishyakarunagapally/index.m3u8
-- **Epic Bharat Digital (1080p)** — New Channels — IN — https://dt4psgz92awc5.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/naazara_tv/master.m3u8
-- **Epic TV Digital (1080p)** — New Channels — IN — https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf
-- **ETV Telugu HD (1080p)** — New Channels — IN — https://d1qkhu31k9gfli.cloudfront.net/v1/a801314f85894ba289029d23aae579a7/airt16KSW.m3u8
-- **K7 Keralam Channel (1080p)** — New Channels — IN — https://live.skystream.in/live/keralam2742/index.m3u8
 - **Kasargod Vision (576p)** — New Channels — IN — https://live.skystream.in/live/kasaragodvsn/index.m3u8
-- **KCN Kasargod (576p)** — New Channels — IN — https://live.skystream.in/live/kcnksrgod/index.m3u8
-- **Kerala Today TV (1080p)** — New Channels — IN — https://live.skystream.in/live/krlatoday/index.m3u8
-- **Malabar Plus (720p)** — New Channels — IN — http://cloud.logichost.in:1935/live/mplus/index.m3u8
-- **Malappuram Cable Vision (1080p)** — New Channels — IN — http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8
-- **MTV (India) (396p)** — New Channels — IN — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
-- **N Vision (1080p)** — New Channels — IN — https://ipcloud.live/nvision/nvisionhd/index.m3u8
-- **Network Payyanur (576p)** — New Channels — IN — https://live.skystream.in/live/networkpayyanur/index.m3u8
-- **New Vision HD (576p)** — New Channels — IN — https://live.skystream.in/live/newvision2924/index.m3u8
-- **NewStar (576p)** — New Channels — IN — https://live.skystream.in/live/newsstar2924/index.m3u8
 - **NM Media Channel HD (1080p)** — New Channels — IN — https://live.skystream.in/live/newmedia2924/index.m3u8
-- **Oli TV (India) (1080p)** — New Channels — IN — https://hlslive.olidigital.in/olitv/olitv/index.m3u8
-- **Periyar Vision (1080p)** — New Channels — IN — https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
-- **Powran Media (720p) [Not 24/7]** — New Channels — IN — https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
-- **Q TV (576p)** — New Channels — IN — http://163.61.226.31:9981/stream/channelid/359164420?profile=pass
-- **Sony Pal (576p)** — New Channels — IN — http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass
-- **South Vision (1080p)** — New Channels — IN — https://live.skystream.in/live/southvsnklm/index.m3u8
-- **Spondon (1080p)** — New Channels — IN — https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8
-- **Thanima (1080p)** — New Channels — IN — https://live.skystream.in/live/thanimatvtvm/index.m3u8
-- **Wayanad Vision Movies (720p)** — New Channels — IN — https://online.wayanadvision.in/hls/wvmovies.m3u8
-- **Wayanad Vision Plus (720p)** — New Channels — IN — https://online.wayanadvision.in/hls/streaming1.m3u8
-- **Zee Tamil HD (720p)** — New Channels — IN — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8
-- **Zee Telugu HD (720p)** — New Channels — IN — https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ZEETELUGUHD.m3u8
 - **Green TV (1080p)** — New Channels — BD — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
-- **Apna Punjab TV (India) (576p)** — New Channels — IN — https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8
-- **DD Uttar Pradesh (720p)** — New Channels — IN — https://cdn.pishow.tv/ott/live/36/master.m3u8
-- **Parvasi TV (720p)** — New Channels — IN — https://yuppnimrestreammum.akamaized.net/181224/smil:pravasi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-- **Vii MEDIA (1080p)** — New Channels — IN — https://viimedia.akamaized.net/viimedia/master.m3u8
-- **Wayanad Vision (1080p)** — New Channels — IN — https://online.wayanadvision.in/hls/wayanadvision.m3u8
-- **Nickelodeon (India)** — New Channels — IN — http://103.148.210.190:8000/play/a0zu
-- **Ayush Next Communication Network (576p)** — New Channels — IN — https://d2lk5u59tns74c.cloudfront.net/out/v1/60ab07b02a2942498cdd81f045a625a1/index.m3u8
-- **ETV Life (1080p)** — New Channels — IN — https://d2dgecfolnmfcv.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_LIFE_H264-5_cloud_in/index.m3u8
 - **AMC Latin America (1080p)** — New Channels — US — http://15.204.246.24:8080/AMCHD/index.m3u8
 - **Film & Arts (1080p)** — New Channels — AR — http://15.204.246.24:8080/FilmArtsHD/index.m3u8
 - **FilmUA Live** — New Channels — UA — https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
+- **HomePlus** — New Channels — IR — https://homeplushls.wns.live/hls/stream.m3u8
+- **ICC plus (1080p)** — New Channels — US — https://icchls.wns.live/hls/stream.m3u8
+- **More TV Sci-fi** — New Channels — DE — https://jmp2.uk/plu-645e00d5d3fdde000829463a.m3u8
+- **Mosfilm Gold Collection (576p)** — New Channels — RU — http://31.222.235.15/mosfilm/index.m3u8
+- **Patriot (720p)** — New Channels — RU — https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
+- **Pluto TV Ferne Galaxien** — New Channels — DE — https://jmp2.uk/plu-68ada46d5190a45dc9c45af1.m3u8
+- **Pluto TV Film Ancora Piu Romantici** — New Channels — DE — https://jmp2.uk/plu-699d87093d5dba980705cca8.m3u8
+- **Pluto TV Notti di Sangue** — New Channels — DE — https://jmp2.uk/plu-6911c92b4316999535eb1e08.m3u8
+- **Pluto TV Notti di Terrore** — New Channels — DE — https://jmp2.uk/plu-6911c8dd8caba6f046c5c5d5.m3u8
+- **Pluto TV Weihnachten im Sommer** — New Channels — DE — https://jmp2.uk/plu-642ad072283aa4000806148c.m3u8
+- **Rakuten TV Action Movies (1080p)** — New Channels — ES — https://a9c57ec7ec5e4b7daeacc6316a0bb404.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6069/master.m3u8
+- **Rakuten TV Action Movies Finland (1080p)** — New Channels — ES — https://bca5a421a70c46ad911efd0a4767c4bf.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6075/master.m3u8
+- **Rakuten TV Action Movies Germany (1080p)** — New Channels — ES — https://284824cf70404fdfb6ddf9349009c710.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6066/master.m3u8
+- **Rakuten TV Action Movies Italy (1080p)** — New Channels — ES — https://87f2e2e5e7624e3bad85da1ca2ed31a7.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6067/master.m3u8
+- **Rakuten TV Action Movies UK (1080p)** — New Channels — ES — https://54045f0c40fd442c8b06df076aaf1e85.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6065/master.m3u8
+- **Rakuten TV Comedy Movies (1080p)** — New Channels — ES — https://71db867f03ce4d71a29e92155f07ab87.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6180/master.m3u8
+- **Rakuten TV Comedy Movies Finland (1080p)** — New Channels — ES — https://a300af98e00746e2acf2346f43e47bd1.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6191/master.m3u8
+- **Rakuten TV Comedy Movies Germany (1080p)** — New Channels — ES — https://ecac08c9e2214375b907d6825aaf9a01.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6182/master.m3u8
+- **Rakuten TV Comedy Movies Italy (1080p)** — New Channels — ES — https://b8bc6c4b9be64bd6aeb3b92aa8521ed4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6184/master.m3u8
+- **Rakuten TV Comedy Movies UK (1080p)** — New Channels — ES — https://9be783d652cd4b099cf63e1dc134c4a3.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6181/master.m3u8
+- **Rakuten TV Drama Movies (1080p)** — New Channels — ES — https://a7089c89d85f453d850c4a1518b43076.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6092/master.m3u8
+- **Rakuten TV Drama Movies Finland (1080p)** — New Channels — ES — https://d7e8ee3c924d4305a0c1840fe94c5d36.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6102/master.m3u8
+- **Rakuten TV Drama Movies Germany (1080p)** — New Channels — ES — https://968754c2483045c1a9a7f677caec35b6.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6096/master.m3u8
+- **Rakuten TV Drama Movies Italy (1080p)** — New Channels — ES — https://f84e0b1628464fab846160df957f269e.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6094/master.m3u8
+- **Rakuten TV Drama Movies UK (1080p)** — New Channels — ES — https://fee09fd665814f51b939b6d106cf5f66.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6093/master.m3u8
+- **Rakuten TV Family Movies (1080p)** — New Channels — ES — https://b0d59c8c98974e708e5ccb9a27cdfdfc.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6205/master.m3u8
+- **Rakuten TV Family Movies Finland (1080p)** — New Channels — ES — https://758ee983d61e400381dea6fa8154f4e0.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6227/master.m3u8
+- **Rakuten TV Family Movies Germany (1080p)** — New Channels — ES — https://af230031eeac45f3b78d4f8a13265105.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6209/master.m3u8
+- **Rakuten TV Family Movies Italy (1080p)** — New Channels — ES — https://3315fc3e7276420f895e19cf807dbee1.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6215/master.m3u8
+- **Rakuten TV Family Movies UK (1080p)** — New Channels — ES — https://e3207568b726401995c25670faaf32e4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/master.m3u8
+- **Rakuten TV Nordic Films (1080p)** — New Channels — ES — https://4aa9ef08b70d4b0c8f3519c5950b1930.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6303/master.m3u8
+- **Rakuten TV Top Movies (1080p)** — New Channels — ES — https://ff335120300e4742a2b135ee9a9e7df8.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5983/master.m3u8
+- **Rakuten TV Top Movies Finland (1080p)** — New Channels — ES — https://1d1b0d4cb6ae4c31985d13221795695b.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6057/master.m3u8
+- **Rakuten TV Top Movies Germany (1080p)** — New Channels — ES — https://cbb622b29f5d43b598991f3fa19de291.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5985/master.m3u8
+- **Rakuten TV Top Movies Italy (1080p)** — New Channels — ES — https://d4a4999341764c67a67e9ec9eb3790ab.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5984/master.m3u8
+- **Summer of Movies** — New Channels — US — https://jmp2.uk/plu-6654adb1f99922000854388c.m3u8
+- **TVS Film Noir Network (720p)** — New Channels — US — https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
+- **Viasat Kino (Ukraine) Romania** — New Channels — UA — https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8
+- **4 Fun TV** — New Channels — PL — https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8
+- **7 RadioVisione (720p)** — New Channels — IT — https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
+- **Andina RTV (720p)** — New Channels — PE — https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8
+- **ATN Music (360p)** — New Channels — BD — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
 
 ## Adult channels added directly to Adult
 
 
 ## Backup alternates
 
-- **ETV Comedy** — IN — https://cc-wie8j8y69d2uy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8
-- **Pitaara Comedy** — IN — https://janya-pitaaralive.akamaized.net/ptnr-monitoring/v1/vglive-sk-217489/live/PitaaraComedy_15/chunks.m3u8
-- **DD Punjabi** — IN — http://163.61.226.31:9981/stream/channelid/2094424586?profile=pass
-- **Big Magic** — IN — http://103.175.73.12:8080/live/13/13_0.m3u8
 - **Colors Bangla** — IN — http://103.16.24.4:8083/12.m3u8
-- **ETV Josh** — IN — https://cc-uyh1ow5zouoio.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uyh1ow5zouoio/WWBI/Amagi/ETV_Josh_IN/playlist.m3u8
-- **ETV Plus** — IN — https://d1qqzrxc7kpb0u.cloudfront.net/v1/50e3ae620bd6496cb3ac4294c877c36a/airtTA6RA.m3u8
-- **Mazhavil Manorama** — IN — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ad6c59acd03b4b5a9928e32d7fee66db/index.m3u8
-- **MH One Dil Se** — IN — https://fta.ektv.in/live/351/master.m3u8
 - **Zee Bangla** — IN — http://103.16.24.4:8083/10.m3u8
 - **Boishakhi TV** — BD — https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
-- **DD Assam** — IN — https://fta.ektv.in/live/672/master.m3u8
 - **DD Manipur** — IN — https://fta.ektv.in/live/671/master.m3u8
 - **DD Nagaland** — IN — https://fta.ektv.in/live/670/master.m3u8
 - **DD Tripura** — IN — https://fta.ektv.in/live/661/master.m3u8
-- **MH One** — IN — https://fta.ektv.in/live/353/master.m3u8
-- **Duronto TV** — BD — https://box.bbaria.net/DurontoTV/index.m3u8
 - **8XM** — PK — https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
-- **Waseb TV** — PK — http://103.250.28.74:8000/play/a04k/index.m3u8
 
 ## Country Migrations
 
-- **Code Fashion TV**: `Fashion TV` → `Review`
-- **Code Fashion TV**: `Fashion TV` → `Review`
-- **Fashion TV**: `Fashion TV` → `Review`
-- **Fashion TV**: `Fashion TV` → `Review`
-- **FashionTV (Russia)**: `Fashion TV` → `Review`
-- **FashionTV (Russia)**: `Fashion TV` → `Review`
-- **FashionTV Paris L'Original**: `Fashion TV` → `Review`
-- **FashionTV Paris L'Original**: `Fashion TV` → `Review`
-- **FashionTV Secrets**: `Fashion TV` → `Review`
-- **FashionTV Secrets**: `Fashion TV` → `Review`
 
 ## Existing discovery-queue entries removed
 
@@ -134,89 +112,97 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 
 ## Stream verification
 
-- Run timestamp: 2026-11-29T21:59:46+06:00
+- Run timestamp: 2026-11-30T00:18:16+06:00
 - Mode: international
-- New entries and discovery queues probed: 114
-- Verified live media responses: 86
-- Verified new primary channels retained in New Channels: 62
+- New entries and discovery queues probed: 153
+- Verified live media responses: 88
+- Verified new primary channels retained in New Channels: 64
 - Verified alternate streams retained in New Backups: 24
-- Inconclusive candidates retained for manual review: 10
-- Unverified backup streams moved to Review: 3
-- Definitively dead new candidates removed: 15
+- Inconclusive candidates retained for manual review: 8
+- Unverified backup streams moved to Review: 0
+- Definitively dead new candidates removed: 57
 - Duplicate newly discovered stream entries removed: 0
 - Country-group rows consolidated after stream probing: 0
-- Logo references localized to authentic repository assets: 1
-- Candidates retained without authentic local logos (no placeholder used): 30
+- Logo references localized to authentic repository assets: 0
+- Candidates retained without authentic local logos (no placeholder used): 1
 
 ### Stream probe details
+- Removed newly discovered 4 Fun TV from New Channels — HTTP 404.
+- Removed newly discovered 7 RadioVisione (720p) from New Channels — HTTP 404.
 - Removed newly discovered AMC Latin America (1080p) from New Channels — HTTP 404.
-- Kept Apna Punjab TV (India) (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Ayush Next Communication Network (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Bollywood Masala (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Removed newly discovered Andina RTV (720p) from New Channels — HTTP 404.
+- Removed newly discovered ATN Music (360p) from New Channels — HTTP 404.
 - Retained BRIDGE RNB [ ] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
 - Retained BRIDGE Soul [ ] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
 - Retained BRIDGE Symphony [ ] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
 - Retained BRIDGE Vostok [ ] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
-- Kept CC NET (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Retained CCTV Kunnamkulam (720p) in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: URLError).
-- Kept CCTV Kunnamkulam (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Retained CinemaWorld Vietnam in New Channels for manual review — stream probe was inconclusive (response did not clearly identify a live media stream).
-- Retained Cinemax Asia Vietnam in New Channels for manual review — stream probe was inconclusive (response did not clearly identify a live media stream).
-- Kept Citi Channel Online (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered City Channel HD (1080p) from New Channels — HTTP 404.
-- Kept City Vision Kannur (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Drishya TV (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Drisya TV (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Epic Bharat Digital (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered Film & Arts (1080p) from New Channels — HTTP 404.
 - Removed newly discovered FilmUA Live from New Channels — HTTP 404.
 - Removed newly discovered Green TV (1080p) from New Channels — HTTP 404.
 - Removed newly discovered HarPal Geo (360p) from New Channels — HTTP 404.
-- Kept K7 Keralam Channel (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Removed newly discovered HomePlus from New Channels — HTTP 404.
+- Removed newly discovered ICC plus (1080p) from New Channels — HTTP 404.
 - Removed newly discovered Kasargod Vision (576p) from New Channels — HTTP 404.
-- Kept KCN Kasargod (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Kerala Today TV (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Malabar Plus (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Malappuram Cable Vision (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept N Vision (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Network Payyanur (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept New Vision HD (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept NewStar (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Removed newly discovered More TV Sci-fi from New Channels — HTTP 404.
+- Removed newly discovered Mosfilm Gold Collection (576p) from New Channels — HTTP 404.
 - Removed newly discovered NM Media Channel HD (1080p) from New Channels — HTTP 404.
-- Kept Oli TV (India) (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Parvasi TV (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Periyar Vision (1080p) in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
-- Kept Periyar Vision (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Removed newly discovered Patriot (720p) from New Channels — HTTP 404.
+- Removed newly discovered Pluto TV Ferne Galaxien from New Channels — HTTP 404.
+- Removed newly discovered Pluto TV Film Ancora Piu Romantici from New Channels — HTTP 404.
+- Removed newly discovered Pluto TV Notti di Sangue from New Channels — HTTP 404.
+- Removed newly discovered Pluto TV Notti di Terrore from New Channels — HTTP 404.
+- Removed newly discovered Pluto TV Weihnachten im Sommer from New Channels — HTTP 404.
 - Kept Powran Media (720p) [Not 24/7] in New Channels without tvg-logo — no authentic local repository asset was available.
 - Retained Q TV (576p) in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: RemoteDisconnected).
+- Removed newly discovered Rakuten TV Action Movies (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Action Movies Finland (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Action Movies Germany (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Action Movies Italy (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Action Movies UK (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Comedy Movies (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Comedy Movies Finland (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Comedy Movies Germany (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Comedy Movies Italy (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Comedy Movies UK (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Drama Movies (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Drama Movies Finland (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Drama Movies Germany (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Drama Movies Italy (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Drama Movies UK (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Family Movies (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Family Movies Finland (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Family Movies Germany (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Family Movies Italy (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Family Movies UK (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Nordic Films (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Top Movies (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Top Movies Finland (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Top Movies Germany (1080p) from New Channels — HTTP 404.
+- Removed newly discovered Rakuten TV Top Movies Italy (1080p) from New Channels — HTTP 404.
 - Retained Sony Pal (576p) in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: RemoteDisconnected).
-- Kept South Vision (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Thanima (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Vii MEDIA (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Wayanad Vision (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Wayanad Vision Movies (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Wayanad Vision Plus (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Removed newly discovered Summer of Movies from New Channels — HTTP 404.
+- Removed newly discovered TVS Film Noir Network (720p) from New Channels — HTTP success returned an HTML/error page, not a TV stream.
+- Removed newly discovered Viasat Kino (Ukraine) Romania from New Channels — HTTP success returned an HTML/error page, not a TV stream.
 - Removed newly discovered 8XM from New Backups — HTTP 404.
 - Removed newly discovered Boishakhi TV from New Backups — HTTP 404.
 - Removed newly discovered Colors Bangla from New Backups — HTTP 404.
 - Removed newly discovered DD Manipur from New Backups — HTTP 404.
 - Removed newly discovered DD Nagaland from New Backups — HTTP 404.
-- Moved unverified alternate stream DD Punjabi from New Backups to Review — probe was inconclusive (connection could not be confirmed: RemoteDisconnected).
 - Removed newly discovered DD Tripura from New Backups — HTTP 404.
-- Moved unverified alternate stream Duronto TV from New Backups to Review — probe was inconclusive (connection could not be confirmed: TimeoutError).
-- Kept Duronto TV in New Backups without tvg-logo — no authentic local repository asset was available.
-- Moved unverified alternate stream Waseb TV from New Backups to Review — probe was inconclusive (connection could not be confirmed: URLError).
 - Removed newly discovered Zee Bangla from New Backups — HTTP 404.
 
 ## Final validation
 
-- Run timestamp: 2026-11-29T21:59:47+06:00
+- Run timestamp: 2026-11-30T00:18:17+06:00
 - Validation status: PASS
 - M3U entries parsed: 3383
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - Review/New Channels/New Backups/Backup ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 31
+- Discovery entries missing a logo (left blank rather than using a placeholder): 1
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
