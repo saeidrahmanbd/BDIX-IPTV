@@ -65,9 +65,9 @@ def build_section(channels):
         total = counts[group]
         valid_items = [(name, local_logo_url(logo)) for name, logo in items if local_logo_url(logo)]
         lines.extend([f"### {label} · {total} channels", "", "<table><tr>"])
-        for name, safe_url in valid_items[:4]:
+        for name, safe_url in valid_items[:5]:
             lines.append(
-                f'<td align="center" valign="middle" bgcolor="#20252b" width="20%">'
+                f'<td align="center" valign="middle" bgcolor="#20252b" width="16.66%">'
                 f'<img src="{safe_url}" alt="{name} channel logo" width="104" height="84"></td>'
             )
         remaining = max(0, total - min(5, len(valid_items)))
