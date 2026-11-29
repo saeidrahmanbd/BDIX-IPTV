@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T03:05:23+00:00",
+  "generated": "2026-11-29T03:47:13+00:00",
   "channels": {
     "019de785-3a5f-738e-b2e2-f6110c5e8c09": {
       "names": [
@@ -1531,6 +1531,20 @@
       ],
       "groups": [
         "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "citichannelonline": {
+      "names": [
+        "Citi Channel Online (720p)"
+      ],
+      "ids": [
+        "citichannelonline.in@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,

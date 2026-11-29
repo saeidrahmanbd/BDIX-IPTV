@@ -1,11 +1,11 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-11-29T03:05:23+00:00**
-IPTV-Playlist.m3u SHA-256: **433327a83def7980c1fb2ddaf4aa0ba15c38826c103c637aec9f543342ee838f**
+Generated: **2026-11-29T03:47:13+00:00**
+IPTV-Playlist.m3u SHA-256: **d6d8eff13d9a9dfaa09bfb8146fb7df4a981abad7bfa8c9955c25ae8dbf3e6e5**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
-- Flagged streams: **319**
+- Flagged streams: **320**
 
 | Channel | Group | Reason | Sanitized URL |
 |---|---|---|---|
@@ -322,6 +322,7 @@ These streams are not automatically removed. URL credentials, user information a
 | NewStar | New Channels | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/newsstar2924/index.m3u8` |
 | NM Media Channel HD | New Channels | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/newmedia2924/index.m3u8` |
 | Star Sports Khel | New Channels | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/151/151_0.m3u8` |
+| Citi Channel Online (720p) | New Channels | credential-bearing route pattern (values redacted) | `http://cloud.logichost.in:1935/live/citi/playlist.m3u8` |
 | DD Uttar Pradesh | Review | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/36/master.m3u8` |
 | Enter TV | Review | dynamic/proxy endpoint | `https://iptvlive.ahmed-bd-org.workers.dev/enter-tv-1/index.m3u8` |
 | Kerala Today TV | Review | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/krlatoday/index.m3u8` |

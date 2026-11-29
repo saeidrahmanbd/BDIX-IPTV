@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-11-29T03:04:45+00:00**
-Source playlist SHA-256: **433327a83def7980c1fb2ddaf4aa0ba15c38826c103c637aec9f543342ee838f**
+Generated: **2026-11-29T03:46:34+00:00**
+Source playlist SHA-256: **d6d8eff13d9a9dfaa09bfb8146fb7df4a981abad7bfa8c9955c25ae8dbf3e6e5**
 
 Status: **BLOCK**
 
-- Current entries: **1378**
+- Current entries: **1379**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -24,10 +24,10 @@ Status: **BLOCK**
 - Orphan Backup entries: **7**
 - Active rows with incomplete required metadata: **64**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **0**
-- Raw resolution/geoblock name tags: **6**
+- Entries missing tvg-language: **1**
+- Raw resolution/geoblock name tags: **7**
 - Missing logos in active groups: **7**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **1**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
@@ -56,16 +56,17 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 - orphan Backup entries awaiting owner review: 7
 - active entries with incomplete identity/country/logo metadata: 64
+- entries missing tvg-language: 1
 - Backup/Review/discovery entries still numbered: 9
 - same-ID metadata name conflicts: 2
-- raw resolution/geoblock tags in channel names: 6
+- raw resolution/geoblock tags in channel names: 7
 - missing logos: 7
 
 ## Review-queue logo gaps
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-None.
+- **Citi Channel Online (720p)**
 
 ## Metadata conflicts
 
@@ -80,6 +81,7 @@ None.
 - **Travelxp HD (1080p) [Geo-blocked]** — New Channels
 - **WeatherSpy (India) (720p)** — New Channels
 - **Zodiak TV (1080p)** — New Channels
+- **Citi Channel Online (720p)** — New Channels
 
 ## Queue validation
 

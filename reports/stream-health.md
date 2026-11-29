@@ -1,21 +1,21 @@
 # Stream Health Report
 
-Generated: **2026-11-29T03:05:23+00:00**
-Stream URL inventory SHA-256: **fd39782783f0f1275876083bbd3795f9402adaceafca29de1167735c5a55124e**
+Generated: **2026-11-29T03:47:13+00:00**
+Stream URL inventory SHA-256: **cf38deef6a1f6f64b90a051f0ee3d415f27ef2f2ce21d452d4000d9cf4bf85f2**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
 A successful HTTP response confirms endpoint reachability, not guaranteed video/audio playback. HTTP 401/403 can reflect authentication, entitlement, or geographic restrictions; results from a GitHub-hosted runner should not be treated as proof of Bangladesh/India-local playback availability.
 
 ## Summary
 
-- Streams tested: **1378**
-- Reachable: **1318**
+- Streams tested: **1379**
+- Reachable: **1319**
 - Failed this check: **60**
 - Persistent failures (3+ consecutive): **3**
 - Intermittent failures: **57**
 - Primary tested: **824**
 - Backup tested: **489**
-- Review-queue entries tested: **65**
+- Review-queue entries tested: **66**
 - Near-duplicate URL families: **3**
 
 ## Failure Classification
@@ -36,8 +36,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 
 - **7S Music** — Backup — streak 0 days — HTTP 403
 - **9X Jalwa** — Backup — streak 0 days — HTTP 403
+- **9X Tashan** — Backup — streak 0 days — HTTP 404
 - **A Sports** — Backup — streak 0 days — HTTP 403
 - **Aakaash Aath** — Backup — streak 0 days — HTTP 403
+- **Ananda TV** — Backup — streak 0 days — HTTP 500
 - **Dangal 2** — Backup — streak 0 days — HTTP 403
 - **Goldmines Bollywood** — Backup — streak 0 days — HTTP 403
 - **Kappa TV** — Backup — streak 0 days — HTTP 403
@@ -74,7 +76,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Enter TV** — Review — streak 0 days — HTTP 530
 - **Enter TV** — Review — streak 0 days — HTTP 530
 - **Gazi TV** — Review — streak 0 days — Network
-- **Kerala Today TV** — Review — streak 0 days — HTTP 404
 - **Maasranga TV** — Review — streak 0 days — Timeout
 - **RTV** — Review — streak 1 days — HTTP 404
 - **RTV** — Review — streak 1 days — HTTP 404
@@ -92,7 +93,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Zee Dil Se** — Review — streak 0 days — HTTP 403
 - **Zee Horror Nights** — Review — streak 0 days — HTTP 403
 - **Zee South Flix** — Review — streak 0 days — HTTP 403
-- **MRTV Sports** — Sports — streak 0 days — Timeout
 - **Star Sports 2** — Sports — streak 0 days — HTTP 403
 
 ## Near-Duplicate URL Families

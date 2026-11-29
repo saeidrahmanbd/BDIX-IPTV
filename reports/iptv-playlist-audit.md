@@ -1,14 +1,14 @@
 # IPTV Playlist Audit
-Generated: **2026-11-29T03:04:44.477072+00:00**
-Source playlist SHA-256: **433327a83def7980c1fb2ddaf4aa0ba15c38826c103c637aec9f543342ee838f**
+Generated: **2026-11-29T03:46:33.331847+00:00**
+Source playlist SHA-256: **d6d8eff13d9a9dfaa09bfb8146fb7df4a981abad7bfa8c9955c25ae8dbf3e6e5**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1378**
-- Unique channel IDs: **831**
+- Playlist entries: **1379**
+- Unique channel IDs: **832**
 - IDs with multiple streams: **253**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **2**
@@ -19,9 +19,9 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - IDs with multiple logo references: **2**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **7**
-- Missing logos in review queues (review only): **0**
+- Missing logos in review queues (review only): **1**
 - External logo references (review only): **0**
-- Logo references checked: **1378**
+- Logo references checked: **1379**
 - Duplicate primary identities: **8**
 - Potential near-duplicate primary name groups (review only): **7**
 - Primary channel-number collisions: **0**
@@ -1254,8 +1254,8 @@ Active playlist entries with missing or invalid logo references. These rows are 
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
-None.
-- missing: **7**
+- **Citi Channel Online (720p)** [citichannelonline.in@sd]
+- missing: **8**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
