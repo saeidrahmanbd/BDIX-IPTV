@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-11-29T01:51:01+00:00**
+Generated: **2026-11-29T01:55:01+00:00**
 IPTV-Playlist.m3u SHA-256: **433327a83def7980c1fb2ddaf4aa0ba15c38826c103c637aec9f543342ee838f**
 
 Generated from the current playlist and latest available stream-health report. This review is non-destructive; no stream URL was changed or deleted.
