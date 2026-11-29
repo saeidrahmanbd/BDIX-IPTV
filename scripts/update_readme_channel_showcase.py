@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Regenerate README channel showcase from IPTV-Playlist.m3u."""
+"""Regenerate README channel showcase from IPTV-Playlist.m3u.
+Featured logos are curated for clarity on the standard light README background.
+"""
 from __future__ import annotations
 import re
 from collections import Counter
@@ -165,7 +167,7 @@ def build_section(channels):
         remaining = max(0, total - len(featured))
         if remaining:
             lines.append(
-                '<td align="center" valign="middle" bgcolor="#171b24" width="16.66%">'
+                '<td align="center" valign="middle" width="16.66%">'
                 f'<strong>+{remaining}</strong><br>'
                 'more channels</td>'
             )
