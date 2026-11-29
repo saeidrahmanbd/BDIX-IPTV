@@ -76,6 +76,9 @@ def genre_group_policy_error(a, name, group):
     """Enforce country-specific genre rules for every primary and queue row."""
     code = discovery.country_code(a)
     group_key = (group or "").strip().casefold()
+    # Preserve already-curated Fashion TV entries as legacy content; discovery does not add new ones.
+    if group_key == "fashion tv" and discovery.FASHION_RE.search(name):
+        return ""
     if code == "IN":
         reason = discovery.indian_international_policy_error(a, name)
         if reason:
