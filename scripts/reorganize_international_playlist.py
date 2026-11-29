@@ -457,7 +457,7 @@ def main():
     for row in primary:
         # Review is quarantine, never evidence of an established primary identity.
         if row["group"] == "Review":
-            continue
+            ineligible_backup_rows_reviewed += 1
         ident = (row["country"], row["key"])
         identity_primary.setdefault(ident, row)
         channel_id = (row["a"].get("tvg-id") or row["a"].get("channel-id") or "").strip().casefold()
@@ -470,6 +470,7 @@ def main():
     matched_backup_alternates = 0
     orphan_backup_candidates = 0
     unresolved_orphans_retained = 0
+    ineligible_backup_rows_reviewed = 0
     adult_orphans_restored = 0
     for row in backup_rows:
         original_group = str(row["original_group"] or "").strip().casefold()
@@ -688,6 +689,7 @@ def main():
         f"- Eligible orphan Backup rows promoted to primary: {promoted_orphans}",
         f"- Clearly identified Adult orphans restored to Adult: {adult_orphans_restored}",
         f"- Ineligible/unclassified orphan Backup rows retained: {unresolved_orphans_retained}",
+        f"- Policy-ineligible matching Backup alternates moved to Review: **{ineligible_backup_rows_reviewed}**",
         "- Bangladesh and Pakistan use fixed country groups and accept all genres; India uses fixed Indian groups, excludes News/Religious/Education/Knowledge/Business/Finance/Farming, and permits Kids/Sports.",
         "- All other countries are Movies/Music only. A dedicated non-fixed country group requires at least five unique primary identities; Backup and Review never count.",
         "- Ineligible, ambiguous and unknown-country primary/queue rows are quarantined in Review; only policy-eligible orphan Backup rows are promoted. Matching working alternates remain in Backup.",
@@ -710,6 +712,7 @@ def main():
                       "orphan_backup_candidates": orphan_backup_candidates,
                       "promoted_orphans": promoted_orphans,
                       "unresolved_orphans_retained": unresolved_orphans_retained,
+                      "ineligible_backup_rows_reviewed": ineligible_backup_rows_reviewed,
                       "groups": dict(group_counts)}, ensure_ascii=False))
 
 if __name__ == "__main__":
