@@ -425,17 +425,17 @@ def main():
         "## Source playlist fingerprints", "",
         *[f"- {path.name} SHA-256: **{summary[path.name]['sha256']}**" for path in PLAYLISTS],
         "",
-        "Only missing country/language fields and blank channel-id fields were filled. Country may also come from dedicated country-group labels; generic genre groups are never used as country evidence. Sources: exact playlist tvg-id/channel-id, unique exact channel names, and iptv-org channel/feed metadata. Unresolved broadcast languages are marked und (ISO 639-2 undetermined), never guessed. iptv-org catalogue status: {}.".format(external_status),
-        "The script does not modify tvg-id, tvg-name, tvg-logo, tvg-chno, group-title, stream URLs, or Backup/Review/Adult/Not Playing entries. Existing channel-id values are preserved.", "",
+        "Only missing country/language fields, blank channel-id fields, and explicit source-verified name overrides are applied. Country may also come from dedicated country-group labels; generic genre groups are never used as country evidence. Sources: exact playlist tvg-id/channel-id, unique exact channel names, and iptv-org channel/feed metadata. Unresolved broadcast languages are marked und (ISO 639-2 undetermined), never guessed. iptv-org catalogue status: {}.".format(external_status),
+        "The only current name override is cine.box → Arena Life, backed by the official Vivacom lineup and Bulgarian regulator record; the existing tvg-id is retained for EPG continuity. No stream URLs, tvg-logo, tvg-chno, group-title, or Backup/Review/Adult rows are changed.", "",
         "## Playlist results", "",
-        "| Playlist | Entries changed | Country fields filled | Language fields filled | Channel IDs filled | Country-group fills | Language marked undetermined | Active entries still missing either field | Stream URL inventory | SHA-256 |",
-        "|---|---:|---:|---:|---:|---:|---|---|",
+        "| Playlist | Entries changed | Verified name overrides | Country fields filled | Language fields filled | Channel IDs filled | Country-group fills | Language marked undetermined | Active entries still missing either field | Stream URL inventory | SHA-256 |",
+        "|---|---:|---:|---:|---:|---:|---:|---|---|",
     ]
     for path in PLAYLISTS:
         item = summary[path.name]
         inv = inventory_hash[path.name]
         lines.append(
-            f"| {path.name} | {item.get('entries_changed', 0)} | {item.get('country_fields_filled', 0)} | "
+            f"| {path.name} | {item.get('entries_changed', 0)} | {item.get('verified_name_overrides', 0)} | {item.get('country_fields_filled', 0)} | "
             f"{item.get('language_fields_filled', 0)} | {item.get('channel_id_fields_filled', 0)} | "
             f"{item.get('country_fields_filled_from_group', 0)} | {item.get('language_fields_marked_undetermined', 0)} | "
             f"{item.get('entries_missing_country_or_language_after', 0)} | unchanged ({inv[:12]}...) | {item['sha256']} |"
@@ -452,6 +452,7 @@ def main():
     for playlist, item in summary.items():
         print(
             f"  {playlist}: entries changed={item.get('entries_changed', 0)}, "
+            f"verified names={item.get('verified_name_overrides', 0)}, "
             f"country={item.get('country_fields_filled', 0)}, "
             f"language={item.get('language_fields_filled', 0)}, "
             f"undetermined={item.get('language_fields_marked_undetermined', 0)}, "
