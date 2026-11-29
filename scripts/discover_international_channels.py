@@ -194,20 +194,30 @@ def is_adult_channel(a,name):
 
 def discovery_eligibility(a,name,allow_legacy_group=False):
  code=country_code(a)
- # Fashion TV is an explicit global exception, not a Movies/Music genre.
- if FASHION_RE.search(f'{name} {a.get("tvg-name","")}'):
-  return 'Fashion TV',None,code
+ # Existing Adult rows are protected by the writer; discovery adds no new Adult rows.
  if is_adult_channel(a,name):
-  if BAD_NAME_RE.search(name): return None,'test/VOD/non-TV name',code
-  return 'Adult',None,code
+  return None,'new adult candidates are not eligible; existing Adult rows are protected',code
  target, reason, code = policy(a,name,allow_legacy_group=allow_legacy_group)
  if target is None: return None,reason,code
+ if code in {'BD','PK'}:
+  return ('Bangladesh' if code=='BD' else 'Pakistani'),None,code
+ if code=='IN':
+  indian_reason=bd_discovery.prohibited_channel(a,name,'IN',iptv_discovery=True)
+  if indian_reason: return None,indian_reason,code
+  candidate_text=' '.join((name,a.get('tvg-name',''),a.get('tvg-id',''),a.get('channel-id','')))
+  if ISLAMIC_RE.search(candidate_text):
+   return None,'Indian Religious channel is prohibited (including Islamic channels)',code
+  if target in {'Kids','Sports'}: return target,None,code
+  if target in {'News','Religious','Documentary & Wildlife','Fashion TV'}:
+   return None,f'Indian {target} channels are prohibited',code
+  if target in {'Indian Bangla','Indian Movies','Indian Music','Indian Entertainment'}:
+   return target,None,code
+  return None,'Indian channel has an ambiguous or prohibited genre',code
  if target in {'News','Religious','Kids','Sports','Documentary & Wildlife','Fashion TV'}:
-  label='news' if target=='News' else target.casefold()
-  return None,f'{label} is outside the worldwide Movie/Music-only discovery policy',code
+  return None,f'{target} is outside the non-BD/IN/PK Movies/Music-only policy',code
  candidate_text=' '.join((name,a.get('tvg-name',''),a.get('tvg-id',''),a.get('channel-id','')))
- if re.search(r'\b(?:adult|xxx|porn|erotic|redlight|playboy|penthouse|hustler|brazzers|dorcel)\b',candidate_text,re.I):
-  return None,'adult is outside the worldwide Movie/Music-only discovery policy',code
+ if re.search(r'\\b(?:adult|xxx|porn|erotic|redlight|playboy|penthouse|hustler|brazzers|dorcel)\\b',candidate_text,re.I):
+  return None,'adult is outside the non-BD/IN/PK Movies/Music-only policy',code
  group_text=(a.get('group-title') or '').strip()
  group_key=norm(group_text)
  if group_text and group_key not in INTERNAL_QUEUE_GROUPS and not (allow_legacy_group and group_key=='international'):
@@ -216,9 +226,6 @@ def discovery_eligibility(a,name,allow_legacy_group=False):
    return None,'source category is not Movies or Music',code
  genre=infer_genre(a,name)
  if genre not in {'Movies','Music'}: return None,'channel is not clearly Movies or Music',code
- if code=='BD': return 'Bangladesh',None,code
- if code=='PK': return 'Pakistani',None,code
- if code=='IN': return ('Indian Movies' if genre=='Movies' else 'Indian Music'),None,code
  return ('International Movies' if genre=='Movies' else 'International Music'),None,code
 def safe_url(url):
  """Reject credential-bearing streams and proxy/worker relay endpoints."""
