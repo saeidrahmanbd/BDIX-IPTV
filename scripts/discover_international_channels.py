@@ -515,57 +515,53 @@ def main():
  for b in all_blocks:
   a=attrs(b[0]); name=name_of(b); old=a.get("group-title","").strip(); group=old
   old_key=old.casefold(); genre=""; is_new=url_of(b) in addition_urls
-  if not is_new and old_key=="review":
-   # Health review rows are owned by the stream checker; discovery must not reclassify them.
-   normalized.append(b)
-   continue
+   if not is_new and old_key=="review":
+    # Health review rows are owned by the stream checker; discovery must not reclassify them.
+    normalized.append(b)
+    continue
    elif not is_new and FASHION_RE.search(name) and old_key not in {"backup","backups","new backup","new backups"}:
     target,reason,code=discovery_eligibility(a,name,allow_legacy_group=True)
     group=target or "Review"
     migrated.append((name,old,group))
-  elif old_key in {"new backup","new backups"} and not is_new:
-   policy_a=dict(a); policy_a["group-title"]="New Backups"
-   base,reason,policy_code,genre=queue_policy(policy_a,name)
-   if base is None:
-    filtered_existing.append((name,old,reason or "entry is not confidently classifiable under country policy"))
-    continue
-   if not safe_url(url_of(b)):
-    filtered_existing.append((name,old,"unsafe or tokenized URL"))
-    continue
-   queue_logo=localize_existing_logo(a,name) or localize_existing_logo(canonical,cname)
-   if queue_logo:
-    b[0]=set_attr(b[0],"tvg-logo",queue_logo)
-   else:
-    b[0]=re.sub(r'\s+tvg-logo="[^"]*"', "", b[0], count=1)
-   group="New Backups"
-  elif old_key=="new channels" and not is_new:
-   policy_a=dict(a); policy_a["group-title"]="New Channels"
-   base,reason,policy_code,genre=queue_policy(policy_a,name)
-   if base is None:
-    filtered_existing.append((name,old,reason or "entry is not confidently classifiable under country policy"))
-    continue
-   if not safe_url(url_of(b)):
-    filtered_existing.append((name,old,"unsafe or tokenized URL"))
-    continue
-   queue_logo=localize_existing_logo(a,name)
-   if queue_logo:
-    b[0]=set_attr(b[0],"tvg-logo",queue_logo)
-   else:
-    b[0]=re.sub(r'\s+tvg-logo="[^"]*"', "", b[0], count=1)
-   group="New Channels"
-  elif old_key=="international" and not is_new:
-   group,reason,genre=existing_international_target(a,name,country_groups)
-   if group is None:
-     # Non-compliant or ambiguous legacy streams are quarantined for review.
+   elif old_key in {"new backup","new backups"} and not is_new:
+    policy_a=dict(a); policy_a["group-title"]="New Backups"
+    base,reason,policy_code,genre=queue_policy(policy_a,name)
+    if base is None or not safe_url(url_of(b)):
      group="Review"
      migrated.append((name,old,"Review"))
-  elif is_new:
-   policy_a=dict(a); policy_a["group-title"]="New Backups" if old_key in {"new backup","new backups"} else "New Channels"
-   base,reason,policy_code,genre=queue_policy(policy_a,name)
-   if base is None or not safe_url(url_of(b)):
-    filtered_existing.append((name,old,reason or "unsafe or ineligible discovery candidate"))
-    continue
-   group=("New Backups" if old_key in {"new backup","new backups"} else ("Adult" if base == "Adult" else "New Channels"))
+    else:
+     queue_logo=localize_existing_logo(a,name)
+     if queue_logo:
+      b[0]=set_attr(b[0],"tvg-logo",queue_logo)
+     else:
+      b[0]=re.sub(r"\\s+tvg-logo=\"[^\"]*\"", "", b[0], count=1)
+     group="New Backups"
+   elif old_key=="new channels" and not is_new:
+    policy_a=dict(a); policy_a["group-title"]="New Channels"
+    base,reason,policy_code,genre=queue_policy(policy_a,name)
+    if base is None or not safe_url(url_of(b)):
+     group="Review"
+     migrated.append((name,old,"Review"))
+    else:
+     queue_logo=localize_existing_logo(a,name)
+     if queue_logo:
+      b[0]=set_attr(b[0],"tvg-logo",queue_logo)
+     else:
+      b[0]=re.sub(r"\\s+tvg-logo=\"[^\"]*\"", "", b[0], count=1)
+     group="New Channels"
+   elif old_key=="international" and not is_new:
+    group,reason,genre=existing_international_target(a,name,country_groups)
+    if group is None:
+     group="Review"
+     migrated.append((name,old,"Review"))
+   elif is_new:
+    policy_a=dict(a); policy_a["group-title"]="New Backups" if old_key in {"new backup","new backups"} else "New Channels"
+    base,reason,policy_code,genre=queue_policy(policy_a,name)
+    if base is None or not safe_url(url_of(b)):
+     group="Review"
+     migrated.append((name,old,"Review"))
+    else:
+     group=("New Backups" if old_key in {"new backup","new backups"} else ("Adult" if base == "Adult" else "New Channels"))
   else:
    # Preserve unrelated existing entries. Remove only the two exact false
    # positives from earlier discovery runs; do not broadly reclassify
