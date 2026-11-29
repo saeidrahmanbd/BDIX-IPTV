@@ -43,5 +43,43 @@ class CrossPlaylistMetadataBackfillTests(unittest.TestCase):
         self.assertEqual(counts["entries_changed"], 0)
 
 
+    def test_verified_cinebox_rename_preserves_stable_id_and_stream_url(self):
+        source = (
+            '#EXTINF:-1 tvg-id="cinebox.bg@SD" channel-id="cinebox.bg@SD" '
+            'tvg-name="cine.box" tvg-country="BG" tvg-language="bul" '
+            'group-title="Bulgaria",cine.box\\n'
+            'https://example.invalid/cinebox.m3u8\\n'
+        )
+        updated, counts = backfill_text(source, {}, {})
+        self.assertIn('tvg-id="cinebox.bg@SD"', updated)
+        self.assertIn('channel-id="cinebox.bg@SD"', updated)
+        self.assertIn('tvg-name="Arena Life"', updated)
+        self.assertIn('group-title="Bulgaria",Arena Life', updated)
+        self.assertIn('https://example.invalid/cinebox.m3u8', updated)
+        self.assertEqual(counts["verified_name_overrides"], 1)
+        self.assertEqual(counts["entries_changed"], 1)
+
+    def test_verified_name_override_does_not_touch_review_rows(self):
+        source = (
+            '#EXTINF:-1 tvg-id="cinebox.bg@SD" tvg-name="cine.box" '
+            'group-title="Review",cine.box\\n'
+            'https://example.invalid/cinebox-review.m3u8\\n'
+        )
+        updated, counts = backfill_text(source, {}, {})
+        self.assertEqual(updated, source)
+        self.assertEqual(counts["verified_name_overrides"], 0)
+
+    def test_ambiguous_persiana_feed_is_not_guessed_by_metadata_backfill(self):
+        source = (
+            '#EXTINF:-1 tvg-id="PersianaVibe.fr@HD" channel-id="PersianaVibe.fr@HD" '
+            'tvg-name="Persiana Vibe" tvg-country="FR" tvg-language="fas" '
+            'group-title="France",Persiana Vibe\\n'
+            'https://raphls.persiana.live/hls/stream.m3u8\\n'
+        )
+        updated, counts = backfill_text(source, {}, {})
+        self.assertEqual(updated, source)
+        self.assertEqual(counts["verified_name_overrides"], 0)
+
+
 if __name__ == "__main__":
     unittest.main()
