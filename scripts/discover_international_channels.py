@@ -121,9 +121,6 @@ def policy(a,name,allow_legacy_group=False):
  group_text=(a.get("group-title") or "").strip().casefold()
  group_parts=[norm(part) for part in re.split(r"[;,|/]+",group_text) if part.strip()]
  text=f"{name} {a.get('tvg-name','')} {a.get('tvg-id','')} {a.get('channel-id','')}"
- # Apply permanent bans before genre shortcuts (e.g. Kids/Sports), so banned identities never enter discovery queues.
- blocked=bd_discovery.prohibited_channel(a,name,code,discovery=True)
- if blocked: return None,blocked,code
  if BAD_NAME_RE.search(name): return None,"test/VOD/non-TV name",code
  name_key=norm(name)
  if not name or name_key in {"","na","unknown","test","demo","sample","placeholder","newchannel","unnamed","noname","notavailable","channel","tv"}:
@@ -147,6 +144,8 @@ def policy(a,name,allow_legacy_group=False):
  if code=="PK":
   return "Pakistani",None,code
 
+ if code=="IN":
+  indian_reason=bd_discovery.prohibited_channel(a,name,"IN",discovery=True)
   if indian_reason: return None,indian_reason,code
   content_hint=norm(str(a.get("tvg-content","")))
   movie=any(part in MOVIE_CATEGORY_PARTS for part in group_parts) or bool(MOVIE_NAME_RE.search(text)) or content_hint in {"movie","movies","film","films"}
@@ -194,6 +193,9 @@ def is_adult_channel(a,name):
 def discovery_eligibility(a,name,allow_legacy_group=False):
   """Apply the owner's country-specific policy to new International candidates."""
   code=country_code(a)
+  # Use a neutral country to run only the global permanent-name/ID ban check.
+  permanent_reason=bd_discovery.prohibited_channel(a,name,"US",discovery=True)
+  if permanent_reason: return None,permanent_reason,code
   if is_adult_channel(a,name):
    return ("Adult",None,code) if not BAD_NAME_RE.search(name) else (None,"test/VOD/non-TV name",code)
   base,reason,code=policy(a,name,allow_legacy_group=allow_legacy_group)
