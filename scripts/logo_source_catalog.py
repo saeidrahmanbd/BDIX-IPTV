@@ -96,7 +96,6 @@ TV_LOGO_REPO = "https://github.com/tv-logo/tv-logos"
 # accepts explicit logo-marked <img> elements; OG images are allowed only for
 # station profile pages where they are commonly the station avatar.
 DIRECT_PAGE_HINTS = {
-    "Persiana Vibe": ("https://www.persianagroup.tv/", False),
     "Tarab": ("https://shahid.mbc.net/en/livestream/Tarab/livechannel-49922763510387", True),
     "Al Sunnah TV": ("https://www.youtube.com/channel/UCROKYPep-UuODNwyipe6JMw", True),
     "Chikitoonz": ("https://www.youtube.com/channel/UCdOt67on3VKOqffSpBV1mfQ", True),
@@ -190,12 +189,12 @@ DIRECT_LOGO_HINTS = {
         "license": "Community playlist source attribution; original TVS branding rights retained by the broadcaster",
         "license_url": "",
     },
-    "DanceTV Algorhythm": {
-        "url": "https://www.dancetv.net/img/icons/channels/algorhythm.jpg",
-        "format": "JPEG",
-        "page": "https://www.dancetv.net/tech-house/",
-        "source": "Official DanceTV channel artwork URL, corroborated by the broadcaster's public stream listing",
-        "license": "Official channel artwork; broadcaster retains rights",
+    "Eliminatorias CONCACAF": {
+        "url": "https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png",
+        "format": "PNG",
+        "page": "https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png",
+        "source": "Official Concacaf Qualifiers competition mark, published on Concacaf.com",
+        "license": "Competition mark; source attribution only, no separate copyright licence asserted",
         "license_url": "",
     },
     "Sky Sport LaLiga": {
