@@ -179,6 +179,22 @@ def find_page_logo(page_url, allow_og_image=False):
 
 # Exact station assets discovered on broadcaster/streaming-service pages.
 DIRECT_LOGO_HINTS = {
+    "Arena Life": {
+        "url": "https://www.vivacom.bg/upload/editor/Arena/arena-life-vivacom.png",
+        "format": "PNG",
+        "page": "https://www.vivacom.bg/bg/residential/television/channels",
+        "source": "Official Vivacom channel lineup; Bulgarian regulator records the cine.box service as renamed to Arena Life",
+        "license": "Copyright holder",
+        "referer": "https://www.vivacom.bg/",
+    },
+    "Tarab": {
+        "url": "https://assets.mbcmood.com/channels/1738059679TARAB_Logo.png",
+        "format": "PNG",
+        "page": "https://shahid.mbc.net/en/livestream/tarab/livechannel-49922763510387",
+        "source": "Official MBC Shahid channel logo asset",
+        "license": "Copyright holder",
+        "referer": "https://shahid.mbc.net/",
+    },
     "TVS Music Network": {
         "url": "https://i.imgur.com/pXOyNEy.png",
         "format": "PNG",
