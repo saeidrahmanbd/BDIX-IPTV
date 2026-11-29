@@ -410,10 +410,20 @@ def probe_mode(playlist, report, baseline, mode):
                         f"- Moved unverified {e['group']} candidate {e['name']} to Review — probe was inconclusive ({reason})."
                     )
             elif e["group"].casefold() == "fashion tv":
-                counts["inconclusive Fashion TV primaries retained in Fashion TV"] += 1
-                details.append(
-                    f"- Retained Fashion TV candidate {e['name']} in Fashion TV — probe was inconclusive ({reason}); Fashion TV is always allowed."
-                )
+                target, eligibility_reason, code = discovery.discovery_eligibility(e["attrs"], e["name"])
+                if target is None:
+                    current = update_lines.get(e["start"], e["extinf"])
+                    current = discovery.set_attr(current, "group-title", "Review")
+                    current = discovery.set_attr(current, "x-discovery-hold-reason", "country-genre-policy-ineligible")
+                    update_lines[e["start"]] = current
+                    counts["ineligible Fashion TV rows moved to Review"] += 1
+                    details.append(f"- Moved {e['name']} from Fashion TV to Review — {eligibility_reason or 'not eligible'}; probe was inconclusive ({reason}).")
+                else:
+                    current = update_lines.get(e["start"], e["extinf"])
+                    current = discovery.set_attr(current, "group-title", target)
+                    update_lines[e["start"]] = current
+                    counts["Fashion TV rows reclassified under country policy"] += 1
+                    details.append(f"- Reclassified {e['name']} from Fashion TV to {target} under country-specific policy.")
             else:
                 counts["inconclusive streams retained for manual review"] += 1
                 details.append(
@@ -442,10 +452,6 @@ def probe_mode(playlist, report, baseline, mode):
         counts["verified Adult primary streams retained in Adult"] += sum(
             1 for e in probe_targets
             if e["start"] in verified_starts and e["group"].casefold() == "adult"
-        )
-        counts["verified Fashion TV primary streams retained in Fashion TV"] += sum(
-            1 for e in probe_targets
-            if e["start"] in verified_starts and e["group"].casefold() == "fashion tv"
         )
     if mode == "international":
         # Before the pre-publish validator runs, promote a verified orphan
@@ -696,7 +702,7 @@ def final_mode(playlist, report, baseline, mode):
             f"- Discovery queue rows with non-local/broken logos: {len(queue_logo_issues)}",
             f"- New Backup identity/duplicate-primary issues: {len(backup_identity_issues)}",
             "- Existing unrelated playlist defects and incomplete nonessential country metadata do not block discovery.",
-            "- New Channels retains eligible Movies/Music primaries for owner review; Adult and Fashion TV use their dedicated groups. Fashion TV is always allowed. Inconclusive alternates are held in Review.",
+            "- International discovery applies Bangladesh/Pakistan unrestricted genres, India-specific exclusions with Kids/Sports allowed, and Movies/Music-only eligibility elsewhere. Adult remains protected; ineligible or ambiguous candidates stay in Review.",
         ]
         if errors:
             body += ["", "### Blockers", *(f"- {error}" for error in errors[:100])]
@@ -832,18 +838,15 @@ def final_mode(playlist, report, baseline, mode):
             # not the destination country-group label (e.g. "Albania" or "United States").
             policy_attrs = dict(attrs)
             policy_attrs["group-title"] = "International"
-            target, reason, policy_country = discovery.policy(
+            target, reason, policy_country = discovery.discovery_eligibility(
                 policy_attrs, e["name"], allow_legacy_group=True
             )
-            # Adult and Fashion TV are explicit global discovery exceptions;
-            # neither requires a Movies/Music content tag.
+            # Adult remains protected. Other entries must satisfy the same
+            # country-specific policy used by discovery and reorganization.
             if discovery.is_adult_channel(attrs, e["name"]):
                 pass
             elif target is None:
                 policy_issues.append(f"country/content policy: {e['name']} ({reason or 'not eligible'})")
-            elif target == "Fashion TV":
-                pass
-            # Pakistan is unrestricted by genre; only its primary-group threshold applies.
             elif policy_country not in {"BD", "IN", "PK"}:
                 content = attrs.get("tvg-content", "").strip().casefold()
                 if content not in {"movie", "movies", "film", "films", "music", "musics"}:
