@@ -279,6 +279,8 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"US"}, "World Sports", "Sports"))
         self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"ES","tvg-content":"Sports"}, "Sports TV", "Spain"))
         self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"US"}, "Fashion TV", "Fashion TV"), "")
+        self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"IN","tvg-id":"NDTVGoodTimes.in@SD"}, "NDTV Good Times", "Indian Entertainment"), "")
+        self.assertIn("India excludes", intl_validator.genre_group_policy_error({"tvg-country":"IN","tvg-id":"NDTV.in"}, "NDTV 24x7", "Indian Entertainment"))
         self.assertTrue(intl_validator.genre_group_policy_error({"tvg-country":"US"}, "World Music", "Fashion TV"))
         self.assertEqual(reorg.classify({"tvg-country":"US"}, "Fashion TV", "Fashion TV", "US")[0], "Fashion TV")
         self.assertIsNone(discovery.discovery_eligibility({"tvg-country":"US","group-title":"Fashion"}, "Fashion TV")[0])
