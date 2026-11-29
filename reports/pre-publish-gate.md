@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-11-29T03:46:34+00:00**
-Source playlist SHA-256: **d6d8eff13d9a9dfaa09bfb8146fb7df4a981abad7bfa8c9955c25ae8dbf3e6e5**
+Generated: **2026-11-29T03:52:26+00:00**
+Source playlist SHA-256: **6b2c59026ddd038358936ceb8e9b9b892c3d42d57d5bba9997179fde64444071**
 
 Status: **BLOCK**
 
@@ -27,7 +27,7 @@ Status: **BLOCK**
 - Entries missing tvg-language: **1**
 - Raw resolution/geoblock name tags: **7**
 - Missing logos in active groups: **7**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **1**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
@@ -66,7 +66,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-- **Citi Channel Online (720p)**
+None.
 
 ## Metadata conflicts
 
