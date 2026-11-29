@@ -410,15 +410,23 @@ def primary_target(base,code,country_groups):
  if code in country_groups and country_group(code):return country_group(code)
  return "International"
 def existing_international_target(a,name,country_groups):
- # Revalidate legacy catch-all rows. Bangladesh, India and Pakistan retain
- # their country-specific genre rules; Pakistan still needs five primary identities
- # before it receives the dedicated Pakistani group. Other countries are Movie/Music only.
- policy_a=dict(a); policy_a["group-title"]="International"
- base,reason,code=policy(policy_a,name,allow_legacy_group=True)
- genre=infer_genre(policy_a,name)
- if base is None or (code not in {"BD","IN","PK"} and not genre):
-  return None,reason or "entry is not confidently classifiable under country policy",genre
- return primary_target(base,code,country_groups),None,genre
+  """Return a policy-eligible primary target; ineligible/ambiguous rows stay Review."""
+  policy_a=dict(a)
+  policy_a["group-title"]="International"
+  target,reason,code=discovery_eligibility(policy_a,name,allow_legacy_group=True)
+  if target is None:
+   return None,reason or "entry is not eligible under country-specific policy",infer_genre(policy_a,name)
+  if target=="Adult":
+   return "Adult",None,"Adult"
+  if target=="Fashion TV":
+   return None,"Fashion TV is not an allowed country/genre exception","Fashion TV"
+  if code=="BD": return "Bangladesh",None,infer_genre(policy_a,name)
+  if code=="PK":
+   return ("Pakistani" if code in country_groups else "International"),None,infer_genre(policy_a,name)
+  if code=="IN": return target,None,infer_genre(policy_a,name)
+  if code in country_groups and country_group(code):
+   return country_group(code),None,infer_genre(policy_a,name)
+  return target,None,infer_genre(policy_a,name)
 def existing_primary_index(blocks):
  """Index established identities and discovery queues, but not quarantined Review rows.
 
