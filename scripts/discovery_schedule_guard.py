@@ -621,21 +621,18 @@ MAX_WATCHDOG_DISPATCHES_PER_DAY = 2
 def watchdog_dispatch_count(
     runs: list[dict[str, Any]], current_revision: str | None = None
 ) -> int:
-    """Count automatic watchdog dispatches for the current main revision only.
+    """Count every automatic watchdog dispatch for the Bangladesh date.
 
-    A new main revision may contain a fix for the failure that exhausted the
-    previous revision's retry budget. Keep the daily breaker strict within one
-    revision, while allowing a bounded fresh budget after code changes.
+    A report-only or unrelated main-branch commit must not reset the daily
+    retry budget. Otherwise repeated commits can make the watchdog dispatch
+    indefinitely while each log misleadingly restarts at attempt 1/2.
+    ``current_revision`` remains accepted for compatibility with callers but
+    intentionally does not partition the safety budget.
     """
     return sum(
         1 for run in runs
         if str(run.get("event") or "").casefold() == "workflow_dispatch"
         and str((run.get("actor") or {}).get("login") or "").casefold() == "github-actions[bot]"
-        and (
-            current_revision is None
-            or not run.get("head_sha")
-            or str(run.get("head_sha")) == current_revision
-        )
     )
 
 
@@ -689,7 +686,7 @@ def _recover_workflow(
             f"Recovery circuit breaker OPEN for {workflow_file} on {target_date}: "
             f"{automatic_dispatches} automatic watchdog dispatches already ran{revision_note} "
             f"(limit {MAX_WATCHDOG_DISPATCHES_PER_DAY}). No further dispatch will be sent today; "
-            "a new main revision receives a fresh bounded retry budget."
+            "the daily retry budget is shared across all main revisions."
         )
         return
     busy_writer = active_blocking_writer(client, workflow_file, target_date)
