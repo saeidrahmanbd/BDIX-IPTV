@@ -848,6 +848,34 @@ def reconcile_published_recovery_report(playlist_text, report_text, history):
         restored.append((name, destination))
         candidates[destination] -= 1
 
+    # Rows that were already policy-ineligible when the successful probe ran
+    # never appear in the ordinary "Recovered streams" list. Include them in
+    # the explicit policy-retained section so the report accounts for every
+    # successful Review recheck, not only rows that were briefly restored.
+    retained_counts = Counter(norm_name(name) for name in retained)
+    for block in blocks:
+        if group_of(block[0]).casefold() != REVIEW.casefold():
+            continue
+        entry_urls = urls(block)
+        if len(entry_urls) != 1:
+            continue
+        key = stream_key(block[0], entry_urls[0])
+        record = history.get("entries", {}).get(key, {})
+        original_group = str(record.get("original_group") or "").strip()
+        if (
+            record.get("last_status") == "ok"
+            and record.get("last_ok_date") == check_date
+            and original_group
+            and original_group.casefold() != REVIEW.casefold()
+        ):
+            name = name_of(block[0])
+            normalized = norm_name(name)
+            if retained_counts[normalized] > 0:
+                retained_counts[normalized] -= 1
+                continue
+            retained.append(name)
+            retained_counts[normalized] += 1
+
     lines = ["", *([f"- **{name}** — restored to **{group}**" for name, group in restored] or ["None."])]
     if retained:
         lines += ["", "## Successfully probed; retained in Review by policy", ""]
@@ -856,14 +884,16 @@ def reconcile_published_recovery_report(playlist_text, report_text, history):
             for name in retained
         ]
     replacement = "## Recovered streams\n" + "\n".join(lines) + next_heading + remainder
-    prefix = re.sub(
-        r"(?m)^- Restored from Review to primary/Backup/discovery queue: \*\*\d+\*\*$",
+    metric_pattern = re.compile(
+        r"(?m)^- Restored from Review to primary/Backup/discovery queue: \*\*\d+\*\*$"
+    )
+    if not metric_pattern.search(section[0]):
+        raise ValueError("Published recovery total is missing during policy reconciliation")
+    prefix = metric_pattern.sub(
         f"- Restored from Review to primary/Backup/discovery queue: **{len(restored)}**",
         section[0],
         count=1,
     )
-    if prefix == section[0]:
-        raise ValueError("Published recovery total is missing during policy reconciliation")
     return prefix + replacement
 
 
