@@ -1,14 +1,14 @@
 # International Channel Discovery
 
-- Last scan: 2026-11-29T20:53:43+06:00 (Asia/Dhaka)
+- Last scan: 2026-11-29T21:59:28+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12245
-- Existing playlist records: 3330
+- Existing playlist records: 3329
 - Existing logo references localized/repaired: 0
 - Existing logo references removed because no safe local asset was available: 0
 - Exact source URLs already in playlist: 2180
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 279
+- New eligible source records after URL/policy filtering: 278
 - Adult channels discovered directly into Adult: 0
 - Country threshold: 5 unique primary identities for every country except Bangladesh and India, including Pakistan.
 - Bangladesh and Pakistan accept all genres. India excludes News, all Religious, Educational/Knowledge, Business/Finance and Farming while allowing Kids and Sports. Other countries are Movies/Music only. Protected Adult entries remain in Adult; unknown or ineligible identities are quarantined in Review.
@@ -17,8 +17,8 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - Only discovery queues are filtered. Eligible orphan Backup rows with no matching primary identity are migrated into their primary group before the five-channel threshold is evaluated; valid alternate streams remain in Backup.
 - The workflow probes newly discovered and queued stream URLs; inconclusive candidates remain in review queues for manual checking, and only definitively dead streams are removed.
 - New Channels staged for manual review: 50
-- New Backups staged for manual review: 21
-- Category migrations: 12
+- New Backups staged for manual review: 19
+- Category migrations: 10
 - Existing discovery-queue entries removed: 0
 
 ## New primary channels
@@ -52,6 +52,7 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - **Oli TV (India) (1080p)** — New Channels — IN — https://hlslive.olidigital.in/olitv/olitv/index.m3u8
 - **Periyar Vision (1080p)** — New Channels — IN — https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
 - **Powran Media (720p) [Not 24/7]** — New Channels — IN — https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
+- **Q TV (576p)** — New Channels — IN — http://163.61.226.31:9981/stream/channelid/359164420?profile=pass
 - **Sony Pal (576p)** — New Channels — IN — http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass
 - **South Vision (1080p)** — New Channels — IN — https://live.skystream.in/live/southvsnklm/index.m3u8
 - **Spondon (1080p)** — New Channels — IN — https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8
@@ -72,7 +73,6 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - **AMC Latin America (1080p)** — New Channels — US — http://15.204.246.24:8080/AMCHD/index.m3u8
 - **Film & Arts (1080p)** — New Channels — AR — http://15.204.246.24:8080/FilmArtsHD/index.m3u8
 - **FilmUA Live** — New Channels — UA — https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
-- **HomePlus** — New Channels — IR — https://homeplushls.wns.live/hls/stream.m3u8
 
 ## Adult channels added directly to Adult
 
@@ -88,7 +88,6 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - **ETV Plus** — IN — https://d1qqzrxc7kpb0u.cloudfront.net/v1/50e3ae620bd6496cb3ac4294c877c36a/airtTA6RA.m3u8
 - **Mazhavil Manorama** — IN — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ad6c59acd03b4b5a9928e32d7fee66db/index.m3u8
 - **MH One Dil Se** — IN — https://fta.ektv.in/live/351/master.m3u8
-- **Q TV** — IN — http://163.61.226.31:9981/stream/channelid/359164420?profile=pass
 - **Zee Bangla** — IN — http://103.16.24.4:8083/10.m3u8
 - **Boishakhi TV** — BD — https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 - **DD Assam** — IN — https://fta.ektv.in/live/672/master.m3u8
@@ -97,7 +96,6 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - **DD Tripura** — IN — https://fta.ektv.in/live/661/master.m3u8
 - **MH One** — IN — https://fta.ektv.in/live/353/master.m3u8
 - **Duronto TV** — BD — https://box.bbaria.net/DurontoTV/index.m3u8
-- **Unique TV** — IN — http://163.61.226.31:9981/stream/channelid/1687023184?profile=pass
 - **8XM** — PK — https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 - **Waseb TV** — PK — http://103.250.28.74:8000/play/a04k/index.m3u8
 
@@ -113,46 +111,44 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - **FashionTV Paris L'Original**: `Fashion TV` → `Review`
 - **FashionTV Secrets**: `Fashion TV` → `Review`
 - **FashionTV Secrets**: `Fashion TV` → `Review`
-- **Unique TV**: `New Backups` → `Review`
-- **Unique TV**: `New Backups` → `Review`
 
 ## Existing discovery-queue entries removed
 
 
 ## Rejections
 
-- Indian News/Religious/Educational/Knowledge/Business/Finance/Farming is prohibited: 446
-- Indian religious channel is prohibited: 1
+- Indian News/Religious/Educational/Knowledge/Business/Finance/Farming is prohibited: 13
+- Indian news channel is prohibited: 296
+- Indian religious channel is prohibited: 130
 - TV series is not a dedicated Movie/Music channel: 24
 - ambiguous Movie/Music classification: 1
 - country is unknown or ambiguous: 5
 - general entertainment is not a dedicated Movie/Music channel: 70
-- known Indian prohibited brand/category is prohibited: 13
+- known Indian prohibited brand/category is prohibited: 20
 - non-real/test channel: 1
 - only Movies/Music are eligible outside Bangladesh, India and Pakistan: 2194
-- permanently banned channel: 11
+- permanently banned channel: 13
 - source category is not Movies or Music: 6526
 - test/VOD/non-TV name: 301
 - unsafe or tokenized URL: 193
 
 ## Stream verification
 
-- Run timestamp: 2026-11-29T20:54:01+06:00
+- Run timestamp: 2026-11-29T21:59:46+06:00
 - Mode: international
-- New entries and discovery queues probed: 116
-- Verified live media responses: 85
-- Verified new primary channels retained in New Channels: 61
+- New entries and discovery queues probed: 114
+- Verified live media responses: 86
+- Verified new primary channels retained in New Channels: 62
 - Verified alternate streams retained in New Backups: 24
 - Inconclusive candidates retained for manual review: 10
-- Unverified backup streams moved to Review: 4
-- Definitively dead new candidates removed: 17
+- Unverified backup streams moved to Review: 3
+- Definitively dead new candidates removed: 15
 - Duplicate newly discovered stream entries removed: 0
 - Country-group rows consolidated after stream probing: 0
 - Logo references localized to authentic repository assets: 1
-- Candidates retained without authentic local logos (no placeholder used): 29
+- Candidates retained without authentic local logos (no placeholder used): 30
 
 ### Stream probe details
-- Retained Unique TV in Review for manual review — stream probe was inconclusive (connection could not be confirmed: RemoteDisconnected).
 - Removed newly discovered AMC Latin America (1080p) from New Channels — HTTP 404.
 - Kept Apna Punjab TV (India) (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Kept Ayush Next Communication Network (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
@@ -164,6 +160,7 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - Kept CC NET (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Retained CCTV Kunnamkulam (720p) in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: URLError).
 - Kept CCTV Kunnamkulam (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Retained CinemaWorld Vietnam in New Channels for manual review — stream probe was inconclusive (response did not clearly identify a live media stream).
 - Retained Cinemax Asia Vietnam in New Channels for manual review — stream probe was inconclusive (response did not clearly identify a live media stream).
 - Kept Citi Channel Online (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered City Channel HD (1080p) from New Channels — HTTP 404.
@@ -175,24 +172,23 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - Removed newly discovered FilmUA Live from New Channels — HTTP 404.
 - Removed newly discovered Green TV (1080p) from New Channels — HTTP 404.
 - Removed newly discovered HarPal Geo (360p) from New Channels — HTTP 404.
-- Removed newly discovered HomePlus from New Channels — HTTP 404.
 - Kept K7 Keralam Channel (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered Kasargod Vision (576p) from New Channels — HTTP 404.
 - Kept KCN Kasargod (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Kept Kerala Today TV (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Kept Malabar Plus (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Kept Malappuram Cable Vision (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained N Vision (1080p) in New Channels for manual review — stream probe was inconclusive (HTTP 503; access/availability could not be confirmed).
 - Kept N Vision (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Kept Network Payyanur (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Kept New Vision HD (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Kept NewStar (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered NM Media Channel HD (1080p) from New Channels — HTTP 404.
-- Removed newly discovered Oli TV (India) (1080p) from New Channels — HTTP 404.
+- Kept Oli TV (India) (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Kept Parvasi TV (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Retained Periyar Vision (1080p) in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
 - Kept Periyar Vision (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Powran Media (720p) [Not 24/7] in New Channels for manual review — stream probe was inconclusive (HTTP 503; access/availability could not be confirmed).
 - Kept Powran Media (720p) [Not 24/7] in New Channels without tvg-logo — no authentic local repository asset was available.
+- Retained Q TV (576p) in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: RemoteDisconnected).
 - Retained Sony Pal (576p) in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: RemoteDisconnected).
 - Kept South Vision (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Kept Thanima (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
@@ -209,24 +205,18 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - Removed newly discovered DD Tripura from New Backups — HTTP 404.
 - Moved unverified alternate stream Duronto TV from New Backups to Review — probe was inconclusive (connection could not be confirmed: TimeoutError).
 - Kept Duronto TV in New Backups without tvg-logo — no authentic local repository asset was available.
-- Moved unverified alternate stream Q TV from New Backups to Review — probe was inconclusive (connection could not be confirmed: RemoteDisconnected).
 - Moved unverified alternate stream Waseb TV from New Backups to Review — probe was inconclusive (connection could not be confirmed: URLError).
 - Removed newly discovered Zee Bangla from New Backups — HTTP 404.
 
 ## Final validation
 
-- Run timestamp: 2026-11-29T20:54:01+06:00
-- Validation status: FAIL
-- M3U entries parsed: 3384
+- Run timestamp: 2026-11-29T21:59:47+06:00
+- Validation status: PASS
+- M3U entries parsed: 3383
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - Review/New Channels/New Backups/Backup ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 30
+- Discovery entries missing a logo (left blank rather than using a placeholder): 31
 - Non-local discovery logo references: 0
-- Geography/content policy issues: 1
+- Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
-
-### Blockers
-- new International candidates must remain in New Channels/New Backups, the protected Adult group, or an approved Review hold: Unique TV
-- official validator result: failure
-- country/content policy: Unique TV (permanently banned channel)
