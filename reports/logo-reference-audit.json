@@ -12543,6 +12543,7 @@
     ],
     "logos/citi-channel-online-e6479cf31989ea1e9f53.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/city-channel-ccf4f79ac480e997303f.png": [
@@ -15345,7 +15346,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/international/alternatv-720p-not-24-7.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/amc-united-states-1080p-geo-blocked.png": [
       "International-Playlist.m3u",
@@ -15395,7 +15397,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/hero-720p-not-24-7.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/history-tv18-hd-1080p-geo-blocked.png": [
       "IPTV-Playlist.m3u",
@@ -24470,6 +24473,7 @@
     ],
     "logos/citi-channel-online-e6479cf31989ea1e9f53.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/city-channel-ccf4f79ac480e997303f.png": [
@@ -27274,7 +27278,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/international/alternatv-720p-not-24-7.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/amc-united-states-1080p-geo-blocked.png": [
       "International-Playlist.m3u",
@@ -27324,7 +27329,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/hero-720p-not-24-7.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/history-tv18-hd-1080p-geo-blocked.png": [
       "IPTV-Playlist.m3u",
