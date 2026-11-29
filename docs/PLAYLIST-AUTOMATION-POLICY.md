@@ -67,7 +67,7 @@ The main-playlist publication gate verifies that every pre-existing stream URL o
 
 The former one-time owner-requested migration authorization was revoked on 2026-11-14 and its automatic workflow path has been retired. The revoked marker remains in the repository as an audit record; it is not read by production automation. Any future structural exception requires a new, explicit owner decision and a separately reviewed change; the retired queue-promotion mechanism must not be reactivated.
 
-`Review` is reserved for channels that do not stream at the time of checking and are retained for future rechecks. It is not a general-purpose holding category for policy-excluded, missing-logo, or uncertain metadata cases.
+`Review` holds temporarily unavailable streams and policy-ineligible or ambiguous rows retained for manual review/rechecks. A missing logo alone is not a reason to move a row into Review.
 
 ## International-Playlist.m3u — automation-controlled
 
@@ -75,9 +75,9 @@ Daily automation must:
 - Maintain channel metadata, authentic local logos, EPG mappings and correct country/genre grouping.
 - Probe all streams and maintain consecutive Bangladesh-calendar-day failure history.
 - Move a first-day definitive failure to `Review`; remove a stream only after three consecutive definitive failed days. A missed day restarts the streak; an inconclusive/authentication/rate-limit/geo-block result is not a definitive failure and cannot authorize deletion.
-- Re-test `Review` entries. When a row is confirmed working and still satisfies the country/genre policy, migrate it to its correct primary group; if the channel identity already has a primary stream, place the working alternate in `Backup`. Remove policy-ineligible channels from all playlist groups immediately; `Review` is only for channels temporarily unavailable pending stream rechecks.
+- Re-test `Review` entries. When a row is confirmed working and still satisfies the country/genre policy, migrate it to its correct primary group; if the channel identity already has a primary stream, place the working alternate in `Backup`. Keep policy-ineligible or ambiguous rows in `Review` for manual review; never auto-promote them. `Review` also holds temporarily unavailable streams pending rechecks.
 - Create a dedicated country group only when there are at least five unique primary channel identities for that country. Backup/alternate streams and Review rows do not count. Bangladesh and India retain their established fixed groups; Pakistan and all other country-specific groups follow the five-identity threshold.
-- Discover only dedicated Movies/Music channels worldwide, including Bangladesh, India and Pakistan; preserve existing Fashion TV entries as a legacy exception.
+- Discover Bangladesh and Pakistan channels across all genres. For India, exclude News, every Religious channel (including Islamic), Education/Knowledge, Business/Finance and Farming/Agriculture; allow Kids and Sports, plus eligible Indian Bangla, Movies, Music and Entertainment. For every other country, discover only clearly dedicated Movies/Music channels. Adult channels are eligible and must be routed directly into Adult; preserve existing Fashion TV entries as legacy content, not as a new-discovery exception.
 - Discovery must not broadly reclassify, reorder or delete unrelated existing entries. Commit only validated, targeted queue additions and their fresh report.
 
 A stream URL must not be deleted because of a single failure, an inconclusive probe, or a runner-wide connectivity incident. The batch safety gate must stop publication when the probe results indicate a global network/reachability anomaly.
