@@ -1,0 +1,45 @@
+name: Playlist Policy Regression Tests
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/iptv-maintenance.yml'
+      - '.github/workflows/new-channel-discovery.yml'
+      - 'scripts/discover_international_channels.py'
+      - 'scripts/discovery_schedule_guard.py'
+      - 'scripts/generate_logo_repair_summary.py'
+      - 'scripts/protect_main_playlist.py'
+      - 'scripts/reorganize_international_playlist.py'
+      - 'scripts/validate_international_playlist.py'
+      - 'tests/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - name: Compile policy and writer safeguards
+        run: python -m py_compile scripts/discover_international_channels.py scripts/discovery_schedule_guard.py scripts/generate_logo_repair_summary.py scripts/protect_main_playlist.py scripts/reorganize_international_playlist.py scripts/validate_international_playlist.py
+      - name: Test International country-specific discovery and reorganization
+        run: python -m unittest discover -s tests -p 'test_international_discovery_policy.py'
+      - name: Test owner-curated IPTV protection
+        run: python -m unittest discover -s tests -p 'test_main_playlist_protection.py'
+      - name: Test IPTV discovery cannot reorder owner rows
+        run: python -m unittest discover -s tests -p 'test_discovery_report_order.py'
+      - name: Test watchdog daily retry budget
+        run: python -m unittest discover -s tests -p 'test_discovery_schedule_guard.py'
+      - name: Test discovery report validation
+        run: python -m unittest discover -s tests -p 'test_discovery_run_validation.py'
+      - name: Test maintenance workflow policy
+        run: python -m unittest discover -s tests -p 'test_maintenance_report_order.py'
+      - name: Test simplified automation architecture
+        run: python -m unittest discover -s tests -p 'test_simplified_automation_architecture.py'
