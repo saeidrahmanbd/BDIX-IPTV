@@ -101,9 +101,14 @@ def genre_group_policy_error(a, name, group):
         if key=="documentary & wildlife" or policy_target=="Documentary & Wildlife" or indian_forbidden.search(text_blob):
             return "India excludes Educational/Knowledge, Business/Finance and Farming"
         return ""
-    if code in {"BD","PK"}:
-        return ""
-    if policy_target not in {"International Movies","International Music"}:
+    if code=="BD":
+        return "" if key=="bangladesh" else "Bangladesh channels must use the fixed Bangladesh group"
+    if code=="PK":
+        return "" if key=="pakistani" else "Pakistan channels must use the fixed Pakistani group"
+    if code=="IN":
+        allowed_indian_groups={"indian bangla","indian movies","indian music","indian entertainment","kids","sports"}
+        if key not in allowed_indian_groups:
+            return "India channels must use the fixed Indian groups or the allowed Kids/Sports groups"
         return "countries other than Bangladesh, India and Pakistan are Movies/Music only"
     genre=discovery.infer_genre(policy_attrs,name)
     if genre not in {"Movies","Music"}:
