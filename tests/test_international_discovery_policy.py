@@ -698,6 +698,14 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             target, reason, verified = self.eligible(name, genre, country, ident)
             self.assertEqual((target, reason, verified), (expected, None, country))
 
+    def test_permanently_banned_identity_is_rejected_before_kids_genre_shortcut(self):
+        attrs={"tvg-id":"UniqueTV.in@SD","tvg-country":"IN","group-title":"Kids"}
+        target,reason,code=discovery.discovery_eligibility(attrs,"Unique TV")
+        self.assertIsNone(target)
+        self.assertEqual(code,"IN")
+        self.assertEqual(reason,"permanently banned channel")
+        self.assertEqual(intl_validator.genre_group_policy_error(attrs,"Unique TV","Review"),"permanently banned channel")
+
     def test_indian_prohibited_and_foreign_non_movie_music_genres_are_rejected(self):
         cases = [
             ("Aaj Tak", "News", "IN", "AajTak.in"),
