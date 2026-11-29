@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-11-29T09:42:34+06:00** (Asia/Dhaka)
+Generated: **2026-11-30T00:15:16+06:00** (Asia/Dhaka)
 
 - Sources: Bangladesh + India iptv-org country feeds
 - **Discovery scope: Bangladesh and India source feeds. Feed context sets content-policy scope; country metadata is retained as supplied and is not a discovery gate.**
@@ -13,9 +13,9 @@ Generated: **2026-11-29T09:42:34+06:00** (Asia/Dhaka)
 - Permanent denylist: E-Vidya 4–12, Friends TV, HSTV, and 31 additional channel IDs/names listed in the canonical permanent denylist.
 - Country-group threshold: **5** legitimate primary identities
 - Only discovery queue rows were purged, reclassified or logo-normalized; unrelated primary playlist entries were preserved.
-- New channels: **7**
+- New channels: **6**
 - New backups: **5**
-- Rejected/held candidates: **885**
+- Rejected/held candidates: **886**
 - Country metadata, channel IDs, language and logos are advisory at this stage; retain uncertain values for owner review and repair later.
 
 ## Rejection reasons
@@ -30,7 +30,7 @@ Generated: **2026-11-29T09:42:34+06:00** (Asia/Dhaka)
 - channel country NL is outside Bangladesh/India: 2
 - channel country PK is outside Bangladesh/India: 1
 - duplicate channel identity already staged in a discovery queue: 1
-- duplicate stream URL: 338
+- duplicate stream URL: 339
 - known Indian prohibited MH One Prime channel is prohibited: 1
 - known Indian prohibited brand/category is prohibited: 12
 - permanently banned channel: 32
@@ -43,7 +43,6 @@ Generated: **2026-11-29T09:42:34+06:00** (Asia/Dhaka)
 - ATN Music (360p) (source feed: Bangladesh) — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
 - Green TV (1080p) (source feed: Bangladesh) — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
 - NAN TV (720p) (source feed: Bangladesh) — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
-- Citi Channel Online (720p) (source feed: India) — http://cloud.logichost.in:1935/live/citi/playlist.m3u8
 - Kasargod Vision (576p) (source feed: India) — https://live.skystream.in/live/kasaragodvsn/index.m3u8
 - Punjabi Beats HD (576p) (source feed: India) — https://mumt01.tangotv.in/O5aw8Zn3STVHARYANANEWS/index.m3u8
 - Win TV (576p) (source feed: India) — https://mumbai-edge.smartplaytv.in/WINTV/index.m3u8
@@ -60,37 +59,37 @@ Generated: **2026-11-29T09:42:34+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-11-29T09:42:35+06:00
+- Run timestamp: 2026-11-30T00:15:18+06:00
 - Mode: iptv
-- New entries and discovery queues probed: 12
-- Verified live media responses: 1
+- New entries and discovery queues probed: 11
+- Verified live media responses: 0
 - Verified new primary channels retained in New Channels: 0
 - Verified alternate streams retained in New Backups: 0
-- Inconclusive candidates retained for manual review: 0
+- Inconclusive candidates retained for manual review: 1
 - Unverified backup streams moved to Review: 0
-- Definitively dead new candidates removed: 11
+- Definitively dead new candidates removed: 10
 - Duplicate newly discovered stream entries removed: 0
 - Country-group rows consolidated after stream probing: 0
 - Logo references localized to authentic repository assets: 0
 - Candidates retained without authentic local logos (no placeholder used): 1
 
 ### Stream probe details
+- Retained ATN Music (360p) in New Channels for manual review — stream probe was inconclusive (HTTP 500; access/availability could not be confirmed).
+- Kept ATN Music (360p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Removed newly discovered Green TV (1080p) from New Channels — HTTP 404.
+- Removed newly discovered NAN TV (720p) from New Channels — HTTP 404.
+- Removed newly discovered Kasargod Vision (576p) from New Channels — HTTP 404.
+- Removed newly discovered Punjabi Beats HD (576p) from New Channels — HTTP 404.
+- Removed newly discovered Win TV (576p) from New Channels — HTTP 404.
 - Removed newly discovered Boishakhi TV from New Backups — HTTP 404.
 - Removed newly discovered T Sports (1080p) from New Backups — HTTP 404.
 - Removed newly discovered DD Manipur (576p) from New Backups — HTTP 404.
 - Removed newly discovered DD Nagaland (576p) from New Backups — HTTP 404.
 - Removed newly discovered DD Tripura (576p) from New Backups — HTTP 404.
-- Removed newly discovered ATN Music (360p) from New Channels — HTTP 404.
-- Removed newly discovered Green TV (1080p) from New Channels — HTTP 404.
-- Removed newly discovered NAN TV (720p) from New Channels — HTTP 404.
-- Kept Citi Channel Online (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Removed newly discovered Kasargod Vision (576p) from New Channels — HTTP 404.
-- Removed newly discovered Punjabi Beats HD (576p) from New Channels — HTTP 404.
-- Removed newly discovered Win TV (576p) from New Channels — HTTP 404.
 
 ## Final validation
 
-- Run timestamp: 2026-11-29T09:42:36+06:00
+- Run timestamp: 2026-11-30T00:15:19+06:00
 - Validation status: PASS
 - New manual-review candidates retained: 1
 - New malformed EXTINF/URL pairs: 0
@@ -103,4 +102,4 @@ Generated: **2026-11-29T09:42:34+06:00** (Asia/Dhaka)
 - Discovery queue rows with non-local/broken logos: 0
 - New Backup identity/duplicate-primary issues: 0
 - Existing unrelated playlist defects and incomplete nonessential country metadata do not block discovery.
-- New Channels retains eligible Movies/Music primaries for owner review; Adult and Fashion TV use their dedicated groups. Fashion TV is always allowed. Inconclusive alternates are held in Review.
+- International discovery applies Bangladesh/Pakistan unrestricted genres, India-specific exclusions with Kids/Sports allowed, and Movies/Music-only eligibility elsewhere. Adult remains protected; ineligible or ambiguous candidates stay in Review.
