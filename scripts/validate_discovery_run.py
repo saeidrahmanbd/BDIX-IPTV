@@ -716,17 +716,13 @@ def final_mode(playlist, report, baseline, mode):
         e["name"] for e in candidates
         if e["group"].casefold() not in queue_names
         and not (
-            (e["group"].casefold() == "fashion tv"
-             and discovery.FASHION_RE.search(f"{e['name']} {e['attrs'].get('tvg-name', '')}"))
-            or (e["group"].casefold() == "adult"
-                and discovery.is_adult_channel(e["attrs"], e["name"]))
-            or (e["group"].casefold() == "review"
-                and e["attrs"].get("x-discovery-hold-reason") in {"unverified-backup-stream", "unverified-special-primary"})
+            e["group"].casefold() == "review"
+            and e["attrs"].get("x-discovery-hold-reason") in {"unverified-backup-stream", "unverified-special-primary"}
         )
     ]
     if wrong_queue:
         errors.append(
-            "new International candidates must remain in New Channels/New Backups, an identified Fashion TV/Adult group, or an approved Review hold: "
+            "new International candidates must remain in New Channels/New Backups or an approved Review hold: "
             + ", ".join(wrong_queue[:20])
         )
 
@@ -832,22 +828,15 @@ def final_mode(playlist, report, baseline, mode):
             # not the destination country-group label (e.g. "Albania" or "United States").
             policy_attrs = dict(attrs)
             policy_attrs["group-title"] = "International"
-            target, reason, policy_country = discovery.policy(
+            target, reason, policy_country = discovery.discovery_eligibility(
                 policy_attrs, e["name"], allow_legacy_group=True
             )
-            # Adult and Fashion TV are explicit global discovery exceptions;
-            # neither requires a Movies/Music content tag.
-            if discovery.is_adult_channel(attrs, e["name"]):
-                pass
-            elif target is None:
+            if target is None:
                 policy_issues.append(f"country/content policy: {e['name']} ({reason or 'not eligible'})")
-            elif target == "Fashion TV":
-                pass
-            # Pakistan is unrestricted by genre; only its primary-group threshold applies.
             elif policy_country not in {"BD", "IN", "PK"}:
                 content = attrs.get("tvg-content", "").strip().casefold()
                 if content not in {"movie", "movies", "film", "films", "music", "musics"}:
-                    policy_issues.append(f"non-Bangladesh/India entry lacks Movie/Music tag: {e['name']}")
+                    policy_issues.append(f"non-Bangladesh/India/Pakistan entry lacks Movie/Music tag: {e['name']}")
     if mode == "international":
         _, threshold_blocks = discovery.parse(text)
         policy_issues.extend(discovery.country_group_threshold_issues(threshold_blocks))
