@@ -875,7 +875,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("- Geography/content policy issues: 0", final_report)
 
 
-    def test_international_final_validation_accepts_fashion_tv_exception(self):
+    def test_international_final_validation_rejects_new_fashion_tv_but_preserves_legacy(self):
         import json
         import os
         import tempfile
@@ -892,24 +892,25 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 'group-title="Fashion TV",Fashion TV\n'
                 'https://example.org/fashion-tv.m3u8\n'
             )
-            playlist.write_text(
-                "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n" + row,
-                encoding="utf-8",
-            )
+            playlist.write_text("#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n" + row, encoding="utf-8")
             baseline.write_text("#EXTM3U\n", encoding="utf-8")
             report.write_text("# Report\n", encoding="utf-8")
             previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
             os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
             try:
                 validation.final_mode(str(playlist), str(report), str(baseline), "international")
+                self.assertIn("- Validation status: FAIL", report.read_text(encoding="utf-8"))
+                baseline.write_text("#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n" + row, encoding="utf-8")
+                report.write_text("# Report\n", encoding="utf-8")
+                validation.final_mode(str(playlist), str(report), str(baseline), "international")
+                self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
             finally:
                 if previous is None:
                     os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
                 else:
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
-            self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
 
-    def test_international_final_validation_accepts_adult_group_exception(self):
+    def test_international_final_validation_rejects_new_adult_candidates(self):
         import json
         import os
         import tempfile
@@ -926,22 +927,19 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 'tvg-content="Adult" group-title="Adult",Adult Channel\n'
                 'https://example.org/adult.m3u8\n'
             )
-            playlist.write_text(
-                "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n" + row,
-                encoding="utf-8",
-            )
+            playlist.write_text("#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n" + row, encoding="utf-8")
             baseline.write_text("#EXTM3U\n", encoding="utf-8")
             report.write_text("# Report\n", encoding="utf-8")
             previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
             os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
             try:
                 validation.final_mode(str(playlist), str(report), str(baseline), "international")
+                self.assertIn("- Validation status: FAIL", report.read_text(encoding="utf-8"))
             finally:
                 if previous is None:
                     os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
                 else:
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
-            self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
 
     def test_international_probe_keeps_fashion_tv_and_stably_reorders_review_holds(self):
         from validate_discovery_run import stable_group_order
