@@ -171,7 +171,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             playlist.write_text(content, encoding="utf-8")
             with patch.object(intl_validator, "PLAYLIST", playlist), patch.object(intl_validator, "LOGOS", logos):
                 with self.assertRaisesRegex(SystemExit, "local /logos asset"):
-                    intl_validator.main()
+                    intl_validator.main([])
 
     def test_movies_and_music_are_allowed_for_international_countries(self):
         self.assertEqual(self.classify("Cinema World", "Movies", "NP", "CinemaWorld.np"),
@@ -274,7 +274,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
     def test_validator_enforces_country_specific_genres(self):
         self.assertIn("fixed Bangladesh group", intl_validator.genre_group_policy_error({"tvg-country":"BD"}, "Bangladesh News", "News"))
         self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"BD"}, "Bangladesh News", "Bangladesh"), "")
-        self.assertIn("fixed Pakistani group", intl_validator.genre_group_policy_error({"tvg-country":"PK"}, "Pakistan Religious", "Religious"))
+        self.assertIn("Pakistan channels must use the Pakistani group", intl_validator.genre_group_policy_error({"tvg-country":"PK"}, "Pakistan Religious", "Religious"))
         self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"PK"}, "Pakistan Religious", "Pakistani"), "")
         self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"IN"}, "Pogo", "Kids"), "")
         self.assertIn("India excludes", intl_validator.genre_group_policy_error({"tvg-country":"IN"}, "Madani TV", "Religious"))
