@@ -678,13 +678,9 @@ def _recover_workflow(
         return
     automatic_dispatches = watchdog_dispatch_count(todays, current_revision)
     if automatic_dispatches >= MAX_WATCHDOG_DISPATCHES_PER_DAY:
-        revision_note = (
-            " for the current main revision"
-            if current_revision else ""
-        )
         print(
             f"Recovery circuit breaker OPEN for {workflow_file} on {target_date}: "
-            f"{automatic_dispatches} automatic watchdog dispatches already ran{revision_note} "
+            f"{automatic_dispatches} automatic watchdog dispatches already ran "
             f"(limit {MAX_WATCHDOG_DISPATCHES_PER_DAY}). No further dispatch will be sent today; "
             "the daily retry budget is shared across all main revisions."
         )
