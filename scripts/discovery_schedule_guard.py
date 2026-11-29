@@ -10,11 +10,14 @@ dispatches and reruns remain available without overlapping active runs.
 """
 from __future__ import annotations
 
+import hashlib
 import json
+import re
 import os
 import sys
 import time
 from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote
@@ -201,6 +204,39 @@ def same_epg_input_revision(previous_run: dict[str, Any], current_run: dict[str,
     return not previous_sha or not current_sha or previous_sha == current_sha
 
 
+def epg_publication_matches_inputs(root: str | Path = ".", target_date: date | None = None) -> bool:
+    """Return true only when today's published guide reports match both current M3Us."""
+    root = Path(root)
+    audit_path = root / "reports" / "epg-playlist-audit.md"
+    freshness_path = root / "reports" / "epg-publish-freshness.md"
+    guide_path = root / "epg" / "epg.xml"
+    try:
+        audit = audit_path.read_text(encoding="utf-8")
+        freshness = freshness_path.read_text(encoding="utf-8")
+        if not guide_path.is_file() or guide_path.stat().st_size <= 0:
+            return False
+        if "Status: **PASS**" not in freshness:
+            return False
+        generated = re.search(r"Generated: \*\*(.+?)\*\*", audit)
+        checked = re.search(r"Checked: \*\*(.+?)\*\*", freshness)
+        if not generated or not checked:
+            return False
+        if target_date is not None:
+            if bangladesh_date(generated.group(1)) != target_date or bangladesh_date(checked.group(1)) != target_date:
+                return False
+        for filename in ("IPTV-Playlist.m3u", "International-Playlist.m3u"):
+            pattern = re.escape(filename) + r" SHA-256: \*\*([0-9a-f]{64})\*\*"
+            match = re.search(pattern, audit, re.I)
+            source = root / filename
+            if not match or not source.is_file():
+                return False
+            actual = hashlib.sha256(source.read_bytes()).hexdigest()
+            if actual.casefold() != match.group(1).casefold():
+                return False
+    except (OSError, UnicodeError, ValueError):
+        return False
+    return True
+
 def watchdog_run_blocks_retry(
     run: dict[str, Any],
     client=None,
@@ -224,6 +260,12 @@ def watchdog_run_blocks_retry(
                 return False
             local_created = parse_github_timestamp(created_at).astimezone(BD_TZ)
             if (local_created.hour, local_created.minute) < EPG_DAILY_REFRESH_LOCAL:
+                return False
+            if not epg_publication_matches_inputs(".", bangladesh_date(created_at)):
+                print(
+                    f"EPG run {run.get('id')} does not satisfy today's publication obligation: "
+                    "published guide/report is stale against one or both current playlists."
+                )
                 return False
     return run_blocks_retry(run, client, workflow_file)
 
@@ -294,13 +336,14 @@ def should_current_run_execute(
         ]
         return not prior_scheduled
 
+    owner_check = watchdog_run_blocks_retry if workflow_file == "epg-refresh.yml" else run_blocks_retry
     # EPG has a fixed 06:10 Asia/Dhaka daily refresh, after playlist maintenance.
     # Same-day runs are deduplicated by their input revision.
     if workflow_file == "epg-refresh.yml":
         successful_scheduled = [
             run for run in others
             if str(run.get("event") or "").casefold() == "schedule"
-            and run_blocks_retry(run, client, workflow_file)
+            and owner_check(run, client, workflow_file)
             and same_epg_input_revision(run, current)
         ]
         if successful_scheduled:
@@ -322,7 +365,6 @@ def should_current_run_execute(
         if earlier_scheduled_active:
             return False
 
-    owner_check = watchdog_run_blocks_retry if workflow_file == "epg-refresh.yml" else run_blocks_retry
     successful_others = [
         run for run in others
         if str(run.get("status") or "").casefold() == "completed"
