@@ -207,7 +207,7 @@ def discovery_eligibility(a,name,allow_legacy_group=False):
    return None,"country is unknown or ambiguous",code
   if code=="IN":
    prohibited_india=re.compile(r"\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\b",re.I)
-   if base in {"News","Religious","Documentary & Wildlife","Fashion TV"} or prohibited_india.search(text_blob):
+   if base in {"News","Religious","Documentary & Wildlife"} or prohibited_india.search(text_blob):
     return None,"Indian News/Religious/Educational/Knowledge/Business/Finance/Farming is prohibited",code
    if base in {"Kids","Sports"}:
     return base,None,code
@@ -334,7 +334,7 @@ def queue_policy(a,name):
  genre=infer_genre(a,name)
  if base is None:
   return None,reason,code,genre
- if base not in {"Adult", "Fashion TV"} and code not in {"BD","IN","PK"} and not genre:
+ if base != "Adult" and code not in {"BD","IN","PK"} and not genre:
   return None,"channel is not clearly Movies or Music",code,genre
  return base,None,code,genre
 def special_group(a,name):
@@ -484,7 +484,7 @@ def main():
    target="New Backups"; canonical=planned[key][0]; cname=canonical.get("tvg-name",name).strip(); ccode=country_code(canonical)
   else:
    if len(new_rows)+len(adult_rows)+len(fashion_rows)>=MAX_NEW_CHANNELS:continue
-   target=base if base in {"Adult", "Fashion TV"} else "New Channels"
+   target="Adult" if base == "Adult" else "New Channels"
    if target=="New Channels" and code in ISO_CODES and code not in {"BD","IN","PK"}:
     if per_country[code]>=MAX_NEW_PER_GROUP:continue
     per_country[code]+=1
@@ -566,7 +566,7 @@ def main():
    if base is None or not safe_url(url_of(b)):
     filtered_existing.append((name,old,reason or "unsafe or ineligible discovery candidate"))
     continue
-   group=("New Backups" if old_key in {"new backup","new backups"} else (base if base in {"Adult", "Fashion TV"} else "New Channels"))
+   group=("New Backups" if old_key in {"new backup","new backups"} else ("Adult" if base == "Adult" else "New Channels"))
   else:
    # Preserve unrelated existing entries. Remove only the two exact false
    # positives from earlier discovery runs; do not broadly reclassify
