@@ -1,3 +1,6 @@
+      - 'scripts/international_stream_health.py'
+      - 'scripts/validate_discovery_run.py'
+      - 'scripts/validate_international_health_output.py'
 name: Playlist Policy Regression Tests
 
 on:
@@ -29,7 +32,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Compile policy and writer safeguards
-        run: python -m py_compile scripts/discover_international_channels.py scripts/discovery_schedule_guard.py scripts/generate_logo_repair_summary.py scripts/protect_main_playlist.py scripts/pre_publish_gate.py scripts/reorganize_international_playlist.py scripts/validate_international_playlist.py
+        run: python -m py_compile scripts/discover_international_channels.py scripts/discovery_schedule_guard.py scripts/international_stream_health.py scripts/validate_discovery_run.py scripts/validate_international_health_output.py scripts/generate_logo_repair_summary.py scripts/protect_main_playlist.py scripts/pre_publish_gate.py scripts/reorganize_international_playlist.py scripts/validate_international_playlist.py
       - name: Test International country-specific discovery and reorganization
         run: python -m unittest discover -s tests -p 'test_international_discovery_policy.py'
       - name: Test owner-curated IPTV protection
