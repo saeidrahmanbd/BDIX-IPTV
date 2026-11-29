@@ -42,7 +42,7 @@ REQUIRED_JOB_BY_WORKFLOW = {
 REQUIRED_STEP_BY_WORKFLOW = {
     "iptv-maintenance.yml": "Run maintenance",
     "new-channel-discovery.yml": "Discover Bangladesh and India candidates into manual-review queues",
-    "international-channel-discovery.yml": "Discover only Movies/Music channels and eligible backup streams",
+    "international-channel-discovery.yml": "Discover country-policy-eligible channels and backup streams",
     "playlist-logo-localization.yml": "Localize and commit logos",
     "international-stream-health.yml": "Probe all International streams and apply three-day policy",
     "epg-refresh.yml": "Regenerate, validate and publish XMLTV",
@@ -715,9 +715,8 @@ def watchdog(workflow_files: list[str]) -> int:
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN", "")
     target_date = today_in_bangladesh()
     client = GitHubActions(repository, token)
-    # For workflow_run/schedule events, GITHUB_SHA resolves to the current
-    # default-branch revision. A fixed daily retry budget must not block a
-    # corrected main revision after earlier attempts failed on older code.
+    # Keep the current revision available for diagnostics; the retry breaker
+    # is intentionally shared across every automatic dispatch for this date.
     current_revision = os.environ.get("GITHUB_SHA") or None
 
     # Each workflow is evaluated independently. On 2026-11-19 an installation
