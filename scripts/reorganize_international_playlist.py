@@ -276,7 +276,9 @@ def classify(a, name, group, country, promote_backup=False):
         queue_attrs["group-title"] = "New Backups" if group_key in {"new backup", "new backups"} else "New Channels"
         target, reason, code = discovery.discovery_eligibility(queue_attrs, name)
         if target is None:
-            return None, None, reason or "outside discovery policy"
+            # Invalid or country-ambiguous discovery candidates belong in Review,
+            # never Backup or a primary genre/country group.
+            return "Review", None, None
         kind = infer_kind(name, group, a)
         if code not in {"BD", "IN", "PK"} and not kind:
             return None, None, "foreign candidate is not clearly Movies/Music"
