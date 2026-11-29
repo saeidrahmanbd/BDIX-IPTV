@@ -39,6 +39,16 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             (root / "International-Playlist.m3u").write_bytes(international + b"\\nchanged")
             self.assertFalse(guard.epg_publication_matches_inputs(root, date(2026, 11, 29)))
 
+    def test_successful_but_stale_epg_run_does_not_satisfy_watchdog(self):
+        run = {
+            "id": 901, "event": "schedule", "status": "completed", "conclusion": "success",
+            "created_at": "2026-11-29T00:07:00Z",
+            "jobs": [{"name": "refresh", "status": "completed", "conclusion": "success",
+                      "steps": [{"name": "Regenerate, validate and publish XMLTV", "conclusion": "success"}]}],
+        }
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=False):
+            self.assertFalse(guard.watchdog_run_blocks_retry(run, workflow_file="epg-refresh.yml"))
+
     def test_epg_publication_requires_same_bangladesh_date_and_pass_status(self):
         import hashlib
         import tempfile
