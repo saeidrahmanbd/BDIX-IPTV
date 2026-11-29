@@ -1,6 +1,6 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-11-29T15:28:12+00:00**
+Generated: **2026-11-29T15:30:05+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
@@ -11,21 +11,21 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **1**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **149**
 - Exact-byte duplicate asset clusters: **753**
 - Playlist references whose asset stem differs from the normalized channel name: **1623**
-- Unreferenced image assets immediately inside logos/: **1001** (not deleted; other tooling or playlists may use them)
+- Unreferenced image assets immediately inside logos/: **1002** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| chikitoonz-54227a11275c9911e984.png | PNG | PNG | 520×381 | 468×343 | downscaled, re-encoded/compressed |
 
 ## Remaining extension mismatches
 
