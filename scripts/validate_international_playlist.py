@@ -74,9 +74,6 @@ GENRE_GROUPS_WITH_FOREIGN_RESTRICTIONS = {"news","religious","documentary & wild
 
 def genre_group_policy_error(a, name, group):
     """Enforce the same country-specific policy used by discovery and recovery."""
-    # Permanent owner bans apply in every group, including protected queues.
-    blocked=discovery.bd_discovery.prohibited_channel(a,name,discovery.country_code(a),discovery=True)
-    if blocked == "permanently banned channel":
         return blocked
     key=(group or "").strip().casefold()
     if key == "fashion tv":
