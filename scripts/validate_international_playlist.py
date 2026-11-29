@@ -162,7 +162,7 @@ def main():
         code = country_group_labels.get(group_key)
         if code is None:
             code = discovery.country_code(a)
-        elif group_key in country_group_labels or group_key == "pakistani":
+        if group_key in country_group_labels or group_key == "pakistani":
             # Dedicated country labels are checked against the country-specific policy;
             # Bangladesh, India and Pakistan are exempt from the general Movies/Music-only rule.
             code = country_group_labels.get(group_key, "PK")
