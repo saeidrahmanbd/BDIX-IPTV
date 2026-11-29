@@ -135,3 +135,17 @@ footer a{color:#a9d5ff}
   .footer-links{gap:.65rem}
   .footer-star{flex-direction:column}
 }
+
+
+/* Accessibility and responsive refinements — Nov 29, 2026 */
+:focus-visible{outline:3px solid #f0a928;outline-offset:3px;border-radius:4px}
+a,button{touch-action:manipulation}
+button{font:inherit}
+img{max-width:100%;height:auto}
+.table-wrap{-webkit-overflow-scrolling:touch}
+details summary{line-height:1.45}
+details summary:focus-visible{outline-offset:5px}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
