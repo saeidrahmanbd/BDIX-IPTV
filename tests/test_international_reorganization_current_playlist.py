@@ -8,6 +8,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import reorganize_international_playlist as reorg
+import validate_international_playlist as validator
 
 class CurrentInternationalReorganizationTests(unittest.TestCase):
     def test_current_published_playlist_reorganizes_without_policy_or_queue_errors(self):
@@ -22,6 +23,8 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
                 os.chdir(temp)
                 with patch.object(reorg, "PLAYLIST", target):
                     reorg.main()
+                with patch.object(validator, "PLAYLIST", target):
+                    validator.main([])
             finally:
                 os.chdir(previous_cwd)
             text = target.read_text(encoding="utf-8")
