@@ -415,6 +415,9 @@ def main():
         names_normalized += int(name != str(raw_name or "").strip())
         malformed_options += int(bool(options))
         target, kind, reason = classify(a, name, group, country)
+        if country not in {"BD", "IN", "PK"} and kind in {"Movies", "Music"}:
+            # Preserve evidence-backed genre metadata required by foreign policy validation.
+            a["tvg-content"] = kind
         is_protected = group.casefold() in PROTECTED_GROUPS
         if reason and is_protected:
             preserved[reason] += 1
