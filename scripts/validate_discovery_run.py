@@ -441,7 +441,6 @@ def probe_mode(playlist, report, baseline, mode):
             counts["Fashion TV candidates reclassified by country policy"] += 1
             details.append(f"- Reclassified Fashion TV candidate {e['name']} to {destination} under country-specific policy" + (f" — {eligibility_reason}" if eligibility_reason else "."))
 
-            )
     if mode == "international":
         counts["verified primary channels retained in New Channels"] += sum(
             1 for e in probe_targets
