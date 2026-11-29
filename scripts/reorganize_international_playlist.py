@@ -496,9 +496,14 @@ def main():
         target, kind, reason = classify(
             row["a"], row["name"], row["original_group"], row["country"], promote_backup=True
         )
-        if reason or target == "Backup":
+        if reason or target in {None, "Backup", "Review"}:
             unresolved_orphans_retained += 1
-            remaining_backup_rows.append(row)
+            # A true orphan that cannot be proven eligible is quarantined, not
+            # silently retained in Backup or counted as a primary promotion.
+            row["group"] = "Review"
+            row["was_backup"] = False
+            row["promoted_orphan"] = False
+            primary.append(row)
             continue
         row["group"] = target
         row["kind"] = kind
