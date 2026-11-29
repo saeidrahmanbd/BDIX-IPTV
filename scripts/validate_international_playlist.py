@@ -70,11 +70,38 @@ def foreign_movie_music_error(a, name, country_code):
     return ""
 
 
-GENRE_GROUPS_WITH_FOREIGN_RESTRICTIONS = set()
-
+GENRE_GROUPS_WITH_FOREIGN_RESTRICTIONS = {"news","religious","documentary & wildlife","fashion tv","kids","sports"}
 
 def genre_group_policy_error(a, name, group):
-    """Genre groups are country-independent; validate classification, not nationality."""
+    """Enforce country-specific genre policy for every active primary group."""
+    key=(group or "").strip().casefold()
+    if key in {"backup","review","new channels","new backups","new backup","adult","test"}:
+        return ""
+    fixed_country = {
+        "bangladesh":"BD", "pakistani":"PK", "indian bangla":"IN",
+        "indian movies":"IN", "indian music":"IN", "indian entertainment":"IN",
+    }
+    code=fixed_country.get(key) or discovery.country_code(a)
+    if code=="ZZ":
+        return "country is unknown; keep ambiguous entry in Review"
+    text_blob=" ".join((name,a.get("tvg-name",""),a.get("tvg-id",""),a.get("channel-id",""),a.get("tvg-content",""),group or ""))
+    indian_forbidden=re.compile(r"\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\b",re.I)
+    if code=="IN":
+        if key in {"news","religious"}:
+            return "India excludes News and all Religious channels, including Islamic"
+        if key=="documentary & wildlife" or indian_forbidden.search(text_blob):
+            return "India excludes Educational/Knowledge, Business/Finance and Farming"
+        if key=="fashion tv":
+            return "Fashion TV is not an allowed Indian genre"
+        return ""
+    if code in {"BD","PK"}:
+        return ""
+    if key in {"news","religious","kids","sports","documentary & wildlife","fashion tv"}:
+        return "countries other than Bangladesh, India and Pakistan are Movies/Music only"
+    if key not in {"adult","review","backup","new channels","new backups","new backup"}:
+        genre=discovery.infer_genre(a,name)
+        if genre not in {"Movies","Music"}:
+            return "countries other than Bangladesh, India and Pakistan are Movies/Music only"
     return ""
 
 
