@@ -621,21 +621,16 @@ MAX_WATCHDOG_DISPATCHES_PER_DAY = 2
 def watchdog_dispatch_count(
     runs: list[dict[str, Any]], current_revision: str | None = None
 ) -> int:
-    """Count automatic watchdog dispatches for the current main revision only.
+    """Count every automatic watchdog dispatch for this workflow/date.
 
-    A new main revision may contain a fix for the failure that exhausted the
-    previous revision's retry budget. Keep the daily breaker strict within one
-    revision, while allowing a bounded fresh budget after code changes.
+    A revision change must not reset the daily circuit breaker: repeated
+    report/playlist commits can otherwise mint unlimited retries after each
+    failed dispatch. User-initiated workflow_dispatch runs are not counted.
     """
     return sum(
         1 for run in runs
         if str(run.get("event") or "").casefold() == "workflow_dispatch"
         and str((run.get("actor") or {}).get("login") or "").casefold() == "github-actions[bot]"
-        and (
-            current_revision is None
-            or not run.get("head_sha")
-            or str(run.get("head_sha")) == current_revision
-        )
     )
 
 
