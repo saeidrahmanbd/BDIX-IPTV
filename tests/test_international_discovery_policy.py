@@ -248,6 +248,21 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertEqual(self.classify(name, group, "IN", tvg_id)[0], expected)
 
+    def test_reorganization_applies_country_specific_genre_rules(self):
+        examples = [
+            ("World News", "News", "BD", "News"),
+            ("ARY QTV", "Religious", "PK", "Religious"),
+            ("Pogo", "Kids", "IN", "Kids"),
+            ("DD Sports", "Sports", "IN", "Sports"),
+            ("Madani TV", "Religious", "IN", "Review"),
+            ("BBC News", "News", "GB", "Review"),
+            ("Fashion TV", "Fashion TV", "FR", "Fashion TV"),
+        ]
+        for name, group, country, expected in examples:
+            attrs = {"group-title": group, "tvg-country": country, "tvg-id": name.replace(" ", "") + "." + country.casefold()}
+            with self.subTest(name=name, country=country):
+                self.assertEqual(reorg.classify(attrs, name, group, country)[0], expected)
+
     def test_aruba_vip_tv_music_exception_is_limited_to_verified_identity(self):
         attrs = {
             "group-title": "Aruba",
