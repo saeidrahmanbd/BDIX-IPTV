@@ -1,16 +1,16 @@
 # International Playlist Organization Audit
 
-- Entries before: 3328
-- Entries after: 3328
-- Channel names normalized: 9
+- Entries before: 3330
+- Entries after: 3330
+- Channel names normalized: 2
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Original Backup/Backups and protected queue rows examined: 1176
+- Original Backup/Backups and protected queue rows examined: 1163
 - Matching alternate streams retained in Backup: 282
-- True orphan Backup rows evaluated: 21
-- Eligible orphan Backup rows promoted to primary: 20
+- True orphan Backup rows evaluated: 19
+- Eligible orphan Backup rows promoted to primary: 18
 - Clearly identified Adult orphans restored to Adult: 0
 - Ineligible/unclassified orphan Backup rows retained: 1
 - Genre groups (News, Sports, Kids, Religious, Documentary & Wildlife, Fashion TV and Adult) take precedence over country groups for every country; country groups contain only eligible non-genre Movies/Music/region-specific channels.
@@ -30,10 +30,10 @@
 
 ## Category counts
 
-- Bangladesh: 43
+- Bangladesh: 44
 - Indian Bangla: 31
-- Indian Movies: 66
-- Indian Music: 55
+- Indian Movies: 67
+- Indian Music: 56
 - Indian Entertainment: 159
 - Pakistani: 17
 - Argentina: 11
@@ -60,7 +60,7 @@
 - Panama: 5
 - Peru: 7
 - Poland: 20
-- Romania: 27
+- Romania: 29
 - Russia: 51
 - Saudi Arabia: 9
 - Spain: 14
@@ -68,8 +68,9 @@
 - Turkey: 14
 - Ukraine: 12
 - United Kingdom: 17
-- United States: 152
+- United States: 153
 - Uzbekistan: 5
+- Vietnam: 6
 - International: 102
 - News: 11
 - Fashion TV: 5
@@ -78,7 +79,7 @@
 - Religious: 31
 - Sports: 176
 - Adult: 366
-- Review: 947
-- New Channels: 28
+- Review: 935
+- New Channels: 30
 - New Backups: 15
 - Backup: 283
