@@ -60,8 +60,6 @@ class InternationalDiscoveryOrchestratorTests(unittest.TestCase):
             batch=build_international_discovery_batch(PLAYLIST,source,temp)
         self.assertEqual(len(batch.candidates),0)
         self.assertTrue(any("country is unknown" in reason for reason,count in batch.rejected_reasons))
-        self.assertNotIn('tvg-country=',batch.candidates[0].extinf)
-        self.assertIn('tvg-content="Movies"',batch.candidates[0].extinf)
 
 if __name__=="__main__":
     unittest.main()
