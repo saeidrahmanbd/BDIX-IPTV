@@ -951,10 +951,10 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             "created_at": "2026-11-07T01:00:00Z",
         }
         with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
-        self.assertFalse(guard.should_current_run_execute(
-            [scheduled_run, later_push], 161, self.today,
-            event="push", workflow_file="epg-refresh.yml",
-        ))
+            self.assertFalse(guard.should_current_run_execute(
+                [scheduled_run, later_push], 161, self.today,
+                event="push", workflow_file="epg-refresh.yml",
+            ))
 
     def test_prior_successful_epg_writer_blocks_later_workflow_run(self):
         previous = {
