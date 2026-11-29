@@ -159,7 +159,7 @@ def build_section(channels):
             lines.append(
                 '<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" '
                 'style="padding:12px;">'
-                f'<img src="{safe_url}" alt="{name} channel logo" width="128" height="96"></td>'
+                f'<img src="{safe_url}" alt="{name} channel logo" width="128"></td>'
             )
         remaining = max(0, total - len(featured))
         if remaining:
@@ -173,7 +173,7 @@ def build_section(channels):
         "[Browse the complete main playlist](IPTV-Playlist.m3u) · [Browse all channel artwork](logos/)",
         END,
     ])
-    return "\\n".join(lines)
+    return "\n".join(lines)
 
 def main():
     with open(PLAYLIST, encoding="utf-8") as source:
