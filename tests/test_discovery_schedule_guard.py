@@ -950,7 +950,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             "id": 161, "event": "push", "status": "in_progress", "conclusion": None,
             "created_at": "2026-11-07T01:00:00Z",
         }
-        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True), patch.object(guard, "run_blocks_retry", return_value=True):
             self.assertFalse(guard.should_current_run_execute(
                 [scheduled_run, later_push], 161, self.today,
                 event="push", workflow_file="epg-refresh.yml",
