@@ -418,7 +418,6 @@ def existing_international_target(a,name,country_groups):
    return None,reason or "entry is not eligible under country-specific policy",infer_genre(policy_a,name)
   if target=="Adult":
    return "Adult",None,"Adult"
-  if target=="Fashion TV":
    return None,"Fashion TV is not an allowed country/genre exception","Fashion TV"
   if code=="BD": return "Bangladesh",None,infer_genre(policy_a,name)
   if code=="PK":
