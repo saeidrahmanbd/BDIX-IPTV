@@ -8,9 +8,9 @@
 
 ### Bangladeshi IPTV Playlist Project · M3U/M3U8 Playlists · Shared XMLTV EPG
 
-**Curated television playlists featuring Bangladesh, India, Pakistan and international channel collections, supported by a shared XMLTV Electronic Programme Guide.**
+**Explore organized television playlists from Bangladesh, India, Pakistan and beyond, with channel artwork, metadata and a shared XMLTV programme guide.**
 
-BDIX-IPTV maintains organized M3U/M3U8 playlists, channel metadata, locally maintained logos, alternate stream references and EPG resources for use with compatible IPTV players. It is a playlist project—not a streaming platform or broadcaster.
+BDIX-IPTV is a playlist project for compatible IPTV players—not a streaming platform or broadcaster.
 
 ![Public Access](https://img.shields.io/badge/Access-Public-238636?style=flat-square)
 ![M3U/M3U8](https://img.shields.io/badge/Format-M3U%20%2F%20M3U8-0969DA?style=flat-square)
@@ -34,28 +34,6 @@ BDIX-IPTV maintains organized M3U/M3U8 playlists, channel metadata, locally main
 </div>
 
 ---
-
-## 📺 About BDIX-IPTV
-
-BDIX-IPTV is a Bangladeshi IPTV playlist project. It provides two publicly accessible M3U/M3U8 playlist collections and a shared XMLTV EPG covering available programme schedules for supported channels.
-
-The project focuses on playlist organization, channel identification, metadata quality, logo maintenance and ongoing automated checks. It does not host or transmit television broadcasts.
-
-<div align="center">
-<img src="assets/iptv-project-showcase.svg"
-     alt="BDIX-IPTV project showcase featuring multi-country IPTV playlists, channel organization and XMLTV EPG"
-     width="100%">
-</div>
-
-<div align="center">
-
-<img src="assets/feature-grid.svg"
-     alt="BDIX-IPTV features: multi-country playlists, organized channel groups, shared XMLTV programme guide, local logos, alternate streams and automated maintenance"
-     width="100%">
-
-</div>
-
-> **Availability note:** Playlist entries and EPG schedules depend on external sources. Channel inclusion does not guarantee uninterrupted playback or programme-guide coverage.
 
 ---
 
@@ -148,6 +126,26 @@ https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Pla
 
 ---
 
+## 🖼️ A Look at the Channel Collection
+
+Browse a selection of channel artwork maintained in the repository. These examples are taken from the main playlist and use locally hosted logo files.
+
+<div align="center">
+
+| 🇧🇩 Ananda TV | 🇧🇩 Asian TV | 🇧🇩 ATN Bangla | 🇧🇩 Bangla Vision |
+|:---:|:---:|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ananda-tv.png" alt="Ananda TV channel logo" width="88"> | <img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asian-tv.png" alt="Asian TV channel logo" width="88"> | <img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-bangla.png" alt="ATN Bangla channel logo" width="88"> | <img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/banglavision.png" alt="Bangla Vision channel logo" width="88"> |
+| 🇧🇩 Bijoy TV | 🇧🇩 Boishakhi TV | 🇧🇩 Channel I | 🇧🇩 Jamuna TV |
+| <img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bijoy-tv.png" alt="Bijoy TV channel logo" width="88"> | <img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/boishakhi-tv.png" alt="Boishakhi TV channel logo" width="88"> | <img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-i.png" alt="Channel I logo" width="88"> | <img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jamuna-tv.png" alt="Jamuna TV channel logo" width="88"> |
+
+</div>
+
+[Browse the main playlist](https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/IPTV-Playlist.m3u) · [Browse the logo library](https://github.com/saeidrahmanbd/BDIX-IPTV/tree/main/logos)
+
+> The grid is a small visual sample, not a complete channel list. Logo availability and channel selection vary between playlists.
+
+---
+
 ## 📱 Compatible IPTV Players
 
 The playlists use the M3U/M3U8 format, which is supported by many IPTV applications and media players.
@@ -207,48 +205,30 @@ EPG coverage varies by channel. Correct `tvg-id` mapping, accessible sources and
 
 ---
 
-## 📊 Project Reports & Transparency
+## 🗂️ Explore the Repository
 
-The repository includes diagnostic reports to make playlist maintenance and EPG progress easier to review.
+The repository contains the playlist files, channel artwork, programme-guide data and supporting project resources.
 
-| Report | Description |
+| Resource | What you'll find |
 |---|---|
-| [IPTV Playlist Audit](reports/iptv-playlist-audit.md) | Channel identity, metadata, duplicate and logo checks |
-| [Stream Health Report](reports/stream-health.md) | Stream probing results and diagnostic limitations |
-| [EPG Coverage Report](reports/epg-coverage.md) | Channel mapping and programme schedule coverage |
-| [Channel Discovery Report](reports/iptv-channel-discovery.md) | Discovery activity and candidate channel information |
-| [Backup Independence Audit](reports/backup-independence-audit.md) | Backup stream and channel identity review |
-| [Stream Risk Review](reports/stream-risk-review.md) | Stream risk assessment and review findings |
+| [📡 Main playlist](IPTV-Playlist.m3u) | Multi-country M3U collection |
+| [🌍 International playlist](International-Playlist.m3u) | Companion channel collection |
+| [🖼️ Channel logos](logos/) | Locally maintained channel artwork |
+| [🗓️ XMLTV EPG](epg/) | Programme guide, mappings and EPG resources |
+| [📊 Project reports](reports/) | Playlist audits, logo reviews, EPG coverage and diagnostics |
+| [📚 Documentation](docs/README.md) | Setup, project policies, contribution and technical guides |
+| [⚙️ Automation workflows](.github/workflows/) | Scheduled checks and repository maintenance |
+| [🧰 Maintenance scripts](scripts/) | Validation, metadata and maintenance tooling |
 
-[GitHub Actions](https://github.com/saeidrahmanbd/BDIX-IPTV/actions) · [All Reports](reports/) · [Documentation](docs/README.md)
+### Reports and project activity
 
-Report findings describe the state at the time of testing. External stream availability can change afterwards.
+- [IPTV Playlist Audit](reports/iptv-playlist-audit.md)
+- [EPG Coverage Report](reports/epg-coverage.md)
+- [Stream Health Report](reports/stream-health.md)
+- [Channel Discovery Report](reports/iptv-channel-discovery.md)
+- [GitHub Actions runs](https://github.com/saeidrahmanbd/BDIX-IPTV/actions)
 
----
-
-## ⚙️ Automated Playlist Maintenance
-
-Python scripts and GitHub Actions support repeatable maintenance and publication workflows.
-
-<div align="center">
-<img src="assets/how-it-works.svg"
-     alt="BDIX-IPTV automated maintenance workflow including channel discovery, validation, stream diagnostics, EPG mapping and publication"
-     width="100%">
-</div>
-
-| Stage | Process |
-|---|---|
-| Discovery | Identify potential television channels and candidate stream references |
-| Validation | Review channel identity, names, metadata and group assignments |
-| Stream diagnostics | Probe endpoints and record results |
-| Logo maintenance | Maintain local logo assets and review channel-logo matching |
-| EPG mapping | Match channel identifiers with available XMLTV schedules |
-| Quality checks | Validate playlist structure, metadata and reports |
-| Publication | Publish validated changes through automated workflows |
-
-**Technology:** Python · GitHub Actions · M3U/M3U8 · XMLTV · Channel metadata · Automated diagnostics
-
-**Developer resources:** [Repository](https://github.com/saeidrahmanbd/BDIX-IPTV) · [Actions](https://github.com/saeidrahmanbd/BDIX-IPTV/actions) · [Contributing Guidelines](docs/CONTRIBUTING.md) · [Security Policy](docs/SECURITY.md) · [Documentation Index](docs/README.md)
+Reports describe findings at the time of testing. External stream availability and programme schedules can change independently of this repository.
 
 ---
 
