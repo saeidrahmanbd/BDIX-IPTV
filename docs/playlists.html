@@ -21,6 +21,7 @@
   <meta property="og:image" content="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/BDIX-IPTV-banner.png">
   <meta property="og:image:alt" content="BDIX-IPTV banner for multi-country M3U playlists and XMLTV EPG">
   <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="bn_BD">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Bangladesh IPTV M3U Playlist Guide | URLs &amp; EPG – BDIX-IPTV">
   <meta name="twitter:description" content="Browse Bangladesh IPTV M3U/M3U8 playlist URLs for Bangla TV and multi-country channels. Copy direct links and configure XMLTV EPG in compatible players.">
@@ -35,7 +36,7 @@
     "name":"Bangladesh IPTV M3U Playlist and Direct URL Guide",
     "description":"Browse Bangladesh IPTV M3U/M3U8 playlist URLs for Bangla TV and multi-country channels. Copy direct links and configure XMLTV EPG in compatible players.",
     "inLanguage":"en",
-    "dateModified":"2026-11-12",
+    "dateModified":"2026-11-29",
     "isPartOf":{"@id":"https://saeidrahmanbd.github.io/BDIX-IPTV/#website"},
     "breadcrumb":{"@id":"https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html#breadcrumb"}
   }
@@ -51,6 +52,10 @@
     ]
   }
   </script>
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where can I find a Bangladesh IPTV M3U playlist?","acceptedAnswer":{"@type":"Answer","text":"Use the main BDIX-IPTV M3U playlist for the broader collection, including Bangladesh, India, Pakistan and eligible channels from other countries. A separate International M3U playlist is also available."}},{"@type":"Question","name":"Is BDIX-IPTV available on GitHub?","acceptedAnswer":{"@type":"Answer","text":"Yes. The BDIX-IPTV GitHub repository is public. It contains the M3U playlist files, documentation, project assets and EPG resources. You can review the files before copying their direct URLs."}},{"@type":"Question","name":"How do I add the M3U playlist to an IPTV player?","acceptedAnswer":{"@type":"Answer","text":"Copy the direct M3U URL, open a player that supports remote M3U playlists, choose its add-playlist-by-URL option, paste the link and refresh the channel list. The exact menu names and supported features depend on the application and device."}},{"@type":"Question","name":"Where can I find an IPTV URL list for Bangladesh?","acceptedAnswer":{"@type":"Answer","text":"Use this page to copy the direct main Bangladesh and multi-country IPTV M3U URL or the International playlist URL . These are playlist links for compatible players, not guarantees that every external stream will remain available."}},{"@type":"Question","name":"Does the playlist include an XMLTV EPG?","acceptedAnswer":{"@type":"Answer","text":"Yes. Both collections use the shared XMLTV EPG file . Programme data appears only for channels with matching IDs and available schedules, so coverage varies."}},{"@type":"Question","name":"Does BDIX-IPTV host live TV channels?","acceptedAnswer":{"@type":"Answer","text":"No. The repository organizes references to external streams and related channel information. It does not host or transmit television broadcasts. Availability depends on the external source, network, region and player."}}]}
+  </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -58,7 +63,7 @@
   <nav class="nav" aria-label="Main navigation">
     <a class="brand" href="./">📺 BDIX-IPTV</a>
     <div class="navlinks">
-      <a href="./">Home</a><a href="bangla-iptv.html" lang="bn">বাংলা IPTV</a>
+      <a href="./">Home</a><a href="playlist-studio.html">Playlist Studio</a><a href="bangla-iptv.html" lang="bn">বাংলা IPTV</a>
       <a href="https://github.com/saeidrahmanbd/BDIX-IPTV">GitHub</a><a href="#contact">Contact</a>
     </div>
   </nav>
@@ -72,7 +77,7 @@
   <section class="hero" aria-labelledby="page-title">
     <div class="eyebrow">Bangladesh · India · International</div>
     <h1 id="page-title">Bangladesh IPTV M3U Playlist: Direct URLs &amp; Setup Guide</h1>
-    <p>Use this Bangladesh IPTV M3U playlist guide to find the direct URLs for both BDIX-IPTV collections. The main IPTV-Playlist.m3u is a multi-country playlist covering Bangladesh, India, Pakistan and eligible channels from other countries, organized into country and genre groups. The companion International-Playlist.m3u is a separate selection. Copy either M3U/M3U8 URL into a compatible IPTV player; playback depends on the external stream source and your network.</p>
+    <p>Use this Bangladesh IPTV M3U playlist guide to find the direct URLs for both BDIX-IPTV collections. The main IPTV-Playlist.m3u is a multi-country playlist covering Bangladesh, India, Pakistan and eligible channels from other countries, organized into country and genre groups. The companion International-Playlist.m3u is a separate selection. Copy either M3U/M3U8 URL into a compatible IPTV player. This page explains what each collection contains, how to add it, and how to configure the separate XMLTV guide. Playback depends on the external stream source and your network.</p>
     <div class="actions">
       <a class="button primary" href="#main-playlist">Multi-country main playlist</a>
       <a class="button" href="#international">International playlist</a>
@@ -128,7 +133,7 @@
     <div class="player-chips" aria-label="Examples of M3U-compatible players">
       <span>XCIPTV</span><span>TiviMate</span><span>OTT Navigator</span><span>IPTV Smarters</span><span>VLC</span><span>Kodi</span><span>PotPlayer</span>
     </div>
-    <p class="small">The exact setup steps and available features depend on the player and device.</p>
+    <p class="small">The exact setup steps and available features depend on the player and device. For editing local playlist files, channel metadata or XMLTV sources on Windows, see <a href="playlist-studio.html">Playlist Studio</a>.</p>
   </section>
 
   <section id="epg" class="epg-panel" aria-labelledby="epg-heading">
@@ -162,7 +167,7 @@
         </tbody>
       </table>
     </div>
-    <p class="small">For a copyable URL and setup instructions, use the playlist cards at the top of this page. The repository maintains the playlist files; stream sources are external and can change.</p>
+    <p class="small">For a copyable URL and setup instructions, use the playlist cards at the top of this page. The repository maintains the playlist files; stream sources are external and can change. If you need to edit a downloaded playlist rather than simply load it, see the <a href="playlist-studio.html">Windows M3U editor</a>.</p>
   </section>
 
   <section id="troubleshooting" aria-labelledby="troubleshooting-heading">
@@ -228,7 +233,7 @@
 <footer>
   <div class="footer-inner footer-main">
     <div><strong>📺 BDIX-IPTV</strong><span>Maintained by <a href="https://github.com/saeidrahmanbd">Saeid Rahman</a></span></div>
-    <div class="footer-links"><a href="./">Home</a><a href="bangla-iptv.html" lang="bn">বাংলা IPTV</a><a href="https://github.com/saeidrahmanbd/BDIX-IPTV">GitHub</a><a href="#contact">Contact</a></div>
+    <div class="footer-links"><a href="./">Home</a><a href="playlist-studio.html">Playlist Studio</a><a href="bangla-iptv.html" lang="bn">বাংলা IPTV</a><a href="https://github.com/saeidrahmanbd/BDIX-IPTV">GitHub</a><a href="#contact">Contact</a></div>
   </div>
 </footer>
 <script>
