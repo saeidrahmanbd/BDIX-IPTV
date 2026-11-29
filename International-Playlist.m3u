@@ -810,7 +810,7 @@ http://213.91.179.28:8000/play/a04n
 http://213.91.179.28:8000/play/a04i
 #EXTINF:-1 tvg-id="bTVLady.bg@SD" channel-id="bTVLady.bg@SD" tvg-language="bul" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-lady.png" tvg-country="BG" tvg-content="Movies" group-title="Bulgaria" tvg-name="bTV Lady",bTV Lady
 http://213.91.179.28:8000/play/a05i
-#EXTINF:-1 tvg-id="cinebox.bg@SD" tvg-language="bul" channel-id="cinebox.bg@SD" tvg-country="BG" tvg-content="Movies" group-title="Bulgaria" tvg-name="cine.box",cine.box
+#EXTINF:-1 tvg-id="cinebox.bg@SD" tvg-language="bul" channel-id="cinebox.bg@SD" tvg-country="BG" tvg-content="Movies" group-title="Bulgaria" tvg-name="Arena Life",Arena Life
 http://212.70.131.37:8000/play/a08b
 #EXTINF:-1 tvg-id="CineStar1Bulgaria.bg@SD" channel-id="CineStar1Bulgaria.bg@SD" tvg-language="bul" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinestar-1-bulgaria.png" tvg-country="BG" tvg-content="Movies" group-title="Bulgaria" tvg-name="CineStar 1 Bulgaria",CineStar 1 Bulgaria
 http://213.91.179.28:8000/play/a05h
