@@ -149,7 +149,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             )
             playlist.write_text(content, encoding="utf-8")
             with patch.object(intl_validator, "PLAYLIST", playlist), patch.object(intl_validator, "LOGOS", logos):
-                intl_validator.main()
+                intl_validator.main([])
 
     def test_international_validator_rejects_external_logo_url(self):
         import json
@@ -399,7 +399,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             ("PK", "Pakistan Sports", "Sports", "PakistanSports.pk", "Pakistani"),
         ):
             with self.subTest(country=country, name=name):
-                self.assertEqual(self.classify(name, group, country, tvg_id)[0], expected)
+                self.assertEqual(reorg.classify({"group-title": group, "tvg-country": country, "tvg-id": tvg_id}, name, group, country)[0], expected)
 
     def test_backup_queue_policy_uses_country_specific_rules(self):
         allowed = [
