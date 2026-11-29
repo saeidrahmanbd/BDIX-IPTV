@@ -93,7 +93,7 @@ def genre_group_policy_error(a, name, group):
     policy_attrs["tvg-country"]=code
     policy_target, policy_reason, _ = discovery.policy(policy_attrs,name,allow_legacy_group=True)
     text_blob=" ".join((name,a.get("tvg-name",""),a.get("tvg-id",""),a.get("channel-id",""),a.get("tvg-content",""),group or ""))
-    indian_forbidden=re.compile(r"\\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\\b",re.I)
+    indian_forbidden=re.compile(r"\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\b",re.I)
     if code=="IN":
         if key in {"news","religious"} or policy_target in {"News","Religious"} or discovery.NEWS_NAME_RE.search(text_blob) or discovery.NEWS_BRAND_RE.search(text_blob) or discovery.RELIGIOUS_RE.search(text_blob) or discovery.ISLAMIC_RE.search(text_blob):
             return "India excludes News and all Religious channels, including Islamic"
