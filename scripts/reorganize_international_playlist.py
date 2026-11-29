@@ -204,6 +204,12 @@ def infer_kind(name, group, a):
         return "movie"
     if hint in {"music", "musics"}:
         return "music"
+    # Channel IDs can provide reliable genre evidence when names are non-Latin.
+    inferred = discovery.infer_genre(a, name)
+    if inferred == "Movies":
+        return "movie"
+    if inferred == "Music":
+        return "music"
     group_key = str(group or "").strip().casefold()
     if group_key == "international movies":
         return "movie"

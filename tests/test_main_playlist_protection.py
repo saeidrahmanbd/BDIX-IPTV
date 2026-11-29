@@ -91,11 +91,11 @@ class MainPlaylistProtectionTests(unittest.TestCase):
              ("Bangladesh", "B", "https://b", "2", "b.bd")],
         )
 
-    def test_preexisting_numbered_backup_and_unnumbered_primary_are_preserved(self):
+    def test_numbered_backup_is_normalized_to_unnumbered_queue(self):
         self.run_guard(
             [("Backup", "A alternate", "https://a", "501", "a.bd"),
              ("Bangladesh", "B", "https://b", "", "b.bd")],
-            [("Backup", "A alternate metadata fixed", "https://a", "501", "a.bd"),
+            [("Backup", "A alternate metadata fixed", "https://a", "", "a.bd"),
              ("Bangladesh", "B metadata fixed", "https://b", "", "b.bd")],
         )
 

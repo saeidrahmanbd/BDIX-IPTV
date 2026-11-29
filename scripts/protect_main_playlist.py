@@ -7,12 +7,14 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from restore_protected_review import authorized_backup_migration_target
+
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 CATEGORY_ORDER = [
     "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
     "Indian Entertainment", "Pakistani", "International",
     "Documentary & Wildlife", "Kids", "Religious", "Sports",
-    "Backup", "New Channels", "New Backups", "Review",
+    "Review", "New Channels", "New Backups", "Backup",
 ]
 PRIMARY_GROUPS = set(CATEGORY_ORDER[:11])
 DISCOVERY_GROUPS = {"New Channels", "New Backups"}
@@ -79,6 +81,14 @@ def primary_identity_conflicts(rows):
     }
 
 
+def identity_keys(row):
+    keys = {"id:" + value for value in row.get("ids", set()) if value}
+    name_key = re.sub(r"[^a-z0-9]+", "", str(row.get("name", "")).casefold())
+    if name_key:
+        keys.add("name:" + name_key)
+    return keys
+
+
 def snapshot(playlist: Path, state: Path):
     rows = records(playlist)
     payload = {
@@ -102,17 +112,11 @@ def verify(playlist: Path, state: Path):
 
     current_registry = category_registry(playlist)
     expected_registry = list(saved.get("category_registry") or [])
-    # The only permitted registry extension is to add the two owner-requested
-    # manual discovery queues immediately after Backup. Existing category
-    # names and their relative order remain immutable.
-    for queue in ("New Backups", "New Channels"):
-        if queue not in expected_registry:
-            if "Backup" not in expected_registry:
-                failures.append("Cannot add discovery queues because the owner's Backup category is missing.")
-                break
-            expected_registry.insert(expected_registry.index("Backup") + 1, queue)
-    if current_registry != expected_registry:
-        failures.append("The Playlist Studio category registry changed beyond the two reserved manual discovery queues.")
+    # A one-time migration from the legacy registry to the owner-approved
+    # queue order is permitted. Once canonical, routine runs preserve row order.
+    registry_migration = current_registry == CATEGORY_ORDER and expected_registry != CATEGORY_ORDER
+    if current_registry != CATEGORY_ORDER:
+        failures.append("The Playlist Studio category registry does not match the canonical owner-approved order.")
 
     expected = Counter(str(row["url"]) for row in before)
     actual = Counter(str(row["url"]) for row in after)
@@ -124,8 +128,18 @@ def verify(playlist: Path, state: Path):
 
     old_order = [str(row["url"]) for row in before]
     new_order = [str(row["url"]) for row in after if str(row["url"]) in expected]
-    if new_order != old_order:
+    if registry_migration:
+        rank = {group: index for index, group in enumerate(CATEGORY_ORDER)}
+        observed_ranks = [rank.get(row["group"], -1) for row in after]
+        if -1 in observed_ranks or observed_ranks != sorted(observed_ranks):
+            failures.append("The one-time migration did not produce canonical category block order.")
+    elif new_order != old_order:
         failures.append("Pre-existing stream rows were reordered or removed.")
+
+    active_identity_keys = set()
+    for row in after:
+        if row.get("group") in PRIMARY_GROUPS:
+            active_identity_keys.update(identity_keys(row))
 
     old_by_url, new_by_url = defaultdict(list), defaultdict(list)
     for row in before:
@@ -140,12 +154,31 @@ def verify(playlist: Path, state: Path):
         for old, new in zip(old_rows, new_rows):
             old_group = str(old.get("group", "")).strip()
             new_group = str(new.get("group", "")).strip()
-            if old_group != new_group:
+            promotion_target = authorized_backup_migration_target(new.get("info", ""), url)
+            backup_promotion = old_group == "Backup" and new_group in PRIMARY_GROUPS and promotion_target == new_group
+            duplicate_backup = (
+                old_group in PRIMARY_GROUPS and new_group == "Backup"
+                and bool(identity_keys(new) & active_identity_keys)
+            )
+            migration_allowed = backup_promotion or duplicate_backup
+            if old_group != new_group and not migration_allowed:
                 failures.append(f"Unapproved existing group change for {new['name']}: {old_group} -> {new_group}.")
             old_number = str(old.get("number", "")).strip()
             new_number = str(new.get("number", "")).strip()
-            if old_number != new_number:
-                failures.append(f"Existing channel number changed for {new['name']}.")
+            queue_groups = {"Backup", "Review", "Not Playing", "New Channels", "New Backups"}
+            if old_number and old_number != new_number:
+                if not (
+                    (migration_allowed and old_group in PRIMARY_GROUPS and new_group == "Backup" and not new_number)
+                    or (old_group in queue_groups and new_group == old_group and not new_number)
+                ):
+                    failures.append(f"Existing channel number changed for {new['name']}.")
+            elif not old_number and new_number:
+                valid_promotion_number = backup_promotion and new_number.isdigit() and int(new_number) > 0
+                # Existing primary rows are owner-curated: a blank channel number is
+                # immutable during routine maintenance. Only an explicitly approved
+                # Backup-to-primary promotion may receive a new primary number.
+                if not valid_promotion_number:
+                    failures.append(f"Invalid number fill for {new['name']}: {new_number!r}.")
 
     before_conflicts = saved.get("identity_conflicts", {})
     after_conflicts = primary_identity_conflicts(after)
@@ -169,7 +202,7 @@ def verify(playlist: Path, state: Path):
         raise SystemExit(f"IPTV owner-protection gate failed with {len(failures)} issue(s).")
     print(
         f"IPTV owner-protection passed: {len(before)} existing URL occurrences, row order, "
-        "group assignments and existing channel numbers preserved; no new identity conflicts."
+        "group assignments and existing channel numbers preserved; only approved Backup promotions may receive numbers; no new identity conflicts."
     )
 
 

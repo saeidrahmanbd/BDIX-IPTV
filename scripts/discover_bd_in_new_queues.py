@@ -774,7 +774,7 @@ def main() -> int:
             "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
             "Indian Entertainment", "Pakistani", "International",
             "Documentary & Wildlife", "Kids", "Religious", "Sports",
-            "New Channels", "New Backups", "Backup", "Review",
+            "Review", "New Channels", "New Backups", "Backup",
         ]
         rank = {value: index for index, value in enumerate(category_order)}
         matching = [

@@ -434,7 +434,7 @@ for r in rows:
  lines[r["i"]]=f"{m},{name}"
 
 # Keep the stable playlist section order required by the playlist contract:
-# curated categories first, followed by Backup, Review and discovery queues.
+# curated categories first, followed by Review, discovery queues and Backup.
 preamble=[]
 records=[]
 cur=None
@@ -454,6 +454,16 @@ review_groups={"Review","Not Playing","New Channels","New Backups"}
 # Metadata normalization must never sort, group, promote or relocate existing rows.
 lines=preamble+[line for rec in records for line in rec]
 lines = [canonicalize_extinf(line) if line.startswith("#EXTINF:") else line for line in lines]
+# Canonicalize all repository-owned logos, not only missing/forced values.
+# This prevents later maintenance runs from restoring absolute raw.githubusercontent.com URLs.
+for index, line in enumerate(lines):
+ if not line.startswith("#EXTINF:"):
+  continue
+ current_logo = attrs(line).get("tvg-logo", "").strip()
+ relative_logo = local_logo_ref(current_logo)
+ if relative_logo and relative_logo != current_logo:
+  lines[index] = set_attr(line, "tvg-logo", relative_logo)
+  stats["logos"] += 1
 P.write_text("\n".join(lines)+"\n",encoding="utf-8")
 digest=hashlib.sha256(P.read_bytes()).hexdigest()
 R.write_text("# Playlist Metadata Normalization\n\n"+f"Generated: **{datetime.now(timezone.utc).isoformat(timespec='seconds')}**\nSource playlist SHA-256: **{digest}**\n\n"+f"- Entries processed: **{len(rows)}**\n- Primary channel numbers added: **{stats['numbers']}**\n- Logo references repaired: **{stats['logos']}**\n- Backup/review entries normalized: **{stats['backups']}**\n",encoding="utf-8")

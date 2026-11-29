@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Preserve curated IPTV row order and existing primary numbers; fill only missing values.
 
-Backup, Review, New Channels and New Backups receive no new numbers; existing numbers are preserved. Legacy Not Playing
+Backup, Review, New Channels and New Backups remain unnumbered. Legacy Not Playing
 rows are normalized to Review; stream URLs are never rewritten.
 """
 from __future__ import annotations
@@ -16,10 +16,10 @@ CATEGORY_ORDER = [
     "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
     "Indian Entertainment", "Pakistani", "International",
     "Documentary & Wildlife", "Kids", "Religious", "Sports",
-    "Backup", "New Channels", "New Backups", "Review",
+    "Review", "New Channels", "New Backups", "Backup",
 ]
 CATEGORY_RANK = {name: index for index, name in enumerate(CATEGORY_ORDER)}
-REVIEW_GROUPS = {"Backup", "Review", "Not Playing", "New Channels", "New Backups"}
+REVIEW_GROUPS = {"Backup", "Review", "Not Playing", "New Channels", "New Backups", "New Backup"}
 ATTR_RE = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 
 
@@ -103,6 +103,7 @@ def normalize_playlist_text(text: str) -> tuple[str, int]:
     for record in records:
         group = attrs(record[0]).get("group-title", "").strip()
         if group in REVIEW_GROUPS:
+            record[0] = re.sub(r'\s+tvg-chno="[^"]*"', "", record[0], count=1)
             review.append(record)
         else:
             if group not in CATEGORY_RANK:
@@ -127,7 +128,7 @@ def normalize_playlist_text(text: str) -> tuple[str, int]:
         record[0] = set_channel_number(record[0], next_number)
         used_numbers.add(next_number)
         next_number += 1
-    # Queue groups receive no new numbers, but owner-assigned existing numbers are immutable.
+    # Review/Backup/discovery queues are intentionally unnumbered.
 
     ordered = records
     if sorted(url_inventory(ordered)) != sorted(original_urls):
