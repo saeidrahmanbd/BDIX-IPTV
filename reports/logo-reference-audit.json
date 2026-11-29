@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5338,
-  "all_explicitly_referenced_logo_files": 2600,
-  "runtime_referenced_logo_files": 2598,
-  "playlist_referenced_logo_files": 2554,
-  "apparently_unreferenced_by_any_text_file": 2738,
-  "apparently_unreferenced_by_runtime_sources": 2740,
+  "all_explicitly_referenced_logo_files": 2601,
+  "runtime_referenced_logo_files": 2599,
+  "playlist_referenced_logo_files": 2555,
+  "apparently_unreferenced_by_any_text_file": 2737,
+  "apparently_unreferenced_by_runtime_sources": 2739,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -12277,6 +12277,9 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/chikitoonz-54227a11275c9911e984.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/china-travel-15839ad67c.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -24222,6 +24225,9 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/chikitoonz-54227a11275c9911e984.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/china-travel-15839ad67c.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -34444,7 +34450,6 @@
     "logos/cbs-news.png",
     "logos/cbs-tv.png",
     "logos/chardikla-time-tv-north-america.png",
-    "logos/chikitoonz-54227a11275c9911e984.png",
     "logos/chocolate-fm-720p.png",
     "logos/chukker.png",
     "logos/citizen-tv.png",
