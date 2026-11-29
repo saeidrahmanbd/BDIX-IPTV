@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-11-29T01:34:17.605735+00:00**
-Source playlist SHA-256: **fac9705e68a4636f9a8e393be95c914bd7dc0a83a9e28b90474f093bb10c462a**
+Generated: **2026-11-29T01:44:00.772232+00:00**
+Source playlist SHA-256: **433327a83def7980c1fb2ddaf4aa0ba15c38826c103c637aec9f543342ee838f**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -27,7 +27,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Primary channel-number collisions: **0**
 - Primary channel-number sequence issues (review only): **45**
 - Primary entries missing channel numbers: **0**
-- Primary entries missing tvg-country: **37**
+- Primary entries missing tvg-country: **33**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **1**
@@ -42,14 +42,14 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 ## Primary Metadata Completeness
 
 Missing country/language values are informational, not a reason to delete, reclassify, or block otherwise valid channel entries. Only trusted exact-ID source metadata should be used to fill these fields.
-- Active primary entries missing tvg-country: **37**
+- Active primary entries missing tvg-country: **33**
 - Active primary entries missing tvg-language: **0**
 
 | Group | Missing tvg-country | Missing tvg-language |
 |---|---:|---:|
 | International | 3 | 0 |
-| Religious | 2 | 0 |
-| Sports | 32 | 0 |
+| Religious | 1 | 0 |
+| Sports | 29 | 0 |
 
 ## Review Queue Country Verification
 
