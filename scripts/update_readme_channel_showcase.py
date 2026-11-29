@@ -39,7 +39,7 @@ def parse_channels(text: str):
 
 def local_logo_url(url: str) -> str | None:
     parsed = urlparse(url)
-    prefix = "/BDIX-IPTV/main/"
+    prefix = "/saeidrahmanbd/BDIX-IPTV/main/"
     if parsed.netloc != "raw.githubusercontent.com" or not parsed.path.startswith(prefix):
         return None
     relative = PurePosixPath(parsed.path[len(prefix):])
@@ -70,7 +70,7 @@ def build_section(channels):
                 f'<td align="center" valign="middle" bgcolor="#20252b" width="20%">'
                 f'<img src="{safe_url}" alt="{name} channel logo" width="104" height="84"></td>'
             )
-        remaining = max(0, total - min(4, len(valid_items)))
+        remaining = max(0, total - min(5, len(valid_items)))
         if remaining:
             lines.append(
                 '<td align="center" valign="middle" bgcolor="#20252b" width="20%">'
