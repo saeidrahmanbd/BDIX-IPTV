@@ -50,7 +50,13 @@ COUNTRY_NAME_BY_NORMALIZED = {
     re.sub(r"[^a-z0-9]+", "", unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().casefold()): code
     for code, name in discovery.COUNTRY_NAMES.items()
 }
-for alias, code in {"uk":"GB", "usa":"US", "unitedstatesofamerica":"US", "czechia":"CZ", "czechrepublic":"CZ", "southkorea":"KR", "northkorea":"KP", "uae":"AE", "macedonia":"MK", "northmacedonia":"MK", "thenetherlands":"NL"}.items():
+
+# These exact identities are under manual review because the published name,
+# current broadcaster lineup, and stream-host identity do not agree.
+AMBIGUOUS_IDENTITY_REVIEW = {
+    "persianavibe.fr@hd": "Persiana Vibe conflicts with the raphls.persiana.live endpoint and the 2026-11-26 Persiana Beats replacement of Persiana Rap",
+    "dancetvalgorithm.ee@sd": "DanceTV Algorhythm is absent from the current official DanceTV channel lineup and its prior artwork URL is unavailable",
+}for alias, code in {"uk":"GB", "usa":"US", "unitedstatesofamerica":"US", "czechia":"CZ", "czechrepublic":"CZ", "southkorea":"KR", "northkorea":"KP", "uae":"AE", "macedonia":"MK", "northmacedonia":"MK", "thenetherlands":"NL"}.items():
     COUNTRY_NAME_BY_NORMALIZED[alias] = code
 
 def attrs(line):
@@ -247,6 +253,9 @@ def classify(a, name, group, country, promote_backup=False):
     group_key = group.casefold()
     key = channel_key(name)
     joined = f"{name} {a.get('tvg-id', '')} {a.get('channel-id', '')}"
+    identity = str(a.get("tvg-id") or a.get("channel-id") or "").strip().casefold()
+    if identity in AMBIGUOUS_IDENTITY_REVIEW:
+        return "Review", None, None
 
     # NDTV Good Times is a lifestyle channel, not an NDTV news service.
     # Its inherited "News" group and the broad NDTV regex are both misleading.
