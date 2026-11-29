@@ -412,7 +412,7 @@ def probe_mode(playlist, report, baseline, mode):
             elif e["group"].casefold() == "fashion tv":
                 counts["inconclusive Fashion TV primaries retained in Fashion TV"] += 1
                 details.append(
-                    f"- Retained Fashion TV candidate {e['name']} in Fashion TV — probe was inconclusive ({reason}); Fashion TV is always allowed."
+                    f"- Retained Fashion TV candidate {e['name']} in Fashion TV — probe was inconclusive ({reason}); Fashion TV is preserved as legacy content; new Fashion TV candidates are not eligible."
                 )
             else:
                 counts["inconclusive streams retained for manual review"] += 1
