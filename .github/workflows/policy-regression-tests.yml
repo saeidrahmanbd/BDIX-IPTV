@@ -45,6 +45,8 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_discovery_run_validation.py'
       - name: Test maintenance workflow policy
         run: python -m unittest discover -s tests -p 'test_maintenance_report_order.py'
+      - name: Test International health recovery and report reconciliation
+        run: python -m unittest discover -s tests -p 'test_international_stream_health.py'
       - name: Test full current International reorganization
         run: python -m unittest discover -s tests -p 'test_international_reorganization_current_playlist.py'
       - name: Test baseline-aware IPTV publication gate
