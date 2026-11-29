@@ -1,24 +1,24 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-11-29T15:58:09+00:00**
+Generated: **2026-11-29T16:00:50+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **2d4124e05bac455471c3a02e060a6f481ccfb5f5b6422dd21dc4aa204642a4ca**
-- International-Playlist.m3u SHA-256: **23a46027e69fea175abe008a7b65fba5b98f3b2de5b6b34af180e2bbc1518bde**
+- International-Playlist.m3u SHA-256: **d436528a32d1b358414d9c4890dea849acc92dded851db3396d4ce4eb02646dd**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **149**
 - Exact-byte duplicate asset clusters: **753**
-- Playlist references whose asset stem differs from the normalized channel name: **1623**
-- Unreferenced image assets immediately inside logos/: **1001** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **1665**
+- Unreferenced image assets immediately inside logos/: **998** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -1998,8 +1998,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | VIP TV | verified-vip-tv-720p-7d6305f8d2.png | International |
 | International-Playlist.m3u | Vox Kongo TV | vox-kongo-tv-0cfd390c7b.png | International |
 | International-Playlist.m3u | ZICO TV | zico-tv-cfebb586da.png | International |
-| International-Playlist.m3u | Code Fashion TV | code-fashion-tv-1080p-eba84a3007.png | Fashion TV |
-| International-Playlist.m3u | Fashion TV | fashion-tv-aa7f9461cf.png | Fashion TV |
 | International-Playlist.m3u | Disney Channel India | disney-channel-india.png | Kids |
 | International-Playlist.m3u | Green Gold TV | green-gold-tv.png | Kids |
 | International-Playlist.m3u | The Jungle Book | verified-the-jungle-book-1080p-7ab3a6112f.png | Kids |
@@ -2085,6 +2083,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Classic Movies Channel | classic-movies-channel.png | Review |
 | International-Playlist.m3u | Clubbing TV France | clubbing-tv-france.png | Review |
 | International-Playlist.m3u | CND Film Middle School Channel | cnd-film-middle-school-channel.png | Review |
+| International-Playlist.m3u | Code Fashion TV | code-fashion-tv-1080p-eba84a3007.png | Review |
 | International-Playlist.m3u | Colimdo TV | colimdo-tv-e106271533.png | Review |
 | International-Playlist.m3u | Community TV | community-tv.png | Review |
 | International-Playlist.m3u | Cooking Channel | cooking-channel-f2ef6f609a12512f6a8e.png | Review |
@@ -2143,6 +2142,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Eurosport 4K Czechia | eurosport-4k-czechia-1a359dc9dd.png | Review |
 | International-Playlist.m3u | Evrokino | evrokino-hd-1080p.png | Review |
 | International-Playlist.m3u | Extrema Kids TV | extrema-kids-tv-not-24-7-0108df4648.png | Review |
+| International-Playlist.m3u | Fashion TV | fashion-tv-aa7f9461cf.png | Review |
 | International-Playlist.m3u | Fashion TV | fashion-tv-aa7f9461cf.png | Review |
 | International-Playlist.m3u | Fast&FunBox | fast-and-funbox-1109f0c4b7.png | Review |
 | International-Playlist.m3u | FIFA+ French | fifa-plus-french-68fe723cf8e2f7593bac.png | Review |
@@ -2484,15 +2484,57 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Zee TV | zee-tv-2fb6673cf7.png | Review |
 | International-Playlist.m3u | Zee TV | zee-tv-2fb6673cf7.png | Review |
 | International-Playlist.m3u | ¡Viva Latino! | verified-viva-latino-1080p-6de6ba7d8f.png | Review |
+| International-Playlist.m3u | Duronto TV | duronto-tv-2b3c7dd202.png | Review |
+| International-Playlist.m3u | Waseb TV | waseb-tv.png | Review |
 | International-Playlist.m3u | AlternaTV [ ] | alternatv-720p-not-24-7.png | New Channels |
+| International-Playlist.m3u | Apna Punjab TV (India) (576p) | apna-punjab-tv-india-23af30c75dadda3dde96.png | New Channels |
+| International-Playlist.m3u | Ayush Next Communication Network (576p) | ayush-next-communication-network-f7c7f33323dd3095ae15.png | New Channels |
+| International-Playlist.m3u | Bol Entertainment HD (720p) | bol-entertainment.png | New Channels |
+| International-Playlist.m3u | Bollywood Masala (1080p) | bollywood-masala-a6b8705b09a523f7b504.png | New Channels |
 | International-Playlist.m3u | BRIDGE RNB [ ] | bridge-rnb-720p-geo-blocked-410ab5ee562a58b296a5.png | New Channels |
 | International-Playlist.m3u | BRIDGE Soul [ ] | bridge-soul-720p-geo-blocked-c10cf0f5a0d9ec8ed59f.png | New Channels |
 | International-Playlist.m3u | BRIDGE Symphony [ ] | bridge-symphony-720p-geo-blocked-7dfe8cd859b9019ac8ed.png | New Channels |
 | International-Playlist.m3u | BRIDGE Vostok [ ] | bridge-vostok-720p-geo-blocked-3303d8b63b70e3ee2f46.png | New Channels |
+| International-Playlist.m3u | CC NET (1080p) | cc-net-500387d0e2242b651988.png | New Channels |
+| International-Playlist.m3u | CCTV Kunnamkulam (720p) | cctv-kunnamkulam-62fa6fc277ae8c5e526d.png | New Channels |
+| International-Playlist.m3u | Citi Channel Online (720p) | citi-channel-online-e6479cf31989ea1e9f53.png | New Channels |
+| International-Playlist.m3u | City Vision Kannur (576p) | city-vision-kannur-9ecc98dce4b989c0f5ad.png | New Channels |
+| International-Playlist.m3u | DD Uttar Pradesh (720p) | dd-uttar-pradesh.png | New Channels |
+| International-Playlist.m3u | Drishya TV (576p) | drishya-tv-77559c4cddec4f3b15ea.png | New Channels |
+| International-Playlist.m3u | Drisya TV (576p) | drisya-tv-5223fe671a054e0ca930.png | New Channels |
+| International-Playlist.m3u | Epic Bharat Digital (1080p) | epic-bharat-digital-67aee5508b31a1940934.png | New Channels |
+| International-Playlist.m3u | Epic TV Digital (1080p) | epic-tv-digital.png | New Channels |
+| International-Playlist.m3u | ETV Life (1080p) | etv-life.png | New Channels |
+| International-Playlist.m3u | ETV Telugu HD (1080p) | etv-telugu.png | New Channels |
 | International-Playlist.m3u | Favorit TV2 | favorit-tv2-1080i-0489c243883b9b20cbf7.png | New Channels |
 | International-Playlist.m3u | Hero [ ] | hero-720p-not-24-7.png | New Channels |
+| International-Playlist.m3u | K7 Keralam Channel (1080p) | k7-keralam-channel-46beb3882d21a7547993.png | New Channels |
+| International-Playlist.m3u | KCN Kasargod (576p) | kcn-kasargod-32b58ffed02e7a179d50.png | New Channels |
+| International-Playlist.m3u | Kerala Today TV (1080p) | kerala-today-tv-ea3bd412028baff3c097.png | New Channels |
+| International-Playlist.m3u | Malabar Plus (720p) | malabar-plus-d6e579c29354453addc3.png | New Channels |
+| International-Playlist.m3u | Malappuram Cable Vision (1080p) | malappuram-cable-vision-bb4b6da37bd6a3ad422c.png | New Channels |
+| International-Playlist.m3u | MTV (India) (396p) | mtv-india-hd-720p.png | New Channels |
+| International-Playlist.m3u | N Vision (1080p) | n-vision-dca55fe8b5825ff1d796.png | New Channels |
+| International-Playlist.m3u | Network Payyanur (576p) | network-payyanur-667fe08c3f3ac0d03d4f.png | New Channels |
+| International-Playlist.m3u | New Vision HD (576p) | new-vision-e4ea60bbeb3674e20755.png | New Channels |
+| International-Playlist.m3u | NewStar (576p) | newstar-ec10b457446e3fc0887d.png | New Channels |
+| International-Playlist.m3u | Oli TV (India) (1080p) | oli-tv-india-b4a7917c53.png | New Channels |
+| International-Playlist.m3u | Parvasi TV (720p) | parvasi-tv-a9eb84467672ed676df8.png | New Channels |
+| International-Playlist.m3u | Periyar Vision (1080p) | periyar-vision-a12b57416fc2319332e8.png | New Channels |
+| International-Playlist.m3u | Q TV (576p) | q-tv.png | New Channels |
 | International-Playlist.m3u | Shot TV | shot-tv-576p.png | New Channels |
+| International-Playlist.m3u | Sony Pal (576p) | sony-pal.png | New Channels |
+| International-Playlist.m3u | Sony Yay! (1080p) | sony-yay.png | New Channels |
+| International-Playlist.m3u | South Vision (1080p) | south-vision-c39b6b63a7878132e257.png | New Channels |
+| International-Playlist.m3u | Spondon (1080p) | spondon.png | New Channels |
+| International-Playlist.m3u | Thanima (1080p) | thanima-83afbf82b637391714f3.png | New Channels |
 | International-Playlist.m3u | Viasat Kino (Romania) | viasat-kino-romania-576i-96dae76d5fcac63f6132.png | New Channels |
+| International-Playlist.m3u | Vii MEDIA (1080p) | vii-media-f846eef4fa28daa1283a.png | New Channels |
+| International-Playlist.m3u | Wayanad Vision (1080p) | wayanad-vision-e34be4ac26de16c0b4a7.png | New Channels |
+| International-Playlist.m3u | Wayanad Vision Movies (720p) | wayanad-vision-movies-e71e1066086194408e92.png | New Channels |
+| International-Playlist.m3u | Wayanad Vision Plus (720p) | wayanad-vision-plus-82bd345c3914db6ab3e2.png | New Channels |
+| International-Playlist.m3u | Zee Tamil HD (720p) | zee-tamil.png | New Channels |
+| International-Playlist.m3u | Zee Telugu HD (720p) | zee-telugu.png | New Channels |
 | International-Playlist.m3u | HBO Asia SD [ ] | hbo-asia-sd.png | New Backups |
 | International-Playlist.m3u | HBO Asia SD [ ] | hbo-asia-sd.png | New Backups |
 | International-Playlist.m3u | Amrita TV | amrita-tv.png | Backup |

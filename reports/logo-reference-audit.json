@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5338,
-  "all_explicitly_referenced_logo_files": 2601,
-  "runtime_referenced_logo_files": 2599,
-  "playlist_referenced_logo_files": 2555,
-  "apparently_unreferenced_by_any_text_file": 2737,
-  "apparently_unreferenced_by_runtime_sources": 2739,
+  "logo_image_files": 5339,
+  "all_explicitly_referenced_logo_files": 2605,
+  "runtime_referenced_logo_files": 2603,
+  "playlist_referenced_logo_files": 2559,
+  "apparently_unreferenced_by_any_text_file": 2734,
+  "apparently_unreferenced_by_runtime_sources": 2736,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -48,6 +48,7 @@
     "logos/ace-country-radio-kpvm-ld-4eb92a189f.png",
     "logos/adn-tv-plus-eb66676d39.png",
     "logos/ae-radio-tv-21a10aa91b.jpg",
+    "logos/ajzsbi.png",
     "logos/al-iraqia-sport-71c10ac19a.png",
     "logos/al-sunnah-tv-d39578df44305df801dd.jpg",
     "logos/alba-xxx-hd1-7e85684680.png",
@@ -1040,6 +1041,9 @@
       "reports/logo-source-registry.json"
     ],
     "logos/ae-radio-tv-21a10aa91b.jpg": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/ajzsbi.png": [
       "reports/logo-source-registry.json"
     ],
     "logos/al-iraqia-sport-71c10ac19a.png": [
@@ -3704,6 +3708,7 @@
     "logos/ace-country-radio-kpvm-ld-4eb92a189f.png",
     "logos/adn-tv-plus-eb66676d39.png",
     "logos/ae-radio-tv-21a10aa91b.jpg",
+    "logos/ajzsbi.png",
     "logos/al-iraqia-sport-71c10ac19a.png",
     "logos/al-sunnah-tv-d39578df44305df801dd.jpg",
     "logos/alba-xxx-hd1-7e85684680.png",
@@ -11085,6 +11090,7 @@
     ],
     "logos/apna-punjab-tv-india-23af30c75dadda3dde96.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -11394,6 +11400,9 @@
     "logos/ayna-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/ayush-next-communication-network-f7c7f33323dd3095ae15.png": [
+      "International-Playlist.m3u"
     ],
     "logos/ayush-tv.png": [
       "International-Playlist.m3u",
@@ -11738,6 +11747,7 @@
     ],
     "logos/bol-entertainment.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/bolajon-a17f144644.png": [
@@ -11760,6 +11770,7 @@
     ],
     "logos/bollywood-masala-a6b8705b09a523f7b504.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -12118,6 +12129,7 @@
     ],
     "logos/cc-net-500387d0e2242b651988.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -12155,6 +12167,7 @@
     ],
     "logos/cctv-kunnamkulam-62fa6fc277ae8c5e526d.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cctv-storm-football-fdb27d3db1.png": [
@@ -12565,6 +12578,7 @@
     ],
     "logos/citi-channel-online-e6479cf31989ea1e9f53.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -12649,6 +12663,7 @@
     ],
     "logos/city-vision-kannur-9ecc98dce4b989c0f5ad.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/clan-adcd13d9a5.png": [
@@ -13170,6 +13185,7 @@
     ],
     "logos/dd-uttar-pradesh.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-uttarakhand.png": [
@@ -13620,10 +13636,12 @@
     ],
     "logos/drishya-tv-77559c4cddec4f3b15ea.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/drisya-tv-5223fe671a054e0ca930.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dstv-bulgaria-88284875fc.png": [
@@ -14051,6 +14069,7 @@
     ],
     "logos/etv-life.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/etv-music.png": [
@@ -14069,6 +14088,9 @@
     "logos/etv-telugu-hd-1080p.png": [
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/etv-telugu.png": [
+      "International-Playlist.m3u"
     ],
     "logos/eu-music-1080p-bd9e22bbe8.png": [
       "International-Playlist.m3u",
@@ -15716,6 +15738,7 @@
     ],
     "logos/k7-keralam-channel-46beb3882d21a7547993.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -15808,10 +15831,12 @@
     ],
     "logos/kcn-kasargod-32b58ffed02e7a179d50.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kerala-today-tv-ea3bd412028baff3c097.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -16314,11 +16339,13 @@
     ],
     "logos/malabar-plus-d6e579c29354453addc3.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/malappuram-cable-vision-bb4b6da37bd6a3ad422c.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -17076,6 +17103,7 @@
     ],
     "logos/n-vision-dca55fe8b5825ff1d796.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -17219,11 +17247,13 @@
     ],
     "logos/network-payyanur-667fe08c3f3ac0d03d4f.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/new-vision-e4ea60bbeb3674e20755.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/news-21-bangla-tv.png": [
@@ -17238,6 +17268,7 @@
     ],
     "logos/newstar-ec10b457446e3fc0887d.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nexus-tv.png": [
@@ -17687,6 +17718,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/parvasi-tv-a9eb84467672ed676df8.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/pasand-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -17745,6 +17780,7 @@
     ],
     "logos/periyar-vision-a12b57416fc2319332e8.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -19073,6 +19109,7 @@
     ],
     "logos/south-vision-c39b6b63a7878132e257.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -19902,6 +19939,7 @@
     ],
     "logos/thanima-83afbf82b637391714f3.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -21864,6 +21902,7 @@
     ],
     "logos/vii-media-f846eef4fa28daa1283a.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/viju-history-c9d26c5d87.png": [
@@ -21992,15 +22031,18 @@
     ],
     "logos/wayanad-vision-e34be4ac26de16c0b4a7.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/wayanad-vision-movies-e71e1066086194408e92.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/wayanad-vision-plus-82bd345c3914db6ab3e2.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/weatherspy-india.png": [
@@ -22373,6 +22415,9 @@
     "logos/zee-telugu-hd-720p.png": [
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/zee-telugu.png": [
+      "International-Playlist.m3u"
     ],
     "logos/zee-thirai-7ca309bb44820a2b7a4b.png": [
       "International-Playlist.m3u",
@@ -23034,6 +23079,7 @@
     ],
     "logos/apna-punjab-tv-india-23af30c75dadda3dde96.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -23343,6 +23389,9 @@
     "logos/ayna-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/ayush-next-communication-network-f7c7f33323dd3095ae15.png": [
+      "International-Playlist.m3u"
     ],
     "logos/ayush-tv.png": [
       "International-Playlist.m3u",
@@ -23687,6 +23736,7 @@
     ],
     "logos/bol-entertainment.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/bolajon-a17f144644.png": [
@@ -23709,6 +23759,7 @@
     ],
     "logos/bollywood-masala-a6b8705b09a523f7b504.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -24067,6 +24118,7 @@
     ],
     "logos/cc-net-500387d0e2242b651988.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -24104,6 +24156,7 @@
     ],
     "logos/cctv-kunnamkulam-62fa6fc277ae8c5e526d.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cctv-storm-football-fdb27d3db1.png": [
@@ -24514,6 +24567,7 @@
     ],
     "logos/citi-channel-online-e6479cf31989ea1e9f53.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -24598,6 +24652,7 @@
     ],
     "logos/city-vision-kannur-9ecc98dce4b989c0f5ad.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/clan-adcd13d9a5.png": [
@@ -25119,6 +25174,7 @@
     ],
     "logos/dd-uttar-pradesh.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-uttarakhand.png": [
@@ -25570,10 +25626,12 @@
     ],
     "logos/drishya-tv-77559c4cddec4f3b15ea.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/drisya-tv-5223fe671a054e0ca930.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dstv-bulgaria-88284875fc.png": [
@@ -26001,6 +26059,7 @@
     ],
     "logos/etv-life.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/etv-music.png": [
@@ -26019,6 +26078,9 @@
     "logos/etv-telugu-hd-1080p.png": [
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/etv-telugu.png": [
+      "International-Playlist.m3u"
     ],
     "logos/eu-music-1080p-bd9e22bbe8.png": [
       "International-Playlist.m3u",
@@ -27667,6 +27729,7 @@
     ],
     "logos/k7-keralam-channel-46beb3882d21a7547993.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -27759,10 +27822,12 @@
     ],
     "logos/kcn-kasargod-32b58ffed02e7a179d50.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kerala-today-tv-ea3bd412028baff3c097.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -28265,11 +28330,13 @@
     ],
     "logos/malabar-plus-d6e579c29354453addc3.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/malappuram-cable-vision-bb4b6da37bd6a3ad422c.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -29027,6 +29094,7 @@
     ],
     "logos/n-vision-dca55fe8b5825ff1d796.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -29170,11 +29238,13 @@
     ],
     "logos/network-payyanur-667fe08c3f3ac0d03d4f.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/new-vision-e4ea60bbeb3674e20755.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/news-21-bangla-tv.png": [
@@ -29189,6 +29259,7 @@
     ],
     "logos/newstar-ec10b457446e3fc0887d.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nexus-tv.png": [
@@ -29638,6 +29709,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/parvasi-tv-a9eb84467672ed676df8.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/pasand-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -29696,6 +29771,7 @@
     ],
     "logos/periyar-vision-a12b57416fc2319332e8.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -31028,6 +31104,7 @@
     ],
     "logos/south-vision-c39b6b63a7878132e257.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -31858,6 +31935,7 @@
     ],
     "logos/thanima-83afbf82b637391714f3.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -33820,6 +33898,7 @@
     ],
     "logos/vii-media-f846eef4fa28daa1283a.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/viju-history-c9d26c5d87.png": [
@@ -33948,15 +34027,18 @@
     ],
     "logos/wayanad-vision-e34be4ac26de16c0b4a7.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/wayanad-vision-movies-e71e1066086194408e92.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/wayanad-vision-plus-82bd345c3914db6ab3e2.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/weatherspy-india.png": [
@@ -34330,6 +34412,9 @@
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/zee-telugu.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/zee-thirai-7ca309bb44820a2b7a4b.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -34427,7 +34512,6 @@
     "logos/axn-black-poland.png",
     "logos/axn.png",
     "logos/axs.png",
-    "logos/ayush-next-communication-network-f7c7f33323dd3095ae15.png",
     "logos/bangla-cinema.png",
     "logos/bangla-tv.png",
     "logos/baraza-music-tv.png",
@@ -34498,7 +34582,6 @@
     "logos/espn8-the-ocho-1080p-76369a61db.png",
     "logos/etv-bal-bharat.png",
     "logos/etv-beats-1080p.png",
-    "logos/etv-telugu.png",
     "logos/euro-sport-hd.png",
     "logos/euro-sports-hd.png",
     "logos/exa-tv.png",
@@ -37119,7 +37202,6 @@
     "logos/zee-marathi-hd-720p.png",
     "logos/zee-sarthak.png",
     "logos/zee-talkies-hd-1080p.png",
-    "logos/zee-telugu.png",
     "logos/zee-tv.png",
     "logos/zillarbarta-news.png",
     "logos/zindagi-tv.png",

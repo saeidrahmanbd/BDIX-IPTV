@@ -8668,5 +8668,10 @@
     "status": "third_party_verified",
     "source_url": "https://www.cem.bg/files/176457840753645.png",
     "notes": "Official Bulgarian Council for Electronic Media public-registry logo for Arena Life Source attribution only; broadcaster trademark rights remain with Vivacom Source page: https://www.cem.bg/linear_reg.php?lang=en"
+  },
+  "International-Playlist.m3u|ParvasiTV.in@HD|Parvasi TV (720p)|logos/parvasi-tv-a9eb84467672ed676df8.png": {
+    "status": "third_party_verified",
+    "source_url": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/ajzsbi.png",
+    "notes": "IPTV-org exact ID: ParvasiTV.in IPTV-org public logo dataset Source page: https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/ajzsbi.png"
   }
 }
