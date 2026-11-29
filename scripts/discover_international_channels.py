@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Discover worldwide Movies/Music channels into New Channels/New Backups for review.
+"""Discover International candidates under the owner-approved country policy.
 
-All countries follow the same Movies/Music-only discovery policy. Existing curated playlist
-content, including the legacy Fashion TV section, is preserved. Candidates are never
-promoted automatically; dynamic country groups require five unique primary channels.
-Playback is checked by the downstream validation step.
+Bangladesh and Pakistan allow all genres. India excludes News, all Religious (including
+Islamic), Education/Knowledge, Business/Finance and Farming while allowing Kids/Sports.
+Other countries are Movies/Music only. Adult candidates are allowed in Adult; Fashion TV
+remains legacy-only. New ordinary candidates stay in manual review queues.
 """
 # Owner-authorized policy-alignment retry marker (2026-11-19).
 # [manual-international-discovery] Fresh daily discovery trigger for 2026-11-20.
