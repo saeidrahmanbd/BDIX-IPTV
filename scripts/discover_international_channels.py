@@ -144,6 +144,8 @@ def policy(a,name,allow_legacy_group=False):
  if code=="PK":
   return "Pakistani",None,code
 
+  if code not in ISO_CODES:
+   return None,"country is unknown or ambiguous",code
  if code=="IN":
   indian_reason=bd_discovery.prohibited_channel(a,name,"IN",discovery=True)
   if indian_reason: return None,indian_reason,code
