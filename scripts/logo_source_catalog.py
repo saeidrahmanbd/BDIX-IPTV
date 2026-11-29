@@ -197,6 +197,14 @@ DIRECT_LOGO_HINTS = {
         "license": "Competition mark; source attribution only, no separate copyright licence asserted",
         "license_url": "",
     },
+    "Arena Life": {
+        "url": "https://www.cem.bg/files/176457840753645.png",
+        "format": "PNG",
+        "page": "https://www.cem.bg/linear_reg.php?lang=en",
+        "source": "Official Bulgarian Council for Electronic Media public-registry logo for Arena Life",
+        "license": "Source attribution only; broadcaster trademark rights remain with Vivacom",
+        "license_url": "",
+    },
     "Sky Sport LaLiga": {
         "url": "https://www.tvchannellists.com/wiki/images/3/30/Sky_Sports_LaLiga.svg",
         "format": "SVG",
