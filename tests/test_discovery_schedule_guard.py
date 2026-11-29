@@ -937,7 +937,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
     def test_successful_scheduled_epg_run_blocks_later_automatic_events(self):
         scheduled_run = {
             "id": 160, "event": "schedule", "status": "completed", "conclusion": "success",
-            "created_at": "2026-11-07T00:00:00Z",
+            "created_at": "2026-11-07T00:15:00Z",
             "jobs": [{
                 "name": "refresh", "status": "completed", "conclusion": "success",
                 "steps": [{
