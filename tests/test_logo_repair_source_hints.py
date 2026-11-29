@@ -152,10 +152,6 @@ class LogoRepairSourceTests(unittest.TestCase):
                 "https://upload.wikimedia.org/wikipedia/commons/1/12/MBC_Mood_Logo.png",
                 "https://commons.wikimedia.org/wiki/File:MBC_Mood_Logo.png",
             ),
-            "Tarab": (
-                "https://assets.mbcmood.com/channels/1738059679TARAB_Logo.png",
-                "https://github.com/iptv-org/database/issues/15624",
-            ),
             "Cinecanal Panregional": (
                 "https://upload.wikimedia.org/wikipedia/commons/e/e6/CinecanalLA.png",
                 "https://commons.wikimedia.org/wiki/File:CinecanalLA.png",
@@ -167,6 +163,17 @@ class LogoRepairSourceTests(unittest.TestCase):
                 self.assertEqual(hint["url"], asset_url)
                 self.assertEqual(hint["page"], source_page)
                 self.assertTrue(hint["license"])
+
+    def test_new_official_logo_sources_are_exact_and_attributed(self):
+        direct = logo_source_catalog.DIRECT_LOGO_HINTS
+        self.assertEqual(direct["Arena Life"]["url"], "https://www.cem.bg/files/176457840753645.png")
+        self.assertEqual(direct["Sky Sport LaLiga"]["url"], "https://www.tvchannellists.com/wiki/images/3/30/Sky_Sports_LaLiga.svg")
+        self.assertEqual(direct["Eliminatorias CONCACAF"]["url"], "https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png")
+        pages = logo_source_catalog.DIRECT_PAGE_HINTS
+        self.assertEqual(pages["Tarab"], ("https://shahid.mbc.net/en/livestream/Tarab/livechannel-49922763510387", True))
+        self.assertEqual(pages["Al Sunnah TV"], ("https://www.youtube.com/channel/UCROKYPep-UuODNwyipe6JMw", True))
+        self.assertEqual(pages["Chikitoonz"], ("https://www.youtube.com/channel/UCdOt67on3VKOqffSpBV1mfQ", True))
+        self.assertNotIn("Persiana Vibe", pages)
 
     def test_wwe_superstar_central_uses_exact_trademark_image_asset(self):
         hint = logo_repair.EXTRA_DIRECT_HINTS["WWE Superstar Central"]
@@ -342,7 +349,6 @@ class LogoRepairSourceTests(unittest.TestCase):
     def test_verified_international_and_religious_logo_sources_are_exact(self):
         expected = {
             "Travel XP Bangla": "Txphd_logo_2015.png",
-            "Al Sunnah TV": "AKedOLSt-wSNAQsBHe849IbPYewi8OUdQlas0z7_2sRqqg",
             "Saudi Quran": "86vzT1LT.jpg",
             "CRTV (Chile)": "WhatsApp-Image-2026-06-06-at-13.49.04.jpeg",
             "Quran Radio TV SMC": "fullhd_ce9abfb9b99a2a7aa2a605386ac93f22e74ec48e.png",
@@ -393,8 +399,6 @@ class LogoRepairSourceTests(unittest.TestCase):
             )
         request = mocked.call_args.args[0]
         self.assertEqual(request.get_header("Referer"), "https://mbcmood.com/")
-        self.assertEqual(logo_repair.EXTRA_DIRECT_HINTS["Tarab"]["referer"], "https://mbcmood.com/")
-        self.assertEqual(logo_repair.EXTRA_DIRECT_HINTS["Al Sunnah TV"]["referer"], "https://www.youtube.com/")
 
 
 if __name__ == "__main__":
