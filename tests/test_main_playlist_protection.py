@@ -172,8 +172,8 @@ class MainPlaylistProtectionTests(unittest.TestCase):
 
 
 
-    def test_missing_primary_number_can_be_filled_without_changing_existing_numbers(self):
-        self.run_guard(
+    def test_existing_blank_primary_number_is_immutable(self):
+        self.assert_guard_blocks(
             [("Bangladesh", "Missing number", "https://missing", "", "missing.bd"),
              ("Bangladesh", "Already numbered", "https://numbered", "17", "numbered.bd")],
             [("Bangladesh", "Missing number", "https://missing", "1", "missing.bd"),
