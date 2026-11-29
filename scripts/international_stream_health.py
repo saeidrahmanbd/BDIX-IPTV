@@ -844,14 +844,15 @@ def reconcile_published_recovery_report(playlist_text, report_text, history):
             for name in retained
         ]
     replacement = "## Recovered streams\n" + "\n".join(lines) + next_heading + remainder
+    metric_pattern = r"(?m)^- Restored from Review to primary/Backup/discovery queue: \\*\\*\\d+\\*\\*$"
+    if not re.search(metric_pattern, section[0]):
+        raise ValueError("Published recovery total is missing during policy reconciliation")
     prefix = re.sub(
-        r"(?m)^- Restored from Review to primary/Backup/discovery queue: \*\*\d+\*\*$",
+        metric_pattern,
         f"- Restored from Review to primary/Backup/discovery queue: **{len(restored)}**",
         section[0],
         count=1,
     )
-    if prefix == section[0]:
-        raise ValueError("Published recovery total is missing during policy reconciliation")
     return prefix + replacement
 
 
