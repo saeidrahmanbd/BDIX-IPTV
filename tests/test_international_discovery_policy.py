@@ -756,7 +756,7 @@ class StrictWorldwideDiscoveryTests(unittest.TestCase):
             finally:
                 reorg_module.LOGOS = old_logos
 
-    def test_existing_adult_group_is_protected_but_new_adult_candidates_are_rejected(self):
+    def test_owner_approved_adult_candidates_are_routed_directly_to_adult(self):
         examples = [
             ("Adult Channel", "Adult", "US", "AdultChannel.us"),
             ("Playboy TV", "Movies", "GB", "PlayboyTV.uk"),
@@ -766,8 +766,8 @@ class StrictWorldwideDiscoveryTests(unittest.TestCase):
             attrs = {"group-title": genre, "tvg-country": country, "tvg-id": tvg_id}
             target, reason, verified = discovery.discovery_eligibility(attrs, name)
             with self.subTest(name=name, country=country):
-                self.assertIsNone(target)
-                self.assertTrue(reason)
+                self.assertEqual(target, "Adult")
+                self.assertIsNone(reason)
                 self.assertEqual(verified, country)
 
     def test_adult_swim_is_not_misclassified_as_adult_content(self):
