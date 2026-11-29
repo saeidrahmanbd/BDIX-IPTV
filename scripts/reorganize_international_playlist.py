@@ -56,7 +56,8 @@ COUNTRY_NAME_BY_NORMALIZED = {
 AMBIGUOUS_IDENTITY_REVIEW = {
     "persianavibe.fr@hd": "Persiana Vibe conflicts with the raphls.persiana.live endpoint and the 2026-11-26 Persiana Beats replacement of Persiana Rap",
     "dancetvalgorithm.ee@sd": "DanceTV Algorhythm is absent from the current official DanceTV channel lineup and its prior artwork URL is unavailable",
-}for alias, code in {"uk":"GB", "usa":"US", "unitedstatesofamerica":"US", "czechia":"CZ", "czechrepublic":"CZ", "southkorea":"KR", "northkorea":"KP", "uae":"AE", "macedonia":"MK", "northmacedonia":"MK", "thenetherlands":"NL"}.items():
+}
+for alias, code in {"uk":"GB", "usa":"US", "unitedstatesofamerica":"US", "czechia":"CZ", "czechrepublic":"CZ", "southkorea":"KR", "northkorea":"KP", "uae":"AE", "macedonia":"MK", "northmacedonia":"MK", "thenetherlands":"NL"}.items():
     COUNTRY_NAME_BY_NORMALIZED[alias] = code
 
 def attrs(line):
