@@ -409,15 +409,6 @@ def probe_mode(playlist, report, baseline, mode):
                     details.append(
                         f"- Moved unverified {e['group']} candidate {e['name']} to Review — probe was inconclusive ({reason})."
                     )
-            elif e["group"].casefold() == "fashion tv":
-                target, eligibility_reason, code = discovery.discovery_eligibility(e["attrs"], e["name"])
-                if target is None:
-                    current = update_lines.get(e["start"], e["extinf"])
-                    current = discovery.set_attr(current, "group-title", "Review")
-                    current = discovery.set_attr(current, "x-discovery-hold-reason", "country-genre-policy-ineligible")
-                    update_lines[e["start"]] = current
-                    counts["ineligible Fashion TV rows moved to Review"] += 1
-                    details.append(f"- Moved {e['name']} from Fashion TV to Review — {eligibility_reason or 'not eligible'}; probe was inconclusive ({reason}).")
                 else:
                     current = update_lines.get(e["start"], e["extinf"])
                     current = discovery.set_attr(current, "group-title", target)
@@ -437,6 +428,16 @@ def probe_mode(playlist, report, baseline, mode):
             counts["logos localized to repository assets"] += 1
         if unavailable:
             counts["candidates retained without authentic local logo"] += 1
+        if e["group"].casefold() == "fashion tv":
+            target, eligibility_reason, code = discovery.discovery_eligibility(e["attrs"], e["name"])
+            destination = "Review" if target is None else "New Channels"
+            current = update_lines.get(e["start"], e["extinf"])
+            current = discovery.set_attr(current, "group-title", destination)
+            current = discovery.set_attr(current, "x-discovery-hold-reason", "country-genre-policy-ineligible" if target is None else "")
+            update_lines[e["start"]] = current
+            counts["Fashion TV candidates reclassified by country policy"] += 1
+            details.append(f"- Reclassified Fashion TV candidate {e['name']} to {destination} under country-specific policy" + (f" — {eligibility_reason}" if eligibility_reason else "."))
+
             details.append(
                 f"- Kept {e['name']} in {e['group']} without tvg-logo — no authentic local repository asset was available."
             )
