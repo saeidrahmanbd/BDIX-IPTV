@@ -294,9 +294,13 @@ def classify(a, name, group, country, promote_backup=False):
 
     # Existing alternates remain Backup unless the dedicated orphan-promotion pass
     # has proved that no primary identity exists.
-    if (group_key in BACKUP_GROUPS or group_key == "not playing") and not promote_backup:
+    if group_key == "not playing":
+        return "Review", infer_kind(name, group, a), None
+    if group_key in BACKUP_GROUPS and not promote_backup:
+        target, reason, code = discovery.discovery_eligibility(a, name)
+        if target is None:
+            return "Review", infer_kind(name, group, a), None
         return "Backup", infer_kind(name, group, a), None
-
     if country == "BD" or group == "Bangladesh":
         return "Bangladesh", infer_kind(name, group, a), None
     if country == "PK" or group == "Pakistani":
@@ -428,6 +432,9 @@ def main():
         names_normalized += int(name != str(raw_name or "").strip())
         malformed_options += int(bool(options))
         target, kind, reason = classify(a, name, group, country)
+        if country not in {"BD", "IN", "PK"} and kind in {"Movies", "Music"}:
+            # Preserve evidence-backed genre metadata required by foreign policy validation.
+            a["tvg-content"] = kind
         is_protected = group.casefold() in PROTECTED_GROUPS
         if reason and is_protected:
             preserved[reason] += 1
@@ -476,6 +483,7 @@ def main():
     matched_backup_alternates = 0
     orphan_backup_candidates = 0
     unresolved_orphans_retained = 0
+    ineligible_backup_rows_reviewed = 0
     adult_orphans_restored = 0
     for row in backup_rows:
         original_group = str(row["original_group"] or "").strip().casefold()
