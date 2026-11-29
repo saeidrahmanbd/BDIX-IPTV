@@ -941,15 +941,15 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 else:
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
 
-    def test_international_probe_keeps_fashion_tv_and_stably_reorders_review_holds(self):
+    def test_international_probe_preserves_legacy_fashion_tv_and_stably_orders_queues(self):
         from validate_discovery_run import stable_group_order
 
         registry = ["Fashion TV", "Review", "New Channels", "New Backups", "Backup"]
         lines = [
             "#EXTM3U",
             "#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(registry),
-            '#EXTINF:-1 group-title="New Backups" tvg-name="Fashion TV",Fashion TV',
-            "https://example.org/fashion-backup.m3u8",
+            '#EXTINF:-1 group-title="New Backups" tvg-name="World Music Alternate",World Music Alternate',
+            "https://example.org/world-music-alternate.m3u8",
             '#EXTINF:-1 group-title="Fashion TV" tvg-name="FashionTV Europe",FashionTV Europe',
             "https://example.org/fashion-europe.m3u8",
             '#EXTINF:-1 group-title="Review" tvg-name="Existing Review",Existing Review',
