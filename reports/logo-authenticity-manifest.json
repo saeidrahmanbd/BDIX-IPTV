@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T15:20:09.305684+00:00",
+  "generated_at_utc": "2026-11-29T15:21:50.816451+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -12,12 +12,12 @@
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "2d4124e05bac455471c3a02e060a6f481ccfb5f5b6422dd21dc4aa204642a4ca",
-    "International-Playlist.m3u": "44366c22b817ccf5bf36f60e67f77ce6d8072e2cd1ec0b31f575358ae3198021"
+    "International-Playlist.m3u": "fcba2c7e444f86208c44e916cc91a41d271fd114f12d5816e6449b5df27f9dc1"
   },
   "status_counts": {
-    "needs_review": 3685,
+    "needs_review": 3684,
     "generated_fallback": 2,
-    "third_party_verified": 1021
+    "third_party_verified": 1022
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
@@ -26,8 +26,8 @@
       "third_party_verified": 26
     },
     "International-Playlist.m3u": {
-      "needs_review": 2334,
-      "third_party_verified": 995
+      "needs_review": 2333,
+      "third_party_verified": 996
     }
   },
   "entry_count": 4708,
@@ -23188,14 +23188,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 813,
-      "channel_name": "cine.box",
+      "channel_name": "Arena Life",
       "tvg_id": "cinebox.bg@SD",
       "channel_id": "cinebox.bg@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/arena-life-55aa2785662fa63ef423.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://www.cem.bg/files/176457840753645.png",
+      "reason": "Official Bulgarian Council for Electronic Media public-registry logo for Arena Life Source attribution only; broadcaster trademark rights remain with Vivacom Source page: https://www.cem.bg/linear_reg.php?lang=en",
       "registry_conflict": ""
     },
     {

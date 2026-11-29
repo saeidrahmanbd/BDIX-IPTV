@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-11-29 15:19 UTC**  
+Run time: **2026-11-29 15:21 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -10,7 +10,7 @@ Historical mapping index: loaded 336 historical name mappings
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | IPTV-Playlist.m3u | 1379 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| International-Playlist.m3u | 3329 | 0 | 7 | 15 | 364 | 372 | 0 | 0 | 22 |
+| International-Playlist.m3u | 3329 | 1 | 6 | 15 | 364 | 372 | 0 | 0 | 21 |
 
 ## Repair log
 
@@ -19,7 +19,7 @@ Historical mapping index: loaded 336 historical name mappings
 | IPTV-Playlist.m3u | 1500 | Sky Sport LaLiga | (missing) | (none) | Exact channel-specific SVG asset published by TV Channel Lists |  | Download/validation failed: HTTP Error 403: Forbidden |
 | IPTV-Playlist.m3u | 1500 | Sky Sport LaLiga | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 1504 | Sky Sports GT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 813 | cine.box | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 813 | Arena Life | (missing) | arena-life-55aa2785662fa63ef423.png | [Official Bulgarian Council for Electronic Media public-registry logo for Arena Life](https://www.cem.bg/linear_reg.php?lang=en) | Source attribution only; broadcaster trademark rights remain with Vivacom | replaced |
 | International-Playlist.m3u | 1043 | DanceTV Algorhythm | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 1081 | Persiana Vibe | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 2223 | Asia Flix TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
