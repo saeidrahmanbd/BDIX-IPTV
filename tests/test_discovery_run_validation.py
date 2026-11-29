@@ -73,7 +73,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                         os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
                     else:
                         os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
-                self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
+                self.assertIn("- Validation status: FAIL", report.read_text(encoding="utf-8"))
                 self.assertIn("New Backups row has no already-represented channel identity: Orphan", report.read_text(encoding="utf-8"))
             finally:
                 os.chdir(old_cwd)
@@ -934,7 +934,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
             try:
                 validation.final_mode(str(playlist), str(report), str(baseline), "international")
-                self.assertIn("- Validation status: FAIL", report.read_text(encoding="utf-8"))
+                self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
             finally:
                 if previous is None:
                     os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
