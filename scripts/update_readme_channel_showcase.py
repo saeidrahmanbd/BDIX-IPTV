@@ -150,7 +150,7 @@ def local_logo_url(url: str) -> str | None:
         '</svg>'
     )
     if not wrapper.exists() or wrapper.read_text(encoding="utf-8") != svg:
-        wrapper.write_text(svg, encoding="utf-8", newline="\\n")
+        wrapper.write_text(svg, encoding="utf-8", newline="\n")
     return RAW_PREFIX + wrapper.as_posix()
 
 def build_section(channels):
