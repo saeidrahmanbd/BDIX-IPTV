@@ -487,6 +487,10 @@ def main():
     adult_orphans_restored = 0
     for row in backup_rows:
         original_group = str(row["original_group"] or "").strip().casefold()
+        if row["group"] == "Review":
+            ineligible_backup_rows_reviewed += 1
+            primary.append(row)
+            continue
         if row.get("was_review") or row["group"] in {"New Backup", "New Backups"}:
             remaining_backup_rows.append(row)
             continue
