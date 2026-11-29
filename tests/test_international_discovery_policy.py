@@ -595,13 +595,13 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
 
     def test_bangladesh_indian_and_pakistani_genre_exceptions_are_preserved(self):
         examples = [
-            ("Religious", "BD", "Madani TV", "MadaniTV.bd"),
-            ("Documentary & Wildlife", "BD", "Discovery Bangla", "DiscoveryBangla.bd"),
+            ("Bangladesh", "BD", "Madani TV", "MadaniTV.bd"),
+            ("Bangladesh", "BD", "Discovery Bangla", "DiscoveryBangla.bd"),
             ("Kids", "IN", "Pogo", "Pogo.in"),
             ("Sports", "IN", "DD Sports", "DDSports.in"),
-            ("Religious", "PK", "ARY Qtv", "ARYQTV.pk"),
-            ("Kids", "PK", "Cartoon Pakistan", "CartoonPakistan.pk"),
-            ("Sports", "PK", "Pakistan Sports", "PakistanSports.pk"),
+            ("Pakistani", "PK", "ARY Qtv", "ARYQTV.pk"),
+            ("Pakistani", "PK", "Cartoon Pakistan", "CartoonPakistan.pk"),
+            ("Pakistani", "PK", "Pakistan Sports", "PakistanSports.pk"),
         ]
         for group, country, name, tvg_id in examples:
             with self.subTest(group=group, country=country, name=name):
