@@ -8,6 +8,9 @@ on:
       - '.github/workflows/new-channel-discovery.yml'
       - 'scripts/discover_international_channels.py'
       - 'scripts/discovery_schedule_guard.py'
+      - 'scripts/international_stream_health.py'
+      - 'scripts/validate_discovery_run.py'
+      - 'scripts/validate_international_health_output.py'
       - 'scripts/generate_logo_repair_summary.py'
       - 'scripts/protect_main_playlist.py'
       - 'scripts/pre_publish_gate.py'
@@ -29,7 +32,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Compile policy and writer safeguards
-        run: python -m py_compile scripts/discover_international_channels.py scripts/discovery_schedule_guard.py scripts/generate_logo_repair_summary.py scripts/protect_main_playlist.py scripts/pre_publish_gate.py scripts/reorganize_international_playlist.py scripts/validate_international_playlist.py
+        run: python -m py_compile scripts/discover_international_channels.py scripts/discovery_schedule_guard.py scripts/international_stream_health.py scripts/validate_discovery_run.py scripts/validate_international_health_output.py scripts/generate_logo_repair_summary.py scripts/protect_main_playlist.py scripts/pre_publish_gate.py scripts/reorganize_international_playlist.py scripts/validate_international_playlist.py
       - name: Test International country-specific discovery and reorganization
         run: python -m unittest discover -s tests -p 'test_international_discovery_policy.py'
       - name: Test owner-curated IPTV protection
@@ -42,6 +45,10 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_discovery_run_validation.py'
       - name: Test maintenance workflow policy
         run: python -m unittest discover -s tests -p 'test_maintenance_report_order.py'
+      - name: Test International health recovery and report reconciliation
+        run: python -m unittest discover -s tests -p 'test_international_stream_health.py'
+      - name: Test full current International reorganization
+        run: python -m unittest discover -s tests -p 'test_international_reorganization_current_playlist.py'
       - name: Test baseline-aware IPTV publication gate
         run: python -m unittest discover -s tests -p 'test_pre_publish_gate_owner_baseline.py'
       - name: Test simplified automation architecture

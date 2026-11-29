@@ -294,9 +294,12 @@ def classify(a, name, group, country, promote_backup=False):
 
     # Existing alternates remain Backup unless the dedicated orphan-promotion pass
     # has proved that no primary identity exists.
-    if (group_key in BACKUP_GROUPS or group_key == "not playing") and not promote_backup:
+    if group_key == "not playing":
+        return "Review", infer_kind(name, group, a), None
+    if group_key in BACKUP_GROUPS and not promote_backup:
+        # Defer eligibility until the identity pass distinguishes a genuine
+        # alternate from an orphan that should be promoted to primary.
         return "Backup", infer_kind(name, group, a), None
-
     if country == "BD" or group == "Bangladesh":
         return "Bangladesh", infer_kind(name, group, a), None
     if country == "PK" or group == "Pakistani":
@@ -376,19 +379,16 @@ def set_extinf(block, name, group, country, content_kind, keep_logo, is_queue=Fa
     return " ".join(field for field in fields if field).replace("  ", " ").strip() + "," + name
 
 def register_primary_id(seen_primary_ids, row):
-    """Reject one tvg-id being assigned to two different primary channels."""
+    """Register a primary tvg-id, returning false when its identity is ambiguous."""
     a = row.get("a") or {}
     channel_id = (a.get("tvg-id") or a.get("channel-id") or "").strip().casefold()
     if not channel_id:
-        return
+        return True
     previous = seen_primary_ids.get(channel_id)
     if previous and previous.get("key") != row.get("key"):
-        raise SystemExit(
-            f"Conflicting primary channel ID {channel_id!r}: "
-            f"{previous.get('name', '<unknown>')} vs {row.get('name', '<unknown>')}. "
-            "Assign distinct exact IDs before publication."
-        )
+        return False
     seen_primary_ids.setdefault(channel_id, row)
+    return True
 
 def natural_key(value):
     value = unicodedata.normalize("NFKD", str(value or "")).casefold()
@@ -428,6 +428,9 @@ def main():
         names_normalized += int(name != str(raw_name or "").strip())
         malformed_options += int(bool(options))
         target, kind, reason = classify(a, name, group, country)
+        if country not in {"BD", "IN", "PK"} and kind in {"Movies", "Music"}:
+            # Preserve evidence-backed genre metadata required by foreign policy validation.
+            a["tvg-content"] = kind
         is_protected = group.casefold() in PROTECTED_GROUPS
         if reason and is_protected:
             preserved[reason] += 1
@@ -476,9 +479,14 @@ def main():
     matched_backup_alternates = 0
     orphan_backup_candidates = 0
     unresolved_orphans_retained = 0
+    ineligible_backup_rows_reviewed = 0
     adult_orphans_restored = 0
     for row in backup_rows:
         original_group = str(row["original_group"] or "").strip().casefold()
+        if row["group"] == "Review":
+            ineligible_backup_rows_reviewed += 1
+            primary.append(row)
+            continue
         if row.get("was_review") or row["group"] in {"New Backup", "New Backups"}:
             remaining_backup_rows.append(row)
             continue
@@ -506,13 +514,34 @@ def main():
             adult_orphans_restored += 1
             continue
         if match:
+            # Matching alternates stay in Backup only when they still satisfy
+            # the current country/content policy. Ineligible alternates go to Review.
+            policy_attrs = dict(row["a"])
+            inferred_kind = row.get("kind") or infer_kind(row["name"], row["original_group"], row["a"])
+            if row["country"] not in {"BD", "IN", "PK"} and inferred_kind in {"movie", "music"}:
+                policy_attrs["tvg-content"] = "Movies" if inferred_kind == "movie" else "Music"
+            policy_attrs["group-title"] = "International"
+            eligible_target, _, _ = discovery.discovery_eligibility(
+                policy_attrs, row["name"], allow_legacy_group=True
+            )
+            if eligible_target is None:
+                row["group"] = "Review"
+                row["was_backup"] = False
+                primary.append(row)
+                ineligible_backup_rows_reviewed += 1
+                continue
             row["content_kind"] = match.get("content_kind") or match.get("kind")
             matched_backup_alternates += 1
             remaining_backup_rows.append(row)
             continue
         orphan_backup_candidates += 1
+        candidate_attrs = dict(row["a"])
+        inferred_kind = row.get("kind") or infer_kind(row["name"], row["original_group"], row["a"])
+        if row["country"] not in {"BD", "IN", "PK"} and inferred_kind in {"movie", "music"}:
+            candidate_attrs["tvg-content"] = "Movies" if inferred_kind == "movie" else "Music"
+        candidate_attrs["group-title"] = "International"
         target, kind, reason = classify(
-            row["a"], row["name"], row["original_group"], row["country"], promote_backup=True
+            candidate_attrs, row["name"], row["original_group"], row["country"], promote_backup=True
         )
         if reason or target in {None, "Backup", "Review"}:
             unresolved_orphans_retained += 1
@@ -592,8 +621,14 @@ def main():
             else:
                 # Name-based deduplication handles alternate spellings. This second
                 # guard catches a tvg-id reused for a genuinely different channel.
-                register_primary_id(seen_primary_ids, row)
-                seen_channels.add(ident)
+                if not register_primary_id(seen_primary_ids, row):
+                    # Conflicting IDs cannot safely be exposed as primary entries.
+                    # Quarantine the ambiguous row rather than aborting the whole
+                    # maintenance transaction or publishing a misleading EPG ID.
+                    target = "Review"
+                    removed["ambiguous channel ID moved to Review"] += 1
+                else:
+                    seen_channels.add(ident)
         seen_urls.add(url_key)
         content_kind = row.get("content_kind") or row.get("kind")
         ext = set_extinf(row["block"], row["name"], target, row["country"], content_kind,
@@ -690,10 +725,11 @@ def main():
         f"- Eligible orphan Backup rows promoted to primary: {promoted_orphans}",
         f"- Clearly identified Adult orphans restored to Adult: {adult_orphans_restored}",
         f"- Ineligible/unclassified orphan Backup rows retained: {unresolved_orphans_retained}",
-        "- Genre groups (News, Sports, Kids, Religious, Documentary & Wildlife, Fashion TV and Adult) take precedence over country groups for every country; country groups contain only eligible non-genre Movies/Music/region-specific channels.",
-        "- Outside the dedicated genre groups, countries other than Bangladesh, India and Pakistan use Movies/Music-only country groups.",
-        "- Every country except Bangladesh and India, including Pakistan, requires five unique primary channel identities before a dedicated country group is used.",
-        "- Eligible orphan Backup rows without a matching primary identity are migrated to their country/genre primary group; matching alternates remain in Backup. Unclassifiable orphans are retained for manual review.",
+        f"- Policy-ineligible matching Backup alternates moved to Review: **{ineligible_backup_rows_reviewed}**",
+        "- Bangladesh and Pakistan use fixed country groups and accept all genres; India uses fixed Indian groups, excludes News/Religious/Education/Knowledge/Business/Finance/Farming, and permits Kids/Sports.",
+        "- All other countries are Movies/Music only. A dedicated non-fixed country group requires at least five unique primary identities; Backup and Review never count.",
+        "- Legacy Fashion TV and Adult entries remain protected; new Fashion TV discoveries are not eligible. Ineligible, ambiguous and unknown-country rows are quarantined in Review.",
+        "- Only policy-eligible orphan Backup rows are promoted; eligible matching working alternates remain in Backup, while ineligible alternates move to Review.",
         "- Adult rows are preserved in Adult; clearly identified Adult orphans are restored to Adult rather than filtered by foreign genre rules.",
         "- New Channels and New Backups remain manual-review queues; candidates are never automatically promoted.",
         "- Retained stream URLs are preserved; playback/availability was not tested.", "",
@@ -713,6 +749,7 @@ def main():
                       "orphan_backup_candidates": orphan_backup_candidates,
                       "promoted_orphans": promoted_orphans,
                       "unresolved_orphans_retained": unresolved_orphans_retained,
+                      "ineligible_backup_rows_reviewed": ineligible_backup_rows_reviewed,
                       "groups": dict(group_counts)}, ensure_ascii=False))
 
 if __name__ == "__main__":
