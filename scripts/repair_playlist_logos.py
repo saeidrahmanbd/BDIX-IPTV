@@ -160,14 +160,6 @@ EXTRA_DIRECT_HINTS = {
         "license": "Wikimedia Commons PD-textlogo; source author MBC Group; 2026 MBC Mood logo; trademark notice retained",
         "license_url": "https://commons.wikimedia.org/wiki/Template:PD-textlogo",
     },
-    "Tarab": {
-        "url": "https://assets.mbcmood.com/channels/1738059679TARAB_Logo.png",
-        "format": "PNG",
-        "referer": "https://mbcmood.com/",
-        "page": "https://github.com/iptv-org/database/issues/15624",
-        "license": "Official MBC Mood CDN logo URL cited by the approved iptv-org/database Tarab channel record; source attribution only, no separate copyright licence asserted",
-        "license_url": "",
-    },
     "EKids": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/E-Kids_logo_2024.svg",
         "format": "SVG",
@@ -516,14 +508,6 @@ EXTRA_DIRECT_HINTS = {
         "page": "https://commons.wikimedia.org/wiki/File:Txphd_logo_2015.png",
         "license": "Travelxp logo uploaded by Travelxpindia; Creative Commons Attribution-ShareAlike 4.0 International.",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    },
-    "Al Sunnah TV": {
-        "url": "https://yt3.ggpht.com/ytc/AKedOLSt-wSNAQsBHe849IbPYewi8OUdQlas0z7_2sRqqg=s900-c-k-c0x00ffffff-no-rj",
-        "format": "PNG",
-        "referer": "https://www.youtube.com/",
-        "page": "https://www.youtube.com/channel/UCROKYPep-UuODNwyipe6JMw",
-        "license": "Official Saudi Broadcasting Authority Al Sunnah Al Nabawiyah TV YouTube channel avatar; source attribution only, no separate copyright licence asserted.",
-        "license_url": "",
     },
     "Saudi Quran": {
         "url": "https://pbs.twimg.com/profile_images/1313539609268285442/86vzT1LT.jpg",
