@@ -13,6 +13,18 @@ on:
       - 'tests/test_international_stream_health.py'
       - 'tests/test_international_protected_guard.py'
       - 'tests/test_international_discovery_policy.py'
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/international-stream-health.yml'
+      - 'scripts/international_stream_health.py'
+      - 'scripts/reorganize_international_playlist.py'
+      - 'scripts/discover_international_channels.py'
+      - 'scripts/validate_international_health_output.py'
+      - 'tests/test_international_stream_health.py'
+      - 'tests/test_international_protected_guard.py'
+      - 'tests/test_international_discovery_policy.py'
+      - 'docs/PLAYLIST-AUTOMATION-POLICY.md'
   # Independent daily trigger: health checks must still run when playlist maintenance fails.
   schedule:
     - cron: '37 23 * * *' # 05:37 Asia/Dhaka (UTC+6)
@@ -53,6 +65,24 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_WORKFLOW_FILE: international-stream-health.yml
         run: python scripts/discovery_schedule_guard.py guard "$GH_WORKFLOW_FILE"
+  policy_tests:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Compile International policy and health scripts
+        run: python -m py_compile scripts/international_stream_health.py scripts/reorganize_international_playlist.py scripts/discover_international_channels.py scripts/validate_international_health_output.py
+      - name: Run International policy regression tests
+        run: |
+          python -m unittest discover -s tests -p 'test_international_stream_health.py'
+          python -m unittest discover -s tests -p 'test_international_protected_guard.py'
+          python -m unittest discover -s tests -p 'test_international_discovery_policy.py'
+
   check:
     needs: daily_guard
     if: >-
