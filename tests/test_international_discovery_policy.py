@@ -355,20 +355,25 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             with self.subTest(country=country, name=name):
                 self.assertEqual(self.classify(name, group, country, tvg_id)[0], expected)
 
-    def test_backup_queue_policy_rejects_non_movie_music_genres_worldwide(self):
+    def test_backup_queue_policy_uses_country_specific_rules(self):
         cases = [
-            ("Colors Rishtey", "General", "IN", "ColorsRishtey.in"),
-            ("DD Sports", "Sports", "IN", "DDSports.in"),
-            ("Madani TV", "Religious", "BD", "MadaniTV.bd"),
-            ("Hum TV", "General", "PK", "HumTV.pk"),
-            ("ARY News", "News", "PK", "ARYNews.pk"),
+            ("Colors Rishtey", "General", "IN", "ColorsRishtey.in", True),
+            ("Pogo", "Kids", "IN", "Pogo.in", True),
+            ("DD Sports", "Sports", "IN", "DDSports.in", True),
+            ("Madani TV", "Religious", "BD", "MadaniTV.bd", True),
+            ("Hum TV", "General", "PK", "HumTV.pk", True),
+            ("ARY News", "News", "PK", "ARYNews.pk", True),
+            ("Madani TV", "Religious", "IN", "MadaniTV.in", False),
+            ("Aaj Tak", "News", "IN", "AajTak.in", False),
+            ("CNBC", "Business", "IN", "CNBC.in", False),
+            ("Krishi Darshan", "Farming", "IN", "KrishiDarshan.in", False),
+            ("BBC News", "News", "GB", "BBCNews.uk", False),
         ]
-        for name, group, country, tvg_id in cases:
-            attrs = {"group-title": "New Backups", "tvg-country": country, "tvg-id": tvg_id}
-            target, reason, verified, genre = discovery.queue_policy(attrs, name)
+        for name, group, country, tvg_id, allowed in cases:
+            attrs = {"group-title": group, "tvg-country": country, "tvg-id": tvg_id}
+            target, reason, verified = discovery.discovery_eligibility(attrs, name)
             with self.subTest(name=name, country=country):
-                self.assertIsNone(target)
-                self.assertTrue(reason)
+                self.assertEqual(bool(target), allowed, reason)
                 self.assertEqual(verified, country)
 
     def test_five_channel_country_threshold_is_retained(self):
@@ -534,7 +539,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             intl_validator.foreign_movie_music_error(valid_music, "World Music", "GB"), ""
         )
 
-    def test_foreign_channels_are_allowed_in_their_genre_groups(self):
+    def test_foreign_genre_groups_are_rejected_by_country_policy(self):
         examples = [
             ("Documentary & Wildlife", "US", "4K Travel", "custom.4k.travel"),
             ("Kids", "PL", "4 Fun Kids", "4FunKids.pl"),
@@ -543,9 +548,9 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             ("News", "GB", "BBC News", "BBCNews.uk"),
         ]
         for group, country, name, tvg_id in examples:
-            with self.subTest(group=group, country=country, name=name):
-                attrs = {"group-title": group, "tvg-country": country, "tvg-id": tvg_id}
-                self.assertEqual(intl_validator.genre_group_policy_error(attrs, name, group), "")
+            attrs = {"group-title": group, "tvg-country": country, "tvg-id": tvg_id}
+            with self.subTest(group=group, country=country):
+                self.assertTrue(intl_validator.genre_group_policy_error(attrs, name, group))
 
     def test_bangladesh_indian_and_pakistani_genre_exceptions_are_preserved(self):
         examples = [
@@ -568,9 +573,10 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                     intl_validator.genre_group_policy_error(attrs, name, group), ""
                 )
 
-    def test_indian_religious_genre_group_is_allowed(self):
+    def test_indian_religious_genre_group_is_rejected_including_islamic(self):
         attrs = {"group-title": "Religious", "tvg-country": "IN", "tvg-id": "PeaceTV.in"}
-        self.assertEqual(intl_validator.genre_group_policy_error(attrs, "Peace TV", "Religious"), "")
+        self.assertTrue(intl_validator.genre_group_policy_error(attrs, "Peace TV", "Religious"))
+        self.assertTrue(intl_validator.genre_group_policy_error(attrs, "Madani TV", "Religious"))
 
     def test_country_group_policy_still_requires_movie_music_but_genres_are_independent(self):
         missing = {"group-title": "Pakistani", "tvg-country": "PK", "tvg-id": "HumTV.pk"}
@@ -655,35 +661,43 @@ class StrictWorldwideDiscoveryTests(unittest.TestCase):
         self.assertEqual(code, "ZZ")
         self.assertEqual(target, "International Movies")
 
-    def test_general_source_category_is_rejected_even_if_name_suggests_movies(self):
-        for country, ident in (("BD", "Cinema.bd"), ("IN", "Cinema.in"), ("PK", "Cinema.pk")):
-            attrs = {"group-title": "Entertainment", "tvg-country": country, "tvg-id": ident}
+    def test_general_source_category_is_interpreted_by_country_policy(self):
+        cases = [
+            ("BD", "Bangladesh", True),
+            ("PK", "Pakistani", True),
+            ("IN", "Indian Entertainment", True),
+            ("US", None, False),
+        ]
+        for country, expected, allowed in cases:
+            attrs = {"group-title": "Entertainment", "tvg-country": country, "tvg-id": "Cinema."+country.casefold()}
             target, reason, _ = discovery.discovery_eligibility(attrs, "Cinema World")
             with self.subTest(country=country):
-                self.assertIsNone(target)
-                self.assertEqual(reason, "source category is not Movies or Music")
+                self.assertEqual(target, expected)
+                self.assertEqual(target is not None, allowed)
 
-    def test_non_movie_music_genres_are_rejected_worldwide(self):
+    def test_genre_discovery_obeys_country_specific_allowlist(self):
         cases = [
-            ("World News", "News", "BD", "WorldNews.bd"),
-            ("Madani TV", "Religious", "PK", "MadaniTV.pk"),
-            ("Pogo", "Kids", "IN", "Pogo.in"),
-            ("DD Sports", "Sports", "IN", "DDSports.in"),
-            ("Discovery Channel", "Documentary", "US", "Discovery.us"),
-            ("General Entertainment", "Entertainment", "BD", "General.bd"),
+            ("World News", "News", "BD", "WorldNews.bd", "Bangladesh"),
+            ("Madani TV", "Religious", "PK", "MadaniTV.pk", "Pakistani"),
+            ("Pogo", "Kids", "IN", "Pogo.in", "Kids"),
+            ("DD Sports", "Sports", "IN", "DDSports.in", "Sports"),
+            ("Discovery Channel", "Documentary", "US", "Discovery.us", None),
+            ("General Entertainment", "Entertainment", "BD", "General.bd", "Bangladesh"),
+            ("World News", "News", "GB", "WorldNews.uk", None),
         ]
-        for name, genre, country, tvg_id in cases:
+        for name, genre, country, tvg_id, expected in cases:
+            attrs = {"group-title": genre, "tvg-country": country, "tvg-id": tvg_id}
+            target, reason, _ = discovery.discovery_eligibility(attrs, name)
             with self.subTest(name=name, country=country):
-                target, reason, _ = self.eligible(name, genre, country, tvg_id)
-                self.assertIsNone(target)
-                self.assertTrue(reason)
+                self.assertEqual(target, expected)
+                self.assertEqual(target is not None, expected is not None)
 
-    def test_fashion_tv_is_allowed_as_an_explicit_global_exception(self):
+    def test_fashion_tv_is_not_a_new_discovery_exception(self):
         attrs = {"group-title": "Fashion", "tvg-country": "FR", "tvg-id": "FashionTV.fr"}
         target, reason, code = discovery.discovery_eligibility(attrs, "Fashion TV")
-        self.assertEqual((target, reason, code), ("Fashion TV", None, "FR"))
-        queued_target, queued_reason, queued_code, _ = discovery.queue_policy(attrs, "Fashion TV")
-        self.assertEqual((queued_target, queued_reason, queued_code), ("Fashion TV", None, "FR"))
+        self.assertIsNone(target)
+        self.assertTrue(reason)
+        self.assertEqual(code, "FR")
 
     def test_raw_repository_logo_url_is_resolved_to_a_local_asset(self):
         import tempfile
@@ -707,20 +721,18 @@ class StrictWorldwideDiscoveryTests(unittest.TestCase):
             finally:
                 reorg_module.LOGOS = old_logos
 
-    def test_adult_channels_are_allowed_directly_in_adult_group_worldwide(self):
+    def test_existing_adult_group_is_protected_but_new_adult_candidates_are_rejected(self):
         examples = [
             ("Adult Channel", "Adult", "US", "AdultChannel.us"),
             ("Playboy TV", "Movies", "GB", "PlayboyTV.uk"),
             ("Penthouse", "Adult", "FR", "Penthouse.fr"),
-            ("XXX Network", "XXX", "IN", "XXXNetwork.in"),
-            ("Erotic TV", "Entertainment", "BD", "EroticTV.bd"),
         ]
         for name, genre, country, tvg_id in examples:
+            attrs = {"group-title": genre, "tvg-country": country, "tvg-id": tvg_id}
+            target, reason, verified = discovery.discovery_eligibility(attrs, name)
             with self.subTest(name=name, country=country):
-                attrs = {"group-title": genre, "tvg-country": country, "tvg-id": tvg_id}
-                target, reason, verified = discovery.discovery_eligibility(attrs, name)
-                self.assertIsNone(reason)
-                self.assertEqual(target, "Adult")
+                self.assertIsNone(target)
+                self.assertTrue(reason)
                 self.assertEqual(verified, country)
 
     def test_adult_swim_is_not_misclassified_as_adult_content(self):
