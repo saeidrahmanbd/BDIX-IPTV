@@ -341,7 +341,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 "status": "completed",
                 "conclusion": "success",
                 "steps": [{
-                    "name": "Discover only Movies/Music channels and eligible backup streams",
+                    "name": "Discover country-policy-eligible channels and backup streams",
                     "conclusion": "success",
                 }],
             }],
