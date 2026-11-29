@@ -499,8 +499,6 @@ def main():
    if target=="Adult":
     adult_rows.append((cname,target,ccode,url))
     per_group[target]+=1
-   elif target=="Fashion TV":
-    fashion_rows.append((cname,target,ccode,url))
     per_group[target]+=1
    else:
     new_rows.append((cname,target,ccode,url))
