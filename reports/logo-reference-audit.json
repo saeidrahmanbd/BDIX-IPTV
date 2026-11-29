@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5332,
-  "all_explicitly_referenced_logo_files": 2597,
-  "runtime_referenced_logo_files": 2595,
-  "playlist_referenced_logo_files": 2552,
-  "apparently_unreferenced_by_any_text_file": 2735,
-  "apparently_unreferenced_by_runtime_sources": 2737,
+  "all_explicitly_referenced_logo_files": 2594,
+  "runtime_referenced_logo_files": 2592,
+  "playlist_referenced_logo_files": 2548,
+  "apparently_unreferenced_by_any_text_file": 2738,
+  "apparently_unreferenced_by_runtime_sources": 2740,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -14160,7 +14160,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/favorit-tv2-1080i-0489c243883b9b20cbf7.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/fazal-tv-3fa60cbd5c0da05753bf.png": [
       "IPTV-Playlist.m3u",
@@ -14251,7 +14252,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/film-mania-romania-576i-2d4c70546eef48721541.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/film-mania.png": [
@@ -14448,10 +14448,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/filmrise-western-720p-7d3f145be0.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/filmua-live-b70299cedc.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -15034,10 +15030,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
-    ],
-    "logos/hero.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/hersphere-1080p-geo-blocked-bfaee8d861d4a239eea1.png": [
       "reports/logo-source-registry.json"
@@ -19200,6 +19192,7 @@
     ],
     "logos/sristi-tv-772e078ab196764d315f.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/srk.png": [
@@ -20226,7 +20219,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/travelxp-hd-1080p-geo-blocked.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/travelxp.png": [
       "International-Playlist.m3u",
@@ -20406,8 +20400,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tvp-abc-0484871e2b.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tvr-folclor-3022d4df38.png": [
@@ -20611,10 +20603,6 @@
     ],
     "logos/vasanth-tv.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/vcv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -26090,7 +26078,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/favorit-tv2-1080i-0489c243883b9b20cbf7.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/fazal-tv-3fa60cbd5c0da05753bf.png": [
       "IPTV-Playlist.m3u",
@@ -26181,7 +26170,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/film-mania-romania-576i-2d4c70546eef48721541.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/film-mania.png": [
@@ -26378,10 +26366,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/filmrise-western-720p-7d3f145be0.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/filmua-live-b70299cedc.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -26965,10 +26949,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
-    ],
-    "logos/hero.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/hersphere-1080p-geo-blocked-bfaee8d861d4a239eea1.png": [
       "reports/logo-source-registry.json"
@@ -31135,6 +31115,7 @@
     ],
     "logos/sristi-tv-772e078ab196764d315f.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/srk.png": [
@@ -32162,7 +32143,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/travelxp-hd-1080p-geo-blocked.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/travelxp.png": [
       "International-Playlist.m3u",
@@ -32342,8 +32324,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tvp-abc-0484871e2b.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tvr-folclor-3022d4df38.png": [
@@ -32547,10 +32527,6 @@
     ],
     "logos/vasanth-tv.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/vcv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -34459,6 +34435,7 @@
     "logos/fast-sports.png",
     "logos/filamchi-bhojpuri.png",
     "logos/filmbox.png",
+    "logos/filmua-live-b70299cedc.png",
     "logos/flohockey-24.png",
     "logos/fm-plus-tv-720p.png",
     "logos/france-24.png",
@@ -34476,6 +34453,7 @@
     "logos/gyandarshan.png",
     "logos/hallmark-movies-more.png",
     "logos/harpal-geo.png",
+    "logos/hero.png",
     "logos/hgtv.png",
     "logos/hindi-movies.png",
     "logos/hoop-tv.png",
@@ -37012,6 +36990,7 @@
     "logos/us-fox-news.png",
     "logos/us-sky-news.png",
     "logos/v9-news-malayalam.png",
+    "logos/vcv.png",
     "logos/velvet-european-movies-1080p.png",
     "logos/velvet-golden-collection-1080p.png",
     "logos/velvet-scary-1080p.png",
