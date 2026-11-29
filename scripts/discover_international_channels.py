@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
-"""Discover International candidates under the owner-approved country policy.\n\nBangladesh and Pakistan allow all genres. India excludes News, all Religious (including\nIslamic), Education/Knowledge, Business/Finance and Farming while allowing Kids/Sports.\nOther countries are Movies/Music only. Adult candidates are allowed in Adult; Fashion TV\nremains legacy-only. New ordinary candidates stay in manual review queues.\n"""
-# Owner-authorized policy-alignment retry marker (2026-11-19).
+"""Discover International candidates under the owner-approved country policy.
+
+Bangladesh and Pakistan allow all genres. India excludes News, all Religious (including
+Islamic), Education/Knowledge, Business/Finance and Farming while allowing Kids/Sports.
+Other countries are Movies/Music only. Adult candidates are allowed in Adult; Fashion TV
+remains legacy-only. New ordinary candidates stay in manual review queues.
+"""
 # [manual-international-discovery] Fresh daily discovery trigger for 2026-11-20.
 
 from __future__ import annotations
