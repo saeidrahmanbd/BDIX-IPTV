@@ -305,7 +305,7 @@ def classify(a, name, group, country, promote_backup=False):
     if group_key in QUEUE_GROUPS:
         pass  # Discovery queues are filtered by the dedicated queue policy below.
     elif country == "IN" or group in INDIAN_GROUPS:
-        prohibited = bd_policy.prohibited_channel(a, name, "IN", discovery=True)
+        prohibited = discovery.indian_international_policy_error(a, name)
         if prohibited:
             return "Review", None, None
     elif country not in {"BD", "PK"}:
