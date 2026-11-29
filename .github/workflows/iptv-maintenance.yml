@@ -219,9 +219,7 @@ jobs:
           # ------------------------------------------------------------------
           run_mutations() {
             python scripts/normalize_metadata.py
-            # Fill only missing active numbers; preserve existing values and row order.
-            python scripts/renumber_active_channels.py IPTV-Playlist.m3u
-            if grep -Eiq 'group-title="New"' IPTV-Playlist.m3u; then echo '::error::Forbidden staging playlist category detected after normalization.'; exit 1; fi
+            # IPTV is owner-curated: never assign or change existing channel numbers.\n            if grep -Eiq 'group-title="New"' IPTV-Playlist.m3u; then echo '::error::Forbidden staging playlist category detected after normalization.'; exit 1; fi
             python scripts/country_verification.py validate IPTV-Playlist.m3u
             python scripts/maintenance_helpers.py invalidate-bad-logos
             # International metadata/reorganization is maintained under its own
