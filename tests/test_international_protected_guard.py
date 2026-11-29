@@ -234,7 +234,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertIn('tvg-content="Adult"', output)
         self.assertNotIn('group-title="Backup"', output)
 
-    def test_review_queues_remain_manual_and_follow_worldwide_movie_music_policy(self):
+    def test_review_queues_remain_manual_and_follow_country_specific_policy(self):
         header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
         rows = (
             entry("Bangladesh News", "New Channels", "http://bd.example/news.m3u8", 'tvg-logo="logos/bangladesh-news.png" tvg-country="BD" ')
@@ -261,8 +261,10 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             self.assertEqual(r.returncode, 0, r.stderr)
             out = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
         self.assertIn('group-title="New Channels" tvg-name="Foreign Movie",Foreign Movie', out)
-        for excluded in ("Bangladesh News", "Indian Sports", "Indian Education TV", "Indian Cartoon Kids", "Bangladesh Religious Alternate"):
-            self.assertNotIn(excluded, out)
+        for excluded in ("Bangladesh News", "Indian Sports", "Indian Cartoon Kids", "Bangladesh Religious Alternate"):
+            self.assertIn(excluded, out)
+        self.assertIn("Indian Education TV", out)
+        self.assertIn('group-title="Review"', out)
         self.assertIn('"New Backups"', out)
 
     def test_policy_eligible_queue_without_local_logo_is_kept_in_review(self):
