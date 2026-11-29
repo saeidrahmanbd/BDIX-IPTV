@@ -429,7 +429,7 @@ def main():
         "The only current name override is cine.box → Arena Life, backed by the official Vivacom lineup and Bulgarian regulator record; the existing tvg-id is retained for EPG continuity. No stream URLs, tvg-logo, tvg-chno, group-title, or Backup/Review/Adult rows are changed.", "",
         "## Playlist results", "",
         "| Playlist | Entries changed | Verified name overrides | Country fields filled | Language fields filled | Channel IDs filled | Country-group fills | Language marked undetermined | Active entries still missing either field | Stream URL inventory | SHA-256 |",
-        "|---|---:|---:|---:|---:|---:|---:|---|---|",
+        "|---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|",
     ]
     for path in PLAYLISTS:
         item = summary[path.name]
