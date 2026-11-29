@@ -278,6 +278,15 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertIn("India excludes", intl_validator.genre_group_policy_error({"tvg-country":"IN"}, "Madani TV", "Religious"))
         self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"US"}, "World Sports", "Sports"))
         self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"ES","tvg-content":"Sports"}, "Sports TV", "Spain"))
+    def test_reorganization_uses_country_specific_genre_policy(self):
+        self.assertEqual(reorg.classify({"tvg-id":"Channel24.bd"}, "Channel 24", "News", "BD")[0], "Bangladesh")
+        self.assertEqual(reorg.classify({"tvg-id":"Faith.pk"}, "Faith TV", "Religious", "PK")[0], "Pakistani")
+        self.assertEqual(reorg.classify({"tvg-id":"Pogo.in"}, "Pogo", "Kids", "IN")[0], "Kids")
+        self.assertEqual(reorg.classify({"tvg-id":"StarSports.in"}, "Star Sports", "Sports", "IN")[0], "Sports")
+        self.assertEqual(reorg.classify({"tvg-id":"Madani.in"}, "Madani TV", "Religious", "IN")[0], "Review")
+        self.assertEqual(reorg.classify({"tvg-id":"Sports.us"}, "World Sports", "Sports", "US")[0], "Review")
+        self.assertEqual(reorg.classify({"tvg-id":"Cinema.us","tvg-content":"Movies"}, "Cinema World", "Movies", "US")[0], "__FOREIGN__")
+        self.assertEqual(reorg.classify({"tvg-id":"Ambiguous"}, "Ambiguous Channel", "Entertainment", "ZZ")[0], "Review")
     def test_aruba_vip_tv_music_exception_is_limited_to_verified_identity(self):
         attrs = {
             "group-title": "Aruba",
