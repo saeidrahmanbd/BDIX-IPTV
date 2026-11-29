@@ -428,6 +428,9 @@ def probe_mode(playlist, report, baseline, mode):
             counts["logos localized to repository assets"] += 1
         if unavailable:
             counts["candidates retained without authentic local logo"] += 1
+            details.append(
+                f"- Kept {e['name']} in {e['group']} without tvg-logo — no authentic local repository asset was available."
+            )
         if e["group"].casefold() == "fashion tv":
             target, eligibility_reason, code = discovery.discovery_eligibility(e["attrs"], e["name"])
             destination = "Review" if target is None else "New Channels"
@@ -438,8 +441,6 @@ def probe_mode(playlist, report, baseline, mode):
             counts["Fashion TV candidates reclassified by country policy"] += 1
             details.append(f"- Reclassified Fashion TV candidate {e['name']} to {destination} under country-specific policy" + (f" — {eligibility_reason}" if eligibility_reason else "."))
 
-            details.append(
-                f"- Kept {e['name']} in {e['group']} without tvg-logo — no authentic local repository asset was available."
             )
     if mode == "international":
         counts["verified primary channels retained in New Channels"] += sum(
