@@ -6,17 +6,18 @@
 
 # BDIX-IPTV
 
-### Multi-Country IPTV Playlists · M3U/M3U8 · XMLTV EPG
+### Multi-Country & Sports IPTV Playlists · M3U/M3U8 · XMLTV EPG
 
-Organized television playlists covering Bangladesh, India, Pakistan and international channels, with locally maintained artwork, metadata and a shared programme guide.
+Organized television playlists covering Bangladesh, India, Pakistan and international channels, including a dedicated 195-entry Sports group in the main playlist, with locally maintained artwork, metadata and a shared programme guide.
 
 An independent playlist project for compatible IPTV players—not a streaming service or broadcaster.
 
-বাংলা আইপিটিভি প্লেলিস্ট — বাংলাদেশ, ভারত, পাকিস্তান ও আন্তর্জাতিক টিভি চ্যানেলের সংগ্রহ।
+বাংলা আইপিটিভি ও স্পোর্টস চ্যানেল প্লেলিস্ট — বাংলাদেশ, ভারত, পাকিস্তান ও আন্তর্জাতিক টিভি চ্যানেলের সংগ্রহ।
 
 ![Public Access](https://img.shields.io/badge/Access-Public-238636?style=flat-square)
 ![M3U/M3U8](https://img.shields.io/badge/Format-M3U%20%2F%20M3U8-0969DA?style=flat-square)
 ![XMLTV EPG](https://img.shields.io/badge/Guide-XMLTV-8957E5?style=flat-square)
+![Sports Channels](https://img.shields.io/badge/Collection-Sports%20Channels-DA6B22?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/Maintenance-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![MIT License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
 
@@ -185,11 +186,12 @@ Compare the two M3U collections and choose the one that best fits your viewing p
 | | Main Multi-Country Playlist | International Playlist |
 |---|---|---|
 | **Coverage** | Bangladesh, India, Pakistan and international channels | Bangladesh, India and selected international channels |
-| **Best for** | The complete multi-country collection | An alternative mix of regional and international channels |
+| **Best for** | The complete multi-country collection, including sports | An alternative mix of regional and international channels |
+| **Sports group** | Yes — 195 entries | No dedicated Sports group |
 | **File** | `IPTV-Playlist.m3u` | `International-Playlist.m3u` |
 | **Download** | [Download Main Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 
-Add either playlist—or both separately—to a compatible IPTV player.
+Add either playlist—or both separately—to a compatible IPTV player. For sports channels, choose the main playlist and open its **Sports** group.
 
 ---
 
@@ -278,25 +280,31 @@ Choose `IPTV-Playlist.m3u` for the main multi-country collection or `Internation
 </details>
 
 <details>
-<summary><strong>3. Which applications are supported?</strong></summary>
+<summary><strong>3. Does the main IPTV playlist include sports channels?</strong></summary>
+
+Yes. The main `IPTV-Playlist.m3u` currently contains 195 entries in its dedicated Sports group, including T Sports, Star Sports, Sony Sports Ten, beIN SPORTS, ESPN and Sky Sports Cricket. The International playlist has no dedicated Sports group. External stream availability and event coverage are not guaranteed.
+</details>
+
+<details>
+<summary><strong>4. Which applications are supported?</strong></summary>
 
 Any compatible M3U/M3U8 player may work. Examples include TiviMate, XCIPTV, OTT Navigator, IPTV Smarters, VLC and Kodi. Setup varies by application.
 </details>
 
 <details>
-<summary><strong>4. Why is a channel listed but not playing?</strong></summary>
+<summary><strong>5. Why is a channel listed but not playing?</strong></summary>
 
 External stream endpoints may become unavailable, restricted or temporarily unreachable. Network conditions and provider-side changes can also affect playback. See the [Stream Health Report](reports/stream-health.md).
 </details>
 
 <details>
-<summary><strong>5. Why is the TV guide empty for some channels?</strong></summary>
+<summary><strong>6. Why is the TV guide empty for some channels?</strong></summary>
 
 Not every channel has programme schedules. Check its `tvg-id`, refresh the EPG and consult the [EPG Coverage Report](reports/epg-coverage.md).
 </details>
 
 <details>
-<summary><strong>6. How can I report a problem or contribute?</strong></summary>
+<summary><strong>7. How can I report a problem or contribute?</strong></summary>
 
 [Open a GitHub Issue](https://github.com/saeidrahmanbd/BDIX-IPTV/issues) with the channel and playlist details, or read the [Contributing Guidelines](docs/CONTRIBUTING.md). Never include private provider credentials, passwords or access tokens.
 </details>
