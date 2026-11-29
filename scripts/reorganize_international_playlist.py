@@ -316,7 +316,7 @@ def classify(a, name, group, country, promote_backup=False):
         return "Pakistani", infer_kind(name, group, a), None
 
     if country == "IN" or group in INDIAN_GROUPS:
-        prohibited = re.compile(r"\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\\b", re.I)
+        prohibited = re.compile(r"\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\b", re.I)
         if (NEWS_RE.search(joined) or group_key == "news" or NON_ISLAM_RE.search(joined)
                 or ISLAM_RE.search(joined) or discovery.RELIGIOUS_RE.search(joined)
                 or group_key == "religious" or DOC_RE.search(joined)
@@ -327,7 +327,7 @@ def classify(a, name, group, country, promote_backup=False):
             return "Kids", None, None
         if SPORTS_RE.search(joined) or group_key == "sports":
             return "Sports", None, None
-        if group == "Indian Bangla" or re.search(r"\b(?:bengali|bangla)\\b", f"{a.get('tvg-language','')} {name}", re.I):
+        if group == "Indian Bangla" or re.search(r"\b(?:bengali|bangla)\b", f"{a.get('tvg-language','')} {name}", re.I):
             return "Indian Bangla", None, None
         kind_hint = infer_kind(name, group, a)
         if group == "Indian Movies" or MOVIE_RE.search(joined) or kind_hint == "movie":
