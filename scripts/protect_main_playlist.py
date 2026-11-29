@@ -174,8 +174,10 @@ def verify(playlist: Path, state: Path):
                     failures.append(f"Existing channel number changed for {new['name']}.")
             elif not old_number and new_number:
                 valid_promotion_number = backup_promotion and new_number.isdigit() and int(new_number) > 0
-                valid_primary_fill = old_group in PRIMARY_GROUPS and new_group in PRIMARY_GROUPS and new_number.isdigit() and int(new_number) > 0
-                if not (valid_promotion_number or valid_primary_fill):
+                # Existing primary rows are owner-curated: a blank channel number is
+                # immutable during routine maintenance. Only an explicitly approved
+                # Backup-to-primary promotion may receive a new primary number.
+                if not valid_promotion_number:
                     failures.append(f"Invalid number fill for {new['name']}: {new_number!r}.")
 
     before_conflicts = saved.get("identity_conflicts", {})
@@ -200,7 +202,7 @@ def verify(playlist: Path, state: Path):
         raise SystemExit(f"IPTV owner-protection gate failed with {len(failures)} issue(s).")
     print(
         f"IPTV owner-protection passed: {len(before)} existing URL occurrences, row order, "
-        "group assignments and existing channel numbers preserved; missing primary numbers may be filled; no new identity conflicts."
+        "group assignments and existing channel numbers preserved; only approved Backup promotions may receive numbers; no new identity conflicts."
     )
 
 
