@@ -98,7 +98,6 @@ TV_LOGO_REPO = "https://github.com/tv-logo/tv-logos"
 DIRECT_PAGE_HINTS = {
     "Tarab": ("https://shahid.mbc.net/en/livestream/Tarab/livechannel-49922763510387", True),
     "Al Sunnah TV": ("https://www.youtube.com/channel/UCROKYPep-UuODNwyipe6JMw", True),
-    "Chikitoonz": ("https://www.youtube.com/channel/UCdOt67on3VKOqffSpBV1mfQ", True),
     "Rádio Temas de Novelas": ("https://www.radiotemasdenovelas.com/", True),
     "MAX TV": ("https://maxmusicmedia.com/live/", True),
     "Konul Music TV": ("https://www.archytele.com/live/azerbaijan/konul-music-tv", True),
@@ -203,6 +202,14 @@ DIRECT_LOGO_HINTS = {
         "page": "https://www.cem.bg/linear_reg.php?cat=1&fCity=&fRange=0&fSpread=0&fType=1&filter=1&filterName=Arena%20Life&lang=en&page=1",
         "source": "Official Bulgarian Council for Electronic Media public-registry logo for Arena Life",
         "license": "Source attribution only; broadcaster trademark rights remain with Vivacom",
+        "license_url": "",
+    },
+    "Chikitoonz": {
+        "url": "https://chikitoonz.com/cdn/shop/t/36/assets/logo-ct.webp?v=107293329233434205971792114251",
+        "format": "WEBP",
+        "page": "https://chikitoonz.com/en",
+        "source": "Official Chiki Toonz website brand-logo asset",
+        "license": "Source attribution only; Chiki Toonz trademark rights remain with Chiki Productions LLC",
         "license_url": "",
     },
     "Sky Sport LaLiga": {
