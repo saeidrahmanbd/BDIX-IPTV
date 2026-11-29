@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-11-29T15:16:30+00:00**
+Generated: **2026-11-29T15:18:15+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **8f7f36f48818cd6f7607b3d13647a12e46081c4e55730950057892d124ef8ec5**
-- International-Playlist.m3u SHA-256: **4d836da468510e302558ee1562155c55fc05db251fcee3156fd422819ae60403**
+- IPTV-Playlist.m3u SHA-256: **2d4124e05bac455471c3a02e060a6f481ccfb5f5b6422dd21dc4aa204642a4ca**
+- International-Playlist.m3u SHA-256: **44366c22b817ccf5bf36f60e67f77ce6d8072e2cd1ec0b31f575358ae3198021**
 
 ## Summary
 
@@ -17,7 +17,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **149**
 - Exact-byte duplicate asset clusters: **753**
-- Playlist references whose asset stem differs from the normalized channel name: **1622**
+- Playlist references whose asset stem differs from the normalized channel name: **1623**
 - Unreferenced image assets immediately inside logos/: **1001** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -2055,6 +2055,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Xtrema Cartoons | verified-xtrema-cartoons-5fb0fbdf6d.png | Kids |
 | International-Playlist.m3u | Yu-Gi-Oh! | verified-yu-gi-oh-1080p-1633e9d5ea.png | Kids |
 | International-Playlist.m3u | Al Sunnah Al Nabawiyah | sunnah-tv.png | Religious |
+| International-Playlist.m3u | Al Sunnah TV | al-sunnah-tv-d39578df44305df801dd.png | Religious |
 | International-Playlist.m3u | Al-Zahra TV Turkic | al-zahra-tv-turkic.png | Religious |
 | International-Playlist.m3u | Azan TV | azan-tv-15e8ac79.png | Religious |
 | International-Playlist.m3u | Deen TV | deen-tv-576p.png | Religious |

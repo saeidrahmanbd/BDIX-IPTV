@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T15:16:47.932808+00:00",
+  "generated_at_utc": "2026-11-29T15:18:33.039645+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,23 +11,23 @@
     "International-Playlist.m3u": 3329
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "8f7f36f48818cd6f7607b3d13647a12e46081c4e55730950057892d124ef8ec5",
-    "International-Playlist.m3u": "4d836da468510e302558ee1562155c55fc05db251fcee3156fd422819ae60403"
+    "IPTV-Playlist.m3u": "2d4124e05bac455471c3a02e060a6f481ccfb5f5b6422dd21dc4aa204642a4ca",
+    "International-Playlist.m3u": "44366c22b817ccf5bf36f60e67f77ce6d8072e2cd1ec0b31f575358ae3198021"
   },
   "status_counts": {
-    "needs_review": 3690,
+    "needs_review": 3685,
     "generated_fallback": 2,
-    "third_party_verified": 1016
+    "third_party_verified": 1021
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
-      "needs_review": 1354,
+      "needs_review": 1351,
       "generated_fallback": 2,
-      "third_party_verified": 23
+      "third_party_verified": 26
     },
     "International-Playlist.m3u": {
-      "needs_review": 2336,
-      "third_party_verified": 993
+      "needs_review": 2334,
+      "third_party_verified": 995
     }
   },
   "entry_count": 4708,
@@ -8514,11 +8514,11 @@
       "channel_name": "Eliminatorias CONCACAF",
       "tvg_id": "",
       "channel_id": "",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eliminatorias-concacaf-b06d94cb961301cb08dc.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png",
+      "reason": "Official Concacaf Qualifiers competition mark, published on Concacaf.com Competition mark; source attribution only, no separate copyright licence asserted Source page: https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png",
       "registry_conflict": ""
     },
     {
@@ -8527,11 +8527,11 @@
       "channel_name": "Eliminatorias CONCACAF",
       "tvg_id": "",
       "channel_id": "",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eliminatorias-concacaf-b06d94cb961301cb08dc.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png",
+      "reason": "Official Concacaf Qualifiers competition mark, published on Concacaf.com Competition mark; source attribution only, no separate copyright licence asserted Source page: https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png",
       "registry_conflict": ""
     },
     {
@@ -8540,11 +8540,11 @@
       "channel_name": "Eliminatorias CONCACAF",
       "tvg_id": "",
       "channel_id": "",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eliminatorias-concacaf-b06d94cb961301cb08dc.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png",
+      "reason": "Official Concacaf Qualifiers competition mark, published on Concacaf.com Competition mark; source attribution only, no separate copyright licence asserted Source page: https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png",
       "registry_conflict": ""
     },
     {
@@ -28742,11 +28742,11 @@
       "channel_name": "Tarab",
       "tvg_id": "Tarab.sa@SD",
       "channel_id": "Tarab.sa@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tarab-e06d57815e72e673bfef.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://shahid.mbc.net/mediaObject/8af707a5-59b5-476d-9476-da3433ac6105?height=253&width=450&croppingPoint=&version=1&type=avif",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Broadcaster/station page Logo image served on the broadcaster/station page Source page: https://shahid.mbc.net/en/livestream/Tarab/livechannel-49922763510387",
       "registry_conflict": ""
     },
     {
@@ -37413,11 +37413,11 @@
       "channel_name": "Al Sunnah TV",
       "tvg_id": "custom.al-sunnah-tv",
       "channel_id": "custom.al-sunnah-tv",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-sunnah-tv-d39578df44305df801dd.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://yt3.googleusercontent.com/ytc/AIdro_mQEOSPf6okcuPezKOKSfhc6kKQxF1q57i2SsTOazhCg2s=s900-c-k-c0x00ffffff-no-rj",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Broadcaster/station page Logo image served on the broadcaster/station page Source page: https://www.youtube.com/channel/UCROKYPep-UuODNwyipe6JMw",
       "registry_conflict": ""
     },
     {

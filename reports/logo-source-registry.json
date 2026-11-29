@@ -8648,5 +8648,20 @@
     "status": "third_party_verified",
     "source_url": "https://tataprime.wordpress.com/wp-content/uploads/2024/04/20240404_2325294121001855085015262.png?utm_source=chatgpt.com",
     "notes": "IPTV-org exact ID: CitiChannelOnline.in IPTV-org public logo dataset Source page: https://tataprime.wordpress.com/wp-content/uploads/2024/04/20240404_2325294121001855085015262.png?utm_source=chatgpt.com"
+  },
+  "IPTV-Playlist.m3u||Eliminatorias CONCACAF|logos/eliminatorias-concacaf-b06d94cb961301cb08dc.png": {
+    "status": "third_party_verified",
+    "source_url": "https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png",
+    "notes": "Official Concacaf Qualifiers competition mark, published on Concacaf.com Competition mark; source attribution only, no separate copyright licence asserted Source page: https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png"
+  },
+  "International-Playlist.m3u|Tarab.sa@SD|Tarab|logos/tarab-e06d57815e72e673bfef.avif": {
+    "status": "third_party_verified",
+    "source_url": "https://shahid.mbc.net/mediaObject/8af707a5-59b5-476d-9476-da3433ac6105?height=253&width=450&croppingPoint=&version=1&type=avif",
+    "notes": "Broadcaster/station page Logo image served on the broadcaster/station page Source page: https://shahid.mbc.net/en/livestream/Tarab/livechannel-49922763510387"
+  },
+  "International-Playlist.m3u|custom.al-sunnah-tv|Al Sunnah TV|logos/al-sunnah-tv-d39578df44305df801dd.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://yt3.googleusercontent.com/ytc/AIdro_mQEOSPf6okcuPezKOKSfhc6kKQxF1q57i2SsTOazhCg2s=s900-c-k-c0x00ffffff-no-rj",
+    "notes": "Broadcaster/station page Logo image served on the broadcaster/station page Source page: https://www.youtube.com/channel/UCROKYPep-UuODNwyipe6JMw"
   }
 }

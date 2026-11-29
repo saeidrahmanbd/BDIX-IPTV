@@ -1309,11 +1309,11 @@ http://92.114.85.87:8002/play/a00f/index.m3u8
 http://92.114.85.87:8002/play/a00g/index.m3u8
 #EXTINF:-1 tvg-id="ElevenSports4.pl@SD" tvg-name="Eleven Sports 4" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eleven-sports-4-f285951d2f.png" tvg-chno="626" channel-id="ElevenSports4.pl@SD" tvg-country="PL" tvg-language="pol" group-title="Sports",Eleven Sports 4
 http://92.114.85.87:8002/play/a00h/index.m3u8
-#EXTINF:-1 tvg-name="Eliminatorias CONCACAF" tvg-chno="736" tvg-language="und" group-title="Sports",Eliminatorias CONCACAF
+#EXTINF:-1 tvg-name="Eliminatorias CONCACAF" tvg-chno="736" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eliminatorias-concacaf-b06d94cb961301cb08dc.png" group-title="Sports",Eliminatorias CONCACAF
 https://d29uu6lcvq8u18.cloudfront.net/out/v1/0fc428527c0b4981900340462bc9e390/index.m3u8
-#EXTINF:-1 tvg-name="Eliminatorias CONCACAF" tvg-chno="737" tvg-language="und" group-title="Sports",Eliminatorias CONCACAF
+#EXTINF:-1 tvg-name="Eliminatorias CONCACAF" tvg-chno="737" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eliminatorias-concacaf-b06d94cb961301cb08dc.png" group-title="Sports",Eliminatorias CONCACAF
 https://d2cozakhtdw466.cloudfront.net/out/v1/0310eeeafd9a491796b23aec39fad1c4/index.m3u8
-#EXTINF:-1 tvg-name="Eliminatorias CONCACAF" tvg-chno="738" tvg-language="und" group-title="Sports",Eliminatorias CONCACAF
+#EXTINF:-1 tvg-name="Eliminatorias CONCACAF" tvg-chno="738" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eliminatorias-concacaf-b06d94cb961301cb08dc.png" group-title="Sports",Eliminatorias CONCACAF
 https://dto4p9su9kcif.cloudfront.net/out/v1/45b4d7be5ac64a83bdfdca7b683b40b5/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.us" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn.png" tvg-chno="627" channel-id="ESPN.us" tvg-country="US" tvg-language="eng" group-title="Sports",ESPN
 http://181.78.197.59:8000/play/a07z/index.m3u8

@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5333,
-  "all_explicitly_referenced_logo_files": 2596,
-  "runtime_referenced_logo_files": 2594,
-  "playlist_referenced_logo_files": 2550,
+  "logo_image_files": 5336,
+  "all_explicitly_referenced_logo_files": 2599,
+  "runtime_referenced_logo_files": 2597,
+  "playlist_referenced_logo_files": 2553,
   "apparently_unreferenced_by_any_text_file": 2737,
   "apparently_unreferenced_by_runtime_sources": 2739,
   "missing_explicit_logo_targets": [
@@ -49,6 +49,7 @@
     "logos/adn-tv-plus-eb66676d39.png",
     "logos/ae-radio-tv-21a10aa91b.jpg",
     "logos/al-iraqia-sport-71c10ac19a.png",
+    "logos/al-sunnah-tv-d39578df44305df801dd.jpg",
     "logos/alba-xxx-hd1-7e85684680.png",
     "logos/alba-xxx-hd2-7e85684680.png",
     "logos/albania.png",
@@ -1042,6 +1043,9 @@
       "reports/logo-source-registry.json"
     ],
     "logos/al-iraqia-sport-71c10ac19a.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/al-sunnah-tv-d39578df44305df801dd.jpg": [
       "reports/logo-source-registry.json"
     ],
     "logos/alba-xxx-hd1-7e85684680.png": [
@@ -3701,6 +3705,7 @@
     "logos/adn-tv-plus-eb66676d39.png",
     "logos/ae-radio-tv-21a10aa91b.jpg",
     "logos/al-iraqia-sport-71c10ac19a.png",
+    "logos/al-sunnah-tv-d39578df44305df801dd.jpg",
     "logos/alba-xxx-hd1-7e85684680.png",
     "logos/alba-xxx-hd2-7e85684680.png",
     "logos/amarujala-4ad8f84a24.png",
@@ -10817,6 +10822,9 @@
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/al-sunnah-tv-d39578df44305df801dd.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/al-zahra-tv-turkic.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -13771,6 +13779,10 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/eliminatorias-concacaf-b06d94cb961301cb08dc.png": [
+      "IPTV-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/eman-channel-e0ed1458f211dbb0deab.png": [
@@ -19731,6 +19743,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/tarab-e06d57815e72e673bfef.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/tarang-music.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -22744,6 +22759,9 @@
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/al-sunnah-tv-d39578df44305df801dd.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/al-zahra-tv-turkic.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -25699,6 +25717,10 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/eliminatorias-concacaf-b06d94cb961301cb08dc.png": [
+      "IPTV-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/eman-channel-e0ed1458f211dbb0deab.png": [
@@ -31663,6 +31685,9 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/tarab-e06d57815e72e673bfef.png": [
+      "International-Playlist.m3u"
     ],
     "logos/tarang-music.png": [
       "IPTV-Playlist.m3u",
