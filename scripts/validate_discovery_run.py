@@ -392,7 +392,7 @@ def probe_mode(playlist, report, baseline, mode):
         else:
             inconclusive_starts.add(e["start"])
             if e["group"].casefold() in {"new backup", "new backups", "adult"}:
-# Unverified alternates and Adult discovery candidates are held for review.
+            # Unverified alternates and Adult discovery candidates are held for review.
 
                 current = update_lines.get(e["start"], e["extinf"])
                 current = discovery.set_attr(current, "group-title", "Review")
