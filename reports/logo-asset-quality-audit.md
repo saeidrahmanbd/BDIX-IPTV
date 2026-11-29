@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-11-29T03:46:32+00:00**
+Generated: **2026-11-29T03:49:34+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **d6d8eff13d9a9dfaa09bfb8146fb7df4a981abad7bfa8c9955c25ae8dbf3e6e5**
-- International-Playlist.m3u SHA-256: **2c27f32a7d811d38db9754d7d1c623d5c17e7b8b8b0d515c1450add0258b8a0c**
+- IPTV-Playlist.m3u SHA-256: **6b2c59026ddd038358936ceb8e9b9b892c3d42d57d5bba9997179fde64444071**
+- International-Playlist.m3u SHA-256: **35e06ae7beb37fbd9330946cd53af60c195f7afa8a04f7f449a6ecc530f19fb4**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **1**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **149**
 - Exact-byte duplicate asset clusters: **753**
-- Playlist references whose asset stem differs from the normalized channel name: **1619**
+- Playlist references whose asset stem differs from the normalized channel name: **1620**
 - Unreferenced image assets immediately inside logos/: **1000** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -25,7 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| citi-channel-online-e6479cf31989ea1e9f53.png | PNG | PNG | 1280×1280 | 482×482 | downscaled, re-encoded/compressed |
 
 ## Remaining extension mismatches
 
@@ -1462,6 +1462,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Travelxp HD (1080p) [Geo-blocked] | travelxp-hd-1080p-geo-blocked.png | New Channels |
 | IPTV-Playlist.m3u | WeatherSpy (India) (720p) | weatherspy-india.png | New Channels |
 | IPTV-Playlist.m3u | Zodiak TV (1080p) | zodiak-tv.png | New Channels |
+| IPTV-Playlist.m3u | Citi Channel Online (720p) | citi-channel-online-e6479cf31989ea1e9f53.png | New Channels |
 | IPTV-Playlist.m3u | AMN TV | amn-tv.png | Review |
 | IPTV-Playlist.m3u | Channel 24 | channel-24.png | Review |
 | IPTV-Playlist.m3u | Duronto TV | duronto-tv-2b3c7dd202.png | Review |

@@ -8643,5 +8643,10 @@
     "status": "third_party_verified",
     "source_url": "https://static.wikia.nocookie.net/logopedia/images/a/a4/Favorit_TV_2_2026.png/revision/latest/scale-to-width-down/1000?cb=20260611201305",
     "notes": "IPTV-org exact ID: FavoritTV2.ro IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/a/a4/Favorit_TV_2_2026.png/revision/latest/scale-to-width-down/1000?cb=20260611201305"
+  },
+  "IPTV-Playlist.m3u|CitiChannelOnline.in@SD|Citi Channel Online (720p)|logos/citi-channel-online-e6479cf31989ea1e9f53.png": {
+    "status": "third_party_verified",
+    "source_url": "https://tataprime.wordpress.com/wp-content/uploads/2024/04/20240404_2325294121001855085015262.png?utm_source=chatgpt.com",
+    "notes": "IPTV-org exact ID: CitiChannelOnline.in IPTV-org public logo dataset Source page: https://tataprime.wordpress.com/wp-content/uploads/2024/04/20240404_2325294121001855085015262.png?utm_source=chatgpt.com"
   }
 }

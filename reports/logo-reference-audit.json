@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5332,
-  "all_explicitly_referenced_logo_files": 2594,
-  "runtime_referenced_logo_files": 2592,
-  "playlist_referenced_logo_files": 2548,
-  "apparently_unreferenced_by_any_text_file": 2738,
-  "apparently_unreferenced_by_runtime_sources": 2740,
+  "logo_image_files": 5333,
+  "all_explicitly_referenced_logo_files": 2597,
+  "runtime_referenced_logo_files": 2595,
+  "playlist_referenced_logo_files": 2551,
+  "apparently_unreferenced_by_any_text_file": 2736,
+  "apparently_unreferenced_by_runtime_sources": 2738,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -12541,6 +12541,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/citi-channel-online-e6479cf31989ea1e9f53.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/city-channel-ccf4f79ac480e997303f.png": [
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -15340,6 +15344,9 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/international/alternatv-720p-not-24-7.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/international/amc-united-states-1080p-geo-blocked.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -15386,6 +15393,9 @@
     "logos/international/greenentertainment.png": [
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/hero-720p-not-24-7.png": [
+      "International-Playlist.m3u"
     ],
     "logos/international/history-tv18-hd-1080p-geo-blocked.png": [
       "IPTV-Playlist.m3u",
@@ -24458,6 +24468,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/citi-channel-online-e6479cf31989ea1e9f53.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/city-channel-ccf4f79ac480e997303f.png": [
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -27259,6 +27273,9 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/international/alternatv-720p-not-24-7.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/international/amc-united-states-1080p-geo-blocked.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -27305,6 +27322,9 @@
     "logos/international/greenentertainment.png": [
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/hero-720p-not-24-7.png": [
+      "International-Playlist.m3u"
     ],
     "logos/international/history-tv18-hd-1080p-geo-blocked.png": [
       "IPTV-Playlist.m3u",
@@ -34518,7 +34538,6 @@
     "logos/international/allegro-hd-1080p.png",
     "logos/international/allo-cine-1080p.png",
     "logos/international/alpha-cinema-1080p.png",
-    "logos/international/alternatv-720p-not-24-7.png",
     "logos/international/amc-afghanistan-1080p.png",
     "logos/international/amc-europe-bulgary-576p.png",
     "logos/international/amc-europe-czech-republic.png",
@@ -34902,7 +34921,6 @@
     "logos/international/hbo-united-states-720p.png",
     "logos/international/hbo-xtreme-latin-america.png",
     "logos/international/hbosignature.png",
-    "logos/international/hero-720p-not-24-7.png",
     "logos/international/hero.png",
     "logos/international/hidayattv.png",
     "logos/international/hit-hd-1080p.png",
