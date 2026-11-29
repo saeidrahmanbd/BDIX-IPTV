@@ -420,7 +420,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         }
         skipped_health = {
             "id": 95, "status": "completed", "conclusion": "success",
-            "created_at": "2026-11-07T00:00:00Z",
+            "created_at": "2026-11-07T00:15:00Z",
             "jobs": [
                 {"name": "check", "status": "completed", "conclusion": "skipped"},
             ],
@@ -1288,10 +1288,10 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             def dispatch(self, workflow_file):
                 dispatched.append(workflow_file)
 
-        self.assertEqual(self._run_watchdog(MostlyDone), 0)
         with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
-            self.assertNotIn("epg-refresh.yml", dispatched)
-            self.assertEqual(len(dispatched), 5)
+            self.assertEqual(self._run_watchdog(MostlyDone), 0)
+        self.assertNotIn("epg-refresh.yml", dispatched)
+        self.assertEqual(len(dispatched), 5)
 
     def test_epg_watchdog_accepts_on_time_scheduled_refresh_at_the_cron_minute(self):
         # epg-refresh.yml is scheduled for 06:07 Dhaka (00:07 UTC). An on-time
