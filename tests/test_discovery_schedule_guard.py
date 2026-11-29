@@ -2,6 +2,7 @@
 from datetime import date, datetime
 import sys
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -13,6 +14,60 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
     def setUp(self):
         self.today = date(2026, 11, 7)
 
+    def test_epg_publication_requires_current_fingerprints_for_both_playlists(self):
+        import hashlib
+        import tempfile
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "reports").mkdir()
+            (root / "epg").mkdir()
+            iptv = b"#EXTM3U\\niptv"
+            international = b"#EXTM3U\\ninternational"
+            (root / "IPTV-Playlist.m3u").write_bytes(iptv)
+            (root / "International-Playlist.m3u").write_bytes(international)
+            (root / "epg" / "epg.xml").write_text("<tv><channel id='x'/></tv>", encoding="utf-8")
+            report = "\\n".join([
+                "Generated: **2026-11-29T07:40:27+00:00**",
+                f"IPTV-Playlist.m3u SHA-256: **{hashlib.sha256(iptv).hexdigest()}**",
+                f"International-Playlist.m3u SHA-256: **{hashlib.sha256(international).hexdigest()}**",
+            ])
+            (root / "reports" / "epg-playlist-audit.md").write_text(report, encoding="utf-8")
+            (root / "reports" / "epg-publish-freshness.md").write_text(
+                "Checked: **2026-11-29T07:40:27+00:00**\\nStatus: **PASS**", encoding="utf-8"
+            )
+            self.assertTrue(guard.epg_publication_matches_inputs(root, date(2026, 11, 29)))
+            (root / "International-Playlist.m3u").write_bytes(international + b"\\nchanged")
+            self.assertFalse(guard.epg_publication_matches_inputs(root, date(2026, 11, 29)))
+
+    def test_successful_but_stale_epg_run_does_not_satisfy_watchdog(self):
+        run = {
+            "id": 901, "event": "schedule", "status": "completed", "conclusion": "success",
+            "created_at": "2026-11-29T00:15:00Z",
+            "jobs": [{"name": "refresh", "status": "completed", "conclusion": "success",
+                      "steps": [{"name": "Regenerate, validate and publish XMLTV", "conclusion": "success"}]}],
+        }
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=False):
+            self.assertFalse(guard.watchdog_run_blocks_retry(run, workflow_file="epg-refresh.yml"))
+
+    def test_epg_publication_requires_same_bangladesh_date_and_pass_status(self):
+        import hashlib
+        import tempfile
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "reports").mkdir(); (root / "epg").mkdir()
+            for filename in ("IPTV-Playlist.m3u", "International-Playlist.m3u"):
+                data = b"#EXTM3U"
+                (root / filename).write_bytes(data)
+            hashes = [hashlib.sha256(b"#EXTM3U").hexdigest()] * 2
+            (root / "epg" / "epg.xml").write_text("<tv/>", encoding="utf-8")
+            (root / "reports" / "epg-playlist-audit.md").write_text(
+                f"Generated: **2026-11-28T07:40:27+00:00**\\nIPTV-Playlist.m3u SHA-256: **{hashes[0]}**\\nInternational-Playlist.m3u SHA-256: **{hashes[1]}**",
+                encoding="utf-8"
+            )
+            (root / "reports" / "epg-publish-freshness.md").write_text(
+                "Checked: **2026-11-29T07:40:27+00:00**\\nStatus: **FAIL**", encoding="utf-8"
+            )
+            self.assertFalse(guard.epg_publication_matches_inputs(root, date(2026, 11, 29)))
     def test_workflow_run_listing_is_limited_to_the_bangladesh_date_window(self):
         client = guard.GitHubActions("owner/repo", "token")
         calls = []
@@ -365,7 +420,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         }
         skipped_health = {
             "id": 95, "status": "completed", "conclusion": "success",
-            "created_at": "2026-11-07T00:00:00Z",
+            "created_at": "2026-11-07T00:15:00Z",
             "jobs": [
                 {"name": "check", "status": "completed", "conclusion": "skipped"},
             ],
@@ -651,9 +706,10 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 }],
             }],
         }
-        self.assertTrue(guard.watchdog_run_blocks_retry(
-            scheduled, workflow_file="epg-refresh.yml"
-        ))
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+            self.assertTrue(guard.watchdog_run_blocks_retry(
+                scheduled, workflow_file="epg-refresh.yml"
+            ))
 
     def test_epg_watchdog_accepts_post_schedule_manual_recovery(self):
         recovery = {
@@ -667,9 +723,10 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 }],
             }],
         }
-        self.assertTrue(guard.watchdog_run_blocks_retry(
-            recovery, workflow_file="epg-refresh.yml"
-        ))
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+            self.assertTrue(guard.watchdog_run_blocks_retry(
+                recovery, workflow_file="epg-refresh.yml"
+            ))
 
     def test_active_epg_run_still_blocks_watchdog_dispatch(self):
         active = {
@@ -871,10 +928,11 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             "id": 163, "event": "workflow_run", "status": "in_progress", "conclusion": None,
             "created_at": "2026-11-07T01:00:00Z",
         }
-        self.assertFalse(guard.should_current_run_execute(
-            [completed_refresh, later_run], 163, self.today,
-            event="workflow_run", workflow_file="epg-refresh.yml",
-        ))
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+            self.assertFalse(guard.should_current_run_execute(
+                [completed_refresh, later_run], 163, self.today,
+                event="workflow_run", workflow_file="epg-refresh.yml",
+            ))
 
     def test_successful_scheduled_epg_run_blocks_later_automatic_events(self):
         scheduled_run = {
@@ -892,10 +950,11 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             "id": 161, "event": "push", "status": "in_progress", "conclusion": None,
             "created_at": "2026-11-07T01:00:00Z",
         }
-        self.assertFalse(guard.should_current_run_execute(
-            [scheduled_run, later_push], 161, self.today,
-            event="push", workflow_file="epg-refresh.yml",
-        ))
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True), patch.object(guard, "run_blocks_retry", return_value=True):
+            self.assertFalse(guard.should_current_run_execute(
+                [scheduled_run, later_push], 161, self.today,
+                event="push", workflow_file="epg-refresh.yml",
+            ))
 
     def test_prior_successful_epg_writer_blocks_later_workflow_run(self):
         previous = {
@@ -906,9 +965,10 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         }
         current = {"id": 157, "status": "in_progress", "conclusion": None,
                    "created_at": "2026-11-07T00:20:00Z"}
-        self.assertFalse(guard.should_current_run_execute(
-            [previous, current], 157, self.today, event="workflow_run", workflow_file="epg-refresh.yml"
-        ))
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+            self.assertFalse(guard.should_current_run_execute(
+                [previous, current], 157, self.today, event="workflow_run", workflow_file="epg-refresh.yml"
+            ))
 
 
     def test_epg_refresh_retries_after_a_new_playlist_writer_revision(self):
@@ -937,9 +997,10 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             "id": 167, "event": "workflow_run", "status": "in_progress", "conclusion": None,
             "created_at": "2026-11-07T01:00:00Z", "head_sha": "same-main-sha",
         }
-        self.assertFalse(guard.should_current_run_execute(
-            [previous, current], 167, self.today, event="workflow_run", workflow_file="epg-refresh.yml"
-        ))
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+            self.assertFalse(guard.should_current_run_execute(
+                [previous, current], 167, self.today, event="workflow_run", workflow_file="epg-refresh.yml"
+            ))
 
     def test_successful_scheduled_epg_does_not_block_newer_writer_revision(self):
         scheduled = {
@@ -1227,7 +1288,8 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             def dispatch(self, workflow_file):
                 dispatched.append(workflow_file)
 
-        self.assertEqual(self._run_watchdog(MostlyDone), 0)
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+            self.assertEqual(self._run_watchdog(MostlyDone), 0)
         self.assertNotIn("epg-refresh.yml", dispatched)
         self.assertEqual(len(dispatched), 5)
 
@@ -1246,9 +1308,10 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 }],
             }],
         }
-        self.assertTrue(guard.watchdog_run_blocks_retry(
-            on_time, workflow_file="epg-refresh.yml"
-        ))
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+            self.assertTrue(guard.watchdog_run_blocks_retry(
+                on_time, workflow_file="epg-refresh.yml"
+            ))
 
     def test_epg_daily_refresh_threshold_matches_the_workflow_cron(self):
         import re
