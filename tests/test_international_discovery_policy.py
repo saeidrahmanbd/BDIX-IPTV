@@ -704,7 +704,7 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
         self.assertIsNone(target)
         self.assertEqual(code,"IN")
         self.assertEqual(reason,"permanently banned channel")
-        self.assertEqual(intl_validator.genre_group_policy_error(attrs,"Unique TV","Review"),"permanently banned channel")
+        self.assertEqual(intl_validator.genre_group_policy_error(attrs,"Unique TV","Review"),"")  # Existing Review quarantine is not an import.
 
     def test_indian_prohibited_and_foreign_non_movie_music_genres_are_rejected(self):
         cases = [
