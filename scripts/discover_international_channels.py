@@ -192,7 +192,7 @@ def is_adult_channel(a,name):
  adult_names=re.compile(r'\b(?:xxx|porn|erotic|red\s*light|playboy|penthouse|hustler|brazzers|dorcel|adult\s+(?:channel|entertainment|movies?|tv))\b',re.I)
  return group in {'adult','xxx','adultentertainment','erotic','porn'} or content in {'adult','xxx','porn','erotic','adultentertainment'} or bool(adult_names.search(text))
 
-INDIAN_FARMING_RE = re.compile(r"\\b(?:farming|agriculture|agricultural|krishi|kisan|crop|livestock|dairy farming)\\b", re.I)
+INDIAN_FARMING_RE = re.compile(r"\b(?:farming|agriculture|agricultural|krishi|kisan|crop|livestock|dairy farming)\b", re.I)
 
 def indian_international_policy_error(a,name):
  # Retain the legacy Indian News/non-Islamic Religious exclusions.
@@ -236,7 +236,7 @@ def discovery_eligibility(a,name,allow_legacy_group=False):
  if target in {'News','Religious','Kids','Sports','Documentary & Wildlife','Fashion TV'}:
   return None,f'{target} is outside the non-BD/IN/PK Movies/Music-only policy',code
  candidate_text=' '.join((name,a.get('tvg-name',''),a.get('tvg-id',''),a.get('channel-id','')))
- if re.search(r'\\b(?:adult|xxx|porn|erotic|redlight|playboy|penthouse|hustler|brazzers|dorcel)\\b',candidate_text,re.I):
+ if re.search(r'\b(?:adult|xxx|porn|erotic|redlight|playboy|penthouse|hustler|brazzers|dorcel)\b',candidate_text,re.I):
   return None,'adult is outside the non-BD/IN/PK Movies/Music-only policy',code
  group_text=(a.get('group-title') or '').strip()
  group_key=norm(group_text)
