@@ -172,7 +172,7 @@ class LogoRepairSourceTests(unittest.TestCase):
         pages = logo_source_catalog.DIRECT_PAGE_HINTS
         self.assertEqual(pages["Tarab"], ("https://shahid.mbc.net/en/livestream/Tarab/livechannel-49922763510387", True))
         self.assertEqual(pages["Al Sunnah TV"], ("https://www.youtube.com/channel/UCROKYPep-UuODNwyipe6JMw", True))
-        self.assertEqual(pages["Chikitoonz"], ("https://www.youtube.com/channel/UCdOt67on3VKOqffSpBV1mfQ", True))
+        self.assertEqual(direct["Chikitoonz"]["url"], "https://chikitoonz.com/cdn/shop/t/36/assets/logo-ct.webp?v=107293329233434205971792114251")
         self.assertNotIn("Persiana Vibe", pages)
 
     def test_wwe_superstar_central_uses_exact_trademark_image_asset(self):
