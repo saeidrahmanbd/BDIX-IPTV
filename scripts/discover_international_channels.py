@@ -424,9 +424,7 @@ def existing_international_target(a,name,country_groups):
   if code=="PK":
    return ("Pakistani" if code in country_groups else "International"),None,infer_genre(policy_a,name)
   if code=="IN": return target,None,infer_genre(policy_a,name)
-  if code in country_groups and country_group(code):
-   return country_group(code),None,infer_genre(policy_a,name)
-  return target,None,infer_genre(policy_a,name)
+  return primary_target(target,code,country_groups),None,infer_genre(policy_a,name)
 def existing_primary_index(blocks):
  """Index established identities and discovery queues, but not quarantined Review rows.
 
