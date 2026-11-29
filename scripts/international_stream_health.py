@@ -848,6 +848,34 @@ def reconcile_published_recovery_report(playlist_text, report_text, history):
         restored.append((name, destination))
         candidates[destination] -= 1
 
+    # Rows that were already policy-ineligible when the successful probe ran
+    # never appear in the ordinary "Recovered streams" list. Include them in
+    # the explicit policy-retained section so the report accounts for every
+    # successful Review recheck, not only rows that were briefly restored.
+    retained_counts = Counter(norm_name(name) for name in retained)
+    for block in blocks:
+        if group_of(block[0]).casefold() != REVIEW.casefold():
+            continue
+        entry_urls = urls(block)
+        if len(entry_urls) != 1:
+            continue
+        key = stream_key(block[0], entry_urls[0])
+        record = history.get("entries", {}).get(key, {})
+        original_group = str(record.get("original_group") or "").strip()
+        if (
+            record.get("last_status") == "ok"
+            and record.get("last_ok_date") == check_date
+            and original_group
+            and original_group.casefold() != REVIEW.casefold()
+        ):
+            name = name_of(block[0])
+            normalized = norm_name(name)
+            if retained_counts[normalized] > 0:
+                retained_counts[normalized] -= 1
+                continue
+            retained.append(name)
+            retained_counts[normalized] += 1
+
     lines = ["", *([f"- **{name}** — restored to **{group}**" for name, group in restored] or ["None."])]
     if retained:
         lines += ["", "## Successfully probed; retained in Review by policy", ""]
