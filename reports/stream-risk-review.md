@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-11-29T14:05:50+00:00**
+Generated: **2026-11-29T14:35:00+00:00**
 IPTV-Playlist.m3u SHA-256: **cf46c3fec4e9bb7a5bbbf2cd71bacac5b68a2f832cc7a8813ee818b35f9fecc2**
 
 Generated from the current playlist and latest available stream-health report. This review is non-destructive; no stream URL was changed or deleted.
@@ -22,15 +22,15 @@ Generated from the current playlist and latest available stream-health report. T
 | Metric | Count |
 |---|---:|
 | Streams tested | 1379 |
-| Reachable | 1284 |
-| Failed this check | 95 |
+| Reachable | 1241 |
+| Failed this check | 138 |
 | Persistent failures (3+ consecutive) | 3 |
 
 ### Persistent failures
 
 - **AMN TV** — Review — consecutive failed days: **3** — HTTP 404
 - **Duronto TV** — Review — consecutive failed days: **3** — HTTP 404
-- **Rupashi Bangla TV** — Review — consecutive failed days: **3** — HTTP 404
+- **Rupashi Bangla TV** — Review — consecutive failed days: **3** — Timeout
 
 ## /streamtest/ Endpoints
 

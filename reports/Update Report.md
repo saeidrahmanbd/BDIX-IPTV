@@ -1,6 +1,6 @@
 # Update Report
 
-_Last generated: **2026-11-29 14:05 UTC**_
+_Last generated: **2026-11-29 14:35 UTC**_
 
 Source playlist SHA-256: **cf46c3fec4e9bb7a5bbbf2cd71bacac5b68a2f832cc7a8813ee818b35f9fecc2**
 
@@ -16,12 +16,12 @@ Source playlist SHA-256: **cf46c3fec4e9bb7a5bbbf2cd71bacac5b68a2f832cc7a8813ee81
 | IPTV EPG Programme Coverage | **PENDING** |
 | IPTV EPG Mapping | **PENDING** |
 | Stream Health Tested | **1379** |
-| Stream Health Failures | **95** |
+| Stream Health Failures | **138** |
 | Persistent Failures | **3** |
 | Near-Duplicate URL Families | **3** |
 | Audit findings (review warnings included) | **29** |
-| Pre-Publish Gate | **BLOCK** |
-| Pre-Publish Gate Generated | **2026-11-29T14:05:08+00:00** |
+| Pre-Publish Gate | **PASS** |
+| Pre-Publish Gate Generated | **2026-11-29T14:33:58+00:00** |
 
 ## Quality Controls 
 - Duplicate stream URLs: **0**
@@ -42,7 +42,7 @@ Source playlist SHA-256: **cf46c3fec4e9bb7a5bbbf2cd71bacac5b68a2f832cc7a8813ee81
 - Stream health is non-destructive and keeps per-URL failure history.
 - Backup streams are never automatically deleted because of health failures.
 - `Backup` stores alternate streams; `Review`, `New Channels`, and `New Backups` are review-only queues and are excluded from Xtream.
-- Pre-publish gate status: **BLOCK**
+- Pre-publish gate status: **PASS**
 - Canonical channel identity index: reports/channel-identity-index.json
 
 ## Counting Scope
@@ -62,14 +62,14 @@ Source playlist SHA-256: **cf46c3fec4e9bb7a5bbbf2cd71bacac5b68a2f832cc7a8813ee81
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-11-29T14:05:07.530907+00:00** | **CURRENT** |
+| Playlist audit | **2026-11-29T14:33:58.281772+00:00** | **CURRENT** |
 | EPG coverage / two-playlist inventory | **2026-11-29T07:40:27+00:00** | **PENDING — guide missing or freshness not PASS** |
-| Stream health | **2026-11-29T14:05:50+00:00** | **CURRENT** |
-| Pre-publish gate | **2026-11-29T14:05:08+00:00** | **CURRENT** |
+| Stream health | **2026-11-29T14:35:00+00:00** | **CURRENT** |
+| Pre-publish gate | **2026-11-29T14:33:58+00:00** | **CURRENT** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
 - Latest entries change: **1379 → 1379**
-- Latest health failures: **96 → 95**
+- Latest health failures: **95 → 138**
 
 Historical records are retained in reports/maintenance-history.json.

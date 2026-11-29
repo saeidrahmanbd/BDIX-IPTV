@@ -1,9 +1,9 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-11-29T14:05:08+00:00**
+Generated: **2026-11-29T14:33:58+00:00**
 Source playlist SHA-256: **cf46c3fec4e9bb7a5bbbf2cd71bacac5b68a2f832cc7a8813ee818b35f9fecc2**
 
-Status: **BLOCK**
+Status: **PASS**
 
 - Current entries: **1379**
 - Duplicate stream URLs: **0**
@@ -13,6 +13,9 @@ Status: **BLOCK**
 - Review entries reclassified: **0**
 - Review entries promoted: **0**
 - Review entries deleted: **0**
+- Duplicate primary identities (all): **8**
+- New/changed duplicate primary identities (blocking): **0**
+- Pre-existing duplicate primary identities preserved unchanged: **8**
 - Duplicate primary channel numbers (all): **0**
 - New/changed duplicate primary channel numbers (blocking): **0**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
@@ -42,7 +45,7 @@ New Channels and New Backups are discovery queues. Backup and Review remain prot
 Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **45**.
 
 ## Blocking Reasons
-- duplicate primary identities: 8
+No hard safety blockers detected.
 
 ## Channel-number collision review
 
@@ -54,6 +57,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
+- pre-existing duplicate primary identities preserved unchanged: 8
 - orphan Backup entries awaiting owner review: 7
 - active entries with incomplete identity/country/logo metadata: 64
 - Backup/Review/discovery entries still numbered: 9
