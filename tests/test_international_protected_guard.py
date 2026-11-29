@@ -316,5 +316,41 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertIn("http://movies.example/cine-one.m3u8", out)
 
 
+    def test_orphan_russian_music_backup_is_promoted_using_channel_id_genre(self):
+        row = (
+            '#EXTINF:-1 tvg-id="custom.1-international-ru-music" '
+            'channel-id="custom.1-international-ru-music" tvg-name="Музыка 1 International" '
+            'tvg-country="RU" tvg-language="rus" tvg-logo="logos/1-international.png" '
+            'group-title="Backup",Музыка 1 International\n'
+            'https://kino-1.catcast.tv/content/37742/index.m3u8\n'
+        )
+        primaries = "".join(
+            entry(f"Russia Movie {i}", "Russia", f"http://ru.example/{i}.m3u8",
+                  'tvg-country="RU" tvg-content="Movies" tvg-logo="logos/russia-movie.png" ')
+            for i in range(1, 5)
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            Path(tmp, "International-Playlist.m3u").write_text(
+                "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n" + primaries + row, encoding="utf-8"
+            )
+            Path(tmp, "reports").mkdir()
+            Path(tmp, "logos").mkdir()
+            Path(tmp, "logos", "1-international.png").write_bytes(b"logo")
+            Path(tmp, "logos", "russia-movie.png").write_bytes(b"logo")
+            result = subprocess.run(
+                [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
+                cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)),
+                capture_output=True, text=True,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            output = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
+            audit = Path(tmp, "reports", "international-playlist-audit.md").read_text(encoding="utf-8")
+        self.assertIn('group-title="Russia"', output)
+        self.assertIn('tvg-content="Music"', output)
+        self.assertIn("https://kino-1.catcast.tv/content/37742/index.m3u8", output)
+        self.assertIn("Eligible orphan Backup rows promoted to primary: 1", audit)
+        self.assertNotIn('group-title="Backup"', output)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -11,12 +11,12 @@ Daily automation may:
 - Discover eligible new Bangladesh/India channels and alternate streams into the manual `New Channels` / `New Backups` queues.
 - Keep streamable new candidates in those queues when country/language/name metadata or an authentic local logo is unresolved. These are warning-only manual-review items and must not stop discovery or block other valid candidates. Never invent metadata or use a placeholder logo.
 - Diagnose broken, blocked, restricted, fragile and inconclusive endpoints. Use reliable evidence to correct metadata or queue a discovered alternate in `New Backups`; stream access failures never authorize URL replacement.
-- Keep every existing row's `group-title`, `tvg-chno`, category position and relative row order unchanged. New discoveries may be appended only to the manual `New Channels` / `New Backups` queues.
+- Routine maintenance preserves existing `group-title`, `tvg-chno`, category position and relative row order. Only exact owner-approved Backup migrations and duplicate-feed moves to Backup declared in `restore_protected_review.py` are permitted. New discoveries may be appended only to the manual `New Channels` / `New Backups` queues.
 
 Automation must never:
 - Delete an existing stream row or replace/change its stream URL.
 - Automatically retire a channel after stream-probe failures. The owner manually reviews stream health.
-- Promote, demote or migrate entries from `Backup`, `Review`, `New Channels` or `New Backups`; these remain owner-controlled queues.
+- Make unapproved changes to `Backup` or `Review`. Exact owner-approved orphan Backup promotions and duplicate-feed moves to Backup are permitted by explicit migration rules. Never promote entries from `Review`, `New Channels` or `New Backups` automatically.
 - Alter `Adult` entries or guess country/genre metadata when evidence is ambiguous.
 - Treat an HTTP block, regional restriction, transient outage or inconclusive probe as authorization to remove a channel.
 

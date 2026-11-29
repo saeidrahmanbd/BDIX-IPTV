@@ -28,7 +28,7 @@ ORDER = [
     "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
     "Indian Entertainment", "Pakistani", "International",
     "Documentary & Wildlife", "Kids", "Religious", "Sports",
-    "New Channels", "New Backups", "Backup", "Review",
+    "Review", "New Channels", "New Backups", "Backup",
 ]
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 
@@ -319,6 +319,16 @@ def identity_keys(info: str) -> set[str]:
         keys.add("name:" + name)
     return keys
 
+def is_duplicate_primary_to_backup_migration(
+    info: str, original_group: str, active_identity_keys: set[str]
+) -> bool:
+    """Keep an alternate feed in Backup only while its same identity stays primary."""
+    if group_of(info) != "Backup" or original_group.strip() in PROTECTED:
+        return False
+    if original_group.strip() in {"Adult", "New Channels", "New Backups", "New Backup"}:
+        return False
+    return bool(identity_keys(info) & active_identity_keys)
+
 
 def parse(text: str) -> tuple[list[str], list[list[str]]]:
     preamble: list[str] = []
@@ -531,6 +541,19 @@ def restore() -> None:
     baseline = json.loads(BASELINE.read_text(encoding="utf-8"))
     preamble, current_records = parse(current_text)
     _, snapshot_records = parse(snapshot_text)
+    unnumbered_groups = {"Backup", "Review", "Not Playing", "New Channels", "New Backups", "New Backup"}
+    for record in current_records + snapshot_records:
+        if group_of(record[0]) in unnumbered_groups:
+            record[0] = remove_attr(record[0], "tvg-chno")
+    for item in baseline:
+        if str(item.get("group", "")).strip() in unnumbered_groups:
+            item["info"] = remove_attr(str(item.get("info", "")), "tvg-chno")
+            item["number"] = ""
+    queue_groups = {"Backup", "Review", "Not Playing", "New Channels", "New Backups", "New Backup", "Adult"}
+    current_active_identity_keys: set[str] = set()
+    for record in current_records:
+        if group_of(record[0]) not in queue_groups:
+            current_active_identity_keys.update(identity_keys(record[0]))
 
     if any(group_of(record[0]) not in PROTECTED for record in snapshot_records):
         raise SystemExit("ERROR: protected snapshot contains a non-protected group; refusing restore.")
@@ -632,6 +655,7 @@ def restore() -> None:
         if original and current_group in PROTECTED and original["group"] not in PROTECTED:
             if not (
                 is_authorized_primary_to_backup_migration(record[0], url, original["group"])
+                or is_duplicate_primary_to_backup_migration(record[0], original["group"], current_active_identity_keys)
                 or is_authorized_primary_to_review_migration(record[0], url, original["group"])
             ):
                 record[0] = original["info"]
@@ -670,7 +694,7 @@ def restore() -> None:
                 record[0] = set_attr(record[0], "group-title", "Review")
             snapshot_review.append(record)
 
-    # Canonical order: curated primary groups, Backup, discovery queues, then Review.
+    # Canonical order: curated primary groups, Review, discovery queues, then Backup.
     queue_groups = {"New Channels", "New Backups", "New Backup"}
     active_primary = [
         record for record in active_records if group_of(record[0]) not in queue_groups
@@ -680,12 +704,12 @@ def restore() -> None:
     ]
     final_records = (
         active_primary
+        + snapshot_review
+        + unexpected_review
+        + active_queues
         + migrated_backup
         + snapshot_backup
         + unexpected_backup
-        + active_queues
-        + snapshot_review
-        + unexpected_review
     )
     new_text = serialize(preamble, final_records)
     if new_text != current_text:

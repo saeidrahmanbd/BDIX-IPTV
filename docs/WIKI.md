@@ -18,17 +18,17 @@ The owner remains responsible for the final channel selection and manual review.
 - Improve EPG identity mappings and report schedule gaps. The dedicated EPG workflow owns XMLTV generation/publication.
 - Discover eligible Bangladesh/India channels and alternate streams into the manual `New Channels` and `New Backups` queues. These queues remain for owner approval; candidates are not automatically promoted.
 - Streamable new candidates may remain in those queues when country/language/name metadata or an authentic local logo is unresolved. These are warning-only manual-review items and must not stop discovery or block other valid candidates. Never invent metadata or use a placeholder logo.
-- Keep every existing row's `group-title`, `tvg-chno`, category placement and relative order unchanged. New discoveries may be added only to `New Channels` / `New Backups`; they are never promoted automatically.
+- Routine maintenance preserves existing `group-title`, `tvg-chno`, category placement and relative order. The only migration exceptions are exact, owner-approved rules in `restore_protected_review.py`: promote a verified orphan Backup channel to its evidenced primary group, or move an alternate feed to Backup when the same identity remains primary. New discoveries stay in `New Channels` / `New Backups` and are never promoted automatically.
 - Probe streams and identify broken, blocked, restricted, fragile or inconclusive endpoints for owner review. Blocking/access restrictions are diagnostic only and never authorize deletion or URL replacement.
 
 Automation must not make channel-selection decisions for the owner:
 
 - Never delete an existing channel/stream row or automatically retire a channel after failed probes.
-- Never replace an existing stream URL, promote/demote an existing Backup or Review entry, or automatically migrate entries out of `New Channels` / `New Backups`.
+- Never replace an existing stream URL or make unapproved group changes. Only exact owner-approved Backup migrations and duplicate-feed moves declared in `restore_protected_review.py` are permitted; Review and discovery queues remain protected, and New Channels / New Backups are never promoted automatically.
 - A stream failure, authentication block, geo-restriction, rate limit or transient network problem is diagnostic information—not authorization to delete or silently replace the stream.
 - Do not alter `Adult` entries or guess country/genre metadata when evidence is ambiguous.
 
-Metadata/logo repairs are allowed, but every existing stream URL, group assignment, channel number and relative row order must remain unchanged. New discovery entries are permitted only in the manual New Channels/New Backups queues. Stream blocking/health results for this playlist are advisory and never trigger deletion or URL replacement; the three-day retirement rule applies only to International-Playlist.m3u.
+Metadata/logo repairs are allowed without changing stream URLs. Existing group assignments, channel numbers and row order are preserved except for the exact owner-approved migrations above. New discovery entries are permitted only in the manual New Channels/New Backups queues. Stream blocking/health results for this playlist are advisory and never trigger deletion or URL replacement; the three-day retirement rule applies only to International-Playlist.m3u.
 
 ### International-Playlist.m3u — automation-controlled
 

@@ -39,14 +39,14 @@ class ActiveChannelNumberingTests(unittest.TestCase):
         self.assertLess(updated.index(",Zeta"), updated.index(",Alpha"))
         self.assertLess(updated.index(",Alpha"), updated.index(",Movie"))
 
-    def test_review_and_discovery_queues_preserve_existing_numbers_without_filling_missing_ones(self):
+    def test_review_and_discovery_queues_are_unnumbered(self):
         updated, _ = normalize_playlist_text(self.sample)
         self.assertLess(updated.index(",Queue B"), updated.index(",New B"))
         self.assertLess(updated.index(",New B"), updated.index(",New Backup B"))
-        self.assertIn('tvg-chno="700"', updated)
-        self.assertIn('tvg-chno="701"', updated)
-        self.assertIn('tvg-chno="702"', updated)
-        self.assertIn('tvg-chno="703"', updated)
+        self.assertNotIn('tvg-chno="700"', updated)
+        self.assertNotIn('tvg-chno="701"', updated)
+        self.assertNotIn('tvg-chno="702"', updated)
+        self.assertNotIn('tvg-chno="703"', updated)
         review_missing = next(
             line for line in updated.splitlines()
             if line.startswith("#EXTINF:") and 'tvg-name="Review Missing"' in line
