@@ -556,10 +556,9 @@ def main():
   elif old_key=="international" and not is_new:
    group,reason,genre=existing_international_target(a,name,country_groups)
    if group is None:
-    # Keep non-compliant legacy streams out of active foreign groups without
-    # silently destroying them; place them in the non-primary Backup group.
-    group="Backup"
-    migrated.append((name,old,"Backup"))
+     # Non-compliant or ambiguous legacy streams are quarantined for review.
+     group="Review"
+     migrated.append((name,old,"Review"))
   elif is_new:
    policy_a=dict(a); policy_a["group-title"]="New Backups" if old_key in {"new backup","new backups"} else "New Channels"
    base,reason,policy_code,genre=queue_policy(policy_a,name)
