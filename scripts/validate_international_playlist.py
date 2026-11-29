@@ -75,6 +75,7 @@ GENRE_GROUPS_WITH_FOREIGN_RESTRICTIONS = {"news","religious","documentary & wild
 def genre_group_policy_error(a, name, group):
     """Enforce the same country-specific policy used by discovery and recovery."""
     key=(group or "").strip().casefold()
+    # Review/Backup/discovery queues are quarantined from Xtream; preserve their legacy rows for audit.
     if key == "fashion tv":
         return "" if discovery.FASHION_RE.search(name) else "Fashion TV group contains a non-Fashion TV channel"
     if key in {"backup","review","new channels","new backups","new backup","adult","test"}:
