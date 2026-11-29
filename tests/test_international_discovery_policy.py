@@ -278,6 +278,10 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertIn("India excludes", intl_validator.genre_group_policy_error({"tvg-country":"IN"}, "Madani TV", "Religious"))
         self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"US"}, "World Sports", "Sports"))
         self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"ES","tvg-content":"Sports"}, "Sports TV", "Spain"))
+        self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"US"}, "Fashion TV", "Fashion TV"), "")
+        self.assertTrue(intl_validator.genre_group_policy_error({"tvg-country":"US"}, "World Music", "Fashion TV"))
+        self.assertEqual(reorg.classify({"tvg-country":"US"}, "Fashion TV", "Fashion TV", "US")[0], "Fashion TV")
+        self.assertIsNone(discovery.discovery_eligibility({"tvg-country":"US","group-title":"Fashion"}, "Fashion TV")[0])
     def test_ineligible_manual_discovery_queue_rows_move_to_review(self):
         attrs={"tvg-id":"Sports.us","tvg-country":"US","group-title":"New Channels"}
         self.assertEqual(reorg.classify(attrs,"World Sports","New Channels","US")[0],"Review")

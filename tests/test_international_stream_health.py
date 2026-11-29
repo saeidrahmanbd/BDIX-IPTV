@@ -326,25 +326,34 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertIn('group-title="International"', output)
         self.assertEqual(events[0]["action"], "restored-to-primary")
 
-    def test_working_review_special_genres_are_restored_to_primary_groups(self):
+    def test_working_review_special_genres_are_rechecked_against_country_policy(self):
         cases = (
-            ("CNN International", "News"),
-            ("Cartoon Network", "Kids"),
-            ("ESPN", "Sports"),
-            ("National Geographic", "Documentary & Wildlife"),
-            ("Peace TV", "Religious"),
-            ("Fashion TV", "Fashion TV"),
+            ("CNN International", "News", "US", "CNNInternational.us", False),
+            ("Cartoon Network", "Kids", "US", "CartoonNetwork.us", False),
+            ("ESPN", "Sports", "US", "ESPN.us", False),
+            ("National Geographic", "Documentary & Wildlife", "US", "NatGeo.us", False),
+            ("Peace TV", "Religious", "US", "PeaceTV.us", False),
+            ("Fashion TV", "Fashion TV", "US", "FashionTV.us", True),
+            ("Channel 24", "News", "BD", "Channel24.bd", True),
+            ("Madani TV", "Religious", "PK", "MadaniTV.pk", True),
+            ("Pogo", "Kids", "IN", "Pogo.in", True),
+            ("DD Sports", "Sports", "IN", "DDSports.in", True),
+            ("Madani TV", "Religious", "IN", "MadaniTV.in", False),
         )
-        for name, expected_group in cases:
-            with self.subTest(name=name):
-                source = self.playlist(row(name=name, group="Review"))
+        for name, original_group, country, ident, should_restore in cases:
+            with self.subTest(name=name, country=country):
+                source = self.playlist(
+                    row(name=name, group="Review")
+                    .replace("testmovie.us", ident)
+                    .replace('tvg-country="US"', f'tvg-country="{country}"')
+                )
                 blocks = health.parse(source)[1]
                 info = blocks[0][0]
                 url = health.urls(blocks[0])[0]
                 key = health.stream_key(info, url)
                 history = {"entries": {key: {
-                    "name": name, "tvg_id": "testmovie.us", "country": "US",
-                    "original_group": expected_group, "auto_review": True,
+                    "name": name, "tvg_id": ident, "country": country,
+                    "original_group": original_group, "auto_review": True,
                     "consecutive_failures": 1, "last_checked_date": "2026-11-07",
                     "last_status": "fail", "removed": False,
                 }}, "removed": []}
@@ -352,8 +361,9 @@ class InternationalStreamHealthTests(unittest.TestCase):
                     source, "ok", history, "2026-11-08",
                     status=200, reason="Media bytes received",
                 )
+                expected_group = original_group if should_restore else "Review"
                 self.assertIn(f'group-title="{expected_group}"', output)
-                self.assertEqual(events[0]["action"], "restored-to-primary")
+                self.assertEqual(events[0]["action"], "restored-to-primary" if should_restore else "unchanged")
 
     def test_working_review_alternate_moves_to_backup_when_primary_exists(self):
         primary = row(name="Shared Movie", group="International Movies", url="https://example.test/primary.m3u8")
