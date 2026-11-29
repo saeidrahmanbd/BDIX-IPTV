@@ -114,10 +114,10 @@ def genre_group_policy_error(a, name, group):
     return ""
 
 
-def main():
+def main(argv=None):
     parser = argparse.ArgumentParser(description="Validate International playlist structure and policy.")
     parser.add_argument("--metadata-only", action="store_true", help="Skip country/genre eligibility checks; use only while another workflow owns International reorganization.")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
 
     if not PLAYLIST.is_file():
         raise SystemExit("International playlist is missing.")
