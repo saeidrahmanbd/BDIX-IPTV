@@ -297,9 +297,8 @@ def classify(a, name, group, country, promote_backup=False):
     if group_key == "not playing":
         return "Review", infer_kind(name, group, a), None
     if group_key in BACKUP_GROUPS and not promote_backup:
-        target, reason, code = discovery.discovery_eligibility(a, name)
-        if target is None:
-            return "Review", infer_kind(name, group, a), None
+        # Defer eligibility until the identity pass distinguishes a genuine
+        # alternate from an orphan that should be promoted to primary.
         return "Backup", infer_kind(name, group, a), None
     if country == "BD" or group == "Bangladesh":
         return "Bangladesh", infer_kind(name, group, a), None
@@ -380,19 +379,16 @@ def set_extinf(block, name, group, country, content_kind, keep_logo, is_queue=Fa
     return " ".join(field for field in fields if field).replace("  ", " ").strip() + "," + name
 
 def register_primary_id(seen_primary_ids, row):
-    """Reject one tvg-id being assigned to two different primary channels."""
+    """Register a primary tvg-id, returning false when its identity is ambiguous."""
     a = row.get("a") or {}
     channel_id = (a.get("tvg-id") or a.get("channel-id") or "").strip().casefold()
     if not channel_id:
-        return
+        return True
     previous = seen_primary_ids.get(channel_id)
     if previous and previous.get("key") != row.get("key"):
-        raise SystemExit(
-            f"Conflicting primary channel ID {channel_id!r}: "
-            f"{previous.get('name', '<unknown>')} vs {row.get('name', '<unknown>')}. "
-            "Assign distinct exact IDs before publication."
-        )
+        return False
     seen_primary_ids.setdefault(channel_id, row)
+    return True
 
 def natural_key(value):
     value = unicodedata.normalize("NFKD", str(value or "")).casefold()
@@ -518,13 +514,34 @@ def main():
             adult_orphans_restored += 1
             continue
         if match:
+            # Matching alternates stay in Backup only when they still satisfy
+            # the current country/content policy. Ineligible alternates go to Review.
+            policy_attrs = dict(row["a"])
+            inferred_kind = row.get("kind") or infer_kind(row["name"], row["original_group"], row["a"])
+            if row["country"] not in {"BD", "IN", "PK"} and inferred_kind in {"movie", "music"}:
+                policy_attrs["tvg-content"] = "Movies" if inferred_kind == "movie" else "Music"
+            policy_attrs["group-title"] = "International"
+            eligible_target, _, _ = discovery.discovery_eligibility(
+                policy_attrs, row["name"], allow_legacy_group=True
+            )
+            if eligible_target is None:
+                row["group"] = "Review"
+                row["was_backup"] = False
+                primary.append(row)
+                ineligible_backup_rows_reviewed += 1
+                continue
             row["content_kind"] = match.get("content_kind") or match.get("kind")
             matched_backup_alternates += 1
             remaining_backup_rows.append(row)
             continue
         orphan_backup_candidates += 1
+        candidate_attrs = dict(row["a"])
+        inferred_kind = row.get("kind") or infer_kind(row["name"], row["original_group"], row["a"])
+        if row["country"] not in {"BD", "IN", "PK"} and inferred_kind in {"movie", "music"}:
+            candidate_attrs["tvg-content"] = "Movies" if inferred_kind == "movie" else "Music"
+        candidate_attrs["group-title"] = "International"
         target, kind, reason = classify(
-            row["a"], row["name"], row["original_group"], row["country"], promote_backup=True
+            candidate_attrs, row["name"], row["original_group"], row["country"], promote_backup=True
         )
         if reason or target in {None, "Backup", "Review"}:
             unresolved_orphans_retained += 1
@@ -604,8 +621,14 @@ def main():
             else:
                 # Name-based deduplication handles alternate spellings. This second
                 # guard catches a tvg-id reused for a genuinely different channel.
-                register_primary_id(seen_primary_ids, row)
-                seen_channels.add(ident)
+                if not register_primary_id(seen_primary_ids, row):
+                    # Conflicting IDs cannot safely be exposed as primary entries.
+                    # Quarantine the ambiguous row rather than aborting the whole
+                    # maintenance transaction or publishing a misleading EPG ID.
+                    target = "Review"
+                    removed["ambiguous channel ID moved to Review"] += 1
+                else:
+                    seen_channels.add(ident)
         seen_urls.add(url_key)
         content_kind = row.get("content_kind") or row.get("kind")
         ext = set_extinf(row["block"], row["name"], target, row["country"], content_kind,
