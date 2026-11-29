@@ -43,122 +43,122 @@ A visual selection of five featured channels from each playlist group.
 ### 🇧🇩 Bangladesh
 
 <table><tr>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/b8ccbab69147592e.svg" alt="Channel I channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/d4709bf836303fa3.svg" alt="G TV channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/b6f0918f9ad308e8.svg" alt="Jamuna TV channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/0d6de323f993977d.svg" alt="NTV channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/65de296772aedeeb.svg" alt="Somoy TV channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%"><strong><span style="color:#ffffff">+62</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ananda-tv.png" alt="Ananda TV channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-i.png" alt="Channel I channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/g-tv.png" alt="G TV channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/banglavision.png" alt="Bangla Vision channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/somoy-tv.png" alt="Somoy TV channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%"><strong>+62</strong><br>more channels</td>
 </tr></table>
 
 ### 🇮🇳 Indian Bangla
 
 <table><tr>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/be040c0476fdc442.svg" alt="Colors Bangla channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/a0a40f7c6c1d9c88.svg" alt="DD Bangla channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/9f09cde42d405b28.svg" alt="Jalsha Movies channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/e69520bf86fd4e2e.svg" alt="Star Jalsha channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/9858de88dfb7de0b.svg" alt="Zee Bangla channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%"><strong><span style="color:#ffffff">+31</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/colors-bangla-hd.png" alt="Colors Bangla channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-bangla.png" alt="DD Bangla channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jalsha-movies.png" alt="Jalsha Movies channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-jalsha.png" alt="Star Jalsha channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-bangla.png" alt="Zee Bangla channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%"><strong>+31</strong><br>more channels</td>
 </tr></table>
 
 ### 🇮🇳 Indian Movies
 
 <table><tr>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/b92b756a9a7e5903.svg" alt="B4U Movies channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/7a1343a7d7a32c3b.svg" alt="Colors Cineplex channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/bdaaeb73610fe2bb.svg" alt="Goldmines channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/428d23431f151634.svg" alt="Sony Max HD channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/9d5c082feabf36c4.svg" alt="Zee Cinema channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%"><strong><span style="color:#ffffff">+61</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-movies.png" alt="B4U Movies channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/colors-cineplex.png" alt="Colors Cineplex channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png" alt="Goldmines channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max.png" alt="Sony Max HD channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-cinema.png" alt="Zee Cinema channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%"><strong>+61</strong><br>more channels</td>
 </tr></table>
 
 ### 🇮🇳 Indian Music
 
 <table><tr>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/eab0c42b4c2696fa.svg" alt="9XM channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/388a5a9dbb9982aa.svg" alt="B4U Music channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/ffef2945b2fd1050.svg" alt="Mastiii channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/0084b8849673d080.svg" alt="Music India channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/4cecd6819ce9375a.svg" alt="Zoom channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%"><strong><span style="color:#ffffff">+54</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/9xm.png" alt="9XM channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-music.png" alt="B4U Music channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mastiii.png" alt="Mastiii channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/music-india.png" alt="Music India channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" alt="Zoom channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%"><strong>+54</strong><br>more channels</td>
 </tr></table>
 
 ### 🇮🇳 Indian Entertainment
 
 <table><tr>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/98f82a52eb347915.svg" alt="Asianet channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/b51b3307a0532636.svg" alt="Colors channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/bd54ab6347a1d290.svg" alt="Sony Entertainment TV channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/aba3299632cc4622.svg" alt="Star Plus channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/91fa73324af327f2.svg" alt="Zee TV channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%"><strong><span style="color:#ffffff">+154</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asianet-576p.png" alt="Asianet channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/colors-3cfc323d7c.png" alt="Colors channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-entertainment-tv.png" alt="Sony Entertainment TV channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-star-plus-166000bdde.png" alt="Star Plus channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-zee-tv-b659c984ad.png" alt="Zee TV channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%"><strong>+154</strong><br>more channels</td>
 </tr></table>
 
 ### 🇵🇰 Pakistan
 
 <table><tr>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/6c4d40b2d5b4d465.svg" alt="Ary Digital channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/e66ee3d2904eab08.svg" alt="Bol Entertainment channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/dd95b9411c889d09.svg" alt="Discover Pakistan channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/9484300c5bcef7e7.svg" alt="Green Entertainment channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/3815568f5959072d.svg" alt="Hum TV channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%"><strong><span style="color:#ffffff">+13</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/arydigital.png" alt="Ary Digital channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bol-entertainment.png" alt="Bol Entertainment channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discover-pakistan.png" alt="Discover Pakistan channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/greenentertainment.png" alt="Green Entertainment channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hum-tv.png" alt="Hum TV channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%"><strong>+13</strong><br>more channels</td>
 </tr></table>
 
 ### 🌐 International
 
 <table><tr>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/16857a00995e4f6d.svg" alt="BBC World channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/313404d96516c6b4.svg" alt="CNN channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/7a8ef9a919b8b10b.svg" alt="HBO 2 channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/f09727cd309b8e9e.svg" alt="Sony Movies channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/cb204a78db8d0b36.svg" alt="Trace Urban channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%"><strong><span style="color:#ffffff">+82</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bbc-world-news.png" alt="BBC World channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/local-logo-cnn.png" alt="CNN channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" alt="HBO 2 channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-movies-563051ab.png" alt="Sony Movies channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-urban.png" alt="Trace Urban channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%"><strong>+82</strong><br>more channels</td>
 </tr></table>
 
 ### 🌿 Documentary & Wildlife
 
 <table><tr>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/9498f0d8256b989e.svg" alt="Animal Planet channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/235c1b71c1ea6f55.svg" alt="BBC Earth channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/12cedaf8a64bf585.svg" alt="Discovery Bangla channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/31275df02a982a35.svg" alt="Love Nature channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/8a6f7c597cd87a54.svg" alt="Nat Geo TV channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%"><strong><span style="color:#ffffff">+50</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/animal-planet.png" alt="Animal Planet channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bbc-earth.png" alt="BBC Earth channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-hd.png" alt="Discovery Bangla channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/love-nature.png" alt="Love Nature channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/national-geographic.png" alt="Nat Geo TV channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%"><strong>+50</strong><br>more channels</td>
 </tr></table>
 
 ### 🧸 Kids
 
 <table><tr>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/b5d4882ec616cb42.svg" alt="Cartoon Network channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/9ac2b9610ffdbf8d.svg" alt="Disney Channel channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/25099b1453716535.svg" alt="Disney Jr channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/45743066c1932c6f.svg" alt="Nick Bangla channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/dd7decc802a13027.svg" alt="Pogo channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%"><strong><span style="color:#ffffff">+31</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/cartoon-network-india-720p.png" alt="Cartoon Network channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-channel-india.png" alt="Disney Channel channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-jr.png" alt="Disney Jr channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nick-bangla-26fef2ac19.png" alt="Nick Bangla channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pogo-576p.png" alt="Pogo channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%"><strong>+31</strong><br>more channels</td>
 </tr></table>
 
 ### 🕌 Religious
 
 <table><tr>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/b2179c318c6480a0.svg" alt="Al Quran Al Kareem TV channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/4fed3f68d7b7204a.svg" alt="Al Sunnah Al Nabawiyah channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/fd57a46b3a310a8e.svg" alt="Iqra Bangla channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/6af96fe62d92b657.svg" alt="Peace TV Bangla channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/9f3b2b0fd17d34ca.svg" alt="Quran TV channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%"><strong><span style="color:#ffffff">+27</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-quran-al-kareem-tv.png" alt="Al Quran Al Kareem TV channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sunnah-tv.png" alt="Al Sunnah Al Nabawiyah channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/iqra-bangla.png" alt="Iqra Bangla channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/peace-tv-bangla.png" alt="Peace TV Bangla channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/quran-tv.png" alt="Quran TV channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%"><strong>+27</strong><br>more channels</td>
 </tr></table>
 
 ### 🏅 Sports
 
 <table><tr>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/bd2436c43c0fd689.svg" alt="beIN SPORTS channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/9206670c9918dfe8.svg" alt="ESPN channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/e72322e6eec28a1e.svg" alt="Sony Sports Ten 1 channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/f0089b512feeb052.svg" alt="Star Sports 1 channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/readme-showcase/fdffd9323744f722.svg" alt="T Sports channel logo" width="128"></td>
-<td align="center" valign="middle" bgcolor="#171b24" width="16.66%"><strong><span style="color:#ffffff">+190</span></strong><br><span style="color:#ffffff">more channels</span></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports.png" alt="beIN SPORTS channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn.png" alt="ESPN channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-1.png" alt="Sony Sports Ten 1 channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-1.png" alt="Star Sports 1 channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/t-sports.png" alt="T Sports channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%"><strong>+190</strong><br>more channels</td>
 </tr></table>
 
 [Browse the complete main playlist](IPTV-Playlist.m3u) · [Browse all channel artwork](logos/)
