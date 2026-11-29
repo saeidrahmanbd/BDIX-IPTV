@@ -8,7 +8,7 @@
 
 ### Multi-Country & Sports IPTV Playlists · M3U/M3U8 · XMLTV EPG
 
-Organized television playlists covering Bangladesh, India, Pakistan and international channels, including a dedicated 195-entry Sports group in the main playlist, with locally maintained artwork, metadata and a shared programme guide.
+Organized television playlists covering Bangladesh, India, Pakistan and international channels, including a dedicated Sports group in the main playlist, with locally maintained artwork, metadata and a shared programme guide.
 
 An independent playlist project for compatible IPTV players—not a streaming service or broadcaster.
 
@@ -187,7 +187,7 @@ Compare the two M3U collections and choose the one that best fits your viewing p
 |---|---|---|
 | **Coverage** | Bangladesh, India, Pakistan and international channels | Bangladesh, India and selected international channels |
 | **Best for** | The complete multi-country collection, including sports | An alternative mix of regional and international channels |
-| **Sports group** | Yes — 195 entries | No dedicated Sports group |
+| **Sports group** | Yes | No dedicated Sports group |
 | **File** | `IPTV-Playlist.m3u` | `International-Playlist.m3u` |
 | **Download** | [Download Main Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 
@@ -282,7 +282,7 @@ Choose `IPTV-Playlist.m3u` for the main multi-country collection or `Internation
 <details>
 <summary><strong>3. Does the main IPTV playlist include sports channels?</strong></summary>
 
-Yes. The main `IPTV-Playlist.m3u` currently contains 195 entries in its dedicated Sports group, including T Sports, Star Sports, Sony Sports Ten, beIN SPORTS, ESPN and Sky Sports Cricket. The International playlist has no dedicated Sports group. External stream availability and event coverage are not guaranteed.
+Yes. The main `IPTV-Playlist.m3u` includes a dedicated Sports group, with examples such as T Sports, Star Sports, Sony Sports Ten, beIN SPORTS, ESPN and Sky Sports Cricket. The International playlist has no dedicated Sports group. The collection changes as the playlist is maintained; external stream availability and event coverage are not guaranteed.
 </details>
 
 <details>
