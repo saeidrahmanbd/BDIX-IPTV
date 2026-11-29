@@ -138,8 +138,6 @@ def policy(a,name,allow_legacy_group=False):
   return "Sports",None,code
  if DOC_NAME_RE.search(text) or any(x in group_parts for x in {"documentary","documentaries","wildlife","nature"}):
   return "Documentary & Wildlife",None,code
- if FASHION_RE.search(text):
-  return "Fashion TV",None,code
 
  if code=="BD":
   return "Bangladesh",None,code
