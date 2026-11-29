@@ -180,6 +180,7 @@ def find_page_logo(page_url, allow_og_image=False):
 
 # Exact station assets discovered on broadcaster/streaming-service pages.
 DIRECT_LOGO_HINTS = {
+    # Sky Sport LaLiga intentionally has no direct hint: the exact-looking TVCL SVG is community-uploaded, not broadcaster-issued.
     "TVS Music Network": {
         "url": "https://i.imgur.com/pXOyNEy.png",
         "format": "PNG",
@@ -210,14 +211,6 @@ DIRECT_LOGO_HINTS = {
         "page": "https://chikitoonz.com/en",
         "source": "Official Chiki Toonz website brand-logo asset",
         "license": "Source attribution only; Chiki Toonz trademark rights remain with Chiki Productions LLC",
-        "license_url": "",
-    },
-    "Sky Sport LaLiga": {
-        "url": "https://www.tvchannellists.com/wiki/images/3/30/Sky_Sports_LaLiga.svg",
-        "format": "SVG",
-        "page": "https://www.tvchannellists.com/wiki/Sky_Sports_LaLiga",
-        "source": "Exact channel-specific SVG asset published by TV Channel Lists",
-        "license": "Source attribution only; Sky branding rights remain with the broadcaster",
         "license_url": "",
     },
     "Persiana Folk": {
