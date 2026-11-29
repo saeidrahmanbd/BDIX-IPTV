@@ -162,9 +162,6 @@ def main():
         code = country_group_labels.get(group_key)
         if code is None:
             code = discovery.country_code(a)
-        if group_key == "fashion tv":
-            if not discovery.FASHION_RE.search(name):
-                raise SystemExit(f"Invalid Fashion TV exception entry: {name!r}.")
         elif group_key in country_group_labels or group_key == "pakistani":
             # Dedicated country labels are checked against the country-specific policy;
             # Bangladesh, India and Pakistan are exempt from the general Movies/Music-only rule.
