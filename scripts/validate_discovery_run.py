@@ -392,8 +392,8 @@ def probe_mode(playlist, report, baseline, mode):
         else:
             inconclusive_starts.add(e["start"])
             if e["group"].casefold() in {"new backup", "new backups", "adult"}:
-                # Fashion TV is an always-allowed dedicated group. An inconclusive
-                # probe is not evidence that its channel should leave that group.
+# Unverified alternates and Adult discovery candidates are held for review.
+
                 current = update_lines.get(e["start"], e["extinf"])
                 current = discovery.set_attr(current, "group-title", "Review")
                 hold_reason = "unverified-backup-stream" if e["group"].casefold() in {"new backup", "new backups"} else "unverified-special-primary"
@@ -409,12 +409,6 @@ def probe_mode(playlist, report, baseline, mode):
                     details.append(
                         f"- Moved unverified {e['group']} candidate {e['name']} to Review — probe was inconclusive ({reason})."
                     )
-                else:
-                    current = update_lines.get(e["start"], e["extinf"])
-                    current = discovery.set_attr(current, "group-title", target)
-                    update_lines[e["start"]] = current
-                    counts["Fashion TV rows reclassified under country policy"] += 1
-                    details.append(f"- Reclassified {e['name']} from Fashion TV to {target} under country-specific policy.")
             else:
                 counts["inconclusive streams retained for manual review"] += 1
                 details.append(
