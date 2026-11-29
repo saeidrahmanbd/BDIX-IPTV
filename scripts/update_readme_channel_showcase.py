@@ -24,6 +24,85 @@ GROUPS = [
     ("Sports", "🏅 Sports"),
 ]
 RAW_PREFIX = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/"
+FEATURED_CHANNELS = {
+    "Bangladesh": [
+        "Channel I",
+        "G TV",
+        "Jamuna TV",
+        "NTV",
+        "Somoy TV"
+    ],
+    "Indian Bangla": [
+        "Colors Bangla",
+        "DD Bangla",
+        "Jalsha Movies",
+        "Star Jalsha",
+        "Zee Bangla"
+    ],
+    "Indian Movies": [
+        "B4U Movies",
+        "Colors Cineplex",
+        "Goldmines",
+        "Sony Max HD",
+        "Zee Cinema"
+    ],
+    "Indian Music": [
+        "9XM",
+        "B4U Music",
+        "Mastiii",
+        "Music India",
+        "Zoom"
+    ],
+    "Indian Entertainment": [
+        "Asianet",
+        "Colors",
+        "Sony Entertainment TV",
+        "Star Plus",
+        "Zee TV"
+    ],
+    "Pakistani": [
+        "Ary Digital",
+        "Bol Entertainment",
+        "Discover Pakistan",
+        "Green Entertainment",
+        "Hum TV"
+    ],
+    "International": [
+        "BBC World",
+        "CNN",
+        "HBO 2",
+        "Sony Movies",
+        "Trace Urban"
+    ],
+    "Documentary & Wildlife": [
+        "Animal Planet",
+        "BBC Earth",
+        "Discovery Bangla",
+        "Love Nature",
+        "Nat Geo TV"
+    ],
+    "Kids": [
+        "Cartoon Network",
+        "Disney Channel",
+        "Disney Jr",
+        "Nick Bangla",
+        "Pogo"
+    ],
+    "Religious": [
+        "Al Quran Al Kareem TV",
+        "Al Sunnah Al Nabawiyah",
+        "Iqra Bangla",
+        "Peace TV Bangla",
+        "Quran TV"
+    ],
+    "Sports": [
+        "beIN SPORTS",
+        "ESPN",
+        "Sony Sports Ten 1",
+        "Star Sports 1",
+        "T Sports"
+    ]
+}
 
 def parse_channels(text: str):
     channels = []
@@ -51,29 +130,41 @@ def local_logo_url(url: str) -> str | None:
 
 def build_section(channels):
     counts = Counter(group for group, _, _ in channels)
+    lookup = {(group, name): logo for group, name, logo in channels}
     lines = [
         START,
         "## 🖼️ Explore the Channel Collection",
         "",
-        "A visual preview of the channel groups in the main playlist. Logo samples and remaining-channel counts are generated from the current IPTV playlist.",
+        "A hand-picked preview of five popular channels from each playlist group. The channel totals and remaining counts are generated from the current main playlist.",
         "",
     ]
     for group, label in GROUPS:
-        items = [(name, logo) for item_group, name, logo in channels if item_group == group]
-        if not items:
+        if group not in FEATURED_CHANNELS:
             continue
         total = counts[group]
-        valid_items = [(name, local_logo_url(logo)) for name, logo in items if local_logo_url(logo)]
-        lines.extend([f"### {label} · {total} channels", "", "<table><tr>"])
-        for name, safe_url in valid_items[:5]:
-            lines.append(
-                f'<td align="center" valign="middle" bgcolor="#20252b" width="16.66%">'
-                f'<img src="{safe_url}" alt="{name} channel logo" width="104" height="84"></td>'
+        if not total:
+            continue
+        featured = []
+        for name in FEATURED_CHANNELS[group]:
+            logo = lookup.get((group, name), "")
+            safe_url = local_logo_url(logo)
+            if safe_url:
+                featured.append((name, safe_url))
+        if len(featured) != 5:
+            raise SystemExit(
+                f"Expected 5 verified featured logos for {group}, found {len(featured)}."
             )
-        remaining = max(0, total - min(5, len(valid_items)))
+        lines.extend([f"### {label} · {total} channels", "", '<table><tr>'])
+        for name, safe_url in featured:
+            lines.append(
+                '<td align="center" valign="middle" bgcolor="#171b24" width="16.66%" '
+                'style="padding:12px;">'
+                f'<img src="{safe_url}" alt="{name} channel logo" width="128" height="96"></td>'
+            )
+        remaining = max(0, total - len(featured))
         if remaining:
             lines.append(
-                '<td align="center" valign="middle" bgcolor="#20252b" width="20%">'
+                '<td align="center" valign="middle" bgcolor="#171b24" width="16.66%">'
                 f'<strong><span style="color:#ffffff">+{remaining}</span></strong><br>'
                 '<span style="color:#ffffff">more channels</span></td>'
             )
@@ -82,7 +173,7 @@ def build_section(channels):
         "[Browse the complete main playlist](IPTV-Playlist.m3u) · [Browse all channel artwork](logos/)",
         END,
     ])
-    return "\n".join(lines)
+    return "\\n".join(lines)
 
 def main():
     with open(PLAYLIST, encoding="utf-8") as source:
