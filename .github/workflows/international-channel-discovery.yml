@@ -106,7 +106,7 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_international_protected_guard.py'
       - name: Compile discovery and validation scripts
         run: python -m py_compile scripts/country_verification.py scripts/discover_international_channels.py scripts/reorganize_international_playlist.py scripts/validate_international_playlist.py scripts/validate_discovery_run.py
-      - name: Discover only Movies/Music channels and eligible backup streams
+      - name: Discover country-policy-eligible channels and backup streams
         run: python scripts/discover_international_channels.py
       - name: Enforce required playlist attribution
         run: python scripts/enforce_playlist_attribution.py International-Playlist.m3u
