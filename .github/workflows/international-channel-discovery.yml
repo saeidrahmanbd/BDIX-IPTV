@@ -96,7 +96,7 @@ jobs:
           python-version: '3.12'
       - name: Snapshot playlist before discovery
         run: cp International-Playlist.m3u /tmp/International-Playlist.before.m3u
-      - name: Test strict International movie/music policy
+      - name: Test country-specific International discovery policy
         run: python -m unittest discover -s tests -p 'test_international_discovery_policy.py'
       - name: Test retired endpoint protection
         run: python -m unittest discover -s tests -p 'test_stream_url_identity.py'
