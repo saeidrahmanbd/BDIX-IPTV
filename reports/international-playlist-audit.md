@@ -1,18 +1,18 @@
 # International Playlist Organization Audit
 
-- Entries before: 3330
-- Entries after: 3330
-- Channel names normalized: 2
+- Entries before: 3329
+- Entries after: 3329
+- Channel names normalized: 0
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
-- Additional same-channel streams moved to Backup: 0
-- Original Backup/Backups and protected queue rows examined: 1163
-- Matching alternate streams retained in Backup: 282
-- True orphan Backup rows evaluated: 19
-- Eligible orphan Backup rows promoted to primary: 18
+- Additional same-channel streams moved to Backup: 2
+- Original Backup/Backups and protected queue rows examined: 1235
+- Matching alternate streams retained in Backup: 309
+- True orphan Backup rows evaluated: 3
+- Eligible orphan Backup rows promoted to primary: 1
 - Clearly identified Adult orphans restored to Adult: 0
-- Ineligible/unclassified orphan Backup rows retained: 1
+- Ineligible/unclassified orphan Backup rows retained: 2
 - Genre groups (News, Sports, Kids, Religious, Documentary & Wildlife, Fashion TV and Adult) take precedence over country groups for every country; country groups contain only eligible non-genre Movies/Music/region-specific channels.
 - Outside the dedicated genre groups, countries other than Bangladesh, India and Pakistan use Movies/Music-only country groups.
 - Every country except Bangladesh and India, including Pakistan, requires five unique primary channel identities before a dedicated country group is used.
@@ -23,6 +23,7 @@
 
 ## Removal summary
 
+- duplicate channel stream moved to Backup: 2
 
 ## Protected Backup/Review/Not Playing entries preserved (policy would have removed them)
 
@@ -30,12 +31,12 @@
 
 ## Category counts
 
-- Bangladesh: 44
+- Bangladesh: 57
 - Indian Bangla: 31
 - Indian Movies: 67
 - Indian Music: 56
 - Indian Entertainment: 159
-- Pakistani: 17
+- Pakistani: 25
 - Argentina: 11
 - Brazil: 13
 - Bulgaria: 21
@@ -65,21 +66,18 @@
 - Saudi Arabia: 9
 - Spain: 14
 - Sweden: 49
-- Turkey: 14
+- Turkey: 13
 - Ukraine: 12
 - United Kingdom: 17
-- United States: 153
+- United States: 154
 - Uzbekistan: 5
 - Vietnam: 6
 - International: 102
-- News: 11
 - Fashion TV: 5
-- Documentary & Wildlife: 129
-- Kids: 147
-- Religious: 31
-- Sports: 176
+- Kids: 9
+- Sports: 5
 - Adult: 366
-- Review: 935
+- Review: 1365
 - New Channels: 30
 - New Backups: 15
-- Backup: 283
+- Backup: 311
