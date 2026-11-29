@@ -288,7 +288,17 @@ def classify(a, name, group, country, promote_backup=False):
             "fashion tv": "Fashion TV",
         }
         if explicit_group in curated_genres:
-            return curated_genres[explicit_group], None, None
+            destination = curated_genres[explicit_group]
+            # Bangladesh and Pakistan retain all genre groups. India permits
+            # Kids/Sports but excludes News/Religious/Documentary. Other
+            # countries remain Movies/Music-only; legacy Fashion TV is kept.
+            if country in {"BD","PK"}:
+                return destination, None, None
+            if country == "IN" and destination in {"Kids","Sports"}:
+                return destination, None, None
+            if destination == "Fashion TV" and FASHION_RE.search(joined):
+                return destination, None, None
+            return "Review", None, None
 
     # Enforce regional discovery policy for non-genre rows before Backup
     # preservation. Policy-ineligible and country-ambiguous rows stay in Review.
