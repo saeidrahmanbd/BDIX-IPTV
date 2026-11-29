@@ -73,7 +73,7 @@ def foreign_movie_music_error(a, name, country_code):
 GENRE_GROUPS_WITH_FOREIGN_RESTRICTIONS = {"news","religious","documentary & wildlife","fashion tv","kids","sports"}
 
 def genre_group_policy_error(a, name, group):
-    """Enforce country-specific genre policy for every active primary group."""
+    """Enforce the same country-specific policy used by discovery and recovery."""
     key=(group or "").strip().casefold()
     if key in {"backup","review","new channels","new backups","new backup","adult","test"}:
         return ""
@@ -88,22 +88,25 @@ def genre_group_policy_error(a, name, group):
     code=fixed_country.get(key) or dynamic_country.get(key) or discovery.country_code(a)
     if code=="ZZ":
         return "country is unknown; keep ambiguous entry in Review"
+    policy_attrs=dict(a)
+    policy_attrs["group-title"]="International"
+    policy_attrs["tvg-country"]=code
+    policy_target, policy_reason, _ = discovery.policy(policy_attrs,name,allow_legacy_group=True)
     text_blob=" ".join((name,a.get("tvg-name",""),a.get("tvg-id",""),a.get("channel-id",""),a.get("tvg-content",""),group or ""))
-    indian_forbidden=re.compile(r"\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\b",re.I)
+    indian_forbidden=re.compile(r"\\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\\b",re.I)
     if code=="IN":
-        if key in {"news","religious"}:
+        if key in {"news","religious"} or policy_target in {"News","Religious"} or discovery.NEWS_NAME_RE.search(text_blob) or discovery.NEWS_BRAND_RE.search(text_blob) or discovery.RELIGIOUS_RE.search(text_blob) or discovery.ISLAMIC_RE.search(text_blob):
             return "India excludes News and all Religious channels, including Islamic"
-        if key=="documentary & wildlife" or indian_forbidden.search(text_blob):
+        if key=="documentary & wildlife" or policy_target=="Documentary & Wildlife" or indian_forbidden.search(text_blob):
             return "India excludes Educational/Knowledge, Business/Finance and Farming"
         return ""
     if code in {"BD","PK"}:
         return ""
-    if key in {"news","religious","kids","sports","documentary & wildlife","fashion tv"}:
+    if policy_target not in {"International Movies","International Music"}:
         return "countries other than Bangladesh, India and Pakistan are Movies/Music only"
-    if key not in {"adult","review","backup","new channels","new backups","new backup"}:
-        genre=discovery.infer_genre(a,name)
-        if genre not in {"Movies","Music"}:
-            return "countries other than Bangladesh, India and Pakistan are Movies/Music only"
+    genre=discovery.infer_genre(policy_attrs,name)
+    if genre not in {"Movies","Music"}:
+        return "countries other than Bangladesh, India and Pakistan are Movies/Music only"
     return ""
 
 
