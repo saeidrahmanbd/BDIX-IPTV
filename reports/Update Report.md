@@ -1,6 +1,6 @@
 # Update Report
 
-_Last generated: **2026-11-29 08:03 UTC**_
+_Last generated: **2026-11-29 08:12 UTC**_
 
 Source playlist SHA-256: **6b2c59026ddd038358936ceb8e9b9b892c3d42d57d5bba9997179fde64444071**
 
@@ -16,12 +16,12 @@ Source playlist SHA-256: **6b2c59026ddd038358936ceb8e9b9b892c3d42d57d5bba9997179
 | IPTV EPG Programme Coverage | **51%** |
 | IPTV EPG Mapping | **58.1%** |
 | Stream Health Tested | **1379** |
-| Stream Health Failures | **93** |
+| Stream Health Failures | **86** |
 | Persistent Failures | **3** |
 | Near-Duplicate URL Families | **3** |
 | Audit findings (review warnings included) | **29** |
 | Pre-Publish Gate | **BLOCK** |
-| Pre-Publish Gate Generated | **2026-11-29T08:02:13+00:00** |
+| Pre-Publish Gate Generated | **2026-11-29T08:11:38+00:00** |
 
 ## Quality Controls 
 - Duplicate stream URLs: **0**
@@ -62,14 +62,14 @@ Source playlist SHA-256: **6b2c59026ddd038358936ceb8e9b9b892c3d42d57d5bba9997179
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-11-29T08:02:12.440397+00:00** | **CURRENT** |
+| Playlist audit | **2026-11-29T08:11:37.700804+00:00** | **CURRENT** |
 | EPG coverage / two-playlist inventory | **2026-11-29T07:40:27+00:00** | **CURRENT** |
-| Stream health | **2026-11-29T08:02:56+00:00** | **CURRENT** |
-| Pre-publish gate | **2026-11-29T08:02:13+00:00** | **CURRENT** |
+| Stream health | **2026-11-29T08:12:20+00:00** | **CURRENT** |
+| Pre-publish gate | **2026-11-29T08:11:38+00:00** | **CURRENT** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
 - Latest entries change: **1379 → 1379**
-- Latest health failures: **86 → 93**
+- Latest health failures: **93 → 86**
 
 Historical records are retained in reports/maintenance-history.json.
