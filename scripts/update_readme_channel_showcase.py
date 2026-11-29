@@ -3,7 +3,7 @@
 from __future__ import annotations
 import re
 from collections import Counter
-from pathlib import PurePosixPath
+from pathlib import Path, PurePosixPath
 from urllib.parse import urlparse
 
 PLAYLIST = "IPTV-Playlist.m3u"
@@ -45,6 +45,8 @@ def local_logo_url(url: str) -> str | None:
     relative = PurePosixPath(parsed.path[len(prefix):])
     if ".." in relative.parts or not relative.parts or relative.parts[0] != "logos":
         return None
+    if not Path(str(relative)).is_file():
+        return None
     return RAW_PREFIX + str(relative)
 
 def build_section(channels):
@@ -61,17 +63,14 @@ def build_section(channels):
         if not items:
             continue
         total = counts[group]
+        valid_items = [(name, local_logo_url(logo)) for name, logo in items if local_logo_url(logo)]
         lines.extend([f"### {label} · {total} channels", "", "<table><tr>"])
-        for name, logo in items[:4]:
-            safe_url = local_logo_url(logo)
-            if safe_url:
-                cell = (f'<td align="center" valign="middle" bgcolor="#20252b" width="20%">'
-                        f'<img src="{safe_url}" alt="{name} channel logo" width="104" height="84"></td>')
-            else:
-                cell = ('<td align="center" valign="middle" bgcolor="#20252b" width="20%">'
-                        '<strong><span style="color:#ffffff">Logo pending</span></strong></td>')
-            lines.append(cell)
-        remaining = max(0, total - min(4, len(items)))
+        for name, safe_url in valid_items[:4]:
+            lines.append(
+                f'<td align="center" valign="middle" bgcolor="#20252b" width="20%">'
+                f'<img src="{safe_url}" alt="{name} channel logo" width="104" height="84"></td>'
+            )
+        remaining = max(0, total - min(4, len(valid_items)))
         if remaining:
             lines.append(
                 '<td align="center" valign="middle" bgcolor="#20252b" width="20%">'
