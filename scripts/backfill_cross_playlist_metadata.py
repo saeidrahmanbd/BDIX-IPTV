@@ -241,6 +241,7 @@ def backfill_text(text, by_id, by_name):
         "channel_id_fields_filled": 0,
         "country_fields_filled_from_group": 0,
         "ambiguous_or_unknown": 0,
+        "verified_name_overrides": 0,
     }
     current_index = None
     for index, line in enumerate(lines):
@@ -257,6 +258,29 @@ def backfill_text(text, by_id, by_name):
         current_index = None
         if group in REVIEW_GROUPS:
             continue
+
+        # Apply only exact, documented identity overrides. The stable tvg-id
+        # remains unchanged unless an override explicitly supplies a new one.
+        entry_changed = False
+        override = VERIFIED_NAME_OVERRIDES.get(meta.get("tvg-id", "").strip())
+        if override:
+            body = info.rstrip("\r\n")
+            trailing = info[len(body):]
+            pattern = re.compile(r'((?:tvg-name)=")[^"]*(")')
+            body, replaced = pattern.subn(
+                lambda match: match.group(1) + override["tvg-name"] + match.group(2),
+                body,
+                count=1,
+            )
+            entry_changed = bool(replaced)
+            if entry_changed and "," in body:
+                header, _, _old_display = body.rpartition(",")
+                body = header + "," + override["display_name"]
+            if entry_changed:
+                info = body + trailing
+                updated[info_index] = info
+                meta = attrs(info)
+                counts["verified_name_overrides"] += 1
 
         channel_ids = {
             value.strip()
@@ -307,6 +331,8 @@ def backfill_text(text, by_id, by_name):
             counts["channel_id_fields_filled"] += 1
 
         if not additions:
+            if entry_changed:
+                counts["entries_changed"] += 1
             if not meta.get("tvg-country", "").strip() or not meta.get("tvg-language", "").strip():
                 counts["ambiguous_or_unknown"] += 1
             continue
