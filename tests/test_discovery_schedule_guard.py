@@ -13,6 +13,50 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
     def setUp(self):
         self.today = date(2026, 11, 7)
 
+    def test_epg_publication_requires_current_fingerprints_for_both_playlists(self):
+        import hashlib
+        import tempfile
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "reports").mkdir()
+            (root / "epg").mkdir()
+            iptv = b"#EXTM3U\\niptv"
+            international = b"#EXTM3U\\ninternational"
+            (root / "IPTV-Playlist.m3u").write_bytes(iptv)
+            (root / "International-Playlist.m3u").write_bytes(international)
+            (root / "epg" / "epg.xml").write_text("<tv><channel id='x'/></tv>", encoding="utf-8")
+            report = "\\n".join([
+                "Generated: **2026-11-29T07:40:27+00:00**",
+                f"IPTV-Playlist.m3u SHA-256: **{hashlib.sha256(iptv).hexdigest()}**",
+                f"International-Playlist.m3u SHA-256: **{hashlib.sha256(international).hexdigest()}**",
+            ])
+            (root / "reports" / "epg-playlist-audit.md").write_text(report, encoding="utf-8")
+            (root / "reports" / "epg-publish-freshness.md").write_text(
+                "Checked: **2026-11-29T07:40:27+00:00**\\nStatus: **PASS**", encoding="utf-8"
+            )
+            self.assertTrue(guard.epg_publication_matches_inputs(root, date(2026, 11, 29)))
+            (root / "International-Playlist.m3u").write_bytes(international + b"\\nchanged")
+            self.assertFalse(guard.epg_publication_matches_inputs(root, date(2026, 11, 29)))
+
+    def test_epg_publication_requires_same_bangladesh_date_and_pass_status(self):
+        import hashlib
+        import tempfile
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "reports").mkdir(); (root / "epg").mkdir()
+            for filename in ("IPTV-Playlist.m3u", "International-Playlist.m3u"):
+                data = b"#EXTM3U"
+                (root / filename).write_bytes(data)
+            hashes = [hashlib.sha256(b"#EXTM3U").hexdigest()] * 2
+            (root / "epg" / "epg.xml").write_text("<tv/>", encoding="utf-8")
+            (root / "reports" / "epg-playlist-audit.md").write_text(
+                f"Generated: **2026-11-28T07:40:27+00:00**\\nIPTV-Playlist.m3u SHA-256: **{hashes[0]}**\\nInternational-Playlist.m3u SHA-256: **{hashes[1]}**",
+                encoding="utf-8"
+            )
+            (root / "reports" / "epg-publish-freshness.md").write_text(
+                "Checked: **2026-11-29T07:40:27+00:00**\\nStatus: **FAIL**", encoding="utf-8"
+            )
+            self.assertFalse(guard.epg_publication_matches_inputs(root, date(2026, 11, 29)))
     def test_workflow_run_listing_is_limited_to_the_bangladesh_date_window(self):
         client = guard.GitHubActions("owner/repo", "token")
         calls = []
