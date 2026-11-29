@@ -288,9 +288,13 @@ def classify(a, name, group, country, promote_backup=False):
 
     # Existing alternates remain Backup unless the dedicated orphan-promotion pass
     # has proved that no primary identity exists.
-    if (group_key in BACKUP_GROUPS or group_key == "not playing") and not promote_backup:
+    if group_key == "not playing":
+        return "Review", infer_kind(name, group, a), None
+    if group_key in {"backup", "backups"} and not promote_backup:
+        target, reason, code = discovery.discovery_eligibility(a, name)
+        if target is None:
+            return "Review", infer_kind(name, group, a), None
         return "Backup", infer_kind(name, group, a), None
-
     if country == "BD" or group == "Bangladesh":
         return "Bangladesh", infer_kind(name, group, a), None
     if country == "PK" or group == "Pakistani":
@@ -469,6 +473,10 @@ def main():
     adult_orphans_restored = 0
     for row in backup_rows:
         original_group = str(row["original_group"] or "").strip().casefold()
+        if row["group"] == "Review":
+            unresolved_orphans_retained += 1
+            remaining_backup_rows.append(row)
+            continue
         if row.get("was_review") or row["group"] in {"New Backup", "New Backups"}:
             remaining_backup_rows.append(row)
             continue
