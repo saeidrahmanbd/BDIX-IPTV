@@ -204,6 +204,39 @@ def same_epg_input_revision(previous_run: dict[str, Any], current_run: dict[str,
     return not previous_sha or not current_sha or previous_sha == current_sha
 
 
+def epg_publication_matches_inputs(root: str | Path = ".", target_date: date | None = None) -> bool:
+    """Return true only when today's published guide reports match both current M3Us."""
+    root = Path(root)
+    audit_path = root / "reports" / "epg-playlist-audit.md"
+    freshness_path = root / "reports" / "epg-publish-freshness.md"
+    guide_path = root / "epg" / "epg.xml"
+    try:
+        audit = audit_path.read_text(encoding="utf-8")
+        freshness = freshness_path.read_text(encoding="utf-8")
+        if not guide_path.is_file() or guide_path.stat().st_size <= 0:
+            return False
+        if "Status: **PASS**" not in freshness:
+            return False
+        generated = re.search(r"Generated: \*\*(.+?)\*\*", audit)
+        checked = re.search(r"Checked: \*\*(.+?)\*\*", freshness)
+        if not generated or not checked:
+            return False
+        if target_date is not None:
+            if bangladesh_date(generated.group(1)) != target_date or bangladesh_date(checked.group(1)) != target_date:
+                return False
+        for filename in ("IPTV-Playlist.m3u", "International-Playlist.m3u"):
+            pattern = re.escape(filename) + r" SHA-256: \*\*([0-9a-f]{64})\*\*"
+            match = re.search(pattern, audit, re.I)
+            source = root / filename
+            if not match or not source.is_file():
+                return False
+            actual = hashlib.sha256(source.read_bytes()).hexdigest()
+            if actual.casefold() != match.group(1).casefold():
+                return False
+    except (OSError, UnicodeError, ValueError):
+        return False
+    return True
+
 def watchdog_run_blocks_retry(
     run: dict[str, Any],
     client=None,
