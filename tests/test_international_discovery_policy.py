@@ -747,5 +747,16 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
         self.assertIsNone(target)
         self.assertTrue(reason)
 
+    def test_ambiguous_international_identities_are_held_in_review(self):
+        cases = [
+            ("Persiana Vibe", "PersianaVibe.fr@HD", "France", "FR"),
+            ("DanceTV Algorhythm", "DanceTVAlgorhythm.ee@SD", "Estonia", "EE"),
+        ]
+        for name, ident, group, country in cases:
+            attrs = {"tvg-id": ident, "channel-id": ident, "tvg-country": country, "group-title": group}
+            with self.subTest(name=name):
+                target, _, _ = reorg.classify(attrs, name, group, country)
+                self.assertEqual(target, "Review")
+
 if __name__ == "__main__":
     unittest.main()
