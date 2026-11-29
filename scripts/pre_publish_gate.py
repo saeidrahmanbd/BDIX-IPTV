@@ -70,6 +70,28 @@ def logo_audit(entries):
         if group not in EXCLUDE and filename.startswith("generated-fallback-"): bad.append((name,group,filename))
         elif is_blocked_logo_basename(filename): bad.append((name,group,filename))
     return missing,review_missing,external,bad
+def primary_identity_conflict_delta(current, baseline):
+    """Block new primary-ID collisions while preserving pre-existing owner debt.
+
+    Compare exact group/URL ownership so evidence-backed name metadata repairs
+    do not create false positives.
+    """
+    def index(entries):
+        result = defaultdict(set)
+        for _, metadata, url in entries:
+            if metadata.get("group-title", "").strip() in EXCLUDE:
+                continue
+            ids = {metadata.get("tvg-id", ""), metadata.get("channel-id", "")} - {""}
+            for value in ids:
+                result[value.strip().casefold()].add((metadata.get("group-title", "").strip(), stream_url_key(url)))
+        return result
+    current_index = index(current)
+    baseline_index = index(baseline)
+    duplicates = {key: rows for key, rows in current_index.items() if len(rows) > 1}
+    new = {key: rows for key, rows in duplicates.items() if baseline_index.get(key) != rows}
+    preserved = {key: rows for key, rows in duplicates.items() if baseline_index.get(key) == rows}
+    return new, preserved, duplicates
+
 def review_state(entries):
     out={}
     for info,a,u in entries:
@@ -151,6 +173,7 @@ def main():
         for cid in {value.strip().casefold() for value in (a.get("tvg-id",""),a.get("channel-id","")) if value.strip()}:
             primary_identity[cid].append((a.get("tvg-name",""),a.get("group-title",""),u))
     duplicate_primary=[k for k,v in primary_identity.items() if len(v)>1]
+    new_duplicate_primary, preexisting_duplicate_primary, _ = primary_identity_conflict_delta(current, old)
     primary_ids={identity_key(value) for value in primary_identity}
     orphan_backups=[]
     incomplete_metadata=[]
