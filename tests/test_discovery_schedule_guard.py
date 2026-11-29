@@ -696,7 +696,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 }],
             }],
         }
-with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
             self.assertTrue(guard.watchdog_run_blocks_retry(
                 scheduled, workflow_file="epg-refresh.yml"
             ))
@@ -713,7 +713,7 @@ with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
                 }],
             }],
         }
-with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
             self.assertTrue(guard.watchdog_run_blocks_retry(
                 recovery, workflow_file="epg-refresh.yml"
             ))
@@ -918,7 +918,7 @@ with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
             "id": 163, "event": "workflow_run", "status": "in_progress", "conclusion": None,
             "created_at": "2026-11-07T01:00:00Z",
         }
-with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
             self.assertFalse(guard.should_current_run_execute(
                 [completed_refresh, later_run], 163, self.today,
                 event="workflow_run", workflow_file="epg-refresh.yml",
@@ -940,6 +940,7 @@ with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
             "id": 161, "event": "push", "status": "in_progress", "conclusion": None,
             "created_at": "2026-11-07T01:00:00Z",
         }
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
         self.assertFalse(guard.should_current_run_execute(
             [scheduled_run, later_push], 161, self.today,
             event="push", workflow_file="epg-refresh.yml",
@@ -954,7 +955,7 @@ with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
         }
         current = {"id": 157, "status": "in_progress", "conclusion": None,
                    "created_at": "2026-11-07T00:20:00Z"}
-with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
             self.assertFalse(guard.should_current_run_execute(
                 [previous, current], 157, self.today, event="workflow_run", workflow_file="epg-refresh.yml"
             ))
@@ -986,7 +987,7 @@ with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
             "id": 167, "event": "workflow_run", "status": "in_progress", "conclusion": None,
             "created_at": "2026-11-07T01:00:00Z", "head_sha": "same-main-sha",
         }
-with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
             self.assertFalse(guard.should_current_run_execute(
                 [previous, current], 167, self.today, event="workflow_run", workflow_file="epg-refresh.yml"
             ))
@@ -1278,7 +1279,7 @@ with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
                 dispatched.append(workflow_file)
 
         self.assertEqual(self._run_watchdog(MostlyDone), 0)
-with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
             self.assertNotIn("epg-refresh.yml", dispatched)
             self.assertEqual(len(dispatched), 5)
 
@@ -1297,7 +1298,7 @@ with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
                 }],
             }],
         }
-with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
             self.assertTrue(guard.watchdog_run_blocks_retry(
                 on_time, workflow_file="epg-refresh.yml"
             ))
