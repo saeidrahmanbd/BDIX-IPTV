@@ -96,7 +96,10 @@ TV_LOGO_REPO = "https://github.com/tv-logo/tv-logos"
 # accepts explicit logo-marked <img> elements; OG images are allowed only for
 # station profile pages where they are commonly the station avatar.
 DIRECT_PAGE_HINTS = {
-    "Persiana Vibe": ("https://persiantelebox.com/live/persiana-vibe", False),
+    "Persiana Vibe": ("https://www.persianagroup.tv/", False),
+    "Tarab": ("https://shahid.mbc.net/en/livestream/Tarab/livechannel-49922763510387", True),
+    "Al Sunnah TV": ("https://www.youtube.com/channel/UCROKYPep-UuODNwyipe6JMw", True),
+    "Chikitoonz": ("https://www.youtube.com/channel/UCdOt67on3VKOqffSpBV1mfQ", True),
     "Rádio Temas de Novelas": ("https://www.radiotemasdenovelas.com/", True),
     "MAX TV": ("https://maxmusicmedia.com/live/", True),
     "Konul Music TV": ("https://www.archytele.com/live/azerbaijan/konul-music-tv", True),
@@ -193,6 +196,14 @@ DIRECT_LOGO_HINTS = {
         "page": "https://www.dancetv.net/tech-house/",
         "source": "Official DanceTV channel artwork URL, corroborated by the broadcaster's public stream listing",
         "license": "Official channel artwork; broadcaster retains rights",
+        "license_url": "",
+    },
+    "Sky Sport LaLiga": {
+        "url": "https://www.tvchannellists.com/wiki/images/3/30/Sky_Sports_LaLiga.svg",
+        "format": "SVG",
+        "page": "https://www.tvchannellists.com/wiki/Sky_Sports_LaLiga",
+        "source": "Exact channel-specific SVG asset published by TV Channel Lists",
+        "license": "Source attribution only; Sky branding rights remain with the broadcaster",
         "license_url": "",
     },
     "Persiana Folk": {
