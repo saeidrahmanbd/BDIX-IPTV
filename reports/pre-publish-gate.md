@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-11-29T16:24:37+00:00**
-Source playlist SHA-256: **2d4124e05bac455471c3a02e060a6f481ccfb5f5b6422dd21dc4aa204642a4ca**
+Generated: **2026-11-29T18:16:30+00:00**
+Source playlist SHA-256: **bd9c49322042981dfe7dbb662d593d19e9bdb359eebf5e587b4e925358b6e3e9**
 
 Status: **PASS**
 
-- Current entries: **1379**
+- Current entries: **1380**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,10 +27,10 @@ Status: **PASS**
 - Orphan Backup entries: **0**
 - Active rows with incomplete required metadata: **56**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **0**
-- Raw resolution/geoblock name tags: **0**
+- Entries missing tvg-language: **1**
+- Raw resolution/geoblock name tags: **1**
 - Missing logos in active groups: **2**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **1**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
@@ -58,14 +58,16 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 ## Warnings / Manual Review
 
 - active entries with incomplete identity/country/logo metadata: 56
+- entries missing tvg-language: 1
 - same-ID metadata name conflicts: 1
+- raw resolution/geoblock tags in channel names: 1
 - missing logos: 2
 
 ## Review-queue logo gaps
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-None.
+- **ATN Music (360p)**
 
 ## Metadata conflicts
 
@@ -73,7 +75,7 @@ None.
 
 ## Raw name tags
 
-None.
+- **ATN Music (360p)** — New Channels
 
 ## Queue validation
 

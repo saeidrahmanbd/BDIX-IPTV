@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T16:25:21+00:00",
+  "generated": "2026-11-29T18:17:36+00:00",
   "channels": {
     "019de785-3a5f-738e-b2e2-f6110c5e8c09": {
       "names": [
@@ -685,6 +685,20 @@
       "streams": 3,
       "primary": 1,
       "backup": 2
+    },
+    "atnmusic": {
+      "names": [
+        "ATN Music (360p)"
+      ],
+      "ids": [
+        "atnmusic.bd@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "atnnews": {
       "names": [
