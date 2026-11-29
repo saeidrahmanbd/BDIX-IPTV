@@ -27,6 +27,11 @@ class DiscoveryReportOrderTests(unittest.TestCase):
         self.assertLess(discovery, probe)
         self.assertLess(probe, final_validation)
         self.assertLess(final_validation, commit)
+        protection_snapshot = position("python scripts/protect_main_playlist.py snapshot")
+        protection_verify = position("python scripts/protect_main_playlist.py verify")
+        self.assertLess(snapshot, protection_snapshot)
+        self.assertLess(final_validation, protection_verify)
+        self.assertLess(protection_verify, commit)
 
         # Discovery must never call whole-playlist repair/sort steps.
         for forbidden in (
