@@ -285,7 +285,6 @@ def classify(a, name, group, country, promote_backup=False):
             "documentary wildlife": "Documentary & Wildlife",
             "religious": "Religious", "religion": "Religious",
             "faith": "Religious", "devotional": "Religious",
-            "fashion tv": "Fashion TV",
         }
         if explicit_group in curated_genres:
             return curated_genres[explicit_group], None, None
