@@ -519,8 +519,10 @@ def main():
    # Health review rows are owned by the stream checker; discovery must not reclassify them.
    normalized.append(b)
    continue
-  elif not is_new and FASHION_RE.search(name) and old_key not in {"backup","backups","new backup","new backups"}:
-   group="Fashion TV"
+   elif not is_new and FASHION_RE.search(name) and old_key not in {"backup","backups","new backup","new backups"}:
+    target,reason,code=discovery_eligibility(a,name,allow_legacy_group=True)
+    group=target or "Review"
+    migrated.append((name,old,group))
   elif old_key in {"new backup","new backups"} and not is_new:
    policy_a=dict(a); policy_a["group-title"]="New Backups"
    base,reason,policy_code,genre=queue_policy(policy_a,name)
