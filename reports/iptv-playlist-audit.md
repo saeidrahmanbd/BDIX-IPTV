@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-11-30T10:38:07.977250+00:00**
-Source playlist SHA-256: **353ddc95b001682eaca4e08c86c8ea9ba3a496cea695d2561c66661a9c31995c**
+Generated: **2026-11-30T10:51:38.384766+00:00**
+Source playlist SHA-256: **b744cb36b4b29b31f2368407898f6bb8039e793d34d1ffe7890113c4d5048c6c**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -24,15 +24,15 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Logo references checked: **1922**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **22**
-- Primary channel-number collisions: **0**
+- Primary channel-number collisions: **1**
 - Primary channel-number sequence issues (review only): **253**
 - Primary entries missing channel numbers: **0**
 - Primary entries missing tvg-country: **124**
-- Primary entries missing tvg-language: **303**
+- Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
-- Category block-order issues: **1**
+- Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **7**
+- Alphabetical ordering issues: **1**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **14**
@@ -43,19 +43,14 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 
 Missing country/language values are informational, not a reason to delete, reclassify, or block otherwise valid channel entries. Only trusted exact-ID source metadata should be used to fill these fields.
 - Active primary entries missing tvg-country: **124**
-- Active primary entries missing tvg-language: **303**
+- Active primary entries missing tvg-language: **0**
 
 | Group | Missing tvg-country | Missing tvg-language |
 |---|---:|---:|
-| Bangladesh | 0 | 1 |
-| Documentary & Wildlife | 2 | 1 |
-| Indian Entertainment | 0 | 6 |
-| Indian Movies | 0 | 5 |
-| Indian Music | 0 | 8 |
-| International | 59 | 161 |
-| Kids | 0 | 2 |
-| Religious | 4 | 23 |
-| Sports | 59 | 96 |
+| Documentary & Wildlife | 2 | 0 |
+| International | 59 | 0 |
+| Religious | 4 | 0 |
+| Sports | 59 | 0 |
 
 ## Review Queue Country Verification
 
@@ -839,7 +834,7 @@ No same-ID label variants found across groups.
 - Maasranga TV — Backup — http://103.118.76.228/MAASRANGA-TVtest/index.m3u8
 - Maasranga TV — Backup — https://tvsen5.aynaott.com/tK2BNvT68fHZ/tracks-v1a1/mono.ts.m3u8
 ### madanichannelbangla.bd@sd (2 streams)
-- Madani Channel Bangla — Backup — https://tvsen7.aynaott.com/MadaniTV/index.m3u8
+- Madani Channel Bangla — Religious — https://tvsen7.aynaott.com/MadaniTV/index.m3u8
 - Madani Channel Bangla — Review — https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
 ### mahaamax.in (3 streams)
 - Mahaa Max — Indian Entertainment — https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8
@@ -1436,7 +1431,7 @@ These are review suggestions only. The audit does not merge identities, change c
 
 ## Primary Channel-Number Collisions
 
-None.
+- **1152** — Madani Channel Bangla, ACE TV Sports
 
 ## Primary Channel-Number Sequence (Review Only)
 
@@ -1497,14 +1492,8 @@ None.
 
 ## Ordering
 
-- category block **Review** — out of canonical block order
-- **Bangladesh** — **5 — ATN News** appears after **846 — ATN Music**
-- **Bangladesh** — **8 — Bangla Vision** appears after **872 — Bangla TV HD**
-- **Bangladesh** — **31 — Doyel TV** appears after **36 — Deshi TV Bangla**
-- **Bangladesh** — **41 — Jago News 24** appears after **888 — JA TV**
-- **Bangladesh** — **52 — News 24** appears after **889 — News 21 Bangla TV**
-- **Bangladesh** — **54 — NRB TV** appears after **890 — NK TV Bangla**
-- **Bangladesh** — **64 — TBN 24 USA** appears after **891 — SRK TV**
+Category block order: OK.
+- **Bangladesh** — **Channel 9** appears after **Channel 52**
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
 
 ## Suspicious URLs

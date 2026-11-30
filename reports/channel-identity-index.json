@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T10:39:25+00:00",
+  "generated": "2026-11-30T10:52:36+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -9841,12 +9841,12 @@
         "madanichannelbangla.bd@sd"
       ],
       "groups": [
-        "Backup",
+        "Religious",
         "Review"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "madanitv": {
       "names": [
