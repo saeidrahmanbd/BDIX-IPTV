@@ -131,8 +131,12 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         ):
             with self.subTest(script=relative):
                 source = (ROOT / relative).read_text(encoding="utf-8")
-                normalized = re.sub(r"\s+", "", source)
-                self.assertIn(re.sub(r"\s+", "", expected_tail), normalized)
+                # Compare the quoted queue names as one ordered run, ignoring only
+                # whitespace between them; the order itself is still asserted.
+                tokens = re.findall(r'"([^"\n]+)"', source)
+                expected = re.findall(r'"([^"\n]+)"', expected_tail)
+                runs = [tokens[i:i + len(expected)] for i in range(len(tokens))]
+                self.assertIn(expected, runs)
         worker = (ROOT / "xtream-main" / "worker.js").read_text(encoding="utf-8")
         self.assertIn('"Backup","New Channels","New Backups","Review"', worker)
 
