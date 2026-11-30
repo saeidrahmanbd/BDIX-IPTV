@@ -2155,7 +2155,7 @@ https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 http://190.93.224.42/LIGA-1-MAX/index.m3u8
 #EXTINF:-1 tvg-id="LacrosseTV.us@SD" tvg-name="Lacrosse TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/lacrosse-tv-e4d354c47d664a100c3b.png" tvg-chno="1209" channel-id="LacrosseTV.us@SD" tvg-country="US" tvg-language="und" group-title="Sports",Lacrosse TV
 https://a-cdn.klowdtv.com/live2/lsn_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="Lucha Plus" tvg-name="Lucha Plus" tvg-chno="1210" channel-id="Lucha Plus" tvg-language="spa" group-title="Sports" tvg-country="MX",Lucha Plus
+#EXTINF:-1 tvg-id="Lucha Plus" tvg-name="Lucha Plus" tvg-chno="1210" channel-id="Lucha Plus" tvg-language="spa" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/lucha-plus-8dbf904a2fe9f009930b.png" group-title="Sports" tvg-country="MX",Lucha Plus
 https://amg17334-amg17334c1-freelivesports-emea-7386.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17334-luchalibrefast-luchalibre-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-id="MSports.pk@SD" tvg-name="M Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/m-sports.png" tvg-chno="842" channel-id="MSports.pk@SD" tvg-country="PK" tvg-language="urd" group-title="Sports",M Sports
 https://cdn.rabta.stream/M-Sports/index.m3u8

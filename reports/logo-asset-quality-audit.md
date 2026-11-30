@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-11-30T15:57:07+00:00**
+Generated: **2026-11-30T16:31:28+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **f83c0e59270ac0d5f90b0b8390f1e441e3634a017e413a319fa67e8601c4dd59**
+- IPTV-Playlist.m3u SHA-256: **4a462ab169b3cfdf5678bd290a45dfe7c3299933e5231f173d13b38fa6d0c4f5**
 - International-Playlist.m3u SHA-256: **c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5**
 
 ## Summary
@@ -17,7 +17,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **155**
 - Exact-byte duplicate asset clusters: **777**
-- Playlist references whose asset stem differs from the normalized channel name: **1859**
+- Playlist references whose asset stem differs from the normalized channel name: **1858**
 - Unreferenced image assets immediately inside logos/: **965** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -1460,7 +1460,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Tennis+ | cctv-golf-and-tennis-68e8bff175.png | Sports |
 | IPTV-Playlist.m3u | TIGO SPORTS | tigo-sports-paraguay-35a2af98a0.png | Sports |
 | IPTV-Playlist.m3u | TNA Wrestling Channel | tna-wrestling-channel-e02269d8891745a0e422.png | Sports |
-| IPTV-Playlist.m3u | TNT Sport 1 | tnt-sports-1.png | Sports |
 | IPTV-Playlist.m3u | TNT Sports | tnt-sports-1.png | Sports |
 | IPTV-Playlist.m3u | TNT Sports Premium | tnt-sports-1.png | Sports |
 | IPTV-Playlist.m3u | Trace Sport Stars | trace-sport.png | Sports |

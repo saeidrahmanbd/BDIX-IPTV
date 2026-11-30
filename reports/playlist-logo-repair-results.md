@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-11-30 15:56 UTC**  
+Run time: **2026-11-30 16:31 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -9,7 +9,7 @@ Historical mapping index: loaded 336 historical name mappings
 
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 1919 | 0 | 57 | 2 | 0 | 0 | 0 | 0 | 59 |
+| IPTV-Playlist.m3u | 1919 | 1 | 56 | 2 | 0 | 0 | 0 | 0 | 58 |
 | International-Playlist.m3u | 3379 | 0 | 5 | 14 | 364 | 372 | 0 | 0 | 19 |
 
 ## Repair log
@@ -58,7 +58,7 @@ Historical mapping index: loaded 336 historical name mappings
 | IPTV-Playlist.m3u | 1962 | Cowboy TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 1984 | DSports 1 | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2100 | FrankenPlus | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 2158 | Lucha Plus | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 2158 | Lucha Plus | (missing) | lucha-plus-8dbf904a2fe9f009930b.png | [Broadcaster/station page](https://luchaplus.com/) | Logo image served on the broadcaster/station page | replaced |
 | IPTV-Playlist.m3u | 2204 | MVMT Culture | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2206 | Nascar | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2234 | Pickle TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |

@@ -9233,5 +9233,10 @@
     "status": "third_party_verified",
     "source_url": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/VelayatTV.ir.png",
     "notes": "Exact VelayatTV.ir logo reference in the public iptv-iran playlist; channel identity cross-checked against Velayat TV Network's official website Third-party source attribution only; original Velayat TV trademark and copyright rights remain with the broadcaster; no separate copyright licence asserted Source page: https://github.com/shayanline/iptv-iran/blob/main/playlists/iran.m3u"
+  },
+  "IPTV-Playlist.m3u|Lucha Plus|Lucha Plus|logos/lucha-plus-8dbf904a2fe9f009930b.png": {
+    "status": "third_party_verified",
+    "source_url": "https://luchaplus.com/wp-content/uploads/2025/03/Lucha-Plus-Aqui-Vive-ColorLogo-768x432.png",
+    "notes": "Broadcaster/station page Logo image served on the broadcaster/station page Source page: https://luchaplus.com/"
   }
 }

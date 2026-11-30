@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T15:57:19.602901+00:00",
+  "generated_at_utc": "2026-11-30T16:31:43.459137+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,19 +11,19 @@
     "International-Playlist.m3u": 3379
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "f83c0e59270ac0d5f90b0b8390f1e441e3634a017e413a319fa67e8601c4dd59",
+    "IPTV-Playlist.m3u": "4a462ab169b3cfdf5678bd290a45dfe7c3299933e5231f173d13b38fa6d0c4f5",
     "International-Playlist.m3u": "c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5"
   },
   "status_counts": {
-    "needs_review": 4176,
+    "needs_review": 4175,
     "generated_fallback": 2,
-    "third_party_verified": 1120
+    "third_party_verified": 1121
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
-      "needs_review": 1796,
+      "needs_review": 1795,
       "generated_fallback": 2,
-      "third_party_verified": 121
+      "third_party_verified": 122
     },
     "International-Playlist.m3u": {
       "needs_review": 2380,
@@ -14000,11 +14000,11 @@
       "channel_name": "Lucha Plus",
       "tvg_id": "Lucha Plus",
       "channel_id": "Lucha Plus",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/lucha-plus-8dbf904a2fe9f009930b.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://luchaplus.com/wp-content/uploads/2025/03/Lucha-Plus-Aqui-Vive-ColorLogo-768x432.png",
+      "reason": "Broadcaster/station page Logo image served on the broadcaster/station page Source page: https://luchaplus.com/",
       "registry_conflict": ""
     },
     {
@@ -15557,7 +15557,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2398,
-      "channel_name": "TNT Sport 1",
+      "channel_name": "TNT Sports 1",
       "tvg_id": "019de785-3a0f-7a8d-aa40-1bc1d60c9817",
       "channel_id": "019de785-3a0f-7a8d-aa40-1bc1d60c9817",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tnt-sports-1.png",
