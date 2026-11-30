@@ -18,3 +18,5 @@ custom.eurosport2,Eurosport2.fr,"Exact generic Eurosport 2 feed; official Eurosp
 PopstarTV,PopstarTV.us,"Exact Popstar! TV brand; IPTV-org catalogue identifies US; official Apple App Store listing identifies Associated Entertainment Releasing, Inc. as developer and describes the 24/7 channel"
 custom.vevoretro,VevoPop.us,"Vevo Retro is an official Vevo genre feed; Vevo LLC is US-based and brand origin is US; the same canonical Vevo country mapping is used for its genre channels"
 custom.vevoschlagerpop,VevoPop.us,"Vevo Schlager Pop is an official Vevo genre feed; Vevo LLC is US-based and brand origin is US; the same canonical Vevo country mapping is used for its genre channels"
+custom.hbosur2,HBO.us,"HBO Sur² is a regional HBO feed; policy uses the US origin of the HBO brand rather than Latin American distribution territory"
+TheGrahamNortonShow.intl,TheGrahamNortonShow.uk,"Exact Graham Norton Show channel identity; IPTV-org catalogue identifies the programme channel under UK and ITV Studios; the show is a UK production"
