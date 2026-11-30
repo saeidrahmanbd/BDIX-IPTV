@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Validate International playlist structure, attribution, categories and local logo paths."""
 from collections import Counter
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 import argparse
 from urllib.parse import unquote, urlsplit
 import json
@@ -15,13 +17,20 @@ ATTR_RE = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 FIXED = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani"]
 TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "New Channels", "New Backups", "Backup"]
 FORBIDDEN = {"international movies", "international music", "backups", "not playing", "test"}
-ATTRIBUTION = [
-    "#=================================",
-    "# Developed by: SAEID RAHMAN",
-    "# Facebook: https://www.facebook.com/saeid.rahman.sr",
-    "# Email: saeidrahman.mkt@gmail.com",
-    "#=================================",
-]
+BD_TZ = ZoneInfo("Asia/Dhaka")
+
+
+def expected_attribution():
+    updated = datetime.now(BD_TZ).strftime("%d-%m-%Y")
+    return [
+        "#=================================",
+        "# Playlist Name: International-Playlist",
+        "# Developed by: SAEID RAHMAN",
+        "# Facebook: https://www.facebook.com/saeid.rahman.sr",
+        "# Email: saeidrahman.mkt@gmail.com",
+        f"# Last Updated: {updated} (BD Time)",
+        "#=================================",
+    ]
 
 
 def attrs(line):
@@ -133,9 +142,10 @@ def main(argv=None):
     lines = PLAYLIST.read_text(encoding="utf-8-sig").replace("\r", "").splitlines()
     if not lines or not lines[0].startswith("#EXTM3U"):
         raise SystemExit("Missing #EXTM3U as the first line.")
-    if lines[1:1 + len(ATTRIBUTION)] != ATTRIBUTION:
-        raise SystemExit("Required attribution block is missing or not immediately after #EXTM3U.")
-    if sum(line == ATTRIBUTION[1] for line in lines) != 1:
+    attribution = expected_attribution()
+    if lines[1:1 + len(attribution)] != attribution:
+        raise SystemExit("Required dated International-Playlist attribution block is missing or not immediately after #EXTM3U.")
+    if sum(line == attribution[1] for line in lines) != 1:
         raise SystemExit("Attribution block must appear exactly once.")
 
     registries = [line for line in lines if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")]
