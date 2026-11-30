@@ -1,14 +1,14 @@
 # International Channel Discovery
 
-- Last scan: 2026-11-30T00:18:07+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-01T05:38:39+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
-- Source records parsed: 12245
-- Existing playlist records: 3383
+- Source records parsed: 12265
+- Existing playlist records: 3379
 - Existing logo references localized/repaired: 0
 - Existing logo references removed because no safe local asset was available: 0
-- Exact source URLs already in playlist: 2234
+- Exact source URLs already in playlist: 2230
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 224
+- New eligible source records after URL/policy filtering: 231
 - Adult channels discovered directly into Adult: 0
 - Country threshold: 5 unique primary identities for every country except Bangladesh and India, including Pakistan.
 - Bangladesh and Pakistan accept all genres. India excludes News, all Religious, Educational/Knowledge, Business/Finance and Farming while allowing Kids and Sports. Other countries are Movies/Music only. Protected Adult entries remain in Adult; unknown or ineligible identities are quarantined in Review.
@@ -18,7 +18,7 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - The workflow probes newly discovered and queued stream URLs; inconclusive candidates remain in review queues for manual checking, and only definitively dead streams are removed.
 - New Channels staged for manual review: 50
 - New Backups staged for manual review: 7
-- Category migrations: 0
+- Category migrations: 4
 - Existing discovery-queue entries removed: 0
 
 ## New primary channels
@@ -26,9 +26,13 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - **HarPal Geo (360p)** — New Channels — PK — https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
 - **City Channel HD (1080p)** — New Channels — IN — https://live.skystream.in/live/citytv2924/index.m3u8
 - **Kasargod Vision (576p)** — New Channels — IN — https://live.skystream.in/live/kasaragodvsn/index.m3u8
+- **Malabar Channel Live (720p)** — New Channels — IN — http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
+- **Nattuvartha (1080p)** — New Channels — IN — https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
 - **NM Media Channel HD (1080p)** — New Channels — IN — https://live.skystream.in/live/newmedia2924/index.m3u8
 - **Green TV (1080p)** — New Channels — BD — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
+- **AMC (United States) (1080p) [Geo-blocked]** — New Channels — US — http://41.205.93.154/AMC/index.m3u8
 - **AMC Latin America (1080p)** — New Channels — US — http://15.204.246.24:8080/AMCHD/index.m3u8
+- **Az Cinema (1080p)** — New Channels — MX — http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 - **Film & Arts (1080p)** — New Channels — AR — http://15.204.246.24:8080/FilmArtsHD/index.m3u8
 - **FilmUA Live** — New Channels — UA — https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
 - **HomePlus** — New Channels — IR — https://homeplushls.wns.live/hls/stream.m3u8
@@ -41,6 +45,7 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - **Pluto TV Notti di Sangue** — New Channels — DE — https://jmp2.uk/plu-6911c92b4316999535eb1e08.m3u8
 - **Pluto TV Notti di Terrore** — New Channels — DE — https://jmp2.uk/plu-6911c8dd8caba6f046c5c5d5.m3u8
 - **Pluto TV Weihnachten im Sommer** — New Channels — DE — https://jmp2.uk/plu-642ad072283aa4000806148c.m3u8
+- **Primired (1080p) [Not 24/7]** — New Channels — AR — https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 - **Rakuten TV Action Movies (1080p)** — New Channels — ES — https://a9c57ec7ec5e4b7daeacc6316a0bb404.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6069/master.m3u8
 - **Rakuten TV Action Movies Finland (1080p)** — New Channels — ES — https://bca5a421a70c46ad911efd0a4767c4bf.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6075/master.m3u8
 - **Rakuten TV Action Movies Germany (1080p)** — New Channels — ES — https://284824cf70404fdfb6ddf9349009c710.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6066/master.m3u8
@@ -68,11 +73,6 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - **Rakuten TV Top Movies Italy (1080p)** — New Channels — ES — https://d4a4999341764c67a67e9ec9eb3790ab.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5984/master.m3u8
 - **Summer of Movies** — New Channels — US — https://jmp2.uk/plu-6654adb1f99922000854388c.m3u8
 - **TVS Film Noir Network (720p)** — New Channels — US — https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
-- **Viasat Kino (Ukraine) Romania** — New Channels — UA — https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8
-- **4 Fun TV** — New Channels — PL — https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8
-- **7 RadioVisione (720p)** — New Channels — IT — https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
-- **Andina RTV (720p)** — New Channels — PE — https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8
-- **ATN Music (360p)** — New Channels — BD — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
 
 ## Adult channels added directly to Adult
 
@@ -89,6 +89,10 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 
 ## Country Migrations
 
+- **Fashion TV**: `Fashion TV` → `Review`
+- **Fashion TV**: `Fashion TV` → `Review`
+- **FashionTV Paris L'Original**: `Fashion TV` → `Review`
+- **FashionTV Paris L'Original**: `Fashion TV` → `Review`
 
 ## Existing discovery-queue entries removed
 
@@ -104,41 +108,40 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - general entertainment is not a dedicated Movie/Music channel: 70
 - known Indian prohibited brand/category is prohibited: 20
 - non-real/test channel: 1
-- only Movies/Music are eligible outside Bangladesh, India and Pakistan: 2194
+- only Movies/Music are eligible outside Bangladesh, India and Pakistan: 2201
 - permanently banned channel: 13
-- source category is not Movies or Music: 6526
+- source category is not Movies or Music: 6536
 - test/VOD/non-TV name: 301
 - unsafe or tokenized URL: 193
 
 ## Stream verification
 
-- Run timestamp: 2026-11-30T00:18:16+06:00
+- Run timestamp: 2026-12-01T05:39:03+06:00
 - Mode: international
-- New entries and discovery queues probed: 153
-- Verified live media responses: 88
-- Verified new primary channels retained in New Channels: 64
-- Verified alternate streams retained in New Backups: 24
-- Inconclusive candidates retained for manual review: 8
-- Unverified backup streams moved to Review: 0
-- Definitively dead new candidates removed: 57
+- New entries and discovery queues probed: 147
+- Verified live media responses: 71
+- Verified new primary channels retained in New Channels: 42
+- Verified alternate streams retained in New Backups: 29
+- Inconclusive candidates retained for manual review: 10
+- Unverified backup streams moved to Review: 12
+- Definitively dead new candidates removed: 54
 - Duplicate newly discovered stream entries removed: 0
 - Country-group rows consolidated after stream probing: 0
 - Logo references localized to authentic repository assets: 0
-- Candidates retained without authentic local logos (no placeholder used): 1
+- Candidates retained without authentic local logos (no placeholder used): 4
 
 ### Stream probe details
-- Removed newly discovered 4 Fun TV from New Channels — HTTP 404.
-- Removed newly discovered 7 RadioVisione (720p) from New Channels — HTTP 404.
+- Removed newly discovered AMC (United States) (1080p) [Geo-blocked] from New Channels — HTTP 404.
 - Removed newly discovered AMC Latin America (1080p) from New Channels — HTTP 404.
-- Removed newly discovered Andina RTV (720p) from New Channels — HTTP 404.
-- Removed newly discovered ATN Music (360p) from New Channels — HTTP 404.
+- Removed newly discovered Az Cinema (1080p) from New Channels — HTTP 404.
+- Retained Box Hits in New Channels for manual review — stream probe was inconclusive (response did not clearly identify a live media stream).
 - Retained BRIDGE RNB [ ] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
 - Retained BRIDGE Soul [ ] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
 - Retained BRIDGE Symphony [ ] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
 - Retained BRIDGE Vostok [ ] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
-- Retained CCTV Kunnamkulam (720p) in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: URLError).
+- Retained CCTV Kunnamkulam in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: URLError).
 - Retained CinemaWorld Vietnam in New Channels for manual review — stream probe was inconclusive (response did not clearly identify a live media stream).
-- Removed newly discovered City Channel HD (1080p) from New Channels — HTTP 404.
+- Kept City Channel HD (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered Film & Arts (1080p) from New Channels — HTTP 404.
 - Removed newly discovered FilmUA Live from New Channels — HTTP 404.
 - Removed newly discovered Green TV (1080p) from New Channels — HTTP 404.
@@ -146,8 +149,12 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - Removed newly discovered HomePlus from New Channels — HTTP 404.
 - Removed newly discovered ICC plus (1080p) from New Channels — HTTP 404.
 - Removed newly discovered Kasargod Vision (576p) from New Channels — HTTP 404.
+- Retained Kinopremyera in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: URLError).
+- Kept Malabar Channel Live (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered More TV Sci-fi from New Channels — HTTP 404.
 - Removed newly discovered Mosfilm Gold Collection (576p) from New Channels — HTTP 404.
+- Retained Nashe Lubimoe Kino in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: URLError).
+- Kept Nattuvartha (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered NM Media Channel HD (1080p) from New Channels — HTTP 404.
 - Removed newly discovered Patriot (720p) from New Channels — HTTP 404.
 - Removed newly discovered Pluto TV Ferne Galaxien from New Channels — HTTP 404.
@@ -155,8 +162,7 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - Removed newly discovered Pluto TV Notti di Sangue from New Channels — HTTP 404.
 - Removed newly discovered Pluto TV Notti di Terrore from New Channels — HTTP 404.
 - Removed newly discovered Pluto TV Weihnachten im Sommer from New Channels — HTTP 404.
-- Kept Powran Media (720p) [Not 24/7] in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Q TV (576p) in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: RemoteDisconnected).
+- Kept Primired (1080p) [Not 24/7] in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered Rakuten TV Action Movies (1080p) from New Channels — HTTP 404.
 - Removed newly discovered Rakuten TV Action Movies Finland (1080p) from New Channels — HTTP 404.
 - Removed newly discovered Rakuten TV Action Movies Germany (1080p) from New Channels — HTTP 404.
@@ -182,27 +188,48 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - Removed newly discovered Rakuten TV Top Movies Finland (1080p) from New Channels — HTTP 404.
 - Removed newly discovered Rakuten TV Top Movies Germany (1080p) from New Channels — HTTP 404.
 - Removed newly discovered Rakuten TV Top Movies Italy (1080p) from New Channels — HTTP 404.
-- Retained Sony Pal (576p) in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: RemoteDisconnected).
+- Retained Shot TV in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: URLError).
 - Removed newly discovered Summer of Movies from New Channels — HTTP 404.
 - Removed newly discovered TVS Film Noir Network (720p) from New Channels — HTTP success returned an HTML/error page, not a TV stream.
-- Removed newly discovered Viasat Kino (Ukraine) Romania from New Channels — HTTP success returned an HTML/error page, not a TV stream.
 - Removed newly discovered 8XM from New Backups — HTTP 404.
+- Moved unverified alternate stream A1 from New Backups to Review — probe was inconclusive (connection could not be confirmed: URLError).
 - Removed newly discovered Boishakhi TV from New Backups — HTTP 404.
 - Removed newly discovered Colors Bangla from New Backups — HTTP 404.
 - Removed newly discovered DD Manipur from New Backups — HTTP 404.
 - Removed newly discovered DD Nagaland from New Backups — HTTP 404.
 - Removed newly discovered DD Tripura from New Backups — HTTP 404.
+- Moved unverified alternate stream FON Music from New Backups to Review — probe was inconclusive (connection could not be confirmed: URLError).
+- Removed newly discovered HBO Asia SD [ ] from New Backups — HTTP 404.
+- Moved unverified alternate stream Kineko from New Backups to Review — probe was inconclusive (connection could not be confirmed: URLError).
+- Moved unverified alternate stream Kinomix from New Backups to Review — probe was inconclusive (connection could not be confirmed: URLError).
+- Moved unverified alternate stream Kinosemja from New Backups to Review — probe was inconclusive (connection could not be confirmed: URLError).
+- Moved unverified alternate stream Kinoseriya from New Backups to Review — probe was inconclusive (connection could not be confirmed: URLError).
+- Moved unverified alternate stream Kinouzhas from New Backups to Review — probe was inconclusive (connection could not be confirmed: URLError).
+- Moved unverified alternate stream Mezzo from New Backups to Review — probe was inconclusive (connection could not be confirmed: URLError).
+- Moved unverified alternate stream Q TV from New Backups to Review — probe was inconclusive (connection could not be confirmed: RemoteDisconnected).
+- Moved unverified alternate stream Sony Pal from New Backups to Review — probe was inconclusive (connection could not be confirmed: RemoteDisconnected).
+- Moved unverified alternate stream Sony Yay! from New Backups to Review — probe was inconclusive (HTTP 451; not conclusive).
+- Moved unverified alternate stream Star Cinema from New Backups to Review — probe was inconclusive (connection could not be confirmed: URLError).
 - Removed newly discovered Zee Bangla from New Backups — HTTP 404.
+- Promoted orphan AlternaTV [ ] from New Backups to New Channels — no primary identity existed in an active group.
+- Promoted orphan Cinema (Russia) from New Backups to New Channels — no primary identity existed in an active group.
+- Promoted orphan Epic Bharat Digital from New Backups to New Channels — no primary identity existed in an active group.
+- Promoted orphan Epic TV Digital from New Backups to New Channels — no primary identity existed in an active group.
+- Promoted orphan KinoHit from New Backups to New Channels — no primary identity existed in an active group.
+- Promoted orphan MTV (India) from New Backups to New Channels — no primary identity existed in an active group.
+- Promoted orphan Nickelodeon (India) from New Backups to New Channels — no primary identity existed in an active group.
+- Promoted orphan Rotana Cinema KSA from New Backups to New Channels — no primary identity existed in an active group.
+- Promoted orphan Spondon from New Backups to New Channels — no primary identity existed in an active group.
 
 ## Final validation
 
-- Run timestamp: 2026-11-30T00:18:17+06:00
+- Run timestamp: 2026-12-01T05:39:04+06:00
 - Validation status: PASS
-- M3U entries parsed: 3383
+- M3U entries parsed: 3382
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - Review/New Channels/New Backups/Backup ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 1
+- Discovery entries missing a logo (left blank rather than using a placeholder): 4
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
