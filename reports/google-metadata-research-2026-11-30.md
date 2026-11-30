@@ -28,7 +28,6 @@ This report documents metadata assigned in the accompanying playlist change. Val
 | NASCAR | US | Tubi lists NASCAR as a live FAST channel: https://tubitv.com/category/recommended_linear_channels |
 | Racing Australia | AU | Racing Victoria stream endpoint and Australian Racing identity |
 | Speed Sports 1 | US | Stirr FAST distribution endpoint |
-| XITE 90s Throwback | PL | CRTC identifies 360TuneBox as originating in Poland; the channel feed is the 90s Throwback variant: https://crtc.gc.ca/eng/archive/2017/2017-458.htm |
 | ESPN CO | CO | Channel name/market designation identifies the Colombian ESPN feed |
 | Win Sports 2 | CO | Colombian sports broadcaster identity |
 
@@ -42,4 +41,4 @@ Latin American ESPN, DSports, DIRECTV Sports, TUDN and Win Sports 2 entries use 
 
 ## Deliberately left unresolved
 
-No country is assigned where the evidence identifies a pan-regional feed or does not uniquely establish the channel's originating country. The CRTC source identifies 360TuneBox as originating in Poland; its prior NL tag was corrected to PL despite its Netherlands/Canada distribution variants. No generic/placeholder logo is assigned. The remaining logo gaps require exact artwork matching and local asset verification.
+No country is assigned where the evidence identifies a pan-regional feed or does not uniquely establish the channel's originating country. The CRTC source identifies 360TuneBox as originating in Poland; its prior NL tag was corrected to PL. XITE 90s Throwback remains unresolved because the available Canadian carriage evidence establishes distribution, not country of origin or audio language. No generic/placeholder logo is assigned. The remaining logo gaps require exact artwork matching and local asset verification.
