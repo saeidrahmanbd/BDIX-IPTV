@@ -10,14 +10,7 @@ from country_verification import reference_from_playlists,verify_country
 from stream_url_identity import stream_url_key
 from discover_bd_in_new_queues import prohibited_channel
 from logo_asset_naming import is_blocked_logo_basename
-from restore_protected_review import (
-    is_authorized_removal,
-    authorized_backup_migration_target,
-    authorized_review_to_primary_target,
-    AUTHORIZED_MIGRATION_SOURCE_GROUPS,
-    display_name,
-    normalize_name,
-)
+from restore_protected_review import is_authorized_removal
 P=Path("IPTV-Playlist.m3u"); R=Path("reports/pre-publish-gate.md")
 EXCLUDE={"Backup","Review","Not Playing","New Channels","New Backups","New Backup"}; REVIEW_QUEUES={"New Channels","New Backups","New Backup"}
 LOCAL_BASE="logos/"; RAW_BASE="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"; ATTR=re.compile(r'([\w-]+)="([^"]*)"')
@@ -108,27 +101,9 @@ def review_state(entries):
             out[stream_url_key(u)]={"group":group,"name":a.get("tvg-name","").strip(),"id":(a.get("tvg-id") or a.get("channel-id") or "").strip().lower()}
     return out
 
-def authorized_protected_queue_promotion(info, url, original_group):
-    """Allow only existing exact-URL queue migrations in the owner allowlist."""
-    target_group = attrs(info).get("group-title", "").strip()
-    if original_group in {"Backup", "Not Playing"}:
-        identity = normalize_name(display_name(info))
-        expected_source = AUTHORIZED_MIGRATION_SOURCE_GROUPS.get(identity, "Backup")
-        if expected_source != original_group:
-            return False
-        return authorized_backup_migration_target(info, url) == target_group
-    if original_group in {"Review", "Not Playing"}:
-        return authorized_review_to_primary_target(info, url, original_group) == target_group
-    return False
-
-def is_unapproved_protected_queue_promotion(info, url, original_group):
-    """Distinguish a real queue-to-primary move from an exempt row still in a queue."""
-    current_group = attrs(info).get("group-title", "").strip()
-    if current_group in EXCLUDE:
-        return False
-    return not authorized_protected_queue_promotion(info, url, original_group)
-
-
+def is_protected_queue_promotion(info):
+    """Return true only when the existing stream actually left every protected queue."""
+    return attrs(info).get("group-title", "").strip() not in EXCLUDE
 
 
 def permanently_banned_playlist_errors(entries):
@@ -187,7 +162,7 @@ def main():
                 review_reclassified.append((state["name"],url,state["group"],cur["group"]))
         elif not cur and url in current_by_url:
             current_info,current_meta,current_url=current_by_url[url]
-            if is_unapproved_protected_queue_promotion(current_info,current_url,state["group"]):
+            if is_protected_queue_promotion(current_info):
                 review_promoted.append((state["name"],url,state["group"]))
         elif not cur and url not in current_by_url: review_removed.append((state["name"],url,state["group"]))
     current_chno_collisions = primary_channel_number_collisions(current)
