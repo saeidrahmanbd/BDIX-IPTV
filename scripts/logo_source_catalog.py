@@ -94,6 +94,8 @@ TV_LOGO_HINTS = {
     "US Sky Sports Premier League": "countries/united-kingdom/hd/sky-sports-premier-league-hd-uk.png",
     "US Willow By Cricbuzz": "countries/united-states/willow-us.png",
     "Ziggo Sport Live": "countries/netherlands/ziggo-sport-nl.png",
+    "Bravo": "countries/united-states/bravo-us.png",
+    "Cinemax East": "countries/united-states/cinemax-us.png",
 }
 TV_LOGO_BASE = "https://raw.githubusercontent.com/tv-logo/tv-logos/main/"
 TV_LOGO_REPO = "https://github.com/tv-logo/tv-logos"
