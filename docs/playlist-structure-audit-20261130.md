@@ -5,8 +5,9 @@ Current `main` snapshot carried into the repair branch `repair/playlist-clean-st
 
 ## Structural results
 - Total entries: **1,922**
-- Active primary entries: **1,231**
+- Active primary entries: **1,217**
 - Present groups, in required order: Bangladesh → Indian Bangla → Indian Movies → Indian Music → Indian Entertainment → Pakistani → International → Documentary & Wildlife → Kids → Religious → Sports → Backup → Review
+- Review queue entries: **65** (including 15 Indian Kids/Religious entries moved out of active groups; hidden from Xtream)
 - Primary groups alphabetically sorted: **PASS**
 - Duplicate stream URLs: **0**
 - Remote logo URLs: **0** (all logo references remain local repository assets)
@@ -20,7 +21,8 @@ Empty queue groups (New Channels and New Backups) are not emitted because they c
 - Backup and Review metadata are not included in the active-entry missing counts.
 
 ## Changes in this repair
-- Applied 21 additional unique catalogue-name aliases where the exact display name, channel category/group and single-country catalogue identity agreed; ambiguous and category-mismatched candidates remain blank. Existing country values were not overwritten.
+- Applied 21 additional unique catalogue-name aliases where the exact display name and single-country catalogue identity agreed; category/group consistency was checked where catalogue categories were available. Ambiguous and category-mismatched candidates remain blank. Existing country values were not overwritten.
+- Moved 14 Indian Kids/Religious primary channels and the matching Disney Channel backup to Review, preserving every stream URL while enforcing the Indian genre exclusions.
 - Preserved all 1,922 stream URLs, including alternate Backup streams.
 - Sorted entries alphabetically within primary groups while retaining group order and keeping Backup/Review queues intact.
 - Added the exact-ID country reconciliation script and its unit tests.
