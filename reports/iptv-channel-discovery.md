@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-11-30T00:15:16+06:00** (Asia/Dhaka)
+Generated: **2026-12-01T05:28:14+06:00** (Asia/Dhaka)
 
 - Sources: Bangladesh + India iptv-org country feeds
 - **Discovery scope: Bangladesh and India source feeds. Feed context sets content-policy scope; country metadata is retained as supplied and is not a discovery gate.**
@@ -13,8 +13,8 @@ Generated: **2026-11-30T00:15:16+06:00** (Asia/Dhaka)
 - Permanent denylist: E-Vidya 4–12, Friends TV, HSTV, and 31 additional channel IDs/names listed in the canonical permanent denylist.
 - Country-group threshold: **5** legitimate primary identities
 - Only discovery queue rows were purged, reclassified or logo-normalized; unrelated primary playlist entries were preserved.
-- New channels: **6**
-- New backups: **5**
+- New channels: **7**
+- New backups: **6**
 - Rejected/held candidates: **886**
 - Country metadata, channel IDs, language and logos are advisory at this stage; retain uncertain values for owner review and repair later.
 
@@ -29,8 +29,7 @@ Generated: **2026-11-30T00:15:16+06:00** (Asia/Dhaka)
 - channel country CA is outside Bangladesh/India: 1
 - channel country NL is outside Bangladesh/India: 2
 - channel country PK is outside Bangladesh/India: 1
-- duplicate channel identity already staged in a discovery queue: 1
-- duplicate stream URL: 339
+- duplicate stream URL: 340
 - known Indian prohibited MH One Prime channel is prohibited: 1
 - known Indian prohibited brand/category is prohibited: 12
 - permanently banned channel: 32
@@ -40,10 +39,11 @@ Generated: **2026-11-30T00:15:16+06:00** (Asia/Dhaka)
 
 ## New Channels
 
-- ATN Music (360p) (source feed: Bangladesh) — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
 - Green TV (1080p) (source feed: Bangladesh) — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
 - NAN TV (720p) (source feed: Bangladesh) — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
 - Kasargod Vision (576p) (source feed: India) — https://live.skystream.in/live/kasaragodvsn/index.m3u8
+- Malabar Channel Live (720p) (source feed: India) — http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
+- Nattuvartha (1080p) (source feed: India) — https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
 - Punjabi Beats HD (576p) (source feed: India) — https://mumt01.tangotv.in/O5aw8Zn3STVHARYANANEWS/index.m3u8
 - Win TV (576p) (source feed: India) — https://mumbai-edge.smartplaytv.in/WINTV/index.m3u8
 
@@ -54,31 +54,31 @@ Generated: **2026-11-30T00:15:16+06:00** (Asia/Dhaka)
 - DD Manipur (576p) (source feed: India) — https://fta.ektv.in/live/671/master.m3u8
 - DD Nagaland (576p) (source feed: India) — https://fta.ektv.in/live/670/master.m3u8
 - DD Tripura (576p) (source feed: India) — https://fta.ektv.in/live/661/master.m3u8
+- Travelxp 4K HDR (2160p) [Geo-blocked] (source feed: India) — https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
 
 ## Existing queue-role corrections
 
 ## Stream verification
 
-- Run timestamp: 2026-11-30T00:15:18+06:00
+- Run timestamp: 2026-12-01T05:28:16+06:00
 - Mode: iptv
-- New entries and discovery queues probed: 11
-- Verified live media responses: 0
+- New entries and discovery queues probed: 13
+- Verified live media responses: 3
 - Verified new primary channels retained in New Channels: 0
 - Verified alternate streams retained in New Backups: 0
-- Inconclusive candidates retained for manual review: 1
-- Unverified backup streams moved to Review: 0
-- Definitively dead new candidates removed: 10
+- Inconclusive candidates retained for manual review: 0
+- Unverified backup streams moved to Review: 1
+- Definitively dead new candidates removed: 9
 - Duplicate newly discovered stream entries removed: 0
 - Country-group rows consolidated after stream probing: 0
-- Logo references localized to authentic repository assets: 0
-- Candidates retained without authentic local logos (no placeholder used): 1
+- Logo references localized to authentic repository assets: 1
+- Candidates retained without authentic local logos (no placeholder used): 3
 
 ### Stream probe details
-- Retained ATN Music (360p) in New Channels for manual review — stream probe was inconclusive (HTTP 500; access/availability could not be confirmed).
-- Kept ATN Music (360p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered Green TV (1080p) from New Channels — HTTP 404.
-- Removed newly discovered NAN TV (720p) from New Channels — HTTP 404.
 - Removed newly discovered Kasargod Vision (576p) from New Channels — HTTP 404.
+- Kept Malabar Channel Live (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Kept Nattuvartha (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered Punjabi Beats HD (576p) from New Channels — HTTP 404.
 - Removed newly discovered Win TV (576p) from New Channels — HTTP 404.
 - Removed newly discovered Boishakhi TV from New Backups — HTTP 404.
@@ -86,15 +86,17 @@ Generated: **2026-11-30T00:15:16+06:00** (Asia/Dhaka)
 - Removed newly discovered DD Manipur (576p) from New Backups — HTTP 404.
 - Removed newly discovered DD Nagaland (576p) from New Backups — HTTP 404.
 - Removed newly discovered DD Tripura (576p) from New Backups — HTTP 404.
+- Moved unverified alternate stream Travelxp 4K HDR (2160p) [Geo-blocked] from New Backups to Review — probe was inconclusive (HTTP 403; access/availability could not be confirmed).
+- Kept Travelxp 4K HDR (2160p) [Geo-blocked] in New Backups without tvg-logo — no authentic local repository asset was available.
 
 ## Final validation
 
-- Run timestamp: 2026-11-30T00:15:19+06:00
+- Run timestamp: 2026-12-01T05:28:16+06:00
 - Validation status: PASS
-- New manual-review candidates retained: 1
+- New manual-review candidates retained: 4
 - New malformed EXTINF/URL pairs: 0
 - New duplicate stream URL occurrences: 0
-- New candidates missing an authentic local logo: 1 (warning only)
+- New candidates missing an authentic local logo: 3 (warning only)
 - New candidates with non-local logo references: 0 (warning only)
 - New candidates with country metadata requiring manual review: 0 (warning only)
 - New candidates outside New Channels/New Backups or approved Review holds: 0
