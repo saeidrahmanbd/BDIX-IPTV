@@ -201,6 +201,8 @@ http://115.187.41.216:8080/hls/montvbangla/index.m3u8
 https://cdn.pishow.tv/ott/live/1499/master.m3u8
 #EXTINF:-1 tvg-id="RPlusGold.in@SD" tvg-name="R Plus Gold" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/r-plus-gold.png" tvg-chno="88" channel-id="RPlusGold.in@SD" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",R Plus Gold
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8
+#EXTINF:-1 tvg-id="RanaCableTV.in" tvg-name="Rana Cable TV" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Rana Cable TV
+https://ranacable.duckdns.org/RanaCableTV/index.m3u8
 #EXTINF:-1 tvg-id="RongeenTV.in@SD" tvg-name="Rongeen TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rongeen-tv.png" tvg-chno="89" channel-id="RongeenTV.in@SD" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Rongeen TV
 https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
 #EXTINF:-1 tvg-id="RupasiBangla.in@SD" tvg-name="Ruposhi Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ruposhi-bangla.png" tvg-chno="90" channel-id="RupasiBangla.in@SD" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Ruposhi Bangla
@@ -2646,8 +2648,6 @@ https://live.skystream.in/live/newsstar2924/index.m3u8
 https://live.skystream.in/live/newmedia2924/index.m3u8
 #EXTINF:-1 tvg-id="PowranMedia.in@SD" tvg-name="Powran Media" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/powran-media-720p-not-24-7-d326e8b214151a457ce1.png" tvg-country="IN" tvg-language="hin" group-title="New Channels" x-discovery-source-country="IN",Powran Media
 https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
-#EXTINF:-1 tvg-id="RanaCableTV.in" tvg-name="Rana Cable TV" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Rana Cable TV
-https://ranacable.duckdns.org/RanaCableTV/index.m3u8
 #EXTINF:-1 tvg-id="SristiTV.in@SD" tvg-name="Sristi TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sristi-tv-772e078ab196764d315f.png" tvg-country="IN" tvg-language="und" group-title="New Channels" x-discovery-source-country="IN",Sristi TV
 https://stream.ottlive.co.in/sristitv/index.m3u8
 #EXTINF:-1 tvg-id="WeatherSpy.in@SD" tvg-name="WeatherSpy (India)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/weatherspy-india.png" tvg-country="IN" tvg-language="und" group-title="New Channels" x-discovery-source-country="IN",WeatherSpy (India)
