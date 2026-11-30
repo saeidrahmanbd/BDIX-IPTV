@@ -72,13 +72,11 @@ def primary_identity_conflicts(rows):
             continue
         name_key = re.sub(r"[^a-z0-9]+", "", str(row.get("name", "")).casefold())
         for identity in row.get("ids", set()):
-            # Channel IDs may intentionally share a root across quality feeds
-            # (for example SonyMax.in@HD and SonyMax.in@SD). The quality suffix
-            # is part of the feed identity and must not be discarded here.
+            # IDs retain the @HD/@SD feed suffix in records(), so separate
+            # quality variants are distinct identities, not a name collision.
             names_by_id[identity].add(name_key)
     return {
-        identity: sorted(names
-                         for names in names_by_id[identity])
+        identity: sorted(names_by_id[identity])
         for identity in sorted(names_by_id)
         if len(names_by_id[identity]) > 1
     }
