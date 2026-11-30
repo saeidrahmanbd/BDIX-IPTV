@@ -21,15 +21,23 @@ GROUP_RE = re.compile(r'group-title="([^"]*)"')
 
 
 def protected_urls(text: str) -> list[str]:
-    urls, group = [], None
+    """Return URL occurrences from protected groups, including records with no URL.
+
+    A missing/empty stream URL on a protected row must not make that protected
+    record disappear from the baseline comparison.
+    """
+    urls, group, current_url = [], None, None
     for line in text.replace("\r", "").splitlines():
         if line.startswith("#EXTINF:"):
+            if group in PROTECTED:
+                urls.append(current_url or "")
             m = GROUP_RE.search(line)
             group = (m.group(1).strip().casefold() if m else "")
-        elif line.strip().startswith(("http://", "https://")):
-            if group in PROTECTED:
-                urls.append(line.strip())
-            group = None
+            current_url = None
+        elif group is not None and current_url is None and line.strip().startswith(("http://", "https://")):
+            current_url = line.strip()
+    if group in PROTECTED:
+        urls.append(current_url or "")
     return urls
 
 
@@ -52,7 +60,7 @@ def main(argv: list[str]) -> int:
         return 1
     present = all_urls(text)
     missing = [u for u in json.loads(BASELINE.read_text(encoding="utf-8"))
-               if u not in present and u not in AUTHORIZED_REMOVALS]
+               if (not u or u not in present) and u not in AUTHORIZED_REMOVALS]
     if missing:
         print(f"ERROR: {len(missing)} protected International Backup/Review/Not Playing stream(s) were removed without authorization:", file=sys.stderr)
         for u in missing[:50]:
