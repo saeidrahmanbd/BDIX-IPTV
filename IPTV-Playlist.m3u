@@ -2606,7 +2606,7 @@ https://mumbai-edge.smartplaytv.in/RKTV/index.m3u8
 https://ranacable.duckdns.org/RanaCableTV/index.m3u8
 #EXTINF:-1 tvg-id="HKMusicTV" group-title="Indian Music",Rana Cable Music
 https://ranacable.duckdns.org/RanaCableMusic/index.m3u8
-#EXTINF:-1 tvg-id="CanadaOne.ca" group-title="New Channels",Canada One
+#EXTINF:-1 tvg-id="CanadaOne.ca" group-title="International",Canada One
 http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ColourBlind.intl" group-title="Indian Movies",Colour Blind
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7e58f6fd-62bc-49bc-9ec6-2766ed521743/manifest.m3u8
@@ -2642,7 +2642,7 @@ https://cdn3.wowza.com/5/dFA0TmRpeFdNVXhT/NetUp/ILTV.stream/playlist.m3u8
 http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="YTV.ca" group-title="International",Key TV Florida
 https://5ed325193d4e1.streamlock.net:444/LiveTV/KTVHD/chunklist.m3u8
-#EXTINF:-1 tvg-id="Love2HateTV.intl" group-title="New Channels",Love 2 Hate TV
+#EXTINF:-1 tvg-id="Love2HateTV.intl" group-title="International",Love 2 Hate TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f3f3fb6-cec9-4a29-bc6c-90685947766e/manifest.m3u8
 #EXTINF:-1 tvg-id="NOST.us@SD" group-title="New Channels",NosTV Bonaire 2
 https://stream2.nostvbonaire.com/hls/0/stream.m3u8
