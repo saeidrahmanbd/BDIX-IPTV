@@ -759,6 +759,30 @@ DIRECT_LOGO_HINTS = {
         "license": "Source attribution only; original Matur TV logo rights remain with the broadcaster",
         "license_url": "https://matur-tv.ru/",
     },
+    "BBC Top Gear": {
+        "url": "https://www.topgear.com/_next/static/images/mobile-gear-bb6b868fdeb7bcd61c2e5a7bbfe8ba4b.svg",
+        "format": "SVG",
+        "page": "https://www.topgear.com/",
+        "source": "Official BBC Top Gear website header brand mark, served from its first-party static asset host",
+        "license": "BBC Studios brand artwork; source attribution only, trademark and copyright rights remain with BBC Studios",
+        "license_url": "https://www.topgear.com/",
+    },
+    "BBC Top Gear Finland": {
+        "url": "https://www.topgear.com/_next/static/images/mobile-gear-bb6b868fdeb7bcd61c2e5a7bbfe8ba4b.svg",
+        "format": "SVG",
+        "page": "https://www.topgear.com/",
+        "source": "Official BBC Top Gear website header brand mark, reused for the Finland feed of the same programme brand",
+        "license": "BBC Studios brand artwork; source attribution only, trademark and copyright rights remain with BBC Studios",
+        "license_url": "https://www.topgear.com/",
+    },
+    "Hot Ones": {
+        "url": "https://cdn.shopify.com/s/files/1/0931/0447/2355/files/hot-ones-first-we-feast-logo-color.png?v=1744665659",
+        "format": "PNG",
+        "page": "https://hotones.com/",
+        "source": "Official Hot Ones store footer logo, served from its first-party Shopify CDN",
+        "license": "Hot Ones / First We Feast brand artwork; source attribution only, trademark and copyright rights remain with the owner",
+        "license_url": "https://hotones.com/",
+    },
 }
 
 STOP_WORDS = {"hd", "uhd", "fhd", "sd", "4k", "8k", "1080p", "720p", "576p", "hevc", "h265", "h264"}
