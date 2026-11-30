@@ -141,6 +141,7 @@ class EpgConfigTests(unittest.TestCase):
             "https://m3u-edit.com/epg-source.php?file=IN4.xml.gz",
             "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/slingtv.xml",
             "https://arydigital.tv/schedule/",
+            "https://sabtv.pk/schedule/",
                 ]
         self.assertNotIn("https://iptv-epg.org/files/epg-pk.xml.gz", literal(COV, "SOURCES"))
         self.assertNotIn("https://iptv-epg.org/files/epg-pk.xml.gz", literal(GEN, "SOURCES"))
