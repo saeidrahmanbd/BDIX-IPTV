@@ -2,7 +2,7 @@
 
 Date: 2026-11-30
 
-This report documents metadata assigned in the accompanying playlist change. Missing country/language fields are filled only where research supports the value; one existing country conflict (360TuneBox) is also corrected using the regulator's origin-country record. All other existing non-empty metadata is preserved. Stream URLs, IDs, groups, channel numbers and logos are unchanged.
+This report documents metadata assigned in the accompanying playlist change. Missing country/language fields are filled only where research supports the value; one existing country conflict (360TuneBox) is also corrected using the regulator's origin-country record. All other existing non-empty country/language metadata is preserved. Stream URLs, channel IDs and groups are unchanged. Existing primary channel numbers are preserved; 633 Backup channel numbers are copied from exact primary identities. Four verified local logo references are added, and one display-name typo is normalized.
 
 ## Country assignments
 
@@ -40,6 +40,65 @@ YuppTV's published channel schedule identifies Bang Bang TV as English, and the 
 
 Latin American ESPN, DSports, DIRECTV Sports, TUDN and Win Sports 2 entries use Spanish-language feed metadata. ESPN's Latin American feed listing distinguishes regional versions, so no single country is assigned to the pan-regional feeds: https://newikis.com/en/ESPN_International ; https://newikis.com/en/DSports
 
+## Additional language verification (iptv-org channel records)
+
+The following channel records expose feed language metadata. The corresponding language codes were applied only to playlist rows whose value was `und`; existing values were not overwritten:
+
+- AfroLandTV — https://iptv-org.github.io/channels/us/AfroLandTV
+- Are We There Yet? — https://iptv-org.github.io/channels/us/AreWeThereYet
+- Binge — https://iptv-org.github.io/channels/us/Binge
+- BRIDGE — https://iptv-org.github.io/channels/ru/BRIDGE
+- BritBox Mysteries — https://iptv-org.github.io/channels/us/BritBoxMysteries
+- BUZZR — https://iptv-org.github.io/channels/us/Buzzr
+- Canada One — https://iptv-org.github.io/channels/ca/CanadaOne
+- Canal 33 Madrid — https://iptv-org.github.io/channels/es/Canal33Madrid
+- Cape Town TV — https://iptv-org.github.io/channels/za/CapeTownTV
+- Channel 5 (Singapore) — https://iptv-org.github.io/channels/sg/Channel5
+- Cool TV — https://iptv-org.github.io/channels/mk/CoolTV
+- Cumbia Mix — https://iptv-org.github.io/channels/ar/CumbiaMix
+- Eawaz TV — https://iptv-org.github.io/channels/ca/EawazTV
+- Euro Indie Music Chart TV — https://iptv-org.github.io/channels/it/EuroIndieMusicChartTV
+- FailArmy — https://iptv-org.github.io/channels/us/FailArmy
+- Folk Klub TV — https://iptv-org.github.io/channels/au/FolkKlubTV
+- Folk TV — https://iptv-org.github.io/channels/mk/FolkTV
+- Grjngo Western Movies — https://iptv-org.github.io/channels/de/GrjngoWesternMovies
+- Hype Visual Radio — https://iptv-org.github.io/channels/nl/HypeVisualRadio
+- KC2 — https://iptv-org.github.io/channels/rw/KC2
+- Med Muzik — https://iptv-org.github.io/channels/tr/MedMuzik
+- Movies Action — https://iptv-org.github.io/channels/sa/MoviesAction
+- Music Box Classic — https://iptv-org.github.io/channels/cz/MusicBoxClassic
+- Music Box Dance — https://iptv-org.github.io/channels/cz/MusicBoxDance
+- Music Box Hits — https://iptv-org.github.io/channels/cz/MusicBoxHits
+- Music Box Sexy — https://iptv-org.github.io/channels/cz/MusicBoxSexy
+- Music Information Channel — https://iptv-org.github.io/channels/id/MusicInformationChannel
+- Music TV Granada — https://iptv-org.github.io/channels/es/MusicTVGranada
+- My Cinema — https://iptv-org.github.io/channels/id/MyCinema
+- Óčko Black — https://iptv-org.github.io/channels/cz/OckoBlack
+- Óčko Star — https://iptv-org.github.io/channels/cz/OckoStar
+- Persiana Vibe — https://iptv-org.github.io/channels/fr/PersianaVibe
+- Pro Arena — https://iptv-org.github.io/channels/ro/ProArena
+- Red Carpet TV International — https://iptv-org.github.io/channels/pl/RedCarpetTVInternational
+- RumbaMix TV — https://iptv-org.github.io/channels/pe/RumbaMixTV
+- Sky Folk TV — https://iptv-org.github.io/channels/mk/SkyFolkTV
+- TeleHit — https://iptv-org.github.io/channels/mx/TeleHit
+- Television Caribbean — https://iptv-org.github.io/channels/kn/TelevisionCaribbean
+- TV Direct 13 — https://iptv-org.github.io/channels/cw/TVDirect13
+- Urban Mix — https://iptv-org.github.io/channels/ar/UrbanMix
+- Urbano TV — https://iptv-org.github.io/channels/cr/UrbanoTV
+- V Classic TV — https://iptv-org.github.io/channels/cl/VClassicTV
+- Vantage Music — https://iptv-org.github.io/channels/ee/VantageMusic
+- Video Mix TV — https://iptv-org.github.io/channels/us/VideoMixTV
+- VIVA Russia — https://iptv-org.github.io/channels/ru/VIVARussia
+- VM Latino — https://iptv-org.github.io/channels/cr/VMLatino
+- Ahlulbayt TV — https://iptv-org.github.io/channels/uk/AhlulbaytTV
+- Huda TV — https://iptv-org.github.io/channels/eg/HudaTV
+- Takbeer TV — https://iptv-org.github.io/channels/uk/TakbeerTV
+- Al Iraqia Sport — https://iptv-org.github.io/channels/iq/AlIraqiaSport
+- Canal+ Sport 2 — https://iptv-org.github.io/channels/fr/CanalPlusSport2
+- ESPN Premium (Argentina) — https://iptv-org.github.io/channels/ar/ESPNPremium
+
+These are community-maintained channel records; they are used as explicit feed-language evidence, not as a substitute for primary broadcaster confirmation where a record is missing or ambiguous.
+
 ## Backup channel-number reconciliation
 
 - 633 Backup rows received the existing primary `tvg-chno` for the same exact `tvg-id` / `channel-id` identity, where the primary number was unique.
@@ -51,7 +110,7 @@ Latin American ESPN, DSports, DIRECTV Sports, TUDN and Win Sports 2 entries use 
 - Playlist entries: 1,919 (unchanged)
 - Stream URLs: unchanged
 - Remaining active primary metadata gaps: 58 missing `tvg-country`; 55 missing `tvg-logo`
-- Remaining `tvg-language=\"und\"` rows: 301 (unknown/ambiguous languages remain explicitly undetermined)
+- Remaining `tvg-language=\"und\"` rows: 249 (unknown/ambiguous languages remain explicitly undetermined)
 - Remaining Backup rows without `tvg-chno`: 3
 
 ## Deliberately left unresolved
