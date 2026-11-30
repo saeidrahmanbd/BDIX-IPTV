@@ -462,18 +462,9 @@ for group in category_transitions:
     if not should_check_alphabetical_order(group):
         continue
     group_entries = [(info, url) for info, url in entries if attrs(info).get("group-title", "").strip() == group]
-    if group == "Bangladesh":
-        # The Bangladesh group is intentionally ordered by tvg-chno, not A–Z.
-        numbered = []
-        for info, url in group_entries:
-            chno = attrs(info).get("tvg-chno", "").strip()
-            if not chno.isdigit():
-                continue
-            numbered.append((int(chno), display_name(info).strip()))
-        for (prev_no, prev_name), (cur_no, cur_name) in zip(numbered, numbered[1:]):
-            if cur_no < prev_no:
-                alphabetical_order_issues.append((group, f"{prev_no} — {prev_name}", f"{cur_no} — {cur_name}"))
-        continue
+    # Every active primary category, including Bangladesh, follows the owner's A–Z
+    # display-name policy. tvg-chno values are independent metadata and are never
+    # used to dictate playlist row order.
     names = [display_name(info).strip() for info, url in group_entries]
     for prev, cur in zip(names, names[1:]):
         if natural_sort_key(cur) < natural_sort_key(prev):
