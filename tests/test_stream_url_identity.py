@@ -80,3 +80,18 @@ class StreamUrlIdentityTests(unittest.TestCase):
         self.assertEqual(stream_endpoint_family_key(""), "")
         malformed = "https://[not-a-valid-host/live"
         self.assertEqual(stream_url_key(malformed), malformed)
+
+
+class EmptyTrailingQueryDuplicateTests(unittest.TestCase):
+    """An empty trailing '?' does not make a stream different: same key, duplicate."""
+
+    def test_empty_trailing_query_is_same_stream(self):
+        from stream_url_identity import stream_url_key
+        base = "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/abc/index.m3u8"
+        self.assertEqual(stream_url_key(base), stream_url_key(base + "?"))
+
+    def test_genuinely_different_alternative_is_not_duplicate(self):
+        from stream_url_identity import stream_url_key
+        base = "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/abc/index.m3u8"
+        other = "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/xyz/index.m3u8"
+        self.assertNotEqual(stream_url_key(base), stream_url_key(other))

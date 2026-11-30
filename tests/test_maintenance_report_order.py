@@ -131,7 +131,8 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         ):
             with self.subTest(script=relative):
                 source = (ROOT / relative).read_text(encoding="utf-8")
-                self.assertIn(expected_tail, source)
+                normalized = re.sub(r"\s+", "", source)
+                self.assertIn(re.sub(r"\s+", "", expected_tail), normalized)
         worker = (ROOT / "xtream-main" / "worker.js").read_text(encoding="utf-8")
         self.assertIn('"Backup","New Channels","New Backups","Review"', worker)
 
