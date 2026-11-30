@@ -10,7 +10,7 @@ from country_verification import reference_from_playlists,verify_country
 from stream_url_identity import stream_url_key
 from discover_bd_in_new_queues import prohibited_channel
 from logo_asset_naming import is_blocked_logo_basename
-from restore_protected_review import is_authorized_removal
+from restore_protected_review import is_authorized_removal, is_authorized_duplicate_backup
 P=Path("IPTV-Playlist.m3u"); R=Path("reports/pre-publish-gate.md")
 EXCLUDE={"Backup","Review","Not Playing","New Channels","New Backups","New Backup"}; REVIEW_QUEUES={"New Channels","New Backups","New Backup"}
 LOCAL_BASE="logos/"; RAW_BASE="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"; ATTR=re.compile(r'([\w-]+)="([^"]*)"')
@@ -93,13 +93,65 @@ def primary_identity_conflict_delta(current, baseline):
     return new, preserved, duplicates
 
 def review_state(entries):
+    """Index every protected queue row, including rows eligible for exact removal.
+
+    Authorization is evaluated only when a row is actually absent from the
+    updated playlist. Filtering an authorized row out of the current-state
+    index can make a still-present Backup look as though it was promoted.
+    """
     out={}
     for info,a,u in entries:
         group=a.get("group-title","").strip()
-        # Existing Backup/Review/discovery rows are protected regardless of genre.
-        if group in EXCLUDE and not is_authorized_removal(info,u):
-            out[stream_url_key(u)]={"group":group,"name":a.get("tvg-name","").strip(),"id":(a.get("tvg-id") or a.get("channel-id") or "").strip().lower()}
+        if group in EXCLUDE:
+            out[stream_url_key(u)]={
+                "group":group,
+                "name":a.get("tvg-name","").strip(),
+                "id":(a.get("tvg-id") or a.get("channel-id") or "").strip().lower(),
+                "info":info,
+                "authorized_removal":is_authorized_removal(info,u),
+            }
     return out
+
+
+def protected_queue_changes(old_entries,current_entries):
+    """Compare protected rows without confusing allowed deletion with promotion."""
+    old_review=review_state(old_entries)
+    cur_review=review_state(current_entries)
+    current_by_url={
+        stream_url_key(u):(info,a,u)
+        for info,a,u in current_entries
+    }
+    reclassified=[]
+    promoted=[]
+    removed=[]
+    for url,state in old_review.items():
+        cur=cur_review.get(url)
+        if cur and cur["group"]!=state["group"]:
+            if (state["group"],cur["group"]) not in {("Backup","Review"),("Not Playing","Review")}:
+                reclassified.append((state["name"],url,state["group"],cur["group"]))
+        elif not cur and url in current_by_url:
+            current_info,current_attrs,current_url=current_by_url[url]
+            old_ids={
+                value.strip().casefold()
+                for value in (attrs(state["info"]).get("tvg-id",""),attrs(state["info"]).get("channel-id",""))
+                if value.strip()
+            }
+            current_ids={
+                value.strip().casefold()
+                for value in (current_attrs.get("tvg-id",""),current_attrs.get("channel-id",""))
+                if value.strip()
+            }
+            exact_duplicate_backup=(
+                state["group"]=="Backup"
+                and is_authorized_duplicate_backup(state["info"],url)
+                and current_attrs.get("group-title","").strip() not in EXCLUDE
+                and bool(old_ids & current_ids)
+            )
+            if not exact_duplicate_backup:
+                promoted.append((state["name"],url,state["group"]))
+        elif not cur and url not in current_by_url and not state["authorized_removal"]:
+            removed.append((state["name"],url,state["group"]))
+    return reclassified,promoted,removed
 
 
 def permanently_banned_playlist_errors(entries):
@@ -149,17 +201,7 @@ def main():
         groups=cur_all_groups.get(stream_url_key(u),set())
         if groups & {"Backup","Review","New Channels","New Backups"}: quarantined.append((a.get("tvg-name",""),u,next(iter(groups & {"Backup","Review","New Channels","New Backups"}))))
         elif not groups: (approved_removed if (approved_removal(u) or is_authorized_removal(info,u) ) else removed).append((a.get("tvg-name",""),u))
-    old_review=review_state(old); cur_review=review_state(current); current_by_url={stream_url_key(u):(a,u) for _,a,u in current}
-    review_reclassified=[]; review_promoted=[]; review_removed=[]
-    for url,state in old_review.items():
-        cur=cur_review.get(url)
-        if cur and cur["group"]!=state["group"]:
-            if (state["group"],cur["group"]) not in {("Backup","Review"),("Not Playing","Review")}:
-                review_reclassified.append((state["name"],url,state["group"],cur["group"]))
-        elif not cur and url in current_by_url:
-            # No owner-migration exception exists in the owner-curated architecture.
-            review_promoted.append((state["name"],url,state["group"]))
-        elif not cur and url not in current_by_url: review_removed.append((state["name"],url,state["group"]))
+    review_reclassified,review_promoted,review_removed=protected_queue_changes(old,current)
     current_chno_collisions = primary_channel_number_collisions(current)
     baseline_chno_collisions = primary_channel_number_collisions(old)
     chno_dupes = sorted(current_chno_collisions)
