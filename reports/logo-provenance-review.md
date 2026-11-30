@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-11-30T03:24:05+00:00**
+Generated: **2026-11-30T03:54:36+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **2d5fbfdf614d193dbf28af0e2163dcb57ec0d9cfc0fd594d7a9deeddbc9f3074**
+- IPTV-Playlist.m3u SHA-256: **250876feaeaa516808522b5f59758810e15be1ca0ee588e82b9364261623aba0**
 - International-Playlist.m3u SHA-256: **5717c07c9864013f893012123e3e3e33547cd815cdf7509a6bf3c68b0003a3d8**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 26 | 2 | 1352 |
+| IPTV-Playlist.m3u | 0 | 29 | 2 | 1388 |
 | International-Playlist.m3u | 0 | 999 | 0 | 2380 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **3732**
+- Logos needing attribution review: **3768**
 - Unofficial fallback logos: **2**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 3732 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 3768 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -40,6 +40,7 @@ Showing up to 40 of 3732 items. The complete inventory, including all status rea
 | IPTV-Playlist.m3u | 7S Music | 7SMusic.in@SD | 7s-music.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 7X Punjabi | 7XPunjabi.in | 7x-punjabi.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 7X Punjabi | 7XPunjabi.in | 7x-punjabi.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
+| IPTV-Playlist.m3u | 8XM | 8XM.pk@SD | 8xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 8XM | 8XM.pk@SD | 8xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 9X Jalwa | 9XJalwa.in | jalwa.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 9X Jalwa | 9XJalwa.in | jalwa.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
@@ -67,9 +68,8 @@ Showing up to 40 of 3732 items. The complete inventory, including all status rea
 | IPTV-Playlist.m3u | A Sports | ASports.pk | a-sports-65a3e1d8fd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | A Sports | ASports.pk | a-sports-65a3e1d8fd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | A Sports | ASports.pk | a-sports-65a3e1d8fd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
-| IPTV-Playlist.m3u | Aakaash Aath | AakaashAath.in@SD | aakaash-aath.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
-| IPTV-Playlist.m3u | Aakaash Aath | AakaashAath.in@SD | aakaash-aath.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
-| IPTV-Playlist.m3u | Aakaash Aath | AakaashAath.in@SD | aakaash-aath.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
+| IPTV-Playlist.m3u | A-Plus TV | APlusTV.pk@SD | a-plus-tv.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
+| IPTV-Playlist.m3u | Aaj Entertainment | AajEntertainment.pk@SD | aaj-entertainment.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 
 ## Shared logo assets across distinct channel identities
 
@@ -85,6 +85,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | dangal.png | Dangal | DangalTV.in@SD |
 | dbc-news.png | DBC News | DBCNews.bd |
 | dbc-news.png | DBC News | DBCNews.bd@SD |
+| dd-national.png | DD National | DDNational.in@HD |
+| dd-national.png | DD National | DDNational.in@SD |
 | deshi-tv.png | Deshi TV | DeshiTV.ca@SD |
 | deshi-tv.png | Deshi TV Bangla | custom.deshitvbangla |
 | duronto-tv-2b3c7dd202.png | Duronto TV | DurontoTV.bd |
@@ -140,6 +142,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | sunnah-tv.png | Al Sunnah Al Nabawiyah | custom.alsunnahalnabawiyah |
 | tnt-sports-1.png | TNT Sports | custom.tntsports |
 | tnt-sports-1.png | TNT Sports Premium | custom.tntsportspremium |
+| tv-one-uk.png | TV One UK | TVOne.uk |
+| tv-one-uk.png | TV One Global | TVOneGlobal.pk@SD |
 | vision.png | Vision (India) | Vision.in@SD |
 | vision.png | Vision 24 | vision.24.bd |
 | x-sport.png | Vía X Sport | custom.vaxsport |

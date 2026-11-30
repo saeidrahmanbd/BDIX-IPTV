@@ -1,27 +1,27 @@
 # IPTV Playlist Audit
-Generated: **2026-11-30T03:23:11.606958+00:00**
-Source playlist SHA-256: **2d5fbfdf614d193dbf28af0e2163dcb57ec0d9cfc0fd594d7a9deeddbc9f3074**
+Generated: **2026-11-30T03:53:12.643894+00:00**
+Source playlist SHA-256: **250876feaeaa516808522b5f59758810e15be1ca0ee588e82b9364261623aba0**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1380**
-- Unique channel IDs: **834**
-- IDs with multiple streams: **257**
+- Playlist entries: **1419**
+- Unique channel IDs: **870**
+- IDs with multiple streams: **259**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **0**
 - Cross-queue same-ID name variants (review): **1**
-- Cross-queue normalized-name/different-ID groups (review): **14**
+- Cross-queue normalized-name/different-ID groups (review): **15**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **2**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1380**
+- Logo references checked: **1419**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **9**
 - Primary channel-number collisions: **0**
@@ -30,7 +30,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Primary entries missing tvg-country: **31**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
-- Category block-order issues: **0**
+- Category block-order issues: **1**
 - Category registry issues: **0**
 - Alphabetical ordering issues: **5**
 - Suspicious URL credentials/syntax: **0**
@@ -69,6 +69,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same normalized name: Colors Bangla [colorsbangla.in@hd] (Indian Bangla); Colors Bangla [colorsbangla.in@sd] (Review)
 - Same normalized name: Dangal [019de785-3a5f-738e-b2e2-f6110c5e8c09] (Review); Dangal [dangaltv.in@sd] (Backup); Dangal [dangaltv.in@sd] (Indian Entertainment)
 - Same normalized name: DBC News [dbcnews.bd] (Backup); DBC News [dbcnews.bd] (Bangladesh); DBC News [dbcnews.bd@sd] (Review)
+- Same normalized name: DD National [ddnational.in@hd] (New Backups); DD National [ddnational.in@sd] (Backup); DD National [ddnational.in@sd] (Indian Entertainment)
 - Same normalized name: Duronto TV [durontotv.bd] (Backup); Duronto TV [durontotv.bd] (Kids); Duronto TV [durontotv.bd@sd] (Review)
 - Same normalized name: Ekhon TV [ekhontv.bd] (Backup); Ekhon TV [ekhontv.bd] (Bangladesh); Ekhon TV [ekhontv.bd@sd] (Review)
 - Same normalized name: ETV Cinema [etvcinema.in] (Indian Movies); ETV Cinema [etvcinema.in@hd] (Indian Movies)
@@ -89,6 +90,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### 7xpunjabi.in (2 streams)
 - 7X Punjabi — Indian Music — https://cdn2.in/7xPunjabihls/live.m3u8
 - 7X Punjabi — Backup — https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8
+### 8xm.pk@sd (2 streams)
+- 8XM — Pakistani — https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
+- 8XM — New Backups — https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 ### 9xjalwa.in (5 streams)
 - 9X Jalwa — Indian Music — https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
 - 9X Jalwa — Backup — https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/70fca4d1-156e-4c03-baa4-9a4b602e33d5/0.m3u8
@@ -120,6 +124,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### afrobeats.us (2 streams)
 - Afrobeats — International — https://stream.ecable.tv/afrobeats/index.m3u8
 - Afrobeats — Backup — http://stream.ecable.tv/afrobeats/index.m3u8
+### aljazeera.qa (2 streams)
+- Al Jazeera — International — https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+- Al Jazeera — New Backups — https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8
 ### alltimemovies.in@sd (2 streams)
 - All Time Movies — Indian Movies — https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8
 - All Time Movies — Backup — https://fta.ektv.in/live/54/54_0.m3u8
@@ -576,8 +583,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### gtcpunjabi.in@sd (2 streams)
 - GTC Punjabi — Indian Entertainment — https://gtc-yupp.vgcdn.net/vglive-sk-254807/index.m3u8
 - GTC Punjabi — Backup — https://cdn.ottlive.co.in/gtcpunjabi/index.m3u8
-### hindihits.in (2 streams)
+### hindihits.in (3 streams)
 - Hindi Hits — Indian Music — https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8
+- Hindi Hits — New Backups — https://mumt01.tangotv.in/O5aw8Zn3HINDIHITS/index.m3u8
 - Hindi Hits — Backup — http://146.59.253.52:8080/hindihitshd/index.m3u8
 ### hummasala.pk (2 streams)
 - HUM Masala — Pakistani — https://j6nfugukcl.gpcdn.net/tile_1/master.m3u8
@@ -1195,7 +1203,7 @@ None.
 
 ## Ordering
 
-Category block order: OK.
+- category block **New Backups** — out of canonical block order
 - **Bangladesh** — **31 — Doyel TV** appears after **36 — Deshi TV Bangla**
 - **Indian Movies** — **Sony Max** appears after **Sony Max HD**
 - **Sports** — **ESPN2** appears after **ESPN Premium Chile**
@@ -1242,7 +1250,7 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1378**
+- Healthy/local references: **1417**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair

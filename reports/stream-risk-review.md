@@ -1,13 +1,13 @@
 # Stream Risk Review
 
-Generated: **2026-11-30T03:23:52+00:00**
-IPTV-Playlist.m3u SHA-256: **2d5fbfdf614d193dbf28af0e2163dcb57ec0d9cfc0fd594d7a9deeddbc9f3074**
+Generated: **2026-11-30T03:54:26+00:00**
+IPTV-Playlist.m3u SHA-256: **250876feaeaa516808522b5f59758810e15be1ca0ee588e82b9364261623aba0**
 
 Generated from the current playlist and latest available stream-health report. This review is non-destructive; no stream URL was changed or deleted.
 
 ## Summary
 
-- /streamtest/ endpoints: **14**
+- /streamtest/ endpoints: **15**
 - Signed/token-query endpoints: **15**
 - Signed endpoints with expired embedded expiry: **0**
 - Signed endpoints expiring within 72 hours: **0**
@@ -21,9 +21,9 @@ Generated from the current playlist and latest available stream-health report. T
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1380 |
-| Reachable | 1290 |
-| Failed this check | 90 |
+| Streams tested | 1419 |
+| Reachable | 1258 |
+| Failed this check | 161 |
 | Persistent failures (3+ consecutive) | 3 |
 
 ### Persistent failures
@@ -48,6 +48,7 @@ Generated from the current playlist and latest available stream-health report. T
 | Animal Planet | Documentary & Wildlife | vodzong.mjunoon.tv:8087 | /streamtest/Animal-Planet-158-3/playlist.m3u8 |
 | Paighan TV | Religious | cdn4.mjunoon.tv:8087 | /streamtest/107M/chunks.m3u8 |
 | Quran | Religious | vodzong.mjunoon.tv:8087 | /streamtest/SaudiQuran-142/playlist.m3u8 |
+| 8XM | New Backups | cdn4.mjunoon.tv:8087 | /streamtest/131M/chunks.m3u8 |
 | Hum TV | Backup | cdn4.mjunoon.tv:8087 | /streamtest/82M/chunks.m3u8 |
 | Jalwa TV | Backup | vodzong.mjunoon.tv:8087 | /streamtest/JalwaTV-135/live/135M/chunks.m3u8 |
 

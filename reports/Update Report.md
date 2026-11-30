@@ -1,12 +1,12 @@
 # Update Report
 
-_Last generated: **2026-11-30 03:24 UTC**_
+_Last generated: **2026-11-30 03:54 UTC**_
 
-Source playlist SHA-256: **2d5fbfdf614d193dbf28af0e2163dcb57ec0d9cfc0fd594d7a9deeddbc9f3074**
+Source playlist SHA-256: **250876feaeaa516808522b5f59758810e15be1ca0ee588e82b9364261623aba0**
 
 | Metric | Current |
 |---|---:|
-| Streams | **1380** |
+| Streams | **1419** |
 | Active Channel Identities | **782** |
 | Active Primary Streams | **810** |
 | Bangladesh | **67** |
@@ -15,26 +15,26 @@ Source playlist SHA-256: **2d5fbfdf614d193dbf28af0e2163dcb57ec0d9cfc0fd594d7a9de
 | IPTV Local Logos | **99.9%** |
 | IPTV EPG Programme Coverage | **PENDING** |
 | IPTV EPG Mapping | **PENDING** |
-| Stream Health Tested | **1380** |
-| Stream Health Failures | **90** |
+| Stream Health Tested | **1419** |
+| Stream Health Failures | **161** |
 | Persistent Failures | **3** |
 | Near-Duplicate URL Families | **3** |
-| Audit findings (review warnings included) | **7** |
+| Audit findings (review warnings included) | **8** |
 | Pre-Publish Gate | **PASS** |
-| Pre-Publish Gate Generated | **2026-11-30T03:23:12+00:00** |
+| Pre-Publish Gate Generated | **2026-11-30T03:53:13+00:00** |
 
 ## Quality Controls 
 - Duplicate stream URLs: **0**
 - Metadata conflicts (canonical primary scope): **0**
 - Same-name / different-ID collisions (canonical primary scope): **0**
 - Cross-queue metadata identity variants: **1**
-- Cross-queue same-name / different-ID collisions: **14**
+- Cross-queue same-name / different-ID collisions: **15**
 - Duplicate primary identities: **0**
 - Primary channel-number collisions: **0**
 - Primary entries missing channel numbers: **0**
 - Logo exceptions: **2**
 - Malformed EXTINF entries: **0**
-- Category block-order issues: **0**
+- Category block-order issues: **1**
 - Alphabetical ordering issues: **5**
 - Signed/tokenized URLs: **14**
 
@@ -62,14 +62,14 @@ Source playlist SHA-256: **2d5fbfdf614d193dbf28af0e2163dcb57ec0d9cfc0fd594d7a9de
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-11-30T03:23:11.606958+00:00** | **CURRENT** |
+| Playlist audit | **2026-11-30T03:53:12.643894+00:00** | **CURRENT** |
 | EPG coverage / two-playlist inventory | **2026-11-30T01:13:38+00:00** | **PENDING — guide missing or freshness not PASS** |
-| Stream health | **2026-11-30T03:23:51+00:00** | **CURRENT** |
-| Pre-publish gate | **2026-11-30T03:23:12+00:00** | **CURRENT** |
+| Stream health | **2026-11-30T03:54:26+00:00** | **CURRENT** |
+| Pre-publish gate | **2026-11-30T03:53:13+00:00** | **CURRENT** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
-- Latest entries change: **1380 → 1380**
-- Latest health failures: **92 → 90**
+- Latest entries change: **1380 → 1419**
+- Latest health failures: **90 → 161**
 
 Historical records are retained in reports/maintenance-history.json.

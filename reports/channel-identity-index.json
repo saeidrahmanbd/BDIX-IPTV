@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T03:23:52+00:00",
+  "generated": "2026-11-30T03:54:26+00:00",
   "channels": {
     "019de785-3a5f-738e-b2e2-f6110c5e8c09": {
       "names": [
@@ -67,10 +67,11 @@
         "8xm.pk@sd"
       ],
       "groups": [
+        "New Backups",
         "Pakistani"
       ],
-      "streams": 1,
-      "primary": 1,
+      "streams": 2,
+      "primary": 2,
       "backup": 0
     },
     "9xjalwa": {
@@ -134,6 +135,20 @@
       "streams": 7,
       "primary": 2,
       "backup": 5
+    },
+    "aajentertainment": {
+      "names": [
+        "Aaj Entertainment"
+      ],
+      "ids": [
+        "aajentertainment.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "aakaashaath": {
       "names": [
@@ -285,10 +300,11 @@
         "aljazeera.qa"
       ],
       "groups": [
-        "International"
+        "International",
+        "New Backups"
       ],
-      "streams": 1,
-      "primary": 1,
+      "streams": 2,
+      "primary": 2,
       "backup": 0
     },
     "alltimemovies": {
@@ -522,6 +538,34 @@
       "primary": 1,
       "backup": 0
     },
+    "aplustv": {
+      "names": [
+        "A-Plus TV"
+      ],
+      "ids": [
+        "aplustv.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "apnachannel": {
+      "names": [
+        "Apna Channel"
+      ],
+      "ids": [
+        "apnachannel.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "apnapunjabtv": {
       "names": [
         "Apna Punjab TV (Canada)",
@@ -566,6 +610,20 @@
       "primary": 1,
       "backup": 0
     },
+    "arymusik": {
+      "names": [
+        "ARY Musik"
+      ],
+      "ids": [
+        "arymusik.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "asianet": {
       "names": [
         "Asianet"
@@ -580,6 +638,20 @@
       "streams": 2,
       "primary": 1,
       "backup": 1
+    },
+    "asianetcinema": {
+      "names": [
+        "Asianet Cinema"
+      ],
+      "ids": [
+        "asianetcinema.in@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "asianetmiddleeast": {
       "names": [
@@ -1277,6 +1349,20 @@
       "primary": 1,
       "backup": 0
     },
+    "californiamusicchannel": {
+      "names": [
+        "CMC California Music Channel"
+      ],
+      "ids": [
+        "californiamusicchannel.us"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "cartoonnetwork": {
       "names": [
         "Cartoon Network"
@@ -1593,6 +1679,20 @@
       "primary": 1,
       "backup": 0
     },
+    "classiccinema": {
+      "names": [
+        "Classic Cinema"
+      ],
+      "ids": [
+        "classiccinema.us@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "classicmovies": {
       "names": [
         "Classic Movies"
@@ -1616,6 +1716,20 @@
       ],
       "groups": [
         "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "cmcusacountrymusicchannel": {
+      "names": [
+        "CMC-USA Country Music Channel"
+      ],
+      "ids": [
+        "cmcusacountrymusicchannel.us@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -2911,6 +3025,20 @@
       "primary": 1,
       "backup": 0
     },
+    "custom.mtv-live": {
+      "names": [
+        "MTV Live"
+      ],
+      "ids": [
+        "custom.mtv-live"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "custom.ockoexpres": {
       "names": [
         "Ocko Expres"
@@ -3958,14 +4086,16 @@
         "DD National"
       ],
       "ids": [
+        "ddnational.in@hd",
         "ddnational.in@sd"
       ],
       "groups": [
         "Backup",
-        "Indian Entertainment"
+        "Indian Entertainment",
+        "New Backups"
       ],
-      "streams": 2,
-      "primary": 1,
+      "streams": 3,
+      "primary": 2,
       "backup": 1
     },
     "ddodia": {
@@ -4975,6 +5105,20 @@
       "primary": 1,
       "backup": 0
     },
+    "expressentertainment": {
+      "names": [
+        "Express Entertainment"
+      ],
+      "ids": [
+        "expressentertainment.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "faktmarathi": {
       "names": [
         "Fakt Marathi"
@@ -5102,6 +5246,34 @@
       "primary": 1,
       "backup": 0
     },
+    "filmax": {
+      "names": [
+        "Filmax"
+      ],
+      "ids": [
+        "filmax.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "filmazia": {
+      "names": [
+        "Filmazia"
+      ],
+      "ids": [
+        "filmazia.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "fite247": {
       "names": [
         "FITE 24"
@@ -5139,6 +5311,20 @@
       ],
       "groups": [
         "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "fmhmovies": {
+      "names": [
+        "FMH Movies"
+      ],
+      "ids": [
+        "fmhmovies.us@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -5553,6 +5739,20 @@
       "primary": 3,
       "backup": 1
     },
+    "hallmarkmoviesmore": {
+      "names": [
+        "Hallmark Movies & More"
+      ],
+      "ids": [
+        "hallmarkmoviesmore.us@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "hidost": {
       "names": [
         "Hi Dost!"
@@ -5576,10 +5776,11 @@
       ],
       "groups": [
         "Backup",
-        "Indian Music"
+        "Indian Music",
+        "New Backups"
       ],
-      "streams": 2,
-      "primary": 1,
+      "streams": 3,
+      "primary": 2,
       "backup": 1
     },
     "historyhit": {
@@ -6448,6 +6649,20 @@
       "primary": 1,
       "backup": 0
     },
+    "magnificentmoviesnetwork": {
+      "names": [
+        "Magnificent Movies Network"
+      ],
+      "ids": [
+        "magnificentmoviesnetwork.us@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "mahaamax": {
       "names": [
         "Mahaa Max"
@@ -6688,6 +6903,20 @@
       ],
       "groups": [
         "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "masalatv": {
+      "names": [
+        "Masala TV"
+      ],
+      "ids": [
+        "masalatv.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -7013,6 +7242,20 @@
       "primary": 1,
       "backup": 1
     },
+    "movies": {
+      "names": [
+        "Movies!"
+      ],
+      "ids": [
+        "movies.us@kpvmld"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "moviesnow": {
       "names": [
         "Movies Now"
@@ -7078,6 +7321,20 @@
       ],
       "groups": [
         "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "msports": {
+      "names": [
+        "M Sports"
+      ],
+      "ids": [
+        "msports.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -7632,6 +7889,20 @@
       "primary": 1,
       "backup": 0
     },
+    "onegolf": {
+      "names": [
+        "One Golf"
+      ],
+      "ids": [
+        "onegolf.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "onepaschima": {
       "names": [
         "One Paschima"
@@ -7947,6 +8218,34 @@
       "primary": 1,
       "backup": 3
     },
+    "pksports": {
+      "names": [
+        "PK Sports"
+      ],
+      "ids": [
+        "pksports.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "playentertainment": {
+      "names": [
+        "Play Entertainment"
+      ],
+      "ids": [
+        "playentertainment.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "plex.tv.action.hollywood.movies.plex": {
       "names": [
         "Action Hollywood Movies"
@@ -8164,6 +8463,20 @@
       "streams": 3,
       "primary": 1,
       "backup": 2
+    },
+    "ptvhome": {
+      "names": [
+        "PTV Home"
+      ],
+      "ids": [
+        "ptvhome.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "ptvsports": {
       "names": [
@@ -8750,6 +9063,20 @@
       "primary": 2,
       "backup": 2
     },
+    "sabtv": {
+      "names": [
+        "SAB TV"
+      ],
+      "ids": [
+        "sabtv.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "sadatv": {
       "names": [
         "SADA TV"
@@ -9029,6 +9356,20 @@
       "primary": 1,
       "backup": 3
     },
+    "silverscreen": {
+      "names": [
+        "Silver Screen"
+      ],
+      "ids": [
+        "silverscreen.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "sindhtv": {
       "names": [
         "Sindh TV"
@@ -9253,6 +9594,20 @@
       ],
       "groups": [
         "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "sonymovieslatinamerica": {
+      "names": [
+        "Sony Movies Latin America"
+      ],
+      "ids": [
+        "sonymovieslatinamerica.us@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -9732,6 +10087,20 @@
       "streams": 2,
       "primary": 1,
       "backup": 1
+    },
+    "startamiltelevision": {
+      "names": [
+        "Star Tamil Television"
+      ],
+      "ids": [
+        "startamiltelevision.lk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "starutsav": {
       "names": [
@@ -10241,6 +10610,20 @@
       "primary": 1,
       "backup": 0
     },
+    "tensportspakistan": {
+      "names": [
+        "Ten Sports Pakistan"
+      ],
+      "ids": [
+        "tensportspakistan.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "thalaatv": {
       "names": [
         "Thalaa TV"
@@ -10672,6 +11055,20 @@
       "primary": 1,
       "backup": 0
     },
+    "tvoneglobal": {
+      "names": [
+        "TV One Global"
+      ],
+      "ids": [
+        "tvoneglobal.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "tvrsport": {
       "names": [
         "TVR Sport"
@@ -10686,6 +11083,76 @@
       "primary": 1,
       "backup": 0
     },
+    "tvsclassicmovies": {
+      "names": [
+        "TVS Classic Movies"
+      ],
+      "ids": [
+        "tvsclassicmovies.us@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "tvsdriveinmovie": {
+      "names": [
+        "TVS Drive In Movie"
+      ],
+      "ids": [
+        "tvsdriveinmovie.us@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "tvsfilmnoirnetwork": {
+      "names": [
+        "TVS Film Noir Network"
+      ],
+      "ids": [
+        "tvsfilmnoirnetwork.us@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "tvsmusicnetwork": {
+      "names": [
+        "TVS Music Network"
+      ],
+      "ids": [
+        "tvsmusicnetwork.us@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "tvsnostalgiamovies": {
+      "names": [
+        "TVS Nostalgia Movies"
+      ],
+      "ids": [
+        "tvsnostalgiamovies.us@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "tvssports": {
       "names": [
         "TVS Sports"
@@ -10695,6 +11162,20 @@
       ],
       "groups": [
         "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "tvswesternmovie": {
+      "names": [
+        "TVS Western Movie"
+      ],
+      "ids": [
+        "tvswesternmovie.us@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -10766,6 +11247,20 @@
       ],
       "groups": [
         "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "universalcinema": {
+      "names": [
+        "Universal Cinema"
+      ],
+      "ids": [
+        "universalcinema.us@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,

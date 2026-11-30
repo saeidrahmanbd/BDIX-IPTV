@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-11-30T03:23:12+00:00**
-Source playlist SHA-256: **2d5fbfdf614d193dbf28af0e2163dcb57ec0d9cfc0fd594d7a9deeddbc9f3074**
+Generated: **2026-11-30T03:53:13+00:00**
+Source playlist SHA-256: **250876feaeaa516808522b5f59758810e15be1ca0ee588e82b9364261623aba0**
 
 Status: **PASS**
 
-- Current entries: **1380**
+- Current entries: **1419**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -62,6 +62,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 - same-ID metadata name conflicts: 1
 - raw resolution/geoblock tags in channel names: 1
 - missing logos: 2
+- New queue candidates pending owner review: 36
 
 ## Review-queue logo gaps
 
@@ -79,7 +80,42 @@ None.
 
 ## Queue validation
 
-Queue country checks completed.
+- A-Plus TV has provisional/unverified queue country PK
+- Aaj Entertainment has provisional/unverified queue country PK
+- Apna Channel has provisional/unverified queue country PK
+- ARY Musik has provisional/unverified queue country PK
+- Classic Cinema has provisional/unverified queue country US
+- CMC California Music Channel has provisional/unverified queue country US
+- CMC-USA Country Music Channel has provisional/unverified queue country US
+- Express Entertainment has provisional/unverified queue country PK
+- Filmax has provisional/unverified queue country PK
+- Filmazia has provisional/unverified queue country PK
+- FMH Movies has provisional/unverified queue country US
+- Hallmark Movies & More has provisional/unverified queue country US
+- M Sports has provisional/unverified queue country PK
+- Magnificent Movies Network has provisional/unverified queue country US
+- Masala TV has provisional/unverified queue country PK
+- Movies! has provisional/unverified queue country US
+- MTV Live has provisional/unverified queue country US
+- One Golf has provisional/unverified queue country PK
+- PK Sports has provisional/unverified queue country PK
+- Play Entertainment has provisional/unverified queue country PK
+- PTV Home has provisional/unverified queue country PK
+- SAB TV has provisional/unverified queue country PK
+- Silver Screen has provisional/unverified queue country PK
+- Sony Movies Latin America has provisional/unverified queue country US
+- Star Tamil Television has provisional/unverified queue country LK
+- Ten Sports Pakistan has provisional/unverified queue country PK
+- TV One Global has provisional/unverified queue country PK
+- TVS Classic Movies has provisional/unverified queue country US
+- TVS Drive In Movie has provisional/unverified queue country US
+- TVS Film Noir Network has provisional/unverified queue country US
+- TVS Music Network has provisional/unverified queue country US
+- TVS Nostalgia Movies has provisional/unverified queue country US
+- TVS Western Movie has provisional/unverified queue country US
+- Universal Cinema has provisional/unverified queue country US
+- 8XM has provisional/unverified queue country PK
+- Al Jazeera has provisional/unverified queue country QA
 
 ## Missing local logo files
 

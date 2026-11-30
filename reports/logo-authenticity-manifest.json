@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T03:51:44.825709+00:00",
+  "generated_at_utc": "2026-11-30T03:54:35.868123+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -7,21 +7,21 @@
     "needs_review": "Authenticity is undocumented, the source is ambiguous, or the logo is missing."
   },
   "counts_by_playlist": {
-    "IPTV-Playlist.m3u": 1418,
+    "IPTV-Playlist.m3u": 1419,
     "International-Playlist.m3u": 3379
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "1d33af40f5a2b5b1d314a6f7c083c09382de0d6ed0245cfbcf135589b47cb085",
+    "IPTV-Playlist.m3u": "250876feaeaa516808522b5f59758810e15be1ca0ee588e82b9364261623aba0",
     "International-Playlist.m3u": "5717c07c9864013f893012123e3e3e33547cd815cdf7509a6bf3c68b0003a3d8"
   },
   "status_counts": {
-    "needs_review": 3767,
+    "needs_review": 3768,
     "generated_fallback": 2,
     "third_party_verified": 1028
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
-      "needs_review": 1387,
+      "needs_review": 1388,
       "generated_fallback": 2,
       "third_party_verified": 29
     },
@@ -30,7 +30,7 @@
       "third_party_verified": 999
     }
   },
-  "entry_count": 4797,
+  "entry_count": 4798,
   "entries": [
     {
       "playlist": "IPTV-Playlist.m3u",
@@ -18460,6 +18460,19 @@
       "tvg_id": "Zoom.in",
       "channel_id": "Zoom.in",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 2844,
+      "channel_name": "Al Jazeera",
+      "tvg_id": "AlJazeera.qa",
+      "channel_id": "AlJazeera.qa",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-jazeera.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
