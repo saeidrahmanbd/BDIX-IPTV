@@ -7,22 +7,13 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-11-30 — `IPTV-Playlist.m3u`
 
-- New channel identities: **7**
+- New channel identities: **0**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **7 / 0**
+- Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **866**
+- Logo reference changes: **1378**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
-
-Added channel identities (up to 10):
-- Citi Channel Online
-- NDTV Good Times
-- Sristi TV
-- Travelxp HD
-- WeatherSpy (India)
-- Zodiak TV
-- ATN Music (360p)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-11-30 — `International-Playlist.m3u`
