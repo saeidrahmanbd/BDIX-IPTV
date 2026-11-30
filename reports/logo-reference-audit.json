@@ -1281,9 +1281,11 @@
       "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/india/and-pictures-hd-in.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/india/dhinchaak-in.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/india/gnt-in.png": [
@@ -1293,6 +1295,7 @@
       "scripts/repair_playlist_logos.py"
     ],
     "logos/blob/main/countries/india/the-q-in.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/international/bbc-world-news-int.png": [
@@ -1316,6 +1319,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/singapore/channel-5-sg.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/turkey/powerturk-tr.png": [
@@ -1339,12 +1343,14 @@
       "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/united-states/bravo-us.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/united-states/cbs-logo-white-us.png": [
       "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/united-states/cinemax-us.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/united-states/cnbc-us.png": [
@@ -1401,6 +1407,7 @@
       "scripts/migrate_external_logos_fixed.py"
     ],
     "logos/blob/main/misc/vod/rakuten-viki-vod.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/blue-hustler-3ffbb511ff.png": [
@@ -2588,15 +2595,18 @@
       "reports/logo-source-registry.json"
     ],
     "logos/main/countries/india/and-pictures-hd-in.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/main/countries/india/dhinchaak-in.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/main/countries/india/sony-ten-3-hd-in.png": [
       "scripts/repair_playlist_logos.py"
     ],
     "logos/main/countries/india/the-q-in.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/main/countries/international/beinsports/old/horizontal/bein-sports-xtra-hz-int.png": [
@@ -2616,6 +2626,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/main/countries/singapore/channel-5-sg.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/main/countries/turkey/powerturk-tr.png": [
@@ -2633,9 +2644,11 @@
       "reports/logo-source-registry.json"
     ],
     "logos/main/countries/united-states/bravo-us.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/main/countries/united-states/cinemax-us.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/main/countries/united-states/epix-us.png": [
@@ -2650,6 +2663,7 @@
       "scripts/repair_playlist_logos.py"
     ],
     "logos/main/misc/vod/rakuten-viki-vod.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/maincast-cybersport-0b6e1be6a1.png": [
@@ -11394,6 +11408,7 @@
     ],
     "logos/and-picture-208f991fbcdf5e4545b9.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/and-pictures.png": [
@@ -12017,10 +12032,12 @@
       "reports/logo-source-registry.json"
     ],
     "logos/bbc-top-gear-0ef30aa07b1c15e263ba.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/bbc-top-gear-finland-0ef30aa07b1c15e263ba.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/bbc-world-news.png": [
       "IPTV-Playlist.m3u",
@@ -12321,6 +12338,7 @@
     ],
     "logos/bravo-a6cbe7cdde548c41be40.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bravo-farsi-tv-360p.png": [
@@ -12752,6 +12770,7 @@
     ],
     "logos/channel-118787e52776ee648504.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/channel-16.png": [
@@ -12767,6 +12786,7 @@
     ],
     "logos/channel-5-singapore-1422175e52b727166395.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/channel-52.png": [
@@ -13073,6 +13093,7 @@
     ],
     "logos/cinemax-east-0bc919c7525db3fc0a17.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/cinemax-hits-d7aa5bbda6.png": [
@@ -13888,6 +13909,7 @@
     ],
     "logos/dhinchaak-580df26d1a347f20843d.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/dhool-tv.png": [
@@ -14816,6 +14838,7 @@
     ],
     "logos/family-feud-fb6a0afeb0695598f853.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/fan-1080p.png": [
@@ -15961,6 +15984,7 @@
     ],
     "logos/hot-ones-4ee54890f4a8fde387ea.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/house-of-crime.png": [
@@ -19315,6 +19339,7 @@
     ],
     "logos/rakuten-tv-viki-3dacdbba521f35a18625.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/rally-tv-19891a8fa6.png": [
@@ -21130,6 +21155,7 @@
     ],
     "logos/theq-72843bf660ba42245c28.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/thikana.png": [
@@ -24293,6 +24319,7 @@
     ],
     "logos/and-picture-208f991fbcdf5e4545b9.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/and-pictures.png": [
@@ -24922,10 +24949,12 @@
       "reports/logo-source-registry.json"
     ],
     "logos/bbc-top-gear-0ef30aa07b1c15e263ba.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/bbc-top-gear-finland-0ef30aa07b1c15e263ba.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/bbc-world-news.png": [
       "IPTV-Playlist.m3u",
@@ -25229,6 +25258,7 @@
     ],
     "logos/bravo-a6cbe7cdde548c41be40.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bravo-farsi-tv-360p.png": [
@@ -25660,6 +25690,7 @@
     ],
     "logos/channel-118787e52776ee648504.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/channel-16.png": [
@@ -25675,6 +25706,7 @@
     ],
     "logos/channel-5-singapore-1422175e52b727166395.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/channel-52.png": [
@@ -25982,6 +26014,7 @@
     ],
     "logos/cinemax-east-0bc919c7525db3fc0a17.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/cinemax-hits-d7aa5bbda6.png": [
@@ -26802,6 +26835,7 @@
     ],
     "logos/dhinchaak-580df26d1a347f20843d.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/dhool-tv.png": [
@@ -27735,6 +27769,7 @@
     ],
     "logos/family-feud-fb6a0afeb0695598f853.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/fan-1080p.png": [
@@ -28884,6 +28919,7 @@
     ],
     "logos/hot-ones-4ee54890f4a8fde387ea.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/house-of-crime.png": [
@@ -32256,6 +32292,7 @@
     ],
     "logos/rakuten-tv-viki-3dacdbba521f35a18625.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/rally-tv-19891a8fa6.png": [
@@ -34084,6 +34121,7 @@
     ],
     "logos/theq-72843bf660ba42245c28.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/thikana.png": [
