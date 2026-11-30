@@ -149,5 +149,45 @@ class MetadataBackfillTests(unittest.TestCase):
         self.assertEqual(len(active_gaps(updated)), 0)
 
 
+
+    def test_verified_exact_overrides_correct_existing_country_and_und_language(self):
+        playlist = (
+            "#EXTM3U\\n"
+            '#EXTINF:-1 tvg-id="BiswaBangla24.us@SD" tvg-name="Biswa Bangla 24" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Biswa Bangla 24\\n'
+            "https://example.invalid/biswa.m3u8\\n"
+            '#EXTINF:-1 tvg-id="TakbeerTV.uk" tvg-name="Takbeer TV UK" tvg-country="GB" tvg-language="und" group-title="Religious",Takbeer TV UK\\n'
+            "https://example.invalid/takbeer.m3u8\\n"
+            '#EXTINF:-1 tvg-id="ZodiakTV.in@SD" tvg-name="Zodiak TV" tvg-country="IN" tvg-language="und" group-title="Indian Entertainment",Zodiak TV\\n'
+            "https://example.invalid/zodiak.m3u8\\n"
+            '#EXTINF:-1 tvg-id="019de785-3a0f-7a8d-aa40-1bc1d60c9817" tvg-name="TNT Sport 1" tvg-language="und" group-title="Sports",TNT Sport 1\\n'
+            "https://example.invalid/tnt.m3u8\\n"
+        )
+        catalogue = parse_catalogue(
+            "id,name,country,languages\\n"
+            "BiswaBangla24.us@SD,Biswa Bangla 24,BD,ben\\n"
+            "TakbeerTV.uk,Takbeer TV,GB,ara\\n"
+            "ZodiakTV.in@SD,Zodiak TV,IN,hin\\n"
+            "019de785-3a0f-7a8d-aa40-1bc1d60c9817,TNT Sports 1,US,spa\\n"
+        )
+        updated, metrics = update_playlist(playlist, catalogue)
+        self.assertIn('tvg-country="US"', updated)
+        self.assertNotIn('tvg-country="BD"', updated)
+        self.assertIn('tvg-id="TakbeerTV.uk" tvg-name="Takbeer TV UK" tvg-country="GB" tvg-language="urd;eng"', updated)
+        self.assertIn('tvg-id="ZodiakTV.in@SD" tvg-name="Zodiak TV" tvg-country="IN" tvg-language="ben"', updated)
+        self.assertIn('tvg-name="TNT Sport 1" tvg-country="GB" tvg-language="eng"', updated)
+        self.assertEqual(updated.count('tvg-country="US"'), 1)
+        self.assertEqual(updated.count('tvg-country="GB"'), 2)
+        self.assertEqual(metrics["country_fields_corrected"], 1)
+        self.assertEqual(metrics["country_fields_filled"], 1)
+        self.assertEqual(metrics["language_fields_corrected"], 3)
+        self.assertEqual(
+            [line for line in playlist.splitlines() if line.startswith(("http://", "https://"))],
+            [line for line in updated.splitlines() if line.startswith(("http://", "https://"))],
+        )
+        self.assertEqual(
+            sum(line.startswith("#EXTINF:") for line in playlist.splitlines()),
+            sum(line.startswith("#EXTINF:") for line in updated.splitlines()),
+        )
+
 if __name__ == "__main__":
     unittest.main()
