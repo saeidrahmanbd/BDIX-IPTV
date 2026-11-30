@@ -121,10 +121,15 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         reorg.register_primary_id(seen, second)
         self.assertIs(seen["gazitv.bd"], first)
 
-    def test_discovery_workflow_does_not_run_broad_playlist_reorganization(self):
+    def test_discovery_workflow_runs_existing_row_organizer_before_discovery_and_validates(self):
         workflow = Path(".github/workflows/international-channel-discovery.yml").read_text(encoding="utf-8")
-        self.assertNotIn("python scripts/reorganize_international_playlist.py", workflow)
-        self.assertIn("python scripts/validate_international_playlist.py", workflow)
+        organizer = workflow.index("python scripts/reorganize_international_playlist.py")
+        discovery = workflow.index("python scripts/discover_international_channels.py")
+        validation = workflow.index("python scripts/validate_international_playlist.py")
+        protected_check = workflow.index("python scripts/verify_international_protected.py verify")
+        self.assertLess(organizer, discovery)
+        self.assertLess(discovery, validation)
+        self.assertLess(validation, protected_check)
         lines = workflow.splitlines()
         commit_index = next(i for i, line in enumerate(lines) if line.strip() == "- name: Commit discovery changes")
         self.assertEqual(lines[commit_index + 1].strip(), "if: always() && steps.validate_international_playlist.outcome != 'skipped'")
