@@ -1,7 +1,7 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-11-30T14:08:04+00:00**
-IPTV-Playlist.m3u SHA-256: **22824456c59b346f075a0a819dc88edfce5cd911a8915abfdb26b194a8b1d445**
+Generated: **2026-11-30T14:31:02+00:00**
+IPTV-Playlist.m3u SHA-256: **cd5028e025df220ccec4ecc37a7dff3b8233a9f70984c4044bc3cc0d13c93607**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
@@ -81,7 +81,7 @@ These streams are not automatically removed. URL credentials, user information a
 | Network Payyanur | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/networkpayyanur/index.m3u8` |
 | New Vision | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/newvision2924/index.m3u8` |
 | NewStar | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/newsstar2924/index.m3u8` |
-| NM Media Channel HD | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/newmedia2924/index.m3u8` |
+| NM Media Channel | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/newmedia2924/index.m3u8` |
 | Polimer TV | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1241/master.m3u8` |
 | Q TV | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/25/master.m3u8` |
 | Raj TV | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8` |
@@ -126,7 +126,7 @@ These streams are not automatically removed. URL credentials, user information a
 | Cartoon Network | Kids | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/57.m3u8` |
 | Nick Bangla | Kids | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/64.m3u8` |
 | Pogo | Kids | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/56.m3u8` |
-| RiC.today | Kids | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/test_ric_international_avc_25p/playlist.m3u8` |
+| RiC today | Kids | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/test_ric_international_avc_25p/playlist.m3u8` |
 | Sony Yay! | Kids | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/23.m3u8` |
 | TVCARiB Kids & Teens | Kids | credential-bearing route pattern (values redacted) | `https://cdn.mycloudstream.io/hls/live/REDACTED/REDACTED/index.m3u8` |
 | WOW Kidz Hindi | Kids | sensitive query parameter (value redacted) | `https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=REDACTED` |
@@ -162,7 +162,7 @@ These streams are not automatically removed. URL credentials, user information a
 | Eurosport 2 | Sports | credential-bearing route pattern (values redacted) | `https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/REDACTED/REDACTED/playlist.m3u8` |
 | Eurosport 4K Czechia | Sports | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/esp_4k_atk/playlist.m3u8` |
 | Fast&FunBox | Sports | credential-bearing route pattern (values redacted) | `https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8` |
-| Fox Sports 501 HD | Sports | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/4748.ts` |
+| Fox Sports 501 | Sports | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/4748.ts` |
 | Golf + | Sports | credential-bearing route pattern (values redacted) | `http://tv.streambox.fr/live/REDACTED/REDACTED/49.m3u8` |
 | Kanal1 Sport | Sports | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/test_arenasport/playlist.m3u8` |
 | Kanal1 XTRA | Sports | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8` |
@@ -175,7 +175,7 @@ These streams are not automatically removed. URL credentials, user information a
 | Real Madrid TV | Sports | credential-bearing route pattern (values redacted) | `https://rmtv.akamaized.net/hls/live/REDACTED/REDACTED/master.m3u8` |
 | Real Madrid TV English | Sports | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/real_madrid_tv/index.m3u8` |
 | Red Bull TV | Sports | credential-bearing route pattern (values redacted) | `http://rbmn-live.akamaized.net/hls/live/REDACTED/REDACTED/master_3360.m3u8` |
-| SKY SPORTS 4K | Sports | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/581307.ts` |
+| SKY SPORTS | Sports | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/581307.ts` |
 | Sky Sports Cricket | Sports | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/25.m3u8` |
 | Sony Sports Ten 1 | Sports | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/12.m3u8` |
 | Sony Sports Ten 2 | Sports | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/13.m3u8` |
@@ -194,9 +194,9 @@ These streams are not automatically removed. URL credentials, user information a
 | Star Sports Khel | Sports | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/151/151_0.m3u8` |
 | Star Sports Select 1 | Sports | sensitive query parameter (value redacted) | `http://103.114.11.37:8081/Star-select-1/index.m3u8?token=REDACTED` |
 | Star Sports Select 2 | Sports | sensitive query parameter (value redacted) | `http://103.114.11.37:8081/Star-select-2/index.m3u8?token=REDACTED` |
-| Star Sports Select 2 HD | Sports | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/148801.ts` |
+| Star Sports Select 2 | Sports | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/148801.ts` |
 | Ten Cricket | Sports | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/19.m3u8` |
-| Ten Sports HD | Sports | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/98.ts` |
+| Ten Sports | Sports | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/98.ts` |
 | TR Sport | Sports | credential-bearing route pattern (values redacted) | `https://livetr.teleromagna.it/mia/live/playlist.m3u8` |
 | TVRI Sport | Sports | credential-bearing route pattern (values redacted) | `https://ott-balancer.tvri.go.id/live/REDACTED/REDACTED/hls/SportHD.m3u8` |
 | Unite8 Sports 1 | Sports | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/35.m3u8` |

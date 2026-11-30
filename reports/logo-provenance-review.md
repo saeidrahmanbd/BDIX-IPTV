@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-11-30T14:08:20+00:00**
+Generated: **2026-11-30T14:31:18+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **22824456c59b346f075a0a819dc88edfce5cd911a8915abfdb26b194a8b1d445**
+- IPTV-Playlist.m3u SHA-256: **cd5028e025df220ccec4ecc37a7dff3b8233a9f70984c4044bc3cc0d13c93607**
 - International-Playlist.m3u SHA-256: **c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 125 | 2 | 1792 |
+| IPTV-Playlist.m3u | 0 | 121 | 2 | 1796 |
 | International-Playlist.m3u | 0 | 999 | 0 | 2380 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4172**
+- Logos needing attribution review: **4176**
 - Unofficial fallback logos: **2**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4172 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4176 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -90,12 +90,10 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | b4u-kadak.png | B4U Kadak | B4UKadak.in@SD |
 | b4u-kadak.png | Kadak | Kadak |
 | bangla-tv-9e5f3366c8.png | Bangla TV | BanglaTV.bd |
-| bangla-tv-9e5f3366c8.png | Bangla TV HD | bangla_tv_hd |
+| bangla-tv-9e5f3366c8.png | Bangla TV | bangla_tv_hd |
 | bein-sports.png | beIN SPORTS Arabic | beINSports.qa@MENA |
 | bein-sports.png | beIN SPORTS | custom.beinsports.qa |
-| bhi-channel.png | BHI Channel | BHI.Channel.in |
-| bhi-channel.png | BHI Channel | custom.bhichannelbackup |
-| channel-118787e52776ee648504.png | Первый Музыкальный Канал Россия HD | custom.firstmusicchannelruhd |
+| channel-118787e52776ee648504.png | Первый Музыкальный Канал Россия | custom.firstmusicchannelruhd |
 | channel-118787e52776ee648504.png | Матур ТВ | custom.maturtv |
 | claro-sports-1f0c0ac492.png | Claro Sports | ClaroSports.mx@SD |
 | claro-sports-1f0c0ac492.png | Claro Sports 1 | custom.clarosports1 |
@@ -113,13 +111,12 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | epic-bhojpuri.png | Epic Bhojpuri Digital | EpicBhojpuriDigital.in |
 | espn-2-latin-america-884126da40.png | ESPN 2 Argentina | ESPN2.ar |
 | espn-2-latin-america-884126da40.png | ESPN 2 Latin America | custom.espn2latinamerica |
-| espn-6-latin-america-d2cb135b2b4f86ef5cd3.png | ESPN 6 HD | ESPN6HD.sports |
+| espn-6-latin-america-d2cb135b2b4f86ef5cd3.png | ESPN 6 | ESPN6HD.sports |
 | espn-6-latin-america-d2cb135b2b4f86ef5cd3.png | ESPN 6 | custom.espn6latinamerica |
 | espn.png | ESPN | ESPN.us |
 | espn.png | ESPN CO | ESPNCO.sports |
-| espn.png | ESPN Premium (Argentina) HD | ESPNPremium.ar@HD |
+| espn.png | ESPN Premium (Argentina) | ESPNPremium.ar@HD |
 | espn.png | ESPN S2 | ESPNS2.sports |
-| espn.png | ESPN 3 | custom.espn3 |
 | espn.png | ESPN Argentina | custom.espnargentina |
 | espn.png | ESPN Premium | custom.espnpremium |
 | espn.png | ESPN Premium Chile | custom.espnpremiumchile |
@@ -138,7 +135,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | fashion-tv-aa7f9461cf.png | FashionTV Secrets | FashionTVSecrets.fr@HD |
 | fite-24-7.png | FITE 24 | FITE247.us |
 | fite-24-7.png | FITE 24/7 | FITE247.us@SD |
-| fox-sports.png | Fox Sports 501 HD | Fox.501.uk |
+| fox-sports.png | Fox Sports 501 | Fox.501.uk |
 | fox-sports.png | FOX Sports | fox.sports.com |
 | goldmines-movies.png | Goldmines Movies | GoldminesMovies.in@SD |
 | goldmines-movies.png | Goldmines Movies 2 | goldmines.movies.2.in |
@@ -171,9 +168,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | peace-tv-urdu.png | Peace TV Urdu | PeaceTVUrdu.in |
 | ptc-punjabi.png | PTC Punjabi | PTCPunjabi.in@SD |
 | ptc-punjabi.png | PTC Punjabi Canada | PTCPunjabiCanada.ca |
-| red-bull-tv.png | Red Bull TV | RedBullTV.at@EUMENA |
-| red-bull-tv.png | Red Bull TV | custom.redbulltv |
-| repaired-star-plus-166000bdde.png | Star Plus HD | StarPlus.in |
+| repaired-star-plus-166000bdde.png | Star Plus | StarPlus.in |
 | repaired-star-plus-166000bdde.png | Star Plus | StarPlus.in@HD |
 | saudi-quran-168a35b98fb7c665bce6.png | Saudi Quran TV | SaudiQuranTV.sa |
 | saudi-quran-168a35b98fb7c665bce6.png | Saudi Quran | saudi_quran |
@@ -184,7 +179,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | setanta-sports-1-eurasia.png | Setanta Sports 1 | custom.setantasports1 |
 | setanta-sports-1-eurasia.png | Setanta Sports 3 | custom.setantasports3 |
 | sony-entertainment-tv.png | Sony Entertainment TV | SonyEntertainmentTelevision.in@HD |
-| sony-entertainment-tv.png | Sony Entertainment HD | sony_entertainmaint_hd |
+| sony-entertainment-tv.png | Sony Entertainment | sony_entertainmaint_hd |
 | sony-max.png | Sony Max HD | SonyMax.in@HD |
 | sony-max.png | Sony Max | SonyMax.in@SD |
 | sony-sports-ten-2.png | Sony Sports Ten 2 | SonySportsTen2.in@HD |
@@ -198,13 +193,12 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | srk.png | SRK | SRK.bd |
 | srk.png | SRK TV | SRKTV.bd |
 | star-sports-select-2.png | Star Sports Select 2 | StarSportsSelect2.in@SD |
-| star-sports-select-2.png | Star Sports Select 2 HD | starsportsselect1.in |
+| star-sports-select-2.png | Star Sports Select 2 | starsportsselect1.in |
 | sunnah-tv.png | Makkah Live | MakkahLive.sa |
 | sunnah-tv.png | Al Sunnah Al Nabawiyah | custom.alsunnahalnabawiyah |
-| ten-sports-pakistan-34682c032cf2dc5d12e9.png | Ten Sports HD | TenSports.pk |
+| ten-sports-pakistan-34682c032cf2dc5d12e9.png | Ten Sports | TenSports.pk |
 | ten-sports-pakistan-34682c032cf2dc5d12e9.png | Ten Sports Pakistan | TenSportsPakistan.pk@SD |
 | tnt-sports-1.png | TNT Sport 1 | 019de785-3a0f-7a8d-aa40-1bc1d60c9817 |
-| tnt-sports-1.png | TNT Sports Premium | TNTSportsPremium.cl@ArgentinaHD |
 | tnt-sports-1.png | TNT Sports | custom.tntsports |
 | tnt-sports-1.png | TNT Sports Premium | custom.tntsportspremium |
 | tvs-drive-in-movie-576p-d0b4166233.png | TVS Drive In Movie | TVSDriveInMovie.us@SD |

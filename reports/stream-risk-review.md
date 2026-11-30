@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-11-30T14:08:04+00:00**
-IPTV-Playlist.m3u SHA-256: **22824456c59b346f075a0a819dc88edfce5cd911a8915abfdb26b194a8b1d445**
+Generated: **2026-11-30T14:31:02+00:00**
+IPTV-Playlist.m3u SHA-256: **cd5028e025df220ccec4ecc37a7dff3b8233a9f70984c4044bc3cc0d13c93607**
 
 Generated from the current playlist and latest available stream-health report. This review is non-destructive; no stream URL was changed or deleted.
 
@@ -22,8 +22,8 @@ Generated from the current playlist and latest available stream-health report. T
 | Metric | Count |
 |---|---:|
 | Streams tested | 1919 |
-| Reachable | 1791 |
-| Failed this check | 128 |
+| Reachable | 1786 |
+| Failed this check | 133 |
 | Persistent failures (3+ consecutive) | 3 |
 
 ### Persistent failures
@@ -88,11 +88,11 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | BEIN SPORTS 4 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78381.ts |
 | BEIN SPORTS 5 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78382.ts |
 | beIN Sports 7 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/652316.ts |
-| Fox Sports 501 HD | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/4748.ts |
-| SKY SPORTS 4K | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/581307.ts |
+| Fox Sports 501 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/4748.ts |
+| SKY SPORTS | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/581307.ts |
 | Sony Sports Ten 3 HD Hindi | Sports | rgkkw.live:8080 | /live/[REDACTED]/[REDACTED]/98863.ts |
-| Star Sports Select 2 HD | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/148801.ts |
-| Ten Sports HD | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/98.ts |
+| Star Sports Select 2 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/148801.ts |
+| Ten Sports | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/98.ts |
 | beIN SPORTS 3 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/89342.ts |
 | beIN SPORTS 6 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78383.ts |
 | Cricbuzz | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/2494.ts |

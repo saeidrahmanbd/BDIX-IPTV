@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T14:08:04+00:00",
+  "generated": "2026-11-30T14:31:02+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -1697,7 +1697,7 @@
     },
     "bangla_tv_hd": {
       "names": [
-        "Bangla TV HD"
+        "Bangla TV"
       ],
       "ids": [
         "bangla_tv_hd"
@@ -1945,11 +1945,12 @@
         "bhi.channel.in"
       ],
       "groups": [
+        "Backup",
         "Indian Bangla"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "bhojpuricinema": {
       "names": [
@@ -3302,7 +3303,7 @@
     },
     "comedytv": {
       "names": [
-        "Comedy.TV"
+        "Comedy TV"
       ],
       "ids": [
         "comedytv.us@sd"
@@ -3755,20 +3756,6 @@
       ],
       "streams": 2,
       "primary": 1,
-      "backup": 1
-    },
-    "custom.bhichannelbackup": {
-      "names": [
-        "BHI Channel"
-      ],
-      "ids": [
-        "custom.bhichannelbackup"
-      ],
-      "groups": [
-        "Backup"
-      ],
-      "streams": 1,
-      "primary": 0,
       "backup": 1
     },
     "custom.biz-music-uz-music": {
@@ -4331,7 +4318,7 @@
     },
     "custom.firstmusicchannelruhd": {
       "names": [
-        "Первый Музыкальный Канал Россия HD"
+        "Первый Музыкальный Канал Россия"
       ],
       "ids": [
         "custom.firstmusicchannelruhd"
@@ -4978,9 +4965,9 @@
         "Backup",
         "Sports"
       ],
-      "streams": 8,
+      "streams": 9,
       "primary": 1,
-      "backup": 7
+      "backup": 8
     },
     "custom.sananda-tv": {
       "names": [
@@ -5386,11 +5373,12 @@
         "custom.tntsportspremium"
       ],
       "groups": [
+        "Backup",
         "Sports"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "custom.topbarca": {
       "names": [
@@ -7040,7 +7028,7 @@
     },
     "espn6hd.sports": {
       "names": [
-        "ESPN 6 HD"
+        "ESPN 6"
       ],
       "ids": [
         "espn6hd.sports"
@@ -7082,7 +7070,7 @@
     },
     "espnpremium": {
       "names": [
-        "ESPN Premium (Argentina) HD"
+        "ESPN Premium (Argentina)"
       ],
       "ids": [
         "espnpremium.ar@hd"
@@ -7532,7 +7520,7 @@
     },
     "fightbox": {
       "names": [
-        "FightBox HD"
+        "FightBox"
       ],
       "ids": [
         "fightbox.nl@hd"
@@ -7787,7 +7775,7 @@
     },
     "fox.501": {
       "names": [
-        "Fox Sports 501 HD"
+        "Fox Sports 501"
       ],
       "ids": [
         "fox.501.uk"
@@ -11475,7 +11463,7 @@
     },
     "nmmediachannelhd": {
       "names": [
-        "NM Media Channel HD"
+        "NM Media Channel"
       ],
       "ids": [
         "nmmediachannelhd.in@sd"
@@ -11809,7 +11797,7 @@
     },
     "onsports": {
       "names": [
-        "ON Sports HD"
+        "ON Sports"
       ],
       "ids": [
         "onsports.vn@hd"
@@ -13202,20 +13190,6 @@
       "primary": 1,
       "backup": 0
     },
-    "redbulltv": {
-      "names": [
-        "Red Bull TV"
-      ],
-      "ids": [
-        "redbulltv.at@eumena"
-      ],
-      "groups": [
-        "Backup"
-      ],
-      "streams": 1,
-      "primary": 0,
-      "backup": 1
-    },
     "redcarpettvinternational": {
       "names": [
         "Red Carpet TV International"
@@ -13262,7 +13236,7 @@
     },
     "rictoday": {
       "names": [
-        "RiC.today"
+        "RiC today"
       ],
       "ids": [
         "rictoday.de@hd"
@@ -13969,7 +13943,7 @@
     },
     "skysports1": {
       "names": [
-        "SKY SPORTS 4K"
+        "SKY SPORTS"
       ],
       "ids": [
         "skysports1.nz"
@@ -14097,7 +14071,7 @@
     },
     "sony_entertainmaint_hd": {
       "names": [
-        "Sony Entertainment HD"
+        "Sony Entertainment"
       ],
       "ids": [
         "sony_entertainmaint_hd"
@@ -14489,7 +14463,7 @@
     },
     "sportextra": {
       "names": [
-        "Sport Extra HD"
+        "Sport Extra"
       ],
       "ids": [
         "sportextra.ro@hd"
@@ -14517,7 +14491,7 @@
     },
     "sportoutdoortv": {
       "names": [
-        "SportOutdoor.tv"
+        "SportOutdoor tv"
       ],
       "ids": [
         "sportoutdoortv.it"
@@ -14603,7 +14577,7 @@
     },
     "starbharat": {
       "names": [
-        "Star Bharat HD"
+        "Star Bharat"
       ],
       "ids": [
         "starbharat.in"
@@ -14688,8 +14662,7 @@
     },
     "starplus": {
       "names": [
-        "Star Plus",
-        "Star Plus HD"
+        "Star Plus"
       ],
       "ids": [
         "starplus.in",
@@ -14805,7 +14778,7 @@
     "starsportsselect1": {
       "names": [
         "Star Sports Select 1",
-        "Star Sports Select 2 HD"
+        "Star Sports Select 2"
       ],
       "ids": [
         "starsportsselect1.in",
@@ -15529,7 +15502,7 @@
     },
     "tensports": {
       "names": [
-        "Ten Sports HD"
+        "Ten Sports"
       ],
       "ids": [
         "tensports.pk"
@@ -15812,20 +15785,6 @@
       "primary": 1,
       "backup": 0
     },
-    "tntsportspremium": {
-      "names": [
-        "TNT Sports Premium"
-      ],
-      "ids": [
-        "tntsportspremium.cl@argentinahd"
-      ],
-      "groups": [
-        "Backup"
-      ],
-      "streams": 1,
-      "primary": 0,
-      "backup": 1
-    },
     "tollytv": {
       "names": [
         "Tolly TV"
@@ -15986,7 +15945,7 @@
     },
     "travelxp": {
       "names": [
-        "Travelxp HD"
+        "Travelxp"
       ],
       "ids": [
         "travelxp.in@hd"
