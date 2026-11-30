@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-11-30T03:09:49+00:00**
+Generated: **2026-11-30T03:11:47+00:00**
 Stream URL inventory SHA-256: **9c78a6e253efad148d4d138aac2fa6cffe7b0da79f82b95328a1fb25241c6b96**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **1380**
-- Reachable: **1291**
-- Failed this check: **89**
+- Reachable: **1289**
+- Failed this check: **91**
 - Persistent failures (3+ consecutive): **3**
-- Intermittent failures: **87**
+- Intermittent failures: **89**
 - Primary tested: **810**
 - Backup tested: **503**
 - Review-queue entries tested: **67**
@@ -23,8 +23,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Only HTTP 404 and 410 count as definitive failures; all other HTTP statuses and network/authentication errors are inconclusive.
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
-- HTTP 404/410 (definitive): **24**
-- Inconclusive HTTP/network failure: **65**
+- HTTP 404/410 (definitive): **25**
+- Inconclusive HTTP/network failure: **66**
 
 ## Persistent Failures
 
@@ -68,8 +68,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Star Sports 2** — Backup — streak 0 days — HTTP 403
 - **Thikana TV** — Backup — streak 1 days — HTTP 404
 - **Thikana TV** — Backup — streak 0 days — HTTP 404
+- **Channel 16** — Bangladesh — streak 0 days — HTTP 500
 - **Channel I** — Bangladesh — streak 1 days — HTTP 404
-- **NRB TV** — Bangladesh — streak 0 days — HTTP 500
 - **Thikana TV** — Bangladesh — streak 1 days — HTTP 404
 - **Sony Aath** — Indian Bangla — streak 2 days — HTTP 404
 - **Apna Punjab TV (Canada)** — Indian Entertainment — streak 2 days — HTTP 404
@@ -78,6 +78,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Kairali Arabia** — Indian Entertainment — streak 0 days — HTTP 403
 - **Malappuram Cable Vision** — Indian Entertainment — streak 0 days — HTTP 404
 - **Manoranjan TV** — Indian Entertainment — streak 1 days — HTTP 404
+- **Periyar Vision** — Indian Entertainment — streak 0 days — HTTP 503
 - **Siri Kannada** — Indian Entertainment — streak 0 days — HTTP 403
 - **Sony Pal** — Indian Entertainment — streak 0 days — Other
 - **Star Utsav** — Indian Entertainment — streak 0 days — Other
@@ -101,6 +102,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **CCTV Kunnamkulam** — Review — streak 0 days — TLS
 - **Colors Bangla** — Review — streak 2 days — HTTP 404
 - **DBC News** — Review — streak 0 days — Network
+- **Dangal** — Review — streak 1 days — HTTP 404
 - **Duronto TV** — Review — streak 4 days — HTTP 404
 - **Ekhon TV** — Review — streak 0 days — TLS
 - **Enter TV** — Review — streak 0 days — HTTP 530
