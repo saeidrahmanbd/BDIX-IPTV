@@ -1901,7 +1901,7 @@ https://aym-as.otteravision.com/aym/as/as_1080p.m3u8
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 #EXTINF:-1 tvg-id="BahrainSports2.bh@SD" tvg-name="Bahrain Sports 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bahrain-sports-2.png" tvg-chno="610" channel-id="BahrainSports2.bh@SD" tvg-country="BH" tvg-language="eng" group-title="Sports",Bahrain Sports 2
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
-#EXTINF:-1 tvg-id="BeinESP.intl" tvg-name="Bein ESP" tvg-chno="1157" channel-id="BeinESP.intl" tvg-language="spa" group-title="Sports" tvg-country="US",Bein ESP
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-xtra-en-espanol.png" tvg-id="BeinESP.intl" tvg-name="Bein ESP" tvg-chno="1157" channel-id="BeinESP.intl" tvg-language="spa" group-title="Sports" tvg-country="US",Bein ESP
 https://bein-esp-xumo.amagi.tv/playlistR480p.m3u8
 #EXTINF:-1 tvg-id="custom.beinsports.qa" tvg-name="beIN SPORTS" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports.png" tvg-chno="721" channel-id="custom.beinsports.qa" tvg-country="QA" tvg-language="ara" group-title="Sports",beIN SPORTS
 https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
