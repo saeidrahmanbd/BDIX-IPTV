@@ -99,39 +99,6 @@ The following channel records expose feed language metadata. The corresponding l
 
 These are community-maintained channel records; they are used as explicit feed-language evidence, not as a substitute for primary broadcaster confirmation where a record is missing or ambiguous.
 
-## Additional sports-feed language verification
-
-Further channel-specific language checks were made against iptv-org feed records and official/independent listings:
-
-- eSports Max TV — Spanish: https://iptv-org.github.io/channels/ve/eSportsMaxTV
-- FITE 24/7 — English: https://iptv-org.github.io/channels/us/FITE247
-- FUTV — Spanish: https://iptv-org.github.io/channels/cr/FUTV
-- Game+ — English: https://iptv-org.github.io/channels/ca/GamePlus
-- Golf+ — French: https://iptv-org.github.io/channels/fr/GolfPlus
-- Golf Network — Japanese/English: https://iptv-org.github.io/channels/jp/GolfNetwork
-- HBCU-GO Sports — English: https://iptv-org.github.io/channels/us/HBCUGOSports
-- L1 Max — Spanish: https://publiciptv.com/channels/l1maxpe ; official L1 Max language details: https://l1max.com/que-es-1190-sports
-- Match! Premier — Russian: https://iptv-org.github.io/channels/ru/MatchPremier
-- Match4 — Hungarian: https://www.telekom.hu/rolunk/static/sw/file/lakossagi-aszf-2d-m-fuggelek-csatornakiosztasok-20251201-uj.pdf
-- Milan TV — Italian: https://iptv-org.github.io/channels/it/MilanTV
-- Nitro — German: https://iptv-org.github.io/channels/de/Nitro
-- Persiana Fight — Persian: https://iptv-org.github.io/channels/fr/PersianaFight
-- Prima Sport 1/2/4 — Romanian: https://www.tvchannellists.com/w/List_of_channels_on_NextGen_%28Digital%29 ; https://www.tvchannellists.com/w/List_of_channels_on_Prima_Play
-- Prima Sport Czechia — Czech: https://mavise.obs.coe.int/advanced-search?provider=15894 ; https://www.satfrq.com/EN/Language/Czech
-- Red Bull TV — English main EU/MENA feed: https://iptv-org.github.io/channels/at/RedBullTV
-- RugbyPass TV — English-only commentary: https://info.rugbypass.tv/faqs
-- Sport 2 Ukraine — Ukrainian: https://iptv-org.github.io/channels/ua/Sport2
-- Star Sports Select 2 — English: https://iptv-org.github.io/channels/in/StarSportsSelect2
-- T Sports 7 — Thai: https://iptv-org.github.io/channels/th/TSports7
-- TNT Sports Premium — Spanish: https://iptv-org.github.io/channels/cl/TNTSportsPremium
-- viju+ Sport — Russian: https://www.satfrq.com/EN/Language/Russian
-- Win+ Futbol — Spanish: https://iptv-org.github.io/channels/co/WinPlusFutbol
-- World Billiards — English: https://iptv-org.github.io/channels/pl/WorldBilliards
-- Formula 1 AntenaPlay — English: https://invisiblenetwork.ai/live/Formula1AntenaPlay.ro
-- Formula 2 AntenaPlay — Romanian: https://teleora.cc/watch/formula-2-antenaplay?c=ro
-
-Country-specific Eurosport feed names were matched to their localized editions: Romania (`ron`), Czechia (`ces`), Hungary (`hun`), and Bulgaria (`bul`). The playlist's Formula 1 AntenaPlay row is English, while Formula 2 AntenaPlay is Romanian; the two feeds were not assigned the same language merely because they share a platform.
-
 ## Backup channel-number reconciliation
 
 - 633 Backup rows received the existing primary `tvg-chno` for the same exact `tvg-id` / `channel-id` identity, where the primary number was unique.
@@ -143,7 +110,7 @@ Country-specific Eurosport feed names were matched to their localized editions: 
 - Playlist entries: 1,919 (unchanged)
 - Stream URLs: unchanged
 - Remaining active primary metadata gaps: 58 missing `tvg-country`; 55 missing `tvg-logo`
-- Remaining `tvg-language=\"und\"` rows: 201 (unknown/ambiguous languages remain explicitly undetermined)
+- Remaining `tvg-language=\"und\"` rows: 249 (unknown/ambiguous languages remain explicitly undetermined)
 - Remaining Backup rows without `tvg-chno`: 3
 
 ## Deliberately left unresolved
