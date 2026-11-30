@@ -371,5 +371,17 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertNotIn('group-title="Backup"', output)
 
 
+class InternationalDiscoveryWorkflowWiringTests(unittest.TestCase):
+    def test_existing_international_orphan_organizer_runs_before_discovery(self):
+        workflow = (ROOT / ".github" / "workflows" / "international-channel-discovery.yml").read_text(encoding="utf-8")
+        organizer = workflow.index("python scripts/reorganize_international_playlist.py")
+        discovery = workflow.index("python scripts/discover_international_channels.py")
+        validation = workflow.index("python scripts/validate_international_playlist.py")
+        protected_check = workflow.index("python scripts/verify_international_protected.py verify")
+        self.assertLess(organizer, discovery)
+        self.assertLess(discovery, validation)
+        self.assertLess(validation, protected_check)
+
+
 if __name__ == "__main__":
     unittest.main()
