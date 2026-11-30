@@ -522,7 +522,7 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e5b9db1cc184406bb97159da2f120f91/in
 https://d2lk5u59tns74c.cloudfront.net/out/v1/950fc69666474351bde0a32b9600c804/index.m3u8
 #EXTINF:-1 tvg-id="DDHimachalPradesh.in@SD" tvg-language="hin" channel-id="DDHimachalPradesh.in@SD" tvg-logo="logos/dd-himachal-pradesh.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="DD Himachal Pradesh",DD Himachal Pradesh
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8
-#EXTINF:-1 tvg-id="DDIndia.in@SD" tvg-language="eng" tvg-logo="logos/dd-india.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="DD India",DD India
+#EXTINF:-1 tvg-id="DDIndia.in@SD" tvg-language="eng" tvg-logo="logos/dd-india.png" tvg-country="IN" channel-id="DDIndia.in@SD" group-title="Indian Entertainment" tvg-name="DD India",DD India
 https://mumbai-edge.smartplaytv.in/DDIndia/index.m3u8
 #EXTINF:-1 tvg-id="DDJharkhand.in@SD" tvg-language="hin" channel-id="DDJharkhand.in@SD" tvg-logo="logos/dd-jharkhand.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="DD Jharkhand",DD Jharkhand
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e8c3741f8c154d3185831f4e31777fb2/index.m3u8
@@ -596,9 +596,9 @@ https://neotv.ottlive.co.in/gtcpunjabiusa/index.m3u8
 https://cdn.pishow.tv/ott/live/224/master.m3u8
 #EXTINF:-1 tvg-id="InTravel.in@HD" channel-id="InTravel.in@HD" tvg-language="eng" tvg-logo="logos/intravel.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="InTravel",InTravel
 https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="JaihindTV.in@SD" tvg-language="und" tvg-logo="logos/jaihind-tv.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Jaihind TV",Jaihind TV
+#EXTINF:-1 tvg-id="JaihindTV.in@SD" tvg-language="und" tvg-logo="logos/jaihind-tv.png" tvg-country="IN" channel-id="JaihindTV.in@SD" group-title="Indian Entertainment" tvg-name="Jaihind TV",Jaihind TV
 https://mumt03.tangotv.in/Dsly5z3HJAIHIND/index.m3u8
-#EXTINF:-1 tvg-id="JeevanTV.in@SD" tvg-language="mal" tvg-logo="logos/jeevan-tv.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Jeevan TV",Jeevan TV
+#EXTINF:-1 tvg-id="JeevanTV.in@SD" tvg-language="mal" tvg-logo="logos/jeevan-tv.png" tvg-country="IN" channel-id="JeevanTV.in@SD" group-title="Indian Entertainment" tvg-name="Jeevan TV",Jeevan TV
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/JeevanTV.m3u8
 #EXTINF:-1 tvg-id="Jonack.in@SD" tvg-language="asm" channel-id="Jonack.in@SD" tvg-logo="logos/jonack.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Jonack",Jonack
 https://cdn.pishow.tv/ott/live/10006/master.m3u8
@@ -666,7 +666,7 @@ https://mumt01.tangotv.in/O5aw8Zn3PEARTV/index.m3u8
 https://vglivessai.akamaized.net/ptnr-lgtv/title-Pitaara_Comedy_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5a5410c0-1b79-4adc-9243-0139b249798b/playlist.m3u8
 #EXTINF:-1 tvg-id="PolimerTV.in@SD" tvg-language="tam" channel-id="PolimerTV.in@SD" tvg-logo="logos/polimer-tv.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Polimer TV",Polimer TV
 https://cdn.pishow.tv/ott/live/1241/master.m3u8
-#EXTINF:-1 tvg-id="PowranMedia.in@SD" channel-id="PowranMedia.in@SD" tvg-logo="logos/powran-media-d326e8b214151a457ce1.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Powran Media [ ]",Powran Media [ ]
+#EXTINF:-1 tvg-id="PowranMedia.in@SD" channel-id="PowranMedia.in@SD" tvg-logo="logos/powran-media-d326e8b214151a457ce1.png" tvg-country="IN" tvg-language="und" group-title="Indian Entertainment" tvg-name="Powran Media [ ]",Powran Media [ ]
 https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
 #EXTINF:-1 tvg-id="PravasiChannel.in@SD" tvg-language="und" channel-id="PravasiChannel.in@SD" tvg-logo="logos/pravasi-channel.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Pravasi Channel",Pravasi Channel
 https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
@@ -704,7 +704,7 @@ http://cdn12.henico.net:8080/live/sadatv/index.m3u8
 https://mumt04.tangotv.in/m18aqlK4SAFARITV/index.m3u8
 #EXTINF:-1 tvg-id="SanaPlus.in@SD" channel-id="SanaPlus.in@SD" tvg-language="hin" tvg-logo="logos/sana-plus.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Sana Plus",Sana Plus
 https://galaxyott.live/hls/sanaplus.m3u8
-#EXTINF:-1 tvg-id="SansadTV2.in@HD" tvg-language="und" tvg-logo="logos/sansad-tv-2.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Sansad TV 2",Sansad TV 2
+#EXTINF:-1 tvg-id="SansadTV2.in@HD" tvg-language="und" tvg-logo="logos/sansad-tv-2.png" tvg-country="IN" channel-id="SansadTV2.in@HD" group-title="Indian Entertainment" tvg-name="Sansad TV 2",Sansad TV 2
 https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8
 #EXTINF:-1 tvg-id="ShemarooMarathiBana.in@SD" tvg-language="mar" channel-id="ShemarooMarathiBana.in@SD" tvg-logo="logos/shemaroo-marathi-bana.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Shemaroo Marathi Bana",Shemaroo Marathi Bana
 https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8
@@ -824,7 +824,7 @@ https://cdn.rabta.stream/M-Sports/index.m3u8
 https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
 #EXTINF:-1 tvg-id="PeaceTVUrdu.pk" channel-id="PeaceTVUrdu.pk" tvg-language="urd" tvg-logo="logos/peace-tv-urdu.png" tvg-country="PK" group-title="Pakistani" tvg-name="Peace TV Urdu",Peace TV Urdu
 https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8
-#EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-language="und" tvg-logo="logos/ptv-sports.png" tvg-country="PK" group-title="Pakistani" tvg-name="PTV Sports",PTV Sports
+#EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-language="und" tvg-logo="logos/ptv-sports.png" tvg-country="PK" channel-id="PTVSports.pk@SD" group-title="Pakistani" tvg-name="PTV Sports",PTV Sports
 http://103.250.28.74:8000/play/a019/index.m3u8
 #EXTINF:-1 tvg-id="SeeTV.pk" channel-id="SeeTV.pk" tvg-language="urd" tvg-logo="logos/see-tv.png" tvg-country="PK" group-title="Pakistani" tvg-name="See TV",See TV
 https://vodzong.mjunoon.tv:8087/streamtest/SeeTV-156/playlist.m3u8
@@ -2412,7 +2412,7 @@ http://149.100.11.235:8080/Mazzika/index.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 #EXTINF:-1 tvg-id="MegaBox.ni@SD" tvg-language="spa" channel-id="MegaBox.ni@SD" tvg-logo="logos/megabox-abc7abdfb8.png" tvg-country="NI" tvg-content="Music" group-title="International" tvg-name="MegaBox",MegaBox
 https://hdbox.chunklistv.com/live?stream=megabox
-#EXTINF:-1 tvg-id="MeiAhMovieChannel.hk@SD" tvg-language="und" tvg-logo="logos/mei-ah-movie-channel.png" tvg-country="HK" tvg-content="Movies" group-title="International" tvg-name="Mei Ah Movie Channel",Mei Ah Movie Channel
+#EXTINF:-1 tvg-id="MeiAhMovieChannel.hk@SD" tvg-language="und" tvg-logo="logos/mei-ah-movie-channel.png" tvg-country="HK" tvg-content="Movies" channel-id="MeiAhMovieChannel.hk@SD" group-title="International" tvg-name="Mei Ah Movie Channel",Mei Ah Movie Channel
 http://103.172.187.30:12000/stream/mytv/null-9/master.m3u8
 #EXTINF:-1 tvg-id="MetropoliMediosTV.ec@SD" tvg-language="spa" channel-id="MetropoliMediosTV.ec@SD" tvg-logo="logos/metropoli-medios-tv-266701e2d9.png" tvg-country="EC" tvg-content="Music" group-title="International" tvg-name="Metropoli Medios TV",Metropoli Medios TV
 https://eu1.servers10.com:8081/8214/index.m3u8

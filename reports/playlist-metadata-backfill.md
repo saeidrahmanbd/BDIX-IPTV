@@ -1,11 +1,11 @@
 # Cross-Playlist Metadata Backfill
 
-Generated: **2026-11-30T04:39:58+00:00**
+Generated: **2026-11-30T04:46:47+00:00**
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **0970047158ab7b5653e6a56cd7b834377f880ce50acdfa4f5393159ae80c5b57**
-- International-Playlist.m3u SHA-256: **b751ff20d600574c02caea75874c8aa931e18977dfc0f5261fbc54db8f9462a9**
+- International-Playlist.m3u SHA-256: **44818f672c2850bbc02a136adc82a2cb13a1569d3800a661470dea44b7e0f215**
 
 Only missing country/language fields and blank channel-id fields were filled. Country may also come from dedicated country-group labels; generic genre groups are never used as country evidence. Sources: exact playlist tvg-id/channel-id, unique exact channel names, and iptv-org channel/feed metadata. Unresolved broadcast languages are marked und (ISO 639-2 undetermined), never guessed. iptv-org catalogue status: loaded.
 The script does not modify tvg-id, tvg-name, tvg-logo, tvg-chno, group-title, stream URLs, or Backup/Review/Adult/Not Playing entries. Existing channel-id values are preserved.
@@ -15,7 +15,7 @@ The script does not modify tvg-id, tvg-name, tvg-logo, tvg-chno, group-title, st
 | Playlist | Entries changed | Country fields filled | Language fields filled | Channel IDs filled | Country-group fills | Language marked undetermined | Active entries still missing either field | Stream URL inventory | SHA-256 |
 |---|---:|---:|---:|---:|---:|---|---|
 | IPTV-Playlist.m3u | 0 | 0 | 0 | 0 | 0 | 0 | 31 | unchanged (70562ab54a43...) | 0970047158ab7b5653e6a56cd7b834377f880ce50acdfa4f5393159ae80c5b57 |
-| International-Playlist.m3u | 0 | 0 | 0 | 0 | 0 | 0 | 0 | unchanged (010a72109dc8...) | b751ff20d600574c02caea75874c8aa931e18977dfc0f5261fbc54db8f9462a9 |
+| International-Playlist.m3u | 7 | 0 | 1 | 6 | 0 | 1 | 0 | unchanged (f6a20ce83e71...) | 44818f672c2850bbc02a136adc82a2cb13a1569d3800a661470dea44b7e0f215 |
 
 ## Policy
 
