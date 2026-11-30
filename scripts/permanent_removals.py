@@ -56,7 +56,16 @@ AUTHORIZED_ORPHAN_BACKUP_REMOVALS = {
     "cartoonnetwork.us": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8",
 }
 
+# Exact redundant Backup copies of streams already present in their primary groups.
+# Both the Backup group, channel ID and normalized URL must match.
+AUTHORIZED_DUPLICATE_BACKUP_REMOVALS = {
+    "ddhimachalpradesh.in@sd": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8",
+    "ddjharkhand.in@sd": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e8c3741f8c154d3185831f4e31777fb2/index.m3u8",
+    "ddrajasthan.in@sd": "https://d2lk5u59tns74c.cloudfront.net/out/v1/5b6bbbf682b741ecbe279f75a4a9a3e6/index.m3u8",
+}
+
 # Exact owner-authorized primary-channel removals. Each entry requires the
+# channel ID, original group, and exact stream URL to match. Each entry requires the
 # channel ID, original group, and exact stream URL to match.
 AUTHORIZED_PRIMARY_CHANNEL_REMOVALS = {
     "fight.tv.com": (
