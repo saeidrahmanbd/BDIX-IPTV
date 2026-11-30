@@ -1083,7 +1083,7 @@ https://stream.cmctv.hr:49998/cmc/live.m3u8
 https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
 #EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/local-logo-cnn.png" tvg-chno="420" channel-id="CNN.us" tvg-country="US" tvg-language="eng" group-title="International",CNN
 https://tvsen6.aynaott.com/cnn/index.m3u8
-#EXTINF:-1 tvg-id="ComedyCentral.us" tvg-name="Comedy Central" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/comedy-central.png" tvg-chno="984" channel-id="ComedyCentral.us" tvg-country="US" tvg-language="und" group-title="International",Comedy Central
+#EXTINF:-1 tvg-id="ComedyCentral.us" tvg-name="Comedy Central" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/comedy-central.png" tvg-chno="984" channel-id="ComedyCentral.us" tvg-country="US" tvg-language="eng" group-title="International",Comedy Central
 http://190.60.32.178:8178/play/a0eh/index.m3u8
 #EXTINF:-1 tvg-id="ComedyTV.us@SD" tvg-name="Comedy TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/comedy-tv-9c813e79cfa5a88169bb.png" tvg-chno="985" channel-id="ComedyTV.us@SD" tvg-country="US" tvg-language="und" group-title="International",Comedy TV
 https://a-cdn.klowdtv.com/live2/comedytv_720p/playlist.m3u8
@@ -2003,7 +2003,7 @@ http://181.78.197.59:8000/play/a07z/index.m3u8
 http://200.10.30.241:8000/play/a01r/index.m3u8
 #EXTINF:-1 tvg-id="custom.espn2latinamerica" tvg-name="ESPN 2 Latin America" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-2-latin-america-884126da40.png" tvg-chno="739" channel-id="custom.espn2latinamerica" tvg-country="US" tvg-language="spa" group-title="Sports",ESPN 2 Latin America
 http://181.205.130.194:4000/play/a07i
-#EXTINF:-1 tvg-id="custom.espn3" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-3-latin-america-5d7066620a.png" tvg-chno="742" channel-id="custom.espn3" tvg-language="und" group-title="Sports",ESPN 3
+#EXTINF:-1 tvg-id="custom.espn3" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-3-latin-america-5d7066620a.png" tvg-chno="742" channel-id="custom.espn3" tvg-language="eng" group-title="Sports",ESPN 3
 http://45.167.1.136:8000/play/a02k
 #EXTINF:-1 tvg-id="custom.espn4latinamerica" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-4-latin-america-36fdd20088255ff1effc.png" tvg-chno="743" channel-id="custom.espn4latinamerica" tvg-language="und" group-title="Sports",ESPN 4
 http://45.167.1.136:8000/play/a02l
@@ -2647,7 +2647,7 @@ https://tvsen6.aynaott.com/beinsports/index.m3u8
 http://s.only4.tv/5588/index.m3u8
 #EXTINF:-1 tvg-id="custom.beinsports1" tvg-name="beIN SPORTS 1" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-1.png" channel-id="custom.beinsports1" tvg-country="QA" tvg-language="ara" group-title="Backup",beIN SPORTS 1
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/30.m3u8
-#EXTINF:-1 tvg-id="custom.beinsports1" tvg-name="beIN SPORTS 1" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-1.png" channel-id="custom.beinsports1" tvg-country="QA" tvg-language="und" group-title="Backup",beIN SPORTS 1
+#EXTINF:-1 tvg-id="custom.beinsports1" tvg-name="beIN SPORTS 1" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-1.png" channel-id="custom.beinsports1" tvg-country="QA" tvg-language="ara" group-title="Backup",beIN SPORTS 1
 https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlistR1080p.m3u8
 #EXTINF:-1 tvg-id="custom.beinsports2" tvg-name="beIN SPORTS 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports-2.png" channel-id="custom.beinsports2" tvg-country="QA" tvg-language="ara" group-title="Backup",beIN SPORTS 2
 http://190.83.9.222:8000/play/ca129
