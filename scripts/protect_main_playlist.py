@@ -8,6 +8,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from restore_protected_review import authorized_backup_migration_target
+from stream_credential_policy import classify_sensitive_stream_url
 
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 CATEGORY_ORDER = [
@@ -154,8 +155,25 @@ def verify(playlist: Path, state: Path):
     if any(url in expected for url in (actual - expected)):
         failures.append("An additional occurrence of a pre-existing URL was added.")
 
-    old_order = [str(row["url"]) for row in expected_rows]
-    new_order = [str(row["url"]) for row in after if str(row["url"]) in expected]
+    # Exclude only explicit security quarantines from the stream-row order lock.
+    after_groups_by_url = defaultdict(set)
+    for row in after:
+        after_groups_by_url[str(row["url"])].add(str(row.get("group", "")).strip())
+    moved_to_review = set()
+    for row in expected_rows:
+        url = str(row["url"])
+        old_group = str(row.get("group", "")).strip()
+        if "Review" not in after_groups_by_url.get(url, set()):
+            continue
+        if old_group == "Backup" or (
+            old_group in PRIMARY_GROUPS and classify_sensitive_stream_url(url)
+        ):
+            moved_to_review.add(url)
+    old_order = [str(row["url"]) for row in expected_rows if str(row["url"]) not in moved_to_review]
+    new_order = [
+        str(row["url"]) for row in after
+        if str(row["url"]) in expected and str(row["url"]) not in moved_to_review
+    ]
     if registry_migration:
         rank = {group: index for index, group in enumerate(CATEGORY_ORDER)}
         observed_ranks = [rank.get(row["group"], -1) for row in after]
@@ -188,16 +206,26 @@ def verify(playlist: Path, state: Path):
                 old_group in PRIMARY_GROUPS and new_group == "Backup"
                 and bool(identity_keys(new) & active_identity_keys)
             )
-            migration_allowed = backup_promotion or duplicate_backup
+            backup_to_review = old_group == "Backup" and new_group == "Review"
+            credential_to_review = (
+                old_group in PRIMARY_GROUPS and new_group == "Review"
+                and bool(classify_sensitive_stream_url(url))
+            )
+            migration_allowed = backup_promotion or duplicate_backup or backup_to_review or credential_to_review
             if old_group != new_group and not migration_allowed:
                 failures.append(f"Unapproved existing group change for {new['name']}: {old_group} -> {new_group}.")
             old_number = str(old.get("number", "")).strip()
             new_number = str(new.get("number", "")).strip()
             queue_groups = {"Backup", "Review", "Not Playing", "New Channels", "New Backups"}
             if old_number and old_number != new_number:
+                review_quarantine_number = (
+                    new_group == "Review" and not new_number
+                    and (backup_to_review or credential_to_review)
+                )
                 if not (
                     (migration_allowed and old_group in PRIMARY_GROUPS and new_group == "Backup" and not new_number)
                     or (old_group in queue_groups and new_group == old_group and not new_number)
+                    or review_quarantine_number
                 ):
                     failures.append(f"Existing channel number changed for {new['name']}.")
             elif not old_number and new_number:
