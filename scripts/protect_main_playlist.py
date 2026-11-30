@@ -93,7 +93,8 @@ def snapshot(playlist: Path, state: Path):
     rows = records(playlist)
     payload = {
         "rows": [
-            {"url": row["url"], "group": row["group"], "number": row["number"]}
+            {"url": row["url"], "group": row["group"], "number": row["number"],
+             "ids": sorted(row["ids"]), "name": row["name"]}
             for row in rows
         ],
         "category_registry": category_registry(playlist),
@@ -118,7 +119,34 @@ def verify(playlist: Path, state: Path):
     if current_registry != CATEGORY_ORDER:
         failures.append("The Playlist Studio category registry does not match the canonical owner-approved order.")
 
-    expected = Counter(str(row["url"]) for row in before)
+    # The owner rejects duplicate stream URLs. A Backup occurrence may be
+    # removed only when the exact same URL and exact channel ID remain in a
+    # primary group; the unique URL itself is never removed.
+    primary_url_ids = {
+        (str(row["url"]), identity)
+        for row in after if row.get("group") in PRIMARY_GROUPS
+        for identity in row.get("ids", [])
+    }
+    allowed_duplicate_backup_removals = [
+        row for row in before
+        if row.get("group") == "Backup"
+        and row.get("ids")
+        and any((str(row["url"]), identity) in primary_url_ids for identity in row["ids"])
+        and not any(
+            current.get("group") == "Backup"
+            and str(current["url"]) == str(row["url"])
+            and bool(set(current.get("ids", [])) & set(row["ids"]))
+            for current in after
+        )
+    ]
+    allowed_indexes = set()
+    remaining = list(allowed_duplicate_backup_removals)
+    for index, row in enumerate(before):
+        if row in remaining:
+            allowed_indexes.add(index)
+            remaining.remove(row)
+    expected_rows = [row for index, row in enumerate(before) if index not in allowed_indexes]
+    expected = Counter(str(row["url"]) for row in expected_rows)
     actual = Counter(str(row["url"]) for row in after)
     missing = expected - actual
     if missing:
@@ -126,7 +154,7 @@ def verify(playlist: Path, state: Path):
     if any(url in expected for url in (actual - expected)):
         failures.append("An additional occurrence of a pre-existing URL was added.")
 
-    old_order = [str(row["url"]) for row in before]
+    old_order = [str(row["url"]) for row in expected_rows]
     new_order = [str(row["url"]) for row in after if str(row["url"]) in expected]
     if registry_migration:
         rank = {group: index for index, group in enumerate(CATEGORY_ORDER)}
@@ -142,7 +170,7 @@ def verify(playlist: Path, state: Path):
             active_identity_keys.update(identity_keys(row))
 
     old_by_url, new_by_url = defaultdict(list), defaultdict(list)
-    for row in before:
+    for row in expected_rows:
         old_by_url.setdefault(str(row["url"]), []).append(row)
     for row in after:
         new_by_url.setdefault(str(row["url"]), []).append(row)
@@ -201,8 +229,8 @@ def verify(playlist: Path, state: Path):
             print(f"::error::{item}", file=sys.stderr)
         raise SystemExit(f"IPTV owner-protection gate failed with {len(failures)} issue(s).")
     print(
-        f"IPTV owner-protection passed: {len(before)} existing URL occurrences, row order, "
-        "group assignments and existing channel numbers preserved; only approved Backup promotions may receive numbers; no new identity conflicts."
+        f"IPTV owner-protection passed: {len(expected_rows)} protected URL occurrences, row order, "
+        "group assignments and primary channel numbers preserved; exact duplicate Backup copies may be removed only when the same URL and ID remain primary."
     )
 
 
