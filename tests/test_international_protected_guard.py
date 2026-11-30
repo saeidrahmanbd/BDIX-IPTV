@@ -49,6 +49,25 @@ class ProtectedGuardTests(unittest.TestCase):
         self.assertEqual(self.run_guard(before, after), 0)
 
 
+    def test_protected_record_without_url_is_reported_as_missing(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            old = Path.cwd()
+            os.chdir(tmp)
+            try:
+                guard.PLAYLIST = Path("International-Playlist.m3u")
+                guard.BASELINE = Path("baseline.json")
+                Path("International-Playlist.m3u").write_text(
+                    '#EXTM3U\\n#EXTINF:-1 tvg-name="Empty" group-title="Review",Empty\\n',
+                    encoding="utf-8",
+                )
+                self.assertEqual(guard.main(["g", "snapshot"]), 0)
+                Path("International-Playlist.m3u").write_text("#EXTM3U\\n", encoding="utf-8")
+                self.assertEqual(guard.main(["g", "verify"]), 1)
+            finally:
+                os.chdir(old)
+
+
+
 class ReorganizePreservesProtectedTests(unittest.TestCase):
     def test_ndtv_good_times_is_classified_as_indian_entertainment_not_news(self):
         playlist = (
