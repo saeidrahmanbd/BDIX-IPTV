@@ -169,6 +169,11 @@ class LogoRepairSourceTests(unittest.TestCase):
         self.assertEqual(direct["Arena Life"]["url"], "https://www.cem.bg/files/176457840753645.png")
         self.assertNotIn("Sky Sport LaLiga", direct)  # TVCL file is community-uploaded, not an official broadcaster asset.
         self.assertEqual(direct["Eliminatorias CONCACAF"]["url"], "https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png")
+        self.assertEqual(direct["Hum Sitarey"]["url"], "https://humnetwork.tv/wp-content/uploads/2018/12/sitaray.jpg")
+        self.assertEqual(direct["Hum Sitarey"]["format"], "JPEG")
+        self.assertIn("humnetwork.tv/channels-2", direct["Hum Sitarey"]["page"])
+        self.assertEqual(direct["Velayat TV"]["url"], "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/VelayatTV.ir.png")
+        self.assertIn("velayat.tv/aboutus", direct["Velayat TV"]["license_url"])
         pages = logo_source_catalog.DIRECT_PAGE_HINTS
         self.assertEqual(pages["Tarab"], ("https://shahid.mbc.net/en/livestream/Tarab/livechannel-49922763510387", True))
         self.assertEqual(pages["Al Sunnah TV"], ("https://www.youtube.com/channel/UCROKYPep-UuODNwyipe6JMw", True))
