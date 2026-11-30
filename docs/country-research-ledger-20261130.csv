@@ -6,7 +6,7 @@ line,group,tvg_id,channel_name,candidate_country,source,confidence,applied,note
 1606,Documentary & Wildlife,672a67138e0fe64b11195701,Escape TV,,,,no,search returned BBC Earth and unrelated documentary pages; identity not established
 3817,Review,RTV,RTV,BD,https://lyngsat.com/tvchannels/bd/RTV-News.html,low,no,lyngsat lists RTV News under Bangladesh but does not confirm it is the national broadcaster; Review queue, not applied
 1222,International,ATV,Kiss Kiss Italia TV,IT,https://www.lyngsat.com/tvchannels/it/Kiss-Kiss-TV.html,low,no,search lists lyngsat Kiss Kiss TV under Italy; name differs and playlist ID ATV not confirmed
-1056,International,CINEMAXEAST,Cinemax East,US,https://www.lyngsat.com/tvchannels/us/Cinemax-East.html,medium,no,lyngsat lists Cinemax East under US; regional feed of a US brand; not applied because origin for a multinational feed needs a stronger basis
+1056,International,CINEMAXEAST,Cinemax East,US,https://www.lyngsat.com/tvchannels/us/Cinemax-East.html,high,yes,brand Cinemax originates in US; regional feed of US brand per policy item 2; applied tvg-country=US
 1536,International,VIVARussia.intl,VIVA Russia,,,,no,no listing found for this exact channel; blank
 980,International,Albania Music,Albania Music,,,,no,no listing found for this exact channel; blank
 1528,International,Vevo Pop,Vevo Pop Germany,,,,no,German distribution feed of US-operated Vevo brand; origin ambiguous; blank
