@@ -2594,7 +2594,7 @@ https://server.playontv.in/friendstv/index.m3u8
 http://190.93.224.42/GLOBAL/index.m3u8
 #EXTINF:-1 tvg-id="JATV.bd" group-title="Bangladesh",JA TV
 https://dish.porosh.com.bd/hls/jtvnews.m3u8
-#EXTINF:-1 tvg-id="custom.jtvclassic" group-title="New Channels",JTV Classic
+#EXTINF:-1 tvg-id="custom.jtvclassic" group-title="Indian Movies",JTV Classic
 http://103.67.97.46/0.ts
 #EXTINF:-1 tvg-id="NK TV Bangla" group-title="Bangladesh",NK TV Bangla
 https://cdn.pishow.tv/ott/live/10012/master.m3u8
