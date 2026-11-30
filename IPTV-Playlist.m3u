@@ -1527,7 +1527,7 @@ https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 https://d2n3779oy6efpi.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5rxuagztow0k3/playlist.m3u8
 #EXTINF:-1 tvg-id="Vevo Pop" tvg-country="US" tvg-name="Vevo Pop Germany" channel-id="Vevo Pop" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vevo-pop.png" tvg-chno="1106" tvg-language="und" group-title="International",Vevo Pop Germany
 https://amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="custom.vevoretro" tvg-name="Vevo Retro" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/vevo-retro-rock-1080p.png" tvg-chno="607" channel-id="custom.vevoretro" tvg-language="und" group-title="International",Vevo Retro
+#EXTINF:-1 tvg-id="custom.vevoretro" tvg-name="Vevo Retro" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/vevo-retro-rock-1080p.png" tvg-chno="607" channel-id="custom.vevoretro" tvg-language="und" tvg-country="US" group-title="International",Vevo Retro
 https://jmp2.uk/stvp-ESBD230000289
 #EXTINF:-1 tvg-id="custom.vevoschlagerpop" tvg-name="Vevo Schlager Pop" channel-id="custom.vevoschlagerpop" tvg-chno="1107" tvg-country="DE" tvg-language="deu" group-title="International",Vevo Schlager Pop
 https://amg00056-amg00056c15-rakuten-it-3241.playouts.now.amagi.tv/playlist.m3u8
