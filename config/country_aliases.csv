@@ -1,1 +1,5 @@
 playlist_tvg_id,catalogue_id,reason
+GBBB1600006RS,AreWeThereYet.us,"Exact channel title match; IPTV-org catalogue identifies Lionsgate Studios Corp. as owner and US as country; official Lionsgate channel listing"
+Vevo Pop,VevoPop.us,"Exact brand match; IPTV-org catalogue identifies US; Vevo's official terms identify Vevo LLC offices in New York"
+VIVARussia.intl,VIVARussia.ru,"Exact channel title match; IPTV-org catalogue identifies RU and official channel website is viva-russia.ru"
+saudi_sunnah,AlSunnahAlNabawiyahTV.sa,"Saudi Sunnah identity matches the Saudi Broadcasting Authority's Al Sunnah Al Nabawiyah TV; official SBA channel"
