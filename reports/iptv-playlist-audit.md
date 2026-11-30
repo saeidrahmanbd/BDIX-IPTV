@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-11-29T18:16:30.394718+00:00**
-Source playlist SHA-256: **bd9c49322042981dfe7dbb662d593d19e9bdb359eebf5e587b4e925358b6e3e9**
+Generated: **2026-11-30T00:18:09.982444+00:00**
+Source playlist SHA-256: **a1ba366fd962cc8dfcae4f582938bc7c0632fa21f4a8e5006ee918dfd6f103d7**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -19,7 +19,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - IDs with multiple logo references: **4**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **2**
-- Missing logos in review queues (review only): **1**
+- Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1380**
 - Duplicate primary identities: **0**
@@ -1241,7 +1241,7 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1377**
+- Healthy/local references: **1378**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1255,8 +1255,8 @@ Active playlist entries with missing or invalid logo references. These rows are 
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
-- **ATN Music (360p)** [atnmusic.bd@sd]
-- missing: **3**
+None.
+- missing: **2**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

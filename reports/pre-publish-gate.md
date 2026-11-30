@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-11-29T18:16:30+00:00**
-Source playlist SHA-256: **bd9c49322042981dfe7dbb662d593d19e9bdb359eebf5e587b4e925358b6e3e9**
+Generated: **2026-11-30T00:18:10+00:00**
+Source playlist SHA-256: **a1ba366fd962cc8dfcae4f582938bc7c0632fa21f4a8e5006ee918dfd6f103d7**
 
 Status: **PASS**
 
@@ -30,7 +30,7 @@ Status: **PASS**
 - Entries missing tvg-language: **1**
 - Raw resolution/geoblock name tags: **1**
 - Missing logos in active groups: **2**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **1**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
@@ -67,7 +67,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-- **ATN Music (360p)**
+None.
 
 ## Metadata conflicts
 

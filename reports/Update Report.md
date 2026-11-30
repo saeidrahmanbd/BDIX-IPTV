@@ -1,8 +1,8 @@
 # Update Report
 
-_Last generated: **2026-11-29 18:17 UTC**_
+_Last generated: **2026-11-30 00:19 UTC**_
 
-Source playlist SHA-256: **bd9c49322042981dfe7dbb662d593d19e9bdb359eebf5e587b4e925358b6e3e9**
+Source playlist SHA-256: **a1ba366fd962cc8dfcae4f582938bc7c0632fa21f4a8e5006ee918dfd6f103d7**
 
 | Metric | Current |
 |---|---:|
@@ -12,16 +12,16 @@ Source playlist SHA-256: **bd9c49322042981dfe7dbb662d593d19e9bdb359eebf5e587b4e9
 | Bangladesh | **67** |
 | India | **320** |
 | Backup Stream Entries | **503** |
-| IPTV Local Logos | **99.8%** |
+| IPTV Local Logos | **99.9%** |
 | IPTV EPG Programme Coverage | **PENDING** |
 | IPTV EPG Mapping | **PENDING** |
 | Stream Health Tested | **1380** |
-| Stream Health Failures | **143** |
+| Stream Health Failures | **145** |
 | Persistent Failures | **3** |
 | Near-Duplicate URL Families | **3** |
 | Audit findings (review warnings included) | **6** |
 | Pre-Publish Gate | **PASS** |
-| Pre-Publish Gate Generated | **2026-11-29T18:16:30+00:00** |
+| Pre-Publish Gate Generated | **2026-11-30T00:18:10+00:00** |
 
 ## Quality Controls 
 - Duplicate stream URLs: **0**
@@ -62,14 +62,14 @@ Source playlist SHA-256: **bd9c49322042981dfe7dbb662d593d19e9bdb359eebf5e587b4e9
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-11-29T18:16:30.394718+00:00** | **CURRENT** |
+| Playlist audit | **2026-11-30T00:18:09.982444+00:00** | **CURRENT** |
 | EPG coverage / two-playlist inventory | **2026-11-29T07:40:27+00:00** | **PENDING — guide missing or freshness not PASS** |
-| Stream health | **2026-11-29T18:17:36+00:00** | **CURRENT** |
-| Pre-publish gate | **2026-11-29T18:16:30+00:00** | **CURRENT** |
+| Stream health | **2026-11-30T00:19:16+00:00** | **CURRENT** |
+| Pre-publish gate | **2026-11-30T00:18:10+00:00** | **CURRENT** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
-- Latest entries change: **1379 → 1380**
-- Latest health failures: **96 → 143**
+- Latest entries change: **1380 → 1380**
+- Latest health failures: **143 → 145**
 
 Historical records are retained in reports/maintenance-history.json.
