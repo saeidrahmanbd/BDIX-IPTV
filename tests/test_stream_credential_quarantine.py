@@ -1,5 +1,4 @@
 import sys
-import tempfile
 import unittest
 from pathlib import Path
 
@@ -70,6 +69,18 @@ class CredentialStreamQuarantineTests(unittest.TestCase):
         self.assertIn('tvg-chno="3"', updated)
         self.assertEqual(updated.count('group-title="Review"'), 3)
         self.assertLess(updated.index("Existing Review"), updated.index("Credential"))
+
+    def test_backup_route_is_quarantined_too(self):
+        source = (
+            "#EXTM3U\n"
+            "#EXTINF:-1 tvg-id=\"b.bd\" tvg-name=\"Backup credential\" group-title=\"Backup\",Backup credential\n"
+            "http://provider.example/live/account123/password456/123.ts\n"
+        )
+        updated, counts, changed = quarantine.transform(source)
+        self.assertEqual(changed, 1)
+        self.assertEqual(counts["xtream-credential-path"], 1)
+        self.assertIn('group-title="Review"', updated)
+        self.assertNotIn('group-title="Backup"', updated)
 
     def test_quarantine_is_idempotent(self):
         source = (
