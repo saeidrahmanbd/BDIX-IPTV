@@ -1,13 +1,13 @@
 # Logo Provenance Review
 
-Generated: **2026-11-30T16:37:45+00:00**
+Generated: **2026-11-30T16:52:38+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **4a462ab169b3cfdf5678bd290a45dfe7c3299933e5231f173d13b38fa6d0c4f5**
+- IPTV-Playlist.m3u SHA-256: **079e414829fccf384895b91051f79c3bd93af3d66b151b69492dbaf85238d078**
 - International-Playlist.m3u SHA-256: **c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5**
 
 ## Provenance status by playlist
@@ -91,6 +91,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | b4u-kadak.png | Kadak | Kadak |
 | bangla-tv-9e5f3366c8.png | Bangla TV | BanglaTV.bd |
 | bangla-tv-9e5f3366c8.png | Bangla TV | bangla_tv_hd |
+| bein-sports-xtra-en-espanol.png | Bein ESP | BeinESP.intl |
+| bein-sports-xtra-en-espanol.png | beIN SPORTS XTRA en Español | custom.beinsportsxtraenespanol |
 | bein-sports.png | beIN SPORTS Arabic | beINSports.qa@MENA |
 | bein-sports.png | beIN SPORTS | custom.beinsports.qa |
 | channel-118787e52776ee648504.png | Первый Музыкальный Канал Россия | custom.firstmusicchannelruhd |

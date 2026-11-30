@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-11-30T16:37:28+00:00**
+Generated: **2026-11-30T16:52:23+00:00**
 Stream URL inventory SHA-256: **f5d0f463cb1c76b268056dc183cafc9f16bcde76dea41ad40ed3a1f4a55b0cd7**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **1919**
-- Reachable: **1788**
-- Failed this check: **131**
+- Reachable: **1739**
+- Failed this check: **180**
 - Persistent failures (3+ consecutive): **3**
-- Intermittent failures: **129**
+- Intermittent failures: **178**
 - Primary tested: **1230**
 - Backup tested: **636**
 - Review-queue entries tested: **53**
@@ -23,8 +23,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Only HTTP 404 and 410 count as definitive failures; all other HTTP statuses and network/authentication errors are inconclusive.
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
-- HTTP 404/410 (definitive): **28**
-- Inconclusive HTTP/network failure: **103**
+- HTTP 404/410 (definitive): **27**
+- Inconclusive HTTP/network failure: **153**
 
 ## Persistent Failures
 
@@ -39,45 +39,89 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **9X Jalwa** — Backup — streak 0 days — HTTP 403
 - **9X Jalwa** — Backup — streak 0 days — HTTP 404
 - **A Sports** — Backup — streak 0 days — HTTP 403
+- **ATN Bangla** — Backup — streak 0 days — Timeout
+- **ATN Bangla UK** — Backup — streak 0 days — Timeout
+- **ATN News** — Backup — streak 0 days — Timeout
 - **Aakaash Aath** — Backup — streak 0 days — HTTP 403
 - **Al Quran Al Kareem TV** — Backup — streak 1 days — HTTP 404
+- **Ananda TV** — Backup — streak 0 days — Timeout
 - **B4U Kadak** — Backup — streak 0 days — Other
 - **B4U Movies** — Backup — streak 0 days — Other
 - **B4U Music** — Backup — streak 0 days — Other
-- **Channel S** — Backup — streak 0 days — HTTP 500
+- **Bangla Vision** — Backup — streak 0 days — Timeout
+- **Channel 16** — Backup — streak 0 days — Timeout
+- **Channel 52** — Backup — streak 0 days — Timeout
+- **Channel 9** — Backup — streak 0 days — Timeout
+- **Channel I** — Backup — streak 0 days — Timeout
+- **Channel S** — Backup — streak 0 days — Timeout
+- **Channel S** — Backup — streak 0 days — Timeout
 - **Colors Rishtey** — Backup — streak 0 days — Other
-- **Cricbuzz** — Backup — streak 0 days — 200
 - **DD Punjabi** — Backup — streak 0 days — Other
 - **Dangal** — Backup — streak 0 days — Other
 - **Dangal 2** — Backup — streak 0 days — Other
 - **Dangal 2** — Backup — streak 0 days — HTTP 403
+- **Deen TV** — Backup — streak 0 days — HTTP 404
+- **Ekhon TV** — Backup — streak 0 days — Timeout
+- **Ekushey TV** — Backup — streak 0 days — Timeout
+- **G TV** — Backup — streak 0 days — Timeout
+- **Global TV** — Backup — streak 0 days — Timeout
+- **Global TV** — Backup — streak 0 days — Timeout
 - **Goldmines** — Backup — streak 0 days — Other
 - **Goldmines Bollywood** — Backup — streak 0 days — Other
 - **Goldmines Bollywood** — Backup — streak 0 days — HTTP 403
 - **Goldmines Movies** — Backup — streak 0 days — Other
-- **Goldmines Movies** — Backup — streak 0 days — HTTP 404
+- **HBO 2** — Backup — streak 0 days — HTTP 404
 - **Hindi Hits** — Backup — streak 1 days — HTTP 404
+- **Islam Channel Bangla** — Backup — streak 0 days — Timeout
+- **Islamic TV** — Backup — streak 0 days — Timeout
+- **Islamic TV** — Backup — streak 0 days — Timeout
 - **Kappa TV** — Backup — streak 0 days — HTTP 403
 - **Kerala Vision** — Backup — streak 0 days — HTTP 403
 - **Mahaa Max** — Backup — streak 0 days — HTTP 403
+- **Makkah TV** — Backup — streak 0 days — Timeout
 - **Manoranjan Movies** — Backup — streak 0 days — Other
 - **Manoranjan TV** — Backup — streak 0 days — Other
 - **Mazhavil Manorama** — Backup — streak 0 days — HTTP 403
+- **Medina Live** — Backup — streak 0 days — Timeout
 - **Medina Live** — Backup — streak 1 days — HTTP 404
-- **Movie Bangla** — Backup — streak 0 days — HTTP 500
+- **Movie Bangla** — Backup — streak 0 days — Timeout
+- **Movie Bangla** — Backup — streak 0 days — Timeout
+- **Music Bangla** — Backup — streak 0 days — Timeout
+- **Music Bangla** — Backup — streak 0 days — Timeout
+- **My TV** — Backup — streak 0 days — Timeout
 - **My TV** — Backup — streak 0 days — HTTP 500
+- **NRB TV** — Backup — streak 0 days — Timeout
 - **PTV Sports** — Backup — streak 0 days — HTTP 403
 - **PTV Sports** — Backup — streak 0 days — HTTP 403
 - **Q TV** — Backup — streak 0 days — Other
+- **RTV** — Backup — streak 0 days — Timeout
+- **SA TV** — Backup — streak 0 days — Timeout
 - **Shanson TV** — Backup — streak 0 days — HTTP 403
 - **Shemaroo TV** — Backup — streak 1 days — HTTP 404
 - **Shubh Cinema TV** — Backup — streak 0 days — HTTP 403
 - **Star Sports 2** — Backup — streak 0 days — HTTP 403
+- **Suriyan TV** — Backup — streak 0 days — HTTP 503
 - **TNT Sports** — Backup — streak 1 days — HTTP 404
+- **Thikana TV** — Backup — streak 0 days — Timeout
 - **ATN Music** — Bangladesh — streak 1 days — HTTP 404
+- **Banglar Kontho 24** — Bangladesh — streak 0 days — Timeout
+- **Biswa Bangla 24** — Bangladesh — streak 0 days — Timeout
+- **Channel 1** — Bangladesh — streak 0 days — Timeout
+- **Channel 16** — Bangladesh — streak 0 days — Timeout
+- **DBC News** — Bangladesh — streak 0 days — Timeout
+- **Desh Bangla TV** — Bangladesh — streak 0 days — Timeout
+- **Desh TV** — Bangladesh — streak 0 days — Timeout
+- **Deshe Bideshe** — Bangladesh — streak 0 days — Timeout
+- **Matribhumi TV** — Bangladesh — streak 0 days — Timeout
+- **Music Bangla** — Bangladesh — streak 0 days — Timeout
 - **News 21 Bangla TV** — Bangladesh — streak 0 days — HTTP 404
+- **SA TV** — Bangladesh — streak 0 days — Timeout
+- **Shikor TV Canada** — Bangladesh — streak 0 days — Timeout
+- **Vision 24** — Bangladesh — streak 0 days — Timeout
 - **Colors Bangla Cinema** — Indian Bangla — streak 0 days — HTTP 403
+- **Ten TV Prime** — Indian Bangla — streak 0 days — Timeout
 - **Asianet Middle East** — Indian Entertainment — streak 0 days — HTTP 403
+- **Gangaur TV** — Indian Entertainment — streak 0 days — Timeout
 - **Kairali Arabia** — Indian Entertainment — streak 0 days — HTTP 403
 - **NM Media Channel** — Indian Entertainment — streak 2 days — HTTP 404
 - **Siri Kannada** — Indian Entertainment — streak 0 days — HTTP 403
@@ -97,7 +141,9 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Only Music** — Indian Music — streak 0 days — HTTP 404
 - **Vision Beats** — Indian Music — streak 0 days — HTTP 404
 - **1HD Music Television** — International — streak 1 days — HTTP 404
+- **EPIX TV** — International — streak 0 days — HTTP 404
 - **Finest TV** — International — streak 0 days — Timeout
+- **LAFF TV** — International — streak 0 days — HTTP 404
 - **Movies!** — International — streak 0 days — HTTP 403
 - **Pro Arena** — International — streak 0 days — HTTP 400
 - **Star Tamil Television** — International — streak 0 days — Timeout
@@ -114,8 +160,14 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **SAB TV** — Pakistani — streak 0 days — Timeout
 - **Silver Screen** — Pakistani — streak 0 days — Timeout
 - **TV One Global** — Pakistani — streak 0 days — Timeout
+- **Al Sunnah Al Nabawiyah** — Religious — streak 0 days — Timeout
+- **Azan TV** — Religious — streak 0 days — Timeout
+- **Islamic TV** — Religious — streak 0 days — Timeout
 - **Madani Channel Bangla** — Religious — streak 0 days — HTTP 403
-- **TV One UK** — Religious — streak 0 days — HTTP 500
+- **Makkah Live** — Religious — streak 0 days — Timeout
+- **Peace TV Bangla** — Religious — streak 0 days — Timeout
+- **Saudi Quran TV** — Religious — streak 0 days — Timeout
+- **TV One UK** — Religious — streak 0 days — Timeout
 - **AMN TV** — Review — streak 4 days — HTTP 404
 - **ATN Bangla** — Review — streak 0 days — Timeout
 - **B4U Kadak** — Review — streak 0 days — DNS
@@ -123,13 +175,12 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **CCTV Kunnamkulam** — Review — streak 0 days — TLS
 - **Colors Bangla** — Review — streak 2 days — HTTP 404
 - **DBC News** — Review — streak 0 days — Network
-- **Dangal** — Review — streak 1 days — HTTP 404
 - **Duronto TV** — Review — streak 4 days — HTTP 404
 - **Ekhon TV** — Review — streak 0 days — TLS
 - **Gazi TV** — Review — streak 0 days — Network
 - **Maasranga TV** — Review — streak 0 days — Timeout
 - **RTV (Bangladesh)** — Review — streak 0 days — Timeout
-- **Rupashi Bangla TV** — Review — streak 0 days — HTTP 404
+- **Rupashi Bangla TV** — Review — streak 0 days — Timeout
 - **Sangeet Bangla** — Review — streak 1 days — HTTP 404
 - **Shemaroo Filmi Gaane** — Review — streak 0 days — HTTP 403
 - **Sony Sports Ten 2** — Review — streak 2 days — HTTP 404
@@ -151,20 +202,18 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Cricbuzz** — Sports — streak 0 days — 200
 - **DAZN 3** — Sports — streak 1 days — HTTP 404
 - **Kozoom TV** — Sports — streak 0 days — HTTP 503
-- **MRTV Sports** — Sports — streak 0 days — Timeout
 - **One Golf** — Sports — streak 0 days — Timeout
 - **PK Sports** — Sports — streak 0 days — DNS
 - **Sky Sports Cricket** — Sports — streak 0 days — 200
-- **Sony Sports Ten 3 HD Hindi** — Sports — streak 0 days — HTTP 404
 - **Sportivnyy** — Sports — streak 0 days — HTTP 503
 - **Star Sports 1** — Sports — streak 0 days — HTTP 403
 - **Star Sports 2** — Sports — streak 0 days — HTTP 403
+- **Star Sports 2 Telugu** — Sports — streak 0 days — Timeout
 - **Star Sports Select 1** — Sports — streak 0 days — HTTP 403
 - **Star Sports Select 2** — Sports — streak 0 days — HTTP 403
 - **TNT Sports** — Sports — streak 0 days — HTTP 404
 - **Ten Sports Pakistan** — Sports — streak 0 days — Timeout
 - **Voyo Events** — Sports — streak 0 days — HTTP 400
-- **Willow Sports 2** — Sports — streak 0 days — HTTP 404
 
 ## Near-Duplicate URL Families
 
