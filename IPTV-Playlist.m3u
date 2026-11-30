@@ -2087,7 +2087,7 @@ https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
 http://rd.gavinping.top:8188/rtp/238.200.200.131:5540
 #EXTINF:-1 tvg-id="FloRacing.us" tvg-name="FloRacing" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/floracing-24-7.png" tvg-chno="881" channel-id="FloRacing.us" tvg-country="US" tvg-language="eng" group-title="Sports",FloRacing
 https://amg02278-amg02278c1-freelivesports-emea-7535.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02278-flosports-floracing24x7-freelivesportsemea/playlist.m3u8
-#EXTINF:-1 tvg-id="custom.formula1antenaplay" tvg-name="Formula 1 AntenaPlay" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/formula-1-antenaplay-28805ee827.png" tvg-chno="1194" channel-id="custom.formula1antenaplay" tvg-country="RO" tvg-language="ron" group-title="Sports",Formula 1 AntenaPlay
+#EXTINF:-1 tvg-id="custom.formula1antenaplay" tvg-name="Formula 1 AntenaPlay" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/formula-1-antenaplay-28805ee827.png" tvg-chno="1194" channel-id="custom.formula1antenaplay" tvg-country="RO" tvg-language="eng" group-title="Sports",Formula 1 AntenaPlay
 https://stream1.antenaplay.ro/promo/formula-1-qatar-27-2911/chunklist.m3u8
 #EXTINF:-1 tvg-id="custom.formula2antenaplay" tvg-name="Formula 2 AntenaPlay" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/formula-2-antenaplay-7a720128718520a08fe3.png" tvg-chno="1195" channel-id="custom.formula2antenaplay" tvg-country="RO" tvg-language="ron" group-title="Sports",Formula 2 AntenaPlay
 https://stream1.antenaplay.ro/promo/formula-2-qatar-27-2911/chunklist.m3u8
