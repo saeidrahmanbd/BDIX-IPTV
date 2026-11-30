@@ -12,7 +12,7 @@ from pathlib import Path
 from stream_credential_policy import classify_sensitive_stream_url
 
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
-QUEUE_GROUPS = {"Backup", "Review", "Not Playing", "New Channels", "New Backups", "New Backup"}
+SKIP_GROUPS = {"Review", "Not Playing", "New Channels", "New Backups", "New Backup"}
 
 
 def attrs(info):
@@ -35,12 +35,12 @@ def set_group(info, group):
 
 
 def strip_channel_number(info):
-    return re.sub(r'\\s+tvg-chno="[^"]*"', "", info, count=1)
+    return re.sub(r'\s+tvg-chno="[^"]*"', "", info, count=1)
 
 
 def parse_playlist(text):
     preamble, records, current = [], [], None
-    for line in text.replace("\\r", "").splitlines():
+    for line in text.replace("\r", "").splitlines():
         if line.startswith("#EXTINF:"):
             if current is not None:
                 records.append(current)
@@ -60,15 +60,9 @@ def transform(text):
     reasons = Counter()
     for record in records:
         info = record[0]
-        metadata = attrs(info)
-        group = metadata.get("group-title", "").strip()
+        group = attrs(info).get("group-title", "").strip()
         reason = classify_sensitive_stream_url(get_url(record))
-        if reason and group not in QUEUE_GROUPS:
-            updated = list(record)
-            updated[0] = strip_channel_number(set_group(info, "Review"))
-            quarantined.append(updated)
-            reasons[reason] += 1
-        elif reason and group == "Backup":
+        if reason and group not in SKIP_GROUPS:
             updated = list(record)
             updated[0] = strip_channel_number(set_group(info, "Review"))
             quarantined.append(updated)
@@ -80,14 +74,14 @@ def transform(text):
 
     changed = len(quarantined)
     if not changed:
-        return text.rstrip() + "\\n", reasons, 0
+        return text, reasons, 0
 
     # Review is the final canonical group. Existing Review rows keep their
     # relative order; newly quarantined records are appended without touching
-    # any ordinary or protected review stream.
+    # any ordinary or previously reviewed stream.
     output_records = ordinary + existing_review + quarantined
     flattened = [line for record in output_records for line in record]
-    result = "\\n".join(preamble + flattened).rstrip() + "\\n"
+    result = "\n".join(preamble + flattened).rstrip() + "\n"
     return result, reasons, changed
 
 
