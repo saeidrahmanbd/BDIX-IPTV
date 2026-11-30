@@ -141,6 +141,27 @@ class MainPlaylistProtectionTests(unittest.TestCase):
              ("Indian Movies", "Unreviewed discovery", "https://new", "2", "new.in")],
         )
 
+    def test_exact_duplicate_backup_row_removal_is_allowed_when_primary_retains_same_url_and_id(self):
+        self.run_guard(
+            [("Bangladesh", "DD Rajasthan", "https://same", "1", "dd.rajasthan"),
+             ("Backup", "DD Rajasthan", "https://same", "", "dd.rajasthan")],
+            [("Bangladesh", "DD Rajasthan", "https://same", "1", "dd.rajasthan")],
+        )
+
+    def test_distinct_backup_alternative_removal_is_still_blocked(self):
+        self.assert_guard_blocks(
+            [("Bangladesh", "DD Rajasthan", "https://primary", "1", "dd.rajasthan"),
+             ("Backup", "DD Rajasthan alternate", "https://alternate", "", "dd.rajasthan")],
+            [("Bangladesh", "DD Rajasthan", "https://primary", "1", "dd.rajasthan")],
+        )
+
+    def test_same_url_backup_with_different_identity_is_not_authorized_for_removal(self):
+        self.assert_guard_blocks(
+            [("Bangladesh", "DD Rajasthan", "https://same", "1", "dd.rajasthan"),
+             ("Backup", "Different identity", "https://same", "", "different.id")],
+            [("Bangladesh", "DD Rajasthan", "https://same", "1", "dd.rajasthan")],
+        )
+
     def test_existing_deletion_is_blocked(self):
         self.assert_guard_blocks(
             [("Bangladesh", "A", "https://a", "1", "a.bd"),

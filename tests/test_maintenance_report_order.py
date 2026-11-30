@@ -183,6 +183,11 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         ):
             self.assertNotIn(retired, workflow)
         self.assertNotIn("python scripts/renumber_active_channels.py IPTV-Playlist.m3u", mutations)
+        self.assertIn("python scripts/remove_exact_duplicate_backup_streams.py IPTV-Playlist.m3u", mutations)
+        self.assertLess(
+            mutations.index("python scripts/strip_queue_channel_numbers.py IPTV-Playlist.m3u"),
+            mutations.index("python scripts/remove_exact_duplicate_backup_streams.py IPTV-Playlist.m3u"),
+        )
         self.assertIn("python scripts/repair_logo_asset_technical_quality.py --fix", mutations)
         self.assertIn("python scripts/maintenance_helpers.py canonicalize-extinf", mutations)
         policy = (ROOT / "docs" / "PLAYLIST-AUTOMATION-POLICY.md").read_text(encoding="utf-8")
