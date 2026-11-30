@@ -29,6 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 ATTR_RE = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 ISO_RE = re.compile(r"^[A-Z]{2}$")
+COUNTRY_CODE_NORMALIZATION = {"UK": "GB"}
 DEFAULT_ALIASES = ROOT / "config" / "country_aliases.csv"
 LEDGER_FIELDS = [
     "line", "group", "tvg_id", "channel_name", "decision", "country",
@@ -43,6 +44,7 @@ def load_catalogue(path: Path) -> dict[str, set[str]]:
         for row in csv.DictReader(handle):
             cid = (row.get("id") or "").strip()
             country = (row.get("country") or "").strip().upper()
+            country = COUNTRY_CODE_NORMALIZATION.get(country, country)
             if cid and ISO_RE.match(country):
                 by_id[cid].add(country)
     return by_id

@@ -15,6 +15,7 @@ CATALOGUE_ROWS = [
     {"id": "MultiFeed.x", "name": "Multi Feed", "country": "US"},
     {"id": "MultiFeed.x", "name": "Multi Feed Copy", "country": "GB"},
     {"id": "Blank.x", "name": "Blank", "country": ""},
+    {"id": "DAZN3.uk", "name": "DAZN 3", "country": "UK"},
 ]
 
 
@@ -48,6 +49,13 @@ class ReconcileCountryTests(unittest.TestCase):
         self.assertIn('tvg-country="US"', updated[0])
         self.assertEqual(rows[0]["decision"], "assign")
         self.assertEqual(rows[0]["match_method"], "exact_id")
+
+
+    def test_uk_catalogue_code_normalizes_to_iso_gb(self):
+        self.assertEqual(self.catalogue["DAZN3.uk"], {"GB"})
+        updated, rows = rc.reconcile([extinf("DAZN3.uk", "DAZN 3")], self.catalogue, {})
+        self.assertIn('tvg-country="GB"', updated[0])
+        self.assertEqual(rows[0]["country"], "GB")
 
     def test_alias_match_assigns_only_when_alias_is_explicit(self):
         aliases = {"CINEMAXEAST": ("CinemaxEast.us", "same channel listed under this id")}
