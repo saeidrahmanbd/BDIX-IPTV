@@ -1,17 +1,18 @@
 # Stream Risk Review
 
-Generated: **2026-11-30T14:31:02+00:00**
-IPTV-Playlist.m3u SHA-256: **cd5028e025df220ccec4ecc37a7dff3b8233a9f70984c4044bc3cc0d13c93607**
+Generated: **2026-11-30T15:16:35+00:00**
+IPTV-Playlist.m3u SHA-256: **cf34e33725b72a40c9bce08fa58d0de96df5d810ff6bed21647581fe9f5b617a**
 
-Generated from the current playlist and latest available stream-health report. This review is non-destructive; no stream URL was changed or deleted.
+Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
 ## Summary
 
 - /streamtest/ endpoints: **16**
-- Signed/token-query endpoints: **16**
-- Signed endpoints with expired embedded expiry: **1**
+- Signed/token-query endpoints: **10**
+- Static route-selector parameters (not auth tokens): **4**
+- Signed endpoints with expired embedded expiry: **0**
 - Signed endpoints expiring within 72 hours: **0**
-- Signed endpoints with no parseable expiry: **4**
+- Signed endpoints with no parseable expiry: **0**
 - Xtream-style credential paths (credentials redacted): **16**
 - Proxy/worker-host routes: **26** (1 primary, 25 Backup)
 - /api/play/ relay routes: **0**
@@ -22,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. T
 | Metric | Count |
 |---|---:|
 | Streams tested | 1919 |
-| Reachable | 1786 |
-| Failed this check | 133 |
+| Reachable | 1788 |
+| Failed this check | 131 |
 | Persistent failures (3+ consecutive) | 3 |
 
 ### Persistent failures
@@ -61,7 +62,6 @@ Expiry is classified only when a numeric Unix timestamp is explicitly present (i
 
 | Channel | Group | Host | Parameter names | Expiry status | Expiry (UTC) |
 |---|---|---|---|---|---|
-| Colors Bangla Cinema | Indian Bangla | 103.114.11.37:8081 | token | UNKNOWN | Not exposed |
 | ETV Cinema | Indian Movies | yupplivegcpusa.yuppcdn.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | Boogle Bollywood | Indian Music | yuppnimrestreammum.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | Songdew TV | Indian Music | yuppnimrestreammum.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
@@ -71,12 +71,18 @@ Expiry is classified only when a numeric Unix timestamp is explicitly present (i
 | WOW Kidz Hindi | Kids | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | WOW Kidz Tamil | Kids | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | WOW Kidz Telugu | Kids | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
-| Major League Cricket | Sports | bl.rutube.ru | e | FUTURE | 2035-09-29T13:14:34+00:00 |
-| Star Sports 1 | Sports | 103.114.11.37:8081 | token | UNKNOWN | Not exposed |
-| Star Sports Select 1 | Sports | 103.114.11.37:8081 | token | UNKNOWN | Not exposed |
-| Star Sports Select 2 | Sports | 103.114.11.37:8081 | token | UNKNOWN | Not exposed |
-| PTV Sports | Backup | tvsen7.aynaott.com | e | EXPIRED | 2026-07-15T08:04:11+00:00 |
 | Studio Yuva | Backup | d2gvyg6lvauoko.cloudfront.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
+
+## Static Route Selector Parameters
+
+The exact token=scn marker is a static route selector, not a per-user authentication token.
+
+| Channel | Group | Host | Parameter |
+|---|---|---|---|
+| Colors Bangla Cinema | Indian Bangla | 103.114.11.37:8081 | token=scn |
+| Star Sports 1 | Sports | 103.114.11.37:8081 | token=scn |
+| Star Sports Select 1 | Sports | 103.114.11.37:8081 | token=scn |
+| Star Sports Select 2 | Sports | 103.114.11.37:8081 | token=scn |
 
 ## Xtream-Style Credential Paths
 
@@ -145,5 +151,6 @@ Worker routes are relayed endpoints, not direct broadcaster sources. The Sananda
 - Keep fragile routes unchanged until a working, authorized replacement is confirmed.
 - Test streamtest endpoints in the target IPTV player; the path name alone does not prove a route is dead.
 - Do not strip or rewrite signed query parameters blindly; they may be source/session-bound.
-- Move Xtream credentials out of the public playlist when authorized replacement routing exists, and rotate exposed credentials as appropriate.
+- Keep Xtream credential paths and signed-token routes out of active playback groups; Review preserves them only for owner investigation.
+- Rotate account credentials that appeared in a public repository revision; moving a row to Review does not remove values from Git history.
 - Replace primary proxy/worker routes with verified direct URLs where possible; do not silently delete Backup entries.

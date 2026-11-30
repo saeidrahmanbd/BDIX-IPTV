@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-11-30T14:30:05.617055+00:00**
-Source playlist SHA-256: **cd5028e025df220ccec4ecc37a7dff3b8233a9f70984c4044bc3cc0d13c93607**
+Generated: **2026-11-30T15:15:33.301913+00:00**
+Source playlist SHA-256: **cf34e33725b72a40c9bce08fa58d0de96df5d810ff6bed21647581fe9f5b617a**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -35,7 +35,8 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Alphabetical ordering issues: **12**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
-- Signed/tokenized stream URLs: **14**
+- Signed/tokenized stream URLs: **10**
+- Static route-selector parameters (not auth tokens): **4**
 - Embedded Xtream-style credential paths (redacted): **16**
 
 
@@ -1525,7 +1526,6 @@ None.
 
 ## Signed / Tokenized Stream URLs
 
-- **Colors Bangla Cinema** — Indian Bangla — http://103.114.11.37:8081/Colors-bangla-cinema/tracks-v1a1/mono.m3u8?token=[REDACTED]
 - **ETV Cinema** — Indian Movies — https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=[REDACTED]
 - **Boogle Bollywood** — Indian Music — https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=[REDACTED]
 - **Songdew TV** — Indian Music — https://yuppnimrestreammum.akamaized.net/181224/smil:songdewtv.smil/playlist.m3u8?hdnts=[REDACTED]
@@ -1535,10 +1535,16 @@ None.
 - **WOW Kidz Hindi** — Kids — https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=[REDACTED]
 - **WOW Kidz Tamil** — Kids — https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?hdnts=[REDACTED]
 - **WOW Kidz Telugu** — Kids — https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=[REDACTED]
-- **Star Sports 1** — Sports — http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=[REDACTED]
-- **Star Sports Select 1** — Sports — http://103.114.11.37:8081/Star-select-1/index.m3u8?token=[REDACTED]
-- **Star Sports Select 2** — Sports — http://103.114.11.37:8081/Star-select-2/index.m3u8?token=[REDACTED]
 - **Studio Yuva** — Backup — https://d2gvyg6lvauoko.cloudfront.net/230226/studioyuva/playlist.m3u8?hdnts=[REDACTED]
+
+## Static Route Selector Parameters
+
+The exact token=scn query marker is a static route selector, not a per-user authentication token.
+
+- **Colors Bangla Cinema** — Indian Bangla — token=scn
+- **Star Sports 1** — Sports — token=scn
+- **Star Sports Select 1** — Sports — token=scn
+- **Star Sports Select 2** — Sports — token=scn
 
 ## Embedded Xtream-Style Credential Paths (redacted)
 
