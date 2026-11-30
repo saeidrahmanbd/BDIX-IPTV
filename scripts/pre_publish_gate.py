@@ -10,7 +10,14 @@ from country_verification import reference_from_playlists,verify_country
 from stream_url_identity import stream_url_key
 from discover_bd_in_new_queues import prohibited_channel
 from logo_asset_naming import is_blocked_logo_basename
-from restore_protected_review import is_authorized_removal
+from restore_protected_review import (
+    is_authorized_removal,
+    authorized_backup_migration_target,
+    authorized_review_to_primary_target,
+    AUTHORIZED_MIGRATION_SOURCE_GROUPS,
+    display_name,
+    normalize_name,
+)
 P=Path("IPTV-Playlist.m3u"); R=Path("reports/pre-publish-gate.md")
 EXCLUDE={"Backup","Review","Not Playing","New Channels","New Backups","New Backup"}; REVIEW_QUEUES={"New Channels","New Backups","New Backup"}
 LOCAL_BASE="logos/"; RAW_BASE="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"; ATTR=re.compile(r'([\w-]+)="([^"]*)"')
@@ -101,6 +108,20 @@ def review_state(entries):
             out[stream_url_key(u)]={"group":group,"name":a.get("tvg-name","").strip(),"id":(a.get("tvg-id") or a.get("channel-id") or "").strip().lower()}
     return out
 
+def authorized_protected_queue_promotion(info, url, original_group):
+    """Allow only existing exact-URL queue migrations in the owner allowlist."""
+    target_group = attrs(info).get("group-title", "").strip()
+    if original_group in {"Backup", "Not Playing"}:
+        identity = normalize_name(display_name(info))
+        expected_source = AUTHORIZED_MIGRATION_SOURCE_GROUPS.get(identity, "Backup")
+        if expected_source != original_group:
+            return False
+        return authorized_backup_migration_target(info, url) == target_group
+    if original_group in {"Review", "Not Playing"}:
+        return authorized_review_to_primary_target(info, url, original_group) == target_group
+    return False
+
+
 
 def permanently_banned_playlist_errors(entries):
     """Return permanent-ban matches across every IPTV playlist group only.
@@ -149,7 +170,7 @@ def main():
         groups=cur_all_groups.get(stream_url_key(u),set())
         if groups & {"Backup","Review","New Channels","New Backups"}: quarantined.append((a.get("tvg-name",""),u,next(iter(groups & {"Backup","Review","New Channels","New Backups"}))))
         elif not groups: (approved_removed if (approved_removal(u) or is_authorized_removal(info,u) ) else removed).append((a.get("tvg-name",""),u))
-    old_review=review_state(old); cur_review=review_state(current); current_by_url={stream_url_key(u):(a,u) for _,a,u in current}
+    old_review=review_state(old); cur_review=review_state(current); current_by_url={stream_url_key(u):(info,a,u) for info,a,u in current}
     review_reclassified=[]; review_promoted=[]; review_removed=[]
     for url,state in old_review.items():
         cur=cur_review.get(url)
@@ -157,8 +178,9 @@ def main():
             if (state["group"],cur["group"]) not in {("Backup","Review"),("Not Playing","Review")}:
                 review_reclassified.append((state["name"],url,state["group"],cur["group"]))
         elif not cur and url in current_by_url:
-            # No owner-migration exception exists in the owner-curated architecture.
-            review_promoted.append((state["name"],url,state["group"]))
+            current_info,current_meta,current_url=current_by_url[url]
+            if not authorized_protected_queue_promotion(current_info,current_url,state["group"]):
+                review_promoted.append((state["name"],url,state["group"]))
         elif not cur and url not in current_by_url: review_removed.append((state["name"],url,state["group"]))
     current_chno_collisions = primary_channel_number_collisions(current)
     baseline_chno_collisions = primary_channel_number_collisions(old)
