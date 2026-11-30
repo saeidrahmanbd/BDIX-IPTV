@@ -14,7 +14,7 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 
-from permanent_removals import AUTHORIZED_ORPHAN_BACKUP_REMOVALS, PERMANENTLY_REMOVED_NAMES, AUTHORIZED_PRIMARY_CHANNEL_REMOVALS
+from permanent_removals import AUTHORIZED_ORPHAN_BACKUP_REMOVALS, AUTHORIZED_DUPLICATE_BACKUP_REMOVALS, PERMANENTLY_REMOVED_NAMES, AUTHORIZED_PRIMARY_CHANNEL_REMOVALS
 from stream_url_identity import stream_url_key
 from urllib.parse import urlsplit
 
@@ -235,7 +235,21 @@ def is_authorized_orphan_backup_removal(info: str, url: str) -> bool:
 
 
 def is_authorized_duplicate_backup(info: str, url: str) -> bool:
-    if group_of(info) != "Backup" or normalize_name(display_name(info)) != "sparklemovies":
+    """Allow only exact, reviewed Backup duplicates whose same URL remains primary."""
+    if group_of(info) != "Backup":
+        return False
+    ids = {
+        value.strip().casefold()
+        for value in (attrs(info).get("tvg-id", ""), attrs(info).get("channel-id", ""))
+        if value.strip()
+    }
+    if any(
+        channel_id in ids and stream_url_key(url) == stream_url_key(expected_url)
+        for channel_id, expected_url in AUTHORIZED_DUPLICATE_BACKUP_REMOVALS.items()
+    ):
+        return True
+    # Existing one-off duplicate Backup removal remains narrowly allowlisted.
+    if normalize_name(display_name(info)) != "sparklemovies":
         return False
     return canonical_url_base(url) == (
         "61fc4f1a40a342daa23f92141853b7b4.mediatailor.us-east-1.amazonaws.com"
