@@ -152,22 +152,22 @@ class MetadataBackfillTests(unittest.TestCase):
 
     def test_verified_exact_overrides_correct_existing_country_and_und_language(self):
         playlist = (
-            "#EXTM3U\\n"
-            '#EXTINF:-1 tvg-id="BiswaBangla24.us@SD" tvg-name="Biswa Bangla 24" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Biswa Bangla 24\\n'
-            "https://example.invalid/biswa.m3u8\\n"
-            '#EXTINF:-1 tvg-id="TakbeerTV.uk" tvg-name="Takbeer TV UK" tvg-country="GB" tvg-language="und" group-title="Religious",Takbeer TV UK\\n'
-            "https://example.invalid/takbeer.m3u8\\n"
-            '#EXTINF:-1 tvg-id="ZodiakTV.in@SD" tvg-name="Zodiak TV" tvg-country="IN" tvg-language="und" group-title="Indian Entertainment",Zodiak TV\\n'
-            "https://example.invalid/zodiak.m3u8\\n"
-            '#EXTINF:-1 tvg-id="019de785-3a0f-7a8d-aa40-1bc1d60c9817" tvg-name="TNT Sport 1" tvg-language="und" group-title="Sports",TNT Sport 1\\n'
-            "https://example.invalid/tnt.m3u8\\n"
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="BiswaBangla24.us@SD" tvg-name="Biswa Bangla 24" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Biswa Bangla 24\n'
+            "https://example.invalid/biswa.m3u8\n"
+            '#EXTINF:-1 tvg-id="TakbeerTV.uk" tvg-name="Takbeer TV UK" tvg-country="GB" tvg-language="und" group-title="Religious",Takbeer TV UK\n'
+            "https://example.invalid/takbeer.m3u8\n"
+            '#EXTINF:-1 tvg-id="ZodiakTV.in@SD" tvg-name="Zodiak TV" tvg-country="IN" tvg-language="und" group-title="Indian Entertainment",Zodiak TV\n'
+            "https://example.invalid/zodiak.m3u8\n"
+            '#EXTINF:-1 tvg-id="019de785-3a0f-7a8d-aa40-1bc1d60c9817" tvg-name="TNT Sport 1" tvg-language="und" group-title="Sports",TNT Sport 1\n'
+            "https://example.invalid/tnt.m3u8\n"
         )
         catalogue = parse_catalogue(
-            "id,name,country,languages\\n"
-            "BiswaBangla24.us@SD,Biswa Bangla 24,BD,ben\\n"
-            "TakbeerTV.uk,Takbeer TV,GB,ara\\n"
-            "ZodiakTV.in@SD,Zodiak TV,IN,hin\\n"
-            "019de785-3a0f-7a8d-aa40-1bc1d60c9817,TNT Sports 1,US,spa\\n"
+            "id,name,country,languages\n"
+            "BiswaBangla24.us@SD,Biswa Bangla 24,BD,ben\n"
+            "TakbeerTV.uk,Takbeer TV,GB,ara\n"
+            "ZodiakTV.in@SD,Zodiak TV,IN,hin\n"
+            "019de785-3a0f-7a8d-aa40-1bc1d60c9817,TNT Sports 1,US,spa\n"
         )
         updated, metrics = update_playlist(playlist, catalogue)
         self.assertIn('tvg-country="US"', updated)

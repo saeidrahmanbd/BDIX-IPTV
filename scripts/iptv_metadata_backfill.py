@@ -357,9 +357,17 @@ def update_playlist(text, catalogue):
                 else:
                     to_insert.append((key, value))
             if to_insert:
-                group = re.search(r'\s+group-title="[^"]*"', updated_info)
-                insert = "".join(' {}="{}"'.format(key, value) for key, value in to_insert)
-                updated_info = updated_info[:group.start()] + insert + updated_info[group.start():]
+                for key, value in to_insert:
+                    if key == "tvg-country":
+                        target = re.search(r'\s+tvg-language="[^"]*"', updated_info)
+                    else:
+                        target = None
+                    if target:
+                        position = target.start()
+                    else:
+                        group = re.search(r'\s+group-title="[^"]*"', updated_info)
+                        position = group.start()
+                    updated_info = updated_info[:position] + ' {}="{}"'.format(key, value) + updated_info[position:]
             result[info_index] = updated_info
             changed_entries += 1
         result.append(line)
