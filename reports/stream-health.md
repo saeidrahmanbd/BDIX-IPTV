@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-11-30T04:31:42+00:00**
+Generated: **2026-11-30T04:35:13+00:00**
 Stream URL inventory SHA-256: **b14863d2c6f7a7865f435abfb1552fd07fc72246505dc7695946f620d155fc78**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -190,12 +190,12 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Zee South Flix** — Review — streak 0 days — HTTP 403
 - **ACI Sport TV** — Sports — streak 0 days — TLS
 - **DAZN 3** — Sports — streak 1 days — HTTP 404
-- **MRTV Sports** — Sports — streak 0 days — Timeout
 - **One Golf** — Sports — streak 0 days — Timeout
 - **PK Sports** — Sports — streak 0 days — DNS
 - **Sky Sports Cricket** — Sports — streak 0 days — 200
 - **Star Sports 2** — Sports — streak 0 days — HTTP 403
 - **Ten Sports Pakistan** — Sports — streak 0 days — Timeout
+- **beIN SPORTS Arabic** — Sports — streak 0 days — 200
 
 ## Near-Duplicate URL Families
 
