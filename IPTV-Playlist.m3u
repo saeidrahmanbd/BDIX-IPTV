@@ -849,7 +849,7 @@ https://mumt04.tangotv.in/m18aqlK4VASANTHTV/index.m3u8
 https://mumt04.tangotv.in/m18aqlK4VENDHARTV/index.m3u8
 #EXTINF:-1 tvg-id="ViiMEDIA.in@SD" tvg-name="Vii MEDIA" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vii-media-f846eef4fa28daa1283a.png" tvg-chno="381" channel-id="ViiMEDIA.in@SD" tvg-country="IN" tvg-language="hin" group-title="Indian Entertainment",Vii MEDIA
 https://viimedia.akamaized.net/viimedia/master.m3u8
-#EXTINF:-1 tvg-id="VisionPunjab.in" tvg-name="Vision Punjab" channel-id="VisionPunjab.in" tvg-country="IN" tvg-language="pan" group-title="Indian Entertainment",Vision Punjab
+#EXTINF:-1 tvg-id="VisionPunjab.in" tvg-name="Vision Punjab" channel-id="VisionPunjab.in" tvg-country="IN" tvg-language="pan" group-title="Review",Vision Punjab
 http://a-edge.bliscdn.com/VisionPunjabHD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="VissaTV.in@SD" tvg-name="Vissa TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vissa-tv.png" tvg-chno="383" channel-id="VissaTV.in@SD" tvg-country="IN" tvg-language="tel" group-title="Indian Entertainment",Vissa TV
 https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8
@@ -1863,7 +1863,7 @@ https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
 https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpublish/shqurantv_source/chunks.m3u8
 #EXTINF:-1 tvg-id="SafeerTV.uk" tvg-name="Safeer TV" channel-id="SafeerTV.uk" tvg-country="GB" group-title="Religious",Safeer TV
 https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-id="SalamBangla.in" tvg-name="Salam Bangla" channel-id="SalamBangla.in" tvg-country="IN" tvg-language="ben" group-title="Religious",Salam Bangla
+#EXTINF:-1 tvg-id="SalamBangla.in" tvg-name="Salam Bangla" channel-id="SalamBangla.in" tvg-country="IN" tvg-language="ben" group-title="Review",Salam Bangla
 http://115.187.41.216:8080/hls/salambangla/index.m3u8
 #EXTINF:-1 tvg-id="saudi_quran" tvg-name="Saudi Quran" channel-id="saudi_quran" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/saudi-quran-168a35b98fb7c665bce6.png" group-title="Religious",Saudi Quran
 https://drk6xq0vhn.gpcdn.net/hls/saudi_quran.m3u8
