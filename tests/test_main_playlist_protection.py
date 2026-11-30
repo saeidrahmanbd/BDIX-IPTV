@@ -181,5 +181,26 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         )
 
 
+    def test_quality_suffixes_are_distinct_feed_identities(self):
+        before = [
+            ("Indian Movies", "Sony Max HD", "https://sony.example/hd", "154", "SonyMax.in@HD"),
+            ("Indian Movies", "Sony Max SD", "https://sony.example/sd", "153", "SonyMax.in@SD"),
+        ]
+        # Metadata-only repairs must pass without conflating HD and SD IDs.
+        self.run_guard(before, [
+            ("Indian Movies", "Sony Max HD", "https://sony.example/hd", "154", "SonyMax.in@HD"),
+            ("Indian Movies", "Sony Max SD", "https://sony.example/sd", "153", "SonyMax.in@SD"),
+        ])
+
+    def test_same_exact_feed_id_with_conflicting_names_is_blocked(self):
+        before = [
+            ("Indian Movies", "Sony Max", "https://sony.example/hd", "154", "SonyMax.in@HD"),
+        ]
+        self.assert_guard_blocks(before, [
+            ("Indian Movies", "Sony Max", "https://sony.example/hd", "154", "SonyMax.in@HD"),
+            ("Indian Movies", "Sony Max SD", "https://sony.example/sd", "153", "SonyMax.in@HD"),
+        ])
+
+
 if __name__ == "__main__":
     unittest.main()
