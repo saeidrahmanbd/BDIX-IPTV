@@ -1,13 +1,13 @@
 # Logo Provenance Review
 
-Generated: **2026-11-30T16:52:38+00:00**
+Generated: **2026-11-30T17:33:00+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **079e414829fccf384895b91051f79c3bd93af3d66b151b69492dbaf85238d078**
+- IPTV-Playlist.m3u SHA-256: **b9acfce5ff789ef93b75d38c126e5c42772eeca2b80b42ada0d96bd3ed6ca309**
 - International-Playlist.m3u SHA-256: **c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5**
 
 ## Provenance status by playlist
@@ -148,6 +148,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | gtc-punjabi.png | GTC Punjabi | GTCPunjabi.in@SD |
 | gtc-punjabi.png | GTC Punjabi UK | GTCPunjabi.in@UK |
 | gtc-punjabi.png | GTC Punjabi US | GTCPunjabi.in@US |
+| hadi-tv-1-38c0fcb267a0bae57a0e.png | Hadi TV 1 | HadiTV1.pk |
+| hadi-tv-1-38c0fcb267a0bae57a0e.png | Hadi TV Dua | HadiTVDua.pk |
 | hbo.png | HBO | HBOAsia.sg@SD |
 | hbo.png | HBO Sur 2 | custom.hbosur2 |
 | hum-sitaray.png | HUM Sitaray | HUMSitaray.pk |
