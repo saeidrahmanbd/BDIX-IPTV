@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-11-30T16:51:02+00:00**
+Generated: **2026-11-30T17:28:30+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **079e414829fccf384895b91051f79c3bd93af3d66b151b69492dbaf85238d078**
+- IPTV-Playlist.m3u SHA-256: **b9acfce5ff789ef93b75d38c126e5c42772eeca2b80b42ada0d96bd3ed6ca309**
 - International-Playlist.m3u SHA-256: **c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **155**
 - Exact-byte duplicate asset clusters: **777**
-- Playlist references whose asset stem differs from the normalized channel name: **1860**
+- Playlist references whose asset stem differs from the normalized channel name: **1863**
 - Unreferenced image assets immediately inside logos/: **964** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -1330,6 +1330,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Eslah TV | eslah-tv-3e0843c21c45f06815df.png | Religious |
 | IPTV-Playlist.m3u | Fazal TV | fazal-tv-3fa60cbd5c0da05753bf.png | Religious |
 | IPTV-Playlist.m3u | Hadi TV 1 | hadi-tv-1-38c0fcb267a0bae57a0e.png | Religious |
+| IPTV-Playlist.m3u | Hadi TV Dua | hadi-tv-1-38c0fcb267a0bae57a0e.png | Religious |
 | IPTV-Playlist.m3u | Huda TV | hudatv.png | Religious |
 | IPTV-Playlist.m3u | Hyder TV | hyder-tv-ab08d4568b.png | Religious |
 | IPTV-Playlist.m3u | IBN TV | ibn-tv-0402a2fa0cdbea5e1616.png | Religious |
@@ -1379,6 +1380,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Canal+ Sport 8 | canal-plus-sport-8-sk-1d0abb2873.png | Sports |
 | IPTV-Playlist.m3u | Channel Fight | channel-fight.png | Sports |
 | IPTV-Playlist.m3u | Claro Sports 1 | claro-sports-1f0c0ac492.png | Sports |
+| IPTV-Playlist.m3u | DSports 1 | dsports.png | Sports |
 | IPTV-Playlist.m3u | ESPN 2 Argentina | espn-2-latin-america-884126da40.png | Sports |
 | IPTV-Playlist.m3u | ESPN 3 | espn-3-latin-america-5d7066620a.png | Sports |
 | IPTV-Playlist.m3u | ESPN 4 | espn-4-latin-america-36fdd20088255ff1effc.png | Sports |
@@ -1439,6 +1441,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Real Madrid TV English | real-madrid-tv-english-a93e7915a6ac7c68b267.png | Sports |
 | IPTV-Playlist.m3u | Red Bull TV | red-bull-tv.png | Sports |
 | IPTV-Playlist.m3u | RightNow TV | right-now-tv-cf8660a9fb.png | Sports |
+| IPTV-Playlist.m3u | RugbyPass TV | rugby-pass-tv-int.png | Sports |
 | IPTV-Playlist.m3u | Setanta Sport Moldova | setanta-sports-1-eurasia.png | Sports |
 | IPTV-Playlist.m3u | Setanta Sport Premium UA | setanta-sports-1-eurasia.png | Sports |
 | IPTV-Playlist.m3u | Setanta Sport Qazaqstan | setanta-sports-1-eurasia.png | Sports |

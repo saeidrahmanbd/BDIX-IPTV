@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T16:52:38.757616+00:00",
+  "generated_at_utc": "2026-11-30T17:28:45.605224+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,7 +11,7 @@
     "International-Playlist.m3u": 3379
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "079e414829fccf384895b91051f79c3bd93af3d66b151b69492dbaf85238d078",
+    "IPTV-Playlist.m3u": "b9acfce5ff789ef93b75d38c126e5c42772eeca2b80b42ada0d96bd3ed6ca309",
     "International-Playlist.m3u": "c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5"
   },
   "status_counts": {
@@ -11699,7 +11699,7 @@
       "channel_name": "Hadi TV Dua",
       "tvg_id": "HadiTVDua.pk",
       "channel_id": "HadiTVDua.pk",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hadi-tv-1-38c0fcb267a0bae57a0e.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -12869,7 +12869,7 @@
       "channel_name": "DSports 1",
       "tvg_id": "DSports1.sports",
       "channel_id": "DSports1.sports",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dsports.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -14741,7 +14741,7 @@
       "channel_name": "RugbyPass TV",
       "tvg_id": "RugbyPass TV",
       "channel_id": "RugbyPass TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rugby-pass-tv-int.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
