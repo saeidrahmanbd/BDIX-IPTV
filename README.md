@@ -73,7 +73,7 @@ A visual selection of five featured channels from each playlist group.
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png" alt="Goldmines channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max.png" alt="Sony Max HD channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-cinema.png" alt="Zee Cinema channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+61</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+62</strong><br>more channels</td>
 </tr></table>
 
 ### 🇮🇳 Indian Music
@@ -106,7 +106,7 @@ A visual selection of five featured channels from each playlist group.
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discover-pakistan.png" alt="Discover Pakistan channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/greenentertainment.png" alt="Green Entertainment channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hum-tv.png" alt="Hum TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+13</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+26</strong><br>more channels</td>
 </tr></table>
 
 ### 🌐 International
@@ -117,7 +117,7 @@ A visual selection of five featured channels from each playlist group.
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" alt="HBO 2 channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-movies-563051ab.png" alt="Sony Movies channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-urban.png" alt="Trace Urban channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+82</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+99</strong><br>more channels</td>
 </tr></table>
 
 ### 🌿 Documentary & Wildlife
@@ -161,7 +161,7 @@ A visual selection of five featured channels from each playlist group.
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-1.png" alt="Sony Sports Ten 1 channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-1.png" alt="Star Sports 1 channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/t-sports.png" alt="T Sports channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+190</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+194</strong><br>more channels</td>
 </tr></table>
 
 [Browse all channel artwork](logos/)
