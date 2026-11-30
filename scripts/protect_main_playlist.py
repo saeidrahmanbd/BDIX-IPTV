@@ -66,21 +66,20 @@ def category_registry(playlist: Path):
 
 
 def primary_identity_conflicts(rows):
-    names_by_id = defaultdict(set)
+    names_by_feed_id = defaultdict(set)
     for row in rows:
         if row.get("group") not in PRIMARY_GROUPS:
             continue
         name_key = re.sub(r"[^a-z0-9]+", "", str(row.get("name", "")).casefold())
         for identity in row.get("ids", set()):
-            # IDs retain the @HD/@SD feed suffix in records(), so separate
-            # quality variants are distinct identities, not a name collision.
-            names_by_id[identity].add(name_key)
+            # Quality suffixes are part of an IPTV feed identity:
+            # SonyMax.in@HD and SonyMax.in@SD are separate services.
+            names_by_feed_id[identity].add(name_key)
     return {
-        identity: sorted(names_by_id[identity])
-        for identity in sorted(names_by_id)
-        if len(names_by_id[identity]) > 1
+        identity: sorted(names)
+        for identity, names in sorted(names_by_feed_id.items())
+        if len(names) > 1
     }
-
 
 def identity_keys(row):
     keys = {"id:" + value for value in row.get("ids", set()) if value}
