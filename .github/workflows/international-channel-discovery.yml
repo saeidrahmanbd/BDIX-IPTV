@@ -96,6 +96,8 @@ jobs:
           python-version: '3.12'
       - name: Snapshot playlist before discovery
         run: cp International-Playlist.m3u /tmp/International-Playlist.before.m3u
+      - name: Reorganize existing International rows and promote eligible orphan backups
+        run: python scripts/reorganize_international_playlist.py
       - name: Test strict International movie/music policy
         run: python -m unittest discover -s tests -p 'test_international_discovery_policy.py'
       - name: Test retired endpoint protection
@@ -105,7 +107,7 @@ jobs:
       - name: Test five-channel threshold and protected groups
         run: python -m unittest discover -s tests -p 'test_international_protected_guard.py'
       - name: Compile discovery and validation scripts
-        run: python -m py_compile scripts/country_verification.py scripts/discover_international_channels.py scripts/reorganize_international_playlist.py scripts/validate_international_playlist.py scripts/validate_discovery_run.py
+        run: python -m py_compile scripts/country_verification.py scripts/discover_international_channels.py scripts/reorganize_international_playlist.py scripts/validate_international_playlist.py scripts/validate_discovery_run.py scripts/verify_international_protected.py
       - name: Discover only Movies/Music channels and eligible backup streams
         run: python scripts/discover_international_channels.py
       - name: Enforce required playlist attribution
@@ -115,6 +117,8 @@ jobs:
       - name: Validate International playlist and discovery queues
         id: validate_international_playlist
         run: python scripts/validate_international_playlist.py
+      - name: Verify protected International stream URLs survived reorganization
+        run: python scripts/verify_international_protected.py verify
       - name: Record final discovery validation results
         if: always()
         env:
