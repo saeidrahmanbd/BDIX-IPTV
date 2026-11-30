@@ -1,14 +1,14 @@
 # Logo Provenance Review
 
-Generated: **2026-11-30T01:16:34+00:00**
+Generated: **2026-11-30T03:10:01+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **a1ba366fd962cc8dfcae4f582938bc7c0632fa21f4a8e5006ee918dfd6f103d7**
-- International-Playlist.m3u SHA-256: **ef435fd4b91b419a56f066accff06ea6d547a9a61c51a1cc845a27ea86d8c944**
+- IPTV-Playlist.m3u SHA-256: **0f63a3df9848e9c37d963e0af8f46ee16c69ecb53e01e57c3997a004785ae926**
+- International-Playlist.m3u SHA-256: **5717c07c9864013f893012123e3e3e33547cd815cdf7509a6bf3c68b0003a3d8**
 
 ## Provenance status by playlist
 
@@ -81,8 +81,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | atn-bangla.png | ATN Bangla | ATNBangla.bd@SD |
 | b4u-bhojpuri.png | B4U Bhojpuri Plus | B4UBhojpuri.in@Plus |
 | b4u-bhojpuri.png | B4U Bhojpuri | B4UBhojpuri.in@SD |
-| bein-sports-xtra.png | beIN SPORTS XTRA | beINSPORTSXTRA.us |
-| bein-sports-xtra.png | beIN SPORTS XTRA en Español | custom.beinsportsxtraenespanol |
 | dangal.png | Dangal | 019de785-3a5f-738e-b2e2-f6110c5e8c09 |
 | dangal.png | Dangal | DangalTV.in@SD |
 | dbc-news.png | DBC News | DBCNews.bd |
@@ -100,9 +98,9 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | espn.png | ESPN Premium | custom.espnpremium |
 | espn.png | ESPN Premium Chile | custom.espnpremiumchile |
 | etv-comedy.png | ETV Comedy | ETVComedy.in |
-| etv-comedy.png | ETV Comedy HD | ETVComedy.in@HD |
+| etv-comedy.png | ETV Comedy | ETVComedy.in@HD |
 | etv-music.png | ETV Music | ETVMusic.in |
-| etv-music.png | ETV Music SD | ETVMusic.in@SD |
+| etv-music.png | ETV Music | ETVMusic.in@SD |
 | eurosport.png | Eurosport | Eurosport.in@HD |
 | eurosport.png | Eurosport 1 | custom.eurosport1 |
 | eurosport.png | Eurosport 1 Germany | custom.eurosport1germany |
@@ -131,7 +129,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | setanta-sports-1-eurasia.png | Setanta Sports 1 | custom.setantasports1 |
 | setanta-sports-1-eurasia.png | Setanta Sports 3 | custom.setantasports3 |
 | sony-max.png | Sony Max HD | SonyMax.in@HD |
-| sony-max.png | Sony Max SD | SonyMax.in@SD |
+| sony-max.png | Sony Max | SonyMax.in@SD |
 | sony-sports-ten-2.png | Sony Sports Ten 2 | SonySportsTen2.in@HD |
 | sony-sports-ten-2.png | Sony Sports Ten 2 | SonySportsTen2.in@SD |
 | sport1-d42479c518.png | Sport1 (Czech Republic) | Sport1.cz@SD |

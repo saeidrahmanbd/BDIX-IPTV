@@ -1,17 +1,17 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-11-30T01:15:36+00:00**
+Generated: **2026-11-30T03:09:06+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **a1ba366fd962cc8dfcae4f582938bc7c0632fa21f4a8e5006ee918dfd6f103d7**
-- International-Playlist.m3u SHA-256: **ef435fd4b91b419a56f066accff06ea6d547a9a61c51a1cc845a27ea86d8c944**
+- IPTV-Playlist.m3u SHA-256: **0f63a3df9848e9c37d963e0af8f46ee16c69ecb53e01e57c3997a004785ae926**
+- International-Playlist.m3u SHA-256: **5717c07c9864013f893012123e3e3e33547cd815cdf7509a6bf3c68b0003a3d8**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
@@ -1330,7 +1330,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Bangla Vision | banglavision.png | Backup |
 | IPTV-Playlist.m3u | Bangla Vision | banglavision.png | Backup |
 | IPTV-Playlist.m3u | Bangla Vision | banglavision.png | Backup |
-| IPTV-Playlist.m3u | beIN SPORTS XTRA en Español | bein-sports-xtra.png | Backup |
+| IPTV-Playlist.m3u | beIN SPORTS XTRA en Español | bein-sports-xtra-en-espanol.png | Backup |
 | IPTV-Playlist.m3u | Boishakhi TV | boishakhi-tv.png | Backup |
 | IPTV-Playlist.m3u | Boishakhi TV | boishakhi-tv.png | Backup |
 | IPTV-Playlist.m3u | Channel 16 | channel-16.png | Backup |
@@ -1465,12 +1465,12 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Sony Sports Ten 3 | sony-sports-ten-3-hindi.png | Backup |
 | IPTV-Playlist.m3u | Sport1 (Czech Republic) | sport1-d42479c518.png | Backup |
 | IPTV-Playlist.m3u | Sport2 (Czech Republic) | sport2-620b031a4a.png | Backup |
-| IPTV-Playlist.m3u | Sports Grid | sportsgrid-bb9303e31f.png | Backup |
-| IPTV-Playlist.m3u | Sports Grid | sportsgrid-bb9303e31f.png | Backup |
 | IPTV-Playlist.m3u | Star Plus | repaired-star-plus-166000bdde.png | Backup |
 | IPTV-Playlist.m3u | Suriyan TV | suriyan-tv.png | Backup |
 | IPTV-Playlist.m3u | Thalaa TV | thalaa-tv.png | Backup |
 | IPTV-Playlist.m3u | Tolly TV | tolly-tv.png | Backup |
+| IPTV-Playlist.m3u | Trace Sport Stars | trace-sport.png | Backup |
+| IPTV-Playlist.m3u | Trace Sport Stars | trace-sport.png | Backup |
 | IPTV-Playlist.m3u | Türkmenistan Sport | turkmenistan-sport-714745951c.png | Backup |
 | IPTV-Playlist.m3u | Ultimate TV | ultimate-tv.png | Backup |
 | IPTV-Playlist.m3u | Vaanavil TV | vaanavil-tv.png | Backup |

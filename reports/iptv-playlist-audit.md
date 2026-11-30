@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-11-30T01:15:37.181054+00:00**
-Source playlist SHA-256: **a1ba366fd962cc8dfcae4f582938bc7c0632fa21f4a8e5006ee918dfd6f103d7**
+Generated: **2026-11-30T03:09:07.409871+00:00**
+Source playlist SHA-256: **0f63a3df9848e9c37d963e0af8f46ee16c69ecb53e01e57c3997a004785ae926**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -14,16 +14,16 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **0**
 - Cross-queue same-ID name variants (review): **1**
-- Cross-queue normalized-name/different-ID groups (review): **11**
+- Cross-queue normalized-name/different-ID groups (review): **14**
 - Cross-country backup collisions: **0**
-- IDs with multiple logo references: **4**
+- IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **2**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1380**
 - Duplicate primary identities: **0**
-- Potential near-duplicate primary name groups (review only): **12**
+- Potential near-duplicate primary name groups (review only): **9**
 - Primary channel-number collisions: **0**
 - Primary channel-number sequence issues (review only): **51**
 - Primary entries missing channel numbers: **0**
@@ -32,7 +32,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **4**
+- Alphabetical ordering issues: **5**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **14**
@@ -71,6 +71,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same normalized name: DBC News [dbcnews.bd] (Backup); DBC News [dbcnews.bd] (Bangladesh); DBC News [dbcnews.bd@sd] (Review)
 - Same normalized name: Duronto TV [durontotv.bd] (Backup); Duronto TV [durontotv.bd] (Kids); Duronto TV [durontotv.bd@sd] (Review)
 - Same normalized name: Ekhon TV [ekhontv.bd] (Backup); Ekhon TV [ekhontv.bd] (Bangladesh); Ekhon TV [ekhontv.bd@sd] (Review)
+- Same normalized name: ETV Cinema [etvcinema.in] (Indian Movies); ETV Cinema [etvcinema.in@hd] (Indian Movies)
+- Same normalized name: ETV Comedy [etvcomedy.in] (Indian Entertainment); ETV Comedy [etvcomedy.in@hd] (Indian Entertainment)
+- Same normalized name: ETV Music [etvmusic.in] (Indian Music); ETV Music [etvmusic.in@sd] (Indian Music)
 - Same normalized name: G TV [gazitv.bd] (Backup); G TV [gazitv.bd] (Bangladesh); Gazi TV [gazitv.bd@sd] (Review)
 - Same normalized name: InWild [inwild.nl] (Documentary & Wildlife); INWILD [inwild.nl@sd] (Backup)
 - Same normalized name: Maasranga TV [maasrangatv.bd] (Backup); Maasranga TV [maasrangatv.bd] (Bangladesh); Maasranga TV [maasrangatv.bd@sd] (Review)
@@ -222,7 +225,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Bangla Vision — Backup — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/44.m3u8
 ### beinsports6.qa (2 streams)
 - beIN SPORTS 6 — Sports — http://s.only4.tv/5593/index.m3u8
-- BEIN SPORTS 6 — Backup — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78383.ts
+- beIN SPORTS 6 — Backup — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78383.ts
 ### beinsportsxtra.us (8 streams)
 - beIN SPORTS XTRA — Sports — https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 - beIN SPORTS XTRA — Backup — https://bein-esp-xumo.amagi.tv/playlist.m3u8
@@ -1118,14 +1121,11 @@ None.
 ## Potential Near-Duplicate Primary Names (Review Only)
 
 - Apna Punjab TV (Canada) [apnapunjabtv.ca@sd] (Indian Entertainment); Apna Punjab TV (India) [apnapunjabtv.in@sd] (Indian Entertainment)
-- ETV Cinema [etvcinema.in] (Indian Movies); ETV Cinema HD [etvcinema.in@hd] (Indian Movies)
-- ETV Comedy [etvcomedy.in] (Indian Entertainment); ETV Comedy HD [etvcomedy.in@hd] (Indian Entertainment)
-- ETV Music [etvmusic.in] (Indian Music); ETV Music SD [etvmusic.in@sd] (Indian Music)
 - Kronehit [custom.kronehit] (International); Kronehit TV [custom.kronehittv] (International)
 - MBC [mbcbollywood.ae] (International); MBC TV [mbctv.in@sd] (Indian Entertainment)
 - Quran [custom.quran] (Religious); Quran TV [qurantv.iq] (Religious)
 - Sananda [sanandatv.in] (Indian Bangla); Sananda TV [custom.sananda-tv] (Indian Bangla)
-- Sony Max HD [sonymax.in@hd] (Indian Movies); Sony Max SD [sonymax.in@sd] (Indian Movies)
+- Sony Max [sonymax.in@sd] (Indian Movies); Sony Max HD [sonymax.in@hd] (Indian Movies)
 - Sport (Slovakia) [sport.sk@sd] (Sports); Sport TV [custom.sporttv] (Sports)
 - Sport 1 (Hungary) [custom.sport1hungary] (Sports); Sport1 (Czech Republic) [sport1.cz@sd] (Sports)
 - Sport 2 (Hungary) [custom.sport2hungary] (Sports); Sport2 (Czech Republic) [sport2.cz@sd] (Sports)
@@ -1141,7 +1141,7 @@ None.
 - **Doyel TV** — expected channel number a number above 36, found 31
 - **Sangeet Bangla** — expected channel number a number above 823, found 92
 - **Tara TV** — expected channel number a number above 824, found 97
-- **Sony Max SD** — expected channel number a number above 154, found 153
+- **Sony Max** — expected channel number a number above 154, found 153
 - **AVT Khyber** — expected channel number a number above 392, found 100
 - **KTN TV** — expected channel number a number above 401, found 241
 - **Cine Canal** — expected channel number a number above 414, found 312
@@ -1197,6 +1197,7 @@ None.
 
 Category block order: OK.
 - **Bangladesh** — **31 — Doyel TV** appears after **36 — Deshi TV Bangla**
+- **Indian Movies** — **Sony Max** appears after **Sony Max HD**
 - **Sports** — **ESPN2** appears after **ESPN Premium Chile**
 - **Sports** — **Sport 1 (Hungary)** appears after **Sport (Slovakia)**
 - **Sports** — **Sport1 (Czech Republic)** appears after **Sport TV**
@@ -1235,7 +1236,7 @@ None.
 - **BEIN SPORTS 4** — Sports — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78381.ts
 - **BEIN SPORTS 5** — Sports — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78382.ts
 - **beIN SPORTS 3** — Backup — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/89342.ts
-- **BEIN SPORTS 6** — Backup — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78383.ts
+- **beIN SPORTS 6** — Backup — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78383.ts
 - **Disney Channel** — Backup — http://rgkkw.live/live/[REDACTED]/[REDACTED]/19741.ts
 - **Zee Bangla** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/98881.ts
 

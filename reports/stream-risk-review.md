@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-11-30T01:16:20+00:00**
-IPTV-Playlist.m3u SHA-256: **a1ba366fd962cc8dfcae4f582938bc7c0632fa21f4a8e5006ee918dfd6f103d7**
+Generated: **2026-11-30T03:09:49+00:00**
+IPTV-Playlist.m3u SHA-256: **0f63a3df9848e9c37d963e0af8f46ee16c69ecb53e01e57c3997a004785ae926**
 
 Generated from the current playlist and latest available stream-health report. This review is non-destructive; no stream URL was changed or deleted.
 
@@ -22,15 +22,15 @@ Generated from the current playlist and latest available stream-health report. T
 | Metric | Count |
 |---|---:|
 | Streams tested | 1380 |
-| Reachable | 1271 |
-| Failed this check | 109 |
+| Reachable | 1291 |
+| Failed this check | 89 |
 | Persistent failures (3+ consecutive) | 3 |
 
 ### Persistent failures
 
 - **AMN TV** — Review — consecutive failed days: **4** — HTTP 404
 - **Duronto TV** — Review — consecutive failed days: **4** — HTTP 404
-- **RTV** — Review — consecutive failed days: **3** — HTTP 404
+- **RTV** — Review — consecutive failed days: **3** — 206
 
 ## /streamtest/ Endpoints
 
@@ -85,7 +85,7 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | BEIN SPORTS 4 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78381.ts |
 | BEIN SPORTS 5 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78382.ts |
 | beIN SPORTS 3 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/89342.ts |
-| BEIN SPORTS 6 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78383.ts |
+| beIN SPORTS 6 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78383.ts |
 | Disney Channel | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/19741.ts |
 | Zee Bangla | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
 
