@@ -157,6 +157,7 @@ jobs:
             scripts/repair_international_playlist.py \
             scripts/validate_international_playlist.py \
             scripts/normalize_metadata.py \
+            scripts/strip_queue_channel_numbers.py \
             scripts/renumber_active_channels.py \
             scripts/migrate_external_logos_fixed.py \
             scripts/repair_logo_asset_technical_quality.py \
@@ -219,6 +220,7 @@ jobs:
           # ------------------------------------------------------------------
           run_mutations() {
             python scripts/normalize_metadata.py
+            python scripts/strip_queue_channel_numbers.py IPTV-Playlist.m3u
             # IPTV is owner-curated: never assign or change existing channel numbers.\n            if grep -Eiq 'group-title="New"' IPTV-Playlist.m3u; then echo '::error::Forbidden staging playlist category detected after normalization.'; exit 1; fi
             python scripts/country_verification.py validate IPTV-Playlist.m3u
             python scripts/maintenance_helpers.py invalidate-bad-logos
