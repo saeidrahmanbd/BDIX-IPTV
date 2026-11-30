@@ -184,11 +184,15 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         import tempfile
         with tempfile.TemporaryDirectory() as directory:
             playlist = Path(directory) / "International-Playlist.m3u"
+            from datetime import datetime
+            from zoneinfo import ZoneInfo
             attribution = [
                 "#=================================",
+                "# Playlist Name: International-Playlist",
                 "# Developed by: SAEID RAHMAN",
                 "# Facebook: https://www.facebook.com/saeid.rahman.sr",
                 "# Email: saeidrahman.mkt@gmail.com",
+                f"# Last Updated: {datetime.now(ZoneInfo('Asia/Dhaka')).strftime('%d-%m-%Y')} (BD Time)",
                 "#=================================",
             ]
             rows = [
@@ -199,8 +203,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist.write_text("#EXTM3U\n" + "\n".join(attribution) + "\n#PLAYLIST-STUDIO-CATEGORIES:[]\n" + "\n".join(rows) + "\n", encoding="utf-8")
             consolidate_international_country_groups(playlist)
             lines = playlist.read_text(encoding="utf-8").splitlines()
-            self.assertEqual(lines[1:6], attribution)
-            self.assertTrue(lines[6].startswith("#PLAYLIST-STUDIO-CATEGORIES:"))
+            self.assertEqual(lines[1:1 + len(attribution)], attribution)
+            self.assertTrue(lines[1 + len(attribution)].startswith("#PLAYLIST-STUDIO-CATEGORIES:"))
 
     def test_final_validation_accepts_empty_new_backup_group_when_registry_order_is_correct(self):
         import os
