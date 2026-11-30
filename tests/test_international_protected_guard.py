@@ -57,11 +57,11 @@ class ProtectedGuardTests(unittest.TestCase):
                 guard.PLAYLIST = Path("International-Playlist.m3u")
                 guard.BASELINE = Path("baseline.json")
                 Path("International-Playlist.m3u").write_text(
-                    '#EXTM3U\\n#EXTINF:-1 tvg-name="Empty" group-title="Review",Empty\\n',
+                    '#EXTM3U\n#EXTINF:-1 tvg-name="Empty" group-title="Review",Empty\n',
                     encoding="utf-8",
                 )
                 self.assertEqual(guard.main(["g", "snapshot"]), 0)
-                Path("International-Playlist.m3u").write_text("#EXTM3U\\n", encoding="utf-8")
+                Path("International-Playlist.m3u").write_text("#EXTM3U\n", encoding="utf-8")
                 self.assertEqual(guard.main(["g", "verify"]), 1)
             finally:
                 os.chdir(old)
