@@ -16,6 +16,7 @@ on:
       - scripts/backfill_cross_playlist_metadata.py
       - scripts/repair_logo_asset_technical_quality.py
       - scripts/normalize_metadata.py
+      - scripts/strip_queue_channel_numbers.py
       - scripts/renumber_active_channels.py
       - tests/test_cross_playlist_metadata_backfill.py
       - scripts/reconcile_backup_metadata_exact_id.py
@@ -47,6 +48,7 @@ on:
       - tests/test_stream_url_identity.py
       - tests/test_stream_health_privacy.py
       - tests/test_main_playlist_protection.py
+      - tests/test_queue_channel_number_cleanup.py
       - tests/test_report_freshness.py
       - tests/test_maintenance_extinf_canonicalization.py
       - tests/test_pre_publish_gate_logo_paths.py
@@ -157,6 +159,7 @@ jobs:
             scripts/repair_international_playlist.py \
             scripts/validate_international_playlist.py \
             scripts/normalize_metadata.py \
+            scripts/strip_queue_channel_numbers.py \
             scripts/renumber_active_channels.py \
             scripts/migrate_external_logos_fixed.py \
             scripts/repair_logo_asset_technical_quality.py \
@@ -172,6 +175,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_stream_url_identity.py'
           python -m unittest discover -s tests -p 'test_stream_health_privacy.py'
           python -m unittest discover -s tests -p 'test_main_playlist_protection.py'
+          python -m unittest discover -s tests -p 'test_queue_channel_number_cleanup.py'
           python -m unittest discover -s tests -p 'test_report_freshness.py'
           python -m unittest discover -s tests -p 'test_maintenance_extinf_canonicalization.py'
           python -m unittest discover -s tests -p 'test_pre_publish_gate_logo_paths.py'
@@ -219,6 +223,7 @@ jobs:
           # ------------------------------------------------------------------
           run_mutations() {
             python scripts/normalize_metadata.py
+            python scripts/strip_queue_channel_numbers.py IPTV-Playlist.m3u
             # IPTV is owner-curated: never assign or change existing channel numbers.\n            if grep -Eiq 'group-title="New"' IPTV-Playlist.m3u; then echo '::error::Forbidden staging playlist category detected after normalization.'; exit 1; fi
             python scripts/country_verification.py validate IPTV-Playlist.m3u
             python scripts/maintenance_helpers.py invalidate-bad-logos
