@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-11-30T10:23:01.551671+00:00**
-Source playlist SHA-256: **8c4fc44f80d4dde534a76631706122fbee6cdc6b853002157d954562361648e4**
+Generated: **2026-11-30T10:29:31.860907+00:00**
+Source playlist SHA-256: **392bafb35fc61617cdcb934be5e1b7825247cdb813cb1795ff98f5bc2cbdc861**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -18,7 +18,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **4**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **80**
+- Logo exceptions requiring repair: **67**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1922**
@@ -1555,7 +1555,7 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1842**
+- Healthy/local references: **1855**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1566,34 +1566,23 @@ Active playlist entries with missing or invalid logo references. These rows are 
 - **Colour Blind** [colourblind.intl] — Indian Movies — missing — (missing logo reference)
 - **G series** [019de785-3995-7e6d-9338-21fd1417ccee] — Indian Movies — missing — (missing logo reference)
 - **Rana Cables** [custom.ranacables] — Indian Movies — missing — (missing logo reference)
-- **Dhinchaak** [019de785-3b69-786a-a331-847da93e5d3d] — Indian Music — missing — (missing logo reference)
 - **Oye Music** [oyemusic.in] — Indian Music — missing — (missing logo reference)
 - **Rana Cable Music** [custom.ranacablemusic] — Indian Music — missing — (missing logo reference)
-- **TheQ** [019de785-3b53-76ae-be98-097222da30c8] — Indian Music — missing — (missing logo reference)
-- **And Picture** [and_picture] — Indian Entertainment — missing — (missing logo reference)
 - **Comedy Tadka** [comedytadka.intl] — Indian Entertainment — missing — (missing logo reference)
 - **Hum Sitarey** [hum_sitarey] — Pakistani — missing — (missing logo reference)
-- **BBC Top Gear** [custom.bbctopgear] — International — missing — (missing logo reference)
-- **BBC Top Gear Finland** [custom.bbctopgearfinland] — International — missing — (missing logo reference)
 - **Best Thriller TV** [bestthrillertv.intl] — International — missing — (missing logo reference)
-- **Bravo** [bravo.intl] — International — missing — (missing logo reference)
-- **Channel 5 (Singapore)** [channel5.sg@sd] — International — missing — (missing logo reference)
-- **Cinemax East** [cinemaxeast] — International — missing — (missing logo reference)
 - **Cinevault Murder and Mayhem** [cinevaultmurder.us] — International — missing — (missing logo reference)
 - **EN | FX2** [fx2] — International — missing — (missing logo reference)
-- **Family Feud** [familyfeud.intl] — International — missing — (missing logo reference)
 - **Four in a Bed** [fourinabed.intl] — International — missing — (missing logo reference)
 - **Genie K-Drama** [us2000012kx] — International — missing — (missing logo reference)
 - **Genie K-Movie** [us200001137] — International — missing — (missing logo reference)
 - **Graham Norton Germany** [grahamnortongermany.intl] — International — missing — (missing logo reference)
 - **Horror TV** [horrortv.intl] — International — missing — (missing logo reference)
-- **Hot Ones** [hot ones] — International — missing — (missing logo reference)
 - **Kung Fu+** [kungfuplus.intl] — International — missing — (missing logo reference)
 - **Love 2 Hate TV** [love2hatetv.intl] — International — missing — (missing logo reference)
 - **Outer Vision TV** [outervisiontv.intl] — International — missing — (missing logo reference)
 - **Persiana Vibe** [persianavibe.fr@hd] — International — missing — (missing logo reference)
 - **Popflix** [gbaj400045p5] — International — missing — (missing logo reference)
-- **Rakuten TV Viki** [rakutentvvikieurope.intl] — International — missing — (missing logo reference)
 - **Sci-Fi World** [scifiworld.intl] — International — missing — (missing logo reference)
 - **Silent Witness & New Tricks** [silentwitness.uk] — International — missing — (missing logo reference)
 - **Space Series** [spaceseries.intl] — International — missing — (missing logo reference)
@@ -1603,9 +1592,7 @@ Active playlist entries with missing or invalid logo references. These rows are 
 - **Vevo Schlager Pop** [custom.vevoschlagerpop] — International — missing — (missing logo reference)
 - **Wild West TV** [wildwesttv.us] — International — missing — (missing logo reference)
 - **Wipeout Xtra Powered by Banijay** [wipeout xtra powered by banijay] — International — missing — (missing logo reference)
-- **Матур ТВ** [custom.maturtv] — International — missing — (missing logo reference)
 - **Первый Музыкальный RU BY** [ruby.intl] — International — missing — (missing logo reference)
-- **Первый Музыкальный Канал Россия HD** [custom.firstmusicchannelruhd] — International — missing — (missing logo reference)
 - **Highway Thru Hell** [custom.highwaythruhell] — Documentary & Wildlife — missing — (missing logo reference)
 - **RiC.today** [rictoday.de@hd] — Kids — missing — (missing logo reference)
 - **Al Wafa Tarim TV** [alwafatarim.ye] — Religious — missing — (missing logo reference)
@@ -1648,7 +1635,7 @@ Active playlist entries with missing or invalid logo references. These rows are 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **80**
+- missing: **67**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

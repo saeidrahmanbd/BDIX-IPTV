@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-11-30T10:24:15+00:00**
+Generated: **2026-11-30T10:30:38+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **8c4fc44f80d4dde534a76631706122fbee6cdc6b853002157d954562361648e4**
+- IPTV-Playlist.m3u SHA-256: **392bafb35fc61617cdcb934be5e1b7825247cdb813cb1795ff98f5bc2cbdc861**
 - International-Playlist.m3u SHA-256: **c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 112 | 2 | 1808 |
+| IPTV-Playlist.m3u | 0 | 124 | 2 | 1796 |
 | International-Playlist.m3u | 0 | 999 | 0 | 2380 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4188**
+- Logos needing attribution review: **4176**
 - Unofficial fallback logos: **2**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4188 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4176 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -95,6 +95,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | bein-sports.png | beIN SPORTS | custom.beinsports.qa |
 | bhi-channel.png | BHI Channel | BHI.Channel.in |
 | bhi-channel.png | BHI Channel | custom.bhichannelbackup |
+| channel-118787e52776ee648504.png | Первый Музыкальный Канал Россия HD | custom.firstmusicchannelruhd |
+| channel-118787e52776ee648504.png | Матур ТВ | custom.maturtv |
 | claro-sports-1f0c0ac492.png | Claro Sports | ClaroSports.mx@SD |
 | claro-sports-1f0c0ac492.png | Claro Sports 1 | custom.clarosports1 |
 | dangal.png | Dangal | DangalTV.in@SD |
