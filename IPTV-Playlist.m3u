@@ -1407,7 +1407,7 @@ https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a985e052-6868-4365-ac45-52afe9008b25/manifest.m3u8
 #EXTINF:-1 tvg-id="ShansonTV.ru" tvg-name="Shanson TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/shanson-tv-576p-3c01614e19.png" tvg-chno="460" channel-id="ShansonTV.ru" tvg-country="RU" tvg-language="rus" group-title="International",Shanson TV
 https://streaming.thestream.cyou/live/7009.m3u8
-#EXTINF:-1 tvg-id="SilentWitness.uk" tvg-name="Silent Witness & New Tricks" tvg-chno="1080" channel-id="SilentWitness.uk" tvg-country="GB" tvg-language="und" group-title="International",Silent Witness & New Tricks
+#EXTINF:-1 tvg-id="SilentWitness.uk" tvg-name="Silent Witness & New Tricks" tvg-chno="1080" channel-id="SilentWitness.uk" tvg-country="GB" tvg-language="eng" group-title="International",Silent Witness & New Tricks
 https://aegis-cloudfront-1.tubi.video/d37465d7-dfbc-45cd-98a2-8d47968b5fb5/playlist.m3u8
 #EXTINF:-1 tvg-id="SkyFolkTV.mk@SD" tvg-name="Sky Folk TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-folk-tv-93e92c79b3.png" tvg-chno="1081" channel-id="SkyFolkTV.mk@SD" tvg-country="MK" tvg-language="mkd" group-title="International",Sky Folk TV
 https://eu.live.skyfolk.mk/live.m3u8
@@ -1565,7 +1565,7 @@ https://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8
 https://kino-1.catcast.tv/content/37742/index.m3u8
 #EXTINF:-1 tvg-id="MuzykaKino.ru@International" tvg-name="Музыка Кино International" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international-d9e7991e3a0043d4afe0.png" tvg-chno="1115" channel-id="MuzykaKino.ru@International" tvg-country="RU" tvg-language="rus" group-title="International",Музыка Кино International
 https://kino-1.catcast.tv/content/37739/index.m3u8
-#EXTINF:-1 tvg-id="RUBY.intl" tvg-name="Первый Музыкальный RU BY" tvg-chno="1116" channel-id="RUBY.intl" tvg-language="rus" group-title="International",Первый Музыкальный RU BY
+#EXTINF:-1 tvg-country="BY" tvg-id="RUBY.intl" tvg-name="Первый Музыкальный RU BY" tvg-chno="1116" channel-id="RUBY.intl" tvg-language="rus" group-title="International",Первый Музыкальный RU BY
 http://rtmp.one.by:2200
 #EXTINF:-1 tvg-id="custom.firstmusicchannelruhd" tvg-name="Первый Музыкальный Канал Россия" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-118787e52776ee648504.png" tvg-chno="1118" channel-id="custom.firstmusicchannelruhd" tvg-country="RU" tvg-language="rus" group-title="International",Первый Музыкальный Канал Россия
 http://rtmp.one.by:2300
