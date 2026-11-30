@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-11-30T04:35:13+00:00**
+Generated: **2026-11-30T04:39:09+00:00**
 Stream URL inventory SHA-256: **b14863d2c6f7a7865f435abfb1552fd07fc72246505dc7695946f620d155fc78**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -23,8 +23,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Only HTTP 404 and 410 count as definitive failures; all other HTTP statuses and network/authentication errors are inconclusive.
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
-- HTTP 404/410 (definitive): **31**
-- Inconclusive HTTP/network failure: **131**
+- HTTP 404/410 (definitive): **32**
+- Inconclusive HTTP/network failure: **130**
 
 ## Persistent Failures
 
@@ -124,7 +124,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Kairali Arabia** — Indian Entertainment — streak 0 days — HTTP 403
 - **Malappuram Cable Vision** — Indian Entertainment — streak 0 days — HTTP 404
 - **Manoranjan TV** — Indian Entertainment — streak 1 days — HTTP 404
-- **Periyar Vision** — Indian Entertainment — streak 0 days — HTTP 503
 - **Siri Kannada** — Indian Entertainment — streak 0 days — HTTP 403
 - **Sony Pal** — Indian Entertainment — streak 0 days — Other
 - **Star Utsav** — Indian Entertainment — streak 0 days — Other
@@ -175,6 +174,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Enter TV** — Review — streak 0 days — HTTP 530
 - **Enter TV** — Review — streak 0 days — HTTP 530
 - **Gazi TV** — Review — streak 0 days — Network
+- **Goldmines Bollywood** — Review — streak 1 days — HTTP 404
 - **Maasranga TV** — Review — streak 0 days — Timeout
 - **RTV (Bangladesh)** — Review — streak 0 days — Timeout
 - **Rupashi Bangla TV** — Review — streak 0 days — Timeout
