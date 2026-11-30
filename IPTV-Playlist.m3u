@@ -2646,7 +2646,7 @@ https://live.skystream.in/live/newsstar2924/index.m3u8
 https://live.skystream.in/live/newmedia2924/index.m3u8
 #EXTINF:-1 tvg-id="PowranMedia.in@SD" tvg-name="Powran Media" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/powran-media-720p-not-24-7-d326e8b214151a457ce1.png" tvg-country="IN" tvg-language="hin" group-title="New Channels" x-discovery-source-country="IN",Powran Media
 https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
-#EXTINF:-1 tvg-id="LETV.us@SD" group-title="New Channels",Rana Cable Tv
+#EXTINF:-1 tvg-id="RanaCableTV.in" tvg-name="Rana Cable TV" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Rana Cable TV
 https://ranacable.duckdns.org/RanaCableTV/index.m3u8
 #EXTINF:-1 tvg-id="SristiTV.in@SD" tvg-name="Sristi TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sristi-tv-772e078ab196764d315f.png" tvg-country="IN" tvg-language="und" group-title="New Channels" x-discovery-source-country="IN",Sristi TV
 https://stream.ottlive.co.in/sristitv/index.m3u8
