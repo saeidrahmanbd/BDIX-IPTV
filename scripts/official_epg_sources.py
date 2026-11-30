@@ -10,6 +10,8 @@ from zoneinfo import ZoneInfo
 
 HUM_TV_SOURCE = "https://hum.tv/schedule/"
 HUM_TV_CHANNEL_ID = "HumTV.pk"
+ARY_DIGITAL_SOURCE = "https://arydigital.tv/schedule/"
+ARY_DIGITAL_CHANNEL_ID = "ary.digital.pk"
 RTV_SOURCE = "https://rtvonline.com/home/"
 # The current site surfaces its dated daily schedule article on this section page;
 # retain the legacy homepage as a fallback for layout changes.
@@ -188,6 +190,179 @@ def fetch_hum_tv_programmes(now=None):
         key = (programme["start_dt"], programme["stop_dt"], programme["title"])
         unique[key] = programme
     return sorted(unique.values(), key=lambda x: (x["start_dt"], x["title"]))
+
+
+
+
+ARY_DAY_HEADER_RE = re.compile(
+    r"\b(monday|tuesday|wednesday|thursday|friday|saturday|sunday)\s+\d+\s+shows\b",
+    re.I,
+)
+ARY_BLOCK_TAGS = {
+    "article", "br", "div", "footer", "h1", "h2", "h3", "h4",
+    "header", "li", "main", "p", "section", "ul",
+}
+ARY_SKIP_TAGS = {"script", "style", "noscript", "svg"}
+
+
+class _AryScheduleTextParser(HTMLParser):
+    """Collect visible schedule text while separating block-level elements."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts = []
+        self.skip_depth = 0
+
+    def handle_starttag(self, tag, attrs):
+        tag = tag.lower()
+        if tag in ARY_SKIP_TAGS:
+            self.skip_depth += 1
+        elif not self.skip_depth and tag in ARY_BLOCK_TAGS:
+            self.parts.append(" ")
+
+    def handle_endtag(self, tag):
+        tag = tag.lower()
+        if tag in ARY_SKIP_TAGS and self.skip_depth:
+            self.skip_depth -= 1
+        elif not self.skip_depth and tag in ARY_BLOCK_TAGS:
+            self.parts.append(" ")
+
+    def handle_data(self, data):
+        if not self.skip_depth and data:
+            self.parts.append(data)
+
+
+def _ary_time_minutes(match):
+    hour = int(match.group(1))
+    minute = int(match.group(2))
+    meridiem = match.group(3).upper()
+    if not (1 <= hour <= 12 and 0 <= minute <= 59):
+        return None
+    hour %= 12
+    if meridiem == "P":
+        hour += 12
+    return hour * 60 + minute
+
+
+def _parse_ary_weekly_events(html):
+    """Parse only cards whose explicit start/end pair is repeated in the card footer."""
+    parser = _AryScheduleTextParser()
+    parser.feed(html)
+    parser.close()
+    text = _clean(" ".join(parser.parts))
+    headers = list(ARY_DAY_HEADER_RE.finditer(text))
+    if len(headers) < 5:
+        raise RuntimeError("ARY Digital weekly schedule has fewer than five named weekday sections")
+
+    events = []
+    for index, header in enumerate(headers):
+        end = headers[index + 1].start() if index + 1 < len(headers) else len(text)
+        block = text[header.end():end]
+        times = list(TIME_RE.finditer(block))
+        cursor = 0
+        while cursor + 3 < len(times):
+            first, second, third, fourth = times[cursor:cursor + 4]
+            start_minutes = _ary_time_minutes(first)
+            stop_minutes = _ary_time_minutes(second)
+            footer_start = _ary_time_minutes(third)
+            footer_stop = _ary_time_minutes(fourth)
+            if (
+                start_minutes is not None
+                and stop_minutes is not None
+                and start_minutes == footer_start
+                and stop_minutes == footer_stop
+            ):
+                title = _clean(block[second.end():third.start()])
+                title = re.sub(r"\bview details\b", "", title, flags=re.I)
+                title = _clean(title)
+                duration = stop_minutes - start_minutes
+                if duration <= 0:
+                    duration += 24 * 60
+                if (
+                    title
+                    and title.casefold() not in GENERIC
+                    and len(title) <= 120
+                    and 0 < duration <= 6 * 60
+                ):
+                    weekday_name = header.group(1).casefold()
+                    events.append({
+                        "weekday": WEEKDAYS[weekday_name],
+                        "start_minutes": start_minutes,
+                        "end_minutes": start_minutes + duration,
+                        "title": title,
+                    })
+                cursor += 4
+            else:
+                cursor += 1
+
+    unique = {
+        (event["weekday"], event["start_minutes"], event["end_minutes"], event["title"].casefold()): event
+        for event in events
+    }
+    events = list(unique.values())
+    if len(events) < 12 or len({event["weekday"] for event in events}) < 5:
+        raise RuntimeError(
+            "ARY Digital weekly schedule returned too few explicit start/end programme slots; "
+            "the official schedule markup may have changed."
+        )
+    return events
+
+
+def fetch_ary_digital_programmes(now=None):
+    """Fetch ARY Digital's official Pakistan weekly lineup and expand explicit slots."""
+    now = now or datetime.now(timezone.utc)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=timezone.utc)
+    now_utc = now.astimezone(timezone.utc)
+    request = urllib.request.Request(
+        ARY_DIGITAL_SOURCE,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; BDIX-IPTV-EPG/1.0; +https://github.com/saeidrahmanbd/BDIX-IPTV)",
+            "Accept": "text/html,application/xhtml+xml,*/*",
+        },
+    )
+    with urllib.request.urlopen(request, timeout=30) as response:
+        html = response.read().decode("utf-8", errors="replace")
+
+    weekly_events = _parse_ary_weekly_events(html)
+    local_today = now_utc.astimezone(PAKISTAN_TZ).date()
+    lower = now_utc - timedelta(hours=6)
+    upper = now_utc + timedelta(days=7)
+    programmes = []
+    for offset in range(8):
+        day = local_today + timedelta(days=offset)
+        for event in weekly_events:
+            if event["weekday"] != day.weekday():
+                continue
+            start_day_offset, start_minute = divmod(event["start_minutes"], 24 * 60)
+            end_day_offset, end_minute = divmod(event["end_minutes"], 24 * 60)
+            start_day = day + timedelta(days=start_day_offset)
+            stop_day = day + timedelta(days=end_day_offset)
+            start_local = datetime.combine(
+                start_day, time(start_minute // 60, start_minute % 60), tzinfo=PAKISTAN_TZ
+            )
+            stop_local = datetime.combine(
+                stop_day, time(end_minute // 60, end_minute % 60), tzinfo=PAKISTAN_TZ
+            )
+            start = start_local.astimezone(timezone.utc)
+            stop = stop_local.astimezone(timezone.utc)
+            if stop < lower or start > upper:
+                continue
+            programmes.append({
+                "channel_id": ARY_DIGITAL_CHANNEL_ID,
+                "title": event["title"],
+                "start_dt": start,
+                "stop_dt": stop,
+            })
+
+    unique = {}
+    for programme in programmes:
+        key = (programme["start_dt"], programme["stop_dt"], programme["title"])
+        unique[key] = programme
+    result = sorted(unique.values(), key=lambda item: (item["start_dt"], item["title"]))
+    if len(result) < 10:
+        raise RuntimeError("ARY Digital schedule produced fewer than ten dated programmes in the guide window")
+    return result
 
 
 RTV_WEEKDAYS = {
