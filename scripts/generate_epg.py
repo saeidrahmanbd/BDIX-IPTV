@@ -380,7 +380,7 @@ def sources_with_mapped_channels(source_urls):
     selected = [
         source for source in source_urls
         if source in mapped_sources
-        or source in (HUM_TV_SOURCE, RTV_SOURCE, BTV_SOURCE, MAASRANGA_SOURCE)
+        or source in (HUM_TV_SOURCE, RTV_SOURCE, BTV_SOURCE, MAASRANGA_SOURCE, ARY_DIGITAL_SOURCE)
         or source.startswith("file://")
         or (private_url and source == private_url)
         or source in discovery_sources
@@ -399,6 +399,8 @@ def sources_with_mapped_channels(source_urls):
 def source_label(src):
     if src == os.environ.get(PRIVATE_SOURCE_ENV, "").strip():
         return PRIVATE_SOURCE_LABEL
+    if src == ARY_DIGITAL_SOURCE:
+        return "ARY Digital official weekly schedule (Pakistan)"
     if src == RTV_SOURCE:
         return "RTV official daily schedule (Bangladesh)"
     if src == MAASRANGA_SOURCE:
