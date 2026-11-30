@@ -2391,7 +2391,7 @@ https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 https://amg01470-amg01470c1-freelivesports-emea-9021.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01470-atpmediaoperationsltdfast-tennistvclassics-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-id="tennis.com" tvg-name="Tennis+" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv-golf-and-tennis-68e8bff175.png" tvg-chno="695" channel-id="tennis.com" tvg-country="US" tvg-language="eng" group-title="Sports",Tennis+
 https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TIGOSPORTS.sports" tvg-name="TIGO SPORTS" channel-id="TIGOSPORTS.sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tigo-sports-paraguay-35a2af98a0.png" tvg-chno="1249" tvg-language="und" group-title="Sports",TIGO SPORTS
+#EXTINF:-1 tvg-id="TIGOSPORTS.sports" tvg-name="TIGO SPORTS" channel-id="TIGOSPORTS.sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tigo-sports-paraguay-35a2af98a0.png" tvg-chno="1249" tvg-country="PY" tvg-language="spa" group-title="Sports",TIGO SPORTS
 http://45.228.234.30:16000/play/a03p/index.m3u8
 #EXTINF:-1 tvg-id="TNA Wrestling Channel" tvg-country="PL" tvg-name="TNA Wrestling Channel" channel-id="TNA Wrestling Channel" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tna-wrestling-channel-e02269d8891745a0e422.png" tvg-chno="1250" tvg-language="und" group-title="Sports",TNA Wrestling Channel
 https://amg00966-amg00966c1-freelivesports-emea-7712.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00966-anthem-tnawrestling-freelivesportsemea/playlist.m3u8
