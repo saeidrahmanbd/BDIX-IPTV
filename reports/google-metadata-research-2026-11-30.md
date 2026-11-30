@@ -142,8 +142,8 @@ Country-specific Eurosport feed names were matched to their localized editions: 
 
 - Playlist entries: 1,919 (unchanged)
 - Stream URLs: unchanged
-- Remaining active primary metadata gaps: 58 missing `tvg-country`; 55 missing `tvg-logo`
-- Remaining `tvg-language=\"und\"` rows: 201 (unknown/ambiguous languages remain explicitly undetermined)
+- Remaining active primary metadata gaps: 47 missing `tvg-country`; 55 missing `tvg-logo`
+- Remaining `tvg-language=\"und\"` rows: 180 (unknown/ambiguous languages remain explicitly undetermined)
 - Remaining Backup rows without `tvg-chno`: 3
 
 ## Deliberately left unresolved
