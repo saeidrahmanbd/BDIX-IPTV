@@ -4,7 +4,7 @@ import re
 from urllib.parse import parse_qsl, urlsplit
 
 XTREAM_CREDENTIAL_PATH = re.compile(
-    r"/live/[^/?#]+/[^/?#]+/[^/?#]+\\.ts(?:[?#]|$)", re.I
+    r"/live/[^/?#]+/[^/?#]+/[^/?#]+\.ts(?:[?#]|$)", re.I
 )
 AUTH_QUERY_KEYS = {
     "hdnts", "token", "access_token", "auth_token", "sig", "signature",
@@ -34,7 +34,11 @@ def is_static_scn_route_selector(url):
     pairs = query_pairs(url)
     token_values = [value for key, value in pairs if key == "token"]
     other_auth = [key for key, _ in pairs if key in AUTH_QUERY_KEYS and key != "token"]
-    return len(token_values) == 1 and token_values[0].casefold() == "scn" and not other_auth
+    return (
+        len(token_values) == 1
+        and token_values[0].casefold() == "scn"
+        and not other_auth
+    )
 
 
 def signed_access_query_keys(url):
