@@ -56,6 +56,9 @@ def main():
     TARGET.write_text("\n".join(merged) + "\n", encoding="utf-8")
     organizer.PLAYLIST = TARGET
     organizer.main()
+    # Reapply the canonical dated heading after every import/reorganization.
+    from enforce_playlist_attribution import enforce
+    enforce(TARGET)
 
     _, final_blocks = organizer.parse_playlist(TARGET.read_text(encoding="utf-8"))
     final_attrs = [organizer.attrs(organizer.split_info(block[0])[0]) for block in final_blocks]
