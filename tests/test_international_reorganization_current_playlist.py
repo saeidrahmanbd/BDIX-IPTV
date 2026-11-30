@@ -11,6 +11,12 @@ import reorganize_international_playlist as reorg
 import validate_international_playlist as validator
 
 class CurrentInternationalReorganizationTests(unittest.TestCase):
+    def test_indian_travelxp_backup_is_not_promoted_to_primary_entertainment(self):
+        attrs = {"tvg-id": "custom.bdix.travelxp", "tvg-country": "IN", "group-title": "Backup"}
+        target, kind, reason = reorg.classify(attrs, "Travelxp", "Backup", "IN", promote_backup=True)
+        self.assertEqual(target, "Review")
+        self.assertIsNone(reason)
+
     def test_current_published_playlist_reorganizes_without_policy_or_queue_errors(self):
         source = ROOT / "International-Playlist.m3u"
         self.assertTrue(source.is_file())
