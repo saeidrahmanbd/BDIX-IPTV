@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-11-30T03:44:11+00:00**
+Generated: **2026-11-30T03:51:34+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **2d5fbfdf614d193dbf28af0e2163dcb57ec0d9cfc0fd594d7a9deeddbc9f3074**
+- IPTV-Playlist.m3u SHA-256: **1d33af40f5a2b5b1d314a6f7c083c09382de0d6ed0245cfbcf135589b47cb085**
 - International-Playlist.m3u SHA-256: **5717c07c9864013f893012123e3e3e33547cd815cdf7509a6bf3c68b0003a3d8**
 
 ## Summary
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **149**
 - Exact-byte duplicate asset clusters: **755**
-- Playlist references whose asset stem differs from the normalized channel name: **1635**
-- Unreferenced image assets immediately inside logos/: **1000** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **1642**
+- Unreferenced image assets immediately inside logos/: **994** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -1308,6 +1308,13 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Travelxp HD | travelxp-hd-1080p-geo-blocked.png | New Channels |
 | IPTV-Playlist.m3u | Zodiak TV | zodiak-tv.png | New Channels |
 | IPTV-Playlist.m3u | ATN Music (360p) | atn-music-360p.png | New Channels |
+| IPTV-Playlist.m3u | A-Plus TV | a-plus-tv.png | New Channels |
+| IPTV-Playlist.m3u | Apna Channel | apna-channel.png | New Channels |
+| IPTV-Playlist.m3u | CMC California Music Channel | california-music-channel.png | New Channels |
+| IPTV-Playlist.m3u | CMC-USA Country Music Channel | cmc-usa-country-music-channel-720p-8a071853aa.png | New Channels |
+| IPTV-Playlist.m3u | Masala TV | masala-tv.png | New Channels |
+| IPTV-Playlist.m3u | SAB TV | sab-tv.png | New Channels |
+| IPTV-Playlist.m3u | TV One Global | tv-one-uk.png | New Channels |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
