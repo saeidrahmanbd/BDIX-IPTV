@@ -724,6 +724,38 @@ DIRECT_LOGO_HINTS = {
         "license": "Official broadcaster logo; rights retained by Subin TV",
         "license_url": "",
     },
+    "Family Feud": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Logo_of_Family_Feud.png",
+        "format": "PNG",
+        "page": "https://commons.wikimedia.org/wiki/File:Logo_of_Family_Feud.png",
+        "source": "Wikimedia Commons file sourced from familyfeud.com and attributed to FremantleMedia",
+        "license": "Public-domain text logo as tagged by Wikimedia Commons; trademark rights remain with FremantleMedia",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Logo_of_Family_Feud.png",
+    },
+    "Hum Sitarey": {
+        "url": "https://e.pba.org.pk/Logos/14eae499-45e6-4834-b8a6-9e31b348901a__humsitaray.png",
+        "format": "PNG",
+        "page": "https://mdb.pba.org.pk/members-details/?mid=44",
+        "source": "Pakistan Broadcasters Association official member-registry logo for Hum Sitarey / Hum Network Ltd",
+        "license": "Official broadcaster logo; trademark and copyright rights remain with Hum Network",
+        "license_url": "https://www.humsitaray.tv/",
+    },
+    "Matur TV": {
+        "url": "https://i.imgur.com/Pg7K7eV.png",
+        "format": "PNG",
+        "page": "https://iptv-org.github.io/channels/ru/MaturTV",
+        "source": "IPTV-org MaturTV.ru channel record, cross-checked against the broadcaster website",
+        "license": "Source attribution only; original Matur TV logo rights remain with the broadcaster",
+        "license_url": "https://matur-tv.ru/",
+    },
+    "Матур ТВ": {
+        "url": "https://i.imgur.com/Pg7K7eV.png",
+        "format": "PNG",
+        "page": "https://iptv-org.github.io/channels/ru/MaturTV",
+        "source": "IPTV-org MaturTV.ru channel record; the playlist uses the channel's Cyrillic name",
+        "license": "Source attribution only; original Matur TV logo rights remain with the broadcaster",
+        "license_url": "https://matur-tv.ru/",
+    },
 }
 
 STOP_WORDS = {"hd", "uhd", "fhd", "sd", "4k", "8k", "1080p", "720p", "576p", "hevc", "h265", "h264"}
