@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-11-30T10:23:00+00:00**
+Generated: **2026-11-30T10:25:45+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **8c4fc44f80d4dde534a76631706122fbee6cdc6b853002157d954562361648e4**
+- IPTV-Playlist.m3u SHA-256: **392bafb35fc61617cdcb934be5e1b7825247cdb813cb1795ff98f5bc2cbdc861**
 - International-Playlist.m3u SHA-256: **c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **1**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **155**
-- Exact-byte duplicate asset clusters: **776**
-- Playlist references whose asset stem differs from the normalized channel name: **1849**
+- Exact-byte duplicate asset clusters: **777**
+- Playlist references whose asset stem differs from the normalized channel name: **1853**
 - Unreferenced image assets immediately inside logos/: **963** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -25,7 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| family-feud-fb6a0afeb0695598f853.png | PNG | PNG | 422×243 | 422×243 | re-encoded/compressed |
 
 ## Remaining extension mismatches
 
@@ -299,6 +299,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/baraza-tv-1080p.png, logos/baraza-tv-deep-house-720p.png, logos/baraza-tv-relaxing-1080p-c1e9954245.png, logos/international/baraza-tv-1080p.png, logos/international/baraza-tv-deep-house-720p.png, logos/unused/baraza-tv-relaxing-1080p-c1e9954245.png
 - logos/battlestar-galactica.png, logos/international/battlestar-galactica.png
 - logos/bbc-earth-czechia-9e87fe37a196ba24470e.png, logos/bbc-earth-hungary-9e87fe37a196ba24470e.png, logos/bbc-earth-us-9e87fe37a1.png
+- logos/bbc-top-gear-0ef30aa07b1c15e263ba.png, logos/bbc-top-gear-finland-0ef30aa07b1c15e263ba.png
 - logos/beattv-1080p.png, logos/international/beattv-1080p.png
 - logos/bein-sports-xtra.png, logos/unused/bein-sports-xtra-1080p-ef1418fd71.png
 - logos/best-action-tv-3ed202dc.png, logos/unused/best-action-tv-3ed202dc.png
@@ -1184,6 +1185,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Bonches Latinos TV | bonches-latinos-tv-13532cdbc14365247a92.png | International |
 | IPTV-Playlist.m3u | Brat TV | brat-tv-fc708f3f7f.png | International |
 | IPTV-Playlist.m3u | Cape Town TV | cape-town-tv-b9da3068f747a993b99e.png | International |
+| IPTV-Playlist.m3u | Channel 5 (Singapore) | channel-5-singapore-1422175e52b727166395.png | International |
 | IPTV-Playlist.m3u | Cine Canal | cinecanal-1080p.png | International |
 | IPTV-Playlist.m3u | Claro Musica TV | claro-musica-tv-1080p.png | International |
 | IPTV-Playlist.m3u | Classique TV | classique-tv-360p-6f1c2ec605.png | International |
@@ -1247,6 +1249,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Power Türk Akustik | powerturk-akustik-bdcb562537.png | International |
 | IPTV-Playlist.m3u | Power Türk Taptaze | powerturk-taptaze-43fed69de8.png | International |
 | IPTV-Playlist.m3u | Radio Norba TV | radio-norba-tv.png | International |
+| IPTV-Playlist.m3u | Rakuten TV Viki | rakuten-tv-viki-3dacdbba521f35a18625.png | International |
 | IPTV-Playlist.m3u | RDS Social TV | rds-social-tv.png | International |
 | IPTV-Playlist.m3u | Red Carpet TV International | red-carpet-tv-international.png | International |
 | IPTV-Playlist.m3u | Retro Music TV | retro-music-tv-1080p-610715c3c9.png | International |
@@ -1276,6 +1279,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | XITE Hits UK | xite-hits-germany-1080p.png | International |
 | IPTV-Playlist.m3u | XITE Summer | xite-celebrates-0178ee79a4.png | International |
 | IPTV-Playlist.m3u | ZICO TV | zico-tv-cfebb586da.png | International |
+| IPTV-Playlist.m3u | Матур ТВ | channel-118787e52776ee648504.png | International |
+| IPTV-Playlist.m3u | Первый Музыкальный Канал Россия HD | channel-118787e52776ee648504.png | International |
 | IPTV-Playlist.m3u | 4K Travel | 4k-travel.png | Documentary & Wildlife |
 | IPTV-Playlist.m3u | Autentic Adventure Earth | autentic-adventure-earth-english-german.png | Documentary & Wildlife |
 | IPTV-Playlist.m3u | Crime & Justice | crime-and-justice.png | Documentary & Wildlife |

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T10:24:15.546336+00:00",
+  "generated_at_utc": "2026-11-30T10:25:57.024337+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,19 +11,19 @@
     "International-Playlist.m3u": 3379
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "8c4fc44f80d4dde534a76631706122fbee6cdc6b853002157d954562361648e4",
+    "IPTV-Playlist.m3u": "392bafb35fc61617cdcb934be5e1b7825247cdb813cb1795ff98f5bc2cbdc861",
     "International-Playlist.m3u": "c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5"
   },
   "status_counts": {
-    "needs_review": 4188,
+    "needs_review": 4176,
     "generated_fallback": 2,
-    "third_party_verified": 1111
+    "third_party_verified": 1123
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
-      "needs_review": 1808,
+      "needs_review": 1796,
       "generated_fallback": 2,
-      "third_party_verified": 112
+      "third_party_verified": 124
     },
     "International-Playlist.m3u": {
       "needs_review": 2380,
@@ -2612,11 +2612,11 @@
       "channel_name": "Dhinchaak",
       "tvg_id": "019de785-3b69-786a-a331-847da93e5d3d",
       "channel_id": "019de785-3b69-786a-a331-847da93e5d3d",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dhinchaak-580df26d1a347f20843d.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/dhinchaak-in.png",
+      "reason": "Curated exact channel/region asset Source repository; license must be checked at source Source page: https://github.com/tv-logo/tv-logos/blob/main/countries/india/dhinchaak-in.png",
       "registry_conflict": ""
     },
     {
@@ -3249,11 +3249,11 @@
       "channel_name": "TheQ",
       "tvg_id": "019de785-3b53-76ae-be98-097222da30c8",
       "channel_id": "019de785-3b53-76ae-be98-097222da30c8",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/theq-72843bf660ba42245c28.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/the-q-in.png",
+      "reason": "Curated exact channel/region asset Source repository; license must be checked at source Source page: https://github.com/tv-logo/tv-logos/blob/main/countries/india/the-q-in.png",
       "registry_conflict": ""
     },
     {
@@ -3405,11 +3405,11 @@
       "channel_name": "And Picture",
       "tvg_id": "and_picture",
       "channel_id": "and_picture",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/and-picture-208f991fbcdf5e4545b9.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-pictures-hd-in.png",
+      "reason": "Curated exact channel/region asset Source repository; license must be checked at source Source page: https://github.com/tv-logo/tv-logos/blob/main/countries/india/and-pictures-hd-in.png",
       "registry_conflict": ""
     },
     {
@@ -6577,11 +6577,11 @@
       "channel_name": "BBC Top Gear",
       "tvg_id": "custom.bbctopgear",
       "channel_id": "custom.bbctopgear",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bbc-top-gear-0ef30aa07b1c15e263ba.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://www.topgear.com/_next/static/images/mobile-gear-bb6b868fdeb7bcd61c2e5a7bbfe8ba4b.svg",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Official BBC Top Gear website header brand mark, served from its first-party static asset host BBC Studios brand artwork; source attribution only, trademark and copyright rights remain with BBC Studios Source page: https://www.topgear.com/",
       "registry_conflict": ""
     },
     {
@@ -6590,11 +6590,11 @@
       "channel_name": "BBC Top Gear Finland",
       "tvg_id": "custom.bbctopgearfinland",
       "channel_id": "custom.bbctopgearfinland",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bbc-top-gear-finland-0ef30aa07b1c15e263ba.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://www.topgear.com/_next/static/images/mobile-gear-bb6b868fdeb7bcd61c2e5a7bbfe8ba4b.svg",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Official BBC Top Gear website header brand mark, reused for the Finland feed of the same programme brand BBC Studios brand artwork; source attribution only, trademark and copyright rights remain with BBC Studios Source page: https://www.topgear.com/",
       "registry_conflict": ""
     },
     {
@@ -6707,11 +6707,11 @@
       "channel_name": "Bravo",
       "tvg_id": "Bravo.intl",
       "channel_id": "Bravo.intl",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bravo-a6cbe7cdde548c41be40.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bravo-us.png",
+      "reason": "Curated exact channel/region asset Source repository; license must be checked at source Source page: https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bravo-us.png",
       "registry_conflict": ""
     },
     {
@@ -6811,11 +6811,11 @@
       "channel_name": "Channel 5 (Singapore)",
       "tvg_id": "Channel5.sg@SD",
       "channel_id": "Channel5.sg@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-5-singapore-1422175e52b727166395.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/channel-5-sg.png",
+      "reason": "Curated exact channel/region asset Source repository; license must be checked at source Source page: https://github.com/tv-logo/tv-logos/blob/main/countries/singapore/channel-5-sg.png",
       "registry_conflict": ""
     },
     {
@@ -6837,11 +6837,11 @@
       "channel_name": "Cinemax East",
       "tvg_id": "CINEMAXEAST",
       "channel_id": "CINEMAXEAST",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinemax-east-0bc919c7525db3fc0a17.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cinemax-us.png",
+      "reason": "Curated exact channel/region asset Source repository; license must be checked at source Source page: https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cinemax-us.png",
       "registry_conflict": ""
     },
     {
@@ -7305,11 +7305,11 @@
       "channel_name": "Family Feud",
       "tvg_id": "FamilyFeud.intl",
       "channel_id": "FamilyFeud.intl",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/family-feud-fb6a0afeb0695598f853.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Logo_of_Family_Feud.png",
+      "reason": "Wikimedia Commons file sourced from familyfeud.com and attributed to FremantleMedia Public-domain text logo as tagged by Wikimedia Commons; trademark rights remain with FremantleMedia Source page: https://commons.wikimedia.org/wiki/File:Logo_of_Family_Feud.png",
       "registry_conflict": ""
     },
     {
@@ -7799,11 +7799,11 @@
       "channel_name": "Hot Ones",
       "tvg_id": "Hot Ones",
       "channel_id": "Hot Ones",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hot-ones-4ee54890f4a8fde387ea.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://cdn.shopify.com/s/files/1/0931/0447/2355/files/hot-ones-first-we-feast-logo-color.png?v=1744665659",
+      "reason": "Official Hot Ones store footer logo, served from its first-party Shopify CDN Hot Ones / First We Feast brand artwork; source attribution only, trademark and copyright rights remain with the owner Source page: https://hotones.com/",
       "registry_conflict": ""
     },
     {
@@ -9021,11 +9021,11 @@
       "channel_name": "Rakuten TV Viki",
       "tvg_id": "RakutenTVVikiEurope.intl",
       "channel_id": "RakutenTVVikiEurope.intl",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rakuten-tv-viki-3dacdbba521f35a18625.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/vod/rakuten-viki-vod.png",
+      "reason": "Curated exact channel/region asset Source repository; license must be checked at source Source page: https://github.com/tv-logo/tv-logos/blob/main/misc/vod/rakuten-viki-vod.png",
       "registry_conflict": ""
     },
     {
@@ -10113,11 +10113,11 @@
       "channel_name": "Матур ТВ",
       "tvg_id": "custom.maturtv",
       "channel_id": "custom.maturtv",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-118787e52776ee648504.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/Pg7K7eV.png",
+      "reason": "IPTV-org MaturTV.ru channel record; the playlist uses the channel's Cyrillic name Source attribution only; original Matur TV logo rights remain with the broadcaster Source page: https://iptv-org.github.io/channels/ru/MaturTV",
       "registry_conflict": ""
     },
     {
@@ -10165,7 +10165,7 @@
       "channel_name": "Первый Музыкальный Канал Россия HD",
       "tvg_id": "custom.firstmusicchannelruhd",
       "channel_id": "custom.firstmusicchannelruhd",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-118787e52776ee648504.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",

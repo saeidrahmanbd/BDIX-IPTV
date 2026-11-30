@@ -9168,5 +9168,65 @@
     "status": "third_party_verified",
     "source_url": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/80af06f2-a12e-4406-bd13-b932fd69fffe-width200-quality90.png",
     "notes": "IPTV-org exact unique channel name: WorldBilliards.pl IPTV-org public logo dataset Source page: https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/80af06f2-a12e-4406-bd13-b932fd69fffe-width200-quality90.png"
+  },
+  "IPTV-Playlist.m3u|019de785-3b69-786a-a331-847da93e5d3d|Dhinchaak|logos/dhinchaak-580df26d1a347f20843d.png": {
+    "status": "third_party_verified",
+    "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/dhinchaak-in.png",
+    "notes": "Curated exact channel/region asset Source repository; license must be checked at source Source page: https://github.com/tv-logo/tv-logos/blob/main/countries/india/dhinchaak-in.png"
+  },
+  "IPTV-Playlist.m3u|019de785-3b53-76ae-be98-097222da30c8|TheQ|logos/theq-72843bf660ba42245c28.png": {
+    "status": "third_party_verified",
+    "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/the-q-in.png",
+    "notes": "Curated exact channel/region asset Source repository; license must be checked at source Source page: https://github.com/tv-logo/tv-logos/blob/main/countries/india/the-q-in.png"
+  },
+  "IPTV-Playlist.m3u|and_picture|And Picture|logos/and-picture-208f991fbcdf5e4545b9.png": {
+    "status": "third_party_verified",
+    "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-pictures-hd-in.png",
+    "notes": "Curated exact channel/region asset Source repository; license must be checked at source Source page: https://github.com/tv-logo/tv-logos/blob/main/countries/india/and-pictures-hd-in.png"
+  },
+  "IPTV-Playlist.m3u|custom.bbctopgear|BBC Top Gear|logos/bbc-top-gear-0ef30aa07b1c15e263ba.svg": {
+    "status": "third_party_verified",
+    "source_url": "https://www.topgear.com/_next/static/images/mobile-gear-bb6b868fdeb7bcd61c2e5a7bbfe8ba4b.svg",
+    "notes": "Official BBC Top Gear website header brand mark, served from its first-party static asset host BBC Studios brand artwork; source attribution only, trademark and copyright rights remain with BBC Studios Source page: https://www.topgear.com/"
+  },
+  "IPTV-Playlist.m3u|custom.bbctopgearfinland|BBC Top Gear Finland|logos/bbc-top-gear-finland-0ef30aa07b1c15e263ba.svg": {
+    "status": "third_party_verified",
+    "source_url": "https://www.topgear.com/_next/static/images/mobile-gear-bb6b868fdeb7bcd61c2e5a7bbfe8ba4b.svg",
+    "notes": "Official BBC Top Gear website header brand mark, reused for the Finland feed of the same programme brand BBC Studios brand artwork; source attribution only, trademark and copyright rights remain with BBC Studios Source page: https://www.topgear.com/"
+  },
+  "IPTV-Playlist.m3u|Bravo.intl|Bravo|logos/bravo-a6cbe7cdde548c41be40.png": {
+    "status": "third_party_verified",
+    "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bravo-us.png",
+    "notes": "Curated exact channel/region asset Source repository; license must be checked at source Source page: https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bravo-us.png"
+  },
+  "IPTV-Playlist.m3u|Channel5.sg@SD|Channel 5 (Singapore)|logos/channel-5-singapore-1422175e52b727166395.png": {
+    "status": "third_party_verified",
+    "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/channel-5-sg.png",
+    "notes": "Curated exact channel/region asset Source repository; license must be checked at source Source page: https://github.com/tv-logo/tv-logos/blob/main/countries/singapore/channel-5-sg.png"
+  },
+  "IPTV-Playlist.m3u|CINEMAXEAST|Cinemax East|logos/cinemax-east-0bc919c7525db3fc0a17.png": {
+    "status": "third_party_verified",
+    "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cinemax-us.png",
+    "notes": "Curated exact channel/region asset Source repository; license must be checked at source Source page: https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cinemax-us.png"
+  },
+  "IPTV-Playlist.m3u|FamilyFeud.intl|Family Feud|logos/family-feud-fb6a0afeb0695598f853.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Logo_of_Family_Feud.png",
+    "notes": "Wikimedia Commons file sourced from familyfeud.com and attributed to FremantleMedia Public-domain text logo as tagged by Wikimedia Commons; trademark rights remain with FremantleMedia Source page: https://commons.wikimedia.org/wiki/File:Logo_of_Family_Feud.png"
+  },
+  "IPTV-Playlist.m3u|Hot Ones|Hot Ones|logos/hot-ones-4ee54890f4a8fde387ea.png": {
+    "status": "third_party_verified",
+    "source_url": "https://cdn.shopify.com/s/files/1/0931/0447/2355/files/hot-ones-first-we-feast-logo-color.png?v=1744665659",
+    "notes": "Official Hot Ones store footer logo, served from its first-party Shopify CDN Hot Ones / First We Feast brand artwork; source attribution only, trademark and copyright rights remain with the owner Source page: https://hotones.com/"
+  },
+  "IPTV-Playlist.m3u|RakutenTVVikiEurope.intl|Rakuten TV Viki|logos/rakuten-tv-viki-3dacdbba521f35a18625.png": {
+    "status": "third_party_verified",
+    "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/vod/rakuten-viki-vod.png",
+    "notes": "Curated exact channel/region asset Source repository; license must be checked at source Source page: https://github.com/tv-logo/tv-logos/blob/main/misc/vod/rakuten-viki-vod.png"
+  },
+  "IPTV-Playlist.m3u|custom.maturtv|Матур ТВ|logos/channel-118787e52776ee648504.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/Pg7K7eV.png",
+    "notes": "IPTV-org MaturTV.ru channel record; the playlist uses the channel's Cyrillic name Source attribution only; original Matur TV logo rights remain with the broadcaster Source page: https://iptv-org.github.io/channels/ru/MaturTV"
   }
 }
