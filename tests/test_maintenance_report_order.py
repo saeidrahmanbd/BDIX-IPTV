@@ -122,6 +122,19 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         # IPTV playlist must never be automatically reordered or regrouped.
         self.assertFalse((ROOT / "scripts" / "sort_playlists.py").exists())
 
+    def test_main_playlist_category_order_matches_owner_queue_policy(self):
+        expected_tail = '"Backup", "New Channels", "New Backups", "Review"'
+        for relative in (
+            "scripts/audit_playlist.py",
+            "scripts/protect_main_playlist.py",
+            "scripts/renumber_active_channels.py",
+        ):
+            with self.subTest(script=relative):
+                source = (ROOT / relative).read_text(encoding="utf-8")
+                self.assertIn(expected_tail, source)
+        worker = (ROOT / "xtream-main" / "worker.js").read_text(encoding="utf-8")
+        self.assertIn('"Backup","New Channels","New Backups","Review"', worker)
+
     def test_review_queue_order_is_not_an_automatic_blocker(self):
         self.assertFalse(should_check_alphabetical_order("Backup"))
         self.assertFalse(should_check_alphabetical_order("Review"))
