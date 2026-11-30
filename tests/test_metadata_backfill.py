@@ -213,5 +213,23 @@ class MetadataBackfillTests(unittest.TestCase):
         )
 
 
+
+    def test_silent_witness_language_and_ruby_country_are_corrected_without_url_changes(self):
+        playlist = (
+            "#EXTM3U\\n"
+            '#EXTINF:-1 tvg-id="SilentWitness.uk" tvg-country="GB" tvg-language="und" group-title="International",Silent Witness & New Tricks\\n'
+            "https://example.invalid/silent.m3u8\\n"
+            '#EXTINF:-1 tvg-id="RUBY.intl" tvg-language="rus" group-title="International",Первый Музыкальный RU BY\\n'
+            "https://example.invalid/ruby.m3u8\\n"
+        )
+        updated, metrics = update_playlist(playlist, {})
+        self.assertIn('tvg-id="SilentWitness.uk" tvg-country="GB" tvg-language="eng"', updated)
+        self.assertIn('tvg-id="RUBY.intl" tvg-country="BY" tvg-language="rus"', updated)
+        self.assertEqual(
+            [line for line in playlist.splitlines() if line.startswith(("http://", "https://"))],
+            [line for line in updated.splitlines() if line.startswith(("http://", "https://"))],
+        )
+
+
 if __name__ == "__main__":
     unittest.main()
