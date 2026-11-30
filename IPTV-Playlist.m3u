@@ -1503,7 +1503,7 @@ https://all3media-international-undercoverboss-1-au.samsung.wurl.tv/playlist.m3u
 http://45.167.1.138:8000/play/a06m
 #EXTINF:-1 tvg-id="UrbanAction.us" tvg-name="Urban Action" channel-id="UrbanAction.us" tvg-country="US" tvg-chno="1100" tvg-language="und" group-title="International",Urban Action
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7ad8ce96-5a3f-413e-ae15-7c2cef7bc8f8/manifest.m3u8
-#EXTINF:-1 tvg-id="UrbanMix.latin" tvg-name="Urban Mix" channel-id="UrbanMix.latin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/urban-mix-6ba5172c2e95cc342da5.png" tvg-chno="1101" tvg-language="und" group-title="International",Urban Mix
+#EXTINF:-1 tvg-id="UrbanMix.latin" tvg-name="Urban Mix" channel-id="UrbanMix.latin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/urban-mix-6ba5172c2e95cc342da5.png" tvg-chno="1101" tvg-language="und" tvg-country="AR" group-title="International",Urban Mix
 https://cloud.tvomix.com/URBANMIX/index.m3u8
 #EXTINF:-1 tvg-id="UrbanoTV.latin" tvg-name="Urbano TV" channel-id="UrbanoTV.latin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/urbano-tv-bc3c78e42d.png" tvg-chno="1102" tvg-language="und" group-title="International",Urbano TV
 https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/chunklist_w248233257.m3u8
