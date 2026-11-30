@@ -52,6 +52,8 @@ LOCAL_LOGO_FILES = {
     "Wow Kids": "wow-kidz.png",
     "Wild Life": "wildearth.png",
     "ESPN 6": "espn-6-latin-america-d2cb135b2b4f86ef5cd3.png",
+    "WPT": "world-poker-tour.png",
+    "World Poker Tour": "world-poker-tour.png",
 }
 
 # Exact channel/region matches from the public tv-logo/tv-logos collection.
