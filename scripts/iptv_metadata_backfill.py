@@ -81,6 +81,17 @@ LANGUAGE_OVERRIDES = {
 FORCED_LANGUAGE_OVERRIDES = {
     "taazatv.in@sd": ("hin",),
     "meialaitv.in": ("tam",),
+    # Exact feed-language corrections supported by broadcaster/official records.
+    "zodiaktv.in@sd": ("ben",),
+    "takbeertv.uk": ("urd", "eng"),
+    "019de785-3a0f-7a8d-aa40-1bc1d60c9817": ("eng",),
+}
+FORCED_COUNTRY_OVERRIDES = {
+    # Biswa Bangla 24 is a US-based diaspora broadcaster; the stream is a
+    # US feed although Bengali programming keeps it in the Bangladesh group.
+    "biswabangla24.us@sd": "US",
+    # The UK TNT Sports 1 service uses a legacy non-geographic stream ID.
+    "019de785-3a0f-7a8d-aa40-1bc1d60c9817": "GB",
 }
 GROUP_DEFAULTS = {
     # Country-specific curated groups are reliable fallback evidence.
@@ -227,6 +238,7 @@ def update_playlist(text, catalogue):
     lines = text.splitlines()
     result, current_index = [], None
     changed_entries = country_fills = language_fills = matched_ids = fallback_entries = 0
+    country_corrections = language_corrections = 0
     matched = set()
     for line in lines:
         if line.startswith("#EXTINF:"):
@@ -257,6 +269,8 @@ def update_playlist(text, catalogue):
         # Verified corrections for these exact feeds override conflicting
         # catalogue metadata; other channel overrides remain fallbacks.
         language_key = (tvg_id or channel_id).casefold()
+        if language_key in FORCED_COUNTRY_OVERRIDES:
+            country = FORCED_COUNTRY_OVERRIDES[language_key]
         if language_key in FORCED_LANGUAGE_OVERRIDES:
             languages = FORCED_LANGUAGE_OVERRIDES[language_key]
         elif not languages:
@@ -298,18 +312,64 @@ def update_playlist(text, catalogue):
             fallback_entries += 1
 
         additions = []
-        if not meta.get("tvg-country", "").strip() and COUNTRY_RE.fullmatch(country):
+        current_country = meta.get("tvg-country", "").strip().upper()
+        forced_country = language_key in FORCED_COUNTRY_OVERRIDES
+        if COUNTRY_RE.fullmatch(country) and (
+            not current_country or (forced_country and current_country != country)
+        ):
             additions.append(("tvg-country", country))
-        if not meta.get("tvg-language", "").strip() and languages and all(LANGUAGE_RE.fullmatch(lang) for lang in languages):
+            if current_country:
+                country_corrections += 1
+            else:
+                country_fills += 1
+
+        current_language = meta.get("tvg-language", "").strip()
+        current_language_set = tuple(sorted({
+            part.strip().lower()
+            for part in current_language.split(";")
+            if LANGUAGE_RE.fullmatch(part.strip().lower())
+        }))
+        desired_language_set = tuple(sorted(languages))
+        forced_language = language_key in FORCED_LANGUAGE_OVERRIDES
+        if languages and all(LANGUAGE_RE.fullmatch(lang) for lang in languages) and (
+            not current_language or (
+                forced_language and current_language_set != desired_language_set
+            )
+        ):
             additions.append(("tvg-language", ";".join(languages)))
+            if current_language:
+                language_corrections += 1
+            else:
+                language_fills += 1
 
         group = re.search(r'\s+group-title="[^"]*"', original_info)
         if additions and group:
-            insert = "".join(' {}="{}"'.format(k, v) for k, v in additions)
-            result[info_index] = original_info[:group.start()] + insert + original_info[group.start():]
+            updated_info = original_info
+            to_insert = []
+            for key, value in additions:
+                attr_re = re.compile(r'(\s+' + re.escape(key) + r'=)"[^"]*"')
+                if attr_re.search(updated_info):
+                    updated_info = attr_re.sub(
+                        lambda match, new_value=value: match.group(1) + '"{}"'.format(new_value),
+                        updated_info,
+                        count=1,
+                    )
+                else:
+                    to_insert.append((key, value))
+            if to_insert:
+                for key, value in to_insert:
+                    if key == "tvg-country":
+                        target = re.search(r'\s+tvg-language="[^"]*"', updated_info)
+                    else:
+                        target = None
+                    if target:
+                        position = target.start()
+                    else:
+                        group = re.search(r'\s+group-title="[^"]*"', updated_info)
+                        position = group.start()
+                    updated_info = updated_info[:position] + ' {}="{}"'.format(key, value) + updated_info[position:]
+            result[info_index] = updated_info
             changed_entries += 1
-            country_fills += sum(k == "tvg-country" for k, _ in additions)
-            language_fills += sum(k == "tvg-language" for k, _ in additions)
         result.append(line)
 
     newline = "\r\n" if "\r\n" in text else "\n"
@@ -320,7 +380,9 @@ def update_playlist(text, catalogue):
         "source_ids_matched": len(matched),
         "entries_changed": changed_entries,
         "country_fields_filled": country_fills,
+        "country_fields_corrected": country_corrections,
         "language_fields_filled": language_fills,
+        "language_fields_corrected": language_corrections,
         "fallback_entries": fallback_entries,
     }
 
@@ -337,7 +399,9 @@ def write_report(status, before_hash, after_hash, metrics, remaining, unresolved
         "- Exact catalogue IDs matched: **{}**".format(metrics.get("source_ids_matched", 0)),
         "- Entries updated: **{}**".format(metrics.get("entries_changed", 0)),
         "- tvg-country fields filled: **{}**".format(metrics.get("country_fields_filled", 0)),
+        "- tvg-country fields corrected from exact overrides: **{}**".format(metrics.get("country_fields_corrected", 0)),
         "- tvg-language fields filled: **{}**".format(metrics.get("language_fields_filled", 0)),
+        "- tvg-language fields corrected from exact overrides: **{}**".format(metrics.get("language_fields_corrected", 0)),
         "- Category fallback entries: **{}**".format(metrics.get("fallback_entries", 0)),
         "- Language source: **iptv-org channel/feed metadata, exact-ID primary inheritance, explicit channel overrides, then undetermined**",
         "- Active and Backup entries with required metadata gaps: **{}**".format(len(remaining)),
@@ -399,7 +463,8 @@ def main():
     unresolved_countries = unresolved_country_entries(updated)
     write_report("PASS" if not remaining else "PARTIAL", before_hash, after_hash, metrics, remaining, unresolved_countries)
     print("IPTV metadata backfill: matched={source_ids_matched}, active+backup entries_changed={entries_changed}, "
-          "country_filled={country_fields_filled}, language_filled={language_fields_filled}, "
+          "country_filled={country_fields_filled}, country_corrected={country_fields_corrected}, "
+          "language_filled={language_fields_filled}, language_corrected={language_fields_corrected}, "
           "fallback_entries={fallback_entries}, gaps_remaining={gaps}".format(**metrics, gaps=len(remaining)))
     return 0 if not remaining else 1
 

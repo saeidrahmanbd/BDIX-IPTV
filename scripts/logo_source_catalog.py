@@ -149,6 +149,8 @@ DIRECT_PAGE_HINTS = {
     "BBC Top Gear": ("https://www.topgear.com/", False),
     "BBC Top Gear Finland": ("https://www.topgear.com/", False),
     "Hot Ones": ("https://hotones.com/", False),
+    # Official Lucha Plus site exposes the exact channel wordmark as ColorLogo artwork.
+    "Lucha Plus": ("https://luchaplus.com/", False),
 }
 
 
