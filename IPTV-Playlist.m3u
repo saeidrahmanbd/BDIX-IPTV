@@ -2630,8 +2630,6 @@ https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
 https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel5.sg@SD" group-title="International",Channel 5 (Singapore)
 https://cdn.qd.je/163189/ch5
-#EXTINF:-1 tvg-id="DottoTV.ro@SD" group-title="New Channels",Dotto TV
-https://live.dottotv.ro/index.m3u8
 #EXTINF:-1 tvg-id="672a67138e0fe64b11195701" group-title="New Channels",Escape TV
 https://amg00585-amg00585c13-sportstribal-emea-5522.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-escapetv-sportstribalemea/playlist.m3u8
 #EXTINF:-1 tvg-id="Highway Thru Hell : Powered by Banijay" group-title="Documentary & Wildlife",Highway Thru Hell
@@ -2650,7 +2648,7 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f
 https://stream2.nostvbonaire.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="PositivTV.intl" group-title="International",Positiv TV
 https://livecdn.use1-0004.jwplive.com/live/sites/fGLyccP5/media/FoWynVnP/live.isml/.m3u8
-#EXTINF:-1 tvg-id="RedApple21.us@SD" group-title="New Channels",Red Apple 21 (Fairfax County Public Schools)
+#EXTINF:-1 tvg-id="RedApple21.us@SD" group-title="Kids",Red Apple 21 (Fairfax County Public Schools)
 https://cs.ebmcdn.net/eastbay-live-hs-1/fcps/mp4:fcps/playlist.m3u8
 #EXTINF:-1 tvg-id="RiCtoday.de@HD" group-title="Kids",RiC.today
 http://88.212.7.14/live/test_ric_international_avc_25p/playlist.m3u8
@@ -2672,7 +2670,7 @@ https://cc-zko1curyce7jh.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 http://103.175.73.12:8080/live/856/856_0.m3u8
 #EXTINF:-1 tvg-id="TehzeebTV.in" group-title="New Channels",Tehzeeb TV
 https://cdn.pishow.tv/ott/live/239/master.m3u8
-#EXTINF:-1 tvg-id="iPlusTV.in" group-title="New Channels",iPlus TV
+#EXTINF:-1 tvg-id="iPlusTV.in" group-title="Religious",iPlus TV
 https://5dd3981940faa.streamlock.net/iplustv/iplustv/chunklist_w1445132565.m3u8
 #EXTINF:-1 tvg-id="7SMusic.in@SD" tvg-name="7S Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7s-music.png" channel-id="7SMusic.in@SD" tvg-country="IN" tvg-language="tam" group-title="Backup",7S Music
 https://fta.ektv.in/live/771/master.m3u8
