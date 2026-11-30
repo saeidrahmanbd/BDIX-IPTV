@@ -4,7 +4,7 @@ line,group,tvg_id,channel_name,candidate_country,source,confidence,applied,note
 "1858","Religious","saudi_quran","Saudi Quran","SA","https://lyngsat.com/tvchannels/sa/Quran-TV.html","medium","no","lyngsat lists Quran TV (Saudi Arabia); name match only"," playlist ID not confirmed"
 "1862","Religious","saudi_sunnah","Saudi Sunnah","SA","https://www.aloula.sa/en/live/sunnatvsa; https://saudipedia.com/en/saudi-broadcasting-authority","high","yes","Official Saudi Broadcasting Authority Al Sunnah channel identity confirmed"
 "1606","Documentary & Wildlife","672a67138e0fe64b11195701","Escape TV","","","","no","search returned BBC Earth and unrelated documentary pages; identity not established"
-3817,Review,RTV,RTV,BD,https://lyngsat.com/tvchannels/bd/RTV-News.html,low,no,lyngsat lists RTV News under Bangladesh but does not confirm it is the national broadcaster; Review queue, not applied
+3819,Review,RTV,RTV,BD,https://lyngsat.com/tvchannels/bd/RTV-News.html,low,no,lyngsat lists RTV News under Bangladesh but does not confirm it is the national broadcaster; Review queue, not applied
 "1222","International","ATV","Kiss Kiss Italia TV","IT","https://www.lyngsat.com/tvchannels/it/Kiss-Kiss-TV.html","low","no","search lists lyngsat Kiss Kiss TV under Italy; name differs and playlist ID ATV not confirmed"
 "1056","International","CINEMAXEAST","Cinemax East","US","https://www.lyngsat.com/tvchannels/us/Cinemax-East.html","high","yes","brand Cinemax originates in US; regional feed of US brand per policy item 2; applied tvg-country=US"
 "1536","International","VIVARussia.intl","VIVA Russia","RU","https://viva-russia.ru/","high","yes","Exact channel identity and official Russian channel website; catalogue country RU"
