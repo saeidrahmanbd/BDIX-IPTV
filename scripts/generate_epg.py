@@ -17,6 +17,7 @@ from epg_source_cache import fetch_source_file
 from epg_mapping_policy import mapping_id_region_compatible, CURATED_REGION_OVERRIDES
 from official_epg_sources import (
     HUM_TV_SOURCE, HUM_TV_CHANNEL_ID, fetch_hum_tv_programmes,
+    ARY_DIGITAL_SOURCE, ARY_DIGITAL_CHANNEL_ID, fetch_ary_digital_programmes,
     RTV_SOURCE, RTV_CHANNEL_ID, fetch_rtv_programmes,
     BTV_SOURCE, BTV_CHANNEL_ID, fetch_btv_programmes,
     MAASRANGA_SOURCE, MAASRANGA_CHANNEL_ID, fetch_maasranga_programmes,
@@ -148,6 +149,7 @@ SOURCES = [
     "https://rtvonline.com/home/",
     "https://migrate.btvlive.gov.bd/channel/BTV",
     "https://maasranga.tv/full-width/program-time-schedule/",
+    ARY_DIGITAL_SOURCE,
 ]
 
 PRIVATE_SOURCE_ENV = "M3U4U_XMLTV_URL"
@@ -479,7 +481,7 @@ def _iterparse_xmltv_stream(stream):
 
 def fetch_xmltv_sources_concurrently(source_urls, max_workers=SOURCE_FETCH_WORKERS):
     """Fetch ordinary XMLTV feeds concurrently, preserving per-URL results and errors."""
-    urls = [url for url in source_urls if url not in (HUM_TV_SOURCE, RTV_SOURCE, BTV_SOURCE, MAASRANGA_SOURCE)]
+    urls = [url for url in source_urls if url not in (HUM_TV_SOURCE, RTV_SOURCE, BTV_SOURCE, MAASRANGA_SOURCE, ARY_DIGITAL_SOURCE)]
     if not urls:
         return {}, {}
     workers = max(1, min(int(max_workers), len(urls)))
@@ -1032,8 +1034,10 @@ def main():
     print(f"EPG source fetch complete: {len(source_payloads)} succeeded, {len(source_errors)} failed")
     for source_index, src in enumerate(source_urls):
         try:
-            if src in (HUM_TV_SOURCE, RTV_SOURCE, BTV_SOURCE, MAASRANGA_SOURCE):
-                if src == HUM_TV_SOURCE:
+            if src in (HUM_TV_SOURCE, RTV_SOURCE, BTV_SOURCE, MAASRANGA_SOURCE, ARY_DIGITAL_SOURCE):
+                if src == ARY_DIGITAL_SOURCE:
+                    schedule_id, schedule_fetch, schedule_label = (ARY_DIGITAL_CHANNEL_ID, fetch_ary_digital_programmes, "ARY Digital")
+                elif src == HUM_TV_SOURCE:
                     schedule_id, schedule_fetch, schedule_label = (HUM_TV_CHANNEL_ID, fetch_hum_tv_programmes, "HUM TV")
                 elif src == RTV_SOURCE:
                     schedule_id, schedule_fetch, schedule_label = (RTV_CHANNEL_ID, fetch_rtv_programmes, "RTV")
