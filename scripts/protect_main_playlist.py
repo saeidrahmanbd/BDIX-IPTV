@@ -165,8 +165,8 @@ def verify(playlist: Path, state: Path):
         old_group = str(row.get("group", "")).strip()
         if "Review" not in after_groups_by_url.get(url, set()):
             continue
-        if old_group == "Backup" or (
-            old_group in PRIMARY_GROUPS and classify_sensitive_stream_url(url)
+        if classify_sensitive_stream_url(url) and (
+            old_group == "Backup" or old_group in PRIMARY_GROUPS
         ):
             moved_to_review.add(url)
     old_order = [str(row["url"]) for row in expected_rows if str(row["url"]) not in moved_to_review]
@@ -206,7 +206,10 @@ def verify(playlist: Path, state: Path):
                 old_group in PRIMARY_GROUPS and new_group == "Backup"
                 and bool(identity_keys(new) & active_identity_keys)
             )
-            backup_to_review = old_group == "Backup" and new_group == "Review"
+            backup_to_review = (
+                old_group == "Backup" and new_group == "Review"
+                and bool(classify_sensitive_stream_url(url))
+            )
             credential_to_review = (
                 old_group in PRIMARY_GROUPS and new_group == "Review"
                 and bool(classify_sensitive_stream_url(url))
