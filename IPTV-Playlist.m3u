@@ -991,7 +991,7 @@ https://d2mexh8isep4mf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://d2yn8dyffvmgy.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-2mt12zhezzrsh/AmericanIdol_GB.m3u8
 #EXTINF:-1 tvg-id="amgtv.us" tvg-name="AMG TV" channel-id="amgtv.us" tvg-country="US" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amg-tv-4656f416cc2805b30c1a.png" tvg-chno="952" tvg-language="und" group-title="International",AMG TV
 https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/chunklist.m3u8
-#EXTINF:-1 tvg-id="GBBB1600006RS" tvg-name="Are We There Yet?" channel-id="GBBB1600006RS" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/are-we-there-yet-9cd36714b2c0d3eca610.png" tvg-chno="953" tvg-language="und" group-title="International",Are We There Yet?
+#EXTINF:-1 tvg-id="GBBB1600006RS" tvg-country="US" tvg-name="Are We There Yet?" channel-id="GBBB1600006RS" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/are-we-there-yet-9cd36714b2c0d3eca610.png" tvg-chno="953" tvg-language="und" group-title="International",Are We There Yet?
 https://amg00353-lionsgatestudio-arewethereyet-samsunguk-6h2ju.amagi.tv/ts-eu-w1-n2/playlist/amg00353-lionsgatestudio-arewethereyet-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="ARTFLIXMovieClassics.us" tvg-name="Artflix Movie Classics" channel-id="ARTFLIXMovieClassics.us" tvg-country="US" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/artflix-movie-classics-720p-1888c5698d.png" tvg-chno="954" tvg-language="und" group-title="International",Artflix Movie Classics
 https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
@@ -1525,7 +1525,7 @@ https://d7i20u8nlyf1b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="VevoPop.us" tvg-name="Vevo Pop" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vevo-pop.png" tvg-chno="482" channel-id="VevoPop.us" tvg-country="US" tvg-language="eng" group-title="International",Vevo Pop
 https://d2n3779oy6efpi.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5rxuagztow0k3/playlist.m3u8
-#EXTINF:-1 tvg-id="Vevo Pop" tvg-name="Vevo Pop Germany" channel-id="Vevo Pop" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vevo-pop.png" tvg-chno="1106" tvg-language="und" group-title="International",Vevo Pop Germany
+#EXTINF:-1 tvg-id="Vevo Pop" tvg-country="US" tvg-name="Vevo Pop Germany" channel-id="Vevo Pop" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vevo-pop.png" tvg-chno="1106" tvg-language="und" group-title="International",Vevo Pop Germany
 https://amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.vevoretro" tvg-name="Vevo Retro" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/vevo-retro-rock-1080p.png" tvg-chno="607" channel-id="custom.vevoretro" tvg-language="und" group-title="International",Vevo Retro
 https://jmp2.uk/stvp-ESBD230000289
@@ -1533,7 +1533,7 @@ https://jmp2.uk/stvp-ESBD230000289
 https://amg00056-amg00056c15-rakuten-it-3241.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="VideoMixTV.us@SD" tvg-name="Video Mix TV" channel-id="VideoMixTV.us@SD" tvg-country="US" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/video-mix-tv-acff40c098.png" tvg-chno="1108" tvg-language="und" group-title="International",Video Mix TV
 https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
-#EXTINF:-1 tvg-id="VIVARussia.intl" tvg-name="VIVA Russia" channel-id="VIVARussia.intl" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/viva-russia-9fd4352f47.png" tvg-chno="1109" tvg-language="und" group-title="International",VIVA Russia
+#EXTINF:-1 tvg-id="VIVARussia.intl" tvg-country="RU" tvg-name="VIVA Russia" channel-id="VIVARussia.intl" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/viva-russia-9fd4352f47.png" tvg-chno="1109" tvg-language="und" group-title="International",VIVA Russia
 https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
 #EXTINF:-1 tvg-id="VMLatino.cr@SD" tvg-name="VM Latino" channel-id="VMLatino.cr@SD" tvg-country="CR" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vm-latino-945653cc05.png" tvg-chno="1110" tvg-language="und" group-title="International",VM Latino
 http://45.163.139.42:8000/play/a03d/index.m3u8
@@ -1865,7 +1865,7 @@ https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/saudi_quran.m3u8
 #EXTINF:-1 tvg-id="SaudiQuranTV.sa" tvg-name="Saudi Quran TV" channel-id="SaudiQuranTV.sa" tvg-country="SA" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/saudi-quran-168a35b98fb7c665bce6.png" tvg-chno="1147" tvg-language="und" group-title="Religious",Saudi Quran TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8
-#EXTINF:-1 tvg-id="saudi_sunnah" tvg-name="Saudi Sunnah" channel-id="saudi_sunnah" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/saudi-sunnah.png" tvg-chno="1148" tvg-language="und" group-title="Religious",Saudi Sunnah
+#EXTINF:-1 tvg-id="saudi_sunnah" tvg-country="SA" tvg-name="Saudi Sunnah" channel-id="saudi_sunnah" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/saudi-sunnah.png" tvg-chno="1148" tvg-language="und" group-title="Religious",Saudi Sunnah
 https://drk6xq0vhn.gpcdn.net/hls/saudi_sunnah.m3u8
 #EXTINF:-1 tvg-id="TakbeerTV.uk" tvg-name="Takbeer TV UK" channel-id="TakbeerTV.uk" tvg-country="GB" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/takbeer-tv-uk-4f036ac57fbe44b152f2.png" tvg-chno="1149" tvg-language="und" group-title="Religious",Takbeer TV UK
 https://cd198.anystream.uk:9092/iqapp/t5kb86tv/playlist.m3u8
