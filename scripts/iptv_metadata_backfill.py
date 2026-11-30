@@ -79,6 +79,9 @@ LANGUAGE_OVERRIDES = {
 # Verified channel-specific language corrections override inconsistent upstream
 # feed metadata for these exact channel identities.
 FORCED_LANGUAGE_OVERRIDES = {
+    # Source-backed corrections for remaining exact channel identities.
+    "sl1.intl": ("fas",),
+    "metv": ("fas",),
     # Verified language corrections for unambiguous national/official channel identities.
     "7080tv.it@sd": ("ita",),
     "albania music": ("sqi",),
@@ -133,6 +136,11 @@ FORCED_LANGUAGE_OVERRIDES = {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": ("eng",),
 }
 FORCED_COUNTRY_OVERRIDES = {
+    # Exact channel origin/market corrections from broadcaster and channel records.
+    "custom.highwaythruhell": "CA",
+    "sl1.intl": "IR",
+    "metv": "US",
+    "custom.tudn": "US",
     # US-market FAST/provider channel IDs.
     "019de785-3bbb-7b94-89d6-5aaa3a3706aa": "US",
     "us2000012kx": "US",
