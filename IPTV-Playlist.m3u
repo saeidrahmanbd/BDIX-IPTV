@@ -265,7 +265,7 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chun
 http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass
 #EXTINF:-1 tvg-id="ColorsCineplexSuperhits.in" tvg-name="Colors Cineplex Superhits" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/colors-cineplex-superhits-576p.png" tvg-chno="116" channel-id="ColorsCineplexSuperhits.in" tvg-country="IN" tvg-language="hin" group-title="Indian Movies",Colors Cineplex Superhits
 http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass
-#EXTINF:-1 tvg-id="ColourBlind.intl" tvg-name="Colour Blind" tvg-chno="896" channel-id="ColourBlind.intl" tvg-country="IN" tvg-language="hin" group-title="Indian Movies",Colour Blind
+#EXTINF:-1 tvg-id="ColourBlind.intl" tvg-name="Colour Blind" tvg-chno="896" channel-id="ColourBlind.intl" tvg-country="IN" tvg-language="eng" group-title="Indian Movies",Colour Blind
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7e58f6fd-62bc-49bc-9ec6-2766ed521743/manifest.m3u8
 #EXTINF:-1 tvg-id="EkamraCinema.in" tvg-name="Ekamra Cinema" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ekamra-cinema.png" tvg-chno="117" channel-id="EkamraCinema.in" tvg-country="IN" tvg-language="ori" group-title="Indian Movies",Ekamra Cinema
 https://live.ekamraott.com/cynema/cynema/index.m3u8
@@ -1239,7 +1239,7 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/06
 https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
 #EXTINF:-1 tvg-id="custom.loltv" tvg-name="LoL TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/lol-tv.png" tvg-chno="1032" channel-id="custom.loltv" tvg-language="eng" group-title="International",LoL TV
 https://streams2.sofast.tv/ptnr-yupptv/title-LOL-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fc63d5fd-b50e-4d3e-abdf-697d9b6cbf70/manifest.m3u8
-#EXTINF:-1 tvg-id="Love2HateTV.intl" tvg-name="Love 2 Hate TV" tvg-chno="1034" channel-id="Love2HateTV.intl" tvg-language="und" group-title="International",Love 2 Hate TV
+#EXTINF:-1 tvg-id="Love2HateTV.intl" tvg-name="Love 2 Hate TV" tvg-chno="1034" channel-id="Love2HateTV.intl" tvg-language="eng" group-title="International",Love 2 Hate TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f3f3fb6-cec9-4a29-bc6c-90685947766e/manifest.m3u8
 #EXTINF:-1 tvg-id="M1.ua@SD" tvg-name="M1" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/m-1-293aae8997.png" tvg-chno="1035" channel-id="M1.ua@SD" tvg-country="UA" tvg-language="ukr" group-title="International",M1
 http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8
@@ -1355,7 +1355,7 @@ https://dash2.antik.sk/live/test_ocko_black/playlist.m3u8
 http://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_hq.m3u8
 #EXTINF:-1 tvg-id="OckoStar.cz@SD" tvg-name="Ocko Star" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ocko-star-62423063ef.png" tvg-chno="1067" channel-id="OckoStar.cz@SD" tvg-country="CZ" tvg-language="ces" group-title="International",Ocko Star
 https://dash4.antik.sk/live/test_ocko_star/playlist.m3u8
-#EXTINF:-1 tvg-id="OuterVisionTV.intl" tvg-name="Outer Vision TV" tvg-chno="1068" channel-id="OuterVisionTV.intl" tvg-language="und" group-title="International",Outer Vision TV
+#EXTINF:-1 tvg-id="OuterVisionTV.intl" tvg-name="Outer Vision TV" tvg-chno="1068" channel-id="OuterVisionTV.intl" tvg-language="eng" group-title="International",Outer Vision TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ea1ad8da-7c74-4dc3-999f-15088a0d942a/master.m3u8
 #EXTINF:-1 tvg-id="OxygenMusic.us" tvg-name="Oxygen Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/oxygen-music.png" tvg-chno="454" channel-id="OxygenMusic.us" tvg-country="US" tvg-language="eng" group-title="International",Oxygen Music
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
@@ -1403,7 +1403,7 @@ https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
 https://jmp2.uk/stvp-ITBC1100011RK
 #EXTINF:-1 tvg-id="RumbaMixTV.pe@SD" tvg-name="RumbaMix TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rumbamix-tv-732689360a.png" tvg-chno="1078" channel-id="RumbaMixTV.pe@SD" tvg-country="PE" tvg-language="spa" group-title="International",RumbaMix TV
 https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="SciFiWorld.intl" tvg-name="Sci-Fi World" tvg-chno="1079" channel-id="SciFiWorld.intl" tvg-language="und" group-title="International",Sci-Fi World
+#EXTINF:-1 tvg-id="SciFiWorld.intl" tvg-name="Sci-Fi World" tvg-chno="1079" channel-id="SciFiWorld.intl" tvg-language="eng" group-title="International",Sci-Fi World
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a985e052-6868-4365-ac45-52afe9008b25/manifest.m3u8
 #EXTINF:-1 tvg-id="ShansonTV.ru" tvg-name="Shanson TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/shanson-tv-576p-3c01614e19.png" tvg-chno="460" channel-id="ShansonTV.ru" tvg-country="RU" tvg-language="rus" group-title="International",Shanson TV
 https://streaming.thestream.cyou/live/7009.m3u8
@@ -1503,7 +1503,7 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e6
 https://all3media-international-undercoverboss-1-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="UniversalCinema.us@SD" tvg-name="Universal Cinema" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/universal-cinema-414d1fc054.png" tvg-chno="841" channel-id="UniversalCinema.us@SD" tvg-country="US" tvg-language="spa;eng" group-title="International",Universal Cinema
 http://45.167.1.138:8000/play/a06m
-#EXTINF:-1 tvg-id="UrbanAction.us" tvg-name="Urban Action" tvg-chno="1100" channel-id="UrbanAction.us" tvg-country="US" tvg-language="und" group-title="International",Urban Action
+#EXTINF:-1 tvg-id="UrbanAction.us" tvg-name="Urban Action" tvg-chno="1100" channel-id="UrbanAction.us" tvg-country="US" tvg-language="eng" group-title="International",Urban Action
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7ad8ce96-5a3f-413e-ae15-7c2cef7bc8f8/manifest.m3u8
 #EXTINF:-1 tvg-id="UrbanMix.latin" tvg-name="Urban Mix" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/urban-mix-6ba5172c2e95cc342da5.png" tvg-chno="1101" channel-id="UrbanMix.latin" tvg-country="AR" tvg-language="spa" group-title="International",Urban Mix
 https://cloud.tvomix.com/URBANMIX/index.m3u8
@@ -1731,7 +1731,7 @@ https://amg01753-narrativeentert-popkids-samsunguk-yjjil.amagi.tv/ts-eu-w1-n2/pl
 https://cc-j2qrmdlg5y7lg.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-j2qrmdlg5y7lg/powerkids.m3u8
 #EXTINF:-1 tvg-id="RedApple21.us@SD" tvg-name="Red Apple 21 (Fairfax County Public Schools)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/red-apple-21-fairfax-county-public-schools-2ee6d293c17b039ba8ab.png" tvg-chno="1124" channel-id="RedApple21.us@SD" tvg-country="US" tvg-language="und" group-title="Kids",Red Apple 21 (Fairfax County Public Schools)
 https://cs.ebmcdn.net/eastbay-live-hs-1/fcps/mp4:fcps/playlist.m3u8
-#EXTINF:-1 tvg-id="RiCtoday.de@HD" tvg-name="RiC today" tvg-chno="1125" channel-id="RiCtoday.de@HD" tvg-country="DE" tvg-language="und" group-title="Kids",RiC today
+#EXTINF:-1 tvg-id="RiCtoday.de@HD" tvg-name="RiC today" tvg-chno="1125" channel-id="RiCtoday.de@HD" tvg-country="DE" tvg-language="eng" group-title="Kids",RiC today
 http://88.212.7.14/live/test_ric_international_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="SmurfTV.us" tvg-name="Smurf TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/smurf-tv.png" tvg-chno="564" channel-id="SmurfTV.us" tvg-country="US" tvg-language="eng" group-title="Kids",Smurf TV
 https://d144py1prrd7ns.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-affg2ev32s0dq/smrfe.m3u8
@@ -1801,7 +1801,7 @@ https://eslahtvhls.wns.live/hls/stream.m3u8
 http://cdn9.live247stream.com/punjabitvcanada/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HadiTV1.pk" tvg-name="Hadi TV 1" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hadi-tv-1-38c0fcb267a0bae57a0e.png" tvg-chno="1134" channel-id="HadiTV1.pk" tvg-country="IQ" tvg-language="eng;urd" group-title="Religious",Hadi TV 1
 https://bucharest.zeuscdn724.com/lb0/H1/index.m3u8
-#EXTINF:-1 tvg-id="HadiTVDua.pk" tvg-name="Hadi TV Dua" tvg-chno="1135" channel-id="HadiTVDua.pk" tvg-country="IQ" tvg-language="ara" group-title="Religious",Hadi TV Dua
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hadi-tv-1-38c0fcb267a0bae57a0e.png" tvg-id="HadiTVDua.pk" tvg-name="Hadi TV Dua" tvg-chno="1135" channel-id="HadiTVDua.pk" tvg-country="IQ" tvg-language="ara" group-title="Religious",Hadi TV Dua
 https://newyork.zeuscdn724.com:443/H9/index.m3u8
 #EXTINF:-1 tvg-id="HudaTV.eg" tvg-name="Huda TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/hudatv.png" tvg-chno="1136" channel-id="HudaTV.eg" tvg-country="EG" tvg-language="eng" group-title="Religious",Huda TV
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
@@ -1951,7 +1951,7 @@ http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?o
 https://hls.tvabierta.net/hls/036.m3u8
 #EXTINF:-1 tvg-id="channel.fight.com" tvg-name="Channel Fight" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-fight.png" tvg-chno="617" channel-id="channel.fight.com" tvg-country="US" tvg-language="eng" group-title="Sports",Channel Fight
 https://d15wqvt0xm15k4.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/ChannelFight-Nuestra/266.m3u8
-#EXTINF:-1 tvg-id="Chrono.intl" tvg-name="Chrono" tvg-chno="1171" channel-id="Chrono.intl" tvg-language="und" group-title="Sports",Chrono
+#EXTINF:-1 tvg-id="Chrono.intl" tvg-name="Chrono" tvg-chno="1171" channel-id="Chrono.intl" tvg-language="eng" group-title="Sports",Chrono
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d375ebca-9cd0-475e-ad4d-0cde6634de9c/manifest.m3u8
 #EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-name="Claro Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/claro-sports-1f0c0ac492.png" tvg-chno="1172" channel-id="ClaroSports.mx@SD" tvg-country="MX" tvg-language="und" group-title="Sports",Claro Sports
 http://45.171.64.30:6060/play/a00w/index.m3u8
