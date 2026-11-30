@@ -61,3 +61,15 @@ No unrelated local logos or generated placeholders are assigned. The external so
 
 - No stream URLs, entry counts, channel IDs, channel numbers or group order changed.
 - Metadata corrections use exact-ID overrides and apply consistently to matching Backup rows.
+
+
+## Additional exact artwork and feed-identity review
+
+Additional exact sources were added for: Vevo Schlager Pop (Samsung Germany), Persiana Vibe (France feed logo), Wild West TV (Xumo channel icon), NASCAR (Xumo channel icon), Silent Witness & New Tricks (Tubi channel 400000064), ACL Cornhole TV (TV Passport station mark), Qatar Quran TV (Qatar TV/QMC launch artwork), FrankenPlus (TV Mainfranken logo file on Wikimedia Commons), Perviy Muzikalny/RUBY (channel brand logo), Cowboy Channel (JSrdn/Teton Ridge channel poster), and Rana Cable Movie (first-party Rana Cable domain image). Official-page extraction hints were also added for MVMT Culture's Grappling Network, Rana Cable TV, Tennis TV, and Racing Victoria. The localizer will accept only a validated logo-marked image from these pages; if no exact logo is detected, it leaves the playlist row unchanged.
+
+### Canonical feed-name corrections
+- `Rana Cables` → `Rana Cable Movie`: the stream path is `/RanaMovie/` and matches the first-party channel listing and logo.
+- `Cowboy TV` → `Cowboy Channel`: the Teton Ridge/Amagi stream URL is the same Cowboy Channel feed shown in the provider listing.
+- `Racing Australia` → `Racing Victoria`: the stream host and path are the official Racing Victoria live feed; the previous label was too broad.
+
+Additional metadata corrections: `RUBY.intl` country BY, and `SilentWitness.uk` language eng (the official Tubi channel page states English).
