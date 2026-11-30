@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-11-30T03:54:36+00:00**
+Generated: **2026-11-30T04:31:51+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **250876feaeaa516808522b5f59758810e15be1ca0ee588e82b9364261623aba0**
-- International-Playlist.m3u SHA-256: **5717c07c9864013f893012123e3e3e33547cd815cdf7509a6bf3c68b0003a3d8**
+- IPTV-Playlist.m3u SHA-256: **0970047158ab7b5653e6a56cd7b834377f880ce50acdfa4f5393159ae80c5b57**
+- International-Playlist.m3u SHA-256: **b751ff20d600574c02caea75874c8aa931e18977dfc0f5261fbc54db8f9462a9**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 29 | 2 | 1388 |
+| IPTV-Playlist.m3u | 0 | 30 | 2 | 1387 |
 | International-Playlist.m3u | 0 | 999 | 0 | 2380 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **3768**
+- Logos needing attribution review: **3767**
 - Unofficial fallback logos: **2**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 3768 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 3767 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -85,8 +85,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | dangal.png | Dangal | DangalTV.in@SD |
 | dbc-news.png | DBC News | DBCNews.bd |
 | dbc-news.png | DBC News | DBCNews.bd@SD |
-| dd-national.png | DD National | DDNational.in@HD |
-| dd-national.png | DD National | DDNational.in@SD |
 | deshi-tv.png | Deshi TV | DeshiTV.ca@SD |
 | deshi-tv.png | Deshi TV Bangla | custom.deshitvbangla |
 | duronto-tv-2b3c7dd202.png | Duronto TV | DurontoTV.bd |
@@ -142,8 +140,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | sunnah-tv.png | Al Sunnah Al Nabawiyah | custom.alsunnahalnabawiyah |
 | tnt-sports-1.png | TNT Sports | custom.tntsports |
 | tnt-sports-1.png | TNT Sports Premium | custom.tntsportspremium |
-| tv-one-uk.png | TV One UK | TVOne.uk |
-| tv-one-uk.png | TV One Global | TVOneGlobal.pk@SD |
 | vision.png | Vision (India) | Vision.in@SD |
 | vision.png | Vision 24 | vision.24.bd |
 | x-sport.png | Vía X Sport | custom.vaxsport |

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T03:54:26+00:00",
+  "generated": "2026-11-30T04:31:42+00:00",
   "channels": {
     "019de785-3a5f-738e-b2e2-f6110c5e8c09": {
       "names": [
@@ -67,12 +67,12 @@
         "8xm.pk@sd"
       ],
       "groups": [
-        "New Backups",
+        "Backup",
         "Pakistani"
       ],
       "streams": 2,
-      "primary": 2,
-      "backup": 0
+      "primary": 1,
+      "backup": 1
     },
     "9xjalwa": {
       "names": [
@@ -144,7 +144,7 @@
         "aajentertainment.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -300,12 +300,12 @@
         "aljazeera.qa"
       ],
       "groups": [
-        "International",
-        "New Backups"
+        "Backup",
+        "International"
       ],
       "streams": 2,
-      "primary": 2,
-      "backup": 0
+      "primary": 1,
+      "backup": 1
     },
     "alltimemovies": {
       "names": [
@@ -546,7 +546,7 @@
         "aplustv.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -560,7 +560,7 @@
         "apnachannel.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -618,7 +618,7 @@
         "arymusik.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -647,7 +647,7 @@
         "asianetcinema.in@sd"
       ],
       "groups": [
-        "New Channels"
+        "Indian Movies"
       ],
       "streams": 1,
       "primary": 1,
@@ -1357,7 +1357,7 @@
         "californiamusicchannel.us"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -1687,7 +1687,7 @@
         "classiccinema.us@sd"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -1729,7 +1729,7 @@
         "cmcusacountrymusicchannel.us@sd"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -3033,7 +3033,7 @@
         "custom.mtv-live"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -4086,17 +4086,15 @@
         "DD National"
       ],
       "ids": [
-        "ddnational.in@hd",
         "ddnational.in@sd"
       ],
       "groups": [
         "Backup",
-        "Indian Entertainment",
-        "New Backups"
+        "Indian Entertainment"
       ],
       "streams": 3,
-      "primary": 2,
-      "backup": 1
+      "primary": 1,
+      "backup": 2
     },
     "ddodia": {
       "names": [
@@ -5113,7 +5111,7 @@
         "expressentertainment.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -5254,7 +5252,7 @@
         "filmax.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -5268,7 +5266,7 @@
         "filmazia.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -5324,7 +5322,7 @@
         "fmhmovies.us@sd"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -5747,7 +5745,7 @@
         "hallmarkmoviesmore.us@sd"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -5776,12 +5774,11 @@
       ],
       "groups": [
         "Backup",
-        "Indian Music",
-        "New Backups"
+        "Indian Music"
       ],
       "streams": 3,
-      "primary": 2,
-      "backup": 1
+      "primary": 1,
+      "backup": 2
     },
     "historyhit": {
       "names": [
@@ -6657,7 +6654,7 @@
         "magnificentmoviesnetwork.us@sd"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -6916,7 +6913,7 @@
         "masalatv.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -7250,7 +7247,7 @@
         "movies.us@kpvmld"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -7334,7 +7331,7 @@
         "msports.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Sports"
       ],
       "streams": 1,
       "primary": 1,
@@ -7897,7 +7894,7 @@
         "onegolf.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Sports"
       ],
       "streams": 1,
       "primary": 1,
@@ -8226,7 +8223,7 @@
         "pksports.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Sports"
       ],
       "streams": 1,
       "primary": 1,
@@ -8240,7 +8237,7 @@
         "playentertainment.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -8472,7 +8469,7 @@
         "ptvhome.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -9071,7 +9068,7 @@
         "sabtv.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -9364,7 +9361,7 @@
         "silverscreen.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -9607,7 +9604,7 @@
         "sonymovieslatinamerica.us@sd"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -10096,7 +10093,7 @@
         "startamiltelevision.lk@sd"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -10618,7 +10615,7 @@
         "tensportspakistan.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Sports"
       ],
       "streams": 1,
       "primary": 1,
@@ -11063,7 +11060,7 @@
         "tvoneglobal.pk@sd"
       ],
       "groups": [
-        "New Channels"
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -11091,7 +11088,7 @@
         "tvsclassicmovies.us@sd"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -11105,7 +11102,7 @@
         "tvsdriveinmovie.us@sd"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -11119,7 +11116,7 @@
         "tvsfilmnoirnetwork.us@sd"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -11133,7 +11130,7 @@
         "tvsmusicnetwork.us@sd"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -11147,7 +11144,7 @@
         "tvsnostalgiamovies.us@sd"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -11175,7 +11172,7 @@
         "tvswesternmovie.us@sd"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -11260,7 +11257,7 @@
         "universalcinema.us@sd"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,

@@ -1,16 +1,16 @@
 # IPTV Playlist Metadata Backfill
 
-Generated: **2026-11-30T03:18:59+00:00**
+Generated: **2026-11-30T04:30:03+00:00**
 
 Status: **PASS**
 Sources: https://iptv-org.github.io/api/channels.json + https://iptv-org.github.io/api/feeds.json + controlled playlist category defaults
-Before playlist SHA-256: **0f63a3df9848e9c37d963e0af8f46ee16c69ecb53e01e57c3997a004785ae926**
-After playlist SHA-256: **0f63a3df9848e9c37d963e0af8f46ee16c69ecb53e01e57c3997a004785ae926**
-- Exact catalogue IDs matched: **521**
+Before playlist SHA-256: **0970047158ab7b5653e6a56cd7b834377f880ce50acdfa4f5393159ae80c5b57**
+After playlist SHA-256: **0970047158ab7b5653e6a56cd7b834377f880ce50acdfa4f5393159ae80c5b57**
+- Exact catalogue IDs matched: **554**
 - Entries updated: **0**
 - tvg-country fields filled: **0**
 - tvg-language fields filled: **0**
-- Category fallback entries: **338**
+- Category fallback entries: **340**
 - Language source: **iptv-org channel/feed metadata, exact-ID primary inheritance, explicit channel overrides, then undetermined**
 - Active and Backup entries with required metadata gaps: **0**
 - Active and Backup entries with country intentionally unresolved (no reliable source): **41**

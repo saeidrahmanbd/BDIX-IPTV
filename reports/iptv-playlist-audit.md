@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-11-30T03:53:12.643894+00:00**
-Source playlist SHA-256: **250876feaeaa516808522b5f59758810e15be1ca0ee588e82b9364261623aba0**
+Generated: **2026-11-30T04:30:29.166497+00:00**
+Source playlist SHA-256: **0970047158ab7b5653e6a56cd7b834377f880ce50acdfa4f5393159ae80c5b57**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -8,13 +8,13 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 ## Summary
 
 - Playlist entries: **1419**
-- Unique channel IDs: **870**
+- Unique channel IDs: **869**
 - IDs with multiple streams: **259**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **0**
 - Cross-queue same-ID name variants (review): **1**
-- Cross-queue normalized-name/different-ID groups (review): **15**
+- Cross-queue normalized-name/different-ID groups (review): **14**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
@@ -25,14 +25,14 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **9**
 - Primary channel-number collisions: **0**
-- Primary channel-number sequence issues (review only): **51**
+- Primary channel-number sequence issues (review only): **74**
 - Primary entries missing channel numbers: **0**
 - Primary entries missing tvg-country: **31**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
-- Category block-order issues: **1**
+- Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **5**
+- Alphabetical ordering issues: **6**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **14**
@@ -69,7 +69,6 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same normalized name: Colors Bangla [colorsbangla.in@hd] (Indian Bangla); Colors Bangla [colorsbangla.in@sd] (Review)
 - Same normalized name: Dangal [019de785-3a5f-738e-b2e2-f6110c5e8c09] (Review); Dangal [dangaltv.in@sd] (Backup); Dangal [dangaltv.in@sd] (Indian Entertainment)
 - Same normalized name: DBC News [dbcnews.bd] (Backup); DBC News [dbcnews.bd] (Bangladesh); DBC News [dbcnews.bd@sd] (Review)
-- Same normalized name: DD National [ddnational.in@hd] (New Backups); DD National [ddnational.in@sd] (Backup); DD National [ddnational.in@sd] (Indian Entertainment)
 - Same normalized name: Duronto TV [durontotv.bd] (Backup); Duronto TV [durontotv.bd] (Kids); Duronto TV [durontotv.bd@sd] (Review)
 - Same normalized name: Ekhon TV [ekhontv.bd] (Backup); Ekhon TV [ekhontv.bd] (Bangladesh); Ekhon TV [ekhontv.bd@sd] (Review)
 - Same normalized name: ETV Cinema [etvcinema.in] (Indian Movies); ETV Cinema [etvcinema.in@hd] (Indian Movies)
@@ -92,7 +91,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - 7X Punjabi — Backup — https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8
 ### 8xm.pk@sd (2 streams)
 - 8XM — Pakistani — https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
-- 8XM — New Backups — https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
+- 8XM — Backup — https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 ### 9xjalwa.in (5 streams)
 - 9X Jalwa — Indian Music — https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
 - 9X Jalwa — Backup — https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/70fca4d1-156e-4c03-baa4-9a4b602e33d5/0.m3u8
@@ -126,7 +125,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Afrobeats — Backup — http://stream.ecable.tv/afrobeats/index.m3u8
 ### aljazeera.qa (2 streams)
 - Al Jazeera — International — https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
-- Al Jazeera — New Backups — https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8
+- Al Jazeera — Backup — https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8
 ### alltimemovies.in@sd (2 streams)
 - All Time Movies — Indian Movies — https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8
 - All Time Movies — Backup — https://fta.ektv.in/live/54/54_0.m3u8
@@ -401,8 +400,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### ddmalayalam.in@sd (2 streams)
 - DD Malayalam — Indian Entertainment — https://d2lk5u59tns74c.cloudfront.net/out/v1/c313674ffced4c9a90f1bba436df2b9b/index.m3u8
 - DD Malayalam — Backup — https://fta.ektv.in/live/680/master.m3u8
-### ddnational.in@sd (2 streams)
+### ddnational.in@sd (3 streams)
 - DD National — Indian Entertainment — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8
+- DD National — Backup — https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8
 - DD National — Backup — https://fta.ektv.in/live/15/master.m3u8
 ### ddodia.in@sd (3 streams)
 - DD Odia — Indian Entertainment — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ef4ea632b77a480ebd77106968aa99a9/index.m3u8
@@ -585,7 +585,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - GTC Punjabi — Backup — https://cdn.ottlive.co.in/gtcpunjabi/index.m3u8
 ### hindihits.in (3 streams)
 - Hindi Hits — Indian Music — https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8
-- Hindi Hits — New Backups — https://mumt01.tangotv.in/O5aw8Zn3HINDIHITS/index.m3u8
+- Hindi Hits — Backup — https://mumt01.tangotv.in/O5aw8Zn3HINDIHITS/index.m3u8
 - Hindi Hits — Backup — http://146.59.253.52:8080/hindihitshd/index.m3u8
 ### hummasala.pk (2 streams)
 - HUM Masala — Pakistani — https://j6nfugukcl.gpcdn.net/tile_1/master.m3u8
@@ -1149,13 +1149,32 @@ None.
 - **Doyel TV** — expected channel number a number above 36, found 31
 - **Sangeet Bangla** — expected channel number a number above 823, found 92
 - **Tara TV** — expected channel number a number above 824, found 97
+- **Asianet Movies** — expected channel number a number above 723, found 104
 - **Sony Max** — expected channel number a number above 154, found 153
+- **Ary Digital** — expected channel number a number above 729, found 391
+- **aur LIFE** — expected channel number a number above 740, found 392
 - **AVT Khyber** — expected channel number a number above 392, found 100
+- **Falak TV** — expected channel number a number above 741, found 395
+- **Green Entertainment** — expected channel number a number above 801, found 396
 - **KTN TV** — expected channel number a number above 401, found 241
+- **See TV** — expected channel number a number above 817, found 402
+- **Sindh TV** — expected channel number a number above 818, found 403
+- **Waseb TV** — expected channel number a number above 819, found 405
 - **Cine Canal** — expected channel number a number above 414, found 312
+- **Classic Movies** — expected channel number a number above 821, found 418
+- **CMC TV** — expected channel number a number above 825, found 419
+- **CNN** — expected channel number a number above 826, found 420
+- **FON Music** — expected channel number a number above 828, found 429
+- **HBO 2** — expected channel number a number above 829, found 435
 - **Hi-Yah!** — expected channel number a number above 435, found 382
 - **Kronehit TV** — expected channel number a number above 463, found 437
+- **MBC** — expected channel number a number above 830, found 440
+- **MovieSphere AU** — expected channel number a number above 831, found 445
+- **MyTime Movie (UK)** — expected channel number a number above 832, found 447
 - **Shanson TV** — expected channel number a number above 491, found 460
+- **Sparkle Movies** — expected channel number a number above 833, found 462
+- **Stingray Classic Rock** — expected channel number a number above 834, found 464
+- **V2 Beat** — expected channel number a number above 841, found 478
 - **XITE** — expected channel number a number above 607, found 483
 - **XITE Hits** — expected channel number a number above 710, found 484
 - **Autentic Adventure Earth** — expected channel number a number above 827, found 492
@@ -1177,25 +1196,6 @@ None.
 - **FIFA+** — expected channel number a number above 763, found 630
 - **Fuel TV** — expected channel number a number above 764, found 637
 - **InTrouble** — expected channel number a number above 769, found 640
-- **Max Sport 1** — expected channel number a number above 770, found 648
-- **MRTV Sports** — expected channel number a number above 771, found 654
-- **PFL** — expected channel number a number above 772, found 661
-- **RACING | Hagerty** — expected channel number a number above 773, found 766
-- **Rally TV** — expected channel number a number above 766, found 665
-- **Setanta Sports 2** — expected channel number a number above 790, found 788
-- **Setanta Sports 3** — expected channel number a number above 791, found 789
-- **Sky Racing 1** — expected channel number a number above 789, found 666
-- **Sky Sports Cricket** — expected channel number a number above 792, found 667
-- **SN TV** — expected channel number a number above 793, found 668
-- **Sport 1 (Hungary)** — expected channel number a number above 794, found 676
-- **Sport5** — expected channel number a number above 797, found 678
-- **Sports First TV** — expected channel number a number above 799, found 679
-- **Trace Sport Stars** — expected channel number a number above 805, found 696
-- **Türkmenistan Sport** — expected channel number a number above 809, found 697
-- **TVRI Sport** — expected channel number a number above 812, found 698
-- **UFC** — expected channel number a number above 813, found 701
-- **Willow Extra** — expected channel number a number above 815, found 704
-- **Women's Sports Network** — expected channel number a number above 816, found 706
 
 ## Malformed EXTINF Entries
 
@@ -1203,10 +1203,11 @@ None.
 
 ## Ordering
 
-- category block **New Backups** — out of canonical block order
+Category block order: OK.
 - **Bangladesh** — **31 — Doyel TV** appears after **36 — Deshi TV Bangla**
 - **Indian Movies** — **Sony Max** appears after **Sony Max HD**
 - **Sports** — **ESPN2** appears after **ESPN Premium Chile**
+- **Sports** — **M4 Sport** appears after **M Sports**
 - **Sports** — **Sport 1 (Hungary)** appears after **Sport (Slovakia)**
 - **Sports** — **Sport1 (Czech Republic)** appears after **Sport TV**
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
