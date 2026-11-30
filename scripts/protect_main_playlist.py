@@ -14,7 +14,7 @@ CATEGORY_ORDER = [
     "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
     "Indian Entertainment", "Pakistani", "International",
     "Documentary & Wildlife", "Kids", "Religious", "Sports",
-    "Review", "New Channels", "New Backups", "Backup",
+    "Backup", "New Channels", "New Backups", "Review",
 ]
 PRIMARY_GROUPS = set(CATEGORY_ORDER[:11])
 DISCOVERY_GROUPS = {"New Channels", "New Backups"}
