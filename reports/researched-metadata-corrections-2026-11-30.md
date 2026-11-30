@@ -17,3 +17,13 @@
 - No stream URLs, row count, channel IDs, channel numbers, or group order changed.
 - Matching Backup rows are covered by the exact-ID backfill rules.
 - No EPG IDs or logo assets were invented.
+
+
+## Country-assignment re-review (2026-11-30)
+
+A second source review withdrew two provisional country assignments:
+
+- **Highway Thru Hell**: the source confirms a Canadian-origin series and a FAST channel launched first in the UK and then Australia, but does not establish the channel feed's own country of origin. The playlist country is therefore left blank rather than equating programme origin with channel origin.
+- **TUDN**: the regional-feed review confirms distinct US and Mexico editions and says the generic stream does not identify which edition is used. The provisional US value is removed; the country remains blank.
+
+Both exact-ID country overrides were removed from the backfill script so future maintenance cannot reintroduce the unsupported values. Language metadata and all stream URLs remain unchanged.

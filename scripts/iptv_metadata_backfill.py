@@ -137,10 +137,8 @@ FORCED_LANGUAGE_OVERRIDES = {
 }
 FORCED_COUNTRY_OVERRIDES = {
     # Exact channel origin/market corrections from broadcaster and channel records.
-    "custom.highwaythruhell": "CA",
     "sl1.intl": "IR",
     "metv": "US",
-    "custom.tudn": "US",
     # US-market FAST/provider channel IDs.
     "019de785-3bbb-7b94-89d6-5aaa3a3706aa": "US",
     "us2000012kx": "US",
