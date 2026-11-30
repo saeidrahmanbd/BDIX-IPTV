@@ -3,11 +3,13 @@
 Definition used: a Backup entry none of whose `tvg-id`/`channel-id` values
 matches a primary entry (same rule as `scripts/pre_publish_gate.py`).
 
-The gate counts **11** orphans on this playlist. The earlier audit reported
-10. The difference is not explained by the code I read, and it is recorded
-here rather than resolved by guessing.
+The gate and audit count **10** orphans. An earlier recount of mine said 11;
+that was wrong. The gate strips `@` feed suffixes before comparing IDs, so
+line 3286 (`MyTimeMovieNetworkEast.us`) matches primary line 1322
+(`MyTimeMovieNetworkEast.us@SD`) and is not an orphan. It is a Backup
+alternate of the primary US MyTime Movie Network channel.
 
-Decision for all 11: **keep in Backup**. No orphan met the promotion bar
+Decision for all 10: **keep in Backup**. No orphan met the promotion bar
 (a confirmed missing primary channel, not a regional edition or alternate).
 
 | Line | Backup ID | Name | Country | Decision | Reason |
@@ -16,7 +18,6 @@ Decision for all 11: **keep in Backup**. No orphan met the promotion bar
 | 2684 | (none) | Bein Sports | — | Keep | No ID at all; identity cannot be verified. |
 | 2718 | custom.bhichannelbackup | BHI Channel | IN | Keep | Alternate of primary BHI.Channel.in (same name); not a missing channel. |
 | 3000 | ESPN2.ar | ESPN 2 | AR | Keep | Argentina edition of ESPN 2; primary ESPN2.us@HD is a different edition. |
-| 3286 | MyTimeMovieNetworkEast.us | MyTime Movie Network Brazil | US | Keep | Name says Brazil, ID says US; primary MyTimeMovieNetwork.br exists. Conflicting identity. |
 | 3346 | PeaceTVBangla.in | Peace TV Bangla | IN | Keep | Regional edition; primary PeaceTVBangla.ae is in Religious. |
 | 3350 | PeaceTVEnglish.in | Peace TV English | IN | Keep | Regional edition; primary PeaceTVEnglish.ae is in Religious. |
 | 3352 | PeaceTVUrdu.in | Peace TV Urdu | IN | Keep | Regional edition; primary PeaceTVUrdu.ae@SD is in Religious. |
