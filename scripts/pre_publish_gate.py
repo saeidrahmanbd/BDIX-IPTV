@@ -121,6 +121,14 @@ def authorized_protected_queue_promotion(info, url, original_group):
         return authorized_review_to_primary_target(info, url, original_group) == target_group
     return False
 
+def is_unapproved_protected_queue_promotion(info, url, original_group):
+    """Distinguish a real queue-to-primary move from an exempt row still in a queue."""
+    current_group = attrs(info).get("group-title", "").strip()
+    if current_group in EXCLUDE:
+        return False
+    return not authorized_protected_queue_promotion(info, url, original_group)
+
+
 
 
 def permanently_banned_playlist_errors(entries):
@@ -179,7 +187,7 @@ def main():
                 review_reclassified.append((state["name"],url,state["group"],cur["group"]))
         elif not cur and url in current_by_url:
             current_info,current_meta,current_url=current_by_url[url]
-            if not authorized_protected_queue_promotion(current_info,current_url,state["group"]):
+            if is_unapproved_protected_queue_promotion(current_info,current_url,state["group"]):
                 review_promoted.append((state["name"],url,state["group"]))
         elif not cur and url not in current_by_url: review_removed.append((state["name"],url,state["group"]))
     current_chno_collisions = primary_channel_number_collisions(current)
