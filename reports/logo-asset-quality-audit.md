@@ -1,24 +1,24 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-11-30T16:36:33+00:00**
+Generated: **2026-11-30T16:46:47+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **4a462ab169b3cfdf5678bd290a45dfe7c3299933e5231f173d13b38fa6d0c4f5**
+- IPTV-Playlist.m3u SHA-256: **079e414829fccf384895b91051f79c3bd93af3d66b151b69492dbaf85238d078**
 - International-Playlist.m3u SHA-256: **c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **155**
 - Exact-byte duplicate asset clusters: **777**
-- Playlist references whose asset stem differs from the normalized channel name: **1858**
-- Unreferenced image assets immediately inside logos/: **965** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **1860**
+- Unreferenced image assets immediately inside logos/: **964** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -1362,6 +1362,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | AS3 Sport TV | as3-sport-tv-9b8dc8f78a.png | Sports |
 | IPTV-Playlist.m3u | Astrakhan RU Sport | astrahan-ru-sport-8c965f341f.png | Sports |
 | IPTV-Playlist.m3u | AYM Sports | m-sports.png | Sports |
+| IPTV-Playlist.m3u | Bein ESP | bein-sports-xtra-en-espanol.png | Sports |
 | IPTV-Playlist.m3u | BEIN SPORTS 4 | bein-sports-4-int.png | Sports |
 | IPTV-Playlist.m3u | BEIN SPORTS 5 | bein-sports-5-int.png | Sports |
 | IPTV-Playlist.m3u | beIN SPORTS Arabic | bein-sports.png | Sports |
@@ -1470,6 +1471,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Willow Sports 2 | us-willow-sports-hd.png | Sports |
 | IPTV-Playlist.m3u | Win Sports 2 | win-sports-632d301f5a.png | Sports |
 | IPTV-Playlist.m3u | Win+ Futbol | win-plus-futbol-f1e6574f7e.png | Sports |
+| IPTV-Playlist.m3u | WPT | world-poker-tour.png | Sports |
 | IPTV-Playlist.m3u | YourTime TV | me-tv.png | Sports |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
