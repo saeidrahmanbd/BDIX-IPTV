@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-11-30T09:17:43+00:00**
-IPTV-Playlist.m3u SHA-256: **202a78d1e810ae3d88aa189518cb51d5f03459f0af63c2c9875532fb22e2b5a7**
+Generated: **2026-11-30T10:23:59+00:00**
+IPTV-Playlist.m3u SHA-256: **8c4fc44f80d4dde534a76631706122fbee6cdc6b853002157d954562361648e4**
 
 Generated from the current playlist and latest available stream-health report. This review is non-destructive; no stream URL was changed or deleted.
 
@@ -22,8 +22,8 @@ Generated from the current playlist and latest available stream-health report. T
 | Metric | Count |
 |---|---:|
 | Streams tested | 1922 |
-| Reachable | 1799 |
-| Failed this check | 123 |
+| Reachable | 1789 |
+| Failed this check | 133 |
 | Persistent failures (3+ consecutive) | 3 |
 
 ### Persistent failures
@@ -72,11 +72,11 @@ Expiry is classified only when a numeric Unix timestamp is explicitly present (i
 | WOW Kidz Tamil | Kids | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | WOW Kidz Telugu | Kids | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | Major League Cricket | Sports | bl.rutube.ru | e | FUTURE | 2035-09-29T13:14:34+00:00 |
-| PTV Sports HD | Sports | tvsen7.aynaott.com | e | EXPIRED | 2026-07-15T08:04:11+00:00 |
 | Star Sports 1 | Sports | 103.114.11.37:8081 | token | UNKNOWN | Not exposed |
 | Star Sports Select 1 | Sports | 103.114.11.37:8081 | token | UNKNOWN | Not exposed |
 | Star Sports Select 2 | Sports | 103.114.11.37:8081 | token | UNKNOWN | Not exposed |
 | Studio Yuva | Backup | d2gvyg6lvauoko.cloudfront.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
+| PTV Sports | Backup | tvsen7.aynaott.com | e | EXPIRED | 2026-07-15T08:04:11+00:00 |
 
 ## Xtream-Style Credential Paths
 
@@ -95,7 +95,7 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | Ten Sports HD | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/98.ts |
 | beIN SPORTS 3 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/89342.ts |
 | beIN SPORTS 6 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78383.ts |
-| CricBuzz | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/2494.ts |
+| Cricbuzz | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/2494.ts |
 | Disney Channel | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/19741.ts |
 | Zee Action | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/967.ts |
 | Zee Anmol | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/203.ts |
@@ -107,7 +107,6 @@ Worker routes are relayed endpoints, not direct broadcaster sources. The Sananda
 
 | Channel | Group | Host |
 |---|---|---|
-| Enter TV | Review | iptvlive.ahmed-bd-org.workers.dev |
 | ATN Bangla | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | ATN News | Backup | iptv-proxy.ahmed-bd-org.workers.dev |
 | Bangla TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
@@ -133,6 +132,7 @@ Worker routes are relayed endpoints, not direct broadcaster sources. The Sananda
 | Sananda | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Somoy TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Zee Bangla | Backup | iptvlive.ahmed-bd-org.workers.dev |
+| Enter TV | Review | iptvlive.ahmed-bd-org.workers.dev |
 
 ## Hosted /api/play/ Relay Routes
 
