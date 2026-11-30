@@ -34,7 +34,7 @@ Independent parsing of `reports/epg-channel-mapping.csv` for the 1,230 current p
 - 38 identities marked `MAPPED_NOT_CURRENTLY_FOUND`.
 - Total without usable current/future schedule rows: **673 (54.7%)**.
 
-The generated EPG report shows the Pakistan Free-EPG request returning HTTP 503. The current EPGShare public index and the additional weekly EPG catalogue checked for this pass do not offer Bangladesh or Pakistan country packs. The repository's strict candidate audit has zero exact schedule-backed candidates for its currently unmapped identities. Accordingly, this repair does **not** add guessed EPG IDs, generic-name matches, static schedules, or unrelated schedules. Existing guide IDs and EPG sources are unchanged.
+The generated EPG report shows the Pakistan Free-EPG request returning HTTP 503. The current EPGShare public index and the additional weekly EPG catalogue checked for this pass do not offer Bangladesh or Pakistan country packs. A further check of EPG.PW found an India package and several other country packages, but no Bangladesh or Pakistan packages; the provider says its data is machine-processed without manual intervention. Its India XMLTV feed could not be inspected by the available research interface, so its channel IDs, schedule freshness and title quality remain unverified. It is recorded as a future source candidate, not added to the production pipeline. The repository's strict candidate audit has zero exact schedule-backed candidates across its configured sources for its currently unmapped identities. Accordingly, this repair does **not** add guessed EPG IDs, generic-name matches, static schedules, or unrelated schedules. Existing guide IDs and EPG sources are unchanged.
 
 Bangladesh and Pakistani schedules remain the highest-value EPG research gap. A future improvement needs an identifiable broadcaster/provider schedule feed whose XMLTV IDs demonstrably refer to these exact channels.
 
@@ -81,3 +81,4 @@ Likewise, `.uk` versus `GB` is a known territory-code convention. The audit shou
 - [iptv-org API](https://iptv-org.github.io/api/)
 - [EPGShare public source index](https://epgshare01.online/epgshare01/)
 - [epg.today public EPG packages](https://epg.today/free?lang=en)
+- [EPG.PW country-specific XMLTV packages and provider methodology](https://epg.pw/xmltv.html?lang=en)
