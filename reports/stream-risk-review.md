@@ -1,18 +1,18 @@
 # Stream Risk Review
 
-Generated: **2026-11-30T06:33:17+00:00**
-IPTV-Playlist.m3u SHA-256: **b387e27fe5bd3a1d67a4a7057d26e7c6f80d7489ff6cc1ffdf6a12ed22373d93**
+Generated: **2026-11-30T09:17:43+00:00**
+IPTV-Playlist.m3u SHA-256: **202a78d1e810ae3d88aa189518cb51d5f03459f0af63c2c9875532fb22e2b5a7**
 
 Generated from the current playlist and latest available stream-health report. This review is non-destructive; no stream URL was changed or deleted.
 
 ## Summary
 
-- /streamtest/ endpoints: **15**
-- Signed/token-query endpoints: **15**
-- Signed endpoints with expired embedded expiry: **0**
+- /streamtest/ endpoints: **16**
+- Signed/token-query endpoints: **16**
+- Signed endpoints with expired embedded expiry: **1**
 - Signed endpoints expiring within 72 hours: **0**
 - Signed endpoints with no parseable expiry: **4**
-- Xtream-style credential paths (credentials redacted): **7**
+- Xtream-style credential paths (credentials redacted): **16**
 - Proxy/worker-host routes: **26** (1 primary, 25 Backup)
 - /api/play/ relay routes: **0**
 - Expiry is parsed only from explicit Unix timestamps; opaque signatures remain UNKNOWN and are never guessed.
@@ -21,9 +21,9 @@ Generated from the current playlist and latest available stream-health report. T
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1464 |
-| Reachable | 1336 |
-| Failed this check | 128 |
+| Streams tested | 1922 |
+| Reachable | 1799 |
+| Failed this check | 123 |
 | Persistent failures (3+ consecutive) | 3 |
 
 ### Persistent failures
@@ -37,6 +37,7 @@ Generated from the current playlist and latest available stream-health report. T
 | Channel | Group | Host | Path |
 |---|---|---|---|
 | 8XM | Pakistani | vodzong.mjunoon.tv:8087 | /streamtest/8XM-131/playlist.m3u8 |
+| A Plus | Pakistani | cdn4.mjunoon.tv:8087 | /streamtest/118M/chunks.m3u8 |
 | Ary Digital | Pakistani | cdn4.mjunoon.tv:8087 | /streamtest/84M/chunks.m3u8 |
 | AVT Khyber | Pakistani | vodzong.mjunoon.tv:8087 | /streamtest/AVTKhyber-114/playlist.m3u8 |
 | Bol Entertainment | Pakistani | vodzong.mjunoon.tv:8087 | /streamtest/Channel5-159-4/playlist.m3u8 |
@@ -71,6 +72,7 @@ Expiry is classified only when a numeric Unix timestamp is explicitly present (i
 | WOW Kidz Tamil | Kids | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | WOW Kidz Telugu | Kids | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | Major League Cricket | Sports | bl.rutube.ru | e | FUTURE | 2035-09-29T13:14:34+00:00 |
+| PTV Sports HD | Sports | tvsen7.aynaott.com | e | EXPIRED | 2026-07-15T08:04:11+00:00 |
 | Star Sports 1 | Sports | 103.114.11.37:8081 | token | UNKNOWN | Not exposed |
 | Star Sports Select 1 | Sports | 103.114.11.37:8081 | token | UNKNOWN | Not exposed |
 | Star Sports Select 2 | Sports | 103.114.11.37:8081 | token | UNKNOWN | Not exposed |
@@ -85,9 +87,18 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | Independent TV | Bangladesh | premiumtvs.space | /live/[REDACTED]/[REDACTED]/423.ts |
 | BEIN SPORTS 4 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78381.ts |
 | BEIN SPORTS 5 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78382.ts |
+| beIN Sports 7 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/652316.ts |
+| Fox Sports 501 HD | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/4748.ts |
+| SKY SPORTS 4K | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/581307.ts |
+| Sony Sports Ten 3 HD Hindi | Sports | rgkkw.live:8080 | /live/[REDACTED]/[REDACTED]/98863.ts |
+| Star Sports Select 2 HD | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/148801.ts |
+| Ten Sports HD | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/98.ts |
 | beIN SPORTS 3 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/89342.ts |
 | beIN SPORTS 6 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78383.ts |
+| CricBuzz | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/2494.ts |
 | Disney Channel | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/19741.ts |
+| Zee Action | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/967.ts |
+| Zee Anmol | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/203.ts |
 | Zee Bangla | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
 
 ## Proxy / Worker-Host Routes

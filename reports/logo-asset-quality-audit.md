@@ -1,6 +1,6 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-11-30T09:12:16+00:00**
+Generated: **2026-11-30T09:16:45+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
@@ -11,7 +11,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 ## Summary
 
-- Safe repairs applied this run: **15**
+- Safe repairs applied this run: **0 (read-only mode)**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
@@ -25,21 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| binge-d9d47240df90f397b462.png | PNG | PNG | 3200×2400 | 1024×768 | downscaled, re-encoded/compressed |
-| canada-one-bc3f9a03c63b5bc072c7.png | PNG | PNG | 900×900 | 362×362 | downscaled, re-encoded/compressed |
-| canal-33-madrid-7b6e8f2c915bc665697e.png | PNG | PNG | 960×960 | 611×611 | downscaled, re-encoded/compressed |
-| cozi-tv-246b6f976604d0acc516.png | PNG | PNG | 3840×1382 | 1024×369 | downscaled, re-encoded/compressed |
-| eawaz-tv-a2548114adfcef81a306.png | PNG | PNG | 1506×513 | 1024×349 | downscaled |
-| fgn-channel-457deb675633d43440bd.png | PNG | PNG | 900×900 | 555×555 | downscaled, re-encoded/compressed |
-| international-d9e7991e3a0043d4afe0.png | PNG | PNG | 1198×250 | 1024×214 | downscaled, re-encoded/compressed |
-| music-box-sexy-421916ac8d8e0423e463.png | PNG | PNG | 1920×1080 | 1024×576 | downscaled, re-encoded/compressed |
-| nba-antenaplay-3833b6e9a963454d77b3.png | PNG | PNG | 1080×1080 | 1024×1024 | downscaled |
-| now-90s-7f9e21b040ab05dfa6f4.png | PNG | PNG | 512×465 | 388×353 | downscaled, re-encoded/compressed |
-| poker-night-in-america-c195dcb50dc8cc2d142f.png | PNG | PNG | 508×428 | 365×307 | downscaled, re-encoded/compressed |
-| popstar-tv-51fa7058c77125c1aa08.png | PNG | PNG | 480×486 | 403×408 | downscaled, re-encoded/compressed |
-| the-graham-norton-show-d8e28cde5a5fc8f7f370.png | PNG | PNG | 500×475 | 423×402 | downscaled, re-encoded/compressed |
-| tna-wrestling-channel-e02269d8891745a0e422.png | PNG | PNG | 1500×1000 | 1024×683 | downscaled |
-| utsav-plus-1064f9a62af67a9e2e5e.png | PNG | PNG | 512×512 | 512×512 | re-encoded/compressed |
+| — | — | — | — | — | none |
 
 ## Remaining extension mismatches
 
