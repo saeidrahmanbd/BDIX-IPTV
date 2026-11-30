@@ -78,8 +78,9 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         for channel_id, (country, name) in exceptions.items():
             with self.subTest(channel_id=channel_id):
                 rows = [line for line in playlist.splitlines() if line.startswith("#EXTINF:") and f'tvg-id="{channel_id}"' in line]
-                self.assertEqual(len(rows), 1)
-                self.assertIn('group-title="International"', rows[0])
+                primary = [line for line in rows if 'group-title="International"' in line and 'tvg-chno="' in line]
+                self.assertEqual(len(primary), 1)
+                self.assertTrue(all('group-title="Backup"' in line for line in rows if line not in primary))
                 self.assertIsNone(prohibited_channel(
                     {"tvg-id": channel_id, "channel-id": channel_id, "tvg-country": country,
                      "group-title": "International"}, name, iptv_discovery=True
