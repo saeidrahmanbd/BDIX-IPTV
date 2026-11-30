@@ -7,25 +7,13 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-11-30 — `IPTV-Playlist.m3u`
 
-- New channel identities: **35**
+- New channel identities: **0**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **39 / 0**
+- Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **1378**
+- Logo reference changes: **1417**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
-
-Added channel identities (up to 10):
-- Asianet Cinema
-- A-Plus TV
-- Aaj Entertainment
-- Apna Channel
-- ARY Musik
-- Express Entertainment
-- Filmax
-- Filmazia
-- Masala TV
-- Play Entertainment
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-11-30 — `International-Playlist.m3u`
