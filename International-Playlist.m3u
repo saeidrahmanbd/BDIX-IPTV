@@ -3708,6 +3708,8 @@ http://flussonic.linkintel.ru/cinema/index.m3u8
 http://nmk.ioapk.com:5050/4gtv-live069/index.m3u8
 #EXTINF:-1 tvg-id="custom.circle" channel-id="custom.circle" tvg-language="eng" tvg-logo="logos/circle.png" tvg-country="US" group-title="Review" tvg-name="Circle",Circle
 https://circle-roku.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CityChannelHD.in@SD" channel-id="CityChannelHD.in@SD" tvg-country="IN" group-title="Review" tvg-name="City Channel",City Channel
+https://live.skystream.in/live/citytv2924/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenKinoSemya.ru@HD" tvg-language="und" channel-id="CityEdenKinoSemya.ru@HD" tvg-logo="logos/city-eden-kinosemya-7d6b349e5394ffc4c260.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="City Eden KinoSemya [ ]",City Eden KinoSemya [ ]
 https://v2.catcast.tv/content/38128/index.m3u8
 #EXTINF:-1 tvg-id="Clan.es@SD" tvg-language="spa" channel-id="Clan.es@SD" tvg-logo="logos/clan-adcd13d9a5.png" tvg-country="ES" group-title="Review" tvg-name="Clan",Clan
@@ -4016,8 +4018,8 @@ https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8
 #EXTINF:-1 tvg-id="FAN.ru@SD" tvg-language="und" channel-id="FAN.ru@SD" tvg-logo="logos/fan-1080p.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="FAN",FAN
 http://31.148.48.15/Fan/index.m3u8
-#EXTINF:-1 tvg-id="FashionTV.us" channel-id="FashionTV.us" tvg-language="eng" tvg-logo="logos/fashion-tv-aa7f9461cf.png" tvg-country="US" group-title="Review" tvg-name="Fashion TV",Fashion TV
-https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="FashionTV.us" tvg-language="eng" channel-id="FashionTV.us" tvg-logo="logos/fashion-tv-aa7f9461cf.png" tvg-country="US" group-title="Review" tvg-name="Fashion TV",Fashion TV
+http://stream.mcquack.net/287/index.m3u8
 #EXTINF:-1 tvg-id="FashionTV.in@SD" channel-id="FashionTV.in@SD" tvg-language="und" tvg-logo="logos/international/fashiontv-india-576p.png" tvg-country="IN" group-title="Review" tvg-name="FashionTV (India)",FashionTV (India)
 http://163.61.226.31:9981/stream/channelid/448803688?profile=pass
 #EXTINF:-1 tvg-id="FashionTV.ru@SD" channel-id="FashionTV.ru@SD" tvg-language="fra" tvg-logo="logos/fashiontv-russia-73cb96c4010c448b6740.png" tvg-country="RU" group-title="Review" tvg-name="FashionTV (Russia)",FashionTV (Russia)
@@ -4350,10 +4352,10 @@ http://stream.mcquack.net/126/index.m3u8
 http://stream.mcquack.net/445/index.m3u8
 #EXTINF:-1 tvg-id="KinoSat.ru@SD" tvg-language="und" channel-id="KinoSat.ru@SD" tvg-logo="logos/verified-kinosat-576p-1662ddad4c.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="KinoSat",KinoSat
 http://31.148.48.15/Kineko/index.m3u8
-#EXTINF:-1 tvg-id="Kinosemja.ru@SD" channel-id="Kinosemja.ru@SD" tvg-language="rus" tvg-logo="logos/verified-kinosemja-576p-19c5905acc.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="Kinosemja",Kinosemja
-http://stream.mcquack.net/170/index.m3u8
-#EXTINF:-1 tvg-id="Kinouzhas.ru@SD" channel-id="Kinouzhas.ru@SD" tvg-language="rus" tvg-logo="logos/verified-kinouzhas-576p-9428b415cc.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="Kinouzhas",Kinouzhas
-http://stream.mcquack.net/278/index.m3u8
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="Kinosemja.ru@SD" tvg-language="rus" channel-id="Kinosemja.ru@SD" tvg-logo="logos/kinosemja-576p.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="Kinosemja",Kinosemja
+http://s7.merlive.am/Kinosemya/index.m3u8
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="Kinouzhas.ru@SD" tvg-language="und" channel-id="Kinouzhas.ru@SD" tvg-logo="logos/kinouzhas-576p.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="Kinouzhas",Kinouzhas
+http://s7.merlive.am/Kinoujas/index.m3u8
 #EXTINF:-1 tvg-id="Kinowood.ua@SD" channel-id="Kinowood.ua@SD" tvg-language="ukr" tvg-logo="logos/verified-kinowood-1080p-0e8cd8d071.png" tvg-country="UA" tvg-content="Movies" group-title="Review" tvg-name="Kinowood",Kinowood
 http://stream.mcquack.net/446/index.m3u8
 #EXTINF:-1 tvg-id="Klasik.hr@SD" tvg-language="und" channel-id="Klasik.hr@SD" tvg-logo="logos/klasik-b928ced42a84864bc3c6.png" tvg-country="HR" tvg-content="Movies" group-title="Review" tvg-name="Klasik [ ]",Klasik [ ]
@@ -4448,6 +4450,8 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ui
 http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8
 #EXTINF:-1 tvg-id="MakkahTV.sa" channel-id="MakkahTV.sa" tvg-language="ara" tvg-logo="logos/makkah-tv.png" tvg-country="SA" group-title="Review" tvg-name="Makkah TV",Makkah TV
 https://media2.streambrothers.com:1936/8122/8122/chunklist_w1247854077.m3u8
+#EXTINF:-1 tvg-id="MalabarChannelLive.in@SD" channel-id="MalabarChannelLive.in@SD" tvg-country="IN" group-title="Review" tvg-name="Malabar Channel Live",Malabar Channel Live
+http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
 #EXTINF:-1 tvg-id="MalappuramCableVision.in@SD" channel-id="MalappuramCableVision.in@SD" tvg-logo="logos/malappuram-cable-vision-bb4b6da37bd6a3ad422c.png" tvg-country="IN" group-title="Review" tvg-name="Malappuram Cable Vision",Malappuram Cable Vision
 http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8
 #EXTINF:-1 tvg-id="MarinaTV.kw@SD" tvg-language="und" channel-id="MarinaTV.kw@SD" tvg-logo="logos/verified-marina-tv-1080p-6a5c00c3bc.png" tvg-country="KW" tvg-content="Music" group-title="Review" tvg-name="Marina TV",Marina TV
@@ -4624,6 +4628,8 @@ http://212.5.144.156:8080/natgeo/index.m3u8
 http://88.212.15.50/live/test_ngw/playlist.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWild.hu@SD" tvg-language="und" channel-id="NationalGeographicWild.hu@SD" tvg-logo="logos/national-geographic-wild-hungary-82df6a8299.png" tvg-country="HU" group-title="Review" tvg-name="National Geographic Wild (Hungary)",National Geographic Wild (Hungary)
 http://88.212.7.14/live/ngw_hun/index.m3u8
+#EXTINF:-1 tvg-id="Nattuvartha.in@SD" channel-id="Nattuvartha.in@SD" tvg-country="IN" group-title="Review" tvg-name="Nattuvartha",Nattuvartha
+https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@AU" tvg-language="und" channel-id="NatureTime.ca@AU" tvg-logo="logos/naturetime-au-89beb43c58.png" tvg-country="CA" group-title="Review" tvg-name="NatureTime AU",NatureTime AU
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@France" tvg-language="und" channel-id="NatureTime.ca@France" tvg-logo="logos/naturetime-france-89beb43c58ac620765c1.png" tvg-country="FR" group-title="Review" tvg-name="NatureTime France",NatureTime France
@@ -4888,10 +4894,12 @@ http://stream.mcquack.net/421/index.m3u8
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
 #EXTINF:-1 tvg-id="Prime.sy@HD" tvg-language="und" channel-id="Prime.sy@HD" tvg-logo="logos/prime-syria-ed3c2ede1e.png" tvg-country="SY" group-title="Review" tvg-name="Prime (Syria)",Prime (Syria)
 https://cdn.bestream.io/prime/prime.m3u8
+#EXTINF:-1 tvg-id="Primired.ar@HD" channel-id="Primired.ar@HD" tvg-country="AR" tvg-content="Movies" group-title="Review" tvg-name="Primired [ ]",Primired [ ]
+https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="Prokino.ua@SD" tvg-language="und" channel-id="Prokino.ua@SD" tvg-logo="logos/international/prokino-360p.png" tvg-country="UA" tvg-content="Movies" group-title="Review" tvg-name="Prokino",Prokino
 http://dtv.vol.net.ua/ProKino/index.m3u8
-#EXTINF:-1 tvg-id="QTV.in@SD" tvg-language="und" channel-id="QTV.in@SD" tvg-logo="logos/q-tv.png" tvg-country="IN" group-title="Review" tvg-name="Q TV",Q TV
-https://mumt05.tangotv.in/87NeALx2THEQ/index.m3u8
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="QTV.in@SD" channel-id="QTV.in@SD" tvg-logo="logos/q-tv.png" tvg-country="IN" group-title="Review" tvg-name="Q TV",Q TV
+http://163.61.226.31:9981/stream/channelid/359164420?profile=pass
 #EXTINF:-1 tvg-id="QTV3.cn@SD" tvg-language="und" channel-id="QTV3.cn@SD" tvg-logo="logos/verified-qtv-3-f79a28bb4f.png" tvg-country="CN" tvg-content="Movies" group-title="Review" tvg-name="QTV-3",QTV-3
 http://119.166.53.110:85/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 tvg-id="QuieroMusicaenmiIdioma.ar@SD" tvg-language="spa" tvg-logo="logos/quiero-musica-en-mi-idioma-e5a11dc1a5.png" tvg-country="AR" tvg-content="Music" group-title="Review" tvg-name="Quiero Musica en mi Idioma",Quiero Musica en mi Idioma
@@ -5062,8 +5070,8 @@ http://103.185.24.134:3001/SONY-BBC/index.m3u8
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyMovies.br@SD" tvg-language="und" channel-id="SonyMovies.br@SD" tvg-logo="logos/sony-movies-brazil-76e902c6d4.png" tvg-country="BR" tvg-content="Movies" group-title="Review" tvg-name="Sony Movies (Brazil)",Sony Movies (Brazil)
 http://45.177.114.115/SONY_MOVIES/index.m3u8
-#EXTINF:-1 tvg-id="SonyPal.in@SD" channel-id="SonyPal.in@SD" tvg-language="hin" tvg-logo="logos/sony-pal.png" tvg-country="IN" group-title="Review" tvg-name="Sony Pal",Sony Pal
-http://59.103.38.46:8000/play/a0ac/index.m3u8
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="SonyPal.in@SD" channel-id="SonyPal.in@SD" tvg-logo="logos/sony-pal.png" tvg-country="IN" group-title="Review" tvg-name="Sony Pal",Sony Pal
+http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass
 #EXTINF:-1 tvg-id="SonyPix.in@HD" channel-id="SonyPix.in@HD" tvg-language="eng;hin;tam;tel" tvg-logo="logos/sony-pix.png" tvg-country="IN" group-title="Review" tvg-name="Sony Pix",Sony Pix
 http://116.90.120.149:8000/play/a138/index.m3u8
 #EXTINF:-1 tvg-id="SonyYay.in@SD" tvg-language="hin" channel-id="SonyYay.in@SD" tvg-logo="logos/sony-yay.png" tvg-country="IN" group-title="Review" tvg-name="Sony Yay!",Sony Yay!
@@ -5518,30 +5526,8 @@ https://amg01553-blueantmediaasi-zoomoonz-samsungnz-rdufn.amagi.tv/playlist/amg0
 https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="VivaLatino.ua@SD" tvg-language="ukr" tvg-logo="logos/verified-viva-latino-1080p-6de6ba7d8f.png" tvg-country="UA" tvg-content="Music" group-title="Review" tvg-name="¡Viva Latino!",¡Viva Latino!
 http://stream.mcquack.net/285/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="A1.ru@SD" tvg-language="und" channel-id="A1.ru@SD" tvg-logo="logos/a1-576p.png" tvg-country="RU" tvg-content="Music" group-title="Review" tvg-name="A1",A1
-http://s7.merlive.am/Amedia1/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="FONMusic.us" tvg-language="eng" channel-id="FONMusic.us" tvg-logo="logos/fon-music.png" tvg-country="US" tvg-content="Music" group-title="Review" tvg-name="FON Music",FON Music
-http://s7.merlive.am/TNTMusic/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="Kineko.ru@SD" tvg-language="und" channel-id="Kineko.ru@SD" tvg-logo="logos/kineko-1080p.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="Kineko",Kineko
-http://s7.merlive.am/kineko/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="Kinomix.ru@SD" tvg-language="rus" channel-id="Kinomix.ru@SD" tvg-logo="logos/kinomix-6b219cb733.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="Kinomix",Kinomix
-http://s7.merlive.am/Kinomix/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="Kinosemja.ru@SD" tvg-language="rus" channel-id="Kinosemja.ru@SD" tvg-logo="logos/kinosemja-576p.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="Kinosemja",Kinosemja
-http://s7.merlive.am/Kinosemya/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="custom.kinoseriya-ru-movie" tvg-language="rus" channel-id="custom.kinoseriya-ru-movie" tvg-logo="logos/kinoseriya-1080p.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="Kinoseriya",Kinoseriya
-http://s7.merlive.am/Kinoseria/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="Kinouzhas.ru@SD" tvg-language="und" channel-id="Kinouzhas.ru@SD" tvg-logo="logos/kinouzhas-576p.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="Kinouzhas",Kinouzhas
-http://s7.merlive.am/Kinoujas/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="Mezzo.fr@SD" tvg-language="und" channel-id="Mezzo.fr@SD" tvg-logo="logos/mezzo-576p.png" tvg-country="FR" tvg-content="Music" group-title="Review" tvg-name="Mezzo",Mezzo
-http://s7.merlive.am/Mezzo/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="QTV.in@SD" channel-id="QTV.in@SD" tvg-logo="logos/q-tv.png" tvg-country="IN" group-title="Review" tvg-name="Q TV",Q TV
-http://163.61.226.31:9981/stream/channelid/359164420?profile=pass
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="SonyPal.in@SD" channel-id="SonyPal.in@SD" tvg-logo="logos/sony-pal.png" tvg-country="IN" group-title="Review" tvg-name="Sony Pal",Sony Pal
-http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="SonyYay.in@SD" channel-id="SonyYay.in@SD" tvg-logo="logos/sony-yay.png" tvg-country="IN" group-title="Review" tvg-name="Sony Yay!",Sony Yay!
-https://r2.amml.in/sony-yay/live.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="StarCinema.ru@SD" tvg-language="und" channel-id="StarCinema.ru@SD" tvg-logo="logos/international/star-cinema.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="Star Cinema",Star Cinema
-http://s7.merlive.am/starsinema/index.m3u8
+#EXTINF:-1 tvg-id="4FunTV.pl@SD" tvg-name="4 Fun TV (288p) [Not 24/7]" tvg-country="PL" channel-id="4FunTV.pl@SD" group-title="New Channels" tvg-content="Music",4 Fun TV (288p) [Not 24/7]
+https://stream.4fun.tv:8888/hls/4f.m3u8
 #EXTINF:-1 tvg-id="AnmolCinema.in@SD" tvg-language="hin" channel-id="AnmolCinema.in@SD" tvg-logo="logos/anmol-cinema-514724e20ade5c771e1e.png" tvg-country="IN" tvg-content="Movies" group-title="New Channels" tvg-name="Anmol Cinema",Anmol Cinema
 http://103.175.73.12:8080/live/271/271_0.m3u8
 #EXTINF:-1 tvg-id="AnmolCinema2.in@SD" tvg-language="hin" channel-id="AnmolCinema2.in@SD" tvg-logo="logos/anmol-cinema-2-4040d0d662808372795b.png" tvg-country="IN" tvg-content="Movies" group-title="New Channels" tvg-name="Anmol Cinema 2",Anmol Cinema 2
@@ -5580,8 +5566,6 @@ http://antm.dynu.net:14285/rtp/232.84.1.20:8094
 https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CitiChannelOnline.in@SD" channel-id="CitiChannelOnline.in@SD" tvg-logo="logos/citi-channel-online-e6479cf31989ea1e9f53.png" tvg-country="IN" group-title="New Channels" tvg-name="Citi Channel Online",Citi Channel Online
 http://cloud.logichost.in:1935/live/citi/playlist.m3u8
-#EXTINF:-1 tvg-id="CityChannelHD.in@SD" tvg-name="City Channel HD (1080p)" tvg-country="IN" channel-id="CityChannelHD.in@SD" group-title="New Channels",City Channel HD (1080p)
-https://live.skystream.in/live/citytv2924/index.m3u8
 #EXTINF:-1 tvg-id="CityVisionKannur.in@SD" channel-id="CityVisionKannur.in@SD" tvg-logo="logos/city-vision-kannur-9ecc98dce4b989c0f5ad.png" tvg-country="IN" group-title="New Channels" tvg-name="City Vision Kannur",City Vision Kannur
 https://live.skystream.in/live/citykannurcity/index.m3u8
 #EXTINF:-1 tvg-id="DrishyaTV.in@SD" channel-id="DrishyaTV.in@SD" tvg-logo="logos/drishya-tv-77559c4cddec4f3b15ea.png" tvg-country="IN" group-title="New Channels" tvg-name="Drishya TV",Drishya TV
@@ -5608,16 +5592,12 @@ https://live.skystream.in/live/krlatoday/index.m3u8
 http://s7.merlive.am/Kinopremera/index.m3u8
 #EXTINF:-1 tvg-id="Kinosvidanie.ru@SD" tvg-language="und" channel-id="Kinosvidanie.ru@SD" tvg-logo="logos/international/kinosvidanie-576p.png" tvg-country="RU" tvg-content="Movies" group-title="New Channels" tvg-name="Kinosvidanie",Kinosvidanie
 https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="MalabarChannelLive.in@SD" tvg-name="Malabar Channel Live (720p)" tvg-country="IN" channel-id="MalabarChannelLive.in@SD" group-title="New Channels",Malabar Channel Live (720p)
-http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
 #EXTINF:-1 tvg-id="MalabarPlus.in@SD" channel-id="MalabarPlus.in@SD" tvg-logo="logos/malabar-plus-d6e579c29354453addc3.png" tvg-country="IN" group-title="New Channels" tvg-name="Malabar Plus",Malabar Plus
 http://cloud.logichost.in:1935/live/mplus/index.m3u8
 #EXTINF:-1 tvg-id="NVision.in@SD" channel-id="NVision.in@SD" tvg-logo="logos/n-vision-dca55fe8b5825ff1d796.png" tvg-country="IN" group-title="New Channels" tvg-name="N Vision",N Vision
 https://ipcloud.live/nvision/nvisionhd/index.m3u8
 #EXTINF:-1 tvg-id="NasheLubimoeKino.ru@SD" tvg-language="und" channel-id="NasheLubimoeKino.ru@SD" tvg-logo="logos/international/nashe-lubimoe-kino-576p.png" tvg-country="RU" tvg-content="Movies" group-title="New Channels" tvg-name="Nashe Lubimoe Kino",Nashe Lubimoe Kino
 http://s7.merlive.am/lubimoekino/index.m3u8
-#EXTINF:-1 tvg-id="Nattuvartha.in@SD" tvg-name="Nattuvartha (1080p)" tvg-country="IN" channel-id="Nattuvartha.in@SD" group-title="New Channels",Nattuvartha (1080p)
-https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="NetworkPayyanur.in@SD" channel-id="NetworkPayyanur.in@SD" tvg-logo="logos/network-payyanur-667fe08c3f3ac0d03d4f.png" tvg-country="IN" group-title="New Channels" tvg-name="Network Payyanur",Network Payyanur
 https://live.skystream.in/live/networkpayyanur/index.m3u8
 #EXTINF:-1 tvg-id="NewVisionHD.in@SD" channel-id="NewVisionHD.in@SD" tvg-logo="logos/new-vision-e4ea60bbeb3674e20755.png" tvg-country="IN" group-title="New Channels" tvg-name="New Vision",New Vision
@@ -5628,8 +5608,6 @@ https://live.skystream.in/live/newsstar2924/index.m3u8
 https://yuppnimrestreammum.akamaized.net/181224/smil:pravasi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="PeriyarVision.in@SD" channel-id="PeriyarVision.in@SD" tvg-logo="logos/periyar-vision-a12b57416fc2319332e8.png" tvg-country="IN" group-title="New Channels" tvg-name="Periyar Vision",Periyar Vision
 https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
-#EXTINF:-1 tvg-id="Primired.ar@HD" tvg-name="Primired (1080p) [Not 24/7]" tvg-country="AR" channel-id="Primired.ar@HD" group-title="New Channels" tvg-content="Movies",Primired (1080p) [Not 24/7]
-https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="ShotTV.ru@SD" tvg-language="und" channel-id="ShotTV.ru@SD" tvg-logo="logos/international/shot-tv-576p.png" tvg-country="RU" tvg-content="Movies" group-title="New Channels" tvg-name="Shot TV",Shot TV
 http://s7.merlive.am/SHOTTV/index.m3u8
 #EXTINF:-1 tvg-id="SouthVision.in@SD" channel-id="SouthVision.in@SD" tvg-logo="logos/south-vision-c39b6b63a7878132e257.png" tvg-country="IN" group-title="New Channels" tvg-name="South Vision",South Vision
@@ -5724,6 +5702,8 @@ https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 https://wiselp.wiseplayout.com/9XM/HD1080/HD1080.m3u8
 #EXTINF:-1 tvg-id="Andpictures.in@HD" tvg-language="und" channel-id="Andpictures.in@HD" tvg-logo="logos/and-pictures.png" tvg-country="IN" group-title="Backup" tvg-name="&pictures",&pictures
 http://103.135.253.32:8080/PICTURE-HD/index.m3u8
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="A1.ru@SD" tvg-language="und" channel-id="A1.ru@SD" tvg-logo="logos/a1-576p.png" tvg-country="RU" group-title="Backup" tvg-name="A1",A1
+http://s7.merlive.am/Amedia1/index.m3u8
 #EXTINF:-1 tvg-id="AakaashAath.in@SD" tvg-language="ben" channel-id="AakaashAath.in@SD" tvg-logo="logos/aakaash-aath.png" tvg-country="IN" group-title="Backup" tvg-name="Aakaash Aath",Aakaash Aath
 http://tvsen5.aynascope.net/Wm9Lv2RjZGT6/index.m3u8
 #EXTINF:-1 tvg-id="AakaashAath.in@SD" channel-id="AakaashAath.in@SD" tvg-language="ben" tvg-logo="logos/aakaash-aath.png" tvg-country="IN" group-title="Backup" tvg-name="Aakaash Aath",Aakaash Aath
@@ -6128,14 +6108,16 @@ http://stream.mcquack.net/385/index.m3u8
 https://cdn.pishow.tv/ott/live/10002/master.m3u8
 #EXTINF:-1 tvg-id="FaktMarathi.in@SD" tvg-language="mar" channel-id="FaktMarathi.in@SD" tvg-logo="logos/fakt-marathi.png" tvg-country="IN" group-title="Backup" tvg-name="Fakt Marathi",Fakt Marathi
 https://fta.ektv.in/live/188/master.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="FashionTV.us" tvg-language="eng" channel-id="FashionTV.us" tvg-logo="logos/fashion-tv-aa7f9461cf.png" tvg-country="US" group-title="Backup" tvg-name="Fashion TV",Fashion TV
-http://stream.mcquack.net/287/index.m3u8
+#EXTINF:-1 tvg-id="FashionTV.us" channel-id="FashionTV.us" tvg-language="eng" tvg-logo="logos/fashion-tv-aa7f9461cf.png" tvg-country="US" group-title="Backup" tvg-name="Fashion TV",Fashion TV
+https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@HD" tvg-language="und" tvg-logo="logos/filmbox-plus-festival-ad4ed8d509.png" tvg-country="PL" group-title="Backup" tvg-name="FILMBOX+ Festival",FILMBOX+ Festival
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusLoveCrime.pl@Bulgaria" tvg-language="und" channel-id="FILMBOXPlusLoveCrime.pl@Bulgaria" tvg-logo="logos/filmbox-plus-love-and-crime-bulgaria-a83544bb95059ece2b89.png" tvg-country="BG" group-title="Backup" tvg-name="FILMBOX+ Love & Crime Bulgaria",FILMBOX+ Love & Crime Bulgaria
 http://hls127.freeott.top:8080/BG_FilmBox_Stars_HD/video.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusOne.pl@Bulgaria" tvg-language="und" channel-id="FILMBOXPlusOne.pl@Bulgaria" tvg-logo="logos/filmbox-plus-one-bulgaria-98de98aaefe0226a4a96.png" tvg-country="BG" group-title="Backup" tvg-name="FILMBOX+ One Bulgaria",FILMBOX+ One Bulgaria
 http://hls127.freeott.top:8080/BG_Filmbox/video.m3u8
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="FONMusic.us" tvg-language="eng" channel-id="FONMusic.us" tvg-logo="logos/fon-music.png" tvg-country="US" group-title="Backup" tvg-name="FON Music",FON Music
+http://s7.merlive.am/TNTMusic/index.m3u8
 #EXTINF:-1 tvg-id="fusetv.us" tvg-language="eng" channel-id="fusetv.us" tvg-logo="logos/fuse.png" tvg-country="US" group-title="Backup" tvg-name="Fuse",Fuse
 http://fortv.cc:8080/live/yd6H5yb2kK/nrkVd2ex3X/46701.ts
 #EXTINF:-1 tvg-id="GSeriesDrama.bd" channel-id="GSeriesDrama.bd" tvg-language="ben" tvg-logo="logos/g-series-drama.png" tvg-country="BD" group-title="Backup" tvg-name="G Series Drama",G Series Drama
@@ -6248,10 +6230,20 @@ https://cdn.pishow.tv/ott/live/1473/master.m3u8
 https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="KiKA.de@SD" tvg-language="und" tvg-logo="logos/kika-35f698b7a6.png" tvg-country="DE" group-title="Backup" tvg-name="KiKA",KiKA
 https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="Kineko.ru@SD" tvg-language="und" channel-id="Kineko.ru@SD" tvg-logo="logos/kineko-1080p.png" tvg-country="RU" group-title="Backup" tvg-name="Kineko",Kineko
+http://s7.merlive.am/kineko/index.m3u8
 #EXTINF:-1 tvg-id="KinoTV.ru@HD" tvg-language="und" channel-id="KinoTV.ru@HD" tvg-logo="logos/verified-kino-tv-hd-7744ff13ad.png" tvg-country="RU" group-title="Backup" tvg-name="Kino TV",Kino TV
 http://31.148.48.15/Kino_TV_HD/index.m3u8
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="Kinomix.ru@SD" tvg-language="rus" channel-id="Kinomix.ru@SD" tvg-logo="logos/kinomix-6b219cb733.png" tvg-country="RU" group-title="Backup" tvg-name="Kinomix",Kinomix
+http://s7.merlive.am/Kinomix/index.m3u8
 #EXTINF:-1 tvg-id="custom.kinopokaz-ru-movie" tvg-language="rus" channel-id="custom.kinopokaz-ru-movie" tvg-logo="logos/verified-kinopokaz-ad1d4126d2.png" tvg-country="RU" group-title="Backup" tvg-name="Kinopokaz",Kinopokaz
 http://stream.mcquack.net/64/index.m3u8
+#EXTINF:-1 tvg-id="Kinosemja.ru@SD" channel-id="Kinosemja.ru@SD" tvg-language="rus" tvg-logo="logos/verified-kinosemja-576p-19c5905acc.png" tvg-country="RU" group-title="Backup" tvg-name="Kinosemja",Kinosemja
+http://stream.mcquack.net/170/index.m3u8
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="custom.kinoseriya-ru-movie" tvg-language="rus" channel-id="custom.kinoseriya-ru-movie" tvg-logo="logos/kinoseriya-1080p.png" tvg-country="RU" group-title="Backup" tvg-name="Kinoseriya",Kinoseriya
+http://s7.merlive.am/Kinoseria/index.m3u8
+#EXTINF:-1 tvg-id="Kinouzhas.ru@SD" channel-id="Kinouzhas.ru@SD" tvg-language="rus" tvg-logo="logos/verified-kinouzhas-576p-9428b415cc.png" tvg-country="RU" group-title="Backup" tvg-name="Kinouzhas",Kinouzhas
+http://stream.mcquack.net/278/index.m3u8
 #EXTINF:-1 tvg-id="KTVBangla.in@SD" tvg-language="und" tvg-logo="logos/ktv-bangla.png" tvg-country="IN" group-title="Backup" tvg-name="KTV Bangla",KTV Bangla
 https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8
 #EXTINF:-1 tvg-id="custom.la-kalle-co-music" tvg-language="spa" channel-id="custom.la-kalle-co-music" tvg-logo="logos/verified-la-kalle-1080p-f69c4ca5ea.png" tvg-country="CO" group-title="Backup" tvg-name="La Kalle",La Kalle
@@ -6324,6 +6316,8 @@ https://iptvlive.ahmed-bd-org.workers.dev/me-tv-2/index.m3u8
 https://iptvlive.ahmed-bd-org.workers.dev/me-tv-3/index.m3u8
 #EXTINF:-1 tvg-id="MeiAhMovieChannel.hk" channel-id="MeiAhMovieChannel.hk" tvg-language="zho" tvg-logo="logos/mei-ah-movie-channel.png" tvg-country="HK" group-title="Backup" tvg-name="Mei Ah Movie Channel",Mei Ah Movie Channel
 http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="Mezzo.fr@SD" tvg-language="und" channel-id="Mezzo.fr@SD" tvg-logo="logos/mezzo-576p.png" tvg-country="FR" group-title="Backup" tvg-name="Mezzo",Mezzo
+http://s7.merlive.am/Mezzo/index.m3u8
 #EXTINF:-1 tvg-id="MHOneDilSe.in@SD" channel-id="MHOneDilSe.in@SD" tvg-language="hin" tvg-logo="logos/mh-one-dil-se.png" tvg-country="IN" group-title="Backup" tvg-name="MH One Dil Se",MH One Dil Se
 https://mumt01.tangotv.in/O5aw8Zn3MHONEDILSE/index.m3u8
 #EXTINF:-1 tvg-id="MHOneMovies.in@SD" tvg-language="hin" tvg-logo="logos/mh-one-movies.png" tvg-country="IN" group-title="Backup" tvg-name="MH One Movies",MH One Movies
@@ -6476,6 +6470,8 @@ https://fta.ektv.in/live/240/master.m3u8
 https://legitpro.co.in/punjabihits/punjabihits/index.m3u8
 #EXTINF:-1 tvg-id="PunjabiShorts.in@SD" tvg-language="und" channel-id="PunjabiShorts.in@SD" tvg-logo="logos/punjabi-shorts.png" tvg-country="IN" group-title="Backup" tvg-name="Punjabi Shorts",Punjabi Shorts
 https://gtc.ottlive.co.in/punjabshort/index.m3u8
+#EXTINF:-1 tvg-id="QTV.in@SD" tvg-language="und" channel-id="QTV.in@SD" tvg-logo="logos/q-tv.png" tvg-country="IN" group-title="Backup" tvg-name="Q TV",Q TV
+https://mumt05.tangotv.in/87NeALx2THEQ/index.m3u8
 #EXTINF:-1 tvg-id="QTV.in@SD" tvg-language="und" tvg-logo="logos/q-tv.png" tvg-country="IN" group-title="Backup" tvg-name="Q TV",Q TV
 https://samitaorigin.tangotv.in/THEQ/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="QelloConcertsbyStingray.ca@SD" channel-id="QelloConcertsbyStingray.ca@SD" tvg-language="eng" tvg-logo="logos/qello-concerts-by-stingray.png" tvg-country="CA" group-title="Backup" tvg-name="Qello Concerts by Stingray",Qello Concerts by Stingray
@@ -6610,8 +6606,12 @@ https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 http://45.162.64.114/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-language="und" channel-id="SonyMoviesLatinAmerica.us@SD" tvg-logo="logos/sony-movies-latin-america-576p-bf6439568c.png" tvg-country="US" group-title="Backup" tvg-name="Sony Movies Latin America",Sony Movies Latin America
 http://38.252.238.18:8000/play/a01e/index.m3u8
+#EXTINF:-1 tvg-id="SonyPal.in@SD" channel-id="SonyPal.in@SD" tvg-language="hin" tvg-logo="logos/sony-pal.png" tvg-country="IN" group-title="Backup" tvg-name="Sony Pal",Sony Pal
+http://59.103.38.46:8000/play/a0ac/index.m3u8
 #EXTINF:-1 tvg-id="SonyWah.in@SD" tvg-language="hin" channel-id="SonyWah.in@SD" tvg-logo="logos/sony-wah.png" tvg-country="IN" group-title="Backup" tvg-name="Sony Wah",Sony Wah
 http://163.61.226.31:9981/stream/channelid/1743466790?profile=pass
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="SonyYay.in@SD" channel-id="SonyYay.in@SD" tvg-logo="logos/sony-yay.png" tvg-country="IN" group-title="Backup" tvg-name="Sony Yay!",Sony Yay!
+https://r2.amml.in/sony-yay/live.m3u8
 #EXTINF:-1 tvg-id="SouthStation.in" channel-id="SouthStation.in" tvg-language="hin" tvg-logo="logos/south-station.png" tvg-country="IN" group-title="Backup" tvg-name="South Station",South Station
 https://jmp2.uk/stvp-IN3800008CX
 #EXTINF:-1 tvg-id="SportsGrid.us@SD" tvg-language="und" tvg-logo="logos/sportsgrid-bb9303e31f.png" tvg-country="US" group-title="Backup" tvg-name="SportsGrid",SportsGrid
@@ -6620,6 +6620,8 @@ https://sportsgrid-tribal.amagi.tv/playlist.m3u8
 https://srktv.net/srktvhls/cdnlive_srktv.m3u8
 #EXTINF:-1 tvg-id="StarCinema.ru@SD" tvg-language="und" channel-id="StarCinema.ru@SD" tvg-logo="logos/star-cinema-5a96e69773.png" tvg-country="RU" group-title="Backup" tvg-name="Star Cinema",Star Cinema
 http://s1.merlive.am/starsinema/index.m3u8
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="StarCinema.ru@SD" tvg-language="und" channel-id="StarCinema.ru@SD" tvg-logo="logos/international/star-cinema.png" tvg-country="RU" group-title="Backup" tvg-name="Star Cinema",Star Cinema
+http://s7.merlive.am/starsinema/index.m3u8
 #EXTINF:-1 tvg-id="StarGold.in@HD" tvg-language="und" channel-id="StarGold.in@HD" tvg-logo="logos/verified-star-gold-hd-1080p-f2178a885b.png" tvg-country="IN" group-title="Backup" tvg-name="Star Gold",Star Gold
 http://103.135.253.32:8080/STAR-GOLD-HD/index.m3u8
 #EXTINF:-1 tvg-id="Star.Jalsha.in" tvg-language="ben" channel-id="Star.Jalsha.in" tvg-logo="logos/star-jalsha.png" tvg-country="IN" group-title="Backup" tvg-name="Star Jalsha",Star Jalsha
