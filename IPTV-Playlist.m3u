@@ -1609,7 +1609,7 @@ https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 https://amg00585-amg00585c13-sportstribal-emea-5522.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-escapetv-sportstribalemea/playlist.m3u8
 #EXTINF:-1 tvg-id="Getfactual.us" tvg-name="Get Factual" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/get-factual.png" tvg-chno="506" channel-id="Getfactual.us" tvg-country="US" tvg-language="eng" group-title="Documentary & Wildlife",Get Factual
 https://d1nhni5l2n8hjt.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rzh07me7cf8x7/gf.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-id="custom.highwaythruhell" tvg-name="Highway Thru Hell" tvg-chno="1120" channel-id="custom.highwaythruhell" tvg-language="eng" group-title="Documentary & Wildlife",Highway Thru Hell
+#EXTINF:-1 tvg-id="custom.highwaythruhell" tvg-name="Highway Thru Hell" tvg-chno="1120" channel-id="custom.highwaythruhell" tvg-language="eng" group-title="Documentary & Wildlife",Highway Thru Hell
 https://amg00627-amg00627c15-rakuten-uk-4803.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.historywarfarenow" tvg-name="History & Warfare Now" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/history-warfare-now.png" tvg-chno="507" channel-id="custom.historywarfarenow" tvg-country="US" tvg-language="eng" group-title="Documentary & Wildlife",History & Warfare Now
 https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8
@@ -2407,7 +2407,7 @@ https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/a
 https://livetr.teleromagna.it/mia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TraceSportStars.fr@HD" tvg-name="Trace Sport Stars" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-sport.png" tvg-chno="696" channel-id="TraceSportStars.fr@HD" tvg-country="FR" tvg-language="eng" group-title="Sports",Trace Sport Stars
 https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-country="US" tvg-id="custom.tudn" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tudn-ef81b44e4bdc20615179.png" tvg-chno="807" channel-id="custom.tudn" tvg-language="spa" group-title="Sports",TUDN
+#EXTINF:-1 tvg-id="custom.tudn" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tudn-ef81b44e4bdc20615179.png" tvg-chno="807" channel-id="custom.tudn" tvg-language="spa" group-title="Sports",TUDN
 http://45.171.64.30:2000/play/a08j/index.m3u8
 #EXTINF:-1 tvg-id="custom.tudnmx" tvg-name="TUDN MX" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tudn-mx-ef81b44e4bdc20615179.png" tvg-chno="809" channel-id="custom.tudnmx" tvg-country="MX" tvg-language="spa" group-title="Sports",TUDN MX
 https://linear-357.frequency.stream/dist/vizio/357/hls/master/playlist.m3u8
@@ -3065,7 +3065,7 @@ https://cdn.ottlive.co.in/gtcpunjabi/index.m3u8
 https://tvsen3.aynaott.com/u3NjUrny/index.m3u8
 #EXTINF:-1 tvg-id="custom.hbo2" tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" channel-id="custom.hbo2" tvg-country="US" tvg-language="eng" group-title="Backup" tvg-chno="435",HBO 2
 http://45.228.234.30:16000/play/a009/index.m3u8
-#EXTINF:-1 tvg-country="CA" tvg-id="custom.highwaythruhell" tvg-name="Highway Thru Hell" channel-id="custom.highwaythruhell" tvg-language="eng" group-title="Backup" tvg-chno="1120",Highway Thru Hell
+#EXTINF:-1 tvg-id="custom.highwaythruhell" tvg-name="Highway Thru Hell" channel-id="custom.highwaythruhell" tvg-language="eng" group-title="Backup" tvg-chno="1120",Highway Thru Hell
 https://duplpbng64yvf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zep04k6ngk3x6/HighwayThruHell.m3u8
 #EXTINF:-1 tvg-id="HindiHits.in" tvg-name="Hindi Hits" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hindi-hits.png" channel-id="HindiHits.in" tvg-country="IN" tvg-language="hin" group-title="Backup" tvg-chno="186",Hindi Hits
 https://mumt01.tangotv.in/O5aw8Zn3HINDIHITS/index.m3u8
@@ -3657,7 +3657,7 @@ https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 https://tracesportstars-klowdtv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TraceUrban.fr@HD" tvg-name="Trace Urban" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-urban.png" channel-id="TraceUrban.fr@HD" tvg-country="FR" tvg-language="eng;fra;por" group-title="Backup" tvg-chno="476",Trace Urban
 http://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-country="US" tvg-id="custom.tudn" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tudn-ef81b44e4bdc20615179.png" channel-id="custom.tudn" tvg-language="spa" group-title="Backup" tvg-chno="807",TUDN
+#EXTINF:-1 tvg-id="custom.tudn" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tudn-ef81b44e4bdc20615179.png" channel-id="custom.tudn" tvg-language="spa" group-title="Backup" tvg-chno="807",TUDN
 http://177.10.184.60:8002/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="TurkmenistanSport.tm@SD" tvg-name="Türkmenistan Sport" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/turkmenistan-sport-714745951c.png" channel-id="TurkmenistanSport.tm@SD" tvg-country="TM" tvg-language="tuk" group-title="Backup" tvg-chno="697",Türkmenistan Sport
 http://217.174.225.146/legacyhls/ch004_720/index.m3u8
