@@ -1191,7 +1191,7 @@ http://41.205.93.154/HALLMARK/index.m3u8
 http://45.228.234.30:16000/play/a008/index.m3u8
 #EXTINF:-1 tvg-id="custom.hbo2" tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" tvg-chno="435" channel-id="custom.hbo2" tvg-country="US" tvg-language="und" group-title="International",HBO 2
 http://190.108.91.206:9050/play/a035/index.m3u8
-#EXTINF:-1 tvg-id="custom.hbosur2" tvg-name="HBO Sur ²" channel-id="custom.hbosur2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo.png" tvg-chno="1018" tvg-language="spa" group-title="International",HBO Sur ²
+#EXTINF:-1 tvg-id="custom.hbosur2" tvg-name="HBO Sur ²" channel-id="custom.hbosur2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo.png" tvg-chno="1018" tvg-language="spa" tvg-country="US" group-title="International",HBO Sur ²
 http://45.188.229.33:8000/play/a12r/index.m3u8
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us" tvg-name="HBO+ Latin America" channel-id="HBOPlusLatinAmerica.us" tvg-country="US" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-latin-america-e891377a8e.png" tvg-chno="1019" tvg-language="und" group-title="International",HBO+ Latin America
 http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8
@@ -1457,7 +1457,7 @@ https://live.kingdom-tv.com:3545/stream/play.m3u8
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9db01cea-0af6-4382-b2c6-e23525f6640d/manifest.m3u8
 #EXTINF:-1 tvg-id="TequilaMusicTV.ro@SD" tvg-name="Tequila Music TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tequila-music-tv-f31787c376.png" tvg-chno="874" channel-id="TequilaMusicTV.ro@SD" tvg-country="RO" tvg-language="ron" group-title="International",Tequila Music TV
 https://stream.tequilamusic.net/hls/tequila_tv.m3u8
-#EXTINF:-1 tvg-id="TheGrahamNortonShow.intl" tvg-name="The Graham Norton Show" channel-id="TheGrahamNortonShow.intl" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/the-graham-norton-show-d8e28cde5a5fc8f7f370.png" tvg-chno="1092" tvg-language="und" group-title="International",The Graham Norton Show
+#EXTINF:-1 tvg-id="TheGrahamNortonShow.intl" tvg-name="The Graham Norton Show" channel-id="TheGrahamNortonShow.intl" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/the-graham-norton-show-d8e28cde5a5fc8f7f370.png" tvg-chno="1092" tvg-language="und" tvg-country="UK" group-title="International",The Graham Norton Show
 https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TippingPoint.uk" tvg-name="Tipping Point" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tipping-point.png" tvg-chno="875" channel-id="TippingPoint.uk" tvg-country="GB" tvg-language="eng" group-title="International",Tipping Point
 https://d3qecywadovut1.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mzbml32mpwf83/TippingPointPoweredbyBanijay_GB.m3u8
