@@ -117,3 +117,8 @@ Other exact source leads:
 - No stream URLs, channel IDs, channel numbers, or group ordering changed.
 - All new logo assignments point to files already present in `logos/`.
 - No remote image URL was inserted for the YuppTV/Samsung/Jio candidates.
+
+
+### TV Guide API live coverage refresh
+
+As of 2026-11-30, the provider's country pages report 2 Bangladesh channels (3 with a schedule today) and 20 Pakistan channels (27 with a schedule today). The XMLTV export is paid, and the terms prohibit republishing the data as a public feed. This remains a research-only source, not a valid source for this repository's published XMLTV.
