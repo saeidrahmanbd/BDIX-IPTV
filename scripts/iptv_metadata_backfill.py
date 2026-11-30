@@ -79,6 +79,16 @@ LANGUAGE_OVERRIDES = {
 # Verified channel-specific language corrections override inconsistent upstream
 # feed metadata for these exact channel identities.
 FORCED_LANGUAGE_OVERRIDES = {
+    # Exact channel-feed language identities verified against YuppTV/Samsung/official broadcaster records.
+    "colourblind.intl": ("eng",),
+    "bestthrillertv.intl": ("eng",),
+    "love2hatetv.intl": ("eng",),
+    "outervisiontv.intl": ("eng",),
+    "scifiworld.intl": ("eng",),
+    "chrono.intl": ("eng",),
+    "urbanaction.us": ("eng",),
+    "rictoday.de@hd": ("eng",),
+    "gbaj400045p5": ("eng",),
     # Source-backed corrections for remaining exact channel identities.
     "sl1.intl": ("fas",),
     "metv": ("fas",),
@@ -136,6 +146,9 @@ FORCED_LANGUAGE_OVERRIDES = {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": ("eng",),
 }
 FORCED_COUNTRY_OVERRIDES = {
+    # Exact Samsung TV Plus UK channel feed identities.
+    "gbaj400045p5": "GB",
+    "wipeout xtra powered by banijay": "GB",
     # Exact channel origin/market corrections from broadcaster and channel records.
     "sl1.intl": "IR",
     "metv": "US",
