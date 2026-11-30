@@ -57,6 +57,7 @@ LOCAL_LOGO_FILES = {
     "World Poker Tour": "world-poker-tour.png",
     "DSports 1": "dsports.png",
     "RugbyPass TV": "rugby-pass-tv-int.png",
+    "Hadi TV Dua": "hadi-tv-1-38c0fcb267a0bae57a0e.png",
 }
 
 # Exact channel/region matches from the public tv-logo/tv-logos collection.
