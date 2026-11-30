@@ -79,6 +79,14 @@ LANGUAGE_OVERRIDES = {
 # Verified channel-specific language corrections override inconsistent upstream
 # feed metadata for these exact channel identities.
 FORCED_LANGUAGE_OVERRIDES = {
+    # Exact YuppTV stream UUIDs are explicitly marked ENG in the provider playlist; RiC.today is the official English-learning feed.
+    "colourblind.intl": ("eng",),
+    "love2hatetv.intl": ("eng",),
+    "outervisiontv.intl": ("eng",),
+    "scifiworld.intl": ("eng",),
+    "urbanaction.us": ("eng",),
+    "chrono.intl": ("eng",),
+    "rictoday.de@hd": ("eng",),
     # Verified channel identity: FX2 is the Iranian Persian-language feed.
     "fx2": ("fas",),
     # Source-backed corrections for remaining exact channel identities.
