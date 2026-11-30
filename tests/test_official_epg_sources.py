@@ -9,6 +9,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from official_epg_sources import (
     RTV_LIVE_SOURCE,
+    ARY_DIGITAL_SOURCE, ARY_DIGITAL_CHANNEL_ID,
+    _parse_ary_weekly_events, fetch_ary_digital_programmes,
     _RtvArticleLinkParser,
     _parse_rtv_daily_programmes,
     _parse_rtv_live_programmes,
@@ -166,6 +168,80 @@ class RtvDailyScheduleParsingTests(unittest.TestCase):
         self.assertIn("‘সকালের সংবাদ’", titles)
         self.assertIn("‘রাতের সংবাদ’", titles)
         self.assertTrue(all(not title.startswith("ে") for title in titles))
+
+
+class AryDigitalScheduleParsingTests(unittest.TestCase):
+    def sample_html(self):
+        days = {
+            "Monday": [
+                ("9:00 AM", "11:30 AM", "Good Morning Pakistan"),
+                ("7:00 PM", "8:00 PM", "Mera Ghar"),
+                ("8:00 PM", "9:00 PM", "Rutba"),
+                ("9:00 PM", "10:00 PM", "Lagan Lagi"),
+            ],
+            "Tuesday": [
+                ("9:00 AM", "11:30 AM", "Good Morning Pakistan"),
+                ("7:00 PM", "8:00 PM", "Mera Ghar"),
+            ],
+            "Wednesday": [
+                ("9:00 AM", "11:30 AM", "Good Morning Pakistan"),
+                ("8:00 PM", "9:00 PM", "Hey Fam"),
+            ],
+            "Thursday": [
+                ("9:00 AM", "11:30 AM", "Good Morning Pakistan"),
+                ("8:00 PM", "9:00 PM", "Hey Fam"),
+            ],
+            "Friday": [
+                ("9:00 AM", "11:30 AM", "Good Morning Pakistan"),
+                ("8:00 PM", "9:00 PM", "Dar-E-Nijaat"),
+            ],
+            "Saturday": [
+                ("11:00 AM", "11:30 AM", "Sitaron Ki Baat Humayun Ke Saath"),
+                ("6:30 PM", "7:00 PM", "Bulbulay"),
+            ],
+            "Sunday": [
+                ("10:00 AM", "10:30 AM", "Sitaron Ki Baat Humayun Ke Saath"),
+                ("8:00 PM", "9:30 PM", "Jeeto Pakistan"),
+            ],
+        }
+        chunks = []
+        for day, shows in days.items():
+            chunks.append(f"<h2>{day} {len(shows)} shows</h2>")
+            for start, stop, title in shows:
+                chunks.append(
+                    f"<div class='card'><span>{start}</span><span>{stop}</span>"
+                    f"<h3>{title}</h3><p>{start} – {stop}</p><a>View Details</a></div>"
+                )
+        return "".join(chunks)
+
+    def test_exact_repeated_start_end_cards_are_parsed(self):
+        events = _parse_ary_weekly_events(self.sample_html())
+        self.assertGreaterEqual(len(events), 12)
+        monday = [item for item in events if item["weekday"] == 0]
+        self.assertIn("Good Morning Pakistan", [item["title"] for item in monday])
+        self.assertIn((9 * 60, 11 * 60 + 30), [
+            (item["start_minutes"], item["end_minutes"]) for item in monday
+        ])
+
+    def test_weekly_slots_expand_in_pakistan_timezone(self):
+        from unittest.mock import patch
+        from io import BytesIO
+
+        now = datetime(2026, 11, 30, 0, 0, tzinfo=timezone.utc)
+        with patch("official_epg_sources.urllib.request.urlopen", return_value=BytesIO(self.sample_html().encode("utf-8"))):
+            programmes = fetch_ary_digital_programmes(now)
+        self.assertGreaterEqual(len(programmes), 10)
+        first = next(item for item in programmes if item["title"] == "Good Morning Pakistan")
+        self.assertEqual(first["channel_id"], ARY_DIGITAL_CHANNEL_ID)
+        self.assertEqual(first["start_dt"], datetime(2026, 11, 30, 4, 0, tzinfo=timezone.utc))
+        self.assertEqual(first["stop_dt"], datetime(2026, 11, 30, 6, 30, tzinfo=timezone.utc))
+        self.assertEqual(ARY_DIGITAL_SOURCE, "https://arydigital.tv/schedule/")
+
+    def test_unlabelled_or_non_repeated_time_cards_are_not_guessed(self):
+        html = "<h2>Monday 1 shows</h2><div>9:00 AM 11:30 AM Show Name</div>"
+        with self.assertRaises(RuntimeError):
+            _parse_ary_weekly_events(html)
+
 
 
 if __name__ == "__main__":
