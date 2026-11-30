@@ -2564,7 +2564,7 @@ https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
 #EXTINF:-1 tvg-id="amgtv.us" group-title="International",AMG TV
 https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/chunklist.m3u8
-#EXTINF:-1 tvg-id="NOST.us" group-title="New Channels",NOST
+#EXTINF:-1 tvg-id="NOST.us" group-title="International",NOST
 https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="AceTV.us" group-title="International",Ace TV
 https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8
@@ -2572,7 +2572,7 @@ https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8
 https://spf-onetv-9i4j.cfbanana.workers.dev/?url=https%3A%2F%2Fca-rt.onetv.app%2FAVAFamily%2Findex-0.m3u8
 #EXTINF:-1 tvg-id="247BoxTV.ir" group-title="International",247 Box TV
 https://hls.247box.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="SL1.intl" group-title="New Channels",SL1
+#EXTINF:-1 tvg-id="SL1.intl" group-title="International",SL1
 https://slonehls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="GoldenPremier2.mx" group-title="International",Golden Premier 2
 http://200.57.28.141:8540/play/a0lo
@@ -2618,13 +2618,13 @@ https://hls.autopo.st/hls/britasiatv/index.m3u8
 http://a-edge.bliscdn.com/VisionPunjabHD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="APlus.pk" group-title="Pakistani",A Plus
 https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8
-#EXTINF:-1 tvg-id="EawazTV.ca@SD" group-title="New Channels",Eawaz TV
+#EXTINF:-1 tvg-id="EawazTV.ca@SD" group-title="International",Eawaz TV
 https://streamer12.vdn.dstreamone.net/saazoawaz/saazoawaz/playlist.m3u8
 #EXTINF:-1 tvg-id="SpaceSeries.intl" group-title="International",Space Series
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/18d329ef-d478-413c-b68f-c123494ac434/manifest.m3u8
 #EXTINF:-1 tvg-id="AfroLandTV.us" group-title="International",AfroLandTV
 https://alt-al.otteravision.com/alt/al/al.m3u8
-#EXTINF:-1 tvg-id="Canal33Madrid.es@SD" group-title="New Channels",Canal 33 Madrid
+#EXTINF:-1 tvg-id="Canal33Madrid.es@SD" group-title="International",Canal 33 Madrid
 https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
 #EXTINF:-1 tvg-id="CapeTownTV.za@SD" group-title="International",Cape Town TV
 https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8
@@ -2664,11 +2664,9 @@ https://engbrics.mediacdn.ru/cdn/brics/english/playlist.m3u8
 https://protokolldns.xyz/johaniterweb44547dsd/index.m3u8
 #EXTINF:-1 tvg-id="UnchainedTV.intl" group-title="International",Unchained TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e6fe3169-15ec-4f33-b16c-c9fc37853d61/manifest.m3u8
-#EXTINF:-1 tvg-id="XXTreme Jobs Hindi" group-title="New Channels",XXTreme Jobs Hindi
+#EXTINF:-1 tvg-id="XXTreme Jobs Hindi" group-title="Documentary & Wildlife",XXTreme Jobs Hindi
 https://cc-zko1curyce7jh.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zko1curyce7jh/IQJW/WBD/XXtremeJobs_IN/XXtremeJobs_IN.m3u8
-#EXTINF:-1 tvg-id="FGNChannel.in" group-title="New Channels",FGN Channel
-http://103.175.73.12:8080/live/856/856_0.m3u8
-#EXTINF:-1 tvg-id="TehzeebTV.in" group-title="New Channels",Tehzeeb TV
+#EXTINF:-1 tvg-id="TehzeebTV.in" group-title="Religious",Tehzeeb TV
 https://cdn.pishow.tv/ott/live/239/master.m3u8
 #EXTINF:-1 tvg-id="iPlusTV.in" group-title="Religious",iPlus TV
 https://5dd3981940faa.streamlock.net/iplustv/iplustv/chunklist_w1445132565.m3u8
