@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-11-30T13:26:13+00:00**
+Generated: **2026-11-30T14:02:43+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **4e54170bbb425fb480ef8df6e4b2295196e1a7a3ba417b205d5be0ad4bc1b75a**
+- IPTV-Playlist.m3u SHA-256: **22824456c59b346f075a0a819dc88edfce5cd911a8915abfdb26b194a8b1d445**
 - International-Playlist.m3u SHA-256: **c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **155**
 - Exact-byte duplicate asset clusters: **777**
-- Playlist references whose asset stem differs from the normalized channel name: **1854**
+- Playlist references whose asset stem differs from the normalized channel name: **1856**
 - Unreferenced image assets immediately inside logos/: **963** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -1155,6 +1155,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | aur LIFE | aurlife.png | Pakistani |
 | IPTV-Playlist.m3u | Falak TV | falak-tv.png | Pakistani |
 | IPTV-Playlist.m3u | Green Entertainment | greenentertainment.png | Pakistani |
+| IPTV-Playlist.m3u | Hum Sitarey | hum-sitaray.png | Pakistani |
 | IPTV-Playlist.m3u | Hum TV | hum-tv.png | Pakistani |
 | IPTV-Playlist.m3u | Jalwa TV | jalwa-tv.png | Pakistani |
 | IPTV-Playlist.m3u | KTN TV | ktn-tv-811221a8174dfa2fb737.png | Pakistani |
@@ -1351,6 +1352,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Safeer TV | safeer-tv-815e5f4a5adbf5a281a5.png | Religious |
 | IPTV-Playlist.m3u | Takbeer TV UK | takbeer-tv-uk-4f036ac57fbe44b152f2.png | Religious |
 | IPTV-Playlist.m3u | TV One UK | tv-one-uk.png | Religious |
+| IPTV-Playlist.m3u | Velayat TV | velayat-tv-034bd57f211fa6933b92.png | Religious |
 | IPTV-Playlist.m3u | Zainabia Channel | zainabia-channel.png | Religious |
 | IPTV-Playlist.m3u | 2TV Sport | 2tv-1080p.png | Sports |
 | IPTV-Playlist.m3u | ACE TV Sports | ace-tv-4e1e9439edac46b8673d.png | Sports |

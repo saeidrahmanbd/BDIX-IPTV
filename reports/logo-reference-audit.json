@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5462,
-  "all_explicitly_referenced_logo_files": 2768,
-  "runtime_referenced_logo_files": 2766,
-  "playlist_referenced_logo_files": 2723,
+  "logo_image_files": 5463,
+  "all_explicitly_referenced_logo_files": 2769,
+  "runtime_referenced_logo_files": 2767,
+  "playlist_referenced_logo_files": 2724,
   "apparently_unreferenced_by_any_text_file": 2694,
   "apparently_unreferenced_by_runtime_sources": 2696,
   "missing_explicit_logo_targets": [
@@ -40,6 +40,7 @@
     "logos/PersianaTravel.fr.png",
     "logos/R13IIV.png",
     "logos/Sony_Sports_Ten_3_Hindi_HD.png",
+    "logos/VelayatTV.ir.png",
     "logos/a-sports-5485adff.png",
     "logos/a.png",
     "logos/a/74/animal-planet.png",
@@ -1046,6 +1047,11 @@
     ],
     "logos/Sony_Sports_Ten_3_Hindi_HD.png": [
       "scripts/repair_playlist_logos.py"
+    ],
+    "logos/VelayatTV.ir.png": [
+      "reports/logo-source-registry.json",
+      "scripts/logo_source_catalog.py",
+      "tests/test_logo_repair_source_hints.py"
     ],
     "logos/a-sports-5485adff.png": [
       "tests/test_playlist_metadata_repairs.py"
@@ -3832,6 +3838,7 @@
     "logos/PersianaTravel.fr.png",
     "logos/R13IIV.png",
     "logos/Sony_Sports_Ten_3_Hindi_HD.png",
+    "logos/VelayatTV.ir.png",
     "logos/a/74/animal-planet.png",
     "logos/a2i-music-b2b7a2a426.jpg",
     "logos/acc-network-4c5b7a69bb.png",
@@ -21915,6 +21922,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/velayat-tv-034bd57f211fa6933b92.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/vendhar-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -34881,6 +34892,10 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/velayat-tv-034bd57f211fa6933b92.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/vendhar-tv.png": [
       "IPTV-Playlist.m3u",

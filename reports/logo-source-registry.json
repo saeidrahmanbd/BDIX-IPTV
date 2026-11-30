@@ -9228,5 +9228,10 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/Pg7K7eV.png",
     "notes": "IPTV-org MaturTV.ru channel record; the playlist uses the channel's Cyrillic name Source attribution only; original Matur TV logo rights remain with the broadcaster Source page: https://iptv-org.github.io/channels/ru/MaturTV"
+  },
+  "IPTV-Playlist.m3u|VelayatTV.ir|Velayat TV|logos/velayat-tv-034bd57f211fa6933b92.png": {
+    "status": "third_party_verified",
+    "source_url": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/VelayatTV.ir.png",
+    "notes": "Exact VelayatTV.ir logo reference in the public iptv-iran playlist; channel identity cross-checked against Velayat TV Network's official website Third-party source attribution only; original Velayat TV trademark and copyright rights remain with the broadcaster; no separate copyright licence asserted Source page: https://github.com/shayanline/iptv-iran/blob/main/playlists/iran.m3u"
   }
 }
