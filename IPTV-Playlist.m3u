@@ -2646,7 +2646,7 @@ http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 https://5ed325193d4e1.streamlock.net:444/LiveTV/KTVHD/chunklist.m3u8
 #EXTINF:-1 tvg-id="Love2HateTV.intl" group-title="International",Love 2 Hate TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f3f3fb6-cec9-4a29-bc6c-90685947766e/manifest.m3u8
-#EXTINF:-1 tvg-id="NOST.us@SD" group-title="New Channels",NosTV Bonaire 2
+#EXTINF:-1 tvg-id="NOST.us@SD" group-title="International",NosTV Bonaire 2
 https://stream2.nostvbonaire.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="PositivTV.intl" group-title="International",Positiv TV
 https://livecdn.use1-0004.jwplive.com/live/sites/fGLyccP5/media/FoWynVnP/live.isml/.m3u8
