@@ -255,9 +255,11 @@ def consolidate_international_country_groups(playlist_path):
     index = next((i + 1 for i, line in enumerate(preamble) if line.startswith("#EXTM3U")), 0)
     attribution = [
         "#=================================",
+        "# Playlist Name: International-Playlist",
         "# Developed by: SAEID RAHMAN",
         "# Facebook: https://www.facebook.com/saeid.rahman.sr",
         "# Email: saeidrahman.mkt@gmail.com",
+        f"# Last Updated: {datetime.now(BD_TZ).strftime('%d-%m-%Y')} (BD Time)",
         "#=================================",
     ]
     if preamble[index:index + len(attribution)] == attribution:
