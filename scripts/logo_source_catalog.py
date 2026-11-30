@@ -144,6 +144,9 @@ DIRECT_PAGE_HINTS = {
     "Mei Alai TV": ("https://www.meialai.in/", False),
     "NKR TV Kannada": ("https://www.nkrtv.in/", False),
     "Tamilan TV": ("https://tamilantelevision.com/", False),
+    "BBC Top Gear": ("https://www.topgear.com/", False),
+    "BBC Top Gear Finland": ("https://www.topgear.com/", False),
+    "Hot Ones": ("https://hotones.com/", False),
 }
 
 
