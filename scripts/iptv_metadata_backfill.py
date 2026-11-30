@@ -79,6 +79,8 @@ LANGUAGE_OVERRIDES = {
 # Verified channel-specific language corrections override inconsistent upstream
 # feed metadata for these exact channel identities.
 FORCED_LANGUAGE_OVERRIDES = {
+    # Official channel feed language corrections from platform channel records.
+    "silentwitness.uk": ("eng",),
     # Exact channel-feed language identities verified against YuppTV/Samsung/official broadcaster records.
     "colourblind.intl": ("eng",),
     "bestthrillertv.intl": ("eng",),
@@ -146,6 +148,8 @@ FORCED_LANGUAGE_OVERRIDES = {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": ("eng",),
 }
 FORCED_COUNTRY_OVERRIDES = {
+    # Perviy Muzikalny is the Belarus-origin channel.
+    "ruby.intl": "BY",
     # Exact Samsung TV Plus UK channel feed identities.
     "gbaj400045p5": "GB",
     "wipeout xtra powered by banijay": "GB",
