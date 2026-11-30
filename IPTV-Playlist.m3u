@@ -1373,7 +1373,7 @@ https://pmcrohls.wns.live/hls/stream.m3u8
 https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
 #EXTINF:-1 tvg-id="GBAJ400045P5" tvg-name="Popflix" channel-id="GBAJ400045P5" tvg-chno="1072" tvg-language="und" group-title="International",Popflix
 https://jmp2.uk/stvp-GBAJ400045P5
-#EXTINF:-1 tvg-id="PopstarTV" tvg-name="Popstar! TV" channel-id="PopstarTV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/popstar-tv-51fa7058c77125c1aa08.png" tvg-chno="1073" tvg-language="und" group-title="International",Popstar! TV
+#EXTINF:-1 tvg-id="PopstarTV" tvg-name="Popstar! TV" channel-id="PopstarTV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/popstar-tv-51fa7058c77125c1aa08.png" tvg-chno="1073" tvg-language="und" tvg-country="US" group-title="International",Popstar! TV
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
 #EXTINF:-1 tvg-id="PositivTV.intl" tvg-country="US" tvg-name="Positiv TV" channel-id="PositivTV.intl" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/positiv-tv-c4135ba999c378214d1a.png" tvg-chno="1074" tvg-language="und" group-title="International",Positiv TV
 https://livecdn.use1-0004.jwplive.com/live/sites/fGLyccP5/media/FoWynVnP/live.isml/.m3u8
@@ -2061,7 +2061,7 @@ http://90.183.52.46:4000/play/a06v/index.m3u8
 http://88.212.7.14/live/esp1_hun/index.m3u8
 #EXTINF:-1 tvg-id="custom.eurosport1uk" tvg-name="Eurosport 1 UK" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eurosport.png" tvg-chno="761" channel-id="custom.eurosport1uk" tvg-country="GB" tvg-language="eng" group-title="Sports",Eurosport 1 UK
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="custom.eurosport2" tvg-name="Eurosport 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eurosport.png" tvg-chno="762" channel-id="custom.eurosport2" tvg-language="und" group-title="Sports",Eurosport 2
+#EXTINF:-1 tvg-id="custom.eurosport2" tvg-name="Eurosport 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eurosport.png" tvg-chno="762" channel-id="custom.eurosport2" tvg-language="und" tvg-country="FR" group-title="Sports",Eurosport 2
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.fr@Bulgaria" tvg-name="Eurosport 2 Bulgaria" channel-id="Eurosport2.fr@Bulgaria" tvg-country="FR" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eurosport-2-bulgaria-8efd9385365b1bda79a9.png" tvg-chno="1189" tvg-language="und" group-title="Sports",Eurosport 2 Bulgaria
 http://213.91.179.28:8000/play/a04b
