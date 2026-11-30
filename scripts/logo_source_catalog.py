@@ -53,6 +53,7 @@ LOCAL_LOGO_FILES = {
     "Wild Life": "wildearth.png",
     "ESPN 6": "espn-6-latin-america-d2cb135b2b4f86ef5cd3.png",
     "WPT": "world-poker-tour.png",
+    "Bein ESP": "bein-sports-xtra-en-espanol.png",
     "World Poker Tour": "world-poker-tour.png",
 }
 
