@@ -1787,6 +1787,8 @@ https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8
 https://video1.getstreamhosting.com:1936/8322/8322/playlist.m3u8
 #EXTINF:-1 tvg-id="VelayatTV.ir" group-title="Religious",Velayat TV
 https://nl.livekadeh.com/hls2/velayattv.m3u8
+#EXTINF:-1 tvg-id="FGNChannel.in" tvg-name="FGN Channel" tvg-country="IN" tvg-language="hin" group-title="Religious",FGN Channel
+http://103.175.73.12:8080/live/856/856_0.m3u8
 #EXTINF:-1 tvg-id="custom.2tvsport" tvg-name="2TV Sport" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/2tv-1080p.png" tvg-chno="716" channel-id="custom.2tvsport" tvg-country="GE" tvg-language="kat" group-title="Sports",2TV Sport
 https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr@SD" tvg-name="A Spor" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/a-spor-537eb67565.png" tvg-chno="717" channel-id="ASpor.tr@SD" tvg-country="TR" tvg-language="tur" group-title="Sports",A Spor
