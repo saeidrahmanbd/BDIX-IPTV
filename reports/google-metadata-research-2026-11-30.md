@@ -2,7 +2,7 @@
 
 Date: 2026-11-30
 
-This report documents metadata assigned in the accompanying playlist change. Values are only applied to rows whose field was missing or explicitly `und`; existing non-empty metadata is preserved. Stream URLs, IDs, groups, channel numbers and logos are unchanged.
+This report documents metadata assigned in the accompanying playlist change. Missing country/language fields are filled only where research supports the value; one existing country conflict (360TuneBox) is also corrected using the regulator's origin-country record. All other existing non-empty metadata is preserved. Stream URLs, IDs, groups, channel numbers and logos are unchanged.
 
 ## Country assignments
 
@@ -28,6 +28,7 @@ This report documents metadata assigned in the accompanying playlist change. Val
 | NASCAR | US | Tubi lists NASCAR as a live FAST channel: https://tubitv.com/category/recommended_linear_channels |
 | Racing Australia | AU | Racing Victoria stream endpoint and Australian Racing identity |
 | Speed Sports 1 | US | Stirr FAST distribution endpoint |
+| 360TuneBox | PL | Canadian regulator's decision identifies 360TuneBox as originating in Poland: https://crtc.gc.ca/eng/archive/2017/2017-458.htm |
 | ESPN CO | CO | Channel name/market designation identifies the Colombian ESPN feed |
 | Win Sports 2 | CO | Colombian sports broadcaster identity |
 
