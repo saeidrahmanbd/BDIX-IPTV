@@ -1965,7 +1965,7 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
 https://d1nj4u39ja4cn0.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/418.m3u8
 #EXTINF:-1 tvg-id="CTSport.cz@SD" tvg-name="CT Sport" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ct-sport-15eee9292c.png" tvg-chno="731" channel-id="CTSport.cz@SD" tvg-country="CZ" tvg-language="ces" group-title="Sports",CT Sport
 http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="custom.dazn3" tvg-name="DAZN 3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dazn-3-f06dda72e8c387422ecb.png" tvg-chno="732" channel-id="custom.dazn3" tvg-language="und" group-title="Sports",DAZN 3
+#EXTINF:-1 tvg-id="custom.dazn3" tvg-country="GB" tvg-name="DAZN 3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dazn-3-f06dda72e8c387422ecb.png" tvg-chno="732" channel-id="custom.dazn3" tvg-language="und" group-title="Sports",DAZN 3
 http://23.237.104.106:8080/DAZN_3/index.m3u8
 #EXTINF:-1 tvg-id="dazn.ringside.com" tvg-name="Dazn Ringside" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dazn-ringside.png" tvg-chno="620" channel-id="dazn.ringside.com" tvg-country="GB" tvg-language="eng" group-title="Sports",Dazn Ringside
 https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8
