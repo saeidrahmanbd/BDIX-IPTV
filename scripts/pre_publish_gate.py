@@ -92,17 +92,16 @@ def primary_identity_conflict_delta(current, baseline):
     preserved = {key: rows for key, rows in duplicates.items() if baseline_index.get(key) == rows}
     return new, preserved, duplicates
 
-def review_state(entries):
-    """Index every protected queue row, including rows eligible for exact removal.
+def review_state(entries, include_authorized=False):
+    """Index protected queue rows; keep the legacy authorized-removal filter by default.
 
-    Authorization is evaluated only when a row is actually absent from the
-    updated playlist. Filtering an authorized row out of the current-state
-    index can make a still-present Backup look as though it was promoted.
+    The before/after comparator opts into all rows so an allowed identity does
+    not vanish from the current-state index while its stream is still in Backup.
     """
     out={}
     for info,a,u in entries:
         group=a.get("group-title","").strip()
-        if group in EXCLUDE:
+        if group in EXCLUDE and (include_authorized or not is_authorized_removal(info,u)):
             out[stream_url_key(u)]={
                 "group":group,
                 "name":a.get("tvg-name","").strip(),
@@ -115,8 +114,8 @@ def review_state(entries):
 
 def protected_queue_changes(old_entries,current_entries):
     """Compare protected rows without confusing allowed deletion with promotion."""
-    old_review=review_state(old_entries)
-    cur_review=review_state(current_entries)
+    old_review=review_state(old_entries,include_authorized=True)
+    cur_review=review_state(current_entries,include_authorized=True)
     current_by_url={
         stream_url_key(u):(info,a,u)
         for info,a,u in current_entries
