@@ -117,6 +117,13 @@ FORCED_CHANNEL_LOGOS = {
 # only consulted after the repository-wide local logo search. Keep them here
 # so all playlist variants reuse the same locally stored image.
 EXTRA_DIRECT_HINTS = {
+    "TV One Global": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/TV_One_Pakistan_logo.png",
+        "format": "PNG",
+        "page": "https://commons.wikimedia.org/wiki/File:TV_One_Pakistan_logo.png",
+        "license": "Wikimedia Commons PD-textlogo; source attributed to TVOne Pakistan; trademark rights remain with broadcaster.",
+        "license_url": "https://commons.wikimedia.org/wiki/Template:PD-textlogo",
+    },
     "WOW Kidz Tamil": {
         "url": "https://yt3.ggpht.com/a/AATXAJytH39NO3s4QEpDhzrKSGGEg0tf1c6c29ZzsQ%3Ds900-c-k-c0xffffffff-no-rj-mo",
         "format": "",
