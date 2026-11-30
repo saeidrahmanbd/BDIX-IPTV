@@ -1997,6 +1997,8 @@ http://92.114.85.87:8002/play/a00h/index.m3u8
 https://d29uu6lcvq8u18.cloudfront.net/out/v1/0fc428527c0b4981900340462bc9e390/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.us" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn.png" tvg-chno="627" channel-id="ESPN.us" tvg-country="US" tvg-language="eng" group-title="Sports",ESPN
 http://181.78.197.59:8000/play/a07z/index.m3u8
+#EXTINF:-1 tvg-id="ESPN2.ar" tvg-name="ESPN 2 Argentina" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-2-latin-america-884126da40.png" tvg-chno="1262" channel-id="ESPN2.ar" tvg-country="AR" tvg-language="spa" group-title="Sports",ESPN 2 Argentina
+http://200.10.30.241:8000/play/a01r/index.m3u8
 #EXTINF:-1 tvg-id="custom.espn2latinamerica" tvg-country="US" tvg-name="ESPN 2 Latin America" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-2-latin-america-884126da40.png" tvg-chno="739" channel-id="custom.espn2latinamerica" tvg-language="spa" group-title="Sports",ESPN 2 Latin America
 http://181.205.130.194:4000/play/a07i
 #EXTINF:-1 tvg-id="custom.espn3" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-3-latin-america-5d7066620a.png" tvg-chno="742" channel-id="custom.espn3" tvg-language="und" group-title="Sports",ESPN 3
@@ -2972,8 +2974,6 @@ https://s2.bufaloweb.com/bufalo8/index.m3u8
 http://205.235.6.29:8000/play/a0zf/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.us" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn.png" channel-id="ESPN.us" tvg-country="US" tvg-language="eng" group-title="Backup",ESPN
 http://181.205.130.194:4000/play/a07j
-#EXTINF:-1 tvg-id="ESPN2.ar" tvg-name="ESPN 2" channel-id="ESPN2.ar" tvg-country="AR" tvg-language="und" group-title="Backup",ESPN 2
-http://200.10.30.241:8000/play/a01r/index.m3u8
 #EXTINF:-1 tvg-id="custom.espn2latinamerica" tvg-country="US" tvg-name="ESPN 2 Latin America" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-2-latin-america-884126da40.png" channel-id="custom.espn2latinamerica" tvg-language="spa" group-title="Backup",ESPN 2 Latin America
 http://191.97.49.82:8001/play/a00m/index.m3u8
 #EXTINF:-1 tvg-id="custom.espn2latinamerica" tvg-country="US" tvg-name="ESPN 2 Latin America" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn-2-latin-america-884126da40.png" channel-id="custom.espn2latinamerica" tvg-language="spa" group-title="Backup",ESPN 2 Latin America
@@ -3858,5 +3858,6 @@ https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-a
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ZeeTelugu.in@HD" tvg-name="Zee Telugu HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-telugu-hd-720p.png" tvg-country="IN" tvg-language="hin" group-title="Review" x-discovery-source-country="IN",Zee Telugu HD
 https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ZEETELUGUHD.m3u8
+
 
 
