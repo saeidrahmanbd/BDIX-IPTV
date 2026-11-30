@@ -1,4 +1,4 @@
-"""Regression tests for official Bangladesh schedule-page discovery."""
+"""Regression tests for official Bangladesh and Pakistan schedule-page discovery."""
 import sys
 import unittest
 from datetime import datetime, timezone
