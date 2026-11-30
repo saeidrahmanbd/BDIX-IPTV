@@ -40,6 +40,20 @@ YuppTV's published channel schedule identifies Bang Bang TV as English, and the 
 
 Latin American ESPN, DSports, DIRECTV Sports, TUDN and Win Sports 2 entries use Spanish-language feed metadata. ESPN's Latin American feed listing distinguishes regional versions, so no single country is assigned to the pan-regional feeds: https://newikis.com/en/ESPN_International ; https://newikis.com/en/DSports
 
+## Backup channel-number reconciliation
+
+- 633 Backup rows received the existing primary `tvg-chno` for the same exact `tvg-id` / `channel-id` identity, where the primary number was unique.
+- 3 Backup rows remain without a number because no unambiguous primary match exists. No new numbers were invented.
+- Existing Backup numbers and all primary numbers were preserved.
+
+## Validation after this repair
+
+- Playlist entries: 1,919 (unchanged)
+- Stream URLs: unchanged
+- Remaining active primary metadata gaps: 58 missing `tvg-country`; 55 missing `tvg-logo`
+- Remaining `tvg-language=\"und\"` rows: 301 (unknown/ambiguous languages remain explicitly undetermined)
+- Remaining Backup rows without `tvg-chno`: 3
+
 ## Deliberately left unresolved
 
 No country is assigned where the evidence identifies a pan-regional feed or does not uniquely establish the channel's originating country. The CRTC source identifies 360TuneBox as originating in Poland; its prior NL tag was corrected to PL. XITE 90s Throwback remains unresolved because the available Canadian carriage evidence establishes distribution, not country of origin or audio language. Four missing logos were repaired using matching repository-local artwork: G Series Drama (stream path `gseriesDrama`), The Graham Norton Show (the dedicated show channel), More Than Sports TV (official channel logo), and Win Sports (shared brand identity for Win Sports 2). The remaining logo gaps require exact artwork matching and local asset verification.
