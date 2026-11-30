@@ -61,6 +61,10 @@ concurrency:
 
 jobs:
   recover_missing_discovery:
+    # Successful workflow_run callbacks are noisy and can fan out one watchdog
+    # per completed writer. Scheduled, push and manual checks still run normally;
+    # completion callbacks are reserved for failed production workflows.
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'failure' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

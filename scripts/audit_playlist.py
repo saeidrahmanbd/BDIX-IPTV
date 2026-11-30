@@ -680,6 +680,9 @@ if primary_chno_collisions:
     print(f"::warning::Pre-existing primary channel-number collisions retained for owner review: {', '.join(sorted(primary_chno_collisions))}")
 if malformed_extinf: raise SystemExit("Malformed EXTINF entries detected; refusing automatic commit.")
 if suspicious_urls: raise SystemExit("Suspicious test credentials or malformed URL syntax detected; refusing automatic commit.")
+# Keep the publication gate aligned with the credential classifier above.
+# Static token=scn route selectors are deliberately excluded by the classifier.
+opaque_token_urls = signed_urls + xtream_credential_paths
 if opaque_token_urls: raise SystemExit(f"Opaque token-bearing stream URLs detected ({len(opaque_token_urls)}); refusing automatic publication.")
 
 # The main playlist is manually curated. Report legacy category/numbering,
