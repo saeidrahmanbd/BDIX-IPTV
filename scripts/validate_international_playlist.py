@@ -33,7 +33,7 @@ def expected_attribution():
     ]
 
 
-def attrs(line):
+ATTRIBUTION = expected_attribution()\n\n\ndef attrs(line):
     return dict(ATTR_RE.findall(line))
 
 
