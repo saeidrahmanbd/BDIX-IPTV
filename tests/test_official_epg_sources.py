@@ -11,6 +11,7 @@ from official_epg_sources import (
     RTV_LIVE_SOURCE,
     ARY_DIGITAL_SOURCE, ARY_DIGITAL_CHANNEL_ID,
     _parse_ary_weekly_events, fetch_ary_digital_programmes,
+    SAB_TV_SOURCE, SAB_TV_CHANNEL_ID, _parse_sab_weekly_events, fetch_sab_tv_programmes,
     _RtvArticleLinkParser,
     _parse_rtv_daily_programmes,
     _parse_rtv_live_programmes,
@@ -242,6 +243,47 @@ class AryDigitalScheduleParsingTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             _parse_ary_weekly_events(html)
 
+
+
+class SabTvScheduleParsingTests(unittest.TestCase):
+    def sample_html(self):
+        headers = ["Days", "7:00 pm", "7:30 pm", "8:00 pm", "9:00 pm", "9:30 pm"]
+        days = {
+            "Sunday": ["Return of", "Thora Sa Pyar", "Amma Ji", "Muhabbat Ke Baad", "Dhoom Dharakka"],
+            "Monday": ["Ishaq e Hasil La Hasil", "Return of Nastoor (R)", "Pyar Ki Hathkariyan", "Hasool e Ishq", "Rangeele Hum"],
+            "Tuesday": ["Darr", "Aurat Kahani", "Pyar Ki Hathkariyan (R)", "", ""],
+            "Wednesday": ["Kaisa Yeh Pyar Hai", "Darr (R)", "Duniya Gol Hai", "Muhabbat Ke Baad", ""],
+            "Thursday": ["Millan", "Bubbly TV", "Zahreeli Nagin Aik Kahani", "Return of Nastoor (R)", "Baazi"],
+            "Friday": ["Dil Latu Ho Gaya", "Muhabbat Moon Ghar", "Nafarman", "Ishq Awara (MDWGF)", ""],
+            "Saturday": ["Raqs e Tamana", "Tasveer e Yaar", "Middle Class", "Nafarman (R)", ""],
+        }
+        rows = ["<table><thead><tr>" + "".join(f"<th>{x}</th>" for x in headers) + "</tr></thead><tbody>"]
+        for day, titles in days.items():
+            rows.append("<tr>" + "".join(f"<td>{x}</td>" for x in [day] + titles) + "</tr>")
+        rows.append("</tbody></table>")
+        return "".join(rows)
+
+    def test_prime_time_grid_parses_only_bounded_slots(self):
+        events = _parse_sab_weekly_events(self.sample_html())
+        self.assertGreaterEqual(len(events), 16)
+        monday = [item for item in events if item["weekday"] == 0]
+        self.assertIn("Ishaq e Hasil La Hasil", [item["title"] for item in monday])
+        self.assertNotIn("Rangeele Hum", [item["title"] for item in monday])
+        slot = next(item for item in monday if item["title"] == "Ishaq e Hasil La Hasil")
+        self.assertEqual((slot["start_minutes"], slot["end_minutes"]), (19 * 60, 19 * 60 + 30))
+
+    def test_prime_time_slots_expand_in_pakistan_timezone(self):
+        from unittest.mock import patch
+        from io import BytesIO
+
+        now = datetime(2026, 11, 30, 0, 0, tzinfo=timezone.utc)
+        with patch("official_epg_sources.urllib.request.urlopen", return_value=BytesIO(self.sample_html().encode("utf-8"))):
+            programmes = fetch_sab_tv_programmes(now)
+        first = next(item for item in programmes if item["title"] == "Ishaq e Hasil La Hasil")
+        self.assertEqual(first["channel_id"], SAB_TV_CHANNEL_ID)
+        self.assertEqual(first["start_dt"], datetime(2026, 11, 30, 14, 0, tzinfo=timezone.utc))
+        self.assertEqual(first["stop_dt"], datetime(2026, 11, 30, 14, 30, tzinfo=timezone.utc))
+        self.assertEqual(SAB_TV_SOURCE, "https://sabtv.pk/schedule/")
 
 
 if __name__ == "__main__":
