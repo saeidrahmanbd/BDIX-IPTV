@@ -1,13 +1,13 @@
 # Logo Provenance Review
 
-Generated: **2026-11-30T15:16:45+00:00**
+Generated: **2026-11-30T15:53:09+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **cf34e33725b72a40c9bce08fa58d0de96df5d810ff6bed21647581fe9f5b617a**
+- IPTV-Playlist.m3u SHA-256: **f83c0e59270ac0d5f90b0b8390f1e441e3634a017e413a319fa67e8601c4dd59**
 - International-Playlist.m3u SHA-256: **c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5**
 
 ## Provenance status by playlist
@@ -137,6 +137,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | fite-24-7.png | FITE 24/7 | FITE247.us@SD |
 | fox-sports.png | Fox Sports 501 | Fox.501.uk |
 | fox-sports.png | FOX Sports | fox.sports.com |
+| g-series-drama.png | G series | 019de785-3995-7e6d-9338-21fd1417ccee |
+| g-series-drama.png | G Series Drama | GSeriesDrama.bd |
 | goldmines-movies.png | Goldmines Movies | GoldminesMovies.in@SD |
 | goldmines-movies.png | Goldmines Movies 2 | goldmines.movies.2.in |
 | golf-channel-73bed53091.png | Golf Channel | GolfChannel.cz@SD |
@@ -198,6 +200,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | sunnah-tv.png | Al Sunnah Al Nabawiyah | custom.alsunnahalnabawiyah |
 | ten-sports-pakistan-34682c032cf2dc5d12e9.png | Ten Sports | TenSports.pk |
 | ten-sports-pakistan-34682c032cf2dc5d12e9.png | Ten Sports Pakistan | TenSportsPakistan.pk@SD |
+| the-graham-norton-show-d8e28cde5a5fc8f7f370.png | Graham Norton Germany | GrahamNortonGermany.intl |
+| the-graham-norton-show-d8e28cde5a5fc8f7f370.png | The Graham Norton Show | TheGrahamNortonShow.intl |
 | tnt-sports-1.png | TNT Sport 1 | 019de785-3a0f-7a8d-aa40-1bc1d60c9817 |
 | tnt-sports-1.png | TNT Sports | custom.tntsports |
 | tnt-sports-1.png | TNT Sports Premium | custom.tntsportspremium |
@@ -207,6 +211,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | vevo-pop.png | Vevo Pop | VevoPop.us |
 | vision.png | Vision (India) | Vision.in@SD |
 | vision.png | Vision 24 | vision.24.bd |
+| win-sports-632d301f5a.png | Win Sports | WinSports.co@SD |
+| win-sports-632d301f5a.png | Win Sports 2 | WinSports2.sports |
 | x-sport.png | Vía X Sport | custom.vaxsport |
 | x-sport.png | X SPORT | custom.xsport |
 | xite-hits-germany-1080p.png | XITE Hits | XITEHits.nl |
