@@ -3,3 +3,6 @@ GBBB1600006RS,AreWeThereYet.us,"Exact channel title match; IPTV-org catalogue id
 Vevo Pop,VevoPop.us,"Exact brand match; IPTV-org catalogue identifies US; Vevo's official terms identify Vevo LLC offices in New York"
 VIVARussia.intl,VIVARussia.ru,"Exact channel title match; IPTV-org catalogue identifies RU and official channel website is viva-russia.ru"
 saudi_sunnah,AlSunnahAlNabawiyahTV.sa,"Saudi Sunnah identity matches the Saudi Broadcasting Authority's Al Sunnah Al Nabawiyah TV; official SBA channel"
+PositivTV.intl,PositivTV.us,"Exact channel brand; IPTV-org catalogue lists Trinity Broadcasting Network and US; official Positiv/TBN channel identity"
+custom.eurosport1,Eurosport1.fr,"Eurosport brand origin France; IPTV-org catalogue lists Eurosport 1 under France; feed is generic Eurosport 1"
+StarzEncoreAction.intl,StarAction.us,"STARZ Encore Action is an official STARZ US premium channel; IPTV-org catalogue lists Star Action US"
