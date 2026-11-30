@@ -1253,7 +1253,7 @@ http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8
 https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MagnificentMoviesNetwork.us@SD" tvg-name="Magnificent Movies Network" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/magnificent-movies-network.png" tvg-chno="830" channel-id="MagnificentMoviesNetwork.us@SD" tvg-country="US" tvg-language="eng" group-title="International",Magnificent Movies Network
 https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8
-#EXTINF:-1 tvg-id="custom.max-tv-az-music" tvg-name="MAX TV" channel-id="custom.max-tv-az-music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/max-tv-a516dc8e242f6bcb5f47.png" tvg-chno="1038" tvg-language="und" group-title="International",MAX TV
+#EXTINF:-1 tvg-id="custom.max-tv-az-music" tvg-name="MAX TV" channel-id="custom.max-tv-az-music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/max-tv-a516dc8e242f6bcb5f47.png" tvg-chno="1038" tvg-country="AZ" tvg-language="aze" group-title="International",MAX TV
 https://cdn4.yayin.com.tr/maxtv/video.m3u8
 #EXTINF:-1 tvg-id="MBCBollywood.ae" tvg-name="MBC" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mbc-bollywood.png" tvg-chno="440" channel-id="MBCBollywood.ae" tvg-country="AE" tvg-language="ara" group-title="International",MBC
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
