@@ -6,6 +6,7 @@ from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
 from official_epg_sources import (
     HUM_TV_SOURCE, HUM_TV_CHANNEL_ID, fetch_hum_tv_programmes,
+    ARY_DIGITAL_SOURCE, ARY_DIGITAL_CHANNEL_ID, fetch_ary_digital_programmes,
     RTV_SOURCE, RTV_CHANNEL_ID, fetch_rtv_programmes,
     BTV_SOURCE, BTV_CHANNEL_ID, fetch_btv_programmes,
     MAASRANGA_SOURCE, MAASRANGA_CHANNEL_ID, fetch_maasranga_programmes,
@@ -382,6 +383,8 @@ def source_label(src):
         return PRIVATE_SOURCE_LABEL
     if src == IPTV_ORG_LOCAL_SOURCE:
         return IPTV_ORG_SOURCE_LABEL
+    if src == ARY_DIGITAL_SOURCE:
+        return "ARY Digital official weekly schedule (Pakistan)"
     if src == RTV_SOURCE:
         return "RTV official daily schedule (Bangladesh)"
     if src == MAASRANGA_SOURCE:
@@ -520,6 +523,22 @@ def is_english_text_element(elem):
 
 
 def fetch_source(url):
+
+    if url == ARY_DIGITAL_SOURCE:
+        programmes = fetch_ary_digital_programmes()
+        ids = {ARY_DIGITAL_CHANNEL_ID} if programmes else set()
+        future = set()
+        counts = defaultdict(int)
+        names = defaultdict(set)
+        now = datetime.now(timezone.utc)
+        for program in programmes:
+            cid = program["channel_id"]
+            counts[cid] += 1
+            names[norm_name("ARY Digital")].add(cid)
+            if program["stop_dt"] >= now:
+                future.add(cid)
+        return ids, future, counts, names
+
     if url == BTV_SOURCE:
         programmes = fetch_btv_programmes()
         ids = {BTV_CHANNEL_ID} if programmes else set()
