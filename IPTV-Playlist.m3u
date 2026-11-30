@@ -3739,13 +3739,13 @@ https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
 https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
 #EXTINF:-1 tvg-id="Zoom.in" tvg-name="Zoom" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" channel-id="Zoom.in" tvg-country="IN" tvg-language="hin" group-title="Backup" tvg-chno="227",Zoom
 http://138.121.15.230:9002/ZOOM/index.m3u8
-#EXTINF:-1 tvg-id="NANTV.bd@SD" tvg-logo="logos/nan-tv.png" tvg-country="BD" tvg-name="NAN TV (720p)" x-discovery-source-country="BD" group-title="New Channels",NAN TV (720p)
+#EXTINF:-1 tvg-id="NANTV.bd@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nan-tv.png" tvg-country="BD" tvg-name="NAN TV (720p)" x-discovery-source-country="BD" group-title="New Channels",NAN TV (720p)
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="MalabarChannelLive.in@SD" tvg-country="IN" tvg-name="Malabar Channel Live (720p)" x-discovery-source-country="IN" group-title="New Channels",Malabar Channel Live (720p)
+#EXTINF:-1 tvg-id="MalabarChannelLive.in@SD" tvg-country="IN" tvg-name="Malabar Channel Live (720p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/malabar-channel-live-f6ee2386e83095547b67.png" group-title="New Channels",Malabar Channel Live (720p)
 http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
-#EXTINF:-1 tvg-id="Nattuvartha.in@SD" tvg-country="IN" tvg-name="Nattuvartha (1080p)" x-discovery-source-country="IN" group-title="New Channels",Nattuvartha (1080p)
+#EXTINF:-1 tvg-id="Nattuvartha.in@SD" tvg-country="IN" tvg-name="Nattuvartha (1080p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nattuvartha-38a552ca8800a418de29.png" group-title="New Channels",Nattuvartha (1080p)
 https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-country="IN" tvg-name="Travelxp 4K HDR (2160p) [Geo-blocked]" x-discovery-source-country="IN" group-title="New Backups",Travelxp 4K HDR (2160p) [Geo-blocked]
+#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-country="IN" tvg-name="Travelxp 4K HDR (2160p) [Geo-blocked]" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/travelxp-4k-hdr-2160p-geo-blocked-79f45a396d8736f0155c.png" group-title="New Backups",Travelxp 4K HDR (2160p) [Geo-blocked]
 https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
 #EXTINF:-1 tvg-id="9XJhakaas.in@SD" tvg-name="9X Jhakaas" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/9x-jhakaas.png" tvg-country="IN" tvg-language="hin" group-title="Review" x-discovery-source-country="IN",9X Jhakaas
 https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8

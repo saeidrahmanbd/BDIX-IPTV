@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5466,
-  "all_explicitly_referenced_logo_files": 2772,
-  "runtime_referenced_logo_files": 2770,
-  "playlist_referenced_logo_files": 2726,
-  "apparently_unreferenced_by_any_text_file": 2694,
-  "apparently_unreferenced_by_runtime_sources": 2696,
+  "logo_image_files": 5470,
+  "all_explicitly_referenced_logo_files": 2778,
+  "runtime_referenced_logo_files": 2776,
+  "playlist_referenced_logo_files": 2732,
+  "apparently_unreferenced_by_any_text_file": 2692,
+  "apparently_unreferenced_by_runtime_sources": 2694,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -571,6 +571,7 @@
     "logos/maincast-cybersport-0b6e1be6a1.png",
     "logos/majid-al-mohandis-be4ee7c613.jpg",
     "logos/makkah-live-1a0eb3b2d86c8c2581d7.jpg",
+    "logos/malabar-channel-live-f6ee2386e83095547b67.jpg",
     "logos/mama-34337048a7.png",
     "logos/mas-fm-c9dfef3aef.png",
     "logos/masmusica-fm-cde2d8c476.png",
@@ -2687,6 +2688,9 @@
     "logos/makkah-live-1a0eb3b2d86c8c2581d7.jpg": [
       "reports/logo-source-registry.json"
     ],
+    "logos/malabar-channel-live-f6ee2386e83095547b67.jpg": [
+      "reports/logo-source-registry.json"
+    ],
     "logos/mama-34337048a7.png": [
       "reports/logo-source-registry.json"
     ],
@@ -4343,6 +4347,7 @@
     "logos/maincast-cybersport-0b6e1be6a1.png",
     "logos/majid-al-mohandis-be4ee7c613.jpg",
     "logos/makkah-live-1a0eb3b2d86c8c2581d7.jpg",
+    "logos/malabar-channel-live-f6ee2386e83095547b67.jpg",
     "logos/mama-34337048a7.png",
     "logos/mas-fm-c9dfef3aef.png",
     "logos/masmusica-fm-cde2d8c476.png",
@@ -10921,6 +10926,9 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/4-fun-tv.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/4-music.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -13163,6 +13171,7 @@
     ],
     "logos/city-channel-ccf4f79ac480e997303f.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/city-eden-birma-play-c04db7f6eee0d229f6ab.png": [
@@ -17242,6 +17251,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/malabar-channel-live-f6ee2386e83095547b67.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u"
+    ],
     "logos/malabar-plus-d6e579c29354453addc3.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -18079,6 +18092,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/nan-tv.png": [
+      "IPTV-Playlist.m3u"
+    ],
     "logos/nandighosha-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -18154,6 +18170,11 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/nattuvartha-38a552ca8800a418de29.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/naturetime-au-89beb43c58.png": [
       "International-Playlist.m3u",
@@ -19108,6 +19129,10 @@
     "logos/prime-syria-ed3c2ede1e.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/primired-3765286e12e8e3917886.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/pro-arena-7691f672531530e7e388.png": [
@@ -21496,6 +21521,10 @@
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/travelxp-4k-hdr-2160p-geo-blocked-79f45a396d8736f0155c.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/travelxp-4k-hdr-2160p-geo-blocked-b3aa521bb125b0495ef7.png": [
       "reports/logo-source-registry.json"
     ],
@@ -23846,6 +23875,9 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/4-fun-tv.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/4-music.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -26101,6 +26133,7 @@
     ],
     "logos/city-channel-ccf4f79ac480e997303f.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/city-eden-birma-play-c04db7f6eee0d229f6ab.png": [
@@ -30202,6 +30235,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/malabar-channel-live-f6ee2386e83095547b67.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u"
+    ],
     "logos/malabar-plus-d6e579c29354453addc3.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -31041,6 +31078,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/nan-tv.png": [
+      "IPTV-Playlist.m3u"
+    ],
     "logos/nandighosha-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -31117,6 +31157,11 @@
       "International-Playlist.m3u",
       "README.md",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/nattuvartha-38a552ca8800a418de29.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/naturetime-au-89beb43c58.png": [
       "International-Playlist.m3u",
@@ -32077,6 +32122,10 @@
     "logos/prime-syria-ed3c2ede1e.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/primired-3765286e12e8e3917886.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/pro-arena-7691f672531530e7e388.png": [
@@ -34480,6 +34529,10 @@
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/travelxp-4k-hdr-2160p-geo-blocked-79f45a396d8736f0155c.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/travelxp-4k-hdr-2160p-geo-blocked-b3aa521bb125b0495ef7.png": [
       "reports/logo-source-registry.json"
     ],
@@ -36748,7 +36801,6 @@
   },
   "apparently_unreferenced_by_runtime": [
     "logos/30a-golf-kingdom-720p-a0db6020af.png",
-    "logos/4-fun-tv.png",
     "logos/5aab-tv.png",
     "logos/9.png",
     "logos/98-1-pearl-fm-720p.png",
@@ -38020,7 +38072,6 @@
     "logos/mytime-movie-network-east.png",
     "logos/nagorik.png",
     "logos/nakshatra-digital-tv-576p.png",
-    "logos/nan-tv.png",
     "logos/nande-portetepe-tv.png",
     "logos/nasa-tv.png",
     "logos/nashe-hd-576p.png",

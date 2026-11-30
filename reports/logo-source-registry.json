@@ -9238,5 +9238,25 @@
     "status": "third_party_verified",
     "source_url": "https://luchaplus.com/wp-content/uploads/2025/03/Lucha-Plus-Aqui-Vive-ColorLogo-768x432.png",
     "notes": "Broadcaster/station page Logo image served on the broadcaster/station page Source page: https://luchaplus.com/"
+  },
+  "IPTV-Playlist.m3u|MalabarChannelLive.in@SD|Malabar Channel Live (720p)|logos/malabar-channel-live-f6ee2386e83095547b67.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPFzHWrn0TmwqUhDbAOQkqLanx7qh-VSfeqLWub6NTQ&s=10",
+    "notes": "IPTV-org exact ID: MalabarChannelLive.in IPTV-org public logo dataset Source page: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPFzHWrn0TmwqUhDbAOQkqLanx7qh-VSfeqLWub6NTQ&s=10"
+  },
+  "IPTV-Playlist.m3u|Nattuvartha.in@SD|Nattuvartha (1080p)|logos/nattuvartha-38a552ca8800a418de29.png": {
+    "status": "third_party_verified",
+    "source_url": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
+    "notes": "IPTV-org exact ID: Nattuvartha.in IPTV-org public logo dataset Source page: https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun"
+  },
+  "IPTV-Playlist.m3u|Travelxp.in@4KHDR|Travelxp 4K HDR (2160p) [Geo-blocked]|logos/travelxp-4k-hdr-2160p-geo-blocked-79f45a396d8736f0155c.png": {
+    "status": "third_party_verified",
+    "source_url": "https://dtil.tmsimg.com/assets/s144014_ld_h15_aa.png?lock=720x540",
+    "notes": "IPTV-org exact ID: Travelxp.in IPTV-org public logo dataset Source page: https://dtil.tmsimg.com/assets/s144014_ld_h15_aa.png?lock=720x540"
+  },
+  "International-Playlist.m3u|Primired.ar@HD|Primired [ ]|logos/primired-3765286e12e8e3917886.png": {
+    "status": "third_party_verified",
+    "source_url": "https://primired.vercel.app/imgs/primired-logo.png",
+    "notes": "IPTV-org exact ID: Primired.ar IPTV-org public logo dataset Source page: https://primired.vercel.app/imgs/primired-logo.png"
   }
 }
