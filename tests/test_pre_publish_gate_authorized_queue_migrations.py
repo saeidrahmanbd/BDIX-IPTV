@@ -68,6 +68,25 @@ class PrePublishGateAuthorizedQueueMigrationTests(unittest.TestCase):
             )
         )
 
+    def test_row_still_in_backup_is_not_reported_as_a_promotion(self):
+        # A metadata repair may change whether a protected row matches an
+        # authorized-removal predicate. Its actual group is still Backup.
+        url, _ = AUTHORIZED_BACKUP_MIGRATIONS["7xpunjabi"]
+        self.assertFalse(
+            gate.is_unapproved_protected_queue_promotion(
+                info("7X Punjabi", "Backup"), url, "Backup"
+            )
+        )
+
+    def test_unapproved_move_to_primary_is_still_blocked(self):
+        self.assertTrue(
+            gate.is_unapproved_protected_queue_promotion(
+                info("Unlisted Channel", "Bangladesh"),
+                "https://unlisted.example/live.m3u8",
+                "Backup",
+            )
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
