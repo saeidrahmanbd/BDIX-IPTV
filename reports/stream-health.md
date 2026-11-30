@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-11-30T04:39:09+00:00**
+Generated: **2026-11-30T04:41:41+00:00**
 Stream URL inventory SHA-256: **b14863d2c6f7a7865f435abfb1552fd07fc72246505dc7695946f620d155fc78**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **1419**
-- Reachable: **1257**
-- Failed this check: **162**
+- Reachable: **1255**
+- Failed this check: **164**
 - Persistent failures (3+ consecutive): **3**
-- Intermittent failures: **160**
+- Intermittent failures: **162**
 - Primary tested: **845**
 - Backup tested: **507**
 - Review-queue entries tested: **67**
@@ -24,7 +24,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
 - HTTP 404/410 (definitive): **32**
-- Inconclusive HTTP/network failure: **130**
+- Inconclusive HTTP/network failure: **132**
 
 ## Persistent Failures
 
@@ -100,6 +100,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Star Sports 2** — Backup — streak 0 days — HTTP 403
 - **Thikana TV** — Backup — streak 1 days — HTTP 404
 - **Thikana TV** — Backup — streak 0 days — Timeout
+- **beIN SPORTS 1** — Backup — streak 0 days — 200
 - **Banglar Kontho 24** — Bangladesh — streak 0 days — Timeout
 - **Biswa Bangla 24** — Bangladesh — streak 0 days — Timeout
 - **Channel 1** — Bangladesh — streak 0 days — Timeout
@@ -121,6 +122,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Apna Punjab TV (Canada)** — Indian Entertainment — streak 2 days — HTTP 404
 - **Asianet Middle East** — Indian Entertainment — streak 0 days — HTTP 403
 - **City Channel** — Indian Entertainment — streak 2 days — HTTP 404
+- **Gangaur TV** — Indian Entertainment — streak 0 days — Timeout
 - **Kairali Arabia** — Indian Entertainment — streak 0 days — HTTP 403
 - **Malappuram Cable Vision** — Indian Entertainment — streak 0 days — HTTP 404
 - **Manoranjan TV** — Indian Entertainment — streak 1 days — HTTP 404
