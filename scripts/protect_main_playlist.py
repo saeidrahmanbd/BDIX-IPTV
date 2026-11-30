@@ -36,7 +36,7 @@ def records(path: Path):
         current["number"] = meta.get("tvg-chno", "").strip()
         current["name"] = meta.get("tvg-name") or current["info"].rsplit(",", 1)[-1].strip()
         current["ids"] = {
-            value.strip().casefold().split("@", 1)[0]
+            value.strip().casefold()
             for value in (meta.get("tvg-id", ""), meta.get("channel-id", ""))
             if value.strip()
         }
