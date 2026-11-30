@@ -1,9 +1,16 @@
 {
   "schema_version": 1,
   "policy": "Planning only. No assets are deleted or moved. A candidate requires a same-named root-level exact-byte copy and no basename/path mention in scanned runtime text. Dynamic references may still exist.",
-  "exact_duplicate_groups": 755,
-  "exact_duplicate_files": 1426,
+  "exact_duplicate_groups": 776,
+  "exact_duplicate_files": 1452,
   "low_risk_review_candidates": [
+    {
+      "candidate": "logos/unused/best-action-tv-3ed202dc.png",
+      "retain": "logos/best-action-tv-3ed202dc.png",
+      "sha256": "04ae59d470268d62a385b8675b4762e15ff43073648932b53aa320b4ade6a8e9",
+      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
+      "requires_review": true
+    },
     {
       "candidate": "logos/unused/filmrise-forensic-files-720p-56ce9d346d.png",
       "retain": "logos/filmrise-forensic-files-720p-56ce9d346d.png",
@@ -15,6 +22,13 @@
       "candidate": "logos/unused/sony-movies-latin-america-576p-bf6439568c.png",
       "retain": "logos/sony-movies-latin-america-576p-bf6439568c.png",
       "sha256": "13df605cda399a829cdf28a5bafedd0704128f74a757f99bc61868d48bee3769",
+      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
+      "requires_review": true
+    },
+    {
+      "candidate": "logos/unused/247-box-tv-35f4cc5ed3.png",
+      "retain": "logos/247-box-tv-35f4cc5ed3.png",
+      "sha256": "162b633e955dac8265ac5cbc9b90462ad23357dcdfbb4944850e6f41e3d1a33b",
       "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
       "requires_review": true
     },
@@ -54,6 +68,13 @@
       "requires_review": true
     },
     {
+      "candidate": "logos/unused/axn-movies-720p-8e8860221a.png",
+      "retain": "logos/axn-movies-720p-8e8860221a.png",
+      "sha256": "4cf095708e6221fad589839728d2edcf0c7360ab428dc4168604949273fd1888",
+      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
+      "requires_review": true
+    },
+    {
       "candidate": "logos/unused/mtv-live-1080p-40e9c3993c.png",
       "retain": "logos/mtv-live-1080p-40e9c3993c.png",
       "sha256": "58fe677e299ba35074356f700f7dbc0750ffa34bda4433578ef527088f472df7",
@@ -64,6 +85,13 @@
       "candidate": "logos/unused/xite-hits.png",
       "retain": "logos/xite-hits.png",
       "sha256": "5c21087e3187b0407ec172d63e8181ad94640f84df9fdefab211521a9fe78e73",
+      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
+      "requires_review": true
+    },
+    {
+      "candidate": "logos/unused/golf-network.png",
+      "retain": "logos/golf-network.png",
+      "sha256": "74771d151176884675d93c06fa49012ba743e0c380ff7d9dea7cc722bfa60c23",
       "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
       "requires_review": true
     },
@@ -85,6 +113,34 @@
       "candidate": "logos/unused/movies-480p-741fd393f0.png",
       "retain": "logos/movies-480p-741fd393f0.png",
       "sha256": "891bfd1cb57ec056124413ecf8e8d464b32b4d9c8da3461aed5ccae8cb221ef6",
+      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
+      "requires_review": true
+    },
+    {
+      "candidate": "logos/unused/kawanua-tv-720p-c2ddafde8d.png",
+      "retain": "logos/kawanua-tv-720p-c2ddafde8d.png",
+      "sha256": "8b5d5c415dadc8783f794d4c2799ef70c5331a5e158eb6130174ea9962161cbe",
+      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
+      "requires_review": true
+    },
+    {
+      "candidate": "logos/unused/persiana-kore.png",
+      "retain": "logos/persiana-kore.png",
+      "sha256": "8b62fae6b399e0a25fb8863196e24560c219e255322311a50da3ae294e90dd49",
+      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
+      "requires_review": true
+    },
+    {
+      "candidate": "logos/unused/red-carpet-tv-international.png",
+      "retain": "logos/red-carpet-tv-international.png",
+      "sha256": "96e37328dabb5723ede091bb0cb003720bdc66c2816417254b3622ca2ae76562",
+      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
+      "requires_review": true
+    },
+    {
+      "candidate": "logos/unused/fx-1-movies.png",
+      "retain": "logos/fx-1-movies.png",
+      "sha256": "98bda3d96665778f490c9fdb4d45418fecc628d9c528430ba5c6db0130031085",
       "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
       "requires_review": true
     },
@@ -138,6 +194,13 @@
       "requires_review": true
     },
     {
+      "candidate": "logos/unused/albania-music.png",
+      "retain": "logos/albania-music.png",
+      "sha256": "d6e1b250226341b06ab4041bca9f6c0cfae2ae6c8f7884c424fee2a103dd501f",
+      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
+      "requires_review": true
+    },
+    {
       "candidate": "logos/unused/baraza-tv-relaxing-1080p-c1e9954245.png",
       "retain": "logos/baraza-tv-relaxing-1080p-c1e9954245.png",
       "sha256": "d8ac22d97989785ecc532d21aca266a03eb178eb2eeec16df7acab2373c77ecc",
@@ -159,9 +222,23 @@
       "requires_review": true
     },
     {
+      "candidate": "logos/unused/nostv-bonaire-2-b330cf944d.png",
+      "retain": "logos/nostv-bonaire-2-b330cf944d.png",
+      "sha256": "e16e459c45261baac4cffc70f2b4be1630711a36ae49e30c2099d986b16a51cd",
+      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
+      "requires_review": true
+    },
+    {
       "candidate": "logos/unused/now-80s-1080p-90e990d562.png",
       "retain": "logos/now-80s-1080p-90e990d562.png",
       "sha256": "e3740f116bd76127137df5b75abd5dcedd8f5b47afb0f23cb30da348476c1283",
+      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
+      "requires_review": true
+    },
+    {
+      "candidate": "logos/unused/speed-sports-1.png",
+      "retain": "logos/speed-sports-1.png",
+      "sha256": "eaceb62500795f228b8f5bbeada160f1b841a877ed1f7464dab65b18578a3b7f",
       "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
       "requires_review": true
     },
@@ -608,18 +685,6 @@
       "duplicate_group": [
         "logos/eman-tv-482a6c2567.png",
         "logos/unused/emantv-1080p-b465ae9d98.png"
-      ],
-      "reasons": [
-        "no same-named root-level byte-identical counterpart"
-      ]
-    },
-    {
-      "candidate": "logos/unused/axn-movies-720p-8e8860221a.png",
-      "sha256": "4cf095708e6221fad589839728d2edcf0c7360ab428dc4168604949273fd1888",
-      "duplicate_group": [
-        "logos/axn-movies-portugal-720p.png",
-        "logos/international/axn-movies-portugal-720p.png",
-        "logos/unused/axn-movies-720p-8e8860221a.png"
       ],
       "reasons": [
         "no same-named root-level byte-identical counterpart"
