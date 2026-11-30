@@ -153,6 +153,11 @@ def protected_queue_changes(old_entries,current_entries):
     return reclassified,promoted,removed
 
 
+def is_protected_queue_promotion(info):
+    """Compatibility predicate: true only after a stream leaves every protected queue."""
+    return attrs(info).get("group-title", "").strip() not in EXCLUDE
+
+
 def permanently_banned_playlist_errors(entries):
     """Return permanent-ban matches across every IPTV playlist group only.
 
