@@ -135,6 +135,12 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         worker = (ROOT / "xtream-main" / "worker.js").read_text(encoding="utf-8")
         self.assertIn('"Backup","New Channels","New Backups","Review"', worker)
 
+    def test_all_primary_categories_use_owner_alphabetical_order(self):
+        audit = (ROOT / "scripts" / "audit_playlist.py").read_text(encoding="utf-8")
+        self.assertIn("Every active primary category, including Bangladesh", audit)
+        self.assertIn("tvg-chno values are independent metadata", audit)
+        self.assertNotIn('if group == "Bangladesh":', audit)
+
     def test_review_queue_order_is_not_an_automatic_blocker(self):
         self.assertFalse(should_check_alphabetical_order("Backup"))
         self.assertFalse(should_check_alphabetical_order("Review"))
