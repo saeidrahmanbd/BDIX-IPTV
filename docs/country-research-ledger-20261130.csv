@@ -12,3 +12,6 @@ line,group,tvg_id,channel_name,candidate_country,source,confidence,applied,note
 1528,International,Vevo Pop,Vevo Pop Germany,US,https://www.hq.vevo.com/terms-of-use,high,yes,Vevo LLC identifies its offices in New York; country follows brand origin rather than German distribution feed
 1170,International,GrahamNortonGermany.intl,Graham Norton Germany,,,,no,German feed of a UK show; origin of channel ambiguous; blank
 994,International,GBBB1600006RS,Are We There Yet?,US,https://lionsgatechannels.com/channel/are-we-there-yet,high,yes,Exact channel identity and Lionsgate ownership confirmed; catalogue country US
+1378,International,PositivTV.intl,Positiv TV,US,https://www.positiv.tv/; https://www.iptv-org.github.io/,high,yes,Official Positiv channel brand owned by Trinity Broadcasting Network; catalogue identifies US
+2054,Sports,custom.eurosport1,Eurosport 1,FR,https://syndication.eurosport.com/page/about; https://www.iptv-org.github.io/,high,yes,Eurosport brand originates in France; generic feed identity and catalogue country agree
+1422,International,StarzEncoreAction.intl,Star Action,US,https://www.starzcsr.com/tools/channels/; https://www.sec.gov/Archives/edgar/data/929351/000092935126000022/starz2025transitionannualr.pdf,high,yes,Official STARZ Encore Action channel; US premium network identity
