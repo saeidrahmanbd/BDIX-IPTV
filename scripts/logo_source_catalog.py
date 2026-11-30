@@ -51,6 +51,7 @@ LOCAL_LOGO_FILES = {
     "Oman Sports": "oman-sports-tv.png",
     "Wow Kids": "wow-kidz.png",
     "Wild Life": "wildearth.png",
+    "ESPN 6": "espn-6-latin-america-d2cb135b2b4f86ef5cd3.png",
 }
 
 # Exact channel/region matches from the public tv-logo/tv-logos collection.
@@ -58,6 +59,11 @@ LOCAL_LOGO_FILES = {
 TV_LOGO_HINTS = {
     "Boomerang": "countries/united-states/boomerang-us.png",
     "Boomerang UK": "countries/united-kingdom/boomerang-uk.png",
+    "And Picture": "countries/india/and-pictures-hd-in.png",
+    "Channel 5 (Singapore)": "countries/singapore/channel-5-sg.png",
+    "Dhinchaak": "countries/india/dhinchaak-in.png",
+    "Rakuten TV Viki": "misc/vod/rakuten-viki-vod.png",
+    "TheQ": "countries/india/the-q-in.png",
     "Bt Sports 2": "countries/united-kingdom/hd/bt-sport-2-hd-uk.png",
     "Comedy Central": "countries/united-states/comedy-central-us.png",
     "Cosmote Sports 1": "countries/greece/cosmote-sport-1-gr.png",
