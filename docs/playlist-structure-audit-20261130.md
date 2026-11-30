@@ -4,7 +4,7 @@
 
 Live `main` snapshot after PRs #431–#433. This audit covers playlist structure and metadata presence. Stream playback was not retested.
 
-- Source playlist Git blob SHA: `47adb62fc49bd089c510f9d451976b375d597df4`
+- Source playlist Git blob SHA: `670a2266a29fe7c903a3fe64278512c8d69a8100`
 - Total entries: **1,922**
 - Active primary entries: **1,229**
 - Backup alternatives: **640**
@@ -43,14 +43,14 @@ All logo references remain repository-hosted assets. No stream URL was added, re
 | Documentary & Wildlife | 59 | 2 | 1 |
 | Kids | 38 | 0 | 1 |
 | Religious | 55 | 2 | 7 |
-| Sports | 297 | 38 | 21 |
-| **Total** | **1,229** | **82** | **61** |
+| Sports | 297 | 37 | 21 |
+| **Total** | **1,229** | **81** | **61** |
 
 Missing country values remain blank where exact-ID or explicit identity evidence is insufficient or ambiguous. Missing logos are listed in `docs/logo-unresolved-20261130.csv`; no placeholder or unrelated artwork was assigned.
 
 ## Repairs included
 
-- Applied 21 additional verified country identity aliases and recorded their evidence in the country reconciliation ledger.
+- Applied 22 additional verified country identity aliases, including the exact DAZN 3 catalogue match and recorded their evidence in the country reconciliation ledger.
 - Restored 11 Indian Kids channels to the Kids group, consistent with the current curated-playlist policy; kept the duplicate Disney Channel feed in Backup.
 - Kept Indian Religious channels in Review under the current exclusion policy.
 - Fixed the duplicate primary channel number by assigning ACE TV Sports channel number 1261.
