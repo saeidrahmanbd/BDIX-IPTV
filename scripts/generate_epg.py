@@ -149,7 +149,7 @@ SOURCES = [
     "https://rtvonline.com/home/",
     "https://migrate.btvlive.gov.bd/channel/BTV",
     "https://maasranga.tv/full-width/program-time-schedule/",
-    ARY_DIGITAL_SOURCE,
+    "https://arydigital.tv/schedule/",
 ]
 
 PRIVATE_SOURCE_ENV = "M3U4U_XMLTV_URL"
