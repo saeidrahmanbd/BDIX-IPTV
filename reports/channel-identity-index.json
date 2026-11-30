@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T10:59:33+00:00",
+  "generated": "2026-11-30T12:33:17+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -2756,7 +2756,7 @@
         "channelwin.in@sd"
       ],
       "groups": [
-        "Religious"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -5078,9 +5078,9 @@
         "Backup",
         "Sports"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "custom.setantasports3": {
       "names": [
@@ -7023,7 +7023,7 @@
     },
     "espn2": {
       "names": [
-        "ESPN 2",
+        "ESPN 2 Argentina",
         "ESPN2"
       ],
       "ids": [
@@ -7035,8 +7035,8 @@
         "Sports"
       ],
       "streams": 3,
-      "primary": 1,
-      "backup": 2
+      "primary": 2,
+      "backup": 1
     },
     "espn6hd.sports": {
       "names": [
@@ -7496,7 +7496,7 @@
         "fgnchannel.in"
       ],
       "groups": [
-        "Religious"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -8996,7 +8996,7 @@
         "iplustv.in"
       ],
       "groups": [
-        "Religious"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -11097,26 +11097,24 @@
         "Backup",
         "International"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 2,
-      "backup": 1
+      "backup": 2
     },
     "mytimemovienetworkeast": {
       "names": [
-        "MyTime Movie Network",
-        "MyTime Movie Network Brazil"
+        "MyTime Movie Network"
       ],
       "ids": [
-        "mytimemovienetworkeast.us",
         "mytimemovienetworkeast.us@sd"
       ],
       "groups": [
         "Backup",
         "International"
       ],
-      "streams": 3,
+      "streams": 2,
       "primary": 1,
-      "backup": 2
+      "backup": 1
     },
     "mytv": {
       "names": [
@@ -13753,20 +13751,6 @@
       "streams": 1,
       "primary": 1,
       "backup": 0
-    },
-    "setantasport.sports": {
-      "names": [
-        "Setanta Sports+ 2"
-      ],
-      "ids": [
-        "setantasport.sports"
-      ],
-      "groups": [
-        "Backup"
-      ],
-      "streams": 1,
-      "primary": 0,
-      "backup": 1
     },
     "shansontv": {
       "names": [

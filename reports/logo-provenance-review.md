@@ -1,13 +1,13 @@
 # Logo Provenance Review
 
-Generated: **2026-11-30T10:59:50+00:00**
+Generated: **2026-11-30T12:33:29+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **b744cb36b4b29b31f2368407898f6bb8039e793d34d1ffe7890113c4d5048c6c**
+- IPTV-Playlist.m3u SHA-256: **5f347ca000c6cf79eb70176184555eca8e5bcbee3b3004b56d369a53231ba6d3**
 - International-Playlist.m3u SHA-256: **c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5**
 
 ## Provenance status by playlist
@@ -111,6 +111,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | ekhon-tv.png | Ekhon TV | EkhonTV.bd@SD |
 | epic-bhojpuri.png | Epic Bhojpuri | EpicBhojpuri.in@SD |
 | epic-bhojpuri.png | Epic Bhojpuri Digital | EpicBhojpuriDigital.in |
+| espn-2-latin-america-884126da40.png | ESPN 2 Argentina | ESPN2.ar |
+| espn-2-latin-america-884126da40.png | ESPN 2 Latin America | custom.espn2latinamerica |
 | espn-6-latin-america-d2cb135b2b4f86ef5cd3.png | ESPN 6 HD | ESPN6HD.sports |
 | espn-6-latin-america-d2cb135b2b4f86ef5cd3.png | ESPN 6 | custom.espn6latinamerica |
 | espn.png | ESPN | ESPN.us |
@@ -158,7 +160,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | mtv.png | MTV Local | MTV.in |
 | mtv.png | MTV Global | MTVGlobal.uk@SD |
 | mytime-movie-network.png | MyTime Movie Network (Brazil) | MyTimeMovieNetwork.br |
-| mytime-movie-network.png | MyTime Movie Network Brazil | MyTimeMovieNetworkEast.us |
 | mytime-movie-network.png | MyTime Movie Network | MyTimeMovieNetworkEast.us@SD |
 | peace-tv-bangla.png | Peace TV Bangla | PeaceTVBangla.ae |
 | peace-tv-bangla.png | Peace TV Bangla | PeaceTVBangla.in |

@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-11-30T10:58:39+00:00**
-Source playlist SHA-256: **b744cb36b4b29b31f2368407898f6bb8039e793d34d1ffe7890113c4d5048c6c**
+Generated: **2026-11-30T12:32:21+00:00**
+Source playlist SHA-256: **5f347ca000c6cf79eb70176184555eca8e5bcbee3b3004b56d369a53231ba6d3**
 
 Status: **BLOCK**
 
@@ -16,20 +16,20 @@ Status: **BLOCK**
 - Duplicate primary identities (all): **0**
 - New/changed duplicate primary identities (blocking): **0**
 - Pre-existing duplicate primary identities preserved unchanged: **0**
-- Duplicate primary channel numbers (all): **1**
+- Duplicate primary channel numbers (all): **0**
 - New/changed duplicate primary channel numbers (blocking): **0**
-- Pre-existing duplicate primary channel numbers preserved unchanged: **1**
+- Pre-existing duplicate primary channel numbers preserved unchanged: **0**
 - Permanently banned channel entries across all IPTV groups: **0**
 - Primary entries missing channel numbers: **0**
-- Primary channel-number sequence issues (non-blocking; existing row order is protected): **253**
-- Numbered review entries: **0**
+- Primary channel-number sequence issues (non-blocking; existing row order is protected): **250**
+- Numbered review entries: **3**
 - Same-ID metadata name conflicts: **0**
-- Orphan Backup entries: **10**
-- Active rows with incomplete required metadata: **170**
+- Orphan Backup entries: **8**
+- Active rows with incomplete required metadata: **125**
 - tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **0**
 - Raw resolution/geoblock name tags: **0**
-- Missing logos in active groups: **65**
+- Missing logos in active groups: **63**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **2**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
@@ -42,14 +42,14 @@ Status: **BLOCK**
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
 
 ## Channel-Number Sequence Review
-Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **253**.
+Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **250**.
 
 ## Blocking Reasons
 - duplicate stream URLs: 3
 
 ## Channel-number collision review
 
-- **1152** — PRESERVED (pre-existing): Madani Channel Bangla [Religious]; ACE TV Sports [Sports]
+No duplicate primary channel numbers.
 
 ## Permanent channel-ban blockers
 
@@ -57,17 +57,17 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- pre-existing owner-curated duplicate channel numbers preserved unchanged: 1152
-- orphan Backup entries awaiting owner review: 10
-- active entries with incomplete identity/country/logo metadata: 170
-- missing logos: 65
+- orphan Backup entries awaiting owner review: 8
+- active entries with incomplete identity/country/logo metadata: 125
+- Backup/Review/discovery entries still numbered: 3
+- missing logos: 63
 
 ## Review-queue logo gaps
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-- **Vision Punjab**
 - **Salam Bangla**
+- **Vision Punjab**
 
 ## Metadata conflicts
 

@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-11-30T10:59:33+00:00**
-IPTV-Playlist.m3u SHA-256: **b744cb36b4b29b31f2368407898f6bb8039e793d34d1ffe7890113c4d5048c6c**
+Generated: **2026-11-30T12:33:17+00:00**
+IPTV-Playlist.m3u SHA-256: **5f347ca000c6cf79eb70176184555eca8e5bcbee3b3004b56d369a53231ba6d3**
 
 Generated from the current playlist and latest available stream-health report. This review is non-destructive; no stream URL was changed or deleted.
 
@@ -22,8 +22,8 @@ Generated from the current playlist and latest available stream-health report. T
 | Metric | Count |
 |---|---:|
 | Streams tested | 1922 |
-| Reachable | 1795 |
-| Failed this check | 127 |
+| Reachable | 1785 |
+| Failed this check | 137 |
 | Persistent failures (3+ consecutive) | 3 |
 
 ### Persistent failures
@@ -75,8 +75,8 @@ Expiry is classified only when a numeric Unix timestamp is explicitly present (i
 | Star Sports 1 | Sports | 103.114.11.37:8081 | token | UNKNOWN | Not exposed |
 | Star Sports Select 1 | Sports | 103.114.11.37:8081 | token | UNKNOWN | Not exposed |
 | Star Sports Select 2 | Sports | 103.114.11.37:8081 | token | UNKNOWN | Not exposed |
-| Studio Yuva | Backup | d2gvyg6lvauoko.cloudfront.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | PTV Sports | Backup | tvsen7.aynaott.com | e | EXPIRED | 2026-07-15T08:04:11+00:00 |
+| Studio Yuva | Backup | d2gvyg6lvauoko.cloudfront.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 
 ## Xtream-Style Credential Paths
 
