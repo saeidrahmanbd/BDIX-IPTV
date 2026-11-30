@@ -101,6 +101,10 @@ def review_state(entries):
             out[stream_url_key(u)]={"group":group,"name":a.get("tvg-name","").strip(),"id":(a.get("tvg-id") or a.get("channel-id") or "").strip().lower()}
     return out
 
+def is_protected_queue_promotion(info):
+    """Return true only when the existing stream actually left every protected queue."""
+    return attrs(info).get("group-title", "").strip() not in EXCLUDE
+
 
 def permanently_banned_playlist_errors(entries):
     """Return permanent-ban matches across every IPTV playlist group only.
@@ -149,7 +153,7 @@ def main():
         groups=cur_all_groups.get(stream_url_key(u),set())
         if groups & {"Backup","Review","New Channels","New Backups"}: quarantined.append((a.get("tvg-name",""),u,next(iter(groups & {"Backup","Review","New Channels","New Backups"}))))
         elif not groups: (approved_removed if (approved_removal(u) or is_authorized_removal(info,u) ) else removed).append((a.get("tvg-name",""),u))
-    old_review=review_state(old); cur_review=review_state(current); current_by_url={stream_url_key(u):(a,u) for _,a,u in current}
+    old_review=review_state(old); cur_review=review_state(current); current_by_url={stream_url_key(u):(info,a,u) for info,a,u in current}
     review_reclassified=[]; review_promoted=[]; review_removed=[]
     for url,state in old_review.items():
         cur=cur_review.get(url)
@@ -157,8 +161,9 @@ def main():
             if (state["group"],cur["group"]) not in {("Backup","Review"),("Not Playing","Review")}:
                 review_reclassified.append((state["name"],url,state["group"],cur["group"]))
         elif not cur and url in current_by_url:
-            # No owner-migration exception exists in the owner-curated architecture.
-            review_promoted.append((state["name"],url,state["group"]))
+            current_info,current_meta,current_url=current_by_url[url]
+            if is_protected_queue_promotion(current_info):
+                review_promoted.append((state["name"],url,state["group"]))
         elif not cur and url not in current_by_url: review_removed.append((state["name"],url,state["group"]))
     current_chno_collisions = primary_channel_number_collisions(current)
     baseline_chno_collisions = primary_channel_number_collisions(old)
