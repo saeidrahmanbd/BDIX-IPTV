@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-11-30T12:32:20.171661+00:00**
-Source playlist SHA-256: **5f347ca000c6cf79eb70176184555eca8e5bcbee3b3004b56d369a53231ba6d3**
+Generated: **2026-11-30T13:19:13.983657+00:00**
+Source playlist SHA-256: **4e54170bbb425fb480ef8df6e4b2295196e1a7a3ba417b205d5be0ad4bc1b75a**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -12,7 +12,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - IDs with multiple streams: **331**
 - Duplicate stream URLs: **3**
 - Metadata conflicts: **0**
-- Same-name / different-ID collisions: **5**
+- Same-name / different-ID collisions: **4**
 - Cross-queue same-ID name variants (review): **0**
 - Cross-queue normalized-name/different-ID groups (review): **16**
 - Cross-country backup collisions: **0**
@@ -38,6 +38,12 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Signed/tokenized stream URLs: **14**
 - Embedded Xtream-style credential paths (redacted): **16**
 
+
+## Duplicate Stream URL Conflicts
+
+- `e5376e46cba92a81` — DD Rajasthan [Indian Entertainment] (DDRajasthan.in@SD); DD Rajasthan [Backup] (DDRajasthan.in@SD)
+- `eb4216b599331510` — DD Himachal Pradesh [Indian Entertainment] (DDHimachalPradesh.in@SD); DD Himachal Pradesh [Backup] (DDHimachalPradesh.in@SD)
+- `dfbdabe649cc3026` — DD Jharkhand [Indian Entertainment] (DDJharkhand.in@SD); DD Jharkhand [Backup] (DDJharkhand.in@SD)
 
 ## Primary Metadata Completeness
 
@@ -335,9 +341,10 @@ No same-ID label variants found across groups.
 ### custom.bdix.dhoom-music-bangla (2 streams)
 - Dhoom Music Bangla — Indian Bangla — https://cdn.devm3u.top/server5/dhoom.m3u8
 - Dhoom Music Bangla — Backup — http://103.175.73.12:8080/live/378/378_0.m3u8
-### custom.beinsports.qa (2 streams)
+### custom.beinsports.qa (3 streams)
 - beIN SPORTS — Sports — https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
 - beIN SPORTS — Backup — http://ua.online24.pm/play/1101/350B326FB34F4B8/video.m3u8
+- beIN SPORTS — Backup — https://tvsen6.aynaott.com/beinsports/index.m3u8
 ### custom.beinsports1 (4 streams)
 - beIN SPORTS 1 — Sports — http://27.124.71.27/beIN_Sports_1/index.m3u8
 - beIN SPORTS 1 — Backup — http://s.only4.tv/5588/index.m3u8

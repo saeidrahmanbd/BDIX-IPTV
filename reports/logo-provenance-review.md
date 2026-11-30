@@ -1,13 +1,13 @@
 # Logo Provenance Review
 
-Generated: **2026-11-30T12:33:29+00:00**
+Generated: **2026-11-30T13:20:23+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **5f347ca000c6cf79eb70176184555eca8e5bcbee3b3004b56d369a53231ba6d3**
+- IPTV-Playlist.m3u SHA-256: **4e54170bbb425fb480ef8df6e4b2295196e1a7a3ba417b205d5be0ad4bc1b75a**
 - International-Playlist.m3u SHA-256: **c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5**
 
 ## Provenance status by playlist
@@ -148,7 +148,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | gtc-punjabi.png | GTC Punjabi UK | GTCPunjabi.in@UK |
 | gtc-punjabi.png | GTC Punjabi US | GTCPunjabi.in@US |
 | hbo.png | HBO | HBOAsia.sg@SD |
-| hbo.png | HBO Sur ² | custom.hbosur2 |
+| hbo.png | HBO Sur 2 | custom.hbosur2 |
 | kronehit-777ac4e59e.png | Kronehit | custom.kronehit |
 | kronehit-777ac4e59e.png | Kronehit TV | custom.kronehittv |
 | m-sports.png | AYM Sports | M-Sports |
