@@ -6,6 +6,10 @@ from datetime import datetime, timezone, timedelta
 from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import parse_qsl, urlsplit
+from stream_credential_policy import (
+    is_static_scn_route_selector, is_xtream_credential_path,
+    signed_access_query_keys,
+)
 
 PLAYLIST = Path("IPTV-Playlist.m3u")
 HEALTH = Path("reports/stream-health.md")
@@ -67,7 +71,7 @@ def playlist_rows():
     return result
 
 def main():
-    streamtest, signed, xtream, proxies, api_relays = [], [], [], [], []
+    streamtest, signed, xtream, proxies, api_relays, static_routes = [], [], [], [], [], []
     for row in playlist_rows():
         if not row["url"]:
             continue
@@ -76,16 +80,17 @@ def main():
         item = {"name":row["name"], "group":row["group"], "host":host, "path":path}
         if "/streamtest/" in path.lower():
             streamtest.append(item)
-        qkeys = sorted({part.split("=",1)[0].lower() for part in u.query.split("&")
-                        if part and part.split("=",1)[0].lower() in TOKEN_KEYS})
+        qkeys = signed_access_query_keys(row["url"])
         if qkeys:
             expiry_epoch = token_expiry(row["url"])
             expiry_state, expiry_utc = expiry_status(expiry_epoch)
             signed.append({**item, "keys": ", ".join(qkeys),
                            "expiry_state": expiry_state, "expiry_utc": expiry_utc})
-        if re.search(r"/live/[^/?#]+/[^/?#]+/[^/?#]+\.ts(?:[?#]|$)", path, re.I):
+        if is_static_scn_route_selector(row["url"]):
+            static_routes.append(item)
+        if is_xtream_credential_path(row["url"]):
             safe_path = re.sub(r"(/live/)[^/]+/[^/]+/([^/]+\.ts)", r"\1[REDACTED]/[REDACTED]/\2", path, flags=re.I)
-            xtream.append({**item,"path":safe_path})
+            xtream.append({**item, "path": safe_path})
         if host.lower() in PROXY_HOSTS:
             proxies.append(item)
         if host.lower() == "homair-tv-production.up.railway.app" and path.lower().startswith("/api/play/"):
@@ -108,10 +113,11 @@ def main():
         "# Stream Risk Review", "",
         f"Generated: **{datetime.now(timezone.utc).isoformat(timespec='seconds')}**",
         f"IPTV-Playlist.m3u SHA-256: **{hashlib.sha256(PLAYLIST.read_bytes()).hexdigest()}**", "",
-        "Generated from the current playlist and latest available stream-health report. This review is non-destructive; no stream URL was changed or deleted.", "",
+        "Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.", "",
         "## Summary", "",
         f"- /streamtest/ endpoints: **{len(streamtest)}**",
         f"- Signed/token-query endpoints: **{len(signed)}**",
+        f"- Static route-selector parameters (not auth tokens): **{len(static_routes)}**",
         f"- Signed endpoints with expired embedded expiry: **{sum(x['expiry_state'] == 'EXPIRED' for x in signed)}**",
         f"- Signed endpoints expiring within 72 hours: **{sum(x['expiry_state'] == 'EXPIRING_WITHIN_72H' for x in signed)}**",
         f"- Signed endpoints with no parseable expiry: **{sum(x['expiry_state'] == 'UNKNOWN' for x in signed)}**",
@@ -131,6 +137,10 @@ def main():
               "Expiry is classified only when a numeric Unix timestamp is explicitly present (including the exp field inside hdnts). No signature/token values are written to this report.", "",
               "| Channel | Group | Host | Parameter names | Expiry status | Expiry (UTC) |", "|---|---|---|---|---|---|"]
     lines += [f"| {x['name']} | {x['group']} | {x['host']} | {x['keys']} | {x['expiry_state']} | {x['expiry_utc'] or 'Not exposed'} |" for x in signed] or ["| — | — | — | — | — | — |"]
+    lines += ["", "## Static Route Selector Parameters", "",
+              "The exact token=scn marker is a static route selector, not a per-user authentication token.", "",
+              "| Channel | Group | Host | Parameter |", "|---|---|---|---|"]
+    lines += [f"| {x['name']} | {x['group']} | {x['host']} | token=scn |" for x in static_routes] or ["| — | — | — | — |"]
     lines += ["", "## Xtream-Style Credential Paths", "",
               "Credentials are intentionally redacted; only the host and safe route pattern are shown.", "",
               "| Channel | Group | Host | Redacted path |", "|---|---|---|---|"]
@@ -146,7 +156,8 @@ def main():
               "- Keep fragile routes unchanged until a working, authorized replacement is confirmed.",
               "- Test streamtest endpoints in the target IPTV player; the path name alone does not prove a route is dead.",
               "- Do not strip or rewrite signed query parameters blindly; they may be source/session-bound.",
-              "- Move Xtream credentials out of the public playlist when authorized replacement routing exists, and rotate exposed credentials as appropriate.",
+              "- Keep Xtream credential paths and signed-token routes out of active playback groups; Review preserves them only for owner investigation.",
+              "- Rotate account credentials that appeared in a public repository revision; moving a row to Review does not remove values from Git history.",
               "- Replace primary proxy/worker routes with verified direct URLs where possible; do not silently delete Backup entries.", ""]
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text("\n".join(lines), encoding="utf-8")
