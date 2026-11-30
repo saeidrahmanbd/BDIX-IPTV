@@ -10,6 +10,7 @@
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
+    "logos/../outside.png",
     "logos/../secret.png",
     "logos/10-tv-6c9aa3e23f.png",
     "logos/15-plus-music-7d60391fa1.png",
@@ -827,6 +828,7 @@
     "logos/star-channel-colombia-8eaa8f6d2c.png",
     "logos/star-gold-96d25c42cb.png",
     "logos/star-vijay-uk-b2915687e5.png",
+    "logos/station.png",
     "logos/stingray-greatest-hits-c8bdd84a88.jpg",
     "logos/stingray-romance-latino-2834f6a33e.png",
     "logos/stingray-tiktok-radio-7a6c338c54.svg",
@@ -950,6 +952,9 @@
     "logos/../elsewhere/inside-repo.png": [
       "tests/test_automation_v2_international_discovery.py",
       "tests/test_automation_v2_iptv_discovery.py"
+    ],
+    "logos/../outside.png": [
+      "tests/test_metadata_normalization_logo_paths.py"
     ],
     "logos/../secret.png": [
       "tests/test_automation_v2_iptv_metadata_repair.py"
@@ -3461,6 +3466,9 @@
     ],
     "logos/star-vijay-uk-b2915687e5.png": [
       "reports/logo-source-registry.json"
+    ],
+    "logos/station.png": [
+      "tests/test_metadata_normalization_logo_paths.py"
     ],
     "logos/stingray-greatest-hits-c8bdd84a88.jpg": [
       "reports/logo-source-registry.json"
