@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-11-30T15:53:09+00:00**
+Generated: **2026-11-30T16:37:45+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **f83c0e59270ac0d5f90b0b8390f1e441e3634a017e413a319fa67e8601c4dd59**
+- IPTV-Playlist.m3u SHA-256: **4a462ab169b3cfdf5678bd290a45dfe7c3299933e5231f173d13b38fa6d0c4f5**
 - International-Playlist.m3u SHA-256: **c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 121 | 2 | 1796 |
+| IPTV-Playlist.m3u | 0 | 122 | 2 | 1795 |
 | International-Playlist.m3u | 0 | 999 | 0 | 2380 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4176**
+- Logos needing attribution review: **4175**
 - Unofficial fallback logos: **2**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4176 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4175 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -202,7 +202,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | ten-sports-pakistan-34682c032cf2dc5d12e9.png | Ten Sports Pakistan | TenSportsPakistan.pk@SD |
 | the-graham-norton-show-d8e28cde5a5fc8f7f370.png | Graham Norton Germany | GrahamNortonGermany.intl |
 | the-graham-norton-show-d8e28cde5a5fc8f7f370.png | The Graham Norton Show | TheGrahamNortonShow.intl |
-| tnt-sports-1.png | TNT Sport 1 | 019de785-3a0f-7a8d-aa40-1bc1d60c9817 |
+| tnt-sports-1.png | TNT Sports 1 | 019de785-3a0f-7a8d-aa40-1bc1d60c9817 |
 | tnt-sports-1.png | TNT Sports | custom.tntsports |
 | tnt-sports-1.png | TNT Sports Premium | custom.tntsportspremium |
 | tvs-drive-in-movie-576p-d0b4166233.png | TVS Drive In Movie | TVSDriveInMovie.us@SD |

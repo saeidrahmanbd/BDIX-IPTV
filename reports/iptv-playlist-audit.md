@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-11-30T15:52:00.495354+00:00**
-Source playlist SHA-256: **f83c0e59270ac0d5f90b0b8390f1e441e3634a017e413a319fa67e8601c4dd59**
+Generated: **2026-11-30T16:36:34.445120+00:00**
+Source playlist SHA-256: **4a462ab169b3cfdf5678bd290a45dfe7c3299933e5231f173d13b38fa6d0c4f5**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -18,7 +18,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **59**
+- Logo exceptions requiring repair: **58**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1919**
@@ -27,12 +27,12 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Primary channel-number collisions: **0**
 - Primary channel-number sequence issues (review only): **251**
 - Primary entries missing channel numbers: **0**
-- Primary entries missing tvg-country: **47**
+- Primary entries missing tvg-country: **46**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **12**
+- Alphabetical ordering issues: **13**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **10**
@@ -47,7 +47,7 @@ None.
 ## Primary Metadata Completeness
 
 Missing country/language values are informational, not a reason to delete, reclassify, or block otherwise valid channel entries. Only trusted exact-ID source metadata should be used to fill these fields.
-- Active primary entries missing tvg-country: **47**
+- Active primary entries missing tvg-country: **46**
 - Active primary entries missing tvg-language: **0**
 
 | Group | Missing tvg-country | Missing tvg-language |
@@ -55,7 +55,7 @@ Missing country/language values are informational, not a reason to delete, recla
 | Documentary & Wildlife | 2 | 0 |
 | International | 24 | 0 |
 | Religious | 1 | 0 |
-| Sports | 20 | 0 |
+| Sports | 19 | 0 |
 
 ## Review Queue Country Verification
 
@@ -1511,6 +1511,7 @@ Category block order: OK.
 - **Sports** — **Racing Australia** appears after **RACING | Hagerty**
 - **Sports** — **Sport 1 (Hungary)** appears after **Sport (Slovakia)**
 - **Sports** — **Sport1 (Czech Republic)** appears after **Sport TV**
+- **Sports** — **TNT Sports** appears after **TNT Sports 1**
 - **Sports** — **viju+ Sport** appears after **Vía X Sport**
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
 
@@ -1567,7 +1568,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1860**
+- Healthy/local references: **1861**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1616,7 +1617,6 @@ Active playlist entries with missing or invalid logo references. These rows are 
 - **Cowboy TV** [cowboytv] — Sports — missing — (missing logo reference)
 - **DSports 1** [dsports1.sports] — Sports — missing — (missing logo reference)
 - **FrankenPlus** [frankenplus.intl] — Sports — missing — (missing logo reference)
-- **Lucha Plus** [lucha plus] — Sports — missing — (missing logo reference)
 - **MVMT Culture** [mvmt culture] — Sports — missing — (missing logo reference)
 - **Nascar** [nascar.intl] — Sports — missing — (missing logo reference)
 - **Pickle TV** [pickle tv] — Sports — missing — (missing logo reference)
@@ -1639,7 +1639,7 @@ Active playlist entries with missing or invalid logo references. These rows are 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **59**
+- missing: **58**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
