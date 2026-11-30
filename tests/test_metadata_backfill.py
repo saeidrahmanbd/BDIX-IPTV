@@ -189,5 +189,29 @@ class MetadataBackfillTests(unittest.TestCase):
             sum(line.startswith("#EXTINF:") for line in updated.splitlines()),
         )
 
+
+    def test_exact_yupptv_and_uk_fast_feed_language_and_country_overrides(self):
+        playlist = (
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="ColourBlind.intl" tvg-country="IN" tvg-language="hin" group-title="Indian Movies",Colour Blind\n'
+            "https://example.invalid/colour.m3u8\n"
+            '#EXTINF:-1 tvg-id="BestThrillerTV.intl" tvg-language="und" group-title="International",Best Thriller TV\n'
+            "https://example.invalid/thriller.m3u8\n"
+            '#EXTINF:-1 tvg-id="GBAJ400045P5" tvg-language="und" group-title="International",Popflix\n'
+            "https://example.invalid/popflix.m3u8\n"
+            '#EXTINF:-1 tvg-id="Wipeout Xtra Powered by Banijay" tvg-country="US" tvg-language="eng" group-title="International",Wipeout Xtra Powered by Banijay\n'
+            "https://example.invalid/wipeout.m3u8\n"
+        )
+        updated, metrics = update_playlist(playlist, {})
+        self.assertIn('tvg-id="ColourBlind.intl" tvg-country="IN" tvg-language="eng"', updated)
+        self.assertIn('tvg-id="BestThrillerTV.intl" tvg-language="eng"', updated)
+        self.assertIn('tvg-id="GBAJ400045P5" tvg-country="GB" tvg-language="eng"', updated)
+        self.assertIn('tvg-id="Wipeout Xtra Powered by Banijay" tvg-country="GB"', updated)
+        self.assertEqual(
+            [line for line in playlist.splitlines() if line.startswith(("http://", "https://"))],
+            [line for line in updated.splitlines() if line.startswith(("http://", "https://"))],
+        )
+
+
 if __name__ == "__main__":
     unittest.main()
