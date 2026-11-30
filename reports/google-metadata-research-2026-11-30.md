@@ -149,3 +149,43 @@ Country-specific Eurosport feed names were matched to their localized editions: 
 ## Deliberately left unresolved
 
 No country is assigned where the evidence identifies a pan-regional feed or does not uniquely establish the channel's originating country. The CRTC source identifies 360TuneBox as originating in Poland; its prior NL tag was corrected to PL. XITE 90s Throwback remains unresolved because the available Canadian carriage evidence establishes distribution, not country of origin or audio language. Four missing logos were repaired using matching repository-local artwork: G Series Drama (stream path `gseriesDrama`), The Graham Norton Show (the dedicated show channel), More Than Sports TV (official channel logo), and Win Sports (shared brand identity for Win Sports 2). The remaining logo gaps require exact artwork matching and local asset verification.
+
+
+## Follow-up Google research: additional country and language corrections
+
+This follow-up applies the additional source-backed corrections below. Country changes include explicit origin/market corrections where the old value conflicted with the broadcaster's own records; language codes reflect the actual feed, not just the channel's country.
+
+### Country and identity evidence
+- Albania Music — Albania (AL): the exact AlbKanaleMusicTV stream is listed as an Albanian service in the iptv-org playlist issue: https://github.com/iptv-org/iptv/issues/48045
+- Baraza Music TV — Greece (GR): Baraza's own music service is Greek and offers Greek music channels: https://baraza.tv/
+- Graham Norton Germany — Germany (DE): this is the Rakuten Germany feed; the programme remains English-language.
+- XITE 90s Throwback — Netherlands (NL): XITE Networks is the Dutch-origin broadcaster; Canadian carriage is distribution evidence, not country of origin: https://newsroom.xite.com/234545-xite-introduces-seven-new-channels-on-samsung-tv-plus-in-canada/
+- ESPN Premium — Argentina (AR): ESPN Premium is the Argentina-specific premium sports feed: https://iptv-org.github.io/channels/ar/ESPNPremium
+- Lucha Plus — Mexico (MX): Mexican lucha-libre service: https://luchaplus.com/
+- More Than Sports TV — Germany (DE): broadcaster/rights listing: https://mavise.obs.coe.int/advanced-search?provider=17965 ; https://morethansports.tv/
+- TNT Sports — United Kingdom (GB): UK TNT Sports service: https://www.tntsports.co.uk/ ; https://www.tntsports.co.uk/legal/
+- MVMT Culture — United States (US): playlist feed is supplied by The Grappling Network/SportsTribal, a US-origin grappling channel: https://thegrapplingnetwork.com/
+- beIN ESP — United States (US): the stream is the US Xumo/Amagi Spanish-language beIN feed (beIN SPORTS XTRA Ñ): https://www.xumo.com/ ; https://www.beinsports.com/en-us
+- The Islamic Network (TIN TV) — Trinidad and Tobago (TT): the national telecom regulator lists Darut Tarbiyah The Islamic Network in its television broadcaster register: https://tatt.org.tt/stakeholder/broadcasting/television-broadcasters/
+- Hadi TV 1 and Hadi TV Dua — Iraq (IQ): Hadi TV Global Network is based in Iraq; its official channel app identifies Hadi TV 1 as Urdu/English and Dua Channel as Arabic: https://play.google.com/store/apps/details?id=com.dijlah.haditv ; https://apps.apple.com/us/app/hadi-tv-live/id6835442544
+- Al Wafa Tarim TV — Indonesia (ID): broadcaster's own site and channel record identify Indonesia, Indonesian and Malay: https://live.alwafatarim.tv/ ; https://iptv-org.pro/channels/id/al-wafa-tarim/
+
+### Language corrections and completions
+- IBN TV — English, Urdu and Gujarati; IBN TV Africa — English and Swahili: official owner Al Itrah: https://alitrah.co.tz/initiatives/ibn-tv-dar-es-salaam/ ; https://alitrah.co.tz/initiatives/ibn-tv-africa/
+- Izzah TV — Indonesian: official Izzah TV site and app: https://www.izzah.tv/ ; https://play.google.com/store/apps/details?hl=id&id=com.sunflower.izzah
+- Noor TV UK — Urdu: https://24sat.com/channel/gb/noor-tv-uk/
+- Safeer TV — Arabic and English: https://safeertv.com/about-us/ ; https://channelpeek.com/watch/zy5NUS-safeer-tv
+- Takbeer TV — Urdu (corrected from the earlier incorrect Arabic assignment): Ofcom states the channel broadcasts mainly in Urdu: https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/bulletins/broadcast-bulletins/2017/issue-332-ofcom-broadcast-on-demand-bulletin.pdf
+- Saudi Sunnah — Arabic: official Saudi Sunnah service.
+- Velayat TV — Persian: official broadcaster and satellite language listing: https://velayat.tv/aboutus/ ; https://www.satfrq.com/EN/Language/persian
+- Fazal TV — English: Pakistan feed record: https://webtv.pk/channel/fazaltv-pk
+- Muslim Network TV — English: official broadcaster: https://www.muslimnetwork.tv/about/ ; https://www.muslimnetwork.tv/live-stream/
+- The Islamic Network (TIN TV) — English: broadcaster's Trinidad and Tobago channel listing: https://tatt.org.tt/stakeholder/broadcasting/television-broadcasters/
+- Hadi TV 1 — English and Urdu; Hadi TV Dua — Arabic: official Hadi TV channel app: https://apps.apple.com/us/app/hadi-tv-live/id6835442544
+- Al Wafa Tarim TV — Indonesian and Malay: https://iptv-org.pro/channels/id/al-wafa-tarim/
+- ESPN 3 — corrected to Spanish for the Latin American feed; the previous English value was inherited from a different Backup feed and did not describe the primary Latin American channel.
+- WPT — English: official World Poker Tour channel identity.
+
+## Follow-up validation
+
+No stream URLs, channel IDs, groups, or entry count are changed. This follow-up corrects the additional country/language fields above while retaining unresolved rows where evidence is insufficient.
