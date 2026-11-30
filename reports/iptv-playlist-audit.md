@@ -1,16 +1,16 @@
 # IPTV Playlist Audit
-Generated: **2026-11-30T13:26:14.098518+00:00**
-Source playlist SHA-256: **4e54170bbb425fb480ef8df6e4b2295196e1a7a3ba417b205d5be0ad4bc1b75a**
+Generated: **2026-11-30T14:07:09.306328+00:00**
+Source playlist SHA-256: **22824456c59b346f075a0a819dc88edfce5cd911a8915abfdb26b194a8b1d445**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1922**
+- Playlist entries: **1919**
 - Unique channel IDs: **1271**
 - IDs with multiple streams: **331**
-- Duplicate stream URLs: **3**
+- Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **4**
 - Cross-queue same-ID name variants (review): **0**
@@ -18,16 +18,16 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **4**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **65**
+- Logo exceptions requiring repair: **63**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1922**
+- Logo references checked: **1919**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **22**
 - Primary channel-number collisions: **0**
-- Primary channel-number sequence issues (review only): **250**
+- Primary channel-number sequence issues (review only): **251**
 - Primary entries missing channel numbers: **0**
-- Primary entries missing tvg-country: **82**
+- Primary entries missing tvg-country: **80**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
@@ -41,22 +41,20 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 
 ## Duplicate Stream URL Conflicts
 
-- `e5376e46cba92a81` — DD Rajasthan [Indian Entertainment] (DDRajasthan.in@SD); DD Rajasthan [Backup] (DDRajasthan.in@SD)
-- `eb4216b599331510` — DD Himachal Pradesh [Indian Entertainment] (DDHimachalPradesh.in@SD); DD Himachal Pradesh [Backup] (DDHimachalPradesh.in@SD)
-- `dfbdabe649cc3026` — DD Jharkhand [Indian Entertainment] (DDJharkhand.in@SD); DD Jharkhand [Backup] (DDJharkhand.in@SD)
+None.
 
 ## Primary Metadata Completeness
 
 Missing country/language values are informational, not a reason to delete, reclassify, or block otherwise valid channel entries. Only trusted exact-ID source metadata should be used to fill these fields.
-- Active primary entries missing tvg-country: **82**
+- Active primary entries missing tvg-country: **80**
 - Active primary entries missing tvg-language: **0**
 
 | Group | Missing tvg-country | Missing tvg-language |
 |---|---:|---:|
 | Documentary & Wildlife | 2 | 0 |
-| International | 40 | 0 |
+| International | 39 | 0 |
 | Religious | 2 | 0 |
-| Sports | 38 | 0 |
+| Sports | 37 | 0 |
 
 ## Review Queue Country Verification
 
@@ -72,7 +70,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 
 No same-ID label variants found across groups.
 
-- Same normalized name: Amar Bangla [aamarbangla.in] (Indian Bangla); Amar Bangla [amarbangla.bd] (Backup)
+- Same normalized name: Amar Bangla [aamarbangla.in] (Indian Bangla); Amar Bangla [amarbangla.bd] (Bangladesh)
 - Same normalized name: ATN Bangla [atnbangla.bd] (Backup); ATN Bangla [atnbangla.bd] (Bangladesh); ATN Bangla [atnbangla.bd@sd] (Review)
 - Same normalized name: BHI Channel [bhi.channel.in] (Indian Bangla); BHI Channel [custom.bhichannelbackup] (Backup)
 - Same normalized name: Colors Bangla [colorsbangla.in@hd] (Indian Bangla); Colors Bangla [colorsbangla.in@sd] (Review)
@@ -509,14 +507,12 @@ No same-ID label variants found across groups.
 ### ddharyana.in@sd (2 streams)
 - DD Haryana — Indian Entertainment — https://d2lk5u59tns74c.cloudfront.net/out/v1/950fc69666474351bde0a32b9600c804/index.m3u8
 - DD Haryana — Backup — https://fta.ektv.in/live/580/master.m3u8
-### ddhimachalpradesh.in@sd (3 streams)
+### ddhimachalpradesh.in@sd (2 streams)
 - DD Himachal Pradesh — Indian Entertainment — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8
 - DD Himachal Pradesh — Backup — https://fta.ektv.in/live/575/master.m3u8
-- DD Himachal Pradesh — Backup — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8?
-### ddjharkhand.in@sd (3 streams)
+### ddjharkhand.in@sd (2 streams)
 - DD Jharkhand — Indian Entertainment — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e8c3741f8c154d3185831f4e31777fb2/index.m3u8
 - DD Jharkhand — Backup — https://cdn.pishow.tv/ott/live/1617/master.m3u8
-- DD Jharkhand — Backup — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e8c3741f8c154d3185831f4e31777fb2/index.m3u8?
 ### ddkashir.in@sd (2 streams)
 - DD Kashir — Indian Entertainment — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8
 - DD Kashir — Backup — https://cdn.pishow.tv/ott/live/16/master.m3u8
@@ -538,10 +534,9 @@ No same-ID label variants found across groups.
 ### ddpunjabi.in@sd (2 streams)
 - DD Punjabi — Indian Entertainment — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8
 - DD Punjabi — Backup — http://163.61.226.31:9981/stream/channelid/2094424586?profile=pass
-### ddrajasthan.in@sd (3 streams)
+### ddrajasthan.in@sd (2 streams)
 - DD Rajasthan — Indian Entertainment — https://d2lk5u59tns74c.cloudfront.net/out/v1/5b6bbbf682b741ecbe279f75a4a9a3e6/index.m3u8
 - DD Rajasthan — Backup — https://cdn.pishow.tv/ott/live/34/master.m3u8
-- DD Rajasthan — Backup — https://d2lk5u59tns74c.cloudfront.net/out/v1/5b6bbbf682b741ecbe279f75a4a9a3e6/index.m3u8?
 ### ddsahyadri.in@sd (2 streams)
 - DD Sahyadri — Indian Entertainment — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/66dcc3ebe182447ba42837e746cf0c7c/index.m3u8
 - DD Sahyadri — Backup — https://fta.ektv.in/live/187/master.m3u8
@@ -1441,6 +1436,7 @@ None.
 
 ## Primary Channel-Number Sequence (Review Only)
 
+- **Ananda TV** — expected channel number a number above 1263, found 1
 - **ATN News** — expected channel number a number above 846, found 5
 - **Bangla Vision** — expected channel number a number above 872, found 8
 - **Channel 16** — expected channel number a number above 19, found 16
@@ -1490,7 +1486,6 @@ None.
 - **A-Plus TV** — expected channel number a number above 935, found 727
 - **Ary Digital** — expected channel number a number above 729, found 391
 - **aur LIFE** — expected channel number a number above 740, found 392
-- **AVT Khyber** — expected channel number a number above 392, found 100
 
 ## Malformed EXTINF Entries
 
@@ -1560,7 +1555,7 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1857**
+- Healthy/local references: **1856**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1574,7 +1569,6 @@ Active playlist entries with missing or invalid logo references. These rows are 
 - **Oye Music** [oyemusic.in] — Indian Music — missing — (missing logo reference)
 - **Rana Cable Music** [custom.ranacablemusic] — Indian Music — missing — (missing logo reference)
 - **Comedy Tadka** [comedytadka.intl] — Indian Entertainment — missing — (missing logo reference)
-- **Hum Sitarey** [hum_sitarey] — Pakistani — missing — (missing logo reference)
 - **Best Thriller TV** [bestthrillertv.intl] — International — missing — (missing logo reference)
 - **Cinevault Murder and Mayhem** [cinevaultmurder.us] — International — missing — (missing logo reference)
 - **EN | FX2** [fx2] — International — missing — (missing logo reference)
@@ -1606,7 +1600,6 @@ Active playlist entries with missing or invalid logo references. These rows are 
 - **Muslim Network TV** [muslimnetworktv.us] — Religious — missing — (missing logo reference)
 - **Qatar Quran TV** [qatarqurantv.qa] — Religious — missing — (missing logo reference)
 - **The Islamic Network (TIN TV)** [theislamicnetwork.us] — Religious — missing — (missing logo reference)
-- **Velayat TV** [velayattv.ir] — Religious — missing — (missing logo reference)
 - **Bein ESP** [beinesp.intl] — Sports — missing — (missing logo reference)
 - **Chrono** [chrono.intl] — Sports — missing — (missing logo reference)
 - **Cornhole TV** [cornhole tv] — Sports — missing — (missing logo reference)
@@ -1638,7 +1631,7 @@ Active playlist entries with missing or invalid logo references. These rows are 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **65**
+- missing: **63**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

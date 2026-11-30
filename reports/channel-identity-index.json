@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T13:27:10+00:00",
+  "generated": "2026-11-30T14:08:04+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -779,11 +779,11 @@
         "amarbangla.bd"
       ],
       "groups": [
-        "Backup"
+        "Bangladesh"
       ],
       "streams": 1,
-      "primary": 0,
-      "backup": 1
+      "primary": 1,
+      "backup": 0
     },
     "amarbangladigital": {
       "names": [
@@ -5925,9 +5925,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 3,
+      "streams": 2,
       "primary": 1,
-      "backup": 2
+      "backup": 1
     },
     "ddjharkhand": {
       "names": [
@@ -5940,9 +5940,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 3,
+      "streams": 2,
       "primary": 1,
-      "backup": 2
+      "backup": 1
     },
     "ddkashir": {
       "names": [
@@ -6101,9 +6101,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 3,
+      "streams": 2,
       "primary": 1,
-      "backup": 2
+      "backup": 1
     },
     "ddsahyadri": {
       "names": [

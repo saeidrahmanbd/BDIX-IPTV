@@ -1,30 +1,30 @@
 # Update Report
 
-_Last generated: **2026-11-30 13:27 UTC**_
+_Last generated: **2026-11-30 14:08 UTC**_
 
-Source playlist SHA-256: **4e54170bbb425fb480ef8df6e4b2295196e1a7a3ba417b205d5be0ad4bc1b75a**
+Source playlist SHA-256: **22824456c59b346f075a0a819dc88edfce5cd911a8915abfdb26b194a8b1d445**
 
 | Metric | Current |
 |---|---:|
-| Streams | **1922** |
-| Active Channel Identities | **1229** |
-| Active Primary Streams | **1229** |
-| Bangladesh | **73** |
+| Streams | **1919** |
+| Active Channel Identities | **1230** |
+| Active Primary Streams | **1230** |
+| Bangladesh | **74** |
 | India | **361** |
-| Backup Stream Entries | **640** |
-| IPTV Local Logos | **96.6%** |
+| Backup Stream Entries | **636** |
+| IPTV Local Logos | **96.7%** |
 | IPTV EPG Programme Coverage | **PENDING** |
 | IPTV EPG Mapping | **PENDING** |
-| Stream Health Tested | **1922** |
-| Stream Health Failures | **134** |
+| Stream Health Tested | **1919** |
+| Stream Health Failures | **128** |
 | Persistent Failures | **3** |
-| Near-Duplicate URL Families | **12** |
-| Audit findings (review warnings included) | **79** |
-| Pre-Publish Gate | **BLOCK** |
-| Pre-Publish Gate Generated | **2026-11-30T13:26:14+00:00** |
+| Near-Duplicate URL Families | **9** |
+| Audit findings (review warnings included) | **74** |
+| Pre-Publish Gate | **PASS** |
+| Pre-Publish Gate Generated | **2026-11-30T14:07:10+00:00** |
 
 ## Quality Controls 
-- Duplicate stream URLs: **3**
+- Duplicate stream URLs: **0**
 - Metadata conflicts (canonical primary scope): **0**
 - Same-name / different-ID collisions (canonical primary scope): **4**
 - Cross-queue metadata identity variants: **0**
@@ -32,7 +32,7 @@ Source playlist SHA-256: **4e54170bbb425fb480ef8df6e4b2295196e1a7a3ba417b205d5be
 - Duplicate primary identities: **0**
 - Primary channel-number collisions: **0**
 - Primary entries missing channel numbers: **0**
-- Logo exceptions: **65**
+- Logo exceptions: **63**
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
 - Alphabetical ordering issues: **11**
@@ -42,7 +42,7 @@ Source playlist SHA-256: **4e54170bbb425fb480ef8df6e4b2295196e1a7a3ba417b205d5be
 - Stream health is non-destructive and keeps per-URL failure history.
 - Backup streams are never automatically deleted because of health failures.
 - `Backup` stores alternate streams; `Review`, `New Channels`, and `New Backups` are review-only queues and are excluded from Xtream.
-- Pre-publish gate status: **BLOCK**
+- Pre-publish gate status: **PASS**
 - Canonical channel identity index: reports/channel-identity-index.json
 
 ## Counting Scope
@@ -62,14 +62,14 @@ Source playlist SHA-256: **4e54170bbb425fb480ef8df6e4b2295196e1a7a3ba417b205d5be
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-11-30T13:26:14.098518+00:00** | **CURRENT** |
+| Playlist audit | **2026-11-30T14:07:09.306328+00:00** | **CURRENT** |
 | EPG coverage / two-playlist inventory | **2026-11-30T13:13:25+00:00** | **PENDING — guide missing or freshness not PASS** |
-| Stream health | **2026-11-30T13:27:09+00:00** | **CURRENT** |
-| Pre-publish gate | **2026-11-30T13:26:14+00:00** | **CURRENT** |
+| Stream health | **2026-11-30T14:08:04+00:00** | **CURRENT** |
+| Pre-publish gate | **2026-11-30T14:07:10+00:00** | **CURRENT** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
-- Latest entries change: **1922 → 1922**
-- Latest health failures: **129 → 134**
+- Latest entries change: **1922 → 1919**
+- Latest health failures: **134 → 128**
 
 Historical records are retained in reports/maintenance-history.json.
