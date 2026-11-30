@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-11-30 15:22 UTC**  
+Run time: **2026-11-30 15:47 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -9,7 +9,7 @@ Historical mapping index: loaded 336 historical name mappings
 
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 1919 | 0 | 61 | 2 | 0 | 0 | 0 | 0 | 63 |
+| IPTV-Playlist.m3u | 1919 | 0 | 57 | 2 | 0 | 0 | 0 | 0 | 59 |
 | International-Playlist.m3u | 3379 | 0 | 5 | 14 | 364 | 372 | 0 | 0 | 19 |
 
 ## Repair log
@@ -18,7 +18,6 @@ Historical mapping index: loaded 336 historical name mappings
 |---|---:|---|---|---|---|---|---|
 | IPTV-Playlist.m3u | 200 | Rana Cable TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 268 | Colour Blind | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 278 | G series | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 336 | Rana Cables | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 452 | Oye Music | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 480 | Rana Cable Music | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
@@ -29,7 +28,6 @@ Historical mapping index: loaded 336 historical name mappings
 | IPTV-Playlist.m3u | 1158 | Four in a Bed | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 1164 | Genie K-Drama | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 1166 | Genie K-Movie | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1172 | Graham Norton Germany | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 1204 | Horror TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 1236 | Kung Fu+ | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 1242 | Love 2 Hate TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
@@ -61,7 +59,6 @@ Historical mapping index: loaded 336 historical name mappings
 | IPTV-Playlist.m3u | 1984 | DSports 1 | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2100 | FrankenPlus | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2158 | Lucha Plus | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 2192 | MORE THEN SPORTS TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2204 | MVMT Culture | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2206 | Nascar | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2234 | Pickle TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
@@ -72,7 +69,6 @@ Historical mapping index: loaded 336 historical name mappings
 | IPTV-Playlist.m3u | 2298 | Sky Sports GT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2342 | SportOutdoor tv | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2390 | Tennis TV Classics | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 2446 | Win Sports 2 | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2450 | Win+ Sport | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2460 | WPT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 3068 | Highway Thru Hell | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
