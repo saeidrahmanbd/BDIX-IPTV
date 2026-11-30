@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T10:32:28.505979+00:00",
+  "generated_at_utc": "2026-11-30T10:39:40.744833+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,7 +11,7 @@
     "International-Playlist.m3u": 3379
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "392bafb35fc61617cdcb934be5e1b7825247cdb813cb1795ff98f5bc2cbdc861",
+    "IPTV-Playlist.m3u": "353ddc95b001682eaca4e08c86c8ea9ba3a496cea695d2561c66661a9c31995c",
     "International-Playlist.m3u": "c74942813cb49a02c4fb5dca968a26a6129311ecd029c4390975e77a4d1f98e5"
   },
   "status_counts": {
@@ -87,7 +87,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 18,
-      "channel_name": "ATN Music (360p)",
+      "channel_name": "ATN Music",
       "tvg_id": "ATNMusic.bd@SD",
       "channel_id": "ATNMusic.bd@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-music-360p.png",
@@ -21095,7 +21095,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 3250,
-      "channel_name": "MMA-TV.com",
+      "channel_name": "MMA TV com 格斗",
       "tvg_id": "MMATVcom.ru@SD",
       "channel_id": "MMATVcom.ru@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mma-tv-com-85ca206b32.png",

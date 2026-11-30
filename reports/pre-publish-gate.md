@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-11-30T10:29:32+00:00**
-Source playlist SHA-256: **392bafb35fc61617cdcb934be5e1b7825247cdb813cb1795ff98f5bc2cbdc861**
+Generated: **2026-11-30T10:38:09+00:00**
+Source playlist SHA-256: **353ddc95b001682eaca4e08c86c8ea9ba3a496cea695d2561c66661a9c31995c**
 
 Status: **BLOCK**
 
@@ -23,12 +23,12 @@ Status: **BLOCK**
 - Primary entries missing channel numbers: **0**
 - Primary channel-number sequence issues (non-blocking; existing row order is protected): **253**
 - Numbered review entries: **0**
-- Same-ID metadata name conflicts: **1**
+- Same-ID metadata name conflicts: **0**
 - Orphan Backup entries: **11**
 - Active rows with incomplete required metadata: **178**
 - tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **309**
-- Raw resolution/geoblock name tags: **1**
+- Raw resolution/geoblock name tags: **0**
 - Missing logos in active groups: **65**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **2**
 - External logo URLs: **0**
@@ -60,8 +60,6 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 - orphan Backup entries awaiting owner review: 11
 - active entries with incomplete identity/country/logo metadata: 178
 - entries missing tvg-language: 309
-- same-ID metadata name conflicts: 1
-- raw resolution/geoblock tags in channel names: 1
 - missing logos: 65
 
 ## Review-queue logo gaps
@@ -73,11 +71,11 @@ These entries have no verified local logo available yet. They remain in the revi
 
 ## Metadata conflicts
 
-- **mmatvcom.ru@sd** — MMA TV com 格斗 [Sports]; MMA-TV.com [Backup]
+None.
 
 ## Raw name tags
 
-- **ATN Music (360p)** — Bangladesh
+None.
 
 ## Queue validation
 

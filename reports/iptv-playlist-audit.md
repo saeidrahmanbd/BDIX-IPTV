@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-11-30T10:29:31.860907+00:00**
-Source playlist SHA-256: **392bafb35fc61617cdcb934be5e1b7825247cdb813cb1795ff98f5bc2cbdc861**
+Generated: **2026-11-30T10:38:07.977250+00:00**
+Source playlist SHA-256: **353ddc95b001682eaca4e08c86c8ea9ba3a496cea695d2561c66661a9c31995c**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -903,7 +903,7 @@ No same-ID label variants found across groups.
 - MK Six — Backup — https://cdn.pishow.tv/ott/live/1253/master.m3u8
 ### mmatvcom.ru@sd (2 streams)
 - MMA TV com 格斗 — Sports — https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
-- MMA-TV.com — Backup — https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8
+- MMA TV com 格斗 — Backup — https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8
 ### mohonatv.bd (4 streams)
 - Mohona TV — Bangladesh — https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/tracks-v1a1/mono.ts.m3u8
 - Mohona TV — Backup — https://playztv-apps.pages.dev/mohona-tv/index.m3u8
@@ -1498,7 +1498,7 @@ None.
 ## Ordering
 
 - category block **Review** — out of canonical block order
-- **Bangladesh** — **5 — ATN News** appears after **846 — ATN Music (360p)**
+- **Bangladesh** — **5 — ATN News** appears after **846 — ATN Music**
 - **Bangladesh** — **8 — Bangla Vision** appears after **872 — Bangla TV HD**
 - **Bangladesh** — **31 — Doyel TV** appears after **36 — Deshi TV Bangla**
 - **Bangladesh** — **41 — Jago News 24** appears after **888 — JA TV**

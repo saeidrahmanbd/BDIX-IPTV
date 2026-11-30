@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T10:30:26+00:00",
+  "generated": "2026-11-30T10:39:25+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -1363,7 +1363,7 @@
     },
     "atnmusic": {
       "names": [
-        "ATN Music (360p)"
+        "ATN Music"
       ],
       "ids": [
         "atnmusic.bd@sd"
@@ -10498,8 +10498,7 @@
     },
     "mmatvcom": {
       "names": [
-        "MMA TV com 格斗",
-        "MMA-TV.com"
+        "MMA TV com 格斗"
       ],
       "ids": [
         "mmatvcom.ru@sd"
