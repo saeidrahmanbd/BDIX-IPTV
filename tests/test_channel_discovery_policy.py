@@ -107,11 +107,21 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         for channel_id, group in expected.items():
             with self.subTest(channel_id=channel_id):
                 rows = [line for line in playlist.splitlines() if line.startswith("#EXTINF:") and f'tvg-id="{channel_id}"' in line]
-                primary = [line for line in rows if 'tvg-chno="' in line]
+                primary = [
+                    line for line in rows
+                    if 'tvg-chno="' in line and 'group-title="Backup"' not in line
+                    and 'group-title="Review"' not in line
+                    and 'group-title="New Channels"' not in line
+                    and 'group-title="New Backups"' not in line
+                ]
                 self.assertEqual(len(primary), 1)
                 self.assertIn(f'group-title="{group}"', primary[0])
-                for backup in (line for line in rows if 'tvg-chno="' not in line):
-                    self.assertIn('group-title="Backup"', backup)
+                primary_number = re.search(r'tvg-chno="([^"]+)"', primary[0]).group(1)
+                backups = [line for line in rows if 'group-title="Backup"' in line]
+                for backup in backups:
+                    self.assertIn('tvg-chno="', backup)
+                    backup_number = re.search(r'tvg-chno="([^"]+)"', backup).group(1)
+                    self.assertEqual(backup_number, primary_number)
         self.assertRegex(playlist, r'tvg-id="MBCBollywood.ae".*tvg-language="ara"|tvg-language="ara".*tvg-id="MBCBollywood.ae"')
         self.assertRegex(playlist, r'tvg-id="NTCTV.in@SD".*tvg-language="tam"|tvg-language="tam".*tvg-id="NTCTV.in@SD"')
 
