@@ -55,6 +55,8 @@ LOCAL_LOGO_FILES = {
     "WPT": "world-poker-tour.png",
     "Bein ESP": "bein-sports-xtra-en-espanol.png",
     "World Poker Tour": "world-poker-tour.png",
+    "DSports 1": "dsports.png",
+    "RugbyPass TV": "rugby-pass-tv-int.png",
 }
 
 # Exact channel/region matches from the public tv-logo/tv-logos collection.
