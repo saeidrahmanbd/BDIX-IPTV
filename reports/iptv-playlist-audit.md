@@ -1,7 +1,7 @@
 # IPTV Playlist Audit
 
 Generated: **2026-11-30**
-Source playlist Git blob SHA: `47adb62fc49bd089c510f9d451976b375d597df4`
+Source playlist Git blob SHA: `670a2266a29fe7c903a3fe64278512c8d69a8100`
 
 Non-destructive audit of the live `IPTV-Playlist.m3u` on `main`. This report supersedes earlier snapshots whose counts predate the November 30 repairs. Stream playback was not retested.
 
@@ -23,7 +23,7 @@ Non-destructive audit of the live `IPTV-Playlist.m3u` on `main`. This report sup
 | Primary entries missing channel IDs | 0 |
 | Primary entries missing channel numbers | 0 |
 | Primary entries missing language | 0 |
-| Primary entries missing country | 82 |
+| Primary entries missing country | 81 |
 | Primary entries missing local logo | 61 |
 | Invalid `tvg-country="UK"` values | 0 |
 
@@ -41,8 +41,8 @@ Non-destructive audit of the live `IPTV-Playlist.m3u` on `main`. This report sup
 | Documentary & Wildlife | 59 | 2 | 1 |
 | Kids | 38 | 0 | 1 |
 | Religious | 55 | 2 | 7 |
-| Sports | 297 | 38 | 21 |
-| **Total** | **1,229** | **82** | **61** |
+| Sports | 297 | 37 | 21 |
+| **Total** | **1,229** | **81** | **61** |
 
 ## Policy and structure
 
