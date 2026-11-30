@@ -1028,7 +1028,7 @@ def main():
     candidates = {}
     source_stats = {}
     source_urls = sources_with_mapped_channels(configured_sources())
-    fetchable_count = sum(src not in (HUM_TV_SOURCE, RTV_SOURCE, BTV_SOURCE, MAASRANGA_SOURCE) and not src.startswith("file://") for src in source_urls)
+    fetchable_count = sum(src not in (HUM_TV_SOURCE, RTV_SOURCE, BTV_SOURCE, MAASRANGA_SOURCE, ARY_DIGITAL_SOURCE) and not src.startswith("file://") for src in source_urls)
     print(f"EPG source fetch: {fetchable_count} XMLTV feeds, max_workers={SOURCE_FETCH_WORKERS}, timeout={SOURCE_FETCH_TIMEOUT_SECONDS}s")
     source_payloads, source_errors = fetch_xmltv_sources_concurrently(source_urls)
     print(f"EPG source fetch complete: {len(source_payloads)} succeeded, {len(source_errors)} failed")
