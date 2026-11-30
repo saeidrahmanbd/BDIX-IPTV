@@ -425,7 +425,7 @@ class LogoRepairSourceTests(unittest.TestCase):
             "Genie K-Drama": "https://tvpnlogous.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2000012KX_20260819T010653SQUARE.png",
             "Genie K-Movie": "https://tvpnlogous.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US200001137_20260819T010646SQUARE.png",
             "Popflix": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBAJ400045P5_20250107T025757SQUARE.png",
-            "Wipeout Xtra Powered by Banijay": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD3000001QB_20230913T031548SQUARE.png",
+            "Wipeout Xtra Powered by Banijay": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD3000001QB_20250107T030832SQUARE.png",
             "Rana Cable Music": "http://ranacabletv.alwaysdata.net/images/rana%20_cable_music.png",
             "Al Wafa Tarim TV": "https://i.ibb.co/3yfMjmf/logo-3.png",
             "Win+ Sport": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Win_Sports%2B_logo.svg",
