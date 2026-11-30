@@ -91,6 +91,7 @@ SOURCES = [
     # Samsung TV Plus schedules for India and the US; useful for matching FAST channels.
     "https://i.mjh.nz/SamsungTVPlus/in.xml",
     "https://i.mjh.nz/SamsungTVPlus/us.xml",
+    "https://i.mjh.nz/SamsungTVPlus/gb.xml",
     "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml",
     "https://m3u-edit.com/epg-source.php?file=india_tataplay.xml.gz",
     "https://m3u-edit.com/epg-source.php?file=IN1.xml.gz",
