@@ -1119,7 +1119,7 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/strea
 https://streamer12.vdn.dstreamone.net/saazoawaz/saazoawaz/playlist.m3u8
 #EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us@SD" tvg-name="Ebony TV by Lionsgate" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png" tvg-chno="854" channel-id="EbonyTVbyLionsgate.us@SD" tvg-country="US" tvg-language="eng" group-title="International",Ebony TV by Lionsgate
 https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8
-#EXTINF:-1 tvg-id="FX2" tvg-name="EN | FX2" tvg-chno="995" channel-id="FX2" tvg-language="und" group-title="International",EN | FX2
+#EXTINF:-1 tvg-country="IR" tvg-id="FX2" tvg-name="EN | FX2" tvg-chno="995" channel-id="FX2" tvg-language="fas" group-title="International",EN | FX2
 https://toonixhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-country="US" tvg-id="019de785-3bbb-7b94-89d6-5aaa3a3706aa" tvg-name="EPIX TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/epix-tv.png" tvg-chno="996" channel-id="019de785-3bbb-7b94-89d6-5aaa3a3706aa" tvg-language="und" group-title="International",EPIX TV
 https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8
@@ -1373,7 +1373,7 @@ https://raphls.persiana.live/hls/stream.m3u8
 https://pmcrohls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="POPWorldTV.es" tvg-name="POP World TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pop-world-tv-720p-3faede8b6c.png" tvg-chno="455" channel-id="POPWorldTV.es" tvg-country="ES" tvg-language="eng" group-title="International",POP World TV
 https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
-#EXTINF:-1 tvg-id="GBAJ400045P5" tvg-name="Popflix" tvg-chno="1072" channel-id="GBAJ400045P5" tvg-language="und" group-title="International",Popflix
+#EXTINF:-1 tvg-country="GB" tvg-id="GBAJ400045P5" tvg-name="Popflix" tvg-chno="1072" channel-id="GBAJ400045P5" tvg-language="und" group-title="International",Popflix
 https://jmp2.uk/stvp-GBAJ400045P5
 #EXTINF:-1 tvg-id="PopstarTV" tvg-name="Popstar! TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/popstar-tv-51fa7058c77125c1aa08.png" tvg-chno="1073" channel-id="PopstarTV" tvg-country="US" tvg-language="eng" group-title="International",Popstar! TV
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
@@ -1565,7 +1565,7 @@ https://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8
 https://kino-1.catcast.tv/content/37742/index.m3u8
 #EXTINF:-1 tvg-id="MuzykaKino.ru@International" tvg-name="Музыка Кино International" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international-d9e7991e3a0043d4afe0.png" tvg-chno="1115" channel-id="MuzykaKino.ru@International" tvg-country="RU" tvg-language="rus" group-title="International",Музыка Кино International
 https://kino-1.catcast.tv/content/37739/index.m3u8
-#EXTINF:-1 tvg-id="RUBY.intl" tvg-name="Первый Музыкальный RU BY" tvg-chno="1116" channel-id="RUBY.intl" tvg-language="rus" group-title="International",Первый Музыкальный RU BY
+#EXTINF:-1 tvg-country="BY" tvg-id="RUBY.intl" tvg-name="Первый Музыкальный RU BY" tvg-chno="1116" channel-id="RUBY.intl" tvg-language="rus" group-title="International",Первый Музыкальный RU BY
 http://rtmp.one.by:2200
 #EXTINF:-1 tvg-id="custom.firstmusicchannelruhd" tvg-name="Первый Музыкальный Канал Россия" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-118787e52776ee648504.png" tvg-chno="1118" channel-id="custom.firstmusicchannelruhd" tvg-country="RU" tvg-language="rus" group-title="International",Первый Музыкальный Канал Россия
 http://rtmp.one.by:2300
@@ -1981,7 +1981,7 @@ http://91.201.172.14:35006/
 http://181.224.255.210:8001/play/a0s8/index.m3u8
 #EXTINF:-1 tvg-id="custom.draftkingsnetwork" tvg-name="DraftKings Network" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/draftkings-network.png" tvg-chno="622" channel-id="custom.draftkingsnetwork" tvg-country="US" tvg-language="eng" group-title="Sports",DraftKings Network
 https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
-#EXTINF:-1 tvg-id="DSports1.sports" tvg-name="DSports 1" tvg-chno="1175" channel-id="DSports1.sports" tvg-language="spa" group-title="Sports",DSports 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dsports.png" tvg-id="DSports1.sports" tvg-name="DSports 1" tvg-chno="1175" channel-id="DSports1.sports" tvg-language="spa" group-title="Sports",DSports 1
 http://190.117.20.37:8000/play/a08d/index.m3u8
 #EXTINF:-1 tvg-id="DSports2.us@Panregional" tvg-name="DSports 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dsports-2-a69df89edc232c843c5a.png" tvg-chno="1176" channel-id="DSports2.us@Panregional" tvg-country="US" tvg-language="und" group-title="Sports",DSports 2
 http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
@@ -2269,7 +2269,7 @@ http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="RSSports2.sports" tvg-name="RS Sports 2" tvg-chno="1235" channel-id="RSSports2.sports" tvg-language="por" group-title="Sports" tvg-country="BR",RS Sports 2
 https://video07.logicahost.com.br/rssports02/rssports02/playlist.m3u8
-#EXTINF:-1 tvg-id="RugbyPass TV" tvg-name="RugbyPass TV" tvg-chno="1236" channel-id="RugbyPass TV" tvg-country="GB" tvg-language="eng" group-title="Sports",RugbyPass TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rugby-pass-tv-int.png" tvg-id="RugbyPass TV" tvg-name="RugbyPass TV" tvg-chno="1236" channel-id="RugbyPass TV" tvg-country="GB" tvg-language="eng" group-title="Sports",RugbyPass TV
 https://97bf7b92.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9SdWdieVBhc3NUVl9ITFM/playlist.m3u8?ads.wurl_channel=1872&ads.wurl_name=RugbyPassTV&ads.coppa=0&ads.psid=%7BPSID%7D&ads.targetopt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D
 #EXTINF:-1 tvg-id="custom.setantasportmoldova" tvg-name="Setanta Sport Moldova" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/setanta-sports-1-eurasia.png" tvg-chno="784" channel-id="custom.setantasportmoldova" tvg-country="MD" tvg-language="und" group-title="Sports",Setanta Sport Moldova
 http://rr2.vip2ip.com/~301736870633659706B394B427A6F/63395/hls/pl.m3u8
