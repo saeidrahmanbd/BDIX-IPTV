@@ -1003,7 +1003,7 @@ https://avaserieshls.wns.live/hls/stream.m3u8
 https://hls.avang.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AXNMovies.pt" tvg-name="AXN Movies" channel-id="AXNMovies.pt" tvg-country="PT" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/axn-movies-720p-8e8860221a.png" tvg-chno="956" tvg-language="und" group-title="International",AXN Movies
 http://50.7.120.34:8080/AXN_BLACK/index.m3u8
-#EXTINF:-1 tvg-id="019de785-3bec-7c6d-aa44-9cee1291ec86" tvg-name="AXS" channel-id="019de785-3bec-7c6d-aa44-9cee1291ec86" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/axs.png" tvg-chno="957" tvg-language="und" group-title="International",AXS
+#EXTINF:-1 tvg-id="019de785-3bec-7c6d-aa44-9cee1291ec86" tvg-name="AXS" channel-id="019de785-3bec-7c6d-aa44-9cee1291ec86" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/axs.png" tvg-chno="957" tvg-language="und" tvg-country="US" group-title="International",AXS
 https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8
 #EXTINF:-1 tvg-id="BPlusTV.rw@SD" tvg-name="B+ TV" tvg-country="RW" channel-id="BPlusTV.rw@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b-plus-tv-68b069d563dceee7ee57.png" tvg-chno="958" tvg-language="und" group-title="International",B+ TV
 https://tv.btnrwanda.com:3432/live/bpluslive.m3u8
@@ -1233,7 +1233,7 @@ https://bitcdn-kronehit.bitmovin.com:443/v2/hls/chunklist_b828000.m3u8
 https://bitcdn-kronehit.bitmovin.com/v2/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="KungFuPlus.intl" tvg-name="Kung Fu+" channel-id="KungFuPlus.intl" tvg-chno="1030" tvg-language="und" group-title="International",Kung Fu+
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/06862a07-6a92-4b4d-abc3-5fea131713b5/manifest.m3u8
-#EXTINF:-1 tvg-id="019de785-3bd7-7f2e-bd91-7b0fca28970f" tvg-name="LAFF TV" channel-id="019de785-3bd7-7f2e-bd91-7b0fca28970f" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/laff-tv.png" tvg-chno="1031" tvg-language="und" group-title="International",LAFF TV
+#EXTINF:-1 tvg-id="019de785-3bd7-7f2e-bd91-7b0fca28970f" tvg-name="LAFF TV" channel-id="019de785-3bd7-7f2e-bd91-7b0fca28970f" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/laff-tv.png" tvg-chno="1031" tvg-language="und" tvg-country="US" group-title="International",LAFF TV
 https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
 #EXTINF:-1 tvg-id="custom.loltv" tvg-name="LoL TV" channel-id="custom.loltv" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/lol-tv.png" tvg-chno="1032" tvg-language="eng" group-title="International",LoL TV
 https://streams2.sofast.tv/ptnr-yupptv/title-LOL-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fc63d5fd-b50e-4d3e-abdf-697d9b6cbf70/manifest.m3u8
