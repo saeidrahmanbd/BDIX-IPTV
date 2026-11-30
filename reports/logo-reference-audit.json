@@ -14272,7 +14272,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/dsports.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/dstv-bulgaria-88284875fc.png": [
       "International-Playlist.m3u",
@@ -19659,7 +19660,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/rugby-pass-tv-int.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/rumbamix-tv-732689360a.png": [
       "IPTV-Playlist.m3u",
@@ -27217,7 +27219,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/dsports.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/dstv-bulgaria-88284875fc.png": [
       "International-Playlist.m3u",
@@ -32629,7 +32632,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/rugby-pass-tv-int.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/rumbamix-tv-732689360a.png": [
       "IPTV-Playlist.m3u",
