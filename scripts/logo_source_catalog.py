@@ -928,7 +928,7 @@ DIRECT_LOGO_HINTS = {
         "license_url": "https://www.samsungtvplus.com/",
     },
     "Wipeout Xtra Powered by Banijay": {
-        "url": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD3000001QB_20230913T031548SQUARE.png",
+        "url": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD3000001QB_20250107T030832SQUARE.png",
         "format": "PNG",
         "page": "https://i.mjh.nz/SamsungTVPlus/gb.xml",
         "source": "Samsung TV Plus UK artwork for the exact GBBD3000001QB Wipeout Xtra feed",
@@ -938,7 +938,7 @@ DIRECT_LOGO_HINTS = {
     "Rana Cable Music": {
         "url": "http://ranacabletv.alwaysdata.net/images/rana%20_cable_music.png",
         "format": "PNG",
-        "page": "https://pastecode.dev/s/ranacablemusic",
+        "page": "https://pastecode.dev/s/jyvnvyjc",
         "source": "Logo image hosted on the channel's own Rana Cable TV domain; public listing shows the same channel identity",
         "license": "Channel artwork; source attribution only, rights remain with channel owner",
         "license_url": "https://ranacable.duckdns.org/",
