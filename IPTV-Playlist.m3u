@@ -2640,15 +2640,15 @@ https://amg00627-amg00627c15-rakuten-uk-4803.playouts.now.amagi.tv/playlist.m3u8
 https://duplpbng64yvf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zep04k6ngk3x6/HighwayThruHell.m3u8
 #EXTINF:-1 tvg-id="IslandLuckTV.bs@SD" group-title="International",Island Luck TV
 https://cdn3.wowza.com/5/dFA0TmRpeFdNVXhT/NetUp/ILTV.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="KawanuaTV.id@SD" group-title="New Channels",Kawanua TV
+#EXTINF:-1 tvg-id="KawanuaTV.id@SD" group-title="International",Kawanua TV
 http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="YTV.ca" group-title="New Channels",Key TV Florida
+#EXTINF:-1 tvg-id="YTV.ca" group-title="International",Key TV Florida
 https://5ed325193d4e1.streamlock.net:444/LiveTV/KTVHD/chunklist.m3u8
 #EXTINF:-1 tvg-id="Love2HateTV.intl" group-title="New Channels",Love 2 Hate TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f3f3fb6-cec9-4a29-bc6c-90685947766e/manifest.m3u8
 #EXTINF:-1 tvg-id="NOST.us@SD" group-title="New Channels",NosTV Bonaire 2
 https://stream2.nostvbonaire.com/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="PositivTV.intl" group-title="New Channels",Positiv TV
+#EXTINF:-1 tvg-id="PositivTV.intl" group-title="International",Positiv TV
 https://livecdn.use1-0004.jwplive.com/live/sites/fGLyccP5/media/FoWynVnP/live.isml/.m3u8
 #EXTINF:-1 tvg-id="RedApple21.us@SD" group-title="New Channels",Red Apple 21 (Fairfax County Public Schools)
 https://cs.ebmcdn.net/eastbay-live-hs-1/fcps/mp4:fcps/playlist.m3u8
@@ -2656,13 +2656,13 @@ https://cs.ebmcdn.net/eastbay-live-hs-1/fcps/mp4:fcps/playlist.m3u8
 http://88.212.7.14/live/test_ric_international_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Safari TV" group-title="Documentary & Wildlife",Safari TV Tamil
 https://j78dp346yq5r-hls-live.5centscdn.com/safari/live.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="rtv.bd" group-title="New Channels",SportOutdoor.tv
+#EXTINF:-1 tvg-id="rtv.bd" group-title="Sports",SportOutdoor.tv
 https://gto2000-sportoutdoortv-1-it.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TelevisionCaribbean.kn@SD" group-title="New Channels",Television Caribbean
+#EXTINF:-1 tvg-id="TelevisionCaribbean.kn@SD" group-title="International",Television Caribbean
 https://live.kingdom-tv.com:3545/stream/play.m3u8
-#EXTINF:-1 tvg-id="TVBRICSEnglish.in" group-title="New Channels",TV BRICS English
+#EXTINF:-1 tvg-id="TVBRICSEnglish.in" group-title="International",TV BRICS English
 https://engbrics.mediacdn.ru/cdn/brics/english/playlist.m3u8
-#EXTINF:-1 tvg-id="Ani.ru@SD" group-title="New Channels",TV Johaniter
+#EXTINF:-1 tvg-id="Ani.ru@SD" group-title="International",TV Johaniter
 https://protokolldns.xyz/johaniterweb44547dsd/index.m3u8
 #EXTINF:-1 tvg-id="UnchainedTV.intl" group-title="International",Unchained TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e6fe3169-15ec-4f33-b16c-c9fc37853d61/manifest.m3u8
