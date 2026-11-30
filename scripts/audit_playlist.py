@@ -23,6 +23,9 @@ from playlist_order_policy import should_check_alphabetical_order
 from country_verification import queue_errors as review_queue_country_errors, reference_from_playlists
 from restore_protected_review import count_unapproved_removed_url_occurrences, protected_primary_url_changes
 from stream_url_identity import stream_url_key
+from stream_credential_policy import (
+    classify_sensitive_stream_url, is_static_scn_route_selector,
+)
 CATEGORY_ORDER = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani", "International", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Backup", "New Channels", "New Backups", "Review"]
 REGISTRY_ORDER = CATEGORY_ORDER
 
@@ -285,18 +288,18 @@ for info, url in primary_entries:
 suspicious_urls = []
 advisory_urls = []
 signed_urls = []
-opaque_token_urls = []
+static_route_selectors = []
 xtream_credential_paths = []
 for info, url in entries:
-    if re.search(r"[?&](?:token|sig|signature|jwt|session|key|authorization)=[^&]+", url, re.I) or re.search(r"[?&]hdnts=[^&]+", url, re.I):
-        signed_urls.append((display_name(info), attrs(info).get("group-title", "").strip(), url))
-    # The legacy SCN CDN uses the literal query marker token=scn as a static
-    # route selector, not a per-user credential. Keep the URL in signed-token
-    # diagnostics, but do not treat this one exact value as an opaque secret.
-    if re.search(r"[?&](?:token|access_token|auth_token)=[^&]+", url, re.I) and not re.search(r"[?&]token=scn(?:&|$)", url, re.I):
-        opaque_token_urls.append((display_name(info), attrs(info).get("group-title", "").strip(), url))
-    if re.search(r"/live/[^/?#]+/[^/?#]+/[^/?#]+\.ts(?:[?#]|$)", url, re.I):
-        xtream_credential_paths.append((display_name(info), attrs(info).get("group-title", "").strip(), url))
+    name = display_name(info)
+    group = attrs(info).get("group-title", "").strip()
+    classification = classify_sensitive_stream_url(url)
+    if classification == "signed-access-query":
+        signed_urls.append((name, group, url))
+    elif classification == "xtream-credential-path":
+        xtream_credential_paths.append((name, group, url))
+    if is_static_scn_route_selector(url):
+        static_route_selectors.append((name, group, url))
     if re.search(r"[?&](token|auth)=(?:test|testpub)(?:&|$)", url, re.I):
         suspicious_urls.append((display_name(info), "test credential", url))
     elif re.search(r"https?://[^/@]+@[^/]+", url, re.I):
@@ -476,7 +479,7 @@ review_queue_country_issues = review_queue_country_errors(
 
 lines = [
     "# IPTV Playlist Audit", "", "Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.", "Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.", "", "## Summary", "",
-    f"- Playlist entries: **{len(entries)}**", f"- Unique channel IDs: **{len(by_id)}**", f"- IDs with multiple streams: **{len(duplicate_ids)}**", f"- Duplicate stream URLs: **{len(duplicate_urls)}**", f"- Metadata conflicts: **{len(metadata_conflicts)}**", f"- Same-name / different-ID collisions: **{len(name_collisions)}**", f"- Cross-queue same-ID name variants (review): **{len(cross_queue_metadata_variants)}**", f"- Cross-queue normalized-name/different-ID groups (review): **{len(cross_queue_name_id_collisions)}**", f"- Cross-country backup collisions: **{len(cross_country_backups)}**", f"- IDs with multiple logo references: **{sum(1 for v in logos_by_id.values() if len(v) > 1)}**", f"- Protected primary-entry changes: **{len(protected_changes)}**", f"- Logo exceptions requiring repair: **{len(logo_exceptions)}**", f"- Missing logos in review queues (review only): **{len(review_logo_exceptions)}**", f"- External logo references (review only): **{len(logo_warnings)}**", f"- Logo references checked: **{sum(logo_counts.values())}**", f"- Duplicate primary identities: **{len(primary_duplicate_ids)}**", f"- Potential near-duplicate primary name groups (review only): **{len(near_duplicate_name_groups)}**", f"- Primary channel-number collisions: **{len(primary_chno_collisions)}**", f"- Primary channel-number sequence issues (review only): **{len(primary_chno_sequence_issues)}**", f"- Primary entries missing channel numbers: **{len(missing_primary_chno)}**", f"- Primary entries missing tvg-country: **{len(missing_primary_country)}**", f"- Primary entries missing tvg-language: **{len(missing_primary_language)}**", f"- Malformed EXTINF entries: **{len(malformed_extinf)}**", f"- Category block-order issues: **{len(category_order_issues)}**", f"- Category registry issues: **{len(category_registry_issues)}**", f"- Alphabetical ordering issues: **{len(alphabetical_order_issues)}**", f"- Suspicious URL credentials/syntax: **{len(suspicious_urls)}**", f"- Unverified provider playback routes (review only): **{len(advisory_urls)}**", f"- Signed/tokenized stream URLs: **{len(signed_urls)}**", f"- Embedded Xtream-style credential paths (redacted): **{len(xtream_credential_paths)}**", ""]
+    f"- Playlist entries: **{len(entries)}**", f"- Unique channel IDs: **{len(by_id)}**", f"- IDs with multiple streams: **{len(duplicate_ids)}**", f"- Duplicate stream URLs: **{len(duplicate_urls)}**", f"- Metadata conflicts: **{len(metadata_conflicts)}**", f"- Same-name / different-ID collisions: **{len(name_collisions)}**", f"- Cross-queue same-ID name variants (review): **{len(cross_queue_metadata_variants)}**", f"- Cross-queue normalized-name/different-ID groups (review): **{len(cross_queue_name_id_collisions)}**", f"- Cross-country backup collisions: **{len(cross_country_backups)}**", f"- IDs with multiple logo references: **{sum(1 for v in logos_by_id.values() if len(v) > 1)}**", f"- Protected primary-entry changes: **{len(protected_changes)}**", f"- Logo exceptions requiring repair: **{len(logo_exceptions)}**", f"- Missing logos in review queues (review only): **{len(review_logo_exceptions)}**", f"- External logo references (review only): **{len(logo_warnings)}**", f"- Logo references checked: **{sum(logo_counts.values())}**", f"- Duplicate primary identities: **{len(primary_duplicate_ids)}**", f"- Potential near-duplicate primary name groups (review only): **{len(near_duplicate_name_groups)}**", f"- Primary channel-number collisions: **{len(primary_chno_collisions)}**", f"- Primary channel-number sequence issues (review only): **{len(primary_chno_sequence_issues)}**", f"- Primary entries missing channel numbers: **{len(missing_primary_chno)}**", f"- Primary entries missing tvg-country: **{len(missing_primary_country)}**", f"- Primary entries missing tvg-language: **{len(missing_primary_language)}**", f"- Malformed EXTINF entries: **{len(malformed_extinf)}**", f"- Category block-order issues: **{len(category_order_issues)}**", f"- Category registry issues: **{len(category_registry_issues)}**", f"- Alphabetical ordering issues: **{len(alphabetical_order_issues)}**", f"- Suspicious URL credentials/syntax: **{len(suspicious_urls)}**", f"- Unverified provider playback routes (review only): **{len(advisory_urls)}**", f"- Signed/tokenized stream URLs: **{len(signed_urls)}**", f"- Static route-selector parameters (not auth tokens): **{len(static_route_selectors)}**", f"- Embedded Xtream-style credential paths (redacted): **{len(xtream_credential_paths)}**", ""]
 lines += ["", "## Duplicate Stream URL Conflicts", ""]
 if duplicate_urls:
     for key, items in sorted(duplicate_urls.items()):
@@ -585,6 +588,12 @@ else:
 lines += ["", "## Signed / Tokenized Stream URLs", ""]
 if signed_urls:
     for name, group, url in signed_urls: lines.append(f"- **{name}** — {group or 'Uncategorized'} — {redact_url(url)}")
+else: lines.append("None.")
+lines += ["", "## Static Route Selector Parameters", "",
+          "The exact token=scn query marker is a static route selector, not a per-user authentication token.", ""]
+if static_route_selectors:
+    for name, group, _url in static_route_selectors:
+        lines.append(f"- **{name}** — {group or 'Uncategorized'} — token=scn")
 else: lines.append("None.")
 lines += ["", "## Embedded Xtream-Style Credential Paths (redacted)", ""]
 if xtream_credential_paths:
