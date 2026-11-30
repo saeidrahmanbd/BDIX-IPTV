@@ -17,6 +17,8 @@ on:
       - scripts/repair_logo_asset_technical_quality.py
       - scripts/normalize_metadata.py
       - scripts/strip_queue_channel_numbers.py
+      - scripts/stream_credential_policy.py
+      - scripts/quarantine_credential_streams.py
       - scripts/remove_exact_duplicate_backup_streams.py
       - scripts/renumber_active_channels.py
       - tests/test_cross_playlist_metadata_backfill.py
@@ -143,6 +145,8 @@ jobs:
             scripts/maintenance_helpers.py \
             scripts/verify_international_protected.py \
             scripts/protect_main_playlist.py \
+            scripts/stream_credential_policy.py \
+            scripts/quarantine_credential_streams.py \
             scripts/restore_protected_review.py \
             scripts/audit_playlist.py \
             scripts/playlist_order_policy.py \
