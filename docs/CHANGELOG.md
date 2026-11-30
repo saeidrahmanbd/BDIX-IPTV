@@ -7,13 +7,25 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-11-30 — `IPTV-Playlist.m3u`
 
-- New channel identities: **0**
+- New channel identities: **392**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- Stream URLs added / removed: **500 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **1417**
+- Logo reference changes: **1378**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- Amar Bangla
+- Bangla TV
+- JA TV
+- NK TV Bangla
+- SRK TV
+- Rana Cable TV
+- Bollywood Classic
+- Colour Blind
+- G series
+- JTV Classic
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-11-30 — `International-Playlist.m3u`
