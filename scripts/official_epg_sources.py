@@ -12,6 +12,8 @@ HUM_TV_SOURCE = "https://hum.tv/schedule/"
 HUM_TV_CHANNEL_ID = "HumTV.pk"
 ARY_DIGITAL_SOURCE = "https://arydigital.tv/schedule/"
 ARY_DIGITAL_CHANNEL_ID = "ary.digital.pk"
+SAB_TV_SOURCE = "https://sabtv.pk/schedule/"
+SAB_TV_CHANNEL_ID = "SABTV.pk@SD"
 RTV_SOURCE = "https://rtvonline.com/home/"
 # The current site surfaces its dated daily schedule article on this section page;
 # retain the legacy homepage as a fallback for layout changes.
@@ -362,6 +364,173 @@ def fetch_ary_digital_programmes(now=None):
     result = sorted(unique.values(), key=lambda item: (item["start_dt"], item["title"]))
     if len(result) < 10:
         raise RuntimeError("ARY Digital schedule produced fewer than ten dated programmes in the guide window")
+    return result
+
+
+
+
+class _SabScheduleTableParser(HTMLParser):
+    """Extract table rows from the official SAB TV prime-time grid."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.rows = []
+        self.table_depth = 0
+        self.current_row = None
+        self.current_cell = None
+
+    def handle_starttag(self, tag, attrs):
+        tag = tag.lower()
+        if tag == "table":
+            self.table_depth += 1
+        elif tag == "tr" and self.table_depth:
+            self.current_row = []
+        elif tag in {"td", "th"} and self.current_row is not None:
+            self.current_cell = []
+
+    def handle_data(self, data):
+        if self.current_cell is not None and data:
+            self.current_cell.append(data)
+
+    def handle_endtag(self, tag):
+        tag = tag.lower()
+        if tag in {"td", "th"} and self.current_cell is not None and self.current_row is not None:
+            self.current_row.append(_clean(" ".join(self.current_cell)))
+            self.current_cell = None
+        elif tag == "tr" and self.current_row is not None:
+            if self.current_row:
+                self.rows.append(self.current_row)
+            self.current_row = None
+        elif tag == "table" and self.table_depth:
+            self.table_depth -= 1
+
+
+def _parse_sab_weekly_events(html):
+    parser = _SabScheduleTableParser()
+    parser.feed(html)
+    parser.close()
+
+    header_index = None
+    time_columns = []
+    for index, row in enumerate(parser.rows):
+        if not row or row[0].strip().casefold() != "days":
+            continue
+        parsed_times = []
+        for cell in row[1:]:
+            match = TIME_RE.search(cell)
+            parsed_times.append(_ary_time_minutes(match) if match else None)
+        if len(parsed_times) >= 4 and all(value is not None for value in parsed_times):
+            header_index = index
+            time_columns = parsed_times
+            break
+    if header_index is None:
+        raise RuntimeError("SAB TV prime-time schedule table or time columns were not found")
+
+    events = []
+    for row in parser.rows[header_index + 1:]:
+        if len(row) < 2:
+            continue
+        weekday_name = row[0].strip().casefold()
+        if weekday_name not in WEEKDAYS:
+            continue
+        weekday = WEEKDAYS[weekday_name]
+        titles = row[1:1 + len(time_columns)]
+        titles += [""] * (len(time_columns) - len(titles))
+        for index, raw_title in enumerate(titles):
+            title = _clean(raw_title)
+            if not title or title.casefold() in {
+                "return of", "no show scheduled", "tba", "edit content", "—", "-"
+            }:
+                continue
+            next_index = next(
+                (candidate for candidate in range(index + 1, len(titles)) if _clean(titles[candidate])),
+                None,
+            )
+            if next_index is None:
+                # The final 9:30 PM column has no published end time.
+                continue
+            start_minutes = time_columns[index]
+            stop_minutes = time_columns[next_index]
+            duration = stop_minutes - start_minutes
+            if duration <= 0:
+                duration += 24 * 60
+            if not (0 < duration <= 180):
+                continue
+            events.append({
+                "weekday": weekday,
+                "start_minutes": start_minutes,
+                "end_minutes": start_minutes + duration,
+                "title": title,
+            })
+
+    unique = {
+        (event["weekday"], event["start_minutes"], event["end_minutes"], event["title"].casefold()): event
+        for event in events
+    }
+    events = list(unique.values())
+    if len(events) < 16 or len({event["weekday"] for event in events}) < 5:
+        raise RuntimeError(
+            "SAB TV prime-time grid returned too few explicit programme intervals; "
+            "the official schedule markup may have changed."
+        )
+    return events
+
+
+def fetch_sab_tv_programmes(now=None):
+    """Fetch SAB TV's official weekly prime-time table and expand only bounded slots."""
+    now = now or datetime.now(timezone.utc)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=timezone.utc)
+    now_utc = now.astimezone(timezone.utc)
+    request = urllib.request.Request(
+        SAB_TV_SOURCE,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; BDIX-IPTV-EPG/1.0; +https://github.com/saeidrahmanbd/BDIX-IPTV)",
+            "Accept": "text/html,application/xhtml+xml,*/*",
+        },
+    )
+    with urllib.request.urlopen(request, timeout=30) as response:
+        html = response.read().decode("utf-8", errors="replace")
+
+    weekly_events = _parse_sab_weekly_events(html)
+    local_today = now_utc.astimezone(PAKISTAN_TZ).date()
+    lower = now_utc - timedelta(hours=6)
+    upper = now_utc + timedelta(days=7)
+    programmes = []
+    for offset in range(8):
+        day = local_today + timedelta(days=offset)
+        for event in weekly_events:
+            if event["weekday"] != day.weekday():
+                continue
+            start_day_offset, start_minute = divmod(event["start_minutes"], 24 * 60)
+            end_day_offset, end_minute = divmod(event["end_minutes"], 24 * 60)
+            start_local = datetime.combine(
+                day + timedelta(days=start_day_offset),
+                time(start_minute // 60, start_minute % 60),
+                tzinfo=PAKISTAN_TZ,
+            )
+            stop_local = datetime.combine(
+                day + timedelta(days=end_day_offset),
+                time(end_minute // 60, end_minute % 60),
+                tzinfo=PAKISTAN_TZ,
+            )
+            start = start_local.astimezone(timezone.utc)
+            stop = stop_local.astimezone(timezone.utc)
+            if stop < lower or start > upper:
+                continue
+            programmes.append({
+                "channel_id": SAB_TV_CHANNEL_ID,
+                "title": event["title"],
+                "start_dt": start,
+                "stop_dt": stop,
+            })
+    unique = {
+        (item["start_dt"], item["stop_dt"], item["title"]): item
+        for item in programmes
+    }
+    result = sorted(unique.values(), key=lambda item: (item["start_dt"], item["title"]))
+    if len(result) < 12:
+        raise RuntimeError("SAB TV prime-time grid produced fewer than twelve dated programme slots")
     return result
 
 
