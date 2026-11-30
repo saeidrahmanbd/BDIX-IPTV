@@ -33,7 +33,10 @@ def normalize(text: str) -> tuple[str, int]:
     normalized = text.replace("\r\n", "\n").replace("\r", "\n")
     output = []
     changed = 0
-    for line in normalized.split("\n"):
+    source_lines = normalized.split("\n")
+    if had_final_newline and source_lines and source_lines[-1] == "":
+        source_lines.pop()
+    for line in source_lines:
         if not line.startswith("#EXTINF:"):
             output.append(line)
             continue
