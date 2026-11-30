@@ -101,6 +101,26 @@ class MainPlaylistProtectionTests(unittest.TestCase):
 
 
 
+    def test_credential_bearing_primary_and_backup_routes_can_move_to_review(self):
+        self.run_guard(
+            [
+                ("Bangladesh", "A", "https://provider.example/live/account/password/1.ts", "12", "a.bd"),
+                ("Backup", "B", "https://cdn.example/live.m3u8?hdnts=signature", "", "b.in"),
+                ("Sports", "C", "https://direct.example/sports.m3u8", "17", "c.in"),
+            ],
+            [
+                ("Sports", "C", "https://direct.example/sports.m3u8", "17", "c.in"),
+                ("Review", "A", "https://provider.example/live/account/password/1.ts", "", "a.bd"),
+                ("Review", "B", "https://cdn.example/live.m3u8?hdnts=signature", "", "b.in"),
+            ],
+        )
+
+    def test_unrelated_primary_move_to_review_remains_blocked(self):
+        self.assert_guard_blocks(
+            [("Bangladesh", "A", "https://direct.example/a.m3u8", "12", "a.bd")],
+            [("Review", "A", "https://direct.example/a.m3u8", "", "a.bd")],
+        )
+
     def test_owner_curated_existing_group_and_number_are_immutable(self):
         before = [
             ("Backup", "A alternate", "https://a", "501", "a.bd"),

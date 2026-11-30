@@ -17,6 +17,8 @@ on:
       - scripts/repair_logo_asset_technical_quality.py
       - scripts/normalize_metadata.py
       - scripts/strip_queue_channel_numbers.py
+      - scripts/stream_credential_policy.py
+      - scripts/quarantine_credential_streams.py
       - scripts/remove_exact_duplicate_backup_streams.py
       - scripts/renumber_active_channels.py
       - tests/test_cross_playlist_metadata_backfill.py
@@ -143,6 +145,8 @@ jobs:
             scripts/maintenance_helpers.py \
             scripts/verify_international_protected.py \
             scripts/protect_main_playlist.py \
+            scripts/stream_credential_policy.py \
+            scripts/quarantine_credential_streams.py \
             scripts/restore_protected_review.py \
             scripts/audit_playlist.py \
             scripts/playlist_order_policy.py \
@@ -228,6 +232,7 @@ jobs:
           run_mutations() {
             python scripts/normalize_metadata.py
             python scripts/strip_queue_channel_numbers.py IPTV-Playlist.m3u
+            python scripts/quarantine_credential_streams.py IPTV-Playlist.m3u
             python scripts/remove_exact_duplicate_backup_streams.py IPTV-Playlist.m3u
             # IPTV is owner-curated: never assign or change existing channel numbers.\n            if grep -Eiq 'group-title="New"' IPTV-Playlist.m3u; then echo '::error::Forbidden staging playlist category detected after normalization.'; exit 1; fi
             python scripts/country_verification.py validate IPTV-Playlist.m3u
@@ -284,6 +289,7 @@ jobs:
             python -m unittest discover -s tests -p 'test_playlist_metadata_repairs.py'
           python -m unittest discover -s tests -p 'test_channel_numbering.py'
           python -m unittest discover -s tests -p 'test_backup_metadata_reconcile.py'
+          python -m unittest discover -s tests -p 'test_stream_credential_quarantine.py'
 
             # Reports: each is written exactly once, from the final playlist bytes.
             python scripts/stream_health.py
