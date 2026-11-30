@@ -21,8 +21,8 @@ The two source images were added as binary files under `logos/`, then assigned t
 
 - **iptv-epg.org** currently publishes country XMLTV files for 42 markets, including India, but not Bangladesh or Pakistan: https://iptv-epg.org/guides
 - **epg.pw** publishes country XMLTV files for 21 markets, including India, but not Bangladesh or Pakistan: https://epg.pw/xmltv.html?lang=en
-- **iptv-org/epg** lists no Bangladesh or Pakistan guide source in its current supported-site catalogue; its documented model uses supported site grabbers and exact XMLTV channel IDs: https://github.com/iptv-org/epg/blob/master/SITES.md ; https://github.com/iptv-org/epg
-- **Open-EPG** has a Pakistan XMLTV file (14 channels, up to two days of listings, rebuilt at least twice daily) but no Bangladesh file. The XML itself could not be independently fetched/parsed in this environment, so no IDs were added: https://www.open-epg.com/app/epgguide.php
+- **iptv-org/epg** has no Bangladesh guide source. It retains a legacy EPGShare PK1 channel definition for eight Pakistani services, but the configured upstream PK1 XMLTV file currently returns HTTP 404: https://github.com/iptv-org/epg/blob/master/sites/epgshare01.online/epgshare01.online_PK1.channels.xml ; https://github.com/iptv-org/epg
+- **Open-EPG** lists a Pakistan XMLTV file (14 channels) but the visible directory timestamp was 2026-11-21, nine days old at this review; its XML IDs and current/future programme rows were not independently validated. No Bangladesh file is listed: https://www.open-epg.com/app/epgguide.php
 - **TV Guide API** advertises Bangladesh and Pakistan coverage, but its current country pages show only 2 Bangladesh channels and 18 Pakistan channels. Its free key provides yesterday's data only; XMLTV export is paid, and its terms prohibit republishing the data as a public feed. It is therefore not eligible for the public repository's EPG pipeline: https://tvguideapi.com/guide/bangladesh ; https://tvguideapi.com/guide/pakistan ; https://tvguideapi.com/documentation/xmltv ; https://tvguideapi.com/terms
 
 ### Decision
@@ -61,3 +61,8 @@ Hadi TV Dua received the existing official Hadi TV network mark already stored i
 - Teleonline's public EPG project has no BD/PK country feed among its configured source regions; it does not close the domestic coverage gap. https://github.com/teleonline/epg
 
 No new EPG source was activated and no channel IDs were guessed. The existing 673 unmapped playlist identities remain unmapped until a current, schedule-backed, redistributable source is available.
+
+
+## Corrections to initial EPG-source assessment
+
+The legacy PK1 definition in iptv-org/epg was found during follow-up. It is not a live usable feed: its upstream EPGShare URL returned 404 on 2026-11-30. Open-EPG Pakistan is listed but stale (2026-11-21 last visible timestamp), and its programme rows have not been validated. The source-rights register now records both candidates without enabling them.
