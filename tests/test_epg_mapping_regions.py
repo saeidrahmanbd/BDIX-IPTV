@@ -89,15 +89,18 @@ class EpgMappingRegionTests(unittest.TestCase):
             generate_epg.TARGETED_DISCOVERY_SOURCES,
         )
 
-    def test_existing_bhi_channel_row_is_preserved_despite_discovery_exclusion(self):
+    def test_existing_bhi_channel_primary_is_preserved_with_backup_alternate(self):
         playlist = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
         entries = [
             line for line in playlist.splitlines()
             if line.startswith("#EXTINF:") and 'tvg-id="BHI.Channel.in"' in line
         ]
-        self.assertEqual(len(entries), 1, "Existing BHI Channel must be retained; genre exclusions apply only to discovery")
-        self.assertIn('tvg-country="IN"', entries[0])
-        self.assertIn('group-title="Indian Bangla"', entries[0])
+        primary = [line for line in entries if 'group-title="Indian Bangla"' in line]
+        backups = [line for line in entries if 'group-title="Backup"' in line]
+        self.assertEqual(len(primary), 1, "Existing BHI Channel primary must be retained; discovery-only exclusions cannot remove it")
+        self.assertEqual(len(backups), 1, "The distinct working alternate must remain in Backup")
+        self.assertIn('tvg-country="IN"', primary[0])
+        self.assertIn('channel-id="BHI.Channel.in"', primary[0])
     def test_new_channel_aliases_point_to_catalogued_source_ids(self):
         self.assertEqual(
             epg_coverage.EPG_ALIASES["custom.mggtv"],
