@@ -12,20 +12,25 @@ BASE_BLOCK = (
     "# Email: saeidrahman.mkt@gmail.com",
     "#=================================",
 )
-IPTV_BLOCK_PREFIX = (
-    "#=================================",
-    "# Playlist Name: IPTV-Playlist",
-    "# Developed by: SAEID RAHMAN",
-    "# Facebook: https://www.facebook.com/saeid.rahman.sr",
-    "# Email: saeidrahman.mkt@gmail.com",
-)
+PLAYLIST_NAMES = {
+    "IPTV-Playlist.m3u": "IPTV-Playlist",
+    "International-Playlist.m3u": "International-Playlist",
+}
 BD_TZ = ZoneInfo("Asia/Dhaka")
 
 
 def expected_block(path: Path) -> tuple[str, ...]:
-    if path.name == "IPTV-Playlist.m3u":
+    if path.name in PLAYLIST_NAMES:
         updated = datetime.now(BD_TZ).strftime("%d-%m-%Y")
-        return IPTV_BLOCK_PREFIX + (f"# Last Updated: {updated} (BD Time)", BASE_BLOCK[-1])
+        return (
+            "#=================================",
+            f"# Playlist Name: {PLAYLIST_NAMES[path.name]}",
+            "# Developed by: SAEID RAHMAN",
+            "# Facebook: https://www.facebook.com/saeid.rahman.sr",
+            "# Email: saeidrahman.mkt@gmail.com",
+            f"# Last Updated: {updated} (BD Time)",
+            "#=================================",
+        )
     return BASE_BLOCK
 
 
@@ -43,21 +48,23 @@ def enforce(path: Path) -> bool:
         if tuple(lines[i:i + len(BASE_BLOCK)]) == BASE_BLOCK:
             del lines[i:i + len(BASE_BLOCK)]
             continue
-        if path.name == "IPTV-Playlist.m3u" and tuple(lines[i:i + len(IPTV_BLOCK_PREFIX)]) == IPTV_BLOCK_PREFIX:
-            end = i + len(IPTV_BLOCK_PREFIX)
-            if end < len(lines) and lines[end].startswith("# Last Updated: "):
-                end += 1
-            if end < len(lines) and lines[end] == BASE_BLOCK[-1]:
-                end += 1
-            del lines[i:end]
-            continue
+        # Remove any prior dated heading for either playlist before inserting
+        # the canonical heading for this filename.
+        if path.name in PLAYLIST_NAMES and lines[i] == "#=================================":
+            if i + 1 < len(lines) and lines[i + 1].startswith("# Playlist Name:"):
+                end = i + 1
+                while end < len(lines) and lines[end] != "#=================================":
+                    end += 1
+                if end < len(lines):
+                    del lines[i:end + 1]
+                    continue
         i += 1
 
     lines[1:1] = list(block)
     content = "\n".join(lines).rstrip("\n") + "\n"
     if old != content:
         path.write_text(content, encoding="utf-8")
-        print(f"{path}: refreshed attribution block" + (" and Bangladesh-local date." if path.name == "IPTV-Playlist.m3u" else "."))
+        print(f"{path}: refreshed attribution block and Bangladesh-local date.")
     else:
         print(f"{path}: attribution block verified.")
 
