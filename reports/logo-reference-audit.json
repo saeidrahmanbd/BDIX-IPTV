@@ -1049,6 +1049,7 @@
       "scripts/repair_playlist_logos.py"
     ],
     "logos/VelayatTV.ir.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
@@ -21924,6 +21925,7 @@
     ],
     "logos/velayat-tv-034bd57f211fa6933b92.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/vendhar-tv.png": [
@@ -34895,6 +34897,7 @@
     ],
     "logos/velayat-tv-034bd57f211fa6933b92.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/vendhar-tv.png": [
