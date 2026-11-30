@@ -2586,7 +2586,7 @@ http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8
 http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8
 #EXTINF:-1 tvg-id="TVDirect13.cw" group-title="International",TV Direct 13
 https://oqgdrog4d4rm-hls-live.5centscdn.com/tvdirect/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="TVPlus.cw" group-title="New Channels",TVPlus
+#EXTINF:-1 tvg-id="TVPlus.cw" group-title="International",TVPlus
 https://k20.usastreams.com:8081/tvplus/index.m3u8?fbclid=IwY2xjawN7z7hleHRuA2FlbQIxMQBicmlkETBVZ3B6cUxzQUJpR2JEN2N3c3J0YwZhcHBfaWQBMAABHswI7rvOl7SWBiRZQuw-xmwU68iFWBUc5OBhK-EhoV9LwLU0BbUJ0xrYqvSs_aem_9HGlrTEOHSna9Egup77jjA
 #EXTINF:-1 tvg-id="FriendsTV.in" group-title="Indian Entertainment",Friends TV
 https://server.playontv.in/friendstv/index.m3u8
