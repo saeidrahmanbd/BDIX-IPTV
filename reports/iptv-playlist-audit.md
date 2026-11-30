@@ -1,15 +1,15 @@
 # IPTV Playlist Audit
-Generated: **2026-11-30T04:58:17.111529+00:00**
-Source playlist SHA-256: **0970047158ab7b5653e6a56cd7b834377f880ce50acdfa4f5393159ae80c5b57**
+Generated: **2026-11-30T06:32:28.870346+00:00**
+Source playlist SHA-256: **b387e27fe5bd3a1d67a4a7057d26e7c6f80d7489ff6cc1ffdf6a12ed22373d93**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1419**
-- Unique channel IDs: **869**
-- IDs with multiple streams: **259**
+- Playlist entries: **1464**
+- Unique channel IDs: **911**
+- IDs with multiple streams: **262**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **0**
@@ -21,11 +21,11 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Logo exceptions requiring repair: **2**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1419**
+- Logo references checked: **1464**
 - Duplicate primary identities: **0**
-- Potential near-duplicate primary name groups (review only): **9**
+- Potential near-duplicate primary name groups (review only): **10**
 - Primary channel-number collisions: **0**
-- Primary channel-number sequence issues (review only): **74**
+- Primary channel-number sequence issues (review only): **96**
 - Primary entries missing channel numbers: **0**
 - Primary entries missing tvg-country: **31**
 - Primary entries missing tvg-language: **0**
@@ -366,6 +366,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - DD Bangla — Backup — https://cdn.pishow.tv/ott/live/37/master.m3u8
 - DD Bangla — Backup — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
 - DD Bangla — Backup — https://fta.ektv.in/live/197/master.m3u8
+### ddbharati.in (2 streams)
+- DD Bharati — Indian Entertainment — https://cdn.pishow.tv/ott/live/10/master.m3u8
+- DD Bharati — Backup — https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8
 ### ddbihar.in@sd (2 streams)
 - DD Bihar — Indian Entertainment — https://cdn.pishow.tv/ott/live/35/master.m3u8
 - DD Bihar — Backup — https://d2lk5u59tns74c.cloudfront.net/out/v1/380b0765f87741a4812bc952ec6fbf21/index.m3u8
@@ -662,6 +665,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Maasranga TV — Backup — https://tvsen6.aynaott.com/maasrangatv/index.m3u8
 - Maasranga TV — Backup — http://103.118.76.228/MAASRANGA-TVtest/index.m3u8
 - Maasranga TV — Backup — https://tvsen5.aynaott.com/tK2BNvT68fHZ/tracks-v1a1/mono.ts.m3u8
+### madanichannelbangla.bd@sd (2 streams)
+- Madani Channel Bangla — Review — https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
+- Madani Channel Bangla — Backup — https://tvsen7.aynaott.com/MadaniTV/index.m3u8
 ### mahaamax.in (3 streams)
 - Mahaa Max — Indian Entertainment — https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8
 - Mahaa Max — Backup — https://cdn.pishow.tv/ott/live/1147/master.m3u8
@@ -1006,6 +1012,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### sport2.cz@sd (2 streams)
 - Sport2 (Czech Republic) — Sports — http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
 - Sport2 (Czech Republic) — Backup — http://212.102.38.45/live/test_sport_2/playlist.m3u8
+### sportsfishingtv.us (2 streams)
+- Sports Fishing TV — Sports — https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
+- Sports Fishing TV — Backup — https://amg00585-amg00585c12-sportstribal-emea-5521.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-sportsfishing-sportstribalemea/playlist.m3u8
 ### srk.bd (2 streams)
 - SRK — Bangladesh — https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 - SRK — Backup — https://srktv.net/srktvhls/cdnlive_srktv.m3u8
@@ -1129,6 +1138,7 @@ None.
 ## Potential Near-Duplicate Primary Names (Review Only)
 
 - Apna Punjab TV (Canada) [apnapunjabtv.ca@sd] (Indian Entertainment); Apna Punjab TV (India) [apnapunjabtv.in@sd] (Indian Entertainment)
+- Channel Fight [channel.fight.com] (Sports); Fight TV [fighttv.combat] (Sports)
 - Kronehit [custom.kronehit] (International); Kronehit TV [custom.kronehittv] (International)
 - MBC [mbcbollywood.ae] (International); MBC TV [mbctv.in@sd] (Indian Entertainment)
 - Quran [custom.quran] (Religious); Quran TV [qurantv.iq] (Religious)
@@ -1151,6 +1161,7 @@ None.
 - **Tara TV** — expected channel number a number above 824, found 97
 - **Asianet Movies** — expected channel number a number above 723, found 104
 - **Sony Max** — expected channel number a number above 154, found 153
+- **DD Bihar** — expected channel number a number above 846, found 257
 - **Ary Digital** — expected channel number a number above 729, found 391
 - **aur LIFE** — expected channel number a number above 740, found 392
 - **AVT Khyber** — expected channel number a number above 392, found 100
@@ -1160,42 +1171,41 @@ None.
 - **See TV** — expected channel number a number above 817, found 402
 - **Sindh TV** — expected channel number a number above 818, found 403
 - **Waseb TV** — expected channel number a number above 819, found 405
-- **Cine Canal** — expected channel number a number above 414, found 312
+- **Action Hollywood Movies** — expected channel number a number above 847, found 408
+- **BBC World** — expected channel number a number above 850, found 413
+- **Cine Canal** — expected channel number a number above 851, found 312
 - **Classic Movies** — expected channel number a number above 821, found 418
 - **CMC TV** — expected channel number a number above 825, found 419
 - **CNN** — expected channel number a number above 826, found 420
+- **DW News** — expected channel number a number above 853, found 424
+- **FashionBox** — expected channel number a number above 854, found 425
+- **FMH Movies** — expected channel number a number above 855, found 828
 - **FON Music** — expected channel number a number above 828, found 429
 - **HBO 2** — expected channel number a number above 829, found 435
 - **Hi-Yah!** — expected channel number a number above 435, found 382
+- **Kronehit** — expected channel number a number above 859, found 463
 - **Kronehit TV** — expected channel number a number above 463, found 437
 - **MBC** — expected channel number a number above 830, found 440
 - **MovieSphere AU** — expected channel number a number above 831, found 445
-- **MyTime Movie (UK)** — expected channel number a number above 832, found 447
+- **MyTime Movie (UK)** — expected channel number a number above 860, found 447
+- **NOW 70s** — expected channel number a number above 861, found 450
+- **Ocko Expres** — expected channel number a number above 865, found 453
+- **POP World TV** — expected channel number a number above 868, found 455
+- **Qello Concerts by Stingray** — expected channel number a number above 872, found 456
 - **Shanson TV** — expected channel number a number above 491, found 460
 - **Sparkle Movies** — expected channel number a number above 833, found 462
 - **Stingray Classic Rock** — expected channel number a number above 834, found 464
+- **Teleritmo** — expected channel number a number above 873, found 471
+- **Totalmusic** — expected channel number a number above 875, found 472
 - **V2 Beat** — expected channel number a number above 841, found 478
+- **Vevo 70s & 80s** — expected channel number a number above 876, found 479
 - **XITE** — expected channel number a number above 607, found 483
 - **XITE Hits** — expected channel number a number above 710, found 484
+- **XITE Summer** — expected channel number a number above 877, found 487
 - **Autentic Adventure Earth** — expected channel number a number above 827, found 492
 - **Azan TV** — expected channel number a number above 711, found 584
+- **Deen TV** — expected channel number a number above 879, found 586
 - **Hyder TV** — expected channel number a number above 713, found 589
-- **Quran TV** — expected channel number a number above 715, found 603
-- **A Sports** — expected channel number a number above 717, found 606
-- **ACI Sport TV** — expected channel number a number above 718, found 608
-- **Bahrain Sports 1** — expected channel number a number above 822, found 609
-- **beIN SPORTS 1** — expected channel number a number above 722, found 611
-- **beIN SPORTS Arabic** — expected channel number a number above 726, found 614
-- **Cricbuzz** — expected channel number a number above 730, found 618
-- **Dazn Ringside** — expected channel number a number above 732, found 620
-- **DraftKings Network** — expected channel number a number above 735, found 622
-- **ESPN** — expected channel number a number above 738, found 627
-- **ESPN Premium Chile** — expected channel number a number above 754, found 753
-- **ESPN2** — expected channel number a number above 753, found 628
-- **Eurosport** — expected channel number a number above 757, found 629
-- **FIFA+** — expected channel number a number above 763, found 630
-- **Fuel TV** — expected channel number a number above 764, found 637
-- **InTrouble** — expected channel number a number above 769, found 640
 
 ## Malformed EXTINF Entries
 
@@ -1251,7 +1261,7 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1417**
+- Healthy/local references: **1462**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair

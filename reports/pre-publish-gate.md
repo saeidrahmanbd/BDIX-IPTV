@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-11-30T04:58:18+00:00**
-Source playlist SHA-256: **0970047158ab7b5653e6a56cd7b834377f880ce50acdfa4f5393159ae80c5b57**
+Generated: **2026-11-30T06:32:29+00:00**
+Source playlist SHA-256: **b387e27fe5bd3a1d67a4a7057d26e7c6f80d7489ff6cc1ffdf6a12ed22373d93**
 
-Status: **PASS**
+Status: **BLOCK**
 
-- Current entries: **1419**
+- Current entries: **1464**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -19,12 +19,12 @@ Status: **PASS**
 - Duplicate primary channel numbers (all): **0**
 - New/changed duplicate primary channel numbers (blocking): **0**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
-- Permanently banned channel entries across all IPTV groups: **0**
+- Permanently banned channel entries across all IPTV groups: **3**
 - Primary entries missing channel numbers: **0**
-- Primary channel-number sequence issues (non-blocking; existing row order is protected): **74**
+- Primary channel-number sequence issues (non-blocking; existing row order is protected): **96**
 - Numbered review entries: **0**
 - Same-ID metadata name conflicts: **1**
-- Orphan Backup entries: **0**
+- Orphan Backup entries: **1**
 - Active rows with incomplete required metadata: **56**
 - tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **1**
@@ -42,10 +42,10 @@ Status: **PASS**
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
 
 ## Channel-Number Sequence Review
-Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **74**.
+Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **96**.
 
 ## Blocking Reasons
-No hard safety blockers detected.
+- permanently banned/legacy-prohibited channel entries anywhere in IPTV playlist: 3
 
 ## Channel-number collision review
 
@@ -53,10 +53,13 @@ No duplicate primary channel numbers.
 
 ## Permanent channel-ban blockers
 
-No permanently banned channel IDs/names or MH One Prime legacy entries remain in the IPTV playlist.
+- DD Bharati (permanently banned) in Indian Entertainment
+- PowerTürk TV (permanently banned) in International
+- DD Bharati (permanently banned) in Backup
 
 ## Warnings / Manual Review
 
+- orphan Backup entries awaiting owner review: 1
 - active entries with incomplete identity/country/logo metadata: 56
 - entries missing tvg-language: 1
 - same-ID metadata name conflicts: 1

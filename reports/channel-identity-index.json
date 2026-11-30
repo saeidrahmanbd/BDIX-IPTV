@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T04:59:02+00:00",
+  "generated": "2026-11-30T06:33:17+00:00",
   "channels": {
     "019de785-3a5f-738e-b2e2-f6110c5e8c09": {
       "names": [
@@ -135,6 +135,20 @@
       "streams": 7,
       "primary": 2,
       "backup": 5
+    },
+    "a2imusic": {
+      "names": [
+        "A2i Music"
+      ],
+      "ids": [
+        "a2imusic.sn@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "aajentertainment": {
       "names": [
@@ -407,6 +421,20 @@
       "streams": 2,
       "primary": 1,
       "backup": 1
+    },
+    "americanidol": {
+      "names": [
+        "American Idol"
+      ],
+      "ids": [
+        "americanidol.uk@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "amntv": {
       "names": [
@@ -787,6 +815,20 @@
       "primary": 1,
       "backup": 2
     },
+    "atomictv": {
+      "names": [
+        "Atomic TV"
+      ],
+      "ids": [
+        "atomictv.ro@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "atvusa": {
       "names": [
         "ATV USA"
@@ -838,6 +880,20 @@
       ],
       "groups": [
         "Documentary & Wildlife"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "avangtv": {
+      "names": [
+        "Avang TV"
+      ],
+      "ids": [
+        "avangtv.us@sd"
+      ],
+      "groups": [
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -1307,6 +1363,20 @@
       "primary": 1,
       "backup": 0
     },
+    "brattv": {
+      "names": [
+        "Brat TV"
+      ],
+      "ids": [
+        "brattv.us"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "btvchattogram": {
       "names": [
         "BTV Chattogram"
@@ -1566,6 +1636,20 @@
       "streams": 7,
       "primary": 2,
       "backup": 5
+    },
+    "channelwin": {
+      "names": [
+        "Channel WIN"
+      ],
+      "ids": [
+        "channelwin.in@sd"
+      ],
+      "groups": [
+        "Religious"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "chhayachitramtelugu": {
       "names": [
@@ -3754,6 +3838,20 @@
       "primary": 1,
       "backup": 0
     },
+    "dancetvdeephousedistrict": {
+      "names": [
+        "DanceTV Deep House District"
+      ],
+      "ids": [
+        "dancetvdeephousedistrict.ee@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "dangal2": {
       "names": [
         "Dangal 2"
@@ -3815,6 +3913,20 @@
       "primary": 2,
       "backup": 3
     },
+    "dbmtv": {
+      "names": [
+        "DBM TV"
+      ],
+      "ids": [
+        "dbmtv.fr@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "ddarunprabha": {
       "names": [
         "DD Arun Prabha"
@@ -3859,6 +3971,21 @@
       "streams": 4,
       "primary": 1,
       "backup": 3
+    },
+    "ddbharati": {
+      "names": [
+        "DD Bharati"
+      ],
+      "ids": [
+        "ddbharati.in"
+      ],
+      "groups": [
+        "Backup",
+        "Indian Entertainment"
+      ],
+      "streams": 2,
+      "primary": 1,
+      "backup": 1
     },
     "ddbihar": {
       "names": [
@@ -4609,6 +4736,20 @@
       "primary": 1,
       "backup": 2
     },
+    "ebonytvbylionsgate": {
+      "names": [
+        "Ebony TV by Lionsgate"
+      ],
+      "ids": [
+        "ebonytvbylionsgate.us@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "ekamracinema": {
       "names": [
         "Ekamra Cinema"
@@ -5244,6 +5385,20 @@
       "primary": 1,
       "backup": 0
     },
+    "fighttv.combat": {
+      "names": [
+        "Fight TV"
+      ],
+      "ids": [
+        "fighttv.combat"
+      ],
+      "groups": [
+        "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "filmax": {
       "names": [
         "Filmax"
@@ -5272,6 +5427,20 @@
       "primary": 1,
       "backup": 0
     },
+    "finesttv": {
+      "names": [
+        "Finest TV"
+      ],
+      "ids": [
+        "finesttv.de@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "fite247": {
       "names": [
         "FITE 24"
@@ -5292,6 +5461,20 @@
       ],
       "ids": [
         "five.stars.sports.com@five.stars.sports"
+      ],
+      "groups": [
+        "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "floracing": {
+      "names": [
+        "FloRacing"
+      ],
+      "ids": [
+        "floracing.us"
       ],
       "groups": [
         "Sports"
@@ -5620,6 +5803,20 @@
       "primary": 1,
       "backup": 0
     },
+    "golfpass": {
+      "names": [
+        "GOLFPASS"
+      ],
+      "ids": [
+        "golfpass.us"
+      ],
+      "groups": [
+        "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "grandcinema": {
       "names": [
         "Grand Cinema"
@@ -5808,6 +6005,20 @@
       "primary": 1,
       "backup": 0
     },
+    "horsetv": {
+      "names": [
+        "Horse TV"
+      ],
+      "ids": [
+        "horsetv.it@sd"
+      ],
+      "groups": [
+        "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "houseofcrime": {
       "names": [
         "House of Crime"
@@ -5875,6 +6086,34 @@
       ],
       "groups": [
         "Religious"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "impacttvdance": {
+      "names": [
+        "Impact TV Dance"
+      ],
+      "ids": [
+        "impacttvdance.ro@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "impacttvmanele": {
+      "names": [
+        "Impact TV Manele"
+      ],
+      "ids": [
+        "impacttvmanele.ro@sd"
+      ],
+      "groups": [
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -6473,6 +6712,48 @@
       "primary": 1,
       "backup": 1
     },
+    "kisstv": {
+      "names": [
+        "Kiss TV"
+      ],
+      "ids": [
+        "kisstv.ro@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "knmusictv": {
+      "names": [
+        "KN Music TV"
+      ],
+      "ids": [
+        "knmusictv.az@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "kozoomtv": {
+      "names": [
+        "Kozoom TV"
+      ],
+      "ids": [
+        "kozoomtv.fr@sd"
+      ],
+      "groups": [
+        "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "ktvbangla": {
       "names": [
         "KTV Bangla"
@@ -6612,11 +6893,12 @@
         "madanichannelbangla.bd@sd"
       ],
       "groups": [
+        "Backup",
         "Review"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "madanitv": {
       "names": [
@@ -7381,6 +7663,20 @@
       "primary": 1,
       "backup": 3
     },
+    "muztvuzbekistan": {
+      "names": [
+        "Muz TV Uzbekistan"
+      ],
+      "ids": [
+        "muztvuzbekistan.uz@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "mysterytv": {
       "names": [
         "Mystery TV"
@@ -7507,6 +7803,20 @@
       ],
       "groups": [
         "Documentary & Wildlife"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "navahangtv": {
+      "names": [
+        "Navahang TV"
+      ],
+      "ids": [
+        "navahangtv.fi@sd"
+      ],
+      "groups": [
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -7843,6 +8153,62 @@
       "primary": 1,
       "backup": 1
     },
+    "number1ask": {
+      "names": [
+        "Number 1 Ask"
+      ],
+      "ids": [
+        "number1ask.tr@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "number1damar": {
+      "names": [
+        "Number 1 Damar"
+      ],
+      "ids": [
+        "number1damar.tr@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "number1dance": {
+      "names": [
+        "Number 1 Dance"
+      ],
+      "ids": [
+        "number1dance.tr@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "number1tv": {
+      "names": [
+        "Number 1 TV"
+      ],
+      "ids": [
+        "number1tv.tr@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "nvision": {
       "names": [
         "N Vision"
@@ -8157,6 +8523,34 @@
       "primary": 1,
       "backup": 0
     },
+    "persianafolk": {
+      "names": [
+        "Persiana Folk"
+      ],
+      "ids": [
+        "persianafolk.fr@hd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "persiananostalgia": {
+      "names": [
+        "Persiana Nostalgia"
+      ],
+      "ids": [
+        "persiananostalgia.fr@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "pgatour": {
       "names": [
         "PGA Tour"
@@ -8272,6 +8666,20 @@
       "primary": 1,
       "backup": 0
     },
+    "pmcroyale": {
+      "names": [
+        "PMC Royale"
+      ],
+      "ids": [
+        "pmcroyale.ae"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "pocketfilms": {
       "names": [
         "Pocket Films"
@@ -8353,6 +8761,62 @@
       ],
       "groups": [
         "Kids"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "powerlove": {
+      "names": [
+        "Power Love"
+      ],
+      "ids": [
+        "powerlove.tr@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "powerturkakustik": {
+      "names": [
+        "Power Türk Akustik"
+      ],
+      "ids": [
+        "powerturkakustik.tr@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "powerturktaptaze": {
+      "names": [
+        "Power Türk Taptaze"
+      ],
+      "ids": [
+        "powerturktaptaze.tr@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "powerturktv": {
+      "names": [
+        "PowerTürk TV"
+      ],
+      "ids": [
+        "powerturktv.tr"
+      ],
+      "groups": [
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -9849,11 +10313,12 @@
         "sportsfishingtv.us"
       ],
       "groups": [
+        "Backup",
         "Sports"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "sristitv": {
       "names": [
@@ -10281,6 +10746,34 @@
       "primary": 1,
       "backup": 0
     },
+    "strongman": {
+      "names": [
+        "Strongman"
+      ],
+      "ids": [
+        "strongman.us@uk"
+      ],
+      "groups": [
+        "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "strongmanchampionsleague": {
+      "names": [
+        "Strongman Champions League"
+      ],
+      "ids": [
+        "strongmanchampionsleague.uk"
+      ],
+      "groups": [
+        "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "studiooneplus": {
       "names": [
         "Studio One+"
@@ -10565,6 +11058,20 @@
       "primary": 1,
       "backup": 0
     },
+    "telezoukla": {
+      "names": [
+        "Tele Zoukla"
+      ],
+      "ids": [
+        "telezoukla.mq@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "teluguone": {
       "names": [
         "Telugu One"
@@ -10616,6 +11123,20 @@
       ],
       "groups": [
         "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "tequilamusictv": {
+      "names": [
+        "Tequila Music TV"
+      ],
+      "ids": [
+        "tequilamusictv.ro@sd"
+      ],
+      "groups": [
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -10775,6 +11296,20 @@
       ],
       "groups": [
         "Kids"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "tippingpoint": {
+      "names": [
+        "Tipping Point"
+      ],
+      "ids": [
+        "tippingpoint.uk"
+      ],
+      "groups": [
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -11352,6 +11887,20 @@
       "primary": 1,
       "backup": 3
     },
+    "venusmedia": {
+      "names": [
+        "Venus Media"
+      ],
+      "ids": [
+        "venusmedia.py@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "vevo70s80s": {
       "names": [
         "Vevo 70s & 80s"
@@ -11704,6 +12253,20 @@
       "primary": 1,
       "backup": 1
     },
+    "worldpokertour": {
+      "names": [
+        "World Poker Tour"
+      ],
+      "ids": [
+        "worldpokertour.us"
+      ],
+      "groups": [
+        "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "worldwartv": {
       "names": [
         "World War TV"
@@ -11790,6 +12353,20 @@
       ],
       "streams": 2,
       "primary": 2,
+      "backup": 0
+    },
+    "xiterockxmetal": {
+      "names": [
+        "XITE Rock x Metal"
+      ],
+      "ids": [
+        "xiterockxmetal.nl"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
       "backup": 0
     },
     "xtremsports": {
@@ -12063,6 +12640,20 @@
       "streams": 3,
       "primary": 1,
       "backup": 2
+    },
+    "zicotv": {
+      "names": [
+        "ZICO TV"
+      ],
+      "ids": [
+        "zicotv.rs@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "zingabad": {
       "names": [

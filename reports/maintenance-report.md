@@ -1,6 +1,6 @@
 # IPTV Maintenance Report
 
-_Generated: **2026-11-30 06:31 UTC**_
+_Generated: **2026-11-30 06:33 UTC**_
 
 Source playlist SHA-256: **b387e27fe5bd3a1d67a4a7057d26e7c6f80d7489ff6cc1ffdf6a12ed22373d93**
 
@@ -10,13 +10,13 @@ Source playlist SHA-256: **b387e27fe5bd3a1d67a4a7057d26e7c6f80d7489ff6cc1ffdf6a1
 | Active channel identities | **859** |
 | Backup stream entries | **510** |
 | EPG IDs audited | **859** |
-| Logo exceptions | **STALE / UNKNOWN** |
+| Logo exceptions | **2** |
 | EPG mapping | **54.6%** |
 | EPG programme coverage | **48%** |
-| Health failures | **STALE** |
-| Persistent health failures | **STALE** |
-| Audit findings (review warnings included) | **STALE / UNKNOWN** |
-| Pre-publish gate | **STALE / UNKNOWN** |
+| Health failures | **128** |
+| Persistent health failures | **3** |
+| Audit findings (review warnings included) | **8** |
+| Pre-publish gate | **BLOCK** |
 
 ## Audit metric scope
 - Audit findings combine blocking defects with non-blocking review warnings, including preserved row-order/category-order and channel-number sequence observations.
