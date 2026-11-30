@@ -1,0 +1,8 @@
+line,group,tvg_id,channel_name,candidate_country,source,confidence,applied,note
+948,International,1Mus,1Mus,,,,no,no verified source checked yet
+1826,Religious,019de785-3c04-7852-b09a-dbcacbe4740e,Islam TV,,,,no,search returned only unrelated Islamic channel pages; identity not established
+1858,Religious,custom.quranradiotvsmc,Quran Radio TV SMC,,,,no,search returned Quran Radio pages in other countries; identity not established
+1864,Religious,saudi_quran,Saudi Quran,SA,https://lyngsat.com/tvchannels/sa/Quran-TV.html,medium,no,lyngsat lists Quran TV (Saudi Arabia); name match only, playlist ID not confirmed
+1868,Religious,saudi_sunnah,Saudi Sunnah,,,,no,no verified listing found
+1606,Documentary & Wildlife,672a67138e0fe64b11195701,Escape TV,,,,no,search returned BBC Earth and unrelated documentary pages; identity not established
+3817,Review,RTV,RTV,BD,https://lyngsat.com/tvchannels/bd/RTV-News.html,low,no,lyngsat lists RTV News under Bangladesh but does not confirm it is the national broadcaster; Review queue, not applied
