@@ -32,13 +32,12 @@ def expected_block(path: Path) -> tuple[str, ...]:
 def enforce(path: Path) -> bool:
     if not path.is_file():
         raise SystemExit(f"{path}: playlist not found")
-    old = path.read_text(encoding="utf-8-sig").replace("\\r", "")
+    old = path.read_text(encoding="utf-8-sig").replace("\r", "")
     lines = old.splitlines()
     if not lines or not lines[0].startswith("#EXTM3U"):
         raise SystemExit(f"{path}: missing #EXTM3U first line; refusing to rewrite.")
 
     block = expected_block(path)
-    # Remove legacy and current variants before inserting one canonical block.
     i = 1
     while i < len(lines):
         if tuple(lines[i:i + len(BASE_BLOCK)]) == BASE_BLOCK:
@@ -55,7 +54,7 @@ def enforce(path: Path) -> bool:
         i += 1
 
     lines[1:1] = list(block)
-    content = "\\n".join(lines).rstrip("\\n") + "\\n"
+    content = "\n".join(lines).rstrip("\n") + "\n"
     if old != content:
         path.write_text(content, encoding="utf-8")
         print(f"{path}: refreshed attribution block" + (" and Bangladesh-local date." if path.name == "IPTV-Playlist.m3u" else "."))
