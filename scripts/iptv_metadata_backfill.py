@@ -79,6 +79,52 @@ LANGUAGE_OVERRIDES = {
 # Verified channel-specific language corrections override inconsistent upstream
 # feed metadata for these exact channel identities.
 FORCED_LANGUAGE_OVERRIDES = {
+    # Verified language corrections for unambiguous national/official channel identities.
+    "7080tv.it@sd": ("ita",),
+    "albania music": ("sqi",),
+    "bbcdrama.uk": ("eng",),
+    "boncheslatinostv.do@sd": ("spa",),
+    "bridgerock.ru@sd": ("rus",),
+    "classiquetv.br": ("por",),
+    "cozitv.us@sd": ("eng",),
+    "duckdynasty.us@uk": ("eng",),
+    "film4.uk": ("eng",),
+    "gameshownetwork.us@east": ("eng",),
+    "hallmarkmystery.us@east": ("eng",),
+    "custom.hbo2": ("eng",),
+    "islandlucktv.bs@sd": ("eng",),
+    "justforlaughsgags.us@sd": ("eng",),
+    "kawanuatv.id@sd": ("ind",),
+    "konulmusictv.tr": ("tur",),
+    "m1.ua@sd": ("ukr",),
+    "m2.ua@sd": ("ukr",),
+    "mimus reggaeton": ("spa",),
+    "mimusicasreggaeton.us@sd": ("spa",),
+    "mimusicasromantica.us@sd": ("spa",),
+    "mimusicasalsa.us@sd": ("spa",),
+    "moviesphere.us": ("eng",),
+    "moviespheregold.us": ("eng",),
+    "mtvglobal.uk@sd": ("eng",),
+    "nost.us": ("eng",),
+    "now90s.us": ("eng",),
+    "parrandavallenata.co@sd": ("spa",),
+    "popstartv": ("eng",),
+    "starzencoreaction.intl": ("eng",),
+    "starchannellatinamerica.us": ("spa",),
+    "supermusicatv.co@sd": ("spa",),
+    "tele7music.us": ("eng",),
+    "thegrahamnortonshow.intl": ("eng",),
+    "totalmusic80s.uk@hd": ("eng",),
+    "ani.ru@sd": ("rus",),
+    "undercoverbossglobal.us@uk": ("eng",),
+    "vevolatino.us@sd": ("spa",),
+    "custom.vevoretro": ("eng",),
+    "wildwesttv.us": ("eng",),
+    "wipeout xtra powered by banijay": ("eng",),
+    "custom.xite90sthrowback": ("eng",),
+    "muzyka1.ru@international": ("rus",),
+    "muzykakino.ru@international": ("rus",),
+    "ruby.intl": ("rus",),
     "taazatv.in@sd": ("hin",),
     "meialaitv.in": ("tam",),
     # Exact feed-language corrections supported by broadcaster/official records.
@@ -87,6 +133,10 @@ FORCED_LANGUAGE_OVERRIDES = {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": ("eng",),
 }
 FORCED_COUNTRY_OVERRIDES = {
+    # US-market FAST/provider channel IDs.
+    "019de785-3bbb-7b94-89d6-5aaa3a3706aa": "US",
+    "us2000012kx": "US",
+    "us200001137": "US",
     # Biswa Bangla 24 is a US-based diaspora broadcaster; the stream is a
     # US feed although Bengali programming keeps it in the Bangladesh group.
     "biswabangla24.us@sd": "US",
