@@ -8693,5 +8693,10 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/58dIRkS.jpeg",
     "notes": "IPTV-org exact ID: TenSportsPakistan.pk IPTV-org public logo dataset Source page: https://i.imgur.com/58dIRkS.jpeg"
+  },
+  "IPTV-Playlist.m3u|TVOneGlobal.pk@SD|TV One Global|logos/tv-one-global-6313a7fade9c80d80b82.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/TV_One_Pakistan_logo.png",
+    "notes": "Exact external logo asset Wikimedia Commons PD-textlogo; source attributed to TVOne Pakistan; trademark rights remain with broadcaster. Source page: https://commons.wikimedia.org/wiki/File:TV_One_Pakistan_logo.png"
   }
 }

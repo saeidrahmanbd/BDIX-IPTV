@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-11-30T03:56:15+00:00**
+Generated: **2026-11-30T04:28:46+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **250876feaeaa516808522b5f59758810e15be1ca0ee588e82b9364261623aba0**
+- IPTV-Playlist.m3u SHA-256: **eaa468ef608441eea8717e436d41d470cf28564926d255fd93cfa53260bf0bb9**
 - International-Playlist.m3u SHA-256: **5717c07c9864013f893012123e3e3e33547cd815cdf7509a6bf3c68b0003a3d8**
 
 ## Summary
@@ -81,10 +81,10 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | eurosport-2-germany.png | 512×52 | no |
 | eurosport-4k-czechia-1a359dc9dd.png | 576×54 | no |
 | eurosport-france.png | 512×52 | no |
-| express-entertainment.png | 304×61 | no |
+| express-entertainment.png | 304×61 | yes |
 | fazal-tv-3fa60cbd5c0da05753bf.png | 132×58 | yes |
-| filmax.png | 124×45 | no |
-| filmazia.png | 128×23 | no |
+| filmax.png | 124×45 | yes |
+| filmazia.png | 128×23 | yes |
 | filmuadrama-1080p.png | 512×49 | yes |
 | futbol-fe33fdb4361de22aa1cb.png | 132×55 | no |
 | galaxy-premium-7337475394524cf6dbe7.png | 132×37 | no |
@@ -1100,6 +1100,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Vendhar TV | vendhar-tv.png | Indian Entertainment |
 | IPTV-Playlist.m3u | Vissa TV | vissa-tv.png | Indian Entertainment |
 | IPTV-Playlist.m3u | Zee TV | repaired-zee-tv-b659c984ad.png | Indian Entertainment |
+| IPTV-Playlist.m3u | A-Plus TV | a-plus-tv.png | Pakistani |
+| IPTV-Playlist.m3u | Apna Channel | apna-channel.png | Pakistani |
 | IPTV-Playlist.m3u | Ary Digital | arydigital.png | Pakistani |
 | IPTV-Playlist.m3u | aur LIFE | aurlife.png | Pakistani |
 | IPTV-Playlist.m3u | Falak TV | falak-tv.png | Pakistani |
@@ -1107,15 +1109,20 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Hum TV | hum-tv.png | Pakistani |
 | IPTV-Playlist.m3u | Jalwa TV | jalwa-tv.png | Pakistani |
 | IPTV-Playlist.m3u | KTN TV | ktn-tv-811221a8174dfa2fb737.png | Pakistani |
+| IPTV-Playlist.m3u | Masala TV | masala-tv.png | Pakistani |
+| IPTV-Playlist.m3u | SAB TV | sab-tv.png | Pakistani |
 | IPTV-Playlist.m3u | See TV | see-tv.png | Pakistani |
 | IPTV-Playlist.m3u | Sindh TV | sindh-tv.png | Pakistani |
 | IPTV-Playlist.m3u | Tag TV | tag-tv.png | Pakistani |
+| IPTV-Playlist.m3u | TV One Global | tv-one-global-6313a7fade9c80d80b82.png | Pakistani |
 | IPTV-Playlist.m3u | Waseb TV | waseb-tv.png | Pakistani |
 | IPTV-Playlist.m3u | AMC Thrillers | amc-triller.png | International |
 | IPTV-Playlist.m3u | BBC World | bbc-world-news.png | International |
 | IPTV-Playlist.m3u | Blues TV | blues-tv.png | International |
 | IPTV-Playlist.m3u | Cine Canal | cinecanal-1080p.png | International |
+| IPTV-Playlist.m3u | CMC California Music Channel | california-music-channel.png | International |
 | IPTV-Playlist.m3u | CMC TV | cmc-tv.png | International |
+| IPTV-Playlist.m3u | CMC-USA Country Music Channel | cmc-usa-country-music-channel-720p-8a071853aa.png | International |
 | IPTV-Playlist.m3u | Cowboy Movie Channel | cowboy-movie-channel.png | International |
 | IPTV-Playlist.m3u | Dance TV | dance-tv.png | International |
 | IPTV-Playlist.m3u | FashionBox | fashion-tv-aa7f9461cf.png | International |
@@ -1308,13 +1315,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Travelxp HD | travelxp-hd-1080p-geo-blocked.png | New Channels |
 | IPTV-Playlist.m3u | Zodiak TV | zodiak-tv.png | New Channels |
 | IPTV-Playlist.m3u | ATN Music (360p) | atn-music-360p.png | New Channels |
-| IPTV-Playlist.m3u | A-Plus TV | a-plus-tv.png | New Channels |
-| IPTV-Playlist.m3u | Apna Channel | apna-channel.png | New Channels |
-| IPTV-Playlist.m3u | CMC California Music Channel | california-music-channel.png | New Channels |
-| IPTV-Playlist.m3u | CMC-USA Country Music Channel | cmc-usa-country-music-channel-720p-8a071853aa.png | New Channels |
-| IPTV-Playlist.m3u | Masala TV | masala-tv.png | New Channels |
-| IPTV-Playlist.m3u | SAB TV | sab-tv.png | New Channels |
-| IPTV-Playlist.m3u | TV One Global | tv-one-uk.png | New Channels |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
