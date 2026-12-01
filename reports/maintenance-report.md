@@ -1,12 +1,8 @@
 # IPTV Maintenance Report
 
-_Generated: **2026-12-01 08:25 UTC**_
+_Generated: **2026-12-01 08:35 UTC**_
 
 Source playlist SHA-256: **b4b719745a8f8e8d39d6a2245c2a2847fb9aac1f40d6e9afcb374ab0a1884019**
-
-## Playlist Definitions
-- **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels; religious, kids and documentary channels are complementary.
-- **International-Playlist.m3u — International Playlist:** a worldwide collection of channels from countries across the world, subject to its separate eligibility rules.
 
 | Item | Result |
 |---|---:|
@@ -17,10 +13,14 @@ Source playlist SHA-256: **b4b719745a8f8e8d39d6a2245c2a2847fb9aac1f40d6e9afcb374
 | Logo exceptions | **14** |
 | EPG mapping | **PENDING — guide not current** |
 | EPG programme coverage | **PENDING** |
-| Health failures | **96** |
+| Health failures | **104** |
 | Persistent health failures | **5** |
 | Audit findings (review warnings included) | **31** |
 | Pre-publish gate | **PASS** |
+
+## Playlist Definitions
+- **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels; religious, kids and documentary channels are complementary.
+- **International-Playlist.m3u — International Playlist:** a worldwide collection of channels from countries across the world, governed by its separate eligibility rules.
 
 ## Audit metric scope
 - Audit findings combine blocking defects with non-blocking review warnings, including preserved row-order/category-order and channel-number sequence observations.
