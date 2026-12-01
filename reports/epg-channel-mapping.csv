@@ -1119,7 +1119,7 @@ International,Persiana Folk,PersianaFolk.fr@HD,,,NO_GUIDE_HIT,Auto-maintained; v
 International,Persiana Kore,PersianaKore.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Persiana Nostalgia,PersianaNostalgia.fr@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Persiana Vibe,PersianaVibe.fr@HD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,Popflix,GBAJ400045P5,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
+International,Popflix,GBAJ400045P5,GBAJ400045P5,https://i.mjh.nz/SamsungTVPlus/gb.xml,MAPPED,Verified exact Samsung TV Plus UK channel ID and current/future schedule.
 International,Popstar! TV,PopstarTV,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Positiv TV,PositivTV.intl,Positiv.TV.us2,https://m3u-edit.com/epg-source.php?file=US2.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Power Love,PowerLove.tr@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -1221,7 +1221,7 @@ International,Vevo Schlager Pop,custom.vevoschlagerpop,,,NO_GUIDE_HIT,Auto-maint
 International,Video Mix TV,VideoMixTV.us@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Vox Kongo TV,custom.vox-kongo-tv-cd-music,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Wild West TV,WildWestTV.us,US4500003B0 | plex.tv.Wild.West.TV.plex | WildWestTV.us,https://i.mjh.nz/SamsungTVPlus/us.xml | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | https://iptv-epg.org/files/epg-us.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,Wipeout Xtra Powered by Banijay,Wipeout Xtra Powered by Banijay,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
+International,Wipeout Xtra Powered by Banijay,GBBD3000001QB,GBBD3000001QB,https://i.mjh.nz/SamsungTVPlus/gb.xml,MAPPED,Verified exact Samsung TV Plus UK channel ID and current/future schedule.
 International,XITE,XITE.nl,XITE.nl,https://iptv-epg.org/files/epg-nl.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,XITE 90s Throwback,custom.xite90sthrowback,plex.tv.XITE.90s.Throwback.plex,https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,XITE Hits,XITEHits.nl,plex.tv.XITE.Hits.plex,https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
