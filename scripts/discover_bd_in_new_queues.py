@@ -650,7 +650,7 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
     return result, moved_to_channels, moved_to_backups, removed_duplicates
 
 def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
-    """Purge prohibited Indian queue rows and normalize their logos to local assets."""
+    """Purge queue rows outside the new BD/IN/PK country and genre policy."""
     lines = text.replace("\r", "").splitlines()
     first = next((i for i, line in enumerate(lines) if line.startswith("#EXTINF:")), len(lines))
     prefix = lines[:first]
@@ -693,8 +693,10 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
             or bool(re.search(r'group-title="(?:New Channels|New Backups|New Backup)"', extinf_line, re.I))
         )
         if is_discovery_queue:
-            queue_country = "IN" if is_indian_discovery_candidate(a, name) else None
+            queue_country = channel_country(a)
             reason = prohibited_channel(a, name, queue_country, discovery=True, iptv_discovery=True)
+            if not reason and queue_country in {"IN", "PK"}:
+                _, reason = iptv_discovery_genre(a, name)
             if not reason and canonical_channel_name(name) in NON_CHANNEL_PROGRAM_NAMES:
                 reason = "programme title, not a standalone live TV channel"
             if reason:
@@ -707,10 +709,10 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
 
 
 def extinf(a: dict[str, str], name: str, group: str, country: str) -> str:
-    """Build a queue row and normalize country when channel identity is clear."""
+    """Build a discovery queue row and normalize its verified country."""
     metadata = dict(a)
     resolved_country = channel_country(metadata, country)
-    if resolved_country in {"BD", "IN"}:
+    if resolved_country in {"BD", "IN", "PK"}:
         metadata["tvg-country"] = resolved_country
     fields = []
     for key in ("tvg-id", "tvg-name", "tvg-logo", "tvg-country", "tvg-language", "channel-id"):
