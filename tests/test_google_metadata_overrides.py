@@ -180,7 +180,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
         self.assertIn('tvg-id="SharjahRadioQuran.ae" tvg-name="Sharjah Radio Quran" tvg-country="AE" tvg-language="ara"', updated)
         self.assertIn('tvg-id="custom.highwaythruhell" tvg-name="Highway Thru Hell" tvg-country="CA" tvg-language="eng"', updated)
         self.assertIn('tvg-id="MetaleitorTV.us@SD" tvg-name="Metaleitor TV" tvg-country="US" tvg-language="spa"', updated)
-        self.assertIn('tvg-id="BestActionTV.intl" tvg-name="Best Action TV" tvg-language="eng"', updated)
+        self.assertIn('tvg-id="BestActionTV.intl" tvg-name="Best Action TV" tvg-country="IN" tvg-language="eng"', updated)
         self.assertIn('tvg-id="RedApple21.us@SD" tvg-name="Red Apple 21" tvg-country="US" tvg-language="eng"', updated)
         self.assertIn('tvg-id="custom.ranacablemusic" tvg-name="Rana Cable Music" tvg-country="IN" tvg-language="ben"', updated)
         self.assertIn('tvg-id="Poker Night In America" tvg-name="Poker Night In America" tvg-country="US" tvg-language="eng"', updated)
@@ -190,7 +190,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             [line for line in playlist.splitlines() if line.startswith(("http://", "https://"))],
             [line for line in updated.splitlines() if line.startswith(("http://", "https://"))],
         )
-        self.assertEqual(metrics["country_fields_filled"], 5)
+        self.assertEqual(metrics["country_fields_filled"], 6)
         self.assertEqual(metrics["language_fields_corrected"], 10)
         self.assertEqual(metrics["country_fields_corrected"], 3)
 
