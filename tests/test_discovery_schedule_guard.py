@@ -117,6 +117,57 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 self.assertEqual(guard.guard("new-channel-discovery.yml"), 0)
             self.assertIn("should_run=true", output.read_text(encoding="utf-8"))
 
+    def test_guard_allows_serialized_writer_when_job_lookup_is_rate_limited(self):
+        import os
+        import tempfile
+        from unittest.mock import patch
+
+        current = {
+            "id": 1,
+            "path": ".github/workflows/new-channel-discovery.yml",
+            "event": "push",
+            "status": "in_progress",
+            "created_at": "2026-11-07T01:00:00Z",
+            "head_commit": {"message": "test"},
+        }
+        previous = {
+            "id": 2,
+            "event": "push",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-11-07T00:00:00Z",
+        }
+
+        class RateLimitedJobsClient:
+            def __init__(self, repository, token):
+                pass
+
+            def request(self, method, path, payload=None):
+                return current
+
+            def workflow_runs(self, workflow_file, target_date):
+                return [previous, current]
+
+            def workflow_run_jobs(self, run_id):
+                raise RuntimeError(
+                    "GitHub API GET actions/runs/2/jobs failed: HTTP 403: "
+                    "API rate limit exceeded for installation"
+                )
+
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "github-output.txt"
+            env = {
+                "GITHUB_REPOSITORY": "owner/repo",
+                "GH_TOKEN": "test-token",
+                "GITHUB_RUN_ID": "1",
+                "GITHUB_OUTPUT": str(output),
+            }
+            with patch.dict(os.environ, env, clear=False), patch.object(
+                guard, "GitHubActions", RateLimitedJobsClient
+            ):
+                self.assertEqual(guard.guard("new-channel-discovery.yml"), 0)
+            self.assertIn("should_run=true", output.read_text(encoding="utf-8"))
+
     def test_bangladesh_day_boundary_is_applied_to_utc_timestamps(self):
         self.assertEqual(
             guard.bangladesh_date("2026-11-06T18:00:00Z"),
