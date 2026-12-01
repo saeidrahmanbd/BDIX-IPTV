@@ -247,11 +247,11 @@ jobs:
             # Canonicalize EXTINF before report-coupled tools so their fingerprints
             # describe the final playlist bytes. This changes attribute order only.
             python scripts/maintenance_helpers.py canonicalize-extinf
-            # Report-coupled tools run last; no structural IPTV mutation, queue
-            # promotion or regrouping is permitted. Existing channel numbers stay fixed;
-            # only blank primary numbers are filled in existing row order.
-            python scripts/iptv_metadata_backfill.py
+            # Cross-playlist metadata repair can still change IPTV rows. Run it
+            # first, then let the IPTV-specific backfill emit its fingerprinted
+            # report against the final IPTV playlist bytes.
             python scripts/backfill_cross_playlist_metadata.py
+            python scripts/iptv_metadata_backfill.py
             python scripts/repair_logo_asset_technical_quality.py --fix --max-dimension 1024 --max-bytes 153600
             python scripts/verify_international_protected.py verify
             # Validate International metadata only after all final mutations.
