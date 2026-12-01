@@ -219,6 +219,8 @@ FORCED_LANGUAGE_OVERRIDES = {
     # and the US Metaleitor TV feed as Spanish; keyed to their exact feed IDs.
     "weatherspy.in@sd": ("hin",),
     "metaleitortv.us@sd": ("spa",),
+    # Official ch16.co.il site and exact Immergo stream identify the active Israeli Hebrew service.
+    "channel16.il": ("heb",),
     # YuppTV and ACT Fibernet list Best Action TV as an English-language channel.
     "bestactiontv.intl": ("eng",),
     # Official FCPS channel is primarily English-language elementary instruction.
@@ -258,6 +260,8 @@ FORCED_COUNTRY_OVERRIDES = {
     # Exact channel/feed records confirm these origins; do not infer from group.
     "weatherspy.in@sd": "IN",
     "metaleitortv.us@sd": "US",
+    # Exact active Israeli Channel 16 service, distinct from legacy Bangladesh feeds.
+    "channel16.il": "IL",
 }
 
 # Feed-specific overrides are reserved for generic IDs shared across regional
