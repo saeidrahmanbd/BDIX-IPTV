@@ -168,6 +168,10 @@ class LogoRepairSourceTests(unittest.TestCase):
         direct = logo_source_catalog.DIRECT_LOGO_HINTS
         self.assertEqual(direct["RiC today"]["url"], "https://www.yfe.tv/storage/2024/06/RiC.today-weltweit.png")
         self.assertEqual(direct["RiC today"]["format"], "PNG")
+        self.assertEqual(direct["Comedy Tadka"]["url"], "https://blr1.vultrobjects.com/images/trademark/6309201/imageshrine/87714ed108b8a456e0ee3c50185f2c49.jpg")
+        self.assertEqual(direct["Comedy Tadka"]["format"], "JPG")
+        self.assertIn("2724565-comedy-tadka", direct["Comedy Tadka"]["page"])
+        self.assertIn("Sarthak Entertainment", direct["Comedy Tadka"]["source"])
         self.assertIn("yfe.tv/sender/ric-today", direct["RiC today"]["page"])
         self.assertIn("Your Family Entertainment", direct["RiC today"]["source"])
         self.assertEqual(direct["Arena Life"]["url"], "https://www.cem.bg/files/176457840753645.png")
