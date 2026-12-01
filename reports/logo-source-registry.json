@@ -8559,11 +8559,6 @@
     "source_url": "https://i.imgur.com/NDbWxqF.png",
     "notes": "IPTV-org exact unique channel name: SportdigitalFUSSBALL.de IPTV-org public logo dataset Source page: https://i.imgur.com/NDbWxqF.png"
   },
-  "IPTV-Playlist.m3u||Quran Radio TV SMC|logos/quran-radio-tv-smc-5a89eb563b0115e7405d.png": {
-    "status": "third_party_verified",
-    "source_url": "https://sbauae.faulio.com/storage/mediagallery/15/8a/fullhd_ce9abfb9b99a2a7aa2a605386ac93f22e74ec48e.png",
-    "notes": "Exact external logo asset Official Sharjah Broadcasting Authority Sharjah Quran Radio channel artwork; the current playlist stream URL is the same Sharjah Quran Radio service; source attribution only. Source page: https://www.sba.net.ae/live/a1f57dbe16971827aaa5c5e4dda1ca68"
-  },
   "IPTV-Playlist.m3u||Harlem Globetrotters|logos/harlem-globetrotters-48b9916ebc529ead57df.png": {
     "status": "third_party_verified",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Harlem_Globetrotters_Logo.png",
@@ -9438,5 +9433,10 @@
     "status": "third_party_verified",
     "source_url": "https://blr1.vultrobjects.com/images/trademark/6309201/imageshrine/87714ed108b8a456e0ee3c50185f2c49.jpg",
     "notes": "Registered Indian Class 38 broadcast trademark 2724565 for Comedy Tadka, proprietor Sarthak Entertainment; channel is also listed in YuppTV's official channel package Trademark registry image; attribution/source identification only, trademark and copyright rights remain with Sarthak Entertainment Source page: https://www.quickcompany.in/trademarks/2724565-comedy-tadka"
+  },
+  "IPTV-Playlist.m3u|SharjahRadioQuran.ae|Sharjah Radio Quran|logos/quran-radio-tv-smc-5a89eb563b0115e7405d.png": {
+    "status": "third_party_verified",
+    "source_url": "https://sbauae.faulio.com/storage/mediagallery/15/8a/fullhd_ce9abfb9b99a2a7aa2a605386ac93f22e74ec48e.png",
+    "notes": "Exact official Sharjah Broadcasting Authority Sharjah Quran Radio artwork; stream URL and IPTV-org channel ID confirm the same Sharjah service. Source page: https://www.sba.net.ae/live/a1f57dbe16971827aaa5c5e4dda1ca68"
   }
 }
