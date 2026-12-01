@@ -310,14 +310,30 @@ def backfill_text(text, by_id, by_name):
                 counts["ambiguous_or_unknown"] += 1
             continue
 
-        match = re.search(r'\s+group-title="[^"]*"', info)
-        if not match:
-            counts["ambiguous_or_unknown"] += 1
-            continue
-        insert = "".join(f' {key}="{value}"' for key, value in additions)
         body = info.rstrip("\r\n")
         trailing = info[len(body):]
-        updated[info_index] = body[:match.start()] + insert + body[match.start():] + trailing
+        to_insert = []
+        for key, value in additions:
+            if key == "tvg-language":
+                language_attr = re.compile(r'(\s+tvg-language=)"[^"]*"')
+                if language_attr.search(body):
+                    body = language_attr.sub(
+                        lambda match, new_value=value: match.group(1) + '"{}"'.format(new_value),
+                        body,
+                        count=1,
+                    )
+                else:
+                    to_insert.append((key, value))
+            else:
+                to_insert.append((key, value))
+        if to_insert:
+            match = re.search(r'\s+group-title="[^"]*"', body)
+            if not match:
+                counts["ambiguous_or_unknown"] += 1
+                continue
+            insert = "".join(f' {key}="{value}"' for key, value in to_insert)
+            body = body[:match.start()] + insert + body[match.start():]
+        updated[info_index] = body + trailing
         counts["entries_changed"] += 1
         counts["country_fields_filled"] += sum(key == "tvg-country" for key, _ in additions)
         counts["language_fields_filled"] += sum(key == "tvg-language" for key, _ in additions)
