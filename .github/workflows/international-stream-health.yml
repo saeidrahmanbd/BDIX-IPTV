@@ -12,7 +12,7 @@ on:
       - 'scripts/international_group_order.py'
       - 'config/international-group-order.json'
       - 'tests/test_international_group_order.py'
-      - 'scripts/validate_international_health_output.py scripts/international_group_order.py'
+      - 'scripts/validate_international_health_output.py'
       - 'tests/test_international_stream_health.py'
       - 'tests/test_international_protected_guard.py'
       - 'tests/test_international_discovery_policy.py'
@@ -82,7 +82,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Compile International policy and health scripts
-        run: python -m py_compile scripts/international_stream_health.py scripts/reorganize_international_playlist.py scripts/discover_international_channels.py scripts/validate_international_health_output.py
+        run: python -m py_compile scripts/international_stream_health.py scripts/reorganize_international_playlist.py scripts/discover_international_channels.py scripts/validate_international_health_output.py scripts/international_group_order.py
       - name: Run International policy regression tests
         run: |
           python -m unittest discover -s tests -p 'test_international_stream_health.py'
