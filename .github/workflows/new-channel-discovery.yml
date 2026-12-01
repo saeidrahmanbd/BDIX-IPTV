@@ -97,7 +97,7 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_discovery_report_order.py'
       - name: Test report freshness helpers
         run: python -m unittest discover -s tests -p 'test_report_freshness.py'
-      - name: Discover Bangladesh and India candidates into manual-review queues
+      - name: Discover Bangladesh, India and Pakistan candidates into manual-review queues
         run: python scripts/run_bd_discovery_with_policy.py
       - name: Probe only newly discovered streams; retain uncertain or incomplete candidates
         run: |
@@ -131,7 +131,7 @@ jobs:
           fi
           git add IPTV-Playlist.m3u reports/iptv-channel-discovery.md
           if git diff --cached --quiet; then
-            echo 'No new Bangladesh/India candidates to publish.'
+            echo 'No new Bangladesh/India/Pakistan candidates to publish.'
             exit 0
           fi
           git commit -m 'Add IPTV candidates to manual review queues'
