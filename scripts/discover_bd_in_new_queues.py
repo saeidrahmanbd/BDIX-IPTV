@@ -221,6 +221,7 @@ PERMANENTLY_BANNED_CHANNEL_NAMES = {
         "Safari TV Tamil",
         "CVR Health",
         "Vokta TV",
+        "Pulari TV",
     )
 }
 # Stable base channel IDs (region/quality suffixes after "@" are ignored). This
