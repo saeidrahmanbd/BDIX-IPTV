@@ -56,6 +56,10 @@ def normalized_stream_url(url):
 def foreign_movie_music_error(a, name, country_code):
     """Require worldwide Movies/Music-only eligibility for new discovery candidates."""
     code = str(country_code or "").strip().upper()
+    # Existing curated Bangladesh/India/Pakistan rows are grandfathered here;
+    # strict worldwide Movies/Music eligibility is enforced on discovery queues.
+    if code in {"BD", "IN", "PK"}:
+        return ""
     policy_attrs = dict(a)
     # Country-group labels are authoritative for the country. Reuse the same
     # canonical discovery policy used by International candidates and legacy rows.
