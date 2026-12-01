@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Discover Bangladesh/India/Pakistan candidates into manual-review queues.
+"""Discover Bangladesh/India/Pakistan/Pakistan candidates into manual-review queues.
 
 The source feed is a fallback when channel-country metadata is absent. Explicit
 country IDs/codes must identify Bangladesh or India; a recognized .in ID also
@@ -423,7 +423,7 @@ def prohibited_channel(
     if iptv_discovery:
         foreign_country = explicit_foreign_country(a, name, country)
         if foreign_country:
-            return f"channel country {foreign_country} is outside Bangladesh/India/Pakistan"
+            return f"channel country {foreign_country} is outside Bangladesh/India/Pakistan/Pakistan"
         source_country = str(a.get("x-discovery-source-country", "")).strip().upper()
         if country is None and source_country in {"BD", "IN", "PK"}:
             country = source_country
@@ -461,15 +461,15 @@ def prohibited_channel(
         expanded_values = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", values)
         for category, pattern in IPTV_FORBIDDEN_CATEGORY_PATTERNS.items():
             if pattern.search(expanded_values):
-                return f"Indian {category} channel is prohibited"
+                return f"{('Indian' if resolved_country == 'IN' else 'Pakistani')} {category} channel is prohibited"
     else:
         for category, pattern in FORBIDDEN_CATEGORY_PATTERNS.items():
             if pattern.search(group) or pattern.search(values):
-                return f"Indian {category} channel is prohibited"
+                return f"{('Indian' if resolved_country == 'IN' else 'Pakistani')} {category} channel is prohibited"
         if discovery:
             for category, pattern in DISCOVERY_EXTRA_CATEGORY_PATTERNS.items():
                 if pattern.search(group) or pattern.search(values):
-                    return f"Indian {category} channel is prohibited"
+                    return f"{('Indian' if resolved_country == 'IN' else 'Pakistani')} {category} channel is prohibited"
     if FORBIDDEN_BRANDS.search(values):
         return "known Indian prohibited brand/category is prohibited"
     for word in FORBIDDEN_WORDS:
@@ -505,7 +505,7 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
         return None, forbidden
     resolved_country = channel_country(a, country)
     if resolved_country not in {"BD", "IN", "PK"}:
-        return None, "country is unknown, conflicting, or outside Bangladesh/India/Pakistan"
+        return None, "country is unknown, conflicting, or outside Bangladesh/India/Pakistan/Pakistan"
     declared_country = str(a.get("tvg-country", "")).strip().upper()
     if declared_country in ISO_CODES and declared_country != resolved_country:
         return None, f"country metadata conflict: declared {declared_country}, resolved {resolved_country}"
@@ -696,7 +696,7 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
             queue_country = channel_country(a)
             reason = prohibited_channel(a, name, queue_country, discovery=True, iptv_discovery=True)
             if not reason and queue_country not in {"BD", "IN", "PK"}:
-                reason = "country is unknown or outside Bangladesh/India/Pakistan"
+                reason = "country is unknown or outside Bangladesh/India/Pakistan/Pakistan"
             if not reason and queue_country in {"IN", "PK"}:
                 _, reason = iptv_discovery_genre(a, name)
             if not reason and canonical_channel_name(name) in NON_CHANNEL_PROGRAM_NAMES:
@@ -856,8 +856,8 @@ def main() -> int:
     report = [
         "# IPTV Channel Discovery", "",
         f"Generated: **{datetime.now(BD_TZ).isoformat(timespec='seconds')}** (Asia/Dhaka)", "",
-        "- Sources: Bangladesh + India iptv-org country feeds",
-        "- **Discovery scope: Bangladesh and India source feeds. Feed context sets content-policy scope; country metadata is retained as supplied and is not a discovery gate.**",
+        "- Sources: Bangladesh + India + Pakistan iptv-org country feeds",
+        "- **Discovery scope: Bangladesh, India and Pakistan source feeds. Feed context sets content-policy scope; country metadata is retained as supplied and is not a discovery gate.**",
         "- Bangladesh channels of all genres are eligible. Indian News, Kids, Education, Knowledge, Business/Finance and all Religious channels are prohibited in this IPTV playlist; Indian Sports channels are allowed.",
         f"- Previously admitted prohibited Indian queue rows purged: **{len(purged_existing)}**",
         f"- Existing orphan New Backups moved to New Channels: **{len(moved_to_channels)}**",
