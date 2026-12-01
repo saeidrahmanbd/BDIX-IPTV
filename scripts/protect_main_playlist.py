@@ -139,6 +139,14 @@ def verify(playlist: Path, state: Path):
             and bool(set(current.get("ids", [])) & set(row["ids"]))
             for current in after
         )
+        # A row promoted under an exact Backup migration rule is the same
+        # occurrence moving groups, not a duplicate Backup copy being removed.
+        and not any(
+            str(current["url"]) == str(row["url"])
+            and str(current.get("group", "")).strip()
+                == authorized_backup_migration_target(current.get("info", ""), str(row["url"]))
+            for current in after
+        )
     ]
     allowed_indexes = set()
     remaining = list(allowed_duplicate_backup_removals)
