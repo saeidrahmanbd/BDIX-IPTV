@@ -7,7 +7,7 @@ Reviewed the current primary entries in `IPTV-Playlist.m3u` (1,153 primary entri
 This investigation found:
 - 31 country gaps before this change; 4 country values were accepted, leaving **27**.
 - 25 `tvg-language="und"` values before this change; 6 language values were accepted, leaving **19**.
-- 15 missing primary logos before this change; 2 were restored using an existing local Sky Sports brand asset, leaving **13**.
+- 15 missing primary logos before this change; 3 were restored using existing local brand artwork, leaving **12**.
 
 No stream URLs, channel names, channel numbers or group assignments were changed.
 
@@ -95,7 +95,10 @@ No stream URLs, channel names, channel numbers or group assignments were changed
 
 ### Restored from existing local artwork
 
-- **Sky Sport LaLiga** and **Sky Sports GT** now use the existing local Sky Sports network mark at `logos/sky-sports-8cf9998ce00b62692a58.png`. It is the parent brand mark, not a dedicated LaLiga or Guatemala lock-up. The playlist continues to use local logo URLs.
+- **Sky Sport LaLiga** and **Sky Sports GT** now use the existing local Sky Sports network mark at `logos/sky-sports-8cf9998ce00b62692a58.png`. It is the parent brand mark, not a dedicated LaLiga or Guatemala lock-up.
+- **Первый Музыкальный RU BY** now uses the existing local First Music Channel logo at `logos/first-music-channel-russia-1080p.png`. Channel directories identify the Belarusian First Music Channel / Первый Музыкальный Канал, and the asset matches its historical orange/white arrow mark. Belarus cancelled the channel's registration in September 2025, so this is a historical identity logo, not a claim of current official registration.
+
+The playlist continues to use local logo URLs.
 
 ### External sources found, but not localized into the repository
 
@@ -109,7 +112,7 @@ No stream URLs, channel names, channel numbers or group assignments were changed
 | Four in a Bed | Plex provides the programme's title artwork. | This is programme/show artwork with a bedroom background, not a channel logo. |
 | Vision Punjab | Search results identify several different Vision Punjab services, including a Canadian news brand and Indian Punjabi listings. | Identity collision; no exact broadcaster logo was safe to match to this `VisionPunjab.in` feed. |
 
-No attributable exact logo was found for **Genie K-Drama, Первый Музыкальный RU BY, Al-Ataba Al-Alawiya Quran TV, MVMT Culture, RS Sports 2,** or **SportOutdoor tv**. No placeholder or generated imitation was inserted. Those 13 entries remain without a logo until a genuine source asset can be localized.
+No attributable exact logo was found for **Genie K-Drama, Al-Ataba Al-Alawiya Quran TV, MVMT Culture, RS Sports 2,** or **SportOutdoor tv**. No placeholder or generated imitation was inserted. Those 12 entries remain without a logo until a genuine source asset can be localized.
 
 ## Source links
 
@@ -128,5 +131,11 @@ No attributable exact logo was found for **Genie K-Drama, Первый Музы�
 - RiC.today official artwork: https://www.yfe.tv/storage/2024/06/RiC.today-weltweit.png
 - Cinevault general artwork (not the exact subchannel logo): https://watch.plex.tv/live-tv/channel/cinevault
 - FX TV 2 third-party logo candidate: https://www.parsatv.com/index_files/channels/fx2.png
+- First Music Channel logo / identity: https://seeklogo.com/vector-logo/353182/perviy-muzikalny
+- First Music Channel Belarus record: https://tvatlas.app/channel/FirstMusicChannel.by
+- First Music Channel registration cancellation: https://en.belsat.eu/88703794/belarus-closes-iconic-music-channel-after-27-years
+- MVMT dynamic logo note: https://www.chip.de/news/tv-streaming-sound/neuer-sportsender-so-kann-er-in-deutschland-empfangen-werden_39929720-5eba-4c0c-a115-de1c1d1812bf.html
+- RS Sports 2 official stream and channel identity: https://www.rsnewswebtv.com.br/pagina/links-m3u8rtmp-dos-canais-da-rs-news
+- SportOutdoor.tv official brand profile: https://www.sportoutdoor.tv/chi_siamo
 - Four in a Bed show artwork (not a channel logo): https://watch.plex.tv/show/four-in-a-bed/season/2
 - Tennis TV Classics platform logo reference: https://gist.github.com/sh400sp-ctrl/6bbd74b685e6bd0b79d329767e237949
