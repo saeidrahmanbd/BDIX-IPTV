@@ -7,7 +7,7 @@ This guide explains where to find the maintained components of BDIX-IPTV. It is 
 | Path | Purpose |
 |---|---|
 | `IPTV-Playlist.m3u` | Master Playlist. Preserve its owner-defined group order and playlist policy. |
-| `International-Playlist.m3u` | Expanded International Playlist. It contains every Master Playlist channel plus additional worldwide channels and its exclusive Adult category. Its group order is independent of the Master Playlist. |
+| `International-Playlist.m3u` | International playlist containing movie and music channels from any country. Its permanent group order is independent of the Master Playlist. |
 | `README.md` | Public project overview and primary navigation. |
 | `LICENSE` | Project license. |
 | `THIRD-PARTY-NOTICES.md` | Third-party rights and notices. |
@@ -35,7 +35,8 @@ This guide explains where to find the maintained components of BDIX-IPTV. It is 
 ## Playlist and automation invariants
 
 1. The Master and International playlists remain separate production files with separate permanent group orders.
-2. The International Playlist remains a superset of the Master Playlist, with its additional worldwide channels and Adult category exclusive to International.
+2. `IPTV-Playlist.m3u` is limited to Bangladeshi channels and Indian/Pakistani movie, music and entertainment channels.
+3. `International-Playlist.m3u` is limited to movie and music channels from any country; do not assume it is a superset of the Master Playlist.
 3. Existing playlist rows, stream URLs, group assignments, channel numbers and metadata must not be changed as a side effect of a directory cleanup.
 4. Do not rename or move workflow, script, configuration, EPG, website, logo or Worker paths without first auditing every workflow, test, import, deployment manifest, documentation link and external consumer.
 5. Never move GitHub Actions workflow files outside `.github/workflows/`.
