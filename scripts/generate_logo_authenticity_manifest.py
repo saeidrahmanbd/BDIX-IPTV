@@ -34,6 +34,34 @@ def provenance_for(registry, playlist, meta, name, logo):
     )
 
 
+def write_manifest(manifest, output=OUT, now=None):
+    """Write only when provenance content changes; preserve time otherwise."""
+    output = Path(output)
+    previous = None
+    if output.is_file():
+        try:
+            previous = json.loads(output.read_text(encoding="utf-8"))
+        except (OSError, UnicodeError, json.JSONDecodeError):
+            previous = None
+
+    content = dict(manifest)
+    content.pop("generated_at_utc", None)
+    if isinstance(previous, dict):
+        previous_content = dict(previous)
+        previous_content.pop("generated_at_utc", None)
+        if previous_content == content:
+            print(f"Unchanged {output}; preserving generated_at_utc")
+            return False
+
+    content["generated_at_utc"] = now or datetime.now(timezone.utc).isoformat()
+    rendered = json.dumps(content, ensure_ascii=False, indent=2) + "\n"
+    output.parent.mkdir(parents=True, exist_ok=True)
+    if output.is_file() and output.read_text(encoding="utf-8") == rendered:
+        return False
+    output.write_text(rendered, encoding="utf-8")
+    return True
+
+
 def main():
     registry = json.loads(REGISTRY_PATH.read_text(encoding="utf-8")) if REGISTRY_PATH.exists() else {}
     records, counts, source_hashes = [], {}, {}
@@ -84,7 +112,6 @@ def main():
         per_playlist[item["status"]] = per_playlist.get(item["status"], 0) + 1
 
     manifest = {
-        "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "status_definitions": {
             "official_verified": "Verified asset from the broadcaster's official source.",
             "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -99,9 +126,9 @@ def main():
         "entries": records,
     }
 
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Wrote {OUT}: {len(records)} entries; statuses={tally}")
+    changed = write_manifest(manifest)
+    label = "Updated" if changed else "Unchanged"
+    print(f"{label} {OUT}: {len(records)} entries; statuses={tally}")
 
     # Newly fetched assets must be staged with the matching playlist reference.
     try:
