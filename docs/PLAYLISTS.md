@@ -1,6 +1,6 @@
 # Multi-Country IPTV Playlists (M3U) — BDIX-IPTV
 
-BDIX-IPTV maintains two deliberately distinct M3U collections. **IPTV-Playlist.m3u is the Master Playlist**, focused primarily on Bangladesh, India, Pakistan, sports and selected international channels; religious, kids and documentary channels are complementary categories. **International-Playlist.m3u is the International Playlist**, focused primarily on channels from countries around the world. It is a worldwide country-based collection, not simply a companion list of selected movie and music channels.
+BDIX-IPTV maintains two deliberately distinct M3U collections. **IPTV-Playlist.m3u is the Master Playlist**, focused primarily on Bangladesh, India, Pakistan, sports and selected international channels; religious, kids and documentary channels are complementary categories. **International-Playlist.m3u is the expanded International Playlist**. It contains every channel in the Master Playlist plus additional channels from multiple countries worldwide. It is a superset of the Master Playlist, not a separate collection that omits the core channels.
 
 The playlist files can be added to an M3U-compatible player such as VLC, Kodi, TiviMate, XCIPTV or IPTV Smarters. This repository publishes playlist references and metadata; it does not host television channels or video.
 
@@ -28,16 +28,16 @@ Direct URL:
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u
 ~~~
 
-The **International Playlist** is primarily a worldwide collection of channels from various countries. Its defining purpose is broad international country coverage; it is not limited to selected movie and music channels. Country and genre eligibility rules determine which channels are included.
+The **International Playlist** contains the complete Master Playlist channel set, plus additional eligible channels from various countries worldwide. Its defining purpose is to provide the full core collection together with broader multi-country coverage. Country and genre eligibility rules govern the additional channels.
 
 ## Channel eligibility
 
 | Origin / collection | IPTV-Playlist.m3u | International-Playlist.m3u |
 |---|---|---|
-| Bangladesh | Included; all genres are eligible. | Included; all genres are eligible. |
-| India | Included; News, Kids, Education, Knowledge, Business/Finance and all Religious channels are excluded. Sports remain eligible. | Included under the International playlist’s own rules; the six IPTV-specific Indian exclusions do not apply here. |
-| Pakistan | Supported in the Pakistani group. News, religious, educational, business/finance, farming, kids and sports channels are excluded. The Indian kids and sports exception does not apply. | Eligible dedicated movie and music channels. |
-| Other countries | Eligible channels can appear in International or qualified country groups, subject to the established genre rules. | Only dedicated movie and music channels are eligible. |
+| Bangladesh | Included; all genres are eligible. | All Master Playlist channels are retained, plus additional eligible channels under the International rules. |
+| India | Included; News, Kids, Education, Knowledge, Business/Finance and all Religious channels are excluded. Sports remain eligible. | All Master Playlist channels are retained; additional channels follow the International playlist’s own rules. |
+| Pakistan | Supported in the Pakistani group. News, religious, educational, business/finance, farming, kids and sports channels are excluded. The Indian kids and sports exception does not apply. | All Master Playlist channels are retained, plus additional eligible channels under the International rules. |
+| Other countries | Eligible channels can appear in International or qualified country groups, subject to the established genre rules. | Additional eligible multi-country channels are included under the International playlist’s rules. |
 
 Adult channels are not excluded by this policy; they are preserved in the Adult group of the International playlist. Clearly identified Adult channels stranded in Backup are restored to Adult during reorganization.
 
