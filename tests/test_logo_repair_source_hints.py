@@ -451,6 +451,7 @@ class LogoRepairSourceTests(unittest.TestCase):
         direct = logo_source_catalog.DIRECT_LOGO_HINTS
         expected = {
             "Vevo Schlager Pop": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBC21000022L_20250107T024438SQUARE.png",
+            "DanceTV Algorhythm": "https://www.lyngsat.com/logo/tv/dd/dance-tv-nl.png",
             "Persiana Vibe": "https://www.lyngsat.com/logo/tv/pp/persiana-vibe-fr.png",
             "Wild West TV": "https://image.xumo.com/v1/channels/channel/99951356/168x168.png?type=color_onBlack",
             "NASCAR": "https://image.xumo.com/v1/channels/channel/99951413/168x168.png?type=color_onBlack",
