@@ -28,8 +28,6 @@ on:
       - 'scripts/validate_international_playlist.py'
       - 'scripts/validate_discovery_run.py'
       - 'tests/test_discovery_run_validation.py'
-      - 'scripts/discovery_schedule_guard.py'
-      - 'tests/test_discovery_schedule_guard.py'
       - 'scripts/reorganize_international_playlist.py'
       - 'scripts/international_group_order.py'
       - 'config/international-group-order.json'
