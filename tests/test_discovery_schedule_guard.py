@@ -81,6 +81,24 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertEqual(len(calls), 1)
         self.assertIn("created=2026-11-06..2026-11-07", calls[0][1])
 
+    def test_workflow_run_listing_is_cached_and_hard_capped_at_two_pages(self):
+        client = guard.GitHubActions("owner/repo", "token")
+        calls = []
+
+        def fake_request(method, path, payload=None):
+            calls.append(path)
+            return {
+                "total_count": 350,
+                "workflow_runs": [{"id": len(calls)} for _ in range(100)],
+            }
+
+        client.request = fake_request
+        first = client.workflow_runs("new-channel-discovery.yml", self.today)
+        second = client.workflow_runs("new-channel-discovery.yml", self.today)
+        self.assertEqual(len(first), 200)
+        self.assertEqual(first, second)
+        self.assertEqual(len(calls), 2)
+
     def test_installation_rate_limit_is_recognized(self):
         self.assertTrue(guard.is_rate_limit_error(RuntimeError(
             "GitHub API GET actions/runs/1 failed: HTTP 403: API rate limit exceeded for installation"
@@ -1204,7 +1222,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         limited = HTTPError(
             "https://api.github.com/repos/owner/repo/actions/runs/1",
             403, "Forbidden", headers,
-            io.BytesIO(b'{"message":"API rate limit exceeded for installation"}'),
+            io.BytesIO(b'{"message":"You have exceeded a secondary rate limit"}'),
         )
         class SuccessfulResponse:
             def __enter__(self):
@@ -1221,6 +1239,22 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertEqual(result, {"ok": True})
         self.assertEqual(mocked.call_count, 2)
         sleeper.assert_called_once_with(2)
+
+    def test_primary_installation_rate_limit_is_not_retried(self):
+        import io
+        from urllib.error import HTTPError
+        from unittest.mock import patch
+
+        limited = HTTPError(
+            "https://api.github.com/repos/owner/repo/actions/runs/1",
+            403, "Forbidden", None,
+            io.BytesIO(b'{"message":"API rate limit exceeded for installation"}'),
+        )
+        client = guard.GitHubActions("owner/repo", "token")
+        with patch.object(guard, "urlopen", side_effect=limited) as mocked:
+            with self.assertRaisesRegex(RuntimeError, "API rate limit exceeded for installation"):
+                client.request("GET", "actions/runs/1")
+        self.assertEqual(mocked.call_count, 1)
 
     def test_github_api_non_retryable_403_fails_without_retry(self):
         import io
@@ -1273,6 +1307,12 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
         self.assertEqual(dispatched, workflow_files)
 
+    def test_watchdog_does_not_queue_an_unbounded_backlog_of_failure_callbacks(self):
+        source = (ROOT / ".github" / "workflows" / "discovery-schedule-watchdog.yml").read_text(encoding="utf-8")
+        self.assertIn("      group: discovery-schedule-watchdog-job-v2", source)
+        self.assertIn("      cancel-in-progress: false", source)
+        self.assertNotIn("      queue: max", source)
+
     # --- Recovery-resilience repairs (2026-11-22) -------------------------
 
     ALL_WATCHDOG_WORKFLOWS = [
@@ -1296,17 +1336,16 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
              patch.object(guard, "recovery_is_due", return_value=True):
             return guard.watchdog(self.ALL_WATCHDOG_WORKFLOWS)
 
-    def test_rate_limited_lookup_for_one_workflow_does_not_skip_the_others(self):
-        # 2026-11-19: an installation rate-limit 403 on the first workflow's
-        # run listing aborted the whole watchdog, so no other workflow was
-        # even checked. Each workflow must now be evaluated independently.
+    def test_installation_rate_limit_stops_watchdog_without_fanning_out_requests(self):
+        checked = []
         dispatched = []
 
-        class FlakyClient:
+        class RateLimitedClient:
             def __init__(self, repository, token):
                 pass
 
             def workflow_runs(self, workflow_file, target_date):
+                checked.append(workflow_file)
                 if workflow_file == "iptv-maintenance.yml":
                     raise RuntimeError(
                         "GitHub API GET actions/workflows/iptv-maintenance.yml/runs "
@@ -1317,12 +1356,13 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             def dispatch(self, workflow_file):
                 dispatched.append(workflow_file)
 
-        result = self._run_watchdog(FlakyClient)
+        result = self._run_watchdog(RateLimitedClient)
 
-        self.assertEqual(dispatched, self.ALL_WATCHDOG_WORKFLOWS[1:])
-        # The failure must stay visible: a silent exit 0 would hide that
-        # maintenance was never evaluated.
-        self.assertEqual(result, 1)
+        self.assertEqual(checked, ["iptv-maintenance.yml"])
+        self.assertEqual(dispatched, [])
+        # A rate-limit deferral is not a workflow failure; the next scheduled
+        # checkpoint retries safely when the shared installation quota resets.
+        self.assertEqual(result, 0)
 
     def test_failed_dispatch_for_one_workflow_does_not_block_other_dispatches(self):
         dispatched = []
