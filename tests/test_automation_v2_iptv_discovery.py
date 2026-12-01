@@ -30,6 +30,14 @@ class IptvDiscoveryAdapterTests(unittest.TestCase):
         self.assertGreater(sum(count for reason,count in reasons.items() if "sports" in reason or "genre" in reason), 0)
         self.assertGreater(sum(count for reason,count in reasons.items() if "news" in reason), 0)
 
+    def test_pakistan_feed_accepts_only_movie_music_and_entertainment(self):
+        feed='#EXTM3U\\n#EXTINF:-1 tvg-id="music.pk" tvg-name="Pakistan Music" group-title="Music",Pakistan Music\\nhttps://music.pk.example/live.m3u8\\n#EXTINF:-1 tvg-id="movie.pk" tvg-name="Pakistan Movie" group-title="Movies",Pakistan Movie\\nhttps://movie.pk.example/live.m3u8\\n#EXTINF:-1 tvg-id="entertainment.pk" tvg-name="Pakistan Entertainment" group-title="Entertainment",Pakistan Entertainment\\nhttps://ent.pk.example/live.m3u8\\n#EXTINF:-1 tvg-id="news.pk" tvg-name="Pakistan News" group-title="News",Pakistan News\\nhttps://news.pk.example/live.m3u8\\n'
+        with tempfile.TemporaryDirectory() as temp:
+            result=build_discovery_batch(BASE,{"Pakistan":feed},temp)
+        names={candidate.extinf.split(",",1)[-1] for candidate in result.candidates}
+        self.assertEqual(names,{"Pakistan Music","Pakistan Movie","Pakistan Entertainment"})
+        self.assertTrue(any("news" in reason or "genre" in reason for reason,count in result.rejected_reasons))
+
     def test_duplicate_channel_identity_becomes_new_backup(self):
         feed='#EXTM3U\n#EXTINF:-1 tvg-id="existing.in" tvg-name="Existing",Existing\nhttps://backup.example/live.m3u8\n'
         with tempfile.TemporaryDirectory() as temp:
