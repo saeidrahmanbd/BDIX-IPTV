@@ -131,10 +131,14 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         ):
             with self.subTest(script=relative):
                 source = (ROOT / relative).read_text(encoding="utf-8")
-                positions = [source.index(f'"{group}"') for group in expected_groups]
+                start = source.index("CATEGORY_ORDER =")
+                order_text = source[start:source.index("]", start)]
+                positions = [order_text.index(f'"{group}"') for group in expected_groups]
                 self.assertEqual(positions, sorted(positions))
         worker = (ROOT / "xtream-main" / "worker.js").read_text(encoding="utf-8")
-        worker_positions = [worker.index(f'"{group}"') for group in expected_groups]
+        worker_start = worker.index("const CATEGORY_ORDER =")
+        worker_order = worker[worker_start:worker.index("]", worker_start)]
+        worker_positions = [worker_order.index(f'"{group}"') for group in expected_groups]
         self.assertEqual(worker_positions, sorted(worker_positions))
         playlist = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
         registry = next(line for line in playlist.splitlines() if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:"))
