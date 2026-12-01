@@ -14,7 +14,7 @@
 
 ## Playlist Project
 
-**Playlist roles:** `IPTV-Playlist.m3u` is the **Master Playlist**, primarily for Bangladeshi, Indian, Pakistani, sports and selected international channels; religious, kids and documentary channels are complementary, and adult channels are excluded. `International-Playlist.m3u` is the expanded **International Playlist**: it contains every channel in the Master Playlist, adds eligible channels from multiple countries worldwide, and includes an Adult category exclusive to this playlist. It is the complete superset, not an alternative that omits the Master Playlist's channels.
+**Playlist roles:** `IPTV-Playlist.m3u` is the **Master Playlist**, limited to Bangladeshi channels plus Indian and Pakistani movie, music and entertainment channels. `International-Playlist.m3u` is a separate **International Playlist**, limited to movie and music channels from any country. Each playlist has its own permanent group order; do not merge, normalize or interchange those orders.
 
 ### Main Resources
 
