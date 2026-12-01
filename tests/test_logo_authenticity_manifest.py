@@ -1,11 +1,12 @@
 import json
 import sys
 import unittest
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from generate_logo_authenticity_manifest import asset_stem, provenance_for
+from generate_logo_authenticity_manifest import asset_stem, provenance_for, write_manifest
 from repair_playlist_logos import GENERIC_ASSETS
 
 
@@ -58,6 +59,25 @@ class LogoAuthenticityManifestTests(unittest.TestCase):
         self.assertEqual(source.get("status"), "generated_fallback")
         self.assertFalse(source.get("source_url"))
         self.assertIn("unofficial fallback", source.get("notes", "").casefold())
+
+    def test_unchanged_manifest_preserves_timestamp_and_file_bytes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "manifest.json"
+            manifest = {"entries": [{"tvg_id": "sample"}], "entry_count": 1}
+            self.assertTrue(write_manifest(manifest, output, now="2026-12-01T00:00:00+00:00"))
+            original = output.read_bytes()
+            self.assertFalse(write_manifest(manifest, output, now="2026-12-02T00:00:00+00:00"))
+            self.assertEqual(output.read_bytes(), original)
+            self.assertEqual(json.loads(original)["generated_at_utc"], "2026-12-01T00:00:00+00:00")
+
+    def test_changed_manifest_updates_timestamp_and_content(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "manifest.json"
+            self.assertTrue(write_manifest({"entry_count": 1}, output, now="2026-12-01T00:00:00+00:00"))
+            self.assertTrue(write_manifest({"entry_count": 2}, output, now="2026-12-02T00:00:00+00:00"))
+            saved = json.loads(output.read_text(encoding="utf-8"))
+            self.assertEqual(saved["entry_count"], 2)
+            self.assertEqual(saved["generated_at_utc"], "2026-12-02T00:00:00+00:00")
 
 
 if __name__ == "__main__":
