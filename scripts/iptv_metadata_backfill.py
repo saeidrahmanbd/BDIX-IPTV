@@ -90,6 +90,8 @@ FORCED_LANGUAGE_OVERRIDES = {
     "sonyyay.in@sd": ("hin", "tam", "tel", "ben", "mar", "mal", "kan", "ori", "eng"),
     "zeetamil.in@hd": ("tam",),
     "primired.ar@hd": ("spa",),
+    "custom.cinecanal": ("spa",),
+    "custom.dazn3": ("spa",),
     "love2hatetv.intl": ("eng",),
     "outervisiontv.intl": ("eng",),
     "scifiworld.intl": ("eng",),
@@ -158,6 +160,8 @@ FORCED_COUNTRY_OVERRIDES = {
     # Exact channel origin/market identities verified from broadcaster or platform records.
     "fx2": "IR",
     "gbaj400045p5": "GB",
+    "custom.cinecanal": "AR",
+    "custom.dazn3": "ES",
     "ruby.intl": "BY",
     # Exact channel origin/market corrections from broadcaster and channel records.
     "sl1.intl": "IR",
