@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-01T22:15:04+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-01T22:56:23+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12249
 - Existing playlist records: 4010
@@ -18,7 +18,7 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - The workflow probes newly discovered and queued stream URLs; inconclusive candidates remain in review queues for manual checking, and only definitively dead streams are removed.
 - New Channels staged for manual review: 50
 - New Backups staged for manual review: 2
-- Category migrations: 0
+- Category migrations: 4
 - Existing discovery-queue entries removed: 0
 
 ## New primary channels
@@ -79,11 +79,15 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 
 ## Backup alternates
 
-- **HBO Asia SD [ ]** — SG — http://103.148.210.190:8000/play/a0s8/index.m3u8
+- **HBO Asia** — SG — http://103.148.210.190:8000/play/a0s8/index.m3u8
 - **8XM** — PK — https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 
 ## Country Migrations
 
+- **FashionTV (India)**: `Indian Entertainment` → `Review`
+- **FashionTV (India)**: `Indian Entertainment` → `Review`
+- **FashionTV Paris L'Original**: `Fashion TV` → `Review`
+- **FashionTV Paris L'Original**: `Fashion TV` → `Review`
 
 ## Existing discovery-queue entries removed
 
@@ -109,7 +113,7 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 
 ## Stream verification
 
-- Run timestamp: 2026-12-01T22:15:07+06:00
+- Run timestamp: 2026-12-01T22:56:25+06:00
 - Mode: international
 - New entries and discovery queues probed: 52
 - Verified live media responses: 1
@@ -124,6 +128,8 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - Candidates retained without authentic local logos (no placeholder used): 1
 
 ### Stream probe details
+- Removed newly discovered 8XM from New Backups — HTTP 404.
+- Removed newly discovered HBO Asia from New Backups — HTTP 404.
 - Removed newly discovered 7 RadioVisione (720p) from New Channels — HTTP 404.
 - Kept Abdulmajeed Abdullah (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered AMC (United States) (1080p) [Geo-blocked] from New Channels — HTTP 404.
@@ -174,22 +180,16 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - Removed newly discovered Summer of Movies from New Channels — HTTP 404.
 - Removed newly discovered TVS Film Noir Network (720p) from New Channels — HTTP success returned an HTML/error page, not a TV stream.
 - Removed newly discovered Viasat Kino (Ukraine) Romania from New Channels — HTTP success returned an HTML/error page, not a TV stream.
-- Removed newly discovered 8XM from New Backups — HTTP 404.
-- Removed newly discovered HBO Asia SD [ ] from New Backups — HTTP 404.
 
 ## Final validation
 
-- Run timestamp: 2026-12-01T22:15:08+06:00
-- Validation status: FAIL
+- Run timestamp: 2026-12-01T22:56:27+06:00
+- Validation status: PASS
 - M3U entries parsed: 4011
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
-- Review/New Channels/New Backups/Backup ordering: passed
+- Review/Backup/Not Playing/Adult ordering: passed
 - Discovery entries missing a logo (left blank rather than using a placeholder): 1
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
-
-### Blockers
-- protected stream guard result: skipped
-- official validator result: failure
