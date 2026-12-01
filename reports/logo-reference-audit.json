@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5504,
-  "all_explicitly_referenced_logo_files": 2804,
-  "runtime_referenced_logo_files": 2802,
-  "playlist_referenced_logo_files": 2749,
+  "logo_image_files": 5505,
+  "all_explicitly_referenced_logo_files": 2805,
+  "runtime_referenced_logo_files": 2803,
+  "playlist_referenced_logo_files": 2750,
   "apparently_unreferenced_by_any_text_file": 2700,
   "apparently_unreferenced_by_runtime_sources": 2702,
   "missing_explicit_logo_targets": [
@@ -279,6 +279,7 @@
     "logos/drishya-tv-77559c4cddec4f3b15ea.webp",
     "logos/drisya-tv-5223fe671a054e0ca930.jpg",
     "logos/dumdum-8be5079872.svg",
+    "logos/dxqsmq.png",
     "logos/ebc-foreign-movie-0a28ff7830.png",
     "logos/ekids-a496dce1a5deb826a721.svg",
     "logos/el-puertotv-a23cc88df0f8b871d0ad.jpg",
@@ -724,6 +725,7 @@
     "logos/public-agent-e3ec073d88.png",
     "logos/pure-babes-e6a9247e5e.png",
     "logos/qatar-quran-tv-abd79078b30c00731308.jpg",
+    "logos/qxnpms.png",
     "logos/racing-victoria-50703053b42cda746f99.webp",
     "logos/radio-bd-com/abc.png",
     "logos/radio-bd-com/bangla-95.png",
@@ -1810,6 +1812,10 @@
     ],
     "logos/dumdum-8be5079872.svg": [
       "reports/logo-source-registry.json"
+    ],
+    "logos/dxqsmq.png": [
+      "scripts/logo_source_catalog.py",
+      "tests/test_logo_repair_source_hints.py"
     ],
     "logos/ebc-foreign-movie-0a28ff7830.png": [
       "reports/logo-source-registry.json"
@@ -3196,6 +3202,10 @@
     "logos/qatar-quran-tv-abd79078b30c00731308.jpg": [
       "reports/logo-source-registry.json"
     ],
+    "logos/qxnpms.png": [
+      "scripts/logo_source_catalog.py",
+      "tests/test_logo_repair_source_hints.py"
+    ],
     "logos/racing-victoria-50703053b42cda746f99.webp": [
       "reports/logo-source-registry.json"
     ],
@@ -4178,6 +4188,7 @@
     "logos/drishya-tv-77559c4cddec4f3b15ea.webp",
     "logos/drisya-tv-5223fe671a054e0ca930.jpg",
     "logos/dumdum-8be5079872.svg",
+    "logos/dxqsmq.png",
     "logos/ebc-foreign-movie-0a28ff7830.png",
     "logos/ekids-a496dce1a5deb826a721.svg",
     "logos/el-puertotv-a23cc88df0f8b871d0ad.jpg",
@@ -4596,6 +4607,7 @@
     "logos/public-agent-e3ec073d88.png",
     "logos/pure-babes-e6a9247e5e.png",
     "logos/qatar-quran-tv-abd79078b30c00731308.jpg",
+    "logos/qxnpms.png",
     "logos/racing-victoria-50703053b42cda746f99.webp",
     "logos/radio-bd-com/abc.png",
     "logos/radio-bd-com/bangla-95.png",
@@ -14097,7 +14109,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dhoom-music-bangla.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -16993,7 +17004,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kronehit-777ac4e59e.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -19068,6 +19078,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/pickle-tv-dcb2f4527ee7d82838d8.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/pickleball-now-720p-geo-blocked-0b59f9270029b91e10eb.png": [
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -19488,7 +19502,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/racing-victoria-50703053b42cda746f99.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-norba-tv.png": [
       "IPTV-Playlist.m3u",
@@ -27159,7 +27174,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dhoom-music-bangla.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -30070,7 +30084,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kronehit-777ac4e59e.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -32152,6 +32165,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/pickle-tv-dcb2f4527ee7d82838d8.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/pickleball-now-720p-geo-blocked-0b59f9270029b91e10eb.png": [
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -32577,7 +32594,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/racing-victoria-50703053b42cda746f99.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-norba-tv.png": [
       "IPTV-Playlist.m3u",

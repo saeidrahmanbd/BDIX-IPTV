@@ -9428,5 +9428,10 @@
     "status": "third_party_verified",
     "source_url": "https://dxp-cdn.racing.com/api/public/content/TheValleyLogo-208367.webp",
     "notes": "Broadcaster/station page Logo image served on the broadcaster/station page Source page: https://www.racingvictoria.com.au/about-us/who-we-are"
+  },
+  "IPTV-Playlist.m3u|Pickle TV|Pickle TV|logos/pickle-tv-dcb2f4527ee7d82838d8.png": {
+    "status": "third_party_verified",
+    "source_url": "https://media.unreel.me/prod/freelivesports/logo/63fba2fd-ea9b-485f-bc45-44b1eef221a5",
+    "notes": "Exact same Wurl Pickle TV stream and Unreel channel-logo URL in a public M3U record Provider-served SportsTribal/Unreel channel artwork; source attribution only, original rights remain with the broadcaster Source page: https://gist.github.com/sh400sp-ctrl/6bbd74b685e6bd0b79d329767e237949"
   }
 }
