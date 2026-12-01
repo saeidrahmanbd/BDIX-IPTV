@@ -281,11 +281,11 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             self.assertEqual(r.returncode, 0, r.stderr)
             out = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
         self.assertIn('group-title="New Channels" tvg-name="Foreign Movie",Foreign Movie', out)
-        for excluded in ("Bangladesh News", "Indian Sports", "Indian Cartoon Kids", "Bangladesh Religious Alternate"):
+        for excluded in ("Bangladesh News", "Indian Sports", "Indian Cartoon Kids", "Indian Education TV", "Bangladesh Religious Alternate"):
             self.assertIn(excluded, out)
-        self.assertIn("Indian Education TV", out)
-        self.assertIn('group-title="Review"', out)
-        self.assertIn('"New Backups"', out)
+            row = next(line for line in out.splitlines() if line.startswith("#EXTINF:") and f'tvg-name="{excluded}"' in line)
+            self.assertIn('group-title="Review"', row)
+        self.assertNotIn('group-title="New Backups"', out)
 
     def test_policy_eligible_queue_without_local_logo_is_kept_in_review(self):
         row = entry(
@@ -330,7 +330,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             )
             self.assertEqual(result.returncode, 0, result.stderr)
             out = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
-        self.assertIn('group-title="Adult"', out)
+        self.assertIn('group-title="Review"', out)
         self.assertIn("http://adult.example/cine-one.m3u8", out)
         self.assertIn("http://movies.example/cine-one.m3u8", out)
 
