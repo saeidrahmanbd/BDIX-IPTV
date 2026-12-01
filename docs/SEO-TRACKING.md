@@ -80,7 +80,7 @@ The repository's live GitHub **About** description and topic list were checked o
 
 Current description:
 
-> Free Bangladesh, India, & International IPTV M3U/M3U8 playlists featuring Bangla TV, Indian channels, international movies and music, and an XMLTV EPG.
+> Free IPTV M3U/M3U8 collections: a Master Playlist focused on Bangladesh, India, Pakistan, sports and selected international channels, plus a worldwide International Playlist featuring channels from countries around the world, with XMLTV EPG.
 
 The homepage field points to the English landing page. Existing topics already cover Bangladesh IPTV, Bangla TV, BDIX, India IPTV, international IPTV, M3U/M3U8 and XMLTV/EPG. The repository currently uses GitHub's 20-topic allowance, so any future topic additions should replace a less useful topic rather than exceed the limit.
 
@@ -97,7 +97,7 @@ Recommended actions:
 3. Add the project website link to relevant personal or project profile descriptions that you control, including your Facebook profile if appropriate.
 4. When sharing the project in IPTV or Bangla-tech communities, provide a useful explanation and link to the playlist guide rather than posting repeated promotional links.
 5. Invite genuine references from relevant blogs, app guides or community resource pages when the project is useful to their readers. Avoid paid link schemes, automated comment links and unrelated directory submissions.
-6. Keep the public project description consistent across GitHub and social profiles: multi-country IPTV M3U/M3U8 playlists covering Bangladesh, India, Pakistan and eligible channels from other countries, Bangla TV, international movie/music collections and XMLTV EPG.
+6. Keep the public project description consistent across GitHub and social profiles: two distinct IPTV M3U/M3U8 collections: a Master Playlist focused on Bangladesh, India, Pakistan, sports and selected international channels, and an International Playlist focused on channels from countries around the world; also Bangla TV and XMLTV EPG.
 
 External social posts, directory submissions and other account-level changes are not performed by repository workflows. Publish them only from accounts you control and follow each community's posting rules.
 
@@ -111,7 +111,8 @@ These are query themes to observe in actual search reports; they are not claims 
 | Bangla TV | Bangla TV channels, Bangla IPTV, বাংলা টিভি চ্যানেল |
 | M3U playlists | Bangladesh IPTV M3U, Bangla IPTV M3U playlist, M3U playlist Bangladesh |
 | India collection | India IPTV M3U, Indian Bangla TV playlist |
-| International collection | International IPTV M3U, international movie and music channels |
+| Master Playlist | Bangladesh IPTV M3U, India IPTV M3U, Pakistan IPTV, sports IPTV playlist |
+| International collection | International IPTV M3U, worldwide country-based TV channels |
 | Bengali-language discovery | বাংলাদেশি IPTV, বাংলা IPTV M3U, বাংলা টিভি প্লেলিস্ট |
 
 Use Search Console data to decide which topics merit clearer explanations. Do not repeat search phrases unnaturally or add content that does not help a visitor.
