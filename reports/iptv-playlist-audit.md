@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-01T06:18:12.544102+00:00**
-Source playlist SHA-256: **09e5874b41616866169011c784f7b4e76c7557f95f2c736a3551e2a5b5482c84**
+Generated: **2026-12-01T06:31:41.044261+00:00**
+Source playlist SHA-256: **dc0cd2fe1625d95d93e6f8e3b74626790f74dbe2e06cc123586444ebda7a051f**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -18,7 +18,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **19**
+- Logo exceptions requiring repair: **17**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1743**
@@ -1326,7 +1326,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1724**
+- Healthy/local references: **1726**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1334,13 +1334,11 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
 - **Vision Punjab** [visionpunjab.in] — Indian Entertainment — missing — (missing logo reference)
-- **Channel 16** [channel16.il] — International — missing — (missing logo reference)
 - **Cinevault Murder and Mayhem** [cinevaultmurder.us] — International — missing — (missing logo reference)
 - **EN | FX2** [fx2] — International — missing — (missing logo reference)
 - **Four in a Bed** [fourinabed.intl] — International — missing — (missing logo reference)
 - **Genie K-Drama** [us2000012kx] — International — missing — (missing logo reference)
 - **Genie K-Movie** [us200001137] — International — missing — (missing logo reference)
-- **Groovy TV** [groovytv.gr@sd] — International — missing — (missing logo reference)
 - **Первый Музыкальный RU BY** [ruby.intl] — International — missing — (missing logo reference)
 - **RiC today** [rictoday.de@hd] — Kids — missing — (missing logo reference)
 - **Al-Ataba Al-Alawiya Quran TV** [alatabaquran.iq] — Religious — missing — (missing logo reference)
@@ -1358,7 +1356,7 @@ Active playlist entries with missing or invalid logo references. These rows are 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **19**
+- missing: **17**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

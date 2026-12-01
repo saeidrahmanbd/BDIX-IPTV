@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-01T06:19:14+00:00**
+Generated: **2026-12-01T06:32:42+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **09e5874b41616866169011c784f7b4e76c7557f95f2c736a3551e2a5b5482c84**
-- International-Playlist.m3u SHA-256: **f2faeb070de90ca5db7619c54abccae86edb6363eb7952663e03e10c078b450b**
+- IPTV-Playlist.m3u SHA-256: **dc0cd2fe1625d95d93e6f8e3b74626790f74dbe2e06cc123586444ebda7a051f**
+- International-Playlist.m3u SHA-256: **e481c45b6318cb5ccd5cb0de9648ab3a5c32b4f07eb236bc373c257a3d33f565**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 150 | 2 | 1591 |
-| International-Playlist.m3u | 0 | 1015 | 0 | 3001 |
+| IPTV-Playlist.m3u | 0 | 151 | 2 | 1590 |
+| International-Playlist.m3u | 0 | 1025 | 0 | 2991 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4592**
+- Logos needing attribution review: **4581**
 - Unofficial fallback logos: **2**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4592 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4581 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -95,6 +95,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | bein-sports.png | beIN SPORTS | custom.beinsports.qa |
 | channel-118787e52776ee648504.png | Первый Музыкальный Канал Россия | custom.firstmusicchannelruhd |
 | channel-118787e52776ee648504.png | Матур ТВ | custom.maturtv |
+| channel-16.png | Channel 16 | Channel16.bd |
+| channel-16.png | Channel 16 | Channel16.il |
 | claro-sports-1f0c0ac492.png | Claro Sports | ClaroSports.mx@SD |
 | claro-sports-1f0c0ac492.png | Claro Sports 1 | custom.clarosports1 |
 | dangal.png | Dangal | DangalTV.in@SD |
