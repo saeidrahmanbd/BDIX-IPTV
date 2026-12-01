@@ -453,16 +453,14 @@ def _review_recovery_target(info: str, original_group: str,
         target = original_group.strip()
         # Trusted group provenance is not a permanent policy exemption.
         # Recovered rows must still satisfy today's country/genre rules.
-        # Adult and Fashion TV are protected legacy groups.
-        if original_key not in {"adult", "fashion tv"}:
-            policy_attrs = dict(a)
-            policy_attrs["group-title"] = "International"
-            policy_attrs["tvg-country"] = country
-            eligible_target, eligibility_reason, verified_country = international_policy.discovery.discovery_eligibility(
-                policy_attrs, name, allow_legacy_group=True
-            )
-            if not eligible_target or eligibility_reason or verified_country != country:
-                return None
+        policy_attrs = dict(a)
+        policy_attrs["group-title"] = "International"
+        policy_attrs["tvg-country"] = country
+        eligible_target, eligibility_reason, verified_country = international_policy.discovery.discovery_eligibility(
+            policy_attrs, name, allow_legacy_group=True
+        )
+        if not eligible_target or eligibility_reason or verified_country != country:
+            return None
         identity_keys = _row_identity_keys(info, country)
         if identity_keys & primary_keys:
             return "Backup"
