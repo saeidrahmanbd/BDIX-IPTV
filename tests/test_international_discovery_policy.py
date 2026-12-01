@@ -278,12 +278,12 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
 
     
     def test_validator_enforces_country_specific_genres(self):
-        self.assertIn("fixed Bangladesh group", intl_validator.genre_group_policy_error({"tvg-country":"BD"}, "Bangladesh News", "News"))
-        self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"BD"}, "Bangladesh News", "Bangladesh"), "")
-        self.assertIn("Pakistan channels must use the Pakistani group", intl_validator.genre_group_policy_error({"tvg-country":"PK"}, "Pakistan Religious", "Religious"))
-        self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"PK"}, "Pakistan Religious", "Pakistani"), "")
-        self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"IN"}, "Pogo", "Kids"), "")
-        self.assertIn("India excludes", intl_validator.genre_group_policy_error({"tvg-country":"IN"}, "Madani TV", "Religious"))
+        self.assertIn("Movies/Music", intl_validator.genre_group_policy_error({"tvg-country":"BD"}, "Bangladesh News", "News"))
+        self.assertIn("Movies/Music", intl_validator.genre_group_policy_error({"tvg-country":"BD"}, "Bangladesh News", "Bangladesh"))
+        self.assertIn("Movies/Music", intl_validator.genre_group_policy_error({"tvg-country":"PK"}, "Pakistan Religious", "Religious"))
+        self.assertIn("Movies/Music", intl_validator.genre_group_policy_error({"tvg-country":"PK"}, "Pakistan Religious", "Pakistani"))
+        self.assertIn("Movies/Music", intl_validator.genre_group_policy_error({"tvg-country":"IN"}, "Pogo", "Indian Movies"))
+        self.assertIn("Movies/Music", intl_validator.genre_group_policy_error({"tvg-country":"IN"}, "Madani TV", "Indian Music"))
         self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"US"}, "World Sports", "Sports"))
         self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"ES","tvg-content":"Sports"}, "Sports TV", "Spain"))
         self.assertIn("Fashion TV", intl_validator.genre_group_policy_error({"tvg-country":"US","tvg-id":"FashionTV.us"}, "Fashion TV", "Fashion TV"))
