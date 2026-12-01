@@ -120,6 +120,7 @@ AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS = {
     "jatv": ("https://dish.porosh.com.bd/hls/jtvnews.m3u8", "Bangladesh"),
     "kiddomatix": ("https://cc-le0kohm4qt3mk.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-le0kohm4qt3mk/OTM/OTM_KiddoMatix-SCTE_SAMSUNG/playlist.m3u8", "Kids"),
     "channel24": ("https://tvsen6.aynaott.com/YrVDF8gujkdh/index.m3u8", "Bangladesh"),
+    "channel16israel": ("https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8", "Bangladesh"),
     "zbcartoon": ("https://server.zillarbarta.com/zbcatun/video.m3u8", "Kids"),
 }
 
