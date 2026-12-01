@@ -84,6 +84,7 @@ FORCED_LANGUAGE_OVERRIDES = {
     # Exact YuppTV stream UUIDs are explicitly marked ENG in the provider playlist; RiC.today is the official English-learning feed.
     "colourblind.intl": ("eng",),
     "bestthrillertv.intl": ("eng",),
+    "gbaj400045p5": ("eng",),
     "citychannelhd.in@sd": ("mal",),
     "malabarchannellive.in@sd": ("mal",),
     "nattuvartha.in@sd": ("mal",),
@@ -160,6 +161,7 @@ FORCED_COUNTRY_OVERRIDES = {
     # Exact channel origin/market identities verified from broadcaster or platform records.
     "fx2": "IR",
     "gbaj400045p5": "GB",
+    "wipeout xtra powered by banijay": "GB",
     "custom.cinecanal": "AR",
     "custom.dazn3": "ES",
     "ruby.intl": "BY",
