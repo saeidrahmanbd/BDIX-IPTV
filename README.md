@@ -251,8 +251,10 @@ Browse the project's main files, documentation and maintenance resources.
 
 | Resource | Contents |
 |---|---|
+| [🧭 Repository structure](docs/REPOSITORY-STRUCTURE.md) | Directory map, component ownership and safe-change rules |
 | [🖼️ Channel logos](logos/) | Locally maintained artwork |
 | [🗓️ XMLTV EPG](epg/) | Programme guide, mappings and source files |
+| [📊 Reports index](reports/README.md) | Current audits, generated diagnostics and report guidance |
 | [📊 Playlist audit](reports/iptv-playlist-audit.md) | Playlist quality and metadata findings |
 | [📈 EPG coverage](reports/epg-coverage.md) | EPG mapping and schedule coverage |
 | [🩺 Stream health](reports/stream-health.md) | Stream diagnostic results |
@@ -260,7 +262,12 @@ Browse the project's main files, documentation and maintenance resources.
 | [🧭 Playlist strategy](docs/PLAYLIST-STRATEGY.md) | Official purpose and distinction between the Master and International playlists |
 | [📚 Documentation](docs/README.md) | Setup, policies and technical guides |
 | [⚙️ Workflows](.github/workflows/) | Scheduled checks and automation |
-| [🧰 Scripts](scripts/) | Validation and maintenance tools |
+| [🤖 Automation framework](automation/README.md) | Automation components and production boundaries |
+| [🧰 Scripts](scripts/README.md) | Script maintenance and workflow-reference guidance |
+| [🧪 Tests](tests/README.md) | Regression test commands and coverage |
+| [⚙️ Configuration](config/README.md) | Policy and reference-data ownership |
+| [📈 Analytics Worker](analytics/README.md) | Optional analytics gateway and deployment |
+| [🔐 Xtream Gateway](xtream/README.md) | Xtream Worker architecture and security guidance |
 
 [View GitHub Actions activity](https://github.com/saeidrahmanbd/BDIX-IPTV/actions). Reports reflect the time of testing; external streams and programme schedules can change.
 
