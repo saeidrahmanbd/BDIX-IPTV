@@ -1085,6 +1085,14 @@ DIRECT_LOGO_HINTS = {
         "license": "Channel artwork; source attribution only, rights remain with channel owner",
         "license_url": "https://ranacable.duckdns.org/",
     },
+    "DanceTV Algorhythm": {
+        "url": "https://www.lyngsat.com/logo/tv/dd/dance-tv-nl.png",
+        "format": "PNG",
+        "page": "https://www.dancetv.net/tech-house/",
+        "source": "Exact DanceTV Algorhythm stream endpoint is paired with this DanceTV brand logo in independent channel listings; used as the channel-family mark, not a generic music icon",
+        "license": "DanceTV channel-family artwork; source attribution to LyngSat, trademark rights remain with broadcaster",
+        "license_url": "https://www.dancetv.net/",
+    },
 }
 
 STOP_WORDS = {"hd", "uhd", "fhd", "sd", "4k", "8k", "1080p", "720p", "576p", "hevc", "h265", "h264"}
