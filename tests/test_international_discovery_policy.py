@@ -614,6 +614,29 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         names.append(discovery.primary_identity({"tvg-id": "E.mk"}, "E Movie"))
         self.assertIn("MK", discovery.qualified_country_groups({"MK": set(names)}))
 
+    def test_metadata_only_validator_allows_legacy_not_playing_until_reorganization(self):
+        import json
+        baseline = intl_validator.group_order_policy.load_order()
+        registry = baseline + ["New Backups", "New Channels"]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            logos = root / "logos"
+            logos.mkdir()
+            playlist = root / "International-Playlist.m3u"
+            playlist.write_text(
+                "#EXTM3U\\n"
+                + "\\n".join(intl_validator.expected_attribution())
+                + "\\n#PLAYLIST-STUDIO-CATEGORIES:"
+                + json.dumps(registry)
+                + '\\n#EXTINF:-1 tvg-name="Legacy row" group-title="Not Playing",Legacy row'
+                + "\\nhttps://example.test/legacy.m3u8\\n",
+                encoding="utf-8",
+            )
+            with patch.object(intl_validator, "PLAYLIST", playlist), patch.object(intl_validator, "LOGOS", logos):
+                intl_validator.main(["--metadata-only"])
+                with self.assertRaisesRegex(SystemExit, "Forbidden legacy/catch-all"):
+                    intl_validator.main([])
+
     def test_category_registry_preserves_permanent_order_and_appends_new_groups(self):
         baseline = discovery.group_order_policy.load_order()
         registry = discovery.category_registry(["Belarus", "International", "Albania", "Sports", "News"])
