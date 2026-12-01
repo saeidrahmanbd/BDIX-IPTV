@@ -7,7 +7,7 @@
 # Last Updated: 01-12-2026 (BD Time)
 #=================================
 #PLAYLIST-STUDIO-NAME:"IPTV-Playlist.m3u"
-#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","Indian Bangla","Indian Movies","Indian Music","Indian Entertainment","Pakistani","Sports","International","Documentaries","Kids","Religious","Backup","New Channels","New Backups","Review"]
+#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani", "Sports", "International", "Documentaries", "Kids", "Religious", "Backup", "New Channels", "New Backups", "Review"]
 #EXTINF:-1 tvg-id="amarbangla.bd" tvg-name="Amar Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" tvg-chno="1263" channel-id="amarbangla.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Amar Bangla
 http://103.172.152.218:8086/0.ts
 #EXTINF:-1 tvg-id="AnandaTV.bd" tvg-name="Ananda TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ananda-tv.png" tvg-chno="1" channel-id="AnandaTV.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Ananda TV
@@ -3054,6 +3054,38 @@ https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
 https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
 #EXTINF:-1 tvg-id="Zoom.in" tvg-name="Zoom" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" channel-id="Zoom.in" tvg-country="IN" tvg-language="hin" group-title="Backup" tvg-chno="227",Zoom
 http://138.121.15.230:9002/ZOOM/index.m3u8
+#EXTINF:-1 tvg-id="NANTV.bd@SD" tvg-logo="logos/nan-tv.png" tvg-country="BD" tvg-name="NAN TV (720p)" x-discovery-source-country="BD" group-title="New Channels",NAN TV (720p)
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="BSFilm.pk@SD" tvg-logo="logos/bs-film.png" tvg-country="PK" tvg-name="BS Film (576p)" x-discovery-source-country="PK" group-title="New Channels",BS Film (576p)
+https://lbgo.bozztv.com/ssh101/ssh101/bsfilm/playlist.m3u8
+#EXTINF:-1 tvg-id="CineJomjomat.in@SD" tvg-logo="logos/cine-jomjomat.png" tvg-country="IN" tvg-name="Cine Jomjomat (1080p)" x-discovery-source-country="IN" group-title="New Channels",Cine Jomjomat (1080p)
+https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8
+#EXTINF:-1 tvg-id="MangoMobileTV.in@HD" tvg-logo="logos/mango-mobile-tv.png" tvg-country="IN" tvg-name="Mango Mobile TV (1080p)" x-discovery-source-country="IN" group-title="New Channels",Mango Mobile TV (1080p)
+https://amg01911-mangotv-amg01911c1-xiaomi-in-1270.playouts.now.amagi.tv/playlist/amg01911-mangomassmedia-mangotv-xiaomiin/playlist.m3u8
+#EXTINF:-1 tvg-id="Nattuvartha.in@SD" tvg-country="IN" tvg-name="Nattuvartha (1080p)" x-discovery-source-country="IN" group-title="New Channels",Nattuvartha (1080p)
+https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Pashto1.pk@SD" tvg-logo="logos/pashto-1.png" tvg-country="PK" tvg-name="Pashto 1 (1080p)" x-discovery-source-country="PK" group-title="New Channels",Pashto 1 (1080p)
+http://103.250.28.74:8000/play/a00t/index.m3u8
+#EXTINF:-1 tvg-id="ZeeDilSe.in@HD" tvg-logo="logos/zee-dil-se.png" tvg-country="IN" tvg-name="Zee Dil Se (1080p)" x-discovery-source-country="IN" group-title="New Channels",Zee Dil Se (1080p)
+https://amg00862-amg00862c6-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c6-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-id="ZeeHorrorNights.in@HD" tvg-logo="logos/zee-horror-nights.png" tvg-country="IN" tvg-name="Zee Horror Nights (1080p)" x-discovery-source-country="IN" group-title="New Channels",Zee Horror Nights (1080p)
+https://amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c7-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-id="ZeeSouthFlix.in@HD" tvg-logo="logos/zee-south-flix.png" tvg-country="IN" tvg-name="Zee South Flix (1080p)" x-discovery-source-country="IN" group-title="New Channels",Zee South Flix (1080p)
+https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-id="ZodiakTV.in@SD" tvg-logo="logos/zodiak-tv.png" tvg-country="IN" tvg-name="Zodiak TV (1080p)" x-discovery-source-country="IN" group-title="New Channels",Zodiak TV (1080p)
+https://ranacable.duckdns.org/ZodiakTv/index.m3u8
+#EXTINF:-1 tvg-id="BoishakhiTV.bd@SD" tvg-logo="logos/boishakhi-tv.png" tvg-country="BD" tvg-name="Boishakhi TV" x-discovery-source-country="BD" group-title="New Backups",Boishakhi TV
+https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
+#EXTINF:-1 tvg-id="ZeeBangla.in@HD" tvg-country="IN" tvg-name="Zee Bangla HD (720p)" x-discovery-source-country="BD" group-title="New Backups",Zee Bangla HD (720p)
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
+#EXTINF:-1 tvg-id="9XJhakaas.in@SD" tvg-logo="logos/9x-jhakaas.png" tvg-country="IN" tvg-name="9X Jhakaas (1080p)" x-discovery-source-country="IN" group-title="New Backups",9X Jhakaas (1080p)
+https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="9XM.in@SD" tvg-logo="logos/9xm.png" tvg-country="IN" tvg-name="9XM (1080p)" x-discovery-source-country="IN" group-title="New Backups",9XM (1080p)
+https://wiselp.wiseplayout.com/9XM/master.m3u8
+#EXTINF:-1 tvg-id="9XTashan.in@SD" tvg-logo="logos/9x-tashan.png" tvg-country="IN" tvg-name="9X Tashan (1080p)" x-discovery-source-country="IN" group-title="New Backups",9X Tashan (1080p)
+https://amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv/playlist/amg01281-9xmediapvtltd-9xtashan-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="DDNational.in@SD" tvg-logo="logos/dd-national.png" tvg-country="IN" tvg-name="DD National (576p)" x-discovery-source-country="IN" group-title="New Backups",DD National (576p)
+https://cdn.pishow.tv/ott/live/11/master.m3u8
 #EXTINF:-1 channel-id="SanandaTV.in" tvg-id="SanandaTV.in" tvg-name="Sananda TV" tvg-language="ben" tvg-country="IN" group-title="Review",Sananda TV News
 https://live-stream.utkalbongo.com/utkalbongo/stream9/hls/sanandanewslive.m3u8
 #EXTINF:-1 tvg-id="PeaceTVEnglish.in" tvg-name="Peace TV English" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/peace-tv-english.png" channel-id="PeaceTVEnglish.in" tvg-country="IN" tvg-language="eng" group-title="Review",Peace TV English
