@@ -189,5 +189,17 @@ class MetadataBackfillTests(unittest.TestCase):
             sum(line.startswith("#EXTINF:") for line in updated.splitlines()),
         )
 
+
+    def test_silent_witness_language_is_corrected_without_url_changes(self):
+        playlist = (
+            "#EXTM3U\\n"
+            '#EXTINF:-1 tvg-id="SilentWitness.uk" tvg-name="Silent Witness & New Tricks" tvg-country="GB" tvg-language="und" group-title="International",Silent Witness & New Tricks\\n'
+            "https://example.invalid/silent.m3u8\\n"
+        )
+        updated, metrics = update_playlist(playlist, {})
+        self.assertIn('tvg-id="SilentWitness.uk" tvg-name="Silent Witness & New Tricks" tvg-country="GB" tvg-language="eng"', updated)
+        self.assertIn("https://example.invalid/silent.m3u8", updated)
+        self.assertEqual(metrics["language_fields_corrected"], 1)
+
 if __name__ == "__main__":
     unittest.main()
