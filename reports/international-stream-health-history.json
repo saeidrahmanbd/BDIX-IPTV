@@ -47399,10 +47399,10 @@
       "original_group": "New Channels",
       "auto_review": true,
       "consecutive_failures": 1,
-      "last_checked_date": "2026-11-29",
+      "last_checked_date": "2026-12-01",
       "last_status": "fail",
       "removed": false,
-      "last_failure_date": "2026-11-29",
+      "last_failure_date": "2026-12-01",
       "consecutive_inconclusive": 0
     },
     "7e7d802b991271ccf965734c512dc1257188a60e88e1b5c2ad8fa675eb0ca36d": {
@@ -53863,13 +53863,14 @@
       "tvg_id": "AlIraqiaSport.sports",
       "country": "IQ",
       "original_group": "Iraq",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-01",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_failure_date": "2026-12-01"
+      "last_failure_date": "2026-12-01",
+      "last_ok_date": "2026-12-01"
     },
     "7dc3812d6a5a73776c87823df3654010312d8cc772066d30f586a9e0c366073c": {
       "name": "Al-Ataba Al-Alawiya Quran TV",
@@ -60173,10 +60174,11 @@
       "original_group": "Review",
       "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 1,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-01",
-      "last_status": "inconclusive",
-      "removed": false
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-01"
     },
     "52b119a7c7414dfbbe367761eb152849b373992a7579f6c554cc6220f7122276": {
       "name": "Euro Sport 2 Czechia",
