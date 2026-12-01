@@ -137,6 +137,18 @@ class PrePublishLogoPathTests(unittest.TestCase):
         self.assertTrue(any("PowerTürk TV" in error for error in errors))
         self.assertFalse(any("Disney Channel" in error for error in errors))
 
+    def test_name_only_discovery_bans_do_not_block_existing_primary_or_backup_rows(self):
+        rows = [
+            ("", {"tvg-name": "Pulari TV", "tvg-id": "PulariTV.in@SD", "tvg-country": "IN", "group-title": "Indian Entertainment"}, "https://example.invalid/pulari.m3u8"),
+            ("", {"tvg-name": "Pulari TV", "tvg-id": "PulariTV.in@SD", "tvg-country": "IN", "group-title": "Backup"}, "https://example.invalid/pulari-backup.m3u8"),
+        ]
+        self.assertEqual(permanently_banned_playlist_errors(rows), [])
+
+        queued = [
+            ("", {"tvg-name": "Pulari TV", "tvg-id": "PulariTV.in@SD", "tvg-country": "IN", "group-title": "New Channels"}, "https://example.invalid/pulari-queue.m3u8"),
+        ]
+        self.assertTrue(permanently_banned_playlist_errors(queued))
+
     def test_current_iptv_playlist_has_no_permanently_banned_rows(self):
         root = Path(__file__).resolve().parents[1]
         entries = parse((root / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig"))
