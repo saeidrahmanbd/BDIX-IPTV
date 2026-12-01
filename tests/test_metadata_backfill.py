@@ -221,5 +221,33 @@ class MetadataBackfillTests(unittest.TestCase):
             [line for line in updated.splitlines() if line.startswith(("http://", "https://"))],
         )
 
+    def test_international_missing_languages_are_filled_from_exact_channel_records(self):
+        playlist = (
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="CityChannelHD.in@SD" tvg-country="IN" group-title="Indian Entertainment",City Channel\n'
+            "https://example.invalid/city.m3u8\n"
+            '#EXTINF:-1 tvg-id="MalabarChannelLive.in@SD" tvg-country="IN" group-title="Indian Entertainment",Malabar Channel Live\n'
+            "https://example.invalid/malabar.m3u8\n"
+            '#EXTINF:-1 tvg-id="Nattuvartha.in@SD" tvg-country="IN" group-title="Indian Entertainment",Nattuvartha\n'
+            "https://example.invalid/nattuvartha.m3u8\n"
+            '#EXTINF:-1 tvg-id="SonyYay.in@SD" tvg-country="IN" group-title="Indian Entertainment",Sony Yay!\n'
+            "https://example.invalid/sonyyay.m3u8\n"
+            '#EXTINF:-1 tvg-id="ZeeTamil.in@HD" tvg-country="IN" group-title="Indian Entertainment",Zee Tamil\n'
+            "https://example.invalid/zeetamil.m3u8\n"
+            '#EXTINF:-1 tvg-id="Primired.ar@HD" tvg-country="AR" group-title="Argentina",Primired\n'
+            "https://example.invalid/primired.m3u8\n"
+        )
+        updated, metrics = update_playlist(playlist, {})
+        self.assertIn('tvg-id="CityChannelHD.in@SD" tvg-country="IN" tvg-language="mal"', updated)
+        self.assertIn('tvg-id="MalabarChannelLive.in@SD" tvg-country="IN" tvg-language="mal"', updated)
+        self.assertIn('tvg-id="Nattuvartha.in@SD" tvg-country="IN" tvg-language="mal"', updated)
+        self.assertIn('tvg-id="SonyYay.in@SD" tvg-country="IN" tvg-language="hin;tam;tel;ben;mar;mal;kan;ori;eng"', updated)
+        self.assertIn('tvg-id="ZeeTamil.in@HD" tvg-country="IN" tvg-language="tam"', updated)
+        self.assertIn('tvg-id="Primired.ar@HD" tvg-country="AR" tvg-language="spa"', updated)
+        self.assertEqual(
+            [line for line in playlist.splitlines() if line.startswith(("http://", "https://"))],
+            [line for line in updated.splitlines() if line.startswith(("http://", "https://"))],
+        )
+
 if __name__ == "__main__":
     unittest.main()
