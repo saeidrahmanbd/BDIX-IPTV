@@ -215,6 +215,7 @@ FORCED_LANGUAGE_OVERRIDES = {
     "sportextra.ro@hd": ("ron",),
     "tna wrestling channel": ("eng",),
     "almahditv.us": ("fas",),
+    "custom.bdix.dhoom-music-bangla": ("ben",),
 }
 FORCED_COUNTRY_OVERRIDES = {
     # Exact channel origin/market identities verified from broadcaster or platform records.
@@ -243,6 +244,7 @@ FORCED_COUNTRY_OVERRIDES = {
     "mnplus.mn": "MN",
     # Exact broadcaster-origin correction: Al-Mahdi TV is US-based.
     "almahditv.us": "US",
+    "custom.bdix.dhoom-music-bangla": "IN",
 }
 GROUP_DEFAULTS = {
     # Country-specific curated groups are reliable fallback evidence.
