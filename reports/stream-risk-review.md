@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-11-30T17:32:51+00:00**
-IPTV-Playlist.m3u SHA-256: **b9acfce5ff789ef93b75d38c126e5c42772eeca2b80b42ada0d96bd3ed6ca309**
+Generated: **2026-12-01T00:22:13+00:00**
+IPTV-Playlist.m3u SHA-256: **4ab2ad60269c64962a0501d05f7ae2f68859d2d7b0c34a2758329cf47fb3ce45**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -22,16 +22,19 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1919 |
-| Reachable | 1780 |
-| Failed this check | 139 |
-| Persistent failures (3+ consecutive) | 3 |
+| Streams tested | 1923 |
+| Reachable | 1714 |
+| Failed this check | 209 |
+| Persistent failures (3+ consecutive) | 6 |
 
 ### Persistent failures
 
-- **AMN TV** — Review — consecutive failed days: **4** — HTTP 404
-- **Duronto TV** — Review — consecutive failed days: **4** — HTTP 404
-- **RTV** — Review — consecutive failed days: **3** — 206
+- **NM Media Channel** — Indian Entertainment — consecutive failed days: **3** — HTTP 404
+- **AMN TV** — Review — consecutive failed days: **5** — HTTP 404
+- **Colors Bangla** — Review — consecutive failed days: **3** — HTTP 404
+- **Duronto TV** — Review — consecutive failed days: **5** — HTTP 404
+- **Sony Sports Ten 2** — Review — consecutive failed days: **3** — HTTP 404
+- **Zee Bangla** — Review — consecutive failed days: **3** — HTTP 404
 
 ## /streamtest/ Endpoints
 

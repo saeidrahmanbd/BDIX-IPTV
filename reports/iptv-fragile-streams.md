@@ -1,11 +1,11 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-11-30T17:32:51+00:00**
-IPTV-Playlist.m3u SHA-256: **b9acfce5ff789ef93b75d38c126e5c42772eeca2b80b42ada0d96bd3ed6ca309**
+Generated: **2026-12-01T00:22:13+00:00**
+IPTV-Playlist.m3u SHA-256: **4ab2ad60269c64962a0501d05f7ae2f68859d2d7b0c34a2758329cf47fb3ce45**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
-- Flagged streams: **390**
+- Flagged streams: **392**
 
 | Channel | Group | Reason | Sanitized URL |
 |---|---|---|---|
@@ -391,6 +391,8 @@ These streams are not automatically removed. URL credentials, user information a
 | Zee Bangla | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/98881.ts` |
 | Zee Bangla | Backup | dynamic/proxy endpoint | `https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-hd-2/index.m3u8` |
 | Zee TV | Backup | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/52.m3u8` |
+| Malabar Channel Live (720p) | New Channels | credential-bearing route pattern (values redacted) | `http://cloud.logichost.in:1935/live/malabarnews/index.m3u8` |
+| Nattuvartha (1080p) | New Channels | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/REDACTED/REDACTED/mono.m3u8` |
 | Channel WIN | Review | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/229/master.m3u8` |
 | DD Uttar Pradesh | Review | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/36/master.m3u8` |
 | Enter TV | Review | dynamic/proxy endpoint | `https://iptvlive.ahmed-bd-org.workers.dev/enter-tv-1/index.m3u8` |

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T17:32:51+00:00",
+  "generated": "2026-12-01T00:22:14+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -9993,6 +9993,20 @@
       "primary": 1,
       "backup": 2
     },
+    "malabarchannellive": {
+      "names": [
+        "Malabar Channel Live (720p)"
+      ],
+      "ids": [
+        "malabarchannellive.in@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "malabarplus": {
       "names": [
         "Malabar Plus"
@@ -11148,6 +11162,20 @@
       "primary": 1,
       "backup": 0
     },
+    "nantv": {
+      "names": [
+        "NAN TV (720p)"
+      ],
+      "ids": [
+        "nantv.bd@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "nascar.intl": {
       "names": [
         "Nascar"
@@ -11171,6 +11199,20 @@
       ],
       "groups": [
         "Documentary & Wildlife"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "nattuvartha": {
+      "names": [
+        "Nattuvartha (1080p)"
+      ],
+      "ids": [
+        "nattuvartha.in@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -15945,16 +15987,19 @@
     },
     "travelxp": {
       "names": [
-        "Travelxp"
+        "Travelxp",
+        "Travelxp 4K HDR (2160p) [Geo-blocked]"
       ],
       "ids": [
+        "travelxp.in@4khdr",
         "travelxp.in@hd"
       ],
       "groups": [
-        "Documentary & Wildlife"
+        "Documentary & Wildlife",
+        "New Backups"
       ],
-      "streams": 1,
-      "primary": 1,
+      "streams": 2,
+      "primary": 2,
       "backup": 0
     },
     "travelxpenglish": {

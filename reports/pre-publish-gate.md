@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-11-30T17:31:51+00:00**
-Source playlist SHA-256: **b9acfce5ff789ef93b75d38c126e5c42772eeca2b80b42ada0d96bd3ed6ca309**
+Generated: **2026-12-01T00:20:59+00:00**
+Source playlist SHA-256: **4ab2ad60269c64962a0501d05f7ae2f68859d2d7b0c34a2758329cf47fb3ce45**
 
 Status: **PASS**
 
-- Current entries: **1919**
+- Current entries: **1923**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,8 +27,8 @@ Status: **PASS**
 - Orphan Backup entries: **3**
 - Active rows with incomplete required metadata: **85**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **0**
-- Raw resolution/geoblock name tags: **0**
+- Entries missing tvg-language: **4**
+- Raw resolution/geoblock name tags: **4**
 - Missing logos in active groups: **51**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **2**
 - External logo URLs: **0**
@@ -59,7 +59,9 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 - orphan Backup entries awaiting owner review: 3
 - active entries with incomplete identity/country/logo metadata: 85
+- entries missing tvg-language: 4
 - Backup/Review/discovery entries still numbered: 633
+- raw resolution/geoblock tags in channel names: 4
 - missing logos: 51
 
 ## Review-queue logo gaps
@@ -75,7 +77,10 @@ None.
 
 ## Raw name tags
 
-None.
+- **NAN TV (720p)** — New Channels
+- **Malabar Channel Live (720p)** — New Channels
+- **Nattuvartha (1080p)** — New Channels
+- **Travelxp 4K HDR (2160p) [Geo-blocked]** — New Backups
 
 ## Queue validation
 
