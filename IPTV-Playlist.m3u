@@ -1053,7 +1053,7 @@ https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
 https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel5.sg@SD" tvg-name="Channel 5 (Singapore)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-5-singapore-1422175e52b727166395.png" tvg-chno="977" channel-id="Channel5.sg@SD" tvg-country="SG" tvg-language="eng" group-title="International",Channel 5 (Singapore)
 https://cdn.qd.je/163189/ch5
-#EXTINF:-1 tvg-id="custom.cinecanal" tvg-name="Cine Canal" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinecanal-1080p.png" tvg-chno="312" channel-id="custom.cinecanal" tvg-language="und" tvg-country="AR" group-title="International",Cine Canal
+#EXTINF:-1 tvg-id="custom.cinecanal" tvg-name="Cine Canal" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinecanal-1080p.png" tvg-chno="312" channel-id="custom.cinecanal" tvg-language="spa" tvg-country="AR" group-title="International",Cine Canal
 https://epg.pw/stream/21bedc2ca5ee8059d9421c35c4d8962ed8af45880e23656a79972d995157f21b.m3u8
 #EXTINF:-1 tvg-id="CINEMAXEAST" tvg-name="Cinemax East" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinemax-east-0bc919c7525db3fc0a17.png" tvg-chno="978" channel-id="CINEMAXEAST" tvg-country="US" tvg-language="und" group-title="International",Cinemax East
 http://45.228.234.30:16000/play/a027/index.m3u8
@@ -1967,7 +1967,7 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
 https://d1nj4u39ja4cn0.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/418.m3u8
 #EXTINF:-1 tvg-id="CTSport.cz@SD" tvg-name="CT Sport" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ct-sport-15eee9292c.png" tvg-chno="731" channel-id="CTSport.cz@SD" tvg-country="CZ" tvg-language="ces" group-title="Sports",CT Sport
 http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="custom.dazn3" tvg-name="DAZN 3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dazn-3-f06dda72e8c387422ecb.png" tvg-chno="732" channel-id="custom.dazn3" tvg-language="und" tvg-country="ES" group-title="Sports",DAZN 3
+#EXTINF:-1 tvg-id="custom.dazn3" tvg-name="DAZN 3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dazn-3-f06dda72e8c387422ecb.png" tvg-chno="732" channel-id="custom.dazn3" tvg-language="spa" tvg-country="ES" group-title="Sports",DAZN 3
 http://23.237.104.106:8080/DAZN_3/index.m3u8
 #EXTINF:-1 tvg-id="dazn.ringside.com" tvg-name="Dazn Ringside" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dazn-ringside.png" tvg-chno="620" channel-id="dazn.ringside.com" tvg-country="GB" tvg-language="eng" group-title="Sports",Dazn Ringside
 https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8
