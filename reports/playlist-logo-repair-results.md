@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-12-01 11:45 UTC**  
+Run time: **2026-12-01 11:48 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -9,7 +9,7 @@ Historical mapping index: loaded 336 historical name mappings
 
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 1612 | 0 | 7 | 2 | 0 | 0 | 0 | 0 | 9 |
+| IPTV-Playlist.m3u | 1618 | 0 | 7 | 2 | 0 | 0 | 0 | 0 | 9 |
 | International-Playlist.m3u | 4014 | 0 | 47 | 0 | 338 | 343 | 0 | 0 | 47 |
 
 ## Repair log
@@ -25,8 +25,8 @@ Historical mapping index: loaded 336 historical name mappings
 | IPTV-Playlist.m3u | 1895 | RiC today | (missing) | (none) | Official RiC.today channel logo image hosted on Your Family Entertainment AG's own website |  | Download/validation failed: HTTP Error 404: Not Found |
 | IPTV-Playlist.m3u | 1895 | RiC today | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 1939 | Al-Ataba Al-Alawiya Quran TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 3045 | Sananda TV News | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 3233 | Salam Bangla | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 3057 | Sananda TV News | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 3245 | Salam Bangla | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 244 | RS Sports 2 | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 972 | RiC today | (missing) | (none) | Official RiC.today channel logo image hosted on Your Family Entertainment AG's own website |  | Download/validation failed: HTTP Error 404: Not Found |
 | International-Playlist.m3u | 972 | RiC today | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
