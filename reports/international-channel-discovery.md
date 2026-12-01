@@ -1,14 +1,14 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-01T22:56:23+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-02T05:34:24+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12249
-- Existing playlist records: 4010
+- Existing playlist records: 4011
 - Existing logo references localized/repaired: 0
 - Existing logo references removed because no safe local asset was available: 0
-- Exact source URLs already in playlist: 2340
+- Exact source URLs already in playlist: 2341
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 136
+- New eligible source records after URL/policy filtering: 135
 - New Adult candidates admitted: 0 (expected: 0 under the Movies/Music-only policy)
 - Country threshold: 5 unique primary identities for every country except Bangladesh and India, including Pakistan.
 New International discovery is restricted to clearly dedicated Movies and Music channels from any verified country, with no country-specific genre exemptions. News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, Adult, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. Existing protected legacy rows remain governed by the preservation and permanent group-order rules; they are not discovery exceptions.
@@ -67,12 +67,12 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - **TVS Film Noir Network (720p)** — New Channels — US — https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
 - **Viasat Kino (Ukraine) Romania** — New Channels — UA — https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8
 - **7 RadioVisione (720p)** — New Channels — IT — https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
-- **Abdulmajeed Abdullah (1080p)** — New Channels — SA — https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8
 - **Andina RTV (720p)** — New Channels — PE — https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8
 - **ATN Music (360p)** — New Channels — BD — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
 - **BRIDGE Classic (576p)** — New Channels — RU — http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8
 - **BRIDGE Hits (576p)** — New Channels — RU — http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
 - **Concert Channel (720p)** — New Channels — US — https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8
+- **D Music (1280p) [Not 24/7]** — New Channels — KH — http://43.252.18.195:5080/live/streams/WCVNews.playlist.m3u8
 
 ## Adult candidates (new discovery excludes Adult)
 
@@ -113,33 +113,32 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 
 ## Stream verification
 
-- Run timestamp: 2026-12-01T22:56:25+06:00
+- Run timestamp: 2026-12-02T05:34:31+06:00
 - Mode: international
 - New entries and discovery queues probed: 52
 - Verified live media responses: 1
 - Verified new primary channels retained in New Channels: 1
 - Verified alternate streams retained in New Backups: 0
 - Inconclusive candidates retained for manual review: 0
-- Unverified backup streams moved to Review: 0
-- Definitively dead new candidates removed: 51
+- Unverified backup streams moved to Review: 1
+- Definitively dead new candidates removed: 50
 - Duplicate newly discovered stream entries removed: 0
 - Country-group rows consolidated after stream probing: 0
 - Logo references localized to authentic repository assets: 0
-- Candidates retained without authentic local logos (no placeholder used): 1
+- Candidates retained without authentic local logos (no placeholder used): 0
 
 ### Stream probe details
 - Removed newly discovered 8XM from New Backups — HTTP 404.
-- Removed newly discovered HBO Asia from New Backups — HTTP 404.
+- Moved unverified alternate stream HBO Asia from New Backups to Review — probe was inconclusive (connection could not be confirmed: URLError).
 - Removed newly discovered 7 RadioVisione (720p) from New Channels — HTTP 404.
-- Kept Abdulmajeed Abdullah (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered AMC (United States) (1080p) [Geo-blocked] from New Channels — HTTP 404.
 - Removed newly discovered AMC Latin America (1080p) from New Channels — HTTP 404.
 - Removed newly discovered Andina RTV (720p) from New Channels — HTTP 404.
 - Removed newly discovered ATN Music (360p) from New Channels — HTTP 404.
 - Removed newly discovered Az Cinema (1080p) from New Channels — HTTP 404.
 - Removed newly discovered BRIDGE Classic (576p) from New Channels — HTTP 404.
-- Removed newly discovered BRIDGE Hits (576p) from New Channels — HTTP 404.
 - Removed newly discovered Concert Channel (720p) from New Channels — HTTP 404.
+- Removed newly discovered D Music (1280p) [Not 24/7] from New Channels — HTTP 404.
 - Removed newly discovered Film & Arts (1080p) from New Channels — HTTP 404.
 - Removed newly discovered FilmUA Live from New Channels — HTTP 404.
 - Removed newly discovered HomePlus from New Channels — HTTP 404.
@@ -183,13 +182,13 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 
 ## Final validation
 
-- Run timestamp: 2026-12-01T22:56:27+06:00
+- Run timestamp: 2026-12-02T05:34:32+06:00
 - Validation status: PASS
-- M3U entries parsed: 4011
+- M3U entries parsed: 4013
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - Review/Backup/Not Playing/Adult ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 1
+- Discovery entries missing a logo (left blank rather than using a placeholder): 0
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
