@@ -265,7 +265,9 @@ def classify(a, name, group, country, promote_backup=False):
         ".xxx" in ident or content_key in {"adult", "xxx", "porn", "adultentertainment"}
     )
     if group_key in {"adult", "xxx", "adult movies"} or explicit_adult_backup or (promote_backup and is_adult_channel(a, name, group)):
-        return "Adult", None, None
+        # Current International policy is Movies/Music only. Preserve the row,
+        # but quarantine Adult material instead of promoting it to a primary group.
+        return "Review", None, None
 
     # Health-flagged rows remain in Review until the stream checker clears them.
     if group_key == "review":
@@ -281,63 +283,28 @@ def classify(a, name, group, country, promote_backup=False):
     if discovery.BAD_NAME_RE.search(name):
         return None, None, "test/VOD/non-TV name"
 
-    # Country policy precedes genre grouping: Bangladesh/Pakistan are unrestricted;
-    # India has its own exclusions; every other country is Movies/Music only.
-    if group_key in QUEUE_GROUPS:
-        queue_attrs = dict(a)
-        queue_attrs["group-title"] = "New Backups" if group_key in {"new backup", "new backups"} else "New Channels"
-        target, reason, code = discovery.discovery_eligibility(queue_attrs, name)
-        if target is None:
-            # Invalid or country-ambiguous discovery candidates belong in Review,
-            # never Backup or a primary genre/country group.
+    # Every country follows the current International Movies/Music-only policy.
+    # Country labels remain distinct, but no genre outside Movies/Music is promoted.
+    if country in discovery.ISO_CODES:
+        policy_attrs = dict(a)
+        policy_attrs["group-title"] = "International"
+        policy_attrs["tvg-country"] = country
+        target, reason, verified_country = discovery.discovery_eligibility(
+            policy_attrs, name, allow_legacy_group=True
+        )
+        if target is None or reason or verified_country != country:
             return "Review", None, None
-        kind = infer_kind(name, group, a)
-        if code not in {"BD", "IN", "PK"} and not kind:
-            return None, None, "foreign candidate is not clearly Movies/Music"
-        if local_logo_path(a.get("tvg-logo", "")) is None:
-            return "Review", kind, None
-        return ("New Backups" if group_key in {"new backup", "new backups"} else "New Channels"), kind, None
-
-    # Existing alternates remain Backup unless the dedicated orphan-promotion pass
-    # has proved that no primary identity exists.
-    if group_key == "not playing":
-        return "Review", infer_kind(name, group, a), None
-    if group_key in BACKUP_GROUPS and not promote_backup:
-        # Defer eligibility until the identity pass distinguishes a genuine
-        # alternate from an orphan that should be promoted to primary.
-        return "Backup", infer_kind(name, group, a), None
-    if country == "BD" or group == "Bangladesh":
-        return "Bangladesh", infer_kind(name, group, a), None
-    if country == "PK" or group == "Pakistani":
-        return "Pakistani", infer_kind(name, group, a), None
-
-    if country == "IN" or group in INDIAN_GROUPS:
-        prohibited = re.compile(r"\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\b", re.I)
-        if (NEWS_RE.search(joined) or group_key == "news" or NON_ISLAM_RE.search(joined)
-                or ISLAM_RE.search(joined) or discovery.RELIGIOUS_RE.search(joined)
-                or group_key == "religious" or DOC_RE.search(joined)
-                or group_key == "documentary & wildlife"
-                or prohibited.search(joined + " " + group + " " + str(a.get("tvg-content", "")))):
+        genre = discovery.infer_genre(policy_attrs, name)
+        kind = "movie" if genre == "Movies" else "music" if genre == "Music" else None
+        if not kind:
             return "Review", None, None
-        if KIDS_RE.search(joined) or group_key == "kids":
-            return "Kids", None, None
-        if SPORTS_RE.search(joined) or group_key == "sports":
-            return "Sports", None, None
-        if group == "Indian Bangla" or re.search(r"\b(?:bengali|bangla)\b", f"{a.get('tvg-language','')} {name}", re.I):
-            return "Indian Bangla", None, None
-        kind_hint = infer_kind(name, group, a)
-        if group == "Indian Movies" or MOVIE_RE.search(joined) or kind_hint == "movie":
-            return "Indian Movies", None, None
-        if group == "Indian Music" or MUSIC_RE.search(joined) or kind_hint == "music":
-            return "Indian Music", None, None
-        return "Indian Entertainment", None, None
-
-    # Fashion TV is a protected legacy group, not a new-discovery exception.
-    # New candidates are filtered by discovery_eligibility in the queue branch above.
-    if group_key == "fashion tv":
-        if discovery.FASHION_RE.search(joined):
-            return "Fashion TV", None, None
-        return "Review", None, None
+        if country == "BD":
+            return "Bangladesh", kind, None
+        if country == "PK":
+            return "Pakistani", kind, None
+        if country == "IN":
+            return ("Indian Movies" if kind == "movie" else "Indian Music"), kind, None
+        return "__FOREIGN__", kind, None
 
     # Unknown country or an ineligible/ambiguous foreign genre is quarantined.
     if country not in discovery.ISO_CODES:
