@@ -624,12 +624,12 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             logos.mkdir()
             playlist = root / "International-Playlist.m3u"
             playlist.write_text(
-                "#EXTM3U\\n"
-                + "\\n".join(intl_validator.expected_attribution())
-                + "\\n#PLAYLIST-STUDIO-CATEGORIES:"
+                "#EXTM3U\n"
+                + "\n".join(intl_validator.expected_attribution())
+                + "\n#PLAYLIST-STUDIO-CATEGORIES:"
                 + json.dumps(registry)
-                + '\\n#EXTINF:-1 tvg-name="Legacy row" group-title="Not Playing",Legacy row'
-                + "\\nhttps://example.test/legacy.m3u8\\n",
+                + '\n#EXTINF:-1 tvg-name="Legacy row" group-title="Not Playing",Legacy row'
+                + "\nhttps://example.test/legacy.m3u8\n",
                 encoding="utf-8",
             )
             with patch.object(intl_validator, "PLAYLIST", playlist), patch.object(intl_validator, "LOGOS", logos):
