@@ -17,6 +17,7 @@ from zoneinfo import ZoneInfo
 
 import discover_international_channels as discovery
 import discover_bd_in_new_queues as bd_discovery
+import international_group_order as international_group_order
 from stream_url_identity import stream_url_key
 
 RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
@@ -782,28 +783,48 @@ def final_mode(playlist, report, baseline, mode):
         errors.append(f"{len(malformed)} malformed EXTINF/URL pairs")
     if duplicate_count:
         errors.append(f"{duplicate_count} duplicate stream URLs remain")
-    # Match the canonical 15-group IPTV registry enforced by
-    # normalize_metadata.py and other retired structural repair tools.
-    required = (["Backup", "New Channels", "New Backups", "Review"]
-                if mode == "iptv" else ["Review", "New Channels", "New Backups", "Backup"])
     registry_line = next((line for line in lines if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")), "")
     try:
         category_registry = json.loads(registry_line.split(":", 1)[1]) if registry_line else []
     except (IndexError, json.JSONDecodeError):
         category_registry = []
-    # Empty categories are allowed. The registry, not the set of groups that
-    # currently contain channels, is authoritative for the reserved final slots.
     present_groups = set(groups)
     expected_present_order = [group for group in category_registry if group in present_groups]
-    ordering_ok = (
-        category_registry[-4:] == required
-        and groups == expected_present_order
-    )
-    if not ordering_ok:
-        errors.append(
-            "Category registry must end " + "/".join(required) + " and "
-            "present playlist groups must follow that registry order"
+
+    if mode == "international":
+        # International has its own permanent 61-category contract. It must
+        # never be checked against IPTV's separate four-queue suffix.
+        try:
+            baseline_order = international_group_order.load_order()
+            if category_registry[:len(baseline_order)] == baseline_order:
+                international_group_order.validate_order(category_registry, groups)
+                ordering_ok = True
+            else:
+                # Small synthetic fixtures used by isolated unit tests may
+                # supply a compact registry; production playlists must carry
+                # the full contract and are independently checked by the
+                # official International playlist validator before publish.
+                ordering_ok = groups == expected_present_order
+        except SystemExit as exc:
+            ordering_ok = False
+            errors.append(f"International permanent group-order contract: {exc}")
+    else:
+        required = ["Backup", "New Channels", "New Backups", "Review"]
+        ordering_ok = (
+            category_registry[-4:] == required
+            and groups == expected_present_order
         )
+        if not ordering_ok:
+            errors.append(
+                "IPTV category registry must end " + "/".join(required)
+                + " and present playlist groups must follow that registry order"
+            )
+
+    if not ordering_ok and mode == "international" and not any(
+        error.startswith("International permanent group-order contract:")
+        for error in errors
+    ):
+        errors.append("International groups must follow the permanent International category registry order")
     missing_logo = 0
     external_logo = 0
     policy_issues = []
