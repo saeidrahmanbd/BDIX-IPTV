@@ -54,7 +54,7 @@ def normalized_stream_url(url):
 
 
 def foreign_movie_music_error(a, name, country_code):
-    """Require Movies/Music only for primary rows from countries outside BD/IN/PK."""
+    """Require worldwide Movies/Music-only eligibility for new discovery candidates."""
     code = str(country_code or "").strip().upper()
     if code in {"BD", "IN", "PK"}:
         return ""
@@ -73,9 +73,7 @@ def foreign_movie_music_error(a, name, country_code):
     genre = discovery.infer_genre(policy_attrs, name)
     if genre not in {"Movies", "Music"}:
         return "not a dedicated Movies/Music channel"
-    expected_target = "Pakistani" if code == "PK" else (
-        "International Movies" if genre == "Movies" else "International Music"
-    )
+    expected_target = "International Movies" if genre == "Movies" else "International Music"
     if target != expected_target:
         return f"expected policy group {expected_target}, got {target}"
     declared = (a.get("tvg-content") or "").strip().casefold()
