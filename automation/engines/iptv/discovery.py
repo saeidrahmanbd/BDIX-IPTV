@@ -53,7 +53,7 @@ def fetch_source_feed(url: str, timeout: int = DEFAULT_TIMEOUT) -> str:
     return raw.decode("utf-8-sig","replace")
 
 def fetch_all_source_feeds(timeout: int = DEFAULT_TIMEOUT) -> tuple[dict[str,str],tuple[str,...]]:
-    """Fetch both registered feeds independently; one unavailable feed does not suppress the other."""
+    """Fetch all registered feeds independently; one unavailable feed does not suppress the others."""
     policy=_legacy_policy()
     feeds: dict[str,str]={}
     warnings: list[str]=[]
