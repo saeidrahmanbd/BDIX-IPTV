@@ -456,7 +456,7 @@ https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8
 https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8
 #EXTINF:-1 tvg-id="ChannelWIN.in@SD" channel-id="ChannelWIN.in@SD" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-win.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Channel WIN",Channel WIN
 https://cdn.pishow.tv/ott/live/229/master.m3u8
-#EXTINF:-1 tvg-id="CityChannelHD.in@SD" channel-id="CityChannelHD.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/city-channel-ccf4f79ac480e997303f.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="City Channel",City Channel
+#EXTINF:-1 tvg-id="CityChannelHD.in@SD" channel-id="CityChannelHD.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/city-channel-ccf4f79ac480e997303f.png" tvg-country="IN" tvg-language="mal" group-title="Indian Entertainment" tvg-name="City Channel",City Channel
 https://live.skystream.in/live/citytv2924/index.m3u8
 #EXTINF:-1 tvg-id="Colors.in@SD" tvg-language="und" channel-id="Colors.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/colors-3cfc323d7c.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Colors",Colors
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8
@@ -596,7 +596,7 @@ https://mumt01.tangotv.in/O5aw8Zn3MATHIMUGAMTV/index.m3u8
 https://cdn.pishow.tv/ott/live/1521/master.m3u8
 #EXTINF:-1 tvg-id="MahaaMax.in@SD" tvg-language="tel" channel-id="MahaaMax.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mahaa-max.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Mahaa Max",Mahaa Max
 https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8
-#EXTINF:-1 tvg-id="MalabarChannelLive.in@SD" channel-id="MalabarChannelLive.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/malabar-channel-live-f6ee2386e83095547b67.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Malabar Channel Live",Malabar Channel Live
+#EXTINF:-1 tvg-id="MalabarChannelLive.in@SD" channel-id="MalabarChannelLive.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/malabar-channel-live-f6ee2386e83095547b67.png" tvg-country="IN" tvg-language="mal" group-title="Indian Entertainment" tvg-name="Malabar Channel Live",Malabar Channel Live
 http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
 #EXTINF:-1 tvg-id="Mango.in@SD" tvg-language="hin" channel-id="Mango.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mango-india-224e210d95.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Mango (India)",Mango (India)
 https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m3u8
@@ -624,7 +624,7 @@ https://mumt06.tangotv.in/qYyB8fXVMKSIX/index.m3u8
 http://116.90.120.149:8000/play/a11m/index.m3u8
 #EXTINF:-1 tvg-id="NammaBangalore.in@SD" channel-id="NammaBangalore.in@SD" tvg-language="kan" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/namma-bangalore.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Namma Bangalore",Namma Bangalore
 https://stream.ottlive.co.in/nammatv/index.m3u8
-#EXTINF:-1 tvg-id="Nattuvartha.in@SD" channel-id="Nattuvartha.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nattuvartha-38a552ca8800a418de29.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Nattuvartha",Nattuvartha
+#EXTINF:-1 tvg-id="Nattuvartha.in@SD" channel-id="Nattuvartha.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nattuvartha-38a552ca8800a418de29.png" tvg-country="IN" tvg-language="mal" group-title="Indian Entertainment" tvg-name="Nattuvartha",Nattuvartha
 https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="NDTVGoodTimes.in@SD" channel-id="NDTVGoodTimes.in@SD" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ndtv-good-times.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="NDTV Good Times",NDTV Good Times
 https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8
@@ -700,7 +700,7 @@ http://38.96.178.205/SONYHD/index.m3u8
 http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/144.ts
 #EXTINF:-1 tvg-id="SonyPal.in@SD" channel-id="SonyPal.in@SD" tvg-language="hin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-pal.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Sony Pal",Sony Pal
 http://59.103.38.46:8000/play/a0ac/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="SonyYay.in@SD" channel-id="SonyYay.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-yay.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Sony Yay!",Sony Yay!
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="SonyYay.in@SD" channel-id="SonyYay.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-yay.png" tvg-country="IN" tvg-language="hin;tam;tel;ben;mar;mal;kan;ori;eng" group-title="Indian Entertainment" tvg-name="Sony Yay!",Sony Yay!
 https://r2.amml.in/sony-yay/live.m3u8
 #EXTINF:-1 tvg-id="StarGold.in@HD" channel-id="StarGold.in@HD" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/verified-star-gold-hd-1080p-f2178a885b.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Star Gold",Star Gold
 http://116.90.120.149:8000/play/a12a/index.m3u8
@@ -756,7 +756,7 @@ https://cc-qgrxgp51645lw.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 https://yuppnimresmum.akamaized.net/28072023/smil:zeekannadahd.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="ZeeMarathi.in@HD" tvg-language="mar" channel-id="ZeeMarathi.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-marathi.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Zee Marathi",Zee Marathi
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeMarathiHD.m3u8
-#EXTINF:-1 tvg-id="ZeeTamil.in@HD" channel-id="ZeeTamil.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-tamil.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Zee Tamil",Zee Tamil
+#EXTINF:-1 tvg-id="ZeeTamil.in@HD" channel-id="ZeeTamil.in@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-tamil.png" tvg-country="IN" tvg-language="tam" group-title="Indian Entertainment" tvg-name="Zee Tamil",Zee Tamil
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ZeeTV.in@SD" channel-id="ZeeTV.in@SD" tvg-language="hin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-tv-2fb6673cf7.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Zee TV",Zee TV
 https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
@@ -818,7 +818,7 @@ https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
 http://45.134.141.161:2200/ARG/HTV/index.m3u8
 #EXTINF:-1 tvg-id="La100.ar@SD" tvg-language="spa" channel-id="La100.ar@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/la-100-0086e5cf8c.png" tvg-country="AR" tvg-content="Music" group-title="Argentina" tvg-name="La 100",La 100
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
-#EXTINF:-1 tvg-id="Primired.ar@HD" channel-id="Primired.ar@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/primired-3765286e12e8e3917886.png" tvg-country="AR" tvg-content="Movies" group-title="Argentina" tvg-name="Primired [ ]",Primired [ ]
+#EXTINF:-1 tvg-id="Primired.ar@HD" channel-id="Primired.ar@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/primired-3765286e12e8e3917886.png" tvg-country="AR" tvg-content="Movies" tvg-language="spa" group-title="Argentina" tvg-name="Primired [ ]",Primired [ ]
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="custom.retroclub-ar-music" channel-id="custom.retroclub-ar-music" tvg-language="spa" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/retroclub-7d6ba4c51a.png" tvg-country="AR" tvg-content="Music" group-title="Argentina" tvg-name="Retroclub",Retroclub
 https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8
