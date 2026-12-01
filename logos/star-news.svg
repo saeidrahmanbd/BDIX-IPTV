@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 180">
+  <rect width="512" height="180" fill="#fff"/>
+  <path d="M76 35 L99 80 L144 103 L99 126 L76 171 L53 126 L8 103 L53 80 Z" fill="#d92735" transform="translate(0 -13)"/>
+  <text x="165" y="91" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="600" fill="#111">star</text>
+  <text x="165" y="145" font-family="Arial, Helvetica, sans-serif" font-size="65" font-weight="300" fill="#666">news</text>
+</svg>
