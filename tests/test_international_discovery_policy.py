@@ -471,12 +471,16 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         target, reason, genre = discovery.existing_international_target(
             pakistan, "Hum TV", set()
         )
-        self.assertEqual((target, reason, genre), ("International", None, ""))
+        self.assertIsNone(target)
+        self.assertIn("Movies or Music", reason)
+        self.assertEqual(genre, "")
 
         target, reason, genre = discovery.existing_international_target(
             pakistan, "Hum TV", {"PK"}
         )
-        self.assertEqual((target, reason, genre), ("Pakistani", None, ""))
+        self.assertIsNone(target)
+        self.assertIn("Movies or Music", reason)
+        self.assertEqual(genre, "")
 
         target, reason, genre = discovery.existing_international_target(
             music, "Macedonian Music TV", {"MK"}
@@ -644,7 +648,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
 
 
 class LegacyInternationalRepairPolicyTests(unittest.TestCase):
-    def test_legacy_repair_keeps_indian_kids_and_sports_but_not_foreign_genres(self):
+    def test_legacy_repair_rejects_indian_kids_and_sports_under_current_policy(self):
         def info(name, country, group="International"):
             return (
                 f'#EXTINF:-1 tvg-name="{name}" tvg-country="{country}" '
@@ -653,11 +657,11 @@ class LegacyInternationalRepairPolicyTests(unittest.TestCase):
 
         self.assertEqual(
             legacy_repair.classify_primary_group(info("Cartoon Network", "IN"), "International"),
-            "Kids",
+            "",
         )
         self.assertEqual(
             legacy_repair.classify_primary_group(info("DD Sports", "IN"), "International"),
-            "Sports",
+            "",
         )
         self.assertEqual(
             legacy_repair.classify_primary_group(info("Cartoon Network", "US"), "International"),
