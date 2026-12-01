@@ -111,8 +111,11 @@ The playlist continues to use local logo URLs.
 | FX2 | ParsaTV shows an “FX TV 2” logo matching the channel name. | Third-party directory artwork only; no broadcaster-owned source or local copy was verified. |
 | Four in a Bed | Plex provides the programme's title artwork. | This is programme/show artwork with a bedroom background, not a channel logo. |
 | Vision Punjab | Search results identify several different Vision Punjab services, including a Canadian news brand and Indian Punjabi listings. | Identity collision; no exact broadcaster logo was safe to match to this `VisionPunjab.in` feed. |
+| MVMT Culture | CHIP reports that the MVMT – Movement of Culture logo changes several times per hour. | Dynamic branding; a fixed static logo would be misleading. |
+| RS Sports 2 | RS News official page confirms the channel and publishes its exact M3U8/RTMP stream. | The official page does not expose a reusable logo asset; generic RS News artwork was rejected. |
+| SportOutdoor tv | The official SportOutdoor.tv site confirms the brand and its GTO2000 operator. | No exact downloadable channel-logo asset was found on the official page. |
 
-No attributable exact logo was found for **Genie K-Drama, Al-Ataba Al-Alawiya Quran TV, MVMT Culture, RS Sports 2,** or **SportOutdoor tv**. No placeholder or generated imitation was inserted. Those 12 entries remain without a logo until a genuine source asset can be localized.
+No exact static local logo asset was found for **Genie K-Drama** or **Al-Ataba Al-Alawiya Quran TV**. For MVMT Culture, RS Sports 2 and SportOutdoor tv, the official/credible sources identify the brand or feed but do not provide a suitable reusable static channel logo. No placeholder or generated imitation was inserted. Those 12 entries remain without a logo until a genuine source asset can be localized.
 
 ## Source links
 
