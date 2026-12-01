@@ -1,3 +1,4 @@
+import csv
 import ast, csv, gzip, io, os, re, tempfile, unittest, sys
 from datetime import datetime, timezone, timedelta
 from unittest.mock import patch
@@ -1176,6 +1177,22 @@ class EpgMappingAugmentationTests(unittest.TestCase):
         )
         self.assertEqual(exact_added, 0)
         self.assertEqual(rows[0]["epg_id"], "")
+
+
+
+    def test_samsung_uk_feed_and_verified_fast_channel_mappings(self):
+        source = "https://i.mjh.nz/SamsungTVPlus/gb.xml"
+        self.assertIn(source, generate_epg.SOURCES)
+        self.assertIn(source, epg_coverage.SOURCES)
+        self.assertEqual(epg_coverage.source_country_codes(source), {"GB"})
+        with (ROOT / "reports" / "epg-channel-mapping.csv").open(encoding="utf-8-sig", newline="") as handle:
+            rows = {row["channel"]: row for row in csv.DictReader(handle)}
+        self.assertEqual(rows["Popflix"]["epg_id"], "GBAJ400045P5")
+        self.assertEqual(rows["Popflix"]["source"], source)
+        self.assertEqual(rows["Popflix"]["status"], "MAPPED")
+        self.assertEqual(rows["Wipeout Xtra Powered by Banijay"]["epg_id"], "GBBD3000001QB")
+        self.assertEqual(rows["Wipeout Xtra Powered by Banijay"]["source"], source)
+        self.assertEqual(rows["Wipeout Xtra Powered by Banijay"]["status"], "MAPPED")
 
 
 if __name__ == "__main__":
