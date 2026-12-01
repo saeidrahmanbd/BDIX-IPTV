@@ -99,11 +99,11 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
 
     def test_weather_and_metaleitor_exact_feed_metadata_preserves_urls(self):
         playlist = (
-            "#EXTM3U\\n"
-            '#EXTINF:-1 tvg-id="WeatherSpy.in@SD" tvg-name="WeatherSpy (India)" tvg-language="und" group-title="Documentary & Wildlife",WeatherSpy (India)\\n'
-            "https://example.invalid/weather.m3u8\\n"
-            '#EXTINF:-1 tvg-id="MetaleitorTV.us@SD" tvg-name="Metaleitor TV" tvg-language="und" group-title="International",Metaleitor TV\\n'
-            "https://example.invalid/metaleitor.m3u8\\n"
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="WeatherSpy.in@SD" tvg-name="WeatherSpy (India)" tvg-language="und" group-title="Documentary & Wildlife",WeatherSpy (India)\n'
+            "https://example.invalid/weather.m3u8\n"
+            '#EXTINF:-1 tvg-id="MetaleitorTV.us@SD" tvg-name="Metaleitor TV" tvg-language="und" group-title="International",Metaleitor TV\n'
+            "https://example.invalid/metaleitor.m3u8\n"
         )
         updated, metrics = metadata.update_playlist(playlist, {})
         self.assertIn('tvg-id="WeatherSpy.in@SD" tvg-name="WeatherSpy (India)" tvg-country="IN" tvg-language="hin"', updated)
