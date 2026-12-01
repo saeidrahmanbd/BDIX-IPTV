@@ -69,10 +69,10 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         }
         self.assertEqual(
             reorg.classify(adult_attrs, "Adult Channel Alpha", "Adult", "US"),
-            ("Adult", None, None),
+            ("Review", None, None),
         )
 
-        # The correction must not promote an alternate stream out of Backup.
+        # Existing alternate streams stay in Backup; adult rows are not promoted.
         backup_attrs = dict(adult_attrs, **{"group-title": "Backup"})
         self.assertEqual(
             reorg.classify(backup_attrs, "Adult Channel Alpha", "Backup", "US"),
@@ -80,12 +80,12 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         )
         self.assertEqual(
             reorg.classify(backup_attrs, "Adult Channel Alpha", "Backup", "US", promote_backup=True),
-            ("Adult", None, None),
+            ("Review", None, None),
         )
 
-    def test_explicit_adult_backup_ids_are_restored_to_adult_group(self):
+    def test_explicit_adult_backup_ids_are_quarantined(self):
         attrs = {"group-title": "Backup", "tvg-id": "custom.xxx-bang-bus", "tvg-content": ""}
-        self.assertEqual(reorg.classify(attrs, "Bang Bus", "Backup", "US"), ("Adult", None, None))
+        self.assertEqual(reorg.classify(attrs, "Bang Bus", "Backup", "US"), ("Review", None, None))
 
     def test_generic_adult_word_does_not_reclassify_backup(self):
         attrs = {"group-title": "Backup", "tvg-id": "AdultChannelAlpha.us"}
@@ -286,11 +286,11 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertIn("India excludes", intl_validator.genre_group_policy_error({"tvg-country":"IN"}, "Madani TV", "Religious"))
         self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"US"}, "World Sports", "Sports"))
         self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"ES","tvg-content":"Sports"}, "Sports TV", "Spain"))
-        self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"US"}, "Fashion TV", "Fashion TV"), "")
-        self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"IN","tvg-id":"NDTVGoodTimes.in@SD"}, "NDTV Good Times", "Indian Entertainment"), "")
-        self.assertIn("India excludes", intl_validator.genre_group_policy_error({"tvg-country":"IN","tvg-id":"NDTV.in"}, "NDTV 24x7", "Indian Entertainment"))
+        self.assertIn("Fashion TV", intl_validator.genre_group_policy_error({"tvg-country":"US","tvg-id":"FashionTV.us"}, "Fashion TV", "Fashion TV"))
+        self.assertIn("Movies/Music", intl_validator.genre_group_policy_error({"tvg-country":"IN","tvg-id":"NDTVGoodTimes.in@SD"}, "NDTV Good Times", "Indian Entertainment"))
+        self.assertIn("News", intl_validator.genre_group_policy_error({"tvg-country":"IN","tvg-id":"NDTV.in"}, "NDTV 24x7", "Indian Entertainment"))
         self.assertTrue(intl_validator.genre_group_policy_error({"tvg-country":"US"}, "World Music", "Fashion TV"))
-        self.assertEqual(reorg.classify({"tvg-country":"US"}, "Fashion TV", "Fashion TV", "US")[0], "Fashion TV")
+        self.assertEqual(reorg.classify({"tvg-country":"US","tvg-id":"FashionTV.us"}, "Fashion TV", "Fashion TV", "US")[0], "Review")
         self.assertIsNone(discovery.discovery_eligibility({"tvg-country":"US","group-title":"Fashion"}, "Fashion TV")[0])
     def test_ineligible_manual_discovery_queue_rows_move_to_review(self):
         attrs={"tvg-id":"Sports.us","tvg-country":"US","group-title":"New Channels"}
@@ -298,10 +298,10 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         unknown={"tvg-id":"unknown","group-title":"New Backups"}
         self.assertEqual(reorg.classify(unknown,"Ambiguous Movie","New Backups","ZZ")[0],"Review")
     def test_reorganization_uses_country_specific_genre_policy(self):
-        self.assertEqual(reorg.classify({"tvg-id":"Channel24.bd"}, "Channel 24", "News", "BD")[0], "Bangladesh")
-        self.assertEqual(reorg.classify({"tvg-id":"Faith.pk"}, "Faith TV", "Religious", "PK")[0], "Pakistani")
-        self.assertEqual(reorg.classify({"tvg-id":"Pogo.in"}, "Pogo", "Kids", "IN")[0], "Kids")
-        self.assertEqual(reorg.classify({"tvg-id":"StarSports.in"}, "Star Sports", "Sports", "IN")[0], "Sports")
+        self.assertEqual(reorg.classify({"tvg-id":"Channel24.bd"}, "Channel 24", "News", "BD")[0], "Review")
+        self.assertEqual(reorg.classify({"tvg-id":"Faith.pk"}, "Faith TV", "Religious", "PK")[0], "Review")
+        self.assertEqual(reorg.classify({"tvg-id":"Pogo.in"}, "Pogo", "Kids", "IN")[0], "Review")
+        self.assertEqual(reorg.classify({"tvg-id":"StarSports.in"}, "Star Sports", "Sports", "IN")[0], "Review")
         self.assertEqual(reorg.classify({"tvg-id":"Madani.in"}, "Madani TV", "Religious", "IN")[0], "Review")
         self.assertEqual(reorg.classify({"tvg-id":"Sports.us"}, "World Sports", "Sports", "US")[0], "Review")
         self.assertEqual(reorg.classify({"tvg-id":"Cinema.us","tvg-content":"Movies"}, "Cinema World", "Movies", "US")[0], "__FOREIGN__")
@@ -322,10 +322,10 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
 
     def test_bangladesh_channels_use_genre_groups_when_identifiable(self):
         examples = [
-            ("Madani TV", "Religious", "MadaniTV.bd", "Religious"),
-            ("Education TV", "Education", "EducationTV.bd", "Bangladesh"),
-            ("Kids Bangla", "Kids", "KidsBangla.bd", "Kids"),
-            ("Sports Bangla", "Sports", "SportsBangla.bd", "Sports"),
+            ("Madani TV", "Religious", "MadaniTV.bd", "Review"),
+            ("Education TV", "Education", "EducationTV.bd", "Review"),
+            ("Kids Bangla", "Kids", "KidsBangla.bd", "Review"),
+            ("Sports Bangla", "Sports", "SportsBangla.bd", "Review"),
         ]
         for name, group, tvg_id, expected in examples:
             with self.subTest(name=name):
@@ -333,12 +333,12 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
 
     def test_kids_sports_documentary_and_wildlife_use_genre_groups_for_all_countries(self):
         examples = [
-            ("Cartoon World", "Kids", "Kids"),
-            ("Disney Junior", "Entertainment", "Kids"),
-            ("World Sport", "Sports", "Sports"),
-            ("Nature World", "Documentary", "Documentary & Wildlife"),
-            ("Discovery Channel", "General", "Documentary & Wildlife"),
-            ("National Geographic", "General", "Documentary & Wildlife"),
+            ("Cartoon World", "Kids", "Review"),
+            ("Disney Junior", "Entertainment", "Review"),
+            ("World Sport", "Sports", "Review"),
+            ("Nature World", "Documentary", "Review"),
+            ("Discovery Channel", "General", "Review"),
+            ("National Geographic", "General", "Review"),
         ]
         for name, group, expected in examples:
             with self.subTest(name=name):
@@ -400,18 +400,30 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             attrs = {"group-title": "International", "tvg-country": code, "tvg-id": ident}
             self.assertIsNone(discovery.discovery_eligibility(attrs, name, allow_legacy_group=True)[0])
 
-    def test_country_groups_are_used_for_non_genre_channels_only(self):
-        self.assertEqual(self.classify("Entertainment World", "General", "BD", "EntertainmentWorld.bd")[0], "Bangladesh")
-        self.assertEqual(self.classify("Entertainment World", "General", "IN", "EntertainmentWorld.in")[0], "Indian Entertainment")
-        self.assertEqual(self.classify("Entertainment World", "General", "PK", "EntertainmentWorld.pk")[0], "Pakistani")
-        for country, name, group, tvg_id, expected in (
-            ("BD", "World News", "News", "WorldNews.bd", "Bangladesh"),
-            ("IN", "Aaj Tak", "News", "AajTak.in", "Review"),
-            ("PK", "ARY QTV", "Religious", "ARYQTV.pk", "Pakistani"),
-            ("PK", "Pakistan Sports", "Sports", "PakistanSports.pk", "Pakistani"),
-        ):
+    def test_all_countries_require_movie_or_music_genres(self):
+        cases = (
+            ("BD", "World News", "News", "WorldNews.bd"),
+            ("PK", "ARY QTV", "Religious", "ARYQTV.pk"),
+            ("PK", "Pakistan Sports", "Sports", "PakistanSports.pk"),
+            ("IN", "Pogo", "Kids", "Pogo.in"),
+            ("US", "World Sports", "Sports", "WorldSports.us"),
+        )
+        for country, name, group, ident in cases:
             with self.subTest(country=country, name=name):
-                self.assertEqual(reorg.classify({"group-title": group, "tvg-country": country, "tvg-id": tvg_id}, name, group, country)[0], expected)
+                self.assertEqual(
+                    reorg.classify({"group-title": group, "tvg-country": country, "tvg-id": ident}, name, group, country)[0],
+                    "Review",
+                )
+        for country, name, genre, ident, expected in (
+            ("BD", "Bangla Cinema", "Movies", "Cinema.bd", "Bangladesh"),
+            ("PK", "Pakistan Music", "Music", "Music.pk", "Pakistani"),
+            ("IN", "Indian Cinema", "Movies", "Cinema.in", "Indian Movies"),
+            ("IN", "Indian Music", "Music", "Music.in", "Indian Music"),
+            ("US", "World Music", "Music", "Music.us", "__FOREIGN__"),
+        ):
+            with self.subTest(country=country, genre=genre):
+                attrs = {"group-title": genre, "tvg-country": country, "tvg-id": ident, "tvg-content": genre}
+                self.assertEqual(reorg.classify(attrs, name, genre, country)[0], expected)
 
     def test_backup_queue_policy_uses_worldwide_movies_music_only_rules(self):
         allowed = [
@@ -646,10 +658,10 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         missing = {"group-title": "Pakistani", "tvg-country": "PK", "tvg-id": "HumTV.pk"}
         conflicting = {"group-title": "United States", "tvg-country": "US", "tvg-id": "CinemaWorld.us", "tvg-content": "Music"}
         non_movie_music = {"group-title": "United Kingdom", "tvg-country": "GB", "tvg-id": "WorldNews.uk", "tvg-content": "Movies"}
-        self.assertEqual(intl_validator.foreign_movie_music_error(missing, "Hum TV", "PK"), "")
-        self.assertNotEqual(intl_validator.foreign_movie_music_error(conflicting, "Cinema World", "US"), "")
-        self.assertNotEqual(intl_validator.foreign_movie_music_error(non_movie_music, "World News", "GB"), "")
-        self.assertEqual(reorg.classify({"tvg-country": "PK"}, "Pakistan News", "International", "PK")[0], "Pakistani")
+        self.assertNotEqual(intl_validator.genre_group_policy_error(missing, "Hum TV", "Pakistani"), "")
+        self.assertNotEqual(intl_validator.genre_group_policy_error(conflicting, "Cinema World", "United States"), "")
+        self.assertNotEqual(intl_validator.genre_group_policy_error(non_movie_music, "World News", "United Kingdom"), "")
+        self.assertEqual(reorg.classify({"tvg-country": "PK"}, "Pakistan News", "International", "PK")[0], "Review")
 
 
 class LegacyInternationalRepairPolicyTests(unittest.TestCase):
