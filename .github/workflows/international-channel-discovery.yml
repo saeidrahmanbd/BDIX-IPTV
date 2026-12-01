@@ -95,7 +95,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Snapshot playlist before discovery
-        run: cp International-Playlist.m3u /tmp/International-Playlist.before.m3u
+        run: |
+          cp International-Playlist.m3u /tmp/International-Playlist.before.m3u
+          python scripts/verify_international_protected.py snapshot
       - name: Reorganize existing International rows and promote eligible orphan backups
         run: python scripts/reorganize_international_playlist.py
       - name: Test strict International movie/music policy
@@ -118,17 +120,30 @@ jobs:
         id: validate_international_playlist
         run: python scripts/validate_international_playlist.py
       - name: Verify protected International stream URLs survived reorganization
+        id: verify_international_protected
         run: python scripts/verify_international_protected.py verify
       - name: Record final discovery validation results
         if: always()
         env:
           OFFICIAL_VALIDATOR_OUTCOME: ${{ steps.validate_international_playlist.outcome }}
+          PROTECTED_GUARD_OUTCOME: ${{ steps.verify_international_protected.outcome }}
         run: python scripts/validate_discovery_run.py finalize International-Playlist.m3u reports/international-channel-discovery.md /tmp/International-Playlist.before.m3u international
       - name: Commit discovery changes
         if: always() && steps.validate_international_playlist.outcome != 'skipped'
         shell: bash
         run: |
           set -euo pipefail
+          if [[ "${{ steps.verify_international_protected.outcome }}" != "success" ]]; then
+            python - <<'PY'
+from pathlib import Path
+p = Path("reports/international-channel-discovery.md")
+s = p.read_text(encoding="utf-8")
+s = s.replace("- Validation status: PASS", "- Validation status: FAIL", 1)
+with p.open("a", encoding="utf-8") as f:
+    f.write("\\n\\n### Protected-stream safety blocker\\n\\n- BLOCKER: verify_international_protected.py did not succeed; playlist changes were not published.\\n")
+p.write_text(s, encoding="utf-8")
+PY
+          fi
           if ! grep -q 'Validation status: PASS' reports/international-channel-discovery.md; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
