@@ -333,11 +333,11 @@ class InternationalStreamHealthTests(unittest.TestCase):
             ("ESPN", "Sports", "US", "ESPN.us", False),
             ("National Geographic", "Documentary & Wildlife", "US", "NatGeo.us", False),
             ("Peace TV", "Religious", "US", "PeaceTV.us", False),
-            ("Fashion TV", "Fashion TV", "US", "FashionTV.us", False),
-            ("Channel 24", "News", "BD", "Channel24.bd", False),
-            ("Madani TV", "Religious", "PK", "MadaniTV.pk", False),
-            ("Pogo", "Kids", "IN", "Pogo.in", False),
-            ("DD Sports", "Sports", "IN", "DDSports.in", False),
+            ("Fashion TV", "Fashion TV", "US", "FashionTV.us", True),
+            ("Channel 24", "News", "BD", "Channel24.bd", True),
+            ("Madani TV", "Religious", "PK", "MadaniTV.pk", True),
+            ("Pogo", "Kids", "IN", "Pogo.in", True),
+            ("DD Sports", "Sports", "IN", "DDSports.in", True),
             ("Madani TV", "Religious", "IN", "MadaniTV.in", False),
         )
         for name, original_group, country, ident, should_restore in cases:
