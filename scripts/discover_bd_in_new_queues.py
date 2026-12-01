@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Discover Bangladesh/India/Pakistan/Pakistan candidates into manual-review queues.
+"""Discover Bangladesh/India/Pakistan candidates into manual-review queues.
 
 The source feed is a fallback when channel-country metadata is absent. Explicit
 country IDs/codes must identify Bangladesh or India; a recognized .in ID also
@@ -423,7 +423,7 @@ def prohibited_channel(
     if iptv_discovery:
         foreign_country = explicit_foreign_country(a, name, country)
         if foreign_country:
-            return f"channel country {foreign_country} is outside Bangladesh/India/Pakistan/Pakistan"
+            return f"channel country {foreign_country} is outside Bangladesh/India/Pakistan"
         source_country = str(a.get("x-discovery-source-country", "")).strip().upper()
         if country is None and source_country in {"BD", "IN", "PK"}:
             country = source_country
@@ -505,7 +505,7 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
         return None, forbidden
     resolved_country = channel_country(a, country)
     if resolved_country not in {"BD", "IN", "PK"}:
-        return None, "country is unknown, conflicting, or outside Bangladesh/India/Pakistan/Pakistan"
+        return None, "country is unknown, conflicting, or outside Bangladesh/India/Pakistan"
     declared_country = str(a.get("tvg-country", "")).strip().upper()
     if declared_country in ISO_CODES and declared_country != resolved_country:
         return None, f"country metadata conflict: declared {declared_country}, resolved {resolved_country}"
@@ -696,7 +696,7 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
             queue_country = channel_country(a)
             reason = prohibited_channel(a, name, queue_country, discovery=True, iptv_discovery=True)
             if not reason and queue_country not in {"BD", "IN", "PK"}:
-                reason = "country is unknown or outside Bangladesh/India/Pakistan/Pakistan"
+                reason = "country is unknown or outside Bangladesh/India/Pakistan"
             if not reason and queue_country in {"IN", "PK"}:
                 _, reason = iptv_discovery_genre(a, name)
             if not reason and canonical_channel_name(name) in NON_CHANNEL_PROGRAM_NAMES:
@@ -729,8 +729,8 @@ def extinf(a: dict[str, str], name: str, group: str, country: str) -> str:
 
 
 def main() -> int:
-    # The owner authorized removal of prohibited Indian candidates from the two
-    # discovery queues. All other existing playlist rows remain untouched.
+    # Remove only discovery-queue candidates that fail the current country/genre
+    # policy. Existing primary, Backup and Review rows remain untouched.
     original = PLAYLIST.read_text(encoding="utf-8-sig")
     original, purged_existing = purge_forbidden_existing_queue_rows(original)
     original, moved_to_channels, moved_to_backups, removed_queue_duplicates = normalize_existing_queue_roles(original)
