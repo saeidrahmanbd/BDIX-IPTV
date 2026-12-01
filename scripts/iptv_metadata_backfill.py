@@ -249,7 +249,7 @@ FORCED_LANGUAGE_OVERRIDES = {
     "mma tv": ("eng",),
     "pickle tv": ("eng",),
     "tennis tv classics": ("eng",),
-    "epix tv": ("eng",),
+    "019de785-3bbb-7b94-89d6-5aaa3a3706aa": ("eng",),
 }
 FORCED_COUNTRY_OVERRIDES = {
     # Exact channel origin/market identities verified from broadcaster or platform records.
