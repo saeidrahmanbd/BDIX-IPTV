@@ -235,8 +235,14 @@ FORCED_LANGUAGE_OVERRIDES = {
     "poker night in america": ("eng",),
     # Exact YuppTV/SoFast channel catalogue identifies Escape TV as English-language.
     "672a67138e0fe64b11195701": ("eng",),
+    # Exact feed-language evidence: Baraza's stream is indexed as Greek; Rana Cable Movie's same stream is listed in Hindi; Vision247's Islam TV is indexed as English.
+    "baraza music tv": ("ell",),
+    "custom.ranacables": ("hin",),
+    "019de785-3c04-7852-b09a-dbcacbe4740e": ("eng",),
+    "custom.acetv.sports": ("eng",),
+    "hoop tv": ("eng",),
     # Keep language unknown where the supplied guess conflicts with feed-specific or multilingual evidence.
-    "madeinbotv.it@sd": ("und",),
+    "madeinbotv.it@sd": ("ita",),
     "custom.setantasportmoldova": ("und",),
     "custom.setantasportpremiumua": ("und",),
     "custom.setantasports": ("und",),
@@ -296,6 +302,11 @@ FORCED_COUNTRY_OVERRIDES = {
     "unchainedtv.intl": "US",
     # Stingray's exact Euro Hits catalogue record identifies the service as Canadian.
     "stingrayeurohits.us": "CA",
+    # Exact feed/brand matches: ZassTV lists Bang Bang TV as US; YuppTV channel feed is listed as India; SportsTribal Ace TV is UK and Hoop TV is US.
+    "bangbangtv": "US",
+    "bestactiontv.intl": "IN",
+    "custom.acetv.sports": "GB",
+    "hoop tv": "US",
 }
 
 # Feed-specific overrides are reserved for generic IDs shared across regional
