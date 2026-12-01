@@ -103,7 +103,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
                            "672a67138e0fe64b11195701", "pickletv",
                            "custom.skysportsgt",
                            "cinevaultmurder.us", "pickletv", "custom.acetv.sports",
-                           "hoop tv", "custom.quranradiotvsmc"):
+                           "hoop tv", "custom.quranradiotvsmc", "custom.setantasportmoldova", "custom.setantasportpremiumua", "custom.setantasports", "custom.skysportsgt", "custom.eliminatoriasconcacaf", "tennis tv classics", "madeinbotv.it@sd"):
             with self.subTest(channel_id=channel_id):
                 self.assertNotIn(channel_id, metadata.FORCED_LANGUAGE_OVERRIDES)
                 self.assertNotIn(channel_id, metadata.FORCED_COUNTRY_OVERRIDES)
@@ -115,16 +115,10 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "us2000012kx": ("eng",),
             "us200001137": ("eng",),
             "espns2.sports": ("spa",),
-            "madeinbotv.it@sd": ("ita",),
             "nbaantenaplay.intl": ("ron",),
-            "custom.setantasportmoldova": ("ron",),
-            "custom.setantasportpremiumua": ("ukr",),
-            "custom.setantasports": ("eng",),
-            "custom.skysportsgt": ("spa",),
-            "custom.eliminatoriasconcacaf": ("spa",),
             "mma tv": ("eng",),
             "pickle tv": ("eng",),
-            "tennis tv classics": ("eng",),
+            "stingrayeurohits.us": ("eng",),
             "019de785-3bbb-7b94-89d6-5aaa3a3706aa": ("eng",),
             "epix tv": ("eng",),
         }
