@@ -1139,6 +1139,15 @@ DIRECT_LOGO_HINTS = {
         "license": "YFE/channel brand artwork; source attribution only, trademark and copyright rights remain with Your Family Entertainment AG",
         "license_url": "https://www.yfe.tv/",
     },
+
+    "Comedy Tadka": {
+        "url": "https://blr1.vultrobjects.com/images/trademark/6309201/imageshrine/87714ed108b8a456e0ee3c50185f2c49.jpg",
+        "format": "JPG",
+        "page": "https://www.quickcompany.in/trademarks/2724565-comedy-tadka",
+        "source": "Registered Indian Class 38 broadcast trademark 2724565 for Comedy Tadka, proprietor Sarthak Entertainment; channel is also listed in YuppTV's official channel package",
+        "license": "Trademark registry image; attribution/source identification only, trademark and copyright rights remain with Sarthak Entertainment",
+        "license_url": "https://www.quickcompany.in/trademarks/2724565-comedy-tadka",
+    },
 }
 
 STOP_WORDS = {"hd", "uhd", "fhd", "sd", "4k", "8k", "1080p", "720p", "576p", "hevc", "h265", "h264"}
