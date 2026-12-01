@@ -9493,5 +9493,20 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/gCTGykX.png",
     "notes": "IPTV-org exact ID: VividTVEurope.uk IPTV-org public logo dataset Source page: https://i.imgur.com/gCTGykX.png"
+  },
+  "IPTV-Playlist.m3u|custom.skysportlaliga|Sky Sport LaLiga|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-sports-8cf9998ce00b62692a58.png": {
+    "status": "reused_existing_local_brand_asset",
+    "source_url": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-sports-8cf9998ce00b62692a58.png",
+    "notes": "Reused the existing local Sky Sports network brand mark. This is not a dedicated regional/subchannel lockup; it was used only because the exact channel label carries the Sky Sports brand. No country or language inference is implied."
+  },
+  "IPTV-Playlist.m3u|custom.skysportsgt|Sky Sports GT|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-sports-8cf9998ce00b62692a58.png": {
+    "status": "reused_existing_local_brand_asset",
+    "source_url": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-sports-8cf9998ce00b62692a58.png",
+    "notes": "Reused the existing local Sky Sports network brand mark. This is not a dedicated regional/subchannel lockup; it was used only because the exact channel label carries the Sky Sports brand. No country or language inference is implied."
+  },
+  "IPTV-Playlist.m3u|RUBY.intl|Первый Музыкальный RU BY|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/first-music-channel-russia-1080p.png": {
+    "status": "reused_existing_local_historical_brand_asset",
+    "source_url": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/first-music-channel-russia-1080p.png",
+    "notes": "Existing local First Music Channel brand mark. External channel records identify the Belarusian First Music Channel / Первый Музыкальный Канал and the logo is the matching historical orange/white arrow mark. Belarus cancelled the channel's registration in September 2025; this is a historical identity logo, not a claim that the broadcaster remains officially registered."
   }
 }
