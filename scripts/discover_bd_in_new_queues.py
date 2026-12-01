@@ -7,7 +7,7 @@ activates the Indian discovery exclusions even when listed in the BD feed.
 Definite policy/URL exclusions and duplicate streams prevent queueing.
 
 Bangladesh channels of all genres are eligible. Indian News, Kids, Education,
-Business/Finance and non-Islamic Religious channels are excluded from this IPTV playlist
+Business/Finance and all Religious channels are excluded from this IPTV playlist
 discovery policy. Indian Sports and Documentary/Knowledge/Wildlife channels are allowed.
 International retains its separate policy.
 """
@@ -272,19 +272,6 @@ PERMANENTLY_BANNED_CHANNEL_IDS = {
 NON_CHANNEL_PROGRAM_NAMES = {canonical_channel_name("Gopal Bhar")}
 
 FORBIDDEN_WORDS = {"news"}
-ISLAMIC_ALLOWED_MARKERS = re.compile(
-    r"\b(?:islamic|islam|muslim|qur['’]?an|madani|peace\s*tv|huda|noor|deen|ummah|"
-    r"makkah|mecca|madina|al\s*furqan|sunnah|mta|qtv|iqra|hadith|ramadan|hajj|umrah|masjid|mosque|azan|adhan|kaaba|sharia)\b",
-    re.IGNORECASE,
-)
-NON_ISLAMIC_RELIGIOUS_MARKERS = re.compile(
-    r"\b(?:angel|hosanna|gospel|christian|christ|hindu|hinduism|sanatan|sikh|"
-    r"gurbani|gurubani|church|temple|calvary|santvani|sharnam|sharanam|aastha|"
-    r"sadhna|sanskar|jinvani|satsang|jagran|bhagwat|aradhana|prarthana|divya|"
-    r"shubh|krishna|shiva|ganesh|hanuman|bhagwan|vedic|bhagavad|gita|mantra|"
-    r"deity|holy\s*mass|orthodox|shrine)\b",
-    re.IGNORECASE,
-)
 FORBIDDEN_BRANDS = re.compile(
     r"\b(?:"
     r"network\s*10|saam\s*tv|total\s*tv(?:\s*haryana)?|calvary\s*tv|santvani(?:\s+channel)?|sharnam\s*tv|sharanam\s*tv|aad(?:i|ee)nath|aaseervatham|aastha|sadhna|sanskar|jinvani|satsang|jagran|"
@@ -466,14 +453,10 @@ def prohibited_channel(
             return f"Indian {known_category} channel is prohibited"
         expanded_values = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", values)
         for category, pattern in IPTV_FORBIDDEN_CATEGORY_PATTERNS.items():
-            if category == "religious" and ISLAMIC_ALLOWED_MARKERS.search(expanded_values) and not NON_ISLAMIC_RELIGIOUS_MARKERS.search(expanded_values):
-                continue
             if pattern.search(expanded_values):
                 return f"Indian {category} channel is prohibited"
     else:
         for category, pattern in FORBIDDEN_CATEGORY_PATTERNS.items():
-            if category == "religious" and ISLAMIC_ALLOWED_MARKERS.search(values) and not NON_ISLAMIC_RELIGIOUS_MARKERS.search(values):
-                continue
             if pattern.search(group) or pattern.search(values):
                 return f"Indian {category} channel is prohibited"
         if discovery:
@@ -834,7 +817,7 @@ def main() -> int:
         f"Generated: **{datetime.now(BD_TZ).isoformat(timespec='seconds')}** (Asia/Dhaka)", "",
         "- Sources: Bangladesh + India iptv-org country feeds",
         "- **Discovery scope: Bangladesh and India source feeds. Feed context sets content-policy scope; country metadata is retained as supplied and is not a discovery gate.**",
-        "- Bangladesh channels of all genres are eligible. Indian News, Kids, Education, Knowledge, Business/Finance and non-Islamic Religious channels are prohibited in this IPTV playlist; Indian Sports channels are allowed, and Islamic religious channels remain eligible.",
+        "- Bangladesh channels of all genres are eligible. Indian News, Kids, Education, Knowledge, Business/Finance and all Religious channels are prohibited in this IPTV playlist; Indian Sports channels are allowed.",
         f"- Previously admitted prohibited Indian queue rows purged: **{len(purged_existing)}**",
         f"- Existing orphan New Backups moved to New Channels: **{len(moved_to_channels)}**",
         f"- Existing New Channels moved to New Backups because a primary channel already exists: **{len(moved_to_backups)}**",

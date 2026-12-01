@@ -121,6 +121,11 @@ AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS = {
     "kiddomatix": ("https://cc-le0kohm4qt3mk.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-le0kohm4qt3mk/OTM/OTM_KiddoMatix-SCTE_SAMSUNG/playlist.m3u8", "Kids"),
     "channel24": ("https://tvsen6.aynaott.com/YrVDF8gujkdh/index.m3u8", "Bangladesh"),
     "zbcartoon": ("https://server.zillarbarta.com/zbcatun/video.m3u8", "Kids"),
+    # Exact policy quarantines: Indian Religious channels are excluded, including Islamic feeds.
+    "channelwin": ("https://cdn.pishow.tv/ott/live/229/master.m3u8", "Religious"),
+    "fgnchannel": ("http://103.175.73.12:8080/live/856/856_0.m3u8", "Religious"),
+    "iplustv": ("https://5dd3981940faa.streamlock.net/iplustv/iplustv/chunklist_w1445132565.m3u8", "Religious"),
+    "salambangla": ("http://115.187.41.216:8080/hls/salambangla/index.m3u8", "Religious"),
 }
 
 AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS = {

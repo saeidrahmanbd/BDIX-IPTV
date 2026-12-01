@@ -152,6 +152,20 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             ],
         )
 
+    def test_authorized_indian_religious_rows_can_move_to_review(self):
+        examples = [
+            ("Channel WIN", "https://cdn.pishow.tv/ott/live/229/master.m3u8", "291", "ChannelWIN.in@SD"),
+            ("FGN Channel", "http://103.175.73.12:8080/live/856/856_0.m3u8", "356", "FGNChannel.in"),
+            ("iPlus TV", "https://5dd3981940faa.streamlock.net/iplustv/iplustv/chunklist_w1445132565.m3u8", "362", "iPlusTV.in"),
+            ("Salam Bangla", "http://115.187.41.216:8080/hls/salambangla/index.m3u8", "449", "SalamBangla.in"),
+        ]
+        for name, url, number, channel_id in examples:
+            with self.subTest(name=name):
+                self.run_guard(
+                    [("Religious", name, url, number, channel_id)],
+                    [("Review", name, url, "", channel_id)],
+                )
+
     def test_unrelated_primary_move_to_review_remains_blocked(self):
         self.assert_guard_blocks(
             [("Bangladesh", "A", "https://direct.example/a.m3u8", "12", "a.bd")],

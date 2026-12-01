@@ -151,7 +151,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertNotIn("Nepal 1", filtered)
         self.assertIn("Pulari TV", filtered)
 
-    def test_indian_news_and_non_islamic_religious_channels_are_rejected(self):
+    def test_indian_news_and_all_religious_channels_are_rejected(self):
         examples = [
             ("Sample News Channel", "News"),
             ("Sample Religious Channel", "Religious"),
@@ -258,7 +258,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         reason = prohibited_channel(attrs, "Disney Channel", "BD", iptv_discovery=True)
         self.assertIn("kids", reason)
 
-    def test_indian_islamic_religious_channels_are_allowed_for_iptv_policy(self):
+    def test_indian_islamic_religious_channels_are_rejected_for_iptv_policy(self):
         examples = [
             ("Islamic TV", "SampleChannel.in"),
             ("Q TV", "QTV.in"),
@@ -270,7 +270,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         for name, channel_id in examples:
             attrs = {"group-title": "Religious", "tvg-country": "IN", "tvg-id": channel_id}
             with self.subTest(name=name):
-                self.assertIsNone(prohibited_channel(attrs, name, iptv_discovery=True))
+                self.assertEqual(prohibited_channel(attrs, name, iptv_discovery=True), "Indian religious channel is prohibited")
 
     def test_indian_kids_are_rejected_for_new_discovery(self):
         for name, group in [
