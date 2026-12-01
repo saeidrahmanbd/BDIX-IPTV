@@ -166,6 +166,10 @@ DIRECT_PAGE_HINTS = {
     "Hot Ones": ("https://hotones.com/", False),
     # Official Lucha Plus site exposes the exact channel wordmark as ColorLogo artwork.
     "Lucha Plus": ("https://luchaplus.com/", False),
+    "Bang Bang TV": ("https://www.yupptv.com/channels/bang-bang-tv/live", False),
+    "Best Action TV": ("https://www.yupptv.com/channels/best-action-tv/live", False),
+    "RiC today": ("https://www.yfe.tv/ric-today", False),
+    "RS Sports 2": ("https://www.rsnewswebtv.com.br/pagina/historia-dos-canais-da-rs-news", False),
 }
 
 
