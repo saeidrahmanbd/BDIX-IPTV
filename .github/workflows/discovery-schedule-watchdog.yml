@@ -53,18 +53,16 @@ permissions:
   actions: write
   contents: read
 
-# Serialize checks; official workflows also have a per-day guard and writer lock.
-concurrency:
-  group: discovery-schedule-watchdog
-  cancel-in-progress: false
-  queue: max
-
 jobs:
   recover_missing_discovery:
     # Successful workflow_run callbacks are noisy and can fan out one watchdog
-    # per completed writer. Scheduled, push and manual checks still run normally;
-    # completion callbacks are reserved for failed production workflows.
+    # per completed writer. Job-level concurrency means skipped callbacks do not
+    # occupy the recovery queue; actual checks remain serialized and idempotent.
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'failure' }}
+    concurrency:
+      group: discovery-schedule-watchdog
+      cancel-in-progress: false
+      queue: max
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
