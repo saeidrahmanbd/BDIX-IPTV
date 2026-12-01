@@ -18,7 +18,6 @@ on:
       - 'scripts/validate_discovery_run.py'
       - 'scripts/stream_url_identity.py'
       - 'config/discovery-retired-endpoints.json'
-      - 'scripts/discovery_schedule_guard.py'
       - 'scripts/protect_main_playlist.py'
       - 'tests/test_main_playlist_protection.py'
       - 'scripts/country_verification.py'
@@ -28,7 +27,6 @@ on:
       - 'tests/test_discovery_run_validation.py'
       - 'tests/test_discovery_report_order.py'
       - 'tests/test_report_freshness.py'
-      - 'tests/test_discovery_schedule_guard.py'
       - 'tests/test_stream_url_identity.py'
   schedule:
     - cron: '7 23 * * *' # 05:07 Asia/Dhaka (UTC+6)
