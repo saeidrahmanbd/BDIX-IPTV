@@ -100,7 +100,7 @@ jobs:
       - name: Snapshot playlist before discovery
         run: |
           cp International-Playlist.m3u /tmp/International-Playlist.before.m3u
-          python scripts/verify_international_protected.py scripts/international_group_order.py snapshot
+          python scripts/verify_international_protected.py snapshot
       - name: Reorganize existing International rows and promote eligible orphan backups
         run: python scripts/reorganize_international_playlist.py
       - name: Test strict International movie/music policy
@@ -114,7 +114,7 @@ jobs:
       - name: Test permanent International group order
         run: python -m unittest discover -s tests -p 'test_international_group_order.py'
       - name: Compile discovery and validation scripts
-        run: python -m py_compile scripts/country_verification.py scripts/discover_international_channels.py scripts/reorganize_international_playlist.py scripts/validate_international_playlist.py scripts/validate_discovery_run.py scripts/verify_international_protected.py
+        run: python -m py_compile scripts/country_verification.py scripts/discover_international_channels.py scripts/reorganize_international_playlist.py scripts/validate_international_playlist.py scripts/validate_discovery_run.py scripts/verify_international_protected.py scripts/international_group_order.py
       - name: Discover only Movies/Music channels and eligible backup streams
         run: python scripts/discover_international_channels.py
       - name: Enforce required playlist attribution
