@@ -1,14 +1,14 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-01T05:53:07+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-01T07:26:59+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
-- Source records parsed: 12265
-- Existing playlist records: 3382
+- Source records parsed: 12249
+- Existing playlist records: 3380
 - Existing logo references localized/repaired: 0
 - Existing logo references removed because no safe local asset was available: 0
-- Exact source URLs already in playlist: 2234
+- Exact source URLs already in playlist: 2215
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 228
+- New eligible source records after URL/policy filtering: 226
 - Adult channels discovered directly into Adult: 0
 - Country threshold: 5 unique primary identities for every country except Bangladesh and India, including Pakistan.
 - Bangladesh and Pakistan accept all genres. India excludes News, all Religious, Educational/Knowledge, Business/Finance and Farming while allowing Kids and Sports. Other countries are Movies/Music only. Protected Adult entries remain in Adult; unknown or ineligible identities are quarantined in Review.
@@ -17,16 +17,16 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - Only discovery queues are filtered. Eligible orphan Backup rows with no matching primary identity are migrated into their primary group before the five-channel threshold is evaluated; valid alternate streams remain in Backup.
 - The workflow probes newly discovered and queued stream URLs; inconclusive candidates remain in review queues for manual checking, and only definitively dead streams are removed.
 - New Channels staged for manual review: 50
-- New Backups staged for manual review: 8
-- Category migrations: 0
+- New Backups staged for manual review: 5
+- Category migrations: 2
 - Existing discovery-queue entries removed: 0
 
 ## New primary channels
 
 - **HarPal Geo (360p)** — New Channels — PK — https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
-- **Kasargod Vision (576p)** — New Channels — IN — https://live.skystream.in/live/kasaragodvsn/index.m3u8
-- **NM Media Channel HD (1080p)** — New Channels — IN — https://live.skystream.in/live/newmedia2924/index.m3u8
+- **Zee Telugu HD (576p)** — New Channels — IN — https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8
 - **Green TV (1080p)** — New Channels — BD — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
+- **FashionTV (India) (576p)** — New Channels — IN — http://163.61.226.31:9981/stream/channelid/943090988?profile=pass
 - **AMC (United States) (1080p) [Geo-blocked]** — New Channels — US — http://41.205.93.154/AMC/index.m3u8
 - **AMC Latin America (1080p)** — New Channels — US — http://15.204.246.24:8080/AMCHD/index.m3u8
 - **Az Cinema (1080p)** — New Channels — MX — http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
@@ -70,26 +70,25 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - **Summer of Movies** — New Channels — US — https://jmp2.uk/plu-6654adb1f99922000854388c.m3u8
 - **TVS Film Noir Network (720p)** — New Channels — US — https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
 - **Viasat Kino (Ukraine) Romania** — New Channels — UA — https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8
-- **4 Fun TV (288p) [Not 24/7]** — New Channels — PL — https://stream.4fun.tv:8888/hls/4f.m3u8
+- **wedotv Movies UK (1080p) [Geo-blocked]** — New Channels — CH — https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8
+- **Zee Cinema APAC (720p)** — New Channels — IN — https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8
 - **7 RadioVisione (720p)** — New Channels — IT — https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
-- **Andina RTV (720p)** — New Channels — PE — https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8
 
 ## Adult channels added directly to Adult
 
 
 ## Backup alternates
 
-- **Colors Bangla** — IN — http://103.16.24.4:8083/12.m3u8
-- **Zee Bangla** — IN — http://103.16.24.4:8083/10.m3u8
+- **DD Punjabi** — IN — https://fta.ektv.in/live/177/master.m3u8
+- **Q TV** — IN — https://fta.ektv.in/live/25/master.m3u8
 - **Boishakhi TV** — BD — https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
-- **DD Manipur** — IN — https://fta.ektv.in/live/671/master.m3u8
-- **DD Nagaland** — IN — https://fta.ektv.in/live/670/master.m3u8
-- **DD Tripura** — IN — https://fta.ektv.in/live/661/master.m3u8
 - **HBO Asia** — SG — http://103.148.210.190:8000/play/a0s8/index.m3u8
 - **8XM** — PK — https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 
 ## Country Migrations
 
+- **FashionTV Paris L'Original**: `Fashion TV` → `Review`
+- **FashionTV Paris L'Original**: `Fashion TV` → `Review`
 
 ## Existing discovery-queue entries removed
 
@@ -97,60 +96,53 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 ## Rejections
 
 - Indian News/Religious/Educational/Knowledge/Business/Finance/Farming is prohibited: 13
-- Indian news channel is prohibited: 296
-- Indian religious channel is prohibited: 130
+- Indian news channel is prohibited: 291
+- Indian religious channel is prohibited: 122
 - TV series is not a dedicated Movie/Music channel: 24
 - ambiguous Movie/Music classification: 1
 - country is unknown or ambiguous: 5
 - general entertainment is not a dedicated Movie/Music channel: 70
-- known Indian prohibited brand/category is prohibited: 20
+- known Indian prohibited brand/category is prohibited: 19
 - non-real/test channel: 1
-- only Movies/Music are eligible outside Bangladesh, India and Pakistan: 2201
-- permanently banned channel: 13
-- source category is not Movies or Music: 6535
+- only Movies/Music are eligible outside Bangladesh, India and Pakistan: 2206
+- permanently banned channel: 11
+- source category is not Movies or Music: 6548
 - test/VOD/non-TV name: 301
-- unsafe or tokenized URL: 193
+- unsafe or tokenized URL: 196
 
 ## Stream verification
 
-- Run timestamp: 2026-12-01T05:53:19+06:00
+- Run timestamp: 2026-12-01T07:27:13+06:00
 - Mode: international
-- New entries and discovery queues probed: 135
-- Verified live media responses: 70
-- Verified new primary channels retained in New Channels: 41
+- New entries and discovery queues probed: 129
+- Verified live media responses: 74
+- Verified new primary channels retained in New Channels: 45
 - Verified alternate streams retained in New Backups: 29
-- Inconclusive candidates retained for manual review: 8
+- Inconclusive candidates retained for manual review: 4
 - Unverified backup streams moved to Review: 0
-- Definitively dead new candidates removed: 57
+- Definitively dead new candidates removed: 51
 - Duplicate newly discovered stream entries removed: 0
 - Country-group rows consolidated after stream probing: 0
 - Logo references localized to authentic repository assets: 0
-- Candidates retained without authentic local logos (no placeholder used): 1
+- Candidates retained without authentic local logos (no placeholder used): 2
 
 ### Stream probe details
-- Kept 4 Fun TV (288p) [Not 24/7] in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered 7 RadioVisione (720p) from New Channels — HTTP 404.
 - Removed newly discovered AMC (United States) (1080p) [Geo-blocked] from New Channels — HTTP 404.
 - Removed newly discovered AMC Latin America (1080p) from New Channels — HTTP 404.
-- Removed newly discovered Andina RTV (720p) from New Channels — HTTP 404.
 - Removed newly discovered Az Cinema (1080p) from New Channels — HTTP 404.
-- Retained BRIDGE RNB [ ] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
-- Retained BRIDGE Soul [ ] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
-- Retained BRIDGE Symphony [ ] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
-- Retained BRIDGE Vostok [ ] in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
-- Retained CCTV Kunnamkulam in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: URLError).
+- Removed newly discovered CCTV Kunnamkulam from New Channels — HTTP 404.
+- Retained FashionTV (India) (576p) in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: RemoteDisconnected).
 - Removed newly discovered Film & Arts (1080p) from New Channels — HTTP 404.
 - Removed newly discovered FilmUA Live from New Channels — HTTP 404.
 - Removed newly discovered Green TV (1080p) from New Channels — HTTP 404.
 - Removed newly discovered HarPal Geo (360p) from New Channels — HTTP 404.
 - Removed newly discovered HomePlus from New Channels — HTTP 404.
 - Removed newly discovered ICC plus (1080p) from New Channels — HTTP 404.
-- Removed newly discovered Kasargod Vision (576p) from New Channels — HTTP 404.
 - Retained Kinopremyera in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: URLError).
 - Removed newly discovered More TV Sci-fi from New Channels — HTTP 404.
 - Removed newly discovered Mosfilm Gold Collection (576p) from New Channels — HTTP 404.
 - Retained Nashe Lubimoe Kino in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: URLError).
-- Removed newly discovered NM Media Channel HD (1080p) from New Channels — HTTP 404.
 - Removed newly discovered Patriot (720p) from New Channels — HTTP 404.
 - Removed newly discovered Pluto TV Ferne Galaxien from New Channels — HTTP 404.
 - Removed newly discovered Pluto TV Film Ancora Piu Romantici from New Channels — HTTP 404.
@@ -186,15 +178,12 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - Removed newly discovered Summer of Movies from New Channels — HTTP 404.
 - Removed newly discovered TVS Film Noir Network (720p) from New Channels — HTTP success returned an HTML/error page, not a TV stream.
 - Removed newly discovered Viasat Kino (Ukraine) Romania from New Channels — HTTP success returned an HTML/error page, not a TV stream.
+- Kept wedotv Movies UK (1080p) [Geo-blocked] in New Channels without tvg-logo — no authentic local repository asset was available.
+- Kept Zee Cinema APAC (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered 8XM from New Backups — HTTP 404.
 - Removed newly discovered Boishakhi TV from New Backups — HTTP 404.
-- Removed newly discovered Colors Bangla from New Backups — HTTP 404.
-- Removed newly discovered DD Manipur from New Backups — HTTP 404.
-- Removed newly discovered DD Nagaland from New Backups — HTTP 404.
-- Removed newly discovered DD Tripura from New Backups — HTTP 404.
+- Removed newly discovered DD Punjabi from New Backups — HTTP 404.
 - Removed newly discovered HBO Asia from New Backups — HTTP 404.
-- Removed newly discovered Zee Bangla from New Backups — HTTP 404.
-- Promoted orphan AlternaTV [ ] from New Backups to New Channels — no primary identity existed in an active group.
 - Promoted orphan Cinema (Russia) from New Backups to New Channels — no primary identity existed in an active group.
 - Promoted orphan Epic Bharat Digital from New Backups to New Channels — no primary identity existed in an active group.
 - Promoted orphan Epic TV Digital from New Backups to New Channels — no primary identity existed in an active group.
@@ -206,13 +195,13 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 
 ## Final validation
 
-- Run timestamp: 2026-12-01T05:53:20+06:00
+- Run timestamp: 2026-12-01T07:27:14+06:00
 - Validation status: PASS
-- M3U entries parsed: 3383
+- M3U entries parsed: 3384
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - Review/New Channels/New Backups/Backup ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 1
+- Discovery entries missing a logo (left blank rather than using a placeholder): 2
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
