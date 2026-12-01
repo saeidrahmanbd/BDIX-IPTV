@@ -1,21 +1,21 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-01T05:50:33+00:00**
+Generated: **2026-12-01T05:52:43+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **80237ba1168c01c2910fe214e863e32a8dda4d64dd8f76e8c255a5e1c4c91a83**
-- International-Playlist.m3u SHA-256: **28cec9f614ca234d43f14b898e4f9addbc4bebafd6b5cd48412bed9fde83310d**
+- IPTV-Playlist.m3u SHA-256: **95221ff970e30f1a381653cc0ba8fc4ba52e940e30a487d936c5d366b8a4ca3f**
+- International-Playlist.m3u SHA-256: **afdc91963da1780d4cc1292e033596b46abec4262de218be07b51979fb941d22**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
-- Raster/SVG assets with short side under 64 px: **156**
+- Raster/SVG assets with short side under 64 px: **157**
 - Exact-byte duplicate asset clusters: **778**
 - Playlist references whose asset stem differs from the normalized channel name: **2086**
 - Unreferenced image assets immediately inside logos/: **977** (not deleted; other tooling or playlists may use them)
@@ -75,6 +75,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | cine-romantico-720p.png | 200×53 | yes |
 | cinemaworld-720p.png | 428×60 | no |
 | cinemaworld-vietnam-63a787bdacac567262e7.png | 428×60 | no |
+| comedy-tadka-4e70c883d7eefbe854f0.png | 314×41 | yes |
 | discover-pakistan.png | 130×38 | yes |
 | documentary-plus-626a61d20e.png | 512×47 | no |
 | documentary-usa.png | 512×47 | yes |
