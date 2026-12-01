@@ -1,15 +1,11 @@
 #!/usr/bin/env python3
 """Discover Bangladesh/India/Pakistan candidates into manual-review queues.
 
-The source feed is a fallback when channel-country metadata is absent. Explicit
-country IDs/codes must identify Bangladesh or India; a recognized .in ID also
-activates the Indian discovery exclusions even when listed in the BD feed.
-Definite policy/URL exclusions and duplicate streams prevent queueing.
-
-Bangladesh channels of all genres are eligible. Indian News, Kids, Education,
-Business/Finance and all Religious channels are excluded from this IPTV playlist
-discovery policy. Indian Sports and Documentary/Knowledge/Wildlife channels are allowed.
-International retains its separate policy.
+Bangladesh channels of all genres are eligible. Indian and Pakistani candidates
+must be positively identified as Movies, Music or Entertainment. Other genres,
+including News, Kids, Sports, Religious, Education, Business and Documentary,
+are excluded. International discovery has a separate worldwide Movies/Music-only
+policy. Existing primary playlist rows are not removed by discovery exclusions.
 """
 # Owner-authorized policy-alignment retry marker (2026-11-19).
 # [manual-new-channel-discovery] Fresh daily discovery trigger for 2026-11-20.
