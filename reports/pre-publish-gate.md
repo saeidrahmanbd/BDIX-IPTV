@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-01T11:34:12+00:00**
-Source playlist SHA-256: **4512da31d50950cef0d9405b994bcf74d9a56e1fef54f8939fc0573fa0bd4f45**
+Generated: **2026-12-01T12:26:05+00:00**
+Source playlist SHA-256: **713e1f1f04105f336386f6c495ad1ca0438633d581a4ba182d5b0b26c2a85c18**
 
 Status: **PASS**
 
-- Current entries: **1612**
+- Current entries: **1618**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -22,7 +22,7 @@ Status: **PASS**
 - Permanently banned channel entries across all IPTV groups: **0**
 - Primary entries missing channel numbers: **0**
 - Primary channel-number sequence issues (non-blocking; existing row order is protected): **191**
-- Numbered review entries: **507**
+- Numbered review entries: **513**
 - Same-ID metadata name conflicts: **1**
 - Orphan Backup entries: **3**
 - Active rows with incomplete required metadata: **32**
@@ -59,7 +59,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 - orphan Backup entries awaiting owner review: 3
 - active entries with incomplete identity/country/logo metadata: 32
-- Backup/Review/discovery entries still numbered: 507
+- Backup/Review/discovery entries still numbered: 513
 - same-ID metadata name conflicts: 1
 - missing logos: 7
 

@@ -1,11 +1,11 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-01T11:35:01+00:00**
-IPTV-Playlist.m3u SHA-256: **4512da31d50950cef0d9405b994bcf74d9a56e1fef54f8939fc0573fa0bd4f45**
+Generated: **2026-12-01T12:27:15+00:00**
+IPTV-Playlist.m3u SHA-256: **713e1f1f04105f336386f6c495ad1ca0438633d581a4ba182d5b0b26c2a85c18**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
-- Flagged streams: **349**
+- Flagged streams: **350**
 
 | Channel | Group | Reason | Sanitized URL |
 |---|---|---|---|
@@ -201,6 +201,7 @@ These streams are not automatically removed. URL credentials, user information a
 | B4U Music | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/157/master.m3u8` |
 | B4U Music | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/415/master.m3u8` |
 | B4U Music | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/157/master.m3u8` |
+| B4U Music | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/157/157_0.m3u8` |
 | Bahrain Quran | Backup | credential-bearing route pattern (values redacted) | `https://5c7b683162943.streamlock.net:443/live/ngrp:bahrainquran_all/chunklist_w1461721754_b978000.m3u8` |
 | Balle Balle | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/987/master.m3u8` |
 | Balle Balle | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/365/master.m3u8` |

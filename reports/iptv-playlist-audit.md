@@ -1,15 +1,15 @@
 # IPTV Playlist Audit
-Generated: **2026-12-01T11:34:11.387336+00:00**
-Source playlist SHA-256: **4512da31d50950cef0d9405b994bcf74d9a56e1fef54f8939fc0573fa0bd4f45**
+Generated: **2026-12-01T12:26:04.203015+00:00**
+Source playlist SHA-256: **713e1f1f04105f336386f6c495ad1ca0438633d581a4ba182d5b0b26c2a85c18**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1612**
+- Playlist entries: **1618**
 - Unique channel IDs: **1077**
-- IDs with multiple streams: **279**
+- IDs with multiple streams: **281**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **1**
@@ -21,7 +21,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Logo exceptions requiring repair: **9**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1612**
+- Logo references checked: **1618**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **12**
 - Primary channel-number collisions: **0**
@@ -200,7 +200,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - B4U Movies — Backup — https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8
 - B4U Movies — Backup — https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8
 - B4U Movies — Backup — https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8
-### b4umusic.in@india (7 streams)
+### b4umusic.in@india (8 streams)
 - B4U Music — Indian Music — https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8
 - B4U Music — Backup — http://103.175.73.12:8080/live/157/master.m3u8
 - B4U Music — Backup — https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8
@@ -208,6 +208,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - B4U Music — Backup — https://fta.ektv.in/live/157/master.m3u8
 - B4U Music — Backup — https://mumt04.tangotv.in/m18aqlK4B4UMUSIC/index.m3u8
 - B4U Music — Backup — https://drk6xq0vhn.gpcdn.net/hls/b4u_music.m3u8
+- B4U Music — Backup — http://103.175.73.12:8080/live/157/157_0.m3u8
 ### bahrainquran.bh@sd (2 streams)
 - Bahrain Quran — Religious — https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
 - Bahrain Quran — Backup — https://5c7b683162943.streamlock.net:443/live/ngrp:bahrainquran_all/chunklist_w1461721754_b978000.m3u8
@@ -664,9 +665,10 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Jago News 24 — Backup — https://app.ncare.live/live-orgin/jagonews24.stream/live-orgin/jagonews24.stream/chunks.m3u8
 - Jago News 24 — Backup — https://iptvlive.ahmed-bd-org.workers.dev/jago-news-24-1/index.m3u8
 - Jago News 24 — Backup — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/jagonews24.stream/playlist.m3u8
-### jalshamovies.in@sd (2 streams)
+### jalshamovies.in@sd (3 streams)
 - Jalsha Movies — Indian Bangla — https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
 - Jalsha Movies — Backup — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/65.m3u8
+- Jalsha Movies — Backup — https://box.bbaria.net:8083/Jalsha_Movie/index.m3u8
 ### jalwatv.pk@sd (2 streams)
 - Jalwa TV — Pakistani — https://cdn4.mjunoon.tv:8087/streamtest/135M/chunks.m3u8
 - Jalwa TV — Backup — https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8
@@ -723,6 +725,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### mahamovie.in@sd (2 streams)
 - Maha Movie — Indian Movies — https://cdn.pishow.tv/ott/live/10007/master.m3u8
 - Maha Movie — Backup — https://fta.ektv.in/live/48/48_0.m3u8
+### makkahtv.sa (2 streams)
+- Makkah TV — Religious — https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
+- Makkah TV — Backup — https://media2.streambrothers.com:1936/8122/8122/chunklist_w1247854077.m3u8
 ### manoranjangrand.in (3 streams)
 - Manoranjan Grand — Indian Entertainment — https://mumt06.tangotv.in/qYyB8fXVMANORANJANGRAND/index.m3u8
 - Manoranjan Grand — Backup — https://cdn.pishow.tv/ott/live/1011/master.m3u8
@@ -843,9 +848,10 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### pasandtv.in@sd (2 streams)
 - Pasand TV — Indian Entertainment — https://d1msejlow1t3l4.cloudfront.net/fta/pasand/playlist.m3u8
 - Pasand TV — Backup — https://mumt01.tangotv.in/O5aw8Zn3PASANDTV/index.m3u8
-### peacetvbangla.ae (2 streams)
+### peacetvbangla.ae (3 streams)
 - Peace TV Bangla — Religious — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/index.m3u8
 - Peace TV Bangla — Backup — https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
+- Peace TV Bangla — Backup — https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v2a1/mono.m3u8
 ### peacetvenglish.ae (2 streams)
 - Peace TV English — Religious — https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
 - Peace TV English — Backup — http://dzkyvlfyge.erbvr.com/PeaceTvEnglish/tracks-v3a1/mono.m3u8
@@ -1009,6 +1015,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### shansontv.ru (2 streams)
 - Shanson TV — International — https://streaming.thestream.cyou/live/7009.m3u8
 - Shanson TV — Backup — http://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
+### sharjahradioquran.ae (2 streams)
+- Sharjah Radio Quran — Religious — https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
+- Sharjah Radio Quran — Backup — http://66.45.232.131:9994/;stream.mp3
 ### shemaroojosh.in@sd (3 streams)
 - Shemaroo Josh — Indian Movies — https://cdn.pishow.tv/ott/live/337/master.m3u8
 - Shemaroo Josh — Backup — https://fta.ektv.in/live/21/master.m3u8
@@ -1168,11 +1177,12 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### zeeanmol.in (2 streams)
 - Zee Anmol — Indian Entertainment — https://drk6xq0vhn.gpcdn.net/hls/zee_anmol_h8tq4lm2rv6wz1p.m3u8
 - Zee Anmol — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/203.ts
-### zeebangla.in@hd (4 streams)
+### zeebangla.in@hd (5 streams)
 - Zee Bangla — Indian Bangla — https://tvsen6.aynaott.com/ZeeBangla/index.m3u8
 - Zee Bangla — Backup — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/59.m3u8
 - Zee Bangla — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/98881.ts
 - Zee Bangla — Backup — https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
+- Zee Bangla — Backup — https://raw.githubusercontent.com/ahan443/vibe-tv/refs/heads/main/ZeeBanglaHD.m3u8
 ### zeetv.in@sd (3 streams)
 - Zee TV — Indian Entertainment — https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
 - Zee TV — Backup — http://41.205.93.154/ZEE-TV/index.m3u8
@@ -1339,7 +1349,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1603**
+- Healthy/local references: **1609**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair

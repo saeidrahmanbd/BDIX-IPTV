@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T11:35:01+00:00",
+  "generated": "2026-12-01T12:27:15+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -1336,9 +1336,9 @@
         "Backup",
         "Indian Music"
       ],
-      "streams": 7,
+      "streams": 8,
       "primary": 1,
-      "backup": 6
+      "backup": 7
     },
     "babysharktv": {
       "names": [
@@ -7566,9 +7566,9 @@
         "Backup",
         "Indian Bangla"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "jalwatv": {
       "names": [
@@ -8337,11 +8337,12 @@
         "makkahtv.sa"
       ],
       "groups": [
+        "Backup",
         "Religious"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "malabarchannellive": {
       "names": [
@@ -10229,9 +10230,9 @@
         "Backup",
         "Religious"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "peacetvenglish": {
       "names": [
@@ -11746,11 +11747,12 @@
         "sharjahradioquran.ae"
       ],
       "groups": [
+        "Backup",
         "Religious"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "shemaroofilmigaane": {
       "names": [
@@ -14845,9 +14847,9 @@
         "Indian Bangla",
         "Review"
       ],
-      "streams": 5,
+      "streams": 6,
       "primary": 2,
-      "backup": 3
+      "backup": 4
     },
     "zeecinema": {
       "names": [
