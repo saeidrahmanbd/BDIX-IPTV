@@ -633,11 +633,11 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         attrs = {"group-title": "Religious", "tvg-country": "IN", "tvg-id": "PeaceTV.in"}
         self.assertNotEqual(intl_validator.genre_group_policy_error(attrs, "Peace TV", "Religious"), "")
 
-    def test_country_group_policy_still_requires_movie_music_but_genres_are_independent(self):
+    def test_international_validator_requires_movie_music_for_every_country(self):
         missing = {"group-title": "Pakistani", "tvg-country": "PK", "tvg-id": "HumTV.pk"}
         conflicting = {"group-title": "United States", "tvg-country": "US", "tvg-id": "CinemaWorld.us", "tvg-content": "Music"}
         non_movie_music = {"group-title": "United Kingdom", "tvg-country": "GB", "tvg-id": "WorldNews.uk", "tvg-content": "Movies"}
-        self.assertEqual(intl_validator.foreign_movie_music_error(missing, "Hum TV", "PK"), "")
+        self.assertNotEqual(intl_validator.foreign_movie_music_error(missing, "Hum TV", "PK"), "")
         self.assertNotEqual(intl_validator.foreign_movie_music_error(conflicting, "Cinema World", "US"), "")
         self.assertNotEqual(intl_validator.foreign_movie_music_error(non_movie_music, "World News", "GB"), "")
         self.assertEqual(reorg.classify({"tvg-country": "PK"}, "Pakistan News", "International", "PK")[0], "Pakistani")
