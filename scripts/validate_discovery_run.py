@@ -715,6 +715,9 @@ def final_mode(playlist, report, baseline, mode):
     queue_names = {"new channels", "new backup", "new backups"}
     candidates = [e for e in entries if e["group"].casefold() in queue_names or stream_url_key(e["url"]) not in baseline_urls]
     errors = []
+    protected_guard_outcome = os.environ.get("PROTECTED_GUARD_OUTCOME", "success").casefold()
+    if protected_guard_outcome != "success":
+        errors.append(f"protected stream guard result: {protected_guard_outcome}")
     wrong_queue = [
         e["name"] for e in candidates
         if e["group"].casefold() not in queue_names
