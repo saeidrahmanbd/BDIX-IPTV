@@ -183,6 +183,39 @@ FORCED_LANGUAGE_OVERRIDES = {
     "fightbox.nl@hd": ("eng",),
     "tjiltv.na@sd": ("eng", "afr"),
     "custom.keytvflorida": ("eng",),
+    # Additional exact-feed language metadata from official broadcaster and channel records.
+    "cinemaxeast": ("eng", "spa"),
+    "cinevault80s.us": ("eng",),
+    "comedytv.us@sd": ("eng",),
+    "drybarcomedyplus.us@sd": ("eng",),
+    "019de785-3bbb-7b94-89d6-5aaa3a3706aa": ("eng",),
+    "greatentertainmenttelevision.us": ("eng",),
+    "019de785-3bd7-7f2e-bd91-7b0fca28970f": ("eng",),
+    "positivtv.intl": ("eng",),
+    "claromusicatv.co@sd": ("spa",),
+    "antenaplayevents.ro@sd": ("ron", "eng"),
+    "as3sporttv.ve@sd": ("spa",),
+    "m-sports": ("spa",),
+    "beinsports7": ("ara",),
+    "beksportswest.us": ("eng",),
+    "bicolorpluspremium.pe@sd": ("spa",),
+    "cdndeportes.do@sd": ("spa",),
+    "clarosports.mx@sd": ("spa",),
+    "fox.501.uk": ("eng",),
+    "arenasport1.sk@sd": ("slk",),
+    "arenasport2.sk@sd": ("slk",),
+    "lacrossetv.us@sd": ("eng",),
+    "onsports.vn@hd": ("vie",),
+    "onsportsplus.vn@sd": ("vie",),
+    "rightnowtv.us@sd": ("eng",),
+    "custom.setantasports1": ("eng", "rus", "kaz"),
+    "custom.setantasports2": ("eng", "rus", "kaz"),
+    "custom.setantasportqazaqstan": ("kaz", "rus"),
+    "skyracing2.racing": ("eng",),
+    "skysports1.nz": ("eng",),
+    "sportextra.ro@hd": ("ron",),
+    "tna wrestling channel": ("eng",),
+    "almahditv.us": ("fas",),
 }
 FORCED_COUNTRY_OVERRIDES = {
     # Exact channel origin/market identities verified from broadcaster or platform records.
@@ -209,6 +242,8 @@ FORCED_COUNTRY_OVERRIDES = {
     "nostvbonaire2.bq": "BQ",
     "custom.keytvflorida": "US",
     "mnplus.mn": "MN",
+    # Exact broadcaster-origin correction: Al-Mahdi TV is US-based.
+    "almahditv.us": "US",
 }
 GROUP_DEFAULTS = {
     # Country-specific curated groups are reliable fallback evidence.
