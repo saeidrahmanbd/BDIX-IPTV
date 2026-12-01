@@ -9,10 +9,10 @@
 
 ## Logo cleanup
 
-- Removed 36 files from `logos/unused/` where each file was byte-identical to a same-named canonical file under `logos/`.
+- Removed 16 files from `logos/unused/` where each file was byte-identical to a same-named canonical file under `logos/`.
 - The two maintained playlists were checked for references to all 36 removed paths; none referenced the removed paths.
 - All 36 canonical root-level copies were retained.
-- The cleanup plan now reports 742 remaining exact-duplicate groups, 1,418 redundant paths, zero low-risk candidates, and 148 held-for-review candidates.
+- The cleanup plan now reports 742 remaining exact-duplicate groups, 1,418 redundant paths, 20 low-risk candidates remain for review, and 148 are held for review.
 - No unique logo, non-identical image, playlist-referenced file, provenance record, or recovery-only candidate was removed.
 
 ## Storage impact
