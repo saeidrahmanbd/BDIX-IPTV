@@ -755,9 +755,9 @@ def main() -> int:
             return current_lines
         category_order = [
             "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
-            "Indian Entertainment", "Pakistani", "International",
-            "Documentary & Wildlife", "Kids", "Religious", "Sports",
-            "Review", "New Channels", "New Backups", "Backup",
+            "Indian Entertainment", "Pakistani", "Sports", "International",
+            "Documentaries", "Kids", "Religious", "Backup",
+            "New Channels", "New Backups", "Review",
         ]
         rank = {value: index for index, value in enumerate(category_order)}
         matching = [
@@ -807,7 +807,7 @@ def main() -> int:
         raise SystemExit("Playlist Studio registry has no Backup category; refusing discovery write.")
     for queue in ("New Channels", "New Backups"):
         if queue not in registry:
-            registry.insert(registry.index("Backup"), queue)
+            registry.insert(registry.index("Review"), queue)
     lines[registry_index] = "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry, ensure_ascii=False)
     PLAYLIST.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
 
