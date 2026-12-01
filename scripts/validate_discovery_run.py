@@ -792,10 +792,12 @@ def final_mode(playlist, report, baseline, mode):
     expected_present_order = [group for group in category_registry if group in present_groups]
 
     if mode == "international":
-        # International has its own permanent 61-category contract. It must
+        # International has its own permanent category contract. It must
         # never be checked against IPTV's separate four-queue suffix.
+        required = ["International permanent group order"]
         try:
             baseline_order = international_group_order.load_order()
+            required = baseline_order[-4:]
             if category_registry[:len(baseline_order)] == baseline_order:
                 international_group_order.validate_order(category_registry, groups)
                 ordering_ok = True
