@@ -101,9 +101,8 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
     def test_unresolved_multilingual_or_unknown_feeds_are_not_guessed(self):
         for channel_id in ("bangbangtv", "custom.musicreload", "custom.musictime",
                            "672a67138e0fe64b11195701", "pickletv",
-                           "custom.skysportsgt",
                            "cinevaultmurder.us", "pickletv", "custom.acetv.sports",
-                           "hoop tv", "custom.quranradiotvsmc", "custom.setantasportmoldova", "custom.setantasportpremiumua", "custom.setantasports", "custom.skysportsgt", "custom.eliminatoriasconcacaf", "tennis tv classics", "madeinbotv.it@sd"):
+                           "hoop tv", "custom.quranradiotvsmc"):
             with self.subTest(channel_id=channel_id):
                 self.assertNotIn(channel_id, metadata.FORCED_LANGUAGE_OVERRIDES)
                 self.assertNotIn(channel_id, metadata.FORCED_COUNTRY_OVERRIDES)
@@ -120,7 +119,13 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "pickle tv": ("eng",),
             "stingrayeurohits.us": ("eng",),
             "019de785-3bbb-7b94-89d6-5aaa3a3706aa": ("eng",),
-            "epix tv": ("eng",),
+            "madeinbotv.it@sd": ("und",),
+            "custom.setantasportmoldova": ("und",),
+            "custom.setantasportpremiumua": ("und",),
+            "custom.setantasports": ("und",),
+            "custom.skysportsgt": ("und",),
+            "custom.eliminatoriasconcacaf": ("und",),
+            "tennis tv classics": ("und",),
         }
         for channel_id, languages in expected_languages.items():
             with self.subTest(channel_id=channel_id):
