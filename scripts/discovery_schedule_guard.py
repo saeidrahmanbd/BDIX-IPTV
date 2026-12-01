@@ -273,9 +273,14 @@ def watchdog_run_blocks_retry(
 def first_run_id(runs: list[dict[str, Any]], client=None, workflow_file: str = "new-channel-discovery.yml") -> int | None:
     """Return the earliest active or genuinely successful discovery run."""
     owner_check = watchdog_run_blocks_retry if workflow_file == "epg-refresh.yml" else run_blocks_retry
+    # For EPG, the newest publication is the best candidate to own today's
+    # obligation: older same-day publications commonly become stale after later
+    # playlist writers. Check newest-first so a current publication short-circuits
+    # historical stale runs instead of flooding logs and job-history API calls.
     ordered = sorted(
         runs,
         key=lambda run: (parse_github_timestamp(run["created_at"]), int(run["id"])),
+        reverse=workflow_file == "epg-refresh.yml",
     )
     # Stop at the first real owner. Completed no-op runs are skipped, but
     # successful writer runs and active runs short-circuit further job lookups.
