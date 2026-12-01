@@ -163,6 +163,10 @@ _Last generated: **{now}**_
 
 Source playlist SHA-256: **{source_sha}**
 
+## Playlist Definitions
+- **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
+- **International-Playlist.m3u — International Playlist:** primarily a worldwide collection of channels from countries across the world, subject to its separate country- and genre-specific eligibility rules.
+
 | Metric | Current |
 |---|---:|
 | Streams | **{len(e)}** |
@@ -259,6 +263,10 @@ Source playlist SHA-256: **{source_sha}**
 | Persistent health failures | **{health_persist_value}** |
 | Audit findings (review warnings included) | **{issues_value}** |
 | Pre-publish gate | **{gate_status}** |
+
+## Playlist Definitions
+- **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels; religious, kids and documentary channels are complementary.
+- **International-Playlist.m3u — International Playlist:** a worldwide collection of channels from countries across the world, governed by its separate eligibility rules.
 
 ## Audit metric scope
 - Audit findings combine blocking defects with non-blocking review warnings, including preserved row-order/category-order and channel-number sequence observations.
