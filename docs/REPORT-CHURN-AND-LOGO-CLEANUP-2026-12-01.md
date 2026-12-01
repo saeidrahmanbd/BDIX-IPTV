@@ -33,7 +33,7 @@ The PR's report/maintenance-history changes are not the source of the current br
 - Discovery report-order and protected-queue tests: assumptions about queue handling and preservation differ from current implementation.
 - The dedicated International regression job has one failure in `test_existing_international_rows_are_revalidated_and_promoted_at_five`, where the fixture expects a generic channel to be promoted despite the current Movies/Music-only eligibility rule.
 
-The Test Suite reported **23 failures, 1,265 passes and 612 passing subtests**. The International regression job reported **1 failure**. Website SEO validation passed. These policy failures need a separate policy/test reconciliation; they should not be “fixed” by changing either playlist's permanent group order or relaxing channel restrictions as part of logo cleanup.
+The Test Suite reported **23 failures, 1,265 passes and 612 passing subtests**. The separate International regression job reported **1 failure**. The Automation V2 Legacy Regression Audit also failed on legacy discovery-workflow assertions, including an expected workflow-step label that no longer matches the current workflow. The two new PR-specific regression tests (`test_unchanged_manifest_preserves_timestamp_and_file_bytes` and `test_identical_metrics_ignore_observation_timestamp`) both passed in the legacy job. Website SEO validation passed. These policy/workflow expectation failures need a separate reconciliation; they should not be “fixed” by changing either playlist's permanent group order or relaxing channel restrictions as part of logo cleanup.
 
 ## Rollout
 
