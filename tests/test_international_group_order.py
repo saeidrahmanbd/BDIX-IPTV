@@ -34,7 +34,7 @@ class InternationalGroupOrderTests(unittest.TestCase):
         present = [baseline[0], baseline[3], "Newly Approved Country"]
         self.assertTrue(policy.validate_order(registry, present))
 
-    def test_retired_not_playing_title_is_absent_from_international_playlist(self):
+    def test_not_playing_entries_remain_in_the_international_playlist_contract(self):
         playlist = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8")
         registry_line = next(
             line for line in playlist.splitlines()
@@ -42,8 +42,8 @@ class InternationalGroupOrderTests(unittest.TestCase):
         )
         registry = json.loads(registry_line.split(":", 1)[1])
         self.assertIn("Review", registry)
-        self.assertNotIn("Not Playing", registry)
-        self.assertNotIn('group-title="Not Playing"', playlist)
+        self.assertIn("Not Playing", registry)
+        self.assertIn('group-title="Not Playing"', playlist)
 
     def test_candidate_transition_preserves_registry_and_row_order(self):
         baseline = policy.load_order()
