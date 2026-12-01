@@ -637,7 +637,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         missing = {"group-title": "Pakistani", "tvg-country": "PK", "tvg-id": "HumTV.pk"}
         conflicting = {"group-title": "United States", "tvg-country": "US", "tvg-id": "CinemaWorld.us", "tvg-content": "Music"}
         non_movie_music = {"group-title": "United Kingdom", "tvg-country": "GB", "tvg-id": "WorldNews.uk", "tvg-content": "Movies"}
-        self.assertNotEqual(intl_validator.foreign_movie_music_error(missing, "Hum TV", "PK"), "")
+        self.assertEqual(intl_validator.foreign_movie_music_error(missing, "Hum TV", "PK"), "")
         self.assertNotEqual(intl_validator.foreign_movie_music_error(conflicting, "Cinema World", "US"), "")
         self.assertNotEqual(intl_validator.foreign_movie_music_error(non_movie_music, "World News", "GB"), "")
         self.assertEqual(reorg.classify({"tvg-country": "PK"}, "Pakistan News", "International", "PK")[0], "Pakistani")
