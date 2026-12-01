@@ -14,6 +14,17 @@ import repair_international_playlist as legacy_repair
 
 
 class InternationalDiscoveryPolicyTests(unittest.TestCase):
+    def test_discovery_registry_uses_permanent_international_order_and_only_appends(self):
+        baseline = reorg.group_order_policy.load_order()
+        actual = discovery.category_registry(
+            {"Argentina", "International", "Review", "Backup", "Newly Approved Country"}
+        )
+        self.assertEqual(actual[:len(baseline)], baseline)
+        self.assertEqual(actual[len(baseline):], ["Newly Approved Country"])
+
+    def test_turkiye_country_name_matches_permanent_group_title(self):
+        self.assertEqual(discovery.country_group("TR"), "Türkiye")
+
     def test_report_states_worldwide_movies_music_only_discovery_policy(self):
         summary = discovery.INTERNATIONAL_DISCOVERY_POLICY_SUMMARY
         self.assertIn("any verified country", summary)
