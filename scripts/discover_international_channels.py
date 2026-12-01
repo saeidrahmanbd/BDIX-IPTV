@@ -115,48 +115,71 @@ def is_verified_aruba_vip_music(a, code):
  return tvg_id == "custom.vip-tv-aw-music" and channel_id in {"", "custom.vip-tv-aw-music"}
 
 def policy(a,name,allow_legacy_group=False):
-  """Classify only dedicated Movies/Music channels, regardless of country."""
-  code=country_code(a)
-  group_text=(a.get("group-title") or "").strip().casefold()
-  group_parts=[norm(part) for part in re.split(r"[;,|/]+",group_text) if part.strip()]
-  text=f"{name} {a.get('tvg-name','')} {a.get('tvg-id','')} {a.get('channel-id','')} {a.get('tvg-content','')}"
-  if BAD_NAME_RE.search(name):
-   return None,"test/VOD/non-TV name",code
-  name_key=norm(name)
-  if not name or name_key in {"","na","unknown","test","demo","sample","placeholder","newchannel","unnamed","noname","notavailable","channel","tv"}:
-   return None,"non-real/test channel",code
-  if is_adult_channel(a,name):
-   return None,"Adult content is outside the Movies/Music-only policy",code
-  if NEWS_NAME_RE.search(text) or NEWS_BRAND_RE.search(text) or "news" in group_parts:
-   return None,"News is outside the Movies/Music-only policy",code
-  if RELIGIOUS_RE.search(text) or ISLAMIC_RE.search(text) or any(x in group_parts for x in {"religious","religion","faith","devotional"}):
-   return None,"Religious content is outside the Movies/Music-only policy",code
-  if KIDS_NAME_RE.search(text) or any(x in group_parts for x in {"kid","kids","children","childrens","child"}):
-   return None,"Kids content is outside the Movies/Music-only policy",code
-  if SPORTS_NAME_RE.search(text) or any(x in group_parts for x in {"sport","sports"}):
-   return None,"Sports content is outside the Movies/Music-only policy",code
-  if DOC_NAME_RE.search(text) or any(x in group_parts for x in {"documentary","documentaries","wildlife","nature"}):
-   return None,"Documentary/Wildlife is outside the Movies/Music-only policy",code
-  if FASHION_RE.search(text):
-   return None,"Fashion TV is outside the Movies/Music-only policy",code
-  if GENERAL_OUT_OF_SCOPE_RE.search(text) and not is_verified_aruba_vip_music(a,code):
-   return None,"general entertainment is not a dedicated Movies/Music channel",code
-  if SERIES_OUT_OF_SCOPE_RE.search(text):
-   return None,"TV series is not a dedicated Movies/Music channel",code
+ code=country_code(a)
+ group_text=(a.get("group-title") or "").strip().casefold()
+ group_parts=[norm(part) for part in re.split(r"[;,|/]+",group_text) if part.strip()]
+ text=f"{name} {a.get('tvg-name','')} {a.get('tvg-id','')} {a.get('channel-id','')}"
+ if BAD_NAME_RE.search(name): return None,"test/VOD/non-TV name",code
+ name_key=norm(name)
+ if not name or name_key in {"","na","unknown","test","demo","sample","placeholder","newchannel","unnamed","noname","notavailable","channel","tv"}:
+  return None,"non-real/test channel",code
+
+ # Genre classification is deliberately independent of discovery eligibility.
+ # This supports consistent placement of already-curated/imported channels.
+ if NEWS_NAME_RE.search(text) or NEWS_BRAND_RE.search(text) or "news" in group_parts:
+  return "News",None,code
+ if RELIGIOUS_RE.search(text) or ISLAMIC_RE.search(text) or any(x in group_parts for x in {"religious","religion","faith","devotional"}):
+  return "Religious",None,code
+ if KIDS_NAME_RE.search(text) or any(x in group_parts for x in {"kid","kids","children","childrens","child"}):
+  return "Kids",None,code
+ if SPORTS_NAME_RE.search(text) or any(x in group_parts for x in {"sport","sports"}):
+  return "Sports",None,code
+ if DOC_NAME_RE.search(text) or any(x in group_parts for x in {"documentary","documentaries","wildlife","nature"}):
+  return "Documentary & Wildlife",None,code
+
+ if code=="BD":
+  return "Bangladesh",None,code
+ if code=="PK":
+  return "Pakistani",None,code
+
+ if code=="IN":
+  indian_reason=bd_discovery.prohibited_channel(a,name,"IN",discovery=True)
+  if indian_reason: return None,indian_reason,code
   content_hint=norm(str(a.get("tvg-content","")))
   movie=any(part in MOVIE_CATEGORY_PARTS for part in group_parts) or bool(MOVIE_NAME_RE.search(text)) or content_hint in {"movie","movies","film","films"}
   music=any(part in MUSIC_CATEGORY_PARTS for part in group_parts) or bool(MUSIC_NAME_RE.search(text)) or content_hint in {"music","musics"}
-  if movie and music:
-   return None,"ambiguous Movie/Music classification",code
-  if not movie and not music:
-   return None,"channel is not clearly Movies or Music",code
-  if code=="BD":
-   return "Bangladesh",None,code
-  if code=="PK":
-   return "Pakistani",None,code
-  if code=="IN":
-   return ("Indian Movies" if movie else "Indian Music"),None,code
-  return ("International Movies" if movie else "International Music"),None,code
+  if movie and music: return None,"ambiguous Movie/Music classification",code
+  if movie: return "Indian Movies",None,code
+  if music: return "Indian Music",None,code
+  language=norm(str(a.get("tvg-language","")))
+  if any(part in {"bangla","bengali","indianbangla"} for part in group_parts) or language in {"bangla","bengali"}:
+   return "Indian Bangla",None,code
+  return "Indian Entertainment",None,code
+
+ if NEWS_NAME_RE.search(text) or NEWS_BRAND_RE.search(text) or "news" in group_parts:
+  return None,"news is outside the Movie/Music-only policy",code
+ if RELIGIOUS_RE.search(text) or ISLAMIC_RE.search(text) or any(x in group_parts for x in {"religious","religion","faith","devotional"}):
+  return None,"religious is outside the Movie/Music-only policy",code
+ if KIDS_NAME_RE.search(text) or any(x in group_parts for x in {"kid","kids","children","childrens","child"}):
+  return None,"kids is outside the Movie/Music-only policy",code
+ if SPORTS_NAME_RE.search(text) or any(x in group_parts for x in {"sport","sports"}):
+  return None,"sports is outside the Movie/Music-only policy",code
+ if DOC_NAME_RE.search(text) or any(x in group_parts for x in {"documentary","documentaries","wildlife","nature"}):
+  return None,"documentary/wildlife is outside the Movie/Music-only policy",code
+ if FASHION_RE.search(text): return None,"fashion is outside the Movie/Music-only policy",code
+ if GENERAL_OUT_OF_SCOPE_RE.search(text) and not is_verified_aruba_vip_music(a, code): return None,"general entertainment is not a dedicated Movie/Music channel",code
+ if SERIES_OUT_OF_SCOPE_RE.search(text): return None,"TV series is not a dedicated Movie/Music channel",code
+
+ source_category=bool(group_text) and norm(group_text) not in INTERNAL_QUEUE_GROUPS and not (allow_legacy_group and group_text=="international")
+ if source_category and any(part not in MOVIE_CATEGORY_PARTS and part not in MUSIC_CATEGORY_PARTS for part in group_parts):
+  return None,"source category is not Movies or Music",code
+ content_hint=norm(str(a.get("tvg-content","")))
+ movie=any(part in MOVIE_CATEGORY_PARTS for part in group_parts) or bool(MOVIE_NAME_RE.search(text)) or content_hint in {"movie","movies","film","films"}
+ music=any(part in MUSIC_CATEGORY_PARTS for part in group_parts) or bool(MUSIC_NAME_RE.search(text)) or content_hint in {"music","musics"}
+ if movie and music: return None,"ambiguous Movie/Music classification",code
+ if not movie and not music: return None,"channel is not clearly Movies or Music",code
+ if code=="PK": return "Pakistani",None,code
+ return ("International Movies" if movie else "International Music"),None,code
 
 def is_adult_channel(a,name):
  group=norm(str(a.get('group-title','')))
@@ -294,7 +317,7 @@ def queue_policy(a,name):
  genre=infer_genre(a,name)
  if base is None:
   return None,reason,code,genre
- if not genre:
+ if base != "Adult" and code not in {"BD","IN","PK"} and not genre:
   return None,"channel is not clearly Movies or Music",code,genre
  return base,None,code,genre
 def special_group(a,name):
