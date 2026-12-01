@@ -293,8 +293,9 @@ def backfill_text(text, by_id, by_name):
             additions.append(("tvg-language", language))
             if current_language_raw:
                 counts["language_fields_corrected"] += 1
-            else:
-                counts["language_fields_filled"] += 1
+        elif current_language and current_language_raw != current_language:
+            additions.append(("tvg-language", current_language))
+            counts["language_fields_corrected"] += 1
         elif not current_language_raw:
             # ISO 639-2 "und" means undetermined. Never guess a broadcast language.
             additions.append(("tvg-language", "und"))
