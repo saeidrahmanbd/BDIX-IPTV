@@ -82,3 +82,13 @@ The repository does not host TV channels or video content. Users are responsible
 - [Download Center](DOWNLOADS.md)
 - [GitHub repository](https://github.com/saeidrahmanbd/BDIX-IPTV)
 - [Report an issue](https://github.com/saeidrahmanbd/BDIX-IPTV/issues)
+
+
+## New-channel discovery eligibility — owner clarification, 1 December 2026
+
+These rules apply to newly discovered candidates and their manual-review queues. They do not authorize broad deletion or reclassification of existing curated playlist entries.
+
+- **IPTV-Playlist.m3u:** Bangladesh live TV channels of any genre are eligible. Indian and Pakistani candidates are eligible only when dedicated to Music, Movies or Entertainment. Reject Indian/Pakistani News, Sports, Kids, Religious, Education/Knowledge, Business/Finance, Farming/Agriculture, Documentary/Wildlife, lifestyle and other genres. Require verified country and positive genre evidence.
+- **International-Playlist.m3u:** only dedicated Movies and Music channels from any country are eligible, including Bangladesh, India and Pakistan. Reject Entertainment, News, Sports, Kids, Religious, Education/Knowledge, Business/Finance, Farming/Agriculture, Documentary/Wildlife, Fashion TV, Adult and all other non-Movie/non-Music genres. Require verified country and positive genre evidence.
+- Unknown or conflicting country/genre candidates must not enter automatic discovery queues. New channel identities go to New Channels; verified alternate streams go to New Backups. Neither queue is auto-promoted.
+- These discovery policies are independent of each playlist's permanent group-order contract. Preserve all existing playlist rows and their order during discovery.
