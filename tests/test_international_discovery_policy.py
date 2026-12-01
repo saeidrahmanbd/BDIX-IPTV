@@ -14,6 +14,34 @@ import repair_international_playlist as legacy_repair
 
 
 class InternationalDiscoveryPolicyTests(unittest.TestCase):
+    def test_report_states_worldwide_movies_music_only_discovery_policy(self):
+        summary = discovery.INTERNATIONAL_DISCOVERY_POLICY_SUMMARY
+        self.assertIn("any verified country", summary)
+        self.assertIn("no country-specific genre exemptions", summary)
+        self.assertNotIn("accept all genres", summary)
+
+    def test_bd_in_pk_do_not_receive_non_movie_music_discovery_exemptions(self):
+        cases = [
+            ("BD", "Bangladesh News", "BangladeshNews.bd"),
+            ("IN", "India News", "IndiaNews.in"),
+            ("PK", "Pakistan News", "PakistanNews.pk"),
+            ("BD", "Bangladesh General Entertainment", "BangladeshEntertainment.bd"),
+            ("IN", "India General Entertainment", "IndiaEntertainment.in"),
+            ("PK", "Pakistan General Entertainment", "PakistanEntertainment.pk"),
+        ]
+        for country, name, ident in cases:
+            with self.subTest(country=country, name=name):
+                attrs = {
+                    "tvg-country": country,
+                    "tvg-id": ident,
+                    "group-title": "News" if "News" in name else "Entertainment",
+                    "tvg-content": "News" if "News" in name else "Entertainment",
+                }
+                target, reason, verified = discovery.discovery_eligibility(attrs, name)
+                self.assertIsNone(target)
+                self.assertTrue(reason)
+                self.assertEqual(verified, country)
+
     def test_existing_primary_index_excludes_quarantined_review_but_counts_backup_and_queues(self):
         blocks = [
             ['#EXTINF:-1 tvg-name="Star Gold" group-title="Review",Star Gold', "https://example.org/star-gold-review.m3u8"],
