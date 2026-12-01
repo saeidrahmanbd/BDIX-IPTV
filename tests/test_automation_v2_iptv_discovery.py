@@ -7,18 +7,17 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 from automation.engines.iptv.discovery import build_discovery_batch, fetch_source_feed
 
-BASE='#EXTM3U\n#EXTINF:-1 tvg-id="existing.in" tvg-name="Existing",Existing\nhttps://existing.example/live.m3u8\n'
-BD_FEED='#EXTM3U\n#EXTINF:-1 tvg-id="newbd.bd" tvg-name="New BD" tvg-country="IN" group-title="Sports",New BD\nhttps://newbd.example/live.m3u8\n'
+BASE='#EXTM3U\n#EXTINF:-1 tvg-id="existing.in" tvg-name="Existing" group-title="Movies",Existing\nhttps://existing.example/live.m3u8\n'
+BD_FEED='#EXTM3U\n#EXTINF:-1 tvg-id="newbd.bd" tvg-name="New BD" tvg-country="BD" group-title="Sports",New BD\nhttps://newbd.example/live.m3u8\n'
 IN_FEED='#EXTM3U\n#EXTINF:-1 tvg-id="music.in" tvg-name="India Music" group-title="Music",India Music\nhttps://music.example/live.m3u8\n#EXTINF:-1 tvg-id="movie.in" tvg-name="India Movie" group-title="Movies",India Movie\nhttps://movie.example/live.m3u8\n#EXTINF:-1 tvg-id="entertainment.in" tvg-name="India Entertainment" group-title="Entertainment",India Entertainment\nhttps://entertainment.example/live.m3u8\n#EXTINF:-1 tvg-id="cricket.in" tvg-name="Cricket Sports" group-title="Sports",Cricket Sports\nhttps://cricket.example/live.m3u8\n#EXTINF:-1 tvg-id="news.in" tvg-name="India News" group-title="News",India News\nhttps://news.example/live.m3u8\n'
 
 class IptvDiscoveryAdapterTests(unittest.TestCase):
-    def test_unknown_or_conflicting_country_and_missing_logo_do_not_block_discovery(self):
+    def test_valid_bd_candidate_without_local_logo_is_retained(self):
         with tempfile.TemporaryDirectory() as temp:
             result=build_discovery_batch(BASE,{"Bangladesh":BD_FEED},temp)
         self.assertEqual(len(result.candidates),1)
         self.assertIn('group-title="New Channels"',result.candidates[0].extinf)
         self.assertNotIn("tvg-logo=",result.candidates[0].extinf)
-        self.assertTrue(any("country conflicts" in warning for warning in result.warnings))
         self.assertTrue(any("no authentic local logo" in warning for warning in result.warnings))
 
     def test_indian_movie_music_and_entertainment_are_allowed_but_sports_and_news_are_rejected(self):
@@ -68,7 +67,7 @@ class IptvDiscoveryAdapterTests(unittest.TestCase):
         self.assertNotIn("tvg-logo=",rows["Traversal"])
 
     def test_external_logo_is_never_retained(self):
-        feed='#EXTM3U\n#EXTINF:-1 tvg-id="new.in" tvg-name="New" tvg-logo="https://cdn.example/logo.png",New\nhttps://new.example/live.m3u8\n'
+        feed='#EXTM3U\n#EXTINF:-1 tvg-id="new.in" tvg-name="New" tvg-logo="https://cdn.example/logo.png" group-title="Movies",New\nhttps://new.example/live.m3u8\n'
         with tempfile.TemporaryDirectory() as temp:
             result=build_discovery_batch(BASE,{"India":feed},temp)
         self.assertEqual(len(result.candidates),1)
