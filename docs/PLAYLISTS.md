@@ -16,7 +16,7 @@ Direct URL:
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u
 ~~~
 
-This is the project's **Master Playlist** and primary collection. Its main focus is Bangladesh, India, Pakistan, sports and selected international channels. Religious, kids and Documentary & Wildlife channels are complementary categories. It is organized into country and genre groups, with channel eligibility governed by the established country- and genre-specific rules.
+This is the project's **Master Playlist** and primary collection. Its main focus is Bangladesh, India, Pakistan, sports and selected international channels. Religious, kids and Documentaries channels are complementary categories. It is organized into country and genre groups, with channel eligibility governed by the established country- and genre-specific rules.
 
 ### International — International-Playlist.m3u
 
