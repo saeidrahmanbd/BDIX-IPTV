@@ -17,7 +17,6 @@ Country of origin, distribution market, and audio language were evaluated separa
 ### Language
 
 - **Best Action TV — eng**: retained the exact YuppTV channel-language override.
-- **EPIX TV — eng**: exact AynaOTT channel identity.
 - **Genie K-Drama — eng** and **Genie K-Movie — eng**: the playlist uses the US Samsung TV Plus feed IDs; available feed listings describe English audio/presentation. The Gemini suggestion `kor` was rejected because the channel's Korean subject matter does not establish Korean audio.
 - **Metaleitor TV — spa**: exact US feed is identified as Spanish-language.
 - **Stingray Euro Hits — eng**: exact iptv-org channel/feed record identifies English.
@@ -29,6 +28,7 @@ Country of origin, distribution market, and audio language were evaluated separa
 - **MMA TV — eng**: supported by the channel's English-language app listing and channel directory.
 - **NBA AntenaPlay — ron**: exact Romanian AntenaPlay feed is listed as Romanian-language.
 - **Pickle TV — eng**: the exact Pickle TV feed listing reports English audio.
+- **Escape TV — eng**: YuppTV/SoFast channel-language records explicitly list Escape TV as English.
 - **Poker Night In America — eng**: retained the exact US channel-language override.
 
 The playlist stream URLs, channel numbering, groups, and names were preserved.
@@ -67,6 +67,7 @@ Additional corrections to Gemini's suggestions:
 - Metaleitor TV exact US/Spanish feed: https://broadcastatlas.com/channels/metaleitor-tv-2744f0b3
 - Red Apple 21 official FCPS channel description: https://www.fcps.edu/cable-tv
 - ESPN Latin America feed/language overview: https://latinamerica.espnpressroom.com/espn-international-fact-sheet-2-2/
+- YuppTV/SoFast English-language channel listing (including Escape TV and Best Action TV): https://dmca.yupptv.com/DMCA/BossIPTV/YuppTV_USA_Complaint%2822-May-2025%29.pdf
 - MMA TV English-language app listing: https://apps.apple.com/us/app/mma-tv/id6478870270
 - NBA AntenaPlay Romanian feed: https://tvchannel.world/channel/nba-antenaplay-ro/
 - Pickle TV English audio listing: https://channelpeek.com/watch/kdcnlc-pickle-tv
