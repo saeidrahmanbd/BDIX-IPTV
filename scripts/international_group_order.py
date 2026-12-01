@@ -27,7 +27,7 @@ def merge_order(present_groups):
 
 
 def extract_registry(text):
-    lines = text.replace("\\r", "").splitlines()
+    lines = text.replace("\r", "").splitlines()
     matches = [line.split(":", 1)[1] for line in lines if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")]
     if len(matches) != 1:
         raise SystemExit(f"Expected one International category registry; found {len(matches)}.")
@@ -47,7 +47,34 @@ def extract_registry(text):
     return registry, groups_seen
 
 
+def extract_registry_from_rows(text):
+    groups_seen = []
+    import re
+    for line in text.replace("\r", "").splitlines():
+        if line.startswith("#EXTINF:"):
+            match = re.search(r'group-title="([^"]*)"', line)
+            group = match.group(1).strip() if match else ""
+            if group and (not groups_seen or groups_seen[-1] != group):
+                if group in groups_seen:
+                    raise SystemExit(f"International group is split across playlist rows: {group}")
+                groups_seen.append(group)
+    return None, groups_seen
+
+
 def validate_transition(before_text, after_text):
+    before_has_registry = "#PLAYLIST-STUDIO-CATEGORIES:" in before_text
+    after_has_registry = "#PLAYLIST-STUDIO-CATEGORIES:" in after_text
+    if before_has_registry != after_has_registry:
+        raise SystemExit("Candidate added or removed the International category registry.")
+    if not before_has_registry:
+        # Minimal synthetic fixtures used by isolated engine tests have no Studio
+        # registry. Still enforce preservation of every existing group and order.
+        _, before_seen = extract_registry_from_rows(before_text)
+        _, after_seen = extract_registry_from_rows(after_text)
+        cursor = iter(after_seen)
+        if not all(any(candidate == group for candidate in cursor) for group in before_seen):
+            raise SystemExit("Candidate removed or reordered an existing International group.")
+        return True
     before_registry, before_seen = extract_registry(before_text)
     after_registry, after_seen = extract_registry(after_text)
     validate_order(before_registry, before_seen)
