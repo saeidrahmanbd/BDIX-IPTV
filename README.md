@@ -186,14 +186,14 @@ Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports 
 | | Master Playlist | International Playlist |
 |---|---|---|
 | **Primary focus** | Bangladesh, India, Pakistan, sports and selected international channels | The complete Master Playlist, plus additional channels from countries around the world |
-| **Complementary content** | Religious, kids and documentary channels | All Master Playlist content, plus expanded multi-country coverage and an Adult category |
+| **Content scope** | Core country and sports channels; religious, kids and documentary channels are complementary | Every Master Playlist channel, plus additional worldwide channels and an Adult category |
 | **Best for** | The core all-round collection without adult channels | The complete Master collection, wider country coverage and adult channels |
 | **Sports group** | Yes — dedicated group | Yes — dedicated group |
 | **Adult channels** | No | Yes — additional category, exclusive to this playlist |
 | **File** | `IPTV-Playlist.m3u` | `International-Playlist.m3u` |
 | **Download** | [Download Main Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 
-The International Playlist is a **superset**, not a separate alternative: it includes all channels from `IPTV-Playlist.m3u` without intentionally dropping Master Playlist content, then adds channels from more countries and an Adult category. Adult channels are not included in the Master Playlist. Use the Master Playlist for the core collection without adult content, or the International Playlist for the complete expanded collection. For sports channels, open the **Sports** group in either playlist.
+The International Playlist is a **superset**, not a separate alternative: it includes every channel in `IPTV-Playlist.m3u`, then adds channels from more countries and an Adult category. Adult channels are not included in the Master Playlist. Use the Master Playlist for the core collection without adult content, or the International Playlist for the complete expanded collection. For sports channels, open the **Sports** group in either playlist.
 
 ---
 
