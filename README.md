@@ -12,11 +12,11 @@ BDIX-IPTV provides regularly maintained M3U/M3U8 IPTV playlists featuring Bangla
 
 <div align="left">
 
-**Master Playlist — `IPTV-Playlist.m3u`**
+**Master Playlist — [`IPTV-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)**
 
 The core collection, featuring channels from Bangladesh, India and Pakistan, alongside sports and selected international channels. Religious, kids and documentary channels provide additional variety.
 
-**International Playlist — `International-Playlist.m3u`**
+**International Playlist — [`International-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u)**
 
 The expanded collection for worldwide viewing. It includes every channel in the Master Playlist, with additional channels from countries across the world and an exclusive Adult category.
 
