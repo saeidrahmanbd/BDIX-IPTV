@@ -1130,6 +1130,15 @@ DIRECT_LOGO_HINTS = {
         "license_url": "",
     },
 
+
+    "RiC today": {
+        "url": "https://www.yfe.tv/storage/2024/06/RiC.today_-uai-2064x2695.png",
+        "format": "PNG",
+        "page": "https://www.yfe.tv/sender/ric-today/",
+        "source": "Official RiC.today channel logo image hosted on Your Family Entertainment AG's own website",
+        "license": "YFE/channel brand artwork; source attribution only, trademark and copyright rights remain with Your Family Entertainment AG",
+        "license_url": "https://www.yfe.tv/",
+    },
 }
 
 STOP_WORDS = {"hd", "uhd", "fhd", "sd", "4k", "8k", "1080p", "720p", "576p", "hevc", "h265", "h264"}

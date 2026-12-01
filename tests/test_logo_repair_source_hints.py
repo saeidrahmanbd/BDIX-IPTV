@@ -166,6 +166,10 @@ class LogoRepairSourceTests(unittest.TestCase):
 
     def test_new_official_logo_sources_are_exact_and_attributed(self):
         direct = logo_source_catalog.DIRECT_LOGO_HINTS
+        self.assertEqual(direct["RiC today"]["url"], "https://www.yfe.tv/storage/2024/06/RiC.today_-uai-2064x2695.png")
+        self.assertEqual(direct["RiC today"]["format"], "PNG")
+        self.assertIn("yfe.tv/sender/ric-today", direct["RiC today"]["page"])
+        self.assertIn("Your Family Entertainment", direct["RiC today"]["source"])
         self.assertEqual(direct["Arena Life"]["url"], "https://www.cem.bg/files/176457840753645.png")
         self.assertNotIn("Sky Sport LaLiga", direct)  # TVCL file is community-uploaded, not an official broadcaster asset.
         self.assertEqual(direct["Eliminatorias CONCACAF"]["url"], "https://www.concacaf.com/media/1u3p4uhx/concacaf_qualifiers_logo_primary_pos.png")
