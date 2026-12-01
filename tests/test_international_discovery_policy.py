@@ -142,7 +142,8 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             logos.mkdir()
             (logos / "test.svg").write_text("<svg/>", encoding="utf-8")
             playlist = root / "International-Playlist.m3u"
-            registry = intl_validator.FIXED + intl_validator.TAIL
+            import international_group_order as group_order_policy
+            registry = group_order_policy.load_order()
             content = (
                 "#EXTM3U\n"
                 + "\n".join(intl_validator.ATTRIBUTION)
