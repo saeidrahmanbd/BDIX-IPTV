@@ -17,6 +17,11 @@ class CountryVerificationTests(unittest.TestCase):
         self.assertEqual((v.country, v.basis), ("BD", "id"))
         self.assertEqual(cv.verify_country({"tvg-id": "Zee.in"}, "Zee", None, "IN").country, "IN")
 
+    def test_pakistani_country_ids_are_verified(self):
+        verdict = cv.verify_country({"tvg-id": "ARYMusic.pk"}, "ARY Music", feed_country="PK")
+        self.assertEqual((verdict.country, verdict.basis), ("PK", "id"))
+        self.assertFalse(cv.verify_country({"tvg-id": "ARYMusic.pk"}, "ARY Music", feed_country="IN").ok)
+
     def test_ten_tv_prime_custom_id_is_verified_as_indian(self):
         a = {
             "tvg-id": "custom.tentvprime",
