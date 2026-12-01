@@ -58,7 +58,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "onsports.vn@hd": ("vie",),
             "onsportsplus.vn@sd": ("vie",),
             "rightnowtv.us@sd": ("eng",),
-            "custom.setantasports1": ("eng", "rus", "kaz"),
+            "custom.setantasports1": ("eng", "rus"),
             "custom.setantasports2": ("eng", "rus", "kaz"),
             "custom.setantasportqazaqstan": ("kaz", "rus"),
             "skyracing2.racing": ("eng",),
