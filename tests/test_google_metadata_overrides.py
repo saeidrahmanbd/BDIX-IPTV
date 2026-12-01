@@ -103,11 +103,35 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
                            "672a67138e0fe64b11195701", "pickletv",
                            "custom.skysportsgt",
                            "cinevaultmurder.us", "pickletv", "custom.acetv.sports",
-                           "hoop tv", "custom.quranradiotvsmc", "espns2.sports"):
+                           "hoop tv", "custom.quranradiotvsmc"):
             with self.subTest(channel_id=channel_id):
                 self.assertNotIn(channel_id, metadata.FORCED_LANGUAGE_OVERRIDES)
                 self.assertNotIn(channel_id, metadata.FORCED_COUNTRY_OVERRIDES)
 
+
+
+    def test_gemini_review_accepts_only_verified_exact_feed_metadata(self):
+        expected_languages = {
+            "us2000012kx": ("eng",),
+            "us200001137": ("eng",),
+            "espns2.sports": ("spa",),
+            "madeinbotv.it@sd": ("ita",),
+            "nbaantenaplay.intl": ("ron",),
+            "custom.setantasportmoldova": ("ron",),
+            "custom.setantasportpremiumua": ("ukr",),
+            "custom.setantasports": ("eng",),
+            "custom.skysportsgt": ("spa",),
+            "custom.eliminatoriasconcacaf": ("spa",),
+            "mma tv": ("eng",),
+            "pickle tv": ("eng",),
+            "tennis tv classics": ("eng",),
+            "epix tv": ("eng",),
+        }
+        for channel_id, languages in expected_languages.items():
+            with self.subTest(channel_id=channel_id):
+                self.assertEqual(metadata.FORCED_LANGUAGE_OVERRIDES[channel_id], languages)
+        self.assertEqual(metadata.FORCED_COUNTRY_OVERRIDES["unchainedtv.intl"], "US")
+        self.assertEqual(metadata.FORCED_COUNTRY_OVERRIDES["stingrayeurohits.us"], "CA")
 
     def test_exact_feed_metadata_preserves_original_urls(self):
         playlist = (
