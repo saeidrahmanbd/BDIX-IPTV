@@ -406,5 +406,77 @@ class LogoRepairSourceTests(unittest.TestCase):
         self.assertEqual(request.get_header("Referer"), "https://mbcmood.com/")
 
 
+    def test_researched_exact_logo_sources_match_channel_identities(self):
+        direct = logo_source_catalog.DIRECT_LOGO_HINTS
+        expected = {
+            "Chrono": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/imwzux.png",
+            "Colour Blind": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/idvans.png",
+            "Best Thriller TV": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ewehpt.png",
+            "Horror TV": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/horror-tv.png",
+            "Kung Fu+": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/kung-fu.png",
+            "Love 2 Hate TV": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/vfjgky.png",
+            "Outer Vision TV": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ewwdxf.png",
+            "Sci-Fi World": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/oxsgsi.png",
+            "Space Series": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/epxndj.png",
+            "Tensions TV": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/tensions-tv.png",
+            "Unchained TV": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/gjwmjv.png",
+            "Urban Action": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/urban-action.png",
+            "Oye Music": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/f61c3b5bb79f9be2c6ac08a6f93fa59e.png",
+            "Genie K-Drama": "https://tvpnlogous.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2000012KX_20260819T010653SQUARE.png",
+            "Genie K-Movie": "https://tvpnlogous.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US200001137_20260819T010646SQUARE.png",
+            "Popflix": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBAJ400045P5_20250107T025757SQUARE.png",
+            "Wipeout Xtra Powered by Banijay": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD3000001QB_20250107T030832SQUARE.png",
+            "Rana Cable Music": "http://ranacabletv.alwaysdata.net/images/rana%20_cable_music.png",
+            "Al Wafa Tarim TV": "https://i.ibb.co/3yfMjmf/logo-3.png",
+            "Win+ Sport": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Win_Sports%2B_logo.svg",
+            "DSports 1": "https://upload.wikimedia.org/wikipedia/commons/4/42/DSports.svg",
+            "RugbyPass TV": "https://info.rugbypass.tv/images/rptv-logo-new.svg",
+            "Muslim Network TV": "https://www.muslimnetwork.tv/wp-content/uploads/2020/12/MNTV_White_Logo%404x.png",
+            "The Islamic Network (TIN TV)": "https://www.theislamicnetwork.org/data/media/page_691dc254194131.56694355.png",
+        }
+        for channel, asset_url in expected.items():
+            with self.subTest(channel=channel):
+                self.assertEqual(direct[channel]["url"], asset_url)
+                self.assertTrue(direct[channel]["page"])
+                self.assertTrue(direct[channel]["source"])
+                self.assertTrue(direct[channel]["license"])
+        self.assertEqual(
+            logo_source_catalog.DIRECT_PAGE_HINTS["SportOutdoor tv"],
+            ("https://www.sportoutdoor.tv/chi_siamo", False),
+        )
+
+
+
+    def test_second_wave_exact_logo_sources_are_attributed(self):
+        direct = logo_source_catalog.DIRECT_LOGO_HINTS
+        expected = {
+            "Vevo Schlager Pop": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBC21000022L_20250107T024438SQUARE.png",
+            "DanceTV Algorhythm": "https://www.lyngsat.com/logo/tv/dd/dance-tv-nl.png",
+            "Persiana Vibe": "https://www.lyngsat.com/logo/tv/pp/persiana-vibe-fr.png",
+            "Wild West TV": "https://image.xumo.com/v1/channels/channel/99951356/168x168.png?type=color_onBlack",
+            "NASCAR": "https://image.xumo.com/v1/channels/channel/99951413/168x168.png?type=color_onBlack",
+            "Silent Witness & New Tricks": "https://canvas-lb.tubitv.com/opts/Nbi04He3-VcD9g==/2601f920-7f1b-4a8f-a583-00b77ede189e/CHgQeDoFMS4xLjZAAQ==",
+            "Cornhole TV": "https://cdn.tvpassport.com/image/station/240x135/v2/s125196_h15_aa.png",
+            "Qatar Quran TV": "https://gulf-times.com/gulftimes/uploads/images/2026/02/16/417825.jpg",
+            "FrankenPlus": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Franken_Plus_Logo_2021.svg",
+            "RUBY": "https://images.seeklogo.com/logo-png/48/1/perviy-muzikalny-logo-png_seeklogo-489994.png",
+            "Cowboy Channel": "https://a.jsrdn.com/hls/23180/cowboy-channel/poster_20250512_172554.jpg",
+            "Rana Cable Movie": "http://ranacabletv.alwaysdata.net/images/Rana_Cable_Movie.png",
+        }
+        for channel, asset_url in expected.items():
+            with self.subTest(channel=channel):
+                self.assertEqual(direct[channel]["url"], asset_url)
+                self.assertTrue(direct[channel]["page"])
+                self.assertTrue(direct[channel]["source"])
+                self.assertTrue(direct[channel]["license"])
+        for channel, expected_page in {
+            "MVMT Culture": ("https://thegrapplingnetwork.com/", False),
+            "Rana Cable TV": ("http://ranacabletv.alwaysdata.net/", False),
+            "Tennis TV Classics": ("https://www.tennistv.com/", False),
+        }.items():
+            with self.subTest(channel=channel):
+                self.assertEqual(logo_source_catalog.DIRECT_PAGE_HINTS[channel], expected_page)
+
+
 if __name__ == "__main__":
     unittest.main()

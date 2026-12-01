@@ -83,6 +83,16 @@ FORCED_LANGUAGE_OVERRIDES = {
     "silentwitness.uk": ("eng",),
     # Exact YuppTV stream UUIDs are explicitly marked ENG in the provider playlist; RiC.today is the official English-learning feed.
     "colourblind.intl": ("eng",),
+    "bestthrillertv.intl": ("eng",),
+    "gbaj400045p5": ("eng",),
+    "citychannelhd.in@sd": ("mal",),
+    "malabarchannellive.in@sd": ("mal",),
+    "nattuvartha.in@sd": ("mal",),
+    "sonyyay.in@sd": ("hin", "tam", "tel", "ben", "mar", "mal", "kan", "ori", "eng"),
+    "zeetamil.in@hd": ("tam",),
+    "primired.ar@hd": ("spa",),
+    "custom.cinecanal": ("spa",),
+    "custom.dazn3": ("spa",),
     "love2hatetv.intl": ("eng",),
     "outervisiontv.intl": ("eng",),
     "scifiworld.intl": ("eng",),
@@ -151,6 +161,9 @@ FORCED_COUNTRY_OVERRIDES = {
     # Exact channel origin/market identities verified from broadcaster or platform records.
     "fx2": "IR",
     "gbaj400045p5": "GB",
+    "wipeout xtra powered by banijay": "GB",
+    "custom.cinecanal": "AR",
+    "custom.dazn3": "ES",
     "ruby.intl": "BY",
     # Exact channel origin/market corrections from broadcaster and channel records.
     "sl1.intl": "IR",
