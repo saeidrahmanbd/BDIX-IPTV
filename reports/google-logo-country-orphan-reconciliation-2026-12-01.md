@@ -9,6 +9,16 @@ The owner confirmed that every current stream plays. This pass therefore treats 
 
 The changes are limited to exact identity/metadata repairs, seven owner-approved Backup-to-primary migrations, and source hints for the existing authentic-logo localizer. No unverified artwork or speculative country/language values are introduced.
 
+## Owner follow-up corrections (2026-12-01)
+
+This section supersedes the earlier orphan conclusions below for Channel 16, Kronehit and Dhoom Music.
+
+- **Channel 16:** The active Israeli feed at ch16israel-cdn.encoders.immergo.tv is the Israeli Channel 16 launched in 2026, not the discontinued Bangladesh service. Its primary row is now identified as Channel16.il, moved to International, and corrected to country IL / language heb. The old Jagobd Bangladesh feeds remain in Review and are not conflated with the active Israeli channel. Evidence: [official Channel 16 website](https://www.ch16.co.il/), [official terms identifying the operating company](https://www.ch16.co.il/page/terms-and-conditions), and [stream identity trace](https://invisiblenetwork.ai/live/Channel16.il?play=1).
+- **Kronehit:** The radio service is not a television channel and is absent from both current published playlists. No replacement or radio stream is retained. The Austrian regulator distinguishes KRONEHIT radio from a separate KRONEHIT TV internet service; neither is currently present in these playlists. Evidence: [RTR broadcaster register](https://www.rtr.at/migration/veranstalter/17e7e8aba7df4ab48b4a11ee6c1260e7) and [official imprint](https://www.kronehit.at/info/impressum/?channelId=5).
+- **Dhoom Music:** Dhoom Music Bangla is treated as the same channel identity as Dhoom Music. The canonical display name and tvg-id DhoomMusic.in@SD are used. The current playlist has one primary entry and four distinct Backup URLs; all four backups are retained because the owner confirmed that all streams work. No URL is changed or discarded.
+
+The active Channel 16 row is alphabetically placed in the International block. Its previous logo reference was removed because it was not verified as the Israeli broadcaster's artwork; no substitute logo is fabricated. A verified, permission-compatible logo source is still required.
+
 ## 1. Eligible orphan Backup promotions
 
 Seven distinct, exact-identity Backup rows were promoted. The chosen URL is explicitly allowlisted by both `restore_protected_review.py` and `protect_main_playlist.py`; alternate working feeds remain in Backup.
