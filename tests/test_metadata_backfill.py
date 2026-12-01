@@ -204,13 +204,13 @@ class MetadataBackfillTests(unittest.TestCase):
 
     def test_remaining_verified_yupptv_and_samsung_feed_overrides(self):
         playlist = (
-            "#EXTM3U\\n"
-            '#EXTINF:-1 tvg-id="BestThrillerTV.intl" tvg-language="und" group-title="International",Best Thriller TV\\n'
-            "https://example.invalid/thriller.m3u8\\n"
-            '#EXTINF:-1 tvg-id="GBAJ400045P5" tvg-country="GB" tvg-language="und" group-title="International",Popflix\\n'
-            "https://example.invalid/popflix.m3u8\\n"
-            '#EXTINF:-1 tvg-id="Wipeout Xtra Powered by Banijay" tvg-country="US" tvg-language="eng" group-title="International",Wipeout Xtra Powered by Banijay\\n'
-            "https://example.invalid/wipeout.m3u8\\n"
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="BestThrillerTV.intl" tvg-language="und" group-title="International",Best Thriller TV\n'
+            "https://example.invalid/thriller.m3u8\n"
+            '#EXTINF:-1 tvg-id="GBAJ400045P5" tvg-country="GB" tvg-language="und" group-title="International",Popflix\n'
+            "https://example.invalid/popflix.m3u8\n"
+            '#EXTINF:-1 tvg-id="Wipeout Xtra Powered by Banijay" tvg-country="US" tvg-language="eng" group-title="International",Wipeout Xtra Powered by Banijay\n'
+            "https://example.invalid/wipeout.m3u8\n"
         )
         updated, metrics = update_playlist(playlist, {})
         self.assertIn('tvg-id="BestThrillerTV.intl" tvg-language="eng"', updated)
