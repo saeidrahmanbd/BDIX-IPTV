@@ -145,7 +145,7 @@ class DiscoveryTests(unittest.TestCase):
         self.assertTrue(disc.norm("সংবাদ"))
         self.assertEqual(disc.norm("Somoy TV HD"), disc.norm("somoy_tv (SD)"))
 
-    def test_country_metadata_is_preserved_without_verification_or_rewriting(self):
+    def test_country_metadata_conflicts_are_rejected(self):
         url = "https://cdn.example.com/live/index.m3u8"
         cases = [
             ({"tvg-id": "StarUtsav.us", "channel-id": "StarUtsav.us",
@@ -156,31 +156,30 @@ class DiscoveryTests(unittest.TestCase):
         for attrs, name in cases:
             with self.subTest(name=name):
                 candidate, reason = disc.evaluate("India", attrs, name, url)
-                self.assertEqual(reason, "")
-                self.assertEqual(candidate, attrs)
-        self.assertEqual(disc.evaluate(
-            "Bangladesh", cases[0][0], cases[0][1], url)[0], cases[0][0])
+                self.assertIsNone(candidate)
+                self.assertTrue(reason)
 
-    def test_evaluate_retains_country_and_identity_metadata_for_manual_review(self):
+    def test_evaluate_requires_positive_allowed_genre_for_india_and_pakistan(self):
         url = "https://cdn.example.com/live/index.m3u8"
-        original = {"tvg-id": "Star Utsav.in@SD"}
+        original = {"tvg-id": "StarUtsav.in@SD", "group-title": "Entertainment"}
         candidate, why = disc.evaluate("India", original, "Star Utsav", url)
         self.assertEqual(why, "")
         self.assertEqual(candidate, original)
         self.assertNotIn("tvg-country", candidate)
         line = disc.extinf(candidate, "Star Utsav", "New Channels", "India")
         self.assertIn('tvg-country="IN"', line)
-        foreign, why = disc.evaluate("India", {"tvg-id": "Star Utsav.us"}, "Star Utsav", url)
-        self.assertEqual(why, "")
-        self.assertEqual(foreign["tvg-id"], "Star Utsav.us")
-        no_ids, why = disc.evaluate("India", {}, "Unmapped Channel", url)
-        self.assertEqual(why, "")
-        self.assertEqual(no_ids, {})
-        mismatch, why = disc.evaluate("Bangladesh", {"tvg-id": "X.in"}, "X", url)
-        self.assertEqual(why, "")
-        self.assertEqual(mismatch["tvg-id"], "X.in")
-        self.assertIsNone(disc.evaluate("India", {"tvg-id": "Latest News.us"}, "Latest News", url)[0])
 
+        foreign, why = disc.evaluate("India", {"tvg-id": "Star Utsav.us", "group-title": "Entertainment"}, "Star Utsav", url)
+        self.assertIsNone(foreign)
+        self.assertTrue(why)
+        no_genre, why = disc.evaluate("India", {"tvg-id": "Unmapped.in"}, "Unmapped Channel", url)
+        self.assertIsNone(no_genre)
+        self.assertTrue(why)
+        mismatch, why = disc.evaluate("Bangladesh", {"tvg-id": "X.in", "group-title": "Entertainment"}, "X", url)
+        self.assertIsNotNone(mismatch, why)
+        self.assertEqual(mismatch["tvg-id"], "X.in")
+        pakistan, why = disc.evaluate("Pakistan", {"tvg-id": "PakMusic.pk", "group-title": "Music"}, "Pak Music", url)
+        self.assertIsNotNone(pakistan, why)
     def test_extinf_accepts_missing_identity_fields(self):
         line = disc.extinf({}, "Unidentified Candidate", "New Channels", "India")
         self.assertIn('tvg-name="Unidentified Candidate"', line)
