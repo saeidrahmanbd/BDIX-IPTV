@@ -273,14 +273,16 @@ def watchdog_run_blocks_retry(
 def first_run_id(runs: list[dict[str, Any]], client=None, workflow_file: str = "new-channel-discovery.yml") -> int | None:
     """Return the earliest active or genuinely successful discovery run."""
     owner_check = watchdog_run_blocks_retry if workflow_file == "epg-refresh.yml" else run_blocks_retry
-    eligible = [run for run in runs if owner_check(run, client, workflow_file)]
-    if not eligible:
-        return None
     ordered = sorted(
-        eligible,
+        runs,
         key=lambda run: (parse_github_timestamp(run["created_at"]), int(run["id"])),
     )
-    return int(ordered[0]["id"])
+    # Stop at the first real owner. Completed no-op runs are skipped, but
+    # successful writer runs and active runs short-circuit further job lookups.
+    for run in ordered:
+        if owner_check(run, client, workflow_file):
+            return int(run["id"])
+    return None
 
 
 def should_current_run_execute(
@@ -328,25 +330,31 @@ def should_current_run_execute(
     # suppressing the actual daily scheduled job.
     if str(event or "").casefold() == "schedule" and workflow_file != "epg-refresh.yml":
         current_created = parse_github_timestamp(current["created_at"])
-        prior_scheduled = [
-            run for run in others
-            if str(run.get("event") or "").casefold() == "schedule"
-            and parse_github_timestamp(run.get("created_at") or current["created_at"]) <= current_created
-            and run_blocks_retry(run, client, workflow_file)
-        ]
-        return not prior_scheduled
+        prior_scheduled = sorted(
+            (
+                run for run in others
+                if str(run.get("event") or "").casefold() == "schedule"
+                and parse_github_timestamp(run.get("created_at") or current["created_at"]) <= current_created
+            ),
+            key=lambda run: (parse_github_timestamp(run["created_at"]), int(run["id"])),
+        )
+        return not any(run_blocks_retry(run, client, workflow_file) for run in prior_scheduled)
 
     owner_check = watchdog_run_blocks_retry if workflow_file == "epg-refresh.yml" else run_blocks_retry
     # EPG has a fixed 06:10 Asia/Dhaka daily refresh, after playlist maintenance.
     # Same-day runs are deduplicated by their input revision.
     if workflow_file == "epg-refresh.yml":
-        successful_scheduled = [
-            run for run in others
-            if str(run.get("event") or "").casefold() == "schedule"
-            and owner_check(run, client, workflow_file)
-            and same_epg_input_revision(run, current)
-        ]
-        if successful_scheduled:
+        scheduled_others = sorted(
+            (
+                run for run in others
+                if str(run.get("event") or "").casefold() == "schedule"
+            ),
+            key=lambda run: (parse_github_timestamp(run["created_at"]), int(run["id"])),
+        )
+        if any(
+            owner_check(run, client, workflow_file) and same_epg_input_revision(run, current)
+            for run in scheduled_others
+        ):
             return False
 
         current_created = parse_github_timestamp(current["created_at"])
@@ -365,10 +373,15 @@ def should_current_run_execute(
         if earlier_scheduled_active:
             return False
 
-    successful_others = [
-        run for run in others
-        if str(run.get("status") or "").casefold() == "completed"
-        and owner_check(run, client, workflow_file)
+    completed_others = sorted(
+        (
+            run for run in others
+            if str(run.get("status") or "").casefold() == "completed"
+        ),
+        key=lambda run: (parse_github_timestamp(run["created_at"]), int(run["id"])),
+    )
+    if any(
+        owner_check(run, client, workflow_file)
         and (
             workflow_file not in {
                 "epg-refresh.yml", "playlist-logo-localization.yml",
@@ -376,8 +389,8 @@ def should_current_run_execute(
             }
             or same_epg_input_revision(run, current)
         )
-    ]
-    if successful_others:
+        for run in completed_others
+    ):
         return False
     if not active_others:
         return True
@@ -573,10 +586,21 @@ def guard(workflow_file: str) -> int:
         str(head_commit.get("message") or ""),
     )
     execution_event = "workflow_dispatch" if manual_retry else event
-    execute = should_current_run_execute(
-        todays, current_run_id, target_date, client, event=execution_event,
-        workflow_file=workflow_file,
-    )
+    try:
+        execute = should_current_run_execute(
+            todays, current_run_id, target_date, client, event=execution_event,
+            workflow_file=workflow_file,
+        )
+    except RuntimeError as exc:
+        if not is_rate_limit_error(exc):
+            raise
+        print(
+            "::warning::GitHub Actions API rate limit prevented job-level owner verification. "
+            "The serialized writer queue protects playlist mutations; allowing this run "
+            "avoids a false workflow failure while the API limit recovers."
+        )
+        write_output("should_run", "true")
+        return 0
     write_output("should_run", "true" if execute else "false")
     if execute and manual_retry:
         action = "dispatch" if event == "workflow_dispatch" else "rerun"
