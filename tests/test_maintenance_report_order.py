@@ -123,7 +123,7 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         self.assertFalse((ROOT / "scripts" / "sort_playlists.py").exists())
 
     def test_main_playlist_category_order_matches_owner_queue_policy(self):
-        expected_order = '"Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani", "Sports", "International", "Documentaries", "Kids", "Religious", "Backup", "New Channels", "New Backups", "Review"'
+        expected_groups = ["Bangladesh","Indian Bangla","Indian Movies","Indian Music","Indian Entertainment","Pakistani","Sports","International","Documentaries","Kids","Religious","Backup","New Channels","New Backups","Review"]
         for relative in (
             "scripts/audit_playlist.py",
             "scripts/protect_main_playlist.py",
@@ -131,9 +131,14 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         ):
             with self.subTest(script=relative):
                 source = (ROOT / relative).read_text(encoding="utf-8")
-                self.assertIn(expected_order, source)
+                positions = [source.index(f'"{group}"') for group in expected_groups]
+                self.assertEqual(positions, sorted(positions))
         worker = (ROOT / "xtream-main" / "worker.js").read_text(encoding="utf-8")
-        self.assertIn('"Sports","International","Documentaries","Kids","Religious","Backup","New Channels","New Backups","Review"', worker)
+        worker_positions = [worker.index(f'"{group}"') for group in expected_groups]
+        self.assertEqual(worker_positions, sorted(worker_positions))
+        playlist = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
+        registry = next(line for line in playlist.splitlines() if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:"))
+        self.assertEqual(json.loads(registry.split(":", 1)[1]), expected_groups)
 
     def test_all_primary_categories_use_owner_alphabetical_order(self):
         audit = (ROOT / "scripts" / "audit_playlist.py").read_text(encoding="utf-8")
