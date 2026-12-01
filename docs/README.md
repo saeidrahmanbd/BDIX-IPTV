@@ -4,6 +4,8 @@
 
 ## Project Overview
 
+- **[Repository Structure](REPOSITORY-STRUCTURE.md)** — directory responsibilities, production paths and safe-change rules
+
 - **[Multi-Country IPTV Playlist Guide](PLAYLISTS.md)** — main multi-country M3U collection, channel eligibility and player setup
 - **[Search Visibility & SEO Tracking](SEO-TRACKING.md)** — Google Search Console, Bing Webmaster Tools, query groups and review cadence
 - **[Project Overview](PROJECT-README.md)** — repository overview, playlists, maintenance and policies
@@ -29,6 +31,9 @@
 - [Update Report](../reports/Update%20Report.md)
 
 ## Project Documentation
+
+- [Repository Structure](REPOSITORY-STRUCTURE.md)
+- [Reports Index](../reports/README.md)
 
 - [Repository-wide cleanup audit (24 November 2026)](REPOSITORY-CLEANUP-AUDIT-2026-11-24.md) — verified cleanup decisions, retained components and follow-up risks
 
