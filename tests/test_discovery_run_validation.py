@@ -986,5 +986,44 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             finally:
                 os.chdir(old_cwd)
 
+    def test_international_final_validation_uses_its_permanent_group_order_contract(self):
+        import json
+        import os
+        import tempfile
+        import international_group_order
+        import validate_discovery_run as validation
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "baseline.m3u"
+            report = root / "report.md"
+            registry = international_group_order.load_order()
+            row = (
+                '#EXTINF:-1 tvg-id="ArgentinaMovie.ar" tvg-name="Argentina Movie" '
+                'tvg-country="AR" tvg-content="Movies" group-title="Argentina",Argentina Movie\\n'
+                'https://example.org/argentina-movie.m3u8\\n'
+            )
+            playlist.write_text(
+                "#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\\n" + row,
+                encoding="utf-8",
+            )
+            baseline.write_text("#EXTM3U\\n", encoding="utf-8")
+            report.write_text("# Report\\n", encoding="utf-8")
+            previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
+            os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
+            try:
+                validation.final_mode(str(playlist), str(report), str(baseline), "international")
+            finally:
+                if previous is None:
+                    os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
+                else:
+                    os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
+
+            report_text = report.read_text(encoding="utf-8")
+            self.assertIn("- Validation status: PASS", report_text)
+            self.assertNotIn("Category registry must end Review/New Channels/New Backups/Backup", report_text)
+
+
 if __name__ == "__main__":
     unittest.main()
