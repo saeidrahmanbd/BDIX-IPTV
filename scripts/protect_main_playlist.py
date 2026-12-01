@@ -169,10 +169,30 @@ def verify(playlist: Path, state: Path):
             old_group == "Backup" or old_group in PRIMARY_GROUPS
         ):
             moved_to_review.add(url)
-    old_order = [str(row["url"]) for row in expected_rows if str(row["url"]) not in moved_to_review]
+    # An exact owner-approved Backup promotion is the only non-security
+    # migration that may move an existing row into its canonical primary block.
+    # Exclude only those exact promoted URLs from the relative-order lock; every
+    # other pre-existing stream must retain its relative position.
+    after_by_url = defaultdict(list)
+    for row in after:
+        after_by_url[str(row["url"])].append(row)
+    approved_backup_promotions = set()
+    for old_row in expected_rows:
+        url = str(old_row["url"])
+        if str(old_row.get("group", "")).strip() != "Backup":
+            continue
+        for new_row in after_by_url.get(url, []):
+            target = authorized_backup_migration_target(new_row.get("info", ""), url)
+            if target and str(new_row.get("group", "")).strip() == target:
+                approved_backup_promotions.add(url)
+    order_exceptions = moved_to_review | approved_backup_promotions
+    old_order = [
+        str(row["url"]) for row in expected_rows
+        if str(row["url"]) not in order_exceptions
+    ]
     new_order = [
         str(row["url"]) for row in after
-        if str(row["url"]) in expected and str(row["url"]) not in moved_to_review
+        if str(row["url"]) in expected and str(row["url"]) not in order_exceptions
     ]
     if registry_migration:
         rank = {group: index for index, group in enumerate(CATEGORY_ORDER)}
