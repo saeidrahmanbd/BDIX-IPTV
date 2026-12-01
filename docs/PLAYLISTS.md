@@ -1,6 +1,6 @@
 # Multi-Country IPTV Playlists (M3U) — BDIX-IPTV
 
-BDIX-IPTV is a public **multi-country IPTV M3U playlist** project with a strong Bangla TV collection. It maintains two M3U collections: a broad main playlist covering Bangladesh, India, Pakistan and eligible channels from other countries, plus a companion International playlist.
+BDIX-IPTV maintains two deliberately distinct M3U collections. **IPTV-Playlist.m3u is the Master Playlist**, focused primarily on Bangladesh, India, sports and selected international channels; Pakistani, religious, kids and documentary channels are complementary categories. **International-Playlist.m3u is the International Playlist**, focused primarily on channels from countries around the world. It is a worldwide country-based collection, not simply a companion list of selected movie and music channels.
 
 The playlist files can be added to an M3U-compatible player such as VLC, Kodi, TiviMate, XCIPTV or IPTV Smarters. This repository publishes playlist references and metadata; it does not host television channels or video.
 
@@ -16,7 +16,7 @@ Direct URL:
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u
 ~~~
 
-This is the primary, broad collection—not a Bangladesh-and-India-only playlist. It is organized into country and genre groups, including Bangladesh, Indian categories, Pakistani, International, Documentary & Wildlife, Kids, Religious and Sports. Channel eligibility remains governed by the established country- and genre-specific rules.
+This is the project's **Master Playlist** and primary collection. Its main focus is Bangladesh, India, sports and selected international channels. Pakistani, religious, kids and Documentary & Wildlife channels are complementary categories. It is organized into country and genre groups, with channel eligibility governed by the established country- and genre-specific rules.
 
 ### International — International-Playlist.m3u
 
@@ -28,7 +28,7 @@ Direct URL:
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u
 ~~~
 
-The companion International playlist includes Bangladesh and India under their applicable rules, plus eligible movie and music channels from Pakistan and other countries.
+The **International Playlist** is primarily a worldwide collection of channels from various countries. Its defining purpose is broad international country coverage; it is not limited to selected movie and music channels. Country and genre eligibility rules determine which channels are included.
 
 ## Channel eligibility
 
