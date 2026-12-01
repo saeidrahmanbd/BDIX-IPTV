@@ -69,6 +69,8 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "metaleitortv.us@sd": ("spa",),
             "bestactiontv.intl": ("eng",),
             "redapple21.us@sd": ("eng",),
+            "custom.ranacablemusic": ("ben",),
+            "poker night in america": ("eng",),
         }
         for channel_id, languages in expected.items():
             with self.subTest(channel_id=channel_id):
@@ -110,18 +112,31 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "https://example.invalid/bestaction.m3u8\n"
             '#EXTINF:-1 tvg-id="RedApple21.us@SD" tvg-name="Red Apple 21" tvg-country="US" tvg-language="und" group-title="Kids",Red Apple 21\n'
             "https://example.invalid/redapple.m3u8\n"
+            '#EXTINF:-1 tvg-id="custom.ranacablemusic" tvg-name="Rana Cable Music" tvg-country="IN" tvg-language="und" group-title="Indian Music",Rana Cable Music\n'
+            "https://ranacable.duckdns.org/RanaCableMusic/index.m3u8\n"
+            '#EXTINF:-1 tvg-id="Poker Night In America" tvg-name="Poker Night In America" tvg-country="US" tvg-language="und" group-title="Sports",Poker Night In America\n'
+            "https://e8d2c508ef1e469db82ceacd3c2685bc.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1068-Poker-Night-in-America-FREELIVESPORTS/mt/freelivesports/1068/hls/master/playlist.m3u8\n"
+            '#EXTINF:-1 tvg-id="Vevo Pop" tvg-name="Vevo Pop Germany" tvg-country="US" tvg-language="und" group-title="International",Vevo Pop Germany\n'
+            "https://amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/playlist.m3u8\n"
+            '#EXTINF:-1 tvg-id="Vevo Pop" tvg-name="Vevo Pop Germany" tvg-country="US" tvg-language="und" group-title="International",Vevo Pop Germany\n'
+            "https://example.invalid/other-vevo.m3u8\n"
         )
         updated, metrics = metadata.update_playlist(playlist, {})
         self.assertIn('tvg-id="WeatherSpy.in@SD" tvg-name="WeatherSpy (India)" tvg-country="IN" tvg-language="hin"', updated)
         self.assertIn('tvg-id="MetaleitorTV.us@SD" tvg-name="Metaleitor TV" tvg-country="US" tvg-language="spa"', updated)
         self.assertIn('tvg-id="BestActionTV.intl" tvg-name="Best Action TV" tvg-language="eng"', updated)
         self.assertIn('tvg-id="RedApple21.us@SD" tvg-name="Red Apple 21" tvg-country="US" tvg-language="eng"', updated)
+        self.assertIn('tvg-id="custom.ranacablemusic" tvg-name="Rana Cable Music" tvg-country="IN" tvg-language="ben"', updated)
+        self.assertIn('tvg-id="Poker Night In America" tvg-name="Poker Night In America" tvg-country="US" tvg-language="eng"', updated)
+        self.assertIn('tvg-id="Vevo Pop" tvg-name="Vevo Pop Germany" tvg-country="DE" tvg-language="deu"', updated)
+        self.assertIn('tvg-id="Vevo Pop" tvg-name="Vevo Pop Germany" tvg-country="US" tvg-language="und"', updated)
         self.assertEqual(
             [line for line in playlist.splitlines() if line.startswith(("http://", "https://"))],
             [line for line in updated.splitlines() if line.startswith(("http://", "https://"))],
         )
         self.assertEqual(metrics["country_fields_filled"], 2)
-        self.assertEqual(metrics["language_fields_corrected"], 4)
+        self.assertEqual(metrics["language_fields_corrected"], 7)
+        self.assertEqual(metrics["country_fields_corrected"], 1)
 
     def test_epix_country_is_known_but_audio_language_remains_unverified(self):
         channel_id = "019de785-3bbb-7b94-89d6-5aaa3a3706aa"
