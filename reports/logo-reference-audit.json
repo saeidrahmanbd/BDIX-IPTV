@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5519,
-  "all_explicitly_referenced_logo_files": 2813,
-  "runtime_referenced_logo_files": 2811,
-  "playlist_referenced_logo_files": 2755,
-  "apparently_unreferenced_by_any_text_file": 2706,
-  "apparently_unreferenced_by_runtime_sources": 2708,
+  "all_explicitly_referenced_logo_files": 2811,
+  "runtime_referenced_logo_files": 2809,
+  "playlist_referenced_logo_files": 2754,
+  "apparently_unreferenced_by_any_text_file": 2708,
+  "apparently_unreferenced_by_runtime_sources": 2710,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -12894,7 +12894,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cctv-golf-and-tennis-68e8bff175.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -13835,7 +13834,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/dazn-ringside.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -14890,7 +14888,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/espn8-the-ocho.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -15529,13 +15526,11 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/formula-1-antenaplay-28805ee827.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/formula-2-antenaplay-7a720128718520a08fe3.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -15823,7 +15818,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/golf-network.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -15831,7 +15825,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/golfpass.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -17331,7 +17324,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/lucha-plus-8dbf904a2fe9f009930b.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -17875,7 +17867,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/milan-tv-4eb09f758d.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -18232,7 +18223,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/mutv-eb3593ca8e.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -19135,7 +19125,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/persiana-fight.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -19772,13 +19761,11 @@
       "reports/logo-source-registry.json"
     ],
     "logos/real-madrid-tv-english-a93e7915a6ac7c68b267.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/real-madrid-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -20380,9 +20367,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
-    ],
-    "logos/sky-racing-1.png": [
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/sky-racing-2-6b8b0008c3fb10b7bb75.png": [
       "International-Playlist.m3u",
@@ -21135,13 +21119,11 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/strongman-0511571848.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/strongman-champions-league-ebb0bbbbb3.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -21279,10 +21261,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
-    ],
-    "logos/swerve-combat.png": [
-      "IPTV-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/swerve-sports-5bcc3e9a7f.png": [
       "IPTV-Playlist.m3u",
@@ -21715,7 +21693,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/top-barca.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -26122,7 +26099,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cctv-golf-and-tennis-68e8bff175.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -27067,7 +27043,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/dazn-ringside.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -28129,7 +28104,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/espn8-the-ocho.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -28768,13 +28742,11 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/formula-1-antenaplay-28805ee827.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/formula-2-antenaplay-7a720128718520a08fe3.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -29065,7 +29037,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/golf-network.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -29073,7 +29044,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/golfpass.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -30582,7 +30552,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/lucha-plus-8dbf904a2fe9f009930b.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -31127,7 +31096,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/milan-tv-4eb09f758d.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -31485,7 +31453,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/mutv-eb3593ca8e.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -32391,7 +32358,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/persiana-fight.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -33033,13 +32999,11 @@
       "reports/logo-source-registry.json"
     ],
     "logos/real-madrid-tv-english-a93e7915a6ac7c68b267.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/real-madrid-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -33644,9 +33608,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
-    ],
-    "logos/sky-racing-1.png": [
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/sky-racing-2-6b8b0008c3fb10b7bb75.png": [
       "International-Playlist.m3u",
@@ -34406,13 +34367,11 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/strongman-0511571848.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/strongman-champions-league-ebb0bbbbb3.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -34551,10 +34510,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
-    ],
-    "logos/swerve-combat.png": [
-      "IPTV-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/swerve-sports-5bcc3e9a7f.png": [
       "IPTV-Playlist.m3u",
@@ -34989,7 +34944,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/top-barca.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -39283,6 +39237,7 @@
     "logos/sidharth-tv-576p.png",
     "logos/siyatha-tv.png",
     "logos/sky-cinema-due.png",
+    "logos/sky-racing-1.png",
     "logos/sky-sports-action.png",
     "logos/sky-sports-cricket.png",
     "logos/sky-sports-football.png",
@@ -39338,6 +39293,7 @@
     "logos/supertoons-tv.png",
     "logos/surf-cinema.png",
     "logos/surfer-tv.png",
+    "logos/swerve-combat.png",
     "logos/t-sports-hd.png",
     "logos/tamasha.png",
     "logos/tapmad.png",
