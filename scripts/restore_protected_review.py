@@ -27,9 +27,9 @@ RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos
 PROTECTED = {"Backup", "Review", "Not Playing"}
 ORDER = [
     "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
-    "Indian Entertainment", "Pakistani", "International",
-    "Documentary & Wildlife", "Kids", "Religious", "Sports",
-    "Review", "New Channels", "New Backups", "Backup",
+    "Indian Entertainment", "Pakistani", "Sports", "International",
+    "Documentaries", "Kids", "Religious", "Backup",
+    "New Channels", "New Backups", "Review",
 ]
 PRIMARY_GROUPS = set(ORDER) - {"Backup", "Review", "New Channels", "New Backups"}
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
@@ -487,7 +487,7 @@ def classify_backup(info: str) -> str:
     if has_any(religious):
         return "Religious"
     if has_any(documentary):
-        return "Documentary & Wildlife"
+        return "Documentaries"
 
     if country == "BD":
         return "Bangladesh"
@@ -740,7 +740,7 @@ def restore() -> None:
                 record[0] = set_attr(record[0], "group-title", "Review")
             snapshot_review.append(record)
 
-    # Canonical order: curated primary groups, Review, discovery queues, then Backup.
+    # Canonical order: curated primary groups, Backup, discovery queues, then Review.
     queue_groups = {"New Channels", "New Backups", "New Backup"}
     active_primary = [
         record for record in active_records if group_of(record[0]) not in queue_groups
@@ -750,12 +750,12 @@ def restore() -> None:
     ]
     final_records = (
         active_primary
-        + snapshot_review
-        + unexpected_review
-        + active_queues
         + migrated_backup
         + snapshot_backup
         + unexpected_backup
+        + active_queues
+        + snapshot_review
+        + unexpected_review
     )
     new_text = serialize(preamble, final_records)
     if new_text != current_text:
