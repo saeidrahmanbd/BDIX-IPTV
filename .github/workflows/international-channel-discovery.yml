@@ -67,8 +67,33 @@ jobs:
           GH_WORKFLOW_FILE: international-channel-discovery.yml
         run: python scripts/discovery_schedule_guard.py guard "$GH_WORKFLOW_FILE"
 
+  policy_tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - name: Test strict International movie/music policy
+        run: python -m unittest discover -s tests -p 'test_international_discovery_policy.py'
+      - name: Test retired endpoint protection
+        run: python -m unittest discover -s tests -p 'test_stream_url_identity.py'
+      - name: Test discovery stream validator
+        run: python -m unittest discover -s tests -p 'test_discovery_run_validation.py'
+      - name: Test five-channel threshold and protected groups
+        run: python -m unittest discover -s tests -p 'test_international_protected_guard.py'
+      - name: Test permanent International group order
+        run: python -m unittest discover -s tests -p 'test_international_group_order.py'
+      - name: Compile discovery and validation scripts
+        run: python -m py_compile scripts/country_verification.py scripts/discover_international_channels.py scripts/reorganize_international_playlist.py scripts/validate_international_playlist.py scripts/validate_discovery_run.py scripts/verify_international_protected.py scripts/international_group_order.py
+
   discover:
-    needs: daily_guard
+    needs: [daily_guard, policy_tests]
     if: needs.daily_guard.outputs.should_run == 'true'
     # Shared main-branch writer queue. Set on the writing job, not the workflow,
     # so runs whose jobs are skipped do not occupy the queue.
@@ -103,18 +128,6 @@ jobs:
           python scripts/verify_international_protected.py snapshot
       - name: Reorganize existing International rows and promote eligible orphan backups
         run: python scripts/reorganize_international_playlist.py
-      - name: Test strict International movie/music policy
-        run: python -m unittest discover -s tests -p 'test_international_discovery_policy.py'
-      - name: Test retired endpoint protection
-        run: python -m unittest discover -s tests -p 'test_stream_url_identity.py'
-      - name: Test discovery stream validator
-        run: python -m unittest discover -s tests -p 'test_discovery_run_validation.py'
-      - name: Test five-channel threshold and protected groups
-        run: python -m unittest discover -s tests -p 'test_international_protected_guard.py'
-      - name: Test permanent International group order
-        run: python -m unittest discover -s tests -p 'test_international_group_order.py'
-      - name: Compile discovery and validation scripts
-        run: python -m py_compile scripts/country_verification.py scripts/discover_international_channels.py scripts/reorganize_international_playlist.py scripts/validate_international_playlist.py scripts/validate_discovery_run.py scripts/verify_international_protected.py scripts/international_group_order.py
       - name: Discover only Movies/Music channels and eligible backup streams
         run: python scripts/discover_international_channels.py
       - name: Enforce required playlist attribution
