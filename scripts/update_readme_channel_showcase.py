@@ -101,7 +101,7 @@ FEATURED_CHANNELS = {
         "beIN SPORTS",
         "ESPN",
         "Sony Sports Ten 1",
-        "Star Sports 1",
+        "Star Sports 1 Hindi",
         "T Sports"
     ]
 }
