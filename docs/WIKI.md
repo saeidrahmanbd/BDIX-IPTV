@@ -4,7 +4,7 @@ The root [README](../README.md) is the project overview. This page records the c
 
 ## Maintained playlists
 
-- [IPTV-Playlist.m3u](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) — the **Master Playlist**, primarily focused on Bangladeshi, Indian, sports and selected international channels. Pakistani, religious, kids and documentary channels are complementary categories.
+- [IPTV-Playlist.m3u](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) — the **Master Playlist**, primarily focused on Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
 - [International-Playlist.m3u](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) — the **International Playlist**, primarily a worldwide collection of channels from various countries. Its purpose is broad international country coverage, subject to the current country- and genre-specific rules.
 
 ## Automation permissions
