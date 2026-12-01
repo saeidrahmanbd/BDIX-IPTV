@@ -142,7 +142,7 @@ jobs:
           with p.open("a", encoding="utf-8") as f:
               f.write("\n\n### Protected-stream safety blocker\n\n- BLOCKER: verify_international_protected.py did not succeed; playlist changes were not published.\n")
           p.write_text(s, encoding="utf-8")
-PY
+          PY
           fi
           if ! grep -q 'Validation status: PASS' reports/international-channel-discovery.md; then
             git config user.name 'github-actions[bot]'
