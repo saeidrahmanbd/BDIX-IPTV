@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-01T02:52:35+00:00**
-Source playlist SHA-256: **44ce8076ec5cdf5de5177c35bfc981933a629bae7a28a68e66d458d6e50f4e12**
+Generated: **2026-12-01T05:19:50+00:00**
+Source playlist SHA-256: **968b26263993d28490331133a6f0a87fa120cc7777ec9d015a19150a80e09bde**
 
 Status: **PASS**
 
-- Current entries: **1923**
+- Current entries: **1743**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -21,16 +21,16 @@ Status: **PASS**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
 - Permanently banned channel entries across all IPTV groups: **0**
 - Primary entries missing channel numbers: **0**
-- Primary channel-number sequence issues (non-blocking; existing row order is protected): **251**
-- Numbered review entries: **633**
-- Same-ID metadata name conflicts: **0**
-- Orphan Backup entries: **3**
-- Active rows with incomplete required metadata: **61**
+- Primary channel-number sequence issues (non-blocking; existing row order is protected): **237**
+- Numbered review entries: **495**
+- Same-ID metadata name conflicts: **1**
+- Orphan Backup entries: **0**
+- Active rows with incomplete required metadata: **57**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **4**
-- Raw resolution/geoblock name tags: **4**
-- Missing logos in active groups: **17**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **2**
+- Entries missing tvg-language: **0**
+- Raw resolution/geoblock name tags: **0**
+- Missing logos in active groups: **18**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **1**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
@@ -42,7 +42,7 @@ Status: **PASS**
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
 
 ## Channel-Number Sequence Review
-Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **251**.
+Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **237**.
 
 ## Blocking Reasons
 No hard safety blockers detected.
@@ -57,30 +57,24 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- orphan Backup entries awaiting owner review: 3
-- active entries with incomplete identity/country/logo metadata: 61
-- entries missing tvg-language: 4
-- Backup/Review/discovery entries still numbered: 633
-- raw resolution/geoblock tags in channel names: 4
-- missing logos: 17
+- active entries with incomplete identity/country/logo metadata: 57
+- Backup/Review/discovery entries still numbered: 495
+- same-ID metadata name conflicts: 1
+- missing logos: 18
 
 ## Review-queue logo gaps
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-- **Salam Bangla**
-- **Vision Punjab**
+- **Sananda TV**
 
 ## Metadata conflicts
 
-None.
+- **starplus.in@hd** — Star Plus HD [Indian Entertainment]; Star Plus [Backup]
 
 ## Raw name tags
 
-- **NAN TV (720p)** — New Channels
-- **Malabar Channel Live (720p)** — New Channels
-- **Nattuvartha (1080p)** — New Channels
-- **Travelxp 4K HDR (2160p) [Geo-blocked]** — New Backups
+None.
 
 ## Queue validation
 

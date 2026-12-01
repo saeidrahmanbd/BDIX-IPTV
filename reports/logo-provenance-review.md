@@ -1,37 +1,36 @@
 # Logo Provenance Review
 
-Generated: **2026-12-01T02:53:48+00:00**
+Generated: **2026-12-01T05:21:19+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **44ce8076ec5cdf5de5177c35bfc981933a629bae7a28a68e66d458d6e50f4e12**
+- IPTV-Playlist.m3u SHA-256: **968b26263993d28490331133a6f0a87fa120cc7777ec9d015a19150a80e09bde**
 - International-Playlist.m3u SHA-256: **060c56b137c8d4412f888dcde150900b51731205cac563e7c9df63bae3539e0e**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 158 | 2 | 1763 |
+| IPTV-Playlist.m3u | 0 | 147 | 2 | 1594 |
 | International-Playlist.m3u | 0 | 1000 | 0 | 2384 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4147**
+- Logos needing attribution review: **3978**
 - Unofficial fallback logos: **2**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4147 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 3978 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
 | IPTV-Playlist.m3u | &TV | AndTV.in@SD | tv.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
-| IPTV-Playlist.m3u | 1HD Music Television | 1HDMusicTelevision.ru@HD | 1hd-music-television-1080p-f2f072fd85.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 1Mus | 1Mus | 1mus.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 24 Hour Free Movies | custom.24hourfreemovies | 24-hour-free-movies-720p-2a4fdea7cd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 247 Box TV | 247BoxTV.ir | 247-box-tv-35f4cc5ed3.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
@@ -56,8 +55,6 @@ Showing up to 40 of 4147 items. The complete inventory, including all status rea
 | IPTV-Playlist.m3u | 9X Jalwa | 9XJalwa.in | jalwa.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 9X Jhakaas | 9XJhakaas.in@SD | 9x-jhakaas.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 9X Jhakaas | 9XJhakaas.in@SD | 9x-jhakaas.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
-| IPTV-Playlist.m3u | 9X Jhakaas | 9XJhakaas.in@SD | 9x-jhakaas.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
-| IPTV-Playlist.m3u | 9X Tashan | 9XTashan.in@SD | 9x-tashan.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 9X Tashan | 9XTashan.in@SD | 9x-tashan.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 9X Tashan | 9XTashan.in@SD | 9x-tashan.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 9X Tashan | 9XTashan.in@SD | 9x-tashan.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
@@ -69,7 +66,10 @@ Showing up to 40 of 4147 items. The complete inventory, including all status rea
 | IPTV-Playlist.m3u | 9XM | 9XM.in@SD | 9xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 9XM | 9XM.in@SD | 9xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 9XM | 9XM.in@SD | 9xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
-| IPTV-Playlist.m3u | 9XM | 9XM.in@SD | 9xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
+| IPTV-Playlist.m3u | A Plus | APlus.pk | a-plus.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
+| IPTV-Playlist.m3u | A Spor | ASpor.tr@SD | a-spor-537eb67565.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
+| IPTV-Playlist.m3u | A Sports | ASports.pk | a-sports-65a3e1d8fd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
+| IPTV-Playlist.m3u | A Sports | ASports.pk | a-sports-65a3e1d8fd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 
 ## Shared logo assets across distinct channel identities
 
@@ -89,8 +89,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | b4u-bhojpuri.png | B4U Bhojpuri | B4UBhojpuri.in@SD |
 | b4u-kadak.png | B4U Kadak | B4UKadak.in@SD |
 | b4u-kadak.png | Kadak | Kadak |
-| bangla-tv-9e5f3366c8.png | Bangla TV | BanglaTV.bd |
-| bangla-tv-9e5f3366c8.png | Bangla TV | bangla_tv_hd |
 | bein-sports-xtra-en-espanol.png | Bein ESP | BeinESP.intl |
 | bein-sports-xtra-en-espanol.png | beIN SPORTS XTRA en Español | custom.beinsportsxtraenespanol |
 | bein-sports.png | beIN SPORTS Arabic | beINSports.qa@MENA |
@@ -103,8 +101,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | dangal.png | Dangal | dangaltv.in@sd |
 | dbc-news.png | DBC News | DBCNews.bd |
 | dbc-news.png | DBC News | DBCNews.bd@SD |
-| deshi-tv.png | Deshi TV | DeshiTV.ca@SD |
-| deshi-tv.png | Deshi TV Bangla | custom.deshitvbangla |
 | duronto-tv-2b3c7dd202.png | Duronto TV | DurontoTV.bd |
 | duronto-tv-2b3c7dd202.png | Duronto TV | DurontoTV.bd@SD |
 | ekhon-tv.png | Ekhon TV | EkhonTV.bd |
@@ -130,7 +126,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | eurosport.png | Eurosport 1 Germany | custom.eurosport1germany |
 | eurosport.png | Eurosport 1 UK | custom.eurosport1uk |
 | eurosport.png | Eurosport 2 | custom.eurosport2 |
-| eurosport.png | Eurosport 2 Spain | custom.eurosport2spain |
 | fashion-tv-aa7f9461cf.png | FashionBox | FashionBox.nl@SD |
 | fashion-tv-aa7f9461cf.png | FashionTV | FashionTV.ru@SD |
 | fashion-tv-aa7f9461cf.png | FashionTV Paris L'Original | FashionTVParisLOriginal.fr@SD |
@@ -152,22 +147,14 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | hadi-tv-1-38c0fcb267a0bae57a0e.png | Hadi TV Dua | HadiTVDua.pk |
 | hbo.png | HBO | HBOAsia.sg@SD |
 | hbo.png | HBO Sur 2 | custom.hbosur2 |
-| hum-sitaray.png | HUM Sitaray | HUMSitaray.pk |
-| hum-sitaray.png | Hum Sitarey | hum_sitarey |
-| kronehit-777ac4e59e.png | Kronehit | custom.kronehit |
-| kronehit-777ac4e59e.png | Kronehit TV | custom.kronehittv |
 | m-sports.png | AYM Sports | M-Sports |
 | m-sports.png | M Sports | MSports.pk@SD |
 | maasranga-tv.png | Maasranga TV | MaasrangaTV.bd |
 | maasranga-tv.png | Maasranga TV | MaasrangaTV.bd@SD |
-| me-tv.png | ME TV | METV.bd |
-| me-tv.png | YourTime TV | Metv |
 | mtv.png | MTV Local | MTV.in |
 | mtv.png | MTV Global | MTVGlobal.uk@SD |
 | mytime-movie-network.png | MyTime Movie Network (Brazil) | MyTimeMovieNetwork.br |
 | mytime-movie-network.png | MyTime Movie Network | MyTimeMovieNetworkEast.us@SD |
-| peace-tv-bangla.png | Peace TV Bangla | PeaceTVBangla.ae |
-| peace-tv-bangla.png | Peace TV Bangla | PeaceTVBangla.in |
 | peace-tv-english.png | Peace TV English | PeaceTVEnglish.ae |
 | peace-tv-english.png | Peace TV English | PeaceTVEnglish.in |
 | peace-tv-urdu.png | Peace TV Urdu | PeaceTVUrdu.ae@SD |
@@ -175,9 +162,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | ptc-punjabi.png | PTC Punjabi | PTCPunjabi.in@SD |
 | ptc-punjabi.png | PTC Punjabi Canada | PTCPunjabiCanada.ca |
 | repaired-star-plus-166000bdde.png | Star Plus | StarPlus.in |
-| repaired-star-plus-166000bdde.png | Star Plus | StarPlus.in@HD |
-| saudi-quran-168a35b98fb7c665bce6.png | Saudi Quran TV | SaudiQuranTV.sa |
-| saudi-quran-168a35b98fb7c665bce6.png | Saudi Quran | saudi_quran |
+| repaired-star-plus-166000bdde.png | Star Plus, Star Plus HD | StarPlus.in@HD |
 | setanta-sports-1-eurasia.png | Setanta Sport Moldova | custom.setantasportmoldova |
 | setanta-sports-1-eurasia.png | Setanta Sport Premium UA | custom.setantasportpremiumua |
 | setanta-sports-1-eurasia.png | Setanta Sport Qazaqstan | custom.setantasportqazaqstan |
@@ -188,8 +173,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | sony-entertainment-tv.png | Sony Entertainment | sony_entertainmaint_hd |
 | sony-max.png | Sony Max HD | SonyMax.in@HD |
 | sony-max.png | Sony Max | SonyMax.in@SD |
-| sony-sports-ten-2.png | Sony Sports Ten 2 | SonySportsTen2.in@HD |
-| sony-sports-ten-2.png | Sony Sports Ten 2 | SonySportsTen2.in@SD |
 | sony-sports-ten-3-hindi.png | Sony Sports Ten 3 HD Hindi | SonySportsTen3.in |
 | sony-sports-ten-3-hindi.png | Sony Sports Ten 3 | SonySportsTen3Hindi.in@SD |
 | sport1-d42479c518.png | Sport1 (Czech Republic) | Sport1.cz@SD |
@@ -198,8 +181,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | sport2-620b031a4a.png | Sport 2 (Hungary) | custom.sport2hungary |
 | srk.png | SRK | SRK.bd |
 | srk.png | SRK TV | SRKTV.bd |
-| star-sports-select-2.png | Star Sports Select 2 | StarSportsSelect2.in@SD |
-| star-sports-select-2.png | Star Sports Select 2 | starsportsselect1.in |
 | sunnah-tv.png | Makkah Live | MakkahLive.sa |
 | sunnah-tv.png | Al Sunnah Al Nabawiyah | custom.alsunnahalnabawiyah |
 | ten-sports-pakistan-34682c032cf2dc5d12e9.png | Ten Sports | TenSports.pk |
@@ -207,7 +188,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | the-graham-norton-show-d8e28cde5a5fc8f7f370.png | Graham Norton Germany | GrahamNortonGermany.intl |
 | the-graham-norton-show-d8e28cde5a5fc8f7f370.png | The Graham Norton Show | TheGrahamNortonShow.intl |
 | tnt-sports-1.png | TNT Sports 1 | 019de785-3a0f-7a8d-aa40-1bc1d60c9817 |
-| tnt-sports-1.png | TNT Sports | custom.tntsports |
 | tnt-sports-1.png | TNT Sports Premium | custom.tntsportspremium |
 | tvs-drive-in-movie-576p-d0b4166233.png | TVS Drive In Movie | TVSDriveInMovie.us@SD |
 | tvs-drive-in-movie-576p-d0b4166233.png | Drive In Movie Channel | custom.driveinmoviechannel |

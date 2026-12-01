@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-01T02:53:36+00:00**
-IPTV-Playlist.m3u SHA-256: **44ce8076ec5cdf5de5177c35bfc981933a629bae7a28a68e66d458d6e50f4e12**
+Generated: **2026-12-01T05:21:04+00:00**
+IPTV-Playlist.m3u SHA-256: **968b26263993d28490331133a6f0a87fa120cc7777ec9d015a19150a80e09bde**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -14,7 +14,7 @@ Generated from the current playlist and latest available stream-health report. C
 - Signed endpoints expiring within 72 hours: **0**
 - Signed endpoints with no parseable expiry: **0**
 - Xtream-style credential paths (credentials redacted): **16**
-- Proxy/worker-host routes: **26** (1 primary, 25 Backup)
+- Proxy/worker-host routes: **13** (2 primary, 11 Backup)
 - /api/play/ relay routes: **0**
 - Expiry is parsed only from explicit Unix timestamps; opaque signatures remain UNKNOWN and are never guessed.
 
@@ -22,18 +22,17 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1923 |
-| Reachable | 1756 |
-| Failed this check | 167 |
-| Persistent failures (3+ consecutive) | 6 |
+| Streams tested | 1743 |
+| Reachable | 1602 |
+| Failed this check | 141 |
+| Persistent failures (3+ consecutive) | 5 |
 
 ### Persistent failures
 
-- **NM Media Channel** — Indian Entertainment — consecutive failed days: **3** — HTTP 404
 - **AMN TV** — Review — consecutive failed days: **5** — HTTP 404
 - **Colors Bangla** — Review — consecutive failed days: **3** — HTTP 404
 - **Duronto TV** — Review — consecutive failed days: **5** — HTTP 404
-- **Sony Sports Ten 2** — Review — consecutive failed days: **3** — HTTP 404
+- **NM Media Channel** — Review — consecutive failed days: **3** — 206
 - **Zee Bangla** — Review — consecutive failed days: **3** — HTTP 404
 
 ## /streamtest/ Endpoints
@@ -53,9 +52,9 @@ Generated from the current playlist and latest available stream-health report. C
 | Animal Planet | Documentary & Wildlife | vodzong.mjunoon.tv:8087 | /streamtest/Animal-Planet-158-3/playlist.m3u8 |
 | Paighan TV | Religious | cdn4.mjunoon.tv:8087 | /streamtest/107M/chunks.m3u8 |
 | Quran | Religious | vodzong.mjunoon.tv:8087 | /streamtest/SaudiQuran-142/playlist.m3u8 |
-| 8XM | Backup | cdn4.mjunoon.tv:8087 | /streamtest/131M/chunks.m3u8 |
 | Hum TV | Backup | cdn4.mjunoon.tv:8087 | /streamtest/82M/chunks.m3u8 |
 | Jalwa TV | Backup | vodzong.mjunoon.tv:8087 | /streamtest/JalwaTV-135/live/135M/chunks.m3u8 |
+| 8XM | Review | cdn4.mjunoon.tv:8087 | /streamtest/131M/chunks.m3u8 |
 
 ## Signed / Token-Query Endpoints
 
@@ -82,10 +81,10 @@ The exact token=scn marker is a static route selector, not a per-user authentica
 
 | Channel | Group | Host | Parameter |
 |---|---|---|---|
-| Colors Bangla Cinema | Indian Bangla | 103.114.11.37:8081 | token=scn |
-| Star Sports 1 | Sports | 103.114.11.37:8081 | token=scn |
-| Star Sports Select 1 | Sports | 103.114.11.37:8081 | token=scn |
-| Star Sports Select 2 | Sports | 103.114.11.37:8081 | token=scn |
+| Colors Bangla Cinema | Review | 103.114.11.37:8081 | token=scn |
+| Star Sports 1 | Review | 103.114.11.37:8081 | token=scn |
+| Star Sports Select 1 | Review | 103.114.11.37:8081 | token=scn |
+| Star Sports Select 2 | Review | 103.114.11.37:8081 | token=scn |
 
 ## Xtream-Style Credential Paths
 
@@ -116,32 +115,19 @@ Worker routes are relayed endpoints, not direct broadcaster sources. The Sananda
 
 | Channel | Group | Host |
 |---|---|---|
-| ATN Bangla | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | ATN News | Backup | iptv-proxy.ahmed-bd-org.workers.dev |
-| Bangla TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| Bangla Vision | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Bhojpuri Cinema | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Boishakhi TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| Channel I | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| Channel S | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| DBC News | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| Enterr10 Bangla | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| Epic Music | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Jago News 24 | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Jamuna TV | Backup | iptv-proxy.ahmed-bd-org.workers.dev |
 | Jamuna TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | ME TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Movie Bangla | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | News 24 | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| NTV | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | PTC Music | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| Rongeen TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| SA TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| SA TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| Sananda | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Somoy TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| Zee Bangla | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| Enter TV | Review | iptvlive.ahmed-bd-org.workers.dev |
+| Channel S | Review | iptvlive.ahmed-bd-org.workers.dev |
+| SA TV | Review | iptvlive.ahmed-bd-org.workers.dev |
 
 ## Hosted /api/play/ Relay Routes
 
