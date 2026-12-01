@@ -1,0 +1,968 @@
+channel,country,language,state,http_status,reason,content_type,bytes_received
+&pictures,IN,hin,inconclusive,0,Timeout,,0
+&pictures,IN,und,inconclusive,0,Connection,,0
+&TV International,IN,und,inconclusive,0,Other,,0
+&xplor,IN,und,inconclusive,0,Timeout,,0
+00s Replay,US,eng,inconclusive,401,HTTP 401,,0
+15+ Music,RU,und,inconclusive,0,DNS,,0
+1HD Music Television,RU,rus,fail,404,HTTP 404,,0
+2TV,LT,lit,ok,200,DASH manifest reachable,application/dash+xml,2091
+312 Kino,KG,kir;rus,inconclusive,0,Timeout,,0
+4ever Cinema,UA,ukr,inconclusive,403,HTTP 403,,0
+4ever Music,UA,eng,inconclusive,403,HTTP 403,,0
+50 Cent Action,US,eng,inconclusive,401,HTTP 401,,0
+70s Cinema,US,eng,inconclusive,401,HTTP 401,,0
+80s Rewind,US,eng,inconclusive,401,HTTP 401,,0
+8XM,PK,urd,inconclusive,0,Timeout,,0
+90s Throwback,US,eng,inconclusive,401,HTTP 401,,0
+9X Jhakaas,IN,mar,ok,206,HLS media segment reachable,video/mp2t,8192
+9X Tashan,IN,pan,ok,206,HLS media segment reachable,video/mp2t,8192
+9XM,IN,hin,inconclusive,403,HTTP 403,,0
+A-Plus TV,PK,und,inconclusive,400,HTTP 400,,0
+A1,RU,und,inconclusive,0,Timeout,,0
+A1,RU,und,inconclusive,0,Timeout,,0
+Aaj Entertainment,PK,und,inconclusive,0,Timeout,,0
+Aakaash Aath,IN,ben,inconclusive,0,Timeout,,0
+ACW UG TV,UG,und,inconclusive,0,Timeout,,0
+Adrenalina Pura TV,US,por;spa,inconclusive,401,HTTP 401,,0
+Adrenalina Pura TV Brazil,BR,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Afarin Baxcha,IQ,und,inconclusive,0,TLS,,0
+Afghan Nobel Movies,CA,und,inconclusive,0,Timeout,,0
+Al Sunnah TV,,und,fail,404,HTTP 404,,0
+Alba 2,,und,inconclusive,444,HTTP 444,,0
+Alba 3,,und,inconclusive,444,HTTP 444,,0
+Alba 4,,und,inconclusive,444,HTTP 444,,0
+Alegria TV,BO,und,inconclusive,0,DNS,,0
+Allegro,AR,ind,inconclusive,403,HTTP 403,,0
+alpha Cinema,RU,und,inconclusive,0,DNS,,0
+AMC (Afghanistan),AF,und,inconclusive,0,TLS,,0
+AMC (United States),US,und,inconclusive,0,Timeout,,0
+AMC Europe Romania,RO,und,inconclusive,0,DNS,,0
+AMC Latin America Brazil,BR,und,inconclusive,0,Connection,,0
+Amedia Hit,RU,rus,inconclusive,403,HTTP 403,,0
+Amedia Premium,RU,und,inconclusive,0,Timeout,,0
+American Heroes Channel,US,eng,inconclusive,444,HTTP 444,,0
+AMN TV,IN,tam,inconclusive,0,Timeout,,0
+AMusic Channel,NG,eng,inconclusive,0,Other,,0
+Animal Planet,IN,eng;hin;tam,inconclusive,444,HTTP 444,,0
+Animal Planet Latin America,US,und,inconclusive,403,HTTP 403,,0
+Antenne Vorarlberg [ ],AT,und,inconclusive,0,Connection,,0
+Apna Channel,PK,und,inconclusive,400,HTTP 400,,0
+Arena Sport 1 Premium (Serbia),RS,und,inconclusive,403,HTTP 403,,0
+Arena Sport 1 Premium (Slovenia),SI,und,inconclusive,403,HTTP 403,,0
+Arena Sport Premium M1,MK,und,inconclusive,403,HTTP 403,,0
+Arena Sport Premium M2,MK,und,inconclusive,403,HTTP 403,,0
+Arena Sport Premium M3,MK,und,inconclusive,403,HTTP 403,,0
+Armenia Premium,AM,hye,inconclusive,403,HTTP 403,,0
+ARY Musik,PK,und,inconclusive,403,HTTP 403,,0
+ARY News,PK,und,inconclusive,403,HTTP 403,,0
+AsiaN,KR,kor,inconclusive,444,HTTP 444,,0
+Asian Sony Max 2,IN,und,inconclusive,444,HTTP 444,,0
+ATN Bangla,BD,ben,inconclusive,0,Timeout,,0
+ATV (Pakistan),PK,und,inconclusive,400,HTTP 400,,0
+AVT Khyber,PK,und,inconclusive,400,HTTP 400,,0
+AXN Movies (Spain),ES,und,inconclusive,0,DNS,,0
+Ayna TV,BD,ben,inconclusive,0,Timeout,,0
+B4U Bhojpuri,IN,und,ok,206,HLS media segment reachable,video/mp2t,8192
+B4U Kadak,IN,hin,inconclusive,0,DNS,,0
+B4U Kadak,IN,hin,fail,404,HTTP 404,,0
+B4U Movies,IN,hin,inconclusive,0,Connection,,0
+B4U Movies,IN,hin,inconclusive,0,DNS,,0
+B4U Music,IN,hin,inconclusive,0,DNS,,0
+B4U Music,IN,hin,inconclusive,0,DNS,,0
+Babes TV,US,eng,inconclusive,444,HTTP 444,,0
+Babes TV Russia,,und,inconclusive,444,HTTP 444,,0
+Bang U,US,eng,inconclusive,444,HTTP 444,,0
+Bangla TV,BD,ben,inconclusive,0,Timeout,,0
+Bantul the Great,US,ben,inconclusive,0,TLS,,0
+Battlestar Galactica,US,eng,inconclusive,401,HTTP 401,,0
+Belarus-5,BY,und,inconclusive,400,HTTP 400,,0
+Bengali Beats,BD,ben,inconclusive,0,TLS,,0
+BET Comedy Movies,US,eng,inconclusive,401,HTTP 401,,0
+BET Visionaries,US,eng,inconclusive,401,HTTP 401,,0
+BIZ Cinema,UZ,uzb,inconclusive,403,HTTP 403,,0
+BIZ Music,UZ,uzb,inconclusive,403,HTTP 403,,0
+Black,UA,ukr,inconclusive,403,HTTP 403,,0
+Blaze,GB,eng,inconclusive,444,HTTP 444,,0
+Blokbaster,RU,rus,inconclusive,403,HTTP 403,,0
+Blonde,,und,inconclusive,444,HTTP 444,,0
+Bollywood,RU,hin,fail,404,HTTP 404,,0
+Bolt (Ukraine),UA,und,inconclusive,403,HTTP 403,,0
+Bom Cine,ES,spa,inconclusive,0,Timeout,,0
+Bonanza CA,US,und,inconclusive,401,HTTP 401,,0
+Box Kids TV,BR,por,inconclusive,0,Connection,,0
+Bravo Farsi TV,IR,und,inconclusive,0,TLS,,0
+BRIDGE,RU,rus,inconclusive,403,HTTP 403,,0
+BRIDGE Dance [ ],RU,und,inconclusive,403,HTTP 403,,0
+BRIDGE Deluxe,RU,und,inconclusive,0,Timeout,,0
+BRIDGE Deluxe,RU,rus,inconclusive,403,HTTP 403,,0
+BRIDGE Jazz [ ],RU,und,inconclusive,403,HTTP 403,,0
+BRIDGE Rap [ ],RU,und,inconclusive,403,HTTP 403,,0
+BRIDGE RNB [ ],RU,und,inconclusive,403,HTTP 403,,0
+BRIDGE Soul [ ],RU,und,inconclusive,403,HTTP 403,,0
+BRIDGE Symphony [ ],RU,und,inconclusive,403,HTTP 403,,0
+BRIDGE Vostok [ ],RU,und,inconclusive,403,HTTP 403,,0
+Brunette,,und,inconclusive,444,HTTP 444,,0
+BS Film,PK,und,inconclusive,0,DNS,,0
+BSTV (Pakistan),PK,und,inconclusive,0,DNS,,0
+BTV National,BD,ben,inconclusive,502,HTTP 502,,0
+BTV News,BD,ben,inconclusive,502,HTTP 502,,0
+Cadena Elite,ES,spa,inconclusive,0,Timeout,,0
+Canal 3 KMK TV,CR,und,inconclusive,0,TLS,,0
+Canal+ Action Europe,NL,und,inconclusive,0,DNS,,0
+Canal+ Action Europe Czechia,CZ,und,inconclusive,0,Timeout,,0
+Canal+ Action Europe Magyar,NL,und,inconclusive,0,Timeout,,0
+Canal+ Action Europe Slovakia,SK,und,inconclusive,0,Timeout,,0
+Canal+ Sport 2 SK,SK,slk,inconclusive,400,HTTP 400,,0
+Canal+ Sport 3 SK,SK,slk,inconclusive,400,HTTP 400,,0
+Canal+ Sport 4 SK,SK,slk,inconclusive,400,HTTP 400,,0
+Canal+ Sport 5 SK,SK,slk,inconclusive,400,HTTP 400,,0
+Canal+ Sport 6 SK,SK,slk,inconclusive,400,HTTP 400,,0
+Canal+ Sport 7 SK,SK,slk,inconclusive,400,HTTP 400,,0
+Canal+ Sport 8 SK,SK,slk,inconclusive,400,HTTP 400,,0
+Canal+ Sport SK,SK,slk,inconclusive,400,HTTP 400,,0
+Captain,IN,und,inconclusive,0,Timeout,,0
+Cartoon Network CEE Ukraine,UA,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Cartoon Network HD+,IN,und,inconclusive,0,Connection,,0
+Cartoon Network Latin America Brazil,BR,und,inconclusive,400,HTTP 400,,0
+CB24 TV,CA,ben,inconclusive,0,Timeout,,0
+CCTV-11,CN,zho,ok,206,HLS media segment reachable,video/mp2t,8192
+CCTV-14,CN,zho,ok,206,HLS media segment reachable,video/mp2t,8192
+CCTV-15,CN,ind;zho,ok,206,HLS media segment reachable,video/mp2t,8192
+CCTV-6,CN,zho,inconclusive,0,Connection,,0
+CCTV-6 [ ],CN,und,inconclusive,500,HTTP 500,,0
+CCTV-9,CN,zho,inconclusive,0,Timeout,,0
+CCTV-Billiards,CN,zho,ok,206,HLS media segment reachable,video/mp2t,8192
+CCTV-Golf & Tennis,CN,zho,ok,206,HLS media segment reachable,video/mp2t,8192
+CCTV-Storm Music,CN,zho,ok,206,HLS media segment reachable,video/mp2t,8192
+CCTV-Storm Theater,CN,zho,ok,206,HLS media segment reachable,video/mp2t,8192
+CCTV-The First Theater,CN,zho,ok,206,HLS media segment reachable,video/mp2t,8192
+CCTV-Weapon & Technology,CN,zho,ok,206,HLS media segment reachable,video/mp2t,8192
+CEACOM TV [ ],BO,und,fail,404,HTTP 404,,0
+Celestial Movies,HK,zho,inconclusive,401,HTTP 401,,0
+Channel 16,BD,ben,fail,404,HTTP 404,,0
+Channel S,BD,und,fail,404,HTTP 404,,0
+Channel S,GB,ben,fail,404,HTTP 404,,0
+Channel S,GB,ben,inconclusive,0,Timeout,,0
+Channel S,GB,ben,inconclusive,0,Timeout,,0
+CHC Action,CN,und,inconclusive,0,Timeout,,0
+Chinola TV,DO,und,inconclusive,0,DNS,,0
+Chithiram,IN,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Cine 666 by Pluto TV,DE,fra,ok,206,HLS media segment reachable,video/mp2t,8192
+Cine Action by Pluto TV,DE,fra,ok,206,HLS media segment reachable,video/mp2t,8192
+Cine Adrenalina,US,spa,inconclusive,401,HTTP 401,,0
+Cine Amor,US,spa,inconclusive,401,HTTP 401,,0
+Cine by Pluto TV,DE,fra,ok,206,HLS media segment reachable,video/mp2t,8192
+Cine Catastrophe by Pluto TV,DE,fra,ok,206,HLS media segment reachable,video/mp2t,8192
+Cine d'Asie by Pluto TV,DE,fra,ok,206,HLS media segment reachable,video/mp2t,8192
+Cine Familiar,US,spa,inconclusive,403,HTTP 403,,0
+Cine Hispano,US,spa,inconclusive,403,HTTP 403,,0
+Cine Horreur by Pluto TV,DE,fra,ok,206,HLS media segment reachable,video/mp2t,8192
+Cine Jomjomat,IN,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Cine Premiere,US,spa,inconclusive,401,HTTP 401,,0
+Cine Premium,US,spa,inconclusive,403,HTTP 403,,0
+Cine Retro by Pluto TV,DE,fra,ok,206,HLS media segment reachable,video/mp2t,8192
+Cine Romance by Pluto TV,DE,fra,ok,206,HLS media segment reachable,video/mp2t,8192
+Cine Sci-Fi by Pluto TV,DE,fra,ok,206,HLS media segment reachable,video/mp2t,8192
+Cine Terror,US,por;spa,inconclusive,401,HTTP 401,,0
+Cine Terror BR,US,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Cine Terror LatAm,US,und,inconclusive,401,HTTP 401,,0
+Cine Thrillers by Pluto TV,DE,fra,ok,206,HLS media segment reachable,video/mp2t,8192
+Cine Western by Pluto TV,DE,fra,ok,206,HLS media segment reachable,video/mp2t,8192
+Cine+ Classic,FR,und,inconclusive,0,Timeout,,0
+Cine+ Frisson,FR,und,inconclusive,0,Timeout,,0
+Cine34,IT,ita,inconclusive,403,HTTP 403,,0
+Cine34 [ ],IT,und,inconclusive,0,DNS,,0
+Cinecanal Panregional,US,spa,inconclusive,403,HTTP 403,,0
+CineLatino,MX,und,inconclusive,0,Timeout,,0
+Cinema,RU,rus,inconclusive,0,Timeout,,0
+Cinema (Mongolia),MN,und,ok,206,DASH manifest reachable,application/dash+xml,2942
+Cinema (Russia),RU,und,inconclusive,0,Timeout,,0
+CinemaWorld,MY,und,inconclusive,0,Connection,,0
+Cinemax 2 Central Europe,HU,eng;pol;ron,inconclusive,0,Timeout,,0
+Cinemax Asia,SG,cmn;eng;vie,inconclusive,0,Timeout,,0
+Cinemax Asia,SG,und,inconclusive,0,Connection,,0
+Cinemax Asia [ ],SG,und,ok,200,DASH manifest reachable,audio/vnd.3gpp.mpd,4659
+Cinemax Central Europe,HU,eng;pol,inconclusive,0,Timeout,,0
+City Eden KinoSemya [ ],RU,und,inconclusive,503,HTTP 503,,0
+Classic Movie Westerns,US,eng,inconclusive,401,HTTP 401,,0
+Classic Movies Channel,US,eng,inconclusive,401,HTTP 401,,0
+Classic Music,RU,rus,inconclusive,403,HTTP 403,,0
+Classica,US,und,inconclusive,401,HTTP 401,,0
+Clubbing TV France,FR,und,inconclusive,504,HTTP 504,,0
+CND Film Middle School Channel,CN,zho,inconclusive,403,HTTP 403,,0
+Colors,IN,hin,inconclusive,0,Connection,,0
+Colors Bangla,IN,ben,inconclusive,403,HTTP 403,,0
+Colors Bangla,IN,ben,inconclusive,0,Timeout,,0
+Colors Bangla Cinema,IN,ben,inconclusive,403,HTTP 403,,0
+Colors Bangla Cinema,IN,ben,inconclusive,0,Connection,,0
+Colors Cineplex,IN,hin,inconclusive,0,Connection,,0
+Colors Cineplex,IN,hin,inconclusive,403,HTTP 403,,0
+Colors Cineplex Bollywood,IN,hin,inconclusive,0,Other,,0
+Colors Cineplex Superhits,IN,hin,inconclusive,0,Other,,0
+Colors Infinity,IN,und,inconclusive,403,HTTP 403,,0
+Colors Rishtey,IN,hin,inconclusive,0,Other,,0
+Colors Rishtey,IN,hin,inconclusive,444,HTTP 444,,0
+Cooking Channel,US,eng,inconclusive,444,HTTP 444,,0
+Corazon TV,PA,und,inconclusive,0,Timeout,,0
+CTB Perth Movies Channel,AU,und,inconclusive,0,Timeout,,0
+Cuckold,,und,inconclusive,444,HTTP 444,,0
+Dance TV [ ],AR,und,inconclusive,0,DNS,,0
+DanceTV EDM Mainstage,EE,und,inconclusive,0,TLS,,0
+DanceTV Minimal Tech,EE,und,inconclusive,0,TLS,,0
+Day With A Pornstar,,und,fail,404,HTTP 404,,0
+DBC News,BD,ben,inconclusive,0,Network,,0
+DD National,IN,hin,inconclusive,0,Other,,0
+DD Punjabi,IN,pan,inconclusive,0,Other,,0
+DD Rajasthan,IN,hin,fail,404,HTTP 404,,0
+DD Uttar Pradesh,IN,,fail,404,HTTP 404,,0
+De Pelicula Plus,MX,spa,inconclusive,0,Connection,,0
+Deep House District,NL,und,inconclusive,0,Timeout,,0
+Deewana,IN,und,inconclusive,0,TLS,,0
+DeporTV,AR,und,inconclusive,403,HTTP 403,,0
+Destination America,US,eng,inconclusive,444,HTTP 444,,0
+Detskoe kino [ ],RU,und,inconclusive,503,HTTP 503,,0
+Dhamaal [ ],IN,und,inconclusive,0,Timeout,,0
+Disco Mix [ ],RO,und,inconclusive,403,HTTP 403,,0
+Discovery Asia Taiwan,TW,cmn;eng,inconclusive,0,Timeout,,0
+Discovery Bangla,,und,inconclusive,401,HTTP 401,,0
+Discovery Channel,US,eng,inconclusive,444,HTTP 444,,0
+Discovery Channel (India),IN,ben;eng;hin;kan;mal;mar;tam;tel,inconclusive,0,Connection,,0
+Discovery Channel East,US,eng,inconclusive,444,HTTP 444,,0
+Discovery Family,US,eng,inconclusive,444,HTTP 444,,0
+Discovery Life,US,eng,inconclusive,444,HTTP 444,,0
+Discovery Science,US,eng,inconclusive,444,HTTP 444,,0
+Discovery Velocity,US,eng,inconclusive,444,HTTP 444,,0
+Disney Channel (India),IN,hin;eng,inconclusive,0,Timeout,,0
+Disney Channel East,US,eng;spa,inconclusive,444,HTTP 444,,0
+Disney Channel Latin America Panregional,AR,und,inconclusive,403,HTTP 403,,0
+Disney Jr,US,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+Disney Jr,US,eng,inconclusive,444,HTTP 444,,0
+Disney Jr. Latin America,AR,por;spa,ok,200,HLS media segment reachable,video/mp2t,8192
+Disney Xd,US,eng;spa,inconclusive,444,HTTP 444,,0
+DM Sat,RS,srp,ok,206,HLS media segment reachable,video/mp2t,8192
+Dom kino,RU,rus,inconclusive,503,HTTP 503,,0
+Dom kino,RU,rus,inconclusive,403,HTTP 403,,0
+Dom kino Premium,RU,rus,inconclusive,403,HTTP 403,,0
+Dom kino Premium,RU,und,inconclusive,0,Timeout,,0
+Doraemon TV,US,eng,inconclusive,0,TLS,,0
+Dorama,RU,und,inconclusive,403,HTTP 403,,0
+DumDum,BR,und,inconclusive,400,HTTP 400,,0
+Duronto TV,BD,ben,inconclusive,0,Connection,,0
+Duronto TV,BD,ben,inconclusive,0,Timeout,,0
+DUST,US,eng,ok,206,HLS media segment reachable,binary/octet-stream,8192
+EBC Foreign Movie,TW,und,inconclusive,0,Timeout,,0
+Ekhon TV,BD,ben,inconclusive,0,TLS,,0
+El Chavo TV,MX,und,inconclusive,0,TLS,,0
+El Sol Network TV,EC,und,inconclusive,0,DNS,,0
+Enter TV,BD,ben,fail,404,HTTP 404,,0
+Enter TV,BD,ben,fail,404,HTTP 404,,0
+Enter TV,BD,ben,fail,404,HTTP 404,,0
+Enter-Film,UA,ukr,inconclusive,403,HTTP 403,,0
+Epic Bharat Digital,IN,und,inconclusive,403,HTTP 403,,0
+Epic Music,IN,hin,inconclusive,0,Timeout,,0
+Epic Parivar,IN,ben,inconclusive,403,HTTP 403,,0
+Epic TV Digital,IN,und,inconclusive,403,HTTP 403,,0
+Epix,US,eng,inconclusive,444,HTTP 444,,0
+Epix Hits,US,eng;spa,inconclusive,444,HTTP 444,,0
+Ero Xxx,,und,fail,404,HTTP 404,,0
+ESPN 2 Latin America,US,und,inconclusive,403,HTTP 403,,0
+ESPN 3 Latin America,US,und,inconclusive,403,HTTP 403,,0
+ESPN 4 Latin America,US,und,inconclusive,403,HTTP 403,,0
+ESPN 5 Latin America,US,und,inconclusive,403,HTTP 403,,0
+ESPN 6 Latin America,US,und,inconclusive,403,HTTP 403,,0
+ESPN 7 Latin America,US,und,inconclusive,403,HTTP 403,,0
+ESPN Latin America,US,und,inconclusive,403,HTTP 403,,0
+ESPN Latin America Colombia,CO,und,inconclusive,403,HTTP 403,,0
+ESPN Premium (Argentina),AR,und,inconclusive,403,HTTP 403,,0
+ESPN Premium Chile,CL,spa,inconclusive,0,Timeout,,0
+ESPN S2,,und,inconclusive,0,Timeout,,0
+ETV Cinema,IN,tel,inconclusive,0,DNS,,0
+ETV Plus,IN,tel,inconclusive,0,DNS,,0
+EU Music,UA,ukr,inconclusive,403,HTTP 403,,0
+Europa Plus TV,RU,und,inconclusive,0,Timeout,,0
+Europa Plus TV Belarus,BY,und,inconclusive,0,Connection,,0
+Eurosport,FR,eng,inconclusive,403,HTTP 403,,0
+Evil Angel,,und,inconclusive,444,HTTP 444,,0
+Evrokino,RU,rus,fail,404,HTTP 404,,0
+Evrokino,RU,und,inconclusive,403,HTTP 403,,0
+Express Entertainment,PK,und,inconclusive,0,Timeout,,0
+Exxxotica TV,,und,inconclusive,444,HTTP 444,,0
+Famatv [ ],PT,und,inconclusive,500,HTTP 500,,0
+FAN,RU,und,inconclusive,0,Timeout,,0
+Fap TV 6,,und,inconclusive,444,HTTP 444,,0
+Fashion TV,US,eng,inconclusive,403,HTTP 403,,0
+FashionTV (India),IN,und,inconclusive,0,Other,,0
+FashionTV (India),IN,,inconclusive,0,Other,,0
+FashionTV Europe,FR,und,inconclusive,504,HTTP 504,,0
+Feniks plus Kino,RU,und,inconclusive,0,Timeout,,0
+Film 4,GB,eng,inconclusive,444,HTTP 444,,0
+Film Cafe Romania,RO,und,inconclusive,0,DNS,,0
+Film Mania,HU,und,inconclusive,0,Timeout,,0
+Film1 Action,NL,eng;nld,inconclusive,403,HTTP 403,,0
+Film1 Drama,NL,nld,inconclusive,403,HTTP 403,,0
+Film1 Family,NL,nld,inconclusive,403,HTTP 403,,0
+Film1 Premiere,NL,nld,inconclusive,403,HTTP 403,,0
+Filmax,PK,urd,inconclusive,403,HTTP 403,,0
+Filmazia,PK,und,inconclusive,0,Timeout,,0
+FILMBOX+ Emotion Adria,PL,eng,inconclusive,403,HTTP 403,,0
+FILMBOX+ Emotion Romania,RO,und,inconclusive,0,DNS,,0
+FILMBOX+ Hits Adria,PL,eng,inconclusive,403,HTTP 403,,0
+FILMBOX+ Love & Crime Adria,PL,eng,inconclusive,403,HTTP 403,,0
+FILMBOX+ Love & Crime Bulgaria,BG,und,inconclusive,0,Timeout,,0
+FILMBOX+ One Bulgaria,BG,und,inconclusive,0,Timeout,,0
+FILMBOX+ One Nederland,PL,und,inconclusive,0,Timeout,,0
+FILMBOX+ One Ukraine & Baltics [ ],PL,und,inconclusive,403,HTTP 403,,0
+Filmes Suspense,US,por,ok,206,HLS media segment reachable,video/mp2t,8192
+Filmex [ ],MX,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Filmex Clasico [ ],MX,und,ok,206,HLS media segment reachable,video/mp2t,8192
+FilmRise Forensic Files [ ],US,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Flicks of Fury,US,eng,inconclusive,401,HTTP 401,,0
+FMTV,GB,spa,ok,206,HLS media segment reachable,video/mp2t,8192
+Folklore TV,PE,und,inconclusive,0,TLS,,0
+FomixTV,NL,nld,ok,206,HLS media segment reachable,video/mp2t,8192
+FON Music,US,eng,inconclusive,0,Timeout,,0
+Food Network,US,eng,inconclusive,444,HTTP 444,,0
+Formula 1 AntenaPlay,RO,und,inconclusive,403,HTTP 403,,0
+Fox Sports,AR,und,inconclusive,0,Timeout,,0
+France 4,FR,und,inconclusive,0,Connection,,0
+FrightFlix,US,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+Fuse,US,eng,inconclusive,444,HTTP 444,,0
+FXM,US,eng,inconclusive,444,HTTP 444,,0
+Galactica TV,PE,spa,fail,404,HTTP 404,,0
+Galaxy,ID,und,inconclusive,0,Timeout,,0
+Galaxy Premium,ID,und,inconclusive,0,Timeout,,0
+Galaxy TV [ ],UG,und,inconclusive,403,HTTP 403,,0
+GAZI TV,BD,ben,inconclusive,0,Connection,,0
+GAZI TV,BD,ben,inconclusive,0,Network,,0
+GEM Pixel,TR,und,inconclusive,0,DNS,,0
+Gex TV,CR,und,inconclusive,0,TLS,,0
+Ghost TV [ ],BR,und,inconclusive,0,TLS,,0
+Girlfriends Films,US,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+Global TV,BD,und,inconclusive,0,Timeout,,0
+GO TV,PY,und,inconclusive,0,Timeout,,0
+Go3 Sport 1,EE,eng,inconclusive,403,HTTP 403,,0
+God Stands Kids Club TV,PK,ara;eng;urd;zho,inconclusive,200,Empty response; not proof of a dead stream,application/vnd.apple.mpegurl,0
+God Stands Kids Club TV Arabic,PK,und,inconclusive,200,Empty response; not proof of a dead stream,application/vnd.apple.mpegurl,0
+God Stands Kids Club TV Chinese,PK,und,inconclusive,200,Empty response; not proof of a dead stream,application/vnd.apple.mpegurl,0
+God Stands Kids Club TV Urdu,PK,und,inconclusive,200,Empty response; not proof of a dead stream,application/vnd.apple.mpegurl,0
+Golden Premier,MX,spa,inconclusive,403,HTTP 403,,0
+Golden Premier 2,MX,spa,inconclusive,403,HTTP 403,,0
+Goldmines,IN,hin,inconclusive,0,Other,,0
+Goldmines Bollywood,IN,hin,inconclusive,0,Other,,0
+Goldmines Movies,IN,hin,ok,206,HLS media segment reachable,video/mp2t,8192
+Goldmines Movies,IN,hin,inconclusive,0,Other,,0
+Gopal Bhar TV,,und,inconclusive,0,TLS,,0
+GREAT! Movies,GB,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+GREAT! Romance,GB,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+H!t Music Channel,HU,und,inconclusive,0,Timeout,,0
+Halloween Non Stop,RO,ron,inconclusive,403,HTTP 403,,0
+HBO,US,eng;spa,inconclusive,444,HTTP 444,,0
+HBO (United States),US,und,inconclusive,0,Timeout,,0
+HBO Asia,SG,und,ok,200,DASH manifest reachable,audio/vnd.3gpp.mpd,4671
+HBO Asia SD [ ],SG,und,inconclusive,0,Connection,,0
+HBO Asia Taiwan,TW,und,inconclusive,0,Timeout,,0
+HBO East,CA,eng;spa,inconclusive,444,HTTP 444,,0
+HBO Hits,US,und,inconclusive,0,Timeout,,0
+HBO Hits Asia,SG,eng,inconclusive,0,Connection,,0
+HBO Mundi Latin America,US,spa,inconclusive,403,HTTP 403,,0
+HBO Signature,US,eng;spa,inconclusive,444,HTTP 444,,0
+HBO Signature Asia,SG,eng,inconclusive,0,Connection,,0
+HBO Xtreme Latin America,US,spa,inconclusive,403,HTTP 403,,0
+HBO Zone,US,eng;spa,inconclusive,444,HTTP 444,,0
+HerSphere [ ],US,und,ok,206,HLS media segment reachable,video/mp2t,8192
+history,IN,und,ok,206,HLS media segment reachable,video/mp2t,8192
+History,,und,inconclusive,444,HTTP 444,,0
+History Channel,HU,hun,inconclusive,444,HTTP 444,,0
+Hit,RU,und,inconclusive,403,HTTP 403,,0
+Hits 360 TV [ ],DO,und,inconclusive,0,Timeout,,0
+HITS Movies,SG,eng;ind,inconclusive,403,HTTP 403,,0
+HMTV (Nigeria),NG,und,ok,206,HLS media segment reachable,video/mp4,8192
+Hollywood,RU,und,inconclusive,0,Timeout,,0
+Hollywood Ukraine,UA,und,inconclusive,0,Timeout,,0
+HTV Argentina,AR,und,inconclusive,403,HTTP 403,,0
+Hungama,IN,eng,inconclusive,0,Connection,,0
+Hustler,,und,fail,404,HTTP 404,,0
+Id Investigation Discovery,US,eng,inconclusive,444,HTTP 444,,0
+iFilm 2,IR,fas,ok,206,HLS media segment reachable,video/mp2t,8192
+iFilm Arabic,IR,ara,ok,206,HLS media segment reachable,video/mp2t,8192
+iFilm English,IR,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+iFilm Persian,IR,fas,ok,206,HLS media segment reachable,video/mp2t,8192
+iFilm Persian,IR,fas,ok,200,HLS media segment reachable,text/plain; charset=utf-8,8192
+Illusion+,RU,rus,fail,404,HTTP 404,,0
+InRating TV,UA,ukr,inconclusive,403,HTTP 403,,0
+Investigation Discovery,GB,eng;hin,inconclusive,444,HTTP 444,,0
+Islamic TV,,und,fail,404,HTTP 404,,0
+Jalsha Movies,IN,ben,inconclusive,0,Connection,,0
+Jalwa TV,PK,urd,inconclusive,0,Timeout,,0
+Jiangsu Movie Channel,CN,und,inconclusive,0,Timeout,,0
+Jiangxi Movie Channel,CN,zho,inconclusive,403,HTTP 403,,0
+Jilin Movie Channel,CN,und,inconclusive,567,HTTP 567,,0
+Juice TV [ ],NZ,und,inconclusive,0,DNS,,0
+Kantipur Max [ ],NP,und,inconclusive,403,HTTP 403,,0
+Kapitan Fantastika,RU,und,inconclusive,403,HTTP 403,,0
+Karibena,PE,spa,inconclusive,0,Timeout,,0
+Kay2,PK,und,inconclusive,0,Timeout,,0
+Khushboo Bangla,IN,ben,fail,404,HTTP 404,,0
+Kids Zone,PK,und,inconclusive,0,Timeout,,0
+Kineko,RU,und,inconclusive,0,Timeout,,0
+Kineko,RU,und,inconclusive,0,Timeout,,0
+Kino 1 (Ukraine),UA,rus;ukr,inconclusive,403,HTTP 403,,0
+Kino 2,UA,rus,inconclusive,403,HTTP 403,,0
+Kino 24,RU,und,inconclusive,0,DNS,,0
+Kino TV,RU,und,fail,404,HTTP 404,,0
+Kino TV,RU,und,inconclusive,0,Timeout,,0
+KinoHit,RU,rus,inconclusive,403,HTTP 403,,0
+Kinoliving,UA,und,inconclusive,403,HTTP 403,,0
+Kinomix,RU,rus,inconclusive,0,Timeout,,0
+Kinopokaz,RU,rus,inconclusive,403,HTTP 403,,0
+Kinopremyera,RU,und,inconclusive,0,Timeout,,0
+KinoSat,RU,und,inconclusive,0,Timeout,,0
+Kinosemja,RU,rus,inconclusive,0,Timeout,,0
+Kinosemja,RU,rus,inconclusive,403,HTTP 403,,0
+Kinoseriya,RU,rus,inconclusive,0,Timeout,,0
+Kinouzhas,RU,und,inconclusive,0,Timeout,,0
+Kinouzhas,RU,rus,inconclusive,403,HTTP 403,,0
+Kinowood,UA,ukr,inconclusive,403,HTTP 403,,0
+Klasik [ ],HR,und,inconclusive,0,TLS,,0
+Komsan TV [ ],KH,und,inconclusive,0,Timeout,,0
+Kozoom TV,FR,eng;fra,inconclusive,503,HTTP 503,,0
+KpopTV Play,BR,und,inconclusive,0,TLS,,0
+Kral Pop TV,TR,tur,inconclusive,403,HTTP 403,,0
+L1 Max,PE,spa,ok,206,HLS media segment reachable,video/mp2t,8192
+La 98.1 TV [ ],HN,und,inconclusive,0,Timeout,,0
+La Kalle,CO,spa,inconclusive,0,Timeout,,0
+La Urban TV [ ],ES,und,inconclusive,0,TLS,,0
+Latina,PE,spa,inconclusive,444,HTTP 444,,0
+Law & Crime,US,eng,inconclusive,444,HTTP 444,,0
+LaXitosa Panama [ ],PA,und,inconclusive,0,TLS,,0
+LEO TV,CZ,ces,inconclusive,444,HTTP 444,,0
+Lifetime Movies,US,eng;spa,inconclusive,444,HTTP 444,,0
+Live Cams,,und,inconclusive,444,HTTP 444,,0
+Live Music Channel,RU,eng;rus,inconclusive,0,Connection,,0
+LRT Plius,LT,und,inconclusive,403,HTTP 403,,0
+LTN Family,PK,und,inconclusive,0,Timeout,,0
+M1 (Ukraine),UA,und,inconclusive,0,Timeout,,0
+M1 (Ukraine),UA,und,inconclusive,403,HTTP 403,,0
+M2 (Ukraine),UA,und,inconclusive,403,HTTP 403,,0
+Maasranga TV,,und,inconclusive,0,Timeout,,0
+Maasranga TV,BD,ben,inconclusive,0,Timeout,,0
+Maasranga TV,BD,ben,inconclusive,0,Timeout,,0
+MagentaMusik 360,DE,und,inconclusive,403,HTTP 403,,0
+Maimon TV Canal 3,DO,spa,fail,404,HTTP 404,,0
+Maincast Cybersport,UA,und,inconclusive,403,HTTP 403,,0
+Maincast Sport,UA,und,inconclusive,403,HTTP 403,,0
+Mango Mobile TV,IN,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Manoranjan Movies,IN,hin,inconclusive,0,Other,,0
+Marina TV,KW,und,inconclusive,0,TLS,,0
+Masala TV,PK,und,inconclusive,0,Timeout,,0
+Maxcine,US,und,inconclusive,0,TLS,,0
+Maxcine 2,US,und,inconclusive,0,TLS,,0
+Maxcine Comedy,US,und,inconclusive,0,TLS,,0
+Maxcine Family,US,und,inconclusive,0,TLS,,0
+Maxcine Kids,US,und,inconclusive,0,TLS,,0
+MBC TV,IN,ori,inconclusive,0,Timeout,,0
+MCM Top (France),FR,und,inconclusive,0,Timeout,,0
+MCM Top (Russia),RU,und,inconclusive,0,Timeout,,0
+MCN6 Music Channel,US,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+Mctv Big Dick,,und,fail,404,HTTP 404,,0
+Mctv Big Tits,,und,fail,404,HTTP 404,,0
+Mctv Pornstar,,und,fail,404,HTTP 404,,0
+Mctv Rough,,und,fail,404,HTTP 404,,0
+Medium (Germany),DE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Mehran TV,PK,und,inconclusive,0,Timeout,,0
+Mei Ah Movie Channel,HK,und,inconclusive,0,Timeout,,0
+Mei Ah Movie Channel,HK,zho,inconclusive,0,Timeout,,0
+Merry Christmas from Viafree,SE,dan;eng;nor;swe,ok,206,HLS media segment reachable,video/mp2t,8192
+Merry Christmas from Viafree DK,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Merry Christmas from Viafree NO,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Metropolitana del Cuzco,PE,spa,fail,404,HTTP 404,,0
+Mezzo,FR,und,inconclusive,403,HTTP 403,,0
+Mezzo,FR,und,inconclusive,0,Timeout,,0
+Mezzo Live,FR,eng,inconclusive,403,HTTP 403,,0
+Mi Musica Romantica,US,und,inconclusive,0,Timeout,,0
+Military History,US,eng,inconclusive,444,HTTP 444,,0
+Military History,US,und,inconclusive,403,HTTP 403,,0
+MNX,IN,und,inconclusive,0,Timeout,,0
+MNX,IN,eng,inconclusive,0,Timeout,,0
+Molahits TV,ES,cat,inconclusive,0,Other,,0
+Montones TV,DO,und,inconclusive,0,DNS,,0
+Mooz Dance HD [ ],RO,und,inconclusive,403,HTTP 403,,0
+Motortrend,US,eng,inconclusive,444,HTTP 444,,0
+Motu Patlu,,und,inconclusive,0,TLS,,0
+Movie Star,BG,bul,ok,206,HLS media segment reachable,video/mp2t,8192
+MovieBox,MN,mon,ok,206,DASH manifest reachable,application/dash+xml,2989
+Moviedome,DE,deu,ok,206,HLS media segment reachable,video/mp2t,8192
+Movieplex,US,eng;spa,inconclusive,444,HTTP 444,,0
+Movies Now,IN,eng,inconclusive,0,Connection,,0
+Movies Now,IN,eng,inconclusive,0,Connection,,0
+Movies Now,IN,eng,inconclusive,403,HTTP 403,,0
+Movies Now,IN,eng;tam,inconclusive,0,Timeout,,0
+Movies Now,IN,eng;tam,inconclusive,0,Timeout,,0
+Movies!,US,und,inconclusive,403,HTTP 403,,0
+MovieSmart Turk,TR,und,inconclusive,0,Other,,0
+MovieSphere CA,US,und,inconclusive,401,HTTP 401,,0
+Movify Kino,LV,und,inconclusive,0,DNS,,0
+MTV (India),IN,hin,inconclusive,403,HTTP 403,,0
+MTV Biggest Pop,US,eng;por;spa,inconclusive,401,HTTP 401,,0
+MTV Biggest Pop BR,US,und,ok,206,HLS media segment reachable,video/mp2t,8192
+MTV Biggest Pop CA,US,und,inconclusive,401,HTTP 401,,0
+MTV Biggest Pop LatAm,US,und,inconclusive,401,HTTP 401,,0
+MTV Classic,GB,eng,inconclusive,444,HTTP 444,,0
+MTV Classic BR,US,und,ok,206,HLS media segment reachable,video/mp2t,8192
+MTV Classic CA,US,und,inconclusive,401,HTTP 401,,0
+MTV Classic LatAm,US,und,inconclusive,401,HTTP 401,,0
+MTV Flow Latino,US,und,inconclusive,401,HTTP 401,,0
+MTV Flow Latino LatAm,US,und,inconclusive,401,HTTP 401,,0
+MTV Spankin' New,US,und,inconclusive,401,HTTP 401,,0
+MTV Spankin' New CA,US,und,inconclusive,401,HTTP 401,,0
+Music [ ],KG,und,inconclusive,403,HTTP 403,,0
+Music Box Brazil,BR,und,inconclusive,0,Connection,,0
+Music Mastii,IN,hin,inconclusive,0,TLS,,0
+Muzhskoe kino,RU,rus,inconclusive,403,HTTP 403,,0
+Muzyka Pervogo,RU,und,inconclusive,503,HTTP 503,,0
+Muzyka Pervogo,RU,rus;ukr,inconclusive,403,HTTP 403,,0
+My Cinema [ ],ID,und,inconclusive,0,DNS,,0
+My TV,BD,ben,inconclusive,0,Timeout,,0
+Nano,RU,und,inconclusive,403,HTTP 403,,0
+Nash Kinopokaz,RU,rus,inconclusive,0,Connection,,0
+Nashe,RU,rus,inconclusive,403,HTTP 403,,0
+Nashe Lubimoe Kino,RU,und,inconclusive,0,Timeout,,0
+Nashe Lubimoe Kino Ukraine,UA,rus;ukr,inconclusive,403,HTTP 403,,0
+Nashe muzhskoe,RU,rus,inconclusive,403,HTTP 403,,0
+Nat Geo TV,US,eng,inconclusive,0,Connection,,0
+Nat Geo Wild,IN,eng;hin;kan;mal;tel;tam;ben;mar,inconclusive,444,HTTP 444,,0
+National Geographic,US,eng,inconclusive,444,HTTP 444,,0
+National Geographic,US,eng,inconclusive,444,HTTP 444,,0
+NDTV Good Times,IN,und,ok,206,HLS media segment reachable,video/mp2t,8192
+NEW K.MOVIES,US,und,inconclusive,400,HTTP 400,,0
+NewFlix,IR,und,inconclusive,0,TLS,,0
+NEWS 21 BANGLA,BD,und,fail,404,HTTP 404,,0
+NHL AntenaPlay,RO,und,inconclusive,403,HTTP 403,,0
+Nick Bangla,BD,ben,inconclusive,0,Connection,,0
+Nick Jr East,US,eng,inconclusive,444,HTTP 444,,0
+Nick Jr. (India),IN,und,inconclusive,0,Timeout,,0
+Nickelodeon,CA,eng,inconclusive,444,HTTP 444,,0
+Nickelodeon (India),IN,und,inconclusive,0,Timeout,,0
+Niki Junior,UA,und,inconclusive,403,HTTP 403,,0
+Nolly Africa,GB,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+NonStop Kung Fu,SE,dan;eng;fin;nor;swe,ok,206,HLS media segment reachable,video/mp2t,8192
+NonStop Kung Fu DK,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+NonStop Kung Fu NO,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Now 70s,US,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+Now 80s,US,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+O! International,RU,und,inconclusive,503,HTTP 503,,0
+Okko Futbol,RU,und,inconclusive,400,HTTP 400,,0
+Oman Sports TV,OM,ara;eng,ok,206,HLS media segment reachable,video/mp2t,8192
+Only Music,IN,hin,fail,404,HTTP 404,,0
+Oscar Movies Bhojpuri,IN,bho,fail,404,HTTP 404,,0
+OSN Movies Action,AE,und,inconclusive,0,Timeout,,0
+Ostrosyuzhetnoye,RU,rus,inconclusive,403,HTTP 403,,0
+Outdoor Channel,US,eng,inconclusive,0,DNS,,0
+Paighan TV,PK,urd,inconclusive,0,Timeout,,0
+Pakapaka,AR,spa,inconclusive,0,Timeout,,0
+Pantalla Clasica EC [ ],EC,und,inconclusive,0,TLS,,0
+Paramount+ Picks,US,eng,inconclusive,401,HTTP 401,,0
+Pashto 1,PK,und,inconclusive,0,Timeout,,0
+Penthouse After Midnight,US,eng,inconclusive,444,HTTP 444,,0
+Penthouse Black,US,eng,inconclusive,444,HTTP 444,,0
+Penthouse Naughty Nights,US,eng,inconclusive,444,HTTP 444,,0
+Penthouse Passion,US,eng,inconclusive,444,HTTP 444,,0
+Penthouse Reality TV,US,eng,inconclusive,444,HTTP 444,,0
+Penthouse TV,,und,inconclusive,444,HTTP 444,,0
+Periyar Vision,IN,,ok,206,HLS media segment reachable,video/mp2t,8192
+Persiana Latino,FR,und,inconclusive,0,TLS,,0
+Pink Erotic 1,,und,inconclusive,444,HTTP 444,,0
+Pink Erotic 2,,und,inconclusive,444,HTTP 444,,0
+Pink Erotic 3,,und,inconclusive,444,HTTP 444,,0
+Pink Erotic 5,,und,fail,404,HTTP 404,,0
+Pink Erotic 5,,und,inconclusive,444,HTTP 444,,0
+Pink Erotic 7,,und,inconclusive,444,HTTP 444,,0
+Pink Erotic 8,,und,inconclusive,444,HTTP 444,,0
+Pixel TV,UA,und,inconclusive,403,HTTP 403,,0
+PK Sports,PK,urd,inconclusive,0,DNS,,0
+Play Entertainment,PK,und,inconclusive,0,Timeout,,0
+Play TV (Cameroon),CM,und,fail,404,HTTP 404,,0
+Plim Plim,AR,spa,inconclusive,0,Connection,,0
+Pluto Classic Movie Westerns,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV 90's Classics,DE,fra,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV A La Mexicana,US,spa,inconclusive,401,HTTP 401,,0
+Pluto TV Action (Sweden),SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Action (Sweden) DK,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Action (Sweden) NO,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Action (United States),US,und,inconclusive,401,HTTP 401,,0
+Pluto TV Action Movies,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Alberto Sordi,DE,ita,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Bang Bang,US,por,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Bud & Terence (Germany),DE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Bud & Terence (Sweden) DK,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Bud & Terence (Sweden) NO,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Catastrofes,DE,spa,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Christmas tutto l'anno,DE,ita,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Cine Accion,US,spa,inconclusive,401,HTTP 401,,0
+Pluto TV Cine Classicos,US,por,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Cine Comedia (Germany),DE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Cine Comedia (United States),US,und,inconclusive,401,HTTP 401,,0
+Pluto TV Cine Comedia (United States) BR,US,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Cine Comedia (United States) LatAm,US,und,inconclusive,401,HTTP 401,,0
+Pluto TV Cine Crime,US,por,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Cine Crimen,US,spa,inconclusive,401,HTTP 401,,0
+Pluto TV Cine de autor,DE,spa,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Cine Drama,US,por;spa,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Cine Drama LatAm,US,und,inconclusive,401,HTTP 401,,0
+Pluto TV Cine Estelar,US,spa,inconclusive,401,HTTP 401,,0
+Pluto TV Cine Familia,US,por;spa,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Cine Familia LatAm,US,und,inconclusive,401,HTTP 401,,0
+Pluto TV Cine Inspirador,US,spa,inconclusive,401,HTTP 401,,0
+Pluto TV Cine Romance,US,por;spa,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Cine Romantico,DE,spa,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Cine Sucessos,US,por,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Cine Suspenso,US,spa,inconclusive,401,HTTP 401,,0
+Pluto TV Cinema Italiano,DE,ita,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Cinema Orientale,DE,ita,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Comedias Romanticas,DE,spa,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Comedies Cultes,DE,fra,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Comedy Movies,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Crime Drama,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Crime Drama CA,US,und,inconclusive,401,HTTP 401,,0
+Pluto TV Crime Movies,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Cult Films (Germany),DE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Cult Films (United States),US,und,inconclusive,401,HTTP 401,,0
+Pluto TV Danske klassikere,SE,dan,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Drama,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Drama Movies,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Estrellas de Accion,US,spa,inconclusive,401,HTTP 401,,0
+Pluto TV Family Movie Club,DE,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Fantasy & Horror,DE,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Ficcao Cientifica,US,por,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Film (Germany),DE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Film (Sweden),SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Film (Sweden) DK,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Film (Sweden) NO,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Film Azione,DE,ita,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Film Commedia,DE,ita,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Film Romantici,DE,ita,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Film Storici,DE,ita,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Film Thriller,DE,ita,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Filmes Acao,US,por,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Filmes Aventura,US,por,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Filmes de Luta,US,por,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Filmes Nacionais,US,por,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Franchise Favorites,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Haialarm,DE,deu,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Harlequin,SE,dan;eng;fin;nor;swe,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Harlequin DK,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Harlequin NO,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Horror (Sweden),SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Horror (Sweden) DK,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Horror (Sweden) NO,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Horror (United States),US,und,inconclusive,401,HTTP 401,,0
+Pluto TV Horror (United States) CA,US,und,inconclusive,401,HTTP 401,,0
+Pluto TV Humor (Sweden),SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Icons,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Invasion Alien,DE,spa,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV John Wayne,SE,dan;eng;fin;nor;swe,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV John Wayne DK,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV John Wayne NO,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Komedi,SE,eng;swe,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Komedie,SE,nor,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Kult Comedies,DE,deu,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Kultfilm,SE,dan,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Kultfilme,DE,deu,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Kultfilmer,SE,eng;nor;swe,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Kultfilmer NO,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Legami Letali,DE,ita,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Movies,DE,deu;eng,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Movies GB,DE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Netmovies,US,por,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Notti di Passione,DE,ita,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Nuestro Cine,US,spa,inconclusive,401,HTTP 401,,0
+Pluto TV Paranormal (Sweden),SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Paranormal (Sweden) DK,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Psycho,DE,spa,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Reaction,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Retro Action Movies,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Romance,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Romantik,SE,dan;eng;swe,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Romantik DK,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Romantikk,SE,nor,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Sci-Fi (Sweden),SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Sci-Fi (Sweden) DK,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Sci-Fi (Sweden) NO,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Sci-Fi (United States),US,und,inconclusive,401,HTTP 401,,0
+Pluto TV Sci-Fi (United States) CA,US,und,inconclusive,401,HTTP 401,,0
+Pluto TV Sci-Fi (United States) LatAm,US,und,inconclusive,401,HTTP 401,,0
+Pluto TV Serie Sci-Fi,DE,ita,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Spotlight,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Staff Picks,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Star Trek (Germany),DE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Star Trek (Sweden),SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Terror,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Thrillers,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Toto,DE,ita,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Trending Now,US,eng,inconclusive,401,HTTP 401,,0
+Pluto TV Western,DE,deu;ita;spa,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Western ES,DE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Western IT,DE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Westerns (Germany),DE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Westerns (United States),US,und,inconclusive,401,HTTP 401,,0
+Pluto TV Westerns (United States) CA,US,und,inconclusive,401,HTTP 401,,0
+Pluto TV Wild West,SE,dan;eng;fin;nor;swe,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Wild West DK,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Wild West NO,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Pluto TV Zombies,DE,spa,ok,206,HLS media segment reachable,video/mp2t,8192
+Pocket Films,IN,hin,inconclusive,0,Other,,0
+Pogo,IN,hin,inconclusive,0,Connection,,0
+Popular Science,US,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+PORNBOX: MASSAGE ROOMS,,und,fail,404,HTTP 404,,0
+PORNBOX: SLIM,,und,fail,404,HTTP 404,,0
+Premialnoe,RU,rus,inconclusive,403,HTTP 403,,0
+Pro Cinema,RO,ron,inconclusive,400,HTTP 400,,0
+Prokino,UA,und,inconclusive,0,Timeout,,0
+PTV Sports,PK,und,inconclusive,0,Timeout,,0
+PTV Sports,PK,urd,inconclusive,0,Connection,,0
+Pure Babes,US,eng,inconclusive,444,HTTP 444,,0
+Pure Flix TV [ ],US,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Q TV,IN,,inconclusive,0,Other,,0
+Qmusic,NL,und,inconclusive,403,HTTP 403,,0
+QTV-3,CN,und,inconclusive,0,Timeout,,0
+Quiero Musica en mi Idioma,AR,spa,inconclusive,403,HTTP 403,,0
+Quran,,und,fail,404,HTTP 404,,0
+Raj TV,IN,tam,inconclusive,400,HTTP 400,,0
+Rajdhani TV,BD,ben,fail,404,HTTP 404,,0
+Rajdhani TV,BD,asm,fail,404,HTTP 404,,0
+Rakuten TV Action Movies Austria,AT,und,inconclusive,504,HTTP 504,,0
+Rakuten TV Comedy Movies Austria,AT,und,inconclusive,504,HTTP 504,,0
+Rakuten TV Drama Movies Austria,AT,und,inconclusive,504,HTTP 504,,0
+Rakuten TV Family Movies Austria,AT,und,inconclusive,504,HTTP 504,,0
+Rakuten TV Family Movies Switzerland,CH,und,inconclusive,504,HTTP 504,,0
+Rawhide (United States),US,und,inconclusive,401,HTTP 401,,0
+Rawhide (United States) CA,US,und,inconclusive,401,HTTP 401,,0
+Retromusica Television,CL,spa,ok,206,HLS media segment reachable,video/mp2t,8192
+Ritoque TV,CL,spa,inconclusive,0,Connection,,0
+Rock & Pop,AR,spa,inconclusive,403,HTTP 403,,0
+Rodnoe Kino,RU,rus,inconclusive,403,HTTP 403,,0
+Rotana Cinema Egypt [ ],EG,und,inconclusive,403,HTTP 403,,0
+Rotana Cinema KSA [ ],SA,und,inconclusive,403,HTTP 403,,0
+RTV,BD,ben,inconclusive,0,Timeout,,0
+RTV (Bangladesh),BD,ben,inconclusive,0,Timeout,,0
+Runtime,US,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+Rupashi Bangla TV,BD,und,inconclusive,0,Timeout,,0
+Russian Extreme Ultra,RU,rus,inconclusive,0,Connection,,0
+Russian Night,,und,fail,404,HTTP 404,,0
+Russkiy Bestseller,RU,rus,inconclusive,403,HTTP 403,,0
+Russkiy Detektiv,RU,rus,inconclusive,403,HTTP 403,,0
+Russkiy Illusion,RU,und,inconclusive,0,Timeout,,0
+Russkiy roman,RU,rus,inconclusive,0,Timeout,,0
+SA TV,BD,ben,ok,206,HLS media segment reachable,video/mp2t,8192
+SA TV,BD,ben,ok,206,HLS media segment reachable,video/mp2t,8192
+SA TV,BD,ben,inconclusive,0,Timeout,,0
+SAB TV,PK,und,inconclusive,0,Timeout,,0
+Salsa Gorda Television,CO,und,inconclusive,0,TLS,,0
+Scares by Shudder,US,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+SensaCine TV x Pluto,DE,spa,ok,206,HLS media segment reachable,video/mp2t,8192
+Setanta Sports 1 Eurasia,IE,eng;rus,inconclusive,403,HTTP 403,,0
+Setanta Sports 2 Eurasia,IE,rus,inconclusive,403,HTTP 403,,0
+Shanson TV,RU,und,inconclusive,0,Connection,,0
+Shemaroo Bollywood,IN,hin,inconclusive,0,Other,,0
+Shemaroo Bollywood,IN,hin,inconclusive,0,Other,,0
+Shemaroo Filmi Gaane,IN,hin,inconclusive,403,HTTP 403,,0
+Shiksha TV,IN,ben,inconclusive,0,Timeout,,0
+Shokiruyushchee,RU,rus,inconclusive,403,HTTP 403,,0
+Shot TV,RU,und,inconclusive,0,Timeout,,0
+Sky Cinema Action,IT,und,inconclusive,403,HTTP 403,,0
+Sky Cinema Collection,IT,und,inconclusive,403,HTTP 403,,0
+Sky Cinema Due,IT,ita,inconclusive,403,HTTP 403,,0
+Sky Cinema Family,IT,und,inconclusive,403,HTTP 403,,0
+Sky Cinema Suspense,IT,und,inconclusive,403,HTTP 403,,0
+Sky Cinema Uno,IT,und,inconclusive,403,HTTP 403,,0
+Smithsonian Channel,US,eng,inconclusive,444,HTTP 444,,0
+Smotrim 100% Detskoe,RU,rus,ok,206,HLS media segment reachable,video/mp2t,8192
+Smotrim 100% Fakty,RU,rus,ok,206,HLS media segment reachable,video/mp2t,8192
+Smotrim 100% Gorkogo,RU,rus,ok,206,HLS media segment reachable,video/mp2t,8192
+Smotrim 100% Klassika,RU,rus,ok,206,HLS media segment reachable,video/mp2t,8192
+Smotrim 100% Klassika,RU,rus,ok,206,HLS media segment reachable,video/mp2t,8192
+Sonic,IN,und,inconclusive,0,Timeout,,0
+Sony Aath,IN,ben,inconclusive,403,HTTP 403,,0
+Sony Aath,IN,ben,inconclusive,0,Timeout,,0
+Sony Aath,IN,ben,inconclusive,0,TLS,,0
+Sony BBC Earth,IN,und,inconclusive,0,Timeout,,0
+Sony Entertainment Television,IN,hin,inconclusive,403,HTTP 403,,0
+Sony Entertainment Television,IN,hin,inconclusive,403,HTTP 403,,0
+Sony Max,IN,hin,inconclusive,0,Connection,,0
+Sony Max,IN,hin,inconclusive,403,HTTP 403,,0
+Sony Max,IN,und,inconclusive,0,Timeout,,0
+Sony Max,IN,hin,inconclusive,444,HTTP 444,,0
+Sony Movies,US,eng,inconclusive,444,HTTP 444,,0
+Sony Movies,US,eng,inconclusive,400,HTTP 400,,0
+Sony Movies (Brazil),BR,und,inconclusive,0,Timeout,,0
+Sony Movies Latin America,US,und,inconclusive,0,Timeout,,0
+Sony Pal,IN,hin,inconclusive,403,HTTP 403,,0
+Sony Pal,IN,,inconclusive,0,Other,,0
+Sony Pix,IN,eng;hin;tam;tel,inconclusive,0,Timeout,,0
+Sony Sports Ten 3,IN,eng;hin,ok,206,HLS media segment reachable,video/mp2t,8192
+Sony Wah,IN,hin,inconclusive,0,Other,,0
+Sony Yay!,IN,hin;tam;tel;ben;mar;mal;kan;ori;eng,inconclusive,451,HTTP 451,,0
+Sony Yay!,IN,hin,inconclusive,0,Timeout,,0
+Sooriyan TV,CA,tam,inconclusive,0,TLS,,0
+South Movies,IN,hin,inconclusive,0,TLS,,0
+Spondon,IN,asm,inconclusive,0,TLS,,0
+Sport 1 (Ukraine),UA,und,inconclusive,403,HTTP 403,,0
+Sport 1 Baltic,UA,und,inconclusive,403,HTTP 403,,0
+Sport 2 (Ukraine),UA,ukr,inconclusive,403,HTTP 403,,0
+Sport 3,UA,und,inconclusive,403,HTTP 403,,0
+Sport 4,UA,ukr,inconclusive,403,HTTP 403,,0
+Sport TV,BY,und,inconclusive,400,HTTP 400,,0
+Sportivnyy,RU,rus,ok,206,HLS media segment reachable,video/mp2t,8192
+Sports Television,KP,und,inconclusive,403,HTTP 403,,0
+Squirrel,ES,spa,inconclusive,0,Timeout,,0
+Star Bharat,IN,hin,inconclusive,0,Connection,,0
+Star Cinema,RU,und,inconclusive,403,HTTP 403,,0
+Star Cinema,RU,und,inconclusive,0,Timeout,,0
+Star Gold,IN,und,inconclusive,0,Timeout,,0
+Star Gold,IN,und,inconclusive,0,Connection,,0
+Star Gold 2,IN,hin,inconclusive,0,Timeout,,0
+Star Gold Romance,IN,hin,inconclusive,0,Timeout,,0
+Star Gold Select,IN,hin,inconclusive,0,Timeout,,0
+Star Jalsha,IN,ben,inconclusive,0,Connection,,0
+Star Jalsha,IN,ben,inconclusive,403,HTTP 403,,0
+Star Kiran,IN,und,inconclusive,403,HTTP 403,,0
+Star Movies,IN,eng,inconclusive,0,Connection,,0
+Star Movies (India),IN,und,inconclusive,0,Timeout,,0
+Star Movies (Portugal),PT,und,inconclusive,0,Timeout,,0
+Star Movies (Slovenia),SI,und,inconclusive,0,Connection,,0
+Star Movies Select,IN,eng,inconclusive,0,Timeout,,0
+Star Movies Select,IN,eng,inconclusive,0,Connection,,0
+Star Movies Select,IN,eng,inconclusive,0,Timeout,,0
+Star News,BD,ben,inconclusive,0,Connection,,0
+Star Sports 2,IN,eng,inconclusive,403,HTTP 403,,0
+Star Sports 2 Telugu,IN,und,inconclusive,0,Timeout,,0
+Star Sports Khel,IN,hin,ok,206,HLS media segment reachable,video/mp2t,8192
+Star Sports Select 1,IN,eng,inconclusive,403,HTTP 403,,0
+Star Sports Select 1,IN,eng,inconclusive,0,Connection,,0
+Star Tamil Television,LK,und,inconclusive,0,Timeout,,0
+Star Trek Movies,SE,dan;eng;nor;swe,ok,206,HLS media segment reachable,video/mp2t,8192
+Star Trek Movies NO,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Star Utsav,IN,hin,inconclusive,0,Other,,0
+Star Utsav Movies,IN,hin,inconclusive,0,Other,,0
+StarPlus (India),IN,hin,inconclusive,0,Timeout,,0
+START Air,RU,rus,fail,404,HTTP 404,,0
+Stingray Cityscapes,CA,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+Stingray Cozy Cafe,CA,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+Sun Bangla,IN,ben,inconclusive,0,Connection,,0
+Sun TV,IN,und,inconclusive,403,HTTP 403,,0
+Sunnah TV,SA,ara,fail,404,HTTP 404,,0
+Super One,,und,fail,404,HTTP 404,,0
+Suspilne. Sport,UA,und,inconclusive,403,HTTP 403,,0
+Taaza TV,IN,und,fail,404,HTTP 404,,0
+Tamasha,IR,fas,ok,200,HLS media segment reachable,text/plain; charset=utf-8,8192
+TCM [ ],US,und,ok,206,HLS media segment reachable,video/mp2t,8192
+TCM West [ ],US,und,inconclusive,0,Other,,0
+TeleHit,MX,eng;spa,inconclusive,403,HTTP 403,,0
+TF1 Series Films,FR,und,inconclusive,0,Connection,,0
+Thanthi One,IN,und,inconclusive,0,Timeout,,0
+The Country Network,US,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+The Q India,US,hin,ok,206,HLS media segment reachable,video/mp2t,8192
+Thrill,HK,und,inconclusive,403,HTTP 403,,0
+Tigo Sports (Paraguay),PY,und,inconclusive,403,HTTP 403,,0
+TiJi,RU,und,inconclusive,403,HTTP 403,,0
+Tochka.rf,RU,rus,inconclusive,403,HTTP 403,,0
+Tom And Jerry,DO,und,inconclusive,0,TLS,,0
+Tom and Jerry,DO,eng,inconclusive,0,TLS,,0
+Trace Africa,FR,eng;fra,inconclusive,403,HTTP 403,,0
+Trace Afrikora,FR,fra,inconclusive,403,HTTP 403,,0
+Trace Ayiti,FR,fra,inconclusive,403,HTTP 403,,0
+Trace Brazuca,FR,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Trace Caribbean,FR,fra,inconclusive,403,HTTP 403,,0
+Trace Gospel,FR,fra,inconclusive,403,HTTP 403,,0
+Trace Gospel Nigeria and East Africa,FR,eng,inconclusive,403,HTTP 403,,0
+Trace Gospel Southern Africa,FR,fra,inconclusive,403,HTTP 403,,0
+Trace Ivoire,FR,fra,inconclusive,403,HTTP 403,,0
+Trace Jama,FR,eng,inconclusive,403,HTTP 403,,0
+Trace Kitoko,FR,fra,inconclusive,403,HTTP 403,,0
+Trace Latina,FR,und,inconclusive,403,HTTP 403,,0
+Trace Mboa,FR,fra,inconclusive,403,HTTP 403,,0
+Trace Muzika,FR,fra,inconclusive,403,HTTP 403,,0
+Trace Mziki,FR,eng,inconclusive,403,HTTP 403,,0
+Trace Naija,FR,eng,inconclusive,403,HTTP 403,,0
+Trace Ngoma,FR,eng,inconclusive,403,HTTP 403,,0
+Trace Sport Stars,FR,und,inconclusive,403,HTTP 403,,0
+Trace Toca,FR,por,inconclusive,403,HTTP 403,,0
+Trace UK,GB,eng,inconclusive,403,HTTP 403,,0
+Trace Urban,FR,eng;fra;por,inconclusive,403,HTTP 403,,0
+Trace Urban Africa Franco,FR,und,inconclusive,403,HTTP 403,,0
+Trace Urban Caribbean And Indian Ocean,FR,und,inconclusive,403,HTTP 403,,0
+Trace Urban International,FR,und,inconclusive,403,HTTP 403,,0
+Trace Urban Southern Africa,FR,und,inconclusive,403,HTTP 403,,0
+Trace Vanilla Islands,FR,fra,inconclusive,403,HTTP 403,,0
+Traditional TV,RO,ron,inconclusive,503,HTTP 503,,0
+Travel Channel East,US,eng,inconclusive,444,HTTP 444,,0
+Travelxp,IN,eng;hin;ben,inconclusive,403,HTTP 403,,0
+TRT Cocuk,TR,tur,inconclusive,403,HTTP 403,,0
+Turner Classic Movies,US,eng,inconclusive,444,HTTP 444,,0
+TV 21 International,RU,rus,inconclusive,0,Connection,,0
+TV1000,BG,und,inconclusive,403,HTTP 403,,0
+VAM TV,CW,eng;nld;pap,inconclusive,200,"HTML/JSON response may be an access restriction, not media",text/html; charset=utf-8,14
+Velvet. European Movies,RU,und,inconclusive,0,Timeout,,0
+Velvet. Golden Collection,RU,und,inconclusive,0,Timeout,,0
+Velvet. Scary,RU,und,inconclusive,0,Timeout,,0
+Velvet. Sovetskoe Kino,RU,und,inconclusive,0,Timeout,,0
+Vevo Pop,US,eng,inconclusive,0,DNS,,0
+VH1,US,eng,inconclusive,444,HTTP 444,,0
+VH1,US,eng,inconclusive,444,HTTP 444,,0
+Viafree Movies,SE,dan;eng;nor;swe,ok,206,HLS media segment reachable,video/mp2t,8192
+Viafree Movies DK,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Viafree Movies NO,SE,und,ok,206,HLS media segment reachable,video/mp2t,8192
+Viasat Kino (Ukraine),UA,und,inconclusive,0,Timeout,,0
+Viasat Kino Action,UA,eng;lat;rus,inconclusive,0,Timeout,,0
+Viasat Kino Balkan,UA,und,inconclusive,403,HTTP 403,,0
+viju History,RU,und,inconclusive,400,HTTP 400,,0
+viju TV1000,RU,rus,inconclusive,0,Connection,,0
+viju TV1000 action,RU,rus,inconclusive,0,Connection,,0
+viju TV1000 action,RU,rus,inconclusive,403,HTTP 403,,0
+viju TV1000 novella,RU,rus,inconclusive,0,Connection,,0
+viju TV1000 russkoe,RU,rus,inconclusive,0,Connection,,0
+viju+ Megahit,RU,rus,inconclusive,0,Connection,,0
+viju+ Premiere,RU,rus,inconclusive,0,Connection,,0
+viju+ Sport,RU,rus,inconclusive,0,Connection,,0
+viju+ Sport,RU,und,inconclusive,403,HTTP 403,,0
+VIVA Russia,RU,und,inconclusive,0,TLS,,0
+Vivid Red,,und,fail,404,HTTP 404,,0
+Vivid TV Europe,GB,eng,inconclusive,444,HTTP 444,,0
+Vixen,,und,inconclusive,444,HTTP 444,,0
+Vokta TV,BD,und,inconclusive,403,HTTP 403,,0
+VTU,IN,und,inconclusive,0,DNS,,0
+Waseb TV,PK,urd,inconclusive,0,Timeout,,0
+Watch it Scream!,US,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+wedotv Movies UK [ ],GB,,ok,206,HLS media segment reachable,video/mp2t,8192
+World Fishing Network,US,eng,inconclusive,444,HTTP 444,,0
+X Level Media,AR,spa,fail,404,HTTP 404,,0
+XITE Reggae Vibes,NL,eng,ok,206,HLS media segment reachable,video/mp2t,8192
+Xy Max,,und,fail,404,HTTP 404,,0
+Yes Movies Action,IL,heb,inconclusive,403,HTTP 403,,0
+ZB Cartoon,IN,ben,fail,404,HTTP 404,,0
+Zee 24 Ghanta,IN,und,inconclusive,0,Timeout,,0
+Zee Action,IN,hin,ok,206,HLS media segment reachable,video/mp2t,8192
+Zee Bangla,IN,ben,inconclusive,403,HTTP 403,,0
+Zee Bangla,IN,ben,inconclusive,0,Timeout,,0
+Zee Bangla Sonar,IN,und,inconclusive,0,Timeout,,0
+Zee Bangla Sonar,IN,ben,inconclusive,0,Connection,,0
+Zee Cine Classic,IN,hin,inconclusive,403,HTTP 403,,0
+Zee Cinema,IN,und,inconclusive,403,HTTP 403,,0
+Zee Cinema,IN,hin,inconclusive,0,Connection,,0
+Zee Cinema,IN,und,inconclusive,403,HTTP 403,,0
+Zee Cinema APAC,IN,,fail,404,HTTP 404,,0
+Zee Comedy Nation,IN,hin,inconclusive,403,HTTP 403,,0
+Zee Dil Se,IN,hin,inconclusive,403,HTTP 403,,0
+Zee Horror Nights,IN,hin,inconclusive,403,HTTP 403,,0
+Zee South Flix,IN,hin,inconclusive,403,HTTP 403,,0
+Zee Talkies,IN,mar,inconclusive,0,Timeout,,0
+Zee Tamil,IN,tam,fail,404,HTTP 404,,0
+Zee Tamil,IN,tam,inconclusive,403,HTTP 403,,0
+Zee Tamil [ ],IN,tam,inconclusive,403,HTTP 403,,0
+Zee Telugu,IN,,fail,404,HTTP 404,,0
+Zee Telugu,IN,,fail,404,HTTP 404,,0
+Zee Thirai,IN,tam,inconclusive,0,Timeout,,0
+Zee TV,IN,und,inconclusive,0,Connection,,0
+Zee TV,IN,und,inconclusive,403,HTTP 403,,0
+¡Viva Latino!,UA,ukr,inconclusive,403,HTTP 403,,0
