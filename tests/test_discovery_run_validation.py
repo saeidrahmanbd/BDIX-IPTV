@@ -1000,9 +1000,9 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             report = root / "report.md"
             registry = international_group_order.load_order()
             row = (
-                '#EXTINF:-1 tvg-id="ArgentinaMovie.ar" tvg-name="Argentina Movie" '
-                'tvg-country="AR" tvg-content="Movies" group-title="Argentina",Argentina Movie\\n'
-                'https://example.org/argentina-movie.m3u8\\n'
+                '#EXTINF:-1 tvg-id="BDTV.bd" tvg-name="Bangladesh Channel" '
+                'tvg-country="BD" group-title="Bangladesh",Bangladesh Channel\\n'
+                'https://example.org/bangladesh-channel.m3u8\\n'
             )
             playlist.write_text(
                 "#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\\n" + row,
