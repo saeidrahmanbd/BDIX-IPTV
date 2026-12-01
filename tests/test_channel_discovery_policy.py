@@ -586,6 +586,15 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertIsNone(candidate)
         self.assertIn("sports", reason)
 
+    def test_indian_and_pakistani_entertainment_are_allowed_but_adult_is_rejected(self):
+        for country, ident in (("India", "Entertainment.in"), ("Pakistan", "Entertainment.pk")):
+            attrs = {"tvg-id": ident, "tvg-country": "IN" if country == "India" else "PK", "group-title": "Entertainment"}
+            candidate, reason = evaluate(country, attrs, "Drama Entertainment", "https://example.org/entertainment.m3u8")
+            self.assertIsNotNone(candidate, reason)
+        adult = {"tvg-id": "Adult.pk", "tvg-country": "PK", "group-title": "Adult"}
+        candidate, reason = evaluate("Pakistan", adult, "Adult Channel", "https://example.org/adult.m3u8")
+        self.assertIsNone(candidate)
+        self.assertTrue(reason)
     def test_indian_cricket_and_football_sports_channels_are_rejected(self):
         for name in ("Cricket 24", "Test Cricket HD", "Football Live", "Football Sports"):
             with self.subTest(name=name):
