@@ -14,7 +14,7 @@ This directory contains repository-local artwork referenced by the published pla
 
 ## Current audits
 
-- On 2026-12-01, 16 same-named, byte-identical copies were removed from `logos/unused/` after checking both maintained playlists and the conservative runtime-reference cleanup plan. Their canonical copies under `logos/` were retained. This reduces duplicate paths in the checkout by approximately 0.7 MiB; it does not reclaim historical Git objects because the retained copies have the same blob contents.
+- On 2026-12-01, **33** same-named, byte-identical copies were removed from `logos/unused/` after checking both maintained playlists and verifying each retained canonical file by Git blob SHA. Zero references to the removed paths were found in either maintained playlist. This removes 1,687,639 bytes (about 1.61 MiB) from the current checkout; it does not reclaim historical Git objects because the retained copies reference the same blobs.
 
 - [Logo asset quality audit](../reports/logo-asset-quality-audit.md)
 - [Logo authenticity manifest](../reports/logo-authenticity-manifest.json)
