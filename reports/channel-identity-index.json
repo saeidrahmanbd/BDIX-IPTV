@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T01:20:29+00:00",
+  "generated": "2026-12-01T02:34:20+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -3373,7 +3373,7 @@
     },
     "cowboytv": {
       "names": [
-        "Cowboy TV"
+        "Cowboy Channel"
       ],
       "ids": [
         "cowboytv"
@@ -4927,7 +4927,7 @@
     },
     "custom.ranacables": {
       "names": [
-        "Rana Cables"
+        "Rana Cable Movie"
       ],
       "ids": [
         "custom.ranacables"
@@ -12962,7 +12962,7 @@
     },
     "racingaustralia.intl": {
       "names": [
-        "Racing Australia"
+        "Racing Victoria"
       ],
       "ids": [
         "racingaustralia.intl"

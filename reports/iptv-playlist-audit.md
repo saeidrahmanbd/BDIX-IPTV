@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-01T01:18:53.692290+00:00**
-Source playlist SHA-256: **4ab2ad60269c64962a0501d05f7ae2f68859d2d7b0c34a2758329cf47fb3ce45**
+Generated: **2026-12-01T02:33:01.884821+00:00**
+Source playlist SHA-256: **577644fcd1507230887302d431724161186b854c4161875aaeeb76927ebba144**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -18,7 +18,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **53**
+- Logo exceptions requiring repair: **19**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1923**
@@ -27,7 +27,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Primary channel-number collisions: **0**
 - Primary channel-number sequence issues (review only): **251**
 - Primary entries missing channel numbers: **0**
-- Primary entries missing tvg-country: **38**
+- Primary entries missing tvg-country: **36**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
@@ -47,15 +47,15 @@ None.
 ## Primary Metadata Completeness
 
 Missing country/language values are informational, not a reason to delete, reclassify, or block otherwise valid channel entries. Only trusted exact-ID source metadata should be used to fill these fields.
-- Active primary entries missing tvg-country: **38**
+- Active primary entries missing tvg-country: **36**
 - Active primary entries missing tvg-language: **0**
 
 | Group | Missing tvg-country | Missing tvg-language |
 |---|---:|---:|
 | Documentary & Wildlife | 2 | 0 |
-| International | 17 | 0 |
+| International | 16 | 0 |
 | Religious | 1 | 0 |
-| Sports | 18 | 0 |
+| Sports | 17 | 0 |
 
 ## Review Queue Country Verification
 
@@ -1508,7 +1508,7 @@ Category block order: OK.
 - **Sports** — **L1 Max** appears after **L'Equipe**
 - **Sports** — **M4 Sport** appears after **M Sports**
 - **Sports** — **Match4** appears after **Match! Ultra**
-- **Sports** — **Racing Australia** appears after **RACING | Hagerty**
+- **Sports** — **Racing Victoria** appears after **RACING | Hagerty**
 - **Sports** — **Sport 1 (Hungary)** appears after **Sport (Slovakia)**
 - **Sports** — **Sport1 (Czech Republic)** appears after **Sport TV**
 - **Sports** — **TNT Sports** appears after **TNT Sports 1**
@@ -1568,64 +1568,30 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1870**
+- Healthy/local references: **1904**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
 
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
-- **Rana Cable TV** [ranacabletv.in] — Indian Bangla — missing — (missing logo reference)
-- **Colour Blind** [colourblind.intl] — Indian Movies — missing — (missing logo reference)
-- **Rana Cables** [custom.ranacables] — Indian Movies — missing — (missing logo reference)
-- **Oye Music** [oyemusic.in] — Indian Music — missing — (missing logo reference)
-- **Rana Cable Music** [custom.ranacablemusic] — Indian Music — missing — (missing logo reference)
 - **Comedy Tadka** [comedytadka.intl] — Indian Entertainment — missing — (missing logo reference)
-- **Best Thriller TV** [bestthrillertv.intl] — International — missing — (missing logo reference)
 - **Cinevault Murder and Mayhem** [cinevaultmurder.us] — International — missing — (missing logo reference)
 - **EN | FX2** [fx2] — International — missing — (missing logo reference)
 - **Four in a Bed** [fourinabed.intl] — International — missing — (missing logo reference)
 - **Genie K-Drama** [us2000012kx] — International — missing — (missing logo reference)
 - **Genie K-Movie** [us200001137] — International — missing — (missing logo reference)
-- **Horror TV** [horrortv.intl] — International — missing — (missing logo reference)
-- **Kung Fu+** [kungfuplus.intl] — International — missing — (missing logo reference)
-- **Love 2 Hate TV** [love2hatetv.intl] — International — missing — (missing logo reference)
-- **Outer Vision TV** [outervisiontv.intl] — International — missing — (missing logo reference)
-- **Persiana Vibe** [persianavibe.fr@hd] — International — missing — (missing logo reference)
-- **Popflix** [gbaj400045p5] — International — missing — (missing logo reference)
-- **Sci-Fi World** [scifiworld.intl] — International — missing — (missing logo reference)
-- **Silent Witness & New Tricks** [silentwitness.uk] — International — missing — (missing logo reference)
-- **Space Series** [spaceseries.intl] — International — missing — (missing logo reference)
-- **Tensions TV** [tensionstv.intl] — International — missing — (missing logo reference)
-- **Unchained TV** [unchainedtv.intl] — International — missing — (missing logo reference)
-- **Urban Action** [urbanaction.us] — International — missing — (missing logo reference)
-- **Vevo Schlager Pop** [custom.vevoschlagerpop] — International — missing — (missing logo reference)
-- **Wild West TV** [wildwesttv.us] — International — missing — (missing logo reference)
-- **Wipeout Xtra Powered by Banijay** [wipeout xtra powered by banijay] — International — missing — (missing logo reference)
 - **Первый Музыкальный RU BY** [ruby.intl] — International — missing — (missing logo reference)
-- **Highway Thru Hell** [custom.highwaythruhell] — Documentary & Wildlife — missing — (missing logo reference)
 - **RiC today** [rictoday.de@hd] — Kids — missing — (missing logo reference)
-- **Al Wafa Tarim TV** [alwafatarim.ye] — Religious — missing — (missing logo reference)
 - **Al-Ataba Al-Alawiya Quran TV** [alatabaquran.iq] — Religious — missing — (missing logo reference)
-- **Muslim Network TV** [muslimnetworktv.us] — Religious — missing — (missing logo reference)
-- **Qatar Quran TV** [qatarqurantv.qa] — Religious — missing — (missing logo reference)
-- **The Islamic Network (TIN TV)** [theislamicnetwork.us] — Religious — missing — (missing logo reference)
-- **Chrono** [chrono.intl] — Sports — missing — (missing logo reference)
-- **Cornhole TV** [cornhole tv] — Sports — missing — (missing logo reference)
-- **Cowboy TV** [cowboytv] — Sports — missing — (missing logo reference)
-- **FrankenPlus** [frankenplus.intl] — Sports — missing — (missing logo reference)
 - **MVMT Culture** [mvmt culture] — Sports — missing — (missing logo reference)
-- **Nascar** [nascar.intl] — Sports — missing — (missing logo reference)
 - **Pickle TV** [pickle tv] — Sports — missing — (missing logo reference)
-- **Racing Australia** [racingaustralia.intl] — Sports — missing — (missing logo reference)
+- **Racing Victoria** [racingaustralia.intl] — Sports — missing — (missing logo reference)
 - **RS Sports 2** [rssports2.sports] — Sports — missing — (missing logo reference)
 - **Sky Sport LaLiga** [custom.skysportlaliga] — Sports — missing — (missing logo reference)
 - **Sky Sports GT** [custom.skysportsgt] — Sports — missing — (missing logo reference)
 - **SportOutdoor tv** [sportoutdoortv.it] — Sports — missing — (missing logo reference)
 - **Tennis TV Classics** [tennis tv classics] — Sports — missing — (missing logo reference)
-- **Win+ Sport** [winsport.sports] — Sports — missing — (missing logo reference)
-- **Highway Thru Hell** [custom.highwaythruhell] — Backup — missing — (missing logo reference)
-- **Win+ Sport** [winsport.sports] — Backup — missing — (missing logo reference)
 - **Salam Bangla** [salambangla.in] — Review — missing — (missing logo reference)
 - **Vision Punjab** [visionpunjab.in] — Review — missing — (missing logo reference)
 
@@ -1634,7 +1600,7 @@ Active playlist entries with missing or invalid logo references. These rows are 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **53**
+- missing: **19**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

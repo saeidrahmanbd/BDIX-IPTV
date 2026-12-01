@@ -1,7 +1,7 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-01T01:20:29+00:00**
-IPTV-Playlist.m3u SHA-256: **4ab2ad60269c64962a0501d05f7ae2f68859d2d7b0c34a2758329cf47fb3ce45**
+Generated: **2026-12-01T02:34:20+00:00**
+IPTV-Playlist.m3u SHA-256: **577644fcd1507230887302d431724161186b854c4161875aaeeb76927ebba144**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
@@ -170,7 +170,7 @@ These streams are not automatically removed. URL credentials, user information a
 | MadeinBO TV | Sports | credential-bearing route pattern (values redacted) | `https://srvx1.selftv.video/dmchannel/live/playlist.m3u8` |
 | Major League Cricket | Sports | sensitive query parameter (value redacted) | `https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=REDACTED&scheme=https%7Cuser-agent%3DMozilla` |
 | Nitro | Sports | credential-bearing route pattern (values redacted) | `https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8` |
-| Racing Australia | Sports | credential-bearing route pattern (values redacted) | `https://racingvic-i.akamaized.net/hls/live/REDACTED/REDACTED/index_1.m3u8` |
+| Racing Victoria | Sports | credential-bearing route pattern (values redacted) | `https://racingvic-i.akamaized.net/hls/live/REDACTED/REDACTED/index_1.m3u8` |
 | Rally TV | Sports | credential-bearing route pattern (values redacted) | `https://rally-tv-live.akamaized.net/hls/live/REDACTED/REDACTED/master.m3u8` |
 | Real Madrid TV | Sports | credential-bearing route pattern (values redacted) | `https://rmtv.akamaized.net/hls/live/REDACTED/REDACTED/master.m3u8` |
 | Real Madrid TV English | Sports | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/real_madrid_tv/index.m3u8` |
