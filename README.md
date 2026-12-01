@@ -278,7 +278,7 @@ The playlists and project information are publicly accessible. BDIX-IPTV is a pl
 <details>
 <summary><strong>2. Which playlist should I use?</strong></summary>
 
-Choose `IPTV-Playlist.m3u` for the main multi-country collection or `International-Playlist.m3u` for the companion collection. You can add both separately.
+Choose `IPTV-Playlist.m3u` as the **Master Playlist** for Bangladesh, India, sports and selected international channels, with Pakistani, religious, kids and documentary categories as complementary content. Choose `International-Playlist.m3u` as the **International Playlist** for a worldwide collection of channels from various countries. You can add both separately.
 </details>
 
 <details>
