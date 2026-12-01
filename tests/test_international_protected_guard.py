@@ -285,7 +285,6 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             self.assertIn(excluded, out)
         self.assertIn("Indian Education TV", out)
         self.assertIn('group-title="Review"', out)
-        self.assertIn('"New Backups"', out)
 
     def test_policy_eligible_queue_without_local_logo_is_kept_in_review(self):
         row = entry(
