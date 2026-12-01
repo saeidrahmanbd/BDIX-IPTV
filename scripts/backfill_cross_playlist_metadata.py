@@ -60,7 +60,11 @@ def valid_country(value):
 
 def valid_languages(value):
     value = (value or "").strip().lower()
-    return value if LANGUAGE_LIST_RE.fullmatch(value) else ""
+    if not LANGUAGE_LIST_RE.fullmatch(value):
+        return ""
+    # ISO 639-2 "und" is a placeholder, not evidence of an audio language.
+    parts = [part for part in value.split(";") if part != "und"]
+    return ";".join(parts)
 
 
 def url_inventory(text):
@@ -150,7 +154,7 @@ def build_external_indexes(channels, feeds):
             continue
         for language in feed.get("languages") or []:
             value = str(language).strip().lower()
-            if re.fullmatch(r"[a-z]{3}", value):
+            if re.fullmatch(r"[a-z]{3}", value) and value != "und":
                 language_by_channel[channel_id].add(value)
 
     values_by_id = {}
@@ -164,7 +168,7 @@ def build_external_indexes(channels, feeds):
         # The API channel record may also expose languages in some versions.
         for language in channel.get("languages") or []:
             value = str(language).strip().lower()
-            if re.fullmatch(r"[a-z]{3}", value):
+            if re.fullmatch(r"[a-z]{3}", value) and value != "und":
                 languages.add(value)
         values_by_id[channel_id] = {
             "country": country,
@@ -225,6 +229,7 @@ def backfill_text(text, by_id, by_name):
         "entries_changed": 0,
         "country_fields_filled": 0,
         "language_fields_filled": 0,
+        "language_fields_corrected": 0,
         "language_fields_marked_undetermined": 0,
         "channel_id_fields_filled": 0,
         "country_fields_filled_from_group": 0,
@@ -282,13 +287,18 @@ def backfill_text(text, by_id, by_name):
             additions.append(("tvg-country", country))
             if group_country and country == group_country:
                 counts["country_fields_filled_from_group"] += 1
-        if not meta.get("tvg-language", "").strip():
-            if language:
-                additions.append(("tvg-language", language))
+        current_language_raw = meta.get("tvg-language", "").strip().lower()
+        current_language = valid_languages(current_language_raw)
+        if language and (not current_language or current_language_raw != current_language):
+            additions.append(("tvg-language", language))
+            if current_language_raw:
+                counts["language_fields_corrected"] += 1
             else:
-                # ISO 639-2 "und" means undetermined. Never guess a broadcast language.
-                additions.append(("tvg-language", "und"))
-                counts["language_fields_marked_undetermined"] += 1
+                counts["language_fields_filled"] += 1
+        elif not current_language_raw:
+            # ISO 639-2 "und" means undetermined. Never guess a broadcast language.
+            additions.append(("tvg-language", "und"))
+            counts["language_fields_marked_undetermined"] += 1
         # A blank channel-id can safely inherit the exact existing tvg-id.
         if not meta.get("channel-id", "").strip() and meta.get("tvg-id", "").strip():
             additions.append(("channel-id", meta["tvg-id"].strip()))
@@ -355,7 +365,7 @@ def main():
             "entries_missing_country_or_language_after": sum(
                 1 for row in playlist_rows(after_text)
                 if row["group"].casefold() not in REVIEW_GROUPS
-                and (not row["attrs"].get("tvg-country", "").strip() or not row["attrs"].get("tvg-language", "").strip())
+                and (not row["attrs"].get("tvg-country", "").strip() or not valid_languages(row["attrs"].get("tvg-language", "")))
             ),
         }
 
