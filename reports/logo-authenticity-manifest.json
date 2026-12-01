@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T07:27:03.756720+00:00",
+  "generated_at_utc": "2026-12-01T07:29:06.693704+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -12,7 +12,7 @@
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "5b7113d7e31666131cd9478787e5602eb7e44eee5f741bd90f6a080cd2dc845e",
-    "International-Playlist.m3u": "d87ffb72447a707e0b40c486d299f2ed738695189d1298adec36dcc9c0ea2501"
+    "International-Playlist.m3u": "cf4cc7211c05809ce62b1f8e4c94be823a1e148d4f4ce5302f6b8d5c7acd494d"
   },
   "status_counts": {
     "needs_review": 4581,
@@ -42353,7 +42353,7 @@
       "channel_name": "Music Box Sexy",
       "tvg_id": "MusicBoxSexy.cz@SD",
       "channel_id": "",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/music-box-sexy-421916ac8d8e0423e463.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -44680,7 +44680,7 @@
       "channel_name": "Stingray Pop Adult",
       "tvg_id": "StingrayPopAdult.ca@SD",
       "channel_id": "",
-      "logo": "logos/stingray-pop-adult.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-pop-adult.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",

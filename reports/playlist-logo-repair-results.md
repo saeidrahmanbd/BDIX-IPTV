@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-12-01 07:26 UTC**  
+Run time: **2026-12-01 07:28 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -10,7 +10,7 @@ Historical mapping index: loaded 336 historical name mappings
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | IPTV-Playlist.m3u | 1743 | 0 | 12 | 2 | 0 | 0 | 0 | 0 | 14 |
-| International-Playlist.m3u | 4016 | 0 | 44 | 3 | 339 | 343 | 0 | 0 | 47 |
+| International-Playlist.m3u | 4016 | 1 | 47 | 0 | 338 | 343 | 0 | 0 | 47 |
 
 ## Repair log
 
@@ -55,6 +55,7 @@ Historical mapping index: loaded 336 historical name mappings
 | International-Playlist.m3u | 2731 | Sky Sports GT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 2755 | SportOutdoor tv | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 2777 | Tennis TV Classics | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 3035 | Music Box Sexy | (missing) | music-box-sexy-421916ac8d8e0423e463.png | [Exact clean asset found in repository /logos (including /unused)](https://github.com/saeidrahmanbd/BDIX-IPTV/tree/main/logos) |  | replaced |
 | International-Playlist.m3u | 3607 | Bangla Jago TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 4497 | STARS EXCLUSIVE: AUTUMN FALLS | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 4663 | VERIFIED AMATEURS: MOLLYREDWOLF | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
