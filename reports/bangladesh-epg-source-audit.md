@@ -1,11 +1,11 @@
 # Bangladesh EPG Source Audit
 
-Generated: **2026-11-30T18:35:12+00:00**
+Generated: **2026-12-01T01:15:01+00:00**
 
-- Active Bangladesh playlist identities: **90**
+- Active Bangladesh playlist identities: **88**
 - Identities with a retained source mapping: **6**
 - Identities with usable current/future schedules: **4**
-- Identities without a source mapping: **84**
+- Identities without a source mapping: **82**
 
 This report distinguishes a feed's overall channel count from an exact/explicit match to a Bangladesh playlist identity. Source availability alone does not count as Bangladesh coverage.
 Scope note: the Bangladesh denominator includes active rows whose group-title is Bangladesh OR whose tvg-id has a .bd country suffix, even when that row is currently placed in another group. The Bangladesh row in reports/epg-coverage.md is grouped strictly by group-title, so its denominator can differ; the two figures measure different scopes.
@@ -53,7 +53,6 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 | Channel Europe | ChannelEurope.uk | NO_GUIDE_HIT |
 | Channel I | ChannelI.bd | NO_GUIDE_HIT |
 | Channel S | ChannelS.bd | NO_GUIDE_HIT |
-| Channel S | ChannelS.bd@SD | NO_GUIDE_HIT |
 | Channel S UK | ChannelS.uk@679aa9 | NO_GUIDE_HIT |
 | Community TV | CommunityTV.us@SD | NO_GUIDE_HIT |
 | DBC News | DBCNews.bd | NO_GUIDE_HIT |
@@ -91,7 +90,6 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 | Music Bangla | MusicBangla.bd@SD | NO_GUIDE_HIT |
 | My TV | MyTV.bd | NO_GUIDE_HIT |
 | Nagorik TV | NagorikTV.bd | NO_GUIDE_HIT |
-| NEWS 21 BANGLA | custom.bdix.news21-bangla | NO_GUIDE_HIT |
 | News 21 Bangla TV | News21BanglaTV.bd@SD | NO_GUIDE_HIT |
 | News 24 | News24.bd | NO_GUIDE_HIT |
 | Nexus TV | NexusTV.bd | NO_GUIDE_HIT |
