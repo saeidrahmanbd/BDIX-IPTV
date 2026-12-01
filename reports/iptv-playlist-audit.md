@@ -1,5 +1,5 @@
 # IPTV Playlist Audit
-Generated: **2026-12-01T05:35:48.628542+00:00**
+Generated: **2026-12-01T05:46:30.969982+00:00**
 Source playlist SHA-256: **80237ba1168c01c2910fe214e863e32a8dda4d64dd8f76e8c255a5e1c4c91a83**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
@@ -38,6 +38,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Signed/tokenized stream URLs: **10**
 - Static route-selector parameters (not auth tokens): **4**
 - Embedded Xtream-style credential paths (redacted): **16**
+- Sensitive routes quarantined in Review: **0**
 
 
 ## Duplicate Stream URL Conflicts

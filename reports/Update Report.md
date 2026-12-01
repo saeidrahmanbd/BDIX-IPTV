@@ -1,6 +1,6 @@
 # Update Report
 
-_Last generated: **2026-12-01 05:36 UTC**_
+_Last generated: **2026-12-01 05:47 UTC**_
 
 Source playlist SHA-256: **80237ba1168c01c2910fe214e863e32a8dda4d64dd8f76e8c255a5e1c4c91a83**
 
@@ -21,7 +21,7 @@ Source playlist SHA-256: **80237ba1168c01c2910fe214e863e32a8dda4d64dd8f76e8c255a
 | Near-Duplicate URL Families | **7** |
 | Audit findings (review warnings included) | **37** |
 | Pre-Publish Gate | **PASS** |
-| Pre-Publish Gate Generated | **2026-12-01T05:35:49+00:00** |
+| Pre-Publish Gate Generated | **2026-12-01T05:46:31+00:00** |
 
 ## Quality Controls 
 - Duplicate stream URLs: **0**
@@ -62,14 +62,14 @@ Source playlist SHA-256: **80237ba1168c01c2910fe214e863e32a8dda4d64dd8f76e8c255a
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-12-01T05:35:48.628542+00:00** | **CURRENT** |
+| Playlist audit | **2026-12-01T05:46:30.969982+00:00** | **CURRENT** |
 | EPG coverage / two-playlist inventory | **2026-12-01T01:54:48+00:00** | **PENDING — guide missing or freshness not PASS** |
-| Stream health | **2026-12-01T05:36:35+00:00** | **CURRENT** |
-| Pre-publish gate | **2026-12-01T05:35:49+00:00** | **CURRENT** |
+| Stream health | **2026-12-01T05:47:19+00:00** | **CURRENT** |
+| Pre-publish gate | **2026-12-01T05:46:31+00:00** | **CURRENT** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
 - Latest entries change: **1743 → 1743**
-- Latest health failures: **99 → 101**
+- Latest health failures: **101 → 101**
 
 Historical records are retained in reports/maintenance-history.json.
