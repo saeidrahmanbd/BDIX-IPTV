@@ -241,8 +241,9 @@ FORCED_LANGUAGE_OVERRIDES = {
     "019de785-3c04-7852-b09a-dbcacbe4740e": ("eng",),
     "custom.acetv.sports": ("eng",),
     "hoop tv": ("eng",),
-    # Keep language unknown where the supplied guess conflicts with feed-specific or multilingual evidence.
+    # Mavise and Topy identify the exact MadeinBO TV service as Italian.
     "madeinbotv.it@sd": ("ita",),
+    # Keep language unknown where the supplied guess conflicts with feed-specific or multilingual evidence.
     "custom.setantasportmoldova": ("und",),
     "custom.setantasportpremiumua": ("und",),
     "custom.setantasports": ("und",),
