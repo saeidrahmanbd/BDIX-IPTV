@@ -223,6 +223,8 @@ FORCED_LANGUAGE_OVERRIDES = {
     "channel16.il": ("heb",),
     # Exact Groovy TV feed URL is listed as the Greek GroovyTV.gr service.
     "groovytv.gr@sd": ("ell",),
+    # IPTV-org exact ID and matching Kwikmotion stream identify Sharjah Radio Quran.
+    "sharjahradioquran.ae": ("ara",),
     # YuppTV and ACT Fibernet list Best Action TV as an English-language channel.
     "bestactiontv.intl": ("eng",),
     # Official FCPS channel is primarily English-language elementary instruction.
@@ -267,6 +269,9 @@ FORCED_COUNTRY_OVERRIDES = {
     "groovytv.gr@sd": "GR",
     # Tennis TV Classics is an ATP Media FAST channel; the operator is UK-based.
     "tennis tv classics": "GB",
+    "sharjahradioquran.ae": "AE",
+    # Exact Highway Thru Hell FAST channel is based on Canadian Great Pacific Media production.
+    "custom.highwaythruhell": "CA",
 }
 
 # Feed-specific overrides are reserved for generic IDs shared across regional
