@@ -39,32 +39,16 @@ Removed channel identities (up to 10):
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-01 — `International-Playlist.m3u`
 
-- New channel identities: **312**
-- Channel identities removed: **5**
-- Stream URLs added / removed: **638 / 7**
+- New channel identities: **1**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **1 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **20**
-- Replaced channel identities: **1**
+- Logo reference changes: **1**
+- Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- Primired [ ]
-- Amar Bangla
-- Discovery Bangla
-- Islamic TV
-- Madani Channel Bangla
-- Matribhumi TV
-- NK TV Bangla
-- Rajdhani TV
-- T Sports
-- Vantage Music
-
-Removed channel identities (up to 10):
 - Abdulmajeed Abdullah
-- Kronehit
-- Travel XP Bangla
-- Ayush Next Communication Network
-- CCTV Kunnamkulam
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
