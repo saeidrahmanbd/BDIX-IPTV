@@ -140,7 +140,7 @@ p = Path("reports/international-channel-discovery.md")
 s = p.read_text(encoding="utf-8")
 s = s.replace("- Validation status: PASS", "- Validation status: FAIL", 1)
 with p.open("a", encoding="utf-8") as f:
-    f.write("\\n\\n### Protected-stream safety blocker\\n\\n- BLOCKER: verify_international_protected.py did not succeed; playlist changes were not published.\\n")
+    f.write("\n\n### Protected-stream safety blocker\n\n- BLOCKER: verify_international_protected.py did not succeed; playlist changes were not published.\n")
 p.write_text(s, encoding="utf-8")
 PY
           fi
