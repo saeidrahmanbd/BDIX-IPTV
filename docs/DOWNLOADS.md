@@ -6,7 +6,7 @@
 
 The **Master Playlist** is primarily focused on Bangladesh, India, Pakistan, sports and selected international channels. Religious, kids and documentary channels are complementary categories. It works with M3U-compatible players such as VLC, Kodi, TiviMate, XCIPTV and IPTV Smarters.
 
-- **[Download International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u)** — a separate worldwide collection focused on channels from various countries around the world.
+- **[Download International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u)** — the expanded superset: every Master Playlist channel, additional channels from countries worldwide, and an Adult category exclusive to this playlist. Adult channels are not included in the Master Playlist.
 
 See the [multi-country IPTV playlist guide](PLAYLISTS.md) for eligibility rules, direct URLs and setup instructions. New channel candidates and alternate streams are staged for manual review.
 
