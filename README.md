@@ -244,6 +244,7 @@ Browse the project's main files, documentation and maintenance resources.
 | [📈 EPG coverage](reports/epg-coverage.md) | EPG mapping and schedule coverage |
 | [🩺 Stream health](reports/stream-health.md) | Stream diagnostic results |
 | [🔎 Channel discovery](reports/iptv-channel-discovery.md) | Discovery findings |
+| [🧭 Playlist strategy](docs/PLAYLIST-STRATEGY.md) | Official purpose and distinction between the Master and International playlists |
 | [📚 Documentation](docs/README.md) | Setup, policies and technical guides |
 | [⚙️ Workflows](.github/workflows/) | Scheduled checks and automation |
 | [🧰 Scripts](scripts/) | Validation and maintenance tools |
