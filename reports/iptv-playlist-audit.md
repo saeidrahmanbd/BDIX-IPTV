@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-01T05:19:48.973871+00:00**
-Source playlist SHA-256: **968b26263993d28490331133a6f0a87fa120cc7777ec9d015a19150a80e09bde**
+Generated: **2026-12-01T05:29:27.875488+00:00**
+Source playlist SHA-256: **c2c54129c59ab4092a3595db2426fa800e201b36cb949f604c5dabc89e51a3b3**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -18,7 +18,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **19**
+- Logo exceptions requiring repair: **18**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1743**
@@ -1328,7 +1328,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1724**
+- Healthy/local references: **1725**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1347,7 +1347,6 @@ Active playlist entries with missing or invalid logo references. These rows are 
 - **Al-Ataba Al-Alawiya Quran TV** [alatabaquran.iq] — Religious — missing — (missing logo reference)
 - **Salam Bangla** [salambangla.in] — Religious — missing — (missing logo reference)
 - **MVMT Culture** [mvmt culture] — Sports — missing — (missing logo reference)
-- **Pickle TV** [pickle tv] — Sports — missing — (missing logo reference)
 - **RS Sports 2** [rssports2.sports] — Sports — missing — (missing logo reference)
 - **Sky Sport LaLiga** [custom.skysportlaliga] — Sports — missing — (missing logo reference)
 - **Sky Sports GT** [custom.skysportsgt] — Sports — missing — (missing logo reference)
@@ -1360,7 +1359,7 @@ Active playlist entries with missing or invalid logo references. These rows are 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **19**
+- missing: **18**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
