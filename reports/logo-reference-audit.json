@@ -23355,6 +23355,7 @@
     ],
     "logos/wedotv-movies-uk-1080p-geo-blocked-8f25b43a88699e0befe3.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/wheel-world.png": [
@@ -23674,7 +23675,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-cinema-apac-efd7650d72.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-cinema.png": [
       "IPTV-Playlist.m3u",
@@ -36369,6 +36371,7 @@
     ],
     "logos/wedotv-movies-uk-1080p-geo-blocked-8f25b43a88699e0befe3.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/wheel-world.png": [
@@ -36689,7 +36692,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-cinema-apac-efd7650d72.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-cinema.png": [
       "IPTV-Playlist.m3u",

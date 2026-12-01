@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-12-01 01:29 UTC**  
+Run time: **2026-12-01 01:58 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -10,7 +10,7 @@ Historical mapping index: loaded 336 historical name mappings
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | IPTV-Playlist.m3u | 1923 | 0 | 51 | 2 | 0 | 0 | 0 | 0 | 53 |
-| International-Playlist.m3u | 3384 | 2 | 5 | 13 | 364 | 372 | 0 | 0 | 18 |
+| International-Playlist.m3u | 3384 | 0 | 5 | 13 | 364 | 372 | 0 | 0 | 18 |
 
 ## Repair log
 
@@ -87,8 +87,6 @@ Historical mapping index: loaded 336 historical name mappings
 | International-Playlist.m3u | 5279 | Trace Gospel Southern Africa | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 5323 | Travel Channel East | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 5355 | TV 21 International | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 5623 | wedotv Movies UK (1080p) [Geo-blocked] | (missing) | wedotv-movies-uk-1080p-geo-blocked-8f25b43a88699e0befe3.png | [IPTV-org exact ID: wedotvMovies.ch](https://i.imgur.com/GYw6dpI.png) | IPTV-org public logo dataset — https://github.com/iptv-org/database | replaced |
-| International-Playlist.m3u | 5625 | Zee Cinema APAC (720p) | (missing) | zee-cinema-apac-efd7650d72.png | [Exact clean asset found in repository /logos (including /unused)](https://github.com/saeidrahmanbd/BDIX-IPTV/tree/main/logos) |  | replaced |
 
 ## Quality rule
 
