@@ -1,6 +1,6 @@
 # Multi-Country IPTV Playlists (M3U) — BDIX-IPTV
 
-BDIX-IPTV maintains two deliberately distinct M3U collections. **IPTV-Playlist.m3u is the Master Playlist**, focused primarily on Bangladesh, India, sports and selected international channels; Pakistani, religious, kids and documentary channels are complementary categories. **International-Playlist.m3u is the International Playlist**, focused primarily on channels from countries around the world. It is a worldwide country-based collection, not simply a companion list of selected movie and music channels.
+BDIX-IPTV maintains two deliberately distinct M3U collections. **IPTV-Playlist.m3u is the Master Playlist**, focused primarily on Bangladesh, India, Pakistan, sports and selected international channels; religious, kids and documentary channels are complementary categories. **International-Playlist.m3u is the International Playlist**, focused primarily on channels from countries around the world. It is a worldwide country-based collection, not simply a companion list of selected movie and music channels.
 
 The playlist files can be added to an M3U-compatible player such as VLC, Kodi, TiviMate, XCIPTV or IPTV Smarters. This repository publishes playlist references and metadata; it does not host television channels or video.
 
@@ -16,7 +16,7 @@ Direct URL:
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u
 ~~~
 
-This is the project's **Master Playlist** and primary collection. Its main focus is Bangladesh, India, sports and selected international channels. Pakistani, religious, kids and Documentary & Wildlife channels are complementary categories. It is organized into country and genre groups, with channel eligibility governed by the established country- and genre-specific rules.
+This is the project's **Master Playlist** and primary collection. Its main focus is Bangladesh, India, Pakistan, sports and selected international channels. Religious, kids and Documentary & Wildlife channels are complementary categories. It is organized into country and genre groups, with channel eligibility governed by the established country- and genre-specific rules.
 
 ### International — International-Playlist.m3u
 
