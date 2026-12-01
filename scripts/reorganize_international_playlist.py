@@ -9,6 +9,7 @@ import unicodedata
 import urllib.parse
 import discover_international_channels as discovery
 import discover_bd_in_new_queues as bd_policy
+import international_group_order as group_order_policy
 from stream_url_identity import stream_url_key
 
 PLAYLIST = Path("International-Playlist.m3u")
@@ -599,9 +600,7 @@ def main():
         elif row["country"] == "PK" and row["group"] == "Pakistani":
             if "PK" not in qualifying_countries:
                 row["group"] = "International"
-    dynamic_country_groups = sorted({row["group"] for row in primary if row["group"] not in FIXED + TAIL and row["group"].casefold() != "international"})
-    international_bucket = ["International"] if any(row["group"].casefold() == "international" for row in primary) else []
-    group_order = FIXED + dynamic_country_groups + international_bucket + TAIL
+    group_order = group_order_policy.merge_order({row["group"] for row in primary})
     group_rank = {group: index for index, group in enumerate(group_order)}
     primary.sort(key=lambda row: (group_rank.get(row["group"], len(group_rank)), natural_key(row["name"]), stream_url_key(row["url"])))
     identity_primary = {}
@@ -668,9 +667,7 @@ def main():
             removed["orphan backup outside policy"] += 1
 
     present = {row["group"] for row in output}
-    dynamic = sorted(group for group in present if group not in FIXED + TAIL and group.casefold() != "international")
-    international_bucket = ["International"] if any(group.casefold() == "international" for group in present) else []
-    category_order = FIXED + dynamic + international_bucket + TAIL
+    category_order = group_order_policy.merge_order(present)
     category_rank = {group: index for index, group in enumerate(category_order)}
     output.sort(key=lambda row: (category_rank.get(row["group"], len(category_rank)), natural_key(row["name"]), stream_url_key(row["url"])))
 
@@ -712,8 +709,7 @@ def main():
         group_counts[group] += 1
     if len(final_urls) != len(set(final_urls)):
         raise SystemExit("Duplicate stream URLs remain after reorganization.")
-    if [group for group in category_order if group in group_counts] != groups_seen:
-        raise SystemExit("Category registry does not match contiguous playlist groups.")
+    group_order_policy.validate_order(category_order, groups_seen)
 
     PLAYLIST.write_text(new_text, encoding="utf-8")
     report = [
