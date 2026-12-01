@@ -54,12 +54,16 @@ class DiscoveryReportOrderTests(unittest.TestCase):
             "tests/test_channel_discovery_policy.py",
             "tests/test_country_verification.py",
             "tests/test_discovery_run_validation.py",
-            "tests/test_discovery_schedule_guard.py",
             "tests/test_discovery_report_order.py",
             "tests/test_report_freshness.py",
             "tests/test_stream_url_identity.py",
         ):
             self.assertIn(path, source)
+
+        # The shared daily guard is tested by the central Test Suite. Changing
+        # its implementation/tests must not start production playlist writers.
+        self.assertNotIn("tests/test_discovery_schedule_guard.py", source)
+        self.assertNotIn("scripts/discovery_schedule_guard.py", source)
 
         self.assertIn("python -m unittest discover -s tests -p 'test_discovery_report_order.py'", source)
         self.assertIn("python -m unittest discover -s tests -p 'test_report_freshness.py'", source)
