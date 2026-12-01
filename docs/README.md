@@ -12,9 +12,11 @@
 
 ## Playlist Project
 
+**Playlist roles:** `IPTV-Playlist.m3u` is the **Master Playlist**, primarily for Bangladeshi, Indian, Pakistani, sports and selected international channels; religious, kids and documentary channels are complementary. `International-Playlist.m3u` is the **International Playlist**, primarily a worldwide collection of channels from countries across the world. These are distinct collections, not interchangeable names for the same playlist.
+
 ### Main Resources
 
-- [Main Multi-Country IPTV Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)
+- [Master IPTV Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)
 - [International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u)
 - [Xtream Documentation](../xtream/README.md)
 - [Xtream Main Worker](../xtream-main/)
