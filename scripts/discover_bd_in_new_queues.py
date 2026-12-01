@@ -479,7 +479,7 @@ def prohibited_channel(
     return None
 
 def iptv_discovery_genre(a: dict[str, str], name: str) -> tuple[str | None, str]:
-    """Positive genre gate for Indian/Pakistani discovery candidates."""
+    """Positive genre gate for Indian/Pakistani Movies, Music or Entertainment candidates."""
     fields = ("tvg-content", "tvg-genre", "tvg-category", "tvg-categories", "genre", "genres", "category", "categories", "group-title", "tvg-description", "description", "tvg-name", "tvg-network")
     values = " ".join([name] + [str(a.get(k, "")) for k in fields])
     expanded = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", values)
