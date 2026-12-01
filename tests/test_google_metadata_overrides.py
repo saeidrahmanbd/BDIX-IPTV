@@ -87,10 +87,15 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
                            "672a67138e0fe64b11195701", "pickletv",
                            "custom.skysportsgt", "tennis tv classics",
                            "cinevaultmurder.us", "pickletv", "custom.acetv.sports",
-                           "hoop tv", "custom.quranradiotvsmc", "espns2.sports", "019de785-3bbb-7b94-89d6-5aaa3a3706aa"):
+                           "hoop tv", "custom.quranradiotvsmc", "espns2.sports"):
             with self.subTest(channel_id=channel_id):
                 self.assertNotIn(channel_id, metadata.FORCED_LANGUAGE_OVERRIDES)
                 self.assertNotIn(channel_id, metadata.FORCED_COUNTRY_OVERRIDES)
+
+    def test_epix_country_is_known_but_audio_language_remains_unverified(self):
+        channel_id = "019de785-3bbb-7b94-89d6-5aaa3a3706aa"
+        self.assertEqual(metadata.FORCED_COUNTRY_OVERRIDES[channel_id], "US")
+        self.assertNotIn(channel_id, metadata.FORCED_LANGUAGE_OVERRIDES)
 
 
 if __name__ == "__main__":
