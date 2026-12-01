@@ -34,6 +34,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "fightbox.nl@hd": ("eng",),
             "tjiltv.na@sd": ("eng", "afr"),
             "custom.keytvflorida": ("eng",),
+            "custom.bdix.dhoom-music-bangla": ("ben",),
             "cinemaxeast": ("eng", "spa"),
             "cinevault80s.us": ("eng",),
             "comedytv.us@sd": ("eng",),
@@ -77,6 +78,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "custom.keytvflorida": "US",
             "mnplus.mn": "MN",
             "almahditv.us": "US",
+            "custom.bdix.dhoom-music-bangla": "IN",
         }
         for channel_id, country in expected.items():
             with self.subTest(channel_id=channel_id):
