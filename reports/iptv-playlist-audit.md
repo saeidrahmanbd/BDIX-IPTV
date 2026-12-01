@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-01T10:15:13.743037+00:00**
-Source playlist SHA-256: **a4fac3f7017cffa8ba0d69c306f4e431cb1e8947bbc51e92e23d18458dff3625**
+Generated: **2026-12-01T10:27:31.186508+00:00**
+Source playlist SHA-256: **4512da31d50950cef0d9405b994bcf74d9a56e1fef54f8939fc0573fa0bd4f45**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -53,7 +53,7 @@ Missing country/language values are informational, not a reason to delete, recla
 
 | Group | Missing tvg-country | Missing tvg-language |
 |---|---:|---:|
-| Documentary & Wildlife | 1 | 0 |
+| Documentaries | 1 | 0 |
 | International | 7 | 0 |
 | Sports | 11 | 0 |
 
@@ -1272,11 +1272,6 @@ Category block order: OK.
 - **Bangladesh** — **Channel 9** appears after **Channel 52**
 - **Bangladesh** — **SRK** appears after **Star News**
 - **Bangladesh** — **Islamic TV** appears after **Vision 24**
-- **International** — **4 Music** appears after **360TuneBox**
-- **International** — **Tele7music** appears after **Tele Zoukla**
-- **International** — **V2 Beat** appears after **V Classic TV**
-- **International** — **Ócko** appears after **XITE Summer**
-- **Religious** — **Quran TV** appears after **Sharjah Radio Quran**
 - **Sports** — **ESPN2** appears after **ESPN S2**
 - **Sports** — **L1 Max** appears after **L'Equipe**
 - **Sports** — **M4 Sport** appears after **M Sports**
@@ -1284,6 +1279,11 @@ Category block order: OK.
 - **Sports** — **Sport 1 (Hungary)** appears after **Sport (Slovakia)**
 - **Sports** — **Sport1 (Czech Republic)** appears after **Sport TV**
 - **Sports** — **Türkmenistan Sport** appears after **TyC Sports USA**
+- **International** — **4 Music** appears after **360TuneBox**
+- **International** — **Tele7music** appears after **Tele Zoukla**
+- **International** — **V2 Beat** appears after **V Classic TV**
+- **International** — **Ócko** appears after **XITE Summer**
+- **Religious** — **Quran TV** appears after **Sharjah Radio Quran**
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
 
 ## Suspicious URLs
@@ -1347,12 +1347,12 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
 - **Vision Punjab** [visionpunjab.in] — Indian Entertainment — missing — (missing logo reference)
+- **MVMT Culture** [mvmt culture] — Sports — missing — (missing logo reference)
+- **RS Sports 2** [rssports2.sports] — Sports — missing — (missing logo reference)
 - **Cinevault Murder and Mayhem** [cinevaultmurder.us] — International — missing — (missing logo reference)
 - **Genie K-Movie** [us200001137] — International — missing — (missing logo reference)
 - **RiC today** [rictoday.de@hd] — Kids — missing — (missing logo reference)
 - **Al-Ataba Al-Alawiya Quran TV** [alatabaquran.iq] — Religious — missing — (missing logo reference)
-- **MVMT Culture** [mvmt culture] — Sports — missing — (missing logo reference)
-- **RS Sports 2** [rssports2.sports] — Sports — missing — (missing logo reference)
 - **Sananda TV** [sanandatv.in] — Review — missing — (missing logo reference)
 - **Salam Bangla** [salambangla.in] — Review — missing — (missing logo reference)
 
