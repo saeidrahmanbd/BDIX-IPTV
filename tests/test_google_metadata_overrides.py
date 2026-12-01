@@ -73,6 +73,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "poker night in america": ("eng",),
             "channel16.il": ("heb",),
             "groovytv.gr@sd": ("ell",),
+            "sharjahradioquran.ae": ("ara",),
         }
         for channel_id, languages in expected.items():
             with self.subTest(channel_id=channel_id):
@@ -90,6 +91,8 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "channel16.il": "IL",
             "groovytv.gr@sd": "GR",
             "tennis tv classics": "GB",
+            "sharjahradioquran.ae": "AE",
+            "custom.highwaythruhell": "CA",
         }
         for channel_id, country in expected.items():
             with self.subTest(channel_id=channel_id):
@@ -117,6 +120,10 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8\n"
             '#EXTINF:-1 tvg-id="Tennis TV Classics" tvg-name="Tennis TV Classics" tvg-language="und" group-title="Sports",Tennis TV Classics\n'
             "https://amg01470-amg01470c1-freelivesports-emea-9021.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01470-atpmediaoperationsltdfast-tennistvclassics-freelivesportsemea/playlist.m3u8\n"
+            '#EXTINF:-1 tvg-id="SharjahRadioQuran.ae" tvg-name="Sharjah Radio Quran" tvg-country="SA" tvg-language="und" group-title="Religious",Sharjah Radio Quran\n'
+            "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8\n"
+            '#EXTINF:-1 tvg-id="custom.highwaythruhell" tvg-name="Highway Thru Hell" tvg-language="eng" group-title="Documentary & Wildlife",Highway Thru Hell\n'
+            "https://amg00627-amg00627c15-rakuten-uk-4803.playouts.now.amagi.tv/playlist.m3u8\n"
             '#EXTINF:-1 tvg-id="MetaleitorTV.us@SD" tvg-name="Metaleitor TV" tvg-language="und" group-title="International",Metaleitor TV\n'
             "https://example.invalid/metaleitor.m3u8\n"
             '#EXTINF:-1 tvg-id="BestActionTV.intl" tvg-name="Best Action TV" tvg-language="und" group-title="International",Best Action TV\n'
@@ -137,6 +144,8 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
         self.assertIn('tvg-id="Channel16.il" tvg-name="Channel 16" tvg-country="IL" tvg-language="heb"', updated)
         self.assertIn('tvg-id="GroovyTV.gr@SD" tvg-name="Groovy TV" tvg-country="GR" tvg-language="ell"', updated)
         self.assertIn('tvg-id="Tennis TV Classics" tvg-name="Tennis TV Classics" tvg-country="GB" tvg-language="und"', updated)
+        self.assertIn('tvg-id="SharjahRadioQuran.ae" tvg-name="Sharjah Radio Quran" tvg-country="AE" tvg-language="ara"', updated)
+        self.assertIn('tvg-id="custom.highwaythruhell" tvg-name="Highway Thru Hell" tvg-country="CA" tvg-language="eng"', updated)
         self.assertIn('tvg-id="MetaleitorTV.us@SD" tvg-name="Metaleitor TV" tvg-country="US" tvg-language="spa"', updated)
         self.assertIn('tvg-id="BestActionTV.intl" tvg-name="Best Action TV" tvg-language="eng"', updated)
         self.assertIn('tvg-id="RedApple21.us@SD" tvg-name="Red Apple 21" tvg-country="US" tvg-language="eng"', updated)
@@ -148,9 +157,9 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             [line for line in playlist.splitlines() if line.startswith(("http://", "https://"))],
             [line for line in updated.splitlines() if line.startswith(("http://", "https://"))],
         )
-        self.assertEqual(metrics["country_fields_filled"], 4)
-        self.assertEqual(metrics["language_fields_corrected"], 9)
-        self.assertEqual(metrics["country_fields_corrected"], 2)
+        self.assertEqual(metrics["country_fields_filled"], 5)
+        self.assertEqual(metrics["language_fields_corrected"], 10)
+        self.assertEqual(metrics["country_fields_corrected"], 3)
 
     def test_epix_country_is_known_but_audio_language_remains_unverified(self):
         channel_id = "019de785-3bbb-7b94-89d6-5aaa3a3706aa"
