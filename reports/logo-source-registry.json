@@ -9438,5 +9438,60 @@
     "status": "third_party_verified",
     "source_url": "https://sbauae.faulio.com/storage/mediagallery/15/8a/fullhd_ce9abfb9b99a2a7aa2a605386ac93f22e74ec48e.png",
     "notes": "Exact official Sharjah Broadcasting Authority Sharjah Quran Radio artwork; stream URL and IPTV-org channel ID confirm the same Sharjah service. Source page: https://www.sba.net.ae/live/a1f57dbe16971827aaa5c5e4dda1ca68"
+  },
+  "IPTV-Playlist.m3u|GroovyTV.gr@SD|Groovy TV|logos/groovy-tv-243336444771ce21f3fc.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/ZYNQuf1.png",
+    "notes": "IPTV-org exact ID: GroovyTV.gr IPTV-org public logo dataset Source page: https://i.imgur.com/ZYNQuf1.png"
+  },
+  "International-Playlist.m3u|AsiaN.kr|AsiaN|logos/asian-fa57d3bf4b7d588c20e8.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/DHJjmW5.png",
+    "notes": "IPTV-org exact ID: AsiaN.kr IPTV-org public logo dataset Source page: https://i.imgur.com/DHJjmW5.png"
+  },
+  "International-Playlist.m3u|BabesTV.us|Babes TV|logos/babes-tv-f7abeef358bfccf8c0f8.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/XK19a9v.png",
+    "notes": "IPTV-org exact ID: BabesTV.us IPTV-org public logo dataset Source page: https://i.imgur.com/XK19a9v.png"
+  },
+  "International-Playlist.m3u|BangU.us|Bang U|logos/bang-u-264a6064b51186910c95.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/8B2SrKW.png",
+    "notes": "IPTV-org exact ID: BangU.us IPTV-org public logo dataset Source page: https://i.imgur.com/8B2SrKW.png"
+  },
+  "International-Playlist.m3u|LEOTV.cz|LEO TV|logos/leo-tv-bc74fabc68cff548f98b.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/gqMiEi0.png",
+    "notes": "IPTV-org exact ID: LEOTV.cz IPTV-org public logo dataset Source page: https://i.imgur.com/gqMiEi0.png"
+  },
+  "International-Playlist.m3u|PenthouseAfterMidnight.us|Penthouse After Midnight|logos/penthouse-after-midnight-0fe4f172f66e12b0bb97.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/lharlRZ.png",
+    "notes": "IPTV-org exact ID: PenthouseAfterMidnight.us IPTV-org public logo dataset Source page: https://i.imgur.com/lharlRZ.png"
+  },
+  "International-Playlist.m3u|PenthouseBlack.us|Penthouse Black|logos/penthouse-black-bb094a1c7b410e9d39c4.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/eo7E8mR.png",
+    "notes": "IPTV-org exact ID: PenthouseBlack.us IPTV-org public logo dataset Source page: https://i.imgur.com/eo7E8mR.png"
+  },
+  "International-Playlist.m3u|PenthouseNaughtyNights.us|Penthouse Naughty Nights|logos/penthouse-naughty-nights-bc6c04dbe0ec1c2bc2a0.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/GXa9Cie.png",
+    "notes": "IPTV-org exact ID: PenthouseNaughtyNights.us IPTV-org public logo dataset Source page: https://i.imgur.com/GXa9Cie.png"
+  },
+  "International-Playlist.m3u|PenthouseRealityTV.us|Penthouse Reality TV|logos/penthouse-reality-tv-c629c3d96199c74bb85b.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://www.penthousetv.com/images/phRealityTV_TEMP.jpg",
+    "notes": "IPTV-org exact ID: PenthouseRealityTV.us IPTV-org public logo dataset Source page: https://www.penthousetv.com/images/phRealityTV_TEMP.jpg"
+  },
+  "International-Playlist.m3u|PureBabes.us|Pure Babes|logos/pure-babes-e6a9247e5ea752abb426.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/JhOzTkP.png",
+    "notes": "IPTV-org exact ID: PureBabes.us IPTV-org public logo dataset Source page: https://i.imgur.com/JhOzTkP.png"
+  },
+  "International-Playlist.m3u|VividTVEurope.uk|Vivid TV Europe|logos/vivid-tv-europe-284f3c1ed8fec64d2ef3.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/gCTGykX.png",
+    "notes": "IPTV-org exact ID: VividTVEurope.uk IPTV-org public logo dataset Source page: https://i.imgur.com/gCTGykX.png"
   }
 }

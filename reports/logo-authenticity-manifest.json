@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T06:19:14.359846+00:00",
+  "generated_at_utc": "2026-12-01T06:21:15.250917+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,23 +11,23 @@
     "International-Playlist.m3u": 4016
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "09e5874b41616866169011c784f7b4e76c7557f95f2c736a3551e2a5b5482c84",
-    "International-Playlist.m3u": "f2faeb070de90ca5db7619c54abccae86edb6363eb7952663e03e10c078b450b"
+    "IPTV-Playlist.m3u": "dc0cd2fe1625d95d93e6f8e3b74626790f74dbe2e06cc123586444ebda7a051f",
+    "International-Playlist.m3u": "38e0e63217ca4b82eaff28014a59ee6941740aea29be114eb998340e81e938d5"
   },
   "status_counts": {
-    "needs_review": 4592,
+    "needs_review": 4581,
     "generated_fallback": 2,
-    "third_party_verified": 1165
+    "third_party_verified": 1176
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
-      "needs_review": 1591,
+      "needs_review": 1590,
       "generated_fallback": 2,
-      "third_party_verified": 150
+      "third_party_verified": 151
     },
     "International-Playlist.m3u": {
-      "needs_review": 3001,
-      "third_party_verified": 1015
+      "needs_review": 2991,
+      "third_party_verified": 1025
     }
   },
   "entry_count": 5759,
@@ -6291,7 +6291,7 @@
       "channel_name": "Channel 16",
       "tvg_id": "Channel16.il",
       "channel_id": "Channel16.il",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-16.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -7123,11 +7123,11 @@
       "channel_name": "Groovy TV",
       "tvg_id": "GroovyTV.gr@SD",
       "channel_id": "GroovyTV.gr@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/groovy-tv-243336444771ce21f3fc.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/ZYNQuf1.png",
+      "reason": "IPTV-org exact ID: GroovyTV.gr IPTV-org public logo dataset Source page: https://i.imgur.com/ZYNQuf1.png",
       "registry_conflict": ""
     },
     {
@@ -27936,7 +27936,7 @@
       "channel_name": "Comedy Tadka",
       "tvg_id": "ComedyTadka.intl",
       "channel_id": "ComedyTadka.intl",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/comedy-tadka-4e70c883d7eefbe854f0.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -56744,11 +56744,11 @@
       "channel_name": "AsiaN",
       "tvg_id": "AsiaN.kr",
       "channel_id": "AsiaN.kr",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asian-fa57d3bf4b7d588c20e8.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/DHJjmW5.png",
+      "reason": "IPTV-org exact ID: AsiaN.kr IPTV-org public logo dataset Source page: https://i.imgur.com/DHJjmW5.png",
       "registry_conflict": ""
     },
     {
@@ -56757,11 +56757,11 @@
       "channel_name": "Babes TV",
       "tvg_id": "BabesTV.us",
       "channel_id": "BabesTV.us",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/babes-tv-f7abeef358bfccf8c0f8.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/XK19a9v.png",
+      "reason": "IPTV-org exact ID: BabesTV.us IPTV-org public logo dataset Source page: https://i.imgur.com/XK19a9v.png",
       "registry_conflict": ""
     },
     {
@@ -56783,11 +56783,11 @@
       "channel_name": "Bang U",
       "tvg_id": "BangU.us",
       "channel_id": "BangU.us",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bang-u-264a6064b51186910c95.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/8B2SrKW.png",
+      "reason": "IPTV-org exact ID: BangU.us IPTV-org public logo dataset Source page: https://i.imgur.com/8B2SrKW.png",
       "registry_conflict": ""
     },
     {
@@ -56796,7 +56796,7 @@
       "channel_name": "Blonde",
       "tvg_id": "custom.blonde",
       "channel_id": "custom.blonde",
-      "logo": "logos/international/blonde.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/blonde.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -56822,7 +56822,7 @@
       "channel_name": "Cuckold",
       "tvg_id": "custom.cuckold",
       "channel_id": "custom.cuckold",
-      "logo": "logos/international/cuckold.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/cuckold.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -56861,7 +56861,7 @@
       "channel_name": "Latina",
       "tvg_id": "Latina.pe",
       "channel_id": "Latina.pe",
-      "logo": "logos/international/latina.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/latina.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -56874,11 +56874,11 @@
       "channel_name": "LEO TV",
       "tvg_id": "LEOTV.cz",
       "channel_id": "LEOTV.cz",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/leo-tv-bc74fabc68cff548f98b.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/gqMiEi0.png",
+      "reason": "IPTV-org exact ID: LEOTV.cz IPTV-org public logo dataset Source page: https://i.imgur.com/gqMiEi0.png",
       "registry_conflict": ""
     },
     {
@@ -56900,11 +56900,11 @@
       "channel_name": "Penthouse After Midnight",
       "tvg_id": "PenthouseAfterMidnight.us",
       "channel_id": "PenthouseAfterMidnight.us",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/penthouse-after-midnight-0fe4f172f66e12b0bb97.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/lharlRZ.png",
+      "reason": "IPTV-org exact ID: PenthouseAfterMidnight.us IPTV-org public logo dataset Source page: https://i.imgur.com/lharlRZ.png",
       "registry_conflict": ""
     },
     {
@@ -56913,11 +56913,11 @@
       "channel_name": "Penthouse Black",
       "tvg_id": "PenthouseBlack.us",
       "channel_id": "PenthouseBlack.us",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/penthouse-black-bb094a1c7b410e9d39c4.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/eo7E8mR.png",
+      "reason": "IPTV-org exact ID: PenthouseBlack.us IPTV-org public logo dataset Source page: https://i.imgur.com/eo7E8mR.png",
       "registry_conflict": ""
     },
     {
@@ -56926,11 +56926,11 @@
       "channel_name": "Penthouse Naughty Nights",
       "tvg_id": "PenthouseNaughtyNights.us",
       "channel_id": "PenthouseNaughtyNights.us",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/penthouse-naughty-nights-bc6c04dbe0ec1c2bc2a0.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/GXa9Cie.png",
+      "reason": "IPTV-org exact ID: PenthouseNaughtyNights.us IPTV-org public logo dataset Source page: https://i.imgur.com/GXa9Cie.png",
       "registry_conflict": ""
     },
     {
@@ -56952,11 +56952,11 @@
       "channel_name": "Penthouse Reality TV",
       "tvg_id": "PenthouseRealityTV.us",
       "channel_id": "PenthouseRealityTV.us",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/penthouse-reality-tv-c629c3d96199c74bb85b.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://www.penthousetv.com/images/phRealityTV_TEMP.jpg",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: PenthouseRealityTV.us IPTV-org public logo dataset Source page: https://www.penthousetv.com/images/phRealityTV_TEMP.jpg",
       "registry_conflict": ""
     },
     {
@@ -56991,11 +56991,11 @@
       "channel_name": "Pure Babes",
       "tvg_id": "PureBabes.us",
       "channel_id": "PureBabes.us",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pure-babes-e6a9247e5ea752abb426.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/JhOzTkP.png",
+      "reason": "IPTV-org exact ID: PureBabes.us IPTV-org public logo dataset Source page: https://i.imgur.com/JhOzTkP.png",
       "registry_conflict": ""
     },
     {
@@ -57004,11 +57004,11 @@
       "channel_name": "Vivid TV Europe",
       "tvg_id": "VividTVEurope.uk",
       "channel_id": "VividTVEurope.uk",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vivid-tv-europe-284f3c1ed8fec64d2ef3.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/gCTGykX.png",
+      "reason": "IPTV-org exact ID: VividTVEurope.uk IPTV-org public logo dataset Source page: https://i.imgur.com/gCTGykX.png",
       "registry_conflict": ""
     },
     {
@@ -57017,7 +57017,7 @@
       "channel_name": "Vixen",
       "tvg_id": "custom.vixen",
       "channel_id": "custom.vixen",
-      "logo": "logos/vixen.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vixen.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",

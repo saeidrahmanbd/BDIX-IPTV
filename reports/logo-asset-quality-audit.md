@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-01T06:18:11+00:00**
+Generated: **2026-12-01T06:20:50+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **09e5874b41616866169011c784f7b4e76c7557f95f2c736a3551e2a5b5482c84**
-- International-Playlist.m3u SHA-256: **f2faeb070de90ca5db7619c54abccae86edb6363eb7952663e03e10c078b450b**
+- IPTV-Playlist.m3u SHA-256: **dc0cd2fe1625d95d93e6f8e3b74626790f74dbe2e06cc123586444ebda7a051f**
+- International-Playlist.m3u SHA-256: **38e0e63217ca4b82eaff28014a59ee6941740aea29be114eb998340e81e938d5**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **157**
 - Exact-byte duplicate asset clusters: **778**
-- Playlist references whose asset stem differs from the normalized channel name: **2085**
+- Playlist references whose asset stem differs from the normalized channel name: **2091**
 - Unreferenced image assets immediately inside logos/: **977** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -1176,6 +1176,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Bonches Latinos TV | bonches-latinos-tv-13532cdbc14365247a92.png | International |
 | IPTV-Playlist.m3u | Brat TV | brat-tv-fc708f3f7f.png | International |
 | IPTV-Playlist.m3u | Cape Town TV | cape-town-tv-b9da3068f747a993b99e.png | International |
+| IPTV-Playlist.m3u | Channel 16 | channel-16.png | International |
 | IPTV-Playlist.m3u | Channel 5 (Singapore) | channel-5-singapore-1422175e52b727166395.png | International |
 | IPTV-Playlist.m3u | Cine Canal | cinecanal-1080p.png | International |
 | IPTV-Playlist.m3u | Claro Musica TV | claro-musica-tv-1080p.png | International |
@@ -1203,6 +1204,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Folk TV | folk-tv-3f6cf20901.png | International |
 | IPTV-Playlist.m3u | Global Fashion Channel | digital-fashion.png | International |
 | IPTV-Playlist.m3u | Graham Norton Germany | the-graham-norton-show-d8e28cde5a5fc8f7f370.png | International |
+| IPTV-Playlist.m3u | Groovy TV | groovy-tv-243336444771ce21f3fc.png | International |
 | IPTV-Playlist.m3u | HBO Sur 2 | hbo.png | International |
 | IPTV-Playlist.m3u | Hollywood | hollywood-hd.png | International |
 | IPTV-Playlist.m3u | Horror TV | horror-tv-42ea26ab858751715c19.png | International |
@@ -2595,6 +2597,10 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | ESPN Premium Chile | espn.png | Review |
 | International-Playlist.m3u | ESPN S2 | espn.png | Review |
 | International-Playlist.m3u | Sony Sports Ten 3 | sony-sports-ten-3-hindi.png | Review |
+| International-Playlist.m3u | Babes TV | babes-tv-f7abeef358bfccf8c0f8.png | Review |
+| International-Playlist.m3u | LEO TV | leo-tv-bc74fabc68cff548f98b.png | Review |
+| International-Playlist.m3u | Penthouse Reality TV | penthouse-reality-tv-c629c3d96199c74bb85b.png | Review |
+| International-Playlist.m3u | Vivid TV Europe | vivid-tv-europe-284f3c1ed8fec64d2ef3.png | Review |
 | International-Playlist.m3u | 15+ Music | 15-plus-music-7d60391fa12232989535.png | Review |
 | International-Playlist.m3u | &TV International | and-tv-international-af1a6839d33bb0bcceb7.png | Review |
 | International-Playlist.m3u | &xplor | and-xplor-hd.png | Review |

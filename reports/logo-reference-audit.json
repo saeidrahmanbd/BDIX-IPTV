@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5506,
-  "all_explicitly_referenced_logo_files": 2806,
-  "runtime_referenced_logo_files": 2804,
-  "playlist_referenced_logo_files": 2751,
+  "logo_image_files": 5517,
+  "all_explicitly_referenced_logo_files": 2817,
+  "runtime_referenced_logo_files": 2815,
+  "playlist_referenced_logo_files": 2762,
   "apparently_unreferenced_by_any_text_file": 2700,
   "apparently_unreferenced_by_runtime_sources": 2702,
   "missing_explicit_logo_targets": [
@@ -699,6 +699,7 @@
     "logos/penthouse-black-bb094a1c7b.png",
     "logos/penthouse-naughty-nights-bc6c04dbe0.png",
     "logos/penthouse-quickies-9b5936f400.png",
+    "logos/penthouse-reality-tv-c629c3d96199c74bb85b.jpg",
     "logos/persiana-junior-de00ecb9be.png",
     "logos/persiana-setmix-b30c1117a9.webp",
     "logos/pindin-tv-2850b210f4.jpg",
@@ -3125,6 +3126,9 @@
     "logos/penthouse-quickies-9b5936f400.png": [
       "reports/logo-source-registry.json"
     ],
+    "logos/penthouse-reality-tv-c629c3d96199c74bb85b.jpg": [
+      "reports/logo-source-registry.json"
+    ],
     "logos/persiana-junior-de00ecb9be.png": [
       "reports/logo-source-registry.json"
     ],
@@ -4586,6 +4590,7 @@
     "logos/penthouse-black-bb094a1c7b.png",
     "logos/penthouse-naughty-nights-bc6c04dbe0.png",
     "logos/penthouse-quickies-9b5936f400.png",
+    "logos/penthouse-reality-tv-c629c3d96199c74bb85b.jpg",
     "logos/persiana-junior-de00ecb9be.png",
     "logos/persiana-setmix-b30c1117a9.webp",
     "logos/pindin-tv-2850b210f4.jpg",
@@ -11828,6 +11833,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/asian-fa57d3bf4b7d588c20e8.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/asian-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -12097,6 +12106,10 @@
       "reports/logo-authenticity-manifest.json",
       "scripts/repair_approved_logos_20261107.py"
     ],
+    "logos/babes-tv-f7abeef358bfccf8c0f8.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/baby-shark-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -12153,6 +12166,10 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/bang-u-264a6064b51186910c95.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/bangla-jago.png": [
       "International-Playlist.m3u",
@@ -15928,9 +15945,12 @@
       "reports/logo-source-registry.json"
     ],
     "logos/groove.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/groovy-tv-243336444771ce21f3fc.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/gtc-punjabi-uk-10d69bf6c069ef1a79c2.png": [
       "International-Playlist.m3u",
@@ -17274,6 +17294,10 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/leo-tv-bc74fabc68cff548f98b.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/life-plus-style-259a601564e8bc147e54.png": [
       "International-Playlist.m3u",
@@ -19149,6 +19173,21 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/penthouse-after-midnight-0fe4f172f66e12b0bb97.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/penthouse-black-bb094a1c7b410e9d39c4.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/penthouse-naughty-nights-bc6c04dbe0ec1c2bc2a0.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/penthouse-reality-tv-c629c3d96199c74bb85b.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/peppers-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -19588,6 +19627,10 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/pure-babes-e6a9247e5ea752abb426.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/pure-flix-tv-1080p-geo-blocked-9faa41b4c022e0898b19.png": [
@@ -23736,6 +23779,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/vivid-tv-europe-284f3c1ed8fec64d2ef3.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/vixen.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -25120,6 +25167,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/asian-fa57d3bf4b7d588c20e8.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/asian-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -25392,6 +25443,10 @@
       "reports/logo-authenticity-manifest.json",
       "scripts/repair_approved_logos_20261107.py"
     ],
+    "logos/babes-tv-f7abeef358bfccf8c0f8.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/baby-shark-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -25448,6 +25503,10 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/bang-u-264a6064b51186910c95.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/bangla-jago.png": [
       "International-Playlist.m3u",
@@ -29242,9 +29301,12 @@
       "reports/logo-source-registry.json"
     ],
     "logos/groove.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/groovy-tv-243336444771ce21f3fc.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/gtc-punjabi-uk-10d69bf6c069ef1a79c2.png": [
       "International-Playlist.m3u",
@@ -30595,6 +30657,10 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/leo-tv-bc74fabc68cff548f98b.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/life-plus-style-259a601564e8bc147e54.png": [
       "International-Playlist.m3u",
@@ -32477,6 +32543,21 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/penthouse-after-midnight-0fe4f172f66e12b0bb97.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/penthouse-black-bb094a1c7b410e9d39c4.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/penthouse-naughty-nights-bc6c04dbe0ec1c2bc2a0.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/penthouse-reality-tv-c629c3d96199c74bb85b.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/peppers-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -32920,6 +33001,10 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/pure-babes-e6a9247e5ea752abb426.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/pure-flix-tv-1080p-geo-blocked-9faa41b4c022e0898b19.png": [
@@ -37081,6 +37166,10 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/vivid-tv-europe-284f3c1ed8fec64d2ef3.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/vixen.png": [
