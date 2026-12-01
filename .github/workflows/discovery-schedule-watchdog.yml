@@ -62,7 +62,9 @@ jobs:
     # Keep one active check and only the newest pending callback/checkpoint.
     # An unbounded queue of failure callbacks can starve scheduled recovery.
     concurrency:
-      group: discovery-schedule-watchdog-job-v2
+      # Keep scheduled recovery independent from noisy push/workflow_run callbacks.
+      # Each class retains one active check and one newest pending check.
+      group: discovery-schedule-watchdog-${{ github.event_name == 'schedule' && 'scheduled' || github.event_name == 'workflow_dispatch' && 'manual' || 'callbacks' }}
       cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 5
