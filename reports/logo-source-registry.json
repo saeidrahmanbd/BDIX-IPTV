@@ -9258,5 +9258,10 @@
     "status": "third_party_verified",
     "source_url": "https://primired.vercel.app/imgs/primired-logo.png",
     "notes": "IPTV-org exact ID: Primired.ar IPTV-org public logo dataset Source page: https://primired.vercel.app/imgs/primired-logo.png"
+  },
+  "International-Playlist.m3u|wedotvMovies.ch@UK|wedotv Movies UK (1080p) [Geo-blocked]|logos/wedotv-movies-uk-1080p-geo-blocked-8f25b43a88699e0befe3.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/GYw6dpI.png",
+    "notes": "IPTV-org exact ID: wedotvMovies.ch IPTV-org public logo dataset Source page: https://i.imgur.com/GYw6dpI.png"
   }
 }

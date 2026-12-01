@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5470,
-  "all_explicitly_referenced_logo_files": 2778,
-  "runtime_referenced_logo_files": 2776,
+  "logo_image_files": 5471,
+  "all_explicitly_referenced_logo_files": 2779,
+  "runtime_referenced_logo_files": 2777,
   "playlist_referenced_logo_files": 2732,
   "apparently_unreferenced_by_any_text_file": 2692,
   "apparently_unreferenced_by_runtime_sources": 2694,
@@ -10927,7 +10927,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/4-fun-tv.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/4-music.png": [
       "IPTV-Playlist.m3u",
@@ -11284,8 +11285,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/alternatv-55a3825bbb.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/amar-bangla-digital.png": [
@@ -12732,7 +12731,6 @@
     ],
     "logos/cctv-kunnamkulam-62fa6fc277ae8c5e526d.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cctv-storm-football-fdb27d3db1.png": [
@@ -17253,7 +17251,8 @@
     ],
     "logos/malabar-channel-live-f6ee2386e83095547b67.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/malabar-plus-d6e579c29354453addc3.png": [
       "IPTV-Playlist.m3u",
@@ -18093,7 +18092,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nan-tv.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/nandighosha-tv.png": [
       "International-Playlist.m3u",
@@ -18174,6 +18174,7 @@
     "logos/nattuvartha-38a552ca8800a418de29.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/naturetime-au-89beb43c58.png": [
@@ -19133,6 +19134,7 @@
     ],
     "logos/primired-3765286e12e8e3917886.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/pro-arena-7691f672531530e7e388.png": [
@@ -21523,6 +21525,7 @@
     ],
     "logos/travelxp-4k-hdr-2160p-geo-blocked-79f45a396d8736f0155c.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/travelxp-4k-hdr-2160p-geo-blocked-b3aa521bb125b0495ef7.png": [
@@ -23350,6 +23353,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/wedotv-movies-uk-1080p-geo-blocked-8f25b43a88699e0befe3.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/wheel-world.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -23667,8 +23674,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-cinema-apac-efd7650d72.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
+      "International-Playlist.m3u"
     ],
     "logos/zee-cinema.png": [
       "IPTV-Playlist.m3u",
@@ -23876,7 +23882,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/4-fun-tv.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/4-music.png": [
       "IPTV-Playlist.m3u",
@@ -24235,8 +24242,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/alternatv-55a3825bbb.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/amar-bangla-digital.png": [
@@ -25693,7 +25698,6 @@
     ],
     "logos/cctv-kunnamkulam-62fa6fc277ae8c5e526d.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cctv-storm-football-fdb27d3db1.png": [
@@ -30237,7 +30241,8 @@
     ],
     "logos/malabar-channel-live-f6ee2386e83095547b67.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/malabar-plus-d6e579c29354453addc3.png": [
       "IPTV-Playlist.m3u",
@@ -31079,7 +31084,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nan-tv.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/nandighosha-tv.png": [
       "International-Playlist.m3u",
@@ -31161,6 +31167,7 @@
     "logos/nattuvartha-38a552ca8800a418de29.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/naturetime-au-89beb43c58.png": [
@@ -32126,6 +32133,7 @@
     ],
     "logos/primired-3765286e12e8e3917886.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/pro-arena-7691f672531530e7e388.png": [
@@ -34531,6 +34539,7 @@
     ],
     "logos/travelxp-4k-hdr-2160p-geo-blocked-79f45a396d8736f0155c.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/travelxp-4k-hdr-2160p-geo-blocked-b3aa521bb125b0495ef7.png": [
@@ -36358,6 +36367,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/wedotv-movies-uk-1080p-geo-blocked-8f25b43a88699e0befe3.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/wheel-world.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -36676,8 +36689,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-cinema-apac-efd7650d72.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
+      "International-Playlist.m3u"
     ],
     "logos/zee-cinema.png": [
       "IPTV-Playlist.m3u",
