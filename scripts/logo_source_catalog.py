@@ -117,6 +117,7 @@ DIRECT_PAGE_HINTS = {
     "Rana Cable TV": ("http://ranacabletv.alwaysdata.net/", False),
     "Tennis TV Classics": ("https://www.tennistv.com/", False),
     "FX2": ("https://shernik.com/live/fx2/", True),
+    "EN | FX2": ("https://shernik.com/live/fx2/", True),
     "Highway Thru Hell": ("https://www.weathergroup.com/shows/highway-thru-hell", False),
     "Comedy Tadka": ("https://www.yupptv.com/channels/comedy-tadka/live", False),
     "Rádio Temas de Novelas": ("https://www.radiotemasdenovelas.com/", True),
