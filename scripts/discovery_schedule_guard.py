@@ -410,6 +410,7 @@ class GitHubActions:
         self.repository = repository
         self.token = token
         self._jobs_cache: dict[int, list[dict[str, Any]]] = {}
+        self._workflow_runs_cache: dict[tuple[str, date], list[dict[str, Any]]] = {}
 
     def request(self, method: str, path: str, payload: dict[str, Any] | None = None) -> Any:
         body = json.dumps(payload).encode("utf-8") if payload is not None else None
@@ -447,7 +448,12 @@ class GitHubActions:
                         ))
                     )
                 )
-                retryable = rate_limited or exc.code >= 500
+                # Primary GitHub App installation exhaustion will reject every
+                # subsequent request from this installation until reset. Do not
+                # amplify it with exponential retries; the watchdog circuit-breaker
+                # defers safely to the next scheduled checkpoint.
+                installation_limit = "api rate limit exceeded for installation" in detail.casefold()
+                retryable = (rate_limited and not installation_limit) or exc.code >= 500
                 if retryable and attempt < max_attempts - 1:
                     retry_after = exc.headers.get("Retry-After") if exc.headers else None
                     try:
@@ -476,10 +482,14 @@ class GitHubActions:
                 raise RuntimeError(f"GitHub API {method} {path} failed: {exc}") from exc
 
     def workflow_runs(self, workflow_file: str, target_date: date | None = None) -> list[dict[str, Any]]:
-        """Fetch only the UTC dates that can overlap the requested Bangladesh day."""
+        """Fetch a bounded, cached set of runs overlapping one Bangladesh day."""
         if workflow_file not in VALID_WORKFLOWS:
             raise ValueError(f"Unsupported discovery workflow: {workflow_file}")
         target = target_date or today_in_bangladesh()
+        cache_key = (workflow_file, target)
+        if cache_key in self._workflow_runs_cache:
+            return self._workflow_runs_cache[cache_key]
+
         local_start = datetime.combine(target, datetime.min.time(), tzinfo=BD_TZ)
         local_end = local_start + timedelta(days=1, seconds=-1)
         utc_start = local_start.astimezone(timezone.utc).date()
@@ -487,13 +497,25 @@ class GitHubActions:
         created = f"{utc_start.isoformat()}..{utc_end.isoformat()}"
         path = f"actions/workflows/{quote(workflow_file)}/runs"
         all_runs: list[dict[str, Any]] = []
-        for page in range(1, 6):
+        # The newest 200 same-day runs are enough to find active work and recent
+        # successful owners in normal operation. A hard cap prevents bursts of
+        # commits/guard-only callbacks from exhausting the installation API quota.
+        max_pages = 2
+        for page in range(1, max_pages + 1):
             result = self.request("GET", f"{path}?per_page=100&page={page}&created={quote(created)}")
             page_runs = result.get("workflow_runs", []) if isinstance(result, dict) else []
             all_runs.extend(page_runs)
             total_count = int(result.get("total_count", len(all_runs))) if isinstance(result, dict) else len(all_runs)
             if len(page_runs) < 100 or page * 100 >= total_count:
                 break
+        else:
+            if total_count > max_pages * 100:
+                print(
+                    f"::warning::Run history for {workflow_file} exceeded the "
+                    f"{max_pages * 100}-run safety window; using the newest "
+                    "200 same-day runs to protect the GitHub API quota."
+                )
+        self._workflow_runs_cache[cache_key] = all_runs
         return all_runs
 
     def workflow_run_jobs(self, run_id: int) -> list[dict[str, Any]]:
@@ -796,8 +818,20 @@ def watchdog(workflow_files: list[str]) -> int:
         try:
             _recover_workflow(client, workflow_file, target_date, current_revision)
         except RuntimeError as exc:
-            failures.append(workflow_file)
             detail = " ".join(str(exc).split())[:300]
+            if is_rate_limit_error(exc):
+                # Installation-wide limits affect every workflow query. Stop
+                # immediately instead of issuing six more doomed requests or
+                # dispatching without reliable duplicate-run evidence. The next
+                # independent checkpoint will retry after GitHub resets the quota.
+                print(
+                    "::warning::GitHub App installation API rate limit reached while "
+                    f"checking {workflow_file}. Deferring remaining recovery checks "
+                    "to the next watchdog checkpoint; no unverified dispatches were sent. "
+                    f"Details: {detail}"
+                )
+                break
+            failures.append(workflow_file)
             print(f"::error::Recovery check for {workflow_file} failed: {detail}")
     if failures:
         print(
