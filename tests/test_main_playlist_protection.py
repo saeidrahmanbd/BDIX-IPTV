@@ -67,6 +67,43 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             self.write(playlist, after_rows, after_categories)
             guard.verify(playlist, state)
 
+    def test_exact_owner_approved_backup_promotions_can_move_into_primary_group_block(self):
+        before = [
+            ("Backup", "B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "107", "B4UKadak.in@SD"),
+            ("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd"),
+            ("Sports", "B", "https://b.example/live.m3u8", "2", "b.in"),
+        ]
+        after = [
+            ("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd"),
+            ("Indian Entertainment", "B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "107", "B4UKadak.in@SD"),
+            ("Sports", "B", "https://b.example/live.m3u8", "2", "b.in"),
+        ]
+        self.run_guard(before, after)
+
+    def test_owner_approved_backup_migrations_require_exact_url_and_target_group(self):
+        cases = [
+            ("B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "Indian Entertainment"),
+            ("Islamic TV", "https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8", "Bangladesh"),
+            ("Manoranjan TV", "https://fta.ektv.in/live/23/master.m3u8", "Indian Entertainment"),
+            ("Only Music", "https://livestream.unlimitedcdn.com/onlymusic/index.m3u8", "Indian Music"),
+            ("Rajdhani TV", "https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8", "Bangladesh"),
+            ("SA TV", "https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8", "Bangladesh"),
+            ("Star Sports Select 1", "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8", "Sports"),
+            # Preserve the previously approved exact Star Sports Select 1 endpoint too.
+            ("Star Sports Select 1", "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8", "Sports"),
+        ]
+        for name, url, target in cases:
+            info = f'#EXTINF:-1 tvg-name="{name}" group-title="Backup",{name}'
+            with self.subTest(name=name, url=url):
+                self.assertEqual(guard.authorized_backup_migration_target(info, url), target)
+                self.assertIsNone(guard.authorized_backup_migration_target(info, url + "?changed=1"))
+
+    def test_owner_approved_backup_migration_cannot_use_the_wrong_target_group(self):
+        self.assert_guard_blocks(
+            [("Backup", "B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "107", "B4UKadak.in@SD")],
+            [("Indian Music", "B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "107", "B4UKadak.in@SD")],
+        )
+
     def test_unapproved_existing_group_change_is_blocked(self):
         self.assert_guard_blocks(
             [("International", "A", "https://a", "1", "a.us")],
