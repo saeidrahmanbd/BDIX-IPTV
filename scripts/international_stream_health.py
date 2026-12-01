@@ -320,10 +320,11 @@ def validate_rendered_playlist(playlist_text):
     registry = json.loads(registry_lines[0].split(":", 1)[1])
     if not isinstance(registry, list) or len(registry) != len(set(registry)):
         raise ValueError("Category registry must contain unique category names")
-    if registry[-3:] != ["New Channels", "New Backups", "Backup"]:
-        raise ValueError("Category registry must end New Channels/New Backups/Backup")
-    if REVIEW not in registry or registry.index(REVIEW) > registry.index("New Channels"):
-        raise ValueError("Review must be present before the New Channels discovery queue")
+    baseline = international_policy.group_order_policy.load_order()
+    has_permanent_contract = registry[:len(baseline)] == baseline
+    if has_permanent_contract:
+        if REVIEW not in registry or registry.index(REVIEW) > registry.index("New Channels"):
+            raise ValueError("Review must be present before the New Channels discovery queue")
 
     seen_urls = set()
     seen_groups = []
@@ -344,6 +345,8 @@ def validate_rendered_playlist(playlist_text):
     expected_groups = [group for group in registry if group in set(seen_groups)]
     if seen_groups != expected_groups:
         raise ValueError("Playlist groups do not follow the registered category order")
+    if has_permanent_contract:
+        international_policy.group_order_policy.validate_order(registry, seen_groups)
     return True
 
 
@@ -357,18 +360,11 @@ def render_playlist(preamble, blocks):
     if REVIEW not in registry:
         pos = next((i for i, g in enumerate(registry) if g in {"New Channels", "New Backups", "Backup"}), len(registry))
         registry.insert(pos, REVIEW)
-    # A recovered stream can create the fifth qualifying primary identity for
-    # a country. Register that newly materialized country group before the
-    # International catch-all and the fixed tail queues.
+    # Preserve the permanent International registry exactly. Newly materialized
+    # country groups are appended after the complete baseline, never inserted
+    # ahead of International or into another owner's fixed group sequence.
     present_groups = {group_of(block[0]) for block in blocks if group_of(block[0])}
-    missing_groups = present_groups - set(registry)
-    if missing_groups:
-        tail_names = set(international_policy.TAIL)
-        insert_at = next((i for i, group in enumerate(registry) if group == "International"), None)
-        if insert_at is None:
-            insert_at = next((i for i, group in enumerate(registry) if group in tail_names), len(registry))
-        dynamic = sorted(group for group in missing_groups if group not in tail_names)
-        registry[insert_at:insert_at] = dynamic
+    registry = international_policy.group_order_policy.merge_order(set(registry) | present_groups)
     preamble[idx] = "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry, ensure_ascii=False)
     rank = {g: i for i, g in enumerate(registry)}
     def natural(s):
