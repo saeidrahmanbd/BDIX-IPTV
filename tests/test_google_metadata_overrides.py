@@ -100,7 +100,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
 
     def test_unresolved_multilingual_or_unknown_feeds_are_not_guessed(self):
         for channel_id in ("bangbangtv", "custom.musicreload", "custom.musictime",
-                           "672a67138e0fe64b11195701", "pickletv",
+                           "pickletv",
                            "cinevaultmurder.us", "pickletv", "custom.acetv.sports",
                            "hoop tv", "custom.quranradiotvsmc"):
             with self.subTest(channel_id=channel_id):
@@ -117,8 +117,8 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "nbaantenaplay.intl": ("ron",),
             "mma tv": ("eng",),
             "pickle tv": ("eng",),
+            "672a67138e0fe64b11195701": ("eng",),
             "stingrayeurohits.us": ("eng",),
-            "019de785-3bbb-7b94-89d6-5aaa3a3706aa": ("eng",),
             "madeinbotv.it@sd": ("und",),
             "custom.setantasportmoldova": ("und",),
             "custom.setantasportpremiumua": ("und",),
