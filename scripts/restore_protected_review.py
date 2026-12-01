@@ -73,7 +73,16 @@ AUTHORIZED_BACKUP_MIGRATIONS = {
     "banglacinema": ("http://103.151.60.162:2122/play/a02m/index.m3u8", "Indian Movies"),
     "fashionone": ("https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8", "International"),
     "ptvsports": ("http://103.135.253.32:8080/PTV-SPORTS/tracks-v1a1/mono.m3u8", "Pakistani"),
-    "starsportsselect1": ("http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8", "Sports"),
+    "starsportsselect1": [
+        ("http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8", "Sports"),
+        ("http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8", "Sports"),
+    ],
+    "b4ukadak": ("https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "Indian Entertainment"),
+    "islamictv": ("https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8", "Bangladesh"),
+    "manoranjantv": ("https://fta.ektv.in/live/23/master.m3u8", "Indian Entertainment"),
+    "onlymusic": ("https://livestream.unlimitedcdn.com/onlymusic/index.m3u8", "Indian Music"),
+    "rajdhanitv": ("https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8", "Bangladesh"),
+    "satv": ("https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8", "Bangladesh"),
     "channel52": ("http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
     # Only verified, reachable Indian feed; all old Review alternatives remain quarantined.
     "animalplanet": ("https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8", "Documentary & Wildlife"),
@@ -191,10 +200,11 @@ def authorized_backup_migration_target(info: str | dict[str, str], url: str) -> 
     rule = AUTHORIZED_BACKUP_MIGRATIONS.get(key)
     if not rule:
         return None
-    expected_url, target_group = rule
-    if stream_url_key(url) != stream_url_key(expected_url):
-        return None
-    return target_group
+    rules = rule if isinstance(rule, list) else [rule]
+    for expected_url, target_group in rules:
+        if stream_url_key(url) == stream_url_key(expected_url):
+            return target_group
+    return None
 
 
 
