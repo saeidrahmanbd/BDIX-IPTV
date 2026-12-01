@@ -149,6 +149,7 @@ jobs:
           # Review rows are restored; keep eligible orphan Backup reconciliation
           # and country grouping in the same International-only automation path.
           python scripts/reorganize_international_playlist.py
+          python scripts/enforce_playlist_attribution.py International-Playlist.m3u
           python scripts/validate_international_playlist.py
       - name: Reconcile recovery report with final policy groups and validate output
         if: steps.revision.outputs.current == 'true'
