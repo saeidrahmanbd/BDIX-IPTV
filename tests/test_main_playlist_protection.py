@@ -82,6 +82,7 @@ class MainPlaylistProtectionTests(unittest.TestCase):
 
     def test_owner_approved_backup_migrations_require_exact_url_and_target_group(self):
         cases = [
+            ("Dhoom Music Bangla", "https://cdn.devm3u.top/server5/dhoom.m3u8", "Indian Music"),
             ("B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "Indian Entertainment"),
             ("Islamic TV", "https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8", "Bangladesh"),
             ("Manoranjan TV", "https://fta.ektv.in/live/23/master.m3u8", "Indian Entertainment"),
@@ -97,6 +98,56 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             with self.subTest(name=name, url=url):
                 self.assertEqual(guard.authorized_backup_migration_target(info, url), target)
                 self.assertIsNone(guard.authorized_backup_migration_target(info, url + "?changed=1"))
+
+    def test_owner_approved_dhoom_backup_promotion_is_allowed(self):
+        self.run_guard(
+            [
+                ("Indian Music", "Existing Music", "https://existing.example/music.m3u8", "78", "existing.in"),
+                ("Backup", "Dhoom Music Bangla", "https://cdn.devm3u.top/server5/dhoom.m3u8", "79", "custom.bdix.dhoom-music-bangla"),
+                ("Backup", "Dhoom Music Bangla", "http://103.175.73.12:8080/live/378/378_0.m3u8", "79", "custom.bdix.dhoom-music-bangla"),
+            ],
+            [
+                ("Indian Music", "Existing Music", "https://existing.example/music.m3u8", "78", "existing.in"),
+                ("Indian Music", "Dhoom Music Bangla", "https://cdn.devm3u.top/server5/dhoom.m3u8", "79", "custom.bdix.dhoom-music-bangla"),
+                ("Backup", "Dhoom Music Bangla", "http://103.175.73.12:8080/live/378/378_0.m3u8", "79", "custom.bdix.dhoom-music-bangla"),
+            ],
+        )
+
+    def test_owner_approved_backup_to_review_migrations_are_exact(self):
+        cases = [
+            ("Channel 16 Israel", "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8"),
+            ("Kronehit", "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8"),
+        ]
+        for name, url in cases:
+            info = f'#EXTINF:-1 tvg-name="{name}" group-title="Review",{name}'
+            with self.subTest(name=name):
+                self.assertEqual(
+                    guard.authorized_backup_to_review_migration_target(info, url, "Backup"),
+                    "Review",
+                )
+                self.assertIsNone(
+                    guard.authorized_backup_to_review_migration_target(info, url + "?changed=1", "Backup")
+                )
+
+    def test_owner_approved_backup_to_review_migrations_allow_quarantine_number_removal(self):
+        self.run_guard(
+            [
+                ("Bangladesh", "Existing", "https://existing.example/live.m3u8", "1", "existing.bd"),
+                ("Backup", "Channel 16 Israel", "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8", "16", "Channel16.il"),
+                ("Backup", "Kronehit", "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8", "463", "custom.kronehit"),
+            ],
+            [
+                ("Bangladesh", "Existing", "https://existing.example/live.m3u8", "1", "existing.bd"),
+                ("Review", "Channel 16 Israel", "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8", "", "Channel16.il"),
+                ("Review", "Kronehit", "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8", "", "custom.kronehit"),
+            ],
+        )
+
+    def test_unapproved_backup_to_review_migration_is_blocked(self):
+        self.assert_guard_blocks(
+            [("Backup", "Unapproved Channel", "https://unapproved.example/live.m3u8", "5", "unapproved.tv")],
+            [("Review", "Unapproved Channel", "https://unapproved.example/live.m3u8", "", "unapproved.tv")],
+        )
 
     def test_owner_approved_backup_migration_cannot_use_the_wrong_target_group(self):
         self.assert_guard_blocks(
