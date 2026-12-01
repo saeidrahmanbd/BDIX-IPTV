@@ -29,7 +29,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "XXTreme Jobs Hindi", "Power Turk",
             "Safari TV Tamil (Not 24/7)", "CVR Health", "Vokta TV (720p)",
         ]
-        self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_NAMES), 44)
+        self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_NAMES), 45)
         self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_IDS), 34)
         for name in names:
             with self.subTest(name=name):
@@ -154,10 +154,10 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "https://example.invalid/nepal1.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
-        self.assertEqual(removed, ["Taaza TV", "Nepal 1"])
+        self.assertEqual(removed, ["Taaza TV", "Pulari TV", "Nepal 1"])
         self.assertNotIn("Taaza TV", filtered)
         self.assertNotIn("Nepal 1", filtered)
-        self.assertIn("Pulari TV", filtered)
+        self.assertNotIn("Pulari TV", filtered)
 
     def test_indian_news_and_all_religious_channels_are_rejected(self):
         examples = [
