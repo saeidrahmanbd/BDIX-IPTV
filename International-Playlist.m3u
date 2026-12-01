@@ -3122,7 +3122,7 @@ https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
 http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 #EXTINF:-1 tvg-id="ONSportsPlus.vn@SD" tvg-name="ON Sports+" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/on-sports-plus-f00837652b97be693bfd.png" tvg-chno="1223" channel-id="ONSportsPlus.vn@SD" tvg-country="VN" tvg-language="vie" group-title="Sports",ON Sports+
 http://antm.dynu.net:14285/rtp/232.84.1.220:9294
-#EXTINF:-1 tvg-id="Pickle TV" tvg-name="Pickle TV" tvg-chno="1225" channel-id="Pickle TV" tvg-language="und" group-title="Sports",Pickle TV
+#EXTINF:-1 tvg-id="Pickle TV" tvg-name="Pickle TV" tvg-chno="1225" channel-id="Pickle TV" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pickle-tv-dcb2f4527ee7d82838d8.png" group-title="Sports",Pickle TV
 https://fce26776.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U3BvcnRzVHJpYmFsLWV1X1BpY2tsZVRWX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="PickleballNow.in@SD" tvg-name="Pickleball Now" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pickleball-now-720p-geo-blocked-0b59f9270029b91e10eb.png" tvg-chno="663" channel-id="PickleballNow.in@SD" tvg-country="IN" tvg-language="eng" group-title="Sports",Pickleball Now
 https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8

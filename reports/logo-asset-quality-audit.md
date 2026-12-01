@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-01T05:35:47+00:00**
+Generated: **2026-12-01T05:38:46+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **80237ba1168c01c2910fe214e863e32a8dda4d64dd8f76e8c255a5e1c4c91a83**
-- International-Playlist.m3u SHA-256: **97fe3c4003434bb7df156de9ef4b7440ee87979024eb3f2ead13139e65c644d8**
+- International-Playlist.m3u SHA-256: **8a07ce176812f7273ff9b947f06595bf25a86126e3e5988896a259ecd2c554bb**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **156**
 - Exact-byte duplicate asset clusters: **778**
-- Playlist references whose asset stem differs from the normalized channel name: **2085**
+- Playlist references whose asset stem differs from the normalized channel name: **2086**
 - Unreferenced image assets immediately inside logos/: **977** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -2364,6 +2364,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Lacrosse TV | lacrosse-tv-e4d354c47d664a100c3b.png | Sports |
 | International-Playlist.m3u | MMA TV | mma-tv-fc395bd6cb4f05a4d3f3.png | Sports |
 | International-Playlist.m3u | ON Sports+ | on-sports-plus-f00837652b97be693bfd.png | Sports |
+| International-Playlist.m3u | Pickle TV | pickle-tv-dcb2f4527ee7d82838d8.png | Sports |
 | International-Playlist.m3u | Pickleball Now | pickleball-now-720p-geo-blocked-0b59f9270029b91e10eb.png | Sports |
 | International-Playlist.m3u | Real Madrid TV | real-madrid-tv.png | Sports |
 | International-Playlist.m3u | Red Bull TV | red-bull-tv.png | Sports |

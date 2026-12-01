@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T05:36:44.899217+00:00",
+  "generated_at_utc": "2026-12-01T05:39:01.039092+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -12,7 +12,7 @@
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "80237ba1168c01c2910fe214e863e32a8dda4d64dd8f76e8c255a5e1c4c91a83",
-    "International-Playlist.m3u": "97fe3c4003434bb7df156de9ef4b7440ee87979024eb3f2ead13139e65c644d8"
+    "International-Playlist.m3u": "8a07ce176812f7273ff9b947f06595bf25a86126e3e5988896a259ecd2c554bb"
   },
   "status_counts": {
     "needs_review": 4594,
@@ -42938,7 +42938,7 @@
       "channel_name": "Pickle TV",
       "tvg_id": "Pickle TV",
       "channel_id": "Pickle TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pickle-tv-dcb2f4527ee7d82838d8.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
