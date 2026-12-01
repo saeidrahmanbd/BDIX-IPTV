@@ -1,0 +1,97 @@
+name: International Not Playing One-Time Probe
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/international-not-playing-one-time.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: international-not-playing-one-time-probe
+  cancel-in-progress: false
+
+jobs:
+  probe-not-playing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Probe only Not Playing entries
+        run: |
+          python - <<'PY'
+          import csv, sys, time
+          from pathlib import Path
+          from concurrent.futures import ThreadPoolExecutor, as_completed
+          sys.path.insert(0, str(Path("scripts").resolve()))
+          import international_stream_health as health
+
+          playlist = Path("International-Playlist.m3u")
+          if not playlist.is_file():
+              raise SystemExit("International-Playlist.m3u is missing")
+          text = playlist.read_text(encoding="utf-8-sig")
+          _, blocks = health.parse(text)
+          targets = []
+          for block in blocks:
+              if health.group_of(block[0]).strip().casefold() != "not playing":
+                  continue
+              urls = health.urls(block)
+              if len(urls) != 1:
+                  raise SystemExit(f"Refusing partial scan: {health.name_of(block[0])!r} has {len(urls)} URLs")
+              targets.append((block, urls[0], health.headers_for(block)))
+          if not targets:
+              raise SystemExit("No Not Playing entries found; refusing an empty scan")
+
+          results = [None] * len(targets)
+          with ThreadPoolExecutor(max_workers=40) as pool:
+              futures = {pool.submit(health.probe, url, headers): i for i, (_, url, headers) in enumerate(targets)}
+              for future in as_completed(futures):
+                  i = futures[future]
+                  try:
+                      results[i] = future.result()
+                  except Exception as exc:
+                      results[i] = {"state":"inconclusive","status":0,"reason":type(exc).__name__,"type":"","bytes":0}
+
+          out = Path("reports/international-not-playing-probe.csv")
+          out.parent.mkdir(parents=True, exist_ok=True)
+          with out.open("w", newline="", encoding="utf-8") as f:
+              writer = csv.DictWriter(f, fieldnames=["channel","country","language","state","http_status","reason","content_type","bytes_received"])
+              writer.writeheader()
+              for (block, _url, _headers), result in zip(targets, results):
+                  a = health.attrs(block[0])
+                  writer.writerow({
+                      "channel": health.name_of(block[0]),
+                      "country": a.get("tvg-country",""),
+                      "language": a.get("tvg-language",""),
+                      "state": result.get("state","inconclusive"),
+                      "http_status": result.get("status",0),
+                      "reason": result.get("reason",""),
+                      "content_type": result.get("type",""),
+                      "bytes_received": result.get("bytes",0),
+                  })
+          counts = {state: sum(1 for r in results if r and r.get("state")==state) for state in ("ok","fail","inconclusive")}
+          print(f"Not Playing probe complete: checked={len(targets)} ok={counts['ok']} fail={counts['fail']} inconclusive={counts['inconclusive']}")
+          if any(r is None for r in results):
+              raise SystemExit("Incomplete result set; report will not be published")
+          PY
+      - name: Publish probe report only
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add reports/international-not-playing-probe.csv
+          if git diff --cached --quiet; then
+            echo "No report changes."
+            exit 0
+          fi
+          git commit -m 'Report one-time Not Playing stream probe'
+          git push origin HEAD:main
