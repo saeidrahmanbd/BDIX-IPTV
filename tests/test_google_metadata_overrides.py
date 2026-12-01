@@ -65,6 +65,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "sportextra.ro@hd": ("ron",),
             "tna wrestling channel": ("eng",),
             "almahditv.us": ("fas",),
+            "channel16.il": ("heb",),
         }
         for channel_id, languages in expected.items():
             with self.subTest(channel_id=channel_id):
@@ -77,6 +78,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "custom.keytvflorida": "US",
             "mnplus.mn": "MN",
             "almahditv.us": "US",
+            "channel16.il": "IL",
         }
         for channel_id, country in expected.items():
             with self.subTest(channel_id=channel_id):
