@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T06:07:45+00:00",
+  "generated": "2026-12-01T06:15:48+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -2477,10 +2477,11 @@
         "Channel 16"
       ],
       "ids": [
-        "channel16.bd"
+        "channel16.bd",
+        "channel16.il"
       ],
       "groups": [
-        "Bangladesh",
+        "International",
         "Review"
       ],
       "streams": 3,
@@ -4568,20 +4569,6 @@
       ],
       "ids": [
         "custom.quran"
-      ],
-      "groups": [
-        "Religious"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "custom.quranradiotvsmc": {
-      "names": [
-        "Quran Radio TV SMC"
-      ],
-      "ids": [
-        "custom.quranradiotvsmc"
       ],
       "groups": [
         "Religious"
@@ -8002,12 +7989,12 @@
       "primary": 1,
       "backup": 0
     },
-    "groove": {
+    "groovytv": {
       "names": [
-        "GROOVE"
+        "Groovy TV"
       ],
       "ids": [
-        "groove"
+        "groovytv.gr@sd"
       ],
       "groups": [
         "International"
@@ -13264,6 +13251,20 @@
       "streams": 2,
       "primary": 1,
       "backup": 1
+    },
+    "sharjahradioquran": {
+      "names": [
+        "Sharjah Radio Quran"
+      ],
+      "ids": [
+        "sharjahradioquran.ae"
+      ],
+      "groups": [
+        "Religious"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "shemaroofilmigaane": {
       "names": [

@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-01T06:07:57+00:00**
+Generated: **2026-12-01T06:16:06+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **95221ff970e30f1a381653cc0ba8fc4ba52e940e30a487d936c5d366b8a4ca3f**
-- International-Playlist.m3u SHA-256: **afdc91963da1780d4cc1292e033596b46abec4262de218be07b51979fb941d22**
+- IPTV-Playlist.m3u SHA-256: **09e5874b41616866169011c784f7b4e76c7557f95f2c736a3551e2a5b5482c84**
+- International-Playlist.m3u SHA-256: **f2faeb070de90ca5db7619c54abccae86edb6363eb7952663e03e10c078b450b**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 149 | 2 | 1592 |
+| IPTV-Playlist.m3u | 0 | 150 | 2 | 1591 |
 | International-Playlist.m3u | 0 | 1015 | 0 | 3001 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4593**
+- Logos needing attribution review: **4592**
 - Unofficial fallback logos: **2**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4593 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4592 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|

@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-01T06:06:59.926101+00:00**
-Source playlist SHA-256: **95221ff970e30f1a381653cc0ba8fc4ba52e940e30a487d936c5d366b8a4ca3f**
+Generated: **2026-12-01T06:14:58.403912+00:00**
+Source playlist SHA-256: **09e5874b41616866169011c784f7b4e76c7557f95f2c736a3551e2a5b5482c84**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -8,17 +8,17 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 ## Summary
 
 - Playlist entries: **1743**
-- Unique channel IDs: **1217**
+- Unique channel IDs: **1218**
 - IDs with multiple streams: **275**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **2**
 - Cross-queue same-ID name variants (review): **2**
-- Cross-queue normalized-name/different-ID groups (review): **16**
+- Cross-queue normalized-name/different-ID groups (review): **17**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **17**
+- Logo exceptions requiring repair: **19**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1743**
@@ -27,12 +27,12 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Primary channel-number collisions: **0**
 - Primary channel-number sequence issues (review only): **233**
 - Primary entries missing channel numbers: **0**
-- Primary entries missing tvg-country: **36**
+- Primary entries missing tvg-country: **32**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
-- Category block-order issues: **1**
+- Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **18**
+- Alphabetical ordering issues: **16**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **10**
@@ -48,15 +48,14 @@ None.
 ## Primary Metadata Completeness
 
 Missing country/language values are informational, not a reason to delete, reclassify, or block otherwise valid channel entries. Only trusted exact-ID source metadata should be used to fill these fields.
-- Active primary entries missing tvg-country: **36**
+- Active primary entries missing tvg-country: **32**
 - Active primary entries missing tvg-language: **0**
 
 | Group | Missing tvg-country | Missing tvg-language |
 |---|---:|---:|
-| Documentary & Wildlife | 2 | 0 |
-| International | 16 | 0 |
-| Religious | 1 | 0 |
-| Sports | 17 | 0 |
+| Documentary & Wildlife | 1 | 0 |
+| International | 15 | 0 |
+| Sports | 16 | 0 |
 
 ## Review Queue Country Verification
 
@@ -75,6 +74,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 
 - Same normalized name: Amar Bangla [aamarbangla.in] (Indian Bangla); Amar Bangla [amarbangla.bd] (Bangladesh)
 - Same normalized name: ATN Bangla [atnbangla.bd] (Backup); ATN Bangla [atnbangla.bd] (Bangladesh); ATN Bangla [atnbangla.bd@sd] (Review)
+- Same normalized name: Channel 16 [channel16.bd] (Review); Channel 16 [channel16.il] (International)
 - Same normalized name: Colors Bangla [colorsbangla.in@hd] (Indian Bangla); Colors Bangla [colorsbangla.in@sd] (Review)
 - Same normalized name: DBC News [dbcnews.bd] (Backup); DBC News [dbcnews.bd] (Bangladesh); DBC News [dbcnews.bd@sd] (Review)
 - Same normalized name: Duronto TV [durontotv.bd] (Backup); Duronto TV [durontotv.bd] (Kids); Duronto TV [durontotv.bd@sd] (Review)
@@ -263,8 +263,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### bollywoodmasala.in@sd (2 streams)
 - Bollywood Masala — Indian Entertainment — https://lamhas.net/bollywoodmasala/index.m3u8
 - Bollywood Masala — Backup — https://sofast-lg.vgcdn.net/sofastplayout/751631cf-7a0d-356e-676e-b84cfec03391_0_HLS/manifest.m3u8
-### channel16.bd (3 streams)
-- Channel 16 — Bangladesh — https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
+### channel16.bd (2 streams)
 - Channel 16 — Review — http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8
 - Channel 16 — Review — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8
 ### channel24.bd (2 streams)
@@ -1255,15 +1254,16 @@ None.
 
 ## Ordering
 
-- category block **Bangladesh** — out of canonical block order
+Category block order: OK.
 - **Bangladesh** — **Channel 9** appears after **Channel 52**
 - **Bangladesh** — **Islamic TV** appears after **Vision 24**
-- **Bangladesh** — **Channel 16** appears after **SA TV**
 - **International** — **30A Music** appears after **247 Box TV**
 - **International** — **4 Kurd** appears after **360TuneBox**
+- **International** — **Channel 5 (Singapore)** appears after **Channel 16**
 - **International** — **Tele7music** appears after **Tele Zoukla**
 - **International** — **V2 Beat** appears after **V Classic TV**
 - **International** — **Ócko** appears after **ZICO TV**
+- **Religious** — **Quran TV** appears after **Sharjah Radio Quran**
 - **Sports** — **ESPN2** appears after **ESPN S2**
 - **Sports** — **L1 Max** appears after **L'Equipe**
 - **Sports** — **M4 Sport** appears after **M Sports**
@@ -1271,9 +1271,6 @@ None.
 - **Sports** — **Sport 1 (Hungary)** appears after **Sport (Slovakia)**
 - **Sports** — **Sport1 (Czech Republic)** appears after **Sport TV**
 - **Sports** — **Türkmenistan Sport** appears after **TyC Sports USA**
-- **Bangladesh** — **Channel 9** appears after **Channel 52**
-- **Bangladesh** — **Islamic TV** appears after **Vision 24**
-- **Bangladesh** — **Channel 16** appears after **SA TV**
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
 
 ## Suspicious URLs
@@ -1329,7 +1326,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1726**
+- Healthy/local references: **1724**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1337,11 +1334,13 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
 - **Vision Punjab** [visionpunjab.in] — Indian Entertainment — missing — (missing logo reference)
+- **Channel 16** [channel16.il] — International — missing — (missing logo reference)
 - **Cinevault Murder and Mayhem** [cinevaultmurder.us] — International — missing — (missing logo reference)
 - **EN | FX2** [fx2] — International — missing — (missing logo reference)
 - **Four in a Bed** [fourinabed.intl] — International — missing — (missing logo reference)
 - **Genie K-Drama** [us2000012kx] — International — missing — (missing logo reference)
 - **Genie K-Movie** [us200001137] — International — missing — (missing logo reference)
+- **Groovy TV** [groovytv.gr@sd] — International — missing — (missing logo reference)
 - **Первый Музыкальный RU BY** [ruby.intl] — International — missing — (missing logo reference)
 - **RiC today** [rictoday.de@hd] — Kids — missing — (missing logo reference)
 - **Al-Ataba Al-Alawiya Quran TV** [alatabaquran.iq] — Religious — missing — (missing logo reference)
@@ -1359,7 +1358,7 @@ Active playlist entries with missing or invalid logo references. These rows are 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **17**
+- missing: **19**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
