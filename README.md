@@ -186,7 +186,7 @@ Choose between the project's **Master Playlist** and its worldwide **Internation
 | | Master Playlist | International Playlist |
 |---|---|---|
 | **Primary focus** | Bangladesh, India, sports and selected international channels | Channels from countries around the world |
-| **Complementary content** | Pakistani, religious, kids and documentary channels | Broad country-based international selection |
+| **Complementary content** | Religious, kids and documentary channels | Broad country-based international selection |
 | **Best for** | The project's main Bangladesh–India and sports-focused collection | Exploring a wider worldwide channel collection |
 | **Sports group** | Yes — dedicated group | Yes — dedicated group |
 | **File** | `IPTV-Playlist.m3u` | `International-Playlist.m3u` |
@@ -278,7 +278,7 @@ The playlists and project information are publicly accessible. BDIX-IPTV is a pl
 <details>
 <summary><strong>2. Which playlist should I use?</strong></summary>
 
-Choose `IPTV-Playlist.m3u` as the **Master Playlist** for Bangladesh, India, sports and selected international channels, with Pakistani, religious, kids and documentary categories as complementary content. Choose `International-Playlist.m3u` as the **International Playlist** for a worldwide collection of channels from various countries. You can add both separately.
+Choose `IPTV-Playlist.m3u` as the **Master Playlist** for Bangladesh, India, Pakistan, sports and selected international channels, with religious, kids and documentary categories as complementary content. Choose `International-Playlist.m3u` as the **International Playlist** for a worldwide collection of channels from various countries. You can add both separately.
 </details>
 
 <details>
