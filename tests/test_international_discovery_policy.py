@@ -617,7 +617,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
     def test_metadata_only_validator_allows_legacy_not_playing_until_reorganization(self):
         import json
         baseline = intl_validator.group_order_policy.load_order()
-        registry = baseline + ["New Backups", "New Channels"]
+        registry = baseline + ["International Movies", "New Backups", "New Channels"]
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             logos = root / "logos"
@@ -629,7 +629,9 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 + "\n#PLAYLIST-STUDIO-CATEGORIES:"
                 + json.dumps(registry)
                 + '\n#EXTINF:-1 tvg-name="Legacy row" group-title="Not Playing",Legacy row'
-                + "\nhttps://example.test/legacy.m3u8\n",
+                + "\nhttps://example.test/legacy.m3u8"
+                + '\n#EXTINF:-1 tvg-name="Old category row" group-title="International Movies",Old category row'
+                + "\nhttps://example.test/old-category.m3u8\n",
                 encoding="utf-8",
             )
             with patch.object(intl_validator, "PLAYLIST", playlist), patch.object(intl_validator, "LOGOS", logos):
