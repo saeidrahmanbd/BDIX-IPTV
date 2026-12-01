@@ -223,6 +223,10 @@ FORCED_LANGUAGE_OVERRIDES = {
     "bestactiontv.intl": ("eng",),
     # Official FCPS channel is primarily English-language elementary instruction.
     "redapple21.us@sd": ("eng",),
+    # Jagobd classifies the exact Rana Cable Music service under Bangla channels.
+    "custom.ranacablemusic": ("ben",),
+    # Channel-specific US TV directory listing identifies this exact feed as English.
+    "poker night in america": ("eng",),
 }
 FORCED_COUNTRY_OVERRIDES = {
     # Exact channel origin/market identities verified from broadcaster or platform records.
@@ -254,6 +258,17 @@ FORCED_COUNTRY_OVERRIDES = {
     # Exact channel/feed records confirm these origins; do not infer from group.
     "weatherspy.in@sd": "IN",
     "metaleitortv.us@sd": "US",
+}
+
+# Feed-specific overrides are reserved for generic IDs shared across regional
+# variants. Matching all three fields prevents a country/language correction
+# from leaking to another feed with the same tvg-id.
+FORCED_FEED_METADATA_OVERRIDES = {
+    (
+        "vevo pop",
+        "vevo pop germany",
+        "https://amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/playlist.m3u8",
+    ): {"country": "DE", "languages": ("deu",)},
 }
 GROUP_DEFAULTS = {
     # Country-specific curated groups are reliable fallback evidence.
@@ -431,6 +446,16 @@ def update_playlist(text, catalogue):
         # Verified corrections for these exact feeds override conflicting
         # catalogue metadata; other channel overrides remain fallbacks.
         language_key = (tvg_id or channel_id).casefold()
+        feed_key = (
+            tvg_id.casefold(),
+            meta.get("tvg-name", "").strip().casefold(),
+            line.strip().casefold(),
+        )
+        feed_override = FORCED_FEED_METADATA_OVERRIDES.get(feed_key, {})
+        if "country" in feed_override:
+            country = feed_override["country"]
+        if "languages" in feed_override:
+            languages = feed_override["languages"]
         if language_key in FORCED_COUNTRY_OVERRIDES:
             country = FORCED_COUNTRY_OVERRIDES[language_key]
         if language_key in FORCED_LANGUAGE_OVERRIDES:
@@ -475,7 +500,7 @@ def update_playlist(text, catalogue):
 
         additions = []
         current_country = meta.get("tvg-country", "").strip().upper()
-        forced_country = language_key in FORCED_COUNTRY_OVERRIDES
+        forced_country = language_key in FORCED_COUNTRY_OVERRIDES or "country" in feed_override
         if COUNTRY_RE.fullmatch(country) and (
             not current_country or (forced_country and current_country != country)
         ):
@@ -492,7 +517,7 @@ def update_playlist(text, catalogue):
             if LANGUAGE_RE.fullmatch(part.strip().lower())
         }))
         desired_language_set = tuple(sorted(languages))
-        forced_language = language_key in FORCED_LANGUAGE_OVERRIDES
+        forced_language = language_key in FORCED_LANGUAGE_OVERRIDES or "languages" in feed_override
         if languages and all(LANGUAGE_RE.fullmatch(lang) for lang in languages) and (
             not current_language or (
                 forced_language and current_language_set != desired_language_set
