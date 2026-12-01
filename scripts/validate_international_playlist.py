@@ -9,6 +9,7 @@ from urllib.parse import unquote, urlsplit
 import json
 import re
 import discover_international_channels as discovery
+import international_group_order as group_order_policy
 
 PLAYLIST = Path("International-Playlist.m3u")
 LOGOS = Path("logos")
@@ -263,16 +264,7 @@ def main(argv=None):
     if threshold_issues:
         raise SystemExit("Country-group threshold policy failed: " + " | ".join(threshold_issues))
 
-    if registry[-3:] != ["New Channels", "New Backups", "Backup"]:
-        raise SystemExit("The final categories must be New Channels, New Backups, Backup.")
-    dynamic = sorted(group for group in group_set if group not in FIXED and group not in TAIL and group.casefold() != "international")
-    international_bucket = ["International"] if any(group.casefold() == "international" for group in group_set) else []
-    expected_registry = FIXED + dynamic + international_bucket + TAIL
-    if registry != expected_registry:
-        raise SystemExit(f"Category registry mismatch. Expected {expected_registry}; got {registry}.")
-    expected_present_order = [group for group in expected_registry if group in group_set]
-    if groups_seen != expected_present_order:
-        raise SystemExit(f"Playlist category order mismatch. Expected {expected_present_order}; got {groups_seen}.")
+    group_order_policy.validate_order(registry, groups_seen)
 
     print(
         f"International structure OK: {len(blocks)} entries, 0 duplicate URLs, "
