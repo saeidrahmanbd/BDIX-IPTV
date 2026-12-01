@@ -116,3 +116,12 @@ This is a narrowly scoped owner-directed curation exception. It does not authori
 ### Owner clarification — Review queue for IPTV-Playlist.m3u (2026-11-26)
 
 The owner confirms that `Review` is the holding group for any channel that is currently not working. Keep those entries in `Review` for future testing; do not treat their presence as a duplicate or automatically delete them. Re-test them in future checks and only promote a confirmed-working stream to its correct primary group (or `Backup` when an identity already has a primary stream), subject to the owner's playlist curation rules. This clarification explicitly applies to `IPTV-Playlist.m3u`. The current `Sangeet Bangla` entry in `Review` is intentional because its stream is presently unavailable.
+
+
+## Owner clarification — new-channel discovery policy (2026-12-01)
+
+This latest owner instruction supersedes older discovery-policy descriptions above wherever they conflict. It applies to new candidates and discovery queues; it is not blanket authorization to delete or reclassify existing playlist rows.
+
+- **IPTV-Playlist.m3u:** eligible countries are Bangladesh, India and Pakistan. Bangladesh live TV channels of any genre are eligible. Indian and Pakistani candidates must be dedicated Music, Movies or Entertainment channels. Reject Indian/Pakistani News, Sports, Kids, Religious, Education/Knowledge, Business/Finance, Farming/Agriculture, Documentary/Wildlife, lifestyle and all other genres. Country and genre must be positively supported by evidence; conflicting or unknown candidates stay out of automatic queues.
+- **International-Playlist.m3u:** only dedicated Movies and Music channels from any verified country are eligible, including Bangladesh, India and Pakistan. Reject Entertainment, News, Sports, Kids, Religious, Education/Knowledge, Business/Finance, Farming/Agriculture, Documentary/Wildlife, Fashion TV, Adult and every other non-Movie/non-Music genre. No country-specific genre exceptions.
+- First-time channel identities are staged only in New Channels; verified alternate streams are staged only in New Backups. Do not auto-promote either queue. Preserve each playlist's independent permanent group order and all pre-existing rows.
