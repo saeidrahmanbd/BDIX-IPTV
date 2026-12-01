@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from country_verification import reference_from_playlists,verify_country
 from stream_url_identity import stream_url_key
-from discover_bd_in_new_queues import prohibited_channel
+from discover_bd_in_new_queues import prohibited_channel, PERMANENTLY_BANNED_CHANNEL_IDS
 from logo_asset_naming import is_blocked_logo_basename
 from restore_protected_review import is_authorized_removal, is_authorized_duplicate_backup
 P=Path("IPTV-Playlist.m3u"); R=Path("reports/pre-publish-gate.md")
@@ -159,17 +159,27 @@ def is_protected_queue_promotion(info):
 
 
 def permanently_banned_playlist_errors(entries):
-    """Return permanent-ban matches across every IPTV playlist group only.
+    """Check permanent IDs globally and name-only discovery bans in review queues.
 
-    This deliberately does not enforce the six Indian genre exclusions on
-    existing playlist rows; those exclusions are discovery-only policy.
+    Name-based discovery exclusions must not erase established primary/Backup
+    channels. Exact permanent IDs remain globally prohibited.
     """
     errors = []
     for info, a, _ in entries:
         name = a.get("tvg-name", "").strip()
-        reason = prohibited_channel(a, name, discovery=True, iptv_discovery=True)
-        if reason in {"permanently banned channel", "known Indian prohibited MH One Prime channel is prohibited"}:
-            errors.append(name + " (permanently banned) in " + (a.get("group-title", "").strip() or "(missing group)"))
+        group = a.get("group-title", "").strip()
+        ids = {
+            str(a.get(key, "")).strip().casefold().split("@", 1)[0]
+            for key in ("tvg-id", "channel-id") if a.get(key)
+        }
+        permanent_id = bool(ids & PERMANENTLY_BANNED_CHANNEL_IDS)
+        queue_match = group in REVIEW_QUEUES
+        reason = prohibited_channel(a, name, discovery=True, iptv_discovery=True) if queue_match else None
+        if permanent_id or reason in {
+            "permanently banned channel",
+            "known Indian prohibited MH One Prime channel is prohibited",
+        }:
+            errors.append(name + " (permanently banned) in " + (group or "(missing group)"))
     return errors
 
 def primary_channel_number_collisions(entries):

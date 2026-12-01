@@ -471,12 +471,16 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         target, reason, genre = discovery.existing_international_target(
             pakistan, "Hum TV", set()
         )
-        self.assertEqual((target, reason, genre), ("International", None, ""))
+        self.assertIsNone(target)
+        self.assertIn("Movies or Music", reason)
+        self.assertEqual(genre, "")
 
         target, reason, genre = discovery.existing_international_target(
             pakistan, "Hum TV", {"PK"}
         )
-        self.assertEqual((target, reason, genre), ("Pakistani", None, ""))
+        self.assertIsNone(target)
+        self.assertIn("Movies or Music", reason)
+        self.assertEqual(genre, "")
 
         target, reason, genre = discovery.existing_international_target(
             music, "Macedonian Music TV", {"MK"}

@@ -1,4 +1,4 @@
-"""IPTV Bangladesh/India discovery adapter; Indian sports remain eligible."""
+"""IPTV Bangladesh/India/Pakistan discovery adapter under the current genre policy."""
 from __future__ import annotations
 from dataclasses import dataclass
 from functools import lru_cache
@@ -38,7 +38,7 @@ def _legacy_policy():
                 pass
 
 def fetch_source_feed(url: str, timeout: int = DEFAULT_TIMEOUT) -> str:
-    """Fetch only one of the two approved iptv-org source feeds; never writes the response."""
+    """Fetch one approved Bangladesh, India or Pakistan iptv-org source feed; never writes the response."""
     policy=_legacy_policy()
     approved={source for _,source in policy.SOURCES}
     if url not in approved:
@@ -53,7 +53,7 @@ def fetch_source_feed(url: str, timeout: int = DEFAULT_TIMEOUT) -> str:
     return raw.decode("utf-8-sig","replace")
 
 def fetch_all_source_feeds(timeout: int = DEFAULT_TIMEOUT) -> tuple[dict[str,str],tuple[str,...]]:
-    """Fetch both registered feeds independently; one unavailable feed does not suppress the other."""
+    """Fetch all registered feeds independently; one unavailable feed does not suppress the others."""
     policy=_legacy_policy()
     feeds: dict[str,str]={}
     warnings: list[str]=[]
@@ -128,7 +128,7 @@ def build_discovery_batch(playlist_text: str, source_feeds: dict[str,str],
     source_counts=[]
     seen_urls=set(existing_urls)
     for country,source_text in sorted(source_feeds.items()):
-        if country not in {"Bangladesh","India"}:
+        if country not in {"Bangladesh","India","Pakistan"}:
             warnings.append(f"Unrecognized source country ignored: {country}")
             continue
         source_rows=policy.parse(source_text)
@@ -163,7 +163,7 @@ def build_discovery_batch(playlist_text: str, source_feeds: dict[str,str],
         if not is_backup and len(new_channels)>=max_new_channels:
             continue
 
-        expected_country="BD" if country=="Bangladesh" else "IN"
+        expected_country={"Bangladesh":"BD","India":"IN","Pakistan":"PK"}[country]
         declared_country=policy.channel_country(attrs, country)
         raw_country=str(attrs.get("tvg-country", "")).strip().upper()
         id_countries={
