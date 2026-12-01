@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5517,
-  "all_explicitly_referenced_logo_files": 2817,
-  "runtime_referenced_logo_files": 2815,
+  "logo_image_files": 5519,
+  "all_explicitly_referenced_logo_files": 2819,
+  "runtime_referenced_logo_files": 2817,
   "playlist_referenced_logo_files": 2762,
   "apparently_unreferenced_by_any_text_file": 2700,
   "apparently_unreferenced_by_runtime_sources": 2702,
@@ -12051,7 +12051,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ayush-next-communication-network-f7c7f33323dd3095ae15.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ayush-tv.png": [
@@ -20453,6 +20452,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/siyatha-tv.png": [
+      "IPTV-Playlist.m3u"
+    ],
     "logos/skwad-play-be56dc1840.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -21005,6 +21007,9 @@
     "logos/star-news-722ad595.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/star-news.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/star-pravah.png": [
       "IPTV-Playlist.m3u",
@@ -22022,7 +22027,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/travel-xp-bangla-915b903e5920a0475a26.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -25400,7 +25404,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ayush-next-communication-network-f7c7f33323dd3095ae15.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ayush-tv.png": [
@@ -33845,6 +33848,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/siyatha-tv.png": [
+      "IPTV-Playlist.m3u"
+    ],
     "logos/skwad-play-be56dc1840.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -34403,6 +34409,9 @@
     "logos/star-news-722ad595.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/star-news.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/star-pravah.png": [
       "IPTV-Playlist.m3u",
@@ -35425,7 +35434,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/travel-xp-bangla-915b903e5920a0475a26.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
