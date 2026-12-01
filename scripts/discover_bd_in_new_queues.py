@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Discover Bangladesh/India candidates into manual-review queues.
+"""Discover Bangladesh/India/Pakistan candidates into manual-review queues.
 
 The source feed is a fallback when channel-country metadata is absent. Explicit
 country IDs/codes must identify Bangladesh or India; a recognized .in ID also
@@ -33,6 +33,7 @@ RAW_LOGO_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/
 SOURCES = (
     ("Bangladesh", "https://iptv-org.github.io/iptv/countries/bd.m3u"),
     ("India", "https://iptv-org.github.io/iptv/countries/in.m3u"),
+    ("Pakistan", "https://iptv-org.github.io/iptv/countries/pk.m3u"),
 )
 BAD_WORDS = {
     "vod", "catchup", "catch-up", "test", "demo", "proxy", "proxied",
@@ -123,17 +124,19 @@ def explicit_foreign_country(
         scope = "BD"
     elif scope in {"india", "in"}:
         scope = "IN"
+    elif scope in {"pakistan", "pk"}:
+        scope = "PK"
     else:
         scope = scope.upper()
     id_countries = {
         code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
         if (code := id_country(value))
     }
-    if {"BD", "IN"} & id_countries:
+    if {"BD", "IN", "PK"} & id_countries:
         return None
     identity = f"{name} {a.get('tvg-name', '')}".casefold()
-    if scope in {"BD", "IN"}:
-        if "PK" in id_countries:
+    if scope in {"BD", "IN", "PK"}:
+        if "PK" in id_countries and scope != "PK":
             return "PK"
         if "NL" in id_countries and re.search(r"\bbtl\s*tv\b", identity):
             return "NL"
@@ -141,9 +144,9 @@ def explicit_foreign_country(
             return "CA"
         return None
     declared = str(a.get("tvg-country", "")).strip().upper()
-    if declared.casefold() in ISO_CODES and declared not in {"BD", "IN"}:
+    if declared.casefold() in ISO_CODES and declared not in {"BD", "IN", "PK"}:
         return declared
-    foreign = sorted(code for code in id_countries if code not in {"BD", "IN"})
+    foreign = sorted(code for code in id_countries if code not in {"BD", "IN", "PK"})
     return foreign[0] if foreign else None
 
 
@@ -295,7 +298,7 @@ BAD_HOSTS = ("proxy", "proxied", "cors", "localhost", "workers.dev", "worker.dev
 # credentials/signatures; preserve ordinary expires/e query parameters unchanged.
 BAD_QUERY_KEYS = {"token", "auth", "authorization", "hdnts", "sig", "signature", "session", "jwt", "ticket", "key"}
 QUALITY = {"uhd", "fhd", "hd", "sd", "4k", "1080p", "720p", "576p", "480p", "360p", "240p"}
-COUNTRY_CODE = {"Bangladesh": "bd", "India": "in"}
+COUNTRY_CODE = {"Bangladesh": "bd", "India": "in", "Pakistan": "pk"}
 # Country-group threshold used by discovery-policy validation. A new country group
 # must not be created from fewer than five legitimate primary identities.
 COUNTRY_THRESHOLD = 5
@@ -380,13 +383,17 @@ def channel_country(a: dict[str, str], fallback: str | None = None) -> str | Non
         return "IN"
     if "BD" in id_countries:
         return "BD"
+    if "PK" in id_countries:
+        return "PK"
     source = str(a.get("x-discovery-source-country", "") or fallback or "").strip().casefold()
     if source in {"bangladesh", "bd"}:
         return "BD"
     if source in {"india", "in"}:
         return "IN"
+    if source in {"pakistan", "pk"}:
+        return "PK"
     declared = (a.get("tvg-country") or "").strip().upper()
-    if declared in {"BD", "IN"}:
+    if declared in {"BD", "IN", "PK"}:
         return declared
     return None
 
@@ -416,9 +423,9 @@ def prohibited_channel(
     if iptv_discovery:
         foreign_country = explicit_foreign_country(a, name, country)
         if foreign_country:
-            return f"channel country {foreign_country} is outside Bangladesh/India"
+            return f"channel country {foreign_country} is outside Bangladesh/India/Pakistan"
         source_country = str(a.get("x-discovery-source-country", "")).strip().upper()
-        if country is None and source_country in {"BD", "IN"}:
+        if country is None and source_country in {"BD", "IN", "PK"}:
             country = source_country
     resolved_country = channel_country(a, country)
     values = " ".join((name, a.get("tvg-name", ""), a.get("tvg-id", ""), a.get("channel-id", "")))
@@ -429,7 +436,7 @@ def prohibited_channel(
     if resolved_country == "IN" and re.search(r"\bmh\s*1\s*prime\b|\bmh1prime\b", values, re.IGNORECASE):
         return "known Indian prohibited MH One Prime channel is prohibited"
     # Bangladesh is unrestricted by these India-only genre rules.
-    if resolved_country != "IN":
+    if resolved_country not in {"IN", "PK"}:
         return None
 
     # Inspect descriptive and classification metadata in addition to display
@@ -470,10 +477,24 @@ def prohibited_channel(
             return f"Indian {word} channel is prohibited"
     return None
 
+def iptv_discovery_genre(a: dict[str, str], name: str) -> tuple[str | None, str]:
+    """Positive genre gate for Indian/Pakistani discovery candidates."""
+    fields = ("tvg-content", "tvg-genre", "tvg-category", "tvg-categories", "genre", "genres", "category", "categories", "group-title", "tvg-description", "description", "tvg-name", "tvg-network")
+    values = " ".join([name] + [str(a.get(k, "")) for k in fields])
+    expanded = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", values)
+    for category, pattern in IPTV_FORBIDDEN_CATEGORY_PATTERNS.items():
+        if pattern.search(expanded): return None, f"{category} content is not eligible for Indian/Pakistani discovery"
+    if re.search(r"\\b(?:sports?|cricket|football|soccer|tennis|kids?|children|cartoon|religious|devotional|education|knowledge|business|finance|farming|agriculture|documentary|wildlife|lifestyle|fashion)\\b", expanded, re.I):
+        return None, "non-permitted genre is not eligible for Indian/Pakistani discovery"
+    genre_text = " ".join((str(a.get("group-title", "")), str(a.get("tvg-content", "")), values, name)).casefold()
+    if re.search(r"\\b(?:movie|movies|film|films|cinema)\\b", genre_text): return "Movies", ""
+    if re.search(r"\\b(?:music|musical|songs?|concerts?|music video)\\b", genre_text): return "Music", ""
+    if re.search(r"\\b(?:entertainment|general entertainment|drama|serials?|soap opera|variety)\\b", genre_text): return "Entertainment", ""
+    return None, "genre is not positively verified as Music, Movies or Entertainment"
 def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=None):
-    """Keep only BD/IN identities; explicit foreign IDs/countries are rejected.
+    """Keep only BD/IN/PK identities; explicit foreign IDs/countries are rejected.
 
-    Missing country metadata can fall back to the BD/IN source feed. A .in ID
+    Missing country metadata can fall back to the matching BD/IN/PK source feed. A .in ID
     takes precedence over that feed, so Indian exclusions still apply when an
     Indian channel appears in the BD source.
     """
@@ -482,6 +503,13 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
     forbidden = prohibited_channel(a, name, country, discovery=True, iptv_discovery=True)
     if forbidden:
         return None, forbidden
+    resolved_country = channel_country(a, country)
+    if resolved_country not in {"BD", "IN", "PK"}:
+        return None, "country is unknown, conflicting, or outside Bangladesh/India/Pakistan"
+    if resolved_country in {"IN", "PK"}:
+        genre, genre_reason = iptv_discovery_genre(a, name)
+        if not genre:
+            return None, genre_reason
     p = urlparse(url)
     if p.scheme not in {"http", "https"} or not p.netloc or p.fragment:
         return None, "invalid stream URL"
