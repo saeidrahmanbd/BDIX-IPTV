@@ -7,7 +7,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 from automation.engines.iptv.discovery import build_discovery_batch, fetch_source_feed
 
-BASE='#EXTM3U\n#EXTINF:-1 tvg-id="existing.in" tvg-name="Existing",Existing\nhttps://existing.example/live.m3u8\n'
+BASE='#EXTM3U\n#EXTINF:-1 tvg-id="existing.in" tvg-name="Existing" group-title="Movies",Existing\nhttps://existing.example/live.m3u8\n'
 BD_FEED='#EXTM3U\n#EXTINF:-1 tvg-id="newbd.bd" tvg-name="New BD" tvg-country="IN" group-title="Sports",New BD\nhttps://newbd.example/live.m3u8\n'
 IN_FEED='#EXTM3U\n#EXTINF:-1 tvg-id="music.in" tvg-name="India Music" group-title="Music",India Music\nhttps://music.example/live.m3u8\n#EXTINF:-1 tvg-id="movie.in" tvg-name="India Movie" group-title="Movies",India Movie\nhttps://movie.example/live.m3u8\n#EXTINF:-1 tvg-id="entertainment.in" tvg-name="India Entertainment" group-title="Entertainment",India Entertainment\nhttps://entertainment.example/live.m3u8\n#EXTINF:-1 tvg-id="cricket.in" tvg-name="Cricket Sports" group-title="Sports",Cricket Sports\nhttps://cricket.example/live.m3u8\n#EXTINF:-1 tvg-id="news.in" tvg-name="India News" group-title="News",India News\nhttps://news.example/live.m3u8\n'
 
@@ -47,9 +47,9 @@ class IptvDiscoveryAdapterTests(unittest.TestCase):
             (root/"logos"/"valid.png").write_bytes(b"valid")
             (root/"logos"/"linked.png").symlink_to(root/"elsewhere"/"inside-repo.png")
             feed='#EXTM3U\n'
-            feed += '#EXTINF:-1 tvg-id="valid.in" tvg-name="Valid" tvg-logo="logos/valid.png",Valid\nhttps://valid.example/live.m3u8\n'
-            feed += '#EXTINF:-1 tvg-id="linked.in" tvg-name="Linked" tvg-logo="logos/linked.png",Linked\nhttps://linked.example/live.m3u8\n'
-            feed += '#EXTINF:-1 tvg-id="traversal.in" tvg-name="Traversal" tvg-logo="logos/../elsewhere/inside-repo.png",Traversal\nhttps://traversal.example/live.m3u8\n'
+            feed += '#EXTINF:-1 tvg-id="valid.in" tvg-name="Valid" group-title="Movies" tvg-logo="logos/valid.png",Valid\nhttps://valid.example/live.m3u8\n'
+            feed += '#EXTINF:-1 tvg-id="linked.in" tvg-name="Linked" group-title="Movies" tvg-logo="logos/linked.png",Linked\nhttps://linked.example/live.m3u8\n'
+            feed += '#EXTINF:-1 tvg-id="traversal.in" tvg-name="Traversal" group-title="Movies" tvg-logo="logos/../elsewhere/inside-repo.png",Traversal\nhttps://traversal.example/live.m3u8\n'
             result=build_discovery_batch(BASE,{"India":feed},root)
         rows={item.extinf.split(",",1)[-1]:item.extinf for item in result.candidates}
         self.assertIn("Valid",rows)
@@ -60,7 +60,7 @@ class IptvDiscoveryAdapterTests(unittest.TestCase):
         self.assertNotIn("tvg-logo=",rows["Traversal"])
 
     def test_external_logo_is_never_retained(self):
-        feed='#EXTM3U\n#EXTINF:-1 tvg-id="new.in" tvg-name="New" tvg-logo="https://cdn.example/logo.png",New\nhttps://new.example/live.m3u8\n'
+        feed='#EXTM3U\n#EXTINF:-1 tvg-id="new.in" tvg-name="New" group-title="Movies" tvg-logo="https://cdn.example/logo.png",New\nhttps://new.example/live.m3u8\n'
         with tempfile.TemporaryDirectory() as temp:
             result=build_discovery_batch(BASE,{"India":feed},temp)
         self.assertEqual(len(result.candidates),1)
