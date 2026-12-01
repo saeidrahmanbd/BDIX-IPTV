@@ -69,6 +69,7 @@ def normalize_name(value: str) -> str:
 AUTHORIZED_BACKUP_MIGRATIONS = {
     # Channel identity AND exact stream URL are required; a changed endpoint is
     # not automatically promoted.
+    "dhoommusicbangla": ("https://cdn.devm3u.top/server5/dhoom.m3u8", "Indian Music"),
     "7xpunjabi": ("https://cdn2.in/7xPunjabihls/live.m3u8", "Indian Music"),
     "banglacinema": ("http://103.151.60.162:2122/play/a02m/index.m3u8", "Indian Movies"),
     "fashionone": ("https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8", "International"),
@@ -93,6 +94,7 @@ AUTHORIZED_BACKUP_MIGRATIONS = {
     "sangeetbangla": ("https://tvsen6.aynaott.com/hT5jHczt/tracks-v1a1/mono.ts.m3u8", "Review"),
 }
 AUTHORIZED_MIGRATION_SOURCE_GROUPS = {
+    "dhoommusicbangla": "Backup",
     "7xpunjabi": "Backup",
     "banglacinema": "Backup",
     "fashionone": "Backup",
@@ -104,6 +106,19 @@ AUTHORIZED_MIGRATION_SOURCE_GROUPS = {
     "ddyadagiri": "Backup",
     "gtv": "Backup",
     "sangeetbangla": "Backup",
+}
+
+# Exact owner-approved Backup-to-Review quarantines for ineligible channel types/origins.
+# These retain the working stream but keep it out of the Xtream-visible primary groups.
+AUTHORIZED_BACKUP_TO_REVIEW_MIGRATIONS = {
+    "channel16israel": (
+        "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
+        "Backup",
+    ),
+    "kronehit": (
+        "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8",
+        "Backup",
+    ),
 }
 
 # An explicitly reviewed active-to-Backup move. This is intentionally narrow:
@@ -206,6 +221,24 @@ def authorized_backup_migration_target(info: str | dict[str, str], url: str) -> 
             return target_group
     return None
 
+
+
+def authorized_backup_to_review_migration_target(
+    info: str, url: str, original_group: str
+) -> str | None:
+    """Return Review only for an exact owner-approved Backup quarantine."""
+    key = normalize_name(display_name(info))
+    rule = AUTHORIZED_BACKUP_TO_REVIEW_MIGRATIONS.get(key)
+    if not rule:
+        return None
+    expected_url, expected_source_group = rule
+    if (
+        original_group.strip() != expected_source_group
+        or group_of(info) != "Review"
+        or stream_url_key(url) != stream_url_key(expected_url)
+    ):
+        return None
+    return "Review"
 
 
 def is_permanently_removed(info: str) -> bool:
@@ -655,12 +688,21 @@ def restore() -> None:
             review_target = authorized_review_to_primary_target(
                 record[0], url, original["group"]
             )
+            backup_review_target = authorized_backup_to_review_migration_target(
+                record[0], url, original["group"]
+            )
             if (
                 original["group"] == migration_source
                 and target_group
                 and current_group == target_group
             ):
                 # Keep only a reviewed exact-identity migration out of Backup.
+                protected_occurrences_to_restore[key] -= 1
+                migrated_urls.add(key)
+                migrated_count += 1
+                migration_counts[current_group] += 1
+            elif backup_review_target and current_group == backup_review_target:
+                # Exact owner-approved quarantine: keep an ineligible working stream in Review.
                 protected_occurrences_to_restore[key] -= 1
                 migrated_urls.add(key)
                 migrated_count += 1
