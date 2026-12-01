@@ -283,6 +283,12 @@ def classify(a, name, group, country, promote_backup=False):
     if discovery.BAD_NAME_RE.search(name):
         return None, None, "test/VOD/non-TV name"
 
+    # Preserve existing alternate streams and keep the legacy queue quarantined.
+    if group_key == "not playing":
+        return "Review", infer_kind(name, group, a), None
+    if group_key in BACKUP_GROUPS and not promote_backup:
+        return "Backup", infer_kind(name, group, a), None
+
     # Every country follows the current International Movies/Music-only policy.
     # Country labels remain distinct, but no genre outside Movies/Music is promoted.
     if country in discovery.ISO_CODES:
