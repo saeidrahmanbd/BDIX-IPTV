@@ -4,9 +4,9 @@
 
 **[▶️ Download Main IPTV Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)**
 
-The main **multi-country IPTV M3U playlist** includes country and genre groups for Bangladesh, India, Pakistan and eligible channels from other countries. It works with M3U-compatible players such as VLC, Kodi, TiviMate, XCIPTV and IPTV Smarters.
+The **Master Playlist** is primarily focused on Bangladesh, India, sports and selected international channels. Pakistani, religious, kids and documentary channels are complementary categories. It works with M3U-compatible players such as VLC, Kodi, TiviMate, XCIPTV and IPTV Smarters.
 
-- **[Download International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u)** — a companion collection featuring Bangladesh and India plus eligible movie and music channels from other countries.
+- **[Download International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u)** — a separate worldwide collection focused on channels from various countries around the world.
 
 See the [multi-country IPTV playlist guide](PLAYLISTS.md) for eligibility rules, direct URLs and setup instructions. New channel candidates and alternate streams are staged for manual review.
 
