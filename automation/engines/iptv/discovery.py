@@ -38,7 +38,7 @@ def _legacy_policy():
                 pass
 
 def fetch_source_feed(url: str, timeout: int = DEFAULT_TIMEOUT) -> str:
-    """Fetch only one of the two approved iptv-org source feeds; never writes the response."""
+    """Fetch one approved Bangladesh, India or Pakistan iptv-org source feed; never writes the response."""
     policy=_legacy_policy()
     approved={source for _,source in policy.SOURCES}
     if url not in approved:
