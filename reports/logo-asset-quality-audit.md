@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-01T16:12:06+00:00**
+Generated: **2026-12-01T16:16:42+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **713e1f1f04105f336386f6c495ad1ca0438633d581a4ba182d5b0b26c2a85c18**
+- IPTV-Playlist.m3u SHA-256: **15bd95e2d58d90fd2b66407861eb73df2fe662b3d6ee3fadda25563e2352ad2e**
 - International-Playlist.m3u SHA-256: **9cbc4240ce6504eda557c184548da82ca4d871d4a94c23bb4c71acb5ead41301**
 
 ## Summary
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **157**
 - Exact-byte duplicate asset clusters: **778**
-- Playlist references whose asset stem differs from the normalized channel name: **2028**
-- Unreferenced image assets immediately inside logos/: **987** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2044**
+- Unreferenced image assets immediately inside logos/: **986** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -1575,6 +1575,22 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
+| IPTV-Playlist.m3u | NAN TV (720p) | nan-tv.png | New Channels |
+| IPTV-Playlist.m3u | BS Film (576p) | bs-film.png | New Channels |
+| IPTV-Playlist.m3u | Cine Jomjomat (1080p) | cine-jomjomat.png | New Channels |
+| IPTV-Playlist.m3u | Mango Mobile TV (1080p) | mango-mobile-tv.png | New Channels |
+| IPTV-Playlist.m3u | Nattuvartha (1080p) | nattuvartha-38a552ca8800a418de29.png | New Channels |
+| IPTV-Playlist.m3u | Pashto 1 (1080p) | pashto-1.png | New Channels |
+| IPTV-Playlist.m3u | Zee Dil Se (1080p) | zee-dil-se.png | New Channels |
+| IPTV-Playlist.m3u | Zee Horror Nights (1080p) | zee-horror-nights.png | New Channels |
+| IPTV-Playlist.m3u | Zee South Flix (1080p) | zee-south-flix.png | New Channels |
+| IPTV-Playlist.m3u | Zodiak TV (1080p) | zodiak-tv.png | New Channels |
+| IPTV-Playlist.m3u | Boishakhi TV | boishakhi-tv.png | New Backups |
+| IPTV-Playlist.m3u | Zee Bangla HD (720p) | zee-bangla.png | New Backups |
+| IPTV-Playlist.m3u | 9X Jhakaas (1080p) | 9x-jhakaas.png | New Backups |
+| IPTV-Playlist.m3u | 9XM (1080p) | 9xm.png | New Backups |
+| IPTV-Playlist.m3u | 9X Tashan (1080p) | 9x-tashan.png | New Backups |
+| IPTV-Playlist.m3u | DD National (576p) | dd-national.png | New Backups |
 | IPTV-Playlist.m3u | Peace TV English | peace-tv-english.png | Review |
 | IPTV-Playlist.m3u | Peace TV Urdu | peace-tv-urdu.png | Review |
 | IPTV-Playlist.m3u | A-Plus TV | a-plus-tv.png | Review |
