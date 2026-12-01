@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-01T08:37:09+00:00**
+Generated: **2026-12-01T08:39:53+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **b4b719745a8f8e8d39d6a2245c2a2847fb9aac1f40d6e9afcb374ab0a1884019**
+- IPTV-Playlist.m3u SHA-256: **4c9357cfcbc9037f2f67139de736507ba7e2d687cec7a80d23385822da582a0f**
 - International-Playlist.m3u SHA-256: **2f93ad588c608e0fe0f9691b26f75b1f8068526560b582776536b71440029fb4**
 
 ## Summary
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **157**
 - Exact-byte duplicate asset clusters: **778**
-- Playlist references whose asset stem differs from the normalized channel name: **2100**
-- Unreferenced image assets immediately inside logos/: **979** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2052**
+- Unreferenced image assets immediately inside logos/: **983** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -1156,75 +1156,39 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Sindh TV | sindh-tv.png | Pakistani |
 | IPTV-Playlist.m3u | Tag TV | tag-tv.png | Pakistani |
 | IPTV-Playlist.m3u | Waseb TV | waseb-tv.png | Pakistani |
-| IPTV-Playlist.m3u | 247 Box TV | 247-box-tv-35f4cc5ed3.png | International |
-| IPTV-Playlist.m3u | 4 Kurd | 4kurd-fc0383f503.png | International |
 | IPTV-Playlist.m3u | 70-80 TV | 70-80-tv.png | International |
-| IPTV-Playlist.m3u | Ace TV | ace-tv-4e1e9439edac46b8673d.png | International |
-| IPTV-Playlist.m3u | Ajyal TV | ajyal-tv-de3e2e0bb9d338d9965b.png | International |
-| IPTV-Playlist.m3u | Alb UK TV | alb-uk-tv-d01f11c9284a724ed69f.png | International |
 | IPTV-Playlist.m3u | AMC Thrillers | amc-triller.png | International |
-| IPTV-Playlist.m3u | AMG TV | amg-tv-4656f416cc2805b30c1a.png | International |
-| IPTV-Playlist.m3u | Atomic TV | atomic-tv-360p.png | International |
-| IPTV-Playlist.m3u | Avang TV | avang-tv-17ceaac657.png | International |
-| IPTV-Playlist.m3u | B+ TV | b-plus-tv-68b069d563dceee7ee57.png | International |
-| IPTV-Playlist.m3u | Bang Bang TV | bang-bang-tv.png | International |
 | IPTV-Playlist.m3u | Baraza Music TV | baraza-music-tv.png | International |
 | IPTV-Playlist.m3u | BBC World | bbc-world-news.png | International |
 | IPTV-Playlist.m3u | Best Action TV | best-action-tv-3ed202dc.png | International |
 | IPTV-Playlist.m3u | Best Thriller TV | best-thriller-tv-47df1c4bac665b41849e.png | International |
 | IPTV-Playlist.m3u | Blues TV | blues-tv.png | International |
-| IPTV-Playlist.m3u | Bonches Latinos TV | bonches-latinos-tv-13532cdbc14365247a92.png | International |
-| IPTV-Playlist.m3u | Brat TV | brat-tv-fc708f3f7f.png | International |
-| IPTV-Playlist.m3u | Cape Town TV | cape-town-tv-b9da3068f747a993b99e.png | International |
-| IPTV-Playlist.m3u | Channel 16 | channel-16.png | International |
-| IPTV-Playlist.m3u | Channel 5 (Singapore) | channel-5-singapore-1422175e52b727166395.png | International |
 | IPTV-Playlist.m3u | Cine Canal | cinecanal-1080p.png | International |
 | IPTV-Playlist.m3u | Claro Musica TV | claro-musica-tv-1080p.png | International |
 | IPTV-Playlist.m3u | Classique TV | classique-tv-360p-6f1c2ec605.png | International |
 | IPTV-Playlist.m3u | CMC TV | cmc-tv.png | International |
 | IPTV-Playlist.m3u | CMC-USA Country Music Channel | cmc-usa-country-music-channel-720p-8a071853aa.png | International |
-| IPTV-Playlist.m3u | Comedy TV | comedy-tv-9c813e79cfa5a88169bb.png | International |
-| IPTV-Playlist.m3u | Cool TV | cool-tv-0c0edbae43d2be40eb55.png | International |
 | IPTV-Playlist.m3u | Cowboy Movie Channel | cowboy-movie-channel.png | International |
 | IPTV-Playlist.m3u | Dance TV | dance-tv.png | International |
 | IPTV-Playlist.m3u | DBM TV | dbm-tv-1080p-002259b21f.png | International |
 | IPTV-Playlist.m3u | Drive In Movie Channel | tvs-drive-in-movie-576p-d0b4166233.png | International |
-| IPTV-Playlist.m3u | Eawaz TV | eawaz-tv-a2548114adfcef81a306.png | International |
-| IPTV-Playlist.m3u | Ebony TV by Lionsgate | ebony-tv-by-lionsgate-1080p-f90858c31e.png | International |
-| IPTV-Playlist.m3u | EPIX TV | epix-tv.png | International |
 | IPTV-Playlist.m3u | Euro Indie Music Chart TV | euro-indie-music-chart-tv-360p.png | International |
-| IPTV-Playlist.m3u | FashionBox | fashion-tv-aa7f9461cf.png | International |
 | IPTV-Playlist.m3u | FashionTV | fashion-tv-aa7f9461cf.png | International |
 | IPTV-Playlist.m3u | FashionTV Paris L'Original | fashion-tv-aa7f9461cf.png | International |
 | IPTV-Playlist.m3u | FashionTV Secrets | fashion-tv-aa7f9461cf.png | International |
 | IPTV-Playlist.m3u | FILMBOX+ Festival | filmbox-plus-festival-ad4ed8d509.png | International |
-| IPTV-Playlist.m3u | Finest TV | finest-tv-a2a7f32059bd91379269.png | International |
 | IPTV-Playlist.m3u | First Music Channel | first-music-channel-fcfb3caf85.png | International |
 | IPTV-Playlist.m3u | Folk Klub | folk-klub-tv-864bf9645b.png | International |
 | IPTV-Playlist.m3u | Folk TV | folk-tv-3f6cf20901.png | International |
-| IPTV-Playlist.m3u | Global Fashion Channel | digital-fashion.png | International |
-| IPTV-Playlist.m3u | Graham Norton Germany | the-graham-norton-show-d8e28cde5a5fc8f7f370.png | International |
-| IPTV-Playlist.m3u | Groovy TV | groovy-tv-243336444771ce21f3fc.png | International |
 | IPTV-Playlist.m3u | HBO Sur 2 | hbo.png | International |
 | IPTV-Playlist.m3u | Hollywood | hollywood-hd.png | International |
 | IPTV-Playlist.m3u | Horror TV | horror-tv-42ea26ab858751715c19.png | International |
-| IPTV-Playlist.m3u | Impact TV Dance | impact-tv-dance-9f5145f233.png | International |
-| IPTV-Playlist.m3u | Impact TV Manele | impact-tv-manele-23a4b49edec345e8a6de.png | International |
-| IPTV-Playlist.m3u | Island Luck TV | island-luck-tv-4c5519f8b505909327b5.png | International |
-| IPTV-Playlist.m3u | Kawanua TV | kawanua-tv-720p-c2ddafde8d.png | International |
-| IPTV-Playlist.m3u | Key TV Florida | key-tv-florida-61f4ec9ca385fab7fc86.png | International |
 | IPTV-Playlist.m3u | Kiss Kiss Italia TV | atv.png | International |
 | IPTV-Playlist.m3u | Kiss TV | kiss-tv-b367c9e71e.png | International |
 | IPTV-Playlist.m3u | KN Music TV | kn-music-tv-ad8cb6ea77.png | International |
 | IPTV-Playlist.m3u | Konul Music TV | konul-music-tv-40b05f1d627fd4ad7bd9.png | International |
 | IPTV-Playlist.m3u | Kung Fu+ | kung-fu-plus-c4d45f88d717a1110487.png | International |
-| IPTV-Playlist.m3u | LAFF TV | laff-tv.png | International |
-| IPTV-Playlist.m3u | LoL TV | lol-tv.png | International |
-| IPTV-Playlist.m3u | Love 2 Hate TV | love-2-hate-tv-bfe1ac5bfc7ccbe86667.png | International |
 | IPTV-Playlist.m3u | M1 | m-1-293aae8997.png | International |
-| IPTV-Playlist.m3u | MAX TV | max-tv-a516dc8e242f6bcb5f47.png | International |
-| IPTV-Playlist.m3u | MBC | mbc-bollywood.png | International |
-| IPTV-Playlist.m3u | Metaleitor TV | metaleitor-tv-c73eb9b874.png | International |
 | IPTV-Playlist.m3u | MovieSphere Gold | moviesphere-gold-wfxt-fda6a3a097.png | International |
 | IPTV-Playlist.m3u | MTV Global | mtv.png | International |
 | IPTV-Playlist.m3u | Music Information Channel | music-information-channel-720p.png | International |
@@ -1238,20 +1202,15 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | NOW 90s & 00s | now-90s00s-0571db9df6.png | International |
 | IPTV-Playlist.m3u | Number 1 TV | number-1-tv-757229b80e.png | International |
 | IPTV-Playlist.m3u | Outer Vision TV | outer-vision-tv-909d3be19b5b3ea0ffb2.png | International |
-| IPTV-Playlist.m3u | POP World TV | pop-world-tv-720p-3faede8b6c.png | International |
-| IPTV-Playlist.m3u | Popstar! TV | popstar-tv-51fa7058c77125c1aa08.png | International |
-| IPTV-Playlist.m3u | Positiv TV | positiv-tv-c4135ba999c378214d1a.png | International |
 | IPTV-Playlist.m3u | Power Türk Akustik | powerturk-akustik-bdcb562537.png | International |
 | IPTV-Playlist.m3u | Power Türk Taptaze | powerturk-taptaze-43fed69de8.png | International |
 | IPTV-Playlist.m3u | Radio Norba TV | radio-norba-tv.png | International |
-| IPTV-Playlist.m3u | Rakuten TV Viki | rakuten-tv-viki-3dacdbba521f35a18625.png | International |
 | IPTV-Playlist.m3u | RDS Social TV | rds-social-tv.png | International |
 | IPTV-Playlist.m3u | Red Carpet TV International | red-carpet-tv-international.png | International |
 | IPTV-Playlist.m3u | Retro Music TV | retro-music-tv-1080p-610715c3c9.png | International |
 | IPTV-Playlist.m3u | Rock TV | rock-tv-romania-9784455c18.png | International |
 | IPTV-Playlist.m3u | RumbaMix TV | rumbamix-tv-732689360a.png | International |
 | IPTV-Playlist.m3u | Shanson TV | shanson-tv-576p-3c01614e19.png | International |
-| IPTV-Playlist.m3u | Silent Witness & New Tricks | silent-witness-and-new-tricks-b365a9c76bdd0203e114.png | International |
 | IPTV-Playlist.m3u | Siyatha TV | siyatha-tv.png | International |
 | IPTV-Playlist.m3u | Sky Folk TV | sky-folk-tv-93e92c79b3.png | International |
 | IPTV-Playlist.m3u | SL1 | sl-1-cf9a2b094a.png | International |
@@ -1261,25 +1220,18 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Supermusica TV | supermusica-tv-52340ed26b.png | International |
 | IPTV-Playlist.m3u | Tensions TV | tensions-tv-01b59f0a6efe8b0d2522.png | International |
 | IPTV-Playlist.m3u | Tequila Music TV | tequila-music-tv-f31787c376.png | International |
-| IPTV-Playlist.m3u | Tjil TV | tjil-tv-02ba031c66.png | International |
 | IPTV-Playlist.m3u | TRT Müzik | trt-muzik.png | International |
-| IPTV-Playlist.m3u | TV Direct 13 | tv-direct-13-72a5fe5d30c7deb43e9e.png | International |
-| IPTV-Playlist.m3u | TV Johaniter | tv-johaniter-30060a15cbcdc7b5d166.png | International |
-| IPTV-Playlist.m3u | TVPlus | tv-plus.png | International |
 | IPTV-Playlist.m3u | Unchained TV | unchained-tv-f197e989303df8595618.png | International |
-| IPTV-Playlist.m3u | Urbano TV | urbano-tv-bc3c78e42d.png | International |
 | IPTV-Playlist.m3u | V Classic TV | v-classic-tv-d65ee442c7.png | International |
 | IPTV-Playlist.m3u | V2 Beat | v2beat.png | International |
 | IPTV-Playlist.m3u | Vantage Music | vantage-music-uk-c4b67fcec8.png | International |
 | IPTV-Playlist.m3u | Vevo Pop Germany | vevo-pop.png | International |
 | IPTV-Playlist.m3u | Vevo Retro | vevo-retro-rock-1080p.png | International |
 | IPTV-Playlist.m3u | Video Mix TV | video-mix-tv-acff40c098.png | International |
-| IPTV-Playlist.m3u | Wild West TV | wild-west-tv-15cb4b83f39765e8658f.png | International |
 | IPTV-Playlist.m3u | XITE 90s Throwback | 90s-throwback.png | International |
 | IPTV-Playlist.m3u | XITE Hits | xite-hits-germany-1080p.png | International |
 | IPTV-Playlist.m3u | XITE Hits UK | xite-hits-germany-1080p.png | International |
 | IPTV-Playlist.m3u | XITE Summer | xite-celebrates-0178ee79a4.png | International |
-| IPTV-Playlist.m3u | ZICO TV | zico-tv-cfebb586da.png | International |
 | IPTV-Playlist.m3u | Ócko | ocko-ed36d5b5e2.png | International |
 | IPTV-Playlist.m3u | Матур ТВ | channel-118787e52776ee648504.png | International |
 | IPTV-Playlist.m3u | Первый Музыкальный RU BY | first-music-channel-russia-1080p.png | International |
