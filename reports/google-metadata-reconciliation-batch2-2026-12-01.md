@@ -83,7 +83,7 @@ The pass does not infer a country from a CDN location, an audience region, a gro
 - Bang Bang TV's originating country
 - Rana Cable Movie / Rana Cable Music, Citi Channel Online and SGCN Music
 - GROOVE, Music Reload and Music Time
-- Cinevault Murder and Mayhem, Pickle TV, ACE TV Sports, HOOP TV and Sky Sports GT
+- Cinevault Murder and Mayhem, EPIX TV, Pickle TV, ACE TV Sports, HOOP TV and Sky Sports GT
 - ESPN S2, Eliminatorias CONCACAF, Quran Radio TV SMC
 - Setanta Sport Moldova and Setanta Sport Premium UA
 
