@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-01T16:52:17+00:00**
+Generated: **2026-12-01T16:57:43+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **15bd95e2d58d90fd2b66407861eb73df2fe662b3d6ee3fadda25563e2352ad2e**
-- International-Playlist.m3u SHA-256: **42a562ce423e64246fea2ffc77d145c446321f01f7cb815eaa7d29a328f1d347**
+- International-Playlist.m3u SHA-256: **ce6ba869824061a5f3f137f3ef3f4190507ada3d3e7027095b8ec7c0c5c2eae6**
 
 ## Summary
 
@@ -2716,9 +2716,9 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | viju+ Premiere | viju-plus-premiere-3c34be1aa9628ed932fd.png | Review |
 | International-Playlist.m3u | viju+ Sport | viju-plus-sport-14b136d70c.png | Review |
 | International-Playlist.m3u | Vivid TV Europe | vivid-tv-europe-284f3c1ed8fec64d2ef3.png | Review |
-| International-Playlist.m3u | Vía X Sport | x-sport.png | Review |
 | International-Playlist.m3u | Vokta TV | vokta-tv.png | Review |
 | International-Playlist.m3u | Vos y TV | vos-y-tv-d82c272b3d.png | Review |
+| International-Playlist.m3u | Vía X Sport | x-sport.png | Review |
 | International-Playlist.m3u | Watch Mojo | watch-mojo-eu.png | Review |
 | International-Playlist.m3u | Wild TV | wild-tv.png | Review |
 | International-Playlist.m3u | Wild West TV | wild-west-tv-15cb4b83f39765e8658f.png | Review |
@@ -2927,7 +2927,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Nexus TV | nexus-tv.png | Backup |
 | International-Playlist.m3u | NOW 80s | now-80-s.png | Backup |
 | International-Playlist.m3u | ON Sports+ | on-sports-plus-f00837652b97be693bfd.png | Backup |
-| International-Playlist.m3u | Ócko | ocko-ed36d5b5e2.png | Backup |
 | International-Playlist.m3u | Paighan TV | paighan-tv.png | Backup |
 | International-Playlist.m3u | Pardesi TV | pardesi-tv.png | Backup |
 | International-Playlist.m3u | Pasand TV | pasand-tv.png | Backup |
@@ -3033,6 +3032,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | International-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | International-Playlist.m3u | Zoom | zoom-tv.png | Backup |
+| International-Playlist.m3u | Ócko | ocko-ed36d5b5e2.png | Backup |
 | International-Playlist.m3u | Fuego TV | fuego-tv-23f3f22378.png | DO |
 | International-Playlist.m3u | Maimon TV Canal 3 | maimon-tv-canal-3-022efdea1e.png | DO |
 | International-Playlist.m3u | Makao TV | makao-tv-0781b48dfa.png | DO |
