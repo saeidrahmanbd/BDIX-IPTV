@@ -272,7 +272,7 @@ def classify(a, name, group, country, promote_backup=False):
 
     # Travelxp India is an education/knowledge-style travel channel under the current India policy.
     # Keep orphan Backup variants quarantined instead of promoting them to Indian Entertainment.
-    if country == "IN" and key in {"travelxp", "travelxphd", "travelxpenglish"}:
+    if country == "IN" and key in {"travelxp", "travelxphd", "travelxpenglish", "travelxpbangla"}:
         return "Review", None, None
 
     if not name or re.fullmatch(r"(?:\d+|n/?a|unknown|test|demo|sample|placeholder|new channel|unnamed|no name|not available)", name, re.I):
