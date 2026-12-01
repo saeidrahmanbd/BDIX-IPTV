@@ -2818,7 +2818,7 @@ http://146.59.253.52:8080/hindihitshd/index.m3u8
 http://38.101.217.46/HumMasala/index.m3u8
 #EXTINF:-1 tvg-id="HUMMasala.pk" tvg-name="HUM Masala" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hum-masala.png" channel-id="HUMMasala.pk" tvg-country="PK" tvg-language="urd" group-title="Backup" tvg-chno="397",HUM Masala
 https://drk6xq0vhn.gpcdn.net/hls/hum_masala.m3u8
-#EXTINF:-1 channel-id="hum_sitarey" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hum-sitaray.png" tvg-id="hum_sitarey" tvg-name="HUM Sitaray" tvg-chno="937" tvg-language="urd" tvg-country="PK" group-title="Backup",HUM Sitaray
+#EXTINF:-1 channel-id="HUMSitaray.pk" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hum-sitaray.png" tvg-id="HUMSitaray.pk" tvg-name="HUM Sitaray" tvg-chno="398" tvg-language="urd" tvg-country="PK" group-title="Backup",HUM Sitaray
 https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8
 #EXTINF:-1 tvg-id="HumTV.pk" tvg-name="Hum TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hum-tv.png" channel-id="HumTV.pk" tvg-country="PK" tvg-language="urd" group-title="Backup" tvg-chno="399",Hum TV
 https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
