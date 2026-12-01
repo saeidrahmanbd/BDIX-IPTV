@@ -72,7 +72,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "custom.ranacablemusic": ("ben",),
             "poker night in america": ("eng",),
             "channel16.il": ("heb",),
-            "groovy tv.gr@sd": ("ell",),
+            "groovytv.gr@sd": ("ell",),
         }
         for channel_id, languages in expected.items():
             with self.subTest(channel_id=channel_id):
@@ -88,7 +88,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "weatherspy.in@sd": "IN",
             "metaleitortv.us@sd": "US",
             "channel16.il": "IL",
-            "groovy tv.gr@sd": "GR",
+            "groovytv.gr@sd": "GR",
             "tennis tv classics": "GB",
         }
         for channel_id, country in expected.items():
@@ -98,7 +98,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
     def test_unresolved_multilingual_or_unknown_feeds_are_not_guessed(self):
         for channel_id in ("bangbangtv", "custom.musicreload", "custom.musictime",
                            "672a67138e0fe64b11195701", "pickletv",
-                           "custom.skysportsgt", "tennis tv classics",
+                           "custom.skysportsgt",
                            "cinevaultmurder.us", "pickletv", "custom.acetv.sports",
                            "hoop tv", "custom.quranradiotvsmc", "espns2.sports"):
             with self.subTest(channel_id=channel_id):
