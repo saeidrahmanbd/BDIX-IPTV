@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5519,
-  "all_explicitly_referenced_logo_files": 2812,
-  "runtime_referenced_logo_files": 2810,
-  "playlist_referenced_logo_files": 2753,
-  "apparently_unreferenced_by_any_text_file": 2707,
-  "apparently_unreferenced_by_runtime_sources": 2709,
+  "all_explicitly_referenced_logo_files": 2813,
+  "runtime_referenced_logo_files": 2811,
+  "playlist_referenced_logo_files": 2754,
+  "apparently_unreferenced_by_any_text_file": 2706,
+  "apparently_unreferenced_by_runtime_sources": 2708,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -16441,6 +16441,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/international/bridge-hits-576p.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/international/cartoon-network-india-720p.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -29670,6 +29673,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/international/bridge-hits-576p.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/international/cartoon-network-india-720p.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -37737,7 +37743,6 @@
     "logos/international/bravo-farsi-tv-360p.png",
     "logos/international/bridge-classic-576p.png",
     "logos/international/bridge-deluxe-1080p.png",
-    "logos/international/bridge-hits-576p.png",
     "logos/international/bridge.png",
     "logos/international/bstv-pakistan-576p.png",
     "logos/international/bt-tv-720p.png",
