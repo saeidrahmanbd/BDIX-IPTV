@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-12-01T12:27:15+00:00**
+Generated: **2026-12-01T12:29:45+00:00**
 Stream URL inventory SHA-256: **211ac8910a70046dcefebda2a0471e09bfa3dbe080b7bc4b4176e58dff69a936**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **1618**
-- Reachable: **1476**
-- Failed this check: **142**
+- Reachable: **1477**
+- Failed this check: **141**
 - Persistent failures (3+ consecutive): **5**
-- Intermittent failures: **138**
+- Intermittent failures: **137**
 - Primary tested: **1010**
 - Backup tested: **513**
 - Review-queue entries tested: **95**
@@ -23,7 +23,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Only HTTP 404 and 410 count as definitive failures; all other HTTP statuses and network/authentication errors are inconclusive.
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
-- HTTP 404/410 (definitive): **32**
+- HTTP 404/410 (definitive): **31**
 - Inconclusive HTTP/network failure: **110**
 
 ## Persistent Failures
@@ -43,6 +43,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Aakaash Aath** — Backup — streak 0 days — HTTP 403
 - **B4U Movies** — Backup — streak 0 days — DNS
 - **B4U Music** — Backup — streak 0 days — DNS
+- **Balle Balle** — Backup — streak 0 days — HTTP 404
 - **Bangla Vision** — Backup — streak 0 days — Timeout
 - **Channel I** — Backup — streak 0 days — Timeout
 - **DBC News** — Backup — streak 0 days — Timeout
@@ -88,6 +89,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **B4U Kadak** — Indian Entertainment — streak 0 days — DNS
 - **Kairali Arabia** — Indian Entertainment — streak 0 days — HTTP 403
 - **N Vision** — Indian Entertainment — streak 0 days — HTTP 403
+- **New Vision** — Indian Entertainment — streak 0 days — HTTP 404
+- **NewStar** — Indian Entertainment — streak 0 days — HTTP 404
 - **Powran Media** — Indian Entertainment — streak 0 days — HTTP 404
 - **Siri Kannada** — Indian Entertainment — streak 0 days — HTTP 403
 - **Sun Surya** — Indian Entertainment — streak 0 days — HTTP 403
@@ -101,7 +104,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Star Movies** — International — streak 0 days — Timeout
 - **Teleritmo** — International — streak 0 days — HTTP 403
 - **Cartoon Network** — Kids — streak 0 days — Timeout
-- **Disney Jr** — Kids — streak 0 days — HTTP 404
 - **Nick Bangla** — Kids — streak 0 days — Timeout
 - **Pogo** — Kids — streak 0 days — Timeout
 - **Sony Yay!** — Kids — streak 0 days — Timeout
@@ -141,7 +143,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Masala TV** — Review — streak 0 days — Timeout
 - **Medina Live** — Review — streak 2 days — HTTP 404
 - **Movies!** — Review — streak 0 days — HTTP 403
-- **My TV** — Review — streak 1 days — HTTP 404
 - **News 21 Bangla TV** — Review — streak 1 days — HTTP 404
 - **Only Music** — Review — streak 1 days — HTTP 404
 - **PK Sports** — Review — streak 0 days — DNS
@@ -167,14 +168,12 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **ESPN Premium Chile** — Sports — streak 0 days — Timeout
 - **ESPN S2** — Sports — streak 0 days — Timeout
 - **Eurosport** — Sports — streak 0 days — Timeout
-- **L1 Max** — Sports — streak 0 days — HTTP 404
 - **Sony Sports Ten 1** — Sports — streak 0 days — Timeout
 - **Sony Sports Ten 2** — Sports — streak 0 days — Timeout
 - **Sony Sports Ten 5** — Sports — streak 0 days — Timeout
 - **Star Sports 2** — Sports — streak 0 days — HTTP 403
 - **Star Sports 3** — Sports — streak 0 days — Timeout
 - **Star Sports Select 1** — Sports — streak 0 days — Timeout
-- **TIGO SPORTS** — Sports — streak 0 days — HTTP 404
 - **Ten Cricket** — Sports — streak 0 days — Timeout
 - **Willow Sports 2** — Sports — streak 0 days — Timeout
 - **beIN SPORTS Arabic** — Sports — streak 0 days — Timeout
