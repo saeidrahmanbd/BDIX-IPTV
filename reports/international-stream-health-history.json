@@ -10007,26 +10007,26 @@
       "tvg_id": "Cinemax2CentralEurope.hu@SD",
       "country": "HU",
       "original_group": "Hungary",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-01",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-28",
-      "consecutive_inconclusive": 3
+      "last_ok_date": "2026-12-01",
+      "consecutive_inconclusive": 0
     },
     "c70c7120cab64233a84f546ee68b2f9e76a0eb50be1be1ee66954fde5e5c8e30": {
       "name": "Cinemax Central Europe",
       "tvg_id": "CinemaxCentralEurope.hu@SD",
       "country": "HU",
       "original_group": "Hungary",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-01",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-28",
-      "consecutive_inconclusive": 3
+      "last_ok_date": "2026-12-01",
+      "consecutive_inconclusive": 0
     },
     "a7096e03b88a8426a9144fd3e606140bb0742ad01a42429f9af1b255c09aaf81": {
       "name": "Film4",
@@ -11210,13 +11210,13 @@
       "tvg_id": "CanalPlusActionEurope.nl@Magyar",
       "country": "NL",
       "original_group": "Netherlands",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-01",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-28",
-      "consecutive_inconclusive": 3
+      "last_ok_date": "2026-12-01",
+      "consecutive_inconclusive": 0
     },
     "f3682a533a9d6ed5a100b4b17c9e2a02f5140a8c3e82dab0726250b735c7d764": {
       "name": "Canal+ Action Europe Slovakia (720p)",
@@ -47820,13 +47820,12 @@
       "country": "SA",
       "original_group": "Review",
       "auto_review": false,
-      "consecutive_failures": 3,
+      "consecutive_failures": 1,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-01",
       "last_status": "fail",
-      "removed": true,
-      "last_failure_date": "2026-12-01",
-      "removed_date": "2026-12-01"
+      "removed": false,
+      "last_failure_date": "2026-12-01"
     },
     "cca5a22e1bec7f5ec3f6b911a63e23646a4690f61ce7b30d8b2ede1935a9fd94": {
       "name": "D Music [ ]",

@@ -2,18 +2,18 @@
 
 - Entries before: 4011
 - Entries after: 4011
-- Channel names normalized: 1
+- Channel names normalized: 0
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 694
-- Original Backup/Backups and protected queue rows examined: 2271
+- Original Backup/Backups and protected queue rows examined: 2267
 - Matching alternate streams retained in Backup: 203
-- True orphan Backup rows evaluated: 154
-- Eligible orphan Backup rows promoted to primary: 1
+- True orphan Backup rows evaluated: 153
+- Eligible orphan Backup rows promoted to primary: 0
 - Clearly identified Adult orphans restored to Adult: 0
 - Ineligible/unclassified orphan Backup rows retained: 153
-- Policy-ineligible matching Backup alternates moved to Review: **1914**
+- Policy-ineligible matching Backup alternates moved to Review: **1911**
 - Bangladesh and Pakistan use fixed country groups and accept all genres; India uses fixed Indian groups, excludes News/Religious/Education/Knowledge/Business/Finance/Farming, and permits Kids/Sports.
 - All other countries are Movies/Music only. A dedicated non-fixed country group requires at least five unique primary identities; Backup and Review never count.
 - Legacy Fashion TV and Adult entries remain protected; new Fashion TV discoveries are not eligible. Ineligible, ambiguous and unknown-country rows are quarantined in Review.
@@ -46,7 +46,7 @@
 - France: 24
 - Germany: 72
 - Greece: 9
-- Hungary: 13
+- Hungary: 15
 - Indian Bangla: 36
 - Indian Entertainment: 260
 - Indian Movies: 77
@@ -57,7 +57,7 @@
 - Kids: 6
 - Lebanon: 6
 - Mexico: 12
-- Netherlands: 13
+- Netherlands: 14
 - North Macedonia: 5
 - Pakistani: 33
 - Panama: 5
@@ -76,7 +76,7 @@
 - United States: 167
 - Uzbekistan: 5
 - Vietnam: 9
-- Review: 1373
+- Review: 1370
 - Backup: 897
 - Adult: 329
 - DO: 10
