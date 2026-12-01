@@ -55,7 +55,7 @@ The following exact IDs are now covered by persistent `FORCED_LANGUAGE_OVERRIDES
 - TNA Wrestling Channel — `eng`
 
 ### Americas and international sports/entertainment
-- AXS, AMG TV, Ace TV, Artflix Movie Classics, Cinevault 80s, Comedy TV, Dry Bar Comedy, EPIX TV, Great Entertainment Television, LAFF TV, Positiv TV, BEK TV Sports, Fox Sports 501, Lacrosse TV, RightNow TV — `eng`
+- AXS, AMG TV, Ace TV, Artflix Movie Classics, Cinevault 80s, Comedy TV, Dry Bar Comedy, Great Entertainment Television, LAFF TV, Positiv TV, BEK TV Sports, Fox Sports 501, Lacrosse TV, RightNow TV — `eng`
 - Cinemax East — `eng;spa`
 - Claro Musica TV, AS3 Sport TV, AYM Sports, Bicolor+ Premium, CDN Deportes, Claro Sports, Golden Premier 2 — `spa`
 - beIN Sports 7 — `ara`
@@ -69,7 +69,9 @@ Selected source records:
 - [Fast&FunBox regulator record](https://registrs.neplp.lv/kabeloperatora-apraides-kanali/103) and [FightBox feed record](https://iptvshub.net/channels/stations/nl/fightbox/).
 - [Tjil TV language record](https://tvizle.tr/en/watch/tjil-tv).
 - [Al-Mahdi TV language and country record](https://iptv-org.github.io/channels/us/AlMahdiTV).
-- [KlowdTV channel catalogue](https://klowdtv.com/channels.ktv) and [Great Entertainment Television listing](https://invisiblenetwork.ai/live/GreatEntertainmentTelevision.us).
+- [Comedy.TV exact channel record](https://invisiblenetwork.ai/live/ComedyTV.us), [Cinevault 80s](https://invisiblenetwork.ai/live/Cinevault80s.us), [Dry Bar Comedy+](https://invisiblenetwork.ai/live/DryBarComedyPlus.us), and [Great Entertainment Television](https://invisiblenetwork.ai/live/GreatEntertainmentTelevision.us).
+- [LAFF exact feed language](https://iptvshub.net/channels/stations/us/laff/) and [Positiv TV official site](https://positiv.tv/).
+- [Cinemax network language information](https://en.wikipedia.org/wiki/Cinemax).
 - [AntenaPlay Events](https://invisiblenetwork.ai/live/AntenaPlayEvents.ro), [AS3 Sport TV](https://invisiblenetwork.ai/live/AS3SportTV.ve), [AYM Sports](https://invisiblenetwork.ai/live/AYMSports.mx), [beIN Sports 7](https://invisiblenetwork.ai/live/BeINSPORTS7.qa).
 - [BEK TV Sports](https://invisiblenetwork.ai/live/BEKSportsWest.us), [Bicolor+ Premium](https://invisiblenetwork.ai/live/BicolorPlusPremium.pe), [CDN Deportes](https://invisiblenetwork.ai/live/CDNDeportes.do), [Claro Sports](https://invisiblenetwork.ai/live/ClaroSports.mx).
 - [Setanta Sports 1 language record](https://epg.today/c/ru/ch/240) and [Setanta Sports 2 language record](https://epg.today/c/ru/ch/242?lang=en).
@@ -100,7 +102,7 @@ The channel-specific values are not defaulted from a neighboring channel or a ge
 | Backup entries missing channel numbers | 0 |
 | Numbered Review entries | 0 |
 | Orphan Backup rows | 4 across 3 identities |
-| `tvg-language="und"` rows | 42 |
+| `tvg-language="und"` rows | 43 |
 | Missing `tvg-country` rows | 42 |
 | Missing `tvg-logo` references | 21 (20 active, 1 Review) |
 
