@@ -495,6 +495,7 @@ class LogoRepairSourceTests(unittest.TestCase):
             "Best Action TV": ("https://www.yupptv.com/channels/best-action-tv/live", False),
             "RiC today": ("https://www.yfe.tv/ric-today", False),
             "RS Sports 2": ("https://www.rsnewswebtv.com.br/pagina/historia-dos-canais-da-rs-news", False),
+            "Channel 16 Israel": ("https://ch16.co.il/", False),
         }
         for channel, page in expected.items():
             with self.subTest(channel=channel):
