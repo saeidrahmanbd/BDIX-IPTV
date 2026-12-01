@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-01T02:33:01.884821+00:00**
-Source playlist SHA-256: **577644fcd1507230887302d431724161186b854c4161875aaeeb76927ebba144**
+Generated: **2026-12-01T02:48:10.029292+00:00**
+Source playlist SHA-256: **44ce8076ec5cdf5de5177c35bfc981933a629bae7a28a68e66d458d6e50f4e12**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
