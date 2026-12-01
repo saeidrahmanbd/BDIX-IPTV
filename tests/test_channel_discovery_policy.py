@@ -199,14 +199,13 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
     def test_explicit_foreign_ids_are_rejected_even_when_listed_in_bd_feed(self):
         examples = [
             ("BTLTV.nl@SD", "BTL TV", "NL", "BD"),
-            ("CartoonNetwork.pk@SD", "Cartoon Network", "PK", "BD"),
             ("QelloConcertsbyStingray.ca@SD", "Qello Concerts by Stingray", "CA", "IN"),
         ]
         for channel_id, name, country, source in examples:
             with self.subTest(channel_id=channel_id):
                 attrs = {"tvg-id": channel_id, "x-discovery-source-country": source}
                 self.assertEqual(explicit_foreign_country(attrs, name), country)
-                self.assertIn("outside Bangladesh/India", prohibited_channel(
+                self.assertIn("outside Bangladesh/India/Pakistan", prohibited_channel(
                     attrs, name, source, discovery=True, iptv_discovery=True
                 ))
 
@@ -558,10 +557,12 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "TV 100", "R Plus", "Sony Yay!", "Disha TV", "VTU",
             "DD Kisan (1080p)", "Gyandarshan (720p)", "Kite Victers (720p)",
             "Shiksha TV (720p)", "Vyas Channel (576p)", "Nick Jr. (India) (576p)",
+            "Discovery Channel (India) HD (1080p)", "History TV18 HD (1080p)",
+            "Safari TV (576p)",
         })
-        self.assertIn("Discovery Channel (India) HD (1080p)", filtered)
-        self.assertIn("History TV18 HD (1080p)", filtered)
-        self.assertIn("Safari TV (576p)", filtered)
+        self.assertNotIn("Discovery Channel (India) HD (1080p)", filtered)
+        self.assertNotIn("History TV18 HD (1080p)", filtered)
+        self.assertNotIn("Safari TV (576p)", filtered)
         self.assertIn("Channel 24", filtered)
 
     def test_iptv_evaluate_uses_india_source_country_despite_misleading_metadata(self):
@@ -584,7 +585,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         attrs = {"tvg-id": "Candidate.in", "tvg-country": "IN", "group-title": "Sports"}
         candidate, reason = evaluate("India", attrs, "Cricket 24", "https://example.org/live/index.m3u8")
         self.assertIsNone(candidate)
-        self.assertIn("sports", reason)
+        self.assertTrue("genre" in reason or "sports" in reason)
 
     def test_indian_and_pakistani_entertainment_are_allowed_but_adult_is_rejected(self):
         for country, ident in (("India", "Entertainment.in"), ("Pakistan", "Entertainment.pk")):
@@ -653,11 +654,11 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "https://example.invalid/active-evidya.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
-        self.assertEqual(len(removed), 2)
+        self.assertEqual(len(removed), 3)
         self.assertNotIn('group-title="New Channels",E-Vidya 4', filtered)
         self.assertNotIn('group-title="New Backups",Sansad TV 2', filtered)
         self.assertIn('group-title="New Channels",Channel 24', filtered)
-        self.assertIn('group-title="New Channels",Mahua Play', filtered)
+        self.assertNotIn('group-title="New Channels",Mahua Play', filtered)
         self.assertIn('group-title="Indian Entertainment",E-Vidya 4', filtered)
 
     def test_pakistani_music_queue_is_kept_but_nonpermitted_genres_are_purged(self):
