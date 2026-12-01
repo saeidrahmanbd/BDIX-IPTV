@@ -193,7 +193,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         attrs = {"tvg-country": "US", "tvg-id": "Doraemon.us@SD", "group-title": "New Channels"}
         self.assertEqual(
             prohibited_channel(attrs, "Doraemon", iptv_discovery=True),
-            "channel country US is outside Bangladesh/India",
+            "channel country US is outside Bangladesh/India/Pakistan",
         )
 
     def test_explicit_foreign_ids_are_rejected_even_when_listed_in_bd_feed(self):
@@ -651,7 +651,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertIn('group-title="New Channels",Mahua Play', filtered)
         self.assertIn('group-title="Indian Entertainment",E-Vidya 4', filtered)
 
-    def test_explicit_pakistani_queue_rows_are_purged_from_iptv_discovery(self):
+    def test_pakistani_music_queue_is_kept_but_nonpermitted_genres_are_purged(self):
         text = (
             "#EXTM3U\n"
             '#EXTINF:-1 tvg-name="ARY Music" tvg-country="PK" tvg-id="ARYMusic.pk" group-title="New Channels",ARY Music\n'
@@ -664,8 +664,8 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "https://example.invalid/channel24.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
-        self.assertEqual(removed, ["ARY Music", "Madani Channel", "Gopal Bhar"])
-        self.assertNotIn('group-title="New Channels",ARY Music', filtered)
+        self.assertEqual(removed, ["Madani Channel", "Gopal Bhar"])
+        self.assertIn('group-title="New Channels",ARY Music', filtered)
         self.assertNotIn('group-title="New Channels",Madani Channel', filtered)
         self.assertNotIn('group-title="New Channels",Gopal Bhar', filtered)
         self.assertIn('group-title="New Channels",Channel 24', filtered)
