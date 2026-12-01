@@ -122,7 +122,15 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                     self.assertIn('tvg-chno="', backup)
                     backup_number = re.search(r'tvg-chno="([^"]+)"', backup).group(1)
                     self.assertEqual(backup_number, primary_number)
-        self.assertRegex(playlist, r'tvg-id="MBCBollywood.ae".*tvg-language="ara"|tvg-language="ara".*tvg-id="MBCBollywood.ae"')
+        international_playlist = (Path(__file__).resolve().parents[1] / "International-Playlist.m3u").read_text(encoding="utf-8")
+        mbc_rows = [
+            line for line in international_playlist.splitlines()
+            if line.startswith("#EXTINF:") and 'tvg-id="MBCBollywood.ae"' in line
+        ]
+        self.assertEqual(len(mbc_rows), 1)
+        mbc_language = re.search(r'tvg-language="([^"]+)"', mbc_rows[0])
+        self.assertIsNotNone(mbc_language)
+        self.assertIn("ara", mbc_language.group(1).split(";"))
         self.assertRegex(playlist, r'tvg-id="NTCTV.in@SD".*tvg-language="tam"|tvg-language="tam".*tvg-id="NTCTV.in@SD"')
 
     def test_safari_tv_tamil_is_blocked_without_blocking_main_safari_tv(self):
