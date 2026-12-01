@@ -337,7 +337,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(set(removed), {"Vyas Channel", "Shiksha TV", "Gyandarshan HD"})
         self.assertIn("Channel 24", filtered)
 
-    def test_existing_indian_sports_queue_rows_are_preserved(self):
+    def test_existing_indian_sports_queue_rows_are_purged_but_bangladeshi_sports_remain(self):
         text = (
             "#EXTM3U\\n"
             '#EXTINF:-1 tvg-name="Sony Sports Ten 1" tvg-country="IN" group-title="New Channels",Sony Sports Ten 1\\n'
@@ -348,9 +348,9 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "https://example.org/t-sports.m3u8\\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
-        self.assertEqual(removed, [])
-        self.assertIn("Sony Sports Ten 1", filtered)
-        self.assertIn("Kabaddi 24x7", filtered)
+        self.assertEqual(set(removed), {"Sony Sports Ten 1", "Kabaddi 24x7"})
+        self.assertNotIn("Sony Sports Ten 1", filtered)
+        self.assertNotIn("Kabaddi 24x7", filtered)
         self.assertIn("T Sports", filtered)
 
     def test_existing_queue_roles_are_normalized_by_channel_identity(self):
