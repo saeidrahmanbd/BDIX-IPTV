@@ -580,37 +580,19 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                 self.assertIsNotNone(prohibited_channel(attrs, name, iptv_discovery=True))
 
 
-    def test_indian_sports_are_allowed_even_with_country_metadata_mismatch(self):
-        for name, genre in [
-            ("Cricket 24", "Cricket"),
-            ("Test Cricket HD", "Cricket"),
-            ("Football Live", "Football"),
-        ]:
-            with self.subTest(name=name):
-                source_metadata = {
-                    "tvg-id": "Candidate.us",
-                    "channel-id": "Candidate.us",
-                    "tvg-country": "US",
-                    "group-title": genre,
-                }
-                candidate, reason = evaluate(
-                    "India", source_metadata, name, "https://example.org/live/index.m3u8"
-                )
-                self.assertIsNotNone(candidate, reason)
+    def test_indian_sports_are_rejected_even_with_country_metadata_mismatch(self):
+        attrs = {"tvg-id": "Candidate.in", "tvg-country": "IN", "group-title": "Sports"}
+        candidate, reason = evaluate("India", attrs, "Cricket 24", "https://example.org/live/index.m3u8")
+        self.assertIsNone(candidate)
+        self.assertIn("sports", reason)
 
-    def test_indian_cricket_and_football_sports_channels_are_allowed(self):
+    def test_indian_cricket_and_football_sports_channels_are_rejected(self):
         for name in ("Cricket 24", "Test Cricket HD", "Football Live", "Football Sports"):
             with self.subTest(name=name):
-                attrs = {
-                    "tvg-id": "ExampleChannel.in",
-                    "channel-id": "ExampleChannel.in",
-                    "tvg-country": "IN",
-                    "group-title": "Sports",
-                }
-                candidate, reason = evaluate(
-                    "India", attrs, name, "https://example.org/sports/live/index.m3u8"
-                )
-                self.assertIsNotNone(candidate, reason)
+                attrs = {"tvg-id": "ExampleChannel.in", "tvg-country": "IN", "group-title": "Sports"}
+                candidate, reason = evaluate("India", attrs, name, "https://example.org/sports/live/index.m3u8")
+                self.assertIsNone(candidate)
+                self.assertTrue(reason)
 
     def test_bangladeshi_news_is_allowed(self):
         attrs = {"group-title": "News", "tvg-country": "BD", "tvg-id": "Channel24.bd"}
@@ -688,37 +670,25 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertNotIn('group-title="New Channels",Gopal Bhar', filtered)
         self.assertIn('group-title="New Channels",Channel 24', filtered)
 
-    def test_only_bd_in_source_feeds_are_allowed_and_bangladesh_news_passes(self):
-        bd, bd_reason = evaluate(
-            "Bangladesh",
-            {"tvg-id": "Channel24.bd", "group-title": "News"},
-            "Channel 24",
-            "https://example.org/channel24.m3u8",
-        )
+    def test_only_bd_in_pk_source_feeds_are_allowed_with_country_genre_rules(self):
+        bd, bd_reason = evaluate("Bangladesh", {"tvg-id": "Channel24.bd", "group-title": "News"}, "Channel 24", "https://example.org/channel24.m3u8")
         self.assertIsNotNone(bd, bd_reason)
-
-        india, india_reason = evaluate(
-            "India",
-            {"tvg-id": "AajTak.in", "group-title": "News"},
-            "Aaj Tak",
-            "https://example.org/aajtak.m3u8",
-        )
-        self.assertIsNone(india)
-        self.assertIn("Indian news", india_reason)
-
-        foreign, foreign_reason = evaluate(
-            "Nepal",
-            {"tvg-id": "ExampleNews.np", "group-title": "News"},
-            "Example News",
-            "https://example.org/news.m3u8",
-        )
+        india, india_reason = evaluate("India", {"tvg-id": "Cinema.in", "group-title": "Movies"}, "Cinema", "https://example.org/cinema.m3u8")
+        self.assertIsNotNone(india, india_reason)
+        rejected, rejected_reason = evaluate("India", {"tvg-id": "AajTak.in", "group-title": "News"}, "Aaj Tak", "https://example.org/aajtak.m3u8")
+        self.assertIsNone(rejected)
+        self.assertTrue(rejected_reason)
+        pakistan, pakistan_reason = evaluate("Pakistan", {"tvg-id": "Music.pk", "tvg-country": "PK", "group-title": "Music"}, "Pakistan Music", "https://example.org/music.m3u8")
+        self.assertIsNotNone(pakistan, pakistan_reason)
+        pakistan_news, pakistan_news_reason = evaluate("Pakistan", {"tvg-id": "News.pk", "tvg-country": "PK", "group-title": "News"}, "Pakistan News", "https://example.org/news.m3u8")
+        self.assertIsNone(pakistan_news)
+        self.assertTrue(pakistan_news_reason)
+        foreign, foreign_reason = evaluate("Nepal", {"tvg-id": "ExampleNews.np", "group-title": "News"}, "Example News", "https://example.org/news.m3u8")
         self.assertIsNone(foreign)
         self.assertEqual(foreign_reason, "unknown source feed")
 
-
-
     def test_expiry_timestamps_are_not_mistaken_for_auth_tokens(self):
-        attrs = {"tvg-id": "SampleChannel.in", "group-title": "Indian Entertainment"}
+        attrs = {"tvg-id": "SampleChannel.in", "group-title": "Indian Movies"}
         for parameter in ("expires=1790000000", "e=1790000000"):
             with self.subTest(parameter=parameter):
                 entry, reason = evaluate(
