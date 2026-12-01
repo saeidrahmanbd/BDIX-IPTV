@@ -506,6 +506,15 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
     resolved_country = channel_country(a, country)
     if resolved_country not in {"BD", "IN", "PK"}:
         return None, "country is unknown, conflicting, or outside Bangladesh/India/Pakistan"
+    declared_country = str(a.get("tvg-country", "")).strip().upper()
+    if declared_country in ISO_CODES and declared_country != resolved_country:
+        return None, f"country metadata conflict: declared {declared_country}, resolved {resolved_country}"
+    explicit_id_countries = {
+        code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
+        if (code := id_country(value))
+    }
+    if explicit_id_countries - {resolved_country}:
+        return None, "channel ID country conflicts with the resolved country"
     if resolved_country in {"IN", "PK"}:
         genre, genre_reason = iptv_discovery_genre(a, name)
         if not genre:
