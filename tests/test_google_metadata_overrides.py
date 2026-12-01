@@ -125,6 +125,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "mma tv": ("eng",),
             "pickle tv": ("eng",),
             "tennis tv classics": ("eng",),
+            "019de785-3bbb-7b94-89d6-5aaa3a3706aa": ("eng",),
             "epix tv": ("eng",),
         }
         for channel_id, languages in expected_languages.items():
