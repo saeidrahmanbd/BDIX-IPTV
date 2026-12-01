@@ -13,8 +13,8 @@ from stream_credential_policy import classify_sensitive_stream_url
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 CATEGORY_ORDER = [
     "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
-    "Indian Entertainment", "Pakistani", "International",
-    "Documentary & Wildlife", "Kids", "Religious", "Sports",
+    "Indian Entertainment", "Pakistani", "Sports", "International",
+    "Documentaries", "Kids", "Religious",
     "Backup", "New Channels", "New Backups", "Review",
 ]
 PRIMARY_GROUPS = set(CATEGORY_ORDER[:11])
@@ -249,7 +249,12 @@ def verify(playlist: Path, state: Path):
                     or is_authorized_primary_to_review_migration(new.get("info", ""), url, old_group)
                 )
             )
-            migration_allowed = backup_promotion or duplicate_backup or backup_to_review or authorized_primary_to_review
+            category_rename_migration = (
+                registry_migration
+                and old_group == "Documentary & Wildlife"
+                and new_group == "Documentaries"
+            )
+            migration_allowed = backup_promotion or duplicate_backup or backup_to_review or authorized_primary_to_review or category_rename_migration
             if old_group != new_group and not migration_allowed:
                 failures.append(f"Unapproved existing group change for {new['name']}: {old_group} -> {new_group}.")
             old_number = str(old.get("number", "")).strip()
