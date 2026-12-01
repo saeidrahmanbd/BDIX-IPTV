@@ -162,6 +162,27 @@ FORCED_LANGUAGE_OVERRIDES = {
     "avaseries": ("fas",),
     "custom.biz-music-uz-music": ("uzb",),
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": ("eng",),
+    # Additional exact Google-researched channel/feed languages.
+    "custom.ds9music": ("tel",),
+    "sristitv.in@sd": ("ben",),
+    "acetv.us": ("eng",),
+    "amgtv.us": ("eng",),
+    "artflixmovieclassics.us": ("eng",),
+    "axnmovies.pt": ("por",),
+    "019de785-3bec-7c6d-aa44-9cee1291ec86": ("eng",),
+    "bplustv.rw@sd": ("eng", "kin"),
+    "discopolomusic.pl@sd": ("pol",),
+    "goldenpremier2.mx": ("spa",),
+    "mnplus.mn": ("mon",),
+    "ocko.cz": ("ces",),
+    "nostvbonaire2.bq": ("pap", "nld"),
+    "persianakore.us": ("fas",),
+    "amozhgarytv.iq": ("kur",),
+    "eslahtv.af": ("pus",),
+    "fastfunbox.nl@sd": ("eng",),
+    "fightbox.nl@hd": ("eng",),
+    "tjiltv.na@sd": ("eng", "afr"),
+    "custom.keytvflorida": ("eng",),
 }
 FORCED_COUNTRY_OVERRIDES = {
     # Exact channel origin/market identities verified from broadcaster or platform records.
@@ -183,6 +204,11 @@ FORCED_COUNTRY_OVERRIDES = {
     "biswabangla24.us@sd": "US",
     # The UK TNT Sports 1 service uses a legacy non-geographic stream ID.
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": "GB",
+    # Exact channel-origin corrections from official/verified station records.
+    "ocko.cz": "CZ",
+    "nostvbonaire2.bq": "BQ",
+    "custom.keytvflorida": "US",
+    "mnplus.mn": "MN",
 }
 GROUP_DEFAULTS = {
     # Country-specific curated groups are reliable fallback evidence.
