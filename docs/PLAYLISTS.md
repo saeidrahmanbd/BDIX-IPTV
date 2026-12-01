@@ -28,7 +28,7 @@ Direct URL:
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u
 ~~~
 
-The **International Playlist** contains the complete Master Playlist channel set, plus additional eligible channels from various countries worldwide. Its defining purpose is to provide the full core collection together with broader multi-country coverage. Country and genre eligibility rules govern the additional channels.
+The **International Playlist** contains the complete Master Playlist channel set, plus additional eligible channels from various countries worldwide. It also includes an **Adult** category that is exclusive to this playlist. Its defining purpose is to provide the full core collection together with broader multi-country coverage and the additional Adult category. Country and genre eligibility rules govern the additional channels.
 
 ## Channel eligibility
 
@@ -39,7 +39,7 @@ The **International Playlist** contains the complete Master Playlist channel set
 | Pakistan | Supported in the Pakistani group. News, religious, educational, business/finance, farming, kids and sports channels are excluded. The Indian kids and sports exception does not apply. | All Master Playlist channels are retained, plus additional eligible channels under the International rules. |
 | Other countries | Eligible channels can appear in International or qualified country groups, subject to the established genre rules. | Additional eligible multi-country channels are included under the International playlist’s rules. |
 
-Adult channels are not excluded by this policy; they are preserved in the Adult group of the International playlist. Clearly identified Adult channels stranded in Backup are restored to Adult during reorganization.
+**Adult content is exclusive to International-Playlist.m3u.** Adult channels must never be added to IPTV-Playlist.m3u or copied from the International Playlist into the Master Playlist. Clearly identified Adult channels stranded in Backup within the International Playlist are restored to its Adult group during reorganization.
 
 The main playlist has three distinct non-numbered queues:
 
