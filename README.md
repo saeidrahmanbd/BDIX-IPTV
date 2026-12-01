@@ -383,5 +383,9 @@ Maintained with ❤️ by [Saeid Rahman](https://github.com/saeidrahmanbd)
 
 <img src="assets/footer.svg" alt="" width="100%">
 
+## License and third-party materials
+
+Original code and documentation in this repository are provided under the [MIT License](LICENSE). Third-party broadcaster names, channel logos, artwork, programme data, trademarks, and stream endpoints are not covered by that licence. See [Third-Party Notices](THIRD-PARTY-NOTICES.md) for the scope clarification.
+
 [⬆ Back to Top](#bdix-iptv)
 </div>
