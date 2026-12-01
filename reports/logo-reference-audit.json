@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5519,
-  "all_explicitly_referenced_logo_files": 2819,
-  "runtime_referenced_logo_files": 2817,
+  "all_explicitly_referenced_logo_files": 2818,
+  "runtime_referenced_logo_files": 2816,
   "playlist_referenced_logo_files": 2762,
-  "apparently_unreferenced_by_any_text_file": 2700,
-  "apparently_unreferenced_by_runtime_sources": 2702,
+  "apparently_unreferenced_by_any_text_file": 2701,
+  "apparently_unreferenced_by_runtime_sources": 2703,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -12050,9 +12050,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/ayush-next-communication-network-f7c7f33323dd3095ae15.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/ayush-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -20453,7 +20450,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/siyatha-tv.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/skwad-play-be56dc1840.png": [
       "International-Playlist.m3u",
@@ -21009,7 +21007,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/star-news.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/star-pravah.png": [
       "IPTV-Playlist.m3u",
@@ -22027,7 +22026,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/travel-xp-bangla-915b903e5920a0475a26.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/travel-xp-english-b3aa521bb125b0495ef7.png": [
@@ -25401,9 +25399,6 @@
     ],
     "logos/ayna-tv.png": [
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/ayush-next-communication-network-f7c7f33323dd3095ae15.png": [
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ayush-tv.png": [
@@ -33849,7 +33844,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/siyatha-tv.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/skwad-play-be56dc1840.png": [
       "International-Playlist.m3u",
@@ -34411,7 +34407,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/star-news.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/star-pravah.png": [
       "IPTV-Playlist.m3u",
@@ -35434,7 +35431,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/travel-xp-bangla-915b903e5920a0475a26.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/travel-xp-english-b3aa521bb125b0495ef7.png": [
@@ -37785,6 +37781,7 @@
     "logos/ava-family.png",
     "logos/axn-black-poland.png",
     "logos/axn.png",
+    "logos/ayush-next-communication-network-f7c7f33323dd3095ae15.png",
     "logos/az-cinema-1080p.png",
     "logos/bangla-cinema.png",
     "logos/bangla-tv.png",
