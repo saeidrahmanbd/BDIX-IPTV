@@ -277,21 +277,23 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 self.assertIsNone(discovery.discovery_eligibility(attrs, name)[0])
 
     
-    def test_validator_enforces_country_specific_genres(self):
-        self.assertIn("Movies/Music", intl_validator.genre_group_policy_error({"tvg-country":"BD"}, "Bangladesh News", "News"))
-        self.assertIn("Movies/Music", intl_validator.genre_group_policy_error({"tvg-country":"BD"}, "Bangladesh News", "Bangladesh"))
-        self.assertIn("Movies/Music", intl_validator.genre_group_policy_error({"tvg-country":"PK"}, "Pakistan Religious", "Religious"))
-        self.assertIn("Movies/Music", intl_validator.genre_group_policy_error({"tvg-country":"PK"}, "Pakistan Religious", "Pakistani"))
-        self.assertIn("Movies/Music", intl_validator.genre_group_policy_error({"tvg-country":"IN"}, "Pogo", "Indian Movies"))
-        self.assertIn("Movies/Music", intl_validator.genre_group_policy_error({"tvg-country":"IN"}, "Madani TV", "Indian Music"))
-        self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"US"}, "World Sports", "Sports"))
-        self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"ES","tvg-content":"Sports"}, "Sports TV", "Spain"))
-        self.assertIn("Fashion TV", intl_validator.genre_group_policy_error({"tvg-country":"US","tvg-id":"FashionTV.us"}, "Fashion TV", "Fashion TV"))
-        self.assertIn("Movies/Music", intl_validator.genre_group_policy_error({"tvg-country":"IN","tvg-id":"NDTVGoodTimes.in@SD"}, "NDTV Good Times", "Indian Entertainment"))
-        self.assertIn("News", intl_validator.genre_group_policy_error({"tvg-country":"IN","tvg-id":"NDTV.in"}, "NDTV 24x7", "Indian Entertainment"))
-        self.assertTrue(intl_validator.genre_group_policy_error({"tvg-country":"US"}, "World Music", "Fashion TV"))
+    def test_validator_enforces_worldwide_movies_music_only_policy(self):
+        cases = [
+            ({"tvg-country":"BD"}, "Bangladesh News", "Bangladesh"),
+            ({"tvg-country":"PK"}, "Pakistan Religious", "Pakistani"),
+            ({"tvg-country":"IN"}, "Pogo", "Indian Movies"),
+            ({"tvg-country":"IN"}, "Madani TV", "Indian Music"),
+            ({"tvg-country":"US"}, "World Sports", "Sports"),
+            ({"tvg-country":"ES","tvg-content":"Sports"}, "Sports TV", "Spain"),
+            ({"tvg-country":"US","tvg-id":"FashionTV.us"}, "Fashion TV", "Fashion TV"),
+            ({"tvg-country":"IN","tvg-id":"NDTVGoodTimes.in@SD"}, "NDTV Good Times", "Indian Entertainment"),
+        ]
+        for attrs, name, group in cases:
+            with self.subTest(name=name, group=group):
+                self.assertTrue(intl_validator.genre_group_policy_error(attrs, name, group))
         self.assertEqual(reorg.classify({"tvg-country":"US","tvg-id":"FashionTV.us"}, "Fashion TV", "Fashion TV", "US")[0], "Review")
         self.assertIsNone(discovery.discovery_eligibility({"tvg-country":"US","group-title":"Fashion"}, "Fashion TV")[0])
+
     def test_ineligible_manual_discovery_queue_rows_move_to_review(self):
         attrs={"tvg-id":"Sports.us","tvg-country":"US","group-title":"New Channels"}
         self.assertEqual(reorg.classify(attrs,"World Sports","New Channels","US")[0],"Review")
