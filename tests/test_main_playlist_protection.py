@@ -80,6 +80,27 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         ]
         self.run_guard(before, after)
 
+    def test_owner_approved_channel16_israel_primary_to_review_migration_is_exact(self):
+        url = "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8"
+        info = '#EXTINF:-1 tvg-name="Channel 16 Israel" group-title="Review",Channel 16 Israel'
+        self.assertTrue(guard.is_authorized_primary_to_review_migration(info, url, "Bangladesh"))
+        self.assertFalse(guard.is_authorized_primary_to_review_migration(info, url + "?changed=1", "Bangladesh"))
+        self.assertFalse(guard.is_authorized_primary_to_review_migration(info, url, "Indian Bangla"))
+
+    def test_owner_approved_channel16_israel_quarantine_allows_number_removal_and_identity_fix(self):
+        url = "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8"
+        self.run_guard(
+            [("Bangladesh", "Channel 16", url, "16", "Channel16.bd")],
+            [("Review", "Channel 16 Israel", url, "", "Channel16.il")],
+        )
+
+    def test_unapproved_primary_to_review_migration_is_blocked(self):
+        url = "https://unapproved.example/live.m3u8"
+        self.assert_guard_blocks(
+            [("Bangladesh", "Unapproved Channel", url, "17", "unapproved.bd")],
+            [("Review", "Unapproved Channel", url, "", "unapproved.bd")],
+        )
+
     def test_owner_approved_backup_migrations_require_exact_url_and_target_group(self):
         cases = [
             ("B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "Indian Entertainment"),
