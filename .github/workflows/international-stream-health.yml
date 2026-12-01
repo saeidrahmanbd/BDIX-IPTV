@@ -9,7 +9,10 @@ on:
       - '.github/workflows/international-stream-health.yml'
       - 'scripts/international_stream_health.py'
       - 'scripts/reorganize_international_playlist.py'
-      - 'scripts/validate_international_health_output.py'
+      - 'scripts/international_group_order.py'
+      - 'config/international-group-order.json'
+      - 'tests/test_international_group_order.py'
+      - 'scripts/validate_international_health_output.py scripts/international_group_order.py'
       - 'tests/test_international_stream_health.py'
       - 'tests/test_international_protected_guard.py'
       - 'tests/test_international_discovery_policy.py'
@@ -20,6 +23,9 @@ on:
       - 'scripts/international_stream_health.py'
       - 'scripts/reorganize_international_playlist.py'
       - 'scripts/discover_international_channels.py'
+      - 'scripts/international_group_order.py'
+      - 'config/international-group-order.json'
+      - 'tests/test_international_group_order.py'
       - 'scripts/validate_international_health_output.py'
       - 'tests/test_international_stream_health.py'
       - 'tests/test_international_protected_guard.py'
@@ -82,6 +88,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_international_stream_health.py'
           python -m unittest discover -s tests -p 'test_international_protected_guard.py'
           python -m unittest discover -s tests -p 'test_international_discovery_policy.py'
+          python -m unittest discover -s tests -p 'test_international_group_order.py'
 
   check:
     needs: daily_guard
