@@ -222,7 +222,7 @@ FORCED_LANGUAGE_OVERRIDES = {
     # Official ch16.co.il site and exact Immergo stream identify the active Israeli Hebrew service.
     "channel16.il": ("heb",),
     # Exact Groovy TV feed URL is listed as the Greek GroovyTV.gr service.
-    "groovy tv.gr@sd": ("ell",),
+    "groovytv.gr@sd": ("ell",),
     # YuppTV and ACT Fibernet list Best Action TV as an English-language channel.
     "bestactiontv.intl": ("eng",),
     # Official FCPS channel is primarily English-language elementary instruction.
@@ -264,7 +264,7 @@ FORCED_COUNTRY_OVERRIDES = {
     "metaleitortv.us@sd": "US",
     # Exact active Israeli Channel 16 service, distinct from legacy Bangladesh feeds.
     "channel16.il": "IL",
-    "groovy tv.gr@sd": "GR",
+    "groovytv.gr@sd": "GR",
     # Tennis TV Classics is an ATP Media FAST channel; the operator is UK-based.
     "tennis tv classics": "GB",
 }
