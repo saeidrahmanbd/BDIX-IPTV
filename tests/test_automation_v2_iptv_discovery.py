@@ -39,7 +39,7 @@ class IptvDiscoveryAdapterTests(unittest.TestCase):
         self.assertTrue(any("news" in reason or "genre" in reason for reason,count in result.rejected_reasons))
 
     def test_duplicate_channel_identity_becomes_new_backup(self):
-        feed='#EXTM3U\n#EXTINF:-1 tvg-id="existing.in" tvg-name="Existing",Existing\nhttps://backup.example/live.m3u8\n'
+        feed='#EXTM3U\n#EXTINF:-1 tvg-id="existing.in" tvg-name="Existing" group-title="Movies",Existing\nhttps://backup.example/live.m3u8\n'
         with tempfile.TemporaryDirectory() as temp:
             result=build_discovery_batch(BASE,{"India":feed},temp)
         self.assertEqual(len(result.candidates),1)
