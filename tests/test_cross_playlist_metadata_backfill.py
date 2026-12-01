@@ -43,5 +43,35 @@ class CrossPlaylistMetadataBackfillTests(unittest.TestCase):
         self.assertEqual(counts["entries_changed"], 0)
 
 
+    def test_existing_und_language_is_replaced_by_exact_external_evidence(self):
+        source = (
+            '#EXTINF:-1 tvg-id="CityChannelHD.in@SD" channel-id="CityChannelHD.in@SD" tvg-country="IN" tvg-language="und" group-title="International",City Channel\n'
+            "https://example.invalid/city.m3u8\n"
+        )
+        updated, counts = backfill_text(source, {"CityChannelHD.in@SD": {"country": "IN", "language": "mal"}}, {})
+        self.assertIn('tvg-language="mal"', updated)
+        self.assertNotIn('tvg-language="und"', updated)
+        self.assertEqual(counts["language_fields_corrected"], 1)
+        self.assertIn("https://example.invalid/city.m3u8", updated)
+
+    def test_existing_und_is_preserved_when_no_exact_language_evidence_exists(self):
+        source = (
+            '#EXTINF:-1 tvg-id="Unknown.custom" channel-id="Unknown.custom" tvg-language="und" group-title="International",Unknown\n'
+            "https://example.invalid/unknown.m3u8\n"
+        )
+        updated, counts = backfill_text(source, {}, {})
+        self.assertEqual(updated, source)
+        self.assertEqual(counts["language_fields_corrected"], 0)
+
+    def test_und_is_not_treated_as_external_feed_language(self):
+        from backfill_cross_playlist_metadata import build_external_indexes, valid_languages
+        self.assertEqual(valid_languages("und"), "")
+        by_id, by_name = build_external_indexes(
+            [{"id": "Unknown.custom", "name": "Unknown", "country": "US"}],
+            [{"channel": "Unknown.custom", "languages": ["und"]}],
+        )
+        self.assertEqual(by_id["Unknown.custom"]["language"], "")
+        self.assertEqual(by_name["unknown"]["language"], "")
+
 if __name__ == "__main__":
     unittest.main()
