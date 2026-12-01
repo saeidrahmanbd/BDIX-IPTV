@@ -20,7 +20,6 @@ The expanded collection for worldwide viewing. It includes every channel in the 
 
 Both playlists use locally maintained channel artwork and metadata and share the project's XMLTV programme guide.
 
-BDIX-IPTV is an independent playlist project for compatible IPTV players. It is not a streaming service or broadcaster and does not host television broadcasts.
 
 </div>
 
@@ -53,7 +52,6 @@ BDIX-IPTV is an independent playlist project for compatible IPTV players. It is 
 <!-- CHANNEL_SHOWCASE:START -->
 ## 🖼️ Explore the Channel Collection
 
-A visual selection of five featured channels from each playlist group.
 
 ### 🇧🇩 Bangladesh
 
