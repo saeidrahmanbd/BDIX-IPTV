@@ -9263,5 +9263,165 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/GYw6dpI.png",
     "notes": "IPTV-org exact ID: wedotvMovies.ch IPTV-org public logo dataset Source page: https://i.imgur.com/GYw6dpI.png"
+  },
+  "IPTV-Playlist.m3u|RanaCableTV.in|Rana Cable TV|logos/rana-cable-tv-bf3417a53f2193c4ba4a.png": {
+    "status": "third_party_verified",
+    "source_url": "http://ranacabletv.alwaysdata.net/images/rana_cable.png",
+    "notes": "Broadcaster/station page Logo image served on the broadcaster/station page Source page: http://ranacabletv.alwaysdata.net/"
+  },
+  "IPTV-Playlist.m3u|ColourBlind.intl|Colour Blind|logos/colour-blind-30734029a4468f68a1de.png": {
+    "status": "third_party_verified",
+    "source_url": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/idvans.png",
+    "notes": "YuppTV CDN logo listed beside the identical Colour Blind stream UUID Channel artwork; attribution to YuppTV/source listing, trademark rights remain with owner Source page: https://sultanovic.info/forum/12-2347-100"
+  },
+  "IPTV-Playlist.m3u|custom.ranacables|Rana Cable Movie|logos/rana-cable-movie-110e9dc15803799c8158.png": {
+    "status": "third_party_verified",
+    "source_url": "http://ranacabletv.alwaysdata.net/images/Rana_Cable_Movie.png",
+    "notes": "Exact Rana Cable Movie logo hosted on the channel's own domain; source playlist uses the same RanaMovie stream endpoint Channel artwork; source attribution only, rights remain with channel owner Source page: https://pastecode.dev/s/jyvnvyjc"
+  },
+  "IPTV-Playlist.m3u|OyeMusic.in|Oye Music|logos/oye-music-21df8004a7fe160de75f.png": {
+    "status": "third_party_verified",
+    "source_url": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/f61c3b5bb79f9be2c6ac08a6f93fa59e.png",
+    "notes": "Official JioTV channel artwork linked from the Oye Music channel page JioTV/channel brand artwork; source attribution only, rights remain with owner Source page: https://www.jiotv.com/live-channel/oye-music/2936"
+  },
+  "IPTV-Playlist.m3u|custom.ranacablemusic|Rana Cable Music|logos/rana-cable-music-ef4719d0754ad86d9b95.png": {
+    "status": "third_party_verified",
+    "source_url": "http://ranacabletv.alwaysdata.net/images/rana%20_cable_music.png",
+    "notes": "Logo image hosted on the channel's own Rana Cable TV domain; public listing shows the same channel identity Channel artwork; source attribution only, rights remain with channel owner Source page: https://pastecode.dev/s/jyvnvyjc"
+  },
+  "IPTV-Playlist.m3u|BestThrillerTV.intl|Best Thriller TV|logos/best-thriller-tv-47df1c4bac665b41849e.png": {
+    "status": "third_party_verified",
+    "source_url": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ewehpt.png",
+    "notes": "YuppTV CDN logo listed beside the identical Best Thriller TV stream UUID Channel artwork; attribution to YuppTV/source listing, trademark rights remain with owner Source page: https://sultanovic.info/forum/12-2347-100"
+  },
+  "IPTV-Playlist.m3u|HorrorTV.intl|Horror TV|logos/horror-tv-42ea26ab858751715c19.png": {
+    "status": "third_party_verified",
+    "source_url": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/horror-tv.png",
+    "notes": "YuppTV CDN logo listed beside the identical Horror TV stream UUID Channel artwork; attribution to YuppTV/source listing, trademark rights remain with owner Source page: https://sultanovic.info/forum/12-2347-100"
+  },
+  "IPTV-Playlist.m3u|KungFuPlus.intl|Kung Fu+|logos/kung-fu-plus-c4d45f88d717a1110487.png": {
+    "status": "third_party_verified",
+    "source_url": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/kung-fu.png",
+    "notes": "YuppTV CDN logo listed beside the identical Kung Fu stream UUID; same UUID is used by this playlist's Kung Fu+ row Channel artwork; attribution to YuppTV/source listing, trademark rights remain with owner Source page: https://sultanovic.info/forum/12-2347-100"
+  },
+  "IPTV-Playlist.m3u|Love2HateTV.intl|Love 2 Hate TV|logos/love-2-hate-tv-bfe1ac5bfc7ccbe86667.png": {
+    "status": "third_party_verified",
+    "source_url": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/vfjgky.png",
+    "notes": "YuppTV CDN logo listed beside the identical Love 2 Hate TV stream UUID Channel artwork; attribution to YuppTV/source listing, trademark rights remain with owner Source page: https://sultanovic.info/forum/12-2347-100"
+  },
+  "IPTV-Playlist.m3u|OuterVisionTV.intl|Outer Vision TV|logos/outer-vision-tv-909d3be19b5b3ea0ffb2.png": {
+    "status": "third_party_verified",
+    "source_url": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/ewwdxf.png",
+    "notes": "YuppTV CDN logo listed beside the identical Outer Vision TV stream UUID Channel artwork; attribution to YuppTV/source listing, trademark rights remain with owner Source page: https://sultanovic.info/forum/12-2347-100"
+  },
+  "IPTV-Playlist.m3u|PersianaVibe.fr@HD|Persiana Vibe|logos/persiana-vibe-7d4357f94b7f5a0aa039.png": {
+    "status": "third_party_verified",
+    "source_url": "https://www.lyngsat.com/logo/tv/pp/persiana-vibe-fr.png",
+    "notes": "Exact Persiana Vibe FR logo; the same playlist record uses the identical raphls.persiana.live stream endpoint Channel artwork; source attribution to LyngSat, rights remain with broadcaster Source page: https://github.com/nsdevaraj/48239b1a55a1df69be38126ed1092e13"
+  },
+  "IPTV-Playlist.m3u|GBAJ400045P5|Popflix|logos/popflix-7fa330020296dc492f12.png": {
+    "status": "third_party_verified",
+    "source_url": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBAJ400045P5_20250107T025757SQUARE.png",
+    "notes": "Samsung TV Plus UK artwork for the exact GBAJ400045P5 channel identity Samsung/channel brand artwork; source attribution only, rights remain with owner Source page: https://i.mjh.nz/SamsungTVPlus/gb.xml"
+  },
+  "IPTV-Playlist.m3u|SciFiWorld.intl|Sci-Fi World|logos/sci-fi-world-58c0f5bba385ba76cb93.png": {
+    "status": "third_party_verified",
+    "source_url": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/oxsgsi.png",
+    "notes": "YuppTV CDN logo listed beside the identical Sci-Fi World stream UUID Channel artwork; attribution to YuppTV/source listing, trademark rights remain with owner Source page: https://sultanovic.info/forum/12-2347-100"
+  },
+  "IPTV-Playlist.m3u|SilentWitness.uk|Silent Witness & New Tricks|logos/silent-witness-and-new-tricks-b365a9c76bdd0203e114.png": {
+    "status": "third_party_verified",
+    "source_url": "https://canvas-lb.tubitv.com/opts/Nbi04He3-VcD9g==/2601f920-7f1b-4a8f-a583-00b77ede189e/CHgQeDoFMS4xLjZAAQ==",
+    "notes": "Exact Tubi channel artwork for live channel 400000064, matching the playlist's Silent Witness and New Tricks identity Tubi/channel artwork; source attribution only, rights remain with owner Source page: https://tubitv.com/live/400000064/silent-witness-and-new-tricks"
+  },
+  "IPTV-Playlist.m3u|SpaceSeries.intl|Space Series|logos/space-series-eb311bf3232075bf87ab.png": {
+    "status": "third_party_verified",
+    "source_url": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/epxndj.png",
+    "notes": "YuppTV CDN logo listed beside the identical Space Series stream UUID Channel artwork; attribution to YuppTV/source listing, trademark rights remain with owner Source page: https://sultanovic.info/forum/12-2347-100"
+  },
+  "IPTV-Playlist.m3u|TensionsTV.intl|Tensions TV|logos/tensions-tv-01b59f0a6efe8b0d2522.png": {
+    "status": "third_party_verified",
+    "source_url": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/tensions-tv.png",
+    "notes": "YuppTV CDN logo listed beside the identical Tensions TV stream UUID Channel artwork; attribution to YuppTV/source listing, trademark rights remain with owner Source page: https://sultanovic.info/forum/12-2347-100"
+  },
+  "IPTV-Playlist.m3u|UnchainedTV.intl|Unchained TV|logos/unchained-tv-f197e989303df8595618.png": {
+    "status": "third_party_verified",
+    "source_url": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/gjwmjv.png",
+    "notes": "YuppTV CDN logo listed beside the identical Unchained TV stream UUID Channel artwork; attribution to YuppTV/source listing, trademark rights remain with owner Source page: https://sultanovic.info/forum/12-2347-100"
+  },
+  "IPTV-Playlist.m3u|UrbanAction.us|Urban Action|logos/urban-action-7b1050a7b66295e47a32.png": {
+    "status": "third_party_verified",
+    "source_url": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/urban-action.png",
+    "notes": "YuppTV CDN logo listed beside the identical Urban Action stream UUID Channel artwork; attribution to YuppTV/source listing, trademark rights remain with owner Source page: https://sultanovic.info/forum/12-2347-100"
+  },
+  "IPTV-Playlist.m3u|custom.vevoschlagerpop|Vevo Schlager Pop|logos/vevo-schlager-pop-45dbee1128e77a20fae1.png": {
+    "status": "third_party_verified",
+    "source_url": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBC21000022L_20250107T024438SQUARE.png",
+    "notes": "Exact Samsung TV Plus Germany artwork for the Vevo Schlager Pop channel Samsung/channel brand artwork; source attribution only, rights remain with owner Source page: https://www.samsung.com/de/tvs/smart-tv/samsung-tv-plus/"
+  },
+  "IPTV-Playlist.m3u|WildWestTV.us|Wild West TV|logos/wild-west-tv-15cb4b83f39765e8658f.png": {
+    "status": "third_party_verified",
+    "source_url": "https://image.xumo.com/v1/channels/channel/99951356/168x168.png?type=color_onBlack",
+    "notes": "Exact Xumo channel icon for Wild West TV (Xumo channel 99951356) Xumo/channel brand artwork; source attribution only, rights remain with owner Source page: https://www.xumo.com/"
+  },
+  "IPTV-Playlist.m3u|Wipeout Xtra Powered by Banijay|Wipeout Xtra Powered by Banijay|logos/wipeout-xtra-powered-by-banijay-efac5b764ded281d91b5.png": {
+    "status": "third_party_verified",
+    "source_url": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD3000001QB_20250107T030832SQUARE.png",
+    "notes": "Samsung TV Plus UK artwork for the exact GBBD3000001QB Wipeout Xtra feed Banijay/Samsung channel artwork; source attribution only, rights remain with owners Source page: https://i.mjh.nz/SamsungTVPlus/gb.xml"
+  },
+  "IPTV-Playlist.m3u|custom.highwaythruhell|Highway Thru Hell|logos/highway-thru-hell-57465669971530cb4d6f.svg": {
+    "status": "third_party_verified",
+    "source_url": "https://cdn.prod.website-files.com/62067d72bbc8c16db7c95ddd/62150b781ed5d6594d599e2a_Weather%20Group%20Logo.svg",
+    "notes": "Broadcaster/station page Logo image served on the broadcaster/station page Source page: https://www.weathergroup.com/shows/highway-thru-hell"
+  },
+  "IPTV-Playlist.m3u|AlWafaTarim.ye|Al Wafa Tarim TV|logos/al-wafa-tarim-tv-1751aa129e150565dedc.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.ibb.co/3yfMjmf/logo-3.png",
+    "notes": "Exact Al Wafa Tarim TV channel profile artwork; broadcaster identity is corroborated by the official Al Wafa Tarim stream site Channel artwork; source attribution only, rights remain with broadcaster Source page: https://iptv-org.pro/channels/id/al-wafa-tarim/"
+  },
+  "IPTV-Playlist.m3u|MuslimNetworkTV.us|Muslim Network TV|logos/muslim-network-tv-f5461dea18e8b5cad104.png": {
+    "status": "third_party_verified",
+    "source_url": "https://www.muslimnetwork.tv/wp-content/uploads/2020/12/MNTV_White_Logo%404x.png",
+    "notes": "Official Muslim Network TV wordmark linked from its official About page Sound Vision Foundation/Muslim Network TV brand artwork; source attribution only, rights remain with owner Source page: https://www.muslimnetwork.tv/about/"
+  },
+  "IPTV-Playlist.m3u|QatarQuranTV.qa|Qatar Quran TV|logos/qatar-quran-tv-abd79078b30c00731308.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://gulf-times.com/gulftimes/uploads/images/2026/02/16/417825.jpg",
+    "notes": "Official Qatar TV Holy Quran channel identity artwork accompanying the Qatar Media Corporation launch announcement Qatar TV/channel artwork; source attribution only, rights remain with Qatar Media Corporation Source page: https://www.gulf-times.com/article/720638/qatar/all-set-for-dedicated-quran-tv-channel"
+  },
+  "IPTV-Playlist.m3u|TheIslamicNetwork.us|The Islamic Network (TIN TV)|logos/the-islamic-network-tin-tv-38993d50c3f58ec7219a.png": {
+    "status": "third_party_verified",
+    "source_url": "https://www.theislamicnetwork.org/data/media/page_691dc254194131.56694355.png",
+    "notes": "Official organization logo shown on The Islamic Network's website The Islamic Network brand artwork; source attribution only, rights remain with owner Source page: https://www.theislamicnetwork.org/"
+  },
+  "IPTV-Playlist.m3u|Chrono.intl|Chrono|logos/chrono-d079ab53dc3aff98e736.png": {
+    "status": "third_party_verified",
+    "source_url": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/imwzux.png",
+    "notes": "YuppTV CDN logo listed beside the identical Chrono stream UUID; the source playlist's channel ID is 49 Channel artwork; attribution to YuppTV/source listing, trademark rights remain with owner Source page: https://sultanovic.info/forum/12-2347-100"
+  },
+  "IPTV-Playlist.m3u|Cornhole TV|Cornhole TV|logos/cornhole-tv-59e160c38f6f7ef93699.png": {
+    "status": "third_party_verified",
+    "source_url": "https://cdn.tvpassport.com/image/station/240x135/v2/s125196_h15_aa.png",
+    "notes": "Exact ACL Cornhole TV station logo from its TV Passport station record ACL channel artwork; source attribution only, rights remain with owner Source page: https://www.tvpassport.com/tv-listings/stations/acl-cornhole-tv/39099"
+  },
+  "IPTV-Playlist.m3u|FrankenPlus.intl|FrankenPlus|logos/frankenplus-8e39397c146908d900b9.svg": {
+    "status": "third_party_verified",
+    "source_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Franken_Plus_Logo_2021.svg",
+    "notes": "Franken Plus 2021 logo; the file page credits TV Mainfranken Verwaltungs GmbH as author Public-domain text/logo under Wikimedia Commons PD-textlogo; trademark rights may still apply Source page: https://commons.wikimedia.org/wiki/File:Franken_Plus_Logo_2021.svg"
+  },
+  "IPTV-Playlist.m3u|Nascar.intl|Nascar|logos/nascar-6df5f912964a80b9ca63.png": {
+    "status": "third_party_verified",
+    "source_url": "https://image.xumo.com/v1/channels/channel/99951413/168x168.png?type=color_onBlack",
+    "notes": "Xumo channel artwork for the NASCAR Channel; the official NASCAR channel record identifies the US/English sports service NASCAR/Xumo brand artwork; source attribution only, rights remain with owner Source page: https://www.xumo.com/"
+  },
+  "IPTV-Playlist.m3u|WinSport.sports|Win+ Sport|logos/win-plus-sport-2572a553db0144fba4e9.svg": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Win_Sports%2B_logo.svg",
+    "notes": "Win Sports+ official-source wordmark, matching the Win+ Sport brand identity Public-domain text logo on Wikimedia Commons; trademark rights may still apply Source page: https://commons.wikimedia.org/wiki/File:Win_Sports%2B_logo.svg"
+  },
+  "International-Playlist.m3u|DanceTVAlgorhythm.ee@SD|DanceTV Algorhythm|logos/dancetv-algorhythm-7d4357f94b7f5a0aa039.png": {
+    "status": "third_party_verified",
+    "source_url": "https://www.lyngsat.com/logo/tv/dd/dance-tv-nl.png",
+    "notes": "Exact DanceTV Algorhythm stream endpoint is paired with this DanceTV brand logo in independent channel listings; used as the channel-family mark, not a generic music icon DanceTV channel-family artwork; source attribution to LyngSat, trademark rights remain with broadcaster Source page: https://www.dancetv.net/tech-house/"
   }
 }
