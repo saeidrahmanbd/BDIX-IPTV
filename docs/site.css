@@ -74,6 +74,9 @@ footer a{color:#a9d5ff}
 .label-global{background:#f0ecff;color:#6246b6}
 .playlist-card h3{font-size:1.35rem;margin:.2rem 0 .25rem;color:#102544}
 .playlist-card .file-name{color:#155eef;font-weight:750;font-size:.9rem;margin:.3rem 0}
+.playlist-card .file-name-copy{display:inline-block;border:0;background:transparent;padding:0;font:inherit;color:#155eef;font-weight:750;font-size:.9rem;margin:.3rem 0;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:4px}
+.playlist-card .file-name-copy:hover{color:#0b3ea8;text-decoration-style:solid}
+.playlist-card .file-name-copy:focus-visible{outline:3px solid #7aa7f7;outline-offset:4px;border-radius:3px}
 .playlist-description{min-height:4.7rem;color:var(--muted);margin:.6rem 0 1.1rem}
 .playlist-actions,.epg-actions{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
 .playlist-open{background:#0d765f;color:white;padding:.65rem .95rem;border-radius:10px}
