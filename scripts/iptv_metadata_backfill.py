@@ -83,6 +83,7 @@ FORCED_LANGUAGE_OVERRIDES = {
     "silentwitness.uk": ("eng",),
     # Exact YuppTV stream UUIDs are explicitly marked ENG in the provider playlist; RiC.today is the official English-learning feed.
     "colourblind.intl": ("eng",),
+    "bestthrillertv.intl": ("eng",),
     "love2hatetv.intl": ("eng",),
     "outervisiontv.intl": ("eng",),
     "scifiworld.intl": ("eng",),
