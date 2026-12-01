@@ -60,7 +60,7 @@ jobs:
     # occupy the recovery queue; actual checks remain serialized and idempotent.
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'failure' }}
     concurrency:
-      group: discovery-schedule-watchdog
+      group: discovery-schedule-watchdog-job-v2
       cancel-in-progress: false
       queue: max
     runs-on: ubuntu-latest
