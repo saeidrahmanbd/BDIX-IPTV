@@ -4,6 +4,8 @@
 
 ## Project Overview
 
+- [Report churn and logo cleanup](REPORT-CHURN-AND-LOGO-CLEANUP-2026-12-01.md) — report write stability and exact-copy logo cleanup record
+
 - **[Multi-Country IPTV Playlist Guide](PLAYLISTS.md)** — main multi-country M3U collection, channel eligibility and player setup
 - **[Search Visibility & SEO Tracking](SEO-TRACKING.md)** — Google Search Console, Bing Webmaster Tools, query groups and review cadence
 - **[Project Overview](PROJECT-README.md)** — repository overview, playlists, maintenance and policies
