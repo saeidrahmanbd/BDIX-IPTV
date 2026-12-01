@@ -1,13 +1,13 @@
 # IPTV-Playlist EPG Priority Audit
 
-Generated: **2026-12-01T01:15:01+00:00**
+Generated: **2026-12-01T01:54:48+00:00**
 
 This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an automatic mapping mechanism. Backup, Review, Test and discovery-queue groups are excluded using the same active-group policy as the main EPG audit.
 
 - Active unique IPTV-Playlist identities: **1230**
 - IDs with a retained source mapping: **594**
-- IDs with current/future source schedules: **538**
-- IDs with published current/future programmes: **519**
+- IDs with current/future source schedules: **537**
+- IDs with published current/future programmes: **517**
 - IDs without a source mapping: **636**
 
 ## Channel-level priorities
@@ -689,8 +689,11 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | NO CURRENT SOURCE SCHEDULE | International | LoL TV | custom.loltv | MAPPED_ENDED | 6609 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml | CHANNEL ONLY |
 | NO CURRENT SOURCE SCHEDULE | International | Love 2 Hate TV | Love2HateTV.intl | MAPPED_ENDED | 6610 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml | CHANNEL ONLY |
 | NO CURRENT SOURCE SCHEDULE | International | MAX TV | custom.max-tv-az-music | MAPPED_NOT_CURRENTLY_FOUND | Max.ca2 | - | CHANNEL ONLY |
+| NO CURRENT SOURCE SCHEDULE | International | Outer Vision TV | OuterVisionTV.intl | MAPPED_ENDED | 6622 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml | CHANNEL ONLY |
+| NO CURRENT SOURCE SCHEDULE | International | Sci-Fi World | SciFiWorld.intl | MAPPED_ENDED | 6599 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml | CHANNEL ONLY |
 | NO CURRENT SOURCE SCHEDULE | International | Space Series | SpaceSeries.intl | MAPPED_ENDED | 6953 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml | CHANNEL ONLY |
 | NO CURRENT SOURCE SCHEDULE | International | Stingray Today's Latin Pop | StingrayTodaysLatinPop.ca | MAPPED_NOT_CURRENTLY_FOUND | USBD3500009Y3 | - | CHANNEL ONLY |
+| NO CURRENT SOURCE SCHEDULE | International | Tensions TV | TensionsTV.intl | MAPPED_ENDED | 6612 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml | CHANNEL ONLY |
 | NO CURRENT SOURCE SCHEDULE | Kids | Zoo Moo | ZooMoo.sg | MAPPED_NOT_CURRENTLY_FOUND | USBC2400019EF \| ZooMoo.us2 | - | CHANNEL ONLY |
 | NO CURRENT SOURCE SCHEDULE | Sports | Chrono | Chrono.intl | MAPPED_ENDED | 6592 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml | CHANNEL ONLY |
 | NO CURRENT SOURCE SCHEDULE | Sports | L'Equipe | custom.lequipe | MAPPED_NOT_CURRENTLY_FOUND | L'Equipe.fr | - | CHANNEL ONLY |
@@ -713,7 +716,6 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | NOT IN PUBLISHED GUIDE | International | Duck Dynasty | DuckDynasty.us@UK | MAPPED | USBC4400002GF | https://i.mjh.nz/SamsungTVPlus/us.xml | CHANNEL ONLY |
 | NOT IN PUBLISHED GUIDE | International | Four in a Bed | FourinaBed.intl | MAPPED | plex.tv.Four.in.a.Bed.plex | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | CHANNEL ONLY |
 | NOT IN PUBLISHED GUIDE | International | Hot Ones | Hot Ones | MAPPED | US2900006IV \| plex.tv.Hot.Ones.plex | https://i.mjh.nz/SamsungTVPlus/us.xml \| https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | CHANNEL ONLY |
-| NOT IN PUBLISHED GUIDE | International | Outer Vision TV | OuterVisionTV.intl | MAPPED | 6622 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml | CHANNEL ONLY |
 | NOT IN PUBLISHED GUIDE | International | Stingray Classic Rock | StingrayClassicRock.ca@SD | MAPPED | Stingray.Classic.Rock.ca2 | https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz | CHANNEL ONLY |
 | NOT IN PUBLISHED GUIDE | International | Stingray DJAZZ | StingrayDJAZZ.ca@SD | MAPPED | StingrayDJazz.ca \| plex.tv.Stingray.DJAZZ.plex | https://iptv-epg.org/files/epg-ca.xml.gz \| https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | CHANNEL ONLY |
 | NOT IN PUBLISHED GUIDE | International | Stingray Easy Listening | StingrayEasyListening.ca@SD | MAPPED | StingrayEasyListening.ca \| Stingray.Easy.Listening.ca2 | https://iptv-epg.org/files/epg-ca.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz | CHANNEL ONLY |
@@ -764,7 +766,7 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | PUBLISHED | Documentary & Wildlife | Witness to Justice | WitnessToJustice.us | MAPPED | US700010XK | https://i.mjh.nz/SamsungTVPlus/us.xml | YES |
 | PUBLISHED | Documentary & Wildlife | Wonder | Wonder.us | MAPPED | plex.tv.Wonder.plex \| Wonder.us | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz \| https://iptv-epg.org/files/epg-us.xml.gz | YES |
 | PUBLISHED | Documentary & Wildlife | World War TV | WorldWarTV.us | MAPPED | WorldWarTV.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
-| PUBLISHED | Indian Bangla | Aakaash Aath | AakaashAath.in@SD | MAPPED | AakaashAath.in@SD | iptv-org/epg (targeted build-time guide) | YES |
+| PUBLISHED | Indian Bangla | Aakaash Aath | AakaashAath.in@SD | MAPPED_NOT_CURRENTLY_FOUND | AakaashAath.in \| ts129 | - | YES |
 | PUBLISHED | Indian Bangla | Amar Bangla Digital | AmarBanglaDigital.in | MAPPED | jtv1962 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
 | PUBLISHED | Indian Bangla | BHI Channel | BHI.Channel.in | MAPPED | BHI.Channel.in \| jtv2914 | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz \| https://epg.lat/files/in.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN1.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
 | PUBLISHED | Indian Bangla | Colors Bangla | ColorsBangla.in@HD | MAPPED | Colors.Bangla.SD.in \| COLORS.BANGLA.in \| 577300 \| 577398 \| 157577 \| 158145 \| LIVETV_LIVETVCHANNEL_COLORS_BANGLA \| LIVETV_LIVETVCHANNEL_COLORS_BANGLA_HD \| Colors.Bangla.in | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz \| https://epg.lat/files/in.xml.gz \| https://www.free-epg.de/api/epg/in.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml \| https://m3u-edit.com/epg-source.php?file=IN1.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
@@ -831,7 +833,7 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | PUBLISHED | Indian Entertainment | DD Tamil | DDTamil.in@SD | MAPPED | DD.TAMIL.in \| DDTamil.in \| 142797 \| 209540 \| LIVETV_LIVETVCHANNEL_DD_TAMIL \| jtv726 | https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz \| https://iptv-epg.org/files/epg-in.xml.gz \| https://www.free-epg.de/api/epg/in.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml \| https://m3u-edit.com/epg-source.php?file=IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
 | PUBLISHED | Indian Entertainment | DD Urdu | DDUrdu.in@SD | MAPPED | DD.urdu.in \| DD.URDU.in \| 576948 \| 142808 \| LIVETV_LIVETVCHANNEL_DD_URDU \| jtv712 | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz \| https://epg.lat/files/in.xml.gz \| https://www.free-epg.de/api/epg/in.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml \| https://m3u-edit.com/epg-source.php?file=IN1.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
 | PUBLISHED | Indian Entertainment | DD Uttar Pradesh | DDUttarPradesh.in@SD | MAPPED | DD.Uttar.Pradesh.in \| LIVETV_LIVETVCHANNEL_DD_UP \| jtv540 | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz \| https://epg.lat/files/in.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN1.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
-| PUBLISHED | Indian Entertainment | DD Uttarakhand | DDUttarakhand.in@SD | MAPPED_NOT_CURRENTLY_FOUND | DDUttarakhand.in \| ts1213 | - | YES |
+| PUBLISHED | Indian Entertainment | DD Uttarakhand | DDUttarakhand.in@SD | MAPPED | DDUttarakhand.in@SD | iptv-org/epg (targeted build-time guide) | YES |
 | PUBLISHED | Indian Entertainment | DD Yadagiri | DDYadagiri.in@SD | MAPPED | DD.YADAGIRI.in \| 577422 \| 142810 \| LIVETV_LIVETVCHANNEL_DD_YADAGIRI \| jtv1516 | https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz \| https://www.free-epg.de/api/epg/in.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml \| https://m3u-edit.com/epg-source.php?file=IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
 | PUBLISHED | Indian Entertainment | Desi Channel | DesiChannel.in | MAPPED | Desi.Channel.in \| DesiChannel.in \| jtv906 | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz \| https://epg.lat/files/in.xml.gz \| https://www.open-epg.com/files/india.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN1.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
 | PUBLISHED | Indian Entertainment | E24 | E24.in | MAPPED | E.24.in \| E24.in \| LIVETV_LIVETVCHANNEL_E24 | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz \| https://epg.lat/files/in.xml.gz \| https://www.open-epg.com/files/india.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN1.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml | YES |
@@ -944,7 +946,7 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | PUBLISHED | Indian Movies | The Movie Club | TheMovieClub.in@HD | MAPPED | IN38000072R | https://i.mjh.nz/SamsungTVPlus/in.xml | YES |
 | PUBLISHED | Indian Movies | The Movie Club +2 | TheMovieClub.in@Plus2 | MAPPED | IN40000100Y | https://i.mjh.nz/SamsungTVPlus/in.xml | YES |
 | PUBLISHED | Indian Movies | Zee Action | ZeeAction.in | MAPPED | ZEE.ACTION.in \| 577172 \| jtv488 \| 0-9-zeeaction | https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz \| https://www.free-epg.de/api/epg/in.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/zee5.xml | YES |
-| PUBLISHED | Indian Movies | Zee Cinema | ZeeCinema.in@HD | MAPPED | ZEE.CINEMA.in \| 159104 \| LIVETV_LIVETVCHANNEL_ZEE_CINEMA \| jtv165 \| jtv484 \| 0-9-zeecinema | https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml \| https://m3u-edit.com/epg-source.php?file=IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/zee5.xml | YES |
+| PUBLISHED | Indian Movies | Zee Cinema | ZeeCinema.in@HD | MAPPED | 159104 \| LIVETV_LIVETVCHANNEL_ZEE_CINEMA \| jtv165 \| jtv484 \| 0-9-zeecinema | https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml \| https://m3u-edit.com/epg-source.php?file=IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/zee5.xml | YES |
 | PUBLISHED | Indian Music | 7S Music | 7SMusic.in@SD | MAPPED | LIVETV_LIVETVCHANNEL_7S_MUSIC \| jtv1664 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
 | PUBLISHED | Indian Music | 9X Jalwa | 9XJalwa.in | MAPPED | 9X.Jalwa.in \| 407811 \| 9XJalwa.in \| INBC2800013L6 \| LIVETV_LIVETVCHANNEL_9X_JALWA \| jtv440 | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz \| https://epg.lat/files/in.xml.gz \| https://www.free-epg.de/api/epg/in.xml.gz \| https://www.open-epg.com/files/india.xml.gz \| https://i.mjh.nz/SamsungTVPlus/in.xml \| https://m3u-edit.com/epg-source.php?file=IN1.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
 | PUBLISHED | Indian Music | 9X Jhakaas | 9XJhakaas.in@SD | MAPPED | 9x.Jhakaas.in \| 9X.JHAKAAS.in \| 577086 \| INBC28000144H \| 90012 \| jtv441 | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz \| https://epg.lat/files/in.xml.gz \| https://www.free-epg.de/api/epg/in.xml.gz \| https://i.mjh.nz/SamsungTVPlus/in.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml \| https://m3u-edit.com/epg-source.php?file=IN1.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
@@ -1073,16 +1075,14 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | PUBLISHED | International | Rakuten TV Viki | RakutenTVVikiEurope.intl | MAPPED | plex.tv.Rakuten.Viki.plex | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | YES |
 | PUBLISHED | International | Retro Music TV | RetroMusicTV.cz | MAPPED | RETROMUSICTV.cz \| Retro.Music.cz | https://iptv-epg.org/files/epg-cz.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz | YES |
 | PUBLISHED | International | Rock TV | RockTV.ro@SD | MAPPED | RockTV.ro \| Rock.TV.ro | https://iptv-epg.org/files/epg-ro.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz | YES |
-| PUBLISHED | International | Sci-Fi World | SciFiWorld.intl | MAPPED | 6599 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml | YES |
 | PUBLISHED | International | Silent Witness & New Tricks | SilentWitness.uk | MAPPED | plex.tv.Silent.Witness-New.Tricks.plex | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | YES |
 | PUBLISHED | International | Stingray Euro Hits | StingrayEuroHits.us | MAPPED | US4700002UF \| StingrayEuroHits.us | https://i.mjh.nz/SamsungTVPlus/us.xml \| https://iptv-epg.org/files/epg-us.xml.gz | YES |
 | PUBLISHED | International | TeleHit | TeleHit.mx@SD | MAPPED_NOT_CURRENTLY_FOUND | Telehit.mx | - | YES |
 | PUBLISHED | International | Teleritmo | Teleritmo.us | MAPPED_NOT_CURRENTLY_FOUND | TeleRitmo.us | - | YES |
-| PUBLISHED | International | Tensions TV | TensionsTV.intl | MAPPED | 6612 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml | YES |
 | PUBLISHED | International | Trace Latina | TraceLatina.us | MAPPED | plex.tv.TRACE.Latina.plex | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | YES |
 | PUBLISHED | International | Trace Urban | TraceUrban.fr@HD | MAPPED | TraceUrban.fr \| Trace.Urban.fr \| plex.tv.TRACE.Urban.plex | https://iptv-epg.org/files/epg-fr.xml.gz \| https://m3u-edit.com/epg-source.php?file=FR1.xml.gz \| https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz | YES |
 | PUBLISHED | International | TRT Müzik | TRTMuzik.tr | MAPPED | TRTMüzik.tr \| TRT.MÜZİK.tr | https://iptv-epg.org/files/epg-tr.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz | YES |
-| PUBLISHED | International | TV Johaniter | Ani.ru@SD | MAPPED_NOT_CURRENTLY_FOUND | Ani.ru | - | YES |
+| PUBLISHED | International | TV Johaniter | Ani.ru@SD | MAPPED | Ani.ru@SD | iptv-org/epg (targeted build-time guide) | YES |
 | PUBLISHED | International | Vevo Latino | VevoLatino.us@SD | MAPPED | USBC3600015GF \| Vevo.Latino.us2 | https://i.mjh.nz/SamsungTVPlus/us.xml \| https://m3u-edit.com/epg-source.php?file=US2.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz | YES |
 | PUBLISHED | International | Vevo Pop | VevoPop.us | MAPPED | USBC3600008WY \| Vevo.Pop.us2 | https://i.mjh.nz/SamsungTVPlus/us.xml \| https://m3u-edit.com/epg-source.php?file=US2.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz | YES |
 | PUBLISHED | International | Wild West TV | WildWestTV.us | MAPPED | US4500003B0 \| plex.tv.Wild.West.TV.plex \| WildWestTV.us | https://i.mjh.nz/SamsungTVPlus/us.xml \| https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz \| https://iptv-epg.org/files/epg-us.xml.gz | YES |
@@ -1182,7 +1182,7 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | PUBLISHED | Sports | Max Sport 3 | custom.maxsport3 | MAPPED | MAX.Sport.3.bg | https://m3u-edit.com/epg-source.php?file=BG1.xml.gz | YES |
 | PUBLISHED | Sports | Max Sport 4 | custom.maxsport4 | MAPPED | MAX.Sport.4.bg | https://m3u-edit.com/epg-source.php?file=BG1.xml.gz | YES |
 | PUBLISHED | Sports | Milan TV | MilanTV.it@SD | MAPPED | Milan.TV.it | https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz | YES |
-| PUBLISHED | Sports | MMA TV com 格斗 | MMATVcom.ru@SD | MAPPED_NOT_CURRENTLY_FOUND | MMA‑TVcom.ru | - | YES |
+| PUBLISHED | Sports | MMA TV com 格斗 | MMATVcom.ru@SD | MAPPED | MMATVcom.ru@SD | iptv-org/epg (targeted build-time guide) | YES |
 | PUBLISHED | Sports | More Than Sports TV | MORE THEN SPORTS TV | MAPPED | MoreThanSportsTV.de \| More.than.Sports.TV.de | https://iptv-epg.org/files/epg-de.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz | YES |
 | PUBLISHED | Sports | Motorvision | Motorvision.de@SD | MAPPED | plex.tv.Motorvision.TV.plex | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | YES |
 | PUBLISHED | Sports | MSG SportsZone | msg.sportszone.com | MAPPED | USBD300021B8 \| plex.tv.MSG.SportsZone.plex \| MSG.SportsZone.us2 | https://i.mjh.nz/SamsungTVPlus/us.xml \| https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz \| https://m3u-edit.com/epg-source.php?file=US2.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz | YES |
@@ -1257,4 +1257,4 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 ## Source Playlist Fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **4ab2ad60269c64962a0501d05f7ae2f68859d2d7b0c34a2758329cf47fb3ce45**
-- International-Playlist.m3u SHA-256: **f6cdf515594496043b687a6310ac6ea08a4a56d0b7226d5ed97aac9bca74bb54**
+- International-Playlist.m3u SHA-256: **ca8284fcecd8a38726922692f3bac8887fb09986bc1341127174047e9dac33b7**
