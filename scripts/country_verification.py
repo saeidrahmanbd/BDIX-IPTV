@@ -130,7 +130,7 @@ def build_reference(rows) -> Reference:
 
 def verify_country(a: dict[str, str], name: str, reference: Reference | None = None,
                    feed_country: str | None = None) -> Verdict:
-    """Verify a candidate is Bangladeshi/Indian/Pakistani.  ``feed_country`` is 'BD'/'IN'/None."""
+    """Verify a candidate is Bangladeshi/Indian/Pakistani. ``feed_country`` is 'BD'/'IN'/'PK'/None."""
     reference = reference or Reference()
     feed = (feed_country or "").upper() or None
     declared = a.get("tvg-country", "").strip().upper()
