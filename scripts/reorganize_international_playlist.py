@@ -249,12 +249,6 @@ def classify(a, name, group, country, promote_backup=False):
     key = channel_key(name)
     joined = f"{name} {a.get('tvg-id', '')} {a.get('channel-id', '')}"
 
-    # NDTV Good Times is a lifestyle channel, not an NDTV news service.
-    # Its inherited "News" group and the broad NDTV regex are both misleading.
-    channel_identity = (a.get("tvg-id") or a.get("channel-id") or "").strip().casefold()
-    if country == "IN" and key == "ndtvgoodtimes" and channel_identity in MANUAL_LIFESTYLE_GROUP:
-        return MANUAL_LIFESTYLE_GROUP[channel_identity], None, None
-
     # Adult is a protected curated category. Clearly identified Adult orphans
     # are recovered only in the explicit orphan-promotion pass.
     ident = (a.get("tvg-id") or a.get("channel-id") or "").strip().casefold()
@@ -282,6 +276,22 @@ def classify(a, name, group, country, promote_backup=False):
         return None, None, "non-real/test channel"
     if discovery.BAD_NAME_RE.search(name):
         return None, None, "test/VOD/non-TV name"
+
+    # Discovery queues remain manual, but candidates must still satisfy the
+    # worldwide Movies/Music-only eligibility policy.
+    if group_key in QUEUE_GROUPS:
+        queue_group = "New Backups" if group_key in {"new backup", "new backups"} else "New Channels"
+        policy_attrs = dict(a)
+        policy_attrs["group-title"] = queue_group
+        target, reason, verified_country = discovery.discovery_eligibility(policy_attrs, name)
+        if target is None or reason or verified_country != country:
+            return "Review", None, None
+        kind = infer_kind(name, group, a)
+        if not kind:
+            return "Review", None, None
+        if local_logo_path(a.get("tvg-logo", "")) is None:
+            return "Review", kind, None
+        return queue_group, kind, None
 
     # Preserve existing alternate streams and keep the legacy queue quarantined.
     if group_key == "not playing":
@@ -349,7 +359,7 @@ def set_extinf(block, name, group, country, content_kind, keep_logo, is_queue=Fa
     original_content = attrs(block[0]).get("tvg-content", "").strip()
     if group in {"Review", "Adult"} and original_content:
         fields.append(f'tvg-content="{original_content}"')
-    # Pakistan is not genre-restricted; retain a content tag only when one is known.
+    # Retain a content tag only when its Movie/Music genre is known.
     elif content_kind and (is_queue or group == "Pakistani" or group not in FIXED + TAIL):
         tag = "Movies" if content_kind == "movie" else "Music"
         fields.append(f'tvg-content="{tag}"')
