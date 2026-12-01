@@ -115,6 +115,7 @@ DIRECT_PAGE_HINTS = {
     "SportOutdoor tv": ("https://www.sportoutdoor.tv/chi_siamo", False),
     "MVMT Culture": ("https://thegrapplingnetwork.com/", False),
     "Rana Cable TV": ("http://ranacabletv.alwaysdata.net/", False),
+    "Racing Victoria": ("https://www.racingvictoria.com.au/about-us/who-we-are", False),
     "Tennis TV Classics": ("https://www.tennistv.com/", False),
     "FX2": ("https://shernik.com/live/fx2/", True),
     "EN | FX2": ("https://shernik.com/live/fx2/", True),
