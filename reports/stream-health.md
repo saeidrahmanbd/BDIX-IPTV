@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-12-01T07:33:58+00:00**
+Generated: **2026-12-01T07:38:40+00:00**
 Stream URL inventory SHA-256: **038890cf83e3aee58a6c2b34ab5c7993b677b79c7655f32416ba4574410cda7f**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **1743**
-- Reachable: **1653**
-- Failed this check: **90**
+- Reachable: **1655**
+- Failed this check: **88**
 - Persistent failures (3+ consecutive): **5**
-- Intermittent failures: **86**
+- Intermittent failures: **84**
 - Primary tested: **1153**
 - Backup tested: **495**
 - Review-queue entries tested: **95**
@@ -23,8 +23,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Only HTTP 404 and 410 count as definitive failures; all other HTTP statuses and network/authentication errors are inconclusive.
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
-- HTTP 404/410 (definitive): **28**
-- Inconclusive HTTP/network failure: **62**
+- HTTP 404/410 (definitive): **27**
+- Inconclusive HTTP/network failure: **61**
 
 ## Persistent Failures
 
@@ -53,8 +53,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **ZB Cinema** — Indian Bangla — streak 0 days — HTTP 404
 - **Asianet Middle East** — Indian Entertainment — streak 0 days — HTTP 403
 - **Kairali Arabia** — Indian Entertainment — streak 0 days — HTTP 403
-- **Periyar Vision** — Indian Entertainment — streak 0 days — HTTP 503
-- **Powran Media** — Indian Entertainment — streak 0 days — HTTP 503
 - **Siri Kannada** — Indian Entertainment — streak 0 days — HTTP 403
 - **Sun Surya** — Indian Entertainment — streak 0 days — HTTP 403
 - **Goldmines 2** — Indian Movies — streak 0 days — HTTP 403
@@ -84,7 +82,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Colors Bangla Cinema** — Review — streak 0 days — HTTP 403
 - **Cozi TV** — Review — streak 1 days — HTTP 404
 - **DBC News** — Review — streak 0 days — Network
-- **Dangal** — Review — streak 0 days — HTTP 404
 - **Dhinchaak** — Review — streak 0 days — HTTP 404
 - **Duronto TV** — Review — streak 5 days — HTTP 404
 - **Ekhon TV** — Review — streak 0 days — TLS
@@ -94,7 +91,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Filmax** — Review — streak 0 days — HTTP 403
 - **Filmazia** — Review — streak 0 days — Timeout
 - **Gazi TV** — Review — streak 0 days — Network
-- **Goldmines Movies** — Review — streak 0 days — HTTP 404
 - **Hindi Hits** — Review — streak 2 days — HTTP 404
 - **Islamic TV** — Review — streak 1 days — HTTP 404
 - **Islamic TV** — Review — streak 1 days — HTTP 404
@@ -109,7 +105,9 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Play Entertainment** — Review — streak 0 days — Timeout
 - **RTV** — Review — streak 0 days — Timeout
 - **Rupashi Bangla TV** — Review — streak 1 days — HTTP 404
+- **SA TV** — Review — streak 1 days — HTTP 500
 - **SAB TV** — Review — streak 0 days — Timeout
+- **Sangeet Bangla** — Review — streak 0 days — HTTP 404
 - **Shemaroo Filmi Gaane** — Review — streak 0 days — HTTP 403
 - **Silver Screen** — Review — streak 0 days — Timeout
 - **Sooriyan TV** — Review — streak 0 days — TLS
