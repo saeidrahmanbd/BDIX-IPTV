@@ -1,128 +1,9 @@
 {
   "schema_version": 1,
-  "policy": "Planning only. No assets are deleted or moved. A candidate requires a same-named root-level exact-byte copy and no basename/path mention in scanned runtime text. Dynamic references may still exist.",
+  "policy": "Conservative cleanup audit. Only same-named exact-byte copies in logos/unused/ were removed when the canonical root-level copy was retained and neither maintained playlist referenced the removed path. Unique, non-identical, registry-referenced, or uncertain assets remain protected.",
   "exact_duplicate_groups": 762,
   "exact_duplicate_files": 1438,
   "low_risk_review_candidates": [
-    {
-      "candidate": "logos/unused/kawanua-tv-720p-c2ddafde8d.png",
-      "retain": "logos/kawanua-tv-720p-c2ddafde8d.png",
-      "sha256": "8b5d5c415dadc8783f794d4c2799ef70c5331a5e158eb6130174ea9962161cbe",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/persiana-kore.png",
-      "retain": "logos/persiana-kore.png",
-      "sha256": "8b62fae6b399e0a25fb8863196e24560c219e255322311a50da3ae294e90dd49",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/red-carpet-tv-international.png",
-      "retain": "logos/red-carpet-tv-international.png",
-      "sha256": "96e37328dabb5723ede091bb0cb003720bdc66c2816417254b3622ca2ae76562",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/fx-1-movies.png",
-      "retain": "logos/fx-1-movies.png",
-      "sha256": "98bda3d96665778f490c9fdb4d45418fecc628d9c528430ba5c6db0130031085",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/pitaara-720p-b8ea7f3162.png",
-      "retain": "logos/pitaara-720p-b8ea7f3162.png",
-      "sha256": "9a9966ca2d08881e0fd6a134bb4a9194115e9337073881c287cdb8cb0411b935",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/amc-latin-america-1080p-95485d9836.png",
-      "retain": "logos/amc-latin-america-1080p-95485d9836.png",
-      "sha256": "ac1868f03c710541ecb621733e10d7f89055633a7d72a6b7810861417dce282a",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/adrenalina-pura-tv-720p-85f6a8f4d8.png",
-      "retain": "logos/adrenalina-pura-tv-720p-85f6a8f4d8.png",
-      "sha256": "ac1894ce96fe46b19f202e4c6697e5d7e2238a5215847a0bc9ad8a41ebf46dfe",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/hbo-hits-1080p-27da015c1f.png",
-      "retain": "logos/hbo-hits-1080p-27da015c1f.png",
-      "sha256": "ac9f7338ded899cec1d72e605425dc03ea19b74bb7324a223577719ffcd9c689",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/code-fashion-tv-1080p-eba84a3007.png",
-      "retain": "logos/code-fashion-tv-1080p-eba84a3007.png",
-      "sha256": "aeee86f2e170d4acc4f30d02d0ad25cf88e0bc0f5a87fb8dadba0d1bc8f04ef3",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/artflix-movie-classics-720p-1888c5698d.png",
-      "retain": "logos/artflix-movie-classics-720p-1888c5698d.png",
-      "sha256": "b951fa934f607173bf16c67bd65922fba591ba520f8ea468e2cc959a34f96e4d",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/paramount-network-409048c42b.png",
-      "retain": "logos/paramount-network-409048c42b.png",
-      "sha256": "bab9b8924a4c18918849ac707eaa72a2f9993a152bb753bd83f7d23cefcec059",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/albania-music.png",
-      "retain": "logos/albania-music.png",
-      "sha256": "d6e1b250226341b06ab4041bca9f6c0cfae2ae6c8f7884c424fee2a103dd501f",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/baraza-tv-relaxing-1080p-c1e9954245.png",
-      "retain": "logos/baraza-tv-relaxing-1080p-c1e9954245.png",
-      "sha256": "d8ac22d97989785ecc532d21aca266a03eb178eb2eeec16df7acab2373c77ecc",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/now-rock.png",
-      "retain": "logos/now-rock.png",
-      "sha256": "d9940ae439619bcf66f2e6b9a617657cf3bfcbc8b4159d9ae5fcd366d0986076",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/discovery-channel-82927394a8.png",
-      "retain": "logos/discovery-channel-82927394a8.png",
-      "sha256": "df6c76ba9c2ddd4316c62bec4c6ccf83eed98f85ab8502c126a5cc85ae557426",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/nostv-bonaire-2-b330cf944d.png",
-      "retain": "logos/nostv-bonaire-2-b330cf944d.png",
-      "sha256": "e16e459c45261baac4cffc70f2b4be1630711a36ae49e30c2099d986b16a51cd",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/now-80s-1080p-90e990d562.png",
-      "retain": "logos/now-80s-1080p-90e990d562.png",
-      "sha256": "e3740f116bd76127137df5b75abd5dcedd8f5b47afb0f23cb30da348476c1283",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
     {
       "candidate": "logos/unused/speed-sports-1.png",
       "retain": "logos/speed-sports-1.png",
@@ -1906,6 +1787,187 @@
       ]
     }
   ],
-  "deletion_performed": false,
-  "quarantine_performed": false
+  "deletion_performed": true,
+  "quarantine_performed": false,
+  "audit_snapshot_before_cleanup": {
+    "exact_duplicate_groups": 762,
+    "exact_duplicate_files": 1438
+  },
+  "deleted_duplicate_paths": [
+    {
+      "path": "logos/unused/247-box-tv-35f4cc5ed3.png",
+      "retained_canonical_path": "logos/247-box-tv-35f4cc5ed3.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/50-cent-action-720p-2a1be4355a.png",
+      "retained_canonical_path": "logos/50-cent-action-720p-2a1be4355a.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/adrenalina-pura-tv-720p-85f6a8f4d8.png",
+      "retained_canonical_path": "logos/adrenalina-pura-tv-720p-85f6a8f4d8.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/albania-music.png",
+      "retained_canonical_path": "logos/albania-music.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/amc-latin-america-1080p-95485d9836.png",
+      "retained_canonical_path": "logos/amc-latin-america-1080p-95485d9836.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/artflix-movie-classics-720p-1888c5698d.png",
+      "retained_canonical_path": "logos/artflix-movie-classics-720p-1888c5698d.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/axn-movies-720p-8e8860221a.png",
+      "retained_canonical_path": "logos/axn-movies-720p-8e8860221a.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/baraza-tv-relaxing-1080p-c1e9954245.png",
+      "retained_canonical_path": "logos/baraza-tv-relaxing-1080p-c1e9954245.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/best-action-tv-3ed202dc.png",
+      "retained_canonical_path": "logos/best-action-tv-3ed202dc.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/code-fashion-tv-1080p-eba84a3007.png",
+      "retained_canonical_path": "logos/code-fashion-tv-1080p-eba84a3007.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/discovery-channel-82927394a8.png",
+      "retained_canonical_path": "logos/discovery-channel-82927394a8.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/fashiontv-paris-l-original-1080p-ccf00a0d8f.png",
+      "retained_canonical_path": "logos/fashiontv-paris-l-original-1080p-ccf00a0d8f.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/fashiontv-secrets-1080p-e90e2c8d5b.png",
+      "retained_canonical_path": "logos/fashiontv-secrets-1080p-e90e2c8d5b.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/filmrise-forensic-files-720p-56ce9d346d.png",
+      "retained_canonical_path": "logos/filmrise-forensic-files-720p-56ce9d346d.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/fx-1-movies.png",
+      "retained_canonical_path": "logos/fx-1-movies.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/golf-network.png",
+      "retained_canonical_path": "logos/golf-network.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/hbo-hits-1080p-27da015c1f.png",
+      "retained_canonical_path": "logos/hbo-hits-1080p-27da015c1f.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/kawanua-tv-720p-c2ddafde8d.png",
+      "retained_canonical_path": "logos/kawanua-tv-720p-c2ddafde8d.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/kral-pop-tv-720p-bd49bfe47b.png",
+      "retained_canonical_path": "logos/kral-pop-tv-720p-bd49bfe47b.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/mnx.png",
+      "retained_canonical_path": "logos/mnx.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/moviedome-720p-96c8b044c7.png",
+      "retained_canonical_path": "logos/moviedome-720p-96c8b044c7.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/movies-480p-741fd393f0.png",
+      "retained_canonical_path": "logos/movies-480p-741fd393f0.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/mtv-live-1080p-40e9c3993c.png",
+      "retained_canonical_path": "logos/mtv-live-1080p-40e9c3993c.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/mtv-spankin-new-1080p-f62e001de6.png",
+      "retained_canonical_path": "logos/mtv-spankin-new-1080p-f62e001de6.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/nostv-bonaire-2-b330cf944d.png",
+      "retained_canonical_path": "logos/nostv-bonaire-2-b330cf944d.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/now-80s-1080p-90e990d562.png",
+      "retained_canonical_path": "logos/now-80s-1080p-90e990d562.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/now-rock.png",
+      "retained_canonical_path": "logos/now-rock.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/paramount-network-409048c42b.png",
+      "retained_canonical_path": "logos/paramount-network-409048c42b.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/persiana-kore.png",
+      "retained_canonical_path": "logos/persiana-kore.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/pitaara-720p-b8ea7f3162.png",
+      "retained_canonical_path": "logos/pitaara-720p-b8ea7f3162.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/red-carpet-tv-international.png",
+      "retained_canonical_path": "logos/red-carpet-tv-international.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/sony-movies-latin-america-576p-bf6439568c.png",
+      "retained_canonical_path": "logos/sony-movies-latin-america-576p-bf6439568c.png",
+      "identical_git_blob": true
+    },
+    {
+      "path": "logos/unused/xite-hits.png",
+      "retained_canonical_path": "logos/xite-hits.png",
+      "identical_git_blob": true
+    }
+  ],
+  "deleted_duplicate_path_count": 33,
+  "deleted_paths_verified_identical_canonical_count": 33,
+  "playlist_reference_check": {
+    "playlists": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u"
+    ],
+    "removed_path_references_found": 0
+  },
+  "post_cleanup_duplicate_group_recount": "Not recomputed; do not infer counts by subtracting deleted paths because duplicate groups may contain multiple redundant paths."
 }
