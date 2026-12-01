@@ -219,6 +219,10 @@ FORCED_LANGUAGE_OVERRIDES = {
     # and the US Metaleitor TV feed as Spanish; keyed to their exact feed IDs.
     "weatherspy.in@sd": ("hin",),
     "metaleitortv.us@sd": ("spa",),
+    # YuppTV and ACT Fibernet list Best Action TV as an English-language channel.
+    "bestactiontv.intl": ("eng",),
+    # Official FCPS channel is primarily English-language elementary instruction.
+    "redapple21.us@sd": ("eng",),
 }
 FORCED_COUNTRY_OVERRIDES = {
     # Exact channel origin/market identities verified from broadcaster or platform records.
