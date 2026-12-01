@@ -970,6 +970,8 @@ http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8
 https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
 #EXTINF:-1 tvg-id="CapeTownTV.za@SD" tvg-name="Cape Town TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cape-town-tv-b9da3068f747a993b99e.png" tvg-chno="976" channel-id="CapeTownTV.za@SD" tvg-country="ZA" tvg-language="eng" group-title="International",Cape Town TV
 https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Channel16.il" tvg-name="Channel 16" channel-id="Channel16.il" tvg-country="IL" tvg-language="heb" group-title="International" tvg-chno="16",Channel 16
+https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
 #EXTINF:-1 tvg-id="Channel5.sg@SD" tvg-name="Channel 5 (Singapore)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-5-singapore-1422175e52b727166395.png" tvg-chno="977" channel-id="Channel5.sg@SD" tvg-country="SG" tvg-language="eng" group-title="International",Channel 5 (Singapore)
 https://cdn.qd.je/163189/ch5
 #EXTINF:-1 tvg-id="custom.cinecanal" tvg-name="Cine Canal" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinecanal-1080p.png" tvg-chno="312" channel-id="custom.cinecanal" tvg-language="spa" tvg-country="AR" group-title="International",Cine Canal
@@ -1096,7 +1098,7 @@ https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/a
 https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="GrjngoWesternMovies.de" tvg-name="Grjngo Western Movies" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/grjngo-western-movies-25eda1bffe.png" tvg-chno="1014" channel-id="GrjngoWesternMovies.de" tvg-country="DE" tvg-language="eng;deu" group-title="International",Grjngo Western Movies
 https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="GROOVE" tvg-name="GROOVE" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/groove.png" tvg-chno="1015" channel-id="GROOVE" tvg-language="und" group-title="International",GROOVE
+#EXTINF:-1 tvg-id="GroovyTV.gr@SD" tvg-name="Groovy TV" tvg-chno="1015" channel-id="GroovyTV.gr@SD" tvg-country="GR" tvg-language="ell" group-title="International",Groovy TV
 http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8
 #EXTINF:-1 tvg-id="HallmarkMoviesMore.us@SD" tvg-name="Hallmark Movies & More" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hallmark-movies-more.png" tvg-chno="829" channel-id="HallmarkMoviesMore.us@SD" tvg-country="US" tvg-language="eng" group-title="International",Hallmark Movies & More
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
@@ -1510,7 +1512,7 @@ https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 https://amg00585-amg00585c13-sportstribal-emea-5522.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-escapetv-sportstribalemea/playlist.m3u8
 #EXTINF:-1 tvg-id="Getfactual.us" tvg-name="Get Factual" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/get-factual.png" tvg-chno="506" channel-id="Getfactual.us" tvg-country="US" tvg-language="eng" group-title="Documentary & Wildlife",Get Factual
 https://d1nhni5l2n8hjt.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rzh07me7cf8x7/gf.m3u8
-#EXTINF:-1 tvg-id="custom.highwaythruhell" tvg-name="Highway Thru Hell" tvg-chno="1120" channel-id="custom.highwaythruhell" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/highway-thru-hell-57465669971530cb4d6f.png" group-title="Documentary & Wildlife",Highway Thru Hell
+#EXTINF:-1 tvg-id="custom.highwaythruhell" tvg-name="Highway Thru Hell" tvg-chno="1120" channel-id="custom.highwaythruhell" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/highway-thru-hell-57465669971530cb4d6f.png" tvg-country="CA" group-title="Documentary & Wildlife",Highway Thru Hell
 https://amg00627-amg00627c15-rakuten-uk-4803.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.historywarfarenow" tvg-name="History & Warfare Now" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/history-warfare-now.png" tvg-chno="507" channel-id="custom.historywarfarenow" tvg-country="US" tvg-language="eng" group-title="Documentary & Wildlife",History & Warfare Now
 https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8
@@ -1746,7 +1748,7 @@ https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8
 https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
 #EXTINF:-1 tvg-id="custom.quran" tvg-name="Quran" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/quran.png" tvg-chno="714" channel-id="custom.quran" tvg-country="SA" tvg-language="ara" group-title="Religious",Quran
 https://vodzong.mjunoon.tv:8087/streamtest/SaudiQuran-142/playlist.m3u8
-#EXTINF:-1 tvg-id="custom.quranradiotvsmc" tvg-name="Quran Radio TV SMC" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/quran-radio-tv-smc-5a89eb563b0115e7405d.png" tvg-chno="715" channel-id="custom.quranradiotvsmc" tvg-language="und" group-title="Religious",Quran Radio TV SMC
+#EXTINF:-1 tvg-id="SharjahRadioQuran.ae" tvg-name="Sharjah Radio Quran" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/quran-radio-tv-smc-5a89eb563b0115e7405d.png" tvg-chno="715" channel-id="SharjahRadioQuran.ae" tvg-language="ara" tvg-country="AE" group-title="Religious",Sharjah Radio Quran
 https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
 #EXTINF:-1 tvg-id="QuranTV.iq" tvg-name="Quran TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/quran-tv.png" tvg-chno="603" channel-id="QuranTV.iq" tvg-country="IQ" tvg-language="ara" group-title="Religious",Quran TV
 https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpublish/shqurantv_source/chunks.m3u8
@@ -2240,7 +2242,7 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/19.m3u8
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98.ts
 #EXTINF:-1 tvg-id="TennisChannel2.us@SD" tvg-name="Tennis Channel 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tennis-channel-2.png" tvg-chno="694" channel-id="TennisChannel2.us@SD" tvg-country="US" tvg-language="eng" group-title="Sports",Tennis Channel 2
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
-#EXTINF:-1 tvg-id="Tennis TV Classics" tvg-name="Tennis TV Classics" tvg-chno="1248" channel-id="Tennis TV Classics" tvg-language="und" group-title="Sports",Tennis TV Classics
+#EXTINF:-1 tvg-id="Tennis TV Classics" tvg-name="Tennis TV Classics" tvg-chno="1248" channel-id="Tennis TV Classics" tvg-language="und" tvg-country="GB" group-title="Sports",Tennis TV Classics
 https://amg01470-amg01470c1-freelivesports-emea-9021.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01470-atpmediaoperationsltdfast-tennistvclassics-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-id="tennis.com" tvg-name="Tennis+" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv-golf-and-tennis-68e8bff175.png" tvg-chno="695" channel-id="tennis.com" tvg-country="US" tvg-language="eng" group-title="Sports",Tennis+
 https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8
@@ -2506,8 +2508,6 @@ https://iptvlive.ahmed-bd-org.workers.dev/boishakhi-tv-1/index.m3u8
 https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="BollywoodMasala.in@SD" tvg-name="Bollywood Masala" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bollywood-masala-a6b8705b09a523f7b504.png" channel-id="BollywoodMasala.in@SD" tvg-country="IN" tvg-language="hin" group-title="Backup" tvg-chno="238",Bollywood Masala
 https://sofast-lg.vgcdn.net/sofastplayout/751631cf-7a0d-356e-676e-b84cfec03391_0_HLS/manifest.m3u8
-#EXTINF:-1 tvg-id="Channel16.bd" tvg-name="Channel 16" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-16.png" channel-id="Channel16.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh" tvg-chno="16",Channel 16
-https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
 #EXTINF:-1 channel-id="Channel24.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-24.png" tvg-id="Channel24.bd" tvg-name="Channel 24" tvg-language="ben" tvg-country="BD" tvg-chno="17" group-title="Backup",Channel 24
 https://tvsen6.aynaott.com/YrVDF8gujkdh/index.m3u8
 #EXTINF:-1 tvg-id="Channel52.bd" tvg-name="Channel 52" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-52.png" channel-id="Channel52.bd" tvg-country="BD" tvg-language="ben" group-title="Backup" tvg-chno="18",Channel 52
