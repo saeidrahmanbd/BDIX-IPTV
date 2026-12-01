@@ -82,6 +82,17 @@ Daily automation must:
 
 A stream URL must not be deleted because of a single failure, an inconclusive probe, or a runner-wide connectivity incident. The batch safety gate must stop publication when the probe results indicate a global network/reachability anomaly.
 
+### Permanent International group-order contract
+
+The International playlist has its own independent permanent group-order contract, stored in `config/international-group-order.json`. This file records the exact current category titles and order (including currently empty categories). It is authoritative for `International-Playlist.m3u` only and must never be replaced with or inferred from the IPTV playlist's separate 15-group order.
+
+- Every organizer, discovery job, health/recovery job, import, logo/metadata repair, Automation V2 candidate and publication workflow must preserve every existing International category title and its relative order.
+- New approved International categories may be appended after all existing contract categories. Existing categories may not be renamed, removed, merged, split, or moved.
+- Playlist rows must be contiguous by group and follow the order in the International category registry. Preserve the order of rows within each group unless a separately approved content operation explicitly requires otherwise.
+- `scripts/international_group_order.py` is the shared enforcement module. The organizer uses its order when writing; the validator and Automation V2 publication gate reject violations.
+- A failed order check is a hard publication blocker. Do not publish the playlist, and report the exact group-order mismatch.
+- The International contract is independent of the permanent IPTV contract. Never copy the IPTV group order into International or vice versa.
+
 ## Shared engineering requirements
 
 - Every mutating script must identify its target playlist explicitly; avoid ambiguous all-playlist mutation defaults.
