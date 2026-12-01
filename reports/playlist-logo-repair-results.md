@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-12-01 04:35 UTC**  
+Run time: **2026-12-01 05:11 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -9,34 +9,36 @@ Historical mapping index: loaded 336 historical name mappings
 
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 1745 | 0 | 19 | 0 | 0 | 0 | 0 | 0 | 19 |
+| IPTV-Playlist.m3u | 1745 | 2 | 18 | 1 | 0 | 0 | 0 | 0 | 19 |
 | International-Playlist.m3u | 3384 | 0 | 3 | 13 | 364 | 372 | 0 | 0 | 16 |
 
 ## Repair log
 
 | Playlist | Line | Channel | Previous logo | Replacement | Source | Attribution | Result |
 |---|---:|---|---|---|---|---|---|
-| IPTV-Playlist.m3u | 531 | Comedy Tadka | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 799 | Vision Punjab | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 973 | Cinevault Murder and Mayhem | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1027 | EN / FX2 | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1063 | Four in a Bed | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1067 | Genie K-Drama | (missing) | (none) | Samsung TV Plus US artwork for the exact US2000012KX channel identity |  | Download/validation failed: <urlopen error [Errno -2] Name or service not known> |
-| IPTV-Playlist.m3u | 1067 | Genie K-Drama | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1069 | Genie K-Movie | (missing) | (none) | Samsung TV Plus US artwork for the exact US200001137 channel identity |  | Download/validation failed: <urlopen error [Errno -2] Name or service not known> |
-| IPTV-Playlist.m3u | 1069 | Genie K-Movie | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1461 | Первый Музыкальный RU BY | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1625 | RiC today | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1669 | Al-Ataba Al-Alawiya Quran TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1753 | Salam Bangla | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 2071 | MVMT Culture | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 2099 | Pickle TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 2117 | Racing Victoria | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 2133 | RS Sports 2 | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 2155 | Sky Sport LaLiga | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 2159 | Sky Sports GT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 2203 | SportOutdoor tv | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 2241 | Tennis TV Classics | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 189 | Sananda TV | (missing) | sananda-tv-af0df4f34c.png | [Exact clean asset found in repository /logos (including /unused)](https://github.com/saeidrahmanbd/BDIX-IPTV/tree/main/logos) |  | replaced |
+| IPTV-Playlist.m3u | 539 | Comedy Tadka | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 809 | Vision Punjab | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 983 | Cinevault Murder and Mayhem | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 1037 | EN / FX2 | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 1073 | Four in a Bed | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 1077 | Genie K-Drama | (missing) | (none) | Samsung TV Plus US artwork for the exact US2000012KX channel identity |  | Download/validation failed: <urlopen error [Errno -2] Name or service not known> |
+| IPTV-Playlist.m3u | 1077 | Genie K-Drama | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 1079 | Genie K-Movie | (missing) | (none) | Samsung TV Plus US artwork for the exact US200001137 channel identity |  | Download/validation failed: <urlopen error [Errno -2] Name or service not known> |
+| IPTV-Playlist.m3u | 1079 | Genie K-Movie | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 1471 | Первый Музыкальный RU BY | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 1635 | RiC today | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 1679 | Al-Ataba Al-Alawiya Quran TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 1763 | Salam Bangla | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 2081 | MVMT Culture | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 2109 | Pickle TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 2127 | Racing Victoria | (missing) | racing-victoria-50703053b42cda746f99.webp | [Broadcaster/station page](https://www.racingvictoria.com.au/about-us/who-we-are) | Logo image served on the broadcaster/station page | replaced |
+| IPTV-Playlist.m3u | 2143 | RS Sports 2 | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 2165 | Sky Sport LaLiga | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 2169 | Sky Sports GT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 2213 | SportOutdoor tv | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 2253 | Tennis TV Classics | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 3319 | Sananda TV News | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 2271 | Asia Flix TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 2277 | Bigscreen TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 2425 | Sine Plus | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |

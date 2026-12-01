@@ -9423,5 +9423,10 @@
     "status": "third_party_verified",
     "source_url": "https://www.lyngsat.com/logo/tv/dd/dance-tv-nl.png",
     "notes": "Exact DanceTV Algorhythm stream endpoint is paired with this DanceTV brand logo in independent channel listings; used as the channel-family mark, not a generic music icon DanceTV channel-family artwork; source attribution to LyngSat, trademark rights remain with broadcaster Source page: https://www.dancetv.net/tech-house/"
+  },
+  "IPTV-Playlist.m3u|RacingAustralia.intl|Racing Victoria|logos/racing-victoria-50703053b42cda746f99.webp": {
+    "status": "third_party_verified",
+    "source_url": "https://dxp-cdn.racing.com/api/public/content/TheValleyLogo-208367.webp",
+    "notes": "Broadcaster/station page Logo image served on the broadcaster/station page Source page: https://www.racingvictoria.com.au/about-us/who-we-are"
   }
 }
