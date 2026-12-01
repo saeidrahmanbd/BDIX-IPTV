@@ -7,7 +7,10 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from restore_protected_review import authorized_backup_migration_target
+from restore_protected_review import (
+    authorized_backup_migration_target,
+    authorized_backup_to_review_migration_target,
+)
 from stream_credential_policy import classify_sensitive_stream_url
 
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
@@ -177,6 +180,15 @@ def verify(playlist: Path, state: Path):
             old_group == "Backup" or old_group in PRIMARY_GROUPS
         ):
             moved_to_review.add(url)
+            continue
+        if old_group == "Backup" and any(
+            str(new_row.get("group", "")).strip() == "Review"
+            and authorized_backup_to_review_migration_target(
+                new_row.get("info", ""), url, old_group
+            ) == "Review"
+            for new_row in after
+        ):
+            moved_to_review.add(url)
     # An exact owner-approved Backup promotion is the only non-security
     # migration that may move an existing row into its canonical primary block.
     # Exclude only those exact promoted URLs from the relative-order lock; every
@@ -236,7 +248,12 @@ def verify(playlist: Path, state: Path):
             )
             backup_to_review = (
                 old_group == "Backup" and new_group == "Review"
-                and bool(classify_sensitive_stream_url(url))
+                and (
+                    bool(classify_sensitive_stream_url(url))
+                    or authorized_backup_to_review_migration_target(
+                        new.get("info", ""), url, old_group
+                    ) == "Review"
+                )
             )
             credential_to_review = (
                 old_group in PRIMARY_GROUPS and new_group == "Review"
