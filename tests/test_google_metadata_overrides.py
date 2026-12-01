@@ -38,7 +38,6 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "cinevault80s.us": ("eng",),
             "comedytv.us@sd": ("eng",),
             "drybarcomedyplus.us@sd": ("eng",),
-            "019de785-3bbb-7b94-89d6-5aaa3a3706aa": ("eng",),
             "greatentertainmenttelevision.us": ("eng",),
             "019de785-3bd7-7f2e-bd91-7b0fca28970f": ("eng",),
             "positivtv.intl": ("eng",),
@@ -88,7 +87,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
                            "672a67138e0fe64b11195701", "pickletv",
                            "custom.skysportsgt", "tennis tv classics",
                            "cinevaultmurder.us", "pickletv", "custom.acetv.sports",
-                           "hoop tv", "custom.quranradiotvsmc", "espns2.sports"):
+                           "hoop tv", "custom.quranradiotvsmc", "espns2.sports", "019de785-3bbb-7b94-89d6-5aaa3a3706aa"):
             with self.subTest(channel_id=channel_id):
                 self.assertNotIn(channel_id, metadata.FORCED_LANGUAGE_OVERRIDES)
                 self.assertNotIn(channel_id, metadata.FORCED_COUNTRY_OVERRIDES)
