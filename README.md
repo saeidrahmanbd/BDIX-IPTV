@@ -1,12 +1,14 @@
  <div align="center">
 
 <img src="assets/bdix-iptv-hero.webp"
-     alt="BDIX-IPTV — Master and International IPTV playlists, multi-country channels, sports and shared XMLTV EPG"
+     alt="BDIX-IPTV hero banner featuring Bangladesh, India and Pakistan IPTV categories, sports, international channels, M3U playlists, channel logos and XMLTV EPG"
      width="100%">
 
-# BDIX-IPTV
+# BDIX-IPTV — Bangladesh IPTV M3U/M3U8 Playlists
 
-### Multi-Country & Sports IPTV Playlists · M3U/M3U8 · XMLTV EPG
+### Bangla TV · India · Pakistan · Sports · International Channels · XMLTV EPG
+
+BDIX-IPTV provides regularly maintained M3U/M3U8 IPTV playlists featuring Bangladeshi, Indian and Pakistani TV channels, sports and selected international channels. The project organizes channel groups and local logos, maintains backup stream entries, and publishes a shared XMLTV EPG for compatible IPTV players.
 
 <div align="left">
 
