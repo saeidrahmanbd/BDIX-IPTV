@@ -3,7 +3,7 @@
 
 Backup and Not Playing records are restored from the snapshot, except for exact,
 allowlisted channel removals and exact-URL Backup migrations. Exact primary-to-Review
-quarantines are also retained; every other protected stream remains protected.
+quarantines and credential-bearing routes to Review are retained; every other protected stream remains protected.
 """
 from __future__ import annotations
 
@@ -16,6 +16,7 @@ from pathlib import Path
 
 from permanent_removals import AUTHORIZED_ORPHAN_BACKUP_REMOVALS, AUTHORIZED_DUPLICATE_BACKUP_REMOVALS, PERMANENTLY_REMOVED_NAMES, AUTHORIZED_PRIMARY_CHANNEL_REMOVALS
 from stream_url_identity import stream_url_key
+from stream_credential_policy import classify_sensitive_stream_url
 from urllib.parse import urlsplit
 
 SNAPSHOT = Path("/tmp/iptv-protected-review.m3u")
@@ -30,6 +31,7 @@ ORDER = [
     "Documentary & Wildlife", "Kids", "Religious", "Sports",
     "Review", "New Channels", "New Backups", "Backup",
 ]
+PRIMARY_GROUPS = set(ORDER) - {"Backup", "Review", "New Channels", "New Backups"}
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 
 
@@ -151,15 +153,21 @@ AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS = {
 def is_authorized_primary_to_review_migration(
     info: str, url: str, original_group: str
 ) -> bool:
-    """Allow only a reviewed exact-URL quarantine from a primary group to Review."""
+    """Allow exact policy moves and sensitive primary/Backup routes into Review."""
+    source_group = original_group.strip()
+    if group_of(info) != "Review":
+        return False
+    if source_group in (PRIMARY_GROUPS | {"Backup"}) and classify_sensitive_stream_url(url):
+        # Credential/token routes are quarantined by classification, not by
+        # storing their raw URLs in a permanent allowlist.
+        return True
     key = normalize_name(display_name(info))
     rule = AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS.get(key)
     if not rule:
         return False
     expected_url, expected_source_group = rule
     return (
-        group_of(info) == "Review"
-        and original_group.strip() == expected_source_group
+        source_group == expected_source_group
         and stream_url_key(url) == stream_url_key(expected_url)
     )
 
@@ -676,6 +684,15 @@ def restore() -> None:
                 migrated_urls.add(key)
                 review_promoted_count += 1
                 migration_counts[current_group] += 1
+            elif current_group == "Review" and is_authorized_primary_to_review_migration(
+                record[0], url, original["group"]
+            ):
+                # Sensitive Backup routes may be quarantined without exposing
+                # their raw credentials in a permanent URL allowlist.
+                protected_occurrences_to_restore[key] -= 1
+                migrated_urls.add(key)
+                migrated_count += 1
+                migration_counts["Review"] += 1
             else:
                 protected_occurrences_to_restore[key] -= 1
                 restored_from_queue += 1
