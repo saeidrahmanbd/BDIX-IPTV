@@ -36,18 +36,15 @@ def main():
 
     # Preserve every existing International row, including rows not present in IPTV.
     existing_rows = list(target_blocks)
-    # A zero-byte/empty target is recoverable: seed its required attribution/header
-    # from IPTV, then rename only the playlist title and let the organizer rebuild categories.
+    # Preserve the target playlist's own category registry; never substitute IPTV group order.
     header = target_header if target_header else source_header
-    header = [line for line in header if not line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")]
     name_line = next((i for i, line in enumerate(header) if line.startswith("#PLAYLIST-STUDIO-NAME:")), None)
     if name_line is None:
         raise SystemExit("Source/target playlist name header is missing.")
     header[name_line] = '#PLAYLIST-STUDIO-NAME:"International-Playlist.m3u"'
-    header.insert(name_line + 1, "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(
-        ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment",
-         "Pakistani", "International", "Documentary & Wildlife", "Kids", "Religious", "Sports",
-         "Backup", "Review", "New Channels", "New Backups"], ensure_ascii=False))
+    if not any(line.startswith("#PLAYLIST-STUDIO-CATEGORIES:") for line in header):
+        from international_group_order import load_order
+        header.insert(name_line + 1, "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(load_order(), ensure_ascii=False))
 
     # Do not pre-filter by discovery policy: this is a one-time source import.
     # The organizer's genre-first classification assigns imported foreign genre channels
