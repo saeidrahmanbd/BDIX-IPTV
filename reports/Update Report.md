@@ -1,8 +1,8 @@
 # Update Report
 
-_Last generated: **2026-12-01 05:51 UTC**_
+_Last generated: **2026-12-01 05:56 UTC**_
 
-Source playlist SHA-256: **80237ba1168c01c2910fe214e863e32a8dda4d64dd8f76e8c255a5e1c4c91a83**
+Source playlist SHA-256: **95221ff970e30f1a381653cc0ba8fc4ba52e940e30a487d936c5d366b8a4ca3f**
 
 | Metric | Current |
 |---|---:|
@@ -16,12 +16,12 @@ Source playlist SHA-256: **80237ba1168c01c2910fe214e863e32a8dda4d64dd8f76e8c255a
 | IPTV EPG Programme Coverage | **PENDING** |
 | IPTV EPG Mapping | **PENDING** |
 | Stream Health Tested | **1743** |
-| Stream Health Failures | **102** |
+| Stream Health Failures | **127** |
 | Persistent Failures | **5** |
 | Near-Duplicate URL Families | **7** |
-| Audit findings (review warnings included) | **37** |
+| Audit findings (review warnings included) | **36** |
 | Pre-Publish Gate | **PASS** |
-| Pre-Publish Gate Generated | **2026-12-01T05:50:34+00:00** |
+| Pre-Publish Gate Generated | **2026-12-01T05:54:47+00:00** |
 
 ## Quality Controls 
 - Duplicate stream URLs: **0**
@@ -32,7 +32,7 @@ Source playlist SHA-256: **80237ba1168c01c2910fe214e863e32a8dda4d64dd8f76e8c255a
 - Duplicate primary identities: **0**
 - Primary channel-number collisions: **0**
 - Primary entries missing channel numbers: **0**
-- Logo exceptions: **18**
+- Logo exceptions: **17**
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **1**
 - Alphabetical ordering issues: **18**
@@ -62,14 +62,14 @@ Source playlist SHA-256: **80237ba1168c01c2910fe214e863e32a8dda4d64dd8f76e8c255a
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-12-01T05:50:33.874147+00:00** | **CURRENT** |
+| Playlist audit | **2026-12-01T05:54:46.754424+00:00** | **CURRENT** |
 | EPG coverage / two-playlist inventory | **2026-12-01T01:54:48+00:00** | **PENDING — guide missing or freshness not PASS** |
-| Stream health | **2026-12-01T05:51:22+00:00** | **CURRENT** |
-| Pre-publish gate | **2026-12-01T05:50:34+00:00** | **CURRENT** |
+| Stream health | **2026-12-01T05:55:58+00:00** | **CURRENT** |
+| Pre-publish gate | **2026-12-01T05:54:47+00:00** | **CURRENT** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
 - Latest entries change: **1743 → 1743**
-- Latest health failures: **101 → 102**
+- Latest health failures: **102 → 127**
 
 Historical records are retained in reports/maintenance-history.json.
