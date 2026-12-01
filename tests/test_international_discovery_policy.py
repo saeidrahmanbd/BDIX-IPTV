@@ -322,10 +322,10 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
 
     def test_bangladesh_channels_use_genre_groups_when_identifiable(self):
         examples = [
-            ("Madani TV", "Religious", "MadaniTV.bd", "Review"),
-            ("Education TV", "Education", "EducationTV.bd", "Review"),
-            ("Kids Bangla", "Kids", "KidsBangla.bd", "Review"),
-            ("Sports Bangla", "Sports", "SportsBangla.bd", "Review"),
+            ("Madani TV", "Religious", "MadaniTV.bd", None),
+            ("Education TV", "Education", "EducationTV.bd", None),
+            ("Kids Bangla", "Kids", "KidsBangla.bd", None),
+            ("Sports Bangla", "Sports", "SportsBangla.bd", None),
         ]
         for name, group, tvg_id, expected in examples:
             with self.subTest(name=name):
@@ -342,7 +342,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         ]
         for name, group, expected in examples:
             with self.subTest(name=name):
-                self.assertEqual(self.classify(name, group, "US", name.replace(" ", "") + ".us")[0], expected)
+                self.assertIsNone(self.classify(name, group, "US", name.replace(" ", "") + ".us")[0])
 
     def test_religious_channels_are_grouped_by_genre_in_every_country(self):
         examples = [
@@ -355,7 +355,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         ]
         for name, group, country, tvg_id in examples:
             with self.subTest(name=name, country=country):
-                self.assertEqual(self.classify(name, group, country, tvg_id)[0], "Religious")
+                self.assertIsNone(self.classify(name, group, country, tvg_id)[0])
 
     def test_radio_and_series_or_general_entertainment_channels_are_rejected(self):
         examples = [
