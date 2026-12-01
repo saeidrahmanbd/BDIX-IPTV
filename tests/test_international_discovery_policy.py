@@ -254,28 +254,29 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 self.assertEqual(self.classify(name, group, "IN", tvg_id)[0], expected)
 
     def test_country_specific_discovery_policy(self):
-        cases = [
-            ({"group-title":"News","tvg-country":"BD","tvg-id":"Channel24.bd"}, "Channel 24", "Bangladesh"),
-            ({"group-title":"Religious","tvg-country":"PK","tvg-id":"Faith.pk"}, "Faith TV", "Pakistani"),
-            ({"group-title":"Kids","tvg-country":"IN","tvg-id":"Pogo.in"}, "Pogo", "Kids"),
-            ({"group-title":"Sports","tvg-country":"IN","tvg-id":"StarSports.in"}, "Star Sports", "Sports"),
+        eligible = [
+            ({"group-title":"Movies","tvg-content":"Movies","tvg-country":"BD","tvg-id":"Cinema.bd"}, "Cinema Bangla"),
+            ({"group-title":"Music","tvg-content":"Music","tvg-country":"PK","tvg-id":"Music.pk"}, "Pakistan Music"),
+            ({"group-title":"Movies","tvg-content":"Movies","tvg-country":"IN","tvg-id":"Cinema.in"}, "India Cinema"),
+            ({"group-title":"Music","tvg-content":"Music","tvg-country":"US","tvg-id":"Music.us"}, "World Music"),
         ]
-        for attrs, name, expected in cases:
+        for attrs, name in eligible:
             with self.subTest(name=name):
-                self.assertEqual(discovery.discovery_eligibility(attrs, name)[0], expected)
+                self.assertIn(discovery.discovery_eligibility(attrs, name)[0], {"International Movies", "International Music"})
         rejected = [
-            ({"group-title":"News","tvg-country":"IN","tvg-id":"AajTak.in"}, "Aaj Tak"),
-            ({"group-title":"Religious","tvg-country":"IN","tvg-id":"Madani.in"}, "Madani TV"),
-            ({"group-title":"Knowledge","tvg-country":"IN","tvg-id":"Knowledge.in"}, "Knowledge TV"),
-            ({"group-title":"Business","tvg-country":"IN","tvg-id":"Business.in"}, "Business TV"),
-            ({"group-title":"Farming","tvg-country":"IN","tvg-id":"Farming.in"}, "Farming TV"),
-            ({"group-title":"Sports","tvg-country":"US","tvg-id":"Sports.us"}, "World Sports"),
+            ({"group-title":"News","tvg-country":"BD","tvg-id":"Channel24.bd"}, "Channel 24"),
+            ({"group-title":"Religious","tvg-country":"PK","tvg-id":"Faith.pk"}, "Faith TV"),
+            ({"group-title":"Kids","tvg-country":"IN","tvg-id":"Pogo.in"}, "Pogo"),
+            ({"group-title":"Sports","tvg-country":"IN","tvg-id":"StarSports.in"}, "Star Sports"),
             ({"group-title":"Fashion","tvg-country":"ES","tvg-id":"Fashion.es"}, "Fashion TV"),
+            ({"group-title":"Adult","tvg-country":"US","tvg-id":"Adult.us"}, "Adult Channel"),
+            ({"group-title":"Entertainment","tvg-country":"BD","tvg-id":"Entertainment.bd"}, "Drama Entertainment"),
         ]
         for attrs, name in rejected:
             with self.subTest(name=name):
                 self.assertIsNone(discovery.discovery_eligibility(attrs, name)[0])
 
+    
     def test_validator_enforces_country_specific_genres(self):
         self.assertIn("fixed Bangladesh group", intl_validator.genre_group_policy_error({"tvg-country":"BD"}, "Bangladesh News", "News"))
         self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"BD"}, "Bangladesh News", "Bangladesh"), "")
@@ -412,17 +413,18 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             with self.subTest(country=country, name=name):
                 self.assertEqual(reorg.classify({"group-title": group, "tvg-country": country, "tvg-id": tvg_id}, name, group, country)[0], expected)
 
-    def test_backup_queue_policy_uses_country_specific_rules(self):
+    def test_backup_queue_policy_uses_worldwide_movies_music_only_rules(self):
         allowed = [
-            ("Madani TV", "Religious", "BD", "MadaniTV.bd"),
-            ("ARY News", "News", "PK", "ARYNews.pk"),
-            ("Pogo", "Kids", "IN", "Pogo.in"),
-            ("DD Sports", "Sports", "IN", "DDSports.in"),
+            ("Cinema Bangla", "Movies", "BD", "Cinema.bd"),
+            ("Pakistan Music", "Music", "PK", "Music.pk"),
+            ("India Cinema", "Movies", "IN", "Cinema.in"),
+            ("World Music", "Music", "US", "Music.us"),
         ]
         rejected = [
-            ("Aaj Tak", "News", "IN", "AajTak.in"),
-            ("Madani TV", "Religious", "IN", "MadaniTV.in"),
-            ("World Sports", "Sports", "US", "WorldSports.us"),
+            ("Bangla News", "News", "BD", "News.bd"),
+            ("Pakistan Religious", "Religious", "PK", "Faith.pk"),
+            ("Pogo", "Kids", "IN", "Pogo.in"),
+            ("World Sports", "Sports", "US", "Sports.us"),
         ]
         for name, genre, country, ident in allowed:
             attrs = {"group-title": "New Backups", "tvg-country": country, "tvg-id": ident, "tvg-content": genre}
@@ -693,13 +695,12 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
         attrs = {"group-title": genre, "tvg-country": country, "tvg-id": tvg_id}
         return discovery.discovery_eligibility(attrs, name)
 
-    def test_bd_pk_are_unrestricted_and_indian_kids_sports_are_allowed(self):
+    def test_all_countries_require_movies_or_music_for_international_discovery(self):
         cases = [
-            ("World News", "News", "BD", "WorldNews.bd", "Bangladesh"),
-            ("Madani TV", "Religious", "PK", "MadaniTV.pk", "Pakistani"),
-            ("Pogo", "Kids", "IN", "Pogo.in", "Kids"),
-            ("DD Sports", "Sports", "IN", "DDSports.in", "Sports"),
-            ("Fashion TV", "Fashion", "IN", "FashionTV.in", "Indian Entertainment"),
+            ("Cinema BD", "Movies", "BD", "Cinema.bd", "International Movies"),
+            ("Pakistan Music", "Music", "PK", "Music.pk", "International Music"),
+            ("Indian Movies", "Movies", "IN", "Movies.in", "International Movies"),
+            ("World Music", "Music", "US", "Music.us", "International Music"),
         ]
         for name, genre, country, ident, expected in cases:
             target, reason, verified = self.eligible(name, genre, country, ident)
