@@ -333,7 +333,7 @@ https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca14134
 https://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/index.m3u8
 #EXTINF:-1 tvg-id="RajDigitalPlus.in@SD" tvg-name="Raj Digital Plus" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/raj-digital-plus.png" tvg-chno="148" channel-id="RajDigitalPlus.in@SD" tvg-country="IN" tvg-language="tam" group-title="Indian Movies",Raj Digital Plus
 https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8
-#EXTINF:-1 tvg-id="custom.ranacables" tvg-name="Rana Cable Movie" tvg-chno="899" channel-id="custom.ranacables" tvg-country="IN" tvg-language="und" group-title="Indian Movies",Rana Cables
+#EXTINF:-1 tvg-id="custom.ranacables" tvg-name="Rana Cable Movie" tvg-chno="899" channel-id="custom.ranacables" tvg-country="IN" tvg-language="und" group-title="Indian Movies",Rana Cable Movie
 https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="RojaMovies.in@SD" tvg-name="Roja Movies" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/roja-movies.png" tvg-chno="149" channel-id="RojaMovies.in@SD" tvg-country="IN" tvg-language="hin" group-title="Indian Movies",Roja Movies
 https://stream.rojatv.cloud/rojatv/rojatv/index.m3u8
@@ -1959,7 +1959,7 @@ http://45.171.64.30:6060/play/a00w/index.m3u8
 http://45.167.1.136:8000/play/a00d
 #EXTINF:-1 tvg-id="Cornhole TV" tvg-name="Cornhole TV" tvg-chno="1173" channel-id="Cornhole TV" tvg-language="eng" group-title="Sports" tvg-country="US",Cornhole TV
 https://bbb-aclco-freelivesports.otteravision.com/bbb/aclco/aclco.m3u8
-#EXTINF:-1 tvg-id="CowboyTV" tvg-name="Cowboy Channel" tvg-chno="1174" channel-id="CowboyTV" tvg-language="eng" group-title="Sports" tvg-country="US",Cowboy TV
+#EXTINF:-1 tvg-id="CowboyTV" tvg-name="Cowboy Channel" tvg-chno="1174" channel-id="CowboyTV" tvg-language="eng" group-title="Sports" tvg-country="US",Cowboy Channel
 https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.cricbuzz" tvg-name="Cricbuzz" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cricbuzz-cb3cb39a6d687801bce3.png" tvg-chno="618" channel-id="custom.cricbuzz" tvg-country="IN" tvg-language="eng;hin" group-title="Sports",Cricbuzz
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
@@ -2253,7 +2253,7 @@ https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8
 https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
 #EXTINF:-1 tvg-id="racing.hagerty.com" tvg-name="RACING | Hagerty" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hagerty-28b469a78a61a85fda22.png" tvg-chno="766" channel-id="racing.hagerty.com" tvg-country="US" tvg-language="eng" group-title="Sports",RACING | Hagerty
 https://dqw6u0upa8l21.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0etl87ne2tj77/Hagerty.m3u8
-#EXTINF:-1 tvg-id="RacingAustralia.intl" tvg-name="Racing Victoria" tvg-chno="1232" channel-id="RacingAustralia.intl" tvg-language="eng" group-title="Sports" tvg-country="AU",Racing Australia
+#EXTINF:-1 tvg-id="RacingAustralia.intl" tvg-name="Racing Victoria" tvg-chno="1232" channel-id="RacingAustralia.intl" tvg-language="eng" group-title="Sports" tvg-country="AU",Racing Victoria
 https://racingvic-i.akamaized.net/hls/live/598695/racingvic/index_1.m3u8
 #EXTINF:-1 tvg-id="custom.rallytv" tvg-name="Rally TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rally-tv.png" tvg-chno="665" channel-id="custom.rallytv" tvg-country="US" tvg-language="eng" group-title="Sports",Rally TV
 https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
