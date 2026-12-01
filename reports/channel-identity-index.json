@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T05:30:15+00:00",
+  "generated": "2026-12-01T05:36:35+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -2601,7 +2601,7 @@
         "channelwin.in@sd"
       ],
       "groups": [
-        "Religious"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -7126,7 +7126,7 @@
         "fgnchannel.in"
       ],
       "groups": [
-        "Religious"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -8568,7 +8568,7 @@
         "iplustv.in"
       ],
       "groups": [
-        "Religious"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -13080,7 +13080,7 @@
         "salambangla.in"
       ],
       "groups": [
-        "Religious"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,

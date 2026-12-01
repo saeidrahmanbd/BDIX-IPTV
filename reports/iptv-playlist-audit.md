@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-01T05:29:27.875488+00:00**
-Source playlist SHA-256: **c2c54129c59ab4092a3595db2426fa800e201b36cb949f604c5dabc89e51a3b3**
+Generated: **2026-12-01T05:35:48.628542+00:00**
+Source playlist SHA-256: **80237ba1168c01c2910fe214e863e32a8dda4d64dd8f76e8c255a5e1c4c91a83**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -25,7 +25,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **14**
 - Primary channel-number collisions: **0**
-- Primary channel-number sequence issues (review only): **237**
+- Primary channel-number sequence issues (review only): **233**
 - Primary entries missing channel numbers: **0**
 - Primary entries missing tvg-country: **36**
 - Primary entries missing tvg-language: **0**
@@ -1345,7 +1345,6 @@ Active playlist entries with missing or invalid logo references. These rows are 
 - **Первый Музыкальный RU BY** [ruby.intl] — International — missing — (missing logo reference)
 - **RiC today** [rictoday.de@hd] — Kids — missing — (missing logo reference)
 - **Al-Ataba Al-Alawiya Quran TV** [alatabaquran.iq] — Religious — missing — (missing logo reference)
-- **Salam Bangla** [salambangla.in] — Religious — missing — (missing logo reference)
 - **MVMT Culture** [mvmt culture] — Sports — missing — (missing logo reference)
 - **RS Sports 2** [rssports2.sports] — Sports — missing — (missing logo reference)
 - **Sky Sport LaLiga** [custom.skysportlaliga] — Sports — missing — (missing logo reference)
@@ -1353,6 +1352,7 @@ Active playlist entries with missing or invalid logo references. These rows are 
 - **SportOutdoor tv** [sportoutdoortv.it] — Sports — missing — (missing logo reference)
 - **Tennis TV Classics** [tennis tv classics] — Sports — missing — (missing logo reference)
 - **Sananda TV** [sanandatv.in] — Review — missing — (missing logo reference)
+- **Salam Bangla** [salambangla.in] — Review — missing — (missing logo reference)
 
 ## Missing Logos in Discovery Queues
 

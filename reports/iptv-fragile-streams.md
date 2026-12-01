@@ -1,7 +1,7 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-01T05:30:14+00:00**
-IPTV-Playlist.m3u SHA-256: **c2c54129c59ab4092a3595db2426fa800e201b36cb949f604c5dabc89e51a3b3**
+Generated: **2026-12-01T05:36:35+00:00**
+IPTV-Playlist.m3u SHA-256: **80237ba1168c01c2910fe214e863e32a8dda4d64dd8f76e8c255a5e1c4c91a83**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
@@ -135,8 +135,6 @@ These streams are not automatically removed. URL credentials, user information a
 | Al-Zahra TV Turkic | Religious | credential-bearing route pattern (values redacted) | `https://live.al-zahratv.com/live/playlist.m3u8` |
 | Amozhgary TV | Religious | credential-bearing route pattern (values redacted) | `https://app-live.org/live/3268334b/index.m3u8` |
 | Bahrain Quran | Religious | credential-bearing route pattern (values redacted) | `https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8` |
-| Channel WIN | Religious | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/229/master.m3u8` |
-| FGN Channel | Religious | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/856/856_0.m3u8` |
 | IBN TV | Religious | credential-bearing route pattern (values redacted) | `http://138.68.138.119:8080/live/5a8993709ea19/index.m3u8` |
 | IBN TV Africa | Religious | credential-bearing route pattern (values redacted) | `http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8` |
 | Medina Live | Religious | credential-bearing route pattern (values redacted) | `https://cdn-globecast.akamaized.net/live/REDACTED/REDACTED/hls_roku/index.m3u8` |
@@ -367,3 +365,5 @@ These streams are not automatically removed. URL credentials, user information a
 | Star Sports 1 | Review | sensitive query parameter (value redacted) | `http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=REDACTED` |
 | Star Sports Select 1 | Review | sensitive query parameter (value redacted) | `http://103.114.11.37:8081/Star-select-1/index.m3u8?token=REDACTED` |
 | Star Sports Select 2 | Review | sensitive query parameter (value redacted) | `http://103.114.11.37:8081/Star-select-2/index.m3u8?token=REDACTED` |
+| Channel WIN | Review | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/229/master.m3u8` |
+| FGN Channel | Review | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/856/856_0.m3u8` |
