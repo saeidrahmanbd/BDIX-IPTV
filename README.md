@@ -8,17 +8,17 @@
 
 ### Bangla TV · India · Pakistan · Sports · International Channels · XMLTV EPG
 
-BDIX-IPTV provides regularly maintained M3U/M3U8 IPTV playlists featuring Bangladeshi, Indian and Pakistani TV channels, sports and selected international channels. The project organizes channel groups and local logos, maintains backup stream entries, and publishes a shared XMLTV EPG for compatible IPTV players.
+BDIX-IPTV provides regularly maintained M3U/M3U8 IPTV playlists with Bangladeshi channels and Indian/Pakistani movie, music and entertainment channels, alongside an International playlist focused on movies and music from any country. The project maintains channel metadata, local logos, backup entries and a shared XMLTV EPG for compatible IPTV players.
 
 <div align="left">
 
 **Master Playlist — [`IPTV-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)**
 
-The core collection, featuring channels from Bangladesh, India and Pakistan, alongside sports and selected international channels. Religious, kids and documentary channels provide additional variety.
+The core collection follows the current eligibility policy: Bangladeshi channels, plus Indian and Pakistani movie, music and entertainment channels.
 
 **International Playlist — [`International-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u)**
 
-The expanded collection for worldwide viewing. It includes every channel in the Master Playlist, with additional channels from countries across the world and an exclusive Adult category.
+A separate collection of movie and music channels from any country. It has its own permanent group order and is not defined as a superset of the Master Playlist.
 
 Both playlists use locally maintained channel artwork and metadata and share the project's XMLTV programme guide.
 
