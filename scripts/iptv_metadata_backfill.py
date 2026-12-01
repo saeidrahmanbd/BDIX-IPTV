@@ -155,6 +155,12 @@ FORCED_LANGUAGE_OVERRIDES = {
     # Exact feed-language corrections supported by broadcaster/official records.
     "zodiaktv.in@sd": ("ben",),
     "takbeertv.uk": ("urd", "eng"),
+    # Exact channel/feed records: First Music Channel (Belarus) is Russian;
+    # AVA Series is Persian; BIZ Music is Uzbek.
+    "1mus": ("rus",),
+    "firstmusicchannel.by@sd": ("rus",),
+    "avaseries": ("fas",),
+    "custom.biz-music-uz-music": ("uzb",),
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": ("eng",),
 }
 FORCED_COUNTRY_OVERRIDES = {
