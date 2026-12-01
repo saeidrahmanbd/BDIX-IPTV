@@ -73,3 +73,19 @@ Additional exact sources were added for: Vevo Schlager Pop (Samsung Germany), Pe
 - `Racing Australia` → `Racing Victoria`: the stream host and path are the official Racing Victoria live feed; the previous label was too broad.
 
 Additional metadata corrections: `RUBY.intl` country BY, and `SilentWitness.uk` language eng (the official Tubi channel page states English).
+
+## Additional International-Playlist metadata research — 2026-12-01
+
+The six primary entries missing language metadata were checked against channel identity records and broadcaster information:
+- City Channel HD — Malayalam (`mal`), exact iptv-org India/Kerala record for CityChannelHD.in.
+- Malabar Channel Live — Malayalam (`mal`), matched to the Malabar News / Malabar Live Malayalam service identity and stream path.
+- Nattuvartha — Malayalam (`mal`), exact iptv-org India channel record.
+- Sony YAY! — multilingual Indian SD feed (`hin;tam;tel;ben;mar;mal;kan;ori;eng`), from Sony Pictures Networks published channel information and the exact India feed record.
+- Zee Tamil — Tamil (`tam`), official ZEE channel profile.
+- Primired — Spanish (`spa`), Argentina channel listing.
+
+## International-Playlist logo follow-up
+
+- DanceTV Algorhythm: added the DanceTV family mark used against the exact same stream endpoint in independent channel listings; this is identified as a family mark, not a generic replacement.
+- Persiana Vibe: exact France-feed artwork was added in the main logo source catalogue.
+- Asia Flix TV, Bigscreen TV and Sine Plus: no sufficiently authoritative, exact artwork source was located in this pass. Their logo fields remain missing pending broadcaster/platform evidence; no guessed or generated artwork was assigned.
