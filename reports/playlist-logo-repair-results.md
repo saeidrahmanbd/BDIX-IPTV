@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-12-01 06:46 UTC**  
+Run time: **2026-12-01 07:21 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -9,7 +9,7 @@ Historical mapping index: loaded 336 historical name mappings
 
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 1743 | 0 | 15 | 2 | 0 | 0 | 0 | 0 | 17 |
+| IPTV-Playlist.m3u | 1743 | 0 | 12 | 2 | 0 | 0 | 0 | 0 | 14 |
 | International-Playlist.m3u | 4016 | 0 | 44 | 3 | 339 | 343 | 0 | 0 | 47 |
 
 ## Repair log
@@ -24,14 +24,11 @@ Historical mapping index: loaded 336 historical name mappings
 | IPTV-Playlist.m3u | 1079 | Genie K-Drama | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 1081 | Genie K-Movie | (missing) | (none) | Samsung TV Plus US artwork for the exact US200001137 channel identity |  | Download/validation failed: <urlopen error [Errno -2] Name or service not known> |
 | IPTV-Playlist.m3u | 1081 | Genie K-Movie | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1471 | Первый Музыкальный RU BY | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 1635 | RiC today | (missing) | (none) | Official RiC.today channel logo image hosted on Your Family Entertainment AG's own website |  | Download/validation failed: HTTP Error 404: Not Found |
 | IPTV-Playlist.m3u | 1635 | RiC today | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 1679 | Al-Ataba Al-Alawiya Quran TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2073 | MVMT Culture | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2135 | RS Sports 2 | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 2157 | Sky Sport LaLiga | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 2161 | Sky Sports GT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2205 | SportOutdoor tv | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2245 | Tennis TV Classics | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 3307 | Sananda TV News | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |

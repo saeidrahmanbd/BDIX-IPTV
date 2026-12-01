@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-01T06:46:51+00:00**
+Generated: **2026-12-01T07:21:46+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **190ec83bf935d5fb0f6d7d1951c52ba808c46da27c7fffe67546c2390c1c5514**
+- IPTV-Playlist.m3u SHA-256: **5b7113d7e31666131cd9478787e5602eb7e44eee5f741bd90f6a080cd2dc845e**
 - International-Playlist.m3u SHA-256: **d87ffb72447a707e0b40c486d299f2ed738695189d1298adec36dcc9c0ea2501**
 
 ## Summary
@@ -17,7 +17,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **157**
 - Exact-byte duplicate asset clusters: **778**
-- Playlist references whose asset stem differs from the normalized channel name: **2091**
+- Playlist references whose asset stem differs from the normalized channel name: **2094**
 - Unreferenced image assets immediately inside logos/: **977** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -1281,6 +1281,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | ZICO TV | zico-tv-cfebb586da.png | International |
 | IPTV-Playlist.m3u | Ócko | ocko-ed36d5b5e2.png | International |
 | IPTV-Playlist.m3u | Матур ТВ | channel-118787e52776ee648504.png | International |
+| IPTV-Playlist.m3u | Первый Музыкальный RU BY | first-music-channel-russia-1080p.png | International |
 | IPTV-Playlist.m3u | Первый Музыкальный Канал Россия | channel-118787e52776ee648504.png | International |
 | IPTV-Playlist.m3u | 4K Travel | 4k-travel.png | Documentary & Wildlife |
 | IPTV-Playlist.m3u | Autentic Adventure Earth | autentic-adventure-earth-english-german.png | Documentary & Wildlife |
@@ -1441,6 +1442,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Setanta Sports 1 | setanta-sports-1-eurasia.png | Sports |
 | IPTV-Playlist.m3u | Setanta Sports 2 | setanta-sports-2-eurasia.png | Sports |
 | IPTV-Playlist.m3u | Setanta Sports 3 | setanta-sports-1-eurasia.png | Sports |
+| IPTV-Playlist.m3u | Sky Sport LaLiga | sky-sports-8cf9998ce00b62692a58.png | Sports |
+| IPTV-Playlist.m3u | Sky Sports GT | sky-sports-8cf9998ce00b62692a58.png | Sports |
 | IPTV-Playlist.m3u | SN TV | sn-tv.png | Sports |
 | IPTV-Playlist.m3u | Sony Sports Ten 3 | sony-sports-ten-3-hindi.png | Sports |
 | IPTV-Playlist.m3u | Sport 1 (Hungary) | sport1-d42479c518.png | Sports |

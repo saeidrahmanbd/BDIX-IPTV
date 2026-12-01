@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T06:47:04.391531+00:00",
+  "generated_at_utc": "2026-12-01T07:22:09.775693+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,7 +11,7 @@
     "International-Playlist.m3u": 4016
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "190ec83bf935d5fb0f6d7d1951c52ba808c46da27c7fffe67546c2390c1c5514",
+    "IPTV-Playlist.m3u": "5b7113d7e31666131cd9478787e5602eb7e44eee5f741bd90f6a080cd2dc845e",
     "International-Playlist.m3u": "d87ffb72447a707e0b40c486d299f2ed738695189d1298adec36dcc9c0ea2501"
   },
   "status_counts": {
@@ -9528,9 +9528,9 @@
       "channel_name": "Первый Музыкальный RU BY",
       "tvg_id": "RUBY.intl",
       "channel_id": "RUBY.intl",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/first-music-channel-russia-1080p.png",
       "status": "needs_review",
-      "registry_match": "none",
+      "registry_match": "exact-key",
       "source_url": "",
       "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
@@ -13987,9 +13987,9 @@
       "channel_name": "Sky Sport LaLiga",
       "tvg_id": "custom.skysportlaliga",
       "channel_id": "custom.skysportlaliga",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-sports-8cf9998ce00b62692a58.png",
       "status": "needs_review",
-      "registry_match": "none",
+      "registry_match": "exact-key",
       "source_url": "",
       "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
@@ -14013,9 +14013,9 @@
       "channel_name": "Sky Sports GT",
       "tvg_id": "custom.skysportsgt",
       "channel_id": "custom.skysportsgt",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-sports-8cf9998ce00b62692a58.png",
       "status": "needs_review",
-      "registry_match": "none",
+      "registry_match": "exact-key",
       "source_url": "",
       "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
