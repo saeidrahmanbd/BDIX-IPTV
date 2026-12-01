@@ -1,19 +1,19 @@
 # International Playlist Organization Audit
 
-- Entries before: 3380
-- Entries after: 3380
-- Channel names normalized: 1
+- Entries before: 3384
+- Entries after: 3384
+- Channel names normalized: 4
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
-- Additional same-channel streams moved to Backup: 253
-- Original Backup/Backups and protected queue rows examined: 1762
-- Matching alternate streams retained in Backup: 301
-- True orphan Backup rows evaluated: 60
-- Eligible orphan Backup rows promoted to primary: 4
+- Additional same-channel streams moved to Backup: 123
+- Original Backup/Backups and protected queue rows examined: 1724
+- Matching alternate streams retained in Backup: 433
+- True orphan Backup rows evaluated: 77
+- Eligible orphan Backup rows promoted to primary: 1
 - Clearly identified Adult orphans restored to Adult: 0
-- Ineligible/unclassified orphan Backup rows retained: 56
-- Policy-ineligible matching Backup alternates moved to Review: **1381**
+- Ineligible/unclassified orphan Backup rows retained: 76
+- Policy-ineligible matching Backup alternates moved to Review: **1193**
 - Bangladesh and Pakistan use fixed country groups and accept all genres; India uses fixed Indian groups, excludes News/Religious/Education/Knowledge/Business/Finance/Farming, and permits Kids/Sports.
 - All other countries are Movies/Music only. A dedicated non-fixed country group requires at least five unique primary identities; Backup and Review never count.
 - Legacy Fashion TV and Adult entries remain protected; new Fashion TV discoveries are not eligible. Ineligible, ambiguous and unknown-country rows are quarantined in Review.
@@ -24,19 +24,19 @@
 
 ## Removal summary
 
-- duplicate channel stream moved to Backup: 253
+- duplicate channel stream moved to Backup: 123
 
 ## Protected Backup/Review/Not Playing entries preserved (policy would have removed them)
 
 
 ## Category counts
 
-- Bangladesh: 51
-- Indian Bangla: 31
-- Indian Movies: 66
-- Indian Music: 52
-- Indian Entertainment: 167
-- Pakistani: 20
+- Bangladesh: 54
+- Indian Bangla: 33
+- Indian Movies: 70
+- Indian Music: 53
+- Indian Entertainment: 171
+- Pakistani: 21
 - Argentina: 11
 - Brazil: 13
 - Bulgaria: 21
@@ -62,22 +62,22 @@
 - Peru: 8
 - Poland: 20
 - Romania: 29
-- Russia: 31
+- Russia: 47
 - Saudi Arabia: 9
 - Spain: 14
 - Sweden: 49
 - Turkey: 13
 - Ukraine: 12
 - United Kingdom: 17
-- United States: 152
+- United States: 154
 - Uzbekistan: 5
 - Vietnam: 6
-- International: 97
+- International: 100
 - Fashion TV: 1
 - Kids: 8
-- Sports: 5
+- Sports: 7
 - Adult: 366
-- Review: 1193
+- Review: 1156
 - New Channels: 46
-- New Backups: 28
-- Backup: 546
+- New Backups: 30
+- Backup: 547
