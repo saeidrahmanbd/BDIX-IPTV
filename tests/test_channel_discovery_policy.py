@@ -338,13 +338,13 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
 
     def test_existing_indian_sports_queue_rows_are_purged_but_bangladeshi_sports_remain(self):
         text = (
-            "#EXTM3U\\n"
-            '#EXTINF:-1 tvg-name="Sony Sports Ten 1" tvg-country="IN" group-title="New Channels",Sony Sports Ten 1\\n'
-            "https://example.org/sony-sports.m3u8\\n"
-            '#EXTINF:-1 tvg-name="Kabaddi 24x7" tvg-country="IN" group-title="New Backups",Kabaddi 24x7\\n'
-            "https://example.org/kabaddi.m3u8\\n"
-            '#EXTINF:-1 tvg-name="T Sports" tvg-country="BD" group-title="New Backups",T Sports\\n'
-            "https://example.org/t-sports.m3u8\\n"
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-name="Sony Sports Ten 1" tvg-country="IN" group-title="New Channels",Sony Sports Ten 1\n'
+            "https://example.org/sony-sports.m3u8\n"
+            '#EXTINF:-1 tvg-name="Kabaddi 24x7" tvg-country="IN" group-title="New Backups",Kabaddi 24x7\n'
+            "https://example.org/kabaddi.m3u8\n"
+            '#EXTINF:-1 tvg-name="T Sports" tvg-country="BD" group-title="New Backups",T Sports\n'
+            "https://example.org/t-sports.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
         self.assertEqual(set(removed), {"Sony Sports Ten 1", "Kabaddi 24x7"})
