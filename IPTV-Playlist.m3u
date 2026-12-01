@@ -1336,7 +1336,7 @@ https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u
 https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayEasyListening.ca@SD" tvg-name="Stingray Easy Listening" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-easy-listening.png" tvg-chno="466" channel-id="StingrayEasyListening.ca@SD" tvg-country="CA" tvg-language="eng" group-title="International",Stingray Easy Listening
 https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="StingrayEuroHits.us" tvg-name="Stingray Euro Hits" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-euro-hits-54022f2ac6.png" tvg-chno="1086" channel-id="StingrayEuroHits.us" tvg-country="CA" tvg-language="und" group-title="International",Stingray Euro Hits
+#EXTINF:-1 tvg-id="StingrayEuroHits.us" tvg-name="Stingray Euro Hits" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-euro-hits-54022f2ac6.png" tvg-chno="1086" channel-id="StingrayEuroHits.us" tvg-country="CA" tvg-language="eng" group-title="International",Stingray Euro Hits
 https://lotus.stingray.com/manifest/ose-214ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StingrayRememberthe80s.ca" tvg-name="Stingray Remember the 80s" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-remember-the-80s.png" tvg-chno="467" channel-id="StingrayRememberthe80s.ca" tvg-country="CA" tvg-language="eng" group-title="International",Stingray Remember the 80s
 https://d1imh73yrie9zu.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-tqikpnjgwyvj8/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
@@ -1870,7 +1870,7 @@ http://92.114.85.87:8002/play/a00f/index.m3u8
 http://92.114.85.87:8002/play/a00g/index.m3u8
 #EXTINF:-1 tvg-id="ElevenSports4.pl@SD" tvg-name="Eleven Sports 4" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eleven-sports-4-f285951d2f.png" tvg-chno="626" channel-id="ElevenSports4.pl@SD" tvg-country="PL" tvg-language="pol" group-title="Sports",Eleven Sports 4
 http://92.114.85.87:8002/play/a00h/index.m3u8
-#EXTINF:-1 tvg-id="custom.eliminatoriasconcacaf" tvg-name="Eliminatorias CONCACAF" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eliminatorias-concacaf-b06d94cb961301cb08dc.png" tvg-chno="736" channel-id="custom.eliminatoriasconcacaf" tvg-language="spa" group-title="Sports",Eliminatorias CONCACAF
+#EXTINF:-1 tvg-id="custom.eliminatoriasconcacaf" tvg-name="Eliminatorias CONCACAF" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eliminatorias-concacaf-b06d94cb961301cb08dc.png" tvg-chno="736" channel-id="custom.eliminatoriasconcacaf" tvg-language="und" group-title="Sports",Eliminatorias CONCACAF
 https://d29uu6lcvq8u18.cloudfront.net/out/v1/0fc428527c0b4981900340462bc9e390/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.us" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn.png" tvg-chno="627" channel-id="ESPN.us" tvg-country="US" tvg-language="eng" group-title="Sports",ESPN
 http://181.78.197.59:8000/play/a07z/index.m3u8
@@ -2030,7 +2030,7 @@ https://amg17334-amg17334c1-freelivesports-emea-7386.playouts.now.amagi.tv/ts-eu
 https://cdn.rabta.stream/M-Sports/index.m3u8
 #EXTINF:-1 tvg-id="custom.m4sport" tvg-name="M4 Sport" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/m4-sport-0c44a899ae.png" tvg-chno="645" channel-id="custom.m4sport" tvg-country="HU" tvg-language="hun" group-title="Sports",M4 Sport
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
-#EXTINF:-1 tvg-id="MadeinBOTV.it@SD" tvg-name="MadeinBO TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/madeinbo-tv-57567d8c55.png" tvg-chno="1211" channel-id="MadeinBOTV.it@SD" tvg-country="IT" tvg-language="ita" group-title="Sports",MadeinBO TV
+#EXTINF:-1 tvg-id="MadeinBOTV.it@SD" tvg-name="MadeinBO TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/madeinbo-tv-57567d8c55.png" tvg-chno="1211" channel-id="MadeinBOTV.it@SD" tvg-country="IT" tvg-language="und" group-title="Sports",MadeinBO TV
 https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
 #EXTINF:-1 tvg-id="major.league.cricket.com" tvg-name="Major League Cricket" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/major-league-cricket.png" tvg-chno="646" channel-id="major.league.cricket.com" tvg-country="US" tvg-language="eng" group-title="Sports",Major League Cricket
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla
@@ -2136,13 +2136,13 @@ https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
 https://video07.logicahost.com.br/rssports02/rssports02/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rugby-pass-tv-int.png" tvg-id="RugbyPass TV" tvg-name="RugbyPass TV" tvg-chno="1236" channel-id="RugbyPass TV" tvg-country="GB" tvg-language="eng" group-title="Sports",RugbyPass TV
 https://97bf7b92.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9SdWdieVBhc3NUVl9ITFM/playlist.m3u8?ads.wurl_channel=1872&ads.wurl_name=RugbyPassTV&ads.coppa=0&ads.psid=%7BPSID%7D&ads.targetopt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D
-#EXTINF:-1 tvg-id="custom.setantasportmoldova" tvg-name="Setanta Sport Moldova" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/setanta-sports-1-eurasia.png" tvg-chno="784" channel-id="custom.setantasportmoldova" tvg-country="MD" tvg-language="ron" group-title="Sports",Setanta Sport Moldova
+#EXTINF:-1 tvg-id="custom.setantasportmoldova" tvg-name="Setanta Sport Moldova" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/setanta-sports-1-eurasia.png" tvg-chno="784" channel-id="custom.setantasportmoldova" tvg-country="MD" tvg-language="und" group-title="Sports",Setanta Sport Moldova
 http://rr2.vip2ip.com/~301736870633659706B394B427A6F/63395/hls/pl.m3u8
-#EXTINF:-1 tvg-id="custom.setantasportpremiumua" tvg-name="Setanta Sport Premium UA" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/setanta-sports-1-eurasia.png" tvg-chno="785" channel-id="custom.setantasportpremiumua" tvg-country="UA" tvg-language="ukr" group-title="Sports",Setanta Sport Premium UA
+#EXTINF:-1 tvg-id="custom.setantasportpremiumua" tvg-name="Setanta Sport Premium UA" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/setanta-sports-1-eurasia.png" tvg-chno="785" channel-id="custom.setantasportpremiumua" tvg-country="UA" tvg-language="und" group-title="Sports",Setanta Sport Premium UA
 http://rr2.vip2ip.com/~301736870633659706B394B427A6F/82731/hls/pl.m3u8
 #EXTINF:-1 tvg-id="custom.setantasportqazaqstan" tvg-name="Setanta Sport Qazaqstan" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/setanta-sports-1-eurasia.png" tvg-chno="786" channel-id="custom.setantasportqazaqstan" tvg-country="KZ" tvg-language="kaz;rus" group-title="Sports",Setanta Sport Qazaqstan
 http://rr2.vip2ip.com/~301736870633659706B394B427A6F/29837/hls/pl.m3u8
-#EXTINF:-1 tvg-id="custom.setantasports" tvg-name="Setanta Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/setanta-sports-1-eurasia.png" tvg-chno="787" channel-id="custom.setantasports" tvg-country="GB" tvg-language="eng" group-title="Sports",Setanta Sports
+#EXTINF:-1 tvg-id="custom.setantasports" tvg-name="Setanta Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/setanta-sports-1-eurasia.png" tvg-chno="787" channel-id="custom.setantasports" tvg-country="GB" tvg-language="und" group-title="Sports",Setanta Sports
 http://ott.watch/stream/D3FX33QMIH1/313.m3u8
 #EXTINF:-1 tvg-id="custom.setantasports1" tvg-name="Setanta Sports 1" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/setanta-sports-1-eurasia.png" tvg-chno="790" channel-id="custom.setantasports1" tvg-country="RU" tvg-language="eng;rus" group-title="Sports",Setanta Sports 1
 http://cdntv.online/low/9mlxywika2/1021.m3u8
@@ -2158,7 +2158,7 @@ https://636ffd31f0e12.streamlock.net/RacingStream2/RacingStream2/playlist.m3u8
 http://179.60.224.196:8000/play/a0i7/index.m3u8
 #EXTINF:-1 tvg-id="skysports1.nz" tvg-name="SKY SPORTS" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-sports-8cf9998ce00b62692a58.png" tvg-chno="1238" channel-id="skysports1.nz" tvg-country="NZ" tvg-language="eng" group-title="Sports",SKY SPORTS
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/581307.ts
-#EXTINF:-1 tvg-id="custom.skysportsgt" tvg-name="Sky Sports GT" tvg-chno="793" channel-id="custom.skysportsgt" tvg-language="spa" group-title="Sports",Sky Sports GT
+#EXTINF:-1 tvg-id="custom.skysportsgt" tvg-name="Sky Sports GT" tvg-chno="793" channel-id="custom.skysportsgt" tvg-language="und" group-title="Sports",Sky Sports GT
 http://45.171.64.30:2000/play/a08m/index.m3u8
 #EXTINF:-1 tvg-id="sn.tv.com" tvg-name="SN TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sn-tv.png" tvg-chno="668" channel-id="sn.tv.com" tvg-country="GB" tvg-language="som" group-title="Sports",SN TV
 https://linear-502.frequency.stream/dist/plex/502/hls/master/playlist.m3u8
@@ -2242,7 +2242,7 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/19.m3u8
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98.ts
 #EXTINF:-1 tvg-id="TennisChannel2.us@SD" tvg-name="Tennis Channel 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tennis-channel-2.png" tvg-chno="694" channel-id="TennisChannel2.us@SD" tvg-country="US" tvg-language="eng" group-title="Sports",Tennis Channel 2
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
-#EXTINF:-1 tvg-id="Tennis TV Classics" tvg-name="Tennis TV Classics" tvg-chno="1248" channel-id="Tennis TV Classics" tvg-language="eng" tvg-country="GB" group-title="Sports",Tennis TV Classics
+#EXTINF:-1 tvg-id="Tennis TV Classics" tvg-name="Tennis TV Classics" tvg-chno="1248" channel-id="Tennis TV Classics" tvg-language="und" tvg-country="GB" group-title="Sports",Tennis TV Classics
 https://amg01470-amg01470c1-freelivesports-emea-9021.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01470-atpmediaoperationsltdfast-tennistvclassics-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-id="tennis.com" tvg-name="Tennis+" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv-golf-and-tennis-68e8bff175.png" tvg-chno="695" channel-id="tennis.com" tvg-country="US" tvg-language="eng" group-title="Sports",Tennis+
 https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8
