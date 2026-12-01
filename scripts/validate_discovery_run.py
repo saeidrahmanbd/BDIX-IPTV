@@ -803,9 +803,10 @@ def final_mode(playlist, report, baseline, mode):
                 ordering_ok = True
             else:
                 # Small synthetic fixtures used by isolated unit tests may
-                # supply a compact registry; production playlists must carry
-                # the full contract and are independently checked by the
-                # official International playlist validator before publish.
+                # supply a compact registry; report their supplied suffix,
+                # while production playlists are checked against the full
+                # permanent contract by the official International validator.
+                required = category_registry[-4:] or ["International permanent group order"]
                 ordering_ok = groups == expected_present_order
         except SystemExit as exc:
             ordering_ok = False
