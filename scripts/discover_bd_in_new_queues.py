@@ -695,6 +695,8 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
         if is_discovery_queue:
             queue_country = channel_country(a)
             reason = prohibited_channel(a, name, queue_country, discovery=True, iptv_discovery=True)
+            if not reason and queue_country not in {"BD", "IN", "PK"}:
+                reason = "country is unknown or outside Bangladesh/India/Pakistan"
             if not reason and queue_country in {"IN", "PK"}:
                 _, reason = iptv_discovery_genre(a, name)
             if not reason and canonical_channel_name(name) in NON_CHANNEL_PROGRAM_NAMES:
