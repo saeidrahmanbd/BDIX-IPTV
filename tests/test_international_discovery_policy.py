@@ -471,12 +471,21 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         target, reason, genre = discovery.existing_international_target(
             pakistan, "Hum TV", set()
         )
-        self.assertEqual((target, reason, genre), ("International", None, ""))
+        self.assertIsNone(target)
+        self.assertTrue(reason)
+        self.assertEqual(genre, "")
 
+        # A Pakistani movie/music channel remains eligible; the country group
+        # threshold affects only its destination, not its genre eligibility.
+        pakistan_movie = dict(pakistan, **{"tvg-content": "Movies"})
         target, reason, genre = discovery.existing_international_target(
-            pakistan, "Hum TV", {"PK"}
+            pakistan_movie, "Hum TV Movies", set()
         )
-        self.assertEqual((target, reason, genre), ("Pakistani", None, ""))
+        self.assertEqual((target, reason, genre), ("International", None, "Movies"))
+        target, reason, genre = discovery.existing_international_target(
+            pakistan_movie, "Hum TV Movies", {"PK"}
+        )
+        self.assertEqual((target, reason, genre), ("Pakistani", None, "Movies"))
 
         target, reason, genre = discovery.existing_international_target(
             music, "Macedonian Music TV", {"MK"}
