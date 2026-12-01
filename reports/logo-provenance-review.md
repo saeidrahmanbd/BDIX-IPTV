@@ -1,13 +1,13 @@
 # Logo Provenance Review
 
-Generated: **2026-12-01T06:41:39+00:00**
+Generated: **2026-12-01T07:25:31+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **dc0cd2fe1625d95d93e6f8e3b74626790f74dbe2e06cc123586444ebda7a051f**
+- IPTV-Playlist.m3u SHA-256: **5b7113d7e31666131cd9478787e5602eb7e44eee5f741bd90f6a080cd2dc845e**
 - International-Playlist.m3u SHA-256: **d87ffb72447a707e0b40c486d299f2ed738695189d1298adec36dcc9c0ea2501**
 
 ## Provenance status by playlist
@@ -171,6 +171,9 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | setanta-sports-1-eurasia.png | Setanta Sports | custom.setantasports |
 | setanta-sports-1-eurasia.png | Setanta Sports 1 | custom.setantasports1 |
 | setanta-sports-1-eurasia.png | Setanta Sports 3 | custom.setantasports3 |
+| sky-sports-8cf9998ce00b62692a58.png | Sky Sport LaLiga | custom.skysportlaliga |
+| sky-sports-8cf9998ce00b62692a58.png | Sky Sports GT | custom.skysportsgt |
+| sky-sports-8cf9998ce00b62692a58.png | SKY SPORTS | skysports1.nz |
 | sony-entertainment-tv.png | Sony Entertainment TV | SonyEntertainmentTelevision.in@HD |
 | sony-entertainment-tv.png | Sony Entertainment | sony_entertainmaint_hd |
 | sony-max.png | Sony Max HD | SonyMax.in@HD |
