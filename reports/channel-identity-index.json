@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T07:38:40+00:00",
+  "generated": "2026-12-01T08:25:00+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -1309,9 +1309,9 @@
         "Backup",
         "Sports"
       ],
-      "streams": 5,
+      "streams": 6,
       "primary": 1,
-      "backup": 4
+      "backup": 5
     },
     "atnbangla": {
       "names": [
@@ -2466,11 +2466,12 @@
         "channel1.bd"
       ],
       "groups": [
+        "Backup",
         "Review"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "channel16": {
       "names": [
@@ -4992,11 +4993,12 @@
         "custom.tencricket"
       ],
       "groups": [
+        "Backup",
         "Sports"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "custom.tentvprime": {
       "names": [
@@ -6357,9 +6359,9 @@
         "Backup",
         "Bangladesh"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 1,
-      "backup": 2
+      "backup": 3
     },
     "ekhontv": {
       "names": [
@@ -8717,9 +8719,9 @@
         "Backup",
         "Bangladesh"
       ],
-      "streams": 5,
+      "streams": 6,
       "primary": 1,
-      "backup": 4
+      "backup": 5
     },
     "jatv": {
       "names": [
@@ -12234,9 +12236,9 @@
         "Backup",
         "Sports"
       ],
-      "streams": 4,
+      "streams": 6,
       "primary": 1,
-      "backup": 3
+      "backup": 5
     },
     "publicmovies": {
       "names": [
@@ -13438,6 +13440,20 @@
       "primary": 1,
       "backup": 0
     },
+    "siyathatv": {
+      "names": [
+        "Siyatha TV"
+      ],
+      "ids": [
+        "siyathatv.lk@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "skyfolktv": {
       "names": [
         "Sky Folk TV"
@@ -13747,11 +13763,12 @@
         "sonysportsten1.in@hd"
       ],
       "groups": [
+        "Backup",
         "Sports"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "sonysportsten2": {
       "names": [
@@ -13761,11 +13778,12 @@
         "sonysportsten2.in@hd"
       ],
       "groups": [
+        "Backup",
         "Sports"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "sonysportsten3": {
       "names": [
@@ -13804,11 +13822,12 @@
         "sonysportsten5.in@sd"
       ],
       "groups": [
+        "Backup",
         "Sports"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "sonyyay": {
       "names": [
@@ -14147,6 +14166,20 @@
       ],
       "groups": [
         "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "starnews": {
+      "names": [
+        "Star News"
+      ],
+      "ids": [
+        "starnews.bd@sd"
+      ],
+      "groups": [
+        "Bangladesh"
       ],
       "streams": 1,
       "primary": 1,
@@ -14970,11 +15003,12 @@
         "tensports.pk"
       ],
       "groups": [
+        "Backup",
         "Sports"
       ],
-      "streams": 1,
+      "streams": 3,
       "primary": 1,
-      "backup": 0
+      "backup": 2
     },
     "tensportspakistan": {
       "names": [

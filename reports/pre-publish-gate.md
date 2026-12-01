@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-01T07:37:48+00:00**
-Source playlist SHA-256: **5b7113d7e31666131cd9478787e5602eb7e44eee5f741bd90f6a080cd2dc845e**
+Generated: **2026-12-01T08:24:09+00:00**
+Source playlist SHA-256: **b4b719745a8f8e8d39d6a2245c2a2847fb9aac1f40d6e9afcb374ab0a1884019**
 
 Status: **PASS**
 
-- Current entries: **1743**
+- Current entries: **1757**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -21,10 +21,10 @@ Status: **PASS**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
 - Permanently banned channel entries across all IPTV groups: **0**
 - Primary entries missing channel numbers: **0**
-- Primary channel-number sequence issues (non-blocking; existing row order is protected): **233**
-- Numbered review entries: **495**
+- Primary channel-number sequence issues (non-blocking; existing row order is protected): **235**
+- Numbered review entries: **507**
 - Same-ID metadata name conflicts: **1**
-- Orphan Backup entries: **0**
+- Orphan Backup entries: **1**
 - Active rows with incomplete required metadata: **45**
 - tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **0**
@@ -42,7 +42,7 @@ Status: **PASS**
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
 
 ## Channel-Number Sequence Review
-Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **233**.
+Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **235**.
 
 ## Blocking Reasons
 No hard safety blockers detected.
@@ -57,8 +57,9 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
+- orphan Backup entries awaiting owner review: 1
 - active entries with incomplete identity/country/logo metadata: 45
-- Backup/Review/discovery entries still numbered: 495
+- Backup/Review/discovery entries still numbered: 507
 - same-ID metadata name conflicts: 1
 - missing logos: 12
 
