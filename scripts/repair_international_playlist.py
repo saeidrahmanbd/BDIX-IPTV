@@ -237,38 +237,20 @@ def fuzzy_group(name,by_name):
 
 def classify_primary_group(info,current):
  a=attrs(info); name=name_of(info); country=a.get('tvg-country','ZZ').upper()
- language=(a.get('tvg-language','und').split(';')[0] or 'und').lower()
- n=norm(name); current_key=str(current or '').casefold()
- if current_key=='adult':return 'Adult'
- if current_key=='international movies':return 'International Movies'
- if current_key=='international music':return 'International Music'
- movie_re=r'\b(?:movie|movies|cinema|film|films|bollywood|aflam|moviesphere)\b'
- music_re=r'\b(?:music|musix|musica|musique|tunes|xite|v2beat|trace\s*urban|kronehit|cmc\s*tv|eu\s*music|ua\s*music|arabica\s*tv|epic\s*music|totalmusic)\b'
- # New foreign queue candidates are allowed only when their identity clearly
- # indicates a movie or music service; don't promote foreign kids/docs/sports.
- if current_key=='new channels' and country not in {'BD','IN','PK'}:
-  if re.search(movie_re,name,re.I):return 'International Movies'
-  if re.search(music_re,name,re.I):return 'International Music'
+ text=' '.join((name,a.get('tvg-name',''),a.get('tvg-id',''),a.get('channel-id',''),a.get('tvg-content',''),current or ''))
+ if country not in {'BD','IN','PK'} and country not in ISO_CODES:
   return ''
- kids={'babysharktv','bantulthegreat','cartoonnetwork','discoverykids','discoveryfamily','disneychannel','disneyjr','doraemontv','ducktv','epickidsdigital','kartoonchannel','kiddomatix','legochannel','moonbugkids','mrbeananimated','nickbangla','pogo','pbskids','pop','powerkidskartoonchannel','smurftv','strawberryshortcake','teennick','teletubbies','tinypop','tomandjerry','toonamiaftermatheast','toongoggles','toongogglesjunior','zoomoo','wowkidzhindi','wowkidztoamil','wowkidztoelugu','zbcartoon','tooku'}
- if re.search(r'national geographic|cgtn documentary|smithsonian channel|destination america|american heroes channel|law & crime|motortrend|world fishing network|true crime network|love nature',name,re.I):return 'Documentary & Wildlife'
- if current_key=='international' and country not in {'BD','IN','PK'}:
-  if re.search(movie_re,name,re.I):return 'International Movies'
-  if re.search(music_re,name,re.I):return 'International Music'
+ if re.search(r'\b(?:news|religious|religion|faith|devotional|kids?|children|sports?|cricket|football|documentary|wildlife|nature|fashion|adult|xxx)\b',text,re.I):
   return ''
- if current_key=='bangla' or country=='BD':return 'Bangladesh'
+ content=norm(str(a.get('tvg-content','')))
+ movie=bool(re.search(r'\b(?:movie|movies|cinema|film|films|bollywood|aflam)\b',text,re.I)) or content in {'movie','movies','film','films'}
+ music=bool(re.search(r'\b(?:music|musica|musique|tunes|9xm|9x|mtv music|v2beat|trace urban|stingray)\b',text,re.I)) or content in {'music','musics'}
+ if movie == music:
+  return ''
+ if country=='BD':return 'Bangladesh'
  if country=='PK':return 'Pakistani'
- if country=='IN':
-  if n in kids or re.search(r'baby shark|cartoon network|discovery kids|disney|doraemon|duck tv|epic kids|kartoon|kiddo matix|lego channel|moonbug|mr bean animated|nick bangla|pogo|pbs kids|powerkids|smurf tv|strawberry shortcake|teen.?nick|teletubbies|tiny pop|tom and jerry|toonami|toongoggles|zoomoo|wow kidz|zb cartoon|tooku',name,re.I):return 'Kids'
-  if re.search(r'\b(?:sports?|cricket|football|soccer|tennis|racing|motorsport|espn|star sports|sony sports|dd sports)\b',name,re.I):return 'Sports'
-  if language=='ben':return 'Indian Bangla'
-  if re.search(r'music|musix|9xm|9x jalwa|9x jhakaas|9x tashan|7s music|mtv|vh1|stingray|xite|v2beat|now rock|now 70s|now 80s|trace urban|totalmusic|cmt\b|axs tv',name,re.I):return 'Indian Music'
-  if re.search(r'movie|movies|cinema|cineplex|film|pictures|sony max|\bmax 2\b|\bpix\b|the movie club|zee action|pitaara|gravitas',name,re.I):return 'Indian Movies'
-  return 'Indian Entertainment'
- if current_key=='indian':return 'Indian Entertainment'
- if re.search(movie_re,name,re.I):return 'International Movies'
- if re.search(music_re,name,re.I):return 'International Music'
- return ''
+ if country=='IN':return 'Indian Movies' if movie else 'Indian Music'
+ return 'International Movies' if movie else 'International Music'
 
 def main():
  if not PLAYLIST.exists():raise SystemExit('International-Playlist.m3u not found')
