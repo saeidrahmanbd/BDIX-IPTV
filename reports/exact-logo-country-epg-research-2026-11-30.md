@@ -89,3 +89,9 @@ The six primary entries missing language metadata were checked against channel i
 - DanceTV Algorhythm: added the DanceTV family mark used against the exact same stream endpoint in independent channel listings; this is identified as a family mark, not a generic replacement.
 - Persiana Vibe: exact France-feed artwork was added in the main logo source catalogue.
 - Asia Flix TV, Bigscreen TV and Sine Plus: no sufficiently authoritative, exact artwork source was located in this pass. Their logo fields remain missing pending broadcaster/platform evidence; no guessed or generated artwork was assigned.
+
+## Additional IPTV country and language corrections — 2026-12-01
+
+- Cine Canal (`custom.cinecanal`): Argentina (`AR`), Spanish (`spa`), supported by an ARCOTEL channel listing identifying Cine Canal as an Argentina service.
+- DAZN 3 (`custom.dazn3`): Spain (`ES`), Spanish (`spa`), supported by Movistar Plus Spain channel page and Spanish-language programming schedule.
+- The remaining generic YuppTV/International and Sports entries retain blank country or `und` where the exact channel origin/audio language could not be established. Platform availability alone is not treated as broadcaster country.
