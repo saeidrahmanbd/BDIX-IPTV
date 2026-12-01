@@ -1,45 +1,45 @@
 # Update Report
 
-_Last generated: **2026-12-01 08:35 UTC**_
+_Last generated: **2026-12-01 08:59 UTC**_
 
-Source playlist SHA-256: **b4b719745a8f8e8d39d6a2245c2a2847fb9aac1f40d6e9afcb374ab0a1884019**
+Source playlist SHA-256: **a4fac3f7017cffa8ba0d69c306f4e431cb1e8947bbc51e92e23d18458dff3625**
 
 ## Playlist Definitions
 - **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
-- **International-Playlist.m3u — International Playlist:** contains every channel in the Master Playlist, plus additional eligible channels from multiple countries worldwide and an Adult category exclusive to this playlist. It is the expanded superset; adult channels are not included in the Master Playlist and additional entries follow the International Playlist's country- and genre-specific eligibility rules.
+- **International-Playlist.m3u — International Playlist:** contains every channel in the Master Playlist, plus additional eligible channels from multiple countries worldwide and an Adult category exclusive to this playlist. It is the expanded superset; its additional entries follow the International Playlist's country- and genre-specific eligibility rules. Adult channels are not included in the Master Playlist.
 
 | Metric | Current |
 |---|---:|
-| Streams | **1757** |
-| Active Channel Identities | **1155** |
-| Active Primary Streams | **1155** |
+| Streams | **1612** |
+| Active Channel Identities | **1010** |
+| Active Primary Streams | **1010** |
 | Bangladesh | **67** |
 | India | **342** |
 | Backup Stream Entries | **507** |
-| IPTV Local Logos | **99.2%** |
+| IPTV Local Logos | **99.4%** |
 | IPTV EPG Programme Coverage | **PENDING** |
 | IPTV EPG Mapping | **PENDING** |
-| Stream Health Tested | **1757** |
-| Stream Health Failures | **104** |
+| Stream Health Tested | **1612** |
+| Stream Health Failures | **90** |
 | Persistent Failures | **5** |
 | Near-Duplicate URL Families | **8** |
-| Audit findings (review warnings included) | **31** |
+| Audit findings (review warnings included) | **24** |
 | Pre-Publish Gate | **PASS** |
-| Pre-Publish Gate Generated | **2026-12-01T08:34:51+00:00** |
+| Pre-Publish Gate Generated | **2026-12-01T08:58:31+00:00** |
 
 ## Quality Controls 
 - Duplicate stream URLs: **0**
 - Metadata conflicts (canonical primary scope): **0**
-- Same-name / different-ID collisions (canonical primary scope): **2**
+- Same-name / different-ID collisions (canonical primary scope): **1**
 - Cross-queue metadata identity variants: **2**
-- Cross-queue same-name / different-ID collisions: **16**
+- Cross-queue same-name / different-ID collisions: **14**
 - Duplicate primary identities: **0**
 - Primary channel-number collisions: **0**
 - Primary entries missing channel numbers: **0**
-- Logo exceptions: **14**
+- Logo exceptions: **9**
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
-- Alphabetical ordering issues: **17**
+- Alphabetical ordering issues: **15**
 - Signed/tokenized URLs: **10**
 
 ## Safety & Automation
@@ -66,14 +66,14 @@ Source playlist SHA-256: **b4b719745a8f8e8d39d6a2245c2a2847fb9aac1f40d6e9afcb374
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-12-01T08:34:50.290950+00:00** | **CURRENT** |
+| Playlist audit | **2026-12-01T08:58:30.771959+00:00** | **CURRENT** |
 | EPG coverage / two-playlist inventory | **2026-12-01T01:54:48+00:00** | **PENDING — guide missing or freshness not PASS** |
-| Stream health | **2026-12-01T08:35:39+00:00** | **CURRENT** |
-| Pre-publish gate | **2026-12-01T08:34:51+00:00** | **CURRENT** |
+| Stream health | **2026-12-01T08:59:19+00:00** | **CURRENT** |
+| Pre-publish gate | **2026-12-01T08:58:31+00:00** | **CURRENT** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
-- Latest entries change: **1757 → 1757**
-- Latest health failures: **96 → 104**
+- Latest entries change: **1757 → 1612**
+- Latest health failures: **104 → 90**
 
 Historical records are retained in reports/maintenance-history.json.

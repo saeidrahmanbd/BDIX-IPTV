@@ -1,38 +1,38 @@
 # IPTV Playlist Audit
-Generated: **2026-12-01T08:34:50.290950+00:00**
-Source playlist SHA-256: **b4b719745a8f8e8d39d6a2245c2a2847fb9aac1f40d6e9afcb374ab0a1884019**
+Generated: **2026-12-01T08:58:30.771959+00:00**
+Source playlist SHA-256: **a4fac3f7017cffa8ba0d69c306f4e431cb1e8947bbc51e92e23d18458dff3625**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1757**
-- Unique channel IDs: **1220**
-- IDs with multiple streams: **281**
+- Playlist entries: **1612**
+- Unique channel IDs: **1077**
+- IDs with multiple streams: **279**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
-- Same-name / different-ID collisions: **2**
+- Same-name / different-ID collisions: **1**
 - Cross-queue same-ID name variants (review): **2**
-- Cross-queue normalized-name/different-ID groups (review): **17**
+- Cross-queue normalized-name/different-ID groups (review): **15**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **14**
+- Logo exceptions requiring repair: **9**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1757**
+- Logo references checked: **1612**
 - Duplicate primary identities: **0**
-- Potential near-duplicate primary name groups (review only): **14**
+- Potential near-duplicate primary name groups (review only): **12**
 - Primary channel-number collisions: **0**
-- Primary channel-number sequence issues (review only): **235**
+- Primary channel-number sequence issues (review only): **191**
 - Primary entries missing channel numbers: **0**
-- Primary entries missing tvg-country: **27**
+- Primary entries missing tvg-country: **19**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **17**
+- Alphabetical ordering issues: **15**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **10**
@@ -48,14 +48,14 @@ None.
 ## Primary Metadata Completeness
 
 Missing country/language values are informational, not a reason to delete, reclassify, or block otherwise valid channel entries. Only trusted exact-ID source metadata should be used to fill these fields.
-- Active primary entries missing tvg-country: **27**
+- Active primary entries missing tvg-country: **19**
 - Active primary entries missing tvg-language: **0**
 
 | Group | Missing tvg-country | Missing tvg-language |
 |---|---:|---:|
 | Documentary & Wildlife | 1 | 0 |
-| International | 12 | 0 |
-| Sports | 14 | 0 |
+| International | 7 | 0 |
+| Sports | 11 | 0 |
 
 ## Review Queue Country Verification
 
@@ -74,12 +74,10 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 
 - Same normalized name: Amar Bangla [aamarbangla.in] (Indian Bangla); Amar Bangla [amarbangla.bd] (Bangladesh)
 - Same normalized name: ATN Bangla [atnbangla.bd] (Backup); ATN Bangla [atnbangla.bd] (Bangladesh); ATN Bangla [atnbangla.bd@sd] (Review)
-- Same normalized name: Channel 16 [channel16.bd] (Review); Channel 16 [channel16.il] (International)
 - Same normalized name: Colors Bangla [colorsbangla.in@hd] (Indian Bangla); Colors Bangla [colorsbangla.in@sd] (Review)
 - Same normalized name: DBC News [dbcnews.bd] (Backup); DBC News [dbcnews.bd] (Bangladesh); DBC News [dbcnews.bd@sd] (Review)
 - Same normalized name: Duronto TV [durontotv.bd] (Backup); Duronto TV [durontotv.bd] (Kids); Duronto TV [durontotv.bd@sd] (Review)
 - Same normalized name: Ekhon TV [ekhontv.bd] (Backup); Ekhon TV [ekhontv.bd] (Bangladesh); Ekhon TV [ekhontv.bd@sd] (Review)
-- Same normalized name: ESPN 6 [custom.espn6latinamerica] (Backup); ESPN 6 [custom.espn6latinamerica] (Sports); ESPN 6 [espn6hd.sports] (Sports)
 - Same normalized name: G TV [gazitv.bd] (Backup); G TV [gazitv.bd] (Bangladesh); Gazi TV [gazitv.bd@sd] (Review)
 - Same normalized name: Maasranga TV [maasrangatv.bd] (Backup); Maasranga TV [maasrangatv.bd] (Bangladesh); Maasranga TV [maasrangatv.bd@sd] (Review)
 - Same normalized name: ON Sports [onsports.vn@hd] (Sports); ON Sports+ [onsportsplus.vn@sd] (Sports)
@@ -303,9 +301,6 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### colorstamil.in@sd (2 streams)
 - Colors Tamil — Indian Entertainment — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8
 - Colors Tamil — Backup — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/chunklist_b2628000.m3u8
-### comedycentral.us (2 streams)
-- Comedy Central — International — http://190.60.32.178:8178/play/a0eh/index.m3u8
-- Comedy Central — Backup — https://tvsen3.aynaott.com/5fUWDMxZ/index.m3u8
 ### cricketgold.au@sd (4 streams)
 - Cricket Gold — Sports — https://d1nj4u39ja4cn0.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/418.m3u8
 - Cricket Gold — Backup — https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -951,9 +946,6 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### ramdhenu.in@sd (2 streams)
 - Ramdhenu — Indian Music — https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/mpegts
 - Ramdhenu — Backup — https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8
-### rdssocialtv.it (2 streams)
-- RDS Social TV — International — https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8
-- RDS Social TV — Backup — https://tvsen6.aynaott.com/RDSSocialTV/index.m3u8
 ### rengoni.in@sd (4 streams)
 - Rengoni — Indian Entertainment — https://d1msejlow1t3l4.cloudfront.net/fta/rengonitv/playlist.m3u8
 - Rengoni — Backup — https://fta.ektv.in/live/709/master.m3u8
@@ -1200,8 +1192,6 @@ None.
 
 - Apna Punjab TV (Canada) [apnapunjabtv.ca@sd] (Indian Entertainment); Apna Punjab TV (India) [apnapunjabtv.in@sd] (Indian Entertainment)
 - ESPN Premium [custom.espnpremium] (Sports); ESPN Premium (Argentina) [espnpremium.ar@hd] (Sports)
-- Channel Fight [channel.fight.com] (Sports); Fight TV [fighttv.combat] (Sports)
-- MBC [mbcbollywood.ae] (International); MBC TV [mbctv.in@sd] (Indian Entertainment)
 - MyTime Movie Network [mytimemovienetworkeast.us@sd] (International); MyTime Movie Network (Brazil) [mytimemovienetwork.br] (International)
 - ON Sports [onsports.vn@hd] (Sports); ON Sports+ [onsportsplus.vn@sd] (Sports)
 - Quran [custom.quran] (Religious); Quran TV [qurantv.iq] (Religious)
@@ -1282,12 +1272,10 @@ Category block order: OK.
 - **Bangladesh** — **Channel 9** appears after **Channel 52**
 - **Bangladesh** — **SRK** appears after **Star News**
 - **Bangladesh** — **Islamic TV** appears after **Vision 24**
-- **International** — **30A Music** appears after **247 Box TV**
-- **International** — **4 Kurd** appears after **360TuneBox**
-- **International** — **Channel 5 (Singapore)** appears after **Channel 16**
+- **International** — **4 Music** appears after **360TuneBox**
 - **International** — **Tele7music** appears after **Tele Zoukla**
 - **International** — **V2 Beat** appears after **V Classic TV**
-- **International** — **Ócko** appears after **ZICO TV**
+- **International** — **Ócko** appears after **XITE Summer**
 - **Religious** — **Quran TV** appears after **Sharjah Radio Quran**
 - **Sports** — **ESPN2** appears after **ESPN S2**
 - **Sports** — **L1 Max** appears after **L'Equipe**
@@ -1351,7 +1339,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1743**
+- Healthy/local references: **1603**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1360,16 +1348,11 @@ Active playlist entries with missing or invalid logo references. These rows are 
 
 - **Vision Punjab** [visionpunjab.in] — Indian Entertainment — missing — (missing logo reference)
 - **Cinevault Murder and Mayhem** [cinevaultmurder.us] — International — missing — (missing logo reference)
-- **EN | FX2** [fx2] — International — missing — (missing logo reference)
-- **Four in a Bed** [fourinabed.intl] — International — missing — (missing logo reference)
-- **Genie K-Drama** [us2000012kx] — International — missing — (missing logo reference)
 - **Genie K-Movie** [us200001137] — International — missing — (missing logo reference)
 - **RiC today** [rictoday.de@hd] — Kids — missing — (missing logo reference)
 - **Al-Ataba Al-Alawiya Quran TV** [alatabaquran.iq] — Religious — missing — (missing logo reference)
 - **MVMT Culture** [mvmt culture] — Sports — missing — (missing logo reference)
 - **RS Sports 2** [rssports2.sports] — Sports — missing — (missing logo reference)
-- **SportOutdoor tv** [sportoutdoortv.it] — Sports — missing — (missing logo reference)
-- **Tennis TV Classics** [tennis tv classics] — Sports — missing — (missing logo reference)
 - **Sananda TV** [sanandatv.in] — Review — missing — (missing logo reference)
 - **Salam Bangla** [salambangla.in] — Review — missing — (missing logo reference)
 
@@ -1378,7 +1361,7 @@ Active playlist entries with missing or invalid logo references. These rows are 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **14**
+- missing: **9**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
