@@ -256,6 +256,14 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         maintenance = (root / "iptv-maintenance.yml").read_text(encoding="utf-8")
         self.assertNotIn("workflow_run:", maintenance.split("permissions:", 1)[0])
         self.assertEqual(maintenance.count("python scripts/backfill_cross_playlist_metadata.py"), 1)
+        self.assertLess(
+            maintenance.index("python scripts/backfill_cross_playlist_metadata.py"),
+            maintenance.index("python scripts/iptv_metadata_backfill.py"),
+        )
+        self.assertLess(
+            maintenance.index("python scripts/iptv_metadata_backfill.py"),
+            maintenance.index("python scripts/repair_logo_asset_technical_quality.py"),
+        )
         self.assertLess(maintenance.index("python scripts/backfill_cross_playlist_metadata.py"), maintenance.index("python scripts/validate_international_playlist.py"))
         self.assertLess(maintenance.index("python scripts/maintenance_helpers.py canonicalize-extinf"), maintenance.index("python scripts/validate_international_playlist.py"))
         epg = (root / "epg-refresh.yml").read_text(encoding="utf-8")
