@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
 """Discover International candidates under the owner-approved country policy.
 
-Bangladesh and Pakistan allow all genres. India excludes News, all Religious (including
-Islamic), Education/Knowledge, Business/Finance and Farming while allowing Kids/Sports.
-Other countries are Movies/Music only. Adult candidates are allowed in Adult; Fashion TV
-remains legacy-only. New ordinary candidates stay in manual review queues.
+Only dedicated Movies and Music channels from every verified country are eligible.
+Adult, Fashion TV and every other non-Movie/non-Music genre are excluded from new discovery.
 """
 # Owner-authorized policy-alignment retry marker (2026-11-19).
 # [manual-international-discovery] Fresh daily discovery trigger for 2026-11-20.
@@ -191,41 +189,23 @@ def is_adult_channel(a,name):
  return group in {'adult','xxx','adultentertainment','erotic','porn'} or content in {'adult','xxx','porn','erotic','adultentertainment'} or bool(adult_names.search(text))
 
 def discovery_eligibility(a,name,allow_legacy_group=False):
-  """Apply the owner's country-specific policy to new International candidates."""
+  """Only dedicated Movies and Music channels from any verified country qualify."""
   code=country_code(a)
-  # Use a neutral country to run only the global permanent-name/ID ban check.
   permanent_reason=bd_discovery.prohibited_channel(a,name,"US",discovery=True)
   if permanent_reason: return None,permanent_reason,code
-  if is_adult_channel(a,name):
-   return ("Adult",None,code) if not BAD_NAME_RE.search(name) else (None,"test/VOD/non-TV name",code)
-  base,reason,code=policy(a,name,allow_legacy_group=allow_legacy_group)
-  if base is None:
-   return None,reason,code
+  if code not in ISO_CODES: return None,"country is unknown or ambiguous",code
+  if is_adult_channel(a,name): return None,"Adult content is outside the Movies/Music-only discovery policy",code
   text_blob=" ".join((name,a.get("tvg-name",""),a.get("tvg-id",""),a.get("channel-id",""),a.get("group-title",""),a.get("tvg-content","")))
-  if code=="BD":
-   return "Bangladesh",None,code
-  if code=="PK":
-   return "Pakistani",None,code
-  if code not in ISO_CODES:
-   return None,"country is unknown or ambiguous",code
-  if code=="IN":
-   prohibited_india=re.compile(r"\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\b",re.I)
-   if base in {"News","Religious","Documentary & Wildlife"} or prohibited_india.search(text_blob):
-    return None,"Indian News/Religious/Educational/Knowledge/Business/Finance/Farming is prohibited",code
-   if base in {"Kids","Sports"}:
-    return base,None,code
-   if base in {"Indian Bangla","Indian Movies","Indian Music","Indian Entertainment"}:
-    return base,None,code
-   genre=infer_genre(a,name)
-   if genre=="Movies": return "Indian Movies",None,code
-   if genre=="Music": return "Indian Music",None,code
-   return "Indian Entertainment",None,code
-  if base not in {"International Movies","International Music"}:
-   return None,(reason or "only Movies/Music are eligible outside Bangladesh, India and Pakistan"),code
+  if FASHION_RE.search(text_blob): return None,"Fashion TV is outside the Movies/Music-only discovery policy",code
+  if NEWS_NAME_RE.search(text_blob) or NEWS_BRAND_RE.search(text_blob): return None,"News is outside the Movies/Music-only discovery policy",code
+  if RELIGIOUS_RE.search(text_blob) or ISLAMIC_RE.search(text_blob) or KIDS_NAME_RE.search(text_blob) or SPORTS_NAME_RE.search(text_blob) or DOC_NAME_RE.search(text_blob):
+   return None,"non-Movie/Music genre is outside the discovery policy",code
+  base,reason,_=policy(a,name,allow_legacy_group=allow_legacy_group)
+  if reason and base is None: return None,reason,code
   genre=infer_genre(a,name)
-  if genre not in {"Movies","Music"}:
-   return None,"channel is not clearly Movies or Music",code
-  return base,None,code
+  if genre not in {"Movies","Music"}: return None,"channel is not clearly dedicated to Movies or Music",code
+  if base in {"News","Religious","Kids","Sports","Documentary & Wildlife"}: return None,"non-Movie/Music genre is outside the discovery policy",code
+  return ("International Movies" if genre=="Movies" else "International Music"),None,code
 def safe_url(url):
  """Reject credential-bearing streams and proxy/worker relay endpoints."""
  try:
