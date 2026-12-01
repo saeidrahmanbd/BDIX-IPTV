@@ -484,7 +484,7 @@ def iptv_discovery_genre(a: dict[str, str], name: str) -> tuple[str | None, str]
     expanded = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", values)
     for category, pattern in IPTV_FORBIDDEN_CATEGORY_PATTERNS.items():
         if pattern.search(expanded): return None, f"{category} content is not eligible for Indian/Pakistani discovery"
-    if re.search(r"\b(?:sports?|cricket|football|soccer|tennis|kids?|children|cartoon|religious|devotional|education|knowledge|business|finance|farming|agriculture|documentary|wildlife|lifestyle|fashion)\b", expanded, re.I):
+    if re.search(r"\b(?:sports?|cricket|football|soccer|tennis|kids?|children|cartoon|religious|devotional|education|knowledge|business|finance|farming|agriculture|documentary|wildlife|lifestyle|fashion|adult|xxx|porn|erotic)\b", expanded, re.I):
         return None, "non-permitted genre is not eligible for Indian/Pakistani discovery"
     genre_text = " ".join((str(a.get("group-title", "")), str(a.get("tvg-content", "")), values, name)).casefold()
     if re.search(r"\b(?:movie|movies|film|films|cinema)\b", genre_text): return "Movies", ""
