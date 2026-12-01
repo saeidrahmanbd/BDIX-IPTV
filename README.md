@@ -54,7 +54,6 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <!-- CHANNEL_SHOWCASE:START -->
 ## 🖼️ Explore the Channel Collection
 
-A visual selection of five featured channels from each playlist group.
 
 ### 🇧🇩 Bangladesh
 
@@ -176,9 +175,6 @@ A visual selection of five featured channels from each playlist group.
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/quran-tv.png" alt="Quran TV channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%"><strong>+47</strong><br>more channels</td>
 </tr></table>
-
-[Browse all channel artwork](logos/)
-<!-- CHANNEL_SHOWCASE:END -->
 
 ---
 
