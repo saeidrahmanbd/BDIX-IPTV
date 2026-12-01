@@ -233,22 +233,24 @@ FORCED_LANGUAGE_OVERRIDES = {
     "custom.ranacablemusic": ("ben",),
     # Channel-specific US TV directory listing identifies this exact feed as English.
     "poker night in america": ("eng",),
+    # Keep language unknown where the supplied guess conflicts with feed-specific or multilingual evidence.
+    "madeinbotv.it@sd": ("und",),
+    "custom.setantasportmoldova": ("und",),
+    "custom.setantasportpremiumua": ("und",),
+    "custom.setantasports": ("und",),
+    "custom.skysportsgt": ("und",),
+    "custom.eliminatoriasconcacaf": ("und",),
+    "tennis tv classics": ("und",),
     # Google-researched corrections for exact feeds in the 2026-12-01 Gemini review.
     # Genie K-Drama/K-Movie US FAST feeds are English-audio services, not Korean audio.
     "us2000012kx": ("eng",),
     "us200001137": ("eng",),
     # Exact regional channel/feed records.
     "espns2.sports": ("spa",),
-    "madeinbotv.it@sd": ("ita",),
     "nbaantenaplay.intl": ("ron",),
-    "custom.setantasportmoldova": ("ron",),
-    "custom.setantasportpremiumua": ("ukr",),
-    "custom.setantasports": ("eng",),
-    "custom.skysportsgt": ("spa",),
-    "custom.eliminatoriasconcacaf": ("spa",),
     "mma tv": ("eng",),
     "pickle tv": ("eng",),
-    "tennis tv classics": ("eng",),
+    "stingrayeurohits.us": ("eng",),
     "019de785-3bbb-7b94-89d6-5aaa3a3706aa": ("eng",),
 }
 FORCED_COUNTRY_OVERRIDES = {
