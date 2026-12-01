@@ -18,7 +18,7 @@ PLAYLISTS = (
     Path("IPTV-Playlist.m3u"),
     Path("International-Playlist.m3u"),
 )
-TARGETS = (Path("International-Playlist.m3u"),)
+TARGETS = PLAYLISTS
 REPORT = Path("reports/playlist-metadata-backfill.md")
 IPTV_ORG_CHANNELS_URL = "https://iptv-org.github.io/api/channels.json"
 IPTV_ORG_FEEDS_URL = "https://iptv-org.github.io/api/feeds.json"
@@ -386,21 +386,6 @@ def main():
             ),
         }
 
-    main_path = Path("IPTV-Playlist.m3u")
-    summary[main_path.name] = {
-        "entries_changed": 0,
-        "country_fields_filled": 0,
-        "language_fields_filled": 0,
-        "ambiguous_or_unknown": 0,
-        "sha256": hashlib.sha256(main_path.read_bytes()).hexdigest(),
-        "stream_urls_unchanged": True,
-        "entries_missing_country_or_language_after": sum(
-            1 for row in playlist_rows(main_path.read_text(encoding="utf-8-sig"))
-            if row["group"].casefold() not in REVIEW_GROUPS
-            and (not row["attrs"].get("tvg-country", "").strip() or not row["attrs"].get("tvg-language", "").strip())
-        ),
-    }
-
     inventory_hash = {}
     for path in PLAYLISTS:
         actual = url_inventory(path.read_bytes().decode("utf-8-sig"))
@@ -414,10 +399,10 @@ def main():
         "## Source playlist fingerprints", "",
         *[f"- {path.name} SHA-256: **{summary[path.name]['sha256']}**" for path in PLAYLISTS],
         "",
-        "Only missing country/language fields and blank channel-id fields were filled. Country may also come from dedicated country-group labels; generic genre groups are never used as country evidence. Sources: exact playlist tvg-id/channel-id, unique exact channel names, and iptv-org channel/feed metadata. Unresolved broadcast languages are marked und (ISO 639-2 undetermined), never guessed. iptv-org catalogue status: {}.".format(external_status),
+        "Only missing country/language fields, exact `und` language corrections, and blank channel-id fields were filled in both playlists. Country may also come from dedicated country-group labels; generic genre groups are never used as country evidence. Sources: exact playlist tvg-id/channel-id, unique exact channel names, and iptv-org channel/feed metadata. Unresolved broadcast languages are marked und (ISO 639-2 undetermined), never guessed. iptv-org catalogue status: {}.".format(external_status),
         "The script does not modify tvg-id, tvg-name, tvg-logo, tvg-chno, group-title, stream URLs, or Backup/Review/Adult/Not Playing entries. Existing channel-id values are preserved.", "",
         "## Playlist results", "",
-        "| Playlist | Entries changed | Country fields filled | Language fields filled | Channel IDs filled | Country-group fills | Language marked undetermined | Active entries still missing either field | Stream URL inventory | SHA-256 |",
+        "| Playlist | Entries changed | Country fields filled | Language fields filled/corrected | Language corrections | Channel IDs filled | Country-group fills | Language marked undetermined | Active entries still missing either field | Stream URL inventory | SHA-256 |",
         "|---|---:|---:|---:|---:|---:|---|---|",
     ]
     for path in PLAYLISTS:
@@ -425,7 +410,7 @@ def main():
         inv = inventory_hash[path.name]
         lines.append(
             f"| {path.name} | {item.get('entries_changed', 0)} | {item.get('country_fields_filled', 0)} | "
-            f"{item.get('language_fields_filled', 0)} | {item.get('channel_id_fields_filled', 0)} | "
+            f"{item.get('language_fields_filled', 0)} | {item.get('language_fields_corrected', 0)} | {item.get('channel_id_fields_filled', 0)} | "
             f"{item.get('country_fields_filled_from_group', 0)} | {item.get('language_fields_marked_undetermined', 0)} | "
             f"{item.get('entries_missing_country_or_language_after', 0)} | unchanged ({inv[:12]}...) | {item['sha256']} |"
         )
@@ -443,6 +428,7 @@ def main():
             f"  {playlist}: entries changed={item.get('entries_changed', 0)}, "
             f"country={item.get('country_fields_filled', 0)}, "
             f"language={item.get('language_fields_filled', 0)}, "
+            f"language corrected={item.get('language_fields_corrected', 0)}, "
             f"undetermined={item.get('language_fields_marked_undetermined', 0)}, "
             f"remaining gaps={item.get('entries_missing_country_or_language_after', 'n/a')}"
         )
