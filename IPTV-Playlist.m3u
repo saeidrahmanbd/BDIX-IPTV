@@ -1036,7 +1036,7 @@ https://streamer12.vdn.dstreamone.net/saazoawaz/saazoawaz/playlist.m3u8
 https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8
 #EXTINF:-1 tvg-country="IR" tvg-id="FX2" tvg-name="EN | FX2" tvg-chno="995" channel-id="FX2" tvg-language="fas" group-title="International",EN | FX2
 https://toonixhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-country="US" tvg-id="019de785-3bbb-7b94-89d6-5aaa3a3706aa" tvg-name="EPIX TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/epix-tv.png" tvg-chno="996" channel-id="019de785-3bbb-7b94-89d6-5aaa3a3706aa" tvg-language="eng" group-title="International",EPIX TV
+#EXTINF:-1 tvg-country="US" tvg-id="019de785-3bbb-7b94-89d6-5aaa3a3706aa" tvg-name="EPIX TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/epix-tv.png" tvg-chno="996" channel-id="019de785-3bbb-7b94-89d6-5aaa3a3706aa" tvg-language="und" group-title="International",EPIX TV
 https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8
 #EXTINF:-1 tvg-id="EuroIndieMusicChartTV.it@SD" tvg-name="Euro Indie Music Chart TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/euro-indie-music-chart-tv-360p.png" tvg-chno="997" channel-id="EuroIndieMusicChartTV.it@SD" tvg-country="IT" tvg-language="ita" group-title="International",Euro Indie Music Chart TV
 http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
