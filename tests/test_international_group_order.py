@@ -47,21 +47,21 @@ class InternationalGroupOrderTests(unittest.TestCase):
 
     def test_candidate_transition_preserves_registry_and_row_order(self):
         baseline = policy.load_order()
-        before = "#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(baseline) + "\\n"
-        before += f'#EXTINF:-1 group-title="{baseline[0]}",A\\nhttps://a.example/live\\n'
-        before += f'#EXTINF:-1 group-title="{baseline[1]}",B\\nhttps://b.example/live\\n'
+        before = "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(baseline) + "\n"
+        before += f'#EXTINF:-1 group-title="{baseline[0]}",A\nhttps://a.example/live\n'
+        before += f'#EXTINF:-1 group-title="{baseline[1]}",B\nhttps://b.example/live\n'
         after_registry = baseline + ["New Country"]
-        after = "#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(after_registry) + "\\n"
-        after += f'#EXTINF:-1 group-title="{baseline[0]}",A\\nhttps://a.example/live\\n'
-        after += f'#EXTINF:-1 group-title="{baseline[1]}",B\\nhttps://b.example/live\\n'
-        after += '#EXTINF:-1 group-title="New Country",C\\nhttps://c.example/live\\n'
+        after = "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(after_registry) + "\n"
+        after += f'#EXTINF:-1 group-title="{baseline[0]}",A\nhttps://a.example/live\n'
+        after += f'#EXTINF:-1 group-title="{baseline[1]}",B\nhttps://b.example/live\n'
+        after += '#EXTINF:-1 group-title="New Country",C\nhttps://c.example/live\n'
         self.assertTrue(policy.validate_transition(before, after))
 
     def test_candidate_transition_rejects_reordered_rows(self):
         baseline = policy.load_order()
-        header = "#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(baseline) + "\\n"
-        before = header + f'#EXTINF:-1 group-title="{baseline[0]}",A\\nhttps://a.example/live\\n' + f'#EXTINF:-1 group-title="{baseline[1]}",B\\nhttps://b.example/live\\n'
-        after = header + f'#EXTINF:-1 group-title="{baseline[1]}",B\\nhttps://b.example/live\\n' + f'#EXTINF:-1 group-title="{baseline[0]}",A\\nhttps://a.example/live\\n'
+        header = "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(baseline) + "\n"
+        before = header + f'#EXTINF:-1 group-title="{baseline[0]}",A\nhttps://a.example/live\n' + f'#EXTINF:-1 group-title="{baseline[1]}",B\nhttps://b.example/live\n'
+        after = header + f'#EXTINF:-1 group-title="{baseline[1]}",B\nhttps://b.example/live\n' + f'#EXTINF:-1 group-title="{baseline[0]}",A\nhttps://a.example/live\n'
         with self.assertRaises(SystemExit):
             policy.validate_transition(before, after)
 
