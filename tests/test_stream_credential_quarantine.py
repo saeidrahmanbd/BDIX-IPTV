@@ -8,7 +8,9 @@ from stream_credential_policy import (
     classify_sensitive_stream_url,
     is_static_scn_route_selector,
     signed_access_query_keys,
+    unquarantined_sensitive_stream_rows,
 )
+import restore_protected_review as protected_review
 import quarantine_credential_streams as quarantine
 
 
@@ -33,6 +35,42 @@ class StreamCredentialPolicyTests(unittest.TestCase):
         self.assertEqual(
             classify_sensitive_stream_url("https://cdn.example/hls/live/2015525/channel/index.m3u8?width=720"),
             "",
+        )
+
+    def test_review_quarantine_is_not_a_publication_blocker(self):
+        rows = [
+            ("Primary signed", "Sports", "https://cdn.example/live.m3u8?hdnts=opaque"),
+            ("Quarantined signed", "Review", "https://cdn.example/live.m3u8?hdnts=opaque"),
+            ("Backup credentials", "Backup", "http://provider.example/live/a/b/123.ts"),
+        ]
+        self.assertEqual(
+            unquarantined_sensitive_stream_rows(rows),
+            [rows[0], rows[2]],
+        )
+
+    def test_sensitive_primary_and_backup_review_migrations_are_authorized(self):
+        review_info = '#EXTINF:-1 tvg-name="Credential" group-title="Review",Credential'
+        urls = [
+            "http://provider.example/live/account123/password456/123.ts",
+            "https://cdn.example/live.m3u8?hdnts=opaque",
+        ]
+        for source_group in ("Sports", "Backup"):
+            for url in urls:
+                with self.subTest(source_group=source_group, url_type=classify_sensitive_stream_url(url)):
+                    self.assertTrue(
+                        protected_review.is_authorized_primary_to_review_migration(
+                            review_info, url, source_group
+                        )
+                    )
+        self.assertFalse(
+            protected_review.is_authorized_primary_to_review_migration(
+                review_info, "https://direct.example/live.m3u8", "Sports"
+            )
+        )
+        self.assertFalse(
+            protected_review.is_authorized_primary_to_review_migration(
+                review_info, urls[0], "New Channels"
+            )
         )
 
     def test_query_keys_are_case_insensitive(self):

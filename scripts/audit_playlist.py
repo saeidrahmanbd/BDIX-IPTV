@@ -25,6 +25,7 @@ from restore_protected_review import count_unapproved_removed_url_occurrences, p
 from stream_url_identity import stream_url_key
 from stream_credential_policy import (
     classify_sensitive_stream_url, is_static_scn_route_selector,
+    unquarantined_sensitive_stream_rows,
 )
 CATEGORY_ORDER = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani", "International", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Backup", "New Channels", "New Backups", "Review"]
 REGISTRY_ORDER = CATEGORY_ORDER
@@ -311,6 +312,11 @@ for info, url in entries:
         # syntax or embedded credentials. Preserve the row and flag for review.
         advisory_urls.append((display_name(info), attrs(info).get("group-title", "").strip(), url))
 
+sensitive_url_rows = signed_urls + xtream_credential_paths
+quarantined_sensitive_urls = [
+    row for row in sensitive_url_rows if str(row[1] or "").strip() == "Review"
+]
+
 metadata_conflicts = []
 for cid, items in sorted(by_id.items()):
     non_backup = [x for x in items if attrs(x[0]).get("group-title", "").strip() not in PRIMARY_EXCEPTIONS]
@@ -479,7 +485,7 @@ review_queue_country_issues = review_queue_country_errors(
 
 lines = [
     "# IPTV Playlist Audit", "", "Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.", "Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.", "", "## Summary", "",
-    f"- Playlist entries: **{len(entries)}**", f"- Unique channel IDs: **{len(by_id)}**", f"- IDs with multiple streams: **{len(duplicate_ids)}**", f"- Duplicate stream URLs: **{len(duplicate_urls)}**", f"- Metadata conflicts: **{len(metadata_conflicts)}**", f"- Same-name / different-ID collisions: **{len(name_collisions)}**", f"- Cross-queue same-ID name variants (review): **{len(cross_queue_metadata_variants)}**", f"- Cross-queue normalized-name/different-ID groups (review): **{len(cross_queue_name_id_collisions)}**", f"- Cross-country backup collisions: **{len(cross_country_backups)}**", f"- IDs with multiple logo references: **{sum(1 for v in logos_by_id.values() if len(v) > 1)}**", f"- Protected primary-entry changes: **{len(protected_changes)}**", f"- Logo exceptions requiring repair: **{len(logo_exceptions)}**", f"- Missing logos in review queues (review only): **{len(review_logo_exceptions)}**", f"- External logo references (review only): **{len(logo_warnings)}**", f"- Logo references checked: **{sum(logo_counts.values())}**", f"- Duplicate primary identities: **{len(primary_duplicate_ids)}**", f"- Potential near-duplicate primary name groups (review only): **{len(near_duplicate_name_groups)}**", f"- Primary channel-number collisions: **{len(primary_chno_collisions)}**", f"- Primary channel-number sequence issues (review only): **{len(primary_chno_sequence_issues)}**", f"- Primary entries missing channel numbers: **{len(missing_primary_chno)}**", f"- Primary entries missing tvg-country: **{len(missing_primary_country)}**", f"- Primary entries missing tvg-language: **{len(missing_primary_language)}**", f"- Malformed EXTINF entries: **{len(malformed_extinf)}**", f"- Category block-order issues: **{len(category_order_issues)}**", f"- Category registry issues: **{len(category_registry_issues)}**", f"- Alphabetical ordering issues: **{len(alphabetical_order_issues)}**", f"- Suspicious URL credentials/syntax: **{len(suspicious_urls)}**", f"- Unverified provider playback routes (review only): **{len(advisory_urls)}**", f"- Signed/tokenized stream URLs: **{len(signed_urls)}**", f"- Static route-selector parameters (not auth tokens): **{len(static_route_selectors)}**", f"- Embedded Xtream-style credential paths (redacted): **{len(xtream_credential_paths)}**", ""]
+    f"- Playlist entries: **{len(entries)}**", f"- Unique channel IDs: **{len(by_id)}**", f"- IDs with multiple streams: **{len(duplicate_ids)}**", f"- Duplicate stream URLs: **{len(duplicate_urls)}**", f"- Metadata conflicts: **{len(metadata_conflicts)}**", f"- Same-name / different-ID collisions: **{len(name_collisions)}**", f"- Cross-queue same-ID name variants (review): **{len(cross_queue_metadata_variants)}**", f"- Cross-queue normalized-name/different-ID groups (review): **{len(cross_queue_name_id_collisions)}**", f"- Cross-country backup collisions: **{len(cross_country_backups)}**", f"- IDs with multiple logo references: **{sum(1 for v in logos_by_id.values() if len(v) > 1)}**", f"- Protected primary-entry changes: **{len(protected_changes)}**", f"- Logo exceptions requiring repair: **{len(logo_exceptions)}**", f"- Missing logos in review queues (review only): **{len(review_logo_exceptions)}**", f"- External logo references (review only): **{len(logo_warnings)}**", f"- Logo references checked: **{sum(logo_counts.values())}**", f"- Duplicate primary identities: **{len(primary_duplicate_ids)}**", f"- Potential near-duplicate primary name groups (review only): **{len(near_duplicate_name_groups)}**", f"- Primary channel-number collisions: **{len(primary_chno_collisions)}**", f"- Primary channel-number sequence issues (review only): **{len(primary_chno_sequence_issues)}**", f"- Primary entries missing channel numbers: **{len(missing_primary_chno)}**", f"- Primary entries missing tvg-country: **{len(missing_primary_country)}**", f"- Primary entries missing tvg-language: **{len(missing_primary_language)}**", f"- Malformed EXTINF entries: **{len(malformed_extinf)}**", f"- Category block-order issues: **{len(category_order_issues)}**", f"- Category registry issues: **{len(category_registry_issues)}**", f"- Alphabetical ordering issues: **{len(alphabetical_order_issues)}**", f"- Suspicious URL credentials/syntax: **{len(suspicious_urls)}**", f"- Unverified provider playback routes (review only): **{len(advisory_urls)}**", f"- Signed/tokenized stream URLs: **{len(signed_urls)}**", f"- Static route-selector parameters (not auth tokens): **{len(static_route_selectors)}**", f"- Embedded Xtream-style credential paths (redacted): **{len(xtream_credential_paths)}**", f"- Sensitive routes quarantined in Review: **{len(quarantined_sensitive_urls)}**", ""]
 lines += ["", "## Duplicate Stream URL Conflicts", ""]
 if duplicate_urls:
     for key, items in sorted(duplicate_urls.items()):
@@ -682,8 +688,8 @@ if malformed_extinf: raise SystemExit("Malformed EXTINF entries detected; refusi
 if suspicious_urls: raise SystemExit("Suspicious test credentials or malformed URL syntax detected; refusing automatic commit.")
 # Keep the publication gate aligned with the credential classifier above.
 # Static token=scn route selectors are deliberately excluded by the classifier.
-opaque_token_urls = signed_urls + xtream_credential_paths
-if opaque_token_urls: raise SystemExit(f"Opaque token-bearing stream URLs detected ({len(opaque_token_urls)}); refusing automatic publication.")
+opaque_token_urls = unquarantined_sensitive_stream_rows(sensitive_url_rows)
+if opaque_token_urls: raise SystemExit(f"Opaque token-bearing stream URLs remain outside Review quarantine ({len(opaque_token_urls)}); refusing automatic publication.")
 
 # The main playlist is manually curated. Report legacy category/numbering,
 # provisional discovery metadata and logo gaps, but do not reorder, renumber,
