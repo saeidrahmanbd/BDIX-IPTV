@@ -735,14 +735,16 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
         self.assertTrue(reason)
         self.assertEqual(code, "ZZ")
 
-    def test_adult_entries_remain_protected(self):
+    def test_adult_entries_are_excluded_from_new_discovery(self):
         for name, genre, country, ident in (
             ("Adult Channel", "Adult", "US", "AdultChannel.us"),
             ("Penthouse", "Adult", "FR", "Penthouse.fr"),
             ("XXX Network", "XXX", "IN", "XXXNetwork.in"),
         ):
             target, reason, verified = self.eligible(name, genre, country, ident)
-            self.assertEqual((target, reason, verified), ("Adult", None, country))
+            self.assertIsNone(target)
+            self.assertTrue(reason)
+            self.assertEqual(verified, country)
 
     def test_raw_repository_logo_url_is_resolved_to_a_local_asset(self):
         import tempfile
