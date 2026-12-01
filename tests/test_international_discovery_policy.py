@@ -149,7 +149,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 + "\n".join(intl_validator.ATTRIBUTION)
                 + "\n#PLAYLIST-STUDIO-CATEGORIES:"
                 + json.dumps(registry)
-                + '\n#EXTINF:-1 tvg-id="LocalLogo.bd" tvg-name="Local Logo Test" tvg-country="BD" tvg-logo="logos/test.svg" group-title="Bangladesh",Local Logo Test'
+                + '\n#EXTINF:-1 tvg-id="LocalLogo.bd" tvg-name="Local Logo Movie" tvg-country="BD" tvg-content="Movies" tvg-logo="logos/test.svg" group-title="Bangladesh",Local Logo Movie'
                 + "\nhttps://example.org/test.m3u8\n"
             )
             playlist.write_text(content, encoding="utf-8")
@@ -170,7 +170,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 + "\n".join(intl_validator.ATTRIBUTION)
                 + "\n#PLAYLIST-STUDIO-CATEGORIES:"
                 + json.dumps(registry)
-                + '\n#EXTINF:-1 tvg-id="LocalLogo.bd" tvg-name="Local Logo Test" tvg-country="BD" tvg-logo="https://example.org/test.svg" group-title="Bangladesh",Local Logo Test'
+                + '\n#EXTINF:-1 tvg-id="LocalLogo.bd" tvg-name="Local Logo Movie" tvg-country="BD" tvg-content="Movies" tvg-logo="https://example.org/test.svg" group-title="Bangladesh",Local Logo Test'
                 + "\nhttps://example.org/test.m3u8\n"
             )
             playlist.write_text(content, encoding="utf-8")
