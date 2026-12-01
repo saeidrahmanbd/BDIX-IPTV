@@ -4,6 +4,10 @@ _Last generated: **2026-12-01 08:25 UTC**_
 
 Source playlist SHA-256: **b4b719745a8f8e8d39d6a2245c2a2847fb9aac1f40d6e9afcb374ab0a1884019**
 
+## Playlist Definitions
+- **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
+- **International-Playlist.m3u — International Playlist:** primarily a worldwide collection of channels from countries across the world, subject to its separate country- and genre-specific eligibility rules.
+
 | Metric | Current |
 |---|---:|
 | Streams | **1757** |
