@@ -1829,6 +1829,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/epxndj.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
@@ -1876,11 +1877,13 @@
       "reports/logo-source-registry.json"
     ],
     "logos/ewehpt.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
     ],
     "logos/ewwdxf.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
@@ -2313,6 +2316,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/gjwmjv.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
@@ -2426,6 +2430,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/horror-tv.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
@@ -2443,6 +2448,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/idvans.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
@@ -2460,6 +2466,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/imwzux.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
@@ -2540,6 +2547,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/kung-fu.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
@@ -3062,6 +3070,7 @@
       "tests/test_automation_v2_logo_audit.py"
     ],
     "logos/oxsgsi.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
@@ -3628,6 +3637,7 @@
       "tests/test_logo_format_conversion.py"
     ],
     "logos/tensions-tv.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
@@ -3744,6 +3754,7 @@
       "tests/test_duplicate_logo_cleanup_plan.py"
     ],
     "logos/urban-action.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
@@ -3759,6 +3770,7 @@
       "tests/test_automation_v2_iptv_discovery.py"
     ],
     "logos/vfjgky.png": [
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
@@ -11347,6 +11359,7 @@
     ],
     "logos/al-wafa-tarim-tv-1751aa129e150565dedc.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/al-zahra-tv-turkic.png": [
@@ -12266,6 +12279,7 @@
     ],
     "logos/best-thriller-tv-47df1c4bac665b41849e.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bet-cinema.png": [
@@ -13018,6 +13032,7 @@
     ],
     "logos/chrono-d079ab53dc3aff98e736.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/cindie-tv-73d1d00274.png": [
@@ -13575,6 +13590,7 @@
     ],
     "logos/colour-blind-30734029a4468f68a1de.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/comedy-central.png": [
@@ -13624,6 +13640,7 @@
     ],
     "logos/cornhole-tv-59e160c38f6f7ef93699.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/cosmos-tv-7521381461.png": [
@@ -13636,7 +13653,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/cowboy-channel.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/cowboy-movie-channel.png": [
       "IPTV-Playlist.m3u",
@@ -13727,6 +13745,7 @@
     ],
     "logos/dancetv-algorhythm-7d4357f94b7f5a0aa039.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/dancetv-deep-house-district-1080p.png": [
@@ -15487,7 +15506,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/frankenplus-8e39397c146908d900b9.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/friends-tv.png": [
       "International-Playlist.m3u",
@@ -16023,7 +16043,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/highway-thru-hell-57465669971530cb4d6f.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/hindi-hits.png": [
       "IPTV-Playlist.m3u",
@@ -16142,6 +16163,7 @@
     ],
     "logos/horror-tv-42ea26ab858751715c19.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/horse-country.png": [
@@ -17023,6 +17045,7 @@
     ],
     "logos/kung-fu-plus-c4d45f88d717a1110487.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/kuriakos-music-c86ebafd5c.png": [
@@ -17188,6 +17211,7 @@
     ],
     "logos/love-2-hate-tv-bfe1ac5bfc7ccbe86667.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/love-nature-en-espanol-644d23ad51.png": [
@@ -18133,6 +18157,7 @@
     ],
     "logos/muslim-network-tv-f5461dea18e8b5cad104.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/mutv-eb3593ca8e.png": [
@@ -18270,6 +18295,7 @@
     ],
     "logos/nascar-6df5f912964a80b9ca63.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/nash-kinopokaz-b05fcffc7d.png": [
@@ -18849,6 +18875,7 @@
     ],
     "logos/outer-vision-tv-909d3be19b5b3ea0ffb2.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/outersphere.png": [
@@ -18868,6 +18895,7 @@
     ],
     "logos/oye-music-21df8004a7fe160de75f.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/p2m-tv.png": [
@@ -19061,6 +19089,7 @@
     "logos/persiana-vibe-7d4357f94b7f5a0aa039.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/pfl.png": [
@@ -19226,6 +19255,7 @@
     ],
     "logos/popflix-7fa330020296dc492f12.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/popstar-tv-51fa7058c77125c1aa08.png": [
@@ -19426,7 +19456,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/qatar-quran-tv-abd79078b30c00731308.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/qello-concerts-by-stingray.png": [
       "IPTV-Playlist.m3u",
@@ -19593,14 +19624,17 @@
     ],
     "logos/rana-cable-movie-110e9dc15803799c8158.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/rana-cable-music-ef4719d0754ad86d9b95.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/rana-cable-tv-bf3417a53f2193c4ba4a.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ranchenato-tv-fa3be7bb3c.png": [
@@ -20047,6 +20081,7 @@
     ],
     "logos/sci-fi-world-58c0f5bba385ba76cb93.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/scorch-tv-5b001ff8c4.png": [
@@ -20158,6 +20193,7 @@
     ],
     "logos/silent-witness-and-new-tricks-b365a9c76bdd0203e114.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/silk-way-cinema-d08f775e0b.png": [
@@ -20486,6 +20522,7 @@
     ],
     "logos/space-series-eb311bf3232075bf87ab.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sparkle-movies.png": [
@@ -21327,6 +21364,7 @@
     ],
     "logos/tensions-tv-01b59f0a6efe8b0d2522.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tequila-music-tv-f31787c376.png": [
@@ -21378,6 +21416,7 @@
     ],
     "logos/the-islamic-network-tin-tv-38993d50c3f58ec7219a.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/the-movie-club-2.png": [
@@ -22087,6 +22126,7 @@
     ],
     "logos/unchained-tv-f197e989303df8595618.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/undercover-boss-7ce8104a694626c27241.png": [
@@ -22116,6 +22156,7 @@
     ],
     "logos/urban-action-7b1050a7b66295e47a32.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/urban-mix-6ba5172c2e95cc342da5.png": [
@@ -23364,6 +23405,7 @@
     ],
     "logos/vevo-schlager-pop-45dbee1128e77a20fae1.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/vh1.png": [
@@ -23616,6 +23658,7 @@
     ],
     "logos/wild-west-tv-15cb4b83f39765e8658f.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/wildearth.png": [
@@ -23635,7 +23678,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/win-plus-sport-2572a553db0144fba4e9.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/win-sports-632d301f5a.png": [
       "IPTV-Playlist.m3u",
@@ -23645,6 +23689,7 @@
     ],
     "logos/wipeout-xtra-powered-by-banijay-efac5b764ded281d91b5.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/witness-to-justice.png": [
@@ -24434,6 +24479,7 @@
     ],
     "logos/al-wafa-tarim-tv-1751aa129e150565dedc.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/al-zahra-tv-turkic.png": [
@@ -25362,6 +25408,7 @@
     ],
     "logos/best-thriller-tv-47df1c4bac665b41849e.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bet-cinema.png": [
@@ -26116,6 +26163,7 @@
     ],
     "logos/chrono-d079ab53dc3aff98e736.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/cindie-tv-73d1d00274.png": [
@@ -26676,6 +26724,7 @@
     ],
     "logos/colour-blind-30734029a4468f68a1de.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/comedy-central.png": [
@@ -26725,6 +26774,7 @@
     ],
     "logos/cornhole-tv-59e160c38f6f7ef93699.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/cosmos-tv-7521381461.png": [
@@ -26737,7 +26787,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/cowboy-channel.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/cowboy-movie-channel.png": [
       "IPTV-Playlist.m3u",
@@ -26828,6 +26879,7 @@
     ],
     "logos/dancetv-algorhythm-7d4357f94b7f5a0aa039.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/dancetv-deep-house-district-1080p.png": [
@@ -28595,7 +28647,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/frankenplus-8e39397c146908d900b9.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/friends-tv.png": [
       "International-Playlist.m3u",
@@ -29135,7 +29188,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/highway-thru-hell-57465669971530cb4d6f.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/hindi-hits.png": [
       "IPTV-Playlist.m3u",
@@ -29254,6 +29308,7 @@
     ],
     "logos/horror-tv-42ea26ab858751715c19.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/horse-country.png": [
@@ -30141,6 +30196,7 @@
     ],
     "logos/kung-fu-plus-c4d45f88d717a1110487.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/kuriakos-music-c86ebafd5c.png": [
@@ -30307,6 +30363,7 @@
     ],
     "logos/love-2-hate-tv-bfe1ac5bfc7ccbe86667.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/love-nature-en-espanol-644d23ad51.png": [
@@ -31255,6 +31312,7 @@
     ],
     "logos/muslim-network-tv-f5461dea18e8b5cad104.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/mutv-eb3593ca8e.png": [
@@ -31392,6 +31450,7 @@
     ],
     "logos/nascar-6df5f912964a80b9ca63.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/nash-kinopokaz-b05fcffc7d.png": [
@@ -31973,6 +32032,7 @@
     ],
     "logos/outer-vision-tv-909d3be19b5b3ea0ffb2.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/outersphere.png": [
@@ -31992,6 +32052,7 @@
     ],
     "logos/oye-music-21df8004a7fe160de75f.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/p2m-tv.png": [
@@ -32186,6 +32247,7 @@
     "logos/persiana-vibe-7d4357f94b7f5a0aa039.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/pfl.png": [
@@ -32355,6 +32417,7 @@
     ],
     "logos/popflix-7fa330020296dc492f12.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/popstar-tv-51fa7058c77125c1aa08.png": [
@@ -32555,7 +32618,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/qatar-quran-tv-abd79078b30c00731308.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/qello-concerts-by-stingray.png": [
       "IPTV-Playlist.m3u",
@@ -32723,14 +32787,17 @@
     ],
     "logos/rana-cable-movie-110e9dc15803799c8158.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/rana-cable-music-ef4719d0754ad86d9b95.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/rana-cable-tv-bf3417a53f2193c4ba4a.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ranchenato-tv-fa3be7bb3c.png": [
@@ -33179,6 +33246,7 @@
     ],
     "logos/sci-fi-world-58c0f5bba385ba76cb93.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/scorch-tv-5b001ff8c4.png": [
@@ -33291,6 +33359,7 @@
     ],
     "logos/silent-witness-and-new-tricks-b365a9c76bdd0203e114.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/silk-way-cinema-d08f775e0b.png": [
@@ -33624,6 +33693,7 @@
     ],
     "logos/space-series-eb311bf3232075bf87ab.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sparkle-movies.png": [
@@ -34470,6 +34540,7 @@
     ],
     "logos/tensions-tv-01b59f0a6efe8b0d2522.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tequila-music-tv-f31787c376.png": [
@@ -34521,6 +34592,7 @@
     ],
     "logos/the-islamic-network-tin-tv-38993d50c3f58ec7219a.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/the-movie-club-2.png": [
@@ -35231,6 +35303,7 @@
     ],
     "logos/unchained-tv-f197e989303df8595618.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/undercover-boss-7ce8104a694626c27241.png": [
@@ -35260,6 +35333,7 @@
     ],
     "logos/urban-action-7b1050a7b66295e47a32.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/urban-mix-6ba5172c2e95cc342da5.png": [
@@ -36508,6 +36582,7 @@
     ],
     "logos/vevo-schlager-pop-45dbee1128e77a20fae1.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/vh1.png": [
@@ -36760,6 +36835,7 @@
     ],
     "logos/wild-west-tv-15cb4b83f39765e8658f.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/wildearth.png": [
@@ -36779,7 +36855,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/win-plus-sport-2572a553db0144fba4e9.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/win-sports-632d301f5a.png": [
       "IPTV-Playlist.m3u",
@@ -36789,6 +36866,7 @@
     ],
     "logos/wipeout-xtra-powered-by-banijay-efac5b764ded281d91b5.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/witness-to-justice.png": [
