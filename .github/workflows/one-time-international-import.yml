@@ -35,7 +35,9 @@ jobs:
           cp IPTV-Playlist.m3u /tmp/IPTV-Playlist.before.m3u
           cp International-Playlist.m3u /tmp/International-Playlist.before.m3u
       - name: Compile import and organizer
-        run: python -m py_compile scripts/import_iptv_into_international.py scripts/reorganize_international_playlist.py scripts/discover_international_channels.py scripts/validate_international_playlist.py
+        run: python -m py_compile scripts/import_iptv_into_international.py scripts/reorganize_international_playlist.py scripts/discover_international_channels.py scripts/validate_international_playlist.py scripts/international_group_order.py
+      - name: Test permanent International group order
+        run: python -m unittest discover -s tests -p 'test_international_group_order.py'
       - name: Run one-time import and genre-first organization
         run: python scripts/import_iptv_into_international.py
       - name: Refresh International playlist attribution date
