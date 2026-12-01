@@ -249,5 +249,19 @@ class MetadataBackfillTests(unittest.TestCase):
             [line for line in updated.splitlines() if line.startswith(("http://", "https://"))],
         )
 
+    def test_verified_country_and_language_for_cine_canal_and_dazn3(self):
+        playlist = (
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="custom.cinecanal" group-title="International",Cine Canal\n'
+            "https://example.invalid/cinecanal.m3u8\n"
+            '#EXTINF:-1 tvg-id="custom.dazn3" group-title="Sports",DAZN 3\n'
+            "https://example.invalid/dazn3.m3u8\n"
+        )
+        updated, metrics = update_playlist(playlist, {})
+        self.assertIn('tvg-id="custom.cinecanal" tvg-country="AR" tvg-language="spa"', updated)
+        self.assertIn('tvg-id="custom.dazn3" tvg-country="ES" tvg-language="spa"', updated)
+        self.assertIn("https://example.invalid/cinecanal.m3u8", updated)
+        self.assertIn("https://example.invalid/dazn3.m3u8", updated)
+
 if __name__ == "__main__":
     unittest.main()
