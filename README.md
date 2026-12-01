@@ -8,7 +8,7 @@
 
 ### Multi-Country & Sports IPTV Playlists · M3U/M3U8 · XMLTV EPG
 
-BDIX-IPTV maintains two distinct collections: **IPTV-Playlist.m3u is the Master Playlist**, focused primarily on Bangladesh, India, sports and selected international channels, with Pakistani, religious, kids and documentary channels as complementary categories. **International-Playlist.m3u is the worldwide International Playlist**, focused primarily on channels from countries across the world. Both include locally maintained artwork, metadata and access to a shared programme guide.
+BDIX-IPTV maintains two distinct collections: **IPTV-Playlist.m3u is the Master Playlist**, focused primarily on Bangladesh, India, Pakistan, sports and selected international channels, with religious, kids and documentary channels as complementary categories. **International-Playlist.m3u is the worldwide International Playlist**, focused primarily on channels from countries across the world. Both include locally maintained artwork, metadata and access to a shared programme guide.
 
 An independent playlist project for compatible IPTV players—not a streaming service or broadcaster.
 
