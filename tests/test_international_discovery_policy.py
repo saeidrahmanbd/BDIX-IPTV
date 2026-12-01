@@ -614,13 +614,11 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         names.append(discovery.primary_identity({"tvg-id": "E.mk"}, "E Movie"))
         self.assertIn("MK", discovery.qualified_country_groups({"MK": set(names)}))
 
-    def test_category_registry_places_international_after_country_groups(self):
+    def test_category_registry_preserves_permanent_order_and_appends_new_groups(self):
+        baseline = discovery.group_order_policy.load_order()
         registry = discovery.category_registry(["Belarus", "International", "Albania", "Sports", "News"])
-        self.assertLess(registry.index("Albania"), registry.index("Belarus"))
-        self.assertLess(registry.index("Belarus"), registry.index("International"))
-        self.assertLess(registry.index("International"), registry.index("News"))
-        self.assertLess(registry.index("News"), registry.index("Fashion TV"))
-        self.assertLess(registry.index("Fashion TV"), registry.index("Sports"))
+        self.assertEqual(registry[:len(baseline)], baseline)
+        self.assertEqual(registry[len(baseline):], ["Albania", "Belarus", "News"])
 
 
     def test_foreign_primary_country_groups_require_explicit_movie_music_content(self):
