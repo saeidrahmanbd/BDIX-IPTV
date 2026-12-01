@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T15:52:13+00:00",
+  "generated": "2026-12-01T17:12:39+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -217,37 +217,42 @@
     },
     "9xjhakaas": {
       "names": [
-        "9X Jhakaas"
+        "9X Jhakaas",
+        "9X Jhakaas (1080p)"
       ],
       "ids": [
         "9xjhakaas.in@sd"
       ],
       "groups": [
         "Backup",
-        "Indian Music"
+        "Indian Music",
+        "New Backups"
       ],
-      "streams": 2,
-      "primary": 1,
+      "streams": 3,
+      "primary": 2,
       "backup": 1
     },
     "9xm": {
       "names": [
-        "9XM"
+        "9XM",
+        "9XM (1080p)"
       ],
       "ids": [
         "9xm.in@sd"
       ],
       "groups": [
         "Backup",
-        "Indian Music"
+        "Indian Music",
+        "New Backups"
       ],
-      "streams": 5,
-      "primary": 1,
+      "streams": 6,
+      "primary": 2,
       "backup": 4
     },
     "9xtashan": {
       "names": [
-        "9X Tashan"
+        "9X Tashan",
+        "9X Tashan (1080p)"
       ],
       "ids": [
         "9xtashan.in@sd"
@@ -255,10 +260,11 @@
       "groups": [
         "Backup",
         "Indian Music",
+        "New Backups",
         "Review"
       ],
-      "streams": 6,
-      "primary": 2,
+      "streams": 7,
+      "primary": 3,
       "backup": 4
     },
     "a2imusic": {
@@ -1747,14 +1753,16 @@
         "Boishakhi TV"
       ],
       "ids": [
-        "boishakhitv.bd"
+        "boishakhitv.bd",
+        "boishakhitv.bd@sd"
       ],
       "groups": [
         "Backup",
-        "Bangladesh"
+        "Bangladesh",
+        "New Backups"
       ],
-      "streams": 3,
-      "primary": 1,
+      "streams": 4,
+      "primary": 2,
       "backup": 2
     },
     "bolentertainment": {
@@ -1893,6 +1901,20 @@
       ],
       "groups": [
         "Indian Music"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "bsfilm": {
+      "names": [
+        "BS Film (576p)"
+      ],
+      "ids": [
+        "bsfilm.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -2238,6 +2260,20 @@
       ],
       "groups": [
         "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "cinejomjomat": {
+      "names": [
+        "Cine Jomjomat (1080p)"
+      ],
+      "ids": [
+        "cinejomjomat.in@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -4938,17 +4974,19 @@
     },
     "ddnational": {
       "names": [
-        "DD National"
+        "DD National",
+        "DD National (576p)"
       ],
       "ids": [
         "ddnational.in@sd"
       ],
       "groups": [
         "Backup",
-        "Indian Entertainment"
+        "Indian Entertainment",
+        "New Backups"
       ],
-      "streams": 3,
-      "primary": 1,
+      "streams": 4,
+      "primary": 2,
       "backup": 2
     },
     "ddodia": {
@@ -8400,6 +8438,20 @@
       "primary": 1,
       "backup": 0
     },
+    "mangomobiletv": {
+      "names": [
+        "Mango Mobile TV (1080p)"
+      ],
+      "ids": [
+        "mangomobiletv.in@hd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "manoranjangrand": {
       "names": [
         "Manoranjan Grand"
@@ -9392,6 +9444,20 @@
       "primary": 1,
       "backup": 0
     },
+    "nantv": {
+      "names": [
+        "NAN TV (720p)"
+      ],
+      "ids": [
+        "nantv.bd@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "nascar.intl": {
       "names": [
         "Nascar"
@@ -9415,6 +9481,20 @@
       ],
       "groups": [
         "Documentaries"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "nattuvartha": {
+      "names": [
+        "Nattuvartha (1080p)"
+      ],
+      "ids": [
+        "nattuvartha.in@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -10190,6 +10270,20 @@
       "streams": 2,
       "primary": 1,
       "backup": 1
+    },
+    "pashto1": {
+      "names": [
+        "Pashto 1 (1080p)"
+      ],
+      "ids": [
+        "pashto1.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "pbsarts": {
       "names": [
@@ -14836,7 +14930,8 @@
     },
     "zeebangla": {
       "names": [
-        "Zee Bangla"
+        "Zee Bangla",
+        "Zee Bangla HD (720p)"
       ],
       "ids": [
         "zeebangla.in@hd",
@@ -14845,10 +14940,11 @@
       "groups": [
         "Backup",
         "Indian Bangla",
+        "New Backups",
         "Review"
       ],
-      "streams": 6,
-      "primary": 2,
+      "streams": 7,
+      "primary": 3,
       "backup": 4
     },
     "zeecinema": {
@@ -14860,6 +14956,34 @@
       ],
       "groups": [
         "Indian Movies"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "zeedilse": {
+      "names": [
+        "Zee Dil Se (1080p)"
+      ],
+      "ids": [
+        "zeedilse.in@hd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "zeehorrornights": {
+      "names": [
+        "Zee Horror Nights (1080p)"
+      ],
+      "ids": [
+        "zeehorrornights.in@hd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -14888,6 +15012,20 @@
       ],
       "groups": [
         "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "zeesouthflix": {
+      "names": [
+        "Zee South Flix (1080p)"
+      ],
+      "ids": [
+        "zeesouthflix.in@hd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -14945,6 +15083,20 @@
       ],
       "groups": [
         "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "zodiaktv": {
+      "names": [
+        "Zodiak TV (1080p)"
+      ],
+      "ids": [
+        "zodiaktv.in@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,

@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-01T15:50:59+00:00**
-Source playlist SHA-256: **713e1f1f04105f336386f6c495ad1ca0438633d581a4ba182d5b0b26c2a85c18**
+Generated: **2026-12-01T17:11:26+00:00**
+Source playlist SHA-256: **15bd95e2d58d90fd2b66407861eb73df2fe662b3d6ee3fadda25563e2352ad2e**
 
 Status: **PASS**
 
-- Current entries: **1618**
+- Current entries: **1634**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,8 +27,8 @@ Status: **PASS**
 - Orphan Backup entries: **3**
 - Active rows with incomplete required metadata: **32**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **0**
-- Raw resolution/geoblock name tags: **0**
+- Entries missing tvg-language: **16**
+- Raw resolution/geoblock name tags: **15**
 - Missing logos in active groups: **7**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **2**
 - External logo URLs: **0**
@@ -59,9 +59,12 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 - orphan Backup entries awaiting owner review: 3
 - active entries with incomplete identity/country/logo metadata: 32
+- entries missing tvg-language: 16
 - Backup/Review/discovery entries still numbered: 513
 - same-ID metadata name conflicts: 1
+- raw resolution/geoblock tags in channel names: 15
 - missing logos: 7
+- New queue candidates pending owner review: 2
 
 ## Review-queue logo gaps
 
@@ -76,11 +79,26 @@ These entries have no verified local logo available yet. They remain in the revi
 
 ## Raw name tags
 
-None.
+- **NAN TV (720p)** — New Channels
+- **BS Film (576p)** — New Channels
+- **Cine Jomjomat (1080p)** — New Channels
+- **Mango Mobile TV (1080p)** — New Channels
+- **Nattuvartha (1080p)** — New Channels
+- **Pashto 1 (1080p)** — New Channels
+- **Zee Dil Se (1080p)** — New Channels
+- **Zee Horror Nights (1080p)** — New Channels
+- **Zee South Flix (1080p)** — New Channels
+- **Zodiak TV (1080p)** — New Channels
+- **Zee Bangla HD (720p)** — New Backups
+- **9X Jhakaas (1080p)** — New Backups
+- **9XM (1080p)** — New Backups
+- **9X Tashan (1080p)** — New Backups
+- **DD National (576p)** — New Backups
 
 ## Queue validation
 
-Queue country checks completed.
+- BS Film (576p) has provisional/unverified queue country PK
+- Pashto 1 (1080p) has provisional/unverified queue country PK
 
 ## Missing local logo files
 

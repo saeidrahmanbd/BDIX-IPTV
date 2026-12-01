@@ -1,8 +1,8 @@
 # Update Report
 
-_Last generated: **2026-12-01 15:52 UTC**_
+_Last generated: **2026-12-01 17:12 UTC**_
 
-Source playlist SHA-256: **713e1f1f04105f336386f6c495ad1ca0438633d581a4ba182d5b0b26c2a85c18**
+Source playlist SHA-256: **15bd95e2d58d90fd2b66407861eb73df2fe662b3d6ee3fadda25563e2352ad2e**
 
 ## Playlist Definitions
 - **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
@@ -10,29 +10,29 @@ Source playlist SHA-256: **713e1f1f04105f336386f6c495ad1ca0438633d581a4ba182d5b0
 
 | Metric | Current |
 |---|---:|
-| Streams | **1618** |
+| Streams | **1634** |
 | Active Channel Identities | **1010** |
 | Active Primary Streams | **1010** |
 | Bangladesh | **67** |
 | India | **342** |
 | Backup Stream Entries | **513** |
 | IPTV Local Logos | **99.4%** |
-| IPTV EPG Programme Coverage | **45%** |
-| IPTV EPG Mapping | **50.5%** |
-| Stream Health Tested | **1618** |
-| Stream Health Failures | **133** |
+| IPTV EPG Programme Coverage | **PENDING** |
+| IPTV EPG Mapping | **PENDING** |
+| Stream Health Tested | **1634** |
+| Stream Health Failures | **142** |
 | Persistent Failures | **5** |
 | Near-Duplicate URL Families | **8** |
 | Audit findings (review warnings included) | **24** |
 | Pre-Publish Gate | **PASS** |
-| Pre-Publish Gate Generated | **2026-12-01T15:50:59+00:00** |
+| Pre-Publish Gate Generated | **2026-12-01T17:11:26+00:00** |
 
 ## Quality Controls 
 - Duplicate stream URLs: **0**
 - Metadata conflicts (canonical primary scope): **0**
 - Same-name / different-ID collisions (canonical primary scope): **1**
-- Cross-queue metadata identity variants: **2**
-- Cross-queue same-name / different-ID collisions: **14**
+- Cross-queue metadata identity variants: **3**
+- Cross-queue same-name / different-ID collisions: **15**
 - Duplicate primary identities: **0**
 - Primary channel-number collisions: **0**
 - Primary entries missing channel numbers: **0**
@@ -56,24 +56,24 @@ Source playlist SHA-256: **713e1f1f04105f336386f6c495ad1ca0438633d581a4ba182d5b0
 - **Backup Stream Entries** count playlist rows, not independent CDN/origin infrastructures. Backup independence is reviewed separately.
 
 ## EPG
-- EPG IDs audited: **1010**
-- Mapped: **510 (50.5%)**
-- Current/future programme coverage: **459/1010 (45.4%)**
-- No mapping: **500**
-- EPG metric scope: **IPTV-Playlist.m3u published-guide row (verified against both current playlist inventories)**
+- EPG IDs audited: **PENDING — guide not current**
+- Mapped: **PENDING — no current validated guide**
+- Current/future programme coverage: **PENDING — no current validated guide**
+- No mapping: **PENDING — guide not current**
+- EPG metric scope: **IPTV-Playlist.m3u published-guide row (awaiting a valid, fresh published guide)**
 - Programme coverage and freshness are measured from the published XMLTV; technical validation checks data integrity, not upstream licensing.
 
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-12-01T15:50:58.192867+00:00** | **CURRENT** |
-| EPG coverage / two-playlist inventory | **2026-12-01T12:24:25+00:00** | **CURRENT** |
-| Stream health | **2026-12-01T15:52:12+00:00** | **CURRENT** |
-| Pre-publish gate | **2026-12-01T15:50:59+00:00** | **CURRENT** |
+| Playlist audit | **2026-12-01T17:11:25.225594+00:00** | **CURRENT** |
+| EPG coverage / two-playlist inventory | **2026-12-01T12:24:25+00:00** | **PENDING — guide missing or freshness not PASS** |
+| Stream health | **2026-12-01T17:12:39+00:00** | **CURRENT** |
+| Pre-publish gate | **2026-12-01T17:11:26+00:00** | **CURRENT** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
-- Latest entries change: **1618 → 1618**
-- Latest health failures: **184 → 133**
+- Latest entries change: **1618 → 1634**
+- Latest health failures: **133 → 142**
 
 Historical records are retained in reports/maintenance-history.json.
