@@ -71,6 +71,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "redapple21.us@sd": ("eng",),
             "custom.ranacablemusic": ("ben",),
             "poker night in america": ("eng",),
+            "channel16.il": ("heb",),
         }
         for channel_id, languages in expected.items():
             with self.subTest(channel_id=channel_id):
@@ -85,6 +86,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "almahditv.us": "US",
             "weatherspy.in@sd": "IN",
             "metaleitortv.us@sd": "US",
+            "channel16.il": "IL",
         }
         for channel_id, country in expected.items():
             with self.subTest(channel_id=channel_id):
@@ -106,6 +108,8 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "#EXTM3U\n"
             '#EXTINF:-1 tvg-id="WeatherSpy.in@SD" tvg-name="WeatherSpy (India)" tvg-language="und" group-title="Documentary & Wildlife",WeatherSpy (India)\n'
             "https://example.invalid/weather.m3u8\n"
+            '#EXTINF:-1 tvg-id="Channel16.il" tvg-name="Channel 16" tvg-country="BD" tvg-language="ben" group-title="International",Channel 16\n'
+            "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8\n"
             '#EXTINF:-1 tvg-id="MetaleitorTV.us@SD" tvg-name="Metaleitor TV" tvg-language="und" group-title="International",Metaleitor TV\n'
             "https://example.invalid/metaleitor.m3u8\n"
             '#EXTINF:-1 tvg-id="BestActionTV.intl" tvg-name="Best Action TV" tvg-language="und" group-title="International",Best Action TV\n'
@@ -123,6 +127,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
         )
         updated, metrics = metadata.update_playlist(playlist, {})
         self.assertIn('tvg-id="WeatherSpy.in@SD" tvg-name="WeatherSpy (India)" tvg-country="IN" tvg-language="hin"', updated)
+        self.assertIn('tvg-id="Channel16.il" tvg-name="Channel 16" tvg-country="IL" tvg-language="heb"', updated)
         self.assertIn('tvg-id="MetaleitorTV.us@SD" tvg-name="Metaleitor TV" tvg-country="US" tvg-language="spa"', updated)
         self.assertIn('tvg-id="BestActionTV.intl" tvg-name="Best Action TV" tvg-language="eng"', updated)
         self.assertIn('tvg-id="RedApple21.us@SD" tvg-name="Red Apple 21" tvg-country="US" tvg-language="eng"', updated)
@@ -135,8 +140,8 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             [line for line in updated.splitlines() if line.startswith(("http://", "https://"))],
         )
         self.assertEqual(metrics["country_fields_filled"], 2)
-        self.assertEqual(metrics["language_fields_corrected"], 7)
-        self.assertEqual(metrics["country_fields_corrected"], 1)
+        self.assertEqual(metrics["language_fields_corrected"], 8)
+        self.assertEqual(metrics["country_fields_corrected"], 2)
 
     def test_epix_country_is_known_but_audio_language_remains_unverified(self):
         channel_id = "019de785-3bbb-7b94-89d6-5aaa3a3706aa"
