@@ -188,7 +188,6 @@ FORCED_LANGUAGE_OVERRIDES = {
     "cinevault80s.us": ("eng",),
     "comedytv.us@sd": ("eng",),
     "drybarcomedyplus.us@sd": ("eng",),
-    "019de785-3bbb-7b94-89d6-5aaa3a3706aa": ("eng",),
     "greatentertainmenttelevision.us": ("eng",),
     "019de785-3bd7-7f2e-bd91-7b0fca28970f": ("eng",),
     "positivtv.intl": ("eng",),
