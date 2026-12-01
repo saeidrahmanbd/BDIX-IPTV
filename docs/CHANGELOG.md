@@ -5,48 +5,66 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-11-30 — `IPTV-Playlist.m3u`
+### 2026-12-01 — `IPTV-Playlist.m3u`
 
-- New channel identities: **0**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- New channel identities: **7**
+- Channel identities removed: **182**
+- Stream URLs added / removed: **22 / 307**
 - Backup URL updates: **0**
-- Logo reference changes: **1856**
-- Replaced channel identities: **0**
-- Duplicate URL occurrences removed: **0**
-
-<!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-11-30 — `International-Playlist.m3u`
-
-- New channel identities: **33**
-- Channel identities removed: **8**
-- Stream URLs added / removed: **56 / 9**
-- Backup URL updates: **0**
-- Logo reference changes: **5**
+- Logo reference changes: **32**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- DD Uttar Pradesh
-- Powran Media [ ]
-- Zee Telugu
-- Apna Punjab TV (India)
-- Ayush Next Communication Network
-- Bol Entertainment
-- Bollywood Masala
-- CC NET
-- CCTV Kunnamkulam
-- Citi Channel Online
+- Star News
+- Malabar Channel
+- NAN TV (720p)
+- BS Film (576p)
+- Nattuvartha (1080p)
+- Pashto 1 (1080p)
+- Boishakhi TV
 
 Removed channel identities (up to 10):
-- Unique TV
-- Az Cinema
-- Cedros TV
-- FilmUA Live
-- NAN TV
-- TVP ABC
-- VCV
-- Film Mania Romania (576i)
+- Deshi TV Bangla
+- Rana Cable TV
+- Colors Cineplex Bollywood
+- Colors Cineplex Superhits
+- Sony Wah
+- Star Utsav Movies
+- NDTV Good Times
+- Sony Pal
+- Star Utsav
+- 1HD Music Television
+
+<!-- playlist-changelog:International-Playlist.m3u -->
+### 2026-12-01 — `International-Playlist.m3u`
+
+- New channel identities: **312**
+- Channel identities removed: **5**
+- Stream URLs added / removed: **638 / 7**
+- Backup URL updates: **0**
+- Logo reference changes: **20**
+- Replaced channel identities: **1**
+- Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- Primired [ ]
+- Amar Bangla
+- Discovery Bangla
+- Islamic TV
+- Madani Channel Bangla
+- Matribhumi TV
+- NK TV Bangla
+- Rajdhani TV
+- T Sports
+- Vantage Music
+
+Removed channel identities (up to 10):
+- Abdulmajeed Abdullah
+- Kronehit
+- Travel XP Bangla
+- Ayush Next Communication Network
+- CCTV Kunnamkulam
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
