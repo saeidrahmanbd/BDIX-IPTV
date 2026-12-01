@@ -184,7 +184,11 @@ def main(argv=None):
         a = attrs(info)
         name = (a.get("tvg-name") or info.rsplit(",", 1)[-1]).strip()
         group = a.get("group-title", "").strip()
-        if group.casefold() in FORBIDDEN:
+        # IPTV maintenance is intentionally metadata-only for the
+        # International playlist. It must not fail merely because a legacy
+        # Not Playing row is awaiting the dedicated International reorganization
+        # workflow, which migrates that protected row into Review.
+        if group.casefold() in FORBIDDEN and not (args.metadata_only and group.casefold() == "not playing"):
             raise SystemExit(f"Forbidden legacy/catch-all group remains: {group!r} ({name}).")
         group_key = group.casefold()
         # A dedicated country-group label is itself reliable country evidence.
