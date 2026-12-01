@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="assets/hero.svg?v=5"
+<img src="assets/bdix-iptv-hero.webp"
      alt="BDIX-IPTV — Master and International IPTV playlists, multi-country channels, sports and shared XMLTV EPG"
      width="100%">
 
