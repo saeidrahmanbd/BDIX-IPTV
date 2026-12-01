@@ -87,36 +87,52 @@ def foreign_movie_music_error(a, name, country_code):
 GENRE_GROUPS_WITH_FOREIGN_RESTRICTIONS = {"news","religious","documentary & wildlife","fashion tv","kids","sports"}
 
 def genre_group_policy_error(a, name, group):
-    """Require Movies/Music for every country in International-Playlist.m3u."""
+    """Enforce the same country-specific policy used by discovery and recovery."""
     key=(group or "").strip().casefold()
-    # Manual Review and alternate streams are retained without promotion.
-    if key in {"backup","backups","review","not playing","new channels","new backups","new backup"}:
+    # Review/Backup/discovery queues are quarantined from Xtream; preserve their legacy rows for audit.
+    if key == "fashion tv":
+        return "" if discovery.FASHION_RE.search(name) else "Fashion TV group contains a non-Fashion TV channel"
+    if key in {"backup","review","new channels","new backups","new backup","adult","test"}:
         return ""
-    code=discovery.country_code(a)
+    fixed_country = {
+        "bangladesh":"BD", "pakistani":"PK", "indian bangla":"IN",
+        "indian movies":"IN", "indian music":"IN", "indian entertainment":"IN",
+    }
+    dynamic_country = {
+        discovery.country_group(code).casefold(): code
+        for code in discovery.ISO_CODES if code not in {"BD", "IN", "PK"} and discovery.country_group(code)
+    }
+    code=fixed_country.get(key) or dynamic_country.get(key) or discovery.country_code(a)
     if code=="ZZ":
         return "country is unknown; keep ambiguous entry in Review"
     policy_attrs=dict(a)
     policy_attrs["group-title"]="International"
     policy_attrs["tvg-country"]=code
-    target, reason, verified = discovery.discovery_eligibility(
-        policy_attrs, name, allow_legacy_group=True
-    )
-    if target is None or reason or verified != code:
-        return reason or "channel is not clearly dedicated to Movies or Music"
+    policy_target, policy_reason, _ = discovery.policy(policy_attrs,name,allow_legacy_group=True)
+    text_blob=" ".join((name,a.get("tvg-name",""),a.get("tvg-id",""),a.get("channel-id",""),a.get("tvg-content",""),group or ""))
+    indian_forbidden=re.compile(r"\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\b",re.I)
+    if code=="IN":
+        # Exact verified lifestyle identity: the NDTV prefix must not turn
+        # NDTV Good Times into a news channel. Keep this exception narrow to
+        # its canonical ID and correct Indian Entertainment group.
+        identity=(a.get("tvg-id") or a.get("channel-id") or "").strip().casefold()
+        if key=="indian entertainment" and identity=="ndtvgoodtimes.in@sd":
+            return ""
+        if key in {"news","religious"} or policy_target in {"News","Religious"} or discovery.NEWS_NAME_RE.search(text_blob) or discovery.NEWS_BRAND_RE.search(text_blob) or discovery.RELIGIOUS_RE.search(text_blob) or discovery.ISLAMIC_RE.search(text_blob):
+            return "India excludes News and all Religious channels, including Islamic"
+        if key=="documentary & wildlife" or policy_target=="Documentary & Wildlife" or indian_forbidden.search(text_blob):
+            return "India excludes Educational/Knowledge, Business/Finance and Farming"
+        allowed_indian_groups={"indian bangla","indian movies","indian music","indian entertainment","kids","sports"}
+        if key not in allowed_indian_groups:
+            return "India channels must use the fixed Indian groups or the allowed Kids/Sports groups"
+        return ""
+    if code=="BD":
+        return "" if key=="bangladesh" else "Bangladesh channels must use the fixed Bangladesh group"
+    if code=="PK":
+        return "" if key in {"pakistani","international"} else "Pakistan channels must use the Pakistani group only when the five-identity threshold is met; otherwise use International"
     genre=discovery.infer_genre(policy_attrs,name)
     if genre not in {"Movies","Music"}:
-        return "International playlist is Movies/Music only for every country"
-    expected = {
-        "BD": {"bangladesh"},
-        "PK": {"pakistani","international"},
-        "IN": {"indian movies","indian music"},
-    }.get(code)
-    if expected is not None and key not in expected:
-        return f"country {code} channel must use its approved Movies/Music group"
-    if code not in {"BD","IN","PK"}:
-        dynamic = discovery.country_group(code).casefold()
-        if key not in {dynamic,"international", "international movies", "international music"}:
-            return f"foreign channel must use {dynamic!r} or International"
+        return "countries other than Bangladesh, India and Pakistan are Movies/Music only"
     return ""
 
 
