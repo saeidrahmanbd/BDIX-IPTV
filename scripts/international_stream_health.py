@@ -323,7 +323,9 @@ def validate_rendered_playlist(playlist_text):
     baseline = international_policy.group_order_policy.load_order()
     has_permanent_contract = registry[:len(baseline)] == baseline
     if has_permanent_contract:
-        if REVIEW not in registry or registry.index(REVIEW) > registry.index("New Channels"):
+        if REVIEW not in registry or (
+            "New Channels" in registry and registry.index(REVIEW) > registry.index("New Channels")
+        ):
             raise ValueError("Review must be present before the New Channels discovery queue")
 
     seen_urls = set()
