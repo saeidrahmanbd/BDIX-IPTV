@@ -95,3 +95,10 @@ The six primary entries missing language metadata were checked against channel i
 - Cine Canal (`custom.cinecanal`): Argentina (`AR`), Spanish (`spa`), supported by an ARCOTEL channel listing identifying Cine Canal as an Argentina service.
 - DAZN 3 (`custom.dazn3`): Spain (`ES`), Spanish (`spa`), supported by Movistar Plus Spain channel page and Spanish-language programming schedule.
 - The remaining generic YuppTV/International and Sports entries retain blank country or `und` where the exact channel origin/audio language could not be established. Platform availability alone is not treated as broadcaster country.
+
+## Additional first-party logo-page research — 2026-12-01
+
+- FX2: Shernik Group identifies FX2 as the Navahang-operated Persian music satellite channel and its exclusive North American advertising agency; page added as an exact channel identity page. Source: https://shernik.com/live/fx2/
+- Highway Thru Hell: The Weather Group lists the programme as an original series and official page; page added for the matching branded FAST channel. Source: https://www.weathergroup.com/shows/highway-thru-hell
+- Comedy Tadka: YuppTV has a channel-specific live page describing the exact channel; page added as its distributor identity source. Source: https://www.yupptv.com/channels/comedy-tadka/live
+- These are page hints only. The localizer must still validate downloaded image content and provenance; it must not assign unrelated page artwork if the page does not expose a genuine channel mark.

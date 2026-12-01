@@ -478,5 +478,16 @@ class LogoRepairSourceTests(unittest.TestCase):
                 self.assertEqual(logo_source_catalog.DIRECT_PAGE_HINTS[channel], expected_page)
 
 
+    def test_additional_exact_channel_page_hints(self):
+        expected = {
+            "FX2": ("https://shernik.com/live/fx2/", True),
+            "EN | FX2": ("https://shernik.com/live/fx2/", True),
+            "Highway Thru Hell": ("https://www.weathergroup.com/shows/highway-thru-hell", False),
+            "Comedy Tadka": ("https://www.yupptv.com/channels/comedy-tadka/live", False),
+        }
+        for channel, page in expected.items():
+            with self.subTest(channel=channel):
+                self.assertEqual(logo_source_catalog.DIRECT_PAGE_HINTS[channel], page)
+
 if __name__ == "__main__":
     unittest.main()
