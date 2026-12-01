@@ -233,6 +233,8 @@ FORCED_LANGUAGE_OVERRIDES = {
     "custom.ranacablemusic": ("ben",),
     # Channel-specific US TV directory listing identifies this exact feed as English.
     "poker night in america": ("eng",),
+    # Exact YuppTV/SoFast channel catalogue identifies Escape TV as English-language.
+    "672a67138e0fe64b11195701": ("eng",),
     # Keep language unknown where the supplied guess conflicts with feed-specific or multilingual evidence.
     "madeinbotv.it@sd": ("und",),
     "custom.setantasportmoldova": ("und",),
@@ -251,7 +253,6 @@ FORCED_LANGUAGE_OVERRIDES = {
     "mma tv": ("eng",),
     "pickle tv": ("eng",),
     "stingrayeurohits.us": ("eng",),
-    "019de785-3bbb-7b94-89d6-5aaa3a3706aa": ("eng",),
 }
 FORCED_COUNTRY_OVERRIDES = {
     # Exact channel origin/market identities verified from broadcaster or platform records.
