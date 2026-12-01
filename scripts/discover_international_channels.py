@@ -317,7 +317,7 @@ def queue_policy(a,name):
  genre=infer_genre(a,name)
  if base is None:
   return None,reason,code,genre
- if base != "Adult" and code not in {"BD","IN","PK"} and not genre:
+ if not genre:
   return None,"channel is not clearly Movies or Music",code,genre
  return base,None,code,genre
 def special_group(a,name):
