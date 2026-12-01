@@ -234,7 +234,7 @@ class MetadataBackfillTests(unittest.TestCase):
             "https://example.invalid/sonyyay.m3u8\n"
             '#EXTINF:-1 tvg-id="ZeeTamil.in@HD" tvg-country="IN" group-title="Indian Entertainment",Zee Tamil\n'
             "https://example.invalid/zeetamil.m3u8\n"
-            '#EXTINF:-1 tvg-id="Primired.ar@HD" tvg-country="AR" group-title="Argentina",Primired\n'
+            '#EXTINF:-1 tvg-id="Primired.ar@HD" tvg-country="AR" group-title="International",Primired\n'
             "https://example.invalid/primired.m3u8\n"
         )
         updated, metrics = update_playlist(playlist, {})
