@@ -7,7 +7,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from restore_protected_review import authorized_backup_migration_target
+from restore_protected_review import authorized_backup_migration_target, is_authorized_primary_to_review_migration
 from stream_credential_policy import classify_sensitive_stream_url
 
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
@@ -167,13 +167,20 @@ def verify(playlist: Path, state: Path):
     after_groups_by_url = defaultdict(set)
     for row in after:
         after_groups_by_url[str(row["url"])].add(str(row.get("group", "")).strip())
+    after_by_url = defaultdict(list)
+    for row in after:
+        after_by_url[str(row["url"])].append(row)
     moved_to_review = set()
     for row in expected_rows:
         url = str(row["url"])
         old_group = str(row.get("group", "")).strip()
         if "Review" not in after_groups_by_url.get(url, set()):
             continue
-        if classify_sensitive_stream_url(url) and (
+        authorized_policy_quarantine = any(
+            is_authorized_primary_to_review_migration(str(new_row.get("info", "")), url, old_group)
+            for new_row in after_by_url.get(url, [])
+        )
+        if (classify_sensitive_stream_url(url) or authorized_policy_quarantine) and (
             old_group == "Backup" or old_group in PRIMARY_GROUPS
         ):
             moved_to_review.add(url)
@@ -181,9 +188,6 @@ def verify(playlist: Path, state: Path):
     # migration that may move an existing row into its canonical primary block.
     # Exclude only those exact promoted URLs from the relative-order lock; every
     # other pre-existing stream must retain its relative position.
-    after_by_url = defaultdict(list)
-    for row in after:
-        after_by_url[str(row["url"])].append(row)
     approved_backup_promotions = set()
     for old_row in expected_rows:
         url = str(old_row["url"])
@@ -238,11 +242,14 @@ def verify(playlist: Path, state: Path):
                 old_group == "Backup" and new_group == "Review"
                 and bool(classify_sensitive_stream_url(url))
             )
-            credential_to_review = (
+            authorized_primary_to_review = (
                 old_group in PRIMARY_GROUPS and new_group == "Review"
-                and bool(classify_sensitive_stream_url(url))
+                and (
+                    bool(classify_sensitive_stream_url(url))
+                    or is_authorized_primary_to_review_migration(new.get("info", ""), url, old_group)
+                )
             )
-            migration_allowed = backup_promotion or duplicate_backup or backup_to_review or credential_to_review
+            migration_allowed = backup_promotion or duplicate_backup or backup_to_review or authorized_primary_to_review
             if old_group != new_group and not migration_allowed:
                 failures.append(f"Unapproved existing group change for {new['name']}: {old_group} -> {new_group}.")
             old_number = str(old.get("number", "")).strip()
@@ -251,7 +258,7 @@ def verify(playlist: Path, state: Path):
             if old_number and old_number != new_number:
                 review_quarantine_number = (
                     new_group == "Review" and not new_number
-                    and (backup_to_review or credential_to_review)
+                    and (backup_to_review or authorized_primary_to_review)
                 )
                 if not (
                     (migration_allowed and old_group in PRIMARY_GROUPS and new_group == "Backup" and not new_number)
