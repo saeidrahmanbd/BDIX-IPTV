@@ -44,19 +44,40 @@ def metrics_from_reports(health_optional: bool) -> dict:
         'health_persistent': metric(health, 'Persistent failures (3+ consecutive)'),
     }
 
+def same_snapshot(left: dict, right: dict) -> bool:
+    """Compare operational metrics while ignoring observation timestamps."""
+    return (
+        {key: value for key, value in left.items() if key != 'timestamp_utc'}
+        == {key: value for key, value in right.items() if key != 'timestamp_utc'}
+    )
+
+
+def write_history(history: list) -> None:
+    HISTORY_PATH.write_text(json.dumps(history[-180:], indent=2) + '\n', encoding='utf-8')
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument('--refresh', action='store_true', help='Refresh the latest history record after a rollback')
     args = parser.parse_args()
     HISTORY_PATH.parent.mkdir(parents=True, exist_ok=True)
     history = load_history()
+    current = metrics_from_reports(health_optional=not args.refresh)
     if args.refresh:
-        if isinstance(history, list) and history:
-            history[-1].update(metrics_from_reports(health_optional=False))
-            HISTORY_PATH.write_text(json.dumps(history[-180:], indent=2) + '\n', encoding='utf-8')
+        if history:
+            if not same_snapshot(history[-1], current):
+                history[-1] = current
+                write_history(history)
+                print("Refreshed the latest maintenance record because its metrics changed.")
+            else:
+                print("Maintenance history unchanged; refresh produced no commit-worthy data change.")
         return
-    history.append(metrics_from_reports(health_optional=True))
-    HISTORY_PATH.write_text(json.dumps(history[-180:], indent=2) + '\n', encoding='utf-8')
+    if history and same_snapshot(history[-1], current):
+        print("Maintenance metrics match the latest record; no history entry appended.")
+        return
+    history.append(current)
+    write_history(history)
+    print("Appended a maintenance history record because operational metrics changed.")
 
 if __name__ == '__main__':
     main()
