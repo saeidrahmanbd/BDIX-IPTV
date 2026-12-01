@@ -166,6 +166,8 @@ jobs:
           # Repository-wide no-external-logo invariant must run after newly discovered
           # candidates have been localized, not before the repair step.
           python -m unittest discover -s tests -p 'test_validate_logo_references.py'
+          # Every playlist publication must refresh the embedded Bangladesh-local date.
+          python scripts/enforce_playlist_attribution.py IPTV-Playlist.m3u International-Playlist.m3u
           git add IPTV-Playlist.m3u International-Playlist.m3u logos/ reports/playlist-logo-repair-results.md reports/logo-source-registry.json reports/logo-authenticity-manifest.json reports/logo-format-conversion.md reports/logo-asset-quality-audit.md reports/logo-reference-audit.json reports/duplicate-logo-cleanup-plan.json reports/generated-fallback-replacement.md
           if git diff --cached --quiet; then
             echo "No additional local logo changes."
