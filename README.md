@@ -193,7 +193,7 @@ A visual selection of featured channels from the Master Playlist's main country 
 
 ## Choose Your Playlist
 
-Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports and selected international collection, with religious, kids and documentary channels as complementary categories. Choose the **International Playlist** for every Master Playlist channel plus additional multi-country channels and an Adult category. Adult channels are available only in the International Playlist.
+Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports and selected international collection, with religious, kids and documentary channels as complementary categories. Choose the **International Playlist** for every Master Playlist channel plus additional multi-country channels and an Adult category.
 
 | | Master Playlist | International Playlist |
 |---|---|---|
@@ -205,7 +205,6 @@ Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports 
 | **File** | `IPTV-Playlist.m3u` | `International-Playlist.m3u` |
 | **Download** | [Download Main Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 
-The International Playlist is a **superset**, not a separate alternative: it includes every channel in `IPTV-Playlist.m3u`, then adds channels from more countries and an Adult category. Adult channels are not included in the Master Playlist. Use the Master Playlist for the core collection without adult content, or the International Playlist for the complete expanded collection. For sports channels, open the **Sports** group in either playlist.
 
 ---
 
