@@ -73,5 +73,25 @@ class CrossPlaylistMetadataBackfillTests(unittest.TestCase):
         self.assertEqual(by_id["Unknown.custom"]["language"], "")
         self.assertEqual(by_name["unknown"]["language"], "")
 
+    def test_metadata_only_backfill_preserves_owner_curated_channel_identity(self):
+        source = (
+            '#EXTINF:-1 tvg-id="Example.us" channel-id="Example.us" tvg-name="Owner Curated Name" tvg-chno="77" tvg-logo="logos/example.png" tvg-language="und" group-title="International",Owner Curated Name\n'
+            "https://example.invalid/owner-curated.m3u8\n"
+        )
+        updated, counts = backfill_text(
+            source,
+            {"Example.us": {"country": "US", "language": "eng"}},
+            {},
+        )
+        self.assertIn('tvg-country="US"', updated)
+        self.assertIn('tvg-language="eng"', updated)
+        self.assertNotIn('tvg-language="und"', updated)
+        self.assertIn('tvg-name="Owner Curated Name"', updated)
+        self.assertIn('tvg-chno="77"', updated)
+        self.assertIn('tvg-logo="logos/example.png"', updated)
+        self.assertIn('group-title="International"', updated)
+        self.assertIn("https://example.invalid/owner-curated.m3u8", updated)
+        self.assertEqual(counts["language_fields_corrected"], 1)
+
 if __name__ == "__main__":
     unittest.main()
