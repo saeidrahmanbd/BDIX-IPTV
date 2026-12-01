@@ -699,7 +699,7 @@ def final_mode(playlist, report, baseline, mode):
             f"- Discovery queue rows with non-local/broken logos: {len(queue_logo_issues)}",
             f"- New Backup identity/duplicate-primary issues: {len(backup_identity_issues)}",
             "- Existing unrelated playlist defects and incomplete nonessential country metadata do not block discovery.",
-            "- International discovery applies Bangladesh/Pakistan unrestricted genres, India-specific exclusions with Kids/Sports allowed, and Movies/Music-only eligibility elsewhere. Adult remains protected; ineligible or ambiguous candidates stay in Review.",
+            "- International new discovery accepts only dedicated Movies and Music channels from every country, including Bangladesh, India and Pakistan. Adult, Fashion TV and all other genres are excluded from new discovery; ineligible or ambiguous candidates stay in Review.",
         ]
         if errors:
             body += ["", "### Blockers", *(f"- {error}" for error in errors[:100])]
