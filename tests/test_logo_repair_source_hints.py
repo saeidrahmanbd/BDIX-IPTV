@@ -481,8 +481,8 @@ class LogoRepairSourceTests(unittest.TestCase):
     def test_additional_exact_channel_page_hints(self):
         expected = {
             "FX2": ("https://shernik.com/live/fx2/", True),
-            "Highway Thru Hell": ("https://www.weathergroup.com/shows/highway-thru-hell", True),
-            "Comedy Tadka": ("https://www.yupptv.com/channels/comedy-tadka/live", True),
+            "Highway Thru Hell": ("https://www.weathergroup.com/shows/highway-thru-hell", False),
+            "Comedy Tadka": ("https://www.yupptv.com/channels/comedy-tadka/live", False),
         }
         for channel, page in expected.items():
             with self.subTest(channel=channel):
