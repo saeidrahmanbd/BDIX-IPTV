@@ -56,3 +56,8 @@ def classify_sensitive_stream_url(url):
     if signed_access_query_keys(url):
         return "signed-access-query"
     return ""
+
+
+def unquarantined_sensitive_stream_rows(rows):
+    """Return sensitive (name, group, URL) rows that are not in Review quarantine."""
+    return [row for row in rows if str(row[1] or "").strip() != "Review"]
