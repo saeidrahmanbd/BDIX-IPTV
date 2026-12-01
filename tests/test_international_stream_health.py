@@ -333,7 +333,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
             ("ESPN", "Sports", "US", "ESPN.us", False),
             ("National Geographic", "Documentary & Wildlife", "US", "NatGeo.us", False),
             ("Peace TV", "Religious", "US", "PeaceTV.us", False),
-            ("Fashion TV", "Fashion TV", "US", "FashionTV.us", False),
+            ("Fashion TV", "Fashion TV", "US", "FashionTV.us", True),
             ("Channel 24", "News", "BD", "Channel24.bd", False),
             ("Madani TV", "Religious", "PK", "MadaniTV.pk", False),
             ("Pogo", "Kids", "IN", "Pogo.in", False),
