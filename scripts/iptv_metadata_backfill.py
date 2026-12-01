@@ -215,6 +215,10 @@ FORCED_LANGUAGE_OVERRIDES = {
     "sportextra.ro@hd": ("ron",),
     "tna wrestling channel": ("eng",),
     "almahditv.us": ("fas",),
+    # Exact channel directory records identify the India WeatherSpy feed as Hindi
+    # and the US Metaleitor TV feed as Spanish; keyed to their exact feed IDs.
+    "weatherspy.in@sd": ("hin",),
+    "metaleitortv.us@sd": ("spa",),
 }
 FORCED_COUNTRY_OVERRIDES = {
     # Exact channel origin/market identities verified from broadcaster or platform records.
@@ -243,6 +247,9 @@ FORCED_COUNTRY_OVERRIDES = {
     "mnplus.mn": "MN",
     # Exact broadcaster-origin correction: Al-Mahdi TV is US-based.
     "almahditv.us": "US",
+    # Exact channel/feed records confirm these origins; do not infer from group.
+    "weatherspy.in@sd": "IN",
+    "metaleitortv.us@sd": "US",
 }
 GROUP_DEFAULTS = {
     # Country-specific curated groups are reliable fallback evidence.

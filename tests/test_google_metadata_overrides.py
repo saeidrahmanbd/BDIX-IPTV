@@ -65,6 +65,8 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "sportextra.ro@hd": ("ron",),
             "tna wrestling channel": ("eng",),
             "almahditv.us": ("fas",),
+            "weatherspy.in@sd": ("hin",),
+            "metaleitortv.us@sd": ("spa",),
         }
         for channel_id, languages in expected.items():
             with self.subTest(channel_id=channel_id):
@@ -77,6 +79,8 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "custom.keytvflorida": "US",
             "mnplus.mn": "MN",
             "almahditv.us": "US",
+            "weatherspy.in@sd": "IN",
+            "metaleitortv.us@sd": "US",
         }
         for channel_id, country in expected.items():
             with self.subTest(channel_id=channel_id):
@@ -91,6 +95,25 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             with self.subTest(channel_id=channel_id):
                 self.assertNotIn(channel_id, metadata.FORCED_LANGUAGE_OVERRIDES)
                 self.assertNotIn(channel_id, metadata.FORCED_COUNTRY_OVERRIDES)
+
+
+    def test_weather_and_metaleitor_exact_feed_metadata_preserves_urls(self):
+        playlist = (
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="WeatherSpy.in@SD" tvg-name="WeatherSpy (India)" tvg-language="und" group-title="Documentary & Wildlife",WeatherSpy (India)\n'
+            "https://example.invalid/weather.m3u8\n"
+            '#EXTINF:-1 tvg-id="MetaleitorTV.us@SD" tvg-name="Metaleitor TV" tvg-language="und" group-title="International",Metaleitor TV\n'
+            "https://example.invalid/metaleitor.m3u8\n"
+        )
+        updated, metrics = metadata.update_playlist(playlist, {})
+        self.assertIn('tvg-id="WeatherSpy.in@SD" tvg-name="WeatherSpy (India)" tvg-country="IN" tvg-language="hin"', updated)
+        self.assertIn('tvg-id="MetaleitorTV.us@SD" tvg-name="Metaleitor TV" tvg-country="US" tvg-language="spa"', updated)
+        self.assertEqual(
+            [line for line in playlist.splitlines() if line.startswith(("http://", "https://"))],
+            [line for line in updated.splitlines() if line.startswith(("http://", "https://"))],
+        )
+        self.assertEqual(metrics["country_fields_filled"], 2)
+        self.assertEqual(metrics["language_fields_corrected"], 2)
 
     def test_epix_country_is_known_but_audio_language_remains_unverified(self):
         channel_id = "019de785-3bbb-7b94-89d6-5aaa3a3706aa"
