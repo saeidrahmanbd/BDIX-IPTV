@@ -14,10 +14,41 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "firstmusicchannel.by@sd": ("rus",),
             "avaseries": ("fas",),
             "custom.biz-music-uz-music": ("uzb",),
+            "custom.ds9music": ("tel",),
+            "sristitv.in@sd": ("ben",),
+            "acetv.us": ("eng",),
+            "amgtv.us": ("eng",),
+            "artflixmovieclassics.us": ("eng",),
+            "axnmovies.pt": ("por",),
+            "019de785-3bec-7c6d-aa44-9cee1291ec86": ("eng",),
+            "bplustv.rw@sd": ("eng", "kin"),
+            "discopolomusic.pl@sd": ("pol",),
+            "goldenpremier2.mx": ("spa",),
+            "mnplus.mn": ("mon",),
+            "ocko.cz": ("ces",),
+            "nostvbonaire2.bq": ("pap", "nld"),
+            "persianakore.us": ("fas",),
+            "amozhgarytv.iq": ("kur",),
+            "eslahtv.af": ("pus",),
+            "fastfunbox.nl@sd": ("eng",),
+            "fightbox.nl@hd": ("eng",),
+            "tjiltv.na@sd": ("eng", "afr"),
+            "custom.keytvflorida": ("eng",),
         }
         for channel_id, languages in expected.items():
             with self.subTest(channel_id=channel_id):
                 self.assertEqual(metadata.FORCED_LANGUAGE_OVERRIDES[channel_id], languages)
+
+    def test_exact_country_corrections_are_id_scoped(self):
+        expected = {
+            "ocko.cz": "CZ",
+            "nostvbonaire2.bq": "BQ",
+            "custom.keytvflorida": "US",
+            "mnplus.mn": "MN",
+        }
+        for channel_id, country in expected.items():
+            with self.subTest(channel_id=channel_id):
+                self.assertEqual(metadata.FORCED_COUNTRY_OVERRIDES[channel_id], country)
 
     def test_unresolved_multilingual_or_unknown_feeds_are_not_guessed(self):
         for channel_id in ("bangbangtv", "custom.musicreload", "custom.musictime",
