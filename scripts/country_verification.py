@@ -18,11 +18,11 @@ from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 
-# Only these two queues require BD/IN candidate verification. Review is a general
+# These queues accept BD/IN/PK candidate verification. Review is a general
 # quarantine queue and may legitimately contain channels from any country.
 REVIEW_QUEUES = frozenset({"New Channels", "New Backups", "New Backup"})
 NON_PRIMARY_GROUPS = frozenset({"Backup", "Review", "Not Playing", *REVIEW_QUEUES})
-ALLOWED = frozenset({"BD", "IN"})
+ALLOWED = frozenset({"BD", "IN", "PK"})
 
 # Curated exceptions for India-feed variants whose upstream catalogue IDs carry
 # a distribution-market suffix (for example .uk/.us) rather than the Indian
@@ -130,7 +130,7 @@ def build_reference(rows) -> Reference:
 
 def verify_country(a: dict[str, str], name: str, reference: Reference | None = None,
                    feed_country: str | None = None) -> Verdict:
-    """Verify a candidate is Bangladeshi/Indian.  ``feed_country`` is 'BD'/'IN'/None."""
+    """Verify a candidate is Bangladeshi/Indian/Pakistani.  ``feed_country`` is 'BD'/'IN'/None."""
     reference = reference or Reference()
     feed = (feed_country or "").upper() or None
     declared = a.get("tvg-country", "").strip().upper()
@@ -156,9 +156,9 @@ def verify_country(a: dict[str, str], name: str, reference: Reference | None = N
         return Verdict("IN", tvg_id=override_id, basis="curated-india-feed-override")
 
     if declared and declared not in ALLOWED:
-        return Verdict(None, reason=f"declared country {declared} is not BD/IN")
+        return Verdict(None, reason=f"declared country {declared} is not BD/IN/PK")
     if ccs - ALLOWED:
-        return Verdict(None, reason="id carries a non-BD/IN country suffix")
+        return Verdict(None, reason="id carries a non-BD/IN/PK country suffix")
     if len(ccs) > 1:
         return Verdict(None, reason="tvg-id/channel-id disagree on country")
 
