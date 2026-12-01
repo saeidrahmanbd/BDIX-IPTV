@@ -233,6 +233,26 @@ FORCED_LANGUAGE_OVERRIDES = {
     "custom.ranacablemusic": ("ben",),
     # Channel-specific US TV directory listing identifies this exact feed as English.
     "poker night in america": ("eng",),
+    # Exact YuppTV/SoFast channel catalogue identifies Escape TV as English-language.
+    "672a67138e0fe64b11195701": ("eng",),
+    # Keep language unknown where the supplied guess conflicts with feed-specific or multilingual evidence.
+    "madeinbotv.it@sd": ("und",),
+    "custom.setantasportmoldova": ("und",),
+    "custom.setantasportpremiumua": ("und",),
+    "custom.setantasports": ("und",),
+    "custom.skysportsgt": ("und",),
+    "custom.eliminatoriasconcacaf": ("und",),
+    "tennis tv classics": ("und",),
+    # Google-researched corrections for exact feeds in the 2026-12-01 Gemini review.
+    # Genie K-Drama/K-Movie US FAST feeds are English-audio services, not Korean audio.
+    "us2000012kx": ("eng",),
+    "us200001137": ("eng",),
+    # Exact regional channel/feed records.
+    "espns2.sports": ("spa",),
+    "nbaantenaplay.intl": ("ron",),
+    "mma tv": ("eng",),
+    "pickle tv": ("eng",),
+    "stingrayeurohits.us": ("eng",),
 }
 FORCED_COUNTRY_OVERRIDES = {
     # Exact channel origin/market identities verified from broadcaster or platform records.
@@ -272,6 +292,10 @@ FORCED_COUNTRY_OVERRIDES = {
     "sharjahradioquran.ae": "AE",
     # Exact Highway Thru Hell FAST channel is based on Canadian Great Pacific Media production.
     "custom.highwaythruhell": "CA",
+    # UnchainedTV is the US-founded independent FAST network.
+    "unchainedtv.intl": "US",
+    # Stingray's exact Euro Hits catalogue record identifies the service as Canadian.
+    "stingrayeurohits.us": "CA",
 }
 
 # Feed-specific overrides are reserved for generic IDs shared across regional
