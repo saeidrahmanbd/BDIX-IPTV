@@ -5,7 +5,7 @@ The root [README](../README.md) is the project overview. This page records the c
 ## Maintained playlists
 
 - [IPTV-Playlist.m3u](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) — the **Master Playlist**, primarily focused on Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
-- [International-Playlist.m3u](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) — the **International Playlist**, primarily a worldwide collection of channels from various countries. Its purpose is broad international country coverage, subject to the current country- and genre-specific rules.
+- [International-Playlist.m3u](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) — the **International Playlist**, containing every channel in the Master Playlist plus additional eligible channels from multiple countries worldwide. It is the expanded superset of the Master Playlist.
 
 ## Automation permissions
 
@@ -53,7 +53,7 @@ A single failed probe, an inconclusive response or a runner-wide reachability in
 | Pakistan | Supported only where explicitly accepted by the main playlist's manual curation | Only dedicated Movies/Music channels are eligible, like every other country |
 | Other countries | Existing owner-curated entries remain subject to manual selection | Only dedicated Movie and Music channels are eligible |
 
-The main playlist's source scope for new discovery is Bangladesh and India. Its New Channels/New Backups queues exist for manual owner review. The International discovery workflow accepts only dedicated Movie/Music channels worldwide, including Bangladesh, India and Pakistan. Existing Fashion TV entries are preserved as a legacy exception, not accepted as a new discovery genre.
+The Master Playlist's source scope for new discovery is Bangladesh and India; its New Channels/New Backups queues exist for manual owner review. The International Playlist must retain all Master Playlist channels while adding eligible extra channels discovered under its own policy. The International discovery workflow accepts only dedicated Movie/Music channels worldwide, including Bangladesh, India and Pakistan. Existing Fashion TV entries are preserved as a legacy exception, not accepted as a new discovery genre.
 
 ## Grouping and Review rules
 
