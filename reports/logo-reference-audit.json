@@ -4,7 +4,7 @@
   "logo_image_files": 5519,
   "all_explicitly_referenced_logo_files": 2813,
   "runtime_referenced_logo_files": 2811,
-  "playlist_referenced_logo_files": 2756,
+  "playlist_referenced_logo_files": 2755,
   "apparently_unreferenced_by_any_text_file": 2706,
   "apparently_unreferenced_by_runtime_sources": 2708,
   "missing_explicit_logo_targets": [
@@ -12998,7 +12998,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/channel-fight.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -13680,7 +13679,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cornhole-tv-59e160c38f6f7ef93699.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -13695,7 +13693,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/cowboy-channel.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -14903,7 +14900,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/esports-max-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -15467,7 +15463,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/floracing-24-7.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -15972,7 +15967,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/harlem-globetrotters-48b9916ebc529ead57df.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -16236,12 +16230,10 @@
       "reports/logo-source-registry.json"
     ],
     "logos/horse-country.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/horse-tv-97d2ca3236.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -17193,7 +17185,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/lacrosse-tv-e4d354c47d664a100c3b.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -17937,7 +17928,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/mma-tv-com-85ca206b32.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -19202,13 +19192,11 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/pickle-tv-dcb2f4527ee7d82838d8.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/pickleball-now-720p-geo-blocked-0b59f9270029b91e10eb.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -19307,7 +19295,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/poker-night-in-america-c195dcb50dc8cc2d142f.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -19640,7 +19627,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/racing-victoria-50703053b42cda746f99.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -20396,11 +20382,9 @@
       "reports/logo-source-registry.json"
     ],
     "logos/sky-racing-1.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sky-racing-2-6b8b0008c3fb10b7bb75.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -20795,7 +20779,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sports-fishing-tv-50d0f501d6.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -21685,7 +21668,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tna-wrestling-channel-e02269d8891745a0e422.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -21863,7 +21845,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/trace-sport.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -23855,7 +23836,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/world-billiards-946f46f3ab2675acd29d.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -23866,7 +23846,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/world-of-freesports-45c7da464f.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -23888,7 +23867,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/world-poker-tour.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -26248,7 +26226,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/channel-fight.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -26934,7 +26911,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cornhole-tv-59e160c38f6f7ef93699.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -26949,7 +26925,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/cowboy-channel.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -28164,7 +28139,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/esports-max-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -28728,7 +28702,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/floracing-24-7.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -29236,7 +29209,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/harlem-globetrotters-48b9916ebc529ead57df.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -29501,12 +29473,10 @@
       "reports/logo-source-registry.json"
     ],
     "logos/horse-country.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/horse-tv-97d2ca3236.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -30464,7 +30434,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/lacrosse-tv-e4d354c47d664a100c3b.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -31211,7 +31180,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/mma-tv-com-85ca206b32.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -32480,13 +32448,11 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/pickle-tv-dcb2f4527ee7d82838d8.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/pickleball-now-720p-geo-blocked-0b59f9270029b91e10eb.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -32589,7 +32555,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/poker-night-in-america-c195dcb50dc8cc2d142f.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -32923,7 +32888,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/racing-victoria-50703053b42cda746f99.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -33682,11 +33646,9 @@
       "reports/logo-source-registry.json"
     ],
     "logos/sky-racing-1.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sky-racing-2-6b8b0008c3fb10b7bb75.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -34086,7 +34048,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sports-fishing-tv-50d0f501d6.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -34981,7 +34942,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tna-wrestling-channel-e02269d8891745a0e422.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -35159,7 +35119,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/trace-sport.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -37152,7 +37111,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/world-billiards-946f46f3ab2675acd29d.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -37163,7 +37121,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/world-of-freesports-45c7da464f.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -37185,7 +37142,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/world-poker-tour.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],

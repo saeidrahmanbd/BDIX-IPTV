@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-01T08:50:46+00:00**
+Generated: **2026-12-01T08:54:13+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **05e11e70c933aa1ec21ed6b527a59ef0b51b3a6bcd6faca46fe313a90825fb01**
+- IPTV-Playlist.m3u SHA-256: **7860c56e0110c31b2c432aed8bdcb593d3bd60508a19405150bdc54a331edfcf**
 - International-Playlist.m3u SHA-256: **2f93ad588c608e0fe0f9691b26f75b1f8068526560b582776536b71440029fb4**
 
 ## Summary
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **157**
 - Exact-byte duplicate asset clusters: **778**
-- Playlist references whose asset stem differs from the normalized channel name: **2046**
-- Unreferenced image assets immediately inside logos/: **985** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2030**
+- Unreferenced image assets immediately inside logos/: **986** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -1318,16 +1318,11 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | beIN SPORTS XTRA en Español | bein-sports-xtra-en-espanol.png | Sports |
 | IPTV-Playlist.m3u | BEK TV Sports | bek-sports-west-b3b50ec1f5.png | Sports |
 | IPTV-Playlist.m3u | Bicolor+ Premium | bicolor-plus-premium-30a78f4ccebdd9486c84.png | Sports |
-| IPTV-Playlist.m3u | Channel Fight | channel-fight.png | Sports |
-| IPTV-Playlist.m3u | Claro Sports 1 | claro-sports-1f0c0ac492.png | Sports |
-| IPTV-Playlist.m3u | Cornhole TV | cornhole-tv-59e160c38f6f7ef93699.png | Sports |
-| IPTV-Playlist.m3u | Cowboy Channel | cowboy-channel.png | Sports |
 | IPTV-Playlist.m3u | DSports 1 | dsports.png | Sports |
 | IPTV-Playlist.m3u | ESPN 2 Argentina | espn-2-latin-america-884126da40.png | Sports |
 | IPTV-Playlist.m3u | ESPN 3 | espn-3-latin-america-5d7066620a.png | Sports |
 | IPTV-Playlist.m3u | ESPN 4 | espn-4-latin-america-36fdd20088255ff1effc.png | Sports |
 | IPTV-Playlist.m3u | ESPN 5 | espn-5-latin-america-9728fabc58979185abf9.png | Sports |
-| IPTV-Playlist.m3u | ESPN 6 | espn-6-latin-america-d2cb135b2b4f86ef5cd3.png | Sports |
 | IPTV-Playlist.m3u | ESPN 6 | espn-6-latin-america-d2cb135b2b4f86ef5cd3.png | Sports |
 | IPTV-Playlist.m3u | ESPN 7 | espn-7-latin-america-3a4d413a781020f658a6.png | Sports |
 | IPTV-Playlist.m3u | ESPN Argentina | espn.png | Sports |
@@ -1338,7 +1333,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | ESPN Premium Chile | espn.png | Sports |
 | IPTV-Playlist.m3u | ESPN S2 | espn.png | Sports |
 | IPTV-Playlist.m3u | ESPN2 | espn-2-united-states-7a4d2daafc.png | Sports |
-| IPTV-Playlist.m3u | eSports Max TV | esports-max-tv.png | Sports |
 | IPTV-Playlist.m3u | Estrella TV | estrella-tv-f92611fda25cc9bfdc9f.png | Sports |
 | IPTV-Playlist.m3u | Euro Sport 1 Romania | euro-sport-hd.png | Sports |
 | IPTV-Playlist.m3u | Euro Sport 2 Czechia | euro-sport-hd.png | Sports |
@@ -1353,7 +1347,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | FIFA+ Women | fifa-plus-women-6465461e16.png | Sports |
 | IPTV-Playlist.m3u | Fight TV | fight-tv.png | Sports |
 | IPTV-Playlist.m3u | FITE 24 | fite-24-7.png | Sports |
-| IPTV-Playlist.m3u | FloRacing | floracing-24-7.png | Sports |
 | IPTV-Playlist.m3u | Fox Sports 501 | fox-sports.png | Sports |
 | IPTV-Playlist.m3u | Fuel TV | fuel-tv.png | Sports |
 | IPTV-Playlist.m3u | Futbol | futbol-tv-068fcbdde9.png | Sports |
@@ -1362,19 +1355,14 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Golf Channel | golf-channel-73bed53091.png | Sports |
 | IPTV-Playlist.m3u | Golf Channel Latin America | golf-channel-73bed53091.png | Sports |
 | IPTV-Playlist.m3u | HOOP TV | hoop-tv.png | Sports |
-| IPTV-Playlist.m3u | Horse TV | horse-tv-97d2ca3236.png | Sports |
 | IPTV-Playlist.m3u | Inter TV | inter-tv-italy-014d12b302.png | Sports |
-| IPTV-Playlist.m3u | Lacrosse TV | lacrosse-tv-e4d354c47d664a100c3b.png | Sports |
 | IPTV-Playlist.m3u | MadeinBO TV | madeinbo-tv-57567d8c55.png | Sports |
 | IPTV-Playlist.m3u | Milan TV | milan-tv-4eb09f758d.png | Sports |
 | IPTV-Playlist.m3u | MMA TV | mma-tv-fc395bd6cb4f05a4d3f3.png | Sports |
-| IPTV-Playlist.m3u | MMA TV com 格斗 | mma-tv-com-85ca206b32.png | Sports |
 | IPTV-Playlist.m3u | More Than Sports TV | more-than-sports-tv.png | Sports |
 | IPTV-Playlist.m3u | NBA TV | nba-tv.png | Sports |
 | IPTV-Playlist.m3u | Oman Sports TV | oman-sports-tv.png | Sports |
 | IPTV-Playlist.m3u | ON Sports+ | on-sports-plus-f00837652b97be693bfd.png | Sports |
-| IPTV-Playlist.m3u | Pickle TV | pickle-tv-dcb2f4527ee7d82838d8.png | Sports |
-| IPTV-Playlist.m3u | Pickleball Now | pickleball-now-720p-geo-blocked-0b59f9270029b91e10eb.png | Sports |
 | IPTV-Playlist.m3u | RACING \| Hagerty | hagerty-28b469a78a61a85fda22.png | Sports |
 | IPTV-Playlist.m3u | Rally TV | rally-tv.png | Sports |
 | IPTV-Playlist.m3u | Real Madrid TV | real-madrid-tv.png | Sports |
@@ -1400,14 +1388,11 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Sport2 (Czech Republic) | sport2-620b031a4a.png | Sports |
 | IPTV-Playlist.m3u | Sport5 | sport5-israel.png | Sports |
 | IPTV-Playlist.m3u | Sports First TV | sports-first-tv.png | Sports |
-| IPTV-Playlist.m3u | Sports Fishing TV | sports-fishing-tv-50d0f501d6.png | Sports |
 | IPTV-Playlist.m3u | Ten Sports | ten-sports-pakistan-34682c032cf2dc5d12e9.png | Sports |
 | IPTV-Playlist.m3u | Tennis Channel 2 | tennis-channel-2.png | Sports |
 | IPTV-Playlist.m3u | Tennis+ | cctv-golf-and-tennis-68e8bff175.png | Sports |
 | IPTV-Playlist.m3u | TIGO SPORTS | tigo-sports-paraguay-35a2af98a0.png | Sports |
-| IPTV-Playlist.m3u | TNA Wrestling Channel | tna-wrestling-channel-e02269d8891745a0e422.png | Sports |
 | IPTV-Playlist.m3u | TNT Sports Premium | tnt-sports-1.png | Sports |
-| IPTV-Playlist.m3u | Trace Sport Stars | trace-sport.png | Sports |
 | IPTV-Playlist.m3u | Türkmenistan Sport | turkmenistan-sport-714745951c.png | Sports |
 | IPTV-Playlist.m3u | UFC | ufc-tv.png | Sports |
 | IPTV-Playlist.m3u | viju+ Sport | viju-plus-sport-14b136d70c.png | Sports |
@@ -1416,7 +1401,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Win Sports 2 | win-sports-632d301f5a.png | Sports |
 | IPTV-Playlist.m3u | Win+ Futbol | win-plus-futbol-f1e6574f7e.png | Sports |
 | IPTV-Playlist.m3u | Win+ Sport | win-plus-sport-2572a553db0144fba4e9.png | Sports |
-| IPTV-Playlist.m3u | WPT | world-poker-tour.png | Sports |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
