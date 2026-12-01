@@ -4,7 +4,7 @@
   "logo_image_files": 5519,
   "all_explicitly_referenced_logo_files": 2812,
   "runtime_referenced_logo_files": 2810,
-  "playlist_referenced_logo_files": 2755,
+  "playlist_referenced_logo_files": 2753,
   "apparently_unreferenced_by_any_text_file": 2707,
   "apparently_unreferenced_by_runtime_sources": 2709,
   "missing_explicit_logo_targets": [
@@ -16293,7 +16293,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/hype-visual-radio-8d6e669f19f9df50a474.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -17078,7 +17077,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kronehit-777ac4e59e.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -19571,7 +19569,6 @@
     ],
     "logos/quran-radio-tv-smc-5a89eb563b0115e7405d.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -19630,7 +19627,6 @@
     ],
     "logos/radio-norba-tv.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-temas-de-novelas-52562d10f48bddf24188.png": [
@@ -29527,7 +29523,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/hype-visual-radio-8d6e669f19f9df50a474.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -30317,7 +30312,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kronehit-777ac4e59e.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -32821,7 +32815,6 @@
     ],
     "logos/quran-radio-tv-smc-5a89eb563b0115e7405d.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -32881,7 +32874,6 @@
     ],
     "logos/radio-norba-tv.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-temas-de-novelas-52562d10f48bddf24188.png": [
