@@ -8,7 +8,7 @@
 
 ### Multi-Country & Sports IPTV Playlists · M3U/M3U8 · XMLTV EPG
 
-Organized television playlists covering Bangladesh, India, Pakistan and international channels, including a dedicated Sports group in the main playlist, with locally maintained artwork, metadata and a shared programme guide.
+BDIX-IPTV maintains two distinct collections: **IPTV-Playlist.m3u is the Master Playlist**, focused primarily on Bangladesh, India, sports and selected international channels, with Pakistani, religious, kids and documentary channels as complementary categories. **International-Playlist.m3u is the worldwide International Playlist**, focused primarily on channels from countries across the world. Both include locally maintained artwork, metadata and access to a shared programme guide.
 
 An independent playlist project for compatible IPTV players—not a streaming service or broadcaster.
 
@@ -181,12 +181,13 @@ A visual selection of five featured channels from each playlist group.
 
 ## Choose Your Playlist
 
-Compare the two M3U collections and choose the one that best fits your viewing preferences.
+Choose between the project's **Master Playlist** and its worldwide **International Playlist**.
 
-| | Main Multi-Country Playlist | International Playlist |
+| | Master Playlist | International Playlist |
 |---|---|---|
-| **Coverage** | Bangladesh, India, Pakistan and international channels | Bangladesh, India and selected international channels |
-| **Best for** | The complete multi-country collection, including sports | An alternative mix of regional and international channels |
+| **Primary focus** | Bangladesh, India, sports and selected international channels | Channels from countries around the world |
+| **Complementary content** | Pakistani, religious, kids and documentary channels | Broad country-based international selection |
+| **Best for** | The project's main Bangladesh–India and sports-focused collection | Exploring a wider worldwide channel collection |
 | **Sports group** | Yes — dedicated group | Yes — dedicated group |
 | **File** | `IPTV-Playlist.m3u` | `International-Playlist.m3u` |
 | **Download** | [Download Main Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
