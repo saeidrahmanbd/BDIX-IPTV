@@ -125,8 +125,8 @@ No attributable exact logo was found for **Genie K-Drama, Первый Музы�
 - MadeinBO official audiovisual registry: https://mavise.obs.coe.int/advanced-search?provider=20632
 - MadeinBO Italian-language directory: https://teleora.cc/language/ita
 - Genie K-Movie Samsung TV Plus artwork reference: https://github.com/apistech/project/blob/main/playlists/samsungtvplus_all.m3u
-- RiC.today official artwork: https://www.yfe.tv/sender/ric-today/
+- RiC.today official artwork: https://www.yfe.tv/storage/2024/06/RiC.today-weltweit.png
 - Cinevault general artwork (not the exact subchannel logo): https://watch.plex.tv/live-tv/channel/cinevault
-- FX TV 2 third-party logo candidate: https://www.parsatv.com/name%3DFX-TV-2
+- FX TV 2 third-party logo candidate: https://www.parsatv.com/index_files/channels/fx2.png
 - Four in a Bed show artwork (not a channel logo): https://watch.plex.tv/show/four-in-a-bed/season/2
 - Tennis TV Classics platform logo reference: https://gist.github.com/sh400sp-ctrl/6bbd74b685e6bd0b79d329767e237949
