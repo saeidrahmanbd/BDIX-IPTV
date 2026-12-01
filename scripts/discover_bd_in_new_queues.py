@@ -487,9 +487,12 @@ def iptv_discovery_genre(a: dict[str, str], name: str) -> tuple[str | None, str]
     if re.search(r"\b(?:sports?|cricket|football|soccer|tennis|kids?|children|cartoon|religious|devotional|education|knowledge|business|finance|farming|agriculture|documentary|wildlife|lifestyle|fashion|adult|xxx|porn|erotic)\b", expanded, re.I):
         return None, "non-permitted genre is not eligible for Indian/Pakistani discovery"
     genre_text = " ".join((str(a.get("group-title", "")), str(a.get("tvg-content", "")), values, name)).casefold()
-    if re.search(r"\b(?:movie|movies|film|films|cinema)\b", genre_text): return "Movies", ""
-    if re.search(r"\b(?:music|musical|songs?|concerts?|music video)\b", genre_text): return "Music", ""
-    if re.search(r"\b(?:entertainment|general entertainment|drama|serials?|soap opera|variety)\b", genre_text): return "Entertainment", ""
+    matches = []
+    if re.search(r"\b(?:movie|movies|film|films|cinema)\b", genre_text): matches.append("Movies")
+    if re.search(r"\b(?:music|musical|songs?|concerts?|music video)\b", genre_text): matches.append("Music")
+    if re.search(r"\b(?:entertainment|general entertainment|drama|serials?|soap opera|variety)\b", genre_text): matches.append("Entertainment")
+    if len(matches) == 1: return matches[0], ""
+    if len(matches) > 1: return None, "channel has mixed or ambiguous genre signals"
     return None, "genre is not positively verified as Music, Movies or Entertainment"
 def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=None):
     """Keep only BD/IN/PK identities; explicit foreign IDs/countries are rejected.
