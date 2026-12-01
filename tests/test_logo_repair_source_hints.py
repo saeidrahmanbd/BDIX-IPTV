@@ -466,6 +466,9 @@ class LogoRepairSourceTests(unittest.TestCase):
             "RUBY": "https://images.seeklogo.com/logo-png/48/1/perviy-muzikalny-logo-png_seeklogo-489994.png",
             "Cowboy Channel": "https://a.jsrdn.com/hls/23180/cowboy-channel/poster_20250512_172554.jpg",
             "Rana Cable Movie": "http://ranacabletv.alwaysdata.net/images/Rana_Cable_Movie.png",
+            "Bang Bang TV": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/dxqsmq.png",
+            "Best Action TV": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/qxnpms.png",
+            "Pickle TV": "https://media.unreel.me/prod/freelivesports/logo/63fba2fd-ea9b-485f-bc45-44b1eef221a5",
         }
         for channel, asset_url in expected.items():
             with self.subTest(channel=channel):
@@ -488,10 +491,16 @@ class LogoRepairSourceTests(unittest.TestCase):
             "EN | FX2": ("https://shernik.com/live/fx2/", True),
             "Highway Thru Hell": ("https://www.weathergroup.com/shows/highway-thru-hell", False),
             "Comedy Tadka": ("https://www.yupptv.com/channels/comedy-tadka/live", False),
+            "Bang Bang TV": ("https://www.yupptv.com/channels/bang-bang-tv/live", False),
+            "Best Action TV": ("https://www.yupptv.com/channels/best-action-tv/live", False),
+            "RiC today": ("https://www.yfe.tv/ric-today", False),
+            "RS Sports 2": ("https://www.rsnewswebtv.com.br/pagina/historia-dos-canais-da-rs-news", False),
+            "Channel 16 Israel": ("https://ch16.co.il/", False),
         }
         for channel, page in expected.items():
             with self.subTest(channel=channel):
                 self.assertEqual(logo_source_catalog.DIRECT_PAGE_HINTS[channel], page)
+        self.assertNotIn("Escape TV", logo_source_catalog.DIRECT_LOGO_HINTS)
 
 if __name__ == "__main__":
     unittest.main()

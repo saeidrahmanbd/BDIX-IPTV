@@ -166,6 +166,11 @@ DIRECT_PAGE_HINTS = {
     "Hot Ones": ("https://hotones.com/", False),
     # Official Lucha Plus site exposes the exact channel wordmark as ColorLogo artwork.
     "Lucha Plus": ("https://luchaplus.com/", False),
+    "Bang Bang TV": ("https://www.yupptv.com/channels/bang-bang-tv/live", False),
+    "Best Action TV": ("https://www.yupptv.com/channels/best-action-tv/live", False),
+    "RiC today": ("https://www.yfe.tv/ric-today", False),
+    "RS Sports 2": ("https://www.rsnewswebtv.com.br/pagina/historia-dos-canais-da-rs-news", False),
+    "Channel 16 Israel": ("https://ch16.co.il/", False),
 }
 
 
@@ -1098,6 +1103,33 @@ DIRECT_LOGO_HINTS = {
         "license": "DanceTV channel-family artwork; source attribution to LyngSat, trademark rights remain with broadcaster",
         "license_url": "https://www.dancetv.net/",
     },
+
+    # Exact YuppTV CDN logos matched to the active channel feeds.
+    "Bang Bang TV": {
+        "url": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/dxqsmq.png",
+        "format": "PNG",
+        "page": "https://www.yupptv.com/channels/bang-bang-tv/live",
+        "source": "YuppTV CDN channel artwork matched to the exact BANG-BANG-TV-ENG feed",
+        "license": "YuppTV/broadcaster channel artwork; source attribution only, original rights remain with the broadcaster",
+        "license_url": "",
+    },
+    "Best Action TV": {
+        "url": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/qxnpms.png",
+        "format": "PNG",
+        "page": "https://www.yupptv.com/channels/best-action-tv/live",
+        "source": "YuppTV CDN channel artwork matched to the exact Best Action TV feed",
+        "license": "YuppTV/broadcaster channel artwork; source attribution only, original rights remain with the broadcaster",
+        "license_url": "",
+    },
+    "Pickle TV": {
+        "url": "https://media.unreel.me/prod/freelivesports/logo/63fba2fd-ea9b-485f-bc45-44b1eef221a5",
+        "format": "",
+        "page": "https://gist.github.com/sh400sp-ctrl/6bbd74b685e6bd0b79d329767e237949",
+        "source": "Exact same Wurl Pickle TV stream and Unreel channel-logo URL in a public M3U record",
+        "license": "Provider-served SportsTribal/Unreel channel artwork; source attribution only, original rights remain with the broadcaster",
+        "license_url": "",
+    },
+
 }
 
 STOP_WORDS = {"hd", "uhd", "fhd", "sd", "4k", "8k", "1080p", "720p", "576p", "hevc", "h265", "h264"}
