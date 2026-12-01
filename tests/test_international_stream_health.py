@@ -29,6 +29,21 @@ class InternationalStreamHealthTests(unittest.TestCase):
             + entry
         )
 
+    def test_new_country_group_is_appended_after_permanent_registry(self):
+        import json
+        baseline = health.international_policy.group_order_policy.load_order()
+        preamble = [
+            "#EXTM3U",
+            "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(baseline + ["New Backups", "New Channels"]),
+        ]
+        _, blocks = health.parse(row(name="Albania Movie", group="Albania"))
+        output = health.render_playlist(preamble, blocks)
+        registry_line = next(line for line in output.splitlines() if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:"))
+        registry = json.loads(registry_line.split(":", 1)[1])
+        self.assertEqual(registry[:len(baseline)], baseline)
+        self.assertEqual(registry[len(baseline):], ["Albania", "New Backups", "New Channels"])
+        self.assertTrue(health.validate_rendered_playlist(output))
+
     def test_recovery_accounting_matches_successful_probe_playlist_and_report(self):
         source = self.playlist(row(name="Recovered Movie", group="Review"))
         info, url = health.parse(source)[1][0][0], "https://example.test/live/test.m3u8"
