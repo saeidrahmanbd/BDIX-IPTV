@@ -1307,9 +1307,11 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
         self.assertEqual(dispatched, workflow_files)
 
-    def test_watchdog_does_not_queue_an_unbounded_backlog_of_failure_callbacks(self):
+    def test_watchdog_keeps_scheduled_recovery_separate_from_callback_backlog(self):
         source = (ROOT / ".github" / "workflows" / "discovery-schedule-watchdog.yml").read_text(encoding="utf-8")
-        self.assertIn("      group: discovery-schedule-watchdog-job-v2", source)
+        self.assertIn("discovery-schedule-watchdog-${{ github.event_name == 'schedule' && 'scheduled'", source)
+        self.assertIn("github.event_name == 'workflow_dispatch' && 'manual'", source)
+        self.assertIn("|| 'callbacks' }}", source)
         self.assertIn("      cancel-in-progress: false", source)
         self.assertNotIn("      queue: max", source)
 
