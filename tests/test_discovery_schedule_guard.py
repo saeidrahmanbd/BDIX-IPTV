@@ -798,6 +798,32 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             settled[0], workflow_file="epg-refresh.yml"
         ))
 
+    def test_epg_first_run_checks_newest_publication_before_stale_history(self):
+        def successful(run_id, created_at):
+            return {
+                "id": run_id, "event": "schedule", "status": "completed",
+                "conclusion": "success", "created_at": created_at,
+                "jobs": [{
+                    "name": "refresh", "status": "completed", "conclusion": "success",
+                    "steps": [{
+                        "name": "Regenerate, validate and publish XMLTV",
+                        "conclusion": "success",
+                    }],
+                }],
+            }
+
+        older_stale = successful(158, "2026-11-07T00:15:00Z")
+        newest_current = successful(159, "2026-11-07T01:15:00Z")
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True) as freshness:
+            self.assertEqual(
+                guard.first_run_id(
+                    [older_stale, newest_current],
+                    workflow_file="epg-refresh.yml",
+                ),
+                159,
+            )
+        freshness.assert_called_once()
+
     def test_epg_watchdog_ignores_successful_pre_schedule_refresh(self):
         midnight_push = {
             "id": 170, "event": "push", "status": "completed", "conclusion": "success",
