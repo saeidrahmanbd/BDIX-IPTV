@@ -238,7 +238,7 @@ def fuzzy_group(name,by_name):
 def classify_primary_group(info,current):
  a=attrs(info); name=name_of(info); country=a.get('tvg-country','ZZ').upper()
  text=' '.join((name,a.get('tvg-name',''),a.get('tvg-id',''),a.get('channel-id',''),a.get('tvg-content',''),current or ''))
- if country not in {'BD','IN','PK'} and country not in ISO_CODES:
+ if len(country) != 2 or not country.isalpha() or country == 'ZZ':
   return ''
  if re.search(r'\b(?:news|religious|religion|faith|devotional|kids?|children|sports?|cricket|football|documentary|wildlife|nature|fashion|adult|xxx)\b',text,re.I):
   return ''
