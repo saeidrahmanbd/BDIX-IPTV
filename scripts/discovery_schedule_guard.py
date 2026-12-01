@@ -631,12 +631,10 @@ def guard(workflow_file: str) -> int:
                 f"is already running {workflow_file} for Bangladesh date {target_date}."
             )
         else:
-            first_id = first_run_id(todays, client, workflow_file)
-            winner = next(run for run in todays if int(run["id"]) == first_id)
             print(
-                f"Skipping duplicate daily discovery: run {first_id} "
-                f"({winner.get('event')}, {winner.get('status')}) already owns "
-                f"{workflow_file} for Bangladesh date {target_date}."
+                f"Skipping duplicate daily discovery: an earlier active run or "
+                f"successful required writer step already owns {workflow_file} "
+                f"for Bangladesh date {target_date}."
             )
     return 0
 
@@ -721,23 +719,23 @@ def _recover_workflow(
     if workflow_file == "epg-refresh.yml":
         runs = wait_for_epg_runs_to_settle(client, target_date, runs)
     todays = runs_for_date(runs, target_date)
-    blocking = [
-        run for run in todays
-        if watchdog_run_blocks_retry(run, client, workflow_file)
-    ]
-    if blocking:
-        owner = min(
-            blocking,
-            key=lambda run: (parse_github_timestamp(run["created_at"]), int(run["id"])),
-        )
-        owner_id = int(owner["id"])
-        newest = max(blocking, key=lambda run: parse_github_timestamp(run["created_at"]))
+    ordered_runs = sorted(
+        todays,
+        key=lambda run: (parse_github_timestamp(run["created_at"]), int(run["id"])),
+    )
+    owner = next(
+        (
+            run for run in ordered_runs
+            if watchdog_run_blocks_retry(run, client, workflow_file)
+        ),
+        None,
+    )
+    if owner:
         print(
-            f"No dispatch needed for {workflow_file}: "
-            f"{len(blocking)} active/successful run(s) exist for {target_date}; "
-            f"owner={owner_id}, latest={newest['id']} "
-            f"event={newest.get('event')} status={newest.get('status')} "
-            f"conclusion={newest.get('conclusion')}."
+            f"No dispatch needed for {workflow_file}: an active/successful required "
+            f"run already owns {target_date}; owner={owner['id']} "
+            f"event={owner.get('event')} status={owner.get('status')} "
+            f"conclusion={owner.get('conclusion')}."
         )
         return
     automatic_dispatches = watchdog_dispatch_count(todays, current_revision)
