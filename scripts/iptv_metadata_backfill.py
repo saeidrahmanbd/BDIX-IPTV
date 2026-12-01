@@ -79,6 +79,8 @@ LANGUAGE_OVERRIDES = {
 # Verified channel-specific language corrections override inconsistent upstream
 # feed metadata for these exact channel identities.
 FORCED_LANGUAGE_OVERRIDES = {
+    # BBC Studios / Freevee channel dedicated to the English-language Silent Witness and New Tricks series.
+    "silentwitness.uk": ("eng",),
     # Exact YuppTV stream UUIDs are explicitly marked ENG in the provider playlist; RiC.today is the official English-learning feed.
     "colourblind.intl": ("eng",),
     "love2hatetv.intl": ("eng",),
