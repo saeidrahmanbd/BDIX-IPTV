@@ -1,5 +1,7 @@
 # International Channel Discovery
 
+> **Policy correction (2026-12-01):** This scan was generated at 07:26 Asia/Dhaka under the previous country-specific eligibility rules. It is retained as a historical record, not as a current-policy approval list. New International discovery now accepts only clearly dedicated Movies and Music channels from any verified country, with no country-specific genre exemptions. The next scheduled run will reprocess discovery queues under this rule; do not treat candidates from this earlier scan as approved.
+
 - Last scan: 2026-12-01T07:26:59+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12249
