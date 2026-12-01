@@ -26,6 +26,38 @@ def merge_order(present_groups):
     return baseline + additions
 
 
+def extract_registry(text):
+    lines = text.replace("\\r", "").splitlines()
+    matches = [line.split(":", 1)[1] for line in lines if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")]
+    if len(matches) != 1:
+        raise SystemExit(f"Expected one International category registry; found {len(matches)}.")
+    registry = json.loads(matches[0])
+    if not isinstance(registry, list):
+        raise SystemExit("International category registry must be a list.")
+    groups_seen = []
+    import re
+    for line in lines:
+        if line.startswith("#EXTINF:"):
+            match = re.search(r'group-title="([^"]*)"', line)
+            group = match.group(1).strip() if match else ""
+            if group and (not groups_seen or groups_seen[-1] != group):
+                if group in groups_seen:
+                    raise SystemExit(f"International group is split across playlist rows: {group}")
+                groups_seen.append(group)
+    return registry, groups_seen
+
+
+def validate_transition(before_text, after_text):
+    before_registry, before_seen = extract_registry(before_text)
+    after_registry, after_seen = extract_registry(after_text)
+    validate_order(before_registry, before_seen)
+    validate_order(after_registry, after_seen)
+    baseline = load_order()
+    if after_registry[:len(baseline)] != baseline:
+        raise SystemExit("Candidate changed permanent International groups.")
+    return True
+
+
 def validate_order(registry, groups_seen):
     baseline = load_order()
     if registry[:len(baseline)] != baseline:
