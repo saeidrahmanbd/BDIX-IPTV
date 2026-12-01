@@ -8,7 +8,7 @@ from discover_bd_in_new_queues import parse as parse_bd_playlist
 
 
 class DiscoveryRunValidationTests(unittest.TestCase):
-    def test_fashion_tv_obeys_country_specific_policy(self):
+    def test_fashion_tv_is_excluded_for_every_country(self):
         import discover_international_channels as discovery
 
         target, reason, code = discovery.discovery_eligibility(
@@ -23,7 +23,9 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             {"tvg-id": "fashiontv.in", "tvg-country": "IN", "group-title": "Fashion"},
             "FashionTV India",
         )
-        self.assertEqual((target, reason, code), ("Indian Entertainment", None, "IN"))
+        self.assertIsNone(target)
+        self.assertTrue(reason)
+        self.assertEqual(code, "IN")
 
     def test_discovery_report_timestamps_use_bangladesh_offset(self):
         self.assertTrue(now().endswith("+06:00"))
