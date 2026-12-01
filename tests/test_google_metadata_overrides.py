@@ -70,6 +70,12 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "bestactiontv.intl": ("eng",),
             "redapple21.us@sd": ("eng",),
             "custom.ranacablemusic": ("ben",),
+            "baraza music tv": ("ell",),
+            "custom.ranacables": ("hin",),
+            "019de785-3c04-7852-b09a-dbcacbe4740e": ("eng",),
+            "custom.acetv.sports": ("eng",),
+            "hoop tv": ("eng",),
+            "madeinbotv.it@sd": ("ita",),
             "poker night in america": ("eng",),
             "channel16.il": ("heb",),
             "groovytv.gr@sd": ("ell",),
@@ -93,16 +99,19 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "tennis tv classics": "GB",
             "sharjahradioquran.ae": "AE",
             "custom.highwaythruhell": "CA",
+            "bangbangtv": "US",
+            "bestactiontv.intl": "IN",
+            "custom.acetv.sports": "GB",
+            "hoop tv": "US",
         }
         for channel_id, country in expected.items():
             with self.subTest(channel_id=channel_id):
                 self.assertEqual(metadata.FORCED_COUNTRY_OVERRIDES[channel_id], country)
 
     def test_unresolved_multilingual_or_unknown_feeds_are_not_guessed(self):
-        for channel_id in ("bangbangtv", "custom.musicreload", "custom.musictime",
-                           "pickletv",
-                           "cinevaultmurder.us", "pickletv", "custom.acetv.sports",
-                           "hoop tv", "custom.quranradiotvsmc"):
+        for channel_id in ("custom.musicreload", "custom.musictime",
+                           "pickletv", "cinevaultmurder.us",
+                           "custom.quranradiotvsmc"):
             with self.subTest(channel_id=channel_id):
                 self.assertNotIn(channel_id, metadata.FORCED_LANGUAGE_OVERRIDES)
                 self.assertNotIn(channel_id, metadata.FORCED_COUNTRY_OVERRIDES)
@@ -119,7 +128,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "pickle tv": ("eng",),
             "672a67138e0fe64b11195701": ("eng",),
             "stingrayeurohits.us": ("eng",),
-            "madeinbotv.it@sd": ("und",),
+            "madeinbotv.it@sd": ("ita",),
             "custom.setantasportmoldova": ("und",),
             "custom.setantasportpremiumua": ("und",),
             "custom.setantasports": ("und",),
