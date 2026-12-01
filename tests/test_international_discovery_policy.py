@@ -170,7 +170,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 + "\n".join(intl_validator.ATTRIBUTION)
                 + "\n#PLAYLIST-STUDIO-CATEGORIES:"
                 + json.dumps(registry)
-                + '\n#EXTINF:-1 tvg-id="LocalLogo.bd" tvg-name="Local Logo Movie" tvg-country="BD" tvg-content="Movies" tvg-logo="https://example.org/test.svg" group-title="Bangladesh",Local Logo Test'
+                + '\n#EXTINF:-1 tvg-id="LocalLogo.bd" tvg-name="Local Logo Movie" tvg-country="BD" tvg-content="Movies" tvg-logo="https://example.org/test.svg" group-title="Bangladesh",Local Logo Movie'
                 + "\nhttps://example.org/test.m3u8\n"
             )
             playlist.write_text(content, encoding="utf-8")
@@ -667,49 +667,20 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
 
 
 class LegacyInternationalRepairPolicyTests(unittest.TestCase):
-    def test_legacy_repair_keeps_indian_kids_and_sports_but_not_foreign_genres(self):
-        def info(name, country, group="International"):
+    def test_legacy_repair_only_promotes_movie_music_channels_for_all_countries(self):
+        def info(name, country, group="International", content=""):
             return (
                 f'#EXTINF:-1 tvg-name="{name}" tvg-country="{country}" '
-                f'group-title="{group}",{name}'
+                f'tvg-content="{content}" group-title="{group}",{name}'
             )
 
-        self.assertEqual(
-            legacy_repair.classify_primary_group(info("Cartoon Network", "IN"), "International"),
-            "Kids",
-        )
-        self.assertEqual(
-            legacy_repair.classify_primary_group(info("DD Sports", "IN"), "International"),
-            "Sports",
-        )
-        self.assertEqual(
-            legacy_repair.classify_primary_group(info("Cartoon Network", "US"), "International"),
-            "",
-        )
-        self.assertEqual(
-            legacy_repair.classify_primary_group(info("World Sport", "US"), "International"),
-            "",
-        )
-        self.assertEqual(
-            legacy_repair.classify_primary_group(info("Cinema World", "US"), "International"),
-            "International Movies",
-        )
-        self.assertEqual(
-            legacy_repair.classify_primary_group(info("World Music", "US"), "International"),
-            "International Music",
-        )
-        self.assertEqual(
-            legacy_repair.classify_primary_group(info("Channel 24", "BD"), "International"),
-            "Bangladesh",
-        )
-        self.assertEqual(
-            legacy_repair.classify_primary_group(info("Hum TV", "PK"), "International"),
-            "Pakistani",
-        )
-        self.assertEqual(
-            legacy_repair.classify_primary_group(info("Adult Channel Alpha", "US", "Adult"), "Adult"),
-            "Adult",
-        )
+        for name, country in (("Cartoon Network", "IN"), ("DD Sports", "IN"), ("Channel 24", "BD"), ("Hum TV", "PK"), ("Adult Channel Alpha", "US")):
+            with self.subTest(name=name):
+                self.assertEqual(legacy_repair.classify_primary_group(info(name, country), "International"), "")
+        self.assertEqual(legacy_repair.classify_primary_group(info("Cinema World", "US", content="Movies"), "International"), "International Movies")
+        self.assertEqual(legacy_repair.classify_primary_group(info("World Music", "US", content="Music"), "International"), "International Music")
+        self.assertEqual(legacy_repair.classify_primary_group(info("Bangla Cinema", "BD", content="Movies"), "International"), "Bangladesh")
+        self.assertEqual(legacy_repair.classify_primary_group(info("Pakistan Music", "PK", content="Music"), "International"), "Pakistani")
 
 
 
