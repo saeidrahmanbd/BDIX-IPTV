@@ -29,6 +29,7 @@ from automation.engines.international.candidate_engine import (
     assert_international_existing_rows_preserved,
 )
 from automation.engines.epg.validator import validate_xmltv
+from international_group_order import validate_transition as validate_international_group_order
 
 PRODUCTION_PATHS = (
     "IPTV-Playlist.m3u",
@@ -153,6 +154,7 @@ def validate_against_baseline(root: Path, baseline_commit: str, report: dict, co
     # The publication PR builder deliberately refuses all removals. Any stream
     # deletion must first pass its separate three-day authorization workflow.
     assert_international_existing_rows_preserved(intl_before, intl_after)
+    validate_international_group_order(intl_before, intl_after)
 
     iptv_rows = parse_rows(iptv_after)
     intl_rows = parse_rows(intl_after)
