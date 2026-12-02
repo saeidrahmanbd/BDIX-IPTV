@@ -223,6 +223,13 @@ class AryDigitalScheduleParsingTests(unittest.TestCase):
             (item["start_minutes"], item["end_minutes"]) for item in monday
         ])
 
+    def test_compact_inline_weekday_headers_are_recognized(self):
+        html = self.sample_html().replace("Monday 4 shows", "Monday4shows")
+        events = _parse_ary_weekly_events(html)
+        monday = [item for item in events if item["weekday"] == 0]
+        self.assertGreaterEqual(len(monday), 4)
+        self.assertIn("Good Morning Pakistan", [item["title"] for item in monday])
+
     def test_weekly_slots_expand_in_pakistan_timezone(self):
         from unittest.mock import patch
         from io import BytesIO
