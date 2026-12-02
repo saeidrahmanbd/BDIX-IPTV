@@ -247,7 +247,7 @@ jobs:
           run_mutations() {
             python scripts/normalize_metadata.py
             python scripts/strip_queue_channel_numbers.py IPTV-Playlist.m3u
-            python scripts/quarantine_credential_streams.py IPTV-Playlist.m3u
+            # Credential-bearing routes stay in owner-selected groups; audit/risk reports flag them for manual review.
             python scripts/remove_exact_duplicate_backup_streams.py IPTV-Playlist.m3u
             # IPTV is owner-curated: never assign or change existing channel numbers.
             if grep -Eiq 'group-title="New"' IPTV-Playlist.m3u; then echo '::error::Forbidden staging playlist category detected after normalization.'; exit 1; fi
