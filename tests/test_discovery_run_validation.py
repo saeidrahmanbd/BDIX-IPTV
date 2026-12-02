@@ -725,7 +725,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         )
         self.assertEqual(decisions, [])
 
-    def test_inconclusive_movie_candidate_without_local_logo_is_preserved_in_new_channels(self):
+    def test_inconclusive_primary_without_local_logo_is_quarantined_in_review(self):
         import os
         import tempfile
         from unittest.mock import patch
