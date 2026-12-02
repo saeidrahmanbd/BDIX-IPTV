@@ -53,8 +53,8 @@ def test_music_and_movie_remain_in_country_groups():
 
 
 def test_indian_news_and_all_religious_channels_are_quarantined():
-    assert classify("India Today", "IN", "Indian Entertainment")[0] == "Indian Entertainment"
-    assert classify("Islamic TV", "IN", "Religious")[0] == "Religious"
+    assert classify("India Today", "IN", "Indian Entertainment")[0] == "Review"
+    assert classify("Islamic TV", "IN", "Religious")[0] == "Review"
 
 
 def test_bangladesh_and_pakistan_keep_genre_freedom():
@@ -65,5 +65,5 @@ def test_backup_policy_is_deferred_until_identity_resolution():
     # to retain a valid alternate or quarantine an ineligible one in Review.
     assert organizer.classify({"tvg-country":"US","tvg-content":"Sports"},"US Sports","Backup","US")[0] == "Backup"
     assert organizer.classify({"tvg-country":"US","tvg-content":"Movies"},"US Cinema","Backup","US")[0] == "Backup"
-    assert organizer.classify({"tvg-country":"IN"},"Islamic TV","Backup","IN")[0] == "Backup"
+    assert organizer.classify({"tvg-country":"IN"},"Islamic TV","Backup","IN")[0] == "Review"
     assert organizer.classify({"tvg-country":"IN","tvg-content":"Sports"},"India Sports","Backup","IN")[0] == "Backup"
