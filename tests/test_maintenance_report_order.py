@@ -132,7 +132,7 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         self.assertFalse((ROOT / "scripts" / "sort_playlists.py").exists())
 
     def test_main_playlist_category_order_matches_owner_queue_policy(self):
-        expected_groups = ["Bangladesh","Indian Bangla","Indian Movies","Indian Music","Indian Entertainment","Pakistani","International","Documentary & Wildlife","Kids","Religious","Sports","Backup","Review","New Channels","New Backups"]
+        expected_groups = ["Bangladesh","Indian Bangla","Indian Movies","Indian Music","Indian Entertainment","Pakistani","Sports","International","Documentaries","Kids","Religious","Backup","New Channels","New Backups","Review"]
         for relative in (
             "scripts/audit_playlist.py",
             "scripts/protect_main_playlist.py",
