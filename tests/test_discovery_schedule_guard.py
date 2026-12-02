@@ -440,16 +440,21 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         todays = guard.runs_for_date(list(merged.values()), self.today)
         self.assertEqual(guard.first_run_id(todays), 79)
 
-    def test_watchdog_dispatch_count_includes_api_dispatches_regardless_of_actor(self):
-        # GitHub attributes API-created workflow_dispatch runs to the token owner,
-        # not necessarily github-actions[bot]. Every dispatch must consume budget.
+    def test_watchdog_dispatch_count_uses_marker_not_actor(self):
+        # Manual owner retries must not exhaust the watchdog's separate retry budget.
         runs = [
-            {"event": "workflow_dispatch", "actor": {"login": "github-actions[bot]"}},
-            {"event": "workflow_dispatch", "actor": {"login": "saeidrahmanbd"}},
-            {"event": "schedule", "actor": {"login": "github-actions[bot]"}},
-            {"event": "workflow_dispatch", "actor": {"login": "saeidrahmanbd"}},
+            {"event": "workflow_dispatch", "actor": {"login": "saeidrahmanbd"}, "display_title": "Refresh IPTV EPG"},
+            {"event": "workflow_dispatch", "actor": {"login": "saeidrahmanbd"}, "display_title": "Watchdog recovery"},
+            {"event": "schedule", "actor": {"login": "github-actions[bot]"}, "display_title": "Watchdog recovery"},
+            {"event": "workflow_dispatch", "actor": {"login": "github-actions[bot]"}, "display_title": "Watchdog recovery"},
         ]
-        self.assertEqual(guard.watchdog_dispatch_count(runs), 3)
+        self.assertEqual(guard.watchdog_dispatch_count(runs), 2)
+
+    def test_every_watchdog_dispatch_target_declares_the_marker(self):
+        for filename in guard.VALID_WORKFLOWS:
+            source = (ROOT / ".github" / "workflows" / filename).read_text(encoding="utf-8")
+            self.assertIn("watchdog_recovery:", source, filename)
+            self.assertIn("github.event.inputs.watchdog_recovery == 'true'", source, filename)
 
     def test_watchdog_required_step_matches_real_iptv_discovery_step(self):
         import re
@@ -460,20 +465,20 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
     def test_watchdog_dispatch_budget_does_not_reset_for_a_new_main_revision(self):
         runs = [
-            {"event": "workflow_dispatch", "actor": {"login": "github-actions[bot]"}, "head_sha": "old-revision"},
-            {"event": "workflow_dispatch", "actor": {"login": "github-actions[bot]"}, "head_sha": "old-revision"},
-            {"event": "workflow_dispatch", "actor": {"login": "github-actions[bot]"}, "head_sha": "current-revision"},
-            {"event": "workflow_dispatch", "actor": {"login": "saeidrahmanbd"}, "head_sha": "current-revision"},
+            {"event": "workflow_dispatch", "display_title": "Watchdog recovery", "head_sha": "old-revision"},
+            {"event": "workflow_dispatch", "display_title": "Watchdog recovery", "head_sha": "old-revision"},
+            {"event": "workflow_dispatch", "display_title": "Watchdog recovery", "head_sha": "current-revision"},
+            {"event": "workflow_dispatch", "display_title": "Refresh IPTV EPG", "head_sha": "current-revision"},
         ]
-        self.assertEqual(guard.watchdog_dispatch_count(runs), 4)
-        self.assertEqual(guard.watchdog_dispatch_count(runs, "current-revision"), 4)
-        self.assertEqual(guard.watchdog_dispatch_count(runs, "new-fixed-revision"), 4)
+        self.assertEqual(guard.watchdog_dispatch_count(runs), 3)
+        self.assertEqual(guard.watchdog_dispatch_count(runs, "current-revision"), 3)
+        self.assertEqual(guard.watchdog_dispatch_count(runs, "new-fixed-revision"), 3)
 
     def test_watchdog_dispatch_limit_is_two_per_day(self):
         self.assertEqual(guard.MAX_WATCHDOG_DISPATCHES_PER_DAY, 2)
         runs = [
-            {"event": "workflow_dispatch", "actor": {"login": "github-actions[bot]"}},
-            {"event": "workflow_dispatch", "actor": {"login": "github-actions[bot]"}},
+            {"event": "workflow_dispatch", "display_title": "Watchdog recovery"},
+            {"event": "workflow_dispatch", "display_title": "Watchdog recovery"},
         ]
         self.assertGreaterEqual(
             guard.watchdog_dispatch_count(runs), guard.MAX_WATCHDOG_DISPATCHES_PER_DAY
