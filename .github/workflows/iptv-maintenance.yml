@@ -58,6 +58,7 @@ on:
       - tests/test_pre_publish_gate_logo_paths.py
       - tests/test_maintenance_report_order.py
       - tests/test_metadata_backfill.py
+      - tests/test_normalize_metadata_suffixes.py
       - tests/test_cross_playlist_metadata_backfill.py
       - tests/test_logo_authenticity_manifest.py
       - tests/test_logo_asset_naming.py
@@ -185,6 +186,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_queue_channel_number_cleanup.py'
           python -m unittest discover -s tests -p 'test_exact_duplicate_backup_cleanup.py'
           python -m unittest discover -s tests -p 'test_report_freshness.py'
+          python -m unittest discover -s tests -p 'test_normalize_metadata_suffixes.py'
           python -m unittest discover -s tests -p 'test_maintenance_extinf_canonicalization.py'
           python -m unittest discover -s tests -p 'test_pre_publish_gate_logo_paths.py'
           python -m unittest discover -s tests -p 'test_maintenance_report_order.py'
