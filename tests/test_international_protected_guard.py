@@ -281,6 +281,37 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertIn('tvg-content="Adult"', output)
         self.assertNotIn('group-title="Backup"', output)
 
+
+    def test_matching_curated_sports_primary_keeps_its_backup_alternate(self):
+        primary = entry(
+            "ESPN Sports", "Sports", "http://sports.example/espn-primary.m3u8",
+            'tvg-id="ESPN.us" tvg-country="US" tvg-logo="logos/espn.png" '
+        )
+        alternate = entry(
+            "ESPN Sports", "Backup", "http://sports.example/espn-backup.m3u8",
+            'tvg-id="ESPN.us" tvg-country="US" '
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            Path(tmp, "International-Playlist.m3u").write_text(
+                "#EXTM3U\\n#PLAYLIST-STUDIO-NAME: Test\\n" + primary + alternate,
+                encoding="utf-8",
+            )
+            Path(tmp, "reports").mkdir()
+            Path(tmp, "logos").mkdir()
+            Path(tmp, "logos", "espn.png").write_bytes(b"logo")
+            result = subprocess.run(
+                [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
+                cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)),
+                capture_output=True, text=True,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            output = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
+        self.assertIn("http://sports.example/espn-primary.m3u8", output)
+        self.assertIn("http://sports.example/espn-backup.m3u8", output)
+        self.assertIn('group-title="Sports"', output)
+        self.assertIn('group-title="Backup"', output)
+        self.assertNotIn('group-title="Review"', output)
+
     def test_legacy_international_queues_migrate_to_permanent_groups_and_backup(self):
         header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
         rows = (
