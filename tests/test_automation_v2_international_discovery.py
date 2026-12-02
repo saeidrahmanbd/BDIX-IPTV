@@ -17,6 +17,10 @@ class InternationalDiscoveryAdapterTests(unittest.TestCase):
         names=[item.extinf.split(",",1)[-1] for item in result.candidates]
         self.assertIn("Bangladesh Movie",names)
         self.assertIn("India Music",names)
+        groups={item.extinf.split(",",1)[-1]:item.extinf.split('group-title="',1)[1].split('"',1)[0] for item in result.candidates}
+        self.assertEqual(groups["Bangladesh Movie"],"Bangladesh")
+        self.assertEqual(groups["India Music"],"Indian Music")
+        self.assertEqual(groups["US Movie Channel"],"International")
         self.assertNotIn("India Cricket Sports",names)
         self.assertTrue(any("non-Movie/Music" in reason or "Movies/Music" in reason for reason,count in result.rejected_reasons))
 
@@ -69,13 +73,13 @@ class InternationalDiscoveryAdapterTests(unittest.TestCase):
         row=next(item for item in result.candidates if "Bangladesh Movie" in item.extinf)
         self.assertNotIn("tvg-logo=",row.extinf)
 
-    def test_duplicate_identity_becomes_new_backup(self):
+    def test_duplicate_identity_becomes_backup(self):
         feed='#EXTM3U\n#EXTINF:-1 tvg-id="existing.bd" tvg-name="Existing" group-title="Movies",Existing\nhttps://backup.example/live.m3u8\n'
         with tempfile.TemporaryDirectory() as temp:
             result=build_international_discovery_batch(BASE,feed,temp)
         self.assertEqual(len(result.candidates),1)
         self.assertTrue(result.candidates[0].backup)
-        self.assertIn('group-title="New Backups"',result.candidates[0].extinf)
+        self.assertIn('group-title="Backup"',result.candidates[0].extinf)
 
     @patch("automation.engines.international.discovery.urlopen")
     def test_fetch_only_approved_international_source(self,mock):
