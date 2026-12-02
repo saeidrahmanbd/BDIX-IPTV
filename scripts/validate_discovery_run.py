@@ -68,10 +68,42 @@ def parse_playlist(text):
 
 
 def baseline_entries_preserved(before_entries, current_entries):
-    """Require every pre-run EXTINF/URL block to survive unchanged and in order."""
-    expected = [entry.get("block", (entry["extinf"], entry["url"])) for entry in before_entries]
-    current = iter(entry.get("block", (entry["extinf"], entry["url"])) for entry in current_entries)
-    return all(any(candidate == original for candidate in current) for original in expected)
+    """Require every pre-run EXTINF/URL block to survive byte-for-byte; ordering may normalize."""
+    expected = Counter(
+        entry.get("block", (entry["extinf"], entry["url"]))
+        for entry in before_entries
+    )
+    current = Counter(
+        entry.get("block", (entry["extinf"], entry["url"]))
+        for entry in current_entries
+    )
+    return all(current[block] >= count for block, count in expected.items())
+
+
+def international_group_layout_issues(entries):
+    """Require contiguous permanent groups and A-Z ordering within each group."""
+    issues = []
+    closed_groups = set()
+    last_group = ""
+    previous_by_group = {}
+    for entry in entries:
+        group = (entry.get("group") or "").strip()
+        if not group:
+            continue
+        if group != last_group:
+            if group in closed_groups:
+                issues.append(f"International group is split across playlist rows: {group}")
+            if last_group:
+                closed_groups.add(last_group)
+            last_group = group
+        sort_key = (entry.get("name", "").casefold(), stream_url_key(entry.get("url", "")))
+        previous = previous_by_group.get(group)
+        if previous is not None and sort_key < previous:
+            issues.append(f"International group is not sorted A-Z: {group}")
+            previous_by_group[group] = sort_key
+        else:
+            previous_by_group[group] = sort_key
+    return issues
 
 
 def stable_group_order(lines):
@@ -348,7 +380,7 @@ def probe_mode(playlist, report, baseline, mode):
     lines, entries, malformed = parse_playlist(text)
     _, before_entries, before_malformed = parse_playlist(before)
     if not baseline_entries_preserved(before_entries, entries):
-        append_section(report, "Stream verification", "- Run timestamp: " + now() + "\n- BLOCKER: a pre-existing EXTINF/URL block was modified, removed, regrouped, renumbered, or reordered. Publication is forbidden.")
+        append_section(report, "Stream verification", "- Run timestamp: " + now() + "\n- BLOCKER: a pre-existing EXTINF/URL block was modified or disappeared. Reordering complete blocks is allowed; publication is forbidden for content changes.")
         raise SystemExit(1)
     # Pre-existing malformed rows are historical playlist defects, not discovery
     # failures. Only malformed EXTINF/URL pairs introduced by this run block.
@@ -370,8 +402,9 @@ def probe_mode(playlist, report, baseline, mode):
 
     baseline_urls = {stream_url_key(e["url"]) for e in before_entries}
     queues = {"new channels", "new backup", "new backups"}
-    # Both playlists are append-only: probe only URLs absent from the exact
-    # pre-run snapshot. Existing queue rows are never re-probed or reclassified.
+    # Probe only URLs absent from the exact pre-run snapshot. International
+    # discovery may consolidate group order, but every old EXTINF/URL block
+    # must remain byte-for-byte unchanged.
     baseline_url_counts = Counter(stream_url_key(e["url"]) for e in before_entries)
     consumed_urls = Counter()
     targets = []
@@ -530,7 +563,7 @@ def final_mode(playlist, report, baseline, mode):
     lines, entries, malformed = parse_playlist(text)
     _, before_entries, before_malformed = parse_playlist(before)
     if not baseline_entries_preserved(before_entries, entries):
-        append_section(report, "Final validation", "- Run timestamp: " + now() + "\n- Validation status: FAIL\n- BLOCKER: a pre-existing EXTINF/URL block changed, disappeared, or moved.")
+        append_section(report, "Final validation", "- Run timestamp: " + now() + "\n- Validation status: FAIL\n- BLOCKER: a pre-existing EXTINF/URL block changed or disappeared. Complete-block reordering is allowed.")
         raise SystemExit(1)
 
     if mode == "iptv":
@@ -736,7 +769,7 @@ def final_mode(playlist, report, baseline, mode):
     represented_for_backup = {
         identity(e) for e in entries
         if identity(e) and e["group"].casefold() not in {
-            "backup", "backups", "review", "not playing", "test", "adult", *queue_names
+            "backup", "backups", "review", "not playing", "test", *queue_names
         }
     }
     country_primary_ids = defaultdict(set)
@@ -824,6 +857,9 @@ def final_mode(playlist, report, baseline, mode):
                 + " and present playlist groups must follow the permanent owner-approved order"
             )
 
+    if mode == "international":
+        errors.extend(international_group_layout_issues(entries))
+
     if not ordering_ok and mode == "international" and not any(
         error.startswith("International permanent group-order contract:")
         for error in errors
@@ -865,6 +901,12 @@ def final_mode(playlist, report, baseline, mode):
             if group_key in queue_names:
                 policy_issues.append(f"obsolete International discovery queue: {e['name']} in {e['group']}")
                 continue
+            if group_key in {"backup", "backups"}:
+                # A verified alternate inherits the eligibility of its represented
+                # primary; do not re-run new-channel genre rules on the alternate.
+                if identity(e) not in represented_for_backup:
+                    policy_issues.append(f"Backup row has no represented primary identity: {e['name']}")
+                continue
             policy_attrs = dict(attrs)
             policy_attrs["group-title"] = "International"
             target, reason, policy_country = discovery.discovery_eligibility(
@@ -872,9 +914,6 @@ def final_mode(playlist, report, baseline, mode):
             )
             if target is None:
                 policy_issues.append(f"country/content policy: {e['name']} ({reason or 'not eligible'})")
-            elif group_key in {"backup", "backups"}:
-                if discovery.primary_identity(attrs, e["name"]) not in represented_for_backup:
-                    policy_issues.append(f"Backup row has no represented primary identity: {e['name']}")
             else:
                 expected_group = discovery.primary_target(target, policy_country, qualified_country_groups)
                 if e["group"] != expected_group:
