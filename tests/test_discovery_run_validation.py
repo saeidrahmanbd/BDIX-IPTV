@@ -1061,14 +1061,18 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         self.assertFalse(baseline_entries_preserved(old, changed))
         self.assertFalse(baseline_entries_preserved(old, list(reversed(old))))
 
-    def test_discovery_scripts_do_not_rewrite_existing_queue_rows(self):
+    def test_iptv_queue_policy_and_international_permanent_destinations_are_separate(self):
         root = Path(__file__).resolve().parents[1]
         iptv = (root / "scripts" / "discover_bd_in_new_queues.py").read_text(encoding="utf-8")
         international = (root / "scripts" / "discover_international_channels.py").read_text(encoding="utf-8")
         workflow = (root / ".github" / "workflows" / "international-channel-discovery.yml").read_text(encoding="utf-8")
         self.assertNotIn("original, purged_existing = purge_forbidden_existing_queue_rows(original)", iptv)
         self.assertNotIn("original, moved_to_channels, moved_to_backups", iptv)
-        self.assertIn("Append-only publication", international)
+        self.assertIn("Existing blocks must remain byte-for-byte", international)
+        self.assertIn("primary_target(base,code,country_groups)", international)
+        self.assertIn('target="Backup"', international)
+        self.assertNotIn('target="New Channels"', international)
+        self.assertNotIn('target="New Backups"', international)
         self.assertNotIn("normalized.sort(", international)
         self.assertNotIn("reorganize_international_playlist.py", workflow)
 
