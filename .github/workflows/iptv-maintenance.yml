@@ -1,4 +1,5 @@
 name: IPTV Playlist Update
+run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recovery' || github.workflow }}
 # IPTV-Playlist.m3u is owner-curated: existing rows are immutable; only metadata/logo/EPG repairs and new manual-queue rows are allowed.
 # A queued run superseded by later commits must be retriggered from the current main revision.
 # Rebuild all playlist-owned audit, gate, stream-health, logo and dashboard snapshots.
@@ -87,6 +88,12 @@ on:
   schedule:
     - cron: '47 23 * * *' # 05:47 Asia/Dhaka (UTC+6), after discovery, logo and International health
   workflow_dispatch:
+    inputs:
+      watchdog_recovery:
+        description: "Internal marker set by the schedule watchdog; leave unchecked for manual runs."
+        required: false
+        type: boolean
+        default: false
 permissions:
   contents: write
 jobs:
