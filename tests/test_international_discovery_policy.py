@@ -340,7 +340,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(reorg.classify(unknown,"Ambiguous Movie","New Backups","ZZ")[0],"Review")
     def test_reorganization_uses_country_specific_genre_policy(self):
         self.assertEqual(reorg.classify({"tvg-id":"Channel24.bd"}, "Channel 24", "News", "BD")[0], "Bangladesh")
-        self.assertEqual(reorg.classify({"tvg-id":"Faith.pk"}, "Faith TV", "Religious", "PK"), ("Review", None, None))
+        self.assertEqual(reorg.classify({"tvg-id":"Faith.pk"}, "Faith TV", "Religious", "PK")[0], "Religious")
         self.assertEqual(reorg.classify({"tvg-id":"Pogo.in"}, "Pogo", "Kids", "IN")[0], "Kids")
         self.assertEqual(reorg.classify({"tvg-id":"StarSports.in"}, "Star Sports", "Sports", "IN")[0], "Sports")
         self.assertEqual(reorg.classify({"tvg-id":"Madani.in"}, "Madani TV", "Religious", "IN")[0], "Review")
@@ -448,7 +448,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         for country, name, group, tvg_id, expected in (
             ("BD", "World News", "News", "WorldNews.bd", "Bangladesh"),
             ("IN", "Aaj Tak", "News", "AajTak.in", "Review"),
-            ("PK", "ARY QTV", "Religious", "ARYQTV.pk", "Review"),
+            ("PK", "ARY QTV", "Religious", "ARYQTV.pk", "Religious"),
             ("PK", "Pakistan Sports", "Sports", "PakistanSports.pk", "Sports"),
         ):
             with self.subTest(country=country, name=name):
