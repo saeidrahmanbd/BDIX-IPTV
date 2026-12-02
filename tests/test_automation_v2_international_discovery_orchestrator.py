@@ -17,12 +17,12 @@ FEED='#EXTM3U\n#EXTINF:-1 tvg-id="new.in" tvg-name="India Cinema" tvg-country="I
 class InternationalDiscoveryOrchestratorTests(unittest.TestCase):
     @patch("automation.engines.international.discovery_orchestrator.fetch_international_source")
     @patch("automation.engines.iptv.probe_candidates.probe_stream")
-    def test_source_discovery_and_probe_feed_manual_review_queue(self,probe,fetch):
+    def test_source_discovery_and_probe_feed_permanent_group(self,probe,fetch):
         fetch.return_value=FEED
         probe.return_value=Probe(DAY,200,stream_state="verified")
         with tempfile.TemporaryDirectory() as temp:
             result=run_international_discovery(PLAYLIST,None,[],DAY,temp)
-        self.assertIn('group-title="New Channels"',result.maintenance.candidate.text)
+        self.assertIn('group-title="Indian Movies"',result.maintenance.candidate.text)
         self.assertIn("India Cinema",result.maintenance.candidate.text)
         self.assertFalse(result.publish)
 
