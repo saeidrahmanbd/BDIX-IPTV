@@ -131,7 +131,7 @@ def stable_group_order(lines):
     return prefix + [line for block in blocks for line in block]
 
 def reconcile_international_registry(lines):
-    """Remove obsolete Master queues and restore the independent International registry."""
+    """Remove obsolete discovery queues and restore the independent International registry."""
     registry_index = next(
         (i for i, line in enumerate(lines)
          if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")),
