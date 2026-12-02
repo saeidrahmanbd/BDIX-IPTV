@@ -129,6 +129,7 @@ jobs:
           git fetch origin main
           for path in \
             ".github/workflows/international-stream-health.yml" \
+            "scripts/discovery_schedule_guard.py" \
             "scripts/international_stream_health.py" \
             "scripts/validate_international_health_output.py" \
             "tests/test_international_stream_health.py"; do
