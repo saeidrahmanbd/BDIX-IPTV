@@ -56,9 +56,9 @@ class InternationalStreamHealthTests(unittest.TestCase):
             "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(baseline + ["New Channels", "New Backups"]),
         ]
         primary = row(name="World Movie", group="New Channels", url="https://example.test/primary.m3u8",
-                      extra='tvg-content="Movies" ')
+                      extra='tvg-id="WorldMovie.us" tvg-content="Movies" ')
         alternate = row(name="World Movie", group="New Backups", url="https://example.test/alternate.m3u8",
-                        extra='tvg-content="Movies" ')
+                        extra='tvg-id="WorldMovie.us" tvg-content="Movies" ')
         _, blocks = health.parse(primary + alternate)
         output = health.render_playlist(preamble, blocks)
         self.assertIn('group-title="International"', output)
@@ -321,7 +321,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
             name="World Movie",
             group="New Channels",
             url=url,
-            extra='tvg-content="Movies" ',
+            extra='tvg-id="WorldMovie.us" tvg-content="Movies" ',
         ))
         info = health.parse(source)[1][0][0]
         key = health.stream_key(info, url)
@@ -418,7 +418,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
             output, "ok", history, "2026-11-10",
             status=200, reason="Media bytes received",
         )
-        self.assertIn('group-title="International Movies"', output)
+        self.assertIn('group-title="International"', output)
         self.assertEqual(events[0]["action"], "restored-to-primary")
 
     def test_missing_day_restarts_inconclusive_quarantine_streak(self):
@@ -446,7 +446,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
     def test_success_reclassifies_auto_review_to_correct_primary_group(self):
         output, history, _ = apply(self.playlist(row(name="Example Movie")), "fail", {}, "2026-11-07")
         output, history, events = apply(output, "ok", history, "2026-11-08", status=200, reason="Media bytes received")
-        self.assertIn('group-title="International Movies"', output)
+        self.assertIn('group-title="International"', output)
         self.assertEqual(events[0]["action"], "restored-to-primary")
         self.assertEqual(events[0]["streak"], 0)
 
@@ -468,7 +468,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
             source, "ok", history, "2026-11-08",
             status=200, reason="Media bytes received",
         )
-        self.assertIn('group-title="International Movies"', output)
+        self.assertIn('group-title="International"', output)
         self.assertEqual(events[0]["action"], "restored-to-primary")
 
     def test_working_manual_review_channel_moves_to_primary(self):
