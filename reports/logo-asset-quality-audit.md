@@ -1,17 +1,17 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-02T11:32:51+00:00**
+Generated: **2026-12-02T11:34:50+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **fad28aecdaf2d01fad4ae9575dc33f606866e0a771ed7ebf199b8287db5be9b9**
-- International-Playlist.m3u SHA-256: **70a38b367567a134c589e9e9433012bf86af749546dc9ad0c25b8727bbd69184**
+- IPTV-Playlist.m3u SHA-256: **f27ddda5daa2a2e788b90bc3b24393b9c04e9dbd78fd68c9610d19123cbb96b1**
+- International-Playlist.m3u SHA-256: **fc2914be2d27939d1462aa945a12bfe7dc7e314a6649cd8e3974fde4a1b74190**
 
 ## Summary
 
-- Safe repairs applied this run: **1**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
@@ -25,7 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| mini-disco-720p-geo-blocked-ac56728cc66d3805c726.png | PNG | PNG | 552×379 | 362×248 | downscaled, re-encoded/compressed |
+| — | — | — | — | — | none |
 
 ## Remaining extension mismatches
 
