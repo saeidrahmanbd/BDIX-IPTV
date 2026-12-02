@@ -22,20 +22,12 @@ Added channel identities (up to 10):
 ### 2026-12-02 — `International-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **6**
-- Stream URLs added / removed: **0 / 9**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **3612**
+- Logo reference changes: **3598**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
-
-Removed channel identities (up to 10):
-- Malappuram Cable Vision
-- LRT Klasika
-- LRT Opus
-- Al Sunnah TV
-- Quran
-- Sunnah TV
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
