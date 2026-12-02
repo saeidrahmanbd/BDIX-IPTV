@@ -112,7 +112,8 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             {"country": "US", "key": "quarantined", "group": "Review", "a": {"tvg-id": "review.us"}},
         ]
         by_name, by_id, ambiguous_ids = reorg.build_primary_identity_indexes(primary)
-        self.assertIs(by_name[("US", "espn")], primary[0])
+        self.assertNotIn(("US", "espn"), by_name)
+        self.assertNotIn(("US", "other-channel"), by_name)
         self.assertNotIn("shared.us", by_id)
         self.assertIn("shared.us", ambiguous_ids)
         self.assertIs(by_id["unique.us"], primary[2])
