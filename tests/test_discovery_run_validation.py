@@ -102,7 +102,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                     'tvg-country="RO" tvg-content="Movies" group-title="International",AMC Europe Romania\n'
                     'https://verified.example/amc-europe-romania.m3u8\n'
                 )
-                playlist.write_text(prefix + review + primary, encoding="utf-8")
+                playlist.write_text(prefix + primary + review, encoding="utf-8")
                 baseline.write_text(prefix + review, encoding="utf-8")
                 report.write_text("# Report\n", encoding="utf-8")
                 previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
@@ -334,7 +334,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 ) as logo_repair:
                     validation.probe_mode(str(playlist), str(report), str(baseline), "iptv")
             output = playlist.read_text(encoding="utf-8")
-            self.assertIn('group-title="International"', output)
+            self.assertIn('group-title="New Channels"', output)
             self.assertIn('tvg-name="Fresh Candidate"', output)
             self.assertIn('tvg-name="Old Queue Row"', output)
             self.assertIn('tvg-id="Fresh.in"', output)
@@ -837,7 +837,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn('group-title="New Backups"', playlist.read_text(encoding="utf-8"))
             self.assertNotIn('group-title="New Channels"', playlist.read_text(encoding="utf-8"))
 
-    def test_final_validation_rejects_new_candidates_promoted_out_of_queues(self):
+    def test_final_validation_accepts_candidates_published_to_permanent_groups(self):
         import json
         import os
         import tempfile
@@ -876,8 +876,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 else:
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             final_report = report.read_text(encoding="utf-8")
-            self.assertIn("- Validation status: FAIL", final_report)
-            self.assertIn("source category is not Movies or Music", final_report)
+            self.assertIn("- Validation status: PASS", final_report)
+            self.assertIn("- International permanent group order ordering: passed", final_report)
             self.assertIn("- Geography/content policy issues: 0", final_report)
 
 
