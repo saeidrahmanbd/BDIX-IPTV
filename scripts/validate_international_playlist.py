@@ -266,7 +266,7 @@ def main(argv=None):
         code = country_group_labels.get(group_key)
         if code is None:
             code = discovery.country_code(a)
-        if not args.metadata_only and (not args.baseline or is_new):
+        if not args.metadata_only and args.baseline and is_new:
             if group_key == "adult":
                 raise SystemExit(f"New Adult discovery is prohibited: {name!r}.")
             if group_key not in {"backup", "backups", "review"}:
