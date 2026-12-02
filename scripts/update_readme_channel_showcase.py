@@ -20,7 +20,7 @@ GROUPS = [
     ("Indian Entertainment", "🇮🇳 Indian Entertainment"),
     ("Pakistani", "🇵🇰 Pakistan"),
     ("International", "🌐 International"),
-    ("Documentary & Wildlife", "🌿 Documentary & Wildlife"),
+    ("Documentaries", "🌿 Documentary & Wildlife"),
     ("Kids", "🧸 Kids"),
     ("Religious", "🕌 Religious"),
     ("Sports", "🏅 Sports"),
@@ -76,7 +76,7 @@ FEATURED_CHANNELS = {
         "Sony Movies",
         "Trace Urban"
     ],
-    "Documentary & Wildlife": [
+    "Documentaries": [
         "Animal Planet",
         "BBC Earth",
         "Discovery Bangla",
