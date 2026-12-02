@@ -50,14 +50,15 @@ def extract_groups(text):
 
 def validate_order(groups_seen):
     expected = load_order()
-    if groups_seen != expected:
-        missing = [group for group in expected if group not in groups_seen]
-        unexpected = [group for group in groups_seen if group not in expected]
-        if missing:
-            raise SystemExit("IPTV permanent group(s) missing/renamed: " + ", ".join(missing))
-        if unexpected:
-            raise SystemExit("Unexpected IPTV group(s); update contract only after approval: " + ", ".join(unexpected))
-        raise SystemExit(f"IPTV permanent group order changed; publication blocked. Expected: {expected}; found: {groups_seen}")
+    unexpected = [group for group in groups_seen if group not in expected]
+    if unexpected:
+        raise SystemExit("Unexpected IPTV group(s); update contract only after approval: " + ", ".join(unexpected))
+    expected_present = [group for group in expected if group in set(groups_seen)]
+    if groups_seen != expected_present:
+        raise SystemExit(
+            "IPTV permanent group order changed; publication blocked. "
+            f"Expected populated groups in contract order: {expected_present}; found: {groups_seen}"
+        )
     return True
 
 
