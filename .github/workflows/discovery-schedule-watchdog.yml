@@ -62,12 +62,13 @@ permissions:
 
 jobs:
   recover_missing_discovery:
-    # Every completed production writer is a recovery signal, regardless of
-    # whether it started from schedule, manual dispatch, or a policy/code push.
-    # The watchdog is not in its own workflow_run subscription list, so callbacks
-    # cannot recurse. Shared writer locks and Bangladesh-date guards prevent duplicates.
-    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
-    # Every completed production writer is a recovery signal, including success:
+    # Only scheduled production completions wake the callback watchdog. Push and
+    # manual runs have their own entry points; ignoring their callbacks avoids
+    # dispatching a second scheduled publication after opportunistic writes.
+    if: >-
+      (github.event_name != 'push' || github.actor != 'github-actions[bot]') &&
+      (github.event_name != 'workflow_run' || github.event.workflow_run.event == 'schedule')
+    # Every completed scheduled writer is a recovery signal, including success:
     # a successful writer may still leave another due workflow unpublished.
     # The guard is idempotent and dispatches only genuinely missing required jobs.
     # Keep one active check and only the newest pending callback/checkpoint.
