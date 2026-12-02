@@ -419,10 +419,10 @@ def _review_recovery_target(info: str, original_group: str,
                             country_ids: dict[str, set[str]]) -> str | None:
     """Classify a working Review stream, preserving discovery-queue origin."""
     original_key = (original_group or "").strip().casefold()
-    # Not Playing is a separate owner-controlled category in the permanent registry.
-    # A successful probe must not silently migrate those rows into Review.
+    # Legacy Not Playing rows were renamed to the manual Review holding group.
+    # A successful probe must not silently promote owner-held rows out of Review.
     if original_key == "not playing":
-        return "Not Playing"
+        return REVIEW
 
     if original_key in {"new channels", "new backup", "new backups"}:
         queue_group = "New Backups" if original_key in {"new backup", "new backups"} else "New Channels"
@@ -609,10 +609,17 @@ def apply_results(text, results, history, check_date):
                 elif state == "fail":
                     rec["last_failure_date"] = check_date
                 action = action if action == "restored-protected-adult" else "protected-adult-diagnostic"
-            elif current.casefold() == "not playing":
-                # Not Playing is an owner-controlled holding category. Keep its rows
-                # out of Review and exempt them from automatic retirement; health is
-                # recorded for diagnostics, but the owner controls promotion/removal.
+            elif (
+                current.casefold() == "not playing"
+                or (
+                    current.casefold() == REVIEW.casefold()
+                    and str(rec.get("original_group", "")).casefold() == "not playing"
+                )
+            ):
+                # Legacy owner-held rows are now labelled Review. Keep them there,
+                # exempt from automatic retirement or promotion; health is diagnostic.
+                info = set_group(info, REVIEW)
+                current = REVIEW
                 rec["original_group"] = "Not Playing"
                 rec["consecutive_failures"] = 0
                 rec["consecutive_inconclusive"] = 0
@@ -622,7 +629,7 @@ def apply_results(text, results, history, check_date):
                     rec["last_ok_date"] = check_date
                 elif state == "fail":
                     rec["last_failure_date"] = check_date
-                action = "owner-not-playing-preserved"
+                action = "owner-review-preserved"
             elif state == "ok":
                 if current.casefold() == REVIEW.casefold():
                     original = rec.get("original_group", "")
