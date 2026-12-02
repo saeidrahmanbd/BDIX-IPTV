@@ -16,8 +16,8 @@ LOGOS = Path("logos")
 RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
 ATTR_RE = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 FIXED = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani"]
-TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "New Channels", "New Backups", "Backup"]
-FORBIDDEN = {"international movies", "international music", "backups", "test"}
+TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "Backup"]
+FORBIDDEN = {"international movies", "international music", "backups", "test", "new channels", "new backup", "new backups"}
 BD_TZ = ZoneInfo("Asia/Dhaka")
 
 
@@ -205,12 +205,14 @@ def main(argv=None):
                 current.append(line)
         if current is not None:
             baseline_blocks.append(current)
-        baseline_pairs = Counter(tuple(block) for block in baseline_blocks)
-        current_pairs = [tuple(block) for block in blocks]
-        remaining = iter(current_pairs)
-        for original in baseline_pairs.elements():
-            if not any(candidate == original for candidate in remaining):
-                raise SystemExit("An existing International EXTINF/URL block changed, disappeared, or moved.")
+        def baseline_signature(block):
+            value = list(block)
+            value[0] = re.sub(r'\\s+group-title="[^"]*"', "", value[0], count=1)
+            return tuple(value)
+        baseline_pairs = Counter(baseline_signature(block) for block in baseline_blocks)
+        current_pairs = Counter(baseline_signature(block) for block in blocks)
+        if any(current_pairs[key] < count for key, count in baseline_pairs.items()):
+            raise SystemExit("An existing International EXTINF/URL block changed or disappeared.")
     new_pair_counts = baseline_pairs.copy()
 
     urls, groups_seen, group_set = [], [], set()
@@ -219,9 +221,10 @@ def main(argv=None):
                             for code in discovery.ISO_CODES if code not in {"BD", "IN"}}
     for block in blocks:
         pair = tuple(block)
+        signature = baseline_signature(block)
         is_new = True
-        if new_pair_counts[pair] > 0:
-            new_pair_counts[pair] -= 1
+        if new_pair_counts[signature] > 0:
+            new_pair_counts[signature] -= 1
             is_new = False
         info = block[0]
         a = attrs(info)
