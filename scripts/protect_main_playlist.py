@@ -13,8 +13,8 @@ from stream_credential_policy import classify_sensitive_stream_url
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 CATEGORY_ORDER = [
     "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
-    "Indian Entertainment", "Pakistani", "International", "Documentary & Wildlife",
-    "Kids", "Religious", "Sports", "Backup", "Review", "New Channels", "New Backups",
+    "Indian Entertainment", "Pakistani", "Sports", "International", "Documentaries",
+    "Kids", "Religious", "Backup", "New Channels", "New Backups", "Review",
 ]
 PRIMARY_GROUPS = set(CATEGORY_ORDER[:11])
 DISCOVERY_GROUPS = {"New Channels", "New Backups"}
