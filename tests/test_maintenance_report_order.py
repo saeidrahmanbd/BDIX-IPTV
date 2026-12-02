@@ -61,6 +61,7 @@ class MaintenanceReportOrderTests(unittest.TestCase):
     def test_guarded_workflows_serialize_the_full_run_before_daily_deduplication(self):
         expected = {
             "new-channel-discovery.yml": "iptv-new-channel-discovery-run-v1",
+            "international-channel-discovery.yml": "international-channel-discovery-run-v1",
             "epg-refresh.yml": "epg-refresh-run-v1",
         }
         for filename, group in expected.items():
