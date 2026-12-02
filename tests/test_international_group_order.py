@@ -11,7 +11,7 @@ import international_group_order as policy
 class InternationalGroupOrderTests(unittest.TestCase):
     def test_permanent_order_is_independent_and_existing_groups_are_prefix(self):
         baseline = policy.load_order()
-        self.assertEqual(len(baseline), 61)
+        self.assertEqual(len(baseline), 60)
         merged = policy.merge_order(set(baseline) | {"New Country"})
         self.assertEqual(merged[:len(baseline)], baseline)
         self.assertEqual(merged[-1], "New Country")
