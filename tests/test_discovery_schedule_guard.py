@@ -90,7 +90,8 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
         def fake_request(method, path, payload=None):
             calls.append(path)
-            page = int(path.split("page=")[1].split("&")[0])
+            import re
+            page = int(re.search(r"[?&]page=(\\d+)", path).group(1))
             count = min(100, 350 - (page - 1) * 100)
             return {
                 "total_count": 350,
@@ -1594,10 +1595,11 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
     }]
 
     def _xtream_run(self, run_id, status="completed", conclusion="success", actor="github-actions[bot]",
-                    event="workflow_dispatch", created="2026-11-07T02:00:00Z"):
+                    event="workflow_dispatch", created="2026-11-07T02:00:00Z",
+                    display_title="Daily Xtream Health Check"):
         return {
             "id": run_id, "event": event, "status": status, "conclusion": conclusion,
-            "created_at": created, "actor": {"login": actor},
+            "created_at": created, "actor": {"login": actor}, "display_title": display_title,
         }
 
     def _watch_with(self, runs_by_workflow, jobs_by_run=None):
@@ -1679,7 +1681,10 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertEqual(dispatched, ["check-xtream.yml"])
 
     def test_xtream_failed_attempts_respect_the_daily_dispatch_limit(self):
-        failures = [self._xtream_run(710 + i, conclusion="failure") for i in range(guard.MAX_WATCHDOG_DISPATCHES_PER_DAY)]
+        failures = [
+            self._xtream_run(710 + i, conclusion="failure", display_title="Watchdog recovery")
+            for i in range(guard.MAX_WATCHDOG_DISPATCHES_PER_DAY)
+        ]
         result, dispatched = self._watch_with({"check-xtream.yml": failures})
         self.assertEqual((result, dispatched), (0, []))
         one_failure = failures[:1]
