@@ -29,7 +29,6 @@ INTERNATIONAL_DISCOVERY_POLICY_SUMMARY = (
 )
 FIXED_GROUPS=["Bangladesh","Indian Bangla","Indian Movies","Indian Music","Indian Entertainment","Pakistani"]
 TAIL_GROUPS=["Review","Backup","Adult"]
-LEGACY_GROUPS={"new channels","new backup","new backups","not playing","review","international","backup","international movies","international music","test"}
 COUNTRY_NAMES={"BD":"Bangladesh","IN":"India","PK":"Pakistan","NP":"Nepal","TH":"Thailand","JP":"Japan","KR":"South Korea","ID":"Indonesia","MY":"Malaysia","PH":"Philippines","VN":"Vietnam","CN":"China","TW":"Taiwan","HK":"Hong Kong","SG":"Singapore","AU":"Australia","NZ":"New Zealand","GB":"United Kingdom","US":"United States","CA":"Canada","MX":"Mexico","BR":"Brazil","AR":"Argentina","CL":"Chile","CO":"Colombia","DO":"Dominican Republic","PE":"Peru","ES":"Spain","PT":"Portugal","FR":"France","DE":"Germany","IT":"Italy","NL":"Netherlands","BE":"Belgium","CH":"Switzerland","AT":"Austria","SE":"Sweden","NO":"Norway","DK":"Denmark","FI":"Finland","IS":"Iceland","IE":"Ireland","PL":"Poland","CZ":"Czech Republic","SK":"Slovakia","HU":"Hungary","RO":"Romania","BG":"Bulgaria","GR":"Greece","TR":"Türkiye","RU":"Russia","UA":"Ukraine","IL":"Israel","AE":"United Arab Emirates","SA":"Saudi Arabia","QA":"Qatar","KW":"Kuwait","OM":"Oman","BH":"Bahrain","JO":"Jordan","LB":"Lebanon","EG":"Egypt","MA":"Morocco","DZ":"Algeria","TN":"Tunisia","ZA":"South Africa","NG":"Nigeria","KE":"Kenya","GH":"Ghana","TZ":"Tanzania","UG":"Uganda","ZW":"Zimbabwe","ET":"Ethiopia","LK":"Sri Lanka","MM":"Myanmar","KH":"Cambodia","LA":"Laos","MN":"Mongolia","KZ":"Kazakhstan","UZ":"Uzbekistan","AZ":"Azerbaijan","GE":"Georgia","AM":"Armenia","AL":"Albania","RS":"Serbia","HR":"Croatia","SI":"Slovenia","BA":"Bosnia and Herzegovina","ME":"Montenegro","MK":"North Macedonia","LT":"Lithuania","LV":"Latvia","EE":"Estonia","IR":"Iran","IQ":"Iraq","SY":"Syria","PS":"Palestine","FJ":"Fiji","WS":"Samoa","PG":"Papua New Guinea","BT":"Bhutan","MV":"Maldives","AW":"Aruba","BQ":"Bonaire","BO":"Bolivia","CD":"Congo - Kinshasa","CR":"Costa Rica","CV":"Cabo Verde","CW":"Curaçao","GU":"Guam","GP":"Guadeloupe","GT":"Guatemala","HT":"Haiti","HN":"Honduras","MQ":"Martinique","NA":"Namibia","PA":"Panama","PY":"Paraguay","PR":"Puerto Rico","SX":"Sint Maarten","VE":"Venezuela","CI":"Ivory Coast","TT":"Trinidad and Tobago","UY":"Uruguay","SN":"Senegal","RW":"Rwanda","AO":"Angola","BY":"Belarus","CM":"Cameroon","NI":"Nicaragua","AF":"Afghanistan","LV":"Latvia"}
 ISO_CODES={code.upper() for code in ALL_ISO_CODES}; ALIASES={"UK":"GB","EL":"GR"}; ATTR_RE=re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 NEWS_GROUPS={"news"}; SPORTS_GROUPS={"sport","sports"}; DOC_GROUPS={"documentary","documentaries","wildlife","nature"}; KIDS_GROUPS={"kids","kid","children","childrens"}; RELIGIOUS_GROUPS={"religious","religion","faith"}; MOVIE_GROUPS={"movie","movies","cinema","film","films"}; MUSIC_GROUPS={"music","musics"}
@@ -70,26 +69,6 @@ def primary_identity(a,name):
  """One normalized channel name counts once, regardless of stream or EPG IDs."""
  key=norm(name or a.get("tvg-name",""))
  return key or (a.get("tvg-id") or a.get("channel-id") or "").strip().casefold()
-def remove_duplicate_queue_urls(blocks):
- """Remove duplicate URLs from discovery queues, preserving primary playlist rows."""
- queue_groups = {"new channels", "new backup", "new backups"}
- primary_urls = {
-  stream_url_key(url_of(block))
-  for block in blocks
-  if url_of(block) and attrs(block[0]).get("group-title", "").strip().casefold() not in queue_groups
- }
- seen_queue_urls = set()
- kept, removed = [], []
- for block in blocks:
-  a = attrs(block[0]); group = (a.get("group-title") or "").strip().casefold()
-  url = stream_url_key(url_of(block))
-  if group in queue_groups and url and (url in primary_urls or url in seen_queue_urls):
-   removed.append((name_of(block), group, url))
-   continue
-  if group in queue_groups and url:
-   seen_queue_urls.add(url)
-  kept.append(block)
- return kept, removed
 
 KNOWN_NON_TV_DISCOVERY_ROWS = {
  "ylex": "known radio station; not a linear TV channel",
@@ -97,7 +76,7 @@ KNOWN_NON_TV_DISCOVERY_ROWS = {
 }
 def known_non_tv_discovery_reason(name, group):
  group_key=(group or "").strip().casefold()
- if group_key in {"backup","backups","not playing","review","new channels","new backup","new backups"}:
+ if group_key in {"backup","backups","not playing","review"}:
   return None
  return KNOWN_NON_TV_DISCOVERY_ROWS.get(norm(name))
 
