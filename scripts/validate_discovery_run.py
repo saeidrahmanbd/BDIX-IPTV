@@ -639,7 +639,7 @@ def final_mode(playlist, report, baseline, mode):
             f"- New candidates missing an authentic local logo: {missing_logo} (warning only)",
             f"- New candidates with non-local logo references: {nonlocal_logo} (warning only)",
             f"- New candidates with country metadata requiring manual review: {country_warning} (warning only)",
-            f"- New entries published to permanent groups/Backup/Review: {len(new_entries)}",
+            f"- New candidates outside New Channels/New Backups or approved Review holds: {len(wrong_queue)}",
             f"- Out-of-scope/prohibited Indian rows: {len(queue_policy_issues)}",
             f"- New entries with non-local/broken logos: {len(queue_logo_issues)}",
             f"- New Backup identity/duplicate-primary issues: {len(backup_identity_issues)}",
@@ -822,6 +822,7 @@ def final_mode(playlist, report, baseline, mode):
         for error in errors
     ):
         errors.append("International groups must follow the permanent International category registry order")
+    candidates = new_entries
     missing_logo = 0
     external_logo = 0
     policy_issues = []
