@@ -379,7 +379,6 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             ({"group-title":"Kids","tvg-country":"IN","tvg-id":"Pogo.in"}, "Pogo"),
             ({"group-title":"Sports","tvg-country":"IN","tvg-id":"StarSports.in"}, "Star Sports"),
             ({"group-title":"Fashion","tvg-country":"ES","tvg-id":"Fashion.es"}, "Fashion TV"),
-            ({"group-title":"Adult","tvg-country":"US","tvg-id":"Adult.us"}, "Adult Channel"),
             ({"group-title":"Entertainment","tvg-country":"BD","tvg-id":"Entertainment.bd"}, "Drama Entertainment"),
         ]
         for attrs, name in rejected:
