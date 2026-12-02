@@ -206,11 +206,14 @@ def main(argv=None):
         if current is not None:
             baseline_blocks.append(current)
         baseline_pairs = Counter(tuple(block) for block in baseline_blocks)
-        current_pairs = [tuple(block) for block in blocks]
-        remaining = iter(current_pairs)
-        for original in baseline_pairs.elements():
-            if not any(candidate == original for candidate in remaining):
-                raise SystemExit("An existing International EXTINF/URL block changed, disappeared, or moved.")
+        current_pairs = Counter(tuple(block) for block in blocks)
+        # Reorganization may consolidate groups and alphabetize rows. Preserve
+        # every pre-existing block byte-for-byte, but do not require its former
+        # position; identity/content changes and removals remain forbidden.
+        missing = [block for block, count in baseline_pairs.items()
+                   if current_pairs[block] < count]
+        if missing:
+            raise SystemExit("An existing International EXTINF/URL block changed or disappeared.")
     new_pair_counts = baseline_pairs.copy()
 
     urls, groups_seen, group_set = [], [], set()
