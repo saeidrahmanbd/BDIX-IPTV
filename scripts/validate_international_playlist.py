@@ -107,6 +107,12 @@ def genre_group_policy_error(a, name, group):
     if key in dynamic_country:
         return ""
     code=fixed_country.get(key) or dynamic_country.get(key) or discovery.country_code(a)
+    # Legacy foreign genre groups remain owner-curated; only new discovery queues
+    # are subject to the worldwide Movies/Music-only admission filter.
+    if code not in {"BD", "IN", "PK"} and key in {
+        "news", "sports", "kids", "religious", "documentary & wildlife"
+    }:
+        return ""
     if code=="ZZ":
         return "country is unknown; keep ambiguous entry in Review"
     policy_attrs=dict(a)
