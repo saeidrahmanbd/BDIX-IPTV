@@ -729,11 +729,13 @@ def extinf(a: dict[str, str], name: str, group: str, country: str) -> str:
 
 
 def main() -> int:
-    # Remove only discovery-queue candidates that fail the current country/genre
-    # policy. Existing primary, Backup and Review rows remain untouched.
+    # Discovery is append-only: never purge, normalize, migrate, or rewrite an
+    # existing EXTINF/URL block. Existing rows are used only as identity/URL indexes.
     original = PLAYLIST.read_text(encoding="utf-8-sig")
-    original, purged_existing = purge_forbidden_existing_queue_rows(original)
-    original, moved_to_channels, moved_to_backups, removed_queue_duplicates = normalize_existing_queue_roles(original)
+    purged_existing: list[str] = []
+    moved_to_channels: list[str] = []
+    moved_to_backups: list[str] = []
+    removed_queue_duplicates: list[str] = []
     entries = parse(original)
     existing_urls = {stream_url_key(u) for _, _, u in entries}
     queue_groups = {"new channels", "new backup", "new backups"}
@@ -794,13 +796,7 @@ def main() -> int:
     def insert_queue_rows(current_lines, group, additions):
         if not additions:
             return current_lines
-        category_order = [
-            "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
-            "Indian Entertainment", "Pakistani", "Sports", "International",
-            "Documentaries", "Kids", "Religious", "Backup",
-            "New Channels", "New Backups", "Review",
-        ]
-        rank = {value: index for index, value in enumerate(category_order)}
+        rank = {value: index for index, value in enumerate(registry)}
         matching = [
             i for i, line in enumerate(current_lines)
             if line.startswith("#EXTINF:") and attrs(line).get("group-title", "").strip() == group
@@ -823,6 +819,17 @@ def main() -> int:
         return current_lines
 
     lines = original.replace("\r", "").splitlines()
+    registry_indexes = [i for i, line in enumerate(lines)
+                        if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")]
+    if len(registry_indexes) != 1:
+        raise SystemExit("Expected exactly one Playlist Studio category registry; refusing discovery write.")
+    registry_index = registry_indexes[0]
+    try:
+        registry = json.loads(lines[registry_index].split(":", 1)[1])
+    except (IndexError, json.JSONDecodeError) as exc:
+        raise SystemExit(f"Invalid Playlist Studio category registry; refusing discovery write: {exc}")
+    if not isinstance(registry, list) or not all(q in registry for q in ("New Channels", "New Backups")):
+        raise SystemExit("Permanent playlist registry must already contain New Channels and New Backups; refusing to rewrite it.")
     new_channel_rows = []
     for country, a, name, url in new_channels:
         new_channel_rows.extend([extinf(a, name, "New Channels", country), url])
@@ -833,23 +840,7 @@ def main() -> int:
     lines = insert_queue_rows(lines, "New Channels", new_channel_rows)
     lines = insert_queue_rows(lines, "New Backups", new_backup_rows)
 
-    # Reserve the two manual queues in the Playlist Studio registry immediately
-    # before Backup. This changes no existing row, group, channel number or order.
-    registry_indexes = [i for i, line in enumerate(lines)
-                        if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")]
-    if len(registry_indexes) != 1:
-        raise SystemExit("Expected exactly one Playlist Studio category registry; refusing discovery write.")
-    registry_index = registry_indexes[0]
-    try:
-        registry = json.loads(lines[registry_index].split(":", 1)[1])
-    except (IndexError, json.JSONDecodeError) as exc:
-        raise SystemExit(f"Invalid Playlist Studio category registry; refusing discovery write: {exc}")
-    if not isinstance(registry, list) or "Backup" not in registry:
-        raise SystemExit("Playlist Studio registry has no Backup category; refusing discovery write.")
-    for queue in ("New Channels", "New Backups"):
-        if queue not in registry:
-            registry.insert(registry.index("Review"), queue)
-    lines[registry_index] = "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry, ensure_ascii=False)
+    # The permanent category registry is read-only during discovery.
     PLAYLIST.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
 
     REPORT.parent.mkdir(parents=True, exist_ok=True)
@@ -857,13 +848,11 @@ def main() -> int:
         "# IPTV Channel Discovery", "",
         f"Generated: **{datetime.now(BD_TZ).isoformat(timespec='seconds')}** (Asia/Dhaka)", "",
         "- Sources: Bangladesh + India + Pakistan iptv-org country feeds",
-        "- **Discovery scope: Bangladesh, India and Pakistan source feeds. Feed context sets content-policy scope; country metadata is retained as supplied and is not a discovery gate.**",
+        "- **Discovery scope: Bangladesh, India and Pakistan. Candidate country must resolve from corroborated ID, source-feed and declared-country evidence; conflicting or unresolved country evidence is held out of automatic queues.**",
         "- Bangladesh channels of all genres are eligible. Indian and Pakistani candidates must be dedicated Music, Movies or Entertainment channels; News, Sports, Kids, Religious, Education/Knowledge, Business/Finance, Documentary/Wildlife and all other genres are prohibited.",
-        f"- Previously admitted prohibited Indian queue rows purged: **{len(purged_existing)}**",
-        f"- Existing orphan New Backups moved to New Channels: **{len(moved_to_channels)}**",
-        f"- Existing New Channels moved to New Backups because a primary channel already exists: **{len(moved_to_backups)}**",
-        f"- Duplicate queue rows removed during role normalization: **{len(removed_queue_duplicates)}**",
-        "- Existing discovery-queue logo URLs were converted to verified local /logos/ paths or removed when no matching local asset existed; no placeholder art was used.",
+        "- Existing queue rows purged, migrated, normalized or logo-modified: **0** (append-only guarantee)",
+        "- Existing playlist EXTINF/URL blocks, group assignments, channel numbers and relative order are preserved byte-for-byte.",
+        "- New candidates use only authentic matching local /logos/ assets; otherwise the logo field is left blank.",
         "- Permanent denylist: E-Vidya 4–12, Friends TV, HSTV, and 31 additional channel IDs/names listed in the canonical permanent denylist.",
         f"- Country-group threshold: **{COUNTRY_THRESHOLD}** legitimate primary identities",
         "- Only discovery queue rows were purged, reclassified or logo-normalized; unrelated primary playlist entries were preserved.",
@@ -878,10 +867,7 @@ def main() -> int:
     report.extend(f"- {name} (source feed: {country}) — {url}" for country, _, name, url in new_channels)
     report += ["", "## New Backups", ""]
     report.extend(f"- {name} (source feed: {country}) — {url}" for country, _, name, url in new_backups)
-    report += ["", "## Existing queue-role corrections", ""]
-    report.extend(f"- Moved from New Backups to New Channels: {name}" for name in moved_to_channels)
-    report.extend(f"- Moved from New Channels to New Backups: {name}" for name in moved_to_backups)
-    report.extend(f"- Duplicate queue row removed: {name}" for name in removed_queue_duplicates)
+    report += ["", "## Existing queue-role corrections", "", "- None. Existing queue rows were preserved unchanged."]
     REPORT.write_text("\n".join(report) + "\n", encoding="utf-8")
     print(f"Discovery: {len(new_channels)} new channels, {len(new_backups)} new backups, {rejected} rejected; {len(purged_existing)} prohibited Indian queue rows purged; {len(moved_to_channels)} moved to New Channels, {len(moved_to_backups)} moved to New Backups, {len(removed_queue_duplicates)} duplicate queue rows removed.")
     return 0
