@@ -183,7 +183,7 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 ## Final validation
 
 - Run timestamp: 2026-12-02T05:34:32+06:00
-- Validation status: PASS
+- Validation status: SUPERSEDED — the original validator did not detect existing-row reordering; see Preservation repair section.
 - M3U entries parsed: 4013
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
@@ -192,3 +192,15 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
+
+## Preservation repair and independent revalidation
+
+- Repair timestamp: **2026-12-02T07:17:04.663+06:00** (Asia/Dhaka)
+- The previous discovery publication had reordered existing entries and moved two legacy Fashion TV rows. Those changes were not authorized by discovery.
+- Restored the exact **4,011** pre-discovery EXTINF blocks, including their original URLs, metadata, group assignments, channel numbers, and relative order.
+- Retained only the two newly discovered rows: **BRIDGE Hits (576p)** in New Channels (verified Music channel, Russia) and **HBO Asia** in Review (Movies identity, Singapore; alternate stream probe inconclusive).
+- Both retained rows now reference authentic local assets under `/logos/`; no external or placeholder artwork is used.
+- Restored the original International group registry and appended the two discovery queue titles after the existing groups. IPTV group order was not copied.
+- Independent reconstruction checks: **4,013** total entries; **0** malformed EXTINF/URL pairs; **0** duplicate stream URLs; **4,011/4,011** original blocks preserved byte-for-byte and in order; present groups follow the restored registry.
+- No existing playlist entry was deleted, reclassified, regrouped, renumbered, or reordered during this repair.
+- The corrected workflow's official GitHub Actions validation remains required after merge; this local reconstruction check is not a substitute for that run.
