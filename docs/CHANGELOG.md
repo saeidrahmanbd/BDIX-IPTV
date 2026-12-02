@@ -39,16 +39,13 @@ Removed channel identities (up to 10):
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-02 — `International-Playlist.m3u`
 
-- New channel identities: **1**
+- New channel identities: **0**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **2 / 0**
+- Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **2**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
-
-Added channel identities (up to 10):
-- BRIDGE Hits (576p)
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
