@@ -624,9 +624,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             ):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "international")
             output = playlist.read_text(encoding="utf-8")
-            self.assertIn('group-title="New Channels"', output)
+            self.assertIn('group-title="International"', output)
             self.assertIn('group-title="Backup"', output)
-            self.assertNotIn('group-title="Backup"', output)
             result = report.read_text(encoding="utf-8")
             self.assertIn("Verified new primary channels added to permanent groups: 1", result)
             self.assertIn("Verified alternate streams retained in Backup: 1", result)
@@ -658,7 +657,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             ):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "international")
             output = playlist.read_text(encoding="utf-8")
-            self.assertIn('group-title="New Channels"', output)
+            self.assertIn('group-title="International"', output)
             self.assertNotIn('tvg-logo=""', output)
             self.assertIn("without tvg-logo", report.read_text(encoding="utf-8"))
 
@@ -749,8 +748,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                  patch.object(validation, "ensure_local_logo", side_effect=lambda entry: (entry["extinf"], False, True)):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "international")
             output = playlist.read_text(encoding="utf-8")
-            self.assertIn('group-title="New Channels"', output)
-            self.assertNotIn('group-title="Review"', output)
+            self.assertIn('group-title="Review"', output)
+            self.assertNotIn('group-title="New Channels"', output)
             self.assertIn("https://example.org/bd-test.m3u8", output)
             previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
             os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
@@ -799,7 +798,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             final_report = report.read_text(encoding="utf-8")
             self.assertIn("- Validation status: FAIL", final_report)
-            self.assertIn("New Backups row has no already-represented channel identity: Star Gold", final_report)
+            self.assertIn("obsolete International discovery queue: Star Gold in New Backups", final_report)
             self.assertIn('group-title="New Backups"', playlist.read_text(encoding="utf-8"))
             self.assertNotIn('group-title="New Channels"', playlist.read_text(encoding="utf-8"))
 
@@ -834,7 +833,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             final_report = report.read_text(encoding="utf-8")
             self.assertIn("- Validation status: FAIL", final_report)
-            self.assertIn("New Backups row has no already-represented channel identity: Star Gold", final_report)
+            self.assertIn("obsolete International discovery queue: Star Gold in New Backups", final_report)
             self.assertIn('group-title="New Backups"', playlist.read_text(encoding="utf-8"))
             self.assertNotIn('group-title="New Channels"', playlist.read_text(encoding="utf-8"))
 
@@ -878,7 +877,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             final_report = report.read_text(encoding="utf-8")
             self.assertIn("- Validation status: FAIL", final_report)
-            self.assertIn("new International candidates must remain in New Channels/New Backups", final_report)
+            self.assertIn("source category is not Movies or Music", final_report)
             self.assertIn("- Geography/content policy issues: 0", final_report)
 
 
@@ -1051,7 +1050,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         workflow = (root / ".github" / "workflows" / "international-channel-discovery.yml").read_text(encoding="utf-8")
         self.assertNotIn("original, purged_existing = purge_forbidden_existing_queue_rows(original)", iptv)
         self.assertNotIn("original, moved_to_channels, moved_to_backups", iptv)
-        self.assertIn("Append-only publication", international)
+        self.assertIn("directly into their permanent country/category group", international)
         self.assertNotIn("normalized.sort(", international)
         self.assertNotIn("reorganize_international_playlist.py", workflow)
 
