@@ -15,7 +15,7 @@ BASELINE_FILES = {
 https://example.test/one.m3u8
 """,
     "International-Playlist.m3u": """#EXTM3U
-#EXTINF:-1 tvg-id="movie.one" tvg-chno="1" group-title="Movies",Movie One
+#EXTINF:-1 tvg-id="movie.one" tvg-chno="1" group-title="International",Movie One
 https://example.test/movie-one.m3u8
 """,
     "epg/epg.xml": """<?xml version="1.0" encoding="UTF-8"?>
