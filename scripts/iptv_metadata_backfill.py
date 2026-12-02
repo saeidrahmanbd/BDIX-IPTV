@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Fill blank IPTV metadata from catalogue data with safe group fallbacks."""
+import argparse
 import csv
 import hashlib
 import io
@@ -666,7 +667,41 @@ def write_report(status, before_hash, after_hash, metrics, remaining, unresolved
     REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
-def main():
+def refresh_report_fingerprint():
+    """Refresh report freshness after a later metadata-only playlist writer."""
+    if not PLAYLIST.is_file() or not REPORT.is_file():
+        raise SystemExit("Playlist or metadata backfill report is missing; cannot refresh fingerprint.")
+    current_hash = hashlib.sha256(PLAYLIST.read_bytes()).hexdigest()
+    report = REPORT.read_text(encoding="utf-8")
+    report, timestamp_count = re.subn(
+        r"(?m)^Generated: \\*\\*[^\\n]*?\\*\\*$",
+        "Generated: **{}**".format(datetime.now(timezone.utc).isoformat(timespec="seconds")),
+        report,
+        count=1,
+    )
+    report, fingerprint_count = re.subn(
+        r"(?m)^After playlist SHA-256: \\*\\*[0-9a-f]{64}\\*\\*$",
+        "After playlist SHA-256: **{}**".format(current_hash),
+        report,
+        count=1,
+    )
+    if timestamp_count != 1 or fingerprint_count != 1:
+        raise SystemExit("Metadata backfill report format is unexpected; refusing to claim freshness.")
+    REPORT.write_text(report, encoding="utf-8")
+    print("IPTV metadata backfill report fingerprint refreshed: {}".format(current_hash))
+    return 0
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--refresh-report-fingerprint",
+        action="store_true",
+        help="Refresh only the report timestamp/fingerprint after a later metadata-only playlist writer.",
+    )
+    args = parser.parse_args(argv)
+    if args.refresh_report_fingerprint:
+        return refresh_report_fingerprint()
     raw = PLAYLIST.read_bytes()
     original = raw.decode("utf-8")
     before_hash = hashlib.sha256(raw).hexdigest()
