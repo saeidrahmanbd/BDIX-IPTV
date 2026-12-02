@@ -34,6 +34,18 @@ class InternationalGroupOrderTests(unittest.TestCase):
         present = [baseline[0], baseline[3], "Newly Approved Country"]
         self.assertTrue(policy.validate_order(registry, present))
 
+    def test_dominican_republic_has_no_stale_iso_code_category(self):
+        playlist = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8")
+        registry_line = next(
+            line for line in playlist.splitlines()
+            if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")
+        )
+        registry = json.loads(registry_line.split(":", 1)[1])
+        self.assertIn("Dominican Republic", registry)
+        self.assertNotIn("DO", registry)
+        self.assertIn('group-title="Dominican Republic"', playlist)
+        self.assertNotIn('group-title="DO"', playlist)
+
     def test_review_quarantine_entries_remain_in_the_international_playlist_contract(self):
         playlist = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8")
         registry_line = next(
