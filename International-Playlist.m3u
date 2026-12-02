@@ -8033,5 +8033,5 @@ https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
 #EXTINF:-1 tvg-id="FashionTVParisLOriginal.fr@SD" channel-id="FashionTVParisLOriginal.fr@SD" tvg-language="fra" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fashiontv-paris-l-original-1080p-ccf00a0d8f.png" tvg-country="FR" group-title="Fashion TV" tvg-name="FashionTV Paris L'Original",FashionTV Paris L'Original
 https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
 
-#EXTINF:-1 tvg-id="BRIDGEHits.ru@SD" tvg-name="BRIDGE Hits (576p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/bridge-hits-576p.png" tvg-country="RU" channel-id="BRIDGEHits.ru@SD" group-title="New Channels" tvg-content="Music",BRIDGE Hits (576p)
+#EXTINF:-1 tvg-id="BRIDGEHits.ru@SD" tvg-name="BRIDGE Hits (576p)" tvg-logo="logos/international/bridge-hits-576p.png" tvg-country="RU" channel-id="BRIDGEHits.ru@SD" group-title="New Channels" tvg-content="Music",BRIDGE Hits (576p)
 http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
