@@ -775,7 +775,7 @@ def final_mode(playlist, report, baseline, mode):
             # Production Master publication must match the immutable owner contract,
             # not merely a self-consistent registry supplied by the candidate file.
             try:
-                iptv_group_order.validate_text("\\n".join(lines))
+                iptv_group_order.validate_text("\n".join(lines))
                 ordering_ok = True
             except SystemExit as exc:
                 ordering_ok = False
