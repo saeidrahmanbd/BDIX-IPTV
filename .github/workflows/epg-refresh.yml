@@ -88,11 +88,13 @@ jobs:
             .
             .github/workflows
             assets
+            config
             docs
             epg
             reports
             scripts
             tests
+            xtream-main
           sparse-checkout-cone-mode: true
       - name: Skip superseded queued EPG refresh
         id: superseded_guard
