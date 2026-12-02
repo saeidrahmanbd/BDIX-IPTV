@@ -1060,6 +1060,14 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         ]
         self.assertTrue(any("not sorted A-Z: Nepal" in issue for issue in international_group_layout_issues(unsorted)))
 
+    def test_international_layout_validator_uses_publication_natural_sort(self):
+        from validate_discovery_run import international_group_layout_issues
+        naturally_sorted = [
+            {"group": "Nepal", "name": "Channel 2", "url": "https://example.org/2"},
+            {"group": "Nepal", "name": "Channel 10", "url": "https://example.org/10"},
+        ]
+        self.assertEqual(international_group_layout_issues(naturally_sorted), [])
+
     def test_discovery_scripts_do_not_rewrite_existing_queue_rows(self):
         root = Path(__file__).resolve().parents[1]
         iptv = (root / "scripts" / "discover_bd_in_new_queues.py").read_text(encoding="utf-8")

@@ -709,6 +709,16 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             intl_validator.foreign_movie_music_error(valid_music, "World Music", "GB"), ""
         )
 
+    def test_new_country_group_is_not_mistaken_for_source_feed_category(self):
+        attrs = {
+            "group-title": "Chile", "tvg-country": "CL",
+            "tvg-id": "LaGranja.cl", "tvg-content": "Movies",
+        }
+        self.assertEqual(
+            intl_validator.new_discovery_policy_result(attrs, "La Granja TV"),
+            ("International Movies", None, "CL"),
+        )
+
     def test_foreign_non_movie_music_genre_groups_are_rejected(self):
         examples = [
             ("Documentary & Wildlife", "US", "4K Travel", "custom.4k.travel"),

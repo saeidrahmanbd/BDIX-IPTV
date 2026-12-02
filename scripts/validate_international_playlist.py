@@ -53,6 +53,16 @@ def normalized_stream_url(url):
     )
 
 
+def new_discovery_policy_result(a, name):
+    """Validate a new row using source-policy context, not its permanent destination group."""
+    policy_attrs = dict(a)
+    # Discovery rows are already assigned to country groups (e.g. Chile) by
+    # the time this validator runs. Treating that destination as a source-feed
+    # category incorrectly rejects otherwise valid Movies/Music candidates.
+    policy_attrs["group-title"] = "International"
+    return discovery.discovery_eligibility(policy_attrs, name, allow_legacy_group=True)
+
+
 def foreign_movie_music_error(a, name, country_code):
     """Require worldwide Movies/Music-only eligibility for new discovery candidates."""
     code = str(country_code or "").strip().upper()
@@ -263,7 +273,7 @@ def main(argv=None):
                     if discovery.norm(name) not in represented:
                         raise SystemExit(f"New Backup stream has no represented primary identity: {name!r}.")
                 elif group_key != "review":
-                    target, reason, code = discovery.discovery_eligibility(a, name)
+                    target, reason, code = new_discovery_policy_result(a, name)
                     if target is None:
                         raise SystemExit(f"New International channel violates discovery policy: {name!r} ({reason or 'not eligible'}).")
                     country_primary_ids = defaultdict(set)

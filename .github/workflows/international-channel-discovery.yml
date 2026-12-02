@@ -142,6 +142,9 @@ jobs:
         run: python scripts/validate_international_playlist.py --baseline /tmp/International-Playlist.before.m3u
       - name: Verify protected International stream URLs survived reorganization
         id: verify_international_protected
+        # Run even when the content validator fails, so the final report records
+        # an independent safety result rather than a misleading skipped guard.
+        if: always()
         run: python scripts/verify_international_protected.py verify
       - name: Record final discovery validation results
         if: always()
