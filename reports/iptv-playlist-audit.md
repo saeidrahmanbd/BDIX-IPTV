@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-02T06:55:35.974746+00:00**
-Source playlist SHA-256: **d5b31ef4867f0bbfa6ca5e2f7b49f9a8f854cbc8fce7d48ff9d5e2bcbfb7a431**
+Generated: **2026-12-02T08:55:41.704164+00:00**
+Source playlist SHA-256: **8544307980c7978e5cbb61f345e385c37f416a0074d26873575cbca67b390d55**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -53,7 +53,7 @@ Missing country/language values are informational, not a reason to delete, recla
 
 | Group | Missing tvg-country | Missing tvg-language |
 |---|---:|---:|
-| Documentary & Wildlife | 1 | 0 |
+| Documentaries | 1 | 0 |
 | International | 7 | 0 |
 | Sports | 11 | 0 |
 
@@ -125,8 +125,8 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - 9X Tashan — Backup — https://mumt01.tangotv.in/O5aw8Zn39XTASHAN/index.m3u8
 - 9X Tashan — Backup — https://streams.tangotv.in/9XTASHAN/ORIGIN/index.m3u8
 - 9X Tashan — Backup — https://cdn.pishow.tv/ott/live/1613/master.m3u8
-- 9X Tashan — Review — https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
 - 9X Tashan (1080p) — New Backups — https://amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv/playlist/amg01281-9xmediapvtltd-9xtashan-samsungin/playlist.m3u8
+- 9X Tashan — Review — https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
 ### aakaashaath.in@sd (3 streams)
 - Aakaash Aath — Indian Bangla — https://tvsen5.aynaott.com/Wm9Lv2RjZGT6/index.m3u8
 - Aakaash Aath — Backup — https://cdn.pishow.tv/ott/live/969/master.m3u8
@@ -1289,11 +1289,6 @@ Category block order: OK.
 - **Bangladesh** — **Channel 9** appears after **Channel 52**
 - **Bangladesh** — **SRK** appears after **Star News**
 - **Bangladesh** — **Islamic TV** appears after **Vision 24**
-- **International** — **4 Music** appears after **360TuneBox**
-- **International** — **Tele7music** appears after **Tele Zoukla**
-- **International** — **V2 Beat** appears after **V Classic TV**
-- **International** — **Ócko** appears after **XITE Summer**
-- **Religious** — **Quran TV** appears after **Sharjah Radio Quran**
 - **Sports** — **ESPN2** appears after **ESPN S2**
 - **Sports** — **L1 Max** appears after **L'Equipe**
 - **Sports** — **M4 Sport** appears after **M Sports**
@@ -1301,6 +1296,11 @@ Category block order: OK.
 - **Sports** — **Sport 1 (Hungary)** appears after **Sport (Slovakia)**
 - **Sports** — **Sport1 (Czech Republic)** appears after **Sport TV**
 - **Sports** — **Türkmenistan Sport** appears after **TyC Sports USA**
+- **International** — **4 Music** appears after **360TuneBox**
+- **International** — **Tele7music** appears after **Tele Zoukla**
+- **International** — **V2 Beat** appears after **V Classic TV**
+- **International** — **Ócko** appears after **XITE Summer**
+- **Religious** — **Quran TV** appears after **Sharjah Radio Quran**
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
 
 ## Suspicious URLs
@@ -1364,12 +1364,12 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
 - **Vision Punjab** [visionpunjab.in] — Indian Entertainment — missing — (missing logo reference)
+- **MVMT Culture** [mvmt culture] — Sports — missing — (missing logo reference)
+- **RS Sports 2** [rssports2.sports] — Sports — missing — (missing logo reference)
 - **Cinevault Murder and Mayhem** [cinevaultmurder.us] — International — missing — (missing logo reference)
 - **Genie K-Movie** [us200001137] — International — missing — (missing logo reference)
 - **RiC today** [rictoday.de@hd] — Kids — missing — (missing logo reference)
 - **Al-Ataba Al-Alawiya Quran TV** [alatabaquran.iq] — Religious — missing — (missing logo reference)
-- **MVMT Culture** [mvmt culture] — Sports — missing — (missing logo reference)
-- **RS Sports 2** [rssports2.sports] — Sports — missing — (missing logo reference)
 - **Sananda TV** [sanandatv.in] — Review — missing — (missing logo reference)
 - **Salam Bangla** [salambangla.in] — Review — missing — (missing logo reference)
 
