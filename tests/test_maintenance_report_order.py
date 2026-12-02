@@ -74,7 +74,7 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         self.assertIn("  workflow_run:", watchdog)
         self.assertIn("types: [completed]", watchdog)
         self.assertNotIn("github.event.workflow_run.conclusion == 'failure'", watchdog)
-        self.assertIn("Every completed production writer is a recovery signal", watchdog)
+        self.assertIn("Every completed scheduled writer is a recovery signal", watchdog)
         self.assertIn("Dispatch only workflows with no successful required job", watchdog)
 
     def test_workflow_run_references_match_real_workflow_names(self):
