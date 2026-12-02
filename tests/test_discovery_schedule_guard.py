@@ -1200,6 +1200,27 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             [scheduled, current], 169, self.today, event="workflow_run", workflow_file="epg-refresh.yml"
         ))
 
+    def test_iptv_discovery_required_step_matches_production_workflow(self):
+        expected = "Discover Bangladesh, India and Pakistan candidates into manual-review queues"
+        self.assertEqual(guard.REQUIRED_STEP_BY_WORKFLOW["new-channel-discovery.yml"], expected)
+        successful_run = {
+            "id": 777,
+            "event": "workflow_dispatch",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-02T04:30:00Z",
+            "jobs": [{
+                "name": "discover",
+                "status": "completed",
+                "conclusion": "success",
+                "steps": [{"name": expected, "conclusion": "success"}],
+            }],
+        }
+        self.assertTrue(guard.successful_required_job(
+            successful_run["jobs"], "new-channel-discovery.yml"
+        ))
+        self.assertTrue(guard.run_blocks_retry(successful_run, workflow_file="new-channel-discovery.yml"))
+
     def test_scheduled_playlist_jobs_take_priority_over_opportunistic_successes(self):
         # A successful push/workflow_run may be useful, but it must not consume
         # the scheduled daily obligation for any playlist owner workflow.
