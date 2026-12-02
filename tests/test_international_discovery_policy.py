@@ -326,7 +326,9 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"IN"}, "Pogo", "Kids"), "")
         self.assertIn("India excludes", intl_validator.genre_group_policy_error({"tvg-country":"IN"}, "Madani TV", "Religious"))
         self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"US"}, "World Sports", "Sports"))
-        self.assertIn("Movies/Music only", intl_validator.genre_group_policy_error({"tvg-country":"ES","tvg-content":"Sports"}, "Sports TV", "Spain"))
+        # Legacy country groups are grandfathered; strict Movies/Music policy
+        # is enforced for new discovery candidates, not existing primary rows.
+        self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"ES","tvg-content":"Sports"}, "Sports TV", "Spain"), "")
         self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"US"}, "Fashion TV", "Fashion TV"), "")
         self.assertEqual(intl_validator.genre_group_policy_error({"tvg-country":"IN","tvg-id":"NDTVGoodTimes.in@SD"}, "NDTV Good Times", "Indian Entertainment"), "")
         self.assertIn("India excludes", intl_validator.genre_group_policy_error({"tvg-country":"IN","tvg-id":"NDTV.in"}, "NDTV 24x7", "Indian Entertainment"))
