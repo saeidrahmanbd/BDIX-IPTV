@@ -354,5 +354,13 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         )
 
 
+    def test_maintenance_does_not_move_existing_credential_rows(self):
+        workflow = WORKFLOW.read_text(encoding="utf-8")
+        mutation_block = workflow.split("run_mutations() {", 1)[1].split("\n          }", 1)[0]
+        self.assertNotIn("quarantine_credential_streams.py", mutation_block)
+        self.assertIn("scripts/stream_risk_review.py", workflow)
+        self.assertIn("scripts/audit_playlist.py", workflow)
+
+
 if __name__ == "__main__":
     unittest.main()
