@@ -148,8 +148,11 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             self.assertEqual(result.returncode, 0, result.stderr)
             output = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
         for group in ("Australia", "Austria", "Dominican Republic", "Iraq", "Qatar", "Singapore",
-                      "Religious", "Documentary & Wildlife", "Not Playing"):
+                      "Documentary & Wildlife", "Not Playing"):
             self.assertIn(f'group-title="{group}"', output)
+        # Explicit religious identities are excluded from the current
+        # Movies/Music-only International policy, even when previously curated.
+        self.assertIn('group-title="Review"', output)
 
     def test_discovery_policy_scope_is_review_queues_only(self):
         header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
