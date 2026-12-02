@@ -294,13 +294,17 @@ def classify(a, name, group, country, promote_backup=False):
     # Bangla or Discovery Turbo) can remain active merely because it sits in a fixed group.
     if country == "IN" and (
         NEWS_RE.search(joined)
+        or discovery.NEWS_NAME_RE.search(joined)
+        or discovery.NEWS_BRAND_RE.search(joined)
         or group_key == "news"
         or NON_ISLAM_RE.search(joined)
         or ISLAM_RE.search(joined)
-        or group_key in RELIGIOUS_GROUPS
+        or discovery.RELIGIOUS_RE.search(joined)
+        or discovery.ISLAMIC_RE.search(joined)
+        or group_key in {"religious", "religion", "faith", "devotional"}
         or DOC_RE.search(joined)
         or group_key in {"documentary & wildlife", "documentary and wildlife"}
-        or prohibited.search(joined)
+        or prohibited.search(joined + " " + group + " " + str(a.get("tvg-content", "")))
     ):
         return "Review", None, None
 
