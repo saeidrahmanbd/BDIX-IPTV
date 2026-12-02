@@ -257,8 +257,8 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         self.assertNotIn("workflow_run:", maintenance.split("permissions:", 1)[0])
         self.assertEqual(maintenance.count("python scripts/backfill_cross_playlist_metadata.py"), 1)
         self.assertLess(
-            maintenance.index("python scripts/iptv_metadata_backfill.py"),
             maintenance.index("python scripts/backfill_cross_playlist_metadata.py"),
+            maintenance.index("python scripts/iptv_metadata_backfill.py"),
         )
         self.assertLess(
             maintenance.index("python scripts/iptv_metadata_backfill.py"),

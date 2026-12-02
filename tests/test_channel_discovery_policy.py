@@ -398,6 +398,25 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             )
             self.assertNotIn("tvg-logo=", normalize_queue_logo(external, root))
 
+    def test_new_queue_rows_strip_external_or_missing_logo_and_keep_verified_local_logo(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory) / "logos"
+            root.mkdir()
+            (root / "broadcaster.png").write_bytes(b"authentic-local-logo")
+            attrs = {
+                "tvg-name": "Broadcaster",
+                "tvg-logo": "https://example.net/logo.png",
+                "tvg-id": "Broadcaster.in",
+            }
+            normalized = queue_extinf(attrs, "Broadcaster", "New Channels", "India", root)
+            self.assertNotIn("tvg-logo=", normalized)
+            attrs["tvg-logo"] = "logos/broadcaster.png"
+            normalized = queue_extinf(attrs, "Broadcaster", "New Channels", "India", root)
+            self.assertIn('tvg-logo="logos/broadcaster.png"', normalized)
+            attrs["tvg-logo"] = "logos/missing.png"
+            normalized = queue_extinf(attrs, "Broadcaster", "New Backups", "India", root)
+            self.assertNotIn("tvg-logo=", normalized)
+
     def test_bangladesh_discovery_channels_remain_unrestricted_by_genre(self):
         examples = [
             ("T Sports", "Sports"),

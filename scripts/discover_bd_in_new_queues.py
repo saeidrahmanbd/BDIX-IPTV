@@ -727,6 +727,10 @@ def extinf(a: dict[str, str], name: str, group: str, country: str) -> str:
     fields.append(f'group-title="{group}"')
     return "#EXTINF:-1 " + " ".join(fields) + "," + name
 
+def queue_extinf(a: dict[str, str], name: str, group: str, country: str, logo_root: Path = Path("logos")) -> str:
+    """Build a candidate row and enforce the local-authentic-logo-only queue rule."""
+    return normalize_queue_logo(extinf(a, name, group, country), logo_root)
+
 
 def main() -> int:
     # Remove only discovery-queue candidates that fail the current country/genre
@@ -825,10 +829,10 @@ def main() -> int:
     lines = original.replace("\r", "").splitlines()
     new_channel_rows = []
     for country, a, name, url in new_channels:
-        new_channel_rows.extend([extinf(a, name, "New Channels", country), url])
+        new_channel_rows.extend([queue_extinf(a, name, "New Channels", country), url])
     new_backup_rows = []
     for country, a, name, url in new_backups:
-        new_backup_rows.extend([extinf(a, name, "New Backups", country), url])
+        new_backup_rows.extend([queue_extinf(a, name, "New Backups", country), url])
     # Modify only the two discovery queues; do not sort or normalize old records.
     lines = insert_queue_rows(lines, "New Channels", new_channel_rows)
     lines = insert_queue_rows(lines, "New Backups", new_backup_rows)
