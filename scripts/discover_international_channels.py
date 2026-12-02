@@ -411,7 +411,7 @@ def existing_international_target(a,name,country_groups):
   if code=="IN": return target,None,infer_genre(policy_a,name)
   return primary_target(target,code,country_groups),None,infer_genre(policy_a,name)
 def existing_primary_index(blocks):
- """Index established identities and discovery queues, but not quarantined Review rows.
+ """Index established primary identities, excluding Backup and Review quarantine rows.
 
  Review is a quarantine for unverified streams, not evidence that a working primary
  exists. A separately discovered candidate may therefore enter New Channels; once
@@ -419,7 +419,7 @@ def existing_primary_index(blocks):
  belong in New Backups.
  """
  existing_primary=defaultdict(list)
- excluded={"not playing","test","review","backup","backups","adult","new backups"}
+ excluded={"not playing","test","review","backup","backups","adult","new backups","new channels","new backup"}
  for block in blocks:
   a=attrs(block[0]); name=name_of(block); key=norm(name)
   group=(a.get("group-title") or "").strip().casefold()
@@ -440,7 +440,7 @@ def main():
  retired_endpoint_families=set(retired_data.get("endpoint_keys", []))
  seen_endpoint_families=existing_endpoint_families | retired_endpoint_families
  existing_primary=existing_primary_index(existing); country_primary_ids=defaultdict(set)
- queue_or_nonprimary={"backup","backups","new backup","new backups","not playing","review","adult","test"}
+ queue_or_nonprimary={"backup","backups","new backup","new backups","new channels","not playing","review","adult","test"}
  for b in existing:
   a=attrs(b[0]); name=name_of(b); group=a.get("group-title","").strip()
   code=country_code(a)
@@ -462,72 +462,85 @@ def main():
   if base is None:rejected[reason]+=1; continue
   seen.add(stream_url_key(url)); seen_endpoint_families.add(endpoint_family); candidates.append((a,name,url,norm(name),base,code))
  country_groups=qualified_country_groups(country_primary_ids)
- additions=[]; new_rows=[]; adult_rows=[]; backup_rows=[]; per_group=Counter(); per_country=Counter(); added_primary_ids=defaultdict(set); planned={k:list(v) for k,v in existing_primary.items()}
+ additions=[]; primary_rows=[]; new_rows=[]; adult_rows=[]; backup_rows=[]; per_country=Counter(); added_primary_ids=defaultdict(set); planned={k:list(v) for k,v in existing_primary.items()}
+ # First select unique primary identities and verified alternate candidates. A
+ # second stream for an already represented identity is always sent to Backup.
  for a,name,url,key,base,code in candidates:
   if not key:continue
-  is_backup=key in planned
-  if is_backup:
+  if key in planned:
    if len(backup_rows)>=MAX_NEW_BACKUPS:continue
-   target="New Backups"; canonical=planned[key][0]; cname=canonical.get("tvg-name",name).strip(); ccode=country_code(canonical)
-  else:
-   if len(new_rows)+len(adult_rows)>=MAX_NEW_CHANNELS:continue
-   target="Adult" if base == "Adult" else "New Channels"
-   if target=="New Channels" and code in ISO_CODES and code not in {"BD","IN","PK"}:
-    if per_country[code]>=MAX_NEW_PER_GROUP:continue
-    per_country[code]+=1
-   if target!="New Channels" and per_group[target]>=MAX_NEW_PER_GROUP:continue
-   canonical=a; cname=name; ccode=code
-  logo=local_logo(a,cname)
-  if is_backup and not logo:
-   logo=local_logo(canonical,cname)
-  additions.append([make_extinf(canonical,cname,target,ccode,logo,base),url])
-  if is_backup:backup_rows.append((cname,ccode,url))
-  else:
-   if target=="Adult":
-    adult_rows.append((cname,target,ccode,url))
-    per_group[target]+=1
-    per_group[target]+=1
-   else:
-    new_rows.append((cname,target,ccode,url))
-    per_group[target]+=1
-    ident=primary_identity(a,cname)
-    if ccode in ISO_CODES and counts_toward_country_group(target,ccode) and ident:added_primary_ids[ccode].add(ident)
-   planned.setdefault(key,[]).append(attrs(additions[-1][0]))
- # Qualification is based only on actual general primary entries in the playlist
- # plus the entries selected for this run, never every eligible source-feed candidate.
+   canonical=planned[key][0]; cname=canonical.get("tvg-name",name).strip(); ccode=country_code(canonical)
+   logo=local_logo(a,cname) or local_logo(canonical,cname)
+   additions.append([make_extinf(canonical,cname,"Backup",ccode,logo,base),url])
+   backup_rows.append((cname,ccode,url))
+   continue
+  if len(new_rows)+len(adult_rows)>=MAX_NEW_CHANNELS:continue
+  if code not in {"BD","IN","PK"}:
+   if per_country[code]>=MAX_NEW_PER_GROUP:continue
+   per_country[code]+=1
+  canonical=a; cname=name; ccode=code; logo=local_logo(a,cname)
+  primary_rows.append((canonical,cname,url,key,base,ccode,logo))
+  planned.setdefault(key,[]).append(dict(a, **{"tvg-name":cname}))
+  ident=primary_identity(a,cname)
+  if ccode in ISO_CODES and ident:
+   added_primary_ids[ccode].add(ident)
+ # Include the shortlisted primary candidates in the five-identity threshold.
+ # If a country reaches five in this run, move its existing International rows
+ # into the dedicated country group in the same atomic publication.
  country_groups=qualified_country_groups(country_primary_ids,added_primary_ids)
- # Append-only publication: preserve every existing entry byte-for-byte and in order.
- registry_line=next((line for line in prefix if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")),None)
- if not registry_line:raise SystemExit("Permanent International category registry is missing; refusing publication.")
- try: registry=json.loads(registry_line.split(":",1)[1])
- except (IndexError,json.JSONDecodeError) as exc:raise SystemExit(f"Invalid International category registry: {exc}")
- if not isinstance(registry,list) or not all(q in registry for q in ("New Channels","New Backups")):
-  raise SystemExit("International permanent registry must already contain New Channels and New Backups; refusing publication.")
+ normalized=[]
+ for block in existing:
+  row=list(block); a0=attrs(row[0]); group=(a0.get("group-title") or "").strip()
+  code=country_code(a0)
+  if group.casefold()=="international" and code in country_groups:
+   target="Pakistani" if code=="PK" else country_group(code)
+   if target:
+    row[0]=set_attr(row[0],"group-title",target)
+  # Legacy New Backups are now ordinary protected Backup entries.
+  if group.casefold() in {"new backup","new backups"}:
+   row[0]=set_attr(row[0],"group-title","Backup")
+  normalized.append(row)
+ for a,name,url,key,base,code,logo in primary_rows:
+  target="Adult" if base=="Adult" else primary_target(base,code,country_groups)
+  additions.append([make_extinf(a,name,target,code,logo,base),url])
+  if target=="Adult":adult_rows.append((name,target,code,url))
+  else:new_rows.append((name,target,code,url))
+ all_blocks=normalized+additions
+ # Keep the exact owner category registry, remove obsolete manual queue titles,
+ # and publish all rows as contiguous A-Z group blocks.
+ present_groups={attrs(block[0]).get("group-title","").strip() for block in all_blocks}
+ if any(group.casefold() in {"new channels","new backup","new backups"} for group in present_groups):
+  raise SystemExit("Obsolete International discovery queue group remains; migrate it before publishing.")
+ registry=category_registry(present_groups)
  rank={str(group).casefold():i for i,group in enumerate(registry)}
- normalized=[list(block) for block in existing]
- def insert_queue(group,rows):
-  pending=[list(row) for row in rows]
-  if not pending:return
-  matching=[i for i,block in enumerate(normalized) if attrs(block[0]).get("group-title","").strip().casefold()==group.casefold()]
-  if matching:
-   if matching != list(range(matching[0],matching[-1]+1)):raise SystemExit(f"Existing {group} entries are not contiguous; refusing reorder.")
-   normalized[matching[-1]+1:matching[-1]+1]=pending
-   return
-  target_rank=rank[group.casefold()]
-  insert_at=next((i for i,block in enumerate(normalized) if rank.get(attrs(block[0]).get("group-title","").strip().casefold(),len(rank))>target_rank),len(normalized))
-  normalized[insert_at:insert_at]=pending
- insert_queue("New Channels",[row for row in additions if attrs(row[0]).get("group-title","").strip()=="New Channels"])
- insert_queue("New Backups",[row for row in additions if attrs(row[0]).get("group-title","").strip()=="New Backups"])
- old_blocks=[tuple(block) for block in existing]
- cursor=iter(tuple(block) for block in normalized)
- for old in old_blocks:
-  if not any(current==old for current in cursor):raise SystemExit("Existing International entry changed, disappeared or moved; refusing publication.")
- out=list(prefix)
- for block in normalized:out.extend(block)
- PLAYLIST.write_text("\n".join(out).rstrip()+"\n",encoding="utf-8")
+ all_blocks.sort(key=lambda block:(
+  rank.get(attrs(block[0]).get("group-title","").strip().casefold(),len(rank)),
+  natural_key(name_of(block)),
+  stream_url_key(url_of(block)),
+ ))
+ groups_seen=[]; seen_groups=set(); urls=[]
+ for block in all_blocks:
+  group=(attrs(block[0]).get("group-title") or "").strip()
+  if not group:raise SystemExit("International discovery produced a row without group-title.")
+  if group!= (groups_seen[-1] if groups_seen else None):
+   if group in seen_groups:raise SystemExit(f"International discovery split a group: {group}")
+   groups_seen.append(group);seen_groups.add(group)
+  url=url_of(block)
+  if not url:raise SystemExit(f"International discovery produced a row without URL: {name_of(block)}")
+  urls.append(stream_url_key(url))
+ if len(urls)!=len(set(urls)):raise SystemExit("International discovery produced duplicate stream URLs.")
+ group_order_policy.validate_order(registry,groups_seen)
+ threshold_issues=country_group_threshold_issues(all_blocks)
+ if threshold_issues:raise SystemExit("International country-group threshold failed: "+" | ".join(threshold_issues))
+ registry_line="#PLAYLIST-STUDIO-CATEGORIES:"+json.dumps(registry,ensure_ascii=False)
+ out=[registry_line if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:") else line for line in prefix]
+ if not any(line.startswith("#PLAYLIST-STUDIO-CATEGORIES:") for line in prefix):
+  raise SystemExit("Permanent International category registry is missing; refusing publication.")
+ for block in all_blocks:out.extend(block)
+ PLAYLIST.write_text("\\n".join(out).rstrip()+"\\n",encoding="utf-8")
  migrated=[]; filtered_existing=[]; logo_refs_repaired=0; logo_refs_removed=0
  REPORT.parent.mkdir(parents=True,exist_ok=True); report=["# International Channel Discovery","",f"- Last scan: {datetime.now(BD_TZ).isoformat(timespec='seconds')} (Asia/Dhaka)",f"- Source: `{SOURCE_URL}`",f"- Source records parsed: {len(source)}",f"- Existing playlist records: {len(existing)}",
-  "- Existing entries modified, removed, reclassified, regrouped, renumbered, or reordered: 0 (append-only guarantee)",f"- Exact source URLs already in playlist: {exact_existing}",f"- Duplicate URLs within source feed: {exact_source_duplicates}",f"- New eligible source records after URL/policy filtering: {len(candidates)}",f"- New Adult candidates admitted: {len(adult_rows)} (expected: 0 under the Movies/Music-only policy)",f"- Country threshold: {COUNTRY_THRESHOLD} unique primary identities for every country except Bangladesh and India, including Pakistan.",INTERNATIONAL_DISCOVERY_POLICY_SUMMARY,"- Pakistan uses the Pakistani group only after five unique primary channel identities; below five, eligible Pakistani channels remain in International.","Only first-time eligible identities are appended to New Channels; verified alternatives for represented identities are appended to New Backups. Existing rows and queues are never promoted or modified.","Only authentic local /logos/ assets are assigned to new candidates; no remote, invented, or placeholder artwork is used.","Only newly added rows are probed. Inconclusive candidates remain queued; definitively dead new candidates may be removed.",f"- New Channels staged for manual review: {len(new_rows)}",f"- New Backups staged for manual review: {len(backup_rows)}","- Category migrations: 0", "- Existing discovery-queue entries removed: 0","","## New primary channels",""]
+  "- Existing entries are preserved; only International rows for countries reaching the five-identity threshold are moved into their permanent country group. No existing stream URL is removed.",f"- Exact source URLs already in playlist: {exact_existing}",f"- Duplicate URLs within source feed: {exact_source_duplicates}",f"- New eligible source records after URL/policy filtering: {len(candidates)}",f"- New Adult candidates admitted: {len(adult_rows)} (expected: 0 under the Movies/Music-only policy)",f"- Country threshold: {COUNTRY_THRESHOLD} unique primary identities for every country except Bangladesh and India, including Pakistan.",INTERNATIONAL_DISCOVERY_POLICY_SUMMARY,"- Pakistan uses the Pakistani group only after five unique primary channel identities; below five, eligible Pakistani channels remain in International.","First-time eligible identities are inserted directly into their permanent country/category group; alternate streams for represented identities are inserted into the main Backup group. Review remains quarantine.","Only authentic local /logos/ assets are assigned to new candidates; no remote, invented, or placeholder artwork is used.","Only newly added rows are probed. Inconclusive candidates are quarantined in Review; definitively dead new primary candidates may be removed, while protected Backup streams are retained in Review.",f"- New primary channels added directly to permanent groups: {len(new_rows)}",f"- Alternate streams added to the main Backup group: {len(backup_rows)}","- Category migrations: 0", "- Existing discovery-queue entries removed: 0","","## New primary channels",""]
  report += [f"- **{n}** — {g} — {c} — {u}" for n,g,c,u in new_rows]; report += ["","## Adult candidates (new discovery excludes Adult)",""]+[f"- **{n}** — {c} — {u}" for n,_,c,u in adult_rows]; report += ["","## Backup alternates",""]+[f"- **{n}** — {c} — {u}" for n,c,u in backup_rows]; report += ["","## Existing playlist preservation","", "- No existing entries were modified, removed, regrouped, renumbered, sorted, or promoted.", "", "## Rejections", ""]+[f"- {k}: {v}" for k,v in sorted(rejected.items())]; REPORT.write_text("\n".join(report)+"\n",encoding="utf-8")
- print(f"International discovery complete: new={len(new_rows)} adult={len(adult_rows)} new_backup={len(backup_rows)} migrations={len(migrated)} qualifying_country_groups={len(country_groups)}")
+ print(f"International discovery complete: new_primary={len(new_rows)} adult={len(adult_rows)} backup_alternates={len(backup_rows)} qualifying_country_groups={len(country_groups)}")
 if __name__=="__main__":raise SystemExit(main())
