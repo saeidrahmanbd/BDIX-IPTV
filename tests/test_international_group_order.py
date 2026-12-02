@@ -57,6 +57,20 @@ class InternationalGroupOrderTests(unittest.TestCase):
         after += '#EXTINF:-1 group-title="New Country",C\nhttps://c.example/live\n'
         self.assertTrue(policy.validate_transition(before, after))
 
+    def test_configured_not_playing_title_is_not_rejected_as_a_legacy_group(self):
+        from pathlib import Path
+        import ast
+        config = json.loads((ROOT / "config" / "international-group-order.json").read_text(encoding="utf-8"))
+        self.assertIn("Not Playing", config["groups"])
+        tree = ast.parse((ROOT / "scripts" / "validate_international_playlist.py").read_text(encoding="utf-8"))
+        forbidden = next(
+            ast.literal_eval(node.value)
+            for node in tree.body
+            if isinstance(node, ast.Assign)
+            and any(isinstance(target, ast.Name) and target.id == "FORBIDDEN" for target in node.targets)
+        )
+        self.assertNotIn("not playing", forbidden)
+
     def test_candidate_transition_rejects_reordered_rows(self):
         baseline = policy.load_order()
         header = "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(baseline) + "\n"

@@ -15,6 +15,7 @@ on:
       - '.github/workflows/new-channel-discovery.yml'
       - 'config/iptv-group-order.json'
       - 'scripts/iptv_group_order.py'
+      - 'tests/test_main_playlist_group_order.py'
       - 'tests/test_iptv_group_order.py'
       - 'scripts/discover_bd_in_new_queues.py'
       - 'scripts/run_bd_discovery_with_policy.py'
@@ -100,6 +101,7 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_report_freshness.py'
       - name: Test permanent IPTV group order
         run: |
+          python -m unittest discover -s tests -p 'test_main_playlist_group_order.py'
           python -m unittest discover -s tests -p 'test_iptv_group_order.py'
           python scripts/iptv_group_order.py
       - name: Discover Bangladesh, India and Pakistan candidates into manual-review queues

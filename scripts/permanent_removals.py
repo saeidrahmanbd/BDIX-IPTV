@@ -86,6 +86,6 @@ AUTHORIZED_PRIMARY_CHANNEL_REMOVALS = {
     ),
     "TravelChannel.us@SD": (
         "https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8",
-        "Documentaries",
+        "Documentary & Wildlife",
     ),
 }

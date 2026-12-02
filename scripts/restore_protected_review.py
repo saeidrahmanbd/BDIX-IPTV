@@ -27,9 +27,8 @@ RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos
 PROTECTED = {"Backup", "Review", "Not Playing"}
 ORDER = [
     "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
-    "Indian Entertainment", "Pakistani", "Sports", "International",
-    "Documentaries", "Kids", "Religious", "Backup",
-    "New Channels", "New Backups", "Review",
+    "Indian Entertainment", "Pakistani", "International", "Documentary & Wildlife",
+    "Kids", "Religious", "Sports", "Backup", "Review", "New Channels", "New Backups",
 ]
 PRIMARY_GROUPS = set(ORDER) - {"Backup", "Review", "New Channels", "New Backups"}
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
@@ -87,7 +86,7 @@ AUTHORIZED_BACKUP_MIGRATIONS = {
     "satv": ("https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8", "Bangladesh"),
     "channel52": ("http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
     # Only verified, reachable Indian feed; all old Review alternatives remain quarantined.
-    "animalplanet": ("https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8", "Documentaries"),
+    "animalplanet": ("https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8", "Documentary & Wildlife"),
     # Repeated non-geographic failures: keep the exact failed alternates in Review.
     "jatv": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jtvbd12.stream/tracks-v1a1/mono.m3u8", "Review"),
     "ddyadagiri": ("https://fta.ektv.in/live/678/master.m3u8", "Review"),
@@ -487,7 +486,7 @@ def classify_backup(info: str) -> str:
     if has_any(religious):
         return "Religious"
     if has_any(documentary):
-        return "Documentaries"
+        return "Documentary & Wildlife"
 
     if country == "BD":
         return "Bangladesh"

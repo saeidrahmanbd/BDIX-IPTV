@@ -15,8 +15,8 @@ CHANNELS_URL = "https://iptv-org.github.io/api/channels.json"
 FEEDS_URL = "https://iptv-org.github.io/api/feeds.json"
 ACTIVE_GROUPS = {
     "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
-    "Indian Entertainment", "Pakistani", "Sports", "International",
-    "Documentaries", "Kids", "Religious",
+    "Indian Entertainment", "Pakistani", "International",
+    "Documentary & Wildlife", "Kids", "Religious", "Sports",
 }
 TARGET_GROUPS = ACTIVE_GROUPS | {"Backup"}
 
@@ -331,7 +331,7 @@ GROUP_DEFAULTS = {
     # Generic content groups are international/multilingual. Never invent a
     # country or dominant language when exact catalogue evidence is absent.
     "International": ("", "und"),
-    "Documentaries": ("", "und"),
+    "Documentary & Wildlife": ("", "und"),
     "Kids": ("", "und"),
     "Religious": ("", "und"),
     "Sports": ("", "und"),

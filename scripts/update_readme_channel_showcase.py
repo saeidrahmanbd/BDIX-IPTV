@@ -19,11 +19,11 @@ GROUPS = [
     ("Indian Music", "🇮🇳 Indian Music"),
     ("Indian Entertainment", "🇮🇳 Indian Entertainment"),
     ("Pakistani", "🇵🇰 Pakistan"),
-    ("Sports", "🏅 Sports"),
     ("International", "🌐 International"),
-    ("Documentaries", "🌿 Documentaries"),
+    ("Documentary & Wildlife", "🌿 Documentary & Wildlife"),
     ("Kids", "🧸 Kids"),
     ("Religious", "🕌 Religious"),
+    ("Sports", "🏅 Sports"),
 ]
 RAW_PREFIX = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/"
 FEATURED_CHANNELS = {
@@ -76,7 +76,7 @@ FEATURED_CHANNELS = {
         "Sony Movies",
         "Trace Urban"
     ],
-    "Documentaries": [
+    "Documentary & Wildlife": [
         "Animal Planet",
         "BBC Earth",
         "Discovery Bangla",

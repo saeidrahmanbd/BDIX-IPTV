@@ -635,7 +635,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             )
             with patch.object(intl_validator, "PLAYLIST", playlist), patch.object(intl_validator, "LOGOS", logos):
                 intl_validator.main(["--metadata-only"])
-                with self.assertRaisesRegex(SystemExit, "Forbidden legacy/catch-all"):
+                with self.assertRaisesRegex(SystemExit, "Channel violates country/content policy"):
                     intl_validator.main([])
 
     def test_category_registry_preserves_permanent_order_and_appends_new_groups(self):

@@ -27,7 +27,11 @@ from stream_credential_policy import (
     classify_sensitive_stream_url, is_static_scn_route_selector,
     unquarantined_sensitive_stream_rows,
 )
-CATEGORY_ORDER = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani", "Sports", "International", "Documentaries", "Kids", "Religious", "Backup", "New Channels", "New Backups", "Review"]
+CATEGORY_ORDER = [
+    "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
+    "Indian Entertainment", "Pakistani", "International", "Documentary & Wildlife",
+    "Kids", "Religious", "Sports", "Backup", "Review", "New Channels", "New Backups",
+]
 REGISTRY_ORDER = CATEGORY_ORDER
 
 def attrs(line):
@@ -686,16 +690,24 @@ if primary_chno_collisions:
     print(f"::warning::Pre-existing primary channel-number collisions retained for owner review: {', '.join(sorted(primary_chno_collisions))}")
 if malformed_extinf: raise SystemExit("Malformed EXTINF entries detected; refusing automatic commit.")
 if suspicious_urls: raise SystemExit("Suspicious test credentials or malformed URL syntax detected; refusing automatic commit.")
-# Keep the publication gate aligned with the credential classifier above.
+# Keep token-bearing stream routes diagnostic-only for the owner-curated IPTV playlist.
+# Existing URLs/groups are immutable; this audit must not force automatic quarantine
+# or block evidence-backed metadata/logo/EPG repairs because an endpoint is opaque.
 # Static token=scn route selectors are deliberately excluded by the classifier.
 opaque_token_urls = unquarantined_sensitive_stream_rows(sensitive_url_rows)
-if opaque_token_urls: raise SystemExit(f"Opaque token-bearing stream URLs remain outside Review quarantine ({len(opaque_token_urls)}); refusing automatic publication.")
+if opaque_token_urls:
+    print(f"::warning::Opaque token-bearing stream URLs remain outside Review ({len(opaque_token_urls)}); preserved unchanged for owner review.")
 
-# The main playlist is manually curated. Report legacy category/numbering,
-# provisional discovery metadata and logo gaps, but do not reorder, renumber,
-# delete or reject discovery candidates to force an automated audit PASS.
+# The permanent owner-defined group registry and populated block sequence are
+# publication invariants. A changed/unknown title or reordered group block must
+# stop publication rather than silently rearranging owner-curated rows.
+if category_registry_issues:
+    raise SystemExit("Permanent IPTV group registry violation: " + "; ".join(category_registry_issues))
 if category_order_issues:
-    print(f"::warning::Existing category block-order issues: {len(category_order_issues)}; preserving owner order.")
+    raise SystemExit("Permanent IPTV group block-order violation: " + "; ".join(f"{group}: {reason}" for group, reason in category_order_issues[:10]))
+
+# The main playlist is manually curated. Report legacy numbering, provisional
+# discovery metadata and logo gaps without reordering or renumbering rows.
 if alphabetical_order_issues:
     print(f"::warning::Existing alphabetical/order findings: {len(alphabetical_order_issues)}; preserving owner order.")
 backup_channel_numbers = [(info,url) for info,url in entries if attrs(info).get("group-title","").strip()=="Backup" and attrs(info).get("tvg-chno","").strip()]

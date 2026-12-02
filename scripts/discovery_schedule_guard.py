@@ -728,16 +728,17 @@ MAX_WATCHDOG_DISPATCHES_PER_DAY = 2
 def watchdog_dispatch_count(
     runs: list[dict[str, Any]], current_revision: str | None = None
 ) -> int:
-    """Count every automatic watchdog dispatch for this workflow/date.
+    """Count every workflow_dispatch for this workflow and Bangladesh date.
 
-    A revision change must not reset the daily circuit breaker: repeated
-    report/playlist commits can otherwise mint unlimited retries after each
-    failed dispatch. User-initiated workflow_dispatch runs are not counted.
+    GitHub records the credential owner as the actor for API-created dispatches;
+    it does not reliably identify the watchdog as github-actions[bot]. Filtering
+    by actor therefore disables the circuit breaker and permits dispatch storms.
+    Count all dispatch events conservatively. Explicit reruns remain available
+    through run_attempt > 1 and do not create a new workflow_dispatch event.
     """
     return sum(
         1 for run in runs
         if str(run.get("event") or "").casefold() == "workflow_dispatch"
-        and str((run.get("actor") or {}).get("login") or "").casefold() == "github-actions[bot]"
     )
 
 

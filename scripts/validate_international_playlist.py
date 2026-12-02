@@ -17,7 +17,7 @@ RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos
 ATTR_RE = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 FIXED = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani"]
 TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "New Channels", "New Backups", "Backup"]
-FORBIDDEN = {"international movies", "international music", "backups", "not playing", "test"}
+FORBIDDEN = {"international movies", "international music", "backups", "test"}
 BD_TZ = ZoneInfo("Asia/Dhaka")
 
 
