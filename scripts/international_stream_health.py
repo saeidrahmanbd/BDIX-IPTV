@@ -356,14 +356,17 @@ def render_playlist(preamble, blocks):
     registry = json.loads(preamble[idx].split(":", 1)[1])
     if not isinstance(registry, list):
         raise ValueError("Playlist category registry is not a list")
-    # Legacy discovery queues are no longer published categories. Preserve
-    # their rows safely in Review rather than allowing health maintenance to
-    # reintroduce obsolete queue groups into the permanent registry.
+    # Legacy discovery queues are no longer published categories. Reclassify
+    # their rows using the same primary/alternate identity policy, then remove
+    # the obsolete labels from the permanent registry.
     obsolete_queues = {"new channels", "new backup", "new backups"}
     registry = [group for group in registry if str(group).strip().casefold() not in obsolete_queues]
+    primary_keys, country_ids = _primary_identity_state(blocks)
     for block in blocks:
-        if group_of(block[0]).casefold() in obsolete_queues:
-            block[0] = set_group(block[0], REVIEW)
+        original_group = group_of(block[0])
+        if original_group.casefold() in obsolete_queues:
+            target = _review_recovery_target(block[0], original_group, primary_keys, country_ids)
+            block[0] = set_group(block[0], target or REVIEW)
     if REVIEW not in registry:
         pos = next((i for i, g in enumerate(registry) if g == "Backup"), len(registry))
         registry.insert(pos, REVIEW)
