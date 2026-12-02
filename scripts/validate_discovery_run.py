@@ -681,6 +681,8 @@ def final_mode(playlist, report, baseline, mode):
     if legacy_queue_contract:
         # Read-only compatibility for historical queue-based snapshots. The
         # production discovery writer no longer creates these groups.
+        non_primary_groups = {"review", "not playing", "test", "backup", "backups",
+                              "adult", "new backup", "new backups"}
         primary_groups = {"new channels"}
         backup_groups = {"backup", "new backup", "new backups"}
         invalid_new_groups = [
