@@ -189,6 +189,11 @@ def main(argv=None):
     def block_url(block):
         return next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
 
+    def baseline_signature(block):
+        value = list(block)
+        value[0] = re.sub(r'\\s+group-title="[^"]*"', "", value[0], count=1)
+        return tuple(value)
+
     baseline_pairs = Counter()
     if args.baseline:
         baseline_path = Path(args.baseline)
@@ -205,10 +210,6 @@ def main(argv=None):
                 current.append(line)
         if current is not None:
             baseline_blocks.append(current)
-        def baseline_signature(block):
-            value = list(block)
-            value[0] = re.sub(r'\\s+group-title="[^"]*"', "", value[0], count=1)
-            return tuple(value)
         baseline_pairs = Counter(baseline_signature(block) for block in baseline_blocks)
         current_pairs = Counter(baseline_signature(block) for block in blocks)
         if any(current_pairs[key] < count for key, count in baseline_pairs.items()):
@@ -234,9 +235,11 @@ def main(argv=None):
         # International playlist. Legacy/forbidden group titles are structural
         # policy and belong to the dedicated International reorganization
         # workflow; do not block unrelated IPTV metadata repairs on them.
-        if group.casefold() in FORBIDDEN and not args.metadata_only and (not args.baseline or is_new):
-            raise SystemExit(f"Forbidden legacy/catch-all group remains: {group!r} ({name}).")
         group_key = group.casefold()
+        if group_key in {"new channels", "new backup", "new backups"}:
+            raise SystemExit(f"Obsolete International discovery queue group is forbidden: {group!r}.")
+        if group_key in FORBIDDEN and not args.metadata_only and (not args.baseline or is_new):
+            raise SystemExit(f"Forbidden legacy/catch-all group remains: {group!r} ({name}).")
         # A dedicated country-group label is itself reliable country evidence.
         # Fall back to it when optional tvg-country/tvg-id metadata is incomplete.
         # The explicit country-group label is authoritative when optional metadata is incomplete or inconsistent.
@@ -251,18 +254,22 @@ def main(argv=None):
                 # Keep country identity authoritative here; do not block maintenance merely
                 # because a legacy country group contains sports/news/general TV.
                 code = country_group_labels.get(group_key, "PK")
-            if group_key in {"international", "new channels", "new backup", "new backups"}:
-                target, reason, code = discovery.discovery_eligibility(a, name, allow_legacy_group=(group_key == "international"))
-                genre_primary = group_key in {"news", "sports", "kids", "religious", "documentary & wildlife", "fashion tv"}
-                # Existing curated genre groups may contain foreign channels imported
-                # from IPTV-Playlist.m3u. This validator exception does not alter the
-                # separate new-channel discovery policy.
-                if target is None and not genre_primary:
-                    raise SystemExit(f"Channel violates country/content policy in {group}: {name!r} ({reason or 'not eligible'}).")
-                if code not in {"BD", "IN", "PK"} and target not in {"News", "Sports", "Kids", "Religious", "Documentary & Wildlife", "Fashion TV"}:
+            if (args.baseline and is_new) or group_key == "international":
+                policy_attrs = dict(a)
+                policy_attrs["group-title"] = "International"
+                policy_attrs["tvg-country"] = code
+                target, reason, policy_code = discovery.discovery_eligibility(
+                    policy_attrs, name, allow_legacy_group=True
+                )
+                if target is None:
+                    raise SystemExit(f"New discovery candidate violates country/content policy in {group}: {name!r} ({reason or 'not eligible'}).")
+                if policy_code not in {"BD", "IN", "PK"}:
                     content = (a.get("tvg-content") or "").strip().casefold()
                     if content not in {"movies", "movie", "music", "musics"}:
-                        raise SystemExit(f"Non-Bangladesh/India/Pakistan entry is not tagged Movies/Music: {name!r} in {group!r}.")
+                        raise SystemExit(f"New foreign discovery candidate is not tagged Movies/Music: {name!r} in {group!r}.")
+            if args.baseline and is_new and group_key == "review":
+                if not (a.get("x-discovery-hold-reason") or "").strip():
+                    raise SystemExit(f"New Review entry lacks a quarantine reason: {name!r}.")
             genre_issue = genre_group_policy_error(a, name, group)
             if genre_issue:
                 raise SystemExit(
