@@ -440,14 +440,23 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         todays = guard.runs_for_date(list(merged.values()), self.today)
         self.assertEqual(guard.first_run_id(todays), 79)
 
-    def test_watchdog_dispatch_count_ignores_user_manual_retries(self):
+    def test_watchdog_dispatch_count_includes_api_dispatches_regardless_of_actor(self):
+        # GitHub attributes API-created workflow_dispatch runs to the token owner,
+        # not necessarily github-actions[bot]. Every dispatch must consume budget.
         runs = [
             {"event": "workflow_dispatch", "actor": {"login": "github-actions[bot]"}},
             {"event": "workflow_dispatch", "actor": {"login": "saeidrahmanbd"}},
             {"event": "schedule", "actor": {"login": "github-actions[bot]"}},
-            {"event": "workflow_dispatch", "actor": {"login": "github-actions[bot]"}},
+            {"event": "workflow_dispatch", "actor": {"login": "saeidrahmanbd"}},
         ]
-        self.assertEqual(guard.watchdog_dispatch_count(runs), 2)
+        self.assertEqual(guard.watchdog_dispatch_count(runs), 3)
+
+    def test_watchdog_required_step_matches_real_iptv_discovery_step(self):
+        import re
+        workflow = (ROOT / ".github" / "workflows" / "new-channel-discovery.yml").read_text(encoding="utf-8")
+        match = re.search(r"(?m)^      - name: (Discover Bangladesh, India and Pakistan candidates into manual-review queues)$", workflow)
+        self.assertIsNotNone(match)
+        self.assertEqual(guard.REQUIRED_STEP_BY_WORKFLOW["new-channel-discovery.yml"], match.group(1))
 
     def test_watchdog_dispatch_budget_does_not_reset_for_a_new_main_revision(self):
         runs = [
