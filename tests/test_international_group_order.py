@@ -9,6 +9,14 @@ import international_group_order as policy
 
 
 class InternationalGroupOrderTests(unittest.TestCase):
+    def test_real_published_playlist_obeys_contiguous_group_contract(self):
+        self.assertTrue(policy.validate_playlist(ROOT / "International-Playlist.m3u"))
+
+    def test_real_playlist_has_no_obsolete_new_backup_queue(self):
+        playlist = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8")
+        self.assertNotIn('group-title="New Backups"', playlist)
+        self.assertNotIn('group-title="New Backup"', playlist)
+
     def test_permanent_order_is_independent_and_existing_groups_are_prefix(self):
         baseline = policy.load_order()
         self.assertEqual(len(baseline), 60)
