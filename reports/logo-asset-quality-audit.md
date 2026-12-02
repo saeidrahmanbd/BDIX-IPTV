@@ -1,17 +1,17 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-02T09:37:56+00:00**
+Generated: **2026-12-02T09:41:35+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **8544307980c7978e5cbb61f345e385c37f416a0074d26873575cbca67b390d55**
-- International-Playlist.m3u SHA-256: **bc26ae7a87ee7c7ecbe23ad1c1d784131778aefd8b3a62469a41ba6e46616a48**
+- International-Playlist.m3u SHA-256: **155a5c837732d8b8872ab11fb06455bc1e83db6f9cdea2ac1d7ba869d1c2f63b**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
@@ -1655,10 +1655,10 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Bijoy TV | bijoy-tv.png | Bangladesh |
 | International-Playlist.m3u | Boishakhi TV | boishakhi-tv.png | Bangladesh |
 | International-Playlist.m3u | Channel 1 | channel-1.png | Bangladesh |
+| International-Playlist.m3u | Channel 9 | channel-9.png | Bangladesh |
 | International-Playlist.m3u | Channel 16 | channel-16.png | Bangladesh |
 | International-Playlist.m3u | Channel 24 | channel-24.png | Bangladesh |
 | International-Playlist.m3u | Channel 52 | channel-52.png | Bangladesh |
-| International-Playlist.m3u | Channel 9 | channel-9.png | Bangladesh |
 | International-Playlist.m3u | Channel I | channel-i.png | Bangladesh |
 | International-Playlist.m3u | Deepto TV | deepto-tv.png | Bangladesh |
 | International-Playlist.m3u | Desh Bangla TV | desh-bangla-tv.png | Bangladesh |
@@ -1740,6 +1740,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Bonches Latinos TV | bonches-latinos-tv-13532cdbc14365247a92.png | Dominican Republic |
 | International-Playlist.m3u | Colimdo TV | colimdo-tv-e106271533.png | Dominican Republic |
 | International-Playlist.m3u | Fuego TV | fuego-tv-23f3f22378.png | Dominican Republic |
+| International-Playlist.m3u | Maimon TV Canal 3 | maimon-tv-canal-3-022efdea1e.png | Dominican Republic |
 | International-Playlist.m3u | Makao TV | makao-tv-0781b48dfa.png | Dominican Republic |
 | International-Playlist.m3u | Mega Cine TV | mega-cine-tv-bafa760f60.png | Dominican Republic |
 | International-Playlist.m3u | Siembra TV (Dominican Republic) | siembra-tv-dominican-republic-d39394bc42.png | Dominican Republic |
@@ -2249,6 +2250,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Vevo Pop Germany | vevo-pop.png | United States |
 | International-Playlist.m3u | Vevo Retro | vevo-retro-rock-1080p.png | United States |
 | International-Playlist.m3u | Video Mix TV | video-mix-tv-acff40c098.png | United States |
+| International-Playlist.m3u | XITE Summer | xite-celebrates-0178ee79a4.png | United States |
 | International-Playlist.m3u | Muz TV Uzbekistan | muz-tv-uzbekistan-218f3c70a9.png | Uzbekistan |
 | International-Playlist.m3u | AS3 Sport TV | as3-sport-tv-9b8dc8f78a.png | Venezuela |
 | International-Playlist.m3u | BTA TV | bta-tv-720p-4e7cddfa0e.png | Venezuela |
@@ -2771,14 +2773,14 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Brat TV | brat-tv-fc708f3f7f.png | Backup |
 | International-Playlist.m3u | Cartoon Network HD+ | cartoon-network-hd-plus-0af84f2a76.png | Backup |
 | International-Playlist.m3u | CCTV-6 [ ] | cctv-6-hd-1080p-341f1954fa.png | Backup |
+| International-Playlist.m3u | Channel 9 | channel-9.png | Backup |
+| International-Playlist.m3u | Channel 9 | channel-9.png | Backup |
+| International-Playlist.m3u | Channel 9 | channel-9.png | Backup |
+| International-Playlist.m3u | Channel 9 | channel-9.png | Backup |
 | International-Playlist.m3u | Channel 16 | channel-16.png | Backup |
 | International-Playlist.m3u | Channel 24 | channel-24.png | Backup |
 | International-Playlist.m3u | Channel 52 | channel-52.png | Backup |
 | International-Playlist.m3u | Channel 52 | channel-52.png | Backup |
-| International-Playlist.m3u | Channel 9 | channel-9.png | Backup |
-| International-Playlist.m3u | Channel 9 | channel-9.png | Backup |
-| International-Playlist.m3u | Channel 9 | channel-9.png | Backup |
-| International-Playlist.m3u | Channel 9 | channel-9.png | Backup |
 | International-Playlist.m3u | Channel I | channel-i.png | Backup |
 | International-Playlist.m3u | Channel I | channel-i.png | Backup |
 | International-Playlist.m3u | Channel I | channel-i.png | Backup |
@@ -3031,12 +3033,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Willow Sports 2 | us-willow-sports-hd.png | Backup |
 | International-Playlist.m3u | Win+ Sport | win-plus-sport-2572a553db0144fba4e9.png | Backup |
 | International-Playlist.m3u | Zee Anmol TV | zee-anmol-tv-8dee2e0662c005044da0.png | Backup |
-| International-Playlist.m3u | Babes TV | babes-tv-f7abeef358bfccf8c0f8.png | Adult |
-| International-Playlist.m3u | LEO TV | leo-tv-bc74fabc68cff548f98b.png | Adult |
-| International-Playlist.m3u | Penthouse Reality TV | penthouse-reality-tv-c629c3d96199c74bb85b.png | Adult |
-| International-Playlist.m3u | Vivid TV Europe | vivid-tv-europe-284f3c1ed8fec64d2ef3.png | Adult |
-| International-Playlist.m3u | Maimon TV Canal 3 | maimon-tv-canal-3-022efdea1e.png | Dominican Republic |
-| International-Playlist.m3u | XITE Summer | xite-celebrates-0178ee79a4.png | United States |
 | International-Playlist.m3u | Zee TV | zee-tv-2fb6673cf7.png | Backup |
 | International-Playlist.m3u | Zee TV | zee-tv-2fb6673cf7.png | Backup |
 | International-Playlist.m3u | Zee TV | zee-tv-2fb6673cf7.png | Backup |
@@ -3044,6 +3040,10 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | International-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | International-Playlist.m3u | Zoom | zoom-tv.png | Backup |
+| International-Playlist.m3u | Babes TV | babes-tv-f7abeef358bfccf8c0f8.png | Adult |
+| International-Playlist.m3u | LEO TV | leo-tv-bc74fabc68cff548f98b.png | Adult |
+| International-Playlist.m3u | Penthouse Reality TV | penthouse-reality-tv-c629c3d96199c74bb85b.png | Adult |
+| International-Playlist.m3u | Vivid TV Europe | vivid-tv-europe-284f3c1ed8fec64d2ef3.png | Adult |
 
 ## Policy
 
