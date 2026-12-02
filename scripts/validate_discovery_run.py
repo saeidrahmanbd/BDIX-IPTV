@@ -82,6 +82,11 @@ def baseline_entries_preserved(before_entries, current_entries, allow_internatio
     for entry in current_entries:
         group = (entry.get("group") or "").strip()
         code = discovery.country_code(entry.get("attrs", {}))
+        if code == "ZZ":
+            group_key = group.casefold()
+            code = next((candidate for candidate in discovery.ISO_CODES
+                         if candidate not in {"BD", "IN"}
+                         and (("pakistani" if candidate == "PK" else discovery.country_group(candidate).casefold()) == group_key)), "ZZ")
         if code in discovery.ISO_CODES and group.casefold() not in nonprimary:
             if discovery.counts_toward_country_group(group, code):
                 ident = discovery.primary_identity(entry.get("attrs", {}), entry.get("name", ""))
