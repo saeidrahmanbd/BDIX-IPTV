@@ -8,8 +8,8 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED = [
     "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
-    "Indian Entertainment", "Pakistani", "International", "Documentary & Wildlife",
-    "Kids", "Religious", "Sports", "Backup", "Review", "New Channels", "New Backups",
+    "Indian Entertainment", "Pakistani", "Sports", "International", "Documentaries",
+    "Kids", "Religious", "Backup", "New Channels", "New Backups", "Review",
 ]
 
 
