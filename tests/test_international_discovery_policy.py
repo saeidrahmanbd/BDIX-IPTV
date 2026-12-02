@@ -56,7 +56,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 self.assertTrue(reason)
                 self.assertEqual(verified, country)
 
-    def test_existing_primary_index_excludes_review_and_backup_but_counts_primary_queue(self):
+    def test_existing_primary_index_excludes_review_backup_and_obsolete_queues(self):
         blocks = [
             ['#EXTINF:-1 tvg-name="Star Gold" group-title="Review",Star Gold', "https://example.org/star-gold-review.m3u8"],
             ['#EXTINF:-1 tvg-name="Star Movies Select" group-title="Backup",Star Movies Select', "https://example.org/star-movies-select-backup.m3u8"],
@@ -67,7 +67,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         index = discovery.existing_primary_index(blocks)
         self.assertNotIn(discovery.norm("Star Gold"), index)
         self.assertNotIn(discovery.norm("Star Movies Select"), index)
-        self.assertIn(discovery.norm("New Candidate"), index)
+        self.assertNotIn(discovery.norm("New Candidate"), index)
         self.assertNotIn(discovery.norm("Queued Alternate"), index)
         self.assertNotIn(discovery.norm("Ignored Test"), index)
 
@@ -163,8 +163,11 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         reorg.register_primary_id(seen, second)
         self.assertIs(seen["gazitv.bd"], first)
 
-    def test_discovery_workflow_is_append_only_and_validates_before_commit(self):
+    def test_discovery_workflow_publishes_permanent_groups_and_validates_before_commit(self):
         workflow = Path(".github/workflows/international-channel-discovery.yml").read_text(encoding="utf-8")
+        script = (ROOT / "scripts" / "discover_international_channels.py").read_text(encoding="utf-8")
+        self.assertIn("all_blocks.sort(", script)
+        self.assertNotIn("Append-only publication", script)
         self.assertNotIn("reorganize_international_playlist.py", workflow)
         discovery = workflow.index("python scripts/discover_international_channels.py")
         validation = workflow.index("python scripts/validate_international_playlist.py --baseline")
@@ -619,7 +622,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
     def test_metadata_only_validator_allows_review_queue_until_reorganization(self):
         import json
         baseline = intl_validator.group_order_policy.load_order()
-        registry = baseline + ["International Movies", "New Backups", "New Channels"]
+        registry = baseline + ["International Movies"]
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             logos = root / "logos"
