@@ -436,7 +436,7 @@ def _review_recovery_target(info: str, original_group: str,
         policy_attrs = dict(attrs(info))
         policy_attrs["group-title"] = "International"
         eligible_target, eligibility_reason, country = international_policy.discovery.discovery_eligibility(
-            policy_attrs, name_of(info)
+            policy_attrs, name_of(info), allow_legacy_group=True
         )
         if not eligible_target or eligibility_reason:
             return None
