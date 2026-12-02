@@ -3,8 +3,7 @@
 from pathlib import Path
 import re, unicodedata, subprocess
 PLAYLIST=Path('International-Playlist.m3u')
-FIXED_ORDER=['Bangladesh','Indian Bangla','Indian Movies','Indian Music','Indian Entertainment','Pakistani']
-TAIL_ORDER=['International Movies','International Music','Documentary & Wildlife','Kids','Religious','Sports','Adult','Backups','New Channels','New Backups']
+import international_group_order as group_order_policy
 ATTR_RE=re.compile(r'([A-Za-z0-9_-]+)=(?:"([^"]*)"|\'([^\']*)\'|([^\s,]+))')
 GROUP_RE=re.compile(r'\s+group-title\s*=\s*(?:"[^"]*"|\'[^\']*\'|[^\s,]+)',re.I)
 BASELINE_REF='68b3f7cd'
@@ -50,9 +49,9 @@ def main():
  pre,blocks=parse(PLAYLIST.read_text(encoding='utf-8-sig')); baseline=baseline_backup_urls(); restored=moved_duplicate=0
  for b in blocks:
   group=group_of(b[0]).casefold()
-  if group=='backup': b[0]=set_group(b[0],'Backups')
+  if group=='backup': b[0]=set_group(b[0],'Backup')
   elif group=='new backup': b[0]=set_group(b[0],'New Backups')
-  if url_of(b).casefold() in baseline and not is_backup(b[0]): b[0]=set_group(b[0],'Backups'); restored+=1
+  if url_of(b).casefold() in baseline and not is_backup(b[0]): b[0]=set_group(b[0],'Backup'); restored+=1
  by_key={}
  for b in blocks:
   grp=attrs(b[0]).get('group-title','').strip().casefold()
@@ -60,13 +59,19 @@ def main():
  for key,group in by_key.items():
   if len(group)<2:continue
   ordered=sorted(group,key=lambda b:(bool(attrs(b[0]).get('tvg-id') or attrs(b[0]).get('channel-id')),url_of(b).casefold()),reverse=True)
-  for extra in ordered[1:]:extra[0]=set_group(extra[0],'Backups'); moved_duplicate+=1
- dynamic=sorted({group_of(b[0]) for b in blocks if group_of(b[0]) and group_of(b[0]) not in FIXED_ORDER and group_of(b[0]) not in TAIL_ORDER})
- order=FIXED_ORDER+dynamic+TAIL_ORDER
+  for extra in ordered[1:]:extra[0]=set_group(extra[0],'Backup'); moved_duplicate+=1
+ present_groups={group_of(b[0]) for b in blocks if group_of(b[0])}
+ order=group_order_policy.merge_order(present_groups)
  rank={x:i for i,x in enumerate(order)}
  def natural(s):return tuple(int(x) if x.isdigit() else x for x in re.split(r'(\d+)',s.casefold()))
  blocks.sort(key=lambda b:(rank.get(group_of(b[0]),len(rank)),natural(name_of(b[0])),url_of(b).casefold()))
- lines=pre[:]
+ lines=[line for line in pre if not line.startswith('#PLAYLIST-STUDIO-CATEGORIES:')]
+ category_line='#PLAYLIST-STUDIO-CATEGORIES:'+__import__('json').dumps(order,ensure_ascii=False)
+ name_index=next((i for i,line in enumerate(lines) if line.startswith('#PLAYLIST-STUDIO-NAME:')),None)
+ if name_index is not None: lines.insert(name_index+1,category_line)
+ else:
+  extm3u_index=next((i for i,line in enumerate(lines) if line.startswith('#EXTM3U')), -1)
+  lines.insert(extm3u_index+1,category_line)
  for b in blocks:lines.extend(b)
  PLAYLIST.write_text('\n'.join(lines).rstrip()+'\n',encoding='utf-8')
  report=Path('reports/international-playlist-audit.md')
