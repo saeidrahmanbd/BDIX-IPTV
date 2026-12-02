@@ -61,7 +61,7 @@ class InternationalGroupOrderTests(unittest.TestCase):
         from pathlib import Path
         import ast
         config = json.loads((ROOT / "config" / "international-group-order.json").read_text(encoding="utf-8"))
-        self.assertIn("Not Playing", config["groups"])
+        self.assertNotIn("Not Playing", config["groups"])
         tree = ast.parse((ROOT / "scripts" / "validate_international_playlist.py").read_text(encoding="utf-8"))
         forbidden = next(
             ast.literal_eval(node.value)
