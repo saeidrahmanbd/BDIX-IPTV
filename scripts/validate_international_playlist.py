@@ -214,6 +214,7 @@ def main(argv=None):
     new_pair_counts = baseline_pairs.copy()
 
     urls, groups_seen, group_set = [], [], set()
+    closed_groups, last_group = set(), ""
     missing_logos, broken_logos = 0, []
     country_group_labels = {("pakistani" if code == "PK" else discovery.country_group(code).casefold()): code
                             for code in discovery.ISO_CODES if code not in {"BD", "IN"}}
@@ -282,6 +283,12 @@ def main(argv=None):
                     f"{name!r} ({genre_issue})."
                 )
     
+        if group and group != last_group:
+            if group in closed_groups:
+                raise SystemExit(f"International group is split across playlist rows: {group}")
+            if last_group:
+                closed_groups.add(last_group)
+            last_group = group
         if group and group not in group_set:
             group_set.add(group)
             groups_seen.append(group)
