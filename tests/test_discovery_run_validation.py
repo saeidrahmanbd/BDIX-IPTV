@@ -209,7 +209,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertEqual(lines[1:1 + len(attribution)], attribution)
             self.assertTrue(lines[1 + len(attribution)].startswith("#PLAYLIST-STUDIO-CATEGORIES:"))
 
-    def test_final_validation_accepts_empty_new_backup_group_when_registry_order_is_correct(self):
+    def test_final_validation_accepts_permanent_groups_with_empty_backup_section(self):
         import os
         import tempfile
         with tempfile.TemporaryDirectory() as directory:
@@ -586,7 +586,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertEqual(path, asset)
             self.assertTrue(path.is_file())
 
-    def test_international_probe_keeps_verified_candidates_in_discovery_queues(self):
+    def test_international_probe_keeps_verified_candidates_in_permanent_groups_and_backup(self):
         import tempfile
         from unittest.mock import patch
         import validate_discovery_run as validation
@@ -631,7 +631,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("verified primary channels retained in permanent groups: 1", result)
             self.assertIn("verified alternate streams retained in Backup: 1", result)
 
-    def test_international_probe_keeps_valid_candidate_without_logo_in_new_channels(self):
+    def test_international_probe_keeps_valid_permanent_group_candidate_without_logo(self):
         import tempfile
         from unittest.mock import patch
         import validate_discovery_run as validation
@@ -1022,6 +1022,25 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("- Validation status: PASS", report_text)
             self.assertNotIn("Category registry must end Review/New Channels/New Backups/Backup", report_text)
 
+
+    def test_baseline_guard_allows_only_five_channel_country_group_promotions(self):
+        import validate_discovery_run as validation
+
+        before_text = "#EXTM3U\\n" + "".join(
+            f'#EXTINF:-1 tvg-id="MK{i}.mk" tvg-country="MK" tvg-content="Movies" group-title="International" tvg-name="North Macedonia Movie {i}",North Macedonia Movie {i}\\nhttps://example.org/mk{i}.m3u8\\n'
+            for i in range(1, 6)
+        )
+        after_text = before_text.replace('group-title="International"', 'group-title="North Macedonia"')
+        _, before_entries, _ = validation.parse_playlist(before_text)
+        _, after_entries, _ = validation.parse_playlist(after_text)
+        self.assertTrue(validation.baseline_entries_preserved(
+            before_entries, after_entries, allow_international_promotions=True
+        ))
+        changed = after_text.replace('tvg-content="Movies"', 'tvg-content="Music"', 1)
+        _, changed_entries, _ = validation.parse_playlist(changed)
+        self.assertFalse(validation.baseline_entries_preserved(
+            before_entries, changed_entries, allow_international_promotions=True
+        ))
 
     def test_append_only_guard_accepts_new_rows_between_unchanged_existing_rows(self):
         from validate_discovery_run import baseline_entries_preserved
