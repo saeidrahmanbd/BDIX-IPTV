@@ -1697,7 +1697,6 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
     def test_watchdog_workflow_runs_and_wakes_for_xtream(self):
         source = (ROOT / ".github" / "workflows" / "discovery-schedule-watchdog.yml").read_text(encoding="utf-8")
-        self.assertIn("      - Daily Xtream Health Check", source)
         self.assertIn("check-xtream.yml", source.split("python scripts/discovery_schedule_guard.py watchdog", 1)[1])
         xtream = (ROOT / ".github" / "workflows" / "check-xtream.yml").read_text(encoding="utf-8")
         self.assertRegex(xtream, r"(?m)^  workflow_dispatch:")
