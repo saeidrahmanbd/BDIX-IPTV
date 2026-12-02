@@ -271,8 +271,23 @@ def classify(a, name, group, country, promote_backup=False):
     if group_key in {"adult", "xxx", "adult movies"} or explicit_adult_backup:
         return "Adult", None, None
 
-    # New Backups is a discovery queue and must be evaluated by queue policy,
-    # not swallowed by the generic Backup preservation rule.
+    # Discovery queues must be policy-checked before the generic Backup hold.
+    # New Backups is not a confirmed alternate until its identity is resolved.
+    if group_key in QUEUE_GROUPS:
+        queue_attrs = dict(a)
+        queue_attrs["group-title"] = "New Backups" if group_key in {"new backup", "new backups"} else "New Channels"
+        target, reason, code = discovery.discovery_eligibility(queue_attrs, name)
+        if target is None:
+            return "Review", None, None
+        kind = infer_kind(name, group, a)
+        if code not in {"BD", "IN", "PK"} and not kind:
+            return None, None, "foreign candidate is not clearly Movies/Music"
+        if local_logo_path(a.get("tvg-logo", "")) is None:
+            return "Review", kind, None
+        return ("New Backups" if group_key in {"new backup", "new backups"} else "New Channels"), kind, None
+
+    # New Backups is not a confirmed alternate; only the dedicated Backup group
+    # is protected as a confirmed alternate stream.
     if group_key in {"backup", "backups"} and not promote_backup:
         return "Backup", infer_kind(name, group, a), None
 
@@ -283,11 +298,12 @@ def classify(a, name, group, country, promote_backup=False):
     if discovery.BAD_NAME_RE.search(name):
         return None, None, "test/VOD/non-TV name"
 
-    # Known religious identities override misleading Music/provider metadata,
-    # but an existing generic Religious group remains owner-curated.
+    # Religious identities are never eligible for the International playlist,
+    # even when provider metadata labels them Music or an old group is retained.
     if (key in NON_ISLAMIC_RELIGIOUS_EXACT
             or NON_ISLAM_RE.search(joined) or ISLAM_RE.search(joined)
-            or discovery.RELIGIOUS_RE.search(joined)):
+            or discovery.RELIGIOUS_RE.search(joined)
+            or group_key in {"religious", "religion", "faith"}):
         return "Review", None, None
 
     # Travelxp is the sole explicitly approved legacy-group exception and is
@@ -296,14 +312,6 @@ def classify(a, name, group, country, promote_backup=False):
         country == "IN" and key in {"travelxp", "travelxphd", "travelxpenglish", "travelxpbangla"}
     ):
         return group, infer_kind(name, group, a), None
-
-    # International is worldwide Movies/Music only for new discovery and
-    # uncurated candidates. Religious identities must never be mislabelled Music.
-    if (key in NON_ISLAMIC_RELIGIOUS_EXACT
-            or NON_ISLAM_RE.search(joined) or ISLAM_RE.search(joined)
-            or discovery.RELIGIOUS_RE.search(joined)
-            or group_key in {"religious", "religion", "faith"}):
-        return "Review", None, None
 
     # NDTV Good Times is a lifestyle channel, not an NDTV news service.
     # Its inherited "News" group and the broad NDTV regex are both misleading.
