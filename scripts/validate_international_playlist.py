@@ -102,6 +102,10 @@ def genre_group_policy_error(a, name, group):
         discovery.country_group(code).casefold(): code
         for code in discovery.ISO_CODES if code not in {"BD", "IN", "PK"} and discovery.country_group(code)
     }
+    # Dedicated foreign country groups are established owner-curated categories.
+    # The Movies/Music-only gate is for new discovery candidates, not legacy rows.
+    if key in dynamic_country:
+        return ""
     code=fixed_country.get(key) or dynamic_country.get(key) or discovery.country_code(a)
     if code=="ZZ":
         return "country is unknown; keep ambiguous entry in Review"
