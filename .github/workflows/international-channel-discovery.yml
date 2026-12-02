@@ -131,7 +131,7 @@ jobs:
         run: python scripts/validate_discovery_run.py probe International-Playlist.m3u reports/international-channel-discovery.md /tmp/International-Playlist.before.m3u international
       - name: Validate International playlist and discovery queues
         id: validate_international_playlist
-        run: python scripts/validate_international_playlist.py
+        run: python scripts/validate_international_playlist.py --baseline /tmp/International-Playlist.before.m3u
       - name: Verify protected International stream URLs survived reorganization
         id: verify_international_protected
         run: python scripts/verify_international_protected.py verify
