@@ -419,7 +419,7 @@ def existing_primary_index(blocks):
  belong in New Backups.
  """
  existing_primary=defaultdict(list)
- excluded={"not playing","test","review","backup","backups"}
+ excluded={"not playing","test","review","backup","backups","adult","new backups"}
  for block in blocks:
   a=attrs(block[0]); name=name_of(block); key=norm(name)
   group=(a.get("group-title") or "").strip().casefold()
