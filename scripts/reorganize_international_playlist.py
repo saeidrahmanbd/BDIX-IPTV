@@ -420,30 +420,36 @@ def register_primary_id(seen_primary_ids, row):
     seen_primary_ids.setdefault(channel_id, row)
     return True
 
+def register_primary_identity(row, by_name, by_id, ambiguous_ids):
+    """Register a primary identity; remove all indexes when its tvg-id collides."""
+    if row.get("group") == "Review":
+        return False
+    identity = (row.get("country"), row.get("key"))
+    channel_id = (row.get("a", {}).get("tvg-id") or row.get("a", {}).get("channel-id") or "").strip().casefold()
+    if channel_id and channel_id in ambiguous_ids:
+        return False
+    if channel_id and channel_id in by_id:
+        previous = by_id[channel_id]
+        previous_identity = (previous.get("country"), previous.get("key"))
+        if previous_identity != identity:
+            ambiguous_ids.add(channel_id)
+            by_id.pop(channel_id, None)
+            for indexed_identity, indexed_row in list(by_name.items()):
+                indexed_id = (indexed_row.get("a", {}).get("tvg-id") or indexed_row.get("a", {}).get("channel-id") or "").strip().casefold()
+                if indexed_id == channel_id:
+                    by_name.pop(indexed_identity, None)
+            return False
+    by_name.setdefault(identity, row)
+    if channel_id:
+        by_id.setdefault(channel_id, row)
+    return True
+
+
 def build_primary_identity_indexes(primary):
-    """Index non-Review primaries; exclude every tvg-id reused by different identities."""
-    id_candidates = defaultdict(list)
+    """Index non-Review primaries; remove tvg-ids reused by different identities."""
+    by_name, by_id, ambiguous_ids = {}, {}, set()
     for row in primary:
-        if row.get("group") == "Review":
-            continue
-        channel_id = (row.get("a", {}).get("tvg-id") or row.get("a", {}).get("channel-id") or "").strip().casefold()
-        if channel_id:
-            id_candidates[channel_id].append(row)
-    ambiguous_ids = {
-        channel_id for channel_id, candidates in id_candidates.items()
-        if len({(row.get("country"), row.get("key")) for row in candidates}) > 1
-    }
-    by_name, by_id = {}, {}
-    for row in primary:
-        if row.get("group") == "Review":
-            continue
-        channel_id = (row.get("a", {}).get("tvg-id") or row.get("a", {}).get("channel-id") or "").strip().casefold()
-        if channel_id and channel_id in ambiguous_ids:
-            continue
-        identity = (row.get("country"), row.get("key"))
-        by_name.setdefault(identity, row)
-        if channel_id:
-            by_id.setdefault(channel_id, row)
+        register_primary_identity(row, by_name, by_id, ambiguous_ids)
     return by_name, by_id, ambiguous_ids
 
 
@@ -557,7 +563,7 @@ def main():
         id_match = primary_ids.get(channel_id) if channel_id else None
         if id_match and id_match.get("country") != row["country"]:
             id_match = None
-        match = identity_primary.get(ident) or id_match
+        match = None if channel_id in ambiguous_primary_ids else (identity_primary.get(ident) or id_match)
         if is_adult_channel(row["a"], row["name"], row["original_group"]):
             # Explicitly Adult-coded Backup rows belong in Adult even when a
             # matching Adult primary exists; keep both stream URLs but normalize
@@ -569,10 +575,7 @@ def main():
             row["was_backup"] = False
             row["promoted_orphan"] = True
             primary.append(row)
-            if not channel_id or channel_id not in ambiguous_primary_ids:
-                identity_primary.setdefault(ident, row)
-                if channel_id:
-                    primary_ids.setdefault(channel_id, row)
+            register_primary_identity(row, identity_primary, primary_ids, ambiguous_primary_ids)
             promoted_orphans += 1
             adult_orphans_restored += 1
             continue
@@ -619,10 +622,7 @@ def main():
         row["was_backup"] = False
         row["promoted_orphan"] = True
         primary.append(row)
-        if not channel_id or channel_id not in ambiguous_primary_ids:
-            identity_primary[ident] = row
-            if channel_id:
-                primary_ids.setdefault(channel_id, row)
+        register_primary_identity(row, identity_primary, primary_ids, ambiguous_primary_ids)
         promoted_orphans += 1
 
     backup_rows = remaining_backup_rows
