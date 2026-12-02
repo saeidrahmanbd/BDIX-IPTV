@@ -23,6 +23,7 @@ on:
     paths:
       - '.github/workflows/international-channel-discovery.yml'
       - 'scripts/discover_international_channels.py'
+      - 'scripts/reorganize_international_playlist.py'
       - 'scripts/stream_url_identity.py'
       - 'config/discovery-retired-endpoints.json'
       - 'tests/test_stream_url_identity.py'
@@ -94,7 +95,7 @@ jobs:
       - name: Test permanent International group order
         run: python -m unittest discover -s tests -p 'test_international_group_order.py'
       - name: Compile discovery and validation scripts
-        run: python -m py_compile scripts/country_verification.py scripts/discover_international_channels.py scripts/validate_international_playlist.py scripts/validate_discovery_run.py scripts/verify_international_protected.py scripts/international_group_order.py
+        run: python -m py_compile scripts/country_verification.py scripts/discover_international_channels.py scripts/reorganize_international_playlist.py scripts/validate_international_playlist.py scripts/validate_discovery_run.py scripts/verify_international_protected.py scripts/international_group_order.py
 
   discover:
     needs: [daily_guard, policy_tests]
