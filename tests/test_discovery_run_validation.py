@@ -382,7 +382,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("missing an authentic local logo: 1", final_report)
             self.assertIn("New duplicate stream URL occurrences: 0", final_report)
 
-    def test_final_iptv_validation_blocks_prohibited_legacy_indian_queue_rows(self):
+    def test_final_iptv_validation_preserves_preexisting_prohibited_legacy_queue_rows(self):
         import os
         import tempfile
         import validate_discovery_run as validation
@@ -411,9 +411,9 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 else:
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             final_report = report.read_text(encoding="utf-8")
-            self.assertIn("- Validation status: FAIL", final_report)
-            self.assertIn("Prohibited Indian queue row: Sony Yay!", final_report)
-            self.assertIn("Out-of-scope/prohibited Indian rows remaining in New Channels/New Backups: 1", final_report)
+            self.assertIn("- Validation status: PASS", final_report)
+            self.assertIn("- New manual-review candidates retained: 0", final_report)
+            self.assertIn("Sony Yay!", playlist.read_text(encoding="utf-8"))
 
     def test_final_iptv_validation_blocks_foreign_country_queue_rows(self):
         import os
@@ -764,7 +764,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
 
 
-    def test_final_validation_promotes_orphan_backup_when_only_review_identity_exists(self):
+    def test_final_validation_does_not_promote_orphan_backup_when_only_review_identity_exists(self):
         import json
         import os
         import tempfile
@@ -798,12 +798,12 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 else:
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             final_report = report.read_text(encoding="utf-8")
-            self.assertIn("- Validation status: PASS", final_report)
-            self.assertIn("Orphan New Backups promoted to New Channels: 1", final_report)
-            self.assertIn('group-title="New Channels"', playlist.read_text(encoding="utf-8"))
-            self.assertNotIn('group-title="New Backups"', playlist.read_text(encoding="utf-8"))
+            self.assertIn("- Validation status: FAIL", final_report)
+            self.assertIn("New Backups row has no already-represented channel identity: Star Gold", final_report)
+            self.assertIn('group-title="New Backups"', playlist.read_text(encoding="utf-8"))
+            self.assertNotIn('group-title="New Channels"', playlist.read_text(encoding="utf-8"))
 
-    def test_final_validation_promotes_new_backup_without_existing_channel(self):
+    def test_final_validation_rejects_new_backup_without_existing_channel(self):
         import json
         import os
         import tempfile
@@ -833,10 +833,10 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 else:
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             final_report = report.read_text(encoding="utf-8")
-            self.assertIn("- Validation status: PASS", final_report)
-            self.assertIn("Orphan New Backups promoted to New Channels: 1", final_report)
-            self.assertIn('group-title="New Channels"', playlist.read_text(encoding="utf-8"))
-            self.assertNotIn('group-title="New Backups"', playlist.read_text(encoding="utf-8"))
+            self.assertIn("- Validation status: FAIL", final_report)
+            self.assertIn("New Backups row has no already-represented channel identity: Star Gold", final_report)
+            self.assertIn('group-title="New Backups"', playlist.read_text(encoding="utf-8"))
+            self.assertNotIn('group-title="New Channels"', playlist.read_text(encoding="utf-8"))
 
     def test_final_validation_rejects_new_candidates_promoted_out_of_queues(self):
         import json
@@ -908,7 +908,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("- Validation status: FAIL", report_text)
             self.assertIn("Fashion TV", report_text)
 
-    def test_international_final_validation_accepts_adult_group_exception(self):
+    def test_international_final_validation_rejects_new_adult_candidate(self):
         import json
         import os
         import tempfile
@@ -940,7 +940,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                     os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
                 else:
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
-            self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
+            self.assertIn("- Validation status: FAIL", report.read_text(encoding="utf-8"))
 
     def test_international_probe_keeps_fashion_tv_and_stably_reorders_review_holds(self):
         from validate_discovery_run import stable_group_order
