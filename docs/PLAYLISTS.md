@@ -90,9 +90,15 @@ The repository does not host TV channels or video content. Users are responsible
 
 ## New-channel discovery eligibility — owner clarification, 1 December 2026
 
-These rules apply to newly discovered candidates and their manual-review queues. They do not authorize broad deletion or reclassification of existing curated playlist entries.
+These rules apply to newly discovered candidates. Their destination differs by playlist; they do not authorize broad deletion or reclassification of existing curated entries.
 
 - **IPTV-Playlist.m3u:** Bangladesh live TV channels of any genre are eligible. Indian and Pakistani candidates are eligible only when dedicated to Music, Movies or Entertainment. Reject Indian/Pakistani News, Sports, Kids, Religious, Education/Knowledge, Business/Finance, Farming/Agriculture, Documentary/Wildlife, lifestyle and other genres. Require verified country and positive genre evidence.
 - **International-Playlist.m3u:** only dedicated Movies and Music channels from any country are eligible, including Bangladesh, India and Pakistan. Reject Entertainment, News, Sports, Kids, Religious, Education/Knowledge, Business/Finance, Farming/Agriculture, Documentary/Wildlife, Fashion TV, Adult and all other non-Movie/non-Music genres. Require verified country and positive genre evidence.
-- Unknown or conflicting country/genre candidates must not enter automatic discovery queues. New channel identities go to New Channels; verified alternate streams go to New Backups. Neither queue is auto-promoted.
+- **IPTV-Playlist.m3u:** keep first-time channel identities in `New Channels` and verified alternate streams in `New Backups` for the owner’s manual review. Neither queue is auto-promoted.
+- **International-Playlist.m3u:** do not create discovery queues. Add first-time eligible identities directly to their permanent country/category groups and represented-identity alternates directly to `Backup`. Unknown, conflicting or ineligible candidates remain in `Review`.
 - These discovery policies are independent of each playlist's permanent group-order contract. Preserve all existing playlist rows and their order during discovery.
+
+
+## Owner clarification — separate discovery destinations (2 December 2026)
+
+The queue policy is playlist-specific. The Master Playlist retains `New Channels` and `New Backups` for manual owner review. The automation-controlled International Playlist uses permanent country/category groups for new primary channels and `Backup` for verified alternates; it must not create either discovery queue. The two playlist registries and discovery policies must never be interchanged.
