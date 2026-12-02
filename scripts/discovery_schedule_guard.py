@@ -44,7 +44,7 @@ REQUIRED_JOB_BY_WORKFLOW = {
 }
 REQUIRED_STEP_BY_WORKFLOW = {
     "iptv-maintenance.yml": "Run maintenance",
-    "new-channel-discovery.yml": "Discover Bangladesh and India candidates into manual-review queues",
+    "new-channel-discovery.yml": "Discover Bangladesh, India and Pakistan candidates into manual-review queues",
     "international-channel-discovery.yml": "Discover only Movies/Music channels and eligible backup streams",
     "playlist-logo-localization.yml": "Localize and commit logos",
     "international-stream-health.yml": "Probe all International streams and apply three-day policy",
@@ -728,16 +728,17 @@ MAX_WATCHDOG_DISPATCHES_PER_DAY = 2
 def watchdog_dispatch_count(
     runs: list[dict[str, Any]], current_revision: str | None = None
 ) -> int:
-    """Count every automatic watchdog dispatch for this workflow/date.
+    """Count every workflow_dispatch for this workflow and Bangladesh date.
 
-    A revision change must not reset the daily circuit breaker: repeated
-    report/playlist commits can otherwise mint unlimited retries after each
-    failed dispatch. User-initiated workflow_dispatch runs are not counted.
+    GitHub records the credential owner as the actor for API-created dispatches;
+    it does not reliably identify the watchdog as github-actions[bot]. Filtering
+    by actor therefore disables the circuit breaker and permits dispatch storms.
+    Count all dispatch events conservatively. Explicit reruns remain available
+    through run_attempt > 1 and do not create a new workflow_dispatch event.
     """
     return sum(
         1 for run in runs
         if str(run.get("event") or "").casefold() == "workflow_dispatch"
-        and str((run.get("actor") or {}).get("login") or "").casefold() == "github-actions[bot]"
     )
 
 
