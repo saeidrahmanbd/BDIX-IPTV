@@ -338,6 +338,32 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertFalse(guard.should_current_run_execute(runs, 20, self.today))
         self.assertFalse(guard.should_current_run_execute(runs, 22, self.today))
 
+    def test_pull_request_validation_run_does_not_reserve_production_slot(self):
+        pr_run = {
+            "id": 29,
+            "event": "pull_request",
+            "status": "in_progress",
+            "conclusion": None,
+            "created_at": "2026-11-07T01:00:00Z",
+        }
+        production_run = {
+            "id": 30,
+            "event": "workflow_dispatch",
+            "status": "in_progress",
+            "conclusion": None,
+            "created_at": "2026-11-07T01:10:00Z",
+        }
+        self.assertFalse(guard.is_production_run(pr_run))
+        self.assertFalse(guard.run_blocks_retry(pr_run))
+        self.assertTrue(guard.run_blocks_retry(production_run))
+        runs = [pr_run, production_run, {
+            "id": 31, "event": "workflow_dispatch", "status": "in_progress",
+            "created_at": "2026-11-07T01:20:00Z",
+        }]
+        self.assertTrue(guard.should_current_run_execute(
+            runs, 31, self.today, event="workflow_dispatch"
+        ))
+
     def test_queued_run_does_not_reserve_daily_discovery_slot(self):
         runs = [
             {
