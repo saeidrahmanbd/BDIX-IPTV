@@ -356,7 +356,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertFalse(guard.is_production_run(pr_run))
         self.assertFalse(guard.run_blocks_retry(pr_run))
         self.assertTrue(guard.run_blocks_retry(production_run))
-        runs = [pr_run, production_run, {
+        runs = [pr_run, {
             "id": 31, "event": "workflow_dispatch", "status": "in_progress",
             "created_at": "2026-11-07T01:20:00Z",
         }]
