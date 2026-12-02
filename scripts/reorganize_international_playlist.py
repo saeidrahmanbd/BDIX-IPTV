@@ -251,8 +251,25 @@ def classify(a, name, group, country, promote_backup=False):
     key = channel_key(name)
     joined = f"{name} {a.get('tvg-id', '')} {a.get('channel-id', '')}"
 
-    # International is worldwide Movies/Music only. Reject explicit religious
-    # identities before provider metadata can mislabel them as Music.
+    # Owner-controlled holding groups and already-curated primary categories
+    # must be checked before genre inference. Otherwise a religious/sports/news
+    # name can silently pull a row out of Not Playing, Backup, or a curated
+    # country/genre group during a routine reorganization.
+    if group_key == "not playing":
+        return "Not Playing", infer_kind(name, group, a), None
+    if group_key in BACKUP_GROUPS and not promote_backup:
+        return "Backup", infer_kind(name, group, a), None
+
+    # Adult is handled below as a protected category. Travelxp is the sole
+    # explicitly approved legacy-group exception and is handled before the
+    # general curated-group preservation rule.
+    if group in CURATED_PRIMARY_GROUPS and not (
+        country == "IN" and key in {"travelxp", "travelxphd", "travelxpenglish", "travelxpbangla"}
+    ):
+        return group, infer_kind(name, group, a), None
+
+    # International is worldwide Movies/Music only for new discovery and
+    # uncurated candidates. Religious identities must never be mislabelled Music.
     if (key in NON_ISLAMIC_RELIGIOUS_EXACT
             or NON_ISLAM_RE.search(joined) or ISLAM_RE.search(joined)
             or discovery.RELIGIOUS_RE.search(joined)
