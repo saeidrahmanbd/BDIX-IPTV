@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-02T16:17:06+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-02T16:36:51+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12096
 - Existing playlist records: 4029
@@ -99,16 +99,16 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 
 ## Stream verification
 
-- Run timestamp: 2026-12-02T16:17:17+06:00
+- Run timestamp: 2026-12-02T16:37:02+06:00
 - Mode: international
 - New discovery entries probed: 54
 - Verified live media responses: 16
 - Verified new primary channels added to permanent groups: 13
 - Verified alternate streams retained in Backup: 3
 - Inconclusive candidates retained for manual review: 0
-- Inconclusive new International candidates moved to Review: 11
+- Inconclusive new International candidates moved to Review: 10
 - Unverified backup streams moved to Review: 0
-- Definitively dead new candidates removed: 26
+- Definitively dead new candidates removed: 27
 - Duplicate newly discovered stream entries removed: 0
 - Existing country groups changed by discovery: 0
 - Logo references localized to authentic repository assets: 0
@@ -119,7 +119,7 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 - Moved unverified new International candidate MusicTop (1080p) from Argentina to Review — probe was inconclusive (HTTP 403; access/availability could not be confirmed).
 - Removed newly discovered ATN Music (360p) from Bangladesh — HTTP 404.
 - Kept La Granja TV (1080p) in Chile without tvg-logo — no authentic local repository asset was available.
-- Moved unverified new International candidate La Hermandad Salsera (1080p) [Not 24/7] from Colombia to Review — probe was inconclusive (HTTP 403; access/availability could not be confirmed).
+- Removed newly discovered La Hermandad Salsera (1080p) [Not 24/7] from Colombia — HTTP 404.
 - Moved unverified new International candidate Ondambiental TV (360p) from Colombia to Review — probe was inconclusive (HTTP 403; access/availability could not be confirmed).
 - Removed newly discovered La Voz del Tropico (480p) [Geo-blocked] from Dominican Republic — HTTP 404.
 - Removed newly discovered MCM Pop from France — HTTP 404.
@@ -168,9 +168,9 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 
 ## Final validation
 
-- Run timestamp: 2026-12-02T16:17:18+06:00
+- Run timestamp: 2026-12-02T16:37:03+06:00
 - Validation status: FAIL
-- M3U entries parsed: 4057
+- M3U entries parsed: 4056
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
@@ -182,8 +182,36 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 ### Blockers
 - protected stream guard result: skipped
 - official validator result: failure
+- International group is not sorted A-Z: Bangladesh
+- International group is not sorted A-Z: China
+- International group is not sorted A-Z: Czech Republic
+- International group is not sorted A-Z: Czech Republic
+- International group is not sorted A-Z: Hungary
+- International group is not sorted A-Z: Romania
+- International group is not sorted A-Z: Russia
+- International group is not sorted A-Z: United Kingdom
 - International group is not sorted A-Z: Review
 - International group is not sorted A-Z: Review
 - International group is not sorted A-Z: Review
 - International group is not sorted A-Z: Review
 - International group is not sorted A-Z: Review
+- International group is not sorted A-Z: Review
+- International group is not sorted A-Z: Review
+- International group is not sorted A-Z: Review
+- International group is not sorted A-Z: Review
+- International group is not sorted A-Z: Review
+- International group is not sorted A-Z: Review
+- International group is not sorted A-Z: Review
+- International group is not sorted A-Z: Review
+- International group is not sorted A-Z: Review
+- International group is not sorted A-Z: Review
+- International group is not sorted A-Z: Review
+- International group is not sorted A-Z: Review
+- International group is not sorted A-Z: Backup
+- International group is not sorted A-Z: Backup
+- International group is not sorted A-Z: Backup
+- International group is not sorted A-Z: Backup
+- International group is not sorted A-Z: Backup
+- International group is not sorted A-Z: Backup
+- International group is not sorted A-Z: Backup
+- International group is not sorted A-Z: Backup
