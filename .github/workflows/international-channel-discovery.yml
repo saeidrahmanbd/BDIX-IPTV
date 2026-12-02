@@ -217,3 +217,4 @@ jobs:
           path: reports/international-channel-discovery.md
           if-no-files-found: warn
           retention-days: 14
+# Recovery verification trigger: [manual-international-discovery] 2026-12-02

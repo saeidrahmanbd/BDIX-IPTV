@@ -224,3 +224,4 @@ jobs:
           path: reports/international-stream-health.md
           if-no-files-found: warn
           retention-days: 30
+# Recovery verification trigger: [manual-international-health] 2026-12-02

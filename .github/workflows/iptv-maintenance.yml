@@ -435,3 +435,4 @@ jobs:
             reports/pre-publish-gate.md
           if-no-files-found: warn
           retention-days: 14
+# Recovery verification trigger: 2026-12-02

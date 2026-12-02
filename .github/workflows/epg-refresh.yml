@@ -320,3 +320,4 @@ jobs:
           path: reports/epg-publish-freshness.md
           if-no-files-found: warn
           retention-days: 7
+# Recovery verification trigger: [manual-epg-refresh] 2026-12-02
