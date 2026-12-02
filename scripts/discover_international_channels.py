@@ -17,6 +17,7 @@ from stream_url_identity import stream_url_key, stream_endpoint_family_key
 from logo_asset_naming import is_blocked_logo_basename
 from country_verification import ISO_CODES as ALL_ISO_CODES
 import international_group_order as group_order_policy
+import discover_bd_in_new_queues as bd_discovery
 PLAYLIST=Path("International-Playlist.m3u"); REPORT=Path("reports/international-channel-discovery.md"); LOGOS=Path("logos"); RETIRED_ENDPOINTS_FILE=Path("config/discovery-retired-endpoints.json")
 BD_TZ=ZoneInfo("Asia/Dhaka")
 SOURCE_URL="https://iptv-org.github.io/iptv/index.category.m3u"; RAW_BASE="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
