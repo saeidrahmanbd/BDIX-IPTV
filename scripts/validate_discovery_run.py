@@ -67,8 +67,16 @@ def parse_playlist(text):
     return lines, entries, malformed
 
 
-def baseline_entries_preserved(before_entries, current_entries):
-    """Require every pre-run EXTINF/URL block to survive unchanged and in order."""
+def baseline_entries_preserved(before_entries, current_entries, mode="iptv"):
+    """Protect every pre-run entry; International may reorder/reclassify groups only."""
+    if mode == "international":
+        def signature(entry):
+            block = list(entry.get("block", (entry["extinf"], entry["url"])))
+            block[0] = re.sub(r'\\s+group-title="[^"]*"', "", block[0], count=1)
+            return tuple(block)
+        expected = Counter(signature(entry) for entry in before_entries)
+        current = Counter(signature(entry) for entry in current_entries)
+        return all(current[key] >= count for key, count in expected.items())
     expected = [entry.get("block", (entry["extinf"], entry["url"])) for entry in before_entries]
     current = iter(entry.get("block", (entry["extinf"], entry["url"])) for entry in current_entries)
     return all(any(candidate == original for candidate in current) for original in expected)
@@ -305,7 +313,7 @@ def probe_mode(playlist, report, baseline, mode):
     before = bp.read_text(encoding="utf-8-sig")
     lines, entries, malformed = parse_playlist(text)
     _, before_entries, before_malformed = parse_playlist(before)
-    if not baseline_entries_preserved(before_entries, entries):
+    if not baseline_entries_preserved(before_entries, entries, mode):
         append_section(report, "Stream verification", "- Run timestamp: " + now() + "\n- BLOCKER: a pre-existing EXTINF/URL block was modified, removed, regrouped, renumbered, or reordered. Publication is forbidden.")
         raise SystemExit(1)
     # Pre-existing malformed rows are historical playlist defects, not discovery
@@ -398,24 +406,16 @@ def probe_mode(playlist, report, baseline, mode):
             verified_starts.add(e["start"])
         else:
             inconclusive_starts.add(e["start"])
-            if e["group"].casefold() in {"new backup", "new backups", "adult"}:
-            # Unverified alternates and Adult discovery candidates are held for review.
-
+            if mode == "international":
                 current = update_lines.get(e["start"], e["extinf"])
                 current = discovery.set_attr(current, "group-title", "Review")
-                hold_reason = "unverified-backup-stream" if e["group"].casefold() in {"new backup", "new backups"} else "unverified-special-primary"
+                hold_reason = "unverified-backup-stream" if e["group"].casefold() in {"backup", "new backup", "new backups"} else "inconclusive-discovery-probe"
                 current = discovery.set_attr(current, "x-discovery-hold-reason", hold_reason)
                 update_lines[e["start"]] = current
-                if hold_reason == "unverified-backup-stream":
-                    counts["unverified backup streams moved to Review"] += 1
-                    details.append(
-                        f"- Moved unverified alternate stream {e['name']} from {e['group']} to Review — probe was inconclusive ({reason})."
-                    )
-                else:
-                    counts["unverified Adult primary streams moved to Review"] += 1
-                    details.append(
-                        f"- Moved unverified {e['group']} candidate {e['name']} to Review — probe was inconclusive ({reason})."
-                    )
+                counts["inconclusive streams quarantined in Review"] += 1
+                details.append(
+                    f"- Quarantined inconclusive new {e['group']} entry {e['name']} in Review ({reason})."
+                )
             else:
                 counts["inconclusive streams retained for manual review"] += 1
                 details.append(
@@ -453,6 +453,10 @@ def probe_mode(playlist, report, baseline, mode):
         remove_indices.update(range(e["start"], e["end"] + 1))
     new_lines = [update_lines.get(i, line) for i, line in enumerate(lines) if i not in remove_indices]
     p.write_text("\n".join(new_lines).rstrip() + "\n", encoding="utf-8")
+    if mode == "international":
+        # A candidate can move to Review during probing; rebuild permanent group
+        # blocks before any validator or publisher sees the playlist.
+        consolidate_international_country_groups(playlist)
     report_body = [
         f"- Run timestamp: {now()}",
         f"- Mode: {mode}",
