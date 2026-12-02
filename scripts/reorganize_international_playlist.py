@@ -657,8 +657,10 @@ def main():
             return
         target = group
         ident = (row["country"], row["key"])
-        if group == "Adult":
-            target = "Adult"
+        if group in {"Adult", "Review"}:
+            # Quarantined rows never become Backup merely because two uncertain
+            # candidates share a name or tvg-id; Backup requires a real primary.
+            target = group
         elif not as_backup:
             if ident in seen_channels:
                 target = "Backup"
