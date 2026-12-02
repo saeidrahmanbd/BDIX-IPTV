@@ -1027,7 +1027,7 @@ def validate_published_recovery_report(playlist_text, report_text, history):
     return len(rows)
 
 
-def build_report(events, history, check_date, generated, total):
+def build_report(events, history, check_date, generated, total, playlist_sha256=None):
     ok = sum(e["state"] == "ok" for e in events)
     failures = [e for e in events if e["state"] == "fail"]
     uncertain = [e for e in events if e["state"] == "inconclusive"]
@@ -1047,6 +1047,7 @@ def build_report(events, history, check_date, generated, total):
         "# International Stream Health", "",
         f"- Generated: **{generated}**",
         f"- Bangladesh check date: **{check_date}**",
+        *([f"- International-Playlist.m3u SHA-256: **{playlist_sha256}**"] if playlist_sha256 else []),
         f"- Playlist rows checked: **{total}**",
         f"- Reachable media streams: **{ok}**",
         f"- Definitive failures today: **{len(failures)}**",
@@ -1115,7 +1116,8 @@ def main():
     validate_probe_batch(results)
     generated = datetime.now(timezone.utc).isoformat(timespec="seconds")
     updated, history, events = apply_results(text, results, load_history(), check_date)
-    report = build_report(events, history, check_date, generated, len(blocks))
+    final_playlist_sha256 = hashlib.sha256(updated.encode("utf-8")).hexdigest()
+    report = build_report(events, history, check_date, generated, len(blocks), final_playlist_sha256)
     accounting = validate_recovery_accounting(text, updated, events, report)
     # Publish only after playlist/report/event reconciliation succeeds.
     PLAYLIST.write_text(updated, encoding="utf-8")
