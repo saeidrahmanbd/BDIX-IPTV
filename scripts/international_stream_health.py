@@ -448,11 +448,11 @@ def _review_recovery_target(info: str, original_group: str,
         if country == "PK":
             target = "Pakistani" if len(country_ids.get(country, set())) + 1 >= 5 else "International"
         elif country not in {"BD", "IN"}:
-            target = (international_policy.country_group(country)
+            target = (international_policy.discovery.country_group(country)
                       if len(country_ids.get(country, set())) + 1 >= 5
                       else "International")
         name_key = international_policy.channel_key(name_of(info))
-        if country not in {"BD", "IN", "ZZ"} and target in {"International", "Pakistani", international_policy.country_group(country)}:
+        if country not in {"BD", "IN", "ZZ"} and target in {"International", "Pakistani", international_policy.discovery.country_group(country)}:
             country_ids[country].add(name_key)
         return target
 
@@ -479,7 +479,7 @@ def _review_recovery_target(info: str, original_group: str,
             if country == "PK":
                 target = "Pakistani" if len(country_ids.get(country, set())) + 1 >= 5 else "International"
             elif country not in {"BD", "IN", "ZZ"}:
-                target = (international_policy.country_group(country)
+                target = (international_policy.discovery.country_group(country)
                           if len(country_ids.get(country, set())) + 1 >= 5
                           else "International")
         # The stream checker has independently verified that this endpoint works.
