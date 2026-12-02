@@ -1,17 +1,17 @@
 # International Stream Health
 
-- Generated: **2026-12-02T14:56:26+00:00**
+- Generated: **2026-12-02T15:03:42+00:00**
 - Bangladesh check date: **2026-12-02**
-- International-Playlist.m3u SHA-256: **51afacfa118ffeba1f3326043f886abced7b2ae67788d74f3fd306cf47ef2059**
+- International-Playlist.m3u SHA-256: **ef9c334a5cd205868cbe8917604824980526783e83df980d4638ba9fd12b31fb**
 - Playlist rows checked: **4080**
-- Reachable media streams: **3040**
-- Definitive failures today: **56**
-- Inconclusive checks: **984**
-- Newly moved to Review: **3**
+- Reachable media streams: **3025**
+- Definitive failures today: **54**
+- Inconclusive checks: **1001**
+- Newly moved to Review: **0**
 - Moved to Review after three consecutive inconclusive days: **0**
-- Restored from Review to primary/Backup: **599**
+- Restored from Review to primary/Backup: **22**
 - Removed after three consecutive failed days: **0**
-- Automatically flagged rows still under Review: **563**
+- Automatically flagged rows still under Review: **560**
 
 ## Rules
 
@@ -26,9 +26,7 @@
 
 ## Newly marked Review
 
-- **LRT Klasika (1080p)** — prior group: International — HTTP 404
-- **LRT Opus (1080p)** — prior group: International — HTTP 404
-- **Mohammed Abdo (1080p)** — prior group: Saudi Arabia — HTTP 404
+None.
 
 ## Failed streams still under Review
 
@@ -37,12 +35,12 @@
 - **Jonack** — 0/3 consecutive days — HTTP 404
 - **Kappa TV (Music)** — 0/3 consecutive days — HTTP 404
 - **Tunes 6** — 0/3 consecutive days — HTTP 404
-- **LRT Klasika (1080p)** — 1/3 consecutive days — HTTP 404
-- **LRT Opus (1080p)** — 1/3 consecutive days — HTTP 404
 - **Play TV (Cameroon)** — 0/3 consecutive days — HTTP 404
-- **Mohammed Abdo (1080p)** — 1/3 consecutive days — HTTP 404
 - **XPTV1** — 0/3 consecutive days — HTTP 404
+- **FMH Movies** — 0/3 consecutive days — HTTP 404
 - **Hallmark Mystery [ ]** — 0/3 consecutive days — HTTP 404
+- **HTVC Movies** — 0/3 consecutive days — HTTP 404
+- **Vinh Long TV 3** — 0/3 consecutive days — HTTP 404
 - **1HD Music Television** — 2/3 consecutive days — HTTP 404
 - **8XM** — 1/3 consecutive days — HTTP 404
 - **Abdulmajeed Abdullah** — 2/3 consecutive days — HTTP 404
@@ -50,29 +48,27 @@
 - **BRIDGE Hits** — 1/3 consecutive days — HTTP 404
 - **Dazn Ringside** — 0/3 consecutive days — HTTP 404
 - **Evrokino** — 2/3 consecutive days — HTTP 404
+- **Formula 1 AntenaPlay** — 0/3 consecutive days — HTTP 404
 - **Formula 2 AntenaPlay** — 0/3 consecutive days — HTTP 404
 - **Illusion+** — 2/3 consecutive days — HTTP 404
 - **Love Nature** — 1/3 consecutive days — HTTP 404
-- **Oli TV (India)** — 0/3 consecutive days — HTTP 404
-- **Reino Infantil** — 0/3 consecutive days — HTTP 404
+- **Mohammed Abdo** — 1/3 consecutive days — HTTP 404
 - **START Air** — 2/3 consecutive days — HTTP 404
-- **Taaza TV** — 0/3 consecutive days — HTTP 404
 - **Total Crime** — 1/3 consecutive days — HTTP 404
 - **X Level Media** — 2/3 consecutive days — HTTP 404
 - **Zee Cinema APAC** — 2/3 consecutive days — HTTP 404
 - **Zee Telugu** — 2/3 consecutive days — HTTP 404
 - **All Time Movies** — 0/3 consecutive days — HTTP 404
-- **DD Bangla** — 0/3 consecutive days — HTTP 404
 - **DD Kashir** — 1/3 consecutive days — HTTP 404
 - **DD Rajasthan** — 2/3 consecutive days — HTTP 404
 - **DD Yadagiri** — 1/3 consecutive days — HTTP 404
 - **De Pelicula Latin America** — 1/3 consecutive days — HTTP 404
-- **Formula 1 AntenaPlay** — 0/3 consecutive days — HTTP 404
 - **Kino TV** — 2/3 consecutive days — HTTP 404
 - **Only Music** — 2/3 consecutive days — HTTP 404
 - **Real Madrid TV** — 0/3 consecutive days — HTTP 404
 - **Win+ Sport** — 1/3 consecutive days — HTTP 404
 - **Zee TV** — 1/3 consecutive days — HTTP 404
+- **BBC Big Ass** — 0/3 consecutive days — HTTP 404
 - **Day With A Pornstar** — 0/3 consecutive days — HTTP 404
 - **Ero Xxx** — 0/3 consecutive days — HTTP 404
 - **Hustler** — 0/3 consecutive days — HTTP 404
@@ -82,8 +78,8 @@
 - **Mctv Rough** — 0/3 consecutive days — HTTP 404
 - **Pink Erotic 2** — 0/3 consecutive days — HTTP 404
 - **Pink Erotic 5** — 0/3 consecutive days — HTTP 404
+- **PORNBOX: HORNY HOSTEL** — 0/3 consecutive days — HTTP 404
 - **PORNBOX: MASSAGE ROOMS** — 0/3 consecutive days — HTTP 404
-- **PORNBOX: SLIM** — 0/3 consecutive days — HTTP 404
 - **Russian Night** — 0/3 consecutive days — HTTP 404
 - **Super One** — 0/3 consecutive days — HTTP 404
 - **Vivid Red** — 0/3 consecutive days — HTTP 404
@@ -91,605 +87,28 @@
 
 ## Recovered streams
 
-- **2TV Sport** — restored to **Sports**
-- **4K Travel** — restored to **Documentary & Wildlife**
-- **30A Golf Kingdom** — restored to **Sports**
-- **247 Box TV** — restored to **Iran**
-- **A Spor** — restored to **Sports**
-- **ABN Bible Movies Channel** — restored to **United States**
-- **ACC Digital Network** — restored to **Sports**
-- **Ace TV** — restored to **United States**
-- **ACE TV Sports** — restored to **Sports**
-- **ACI Sport TV** — restored to **Sports**
-- **ADN TV+** — restored to **Kids**
-- **Adventure Earth** — restored to **Documentary & Wildlife**
-- **AfroLandTV** — restored to **United States**
-- **Ahlulbayt TV** — restored to **United Kingdom**
-- **Al Istiqama** — restored to **Religious**
-- **Al Sunnah Al Nabawiyah** — restored to **Religious**
-- **Al-Mahdi TV** — restored to **United States**
-- **Al-Zahra TV Turkic** — restored to **Religious**
-- **Alb UK TV** — restored to **United Kingdom**
-- **Alone** — restored to **Documentary & Wildlife**
-- **AMC TV** — restored to **Türkiye**
-- **America's Got Talent** — restored to **United States**
-- **American Idol** — restored to **United Kingdom**
-- **American Ninja Warrior** — restored to **Sports**
-- **AMG TV** — restored to **United States**
-- **Amou Yazid TV** — restored to **Kids**
-- **Animal Planet (Czech Republic)** — restored to **Documentary & Wildlife**
-- **Animal Planet (Hungary)** — restored to **Documentary & Wildlife**
-- **AntenaPlay Events** — restored to **Romania**
-- **Apna Punjab TV** — restored to **Indian Entertainment**
-- **Aqlvoy** — restored to **Kids**
-- **Are We There Yet?** — restored to **United States**
-- **Arena4** — restored to **Sports**
-- **Arryadia** — restored to **Sports**
-- **Arsenal** — restored to **Documentary & Wildlife**
-- **Asharq Discovery** — restored to **Documentary & Wildlife**
-- **Asharq Documentary** — restored to **Documentary & Wildlife**
-- **Astrahan.Ru Sport** — restored to **Sports**
-- **Astrakhan RU Sport** — restored to **Russia**
-- **Atfal & Mawaheb TV** — restored to **Kids**
-- **ATG Live** — restored to **Sports**
-- **Atlas** — restored to **Documentary & Wildlife**
-- **ATV USA** — restored to **Bangladesh**
-- **Autentic History** — restored to **Documentary & Wildlife**
-- **Ava Series** — restored to **Iran**
-- **Ax Men** — restored to **Documentary & Wildlife**
-- **AXN (Brazil)** — restored to **Brazil**
-- **AXN Black (United States)** — restored to **United States**
-- **AXN Black (United States) Czech Republic** — restored to **Czech Republic**
-- **AXN Black (United States) Hungary** — restored to **Hungary**
-- **AXN Black (United States) Poland** — restored to **Poland**
-- **AXN CEE** — restored to **Hungary**
-- **AXN CEE Czech Republic** — restored to **Czech Republic**
-- **AXN Crime** — restored to **United States**
-- **AXN Latin America** — restored to **United States**
-- **AXN Poland** — restored to **Poland**
-- **AXN White (Poland)** — restored to **Poland**
-- **AYM Sports** — restored to **Mexico**
-- **Baby Shark TV** — restored to **Kids**
-- **Baby Time** — restored to **Kids**
-- **BabyFirst** — restored to **Kids**
-- **Bahrain Sports 1** — restored to **Sports**
-- **Bahrain Sports 2** — restored to **Sports**
-- **Bang Bang TV** — restored to **Kids**
-- **Bangla Plus** — restored to **Indian Bangla**
-- **BBC Earth Czechia** — restored to **Documentary & Wildlife**
-- **BBC Earth Hungary** — restored to **Documentary & Wildlife**
-- **BBC Series** — restored to **United Kingdom**
-- **BBC Top Gear** — restored to **United Kingdom**
-- **Bein ESP** — restored to **United States**
-- **beIN Sports XTRA en Espanol** — restored to **Sports**
-- **BeJoy.kids** — restored to **Kids**
-- **BEK Sports West** — restored to **Sports**
-- **Bicolor+ Premium** — restored to **Peru**
-- **Big 12 Studios** — restored to **United States**
-- **Binge** — restored to **United States**
-- **Boing (Italy)** — restored to **Kids**
-- **Bolajon** — restored to **Kids**
-- **Bon Voyage** — restored to **Documentary & Wildlife**
-- **Boomerang** — restored to **Kids**
-- **Brat TV** — restored to **United States**
-- **Bravo** — restored to **United States**
-- **BritBox Mysteries** — restored to **Documentary & Wildlife**
-- **BUZZR** — restored to **United States**
-- **C Malayalam TV** — restored to **Indian Entertainment**
-- **Caillou** — restored to **Kids**
-- **Camp Spoopy** — restored to **Kids**
-- **Canada One** — restored to **Canada**
-- **Canal 33 Madrid** — restored to **Spain**
-- **Canal Cine Dios** — restored to **Colombia**
-- **Carousel +4** — restored to **Kids**
-- **Cartoon Network CEE Czech Republic** — restored to **Kids**
-- **Cartoon Network CEE Poland** — restored to **Kids**
-- **Cartoon Network CEE Ukraine** — restored to **Kids**
-- **Cartoon Network Latin America South Atlantic** — restored to **Kids**
-- **Cartoonito** — restored to **Kids**
-- **Cartoonito CEE Czechia** — restored to **Kids**
-- **Cartoonito CEE Poland** — restored to **Kids**
-- **Cartoonito Latin America** — restored to **Kids**
-- **CBeebies (Poland)** — restored to **Kids**
-- **CCTV-14** — restored to **Kids**
-- **CCTV-Billiards** — restored to **Sports**
-- **CCTV-Golf & Tennis** — restored to **Sports**
-- **CCTV-Storm Football** — restored to **Sports**
-- **CGTN Documentary** — restored to **Documentary & Wildlife**
-- **Channel Europe** — restored to **United Kingdom**
-- **Channel Fight** — restored to **Sports**
-- **Channel S UK** — restored to **Bangladesh**
-- **Chikitoonz** — restored to **Kids**
-- **China Travel** — restored to **Documentary & Wildlife**
-- **Choppertown** — restored to **Documentary & Wildlife**
-- **Chrono** — restored to **Sports**
-- **Cine Canal** — restored to **Argentina**
-- **City Vision Kannur** — restored to **Indian Entertainment**
-- **Clan** — restored to **Kids**
-- **Claro Sports** — restored to **Sports**
-- **Claro Sports 1** — restored to **Mexico**
-- **ClickTV Chile** — restored to **Documentary & Wildlife**
-- **Comedy Central** — restored to **United States**
-- **Comedy TV** — restored to **United States**
-- **Community TV** — restored to **Bangladesh**
-- **Cool TV** — restored to **North Macedonia**
-- **Cornhole TV** — restored to **United States**
-- **Court TV** — restored to **Documentary & Wildlife**
-- **Cowboy Channel** — restored to **United States**
-- **Crime & Justice** — restored to **Documentary & Wildlife**
-- **Crime Scene TV** — restored to **Documentary & Wildlife**
-- **CRTV (Chile)** — restored to **Sports**
-- **CT2** — restored to **Documentary & Wildlife**
-- **CT Decko** — restored to **Kids**
-- **CT Sport** — restored to **Sports**
-- **Dateline 24/7** — restored to **Documentary & Wildlife**
-- **Deadly Women** — restored to **Documentary & Wildlife**
-- **Deadly Women** — restored to **United States**
-- **Deshe Bideshe** — restored to **Canada**
-- **Deshi TV** — restored to **Bangladesh**
-- **Detskiy** — restored to **Kids**
-- **Digi Sport 1** — restored to **Romania**
-- **Digi Sport 2** — restored to **Romania**
-- **DIRECTV Sports** — restored to **Sports**
-- **Discovering China** — restored to **Documentary & Wildlife**
-- **Discovery Channel (Czech Republic)** — restored to **Documentary & Wildlife**
-- **Discovery Channel (Hungary)** — restored to **Documentary & Wildlife**
-- **Discovery Channel (Italy)** — restored to **Documentary & Wildlife**
-- **Discovery Channel (United States)** — restored to **Documentary & Wildlife**
-- **Discovery Channel Latin America** — restored to **Documentary & Wildlife**
-- **Discovery Kids Latin America** — restored to **Kids**
-- **Discovery Kids Latin America Chile** — restored to **Kids**
-- **Discovery Kids Latin America Colombia** — restored to **Kids**
-- **Discovery Science Latin America** — restored to **Documentary & Wildlife**
-- **Discovery Theater Latin America** — restored to **Documentary & Wildlife**
-- **Discovery Turbo (Italy)** — restored to **Documentary & Wildlife**
-- **Discovery Turbo (United States)** — restored to **Documentary & Wildlife**
-- **Discovery Turbo Latin America** — restored to **Documentary & Wildlife**
-- **Discovery World** — restored to **Documentary & Wildlife**
-- **Disney Channel (Bulgaria)** — restored to **Kids**
-- **Disney Channel (Czech Republic)** — restored to **Kids**
-- **Disney Channel (Germany)** — restored to **Kids**
-- **Disney Channel (Hungary)** — restored to **Kids**
-- **Disney Channel (Poland)** — restored to **Kids**
-- **DISNEY CHANNEL [IN]** — restored to **Backup**
-- **Disney Channel Latin America Center** — restored to **Kids**
-- **Disney Channel Latin America Mexico** — restored to **Kids**
-- **Disney Jr** — restored to **Kids**
-- **Disney Jr. Latin America** — restored to **Kids**
-- **Disney Junior (Czech Republic)** — restored to **Kids**
-- **Disney XD (Poland)** — restored to **Kids**
-- **DocuBox** — restored to **Documentary & Wildlife**
-- **Documentary+** — restored to **Documentary & Wildlife**
-- **Dokusat** — restored to **Documentary & Wildlife**
-- **Doyel TV** — restored to **Bangladesh**
-- **DraftKings Network** — restored to **Sports**
-- **Dry Bar Comedy** — restored to **United States**
-- **DSports 1** — restored to **Sports**
-- **DTV USA** — restored to **Bangladesh**
-- **Dua Channel** — restored to **Religious**
-- **Duck TV** — restored to **Kids**
-- **Eawaz TV** — restored to **Canada**
-- **EBS Kids** — restored to **Kids**
-- **EKids** — restored to **Kids**
-- **Eleven Sports 1** — restored to **Sports**
-- **Eleven Sports 2** — restored to **Sports**
-- **Eleven Sports 3** — restored to **Sports**
-- **Eleven Sports 4** — restored to **Sports**
-- **Eliminatorias CONCACAF** — restored to **Sports**
-- **Eman Channel** — restored to **Religious**
-- **EN | FX2** — restored to **Iran**
-- **Epic Kids Digital** — restored to **Kids**
-- **EPIX TV** — restored to **United States**
-- **Equidia** — restored to **Sports**
-- **Escape TV** — restored to **Documentary & Wildlife**
-- **ESPN8: The Ocho** — restored to **Sports**
-- **ESPN 2 (United States)** — restored to **Sports**
-- **ESPN 2 Argentina** — restored to **Argentina**
-- **ESPN 2 Latin America** — restored to **United States**
-- **ESPN 3** — restored to **Sports**
-- **ESPN 4 (Brazil)** — restored to **Sports**
-- **ESPN 7** — restored to **Sports**
-- **ESPN (Brazil)** — restored to **Sports**
-- **ESPN (United States)** — restored to **Sports**
-- **ESPN Argentina** — restored to **Argentina**
-- **ESPN CO** — restored to **Colombia**
-- **ESPN Colombia** — restored to **Colombia**
-- **ESPN Latin America Mexico** — restored to **Sports**
-- **ESPN Premium** — restored to **Argentina**
-- **ESPNU** — restored to **Sports**
-- **Estrella TV** — restored to **United States**
-- **ETV 2** — restored to **Kids**
-- **Eurosport 1 Germany** — restored to **Germany**
-- **Eurosport 1 Hungary** — restored to **Sports**
-- **Eurosport 1 UK** — restored to **United Kingdom**
-- **Eurosport 2** — restored to **France**
-- **Eurosport 2 Hungary** — restored to **Sports**
-- **Eurosport 4K Czechia** — restored to **Sports**
-- **Failarmy International** — restored to **United States**
-- **Family Feud** — restored to **United States**
-- **FashionBox** — restored to **Netherlands**
-- **Fast&FunBox** — restored to **Sports**
-- **FIFA+ Italy** — restored to **Sports**
-- **FIFA+ Spain** — restored to **Sports**
-- **FIFA+ United States** — restored to **Sports**
-- **Fight Network** — restored to **Sports**
-- **Fight TV** — restored to **United States**
-- **FightBox** — restored to **Sports**
-- **FightBox Poland** — restored to **Sports**
-- **FITE 24** — restored to **Sports**
-- **Five Stars Sports** — restored to **Sports**
-- **FloHockey** — restored to **Sports**
-- **FloRacing** — restored to **Sports**
-- **Food Network (Czech Republic)** — restored to **Documentary & Wildlife**
-- **Four in a Bed** — restored to **United Kingdom**
-- **FOX Sports** — restored to **United States**
-- **Fox Sports 1** — restored to **Sports**
-- **Fox Sports 501** — restored to **United Kingdom**
-- **FrankenPlus** — restored to **Germany**
-- **FunBox** — restored to **Kids**
-- **Futbol** — restored to **Sports**
-- **Futbol TV** — restored to **Sports**
-- **FUTV** — restored to **Costa Rica**
-- **Game Show Network East** — restored to **United States**
-- **Get.factual** — restored to **Documentary & Wildlife**
-- **Global Fashion Channel** — restored to **United States**
-- **Glory Kickboxing Poland** — restored to **Sports**
-- **Golf Channel** — restored to **Czech Republic**
-- **Golf Channel Latin America** — restored to **United States**
-- **Golf Network** — restored to **Sports**
-- **GOLFPASS** — restored to **United States**
-- **Graham Norton Germany** — restored to **Germany**
-- **Great Entertainment Television** — restored to **United States**
-- **GTC Punjabi UK** — restored to **Indian Entertainment**
-- **Gulli** — restored to **Kids**
-- **Gulli Girl** — restored to **Kids**
-- **HappyKids** — restored to **Kids**
-- **HBCU-GO Sports** — restored to **United States**
-- **Hi-Yah!** — restored to **United States**
-- **History 2 Latin America** — restored to **Documentary & Wildlife**
-- **History & Warfare Now** — restored to **Documentary & Wildlife**
-- **History (Czech Republic)** — restored to **Documentary & Wildlife**
-- **History (Hungary)** — restored to **Documentary & Wildlife**
-- **History (Poland)** — restored to **Documentary & Wildlife**
-- **History (United States)** — restored to **Documentary & Wildlife**
-- **History Asia** — restored to **Documentary & Wildlife**
-- **History Latin America** — restored to **Documentary & Wildlife**
-- **HMI PROMZ NEWS** — restored to **United States**
-- **HOOP TV** — restored to **Sports**
-- **Horse & Country** — restored to **United Kingdom**
-- **Horse TV** — restored to **Sports**
-- **Hot Ones** — restored to **United States**
-- **House of Crime** — restored to **Documentary & Wildlife**
-- **HTSpor TV** — restored to **Sports**
-- **Hyder TV** — restored to **Religious**
-- **InFast** — restored to **Documentary & Wildlife**
-- **Inside Crime** — restored to **Documentary & Wildlife**
-- **Inter TV (Italy)** — restored to **Sports**
-- **Into Crime** — restored to **Documentary & Wildlife**
-- **InTrouble** — restored to **Sports**
-- **Investigation Discovery (Czech Republic)** — restored to **Documentary & Wildlife**
-- **Investigation Discovery (Hungary)** — restored to **Documentary & Wildlife**
-- **Investigation Discovery (United States)** — restored to **Documentary & Wildlife**
-- **INWILD** — restored to **Documentary & Wildlife**
-- **InWonder** — restored to **Documentary & Wildlife**
-- **iON TV UK** — restored to **Religious**
-- **Iqra Bangla** — restored to **Religious**
-- **Iqraa TV** — restored to **Religious**
-- **Islam TV** — restored to **United Kingdom**
-- **Italiana** — restored to **Documentary & Wildlife**
-- **ITV Deportes** — restored to **Sports**
-- **Iunior TV** — restored to **Kids**
-- **Jhankar TV** — restored to **Indian Bangla**
-- **JimJam** — restored to **Kids**
-- **Jordan Sport** — restored to **Sports**
-- **JUST FOR LAUGHS GAGS** — restored to **United States**
-- **kabel eins Doku** — restored to **Documentary & Wildlife**
-- **Kartoon Channel!** — restored to **Kids**
-- **Key TV Florida** — restored to **United States**
-- **KidsFlix** — restored to **Kids**
-- **KiKA** — restored to **Kids**
-- **Kiss Kiss Italia TV** — restored to **Italy**
-- **Knowledge Network** — restored to **Documentary & Wildlife**
-- **Kolyokklub** — restored to **Kids**
-- **KTV Sport** — restored to **Sports**
-- **KTV Sport Plus** — restored to **Sports**
-- **Kuwait Sport 2** — restored to **Sports**
-- **L1 Max** — restored to **Sports**
-- **L'Equipe** — restored to **Sports**
-- **Lacrosse TV** — restored to **United States**
-- **LAFF TV** — restored to **United States**
-- **Lale** — restored to **Kids**
-- **Lego Channel** — restored to **Kids**
-- **Life+Style** — restored to **Documentary & Wildlife**
-- **Love Nature en Espanol** — restored to **Documentary & Wildlife**
-- **Love Pets** — restored to **Documentary & Wildlife**
-- **Love The Planet** — restored to **Documentary & Wildlife**
-- **Lucha Plus** — restored to **Mexico**
-- **M1** — restored to **Ukraine**
-- **M2** — restored to **Ukraine**
-- **M4 Sport** — restored to **Sports**
-- **Madani TV** — restored to **Religious**
-- **MadeinBO TV** — restored to **Sports**
-- **Madina Live** — restored to **Religious**
-- **Major League Cricket** — restored to **Sports**
-- **Makkah Live** — restored to **Religious**
-- **Marquee Sports Network** — restored to **Sports**
-- **Match4** — restored to **Hungary**
-- **Match! Premier** — restored to **Russia**
-- **Match! Ultra** — restored to **Sports**
-- **Max Sport 1** — restored to **Sports**
-- **Max Sport 2** — restored to **Sports**
-- **Max Sport 3** — restored to **Sports**
-- **Max Sport 4** — restored to **Sports**
-- **Mayday: Air Disaster** — restored to **Documentary & Wildlife**
-- **MBC 3 USA** — restored to **Kids**
-- **MCI Television** — restored to **Colombia**
-- **Milan TV** — restored to **Sports**
-- **Minika Cocuk** — restored to **Kids**
-- **Minika Go** — restored to **Kids**
-- **Minimax (Hungary)** — restored to **Kids**
-- **Minimax CEE** — restored to **Kids**
-- **MMA TV** — restored to **United States**
-- **MMA-TV.com** — restored to **Sports**
-- **MNB Sport** — restored to **Sports**
-- **Moonbug Kids** — restored to **Kids**
-- **More Than Sports TV** — restored to **Sports**
-- **Motorvision** — restored to **Sports**
-- **Movie Music by Stingray** — restored to **Canada**
-- **Mr Bean Animated** — restored to **Kids**
-- **MRTV Sports** — restored to **Sports**
-- **MSG SportsZone** — restored to **Sports**
-- **MTRSPT1** — restored to **Sports**
-- **MTV Global** — restored to **United Kingdom**
-- **Muslim Network TV** — restored to **United States**
-- **Muz-TV** — restored to **Backup**
-- **MVMT Culture** — restored to **United States**
-- **Mysteries Xplored** — restored to **Documentary & Wildlife**
-- **Mystery TV** — restored to **Documentary & Wildlife**
-- **Mythbusters** — restored to **Documentary & Wildlife**
-- **Nano** — restored to **Documentary & Wildlife**
-- **Nascar** — restored to **United States**
-- **Nat Geo People** — restored to **Documentary & Wildlife**
-- **National Geographic (Czech Republic)** — restored to **Documentary & Wildlife**
-- **National Geographic (Hungary)** — restored to **Documentary & Wildlife**
-- **National Geographic (Mexico)** — restored to **Documentary & Wildlife**
-- **National Geographic (Poland)** — restored to **Documentary & Wildlife**
-- **National Geographic (United States)** — restored to **Documentary & Wildlife**
-- **National Geographic Wild (Czech Republic)** — restored to **Documentary & Wildlife**
-- **National Geographic Wild (Hungary)** — restored to **Documentary & Wildlife**
-- **NatureTime AU** — restored to **Documentary & Wildlife**
-- **NatureTime France** — restored to **Documentary & Wildlife**
-- **Nautical Channel** — restored to **Sports**
-- **NBA AntenaPlay** — restored to **Romania**
-- **NBA TV** — restored to **Sports**
-- **NBC Sports Now** — restored to **United States**
-- **NHL Network** — restored to **Sports**
-- **Nick Jr. (Czech Republic)** — restored to **Kids**
-- **Nick Jr. (Hungary)** — restored to **Kids**
-- **Nick Jr. (Italy)** — restored to **Kids**
-- **Nick Jr. (Poland)** — restored to **Kids**
-- **Nick Jr. (United States)** — restored to **Kids**
-- **Nick Jr. Latin America** — restored to **Kids**
-- **Nickelodeon (Brazil)** — restored to **Kids**
-- **Nickelodeon (Czech Republic)** — restored to **Kids**
-- **Nickelodeon (Germany)** — restored to **Kids**
-- **Nickelodeon (Hungary)** — restored to **Kids**
-- **Nickelodeon (Poland)** — restored to **Kids**
-- **Nickelodeon CIS** — restored to **Kids**
-- **Nicktoons (Czech Republic)** — restored to **Kids**
-- **Nicktoons (Hungary)** — restored to **Kids**
-- **Nicktoons (Poland)** — restored to **Kids**
-- **Nicktoons CIS** — restored to **Kids**
-- **Ninja Kidz TV** — restored to **Kids**
-- **Nitro** — restored to **Germany**
-- **Noor TV UK** — restored to **United Kingdom**
-- **Now 90s** — restored to **United States**
-- **O'zbekiston Tarixi** — restored to **Documentary & Wildlife**
-- **Oman Sports TV** — restored to **Sports**
-- **ON Kids** — restored to **Kids**
-- **ON Sports** — restored to **Vietnam**
-- **Ovacion TV** — restored to **Sports**
-- **Pac-12 Insider** — restored to **Sports**
-- **Paramount Network** — restored to **United States**
-- **Pardesi TV** — restored to **Indian Entertainment**
-- **PBS Arts** — restored to **Documentary & Wildlife**
-- **PBS Kids** — restored to **Kids**
-- **Peace TV** — restored to **Religious**
-- **Peques TV** — restored to **Kids**
-- **Persiana Docs** — restored to **Documentary & Wildlife**
-- **Persiana Family** — restored to **Iran**
-- **Persiana Fight** — restored to **Sports**
-- **Persiana Iranian** — restored to **Iran**
-- **Persiana Korea** — restored to **Iran**
-- **Persiana Plus** — restored to **Iran**
-- **Persiana Travel** — restored to **Documentary & Wildlife**
-- **PFL** — restored to **Sports**
-- **PGA Tour** — restored to **Sports**
-- **Pickle TV** — restored to **Sports**
-- **Poker Night In America** — restored to **United States**
-- **Polsat JimJam** — restored to **Kids**
-- **Polsat Viasat Explore** — restored to **Documentary & Wildlife**
-- **Polsat Viasat History** — restored to **Documentary & Wildlife**
-- **Polsat Viasat Nature** — restored to **Documentary & Wildlife**
-- **Pop** — restored to **Kids**
-- **Popflix** — restored to **United Kingdom**
-- **Popstar! TV** — restored to **United States**
-- **Positiv TV** — restored to **United States**
-- **Powerkids Kartoon Channel** — restored to **Kids**
-- **PowerNation TV** — restored to **Documentary & Wildlife**
-- **Prima Sport 1** — restored to **Romania**
-- **Prima Sport 2** — restored to **Romania**
-- **Prima Sport 4** — restored to **Romania**
-- **Prima Sport Czechia** — restored to **Sports**
-- **Prime (Syria)** — restored to **Sports**
-- **PTC Punjabi Canada** — restored to **Canada**
-- **RACER International** — restored to **Sports**
-- **Racer Select** — restored to **Sports**
-- **RACING | Hagerty** — restored to **Sports**
-- **Rally TV** — restored to **Sports**
-- **Real Madrid TV** — restored to **Sports**
-- **Real Madrid TV English** — restored to **Sports**
-- **Realitatea Sportiva** — restored to **Sports**
-- **Red Apple 21 (Fairfax County Public Schools)** — restored to **United States**
-- **Red Bull TV UK** — restored to **Sports**
-- **Red Carpet TV International** — restored to **Poland**
-- **Retro Cartoon** — restored to **Kids**
-- **RetroCrush** — restored to **Kids**
-- **RiC** — restored to **Kids**
-- **RiC today** — restored to **Germany**
-- **Right Now TV** — restored to **Sports**
-- **Robot Wars by Mech+** — restored to **Documentary & Wildlife**
-- **Rock TV** — restored to **Backup**
-- **RS Sports 2** — restored to **Brazil**
-- **RT Documentary Russian** — restored to **Documentary & Wildlife**
-- **RugbyPass TV** — restored to **United Kingdom**
-- **Ryan and Friends** — restored to **Kids**
-- **Ryzhiy** — restored to **Kids**
-- **Safeer TV** — restored to **United Kingdom**
-- **Saudi Quran** — restored to **Religious**
-- **Saudi Sunnah** — restored to **Saudi Arabia**
-- **Setanta Sport Moldova** — restored to **Sports**
-- **Setanta Sport Premium UA** — restored to **Ukraine**
-- **Setanta Sport Qazaqstan** — restored to **Sports**
-- **Setanta Sports 1** — restored to **Russia**
-- **Setanta Sports 3** — restored to **Sports**
-- **Shikor TV Canada** — restored to **Bangladesh**
-- **Silent Witness & New Tricks** — restored to **United Kingdom**
-- **Skwad Play** — restored to **Kids**
-- **Sky Sport LaLiga** — restored to **Mexico**
-- **SKY SPORTS** — restored to **Sports**
-- **Sky Sports GT** — restored to **Sports**
-- **Smotrim 100% Detskoe** — restored to **Kids**
-- **Smotrim 100% Fakty** — restored to **Documentary & Wildlife**
-- **Smurf TV** — restored to **Kids**
-- **SN TV** — restored to **Sports**
-- **Solo Calcio Italia** — restored to **Sports**
-- **Sonic The Hedgehog** — restored to **Kids**
-- **Sony Sports Ten 3 HD Hindi** — restored to **Sports**
-- **Speed Sports 1** — restored to **United States**
-- **Spektrum (Czech Republic)** — restored to **Documentary & Wildlife**
-- **Spektrum (Hungary)** — restored to **Documentary & Wildlife**
-- **Spiler 1** — restored to **Sports**
-- **Spiler 2** — restored to **Sports**
-- **Sport1** — restored to **Sports**
-- **Sport1 (Czech Republic)** — restored to **Backup**
-- **Sport2** — restored to **Sports**
-- **Sport2 (Czech Republic)** — restored to **Backup**
-- **Sport5** — restored to **Sports**
-- **Sport 1 (Hungary)** — restored to **Sports**
-- **Sport 2 (Hungary)** — restored to **Sports**
-- **Sport 2 (Ukraine)** — restored to **Ukraine**
-- **Sport Extra** — restored to **Romania**
-- **Sportdigital** — restored to **Germany**
-- **SportOutdoor tv** — restored to **Italy**
-- **Sports First TV** — restored to **Sports**
-- **Sports Fishing TV** — restored to **Sports**
-- **Sports Grid** — restored to **Sports**
-- **Sqala TV** — restored to **Sports**
-- **Star Channel Latin America** — restored to **United States**
-- **Starz Kids & Family** — restored to **Kids**
-- **Strawberry Shortcake** — restored to **Kids**
-- **Strongman** — restored to **Sports**
-- **Strongman UK** — restored to **Sports**
-- **Super Simple Songs** — restored to **Kids**
-- **Super!** — restored to **Kids**
-- **Survivor** — restored to **Documentary & Wildlife**
-- **Swerve Combat** — restored to **Sports**
-- **Swerve Sports** — restored to **Sports**
-- **T Sports 7** — restored to **Sports**
-- **talkSPORT** — restored to **Sports**
-- **TamilVision-TV** — restored to **Indian Movies**
-- **Tamyr** — restored to **Kids**
-- **TBN24** — restored to **Bangladesh**
-- **Tele7music** — restored to **United States**
-- **Teletoon+** — restored to **Kids**
-- **Tennis Channel** — restored to **Sports**
-- **Tennis Channel 2** — restored to **Sports**
-- **Tennis TV Classics** — restored to **Sports**
-- **Tennis+** — restored to **Sports**
-- **Terra Mater WILD** — restored to **Documentary & Wildlife**
-- **TG Junior** — restored to **Kids**
-- **The Graham Norton Show** — restored to **United Kingdom**
-- **The Nest** — restored to **Documentary & Wildlife**
-- **The Q India** — restored to **Indian Entertainment**
-- **Thikana TV** — restored to **United States**
-- **TIGO SPORTS** — restored to **Paraguay**
-- **Tiny Pop** — restored to **Kids**
-- **Tipping Point** — restored to **United Kingdom**
-- **TJK TV** — restored to **Sports**
-- **TNA Wrestling Channel** — restored to **Poland**
-- **TNT Sports 1** — restored to **United Kingdom**
-- **Tooku** — restored to **Kids**
-- **Toonami Aftermath** — restored to **Kids**
-- **Tooncast SouthAmerica** — restored to **Kids**
-- **ToonGoggles** — restored to **Kids**
-- **TOP Barca** — restored to **Spain**
-- **TR Sport** — restored to **Sports**
-- **Trace Sport Stars Russia** — restored to **Sports**
-- **Trace Sports Stars** — restored to **Sports**
-- **TraLaLa TV** — restored to **Kids**
-- **Travel Channel** — restored to **Documentary & Wildlife**
-- **True Crime UK** — restored to **Documentary & Wildlife**
-- **TSN The Ocho** — restored to **Sports**
-- **TUDN** — restored to **Sports**
-- **TUDN MX** — restored to **Mexico**
-- **Turf Movil** — restored to **Sports**
-- **TV2 Kids** — restored to **Kids**
-- **TV Johaniter** — restored to **Russia**
-- **TV One UK** — restored to **Religious**
-- **TVC Arabic Kids** — restored to **Kids**
-- **TVCARiB Kids & Teens** — restored to **Kids**
-- **TVOKids** — restored to **Kids**
-- **TVR Sport** — restored to **Sports**
-- **TyC Sports** — restored to **Sports**
-- **TyC Sports USA** — restored to **Sports**
-- **UFC** — restored to **Sports**
-- **Unbeaten** — restored to **Sports**
-- **Unidentified** — restored to **Documentary & Wildlife**
-- **Urban Action** — restored to **United States**
-- **Urban Mix** — restored to **Argentina**
-- **USA ACCN** — restored to **United States**
-- **V gostyakh u skazki** — restored to **Kids**
-- **Velayat TV** — restored to **Iran**
-- **Viasat Explore (Czech Republic)** — restored to **Documentary & Wildlife**
-- **Viasat History (Czech Republic)** — restored to **Documentary & Wildlife**
-- **Viasat Nature (Czech Republic)** — restored to **Documentary & Wildlife**
-- **Viasat Nature (Ukraine)** — restored to **Documentary & Wildlife**
-- **Video Tour Channel** — restored to **Costa Rica**
-- **Vía X Sport** — restored to **Chile**
-- **Watch Mojo** — restored to **Documentary & Wildlife**
-- **WaterBear** — restored to **Documentary & Wildlife**
-- **Wedo Big Stories** — restored to **Documentary & Wildlife**
-- **Wheel World** — restored to **Documentary & Wildlife**
-- **Wild Planet** — restored to **Documentary & Wildlife**
-- **Wild TV** — restored to **Documentary & Wildlife**
-- **Wild West TV** — restored to **United States**
-- **WildEarth** — restored to **Documentary & Wildlife**
-- **Willow Extra** — restored to **Sports**
-- **Win Sports** — restored to **Sports**
-- **Win Sports 2** — restored to **Colombia**
-- **Win+ Futbol** — restored to **Sports**
-- **Win+ Sport** — restored to **Colombia**
-- **Wipeout Xtra Powered by Banijay** — restored to **United Kingdom**
-- **Witness to Justice** — restored to **Documentary & Wildlife**
-- **Women's Sports Network** — restored to **Sports**
-- **Wonder** — restored to **Documentary & Wildlife**
-- **World Billiards** — restored to **Poland**
-- **World of Freesports** — restored to **Germany**
-- **World Poker Tour** — restored to **United States**
-- **World Poker Tour Poland** — restored to **Sports**
-- **World Poker Tour UK** — restored to **Sports**
-- **World War TV** — restored to **Documentary & Wildlife**
-- **WPT** — restored to **United States**
-- **WWE Superstar Central** — restored to **Sports**
-- **X SPORT** — restored to **Sports**
-- **Xtrem Sports** — restored to **Sports**
-- **Xtrema Cartoons** — restored to **Kids**
-- **YTV** — restored to **Kids**
-- **Yu-Gi-Oh!** — restored to **Kids**
-- **Yu-Gi-Oh! en espanol** — restored to **Kids**
-- **Zainabia Channel** — restored to **Religious**
-- **Матур ТВ** — restored to **Russia**
+- **ATN Bangla UK** — restored to **Bangladesh**
+- **Balapan** — restored to **Kids**
+- **beIN SPORTS** — restored to **Qatar**
+- **beIN SPORTS 2** — restored to **Sports**
+- **beIN SPORTS 6** — restored to **Qatar**
+- **beIN SPORTS XTRA** — restored to **Sports**
+- **Biswa Bangla 24** — restored to **United States**
+- **Deen TV** — restored to **Religious**
+- **ESPN 4** — restored to **Sports**
+- **ESPN 5** — restored to **Sports**
+- **ESPN 6** — restored to **Sports**
+- **Eurosport 1** — restored to **France**
+- **FashionTV Secrets** — restored to **France**
+- **Islam Channel Bangla** — restored to **Religious**
+- **LRT Klasika** — restored to **International**
+- **LRT Opus** — restored to **International**
+- **Makkah TV** — restored to **Religious**
+- **Real Wild** — restored to **Documentary & Wildlife**
+- **Sportivnyy** — restored to **Sports**
+- **Time Television** — restored to **Bangladesh**
+- **TNT Sports Premium** — restored to **Chile**
+- **Trace UK** — restored to **United Kingdom**
 
 ## Successfully probed; retained in Review by policy
 
@@ -699,12 +118,15 @@
 - **Disney Channel Latin America North** — probe succeeded; retained in **Review** under playlist policy
 - **Disney Jr. Latin America North** — probe succeeded; retained in **Review** under playlist policy
 - **FITE 24/7** — probe succeeded; retained in **Review** under playlist policy
+- **history** — probe succeeded; retained in **Review** under playlist policy
 - **History TV18** — probe succeeded; retained in **Review** under playlist policy
 - **Mr Bean Animated ES** — probe succeeded; retained in **Review** under playlist policy
 - **Mr Bean Animated FR** — probe succeeded; retained in **Review** under playlist policy
+- **RT Documentary** — probe succeeded; retained in **Review** under playlist policy
 - **Toonami Aftermath West** — probe succeeded; retained in **Review** under playlist policy
 - **Travel XP English** — probe succeeded; retained in **Review** under playlist policy
 - **TV9 Bangla** — probe succeeded; retained in **Review** under playlist policy
+- **Zee Business** — probe succeeded; retained in **Review** under playlist policy
 - **3ABN Praise Him Music Network** — probe succeeded; retained in **Review** under playlist policy
 - **4 Fun Kids** — probe succeeded; retained in **Review** under playlist policy
 - **13 Kids** — probe succeeded; retained in **Review** under playlist policy
@@ -718,19 +140,16 @@
 - **AXN Latin America Andes** — probe succeeded; retained in **Review** under playlist policy
 - **Ayna TV** — probe succeeded; retained in **Review** under playlist policy
 - **B+ TV** — probe succeeded; retained in **Review** under playlist policy
-- **Balapan** — probe succeeded; retained in **Review** under playlist policy
 - **Bangla Vision** — probe succeeded; retained in **Review** under playlist policy
 - **BBC Earth US** — probe succeeded; retained in **Review** under playlist policy
 - **BBC Top Gear Finland** — probe succeeded; retained in **Review** under playlist policy
 - **BBC World** — probe succeeded; retained in **Review** under playlist policy
-- **beIN SPORTS** — probe succeeded; retained in **Review** under playlist policy
 - **beIN SPORTS** — probe succeeded; retained in **Review** under playlist policy
 - **beIN SPORTS 2** — probe succeeded; retained in **Review** under playlist policy
 - **beIN SPORTS 6** — probe succeeded; retained in **Review** under playlist policy
 - **beIN SPORTS XTRA** — probe succeeded; retained in **Review** under playlist policy
 - **beIN SPORTS XTRA** — probe succeeded; retained in **Review** under playlist policy
 - **Bein Sports xtra** — probe succeeded; retained in **Review** under playlist policy
-- **beIN SPORTS XTRA** — probe succeeded; retained in **Review** under playlist policy
 - **Best Action TV** — probe succeeded; retained in **Review** under playlist policy
 - **Best Thriller TV** — probe succeeded; retained in **Review** under playlist policy
 - **Better Life Nature Channel** — probe succeeded; retained in **Review** under playlist policy
@@ -738,6 +157,7 @@
 - **Blues TV** — probe succeeded; retained in **Review** under playlist policy
 - **BRIDGE** — probe succeeded; retained in **Review** under playlist policy
 - **Cape Town TV** — probe succeeded; retained in **Review** under playlist policy
+- **Channel S** — probe succeeded; retained in **Review** under playlist policy
 - **Channel S** — probe succeeded; retained in **Review** under playlist policy
 - **Circle** — probe succeeded; retained in **Review** under playlist policy
 - **Classica** — probe succeeded; retained in **Review** under playlist policy
@@ -749,7 +169,6 @@
 - **Dangal** — probe succeeded; retained in **Review** under playlist policy
 - **Dazn Ringside** — probe succeeded; retained in **Review** under playlist policy
 - **Deen TV** — probe succeeded; retained in **Review** under playlist policy
-- **Deen TV** — probe succeeded; retained in **Review** under playlist policy
 - **Destination America** — probe succeeded; retained in **Review** under playlist policy
 - **Disney Channel India** — probe succeeded; retained in **Review** under playlist policy
 - **DW News** — probe succeeded; retained in **Review** under playlist policy
@@ -760,7 +179,6 @@
 - **ESPN 3** — probe succeeded; retained in **Review** under playlist policy
 - **ESPN 4** — probe succeeded; retained in **Review** under playlist policy
 - **ESPN 5** — probe succeeded; retained in **Review** under playlist policy
-- **ESPN 5** — probe succeeded; retained in **Review** under playlist policy
 - **ESPN 6** — probe succeeded; retained in **Review** under playlist policy
 - **ESPN 6** — probe succeeded; retained in **Review** under playlist policy
 - **ESPN Premium (Argentina)** — probe succeeded; retained in **Review** under playlist policy
@@ -769,7 +187,6 @@
 - **Eurosport 1** — probe succeeded; retained in **Review** under playlist policy
 - **Extrema Kids TV** — probe succeeded; retained in **Review** under playlist policy
 - **Fashion TV** — probe succeeded; retained in **Review** under playlist policy
-- **FashionTV Secrets** — probe succeeded; retained in **Review** under playlist policy
 - **FIFA+ French** — probe succeeded; retained in **Review** under playlist policy
 - **FIFA+ German** — probe succeeded; retained in **Review** under playlist policy
 - **FIFA+ Hispanic America** — probe succeeded; retained in **Review** under playlist policy
@@ -782,9 +199,9 @@
 - **Game+** — probe succeeded; retained in **Review** under playlist policy
 - **Get Factual** — probe succeeded; retained in **Review** under playlist policy
 - **Golden Premier** — probe succeeded; retained in **Review** under playlist policy
+- **Golden Premier 2** — probe succeeded; retained in **Review** under playlist policy
 - **GROOVE** — probe succeeded; retained in **Review** under playlist policy
 - **Harmony Gospel Music TV** — probe succeeded; retained in **Review** under playlist policy
-- **history** — probe succeeded; retained in **Review** under playlist policy
 - **History Hit** — probe succeeded; retained in **Review** under playlist policy
 - **Horror TV** — probe succeeded; retained in **Review** under playlist policy
 - **Islam Channel Bangla** — probe succeeded; retained in **Review** under playlist policy
@@ -828,7 +245,6 @@
 - **Sci-Fi World** — probe succeeded; retained in **Review** under playlist policy
 - **Sony KAL** — probe succeeded; retained in **Review** under playlist policy
 - **Space Series** — probe succeeded; retained in **Review** under playlist policy
-- **Sportivnyy** — probe succeeded; retained in **Review** under playlist policy
 - **Strongman Champions League** — probe succeeded; retained in **Review** under playlist policy
 - **Sunna TV** — probe succeeded; retained in **Review** under playlist policy
 - **Taaza TV** — probe succeeded; retained in **Review** under playlist policy
@@ -837,10 +253,8 @@
 - **Teletubbies** — probe succeeded; retained in **Review** under playlist policy
 - **Television Caribbean** — probe succeeded; retained in **Review** under playlist policy
 - **Tensions TV** — probe succeeded; retained in **Review** under playlist policy
-- **Time Television** — probe succeeded; retained in **Review** under playlist policy
 - **TNT Sports Premium** — probe succeeded; retained in **Review** under playlist policy
 - **Trace Sport Stars** — probe succeeded; retained in **Review** under playlist policy
-- **Trace UK** — probe succeeded; retained in **Review** under playlist policy
 - **Travelxp** — probe succeeded; retained in **Review** under playlist policy
 - **TRT Diyanet Cocuk** — probe succeeded; retained in **Review** under playlist policy
 - **Turkmenistan Sport** — probe succeeded; retained in **Review** under playlist policy
@@ -861,7 +275,7 @@
 - **VIVA Russia** — probe succeeded; retained in **Review** under playlist policy
 - **Vos y TV** — probe succeeded; retained in **Review** under playlist policy
 - **ZB Cartoon** — probe succeeded; retained in **Review** under playlist policy
-- **ZEE BUSINESS** — probe succeeded; retained in **Review** under playlist policy
+- **Zee Business** — probe succeeded; retained in **Review** under playlist policy
 - **Первый Музыкальный RU BY** — probe succeeded; retained in **Review** under playlist policy
 ## Removed after three consecutive failed days
 
@@ -870,51 +284,52 @@ None.
 ## Inconclusive reason summary
 
 - **HTTP 403** — 258
-- **Timeout** — 199
-- **HTTP 503** — 125
-- **HTTP 401** — 83
+- **Timeout** — 208
+- **HTTP 503** — 111
 - **HTTP 444** — 80
+- **HTTP 401** — 79
 - **Connection** — 60
+- **Other** — 43
 - **TLS** — 43
-- **Other** — 42
 - **DNS** — 33
+- **HTTP 429** — 26
 - **HTTP 400** — 25
+- **HTTP 500** — 8
 - **HTTP 504** — 8
-- **HTTP 500** — 6
-- **Empty response; not proof of a dead stream** — 5
 - **HTML/JSON response may be an access restriction, not media** — 5
+- **Network** — 3
+- **Empty response; not proof of a dead stream** — 2
 - **HLS nesting limit; media status unconfirmed** — 2
 - **HTTP 502** — 2
 - **HTTP 451** — 2
-- **Network** — 2
 - **HLS manifest has no accessible media resources** — 1
-- **HTTP 429** — 1
 - **HTTP 567** — 1
 - **HTTP 416** — 1
 
 ### HTTP status breakdown
 
-- **HTTP 200** — 8
+- **HTTP 200** — 5
 - **HTTP 206** — 5
 - **HTTP 400** — 25
-- **HTTP 401** — 83
+- **HTTP 401** — 79
 - **HTTP 403** — 258
 - **HTTP 416** — 1
-- **HTTP 429** — 1
+- **HTTP 429** — 26
 - **HTTP 444** — 80
 - **HTTP 451** — 2
-- **HTTP 500** — 6
+- **HTTP 500** — 8
 - **HTTP 502** — 2
-- **HTTP 503** — 125
+- **HTTP 503** — 111
 - **HTTP 504** — 8
 - **HTTP 567** — 1
 
 ## Inconclusive checks
 
-- **Channel 1** — HTTP 500 — HTTP 500
 - **Discovery Bangla** — Timeout
 - **Madani Channel Bangla** — HTTP 403 — HTTP 403
 - **Nick Bangla** — Timeout
+- **SOY Plancha TV** — HTTP 403 — HTTP 403
+- **Maimon TV Canal 3** — Network
 - **Finest TV [ ]** — Timeout
 - **Cinemax 2 Central Europe** — Timeout
 - **Cinemax Central Europe** — Timeout
@@ -928,28 +343,29 @@ None.
 - **Cricbuzz** — Timeout
 - **FashionTV (India)** — Other
 - **Jaihind TV** — HTTP 403 — HTTP 403
+- **Mei Alai TV** — Timeout
 - **MNX** — Timeout
-- **N Vision** — HTTP 503 — HTTP 503
-- **Periyar Vision** — HTTP 503 — HTTP 503
+- **Periyar Vision** — Timeout
+- **Powran Media [ ]** — HTTP 503 — HTTP 503
 - **Sony Pal** — HTTP 403 — HTTP 403
 - **Sony Yay!** — Timeout
 - **Star Gold** — Timeout
 - **Sun Surya** — HTTP 403 — HTTP 403
-- **WOW Kidz Telugu** — Other
 - **Zee Tamil [ ]** — HTTP 403 — HTTP 403
 - **&pictures** — Timeout
 - **Drive In Movie Channel** — Other
 - **Pocket Films** — Other
 - **Shemaroo Bollywood** — Other
+- **Sony Movies** — Other
 - **Sony Wah** — HTTP 429 — HTTP 429
 - **Star Movies** — Timeout
 - **Star Movies Select** — Timeout
 - **Zee Cinema** — HTTP 403 — HTTP 403
 - **B4U Music** — DNS
-- **K100** — Other
 - **Konul Music TV** — HTTP 403 — HTTP 403
 - **Mei Ah Movie Channel** — Timeout
 - **NogoumFMTV** — HTTP 403 — HTTP 403
+- **Tjil TV** — Other
 - **VAM TV** — HTTP 200 — HTML/JSON response may be an access restriction, not media
 - **Cartoon Network** — Timeout
 - **Nickelodeon (India)** — Connection
@@ -958,6 +374,8 @@ None.
 - **A Sports** — HTTP 403 — HTTP 403
 - **Top Latino TV** — Timeout
 - **Music Box Polska Ukraine** — HTTP 401 — HTTP 401
+- **Makkah Live** — HTTP 500 — HTTP 500
+- **SkyShowtime 1** — Timeout
 - **Bollywood HD Russia** — HTTP 206 — HLS nesting limit; media status unconfirmed
 - **City Eden Birma Play [ ]** — HTTP 503 — HTTP 503
 - **City Eden Classic Music** — HTTP 503 — HTTP 503
@@ -973,8 +391,10 @@ None.
 - **City Eden Sirtaki TV [ ]** — HTTP 503 — HTTP 503
 - **Dom kino Premium** — HTTP 403 — HTTP 403
 - **Kino TV** — Timeout
-- **Muzhskoy** — Other
 - **Eurosport** — Timeout
+- **KTV Sport Plus** — Other
+- **MRTV Sports** — Timeout
+- **Oman Sports TV** — Other
 - **Sony Sports Ten 1** — Timeout
 - **Sony Sports Ten 2** — Timeout
 - **Sony Sports Ten 3** — HTTP 403 — HTTP 403
@@ -983,15 +403,12 @@ None.
 - **Star Sports 3** — Timeout
 - **Star Sports Select 1** — Timeout
 - **Ten Cricket** — Timeout
-- **CMC-USA Country Music Channel** — HTTP 403 — HTTP 403
 - **Genie K-Movie** — HTTP 400 — HTTP 400
-- **NEW K-POP (1080p)** — HTTP 400 — HTTP 400
-- **Pluto TV Cine Crime** — HTTP 401 — HTTP 401
-- **Pluto TV Cine Familia** — HTTP 401 — HTTP 401
-- **Pluto TV Cine Inspiracao** — HTTP 401 — HTTP 401
-- **Pluto TV Filmes Aventura** — HTTP 401 — HTTP 401
+- **NEW K-POP** — HTTP 400 — HTTP 400
 - **Pluto TV Horror (United States) CA** — HTTP 401 — HTTP 401
 - **Sony Movies** — HTTP 444 — HTTP 444
+- **TCM West [ ]** — Other
+- **CinemaWorld Vietnam** — HTTP 200 — Empty response; not proof of a dead stream
 - **00s Replay** — HTTP 401 — HTTP 401
 - **4ever Cinema** — HTTP 403 — HTTP 403
 - **4ever Music** — HTTP 403 — HTTP 403
@@ -1003,6 +420,7 @@ None.
 - **312 Kino** — Timeout
 - **&TV International** — Other
 - **&xplor** — Timeout
+- **A1** — Timeout
 - **A1** — Timeout
 - **A-Plus TV** — HTTP 400 — HTTP 400
 - **Aaj Entertainment** — Timeout
@@ -1020,6 +438,7 @@ None.
 - **AMC Latin America Brazil** — Connection
 - **Amedia Hit** — HTTP 403 — HTTP 403
 - **Amedia Premium** — Timeout
+- **American Heroes Channel** — HTTP 444 — HTTP 444
 - **AMN TV** — Timeout
 - **Andy Haryana** — HTTP 403 — HTTP 403
 - **Aneflix Live** — Other
@@ -1038,9 +457,9 @@ None.
 - **Asian Sony Max 2** — HTTP 444 — HTTP 444
 - **ATV (Pakistan)** — HTTP 400 — HTTP 400
 - **AXN Movies (Spain)** — DNS
-- **Balapan** — Other
 - **Bantul the Great** — TLS
 - **Battlestar Galactica** — HTTP 401 — HTTP 401
+- **beIN SPORTS 2** — Timeout
 - **beIN SPORTS Arabic** — Timeout
 - **beIN SPORTS XTRA** — Timeout
 - **Belarus-5** — HTTP 400 — HTTP 400
@@ -1057,8 +476,10 @@ None.
 - **Bonanza CA** — HTTP 401 — HTTP 401
 - **Box Kids TV** — Connection
 - **Bravo Farsi TV** — TLS
+- **BRIDGE** — HTTP 403 — HTTP 403
 - **BRIDGE Dance [ ]** — HTTP 403 — HTTP 403
 - **BRIDGE Deluxe** — Timeout
+- **BRIDGE Deluxe** — HTTP 403 — HTTP 403
 - **BRIDGE Jazz [ ]** — HTTP 403 — HTTP 403
 - **BRIDGE Rap [ ]** — HTTP 403 — HTTP 403
 - **BRIDGE RNB [ ]** — HTTP 403 — HTTP 403
@@ -1089,6 +510,7 @@ None.
 - **CHC Action** — Timeout
 - **Chinola TV** — DNS
 - **Cine34** — HTTP 403 — HTTP 403
+- **Cine34 [ ]** — DNS
 - **Cine Adrenalina** — HTTP 401 — HTTP 401
 - **Cine Amor** — HTTP 401 — HTTP 401
 - **Cine Familiar** — HTTP 403 — HTTP 403
@@ -1112,6 +534,7 @@ None.
 - **Colors Cineplex Bollywood** — Other
 - **Colors Cineplex Superhits** — Other
 - **Colors Infinity** — HTTP 403 — HTTP 403
+- **Cooking Channel** — HTTP 444 — HTTP 444
 - **CTB Perth Movies Channel** — Timeout
 - **Dance TV [ ]** — DNS
 - **DanceTV EDM Mainstage** — TLS
@@ -1120,6 +543,7 @@ None.
 - **Deep House District** — Timeout
 - **Deewana** — TLS
 - **DeporTV** — HTTP 403 — HTTP 403
+- **Destination America** — HTTP 444 — HTTP 444
 - **Detskoe kino [ ]** — HTTP 503 — HTTP 503
 - **Dhamaal [ ]** — Timeout
 - **Disco Mix [ ]** — HTTP 403 — HTTP 403
@@ -1127,6 +551,7 @@ None.
 - **Discovery Bangla** — HTTP 401 — HTTP 401
 - **Discovery Channel** — HTTP 444 — HTTP 444
 - **Discovery Channel (India)** — Connection
+- **Discovery Channel East** — HTTP 444 — HTTP 444
 - **Discovery Family** — HTTP 444 — HTTP 444
 - **Discovery Life** — HTTP 444 — HTTP 444
 - **Discovery Science** — HTTP 444 — HTTP 444
@@ -1159,6 +584,7 @@ None.
 - **Europa Plus TV Belarus** — Connection
 - **Eurosport** — HTTP 403 — HTTP 403
 - **Evil Angel** — HTTP 444 — HTTP 444
+- **Evrokino** — HTTP 403 — HTTP 403
 - **Express Entertainment** — Timeout
 - **Famatv [ ]** — HTTP 500 — HTTP 500
 - **FAN** — Timeout
@@ -1197,10 +623,10 @@ None.
 - **Gex TV** — TLS
 - **Ghost TV [ ]** — TLS
 - **Go3 Sport 1** — HTTP 403 — HTTP 403
-- **God Stands Kids Club TV** — HTTP 200 — Empty response; not proof of a dead stream
-- **God Stands Kids Club TV Arabic** — HTTP 200 — Empty response; not proof of a dead stream
-- **God Stands Kids Club TV Chinese** — HTTP 200 — Empty response; not proof of a dead stream
-- **God Stands Kids Club TV Urdu** — HTTP 200 — Empty response; not proof of a dead stream
+- **God Stands Kids Club TV** — Timeout
+- **God Stands Kids Club TV Arabic** — Timeout
+- **God Stands Kids Club TV Chinese** — Timeout
+- **God Stands Kids Club TV Urdu** — Timeout
 - **Golden Premier** — HTTP 403 — HTTP 403
 - **Golden Premier 2** — HTTP 403 — HTTP 403
 - **Gopal Bhar TV** — TLS
@@ -1242,6 +668,7 @@ None.
 - **Kay2** — Timeout
 - **Kids Zone** — Timeout
 - **Kineko** — Timeout
+- **Kineko** — Timeout
 - **Kino 1 (Ukraine)** — HTTP 403 — HTTP 403
 - **Kino 2** — HTTP 403 — HTTP 403
 - **Kino 24** — DNS
@@ -1249,7 +676,9 @@ None.
 - **Kinopremyera** — Timeout
 - **KinoSat** — Timeout
 - **Kinosemja** — Timeout
+- **Kinosemja** — HTTP 403 — HTTP 403
 - **Kinouzhas** — Timeout
+- **Kinouzhas** — HTTP 403 — HTTP 403
 - **Kinowood** — HTTP 403 — HTTP 403
 - **Klasik [ ]** — TLS
 - **Komsan TV [ ]** — Timeout
@@ -1279,9 +708,11 @@ None.
 - **Mega Extreno** — Other
 - **Mehran TV** — Timeout
 - **Mezzo** — HTTP 403 — HTTP 403
+- **Mezzo** — Timeout
 - **Mezzo Live** — HTTP 403 — HTTP 403
 - **Military History** — HTTP 444 — HTTP 444
-- **Mini Disco (720p) [Geo-blocked]** — HTTP 403 — HTTP 403
+- **Military History** — HTTP 403 — HTTP 403
+- **Mini Disco [ ]** — HTTP 403 — HTTP 403
 - **Montones TV** — DNS
 - **Mooz Dance HD [ ]** — HTTP 403 — HTTP 403
 - **Motortrend** — HTTP 444 — HTTP 444
@@ -1303,9 +734,9 @@ None.
 - **MTV Spankin' New CA** — HTTP 401 — HTTP 401
 - **Music [ ]** — HTTP 403 — HTTP 403
 - **Music Box Brazil** — Connection
-- **MusicTop (1080p)** — HTTP 403 — HTTP 403
+- **MusicTop** — HTTP 403 — HTTP 403
 - **Muzhskoe kino** — HTTP 403 — HTTP 403
-- **Muzyka Live (576p)** — HTTP 403 — HTTP 403
+- **Muzyka Live** — HTTP 403 — HTTP 403
 - **MuzzOne** — Timeout
 - **My Cinema [ ]** — DNS
 - **Nash Kinopokaz** — Connection
@@ -1316,6 +747,7 @@ None.
 - **Nat Geo TV** — Connection
 - **Nat Geo Wild** — HTTP 444 — HTTP 444
 - **National Geographic** — HTTP 444 — HTTP 444
+- **National Geographic** — HTTP 444 — HTTP 444
 - **NEW K.MOVIES** — HTTP 400 — HTTP 400
 - **NewFlix** — TLS
 - **NHL AntenaPlay** — HTTP 403 — HTTP 403
@@ -1323,10 +755,10 @@ None.
 - **Nick Jr. (India)** — Timeout
 - **Nickelodeon** — HTTP 444 — HTTP 444
 - **Niki Junior** — HTTP 403 — HTTP 403
-- **o2tv (720p)** — Timeout
+- **o2tv** — Timeout
 - **O! International** — HTTP 503 — HTTP 503
 - **Okko Futbol** — HTTP 400 — HTTP 400
-- **Ondambiental TV (360p)** — HTTP 403 — HTTP 403
+- **Ondambiental TV** — HTTP 403 — HTTP 403
 - **OSN Movies Action** — Connection
 - **Ostrosyuzhetnoye** — HTTP 403 — HTTP 403
 - **Outdoor Channel** — DNS
@@ -1426,6 +858,7 @@ None.
 - **Smithsonian Channel** — HTTP 444 — HTTP 444
 - **Sonic** — Timeout
 - **Sony BBC Earth** — Timeout
+- **Sony KAL** — HTTP 416 — HTTP 416
 - **Sony Movies (Brazil)** — Timeout
 - **Sooriyan TV** — TLS
 - **South Movies** — TLS
@@ -1434,7 +867,6 @@ None.
 - **Sport 3** — HTTP 403 — HTTP 403
 - **Sport 4** — HTTP 403 — HTTP 403
 - **Sport TV** — HTTP 400 — HTTP 400
-- **Sportivnyy** — HTTP 503 — HTTP 503
 - **Sports Television** — HTTP 403 — HTTP 403
 - **Squirrel** — Timeout
 - **Star Gold 2** — Timeout
@@ -1452,14 +884,16 @@ None.
 - **StarPlus (India)** — Timeout
 - **Sun TV** — HTTP 403 — HTTP 403
 - **Suspilne. Sport** — HTTP 403 — HTTP 403
+- **Taaza TV** — Timeout
 - **Teen Nick** — HTTP 403 — HTTP 403
+- **TeleHit** — HTTP 403 — HTTP 403
 - **Teleritmo** — HTTP 403 — HTTP 403
 - **Thrill** — HTTP 403 — HTTP 403
 - **Tigo Sports (Paraguay)** — HTTP 403 — HTTP 403
 - **TiJi** — HTTP 403 — HTTP 403
-- **Time Television** — HTTP 500 — HTTP 500
 - **Tochka.rf** — HTTP 403 — HTTP 403
 - **Tom And Jerry** — TLS
+- **Tom and Jerry** — TLS
 - **Trace Africa** — HTTP 403 — HTTP 403
 - **Trace Afrikora** — HTTP 403 — HTTP 403
 - **Trace Ayiti** — HTTP 403 — HTTP 403
@@ -1493,7 +927,7 @@ None.
 - **TSN 3** — HTTP 403 — HTTP 403
 - **Turner Classic Movies** — HTTP 444 — HTTP 444
 - **TV 21 International** — Connection
-- **TV 21 International (576p)** — HTTP 403 — HTTP 403
+- **TV 21 International** — HTTP 403 — HTTP 403
 - **Utsav Plus** — HTTP 206 — HLS nesting limit; media status unconfirmed
 - **Velvet. European Movies** — TLS
 - **Velvet. Golden Collection** — TLS
@@ -1503,16 +937,19 @@ None.
 - **Viasat Kino Balkan** — HTTP 403 — HTTP 403
 - **viju History** — HTTP 400 — HTTP 400
 - **viju TV1000** — Connection
-- **viju TV1000 (576p)** — HTTP 403 — HTTP 403
+- **viju TV1000** — HTTP 403 — HTTP 403
 - **viju TV1000 novella** — Connection
 - **viju+ Megahit** — Connection
-- **viju+ Megahit HD (1080p)** — HTTP 403 — HTTP 403
+- **viju+ Megahit** — HTTP 403 — HTTP 403
 - **viju+ Premiere** — Connection
-- **viju+ Premiere HD (1080p)** — HTTP 403 — HTTP 403
+- **viju+ Premiere** — HTTP 403 — HTTP 403
 - **viju+ Sport** — Connection
+- **viju+ Sport** — HTTP 403 — HTTP 403
+- **VIVA Russia** — TLS
 - **Vokta TV** — HTTP 403 — HTTP 403
 - **VTU** — DNS
 - **Willow Sports 2** — Timeout
+- **Willow Sports 2** — HTTP 403 — HTTP 403
 - **World Fishing Network** — HTTP 444 — HTTP 444
 - **Yes Movies Action** — HTTP 403 — HTTP 403
 - **Zee Cine Classic** — HTTP 403 — HTTP 403
@@ -1528,13 +965,13 @@ None.
 - **9X Jalwa** — HTTP 403 — HTTP 403
 - **9XM** — HTTP 403 — HTTP 403
 - **&pictures** — Connection
-- **A1** — Timeout
 - **A Sports** — Timeout
 - **Aakaash Aath** — Timeout
 - **Aakaash Aath** — HTTP 403 — HTTP 403
 - **Aakaash Aath** — HTTP 403 — HTTP 403
-- **American Heroes Channel** — HTTP 444 — HTTP 444
 - **AMusic Channel** — Other
+- **Ananda TV** — HTTP 500 — HTTP 500
+- **Ananda TV** — HTTP 500 — HTTP 500
 - **ATN Bangla** — Timeout
 - **AVT Khyber** — HTTP 400 — HTTP 400
 - **B4U Kadak** — DNS
@@ -1547,18 +984,14 @@ None.
 - **Bangla TV** — Timeout
 - **Bangla Vision** — Timeout
 - **beIN SPORTS 1** — Timeout
-- **beIN SPORTS 2** — Timeout
 - **BIZ Cinema** — HTTP 403 — HTTP 403
 - **BIZ Music** — HTTP 403 — HTTP 403
-- **BRIDGE** — HTTP 403 — HTTP 403
-- **BRIDGE Deluxe** — HTTP 403 — HTTP 403
 - **BTV National** — HTTP 502 — HTTP 502
 - **Cartoon Network HD+** — Connection
 - **CCTV-6 [ ]** — HTTP 500 — HTTP 500
 - **Channel 16** — Timeout
 - **Channel 24** — Timeout
 - **Channel I** — Timeout
-- **Cine34 [ ]** — DNS
 - **CineLatino** — Timeout
 - **Cinema (Russia)** — Timeout
 - **Cinemax Asia** — Timeout
@@ -1571,7 +1004,6 @@ None.
 - **Colors Cineplex** — Connection
 - **Colors Cineplex** — HTTP 403 — HTTP 403
 - **Colors Rishtey** — Other
-- **Cooking Channel** — HTTP 444 — HTTP 444
 - **Corazon TV** — Timeout
 - **Dangal 2** — HTTP 403 — HTTP 403
 - **DBC News** — Timeout
@@ -1579,8 +1011,6 @@ None.
 - **DD National** — Other
 - **DD Punjabi** — Other
 - **Deepto TV** — Timeout
-- **Destination America** — HTTP 444 — HTTP 444
-- **Discovery Channel East** — HTTP 444 — HTTP 444
 - **Disney Jr** — HTTP 444 — HTTP 444
 - **Dom kino** — HTTP 503 — HTTP 503
 - **Dom kino** — HTTP 403 — HTTP 403
@@ -1591,19 +1021,18 @@ None.
 - **Duronto TV** — Timeout
 - **Ekattor TV** — Timeout
 - **Ekhon TV** — TLS
-- **Ekushey TV** — HTTP 500 — HTTP 500
 - **Epic Bharat Digital** — HTTP 403 — HTTP 403
 - **Epic Music** — Timeout
 - **Epic TV Digital** — HTTP 403 — HTTP 403
 - **ESPN 2 Latin America** — HTTP 403 — HTTP 403
 - **ETV Cinema** — DNS
 - **ETV Plus** — DNS
-- **Evrokino** — HTTP 403 — HTTP 403
 - **FashionTV (India)** — Other
 - **FILMBOX+ Love & Crime Bulgaria** — Timeout
 - **FILMBOX+ One Bulgaria** — Timeout
 - **FON Music** — Timeout
 - **Fuse** — HTTP 444 — HTTP 444
+- **G TV** — HTTP 500 — HTTP 500
 - **GAZI TV** — Connection
 - **GAZI TV** — Network
 - **Global TV** — Timeout
@@ -1616,7 +1045,6 @@ None.
 - **Goldmines Bollywood** — HTTP 403 — HTTP 403
 - **Goldmines Movies** — Other
 - **HBO Xtreme Latin America** — HTTP 403 — HTTP 403
-- **Jago News 24** — HTTP 500 — HTTP 500
 - **Jalsha Movies** — Connection
 - **Jalsha Movies** — Timeout
 - **Jalwa TV** — Timeout
@@ -1624,13 +1052,10 @@ None.
 - **Kalaignar Murasu** — Other
 - **Kappa TV** — HTTP 403 — HTTP 403
 - **Kerala Vision** — HTTP 403 — HTTP 403
-- **Kineko** — Timeout
 - **KinoHit** — HTTP 403 — HTTP 403
 - **Kinomix** — Timeout
 - **Kinopokaz** — HTTP 403 — HTTP 403
-- **Kinosemja** — HTTP 403 — HTTP 403
 - **Kinoseriya** — Timeout
-- **Kinouzhas** — HTTP 403 — HTTP 403
 - **La Kalle** — Timeout
 - **Maasranga TV** — Timeout
 - **Maasranga TV** — Timeout
@@ -1646,11 +1071,9 @@ None.
 - **Mazhavil Manorama** — Other
 - **MBC TV** — Timeout
 - **Mei Ah Movie Channel** — Timeout
-- **Mezzo** — Timeout
 - **MH One Movies** — HTTP 403 — HTTP 403
 - **MH One Movies** — HTTP 403 — HTTP 403
 - **Mi Musica Romantica** — Timeout
-- **Military History** — HTTP 403 — HTTP 403
 - **MNX** — Timeout
 - **Molahits TV** — Other
 - **Movies Now** — Connection
@@ -1659,13 +1082,13 @@ None.
 - **Movies Now** — Timeout
 - **Movies Now** — Timeout
 - **MTV (India)** — HTTP 403 — HTTP 403
+- **Music Bangla** — HTTP 500 — HTTP 500
 - **Music Mastii** — TLS
 - **Muzyka Pervogo** — HTTP 503 — HTTP 503
 - **Muzyka Pervogo** — HTTP 403 — HTTP 403
 - **My TV** — Timeout
 - **Nagorik TV** — Timeout
 - **Nano** — HTTP 403 — HTTP 403
-- **National Geographic** — HTTP 444 — HTTP 444
 - **Nick Bangla** — Connection
 - **Nickelodeon (India)** — Timeout
 - **NTV** — Timeout
@@ -1683,6 +1106,7 @@ None.
 - **Rodnoe Kino** — HTTP 403 — HTTP 403
 - **Rotana Cinema KSA [ ]** — HTTP 403 — HTTP 403
 - **RTV** — Timeout
+- **RTV** — HTTP 500 — HTTP 500
 - **Russkiy roman** — Timeout
 - **SA TV** — Timeout
 - **Shanson TV** — Connection
@@ -1696,7 +1120,6 @@ None.
 - **Sony Aath** — TLS
 - **Sony Entertainment Television** — HTTP 403 — HTTP 403
 - **Sony Entertainment Television** — HTTP 403 — HTTP 403
-- **Sony KAL** — HTTP 416 — HTTP 416
 - **Sony Max** — Connection
 - **Sony Max** — HTTP 403 — HTTP 403
 - **Sony Max** — Timeout
@@ -1729,13 +1152,12 @@ None.
 - **Star Sports Select 1** — HTTP 403 — HTTP 403
 - **Star Sports Select 2** — Timeout
 - **Sun Bangla** — Connection
+- **Suriyan TV** — HTTP 503 — HTTP 503
 - **T Sports** — Timeout
 - **T Sports** — Timeout
 - **Tabbar Hits** — Other
-- **TeleHit** — HTTP 403 — HTTP 403
 - **TF1 Series Films** — Connection
 - **Thanthi One** — Timeout
-- **Tom and Jerry** — TLS
 - **Trace Urban** — HTTP 403 — HTTP 403
 - **TV1000** — HTTP 403 — HTTP 403
 - **Vevo Hip Hop** — HTTP 403 — HTTP 403
@@ -1747,10 +1169,7 @@ None.
 - **viju TV1000 action** — Connection
 - **viju TV1000 action** — HTTP 403 — HTTP 403
 - **viju TV1000 russkoe** — Connection
-- **viju+ Sport** — HTTP 403 — HTTP 403
-- **VIVA Russia** — TLS
 - **Waseb TV** — Timeout
-- **Willow Sports 2** — HTTP 403 — HTTP 403
 - **Zee 24 Ghanta** — Timeout
 - **Zee Bangla** — HTTP 403 — HTTP 403
 - **Zee Bangla** — Timeout
@@ -1777,8 +1196,7 @@ None.
 - **Cuckold** — HTTP 444 — HTTP 444
 - **Exxxotica TV** — HTTP 444 — HTTP 444
 - **Fap TV 6** — HTTP 444 — HTTP 444
-- **Gay Latin** — HTTP 503 — HTTP 503
-- **Hookup Hotshot** — HTTP 503 — HTTP 503
+- **Kelly Divine** — HTTP 503 — HTTP 503
 - **Latina** — HTTP 444 — HTTP 444
 - **LEO TV** — HTTP 444 — HTTP 444
 - **Live Cams** — HTTP 444 — HTTP 444
@@ -1790,108 +1208,121 @@ None.
 - **Penthouse TV** — HTTP 444 — HTTP 444
 - **Pink Erotic 1** — HTTP 444 — HTTP 444
 - **Pink Erotic 5** — HTTP 444 — HTTP 444
-- **PORNBOX 4K: SPY FAM** — HTTP 503 — HTTP 503
-- **PORNBOX GAY: BEEFCAKE HUNTER** — HTTP 503 — HTTP 503
+- **PORNBOX 4K: BBC PIE** — HTTP 503 — HTTP 503
+- **PORNBOX 4K: CUM** — HTTP 503 — HTTP 503
+- **PORNBOX 4K: JAYS POV** — HTTP 503 — HTTP 503
+- **PORNBOX 4K: SPANK MONSTER** — HTTP 503 — HTTP 503
+- **PORNBOX 4K: TINY** — HTTP 503 — HTTP 503
+- **PORNBOX GAY: BOY FUN** — HTTP 503 — HTTP 503
 - **PORNBOX GAY: MAN** — HTTP 503 — HTTP 503
 - **PORNBOX: 1111 CUSTOMS** — HTTP 503 — HTTP 503
 - **PORNBOX: ADULT TIME** — HTTP 503 — HTTP 503
-- **PORNBOX: ALEX LEGEND** — HTTP 503 — HTTP 503
 - **PORNBOX: ALL GROUP SEX** — HTTP 503 — HTTP 503
 - **PORNBOX: AMATEUR EURO** — HTTP 503 — HTTP 503
 - **PORNBOX: ATK GIRLFRIENDS** — HTTP 503 — HTTP 503
 - **PORNBOX: AV TAXI** — HTTP 503 — HTTP 503
 - **PORNBOX: BABES** — HTTP 503 — HTTP 503
-- **PORNBOX: BANG BROS NETWORK** — HTTP 503 — HTTP 503
 - **PORNBOX: BIG BOOTY CITY** — HTTP 503 — HTTP 503
 - **PORNBOX: BLOW ME POV** — HTTP 503 — HTTP 503
-- **PORNBOX: BRAZZERS** — HTTP 503 — HTTP 503
+- **PORNBOX: BRATTY SIS** — HTTP 503 — HTTP 503
 - **PORNBOX: BUMS BUS** — HTTP 503 — HTTP 503
-- **PORNBOX: DAGFS** — HTTP 503 — HTTP 503
+- **PORNBOX: CASTING COUCH** — HTTP 503 — HTTP 503
+- **PORNBOX: DDF BUSTY** — HTTP 503 — HTTP 503
+- **PORNBOX: DEEPER** — HTTP 503 — HTTP 503
+- **PORNBOX: DIGITAL PLAYGROUND** — HTTP 503 — HTTP 503
 - **PORNBOX: DOGFART NETWORK** — HTTP 503 — HTTP 503
+- **PORNBOX: DORCEL CLUB** — HTTP 503 — HTTP 503
 - **PORNBOX: DREAMROOM** — HTTP 503 — HTTP 503
 - **PORNBOX: FAKE HOSTEL** — HTTP 503 — HTTP 503
 - **PORNBOX: FAKE TAXI** — HTTP 503 — HTTP 503
-- **PORNBOX: FAMILY STROKES** — HTTP 503 — HTTP 503
 - **PORNBOX: FAMILY SWAP XXX** — HTTP 503 — HTTP 503
+- **PORNBOX: FAPADOO** — HTTP 503 — HTTP 503
 - **PORNBOX: FILTHY KINGS** — HTTP 503 — HTTP 503
 - **PORNBOX: FIRST ANAL QUEST** — HTTP 503 — HTTP 503
-- **PORNBOX: FIRST CLASS POV** — HTTP 503 — HTTP 503
 - **PORNBOX: FIT 18** — HTTP 503 — HTTP 503
-- **PORNBOX: GANGBANG CREAMPIE** — HTTP 503 — HTTP 503
-- **PORNBOX: GOTMYLF** — HTTP 503 — HTTP 503
-- **PORNBOX: HER LIMIT** — HTTP 503 — HTTP 503
+- **PORNBOX: HENTAINED** — HTTP 503 — HTTP 503
 - **PORNBOX: HOLED** — HTTP 503 — HTTP 503
 - **PORNBOX: HORNY DREAM BABEZ** — HTTP 503 — HTTP 503
 - **PORNBOX: HUSSIE PASS** — HTTP 503 — HTTP 503
 - **PORNBOX: INTERRACIAL PASS** — HTTP 503 — HTTP 503
-- **PORNBOX: KINKY SPA** — HTTP 503 — HTTP 503
-- **PORNBOX: LETHAL TEENS** — HTTP 503 — HTTP 503
-- **PORNBOX: LIFE SELECTOR** — HTTP 503 — HTTP 503
-- **PORNBOX: LOVE HER FEET** — HTTP 503 — HTTP 503
-- **PORNBOX: LUBED** — HTTP 503 — HTTP 503
+- **PORNBOX: JOI BABES** — HTTP 503 — HTTP 503
+- **PORNBOX: KINKY FAMILY** — HTTP 503 — HTTP 503
+- **PORNBOX: KINKY INLAWS** — HTTP 503 — HTTP 503
+- **PORNBOX: LETS DOE IT** — HTTP 503 — HTTP 503
+- **PORNBOX: LOVE HOME PORN** — HTTP 503 — HTTP 503
+- **PORNBOX: LUBED** — HTTP 429 — HTTP 429
+- **PORNBOX: LW PRODUCTIONS** — HTTP 429 — HTTP 429
 - **PORNBOX: MANO JOB** — HTTP 503 — HTTP 503
 - **PORNBOX: MAX J** — HTTP 503 — HTTP 503
-- **PORNBOX: MOM TEACH SEX** — HTTP 503 — HTTP 503
-- **PORNBOX: MOM XXX** — HTTP 503 — HTTP 503
-- **PORNBOX: MY 18 TEENS** — HTTP 503 — HTTP 503
-- **PORNBOX: MY FAMILY PIES** — HTTP 503 — HTTP 503
+- **PORNBOX: MOFOS** — HTTP 429 — HTTP 429
+- **PORNBOX: MOM TEACH SEX** — HTTP 429 — HTTP 429
+- **PORNBOX: MOM XXX** — HTTP 429 — HTTP 429
+- **PORNBOX: MY 18 TEENS** — HTTP 429 — HTTP 429
 - **PORNBOX: MY LIFE IN MIAMI** — HTTP 503 — HTTP 503
-- **PORNBOX: MYLF** — HTTP 503 — HTTP 503
+- **PORNBOX: MY PERVY FAMILY** — HTTP 503 — HTTP 503
 - **PORNBOX: NEW SENSATIONS** — HTTP 503 — HTTP 503
 - **PORNBOX: NF BUSTY** — HTTP 503 — HTTP 503
-- **PORNBOX: PASSION** — HTTP 503 — HTTP 503
-- **PORNBOX: PERV MOM** — HTTP 503 — HTTP 503
+- **PORNBOX: NUBILE FILMS** — HTTP 503 — HTTP 503
 - **PORNBOX: POOKSI** — HTTP 503 — HTTP 503
-- **PORNBOX: PORN WORLD HARDCORE** — HTTP 503 — HTTP 503
-- **PORNBOX: PRIVATE** — HTTP 503 — HTTP 503
-- **PORNBOX: PRIVATE SOCIETY** — HTTP 503 — HTTP 503
+- **PORNBOX: PORNHOCHIC** — HTTP 429 — HTTP 429
+- **PORNBOX: POV MASTERS** — HTTP 429 — HTTP 429
+- **PORNBOX: PRIVATE** — HTTP 429 — HTTP 429
+- **PORNBOX: PRIVATE SOCIETY** — HTTP 429 — HTTP 429
+- **PORNBOX: PUBA** — HTTP 503 — HTTP 503
+- **PORNBOX: PUBLIC AGENT** — HTTP 429 — HTTP 429
 - **PORNBOX: PURE MATURE** — HTTP 503 — HTTP 503
-- **PORNBOX: REALITY JUNKIES** — HTTP 503 — HTTP 503
+- **PORNBOX: RAW ATTACK** — HTTP 503 — HTTP 503
 - **PORNBOX: REALITY KINGS** — HTTP 503 — HTTP 503
-- **PORNBOX: STROKIES** — HTTP 503 — HTTP 503
+- **PORNBOX: SLIM** — HTTP 429 — HTTP 429
+- **PORNBOX: SOFIE MARIE XXX** — HTTP 503 — HTTP 503
+- **PORNBOX: SUGAR BABES TV** — HTTP 429 — HTTP 429
 - **PORNBOX: SWEETHEART PORN** — HTTP 503 — HTTP 503
+- **PORNBOX: THE WHITE BOXXX** — HTTP 429 — HTTP 429
 - **PORNBOX: TRUE AMATEURS** — HTTP 503 — HTTP 503
-- **PORNBOX: TWISTY** — HTTP 503 — HTTP 503
-- **Princess Cum** — HTTP 503 — HTTP 503
+- **PORNBOX: TWISTY** — HTTP 429 — HTTP 429
 - **Pure Babes** — HTTP 444 — HTTP 444
-- **Pure Taboo** — HTTP 503 — HTTP 503
+- **Rated** — HTTP 503 — HTTP 503
 - **Rated 3** — HTTP 503 — HTTP 503
 - **Real Wife Stories** — HTTP 503 — HTTP 503
 - **Reality Kings** — HTTP 503 — HTTP 503
+- **Sexto Sento** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: ABELLA DANGER** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: ADRIANA CHECHIK** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: ANGELA WHITE** — HTTP 503 — HTTP 503
-- **STARS EXCLUSIVE: AUGUST AMES** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: AUTUMN FALLS** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: BLAKE BLOSSOM** — HTTP 503 — HTTP 503
-- **STARS EXCLUSIVE: ELSA JEAN** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: DANI DANIELS** — HTTP 429 — HTTP 429
 - **STARS EXCLUSIVE: EMILY WILLIS** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: EVA LOVIA** — HTTP 503 — HTTP 503
-- **STARS EXCLUSIVE: LANA RHOADES** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: GINA VALENTINA** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: LENA PAUL** — HTTP 503 — HTTP 503
-- **STARS EXCLUSIVE: LISA ANN** — HTTP 503 — HTTP 503
-- **STARS EXCLUSIVE: MADISON IVY** — HTTP 503 — HTTP 503
-- **STARS EXCLUSIVE: NICOLE ANISTON** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: LISA ANN** — HTTP 429 — HTTP 429
+- **STARS EXCLUSIVE: MADISON IVY** — HTTP 429 — HTTP 429
+- **STARS EXCLUSIVE: MIA MALKOVA** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: RILEY REID** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: UMA JOLIE** — HTTP 503 — HTTP 503
+- **Teen Red TV** — HTTP 503 — HTTP 503
+- **Tiny** — HTTP 503 — HTTP 503
 - **True Anal** — HTTP 503 — HTTP 503
+- **True Anal** — HTTP 429 — HTTP 429
 - **Uniform** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: BIGTITTYGOTHEGG** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: CARLACUTE** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: CHERRY GRACE** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: CHESSIE RAE** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: DIANA DANIELS** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: ELLA KOJIRO** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: DIANA DANIELS** — HTTP 429 — HTTP 429
 - **VERIFIED AMATEURS: LEAH MEOW** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: MIKANIKA69** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: LUXURYGIRL** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: MIKANIKA69** — HTTP 429 — HTTP 429
 - **VERIFIED AMATEURS: MINI DIVA** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: MOLLYREDWOLF** — HTTP 429 — HTTP 429
 - **VERIFIED AMATEURS: NOFACEGIRL** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: NOTSOAMATEUR** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: NYNA FERRAGNI** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: PAMSNUSNU** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: PURPLE BITCH** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: SECRETCRUSH** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: SHAIDEN ROUGE** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: SOLAZOLA** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: REISLIN** — HTTP 429 — HTTP 429
+- **VERIFIED AMATEURS: SECRETCRUSH** — HTTP 429 — HTTP 429
+- **VERIFIED AMATEURS: SOLAZOLA** — HTTP 429 — HTTP 429
 - **VERIFIED AMATEURS: TESSA WINTERS** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: TINNA ANGEL** — HTTP 503 — HTTP 503
-- **Veronica Avluv** — HTTP 503 — HTTP 503
 - **Vivid TV Europe** — HTTP 444 — HTTP 444
 - **Vixen** — HTTP 444 — HTTP 444
+- **Wank It Now** — HTTP 503 — HTTP 503
