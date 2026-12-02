@@ -28,12 +28,12 @@ def main():
         # Reorganization runs after probing and can change playlist bytes.
         # Bind the report to the final, post-policy playlist.
         fingerprint = hashlib.sha256(PLAYLIST.read_bytes()).hexdigest()
-        pattern = r"(?m)^- International-Playlist\\.m3u SHA-256: \\*\\*[0-9a-f]{64}\\*\\*$"
+        pattern = r"(?m)^- International-Playlist\.m3u SHA-256: \*\*[0-9a-f]{64}\*\*$"
         replacement = f"- International-Playlist.m3u SHA-256: **{fingerprint}**"
         if re.search(pattern, report):
             report = re.sub(pattern, replacement, report, count=1)
         else:
-            report = report.replace("- Bangladesh check date:", replacement + "\\n- Bangladesh check date:", 1)
+            report = report.replace("- Bangladesh check date:", replacement + "\n- Bangladesh check date:", 1)
         REPORT.write_text(report, encoding="utf-8")
     recovered = validate_published_recovery_report(text, report, history)
     print(
