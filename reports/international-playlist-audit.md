@@ -1,19 +1,19 @@
 # International Playlist Organization Audit
 
-- Entries before: 4011
-- Entries after: 4011
-- Channel names normalized: 0
+- Entries before: 4004
+- Entries after: 4004
+- Channel names normalized: 1
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
-- Additional same-channel streams moved to Backup: 694
-- Original Backup/Backups and protected queue rows examined: 2267
-- Matching alternate streams retained in Backup: 203
-- True orphan Backup rows evaluated: 153
-- Eligible orphan Backup rows promoted to primary: 0
+- Additional same-channel streams moved to Backup: 757
+- Original Backup/Backups and protected queue rows examined: 2264
+- Matching alternate streams retained in Backup: 136
+- True orphan Backup rows evaluated: 132
+- Eligible orphan Backup rows promoted to primary: 4
 - Clearly identified Adult orphans restored to Adult: 0
-- Ineligible/unclassified orphan Backup rows retained: 153
-- Policy-ineligible matching Backup alternates moved to Review: **1911**
+- Ineligible/unclassified orphan Backup rows retained: 128
+- Policy-ineligible matching Backup alternates moved to Review: **1996**
 - Bangladesh and Pakistan use fixed country groups and accept all genres; India uses fixed Indian groups, excludes News/Religious/Education/Knowledge/Business/Finance/Farming, and permits Kids/Sports.
 - All other countries are Movies/Music only. A dedicated non-fixed country group requires at least five unique primary identities; Backup and Review never count.
 - Legacy Fashion TV and Adult entries remain protected; new Fashion TV discoveries are not eligible. Ineligible, ambiguous and unknown-country rows are quarantined in Review.
@@ -24,8 +24,8 @@
 
 ## Removal summary
 
-- ambiguous channel ID moved to Review: 16
-- duplicate channel stream moved to Backup: 694
+- ambiguous channel ID moved to Review: 17
+- duplicate channel stream moved to Backup: 757
 
 ## Protected Backup/Review/Not Playing entries preserved (policy would have removed them)
 
@@ -37,7 +37,7 @@
 - Brazil: 13
 - Bulgaria: 21
 - Canada: 30
-- Chile: 9
+- Chile: 10
 - China: 7
 - Colombia: 9
 - Costa Rica: 8
@@ -47,13 +47,13 @@
 - Germany: 72
 - Greece: 9
 - Hungary: 15
-- Indian Bangla: 36
-- Indian Entertainment: 260
-- Indian Movies: 77
+- Indian Bangla: 34
+- Indian Entertainment: 245
+- Indian Movies: 73
 - Indian Music: 63
-- International: 103
-- Iran: 13
-- Italy: 22
+- International: 99
+- Iran: 12
+- Italy: 21
 - Kids: 6
 - Lebanon: 6
 - Mexico: 12
@@ -62,22 +62,22 @@
 - Pakistani: 33
 - Panama: 5
 - Paraguay: 5
-- Peru: 8
+- Peru: 7
 - Poland: 21
 - Romania: 30
-- Russia: 51
+- Russia: 49
 - Saudi Arabia: 10
-- Spain: 14
-- Sports: 14
+- Spain: 15
+- Sports: 13
 - Sweden: 49
 - Türkiye: 13
 - Ukraine: 12
 - United Kingdom: 19
-- United States: 167
+- United States: 157
 - Uzbekistan: 5
 - Vietnam: 9
-- Review: 1370
-- Backup: 897
-- Adult: 329
+- Review: 1367
+- Backup: 893
+- Adult: 368
 - DO: 10
 - Fashion TV: 1
