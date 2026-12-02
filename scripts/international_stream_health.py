@@ -452,6 +452,13 @@ def _review_recovery_target(info: str, original_group: str,
         for group in international_policy.discovery.COUNTRY_NAMES.values()
     )
     primary_groups.update({"international movies", "international music"})
+    # A successful probe does not make a policy-ineligible genre acceptable.
+    # These legacy categories must remain quarantined in Review; only a stream
+    # whose former group is still permitted by the current International policy
+    # may be restored automatically.
+    if original_key in {"news", "fashion tv", "documentary & wildlife", "kids", "religious", "sports"}:
+        return None
+
     if original_key in primary_groups:
         target = original_group.strip()
         # The stream checker has independently verified that this endpoint works.
