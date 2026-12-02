@@ -858,7 +858,7 @@ def main() -> int:
         f"Generated: **{datetime.now(BD_TZ).isoformat(timespec='seconds')}** (Asia/Dhaka)", "",
         "- Sources: Bangladesh + India + Pakistan iptv-org country feeds",
         "- **Discovery scope: Bangladesh, India and Pakistan source feeds. Feed context sets content-policy scope; country metadata is retained as supplied and is not a discovery gate.**",
-        "- Bangladesh channels of all genres are eligible. Indian News, Kids, Education, Knowledge, Business/Finance and all Religious channels are prohibited in this IPTV playlist; Indian Sports channels are allowed.",
+        "- Bangladesh channels of all genres are eligible. Indian and Pakistani candidates must be dedicated Music, Movies or Entertainment channels; News, Sports, Kids, Religious, Education/Knowledge, Business/Finance, Documentary/Wildlife and all other genres are prohibited.",
         f"- Previously admitted prohibited Indian queue rows purged: **{len(purged_existing)}**",
         f"- Existing orphan New Backups moved to New Channels: **{len(moved_to_channels)}**",
         f"- Existing New Channels moved to New Backups because a primary channel already exists: **{len(moved_to_backups)}**",
