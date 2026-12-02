@@ -7,6 +7,7 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 
 # Fresh paired discovery recovery run: 2026-11-20 (no policy change).
 # Owner-requested paired recovery verification: 2026-12-02.
+# [manual-international-discovery] Retry after baseline-preservation and Review-sort validator fixes (2026-12-02).
 
 # Serialize complete workflow runs, including the daily guard. Without this,
 # two simultaneous manual dispatches can each see the other as active and both
