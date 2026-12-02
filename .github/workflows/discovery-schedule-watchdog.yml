@@ -1,4 +1,5 @@
 name: Discovery Schedule Watchdog
+# [manual-watchdog-check] Verify post-maintenance EPG fingerprints and shared-writer recovery on 2026-12-02.
 # GitHub schedule events are best-effort and may be delayed or dropped.
 # Independent checkpoints and owner-triggered workflow_dispatch recover missed
 # production jobs throughout the Bangladesh morning. Avoid workflow_run fan-out:
