@@ -58,7 +58,7 @@ def parse_playlist(text):
             continue
         a = attrs(line)
         entries.append({
-            "start": i, "end": j, "extinf": line, "url": lines[j].strip(), "block": tuple(lines[i:j + 1]),
+            "start": i, "end": j, "extinf": line, "url": lines[j].strip(), "block": tuple(lines[i:j + 1]), "block": tuple(lines[i:j + 1]),
             "name": (a.get("tvg-name") or display_name(line)).strip(),
             "display": display_name(line), "group": a.get("group-title", "").strip(),
             "logo": a.get("tvg-logo", "").strip(), "attrs": a
