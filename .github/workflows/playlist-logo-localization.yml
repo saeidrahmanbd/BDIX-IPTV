@@ -67,7 +67,10 @@ permissions:
 
 jobs:
   daily_guard:
-    if: github.event_name != 'push'
+    # Completion callbacks from push/dispatch runs are already covered by the
+    # originating push or manual action; only scheduled writers need a callback
+    # to wake the logo recovery check.
+    if: github.event_name != 'push' && (github.event_name != 'workflow_run' || github.event.workflow_run.event == 'schedule')
     runs-on: ubuntu-latest
     permissions:
       actions: read
@@ -95,7 +98,11 @@ jobs:
     needs: daily_guard
     # Explicit source/tooling pushes should run immediately even if the daily guard
     # already saw a manual run today; playlist/logo-only commits do not match push paths.
-    if: always() && ((github.event_name == 'push' && !contains(github.event.head_commit.message, '[logo-localization]')) || (github.event_name != 'push' && needs.daily_guard.outputs.should_run == 'true'))
+    if: >-
+      always() &&
+      (github.event_name != 'workflow_run' || github.event.workflow_run.event == 'schedule') &&
+      ((github.event_name == 'push' && !contains(github.event.head_commit.message, '[logo-localization]')) ||
+       (github.event_name != 'push' && needs.daily_guard.outputs.should_run == 'true'))
     permissions:
       contents: write
     # Shared main-branch writer queue. Set on the writing job, not the workflow,
