@@ -436,3 +436,4 @@ jobs:
           if-no-files-found: warn
           retention-days: 14
 # Recovery verification trigger: 2026-12-02
+# Trigger targeted recovery check: [manual-iptv-maintenance] run maintenance verification
