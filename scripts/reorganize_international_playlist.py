@@ -520,7 +520,7 @@ def main():
         if row.get("was_review"):
             remaining_backup_rows.append(row)
             continue
-        if original_group not in {"backup", "backups"}:
+        if original_group not in {"backup", "backups", "new backup", "new backups"}:
             remaining_backup_rows.append(row)
             continue
         ident = (row["country"], row["key"])
