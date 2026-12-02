@@ -515,7 +515,7 @@ def main():
   raise SystemExit("Obsolete discovery queue categories remain in the International registry; reconcile them before publication.")
  existing_groups={attrs(block[0]).get("group-title","").strip() for block in existing if attrs(block[0]).get("group-title","").strip()}
  new_groups={attrs(row[0]).get("group-title","").strip() for row in additions if attrs(row[0]).get("group-title","").strip()}
- registry=category_registry(existing_groups | new_groups)
+ registry=group_order_policy.merge_order(set(old_registry) | existing_groups | new_groups)
  rank={str(group).casefold():i for i,group in enumerate(registry)}
  normalized=[list(block) for block in existing]
  def insert_group(group,rows):
