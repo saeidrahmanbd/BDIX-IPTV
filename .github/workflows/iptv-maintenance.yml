@@ -10,6 +10,11 @@ on:
     branches: [main]
     paths:
       - .github/workflows/iptv-maintenance.yml
+      - config/iptv-group-order.json
+      - scripts/iptv_group_order.py
+      - scripts/international_group_order.py
+      - tests/test_iptv_group_order.py
+      - tests/test_international_group_order.py
       - IPTV-Playlist.m3u
       - International-Playlist.m3u
       - scripts/maintenance_helpers.py
@@ -152,6 +157,8 @@ jobs:
             scripts/restore_protected_review.py \
             scripts/audit_playlist.py \
             scripts/playlist_order_policy.py \
+            scripts/iptv_group_order.py \
+            scripts/international_group_order.py \
             scripts/pre_publish_gate.py \
             scripts/reconcile_backup_metadata_exact_id.py \
             scripts/country_verification.py \
@@ -203,6 +210,10 @@ jobs:
           python -m unittest discover -s tests -p 'test_country_verification.py'
           python -m unittest discover -s tests -p 'test_migrate_logo_unset.py'
           python -m unittest discover -s tests -p 'test_international_protected_guard.py'
+          python -m unittest discover -s tests -p 'test_iptv_group_order.py'
+          python -m unittest discover -s tests -p 'test_international_group_order.py'
+          python scripts/iptv_group_order.py
+          python scripts/international_group_order.py
       - name: Run maintenance
         shell: bash
         run: |
@@ -318,6 +329,9 @@ jobs:
               echo "Pre-publish gate status: $GATE_STATUS"
               exit 1
             fi
+            # Both playlist contracts are independent and fail closed before publication.
+            python scripts/iptv_group_order.py
+            python scripts/international_group_order.py
             git add IPTV-Playlist.m3u International-Playlist.m3u reports/ logos/ assets/dashboard.svg
             python -c 'import sys; sys.path.insert(0,"scripts"); from pathlib import Path; from collections import Counter; from stream_url_identity import stream_url_key; p=Path("IPTV-Playlist.m3u"); urls=[stream_url_key(s) for s in (x.strip() for x in p.read_text(encoding="utf-8",errors="replace").splitlines()) if s.startswith(("http://","https://"))]; d=[u for u,n in Counter(urls).items() if n>1]; print(f"::error::Duplicate stream URLs remain: {len(d)} unique URLs are repeated.") if d else print(f"URL uniqueness check passed: {len(urls)} stream URLs, 0 duplicates."); raise SystemExit(1 if d else 0)'
             if git diff --cached --quiet; then echo 'No maintenance changes to publish.'; exit 0; fi
