@@ -102,6 +102,11 @@ def validate_playlist(path=None):
 def main():
     validate_playlist()
     print("International permanent group order: PASS")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
 
 
 def validate_order(registry, groups_seen):
