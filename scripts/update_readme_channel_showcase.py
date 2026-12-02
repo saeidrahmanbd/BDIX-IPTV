@@ -18,12 +18,12 @@ GROUPS = [
     ("Indian Movies", "🇮🇳 Indian Movies"),
     ("Indian Music", "🇮🇳 Indian Music"),
     ("Indian Entertainment", "🇮🇳 Indian Entertainment"),
-    ("Pakistani", "🇵🇰 Pakistan"),
+    ("Pakistani", "🇵🇰 Pakistani"),
+    ("Sports", "🏅 Sports"),
     ("International", "🌐 International"),
     ("Documentaries", "🌿 Documentaries"),
     ("Kids", "🧸 Kids"),
     ("Religious", "🕌 Religious"),
-    ("Sports", "🏅 Sports"),
 ]
 RAW_PREFIX = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/"
 FEATURED_CHANNELS = {
