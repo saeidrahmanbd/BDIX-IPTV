@@ -513,15 +513,18 @@ class GitHubActions:
 
         local_start = datetime.combine(target, datetime.min.time(), tzinfo=BD_TZ)
         local_end = local_start + timedelta(days=1, seconds=-1)
-        utc_start = local_start.astimezone(timezone.utc).date()
-        utc_end = local_end.astimezone(timezone.utc).date()
-        created = f"{utc_start.isoformat()}..{utc_end.isoformat()}"
+        utc_start = local_start.astimezone(timezone.utc)
+        utc_end = local_end.astimezone(timezone.utc)
+        created = (
+            f"{utc_start.strftime('%Y-%m-%dT%H:%M:%SZ')}.."
+            f"{utc_end.strftime('%Y-%m-%dT%H:%M:%SZ')}"
+        )
         path = f"actions/workflows/{quote(workflow_file)}/runs"
         all_runs: list[dict[str, Any]] = []
-        # The newest 200 same-day runs are enough to find active work and recent
-        # successful owners in normal operation. A hard cap prevents bursts of
-        # commits/guard-only callbacks from exhausting the installation API quota.
-        max_pages = 2
+        # The REST endpoint supports up to 1,000 results per search. Use the
+        # exact Bangladesh-day UTC window so yesterday's UTC runs do not crowd
+        # out today's owner, then paginate the complete same-day history.
+        max_pages = 10
         for page in range(1, max_pages + 1):
             result = self.request("GET", f"{path}?per_page=100&page={page}&created={quote(created)}")
             page_runs = result.get("workflow_runs", []) if isinstance(result, dict) else []
@@ -531,10 +534,11 @@ class GitHubActions:
                 break
         else:
             if total_count > max_pages * 100:
-                print(
-                    f"::warning::Run history for {workflow_file} exceeded the "
-                    f"{max_pages * 100}-run safety window; using the newest "
-                    "200 same-day runs to protect the GitHub API quota."
+                raise RuntimeError(
+                    f"Workflow history for {workflow_file} contains {total_count} "
+                    "runs in one Bangladesh date, exceeding the 1,000-run safety "
+                    "limit. Refusing to make a duplicate-sensitive owner decision "
+                    "from incomplete history."
                 )
         self._workflow_runs_cache[cache_key] = all_runs
         return all_runs
