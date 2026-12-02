@@ -352,6 +352,33 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertEqual(self.classify(name, group, "IN", tvg_id)[0], expected)
 
+    def test_indian_prohibited_genres_override_curated_groups_during_reorganization(self):
+        examples = [
+            ("TV9 Bangla", "Indian Bangla", "TV9Bangla.in@SD"),
+            ("Aaj Tak", "Indian Bangla", "AajTak.in@SD"),
+            ("Madani TV", "Indian Entertainment", "MadaniTV.in@SD"),
+            ("Education TV", "Indian Entertainment", "EducationTV.in@SD"),
+            ("Discovery Turbo", "Documentary & Wildlife", "DiscoveryTurbo.in@SD"),
+        ]
+        for name, group, tvg_id in examples:
+            attrs = {"group-title": group, "tvg-country": "IN", "tvg-id": tvg_id}
+            with self.subTest(name=name):
+                self.assertEqual(
+                    reorg.classify(attrs, name, group, "IN"),
+                    ("Review", None, None),
+                )
+
+    def test_indian_news_in_curated_indian_bangla_group_is_quarantined(self):
+        attrs = {
+            "group-title": "Indian Bangla",
+            "tvg-country": "IN",
+            "tvg-id": "TV9Bangla.in@SD",
+        }
+        self.assertEqual(
+            reorg.classify(attrs, "TV9 Bangla", "Indian Bangla", "IN"),
+            ("Review", None, None),
+        )
+
     def test_indian_documentary_legacy_rows_are_quarantined_before_curated_group_preservation(self):
         attrs = {
             "group-title": "Documentary & Wildlife",

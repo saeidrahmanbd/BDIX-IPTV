@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Reorganize International-Playlist.m3u with strict naming, country and content rules."""
+# Regression: apply Indian exclusions before preserving curated destination groups.
 # Manual recovery marker: rerun orphan Backup migration after audit-policy update.
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -288,10 +289,25 @@ def classify(a, name, group, country, promote_backup=False):
     if country == "IN" and key in {"travelxp", "travelxphd", "travelxpenglish", "travelxpbangla"}:
         return "Review", None, None
 
-    # India-specific genre exclusions also apply to legacy Documentary rows.
-    # Do this before curated-group preservation so a prohibited Indian documentary
-    # (for example Discovery Turbo) cannot remain active or be promoted out of Review.
-    if country == "IN" and group_key in {"documentary & wildlife", "documentary and wildlife"}:
+    prohibited = re.compile(r"\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\b", re.I)
+
+    # Apply International's Indian News/Religious/Documentary/Education exclusions
+    # before curated-group preservation. Otherwise a prohibited legacy row (e.g. TV9
+    # Bangla or Discovery Turbo) can remain active merely because it sits in a fixed group.
+    if country == "IN" and (
+        NEWS_RE.search(joined)
+        or discovery.NEWS_NAME_RE.search(joined)
+        or discovery.NEWS_BRAND_RE.search(joined)
+        or group_key == "news"
+        or NON_ISLAM_RE.search(joined)
+        or ISLAM_RE.search(joined)
+        or discovery.RELIGIOUS_RE.search(joined)
+        or discovery.ISLAMIC_RE.search(joined)
+        or group_key in {"religious", "religion", "faith", "devotional"}
+        or DOC_RE.search(joined)
+        or group_key in {"documentary & wildlife", "documentary and wildlife"}
+        or prohibited.search(joined + " " + group + " " + str(a.get("tvg-content", "")))
+    ):
         return "Review", None, None
 
     # Enforce India's explicit exclusions even inside owner-curated primary groups.
@@ -369,7 +385,6 @@ def classify(a, name, group, country, promote_backup=False):
         return "Pakistani", infer_kind(name, group, a), None
 
     if country == "IN" or group in INDIAN_GROUPS:
-        prohibited = re.compile(r"\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\b", re.I)
         if (NEWS_RE.search(joined) or group_key == "news" or NON_ISLAM_RE.search(joined)
                 or ISLAM_RE.search(joined) or discovery.RELIGIOUS_RE.search(joined)
                 or group_key == "religious" or DOC_RE.search(joined)
