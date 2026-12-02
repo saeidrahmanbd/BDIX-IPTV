@@ -102,7 +102,7 @@ jobs:
           git fetch origin main
           CURRENT_MAIN_SHA="$(git rev-parse FETCH_HEAD)"
           if [[ "${GITHUB_SHA}" != "$CURRENT_MAIN_SHA" ]]; then
-              CHANGED_INPUTS="$(git diff --name-only "${GITHUB_SHA}..${CURRENT_MAIN_SHA}" | grep -E '^(IPTV-Playlist\.m3u|International-Playlist\.m3u|\.github/workflows/epg-refresh\.yml|reports/epg-channel-mapping\.csv|scripts/([^/]*epg[^/]*\.py|official_epg_sources\.py|validate_report_freshness\.py|generate_dashboard\.py)|tests/test_(epg_[^/]*|[^/]*epg[^/]*|iptv_org_epg_targeting|report_freshness|dashboard_freshness)\.py|docs/requirements\.txt)$' || true)"
+              CHANGED_INPUTS="$(git diff --name-only "${GITHUB_SHA}..${CURRENT_MAIN_SHA}" | grep -E '^(IPTV-Playlist\.m3u|International-Playlist\.m3u|\.github/workflows/epg-refresh\.yml|reports/epg-channel-mapping\.csv|scripts/(discovery_schedule_guard\.py|[^/]*epg[^/]*\.py|official_epg_sources\.py|validate_report_freshness\.py|generate_dashboard\.py)|tests/test_(epg_[^/]*|[^/]*epg[^/]*|iptv_org_epg_targeting|report_freshness|dashboard_freshness)\.py|docs/requirements\.txt)$' || true)"
             if [[ -n "$CHANGED_INPUTS" ]]; then
               echo 'skip=true' >> "$GITHUB_OUTPUT"
               echo "::notice::Skipping superseded EPG refresh because newer commits changed EPG inputs or code."
