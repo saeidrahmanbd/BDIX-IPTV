@@ -249,12 +249,11 @@ jobs:
             python scripts/maintenance_helpers.py canonicalize-extinf
             # Cross-playlist metadata repair can still change IPTV rows.
             # no structural IPTV mutation, queue promotion or regrouping is permitted.
-            # Cross-playlist backfill first; the IPTV-specific backfill then
-            # applies its final exact-ID/category corrections. The cross-playlist
-            # pass is idempotent after the IPTV pass, so both reports fingerprint
-            # the final playlist bytes.
-            python scripts/backfill_cross_playlist_metadata.py
+            # IPTV-specific backfill mutates country/language metadata first.
+            # Cross-playlist backfill runs after it and writes the final combined
+            # fingerprint report against both completed playlist byte streams.
             python scripts/iptv_metadata_backfill.py
+            python scripts/backfill_cross_playlist_metadata.py
             # This audits/repairs image files only and does not rewrite playlist metadata.
             python scripts/repair_logo_asset_technical_quality.py --fix --max-dimension 1024 --max-bytes 153600
             python scripts/verify_international_protected.py verify
