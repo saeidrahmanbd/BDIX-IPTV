@@ -151,17 +151,6 @@ def is_production_run(run: dict[str, Any]) -> bool:
 
 
 def is_active_production_run(run: dict[str, Any]) -> bool:
-    """Treat queued production dispatches/schedules as owners, not PR/callback noise."""
-    if not is_production_run(run):
-        return False
-    status = str(run.get("status") or "").casefold()
-    if status in {"in_progress", "waiting"}:
-        return True
-    event = str(run.get("event") or "").casefold()
-    return status in {"queued", "pending"} and event in {"schedule", "workflow_dispatch", "push"}
-
-
-def is_active_production_run(run: dict[str, Any]) -> bool:
     """Treat active or queued production writer events as daily slot owners."""
     if not is_production_run(run):
         return False
