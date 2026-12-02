@@ -127,7 +127,19 @@ def stable_group_order(lines):
             prefix.append(line)
     if current is not None:
         blocks.append(current)
-    blocks.sort(key=lambda block: rank.get(attrs(block[0]).get("group-title", "").strip().casefold(), len(rank)))
+    def natural_name(value):
+        return tuple(int(part) if part.isdigit() else part.casefold()
+                     for part in re.split(r"(\\d+)", value or ""))
+
+    def block_sort_key(block):
+        info = block[0]
+        group = attrs(info).get("group-title", "").strip()
+        name = (attrs(info).get("tvg-name") or info.rsplit(",", 1)[-1]).strip()
+        url = next((line.strip() for line in block[1:]
+                    if line.strip().startswith(("http://", "https://"))), "")
+        return (rank.get(group.casefold(), len(rank)), natural_name(name), url.casefold())
+
+    blocks.sort(key=block_sort_key)
     return prefix + [line for block in blocks for line in block]
 
 def reconcile_international_registry(lines):
