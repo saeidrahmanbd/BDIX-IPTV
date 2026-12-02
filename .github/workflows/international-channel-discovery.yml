@@ -15,7 +15,7 @@ concurrency:
   queue: max
 # [manual-international-discovery] Owner-approved one-time reorganization after orphan-migration policy merge.
 # Dedicated International discovery and country/genre grouping owner.
-# Candidates and reorganization are validated before the playlist is published.
+# New candidates are appended without rewriting or reordering existing playlist rows.
 on:
   push:
     branches: [main]
@@ -28,7 +28,6 @@ on:
       - 'scripts/validate_international_playlist.py'
       - 'scripts/validate_discovery_run.py'
       - 'tests/test_discovery_run_validation.py'
-      - 'scripts/reorganize_international_playlist.py'
       - 'scripts/international_group_order.py'
       - 'config/international-group-order.json'
       - 'tests/test_international_group_order.py'
@@ -88,7 +87,7 @@ jobs:
       - name: Test permanent International group order
         run: python -m unittest discover -s tests -p 'test_international_group_order.py'
       - name: Compile discovery and validation scripts
-        run: python -m py_compile scripts/country_verification.py scripts/discover_international_channels.py scripts/reorganize_international_playlist.py scripts/validate_international_playlist.py scripts/validate_discovery_run.py scripts/verify_international_protected.py scripts/international_group_order.py
+        run: python -m py_compile scripts/country_verification.py scripts/discover_international_channels.py scripts/validate_international_playlist.py scripts/validate_discovery_run.py scripts/verify_international_protected.py scripts/international_group_order.py
 
   discover:
     needs: [daily_guard, policy_tests]
@@ -124,8 +123,6 @@ jobs:
         run: |
           cp International-Playlist.m3u /tmp/International-Playlist.before.m3u
           python scripts/verify_international_protected.py snapshot
-      - name: Reorganize existing International rows and promote eligible orphan backups
-        run: python scripts/reorganize_international_playlist.py
       - name: Discover only Movies/Music channels and eligible backup streams
         run: python scripts/discover_international_channels.py
       - name: Enforce required playlist attribution
