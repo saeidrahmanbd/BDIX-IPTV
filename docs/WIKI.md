@@ -48,10 +48,10 @@ A single failed probe, an inconclusive response or a runner-wide reachability in
 
 | Origin / collection | IPTV-Playlist.m3u | International-Playlist.m3u |
 |---|---|---|
-| Bangladesh | Eligible; owner-curated | Only dedicated Movies/Music channels are eligible for new discoveries; existing curated entries are preserved |
-| India | In IPTV-Playlist.m3u, News, Kids, Education, Knowledge, Business/Finance and all Religious channels are prohibited. Sports remain eligible. | The six IPTV-specific Indian exclusions do not apply to International-Playlist.m3u; its separate rules govern India. |
-| Pakistan | Supported only where explicitly accepted by the main playlist's manual curation | Only dedicated Movies/Music channels are eligible, like every other country |
-| Other countries | Existing owner-curated entries remain subject to manual selection | Only dedicated Movie and Music channels are eligible |
+| Bangladesh | Eligible; owner-curated | Dedicated Movies/Music and clearly identified Adult channels are eligible for new discoveries; Adult goes only into the exclusive Adult group, and existing curated entries are preserved |
+| India | In IPTV-Playlist.m3u, News, Kids, Education, Knowledge, Business/Finance and all Religious channels are prohibited. Sports remain eligible. | The six IPTV-specific Indian exclusions do not apply to International-Playlist.m3u; dedicated Movies/Music and clearly identified Adult channels are eligible under its separate rules. |
+| Pakistan | Supported only where explicitly accepted by the main playlist's manual curation | Dedicated Movies/Music and clearly identified Adult channels are eligible; Adult goes only into the exclusive Adult group |
+| Other countries | Existing owner-curated entries remain subject to manual selection | Dedicated Movie/Music channels and clearly identified Adult channels are eligible; Adult goes only into the exclusive Adult group |
 
 The Master Playlist's source scope for new discovery is Bangladesh and India; its New Channels/New Backups queues exist for manual owner review. The International Playlist must retain all Master Playlist channels while adding eligible extra channels discovered under its own policy. The International Playlist also contains the Adult category; clearly identified Adult channels may be discovered directly into that category and are exclusive to this playlist. They must never be copied into IPTV-Playlist.m3u. Other new channels must be dedicated Movie/Music services worldwide. Existing Fashion TV entries are preserved as a legacy exception, not accepted as a new discovery genre.
 
