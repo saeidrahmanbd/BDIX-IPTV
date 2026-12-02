@@ -10,6 +10,7 @@ import json
 import re
 import discover_international_channels as discovery
 import international_group_order as group_order_policy
+import validate_discovery_run as discovery_validation
 
 PLAYLIST = Path("International-Playlist.m3u")
 LOGOS = Path("logos")
@@ -189,12 +190,16 @@ def main(argv=None):
     def block_url(block):
         return next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
 
+    def baseline_signature(block):
+        return tuple(re.sub(r'\\s+group-title="[^"]*"', "", line) for line in block)
+
     baseline_pairs = Counter()
     if args.baseline:
         baseline_path = Path(args.baseline)
         if not baseline_path.is_file():
             raise SystemExit("Pre-discovery baseline snapshot is missing.")
-        baseline_lines = baseline_path.read_text(encoding="utf-8-sig").replace("\r", "").splitlines()
+        baseline_text = baseline_path.read_text(encoding="utf-8-sig")
+        baseline_lines = baseline_text.replace("\r", "").splitlines()
         baseline_blocks, current = [], None
         for line in baseline_lines:
             if line.startswith("#EXTINF:"):
@@ -205,12 +210,13 @@ def main(argv=None):
                 current.append(line)
         if current is not None:
             baseline_blocks.append(current)
-        baseline_pairs = Counter(tuple(block) for block in baseline_blocks)
-        current_pairs = [tuple(block) for block in blocks]
-        remaining = iter(current_pairs)
-        for original in baseline_pairs.elements():
-            if not any(candidate == original for candidate in remaining):
-                raise SystemExit("An existing International EXTINF/URL block changed, disappeared, or moved.")
+        baseline_pairs = Counter(baseline_signature(tuple(block)) for block in baseline_blocks)
+        _, baseline_entries, _ = discovery_validation.parse_playlist(baseline_text)
+        _, current_entries, _ = discovery_validation.parse_playlist("\n".join(lines))
+        if not discovery_validation.baseline_entries_preserved(
+            baseline_entries, current_entries, allow_international_promotions=True
+        ):
+            raise SystemExit("An existing International row changed beyond an approved five-channel country-group promotion.")
     new_pair_counts = baseline_pairs.copy()
 
     urls, groups_seen, group_set = [], [], set()
@@ -238,7 +244,7 @@ def main(argv=None):
         if code not in {"BD", "IN"} and len(identities) >= discovery.COUNTRY_THRESHOLD
     }
     for block in blocks:
-        pair = tuple(block)
+        pair = baseline_signature(tuple(block))
         is_new = True
         if new_pair_counts[pair] > 0:
             new_pair_counts[pair] -= 1
