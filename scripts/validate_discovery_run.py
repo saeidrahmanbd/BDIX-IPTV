@@ -375,9 +375,8 @@ def probe_mode(playlist, report, baseline, mode):
         status, reason = results[e["start"]]
         counts[f"stream status: {status}"] += 1
         if status == "dead":
-            # Protected International queues are archival safety nets. A dead
-            # probe is recorded, but never silently deletes a Backup/Review row.
-            # Quarantine it in Review so the owner can inspect or explicitly retire it.
+            # A dead newly discovered International alternate is preserved in Review;
+            # an ordinary dead new primary is removed under the discovery safety gate.
             if mode == "international" and e["group"].casefold() in {"backup", "backups", "review", "not playing"}:
                 current = update_lines.get(e["start"], e["extinf"])
                 current = discovery.set_attr(current, "group-title", "Review")
@@ -411,6 +410,11 @@ def probe_mode(playlist, report, baseline, mode):
                     details.append(
                         f"- Moved unverified alternate stream {e['name']} from {e['group']} to Review — probe was inconclusive ({reason})."
                     )
+                elif mode == "international":
+                    counts["inconclusive new International candidates moved to Review"] += 1
+                    details.append(
+                        f"- Moved unverified new International candidate {e['name']} from {e['group']} to Review — probe was inconclusive ({reason})."
+                    )
                 else:
                     counts["unverified Adult primary streams moved to Review"] += 1
                     details.append(
@@ -434,17 +438,13 @@ def probe_mode(playlist, report, baseline, mode):
             )
 
     if mode == "international":
-        counts["verified primary channels retained in New Channels"] += sum(
+        counts["verified primary channels added to permanent groups"] += sum(
             1 for e in probe_targets
-            if e["start"] in verified_starts and e["group"].casefold() == "new channels"
+            if e["start"] in verified_starts and e["group"].casefold() not in {"backup", "backups", "review", "adult"}
         )
-        counts["verified alternate streams retained in New Backups"] += sum(
+        counts["verified alternate streams added to Backup"] += sum(
             1 for e in probe_targets
-            if e["start"] in verified_starts and e["group"].casefold() in {"new backup", "new backups"}
-        )
-        counts["verified Adult primary streams retained in Adult"] += sum(
-            1 for e in probe_targets
-            if e["start"] in verified_starts and e["group"].casefold() == "adult"
+            if e["start"] in verified_starts and e["group"].casefold() in {"backup", "backups"}
         )
     remove_indices = set()
     by_start = {e["start"]: e for e in entries}
@@ -456,7 +456,7 @@ def probe_mode(playlist, report, baseline, mode):
     report_body = [
         f"- Run timestamp: {now()}",
         f"- Mode: {mode}",
-        f"- New entries and discovery queues probed: {len(probe_targets)}",
+        f"- New discovery entries probed: {len(probe_targets)}",
         f"- Verified live media responses: {counts['verified streams']}",
         f"- Verified new primary channels retained in New Channels: {counts['verified primary channels retained in New Channels']}",
         f"- Verified alternate streams retained in New Backups: {counts['verified alternate streams retained in New Backups']}",
