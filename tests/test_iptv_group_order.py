@@ -20,9 +20,18 @@ class IPTVGroupOrderTests(unittest.TestCase):
         with self.assertRaises(SystemExit):
             policy.validate_order(changed)
 
-    def test_rejects_missing_permanent_group(self):
+    def test_allows_empty_permanent_groups_without_changing_registry(self):
+        baseline = policy.load_order()
+        populated = [group for index, group in enumerate(baseline) if index not in {3, 8, 12}]
+        self.assertTrue(policy.validate_order(populated))
+
+    def test_rejects_reordered_populated_groups(self):
+        baseline = policy.load_order()
+        populated = [group for index, group in enumerate(baseline) if index not in {3, 8}]
+        changed = list(populated)
+        changed[2], changed[3] = changed[3], changed[2]
         with self.assertRaises(SystemExit):
-            policy.validate_order(policy.load_order()[:-1])
+            policy.validate_order(changed)
 
     def test_rejects_unapproved_new_group(self):
         with self.assertRaises(SystemExit):
