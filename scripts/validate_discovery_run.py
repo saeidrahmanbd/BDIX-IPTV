@@ -653,13 +653,21 @@ def final_mode(playlist, report, baseline, mode):
         print("\n".join(body))
         return
 
-    baseline_urls = {stream_url_key(e["url"]) for e in before_entries}
+    baseline_url_counts = Counter(stream_url_key(e["url"]) for e in before_entries)
+    consumed_urls = Counter()
+    new_entries = []
+    for entry in entries:
+        key = stream_url_key(entry["url"])
+        if consumed_urls[key] < baseline_url_counts[key]:
+            consumed_urls[key] += 1
+        else:
+            new_entries.append(entry)
     groups = []
     for e in entries:
         if e["group"] and e["group"] not in groups:
             groups.append(e["group"])
     queue_names = {"new channels", "new backup", "new backups"}
-    candidates = [e for e in entries if e["group"].casefold() in queue_names or stream_url_key(e["url"]) not in baseline_urls]
+    candidates = new_entries
     errors = []
     protected_guard_outcome = os.environ.get("PROTECTED_GUARD_OUTCOME", "success").casefold()
     if protected_guard_outcome != "success":
@@ -668,12 +676,8 @@ def final_mode(playlist, report, baseline, mode):
         e["name"] for e in candidates
         if e["group"].casefold() not in queue_names
         and not (
-            (e["group"].casefold() == "fashion tv"
-             and discovery.FASHION_RE.search(f"{e['name']} {e['attrs'].get('tvg-name', '')}"))
-            or (e["group"].casefold() == "adult"
-                and discovery.is_adult_channel(e["attrs"], e["name"]))
-            or (e["group"].casefold() == "review"
-                and e["attrs"].get("x-discovery-hold-reason") in {"unverified-backup-stream", "unverified-special-primary"})
+            e["group"].casefold() == "review"
+            and e["attrs"].get("x-discovery-hold-reason") == "unverified-backup-stream"
         )
     ]
     if wrong_queue:
@@ -688,18 +692,18 @@ def final_mode(playlist, report, baseline, mode):
     queue_keys = {"new channels", "new backup", "new backups"}
     # Review is a quarantine, not a confirmed primary identity. A verified new
     # stream may replace an unverified Review-only entry; Review must not block it.
-    non_primary_groups = {"new backup", "new backups", "review", "not playing", "test"}
+    non_primary_groups = {"new backup", "new backups", "review", "not playing", "test", "backup", "backups", "adult"}
     existing_channel_ids = {
         identity(e) for e in entries
         if e["group"].casefold() not in {"new channels", *non_primary_groups} and identity(e)
     }
     represented_for_backup = {
         identity(e) for e in entries
-        if e["group"].casefold() not in {"new backup", "new backups", "review", "not playing", "test"} and identity(e)
+        if e["group"].casefold() not in {"new backup", "new backups", "review", "not playing", "test", "backup", "backups", "adult"} and identity(e)
     }
     new_channel_ids = [
         identity(e) for e in entries
-        if e["group"].casefold() == "new channels" and identity(e)
+        if e["group"].casefold() == "new channels" and identity(e) and e in new_entries
     ]
     duplicate_new_channels = sorted(
         key for key, count in Counter(new_channel_ids).items() if count > 1
@@ -709,7 +713,7 @@ def final_mode(playlist, report, baseline, mode):
             "duplicate primary identities in New Channels must be moved to New Backups: "
             + ", ".join(duplicate_new_channels[:20])
         )
-    for entry in entries:
+    for entry in new_entries:
         group_key = entry["group"].casefold()
         key = identity(entry)
         if not key:
@@ -720,7 +724,7 @@ def final_mode(playlist, report, baseline, mode):
             errors.append(f"New Backups row has no already-represented channel identity: {entry['name']}")
 
     url_counts = Counter(stream_url_key(e["url"]) for e in entries)
-    duplicate_count = sum(n - 1 for n in url_counts.values() if n > 1)
+    duplicate_count = sum(max(0, count - baseline_url_counts[url]) for url, count in url_counts.items())
     validator_outcome = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME", "success").casefold()
     if validator_outcome != "success":
         errors.append(f"official validator result: {validator_outcome}")
