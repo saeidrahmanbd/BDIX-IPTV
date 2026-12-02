@@ -4,7 +4,8 @@ from datetime import date, timedelta
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from automation.engines.international.candidate_engine import GroupChange, build_candidate, assert_international_existing_rows_preserved, assert_international_rows_preserved
+from automation.engines.international.candidate_engine import GroupChange, build_candidate, append_discovery_candidates, assert_international_existing_rows_preserved, assert_international_rows_preserved
+from automation.engines.iptv.candidate_engine import DiscoveryCandidate
 from automation.engines.international.engine import build_international_candidate
 from automation.engines.international.planner import RowLifecycleInput
 from automation.engines.international.probe_ledger import url_fingerprint
@@ -48,7 +49,7 @@ class InternationalCandidateEngineTests(unittest.TestCase):
         changed=build_candidate(BASE,[GroupChange(0,"Bangladesh","verified Review recovery")])
         assert_international_existing_rows_preserved(BASE,changed)
 
-    def test_preservation_guard_allows_new_rows_only_in_manual_review_queues(self):
+    def test_preservation_guard_allows_new_rows_in_permanent_groups(self):
         candidate=(
             '#EXTM3U\n'
             '#EXTINF:-1 tvg-id="x" tvg-chno="1" group-title="Bangladesh",A\nhttps://a.example/a.m3u8\n'
