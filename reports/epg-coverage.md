@@ -1,187 +1,177 @@
 # EPG Coverage & Mapping Report
 
-Generated: **2026-12-01T12:24:21+00:00**
+Generated: **2026-12-02T02:47:45+00:00**
 
 This report audits active unique channel identities across the two maintained playlists configured in the automated EPG pipeline. A source mapping is not counted as usable current/future coverage unless it has a valid programme interval and valid non-empty multilingual title data within the generator's -6-hour/+7-day window; English titles rank first, then Bengali, then other valid languages.
 The XMLTV guide is published at **epg/epg.xml**. The published guide uses the playlist's tvg-id as the XMLTV channel ID, not the upstream provider's source ID.
 
 ## Overall Coverage
 
-- Active unique playlist channel IDs audited: **2683**
-- IDs with an EPG source mapping: **1064/2683 (39.7%)**
-- IDs with usable current/future source schedules (nonblank multilingual titles (English preferred, then Bengali, then other valid languages)): **923/2683 (34.4%)**
-- IDs with no EPG source mapping: **1619**
+- Active unique playlist channel IDs audited: **2253**
+- IDs with an EPG source mapping: **838/2253 (37.2%)**
+- IDs with usable current/future source schedules (nonblank multilingual titles (English preferred, then Bengali, then other valid languages)): **741/2253 (32.9%)**
+- IDs with no EPG source mapping: **1415**
 
 ## Coverage by Playlist Group
 
 | Group | Active IDs | Mapped IDs | Current/future | No mapping |
 |---|---:|---:|---:|---:|
-| Adult | 316 | 6 | 6 | 310 |
-| Argentina | 15 | 1 | 0 | 14 |
-| Australia | 5 | 3 | 3 | 2 |
-| Austria | 8 | 0 | 0 | 8 |
-| Bangladesh | 76 | 5 | 4 | 71 |
-| Brazil | 18 | 10 | 7 | 8 |
-| Bulgaria | 24 | 8 | 4 | 16 |
-| Canada | 40 | 29 | 24 | 11 |
-| Chile | 15 | 0 | 0 | 15 |
-| China | 11 | 3 | 3 | 8 |
-| Colombia | 9 | 0 | 0 | 9 |
-| Costa Rica | 10 | 0 | 0 | 10 |
-| Czech Republic | 41 | 31 | 16 | 10 |
-| Documentaries | 58 | 43 | 35 | 15 |
-| Documentary & Wildlife | 7 | 3 | 3 | 4 |
-| Dominican Republic | 14 | 1 | 1 | 13 |
-| Estonia | 6 | 0 | 0 | 6 |
-| France | 29 | 17 | 15 | 12 |
-| Germany | 84 | 26 | 19 | 58 |
+| Adult | 368 | 14 | 14 | 354 |
+| Argentina | 10 | 0 | 0 | 10 |
+| Bangladesh | 77 | 5 | 4 | 72 |
+| Brazil | 12 | 8 | 8 | 4 |
+| Bulgaria | 21 | 6 | 4 | 15 |
+| Canada | 25 | 18 | 13 | 7 |
+| Chile | 10 | 0 | 0 | 10 |
+| China | 7 | 3 | 3 | 4 |
+| Colombia | 6 | 0 | 0 | 6 |
+| Costa Rica | 8 | 0 | 0 | 8 |
+| Czech Republic | 17 | 12 | 11 | 5 |
+| DO | 10 | 1 | 1 | 9 |
+| Documentaries | 58 | 43 | 34 | 15 |
+| Estonia | 5 | 0 | 0 | 5 |
+| France | 19 | 13 | 11 | 6 |
+| Germany | 71 | 18 | 12 | 53 |
 | Greece | 8 | 2 | 2 | 6 |
-| Hungary | 36 | 24 | 9 | 12 |
-| Indian Bangla | 45 | 34 | 30 | 11 |
-| Indian Entertainment | 273 | 202 | 185 | 71 |
-| Indian Movies | 86 | 61 | 59 | 25 |
-| Indian Music | 77 | 61 | 59 | 16 |
-| Indonesia | 2 | 0 | 0 | 2 |
-| International | 310 | 88 | 79 | 222 |
-| Iran | 21 | 0 | 0 | 21 |
-| Iraq | 2 | 0 | 0 | 2 |
-| Italy | 34 | 21 | 18 | 13 |
-| Kids | 43 | 21 | 19 | 22 |
+| Hungary | 15 | 7 | 6 | 8 |
+| Indian Bangla | 45 | 33 | 28 | 12 |
+| Indian Entertainment | 264 | 195 | 177 | 69 |
+| Indian Movies | 84 | 59 | 51 | 25 |
+| Indian Music | 77 | 61 | 58 | 16 |
+| International | 294 | 86 | 70 | 208 |
+| Iran | 12 | 0 | 0 | 12 |
+| Italy | 18 | 9 | 9 | 9 |
+| Kids | 40 | 23 | 21 | 17 |
 | Lebanon | 6 | 1 | 0 | 5 |
-| Mexico | 18 | 9 | 5 | 9 |
-| Netherlands | 12 | 5 | 5 | 7 |
-| North Macedonia | 4 | 0 | 0 | 4 |
+| Mexico | 12 | 5 | 2 | 7 |
+| Netherlands | 9 | 3 | 3 | 6 |
+| North Macedonia | 3 | 0 | 0 | 3 |
 | Pakistani | 28 | 1 | 1 | 27 |
 | Panama | 5 | 0 | 0 | 5 |
-| Paraguay | 4 | 0 | 0 | 4 |
-| Peru | 10 | 0 | 0 | 10 |
-| Poland | 45 | 29 | 19 | 16 |
-| Portugal | 6 | 2 | 1 | 4 |
-| Religious | 54 | 9 | 9 | 45 |
-| Romania | 29 | 8 | 6 | 21 |
-| Russia | 61 | 16 | 12 | 45 |
-| Saudi Arabia | 12 | 0 | 0 | 12 |
-| Singapore | 5 | 0 | 0 | 5 |
-| Slovakia | 3 | 2 | 2 | 1 |
-| Spain | 21 | 6 | 5 | 15 |
-| Sports | 240 | 104 | 99 | 136 |
-| Sweden | 50 | 13 | 12 | 37 |
-| Türkiye | 11 | 2 | 1 | 9 |
-| Ukraine | 14 | 5 | 5 | 9 |
-| United Arab Emirates | 5 | 2 | 1 | 3 |
-| United Kingdom | 43 | 23 | 23 | 20 |
-| United States | 253 | 127 | 117 | 126 |
-| Uzbekistan | 7 | 0 | 0 | 7 |
-| Venezuela | 4 | 0 | 0 | 4 |
-| Vietnam | 10 | 0 | 0 | 10 |
+| Paraguay | 5 | 0 | 0 | 5 |
+| Peru | 6 | 0 | 0 | 6 |
+| Poland | 19 | 11 | 9 | 8 |
+| Religious | 52 | 9 | 9 | 43 |
+| Romania | 27 | 7 | 5 | 20 |
+| Russia | 45 | 10 | 10 | 35 |
+| Saudi Arabia | 9 | 0 | 0 | 9 |
+| Spain | 14 | 4 | 3 | 10 |
+| Sports | 230 | 105 | 100 | 125 |
+| Sweden | 49 | 12 | 12 | 37 |
+| Türkiye | 4 | 0 | 0 | 4 |
+| Ukraine | 12 | 4 | 4 | 8 |
+| United Kingdom | 13 | 3 | 3 | 10 |
+| United States | 112 | 47 | 43 | 65 |
+| Uzbekistan | 3 | 0 | 0 | 3 |
+| Vietnam | 9 | 0 | 0 | 9 |
 
 ## Source Status
 
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz — 946 channel IDs; 699 IDs with usable current/future programmes; 89832 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz — 54 channel IDs; 5 IDs with usable current/future programmes; 46 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz — 557 channel IDs; 519 IDs with usable current/future programmes; 19511 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz — 946 channel IDs; 698 IDs with usable current/future programmes; 74138 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz — 54 channel IDs; 2 IDs with usable current/future programmes; 19 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz — 557 channel IDs; 493 IDs with usable current/future programmes; 17087 eligible programme rows with valid non-empty titles in any language in the guide window
 - **FAILED** — https://www.free-epg.de/api/epg/pk.xml.gz — 0 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window; HTTP Error 503: Service Unavailable
-- **OK** — https://iptv-epg.org/files/epg-in.xml.gz — 411 channel IDs; 260 IDs with usable current/future programmes; 50911 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epg.lat/files/in.xml.gz — 946 channel IDs; 699 IDs with usable current/future programmes; 89832 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epg.lat/files/us.xml.gz — 4471 channel IDs; 4471 IDs with usable current/future programmes; 432622 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://www.free-epg.de/api/epg/in.xml.gz — 939 channel IDs; 748 IDs with usable current/future programmes; 60750 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-in.xml.gz — 411 channel IDs; 258 IDs with usable current/future programmes; 45012 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epg.lat/files/in.xml.gz — 946 channel IDs; 698 IDs with usable current/future programmes; 74138 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epg.lat/files/us.xml.gz — 4471 channel IDs; 4471 IDs with usable current/future programmes; 486872 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://www.free-epg.de/api/epg/in.xml.gz — 939 channel IDs; 749 IDs with usable current/future programmes; 61987 eligible programme rows with valid non-empty titles in any language in the guide window
 - **FAILED** — https://www.free-epg.de/api/epg/us.xml.gz — 0 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window; HTTP Error 503: Service Unavailable
-- **OK** — https://www.open-epg.com/files/india.xml.gz — 1178 channel IDs; 704 IDs with usable current/future programmes; 35523 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-ar.xml.gz — 183 channel IDs; 132 IDs with usable current/future programmes; 6447 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-bg.xml.gz — 116 channel IDs; 101 IDs with usable current/future programmes; 17549 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-br.xml.gz — 182 channel IDs; 133 IDs with usable current/future programmes; 23059 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-ca.xml.gz — 741 channel IDs; 737 IDs with usable current/future programmes; 104988 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://www.open-epg.com/files/india.xml.gz — 1178 channel IDs; 807 IDs with usable current/future programmes; 53662 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-ar.xml.gz — 183 channel IDs; 132 IDs with usable current/future programmes; 4231 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-bg.xml.gz — 116 channel IDs; 100 IDs with usable current/future programmes; 15268 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-br.xml.gz — 182 channel IDs; 133 IDs with usable current/future programmes; 20575 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-ca.xml.gz — 741 channel IDs; 737 IDs with usable current/future programmes; 96195 eligible programme rows with valid non-empty titles in any language in the guide window
 - **NO_PROGRAMMES** — https://iptv-epg.org/files/epg-cl.xml.gz — 181 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window
 - **NO_PROGRAMMES** — https://iptv-epg.org/files/epg-co.xml.gz — 179 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-cz.xml.gz — 258 channel IDs; 223 IDs with usable current/future programmes; 49243 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-de.xml.gz — 437 channel IDs; 381 IDs with usable current/future programmes; 64472 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-es.xml.gz — 295 channel IDs; 246 IDs with usable current/future programmes; 30368 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-fr.xml.gz — 485 channel IDs; 376 IDs with usable current/future programmes; 39270 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-gr.xml.gz — 151 channel IDs; 137 IDs with usable current/future programmes; 11875 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-hu.xml.gz — 152 channel IDs; 131 IDs with usable current/future programmes; 29008 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-it.xml.gz — 306 channel IDs; 261 IDs with usable current/future programmes; 32955 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-mx.xml.gz — 174 channel IDs; 134 IDs with usable current/future programmes; 15341 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-nl.xml.gz — 167 channel IDs; 137 IDs with usable current/future programmes; 34719 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-cz.xml.gz — 258 channel IDs; 222 IDs with usable current/future programmes; 44652 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-de.xml.gz — 437 channel IDs; 380 IDs with usable current/future programmes; 58237 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-es.xml.gz — 295 channel IDs; 246 IDs with usable current/future programmes; 27104 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-fr.xml.gz — 485 channel IDs; 376 IDs with usable current/future programmes; 32880 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-gr.xml.gz — 151 channel IDs; 137 IDs with usable current/future programmes; 10203 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-hu.xml.gz — 152 channel IDs; 131 IDs with usable current/future programmes; 25863 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-it.xml.gz — 306 channel IDs; 260 IDs with usable current/future programmes; 30110 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-mx.xml.gz — 174 channel IDs; 130 IDs with usable current/future programmes; 12976 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-nl.xml.gz — 167 channel IDs; 137 IDs with usable current/future programmes; 31451 eligible programme rows with valid non-empty titles in any language in the guide window
 - **NO_PROGRAMMES** — https://iptv-epg.org/files/epg-pe.xml.gz — 125 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-pl.xml.gz — 443 channel IDs; 397 IDs with usable current/future programmes; 85253 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-pt.xml.gz — 195 channel IDs; 148 IDs with usable current/future programmes; 29310 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-ro.xml.gz — 282 channel IDs; 255 IDs with usable current/future programmes; 43077 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-ru.xml.gz — 223 channel IDs; 198 IDs with usable current/future programmes; 39726 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-rs.xml.gz — 265 channel IDs; 239 IDs with usable current/future programmes; 26067 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-se.xml.gz — 95 channel IDs; 80 IDs with usable current/future programmes; 15253 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-tr.xml.gz — 107 channel IDs; 80 IDs with usable current/future programmes; 19806 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-gb.xml.gz — 924 channel IDs; 865 IDs with usable current/future programmes; 87342 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-at.xml.gz — 286 channel IDs; 261 IDs with usable current/future programmes; 41812 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-au.xml.gz — 485 channel IDs; 481 IDs with usable current/future programmes; 46088 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-cr.xml.gz — 84 channel IDs; 72 IDs with usable current/future programmes; 7316 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-pa.xml.gz — 121 channel IDs; 110 IDs with usable current/future programmes; 7647 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-py.xml.gz — 79 channel IDs; 70 IDs with usable current/future programmes; 8597 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-sg.xml.gz — 207 channel IDs; 151 IDs with usable current/future programmes; 26815 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://free-epg.de/api/epg/at.xml.gz — 286 channel IDs; 261 IDs with usable current/future programmes; 41812 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://free-epg.de/api/epg/cn.xml.gz — 701 channel IDs; 622 IDs with usable current/future programmes; 29310 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://free-epg.de/api/epg/cr.xml.gz — 84 channel IDs; 72 IDs with usable current/future programmes; 7316 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-pl.xml.gz — 443 channel IDs; 397 IDs with usable current/future programmes; 75740 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-pt.xml.gz — 195 channel IDs; 148 IDs with usable current/future programmes; 26223 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-ro.xml.gz — 282 channel IDs; 255 IDs with usable current/future programmes; 37704 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-ru.xml.gz — 223 channel IDs; 198 IDs with usable current/future programmes; 35512 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-rs.xml.gz — 265 channel IDs; 238 IDs with usable current/future programmes; 21108 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-se.xml.gz — 95 channel IDs; 80 IDs with usable current/future programmes; 13882 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-tr.xml.gz — 107 channel IDs; 80 IDs with usable current/future programmes; 17781 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-gb.xml.gz — 924 channel IDs; 865 IDs with usable current/future programmes; 79785 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-at.xml.gz — 286 channel IDs; 261 IDs with usable current/future programmes; 37251 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-au.xml.gz — 485 channel IDs; 481 IDs with usable current/future programmes; 49377 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-cr.xml.gz — 84 channel IDs; 65 IDs with usable current/future programmes; 5944 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-pa.xml.gz — 121 channel IDs; 65 IDs with usable current/future programmes; 5562 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-py.xml.gz — 79 channel IDs; 69 IDs with usable current/future programmes; 7408 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-sg.xml.gz — 207 channel IDs; 151 IDs with usable current/future programmes; 24098 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://free-epg.de/api/epg/at.xml.gz — 286 channel IDs; 261 IDs with usable current/future programmes; 37251 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://free-epg.de/api/epg/cn.xml.gz — 701 channel IDs; 122 IDs with usable current/future programmes; 19862 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://free-epg.de/api/epg/cr.xml.gz — 84 channel IDs; 65 IDs with usable current/future programmes; 5944 eligible programme rows with valid non-empty titles in any language in the guide window
 - **NO_PROGRAMMES** — https://free-epg.de/api/epg/ec.xml.gz — 104 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window
 - **FAILED** — https://free-epg.de/api/epg/ee.xml.gz — 0 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window; HTTP Error 503: Service Unavailable
-- **OK** — https://free-epg.de/api/epg/pa.xml.gz — 121 channel IDs; 110 IDs with usable current/future programmes; 7647 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://free-epg.de/api/epg/sa.xml.gz — 138 channel IDs; 18 IDs with usable current/future programmes; 792 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://free-epg.de/api/epg/pa.xml.gz — 121 channel IDs; 65 IDs with usable current/future programmes; 5560 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://free-epg.de/api/epg/sa.xml.gz — 138 channel IDs; 18 IDs with usable current/future programmes; 810 eligible programme rows with valid non-empty titles in any language in the guide window
 - **NO_PROGRAMMES** — https://free-epg.de/api/epg/ua.xml.gz — 231 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://i.mjh.nz/SamsungTVPlus/in.xml — 205 channel IDs; 192 IDs with usable current/future programmes; 1916 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://i.mjh.nz/SamsungTVPlus/us.xml — 594 channel IDs; 592 IDs with usable current/future programmes; 5068 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://i.mjh.nz/SamsungTVPlus/gb.xml — 278 channel IDs; 276 IDs with usable current/future programmes; 2390 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml — 700 channel IDs; 640 IDs with usable current/future programmes; 55760 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://i.mjh.nz/SamsungTVPlus/in.xml — 205 channel IDs; 195 IDs with usable current/future programmes; 1998 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://i.mjh.nz/SamsungTVPlus/us.xml — 594 channel IDs; 593 IDs with usable current/future programmes; 4997 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://i.mjh.nz/SamsungTVPlus/gb.xml — 278 channel IDs; 276 IDs with usable current/future programmes; 2544 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml — 699 channel IDs; 619 IDs with usable current/future programmes; 64061 eligible programme rows with valid non-empty titles in any language in the guide window
 - **NO_PROGRAMMES** — https://m3u-edit.com/epg-source.php?file=india_tataplay.xml.gz — 717 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=IN1.xml.gz — 946 channel IDs; 699 IDs with usable current/future programmes; 63412 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=IN4.xml.gz — 557 channel IDs; 489 IDs with usable current/future programmes; 9884 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=BG1.xml.gz — 86 channel IDs; 69 IDs with usable current/future programmes; 4722 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=BEIN1.xml.gz — 80 channel IDs; 78 IDs with usable current/future programmes; 2577 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=FR1.xml.gz — 574 channel IDs; 408 IDs with usable current/future programmes; 22531 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=HU1.xml.gz — 193 channel IDs; 159 IDs with usable current/future programmes; 14316 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=ID1.xml.gz — 283 channel IDs; 154 IDs with usable current/future programmes; 9260 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=LT1.xml.gz — 89 channel IDs; 74 IDs with usable current/future programmes; 5713 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz — 689 channel IDs; 681 IDs with usable current/future programmes; 51448 eligible programme rows with valid non-empty titles in any language in the guide window
-- **NO_PROGRAMMES** — https://m3u-edit.com/epg-source.php?file=UA1.xml.gz — 1219 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=US2.xml.gz — 792 channel IDs; 775 IDs with usable current/future programmes; 41592 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=IN1.xml.gz — 946 channel IDs; 698 IDs with usable current/future programmes; 74132 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=IN4.xml.gz — 557 channel IDs; 493 IDs with usable current/future programmes; 17081 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=BG1.xml.gz — 86 channel IDs; 69 IDs with usable current/future programmes; 5268 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=BEIN1.xml.gz — 80 channel IDs; 78 IDs with usable current/future programmes; 2884 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=FR1.xml.gz — 574 channel IDs; 410 IDs with usable current/future programmes; 26997 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=HU1.xml.gz — 193 channel IDs; 160 IDs with usable current/future programmes; 16323 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=ID1.xml.gz — 283 channel IDs; 156 IDs with usable current/future programmes; 10994 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=LT1.xml.gz — 89 channel IDs; 75 IDs with usable current/future programmes; 6576 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz — 703 channel IDs; 703 IDs with usable current/future programmes; 61831 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=UA1.xml.gz — 1219 channel IDs; 549 IDs with usable current/future programmes; 29051 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=US2.xml.gz — 792 channel IDs; 775 IDs with usable current/future programmes; 50044 eligible programme rows with valid non-empty titles in any language in the guide window
 - **NO_PROGRAMMES** — https://m3u-edit.com/epg-source.php?file=india_dishtv.in.xml — 394 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml — 760 channel IDs; 738 IDs with usable current/future programmes; 71091 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml — 1499 channel IDs; 1317 IDs with usable current/future programmes; 23516 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml — 285 channel IDs; 249 IDs with usable current/future programmes; 7743 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/zee5.xml — 123 channel IDs; 109 IDs with usable current/future programmes; 22024 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/slingtv.xml — 6 channel IDs; 6 IDs with usable current/future programmes; 129 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://avkb.short.gy/epg.xml.gz — 1437 channel IDs; 522 IDs with usable current/future programmes; 9959 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml — 760 channel IDs; 682 IDs with usable current/future programmes; 54929 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml — 1499 channel IDs; 1277 IDs with usable current/future programmes; 40037 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml — 285 channel IDs; 4 IDs with usable current/future programmes; 1442 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/zee5.xml — 123 channel IDs; 107 IDs with usable current/future programmes; 19798 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/slingtv.xml — 6 channel IDs; 6 IDs with usable current/future programmes; 48 eligible programme rows with valid non-empty titles in any language in the guide window
+- **NO_PROGRAMMES** — https://avkb.short.gy/epg.xml.gz — 1437 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window
 - **NO_PROGRAMMES** — https://avkb.short.gy/jioepg.xml.gz — 1171 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window
 - **NO_PROGRAMMES** — https://avkb.short.gy/tsepg.xml.gz — 717 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz — 487 channel IDs; 383 IDs with usable current/future programmes; 29758 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://www.open-epg.com/files/unitedkingdom.xml.gz — 566 channel IDs; 519 IDs with usable current/future programmes; 14424 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz — 792 channel IDs; 776 IDs with usable current/future programmes; 62608 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-us.xml.gz — 12594 channel IDs; 12092 IDs with usable current/future programmes; 921133 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz — 912 channel IDs; 808 IDs with usable current/future programmes; 87187 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz — 345 channel IDs; 276 IDs with usable current/future programmes; 43951 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz — 696 channel IDs; 694 IDs with usable current/future programmes; 69361 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz — 751 channel IDs; 727 IDs with usable current/future programmes; 61832 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz — 1087 channel IDs; 536 IDs with usable current/future programmes; 42166 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz — 266 channel IDs; 249 IDs with usable current/future programmes; 21454 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_DO1.xml.gz — 56 channel IDs; 5 IDs with usable current/future programmes; 185 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz — 256 channel IDs; 240 IDs with usable current/future programmes; 24454 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz — 574 channel IDs; 410 IDs with usable current/future programmes; 34778 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz — 323 channel IDs; 303 IDs with usable current/future programmes; 19908 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz — 193 channel IDs; 159 IDs with usable current/future programmes; 14311 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz — 195 channel IDs; 147 IDs with usable current/future programmes; 14522 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz — 163 channel IDs; 132 IDs with usable current/future programmes; 11196 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz — 175 channel IDs; 158 IDs with usable current/future programmes; 11325 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz — 159 channel IDs; 158 IDs with usable current/future programmes; 22188 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz — 636 channel IDs; 584 IDs with usable current/future programmes; 86682 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz — 370 channel IDs; 350 IDs with usable current/future programmes; 34261 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz — 31 channel IDs; 31 IDs with usable current/future programmes; 4034 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz — 178 channel IDs; 140 IDs with usable current/future programmes; 13545 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz — 266 channel IDs; 98 IDs with usable current/future programmes; 11884 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz — 97 channel IDs; 92 IDs with usable current/future programmes; 8214 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz — 487 channel IDs; 383 IDs with usable current/future programmes; 33895 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://www.open-epg.com/files/unitedkingdom.xml.gz — 566 channel IDs; 519 IDs with usable current/future programmes; 23172 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz — 792 channel IDs; 777 IDs with usable current/future programmes; 70902 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-us.xml.gz — 12594 channel IDs; 12169 IDs with usable current/future programmes; 861474 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz — 912 channel IDs; 808 IDs with usable current/future programmes; 73386 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz — 345 channel IDs; 276 IDs with usable current/future programmes; 38467 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz — 696 channel IDs; 694 IDs with usable current/future programmes; 58644 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz — 751 channel IDs; 729 IDs with usable current/future programmes; 70833 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz — 1087 channel IDs; 529 IDs with usable current/future programmes; 32513 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz — 266 channel IDs; 249 IDs with usable current/future programmes; 22128 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_DO1.xml.gz — 56 channel IDs; 5 IDs with usable current/future programmes; 135 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz — 256 channel IDs; 240 IDs with usable current/future programmes; 20326 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz — 574 channel IDs; 410 IDs with usable current/future programmes; 26996 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz — 323 channel IDs; 303 IDs with usable current/future programmes; 21733 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz — 193 channel IDs; 160 IDs with usable current/future programmes; 16323 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz — 195 channel IDs; 145 IDs with usable current/future programmes; 16797 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz — 163 channel IDs; 132 IDs with usable current/future programmes; 9102 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz — 175 channel IDs; 148 IDs with usable current/future programmes; 8768 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz — 159 channel IDs; 158 IDs with usable current/future programmes; 18572 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz — 636 channel IDs; 587 IDs with usable current/future programmes; 94605 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz — 370 channel IDs; 354 IDs with usable current/future programmes; 38423 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz — 31 channel IDs; 31 IDs with usable current/future programmes; 3652 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz — 178 channel IDs; 140 IDs with usable current/future programmes; 10364 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz — 266 channel IDs; 200 IDs with usable current/future programmes; 23047 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz — 97 channel IDs; 91 IDs with usable current/future programmes; 9153 eligible programme rows with valid non-empty titles in any language in the guide window
 - **OK** — https://hum.tv/schedule/ — 1 channel IDs; 1 IDs with usable current/future programmes; 21 eligible programme rows with valid non-empty titles in any language in the guide window
 - **FAILED** — RTV official daily schedule (Bangladesh) — 0 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window; Could not obtain a current official RTV schedule over verified HTTPS (rtvbd.tv/schedule.php: URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011
-- **OK** — https://migrate.btvlive.gov.bd/channel/BTV — 1 channel IDs; 1 IDs with usable current/future programmes; 64 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — Maasranga official weekly grid (undated) — 1 channel IDs; 1 IDs with usable current/future programmes; 185 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://migrate.btvlive.gov.bd/channel/BTV — 1 channel IDs; 1 IDs with usable current/future programmes; 70 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — Maasranga official weekly grid (undated) — 1 channel IDs; 1 IDs with usable current/future programmes; 173 eligible programme rows with valid non-empty titles in any language in the guide window
 - **FAILED** — ARY Digital official weekly schedule (Pakistan) — 0 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window; ARY Digital weekly schedule has fewer than five named weekday sections
 - **FAILED** — M3U4U XMLTV (private Actions secret) — 0 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window; details suppressed for private source
-- **OK** — iptv-org/epg (targeted build-time guide) — 250 channel IDs; 214 IDs with usable current/future programmes; 12476 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — iptv-org/epg (targeted build-time guide) — 207 channel IDs; 179 IDs with usable current/future programmes; 7763 eligible programme rows with valid non-empty titles in any language in the guide window
 
 ## Channels Requiring Attention
 
@@ -191,6 +181,9 @@ The table includes every active channel identity without usable current/future g
 |---|---|---|---|---|
 | Adult | Abella Danger | custom.24-7-xxx-abella-danger | - | NO_GUIDE_HIT |
 | Adult | AJ Applegate | custom.24-7-xxx-aj-applegate | - | NO_GUIDE_HIT |
+| Adult | Alba 2 | custom.alba-2 | - | NO_GUIDE_HIT |
+| Adult | Alba 3 | custom.alba-3 | - | NO_GUIDE_HIT |
+| Adult | Alba 4 | custom.alba-4 | - | NO_GUIDE_HIT |
 | Adult | Alexis Texas | custom.24-7-xxx-alexis-texas | - | NO_GUIDE_HIT |
 | Adult | Alura Jenson | custom.24-7-xxx-alura-jenson | - | NO_GUIDE_HIT |
 | Adult | Amateur | custom.24-7-xxx-amateur | - | NO_GUIDE_HIT |
@@ -199,16 +192,22 @@ The table includes every active channel identity without usable current/future g
 | Adult | Anal Teen Angels | custom.xxx-anal-teen-angels | - | NO_GUIDE_HIT |
 | Adult | Angel Smalls | custom.24-7-xxx-angel-smalls | - | NO_GUIDE_HIT |
 | Adult | Angela White | custom.24-7-xxx-angela-white | - | NO_GUIDE_HIT |
+| Adult | AsiaN | AsiaN.kr | - | NO_GUIDE_HIT |
 | Adult | Ass Parade | custom.24-7-xxx-ass-parade | - | NO_GUIDE_HIT |
 | Adult | Ava Devine | custom.24-7-xxx-ava-devine | - | NO_GUIDE_HIT |
+| Adult | Babes TV | BabesTV.us | - | NO_GUIDE_HIT |
+| Adult | Babes TV Russia | custom.babes-tv-russia | - | NO_GUIDE_HIT |
 | Adult | Bang Bus | custom.xxx-bang-bus | - | NO_GUIDE_HIT |
 | Adult | Bangbus | custom.24-7-xxx-bangbus | - | NO_GUIDE_HIT |
 | Adult | BBC Big Ass | custom.24-7-xxx-bbc-big-ass | - | NO_GUIDE_HIT |
 | Adult | BBW | custom.24-7-xxx-bbw | - | NO_GUIDE_HIT |
 | Adult | BDSM | custom.24-7-xxx-bdsm | - | NO_GUIDE_HIT |
 | Adult | Big Ass | custom.24-7-xxx-big-ass | - | NO_GUIDE_HIT |
+| Adult | Big Ass | custom.xxx-big-ass | - | NO_GUIDE_HIT |
 | Adult | Big Dick | custom.xxx-big-dick | - | NO_GUIDE_HIT |
 | Adult | Big Tits | custom.24-7-xxx-big-tits | - | NO_GUIDE_HIT |
+| Adult | Big Tits | custom.xxx-big-tits | - | NO_GUIDE_HIT |
+| Adult | Blonde | custom.blonde | - | NO_GUIDE_HIT |
 | Adult | Blonde | custom.xxx-blonde | - | NO_GUIDE_HIT |
 | Adult | Blowjob | custom.xxx-blowjob | - | NO_GUIDE_HIT |
 | Adult | Brand New Amateurs | custom.xxx-brand-new-amateurs | - | NO_GUIDE_HIT |
@@ -219,13 +218,16 @@ The table includes every active channel identity without usable current/future g
 | Adult | Brazzzers 2 | custom.24-7-xxx-brazzzers-2 | - | NO_GUIDE_HIT |
 | Adult | Brazzzers 3 | custom.24-7-xxx-brazzzers-3 | - | NO_GUIDE_HIT |
 | Adult | Bridgette B | custom.24-7-xxx-bridgette-b | - | NO_GUIDE_HIT |
+| Adult | Brunette | custom.brunette | - | NO_GUIDE_HIT |
 | Adult | Brunette | custom.xxx-brunette | - | NO_GUIDE_HIT |
 | Adult | Casting Couch | custom.24-7-xxx-casting-couch | - | NO_GUIDE_HIT |
 | Adult | Cathy Heaven | custom.24-7-xxx-cathy-heaven | - | NO_GUIDE_HIT |
 | Adult | Cherie Deville | custom.24-7-xxx-cherie-deville | - | NO_GUIDE_HIT |
 | Adult | Compilation | custom.xxx-compilation | - | NO_GUIDE_HIT |
+| Adult | Cuckold | custom.cuckold | - | NO_GUIDE_HIT |
 | Adult | Cuckold | custom.xxx-cuckold | - | NO_GUIDE_HIT |
 | Adult | Cum Perfection | custom.xxx-cum-perfection | - | NO_GUIDE_HIT |
+| Adult | Day With A Pornstar | custom.xxx-day-with-a-pornstar | - | NO_GUIDE_HIT |
 | Adult | Dee Williams | custom.24-7-xxx-dee-williams | - | NO_GUIDE_HIT |
 | Adult | Dorcel Club | custom.xxx-dorcel-club | - | NO_GUIDE_HIT |
 | Adult | Ebony | custom.24-7-xxx-ebony | - | NO_GUIDE_HIT |
@@ -233,9 +235,12 @@ The table includes every active channel identity without usable current/future g
 | Adult | Erox XXX | custom.xxx-erox-xxx-hd | - | NO_GUIDE_HIT |
 | Adult | Euro Girls On Girls | custom.xxx-euro-girls-on-girls | - | NO_GUIDE_HIT |
 | Adult | Evil Angel | custom.24-7-xxx-evil-angel | - | NO_GUIDE_HIT |
+| Adult | Evil Angel | custom.xxx-evil-angel-hd | - | NO_GUIDE_HIT |
 | Adult | Evolved Fights | custom.xxx-evolved-fights | - | NO_GUIDE_HIT |
+| Adult | Exxxotica TV | custom.exxxotica-tv | - | NO_GUIDE_HIT |
 | Adult | Fake Taxi 1 | custom.24-7-xxx-fake-taxi-1 | - | NO_GUIDE_HIT |
 | Adult | Fake Taxi 3 | custom.24-7-xxx-fake-taxi-3 | - | NO_GUIDE_HIT |
+| Adult | Fap TV 6 | custom.fap-tv-6 | - | NO_GUIDE_HIT |
 | Adult | Fetish | custom.xxx-fetish | - | NO_GUIDE_HIT |
 | Adult | Gangbang | custom.xxx-gangbang | - | NO_GUIDE_HIT |
 | Adult | Gay 2 | custom.24-7-xxx-gay-2 | - | NO_GUIDE_HIT |
@@ -246,6 +251,7 @@ The table includes every active channel identity without usable current/future g
 | Adult | Group | custom.24-7-xxx-group | - | NO_GUIDE_HIT |
 | Adult | Group 2 | custom.24-7-xxx-group-2 | - | NO_GUIDE_HIT |
 | Adult | Hardcore | custom.24-7-xxx-hardcore | - | NO_GUIDE_HIT |
+| Adult | Hardcore | custom.xxx-hardcore | - | NO_GUIDE_HIT |
 | Adult | Hilary Scott | custom.24-7-xxx-hilary-scott | - | NO_GUIDE_HIT |
 | Adult | Holly Hendrix | custom.24-7-xxx-holly-hendrix | - | NO_GUIDE_HIT |
 | Adult | Hookup Hotshot | custom.xxx-hookup-hotshot | - | NO_GUIDE_HIT |
@@ -257,9 +263,11 @@ The table includes every active channel identity without usable current/future g
 | Adult | Kelly Divine | custom.24-7-xxx-kelly-divine | - | NO_GUIDE_HIT |
 | Adult | Kelsie Monroe | custom.24-7-xxx-kelsie-monroe | - | NO_GUIDE_HIT |
 | Adult | Kenzie Reeves | custom.24-7-xxx-kenzie-reeves | - | NO_GUIDE_HIT |
+| Adult | Latina | Latina.pe | - | NO_GUIDE_HIT |
 | Adult | Latina | custom.xxx-latina | - | NO_GUIDE_HIT |
 | Adult | Lesbian | custom.xxx-lesbian | - | NO_GUIDE_HIT |
 | Adult | Lisa Ann | custom.24-7-xxx-lisa-ann | - | NO_GUIDE_HIT |
+| Adult | Live Cams | custom.live-cams | - | NO_GUIDE_HIT |
 | Adult | Live Cams | custom.xxx-live-cams | - | NO_GUIDE_HIT |
 | Adult | London Keyes | custom.24-7-xxx-london-keyes | - | NO_GUIDE_HIT |
 | Adult | Luna Star | custom.24-7-xxx-luna-star | - | NO_GUIDE_HIT |
@@ -286,8 +294,14 @@ The table includes every active channel identity without usable current/future g
 | Adult | m3u.Com Russian | custom.adultm3u-com-russian | - | NO_GUIDE_HIT |
 | Adult | m3u.Com Threesome | custom.adultm3u-com-threesome | - | NO_GUIDE_HIT |
 | Adult | Mature | custom.24-7-xxx-mature | - | NO_GUIDE_HIT |
+| Adult | Mctv Big Dick | custom.xxx-mctv-big-dick | - | NO_GUIDE_HIT |
+| Adult | Mctv Big Tits | custom.xxx-mctv-big-tits | - | NO_GUIDE_HIT |
+| Adult | Mctv Pornstar | custom.xxx-mctv-pornstar | - | NO_GUIDE_HIT |
+| Adult | Mctv Rough | custom.xxx-mctv-rough | - | NO_GUIDE_HIT |
 | Adult | Mia Khalifa | custom.24-7-xxx-mia-khalifa | - | NO_GUIDE_HIT |
+| Adult | Mia Khalifa | custom.xxx-mia-khalifa | - | NO_GUIDE_HIT |
 | Adult | Milf | custom.adultm3u-com-milf | - | NO_GUIDE_HIT |
+| Adult | Milf | custom.xxx-milf | - | NO_GUIDE_HIT |
 | Adult | Milfs | custom.24-7-xxx-milfs | - | NO_GUIDE_HIT |
 | Adult | Milfs Stepmom | custom.24-7-xxx-milfs-stepmom | - | NO_GUIDE_HIT |
 | Adult | Mom Lovers | custom.24-7-xxx-mom-lovers | - | NO_GUIDE_HIT |
@@ -310,14 +324,24 @@ The table includes every active channel identity without usable current/future g
 | Adult | Mycamtv Medium Girls | custom.mycamtv-medium-girls | - | NO_GUIDE_HIT |
 | Adult | Mycamtv Skinny Girls | custom.mycamtv-skinny-girls | - | NO_GUIDE_HIT |
 | Adult | Mycamtv White Girls | custom.mycamtv-white-girls | - | NO_GUIDE_HIT |
+| Adult | Naughty America | custom.xxx-naughty-america | - | NO_GUIDE_HIT |
 | Adult | Nicole Doshi | custom.24-7-xxx-nicole-doshi | - | NO_GUIDE_HIT |
 | Adult | Nicolette Shea | custom.24-7-xxx-nicolette-shea | - | NO_GUIDE_HIT |
 | Adult | Nina Elle | custom.24-7-xxx-nina-elle | - | NO_GUIDE_HIT |
 | Adult | O LA LA | custom.xxx-o-la-la | - | NO_GUIDE_HIT |
 | Adult | Only Fans Jade Bunny | custom.24-7-xxx-only-fans-jade-bunny | - | NO_GUIDE_HIT |
+| Adult | Penthouse After Midnight | PenthouseAfterMidnight.us | - | NO_GUIDE_HIT |
+| Adult | Penthouse Black | PenthouseBlack.us | - | NO_GUIDE_HIT |
+| Adult | Penthouse Naughty Nights | PenthouseNaughtyNights.us | - | NO_GUIDE_HIT |
+| Adult | Penthouse Passion | PenthousePassion.us | - | NO_GUIDE_HIT |
+| Adult | Penthouse Reality TV | PenthouseRealityTV.us | - | NO_GUIDE_HIT |
+| Adult | Penthouse TV | custom.penthouse-tv | - | NO_GUIDE_HIT |
+| Adult | Pink Erotic 1 | custom.pink-erotic-1 | - | NO_GUIDE_HIT |
 | Adult | Pink Erotic 2 | custom.xxx-pink-erotic-2 | - | NO_GUIDE_HIT |
 | Adult | Pink Erotic 3 | custom.xxx-pink-erotic-3 | - | NO_GUIDE_HIT |
 | Adult | Pink Erotic 4 | custom.xxx-pink-erotic-4 | - | NO_GUIDE_HIT |
+| Adult | Pink Erotic 5 | custom.pink-erotic-5 | - | NO_GUIDE_HIT |
+| Adult | Pink Erotic 5 | custom.xxx-pink-erotic-5 | - | NO_GUIDE_HIT |
 | Adult | Pink Erotic 6 | custom.xxx-pink-erotic-6 | - | NO_GUIDE_HIT |
 | Adult | Pink Erotic 7 | custom.xxx-pink-erotic-7 | - | NO_GUIDE_HIT |
 | Adult | Pink Erotic 8 | custom.xxx-pink-erotic-8 | - | NO_GUIDE_HIT |
@@ -393,6 +417,7 @@ The table includes every active channel identity without usable current/future g
 | Adult | PORNBOX: LW PRODUCTIONS | custom.pornbox-lw-productions | - | NO_GUIDE_HIT |
 | Adult | PORNBOX: MAMACITAZ | custom.pornbox-mamacitaz | - | NO_GUIDE_HIT |
 | Adult | PORNBOX: MANO JOB | custom.pornbox-mano-job | - | NO_GUIDE_HIT |
+| Adult | PORNBOX: MASSAGE ROOMS | custom.pornbox-massage-rooms | - | NO_GUIDE_HIT |
 | Adult | PORNBOX: MAX J | custom.pornbox-max-j | - | NO_GUIDE_HIT |
 | Adult | PORNBOX: MOFOS | custom.pornbox-mofos | - | NO_GUIDE_HIT |
 | Adult | PORNBOX: MOM TEACH SEX | custom.pornbox-mom-teach-sex | - | NO_GUIDE_HIT |
@@ -423,6 +448,7 @@ The table includes every active channel identity without usable current/future g
 | Adult | PORNBOX: REALITY KINGS | custom.pornbox-reality-kings | - | NO_GUIDE_HIT |
 | Adult | PORNBOX: SHAGGING MOMS | custom.pornbox-shagging-moms | - | NO_GUIDE_HIT |
 | Adult | PORNBOX: SHE IS NERDY | custom.pornbox-she-is-nerdy | - | NO_GUIDE_HIT |
+| Adult | PORNBOX: SLIM | custom.pornbox-slim | - | NO_GUIDE_HIT |
 | Adult | PORNBOX: SOFIE MARIE XXX | custom.pornbox-sofie-marie-xxx | - | NO_GUIDE_HIT |
 | Adult | PORNBOX: STROKIES | custom.pornbox-strokies | - | NO_GUIDE_HIT |
 | Adult | PORNBOX: SUGAR BABES TV | custom.pornbox-sugar-babes-tv | - | NO_GUIDE_HIT |
@@ -434,6 +460,7 @@ The table includes every active channel identity without usable current/future g
 | Adult | Pornstar | custom.xxx-pornstar | - | NO_GUIDE_HIT |
 | Adult | POV | custom.xxx-pov | - | NO_GUIDE_HIT |
 | Adult | Princess Cum | custom.xxx-princess-cum | - | NO_GUIDE_HIT |
+| Adult | Pure Babes | PureBabes.us | - | NO_GUIDE_HIT |
 | Adult | Pure Taboo | custom.24-7-xxx-pure-taboo | - | NO_GUIDE_HIT |
 | Adult | Rated | custom.24-7-xxx-rated | - | NO_GUIDE_HIT |
 | Adult | Rated 3 | custom.24-7-xxx-rated-3 | - | NO_GUIDE_HIT |
@@ -441,6 +468,7 @@ The table includes every active channel identity without usable current/future g
 | Adult | Riley Reid | custom.24-7-xxx-riley-reid | - | NO_GUIDE_HIT |
 | Adult | Rough | custom.xxx-rough | - | NO_GUIDE_HIT |
 | Adult | Russian | custom.xxx-russian | - | NO_GUIDE_HIT |
+| Adult | Russian Night | custom.xxx-russian-night | - | NO_GUIDE_HIT |
 | Adult | Sexto Sento | custom.xxx-sexto-sento | - | NO_GUIDE_HIT |
 | Adult | ShopLyfter | custom.24-7-xxx-shoplyfter | - | NO_GUIDE_HIT |
 | Adult | STARS EXCLUSIVE: ABELLA DANGER | custom.stars-exclusive-abella-danger | - | NO_GUIDE_HIT |
@@ -449,6 +477,7 @@ The table includes every active channel identity without usable current/future g
 | Adult | STARS EXCLUSIVE: ANGELA WHITE | custom.stars-exclusive-angela-white | - | NO_GUIDE_HIT |
 | Adult | STARS EXCLUSIVE: ARIANA MARIE | custom.stars-exclusive-ariana-marie | - | NO_GUIDE_HIT |
 | Adult | STARS EXCLUSIVE: AUGUST AMES | custom.stars-exclusive-august-ames | - | NO_GUIDE_HIT |
+| Adult | STARS EXCLUSIVE: AUTUMN FALLS | custom.stars-exclusive-autumn-falls | - | NO_GUIDE_HIT |
 | Adult | STARS EXCLUSIVE: BLAKE BLOSSOM | custom.stars-exclusive-blake-blossom | - | NO_GUIDE_HIT |
 | Adult | STARS EXCLUSIVE: BRANDI LOVE | custom.stars-exclusive-brandi-love | - | NO_GUIDE_HIT |
 | Adult | STARS EXCLUSIVE: DANI DANIELS | custom.stars-exclusive-dani-daniels | - | NO_GUIDE_HIT |
@@ -472,6 +501,7 @@ The table includes every active channel identity without usable current/future g
 | Adult | Threesome | custom.xxx-threesome | - | NO_GUIDE_HIT |
 | Adult | Tiny | custom.xxx-tiny-4k | - | NO_GUIDE_HIT |
 | Adult | True Anal | custom.24-7-xxx-true-anal | - | NO_GUIDE_HIT |
+| Adult | True Anal | custom.xxx-true-anal | - | NO_GUIDE_HIT |
 | Adult | Uniform | custom.24-7-xxx-uniform | - | NO_GUIDE_HIT |
 | Adult | VERIFIED AMATEURS: BIGTITTYGOTHEGG | custom.verified-amateurs-bigtittygothegg | - | NO_GUIDE_HIT |
 | Adult | VERIFIED AMATEURS: CARLACUTE | custom.verified-amateurs-carlacute | - | NO_GUIDE_HIT |
@@ -484,6 +514,7 @@ The table includes every active channel identity without usable current/future g
 | Adult | VERIFIED AMATEURS: LUXURYGIRL | custom.verified-amateurs-luxurygirl | - | NO_GUIDE_HIT |
 | Adult | VERIFIED AMATEURS: MIKANIKA69 | custom.verified-amateurs-mikanika69 | - | NO_GUIDE_HIT |
 | Adult | VERIFIED AMATEURS: MINI DIVA | custom.verified-amateurs-mini-diva | - | NO_GUIDE_HIT |
+| Adult | VERIFIED AMATEURS: MOLLYREDWOLF | custom.verified-amateurs-mollyredwolf | - | NO_GUIDE_HIT |
 | Adult | VERIFIED AMATEURS: NOFACEGIRL | custom.verified-amateurs-nofacegirl | - | NO_GUIDE_HIT |
 | Adult | VERIFIED AMATEURS: NOTSOAMATEUR | custom.verified-amateurs-notsoamateur | - | NO_GUIDE_HIT |
 | Adult | VERIFIED AMATEURS: NYNA FERRAGNI | custom.verified-amateurs-nyna-ferragni | - | NO_GUIDE_HIT |
@@ -498,32 +529,20 @@ The table includes every active channel identity without usable current/future g
 | Adult | VERIFIED AMATEURS: YINYLEON | custom.verified-amateurs-yinyleon | - | NO_GUIDE_HIT |
 | Adult | Veronica Avluv | custom.24-7-xxx-veronica-avluv | - | NO_GUIDE_HIT |
 | Adult | Violet Myers | custom.24-7-xxx-violet-myers | - | NO_GUIDE_HIT |
+| Adult | Vivid TV Europe | VividTVEurope.uk | - | NO_GUIDE_HIT |
+| Adult | Vixen | custom.vixen | - | NO_GUIDE_HIT |
 | Adult | Wank It Now | custom.xxx-wank-it-now | - | NO_GUIDE_HIT |
-| Argentina | TyC Sports | TyCSports.ar@SD | TyCSports.ar | MAPPED_NOT_CURRENTLY_FOUND |
+| Adult | Xy Max | custom.xxx-xy-max | - | NO_GUIDE_HIT |
 | Argentina | AlternaTV [ ] | AlternaTV.ar@SD | - | NO_GUIDE_HIT |
 | Argentina | Azahares Radiovisual Multimedia | AzaharesRadiovisualMultimedia.ar@SD | - | NO_GUIDE_HIT |
 | Argentina | Chamame TV | ChamameTV.ar@SD | - | NO_GUIDE_HIT |
 | Argentina | Cosmos Tv | CosmosTv.ar@HD | - | NO_GUIDE_HIT |
-| Argentina | Disney Channel Latin America Center | DisneyChannelLatinAmerica.ar@Center | - | NO_GUIDE_HIT |
-| Argentina | Disney Channel Latin America North | DisneyChannelLatinAmerica.ar@North | - | NO_GUIDE_HIT |
-| Argentina | Disney Jr. Latin America North | DisneyJrLatinAmerica.ar@NorthHD | - | NO_GUIDE_HIT |
 | Argentina | La 100 | La100.ar@SD | - | NO_GUIDE_HIT |
 | Argentina | Primired [ ] | Primired.ar@HD | - | NO_GUIDE_HIT |
 | Argentina | Retroclub | custom.retroclub-ar-music | - | NO_GUIDE_HIT |
 | Argentina | Xtrema Accion | XtremaAccion.ar@SD | - | NO_GUIDE_HIT |
-| Argentina | Xtrema Cartoons | XtremaCartoons.ar@SD | - | NO_GUIDE_HIT |
 | Argentina | Xtrema Cine Clasico | XtremaCineClasico.ar@SD | - | NO_GUIDE_HIT |
 | Argentina | Xtrema Terror | XtremaTerror.ar@SD | - | NO_GUIDE_HIT |
-| Australia | INTV Australia | INTVAustralia.au@SD | - | NO_GUIDE_HIT |
-| Australia | Racing Victoria | RacingAustralia.intl | - | NO_GUIDE_HIT |
-| Austria | Antenne Kaernten | AntenneKaernten.at@SD | - | NO_GUIDE_HIT |
-| Austria | Antenne Steiermark | AntenneSteiermark.at@SD | - | NO_GUIDE_HIT |
-| Austria | Kronehit | Kronehit.at | - | NO_GUIDE_HIT |
-| Austria | Red Bull TV AU | RedBullTV.at@AU | - | NO_GUIDE_HIT |
-| Austria | Red Bull TV BR | RedBullTV.at@BR | - | NO_GUIDE_HIT |
-| Austria | Red Bull TV DE | RedBullTV.at@DE | - | NO_GUIDE_HIT |
-| Austria | Red Bull TV ES | RedBullTV.at@ES | - | NO_GUIDE_HIT |
-| Austria | Red Bull TV US | RedBullTV.at@US | - | NO_GUIDE_HIT |
 | Bangladesh | RTV | RTV.bd | RTV.bd | MAPPED_NOT_CURRENTLY_FOUND |
 | Bangladesh | Amar Bangla | amarbangla.bd | - | NO_GUIDE_HIT |
 | Bangladesh | Ananda TV | AnandaTV.bd | - | NO_GUIDE_HIT |
@@ -559,6 +578,7 @@ The table includes every active channel identity without usable current/future g
 | Bangladesh | Ekattor TV | EkattorTV.bd | - | NO_GUIDE_HIT |
 | Bangladesh | Ekhon TV | EkhonTV.bd | - | NO_GUIDE_HIT |
 | Bangladesh | Ekushey TV | EkusheyTV.bd | - | NO_GUIDE_HIT |
+| Bangladesh | Enter TV | EnterTV.bd | - | NO_GUIDE_HIT |
 | Bangladesh | G Series Drama | GSeriesDrama.bd | - | NO_GUIDE_HIT |
 | Bangladesh | G TV | GaziTV.bd | - | NO_GUIDE_HIT |
 | Bangladesh | GAZI TV | GaziTV.bd@SD | - | NO_GUIDE_HIT |
@@ -596,20 +616,11 @@ The table includes every active channel identity without usable current/future g
 | Bangladesh | Thikana TV | ThikanaTV.us | - | NO_GUIDE_HIT |
 | Bangladesh | Time Television | TimeTelevision.us | - | NO_GUIDE_HIT |
 | Bangladesh | Vision 24 | vision.24.bd | - | NO_GUIDE_HIT |
-| Brazil | AXN (Brazil) | AXN.br@SD | AXN.br | MAPPED_NOT_CURRENTLY_FOUND |
-| Brazil | ESPN (Brazil) | ESPN.br@SD | ESPN.br | MAPPED_NOT_CURRENTLY_FOUND |
-| Brazil | ESPN 4 (Brazil) | ESPN4.br@SD | ESPN.4.br | MAPPED_NOT_CURRENTLY_FOUND |
 | Brazil | +MaisUm | PlusMaisUm.br@HD | - | NO_GUIDE_HIT |
-| Brazil | CazeTV | CazeTV.br@SD | - | NO_GUIDE_HIT |
-| Brazil | CINDIE TV | CINDIETV.br@HD | - | NO_GUIDE_HIT |
 | Brazil | Classique TV | ClassiqueTV.br@SD | - | NO_GUIDE_HIT |
 | Brazil | Lamore Rock Show WebTV | LamoreRockShowWebTV.br@SD | - | NO_GUIDE_HIT |
-| Brazil | Nickelodeon (Brazil) | Nickelodeon.br@SD | - | NO_GUIDE_HIT |
-| Brazil | Retro Cartoon | RetroCartoon.br@SD | - | NO_GUIDE_HIT |
 | Brazil | Rádio Temas de Novelas | custom.radio-temas-de-novelas-br-music | - | NO_GUIDE_HIT |
-| Bulgaria | Code Fashion TV | CodeFashionTV.bg@SD | CodeFashionTV.bg | MAPPED_NOT_CURRENTLY_FOUND |
 | Bulgaria | Diema | Diema.bg@SD | Diema.bg | MAPPED_NOT_CURRENTLY_FOUND |
-| Bulgaria | Disney Channel (Bulgaria) | DisneyChannel.bg@SD | DisneyChannel.bg | Disney.Channel.bg | MAPPED_NOT_CURRENTLY_FOUND |
 | Bulgaria | Magic TV (Bulgaria) | MagicTV.bg@SD | MagicTV.bg | MAPPED_NOT_CURRENTLY_FOUND |
 | Bulgaria | Arena Life | cinebox.bg@SD | - | NO_GUIDE_HIT |
 | Bulgaria | BOX TV | BOXTV.bg@SD | - | NO_GUIDE_HIT |
@@ -618,7 +629,6 @@ The table includes every active channel identity without usable current/future g
 | Bulgaria | CineStar Action Bulgaria | CineStarActionBulgaria.bg@SD | - | NO_GUIDE_HIT |
 | Bulgaria | City TV (Bulgaria) | CityTV.bg@SD | - | NO_GUIDE_HIT |
 | Bulgaria | DSTV (Bulgaria) | DSTV.bg@SD | - | NO_GUIDE_HIT |
-| Bulgaria | EKids | EKids.bg@SD | - | NO_GUIDE_HIT |
 | Bulgaria | FILMBOX+ Emotion Bulgaria | FILMBOXPlusEmotion.pl@Bulgaria | - | NO_GUIDE_HIT |
 | Bulgaria | FILMBOX+ Love & Crime Bulgaria | FILMBOXPlusLoveCrime.pl@Bulgaria | - | NO_GUIDE_HIT |
 | Bulgaria | FILMBOX+ One Bulgaria | FILMBOXPlusOne.pl@Bulgaria | - | NO_GUIDE_HIT |
@@ -627,14 +637,11 @@ The table includes every active channel identity without usable current/future g
 | Bulgaria | Tiankov Folk | TiankovFolk.bg@SD | - | NO_GUIDE_HIT |
 | Bulgaria | Tiankov Orient Folk | TiankovOrientFolk.bg@SD | - | NO_GUIDE_HIT |
 | Bulgaria | TV1000 | TV1000.bg@SD | - | NO_GUIDE_HIT |
+| Canada | Stingray Classica | StingrayClassica.ca@SD | StingrayClassica.ca | MAPPED_NOT_CURRENTLY_FOUND |
 | Canada | Stingray Cozy Cafe | custom.stingray-cozy-cafe-ca-music | jtv3481 | MAPPED_NOT_CURRENTLY_FOUND |
 | Canada | Stingray Euro Hits | custom.stingray-euro-hits-ca-music | US4700002UF | MAPPED_NOT_CURRENTLY_FOUND |
 | Canada | Stingray Romance Latino | StingrayRomanceLatino.ca@SD | USBD3500017CE | MAPPED_NOT_CURRENTLY_FOUND |
 | Canada | Stingray Today's Latin Pop | StingrayTodaysLatinPop.ca@SD | USBD3500009Y3 | MAPPED_NOT_CURRENTLY_FOUND |
-| Canada | TSN The Ocho | TSNTheOcho.ca@SD | TSNTheOcho.ca | MAPPED_NOT_CURRENTLY_FOUND |
-| Canada | Canada One | CanadaOne.ca | - | NO_GUIDE_HIT |
-| Canada | Eawaz TV | EawazTV.ca@SD | - | NO_GUIDE_HIT |
-| Canada | NatureTime AU | NatureTime.ca@AU | - | NO_GUIDE_HIT |
 | Canada | Pamir TV | PamirTV.ca@SD | - | NO_GUIDE_HIT |
 | Canada | Stingray Cityscapes | custom.stingray-cityscapes-ca-music | - | NO_GUIDE_HIT |
 | Canada | Stingray Everything '80s | StingrayEverything80s.ca@SD | - | NO_GUIDE_HIT |
@@ -642,74 +649,50 @@ The table includes every active channel identity without usable current/future g
 | Canada | Stingray iConcerts | StingrayiConcerts.ca@HD | - | NO_GUIDE_HIT |
 | Canada | Stingray Rock Alternative | StingrayRockAlternative.ca | - | NO_GUIDE_HIT |
 | Canada | Stingray Urban Beat | custom.stingray-urban-beat-ca-music | - | NO_GUIDE_HIT |
-| Canada | TVOKids | TVOKids.ca@SD | - | NO_GUIDE_HIT |
 | Chile | 13 Festival | 13Festival.cl@SD | - | NO_GUIDE_HIT |
-| Chile | 13 Kids | 13Kids.cl@SD | - | NO_GUIDE_HIT |
-| Chile | ClickTV Chile | ClickTVChile.cl@SD | - | NO_GUIDE_HIT |
-| Chile | CRTV (Chile) | CRTV.cl@SD | - | NO_GUIDE_HIT |
-| Chile | Discovery Kids Latin America Chile | DiscoveryKidsLatinAmerica.us@Chile | - | NO_GUIDE_HIT |
-| Chile | FunBox | FunBox.cl@SD | - | NO_GUIDE_HIT |
 | Chile | Genial TV | GenialTV.cl@SD | - | NO_GUIDE_HIT |
 | Chile | La Clave | LaClave.cl@SD | - | NO_GUIDE_HIT |
 | Chile | Pauta | Pauta.cl@SD | - | NO_GUIDE_HIT |
 | Chile | Retromusica Television | RetromusicaTelevision.cl@SD | - | NO_GUIDE_HIT |
+| Chile | Ritoque TV | RitoqueTV.cl@SD | - | NO_GUIDE_HIT |
 | Chile | Sabor TV | SaborTV.cl@SD | - | NO_GUIDE_HIT |
 | Chile | Sensacion Costa | SensacionCosta.cl@SD | - | NO_GUIDE_HIT |
 | Chile | Solo Bailalo | SoloBailalo.cl@SD | - | NO_GUIDE_HIT |
 | Chile | TCM Latin America Chile | TCMLatinAmerica.us@Chile | - | NO_GUIDE_HIT |
-| Chile | Turf Movil | TurfMovil.cl@SD | - | NO_GUIDE_HIT |
-| China | CCTV-Storm Football | CCTVStormFootball.cn@HD | - | NO_GUIDE_HIT |
 | China | CCTV-Storm Music | CCTVStormMusic.cn@HD | - | NO_GUIDE_HIT |
 | China | CCTV-Storm Theater | CCTVStormTheater.cn@HD | - | NO_GUIDE_HIT |
 | China | CCTV-The First Theater | CCTVTheFirstTheater.cn@HD | - | NO_GUIDE_HIT |
-| China | CGTN Documentary | custom.cgtn-docment | - | NO_GUIDE_HIT |
-| China | China Travel | ChinaTravel.cn@SD | - | NO_GUIDE_HIT |
-| China | Discovering China | DiscoveringChina.cn@SD | - | NO_GUIDE_HIT |
 | China | Harbin Movie Channel | HarbinMovieChannel.cn@SD | - | NO_GUIDE_HIT |
-| Colombia | Canal Cine Dios | custom.canal-cine-dios-co-movie | - | NO_GUIDE_HIT |
-| Colombia | Discovery Kids Latin America Colombia | DiscoveryKidsLatinAmerica.us@Colombia | - | NO_GUIDE_HIT |
 | Colombia | Fiesta TV | FiestaTV.co@SD | - | NO_GUIDE_HIT |
 | Colombia | La Kalle | custom.la-kalle-co-music | - | NO_GUIDE_HIT |
-| Colombia | MCI Television | custom.mci-television-co-movie | - | NO_GUIDE_HIT |
 | Colombia | Radiola TV | RadiolaTV.co@SD | - | NO_GUIDE_HIT |
 | Colombia | Ranchenato TV | RanchenatoTV.co@SD | - | NO_GUIDE_HIT |
 | Colombia | Reyali | Reyali.co@SD | - | NO_GUIDE_HIT |
 | Colombia | Rumba TV | RumbaTV.co@SD | - | NO_GUIDE_HIT |
 | Costa Rica | 88 Stereo | 88Stereo.cr@SD | - | NO_GUIDE_HIT |
 | Costa Rica | Conexión Positiva Televisión | custom.conexion-positiva-television-cr-music | - | NO_GUIDE_HIT |
-| Costa Rica | Extrema Kids TV | ExtremaKidsTV.cr@HD | - | NO_GUIDE_HIT |
 | Costa Rica | IQ Channel | IQChannel.cr@SD | - | NO_GUIDE_HIT |
 | Costa Rica | Oldies Hits | custom.oldies-hits-cr-music | - | NO_GUIDE_HIT |
 | Costa Rica | SOY Plancha TV | SOYPlanchaTV.cr@SD | - | NO_GUIDE_HIT |
 | Costa Rica | Urbano TV | UrbanoTV.cr@SD | - | NO_GUIDE_HIT |
-| Costa Rica | Video Tour Channel | custom.video-tour-channel-cr-music | - | NO_GUIDE_HIT |
 | Costa Rica | Vintage Music | VintageMusic.cr@SD | - | NO_GUIDE_HIT |
 | Costa Rica | VM Latino | VMLatino.cr@SD | - | NO_GUIDE_HIT |
-| Czech Republic | Animal Planet (Czech Republic) | AnimalPlanet.cz@SD | ANIMALPLANET.cz | Animal.Planet.cz | MAPPED_NOT_CURRENTLY_FOUND |
-| Czech Republic | Discovery Channel (Czech Republic) | DiscoveryChannel.cz@SD | DISCOVERYCHANNEL.cz | MAPPED_NOT_CURRENTLY_FOUND |
-| Czech Republic | Disney Channel (Czech Republic) | DisneyChannel.cz@SD | DISNEYCHANNEL.cz | Disney.Channel.cz | MAPPED_NOT_CURRENTLY_FOUND |
-| Czech Republic | Disney Junior (Czech Republic) | DisneyJunior.cz@SD | DISNEYJUNIOR.cz | Disney.Junior.cz | MAPPED_NOT_CURRENTLY_FOUND |
-| Czech Republic | Food Network (Czech Republic) | FoodNetwork.cz@SD | FOODNETWORK.cz | Food.Network.cz | MAPPED_NOT_CURRENTLY_FOUND |
 | Czech Republic | HBO (Czech Republic) | HBO.cz@SD | HBO.cz | MAPPED_NOT_CURRENTLY_FOUND |
-| Czech Republic | National Geographic (Czech Republic) | NationalGeographic.cz@SD | NATIONALGEOGRAPHIC.cz | MAPPED_NOT_CURRENTLY_FOUND |
-| Czech Republic | National Geographic Wild (Czech Republic) | NationalGeographicWild.cz@SD | National.Geographic.Wild.cz | MAPPED_NOT_CURRENTLY_FOUND |
-| Czech Republic | Nick Jr. (Czech Republic) | NickJr.cz@SD | Nick.Jr..cz | MAPPED_NOT_CURRENTLY_FOUND |
-| Czech Republic | Nickelodeon (Czech Republic) | Nickelodeon.cz@SD | NICKELODEON.cz | Nickelodeon.cz | MAPPED_NOT_CURRENTLY_FOUND |
-| Czech Republic | Nicktoons (Czech Republic) | Nicktoons.cz@SD | Nicktoons.cz | MAPPED_NOT_CURRENTLY_FOUND |
-| Czech Republic | Spektrum (Czech Republic) | Spektrum.cz@SD | SPEKTRUM.cz | Spektrum.cz | MAPPED_NOT_CURRENTLY_FOUND |
-| Czech Republic | Viasat Explore (Czech Republic) | ViasatExplore.cz@SD | ViasatExplore.cz | Viasat.Explore.cz | MAPPED_NOT_CURRENTLY_FOUND |
-| Czech Republic | Viasat History (Czech Republic) | ViasatHistory.cz@SD | VIASATHISTORY.cz | Viasat.History.cz | MAPPED_NOT_CURRENTLY_FOUND |
-| Czech Republic | Viasat Nature (Czech Republic) | ViasatNature.cz@SD | VIASATNATURE.cz | Viasat.Nature.cz | MAPPED_NOT_CURRENTLY_FOUND |
-| Czech Republic | AXN Black (United States) Czech Republic | AXNBlack.us@CzechRepublic | - | NO_GUIDE_HIT |
-| Czech Republic | AXN CEE Czech Republic | AXNCEE.es@CzechRepublic | - | NO_GUIDE_HIT |
-| Czech Republic | BBC Earth Czechia | BBCEarth.uk@Czechia | - | NO_GUIDE_HIT |
-| Czech Republic | Cartoonito CEE Czechia | CartoonitoCEE.uk@Czechia | - | NO_GUIDE_HIT |
 | Czech Republic | FILMBOX+ Comedy Czechia | FILMBOXPlusComedy.pl@Czechia | - | NO_GUIDE_HIT |
 | Czech Republic | FILMBOX+ Emotion Czechia | FILMBOXPlusEmotion.pl@Czechia | - | NO_GUIDE_HIT |
 | Czech Republic | FILMBOX+ Hits Czechia | FILMBOXPlusHits.pl@Czechia | - | NO_GUIDE_HIT |
 | Czech Republic | FILMBOX+ One Czechia | FILMBOXPlusOne.pl@Czechia | - | NO_GUIDE_HIT |
-| Czech Republic | Investigation Discovery (Czech Republic) | InvestigationDiscovery.cz@SD | - | NO_GUIDE_HIT |
 | Czech Republic | Ocko Gold | OckoGold.cz@SD | - | NO_GUIDE_HIT |
+| DO | Boreal | Boreal.do@SD | - | NO_GUIDE_HIT |
+| DO | Fuego TV | FuegoTV.do@SD | - | NO_GUIDE_HIT |
+| DO | Maimon TV Canal 3 | MaimonTVCanal3.do@SD | - | NO_GUIDE_HIT |
+| DO | Makao TV | MakaoTV.do@SD | - | NO_GUIDE_HIT |
+| DO | Mega Cine TV | MegaCineTV.do@HD | - | NO_GUIDE_HIT |
+| DO | Siembra TV (Dominican Republic) | SiembraTV.do@SD | - | NO_GUIDE_HIT |
+| DO | Tele Dominicana TV | TeleDominicanaTV.do@SD | - | NO_GUIDE_HIT |
+| DO | Topical Moon RD | TopicalMoonRD.do@HD | - | NO_GUIDE_HIT |
+| DO | TV Exitos | TVExitos.do@SD | - | NO_GUIDE_HIT |
+| Documentaries | Escape TV | 672a67138e0fe64b11195701 | 6944 | MAPPED_ENDED |
 | Documentaries | 4K Travel | Travel.us | 4K.TRAVEL.TV.distro | MAPPED_NOT_CURRENTLY_FOUND |
 | Documentaries | Documentary+ USA | Documentary.us | Documentary+.us | MAPPED_NOT_CURRENTLY_FOUND |
 | Documentaries | House of Crime | HouseOfCrime.us | IN4600004HW | MAPPED_NOT_CURRENTLY_FOUND |
@@ -733,52 +716,26 @@ The table includes every active channel identity without usable current/future g
 | Documentaries | The Pet Collective India | ThePetCollective.us@India | - | NO_GUIDE_HIT |
 | Documentaries | Watch Mojo | WatchMojo.us | - | NO_GUIDE_HIT |
 | Documentaries | Wild Planet | WildPlanet.us | - | NO_GUIDE_HIT |
-| Documentary & Wildlife | CCTV-Weapon & Technology | CCTVWeaponTechnology.cn@HD | - | NO_GUIDE_HIT |
-| Documentary & Wildlife | DUST | custom.dust-us-movie | - | NO_GUIDE_HIT |
-| Documentary & Wildlife | FilmRise Forensic Files [ ] | FilmRiseForensicFiles.us@SD | - | NO_GUIDE_HIT |
-| Documentary & Wildlife | MWD Documentary | MWDDocumentary.mm@SD | - | NO_GUIDE_HIT |
-| Dominican Republic | Bonches Latinos TV | BonchesLatinosTV.do | - | NO_GUIDE_HIT |
-| Dominican Republic | Boreal | Boreal.do@SD | - | NO_GUIDE_HIT |
-| Dominican Republic | Colimdo TV | ColimdoTV.do@SD | - | NO_GUIDE_HIT |
-| Dominican Republic | Ecovision | Ecovision.do@SD | - | NO_GUIDE_HIT |
-| Dominican Republic | Fuego TV | FuegoTV.do@SD | - | NO_GUIDE_HIT |
-| Dominican Republic | Makao TV | MakaoTV.do@SD | - | NO_GUIDE_HIT |
-| Dominican Republic | Mega Cine TV | MegaCineTV.do@HD | - | NO_GUIDE_HIT |
-| Dominican Republic | Montones TV [ ] | MontonesTV.do@HD | - | NO_GUIDE_HIT |
-| Dominican Republic | Siembra TV (Dominican Republic) | SiembraTV.do@SD | - | NO_GUIDE_HIT |
-| Dominican Republic | Tele Dominicana TV | TeleDominicanaTV.do@SD | - | NO_GUIDE_HIT |
-| Dominican Republic | Tiguerito TV | TigueritoTV.do@HD | - | NO_GUIDE_HIT |
-| Dominican Republic | Topical Moon RD | TopicalMoonRD.do@HD | - | NO_GUIDE_HIT |
-| Dominican Republic | TV Exitos | TVExitos.do@SD | - | NO_GUIDE_HIT |
 | Estonia | Best of Dance TV | BestofDanceTV.ee@SD | - | NO_GUIDE_HIT |
 | Estonia | DanceTV Algorhythm | DanceTVAlgorhythm.ee@SD | - | NO_GUIDE_HIT |
 | Estonia | DanceTV House Floor | DanceTVHouseFloor.ee@SD | - | NO_GUIDE_HIT |
 | Estonia | DanceTV Techno Warehouse | DanceTVTechnoWarehouse.ee@SD | - | NO_GUIDE_HIT |
-| Estonia | ETV 2 | ETV2.ee@SD | - | NO_GUIDE_HIT |
 | Estonia | Vantage Rock | VantageRock.ee@HD | - | NO_GUIDE_HIT |
 | France | M6 Music | M6Music.fr@SD | M6Music.fr | MAPPED_NOT_CURRENTLY_FOUND |
 | France | TF1 Series Films | TF1SeriesFilms.fr@SD | TF1Series-Films.fr | MAPPED_NOT_CURRENTLY_FOUND |
 | France | 4Kurd | 4Kurd.fr@SD | - | NO_GUIDE_HIT |
-| France | Caillou | Caillou.fr@SD | - | NO_GUIDE_HIT |
-| France | L'Equipe | LEquipe.fr@SD | - | NO_GUIDE_HIT |
 | France | P2M TV | P2MTV.fr@SD | - | NO_GUIDE_HIT |
 | France | Persiana Cinema | PersianaCinema.fr@SD | - | NO_GUIDE_HIT |
-| France | Persiana Docs | PersianaDocs.fr@HD | - | NO_GUIDE_HIT |
-| France | Persiana Fight | PersianaFight.fr@HD | - | NO_GUIDE_HIT |
 | France | Persiana SetMix | custom.persiana-setmix-fr-music | - | NO_GUIDE_HIT |
-| France | Persiana Travel | PersianaTravel.fr@SD | - | NO_GUIDE_HIT |
 | France | Qwest TV Jazz & Beyond | QwestTVJazzBeyond.fr@SD | - | NO_GUIDE_HIT |
 | France | ScreamIN | ScreamIN.fr@SD | - | NO_GUIDE_HIT |
-| France | Trace Sports Stars | mixer.trace.sports.stars.com | - | NO_GUIDE_HIT |
 | Germany | Deluxe Lounge | DeluxeLounge.de@SD | DeluxeLounge.de | MAPPED_NOT_CURRENTLY_FOUND |
-| Germany | Disney Channel (Germany) | DisneyChannel.de@SD | DisneyChannel.de | Disney.Channel.de | MAPPED_NOT_CURRENTLY_FOUND |
 | Germany | Folx Music Television | FolxMusicTelevision.de@SD | FOLXMUSICTELEVISION.de | MAPPED_NOT_CURRENTLY_FOUND |
 | Germany | Lausitzwelle | Lausitzwelle.de@SD | LAUSITZWELLE.de | MAPPED_NOT_CURRENTLY_FOUND |
-| Germany | MTV (Germany) | MTV.de@SD | MTV.de | MAPPED_NOT_CURRENTLY_FOUND |
 | Germany | One Music Television | OneMusicTelevision.de@SD | ONEMUSICTELEVISION.de | MAPPED_NOT_CURRENTLY_FOUND |
+| Germany | Volksmusik TV | VolksmusikTV.de@SD | VolksmusikTV.de | MAPPED_NOT_CURRENTLY_FOUND |
 | Germany | Zwei Music Television | ZweiMusicTelevision.de@SD | ZWEIMUSICTELEVISION.de | MAPPED_NOT_CURRENTLY_FOUND |
 | Germany | Adria Music Television | AdriaMusicTelevision.de@SD | - | NO_GUIDE_HIT |
-| Germany | Autentic History | AutenticHistory.de@SD | - | NO_GUIDE_HIT |
 | Germany | Bibel TV Musik | BibelTVMusik.de@SD | - | NO_GUIDE_HIT |
 | Germany | Cine 666 by Pluto TV | Cine666byPlutoTV.de@FR | - | NO_GUIDE_HIT |
 | Germany | Cine Action by Pluto TV | CineActionbyPlutoTV.de@FR | - | NO_GUIDE_HIT |
@@ -794,9 +751,7 @@ The table includes every active channel identity without usable current/future g
 | Germany | DASDING 90.8 | DASDING908.de@SD | - | NO_GUIDE_HIT |
 | Germany | Deluxe Dance | DeluxeDance.de@SD | - | NO_GUIDE_HIT |
 | Germany | Finest TV [ ] | FinestTV.de@SD | - | NO_GUIDE_HIT |
-| Germany | Graham Norton Germany | GrahamNortonGermany.intl | - | NO_GUIDE_HIT |
 | Germany | Medium (Germany) | Medium.de@ES | - | NO_GUIDE_HIT |
-| Germany | Nickelodeon (Germany) | Nickelodeon.de@SD | - | NO_GUIDE_HIT |
 | Germany | One Adria | OneAdria.de@SD | - | NO_GUIDE_HIT |
 | Germany | Pluto TV 90's Classics | PlutoTV90sClassics.de@FR | - | NO_GUIDE_HIT |
 | Germany | Pluto TV Alberto Sordi | PlutoTVAlbertoSordi.de@IT | - | NO_GUIDE_HIT |
@@ -832,42 +787,23 @@ The table includes every active channel identity without usable current/future g
 | Germany | Pluto TV Westerns (Germany) | PlutoTVWesterns.de@GB | - | NO_GUIDE_HIT |
 | Germany | Pluto TV Zombies | PlutoTVZombies.de@ES | - | NO_GUIDE_HIT |
 | Germany | SensaCine TV x Pluto | SensaCineTVxPluto.de@ES | - | NO_GUIDE_HIT |
-| Germany | Strongman | Strongman.us@Germany | - | NO_GUIDE_HIT |
 | Germany | TV Bozsike Hamburg | TVBozsikeHamburgHD.de@HD | - | NO_GUIDE_HIT |
-| Germany | World of Freesports | WorldofFreesports.de@SD | - | NO_GUIDE_HIT |
 | Greece | Baraza TV | BarazaTV.gr@SD | - | NO_GUIDE_HIT |
 | Greece | Baraza TV Deep House | BarazaTVDeepHouse.gr@SD | - | NO_GUIDE_HIT |
 | Greece | Baraza TV Relaxing | BarazaTVRelaxing.gr@SD | - | NO_GUIDE_HIT |
 | Greece | Messatida TV | MessatidaTV.gr@SD | - | NO_GUIDE_HIT |
 | Greece | NRG 91 | NRG91.gr@SD | - | NO_GUIDE_HIT |
 | Greece | Play TV (Greece) | PlayTV.gr@SD | - | NO_GUIDE_HIT |
-| Hungary | Animal Planet (Hungary) | AnimalPlanet.hu@SD | AnimalPlanet.hu | MAPPED_NOT_CURRENTLY_FOUND |
-| Hungary | Discovery Channel (Hungary) | DiscoveryChannel.hu@SD | DiscoveryChannel.hu | Discovery.Channel.hu | MAPPED_NOT_CURRENTLY_FOUND |
-| Hungary | Disney Channel (Hungary) | DisneyChannel.hu@SD | DisneyChannel.hu | Disney.Channel.hu | MAPPED_NOT_CURRENTLY_FOUND |
-| Hungary | History (Hungary) | History.hu@SD | HISTORY.hu | MAPPED_NOT_CURRENTLY_FOUND |
-| Hungary | Investigation Discovery (Hungary) | InvestigationDiscovery.hu@SD | InvestigationDiscovery.hu | MAPPED_NOT_CURRENTLY_FOUND |
-| Hungary | Minimax (Hungary) | Minimax.hu@SD | Minimax.hu | MAPPED_NOT_CURRENTLY_FOUND |
-| Hungary | National Geographic (Hungary) | NationalGeographic.hu@SD | NationalGeographic.hu | National.Geographic.hu | MAPPED_NOT_CURRENTLY_FOUND |
-| Hungary | National Geographic Wild (Hungary) | NationalGeographicWild.hu@SD | NationalGeographicWild.hu | National.Geographic.Wild.hu | MAPPED_NOT_CURRENTLY_FOUND |
-| Hungary | Nick Jr. (Hungary) | NickJr.hu@SD | NickJr.hu | Nick.Jr..hu | MAPPED_NOT_CURRENTLY_FOUND |
-| Hungary | Nickelodeon (Hungary) | Nickelodeon.hu@SD | Nickelodeon.hu | MAPPED_NOT_CURRENTLY_FOUND |
-| Hungary | Nicktoons (Hungary) | Nicktoons.hu@SD | Nicktoons.hu | MAPPED_NOT_CURRENTLY_FOUND |
 | Hungary | Slager TV | SlagerTV.hu@SD | SlagerTV.hu | MAPPED_NOT_CURRENTLY_FOUND |
-| Hungary | Spektrum (Hungary) | Spektrum.hu@SD | Spektrum.hu | MAPPED_NOT_CURRENTLY_FOUND |
-| Hungary | Sport 1 (Hungary) | Sport1.hu@SD | Sport1.hu | MAPPED_NOT_CURRENTLY_FOUND |
-| Hungary | Sport 2 (Hungary) | Sport2.hu@SD | Sport2.hu | MAPPED_NOT_CURRENTLY_FOUND |
 | Hungary | AMC Europe Hungary | AMCEurope.uk@Hungary | - | NO_GUIDE_HIT |
-| Hungary | AXN Black (United States) Hungary | AXNBlack.us@Hungary | - | NO_GUIDE_HIT |
-| Hungary | AXN CEE | AXNCEE.es@Hungary | - | NO_GUIDE_HIT |
-| Hungary | BBC Earth Hungary | BBCEarth.uk@Hungary | - | NO_GUIDE_HIT |
+| Hungary | Cinemax 2 Central Europe | Cinemax2CentralEurope.hu@SD | - | NO_GUIDE_HIT |
+| Hungary | Cinemax Central Europe | CinemaxCentralEurope.hu@SD | - | NO_GUIDE_HIT |
 | Hungary | Film Cafe | FilmCafe.hu@Hungary | - | NO_GUIDE_HIT |
 | Hungary | Film+ (Hungary) | FilmPlus.hu@SD | - | NO_GUIDE_HIT |
 | Hungary | FILMBOX+ Emotion Hungary | FILMBOXPlusEmotion.pl@Hungary | - | NO_GUIDE_HIT |
 | Hungary | FILMBOX+ Hits Hungary | FILMBOXPlusHits.pl@Hungary | - | NO_GUIDE_HIT |
-| Hungary | Kolyokklub | Kolyokklub.hu@SD | - | NO_GUIDE_HIT |
 | Hungary | Oxygen Music | OxygenMusic.hu@HD | - | NO_GUIDE_HIT |
-| Hungary | Spiler 1 | Spiler1.hu@SD | - | NO_GUIDE_HIT |
-| Hungary | Spiler 2 | Spiler2.hu@SD | - | NO_GUIDE_HIT |
+| Indian Bangla | Aakaash Aath | AakaashAath.in@SD | AakaashAath.in | ts129 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Bangla | Bangla Jago | BanglaJago.in@SD | 3019 | Bangla.Jago.in | jtv3019 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Bangla | Bangla Jago TV | BanglaJagoTV.in | 3019 | Bangla.Jago.in | jtv3019 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Bangla | Tara TV | TaraTV.in | Tara.TV.in | MAPPED_NOT_CURRENTLY_FOUND |
@@ -879,15 +815,17 @@ The table includes every active channel identity without usable current/future g
 | Indian Bangla | JTV Classic | JTVClassic.in | - | NO_GUIDE_HIT |
 | Indian Bangla | Orange Bangla TV | OrangeBanglaTV.in@SD | - | NO_GUIDE_HIT |
 | Indian Bangla | Rana Cable Movie | custom.ranacables | - | NO_GUIDE_HIT |
+| Indian Bangla | Salam Bangla | SalamBangla.in | - | NO_GUIDE_HIT |
 | Indian Bangla | Sananda | SanandaTV.in | - | NO_GUIDE_HIT |
 | Indian Bangla | Sananda TV | custom.sananda-tv | - | NO_GUIDE_HIT |
 | Indian Bangla | SNB Cinema | SNBCinema.in | - | NO_GUIDE_HIT |
 | Indian Bangla | Ten TV Prime | custom.tentvprime | - | NO_GUIDE_HIT |
+| Indian Entertainment | Sarv Dharm Sangam | SarvDharmSangam.in@SD | 6926 | MAPPED_ENDED |
 | Indian Entertainment | Ananda Barta | AnandaBarta.in@SD | 1796 | Ananda.Barta.in | jtv1796 | MAPPED_NOT_CURRENTLY_FOUND |
-| Indian Entertainment | DD Uttarakhand | DDUttarakhand.in@SD | DDUttarakhand.in | ts1213 | MAPPED_NOT_CURRENTLY_FOUND |
-| Indian Entertainment | Ekamra Bharat Odia | EkamraBharatOdia.in@SD | ts1196 | MAPPED_NOT_CURRENTLY_FOUND |
-| Indian Entertainment | Ekamra Manoranjan | EkamraManoranjan.in | EkamraManoranjan.in | Ekamra.Manoranjan.in | ts1207 | MAPPED_NOT_CURRENTLY_FOUND |
+| Indian Entertainment | Comedy Tadka | ComedyTadka.intl | 6939 | MAPPED_NOT_CURRENTLY_FOUND |
+| Indian Entertainment | Ekamra Bharat Odia | EkamraBharatOdia.in@SD | EkamraBharatOdia.in | ts1196 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Entertainment | Ekamra Musiq | EkamraMusiq.in | Ekamra.Musiq.in | MAPPED_NOT_CURRENTLY_FOUND |
+| Indian Entertainment | FashionTV (India) | FashionTV.in@SD | FashionTV.in | Fashion.TV.in | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Entertainment | Friends TV | FriendsTV.in@SD | Friends.TV.in | jtv2354 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Entertainment | Global Punjab | GlobalPunjab.in | 2019 | Global.Punjab.in | jtv2019 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Entertainment | Metro TV (India) | MetroTV.in@SD | jtv3406 | MAPPED_NOT_CURRENTLY_FOUND |
@@ -898,7 +836,7 @@ The table includes every active channel identity without usable current/future g
 | Indian Entertainment | Shemaroo Umang | ShemarooUmang.in@SD | ShemarooUmang.in | 143779 | SHEMAROO.UMANG.in | Shemaroo.Umang.in | jtv2078 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Entertainment | Suriyan TV | SuriyanTV.in@SD | ts1384 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Entertainment | The Q India | TheQIndia.us@SD | The.Q.India.in | MAPPED_NOT_CURRENTLY_FOUND |
-| Indian Entertainment | Travel XP English | Travelxp.in@HD | Travelxp.in | MAPPED_NOT_CURRENTLY_FOUND |
+| Indian Entertainment | Utsav Plus | ducktvPLUS.sk | ducktvPLUS.sk@SD | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Entertainment | Zingabad | Zingabad.in@SD | 7258 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Entertainment | And Picture | and_picture | - | NO_GUIDE_HIT |
 | Indian Entertainment | Apna Punjab TV (Canada) | ApnaPunjabTV.ca@SD | - | NO_GUIDE_HIT |
@@ -934,7 +872,6 @@ The table includes every active channel identity without usable current/future g
 | Indian Entertainment | Kerala Vision | KeralaVision.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Maha Punjabi | MahaPunjabi.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Malabar Plus | MalabarPlus.in@SD | - | NO_GUIDE_HIT |
-| Indian Entertainment | Malappuram Cable Vision | MalappuramCableVision.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Mango Mobile TV | MangoMobileTV.in@HD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Marutam TV | MarutamTV.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Mei Alai TV | MeiAlaiTV.in | - | NO_GUIDE_HIT |
@@ -957,7 +894,6 @@ The table includes every active channel identity without usable current/future g
 | Indian Entertainment | Rang Rangoli | RangRangoli.in | - | NO_GUIDE_HIT |
 | Indian Entertainment | SADA TV | SADATV.in | - | NO_GUIDE_HIT |
 | Indian Entertainment | SADA TV | SADATV.in@SD | - | NO_GUIDE_HIT |
-| Indian Entertainment | Salam Bangla | SalamBangla.in | - | NO_GUIDE_HIT |
 | Indian Entertainment | Sony Entertainment | sony_entertainmaint_hd | - | NO_GUIDE_HIT |
 | Indian Entertainment | South Vision | SouthVision.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Swantham | Swantham.in@SD | - | NO_GUIDE_HIT |
@@ -971,7 +907,13 @@ The table includes every active channel identity without usable current/future g
 | Indian Entertainment | Wayanad Vision | WayanadVision.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Wayanad Vision Plus | WayanadVisionPlus.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Zodiak TV | ZodiakTV.in@SD | - | NO_GUIDE_HIT |
+| Indian Movies | Colour Blind | ColourBlind.intl | 6464 | MAPPED_ENDED |
+| Indian Movies | Epic Bhojpuri Digital | EpicBhojpuriDigital.in | jtv3384 | MAPPED_ENDED |
+| Indian Movies | Thalaa TV | ThalaaTV.in@HD | 6601 | MAPPED_ENDED |
+| Indian Movies | Tolly TV | TollyTV.in | 6613 | MAPPED_ENDED |
+| Indian Movies | Tolly TV | TollyTV.in@HD | 6613 | MAPPED_ENDED |
 | Indian Movies | Ekamra Cinema | EkamraCinema.in | Ekamra.Cinema.in | MAPPED_NOT_CURRENTLY_FOUND |
+| Indian Movies | Goldmines Movies | GoldminesMovies.in@SD | 142881 | ts1499 | GoldminesMovies.in@SD | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Movies | Manoranjan Prime | ManoranjanPrime.in@SD | 154892 | 10000000075992492 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Movies | Asianet Cinema | AsianetCinema.in@SD | - | NO_GUIDE_HIT |
 | Indian Movies | B4U Bhojpuri Plus | B4UBhojpuri.in@Plus | - | NO_GUIDE_HIT |
@@ -998,6 +940,7 @@ The table includes every active channel identity without usable current/future g
 | Indian Movies | Soneri Cinema | SoneriCinema.in@SD | - | NO_GUIDE_HIT |
 | Indian Movies | Thendral TV | ThendralTV.in@SD | - | NO_GUIDE_HIT |
 | Indian Movies | Wayanad Vision Movies | WayanadVisionMovies.in@SD | - | NO_GUIDE_HIT |
+| Indian Music | Wah Punjabi | WahPunjabi.in | 6373 | MAPPED_ENDED |
 | Indian Music | Mastiii | Mastiii.in@SD | Mastiii.in | 143308 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Music | Steelbird Music | SteelbirdMusic.in@SD | Steelbird.Music.in | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Music | 7X Punjabi | 7XPunjabi.in | - | NO_GUIDE_HIT |
@@ -1016,41 +959,41 @@ The table includes every active channel identity without usable current/future g
 | Indian Music | SGCN Music | custom.sgcnmusic | - | NO_GUIDE_HIT |
 | Indian Music | Totalmusic 2000s | Totalmusic2000s.uk | - | NO_GUIDE_HIT |
 | Indian Music | Vision Beats | VisionBeats.in@SD | - | NO_GUIDE_HIT |
-| Indonesia | Kawanua TV | KawanuaTV.id@SD | - | NO_GUIDE_HIT |
-| Indonesia | Lingkar TV | LingkarTV.id@SD | - | NO_GUIDE_HIT |
 | International | Al Jazeera | AlJazeera.qa | ts190 | jtv494 | MAPPED_NOT_CURRENTLY_FOUND |
+| International | AXN Movies (Portugal) | AXNMovies.pt@SD | AXNMovies.pt | MAPPED_NOT_CURRENTLY_FOUND |
+| International | Drive In Movie Channel | custom.driveinmoviechannel | 6594 | MAPPED_NOT_CURRENTLY_FOUND |
 | International | IDJTV | IDJTV.rs@SD | IDJTV.rs | MAPPED_NOT_CURRENTLY_FOUND |
+| International | Kung Fu+ | KungFuPlus.intl | 6614 | MAPPED_NOT_CURRENTLY_FOUND |
 | International | MAX TV | custom.max-tv-az-music | Max.ca2 | MAPPED_NOT_CURRENTLY_FOUND |
 | International | MN+ | MNPlus.mn@SD | 143548 | ts210 | jtv477 | MAPPED_NOT_CURRENTLY_FOUND |
 | International | Ocko Expres | custom.ockoexpres | OckoExpres.cz@SD | MAPPED_NOT_CURRENTLY_FOUND |
+| International | Outer Vision TV | OuterVisionTV.intl | 6622 | MAPPED_NOT_CURRENTLY_FOUND |
+| International | PMC | PMC.ae@SD | 4906 | MAPPED_NOT_CURRENTLY_FOUND |
+| International | Sci-Fi World | SciFiWorld.intl | 6599 | MAPPED_NOT_CURRENTLY_FOUND |
 | International | Stingray Euro Hits | StingrayEuroHits.us | US4700002UF | MAPPED_NOT_CURRENTLY_FOUND |
 | International | Stingray Today's Latin Pop | StingrayTodaysLatinPop.ca | USBD3500009Y3 | MAPPED_NOT_CURRENTLY_FOUND |
 | International | TeleHit | TeleHit.mx@SD | Telehit.mx | MAPPED_NOT_CURRENTLY_FOUND |
 | International | Teleritmo | Teleritmo.us | TeleRitmo.us | MAPPED_NOT_CURRENTLY_FOUND |
+| International | Ócko | Ocko.cz | Ocko.cz@SD | MAPPED_NOT_CURRENTLY_FOUND |
 | International | 1Mus | 1Mus | - | NO_GUIDE_HIT |
 | International | 2TV | 2TV.lt@SD | - | NO_GUIDE_HIT |
 | International | 30A Music | 30AMusic.us | - | NO_GUIDE_HIT |
 | International | 4 Music | 4Music.fr@SD | - | NO_GUIDE_HIT |
 | International | 70-80 TV | 7080TV.it@SD | - | NO_GUIDE_HIT |
 | International | A2i Music | A2iMusic.sn@SD | - | NO_GUIDE_HIT |
-| International | ADO TV | ADOTV.bj@SD | - | NO_GUIDE_HIT |
 | International | Afrobeats | Afrobeats.us | - | NO_GUIDE_HIT |
-| International | Ajyal TV | AjyalTV.ps | - | NO_GUIDE_HIT |
 | International | Albania Music | Albania Music | - | NO_GUIDE_HIT |
 | International | AlbKanale Music TV | AlbKanaleMusicTV.al@HD | - | NO_GUIDE_HIT |
 | International | Allo Cine | AlloCine.cm@SD | - | NO_GUIDE_HIT |
 | International | AMC Presents | custom.amcpresents | - | NO_GUIDE_HIT |
-| International | Amou Yazid TV | AmouYazidTV.dz@SD | - | NO_GUIDE_HIT |
 | International | AMusic Channel | custom.amusic-channel-ng-music | - | NO_GUIDE_HIT |
-| International | Arryadia | Arryadia.ma@SD | - | NO_GUIDE_HIT |
+| International | Antenne Kaernten | AntenneKaernten.at@SD | - | NO_GUIDE_HIT |
+| International | Antenne Steiermark | AntenneSteiermark.at@SD | - | NO_GUIDE_HIT |
 | International | Artflix Movie Classics | ARTFLIXMovieClassics.us | - | NO_GUIDE_HIT |
 | International | Asia Flix TV | custom.asia-flix-tv-ph-movie | - | NO_GUIDE_HIT |
 | International | Audiokiss | Audiokiss.bo@SD | - | NO_GUIDE_HIT |
 | International | Aurora Media Films | AuroraMediaFilms.gt@SD | - | NO_GUIDE_HIT |
-| International | B+ TV | BPlusTV.rw@SD | - | NO_GUIDE_HIT |
-| International | Balapan | Balapan.kz@HD | - | NO_GUIDE_HIT |
 | International | Baraza Music TV | Baraza Music TV | - | NO_GUIDE_HIT |
-| International | BBC Top Gear Finland | custom.bbctopgearfinland | - | NO_GUIDE_HIT |
 | International | BBC World | custom.bbcworld | - | NO_GUIDE_HIT |
 | International | Best Thriller TV | BestThrillerTV.intl | - | NO_GUIDE_HIT |
 | International | Bigscreen TV | custom.bigscreen-tv-ph-movie | - | NO_GUIDE_HIT |
@@ -1058,9 +1001,11 @@ The table includes every active channel identity without usable current/future g
 | International | Blues TV | custom.bluestv | - | NO_GUIDE_HIT |
 | International | BOKTV | BOKTV.za@SD | - | NO_GUIDE_HIT |
 | International | BRIDGE Rock | BRIDGERock.ru@SD | - | NO_GUIDE_HIT |
-| International | Cape Town TV | CapeTownTV.za@SD | - | NO_GUIDE_HIT |
+| International | BTA TV | BTATV.ve@SD | - | NO_GUIDE_HIT |
+| International | CEACOM TV [ ] | CEACOMTV.bo@SD | - | NO_GUIDE_HIT |
 | International | Cine Canal | custom.cinecanal | - | NO_GUIDE_HIT |
 | International | Cinema (Mongolia) | Cinema.mn@SD | - | NO_GUIDE_HIT |
+| International | Cinemax Asia [ ] | CinemaxAsia.sg@SD | - | NO_GUIDE_HIT |
 | International | Cinemax East | CINEMAXEAST | - | NO_GUIDE_HIT |
 | International | Cinemax MoreMax | custom.cinemaxmoremax | - | NO_GUIDE_HIT |
 | International | Cinevault 80s | Cinevault80s.us | - | NO_GUIDE_HIT |
@@ -1091,12 +1036,10 @@ The table includes every active channel identity without usable current/future g
 | International | Folk TV | FolkTV.mk@SD | - | NO_GUIDE_HIT |
 | International | Folx Slovenija | FolxSlovenija.si@SD | - | NO_GUIDE_HIT |
 | International | FON Music | FONMusic.us | - | NO_GUIDE_HIT |
-| International | FTV (Bolivia) | FTV.bo@SD | - | NO_GUIDE_HIT |
 | International | Fun Vision | FunVision.be@SD | - | NO_GUIDE_HIT |
 | International | Fusion TV | FUSIONTV.mq@SD | - | NO_GUIDE_HIT |
 | International | Global Fashion Channel | GlobalFashionChannel.us@SD | - | NO_GUIDE_HIT |
 | International | Grand Cinema | GrandCinema.tr@SD | - | NO_GUIDE_HIT |
-| International | GROOVE | GROOVE | - | NO_GUIDE_HIT |
 | International | Gugak TV | GugakTV.kr@SD | - | NO_GUIDE_HIT |
 | International | HBO | HBOAsia.sg@SD | - | NO_GUIDE_HIT |
 | International | HBO Sur 2 | custom.hbosur2 | - | NO_GUIDE_HIT |
@@ -1106,31 +1049,31 @@ The table includes every active channel identity without usable current/future g
 | International | Horror TV | HorrorTV.intl | - | NO_GUIDE_HIT |
 | International | Identite Tele Caraibes | IdentiteTeleCaraibes.mq@SD | - | NO_GUIDE_HIT |
 | International | Infinita TV | InfinitaTV.ec@SD | - | NO_GUIDE_HIT |
+| International | INTV Australia | INTVAustralia.au@SD | - | NO_GUIDE_HIT |
 | International | Isango TV [ ] | IsangoTV.rw@SD | - | NO_GUIDE_HIT |
-| International | Island Luck TV | IslandLuckTV.bs@SD | - | NO_GUIDE_HIT |
+| International | Ishtar TV | IshtarTV.iq@SD | - | NO_GUIDE_HIT |
 | International | Itage TV | ItageTV.ng@SD | - | NO_GUIDE_HIT |
 | International | Ivoire Channel | IvoireChannel.ci@SD | - | NO_GUIDE_HIT |
-| International | JapanimTV | JapanimTV.be@SD | - | NO_GUIDE_HIT |
 | International | Jordan Songs | JordanSongs.jo@SD | - | NO_GUIDE_HIT |
 | International | JRTV Jarviradio | JRTVJarviradio.fi@SD | - | NO_GUIDE_HIT |
 | International | K100 | K100.is@SD | - | NO_GUIDE_HIT |
+| International | KandelaTV | KandelaTV.ve@SD | - | NO_GUIDE_HIT |
 | International | Kayhan TV | KayhanTV.af@SD | - | NO_GUIDE_HIT |
-| International | KC2 | KC2.rw | - | NO_GUIDE_HIT |
 | International | Kiss Kiss Italia TV | ATV | - | NO_GUIDE_HIT |
 | International | Klape i Tambure TV | KlapeiTambureTV.hr@SD | - | NO_GUIDE_HIT |
 | International | Klara | Klara.be@SD | - | NO_GUIDE_HIT |
 | International | KN Music TV | KNMusicTV.az@SD | - | NO_GUIDE_HIT |
 | International | Konul Music TV | KonulMusicTV.tr | - | NO_GUIDE_HIT |
 | International | Konul Music TV | custom.konul-music-tv-az-music | - | NO_GUIDE_HIT |
+| International | Kuriakos Music | KuriakosMusic.pt@SD | - | NO_GUIDE_HIT |
 | International | La Elegida Television | LaElegidaTelevision.uy@SD | - | NO_GUIDE_HIT |
 | International | La Top 102.9 | LaTop1029.hn@SD | - | NO_GUIDE_HIT |
 | International | La Top 107.7 | LaTop1077.hn@SD | - | NO_GUIDE_HIT |
 | International | La-X | LaX.pr@SD | - | NO_GUIDE_HIT |
+| International | Lingkar TV | LingkarTV.id@SD | - | NO_GUIDE_HIT |
 | International | Live99FM | Live99FM.bq@SD | - | NO_GUIDE_HIT |
 | International | Lollywood HD TV | LollywoodHDTV.cd@SD | - | NO_GUIDE_HIT |
 | International | Look Thoong TV [ ] | LookThoongTV.la@SD | - | NO_GUIDE_HIT |
-| International | LRT Klasika | LRTKlasika.lt@SD | - | NO_GUIDE_HIT |
-| International | LRT Opus | LRTOpus.lt@SD | - | NO_GUIDE_HIT |
 | International | M-1 | M1.lt@SD | - | NO_GUIDE_HIT |
 | International | M1 | M1.ua@SD | - | NO_GUIDE_HIT |
 | International | M2 | M2.ua@SD | - | NO_GUIDE_HIT |
@@ -1163,10 +1106,8 @@ The table includes every active channel identity without usable current/future g
 | International | My Cinema | My Cinema | - | NO_GUIDE_HIT |
 | International | My Cinema Europe | MyCinemaEurope.ch@SD | - | NO_GUIDE_HIT |
 | International | Navahang TV | NavahangTV.fi@SD | - | NO_GUIDE_HIT |
-| International | Nickelodeon CIS | NickelodeonCIS.kz@SD | - | NO_GUIDE_HIT |
 | International | NogoumFMTV | NogoumFMTV.eg@SD | - | NO_GUIDE_HIT |
 | International | Noroc TV | NorocTV.md@SD | - | NO_GUIDE_HIT |
-| International | NosTV Bonaire 2 | NosTVBonaire2.bq | - | NO_GUIDE_HIT |
 | International | Now 90s | Now90s.us | - | NO_GUIDE_HIT |
 | International | Number 1 Ask | Number1Ask.tr@SD | - | NO_GUIDE_HIT |
 | International | Number 1 Damar | Number1Damar.tr@SD | - | NO_GUIDE_HIT |
@@ -1177,18 +1118,19 @@ The table includes every active channel identity without usable current/future g
 | International | Persiana Folk | PersianaFolk.fr@HD | - | NO_GUIDE_HIT |
 | International | Persiana Nostalgia | PersianaNostalgia.fr@SD | - | NO_GUIDE_HIT |
 | International | Persiana Vibe | PersianaVibe.fr@HD | - | NO_GUIDE_HIT |
+| International | Play TV (Cameroon) | PlayTV.cm@SD | - | NO_GUIDE_HIT |
 | International | PMC Royale | PMCRoyale.ae | - | NO_GUIDE_HIT |
+| International | PMC Royale | PMCRoyale.ae@SD | - | NO_GUIDE_HIT |
 | International | Power Love | PowerLove.tr@SD | - | NO_GUIDE_HIT |
 | International | Power Türk Akustik | PowerTurkAkustik.tr@SD | - | NO_GUIDE_HIT |
 | International | Power Türk Taptaze | PowerTurkTaptaze.tr@SD | - | NO_GUIDE_HIT |
-| International | Prime (Syria) | Prime.sy@HD | - | NO_GUIDE_HIT |
-| International | Reino Infantil | ReinoInfantil.mz@SD | - | NO_GUIDE_HIT |
+| International | RFPtv | RFPtv.pt@SD | - | NO_GUIDE_HIT |
 | International | RHT Guadeloupe | RHTGuadeloupe.gp@SD | - | NO_GUIDE_HIT |
 | International | RTL Gold (Luxembourg) | RTLGold.lu@SD | - | NO_GUIDE_HIT |
 | International | RumbaMix TV | RumbaMixTV.pe@SD | - | NO_GUIDE_HIT |
-| International | SATV | custom.bdix.satv | - | NO_GUIDE_HIT |
 | International | Scorch TV | ScorchTV.tt@SD | - | NO_GUIDE_HIT |
 | International | Shanson TV | ShansonTV.ru | - | NO_GUIDE_HIT |
+| International | ShowVen TV | ShowVenTV.ve@SD | - | NO_GUIDE_HIT |
 | International | Silk Way Cinema | SilkWayCinema.kz@SD | - | NO_GUIDE_HIT |
 | International | Sine Plus | custom.sine-plus-ph-movie | - | NO_GUIDE_HIT |
 | International | Sky Folk TV | SkyFolkTV.mk@SD | - | NO_GUIDE_HIT |
@@ -1196,13 +1138,10 @@ The table includes every active channel identity without usable current/future g
 | International | Sony Movies Latin America | SonyMoviesLatinAmerica.us@SD | - | NO_GUIDE_HIT |
 | International | Sparkle Movies | GBAJ400042T1 | - | NO_GUIDE_HIT |
 | International | Star Action | StarzEncoreAction.intl | - | NO_GUIDE_HIT |
-| International | STARS EXCLUSIVE: AUTUMN FALLS | custom.stars-exclusive-autumn-falls | - | NO_GUIDE_HIT |
 | International | StuBru | StuBru.be@SD | - | NO_GUIDE_HIT |
-| International | Sunna TV | SunnaTV.ng@SD | - | NO_GUIDE_HIT |
 | International | Supermusica TV | SupermusicaTV.co@SD | - | NO_GUIDE_HIT |
 | International | Tele Zoukla | TeleZoukla.mq@SD | - | NO_GUIDE_HIT |
 | International | Tele7music | Tele7music.us | - | NO_GUIDE_HIT |
-| International | Television Caribbean | TelevisionCaribbean.kn@SD | - | NO_GUIDE_HIT |
 | International | Tequila Music TV | TequilaMusicTV.ro@SD | - | NO_GUIDE_HIT |
 | International | Tezaur TV | TezaurTV.md@SD | - | NO_GUIDE_HIT |
 | International | The Retro Channel | custom.the-retro-channel-pr-music | - | NO_GUIDE_HIT |
@@ -1213,23 +1152,20 @@ The table includes every active channel identity without usable current/future g
 | International | Totalmusic Dance | custom.totalmusicdance | - | NO_GUIDE_HIT |
 | International | Turkmen Owazy | TurkmenOwazy.tm@SD | - | NO_GUIDE_HIT |
 | International | TV Cidade | TVCidade.cv@SD | - | NO_GUIDE_HIT |
-| International | TV Direct 13 | TVDirect13.cw | - | NO_GUIDE_HIT |
 | International | TVCARiB Cinema | TVCARiBCinema.sx@SD | - | NO_GUIDE_HIT |
 | International | TVONE Nicaragua | TVONENicaragua.ni@SD | - | NO_GUIDE_HIT |
-| International | TVPlus | TVPlus.cw | - | NO_GUIDE_HIT |
 | International | TVS Classic Movies | TVSClassicMovies.us@SD | - | NO_GUIDE_HIT |
 | International | TVS Drive In Movie | TVSDriveInMovie.us@SD | - | NO_GUIDE_HIT |
 | International | TVS Music Network | TVSMusicNetwork.us@SD | - | NO_GUIDE_HIT |
 | International | TVS Nostalgia Movies | TVSNostalgiaMovies.us@SD | - | NO_GUIDE_HIT |
 | International | TVS Western Movie | TVSWesternMovie.us@SD | - | NO_GUIDE_HIT |
-| International | Unchained TV | UnchainedTV.intl | - | NO_GUIDE_HIT |
 | International | Universal Cinema | UniversalCinema.us@SD | - | NO_GUIDE_HIT |
 | International | Urban Action | UrbanAction.us | - | NO_GUIDE_HIT |
 | International | Urban Mix | UrbanMix.latin | - | NO_GUIDE_HIT |
 | International | V Classic TV | VClassicTV.cl@SD | - | NO_GUIDE_HIT |
 | International | V2 Beat | custom.v2beat | - | NO_GUIDE_HIT |
+| International | VAM TV | VAMTV.cw@SD | - | NO_GUIDE_HIT |
 | International | Vantage Music | VantageMusic.ee@HD | - | NO_GUIDE_HIT |
-| International | VERIFIED AMATEURS: MOLLYREDWOLF | custom.verified-amateurs-mollyredwolf | - | NO_GUIDE_HIT |
 | International | Vevo 70s & 80s | Vevo70s80s.us | - | NO_GUIDE_HIT |
 | International | Vevo 90s & 00s | Vevo90s00s.us | - | NO_GUIDE_HIT |
 | International | Vevo Hip Hop & R&B | GBBD2300001C0 | - | NO_GUIDE_HIT |
@@ -1238,9 +1174,7 @@ The table includes every active channel identity without usable current/future g
 | International | Vevo Schlager Pop | custom.vevoschlagerpop | - | NO_GUIDE_HIT |
 | International | Video Mix TV | VideoMixTV.us@SD | - | NO_GUIDE_HIT |
 | International | VIP TV | custom.vip-tv-aw-music | - | NO_GUIDE_HIT |
-| International | Vos y TV | custom.vos-y-tv-ec-music | - | NO_GUIDE_HIT |
 | International | Vox Kongo TV | custom.vox-kongo-tv-cd-music | - | NO_GUIDE_HIT |
-| International | WaterBear | WaterBear.ch@SD | - | NO_GUIDE_HIT |
 | International | XITE Summer | custom.xitesummer | - | NO_GUIDE_HIT |
 | International | YRF Music Nepal | YRFMusic.in@Nepal | - | NO_GUIDE_HIT |
 | International | ZICO TV | ZICOTV.rs@SD | - | NO_GUIDE_HIT |
@@ -1249,36 +1183,19 @@ The table includes every active channel identity without usable current/future g
 | International | Музыка Кино International | MuzykaKino.ru@International | - | NO_GUIDE_HIT |
 | International | Первый Музыкальный RU BY | RUBY.intl | - | NO_GUIDE_HIT |
 | International | Первый Музыкальный Канал Россия | custom.firstmusicchannelruhd | - | NO_GUIDE_HIT |
-| Iran | 247 Box TV | 247BoxTV.ir | - | NO_GUIDE_HIT |
-| Iran | AFN TV | AFNTV.ir@SD | - | NO_GUIDE_HIT |
 | Iran | Afra Film | custom.afra-film-ir-movie | - | NO_GUIDE_HIT |
-| Iran | Ava Series | AVASERIES | - | NO_GUIDE_HIT |
 | Iran | Cafe Film | CafeFilm.ir@SD | - | NO_GUIDE_HIT |
-| Iran | EN | FX2 | FX2 | - | NO_GUIDE_HIT |
 | Iran | Gold Star | GoldStar.ir@SD | - | NO_GUIDE_HIT |
 | Iran | iFilm 2 | iFilm2.ir@SD | - | NO_GUIDE_HIT |
 | Iran | iFilm Arabic | iFilmArabic.ir@SD | - | NO_GUIDE_HIT |
 | Iran | iFilm English | iFilmEnglish.ir@SD | - | NO_GUIDE_HIT |
 | Iran | iFilm Persian | iFilmPersian.ir@SD | - | NO_GUIDE_HIT |
 | Iran | Meta Film TV | MetaFilmTV.ir@SD | - | NO_GUIDE_HIT |
-| Iran | Persiana Family | custom.persiana-family-ir-movie | - | NO_GUIDE_HIT |
-| Iran | Persiana Iranian | custom.persiana-iranian-ir-movie | - | NO_GUIDE_HIT |
-| Iran | Persiana Korea | custom.persiana-korea-ir-movie | - | NO_GUIDE_HIT |
-| Iran | Persiana Plus | custom.persiana-plus-ir-movie | - | NO_GUIDE_HIT |
-| Iran | Pooya TV | PooyaTV.ir@SD | - | NO_GUIDE_HIT |
 | Iran | SL 1 | custom.sl-1-ir-movie | - | NO_GUIDE_HIT |
 | Iran | SL 2 | custom.sl-2-ir-movie | - | NO_GUIDE_HIT |
 | Iran | T2 TV | T2TV.ir@SD | - | NO_GUIDE_HIT |
 | Iran | Tamasha | Tamasha.ir@SD | - | NO_GUIDE_HIT |
-| Iraq | Afarin TV | AfarinTV.iq@SD | - | NO_GUIDE_HIT |
-| Iraq | Ishtar TV | IshtarTV.iq@SD | - | NO_GUIDE_HIT |
-| Italy | Boing (Italy) | Boing.it@HD | Boing.it | MAPPED_NOT_CURRENTLY_FOUND |
-| Italy | Discovery Channel (Italy) | DiscoveryChannel.it@SD | Discovery.Channel.it | MAPPED_NOT_CURRENTLY_FOUND |
-| Italy | Nick Jr. (Italy) | NickJr.it@SD | NickJr.it | Nick.Jr.it | MAPPED_NOT_CURRENTLY_FOUND |
 | Italy | Company TV | CompanyTV.it@SD | - | NO_GUIDE_HIT |
-| Italy | Discovery Turbo (Italy) | DiscoveryTurbo.it@SD | - | NO_GUIDE_HIT |
-| Italy | Italiana | Italiana.it@SD | - | NO_GUIDE_HIT |
-| Italy | Iunior TV | IuniorTV.it@SD | - | NO_GUIDE_HIT |
 | Italy | Kiss Kiss Napoli TV | KissKissNapoliTV.it@SD | - | NO_GUIDE_HIT |
 | Italy | m2o TV | m2oTV.it@SD | - | NO_GUIDE_HIT |
 | Italy | RDS Social TV | RDSSocialTV.it | - | NO_GUIDE_HIT |
@@ -1287,17 +1204,12 @@ The table includes every active channel identity without usable current/future g
 | Italy | RTL 102.5 Disco | RTL1025Disco.it@SD | - | NO_GUIDE_HIT |
 | Italy | RTL 102.5 Napule | RTL1025Napule.it@SD | - | NO_GUIDE_HIT |
 | Italy | RTL 102.5 Traffic | RTL1025Traffic.it@SD | - | NO_GUIDE_HIT |
-| Italy | SportOutdoor tv | SportOutdoorTV.it | - | NO_GUIDE_HIT |
 | Kids | Duck TV | DuckTV.us | DUCKTV.us | MAPPED_NOT_CURRENTLY_FOUND |
 | Kids | Zoo Moo | ZooMoo.sg | USBC2400019EF | ZooMoo.us2 | MAPPED_NOT_CURRENTLY_FOUND |
 | Kids | ADN TV+ | ADNTVPlus.fr | - | NO_GUIDE_HIT |
 | Kids | Afarin TV | AfarinTV.iq | - | NO_GUIDE_HIT |
-| Kids | Akili Kids! | AkiliKids.ke@SD | - | NO_GUIDE_HIT |
-| Kids | Cartoon Network CEE Ukraine | CartoonNetworkCEE.uk@Ukraine | - | NO_GUIDE_HIT |
 | Kids | Disney Jr | DisneyJr.us | - | NO_GUIDE_HIT |
-| Kids | Disney Jr. Latin America | DisneyJrLatinAmerica.ar@North | - | NO_GUIDE_HIT |
 | Kids | Duronto TV | DurontoTV.bd | - | NO_GUIDE_HIT |
-| Kids | EBS Kids | EBSKids.kr@SD | - | NO_GUIDE_HIT |
 | Kids | Epic Kids Digital | EpicKidsDigital.us | - | NO_GUIDE_HIT |
 | Kids | Lego Channel | LegoChannel.us@SD | - | NO_GUIDE_HIT |
 | Kids | Moonbug Kids | MoonbugKids.uk | - | NO_GUIDE_HIT |
@@ -1307,7 +1219,6 @@ The table includes every active channel identity without usable current/future g
 | Kids | Smurf TV | SmurfTV.us | - | NO_GUIDE_HIT |
 | Kids | Tooku | Tooku.ru | - | NO_GUIDE_HIT |
 | Kids | Toon Goggles Junior | ToonGogglesJunior.us | - | NO_GUIDE_HIT |
-| Kids | TVC Arabic Kids | custom.tvcarabickids | - | NO_GUIDE_HIT |
 | Kids | TVCARiB Kids & Teens | TVCARiBKidsTeens.sx | - | NO_GUIDE_HIT |
 | Kids | WOW Kidz Hindi | WOWKidz.in@Hindi | - | NO_GUIDE_HIT |
 | Kids | WOW Kidz Tamil | WOWKidzTamil.in | - | NO_GUIDE_HIT |
@@ -1321,24 +1232,19 @@ The table includes every active channel identity without usable current/future g
 | Mexico | Bandamax | Bandamax.mx@SD | Bandamax.mx | MAPPED_NOT_CURRENTLY_FOUND |
 | Mexico | CineLatino | CineLatino.mx@SD | CineLatino.mx | MAPPED_NOT_CURRENTLY_FOUND |
 | Mexico | MultiPremier | MultiPremier.mx@SD | Multipremier.mx | MAPPED_NOT_CURRENTLY_FOUND |
-| Mexico | National Geographic (Mexico) | NationalGeographic.mx@SD | NationalGeographic.mx | MAPPED_NOT_CURRENTLY_FOUND |
 | Mexico | Claro Cinema | ClaroCinema.mx@SD | - | NO_GUIDE_HIT |
 | Mexico | Conecta TV | ConectaTV.mx@SD | - | NO_GUIDE_HIT |
 | Mexico | De Pelicula Latin America | DePeliculaLatinAmerica.mx@SD | - | NO_GUIDE_HIT |
-| Mexico | Disney Channel Latin America Mexico | DisneyChannelLatinAmerica.ar@Mexico | - | NO_GUIDE_HIT |
-| Mexico | ESPN Latin America Mexico | ESPNLatinAmerica.us@Mexico | - | NO_GUIDE_HIT |
 | Mexico | Lobo TV | LoboTV.mx@SD | - | NO_GUIDE_HIT |
 | Mexico | MyTime Movie Network (Mexico) | MyTimeMovieNetwork.mx@SD | - | NO_GUIDE_HIT |
 | Mexico | Popcorn Central | PopcornCentral.mx@SD | - | NO_GUIDE_HIT |
 | Mexico | Vision Television | VisionTelevision.mx@SD | - | NO_GUIDE_HIT |
 | Netherlands | BEATTV | BEATTV.nl@SD | - | NO_GUIDE_HIT |
+| Netherlands | Canal+ Action Europe Magyar | CanalPlusActionEurope.nl@Magyar | - | NO_GUIDE_HIT |
 | Netherlands | FomixTV | custom.fomixtv-nl-music | - | NO_GUIDE_HIT |
-| Netherlands | Hype Visual Radio | HypeVisualRadio.nl@SD | - | NO_GUIDE_HIT |
-| Netherlands | INWILD | INWILD.nl@SD | - | NO_GUIDE_HIT |
 | Netherlands | Qmusic | Qmusic.nl@SD | - | NO_GUIDE_HIT |
 | Netherlands | RadioNL TV | RadioNLTV.nl@SD | - | NO_GUIDE_HIT |
 | Netherlands | TMF | TMF.nl@HDFAST | - | NO_GUIDE_HIT |
-| North Macedonia | Cool TV | CoolTV.mk@SD | - | NO_GUIDE_HIT |
 | North Macedonia | Jazz TV [ ] | JazzTV.mk@SD | - | NO_GUIDE_HIT |
 | North Macedonia | Love TV | LoveTV.mk@SD | - | NO_GUIDE_HIT |
 | North Macedonia | TopEstrada TV | TopEstradaTV.mk@SD | - | NO_GUIDE_HIT |
@@ -1375,34 +1281,18 @@ The table includes every active channel identity without usable current/future g
 | Panama | Super Q Panama | SuperQPanama.pa@SD | - | NO_GUIDE_HIT |
 | Panama | Tropical Moon Urban TV | TropicalMoonUrbanTV.pa@SD | - | NO_GUIDE_HIT |
 | Paraguay | E40 | E40.py@SD | - | NO_GUIDE_HIT |
+| Paraguay | GO TV | GOTV.py@SD | - | NO_GUIDE_HIT |
 | Paraguay | HEi Now | HEiNow.py@SD | - | NO_GUIDE_HIT |
 | Paraguay | Next | NextHD.py@SD | - | NO_GUIDE_HIT |
 | Paraguay | Venus Media | VenusMedia.py@SD | - | NO_GUIDE_HIT |
-| Peru | Chikitoonz | Chikitoonz.pe@SD | - | NO_GUIDE_HIT |
 | Peru | La Fabulosa TV | LaFabulosaTV.pe@SD | - | NO_GUIDE_HIT |
+| Peru | Metropolitana del Cuzco | MetropolitanadelCuzco.pe@SD | - | NO_GUIDE_HIT |
 | Peru | Miel TV | MielTV.pe@SD | - | NO_GUIDE_HIT |
-| Peru | Monterrico TV | MonterricoTV.pe@SD | - | NO_GUIDE_HIT |
-| Peru | Ovacion TV | OvacionTV.pe@SD | - | NO_GUIDE_HIT |
-| Peru | Peques TV | PequesTV.pe@SD | - | NO_GUIDE_HIT |
-| Peru | Sqala TV | SqalaTV.pe@SD | - | NO_GUIDE_HIT |
 | Peru | Top Latino TV | TopLatinoTV.pe@SD | - | NO_GUIDE_HIT |
 | Peru | TV Peruanisima | TVPeruanisima.pe@SD | - | NO_GUIDE_HIT |
 | Peru | TVUNO | TVUNO.pe@SD | - | NO_GUIDE_HIT |
-| Poland | AXN White (Poland) | AXNWhite.pl@SD | AXNWhite.pl | AXN.White.pl | MAPPED_NOT_CURRENTLY_FOUND |
-| Poland | Disney Channel (Poland) | DisneyChannel.pl@HD | DisneyChannel.pl | Disney.Channel.pl | MAPPED_NOT_CURRENTLY_FOUND |
-| Poland | Disney XD (Poland) | DisneyXD.pl@SD | DisneyXD.pl | Disney.XD.pl | MAPPED_NOT_CURRENTLY_FOUND |
-| Poland | HBO 2 (Poland) | HBO2.pl@SD | HBO2.pl | MAPPED_NOT_CURRENTLY_FOUND |
-| Poland | History (Poland) | History.pl@SD | HISTORY.pl | MAPPED_NOT_CURRENTLY_FOUND |
-| Poland | National Geographic (Poland) | NationalGeographic.pl@SD | NationalGeographic.pl | National.Geographic.pl | MAPPED_NOT_CURRENTLY_FOUND |
-| Poland | Nick Jr. (Poland) | NickJr.pl@SD | NickJr.pl | Nick.Jr..pl | MAPPED_NOT_CURRENTLY_FOUND |
-| Poland | Nickelodeon (Poland) | Nickelodeon.pl@SD | Nickelodeon.pl | MAPPED_NOT_CURRENTLY_FOUND |
-| Poland | Nicktoons (Poland) | Nicktoons.pl@SD | Nicktoons.pl | MAPPED_NOT_CURRENTLY_FOUND |
+| Poland | Stingray Greatest Hits | custom.stingray-greatest-hits-pl-music | plex.tv.Stingray.Greatest.Hits.plex | MAPPED_NOT_CURRENTLY_FOUND |
 | Poland | Sundance TV (Poland) | SundanceTV.pl@SD | SundanceTV.pl | Sundance.TV.pl | MAPPED_NOT_CURRENTLY_FOUND |
-| Poland | AXN Black (United States) Poland | AXNBlack.us@Poland | - | NO_GUIDE_HIT |
-| Poland | AXN Poland | AXNPoland.pl@SD | - | NO_GUIDE_HIT |
-| Poland | Cartoon Network CEE Poland | CartoonNetworkCEE.uk@Poland | - | NO_GUIDE_HIT |
-| Poland | Cartoonito CEE Poland | CartoonitoCEE.uk@Poland | - | NO_GUIDE_HIT |
-| Poland | CBeebies (Poland) | CBeebies.pl@SD | - | NO_GUIDE_HIT |
 | Poland | FILMBOX+ Comedy | FILMBOXPlusComedy.pl@Poland | - | NO_GUIDE_HIT |
 | Poland | FILMBOX+ Comedy Magyar | FILMBOXPlusComedy.pl@Magyar | - | NO_GUIDE_HIT |
 | Poland | FILMBOX+ Emotion | FILMBOXPlusEmotion.pl@Poland | - | NO_GUIDE_HIT |
@@ -1411,14 +1301,6 @@ The table includes every active channel identity without usable current/future g
 | Poland | FILMBOX+ Hits | FILMBOXPlusHits.pl@Poland | - | NO_GUIDE_HIT |
 | Poland | FILMBOX+ Love & Crime Magyar | FILMBOXPlusLoveCrime.pl@Magyar | - | NO_GUIDE_HIT |
 | Poland | FILMBOX+ One Magyar | FILMBOXPlusOne.pl@Magyar | - | NO_GUIDE_HIT |
-| Poland | Glory Kickboxing Poland | GloryKickboxing.us@Poland | - | NO_GUIDE_HIT |
-| Poland | Red Carpet TV International | RedCarpetTVInternational.pl | - | NO_GUIDE_HIT |
-| Poland | World Poker Tour Poland | WorldPokerTour.us@Poland | - | NO_GUIDE_HIT |
-| Portugal | AXN Movies (Portugal) | AXNMovies.pt@SD | AXNMovies.pt | MAPPED_NOT_CURRENTLY_FOUND |
-| Portugal | FUEL TV AU | FUELTV.pt@AU | - | NO_GUIDE_HIT |
-| Portugal | Kuriakos Kids | KuriakosKids.pt@SD | - | NO_GUIDE_HIT |
-| Portugal | Kuriakos Music | KuriakosMusic.pt@SD | - | NO_GUIDE_HIT |
-| Portugal | RFPtv | RFPtv.pt@SD | - | NO_GUIDE_HIT |
 | Religious | Ahlulbayt TV | AhlulbaytTV.uk | - | NO_GUIDE_HIT |
 | Religious | Al Istiqama | AlistiqamaTV.om | - | NO_GUIDE_HIT |
 | Religious | Al Quran Al Kareem TV | AlQuranAlKareemTV.sa | - | NO_GUIDE_HIT |
@@ -1430,7 +1312,6 @@ The table includes every active channel identity without usable current/future g
 | Religious | Amozhgary TV | AmozhgaryTV.iq | - | NO_GUIDE_HIT |
 | Religious | ARY QTV | aryqtv.pk | - | NO_GUIDE_HIT |
 | Religious | Azan TV | custom.azantv | - | NO_GUIDE_HIT |
-| Religious | Bahrain Quran | BahrainQuran.bh | - | NO_GUIDE_HIT |
 | Religious | Bahrain Quran | BahrainQuran.bh@SD | - | NO_GUIDE_HIT |
 | Religious | Dua Channel | DuaChannel.sa | - | NO_GUIDE_HIT |
 | Religious | Eslah TV | EslahTV.af | - | NO_GUIDE_HIT |
@@ -1455,7 +1336,6 @@ The table includes every active channel identity without usable current/future g
 | Religious | Peace TV Urdu | PeaceTVUrdu.ae@SD | - | NO_GUIDE_HIT |
 | Religious | Qatar Quran TV | QatarQuranTV.qa | - | NO_GUIDE_HIT |
 | Religious | Quran | custom.quran | - | NO_GUIDE_HIT |
-| Religious | Quran Radio TV SMC | custom.quranradiotvsmc | - | NO_GUIDE_HIT |
 | Religious | Quran TV | QuranTV.iq | - | NO_GUIDE_HIT |
 | Religious | Safeer TV | SafeerTV.uk | - | NO_GUIDE_HIT |
 | Religious | Saudi Quran | saudi_quran | - | NO_GUIDE_HIT |
@@ -1477,8 +1357,6 @@ The table includes every active channel identity without usable current/future g
 | Romania | FILMBOX+ Hits Romania | FILMBOXPlusHits.pl@Romania | - | NO_GUIDE_HIT |
 | Romania | FILMBOX+ Love & Crime Romania | FILMBOXPlusLoveCrime.pl@Romania | - | NO_GUIDE_HIT |
 | Romania | FILMBOX+ One Romania | FILMBOXPlusOne.pl@Romania | - | NO_GUIDE_HIT |
-| Romania | Formula 1 AntenaPlay | custom.formula1antenaplay | - | NO_GUIDE_HIT |
-| Romania | Formula 2 AntenaPlay | custom.formula2antenaplay | - | NO_GUIDE_HIT |
 | Romania | Impact TV (Romania) | ImpactTV.ro@HD | - | NO_GUIDE_HIT |
 | Romania | Impact TV 2 | ImpactTV2.ro@HD | - | NO_GUIDE_HIT |
 | Romania | Impact TV Dance | ImpactTVDance.ro@SD | - | NO_GUIDE_HIT |
@@ -1486,14 +1364,9 @@ The table includes every active channel identity without usable current/future g
 | Romania | SkyShowtime 1 | SkyShowtime1.ro@HD | - | NO_GUIDE_HIT |
 | Romania | SkyShowtime 2 | SkyShowtime2.ro@HD | - | NO_GUIDE_HIT |
 | Romania | Super TV (Romania) | SuperTV.ro@SD | - | NO_GUIDE_HIT |
+| Romania | Traditional TV | TraditionalTV.ro@SD | - | NO_GUIDE_HIT |
 | Romania | TV AS | TVAS.ro@SD | - | NO_GUIDE_HIT |
-| Russia | Dorama | Dorama.ru@SD | Dorama.ru | MAPPED_NOT_CURRENTLY_FOUND |
-| Russia | Gulli Girl | GulliGirl.ru@SD | GulliGirl.ru | MAPPED_NOT_CURRENTLY_FOUND |
-| Russia | MMA-TV.com | MMATVcom.ru@SD | MMA‑TVcom.ru | MAPPED_NOT_CURRENTLY_FOUND |
-| Russia | TV Johaniter | Ani.ru@SD | Ani.ru | MAPPED_NOT_CURRENTLY_FOUND |
-| Russia | Astrahan.Ru Sport | AstrahanRuSport.ru@SD | - | NO_GUIDE_HIT |
 | Russia | Bollywood HD Russia | BollywoodHD.ro@Russia | - | NO_GUIDE_HIT |
-| Russia | Carousel +4 | Carousel.ru@Plus4 | - | NO_GUIDE_HIT |
 | Russia | City Eden Birma Play [ ] | CityEdenBirmaPlay.ru@HD | - | NO_GUIDE_HIT |
 | Russia | City Eden Classic Music | CityEdenClassicMusic.ru@HD | - | NO_GUIDE_HIT |
 | Russia | City Eden KinoAction [ ] | CityEdenKinoAction.ru@HD | - | NO_GUIDE_HIT |
@@ -1507,7 +1380,6 @@ The table includes every active channel identity without usable current/future g
 | Russia | City Eden KinoMistika | CityEdenKinoMistika.ru@HD | - | NO_GUIDE_HIT |
 | Russia | City Eden Play | CityEdenPlay.ru@HD | - | NO_GUIDE_HIT |
 | Russia | City Eden Sirtaki TV [ ] | CityEdenSirtakiTV.ru@HD | - | NO_GUIDE_HIT |
-| Russia | Detskiy | Detskiy.ru@SD | - | NO_GUIDE_HIT |
 | Russia | Dom kino | custom.dom-kino-ru-movie | - | NO_GUIDE_HIT |
 | Russia | Horoshee Kino | HorosheeKino.ru@SD | - | NO_GUIDE_HIT |
 | Russia | Kino 1 (Russia) | Kino1.ru@International | - | NO_GUIDE_HIT |
@@ -1516,62 +1388,41 @@ The table includes every active channel identity without usable current/future g
 | Russia | MTV Volgograd | MTVVolgograd.ru@SD | - | NO_GUIDE_HIT |
 | Russia | Muz Soyuz | MuzSoyuz.ru@SD | - | NO_GUIDE_HIT |
 | Russia | Muzhskoy | Muzhskoy.ru@HD | - | NO_GUIDE_HIT |
-| Russia | Nano | Nano.ru@HD | - | NO_GUIDE_HIT |
-| Russia | Nicktoons CIS | NicktoonsCIS.ru@SD | - | NO_GUIDE_HIT |
 | Russia | Rodnoe Kino | custom.rodnoe-kino-ru-movie | - | NO_GUIDE_HIT |
-| Russia | RT Documentary | RTDocumentary.ru | - | NO_GUIDE_HIT |
-| Russia | RT Documentary Russian | RTDocumentary.ru@Russian | - | NO_GUIDE_HIT |
 | Russia | Russkiy roman | custom.russkiy-roman-ru-movie | - | NO_GUIDE_HIT |
 | Russia | Shanson TV | ShansonTV.ru@SD | - | NO_GUIDE_HIT |
-| Russia | Smotrim 100% Detskoe | Smotrim100Detskoe.ru@SD | - | NO_GUIDE_HIT |
-| Russia | Smotrim 100% Fakty | Smotrim100Fakty.ru@SD | - | NO_GUIDE_HIT |
 | Russia | Smotrim 100% Gorkogo | Smotrim100Gorkogo.ru@SD | - | NO_GUIDE_HIT |
 | Russia | Smotrim 100% Klassika | Smotrim100Klassika.ru@SD | - | NO_GUIDE_HIT |
 | Russia | SONGTV Russia | SONGTVRussia.ru@SD | - | NO_GUIDE_HIT |
 | Russia | Star Cinema | StarCinema.ru@SD | - | NO_GUIDE_HIT |
 | Russia | Star Family | StarFamily.ru@SD | - | NO_GUIDE_HIT |
-| Russia | Trace Sport Stars Russia | TraceSportStars.fr@Russia | - | NO_GUIDE_HIT |
 | Russia | TV 21 | TV21.ru@SD | - | NO_GUIDE_HIT |
 | Russia | TV1000 Russian Kino Global | TV1000RussianKinoGlobal.ru@SD | - | NO_GUIDE_HIT |
 | Russia | viju TV1000 action | custom.viju-tv1000-action-ru-movie | - | NO_GUIDE_HIT |
 | Russia | viju TV1000 russkoe | custom.viju-tv1000-russkoe-ru-movie | - | NO_GUIDE_HIT |
 | Russia | Кино 1 International | custom.1-international-ru-movie | - | NO_GUIDE_HIT |
 | Saudi Arabia | Aflam | custom.aflam | - | NO_GUIDE_HIT |
-| Saudi Arabia | Asharq Discovery | AsharqDiscovery.sa@SD | - | NO_GUIDE_HIT |
-| Saudi Arabia | Asharq Documentary | AsharqDocumentary.sa@SD | - | NO_GUIDE_HIT |
-| Saudi Arabia | Atfal & Mawaheb TV | AtfalMawahebTV.sa@SD | - | NO_GUIDE_HIT |
 | Saudi Arabia | Fairuz | Fairuz.sa@HD | - | NO_GUIDE_HIT |
-| Saudi Arabia | Madina Live | custom.bdix.madinalive | - | NO_GUIDE_HIT |
 | Saudi Arabia | Majid Al Mohandis | MajidAlMohandis.sa@SD | - | NO_GUIDE_HIT |
 | Saudi Arabia | MBC Loud | MBCLoud.sa@SD | - | NO_GUIDE_HIT |
 | Saudi Arabia | MBC Mood | MBCMood.sa@HD | - | NO_GUIDE_HIT |
 | Saudi Arabia | Movies Action | MoviesAction.sa@SD | - | NO_GUIDE_HIT |
 | Saudi Arabia | Rabeh Saqer | RabehSaqer.sa@HD | - | NO_GUIDE_HIT |
+| Saudi Arabia | Rotana Cinema KSA | RotanaCinemaKSA.sa@SD | - | NO_GUIDE_HIT |
 | Saudi Arabia | Tarab | Tarab.sa@SD | - | NO_GUIDE_HIT |
-| Singapore | Cartoon Network Asia | CartoonNetworkAsia.sg@SD | - | NO_GUIDE_HIT |
-| Singapore | Cartoonito Asia | CartoonitoAsia.sg@SD | - | NO_GUIDE_HIT |
-| Singapore | Channel 5 (Singapore) | Channel5.sg@SD | - | NO_GUIDE_HIT |
-| Singapore | Cinemax Asia [ ] | CinemaxAsia.sg@SD | - | NO_GUIDE_HIT |
-| Singapore | CNA Originals | CNAOriginals.sg@SD | - | NO_GUIDE_HIT |
-| Slovakia | ducktv | ducktv.sk@HD | - | NO_GUIDE_HIT |
 | Spain | Sol Musica | SolMusica.es@SD | SolMusica.es | MAPPED_NOT_CURRENTLY_FOUND |
 | Spain | Activa TV | ActivaTV.es@SD | - | NO_GUIDE_HIT |
-| Spain | Canal 33 Madrid | Canal33Madrid.es@SD | - | NO_GUIDE_HIT |
-| Spain | Clan | Clan.es@SD | - | NO_GUIDE_HIT |
-| Spain | FIFA+ Spain | FIFAPlus.uk@Spain | - | NO_GUIDE_HIT |
+| Spain | Cadena Elite | CadenaElite.es@SD | - | NO_GUIDE_HIT |
 | Spain | LiraTV | LiraTV.es@SD | - | NO_GUIDE_HIT |
-| Spain | Love The Planet | LoveThePlanet.es@EN | - | NO_GUIDE_HIT |
 | Spain | Molahits TV | custom.molahits-tv-es-music | - | NO_GUIDE_HIT |
 | Spain | Onda Valencia TV | OndaValenciaTV.es@SD | - | NO_GUIDE_HIT |
 | Spain | POP World TV | POPWorldTV.es@SD | - | NO_GUIDE_HIT |
-| Spain | Real Madrid TV English | RealMadridTVEnglish.es@SD | - | NO_GUIDE_HIT |
 | Spain | RTV Vida | RTVVida.es@SD | - | NO_GUIDE_HIT |
 | Spain | SpektraTV | SpektraTV.es@SD | - | NO_GUIDE_HIT |
-| Spain | TOP Barca | custom.topbarca | - | NO_GUIDE_HIT |
 | Spain | TVOMIX | TVOMIX.es@HD | - | NO_GUIDE_HIT |
 | Spain | XPTV1 | XPTV1.es@SD | - | NO_GUIDE_HIT |
 | Sports | Arena4 | Arena4.hu@SD | Arena4.hu | MAPPED_NOT_CURRENTLY_FOUND |
-| Sports | FITE 24 | FITE247.us | FITE247.us | MAPPED_NOT_CURRENTLY_FOUND |
+| Sports | Chrono | Chrono.intl | 6592 | MAPPED_NOT_CURRENTLY_FOUND |
 | Sports | FITE 24/7 | FITE247.us@SD | FITE247.us | MAPPED_NOT_CURRENTLY_FOUND |
 | Sports | Game+ | GamePlus.ca@SD | GAMEPLUS.ca | MAPPED_NOT_CURRENTLY_FOUND |
 | Sports | L'Equipe | custom.lequipe | L'Equipe.fr | MAPPED_NOT_CURRENTLY_FOUND |
@@ -1584,7 +1435,6 @@ The table includes every active channel identity without usable current/future g
 | Sports | Astrakhan RU Sport | custom.astrakhanrusport | - | NO_GUIDE_HIT |
 | Sports | AYM Sports | M-Sports | - | NO_GUIDE_HIT |
 | Sports | Bahrain Sports 1 | BahrainSports1.bh | - | NO_GUIDE_HIT |
-| Sports | Bahrain Sports 1 | BahrainSports1.bh@SD | - | NO_GUIDE_HIT |
 | Sports | Bahrain Sports 2 | BahrainSports2.bh@SD | - | NO_GUIDE_HIT |
 | Sports | Bein ESP | BeinESP.intl | - | NO_GUIDE_HIT |
 | Sports | beIN SPORTS | custom.beinsports.qa | - | NO_GUIDE_HIT |
@@ -1595,12 +1445,9 @@ The table includes every active channel identity without usable current/future g
 | Sports | beIN SPORTS Arabic | beINSports.qa@MENA | - | NO_GUIDE_HIT |
 | Sports | BEK TV Sports | BEKSportsWest.us | - | NO_GUIDE_HIT |
 | Sports | Bicolor+ Premium | BicolorPlusPremium.pe@SD | - | NO_GUIDE_HIT |
-| Sports | CCTV-Billiards | CCTVBilliards.cn@HD | - | NO_GUIDE_HIT |
-| Sports | CCTV-Golf & Tennis | CCTVGolfTennis.cn@HD | - | NO_GUIDE_HIT |
 | Sports | CDN Deportes | CDNDeportes.do@SD | - | NO_GUIDE_HIT |
 | Sports | Claro Sports | ClaroSports.mx@SD | - | NO_GUIDE_HIT |
 | Sports | Cricbuzz | custom.cricbuzz | - | NO_GUIDE_HIT |
-| Sports | CRTV Sports and Entertainment | CRTVSportsandEntertainment.cm@SD | - | NO_GUIDE_HIT |
 | Sports | DIRECTV Sports | custom.directvsports | - | NO_GUIDE_HIT |
 | Sports | DSports 1 | DSports1.sports | - | NO_GUIDE_HIT |
 | Sports | El PuertoTV | ElPuertoTV.do@SD | - | NO_GUIDE_HIT |
@@ -1636,14 +1483,11 @@ The table includes every active channel identity without usable current/future g
 | Sports | FUTV | FUTV.sports | - | NO_GUIDE_HIT |
 | Sports | Goal TV | GoalTV.in | - | NO_GUIDE_HIT |
 | Sports | Golf Channel Latin America | GolfChannelLatinAmerica.us@SD | - | NO_GUIDE_HIT |
-| Sports | Golf Network | Golf Network | - | NO_GUIDE_HIT |
 | Sports | HOOP TV | HOOP TV | - | NO_GUIDE_HIT |
 | Sports | InTrouble | InTrouble.nl@SD | - | NO_GUIDE_HIT |
-| Sports | Jordan Sport | JordanSport.jo@SD | - | NO_GUIDE_HIT |
 | Sports | Kabaddi 24x7 | Kabaddi24x7.in@SD | - | NO_GUIDE_HIT |
 | Sports | KTV Sport | KTVSport.kw@SD | - | NO_GUIDE_HIT |
 | Sports | KTV Sport Plus | KTVSportPlus.kw | - | NO_GUIDE_HIT |
-| Sports | KTV Sport Plus | KTVSportPlus.kw@SD | - | NO_GUIDE_HIT |
 | Sports | Kuwait Sport 2 | custom.kuwaitsport2 | - | NO_GUIDE_HIT |
 | Sports | L1 Max | L1Max.pe@SD | - | NO_GUIDE_HIT |
 | Sports | M Sports | MSports.pk@SD | - | NO_GUIDE_HIT |
@@ -1657,10 +1501,8 @@ The table includes every active channel identity without usable current/future g
 | Sports | MVMT Culture | MVMT Culture | - | NO_GUIDE_HIT |
 | Sports | NBA AntenaPlay | NBAAntenaPlay.intl | - | NO_GUIDE_HIT |
 | Sports | Oman Sports TV | OmanSportsTV.om | - | NO_GUIDE_HIT |
-| Sports | Oman Sports TV | OmanSportsTV.om@SD | - | NO_GUIDE_HIT |
 | Sports | ON Sports | ONSports.vn@HD | - | NO_GUIDE_HIT |
 | Sports | ON Sports+ | ONSportsPlus.vn@SD | - | NO_GUIDE_HIT |
-| Sports | Pickle TV | Pickle TV | - | NO_GUIDE_HIT |
 | Sports | Prima Sport Czechia | PrimaSportCzechia.cz@SD | - | NO_GUIDE_HIT |
 | Sports | PTV Sports | PTVSports.pk@SD | - | NO_GUIDE_HIT |
 | Sports | RACER International | RACERInternational.pl@FAST | - | NO_GUIDE_HIT |
@@ -1678,7 +1520,6 @@ The table includes every active channel identity without usable current/future g
 | Sports | Setanta Sports 3 | custom.setantasports3 | - | NO_GUIDE_HIT |
 | Sports | Sky Sport LaLiga | custom.skysportlaliga | - | NO_GUIDE_HIT |
 | Sports | SKY SPORTS | skysports1.nz | - | NO_GUIDE_HIT |
-| Sports | Sky Sports GT | custom.skysportsgt | - | NO_GUIDE_HIT |
 | Sports | SN TV | sn.tv.com | - | NO_GUIDE_HIT |
 | Sports | Solo Calcio Italia | SiSoloCalcio.it | - | NO_GUIDE_HIT |
 | Sports | Speed Sports 1 | SpeedSports1.racing | - | NO_GUIDE_HIT |
@@ -1692,7 +1533,6 @@ The table includes every active channel identity without usable current/future g
 | Sports | T Sports 7 | TSports7.th@SD | - | NO_GUIDE_HIT |
 | Sports | Ten Cricket | custom.tencricket | - | NO_GUIDE_HIT |
 | Sports | Ten Sports | TenSports.pk | - | NO_GUIDE_HIT |
-| Sports | Tennis TV Classics | Tennis TV Classics | - | NO_GUIDE_HIT |
 | Sports | TIGO SPORTS | TIGOSPORTS.sports | - | NO_GUIDE_HIT |
 | Sports | TNT Sports Premium | custom.tntsportspremium | - | NO_GUIDE_HIT |
 | Sports | TR Sport | TRSport.it@SD | - | NO_GUIDE_HIT |
@@ -1711,7 +1551,6 @@ The table includes every active channel identity without usable current/future g
 | Sports | Win+ Sport | WinSport.sports | - | NO_GUIDE_HIT |
 | Sports | X SPORT | custom.xsport | - | NO_GUIDE_HIT |
 | Sports | Xtrem Sports | XtremSports.es@SD | - | NO_GUIDE_HIT |
-| Sweden | ATG Live | ATGLive.se@SD | ATGLive.se | MAPPED_NOT_CURRENTLY_FOUND |
 | Sweden | Merry Christmas from Viafree | MerryChristmasfromViafree.se@SE | - | NO_GUIDE_HIT |
 | Sweden | Merry Christmas from Viafree DK | MerryChristmasfromViafree.se@DK | - | NO_GUIDE_HIT |
 | Sweden | Merry Christmas from Viafree NO | MerryChristmasfromViafree.se@NO | - | NO_GUIDE_HIT |
@@ -1749,15 +1588,9 @@ The table includes every active channel identity without usable current/future g
 | Sweden | Viafree Movies | ViafreeMovies.se@SE | - | NO_GUIDE_HIT |
 | Sweden | Viafree Movies DK | ViafreeMovies.se@DK | - | NO_GUIDE_HIT |
 | Sweden | Viafree Movies NO | ViafreeMovies.se@NO | - | NO_GUIDE_HIT |
-| Türkiye | AMC TV | 019de785-3ba8-7387-8c4a-e90faff9bb7d | AMC+.us2 | AMC.HD.us2 | MAPPED_NOT_CURRENTLY_FOUND |
 | Türkiye | Dream Turk | DreamTurk.tr@SD | - | NO_GUIDE_HIT |
-| Türkiye | HTSpor TV | HTSporTV.tr@SD | - | NO_GUIDE_HIT |
-| Türkiye | Minika Cocuk | MinikaCocuk.tr@SD | - | NO_GUIDE_HIT |
 | Türkiye | Power Dance | PowerDance.tr@SD | - | NO_GUIDE_HIT |
 | Türkiye | PowerTurk Slow | PowerTurkSlow.tr@SD | - | NO_GUIDE_HIT |
-| Türkiye | PowerTürk TV | PowerTurkTV.tr | - | NO_GUIDE_HIT |
-| Türkiye | TJK TV | TJKTV.tr@SD | - | NO_GUIDE_HIT |
-| Türkiye | TRT Diyanet Cocuk | TRTDiyanetCocuk.tr@SD | - | NO_GUIDE_HIT |
 | Türkiye | TRT Muzik | TRTMuzik.tr@SD | - | NO_GUIDE_HIT |
 | Ukraine | Cine+ Legend | CinePlusLegend.ua@SD | - | NO_GUIDE_HIT |
 | Ukraine | FilmUADrama | custom.filmuadrama-ua-movie | - | NO_GUIDE_HIT |
@@ -1766,122 +1599,60 @@ The table includes every active channel identity without usable current/future g
 | Ukraine | Viasat Kino | custom.viasat-kino-ua-movie | - | NO_GUIDE_HIT |
 | Ukraine | Viasat Kino Action | custom.viasat-kino-action-ua-movie | - | NO_GUIDE_HIT |
 | Ukraine | Viasat Kino World | ViasatKinoWorld.ua@SD | - | NO_GUIDE_HIT |
-| Ukraine | Viasat Nature (Ukraine) | ViasatNature.ua@SD | - | NO_GUIDE_HIT |
 | Ukraine | Viasat Serial | ViasatSerial.ua@HD | - | NO_GUIDE_HIT |
-| United Arab Emirates | PMC | PMC.ae@SD | 4906 | MAPPED_NOT_CURRENTLY_FOUND |
-| United Arab Emirates | Cartoon Network Arabic | CartoonNetworkArabic.ae@SD | - | NO_GUIDE_HIT |
-| United Arab Emirates | PMC Royale | PMCRoyale.ae@SD | - | NO_GUIDE_HIT |
-| United Arab Emirates | Spacetoon Arabic | SpacetoonArabic.ae@SD | - | NO_GUIDE_HIT |
-| United Kingdom | Alb UK TV | AlbUKTV.uk | - | NO_GUIDE_HIT |
 | United Kingdom | AMC Europe Bulgary | AMCEurope.uk@Bulgary | - | NO_GUIDE_HIT |
-| United Kingdom | BBC Earth US | BBCEarth.uk@US | - | NO_GUIDE_HIT |
-| United Kingdom | BBC Series | BBCDrama.uk | - | NO_GUIDE_HIT |
-| United Kingdom | BBC Top Gear | custom.bbctopgear | - | NO_GUIDE_HIT |
 | United Kingdom | Clubbing TV UK | custom.clubbing-tv-uk-gb-music | - | NO_GUIDE_HIT |
 | United Kingdom | FMTV | custom.fmtv-gb-music | - | NO_GUIDE_HIT |
-| United Kingdom | Horse & Country | custom.horseandcountry | - | NO_GUIDE_HIT |
 | United Kingdom | MovieSphere UK | custom.moviesphere-uk | - | NO_GUIDE_HIT |
-| United Kingdom | Mr Bean Animated ES | MrBeanAnimated.uk@ES | - | NO_GUIDE_HIT |
-| United Kingdom | Mr Bean Animated FR | MrBeanAnimated.uk@FR | - | NO_GUIDE_HIT |
-| United Kingdom | Peace TV | custom.peace-tv-tw8cm | - | NO_GUIDE_HIT |
-| United Kingdom | Red Bull TV UK | RedBullTV.at@UK | - | NO_GUIDE_HIT |
-| United Kingdom | Strongman UK | Strongman.us@UK | - | NO_GUIDE_HIT |
 | United Kingdom | Totalmusic 2000s | Totalmusic2000s.uk@HD | - | NO_GUIDE_HIT |
 | United Kingdom | Totalmusic 80s | Totalmusic80s.uk | - | NO_GUIDE_HIT |
 | United Kingdom | Totalmusic Concerts | TotalmusicConcerts.uk | - | NO_GUIDE_HIT |
 | United Kingdom | Totalmusic Dance | TotalmusicDance.uk@HD | - | NO_GUIDE_HIT |
 | United Kingdom | V2BEAT TV | V2BEATTV.uk@SD | - | NO_GUIDE_HIT |
 | United Kingdom | Vantage Music UK | VantageMusic.ee@UK | - | NO_GUIDE_HIT |
-| United States | Bang Bang TV | BangBangTV | 6590 | MAPPED_NOT_CURRENTLY_FOUND |
 | United States | Cine Sony | CineSony.us@SD | CineSONY.us | MAPPED_NOT_CURRENTLY_FOUND |
-| United States | Discovery Turbo (United States) | DiscoveryTurbo.us@SD | DiscoveryTurbo.us | MAPPED_NOT_CURRENTLY_FOUND |
-| United States | ESPN (United States) | ESPN.us@HD | ESPN.us | MAPPED_NOT_CURRENTLY_FOUND |
-| United States | FloHockey | FloHockey.us@HD | FloHockey.us | MAPPED_NOT_CURRENTLY_FOUND |
-| United States | Fox Sports 1 | FoxSports1.us@HD | FoxSports1.us | MAPPED_NOT_CURRENTLY_FOUND |
 | United States | LIVExLIVE | LIVExLIVE.us@SD | LiveXLive.us | MAPPED_NOT_CURRENTLY_FOUND |
 | United States | Movies! KPVM-LD | Movies.us@KPVMLD | Movies!.us2 | MAPPED_NOT_CURRENTLY_FOUND |
 | United States | NOST | NOST.us@SD | NOST.us | MAPPED_NOT_CURRENTLY_FOUND |
-| United States | Travel Channel | TravelChannel.us@SD | TravelChannel.us | MAPPED_NOT_CURRENTLY_FOUND |
 | United States | 1Mus | 1Mus.us | - | NO_GUIDE_HIT |
-| United States | 30A Golf Kingdom | 30AGolfKingdom.us@SD | - | NO_GUIDE_HIT |
 | United States | 30A TV Classic Movies | 30ATVClassicMovies.us@SD | - | NO_GUIDE_HIT |
-| United States | 3ABN Praise Him Music Network | custom.3abn-praise-him-music-network-us-music | - | NO_GUIDE_HIT |
-| United States | 4K Travel | custom.bdix.4k-travel-us | - | NO_GUIDE_HIT |
-| United States | ABN Bible Movies Channel | custom.abn-bible-movies-channel-us-movie | - | NO_GUIDE_HIT |
 | United States | AMC Series Latin America | AMCSeriesLatinAmerica.us@Panregional | - | NO_GUIDE_HIT |
 | United States | American Horrors | AmericanHorrors.us@SD | - | NO_GUIDE_HIT |
 | United States | AMG TV Classic | AMGTVClassic.us | - | NO_GUIDE_HIT |
-| United States | Aneflix Live | AneflixLive.us@HD | - | NO_GUIDE_HIT |
 | United States | ARTFLIX Movie Classics | ARTFLIXMovieClassics.us@SD | - | NO_GUIDE_HIT |
-| United States | Atlas | Atlas.us@SD | - | NO_GUIDE_HIT |
 | United States | Avang TV | AvangTV.us@SD | - | NO_GUIDE_HIT |
 | United States | AVI Rewind | AVIRewind.us@SD | - | NO_GUIDE_HIT |
-| United States | AXN Black (United States) | AXNBlack.us@Bulgary | - | NO_GUIDE_HIT |
-| United States | AXN Crime | AXNCrime.us@SD | - | NO_GUIDE_HIT |
-| United States | AXN Latin America | AXNLatinAmerica.us@CentralAmerica | - | NO_GUIDE_HIT |
-| United States | AXN Latin America Andes | AXNLatinAmerica.us@Andes | - | NO_GUIDE_HIT |
-| United States | BabyFirst Spanish | BabyFirst.us@Spanish | - | NO_GUIDE_HIT |
-| United States | BEK Sports West | BEKSports.us@West | - | NO_GUIDE_HIT |
-| United States | BET Cinema | BETCinema.us@SD | - | NO_GUIDE_HIT |
-| United States | Better Life Nature Channel | BetterLifeNatureChannel.us@SD | - | NO_GUIDE_HIT |
-| United States | Bon Voyage | BonVoyage.us | - | NO_GUIDE_HIT |
-| United States | Bonanza | Bonanza.us@SD | - | NO_GUIDE_HIT |
 | United States | Botflix Radioo | BotflixRadioo.us@HD | - | NO_GUIDE_HIT |
 | United States | California Music Channel | CaliforniaMusicChannel.us | - | NO_GUIDE_HIT |
-| United States | Cartoon Network Latin America South Atlantic | CartoonNetworkLatinAmerica.us@SouthAtlantic | - | NO_GUIDE_HIT |
-| United States | Cartoon Network Latin America South Pacific | CartoonNetworkLatinAmerica.us@SouthPacific | - | NO_GUIDE_HIT |
-| United States | Cartoonito Latin America | CartoonitoLatinAmerica.us@SD | - | NO_GUIDE_HIT |
-| United States | Channel Fight | channel.fight.com | - | NO_GUIDE_HIT |
 | United States | Cine Terror BR | CineTerror.us@BR | - | NO_GUIDE_HIT |
 | United States | Cinecanal | Cinecanal.us@Panregional | - | NO_GUIDE_HIT |
 | United States | Cinecanal Pacific | Cinecanal.us@Pacific | - | NO_GUIDE_HIT |
 | United States | Cinecanal South | Cinecanal.us@South | - | NO_GUIDE_HIT |
 | United States | Cinemax Latin America | CinemaxLatinAmerica.us@SD | - | NO_GUIDE_HIT |
 | United States | Cinevault 80s [ ] | Cinevault80s.us@SD | - | NO_GUIDE_HIT |
-| United States | Cornhole TV | Cornhole TV | - | NO_GUIDE_HIT |
-| United States | Cowboy Channel | CowboyTV | - | NO_GUIDE_HIT |
 | United States | Cowboy Movie Channel | custom.cowboy-movie-channel | - | NO_GUIDE_HIT |
 | United States | DHE | DHE.us@SD | - | NO_GUIDE_HIT |
-| United States | Discovery Channel Latin America | DiscoveryChannelLatinAmerica.us@Panregional | - | NO_GUIDE_HIT |
-| United States | Discovery Kids Latin America | DiscoveryKidsLatinAmerica.us@Panregional | - | NO_GUIDE_HIT |
-| United States | Discovery Science Latin America | DiscoveryScienceLatinAmerica.us@SD | - | NO_GUIDE_HIT |
-| United States | Discovery Theater Latin America | DiscoveryTheaterLatinAmerica.us@SD | - | NO_GUIDE_HIT |
-| United States | Discovery Turbo Latin America | DiscoveryTurboLatinAmerica.us@Panregional | - | NO_GUIDE_HIT |
-| United States | Discovery World | DiscoveryWorld.us@LatinAmerica | - | NO_GUIDE_HIT |
+| United States | DUST | custom.dust-us-movie | - | NO_GUIDE_HIT |
 | United States | EBS Cinema | EBSCinema.us@SD | - | NO_GUIDE_HIT |
 | United States | EBS Musika | EBSMusika.us@SD | - | NO_GUIDE_HIT |
-| United States | EPIX TV | 019de785-3bbb-7b94-89d6-5aaa3a3706aa | - | NO_GUIDE_HIT |
-| United States | Escape TV | EscapeTV.us | - | NO_GUIDE_HIT |
 | United States | Filmes Suspense | FilmesSuspense.us@BR | - | NO_GUIDE_HIT |
-| United States | Harlem Globetrotters | custom.harlemglobetrotters | - | NO_GUIDE_HIT |
-| United States | Harmony Gospel Music TV | custom.harmony-gospel-music-tv-us-music | - | NO_GUIDE_HIT |
+| United States | FilmRise Forensic Files [ ] | FilmRiseForensicFiles.us@SD | - | NO_GUIDE_HIT |
 | United States | HBO 2 Latin America | HBO2LatinAmerica.us@HD | - | NO_GUIDE_HIT |
 | United States | HBO Family Latin America | HBOFamilyLatinAmerica.us@SD | - | NO_GUIDE_HIT |
 | United States | HBO Latin America | HBOLatinAmerica.us@SD | - | NO_GUIDE_HIT |
 | United States | HBO Xtreme Latin America | HBOXtremeLatinAmerica.us@SD | - | NO_GUIDE_HIT |
 | United States | High Vision TV | HighVisionTV.us@SD | - | NO_GUIDE_HIT |
-| United States | History 2 Latin America | History2LatinAmerica.us@Panregional | - | NO_GUIDE_HIT |
-| United States | History Asia | HistoryAsia.us@SD | - | NO_GUIDE_HIT |
-| United States | History Latin America | HistoryLatinAmerica.us@Panregional | - | NO_GUIDE_HIT |
-| United States | HMI PROMZ NEWS | custom.hmi-promz-news-us-music | - | NO_GUIDE_HIT |
 | United States | HTV | HTV.us@SD | - | NO_GUIDE_HIT |
-| United States | Key TV Florida | custom.keytvflorida | - | NO_GUIDE_HIT |
-| United States | Lacrosse TV | LacrosseTV.us@SD | - | NO_GUIDE_HIT |
-| United States | Love Nature en Espanol | LoveNatureenEspanol.us@SD | - | NO_GUIDE_HIT |
 | United States | Maxcine | Maxcine.us@HD | - | NO_GUIDE_HIT |
 | United States | Maxcine 2 | Maxcine2.us@HD | - | NO_GUIDE_HIT |
 | United States | Maxcine Comedy | MaxcineComedy.us@HD | - | NO_GUIDE_HIT |
 | United States | Maxcine Family | MaxcineFamily.us@HD | - | NO_GUIDE_HIT |
-| United States | MBC 3 USA | MBC3USA.us@SD | - | NO_GUIDE_HIT |
 | United States | MCN6 Music Channel | custom.mcn6-music-channel-us-music | - | NO_GUIDE_HIT |
-| United States | Mega Extreno | MegaExtrenoHD.us@HD | - | NO_GUIDE_HIT |
 | United States | Metaleitor TV | MetaleitorTV.us@SD | - | NO_GUIDE_HIT |
 | United States | MovieSphere Gold WFXT | MovieSphereGold.us@WFXT | - | NO_GUIDE_HIT |
 | United States | MTV Biggest Pop BR | MTVBiggestPop.us@BR | - | NO_GUIDE_HIT |
 | United States | MTV Classic BR | MTVClassic.us@BR | - | NO_GUIDE_HIT |
 | United States | My Cinema | MyCinema.us | - | NO_GUIDE_HIT |
-| United States | Naughty America | custom.xxx-naughty-america | - | NO_GUIDE_HIT |
-| United States | Nick Jr. Latin America | NickJrLatinAmerica.us@Panregional | - | NO_GUIDE_HIT |
 | United States | Pluto TV Bang Bang | PlutoTVBangBang.us@BR | - | NO_GUIDE_HIT |
 | United States | Pluto TV Cine Classicos | PlutoTVCineClassicos.us@BR | - | NO_GUIDE_HIT |
 | United States | Pluto TV Cine Comedia (United States) BR | PlutoTVCineComedia.us@BR | - | NO_GUIDE_HIT |
@@ -1894,57 +1665,28 @@ The table includes every active channel identity without usable current/future g
 | United States | Pluto TV Filmes Aventura | PlutoTVFilmesAventura.us@BR | - | NO_GUIDE_HIT |
 | United States | Pluto TV Filmes de Luta | PlutoTVFilmesdeLuta.us@BR | - | NO_GUIDE_HIT |
 | United States | Pluto TV Filmes Nacionais | PlutoTVFilmesNacionais.us@BR | - | NO_GUIDE_HIT |
+| United States | Pluto TV Horror (United States) CA | PlutoTVHorror.us@CA | - | NO_GUIDE_HIT |
 | United States | Pluto TV Netmovies | PlutoTVNetmovies.us@BR | - | NO_GUIDE_HIT |
 | United States | Pluto TV Terror Trash | PlutoTVTerrorTrash.us@BR | - | NO_GUIDE_HIT |
-| United States | Poker Night In America | Poker Night In America | - | NO_GUIDE_HIT |
-| United States | Popstar! TV | PopstarTV | - | NO_GUIDE_HIT |
-| United States | Rally TV | RallyTV.us@SD | - | NO_GUIDE_HIT |
 | United States | RJTV | RJTV.us@SD | - | NO_GUIDE_HIT |
-| United States | Skwad Play | SkwadPlay.us@SD | - | NO_GUIDE_HIT |
 | United States | Sony Movies (United States) | SonyMovies.us@SD | - | NO_GUIDE_HIT |
 | United States | Spirit TV [ ] | SpiritTV.us@SD | - | NO_GUIDE_HIT |
-| United States | Sports Fishing TV | SportsFishingTV.us | - | NO_GUIDE_HIT |
 | United States | Star Action | StarAction.us@SD | - | NO_GUIDE_HIT |
-| United States | Star Channel Latin America | StarChannelLatinAmerica.us | - | NO_GUIDE_HIT |
 | United States | Stryk TV | StrykTV.us@HD | - | NO_GUIDE_HIT |
-| United States | Super Simple Songs | SuperSimpleSongs.us@SD | - | NO_GUIDE_HIT |
-| United States | TBN24 | TBN24.us | - | NO_GUIDE_HIT |
 | United States | TCM Latin America South | TCMLatinAmerica.us@South | - | NO_GUIDE_HIT |
+| United States | TCM West [ ] | TCM.us@West | - | NO_GUIDE_HIT |
 | United States | The Country Network | custom.the-country-network-us-music | - | NO_GUIDE_HIT |
-| United States | Toonami Aftermath | ToonamiAftermath.us@East | - | NO_GUIDE_HIT |
-| United States | Toonami Aftermath West | ToonamiAftermath.us@West | - | NO_GUIDE_HIT |
-| United States | Tooncast SouthAmerica | Tooncast.us@SouthAmerica | - | NO_GUIDE_HIT |
-| United States | TVS Bowling Network | TVSBowlingNetwork.us@SD | - | NO_GUIDE_HIT |
-| United States | TVS Boxing | TVSBoxing.us@SD | - | NO_GUIDE_HIT |
-| United States | TVS Classic Sports | TVSClassicSports.us@SD | - | NO_GUIDE_HIT |
-| United States | TVS Hi Tops | TVSHiTops.us@SD | - | NO_GUIDE_HIT |
-| United States | TVS Hollywood History | TVSHollywoodHistory.us@SD | - | NO_GUIDE_HIT |
-| United States | TVS Sports Bureau | TVSSportsBureau.us@SD | - | NO_GUIDE_HIT |
-| United States | TVS Turbo | TVSTurbo.us@SD | - | NO_GUIDE_HIT |
-| United States | TVS Women Sports | TVSWomenSports.us@SD | - | NO_GUIDE_HIT |
-| United States | Undercover Boss | UndercoverBossGlobal.us@UK | - | NO_GUIDE_HIT |
 | United States | Whiplash Cinema | WhiplashCinema.us | - | NO_GUIDE_HIT |
-| United States | WPT | WPT.intl | - | NO_GUIDE_HIT |
 | United States | WVCU-LP | WVCULP.us@SD | - | NO_GUIDE_HIT |
 | United States | Young Hollywood | YoungHollywood.us@SD | - | NO_GUIDE_HIT |
-| United States | Yu-Gi-Oh! en espanol | YuGiOhenespanol.us@SD | - | NO_GUIDE_HIT |
-| Uzbekistan | Aqlvoy | Aqlvoy.uz@SD | - | NO_GUIDE_HIT |
 | Uzbekistan | BIZ Cinema | custom.biz-cinema-uz-movie | - | NO_GUIDE_HIT |
-| Uzbekistan | Bolajon | Bolajon.uz@SD | - | NO_GUIDE_HIT |
 | Uzbekistan | FTV (Uzbekistan) | FTV.uz@SD | - | NO_GUIDE_HIT |
-| Uzbekistan | Futbol TV | FutbolTV.uz@HD | - | NO_GUIDE_HIT |
 | Uzbekistan | Kinoteatr | Kinoteatr.uz@SD | - | NO_GUIDE_HIT |
-| Uzbekistan | O'zbekiston Tarixi | OzbekistonTarixi.uz@SD | - | NO_GUIDE_HIT |
-| Venezuela | BTA TV | BTATV.ve@SD | - | NO_GUIDE_HIT |
-| Venezuela | eSports Max TV | eSportsMaxTV.ve@SD | - | NO_GUIDE_HIT |
-| Venezuela | KandelaTV | KandelaTV.ve@SD | - | NO_GUIDE_HIT |
-| Venezuela | ShowVen TV | ShowVenTV.ve@SD | - | NO_GUIDE_HIT |
 | Vietnam | Box Hits | BoxHits.vn@SD | - | NO_GUIDE_HIT |
 | Vietnam | CinemaWorld Vietnam | CinemaWorld.my@Vietnam | - | NO_GUIDE_HIT |
 | Vietnam | Cinemax Asia Vietnam | CinemaxAsia.sg@Vietnam | - | NO_GUIDE_HIT |
 | Vietnam | HTVC Movies | HTVCMovies.vn@SD | - | NO_GUIDE_HIT |
 | Vietnam | ON Cine | ONCine.vn@SD | - | NO_GUIDE_HIT |
-| Vietnam | ON Kids | ONKids.vn@SD | - | NO_GUIDE_HIT |
 | Vietnam | ON Movies | ONMovies.vn@SD | - | NO_GUIDE_HIT |
 | Vietnam | ON Music | ONMusic.vn@SD | - | NO_GUIDE_HIT |
 | Vietnam | Tra Vinh TV | TraVinhTV.vn@SD | - | NO_GUIDE_HIT |
@@ -1952,32 +1694,32 @@ The table includes every active channel identity without usable current/future g
 
 ## Published Guide Validation
 
-- XMLTV channel IDs published: **1056**
-- Active playlist IDs present in the published guide: **1056/2683 (39.4%)**
-- Active playlist IDs with usable current/future programmes: **945/2683 (35.2%)**
-- Active playlist IDs with usable programmes anywhere in the guide window (-6h/+7d): **948/2683 (35.3%)**
-- Mapped playlist IDs present in the guide: **1056/1064 (99.2%)**
-- Mapped playlist IDs with usable current/future programmes: **945/1064 (88.8%)**
-- Mapped playlist IDs with usable programmes anywhere in the guide window: **948/1064 (89.1%)**
-- Eligible programme rows published in the guide window: **102286**
-- Mapped playlist IDs missing from the published XMLTV channel list: **8**
-- Missing mapped playlist IDs: GirlfriendsFilms.us@SD, HerSphere.us@SD, Ocko.cz, custom.24-7-xxx-metro, custom.24-7-xxx-reality-kings, custom.24-7-xxx-trans, custom.xxx-brazzers-europe, ducktvPLUS.sk
-- Published mapped IDs without usable current/future programmes: **111**
-- IDs without usable current/future programmes: 019de785-3ba8-7387-8c4a-e90faff9bb7d, 7XMusic.in@SD, AamarBangla.in, AaryaaTV.in, AaryaaTV.in@SD, AlJazeera.qa, AmericanIdol.uk@SD, AmericanNinjaWarrior.us@SD, AnandaBarta.in@SD, BangBangTV, BanglaJago.in@SD, BanglaJagoTV.in, BeJoykids.it@HD, CMTEqualPlay.us@SD, CampSpoopy.us@SD, CineWestern.es@SD, DraftKingsNetwork.us@SD, DuckDynasty.us@UK, EkamraBharatOdia.in@SD, EkamraCinema.in, EkamraManoranjan.in, EkamraMusiq.in, FITE247.us, FITE247.us@SD, FourinaBed.intl, FriendsTV.in@SD, GBBB1600006RS, GangaurTV.in@SD, GlobalPunjab.in, Hot Ones, HouseOfCrime.us, INFAST.nl, INWILD.nl, KTVBangla.in@SD, Kadak, KissKissTV.it@SD, LifeStyle.us, MNPlus.mn@SD, ManoranjanPrime.in@SD, Mastiii.in@SD, MetroTV.in@SD, MultiPremier.mx@SD, NTCTV.in@SD, NammaBangalore.in@SD, NatureTime.ca@France, NatureTime.us, NickBangla.bd, OnePaschima.in@SD, OneTV.lb@SD, Only.Music.in, PMC.ae@SD, ParvasiTV.in@HD, PearTV.in@SD, PunjabPlus.in@SD, RTL1025Caliente.it@SD, RTV.bd, ShemarooUmang.in@SD, SonarBangla.in@SD, Spondon.in@SD, SristiTV.in@SD (and 51 more)
+- XMLTV channel IDs published: **824**
+- Active playlist IDs present in the published guide: **824/2253 (36.6%)**
+- Active playlist IDs with usable current/future programmes: **716/2253 (31.8%)**
+- Active playlist IDs with usable programmes anywhere in the guide window (-6h/+7d): **734/2253 (32.6%)**
+- Mapped playlist IDs present in the guide: **824/838 (98.3%)**
+- Mapped playlist IDs with usable current/future programmes: **716/838 (85.4%)**
+- Mapped playlist IDs with usable programmes anywhere in the guide window: **734/838 (87.6%)**
+- Eligible programme rows published in the guide window: **63911**
+- Mapped playlist IDs missing from the published XMLTV channel list: **14**
+- Missing mapped playlist IDs: BangU.us, GirlfriendsFilms.us@SD, HerSphere.us@SD, LEOTV.cz, StingrayPopAdult.ca@SD, custom.24-7-xxx-metro, custom.24-7-xxx-reality-kings, custom.24-7-xxx-trans, custom.xxx-brazzers-europe, custom.xxx-ero-xxx, custom.xxx-hustler, custom.xxx-reality-kings, custom.xxx-super-one, custom.xxx-vivid-red
+- Published mapped IDs without usable current/future programmes: **108**
+- IDs without usable current/future programmes: 672a67138e0fe64b11195701, AamarBangla.in, AaryaaTV.in, AaryaaTV.in@SD, AlJazeera.qa, AnandaBarta.in@SD, BanglaJago.in@SD, BanglaJagoTV.in, Chrono.intl, CineLatino.mx@SD, CineWestern.es@SD, ColourBlind.intl, ComedyTadka.intl, EkamraCinema.in, EkamraMusiq.in, EpicBhojpuriDigital.in, FriendsTV.in@SD, GangaurTV.in@SD, GlobalPunjab.in, Goldmines.in@SD, GoldminesBollywood.in@SD, GoldminesMovies.in@SD, HosannaTV.in@Tamil, HouseOfCrime.us, INFAST.nl, INWILD.nl, KTVBangla.in@SD, Kadak, KissKissTV.it@SD, KungFuPlus.intl, LifeStyle.us, MNPlus.mn@SD, MagicTV.bg@SD, ManoranjanPrime.in@SD, Mastiii.in@SD, MetroTV.in@SD, MultiPremier.mx@SD, NTCTV.in@SD, NammaBangalore.in@SD, NatureTime.us, NickBangla.bd, OnePaschima.in@SD, OneTV.lb@SD, Only.Music.in, OuterVisionTV.intl, PMC.ae@SD, ParvasiTV.in@HD, PearTV.in@SD, PunjabPlus.in@SD, RTL1025Caliente.it@SD, RTV.bd, SarvDharmSangam.in@SD, SciFiWorld.intl, ShemarooUmang.in@SD, SonarBangla.in@SD, Spondon.in@SD, SteelbirdMusic.in@SD, StingrayClassicRock.ca, StingrayClassicRock.ca@SD, StingrayDJAZZ.ca@SD (and 48 more)
 
 ## Source / Published Schedule Reconciliation
 
-- IDs with usable current/future source schedule data: **923/2683 (34.4%)**
-- IDs with usable current/future schedules in published XMLTV at report time: **945/2683 (35.2%)**
-- IDs with usable programmes in the published guide's common -6h/+7d window: **948/2683 (35.3%)**
-- Current/future source IDs without any usable published programme in that common window: **67**
-- Source-scheduled IDs without a usable published programme in the common window: 7X Music (`7XMusic.in@SD`), Amar Bangla (`AamarBangla.in`), Aaryaa TV (`AaryaaTV.in`), Aaryaa TV (`AaryaaTV.in@SD`), American Idol (`AmericanIdol.uk@SD`), American Ninja Warrior (`AmericanNinjaWarrior.us@SD`), BeJoy.kids (`BeJoykids.it@HD`), CMT Equal Play (`CMTEqualPlay.us@SD`), Camp Spoopy (`CampSpoopy.us@SD`), Cine Western (Spain) (`CineWestern.es@SD`), Duck Dynasty (`DuckDynasty.us@UK`), Four in a Bed (`FourinaBed.intl`), Are We There Yet? (`GBBB1600006RS`), Gangaur TV (`GangaurTV.in@SD`), Girlfriends Films (`GirlfriendsFilms.us@SD`), HerSphere [ ] (`HerSphere.us@SD`), Hot Ones (`Hot Ones`), KTV Bangla (`KTVBangla.in@SD`), Kadak (`Kadak`), Kiss Kiss TV (`KissKissTV.it@SD`), NTC TV (`NTCTV.in@SD`), NatureTime France (`NatureTime.ca@France`), Nick Bangla (`NickBangla.bd`), Ócko (`Ocko.cz`), Only Music (`Only.Music.in`), Punjab Plus (`PunjabPlus.in@SD`), RTL 102.5 Caliente (`RTL1025Caliente.it@SD`), Sonar Bangla (`SonarBangla.in@SD`), Spondon (`Spondon.in@SD`), Sristi TV (`SristiTV.in@SD`), Stingray Classic Rock (`StingrayClassicRock.ca`), Stingray Classic Rock (`StingrayClassicRock.ca@SD`), Stingray DJAZZ (`StingrayDJAZZ.ca@SD`), Stingray Easy Listening (`StingrayEasyListening.ca@SD`), Stingray Flashback 70's (`StingrayFlashback70s.ca@SD`), Stingray Greatest Holiday Hits (`StingrayGreatestHolidayHits.us@SD`), Stingray Hit List (`StingrayHitList.ca`), Stingray Hot Country (`StingrayHotCountry.ca@SD`), Stingray Jukebox Oldies (`StingrayJukeboxOldies.ca@SD`), Stingray Nothin' But 90s (`StingrayNothinBut90s.ca@SD`), Stingray Pop Adult (`StingrayPopAdult.ca@SD`), Stingray Remember the 80s (`StingrayRememberthe80s.ca`), Stingray Smooth Jazz (`StingraySmoothJazz.ca@SD`), Stingray Soul Storm (`StingraySoulStorm.ca@SD`), Stingray The Spa (`StingrayTheSpa.ca`), Stingray The Spa (`StingrayTheSpa.ca@SD`), Stingray Today's KPOP (`StingrayTodaySKPOP.us`), Strongman Champions League (`StrongmanChampionsLeague.uk@SD`), Suriya TV (`SuriyaTV.in`), Suriya TV (`SuriyaTV.in@SD`), Teletubbies (`Teletubbies.uk@SD`), Terra Mater WILD (`TerraMaterWILD.de@German`), Jungle Book (`TheJungleBook.in`), Tipping Point (`TippingPoint.uk`), Ultimate TV (`UltimateTV.in@SD`), ZenLIFE by Stingray (`ZenLIFEbyStingray.ca@HD`), Metro (`custom.24-7-xxx-metro`), Reality Kings (`custom.24-7-xxx-reality-kings`), Trans (`custom.24-7-xxx-trans`), 24 Hour Free Movies (`custom.24-hour-free-movies`), 24 Hour Free Movies (`custom.24hourfreemovies`), Dhoom Music Bangla (`custom.bdix.dhoom-music-bangla`), FrightFlix (`custom.frightflix-us-movie`), Movie Music by Stingray (`custom.movie-music-by-stingray-ca-music`), Watch it Scream! (`custom.watch-it-scream-us-movie`), Brazzers Europe (`custom.xxx-brazzers-europe`), Utsav Plus (`ducktvPLUS.sk`)
-- IDs with an in-window published programme but no current/future source match at the later scan: **92**
-- In-window published IDs not counted source-current/future: ATG Live (`ATGLive.se@SD`), AXN (Brazil) (`AXN.br@SD`), AXN Movies (Portugal) (`AXNMovies.pt@SD`), AXN White (Poland) (`AXNWhite.pl@SD`), TV Johaniter (`Ani.ru@SD`), Animal Planet (Czech Republic) (`AnimalPlanet.cz@SD`), Animal Planet (Hungary) (`AnimalPlanet.hu@SD`), Arena4 (`Arena4.hu@SD`), Bandamax (`Bandamax.mx@SD`), Boing (Italy) (`Boing.it@HD`), CineLatino (`CineLatino.mx@SD`), Cine Sony (`CineSony.us@SD`), Code Fashion TV (`CodeFashionTV.bg@SD`), DD Uttarakhand (`DDUttarakhand.in@SD`), Deluxe Lounge (`DeluxeLounge.de@SD`), Diema (`Diema.bg@SD`), Discovery Channel (Czech Republic) (`DiscoveryChannel.cz@SD`), Discovery Channel (Hungary) (`DiscoveryChannel.hu@SD`), Discovery Channel (Italy) (`DiscoveryChannel.it@SD`), Discovery Turbo (United States) (`DiscoveryTurbo.us@SD`), Disney Channel (Bulgaria) (`DisneyChannel.bg@SD`), Disney Channel (Czech Republic) (`DisneyChannel.cz@SD`), Disney Channel (Germany) (`DisneyChannel.de@SD`), Disney Channel (Hungary) (`DisneyChannel.hu@SD`), Disney Channel (Poland) (`DisneyChannel.pl@HD`), Disney Junior (Czech Republic) (`DisneyJunior.cz@SD`), Disney XD (Poland) (`DisneyXD.pl@SD`), Documentary+ USA (`Documentary.us`), Dorama (`Dorama.ru@SD`), Duck TV (`DuckTV.us`), ESPN (Brazil) (`ESPN.br@SD`), ESPN (United States) (`ESPN.us@HD`), ESPN 4 (Brazil) (`ESPN4.br@SD`), FloHockey (`FloHockey.us@HD`), Folx Music Television (`FolxMusicTelevision.de@SD`), Food Network (Czech Republic) (`FoodNetwork.cz@SD`), Fox Sports 1 (`FoxSports1.us@HD`), Game+ (`GamePlus.ca@SD`), Gulli Girl (`GulliGirl.ru@SD`), HBO (Czech Republic) (`HBO.cz@SD`), HBO 2 (Poland) (`HBO2.pl@SD`), History (Hungary) (`History.hu@SD`), History (Poland) (`History.pl@SD`), IDJTV (`IDJTV.rs@SD`), Investigation Discovery (Hungary) (`InvestigationDiscovery.hu@SD`), LIVExLIVE (`LIVExLIVE.us@SD`), Lausitzwelle (`Lausitzwelle.de@SD`), M6 Music (`M6Music.fr@SD`), MMA-TV.com (`MMATVcom.ru@SD`), MTV (Germany) (`MTV.de@SD`), Magic TV (Bulgaria) (`MagicTV.bg@SD`), Magic TV (Romania) (`MagicTV.ro@SD`), Minimax (Hungary) (`Minimax.hu@SD`), Movies! KPVM-LD (`Movies.us@KPVMLD`), NOST (`NOST.us@SD`), National Geographic (Czech Republic) (`NationalGeographic.cz@SD`), National Geographic (Hungary) (`NationalGeographic.hu@SD`), National Geographic (Mexico) (`NationalGeographic.mx@SD`), National Geographic (Poland) (`NationalGeographic.pl@SD`), National Geographic Wild (Czech Republic) (`NationalGeographicWild.cz@SD`), National Geographic Wild (Hungary) (`NationalGeographicWild.hu@SD`), Nick Jr. (Czech Republic) (`NickJr.cz@SD`), Nick Jr. (Hungary) (`NickJr.hu@SD`), Nick Jr. (Italy) (`NickJr.it@SD`), Nick Jr. (Poland) (`NickJr.pl@SD`), Nickelodeon (Czech Republic) (`Nickelodeon.cz@SD`), Nickelodeon (Hungary) (`Nickelodeon.hu@SD`), Nickelodeon (Poland) (`Nickelodeon.pl@SD`), Nicktoons (Czech Republic) (`Nicktoons.cz@SD`), Nicktoons (Hungary) (`Nicktoons.hu@SD`), Nicktoons (Poland) (`Nicktoons.pl@SD`), One Music Television (`OneMusicTelevision.de@SD`), Slager TV (`SlagerTV.hu@SD`), Sol Musica (`SolMusica.es@SD`), Spektrum (Czech Republic) (`Spektrum.cz@SD`), Spektrum (Hungary) (`Spektrum.hu@SD`), Sport 1 (Hungary) (`Sport1.hu@SD`), Sport 2 (Hungary) (`Sport2.hu@SD`), Sundance TV (Poland) (`SundanceTV.pl@SD`), TF1 Series Films (`TF1SeriesFilms.fr@SD`), TSN The Ocho (`TSNTheOcho.ca@SD`), TeleHit (`TeleHit.mx@SD`), Teleritmo (`Teleritmo.us`), Travel Channel (`TravelChannel.us@SD`), Travel XP English (`Travelxp.in@HD`), TyC Sports (`TyCSports.ar@SD`), Viasat Explore (Czech Republic) (`ViasatExplore.cz@SD`), Viasat History (Czech Republic) (`ViasatHistory.cz@SD`), Viasat Kino (Romania) (`ViasatKino.ro@SD`), Viasat Nature (Czech Republic) (`ViasatNature.cz@SD`), Zwei Music Television (`ZweiMusicTelevision.de@SD`), Ocko Expres (`custom.ockoexpres`)
-- Source-current/future IDs whose published programme is no longer current by report time: **70**
-- Source-current/future IDs no longer current in the published guide: 7X Music (`7XMusic.in@SD`), Amar Bangla (`AamarBangla.in`), Aaryaa TV (`AaryaaTV.in`), Aaryaa TV (`AaryaaTV.in@SD`), American Idol (`AmericanIdol.uk@SD`), American Ninja Warrior (`AmericanNinjaWarrior.us@SD`), BeJoy.kids (`BeJoykids.it@HD`), CMT Equal Play (`CMTEqualPlay.us@SD`), Camp Spoopy (`CampSpoopy.us@SD`), Cine Western (Spain) (`CineWestern.es@SD`), DraftKings Network (`DraftKingsNetwork.us@SD`), Duck Dynasty (`DuckDynasty.us@UK`), Four in a Bed (`FourinaBed.intl`), Are We There Yet? (`GBBB1600006RS`), Gangaur TV (`GangaurTV.in@SD`), Girlfriends Films (`GirlfriendsFilms.us@SD`), HerSphere [ ] (`HerSphere.us@SD`), Hot Ones (`Hot Ones`), KTV Bangla (`KTVBangla.in@SD`), Kadak (`Kadak`), Kiss Kiss TV (`KissKissTV.it@SD`), NTC TV (`NTCTV.in@SD`), NatureTime France (`NatureTime.ca@France`), Nick Bangla (`NickBangla.bd`), Ócko (`Ocko.cz`), Only Music (`Only.Music.in`), Punjab Plus (`PunjabPlus.in@SD`), RTL 102.5 Caliente (`RTL1025Caliente.it@SD`), Sonar Bangla (`SonarBangla.in@SD`), Spondon (`Spondon.in@SD`), Sristi TV (`SristiTV.in@SD`), Stingray Classic Rock (`StingrayClassicRock.ca`), Stingray Classic Rock (`StingrayClassicRock.ca@SD`), Stingray DJAZZ (`StingrayDJAZZ.ca@SD`), Stingray Easy Listening (`StingrayEasyListening.ca@SD`), Stingray Flashback 70's (`StingrayFlashback70s.ca@SD`), Stingray Greatest Holiday Hits (`StingrayGreatestHolidayHits.us@SD`), Stingray Hit List (`StingrayHitList.ca`), Stingray Hot Country (`StingrayHotCountry.ca@SD`), Stingray Jukebox Oldies (`StingrayJukeboxOldies.ca@SD`), Stingray Nothin' But 90s (`StingrayNothinBut90s.ca@SD`), Stingray Pop Adult (`StingrayPopAdult.ca@SD`), Stingray Remember the 80s (`StingrayRememberthe80s.ca`), Stingray Smooth Jazz (`StingraySmoothJazz.ca@SD`), Stingray Soul Storm (`StingraySoulStorm.ca@SD`), Stingray The Spa (`StingrayTheSpa.ca`), Stingray The Spa (`StingrayTheSpa.ca@SD`), Stingray Today's KPOP (`StingrayTodaySKPOP.us`), Strongman Champions League (`StrongmanChampionsLeague.uk@SD`), Suriya TV (`SuriyaTV.in`), Suriya TV (`SuriyaTV.in@SD`), Teletubbies (`Teletubbies.uk@SD`), Terra Mater WILD (`TerraMaterWILD.de@German`), Jungle Book (`TheJungleBook.in`), Tipping Point (`TippingPoint.uk`), Ultimate TV (`UltimateTV.in@SD`), ZenLIFE by Stingray (`ZenLIFEbyStingray.ca@HD`), Metro (`custom.24-7-xxx-metro`), Reality Kings (`custom.24-7-xxx-reality-kings`), Trans (`custom.24-7-xxx-trans`), 24 Hour Free Movies (`custom.24-hour-free-movies`), 24 Hour Free Movies (`custom.24hourfreemovies`), Dhoom Music Bangla (`custom.bdix.dhoom-music-bangla`), DraftKings Network (`custom.draftkingsnetwork`), FrightFlix (`custom.frightflix-us-movie`), Movie Music by Stingray (`custom.movie-music-by-stingray-ca-music`), Real Madrid TV (`custom.realmadridtv`), Watch it Scream! (`custom.watch-it-scream-us-movie`), Brazzers Europe (`custom.xxx-brazzers-europe`), Utsav Plus (`ducktvPLUS.sk`)
-- Published current/future IDs not counted source-current/future: **92**
-- Published current/future IDs not counted source-current/future: ATG Live (`ATGLive.se@SD`), AXN (Brazil) (`AXN.br@SD`), AXN Movies (Portugal) (`AXNMovies.pt@SD`), AXN White (Poland) (`AXNWhite.pl@SD`), TV Johaniter (`Ani.ru@SD`), Animal Planet (Czech Republic) (`AnimalPlanet.cz@SD`), Animal Planet (Hungary) (`AnimalPlanet.hu@SD`), Arena4 (`Arena4.hu@SD`), Bandamax (`Bandamax.mx@SD`), Boing (Italy) (`Boing.it@HD`), CineLatino (`CineLatino.mx@SD`), Cine Sony (`CineSony.us@SD`), Code Fashion TV (`CodeFashionTV.bg@SD`), DD Uttarakhand (`DDUttarakhand.in@SD`), Deluxe Lounge (`DeluxeLounge.de@SD`), Diema (`Diema.bg@SD`), Discovery Channel (Czech Republic) (`DiscoveryChannel.cz@SD`), Discovery Channel (Hungary) (`DiscoveryChannel.hu@SD`), Discovery Channel (Italy) (`DiscoveryChannel.it@SD`), Discovery Turbo (United States) (`DiscoveryTurbo.us@SD`), Disney Channel (Bulgaria) (`DisneyChannel.bg@SD`), Disney Channel (Czech Republic) (`DisneyChannel.cz@SD`), Disney Channel (Germany) (`DisneyChannel.de@SD`), Disney Channel (Hungary) (`DisneyChannel.hu@SD`), Disney Channel (Poland) (`DisneyChannel.pl@HD`), Disney Junior (Czech Republic) (`DisneyJunior.cz@SD`), Disney XD (Poland) (`DisneyXD.pl@SD`), Documentary+ USA (`Documentary.us`), Dorama (`Dorama.ru@SD`), Duck TV (`DuckTV.us`), ESPN (Brazil) (`ESPN.br@SD`), ESPN (United States) (`ESPN.us@HD`), ESPN 4 (Brazil) (`ESPN4.br@SD`), FloHockey (`FloHockey.us@HD`), Folx Music Television (`FolxMusicTelevision.de@SD`), Food Network (Czech Republic) (`FoodNetwork.cz@SD`), Fox Sports 1 (`FoxSports1.us@HD`), Game+ (`GamePlus.ca@SD`), Gulli Girl (`GulliGirl.ru@SD`), HBO (Czech Republic) (`HBO.cz@SD`), HBO 2 (Poland) (`HBO2.pl@SD`), History (Hungary) (`History.hu@SD`), History (Poland) (`History.pl@SD`), IDJTV (`IDJTV.rs@SD`), Investigation Discovery (Hungary) (`InvestigationDiscovery.hu@SD`), LIVExLIVE (`LIVExLIVE.us@SD`), Lausitzwelle (`Lausitzwelle.de@SD`), M6 Music (`M6Music.fr@SD`), MMA-TV.com (`MMATVcom.ru@SD`), MTV (Germany) (`MTV.de@SD`), Magic TV (Bulgaria) (`MagicTV.bg@SD`), Magic TV (Romania) (`MagicTV.ro@SD`), Minimax (Hungary) (`Minimax.hu@SD`), Movies! KPVM-LD (`Movies.us@KPVMLD`), NOST (`NOST.us@SD`), National Geographic (Czech Republic) (`NationalGeographic.cz@SD`), National Geographic (Hungary) (`NationalGeographic.hu@SD`), National Geographic (Mexico) (`NationalGeographic.mx@SD`), National Geographic (Poland) (`NationalGeographic.pl@SD`), National Geographic Wild (Czech Republic) (`NationalGeographicWild.cz@SD`), National Geographic Wild (Hungary) (`NationalGeographicWild.hu@SD`), Nick Jr. (Czech Republic) (`NickJr.cz@SD`), Nick Jr. (Hungary) (`NickJr.hu@SD`), Nick Jr. (Italy) (`NickJr.it@SD`), Nick Jr. (Poland) (`NickJr.pl@SD`), Nickelodeon (Czech Republic) (`Nickelodeon.cz@SD`), Nickelodeon (Hungary) (`Nickelodeon.hu@SD`), Nickelodeon (Poland) (`Nickelodeon.pl@SD`), Nicktoons (Czech Republic) (`Nicktoons.cz@SD`), Nicktoons (Hungary) (`Nicktoons.hu@SD`), Nicktoons (Poland) (`Nicktoons.pl@SD`), One Music Television (`OneMusicTelevision.de@SD`), Slager TV (`SlagerTV.hu@SD`), Sol Musica (`SolMusica.es@SD`), Spektrum (Czech Republic) (`Spektrum.cz@SD`), Spektrum (Hungary) (`Spektrum.hu@SD`), Sport 1 (Hungary) (`Sport1.hu@SD`), Sport 2 (Hungary) (`Sport2.hu@SD`), Sundance TV (Poland) (`SundanceTV.pl@SD`), TF1 Series Films (`TF1SeriesFilms.fr@SD`), TSN The Ocho (`TSNTheOcho.ca@SD`), TeleHit (`TeleHit.mx@SD`), Teleritmo (`Teleritmo.us`), Travel Channel (`TravelChannel.us@SD`), Travel XP English (`Travelxp.in@HD`), TyC Sports (`TyCSports.ar@SD`), Viasat Explore (Czech Republic) (`ViasatExplore.cz@SD`), Viasat History (Czech Republic) (`ViasatHistory.cz@SD`), Viasat Kino (Romania) (`ViasatKino.ro@SD`), Viasat Nature (Czech Republic) (`ViasatNature.cz@SD`), Zwei Music Television (`ZweiMusicTelevision.de@SD`), Ocko Expres (`custom.ockoexpres`)
+- IDs with usable current/future source schedule data: **741/2253 (32.9%)**
+- IDs with usable current/future schedules in published XMLTV at report time: **716/2253 (31.8%)**
+- IDs with usable programmes in the published guide's common -6h/+7d window: **734/2253 (32.6%)**
+- Current/future source IDs without any usable published programme in that common window: **53**
+- Source-scheduled IDs without a usable published programme in the common window: Amar Bangla (`AamarBangla.in`), Aaryaa TV (`AaryaaTV.in`), Aaryaa TV (`AaryaaTV.in@SD`), Bang U (`BangU.us`), Cine Western (Spain) (`CineWestern.es@SD`), Gangaur TV (`GangaurTV.in@SD`), Girlfriends Films (`GirlfriendsFilms.us@SD`), HerSphere [ ] (`HerSphere.us@SD`), KTV Bangla (`KTVBangla.in@SD`), Kadak (`Kadak`), Kiss Kiss TV (`KissKissTV.it@SD`), LEO TV (`LEOTV.cz`), NTC TV (`NTCTV.in@SD`), Nick Bangla (`NickBangla.bd`), Only Music (`Only.Music.in`), Punjab Plus (`PunjabPlus.in@SD`), RTL 102.5 Caliente (`RTL1025Caliente.it@SD`), Sonar Bangla (`SonarBangla.in@SD`), Spondon (`Spondon.in@SD`), Stingray Classic Rock (`StingrayClassicRock.ca`), Stingray Classic Rock (`StingrayClassicRock.ca@SD`), Stingray DJAZZ (`StingrayDJAZZ.ca@SD`), Stingray Easy Listening (`StingrayEasyListening.ca@SD`), Stingray Flashback 70's (`StingrayFlashback70s.ca@SD`), Stingray Greatest Holiday Hits (`StingrayGreatestHolidayHits.us@SD`), Stingray Hit List (`StingrayHitList.ca`), Stingray Hot Country (`StingrayHotCountry.ca@SD`), Stingray Jukebox Oldies (`StingrayJukeboxOldies.ca@SD`), Stingray Nothin' But 90s (`StingrayNothinBut90s.ca@SD`), Stingray Pop Adult (`StingrayPopAdult.ca@SD`), Stingray Remember the 80s (`StingrayRememberthe80s.ca`), Stingray Smooth Jazz (`StingraySmoothJazz.ca@SD`), Stingray Soul Storm (`StingraySoulStorm.ca@SD`), Stingray The Spa (`StingrayTheSpa.ca`), Stingray The Spa (`StingrayTheSpa.ca@SD`), Stingray Today's KPOP (`StingrayTodaySKPOP.us`), Suriya TV (`SuriyaTV.in`), Suriya TV (`SuriyaTV.in@SD`), Jungle Book (`TheJungleBook.in`), Ultimate TV (`UltimateTV.in@SD`), ZenLIFE by Stingray (`ZenLIFEbyStingray.ca@HD`), Metro (`custom.24-7-xxx-metro`), Reality Kings (`custom.24-7-xxx-reality-kings`), Trans (`custom.24-7-xxx-trans`), Dhoom Music Bangla (`custom.bdix.dhoom-music-bangla`), FrightFlix (`custom.frightflix-us-movie`), Watch it Scream! (`custom.watch-it-scream-us-movie`), Brazzers Europe (`custom.xxx-brazzers-europe`), Ero Xxx (`custom.xxx-ero-xxx`), Hustler (`custom.xxx-hustler`), Reality Kings (`custom.xxx-reality-kings`), Super One (`custom.xxx-super-one`), Vivid Red (`custom.xxx-vivid-red`)
+- IDs with an in-window published programme but no current/future source match at the later scan: **46**
+- In-window published IDs not counted source-current/future: Escape TV (`672a67138e0fe64b11195701`), AXN Movies (Portugal) (`AXNMovies.pt@SD`), Aakaash Aath (`AakaashAath.in@SD`), Arena4 (`Arena4.hu@SD`), Bandamax (`Bandamax.mx@SD`), CineLatino (`CineLatino.mx@SD`), Cine Sony (`CineSony.us@SD`), Colour Blind (`ColourBlind.intl`), Deluxe Lounge (`DeluxeLounge.de@SD`), Diema (`Diema.bg@SD`), Documentary+ USA (`Documentary.us`), Duck TV (`DuckTV.us`), Ekamra Bharat Odia (`EkamraBharatOdia.in@SD`), Epic Bhojpuri Digital (`EpicBhojpuriDigital.in`), FITE 24/7 (`FITE247.us@SD`), FashionTV (India) (`FashionTV.in@SD`), Folx Music Television (`FolxMusicTelevision.de@SD`), Game+ (`GamePlus.ca@SD`), HBO (Czech Republic) (`HBO.cz@SD`), IDJTV (`IDJTV.rs@SD`), LIVExLIVE (`LIVExLIVE.us@SD`), Lausitzwelle (`Lausitzwelle.de@SD`), M6 Music (`M6Music.fr@SD`), Magic TV (Romania) (`MagicTV.ro@SD`), Movies! KPVM-LD (`Movies.us@KPVMLD`), NOST (`NOST.us@SD`), Ócko (`Ocko.cz`), One Music Television (`OneMusicTelevision.de@SD`), Sarv Dharm Sangam (`SarvDharmSangam.in@SD`), Shemaroo Umang (`ShemarooUmang.in@SD`), Slager TV (`SlagerTV.hu@SD`), Sol Musica (`SolMusica.es@SD`), Stingray Classica (`StingrayClassica.ca@SD`), Sundance TV (Poland) (`SundanceTV.pl@SD`), TF1 Series Films (`TF1SeriesFilms.fr@SD`), TeleHit (`TeleHit.mx@SD`), Teleritmo (`Teleritmo.us`), Thalaa TV (`ThalaaTV.in@HD`), Tolly TV (`TollyTV.in`), Tolly TV (`TollyTV.in@HD`), Viasat Kino (Romania) (`ViasatKino.ro@SD`), Volksmusik TV (`VolksmusikTV.de@SD`), Wah Punjabi (`WahPunjabi.in`), Zwei Music Television (`ZweiMusicTelevision.de@SD`), Ocko Expres (`custom.ockoexpres`), Utsav Plus (`ducktvPLUS.sk`)
+- Source-current/future IDs whose published programme is no longer current by report time: **61**
+- Source-current/future IDs no longer current in the published guide: Amar Bangla (`AamarBangla.in`), Aaryaa TV (`AaryaaTV.in`), Aaryaa TV (`AaryaaTV.in@SD`), Bang U (`BangU.us`), Cine Western (Spain) (`CineWestern.es@SD`), Gangaur TV (`GangaurTV.in@SD`), Girlfriends Films (`GirlfriendsFilms.us@SD`), Goldmines (`Goldmines.in@SD`), Goldmines Bollywood (`GoldminesBollywood.in@SD`), HerSphere [ ] (`HerSphere.us@SD`), Hosanna TV (`HosannaTV.in@Tamil`), KTV Bangla (`KTVBangla.in@SD`), Kadak (`Kadak`), Kiss Kiss TV (`KissKissTV.it@SD`), LEO TV (`LEOTV.cz`), NTC TV (`NTCTV.in@SD`), Nick Bangla (`NickBangla.bd`), Only Music (`Only.Music.in`), Punjab Plus (`PunjabPlus.in@SD`), RTL 102.5 Caliente (`RTL1025Caliente.it@SD`), Sonar Bangla (`SonarBangla.in@SD`), Spondon (`Spondon.in@SD`), Stingray Classic Rock (`StingrayClassicRock.ca`), Stingray Classic Rock (`StingrayClassicRock.ca@SD`), Stingray DJAZZ (`StingrayDJAZZ.ca@SD`), Stingray Easy Listening (`StingrayEasyListening.ca@SD`), Stingray Flashback 70's (`StingrayFlashback70s.ca@SD`), Stingray Greatest Holiday Hits (`StingrayGreatestHolidayHits.us@SD`), Stingray Hit List (`StingrayHitList.ca`), Stingray Hot Country (`StingrayHotCountry.ca@SD`), Stingray Jukebox Oldies (`StingrayJukeboxOldies.ca@SD`), Stingray Nothin' But 90s (`StingrayNothinBut90s.ca@SD`), Stingray Pop Adult (`StingrayPopAdult.ca@SD`), Stingray Remember the 80s (`StingrayRememberthe80s.ca`), Stingray Smooth Jazz (`StingraySmoothJazz.ca@SD`), Stingray Soul Storm (`StingraySoulStorm.ca@SD`), Stingray The Spa (`StingrayTheSpa.ca`), Stingray The Spa (`StingrayTheSpa.ca@SD`), Stingray Today's KPOP (`StingrayTodaySKPOP.us`), Suriya TV (`SuriyaTV.in`), Suriya TV (`SuriyaTV.in@SD`), Jungle Book (`TheJungleBook.in`), Trace Brazuca (`TraceBrazuca.fr@HD`), Trace Latina (`TraceLatina.us`), Ultimate TV (`UltimateTV.in@SD`), ZenLIFE by Stingray (`ZenLIFEbyStingray.ca@HD`), Metro (`custom.24-7-xxx-metro`), Reality Kings (`custom.24-7-xxx-reality-kings`), Trans (`custom.24-7-xxx-trans`), 24 Hour Free Movies (`custom.24-hour-free-movies`), 24 Hour Free Movies (`custom.24hourfreemovies`), Dhoom Music Bangla (`custom.bdix.dhoom-music-bangla`), FrightFlix (`custom.frightflix-us-movie`), Watch it Scream! (`custom.watch-it-scream-us-movie`), Brazzers Europe (`custom.xxx-brazzers-europe`), Ero Xxx (`custom.xxx-ero-xxx`), Hustler (`custom.xxx-hustler`), Reality Kings (`custom.xxx-reality-kings`), Super One (`custom.xxx-super-one`), Vivid Red (`custom.xxx-vivid-red`), Sony Pix HD (`sony_pix_hd`)
+- Published current/future IDs not counted source-current/future: **36**
+- Published current/future IDs not counted source-current/future: AXN Movies (Portugal) (`AXNMovies.pt@SD`), Aakaash Aath (`AakaashAath.in@SD`), Arena4 (`Arena4.hu@SD`), Bandamax (`Bandamax.mx@SD`), Cine Sony (`CineSony.us@SD`), Deluxe Lounge (`DeluxeLounge.de@SD`), Diema (`Diema.bg@SD`), Documentary+ USA (`Documentary.us`), Duck TV (`DuckTV.us`), Ekamra Bharat Odia (`EkamraBharatOdia.in@SD`), FITE 24/7 (`FITE247.us@SD`), FashionTV (India) (`FashionTV.in@SD`), Folx Music Television (`FolxMusicTelevision.de@SD`), Game+ (`GamePlus.ca@SD`), HBO (Czech Republic) (`HBO.cz@SD`), IDJTV (`IDJTV.rs@SD`), LIVExLIVE (`LIVExLIVE.us@SD`), Lausitzwelle (`Lausitzwelle.de@SD`), M6 Music (`M6Music.fr@SD`), Magic TV (Romania) (`MagicTV.ro@SD`), Movies! KPVM-LD (`Movies.us@KPVMLD`), NOST (`NOST.us@SD`), Ócko (`Ocko.cz`), One Music Television (`OneMusicTelevision.de@SD`), Slager TV (`SlagerTV.hu@SD`), Sol Musica (`SolMusica.es@SD`), Stingray Classica (`StingrayClassica.ca@SD`), Sundance TV (Poland) (`SundanceTV.pl@SD`), TF1 Series Films (`TF1SeriesFilms.fr@SD`), TeleHit (`TeleHit.mx@SD`), Teleritmo (`Teleritmo.us`), Viasat Kino (Romania) (`ViasatKino.ro@SD`), Volksmusik TV (`VolksmusikTV.de@SD`), Zwei Music Television (`ZweiMusicTelevision.de@SD`), Ocko Expres (`custom.ockoexpres`), Utsav Plus (`ducktvPLUS.sk`)
 
 
 ## Playlist EPG Headers
@@ -1989,6 +1731,6 @@ The table includes every active channel identity without usable current/future g
 
 ## Source Playlist Fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **713e1f1f04105f336386f6c495ad1ca0438633d581a4ba182d5b0b26c2a85c18**
-- International-Playlist.m3u SHA-256: **9cbc4240ce6504eda557c184548da82ca4d871d4a94c23bb4c71acb5ead41301**
+- IPTV-Playlist.m3u SHA-256: **146872b8b905525b128d7c029d974c6bf68cc0f33452a0c45eae48f23ebe136d**
+- International-Playlist.m3u SHA-256: **851edb0d1dec159ae505815d64ec3f67c0ea8dccf006590678da4c04e8802ce9**
 
