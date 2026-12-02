@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="assets/bdix-iptv-hero.webp"
+<img src="assets/BDIX-IPTV Neon Global Channel Hub.png"
      alt="BDIX-IPTV hero banner featuring Bangladesh, India and Pakistan IPTV categories, sports, international channels, M3U playlists, channel logos and XMLTV EPG"
      width="100%">
 
@@ -9,6 +9,8 @@
 ### Bangla TV · India · Pakistan · Sports · International Channels · XMLTV EPG
 
 BDIX-IPTV provides regularly maintained M3U/M3U8 IPTV playlists featuring Bangladeshi, Indian and Pakistani TV channels, sports and selected international channels. The project organizes channel groups and local logos, maintains backup stream entries, and publishes a shared XMLTV EPG for compatible IPTV players.
+
+
 
 <div align="left">
 
@@ -33,7 +35,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 
 </div>
 
-বাংলা আইপিটিভি ও স্পোর্টস চ্যানেল প্লেলিস্ট — বাংলাদেশ, ভারত, পাকিস্তান ও আন্তর্জাতিক টিভি চ্যানেলের সংগ্রহ।
+বাংলা ও স্পোর্টস আইপিটিভি প্লেলিস্ট — বাংলাদেশ, ভারত, পাকিস্তানসহ জনপ্রিয় আন্তর্জাতিক টিভি চ্যানেলের সেরা সংগ্রহ।
 
 ![Public Access](https://img.shields.io/badge/Access-Public-238636?style=flat-square)
 ![M3U/M3U8](https://img.shields.io/badge/Format-M3U%20%2F%20M3U8-0969DA?style=flat-square)
@@ -51,8 +53,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 [🇧🇩 বাংলা গাইড](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html) ·
 [FAQ](#frequently-asked-questions)
 
-<p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/stargazers"><img src="https://img.shields.io/github/stars/saeidrahmanbd/BDIX-IPTV?style=for-the-badge&label=GitHub%20Stars&logo=github&color=F5C542" alt="GitHub Stars"></a></p>
-
+<p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/stargazers"><img src="https://img.shields.io/github/stars/saeidrahmanbd/BDIX-IPTV?style=for-the-badge&label=GitHub%20Stars&logo=github&color=F5C542" alt="GitHub Stars"></a></p> 
 <p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/commits/main"><img src="https://img.shields.io/github/last-commit/saeidrahmanbd/BDIX-IPTV/main?style=flat-square" alt="Last commit"></a></p>
 
 </div>
@@ -61,8 +62,6 @@ Both playlists use locally maintained channel artwork and metadata and share the
 
 <!-- CHANNEL_SHOWCASE:START -->
 ## 🖼️ Explore the Channel Collection
-
-A visual selection of five featured channels from each playlist group.
 
 ### 🇧🇩 Bangladesh
 
