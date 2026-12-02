@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-02T16:36:51+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-02T16:54:41+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12096
 - Existing playlist records: 4029
@@ -99,7 +99,7 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 
 ## Stream verification
 
-- Run timestamp: 2026-12-02T16:37:02+06:00
+- Run timestamp: 2026-12-02T16:54:52+06:00
 - Mode: international
 - New discovery entries probed: 54
 - Verified live media responses: 16
@@ -168,8 +168,8 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 
 ## Final validation
 
-- Run timestamp: 2026-12-02T16:37:03+06:00
-- Validation status: FAIL
+- Run timestamp: 2026-12-02T16:54:54+06:00
+- Validation status: PASS
 - M3U entries parsed: 4056
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
@@ -178,40 +178,3 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
-
-### Blockers
-- protected stream guard result: skipped
-- official validator result: failure
-- International group is not sorted A-Z: Bangladesh
-- International group is not sorted A-Z: China
-- International group is not sorted A-Z: Czech Republic
-- International group is not sorted A-Z: Czech Republic
-- International group is not sorted A-Z: Hungary
-- International group is not sorted A-Z: Romania
-- International group is not sorted A-Z: Russia
-- International group is not sorted A-Z: United Kingdom
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Review
-- International group is not sorted A-Z: Backup
-- International group is not sorted A-Z: Backup
-- International group is not sorted A-Z: Backup
-- International group is not sorted A-Z: Backup
-- International group is not sorted A-Z: Backup
-- International group is not sorted A-Z: Backup
-- International group is not sorted A-Z: Backup
-- International group is not sorted A-Z: Backup
