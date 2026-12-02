@@ -518,14 +518,31 @@ def main():
  for row in additions:by_group[attrs(row[0]).get("group-title","").strip()].append(row)
  for group in sorted(by_group,key=lambda value:rank[value.casefold()]):
   insert_group_rows(group,by_group[group])
+ # Consolidate legacy split blocks into the permanent registry order. Keep every
+ # EXTINF/URL block intact and sort rows A-Z within each group.
+ grouped_blocks=defaultdict(list)
+ for block in normalized:
+  group=attrs(block[0]).get("group-title","").strip()
+  grouped_blocks[group].append(block)
+ consolidated=[]
+ for group in registry:
+  group_blocks=grouped_blocks.pop(group,[])
+  group_blocks.sort(key=lambda block: (name_of(block).casefold(), stream_url_key(next((line.strip() for line in block[1:] if line.strip().startswith(("http://","https://"))),""))))
+  consolidated.extend(group_blocks)
+ if grouped_blocks:
+  raise SystemExit("International playlist contains unregistered groups; refusing publication: "+", ".join(sorted(grouped_blocks)))
+ normalized=consolidated
  out=list(prefix)
  registry_json=json.dumps(registry,ensure_ascii=False,separators=(",",":"))
  out=[("#PLAYLIST-STUDIO-CATEGORIES:"+registry_json) if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:") else line for line in out]
  for block in normalized:out.extend(block)
- # Preserve all pre-existing stream blocks and their relative order exactly.
- cursor=iter(tuple(block) for block in normalized)
- for old in (tuple(block) for block in existing):
-  if not any(current==old for current in cursor):raise SystemExit("Existing International entry changed, disappeared or moved; refusing publication.")
+ # Preserve every pre-existing stream block byte-for-byte; only group-block
+ # consolidation and A-Z ordering may change their global position.
+ remaining=Counter(tuple(block) for block in normalized)
+ for old in existing:
+  signature=tuple(old)
+  if remaining[signature] <= 0:raise SystemExit("Existing International entry changed or disappeared; refusing publication.")
+  remaining[signature]-=1
  PLAYLIST.write_text("\n".join(out).rstrip()+"\n",encoding="utf-8")
  REPORT.parent.mkdir(parents=True,exist_ok=True)
  report=["# International Channel Discovery","",f"- Last scan: {datetime.now(BD_TZ).isoformat(timespec='seconds')} (Asia/Dhaka)",f"- Source: `{SOURCE_URL}`",f"- Source records parsed: {len(source)}",f"- Existing playlist records: {len(existing)}",
