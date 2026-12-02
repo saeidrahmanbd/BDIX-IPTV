@@ -673,56 +673,30 @@ def final_mode(playlist, report, baseline, mode):
     protected_guard_outcome = os.environ.get("PROTECTED_GUARD_OUTCOME", "success").casefold()
     if protected_guard_outcome != "success":
         errors.append(f"protected stream guard result: {protected_guard_outcome}")
-    wrong_queue = [
-        e["name"] for e in candidates
-        if e["group"].casefold() not in queue_names
-        and not (
-            e["group"].casefold() == "review"
-            and e["attrs"].get("x-discovery-hold-reason") == "unverified-backup-stream"
-        )
-    ]
-    if wrong_queue:
-        errors.append(
-            "new International candidates must remain in New Channels/New Backups or an approved Review hold: "
-            + ", ".join(wrong_queue[:20])
-        )
-
     def identity(entry):
         return discovery.primary_identity(entry["attrs"], entry["name"])
 
-    queue_keys = {"new channels", "new backup", "new backups"}
-    # Review is a quarantine, not a confirmed primary identity. A verified new
-    # stream may replace an unverified Review-only entry; Review must not block it.
-    non_primary_groups = {"new backup", "new backups", "review", "not playing", "test", "backup", "backups", "adult"}
-    existing_channel_ids = {
-        identity(e) for e in entries
-        if e["group"].casefold() not in {"new channels", *non_primary_groups} and identity(e)
-    }
+    if any(e["group"].casefold() in queue_names for e in entries):
+        errors.append("International playlist contains obsolete New Channels/New Backups queue rows")
+    registry_line_for_queues = next((line for line in lines if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")), "")
+    try:
+        registry_for_queues = json.loads(registry_line_for_queues.split(":", 1)[1]) if registry_line_for_queues else []
+    except (IndexError, json.JSONDecodeError):
+        registry_for_queues = []
+    if any(str(group).strip().casefold() in queue_names for group in registry_for_queues):
+        errors.append("International category registry contains obsolete discovery queues")
+
     represented_for_backup = {
         identity(e) for e in entries
-        if e["group"].casefold() not in {"new backup", "new backups", "review", "not playing", "test", "backup", "backups", "adult"} and identity(e)
+        if identity(e) and e["group"].casefold() not in {
+            "backup", "backups", "review", "not playing", "test", "adult", *queue_names
+        }
     }
-    new_channel_ids = [
-        identity(e) for e in entries
-        if e["group"].casefold() == "new channels" and identity(e) and e in new_entries
-    ]
-    duplicate_new_channels = sorted(
-        key for key, count in Counter(new_channel_ids).items() if count > 1
-    )
-    if duplicate_new_channels:
-        errors.append(
-            "duplicate primary identities in New Channels must be moved to New Backups: "
-            + ", ".join(duplicate_new_channels[:20])
-        )
     for entry in new_entries:
         group_key = entry["group"].casefold()
         key = identity(entry)
-        if not key:
-            continue
-        if group_key == "new channels" and key in existing_channel_ids:
-            errors.append(f"New Channels identity is already represented elsewhere: {entry['name']}")
-        elif group_key in {"new backup", "new backups"} and key not in represented_for_backup:
-            errors.append(f"New Backups row has no already-represented channel identity: {entry['name']}")
+        if group_key in {"backup", "backups"} and (not key or key not in represented_for_backup):
+            errors.append(f"Backup row has no already-represented primary identity: {entry['name']}")
 
     url_counts = Counter(stream_url_key(e["url"]) for e in entries)
     duplicate_count = sum(max(0, count - max(1, baseline_url_counts[url])) for url, count in url_counts.items())
@@ -755,7 +729,7 @@ def final_mode(playlist, report, baseline, mode):
         required = ["International permanent group order"]
         try:
             baseline_order = international_group_order.load_order()
-            required = baseline_order[-4:]
+            required = ["International permanent group order"]
             if category_registry[:len(baseline_order)] == baseline_order:
                 international_group_order.validate_order(category_registry, groups)
                 ordering_ok = True
@@ -764,8 +738,11 @@ def final_mode(playlist, report, baseline, mode):
                 # supply a compact registry; report their supplied suffix,
                 # while production playlists are checked against the full
                 # permanent contract by the official International validator.
-                required = category_registry[-4:] or ["International permanent group order"]
-                ordering_ok = groups == expected_present_order
+                required = ["International permanent group order"]
+                ordering_ok = (
+                    not (set(str(group).casefold() for group in category_registry) & queue_names)
+                    and groups == expected_present_order
+                )
         except SystemExit as exc:
             ordering_ok = False
             errors.append(f"International permanent group-order contract: {exc}")
