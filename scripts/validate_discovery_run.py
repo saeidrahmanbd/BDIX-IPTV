@@ -454,10 +454,10 @@ def probe_mode(playlist, report, baseline, mode):
     report_body = [
         f"- Run timestamp: {now()}",
         f"- Mode: {mode}",
-        f"- New entries and discovery queues probed: {len(probe_targets)}",
+        f"- New permanent-group candidates probed: {len(probe_targets)}",
         f"- Verified live media responses: {counts['verified streams']}",
-        f"- Verified new primary channels retained in New Channels: {counts['verified primary channels retained in New Channels']}",
-        f"- Verified alternate streams retained in New Backups: {counts['verified alternate streams retained in New Backups']}",
+        f"- Verified new primary channels retained in permanent groups: {sum(1 for e in probe_targets if e['start'] in verified_starts and e['group'].casefold() not in {'review', 'backup', 'backups', 'adult', 'new channels', 'new backup', 'new backups'})}",
+        f"- Verified alternate streams retained in Backup: {sum(1 for e in probe_targets if e['start'] in verified_starts and e['group'].casefold() == 'backup')}",
         f"- Inconclusive candidates retained for manual review: {counts['inconclusive streams retained for manual review']}",
         f"- Unverified backup streams moved to Review: {counts['unverified backup streams moved to Review']}",
         f"- Definitively dead new candidates removed: {counts['definitively dead new candidates removed']}",
@@ -525,17 +525,20 @@ def final_mode(playlist, report, baseline, mode):
         if new_duplicate_count:
             errors.append(f"{new_duplicate_count} newly introduced duplicate stream URL occurrence(s)")
 
+        review_holds = {"unverified-primary-stream", "unverified-backup-stream"}
+        non_primary_groups = {"review", "not playing", "test", "backup", "backups", "adult"}
+        obsolete_queue_groups = {"new channels", "new backup", "new backups"}
         wrong_queue = [
             entry["name"] for entry in new_entries
-            if entry["group"].casefold() not in {"new channels", "new backup", "new backups"}
-            and not (
+            if entry["group"].casefold() in obsolete_queue_groups
+            or (
                 entry["group"].casefold() == "review"
-                and entry["attrs"].get("x-discovery-hold-reason") == "unverified-backup-stream"
+                and entry["attrs"].get("x-discovery-hold-reason") not in review_holds
             )
         ]
         if wrong_queue:
             errors.append(
-                "new candidates must remain in New Channels/New Backups or use an approved Review hold: "
+                "new International candidates must use permanent primary groups, Backup, or an approved Review hold: "
                 + ", ".join(wrong_queue[:20])
             )
 
@@ -554,80 +557,79 @@ def final_mode(playlist, report, baseline, mode):
             id_countries = {
                 match.group(1).upper()
                 for value in (entry["attrs"].get("tvg-id", ""), entry["attrs"].get("channel-id", ""))
-                if (match := re.search(r"\.([a-z]{2})(?:@|$)", value.strip(), re.I))
+                if (match := re.search(r"\\.([a-z]{2})(?:@|$)", value.strip(), re.I))
             }
-            if declared not in {"BD", "IN"} or (id_countries and (
-                len(id_countries) != 1 or not id_countries.issubset({"BD", "IN"})
+            if declared not in {"BD", "IN", "PK"} or (id_countries and (
+                len(id_countries) != 1 or not id_countries.issubset({"BD", "IN", "PK"})
                 or (declared and declared not in id_countries)
             )):
                 country_warning += 1
 
-        queue_policy_issues = []
-        queue_groups = {"new channels", "new backup", "new backups"}
-        queue_logo_issues = []
-        for entry in new_entries:
-            if entry["group"].casefold() in queue_groups and entry["logo"]:
-                logo_path = local_logo_path(entry["logo"])
-                if logo_path is None or not logo_path.is_file():
-                    queue_logo_issues.append(
-                        f"Discovery queue row has a non-local or broken logo reference: {entry['name']}"
-                    )
-        errors.extend(queue_logo_issues)
-
         def identity_keys(entry):
             return bd_discovery.channel_identity_keys(entry["attrs"], entry["name"])
 
+        def is_primary(entry):
+            return entry["group"].casefold() not in non_primary_groups | obsolete_queue_groups
+
         represented = [
             identity_keys(entry) for entry in entries
-            if entry["group"].casefold() not in queue_groups
-            and entry["group"].casefold() not in {"review", "backup", "backups", "adult"}
-            and identity_keys(entry)
+            if is_primary(entry) and identity_keys(entry)
         ]
-        new_channel_rows = [
-            entry for entry in entries
-            if entry["group"].casefold() == "new channels" and entry in new_entries
+        baseline_primary = [
+            identity_keys(entry) for entry in before_entries
+            if is_primary(entry) and identity_keys(entry)
+        ]
+        new_primary_rows = [
+            entry for entry in new_entries
+            if is_primary(entry)
+        ]
+        backup_rows = [
+            entry for entry in new_entries
+            if entry["group"].casefold() == "backup"
+            or (
+                entry["group"].casefold() == "review"
+                and entry["attrs"].get("x-discovery-hold-reason") == "unverified-backup-stream"
+            )
         ]
         backup_identity_issues = []
-        for index, entry in enumerate(new_channel_rows):
+        seen_primary = []
+        for entry in new_primary_rows:
             keys = identity_keys(entry)
-            if any(keys & other for other in represented):
+            if keys and any(keys & prior for prior in baseline_primary):
                 backup_identity_issues.append(
-                    f"New Channels identity is already represented elsewhere: {entry['name']}"
+                    f"new primary identity is already represented; alternate belongs in Backup: {entry['name']}"
                 )
-            for earlier in new_channel_rows[:index]:
-                if keys & identity_keys(earlier):
-                    backup_identity_issues.append(
-                        f"Duplicate primary identity in New Channels: {entry['name']}"
-                    )
-                    break
-        for entry in new_entries:
-            if entry["group"].casefold() in {"new backup", "new backups"}:
-                keys = identity_keys(entry)
-                if not any(keys & other for other in represented):
-                    backup_identity_issues.append(
-                        f"New Backups row has no already-represented channel identity: {entry['name']}"
-                    )
+            if keys and any(keys & prior for prior in seen_primary):
+                backup_identity_issues.append(
+                    f"duplicate new primary identity; alternate belongs in Backup: {entry['name']}"
+                )
+            if keys:
+                seen_primary.append(keys)
+        for entry in backup_rows:
+            keys = identity_keys(entry)
+            if not keys or not any(keys & primary for primary in represented):
+                backup_identity_issues.append(
+                    f"Backup row has no matching permanent primary identity: {entry['name']}"
+                )
         errors.extend(backup_identity_issues)
 
-        for entry in new_entries:
-            if entry["group"].casefold() not in queue_groups:
-                continue
+        policy_issues = []
+        for entry in new_primary_rows:
             foreign_country = bd_discovery.explicit_foreign_country(entry["attrs"], entry["name"])
-            if foreign_country:
-                queue_policy_issues.append(
-                    f"Out-of-scope queue row: {entry['name']} (explicit country {foreign_country} is outside Bangladesh/India)"
+            if foreign_country and foreign_country not in {"BD", "IN", "PK"}:
+                policy_issues.append(
+                    f"Out-of-scope permanent primary: {entry['name']} (explicit country {foreign_country})"
                 )
-                continue
-            if not bd_discovery.is_indian_discovery_candidate(entry["attrs"], entry["name"]):
                 continue
             reason = bd_discovery.prohibited_channel(
-                entry["attrs"], entry["name"], "IN", discovery=True, iptv_discovery=True
+                entry["attrs"], entry["name"], foreign_country or "ZZ",
+                discovery=True, iptv_discovery=True
             )
             if reason:
-                queue_policy_issues.append(
-                    f"Prohibited Indian queue row: {entry['name']} ({reason}) in {entry['group']}"
+                policy_issues.append(
+                    f"Prohibited primary candidate: {entry['name']} ({reason}) in {entry['group']}"
                 )
-        errors.extend(queue_policy_issues)
+        errors.extend(policy_issues)
 
         status = "PASS" if not errors else "FAIL"
         body = [
@@ -639,12 +641,12 @@ def final_mode(playlist, report, baseline, mode):
             f"- New candidates missing an authentic local logo: {missing_logo} (warning only)",
             f"- New candidates with non-local logo references: {nonlocal_logo} (warning only)",
             f"- New candidates with country metadata requiring manual review: {country_warning} (warning only)",
-            f"- New candidates outside New Channels/New Backups or approved Review holds: {len(wrong_queue)}",
-            f"- Out-of-scope/prohibited Indian rows: {len(queue_policy_issues)}",
-            f"- New entries with non-local/broken logos: {len(queue_logo_issues)}",
+            f"- New candidates in obsolete queues or without an approved Review hold: {len(wrong_queue)}",
+            f"- Out-of-scope/prohibited primary rows: {len(policy_issues)}",
+            f"- New entries with non-local/broken logos: {nonlocal_logo}",
             f"- New Backup identity/duplicate-primary issues: {len(backup_identity_issues)}",
             "- Existing unrelated playlist defects and incomplete nonessential country metadata do not block discovery.",
-            "- International new discovery accepts only dedicated Movies and Music channels from every country, including Bangladesh, India and Pakistan. Adult, Fashion TV and all other genres are excluded from new discovery; ineligible or ambiguous candidates stay in Review.",
+            "- New International primary discovery must satisfy the configured country/content policy. Verified primaries publish to permanent groups, alternates to Backup, and inconclusive streams to Review.",
         ]
         if errors:
             body += ["", "### Blockers", *(f"- {error}" for error in errors[:100])]
