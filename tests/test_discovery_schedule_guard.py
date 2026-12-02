@@ -68,7 +68,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 "Checked: **2026-11-29T07:40:27+00:00**\\nStatus: **FAIL**", encoding="utf-8"
             )
             self.assertFalse(guard.epg_publication_matches_inputs(root, date(2026, 11, 29)))
-    def test_workflow_run_listing_is_limited_to_the_bangladesh_date_window(self):
+    def test_workflow_run_listing_uses_exact_bangladesh_date_utc_window(self):
         client = guard.GitHubActions("owner/repo", "token")
         calls = []
 
@@ -79,25 +79,46 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         client.request = fake_request
         client.workflow_runs("new-channel-discovery.yml", self.today)
         self.assertEqual(len(calls), 1)
-        self.assertIn("created=2026-11-06..2026-11-07", calls[0][1])
+        self.assertIn(
+            "created=2026-11-06T18%3A00%3A00Z..2026-11-07T17%3A59%3A59Z",
+            calls[0][1],
+        )
 
-    def test_workflow_run_listing_is_cached_and_hard_capped_at_two_pages(self):
+    def test_workflow_run_listing_is_cached_and_paginates_all_same_day_runs(self):
+        client = guard.GitHubActions("owner/repo", "token")
+        calls = []
+
+        def fake_request(method, path, payload=None):
+            calls.append(path)
+            page = int(path.split("page=")[1].split("&")[0])
+            count = min(100, 350 - (page - 1) * 100)
+            return {
+                "total_count": 350,
+                "workflow_runs": [{"id": (page - 1) * 100 + i} for i in range(count)],
+            }
+
+        client.request = fake_request
+        first = client.workflow_runs("new-channel-discovery.yml", self.today)
+        second = client.workflow_runs("new-channel-discovery.yml", self.today)
+        self.assertEqual(len(first), 350)
+        self.assertEqual(first, second)
+        self.assertEqual(len(calls), 4)
+
+    def test_workflow_run_listing_fails_closed_above_one_thousand_runs(self):
         client = guard.GitHubActions("owner/repo", "token")
         calls = []
 
         def fake_request(method, path, payload=None):
             calls.append(path)
             return {
-                "total_count": 350,
+                "total_count": 1001,
                 "workflow_runs": [{"id": len(calls)} for _ in range(100)],
             }
 
         client.request = fake_request
-        first = client.workflow_runs("new-channel-discovery.yml", self.today)
-        second = client.workflow_runs("new-channel-discovery.yml", self.today)
-        self.assertEqual(len(first), 200)
-        self.assertEqual(first, second)
-        self.assertEqual(len(calls), 2)
+        with self.assertRaisesRegex(RuntimeError, "exceeding the 1,000-run safety limit"):
+            client.workflow_runs("new-channel-discovery.yml", self.today)
+        self.assertEqual(len(calls), 10)
 
     def test_installation_rate_limit_is_recognized(self):
         self.assertTrue(guard.is_rate_limit_error(RuntimeError(
