@@ -148,7 +148,7 @@ jobs:
           OFFICIAL_VALIDATOR_OUTCOME: ${{ steps.validate_international_playlist.outcome }}
           PROTECTED_GUARD_OUTCOME: ${{ steps.verify_international_protected.outcome }}
         run: python scripts/validate_discovery_run.py finalize International-Playlist.m3u reports/international-channel-discovery.md /tmp/International-Playlist.before.m3u international
-      - name: Commit permanent-group discovery changes
+      - name: Commit discovery changes
         if: always() && steps.validate_international_playlist.outcome != 'skipped'
         shell: bash
         run: |
