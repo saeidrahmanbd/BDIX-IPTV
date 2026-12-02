@@ -419,6 +419,11 @@ def _review_recovery_target(info: str, original_group: str,
                             country_ids: dict[str, set[str]]) -> str | None:
     """Classify a working Review stream, preserving discovery-queue origin."""
     original_key = (original_group or "").strip().casefold()
+    # Not Playing is a separate owner-controlled category in the permanent registry.
+    # A successful probe must not silently migrate those rows into Review.
+    if original_key == "not playing":
+        return "Not Playing"
+
     if original_key in {"new channels", "new backup", "new backups"}:
         queue_group = "New Backups" if original_key in {"new backup", "new backups"} else "New Channels"
         policy_attrs = dict(attrs(info))
@@ -449,18 +454,11 @@ def _review_recovery_target(info: str, original_group: str,
     primary_groups.update({"international movies", "international music"})
     if original_key in primary_groups:
         target = original_group.strip()
-        # Trusted group provenance is not a permanent policy exemption.
-        # Recovered rows must still satisfy today's country/genre rules.
-        # Adult and Fashion TV are protected legacy groups.
-        if original_key not in {"adult", "fashion tv"}:
-            policy_attrs = dict(a)
-            policy_attrs["group-title"] = "International"
-            policy_attrs["tvg-country"] = country
-            eligible_target, eligibility_reason, verified_country = international_policy.discovery.discovery_eligibility(
-                policy_attrs, name, allow_legacy_group=True
-            )
-            if not eligible_target or eligibility_reason or verified_country != country:
-                return None
+        # The stream checker has independently verified that this endpoint works.
+        # Its recorded original primary group is trusted owner-curated provenance.
+        # Do not reapply the stricter NEW-discovery eligibility filter here: that
+        # filter previously quarantined legacy groups such as Australia, Qatar,
+        # Religious and Documentary & Wildlife, emptying categories the owner curated.
         identity_keys = _row_identity_keys(info, country)
         if identity_keys & primary_keys:
             return "Backup"
