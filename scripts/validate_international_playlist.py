@@ -234,7 +234,10 @@ def main(argv=None):
         code = country_group_labels.get(group_key)
         if code is None:
             code = discovery.country_code(a)
-        if not args.metadata_only and (not args.baseline or is_new):
+        # Without a pre-discovery snapshot, legacy primary country groups are
+        # grandfathered. Strict policy still applies to the generic International
+        # bucket and manual discovery queues; with a baseline, validate every new row.
+        if not args.metadata_only and ((args.baseline and is_new) or group_key in {"international", "new channels", "new backup", "new backups"}):
             if group_key in country_group_labels or group_key == "pakistani":
                 # Existing dedicated country groups are owner-curated legacy content.
                 # The strict Movies/Music-only rule applies to new discovery queues and
