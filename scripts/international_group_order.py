@@ -4,6 +4,7 @@ This contract is intentionally independent of IPTV-Playlist.m3u.
 Existing groups and titles are immutable; newly approved groups are appended.
 """
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -131,3 +132,7 @@ def validate_order(registry, groups_seen):
     if groups_seen != expected_present:
         raise SystemExit("International playlist group sequence does not match its own registry.")
     return True
+
+
+if __name__ == "__main__":
+    raise SystemExit(main() or 0)
