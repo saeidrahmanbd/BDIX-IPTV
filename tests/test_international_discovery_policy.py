@@ -616,7 +616,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         names.append(discovery.primary_identity({"tvg-id": "E.mk"}, "E Movie"))
         self.assertIn("MK", discovery.qualified_country_groups({"MK": set(names)}))
 
-    def test_metadata_only_validator_allows_legacy_not_playing_until_reorganization(self):
+    def test_metadata_only_validator_allows_review_queue_until_reorganization(self):
         import json
         baseline = intl_validator.group_order_policy.load_order()
         registry = baseline + ["International Movies", "New Backups", "New Channels"]
@@ -630,7 +630,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 + "\n".join(intl_validator.expected_attribution())
                 + "\n#PLAYLIST-STUDIO-CATEGORIES:"
                 + json.dumps(registry)
-                + '\n#EXTINF:-1 tvg-name="Legacy row" group-title="Not Playing",Legacy row'
+                + '\n#EXTINF:-1 tvg-name="Legacy row" group-title="Review",Legacy row'
                 + "\nhttps://example.test/legacy.m3u8"
                 + '\n#EXTINF:-1 tvg-name="Old category row" group-title="International Movies",Old category row'
                 + "\nhttps://example.test/old-category.m3u8\n",
