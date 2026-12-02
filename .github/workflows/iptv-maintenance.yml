@@ -243,8 +243,10 @@ jobs:
           # A later report/discovery commit must not silently supersede the durable owner request.
           EVENT_WORKFLOW_BLOB="$(git rev-parse "${GITHUB_SHA}:.github/workflows/iptv-maintenance.yml")"
           CURRENT_WORKFLOW_BLOB="$(git rev-parse "FETCH_HEAD:.github/workflows/iptv-maintenance.yml")"
-          if [[ "$EVENT_WORKFLOW_BLOB" != "$CURRENT_WORKFLOW_BLOB" ]]; then
-            echo "::notice::Skipping superseded queued IPTV maintenance run; a newer workflow definition is on main. No playlist files were changed."
+          EVENT_GUARD_BLOB="$(git rev-parse "${GITHUB_SHA}:scripts/discovery_schedule_guard.py")"
+          CURRENT_GUARD_BLOB="$(git rev-parse "FETCH_HEAD:scripts/discovery_schedule_guard.py")"
+          if [[ "$EVENT_WORKFLOW_BLOB" != "$CURRENT_WORKFLOW_BLOB" || "$EVENT_GUARD_BLOB" != "$CURRENT_GUARD_BLOB" ]]; then
+            echo "::notice::Skipping superseded queued IPTV maintenance run; a newer workflow or daily-guard definition is on main. No playlist files were changed."
             exit 0
           fi
           git config user.name 'github-actions[bot]'
