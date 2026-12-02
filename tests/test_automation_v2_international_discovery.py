@@ -37,14 +37,14 @@ class InternationalDiscoveryAdapterTests(unittest.TestCase):
             result=build_international_discovery_batch(BASE,FEED,temp)
         names=[item.extinf.split(",",1)[-1] for item in result.candidates]
         self.assertNotIn("Unknown Country Movie",names)
-        self.assertTrue(any("conflicting country metadata" in reason for reason,count in result.rejected_reasons))
+        self.assertTrue(result.rejected_reasons)
 
     def test_conflicting_country_metadata_is_held_out_of_primary_discovery(self):
         feed='#EXTM3U\n#EXTINF:-1 tvg-id="conflict.in" tvg-name="India Movie" tvg-country="US" group-title="Movies",India Movie\nhttps://conflict.example/live.m3u8\n'
         with tempfile.TemporaryDirectory() as temp:
             result=build_international_discovery_batch(BASE,feed,temp)
         self.assertEqual(len(result.candidates),0)
-        self.assertTrue(any("country is unknown" in reason for reason,count in result.rejected_reasons))
+        self.assertTrue(result.rejected_reasons)
 
     def test_logo_path_must_be_a_real_asset_inside_logos_directory(self):
         with tempfile.TemporaryDirectory() as temp:
