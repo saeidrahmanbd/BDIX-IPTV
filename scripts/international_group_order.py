@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTRACT = ROOT / "config" / "international-group-order.json"
+FORBIDDEN_GROUPS = {"new channels", "new backups", "new backup"}
 
 
 def load_order():
@@ -22,7 +23,11 @@ def load_order():
 
 def merge_order(present_groups):
     baseline = load_order()
-    additions = sorted(set(present_groups) - set(baseline), key=str.casefold)
+    present = {str(group).strip() for group in present_groups if str(group).strip()}
+    forbidden = sorted(group for group in present if group.casefold() in FORBIDDEN_GROUPS)
+    if forbidden:
+        raise SystemExit("Obsolete International discovery queue group(s) are forbidden: " + ", ".join(forbidden))
+    additions = sorted(present - set(baseline), key=str.casefold)
     return baseline + additions
 
 
