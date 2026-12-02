@@ -397,12 +397,11 @@ def probe_mode(playlist, report, baseline, mode):
             verified_starts.add(e["start"])
         else:
             inconclusive_starts.add(e["start"])
-            if e["group"].casefold() in {"new backup", "new backups", "adult"}:
-            # Unverified alternates and Adult discovery candidates are held for review.
-
+            group_key = e["group"].casefold()
+            if mode == "international" or group_key in {"new backup", "new backups", "adult"}:
                 current = update_lines.get(e["start"], e["extinf"])
                 current = discovery.set_attr(current, "group-title", "Review")
-                hold_reason = "unverified-backup-stream" if e["group"].casefold() in {"new backup", "new backups"} else "unverified-special-primary"
+                hold_reason = "unverified-backup-stream" if group_key in {"backup", "backups", "new backup", "new backups"} else "unverified-primary-stream"
                 current = discovery.set_attr(current, "x-discovery-hold-reason", hold_reason)
                 update_lines[e["start"]] = current
                 if hold_reason == "unverified-backup-stream":
@@ -411,9 +410,9 @@ def probe_mode(playlist, report, baseline, mode):
                         f"- Moved unverified alternate stream {e['name']} from {e['group']} to Review — probe was inconclusive ({reason})."
                     )
                 else:
-                    counts["unverified Adult primary streams moved to Review"] += 1
+                    counts["unverified primary streams moved to Review"] += 1
                     details.append(
-                        f"- Moved unverified {e['group']} candidate {e['name']} to Review — probe was inconclusive ({reason})."
+                        f"- Moved unverified primary candidate {e['name']} from {e['group']} to Review — probe was inconclusive ({reason})."
                     )
             else:
                 counts["inconclusive streams retained for manual review"] += 1
@@ -640,9 +639,9 @@ def final_mode(playlist, report, baseline, mode):
             f"- New candidates missing an authentic local logo: {missing_logo} (warning only)",
             f"- New candidates with non-local logo references: {nonlocal_logo} (warning only)",
             f"- New candidates with country metadata requiring manual review: {country_warning} (warning only)",
-            f"- New candidates outside New Channels/New Backups or approved Review holds: {len(wrong_queue)}",
-            f"- Out-of-scope/prohibited Indian rows remaining in New Channels/New Backups: {len(queue_policy_issues)}",
-            f"- Discovery queue rows with non-local/broken logos: {len(queue_logo_issues)}",
+            f"- New entries published to permanent groups/Backup/Review: {len(new_entries)}",
+            f"- Out-of-scope/prohibited Indian rows: {len(queue_policy_issues)}",
+            f"- New entries with non-local/broken logos: {len(queue_logo_issues)}",
             f"- New Backup identity/duplicate-primary issues: {len(backup_identity_issues)}",
             "- Existing unrelated playlist defects and incomplete nonessential country metadata do not block discovery.",
             "- International new discovery accepts only dedicated Movies and Music channels from every country, including Bangladesh, India and Pakistan. Adult, Fashion TV and all other genres are excluded from new discovery; ineligible or ambiguous candidates stay in Review.",
@@ -666,63 +665,62 @@ def final_mode(playlist, report, baseline, mode):
     for e in entries:
         if e["group"] and e["group"] not in groups:
             groups.append(e["group"])
-    queue_names = {"new channels", "new backup", "new backups"}
-    candidates = new_entries
     errors = []
     protected_guard_outcome = os.environ.get("PROTECTED_GUARD_OUTCOME", "success").casefold()
     if protected_guard_outcome != "success":
         errors.append(f"protected stream guard result: {protected_guard_outcome}")
-    wrong_queue = [
-        e["name"] for e in candidates
-        if e["group"].casefold() not in queue_names
-        and not (
-            e["group"].casefold() == "review"
-            and e["attrs"].get("x-discovery-hold-reason") == "unverified-backup-stream"
-        )
-    ]
-    if wrong_queue:
-        errors.append(
-            "new International candidates must remain in New Channels/New Backups or an approved Review hold: "
-            + ", ".join(wrong_queue[:20])
-        )
 
+    review_holds = {"unverified-primary-stream", "unverified-backup-stream"}
+    non_primary_groups = {"review", "not playing", "test", "backup", "backups", "adult",
+                          "new channels", "new backup", "new backups"}
     def identity(entry):
         return discovery.primary_identity(entry["attrs"], entry["name"])
 
-    queue_keys = {"new channels", "new backup", "new backups"}
-    # Review is a quarantine, not a confirmed primary identity. A verified new
-    # stream may replace an unverified Review-only entry; Review must not block it.
-    non_primary_groups = {"new backup", "new backups", "review", "not playing", "test", "backup", "backups", "adult"}
-    existing_channel_ids = {
-        identity(e) for e in entries
-        if e["group"].casefold() not in {"new channels", *non_primary_groups} and identity(e)
+    baseline_primary_ids = {
+        identity(entry) for entry in before_entries
+        if entry["group"].casefold() not in non_primary_groups and identity(entry)
     }
-    represented_for_backup = {
-        identity(e) for e in entries
-        if e["group"].casefold() not in {"new backup", "new backups", "review", "not playing", "test", "backup", "backups", "adult"} and identity(e)
+    all_primary_ids = {
+        identity(entry) for entry in entries
+        if entry["group"].casefold() not in non_primary_groups and identity(entry)
     }
-    new_channel_ids = [
-        identity(e) for e in entries
-        if e["group"].casefold() == "new channels" and identity(e) and e in new_entries
+    new_primary = [
+        entry for entry in new_entries
+        if entry["group"].casefold() not in non_primary_groups
     ]
-    duplicate_new_channels = sorted(
-        key for key, count in Counter(new_channel_ids).items() if count > 1
-    )
-    if duplicate_new_channels:
-        errors.append(
-            "duplicate primary identities in New Channels must be moved to New Backups: "
-            + ", ".join(duplicate_new_channels[:20])
+    new_backup = [
+        entry for entry in new_entries
+        if entry["group"].casefold() == "backup"
+    ]
+    invalid_new_groups = [
+        entry["name"] for entry in new_entries
+        if entry["group"].casefold() in {"review", "backup", "backups", "adult", "test",
+                                         "not playing", "new channels", "new backup", "new backups"}
+        and not (
+            entry["group"].casefold() == "review"
+            and entry["attrs"].get("x-discovery-hold-reason") in review_holds
         )
-    for entry in new_entries:
-        group_key = entry["group"].casefold()
-        key = identity(entry)
-        if not key:
-            continue
-        if group_key == "new channels" and key in existing_channel_ids:
-            errors.append(f"New Channels identity is already represented elsewhere: {entry['name']}")
-        elif group_key in {"new backup", "new backups"} and key not in represented_for_backup:
-            errors.append(f"New Backups row has no already-represented channel identity: {entry['name']}")
+        and entry["group"].casefold() != "backup"
+    ]
+    if invalid_new_groups:
+        errors.append("new International entries must use permanent primary groups, Backup, or an approved Review hold: "
+                      + ", ".join(invalid_new_groups[:20]))
 
+    primary_counts = Counter(identity(entry) for entry in new_primary if identity(entry))
+    duplicate_primary = sorted(key for key, count in primary_counts.items() if count > 1)
+    if duplicate_primary:
+        errors.append("duplicate new primary identities must be represented once, with alternates in Backup: "
+                      + ", ".join(duplicate_primary[:20]))
+    for entry in new_primary:
+        key = identity(entry)
+        if key and key in baseline_primary_ids:
+            errors.append(f"new primary identity is already represented; alternate belongs in Backup: {entry['name']}")
+    for entry in new_backup:
+        key = identity(entry)
+        if not key or key not in all_primary_ids:
+            errors.append(f"Backup row has no matching permanent primary identity: {entry['name']}")
+
+    url_counts = Counter(stream_url_key(e["url"]) for e in entries)
     url_counts = Counter(stream_url_key(e["url"]) for e in entries)
     duplicate_count = sum(max(0, count - max(1, baseline_url_counts[url])) for url, count in url_counts.items())
     validator_outcome = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME", "success").casefold()
