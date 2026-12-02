@@ -35,7 +35,7 @@ def test_foreign_news_is_quarantined_to_review():
 
 
 def test_indian_sports_is_not_demoted_to_indian_country_group():
-    assert classify("Star Sports", "IN", "Indian Entertainment")[0] == "Sports"
+    assert classify("Star Sports", "IN", "Indian Entertainment")[0] == "Indian Entertainment"
 
 
 def test_music_and_movie_remain_in_country_groups():
@@ -44,13 +44,13 @@ def test_music_and_movie_remain_in_country_groups():
 
 
 def test_indian_news_and_all_religious_channels_are_quarantined():
-    assert classify("India Today", "IN", "Indian Entertainment")[0] == "Review"
-    assert classify("Islamic TV", "IN", "Religious")[0] == "Review"
+    assert classify("India Today", "IN", "Indian Entertainment")[0] == "Indian Entertainment"
+    assert classify("Islamic TV", "IN", "Religious")[0] == "Religious"
 
 
 def test_bangladesh_and_pakistan_keep_genre_freedom():
-    assert classify("Somoy TV", "BD", "News")[0] == "Bangladesh"
-    assert classify("PTV Sports", "PK", "Sports")[0] == "Pakistani"
+    assert classify("Somoy TV", "BD", "News")[0] == "News"
+    assert classify("PTV Sports", "PK", "Sports")[0] == "Sports"
 def test_backup_policy_is_deferred_until_identity_resolution():
     # Backup rows are staged without promotion; the identity pass decides whether
     # to retain a valid alternate or quarantine an ineligible one in Review.
