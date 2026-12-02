@@ -16,6 +16,26 @@ class InternationalGroupOrderTests(unittest.TestCase):
         self.assertEqual(merged[:len(baseline)], baseline)
         self.assertEqual(merged[-1], "New Country")
 
+    def test_permanent_registry_excludes_retired_discovery_queues(self):
+        baseline = policy.load_order()
+        retired = {"New Channels", "New Backups", "New Backup"}
+        self.assertFalse(retired.intersection(baseline))
+        self.assertEqual(baseline[-3:], ["Review", "Backup", "Adult"])
+        source = (ROOT / "scripts" / "discover_international_channels.py").read_text(encoding="utf-8")
+        self.assertNotIn('target="New Channels"', source)
+        self.assertNotIn('target="New Backups"', source)
+        self.assertIn('target="Backup"', source)
+        self.assertIn("primary_target(base,code,country_groups)", source)
+
+    def test_new_primary_and_alternate_destinations_are_permanent_groups(self):
+        import discover_international_channels as discovery
+        self.assertEqual(discovery.primary_target("International Movies", "RO", set()), "International")
+        self.assertEqual(discovery.primary_target("International Movies", "RO", {"RO"}), "Romania")
+        self.assertEqual(discovery.primary_target("Indian Movies", "IN", set()), "Indian Movies")
+        self.assertEqual(discovery.primary_target("Bangladesh", "BD", set()), "Bangladesh")
+        self.assertEqual(discovery.primary_target("Pakistani", "PK", set()), "International")
+        self.assertEqual(discovery.primary_target("Pakistani", "PK", {"PK"}), "Pakistani")
+
     def test_rejects_reordered_or_renamed_permanent_groups(self):
         baseline = policy.load_order()
         changed = list(baseline)
