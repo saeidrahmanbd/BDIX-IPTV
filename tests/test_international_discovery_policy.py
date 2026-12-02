@@ -65,7 +65,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertNotIn(discovery.norm("Star Gold"), index)
         self.assertNotIn(discovery.norm("Star Movies Select"), index)
         self.assertIn(discovery.norm("New Candidate"), index)
-        self.assertIn(discovery.norm("Queued Alternate"), index)
+        self.assertNotIn(discovery.norm("Queued Alternate"), index)
         self.assertNotIn(discovery.norm("Ignored Test"), index)
 
     def test_safe_url_rejects_proxy_and_worker_routes(self):
