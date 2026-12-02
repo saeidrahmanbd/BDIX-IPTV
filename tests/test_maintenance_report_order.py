@@ -355,6 +355,15 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         )
 
 
+    def test_maintenance_retries_concurrent_main_pushes_safely(self):
+        workflow = WORKFLOW.read_text(encoding="utf-8")
+        run = workflow[workflow.index("- name: Run maintenance"):workflow.index("- name: Publish fresh dashboard diagnostics")]
+        self.assertIn("for attempt in 1 2 3 4 5; do", run)
+        self.assertIn("git fetch origin main", run)
+        self.assertIn("git reset --hard origin/main", run)
+        self.assertIn("sleep 5", run)
+
+
     def test_maintenance_does_not_move_existing_credential_rows(self):
         workflow = WORKFLOW.read_text(encoding="utf-8")
         mutation_block = workflow.split("run_mutations() {", 1)[1].split("\n          }", 1)[0]
