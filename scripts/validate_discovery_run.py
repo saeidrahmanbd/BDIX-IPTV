@@ -81,11 +81,18 @@ def baseline_entries_preserved(before_entries, current_entries):
 
 
 def international_group_layout_issues(entries):
-    """Require contiguous permanent groups and A-Z ordering within each group."""
+    """Require contiguous groups and the same natural A-Z order used by publication."""
     issues = []
     closed_groups = set()
     last_group = ""
     previous_by_group = {}
+
+    def natural_name(value):
+        return tuple(
+            int(part) if part.isdigit() else part.casefold()
+            for part in re.split(r"(\\d+)", value or "")
+        )
+
     for entry in entries:
         group = (entry.get("group") or "").strip()
         if not group:
@@ -96,13 +103,16 @@ def international_group_layout_issues(entries):
             if last_group:
                 closed_groups.add(last_group)
             last_group = group
-        sort_key = (entry.get("name", "").casefold(), stream_url_key(entry.get("url", "")))
+        # Match stable_group_order exactly: natural channel-name ordering,
+        # then the case-insensitive literal URL as a deterministic tie-breaker.
+        sort_key = (
+            natural_name(entry.get("name", "")),
+            str(entry.get("url", "")).casefold(),
+        )
         previous = previous_by_group.get(group)
         if previous is not None and sort_key < previous:
             issues.append(f"International group is not sorted A-Z: {group}")
-            previous_by_group[group] = sort_key
-        else:
-            previous_by_group[group] = sort_key
+        previous_by_group[group] = sort_key
     return issues
 
 
