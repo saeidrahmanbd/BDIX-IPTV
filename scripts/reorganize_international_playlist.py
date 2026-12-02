@@ -420,6 +420,35 @@ def register_primary_id(seen_primary_ids, row):
     seen_primary_ids.setdefault(channel_id, row)
     return True
 
+def build_primary_identity_indexes(primary):
+    """Index only non-Review primaries; omit tvg-ids reused by different identities."""
+    by_name = {}
+    id_candidates = defaultdict(list)
+    for row in primary:
+        if row.get("group") == "Review":
+            continue
+        identity = (row.get("country"), row.get("key"))
+        by_name.setdefault(identity, row)
+        channel_id = (row.get("a", {}).get("tvg-id") or row.get("a", {}).get("channel-id") or "").strip().casefold()
+        if channel_id:
+            id_candidates[channel_id].append(row)
+    by_id = {}
+    for channel_id, candidates in id_candidates.items():
+        identities = {(row.get("country"), row.get("key")) for row in candidates}
+        if len(identities) == 1:
+            by_id[channel_id] = candidates[0]
+    return by_name, by_id
+
+
+def retain_matching_backup_alternate(row, primary):
+    """Keep a real alternate in Backup and inherit the matched primary's local metadata."""
+    row["group"] = "Backup"
+    row["content_kind"] = primary.get("content_kind") or primary.get("kind") or row.get("kind")
+    if not row.get("keep_logo"):
+        row["keep_logo"] = primary.get("keep_logo") or ""
+    return row
+
+
 def natural_key(value):
     value = unicodedata.normalize("NFKD", str(value or "")).casefold()
     return tuple((1, int(item)) if item.isdigit() else (0, item) for item in re.split(r"(\d+)", value))
@@ -491,17 +520,9 @@ def main():
     # A Backup is an alternate only when the same channel identity has a primary.
     # Promote eligible orphans before calculating the country counts. Review,
     # Not Playing and Review remain protected holding groups.
-    identity_primary = {}
-    primary_ids = {}
-    for row in primary:
-        # Review is quarantine, never evidence of an established primary identity.
-        if row["group"] == "Review":
-            continue
-        ident = (row["country"], row["key"])
-        identity_primary.setdefault(ident, row)
-        channel_id = (row["a"].get("tvg-id") or row["a"].get("channel-id") or "").strip().casefold()
-        if channel_id:
-            primary_ids.setdefault((row["country"], channel_id), row)
+    # Review rows are never primary identities. A reused tvg-id shared by
+    # different channel identities is ambiguous and cannot authorize Backup.
+    identity_primary, primary_ids = build_primary_identity_indexes(primary)
 
     original_backup_rows_count = len(backup_rows)
     remaining_backup_rows = []
@@ -510,11 +531,12 @@ def main():
     orphan_backup_candidates = 0
     unresolved_orphans_retained = 0
     ineligible_backup_rows_reviewed = 0
+    preexisting_review_rows_preserved = 0
     adult_orphans_restored = 0
     for row in backup_rows:
         original_group = str(row["original_group"] or "").strip().casefold()
         if row["group"] == "Review":
-            ineligible_backup_rows_reviewed += 1
+            preexisting_review_rows_preserved += 1
             primary.append(row)
             continue
         if row.get("was_review"):
@@ -525,7 +547,10 @@ def main():
             continue
         ident = (row["country"], row["key"])
         channel_id = (row["a"].get("tvg-id") or row["a"].get("channel-id") or "").strip().casefold()
-        match = identity_primary.get(ident) or (primary_ids.get((row["country"], channel_id)) if channel_id else None)
+        id_match = primary_ids.get(channel_id) if channel_id else None
+        if id_match and id_match.get("country") != row["country"]:
+            id_match = None
+        match = identity_primary.get(ident) or id_match
         if is_adult_channel(row["a"], row["name"], row["original_group"]):
             # Explicitly Adult-coded Backup rows belong in Adult even when a
             # matching Adult primary exists; keep both stream URLs but normalize
@@ -544,29 +569,10 @@ def main():
             adult_orphans_restored += 1
             continue
         if match:
-            # Matching alternates stay in Backup only when they still satisfy
-            # the current country/content policy and have authentic local artwork.
-            if original_group in {"new backup", "new backups"} and not row.get("keep_logo"):
-                row["group"] = "Review"
-                row["was_backup"] = False
-                primary.append(row)
-                ineligible_backup_rows_reviewed += 1
-                continue
-            policy_attrs = dict(row["a"])
-            inferred_kind = row.get("kind") or infer_kind(row["name"], row["original_group"], row["a"])
-            if row["country"] not in {"BD", "IN", "PK"} and inferred_kind in {"movie", "music"}:
-                policy_attrs["tvg-content"] = "Movies" if inferred_kind == "movie" else "Music"
-            policy_attrs["group-title"] = "International"
-            eligible_target, _, _ = discovery.discovery_eligibility(
-                policy_attrs, row["name"], allow_legacy_group=True
-            )
-            if eligible_target is None:
-                row["group"] = "Review"
-                row["was_backup"] = False
-                primary.append(row)
-                ineligible_backup_rows_reviewed += 1
-                continue
-            row["content_kind"] = match.get("content_kind") or match.get("kind")
+            # Once an identity has an eligible, non-Review primary, every verified
+            # alternate belongs in Backup. Do not re-run new-discovery genre policy
+            # against the alternate stream; inherit the primary's local logo/content.
+            retain_matching_backup_alternate(row, match)
             matched_backup_alternates += 1
             remaining_backup_rows.append(row)
             continue
@@ -754,17 +760,18 @@ def main():
         f"- Invalid/external logo references removed: {invalid_logos}",
         f"- Exact duplicate URLs omitted: {removed['exact duplicate URL']}",
         f"- Additional same-channel streams moved to Backup: {removed['duplicate channel stream moved to Backup']}",
-        f"- Original Backup/Backups and legacy New Backups rows examined: {original_backup_rows_count}",
+        f"- Backup, Review and protected holding rows examined: {original_backup_rows_count}",
+        f"- Pre-existing Review rows preserved: **{preexisting_review_rows_preserved}**",
         f"- Matching alternate streams retained in Backup: {matched_backup_alternates}",
         f"- True orphan Backup rows evaluated: {orphan_backup_candidates}",
         f"- Eligible orphan Backup rows promoted to primary: {promoted_orphans}",
         f"- Clearly identified Adult orphans restored to Adult: {adult_orphans_restored}",
         f"- Ineligible/unclassified orphan Backup rows retained: {unresolved_orphans_retained}",
-        f"- Policy-ineligible matching Backup alternates moved to Review: **{ineligible_backup_rows_reviewed}**",
+        f"- Unverified orphan Backup rows quarantined in Review: **{ineligible_backup_rows_reviewed}**",
         "- Bangladesh and Pakistan use fixed country groups and accept all genres; India uses fixed Indian groups, excludes News/Religious/Education/Knowledge/Business/Finance/Farming, and permits Kids/Sports.",
         "- All other countries are Movies/Music only. A dedicated non-fixed country group requires at least five unique primary identities; Backup and Review never count.",
         "- Legacy Fashion TV and Adult entries remain protected; new Fashion TV discoveries are not eligible. Ineligible, ambiguous and unknown-country rows are quarantined in Review.",
-        "- Only policy-eligible orphan Backup rows are promoted; eligible matching working alternates remain in Backup, while ineligible alternates move to Review.",
+        "- Matching alternates remain in Backup only when their identity matches a non-Review primary; true orphan Backup candidates must pass the current country/genre policy before promotion.",
         "- Adult rows are preserved in Adult; clearly identified Adult orphans are restored to Adult rather than filtered by foreign genre rules.",
         "- No discovery queues are used: first-time candidates enter permanent groups directly and alternates enter Backup.",
         "- Retained stream URLs are preserved; playback/availability was not tested.", "",
@@ -785,6 +792,7 @@ def main():
                       "promoted_orphans": promoted_orphans,
                       "unresolved_orphans_retained": unresolved_orphans_retained,
                       "ineligible_backup_rows_reviewed": ineligible_backup_rows_reviewed,
+                      "preexisting_review_rows_preserved": preexisting_review_rows_preserved,
                       "groups": dict(group_counts)}, ensure_ascii=False))
 
 if __name__ == "__main__":
