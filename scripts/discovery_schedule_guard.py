@@ -445,9 +445,13 @@ def should_current_run_execute(
             ),
             key=lambda run: (parse_github_timestamp(run["created_at"]), int(run["id"])),
         )
-        return not any(run_blocks_retry(run, client, workflow_file) for run in prior_scheduled)
+        return not any(owner_check(run, client, workflow_file) for run in prior_scheduled)
 
-    owner_check = watchdog_run_blocks_retry if workflow_file == "epg-refresh.yml" else run_blocks_retry
+    owner_check = (
+        watchdog_run_blocks_retry
+        if workflow_file in {"epg-refresh.yml", "international-stream-health.yml", "iptv-maintenance.yml"}
+        else run_blocks_retry
+    )
     # EPG has a fixed 06:10 Asia/Dhaka daily refresh, after playlist maintenance.
     # Same-day runs are deduplicated by their input revision.
     if workflow_file == "epg-refresh.yml":
