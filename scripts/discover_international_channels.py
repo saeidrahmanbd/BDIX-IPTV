@@ -48,7 +48,7 @@ MOVIE_NAME_RE=re.compile(r"\b(?:movies?|cinema|films?|bollywood|aflam|moviespher
 MUSIC_NAME_RE=re.compile(r"\b(?:music|musix|musica|musique|tunes|xite|v2beat|trace\s*(?:urban|latina)|kronehit|cmc\s*tv|eu\s*music|ua\s*music|arabica\s*tv|epic\s*music|totalmusic|vevo|qello\s*concerts|mtv\s*(?:music|hits|80s|90s|live|classic|dance)|vh1\b|now\s*(?:70s|80s|rock)|4music|music\s*box|8xm|9xm|9x\s*(?:jalwa|jhakaas|tashan)|jalwa\s*tv|joo\s*music|joomusic|1mus|teleritmo|power\s*t(?:u|ü)rk|stingray\s*(?:classic|djazz|remember|today|hits)|zoom\s*music|star\s*music)\b",re.I)
 MOVIE_CATEGORY_PARTS={"movie","movies","cinema","film","films","bollywood","aflam","moviesphere","internationalmovies"}
 MUSIC_CATEGORY_PARTS={"music","musics","internationalmusic"}
-INTERNAL_QUEUE_GROUPS={"backup","backups","notplaying","review","test"}
+INTERNAL_QUEUE_GROUPS={"backup","backups","newchannels","newbackup","newbackups","notplaying","review","test"}
 
 def attrs(line): return dict(ATTR_RE.findall(line))
 def name_of(block): return (attrs(block[0]).get("tvg-name") or block[0].rsplit(",",1)[-1]).strip()
