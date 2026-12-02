@@ -364,27 +364,37 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             runs, 31, self.today, event="workflow_dispatch"
         ))
 
-    def test_queued_run_does_not_reserve_daily_discovery_slot(self):
-        runs = [
-            {
-                "id": 30,
-                "event": "push",
-                "status": "queued",
-                "conclusion": None,
-                "created_at": "2026-11-07T01:00:00Z",
-            },
-            {
-                "id": 31,
-                "event": "workflow_dispatch",
-                "status": "in_progress",
-                "conclusion": None,
-                "created_at": "2026-11-07T01:20:00Z",
-            },
-        ]
-        self.assertFalse(guard.run_blocks_retry(runs[0]))
-        self.assertTrue(guard.run_blocks_retry(runs[1]))
-        self.assertTrue(guard.should_current_run_execute(runs, 31, self.today, event="workflow_dispatch"))
-        self.assertIsNone(guard.first_run_id([runs[0]]))
+    def test_queued_workflow_run_callback_does_not_reserve_daily_discovery_slot(self):
+        queued_callback = {
+            "id": 30,
+            "event": "workflow_run",
+            "status": "pending",
+            "conclusion": None,
+            "created_at": "2026-11-07T01:00:00Z",
+        }
+        self.assertFalse(guard.run_blocks_retry(queued_callback))
+        self.assertIsNone(guard.first_run_id([queued_callback]))
+
+    def test_pending_manual_dispatch_reserves_daily_slot_and_prevents_duplicate(self):
+        pending_dispatch = {
+            "id": 32,
+            "event": "workflow_dispatch",
+            "status": "pending",
+            "conclusion": None,
+            "created_at": "2026-11-07T01:00:00Z",
+        }
+        current = {
+            "id": 33,
+            "event": "workflow_dispatch",
+            "status": "in_progress",
+            "conclusion": None,
+            "created_at": "2026-11-07T01:10:00Z",
+        }
+        self.assertTrue(guard.is_active_production_run(pending_dispatch))
+        self.assertTrue(guard.run_blocks_retry(pending_dispatch))
+        self.assertFalse(guard.should_current_run_execute(
+            [pending_dispatch, current], 33, self.today, event="workflow_dispatch"
+        ))
 
     def test_no_run_for_date_fails_closed(self):
         self.assertIsNone(guard.first_run_id([]))
