@@ -78,7 +78,10 @@ Daily automation must:
 - Re-test `Review` entries. When a row is confirmed working and still satisfies the country/genre policy, migrate it to its correct primary group; if the channel identity already has a primary stream, place the working alternate in `Backup`. Keep policy-ineligible or ambiguous rows in `Review` for manual review; never auto-promote them. `Review` also holds temporarily unavailable streams pending rechecks.
 - Create a dedicated country group only when there are at least five unique primary channel identities for that country. Backup/alternate streams and Review rows do not count. Bangladesh and India retain their established fixed groups; Pakistan and all other country-specific groups follow the five-identity threshold.
 - For new International discovery, accept only clearly dedicated Movies and Music channels from any verified country. Apply the same positive Movies/Music genre gate to Bangladesh, India, Pakistan and every other country; there are no country-based genre exemptions. Reject channels that are not clearly dedicated to Movies or Music, including News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, Adult, general entertainment, TV-series and ambiguous or unverified genre candidates. Do not discover or copy new Adult or Fashion TV channels. Existing legacy/protected rows remain subject to the preservation rules and the permanent International group-order contract; they are not discovery exceptions.
-- Discovery must not broadly reclassify, reorder or delete unrelated existing entries. Commit only validated, targeted queue additions and their fresh report.
+- Add each newly discovered, verified first-time channel directly to its permanent country/category group. Bangladesh candidates go to Bangladesh; India Movies/Music candidates go to Indian Movies/Indian Music; Pakistan and other countries use their dedicated country group only after the five-primary-identity threshold, otherwise International.
+- Add a newly discovered alternate stream directly to `Backup` only when its channel identity is already represented by a primary. Preserve backup identity checks; an unrepresented eligible orphan must be classified as a primary before it can count toward a country threshold.
+- Do not create or publish `New Channels`, `New Backups` or `New Backup` groups in International-Playlist.m3u. Unknown/ineligible candidates remain in `Review`; missing authentic artwork is never invented.
+- Discovery must not broadly reclassify, reorder or delete unrelated existing entries. Preserve existing stream URLs and metadata except for targeted, validated policy migrations; publish only after the independent International group-order and protected-stream gates pass.
 
 A stream URL must not be deleted because of a single failure, an inconclusive probe, or a runner-wide connectivity incident. The batch safety gate must stop publication when the probe results indicate a global network/reachability anomaly.
 
@@ -125,3 +128,13 @@ This latest owner instruction supersedes older discovery-policy descriptions abo
 - **IPTV-Playlist.m3u:** eligible countries are Bangladesh, India and Pakistan. Bangladesh live TV channels of any genre are eligible. Indian and Pakistani candidates must be dedicated Music, Movies or Entertainment channels. Reject Indian/Pakistani News, Sports, Kids, Religious, Education/Knowledge, Business/Finance, Farming/Agriculture, Documentary/Wildlife, lifestyle and all other genres. Country and genre must be positively supported by evidence; conflicting or unknown candidates stay out of automatic queues.
 - **International-Playlist.m3u:** only dedicated Movies and Music channels from any verified country are eligible, including Bangladesh, India and Pakistan. Reject Entertainment, News, Sports, Kids, Religious, Education/Knowledge, Business/Finance, Farming/Agriculture, Documentary/Wildlife, Fashion TV, Adult and every other non-Movie/non-Music genre. No country-specific genre exceptions.
 - First-time channel identities are staged only in New Channels; verified alternate streams are staged only in New Backups. Do not auto-promote either queue. Preserve each playlist's independent permanent group order and all pre-existing rows.
+
+
+## Owner clarification — International discovery destination policy (2026-12-02)
+
+This clarification applies **only** to `International-Playlist.m3u` and supersedes the 2026-12-01 generic statement that both playlists stage discovery in queues.
+
+- **International-Playlist.m3u:** no `New Channels`, `New Backups` or `New Backup` groups. New eligible primary channels are placed directly into their permanent country/category group; eligible alternate streams for an already represented identity go directly into `Backup`. Unverified or ineligible rows remain in `Review`.
+- **IPTV-Playlist.m3u:** unchanged. Keep `New Channels` and `New Backups` as manual-review queues. Never apply the International direct-placement rule to the Master Playlist.
+
+These policies must remain separate in discovery writers, maintenance, health/recovery, validators, Xtream-facing views, tests and documentation.
