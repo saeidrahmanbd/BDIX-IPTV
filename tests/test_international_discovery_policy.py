@@ -56,7 +56,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 self.assertTrue(reason)
                 self.assertEqual(verified, country)
 
-    def test_existing_primary_index_excludes_review_and_backup_but_counts_primary_queue(self):
+    def test_existing_primary_index_excludes_review_backup_and_discovery_queues(self):
         blocks = [
             ['#EXTINF:-1 tvg-name="Star Gold" group-title="Review",Star Gold', "https://example.org/star-gold-review.m3u8"],
             ['#EXTINF:-1 tvg-name="Star Movies Select" group-title="Backup",Star Movies Select', "https://example.org/star-movies-select-backup.m3u8"],
