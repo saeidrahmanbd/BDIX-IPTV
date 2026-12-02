@@ -20,8 +20,7 @@ TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sp
 BACKUP_GROUPS = {"backup", "backups", "new backup", "new backups"}  # legacy queue aliases are migrated into Backup
 # Permanent owner-curated categories are protected from the stricter new-discovery policy.
 CURATED_PRIMARY_GROUPS = set(group_order_policy.load_order()) - {"International", "Review", "Backup"}
-# Review queues the maintenance pipeline must never delete from: policy may re-classify or
-# tag these entries but their streams are preserved unless a removal is explicitly authorized.
+# Review and Backup rows are protected from unapproved removal; legacy discovery queues are migrated.
 PROTECTED_GROUPS = {"backup", "backups", "not playing", "review"}
 INDIAN_GROUPS = {"Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment"}
 ATTR_RE = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
@@ -245,7 +244,7 @@ def is_adult_channel(a, name, group):
 
 
 def classify(a, name, group, country, promote_backup=False):
-    """Apply regional policy; keep discovery queues manual and optionally reclassify true orphan backups."""
+    """Apply regional policy; migrate legacy discovery queues into permanent groups and Backup."""
     group = str(group or "").strip()
     group_key = group.casefold()
     # Normalize accidental ISO-3166 alpha-2 group titles (for example "DO")
@@ -491,7 +490,7 @@ def main():
 
     # A Backup is an alternate only when the same channel identity has a primary.
     # Promote eligible orphans before calculating the country counts. Review,
-    # Not Playing and New Backups remain protected/manual queues.
+    # Not Playing and Review remain protected holding groups.
     identity_primary = {}
     primary_ids = {}
     for row in primary:
@@ -645,7 +644,7 @@ def main():
         ident = (row["country"], row["key"])
         if group == "Adult":
             target = "Adult"
-        elif not as_backup and group not in {"New Backup", "New Backups"}:
+        elif not as_backup:
             if ident in seen_channels:
                 target = "Backup"
                 removed["duplicate channel stream moved to Backup"] += 1
@@ -738,7 +737,7 @@ def main():
         f"- Invalid/external logo references removed: {invalid_logos}",
         f"- Exact duplicate URLs omitted: {removed['exact duplicate URL']}",
         f"- Additional same-channel streams moved to Backup: {removed['duplicate channel stream moved to Backup']}",
-        f"- Original Backup/Backups and protected queue rows examined: {original_backup_rows_count}",
+        f"- Original Backup/Backups and legacy New Backups rows examined: {original_backup_rows_count}",
         f"- Matching alternate streams retained in Backup: {matched_backup_alternates}",
         f"- True orphan Backup rows evaluated: {orphan_backup_candidates}",
         f"- Eligible orphan Backup rows promoted to primary: {promoted_orphans}",
