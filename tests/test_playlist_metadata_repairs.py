@@ -78,19 +78,19 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         self.assertIsNone(target)
         self.assertEqual(reason, "test/VOD/non-TV name")
 
-    def test_international_backup_groups_use_the_plural_review_queue_contract(self):
+    def test_international_playlist_has_no_discovery_queue_contract(self):
         rows = playlist_rows(ROOT / "International-Playlist.m3u")
-        # "New Backups" is the canonical plural review queue; only the
-        # obsolete standalone "Backups" group is forbidden.
-        legacy = [row for row in rows if row["attrs"].get("group-title", "").casefold() == "backups"]
-        self.assertEqual(legacy, [])
+        queue_rows = [
+            row for row in rows
+            if row["attrs"].get("group-title", "").casefold() in {"new channels", "new backup", "new backups"}
+        ]
+        self.assertEqual(queue_rows, [])
 
         organizer = (ROOT / "scripts/reorganize_international_playlist.py").read_text(encoding="utf-8")
-        self.assertIn('TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "New Channels", "New Backups", "Backup"]', organizer)
-        self.assertIn('return "Backup", infer_kind(name, group, a), None', organizer)
-        self.assertNotIn('target = "Backups"', organizer)
-        self.assertNotIn('emit(row, "Backups"', organizer)
-        self.assertIn('emit(row, "New Backups"', organizer)
+        self.assertNotIn('"New Channels"', organizer)
+        self.assertNotIn('"New Backups"', organizer)
+        self.assertIn('emit(row, "Backup"', organizer)
+        self.assertIn('emit(row, "Review"', organizer)
 
     def test_international_playlist_names_are_present_and_empty_logos_removed(self):
         rows = playlist_rows(ROOT / "International-Playlist.m3u")
