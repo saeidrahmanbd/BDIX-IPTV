@@ -829,7 +829,9 @@ def final_mode(playlist, report, baseline, mode):
     missing_logo = 0
     external_logo = 0
     policy_issues = []
-    for e in candidates:
+    for e in new_entries:
+        if mode == "international" and e["group"].casefold() in {"backup", "backups", "review"}:
+            continue
         logo = e["logo"]
         if not logo:
             # A missing authentic logo is reported, but never replaced with a
@@ -881,7 +883,7 @@ def final_mode(playlist, report, baseline, mode):
         f"- M3U entries parsed: {len(entries)}",
         f"- Malformed EXTINF/URL pairs: {len(malformed)}",
         f"- Duplicate stream URLs: {duplicate_count}",
-        f"- {'/'.join(required)} ordering: {'passed' if ordering_ok else 'failed'}",
+        f"- {'International permanent group' if mode == 'international' else '/'.join(required)} ordering: {'passed' if ordering_ok else 'failed'}",
         f"- Discovery entries missing a logo (left blank rather than using a placeholder): {missing_logo}",
         f"- Non-local discovery logo references: {external_logo}",
         f"- Geography/content policy issues: {len(policy_issues)}",
