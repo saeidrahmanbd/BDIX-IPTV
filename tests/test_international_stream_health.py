@@ -38,14 +38,14 @@ class InternationalStreamHealthTests(unittest.TestCase):
         baseline = health.international_policy.group_order_policy.load_order()
         preamble = [
             "#EXTM3U",
-            "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(baseline + ["New Backups", "New Channels"]),
+            "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(baseline),
         ]
         _, blocks = health.parse(row(name="Albania Movie", group="Albania"))
         output = health.render_playlist(preamble, blocks)
         registry_line = next(line for line in output.splitlines() if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:"))
         registry = json.loads(registry_line.split(":", 1)[1])
         self.assertEqual(registry[:len(baseline)], baseline)
-        self.assertEqual(registry[len(baseline):], ["Albania", "New Backups", "New Channels"])
+        self.assertEqual(registry[len(baseline):], ["Albania"])
         self.assertTrue(health.validate_rendered_playlist(output))
 
     def test_recovery_accounting_matches_successful_probe_playlist_and_report(self):
@@ -62,7 +62,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         report = health.build_report(events, history, "2026-11-08", "2026-11-08T00:00:00+00:00", 1)
         accounting = health.validate_recovery_accounting(source, updated, events, report)
         self.assertEqual(accounting["recovered"], 1)
-        self.assertIn("Restored from Review to primary/Backup/discovery queue: **1**", report)
+        self.assertIn("Restored from Review to primary/Backup: **1**", report)
         self.assertIn("**Recovered Movie** — restored to **International Movies**", report)
 
     def test_recovery_accounting_rejects_non_successful_probe(self):
@@ -89,7 +89,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         updated, history, events = apply(source, "ok", history, "2026-11-08", status=200, reason="Media bytes received")
         report = health.build_report(events, history, "2026-11-08", "2026-11-08T00:00:00+00:00", 1)
         with self.assertRaisesRegex(ValueError, "Published recovery total"):
-            health.validate_recovery_accounting(source, updated, events, report.replace("Restored from Review to primary/Backup/discovery queue: **1**", "Restored from Review to primary/Backup/discovery queue: **0**"))
+            health.validate_recovery_accounting(source, updated, events, report.replace("Restored from Review to primary/Backup/discovery queue: **1**", "Restored from Review to primary/Backup: **0**"))
         wrong_destination = updated.replace('group-title="International Movies"', 'group-title="Review"')
         with self.assertRaisesRegex(ValueError, "destination"):
             health.validate_recovery_accounting(source, wrong_destination, events, report)
