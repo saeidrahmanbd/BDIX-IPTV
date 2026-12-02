@@ -3,6 +3,8 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 
 # Direct-to-permanent-group International discovery; strict worldwide Movies/Music-only policy.
 
+# [manual-international-discovery] Execute a real post-repair publication verification on 2026-12-02.
+
 # Post-merge verification rerun: 2026-11-23 validator wording compatibility fix; 2026-12-02 append-only restoration verification.
 
 # Fresh paired discovery recovery run: 2026-11-20 (no policy change).
