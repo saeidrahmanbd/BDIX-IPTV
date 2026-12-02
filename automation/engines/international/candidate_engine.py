@@ -128,7 +128,7 @@ def _channel_keys(extinf: str) -> set[str]:
         if value.strip()
     }
     name = (attrs.get("tvg-name") or extinf.rsplit(",", 1)[-1]).strip().casefold()
-    name = re.sub(r"\\b(?:backup|uhd|fhd|hd|sd|4k|1080p|720p|576p|480p)\\b", " ", name)
+    name = re.sub(r"\b(?:backup|uhd|fhd|hd|sd|4k|1080p|720p|576p|480p)\b", " ", name)
     name_key = re.sub(r"[^a-z0-9]+", "", name)
     if name_key:
         keys.add("name:" + name_key)
@@ -201,7 +201,7 @@ def append_discovery_candidates(playlist_text: str,
     """Insert primaries into permanent groups and verified alternates into Backup."""
     if not discoveries:
         return playlist_text
-    newline = "\\r\\n" if "\\r\\n" in playlist_text else "\\n"
+    newline = "\r\n" if "\r\n" in playlist_text else "\n"
     lines = playlist_text.splitlines(keepends=True)
     rows = parse_rows(playlist_text)
     seen_urls = {row.url for row in rows}
@@ -229,7 +229,7 @@ def append_discovery_candidates(playlist_text: str,
         extinf = item.extinf.strip()
         if not url.startswith(("http://", "https://")):
             raise ValueError("discovery URL must be HTTP(S)")
-        if not extinf.startswith("#EXTINF:") or "\\n" in extinf or "\\r" in extinf or "\\n" in url or "\\r" in url:
+        if not extinf.startswith("#EXTINF:") or "\n" in extinf or "\r" in extinf or "\n" in url or "\r" in url:
             raise ValueError("discovery record must be a valid single-line M3U pair")
         group = dict(ATTR_RE.findall(extinf)).get("group-title", "").strip()
         if group.casefold() in forbidden or not group or group.casefold() in {"review", "adult"}:
@@ -266,7 +266,7 @@ def append_discovery_candidates(playlist_text: str,
         extinf_indexes = [
             i for i, line in enumerate(lines)
             if line.lstrip().startswith("#EXTINF:")
-            and dict(ATTR_RE.findall(line.rstrip("\\r\\n"))).get("group-title", "").strip() == group
+            and dict(ATTR_RE.findall(line.rstrip("\r\n"))).get("group-title", "").strip() == group
         ]
         if extinf_indexes:
             last = extinf_indexes[-1]
@@ -279,11 +279,11 @@ def append_discovery_candidates(playlist_text: str,
             insert_at = next(
                 (i for i, line in enumerate(lines)
                  if line.lstrip().startswith("#EXTINF:")
-                 and rank.get(dict(ATTR_RE.findall(line.rstrip("\\r\\n"))).get("group-title", "").strip(), len(rank)) > target_rank),
+                 and rank.get(dict(ATTR_RE.findall(line.rstrip("\r\n"))).get("group-title", "").strip(), len(rank)) > target_rank),
                 len(lines),
             )
         block = [value for extinf, url in group_items for value in (extinf + newline, url + newline)]
-        if insert_at == len(lines) and lines and not lines[-1].endswith(("\\n", "\\r")):
+        if insert_at == len(lines) and lines and not lines[-1].endswith(("\n", "\r")):
             lines[-1] += newline
         lines[insert_at:insert_at] = block
 
