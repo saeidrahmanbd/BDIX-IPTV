@@ -51,11 +51,21 @@ class ReliabilityFoundationTests(unittest.TestCase):
         self.assertEqual(production, canonical)
         self.assertEqual(preview, canonical)
 
-    def test_every_registered_workflow_uses_the_shared_playlist_writer_lock(self):
+    def test_every_registered_workflow_coalesces_duplicates_and_queues_distinct_writers(self):
         data = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
         for item in data["workflows"]:
             source = (WORKFLOWS / item["workflow_file"]).read_text(encoding="utf-8")
-            self.assertIn("group: iptv-playlist-main-writer-v5", source)
+            with self.subTest(workflow=item["id"]):
+                top_level = source.split("\\njobs:", 1)[0]
+                writer_jobs = source.split("\\njobs:", 1)[1]
+                # Keep the active run and one newest pending run per workflow.
+                self.assertIn("concurrency:", top_level)
+                self.assertIn("cancel-in-progress: false", top_level)
+                self.assertNotIn("queue: max", top_level)
+                # Different production writers still serialize on one shared lock.
+                self.assertIn("group: iptv-playlist-main-writer-v5", writer_jobs)
+                self.assertIn("cancel-in-progress: false", writer_jobs)
+                self.assertIn("queue: max", writer_jobs)
 
     def test_registry_does_not_authorize_playlist_policy_changes(self):
         data = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
