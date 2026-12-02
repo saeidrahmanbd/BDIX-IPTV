@@ -105,9 +105,6 @@ def main():
     return 0
 
 
-if __name__ == "__main__":
-    raise SystemExit(main())
-
 
 def validate_order(registry, groups_seen):
     baseline = load_order()
@@ -122,3 +119,7 @@ def validate_order(registry, groups_seen):
     if groups_seen != expected_present:
         raise SystemExit("International playlist group sequence does not match its own registry.")
     return True
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
