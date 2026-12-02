@@ -27,7 +27,7 @@ CANDIDATE_FILES = {
     "IPTV-Playlist.m3u": BASELINE_FILES["IPTV-Playlist.m3u"] + """#EXTINF:-1 tvg-id="two" tvg-chno="2" group-title="New Channels",Two
 https://example.test/two.m3u8
 """,
-    "International-Playlist.m3u": BASELINE_FILES["International-Playlist.m3u"] + """#EXTINF:-1 tvg-id="movie.two" tvg-chno="2" group-title="New Channels",Movie Two
+    "International-Playlist.m3u": BASELINE_FILES["International-Playlist.m3u"] + """#EXTINF:-1 tvg-id="movie.two" tvg-chno="2" group-title="International",Movie Two
 https://example.test/movie-two.m3u8
 """,
     "epg/epg.xml": BASELINE_FILES["epg/epg.xml"].replace("</tv>", """<channel id="two"><display-name>Two</display-name></channel>
