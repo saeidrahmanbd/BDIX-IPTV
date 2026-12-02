@@ -250,8 +250,8 @@ def verify(playlist: Path, state: Path):
             )
             category_rename_migration = (
                 registry_migration
-                and old_group == "Documentaries"
-                and new_group == "Documentary & Wildlife"
+                and old_group == "Documentary & Wildlife"
+                and new_group == "Documentaries"
             )
             migration_allowed = backup_promotion or duplicate_backup or backup_to_review or authorized_primary_to_review or category_rename_migration
             if old_group != new_group and not migration_allowed:
