@@ -554,7 +554,10 @@ class GitHubActions:
         self.request(
             "POST",
             f"actions/workflows/{quote(workflow_file)}/dispatches",
-            {"ref": DEFAULT_BRANCH},
+            {
+                "ref": DEFAULT_BRANCH,
+                "inputs": {"watchdog_recovery": "true"},
+            },
         )
 
 
@@ -728,17 +731,17 @@ MAX_WATCHDOG_DISPATCHES_PER_DAY = 2
 def watchdog_dispatch_count(
     runs: list[dict[str, Any]], current_revision: str | None = None
 ) -> int:
-    """Count every workflow_dispatch for this workflow and Bangladesh date.
+    """Count only workflow_dispatch runs explicitly marked by the watchdog.
 
-    GitHub records the credential owner as the actor for API-created dispatches;
-    it does not reliably identify the watchdog as github-actions[bot]. Filtering
-    by actor therefore disables the circuit breaker and permits dispatch storms.
-    Count all dispatch events conservatively. Explicit reruns remain available
-    through run_attempt > 1 and do not create a new workflow_dispatch event.
+    GitHub attributes API-created dispatches to the token owner, so actor is not
+    a reliable signal. The watchdog sets a dedicated input; run-name exposes it
+    as display_title, which distinguishes recovery dispatches from owner-manual
+    runs without weakening the daily circuit breaker.
     """
     return sum(
         1 for run in runs
         if str(run.get("event") or "").casefold() == "workflow_dispatch"
+        and str(run.get("display_title") or "").strip().casefold() == "watchdog recovery"
     )
 
 
