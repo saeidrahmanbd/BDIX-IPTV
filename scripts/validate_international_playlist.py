@@ -57,7 +57,7 @@ def foreign_movie_music_error(a, name, country_code):
     """Require worldwide Movies/Music-only eligibility for new discovery candidates."""
     code = str(country_code or "").strip().upper()
     # Existing curated Bangladesh/India/Pakistan rows are grandfathered here;
-    # strict worldwide Movies/Music eligibility is enforced on discovery queues.
+    # strict worldwide Movies/Music eligibility is enforced on newly discovered primary rows.
     if code in {"BD", "IN", "PK"}:
         return ""
     policy_attrs = dict(a)
@@ -107,8 +107,8 @@ def genre_group_policy_error(a, name, group):
     if key in dynamic_country:
         return ""
     code=fixed_country.get(key) or dynamic_country.get(key) or discovery.country_code(a)
-    # Legacy foreign genre groups remain owner-curated; only new discovery queues
-    # are subject to the worldwide Movies/Music-only admission filter.
+    # Legacy foreign genre groups remain owner-curated; new discovery rows are
+    # validated against their permanent destination in the baseline-aware gate.
     if code not in {"BD", "IN", "PK"} and key in {
         "news", "sports", "kids", "religious", "documentary & wildlife"
     }:
