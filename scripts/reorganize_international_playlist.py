@@ -321,6 +321,13 @@ def classify(a, name, group, country, promote_backup=False):
         # Defer eligibility until the identity pass distinguishes a genuine
         # alternate from an orphan that should be promoted to primary.
         return "Backup", infer_kind(name, group, a), None
+    # Existing Bangladesh/Pakistan genre groups are grandfathered owner-curated
+    # rows. The stricter Movies/Music-only rule applies to new discovery queues,
+    # not to rewriting previously approved entries.
+    if country in {"BD", "PK"} and group_key in {
+        "news", "sports", "kids", "religious", "documentary & wildlife", "fashion tv"
+    }:
+        return group, infer_kind(name, group, a), None
     if country == "BD" or group == "Bangladesh":
         return "Bangladesh", infer_kind(name, group, a), None
     if country == "PK" or group == "Pakistani":
