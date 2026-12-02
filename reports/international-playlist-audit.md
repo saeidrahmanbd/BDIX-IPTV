@@ -1,83 +1,95 @@
 # International Playlist Organization Audit
 
-- Entries before: 4004
-- Entries after: 4004
-- Channel names normalized: 0
+- Entries before: 4080
+- Entries after: 4080
+- Channel names normalized: 21
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
-- Additional same-channel streams moved to Backup: 698
-- Original Backup/Backups and protected queue rows examined: 2258
-- Matching alternate streams retained in Backup: 195
-- True orphan Backup rows evaluated: 169
-- Eligible orphan Backup rows promoted to primary: 17
+- Additional same-channel streams moved to Backup: 0
+- Backup, Review and protected holding rows examined: 1616
+- Pre-existing Review rows preserved: **685**
+- Protected/legacy rows quarantined in Review: **8**
+- Matching alternate streams retained in Backup: 836
+- True orphan Backup rows evaluated: 87
+- Eligible orphan Backup rows promoted to primary: 0
 - Clearly identified Adult orphans restored to Adult: 0
-- Ineligible/unclassified orphan Backup rows retained: 152
-- Policy-ineligible matching Backup alternates moved to Review: **1894**
+- Ineligible/unclassified orphan Backup rows retained: 87
+- Unverified orphan Backup rows quarantined in Review: **87**
 - Bangladesh and Pakistan use fixed country groups and accept all genres; India uses fixed Indian groups, excludes News/Religious/Education/Knowledge/Business/Finance/Farming, and permits Kids/Sports.
 - All other countries are Movies/Music only. A dedicated non-fixed country group requires at least five unique primary identities; Backup and Review never count.
 - Legacy Fashion TV and Adult entries remain protected; new Fashion TV discoveries are not eligible. Ineligible, ambiguous and unknown-country rows are quarantined in Review.
-- Only policy-eligible orphan Backup rows are promoted; eligible matching working alternates remain in Backup, while ineligible alternates move to Review.
+- Matching alternates remain in Backup only when their identity matches a non-Review primary; true orphan Backup candidates must pass the current country/genre policy before promotion.
 - Adult rows are preserved in Adult; clearly identified Adult orphans are restored to Adult rather than filtered by foreign genre rules.
-- New Channels and New Backups remain manual-review queues; candidates are never automatically promoted.
+- No discovery queues are used: first-time candidates enter permanent groups directly and alternates enter Backup.
 - Retained stream URLs are preserved; playback/availability was not tested.
 
 ## Removal summary
 
-- ambiguous channel ID moved to Review: 17
-- duplicate channel stream moved to Backup: 698
 
 ## Protected Backup/Review/Not Playing entries preserved (policy would have removed them)
 
 
 ## Category counts
 
-- Argentina: 11
-- Bangladesh: 64
-- Brazil: 13
+- Argentina: 16
+- Australia: 7
+- Austria: 9
+- Bangladesh: 72
+- Brazil: 15
 - Bulgaria: 21
-- Canada: 30
-- Chile: 10
+- Canada: 37
+- Chile: 12
 - China: 7
-- Colombia: 9
-- Costa Rica: 8
-- Czech Republic: 23
+- Colombia: 15
+- Costa Rica: 10
+- Czech Republic: 26
+- Documentary & Wildlife: 122
+- Dominican Republic: 16
 - Estonia: 7
-- France: 24
-- Germany: 72
+- France: 25
+- Germany: 79
 - Greece: 9
-- Hungary: 15
-- Indian Bangla: 36
-- Indian Entertainment: 252
-- Indian Movies: 77
+- Hungary: 18
+- Indian Bangla: 38
+- Indian Entertainment: 258
+- Indian Movies: 78
 - Indian Music: 63
-- International: 101
-- Iran: 13
-- Italy: 21
-- Kids: 6
+- Indonesia: 6
+- International: 83
+- Iran: 21
+- Iraq: 8
+- Italy: 23
+- Kids: 127
 - Lebanon: 6
-- Mexico: 12
-- Netherlands: 14
-- North Macedonia: 5
-- Pakistani: 33
+- Mexico: 17
+- Netherlands: 15
+- North Macedonia: 6
+- Pakistani: 31
 - Panama: 5
-- Paraguay: 5
-- Peru: 7
-- Poland: 21
-- Romania: 30
-- Russia: 51
-- Saudi Arabia: 10
-- Spain: 15
-- Sports: 13
+- Paraguay: 6
+- Peru: 8
+- Poland: 28
+- Portugal: 8
+- Qatar: 6
+- Religious: 22
+- Romania: 40
+- Russia: 57
+- Saudi Arabia: 11
+- Singapore: 7
+- Slovakia: 6
+- Spain: 18
+- Sports: 173
 - Sweden: 49
-- Türkiye: 13
-- Ukraine: 12
-- United Kingdom: 19
-- United States: 158
+- Türkiye: 14
+- Ukraine: 16
+- United Arab Emirates: 7
+- United Kingdom: 40
+- United States: 222
 - Uzbekistan: 5
-- Vietnam: 9
-- Review: 1348
-- Backup: 893
-- Adult: 368
-- DO: 10
+- Venezuela: 5
+- Vietnam: 11
+- Review: 784
+- Backup: 836
+- Adult: 392
 - Fashion TV: 1
