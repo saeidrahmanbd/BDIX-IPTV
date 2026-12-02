@@ -120,7 +120,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         key = health.stream_key(info, url)
         history = {"entries": {key: {
             "name": "ABN Bible Movies Channel", "tvg_id": "testmovie.us", "country": "US",
-            "original_group": "United States", "auto_review": True,
+            "original_group": "New Channels", "auto_review": True,
             "consecutive_failures": 1, "last_checked_date": "2026-11-24",
             "last_status": "fail", "removed": False,
         }}, "removed": []}
@@ -130,14 +130,9 @@ class InternationalStreamHealthTests(unittest.TestCase):
         report = health.build_report(
             events, history, "2026-11-25", "2026-11-25T00:00:00+00:00", 1
         )
-        # The final International policy organizer retains this successful
-        # non-Movies/Music foreign channel in Review.
-        final_playlist = restored.replace(
-            'group-title="United States"', 'group-title="Review"'
-        )
-        reconciled = health.reconcile_published_recovery_report(
-            final_playlist, report, history
-        )
+        # A channel from a discovery queue still has to pass current discovery policy.
+        self.assertIn('group-title="Review"', restored)
+        reconciled = health.reconcile_published_recovery_report(restored, report, history)
         self.assertIn("Restored from Review to primary/Backup/discovery queue: **0**", reconciled)
         self.assertIn("## Successfully probed; retained in Review by policy", reconciled)
         self.assertIn("**ABN Bible Movies Channel** — probe succeeded; retained in **Review** under playlist policy", reconciled)
@@ -166,6 +161,48 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertIn("https://example.test/live/test.m3u8", output)
         self.assertEqual(events[0]["streak"], 1)
         self.assertEqual(next(iter(history["entries"].values()))["original_group"], "International Movies")
+
+    def test_recovered_legacy_country_group_ignores_new_discovery_genre_filter(self):
+        url = "https://example.test/racing-victoria.m3u8"
+        info = (
+            '#EXTINF:-1 tvg-id="RacingVictoria.au" tvg-name="Racing Victoria" tvg-country="AU" '
+            'group-title="Review",Racing Victoria'
+        )
+        source = self.playlist(info + "\n" + url + "\n")
+        key = health.stream_key(info, url)
+        history = {"entries": {key: {
+            "name": "Racing Victoria", "tvg_id": "RacingVictoria.au", "country": "AU",
+            "original_group": "Australia", "auto_review": False,
+            "consecutive_failures": 0, "last_checked_date": "2026-11-24",
+            "last_status": "ok", "removed": False,
+        }}, "removed": []}
+        output, _, events = apply(
+            source, "ok", history, "2026-11-25", status=200, reason="Media bytes received"
+        )
+        self.assertIn('group-title="Australia"', output)
+        self.assertNotIn('group-title="Review"', output)
+        self.assertEqual(events[0]["action"], "restored-to-primary")
+
+    def test_recovered_owner_not_playing_group_is_preserved(self):
+        url = "https://example.test/owner-hold.m3u8"
+        info = (
+            '#EXTINF:-1 tvg-id="OwnerHold.xx" tvg-name="Owner Hold" '
+            'group-title="Review",Owner Hold'
+        )
+        source = self.playlist(info + "\n" + url + "\n")
+        key = health.stream_key(info, url)
+        history = {"entries": {key: {
+            "name": "Owner Hold", "tvg_id": "OwnerHold.xx", "country": "US",
+            "original_group": "Not Playing", "auto_review": False,
+            "consecutive_failures": 0, "last_checked_date": "2026-11-24",
+            "last_status": "ok", "removed": False,
+        }}, "removed": []}
+        output, _, events = apply(
+            source, "ok", history, "2026-11-25", status=200, reason="Media bytes received"
+        )
+        self.assertIn('group-title="Not Playing"', output)
+        self.assertNotIn('group-title="Review"', output)
+        self.assertEqual(events[0]["action"], "restored-to-primary")
 
     def test_recovered_new_channel_returns_to_new_channels_queue(self):
         url = "https://example.test/world-movie.m3u8"
