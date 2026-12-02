@@ -155,7 +155,18 @@ def is_active_production_run(run: dict[str, Any]) -> bool:
     if not is_production_run(run):
         return False
     status = str(run.get("status") or "").casefold()
-    if is_active_production_run(run):
+    if status in {"in_progress", "waiting"}:
+        return True
+    event = str(run.get("event") or "").casefold()
+    return status in {"queued", "pending"} and event in {"schedule", "workflow_dispatch", "push"}
+
+
+def is_active_production_run(run: dict[str, Any]) -> bool:
+    """Treat active or queued production writer events as daily slot owners."""
+    if not is_production_run(run):
+        return False
+    status = str(run.get("status") or "").casefold()
+    if status in {"in_progress", "waiting"}:
         return True
     event = str(run.get("event") or "").casefold()
     return status in {"queued", "pending"} and event in {"schedule", "workflow_dispatch", "push"}
@@ -200,9 +211,9 @@ def run_blocks_retry(run: dict[str, Any], client=None, workflow_file: str = "new
         return False
     status = str(run.get("status") or "").casefold()
     conclusion = str(run.get("conclusion") or "").casefold()
-    # Queued/pending runs have not acquired the writer lock or started work.
-    # They must not reserve the whole Bangladesh date indefinitely.
-    if status in {"in_progress", "waiting"}:
+    # A queued schedule/manual/push run is already a real production attempt.
+    # Keep it as the daily owner; only guard-only workflow_run callbacks are ignored.
+    if is_active_production_run(run):
         return True
     if status != "completed" or conclusion not in {"success", "neutral"}:
         return False
@@ -327,7 +338,7 @@ def should_current_run_execute(
     current_id = int(current_run_id)
     todays = runs_for_date(runs, target_date)
     current = next((run for run in todays if int(run.get("id") or -1) == current_id), None)
-    if current is None:
+    if current is None or not is_production_run(current):
         return False
 
     others = [run for run in todays if int(run.get("id") or -1) != current_id]
