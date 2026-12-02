@@ -1024,7 +1024,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertNotIn("Category registry must end Review/New Channels/New Backups/Backup", report_text)
 
 
-    def test_append_only_guard_accepts_new_rows_between_unchanged_existing_rows(self):
+    def test_existing_block_guard_accepts_new_rows_and_permanent_group_reordering(self):
         from validate_discovery_run import baseline_entries_preserved
         old = [
             {"extinf": '#EXTINF:-1 tvg-id="A" group-title="Movies",A', "url": "https://a.example/live.m3u8"},
@@ -1033,7 +1033,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         current = [old[0], {"extinf": '#EXTINF:-1 tvg-id="C" group-title="New Channels",C', "url": "https://c.example/live.m3u8"}, old[1]]
         self.assertTrue(baseline_entries_preserved(old, current))
 
-    def test_append_only_guard_rejects_changed_or_reordered_existing_rows(self):
+    def test_existing_block_guard_rejects_changed_or_missing_rows_but_allows_reordering(self):
         from validate_discovery_run import baseline_entries_preserved
         old = [
             {"extinf": '#EXTINF:-1 tvg-id="A" group-title="Movies",A', "url": "https://a.example/live.m3u8"},
@@ -1041,7 +1041,24 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         ]
         changed = [dict(old[0], extinf=old[0]["extinf"].replace("Movies", "Review")), old[1]]
         self.assertFalse(baseline_entries_preserved(old, changed))
-        self.assertFalse(baseline_entries_preserved(old, list(reversed(old))))
+        self.assertTrue(baseline_entries_preserved(old, list(reversed(old))))
+        self.assertFalse(baseline_entries_preserved(old, [old[0]]))
+
+
+    def test_international_layout_validator_rejects_split_groups_and_non_az_order(self):
+        from validate_discovery_run import international_group_layout_issues
+        split = [
+            {"group": "Nepal", "name": "Alpha", "url": "https://a.example/live"},
+            {"group": "Canada", "name": "Beta", "url": "https://b.example/live"},
+            {"group": "Nepal", "name": "Zulu", "url": "https://z.example/live"},
+        ]
+        issues = international_group_layout_issues(split)
+        self.assertTrue(any("split across playlist rows: Nepal" in issue for issue in issues))
+        unsorted = [
+            {"group": "Nepal", "name": "Zulu", "url": "https://z.example/live"},
+            {"group": "Nepal", "name": "Alpha", "url": "https://a.example/live"},
+        ]
+        self.assertTrue(any("not sorted A-Z: Nepal" in issue for issue in international_group_layout_issues(unsorted)))
 
     def test_discovery_scripts_do_not_rewrite_existing_queue_rows(self):
         root = Path(__file__).resolve().parents[1]
