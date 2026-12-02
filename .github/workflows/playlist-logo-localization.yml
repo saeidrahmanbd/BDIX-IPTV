@@ -132,6 +132,20 @@ jobs:
             echo "::notice::Skipping superseded queued logo localization run; a newer workflow or daily-guard definition is on main. No playlist files were changed."
             exit 0
           fi
+          for path in \
+            "config/iptv-group-order.json" \
+            "scripts/audit_playlist.py" \
+            "scripts/protect_main_playlist.py" \
+            "scripts/renumber_active_channels.py" \
+            "xtream-main/worker.js" \
+            "tests/test_main_playlist_group_order.py"; do
+            EVENT_BLOB="$(git rev-parse "${GITHUB_SHA}:${path}" 2>/dev/null || true)"
+            CURRENT_BLOB="$(git rev-parse "FETCH_HEAD:${path}" 2>/dev/null || true)"
+            if [[ "$EVENT_BLOB" != "$CURRENT_BLOB" ]]; then
+              echo "::notice::Skipping superseded queued logo localization run; group-order contract inputs changed on main. No playlist files were changed."
+              exit 0
+            fi
+          done
           CURRENT_MAIN_SHA="$(git rev-parse FETCH_HEAD)"
           if [[ "${GITHUB_SHA}" != "$CURRENT_MAIN_SHA" ]]; then
             echo "::notice::Main advanced while logo localization was queued; using the latest committed playlist and logo inventory."
