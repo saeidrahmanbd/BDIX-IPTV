@@ -124,6 +124,33 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertIn('tvg-content="Movies"', out)
         self.assertIn('tvg-logo="logos/world-cinema.png"', out)
 
+    def test_existing_curated_groups_are_preserved_by_discovery_policy(self):
+        header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
+        rows = (
+            entry("Racing Victoria", "Australia", "http://au.example/racing.m3u8", 'tvg-country="AU" ')
+            + entry("FS1 Salzburg", "Austria", "http://at.example/fs1.m3u8", 'tvg-country="AT" ')
+            + entry("Montones TV", "Dominican Republic", "http://do.example/montones.m3u8", 'tvg-country="DO" ')
+            + entry("Al Iraqia Sport", "Iraq", "http://iq.example/sport.m3u8", 'tvg-country="IQ" ')
+            + entry("beIN SPORTS", "Qatar", "http://qa.example/sport.m3u8", 'tvg-country="QA" ')
+            + entry("Channel 5 (Singapore)", "Singapore", "http://sg.example/ch5.m3u8", 'tvg-country="SG" ')
+            + entry("Islam TV", "Religious", "http://faith.example/islam.m3u8")
+            + entry("BBC Earth", "Documentary & Wildlife", "http://doc.example/bbc-earth.m3u8")
+            + entry("Zee Cinema APAC", "Not Playing", "http://hold.example/zee-cinema.m3u8")
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            Path(tmp, "International-Playlist.m3u").write_text(header + rows, encoding="utf-8")
+            Path(tmp, "reports").mkdir()
+            result = subprocess.run(
+                [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
+                cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)),
+                capture_output=True, text=True,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            output = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
+        for group in ("Australia", "Austria", "Dominican Republic", "Iraq", "Qatar", "Singapore",
+                      "Religious", "Documentary & Wildlife", "Not Playing"):
+            self.assertIn(f'group-title="{group}"', output)
+
     def test_discovery_policy_scope_is_review_queues_only(self):
         header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
         legacy = "".join(entry(f"USA Network {i}", "United States", f"http://us.example/{i}.m3u8", 'tvg-country="US" tvg-content="Movies" ') for i in range(6))
