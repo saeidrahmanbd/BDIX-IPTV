@@ -67,6 +67,24 @@ class ReliabilityFoundationTests(unittest.TestCase):
                 self.assertIn("cancel-in-progress: false", writer_jobs)
                 self.assertIn("queue: max", writer_jobs)
 
+    def test_auxiliary_writer_callbacks_are_coalesced_before_the_shared_queue(self):
+        for filename in (
+            "changelog.yml",
+            "logo-localization.yml",
+            "one-time-international-import.yml",
+        ):
+            source = (WORKFLOWS / filename).read_text(encoding="utf-8")
+            with self.subTest(workflow=filename):
+                top_level, jobs = source.split("\\njobs:", 1)
+                self.assertIn("concurrency:", top_level)
+                self.assertIn("cancel-in-progress: false", top_level)
+                self.assertNotIn("queue: max", top_level)
+                self.assertIn("group: iptv-playlist-main-writer-v5", jobs)
+                self.assertIn("queue: max", jobs)
+
+        xtream = (WORKFLOWS / "check-xtream.yml").read_text(encoding="utf-8")
+        self.assertNotIn("queue: max", xtream.split("\\njobs:", 1)[0])
+
     def test_registry_does_not_authorize_playlist_policy_changes(self):
         data = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
         for item in data["workflows"]:
