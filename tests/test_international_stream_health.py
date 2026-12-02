@@ -82,7 +82,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         accounting = health.validate_recovery_accounting(source, updated, events, report)
         self.assertEqual(accounting["recovered"], 1)
         self.assertIn("Restored from Review to permanent primary group/Backup: **1**", report)
-        self.assertIn("**Recovered Movie** — restored to **International Movies**", report)
+        self.assertIn("**Recovered Movie** — restored to **International**", report)
 
     def test_recovery_accounting_rejects_non_successful_probe(self):
         source = self.playlist(row(name="Not Verified", group="Review"))
