@@ -293,7 +293,7 @@ def main(argv=None):
             broken_logos.append((name, logo))
 
     url_counts = Counter(urls)
-    baseline_url_counts = Counter(normalized_stream_url(pair[1]) for pair, count in baseline_pairs.items() for _ in range(count) if pair[1])
+    baseline_url_counts = Counter(normalized_stream_url(block_url(pair)) for pair, count in baseline_pairs.items() for _ in range(count) if block_url(pair))
     duplicates = [url for url, count in url_counts.items() if count > baseline_url_counts[url] and count > 1]
     if duplicates:
         raise SystemExit(f"Duplicate stream URL records: {len(duplicates)}.")
