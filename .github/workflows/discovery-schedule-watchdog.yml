@@ -11,10 +11,6 @@ on:
     paths:
       - '.github/workflows/discovery-schedule-watchdog.yml'
       - 'scripts/discovery_schedule_guard.py'
-      # Daily report commits are independent evidence that the primary
-      # schedules may have been missed. Use them to wake the recovery watchdog.
-      - 'reports/iptv-channel-discovery.md'
-      - 'reports/international-channel-discovery.md'
       # EPG config-test fixes can unblock the daily publication gate.
       - 'tests/test_epg_config.py'
   # A completed production writer is a second recovery signal. The watchdog
@@ -55,6 +51,14 @@ permissions:
 
 jobs:
   recover_missing_discovery:
+    # A watchdog dispatch already evaluates every due workflow in one pass.
+    # Its dispatched workflow_run callbacks must not recursively launch another
+    # full watchdog sweep. Only scheduled production completions are recovery
+    # signals; owner pushes and the watchdog's own dispatches remain covered by
+    # their respective push/schedule/manual entry points.
+    if: >-
+      (github.event_name != 'push' || github.actor != 'github-actions[bot]') &&
+      (github.event_name != 'workflow_run' || github.event.workflow_run.event == 'schedule')
     # Every completed production writer is a recovery signal, including success:
     # a successful writer may still leave another due workflow unpublished.
     # The guard is idempotent and dispatches only genuinely missing required jobs.
