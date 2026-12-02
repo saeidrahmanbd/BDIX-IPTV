@@ -1,3 +1,4 @@
+# Owner-approved retry after discovery validator repair (2026-12-02).
 #!/usr/bin/env python3
 """Discover Bangladesh/India/Pakistan candidates into manual-review queues.
 
