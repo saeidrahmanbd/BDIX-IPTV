@@ -1052,7 +1052,7 @@ def build_report(events, history, check_date, generated, total):
         f"- Inconclusive checks: **{len(uncertain)}**",
         f"- Newly moved to Review: **{len(moved)}**",
         f"- Moved to Review after three consecutive inconclusive days: **{len(inconclusive_moved)}**",
-        f"- Restored from Review to primary/Backup/discovery queue: **{len(recovered)}**",
+        f"- Restored from Review to primary/Backup: **{len(recovered)}**",
         f"- Removed after three consecutive failed days: **{len(removed)}**",
         f"- Automatically flagged rows still under Review: **{flagged}**", "",
         "## Rules", "",
