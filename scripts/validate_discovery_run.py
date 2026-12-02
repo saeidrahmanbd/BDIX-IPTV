@@ -566,7 +566,7 @@ def final_mode(playlist, report, baseline, mode):
         queue_policy_issues = []
         queue_groups = {"new channels", "new backup", "new backups"}
         queue_logo_issues = []
-        for entry in entries:
+        for entry in new_entries:
             if entry["group"].casefold() in queue_groups and entry["logo"]:
                 logo_path = local_logo_path(entry["logo"])
                 if logo_path is None or not logo_path.is_file():
@@ -581,12 +581,12 @@ def final_mode(playlist, report, baseline, mode):
         represented = [
             identity_keys(entry) for entry in entries
             if entry["group"].casefold() not in queue_groups
-            and entry["group"].casefold() != "review"
+            and entry["group"].casefold() not in {"review", "backup", "backups", "adult"}
             and identity_keys(entry)
         ]
         new_channel_rows = [
             entry for entry in entries
-            if entry["group"].casefold() == "new channels"
+            if entry["group"].casefold() == "new channels" and entry in new_entries
         ]
         backup_identity_issues = []
         for index, entry in enumerate(new_channel_rows):
@@ -601,7 +601,7 @@ def final_mode(playlist, report, baseline, mode):
                         f"Duplicate primary identity in New Channels: {entry['name']}"
                     )
                     break
-        for entry in entries:
+        for entry in new_entries:
             if entry["group"].casefold() in {"new backup", "new backups"}:
                 keys = identity_keys(entry)
                 if not any(keys & other for other in represented):
@@ -610,7 +610,7 @@ def final_mode(playlist, report, baseline, mode):
                     )
         errors.extend(backup_identity_issues)
 
-        for entry in entries:
+        for entry in new_entries:
             if entry["group"].casefold() not in queue_groups:
                 continue
             foreign_country = bd_discovery.explicit_foreign_country(entry["attrs"], entry["name"])
