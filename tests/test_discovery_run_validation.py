@@ -93,7 +93,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 playlist = Path("International-Playlist.m3u")
                 baseline = Path("before.m3u")
                 report = Path("report.md")
-                prefix = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["Review","New Channels","New Backups","Backup"]\n'
+                prefix = "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(international_group_order.load_order()) + "\n"
                 review = (
                     '#EXTINF:-1 tvg-id="AMCEurope.uk@Romania" tvg-name="AMC Europe Romania" '
                     'tvg-country="RO" tvg-content="Movies" group-title="Review",AMC Europe Romania\n'
@@ -222,7 +222,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             (root / "logos" / "world-music.svg").write_text("<svg/>", encoding="utf-8")
             content = (
                 '#EXTM3U\n'
-                '#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","Review","New Channels","New Backups","Backup"]\n'
+                "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(international_group_order.load_order()) + "\n"
                 '#EXTINF:-1 tvg-name="Bangladesh One" group-title="Bangladesh",Bangladesh One\n'
                 'https://example.org/bangladesh.m3u8\n'
                 '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-logo="logos/world-music.svg" tvg-content="Music" group-title="International",World Music\n'
@@ -266,7 +266,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             ]
             rows.extend([
                 '#EXTINF:-1 tvg-id="ATV.pk" tvg-name="ATV (Pakistan)" tvg-country="PK" tvg-content="Movies" tvg-logo="logos/atv.svg" group-title="Pakistani",ATV (Pakistan)\nhttps://example.org/atv.m3u8',
-                '#EXTINF:-1 tvg-id="BSTV.pk" tvg-name="BSTV (Pakistan)" tvg-country="PK" tvg-content="Movies" tvg-logo="logos/bstv.svg" group-title="New Channels",BSTV (Pakistan)\nhttps://example.org/bstv.m3u8',
+                '#EXTINF:-1 tvg-id="BSTV.pk" tvg-name="BSTV (Pakistan)" tvg-country="PK" tvg-content="Movies" tvg-logo="logos/bstv.svg" group-title="Pakistani",BSTV (Pakistan)\nhttps://example.org/bstv.m3u8',
             ])
             content = (
                 "#EXTM3U\n"
@@ -599,7 +599,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             report = root / "report.md"
             prefix = (
                 "#EXTM3U\n"
-                '#PLAYLIST-STUDIO-CATEGORIES:["International","Review","New Channels","New Backups","Backup"]\n'
+                "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(international_group_order.load_order()) + "\n"
             )
             primary = (
                 '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-content="Music" group-title="International",World Music\n'
@@ -645,7 +645,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             report = root / "report.md"
             prefix = (
                 "#EXTM3U\n"
-                '#PLAYLIST-STUDIO-CATEGORIES:["International","Review","New Channels","New Backups","Backup"]\n'
+                    "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(international_group_order.load_order()) + "\n"
             )
             row = (
                 '#EXTINF:-1 tvg-id="NoLogoMovie.us" tvg-name="No Logo Movie" tvg-country="US" tvg-content="Movies" group-title="International",No Logo Movie\n'
@@ -740,7 +740,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             report = root / "report.md"
             content = (
                 '#EXTM3U\n'
-                '#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(international_group_order.load_order()) + "\n'
+                "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(international_group_order.load_order()) + "\n"
                 '#EXTINF:-1 tvg-id="NetworkOneBD.bd" tvg-name="Bangladesh Network One" tvg-country="BD" tvg-content="Movies" group-title="Bangladesh",Bangladesh Network One\n'
                 'https://example.org/bd-test.m3u8\n'
             )
@@ -802,8 +802,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             final_report = report.read_text(encoding="utf-8")
             self.assertIn("- Validation status: FAIL", final_report)
             self.assertIn("new Backup row has no represented primary identity: Star Gold", final_report)
-            self.assertIn('group-title="New Backups"', playlist.read_text(encoding="utf-8"))
-            self.assertNotIn('group-title="New Channels"', playlist.read_text(encoding="utf-8"))
+            self.assertIn('group-title="Backup"', playlist.read_text(encoding="utf-8"))
+            self.assertNotIn('group-title="New Backups"', playlist.read_text(encoding="utf-8"))
 
     def test_final_validation_rejects_new_backup_without_existing_channel(self):
         import json
@@ -837,8 +837,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             final_report = report.read_text(encoding="utf-8")
             self.assertIn("- Validation status: FAIL", final_report)
             self.assertIn("new Backup row has no represented primary identity: Star Gold", final_report)
-            self.assertIn('group-title="New Backups"', playlist.read_text(encoding="utf-8"))
-            self.assertNotIn('group-title="New Channels"', playlist.read_text(encoding="utf-8"))
+            self.assertIn('group-title="Backup"', playlist.read_text(encoding="utf-8"))
+            self.assertNotIn('group-title="New Backups"', playlist.read_text(encoding="utf-8"))
 
     def test_final_validation_accepts_new_candidates_in_permanent_country_groups(self):
         import json
