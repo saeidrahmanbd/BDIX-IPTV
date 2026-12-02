@@ -1,12 +1,12 @@
 # IPTV-Playlist EPG Priority Audit
 
-Generated: **2026-12-02T08:52:51+00:00**
+Generated: **2026-12-02T09:35:54+00:00**
 
 This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an automatic mapping mechanism. Backup, Review, Test and discovery-queue groups are excluded using the same active-group policy as the main EPG audit.
 
 - Active unique IPTV-Playlist identities: **1010**
 - IDs with a retained source mapping: **510**
-- IDs with current/future source schedules: **464**
+- IDs with current/future source schedules: **463**
 - IDs with published current/future programmes: **453**
 - IDs without a source mapping: **500**
 
@@ -610,7 +610,7 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | PUBLISHED | Documentaries | Witness to Justice | WitnessToJustice.us | MAPPED | US700010XK | https://i.mjh.nz/SamsungTVPlus/us.xml | YES |
 | PUBLISHED | Documentaries | Wonder | Wonder.us | MAPPED | plex.tv.Wonder.plex \| Wonder.us | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz \| https://iptv-epg.org/files/epg-us.xml.gz | YES |
 | PUBLISHED | Documentaries | World War TV | WorldWarTV.us | MAPPED | WorldWarTV.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
-| PUBLISHED | Indian Bangla | Aakaash Aath | AakaashAath.in@SD | MAPPED | AakaashAath.in@SD | iptv-org/epg (targeted build-time guide) | YES |
+| PUBLISHED | Indian Bangla | Aakaash Aath | AakaashAath.in@SD | MAPPED_NOT_CURRENTLY_FOUND | AakaashAath.in \| ts129 | - | YES |
 | PUBLISHED | Indian Bangla | Amar Bangla Digital | AmarBanglaDigital.in | MAPPED | jtv1962 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
 | PUBLISHED | Indian Bangla | BHI Channel | BHI.Channel.in | MAPPED | BHI.Channel.in \| jtv2914 | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz \| https://epg.lat/files/in.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN1.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
 | PUBLISHED | Indian Bangla | Colors Bangla | ColorsBangla.in@HD | MAPPED | Colors.Bangla.SD.in \| COLORS.BANGLA.in \| 577300 \| 577398 \| 157577 \| 158145 \| LIVETV_LIVETVCHANNEL_COLORS_BANGLA \| LIVETV_LIVETVCHANNEL_COLORS_BANGLA_HD \| Colors.Bangla.in | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz \| https://epg.lat/files/in.xml.gz \| https://www.free-epg.de/api/epg/in.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml \| https://m3u-edit.com/epg-source.php?file=IN1.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |

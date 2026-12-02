@@ -1,13 +1,13 @@
 # EPG Audit — Published Playlists
 
-Generated: **2026-12-02T08:52:51+00:00**
+Generated: **2026-12-02T09:35:54+00:00**
 
 This report measures the two maintained M3U playlists included in the automated EPG pipeline. This report covers only the two maintained playlists.
 
 | Playlist | Stream entries | Active unique IDs | Mapped IDs | Current/future source schedules | IDs in published guide | IDs with published schedules | No mapping | EPG header |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| IPTV-Playlist.m3u | 1635 | 1010 | 510 | 464 | 510 | 453 | 500 | OK |
-| International-Playlist.m3u | 4029 | 1833 | 629 | 563 | 615 | 539 | 1204 | OK |
+| IPTV-Playlist.m3u | 1635 | 1010 | 510 | 463 | 510 | 453 | 500 | OK |
+| International-Playlist.m3u | 4029 | 1833 | 629 | 562 | 615 | 539 | 1204 | OK |
 
 ## Group coverage
 
@@ -20,7 +20,7 @@ This report measures the two maintained M3U playlists included in the automated 
 | Bangladesh | 77 | 5 | 4 | 72 |
 | Brazil | 12 | 8 | 8 | 4 |
 | Bulgaria | 21 | 6 | 4 | 15 |
-| Canada | 27 | 18 | 14 | 9 |
+| Canada | 27 | 18 | 13 | 9 |
 | Chile | 10 | 0 | 0 | 10 |
 | China | 7 | 3 | 3 | 4 |
 | Colombia | 6 | 0 | 0 | 6 |
@@ -34,8 +34,8 @@ This report measures the two maintained M3U playlists included in the automated 
 | Germany | 71 | 18 | 12 | 53 |
 | Greece | 8 | 2 | 2 | 6 |
 | Hungary | 15 | 7 | 6 | 8 |
-| Indian Bangla | 47 | 35 | 31 | 12 |
-| Indian Entertainment | 270 | 201 | 184 | 69 |
+| Indian Bangla | 47 | 35 | 30 | 12 |
+| Indian Entertainment | 270 | 201 | 183 | 69 |
 | Indian Movies | 88 | 63 | 56 | 25 |
 | Indian Music | 77 | 61 | 58 | 16 |
 | Indonesia | 2 | 0 | 0 | 2 |
@@ -52,11 +52,11 @@ This report measures the two maintained M3U playlists included in the automated 
 | Panama | 5 | 0 | 0 | 5 |
 | Paraguay | 5 | 0 | 0 | 5 |
 | Peru | 6 | 0 | 0 | 6 |
-| Poland | 19 | 11 | 8 | 8 |
+| Poland | 19 | 11 | 9 | 8 |
 | Portugal | 6 | 2 | 1 | 4 |
 | Religious | 53 | 9 | 9 | 44 |
 | Romania | 27 | 7 | 5 | 20 |
-| Russia | 47 | 11 | 10 | 36 |
+| Russia | 47 | 11 | 11 | 36 |
 | Saudi Arabia | 9 | 0 | 0 | 9 |
 | Singapore | 5 | 0 | 0 | 5 |
 | Slovakia | 3 | 2 | 2 | 1 |
