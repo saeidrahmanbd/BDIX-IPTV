@@ -111,11 +111,13 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             {"country": "US", "key": "unique-channel", "group": "Sports", "a": {"tvg-id": "unique.us"}},
             {"country": "US", "key": "quarantined", "group": "Review", "a": {"tvg-id": "review.us"}},
         ]
-        by_name, by_id = reorg.build_primary_identity_indexes(primary)
+        by_name, by_id, ambiguous_ids = reorg.build_primary_identity_indexes(primary)
         self.assertIs(by_name[("US", "espn")], primary[0])
         self.assertNotIn("shared.us", by_id)
+        self.assertIn("shared.us", ambiguous_ids)
         self.assertIs(by_id["unique.us"], primary[2])
         self.assertNotIn("review.us", by_id)
+        self.assertNotIn("review.us", ambiguous_ids)
 
     def test_matching_backup_alternate_inherits_primary_metadata_and_stays_backup(self):
         primary = {
