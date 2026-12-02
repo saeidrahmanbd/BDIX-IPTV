@@ -8,7 +8,7 @@
 
 ### Bangla TV · India · Pakistan · Sports · International Channels · XMLTV EPG
 
-BDIX-IPTV provides regularly maintained M3U/M3U8 IPTV playlists featuring Bangladeshi, Indian and Pakistani TV channels, sports and selected international channels. The project organizes channel groups and local logos, maintains backup stream entries, and publishes a shared XMLTV EPG for compatible IPTV players.
+BDIX-IPTV is a publicly accessible Bangladesh-focused IPTV M3U/M3U8 playlist project. It maintains Bangla TV, Indian, Pakistani, sports and international channel collections, locally hosted channel logos, structured channel metadata, backup stream references and a shared XMLTV Electronic Programme Guide (EPG) for compatible IPTV players. The repository publishes playlist references; it does not host or retransmit television broadcasts.
 
 
 
@@ -71,7 +71,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/g-tv.png" alt="G TV channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/banglavision.png" alt="Bangla Vision channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/somoy-tv.png" alt="Somoy TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+62</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>Explore</strong><br>the full group</td>
 </tr></table>
 
 ### 🇮🇳 Indian Bangla
@@ -82,7 +82,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jalsha-movies.png" alt="Jalsha Movies channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-jalsha.png" alt="Star Jalsha channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-bangla.png" alt="Zee Bangla channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+30</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>Explore</strong><br>the full group</td>
 </tr></table>
 
 ### 🇮🇳 Indian Movies
@@ -93,7 +93,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png" alt="Goldmines channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max.png" alt="Sony Max HD channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-cinema.png" alt="Zee Cinema channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+63</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>Explore</strong><br>the full group</td>
 </tr></table>
 
 ### 🇮🇳 Indian Music
@@ -104,7 +104,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mastiii.png" alt="Mastiii channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/music-india.png" alt="Music India channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" alt="Zoom channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+61</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>Explore</strong><br>the full group</td>
 </tr></table>
 
 ### 🇮🇳 Indian Entertainment
@@ -115,7 +115,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-entertainment-tv.png" alt="Sony Entertainment TV channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-star-plus-166000bdde.png" alt="Star Plus channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-zee-tv-b659c984ad.png" alt="Zee TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+168</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>Explore</strong><br>the full group</td>
 </tr></table>
 
 ### 🇵🇰 Pakistan
@@ -126,7 +126,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discover-pakistan.png" alt="Discover Pakistan channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/greenentertainment.png" alt="Green Entertainment channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hum-tv.png" alt="Hum TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+16</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>Explore</strong><br>the full group</td>
 </tr></table>
 
 ### 🌐 International
@@ -137,7 +137,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" alt="HBO 2 channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-movies-563051ab.png" alt="Sony Movies channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-urban.png" alt="Trace Urban channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+198</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>Explore</strong><br>the full group</td>
 </tr></table>
 
 ### 🌿 Documentary & Wildlife
@@ -148,7 +148,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-hd.png" alt="Discovery Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/love-nature.png" alt="Love Nature channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/national-geographic.png" alt="Nat Geo TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+53</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>Explore</strong><br>the full group</td>
 </tr></table>
 
 ### 🧸 Kids
@@ -159,7 +159,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-jr.png" alt="Disney Jr channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nick-bangla-26fef2ac19.png" alt="Nick Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pogo-576p.png" alt="Pogo channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+33</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>Explore</strong><br>the full group</td>
 </tr></table>
 
 ### 🕌 Religious
@@ -170,7 +170,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/iqra-bangla.png" alt="Iqra Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/peace-tv-bangla.png" alt="Peace TV Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/quran-tv.png" alt="Quran TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+47</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>Explore</strong><br>the full group</td>
 </tr></table>
 
 ### 🏅 Sports
@@ -181,7 +181,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-1.png" alt="Sony Sports Ten 1 channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-1-hindi.png" alt="Star Sports 1 Hindi channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/t-sports.png" alt="T Sports channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+224</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>Explore</strong><br>the full group</td>
 </tr></table>
 
 [Browse all channel artwork](logos/)
@@ -214,6 +214,40 @@ Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports 
 | **Download** | [Download Main Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 
 
+
+---
+
+## Playlist organization
+
+The two playlists have independent category registries and ordering rules.
+
+**Master Playlist — `IPTV-Playlist.m3u`** is organized in this permanent order:
+
+`Bangladesh → Indian Bangla → Indian Movies → Indian Music → Indian Entertainment → Pakistani → International → Documentary & Wildlife → Kids → Religious → Sports → Backup → Review → New Channels → New Backups`
+
+**International Playlist — `International-Playlist.m3u`** has its own country-and-category order. It includes the complete Master Playlist channel set, additional country groups, a separate Review and Backup area, and an Adult category that is exclusive to this playlist. Never assume that one playlist inherits the other's group order.
+
+The **Review** group is a quarantine for entries requiring manual assessment. Backup entries are alternate stream references, not additional primary channel identities. Operational review/discovery groups may be hidden from Xtream-facing views; the published M3U files remain the source of truth for their current contents.
+
+---
+
+## Project status and maintenance
+
+Playlist validation, stream diagnostics, channel discovery and XMLTV generation are maintained through GitHub Actions. For the latest results, use the generated reports rather than fixed channel counts or manually copied status figures:
+
+- [GitHub Actions — latest workflow runs](https://github.com/saeidrahmanbd/BDIX-IPTV/actions)
+- [Master playlist audit](reports/iptv-playlist-audit.md)
+- [EPG coverage and mapping](reports/epg-coverage.md)
+- [Stream health report](reports/stream-health.md)
+- [Channel discovery report](reports/iptv-channel-discovery.md)
+
+A successful workflow run does not guarantee that every third-party stream will play on every network. Reports are point-in-time diagnostics and can change as providers update their services.
+
+---
+
+## Search and discovery
+
+BDIX-IPTV brings together Bangladesh IPTV M3U playlists, Bangla TV channels, Indian and Pakistani TV groups, sports and international channels, plus a shared XMLTV EPG. Use the playlist comparison above to choose the collection that matches your viewing preferences.
 
 ---
 
@@ -391,10 +425,6 @@ If BDIX-IPTV is useful, [give the repository a star](https://github.com/saeidrah
 Maintained with ❤️ by [Saeid Rahman](https://github.com/saeidrahmanbd)
 
 <img src="assets/footer.svg" alt="" width="100%">
-
-## License and third-party materials
-
-Original code and documentation in this repository are provided under the [MIT License](LICENSE). Third-party broadcaster names, channel logos, artwork, programme data, trademarks, and stream endpoints are not covered by that licence. See [Third-Party Notices](THIRD-PARTY-NOTICES.md) for the scope clarification.
 
 [⬆ Back to Top](#bdix-iptv)
 </div>
