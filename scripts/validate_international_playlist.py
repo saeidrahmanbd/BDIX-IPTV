@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Validate International playlist structure, attribution, categories and local logo paths."""
-from collections import Counter
+from collections import Counter, defaultdict
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
