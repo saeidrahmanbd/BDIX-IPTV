@@ -13,6 +13,17 @@ on:
       - 'scripts/discovery_schedule_guard.py'
       # EPG config-test fixes can unblock the daily publication gate.
       - 'tests/test_epg_config.py'
+      - '.github/workflows/new-channel-discovery.yml'
+      - '.github/workflows/international-channel-discovery.yml'
+      - '.github/workflows/epg-refresh.yml'
+      - '.github/workflows/iptv-maintenance.yml'
+      - 'scripts/discover_international_channels.py'
+      - 'scripts/validate_discovery_run.py'
+      - 'scripts/validate_international_playlist.py'
+      - 'scripts/international_group_order.py'
+      - 'config/international-group-order.json'
+      - 'tests/test_discovery_run_validation.py'
+      - 'tests/test_international_group_order.py'
   # A completed production writer is a second recovery signal. The watchdog
   # rechecks all due jobs and dispatches only missing/failed work for today's
   # Bangladesh date; per-workflow guards and writer locks prevent duplicates.
@@ -51,14 +62,11 @@ permissions:
 
 jobs:
   recover_missing_discovery:
-    # A watchdog dispatch already evaluates every due workflow in one pass.
-    # Its dispatched workflow_run callbacks must not recursively launch another
-    # full watchdog sweep. Only scheduled production completions are recovery
-    # signals; owner pushes and the watchdog's own dispatches remain covered by
-    # their respective push/schedule/manual entry points.
-    if: >-
-      (github.event_name != 'push' || github.actor != 'github-actions[bot]') &&
-      (github.event_name != 'workflow_run' || github.event.workflow_run.event == 'schedule')
+    # Every completed production writer is a recovery signal, regardless of
+    # whether it started from schedule, manual dispatch, or a policy/code push.
+    # The watchdog is not in its own workflow_run subscription list, so callbacks
+    # cannot recurse. Shared writer locks and Bangladesh-date guards prevent duplicates.
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     # Every completed production writer is a recovery signal, including success:
     # a successful writer may still leave another due workflow unpublished.
     # The guard is idempotent and dispatches only genuinely missing required jobs.
