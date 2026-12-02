@@ -56,8 +56,8 @@ class ReliabilityFoundationTests(unittest.TestCase):
         for item in data["workflows"]:
             source = (WORKFLOWS / item["workflow_file"]).read_text(encoding="utf-8")
             with self.subTest(workflow=item["id"]):
-                top_level = source.split("\\njobs:", 1)[0]
-                writer_jobs = source.split("\\njobs:", 1)[1]
+                top_level = source.split("\njobs:", 1)[0]
+                writer_jobs = source.split("\njobs:", 1)[1]
                 # Keep the active run and one newest pending run per workflow.
                 self.assertIn("concurrency:", top_level)
                 self.assertIn("cancel-in-progress: false", top_level)
@@ -75,7 +75,7 @@ class ReliabilityFoundationTests(unittest.TestCase):
         ):
             source = (WORKFLOWS / filename).read_text(encoding="utf-8")
             with self.subTest(workflow=filename):
-                top_level, jobs = source.split("\\njobs:", 1)
+                top_level, jobs = source.split("\njobs:", 1)
                 self.assertIn("concurrency:", top_level)
                 self.assertIn("cancel-in-progress: false", top_level)
                 self.assertNotIn("queue: max", top_level)
@@ -83,7 +83,7 @@ class ReliabilityFoundationTests(unittest.TestCase):
                 self.assertIn("queue: max", jobs)
 
         xtream = (WORKFLOWS / "check-xtream.yml").read_text(encoding="utf-8")
-        self.assertNotIn("queue: max", xtream.split("\\njobs:", 1)[0])
+        self.assertNotIn("queue: max", xtream.split("\njobs:", 1)[0])
 
     def test_registry_does_not_authorize_playlist_policy_changes(self):
         data = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
