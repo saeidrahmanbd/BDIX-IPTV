@@ -306,9 +306,19 @@ def classify(a, name, group, country, promote_backup=False):
             or group_key in {"religious", "religion", "faith"}):
         return "Review", None, None
 
+    # Indian news is explicitly prohibited even when an old Indian
+    # Entertainment group or provider category obscures the genre.
+    if country == "IN" and (NEWS_RE.search(joined) or group_key == "news"):
+        return "Review", None, None
+
+    # Preserve the established Indian Sports classification for legacy rows;
+    # new discovery is independently restricted by discovery_eligibility().
+    if country == "IN" and SPORTS_RE.search(joined):
+        return "Sports", None, None
+
     # Travelxp is the sole explicitly approved legacy-group exception and is
     # handled before the general curated-group preservation rule.
-    if group in CURATED_PRIMARY_GROUPS and not (
+    if group in CURATED_PRIMARY_GROUPS and group_key != "international" and not (
         country == "IN" and key in {"travelxp", "travelxphd", "travelxpenglish", "travelxpbangla"}
     ):
         return group, infer_kind(name, group, a), None
@@ -344,7 +354,7 @@ def classify(a, name, group, country, promote_backup=False):
     # promotions. Never reclassify an already-curated primary group merely because its
     # genre is not eligible for new discovery (e.g. Australia sports or Qatar sports).
     # Preserve Not Playing as an owner-controlled holding group as well.
-    if group in CURATED_PRIMARY_GROUPS:
+    if group in CURATED_PRIMARY_GROUPS and group_key != "international":
         return group, infer_kind(name, group, a), None
 
         return None, None, "test/VOD/non-TV name"
