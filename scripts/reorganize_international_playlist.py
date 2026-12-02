@@ -343,6 +343,8 @@ def classify(a, name, group, country, promote_backup=False):
         target, reason, code = discovery.discovery_eligibility(queue_attrs, name)
         if target is None:
             return "Review", None, None
+        if target == "Adult":
+            return "Adult", None, None
         genre = discovery.infer_genre(queue_attrs, name)
         kind = "movie" if genre == "Movies" else "music" if genre == "Music" else None
         if not kind or local_logo_path(a.get("tvg-logo", "")) is None:
