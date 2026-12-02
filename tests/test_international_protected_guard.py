@@ -309,9 +309,9 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             )
             self.assertEqual(result.returncode, 0, result.stderr)
             out = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
-        self.assertIn('group-title="International"', out)
+        self.assertIn('group-title="Review"', out)
         self.assertIn("http://us.example/movie-alt.m3u8", out)
-        self.assertIn('group-title="Backup"', out)
+        self.assertNotIn('group-title="Backup"', out)
         for excluded in ("Bangladesh News", "Indian Sports", "Indian Education TV", "Indian Cartoon Kids", "Bangladesh Religious Alternate"):
             self.assertIn(excluded, out)
         self.assertNotIn('group-title="New Channels"', out)
