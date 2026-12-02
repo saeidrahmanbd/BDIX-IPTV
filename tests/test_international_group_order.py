@@ -110,6 +110,26 @@ class InternationalGroupOrderTests(unittest.TestCase):
         with self.assertRaises(SystemExit):
             policy.validate_transition(before, after)
 
+    def test_extract_registry_rejects_a_split_group(self):
+        baseline = policy.load_order()
+        text = (
+            "#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(baseline) + "\\n"
+            + f'#EXTINF:-1 group-title="{baseline[0]}",A\\nhttps://a.example/live\\n'
+            + f'#EXTINF:-1 group-title="{baseline[1]}",B\\nhttps://b.example/live\\n'
+            + f'#EXTINF:-1 group-title="{baseline[0]}",A2\\nhttps://a2.example/live\\n'
+        )
+        with self.assertRaisesRegex(SystemExit, "split across playlist rows"):
+            policy.extract_registry(text)
+
+    def test_group_order_validator_has_a_command_line_entry_point(self):
+        import ast
+        tree = ast.parse((ROOT / "scripts" / "international_group_order.py").read_text(encoding="utf-8"))
+        self.assertTrue(any(
+            isinstance(node, ast.If)
+            and isinstance(node.test, ast.Compare)
+            and "__main__" in ast.dump(node.test)
+            for node in tree.body
+        ))
 
 if __name__ == "__main__":
     unittest.main()
