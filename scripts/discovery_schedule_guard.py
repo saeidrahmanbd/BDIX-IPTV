@@ -316,7 +316,7 @@ def should_current_run_execute(
     current_id = int(current_run_id)
     todays = runs_for_date(runs, target_date)
     current = next((run for run in todays if int(run.get("id") or -1) == current_id), None)
-    if current is None:
+    if current is None or not is_production_run(current):
         return False
 
     others = [run for run in todays if int(run.get("id") or -1) != current_id and is_production_run(run)]
