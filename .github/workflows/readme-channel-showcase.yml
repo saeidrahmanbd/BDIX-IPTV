@@ -15,6 +15,7 @@ permissions:
 concurrency:
   group: iptv-playlist-main-writer-v5
   cancel-in-progress: false
+  queue: max
 
 jobs:
   refresh:
