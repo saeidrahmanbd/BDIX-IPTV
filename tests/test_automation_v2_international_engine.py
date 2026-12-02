@@ -48,23 +48,23 @@ class InternationalCandidateEngineTests(unittest.TestCase):
         changed=build_candidate(BASE,[GroupChange(0,"Bangladesh","verified Review recovery")])
         assert_international_existing_rows_preserved(BASE,changed)
 
-    def test_preservation_guard_allows_new_rows_only_in_manual_review_queues(self):
+    def test_preservation_guard_allows_new_rows_in_permanent_groups(self):
         candidate=(
             '#EXTM3U\n'
             '#EXTINF:-1 tvg-id="x" tvg-chno="1" group-title="Bangladesh",A\nhttps://a.example/a.m3u8\n'
-            '#EXTINF:-1 tvg-id="new" group-title="New Channels",New\nhttps://new.example/live\n'
+            '#EXTINF:-1 tvg-id="new" group-title="International",New\nhttps://new.example/live\n'
             '#EXTINF:-1 tvg-id="y" tvg-chno="2" group-title="Nepal",B\nhttps://b.example/b.m3u8\n'
         )
         assert_international_existing_rows_preserved(BASE,candidate)
 
-    def test_preservation_guard_rejects_new_primary_row(self):
-        candidate=BASE+'#EXTINF:-1 tvg-id="new" group-title="Nepal",New\nhttps://new.example/live\n'
-        with self.assertRaisesRegex(ValueError,"outside manual-review queues"):
+    def test_preservation_guard_rejects_obsolete_discovery_queue_row(self):
+        candidate=BASE+'#EXTINF:-1 tvg-id="new" group-title="New Channels",New\nhttps://new.example/live\n'
+        with self.assertRaisesRegex(ValueError,"obsolete discovery queue"):
             assert_international_existing_rows_preserved(BASE,candidate)
 
 
     def test_preservation_guard_rejects_duplicate_existing_url_in_review_queue(self):
-        candidate=BASE+'#EXTINF:-1 tvg-id="x" group-title="New Channels",Duplicate\nhttps://a.example/a.m3u8\n'
+        candidate=BASE+'#EXTINF:-1 tvg-id="x" group-title="International",Duplicate\nhttps://a.example/a.m3u8\n'
         with self.assertRaisesRegex(ValueError,"duplicated or displaced"):
             assert_international_existing_rows_preserved(BASE,candidate)
 
