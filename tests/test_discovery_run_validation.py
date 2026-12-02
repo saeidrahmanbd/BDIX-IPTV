@@ -1026,8 +1026,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
     def test_baseline_guard_allows_only_five_channel_country_group_promotions(self):
         import validate_discovery_run as validation
 
-        before_text = "#EXTM3U\\n" + "".join(
-            f'#EXTINF:-1 tvg-id="MK{i}.mk" tvg-country="MK" tvg-content="Movies" group-title="International" tvg-name="North Macedonia Movie {i}",North Macedonia Movie {i}\\nhttps://example.org/mk{i}.m3u8\\n'
+        before_text = "#EXTM3U\n" + "".join(
+            f'#EXTINF:-1 tvg-id="MK{i}.mk" tvg-country="MK" tvg-content="Movies" group-title="International" tvg-name="North Macedonia Movie {i}",North Macedonia Movie {i}\nhttps://example.org/mk{i}.m3u8\n'
             for i in range(1, 6)
         )
         after_text = before_text.replace('group-title="International"', 'group-title="North Macedonia"')
