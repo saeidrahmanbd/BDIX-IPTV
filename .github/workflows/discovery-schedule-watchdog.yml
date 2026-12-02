@@ -55,12 +55,10 @@ permissions:
 
 jobs:
   recover_missing_discovery:
-    # Successful workflow_run callbacks are noisy and can fan out one watchdog
-    # per completed writer. Job-level concurrency means skipped callbacks do not
-    # occupy the recovery queue; actual checks remain serialized and idempotent.
-    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'failure' }}
+    # Every completed production writer is a recovery signal, including success:
+    # a successful writer may still leave another due workflow unpublished.
+    # The guard is idempotent and dispatches only genuinely missing required jobs.
     # Keep one active check and only the newest pending callback/checkpoint.
-    # An unbounded queue of failure callbacks can starve scheduled recovery.
     concurrency:
       # Keep scheduled recovery independent from noisy push/workflow_run callbacks.
       # Each class retains one active check and one newest pending check.

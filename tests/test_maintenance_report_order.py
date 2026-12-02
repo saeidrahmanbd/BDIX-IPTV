@@ -68,6 +68,14 @@ class MaintenanceReportOrderTests(unittest.TestCase):
             self.assertIsNotNone(match, f"{filename}: full workflow must serialize its daily guard")
             self.assertEqual(match.group(1), group)
 
+    def test_watchdog_rechecks_successful_and_failed_writer_callbacks(self):
+        watchdog = (ROOT / ".github" / "workflows" / "discovery-schedule-watchdog.yml").read_text(encoding="utf-8")
+        self.assertIn("  workflow_run:", watchdog)
+        self.assertIn("types: [completed]", watchdog)
+        self.assertNotIn("github.event.workflow_run.conclusion == 'failure'", watchdog)
+        self.assertIn("Every completed production writer is a recovery signal", watchdog)
+        self.assertIn("Dispatch only workflows with no successful required job", watchdog)
+
     def test_workflow_run_references_match_real_workflow_names(self):
         workflow_sources = {}
         actual_names = set()
