@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-12-02T12:18:26+06:00** (Asia/Dhaka)
+Generated: **2026-12-02T16:18:07+06:00** (Asia/Dhaka)
 
 - Sources: Bangladesh + India + Pakistan iptv-org country feeds
 - **Discovery scope: Bangladesh, India and Pakistan. Candidate country must resolve from corroborated ID, source-feed and declared-country evidence; conflicting or unresolved country evidence is held out of automatic queues.**
@@ -56,13 +56,14 @@ Generated: **2026-12-02T12:18:26+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-12-02T12:18:27+06:00
+- Run timestamp: 2026-12-02T16:18:08+06:00
 - Mode: iptv
-- New entries and discovery queues probed: 1
+- New discovery entries probed: 1
 - Verified live media responses: 0
-- Verified new primary channels retained in New Channels: 0
-- Verified alternate streams retained in New Backups: 0
+- Verified new primary channels added to permanent groups: 0
+- Verified alternate streams retained in Backup: 0
 - Inconclusive candidates retained for manual review: 0
+- Inconclusive new International candidates moved to Review: 0
 - Unverified backup streams moved to Review: 0
 - Definitively dead new candidates removed: 1
 - Duplicate newly discovered stream entries removed: 0
@@ -75,7 +76,7 @@ Generated: **2026-12-02T12:18:26+06:00** (Asia/Dhaka)
 
 ## Final validation
 
-- Run timestamp: 2026-12-02T12:18:28+06:00
+- Run timestamp: 2026-12-02T16:18:08+06:00
 - Validation status: PASS
 - New manual-review candidates retained: 0
 - New malformed EXTINF/URL pairs: 0
