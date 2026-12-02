@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-02T10:28:08.448623+00:00**
-Source playlist SHA-256: **8544307980c7978e5cbb61f345e385c37f416a0074d26873575cbca67b390d55**
+Generated: **2026-12-02T10:35:01.468231+00:00**
+Source playlist SHA-256: **f27ddda5daa2a2e788b90bc3b24393b9c04e9dbd78fd68c9610d19123cbb96b1**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -13,7 +13,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **1**
-- Cross-queue same-ID name variants (review): **3**
+- Cross-queue same-ID name variants (review): **2**
 - Cross-queue normalized-name/different-ID groups (review): **16**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
@@ -23,7 +23,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - External logo references (review only): **0**
 - Logo references checked: **1635**
 - Duplicate primary identities: **0**
-- Potential near-duplicate primary name groups (review only): **12**
+- Potential near-duplicate primary name groups (review only): **11**
 - Primary channel-number collisions: **0**
 - Primary channel-number sequence issues (review only): **191**
 - Primary entries missing channel numbers: **0**
@@ -70,7 +70,6 @@ Canonical registry matches the permanent IPTV category order.
 These diagnostics include canonical and review groups. Name/ID differences can be legitimate; this section does not merge identities, remove entries, or print stream URLs.
 
 - Same ID sanandatv.in: Sananda [Backup]; Sananda [Indian Bangla]; Sananda TV [Review]
-- Same ID starplus.in@hd: Star Plus [Backup]; Star Plus HD [Indian Entertainment]
 - Same ID zeebangla.in@hd: Zee Bangla [Backup]; Zee Bangla [Indian Bangla]; Zee Bangla HD (720p) [New Backups]
 
 - Same normalized name: Amar Bangla [aamarbangla.in] (Indian Bangla); Amar Bangla [amarbangla.bd] (Bangladesh)
@@ -87,7 +86,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same normalized name: Peace TV Urdu [peacetvurdu.ae@sd] (Religious); Peace TV Urdu [peacetvurdu.in] (Review)
 - Same normalized name: RTV [rtv.bd] (Backup); RTV [rtv.bd] (Bangladesh); RTV [rtv.bd@sd] (Review)
 - Same normalized name: Sananda TV [custom.sananda-tv] (Backup); Sananda TV [custom.sananda-tv] (Indian Bangla); Sananda TV [sanandatv.in] (Review)
-- Same normalized name: Star Plus [starplus.in] (Indian Entertainment); Star Plus [starplus.in@hd] (Backup)
+- Same normalized name: Star Plus [starplus.in] (Indian Entertainment); Star Plus [starplus.in@hd] (Backup); Star Plus [starplus.in@hd] (Indian Entertainment)
 - Same normalized name: Zee Bangla [zeebangla.in@hd] (Backup); Zee Bangla [zeebangla.in@hd] (Indian Bangla); Zee Bangla [zeebangla.in@sd] (Review)
 
 ## Duplicate IDs
@@ -1091,7 +1090,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Star Jalsha — Backup — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/58.m3u8
 - Star Jalsha — Backup — https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8
 ### starplus.in@hd (2 streams)
-- Star Plus HD — Indian Entertainment — http://38.96.178.205/STARPLUS/index.m3u8
+- Star Plus — Indian Entertainment — http://38.96.178.205/STARPLUS/index.m3u8
 - Star Plus — Backup — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/53.m3u8
 ### starsports2.in (2 streams)
 - Star Sports 2 — Sports — https://tvsen7.aynaott.com/ssport2hd/index.m3u8
@@ -1218,7 +1217,6 @@ None.
 - Sport (Slovakia) [sport.sk@sd] (Sports); Sport TV [custom.sporttv] (Sports)
 - Sport 1 (Hungary) [custom.sport1hungary] (Sports); Sport1 (Czech Republic) [sport1.cz@sd] (Sports)
 - Sport 2 (Hungary) [custom.sport2hungary] (Sports); Sport 2 (Ukraine) [sport2.ua@sd] (Sports); Sport2 (Czech Republic) [sport2.cz@sd] (Sports)
-- Star Plus [starplus.in] (Indian Entertainment); Star Plus HD [starplus.in@hd] (Indian Entertainment)
 
 These are review suggestions only. The audit does not merge identities, change channel order, or remove streams.
 
@@ -1272,7 +1270,7 @@ None.
 - **South Vision** — expected channel number a number above 922, found 357
 - **Star Bharat** — expected channel number a number above 933, found 923
 - **Star Maa** — expected channel number a number above 923, found 359
-- **Star Plus HD** — expected channel number a number above 924, found 360
+- **Star Plus** — expected channel number a number above 924, found 360
 - **UTV Palakkad** — expected channel number a number above 925, found 376
 - **Vision Punjab** — expected channel number a number above 381, found 158
 - **Zee Kannada** — expected channel number a number above 926, found 386

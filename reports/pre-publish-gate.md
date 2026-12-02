@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-02T10:28:09+00:00**
-Source playlist SHA-256: **8544307980c7978e5cbb61f345e385c37f416a0074d26873575cbca67b390d55**
+Generated: **2026-12-02T10:35:02+00:00**
+Source playlist SHA-256: **f27ddda5daa2a2e788b90bc3b24393b9c04e9dbd78fd68c9610d19123cbb96b1**
 
 Status: **PASS**
 
@@ -22,8 +22,8 @@ Status: **PASS**
 - Permanently banned channel entries across all IPTV groups: **0**
 - Primary entries missing channel numbers: **0**
 - Primary channel-number sequence issues (non-blocking; existing row order is protected): **191**
-- Numbered review entries: **513**
-- Same-ID metadata name conflicts: **1**
+- Numbered review entries: **0**
+- Same-ID metadata name conflicts: **0**
 - Orphan Backup entries: **3**
 - Active rows with incomplete required metadata: **32**
 - tvg-id/channel-id inconsistencies: **0**
@@ -36,7 +36,7 @@ Status: **PASS**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
 - Entries removed this run: **0**
-- Entries modified this run: **0**
+- Entries modified this run: **1**
 
 ## Protected-queue policy
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
@@ -60,8 +60,6 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 - orphan Backup entries awaiting owner review: 3
 - active entries with incomplete identity/country/logo metadata: 32
 - entries missing tvg-language: 17
-- Backup/Review/discovery entries still numbered: 513
-- same-ID metadata name conflicts: 1
 - raw resolution/geoblock tags in channel names: 16
 - missing logos: 7
 - New queue candidates pending owner review: 2
@@ -75,7 +73,7 @@ These entries have no verified local logo available yet. They remain in the revi
 
 ## Metadata conflicts
 
-- **starplus.in@hd** — Star Plus HD [Indian Entertainment]; Star Plus [Backup]
+None.
 
 ## Raw name tags
 

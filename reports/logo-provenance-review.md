@@ -1,14 +1,14 @@
 # Logo Provenance Review
 
-Generated: **2026-12-02T10:29:30+00:00**
+Generated: **2026-12-02T10:36:27+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **8544307980c7978e5cbb61f345e385c37f416a0074d26873575cbca67b390d55**
-- International-Playlist.m3u SHA-256: **155a5c837732d8b8872ab11fb06455bc1e83db6f9cdea2ac1d7ba869d1c2f63b**
+- IPTV-Playlist.m3u SHA-256: **f27ddda5daa2a2e788b90bc3b24393b9c04e9dbd78fd68c9610d19123cbb96b1**
+- International-Playlist.m3u SHA-256: **1a9991d5937768a2607ba8d3cf96bf67b6d963f943cac64f85e2aef1eede5da9**
 
 ## Provenance status by playlist
 
@@ -156,7 +156,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | ptc-punjabi.png | PTC Punjabi | PTCPunjabi.in@SD |
 | ptc-punjabi.png | PTC Punjabi Canada | PTCPunjabiCanada.ca |
 | repaired-star-plus-166000bdde.png | Star Plus | StarPlus.in |
-| repaired-star-plus-166000bdde.png | Star Plus, Star Plus HD | StarPlus.in@HD |
+| repaired-star-plus-166000bdde.png | Star Plus | StarPlus.in@HD |
 | setanta-sports-1-eurasia.png | Setanta Sport Moldova | custom.setantasportmoldova |
 | setanta-sports-1-eurasia.png | Setanta Sport Premium UA | custom.setantasportpremiumua |
 | setanta-sports-1-eurasia.png | Setanta Sport Qazaqstan | custom.setantasportqazaqstan |
