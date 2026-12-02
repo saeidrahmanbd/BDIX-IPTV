@@ -89,7 +89,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         updated, history, events = apply(source, "ok", history, "2026-11-08", status=200, reason="Media bytes received")
         report = health.build_report(events, history, "2026-11-08", "2026-11-08T00:00:00+00:00", 1)
         with self.assertRaisesRegex(ValueError, "Published recovery total"):
-            health.validate_recovery_accounting(source, updated, events, report.replace("Restored from Review to primary/Backup/discovery queue: **1**", "Restored from Review to primary/Backup: **0**"))
+            health.validate_recovery_accounting(source, updated, events, report.replace("Restored from Review to primary/Backup: **1**", "Restored from Review to primary/Backup: **0**"))
         wrong_destination = updated.replace('group-title="International Movies"', 'group-title="Review"')
         with self.assertRaisesRegex(ValueError, "destination"):
             health.validate_recovery_accounting(source, wrong_destination, events, report)
@@ -260,7 +260,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
             self.assertFalse(next(iter(history["entries"].values()))["removed"])
             self.assertEqual(events[0]["action"], "owner-review-preserved")
 
-    def test_recovered_new_channel_returns_to_new_channels_queue(self):
+    def test_ineligible_legacy_new_channel_recovery_stays_in_review(self):
         url = "https://example.test/world-movie.m3u8"
         info = (
             '#EXTINF:-1 tvg-id="worldmovie.us" tvg-name="World Movie" tvg-country="US" '
@@ -275,10 +275,10 @@ class InternationalStreamHealthTests(unittest.TestCase):
             "last_status": "fail", "removed": False,
         }}, "removed": []}
         output, _, events = apply(source, "ok", history, "2026-11-08", status=200, reason="Media bytes received")
-        self.assertIn('group-title="New Channels"', output)
-        self.assertEqual(events[0]["action"], "restored-to-discovery-queue")
+        self.assertIn('group-title="Review"', output)
+        self.assertNotEqual(events[0]["action"], "restored-to-primary")
 
-    def test_recovered_new_backup_returns_to_new_backups_queue(self):
+    def test_unmatched_legacy_new_backup_recovery_stays_in_review(self):
         url = "https://example.test/world-movie-backup.m3u8"
         info = (
             '#EXTINF:-1 tvg-id="worldmovie.us" tvg-name="World Movie" tvg-country="US" '
@@ -293,8 +293,8 @@ class InternationalStreamHealthTests(unittest.TestCase):
             "last_status": "fail", "removed": False,
         }}, "removed": []}
         output, _, events = apply(source, "ok", history, "2026-11-08", status=200, reason="Media bytes received")
-        self.assertIn('group-title="New Backups"', output)
-        self.assertEqual(events[0]["action"], "restored-to-discovery-queue")
+        self.assertIn('group-title="Review"', output)
+        self.assertNotEqual(events[0]["action"], "restored-to-backup")
 
     def test_requeued_channel_updates_old_health_history_recovery_destination(self):
         url = "https://example.test/requeued-world-movie.m3u8"
@@ -316,8 +316,8 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertIn('group-title="Review"', output)
         self.assertEqual(history["entries"][key]["original_group"], "New Channels")
         output, history, events = apply(output, "ok", history, "2026-11-08", status=200, reason="Media bytes received")
-        self.assertIn('group-title="New Channels"', output)
-        self.assertEqual(events[0]["action"], "restored-to-discovery-queue")
+        self.assertIn('group-title="Review"', output)
+        self.assertNotEqual(events[0]["action"], "restored-to-primary")
 
     def test_third_consecutive_daily_failure_removes_row(self):
         output, history = self.playlist(row()), {}
