@@ -1,6 +1,6 @@
 name: International Channel Discovery
 
-# Fashion TV exception, probe-safe ordering and unique exact-logo verification: 2026-11-23.
+# Append-only International discovery; strict worldwide Movies/Music-only policy.
 
 # Post-merge verification rerun: 2026-11-23 validator wording compatibility fix.
 
@@ -13,9 +13,8 @@ concurrency:
   group: international-channel-discovery-run-v1
   cancel-in-progress: false
   queue: max
-# [manual-international-discovery] Owner-approved one-time reorganization after orphan-migration policy merge.
 # Dedicated International discovery and country/genre grouping owner.
-# Candidates and reorganization are validated before the playlist is published.
+# New candidates are appended without rewriting or reordering existing playlist rows.
 on:
   push:
     branches: [main]
@@ -28,7 +27,6 @@ on:
       - 'scripts/validate_international_playlist.py'
       - 'scripts/validate_discovery_run.py'
       - 'tests/test_discovery_run_validation.py'
-      - 'scripts/reorganize_international_playlist.py'
       - 'scripts/international_group_order.py'
       - 'config/international-group-order.json'
       - 'tests/test_international_group_order.py'
@@ -73,7 +71,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          ref: main
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.12'
@@ -88,7 +86,7 @@ jobs:
       - name: Test permanent International group order
         run: python -m unittest discover -s tests -p 'test_international_group_order.py'
       - name: Compile discovery and validation scripts
-        run: python -m py_compile scripts/country_verification.py scripts/discover_international_channels.py scripts/reorganize_international_playlist.py scripts/validate_international_playlist.py scripts/validate_discovery_run.py scripts/verify_international_protected.py scripts/international_group_order.py
+        run: python -m py_compile scripts/country_verification.py scripts/discover_international_channels.py scripts/validate_international_playlist.py scripts/validate_discovery_run.py scripts/verify_international_protected.py scripts/international_group_order.py
 
   discover:
     needs: [daily_guard, policy_tests]
@@ -124,8 +122,6 @@ jobs:
         run: |
           cp International-Playlist.m3u /tmp/International-Playlist.before.m3u
           python scripts/verify_international_protected.py snapshot
-      - name: Reorganize existing International rows and promote eligible orphan backups
-        run: python scripts/reorganize_international_playlist.py
       - name: Discover only Movies/Music channels and eligible backup streams
         run: python scripts/discover_international_channels.py
       - name: Enforce required playlist attribution
@@ -134,7 +130,7 @@ jobs:
         run: python scripts/validate_discovery_run.py probe International-Playlist.m3u reports/international-channel-discovery.md /tmp/International-Playlist.before.m3u international
       - name: Validate International playlist and discovery queues
         id: validate_international_playlist
-        run: python scripts/validate_international_playlist.py
+        run: python scripts/validate_international_playlist.py --baseline /tmp/International-Playlist.before.m3u
       - name: Verify protected International stream URLs survived reorganization
         id: verify_international_protected
         run: python scripts/verify_international_protected.py verify
