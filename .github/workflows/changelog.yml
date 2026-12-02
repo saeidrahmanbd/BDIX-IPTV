@@ -1,5 +1,10 @@
 name: Changelog
 
+# Coalesce repeated workflow-completion callbacks; keep one active and newest pending changelog run.
+concurrency:
+  group: changelog-${{ github.ref }}
+  cancel-in-progress: false
+
 on:
   workflow_run:
     workflows: ["IPTV Playlist Update"]

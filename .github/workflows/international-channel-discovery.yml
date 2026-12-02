@@ -12,9 +12,9 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 # two simultaneous manual dispatches can each see the other as active and both
 # skip the discover job (mutual-exclusion race).
 concurrency:
+  # Coalesce duplicate pushes/callbacks into one active run and one newest pending run.
   group: international-channel-discovery-run-v1
   cancel-in-progress: false
-  queue: max
 # Dedicated International discovery and country/genre grouping owner.
 # New candidates are appended without rewriting or reordering existing playlist rows.
 on:

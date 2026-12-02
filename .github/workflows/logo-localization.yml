@@ -1,4 +1,10 @@
 name: IPTV Logo Localization
+
+# Coalesce duplicate manual requests while allowing the active logo-only writer to finish.
+concurrency:
+  group: iptv-logo-localization-manual-${{ github.ref }}
+  cancel-in-progress: false
+
 # Isolated, non-destructive logo-only pass. It never changes stream URLs,
 # channel IDs, group assignments, channel numbers, or playlist row order.
 

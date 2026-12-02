@@ -1,5 +1,10 @@
 name: Playlist Logo Repair and Localization
 run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recovery' || github.workflow }}
+
+# Coalesce repeated push/workflow-completion callbacks without cancelling active localization.
+concurrency:
+  group: playlist-logo-localization-${{ github.ref }}
+  cancel-in-progress: false
 # [logo-diagnostic] Emit exact invalid logo references and provenance mismatch reasons.
 # [manual-logo-localization] Owner-requested retry after correcting post-conversion provenance lookup.
 # [manual-logo-localization] Trigger a genuine manual retry recognized by the shared Bangladesh-date guard.

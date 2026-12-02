@@ -6,10 +6,11 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 
 # Serialize the full run, including the daily guard, so simultaneous manual
 # refreshes cannot mutually skip before reaching the shared playlist writer queue.
+# Keep one active refresh plus one newest pending refresh; never queue stale rebuilds.
+# The shared writer job lock below still waits for any active playlist writer.
 concurrency:
   group: epg-refresh-run-v1
   cancel-in-progress: false
-  queue: max
 
 on:
   push:
