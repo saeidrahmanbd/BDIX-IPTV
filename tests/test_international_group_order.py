@@ -83,6 +83,21 @@ class InternationalGroupOrderTests(unittest.TestCase):
         )
         self.assertNotIn("not playing", forbidden)
 
+    def test_permanent_contract_excludes_discovery_queue_categories(self):
+        baseline = policy.load_order()
+        normalized = {group.casefold() for group in baseline}
+        self.assertNotIn("new channels", normalized)
+        self.assertNotIn("new backups", normalized)
+        validator = (ROOT / "scripts" / "validate_international_playlist.py").read_text(encoding="utf-8")
+        self.assertNotIn('"New Channels", "New Backups"', validator)
+        self.assertIn('"Review", "Backup"', validator)
+
+    def test_permanent_groups_accept_new_rows_without_discovery_queues(self):
+        baseline = policy.load_order()
+        registry = baseline + ["Newly Approved Country"]
+        present = ["Indian Movies", "Review", "Backup"]
+        self.assertTrue(policy.validate_order(registry, present))
+
     def test_candidate_transition_rejects_reordered_rows(self):
         baseline = policy.load_order()
         header = "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(baseline) + "\n"
