@@ -629,7 +629,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn('group-title="Backup"', output)
             result = report.read_text(encoding="utf-8")
             self.assertIn("Verified primary channels retained in permanent groups: 1", result)
-            self.assertIn("verified alternate streams retained in Backup: 1", result)
+            self.assertIn("Verified alternate streams retained in Backup: 1", result)
 
     def test_international_probe_keeps_valid_permanent_group_candidate_without_logo(self):
         import tempfile
