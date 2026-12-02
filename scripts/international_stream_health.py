@@ -472,6 +472,13 @@ def _review_recovery_target(info: str, original_group: str,
     primary_groups.update({"international movies", "international music"})
     if original_key in primary_groups:
         target = original_group.strip()
+        if original_key in {"international movies", "international music"}:
+            if country == "PK":
+                target = "Pakistani" if len(country_ids.get(country, set())) + 1 >= 5 else "International"
+            elif country not in {"BD", "IN", "ZZ"}:
+                target = (international_policy.country_group(country)
+                          if len(country_ids.get(country, set())) + 1 >= 5
+                          else "International")
         # The stream checker has independently verified that this endpoint works.
         # Its recorded original primary group is trusted owner-curated provenance.
         # Do not reapply the stricter NEW-discovery eligibility filter here: that
