@@ -16,8 +16,8 @@ LOGOS = Path("logos")
 RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
 ATTR_RE = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 FIXED = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani"]
-TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "New Channels", "New Backups", "Backup"]
-FORBIDDEN = {"international movies", "international music", "backups", "test"}
+TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "Backup"]
+FORBIDDEN = {"international movies", "international music", "backups", "test", "new channels", "new backups", "new backup"}
 BD_TZ = ZoneInfo("Asia/Dhaka")
 
 
@@ -89,10 +89,10 @@ GENRE_GROUPS_WITH_FOREIGN_RESTRICTIONS = {"news","religious","documentary & wild
 def genre_group_policy_error(a, name, group):
     """Enforce the same country-specific policy used by discovery and recovery."""
     key=(group or "").strip().casefold()
-    # Review/Backup/discovery queues are quarantined from Xtream; preserve their legacy rows for audit.
+    # Review and Backup are operational holding groups; obsolete discovery queues are forbidden.
     if key == "fashion tv":
         return "" if discovery.FASHION_RE.search(name) else "Fashion TV group contains a non-Fashion TV channel"
-    if key in {"backup","review","new channels","new backups","new backup","adult","test"}:
+    if key in {"backup","review","adult","test"}:
         return ""
     fixed_country = {
         "bangladesh":"BD", "pakistani":"PK", "indian bangla":"IN",
@@ -248,18 +248,33 @@ def main(argv=None):
                 # Keep country identity authoritative here; do not block maintenance merely
                 # because a legacy country group contains sports/news/general TV.
                 code = country_group_labels.get(group_key, "PK")
-            if group_key in {"international", "new channels", "new backup", "new backups"}:
-                target, reason, code = discovery.discovery_eligibility(a, name, allow_legacy_group=(group_key == "international"))
-                genre_primary = group_key in {"news", "sports", "kids", "religious", "documentary & wildlife", "fashion tv"}
-                # Existing curated genre groups may contain foreign channels imported
-                # from IPTV-Playlist.m3u. This validator exception does not alter the
-                # separate new-channel discovery policy.
-                if target is None and not genre_primary:
-                    raise SystemExit(f"Channel violates country/content policy in {group}: {name!r} ({reason or 'not eligible'}).")
-                if code not in {"BD", "IN", "PK"} and target not in {"News", "Sports", "Kids", "Religious", "Documentary & Wildlife", "Fashion TV"}:
-                    content = (a.get("tvg-content") or "").strip().casefold()
-                    if content not in {"movies", "movie", "music", "musics"}:
-                        raise SystemExit(f"Non-Bangladesh/India/Pakistan entry is not tagged Movies/Music: {name!r} in {group!r}.")
+            if args.baseline and is_new:
+                if group_key in {"new channels", "new backup", "new backups"}:
+                    raise SystemExit(f"Obsolete International discovery queue group is forbidden: {group!r} ({name}).")
+                stream_for_policy = next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
+                if not discovery.safe_url(stream_for_policy):
+                    raise SystemExit(f"New International discovery row has an unsafe or tokenized URL: {name!r}.")
+                if group_key == "backup":
+                    represented = discovery.existing_primary_index(blocks)
+                    if discovery.norm(name) not in represented:
+                        raise SystemExit(f"New Backup stream has no represented primary identity: {name!r}.")
+                elif group_key != "review":
+                    target, reason, code = discovery.discovery_eligibility(a, name)
+                    if target is None:
+                        raise SystemExit(f"New International channel violates discovery policy: {name!r} ({reason or 'not eligible'}).")
+                    country_primary_ids = defaultdict(set)
+                    for candidate_block in blocks:
+                        candidate_attrs = attrs(candidate_block[0])
+                        candidate_group = candidate_attrs.get("group-title", "").strip()
+                        candidate_code = discovery.country_code(candidate_attrs)
+                        if candidate_code in discovery.ISO_CODES and discovery.counts_toward_country_group(candidate_group, candidate_code):
+                            identity = discovery.primary_identity(candidate_attrs, (candidate_attrs.get("tvg-name") or candidate_block[0].rsplit(",", 1)[-1]).strip())
+                            if identity:
+                                country_primary_ids[candidate_code].add(identity)
+                    qualified = discovery.qualified_country_groups(country_primary_ids)
+                    expected_group = discovery.primary_target(target, code, qualified)
+                    if group != expected_group:
+                        raise SystemExit(f"New International channel is in {group!r}; expected permanent group {expected_group!r}: {name!r}.")
             genre_issue = genre_group_policy_error(a, name, group)
             if genre_issue:
                 raise SystemExit(
@@ -277,8 +292,7 @@ def main(argv=None):
         ]
         if len(stream_rows) != 1:
             raise SystemExit(f"Expected exactly one URL row for {name!r}; found {len(stream_rows)}.")
-        if group_key in {"new channels", "new backup", "new backups"} and (not args.baseline or is_new) and not discovery.safe_url(stream_rows[0]):
-            raise SystemExit(f"Manual-review queue contains an unsafe or tokenized URL: {name!r}.")
+
         urls.append(normalized_stream_url(stream_rows[0]))
 
         logo = a.get("tvg-logo", "").strip()
