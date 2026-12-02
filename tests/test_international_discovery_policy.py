@@ -67,7 +67,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         index = discovery.existing_primary_index(blocks)
         self.assertNotIn(discovery.norm("Star Gold"), index)
         self.assertNotIn(discovery.norm("Star Movies Select"), index)
-        self.assertIn(discovery.norm("New Candidate"), index)
+        self.assertNotIn(discovery.norm("New Candidate"), index)
         self.assertNotIn(discovery.norm("Queued Alternate"), index)
         self.assertNotIn(discovery.norm("Ignored Test"), index)
 
@@ -333,11 +333,11 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertTrue(intl_validator.genre_group_policy_error({"tvg-country":"US"}, "World Music", "Fashion TV"))
         self.assertEqual(reorg.classify({"tvg-country":"US"}, "Fashion TV", "Fashion TV", "US")[0], "Fashion TV")
         self.assertIsNone(discovery.discovery_eligibility({"tvg-country":"US","group-title":"Fashion"}, "Fashion TV")[0])
-    def test_ineligible_manual_discovery_queue_rows_move_to_review(self):
-        attrs={"tvg-id":"Sports.us","tvg-country":"US","group-title":"New Channels"}
-        self.assertEqual(reorg.classify(attrs,"World Sports","New Channels","US")[0],"Review")
-        unknown={"tvg-id":"unknown","group-title":"New Backups"}
-        self.assertEqual(reorg.classify(unknown,"Ambiguous Movie","New Backups","ZZ")[0],"Review")
+    def test_ineligible_international_discovery_candidates_are_rejected(self):
+        attrs={"tvg-id":"Sports.us","tvg-country":"US","group-title":"International"}
+        self.assertIsNone(discovery.discovery_eligibility(attrs,"World Sports")[0])
+        unknown={"tvg-id":"unknown","group-title":"International","tvg-country":"ZZ"}
+        self.assertIsNone(discovery.discovery_eligibility(unknown,"Ambiguous Movie")[0])
     def test_reorganization_uses_country_specific_genre_policy(self):
         self.assertEqual(reorg.classify({"tvg-id":"Channel24.bd"}, "Channel 24", "News", "BD")[0], "Bangladesh")
         self.assertEqual(reorg.classify({"tvg-id":"Faith.pk"}, "Faith TV", "Religious", "PK")[0], "Religious")
