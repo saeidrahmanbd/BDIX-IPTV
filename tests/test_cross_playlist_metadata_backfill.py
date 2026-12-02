@@ -3,10 +3,26 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from backfill_cross_playlist_metadata import backfill_text
+from backfill_cross_playlist_metadata import backfill_text, refresh_iptv_backfill_report_fingerprint
 
 
 class CrossPlaylistMetadataBackfillTests(unittest.TestCase):
+    def test_cross_playlist_backfill_refreshes_final_iptv_report_fingerprint(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as directory:
+            report = Path(directory) / "iptv-metadata-backfill.md"
+            report.write_text(
+                "# IPTV Playlist Metadata Backfill\\n"
+                "Before playlist SHA-256: **" + "0" * 64 + "**\\n"
+                "After playlist SHA-256: **" + "1" * 64 + "**\\n",
+                encoding="utf-8",
+            )
+            final_hash = "a" * 64
+            self.assertTrue(refresh_iptv_backfill_report_fingerprint(final_hash, report))
+            content = report.read_text(encoding="utf-8")
+            self.assertIn("After playlist SHA-256: **" + final_hash + "**", content)
+            self.assertIn("Final playlist fingerprint refreshed after cross-playlist metadata reconciliation", content)
+
     def test_dedicated_country_group_fills_country_and_channel_id_from_tvg_id(self):
         source = (
             '#EXTINF:-1 tvg-id="Example.de" tvg-name="Example" group-title="Germany",Example\n'
