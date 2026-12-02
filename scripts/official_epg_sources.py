@@ -195,7 +195,10 @@ def fetch_hum_tv_programmes(now=None):
 
 
 ARY_DAY_HEADER_RE = re.compile(
-    r"\b(monday|tuesday|wednesday|thursday|friday|saturday|sunday)\s+\d+\s+shows\b",
+    # The live schedule has rendered the day/count/label in adjacent inline
+    # nodes on some builds (e.g. "Monday4shows"). Permit omitted separators
+    # while still requiring a weekday and an explicit show count.
+    r"\b(monday|tuesday|wednesday|thursday|friday|saturday|sunday)\s*\d+\s*shows?\b",
     re.I,
 )
 ARY_BLOCK_TAGS = {
