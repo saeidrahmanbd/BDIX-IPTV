@@ -100,7 +100,7 @@ def baseline_entries_preserved(before_entries, current_entries, allow_internatio
     }
 
     def without_group(extinf):
-        return re.sub(r'\\s+group-title="[^"]*"', "", extinf)
+        return re.sub(r'\s+group-title="[^"]*"', "", extinf)
 
     unmatched = list(enumerate(current_entries))
     matched_positions = defaultdict(list)
