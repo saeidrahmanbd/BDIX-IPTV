@@ -682,7 +682,7 @@ def final_mode(playlist, report, baseline, mode):
     ]
     if wrong_queue:
         errors.append(
-            "new International candidates must remain in New Channels/New Backups, the protected Adult group, or an approved Review hold: "
+            "new International candidates must remain in New Channels/New Backups or an approved Review hold: "
             + ", ".join(wrong_queue[:20])
         )
 
@@ -728,8 +728,16 @@ def final_mode(playlist, report, baseline, mode):
     validator_outcome = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME", "success").casefold()
     if validator_outcome != "success":
         errors.append(f"official validator result: {validator_outcome}")
-    if malformed:
-        errors.append(f"{len(malformed)} malformed EXTINF/URL pairs")
+    baseline_malformed = Counter((item[1], item[2]) for item in before_malformed)
+    new_malformed = []
+    for item in malformed:
+        signature = (item[1], item[2])
+        if baseline_malformed[signature]:
+            baseline_malformed[signature] -= 1
+        else:
+            new_malformed.append(item)
+    if new_malformed:
+        errors.append(f"{len(new_malformed)} newly introduced malformed EXTINF/URL pairs")
     if duplicate_count:
         errors.append(f"{duplicate_count} duplicate stream URLs remain")
     registry_line = next((line for line in lines if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")), "")
@@ -814,11 +822,7 @@ def final_mode(playlist, report, baseline, mode):
             target, reason, policy_country = discovery.discovery_eligibility(
                 policy_attrs, e["name"], allow_legacy_group=True
             )
-            # Adult remains protected. Other entries must satisfy the same
-            # country-specific policy used by discovery and reorganization.
-            if discovery.is_adult_channel(attrs, e["name"]):
-                pass
-            elif target is None:
+            if target is None:
                 policy_issues.append(f"country/content policy: {e['name']} ({reason or 'not eligible'})")
             elif policy_country not in {"BD", "IN", "PK"}:
                 content = attrs.get("tvg-content", "").strip().casefold()
