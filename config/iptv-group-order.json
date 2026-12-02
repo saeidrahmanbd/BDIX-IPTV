@@ -1,6 +1,6 @@
 {
   "playlist": "IPTV-Playlist.m3u",
-  "policy": "Preserve this exact permanent group order and titles. Do not rename, remove, or reorder existing groups.",
+  "policy": "Preserve this exact owner-approved permanent group order and titles. All playlist writers, validators and publishers must enforce it; no rename, reorder, removal or insertion without explicit owner approval.",
   "groups": [
     "Bangladesh",
     "Indian Bangla",
@@ -8,14 +8,14 @@
     "Indian Music",
     "Indian Entertainment",
     "Pakistani",
+    "Sports",
     "International",
-    "Documentary & Wildlife",
+    "Documentaries",
     "Kids",
     "Religious",
-    "Sports",
     "Backup",
-    "Review",
     "New Channels",
-    "New Backups"
+    "New Backups",
+    "Review"
   ]
 }
