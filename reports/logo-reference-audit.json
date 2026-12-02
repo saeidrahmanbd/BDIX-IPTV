@@ -2837,7 +2837,8 @@
     ],
     "logos/missing.png": [
       "tests/test_automation_v2_diagnostics_snapshot.py",
-      "tests/test_automation_v2_iptv_metadata_repair.py"
+      "tests/test_automation_v2_iptv_metadata_repair.py",
+      "tests/test_channel_discovery_policy.py"
     ],
     "logos/missing.svg": [
       "tests/test_automation_v2_logo_audit.py"
