@@ -13,17 +13,6 @@ on:
       - 'scripts/discovery_schedule_guard.py'
       # EPG config-test fixes can unblock the daily publication gate.
       - 'tests/test_epg_config.py'
-      - '.github/workflows/new-channel-discovery.yml'
-      - '.github/workflows/international-channel-discovery.yml'
-      - '.github/workflows/epg-refresh.yml'
-      - '.github/workflows/iptv-maintenance.yml'
-      - 'scripts/discover_international_channels.py'
-      - 'scripts/validate_discovery_run.py'
-      - 'scripts/validate_international_playlist.py'
-      - 'scripts/international_group_order.py'
-      - 'config/international-group-order.json'
-      - 'tests/test_discovery_run_validation.py'
-      - 'tests/test_international_group_order.py'
   # A completed production writer is a second recovery signal. The watchdog
   # rechecks all due jobs and dispatches only missing/failed work for today's
   # Bangladesh date; per-workflow guards and writer locks prevent duplicates.
