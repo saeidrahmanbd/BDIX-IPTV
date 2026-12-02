@@ -724,7 +724,7 @@ def final_mode(playlist, report, baseline, mode):
             errors.append(f"New Backups row has no already-represented channel identity: {entry['name']}")
 
     url_counts = Counter(stream_url_key(e["url"]) for e in entries)
-    duplicate_count = sum(max(0, count - baseline_url_counts[url]) for url, count in url_counts.items())
+    duplicate_count = sum(max(0, count - max(1, baseline_url_counts[url])) for url, count in url_counts.items())
     validator_outcome = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME", "success").casefold()
     if validator_outcome != "success":
         errors.append(f"official validator result: {validator_outcome}")
