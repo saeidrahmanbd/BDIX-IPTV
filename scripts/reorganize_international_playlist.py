@@ -251,6 +251,14 @@ def classify(a, name, group, country, promote_backup=False):
     key = channel_key(name)
     joined = f"{name} {a.get('tvg-id', '')} {a.get('channel-id', '')}"
 
+    # International is worldwide Movies/Music only. Reject explicit religious
+    # identities before provider metadata can mislabel them as Music.
+    if (key in NON_ISLAMIC_RELIGIOUS_EXACT
+            or NON_ISLAM_RE.search(joined) or ISLAM_RE.search(joined)
+            or discovery.RELIGIOUS_RE.search(joined)
+            or group_key in {"religious", "religion", "faith"}):
+        return "Review", None, None
+
     # NDTV Good Times is a lifestyle channel, not an NDTV news service.
     # Its inherited "News" group and the broad NDTV regex are both misleading.
     channel_identity = (a.get("tvg-id") or a.get("channel-id") or "").strip().casefold()
