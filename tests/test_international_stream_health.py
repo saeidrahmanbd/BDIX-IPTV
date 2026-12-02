@@ -48,6 +48,25 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertEqual(registry[len(baseline):], ["Albania"])
         self.assertTrue(health.validate_rendered_playlist(output))
 
+    def test_render_migrates_legacy_discovery_rows_to_primary_and_backup(self):
+        import json
+        baseline = health.international_policy.group_order_policy.load_order()
+        preamble = [
+            "#EXTM3U",
+            "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(baseline + ["New Channels", "New Backups"]),
+        ]
+        primary = row(name="World Movie", group="New Channels", url="https://example.test/primary.m3u8",
+                      extra='tvg-content="Movies" ')
+        alternate = row(name="World Movie", group="New Backups", url="https://example.test/alternate.m3u8",
+                        extra='tvg-content="Movies" ')
+        _, blocks = health.parse(primary + alternate)
+        output = health.render_playlist(preamble, blocks)
+        self.assertIn('group-title="International"', output)
+        self.assertIn('group-title="Backup"', output)
+        self.assertNotIn('"New Channels"', output)
+        self.assertNotIn('"New Backups"', output)
+        self.assertTrue(health.validate_rendered_playlist(output))
+
     def test_recovery_accounting_matches_successful_probe_playlist_and_report(self):
         source = self.playlist(row(name="Recovered Movie", group="Review"))
         info, url = health.parse(source)[1][0][0], "https://example.test/live/test.m3u8"
