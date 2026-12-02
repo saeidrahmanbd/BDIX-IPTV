@@ -81,6 +81,45 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             finally:
                 os.chdir(old_cwd)
 
+    def test_international_new_backup_requires_a_permanent_primary_identity(self):
+        import os
+        import tempfile
+        import international_group_order
+        with tempfile.TemporaryDirectory() as directory:
+            old_cwd = Path.cwd()
+            os.chdir(directory)
+            try:
+                playlist = Path("International-Playlist.m3u")
+                baseline = Path("before.m3u")
+                report = Path("report.md")
+                registry = international_group_order.load_order()
+                prefix = "#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(registry) + "\\n"
+                primary = (
+                    '#EXTINF:-1 tvg-id="Zee.in@SD" tvg-name="Zee Cinema" '
+                    'tvg-country="IN" tvg-content="Movies" group-title="Indian Movies",Zee Cinema\\n'
+                    'https://primary.example/zee.m3u8\\n'
+                )
+                backup = (
+                    '#EXTINF:-1 tvg-id="Zee.in@SD" tvg-name="Zee Cinema" '
+                    'tvg-country="IN" tvg-content="Movies" group-title="Backup",Zee Cinema\\n'
+                    'https://alternate.example/zee.m3u8\\n'
+                )
+                playlist.write_text(prefix + primary + backup, encoding="utf-8")
+                baseline.write_text(prefix + primary, encoding="utf-8")
+                report.write_text("# Report\\n", encoding="utf-8")
+                previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
+                os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
+                try:
+                    final_mode(str(playlist), str(report), str(baseline), "international")
+                finally:
+                    if previous is None:
+                        os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
+                    else:
+                        os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
+                self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
+            finally:
+                os.chdir(old_cwd)
+
     def test_international_review_quarantine_does_not_block_a_new_permanent_group_primary(self):
         import os
         import tempfile
