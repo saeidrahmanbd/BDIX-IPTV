@@ -112,6 +112,11 @@ def baseline_entries_preserved(before_entries, current_entries, allow_internatio
             continue
         old_group = (original_entry.get("group") or "").strip()
         code = discovery.country_code(original_entry.get("attrs", {}))
+        if code == "ZZ":
+            old_key = old_group.casefold()
+            code = next((candidate for candidate in discovery.ISO_CODES
+                         if candidate not in {"BD", "IN"}
+                         and (("pakistani" if candidate == "PK" else discovery.country_group(candidate).casefold()) == old_key)), "ZZ")
         if code in {"BD", "IN", "ZZ"}:
             return False
         dedicated = "Pakistani" if code == "PK" else discovery.country_group(code)
