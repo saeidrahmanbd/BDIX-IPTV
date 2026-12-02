@@ -312,12 +312,17 @@ def consolidate_international_country_groups(playlist_path):
             changes.append((discovery.name_of(block), old, target))
 
     present_groups = {discovery.attrs(block[0]).get("group-title", "").strip() for block in blocks}
-    registry = discovery.category_registry(present_groups)
+    old_registry_line = next((line for line in prefix if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")), "")
+    try:
+        old_registry = json.loads(old_registry_line.split(":", 1)[1]) if old_registry_line else []
+    except (IndexError, json.JSONDecodeError):
+        old_registry = []
+    registry = group_order_policy.merge_order(set(old_registry) | present_groups)
     rank = {group.casefold(): index for index, group in enumerate(registry)}
-    blocks.sort(key=lambda block: (
-        rank.get(discovery.attrs(block[0]).get("group-title", "").strip().casefold(), len(rank)),
-        discovery.natural_key(discovery.name_of(block)),
-        stream_url_key(discovery.url_of(block)),
+    # Stable group-only sort keeps every channel's relative order within its
+    # destination group while restoring the permanent category sequence.
+    blocks.sort(key=lambda block: rank.get(
+        discovery.attrs(block[0]).get("group-title", "").strip().casefold(), len(rank)
     ))
     preamble = [line for line in prefix if not line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")]
     header = "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry, ensure_ascii=False)
