@@ -70,13 +70,37 @@ def primary_identity(a,name):
  key=norm(name or a.get("tvg-name",""))
  return key or (a.get("tvg-id") or a.get("channel-id") or "").strip().casefold()
 
+
+# Legacy compatibility helpers: production discovery no longer writes these
+# transient groups, but they remain available to audit old playlist snapshots.
+def remove_duplicate_queue_urls(blocks):
+ """Deduplicate legacy New Channels/New Backups rows without touching primaries."""
+ queue_groups = {"new channels", "new backup", "new backups"}
+ primary_urls = {
+  stream_url_key(url_of(block))
+  for block in blocks
+  if url_of(block) and attrs(block[0]).get("group-title", "").strip().casefold() not in queue_groups
+ }
+ seen_queue_urls = set()
+ kept, removed = [], []
+ for block in blocks:
+  group = (attrs(block[0]).get("group-title") or "").strip().casefold()
+  url = stream_url_key(url_of(block))
+  if group in queue_groups and url and (url in primary_urls or url in seen_queue_urls):
+   removed.append((name_of(block), group, url))
+   continue
+  if group in queue_groups and url:
+   seen_queue_urls.add(url)
+  kept.append(block)
+ return kept, removed
+
 KNOWN_NON_TV_DISCOVERY_ROWS = {
  "ylex": "known radio station; not a linear TV channel",
  "zortv": "general entertainment channel; not a dedicated Movies/Music channel",
 }
 def known_non_tv_discovery_reason(name, group):
  group_key=(group or "").strip().casefold()
- if group_key in {"backup","backups","not playing","review"}:
+ if group_key in {"backup","backups","not playing","review","new channels","new backup","new backups"}:
   return None
  return KNOWN_NON_TV_DISCOVERY_ROWS.get(norm(name))
 
@@ -398,7 +422,7 @@ def existing_primary_index(blocks):
  belong in New Backups.
  """
  existing_primary=defaultdict(list)
- excluded={"not playing","test","review","backup","backups","adult","new channels","new backup","new backups"}
+ excluded={"not playing","test","review","backup","backups","adult","new backup","new backups"}
  for block in blocks:
   a=attrs(block[0]); name=name_of(block); key=norm(name)
   group=(a.get("group-title") or "").strip().casefold()
