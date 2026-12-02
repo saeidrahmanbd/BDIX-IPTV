@@ -66,6 +66,13 @@ def parse_playlist(text):
     return lines, entries, malformed
 
 
+def baseline_entries_preserved(before_entries, current_entries):
+    """Require every pre-run EXTINF/URL block to survive unchanged and in order."""
+    expected = [(entry["extinf"], entry["url"]) for entry in before_entries]
+    current = iter((entry["extinf"], entry["url"]) for entry in current_entries)
+    return all(any(candidate == original for candidate in current) for original in expected)
+
+
 def stable_group_order(lines):
     """Move only channel blocks between group sections; preserve order within each group."""
     registry_line = next((line for line in lines if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")), "")
@@ -297,6 +304,9 @@ def probe_mode(playlist, report, baseline, mode):
     before = bp.read_text(encoding="utf-8-sig")
     lines, entries, malformed = parse_playlist(text)
     _, before_entries, before_malformed = parse_playlist(before)
+    if not baseline_entries_preserved(before_entries, entries):
+        append_section(report, "Stream verification", "- Run timestamp: " + now() + "\n- BLOCKER: a pre-existing EXTINF/URL block was modified, removed, regrouped, renumbered, or reordered. Publication is forbidden.")
+        raise SystemExit(1)
     # Pre-existing malformed rows are historical playlist defects, not discovery
     # failures. Only malformed EXTINF/URL pairs introduced by this run block.
     baseline_bad = Counter((item[1], item[2]) for item in before_malformed)
@@ -317,23 +327,17 @@ def probe_mode(playlist, report, baseline, mode):
 
     baseline_urls = {stream_url_key(e["url"]) for e in before_entries}
     queues = {"new channels", "new backup", "new backups"}
-    # IPTV manual-review queues are immutable after insertion: do not re-probe
-    # or rewrite old queue rows on subsequent discovery runs.
-    if mode == "iptv":
-        # URL identity determines whether a stream is new. Metadata-only repairs
-        # to an existing queue row must not cause old streams to be re-probed.
-        baseline_urls = Counter(stream_url_key(e["url"]) for e in before_entries)
-        consumed_urls = Counter()
-        new_entries = []
-        for entry in entries:
-            key = stream_url_key(entry["url"])
-            if consumed_urls[key] < baseline_urls[key]:
-                consumed_urls[key] += 1
-            else:
-                new_entries.append(entry)
-        targets = new_entries
-    else:
-        targets = [e for e in entries if e["group"].casefold() in queues or stream_url_key(e["url"]) not in baseline_urls]
+    # Both playlists are append-only: probe only URLs absent from the exact
+    # pre-run snapshot. Existing queue rows are never re-probed or reclassified.
+    baseline_url_counts = Counter(stream_url_key(e["url"]) for e in before_entries)
+    consumed_urls = Counter()
+    targets = []
+    for entry in entries:
+        key = stream_url_key(entry["url"])
+        if consumed_urls[key] < baseline_url_counts[key]:
+            consumed_urls[key] += 1
+        else:
+            targets.append(entry)
 
     counts = Counter()
     details = []
@@ -349,14 +353,13 @@ def probe_mode(playlist, report, baseline, mode):
                 details.append(f"- Removed duplicate newly discovered entry {e['name']} — duplicate stream URL.")
             seen_new.add(urlkey)
     else:
-        # Preserve International's historical duplicate handling for queued rows.
         seen = set()
-        for e in entries:
+        for e in targets:
             urlkey = stream_url_key(e["url"])
-            if urlkey in seen and urlkey not in baseline_urls:
+            if urlkey in seen:
                 remove_starts.add(e["start"])
                 counts["duplicate discovery entries removed"] += 1
-                details.append(f"- Removed duplicate discovery entry {e['name']} — duplicate stream URL.")
+                details.append(f"- Removed duplicate newly discovered entry {e['name']} — duplicate stream URL.")
             seen.add(urlkey)
     probe_targets = [e for e in targets if e["start"] not in remove_starts]
     results = {}
@@ -428,15 +431,6 @@ def probe_mode(playlist, report, baseline, mode):
             details.append(
                 f"- Kept {e['name']} in {e['group']} without tvg-logo — no authentic local repository asset was available."
             )
-        if e["group"].casefold() == "fashion tv":
-            target, eligibility_reason, code = discovery.discovery_eligibility(e["attrs"], e["name"])
-            destination = "Review" if target is None else "New Channels"
-            current = update_lines.get(e["start"], e["extinf"])
-            current = discovery.set_attr(current, "group-title", destination)
-            current = discovery.set_attr(current, "x-discovery-hold-reason", "country-genre-policy-ineligible" if target is None else "")
-            update_lines[e["start"]] = current
-            counts["Fashion TV candidates reclassified by country policy"] += 1
-            details.append(f"- Reclassified Fashion TV candidate {e['name']} to {destination} under country-specific policy" + (f" — {eligibility_reason}" if eligibility_reason else "."))
 
     if mode == "international":
         counts["verified primary channels retained in New Channels"] += sum(
@@ -451,36 +445,12 @@ def probe_mode(playlist, report, baseline, mode):
             1 for e in probe_targets
             if e["start"] in verified_starts and e["group"].casefold() == "adult"
         )
-    if mode == "international":
-        # Before the pre-publish validator runs, promote a verified orphan
-        # alternate to New Channels when no primary identity exists elsewhere.
-        # Further streams for that identity remain valid New Backups.
-        represented = {
-            discovery.primary_identity(e["attrs"], e["name"])
-            for e in entries
-            if e["group"].casefold() not in {"new channels", "new backup", "new backups", "review", "not playing", "test"}
-        }
-        for e in entries:
-            if e["group"].casefold() not in {"new backup", "new backups"} or e["start"] in remove_starts:
-                continue
-            current = update_lines.get(e["start"], e["extinf"])
-            current_group = attrs(current).get("group-title", "").strip().casefold()
-            if current_group != e["group"].casefold():
-                continue
-            key = discovery.primary_identity(e["attrs"], e["name"])
-            if key and key not in represented:
-                update_lines[e["start"]] = discovery.set_attr(current, "group-title", "New Channels")
-                represented.add(key)
-                counts["orphan backup streams promoted to New Channels"] += 1
-                details.append(f"- Promoted orphan {e['name']} from New Backups to New Channels — no primary identity existed in an active group.")
-
     remove_indices = set()
     by_start = {e["start"]: e for e in entries}
     for start in remove_starts:
         e = by_start[start]
         remove_indices.update(range(e["start"], e["end"] + 1))
     new_lines = [update_lines.get(i, line) for i, line in enumerate(lines) if i not in remove_indices]
-    new_lines = stable_group_order(new_lines)
     p.write_text("\n".join(new_lines).rstrip() + "\n", encoding="utf-8")
     report_body = [
         f"- Run timestamp: {now()}",
@@ -493,7 +463,7 @@ def probe_mode(playlist, report, baseline, mode):
         f"- Unverified backup streams moved to Review: {counts['unverified backup streams moved to Review']}",
         f"- Definitively dead new candidates removed: {counts['definitively dead new candidates removed']}",
         f"- Duplicate newly discovered stream entries removed: {counts['duplicate discovery entries removed']}",
-        f"- Country-group rows consolidated after stream probing: {counts['country-group rows consolidated after stream probing']}",
+        "- Existing country groups changed by discovery: 0",
         f"- Logo references localized to authentic repository assets: {counts['logos localized to repository assets']}",
         f"- Candidates retained without authentic local logos (no placeholder used): {counts['candidates retained without authentic local logo']}",
         "",
@@ -511,34 +481,9 @@ def final_mode(playlist, report, baseline, mode):
     before = bp.read_text(encoding="utf-8-sig")
     lines, entries, malformed = parse_playlist(text)
     _, before_entries, before_malformed = parse_playlist(before)
-
-    if mode == "international":
-        # New Backups is reserved for alternate URLs of an already represented
-        # channel. If a candidate has no primary identity in any active group,
-        # it is itself the only available primary and must be staged in New Channels.
-        represented = {
-            discovery.primary_identity(entry["attrs"], entry["name"])
-            for entry in entries
-            if entry["group"].casefold() not in {"new channels", "new backup", "new backups", "review", "not playing", "test"}
-        }
-        promoted = 0
-        for entry in entries:
-            if entry["group"].casefold() not in {"new backup", "new backups"}:
-                continue
-            key = discovery.primary_identity(entry["attrs"], entry["name"])
-            if key and key not in represented:
-                updated = discovery.set_attr(entry["extinf"], "group-title", "New Channels")
-                lines[entry["start"]] = updated
-                entry["extinf"] = updated
-                entry["group"] = "New Channels"
-                represented.add(key)
-                promoted += 1
-        if promoted:
-            lines = stable_group_order(lines)
-            p.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
-            text = p.read_text(encoding="utf-8-sig")
-            lines, entries, malformed = parse_playlist(text)
-            append_section(report, "Primary promotion", f"- Orphan New Backups promoted to New Channels: {promoted} (no primary identity existed in an active group).")
+    if not baseline_entries_preserved(before_entries, entries):
+        append_section(report, "Final validation", "- Run timestamp: " + now() + "\n- Validation status: FAIL\n- BLOCKER: a pre-existing EXTINF/URL block changed, disappeared, or moved.")
+        raise SystemExit(1)
 
     if mode == "iptv":
         # Compare only this run's additions against the exact pre-run snapshot.
