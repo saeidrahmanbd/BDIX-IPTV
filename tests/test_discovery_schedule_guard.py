@@ -1427,11 +1427,11 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
         self.assertEqual(dispatched, workflow_files)
 
-    def test_watchdog_keeps_scheduled_recovery_separate_from_callback_backlog(self):
+    def test_watchdog_scheduled_recovery_is_independent_of_completion_callbacks(self):
         source = (ROOT / ".github" / "workflows" / "discovery-schedule-watchdog.yml").read_text(encoding="utf-8")
         self.assertIn("discovery-schedule-watchdog-${{ github.event_name == 'schedule' && 'scheduled'", source)
         self.assertIn("github.event_name == 'workflow_dispatch' && 'manual'", source)
-        self.assertIn("|| 'callbacks' }}", source)
+        self.assertNotIn("workflow_run:", source)
         self.assertIn("      cancel-in-progress: false", source)
         self.assertNotIn("      queue: max", source)
 
@@ -1697,22 +1697,19 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
     def test_watchdog_workflow_runs_and_wakes_for_xtream(self):
         source = (ROOT / ".github" / "workflows" / "discovery-schedule-watchdog.yml").read_text(encoding="utf-8")
-        self.assertIn("      - Daily Xtream Health Check", source)
         self.assertIn("check-xtream.yml", source.split("python scripts/discovery_schedule_guard.py watchdog", 1)[1])
         xtream = (ROOT / ".github" / "workflows" / "check-xtream.yml").read_text(encoding="utf-8")
         self.assertRegex(xtream, r"(?m)^  workflow_dispatch:")
         self.assertRegex(xtream, r"(?m)^name: Daily Xtream Health Check$")
 
-    def test_watchdog_workflow_avoids_recursive_generated_run_callbacks(self):
+    def test_watchdog_uses_schedule_and_manual_recovery_without_workflow_run_fanout(self):
         import re
 
         source = (ROOT / ".github" / "workflows" / "discovery-schedule-watchdog.yml").read_text(encoding="utf-8")
         self.assertRegex(source, r"(?m)^  workflow_dispatch:")
         self.assertRegex(source, r"(?m)^  push:")
-        self.assertRegex(source, r"(?m)^  workflow_run:")
-        self.assertNotIn("- 'reports/iptv-channel-discovery.md'", source)
-        self.assertNotIn("- 'reports/international-channel-discovery.md'", source)
-        self.assertIn("github.event.workflow_run.event == 'schedule'", source)
+        self.assertNotIn("workflow_run:", source)
+        self.assertNotIn("github.event.workflow_run.event", source)
         self.assertIn("github.actor != 'github-actions[bot]'", source)
         # Least privilege: dispatching needs actions: write; nothing writes content.
         self.assertRegex(source, r"(?m)^  actions: write")
