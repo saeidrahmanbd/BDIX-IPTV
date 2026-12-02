@@ -2,7 +2,7 @@ name: International Channel Discovery
 
 # Append-only International discovery; strict worldwide Movies/Music-only policy.
 
-# Post-merge verification rerun: 2026-11-23 validator wording compatibility fix.
+# Post-merge verification rerun: 2026-11-23 validator wording compatibility fix; 2026-12-02 append-only restoration verification.
 
 # Fresh paired discovery recovery run: 2026-11-20 (no policy change).
 
