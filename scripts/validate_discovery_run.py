@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo
 import discover_international_channels as discovery
 import discover_bd_in_new_queues as bd_discovery
 import international_group_order as international_group_order
+import iptv_group_order as iptv_group_order
 from stream_url_identity import stream_url_key
 
 RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
@@ -770,14 +771,25 @@ def final_mode(playlist, report, baseline, mode):
             errors.append(f"International permanent group-order contract: {exc}")
     else:
         required = ["Backup", "New Channels", "New Backups", "Review"]
-        ordering_ok = (
-            category_registry[-4:] == required
-            and groups == expected_present_order
-        )
-        if not ordering_ok:
+        if p.name == "IPTV-Playlist.m3u":
+            # Production Master publication must match the immutable owner contract,
+            # not merely a self-consistent registry supplied by the candidate file.
+            try:
+                iptv_group_order.validate_text("\\n".join(lines))
+                ordering_ok = True
+            except SystemExit as exc:
+                ordering_ok = False
+                errors.append(f"IPTV permanent group-order contract: {exc}")
+        else:
+            # Compact synthetic fixtures retain the isolated suffix/order check.
+            ordering_ok = (
+                category_registry[-4:] == required
+                and groups == expected_present_order
+            )
+        if not ordering_ok and not any(error.startswith("IPTV permanent group-order contract:") for error in errors):
             errors.append(
                 "IPTV category registry must end " + "/".join(required)
-                + " and present playlist groups must follow that registry order"
+                + " and present playlist groups must follow the permanent owner-approved order"
             )
 
     if not ordering_ok and mode == "international" and not any(
