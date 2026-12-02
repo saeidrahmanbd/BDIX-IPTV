@@ -131,3 +131,7 @@ def validate_order(registry, groups_seen):
     if groups_seen != expected_present:
         raise SystemExit("International playlist group sequence does not match its own registry.")
     return True
+
+
+if __name__ == "__main__":
+    main()
