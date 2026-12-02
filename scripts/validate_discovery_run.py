@@ -824,7 +824,7 @@ def final_mode(playlist, report, baseline, mode):
             policy_attrs = dict(attrs)
             policy_attrs["group-title"] = "International"
             target, reason, policy_country = discovery.discovery_eligibility(
-                policy_attrs, e["name"]
+                policy_attrs, e["name"], allow_legacy_group=True
             )
             if target is None:
                 policy_issues.append(f"country/content policy: {e['name']} ({reason or 'not eligible'})")
