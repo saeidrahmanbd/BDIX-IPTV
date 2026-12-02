@@ -284,8 +284,10 @@ def main():
    info=set_attr(info,'group-title','Backups');g='Backups'
   elif gkey in {'new backup','new backups'}:
    info=set_attr(info,'group-title','New Backups');g='New Backups'
-  elif gkey in {'not playing','test'}:
-   info=set_attr(info,'group-title','Backups');g='Backups'
+  elif gkey == 'not playing':
+   info=set_attr(info,'group-title','Not Playing');g='Not Playing'
+  elif gkey == 'test':
+   info=set_attr(info,'group-title','Backup');g='Backup'
   elif gkey == 'review':
    info=set_attr(info,'group-title','Review');g='Review'
   elif gkey in {'new channels','international movies','international music','international'}:
@@ -302,7 +304,7 @@ def main():
   if g in NO_NUMBER and attrs(info).get('tvg-chno'):info=remove_attr(info,'tvg-chno')
   b[0]=info;kept.append(b)
  blocks=kept
- backup_retained=sum(1 for b in blocks if attrs(b[0]).get('group-title','').strip().casefold() in {'backup','backups'})
+ backup_retained=sum(1 for b in blocks if attrs(b[0]).get('group-title','').strip().casefold() == 'backup')
  migrated=0;orphan=0;orphan_rows=[]
  org=build_iptv_org();repaired=unresolved=downloaded=0; unresolved_rows=[]
  for b in blocks:
