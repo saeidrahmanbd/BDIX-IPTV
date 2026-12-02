@@ -107,7 +107,7 @@ def international_group_layout_issues(entries):
 
 
 def stable_group_order(lines):
-    """Move only channel blocks between group sections; preserve order within each group."""
+    """Order channel blocks by registry group and A-Z name within each group."""
     registry_line = next((line for line in lines if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")), "")
     try:
         registry = json.loads(registry_line.split(":", 1)[1]) if registry_line else []
@@ -129,7 +129,7 @@ def stable_group_order(lines):
         blocks.append(current)
     def natural_name(value):
         return tuple(int(part) if part.isdigit() else part.casefold()
-                     for part in re.split(r"(\\d+)", value or ""))
+                     for part in re.split(r"(\d+)", value or ""))
 
     def block_sort_key(block):
         info = block[0]
