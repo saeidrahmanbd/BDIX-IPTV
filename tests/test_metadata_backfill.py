@@ -1,3 +1,4 @@
+import hashlib
 import sys
 import unittest
 from pathlib import Path
@@ -14,11 +15,11 @@ class MetadataBackfillTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             playlist = Path(directory) / "IPTV-Playlist.m3u"
             report = Path(directory) / "iptv-metadata-backfill.md"
-            playlist.write_text("#EXTM3U\\n#EXTINF:-1,Sample\\nhttps://example.invalid/live.m3u8\\n", encoding="utf-8")
+            playlist.write_text("#EXTM3U\n#EXTINF:-1,Sample\nhttps://example.invalid/live.m3u8\n", encoding="utf-8")
             report.write_text(
-                "Generated: **2026-10-20T11:00:00+00:00**\\n"
-                "After playlist SHA-256: **" + ("0" * 64) + "**\\n"
-                "Entries updated: **5**\\n",
+                "Generated: **2026-10-20T11:00:00+00:00**\n"
+                "After playlist SHA-256: **" + ("0" * 64) + "**\n"
+                "Entries updated: **5**\n",
                 encoding="utf-8",
             )
             before = playlist.read_bytes()
