@@ -3,13 +3,13 @@
 from pathlib import Path
 import json,re,unicodedata,urllib.request,urllib.parse
 from difflib import SequenceMatcher
+import international_group_order as group_order_policy
 
 PLAYLIST=Path('International-Playlist.m3u'); LOGOS=Path('logos')
 REFERENCE_PLAYLISTS=(Path('IPTV-Playlist.m3u'),)
 RAW_BASE='https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/'
 IPTV_LOGOS='https://iptv-org.github.io/api/logos.json'; IPTV_CHANNELS='https://iptv-org.github.io/api/channels.json'
-FIXED_ORDER=['Bangladesh','Indian Bangla','Indian Movies','Indian Music','Indian Entertainment','Pakistani']
-TAIL_ORDER=['International Movies','International Music','Documentary & Wildlife','Kids','Religious','Sports','Adult','Review','Backups','New Channels','New Backups']; NO_NUMBER={'Backups','Review','New Channels','New Backups'}
+NO_NUMBER={'Backup','Backups','Review','Not Playing','New Channels','New Backups'}
 ATTR_RE=re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 BAD={x.casefold() for x in ('generated-fallback-btv-news.png','generated-fallback-channel-1.png','generated-fallback-channel-16.png','generated-fallback-channel-52.png','placeholder-btv-news.png','placeholder-channel-1.png','placeholder-channel-16.png','placeholder-channel-52.png')}
 
@@ -281,7 +281,7 @@ def main():
   seen.add(u.casefold()); info=b[0]; a=attrs(info); g=a.get('group-title','').strip()
   gkey=g.casefold()
   if gkey in {'backup','backups'}:
-   info=set_attr(info,'group-title','Backups');g='Backups'
+   info=set_attr(info,'group-title','Backup');g='Backup'
   elif gkey in {'new backup','new backups'}:
    info=set_attr(info,'group-title','New Backups');g='New Backups'
   elif gkey == 'not playing':
@@ -314,9 +314,8 @@ def main():
    unresolved+=1
    if attrs(b[0]).get('group-title','').strip().casefold()!='adult':
     unresolved_rows.append((name_of(b[0]),attrs(b[0]).get('tvg-id',''),attrs(b[0]).get('channel-id','')))
- present_groups={attrs(b[0]).get('group-title','').strip() for b in blocks}
- dynamic_groups=sorted(g for g in present_groups if g and g not in FIXED_ORDER and g not in TAIL_ORDER)
- order=FIXED_ORDER+dynamic_groups+TAIL_ORDER
+ present_groups={attrs(b[0]).get('group-title','').strip() for b in blocks if attrs(b[0]).get('group-title','').strip()}
+ order=group_order_policy.merge_order(present_groups)
  rank={x:i for i,x in enumerate(order)}
  def natural(s):return tuple((1,int(x)) if x.isdigit() else (0,x) for x in re.split(r'(\d+)',s.casefold()))
  blocks.sort(key=lambda b:(rank.get(attrs(b[0]).get('group-title',''),len(rank)),natural(name_of(b[0])),url_of(b).casefold()))
