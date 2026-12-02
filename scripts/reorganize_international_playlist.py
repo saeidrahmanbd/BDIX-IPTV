@@ -594,7 +594,9 @@ def main():
             continue
         is_foreign_bucket = row["group"] == "__FOREIGN__"
         is_pakistani_bucket = row["country"] == "PK" and row["group"] == "Pakistani"
-        if is_foreign_bucket or is_pakistani_bucket:
+        country_group = discovery.country_group(row["country"])
+        is_existing_country_group = bool(country_group) and row["group"] == country_group
+        if is_foreign_bucket or is_pakistani_bucket or is_existing_country_group:
             country_identities[row["country"]].add(row["key"])
 
     qualifying_countries = {
