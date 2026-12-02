@@ -10,7 +10,7 @@ from automation.engines.international.stream_failure_policy import Probe
 from automation.engines.international.probe_ledger import parse_ledger, record_probes, url_fingerprint
 
 DAY=date(2026,11,13)
-PLAYLIST='#EXTM3U\n#EXTINF:-1 tvg-id="a" group-title="Nepal",A\nhttps://a.example/live\n'
+PLAYLIST='#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["Nepal","International","Review","Backup"]\n#EXTINF:-1 tvg-id="a" group-title="Nepal",A\nhttps://a.example/live\n'
 
 class InternationalOrchestratorTests(unittest.TestCase):
     @patch("automation.engines.international.monitor.probe_stream")
@@ -45,9 +45,9 @@ class InternationalOrchestratorTests(unittest.TestCase):
     def test_discovery_candidates_are_combined_with_existing_maintenance(self,mock):
         from automation.engines.iptv.candidate_engine import DiscoveryCandidate
         mock.return_value=Probe(DAY,200,stream_state="verified")
-        discovery=DiscoveryCandidate('#EXTINF:-1 group-title="New Channels",New','https://new.example/live.m3u8')
+        discovery=DiscoveryCandidate('#EXTINF:-1 group-title="International",New','https://new.example/live.m3u8')
         result=run_international_candidate(PLAYLIST,None,[],DAY,discoveries=[discovery])
-        self.assertIn('group-title="New Channels"',result.candidate.text)
+        self.assertIn('group-title="International"',result.candidate.text)
         self.assertIn('https://new.example/live.m3u8',result.candidate.text)
         self.assertEqual(result.candidate.candidate_rows,2)
 
