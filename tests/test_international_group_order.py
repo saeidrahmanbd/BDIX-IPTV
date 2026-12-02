@@ -16,6 +16,13 @@ class InternationalGroupOrderTests(unittest.TestCase):
         self.assertEqual(merged[:len(baseline)], baseline)
         self.assertEqual(merged[-1], "New Country")
 
+    def test_rejects_obsolete_discovery_queue_categories(self):
+        with self.assertRaisesRegex(SystemExit, "obsolete International discovery queues"):
+            policy.merge_order({"New Channels"})
+        baseline = policy.load_order()
+        with self.assertRaisesRegex(SystemExit, "obsolete discovery queues"):
+            policy.validate_order(baseline + ["New Backups"], [])
+
     def test_rejects_reordered_or_renamed_permanent_groups(self):
         baseline = policy.load_order()
         changed = list(baseline)
