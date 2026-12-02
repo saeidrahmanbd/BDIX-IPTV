@@ -11,7 +11,7 @@ from automation.engines.international.orchestrator import StreamTarget
 from automation.engines.international.stream_failure_policy import Probe
 
 DAY=date(2026,11,13)
-PLAYLIST='#EXTM3U\n#EXTINF:-1 tvg-id="a.bd" group-title="Bangladesh",A\nhttps://a.example/live.m3u8\n'
+PLAYLIST='#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","Indian Movies","International","Review","Backup"]\n#EXTINF:-1 tvg-id="a.bd" group-title="Bangladesh",A\nhttps://a.example/live.m3u8\n'
 FEED='#EXTM3U\n#EXTINF:-1 tvg-id="new.in" tvg-name="India Cinema" tvg-country="IN" group-title="Movies",India Cinema\nhttps://new.example/live.m3u8\n'
 
 class InternationalDiscoveryOrchestratorTests(unittest.TestCase):
