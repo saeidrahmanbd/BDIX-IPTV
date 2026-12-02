@@ -218,3 +218,4 @@ jobs:
           if-no-files-found: warn
           retention-days: 14
 # Recovery verification trigger: [manual-international-discovery] 2026-12-02
+# Trigger targeted recovery check: [manual-international-discovery] run discovery verification
