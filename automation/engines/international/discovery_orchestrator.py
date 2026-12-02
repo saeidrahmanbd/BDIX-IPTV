@@ -20,7 +20,7 @@ def run_international_discovery(playlist_text: str, ledger_text: str | None,
                                 repository_root: str | Path,
                                 source_text: str | None = None,
                                 timeout: int = 8) -> InternationalDiscoveryRun:
-    """Fetch source, keep eligible candidates in manual queues, probe new streams, and run lifecycle maintenance."""
+    """Fetch source, classify eligible candidates into permanent groups/Backup, probe streams, and run lifecycle maintenance."""
     warnings=[]
     if source_text is None:
         try:
