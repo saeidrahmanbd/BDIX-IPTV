@@ -47,6 +47,7 @@ permissions:
 
 jobs:
   daily_guard:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     permissions:
       actions: read

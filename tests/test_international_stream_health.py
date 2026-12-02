@@ -22,6 +22,10 @@ def apply(text, state, history, day, status=404, reason="HTTP 404"):
 
 
 class InternationalStreamHealthTests(unittest.TestCase):
+    def test_pull_request_validation_does_not_reserve_production_daily_guard(self):
+        workflow = (ROOT / ".github" / "workflows" / "international-stream-health.yml").read_text(encoding="utf-8")
+        self.assertIn("daily_guard:\n    if: github.event_name != 'pull_request'", workflow)
+
     def playlist(self, entry):
         return (
             "#EXTM3U\n"
