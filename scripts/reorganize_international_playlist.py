@@ -293,7 +293,7 @@ def classify(a, name, group, country, promote_backup=False):
 
     # Reject obvious test/VOD/radio identities even when a source has assigned
     # them a country group; a country label must not legitimize non-TV content.
-    if not name or re.fullmatch(r"(?:\\d+|n/?a|unknown|test|demo|sample|placeholder|new channel|unnamed|no name|not available)", name, re.I):
+    if not name or re.fullmatch(r"(?:\d+|n/?a|unknown|test|demo|sample|placeholder|new channel|unnamed|no name|not available)", name, re.I):
         return None, None, "non-real/test channel"
     if discovery.BAD_NAME_RE.search(name):
         return None, None, "test/VOD/non-TV name"
@@ -347,9 +347,6 @@ def classify(a, name, group, country, promote_backup=False):
     if group in CURATED_PRIMARY_GROUPS:
         return group, infer_kind(name, group, a), None
 
-    if not name or re.fullmatch(r"(?:\d+|n/?a|unknown|test|demo|sample|placeholder|new channel|unnamed|no name|not available)", name, re.I):
-        return None, None, "non-real/test channel"
-    if discovery.BAD_NAME_RE.search(name):
         return None, None, "test/VOD/non-TV name"
 
     # Country policy precedes genre grouping: Bangladesh/Pakistan are unrestricted;
