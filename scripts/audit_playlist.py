@@ -694,11 +694,16 @@ opaque_token_urls = unquarantined_sensitive_stream_rows(sensitive_url_rows)
 if opaque_token_urls:
     print(f"::warning::Opaque token-bearing stream URLs remain outside Review ({len(opaque_token_urls)}); preserved unchanged for owner review.")
 
-# The main playlist is manually curated. Report legacy category/numbering,
-# provisional discovery metadata and logo gaps, but do not reorder, renumber,
-# delete or reject discovery candidates to force an automated audit PASS.
+# The permanent owner-defined group registry and populated block sequence are
+# publication invariants. A changed/unknown title or reordered group block must
+# stop publication rather than silently rearranging owner-curated rows.
+if category_registry_issues:
+    raise SystemExit("Permanent IPTV group registry violation: " + "; ".join(category_registry_issues))
 if category_order_issues:
-    print(f"::warning::Existing category block-order issues: {len(category_order_issues)}; preserving owner order.")
+    raise SystemExit("Permanent IPTV group block-order violation: " + "; ".join(f"{group}: {reason}" for group, reason in category_order_issues[:10]))
+
+# The main playlist is manually curated. Report legacy numbering, provisional
+# discovery metadata and logo gaps without reordering or renumbering rows.
 if alphabetical_order_issues:
     print(f"::warning::Existing alphabetical/order findings: {len(alphabetical_order_issues)}; preserving owner order.")
 backup_channel_numbers = [(info,url) for info,url in entries if attrs(info).get("group-title","").strip()=="Backup" and attrs(info).get("tvg-chno","").strip()]
