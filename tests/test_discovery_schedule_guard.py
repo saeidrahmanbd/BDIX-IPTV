@@ -275,7 +275,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         ]
         todays = guard.runs_for_date(runs, self.today)
         self.assertEqual({run["id"] for run in todays}, {10, 11})
-        self.assertIsNone(guard.first_run_id(todays))
+        self.assertEqual(guard.first_run_id(todays), 11)
 
     def test_guard_allows_serialized_writer_when_job_lookup_is_rate_limited(self):
         import os
