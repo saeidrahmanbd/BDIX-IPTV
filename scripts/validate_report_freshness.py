@@ -73,7 +73,7 @@ def parse_timestamp(value: str):
 
 
 def report_timestamp(text: str):
-    match = re.search(r"(?im)^_?(?:Generated|Last generated|Checked):\s*\*\*([^*]+)\*\*", text)
+    match = re.search(r"(?im)^\s*(?:-\s*)?_?(?:Generated|Last generated|Checked):\s*\*\*([^*]+)\*\*", text)
     return parse_timestamp(match.group(1)) if match else None
 
 
