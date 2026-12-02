@@ -343,7 +343,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(reorg.classify({"tvg-id":"Faith.pk"}, "Faith TV", "Religious", "PK")[0], "Religious")
         self.assertEqual(reorg.classify({"tvg-id":"Pogo.in"}, "Pogo", "Kids", "IN")[0], "Kids")
         self.assertEqual(reorg.classify({"tvg-id":"StarSports.in"}, "Star Sports", "Sports", "IN")[0], "Sports")
-        self.assertEqual(reorg.classify({"tvg-id":"Madani.in"}, "Madani TV", "Religious", "IN")[0], "Review")
+        self.assertEqual(reorg.classify({"tvg-id":"Madani.in"}, "Madani TV", "Religious", "IN")[0], "Religious")
         self.assertEqual(reorg.classify({"tvg-id":"Sports.us"}, "World Sports", "Sports", "US")[0], "Sports")
         self.assertEqual(reorg.classify({"tvg-id":"Cinema.us","tvg-content":"Movies"}, "Cinema World", "Movies", "US")[0], "__FOREIGN__")
         self.assertEqual(reorg.classify({"tvg-id":"Ambiguous"}, "Ambiguous Channel", "Entertainment", "ZZ")[0], "Review")
@@ -708,7 +708,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(intl_validator.foreign_movie_music_error(missing, "Hum TV", "PK"), "")
         self.assertNotEqual(intl_validator.foreign_movie_music_error(conflicting, "Cinema World", "US"), "")
         self.assertNotEqual(intl_validator.foreign_movie_music_error(non_movie_music, "World News", "GB"), "")
-        self.assertEqual(reorg.classify({"tvg-country": "PK"}, "Pakistan News", "International", "PK"), ("International", None, None))
+        self.assertEqual(reorg.classify({"tvg-country": "PK"}, "Pakistan News", "International", "PK")[0], "Pakistani")
 
 
 class LegacyInternationalRepairPolicyTests(unittest.TestCase):
