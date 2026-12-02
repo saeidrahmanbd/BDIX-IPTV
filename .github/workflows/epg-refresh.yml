@@ -117,6 +117,10 @@ jobs:
           python -m py_compile scripts/epg_coverage.py scripts/epg_source_cache.py scripts/generate_epg.py scripts/run_generate_epg.py scripts/fetch_iptv_org_epg.py scripts/augment_epg_mapping_from_additional_sources.py scripts/augment_epg_mapping_from_iptv_org.py scripts/update_epg_published_coverage.py scripts/epg_publish_gate_v2.py scripts/validate_epg_freshness.py scripts/validate_report_freshness.py scripts/epg_refresh_needed.py scripts/check_epg_source_rights.py scripts/generate_dashboard.py
           python -m unittest discover -s tests -p 'test_epg_refresh_needed.py'
           python -m unittest discover -s tests -p 'test_epg_config.py'
+          python -m unittest discover -s tests -p 'test_iptv_group_order.py'
+          python -m unittest discover -s tests -p 'test_international_group_order.py'
+          python scripts/iptv_group_order.py
+          python scripts/international_group_order.py
           python -m unittest discover -s tests -p 'test_epg_mapping_regions.py'
           python -m unittest discover -s tests -p 'test_language_policy.py'
           python -m unittest discover -s tests -p 'test_iptv_org_epg_targeting.py'

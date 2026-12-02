@@ -85,6 +85,20 @@ def validate_transition(before_text, after_text):
     return True
 
 
+def validate_playlist(path=None):
+    """Validate the published International playlist against its own contract."""
+    path = Path(path) if path else ROOT / "International-Playlist.m3u"
+    text = path.read_text(encoding="utf-8")
+    registry, groups_seen = extract_registry(text)
+    validate_order(registry, groups_seen)
+    return True
+
+
+def main():
+    validate_playlist()
+    print("International permanent group order: PASS")
+
+
 def validate_order(registry, groups_seen):
     baseline = load_order()
     if registry[:len(baseline)] != baseline:

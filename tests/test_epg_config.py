@@ -1180,19 +1180,20 @@ class EpgMappingAugmentationTests(unittest.TestCase):
 
 
 
-    def test_samsung_uk_feed_and_verified_fast_channel_mappings(self):
+    def test_samsung_uk_feed_maps_active_channels_and_excludes_review_queue(self):
         source = "https://i.mjh.nz/SamsungTVPlus/gb.xml"
         self.assertIn(source, generate_epg.SOURCES)
         self.assertIn(source, epg_coverage.SOURCES)
         self.assertEqual(epg_coverage.source_country_codes(source), {"GB"})
         with (ROOT / "reports" / "epg-channel-mapping.csv").open(encoding="utf-8-sig", newline="") as handle:
             rows = {row["channel"]: row for row in csv.DictReader(handle)}
-        self.assertEqual(rows["Popflix"]["epg_id"], "GBAJ400045P5")
-        self.assertEqual(rows["Popflix"]["source"], source)
-        self.assertEqual(rows["Popflix"]["status"], "MAPPED")
-        self.assertEqual(rows["Wipeout Xtra Powered by Banijay"]["epg_id"], "GBBD3000001QB")
-        self.assertEqual(rows["Wipeout Xtra Powered by Banijay"]["source"], source)
-        self.assertEqual(rows["Wipeout Xtra Powered by Banijay"]["status"], "MAPPED")
+        self.assertEqual(rows["Trace UK"]["epg_id"], "GBBD19000026B")
+        self.assertEqual(rows["Trace UK"]["source"], source)
+        self.assertEqual(rows["Trace UK"]["status"], "MAPPED")
+        # Popflix and Wipeout Xtra are deliberately quarantined in Review;
+        # inactive review candidates must never receive active EPG mappings.
+        self.assertNotIn("Popflix", rows)
+        self.assertNotIn("Wipeout Xtra Powered by Banijay", rows)
 
 
 if __name__ == "__main__":
