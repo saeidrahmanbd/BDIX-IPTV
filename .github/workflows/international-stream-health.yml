@@ -101,7 +101,7 @@ jobs:
   check:
     needs: daily_guard
     if: >-
-      needs.daily_guard.outputs.should_run == 'true' &&
+      (needs.daily_guard.outputs.should_run == 'true' || github.event_name == 'push') &&
       (github.event_name == 'push' ||
        github.event_name == 'schedule' ||
        github.event_name == 'workflow_dispatch' ||
@@ -139,6 +139,7 @@ jobs:
             "tests/test_international_group_order.py" \
             "xtream-main/worker.js" \
             "scripts/international_stream_health.py" \
+            "scripts/reorganize_international_playlist.py" \
             "scripts/validate_international_health_output.py" \
             "tests/test_international_stream_health.py"; do
             event_blob="$(git rev-parse "${GITHUB_SHA}:${path}")"
