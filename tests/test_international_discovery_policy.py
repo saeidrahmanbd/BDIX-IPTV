@@ -148,6 +148,18 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(result["keep_logo"], "logos/espn.png")
         self.assertEqual(result["url"], "https://backup.example/espn.m3u8")
 
+    def test_indian_news_is_quarantined_even_inside_curated_indian_bangla_group(self):
+        attrs = {
+            "group-title": "Indian Bangla",
+            "tvg-country": "IN",
+            "tvg-id": "TV9Bangla.in@SD",
+            "tvg-name": "TV9 Bangla",
+        }
+        self.assertEqual(
+            reorg.classify(attrs, "TV9 Bangla", "Indian Bangla", "IN"),
+            ("Review", None, None),
+        )
+
     def test_curated_adult_group_is_preserved_but_backup_alternates_stay_backup(self):
         adult_attrs = {
             "group-title": "Adult",
