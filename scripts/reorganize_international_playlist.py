@@ -257,7 +257,23 @@ def classify(a, name, group, country, promote_backup=False):
     # country/genre group during a routine reorganization.
     if group_key == "not playing":
         return "Not Playing", infer_kind(name, group, a), None
-    if group_key in BACKUP_GROUPS and not promote_backup:
+
+    # Explicit Adult identities are restored before the generic Backup hold.
+    # A generic word such as "Adult" in a channel name is not sufficient.
+    ident = (a.get("tvg-id") or a.get("channel-id") or "").strip().casefold()
+    content_key = re.sub(r"[^a-z0-9]+", "", str(a.get("tvg-content") or "").casefold())
+    known_adult_backup = key in {
+        "evilangel", "pinkerotic2", "pinkerotic3", "pinkerotic5", "pinkerotic7", "pinkerotic8"
+    }
+    explicit_adult_backup = group_key in BACKUP_GROUPS and (
+        ".xxx" in ident or content_key in {"adult", "xxx", "porn", "adultentertainment"} or known_adult_backup
+    )
+    if group_key in {"adult", "xxx", "adult movies"} or explicit_adult_backup:
+        return "Adult", None, None
+
+    # New Backups is a discovery queue and must be evaluated by queue policy,
+    # not swallowed by the generic Backup preservation rule.
+    if group_key in {"backup", "backups"} and not promote_backup:
         return "Backup", infer_kind(name, group, a), None
 
     # Reject obvious test/VOD/radio identities even when a source has assigned
@@ -267,9 +283,15 @@ def classify(a, name, group, country, promote_backup=False):
     if discovery.BAD_NAME_RE.search(name):
         return None, None, "test/VOD/non-TV name"
 
-    # Adult is handled below as a protected category. Travelxp is the sole
-    # explicitly approved legacy-group exception and is handled before the
-    # general curated-group preservation rule.
+    # Known religious identities override misleading Music/provider metadata,
+    # but an existing generic Religious group remains owner-curated.
+    if (key in NON_ISLAMIC_RELIGIOUS_EXACT
+            or NON_ISLAM_RE.search(joined) or ISLAM_RE.search(joined)
+            or discovery.RELIGIOUS_RE.search(joined)):
+        return "Review", None, None
+
+    # Travelxp is the sole explicitly approved legacy-group exception and is
+    # handled before the general curated-group preservation rule.
     if group in CURATED_PRIMARY_GROUPS and not (
         country == "IN" and key in {"travelxp", "travelxphd", "travelxpenglish", "travelxpbangla"}
     ):
