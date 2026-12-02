@@ -245,6 +245,25 @@ jobs:
           CURRENT_WORKFLOW_BLOB="$(git rev-parse "FETCH_HEAD:.github/workflows/iptv-maintenance.yml")"
           EVENT_GUARD_BLOB="$(git rev-parse "${GITHUB_SHA}:scripts/discovery_schedule_guard.py")"
           CURRENT_GUARD_BLOB="$(git rev-parse "FETCH_HEAD:scripts/discovery_schedule_guard.py")"
+          for path in \
+            "config/iptv-group-order.json" \
+            "config/international-group-order.json" \
+            "scripts/iptv_group_order.py" \
+            "scripts/international_group_order.py" \
+            "scripts/audit_playlist.py" \
+            "scripts/protect_main_playlist.py" \
+            "scripts/renumber_active_channels.py" \
+            "xtream-main/worker.js" \
+            "tests/test_main_playlist_group_order.py" \
+            "tests/test_iptv_group_order.py" \
+            "tests/test_international_group_order.py"; do
+            EVENT_CONTRACT_BLOB="$(git rev-parse "${GITHUB_SHA}:${path}" 2>/dev/null || true)"
+            CURRENT_CONTRACT_BLOB="$(git rev-parse "FETCH_HEAD:${path}" 2>/dev/null || true)"
+            if [[ "$EVENT_CONTRACT_BLOB" != "$CURRENT_CONTRACT_BLOB" ]]; then
+              echo "::notice::Skipping superseded maintenance run; playlist group-order contract inputs changed on main."
+              exit 0
+            fi
+          done
           if [[ "$EVENT_WORKFLOW_BLOB" != "$CURRENT_WORKFLOW_BLOB" || "$EVENT_GUARD_BLOB" != "$CURRENT_GUARD_BLOB" ]]; then
             echo "::notice::Skipping superseded queued IPTV maintenance run; a newer workflow or daily-guard definition is on main. No playlist files were changed."
             exit 0
