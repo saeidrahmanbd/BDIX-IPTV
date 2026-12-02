@@ -29,8 +29,8 @@ from stream_credential_policy import (
 )
 CATEGORY_ORDER = [
     "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
-    "Indian Entertainment", "Pakistani", "International", "Documentary & Wildlife",
-    "Kids", "Religious", "Sports", "Backup", "Review", "New Channels", "New Backups",
+    "Indian Entertainment", "Pakistani", "Sports", "International", "Documentaries",
+    "Kids", "Religious", "Backup", "New Channels", "New Backups", "Review",
 ]
 REGISTRY_ORDER = CATEGORY_ORDER
 
