@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5528,
-  "all_explicitly_referenced_logo_files": 2833,
-  "runtime_referenced_logo_files": 2831,
-  "playlist_referenced_logo_files": 2774,
-  "apparently_unreferenced_by_any_text_file": 2695,
-  "apparently_unreferenced_by_runtime_sources": 2697,
+  "logo_image_files": 5534,
+  "all_explicitly_referenced_logo_files": 2850,
+  "runtime_referenced_logo_files": 2848,
+  "playlist_referenced_logo_files": 2791,
+  "apparently_unreferenced_by_any_text_file": 2684,
+  "apparently_unreferenced_by_runtime_sources": 2686,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -15944,7 +15944,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/h-t-music-channel-romania-576i-b3eaabf6c023ca853de2.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/hadi-tv-1-38c0fcb267a0bae57a0e.png": [
       "IPTV-Playlist.m3u",
@@ -16479,7 +16480,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/concert-channel-720p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/cuckold.png": [
       "International-Playlist.m3u",
@@ -16559,7 +16561,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/musictop-1080p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/muz-tv-576p.png": [
       "IPTV-Playlist.m3u",
@@ -16567,27 +16570,50 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/muzzone.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/nashe-lubimoe-kino-576p.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/new-k-pop-1080p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/o2tv-720p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/onda-15-tv-224p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/ondambiental-tv-360p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/pluto-tv-shows-por-stingray-720p.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/prattel-tv-720p.png": [
       "International-Playlist.m3u"
     ],
     "logos/international/prokino-360p.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/rararadio-720p.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/rock-tv-north-macedonia-1080p-not-24-7.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/rtv-glas-drine-404p-not-24-7.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/russian-musicbox-576p.png": [
+      "International-Playlist.m3u"
     ],
     "logos/international/shot-tv-576p.png": [
       "International-Playlist.m3u",
@@ -16600,6 +16626,21 @@
     "logos/international/star-cinema.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/star-plus-televizija-1080p-not-24-7.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/telehit-musica.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/telemusik-senegal-720p.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/that-s-70s-720p.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/tropical-moon-cumbia-tv-720p.png": [
+      "International-Playlist.m3u"
     ],
     "logos/international/vevo-hip-hop-1080p.png": [
       "International-Playlist.m3u",
@@ -16615,10 +16656,12 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/viju-megahit-hd-1080p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/viju-premiere-hd-1080p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/into-crime-c391ebb086.png": [
       "International-Playlist.m3u",
@@ -17220,7 +17263,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/la-granja-tv-720p-19f40bd590.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/la-top-102-9-d8535e9176.png": [
       "International-Playlist.m3u",
@@ -17374,10 +17418,12 @@
     ],
     "logos/lrt-klasika-b5a707eccf.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/lrt-opus-c4dc549e92.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/lrt-plius-513dd2d26f.png": [
@@ -17944,6 +17990,7 @@
     ],
     "logos/mini-disco-720p-geo-blocked-ac56728cc66d3805c726.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/minika-cocuk-777a4d98c3.png": [
@@ -18243,7 +18290,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/music-box-e3a4309242b912627d68.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/music-box-hits.png": [
       "IPTV-Playlist.m3u",
@@ -18252,6 +18300,7 @@
     ],
     "logos/music-box-polska-ukraine-fef0977d9c4e8dcda91c.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/music-box-sexy-421916ac8d8e0423e463.png": [
@@ -18262,6 +18311,7 @@
     ],
     "logos/music-channel-sd-576i-871cba0ea5849f458362.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/music-d1c3c5c0df7404d1bb75.png": [
@@ -18271,6 +18321,7 @@
     ],
     "logos/music-il-b70df4e340fb158b4be7.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/music-india.png": [
@@ -18344,6 +18395,7 @@
     ],
     "logos/muzyka-live-6d186a2f435d5156d64e.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/muzyka-pervogo-576p.png": [
@@ -20045,6 +20097,14 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/rotana-khalijia-1080p-geo-blocked-88647d9b7912f252541f.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/rotana-music-4a8082a2db3502ca3fff.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/rt-documentary-russian-f759eaee4d.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -20213,6 +20273,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/salto-brasa-music-66171461086239b35026.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/sana-plus.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -20248,6 +20312,10 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/sanjuaneratv-3a847b11ef7736a99d83.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/sansad-tv-1.png": [
       "International-Playlist.m3u",
@@ -20487,6 +20555,14 @@
     "logos/sl-2-bf64ffcbcf.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/slager-muzika-59bba33f22b54a014d80.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/slager-original-dbf191cd5fe3d58d781d.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/slager-tv-790f69c611.png": [
       "International-Playlist.m3u",
@@ -23688,7 +23764,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/viju-tv1000-576p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/viju-tv1000-novella-d20d90b951.png": [
       "International-Playlist.m3u",
@@ -29240,7 +29317,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/h-t-music-channel-romania-576i-b3eaabf6c023ca853de2.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/hadi-tv-1-38c0fcb267a0bae57a0e.png": [
       "IPTV-Playlist.m3u",
@@ -29779,7 +29857,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/concert-channel-720p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/cuckold.png": [
       "International-Playlist.m3u",
@@ -29860,7 +29939,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/musictop-1080p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/muz-tv-576p.png": [
       "IPTV-Playlist.m3u",
@@ -29868,27 +29948,50 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/muzzone.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/nashe-lubimoe-kino-576p.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/new-k-pop-1080p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/o2tv-720p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/onda-15-tv-224p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/ondambiental-tv-360p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/pluto-tv-shows-por-stingray-720p.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/prattel-tv-720p.png": [
       "International-Playlist.m3u"
     ],
     "logos/international/prokino-360p.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/rararadio-720p.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/rock-tv-north-macedonia-1080p-not-24-7.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/rtv-glas-drine-404p-not-24-7.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/russian-musicbox-576p.png": [
+      "International-Playlist.m3u"
     ],
     "logos/international/shot-tv-576p.png": [
       "International-Playlist.m3u",
@@ -29901,6 +30004,21 @@
     "logos/international/star-cinema.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/star-plus-televizija-1080p-not-24-7.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/telehit-musica.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/telemusik-senegal-720p.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/that-s-70s-720p.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/international/tropical-moon-cumbia-tv-720p.png": [
+      "International-Playlist.m3u"
     ],
     "logos/international/vevo-hip-hop-1080p.png": [
       "International-Playlist.m3u",
@@ -29916,10 +30034,12 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/viju-megahit-hd-1080p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/viju-premiere-hd-1080p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/into-crime-c391ebb086.png": [
       "International-Playlist.m3u",
@@ -30523,7 +30643,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/la-granja-tv-720p-19f40bd590.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/la-top-102-9-d8535e9176.png": [
       "International-Playlist.m3u",
@@ -30679,10 +30800,12 @@
     ],
     "logos/lrt-klasika-b5a707eccf.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/lrt-opus-c4dc549e92.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/lrt-plius-513dd2d26f.png": [
@@ -31250,6 +31373,7 @@
     ],
     "logos/mini-disco-720p-geo-blocked-ac56728cc66d3805c726.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/minika-cocuk-777a4d98c3.png": [
@@ -31549,7 +31673,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/music-box-e3a4309242b912627d68.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/music-box-hits.png": [
       "IPTV-Playlist.m3u",
@@ -31558,6 +31683,7 @@
     ],
     "logos/music-box-polska-ukraine-fef0977d9c4e8dcda91c.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/music-box-sexy-421916ac8d8e0423e463.png": [
@@ -31568,6 +31694,7 @@
     ],
     "logos/music-channel-sd-576i-871cba0ea5849f458362.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/music-d1c3c5c0df7404d1bb75.png": [
@@ -31577,6 +31704,7 @@
     ],
     "logos/music-il-b70df4e340fb158b4be7.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/music-india.png": [
@@ -31651,6 +31779,7 @@
     ],
     "logos/muzyka-live-6d186a2f435d5156d64e.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/muzyka-pervogo-576p.png": [
@@ -33362,6 +33491,14 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/rotana-khalijia-1080p-geo-blocked-88647d9b7912f252541f.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/rotana-music-4a8082a2db3502ca3fff.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/rt-documentary-russian-f759eaee4d.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -33530,6 +33667,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/salto-brasa-music-66171461086239b35026.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/sana-plus.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -33565,6 +33706,10 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/sanjuaneratv-3a847b11ef7736a99d83.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/sansad-tv-1.png": [
       "International-Playlist.m3u",
@@ -33805,6 +33950,14 @@
     "logos/sl-2-bf64ffcbcf.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/slager-muzika-59bba33f22b54a014d80.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/slager-original-dbf191cd5fe3d58d781d.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/slager-tv-790f69c611.png": [
       "International-Playlist.m3u",
@@ -37017,7 +37170,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/viju-tv1000-576p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/viju-tv1000-novella-d20d90b951.png": [
       "International-Playlist.m3u",
@@ -38487,7 +38641,6 @@
     "logos/international/pluto-tv-sci-fi-united-states-latam.png",
     "logos/international/pluto-tv-sci-fi-united-states.png",
     "logos/international/pluto-tv-serie-sci-fi.png",
-    "logos/international/pluto-tv-shows-por-stingray-720p.png",
     "logos/international/pluto-tv-spotlight.png",
     "logos/international/pluto-tv-staff-picks.png",
     "logos/international/pluto-tv-star-trek-animation.png",
@@ -38511,7 +38664,6 @@
     "logos/international/pluto-tv-wild-west.png",
     "logos/international/pluto-tv-zombies.png",
     "logos/international/powernation-tv-1080p.png",
-    "logos/international/prattel-tv-720p.png",
     "logos/international/premialnoe-hd-1080p.png",
     "logos/international/pro-business-720p.png",
     "logos/international/punjab-plus-1080p.png",
@@ -38537,23 +38689,19 @@
     "logos/international/rakuten-tv-top-movies-germany-1080p.png",
     "logos/international/rakuten-tv-top-movies-italy-1080p.png",
     "logos/international/rakuten-tv-top-movies-uk-1080p.png",
-    "logos/international/rararadio-720p.png",
     "logos/international/rawhide-united-states-ca.png",
     "logos/international/rawhide-united-states.png",
     "logos/international/rbk-tv-576p.png",
     "logos/international/rev-n-action-720p-geo-blocked.png",
-    "logos/international/rock-tv-north-macedonia-1080p-not-24-7.png",
     "logos/international/rodnoe-kino-576p.png",
     "logos/international/rotana-cinema-egypt-1080p-geo-blocked.png",
     "logos/international/rotana-cinema-ksa-1080p-geo-blocked.png",
     "logos/international/rts-muzika-576p.png",
     "logos/international/rtsh-shqip-1080p.png",
     "logos/international/rtv-bangladesh-720p.png",
-    "logos/international/rtv-glas-drine-404p-not-24-7.png",
     "logos/international/rumba-tv.png",
     "logos/international/runtime-720p.png",
     "logos/international/rupasi-bangla-720p.png",
-    "logos/international/russian-musicbox-576p.png",
     "logos/international/russkiy-detektiv-576p.png",
     "logos/international/russkiy-illusion-576p.png",
     "logos/international/russkiy-roman-1080p.png",
@@ -38637,7 +38785,6 @@
     "logos/international/star-movies-portugal.png",
     "logos/international/star-movies-select.png",
     "logos/international/star-movies-slovenia.png",
-    "logos/international/star-plus-televizija-1080p-not-24-7.png",
     "logos/international/star-tamil-television-360p.png",
     "logos/international/star-trek-deep-space-nine.png",
     "logos/international/star-trek-movies-dk.png",
@@ -38668,14 +38815,11 @@
     "logos/international/telecine-fun.png",
     "logos/international/telecine-premium.png",
     "logos/international/telecine-touch.png",
-    "logos/international/telehit-musica.png",
     "logos/international/telehit.png",
-    "logos/international/telemusik-senegal-720p.png",
     "logos/international/teletoon-hd-1080i.png",
     "logos/international/telewizja-biznesowa-1080p.png",
     "logos/international/tevex-1080p.png",
     "logos/international/tf1-series-films-1080p.png",
-    "logos/international/that-s-70s-720p.png",
     "logos/international/the-cabbin-fm.png",
     "logos/international/the-country-network-1080p.png",
     "logos/international/the-film-detective-720p.png",
@@ -38697,7 +38841,6 @@
     "logos/international/totovision.png",
     "logos/international/tra-vinh-tv-1080p.png",
     "logos/international/trace-brazuca-hd.png",
-    "logos/international/tropical-moon-cumbia-tv-720p.png",
     "logos/international/tropicalia-93-9-fm.png",
     "logos/international/truecrimenetwork.png",
     "logos/international/tv-arberia-4-muzike-720p.png",

@@ -9543,5 +9543,35 @@
     "status": "third_party_verified",
     "source_url": "https://cdn2.red-media.ru/wp-content/uploads/2016/08/LOGO_MUSIC_LIVE.png",
     "notes": "IPTV-org exact ID: MuzykaLive.ru IPTV-org public logo dataset Source page: https://cdn2.red-media.ru/wp-content/uploads/2016/08/LOGO_MUSIC_LIVE.png"
+  },
+  "International-Playlist.m3u|SlagerMuzika.cz@SD|Slager Muzika|logos/slager-muzika-59bba33f22b54a014d80.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/hKdXwrW.png",
+    "notes": "IPTV-org exact ID: SlagerMuzika.cz IPTV-org public logo dataset Source page: https://i.imgur.com/hKdXwrW.png"
+  },
+  "International-Playlist.m3u|SlagerOriginal.cz@SD|Slager Original|logos/slager-original-dbf191cd5fe3d58d781d.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/0YjeWcq.png",
+    "notes": "IPTV-org exact ID: SlagerOriginal.cz IPTV-org public logo dataset Source page: https://i.imgur.com/0YjeWcq.png"
+  },
+  "International-Playlist.m3u|SanjuaneraTV.pe@SD|SanjuaneraTV (1080p)|logos/sanjuaneratv-3a847b11ef7736a99d83.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/QB3tz0d.png",
+    "notes": "IPTV-org exact ID: SanjuaneraTV.pe IPTV-org public logo dataset Source page: https://i.imgur.com/QB3tz0d.png"
+  },
+  "International-Playlist.m3u|RotanaMusic.sa@SD|Rotana Music|logos/rotana-music-4a8082a2db3502ca3fff.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/2zFQbQi.png",
+    "notes": "IPTV-org exact ID: RotanaMusic.sa IPTV-org public logo dataset Source page: https://i.imgur.com/2zFQbQi.png"
+  },
+  "International-Playlist.m3u|RotanaKhalijia.sa@SD|Rotana Khalijia (1080p) [Geo-blocked]|logos/rotana-khalijia-1080p-geo-blocked-88647d9b7912f252541f.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/6HMluzv.png",
+    "notes": "IPTV-org exact ID: RotanaKhalijia.sa IPTV-org public logo dataset Source page: https://i.imgur.com/6HMluzv.png"
+  },
+  "International-Playlist.m3u|SaltoBrasaMusic.nl@SD|Salto Brasa Music (1080p)|logos/salto-brasa-music-66171461086239b35026.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.vimeocdn.com/portrait/31947989_640x640",
+    "notes": "IPTV-org exact ID: SaltoBrasaMusic.nl IPTV-org public logo dataset Source page: https://i.vimeocdn.com/portrait/31947989_640x640"
   }
 }
