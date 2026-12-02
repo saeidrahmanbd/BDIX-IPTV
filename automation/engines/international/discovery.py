@@ -1,4 +1,4 @@
-"""International discovery adapter; country/logo uncertainty is warning-only in manual-review queues."""
+"""International discovery adapter; emit permanent-group primaries and Backup alternates."""
 from __future__ import annotations
 from dataclasses import dataclass
 from functools import lru_cache
@@ -92,23 +92,28 @@ def build_international_discovery_batch(playlist_text: str, source_text: str,
                                         repository_root: str | Path,
                                         max_new_channels: int = 50,
                                         max_new_backups: int = 50) -> InternationalDiscoveryBatch:
-    """Build manual-review candidates under the worldwide Movies/Music-only policy."""
+    """Build permanent-group primary candidates and represented-identity Backup alternates."""
     policy=_policy_module()
     root=Path(repository_root).resolve()
     _,existing=policy.parse(playlist_text)
     existing_urls={policy.stream_url_key(policy.url_of(row)) for row in existing if policy.url_of(row)}
-    existing_identities=set()
+    existing_primary=policy.existing_primary_index(existing)
+    country_primary_ids={}
     for row in existing:
         attrs=policy.attrs(row[0])
-        identity=policy.primary_identity(attrs,policy.name_of(row))
-        if identity:
-            existing_identities.add(policy.norm(identity))
+        group=(attrs.get("group-title") or "").strip()
+        code=policy.country_code(attrs)
+        if code in policy.ISO_CODES and policy.counts_toward_country_group(group,code):
+            identity=policy.primary_identity(attrs,policy.name_of(row))
+            if identity:
+                country_primary_ids.setdefault(code,set()).add(identity)
 
     _,source_rows=policy.parse(source_text)
     rejected={}
     warnings=[]
     candidates=[]
     seen_urls=set(existing_urls)
+    planned={key:list(value) for key,value in existing_primary.items()}
     for row in source_rows:
         attrs=policy.attrs(row[0])
         name=policy.name_of(row)
@@ -126,57 +131,62 @@ def build_international_discovery_batch(playlist_text: str, source_text: str,
         declared_country=policy.country_code({"tvg-country":attrs.get("tvg-country","")})
         id_country=policy.country_code({"tvg-id":attrs.get("tvg-id",""),"channel-id":attrs.get("channel-id","")})
         country_conflict=declared_country!="ZZ" and id_country!="ZZ" and declared_country!=id_country
-        code="ZZ" if country_conflict else policy.country_code(attrs)
-        eligibility_attrs=dict(attrs)
         if country_conflict:
-            eligibility_attrs.pop("tvg-country",None)
-            for field in ("tvg-id","channel-id"):
-                eligibility_attrs[field]=re.sub(r"\.[a-z]{2}(?=@|$)","",eligibility_attrs.get(field,""),flags=re.I)
-        _,reason,_=policy.discovery_eligibility(eligibility_attrs,name)
-        if reason:
-            rejected[reason]=rejected.get(reason,0)+1
+            rejected["conflicting country metadata"] = rejected.get("conflicting country metadata",0)+1
             continue
-        elif code=="ZZ":
-            warnings.append(f"{name}: country could not be verified; retained in manual-review queue")
-
-        if country_conflict:
-            warnings.append(f"{name}: tvg-country conflicts with channel ID; retained without country-based filtering for owner review")
-        elif declared_country=="ZZ" and id_country=="ZZ" and code=="ZZ":
-            warnings.append(f"{name}: country could not be verified; retained in manual-review queue")
-        elif declared_country=="ZZ" and code!="ZZ":
-            warnings.append(f"{name}: tvg-country missing or unverified; source ID retained for owner review")
+        code=policy.country_code(attrs)
+        base,reason,verified_code=policy.discovery_eligibility(attrs,name)
+        if reason or base is None or code=="ZZ" or verified_code!=code:
+            rejection=reason or "country is unknown or ambiguous"
+            rejected[rejection]=rejected.get(rejection,0)+1
+            continue
 
         safe_attrs=dict(attrs)
-        if country_conflict:
-            safe_attrs.pop("tvg-country",None)
-        inferred_genre=policy.infer_genre(eligibility_attrs,name)
+        inferred_genre=policy.infer_genre(safe_attrs,name)
         if inferred_genre:
             safe_attrs["tvg-content"]=inferred_genre
         original_logo=(safe_attrs.get("tvg-logo") or "").strip()
         logo=_local_logo(root,original_logo)
         if original_logo and not logo:
-            warnings.append(f"{name}: external/unavailable logo omitted; retained for owner review")
+            warnings.append(f"{name}: external/unavailable logo omitted; no non-local artwork was substituted")
         elif not logo:
-            warnings.append(f"{name}: no authentic local logo found; retained for owner review")
+            warnings.append(f"{name}: no authentic local logo found; candidate retained without invented artwork")
         if logo:
             safe_attrs["tvg-logo"]=logo
         else:
             safe_attrs.pop("tvg-logo",None)
 
         identity=policy.norm(policy.primary_identity(safe_attrs,name))
-        backup=identity in existing_identities
-        queue="New Backups" if backup else "New Channels"
-        candidates.append((name,url,_build_extinf(safe_attrs,name,queue),backup,identity))
+        if not identity:
+            rejected["channel identity is missing"] = rejected.get("channel identity is missing",0)+1
+            continue
+        is_backup=identity in planned
+        candidates.append((name,url,safe_attrs,base,code,identity,is_backup))
         seen_urls.add(key)
-        if identity:
-            existing_identities.add(identity)
+        if not is_backup:
+            planned.setdefault(identity,[]).append(safe_attrs)
 
-    candidates.sort(key=lambda item:(item[3],policy.norm(item[0]),item[1]))
+    batch_primary_ids={}
+    for name,url,attrs,base,code,identity,is_backup in candidates:
+        if not is_backup and code in policy.ISO_CODES:
+            batch_primary_ids.setdefault(code,set()).add(policy.primary_identity(attrs,name))
+    qualified=policy.qualified_country_groups(country_primary_ids,batch_primary_ids)
+
     new=[]; backups=[]
-    for name,url,extinf,backup,identity in candidates:
-        target=backups if backup else new
-        limit=max_new_backups if backup else max_new_channels
-        if len(target)<limit:
-            target.append(DiscoveryCandidate(extinf,url,backup=backup))
+    for name,url,attrs,base,code,identity,is_backup in candidates:
+        if is_backup:
+            if len(backups)>=max_new_backups:
+                continue
+            target="Backup"
+        else:
+            if len(new)>=max_new_channels:
+                continue
+            target=policy.primary_target(base,code,qualified)
+            if not target or target in {"Review","Adult","New Channels","New Backups"}:
+                rejected["candidate has no safe permanent destination"] = rejected.get("candidate has no safe permanent destination",0)+1
+                continue
+        extinf=_build_extinf(attrs,name,target)
+        candidate=DiscoveryCandidate(extinf,url,backup=is_backup)
+        (backups if is_backup else new).append(candidate)
     return InternationalDiscoveryBatch(tuple(new+backups),tuple(sorted(set(warnings))),
                                        tuple(sorted(rejected.items())),len(source_rows))
