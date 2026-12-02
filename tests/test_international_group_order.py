@@ -35,6 +35,9 @@ class InternationalGroupOrderTests(unittest.TestCase):
         self.assertFalse({"New Channels", "New Backups", "New Backup"} & set(registry))
         self.assertNotRegex(playlist, r'group-title="New Backups?"')
 
+    def test_published_playlist_has_contiguous_groups_and_valid_registry(self):
+        self.assertTrue(policy.validate_playlist(ROOT / "International-Playlist.m3u"))
+
     def test_rejects_reordered_or_renamed_permanent_groups(self):
         baseline = policy.load_order()
         changed = list(baseline)
