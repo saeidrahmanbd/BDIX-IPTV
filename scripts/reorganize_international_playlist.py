@@ -531,8 +531,8 @@ def main():
     backup_rows = [row for row in staged if row["was_backup"]]
 
     # A Backup is an alternate only when the same channel identity has a primary.
-    # Promote eligible orphans before calculating the country counts. Review,
-    # Not Playing and Review remain protected holding groups.
+    # Promote eligible orphans before calculating country counts. Review and
+    # Not Playing remain protected holding groups.
     # Review rows are never primary identities. A reused tvg-id shared by
     # different channel identities is ambiguous and cannot authorize Backup.
     identity_primary, primary_ids, ambiguous_primary_ids = build_primary_identity_indexes(primary)
@@ -545,11 +545,15 @@ def main():
     unresolved_orphans_retained = 0
     ineligible_backup_rows_reviewed = 0
     preexisting_review_rows_preserved = 0
+    protected_rows_quarantined = 0
     adult_orphans_restored = 0
     for row in backup_rows:
         original_group = str(row["original_group"] or "").strip().casefold()
         if row["group"] == "Review":
-            preexisting_review_rows_preserved += 1
+            if row.get("was_review"):
+                preexisting_review_rows_preserved += 1
+            else:
+                protected_rows_quarantined += 1
             primary.append(row)
             continue
         if row.get("was_review"):
@@ -773,6 +777,7 @@ def main():
         f"- Additional same-channel streams moved to Backup: {removed['duplicate channel stream moved to Backup']}",
         f"- Backup, Review and protected holding rows examined: {original_backup_rows_count}",
         f"- Pre-existing Review rows preserved: **{preexisting_review_rows_preserved}**",
+        f"- Protected/legacy rows quarantined in Review: **{protected_rows_quarantined}**",
         f"- Matching alternate streams retained in Backup: {matched_backup_alternates}",
         f"- True orphan Backup rows evaluated: {orphan_backup_candidates}",
         f"- Eligible orphan Backup rows promoted to primary: {promoted_orphans}",
@@ -804,6 +809,7 @@ def main():
                       "unresolved_orphans_retained": unresolved_orphans_retained,
                       "ineligible_backup_rows_reviewed": ineligible_backup_rows_reviewed,
                       "preexisting_review_rows_preserved": preexisting_review_rows_preserved,
+                      "protected_rows_quarantined": protected_rows_quarantined,
                       "groups": dict(group_counts)}, ensure_ascii=False))
 
 if __name__ == "__main__":
