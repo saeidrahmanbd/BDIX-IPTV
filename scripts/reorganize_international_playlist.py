@@ -18,6 +18,8 @@ RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos
 FIXED = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani"]
 TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "New Channels", "New Backups", "Backup"]
 BACKUP_GROUPS = {"backup", "backups", "new backup", "new backups"}
+# Permanent owner-curated categories are protected from the stricter new-discovery policy.
+CURATED_PRIMARY_GROUPS = set(group_order_policy.load_order()) - {"Review", "Backup", "New Channels", "New Backups"}
 # Review queues the maintenance pipeline must never delete from: policy may re-classify or
 # tag these entries but their streams are preserved unless a removal is explicitly authorized.
 PROTECTED_GROUPS = {"backup", "backups", "not playing", "review"}
@@ -271,10 +273,17 @@ def classify(a, name, group, country, promote_backup=False):
     if group_key == "review":
         return "Review", infer_kind(name, group, a), None
 
-    # Travelxp India is an education/knowledge-style travel channel under the current India policy.
-    # Keep orphan Backup variants quarantined instead of promoting them to Indian Entertainment.
+    # Travelxp India is an explicit, owner-approved exception to legacy-group preservation.
+    # Keep it quarantined under the India content policy.
     if country == "IN" and key in {"travelxp", "travelxphd", "travelxpenglish", "travelxpbangla"}:
         return "Review", None, None
+
+    # Discovery eligibility is for newly discovered candidates and true orphan Backup
+    # promotions. Never reclassify an already-curated primary group merely because its
+    # genre is not eligible for new discovery (e.g. Australia sports or Qatar sports).
+    # Preserve Not Playing as an owner-controlled holding group as well.
+    if group in CURATED_PRIMARY_GROUPS:
+        return group, infer_kind(name, group, a), None
 
     if not name or re.fullmatch(r"(?:\d+|n/?a|unknown|test|demo|sample|placeholder|new channel|unnamed|no name|not available)", name, re.I):
         return None, None, "non-real/test channel"
