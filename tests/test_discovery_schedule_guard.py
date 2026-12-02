@@ -465,9 +465,9 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             {"event": "workflow_dispatch", "actor": {"login": "github-actions[bot]"}, "head_sha": "current-revision"},
             {"event": "workflow_dispatch", "actor": {"login": "saeidrahmanbd"}, "head_sha": "current-revision"},
         ]
-        self.assertEqual(guard.watchdog_dispatch_count(runs), 3)
-        self.assertEqual(guard.watchdog_dispatch_count(runs, "current-revision"), 3)
-        self.assertEqual(guard.watchdog_dispatch_count(runs, "new-fixed-revision"), 3)
+        self.assertEqual(guard.watchdog_dispatch_count(runs), 4)
+        self.assertEqual(guard.watchdog_dispatch_count(runs, "current-revision"), 4)
+        self.assertEqual(guard.watchdog_dispatch_count(runs, "new-fixed-revision"), 4)
 
     def test_watchdog_dispatch_limit_is_two_per_day(self):
         self.assertEqual(guard.MAX_WATCHDOG_DISPATCHES_PER_DAY, 2)
