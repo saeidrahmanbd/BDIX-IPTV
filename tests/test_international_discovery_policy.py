@@ -103,6 +103,51 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             attrs["tvg-language"] = language
         return discovery.policy(attrs, name)
 
+
+    def test_primary_identity_index_rejects_reused_tvg_ids_and_review_rows(self):
+        primary = [
+            {"country": "US", "key": "espn", "group": "Sports", "a": {"tvg-id": "shared.us"}},
+            {"country": "US", "key": "other-channel", "group": "Movies", "a": {"tvg-id": "shared.us"}},
+            {"country": "US", "key": "unique-channel", "group": "Sports", "a": {"tvg-id": "unique.us"}},
+            {"country": "US", "key": "quarantined", "group": "Review", "a": {"tvg-id": "review.us"}},
+        ]
+        by_name, by_id, ambiguous_ids = reorg.build_primary_identity_indexes(primary)
+        self.assertNotIn(("US", "espn"), by_name)
+        self.assertNotIn(("US", "other-channel"), by_name)
+        self.assertNotIn("shared.us", by_id)
+        self.assertIn("shared.us", ambiguous_ids)
+        self.assertIs(by_id["unique.us"], primary[2])
+        self.assertNotIn("review.us", by_id)
+        self.assertNotIn("review.us", ambiguous_ids)
+
+
+    def test_registering_conflicting_promoted_primary_removes_backup_authority(self):
+        by_name, by_id, ambiguous = {}, {}, set()
+        first = {"country": "US", "key": "first", "group": "Movies", "a": {"tvg-id": "reused.us"}}
+        second = {"country": "US", "key": "second", "group": "Sports", "a": {"tvg-id": "reused.us"}}
+        self.assertTrue(reorg.register_primary_identity(first, by_name, by_id, ambiguous))
+        self.assertFalse(reorg.register_primary_identity(second, by_name, by_id, ambiguous))
+        self.assertIn("reused.us", ambiguous)
+        self.assertNotIn("reused.us", by_id)
+        self.assertNotIn(("US", "first"), by_name)
+        self.assertNotIn(("US", "second"), by_name)
+
+    def test_matching_backup_alternate_inherits_primary_metadata_and_stays_backup(self):
+        primary = {
+            "country": "US", "key": "espn", "group": "Sports",
+            "kind": "sports", "content_kind": "sports", "keep_logo": "logos/espn.png",
+        }
+        alternate = {
+            "country": "US", "key": "espn", "group": "Backup",
+            "kind": None, "content_kind": None, "keep_logo": "",
+            "url": "https://backup.example/espn.m3u8",
+        }
+        result = reorg.retain_matching_backup_alternate(alternate, primary)
+        self.assertEqual(result["group"], "Backup")
+        self.assertEqual(result["content_kind"], "sports")
+        self.assertEqual(result["keep_logo"], "logos/espn.png")
+        self.assertEqual(result["url"], "https://backup.example/espn.m3u8")
+
     def test_curated_adult_group_is_preserved_but_backup_alternates_stay_backup(self):
         adult_attrs = {
             "group-title": "Adult",
