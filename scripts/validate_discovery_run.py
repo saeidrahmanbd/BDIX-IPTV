@@ -692,6 +692,14 @@ def final_mode(playlist, report, baseline, mode):
             "backup", "backups", "review", "not playing", "test", "adult", *queue_names
         }
     }
+    country_primary_ids = defaultdict(set)
+    for entry in entries:
+        code = discovery.country_code(entry["attrs"])
+        if code in discovery.ISO_CODES and discovery.counts_toward_country_group(entry["group"], code):
+            primary_identity = discovery.primary_identity(entry["attrs"], entry["name"])
+            if primary_identity:
+                country_primary_ids[code].add(primary_identity)
+    qualified_country_groups = discovery.qualified_country_groups(country_primary_ids)
     for entry in new_entries:
         group_key = entry["group"].casefold()
         key = identity(entry)
@@ -804,19 +812,26 @@ def final_mode(playlist, report, baseline, mode):
             if reason:
                 policy_issues.append(f"Indian prohibited category: {e['name']} ({reason})")
         elif mode == "international":
-            # Validate newly discovered rows against the country/content policy,
-            # not the destination country-group label (e.g. "Albania" or "United States").
+            group_key = e["group"].casefold()
+            if group_key == "review":
+                continue
+            if group_key in queue_names:
+                policy_issues.append(f"obsolete International discovery queue: {e['name']} in {e['group']}")
+                continue
             policy_attrs = dict(attrs)
             policy_attrs["group-title"] = "International"
             target, reason, policy_country = discovery.discovery_eligibility(
-                policy_attrs, e["name"], allow_legacy_group=True
+                policy_attrs, e["name"]
             )
             if target is None:
                 policy_issues.append(f"country/content policy: {e['name']} ({reason or 'not eligible'})")
-            elif policy_country not in {"BD", "IN", "PK"}:
-                content = attrs.get("tvg-content", "").strip().casefold()
-                if content not in {"movie", "movies", "film", "films", "music", "musics"}:
-                    policy_issues.append(f"non-Bangladesh/India entry lacks Movie/Music tag: {e['name']}")
+            elif group_key in {"backup", "backups"}:
+                if discovery.primary_identity(attrs, e["name"]) not in represented_for_backup:
+                    policy_issues.append(f"Backup row has no represented primary identity: {e['name']}")
+            else:
+                expected_group = discovery.primary_target(target, policy_country, qualified_country_groups)
+                if e["group"] != expected_group:
+                    policy_issues.append(f"wrong permanent destination: {e['name']} is in {e['group']}, expected {expected_group}")
     if mode == "international":
         _, threshold_blocks = discovery.parse(text)
         policy_issues.extend(discovery.country_group_threshold_issues(threshold_blocks))
