@@ -6,6 +6,7 @@ First-time identities enter their permanent country/category group; alternates e
 """
 # Owner-authorized policy-alignment retry marker (2026-11-19).
 # [manual-international-discovery] Fresh daily discovery trigger for 2026-11-20.
+# One-time owner-approved consolidation run after the permanent-group publication fix (2026-12-02).
 
 from __future__ import annotations
 import hashlib,json,re,unicodedata,urllib.parse,urllib.request
