@@ -20,7 +20,7 @@ GROUPS = [
     ("Indian Entertainment", "🇮🇳 Indian Entertainment"),
     ("Pakistani", "🇵🇰 Pakistan"),
     ("International", "🌐 International"),
-    ("Documentaries", "🌿 Documentary & Wildlife"),
+    ("Documentaries", "🌿 Documentaries"),
     ("Kids", "🧸 Kids"),
     ("Religious", "🕌 Religious"),
     ("Sports", "🏅 Sports"),
