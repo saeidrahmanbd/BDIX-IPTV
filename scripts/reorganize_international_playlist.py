@@ -294,6 +294,31 @@ def classify(a, name, group, country, promote_backup=False):
     if country == "IN" and group_key in {"documentary & wildlife", "documentary and wildlife"}:
         return "Review", None, None
 
+    # Enforce India's explicit exclusions even inside owner-curated primary groups.
+    # The curated-group exemption protects permitted legacy genres (notably Kids/Sports);
+    # it must never let Indian news or religious/education/business/farming services
+    # bypass the country policy. Keep prohibited rows quarantined in Review.
+    if country == "IN":
+        indian_policy_text = " ".join((
+            joined, a.get("tvg-name", ""), a.get("tvg-content", ""), group,
+        ))
+        indian_prohibited = re.compile(
+            r"\\b(?:education(?:al)?|knowledge|business|finance|financial|farming|agriculture|agri)\\b",
+            re.I,
+        )
+        if (
+            NEWS_RE.search(indian_policy_text)
+            or group_key == "news"
+            or NON_ISLAM_RE.search(indian_policy_text)
+            or ISLAM_RE.search(indian_policy_text)
+            or discovery.RELIGIOUS_RE.search(indian_policy_text)
+            or group_key == "religious"
+            or DOC_RE.search(indian_policy_text)
+            or group_key == "documentary & wildlife"
+            or indian_prohibited.search(indian_policy_text)
+        ):
+            return "Review", None, None
+
     # Discovery eligibility is for newly discovered candidates and true orphan Backup
     # promotions. Never reclassify an already-curated primary group merely because its
     # genre is not eligible for new discovery (e.g. Australia sports or Qatar sports).
