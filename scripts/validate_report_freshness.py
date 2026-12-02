@@ -25,6 +25,12 @@ SINGLE_PLAYLIST_REPORTS = {
 SHARED_EPG_REPORTS = ("reports/epg-coverage.md", "reports/epg-playlist-audit.md", "reports/epg-unmapped-audit.md", "reports/iptv-playlist-epg-priority.md")
 SHARED_PLAYLIST_REPORTS = ("reports/logo-asset-quality-audit.md",)
 TIMESTAMP_ONLY_REPORTS = ("reports/epg-publish-freshness.md",)
+INTERNATIONAL_HEALTH_REPORT = "reports/international-stream-health.md"
+INTERNATIONAL_HEALTH_REPORTS = {
+    INTERNATIONAL_HEALTH_REPORT: (
+        "International-Playlist.m3u", ("International-Playlist.m3u SHA-256",)
+    ),
+}
 PROVENANCE_REPORT = "reports/logo-provenance-review.md"
 CROSS_PLAYLIST_METADATA_REPORT = "reports/playlist-metadata-backfill.md"
 STREAM_HEALTH_REPORT = "reports/stream-health.md"
@@ -98,7 +104,7 @@ def check_reports(root: Path = Path("."), now=None, max_age=MAX_REPORT_AGE, mode
     """
     root = Path(root)
     now = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
-    if mode not in {"all", "generated", "epg", "discovery"}:
+    if mode not in {"all", "generated", "epg", "discovery", "health"}:
         return [f"Unknown freshness validation mode: {mode}"]
     hashes = {}
     for name in PLAYLIST_NAMES:
@@ -118,9 +124,10 @@ def check_reports(root: Path = Path("."), now=None, max_age=MAX_REPORT_AGE, mode
     # explicitly validates the shared EPG reports after it regenerates them.
     # "all" always includes EPG reports, independent of any legacy approval flag.
     report_paths = (
-        generated_paths + epg_paths if mode == "all"
+        generated_paths + [INTERNATIONAL_HEALTH_REPORT] + epg_paths if mode == "all"
         else epg_paths if mode == "epg"
         else list(DISCOVERY_REPORTS) if mode == "discovery"
+        else [INTERNATIONAL_HEALTH_REPORT] if mode == "health"
         else generated_paths
     )
 
@@ -139,8 +146,9 @@ def check_reports(root: Path = Path("."), now=None, max_age=MAX_REPORT_AGE, mode
                     errors.append(
                         f"{relative}: discovery report was not regenerated for the current Bangladesh date"
                     )
-        if relative in SINGLE_PLAYLIST_REPORTS:
-            playlist_name, labels = SINGLE_PLAYLIST_REPORTS[relative]
+        if relative in SINGLE_PLAYLIST_REPORTS or relative in INTERNATIONAL_HEALTH_REPORTS:
+            mapping = SINGLE_PLAYLIST_REPORTS if relative in SINGLE_PLAYLIST_REPORTS else INTERNATIONAL_HEALTH_REPORTS
+            playlist_name, labels = mapping[relative]
             actual = read_fingerprint(text, labels)
             if actual is None:
                 errors.append(f"{relative}: missing {playlist_name} SHA-256 fingerprint")

@@ -49,6 +49,30 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         with patch.object(guard, "epg_publication_matches_inputs", return_value=False):
             self.assertFalse(guard.watchdog_run_blocks_retry(run, workflow_file="epg-refresh.yml"))
 
+    def test_successful_but_stale_international_health_run_does_not_satisfy_watchdog(self):
+        run = {
+            "id": 902, "event": "schedule", "status": "completed", "conclusion": "success",
+            "created_at": "2026-11-29T00:15:00Z",
+            "jobs": [{"name": "check", "status": "completed", "conclusion": "success",
+                      "steps": [{"name": guard.REQUIRED_STEP_BY_WORKFLOW["international-stream-health.yml"], "conclusion": "success"}]}],
+        }
+        with patch.object(guard, "international_health_publication_matches_inputs", return_value=False):
+            self.assertFalse(guard.watchdog_run_blocks_retry(run, workflow_file="international-stream-health.yml"))
+        with patch.object(guard, "international_health_publication_matches_inputs", return_value=True):
+            self.assertTrue(guard.watchdog_run_blocks_retry(run, workflow_file="international-stream-health.yml"))
+
+    def test_successful_but_stale_maintenance_run_does_not_satisfy_watchdog(self):
+        run = {
+            "id": 903, "event": "schedule", "status": "completed", "conclusion": "success",
+            "created_at": "2026-11-29T00:15:00Z",
+            "jobs": [{"name": "maintain", "status": "completed", "conclusion": "success",
+                      "steps": [{"name": guard.REQUIRED_STEP_BY_WORKFLOW["iptv-maintenance.yml"], "conclusion": "success"}]}],
+        }
+        with patch.object(guard, "maintenance_publication_matches_inputs", return_value=False):
+            self.assertFalse(guard.watchdog_run_blocks_retry(run, workflow_file="iptv-maintenance.yml"))
+        with patch.object(guard, "maintenance_publication_matches_inputs", return_value=True):
+            self.assertTrue(guard.watchdog_run_blocks_retry(run, workflow_file="iptv-maintenance.yml"))
+
     def test_epg_publication_requires_same_bangladesh_date_and_pass_status(self):
         import hashlib
         import tempfile
@@ -626,13 +650,14 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         }
         self.assertTrue(guard.run_blocks_retry(successful_health, workflow_file="international-stream-health.yml"))
         self.assertFalse(guard.run_blocks_retry(skipped_health, workflow_file="international-stream-health.yml"))
-        self.assertEqual(
-            guard.first_run_id(
-                [skipped_health, successful_health],
-                workflow_file="international-stream-health.yml",
-            ),
-            94,
-        )
+        with patch.object(guard, "international_health_publication_matches_inputs", return_value=True):
+            self.assertEqual(
+                guard.first_run_id(
+                    [skipped_health, successful_health],
+                    workflow_file="international-stream-health.yml",
+                ),
+                94,
+            )
 
     def test_active_stream_health_run_prevents_duplicate_watchdog_dispatch(self):
         active_health = {
@@ -763,6 +788,40 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             )
         )
 
+    def test_stale_successful_health_does_not_suppress_daily_schedule(self):
+        previous = {
+            "id": 910, "event": "schedule", "status": "completed", "conclusion": "success",
+            "created_at": "2026-11-07T00:15:00Z",
+            "jobs": [{"name": "check", "status": "completed", "conclusion": "success",
+                      "steps": [{"name": guard.REQUIRED_STEP_BY_WORKFLOW["international-stream-health.yml"], "conclusion": "success"}]}],
+        }
+        current = {
+            "id": 911, "event": "schedule", "status": "in_progress", "conclusion": None,
+            "created_at": "2026-11-07T01:15:00Z",
+        }
+        with patch.object(guard, "international_health_publication_matches_inputs", return_value=False):
+            self.assertTrue(guard.should_current_run_execute(
+                [previous, current], 911, self.today, event="schedule",
+                workflow_file="international-stream-health.yml",
+            ))
+
+    def test_stale_successful_maintenance_does_not_suppress_daily_schedule(self):
+        previous = {
+            "id": 912, "event": "schedule", "status": "completed", "conclusion": "success",
+            "created_at": "2026-11-07T00:15:00Z",
+            "jobs": [{"name": "maintain", "status": "completed", "conclusion": "success",
+                      "steps": [{"name": guard.REQUIRED_STEP_BY_WORKFLOW["iptv-maintenance.yml"], "conclusion": "success"}]}],
+        }
+        current = {
+            "id": 913, "event": "schedule", "status": "in_progress", "conclusion": None,
+            "created_at": "2026-11-07T01:15:00Z",
+        }
+        with patch.object(guard, "maintenance_publication_matches_inputs", return_value=False):
+            self.assertTrue(guard.should_current_run_execute(
+                [previous, current], 913, self.today, event="schedule",
+                workflow_file="iptv-maintenance.yml",
+            ))
+
     def test_successful_health_check_is_the_daily_winner_for_health_workflow(self):
         runs = [{
             "id": 130,
@@ -778,10 +837,11 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 }],
             }],
         }]
-        self.assertEqual(
-            guard.first_run_id(runs, workflow_file="international-stream-health.yml"),
-            130,
-        )
+        with patch.object(guard, "international_health_publication_matches_inputs", return_value=True):
+            self.assertEqual(
+                guard.first_run_id(runs, workflow_file="international-stream-health.yml"),
+                130,
+            )
         self.assertIsNone(
             guard.first_run_id(runs, workflow_file="new-channel-discovery.yml")
         )
@@ -1107,10 +1167,11 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 "head_sha": sha,
             },
         ]
-        self.assertFalse(guard.should_current_run_execute(
-            runs, 500, date(2026, 11, 23),
-            workflow_file="international-stream-health.yml", event="push",
-        ))
+        with patch.object(guard, "international_health_publication_matches_inputs", return_value=True):
+            self.assertFalse(guard.should_current_run_execute(
+                runs, 500, date(2026, 11, 23),
+                workflow_file="international-stream-health.yml", event="push",
+            ))
 
     def test_epg_guard_ignores_completed_pre_schedule_push_for_post_schedule_workflow_run(self):
         early_push = {
@@ -1332,10 +1393,23 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                     "conclusion": None,
                     "created_at": "2026-11-07T00:05:00Z",
                 }
-                self.assertFalse(guard.should_current_run_execute(
-                    [successful_scheduled, duplicate_scheduled], 904, self.today,
-                    event="schedule", workflow_file=workflow_file,
-                ))
+                if workflow_file == "iptv-maintenance.yml":
+                    with patch.object(guard, "maintenance_publication_matches_inputs", return_value=True):
+                        self.assertFalse(guard.should_current_run_execute(
+                            [successful_scheduled, duplicate_scheduled], 904, self.today,
+                            event="schedule", workflow_file=workflow_file,
+                        ))
+                elif workflow_file == "international-stream-health.yml":
+                    with patch.object(guard, "international_health_publication_matches_inputs", return_value=True):
+                        self.assertFalse(guard.should_current_run_execute(
+                            [successful_scheduled, duplicate_scheduled], 904, self.today,
+                            event="schedule", workflow_file=workflow_file,
+                        ))
+                else:
+                    self.assertFalse(guard.should_current_run_execute(
+                        [successful_scheduled, duplicate_scheduled], 904, self.today,
+                        event="schedule", workflow_file=workflow_file,
+                    ))
 
     def test_github_api_rate_limit_is_retried_before_success(self):
         import io

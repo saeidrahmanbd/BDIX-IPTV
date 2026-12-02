@@ -50,6 +50,7 @@ class ReportFreshnessTests(unittest.TestCase):
             "maintenance-report.md": f"_Generated: **{self.timestamp}**_\n\nSource playlist SHA-256: **{one}**\n",
             "playlist-logo-repair-results.md": f"Generated: **{self.timestamp}**\nSource playlist SHA-256: **{one}**\n",
             "stream-health.md": f"Generated: **{self.timestamp}**\nStream URL inventory SHA-256: **{stream_url_inventory_sha256(self.root / 'IPTV-Playlist.m3u')}**\n",
+            "international-stream-health.md": f"Generated: **{self.timestamp}**\nBangladesh check date: **2026-10-20**\nInternational-Playlist.m3u SHA-256: **{two}**\n",
         }
         for name, content in reports.items():
             (report_dir / name).write_text(content, encoding="utf-8")
@@ -63,6 +64,16 @@ class ReportFreshnessTests(unittest.TestCase):
 
     def test_current_reports_match_both_core_playlists(self):
         self.assertEqual(check_reports(self.root, now=self.now), [])
+
+    def test_health_mode_requires_current_international_playlist_fingerprint(self):
+        self.assertEqual(check_reports(self.root, now=self.now, mode="health"), [])
+        with (self.root / "International-Playlist.m3u").open("a", encoding="utf-8") as stream:
+            stream.write("# health changed playlist bytes\n")
+        errors = check_reports(self.root, now=self.now, mode="health")
+        self.assertTrue(any(
+            "international-stream-health.md: fingerprint does not match current International-Playlist.m3u" in item
+            for item in errors
+        ))
 
     def test_generated_mode_also_requires_current_stream_health(self):
         self.assertEqual(check_reports(self.root, now=self.now, mode="generated"), [])
