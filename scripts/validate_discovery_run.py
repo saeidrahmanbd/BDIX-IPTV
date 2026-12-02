@@ -324,7 +324,10 @@ def consolidate_international_country_groups(playlist_path):
         old_registry = json.loads(old_registry_line.split(":", 1)[1]) if old_registry_line else []
     except (IndexError, json.JSONDecodeError):
         old_registry = []
-    registry = group_order_policy.merge_order(set(old_registry) | present_groups)
+    baseline_order = group_order_policy.load_order()
+    old_extras = [group for group in old_registry if group not in baseline_order]
+    new_extras = sorted(present_groups - set(old_registry) - set(baseline_order), key=str.casefold)
+    registry = baseline_order + old_extras + new_extras
     rank = {group.casefold(): index for index, group in enumerate(registry)}
     # Stable group-only sort keeps every channel's relative order within its
     # destination group while restoring the permanent category sequence.
