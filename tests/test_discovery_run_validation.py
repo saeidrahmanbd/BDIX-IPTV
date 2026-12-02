@@ -1025,5 +1025,35 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertNotIn("Category registry must end Review/New Channels/New Backups/Backup", report_text)
 
 
+    def test_append_only_guard_accepts_new_rows_between_unchanged_existing_rows(self):
+        from validate_discovery_run import baseline_entries_preserved
+        old = [
+            {"extinf": '#EXTINF:-1 tvg-id="A" group-title="Movies",A', "url": "https://a.example/live.m3u8"},
+            {"extinf": '#EXTINF:-1 tvg-id="B" group-title="Music",B', "url": "https://b.example/live.m3u8"},
+        ]
+        current = [old[0], {"extinf": '#EXTINF:-1 tvg-id="C" group-title="New Channels",C', "url": "https://c.example/live.m3u8"}, old[1]]
+        self.assertTrue(baseline_entries_preserved(old, current))
+
+    def test_append_only_guard_rejects_changed_or_reordered_existing_rows(self):
+        from validate_discovery_run import baseline_entries_preserved
+        old = [
+            {"extinf": '#EXTINF:-1 tvg-id="A" group-title="Movies",A', "url": "https://a.example/live.m3u8"},
+            {"extinf": '#EXTINF:-1 tvg-id="B" group-title="Music",B', "url": "https://b.example/live.m3u8"},
+        ]
+        changed = [dict(old[0], extinf=old[0]["extinf"].replace("Movies", "Review")), old[1]]
+        self.assertFalse(baseline_entries_preserved(old, changed))
+        self.assertFalse(baseline_entries_preserved(old, list(reversed(old))))
+
+    def test_discovery_scripts_do_not_rewrite_existing_queue_rows(self):
+        root = Path(__file__).resolve().parents[1]
+        iptv = (root / "scripts" / "discover_bd_in_new_queues.py").read_text(encoding="utf-8")
+        international = (root / "scripts" / "discover_international_channels.py").read_text(encoding="utf-8")
+        workflow = (root / ".github" / "workflows" / "international-channel-discovery.yml").read_text(encoding="utf-8")
+        self.assertNotIn("original, purged_existing = purge_forbidden_existing_queue_rows(original)", iptv)
+        self.assertNotIn("original, moved_to_channels, moved_to_backups", iptv)
+        self.assertIn("Append-only publication", international)
+        self.assertNotIn("normalized.sort(", international)
+        self.assertNotIn("reorganize_international_playlist.py", workflow)
+
 if __name__ == "__main__":
     unittest.main()
