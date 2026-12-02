@@ -788,6 +788,40 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             )
         )
 
+    def test_stale_successful_health_does_not_suppress_daily_schedule(self):
+        previous = {
+            "id": 910, "event": "schedule", "status": "completed", "conclusion": "success",
+            "created_at": "2026-11-07T00:15:00Z",
+            "jobs": [{"name": "check", "status": "completed", "conclusion": "success",
+                      "steps": [{"name": guard.REQUIRED_STEP_BY_WORKFLOW["international-stream-health.yml"], "conclusion": "success"}]}],
+        }
+        current = {
+            "id": 911, "event": "schedule", "status": "in_progress", "conclusion": None,
+            "created_at": "2026-11-07T01:15:00Z",
+        }
+        with patch.object(guard, "international_health_publication_matches_inputs", return_value=False):
+            self.assertTrue(guard.should_current_run_execute(
+                [previous, current], 911, self.today, event="schedule",
+                workflow_file="international-stream-health.yml",
+            ))
+
+    def test_stale_successful_maintenance_does_not_suppress_daily_schedule(self):
+        previous = {
+            "id": 912, "event": "schedule", "status": "completed", "conclusion": "success",
+            "created_at": "2026-11-07T00:15:00Z",
+            "jobs": [{"name": "maintain", "status": "completed", "conclusion": "success",
+                      "steps": [{"name": guard.REQUIRED_STEP_BY_WORKFLOW["iptv-maintenance.yml"], "conclusion": "success"}]}],
+        }
+        current = {
+            "id": 913, "event": "schedule", "status": "in_progress", "conclusion": None,
+            "created_at": "2026-11-07T01:15:00Z",
+        }
+        with patch.object(guard, "maintenance_publication_matches_inputs", return_value=False):
+            self.assertTrue(guard.should_current_run_execute(
+                [previous, current], 913, self.today, event="schedule",
+                workflow_file="iptv-maintenance.yml",
+            ))
+
     def test_successful_health_check_is_the_daily_winner_for_health_workflow(self):
         runs = [{
             "id": 130,
