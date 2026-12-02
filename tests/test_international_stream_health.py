@@ -201,8 +201,8 @@ class InternationalStreamHealthTests(unittest.TestCase):
             source, "ok", history, "2026-11-25", status=200, reason="Media bytes received"
         )
         self.assertIn('group-title="Review"', output)
-        self.assertNotIn('group-title="Review"', output)
-        self.assertEqual(events[0]["action"], "restored-to-primary")
+        self.assertNotIn('group-title="Not Playing"', output)
+        self.assertEqual(events[0]["action"], "owner-review-preserved")
 
     def test_recovered_legacy_country_group_ignores_new_discovery_genre_filter(self):
         url = "https://example.test/racing-victoria.m3u8"
@@ -255,8 +255,8 @@ class InternationalStreamHealthTests(unittest.TestCase):
             output, history, events = apply(
                 output, "fail", history, f"2026-11-{day:02d}", status=404, reason="HTTP 404"
             )
-            self.assertIn('group-title="Not Playing"', output)
-            self.assertNotIn('group-title="Review"', output)
+            self.assertIn('group-title="Review"', output)
+            self.assertNotIn('group-title="Not Playing"', output)
             self.assertFalse(next(iter(history["entries"].values()))["removed"])
             self.assertEqual(events[0]["action"], "owner-review-preserved")
 
