@@ -28,10 +28,11 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
     def test_dominican_republic_iso_code_maps_to_permanent_group_title(self):
         self.assertEqual(discovery.country_group("DO"), "Dominican Republic")
 
-    def test_report_states_worldwide_movies_music_only_discovery_policy(self):
+    def test_report_states_adult_exception_and_worldwide_movies_music_policy(self):
         summary = discovery.INTERNATIONAL_DISCOVERY_POLICY_SUMMARY
         self.assertIn("any verified country", summary)
-        self.assertIn("no country-specific genre exemptions", summary)
+        self.assertIn("Adult channels", summary)
+        self.assertIn("dedicated Movies or Music", summary)
         self.assertNotIn("accept all genres", summary)
 
     def test_bd_in_pk_do_not_receive_non_movie_music_discovery_exemptions(self):
@@ -841,7 +842,7 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
         attrs = {"group-title": genre, "tvg-country": country, "tvg-id": tvg_id}
         return discovery.discovery_eligibility(attrs, name)
 
-    def test_all_countries_require_movies_or_music_for_international_discovery(self):
+    def test_all_countries_require_movies_or_music_except_explicit_adult(self):
         cases = [
             ("Cinema BD", "Movies", "BD", "Cinema.bd", "International Movies"),
             ("Pakistan Music", "Music", "PK", "Music.pk", "International Music"),
@@ -851,6 +852,10 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
         for name, genre, country, ident, expected in cases:
             target, reason, verified = self.eligible(name, genre, country, ident)
             self.assertEqual((target, reason, verified), (expected, None, country))
+        self.assertEqual(
+            self.eligible("Adult Channel", "Adult", "US", "AdultChannel.us"),
+            ("Adult", None, "US"),
+        )
 
     def test_permanently_banned_identity_is_rejected_before_kids_genre_shortcut(self):
         attrs={"tvg-id":"UniqueTV.in@SD","tvg-country":"IN","group-title":"Kids"}
@@ -881,16 +886,21 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
         self.assertTrue(reason)
         self.assertEqual(code, "ZZ")
 
-    def test_adult_entries_are_excluded_from_new_discovery(self):
+    def test_explicit_adult_entries_are_added_to_adult_group_only(self):
         for name, genre, country, ident in (
             ("Adult Channel", "Adult", "US", "AdultChannel.us"),
             ("Penthouse", "Adult", "FR", "Penthouse.fr"),
             ("XXX Network", "XXX", "IN", "XXXNetwork.in"),
         ):
             target, reason, verified = self.eligible(name, genre, country, ident)
-            self.assertIsNone(target)
-            self.assertTrue(reason)
-            self.assertEqual(verified, country)
+            self.assertEqual((target, reason, verified), ("Adult", None, country))
+            self.assertEqual(
+                intl_validator.foreign_movie_music_error(
+                    {"tvg-id": ident, "tvg-country": country, "tvg-content": genre},
+                    name, country
+                ),
+                "",
+            )
 
     def test_raw_repository_logo_url_is_resolved_to_a_local_asset(self):
         import tempfile
