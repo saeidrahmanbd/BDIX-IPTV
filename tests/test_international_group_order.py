@@ -16,6 +16,25 @@ class InternationalGroupOrderTests(unittest.TestCase):
         self.assertEqual(merged[:len(baseline)], baseline)
         self.assertEqual(merged[-1], "New Country")
 
+    def test_international_contract_rejects_master_manual_review_queues(self):
+        baseline = policy.load_order()
+        for queue in ("New Channels", "New Backups", "New Backup"):
+            with self.subTest(queue=queue):
+                with self.assertRaises(SystemExit):
+                    policy.merge_order(set(baseline) | {queue})
+                with self.assertRaises(SystemExit):
+                    policy.validate_order(baseline + [queue], [])
+
+    def test_published_international_playlist_has_no_manual_discovery_queues(self):
+        playlist = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8")
+        registry_line = next(
+            line for line in playlist.splitlines()
+            if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")
+        )
+        registry = json.loads(registry_line.split(":", 1)[1])
+        self.assertFalse({"New Channels", "New Backups", "New Backup"} & set(registry))
+        self.assertNotRegex(playlist, r'group-title="New Backups?"')
+
     def test_rejects_reordered_or_renamed_permanent_groups(self):
         baseline = policy.load_order()
         changed = list(baseline)
