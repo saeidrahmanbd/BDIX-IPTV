@@ -453,6 +453,17 @@ def build_primary_identity_indexes(primary):
     return by_name, by_id, ambiguous_ids
 
 
+def find_primary_match(row, by_name, by_id, ambiguous_ids):
+    """Find a non-Review primary by canonical name or unique, non-conflicting tvg-id."""
+    channel_id = (row.get("a", {}).get("tvg-id") or row.get("a", {}).get("channel-id") or "").strip().casefold()
+    if channel_id and channel_id in ambiguous_ids:
+        return None
+    id_match = by_id.get(channel_id) if channel_id else None
+    if id_match and id_match.get("country") != row.get("country"):
+        id_match = None
+    return by_name.get((row.get("country"), row.get("key"))) or id_match
+
+
 def retain_matching_backup_alternate(row, primary):
     """Keep a real alternate in Backup and inherit the matched primary's local metadata."""
     row["group"] = "Backup"
@@ -562,12 +573,8 @@ def main():
         if original_group not in {"backup", "backups", "new backup", "new backups"}:
             remaining_backup_rows.append(row)
             continue
-        ident = (row["country"], row["key"])
         channel_id = (row["a"].get("tvg-id") or row["a"].get("channel-id") or "").strip().casefold()
-        id_match = primary_ids.get(channel_id) if channel_id else None
-        if id_match and id_match.get("country") != row["country"]:
-            id_match = None
-        match = None if channel_id in ambiguous_primary_ids else (identity_primary.get(ident) or id_match)
+        match = find_primary_match(row, identity_primary, primary_ids, ambiguous_primary_ids)
         if is_adult_channel(row["a"], row["name"], row["original_group"]):
             # Explicitly Adult-coded Backup rows belong in Adult even when a
             # matching Adult primary exists; keep both stream URLs but normalize
@@ -715,17 +722,17 @@ def main():
         if row.get("was_review"):
             emit(row, "Review", as_backup=True)
             continue
-        match = identity_primary.get((row["country"], row["key"]))
+        match = find_primary_match(row, identity_primary, primary_ids, ambiguous_primary_ids)
         if match:
-            row["content_kind"] = match.get("content_kind") or match.get("kind")
-            emit(row, "Backup", as_backup=True)
-        elif row["country"] in {"BD", "IN", "PK"} or row["group"] in {"Religious", "Adult", "Kids", "Sports", "Documentary & Wildlife"} or row.get("kind"):
-            emit(row, "Backup", as_backup=True)
-        elif row.get("was_protected"):
-            preserved["protected Backup/Not Playing kept despite orphan policy"] += 1
+            retain_matching_backup_alternate(row, match)
             emit(row, "Backup", as_backup=True)
         else:
-            removed["orphan backup outside policy"] += 1
+            # Backup is never a holding category for an orphan. Keep the stream
+            # available for owner review, but quarantine it until a real primary
+            # identity is established.
+            row["group"] = "Review"
+            emit(row, "Review", as_backup=True)
+            ineligible_backup_rows_reviewed += 1
 
     present = {row["group"] for row in output}
     category_order = group_order_policy.merge_order(present)
