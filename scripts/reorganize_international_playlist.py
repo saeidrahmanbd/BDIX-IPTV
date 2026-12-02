@@ -16,10 +16,10 @@ PLAYLIST = Path("International-Playlist.m3u")
 LOGOS = Path("logos")
 RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
 FIXED = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani"]
-TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "New Channels", "New Backups", "Backup"]
-BACKUP_GROUPS = {"backup", "backups", "new backup", "new backups"}
+TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "Backup"]
+BACKUP_GROUPS = {"backup", "backups", "new backup", "new backups"}  # legacy queue aliases are migrated into Backup
 # Permanent owner-curated categories are protected from the stricter new-discovery policy.
-CURATED_PRIMARY_GROUPS = set(group_order_policy.load_order()) - {"International", "Review", "Backup", "New Channels", "New Backups"}
+CURATED_PRIMARY_GROUPS = set(group_order_policy.load_order()) - {"International", "Review", "Backup"}
 # Review queues the maintenance pipeline must never delete from: policy may re-classify or
 # tag these entries but their streams are preserved unless a removal is explicitly authorized.
 PROTECTED_GROUPS = {"backup", "backups", "not playing", "review"}
@@ -36,7 +36,7 @@ SPORTS_RE = re.compile(r"\b(sports?|football|soccer|basketball|tennis|cricket|go
 ADULT_RE = re.compile(r"\b(adult|xxx|porn|erotic|redlight|playboy|penthouse|hustler|brazzers|dorcel|blue\s*hustler|satisfaction|sexy|babes|private\s*tv|desire\s*tv|passion\s*tv|hot\s*adult)\b", re.I)
 FASHION_RE = re.compile(r"\bfashion\s*tv\b", re.I)
 GENERAL_OUT_OF_SCOPE_RE = re.compile(r"\b(servus\s*tv|star\s*channel|warner\s*(?:channel|tv)|persiana\s*(?:family|iranian|korea|plus)|nile\s*drama|mbc\s*\+?\s*drama|groovy\s*tv|mci\s*television|general\s*entertainment|variety\s*channel)\b", re.I)
-# Review queues (New Channels / New Backups) follow the discovery policy exactly, the same rule
+# Legacy discovery queue rows are migrated directly under the permanent-group policy, the same rule
 # validate_international_playlist.py enforces there. Legacy country groups keep the narrower rule
 # above on purpose: the validator preserves legacy country-group entries, so widening it would
 # delete entries nobody asked to remove.
@@ -304,19 +304,24 @@ def classify(a, name, group, country, promote_backup=False):
     # Country policy precedes genre grouping: Bangladesh/Pakistan are unrestricted;
     # India has its own exclusions; every other country is Movies/Music only.
     if group_key in QUEUE_GROUPS:
+        # Legacy International queue rows are migrated once: alternate identities
+        # join Backup; first-time eligible identities go directly to permanent groups.
+        if group_key in {"new backup", "new backups"}:
+            return "Backup", infer_kind(name, group, a), None
         queue_attrs = dict(a)
-        queue_attrs["group-title"] = "New Backups" if group_key in {"new backup", "new backups"} else "New Channels"
+        queue_attrs["group-title"] = "International"
         target, reason, code = discovery.discovery_eligibility(queue_attrs, name)
         if target is None:
-            # Invalid or country-ambiguous discovery candidates belong in Review,
-            # never Backup or a primary genre/country group.
             return "Review", None, None
-        kind = infer_kind(name, group, a)
-        if code not in {"BD", "IN", "PK"} and not kind:
-            return None, None, "foreign candidate is not clearly Movies/Music"
-        if local_logo_path(a.get("tvg-logo", "")) is None:
+        genre = discovery.infer_genre(queue_attrs, name)
+        kind = "movie" if genre == "Movies" else "music" if genre == "Music" else None
+        if not kind or local_logo_path(a.get("tvg-logo", "")) is None:
             return "Review", kind, None
-        return ("New Backups" if group_key in {"new backup", "new backups"} else "New Channels"), kind, None
+        if code == "BD":
+            return "Bangladesh", kind, None
+        if code == "IN":
+            return ("Indian Movies" if kind == "movie" else "Indian Music"), kind, None
+        return "__FOREIGN__", kind, None
 
     # Existing alternates remain Backup unless the dedicated orphan-promotion pass
     # has proved that no primary identity exists.
@@ -513,7 +518,7 @@ def main():
             ineligible_backup_rows_reviewed += 1
             primary.append(row)
             continue
-        if row.get("was_review") or row["group"] in {"New Backup", "New Backups"}:
+        if row.get("was_review"):
             remaining_backup_rows.append(row)
             continue
         if original_group not in {"backup", "backups"}:
@@ -642,7 +647,7 @@ def main():
             target = "Adult"
         elif not as_backup and group not in {"New Backup", "New Backups"}:
             if ident in seen_channels:
-                target = "New Backups" if group == "New Channels" else "Backup"
+                target = "Backup"
                 removed["duplicate channel stream moved to Backup"] += 1
             else:
                 # Name-based deduplication handles alternate spellings. This second
@@ -658,7 +663,7 @@ def main():
         seen_urls.add(url_key)
         content_kind = row.get("content_kind") or row.get("kind")
         ext = set_extinf(row["block"], row["name"], target, row["country"], content_kind,
-                         row["keep_logo"], is_queue=target in {"New Channels", "New Backup", "New Backups"})
+                         row["keep_logo"], is_queue=False)
         extras = list(row["extras"])
         for option, value in row["options"].items():
             directive = f"#EXTVLCOPT:{option}={value}"
@@ -672,9 +677,6 @@ def main():
     for row in backup_rows:
         if row.get("was_review"):
             emit(row, "Review", as_backup=True)
-            continue
-        if row["group"] in {"New Backup", "New Backups"}:
-            emit(row, "New Backups", as_backup=True)
             continue
         match = identity_primary.get((row["country"], row["key"]))
         if match:
@@ -720,13 +722,7 @@ def main():
         if a.get("tvg-logo") and local_logo_path(a["tvg-logo"]) is None:
             raise SystemExit(f"Invalid or external logo reference: {name}")
         if group.casefold() in {"new channels", "new backup", "new backups"}:
-            target, reason, code = discovery.discovery_eligibility(a, name)
-            if target is None:
-                raise SystemExit(f"Review queue entry violates regional policy: {name} ({reason or 'not eligible'})")
-            if not a.get("tvg-logo", "").strip():
-                raise SystemExit(f"Review queue entry lacks a local logo: {name}")
-            if code not in {"BD", "IN", "PK"} and (a.get("tvg-content") or "").casefold() not in {"movies", "movie", "music", "musics"}:
-                raise SystemExit(f"Foreign review queue entry lacks Movie/Music classification: {name}")
+            raise SystemExit(f"Obsolete International discovery queue group remains: {group!r} ({name})")
         final_urls.append(stream_url_key(url))
         group_counts[group] += 1
     if len(final_urls) != len(set(final_urls)):
@@ -754,7 +750,7 @@ def main():
         "- Legacy Fashion TV and Adult entries remain protected; new Fashion TV discoveries are not eligible. Ineligible, ambiguous and unknown-country rows are quarantined in Review.",
         "- Only policy-eligible orphan Backup rows are promoted; eligible matching working alternates remain in Backup, while ineligible alternates move to Review.",
         "- Adult rows are preserved in Adult; clearly identified Adult orphans are restored to Adult rather than filtered by foreign genre rules.",
-        "- New Channels and New Backups remain manual-review queues; candidates are never automatically promoted.",
+        "- No discovery queues are used: first-time candidates enter permanent groups directly and alternates enter Backup.",
         "- Retained stream URLs are preserved; playback/availability was not tested.", "",
         "## Removal summary", "", *[f"- {reason}: {count}" for reason, count in sorted(removed.items())], "",
         "## Protected Backup/Review/Not Playing entries preserved (policy would have removed them)", "",
