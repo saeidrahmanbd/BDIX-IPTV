@@ -72,7 +72,7 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         target, kind, reason = international_reorg.classify(
             {"tvg-id": "DismarRadioTV.py@SD", "tvg-content": "Music"},
             "Dismar Radio TV",
-            "Paraguay",
+            "New Channels",
             "PY",
         )
         self.assertIsNone(target)
