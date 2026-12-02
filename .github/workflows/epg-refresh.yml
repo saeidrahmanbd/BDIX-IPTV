@@ -1,6 +1,7 @@
 name: Refresh IPTV EPG
 run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recovery' || github.workflow }}
 # Publish one validated XMLTV guide daily, after the 05:50 Bangladesh playlist-maintenance run.
+# [manual-epg-refresh] Rebuild against the latest verified playlists and refresh the published fingerprints (2026-12-02).
 # Manual dispatch remains available for an owner-requested immediate rebuild.
 # Do not trigger XMLTV generation for every playlist/report/logo push.
 
