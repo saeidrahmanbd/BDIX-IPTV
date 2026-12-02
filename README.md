@@ -142,6 +142,17 @@ A visual selection of five featured channels from each playlist group.
 <td align="center" valign="middle" width="16.66%"><strong>+198</strong><br>more channels</td>
 </tr></table>
 
+### 🌿 Documentary & Wildlife
+
+<table><tr>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/animal-planet.png" alt="Animal Planet channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bbc-earth.png" alt="BBC Earth channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-hd.png" alt="Discovery Bangla channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/love-nature.png" alt="Love Nature channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/national-geographic.png" alt="Nat Geo TV channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%"><strong>+53</strong><br>more channels</td>
+</tr></table>
+
 ### 🧸 Kids
 
 <table><tr>
