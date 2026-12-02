@@ -674,13 +674,13 @@ def refresh_report_fingerprint():
     current_hash = hashlib.sha256(PLAYLIST.read_bytes()).hexdigest()
     report = REPORT.read_text(encoding="utf-8")
     report, timestamp_count = re.subn(
-        r"(?m)^Generated: \\*\\*[^\\n]*?\\*\\*$",
+        r"(?m)^Generated: \*\*[^\n]*?\*\*$",
         "Generated: **{}**".format(datetime.now(timezone.utc).isoformat(timespec="seconds")),
         report,
         count=1,
     )
     report, fingerprint_count = re.subn(
-        r"(?m)^After playlist SHA-256: \\*\\*[0-9a-f]{64}\\*\\*$",
+        r"(?m)^After playlist SHA-256: \*\*[0-9a-f]{64}\*\*$",
         "After playlist SHA-256: **{}**".format(current_hash),
         report,
         count=1,
