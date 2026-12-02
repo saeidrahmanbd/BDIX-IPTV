@@ -19,7 +19,7 @@ FIXED = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian
 TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "New Channels", "New Backups", "Backup"]
 BACKUP_GROUPS = {"backup", "backups", "new backup", "new backups"}
 # Permanent owner-curated categories are protected from the stricter new-discovery policy.
-CURATED_PRIMARY_GROUPS = set(group_order_policy.load_order()) - {"Review", "Backup", "New Channels", "New Backups"}
+CURATED_PRIMARY_GROUPS = set(group_order_policy.load_order()) - {"International", "Review", "Backup", "New Channels", "New Backups"}
 # Review queues the maintenance pipeline must never delete from: policy may re-classify or
 # tag these entries but their streams are preserved unless a removal is explicitly authorized.
 PROTECTED_GROUPS = {"backup", "backups", "not playing", "review"}
@@ -251,12 +251,10 @@ def classify(a, name, group, country, promote_backup=False):
     key = channel_key(name)
     joined = f"{name} {a.get('tvg-id', '')} {a.get('channel-id', '')}"
 
-    # International is worldwide Movies/Music only. Reject explicit religious
-    # identities before provider metadata can mislabel them as Music.
-    if (key in NON_ISLAMIC_RELIGIOUS_EXACT
-            or NON_ISLAM_RE.search(joined) or ISLAM_RE.search(joined)
-            or discovery.RELIGIOUS_RE.search(joined)
-            or group_key in {"religious", "religion", "faith"}):
+    # Known religious identities must never be relabelled as Music by provider metadata.
+    # Other already-curated owner groups remain protected; new/International candidates
+    # are checked against the strict Movies/Music discovery policy below.
+    if key in NON_ISLAMIC_RELIGIOUS_EXACT:
         return "Review", None, None
 
     # NDTV Good Times is a lifestyle channel, not an NDTV news service.
