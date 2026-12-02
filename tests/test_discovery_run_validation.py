@@ -961,8 +961,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         ]
         self.assertEqual(groups, ["Review", "Fashion TV"])
         self.assertLess(
-            next(i for i, line in enumerate(ordered) if 'tvg-name="FashionTV Europe"' in line),
             next(i for i, line in enumerate(ordered) if 'tvg-name="Existing Review"' in line),
+            next(i for i, line in enumerate(ordered) if 'tvg-name="FashionTV Europe"' in line),
         )
 
     def test_logo_lookup_restores_only_one_exact_local_match(self):
