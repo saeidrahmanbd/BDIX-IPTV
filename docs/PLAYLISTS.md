@@ -4,6 +4,10 @@ BDIX-IPTV maintains two deliberately distinct M3U collections. **IPTV-Playlist.m
 
 The playlist files can be added to an M3U-compatible player such as VLC, Kodi, TiviMate, XCIPTV or IPTV Smarters. This repository publishes playlist references and metadata; it does not host television channels or video.
 
+## Permanent IPTV-Playlist.m3u group order
+
+The Master Playlist uses this exact owner-defined permanent order: Bangladesh → Indian Bangla → Indian Movies → Indian Music → Indian Entertainment → Pakistani → Sports → International → Documentaries → Kids → Religious → Backup → New Channels → New Backups → Review. Every maintenance, discovery, validation and publication workflow must preserve the order and exact group titles. The International playlist has its own independent order.
+
 ## Download the playlists
 
 ### Multi-Country Main Playlist — IPTV-Playlist.m3u
@@ -16,7 +20,7 @@ Direct URL:
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u
 ~~~
 
-This is the project's **Master Playlist** and primary collection. Its main focus is Bangladesh, India, Pakistan, sports and selected international channels. Religious, kids and Documentary & Wildlife channels are complementary categories. It is organized into country and genre groups, with channel eligibility governed by the established country- and genre-specific rules.
+This is the project's **Master Playlist** and primary collection. Its main focus is Bangladesh, India, Pakistan, sports and selected international channels. Religious, kids and Documentaries channels are complementary categories. It is organized into country and genre groups, with channel eligibility governed by the established country- and genre-specific rules.
 
 ### International — International-Playlist.m3u
 
