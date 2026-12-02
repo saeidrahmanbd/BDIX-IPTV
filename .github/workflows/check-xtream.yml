@@ -1,4 +1,5 @@
 name: Daily Xtream Health Check
+run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recovery' || github.workflow }}
 
 # Serialize automatic checks; push/workflow_run triggers are capped at one success per Bangladesh date.
 concurrency:
@@ -15,6 +16,12 @@ on:
   schedule:
     - cron: "30 0 * * *" # 06:30 Asia/Dhaka (UTC+6); playlist/deploy changes also trigger checks
   workflow_dispatch:
+    inputs:
+      watchdog_recovery:
+        description: "Internal marker set by the schedule watchdog; leave unchecked for manual runs."
+        required: false
+        type: boolean
+        default: false
   workflow_run:
     workflows:
       - "Deploy Xtream Gateway"
