@@ -14,6 +14,7 @@ from official_epg_sources import (
     _RtvArticleLinkParser,
     _parse_rtv_daily_programmes,
     _parse_rtv_live_programmes,
+    _fetch_rtv_live_programmes,
     _parse_rtv_weekly_programmes,
 )
 
@@ -130,6 +131,30 @@ class RtvLiveScheduleParsingTests(unittest.TestCase):
             datetime(2026, 11, 14, 12, 4, tzinfo=timezone.utc),
         )
         self.assertTrue(all(item["channel_id"] == "RTV.bd" for item in programmes))
+
+    def test_live_page_falls_back_to_apex_host_after_www_tls_failure(self):
+        from io import BytesIO
+        from unittest.mock import patch
+        from urllib.error import URLError
+
+        html = """
+        <h2>Today's show on Rtv</h2>
+        <div>05:00 PM - R-Syudio</div>
+        <div>06:04 PM - ASIA-WEEKLY</div>
+        <div>07:35 PM - Dawater Ranna SC</div>
+        <div>09:20 PM - Boka Poribar -> Drama</div>
+        <div>10:00 PM - Cheater And Gentleman -> Drama</div>
+        <div>11:23 PM - Road to Democracy -> Talk Show</div>
+        """
+        now = datetime(2026, 11, 14, 3, 0, tzinfo=timezone.utc)
+        with patch(
+            "official_epg_sources.urllib.request.urlopen",
+            side_effect=[URLError("certificate verify failed"), BytesIO(html.encode("utf-8"))],
+        ) as open_url:
+            programmes = _fetch_rtv_live_programmes(now)
+        self.assertEqual(open_url.call_count, 2)
+        self.assertEqual(len(programmes), 5)
+        self.assertEqual(programmes[0]["title"], "R-Syudio")
 
     def test_live_page_requires_the_official_today_schedule_heading(self):
         html = "<h2>Sports news</h2><div>05:00 PM - Unrelated show</div>"
