@@ -182,6 +182,9 @@ jobs:
       - name: Reconcile recovery report with final policy groups and validate output
         if: steps.revision.outputs.current == 'true'
         run: python scripts/validate_international_health_output.py --reconcile
+      - name: Validate International health report fingerprint
+        if: steps.revision.outputs.current == 'true'
+        run: python scripts/validate_report_freshness.py --mode health
       - name: Validate reports and whitespace
         if: steps.revision.outputs.current == 'true'
         run: |
