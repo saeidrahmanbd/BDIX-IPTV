@@ -102,13 +102,15 @@ def baseline_entries_preserved(before_entries, current_entries, allow_internatio
     def without_group(extinf):
         return re.sub(r'\\s+group-title="[^"]*"', "", extinf)
 
-    unmatched = list(current_entries)
+    unmatched = list(enumerate(current_entries))
+    matched_positions = defaultdict(list)
     for original_entry in before_entries:
         original_block = original_entry.get("block", (original_entry["extinf"], original_entry["url"]))
-        exact_index = next((i for i, entry in enumerate(unmatched)
+        exact_index = next((i for i, (_, entry) in enumerate(unmatched)
                             if entry.get("block", (entry["extinf"], entry["url"])) == original_block), None)
         if exact_index is not None:
-            unmatched.pop(exact_index)
+            current_index, matched_entry = unmatched.pop(exact_index)
+            matched_positions[(matched_entry.get("group") or "").casefold()].append(current_index)
             continue
         old_group = (original_entry.get("group") or "").strip()
         code = discovery.country_code(original_entry.get("attrs", {}))
@@ -128,16 +130,16 @@ def baseline_entries_preserved(before_entries, current_entries, allow_internatio
         original_signature = without_group(original_entry["extinf"])
         original_url = stream_url_key(original_entry["url"])
         match_index = next((
-            i for i, entry in enumerate(unmatched)
+            i for i, (_, entry) in enumerate(unmatched)
             if stream_url_key(entry["url"]) == original_url
             and without_group(entry["extinf"]) == original_signature
             and (entry.get("group") or "").strip() == expected_group
         ), None)
         if match_index is None:
             return False
-        unmatched.pop(match_index)
-    return True
-
+        current_index, matched_entry = unmatched.pop(match_index)
+        matched_positions[(matched_entry.get("group") or "").casefold()].append(current_index)
+    return all(positions == sorted(positions) for positions in matched_positions.values())
 
 def stable_group_order(lines):
     """Move only channel blocks between group sections; preserve order within each group."""
