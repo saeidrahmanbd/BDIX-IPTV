@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T01:40:02.797441+00:00",
+  "generated_at_utc": "2026-12-02T01:45:25.735199+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -12,7 +12,7 @@
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "146872b8b905525b128d7c029d974c6bf68cc0f33452a0c45eae48f23ebe136d",
-    "International-Playlist.m3u": "2e056f83741fe200e9453ee6c91bf7ffe1865ab89d7a45d35fd5de663714eb1c"
+    "International-Playlist.m3u": "c01944fe0a6045dc3265f06415a78bf5e83d59dbad7294f6ac5c884abe772d3a"
   },
   "status_counts": {
     "needs_review": 4527,
@@ -57342,7 +57342,7 @@
       "channel_name": "HBO Asia",
       "tvg_id": "HBOAsia.sg@SD",
       "channel_id": "HBOAsia.sg@SD",
-      "logo": "logos/hbo-asia-sd.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-asia-sd.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -73436,7 +73436,7 @@
       "channel_name": "BRIDGE Hits (576p)",
       "tvg_id": "BRIDGEHits.ru@SD",
       "channel_id": "BRIDGEHits.ru@SD",
-      "logo": "logos/international/bridge-hits-576p.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/bridge-hits-576p.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
