@@ -136,7 +136,7 @@ jobs:
         run: python scripts/enforce_playlist_attribution.py International-Playlist.m3u
       - name: Verify newly discovered streams and local logos
         run: python scripts/validate_discovery_run.py probe International-Playlist.m3u reports/international-channel-discovery.md /tmp/International-Playlist.before.m3u international
-      - name: Validate International playlist and discovery queues
+      - name: Validate permanent International groups, Backup identity and Review quarantine
         id: validate_international_playlist
         run: python scripts/validate_international_playlist.py --baseline /tmp/International-Playlist.before.m3u
       - name: Verify protected International stream URLs survived reorganization
@@ -148,7 +148,7 @@ jobs:
           OFFICIAL_VALIDATOR_OUTCOME: ${{ steps.validate_international_playlist.outcome }}
           PROTECTED_GUARD_OUTCOME: ${{ steps.verify_international_protected.outcome }}
         run: python scripts/validate_discovery_run.py finalize International-Playlist.m3u reports/international-channel-discovery.md /tmp/International-Playlist.before.m3u international
-      - name: Commit discovery changes
+      - name: Commit permanent-group discovery changes
         if: always() && steps.validate_international_playlist.outcome != 'skipped'
         shell: bash
         run: |
