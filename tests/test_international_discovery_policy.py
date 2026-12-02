@@ -25,6 +25,9 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
     def test_turkiye_country_name_matches_permanent_group_title(self):
         self.assertEqual(discovery.country_group("TR"), "Türkiye")
 
+    def test_dominican_republic_iso_code_maps_to_permanent_group_title(self):
+        self.assertEqual(discovery.country_group("DO"), "Dominican Republic")
+
     def test_report_states_worldwide_movies_music_only_discovery_policy(self):
         summary = discovery.INTERNATIONAL_DISCOVERY_POLICY_SUMMARY
         self.assertIn("any verified country", summary)
