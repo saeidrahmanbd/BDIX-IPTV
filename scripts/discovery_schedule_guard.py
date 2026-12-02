@@ -200,8 +200,8 @@ def run_blocks_retry(run: dict[str, Any], client=None, workflow_file: str = "new
         return False
     status = str(run.get("status") or "").casefold()
     conclusion = str(run.get("conclusion") or "").casefold()
-    # Queued/pending runs have not acquired the writer lock or started work.
-    # They must not reserve the whole Bangladesh date indefinitely.
+    # A queued schedule/manual/push run is already a real production attempt.
+    # Keep it as the daily owner; only guard-only workflow_run callbacks are ignored.
     if status in {"in_progress", "waiting"}:
         return True
     if status != "completed" or conclusion not in {"success", "neutral"}:
