@@ -30,13 +30,29 @@ jobs:
       - name: Regenerate channel showcase and counts
         run: python scripts/update_readme_channel_showcase.py
       - name: Commit updated README when changed
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md
-          if git diff --cached --quiet; then
-            echo "README showcase is already current."
-            exit 0
-          fi
-          git commit -m "Refresh README channel showcase"
-          git push origin HEAD:main
+          # Playlist, EPG, and report writers may push while this queued job is
+          # running. Rebuild the showcase from the newest main tree on every retry.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            git clean -fd
+            python scripts/update_readme_channel_showcase.py
+            git add README.md
+            if git diff --cached --quiet; then
+              echo "README showcase is already current."
+              exit 0
+            fi
+            git commit -m "Refresh README channel showcase"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "::warning::README push attempt ${attempt} raced with a newer main commit; regenerating from latest main."
+            sleep 3
+          done
+          echo "::error::Could not publish README showcase after three fresh-main attempts."
+          exit 1
