@@ -76,6 +76,6 @@ def main():
  PLAYLIST.write_text('\n'.join(lines).rstrip()+'\n',encoding='utf-8')
  report=Path('reports/international-playlist-audit.md')
  with report.open('a',encoding='utf-8') as f:
-  f.write('\n\n## Backup preservation\n'); f.write(f'- Historical Backup URLs restored to Backups: {restored}\n'); f.write('- New Backups is a discovery review queue and is never promoted automatically.\n'); f.write(f'- Duplicate primary copies moved to Backups for uniqueness: {moved_duplicate}\n')
+  f.write('\n\n## Backup preservation\n'); f.write(f'- Historical Backup URLs restored to Backups: {restored}\n'); f.write('- International discovery has no New Backups queue; all eligible alternates are consolidated into Backup.\n'); f.write(f'- Duplicate primary copies moved to Backups for uniqueness: {moved_duplicate}\n')
  print(f'Backup preservation: restored={restored} primary_duplicates_to_backups={moved_duplicate}; International alternates consolidated in Backup')
 if __name__=='__main__':main()
