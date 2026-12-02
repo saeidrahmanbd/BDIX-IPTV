@@ -217,6 +217,26 @@ def main(argv=None):
     missing_logos, broken_logos = 0, []
     country_group_labels = {("pakistani" if code == "PK" else discovery.country_group(code).casefold()): code
                             for code in discovery.ISO_CODES if code not in {"BD", "IN"}}
+    nonprimary_groups = {"backup", "backups", "review", "not playing", "test", "adult",
+                         "new channels", "new backup", "new backups"}
+    country_primary_ids = {}
+    from collections import defaultdict
+    country_primary_ids = defaultdict(set)
+    for existing_block in blocks:
+        existing_attrs = attrs(existing_block[0])
+        existing_group = (existing_attrs.get("group-title") or "").strip()
+        existing_code = country_group_labels.get(existing_group.casefold())
+        if existing_code is None:
+            existing_code = discovery.country_code(existing_attrs)
+        if existing_group.casefold() not in nonprimary_groups and existing_code in discovery.ISO_CODES:
+            if discovery.counts_toward_country_group(existing_group, existing_code):
+                identity = discovery.primary_identity(existing_attrs, (existing_attrs.get("tvg-name") or existing_block[0].rsplit(",", 1)[-1]).strip())
+                if identity:
+                    country_primary_ids[existing_code].add(identity)
+    qualified_country_groups = {
+        code for code, identities in country_primary_ids.items()
+        if code not in {"BD", "IN"} and len(identities) >= discovery.COUNTRY_THRESHOLD
+    }
     for block in blocks:
         pair = tuple(block)
         is_new = True
@@ -241,25 +261,25 @@ def main(argv=None):
         if code is None:
             code = discovery.country_code(a)
         if not args.metadata_only and (not args.baseline or is_new):
-            if group_key in country_group_labels or group_key == "pakistani":
-                # Existing dedicated country groups are owner-curated legacy content.
-                # The strict Movies/Music-only rule applies to new discovery queues and
-                # the generic International bucket, not to rows already in curated groups.
-                # Keep country identity authoritative here; do not block maintenance merely
-                # because a legacy country group contains sports/news/general TV.
-                code = country_group_labels.get(group_key, "PK")
-            if group_key == "international":
-                target, reason, code = discovery.discovery_eligibility(a, name, allow_legacy_group=(group_key == "international"))
-                genre_primary = group_key in {"news", "sports", "kids", "religious", "documentary & wildlife", "fashion tv"}
-                # Existing curated genre groups may contain foreign channels imported
-                # from IPTV-Playlist.m3u. This validator exception does not alter the
-                # separate new-channel discovery policy.
-                if target is None and not genre_primary:
-                    raise SystemExit(f"Channel violates country/content policy in {group}: {name!r} ({reason or 'not eligible'}).")
-                if code not in {"BD", "IN", "PK"} and target not in {"News", "Sports", "Kids", "Religious", "Documentary & Wildlife", "Fashion TV"}:
+            if group_key == "adult":
+                raise SystemExit(f"New Adult discovery is prohibited: {name!r}.")
+            if group_key not in {"backup", "backups", "review"}:
+                policy_attrs = dict(a)
+                policy_attrs["group-title"] = "International"
+                target, reason, policy_code = discovery.discovery_eligibility(
+                    policy_attrs, name, allow_legacy_group=True
+                )
+                if target is None:
+                    raise SystemExit(f"Channel violates International discovery policy in {group}: {name!r} ({reason or 'not eligible'}).")
+                expected_group = discovery.primary_target(target, policy_code, qualified_country_groups)
+                if group != expected_group:
+                    raise SystemExit(f"Permanent destination mismatch for {name!r}: expected {expected_group!r}, got {group!r}.")
+                if policy_code not in {"BD", "IN", "PK"}:
                     content = (a.get("tvg-content") or "").strip().casefold()
-                    if content not in {"movies", "movie", "music", "musics"}:
+                    if content not in {"movies", "movie", "music", "musics", "film", "films"}:
                         raise SystemExit(f"Non-Bangladesh/India/Pakistan entry is not tagged Movies/Music: {name!r} in {group!r}.")
+            elif not discovery.safe_url(stream_rows[0] if "stream_rows" in locals() else block_url(block)):
+                raise SystemExit(f"New Backup/Review row contains an unsafe or tokenized URL: {name!r}.")
             genre_issue = genre_group_policy_error(a, name, group)
             if genre_issue:
                 raise SystemExit(
