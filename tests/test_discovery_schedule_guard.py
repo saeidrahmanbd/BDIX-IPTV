@@ -1167,7 +1167,8 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 "head_sha": sha,
             },
         ]
-        self.assertFalse(guard.should_current_run_execute(
+        with patch.object(guard, "international_health_publication_matches_inputs", return_value=True):
+            self.assertFalse(guard.should_current_run_execute(
             runs, 500, date(2026, 11, 23),
             workflow_file="international-stream-health.yml", event="push",
         ))
