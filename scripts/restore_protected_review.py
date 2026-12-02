@@ -86,7 +86,7 @@ AUTHORIZED_BACKUP_MIGRATIONS = {
     "satv": ("https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8", "Bangladesh"),
     "channel52": ("http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
     # Only verified, reachable Indian feed; all old Review alternatives remain quarantined.
-    "animalplanet": ("https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8", "Documentary & Wildlife"),
+    "animalplanet": ("https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8", "Documentaries"),
     # Repeated non-geographic failures: keep the exact failed alternates in Review.
     "jatv": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jtvbd12.stream/tracks-v1a1/mono.m3u8", "Review"),
     "ddyadagiri": ("https://fta.ektv.in/live/678/master.m3u8", "Review"),
@@ -486,7 +486,7 @@ def classify_backup(info: str) -> str:
     if has_any(religious):
         return "Religious"
     if has_any(documentary):
-        return "Documentary & Wildlife"
+        return "Documentaries"
 
     if country == "BD":
         return "Bangladesh"
