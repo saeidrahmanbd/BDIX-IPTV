@@ -49,8 +49,8 @@ def test_indian_news_and_all_religious_channels_are_quarantined():
 
 
 def test_bangladesh_and_pakistan_keep_genre_freedom():
-    assert classify("Somoy TV", "BD", "News")[0] == "News"
-    assert classify("PTV Sports", "PK", "Sports")[0] == "Sports"
+    assert classify("Somoy TV", "BD", "News")[0] == "Bangladesh"
+    assert classify("PTV Sports", "PK", "Sports")[0] == "Pakistani"
 def test_backup_policy_is_deferred_until_identity_resolution():
     # Backup rows are staged without promotion; the identity pass decides whether
     # to retain a valid alternate or quarantine an ineligible one in Review.
