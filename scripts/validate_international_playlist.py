@@ -278,7 +278,7 @@ def main(argv=None):
                     content = (a.get("tvg-content") or "").strip().casefold()
                     if content not in {"movies", "movie", "music", "musics", "film", "films"}:
                         raise SystemExit(f"Non-Bangladesh/India/Pakistan entry is not tagged Movies/Music: {name!r} in {group!r}.")
-            elif not discovery.safe_url(stream_rows[0] if "stream_rows" in locals() else block_url(block)):
+            elif not discovery.safe_url(discovery.url_of(block)):
                 raise SystemExit(f"New Backup/Review row contains an unsafe or tokenized URL: {name!r}.")
             genre_issue = genre_group_policy_error(a, name, group)
             if genre_issue:
