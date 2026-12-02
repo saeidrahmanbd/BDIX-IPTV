@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-02T07:17:57.229+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-02T05:34:24+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12249
 - Existing playlist records: 4011
