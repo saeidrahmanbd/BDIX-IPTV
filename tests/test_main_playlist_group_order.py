@@ -48,6 +48,12 @@ class MainPlaylistGroupOrderTests(unittest.TestCase):
         self.assertEqual(registry, EXPECTED)
         self.assertEqual(groups, EXPECTED)
 
+    def test_discovery_publication_uses_the_canonical_master_contract(self):
+        validator = (ROOT / "scripts" / "validate_discovery_run.py").read_text(encoding="utf-8")
+        self.assertIn("import iptv_group_order as iptv_group_order", validator)
+        self.assertIn("iptv_group_order.validate_text", validator)
+        self.assertIn('if p.name == "IPTV-Playlist.m3u":', validator)
+
     def test_xtream_worker_uses_the_same_group_order(self):
         worker = (ROOT / "xtream-main" / "worker.js").read_text(encoding="utf-8")
         match = re.search(r"const CATEGORY_ORDER = (\[[^;]+\]);", worker)
