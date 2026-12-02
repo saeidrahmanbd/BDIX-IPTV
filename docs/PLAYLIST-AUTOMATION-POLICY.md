@@ -138,3 +138,13 @@ This clarification applies **only** to `International-Playlist.m3u` and supersed
 - **IPTV-Playlist.m3u:** unchanged. Keep `New Channels` and `New Backups` as manual-review queues. Never apply the International direct-placement rule to the Master Playlist.
 
 These policies must remain separate in discovery writers, maintenance, health/recovery, validators, Xtream-facing views, tests and documentation.
+
+
+## Owner clarification — International Adult discovery (2026-12-02)
+
+This owner-approved clarification supersedes older International discovery text that excluded Adult channels. It applies only to `International-Playlist.m3u`.
+
+- Clearly identified Adult channels with verified country identity are eligible for discovery and must be placed directly in the permanent `Adult` group.
+- Adult entries must never be copied into `IPTV-Playlist.m3u`.
+- All other new International channels remain subject to the dedicated Movies/Music policy. News, Sports, Kids, Religious, Documentary/Wildlife, Fashion TV, general entertainment, TV-series and ambiguous identities remain ineligible.
+- Existing Adult rows and protected Backup/Review identities remain preserved; this clarification does not authorize broad deletion or relabelling.

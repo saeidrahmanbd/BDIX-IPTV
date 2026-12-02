@@ -182,7 +182,7 @@ def build_international_discovery_batch(playlist_text: str, source_text: str,
             if len(new)>=max_new_channels:
                 continue
             target=policy.primary_target(base,code,qualified)
-            if not target or target in {"Review","Adult","New Channels","New Backups"}:
+            if not target or target in {"Review","New Channels","New Backups"}:
                 rejected["candidate has no safe permanent destination"] = rejected.get("candidate has no safe permanent destination",0)+1
                 continue
         extinf=_build_extinf(attrs,name,target)

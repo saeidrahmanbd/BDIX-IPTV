@@ -24,9 +24,10 @@ BD_TZ=ZoneInfo("Asia/Dhaka")
 SOURCE_URL="https://iptv-org.github.io/iptv/index.category.m3u"; RAW_BASE="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
 COUNTRY_THRESHOLD=5; MAX_NEW_CHANNELS=50; MAX_NEW_BACKUPS=50; MAX_NEW_PER_GROUP=25; MAX_SOURCE_BYTES=50*1024*1024; MAX_LOGO_BYTES=2*1024*1024
 INTERNATIONAL_DISCOVERY_POLICY_SUMMARY = (
- "New International discovery is restricted to clearly dedicated Movies and Music channels from any verified country, with no country-specific genre exemptions. "
- "News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, Adult, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. "
- "Existing protected legacy rows remain governed by the preservation and permanent group-order rules; they are not discovery exceptions."
+ "New International discovery accepts clearly identified Movies, Music and Adult channels from any verified country. "
+ "Adult channels are placed directly in the permanent Adult group; all other new channels must be dedicated Movies or Music. "
+ "News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. "
+ "Existing protected legacy rows remain governed by the preservation and permanent group-order rules."
 )
 FIXED_GROUPS=["Bangladesh","Indian Bangla","Indian Movies","Indian Music","Indian Entertainment","Pakistani"]
 TAIL_GROUPS=["News","Fashion TV","Documentary & Wildlife","Kids","Religious","Sports","Adult","Review","Backup"]
@@ -215,12 +216,12 @@ def is_adult_channel(a,name):
  return group in {'adult','xxx','adultentertainment','erotic','porn'} or content in {'adult','xxx','porn','erotic','adultentertainment'} or bool(adult_names.search(text))
 
 def discovery_eligibility(a,name,allow_legacy_group=False):
-  """Only dedicated Movies and Music channels from any verified country qualify."""
+  """Accept clearly identified Adult channels or dedicated Movies/Music from verified countries."""
   code=country_code(a)
   permanent_reason=bd_discovery.prohibited_channel(a,name,"US",discovery=True)
   if permanent_reason: return None,permanent_reason,code
   if code not in ISO_CODES: return None,"country is unknown or ambiguous",code
-  if is_adult_channel(a,name): return None,"Adult content is outside the Movies/Music-only discovery policy",code
+  if is_adult_channel(a,name): return "Adult",None,code
   text_blob=" ".join((name,a.get("tvg-name",""),a.get("tvg-id",""),a.get("channel-id",""),a.get("group-title",""),a.get("tvg-content","")))
   if FASHION_RE.search(text_blob): return None,"Fashion TV is outside the Movies/Music-only discovery policy",code
   if NEWS_NAME_RE.search(text_blob) or NEWS_BRAND_RE.search(text_blob): return None,"News is outside the Movies/Music-only discovery policy",code
@@ -407,6 +408,7 @@ def country_group_threshold_issues(blocks):
 
 def primary_target(base,code,country_groups):
  # Used only when reclassifying legacy curated International rows.
+ if base=="Adult":return "Adult"
  if code=="BD":return "Bangladesh"
  if code=="PK":return "Pakistani" if code in country_groups else "International"
  if code=="IN":
@@ -493,7 +495,7 @@ def main():
   else:
    if len(new_rows)>=MAX_NEW_CHANNELS:continue
    target=primary_target(base,code,country_groups)
-   if not target or target in {"Review","Adult"}:
+   if not target or target=="Review":
     rejected["candidate has no safe permanent destination"]+=1; continue
    if code in ISO_CODES and code not in {"BD","IN","PK"}:
     if per_country[code]>=MAX_NEW_PER_GROUP:continue
