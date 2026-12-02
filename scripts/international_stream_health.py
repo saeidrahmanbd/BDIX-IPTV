@@ -731,11 +731,23 @@ def validate_recovery_accounting(source_text, updated_text, events, report):
     recovered_events = [e for e in events if e.get("action") in recovery_actions]
     protected_events = [e for e in events if e.get("action") in protected_actions]
     retired_events = [e for e in events if e.get("action") in retired_actions]
-    departures_by_key = {}
+
+    # Review recoveries leave Review but retain their playlist row. Retirement
+    # removes a row entirely and may occur on a row that was already back in a
+    # primary group (for example, after an owner/policy restoration). Reconcile
+    # those two kinds of delta separately instead of requiring every retired row
+    # to have been in Review in the immediately preceding playlist snapshot.
+    review_departures_by_key = {}
+    removed_rows_by_key = {}
+    before_totals = {key: sum(groups.values()) for key, groups in before.items()}
+    after_totals = {key: sum(groups.values()) for key, groups in after.items()}
     for key, groups in before.items():
-        departed = groups.get(REVIEW.casefold(), 0) - after.get(key, Counter()).get(REVIEW.casefold(), 0)
-        if departed > 0:
-            departures_by_key[key] = departed
+        review_departed = groups.get(REVIEW.casefold(), 0) - after.get(key, Counter()).get(REVIEW.casefold(), 0)
+        if review_departed > 0:
+            review_departures_by_key[key] = review_departed
+        removed = before_totals.get(key, 0) - after_totals.get(key, 0)
+        if removed > 0:
+            removed_rows_by_key[key] = removed
 
     recovered_destinations = Counter((e.get("stream_key"), str(e.get("group_after", "")).casefold()) for e in recovered_events)
     protected_destinations = Counter((e.get("stream_key"), "adult") for e in protected_events)
@@ -758,19 +770,32 @@ def validate_recovery_accounting(source_text, updated_text, events, report):
         if after.get(key, Counter()).get("adult", 0) < protected_destinations[(key, "adult")]:
             raise ValueError("A protected Adult restoration does not match the playlist change")
 
+    retired_counts = Counter()
+    retired_from_review = Counter()
     for event in retired_events:
         key = event.get("stream_key")
-        if not key or before.get(key, Counter()).get(REVIEW.casefold(), 0) == 0:
+        if not key or before_totals.get(key, 0) == 0:
+            raise ValueError("A retired stream does not match the playlist removal")
+        if event.get("state") != "fail" or int(event.get("streak", 0) or 0) < FAILURE_LIMIT:
+            raise ValueError("A retired stream lacks three consecutive definitive failures")
+        retired_counts[key] += 1
+        if str(event.get("group_before", "")).casefold() == REVIEW.casefold():
+            retired_from_review[key] += 1
+        if removed_rows_by_key.get(key, 0) < retired_counts[key]:
             raise ValueError("A retired stream does not match the playlist removal")
 
-    # Check the aggregate only after validating each event, so the more specific
-    # probe/destination integrity errors remain visible to callers and tests.
-    event_counts = Counter(e.get("stream_key") for e in recovered_events + protected_events + retired_events)
-    if any(not key or count > departures_by_key.get(key, 0) for key, count in event_counts.items()):
+    # Every Review departure must be explained by a verified recovery, a
+    # protected Adult restoration, or a retirement of a row that was in Review.
+    review_event_counts = Counter(e.get("stream_key") for e in recovered_events + protected_events)
+    review_event_counts.update(retired_from_review)
+    if any(not key or count > review_departures_by_key.get(key, 0) for key, count in review_event_counts.items()):
+        raise ValueError("Review playlist changes are not fully accounted for")
+    if sum(review_departures_by_key.values()) != sum(review_event_counts.values()):
         raise ValueError("Review playlist changes are not fully accounted for")
 
-    if sum(departures_by_key.values()) != sum(event_counts.values()):
-        raise ValueError("Review playlist changes are not fully accounted for")
+    # Every disappeared row must have a matching three-day retirement event.
+    if sum(removed_rows_by_key.values()) != sum(retired_counts.values()):
+        raise ValueError("Playlist row removals are not fully accounted for")
 
     metric = f"- Restored from Review to primary/Backup/discovery queue: **{len(recovered_events)}**"
     if metric not in report:
