@@ -670,9 +670,43 @@ def final_mode(playlist, report, baseline, mode):
     if protected_guard_outcome != "success":
         errors.append(f"protected stream guard result: {protected_guard_outcome}")
 
-    review_holds = {"unverified-primary-stream", "unverified-backup-stream"}
+    review_holds = {"unverified-primary-stream", "unverified-backup-stream",
+                    "unverified-special-primary", "unverified-backup-stream"}
+    legacy_queue_contract = any(
+        group.casefold() in {"new channels", "new backup", "new backups"}
+        for group in groups
+    )
     non_primary_groups = {"review", "not playing", "test", "backup", "backups", "adult",
                           "new channels", "new backup", "new backups"}
+    if legacy_queue_contract:
+        # Read-only compatibility for historical queue-based snapshots. The
+        # production discovery writer no longer creates these groups.
+        primary_groups = {"new channels"}
+        backup_groups = {"backup", "new backup", "new backups"}
+        invalid_new_groups = [
+            entry["name"] for entry in new_entries
+            if entry["group"].casefold() not in primary_groups | backup_groups | {"review"}
+            or (entry["group"].casefold() == "review"
+                and entry["attrs"].get("x-discovery-hold-reason") not in review_holds)
+        ]
+    else:
+        primary_groups = set()
+        backup_groups = {"backup"}
+        invalid_new_groups = [
+            entry["name"] for entry in new_entries
+            if entry["group"].casefold() in non_primary_groups
+            and not (
+                entry["group"].casefold() == "review"
+                and entry["attrs"].get("x-discovery-hold-reason") in review_holds
+            )
+            and entry["group"].casefold() not in backup_groups
+        ]
+    if invalid_new_groups:
+        message = ("new International candidates must remain in New Channels/New Backups or an approved Review hold: "
+                   if legacy_queue_contract else
+                   "new International entries must use permanent primary groups, Backup, or an approved Review hold: ")
+        errors.append(message + ", ".join(invalid_new_groups[:20]))
+
     def identity(entry):
         return discovery.primary_identity(entry["attrs"], entry["name"])
 
@@ -686,39 +720,38 @@ def final_mode(playlist, report, baseline, mode):
     }
     new_primary = [
         entry for entry in new_entries
-        if entry["group"].casefold() not in non_primary_groups
+        if (entry["group"].casefold() in primary_groups if legacy_queue_contract
+            else entry["group"].casefold() not in non_primary_groups)
     ]
     new_backup = [
         entry for entry in new_entries
-        if entry["group"].casefold() == "backup"
+        if entry["group"].casefold() in backup_groups
     ]
-    invalid_new_groups = [
-        entry["name"] for entry in new_entries
-        if entry["group"].casefold() in {"review", "backup", "backups", "adult", "test",
-                                         "not playing", "new channels", "new backup", "new backups"}
-        and not (
-            entry["group"].casefold() == "review"
-            and entry["attrs"].get("x-discovery-hold-reason") in review_holds
-        )
-        and entry["group"].casefold() != "backup"
-    ]
-    if invalid_new_groups:
-        errors.append("new International entries must use permanent primary groups, Backup, or an approved Review hold: "
-                      + ", ".join(invalid_new_groups[:20]))
-
     primary_counts = Counter(identity(entry) for entry in new_primary if identity(entry))
     duplicate_primary = sorted(key for key, count in primary_counts.items() if count > 1)
     if duplicate_primary:
-        errors.append("duplicate new primary identities must be represented once, with alternates in Backup: "
-                      + ", ".join(duplicate_primary[:20]))
+        errors.append(
+            ("duplicate primary identities in New Channels must be moved to New Backups: "
+             if legacy_queue_contract else
+             "duplicate new primary identities must be represented once, with alternates in Backup: ")
+            + ", ".join(duplicate_primary[:20])
+        )
     for entry in new_primary:
         key = identity(entry)
         if key and key in baseline_primary_ids:
-            errors.append(f"new primary identity is already represented; alternate belongs in Backup: {entry['name']}")
+            errors.append(
+                (f"New Channels identity is already represented elsewhere: {entry['name']}"
+                 if legacy_queue_contract else
+                 f"new primary identity is already represented; alternate belongs in Backup: {entry['name']}")
+            )
     for entry in new_backup:
         key = identity(entry)
         if not key or key not in all_primary_ids:
-            errors.append(f"Backup row has no matching permanent primary identity: {entry['name']}")
+            errors.append(
+                (f"New Backups row has no already-represented channel identity: {entry['name']}"
+                 if legacy_queue_contract else
+                 f"Backup row has no matching permanent primary identity: {entry['name']}")
+            )
 
     url_counts = Counter(stream_url_key(e["url"]) for e in entries)
     url_counts = Counter(stream_url_key(e["url"]) for e in entries)
