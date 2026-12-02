@@ -22,7 +22,14 @@ def load_order():
 
 def merge_order(present_groups):
     baseline = load_order()
-    additions = sorted(set(present_groups) - set(baseline), key=str.casefold)
+    present = set(present_groups)
+    obsolete = sorted(
+        group for group in present
+        if str(group).strip().casefold() in {"new channels", "new backup", "new backups"}
+    )
+    if obsolete:
+        raise SystemExit("Obsolete International discovery queues are not publishable: " + ", ".join(obsolete))
+    additions = sorted(present - set(baseline), key=str.casefold)
     return baseline + additions
 
 
@@ -105,6 +112,10 @@ def validate_order(registry, groups_seen):
         raise SystemExit("International group registry changed a permanent title/order; publication blocked.")
     if len(registry) != len(set(registry)):
         raise SystemExit("International group registry contains duplicate titles.")
+    obsolete = [group for group in registry if str(group).strip().casefold() in
+                {"new channels", "new backup", "new backups"}]
+    if obsolete:
+        raise SystemExit("International registry contains obsolete discovery queues: " + ", ".join(obsolete))
     missing = [group for group in groups_seen if group not in registry]
     if missing:
         raise SystemExit("International playlist contains groups missing from its registry: " + ", ".join(missing))
