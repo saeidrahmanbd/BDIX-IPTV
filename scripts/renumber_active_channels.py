@@ -14,9 +14,8 @@ from pathlib import Path
 
 CATEGORY_ORDER = [
     "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
-    "Indian Entertainment", "Pakistani", "Sports", "International",
-    "Documentaries", "Kids", "Religious",
-    "Backup", "New Channels", "New Backups", "Review",
+    "Indian Entertainment", "Pakistani", "International", "Documentary & Wildlife",
+    "Kids", "Religious", "Sports", "Backup", "Review", "New Channels", "New Backups",
 ]
 CATEGORY_RANK = {name: index for index, name in enumerate(CATEGORY_ORDER)}
 REVIEW_GROUPS = {"Backup", "Review", "Not Playing", "New Channels", "New Backups", "New Backup"}

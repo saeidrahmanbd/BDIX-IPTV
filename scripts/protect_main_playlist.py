@@ -13,9 +13,8 @@ from stream_credential_policy import classify_sensitive_stream_url
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 CATEGORY_ORDER = [
     "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
-    "Indian Entertainment", "Pakistani", "Sports", "International",
-    "Documentaries", "Kids", "Religious",
-    "Backup", "New Channels", "New Backups", "Review",
+    "Indian Entertainment", "Pakistani", "International", "Documentary & Wildlife",
+    "Kids", "Religious", "Sports", "Backup", "Review", "New Channels", "New Backups",
 ]
 PRIMARY_GROUPS = set(CATEGORY_ORDER[:11])
 DISCOVERY_GROUPS = {"New Channels", "New Backups"}
@@ -251,8 +250,8 @@ def verify(playlist: Path, state: Path):
             )
             category_rename_migration = (
                 registry_migration
-                and old_group == "Documentary & Wildlife"
-                and new_group == "Documentaries"
+                and old_group == "Documentaries"
+                and new_group == "Documentary & Wildlife"
             )
             migration_allowed = backup_promotion or duplicate_backup or backup_to_review or authorized_primary_to_review or category_rename_migration
             if old_group != new_group and not migration_allowed:

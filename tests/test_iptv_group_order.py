@@ -1,6 +1,5 @@
 import json
 import sys
-import tempfile
 import unittest
 from pathlib import Path
 
@@ -22,9 +21,8 @@ class IPTVGroupOrderTests(unittest.TestCase):
             policy.validate_order(changed)
 
     def test_rejects_missing_permanent_group(self):
-        baseline = policy.load_order()
         with self.assertRaises(SystemExit):
-            policy.validate_order(baseline[:-1])
+            policy.validate_order(policy.load_order()[:-1])
 
     def test_rejects_unapproved_new_group(self):
         with self.assertRaises(SystemExit):
@@ -33,12 +31,27 @@ class IPTVGroupOrderTests(unittest.TestCase):
     def test_rejects_split_group_blocks(self):
         baseline = policy.load_order()
         text = (
+            f'#PLAYLIST-STUDIO-CATEGORIES:{json.dumps(baseline)}\n'
             f'#EXTINF:-1 group-title="{baseline[0]}",A\nhttps://a.example/live\n'
             f'#EXTINF:-1 group-title="{baseline[1]}",B\nhttps://b.example/live\n'
             f'#EXTINF:-1 group-title="{baseline[0]}",C\nhttps://c.example/live\n'
         )
         with self.assertRaises(SystemExit):
             policy.extract_groups(text)
+
+    def test_rejects_registry_title_or_order_change(self):
+        baseline = policy.load_order()
+        changed = list(baseline)
+        changed[0], changed[1] = changed[1], changed[0]
+        text = (
+            f'#PLAYLIST-STUDIO-CATEGORIES:{json.dumps(changed)}\n'
+            + "".join(
+                f'#EXTINF:-1 group-title="{group}",{group}\nhttps://example.test/{i}\n'
+                for i, group in enumerate(baseline)
+            )
+        )
+        with self.assertRaises(SystemExit):
+            policy.validate_text(text)
 
 
 if __name__ == "__main__":

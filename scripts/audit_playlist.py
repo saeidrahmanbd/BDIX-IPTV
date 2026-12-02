@@ -27,7 +27,11 @@ from stream_credential_policy import (
     classify_sensitive_stream_url, is_static_scn_route_selector,
     unquarantined_sensitive_stream_rows,
 )
-CATEGORY_ORDER = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani", "Sports", "International", "Documentaries", "Kids", "Religious", "Backup", "New Channels", "New Backups", "Review"]
+CATEGORY_ORDER = [
+    "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
+    "Indian Entertainment", "Pakistani", "International", "Documentary & Wildlife",
+    "Kids", "Religious", "Sports", "Backup", "Review", "New Channels", "New Backups",
+]
 REGISTRY_ORDER = CATEGORY_ORDER
 
 def attrs(line):

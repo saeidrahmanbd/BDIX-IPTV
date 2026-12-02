@@ -25,6 +25,7 @@ class MaintenanceReportOrderTests(unittest.TestCase):
             "test_logo_repair_source_hints.py", "test_iptv_fragile_streams.py",
             "test_language_policy.py", "test_country_verification.py",
             "test_migrate_logo_unset.py", "test_international_protected_guard.py",
+            "test_iptv_group_order.py", "test_main_playlist_group_order.py", "test_international_group_order.py",
             "test_playlist_metadata_repairs.py", "test_channel_numbering.py",
             "test_backup_metadata_reconcile.py",
         ):
@@ -131,7 +132,7 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         self.assertFalse((ROOT / "scripts" / "sort_playlists.py").exists())
 
     def test_main_playlist_category_order_matches_owner_queue_policy(self):
-        expected_groups = ["Bangladesh","Indian Bangla","Indian Movies","Indian Music","Indian Entertainment","Pakistani","Sports","International","Documentaries","Kids","Religious","Backup","New Channels","New Backups","Review"]
+        expected_groups = ["Bangladesh","Indian Bangla","Indian Movies","Indian Music","Indian Entertainment","Pakistani","International","Documentary & Wildlife","Kids","Religious","Sports","Backup","Review","New Channels","New Backups"]
         for relative in (
             "scripts/audit_playlist.py",
             "scripts/protect_main_playlist.py",

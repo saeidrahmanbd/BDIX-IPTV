@@ -17,8 +17,8 @@ from stream_url_identity import stream_url_key
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 PRIMARY_GROUPS = {
     "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
-    "Indian Entertainment", "Pakistani", "Sports", "International",
-    "Documentaries", "Kids", "Religious",
+    "Indian Entertainment", "Pakistani", "International",
+    "Documentary & Wildlife", "Kids", "Religious", "Sports",
 }
 
 
