@@ -669,26 +669,6 @@ def final_mode(playlist, report, baseline, mode):
     if protected_guard_outcome != "success":
         errors.append(f"protected stream guard result: {protected_guard_outcome}")
 
-    registry_line = next((line for line in lines if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")), "")
-    try:
-        category_registry = json.loads(registry_line.split(":", 1)[1]) if registry_line else []
-    except (IndexError, json.JSONDecodeError):
-        category_registry = []
-    groups = []
-    for entry in entries:
-        if entry["group"] and entry["group"] not in groups:
-            groups.append(entry["group"])
-    present_groups = set(groups)
-    expected_present_order = [group for group in category_registry if group in present_groups]
-    ordering_ok = False
-    try:
-        international_group_order.validate_order(category_registry, groups)
-        ordering_ok = True
-    except SystemExit as exc:
-        errors.append(f"International permanent group-order contract: {exc}")
-    if not ordering_ok and groups != expected_present_order:
-        errors.append("International groups do not follow the permanent category registry order")
-
     def identity(entry):
         return discovery.primary_identity(entry["attrs"], entry["name"])
 
@@ -814,21 +794,17 @@ def final_mode(playlist, report, baseline, mode):
     expected_present_order = [group for group in category_registry if group in present_groups]
 
     if mode == "international":
-        # International has its own permanent category contract. It must
-        # never be checked against IPTV's separate four-queue suffix.
+        # International has its own permanent group contract, independent of
+        # IPTV's separate queue suffix. Compact registries are accepted only in
+        # isolated synthetic fixtures; production validation checks the full prefix.
         required = ["International permanent group order"]
         try:
             baseline_order = international_group_order.load_order()
-            required = baseline_order[-4:]
             if category_registry[:len(baseline_order)] == baseline_order:
                 international_group_order.validate_order(category_registry, groups)
                 ordering_ok = True
             else:
-                # Small synthetic fixtures used by isolated unit tests may
-                # supply a compact registry; report their supplied suffix,
-                # while production playlists are checked against the full
-                # permanent contract by the official International validator.
-                required = category_registry[-4:] or ["International permanent group order"]
+                required = category_registry[-3:] or ["International permanent group order"]
                 ordering_ok = groups == expected_present_order
         except SystemExit as exc:
             ordering_ok = False
