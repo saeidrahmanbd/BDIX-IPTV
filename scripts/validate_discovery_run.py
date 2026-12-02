@@ -66,11 +66,72 @@ def parse_playlist(text):
     return lines, entries, malformed
 
 
-def baseline_entries_preserved(before_entries, current_entries):
-    """Require every pre-run EXTINF/URL block to survive unchanged and in order."""
+def baseline_entries_preserved(before_entries, current_entries, allow_international_promotions=False):
+    """Preserve pre-run rows; optionally allow threshold-driven International country moves."""
     expected = [entry.get("block", (entry["extinf"], entry["url"])) for entry in before_entries]
-    current = iter(entry.get("block", (entry["extinf"], entry["url"])) for entry in current_entries)
-    return all(any(candidate == original for candidate in current) for original in expected)
+    current_blocks = [entry.get("block", (entry["extinf"], entry["url"])) for entry in current_entries]
+    remaining = list(current_blocks)
+    exact = True
+    for original in expected:
+        try:
+            remaining.remove(original)
+        except ValueError:
+            exact = False
+            break
+    if exact:
+        return True
+    if not allow_international_promotions:
+        return False
+
+    nonprimary = {"backup", "backups", "review", "not playing", "test", "adult",
+                  "new channels", "new backup", "new backups"}
+    country_ids = defaultdict(set)
+    for entry in current_entries:
+        group = (entry.get("group") or "").strip()
+        code = discovery.country_code(entry.get("attrs", {}))
+        if code in discovery.ISO_CODES and group.casefold() not in nonprimary:
+            if discovery.counts_toward_country_group(group, code):
+                ident = discovery.primary_identity(entry.get("attrs", {}), entry.get("name", ""))
+                if ident:
+                    country_ids[code].add(ident)
+    qualified = {
+        code for code, identities in country_ids.items()
+        if code not in {"BD", "IN"} and len(identities) >= discovery.COUNTRY_THRESHOLD
+    }
+
+    def without_group(extinf):
+        return re.sub(r'\\s+group-title="[^"]*"', "", extinf)
+
+    unmatched = list(current_entries)
+    for original_entry in before_entries:
+        original_block = original_entry.get("block", (original_entry["extinf"], original_entry["url"]))
+        exact_index = next((i for i, entry in enumerate(unmatched)
+                            if entry.get("block", (entry["extinf"], entry["url"])) == original_block), None)
+        if exact_index is not None:
+            unmatched.pop(exact_index)
+            continue
+        old_group = (original_entry.get("group") or "").strip()
+        code = discovery.country_code(original_entry.get("attrs", {}))
+        if code in {"BD", "IN", "ZZ"}:
+            return False
+        dedicated = "Pakistani" if code == "PK" else discovery.country_group(code)
+        expected_group = dedicated if code in qualified else "International"
+        if old_group.casefold() == expected_group.casefold():
+            return False
+        if old_group.casefold() not in {"international", dedicated.casefold()}:
+            return False
+        original_signature = without_group(original_entry["extinf"])
+        original_url = stream_url_key(original_entry["url"])
+        match_index = next((
+            i for i, entry in enumerate(unmatched)
+            if stream_url_key(entry["url"]) == original_url
+            and without_group(entry["extinf"]) == original_signature
+            and (entry.get("group") or "").strip() == expected_group
+        ), None)
+        if match_index is None:
+            return False
+        unmatched.pop(match_index)
+    return True
 
 
 def stable_group_order(lines):
@@ -453,18 +514,21 @@ def probe_mode(playlist, report, baseline, mode):
         remove_indices.update(range(e["start"], e["end"] + 1))
     new_lines = [update_lines.get(i, line) for i, line in enumerate(lines) if i not in remove_indices]
     p.write_text("\n".join(new_lines).rstrip() + "\n", encoding="utf-8")
+    country_migrations = []
+    if mode == "international":
+        country_migrations = consolidate_international_country_groups(p)
     report_body = [
         f"- Run timestamp: {now()}",
         f"- Mode: {mode}",
-        f"- New entries and discovery queues probed: {len(probe_targets)}",
+        f"- New International entries probed: {len(probe_targets)}" if mode == "international" else f"- New entries and discovery queues probed: {len(probe_targets)}",
         f"- Verified live media responses: {counts['verified streams']}",
-        f"- Verified new primary channels retained in New Channels: {counts['verified primary channels retained in New Channels']}",
-        f"- Verified alternate streams retained in New Backups: {counts['verified alternate streams retained in New Backups']}",
+        f"- Verified primary channels retained in permanent groups: {counts['verified primary channels retained in permanent groups']}" if mode == "international" else f"- Verified new primary channels retained in New Channels: {counts['verified primary channels retained in New Channels']}",
+        f"- Verified alternate streams retained in Backup: {counts['verified alternate streams retained in Backup']}" if mode == "international" else f"- Verified alternate streams retained in New Backups: {counts['verified alternate streams retained in New Backups']}",
         f"- Inconclusive candidates retained for manual review: {counts['inconclusive streams retained for manual review']}",
         f"- Unverified backup streams moved to Review: {counts['unverified backup streams moved to Review']}",
         f"- Definitively dead new candidates removed: {counts['definitively dead new candidates removed']}",
         f"- Duplicate newly discovered stream entries removed: {counts['duplicate discovery entries removed']}",
-        "- Existing country groups changed by discovery: 0",
+        f"- Existing International rows promoted/demoted at the five-channel threshold: {len(country_migrations)}",
         f"- Logo references localized to authentic repository assets: {counts['logos localized to repository assets']}",
         f"- Candidates retained without authentic local logos (no placeholder used): {counts['candidates retained without authentic local logo']}",
         "",
@@ -482,7 +546,7 @@ def final_mode(playlist, report, baseline, mode):
     before = bp.read_text(encoding="utf-8-sig")
     lines, entries, malformed = parse_playlist(text)
     _, before_entries, before_malformed = parse_playlist(before)
-    if not baseline_entries_preserved(before_entries, entries):
+    if not baseline_entries_preserved(before_entries, entries, allow_international_promotions=(mode == "international")):
         append_section(report, "Final validation", "- Run timestamp: " + now() + "\n- Validation status: FAIL\n- BLOCKER: a pre-existing EXTINF/URL block changed, disappeared, or moved.")
         raise SystemExit(1)
 
