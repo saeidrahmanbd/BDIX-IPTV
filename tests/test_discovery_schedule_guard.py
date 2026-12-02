@@ -650,13 +650,14 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         }
         self.assertTrue(guard.run_blocks_retry(successful_health, workflow_file="international-stream-health.yml"))
         self.assertFalse(guard.run_blocks_retry(skipped_health, workflow_file="international-stream-health.yml"))
-        self.assertEqual(
-            guard.first_run_id(
-                [skipped_health, successful_health],
-                workflow_file="international-stream-health.yml",
-            ),
-            94,
-        )
+        with patch.object(guard, "international_health_publication_matches_inputs", return_value=True):
+            self.assertEqual(
+                guard.first_run_id(
+                    [skipped_health, successful_health],
+                    workflow_file="international-stream-health.yml",
+                ),
+                94,
+            )
 
     def test_active_stream_health_run_prevents_duplicate_watchdog_dispatch(self):
         active_health = {
@@ -802,10 +803,11 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 }],
             }],
         }]
-        self.assertEqual(
-            guard.first_run_id(runs, workflow_file="international-stream-health.yml"),
-            130,
-        )
+        with patch.object(guard, "international_health_publication_matches_inputs", return_value=True):
+            self.assertEqual(
+                guard.first_run_id(runs, workflow_file="international-stream-health.yml"),
+                130,
+            )
         self.assertIsNone(
             guard.first_run_id(runs, workflow_file="new-channel-discovery.yml")
         )
