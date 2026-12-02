@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T06:29:18.442869+00:00",
+  "generated_at_utc": "2026-12-02T06:32:11.233665+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -8,16 +8,16 @@
   },
   "counts_by_playlist": {
     "IPTV-Playlist.m3u": 1635,
-    "International-Playlist.m3u": 4004
+    "International-Playlist.m3u": 4029
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "d5b31ef4867f0bbfa6ca5e2f7b49f9a8f854cbc8fce7d48ff9d5e2bcbfb7a431",
-    "International-Playlist.m3u": "e89c3f20a03c8afb5c7a3f087abe47a751275dd2776f129336b59fffb36da0d7"
+    "International-Playlist.m3u": "2ed961ba4084953218737706b6461834657e4026a589794cfccaf83042861846"
   },
   "status_counts": {
-    "needs_review": 4522,
+    "needs_review": 4537,
     "generated_fallback": 2,
-    "third_party_verified": 1115
+    "third_party_verified": 1125
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
@@ -26,11 +26,11 @@
       "third_party_verified": 95
     },
     "International-Playlist.m3u": {
-      "needs_review": 2984,
-      "third_party_verified": 1020
+      "needs_review": 2999,
+      "third_party_verified": 1030
     }
   },
-  "entry_count": 5639,
+  "entry_count": 5664,
   "entries": [
     {
       "playlist": "IPTV-Playlist.m3u",
@@ -73337,6 +73337,331 @@
       "registry_match": "none",
       "source_url": "",
       "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8020,
+      "channel_name": "Stingray Adult Pop",
+      "tvg_id": "custom.stingray-adult-pop-ca-music",
+      "channel_id": "custom.stingray-adult-pop-ca-music",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-pop-adult.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8022,
+      "channel_name": "Stingray Movies Music",
+      "tvg_id": "custom.stingray-movies-music-ca",
+      "channel_id": "custom.stingray-movies-music-ca",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/movie-music-by-stingray-1080p-cf132e65b8.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8024,
+      "channel_name": "Vevo Hip Hop",
+      "tvg_id": "custom.vevo-hip-hop-us-music",
+      "channel_id": "custom.vevo-hip-hop-us-music",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/vevo-hip-hop-1080p.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8026,
+      "channel_name": "Vevo R&B",
+      "tvg_id": "custom.vevo-rb-us-music",
+      "channel_id": "custom.vevo-rb-us-music",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/vevo-r-b-1080p.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8028,
+      "channel_name": "Cinecanal",
+      "tvg_id": "Cinecanal.us@Panregional",
+      "channel_id": "Cinecanal.us@Panregional",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinecanal-1080p.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8030,
+      "channel_name": "Cinemax Latin America",
+      "tvg_id": "CinemaxLatinAmerica.us@SD",
+      "channel_id": "CinemaxLatinAmerica.us@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinemax-latin-america-720p.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8032,
+      "channel_name": "De Pelicula Latin America",
+      "tvg_id": "DePeliculaLatinAmerica.mx@SD",
+      "channel_id": "DePeliculaLatinAmerica.mx@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/de-pelicula-latin-america-9ce9ae4238.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/aksM8pa.png",
+      "reason": "IPTV-org exact ID: DePeliculaLatinAmerica.mx IPTV-org public logo dataset Source page: https://i.imgur.com/aksM8pa.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8034,
+      "channel_name": "Grjngo Western Movies",
+      "tvg_id": "GrjngoWesternMovies.de@SD",
+      "channel_id": "GrjngoWesternMovies.de@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/grjngo-western-movies-25eda1bffe.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/wFqhK3p.png",
+      "reason": "IPTV-org exact ID: GrjngoWesternMovies.de IPTV-org public logo dataset Source page: https://i.imgur.com/wFqhK3p.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8036,
+      "channel_name": "HBO Xtreme Latin America",
+      "tvg_id": "HBOXtremeLatinAmerica.us@SD",
+      "channel_id": "HBOXtremeLatinAmerica.us@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-xtreme-latin-america.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8038,
+      "channel_name": "Qello Concerts by Stingray",
+      "tvg_id": "QelloConcertsbyStingray.ca@SD",
+      "channel_id": "QelloConcertsbyStingray.ca@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/qello-concerts-by-stingray.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8040,
+      "channel_name": "Sony Movies Latin America",
+      "tvg_id": "SonyMoviesLatinAmerica.us@SD",
+      "channel_id": "SonyMoviesLatinAmerica.us@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-movies-latin-america-576p-bf6439568c.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8042,
+      "channel_name": "Stingray Classica",
+      "tvg_id": "StingrayClassica.ca@SD",
+      "channel_id": "StingrayClassica.ca@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-classica-f7ff214008.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/nh1k5RC.png",
+      "reason": "IPTV-org exact ID: StingrayClassica.ca IPTV-org public logo dataset Source page: https://i.imgur.com/nh1k5RC.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8044,
+      "channel_name": "Stingray DJAZZ",
+      "tvg_id": "StingrayDJAZZ.ca@SD",
+      "channel_id": "StingrayDJAZZ.ca@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-djazz.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8046,
+      "channel_name": "Stingray Easy Listening",
+      "tvg_id": "StingrayEasyListening.ca@SD",
+      "channel_id": "StingrayEasyListening.ca@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-easy-listening.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8048,
+      "channel_name": "Stingray Everything '80s",
+      "tvg_id": "StingrayEverything80s.ca@SD",
+      "channel_id": "StingrayEverything80s.ca@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-everything-80s-1f9ef21917.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/6E3wYrb.png",
+      "reason": "IPTV-org exact ID: StingrayEverything80s.ca IPTV-org public logo dataset Source page: https://i.imgur.com/6E3wYrb.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8050,
+      "channel_name": "Stingray Flashback 70's",
+      "tvg_id": "StingrayFlashback70s.ca@SD",
+      "channel_id": "StingrayFlashback70s.ca@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-flashback-70-s-4c56bfd65d.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/jf5C9QF.png",
+      "reason": "IPTV-org exact ID: StingrayFlashback70s.ca IPTV-org public logo dataset Source page: https://i.imgur.com/jf5C9QF.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8052,
+      "channel_name": "Stingray Hit List",
+      "tvg_id": "StingrayHitList.ca",
+      "channel_id": "StingrayHitList.ca",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-hit-list-47ab2ab591.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/lgpIwId.png",
+      "reason": "IPTV-org exact ID: StingrayHitList.ca IPTV-org public logo dataset Source page: https://i.imgur.com/lgpIwId.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8054,
+      "channel_name": "Stingray Hot Country",
+      "tvg_id": "StingrayHotCountry.ca@SD",
+      "channel_id": "StingrayHotCountry.ca@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-hot-country-aefaaab2dd.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/PZhxyIT.png",
+      "reason": "IPTV-org exact ID: StingrayHotCountry.ca IPTV-org public logo dataset Source page: https://i.imgur.com/PZhxyIT.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8056,
+      "channel_name": "Stingray Nothin' But 90s",
+      "tvg_id": "StingrayNothinBut90s.ca@SD",
+      "channel_id": "StingrayNothinBut90s.ca@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-nothin-but-90s-ce6ac707f6.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/Tq3I0po.png",
+      "reason": "IPTV-org exact ID: StingrayNothinBut90s.ca IPTV-org public logo dataset Source page: https://i.imgur.com/Tq3I0po.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8058,
+      "channel_name": "Stingray Rock Alternative",
+      "tvg_id": "StingrayRockAlternative.ca",
+      "channel_id": "StingrayRockAlternative.ca",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-rock-alternative-1080p-daa4f0a572.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8060,
+      "channel_name": "Stingray The Spa",
+      "tvg_id": "StingrayTheSpa.ca@SD",
+      "channel_id": "StingrayTheSpa.ca@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-the-spa.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8062,
+      "channel_name": "Stingray Today's K-Pop",
+      "tvg_id": "StingrayTodaysKPop.ca@SD",
+      "channel_id": "StingrayTodaysKPop.ca@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-today-s-k-pop-1080p-ca046c288b.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8064,
+      "channel_name": "Stingray Today's Latin Pop",
+      "tvg_id": "StingrayTodaysLatinPop.ca@SD",
+      "channel_id": "StingrayTodaysLatinPop.ca@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-today-s-latin-pop-9bd52aa87fdb5f2fc7a2.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/Os3kRRP.png",
+      "reason": "IPTV-org exact ID: StingrayTodaysLatinPop.ca IPTV-org public logo dataset Source page: https://i.imgur.com/Os3kRRP.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8066,
+      "channel_name": "Vevo Pop",
+      "tvg_id": "VevoPop.us",
+      "channel_id": "VevoPop.us",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vevo-pop.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8068,
+      "channel_name": "ZenLIFE by Stingray",
+      "tvg_id": "ZenLIFEbyStingray.ca@HD",
+      "channel_id": "ZenLIFEbyStingray.ca@HD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zenlife-by-stingray-7d01288f39.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: ZenLIFEbyStingray.ca IPTV-org public logo dataset Source page: https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
       "registry_conflict": ""
     }
   ]

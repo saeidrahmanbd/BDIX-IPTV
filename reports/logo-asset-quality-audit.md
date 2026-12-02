@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-02T06:28:56+00:00**
+Generated: **2026-12-02T06:31:52+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **d5b31ef4867f0bbfa6ca5e2f7b49f9a8f854cbc8fce7d48ff9d5e2bcbfb7a431**
-- International-Playlist.m3u SHA-256: **e89c3f20a03c8afb5c7a3f087abe47a751275dd2776f129336b59fffb36da0d7**
+- International-Playlist.m3u SHA-256: **2ed961ba4084953218737706b6461834657e4026a589794cfccaf83042861846**
 
 ## Summary
 
@@ -17,7 +17,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **157**
 - Exact-byte duplicate asset clusters: **779**
-- Playlist references whose asset stem differs from the normalized channel name: **2042**
+- Playlist references whose asset stem differs from the normalized channel name: **2044**
 - Unreferenced image assets immediately inside logos/: **991** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -3042,6 +3042,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Penthouse Reality TV | penthouse-reality-tv-c629c3d96199c74bb85b.png | Adult |
 | International-Playlist.m3u | Vivid TV Europe | vivid-tv-europe-284f3c1ed8fec64d2ef3.png | Adult |
 | International-Playlist.m3u | Maimon TV Canal 3 | maimon-tv-canal-3-022efdea1e.png | Dominican Republic |
+| International-Playlist.m3u | Stingray Adult Pop | stingray-pop-adult.png | New Channels |
+| International-Playlist.m3u | Stingray Movies Music | movie-music-by-stingray-1080p-cf132e65b8.png | New Channels |
 
 ## Policy
 
