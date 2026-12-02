@@ -49,6 +49,30 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         with patch.object(guard, "epg_publication_matches_inputs", return_value=False):
             self.assertFalse(guard.watchdog_run_blocks_retry(run, workflow_file="epg-refresh.yml"))
 
+    def test_successful_but_stale_international_health_run_does_not_satisfy_watchdog(self):
+        run = {
+            "id": 902, "event": "schedule", "status": "completed", "conclusion": "success",
+            "created_at": "2026-11-29T00:15:00Z",
+            "jobs": [{"name": "check", "status": "completed", "conclusion": "success",
+                      "steps": [{"name": guard.REQUIRED_STEP_BY_WORKFLOW["international-stream-health.yml"], "conclusion": "success"}]}],
+        }
+        with patch.object(guard, "international_health_publication_matches_inputs", return_value=False):
+            self.assertFalse(guard.watchdog_run_blocks_retry(run, workflow_file="international-stream-health.yml"))
+        with patch.object(guard, "international_health_publication_matches_inputs", return_value=True):
+            self.assertTrue(guard.watchdog_run_blocks_retry(run, workflow_file="international-stream-health.yml"))
+
+    def test_successful_but_stale_maintenance_run_does_not_satisfy_watchdog(self):
+        run = {
+            "id": 903, "event": "schedule", "status": "completed", "conclusion": "success",
+            "created_at": "2026-11-29T00:15:00Z",
+            "jobs": [{"name": "maintain", "status": "completed", "conclusion": "success",
+                      "steps": [{"name": guard.REQUIRED_STEP_BY_WORKFLOW["iptv-maintenance.yml"], "conclusion": "success"}]}],
+        }
+        with patch.object(guard, "maintenance_publication_matches_inputs", return_value=False):
+            self.assertFalse(guard.watchdog_run_blocks_retry(run, workflow_file="iptv-maintenance.yml"))
+        with patch.object(guard, "maintenance_publication_matches_inputs", return_value=True):
+            self.assertTrue(guard.watchdog_run_blocks_retry(run, workflow_file="iptv-maintenance.yml"))
+
     def test_epg_publication_requires_same_bangladesh_date_and_pass_status(self):
         import hashlib
         import tempfile
