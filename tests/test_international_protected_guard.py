@@ -281,14 +281,15 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertIn('tvg-content="Adult"', output)
         self.assertNotIn('group-title="Backup"', output)
 
-    def test_review_queues_remain_manual_and_follow_country_specific_policy(self):
+    def test_legacy_international_queues_migrate_to_permanent_groups_and_backup(self):
         header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
         rows = (
-            entry("Bangladesh News", "New Channels", "http://bd.example/news.m3u8", 'tvg-logo="logos/bangladesh-news.png" tvg-country="BD" ')
+            entry("Foreign Movie", "New Channels", "http://us.example/movie.m3u8", 'tvg-logo="logos/foreign-movie.png" tvg-country="US" tvg-content="Movies" ')
+            + entry("Foreign Movie", "New Backups", "http://us.example/movie-alt.m3u8", 'tvg-logo="logos/foreign-movie.png" tvg-country="US" tvg-content="Movies" ')
+            + entry("Bangladesh News", "New Channels", "http://bd.example/news.m3u8", 'tvg-logo="logos/bangladesh-news.png" tvg-country="BD" ')
             + entry("Indian Sports", "New Channels", "http://in.example/sports.m3u8", 'tvg-logo="logos/indian-sports.png" tvg-country="IN" ')
             + entry("Indian Education TV", "New Channels", "http://in.example/education.m3u8", 'tvg-logo="logos/indian-education-tv.png" tvg-country="IN" ')
             + entry("Indian Cartoon Kids", "New Channels", "http://in.example/kids.m3u8", 'tvg-logo="logos/indian-cartoon-kids.png" tvg-country="IN" ')
-            + entry("Foreign Movie", "New Channels", "http://us.example/movie.m3u8", 'tvg-logo="logos/foreign-movie.png" tvg-country="US" tvg-content="Movies" ')
             + entry("Bangladesh Religious Alternate", "New Backups", "http://bd.example/religious-alt.m3u8", 'tvg-logo="logos/bangladesh-religious-alternate.png" tvg-country="BD" ')
         )
         with tempfile.TemporaryDirectory() as tmp:
@@ -296,21 +297,25 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             Path(tmp, "reports").mkdir()
             Path(tmp, "logos").mkdir()
             for logo_name in (
-                "bangladesh-news.png", "indian-sports.png", "indian-education-tv.png",
-                "indian-cartoon-kids.png", "foreign-movie.png", "bangladesh-religious-alternate.png",
+                "foreign-movie.png", "bangladesh-news.png", "indian-sports.png",
+                "indian-education-tv.png", "indian-cartoon-kids.png",
+                "bangladesh-religious-alternate.png",
             ):
                 Path(tmp, "logos", logo_name).write_bytes(b"logo")
-            r = subprocess.run(
+            result = subprocess.run(
                 [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)),
                 capture_output=True, text=True,
             )
-            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertEqual(result.returncode, 0, result.stderr)
             out = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
-        self.assertIn('group-title="New Channels" tvg-name="Foreign Movie",Foreign Movie', out)
-        for excluded in ("Bangladesh News", "Indian Sports", "Indian Cartoon Kids", "Bangladesh Religious Alternate"):
+        self.assertIn('group-title="International"', out)
+        self.assertIn("http://us.example/movie-alt.m3u8", out)
+        self.assertIn('group-title="Backup"', out)
+        for excluded in ("Bangladesh News", "Indian Sports", "Indian Education TV", "Indian Cartoon Kids", "Bangladesh Religious Alternate"):
             self.assertIn(excluded, out)
-        self.assertIn("Indian Education TV", out)
+        self.assertNotIn('group-title="New Channels"', out)
+        self.assertNotIn('group-title="New Backups"', out)
         self.assertIn('group-title="Review"', out)
 
     def test_policy_eligible_queue_without_local_logo_is_kept_in_review(self):
