@@ -598,6 +598,7 @@ def main():
                 row["promoted_orphan"] = False
                 primary.append(row)
                 unresolved_orphans_retained += 1
+                ineligible_backup_rows_reviewed += 1
                 continue
         target, kind, reason = classify(
             candidate_attrs, row["name"], row["original_group"], row["country"], promote_backup=True
@@ -610,6 +611,7 @@ def main():
             row["was_backup"] = False
             row["promoted_orphan"] = False
             primary.append(row)
+            ineligible_backup_rows_reviewed += 1
             continue
         row["group"] = target
         row["kind"] = kind
