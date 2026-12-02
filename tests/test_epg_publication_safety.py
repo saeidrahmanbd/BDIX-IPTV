@@ -102,8 +102,8 @@ class EPGPublicationSafetyTests(unittest.TestCase):
         self.assertIn("HAVE_PUBLISHED_FALLBACK=false", refresh)
         self.assertIn("group: iptv-playlist-main-writer-v5", refresh)
         self.assertIn("cancel-in-progress: false", refresh)
-        top_level = refresh.split("\\njobs:", 1)[0]
-        writer_jobs = refresh.split("\\njobs:", 1)[1]
+        top_level = refresh.split("\njobs:", 1)[0]
+        writer_jobs = refresh.split("\njobs:", 1)[1]
         self.assertNotIn("queue: max", top_level)
         self.assertIn("queue: max", writer_jobs)
         self.assertGreater(
