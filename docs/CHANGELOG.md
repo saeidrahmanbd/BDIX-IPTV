@@ -18,25 +18,25 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-02 — `International-Playlist.m3u`
 
-- New channel identities: **42**
+- New channel identities: **21**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **51 / 0**
+- Stream URLs added / removed: **21 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **3**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- La Granja TV (1080p)
-- LRT Klasika (1080p)
-- LRT Opus (1080p)
-- Music IL (720p)
-- Music Box Polska Ukraine
-- H!t Music Channel (Romania) (576i)
-- Music Channel SD (576i)
-- Mohammed Abdo (1080p)
-- Onda 15 TV (224p)
-- Concert Channel (720p)
+- Slager Muzika
+- Slager Original
+- Rock TV (North Macedonia) (1080p) [Not 24/7]
+- SanjuaneraTV (1080p)
+- Rashid AlMajed (1080p)
+- Rotana Music
+- That's 70s (720p)
+- That's 80s (720p)
+- Pluto TV Shows por Stingray (720p)
+- Prattel TV (720p)
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
