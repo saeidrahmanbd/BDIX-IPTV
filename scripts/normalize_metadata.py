@@ -313,6 +313,8 @@ PRESERVE_HD_SUFFIX_NAMES = {
 def clean(s):
  s=re.sub(r"\s+"," ",re.sub(r"[._]+"," ",str(s or ""))).strip()
  if s.casefold() in PRESERVE_HD_SUFFIX_NAMES: return s
+ # Sony Max SD and Sony Max HD are distinct owner-curated services.
+ if re.fullmatch(r"sony\\s+max\\s+sd", s, flags=re.I): return "Sony Max SD"
  # Preserve the channel name suffix for the separate Jalsha Movies HD service.
  if re.fullmatch(r"jalsha\s+movies\s+hd",s,flags=re.I): return "Jalsha Movies HD"
  # Drop source annotations first; otherwise a trailing geoblock label hides the
