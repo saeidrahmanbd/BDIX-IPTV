@@ -106,6 +106,20 @@ def main():
 
 def validate_order(registry, groups_seen):
     baseline = load_order()
+    forbidden_registry = sorted(
+        str(group) for group in registry
+        if str(group).strip().casefold() in FORBIDDEN_GROUPS
+    )
+    forbidden_rows = sorted(
+        str(group) for group in groups_seen
+        if str(group).strip().casefold() in FORBIDDEN_GROUPS
+    )
+    if forbidden_registry or forbidden_rows:
+        found = sorted(set(forbidden_registry + forbidden_rows), key=str.casefold)
+        raise SystemExit(
+            "Obsolete International discovery queue group(s) are forbidden: "
+            + ", ".join(found)
+        )
     if registry[:len(baseline)] != baseline:
         raise SystemExit("International group registry changed a permanent title/order; publication blocked.")
     if len(registry) != len(set(registry)):
