@@ -597,7 +597,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             report = root / "report.md"
             prefix = (
                 "#EXTM3U\n"
-                '#PLAYLIST-STUDIO-CATEGORIES:["International","Review","New Channels","New Backups","Backup"]\n'
+                '#PLAYLIST-STUDIO-CATEGORIES:["International","Review","Backup"]\n'
             )
             primary = (
                 '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-content="Music" group-title="International",World Music\n'
@@ -630,7 +630,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("Verified new primary channels added to permanent groups: 1", result)
             self.assertIn("Verified alternate streams retained in Backup: 1", result)
 
-    def test_international_probe_keeps_valid_candidate_without_logo_in_new_channels(self):
+    def test_international_probe_keeps_valid_candidate_without_logo_in_permanent_group(self):
         import tempfile
         from unittest.mock import patch
         import validate_discovery_run as validation
@@ -645,7 +645,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 '#PLAYLIST-STUDIO-CATEGORIES:["International","Review","New Channels","New Backups","Backup"]\n'
             )
             row = (
-                '#EXTINF:-1 tvg-id="NoLogoMovie.us" tvg-name="No Logo Movie" tvg-country="US" tvg-content="Movies" group-title="New Channels",No Logo Movie\n'
+                '#EXTINF:-1 tvg-id="NoLogoMovie.us" tvg-name="No Logo Movie" tvg-country="US" tvg-content="Movies" group-title="International",No Logo Movie\n'
                 'https://example.org/no-logo-movie.m3u8\n'
             )
             playlist.write_text(prefix + row, encoding="utf-8")
@@ -851,7 +851,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "International-Playlist.m3u"
             baseline = root / "baseline.m3u"
             report = root / "report.md"
-            registry = ["Albania", "Review", "New Channels", "New Backups", "Backup"]
+            registry = ["Albania", "Review", "Backup"]
             rows = []
             for i in range(1, 6):
                 rows.append(
