@@ -230,6 +230,26 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertEqual(events[0]["action"], "removed-after-three-failed-days")
         self.assertEqual(history["removed"][-1]["removed_date"], "2026-11-09")
 
+    def test_retirement_accounting_accepts_third_failure_from_primary_group(self):
+        source = self.playlist(row(name="Restored Before Retirement", group="International Movies"))
+        info, url = health.parse(source)[1][0][0], "https://example.test/live/test.m3u8"
+        key = health.stream_key(info, url)
+        history = {"entries": {key: {
+            "name": "Restored Before Retirement", "tvg_id": "testmovie.us", "country": "US",
+            "original_group": "International Movies", "auto_review": True,
+            "consecutive_failures": 2, "consecutive_inconclusive": 0,
+            "last_checked_date": "2026-11-08", "last_status": "fail",
+            "removed": False,
+        }}, "removed": []}
+        updated, history, events = apply(source, "fail", history, "2026-11-09")
+        report = health.build_report(
+            events, history, "2026-11-09", "2026-11-09T00:00:00+00:00", 1
+        )
+        self.assertEqual(events[0]["group_before"], "International Movies")
+        self.assertEqual(events[0]["action"], "removed-after-three-failed-days")
+        accounting = health.validate_recovery_accounting(source, updated, events, report)
+        self.assertEqual(accounting["retired"], 1)
+
     def test_same_day_rerun_does_not_increment_streak(self):
         output, history, _ = apply(self.playlist(row()), "fail", {}, "2026-11-07")
         output, history, events = apply(output, "fail", history, "2026-11-07")
