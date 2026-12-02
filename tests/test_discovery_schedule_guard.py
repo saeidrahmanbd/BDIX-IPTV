@@ -516,7 +516,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             "jobs": [
                 {"name": "daily_guard", "status": "completed", "conclusion": "success"},
                 {"name": "discover", "status": "completed", "conclusion": "success", "steps": [{
-                    "name": "Discover Bangladesh and India candidates into manual-review queues",
+                    "name": "Discover Bangladesh, India and Pakistan candidates into manual-review queues",
                     "conclusion": "success",
                 }]},
             ],
@@ -632,7 +632,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             "jobs": [
                 {"name": "daily_guard", "status": "completed", "conclusion": "success"},
                 {"name": "discover", "status": "completed", "conclusion": "success", "steps": [{
-                    "name": "Discover Bangladesh and India candidates into manual-review queues",
+                    "name": "Discover Bangladesh, India and Pakistan candidates into manual-review queues",
                     "conclusion": "success",
                 }]},
             ],
@@ -711,7 +711,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 {
                     "name": "discover", "status": "completed", "conclusion": "success",
                     "steps": [{
-                        "name": "Discover Bangladesh and India candidates into manual-review queues",
+                        "name": "Discover Bangladesh, India and Pakistan candidates into manual-review queues",
                         "conclusion": "success",
                     }],
                 },

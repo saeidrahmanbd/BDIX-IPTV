@@ -1884,3 +1884,5 @@ Vietnam,ON Movies,ONMovies.vn@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguou
 Vietnam,ON Music,ONMusic.vn@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Vietnam,Tra Vinh TV,TraVinhTV.vn@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Vietnam,Vinh Long TV 3,VinhLongTV3.vn@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
+United Kingdom,Popflix,,GBAJ400045P5,https://i.mjh.nz/SamsungTVPlus/gb.xml,MAPPED,Verified Samsung TV Plus channel mapping.
+United Kingdom,Wipeout Xtra Powered by Banijay,,GBBD3000001QB,https://i.mjh.nz/SamsungTVPlus/gb.xml,MAPPED,Verified Samsung TV Plus channel mapping.
