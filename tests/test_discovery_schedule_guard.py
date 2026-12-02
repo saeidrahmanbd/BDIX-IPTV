@@ -1169,9 +1169,9 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         ]
         with patch.object(guard, "international_health_publication_matches_inputs", return_value=True):
             self.assertFalse(guard.should_current_run_execute(
-            runs, 500, date(2026, 11, 23),
-            workflow_file="international-stream-health.yml", event="push",
-        ))
+                runs, 500, date(2026, 11, 23),
+                workflow_file="international-stream-health.yml", event="push",
+            ))
 
     def test_epg_guard_ignores_completed_pre_schedule_push_for_post_schedule_workflow_run(self):
         early_push = {
@@ -1393,10 +1393,23 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                     "conclusion": None,
                     "created_at": "2026-11-07T00:05:00Z",
                 }
-                self.assertFalse(guard.should_current_run_execute(
-                    [successful_scheduled, duplicate_scheduled], 904, self.today,
-                    event="schedule", workflow_file=workflow_file,
-                ))
+                if workflow_file == "iptv-maintenance.yml":
+                    with patch.object(guard, "maintenance_publication_matches_inputs", return_value=True):
+                        self.assertFalse(guard.should_current_run_execute(
+                            [successful_scheduled, duplicate_scheduled], 904, self.today,
+                            event="schedule", workflow_file=workflow_file,
+                        ))
+                elif workflow_file == "international-stream-health.yml":
+                    with patch.object(guard, "international_health_publication_matches_inputs", return_value=True):
+                        self.assertFalse(guard.should_current_run_execute(
+                            [successful_scheduled, duplicate_scheduled], 904, self.today,
+                            event="schedule", workflow_file=workflow_file,
+                        ))
+                else:
+                    self.assertFalse(guard.should_current_run_execute(
+                        [successful_scheduled, duplicate_scheduled], 904, self.today,
+                        event="schedule", workflow_file=workflow_file,
+                    ))
 
     def test_github_api_rate_limit_is_retried_before_success(self):
         import io
