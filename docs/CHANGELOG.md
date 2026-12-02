@@ -21,13 +21,19 @@ Added channel identities (up to 10):
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-02 — `International-Playlist.m3u`
 
-- New channel identities: **0**
+- New channel identities: **4**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- Stream URLs added / removed: **25 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **3598**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- Stingray Adult Pop
+- Stingray Movies Music
+- Vevo Hip Hop
+- Vevo R&B
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
