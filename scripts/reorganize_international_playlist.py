@@ -288,6 +288,12 @@ def classify(a, name, group, country, promote_backup=False):
     if country == "IN" and key in {"travelxp", "travelxphd", "travelxpenglish", "travelxpbangla"}:
         return "Review", None, None
 
+    # India-specific genre exclusions also apply to legacy Documentary rows.
+    # Do this before curated-group preservation so a prohibited Indian documentary
+    # (for example Discovery Turbo) cannot remain active or be promoted out of Review.
+    if country == "IN" and group_key in {"documentary & wildlife", "documentary and wildlife"}:
+        return "Review", None, None
+
     # Discovery eligibility is for newly discovered candidates and true orphan Backup
     # promotions. Never reclassify an already-curated primary group merely because its
     # genre is not eligible for new discovery (e.g. Australia sports or Qatar sports).
