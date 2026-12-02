@@ -322,11 +322,8 @@ def validate_rendered_playlist(playlist_text):
         raise ValueError("Category registry must contain unique category names")
     baseline = international_policy.group_order_policy.load_order()
     has_permanent_contract = registry[:len(baseline)] == baseline
-    if has_permanent_contract:
-        if REVIEW not in registry or (
-            "New Channels" in registry and registry.index(REVIEW) > registry.index("New Channels")
-        ):
-            raise ValueError("Review must be present before the New Channels discovery queue")
+    if has_permanent_contract and REVIEW not in registry:
+        raise ValueError("Review must be present in the permanent International registry")
 
     seen_urls = set()
     seen_groups = []
@@ -368,7 +365,7 @@ def render_playlist(preamble, blocks):
         if group_of(block[0]).casefold() in obsolete_queues:
             block[0] = set_group(block[0], REVIEW)
     if REVIEW not in registry:
-        pos = next((i for i, g in enumerate(registry) if g in {"New Channels", "New Backups", "Backup"}), len(registry))
+        pos = next((i for i, g in enumerate(registry) if g == "Backup"), len(registry))
         registry.insert(pos, REVIEW)
     # Preserve the permanent International registry exactly. Newly materialized
     # country groups are appended after the complete baseline, never inserted
@@ -433,15 +430,28 @@ def _review_recovery_target(info: str, original_group: str,
         return REVIEW
 
     if original_key in {"new channels", "new backup", "new backups"}:
-        queue_group = "New Backups" if original_key in {"new backup", "new backups"} else "New Channels"
         policy_attrs = dict(attrs(info))
-        policy_attrs["group-title"] = queue_group
-        eligible_target, eligibility_reason, _ = international_policy.discovery.discovery_eligibility(
+        policy_attrs["group-title"] = "International"
+        eligible_target, eligibility_reason, country = international_policy.discovery.discovery_eligibility(
             policy_attrs, name_of(info)
         )
         if not eligible_target or eligibility_reason:
             return None
-        return queue_group
+        identity_keys = _row_identity_keys(info, country)
+        if identity_keys & primary_keys:
+            return "Backup"
+        primary_keys.update(identity_keys)
+        target = eligible_target
+        if country == "PK":
+            target = "Pakistani" if len(country_ids.get(country, set())) + 1 >= 5 else "International"
+        elif country not in {"BD", "IN"}:
+            target = (international_policy.country_group(country)
+                      if len(country_ids.get(country, set())) + 1 >= 5
+                      else "International")
+        name_key = international_policy.channel_key(name_of(info))
+        if country not in {"BD", "IN", "ZZ"} and target in {"International", "Pakistani", international_policy.country_group(country)}:
+            country_ids[country].add(name_key)
+        return target
 
     a = attrs(info)
     name = name_of(info)
@@ -645,10 +655,7 @@ def apply_results(text, results, history, check_date):
                     if target and target.casefold() != REVIEW.casefold():
                         info = set_group(info, target)
                         current = target
-                        if target in {"New Channels", "New Backups"}:
-                            action = "restored-to-discovery-queue"
-                        else:
-                            action = "restored-to-backup" if target == "Backup" else "restored-to-primary"
+                                        action = "restored-to-backup" if target == "Backup" else "restored-to-primary"
                 rec["consecutive_failures"] = 0
                 rec["consecutive_inconclusive"] = 0
                 rec["auto_review"] = False
@@ -735,7 +742,7 @@ def apply_results(text, results, history, check_date):
 def validate_recovery_accounting(source_text, updated_text, events, report):
     """Reconcile successful Review recoveries against playlist deltas and report rows."""
     recovery_actions = {
-        "restored-to-primary", "restored-to-backup", "restored-to-discovery-queue",
+        "restored-to-primary", "restored-to-backup", "",
     }
     protected_actions = {"restored-protected-adult"}
     retired_actions = {"removed-after-three-failed-days"}
@@ -824,7 +831,7 @@ def validate_recovery_accounting(source_text, updated_text, events, report):
     if sum(removed_rows_by_key.values()) != sum(retired_counts.values()):
         raise ValueError("Playlist row removals are not fully accounted for")
 
-    metric = f"- Restored from Review to primary/Backup/discovery queue: **{len(recovered_events)}**"
+    metric = f"- Restored from Review to permanent primary group/Backup: **{len(recovered_events)}**"
     if metric not in report:
         raise ValueError("Published recovery total does not match the recovery event count")
     section = report.split("## Recovered streams", 1)
