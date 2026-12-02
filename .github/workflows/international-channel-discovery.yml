@@ -6,6 +6,7 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 # Post-merge verification rerun: 2026-11-23 validator wording compatibility fix; 2026-12-02 append-only restoration verification.
 
 # Fresh paired discovery recovery run: 2026-11-20 (no policy change).
+# Owner-requested paired recovery verification: 2026-12-02.
 
 # Serialize complete workflow runs, including the daily guard. Without this,
 # two simultaneous manual dispatches can each see the other as active and both
