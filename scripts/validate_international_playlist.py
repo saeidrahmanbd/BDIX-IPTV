@@ -195,8 +195,8 @@ def main(argv=None):
                 current.append(line)
         if current is not None:
             baseline_blocks.append(current)
-        baseline_pairs = Counter((block[0], block_url(block)) for block in baseline_blocks)
-        current_pairs = [(block[0], block_url(block)) for block in blocks]
+        baseline_pairs = Counter(tuple(block) for block in baseline_blocks)
+        current_pairs = [tuple(block) for block in blocks]
         remaining = iter(current_pairs)
         for original in baseline_pairs.elements():
             if not any(candidate == original for candidate in remaining):
@@ -208,7 +208,7 @@ def main(argv=None):
     country_group_labels = {("pakistani" if code == "PK" else discovery.country_group(code).casefold()): code
                             for code in discovery.ISO_CODES if code not in {"BD", "IN"}}
     for block in blocks:
-        pair = (block[0], block_url(block))
+        pair = tuple(block)
         is_new = True
         if new_pair_counts[pair] > 0:
             new_pair_counts[pair] -= 1
