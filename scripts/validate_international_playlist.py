@@ -60,7 +60,7 @@ def new_discovery_policy_result(a, name):
     # the time this validator runs. Treating that destination as a source-feed
     # category incorrectly rejects otherwise valid Movies/Music candidates.
     policy_attrs["group-title"] = "International"
-    return discovery.discovery_eligibility(policy_attrs, name)
+    return discovery.discovery_eligibility(policy_attrs, name, allow_legacy_group=True)
 
 
 def foreign_movie_music_error(a, name, country_code):
