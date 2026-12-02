@@ -37,18 +37,18 @@ Removed channel identities (up to 10):
 - 1HD Music Television
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-01 — `International-Playlist.m3u`
+### 2026-12-02 — `International-Playlist.m3u`
 
 - New channel identities: **1**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **1 / 0**
+- Stream URLs added / removed: **2 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **1**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- Abdulmajeed Abdullah
+- BRIDGE Hits (576p)
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
