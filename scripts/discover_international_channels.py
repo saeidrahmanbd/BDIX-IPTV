@@ -488,17 +488,20 @@ def main():
  # If a country reaches five in this run, move its existing International rows
  # into the dedicated country group in the same atomic publication.
  country_groups=qualified_country_groups(country_primary_ids,added_primary_ids)
+ migrated=[]
  normalized=[]
  for block in existing:
   row=list(block); a0=attrs(row[0]); group=(a0.get("group-title") or "").strip()
   code=country_code(a0)
   if group.casefold()=="international" and code in country_groups:
    target="Pakistani" if code=="PK" else country_group(code)
-   if target:
+   if target and target != group:
     row[0]=set_attr(row[0],"group-title",target)
+    migrated.append((name_of(row),group,target))
   # Legacy New Backups are now ordinary protected Backup entries.
   if group.casefold() in {"new backup","new backups"}:
    row[0]=set_attr(row[0],"group-title","Backup")
+   migrated.append((name_of(row),group,"Backup"))
   normalized.append(row)
  for a,name,url,key,base,code,logo in primary_rows:
   target="Adult" if base=="Adult" else primary_target(base,code,country_groups)
@@ -540,7 +543,7 @@ def main():
  PLAYLIST.write_text("\\n".join(out).rstrip()+"\\n",encoding="utf-8")
  migrated=[]; filtered_existing=[]; logo_refs_repaired=0; logo_refs_removed=0
  REPORT.parent.mkdir(parents=True,exist_ok=True); report=["# International Channel Discovery","",f"- Last scan: {datetime.now(BD_TZ).isoformat(timespec='seconds')} (Asia/Dhaka)",f"- Source: `{SOURCE_URL}`",f"- Source records parsed: {len(source)}",f"- Existing playlist records: {len(existing)}",
-  "- Existing entries are preserved; only International rows for countries reaching the five-identity threshold are moved into their permanent country group. No existing stream URL is removed.",f"- Exact source URLs already in playlist: {exact_existing}",f"- Duplicate URLs within source feed: {exact_source_duplicates}",f"- New eligible source records after URL/policy filtering: {len(candidates)}",f"- New Adult candidates admitted: {len(adult_rows)} (expected: 0 under the Movies/Music-only policy)",f"- Country threshold: {COUNTRY_THRESHOLD} unique primary identities for every country except Bangladesh and India, including Pakistan.",INTERNATIONAL_DISCOVERY_POLICY_SUMMARY,"- Pakistan uses the Pakistani group only after five unique primary channel identities; below five, eligible Pakistani channels remain in International.","First-time eligible identities are inserted directly into their permanent country/category group; alternate streams for represented identities are inserted into the main Backup group. Review remains quarantine.","Only authentic local /logos/ assets are assigned to new candidates; no remote, invented, or placeholder artwork is used.","Only newly added rows are probed. Inconclusive candidates are quarantined in Review; definitively dead new primary candidates may be removed, while protected Backup streams are retained in Review.",f"- New primary channels added directly to permanent groups: {len(new_rows)}",f"- Alternate streams added to the main Backup group: {len(backup_rows)}","- Category migrations: 0", "- Existing discovery-queue entries removed: 0","","## New primary channels",""]
- report += [f"- **{n}** — {g} — {c} — {u}" for n,g,c,u in new_rows]; report += ["","## Adult candidates (new discovery excludes Adult)",""]+[f"- **{n}** — {c} — {u}" for n,_,c,u in adult_rows]; report += ["","## Backup alternates",""]+[f"- **{n}** — {c} — {u}" for n,c,u in backup_rows]; report += ["","## Existing playlist preservation","", "- No existing entries were modified, removed, regrouped, renumbered, sorted, or promoted.", "", "## Rejections", ""]+[f"- {k}: {v}" for k,v in sorted(rejected.items())]; REPORT.write_text("\n".join(report)+"\n",encoding="utf-8")
+  "- Existing entries are preserved; only International rows for countries reaching the five-identity threshold are moved into their permanent country group. No existing stream URL is removed.",f"- Exact source URLs already in playlist: {exact_existing}",f"- Duplicate URLs within source feed: {exact_source_duplicates}",f"- New eligible source records after URL/policy filtering: {len(candidates)}",f"- New Adult candidates admitted: {len(adult_rows)} (expected: 0 under the Movies/Music-only policy)",f"- Country threshold: {COUNTRY_THRESHOLD} unique primary identities for every country except Bangladesh and India, including Pakistan.",INTERNATIONAL_DISCOVERY_POLICY_SUMMARY,"- Pakistan uses the Pakistani group only after five unique primary channel identities; below five, eligible Pakistani channels remain in International.","First-time eligible identities are inserted directly into their permanent country/category group; alternate streams for represented identities are inserted into the main Backup group. Review remains quarantine.","Only authentic local /logos/ assets are assigned to new candidates; no remote, invented, or placeholder artwork is used.","Only newly added rows are probed. Inconclusive candidates are quarantined in Review; definitively dead new primary candidates may be removed, while protected Backup streams are retained in Review.",f"- New primary channels added directly to permanent groups: {len(new_rows)}",f"- Alternate streams added to the main Backup group: {len(backup_rows)}",f"- Category migrations: {len(migrated)}", "- Obsolete New Backups rows merged into Backup; New Channels rows are migrated into permanent groups.","","## New primary channels",""]
+ report += [f"- **{n}** — {g} — {c} — {u}" for n,g,c,u in new_rows]; report += ["","## Adult candidates (new discovery excludes Adult)",""]+[f"- **{n}** — {c} — {u}" for n,_,c,u in adult_rows]; report += ["","## Backup alternates",""]+[f"- **{n}** — {c} — {u}" for n,c,u in backup_rows]; report += ["","## Existing playlist preservation","", "- No existing stream URL or non-group metadata was removed; only required group-title migrations and A-Z ordering were applied.", "", "## Rejections", ""]+[f"- {k}: {v}" for k,v in sorted(rejected.items())]; REPORT.write_text("\n".join(report)+"\n",encoding="utf-8")
  print(f"International discovery complete: new_primary={len(new_rows)} adult={len(adult_rows)} backup_alternates={len(backup_rows)} qualifying_country_groups={len(country_groups)}")
 if __name__=="__main__":raise SystemExit(main())
