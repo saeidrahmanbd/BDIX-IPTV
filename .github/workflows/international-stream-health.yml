@@ -130,6 +130,14 @@ jobs:
           for path in \
             ".github/workflows/international-stream-health.yml" \
             "scripts/discovery_schedule_guard.py" \
+            "config/iptv-group-order.json" \
+            "config/international-group-order.json" \
+            "scripts/iptv_group_order.py" \
+            "scripts/international_group_order.py" \
+            "tests/test_main_playlist_group_order.py" \
+            "tests/test_iptv_group_order.py" \
+            "tests/test_international_group_order.py" \
+            "xtream-main/worker.js" \
             "scripts/international_stream_health.py" \
             "scripts/validate_international_health_output.py" \
             "tests/test_international_stream_health.py"; do
