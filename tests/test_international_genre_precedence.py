@@ -14,6 +14,15 @@ def classify(name, country, group="International"):
     return organizer.classify(attrs, name, group, country)
 
 
+def test_iso_country_code_group_title_is_canonicalized():
+    attrs = {
+        "tvg-country": "DO",
+        "tvg-id": "MaimonTVCanal3.do@SD",
+        "tvg-content": "Music",
+    }
+    assert organizer.classify(attrs, "Maimon TV Canal 3", "DO", "DO")[0] == "Dominican Republic"
+
+
 def test_foreign_sports_is_quarantined_to_review():
     assert classify("ESPN", "US")[0] == "Review"
 

@@ -248,6 +248,11 @@ def classify(a, name, group, country, promote_backup=False):
     """Apply regional policy; keep discovery queues manual and optionally reclassify true orphan backups."""
     group = str(group or "").strip()
     group_key = group.casefold()
+    # Normalize accidental ISO-3166 alpha-2 group titles (for example "DO")
+    # to their canonical country names before preserving/reorganizing rows.
+    if group_key.upper() in discovery.ISO_CODES:
+        group = discovery.country_group(group_key.upper()) or group
+        group_key = group.casefold()
     key = channel_key(name)
     joined = f"{name} {a.get('tvg-id', '')} {a.get('channel-id', '')}"
 
