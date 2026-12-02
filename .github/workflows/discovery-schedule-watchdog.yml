@@ -1,10 +1,9 @@
 name: Discovery Schedule Watchdog
 # GitHub schedule events are best-effort and may be delayed or dropped.
-# Independent checkpoints plus workflow-completion callbacks recover missed
-# production jobs throughout the Bangladesh morning. A push to this file also
-# provides an immediate recovery trigger when GitHub drops every scheduled
-# event for a date. The guard checks each
-# workflow's actual writer/probe job, not wrapper conclusions.
+# Independent checkpoints and owner-triggered workflow_dispatch recover missed
+# production jobs throughout the Bangladesh morning. Avoid workflow_run fan-out:
+# every upstream completion creates a callback even when no recovery is due.
+# The guard checks each workflow's actual writer/probe job, not wrapper conclusions.
 on:
   push:
     branches: [main]
@@ -13,20 +12,6 @@ on:
       - 'scripts/discovery_schedule_guard.py'
       # EPG config-test fixes can unblock the daily publication gate.
       - 'tests/test_epg_config.py'
-  # A completed production writer is a second recovery signal. The watchdog
-  # rechecks all due jobs and dispatches only missing/failed work for today's
-  # Bangladesh date; per-workflow guards and writer locks prevent duplicates.
-  workflow_run:
-    workflows:
-      - IPTV Playlist Update
-      - IPTV New Channel Discovery
-      - International Channel Discovery
-      - Playlist Logo Repair and Localization
-      - International Stream Health
-      - Refresh IPTV EPG
-      - Daily Xtream Health Check
-    types: [completed]
-    branches: [main]
   # On-demand recovery check. Every schedule checkpoint below shares GitHub's
   # scheduled-event delay/drop failure mode, so the owner (or an external
   # scheduler) needs a way to run the same idempotent check without a code push.
@@ -56,15 +41,11 @@ jobs:
     # full watchdog sweep. Only scheduled production completions are recovery
     # signals; owner pushes and the watchdog's own dispatches remain covered by
     # their respective push/schedule/manual entry points.
-    if: >-
-      (github.event_name != 'push' || github.actor != 'github-actions[bot]') &&
-      (github.event_name != 'workflow_run' || github.event.workflow_run.event == 'schedule')
-    # Every completed production writer is a recovery signal, including success:
-    # a successful writer may still leave another due workflow unpublished.
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     # The guard is idempotent and dispatches only genuinely missing required jobs.
-    # Keep one active check and only the newest pending callback/checkpoint.
+    # Keep one active check and only the newest pending scheduled/manual checkpoint.
     concurrency:
-      # Keep scheduled recovery independent from noisy push/workflow_run callbacks.
+      # Keep scheduled recovery independent from owner/manual push triggers.
       # Each class retains one active check and one newest pending check.
       group: discovery-schedule-watchdog-${{ github.event_name == 'schedule' && 'scheduled' || github.event_name == 'workflow_dispatch' && 'manual' || 'callbacks' }}
       cancel-in-progress: false
