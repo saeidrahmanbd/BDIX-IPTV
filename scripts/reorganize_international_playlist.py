@@ -545,7 +545,13 @@ def main():
             continue
         if match:
             # Matching alternates stay in Backup only when they still satisfy
-            # the current country/content policy. Ineligible alternates go to Review.
+            # the current country/content policy and have authentic local artwork.
+            if original_group in {"new backup", "new backups"} and not row.get("keep_logo"):
+                row["group"] = "Review"
+                row["was_backup"] = False
+                primary.append(row)
+                ineligible_backup_rows_reviewed += 1
+                continue
             policy_attrs = dict(row["a"])
             inferred_kind = row.get("kind") or infer_kind(row["name"], row["original_group"], row["a"])
             if row["country"] not in {"BD", "IN", "PK"} and inferred_kind in {"movie", "music"}:
