@@ -256,6 +256,77 @@ def epg_publication_matches_inputs(root: str | Path = ".", target_date: date | N
         return False
     return True
 
+def _report_bangladesh_date(text: str) -> date | None:
+    match = re.search(r"Generated: \*\*(.+?)\*\*", text)
+    if not match:
+        return None
+    value = match.group(1).strip().replace(" UTC", "+00:00")
+    if value.endswith("Z"):
+        value = value[:-1] + "+00:00"
+    try:
+        parsed = datetime.fromisoformat(value)
+    except ValueError:
+        return None
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=timezone.utc)
+    return parsed.astimezone(BD_TZ).date()
+
+
+def international_health_publication_matches_inputs(
+    root: str | Path = ".", target_date: date | None = None
+) -> bool:
+    """Require the health report to describe today's exact International playlist."""
+    root = Path(root)
+    report_path = root / "reports" / "international-stream-health.md"
+    playlist_path = root / "International-Playlist.m3u"
+    try:
+        report = report_path.read_text(encoding="utf-8")
+        if not playlist_path.is_file():
+            return False
+        generated_date = _report_bangladesh_date(report)
+        checked = re.search(r"Bangladesh check date: \*\*(\d{4}-\d{2}-\d{2})\*\*", report)
+        fingerprint = re.search(
+            r"International-Playlist\.m3u SHA-256: \*\*([0-9a-f]{64})\*\*",
+            report, re.I,
+        )
+        if not generated_date or not checked or not fingerprint:
+            return False
+        if target_date is not None and (
+            generated_date != target_date or checked.group(1) != target_date.isoformat()
+        ):
+            return False
+        actual = hashlib.sha256(playlist_path.read_bytes()).hexdigest()
+        return actual.casefold() == fingerprint.group(1).casefold()
+    except (OSError, UnicodeError, ValueError):
+        return False
+
+
+def maintenance_publication_matches_inputs(
+    root: str | Path = ".", target_date: date | None = None
+) -> bool:
+    """Require the maintenance report to describe today's exact IPTV playlist."""
+    root = Path(root)
+    report_path = root / "reports" / "maintenance-report.md"
+    playlist_path = root / "IPTV-Playlist.m3u"
+    try:
+        report = report_path.read_text(encoding="utf-8")
+        if not playlist_path.is_file():
+            return False
+        generated_date = _report_bangladesh_date(report)
+        fingerprint = re.search(
+            r"Source playlist SHA-256: \*\*([0-9a-f]{64})\*\*",
+            report, re.I,
+        )
+        if not generated_date or not fingerprint:
+            return False
+        if target_date is not None and generated_date != target_date:
+            return False
+        actual = hashlib.sha256(playlist_path.read_bytes()).hexdigest()
+        return actual.casefold() == fingerprint.group(1).casefold()
+    except (OSError, UnicodeError, ValueError):
+        return False
+
+
 def watchdog_run_blocks_retry(
     run: dict[str, Any],
     client=None,
@@ -271,6 +342,22 @@ def watchdog_run_blocks_retry(
     otherwise an on-time scheduled refresh would be ignored and the watchdog
     would dispatch a redundant second publication.
     """
+    status = str(run.get("status") or "").casefold()
+    created_at = run.get("created_at")
+    if status == "completed" and workflow_file == "international-stream-health.yml":
+        if not created_at or not international_health_publication_matches_inputs(".", bangladesh_date(created_at)):
+            print(
+                f"International health run {run.get('id')} does not satisfy today's obligation: "
+                "health report is stale or its playlist fingerprint does not match."
+            )
+            return False
+    if status == "completed" and workflow_file == "iptv-maintenance.yml":
+        if not created_at or not maintenance_publication_matches_inputs(".", bangladesh_date(created_at)):
+            print(
+                f"Maintenance run {run.get('id')} does not satisfy today's obligation: "
+                "maintenance report is stale or its playlist fingerprint does not match."
+            )
+            return False
     if workflow_file == "epg-refresh.yml":
         status = str(run.get("status") or "").casefold()
         if status == "completed":
@@ -291,15 +378,14 @@ def watchdog_run_blocks_retry(
 
 def first_run_id(runs: list[dict[str, Any]], client=None, workflow_file: str = "new-channel-discovery.yml") -> int | None:
     """Return the earliest active or genuinely successful discovery run."""
-    owner_check = watchdog_run_blocks_retry if workflow_file == "epg-refresh.yml" else run_blocks_retry
-    # For EPG, the newest publication is the best candidate to own today's
-    # obligation: older same-day publications commonly become stale after later
-    # playlist writers. Check newest-first so a current publication short-circuits
-    # historical stale runs instead of flooding logs and job-history API calls.
+    owner_check = watchdog_run_blocks_retry
+    # For fingerprinted publications, the newest run is the best candidate to
+    # own today's obligation: older same-day reports can become stale after later
+    # playlist writers. Check newest-first to avoid an old success masking stale output.
     ordered = sorted(
         runs,
         key=lambda run: (parse_github_timestamp(run["created_at"]), int(run["id"])),
-        reverse=workflow_file == "epg-refresh.yml",
+        reverse=workflow_file in {"epg-refresh.yml", "international-stream-health.yml", "iptv-maintenance.yml"},
     )
     # Stop at the first real owner. Completed no-op runs are skipped, but
     # successful writer runs and active runs short-circuit further job lookups.
