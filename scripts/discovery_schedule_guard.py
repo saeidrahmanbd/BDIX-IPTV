@@ -144,6 +144,12 @@ def runs_for_date(runs: list[dict[str, Any]], target_date: date) -> list[dict[st
     ]
 
 
+def is_production_run(run: dict[str, Any]) -> bool:
+    """Ignore pull-request validation runs when deciding production daily ownership."""
+    event = str(run.get("event") or "").casefold()
+    return event not in {"pull_request", "pull_request_target", "merge_group"}
+
+
 def successful_required_job(jobs: list[dict[str, Any]], workflow_file: str) -> bool:
     """Require success of the workflow's real writer/probe step, not a guard-only no-op."""
     required_job = REQUIRED_JOB_BY_WORKFLOW.get(workflow_file, "discover")
@@ -179,6 +185,8 @@ def run_blocks_retry(run: dict[str, Any], client=None, workflow_file: str = "new
     recovery attempts; inspect the job-level conclusion before treating a
     completed workflow run as the daily owner.
     """
+    if not is_production_run(run):
+        return False
     status = str(run.get("status") or "").casefold()
     conclusion = str(run.get("conclusion") or "").casefold()
     # Queued/pending runs have not acquired the writer lock or started work.
@@ -315,7 +323,8 @@ def should_current_run_execute(
     manual = str(event or "").casefold() == "workflow_dispatch"
     active_others = [
         run for run in others
-        if str(run.get("status") or "").casefold() in {"in_progress", "waiting"}
+        if is_production_run(run)
+        and str(run.get("status") or "").casefold() in {"in_progress", "waiting"}
     ]
     if manual:
         # Logo localization has its own shared main-branch writer concurrency
@@ -729,7 +738,7 @@ def active_blocking_writer(client, workflow_file: str, target_date: date) -> str
     """Return the first writer workflow with a queued/running run today, if this workflow defers to writers."""
     for writer in DEFER_WHILE_WRITERS_ACTIVE.get(workflow_file, ()):
         for run in runs_for_date(client.workflow_runs(writer, target_date), target_date):
-            if str(run.get("status") or "").casefold() != "completed":
+            if is_production_run(run) and str(run.get("status") or "").casefold() != "completed":
                 return writer
     return None
 
