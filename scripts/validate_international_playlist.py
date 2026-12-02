@@ -191,7 +191,7 @@ def main(argv=None):
         return next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
 
     def baseline_signature(block):
-        return tuple(re.sub(r'\\s+group-title="[^"]*"', "", line) for line in block)
+        return tuple(re.sub(r'\s+group-title="[^"]*"', "", line) for line in block)
 
     baseline_pairs = Counter()
     if args.baseline:
