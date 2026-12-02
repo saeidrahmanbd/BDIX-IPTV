@@ -144,6 +144,12 @@ def runs_for_date(runs: list[dict[str, Any]], target_date: date) -> list[dict[st
     ]
 
 
+def is_production_run(run: dict[str, Any]) -> bool:
+    """Ignore pull-request validation runs when deciding production daily ownership."""
+    event = str(run.get("event") or "").casefold()
+    return event not in {"pull_request", "pull_request_target", "merge_group"}
+
+
 def successful_required_job(jobs: list[dict[str, Any]], workflow_file: str) -> bool:
     """Require success of the workflow's real writer/probe step, not a guard-only no-op."""
     required_job = REQUIRED_JOB_BY_WORKFLOW.get(workflow_file, "discover")
@@ -179,6 +185,8 @@ def run_blocks_retry(run: dict[str, Any], client=None, workflow_file: str = "new
     recovery attempts; inspect the job-level conclusion before treating a
     completed workflow run as the daily owner.
     """
+    if not is_production_run(run):
+        return False
     status = str(run.get("status") or "").casefold()
     conclusion = str(run.get("conclusion") or "").casefold()
     # Queued/pending runs have not acquired the writer lock or started work.
@@ -311,7 +319,7 @@ def should_current_run_execute(
     if current is None:
         return False
 
-    others = [run for run in todays if int(run.get("id") or -1) != current_id]
+    others = [run for run in todays if int(run.get("id") or -1) != current_id and is_production_run(run)]
     manual = str(event or "").casefold() == "workflow_dispatch"
     active_others = [
         run for run in others
