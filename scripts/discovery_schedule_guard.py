@@ -150,6 +150,17 @@ def is_production_run(run: dict[str, Any]) -> bool:
     return event not in {"pull_request", "pull_request_target", "merge_group"}
 
 
+def is_active_production_run(run: dict[str, Any]) -> bool:
+    """Treat queued production dispatches/schedules as owners, not PR/callback noise."""
+    if not is_production_run(run):
+        return False
+    status = str(run.get("status") or "").casefold()
+    if is_active_production_run(run):
+        return True
+    event = str(run.get("event") or "").casefold()
+    return status in {"queued", "pending"} and event in {"schedule", "workflow_dispatch", "push"}
+
+
 def successful_required_job(jobs: list[dict[str, Any]], workflow_file: str) -> bool:
     """Require success of the workflow's real writer/probe step, not a guard-only no-op."""
     required_job = REQUIRED_JOB_BY_WORKFLOW.get(workflow_file, "discover")
@@ -321,11 +332,7 @@ def should_current_run_execute(
 
     others = [run for run in todays if int(run.get("id") or -1) != current_id]
     manual = str(event or "").casefold() == "workflow_dispatch"
-    active_others = [
-        run for run in others
-        if is_production_run(run)
-        and str(run.get("status") or "").casefold() in {"in_progress", "waiting"}
-    ]
+    active_others = [run for run in others if is_active_production_run(run)]
     if manual:
         # Logo localization has its own shared main-branch writer concurrency
         # queue. A stale/guard-only workflow_run can remain pending indefinitely;
@@ -738,7 +745,7 @@ def active_blocking_writer(client, workflow_file: str, target_date: date) -> str
     """Return the first writer workflow with a queued/running run today, if this workflow defers to writers."""
     for writer in DEFER_WHILE_WRITERS_ACTIVE.get(workflow_file, ()):
         for run in runs_for_date(client.workflow_runs(writer, target_date), target_date):
-            if is_production_run(run) and str(run.get("status") or "").casefold() != "completed":
+            if is_active_production_run(run):
                 return writer
     return None
 
