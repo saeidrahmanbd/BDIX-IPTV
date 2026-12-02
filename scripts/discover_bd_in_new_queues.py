@@ -855,7 +855,7 @@ def main() -> int:
         "- New candidates use only authentic matching local /logos/ assets; otherwise the logo field is left blank.",
         "- Permanent denylist: E-Vidya 4–12, Friends TV, HSTV, and 31 additional channel IDs/names listed in the canonical permanent denylist.",
         f"- Country-group threshold: **{COUNTRY_THRESHOLD}** legitimate primary identities",
-        "- Only discovery queue rows were purged, reclassified or logo-normalized; unrelated primary playlist entries were preserved.",
+        "- Only new candidates are appended to the two discovery queues; every existing playlist entry remains unchanged.",
         f"- New channels: **{len(new_channels)}**",
         f"- New backups: **{len(new_backups)}**",
         f"- Rejected/held candidates: **{rejected}**",
