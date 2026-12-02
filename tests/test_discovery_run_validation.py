@@ -373,9 +373,9 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist.write_text("#EXTM3U\n" + existing + fresh, encoding="utf-8")
             baseline.write_text("#EXTM3U\n" + existing, encoding="utf-8")
             report.write_text("# Report\n", encoding="utf-8")
-            with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")) as probe:
-                with patch.object(
-                    validation,
+            with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")):
+                with patch.object(validation, "ensure_local_logo", side_effect=lambda entry: (entry["extinf"], False, True)):
+                    validation.probe_mode(str(playlist), str(report), str(baseline), "international")
                     "ensure_local_logo",
                     side_effect=lambda entry: (entry["extinf"], False, True),
                 ) as logo_repair:
