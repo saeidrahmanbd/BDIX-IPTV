@@ -5,47 +5,37 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-12-01 — `IPTV-Playlist.m3u`
+### 2026-12-02 — `IPTV-Playlist.m3u`
 
-- New channel identities: **7**
-- Channel identities removed: **182**
-- Stream URLs added / removed: **22 / 307**
+- New channel identities: **1**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **1 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **32**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- Star News
-- Malabar Channel
-- NAN TV (720p)
-- BS Film (576p)
-- Nattuvartha (1080p)
-- Pashto 1 (1080p)
-- Boishakhi TV
-
-Removed channel identities (up to 10):
-- Deshi TV Bangla
-- Rana Cable TV
-- Colors Cineplex Bollywood
-- Colors Cineplex Superhits
-- Sony Wah
-- Star Utsav Movies
-- NDTV Good Times
-- Sony Pal
-- Star Utsav
-- 1HD Music Television
+- Green TV (1080p)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-02 — `International-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- Channel identities removed: **6**
+- Stream URLs added / removed: **0 / 9**
 - Backup URL updates: **0**
-- Logo reference changes: **2**
+- Logo reference changes: **3612**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Removed channel identities (up to 10):
+- Malappuram Cable Vision
+- LRT Klasika
+- LRT Opus
+- Al Sunnah TV
+- Quran
+- Sunnah TV
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
