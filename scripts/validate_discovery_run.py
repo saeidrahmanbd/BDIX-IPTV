@@ -98,6 +98,48 @@ def stable_group_order(lines):
     blocks.sort(key=lambda block: rank.get(attrs(block[0]).get("group-title", "").strip().casefold(), len(rank)))
     return prefix + [line for block in blocks for line in block]
 
+def reconcile_international_registry(lines):
+    """Remove obsolete Master queues and restore the independent International registry."""
+    registry_index = next(
+        (i for i, line in enumerate(lines)
+         if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")),
+        None,
+    )
+    current = []
+    if registry_index is not None:
+        try:
+            current = json.loads(lines[registry_index].split(":", 1)[1])
+        except (IndexError, json.JSONDecodeError):
+            current = []
+    forbidden = international_group_order.FORBIDDEN_GROUPS
+    baseline = international_group_order.load_order()
+    extras = {
+        str(group).strip() for group in current
+        if str(group).strip()
+        and str(group).strip() not in baseline
+        and str(group).strip().casefold() not in forbidden
+    }
+    present = set()
+    for line in lines:
+        if line.startswith("#EXTINF:"):
+            match = re.search(r'\\bgroup-title="([^"]*)"', line)
+            if match and match.group(1).strip():
+                group = match.group(1).strip()
+                if group.casefold() not in forbidden:
+                    present.add(group)
+    extras.update(present - set(baseline))
+    registry = baseline + sorted(extras, key=str.casefold)
+    registry_line = "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry, ensure_ascii=False)
+    if registry_index is None:
+        insert_at = next(
+            (i + 1 for i, line in enumerate(lines) if line.startswith("#EXTM3U")),
+            0,
+        )
+        lines.insert(insert_at, registry_line)
+    else:
+        lines[registry_index] = registry_line
+    return stable_group_order(lines)
+
 
 def classify_response(status, headers, body, url):
     if status in (404, 410):
@@ -454,6 +496,8 @@ def probe_mode(playlist, report, baseline, mode):
         e = by_start[start]
         remove_indices.update(range(e["start"], e["end"] + 1))
     new_lines = [update_lines.get(i, line) for i, line in enumerate(lines) if i not in remove_indices]
+    if mode == "international":
+        new_lines = reconcile_international_registry(new_lines)
     p.write_text("\n".join(new_lines).rstrip() + "\n", encoding="utf-8")
     report_body = [
         f"- Run timestamp: {now()}",
