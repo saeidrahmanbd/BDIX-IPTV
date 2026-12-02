@@ -1712,9 +1712,8 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertRegex(source, r"(?m)^  workflow_run:")
         self.assertNotIn("- 'reports/iptv-channel-discovery.md'", source)
         self.assertNotIn("- 'reports/international-channel-discovery.md'", source)
-        self.assertNotIn("github.event.workflow_run.event == 'schedule'", source)
-        self.assertIn("Every completed production writer is a recovery signal", source)
-        self.assertIn("github.event_name != 'push' || github.actor != 'github-actions[bot]'", source)
+        self.assertIn("github.event.workflow_run.event == 'schedule'", source)
+        self.assertIn("github.actor != 'github-actions[bot]'", source)
         self.assertNotIn("- Discovery Schedule Watchdog", source)
         self.assertIn("github.actor != 'github-actions[bot]'", source)
         # Least privilege: dispatching needs actions: write; nothing writes content.
