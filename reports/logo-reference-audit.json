@@ -4,7 +4,7 @@
   "logo_image_files": 5519,
   "all_explicitly_referenced_logo_files": 2813,
   "runtime_referenced_logo_files": 2811,
-  "playlist_referenced_logo_files": 2754,
+  "playlist_referenced_logo_files": 2751,
   "apparently_unreferenced_by_any_text_file": 2706,
   "apparently_unreferenced_by_runtime_sources": 2708,
   "missing_explicit_logo_targets": [
@@ -11374,7 +11374,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/al-sunnah-tv-d39578df44305df801dd.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/al-wafa-tarim-tv-1751aa129e150565dedc.png": [
@@ -17308,12 +17307,10 @@
       "reports/logo-source-registry.json"
     ],
     "logos/lrt-klasika-b5a707eccf.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/lrt-opus-c4dc549e92.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -17512,7 +17509,6 @@
     ],
     "logos/malappuram-cable-vision-bb4b6da37bd6a3ad422c.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -24580,7 +24576,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/al-sunnah-tv-d39578df44305df801dd.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/al-wafa-tarim-tv-1751aa129e150565dedc.png": [
@@ -30547,12 +30542,10 @@
       "reports/logo-source-registry.json"
     ],
     "logos/lrt-klasika-b5a707eccf.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/lrt-opus-c4dc549e92.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -30751,7 +30744,6 @@
     ],
     "logos/malappuram-cable-vision-bb4b6da37bd6a3ad422c.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
