@@ -90,7 +90,7 @@ def international_group_layout_issues(entries):
     def natural_name(value):
         return tuple(
             int(part) if part.isdigit() else part.casefold()
-            for part in re.split(r"(\\d+)", value or "")
+            for part in re.split(r"(\d+)", value or "")
         )
 
     for entry in entries:
