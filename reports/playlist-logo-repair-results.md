@@ -1,25 +1,74 @@
-# IPTV Playlist Logo Repair Results — Current Status
+# IPTV Playlist Logo Repair Results
 
-Generated: **2026-12-02T06:11:12+00:00**
-Source playlist SHA-256: **d5b31ef4867f0bbfa6ca5e2f7b49f9a8f854cbc8fce7d48ff9d5e2bcbfb7a431**
+Run time: **2026-12-02 06:23 UTC**  
+Repository-first local logo search completed before external lookup.  
+IPTV-org data: loaded  
+Historical mapping index: loaded 336 historical name mappings
 
-This is the current logo status. The 2026-10-17 repair history is preserved separately in `reports/playlist-logo-repair-history-2026-10-17.md`.
+## Results by playlist
 
-## Current results
+| Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| IPTV-Playlist.m3u | 1635 | 0 | 7 | 2 | 0 | 0 | 0 | 0 | 9 |
+| International-Playlist.m3u | 4004 | 0 | 9 | 24 | 353 | 373 | 0 | 0 | 33 |
 
-| Metric | Current |
-|---|---:|
-| Playlist entries | **1635** |
-| Officially verified | **0** |
-| Third-party verified | **95** |
-| Generated fallback | **2** |
-| Needs review | **1538** |
-| Missing logo references | **9** |
-| External/non-repository logo references | **0** |
+## Repair log
 
-## Policy
+| Playlist | Line | Channel | Previous logo | Replacement | Source | Attribution | Result |
+|---|---:|---|---|---|---|---|---|
+| IPTV-Playlist.m3u | 811 | Vision Punjab | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 925 | Cinevault Murder and Mayhem | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 987 | Genie K-Movie | (missing) | (none) | Samsung TV Plus US artwork for the exact US200001137 channel identity |  | Download/validation failed: <urlopen error [Errno -2] Name or service not known> |
+| IPTV-Playlist.m3u | 987 | Genie K-Movie | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 1437 | RiC today | (missing) | (none) | Official RiC.today channel logo image hosted on Your Family Entertainment AG's own website |  | Download/validation failed: HTTP Error 404: Not Found |
+| IPTV-Playlist.m3u | 1437 | RiC today | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 1481 | Al-Ataba Al-Alawiya Quran TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 1833 | MVMT Culture | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 1881 | RS Sports 2 | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 3057 | Sananda TV News | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 3245 | Salam Bangla | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 744 | Bangla Jago TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 776 | Salam Bangla | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 1278 | Vision Punjab | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 1614 | Asia Flix TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 1620 | Bigscreen TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 1736 | Sine Plus | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 1798 | Al-Ataba Al-Alawiya Quran TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 2640 | Cinevault Murder and Mayhem | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 2674 | Genie K-Movie | (missing) | (none) | Samsung TV Plus US artwork for the exact US200001137 channel identity |  | Download/validation failed: <urlopen error [Errno -2] Name or service not known> |
+| International-Playlist.m3u | 2674 | Genie K-Movie | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 2978 | Abdulmajeed Abdullah | (missing) | (none) | IPTV-org exact ID: AbdulmajeedAbdullah.sa |  | Download/validation failed: HTTP Error 403: Forbidden |
+| International-Playlist.m3u | 2978 | Abdulmajeed Abdullah | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 3442 | Cinema | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 3520 | DanceTV EDM Mainstage | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 3522 | DanceTV Minimal Tech | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 3708 | EN / FX2 | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 3934 | Four in a Bed | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 3974 | Genie K-Drama | (missing) | (none) | Samsung TV Plus US artwork for the exact US2000012KX channel identity |  | Download/validation failed: <urlopen error [Errno -2] Name or service not known> |
+| International-Playlist.m3u | 3974 | Genie K-Drama | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 4010 | Gopal Bhar TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 4118 | Id Investigation Discovery | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 4470 | MVMT Culture | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 4530 | NewFlix | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 4538 | Nick Jr East | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 4652 | Persiana Latino | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 4860 | RiC today | (missing) | (none) | Official RiC.today channel logo image hosted on Your Family Entertainment AG's own website |  | Download/validation failed: HTTP Error 404: Not Found |
+| International-Playlist.m3u | 4860 | RiC today | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 4872 | RS Sports 2 | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 4958 | Sky Sport LaLiga | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 4962 | Sky Sports GT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 5036 | SportOutdoor tv | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 5138 | Tennis TV Classics | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 5208 | Trace Gospel Nigeria and East Africa | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 5210 | Trace Gospel Southern Africa | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 5254 | Travel Channel East | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 5284 | TV 21 International | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 5492 | Первый Музыкальный RU BY | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 
-- Exact clean local assets are preferred over external references.
-- Generated fallback artwork is explicitly non-official and remains distinguishable from broadcaster branding.
-- Logo integrity and logo authenticity are separate checks: a readable image is not automatically an authentic broadcaster logo.
-- Playlist stream URLs are never deleted or reclassified by logo repair.
+## Quality rule
+
+- Exact, clean local assets are searched first; then curated, source-attributed external logo URLs are downloaded and validated.
+- If no exact authentic asset is available, leave the logo unresolved for manual verification; never generate substitute artwork.
+- Contaminated, mismatched, placeholder, generic, and generated-fallback assets are never assigned to tvg-logo.
+- Nvision-branded filenames are prohibited in all maintained playlists.
+- Original playlist entries, channel metadata, categories, and stream URLs are preserved.
