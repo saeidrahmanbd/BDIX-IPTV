@@ -348,7 +348,7 @@ def refresh_iptv_backfill_report_fingerprint(final_playlist_sha256, report_path=
         return False
     text = report_path.read_text(encoding="utf-8")
     updated, count = re.subn(
-        r"(?im)^After playlist SHA-256: \\*\\*[0-9a-f]{64}\\*\\*$",
+        r"(?im)^After playlist SHA-256: \*\*[0-9a-f]{64}\*\*$",
         f"After playlist SHA-256: **{final_playlist_sha256}**",
         text,
         count=1,
@@ -357,7 +357,7 @@ def refresh_iptv_backfill_report_fingerprint(final_playlist_sha256, report_path=
         raise SystemExit("IPTV metadata backfill report is missing its final playlist fingerprint.")
     note = "- Final playlist fingerprint refreshed after cross-playlist metadata reconciliation; the IPTV-specific metrics above remain attributable to the exact-ID backfill step."
     if note not in updated:
-        updated = updated.rstrip() + "\\n\\n" + note + "\\n"
+        updated = updated.rstrip() + "\n\n" + note + "\n"
     report_path.write_text(updated, encoding="utf-8")
     return True
 
