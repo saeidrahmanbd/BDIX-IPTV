@@ -485,6 +485,12 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertIsNotNone(match)
         self.assertEqual(guard.REQUIRED_STEP_BY_WORKFLOW["new-channel-discovery.yml"], match.group(1))
 
+    def test_international_health_writer_cannot_bypass_daily_guard_on_push(self):
+        workflow = (ROOT / ".github" / "workflows" / "international-stream-health.yml").read_text(encoding="utf-8")
+        check_section = workflow.split("  check:", 1)[1].split("    steps:", 1)[0]
+        self.assertIn("if: needs.daily_guard.outputs.should_run == 'true'", check_section)
+        self.assertNotIn("|| github.event_name == 'push'", check_section)
+
     def test_watchdog_dispatch_budget_does_not_reset_for_a_new_main_revision(self):
         runs = [
             {"event": "workflow_dispatch", "display_title": "Watchdog recovery", "head_sha": "old-revision"},
