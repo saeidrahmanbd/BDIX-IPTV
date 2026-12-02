@@ -70,15 +70,8 @@ def baseline_entries_preserved(before_entries, current_entries, allow_internatio
     """Preserve pre-run rows; optionally allow threshold-driven International country moves."""
     expected = [entry.get("block", (entry["extinf"], entry["url"])) for entry in before_entries]
     current_blocks = [entry.get("block", (entry["extinf"], entry["url"])) for entry in current_entries]
-    remaining = list(current_blocks)
-    exact = True
-    for original in expected:
-        try:
-            remaining.remove(original)
-        except ValueError:
-            exact = False
-            break
-    if exact:
+    current = iter(current_blocks)
+    if all(any(candidate == original for candidate in current) for original in expected):
         return True
     if not allow_international_promotions:
         return False
@@ -324,7 +317,7 @@ def consolidate_international_country_groups(playlist_path):
         old_registry = json.loads(old_registry_line.split(":", 1)[1]) if old_registry_line else []
     except (IndexError, json.JSONDecodeError):
         old_registry = []
-    baseline_order = group_order_policy.load_order()
+    baseline_order = international_group_order.load_order()
     old_extras = [group for group in old_registry if group not in baseline_order]
     new_extras = sorted(present_groups - set(old_registry) - set(baseline_order), key=str.casefold)
     registry = baseline_order + old_extras + new_extras
@@ -865,6 +858,10 @@ def final_mode(playlist, report, baseline, mode):
         errors.append(f"{len(new_malformed)} newly introduced malformed EXTINF/URL pairs")
     if duplicate_count:
         errors.append(f"{duplicate_count} duplicate stream URLs remain")
+    groups = []
+    for entry in entries:
+        if entry["group"] and entry["group"] not in groups:
+            groups.append(entry["group"])
     registry_line = next((line for line in lines if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")), "")
     try:
         category_registry = json.loads(registry_line.split(":", 1)[1]) if registry_line else []
