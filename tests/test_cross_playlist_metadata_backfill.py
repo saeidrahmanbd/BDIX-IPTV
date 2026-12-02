@@ -12,9 +12,9 @@ class CrossPlaylistMetadataBackfillTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             report = Path(directory) / "iptv-metadata-backfill.md"
             report.write_text(
-                "# IPTV Playlist Metadata Backfill\\n"
-                "Before playlist SHA-256: **" + "0" * 64 + "**\\n"
-                "After playlist SHA-256: **" + "1" * 64 + "**\\n",
+                "# IPTV Playlist Metadata Backfill\n"
+                "Before playlist SHA-256: **" + "0" * 64 + "**\n"
+                "After playlist SHA-256: **" + "1" * 64 + "**\n",
                 encoding="utf-8",
             )
             final_hash = "a" * 64
