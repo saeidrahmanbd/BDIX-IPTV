@@ -434,13 +434,13 @@ def probe_mode(playlist, report, baseline, mode):
             )
 
     if mode == "international":
-        counts["verified primary channels retained in New Channels"] += sum(
+        counts["verified primary channels retained in permanent groups"] += sum(
             1 for e in probe_targets
-            if e["start"] in verified_starts and e["group"].casefold() == "new channels"
+            if e["start"] in verified_starts and e["group"].casefold() not in {"backup", "backups", "review", "adult"}
         )
-        counts["verified alternate streams retained in New Backups"] += sum(
+        counts["verified alternate streams retained in Backup"] += sum(
             1 for e in probe_targets
-            if e["start"] in verified_starts and e["group"].casefold() in {"new backup", "new backups"}
+            if e["start"] in verified_starts and e["group"].casefold() in {"backup", "backups"}
         )
         counts["verified Adult primary streams retained in Adult"] += sum(
             1 for e in probe_targets
@@ -462,10 +462,10 @@ def probe_mode(playlist, report, baseline, mode):
         f"- Mode: {mode}",
         f"- New entries and discovery queues probed: {len(probe_targets)}",
         f"- Verified live media responses: {counts['verified streams']}",
-        f"- Verified new primary channels retained in New Channels: {counts['verified primary channels retained in New Channels']}",
-        f"- Verified alternate streams retained in New Backups: {counts['verified alternate streams retained in New Backups']}",
+        f"- Verified new primary channels retained in permanent groups: {counts['verified primary channels retained in permanent groups']}",
+        f"- Verified alternate streams retained in Backup: {counts['verified alternate streams retained in Backup']}",
         f"- Inconclusive candidates retained for manual review: {counts['inconclusive streams retained for manual review']}",
-        f"- Unverified backup streams moved to Review: {counts['unverified backup streams moved to Review']}",
+        f"- Inconclusive new entries quarantined in Review: {counts['inconclusive streams quarantined in Review']}",
         f"- Definitively dead new candidates removed: {counts['definitively dead new candidates removed']}",
         f"- Duplicate newly discovered stream entries removed: {counts['duplicate discovery entries removed']}",
         "- Existing country groups changed by discovery: 0",
