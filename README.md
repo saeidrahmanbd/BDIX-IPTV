@@ -214,7 +214,7 @@ The two playlists have independent category registries and ordering rules.
 
 **Master Playlist — `IPTV-Playlist.m3u`** is organized in this permanent order:
 
-`Bangladesh → Indian Bangla → Indian Movies → Indian Music → Indian Entertainment → Pakistani → International → Documentary & Wildlife → Kids → Religious → Sports → Backup → Review → New Channels → New Backups`
+`Bangladesh → Indian Bangla → Indian Movies → Indian Music → Indian Entertainment → Pakistani → Sports → International → Documentaries → Kids → Religious → Backup → New Channels → New Backups → Review`
 
 **International Playlist — `International-Playlist.m3u`** has its own country-and-category order. It includes the complete Master Playlist channel set, additional country groups, a separate Review and Backup area, and an Adult category that is exclusive to this playlist. Never assume that one playlist inherits the other's group order.
 
