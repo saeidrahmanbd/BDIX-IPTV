@@ -135,7 +135,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             + entry("Channel 5 (Singapore)", "Singapore", "http://sg.example/ch5.m3u8", 'tvg-country="SG" ')
             + entry("Islam TV", "Religious", "http://faith.example/islam.m3u8")
             + entry("BBC Earth", "Documentary & Wildlife", "http://doc.example/bbc-earth.m3u8")
-            + entry("Zee Cinema APAC", "Not Playing", "http://hold.example/zee-cinema.m3u8")
+            + entry("Zee Cinema APAC", "Review", "http://hold.example/zee-cinema.m3u8")
         )
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "International-Playlist.m3u").write_text(header + rows, encoding="utf-8")
@@ -148,7 +148,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             self.assertEqual(result.returncode, 0, result.stderr)
             output = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
         for group in ("Australia", "Austria", "Dominican Republic", "Iraq", "Qatar", "Singapore",
-                      "Religious", "Documentary & Wildlife", "Not Playing"):
+                      "Religious", "Documentary & Wildlife", "Review"):
             self.assertIn(f'group-title="{group}"', output)
 
     def test_discovery_policy_scope_is_review_queues_only(self):
