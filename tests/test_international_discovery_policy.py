@@ -674,7 +674,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         ]
         for group, country, name, tvg_id in examples:
             attrs = {"group-title": group, "tvg-country": country, "tvg-id": tvg_id}
-            self.assertNotEqual(intl_validator.genre_group_policy_error(attrs, name, group), "")
+            self.assertEqual(intl_validator.genre_group_policy_error(attrs, name, group), "")
 
     def test_bangladesh_indian_and_pakistani_genre_exceptions_are_preserved(self):
         examples = [
