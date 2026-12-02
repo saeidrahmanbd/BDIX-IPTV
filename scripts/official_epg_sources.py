@@ -17,6 +17,8 @@ RTV_SOURCE = "https://rtvonline.com/home/"
 # retain the legacy homepage as a fallback for layout changes.
 RTV_HOME_SOURCES = ("https://rtvonline.com/index.php/bangladesh", RTV_SOURCE)
 RTV_LIVE_SOURCE = "https://www.rtvbd.tv/live.php"
+# Keep the apex host as a verified-HTTPS fallback when the www certificate chain is broken.
+RTV_LIVE_SOURCES = (RTV_LIVE_SOURCE, "https://rtvbd.tv/live.php")
 # The www host currently serves the public weekly schedule; retain the apex host as fallback.
 RTV_LEGACY_SOURCES = ("https://www.rtvbd.tv/schedule.php", "https://rtvbd.tv/schedule.php")
 RTV_CHANNEL_ID = "RTV.bd"
@@ -795,6 +797,34 @@ def _parse_rtv_weekly_programmes(html, now_utc):
     return sorted(unique.values(), key=lambda x: (x["start_dt"], x["title"]))
 
 
+def _fetch_rtv_live_programmes(now_utc):
+    """Try both official RTV live-page hostnames using verified HTTPS only."""
+    errors = []
+    for live_source in RTV_LIVE_SOURCES:
+        host = live_source.split("/", 3)[2]
+        request = urllib.request.Request(
+            live_source,
+            headers={
+                "User-Agent": "Mozilla/5.0 (compatible; BDIX-IPTV-EPG/1.0; +https://github.com/saeidrahmanbd/BDIX-IPTV)",
+                "Accept": "text/html,application/xhtml+xml,*/*",
+                "Accept-Language": "en-US,en;q=0.9,bn;q=0.7",
+            },
+        )
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                html = response.read().decode("utf-8", errors="replace")
+            programmes = _parse_rtv_live_programmes(html, now_utc)
+            if programmes:
+                return programmes
+            errors.append(f"{host}: no current explicit programme slots")
+        except Exception as exc:
+            reason = getattr(exc, "reason", None)
+            detail = str(reason if reason is not None else exc).replace("\\n", " ").replace("\\r", " ")
+            detail = re.sub(r"https?://[^\\s]+", "<url-redacted>", detail)
+            errors.append(f"{host}: {type(exc).__name__}: {detail[:180]}")
+    raise RuntimeError("; ".join(errors))
+
+
 def fetch_rtv_programmes(now=None):
     """Fetch RTV's current official daily schedule, with a legacy weekly fallback."""
     now = now or datetime.now(timezone.utc)
@@ -883,24 +913,14 @@ def fetch_rtv_programmes(now=None):
             fetch_errors.append(f"{homepage_url.split('/', 3)[2]}: {describe_fetch_error(exc)}")
 
     # RTV also publishes a current-day English schedule on its official live page.
-    # Prefer its explicitly timed entries before falling back to the older weekly grid.
+    # Prefer explicitly timed entries and try both official HTTPS hostnames; never
+    # disable certificate verification when the www host's chain is broken.
     try:
-        live_request = urllib.request.Request(
-            RTV_LIVE_SOURCE,
-            headers={
-                "User-Agent": "Mozilla/5.0 (compatible; BDIX-IPTV-EPG/1.0; +https://github.com/saeidrahmanbd/BDIX-IPTV)",
-                "Accept": "text/html,application/xhtml+xml,*/*",
-                "Accept-Language": "en-US,en;q=0.9,bn;q=0.7",
-            },
-        )
-        with urllib.request.urlopen(live_request, timeout=30) as response:
-            live_html = response.read().decode("utf-8", errors="replace")
-        live = _parse_rtv_live_programmes(live_html, now_utc)
+        live = _fetch_rtv_live_programmes(now_utc)
         if live:
             return live
-        fetch_errors.append("rtvbd.tv/live.php: no current explicit programme slots")
     except Exception as exc:
-        fetch_errors.append(f"rtvbd.tv/live.php: {describe_fetch_error(exc)}")
+        fetch_errors.append("RTV live-page fallback: " + str(exc)[:500])
 
     # Retain the broadcaster's public weekly page as a fallback; TLS verification
     # remains enabled. Retry one transient network failure per host before failing over.
