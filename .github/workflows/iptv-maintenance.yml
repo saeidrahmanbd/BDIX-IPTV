@@ -316,6 +316,10 @@ jobs:
             # fingerprint report against both completed playlist byte streams.
             python scripts/iptv_metadata_backfill.py
             python scripts/backfill_cross_playlist_metadata.py
+            # Cross-playlist backfill may correct IPTV metadata after the IPTV-specific
+            # report was generated. Refresh only its final fingerprint; do not rerun the
+            # mutating backfill and risk undoing exact cross-playlist corrections.
+            python scripts/iptv_metadata_backfill.py --refresh-report-fingerprint
             # This audits/repairs image files only and does not rewrite playlist metadata.
             python scripts/repair_logo_asset_technical_quality.py --fix --max-dimension 1024 --max-bytes 153600
             python scripts/verify_international_protected.py verify

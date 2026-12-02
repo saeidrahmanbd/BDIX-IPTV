@@ -1,12 +1,36 @@
+import hashlib
 import sys
 import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import iptv_metadata_backfill
 from iptv_metadata_backfill import parse_catalogue, update_playlist, active_gaps
 
 
 class MetadataBackfillTests(unittest.TestCase):
+    def test_report_fingerprint_can_be_refreshed_without_mutating_playlist(self):
+        import tempfile
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as directory:
+            playlist = Path(directory) / "IPTV-Playlist.m3u"
+            report = Path(directory) / "iptv-metadata-backfill.md"
+            playlist.write_text("#EXTM3U\n#EXTINF:-1,Sample\nhttps://example.invalid/live.m3u8\n", encoding="utf-8")
+            report.write_text(
+                "Generated: **2026-10-20T11:00:00+00:00**\n"
+                "After playlist SHA-256: **" + ("0" * 64) + "**\n"
+                "Entries updated: **5**\n",
+                encoding="utf-8",
+            )
+            before = playlist.read_bytes()
+            with patch.object(iptv_metadata_backfill, "PLAYLIST", playlist), patch.object(iptv_metadata_backfill, "REPORT", report):
+                self.assertEqual(iptv_metadata_backfill.refresh_report_fingerprint(), 0)
+            current_hash = hashlib.sha256(before).hexdigest()
+            content = report.read_text(encoding="utf-8")
+            self.assertIn("After playlist SHA-256: **" + current_hash + "**", content)
+            self.assertIn("Entries updated: **5**", content)
+            self.assertEqual(playlist.read_bytes(), before)
+
     def setUp(self):
         self.catalogue = parse_catalogue(
             "id,name,country,languages\n"
