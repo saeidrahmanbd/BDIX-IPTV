@@ -24,7 +24,7 @@ Automation must never:
 
 The owner explicitly authorized a one-time migration of five already-retained Backup entries in PR #391:
 - `CartoonNetwork.in@SD`, `Pogo.in@SD`, and `SonyYay.in@SD` -> `Kids`.
-- `custom.discoverybangla` -> `Documentary & Wildlife`.
+- `custom.discoverybangla` -> `Documentaries`.
 - `MatribhumiTV.bd` -> `Bangladesh`.
 
 This is a narrowly scoped manual curation exception, not a discovery-policy change. The Indian Kids discovery exclusion remains active for all other Indian Kids candidates. Discovery must continue rejecting those candidates unless the owner gives a new explicit approval. The three named Indian Kids rows must not be used as precedent to automatically admit further Indian Kids channels.
