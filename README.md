@@ -12,11 +12,11 @@ BDIX-IPTV provides regularly maintained M3U/M3U8 IPTV playlists featuring Bangla
 
 <div align="left">
 
-**Master Playlist — [`IPTV-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)**
+**[Master Playlist — `IPTV-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)**
 
 The core collection, featuring channels from Bangladesh, India and Pakistan, alongside sports and selected international channels. Religious, kids and documentary channels provide additional variety.
 
-**International Playlist — [`International-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u)**
+**[International Playlist — `International-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u)**
 
 The expanded collection for worldwide viewing. It includes every channel in the Master Playlist, with additional channels from countries across the world and an exclusive Adult category.
 
@@ -196,7 +196,7 @@ A visual selection of five featured channels from each playlist group.
 
 Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports and selected international collection, with religious, kids and documentary channels as complementary categories. Choose the **International Playlist** for every Master Playlist channel plus additional multi-country channels and an Adult category.
 
-| | Master Playlist | International Playlist |
+| | [Master Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 |---|---|---|
 | **Primary focus** | Bangladesh, India, Pakistan, sports and selected international channels | The complete Master Playlist, plus additional channels from countries around the world |
 | **Content scope** | Core country and sports channels; religious, kids and documentary channels are complementary | Every Master Playlist channel, plus additional worldwide channels and an Adult category |
@@ -205,6 +205,18 @@ Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports 
 | **Adult channels** | No | Yes — additional category, exclusive to this playlist |
 | **File** | `IPTV-Playlist.m3u` | `International-Playlist.m3u` |
 | **Download** | [Download Main Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
+
+**Copy playlist URLs** — use the copy icon at the top-right of each code block to copy the full URL.
+
+**Master Playlist URL**
+```text
+https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u
+```
+
+**International Playlist URL**
+```text
+https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u
+```
 
 
 ---
