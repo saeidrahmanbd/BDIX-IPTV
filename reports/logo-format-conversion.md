@@ -1,6 +1,6 @@
 # Logo Format Conversion
 
-Generated: **2026-12-01T08:21:27.086225+00:00**
+Generated: **2026-12-02T11:32:30.821888+00:00**
 
 - Playlists checked: **IPTV-Playlist.m3u, International-Playlist.m3u**
 - Unique non-PNG assets converted: **2**
@@ -16,4 +16,5 @@ Every supported image asset under logos/ was converted to a validated PNG. Activ
 
 ## Source formats
 
-- SVG: **2**
+- SVG: **1**
+- WEBP: **1**

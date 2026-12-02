@@ -9508,5 +9508,40 @@
     "status": "reused_existing_local_historical_brand_asset",
     "source_url": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/first-music-channel-russia-1080p.png",
     "notes": "Existing local First Music Channel brand mark. External channel records identify the Belarusian First Music Channel / Первый Музыкальный Канал and the logo is the matching historical orange/white arrow mark. Belarus cancelled the channel's registration in September 2025; this is a historical identity logo, not a claim that the broadcaster remains officially registered."
+  },
+  "International-Playlist.m3u|MusicIL.il@SD|Music IL (720p)|logos/music-il-b70df4e340fb158b4be7.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/tTVOc31.png",
+    "notes": "IPTV-org exact ID: MusicIL.il IPTV-org public logo dataset Source page: https://i.imgur.com/tTVOc31.png"
+  },
+  "International-Playlist.m3u|MusicBoxPolska.pl@Ukraine|Music Box Polska Ukraine|logos/music-box-polska-ukraine-fef0977d9c4e8dcda91c.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Music_Box_UA_%282018%29.svg/960px-Music_Box_UA_%282018%29.svg.png",
+    "notes": "IPTV-org exact ID: MusicBoxPolska.pl IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Music_Box_UA_%282018%29.svg/960px-Music_Box_UA_%282018%29.svg.png"
+  },
+  "International-Playlist.m3u|HtMusicChannel.ro@SD|H!t Music Channel (Romania) (576i)|logos/h-t-music-channel-romania-576i-b3eaabf6c023ca853de2.svg": {
+    "status": "third_party_verified",
+    "source_url": "https://static.wikia.nocookie.net/logopedia/images/8/88/H%21T_Music_Channel_%282013%29.svg/revision/latest?cb=20210206133912",
+    "notes": "IPTV-org exact ID: HtMusicChannel.ro IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/8/88/H%21T_Music_Channel_%282013%29.svg/revision/latest?cb=20210206133912"
+  },
+  "International-Playlist.m3u|MusicChannel.ro@SD|Music Channel SD (576i)|logos/music-channel-sd-576i-871cba0ea5849f458362.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/nadVCxM.png",
+    "notes": "IPTV-org exact ID: MusicChannel.ro IPTV-org public logo dataset Source page: https://i.imgur.com/nadVCxM.png"
+  },
+  "International-Playlist.m3u|MusicBox.vn@SD|Music Box SD (720p)|logos/music-box-e3a4309242b912627d68.webp": {
+    "status": "third_party_verified",
+    "source_url": "https://i.ibb.co/cSHpm7qf/Music-Box.webp",
+    "notes": "IPTV-org exact ID: MusicBox.vn IPTV-org public logo dataset Source page: https://i.ibb.co/cSHpm7qf/Music-Box.webp"
+  },
+  "International-Playlist.m3u|MiniDisco.ru@SD|Mini Disco (720p) [Geo-blocked]|logos/mini-disco-720p-geo-blocked-ac56728cc66d3805c726.png": {
+    "status": "third_party_verified",
+    "source_url": "https://bridgemusic.ru/s/img/channels/mini-disco-logo.png",
+    "notes": "IPTV-org exact ID: MiniDisco.ru IPTV-org public logo dataset Source page: https://bridgemusic.ru/s/img/channels/mini-disco-logo.png"
+  },
+  "International-Playlist.m3u|MuzykaLive.ru@SD|Muzyka Live (576p)|logos/muzyka-live-6d186a2f435d5156d64e.png": {
+    "status": "third_party_verified",
+    "source_url": "https://cdn2.red-media.ru/wp-content/uploads/2016/08/LOGO_MUSIC_LIVE.png",
+    "notes": "IPTV-org exact ID: MuzykaLive.ru IPTV-org public logo dataset Source page: https://cdn2.red-media.ru/wp-content/uploads/2016/08/LOGO_MUSIC_LIVE.png"
   }
 }
