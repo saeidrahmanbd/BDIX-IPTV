@@ -221,7 +221,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             (root / "logos" / "world-music.svg").write_text("<svg/>", encoding="utf-8")
             content = (
                 '#EXTM3U\n'
-                '#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(__import__("international_group_order").load_order()) + "\n'
+                "#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(__import__("international_group_order").load_order()) + "\n"
                 '#EXTINF:-1 tvg-name="Bangladesh One" group-title="Bangladesh",Bangladesh One\n'
                 'https://example.org/bangladesh.m3u8\n'
                 '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-logo="logos/world-music.svg" tvg-content="Music" group-title="International",World Music\n'
@@ -627,7 +627,6 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             output = playlist.read_text(encoding="utf-8")
             self.assertIn('group-title="International"', output)
             self.assertIn('group-title="Backup"', output)
-            self.assertNotIn('group-title="Backup"', output)
             result = report.read_text(encoding="utf-8")
             self.assertIn("verified primary channels retained in permanent groups: 1", result)
             self.assertIn("verified alternate streams retained in Backup: 1", result)
@@ -739,7 +738,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             report = root / "report.md"
             content = (
                 '#EXTM3U\n'
-                '#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","Review","New Channels","New Backups","Backup"]\n'
+                "#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(__import__("international_group_order").load_order()) + "\n"
                 '#EXTINF:-1 tvg-id="NetworkOneBD.bd" tvg-name="Bangladesh Network One" tvg-country="BD" tvg-content="Movies" group-title="Bangladesh",Bangladesh Network One\n'
                 'https://example.org/bd-test.m3u8\n'
             )
