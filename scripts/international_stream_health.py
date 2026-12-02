@@ -977,7 +977,7 @@ def validate_published_recovery_report(playlist_text, report_text, history):
         match = re.fullmatch(r"- \*\*(.*?)\*\* — restored to \*\*(.*?)\*\*", line.strip())
         if match:
             rows.append((match.group(1), match.group(2)))
-    metric = f"- Restored from Review to primary/Backup/discovery queue: **{len(rows)}**"
+    metric = f"- Restored from Review to primary/Backup: **{len(rows)}**"
     if metric not in report_text:
         raise ValueError("Published recovery total does not match its recovered-stream list")
 
