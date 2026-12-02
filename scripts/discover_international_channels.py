@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Discover International candidates under the owner-approved country policy.
+"""Discover International candidates directly into permanent groups under owner policy.
 
 Only dedicated Movies and Music channels from every verified country are eligible.
-Adult, Fashion TV and every other non-Movie/non-Music genre are excluded from new discovery.
+First-time identities enter their permanent country/category group; alternates enter Backup.
 """
 # Owner-authorized policy-alignment retry marker (2026-11-19).
 # [manual-international-discovery] Fresh daily discovery trigger for 2026-11-20.
@@ -16,7 +16,6 @@ from zoneinfo import ZoneInfo
 from stream_url_identity import stream_url_key, stream_endpoint_family_key
 from logo_asset_naming import is_blocked_logo_basename
 from country_verification import ISO_CODES as ALL_ISO_CODES
-import discover_bd_in_new_queues as bd_discovery
 import international_group_order as group_order_policy
 PLAYLIST=Path("International-Playlist.m3u"); REPORT=Path("reports/international-channel-discovery.md"); LOGOS=Path("logos"); RETIRED_ENDPOINTS_FILE=Path("config/discovery-retired-endpoints.json")
 BD_TZ=ZoneInfo("Asia/Dhaka")
@@ -29,7 +28,7 @@ INTERNATIONAL_DISCOVERY_POLICY_SUMMARY = (
 )
 FIXED_GROUPS=["Bangladesh","Indian Bangla","Indian Movies","Indian Music","Indian Entertainment","Pakistani"]
 TAIL_GROUPS=["News","Fashion TV","Documentary & Wildlife","Kids","Religious","Sports","Adult","Review","Backup"]
-STAGING_GROUPS=set(); LEGACY_GROUPS={"new channels","new backup","new backups","not playing","review","international","backup","international movies","international music","test"}
+LEGACY_GROUPS={"new channels","new backup","new backups","not playing","review","international","backup","international movies","international music","test"}
 COUNTRY_NAMES={"BD":"Bangladesh","IN":"India","PK":"Pakistan","NP":"Nepal","TH":"Thailand","JP":"Japan","KR":"South Korea","ID":"Indonesia","MY":"Malaysia","PH":"Philippines","VN":"Vietnam","CN":"China","TW":"Taiwan","HK":"Hong Kong","SG":"Singapore","AU":"Australia","NZ":"New Zealand","GB":"United Kingdom","US":"United States","CA":"Canada","MX":"Mexico","BR":"Brazil","AR":"Argentina","CL":"Chile","CO":"Colombia","DO":"Dominican Republic","PE":"Peru","ES":"Spain","PT":"Portugal","FR":"France","DE":"Germany","IT":"Italy","NL":"Netherlands","BE":"Belgium","CH":"Switzerland","AT":"Austria","SE":"Sweden","NO":"Norway","DK":"Denmark","FI":"Finland","IS":"Iceland","IE":"Ireland","PL":"Poland","CZ":"Czech Republic","SK":"Slovakia","HU":"Hungary","RO":"Romania","BG":"Bulgaria","GR":"Greece","TR":"Türkiye","RU":"Russia","UA":"Ukraine","IL":"Israel","AE":"United Arab Emirates","SA":"Saudi Arabia","QA":"Qatar","KW":"Kuwait","OM":"Oman","BH":"Bahrain","JO":"Jordan","LB":"Lebanon","EG":"Egypt","MA":"Morocco","DZ":"Algeria","TN":"Tunisia","ZA":"South Africa","NG":"Nigeria","KE":"Kenya","GH":"Ghana","TZ":"Tanzania","UG":"Uganda","ZW":"Zimbabwe","ET":"Ethiopia","LK":"Sri Lanka","MM":"Myanmar","KH":"Cambodia","LA":"Laos","MN":"Mongolia","KZ":"Kazakhstan","UZ":"Uzbekistan","AZ":"Azerbaijan","GE":"Georgia","AM":"Armenia","AL":"Albania","RS":"Serbia","HR":"Croatia","SI":"Slovenia","BA":"Bosnia and Herzegovina","ME":"Montenegro","MK":"North Macedonia","LT":"Lithuania","LV":"Latvia","EE":"Estonia","IR":"Iran","IQ":"Iraq","SY":"Syria","PS":"Palestine","FJ":"Fiji","WS":"Samoa","PG":"Papua New Guinea","BT":"Bhutan","MV":"Maldives","AW":"Aruba","BQ":"Bonaire","BO":"Bolivia","CD":"Congo - Kinshasa","CR":"Costa Rica","CV":"Cabo Verde","CW":"Curaçao","GU":"Guam","GP":"Guadeloupe","GT":"Guatemala","HT":"Haiti","HN":"Honduras","MQ":"Martinique","NA":"Namibia","PA":"Panama","PY":"Paraguay","PR":"Puerto Rico","SX":"Sint Maarten","VE":"Venezuela","CI":"Ivory Coast","TT":"Trinidad and Tobago","UY":"Uruguay","SN":"Senegal","RW":"Rwanda","AO":"Angola","BY":"Belarus","CM":"Cameroon","NI":"Nicaragua","AF":"Afghanistan","LV":"Latvia"}
 ISO_CODES={code.upper() for code in ALL_ISO_CODES}; ALIASES={"UK":"GB","EL":"GR"}; ATTR_RE=re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 NEWS_GROUPS={"news"}; SPORTS_GROUPS={"sport","sports"}; DOC_GROUPS={"documentary","documentaries","wildlife","nature"}; KIDS_GROUPS={"kids","kid","children","childrens"}; RELIGIOUS_GROUPS={"religious","religion","faith"}; MOVIE_GROUPS={"movie","movies","cinema","film","films"}; MUSIC_GROUPS={"music","musics"}
@@ -411,13 +410,7 @@ def existing_international_target(a,name,country_groups):
   if code=="IN": return target,None,infer_genre(policy_a,name)
   return primary_target(target,code,country_groups),None,infer_genre(policy_a,name)
 def existing_primary_index(blocks):
- """Index established identities and discovery queues, but not quarantined Review rows.
-
- Review is a quarantine for unverified streams, not evidence that a working primary
- exists. A separately discovered candidate may therefore enter New Channels; once
- an identity is represented by a real primary or a discovery queue, alternatives
- belong in New Backups.
- """
+ """Index established primary identities, excluding Backup, Review and legacy queues."""
  existing_primary=defaultdict(list)
  excluded={"not playing","test","review","backup","backups","adult","new channels","new backup","new backups"}
  for block in blocks:
@@ -479,7 +472,7 @@ def main():
   else:
    if len(new_rows)>=MAX_NEW_CHANNELS:continue
    target=primary_target(base,code,country_groups)
-   if not target or target in {"Review","Adult","New Channels","New Backups"}:
+   if not target or target in {"Review","Adult"}:
     rejected["candidate has no safe permanent destination"]+=1; continue
    if code in ISO_CODES and code not in {"BD","IN","PK"}:
     if per_country[code]>=MAX_NEW_PER_GROUP:continue
