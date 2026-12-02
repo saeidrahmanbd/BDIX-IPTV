@@ -58,7 +58,7 @@ def parse_playlist(text):
             continue
         a = attrs(line)
         entries.append({
-            "start": i, "end": j, "extinf": line, "url": lines[j].strip(),
+            "start": i, "end": j, "extinf": line, "url": lines[j].strip(), "block": tuple(lines[i:j + 1]),
             "name": (a.get("tvg-name") or display_name(line)).strip(),
             "display": display_name(line), "group": a.get("group-title", "").strip(),
             "logo": a.get("tvg-logo", "").strip(), "attrs": a
@@ -68,8 +68,8 @@ def parse_playlist(text):
 
 def baseline_entries_preserved(before_entries, current_entries):
     """Require every pre-run EXTINF/URL block to survive unchanged and in order."""
-    expected = [(entry["extinf"], entry["url"]) for entry in before_entries]
-    current = iter((entry["extinf"], entry["url"]) for entry in current_entries)
+    expected = [entry.get("block", (entry["extinf"], entry["url"])) for entry in before_entries]
+    current = iter(entry.get("block", (entry["extinf"], entry["url"])) for entry in current_entries)
     return all(any(candidate == original for candidate in current) for original in expected)
 
 
