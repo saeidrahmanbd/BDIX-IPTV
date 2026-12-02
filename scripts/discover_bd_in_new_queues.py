@@ -739,14 +739,18 @@ def main() -> int:
     entries = parse(original)
     existing_urls = {stream_url_key(u) for _, _, u in entries}
     queue_groups = {"new channels", "new backup", "new backups"}
-    existing_identity_keys = set()
     represented_identity_keys = set()
+    blocked_identity_keys = set()
     for a, name, _ in entries:
         keys = channel_identity_keys(a, name)
-        existing_identity_keys.update(keys)
         group_key = (a.get("group-title") or "").strip().casefold()
-        if group_key not in queue_groups and group_key not in {"review", "backup", "backups"}:
+        # A primary row or an existing New Channels candidate represents the
+        # identity. Backup-only and New-Backups-only rows do not create a primary.
+        if group_key not in {"review", "backup", "backups", "new backup", "new backups"}:
             represented_identity_keys.update(keys)
+        # Do not duplicate a quarantined Review identity automatically.
+        if group_key not in {"backup", "backups", "new backup", "new backups"}:
+            blocked_identity_keys.update(keys)
 
     candidates = []
     rejected = 0
@@ -777,7 +781,7 @@ def main() -> int:
 
     candidates.sort(key=lambda x: (x[0] != "Bangladesh", norm(x[2]), x[3]))
     new_channels, new_backups = [], []
-    planned_identity_keys = set(existing_identity_keys)
+    planned_identity_keys = set(blocked_identity_keys)
 
     for country, a, name, url in candidates:
         keys = channel_identity_keys(a, name)
@@ -789,6 +793,7 @@ def main() -> int:
         else:
             new_channels.append((country, a, name, url))
             planned_identity_keys.update(keys)
+            represented_identity_keys.update(keys)
 
     new_channels = new_channels[:40]
     new_backups = new_backups[:80]
