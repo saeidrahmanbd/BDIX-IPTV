@@ -259,13 +259,13 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             report = root / "report.md"
             registry = ["Pakistani", "Review", "Backup"]
             rows = [
-                f'#EXTINF:-1 tvg-id="PK{i}.pk" tvg-name="Pakistani Primary {i}" tvg-country="PK" group-title="Pakistani",Pakistani Primary {i}\nhttps://example.org/pk{i}.m3u8'
-                for i in range(1, 6)
-            ]
-            rows.extend([
                 '#EXTINF:-1 tvg-id="ATV.pk" tvg-name="ATV (Pakistan)" tvg-country="PK" tvg-content="Movies" tvg-logo="logos/atv.svg" group-title="Pakistani",ATV (Pakistan)\nhttps://example.org/atv.m3u8',
                 '#EXTINF:-1 tvg-id="BSTV.pk" tvg-name="BSTV (Pakistan)" tvg-country="PK" tvg-content="Movies" tvg-logo="logos/bstv.svg" group-title="Pakistani",BSTV (Pakistan)\nhttps://example.org/bstv.m3u8',
-            ])
+                *[
+                    f'#EXTINF:-1 tvg-id="PK{i}.pk" tvg-name="Pakistani Primary {i}" tvg-country="PK" group-title="Pakistani",Pakistani Primary {i}\nhttps://example.org/pk{i}.m3u8'
+                    for i in range(1, 6)
+                ],
+            ]
             content = (
                 "#EXTM3U\n"
                 "#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(registry) + "\n"
