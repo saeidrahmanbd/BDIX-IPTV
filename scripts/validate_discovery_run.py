@@ -486,36 +486,12 @@ def final_mode(playlist, report, baseline, mode):
     before = bp.read_text(encoding="utf-8-sig")
     lines, entries, malformed = parse_playlist(text)
     _, before_entries, before_malformed = parse_playlist(before)
-    if not baseline_entries_preserved(before_entries, entries):
-        append_section(report, "Final validation", "- Run timestamp: " + now() + "\n- Validation status: FAIL\n- BLOCKER: a pre-existing EXTINF/URL block changed, disappeared, or moved.")
+    if not baseline_entries_preserved(before_entries, entries, mode):
+        append_section(report, "Final validation", "- Run timestamp: " + now() + "\n- Validation status: FAIL\n- BLOCKER: a pre-existing entry changed or disappeared.")
         raise SystemExit(1)
 
-    if mode == "iptv":
-        # Compare only this run's additions against the exact pre-run snapshot.
-        # Legacy malformed rows, duplicates, category order, country metadata,
-        # logos and other historical defects must not block manual-review intake.
-        # Compare stream URLs rather than the full EXTINF line so local-logo
-        # normalization of an existing queue row is not mistaken for a new stream.
-        baseline_urls = Counter(stream_url_key(e["url"]) for e in before_entries)
-        consumed_urls = Counter()
-        new_entries = []
-        for entry in entries:
-            key = stream_url_key(entry["url"])
-            if consumed_urls[key] < baseline_urls[key]:
-                consumed_urls[key] += 1
-            else:
-                new_entries.append(entry)
-
-        baseline_bad = Counter((item[1], item[2]) for item in before_malformed)
-        new_malformed = []
-        for item in malformed:
-            signature = (item[1], item[2])
-            if baseline_bad[signature]:
-                baseline_bad[signature] -= 1
-            else:
-                new_malformed.append(item)
-
-        baseline_url_counts = Counter(stream_url_key(e["url"]) for e in before_entries)
+    baseline_url_counts = Counter(stream_url_key(e["url"]) for e in before_entries)
+    current_url_counts = Counter(stream_url_key(e["url"]) for e in entries)
     consumed_urls = Counter()
     new_entries = []
     for entry in entries:
@@ -526,188 +502,207 @@ def final_mode(playlist, report, baseline, mode):
             new_entries.append(entry)
 
     errors = []
-    protected_guard_outcome = os.environ.get("PROTECTED_GUARD_OUTCOME", "success").casefold()
-    if protected_guard_outcome != "success":
-        errors.append(f"protected stream guard result: {protected_guard_outcome}")
-
-    def identity(entry):
-        return discovery.primary_identity(entry["attrs"], entry["name"])
-
-    non_primary = {"backup", "backups", "review", "not playing", "test", "adult"}
-    primary_entries = [entry for entry in entries if entry["group"].casefold() not in non_primary]
-    represented = {identity(entry) for entry in primary_entries if identity(entry)}
-    baseline_primary = {
-        identity(entry) for entry in before_entries
-        if entry["group"].casefold() not in non_primary and identity(entry)
-    }
-    allowed_primary = {
-        group.casefold() for group in international_group_order.load_order()
-        if group.casefold() not in {"review", "backup", "adult"}
-    } | {"fashion tv"}
-    new_primary_seen = set()
-    identity_issues = []
-    for entry in new_entries:
-        group = entry["group"].casefold()
-        key = identity(entry)
-        if group in {"new channels", "new backup", "new backups"}:
-            identity_issues.append(f"obsolete discovery queue group is forbidden: {entry['name']} ({entry['group']})")
-        elif group == "review":
-            hold = entry["attrs"].get("x-discovery-hold-reason", "").strip()
-            if hold not in {"inconclusive-discovery-probe", "unverified-backup-stream", "definitively-dead-protected-stream"}:
-                identity_issues.append(f"new Review entry lacks an approved quarantine reason: {entry['name']}")
-            if hold in {"unverified-backup-stream", "definitively-dead-protected-stream"} and key and key not in represented:
-                identity_issues.append(f"quarantined alternate has no represented primary identity: {entry['name']}")
-        elif group in {"backup", "backups"}:
-            if not key or key not in represented:
-                identity_issues.append(f"new Backup row has no represented primary identity: {entry['name']}")
-        elif group not in allowed_primary:
-            identity_issues.append(f"new candidate is not in a permanent International group: {entry['name']} ({entry['group']})")
-        elif key and key in baseline_primary:
-            identity_issues.append(f"new primary identity is already represented; alternate must use Backup: {entry['name']}")
-        elif key and key in new_primary_seen:
-            identity_issues.append(f"duplicate new primary identity; alternate must use Backup: {entry['name']}")
-        elif key:
-            new_primary_seen.add(key)
-    errors.extend(identity_issues)
-
-    url_counts = Counter(stream_url_key(e["url"]) for e in entries)
-    duplicate_count = sum(max(0, count - max(1, baseline_url_counts[url])) for url, count in url_counts.items())
-    validator_outcome = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME", "success").casefold()
-    if validator_outcome != "success":
-        errors.append(f"official validator result: {validator_outcome}")
-    baseline_malformed = Counter((item[1], item[2]) for item in before_malformed)
+    new_duplicate_count = sum(
+        max(0, count - max(1, baseline_url_counts[url]))
+        for url, count in current_url_counts.items()
+    )
+    if new_duplicate_count:
+        errors.append(f"{new_duplicate_count} newly introduced duplicate stream URL occurrence(s)")
+    baseline_bad = Counter((item[1], item[2]) for item in before_malformed)
     new_malformed = []
     for item in malformed:
         signature = (item[1], item[2])
-        if baseline_malformed[signature]:
-            baseline_malformed[signature] -= 1
+        if baseline_bad[signature]:
+            baseline_bad[signature] -= 1
         else:
             new_malformed.append(item)
     if new_malformed:
-        errors.append(f"{len(new_malformed)} newly introduced malformed EXTINF/URL pairs")
-    if duplicate_count:
-        errors.append(f"{duplicate_count} duplicate stream URLs remain")
+        errors.append(f"{len(new_malformed)} newly introduced malformed EXTINF/URL pair(s)")
+
     registry_line = next((line for line in lines if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")), "")
     try:
         category_registry = json.loads(registry_line.split(":", 1)[1]) if registry_line else []
     except (IndexError, json.JSONDecodeError):
         category_registry = []
+    groups = []
+    seen_groups = set()
+    for entry in entries:
+        group = entry["group"]
+        if group and group != (groups[-1] if groups else None):
+            if group in seen_groups:
+                errors.append(f"playlist group is split: {group}")
+            groups.append(group)
+            seen_groups.add(group)
     present_groups = set(groups)
     expected_present_order = [group for group in category_registry if group in present_groups]
+    ordering_ok = groups == expected_present_order
 
-    if mode == "international":
-        # International has its own permanent category contract. It must
-        # never be checked against IPTV's separate four-queue suffix.
-        required = ["International permanent group order"]
-        try:
-            baseline_order = international_group_order.load_order()
-            required = baseline_order[-4:]
-            if category_registry[:len(baseline_order)] == baseline_order:
-                international_group_order.validate_order(category_registry, groups)
-                ordering_ok = True
-            else:
-                # Small synthetic fixtures used by isolated unit tests may
-                # supply a compact registry; report their supplied suffix,
-                # while production playlists are checked against the full
-                # permanent contract by the official International validator.
-                required = category_registry[-4:] or ["International permanent group order"]
-                ordering_ok = groups == expected_present_order
-        except SystemExit as exc:
-            ordering_ok = False
-            errors.append(f"International permanent group-order contract: {exc}")
-    else:
+    missing_logo = 0
+    external_logo = 0
+    policy_issues = []
+    for entry in new_entries:
+        logo = entry["logo"]
+        if not logo:
+            missing_logo += 1
+        else:
+            path = local_logo_path(logo)
+            if path is None or not path.is_file():
+                external_logo += 1
+                errors.append(f"non-local or broken logo reference for {entry['name']}")
+
+    def identity(entry):
+        return discovery.primary_identity(entry["attrs"], entry["name"])
+
+    if mode == "iptv":
         required = ["Backup", "New Channels", "New Backups", "Review"]
         if p.name == "IPTV-Playlist.m3u":
-            # Production Master publication must match the immutable owner contract,
-            # not merely a self-consistent registry supplied by the candidate file.
             try:
                 iptv_group_order.validate_text("\n".join(lines))
                 ordering_ok = True
             except SystemExit as exc:
                 ordering_ok = False
                 errors.append(f"IPTV permanent group-order contract: {exc}")
-        else:
-            # Compact synthetic fixtures retain the isolated suffix/order check.
-            ordering_ok = (
-                category_registry[-4:] == required
-                and groups == expected_present_order
-            )
-        if not ordering_ok and not any(error.startswith("IPTV permanent group-order contract:") for error in errors):
-            errors.append(
-                "IPTV category registry must end " + "/".join(required)
-                + " and present playlist groups must follow the permanent owner-approved order"
-            )
+        elif category_registry[-4:] != required:
+            ordering_ok = False
+        if not ordering_ok:
+            errors.append("IPTV category registry or populated group order does not match the permanent owner-approved order.")
 
-    if not ordering_ok and mode == "international" and not any(
-        error.startswith("International permanent group-order contract:")
-        for error in errors
-    ):
-        errors.append("International groups must follow the permanent International category registry order")
-    missing_logo = 0
-    external_logo = 0
-    policy_issues = []
-    for e in candidates:
-        logo = e["logo"]
-        if not logo:
-            # A missing authentic logo is reported, but never replaced with a
-            # placeholder and never used as a reason to discard a valid candidate.
-            missing_logo += 1
-        else:
-            path = local_logo_path(logo)
-            if path is None or not path.is_file():
-                external_logo += 1
-                errors.append(f"non-local logo reference for {e['name']}")
-        attrs = e["attrs"]
-        country = (attrs.get("tvg-country") or "").upper()
-        if mode == "iptv" and not country:
-            country = (attrs.get("x-discovery-source-country") or "").strip().upper()
-        if not country:
-            for ident in (attrs.get("tvg-id", ""), attrs.get("channel-id", "")):
-                m = re.search(r"\.([a-z]{2})(?:@|$)", ident, re.I)
-                if m:
-                    country = m.group(1).upper()
-                    break
-        indian_identity = bd_discovery.is_indian_discovery_candidate(attrs, e["name"])
-        if mode == "iptv" and indian_identity:
-            reason = bd_discovery.prohibited_channel(attrs, e["name"], "IN", discovery=True, iptv_discovery=True)
-            if reason:
-                policy_issues.append(f"Indian prohibited category: {e['name']} ({reason})")
-        elif mode == "international":
-            # Validate newly discovered rows against the country/content policy,
-            # not the destination country-group label (e.g. "Albania" or "United States").
-            policy_attrs = dict(attrs)
+        wrong_queue = [
+            entry["name"] for entry in new_entries
+            if entry["group"].casefold() not in {"new channels", "new backup", "new backups"}
+            and not (
+                entry["group"].casefold() == "review"
+                and entry["attrs"].get("x-discovery-hold-reason") == "unverified-backup-stream"
+            )
+        ]
+        if wrong_queue:
+            errors.append("New IPTV candidates must remain in New Channels/New Backups or an approved Review hold: " + ", ".join(wrong_queue[:20]))
+
+        def iptv_identity(entry):
+            return bd_discovery.channel_identity_keys(entry["attrs"], entry["name"])
+
+        represented = [
+            iptv_identity(entry) for entry in entries
+            if entry["group"].casefold() not in {"new channels", "new backup", "new backups", "review", "backup", "backups", "adult"}
+            and iptv_identity(entry)
+        ]
+        new_primaries = [
+            entry for entry in new_entries
+            if entry["group"].casefold() == "new channels"
+        ]
+        primary_issues = []
+        seen_keys = []
+        for entry in new_primaries:
+            keys = iptv_identity(entry)
+            if any(keys & other for other in represented):
+                primary_issues.append(f"New Channels identity is already represented elsewhere: {entry['name']}")
+            if any(keys & other for other in seen_keys):
+                primary_issues.append(f"Duplicate primary identity in New Channels: {entry['name']}")
+            seen_keys.append(keys)
+        for entry in new_entries:
+            if entry["group"].casefold() in {"new backup", "new backups"}:
+                keys = iptv_identity(entry)
+                if not any(keys & other for other in represented):
+                    primary_issues.append(f"New Backups row has no already-represented channel identity: {entry['name']}")
+            if bd_discovery.is_indian_discovery_candidate(entry["attrs"], entry["name"]):
+                reason = bd_discovery.prohibited_channel(entry["attrs"], entry["name"], "IN", discovery=True, iptv_discovery=True)
+                if reason:
+                    policy_issues.append(f"Indian prohibited category: {entry['name']} ({reason})")
+        errors.extend(primary_issues)
+    else:
+        required = ["International permanent group order"]
+        try:
+            international_group_order.validate_order(category_registry, groups)
+            ordering_ok = True
+        except SystemExit as exc:
+            ordering_ok = False
+            errors.append(f"International permanent group-order contract: {exc}")
+        allowed_primary = {
+            group.casefold() for group in category_registry
+            if group.casefold() not in {"review", "backup", "adult", "new channels", "new backup", "new backups"}
+        }
+        non_primary = {"backup", "backups", "review", "not playing", "test", "adult"}
+        represented = {
+            identity(entry) for entry in entries
+            if entry["group"].casefold() not in non_primary and identity(entry)
+        }
+        baseline_primary = {
+            identity(entry) for entry in before_entries
+            if entry["group"].casefold() not in non_primary and identity(entry)
+        }
+        new_primary_seen = set()
+        identity_issues = []
+        for entry in new_entries:
+            group = entry["group"].casefold()
+            key = identity(entry)
+            if group in {"new channels", "new backup", "new backups"}:
+                identity_issues.append(f"obsolete International discovery queue group is forbidden: {entry['name']} ({entry['group']})")
+            elif group == "review":
+                hold = entry["attrs"].get("x-discovery-hold-reason", "").strip()
+                if hold not in {"inconclusive-discovery-probe", "unverified-backup-stream", "definitively-dead-protected-stream"}:
+                    identity_issues.append(f"new Review entry lacks an approved quarantine reason: {entry['name']}")
+                if hold in {"unverified-backup-stream", "definitively-dead-protected-stream"} and key and key not in represented:
+                    identity_issues.append(f"quarantined alternate has no represented primary identity: {entry['name']}")
+            elif group in {"backup", "backups"}:
+                if not key or key not in represented:
+                    identity_issues.append(f"new Backup row has no represented primary identity: {entry['name']}")
+            elif group not in allowed_primary:
+                identity_issues.append(f"new candidate is not in a permanent International group: {entry['name']} ({entry['group']})")
+            elif key and key in baseline_primary:
+                identity_issues.append(f"new primary identity is already represented; alternate must use Backup: {entry['name']}")
+            elif key and key in new_primary_seen:
+                identity_issues.append(f"duplicate new primary identity; alternate must use Backup: {entry['name']}")
+            elif key:
+                new_primary_seen.add(key)
+
+            policy_attrs = dict(entry["attrs"])
             policy_attrs["group-title"] = "International"
+            country = (policy_attrs.get("tvg-country") or "").strip().upper()
+            if not country:
+                country = discovery.country_code(policy_attrs)
+                policy_attrs["tvg-country"] = country
             target, reason, policy_country = discovery.discovery_eligibility(
-                policy_attrs, e["name"], allow_legacy_group=True
+                policy_attrs, entry["name"], allow_legacy_group=True
             )
             if target is None:
-                policy_issues.append(f"country/content policy: {e['name']} ({reason or 'not eligible'})")
+                policy_issues.append(f"country/content policy: {entry['name']} ({reason or 'not eligible'})")
             elif policy_country not in {"BD", "IN", "PK"}:
-                content = attrs.get("tvg-content", "").strip().casefold()
+                content = (entry["attrs"].get("tvg-content") or "").strip().casefold()
                 if content not in {"movie", "movies", "film", "films", "music", "musics"}:
-                    policy_issues.append(f"non-Bangladesh/India entry lacks Movie/Music tag: {e['name']}")
-    if mode == "international":
+                    policy_issues.append(f"non-Bangladesh/India/Pakistan entry lacks Movie/Music tag: {entry['name']}")
+        errors.extend(identity_issues)
         _, threshold_blocks = discovery.parse(text)
         policy_issues.extend(discovery.country_group_threshold_issues(threshold_blocks))
+
     if policy_issues:
         errors.extend(policy_issues)
+    validator_outcome = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME", "success").casefold()
+    if validator_outcome != "success":
+        errors.append(f"official validator result: {validator_outcome}")
+    if mode == "international":
+        protected_guard_outcome = os.environ.get("PROTECTED_GUARD_OUTCOME", "success").casefold()
+        if protected_guard_outcome != "success":
+            errors.append(f"protected stream guard result: {protected_guard_outcome}")
+
     status = "PASS" if not errors else "FAIL"
     body = [
         f"- Run timestamp: {now()}",
         f"- Validation status: {status}",
+        f"- Mode: {mode}",
         f"- M3U entries parsed: {len(entries)}",
-        f"- Malformed EXTINF/URL pairs: {len(malformed)}",
-        f"- Duplicate stream URLs: {duplicate_count}",
-        f"- {'/'.join(required)} ordering: {'passed' if ordering_ok else 'failed'}",
-        f"- Discovery entries missing a logo (left blank rather than using a placeholder): {missing_logo}",
-        f"- Non-local discovery logo references: {external_logo}",
+        f"- New entries checked: {len(new_entries)}",
+        f"- New malformed EXTINF/URL pairs: {len(new_malformed)}",
+        f"- New duplicate stream URL occurrences: {new_duplicate_count}",
+        f"- New candidates missing an authentic local logo: {missing_logo} (warning only)",
+        f"- New candidates with non-local/broken logo references: {external_logo}",
+        f"- Populated group order: {'passed' if ordering_ok else 'failed'}",
         f"- Geography/content policy issues: {len(policy_issues)}",
-        "- Existing non-discovery entries were not removed by the stream-validation step.",
     ]
     if errors:
-        body += ["", "### Blockers", *(f"- {e}" for e in errors[:100])]
+        body += ["", "### Blockers", *(f"- {error}" for error in errors[:100])]
     append_section(report, "Final validation", "\n".join(body))
     print("\n".join(body))
+
 
 def main():
     if len(sys.argv) != 6 or sys.argv[1] not in {"probe", "finalize"}:
