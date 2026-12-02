@@ -137,7 +137,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertIn("## Successfully probed; retained in Review by policy", reconciled)
         self.assertIn("**ABN Bible Movies Channel** — probe succeeded; retained in **Review** under playlist policy", reconciled)
         self.assertEqual(
-            health.validate_published_recovery_report(final_playlist, reconciled, history), 0
+            health.validate_published_recovery_report(restored, reconciled, history), 0
         )
 
     def test_report_summarizes_inconclusive_reasons_and_http_statuses(self):
@@ -161,6 +161,48 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertIn("https://example.test/live/test.m3u8", output)
         self.assertEqual(events[0]["streak"], 1)
         self.assertEqual(next(iter(history["entries"].values()))["original_group"], "International Movies")
+
+    def test_recovered_legacy_country_group_ignores_new_discovery_genre_filter(self):
+        url = "https://example.test/racing-victoria.m3u8"
+        info = (
+            '#EXTINF:-1 tvg-id="RacingVictoria.au" tvg-name="Racing Victoria" tvg-country="AU" '
+            'group-title="Review",Racing Victoria'
+        )
+        source = self.playlist(info + "\n" + url + "\n")
+        key = health.stream_key(info, url)
+        history = {"entries": {key: {
+            "name": "Racing Victoria", "tvg_id": "RacingVictoria.au", "country": "AU",
+            "original_group": "Australia", "auto_review": False,
+            "consecutive_failures": 0, "last_checked_date": "2026-11-24",
+            "last_status": "ok", "removed": False,
+        }}, "removed": []}
+        output, _, events = apply(
+            source, "ok", history, "2026-11-25", status=200, reason="Media bytes received"
+        )
+        self.assertIn('group-title="Australia"', output)
+        self.assertNotIn('group-title="Review"', output)
+        self.assertEqual(events[0]["action"], "restored-to-primary")
+
+    def test_recovered_owner_not_playing_group_is_preserved(self):
+        url = "https://example.test/owner-hold.m3u8"
+        info = (
+            '#EXTINF:-1 tvg-id="OwnerHold.xx" tvg-name="Owner Hold" '
+            'group-title="Review",Owner Hold'
+        )
+        source = self.playlist(info + "\n" + url + "\n")
+        key = health.stream_key(info, url)
+        history = {"entries": {key: {
+            "name": "Owner Hold", "tvg_id": "OwnerHold.xx", "country": "US",
+            "original_group": "Not Playing", "auto_review": False,
+            "consecutive_failures": 0, "last_checked_date": "2026-11-24",
+            "last_status": "ok", "removed": False,
+        }}, "removed": []}
+        output, _, events = apply(
+            source, "ok", history, "2026-11-25", status=200, reason="Media bytes received"
+        )
+        self.assertIn('group-title="Not Playing"', output)
+        self.assertNotIn('group-title="Review"', output)
+        self.assertEqual(events[0]["action"], "restored-to-primary")
 
     def test_recovered_legacy_country_group_ignores_new_discovery_genre_filter(self):
         url = "https://example.test/racing-victoria.m3u8"
