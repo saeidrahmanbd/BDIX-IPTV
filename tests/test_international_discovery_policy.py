@@ -339,6 +339,17 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertEqual(self.classify(name, group, "IN", tvg_id)[0], expected)
 
+    def test_indian_documentary_legacy_rows_are_quarantined_before_curated_group_preservation(self):
+        attrs = {
+            "group-title": "Documentary & Wildlife",
+            "tvg-country": "IN",
+            "tvg-id": "DiscoveryTurbo.in@SD",
+        }
+        self.assertEqual(
+            reorg.classify(attrs, "Discovery Turbo", "Documentary & Wildlife", "IN"),
+            ("Review", None, None),
+        )
+
     def test_country_specific_discovery_policy(self):
         eligible = [
             ({"group-title":"Movies","tvg-content":"Movies","tvg-country":"BD","tvg-id":"Cinema.bd"}, "Cinema Bangla"),
