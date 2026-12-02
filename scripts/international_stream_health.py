@@ -309,7 +309,7 @@ def validate_metadata_preservation(before_text, after_text, removed_urls):
 
 
 def validate_rendered_playlist(playlist_text):
-    """Validate safe playlist structure and the canonical Review/discovery tail."""
+    """Validate safe playlist structure and the permanent Review/Backup groups."""
     preamble, blocks = parse(playlist_text)
     registry_lines = [
         line for line in preamble
@@ -582,9 +582,8 @@ def apply_results(text, results, history, check_date):
             }
             entries[key] = rec
 
-        # If a curated row is deliberately returned to a discovery queue, that
-        # queue becomes its recovery destination even when older history recorded
-        # a previous primary/Backup group.
+        # Preserve legacy queue provenance only as a hint for classifying a
+        # successful Review recovery into a permanent primary group or Backup.
         if current.casefold() in {"new channels", "new backup", "new backups"}:
             rec["original_group"] = current
 
@@ -655,7 +654,7 @@ def apply_results(text, results, history, check_date):
                     if target and target.casefold() != REVIEW.casefold():
                         info = set_group(info, target)
                         current = target
-                                        action = "restored-to-backup" if target == "Backup" else "restored-to-primary"
+                        action = "restored-to-backup" if target == "Backup" else "restored-to-primary"
                 rec["consecutive_failures"] = 0
                 rec["consecutive_inconclusive"] = 0
                 rec["auto_review"] = False
@@ -742,7 +741,7 @@ def apply_results(text, results, history, check_date):
 def validate_recovery_accounting(source_text, updated_text, events, report):
     """Reconcile successful Review recoveries against playlist deltas and report rows."""
     recovery_actions = {
-        "restored-to-primary", "restored-to-backup", "",
+        "restored-to-primary", "restored-to-backup",
     }
     protected_actions = {"restored-protected-adult"}
     retired_actions = {"removed-after-three-failed-days"}
@@ -942,12 +941,12 @@ def reconcile_published_recovery_report(playlist_text, report_text, history):
         ]
     replacement = "## Recovered streams\n" + "\n".join(lines) + next_heading + remainder
     metric_pattern = re.compile(
-        r"(?m)^- Restored from Review to primary/Backup/discovery queue: \*\*\d+\*\*$"
+        r"(?m)^- Restored from Review to permanent primary group/Backup: \*\*\d+\*\*$"
     )
     if not metric_pattern.search(section[0]):
         raise ValueError("Published recovery total is missing during policy reconciliation")
     prefix = metric_pattern.sub(
-        f"- Restored from Review to primary/Backup/discovery queue: **{len(restored)}**",
+        f"- Restored from Review to permanent primary group/Backup: **{len(restored)}**",
         section[0],
         count=1,
     )
@@ -969,7 +968,7 @@ def validate_published_recovery_report(playlist_text, report_text, history):
         match = re.fullmatch(r"- \*\*(.*?)\*\* — restored to \*\*(.*?)\*\*", line.strip())
         if match:
             rows.append((match.group(1), match.group(2)))
-    metric = f"- Restored from Review to primary/Backup/discovery queue: **{len(rows)}**"
+    metric = f"- Restored from Review to permanent primary group/Backup: **{len(rows)}**"
     if metric not in report_text:
         raise ValueError("Published recovery total does not match its recovered-stream list")
 
@@ -1024,7 +1023,7 @@ def build_report(events, history, check_date, generated, total):
     uncertain = [e for e in events if e["state"] == "inconclusive"]
     moved = [e for e in events if e["action"] in {"moved-to-review", "moved-to-review-after-inconclusive-streak"}]
     inconclusive_moved = [e for e in events if e["action"] == "moved-to-review-after-inconclusive-streak"]
-    recovered = [e for e in events if e["action"] in {"restored", "restored-to-primary", "restored-to-backup", "restored-to-discovery-queue"}]
+    recovered = [e for e in events if e["action"] in {"restored", "restored-to-primary", "restored-to-backup"}]
     removed = [e for e in events if e["action"] == "removed-after-three-failed-days"]
     flagged = sum(1 for r in history["entries"].values() if r.get("auto_review") and not r.get("removed"))
     inconclusive_reasons = Counter(
@@ -1044,7 +1043,7 @@ def build_report(events, history, check_date, generated, total):
         f"- Inconclusive checks: **{len(uncertain)}**",
         f"- Newly moved to Review: **{len(moved)}**",
         f"- Moved to Review after three consecutive inconclusive days: **{len(inconclusive_moved)}**",
-        f"- Restored from Review to primary/Backup/discovery queue: **{len(recovered)}**",
+        f"- Restored from Review to permanent primary group/Backup: **{len(recovered)}**",
         f"- Removed after three consecutive failed days: **{len(removed)}**",
         f"- Automatically flagged rows still under Review: **{flagged}**", "",
         "## Rules", "",
