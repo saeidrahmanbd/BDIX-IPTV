@@ -398,7 +398,7 @@ def probe_mode(playlist, report, baseline, mode):
         else:
             inconclusive_starts.add(e["start"])
             if (e["group"].casefold() in {"new backup", "new backups", "adult"} or mode == "international"):
-            # Unverified alternates and Adult discovery candidates are held for review.
+                # Every inconclusive International candidate is quarantined in Review.
 
                 current = update_lines.get(e["start"], e["extinf"])
                 current = discovery.set_attr(current, "group-title", "Review")
@@ -426,8 +426,10 @@ def probe_mode(playlist, report, baseline, mode):
                     f"- Retained {e['name']} in {e['group']} for manual review — stream probe was inconclusive ({reason})."
                 )
 
-        new_extinf, localized, unavailable = ensure_local_logo(e)
-        if new_extinf != e["extinf"]:
+        logo_entry = dict(e)
+        logo_entry["extinf"] = update_lines.get(e["start"], e["extinf"])
+        new_extinf, localized, unavailable = ensure_local_logo(logo_entry)
+        if new_extinf != logo_entry["extinf"]:
             update_lines[e["start"]] = new_extinf
         if localized:
             counts["logos localized to repository assets"] += 1
