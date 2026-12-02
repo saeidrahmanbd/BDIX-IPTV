@@ -91,7 +91,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 playlist = Path("International-Playlist.m3u")
                 baseline = Path("before.m3u")
                 report = Path("report.md")
-                prefix = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["Review","New Channels","New Backups","Backup"]\n'
+                prefix = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["International","Review","Backup"]\n'
                 review = (
                     '#EXTINF:-1 tvg-id="AMCEurope.uk@Romania" tvg-name="AMC Europe Romania" '
                     'tvg-country="RO" tvg-content="Movies" group-title="Review",AMC Europe Romania\n'
@@ -99,7 +99,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 )
                 primary = (
                     '#EXTINF:-1 tvg-id="AMCEurope.uk@Romania" tvg-name="AMC Europe Romania" '
-                    'tvg-country="RO" tvg-content="Movies" group-title="New Channels",AMC Europe Romania\n'
+                    'tvg-country="RO" tvg-content="Movies" group-title="International",AMC Europe Romania\n'
                     'https://verified.example/amc-europe-romania.m3u8\n'
                 )
                 playlist.write_text(prefix + review + primary, encoding="utf-8")
@@ -220,10 +220,10 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             (root / "logos" / "world-music.svg").write_text("<svg/>", encoding="utf-8")
             content = (
                 '#EXTM3U\n'
-                '#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","Review","New Channels","New Backups","Backup"]\n'
+                '#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","International","Review","Backup"]\n'
                 '#EXTINF:-1 tvg-name="Bangladesh One" group-title="Bangladesh",Bangladesh One\n'
                 'https://example.org/bangladesh.m3u8\n'
-                '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-logo="logos/world-music.svg" tvg-content="Music" group-title="New Channels",World Music\n'
+                '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-logo="logos/world-music.svg" tvg-content="Music" group-title="International",World Music\n'
                 'https://example.org/world-music.m3u8\n'
                 '#EXTINF:-1 tvg-name="Backup One" group-title="Backup",Backup One\n'
                 'https://example.org/backup.m3u8\n'
@@ -244,7 +244,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 else:
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
-            self.assertIn("- Review/New Channels/New Backups/Backup ordering: passed", report.read_text(encoding="utf-8"))
+            self.assertIn("- International permanent group order ordering: passed", report.read_text(encoding="utf-8"))
 
     def test_final_validation_accepts_pakistani_movie_candidates_with_explicit_genre_tags(self):
         import os
@@ -257,14 +257,14 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "International-Playlist.m3u"
             baseline = root / "baseline.m3u"
             report = root / "report.md"
-            registry = ["Pakistani", "Review", "New Channels", "New Backups", "Backup"]
+            registry = ["Pakistani", "Review", "Backup"]
             rows = [
                 f'#EXTINF:-1 tvg-id="PK{i}.pk" tvg-name="Pakistani Primary {i}" tvg-country="PK" group-title="Pakistani",Pakistani Primary {i}\nhttps://example.org/pk{i}.m3u8'
                 for i in range(1, 6)
             ]
             rows.extend([
-                '#EXTINF:-1 tvg-id="ATV.pk" tvg-name="ATV (Pakistan)" tvg-country="PK" tvg-content="Movies" tvg-logo="logos/atv.svg" group-title="New Channels",ATV (Pakistan)\nhttps://example.org/atv.m3u8',
-                '#EXTINF:-1 tvg-id="BSTV.pk" tvg-name="BSTV (Pakistan)" tvg-country="PK" tvg-content="Movies" tvg-logo="logos/bstv.svg" group-title="New Channels",BSTV (Pakistan)\nhttps://example.org/bstv.m3u8',
+                '#EXTINF:-1 tvg-id="ATV.pk" tvg-name="ATV (Pakistan)" tvg-country="PK" tvg-content="Movies" tvg-logo="logos/atv.svg" group-title="Pakistani",ATV (Pakistan)\nhttps://example.org/atv.m3u8',
+                '#EXTINF:-1 tvg-id="BSTV.pk" tvg-name="BSTV (Pakistan)" tvg-country="PK" tvg-content="Movies" tvg-logo="logos/bstv.svg" group-title="Pakistani",BSTV (Pakistan)\nhttps://example.org/bstv.m3u8',
             ])
             content = (
                 "#EXTM3U\n"
@@ -334,7 +334,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 ) as logo_repair:
                     validation.probe_mode(str(playlist), str(report), str(baseline), "iptv")
             output = playlist.read_text(encoding="utf-8")
-            self.assertIn('group-title="New Channels"', output)
+            self.assertIn('group-title="International"', output)
             self.assertIn('tvg-name="Fresh Candidate"', output)
             self.assertIn('tvg-name="Old Queue Row"', output)
             self.assertIn('tvg-id="Fresh.in"', output)
@@ -585,7 +585,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertEqual(path, asset)
             self.assertTrue(path.is_file())
 
-    def test_international_probe_keeps_verified_candidates_in_discovery_queues(self):
+    def test_international_probe_keeps_verified_candidates_in_permanent_groups_and_backup(self):
         import tempfile
         from unittest.mock import patch
         import validate_discovery_run as validation
@@ -604,9 +604,9 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 'https://example.org/world-music-primary.m3u8\n'
             )
             rows = (
-                '#EXTINF:-1 tvg-id="WorldMovie.us" tvg-name="World Movie" tvg-country="US" tvg-content="Movies" tvg-logo="logos/world-movie.svg" group-title="New Channels",World Movie\n'
+                '#EXTINF:-1 tvg-id="WorldMovie.us" tvg-name="World Movie" tvg-country="US" tvg-content="Movies" tvg-logo="logos/world-movie.svg" group-title="International",World Movie\n'
                 'https://example.org/world-movie.m3u8\n'
-                '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-content="Music" tvg-logo="logos/world-music.svg" group-title="New Backups",World Music\n'
+                '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-content="Music" tvg-logo="logos/world-music.svg" group-title="Backup",World Music\n'
                 'https://example.org/world-music.m3u8\n'
             )
             playlist.write_text(prefix + primary + rows, encoding="utf-8")
@@ -625,11 +625,11 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "international")
             output = playlist.read_text(encoding="utf-8")
             self.assertIn('group-title="New Channels"', output)
-            self.assertIn('group-title="New Backups"', output)
+            self.assertIn('group-title="Backup"', output)
             self.assertNotIn('group-title="Backup"', output)
             result = report.read_text(encoding="utf-8")
-            self.assertIn("Verified new primary channels retained in New Channels: 1", result)
-            self.assertIn("Verified alternate streams retained in New Backups: 1", result)
+            self.assertIn("Verified new primary channels added to permanent groups: 1", result)
+            self.assertIn("Verified alternate streams retained in Backup: 1", result)
 
     def test_international_probe_keeps_valid_candidate_without_logo_in_new_channels(self):
         import tempfile
