@@ -82,6 +82,8 @@ def foreign_movie_music_error(a, name, country_code):
         return reason or "not eligible under the foreign Movies/Music-only policy"
     if verified_code != code:
         return f"country identity mismatch (expected {code}, verified {verified_code})"
+    if target == "Adult":
+        return ""
     genre = discovery.infer_genre(policy_attrs, name)
     if genre not in {"Movies", "Music"}:
         return "not a dedicated Movies/Music channel"
