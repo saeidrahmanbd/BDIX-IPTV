@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-12-02T11:36:05+00:00**
+Generated: **2026-12-02T12:11:03+00:00**
 IPTV-Playlist.m3u SHA-256: **f27ddda5daa2a2e788b90bc3b24393b9c04e9dbd78fd68c9610d19123cbb96b1**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1635 |
-| Reachable | 1486 |
-| Failed this check | 149 |
+| Reachable | 1489 |
+| Failed this check | 146 |
 | Persistent failures (3+ consecutive) | 8 |
 
 ### Persistent failures
