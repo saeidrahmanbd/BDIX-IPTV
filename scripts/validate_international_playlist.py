@@ -139,6 +139,7 @@ def genre_group_policy_error(a, name, group):
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Validate International playlist structure and policy.")
     parser.add_argument("--metadata-only", action="store_true", help="Skip country/genre eligibility while IPTV maintenance leaves International structure untouched.")
+    parser.add_argument("--baseline", help="Pre-discovery snapshot; enforce discovery policy only on new rows.")
     args = parser.parse_args(argv)
 
     if not PLAYLIST.is_file():
@@ -175,11 +176,43 @@ def main(argv=None):
     if not blocks:
         raise SystemExit("Playlist contains no channel entries.")
 
+    def block_url(block):
+        return next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
+
+    baseline_pairs = Counter()
+    if args.baseline:
+        baseline_path = Path(args.baseline)
+        if not baseline_path.is_file():
+            raise SystemExit("Pre-discovery baseline snapshot is missing.")
+        baseline_lines = baseline_path.read_text(encoding="utf-8-sig").replace("\r", "").splitlines()
+        baseline_blocks, current = [], None
+        for line in baseline_lines:
+            if line.startswith("#EXTINF:"):
+                if current is not None:
+                    baseline_blocks.append(current)
+                current = [line]
+            elif current is not None:
+                current.append(line)
+        if current is not None:
+            baseline_blocks.append(current)
+        baseline_pairs = Counter(tuple(block) for block in baseline_blocks)
+        current_pairs = [tuple(block) for block in blocks]
+        remaining = iter(current_pairs)
+        for original in baseline_pairs.elements():
+            if not any(candidate == original for candidate in remaining):
+                raise SystemExit("An existing International EXTINF/URL block changed, disappeared, or moved.")
+    new_pair_counts = baseline_pairs.copy()
+
     urls, groups_seen, group_set = [], [], set()
     missing_logos, broken_logos = 0, []
     country_group_labels = {("pakistani" if code == "PK" else discovery.country_group(code).casefold()): code
                             for code in discovery.ISO_CODES if code not in {"BD", "IN"}}
     for block in blocks:
+        pair = tuple(block)
+        is_new = True
+        if new_pair_counts[pair] > 0:
+            new_pair_counts[pair] -= 1
+            is_new = False
         info = block[0]
         a = attrs(info)
         name = (a.get("tvg-name") or info.rsplit(",", 1)[-1]).strip()
@@ -188,7 +221,7 @@ def main(argv=None):
         # International playlist. Legacy/forbidden group titles are structural
         # policy and belong to the dedicated International reorganization
         # workflow; do not block unrelated IPTV metadata repairs on them.
-        if group.casefold() in FORBIDDEN and not args.metadata_only:
+        if group.casefold() in FORBIDDEN and not args.metadata_only and (not args.baseline or is_new):
             raise SystemExit(f"Forbidden legacy/catch-all group remains: {group!r} ({name}).")
         group_key = group.casefold()
         # A dedicated country-group label is itself reliable country evidence.
@@ -197,7 +230,7 @@ def main(argv=None):
         code = country_group_labels.get(group_key)
         if code is None:
             code = discovery.country_code(a)
-        if not args.metadata_only:
+        if not args.metadata_only and (not args.baseline or is_new):
             if group_key in country_group_labels or group_key == "pakistani":
                 # Dedicated country labels are checked against the country-specific policy;
                 # Bangladesh, India and Pakistan are exempt from the general Movies/Music-only rule.
@@ -236,7 +269,7 @@ def main(argv=None):
         ]
         if len(stream_rows) != 1:
             raise SystemExit(f"Expected exactly one URL row for {name!r}; found {len(stream_rows)}.")
-        if group_key in {"new channels", "new backup", "new backups"} and not discovery.safe_url(stream_rows[0]):
+        if group_key in {"new channels", "new backup", "new backups"} and (not args.baseline or is_new) and not discovery.safe_url(stream_rows[0]):
             raise SystemExit(f"Manual-review queue contains an unsafe or tokenized URL: {name!r}.")
         urls.append(normalized_stream_url(stream_rows[0]))
 
@@ -245,6 +278,8 @@ def main(argv=None):
             missing_logos += 1
             # Missing authentic art is not a reason to discard a valid review candidate.
             # External or broken logo references remain prohibited below.
+            continue
+        if args.baseline and not is_new:
             continue
         if logo.startswith("logos/"):
             rel = unquote(logo[len("logos/"):].split("?", 1)[0].split("#", 1)[0])
@@ -257,7 +292,9 @@ def main(argv=None):
         if root not in target.parents or not target.is_file():
             broken_logos.append((name, logo))
 
-    duplicates = [url for url, count in Counter(urls).items() if count > 1]
+    url_counts = Counter(urls)
+    baseline_url_counts = Counter(normalized_stream_url(block_url(pair)) for pair, count in baseline_pairs.items() for _ in range(count) if block_url(pair))
+    duplicates = [url for url, count in url_counts.items() if count > baseline_url_counts[url] and count > 1]
     if duplicates:
         raise SystemExit(f"Duplicate stream URL records: {len(duplicates)}.")
     if broken_logos:
