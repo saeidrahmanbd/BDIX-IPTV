@@ -609,6 +609,20 @@ def apply_results(text, results, history, check_date):
                 elif state == "fail":
                     rec["last_failure_date"] = check_date
                 action = action if action == "restored-protected-adult" else "protected-adult-diagnostic"
+            elif current.casefold() == "not playing":
+                # Not Playing is an owner-controlled holding category. Keep its rows
+                # out of Review and exempt them from automatic retirement; health is
+                # recorded for diagnostics, but the owner controls promotion/removal.
+                rec["original_group"] = "Not Playing"
+                rec["consecutive_failures"] = 0
+                rec["consecutive_inconclusive"] = 0
+                rec["auto_review"] = False
+                rec["last_status"] = state
+                if state == "ok":
+                    rec["last_ok_date"] = check_date
+                elif state == "fail":
+                    rec["last_failure_date"] = check_date
+                action = "owner-not-playing-preserved"
             elif state == "ok":
                 if current.casefold() == REVIEW.casefold():
                     original = rec.get("original_group", "")
