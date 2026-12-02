@@ -23,13 +23,16 @@ def load_order():
 def merge_order(present_groups):
     baseline = load_order()
     present = set(present_groups)
-    obsolete = sorted(
-        group for group in present
-        if str(group).strip().casefold() in {"new channels", "new backup", "new backups"}
+    # Legacy queue rows can still exist in an older playlist snapshot while
+    # reorganization migrates them. Never include those queue labels in the
+    # permanent registry; validate_order rejects any registry that retains them.
+    obsolete = {"new channels", "new backup", "new backups"}
+    additions = sorted(
+        (present - set(baseline)) - {
+            group for group in present if str(group).strip().casefold() in obsolete
+        },
+        key=str.casefold,
     )
-    if obsolete:
-        raise SystemExit("Obsolete International discovery queues are not publishable: " + ", ".join(obsolete))
-    additions = sorted(present - set(baseline), key=str.casefold)
     return baseline + additions
 
 
