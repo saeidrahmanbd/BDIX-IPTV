@@ -246,6 +246,20 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertNotIn('group-title="Review"', output)
         self.assertEqual(events[0]["action"], "restored-to-primary")
 
+    def test_not_playing_owner_rows_are_never_auto_reviewed_or_retired(self):
+        source = self.playlist(
+            row(name="Owner Held Stream", group="Not Playing", url="https://example.test/owner-held.m3u8")
+        )
+        output, history = source, {}
+        for day in range(7, 11):
+            output, history, events = apply(
+                output, "fail", history, f"2026-11-{day:02d}", status=404, reason="HTTP 404"
+            )
+            self.assertIn('group-title="Not Playing"', output)
+            self.assertNotIn('group-title="Review"', output)
+            self.assertFalse(next(iter(history["entries"].values()))["removed"])
+            self.assertEqual(events[0]["action"], "owner-not-playing-preserved")
+
     def test_recovered_new_channel_returns_to_new_channels_queue(self):
         url = "https://example.test/world-movie.m3u8"
         info = (
