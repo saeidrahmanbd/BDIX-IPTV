@@ -619,7 +619,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
     def test_metadata_only_validator_allows_review_queue_until_reorganization(self):
         import json
         baseline = intl_validator.group_order_policy.load_order()
-        registry = baseline + ["International Movies", "New Backups", "New Channels"]
+        registry = baseline + ["International Movies"]
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             logos = root / "logos"
