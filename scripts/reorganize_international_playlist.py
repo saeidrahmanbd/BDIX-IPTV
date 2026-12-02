@@ -260,6 +260,13 @@ def classify(a, name, group, country, promote_backup=False):
     if group_key in BACKUP_GROUPS and not promote_backup:
         return "Backup", infer_kind(name, group, a), None
 
+    # Reject obvious test/VOD/radio identities even when a source has assigned
+    # them a country group; a country label must not legitimize non-TV content.
+    if not name or re.fullmatch(r"(?:\\d+|n/?a|unknown|test|demo|sample|placeholder|new channel|unnamed|no name|not available)", name, re.I):
+        return None, None, "non-real/test channel"
+    if discovery.BAD_NAME_RE.search(name):
+        return None, None, "test/VOD/non-TV name"
+
     # Adult is handled below as a protected category. Travelxp is the sole
     # explicitly approved legacy-group exception and is handled before the
     # general curated-group preservation rule.
