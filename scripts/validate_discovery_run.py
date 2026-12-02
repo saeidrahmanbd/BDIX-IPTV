@@ -728,6 +728,10 @@ def final_mode(playlist, report, baseline, mode):
     new_backup = [
         entry for entry in new_entries
         if entry["group"].casefold() in backup_groups
+        or (
+            entry["group"].casefold() == "review"
+            and entry["attrs"].get("x-discovery-hold-reason") == "unverified-backup-stream"
+        )
     ]
     primary_counts = Counter(identity(entry) for entry in new_primary if identity(entry))
     duplicate_primary = sorted(key for key, count in primary_counts.items() if count > 1)
