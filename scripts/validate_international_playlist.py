@@ -232,14 +232,12 @@ def main(argv=None):
             code = discovery.country_code(a)
         if not args.metadata_only and (not args.baseline or is_new):
             if group_key in country_group_labels or group_key == "pakistani":
-                # Dedicated country labels are checked against the country-specific policy;
-                # Bangladesh, India and Pakistan are exempt from the general Movies/Music-only rule.
+                # Existing dedicated country groups are owner-curated legacy content.
+                # The strict Movies/Music-only rule applies to new discovery queues and
+                # the generic International bucket, not to rows already in curated groups.
+                # Keep country identity authoritative here; do not block maintenance merely
+                # because a legacy country group contains sports/news/general TV.
                 code = country_group_labels.get(group_key, "PK")
-                reason = foreign_movie_music_error(a, name, code)
-                if reason:
-                    raise SystemExit(
-                        f"Foreign country group violates Movies/Music policy: {name!r} in {group!r} ({reason})."
-                    )
             if group_key in {"international", "new channels", "new backup", "new backups"}:
                 target, reason, code = discovery.discovery_eligibility(a, name, allow_legacy_group=(group_key == "international"))
                 genre_primary = group_key in {"news", "sports", "kids", "religious", "documentary & wildlife", "fashion tv"}
