@@ -418,6 +418,11 @@ def should_current_run_execute(
 
     others = [run for run in todays if int(run.get("id") or -1) != current_id]
     manual = str(event or "").casefold() == "workflow_dispatch"
+    owner_check = (
+        watchdog_run_blocks_retry
+        if workflow_file in {"epg-refresh.yml", "international-stream-health.yml", "iptv-maintenance.yml"}
+        else run_blocks_retry
+    )
     active_others = [run for run in others if is_active_production_run(run)]
     if manual:
         # Logo localization has its own shared main-branch writer concurrency
@@ -447,12 +452,7 @@ def should_current_run_execute(
         )
         return not any(owner_check(run, client, workflow_file) for run in prior_scheduled)
 
-    owner_check = (
-        watchdog_run_blocks_retry
-        if workflow_file in {"epg-refresh.yml", "international-stream-health.yml", "iptv-maintenance.yml"}
-        else run_blocks_retry
-    )
-    # EPG has a fixed 06:10 Asia/Dhaka daily refresh, after playlist maintenance.
+    # EPG has a fixed 06:07 Asia/Dhaka daily refresh, after playlist maintenance.
     # Same-day runs are deduplicated by their input revision.
     if workflow_file == "epg-refresh.yml":
         scheduled_others = sorted(
