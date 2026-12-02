@@ -325,11 +325,11 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
 
     def test_indian_genres_take_precedence_over_country_group(self):
         examples = [
-            ("Aaj Tak", "News", "AajTak.in", "News"),
-            ("Madani TV", "Religious", "MadaniTV.in", "Religious"),
-            ("Peace TV", "Religious", "PeaceTV.in", "Religious"),
-            ("Education TV", "Education", "EducationTV.in", "Indian Entertainment"),
-            ("DD Gyan Darshan", "General", "GyanDarshan.in", "Religious"),
+            ("Aaj Tak", "News", "AajTak.in", "Review"),
+            ("Madani TV", "Religious", "MadaniTV.in", "Review"),
+            ("Peace TV", "Religious", "PeaceTV.in", "Review"),
+            ("Education TV", "Education", "EducationTV.in", "Review"),
+            ("DD Gyan Darshan", "General", "GyanDarshan.in", "Review"),
             ("Cartoon Network", "Kids", "CartoonNetwork.in", "Kids"),
             ("Pogo", "Kids", "Pogo.in", "Kids"),
             ("DD Sports", "Sports", "DDSports.in", "Sports"),
@@ -338,6 +338,17 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         for name, group, tvg_id, expected in examples:
             with self.subTest(name=name):
                 self.assertEqual(self.classify(name, group, "IN", tvg_id)[0], expected)
+
+    def test_indian_news_in_curated_indian_bangla_group_is_quarantined(self):
+        attrs = {
+            "group-title": "Indian Bangla",
+            "tvg-country": "IN",
+            "tvg-id": "TV9Bangla.in@SD",
+        }
+        self.assertEqual(
+            reorg.classify(attrs, "TV9 Bangla", "Indian Bangla", "IN"),
+            ("Review", None, None),
+        )
 
     def test_indian_documentary_legacy_rows_are_quarantined_before_curated_group_preservation(self):
         attrs = {
