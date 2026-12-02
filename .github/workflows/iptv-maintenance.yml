@@ -297,7 +297,7 @@ jobs:
             # Validate International metadata only after all final mutations.
             python scripts/validate_international_playlist.py --metadata-only
           }
-          for attempt in 1 2 3; do
+          for attempt in 1 2 3 4 5; do
             git fetch origin main
             git reset --hard origin/main
             git clean -fd
@@ -359,7 +359,7 @@ jobs:
             if git diff --cached --quiet; then echo 'No maintenance changes to publish.'; exit 0; fi
             git commit -m 'Run IPTV playlist maintenance'
             if git push origin HEAD:main; then exit 0; fi
-            sleep 3
+            sleep 5
           done
           exit 1
       - name: Publish fresh dashboard diagnostics after blocked maintenance
