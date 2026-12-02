@@ -570,6 +570,15 @@ def main():
         if row["country"] not in {"BD", "IN", "PK"} and inferred_kind in {"movie", "music"}:
             candidate_attrs["tvg-content"] = "Movies" if inferred_kind == "movie" else "Music"
         candidate_attrs["group-title"] = "International"
+        if original_group in {"new backup", "new backups"}:
+            eligible_target, eligibility_reason, _ = discovery.discovery_eligibility(candidate_attrs, row["name"])
+            if eligible_target is None:
+                row["group"] = "Review"
+                row["was_backup"] = False
+                row["promoted_orphan"] = False
+                primary.append(row)
+                unresolved_orphans_retained += 1
+                continue
         target, kind, reason = classify(
             candidate_attrs, row["name"], row["original_group"], row["country"], promote_backup=True
         )
