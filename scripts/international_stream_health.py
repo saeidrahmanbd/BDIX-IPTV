@@ -309,7 +309,7 @@ def validate_metadata_preservation(before_text, after_text, removed_urls):
 
 
 def validate_rendered_playlist(playlist_text):
-    """Validate safe playlist structure and the canonical Review/discovery tail."""
+    """Validate safe playlist structure and the canonical International category order."""
     preamble, blocks = parse(playlist_text)
     registry_lines = [
         line for line in preamble
@@ -418,7 +418,7 @@ def _primary_identity_state(blocks):
 def _review_recovery_target(info: str, original_group: str,
                             primary_keys: set[tuple[str, str, str]],
                             country_ids: dict[str, set[str]]) -> str | None:
-    """Classify a working Review stream, preserving discovery-queue origin."""
+    """Classify a working Review stream into a permanent group or Backup."""
     original_key = (original_group or "").strip().casefold()
     # Legacy Not Playing rows were renamed to the manual Review holding group.
     # A successful probe must not silently promote owner-held rows out of Review.
@@ -595,9 +595,6 @@ def apply_results(text, results, history, check_date):
             }
             entries[key] = rec
 
-        # If a curated row is deliberately returned to a discovery queue, that
-        # queue becomes its recovery destination even when older history recorded
-        # a previous primary/Backup group.
 
         action = "unchanged"
         # Adult is a protected collection, not a health-retirement queue. Also
@@ -958,7 +955,7 @@ def reconcile_published_recovery_report(playlist_text, report_text, history):
     if not metric_pattern.search(section[0]):
         raise ValueError("Published recovery total is missing during policy reconciliation")
     prefix = metric_pattern.sub(
-        f"- Restored from Review to primary/Backup/discovery queue: **{len(restored)}**",
+        f"- Restored from Review to primary/Backup: **{len(restored)}**",
         section[0],
         count=1,
     )
