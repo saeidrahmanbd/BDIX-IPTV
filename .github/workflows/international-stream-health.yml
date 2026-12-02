@@ -6,6 +6,7 @@ concurrency:
   group: international-stream-health-${{ github.ref }}
   cancel-in-progress: false
 # [manual-international-health] Verify Indian documentary quarantine after policy fix on 2026-12-02.
+# [manual-international-health] Run one real post-EPG health reconciliation after quarantine fix (2026-12-02).
 # Daily playback validation and three-consecutive-day retirement for the International playlist.
 on:
   # Run a fresh validation when the health policy, checker or its regression tests change.
