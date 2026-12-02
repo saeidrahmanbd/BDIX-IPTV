@@ -398,12 +398,12 @@ def probe_mode(playlist, report, baseline, mode):
             verified_starts.add(e["start"])
         else:
             inconclusive_starts.add(e["start"])
-            if e["group"].casefold() in {"new backup", "new backups", "adult"}:
+            if (e["group"].casefold() in {"new backup", "new backups", "adult"} or mode == "international"):
             # Unverified alternates and Adult discovery candidates are held for review.
 
                 current = update_lines.get(e["start"], e["extinf"])
                 current = discovery.set_attr(current, "group-title", "Review")
-                hold_reason = "unverified-backup-stream" if e["group"].casefold() in {"new backup", "new backups"} else "unverified-special-primary"
+                hold_reason = ("unverified-backup-stream" if e["group"].casefold() in {"new backup", "new backups", "backup", "backups"} else "inconclusive-new-international-discovery" if mode == "international" else "unverified-special-primary")
                 current = discovery.set_attr(current, "x-discovery-hold-reason", hold_reason)
                 update_lines[e["start"]] = current
                 if hold_reason == "unverified-backup-stream":
