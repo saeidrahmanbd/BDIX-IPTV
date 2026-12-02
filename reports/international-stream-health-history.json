@@ -75,11 +75,11 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01",
+      "last_ok_date": "2026-12-02",
       "last_failure_date": "2026-11-13",
-      "consecutive_inconclusive": 1
+      "consecutive_inconclusive": 0
     },
     "c2dc98be633fae580787cf7b85b965111c9c763fc76f0dbf009838ac9fc59890": {
       "name": "Bangla TV",
@@ -10204,12 +10204,12 @@
       "tvg_id": "AFNTV.ir@SD",
       "country": "IR",
       "original_group": "Iran",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01",
+      "last_ok_date": "2026-12-02",
       "last_failure_date": "2026-12-02",
       "consecutive_inconclusive": 0
     },
@@ -24500,11 +24500,11 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01",
+      "last_ok_date": "2026-12-02",
       "last_failure_date": "2026-12-01",
-      "consecutive_inconclusive": 1
+      "consecutive_inconclusive": 0
     },
     "af4cab1808915ffa2933bf210c8cd07309bd6d70542a282fc0a16ac37617fa85": {
       "name": "Madani TV",
@@ -24540,11 +24540,11 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01",
+      "last_ok_date": "2026-12-02",
       "last_failure_date": "2026-11-08",
-      "consecutive_inconclusive": 1
+      "consecutive_inconclusive": 0
     },
     "ef4b8a0554a0c48daff5ae2406c5914948c8e23cae15a324fbd4cc727f94d640": {
       "name": "Makkah TV",
@@ -27132,10 +27132,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01",
-      "consecutive_inconclusive": 1
+      "last_ok_date": "2026-12-02",
+      "consecutive_inconclusive": 0
     },
     "99912825e9b7ca8d72e3c42e1c66cc42c9d19146eb13d02e9a14994f65287146": {
       "name": "T Sports 7",
@@ -33984,12 +33984,12 @@
       "tvg_id": "AsianetMiddleEast.in@SD",
       "country": "IN",
       "original_group": "Indian Entertainment",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01",
+      "last_ok_date": "2026-12-02",
       "last_failure_date": "2026-12-02",
       "consecutive_inconclusive": 0
     },
@@ -34800,12 +34800,12 @@
       "tvg_id": "JaihindTV.in@SD",
       "country": "IN",
       "original_group": "Indian Entertainment",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01",
+      "last_ok_date": "2026-12-02",
       "last_failure_date": "2026-12-02",
       "consecutive_inconclusive": 0
     },
@@ -39141,11 +39141,11 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01",
+      "last_ok_date": "2026-12-02",
       "last_failure_date": "2026-11-27",
-      "consecutive_inconclusive": 1
+      "consecutive_inconclusive": 0
     },
     "cd1548c6b26d7cb1be2835e217af1250f21fe5224070a6df1269eb9e74b45e29": {
       "name": "Peace TV Bangla",
@@ -45646,13 +45646,12 @@
       "country": "RU",
       "original_group": "Review",
       "auto_review": false,
-      "consecutive_failures": 3,
+      "consecutive_failures": 1,
       "consecutive_inconclusive": 0,
-      "last_checked_date": "2026-11-28",
+      "last_checked_date": "2026-12-02",
       "last_status": "fail",
-      "removed": true,
-      "last_failure_date": "2026-11-28",
-      "removed_date": "2026-11-28"
+      "removed": false,
+      "last_failure_date": "2026-12-02"
     },
     "a593054456aaa0ad716b13071e5f71547a360be0a7b2c5aefc001ef742f4f93b": {
       "name": "CEACOM TV [ ]",
@@ -46052,10 +46051,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01",
-      "consecutive_inconclusive": 1
+      "last_ok_date": "2026-12-02",
+      "consecutive_inconclusive": 0
     },
     "88f355e552a4f7adcfd53a53f5fff3fe1ce47eec013aa36b6a510e41cd8403f3": {
       "name": "Vision 24",
@@ -46494,10 +46493,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01",
-      "consecutive_inconclusive": 1
+      "last_ok_date": "2026-12-02",
+      "consecutive_inconclusive": 0
     },
     "1f7eeee0f16e15690209a8a0378f5a6aafe9bd8e2c6b4abaee305ef1ad4acfab": {
       "name": "YTV",
@@ -47282,10 +47281,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01",
-      "consecutive_inconclusive": 1
+      "last_ok_date": "2026-12-02",
+      "consecutive_inconclusive": 0
     },
     "98f9bfd3b84c797a67873aeb30f182e460ecfdc9bba5ed5fdc3a3a129d634c93": {
       "name": "Azan TV",
@@ -47375,10 +47374,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01",
-      "consecutive_inconclusive": 1
+      "last_ok_date": "2026-12-02",
+      "consecutive_inconclusive": 0
     },
     "6a3e1c58fbdb0475942d9bbed358633f6e02a782b390c062b64d1f54e6d0b0b3": {
       "name": "The Q India",
@@ -52323,11 +52322,11 @@
       "original_group": "Canada",
       "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 1,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01"
+      "last_ok_date": "2026-12-02"
     },
     "eac4d16995f4a7f115521187455132be69acbfea3174a36a237c647c8afc15b2": {
       "name": "Eawaz TV",
@@ -53466,13 +53465,13 @@
       "tvg_id": "MusicInformationChannel.id@SD",
       "country": "ID",
       "original_group": "International",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01",
+      "last_ok_date": "2026-12-02",
       "last_failure_date": "2026-12-02"
     },
     "2242287a115526de70eadfddc7e7eabb67c745a28227327b061922bad12b55ec": {
@@ -58274,11 +58273,11 @@
       "original_group": "Backup",
       "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 1,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01"
+      "last_ok_date": "2026-12-02"
     },
     "4e64260a2a6ad8b16b040694703a568d15ee75b6aa25cad28da1cffeca2e393b": {
       "name": "JA TV",
@@ -58673,11 +58672,11 @@
       "original_group": "Backup",
       "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 1,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-02",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01"
+      "last_ok_date": "2026-12-02"
     },
     "6d18c0a756e867f7b629be0edff69d61a8465c1609e4779e7950139b61d80322": {
       "name": "NTV",
