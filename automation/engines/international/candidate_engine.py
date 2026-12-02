@@ -1,6 +1,7 @@
 """International playlist candidate group mover; no deletion, file writes or publication."""
 from __future__ import annotations
 import re
+import json
 from dataclasses import dataclass
 from automation.core.playlist_contract import parse_rows, ATTR_RE
 from automation.engines.iptv.candidate_engine import DiscoveryCandidate
@@ -119,47 +120,73 @@ def build_candidate(baseline_text: str, changes: list[GroupChange],
     return candidate
 
 
+def _channel_keys(extinf: str) -> set[str]:
+    attrs = dict(ATTR_RE.findall(extinf))
+    keys = {
+        value.strip().casefold()
+        for value in (attrs.get("tvg-id", ""), attrs.get("channel-id", ""))
+        if value.strip()
+    }
+    name = (attrs.get("tvg-name") or extinf.rsplit(",", 1)[-1]).strip().casefold()
+    name = re.sub(r"\\b(?:backup|uhd|fhd|hd|sd|4k|1080p|720p|576p|480p)\\b", " ", name)
+    name_key = re.sub(r"[^a-z0-9]+", "", name)
+    if name_key:
+        keys.add("name:" + name_key)
+    return keys
+
+
 def assert_international_existing_rows_preserved(before: str, after: str,
                                                   allowed_removed_identities: set[str] | tuple[str,...] = ()) -> None:
-    """Preserve old rows in order; allow only policy-authorized removals and group-only changes."""
-    old_rows,new_rows=parse_rows(before),parse_rows(after)
-    allowed={identity.strip().casefold() for identity in allowed_removed_identities}
-    old_identity_counts={}
+    """Preserve every old row in order while permitting safe permanent-group additions."""
+    old_rows, new_rows = parse_rows(before), parse_rows(after)
+    allowed = {identity.strip().casefold() for identity in allowed_removed_identities}
+    old_identity_counts = {}
     for row in old_rows:
-        identity=dict(ATTR_RE.findall(row.extinf)).get("tvg-id","").strip().casefold()
-        old_identity_counts[identity]=old_identity_counts.get(identity,0)+1
-    if any(old_identity_counts.get(identity,0)!=1 for identity in allowed):
+        identity = dict(ATTR_RE.findall(row.extinf)).get("tvg-id", "").strip().casefold()
+        old_identity_counts[identity] = old_identity_counts.get(identity, 0) + 1
+    if any(old_identity_counts.get(identity, 0) != 1 for identity in allowed):
         raise ValueError("removal identity must match exactly one existing International row")
 
     def stable_signature(row):
-        normalized=GROUP_RE.sub('group-title="__GROUP__"',row.extinf,count=1)
-        return normalized,row.url
+        return GROUP_RE.sub('group-title="__GROUP__"', row.extinf, count=1), row.url
 
-    old_index=0
-    review_queues={"New Channels","New Backups"}
-    old_urls={row.url for row in old_rows}
-    new_urls=set()
-    removed_seen=set()
+    old_index = 0
+    removed_seen = set()
+    old_urls = {row.url for row in old_rows}
+    added_urls = set()
+    forbidden = {"new channels", "new backups", "new backup"}
+    represented = set()
+    for row in old_rows:
+        if row.group.strip().casefold() not in {"backup", "backups", "review", "adult", "not playing", "test"}:
+            represented.update(_channel_keys(row.extinf))
     for row in new_rows:
-        while old_index < len(old_rows):
-            old_identity=dict(ATTR_RE.findall(old_rows[old_index].extinf)).get("tvg-id","").strip().casefold()
+        if old_index < len(old_rows):
+            old = old_rows[old_index]
+            old_identity = dict(ATTR_RE.findall(old.extinf)).get("tvg-id", "").strip().casefold()
             if old_identity in allowed:
                 removed_seen.add(old_identity)
                 old_index += 1
-            else:
-                break
-        if old_index < len(old_rows) and stable_signature(row)==stable_signature(old_rows[old_index]):
-            old_index += 1
-            continue
-        if row.url in old_urls or row.url in new_urls:
+                if old_index < len(old_rows):
+                    old = old_rows[old_index]
+            if old_index < len(old_rows) and stable_signature(row) == stable_signature(old_rows[old_index]):
+                old_index += 1
+                continue
+        group = row.group.strip()
+        if group.casefold() in forbidden:
+            raise ValueError("International candidate contains an obsolete discovery queue")
+        if row.url in old_urls or row.url in added_urls:
             raise ValueError("International candidate duplicated or displaced an existing stream URL")
-        if row.group.strip() not in review_queues:
-            raise ValueError("International candidate added a row outside manual-review queues")
-        new_urls.add(row.url)
+        if group.casefold() in {"backup", "backups"}:
+            keys = _channel_keys(row.extinf)
+            if not keys.intersection(represented):
+                raise ValueError("International Backup candidate has no represented primary identity")
+        else:
+            represented.update(_channel_keys(row.extinf))
+        added_urls.add(row.url)
     while old_index < len(old_rows):
-        old_identity=dict(ATTR_RE.findall(old_rows[old_index].extinf)).get("tvg-id","").strip().casefold()
-        if old_identity in allowed:
-            removed_seen.add(old_identity)
+        identity = dict(ATTR_RE.findall(old_rows[old_index].extinf)).get("tvg-id", "").strip().casefold()
+        if identity in allowed:
+            removed_seen.add(identity)
             old_index += 1
         else:
             break
@@ -168,6 +195,101 @@ def assert_international_existing_rows_preserved(before: str, after: str,
     if removed_seen != allowed:
         raise ValueError("International candidate removal list does not match the removed rows")
 
+
+def append_discovery_candidates(playlist_text: str,
+                                discoveries: list[DiscoveryCandidate]) -> str:
+    """Insert primaries into permanent groups and verified alternates into Backup."""
+    if not discoveries:
+        return playlist_text
+    newline = "\\r\\n" if "\\r\\n" in playlist_text else "\\n"
+    lines = playlist_text.splitlines(keepends=True)
+    rows = parse_rows(playlist_text)
+    seen_urls = {row.url for row in rows}
+    registry_index = next(
+        (i for i, line in enumerate(lines) if line.lstrip().startswith("#PLAYLIST-STUDIO-CATEGORIES:")),
+        None,
+    )
+    if registry_index is None:
+        raise ValueError("International playlist is missing its category registry")
+    try:
+        registry = json.loads(lines[registry_index].split(":", 1)[1].strip())
+    except (IndexError, json.JSONDecodeError) as exc:
+        raise ValueError("International category registry is invalid") from exc
+    forbidden = {"new channels", "new backups", "new backup"}
+    if any(str(group).strip().casefold() in forbidden for group in registry):
+        raise ValueError("International category registry contains obsolete discovery queues")
+
+    pending = []
+    represented = set()
+    for row in rows:
+        if row.group.strip().casefold() not in {"backup", "backups", "review", "adult", "not playing", "test"}:
+            represented.update(_channel_keys(row.extinf))
+    for item in discoveries:
+        url = item.url.strip()
+        extinf = item.extinf.strip()
+        if not url.startswith(("http://", "https://")):
+            raise ValueError("discovery URL must be HTTP(S)")
+        if not extinf.startswith("#EXTINF:") or "\\n" in extinf or "\\r" in extinf or "\\n" in url or "\\r" in url:
+            raise ValueError("discovery record must be a valid single-line M3U pair")
+        group = dict(ATTR_RE.findall(extinf)).get("group-title", "").strip()
+        if group.casefold() in forbidden or not group or group.casefold() in {"review", "adult"}:
+            raise ValueError("International discovery must target a permanent group or Backup")
+        if item.backup and group.casefold() != "backup":
+            raise ValueError("International alternate streams must be assigned to Backup")
+        if not item.backup and group.casefold() in {"backup", "backups"}:
+            raise ValueError("International primary discovery cannot be assigned to Backup")
+        if url in seen_urls:
+            continue
+        keys = _channel_keys(extinf)
+        if item.backup and not keys.intersection(represented):
+            raise ValueError("International Backup candidate has no represented primary identity")
+        if not item.backup:
+            represented.update(keys)
+        pending.append((group, extinf, url))
+        seen_urls.add(url)
+
+    if not pending:
+        return playlist_text
+
+    additions = {group for group, _, _ in pending}
+    extras = sorted(additions - set(registry), key=str.casefold)
+    registry.extend(extras)
+    lines[registry_index] = "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry, ensure_ascii=False) + newline
+    rank = {str(group): index for index, group in enumerate(registry)}
+
+    # Insert each row into its registered contiguous category block. For a new
+    # category, insert immediately before the first later-ranked group.
+    for group in registry:
+        group_items = [(extinf, url) for target, extinf, url in pending if target == group]
+        if not group_items:
+            continue
+        extinf_indexes = [
+            i for i, line in enumerate(lines)
+            if line.lstrip().startswith("#EXTINF:")
+            and dict(ATTR_RE.findall(line.rstrip("\\r\\n"))).get("group-title", "").strip() == group
+        ]
+        if extinf_indexes:
+            last = extinf_indexes[-1]
+            insert_at = next(
+                (i for i in range(last + 1, len(lines)) if lines[i].lstrip().startswith("#EXTINF:")),
+                len(lines),
+            )
+        else:
+            target_rank = rank[group]
+            insert_at = next(
+                (i for i, line in enumerate(lines)
+                 if line.lstrip().startswith("#EXTINF:")
+                 and rank.get(dict(ATTR_RE.findall(line.rstrip("\\r\\n"))).get("group-title", "").strip(), len(rank)) > target_rank),
+                len(lines),
+            )
+        block = [value for extinf, url in group_items for value in (extinf + newline, url + newline)]
+        if insert_at == len(lines) and lines and not lines[-1].endswith(("\\n", "\\r")):
+            lines[-1] += newline
+        lines[insert_at:insert_at] = block
+
+    candidate = "".join(lines)
+    assert_international_existing_rows_preserved(playlist_text, candidate)
+    return candidate
 
 CATEGORY_ORDER = [
     "Bangladesh","Indian Bangla","Indian Movies","Indian Music","Indian Entertainment",
