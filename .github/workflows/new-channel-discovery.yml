@@ -13,6 +13,9 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/new-channel-discovery.yml'
+      - 'config/iptv-group-order.json'
+      - 'scripts/iptv_group_order.py'
+      - 'tests/test_iptv_group_order.py'
       - 'scripts/discover_bd_in_new_queues.py'
       - 'scripts/run_bd_discovery_with_policy.py'
       - 'scripts/validate_discovery_run.py'
@@ -95,6 +98,10 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_discovery_report_order.py'
       - name: Test report freshness helpers
         run: python -m unittest discover -s tests -p 'test_report_freshness.py'
+      - name: Test permanent IPTV group order
+        run: |
+          python -m unittest discover -s tests -p 'test_iptv_group_order.py'
+          python scripts/iptv_group_order.py
       - name: Discover Bangladesh, India and Pakistan candidates into manual-review queues
         run: python scripts/run_bd_discovery_with_policy.py
       - name: Probe only newly discovered streams; retain uncertain or incomplete candidates
@@ -106,6 +113,8 @@ jobs:
         run: python scripts/validate_discovery_run.py finalize IPTV-Playlist.m3u reports/iptv-channel-discovery.md /tmp/IPTV-Playlist.before.m3u iptv
       - name: Verify owner-curated rows before publishing discovery queues
         run: python scripts/protect_main_playlist.py verify IPTV-Playlist.m3u /tmp/iptv-owner-protection.json
+      - name: Validate permanent IPTV group order before publishing discovery queues
+        run: python scripts/iptv_group_order.py
       - name: Commit discovery queue additions only
         shell: bash
         run: |
