@@ -225,7 +225,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertNotIn('group-title="Review"', output)
         self.assertEqual(events[0]["action"], "restored-to-primary")
 
-    def test_recovered_owner_not_playing_group_is_preserved(self):
+    def test_recovered_owner_legacy_group_remains_in_review(self):
         url = "https://example.test/owner-hold.m3u8"
         info = (
             '#EXTINF:-1 tvg-id="OwnerHold.xx" tvg-name="Owner Hold" '
@@ -242,9 +242,9 @@ class InternationalStreamHealthTests(unittest.TestCase):
         output, _, events = apply(
             source, "ok", history, "2026-11-25", status=200, reason="Media bytes received"
         )
-        self.assertIn('group-title="Not Playing"', output)
-        self.assertNotIn('group-title="Review"', output)
-        self.assertEqual(events[0]["action"], "restored-to-primary")
+        self.assertIn('group-title="Review"', output)
+        self.assertNotIn('group-title="Not Playing"', output)
+        self.assertEqual(events[0]["action"], "owner-review-preserved")
 
     def test_not_playing_owner_rows_are_never_auto_reviewed_or_retired(self):
         source = self.playlist(
