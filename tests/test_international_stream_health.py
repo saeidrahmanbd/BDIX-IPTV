@@ -73,7 +73,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         key = health.stream_key(info, url)
         history = {"entries": {key: {
             "name": "Recovered Movie", "tvg_id": "testmovie.us", "country": "US",
-            "original_group": "International Movies", "auto_review": True,
+            "original_group": "International", "auto_review": True,
             "consecutive_failures": 1, "last_checked_date": "2026-11-07",
             "last_status": "fail", "removed": False,
         }}, "removed": []}
@@ -90,7 +90,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         key = health.stream_key(info, url)
         _, history, events = apply(source, "fail", {}, "2026-11-08", status=404, reason="HTTP 404")
         event = dict(events[0], stream_key=key, action="restored-to-primary",
-                     group_before="Review", group_after="International Movies")
+                     group_before="Review", group_after="International")
         report = health.build_report([event], history, "2026-11-08", "2026-11-08T00:00:00+00:00", 1)
         with self.assertRaisesRegex(ValueError, "successful media probe"):
             health.validate_recovery_accounting(source, source, [event], report)
@@ -101,7 +101,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         key = health.stream_key(info, url)
         history = {"entries": {key: {
             "name": "Counted Movie", "tvg_id": "testmovie.us", "country": "US",
-            "original_group": "International Movies", "auto_review": True,
+            "original_group": "International", "auto_review": True,
             "consecutive_failures": 1, "last_checked_date": "2026-11-07",
             "last_status": "fail", "removed": False,
         }}, "removed": []}
@@ -109,7 +109,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         report = health.build_report(events, history, "2026-11-08", "2026-11-08T00:00:00+00:00", 1)
         with self.assertRaisesRegex(ValueError, "Published recovery total"):
             health.validate_recovery_accounting(source, updated, events, report.replace("Restored from Review to permanent primary group/Backup: **1**", "Restored from Review to permanent primary group/Backup: **0**"))
-        wrong_destination = updated.replace('group-title="International Movies"', 'group-title="Review"')
+        wrong_destination = updated.replace('group-title="International"', 'group-title="Review"')
         with self.assertRaisesRegex(ValueError, "destination"):
             health.validate_recovery_accounting(source, wrong_destination, events, report)
 
@@ -119,14 +119,14 @@ class InternationalStreamHealthTests(unittest.TestCase):
         key = health.stream_key(info, url)
         history = {"entries": {key: {
             "name": "Final Movie", "tvg_id": "testmovie.us", "country": "US",
-            "original_group": "International Movies", "auto_review": True,
+            "original_group": "International", "auto_review": True,
             "consecutive_failures": 1, "last_checked_date": "2026-11-07",
             "last_status": "fail", "removed": False,
         }}, "removed": []}
         updated, history, events = apply(source, "ok", history, "2026-11-08", status=200, reason="Media bytes received")
         report = health.build_report(events, history, "2026-11-08", "2026-11-08T00:00:00+00:00", 1)
         self.assertEqual(health.validate_published_recovery_report(updated, report, history), 1)
-        wrong_group = updated.replace('group-title="International Movies"', 'group-title="Review"')
+        wrong_group = updated.replace('group-title="International"', 'group-title="Review"')
         with self.assertRaisesRegex(ValueError, "absent from the final playlist"):
             health.validate_published_recovery_report(wrong_group, report, history)
         bad_history = {"entries": {key: dict(history["entries"][key], last_status="inconclusive")}}
@@ -352,7 +352,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         key = health.stream_key(info, url)
         history = {"entries": {key: {
             "name": "Restored Before Retirement", "tvg_id": "testmovie.us", "country": "US",
-            "original_group": "International Movies", "auto_review": True,
+            "original_group": "International", "auto_review": True,
             "consecutive_failures": 2, "consecutive_inconclusive": 0,
             "last_checked_date": "2026-11-08", "last_status": "fail",
             "removed": False,
@@ -459,7 +459,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         key = health.stream_key(info, url)
         history = {"entries": {key: {
             "name": "Example Movie", "tvg_id": "testmovie.us", "country": "US",
-            "original_group": "International Movies", "auto_review": True,
+            "original_group": "International", "auto_review": True,
             "consecutive_failures": 0, "consecutive_inconclusive": 0,
             "last_checked_date": "2026-11-08", "last_status": "ok",
             "removed": False,
