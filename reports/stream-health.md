@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-12-02T05:41:45+00:00**
+Generated: **2026-12-02T05:46:48+00:00**
 Stream URL inventory SHA-256: **c06bf74d9286b694363d49084d9396933e6c4392f2668c213044e05997c9716f**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **1635**
-- Reachable: **1498**
-- Failed this check: **137**
+- Reachable: **1494**
+- Failed this check: **141**
 - Persistent failures (3+ consecutive): **8**
-- Intermittent failures: **129**
+- Intermittent failures: **133**
 - Primary tested: **1010**
 - Backup tested: **513**
 - Review-queue entries tested: **112**
@@ -23,8 +23,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Only HTTP 404 and 410 count as definitive failures; all other HTTP statuses and network/authentication errors are inconclusive.
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
-- HTTP 404/410 (definitive): **24**
-- Inconclusive HTTP/network failure: **113**
+- HTTP 404/410 (definitive): **25**
+- Inconclusive HTTP/network failure: **116**
 
 ## Persistent Failures
 
@@ -100,6 +100,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **MH One Movies** — Indian Movies — streak 0 days — HTTP 403
 - **Sony Max HD** — Indian Movies — streak 0 days — Timeout
 - **Andy Haryana** — Indian Music — streak 0 days — HTTP 403
+- **Blues TV** — International — streak 0 days — HTTP 404
 - **Star Movies** — International — streak 0 days — Timeout
 - **Teleritmo** — International — streak 0 days — HTTP 403
 - **Cartoon Network** — Kids — streak 0 days — Timeout
@@ -112,6 +113,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Zee Dil Se (1080p)** — New Channels — streak 0 days — HTTP 403
 - **Zee Horror Nights (1080p)** — New Channels — streak 0 days — HTTP 403
 - **Zee South Flix (1080p)** — New Channels — streak 0 days — HTTP 403
+- **Al Sunnah Al Nabawiyah** — Religious — streak 0 days — HTTP 500
 - **Madani Channel Bangla** — Religious — streak 0 days — HTTP 403
 - **8XM** — Review — streak 3 days — HTTP 404
 - **A-Plus TV** — Review — streak 0 days — HTTP 400
@@ -123,6 +125,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Apna Channel** — Review — streak 0 days — HTTP 400
 - **Bollywood** — Review — streak 2 days — HTTP 404
 - **CCTV Kunnamkulam** — Review — streak 0 days — HTTP 404
+- **Channel 16** — Review — streak 0 days — HTTP 500
 - **Channel S** — Review — streak 2 days — HTTP 404
 - **Channel S** — Review — streak 2 days — HTTP 404
 - **Channel S** — Review — streak 2 days — HTTP 404
@@ -169,6 +172,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Sony Sports Ten 2** — Sports — streak 0 days — Timeout
 - **Sony Sports Ten 3** — Sports — streak 0 days — HTTP 403
 - **Sony Sports Ten 5** — Sports — streak 0 days — Timeout
+- **Sportivnyy** — Sports — streak 0 days — HTTP 503
 - **Star Sports 2** — Sports — streak 0 days — HTTP 403
 - **Star Sports 3** — Sports — streak 0 days — Timeout
 - **Star Sports Select 1** — Sports — streak 0 days — Timeout
