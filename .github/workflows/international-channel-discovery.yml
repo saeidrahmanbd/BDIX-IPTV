@@ -1,4 +1,5 @@
 name: International Channel Discovery
+run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recovery' || github.workflow }}
 
 # Append-only International discovery; strict worldwide Movies/Music-only policy.
 
@@ -36,6 +37,12 @@ on:
   schedule:
     - cron: '17 23 * * *' # 05:17 Asia/Dhaka (UTC+6)
   workflow_dispatch:
+    inputs:
+      watchdog_recovery:
+        description: "Internal marker set by the schedule watchdog; leave unchecked for manual runs."
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   actions: read
