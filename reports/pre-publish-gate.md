@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-02T01:59:09+00:00**
-Source playlist SHA-256: **146872b8b905525b128d7c029d974c6bf68cc0f33452a0c45eae48f23ebe136d**
+Generated: **2026-12-02T05:11:54+00:00**
+Source playlist SHA-256: **d5b31ef4867f0bbfa6ca5e2f7b49f9a8f854cbc8fce7d48ff9d5e2bcbfb7a431**
 
 Status: **PASS**
 
-- Current entries: **1634**
+- Current entries: **1635**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,8 +27,8 @@ Status: **PASS**
 - Orphan Backup entries: **3**
 - Active rows with incomplete required metadata: **32**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **16**
-- Raw resolution/geoblock name tags: **15**
+- Entries missing tvg-language: **17**
+- Raw resolution/geoblock name tags: **16**
 - Missing logos in active groups: **7**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **2**
 - External logo URLs: **0**
@@ -59,10 +59,10 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 - orphan Backup entries awaiting owner review: 3
 - active entries with incomplete identity/country/logo metadata: 32
-- entries missing tvg-language: 16
+- entries missing tvg-language: 17
 - Backup/Review/discovery entries still numbered: 513
 - same-ID metadata name conflicts: 1
-- raw resolution/geoblock tags in channel names: 15
+- raw resolution/geoblock tags in channel names: 16
 - missing logos: 7
 - New queue candidates pending owner review: 2
 
@@ -89,6 +89,7 @@ These entries have no verified local logo available yet. They remain in the revi
 - **Zee Horror Nights (1080p)** — New Channels
 - **Zee South Flix (1080p)** — New Channels
 - **Zodiak TV (1080p)** — New Channels
+- **Green TV (1080p)** — New Channels
 - **Zee Bangla HD (720p)** — New Backups
 - **9X Jhakaas (1080p)** — New Backups
 - **9XM (1080p)** — New Backups

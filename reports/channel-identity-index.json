@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T02:00:23+00:00",
+  "generated": "2026-12-02T05:13:05+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -135,7 +135,7 @@
         "672a67138e0fe64b11195701"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -374,7 +374,7 @@
         "adventureearth.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -545,7 +545,7 @@
         "alone.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -772,7 +772,7 @@
         "animalplanet.in@sd"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -1235,7 +1235,7 @@
         "autenticadventureearth.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -1249,7 +1249,7 @@
         "autentichistory.de"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -1263,7 +1263,7 @@
         "axmen.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -1512,7 +1512,7 @@
         "bbcearth.ca"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -1970,7 +1970,7 @@
         "bvg.in@sd"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -2054,7 +2054,7 @@
         "cgtndocumentary.cn"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -2245,7 +2245,7 @@
         "choppertown.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -2740,7 +2740,7 @@
         "crimejustice.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -2754,7 +2754,7 @@
         "crimescenetv.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -3139,7 +3139,7 @@
         "custom.deadlywomen"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -3195,7 +3195,7 @@
         "custom.discoverybangla"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -3582,7 +3582,7 @@
         "custom.highwaythruhell"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -3596,7 +3596,7 @@
         "custom.historytv18hindi"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -3610,7 +3610,7 @@
         "custom.historywarfarenow"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -5365,7 +5365,7 @@
         "docubaytv.in"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -5379,7 +5379,7 @@
         "documentary.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -5800,7 +5800,7 @@
         "epiccrimes.in"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -6726,7 +6726,7 @@
         "getfactual.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -6990,6 +6990,20 @@
       "primary": 1,
       "backup": 0
     },
+    "greentv": {
+      "names": [
+        "Green TV (1080p)"
+      ],
+      "ids": [
+        "greentv.bd@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "grjngowesternmovies": {
       "names": [
         "Grjngo Western Movies"
@@ -7159,7 +7173,7 @@
         "historyhit.uk"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -7201,7 +7215,7 @@
         "houseofcrime.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -7359,7 +7373,7 @@
         "infast.nl"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -7373,7 +7387,7 @@
         "insidecrime.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -7416,7 +7430,7 @@
         "intravel.in@hd"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -7444,7 +7458,7 @@
         "inwild.nl"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -7458,7 +7472,7 @@
         "inwonder.nl"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -8103,7 +8117,7 @@
         "lifestyle.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -8117,7 +8131,7 @@
         "lovenature.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -8131,7 +8145,7 @@
         "lovetheplanet.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -9350,7 +9364,7 @@
         "mysterytv.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -9364,7 +9378,7 @@
         "mythbusters.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -9480,7 +9494,7 @@
         "natgeotv.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -9508,7 +9522,7 @@
         "naturetime.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -10151,7 +10165,7 @@
         "outersphere.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -10293,7 +10307,7 @@
         "pbsarts.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -11290,7 +11304,7 @@
         "realwild.uk"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -11376,7 +11390,7 @@
         "robotwarsbymech.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -11592,7 +11606,7 @@
         "safaritv.in@sd"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -12920,7 +12934,7 @@
         "stingraynaturescape.ca"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -13119,7 +13133,7 @@
         "survivor.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -13532,7 +13546,7 @@
         "thepetcollective.us@india"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -13744,7 +13758,7 @@
         "travel.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -13758,7 +13772,7 @@
         "travelxpenglish.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -13800,7 +13814,7 @@
         "truecrime.uk"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -14124,7 +14138,7 @@
         "usbb5200028mm"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -14465,7 +14479,7 @@
         "watchmojo.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -14521,7 +14535,7 @@
         "weatherspy.in@sd"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -14535,7 +14549,7 @@
         "wheelworld.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -14549,7 +14563,7 @@
         "wildearth.za"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -14563,7 +14577,7 @@
         "wildflixhindi.in"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -14577,7 +14591,7 @@
         "wildplanet.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -14591,7 +14605,7 @@
         "wildtv.ca@sd"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -14663,7 +14677,7 @@
         "witnesstojustice.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -14691,7 +14705,7 @@
         "wonder.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
@@ -14719,7 +14733,7 @@
         "worldwartv.us"
       ],
       "groups": [
-        "Documentaries"
+        "Documentary & Wildlife"
       ],
       "streams": 1,
       "primary": 1,
