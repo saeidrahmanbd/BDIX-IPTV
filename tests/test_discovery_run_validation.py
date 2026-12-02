@@ -772,10 +772,12 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         )
         self.assertEqual(decisions, [])
 
-    def test_inconclusive_movie_candidate_without_local_logo_is_preserved_in_new_channels(self):
+    def test_inconclusive_permanent_primary_without_local_logo_is_quarantined_in_review(self):
+        import json
         import os
         import tempfile
         from unittest.mock import patch
+        import international_group_order
         import validate_discovery_run as validation
 
         with tempfile.TemporaryDirectory() as directory:
@@ -783,21 +785,23 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "International-Playlist.m3u"
             baseline = root / "baseline.m3u"
             report = root / "report.md"
+            registry = international_group_order.load_order()
             content = (
-                '#EXTM3U\n'
-                '#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","Review","New Channels","New Backups","Backup"]\n'
-                '#EXTINF:-1 tvg-id="NetworkOneBD.bd" tvg-name="Bangladesh Network One" tvg-country="BD" tvg-content="Movies" group-title="New Channels",Bangladesh Network One\n'
-                'https://example.org/bd-test.m3u8\n'
+                "#EXTM3U\\n"
+                + "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\\n"
+                + '#EXTINF:-1 tvg-id="NetworkOneBD.bd" tvg-name="Bangladesh Network One" tvg-country="BD" tvg-content="Movies" group-title="Bangladesh",Bangladesh Network One\\n'
+                + "https://example.org/bd-test.m3u8\\n"
             )
             playlist.write_text(content, encoding="utf-8")
-            baseline.write_text('#EXTM3U\n', encoding="utf-8")
-            report.write_text("# Report\n", encoding="utf-8")
-            with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")), \
+            baseline.write_text("#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\\n", encoding="utf-8")
+            report.write_text("# Report\\n", encoding="utf-8")
+            with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")), \\
                  patch.object(validation, "ensure_local_logo", side_effect=lambda entry: (entry["extinf"], False, True)):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "international")
             output = playlist.read_text(encoding="utf-8")
-            self.assertIn('group-title="New Channels"', output)
-            self.assertNotIn('group-title="Review"', output)
+            self.assertIn('group-title="Review"', output)
+            self.assertIn('x-discovery-hold-reason="unverified-primary-stream"', output)
+            self.assertNotIn('group-title="New Channels"', output)
             self.assertIn("https://example.org/bd-test.m3u8", output)
             previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
             os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
@@ -809,7 +813,6 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 else:
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
-
 
     def test_final_validation_does_not_promote_orphan_backup_when_only_review_identity_exists(self):
         import json
