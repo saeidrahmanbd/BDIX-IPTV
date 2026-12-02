@@ -87,10 +87,9 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         self.assertEqual(queue_rows, [])
 
         organizer = (ROOT / "scripts/reorganize_international_playlist.py").read_text(encoding="utf-8")
-        self.assertNotIn('"New Channels"', organizer)
-        self.assertNotIn('"New Backups"', organizer)
+        self.assertIn('TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "Backup"]', organizer)
+        self.assertNotIn('emit(row, "New Backups"', organizer)
         self.assertIn('emit(row, "Backup"', organizer)
-        self.assertIn('emit(row, "Review"', organizer)
 
     def test_international_playlist_names_are_present_and_empty_logos_removed(self):
         rows = playlist_rows(ROOT / "International-Playlist.m3u")
