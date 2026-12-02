@@ -281,15 +281,15 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertIn('tvg-content="Adult"', output)
         self.assertNotIn('group-title="Backup"', output)
 
-    def test_review_queues_remain_manual_and_follow_country_specific_policy(self):
+    def test_permanent_groups_remain_manual_and_follow_country_specific_policy(self):
         header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
         rows = (
-            entry("Bangladesh News", "New Channels", "http://bd.example/news.m3u8", 'tvg-logo="logos/bangladesh-news.png" tvg-country="BD" ')
-            + entry("Indian Sports", "New Channels", "http://in.example/sports.m3u8", 'tvg-logo="logos/indian-sports.png" tvg-country="IN" ')
-            + entry("Indian Education TV", "New Channels", "http://in.example/education.m3u8", 'tvg-logo="logos/indian-education-tv.png" tvg-country="IN" ')
-            + entry("Indian Cartoon Kids", "New Channels", "http://in.example/kids.m3u8", 'tvg-logo="logos/indian-cartoon-kids.png" tvg-country="IN" ')
-            + entry("Foreign Movie", "New Channels", "http://us.example/movie.m3u8", 'tvg-logo="logos/foreign-movie.png" tvg-country="US" tvg-content="Movies" ')
-            + entry("Bangladesh Religious Alternate", "New Backups", "http://bd.example/religious-alt.m3u8", 'tvg-logo="logos/bangladesh-religious-alternate.png" tvg-country="BD" ')
+            entry("Bangladesh News", "Bangladesh", "http://bd.example/news.m3u8", 'tvg-logo="logos/bangladesh-news.png" tvg-country="BD" ')
+            + entry("Indian Sports", "Sports", "http://in.example/sports.m3u8", 'tvg-logo="logos/indian-sports.png" tvg-country="IN" ')
+            + entry("Indian Education TV", "Review", "http://in.example/education.m3u8", 'tvg-logo="logos/indian-education-tv.png" tvg-country="IN" ')
+            + entry("Indian Cartoon Kids", "Kids", "http://in.example/kids.m3u8", 'tvg-logo="logos/indian-cartoon-kids.png" tvg-country="IN" ')
+            + entry("Foreign Movie", "International", "http://us.example/movie.m3u8", 'tvg-logo="logos/foreign-movie.png" tvg-country="US" tvg-content="Movies" ')
+            + entry("Bangladesh Religious Alternate", "Backup", "http://bd.example/religious-alt.m3u8", 'tvg-logo="logos/bangladesh-religious-alternate.png" tvg-country="BD" ')
         )
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "International-Playlist.m3u").write_text(header + rows, encoding="utf-8")
@@ -308,8 +308,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             self.assertEqual(r.returncode, 0, r.stderr)
             out = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
         self.assertIn('group-title="International" tvg-name="Foreign Movie",Foreign Movie', out)
-        self.assertNotIn('group-title="New Channels"', out)
-        self.assertNotIn('group-title="New Backups"', out)
+        self.assertIn('group-title="Backup"', out)
         for excluded in ("Bangladesh News", "Indian Sports", "Indian Cartoon Kids", "Bangladesh Religious Alternate"):
             self.assertIn(excluded, out)
         self.assertIn("Indian Education TV", out)
