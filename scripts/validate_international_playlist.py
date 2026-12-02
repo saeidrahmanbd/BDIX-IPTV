@@ -230,7 +230,10 @@ def main(argv=None):
         code = country_group_labels.get(group_key)
         if code is None:
             code = discovery.country_code(a)
-        if not args.metadata_only and (not args.baseline or is_new):
+        # Without a pre-discovery snapshot, treat non-queue primary rows as
+        # grandfathered legacy data. Strict policy applies to discovery queues,
+        # and to newly added rows when the workflow supplies its baseline.
+        if not args.metadata_only and ((args.baseline and is_new) or group_key in {"new channels", "new backup", "new backups"}):
             if group_key in country_group_labels or group_key == "pakistani":
                 # Dedicated country labels are checked against the country-specific policy;
                 # Bangladesh, India and Pakistan are exempt from the general Movies/Music-only rule.
