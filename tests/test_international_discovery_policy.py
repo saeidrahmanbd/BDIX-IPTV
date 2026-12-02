@@ -56,7 +56,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 self.assertTrue(reason)
                 self.assertEqual(verified, country)
 
-    def test_existing_primary_index_excludes_review_and_backup_but_counts_primary_queue(self):
+    def test_existing_primary_index_excludes_review_backup_and_legacy_discovery_queues(self):
         blocks = [
             ['#EXTINF:-1 tvg-name="Star Gold" group-title="Review",Star Gold', "https://example.org/star-gold-review.m3u8"],
             ['#EXTINF:-1 tvg-name="Star Movies Select" group-title="Backup",Star Movies Select', "https://example.org/star-movies-select-backup.m3u8"],
@@ -67,7 +67,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         index = discovery.existing_primary_index(blocks)
         self.assertNotIn(discovery.norm("Star Gold"), index)
         self.assertNotIn(discovery.norm("Star Movies Select"), index)
-        self.assertIn(discovery.norm("New Candidate"), index)
+        self.assertNotIn(discovery.norm("New Candidate"), index)
         self.assertNotIn(discovery.norm("Queued Alternate"), index)
         self.assertNotIn(discovery.norm("Ignored Test"), index)
 
