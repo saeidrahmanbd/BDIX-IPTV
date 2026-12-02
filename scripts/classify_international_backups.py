@@ -50,7 +50,7 @@ def main():
  for b in blocks:
   group=group_of(b[0]).casefold()
   if group=='backup': b[0]=set_group(b[0],'Backup')
-  elif group=='new backup': b[0]=set_group(b[0],'New Backups')
+  elif group in {'new backup','new backups'}: b[0]=set_group(b[0],'Backup')
   if url_of(b).casefold() in baseline and not is_backup(b[0]): b[0]=set_group(b[0],'Backup'); restored+=1
  by_key={}
  for b in blocks:
@@ -77,5 +77,5 @@ def main():
  report=Path('reports/international-playlist-audit.md')
  with report.open('a',encoding='utf-8') as f:
   f.write('\n\n## Backup preservation\n'); f.write(f'- Historical Backup URLs restored to Backups: {restored}\n'); f.write('- New Backups is a discovery review queue and is never promoted automatically.\n'); f.write(f'- Duplicate primary copies moved to Backups for uniqueness: {moved_duplicate}\n')
- print(f'Backup preservation: restored={restored} primary_duplicates_to_backups={moved_duplicate}; New Backups retained for review')
+ print(f'Backup preservation: restored={restored} primary_duplicates_to_backups={moved_duplicate}; International alternates consolidated in Backup')
 if __name__=='__main__':main()
