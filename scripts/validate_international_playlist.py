@@ -16,8 +16,8 @@ LOGOS = Path("logos")
 RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
 ATTR_RE = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 FIXED = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani"]
-TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "New Channels", "New Backups", "Backup"]
-FORBIDDEN = {"international movies", "international music", "backups", "test"}
+TAIL = ["Review", "Backup", "Adult"]
+FORBIDDEN = {"international movies", "international music", "backups", "test", "new channels", "new backup", "new backups"}
 BD_TZ = ZoneInfo("Asia/Dhaka")
 
 
@@ -92,7 +92,7 @@ def genre_group_policy_error(a, name, group):
     # Review/Backup/discovery queues are quarantined from Xtream; preserve their legacy rows for audit.
     if key == "fashion tv":
         return "" if discovery.FASHION_RE.search(name) else "Fashion TV group contains a non-Fashion TV channel"
-    if key in {"backup","review","new channels","new backups","new backup","adult","test"}:
+    if key in {"backup","review","adult","test"}:
         return ""
     fixed_country = {
         "bangladesh":"BD", "pakistani":"PK", "indian bangla":"IN",
@@ -248,7 +248,7 @@ def main(argv=None):
                 # Keep country identity authoritative here; do not block maintenance merely
                 # because a legacy country group contains sports/news/general TV.
                 code = country_group_labels.get(group_key, "PK")
-            if group_key in {"international", "new channels", "new backup", "new backups"}:
+            if group_key == "international":
                 target, reason, code = discovery.discovery_eligibility(a, name, allow_legacy_group=(group_key == "international"))
                 genre_primary = group_key in {"news", "sports", "kids", "religious", "documentary & wildlife", "fashion tv"}
                 # Existing curated genre groups may contain foreign channels imported
@@ -277,8 +277,8 @@ def main(argv=None):
         ]
         if len(stream_rows) != 1:
             raise SystemExit(f"Expected exactly one URL row for {name!r}; found {len(stream_rows)}.")
-        if group_key in {"new channels", "new backup", "new backups"} and (not args.baseline or is_new) and not discovery.safe_url(stream_rows[0]):
-            raise SystemExit(f"Manual-review queue contains an unsafe or tokenized URL: {name!r}.")
+        if group_key in {"new channels", "new backup", "new backups"} and (not args.baseline or is_new):
+            raise SystemExit(f"Obsolete discovery queue destination is not permitted: {name!r} in {group!r}.")
         urls.append(normalized_stream_url(stream_rows[0]))
 
         logo = a.get("tvg-logo", "").strip()
