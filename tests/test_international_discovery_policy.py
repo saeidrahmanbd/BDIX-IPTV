@@ -119,6 +119,18 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertNotIn("review.us", by_id)
         self.assertNotIn("review.us", ambiguous_ids)
 
+
+    def test_registering_conflicting_promoted_primary_removes_backup_authority(self):
+        by_name, by_id, ambiguous = {}, {}, set()
+        first = {"country": "US", "key": "first", "group": "Movies", "a": {"tvg-id": "reused.us"}}
+        second = {"country": "US", "key": "second", "group": "Sports", "a": {"tvg-id": "reused.us"}}
+        self.assertTrue(reorg.register_primary_identity(first, by_name, by_id, ambiguous))
+        self.assertFalse(reorg.register_primary_identity(second, by_name, by_id, ambiguous))
+        self.assertIn("reused.us", ambiguous)
+        self.assertNotIn("reused.us", by_id)
+        self.assertNotIn(("US", "first"), by_name)
+        self.assertNotIn(("US", "second"), by_name)
+
     def test_matching_backup_alternate_inherits_primary_metadata_and_stays_backup(self):
         primary = {
             "country": "US", "key": "espn", "group": "Sports",
