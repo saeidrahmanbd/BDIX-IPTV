@@ -229,3 +229,4 @@ jobs:
           echo "::error::Could not push localized logo assets after three attempts."
           exit 1
 # Recovery verification trigger: [manual-logo-localization] 2026-12-02
+# Trigger targeted recovery check: [manual-logo-localization] run logo verification
