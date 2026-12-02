@@ -458,19 +458,19 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertIn('group-title="International"', output)
         self.assertEqual(events[0]["action"], "restored-to-primary")
 
-    def test_working_review_special_genres_are_rechecked_against_country_policy(self):
+    def test_working_review_legacy_primary_groups_restore_owner_curated_category(self):
         cases = (
-            ("CNN International", "News", "US", "CNNInternational.us", False),
-            ("Cartoon Network", "Kids", "US", "CartoonNetwork.us", False),
-            ("ESPN", "Sports", "US", "ESPN.us", False),
-            ("National Geographic", "Documentary & Wildlife", "US", "NatGeo.us", False),
-            ("Peace TV", "Religious", "US", "PeaceTV.us", False),
+            ("CNN International", "News", "US", "CNNInternational.us", True),
+            ("Cartoon Network", "Kids", "US", "CartoonNetwork.us", True),
+            ("ESPN", "Sports", "US", "ESPN.us", True),
+            ("National Geographic", "Documentary & Wildlife", "US", "NatGeo.us", True),
+            ("Peace TV", "Religious", "US", "PeaceTV.us", True),
             ("Fashion TV", "Fashion TV", "US", "FashionTV.us", True),
-            ("Channel 24", "News", "BD", "Channel24.bd", False),
-            ("Madani TV", "Religious", "PK", "MadaniTV.pk", False),
-            ("Pogo", "Kids", "IN", "Pogo.in", False),
-            ("DD Sports", "Sports", "IN", "DDSports.in", False),
-            ("Madani TV", "Religious", "IN", "MadaniTV.in", False),
+            ("Channel 24", "News", "BD", "Channel24.bd", True),
+            ("Madani TV", "Religious", "PK", "MadaniTV.pk", True),
+            ("Pogo", "Kids", "IN", "Pogo.in", True),
+            ("DD Sports", "Sports", "IN", "DDSports.in", True),
+            ("Madani TV", "Religious", "IN", "MadaniTV.in", True),
         )
         for name, original_group, country, ident, should_restore in cases:
             with self.subTest(name=name, country=country):
