@@ -337,7 +337,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(reorg.classify(unknown,"Ambiguous Movie","New Backups","ZZ")[0],"Review")
     def test_reorganization_uses_country_specific_genre_policy(self):
         self.assertEqual(reorg.classify({"tvg-id":"Channel24.bd"}, "Channel 24", "News", "BD")[0], "Bangladesh")
-        self.assertEqual(reorg.classify({"tvg-id":"Faith.pk"}, "Faith TV", "Religious", "PK")[0], "Pakistani")
+        self.assertEqual(reorg.classify({"tvg-id":"Faith.pk"}, "Faith TV", "Religious", "PK"), ("Review", None, None))
         self.assertEqual(reorg.classify({"tvg-id":"Pogo.in"}, "Pogo", "Kids", "IN")[0], "Kids")
         self.assertEqual(reorg.classify({"tvg-id":"StarSports.in"}, "Star Sports", "Sports", "IN")[0], "Sports")
         self.assertEqual(reorg.classify({"tvg-id":"Madani.in"}, "Madani TV", "Religious", "IN")[0], "Review")
@@ -445,8 +445,8 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         for country, name, group, tvg_id, expected in (
             ("BD", "World News", "News", "WorldNews.bd", "Bangladesh"),
             ("IN", "Aaj Tak", "News", "AajTak.in", "Review"),
-            ("PK", "ARY QTV", "Religious", "ARYQTV.pk", "Pakistani"),
-            ("PK", "Pakistan Sports", "Sports", "PakistanSports.pk", "Pakistani"),
+            ("PK", "ARY QTV", "Religious", "ARYQTV.pk", "Review"),
+            ("PK", "Pakistan Sports", "Sports", "PakistanSports.pk", "Review"),
         ):
             with self.subTest(country=country, name=name):
                 self.assertEqual(reorg.classify({"group-title": group, "tvg-country": country, "tvg-id": tvg_id}, name, group, country)[0], expected)
@@ -705,7 +705,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(intl_validator.foreign_movie_music_error(missing, "Hum TV", "PK"), "")
         self.assertNotEqual(intl_validator.foreign_movie_music_error(conflicting, "Cinema World", "US"), "")
         self.assertNotEqual(intl_validator.foreign_movie_music_error(non_movie_music, "World News", "GB"), "")
-        self.assertEqual(reorg.classify({"tvg-country": "PK"}, "Pakistan News", "International", "PK")[0], "Pakistani")
+        self.assertEqual(reorg.classify({"tvg-country": "PK"}, "Pakistan News", "International", "PK"), ("Review", None, None))
 
 
 class LegacyInternationalRepairPolicyTests(unittest.TestCase):
