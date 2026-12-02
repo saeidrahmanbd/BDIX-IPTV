@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-02T05:34:24+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-02T07:17:57.229+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12249
 - Existing playlist records: 4011
@@ -183,7 +183,7 @@ Eligible new candidates are staged in New Channels/New Backups for manual review
 ## Final validation
 
 - Run timestamp: 2026-12-02T05:34:32+06:00
-- Validation status: PASS
+- Validation status: SUPERSEDED — the original validator did not detect existing-row reordering; see Preservation repair section.
 - M3U entries parsed: 4013
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
