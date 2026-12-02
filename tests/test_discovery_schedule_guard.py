@@ -1703,15 +1703,17 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertRegex(xtream, r"(?m)^  workflow_dispatch:")
         self.assertRegex(xtream, r"(?m)^name: Daily Xtream Health Check$")
 
-    def test_watchdog_workflow_has_manual_dispatch_and_keeps_report_push_wakeups(self):
+    def test_watchdog_workflow_avoids_recursive_generated_run_callbacks(self):
         import re
 
         source = (ROOT / ".github" / "workflows" / "discovery-schedule-watchdog.yml").read_text(encoding="utf-8")
         self.assertRegex(source, r"(?m)^  workflow_dispatch:")
         self.assertRegex(source, r"(?m)^  push:")
-        self.assertIn("- 'reports/iptv-channel-discovery.md'", source)
-        self.assertIn("- 'reports/international-channel-discovery.md'", source)
         self.assertRegex(source, r"(?m)^  workflow_run:")
+        self.assertNotIn("- 'reports/iptv-channel-discovery.md'", source)
+        self.assertNotIn("- 'reports/international-channel-discovery.md'", source)
+        self.assertIn("github.event.workflow_run.event == 'schedule'", source)
+        self.assertIn("github.actor != 'github-actions[bot]'", source)
         # Least privilege: dispatching needs actions: write; nothing writes content.
         self.assertRegex(source, r"(?m)^  actions: write")
         self.assertRegex(source, r"(?m)^  contents: read")
