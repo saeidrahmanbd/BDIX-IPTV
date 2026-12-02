@@ -484,7 +484,7 @@ def probe_mode(playlist, report, baseline, mode):
                         f"- Moved unverified alternate stream {e['name']} from {e['group']} to Review — probe was inconclusive ({reason})."
                     )
                 else:
-                    counts["unverified Adult primary streams moved to Review"] += 1
+                    counts["unverified primary streams moved to Review"] += 1
                     details.append(
                         f"- Moved unverified {e['group']} candidate {e['name']} to Review — probe was inconclusive ({reason})."
                     )
@@ -538,6 +538,7 @@ def probe_mode(playlist, report, baseline, mode):
         f"- Verified alternate streams retained in Backup: {counts['verified alternate streams retained in Backup']}" if mode == "international" else f"- Verified alternate streams retained in New Backups: {counts['verified alternate streams retained in New Backups']}",
         f"- Inconclusive candidates retained for manual review: {counts['inconclusive streams retained for manual review']}",
         f"- Unverified backup streams moved to Review: {counts['unverified backup streams moved to Review']}",
+        f"- Unverified primary streams moved to Review: {counts['unverified primary streams moved to Review']}",
         f"- Definitively dead new candidates removed: {counts['definitively dead new candidates removed']}",
         f"- Duplicate newly discovered stream entries removed: {counts['duplicate discovery entries removed']}",
         f"- Existing International rows promoted/demoted at the five-channel threshold: {len(country_migrations)}",
