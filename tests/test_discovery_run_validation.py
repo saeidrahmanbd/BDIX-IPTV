@@ -852,7 +852,9 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "International-Playlist.m3u"
             baseline = root / "baseline.m3u"
             report = root / "report.md"
-            registry = __import__("international_group_order").load_order()
+            registry = __import__("international_group_order").merge_order(
+                set(__import__("international_group_order").load_order()) | {"Albania"}
+            )
             rows = []
             for i in range(1, 6):
                 rows.append(
