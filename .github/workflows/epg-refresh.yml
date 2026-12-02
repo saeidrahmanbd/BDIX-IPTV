@@ -1,4 +1,5 @@
 name: Refresh IPTV EPG
+run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recovery' || github.workflow }}
 # Publish one validated XMLTV guide daily, after the 05:50 Bangladesh playlist-maintenance run.
 # Manual dispatch remains available for an owner-requested immediate rebuild.
 # Do not trigger XMLTV generation for every playlist/report/logo push.
@@ -31,6 +32,12 @@ on:
   schedule:
     - cron: '7 0 * * *' # 06:07 Asia/Dhaka, after the daily playlist writers
   workflow_dispatch:
+    inputs:
+      watchdog_recovery:
+        description: "Internal marker set by the schedule watchdog; leave unchecked for manual runs."
+        required: false
+        type: boolean
+        default: false
 
 # EPG generation is a main-branch writer. Keep it in the shared writer queue so it
 # cannot publish concurrently with playlist, logo, discovery or dashboard commits.
