@@ -371,13 +371,12 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
 
 
 class InternationalDiscoveryWorkflowWiringTests(unittest.TestCase):
-    def test_existing_international_orphan_organizer_runs_before_discovery(self):
+    def test_international_discovery_is_append_only_before_validation(self):
         workflow = (ROOT / ".github" / "workflows" / "international-channel-discovery.yml").read_text(encoding="utf-8")
-        organizer = workflow.index("python scripts/reorganize_international_playlist.py")
+        self.assertNotIn("reorganize_international_playlist.py", workflow)
         discovery = workflow.index("python scripts/discover_international_channels.py")
-        validation = workflow.index("python scripts/validate_international_playlist.py")
+        validation = workflow.index("python scripts/validate_international_playlist.py --baseline")
         protected_check = workflow.index("python scripts/verify_international_protected.py verify")
-        self.assertLess(organizer, discovery)
         self.assertLess(discovery, validation)
         self.assertLess(validation, protected_check)
 
