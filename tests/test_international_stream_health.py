@@ -33,6 +33,13 @@ class InternationalStreamHealthTests(unittest.TestCase):
             + entry
         )
 
+    def test_health_report_records_final_playlist_fingerprint(self):
+        digest = "a" * 64
+        report = health.build_report(
+            [], {"entries": {}}, "2026-11-08", "2026-11-08T00:00:00+00:00", 0, digest
+        )
+        self.assertIn(f"International-Playlist.m3u SHA-256: **{digest}**", report)
+
     def test_new_country_group_is_appended_after_permanent_registry(self):
         import json
         baseline = health.international_policy.group_order_policy.load_order()
