@@ -303,10 +303,8 @@ def classify(a, name, group, country, promote_backup=False):
     # Country policy precedes genre grouping: Bangladesh/Pakistan are unrestricted;
     # India has its own exclusions; every other country is Movies/Music only.
     if group_key in QUEUE_GROUPS:
-        # Legacy International queue rows are migrated once: alternate identities
-        # join Backup; first-time eligible identities go directly to permanent groups.
-        if group_key in {"new backup", "new backups"}:
-            return "Backup", infer_kind(name, group, a), None
+        # Legacy International queue rows are migrated only after the same strict
+        # country/content eligibility check used by new discovery.
         queue_attrs = dict(a)
         queue_attrs["group-title"] = "International"
         target, reason, code = discovery.discovery_eligibility(queue_attrs, name)
@@ -314,6 +312,8 @@ def classify(a, name, group, country, promote_backup=False):
             return "Review", None, None
         genre = discovery.infer_genre(queue_attrs, name)
         kind = "movie" if genre == "Movies" else "music" if genre == "Music" else None
+        if group_key in {"new backup", "new backups"}:
+            return "Backup", kind, None
         if not kind or local_logo_path(a.get("tvg-logo", "")) is None:
             return "Review", kind, None
         if code == "BD":
