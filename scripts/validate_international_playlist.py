@@ -16,7 +16,7 @@ LOGOS = Path("logos")
 RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
 ATTR_RE = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 FIXED = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani"]
-TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "New Channels", "New Backups", "Backup"]
+TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "Backup"]
 FORBIDDEN = {"international movies", "international music", "backups", "test"}
 BD_TZ = ZoneInfo("Asia/Dhaka")
 
@@ -57,7 +57,7 @@ def foreign_movie_music_error(a, name, country_code):
     """Require worldwide Movies/Music-only eligibility for new discovery candidates."""
     code = str(country_code or "").strip().upper()
     # Existing curated Bangladesh/India/Pakistan rows are grandfathered here;
-    # strict worldwide Movies/Music eligibility is enforced on discovery queues.
+    # strict worldwide Movies/Music eligibility is enforced on new discovery entries by the discovery-run validator.
     if code in {"BD", "IN", "PK"}:
         return ""
     policy_attrs = dict(a)
@@ -89,7 +89,7 @@ GENRE_GROUPS_WITH_FOREIGN_RESTRICTIONS = {"news","religious","documentary & wild
 def genre_group_policy_error(a, name, group):
     """Enforce the same country-specific policy used by discovery and recovery."""
     key=(group or "").strip().casefold()
-    # Review/Backup/discovery queues are quarantined from Xtream; preserve their legacy rows for audit.
+    # Review and Backup are quarantined from Xtream; preserve their rows for audit.
     if key == "fashion tv":
         return "" if discovery.FASHION_RE.search(name) else "Fashion TV group contains a non-Fashion TV channel"
     if key in {"backup","review","new channels","new backups","new backup","adult","test"}:
@@ -107,7 +107,7 @@ def genre_group_policy_error(a, name, group):
     if key in dynamic_country:
         return ""
     code=fixed_country.get(key) or dynamic_country.get(key) or discovery.country_code(a)
-    # Legacy foreign genre groups remain owner-curated; only new discovery queues
+    # Legacy foreign genre groups remain owner-curated; new discovery entries
     # are subject to the worldwide Movies/Music-only admission filter.
     if code not in {"BD", "IN", "PK"} and key in {
         "news", "sports", "kids", "religious", "documentary & wildlife"
