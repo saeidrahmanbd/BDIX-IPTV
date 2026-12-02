@@ -110,6 +110,20 @@ class InternationalGroupOrderTests(unittest.TestCase):
         with self.assertRaises(SystemExit):
             policy.validate_transition(before, after)
 
+    def test_discovery_writer_consolidates_split_groups_and_sorts_a_to_z(self):
+        import discover_international_channels as discovery
+        blocks = [
+            ['#EXTINF:-1 tvg-name="Zulu" group-title="Nepal",Zulu', 'https://z.example/live'],
+            ['#EXTINF:-1 tvg-name="Beta" group-title="Canada",Beta', 'https://b.example/live'],
+            ['#EXTINF:-1 tvg-name="Alpha" group-title="Nepal",Alpha', 'https://a.example/live'],
+        ]
+        output = discovery.consolidate_group_blocks(blocks, ["Nepal", "Canada"])
+        groups = [discovery.attrs(block[0])["group-title"] for block in output]
+        names = [discovery.name_of(block) for block in output]
+        self.assertEqual(groups, ["Nepal", "Nepal", "Canada"])
+        self.assertEqual(names, ["Alpha", "Zulu", "Beta"])
+        self.assertEqual({tuple(block) for block in output}, {tuple(block) for block in blocks})
+
 
 if __name__ == "__main__":
     unittest.main()
