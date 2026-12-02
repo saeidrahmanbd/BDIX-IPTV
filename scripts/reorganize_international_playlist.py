@@ -630,6 +630,13 @@ def main():
             removed["exact duplicate URL"] += 1
             return
         target = group
+        # A legacy row left in the generic International bucket must join an
+        # already-qualified country group. This closes the final one-row drift
+        # that otherwise fails the five-unique-primary-identity invariant.
+        if not as_backup and target == "International" and row["country"] in qualifying_countries:
+            target = "Pakistani" if row["country"] == "PK" else discovery.country_group(row["country"])
+            if not target:
+                target = "International"
         ident = (row["country"], row["key"])
         if group == "Adult":
             target = "Adult"
