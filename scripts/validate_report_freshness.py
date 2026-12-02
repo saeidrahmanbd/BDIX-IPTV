@@ -202,7 +202,7 @@ def check_reports(root: Path = Path("."), now=None, max_age=MAX_REPORT_AGE, mode
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=("all", "generated", "epg", "discovery"), default="all")
+    parser.add_argument("--mode", choices=("all", "generated", "epg", "discovery", "health"), default="all")
     args = parser.parse_args()
     errors = check_reports(mode=args.mode)
     for error in errors:
