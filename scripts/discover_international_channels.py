@@ -461,7 +461,14 @@ def main():
   base,reason,code=discovery_eligibility(a,name)
   if base is None:rejected[reason]+=1; continue
   seen.add(stream_url_key(url)); seen_endpoint_families.add(endpoint_family); candidates.append((a,name,url,norm(name),base,code))
- country_groups=qualified_country_groups(country_primary_ids)
+ potential_primary_ids=defaultdict(set)
+ for a,name,url,key,base,code in candidates:
+  if key and key not in existing_primary and code in ISO_CODES and code not in {"BD","IN"}:
+   ident=primary_identity(a,name)
+   if ident:potential_primary_ids[code].add(ident)
+ # Determine five-channel country groups from the actual existing primaries plus
+ # unique first-time identities selected for this run, before assigning targets.
+ country_groups=qualified_country_groups(country_primary_ids,potential_primary_ids)
  additions=[]; new_rows=[]; adult_rows=[]; backup_rows=[]; per_group=Counter(); per_country=Counter(); added_primary_ids=defaultdict(set); planned={k:list(v) for k,v in existing_primary.items()}
  for a,name,url,key,base,code in candidates:
   if not key:continue
