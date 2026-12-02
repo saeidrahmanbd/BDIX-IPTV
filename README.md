@@ -120,7 +120,7 @@ A visual selection of five featured channels from each playlist group.
 <td align="center" valign="middle" width="16.66%"><strong>+168</strong><br>more channels</td>
 </tr></table>
 
-### 🇵🇰 Pakistan
+### 🇵🇰 Pakistani
 
 <table><tr>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/arydigital.png" alt="Ary Digital channel logo" width="128"></td>
