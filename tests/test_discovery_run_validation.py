@@ -799,7 +799,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             final_report = report.read_text(encoding="utf-8")
             self.assertIn("- Validation status: FAIL", final_report)
             self.assertIn("Backup row has no already-represented primary identity: Star Gold", final_report)
-            self.assertIn('group-title="New Backups"', playlist.read_text(encoding="utf-8"))
+            self.assertIn('group-title="Backup"', playlist.read_text(encoding="utf-8"))
             self.assertNotIn('group-title="New Channels"', playlist.read_text(encoding="utf-8"))
 
     def test_final_validation_rejects_new_backup_without_existing_channel(self):
@@ -834,7 +834,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             final_report = report.read_text(encoding="utf-8")
             self.assertIn("- Validation status: FAIL", final_report)
             self.assertIn("Backup row has no already-represented primary identity: Star Gold", final_report)
-            self.assertIn('group-title="New Backups"', playlist.read_text(encoding="utf-8"))
+            self.assertIn('group-title="Backup"', playlist.read_text(encoding="utf-8"))
             self.assertNotIn('group-title="New Channels"', playlist.read_text(encoding="utf-8"))
 
     def test_final_validation_rejects_new_candidates_promoted_out_of_queues(self):
