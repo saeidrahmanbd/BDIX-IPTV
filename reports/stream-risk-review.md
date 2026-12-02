@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-01T17:12:39+00:00**
-IPTV-Playlist.m3u SHA-256: **15bd95e2d58d90fd2b66407861eb73df2fe662b3d6ee3fadda25563e2352ad2e**
+Generated: **2026-12-02T00:24:43+00:00**
+IPTV-Playlist.m3u SHA-256: **146872b8b905525b128d7c029d974c6bf68cc0f33452a0c45eae48f23ebe136d**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,17 +23,20 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1634 |
-| Reachable | 1492 |
-| Failed this check | 142 |
-| Persistent failures (3+ consecutive) | 5 |
+| Reachable | 1491 |
+| Failed this check | 143 |
+| Persistent failures (3+ consecutive) | 8 |
 
 ### Persistent failures
 
-- **AMN TV** — Review — consecutive failed days: **5** — HTTP 404
-- **Colors Bangla** — Review — consecutive failed days: **3** — HTTP 404
-- **Duronto TV** — Review — consecutive failed days: **5** — HTTP 404
-- **NM Media Channel** — Review — consecutive failed days: **3** — 206
-- **Zee Bangla** — Review — consecutive failed days: **3** — HTTP 404
+- **8XM** — Review — consecutive failed days: **3** — HTTP 404
+- **AMN TV** — Review — consecutive failed days: **6** — HTTP 404
+- **ATN Music** — Review — consecutive failed days: **3** — HTTP 404
+- **Colors Bangla** — Review — consecutive failed days: **4** — HTTP 404
+- **Duronto TV** — Review — consecutive failed days: **6** — HTTP 404
+- **Hindi Hits** — Review — consecutive failed days: **3** — HTTP 404
+- **Medina Live** — Review — consecutive failed days: **3** — HTTP 404
+- **Zee Bangla** — Review — consecutive failed days: **4** — HTTP 404
 
 ## /streamtest/ Endpoints
 
