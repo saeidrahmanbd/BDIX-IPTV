@@ -6,6 +6,12 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 # Playlist-only maintenance. EPG generation/validation is owned by Refresh IPTV EPG.
 # Stream URL identity must use scripts/stream_url_identity.py; never lowercase an entire stream URL.
 # Specialized discovery/logo workflows own their generated playlist commits.
+
+# Coalesce repeated pushes while preserving the active run and newest pending run.
+concurrency:
+  group: iptv-playlist-update-${{ github.ref }}
+  cancel-in-progress: false
+
 on:
   push:
     branches: [main]
