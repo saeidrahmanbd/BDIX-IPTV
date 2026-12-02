@@ -145,7 +145,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
     def test_exact_feed_metadata_preserves_original_urls(self):
         playlist = (
             "#EXTM3U\n"
-            '#EXTINF:-1 tvg-id="WeatherSpy.in@SD" tvg-name="WeatherSpy (India)" tvg-language="und" group-title="Documentary & Wildlife",WeatherSpy (India)\n'
+            '#EXTINF:-1 tvg-id="WeatherSpy.in@SD" tvg-name="WeatherSpy (India)" tvg-language="und" group-title="Documentaries",WeatherSpy (India)\n'
             "https://example.invalid/weather.m3u8\n"
             '#EXTINF:-1 tvg-id="Channel16.il" tvg-name="Channel 16" tvg-country="BD" tvg-language="ben" group-title="International",Channel 16\n'
             "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8\n"
@@ -155,7 +155,7 @@ class GoogleMetadataOverrideTests(unittest.TestCase):
             "https://amg01470-amg01470c1-freelivesports-emea-9021.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01470-atpmediaoperationsltdfast-tennistvclassics-freelivesportsemea/playlist.m3u8\n"
             '#EXTINF:-1 tvg-id="SharjahRadioQuran.ae" tvg-name="Sharjah Radio Quran" tvg-country="SA" tvg-language="und" group-title="Religious",Sharjah Radio Quran\n'
             "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8\n"
-            '#EXTINF:-1 tvg-id="custom.highwaythruhell" tvg-name="Highway Thru Hell" tvg-language="eng" group-title="Documentary & Wildlife",Highway Thru Hell\n'
+            '#EXTINF:-1 tvg-id="custom.highwaythruhell" tvg-name="Highway Thru Hell" tvg-language="eng" group-title="Documentaries",Highway Thru Hell\n'
             "https://amg00627-amg00627c15-rakuten-uk-4803.playouts.now.amagi.tv/playlist.m3u8\n"
             '#EXTINF:-1 tvg-id="MetaleitorTV.us@SD" tvg-name="Metaleitor TV" tvg-language="und" group-title="International",Metaleitor TV\n'
             "https://example.invalid/metaleitor.m3u8\n"
