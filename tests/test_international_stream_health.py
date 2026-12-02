@@ -133,7 +133,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         # A channel from a discovery queue still has to pass current discovery policy.
         self.assertIn('group-title="Review"', restored)
         reconciled = health.reconcile_published_recovery_report(restored, report, history)
-        self.assertIn("Restored from Review to primary/Backup/discovery queue: **0**", reconciled)
+        self.assertIn("Restored from Review to primary/Backup: **0**", reconciled)
         self.assertIn("## Successfully probed; retained in Review by policy", reconciled)
         self.assertIn("**ABN Bible Movies Channel** — probe succeeded; retained in **Review** under playlist policy", reconciled)
         self.assertEqual(
