@@ -53,7 +53,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 self.assertTrue(reason)
                 self.assertEqual(verified, country)
 
-    def test_existing_primary_index_excludes_quarantined_review_but_counts_backup_and_queues(self):
+    def test_existing_primary_index_excludes_review_and_backup_but_counts_primary_queue(self):
         blocks = [
             ['#EXTINF:-1 tvg-name="Star Gold" group-title="Review",Star Gold', "https://example.org/star-gold-review.m3u8"],
             ['#EXTINF:-1 tvg-name="Star Movies Select" group-title="Backup",Star Movies Select', "https://example.org/star-movies-select-backup.m3u8"],
@@ -63,9 +63,9 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         ]
         index = discovery.existing_primary_index(blocks)
         self.assertNotIn(discovery.norm("Star Gold"), index)
-        self.assertIn(discovery.norm("Star Movies Select"), index)
+        self.assertNotIn(discovery.norm("Star Movies Select"), index)
         self.assertIn(discovery.norm("New Candidate"), index)
-        self.assertIn(discovery.norm("Queued Alternate"), index)
+        self.assertNotIn(discovery.norm("Queued Alternate"), index)
         self.assertNotIn(discovery.norm("Ignored Test"), index)
 
     def test_safe_url_rejects_proxy_and_worker_routes(self):
@@ -160,13 +160,12 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         reorg.register_primary_id(seen, second)
         self.assertIs(seen["gazitv.bd"], first)
 
-    def test_discovery_workflow_runs_existing_row_organizer_before_discovery_and_validates(self):
+    def test_discovery_workflow_is_append_only_and_validates_before_commit(self):
         workflow = Path(".github/workflows/international-channel-discovery.yml").read_text(encoding="utf-8")
-        organizer = workflow.index("python scripts/reorganize_international_playlist.py")
+        self.assertNotIn("reorganize_international_playlist.py", workflow)
         discovery = workflow.index("python scripts/discover_international_channels.py")
-        validation = workflow.index("python scripts/validate_international_playlist.py")
+        validation = workflow.index("python scripts/validate_international_playlist.py --baseline")
         protected_check = workflow.index("python scripts/verify_international_protected.py verify")
-        self.assertLess(organizer, discovery)
         self.assertLess(discovery, validation)
         self.assertLess(validation, protected_check)
         lines = workflow.splitlines()
