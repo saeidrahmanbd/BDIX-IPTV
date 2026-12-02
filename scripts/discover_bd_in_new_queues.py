@@ -745,7 +745,7 @@ def main() -> int:
         keys = channel_identity_keys(a, name)
         existing_identity_keys.update(keys)
         group_key = (a.get("group-title") or "").strip().casefold()
-        if group_key not in queue_groups and group_key != "review":
+        if group_key not in queue_groups and group_key not in {"review", "backup", "backups"}:
             represented_identity_keys.update(keys)
 
     candidates = []
