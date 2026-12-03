@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5553,
-  "all_explicitly_referenced_logo_files": 2864,
-  "runtime_referenced_logo_files": 2862,
-  "playlist_referenced_logo_files": 2804,
-  "apparently_unreferenced_by_any_text_file": 2689,
-  "apparently_unreferenced_by_runtime_sources": 2691,
+  "logo_image_files": 5554,
+  "all_explicitly_referenced_logo_files": 2866,
+  "runtime_referenced_logo_files": 2864,
+  "playlist_referenced_logo_files": 2807,
+  "apparently_unreferenced_by_any_text_file": 2688,
+  "apparently_unreferenced_by_runtime_sources": 2690,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -4865,8 +4865,8 @@
     "logos/zoom-india-27531244ca.png",
     "logos/zoom-israel-ed459937c9.png"
   ],
-  "exact_duplicate_groups": 782,
-  "exact_duplicate_files": 1463,
+  "exact_duplicate_groups": 783,
+  "exact_duplicate_files": 1464,
   "exact_duplicates": [
     {
       "sha256": "00cefab928f6517f0261b462ce57173a7235e7f88cfdcdb868b2728727e2fdb9",
@@ -5166,6 +5166,13 @@
         "logos/international/star-movies-portugal.png",
         "logos/star-movies-portugal.png",
         "logos/verified-star-movies-portugal-117de92eba.png"
+      ]
+    },
+    {
+      "sha256": "118178a1a9e889bb3d5f72c0dc78360ca21889aba809a6bdf9bed4b3ad9194b1",
+      "files": [
+        "logos/channel-s-bangladesh.png",
+        "logos/international/channel-s-bangladesh.png"
       ]
     },
     {
@@ -13075,6 +13082,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/channel-s-bangladesh.png": [
+      "IPTV-Playlist.m3u"
+    ],
     "logos/channel-s-uk.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -17712,6 +17722,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/malappuram-cable-vision-bb4b6da37bd6a3ad422c.png": [
+      "IPTV-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/mango-india-224e210d95.png": [
@@ -18578,6 +18589,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/nan-tv.png": [
+      "IPTV-Playlist.m3u"
+    ],
     "logos/nandighosha-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -18661,6 +18675,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nattuvartha-38a552ca8800a418de29.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -23488,6 +23503,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-punjab-plus-1080p-8d4d950f36.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -24457,6 +24473,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/zodiak-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -26520,6 +26537,9 @@
       "International-Playlist.m3u",
       "README.md",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/channel-s-bangladesh.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/channel-s-uk.png": [
       "IPTV-Playlist.m3u",
@@ -31181,6 +31201,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/malappuram-cable-vision-bb4b6da37bd6a3ad422c.png": [
+      "IPTV-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/mango-india-224e210d95.png": [
@@ -32049,6 +32070,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/nan-tv.png": [
+      "IPTV-Playlist.m3u"
+    ],
     "logos/nandighosha-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -32133,6 +32157,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nattuvartha-38a552ca8800a418de29.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -36979,6 +37004,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-punjab-plus-1080p-8d4d950f36.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -37955,6 +37981,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/zodiak-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -39240,7 +39267,6 @@
     "logos/mytime-movie-network-east.png",
     "logos/nagorik.png",
     "logos/nakshatra-digital-tv-576p.png",
-    "logos/nan-tv.png",
     "logos/nande-portetepe-tv.png",
     "logos/nasa-tv.png",
     "logos/nashe-hd-576p.png",

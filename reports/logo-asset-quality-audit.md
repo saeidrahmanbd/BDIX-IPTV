@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-03T17:33:34+00:00**
+Generated: **2026-12-03T22:32:29+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **0131d84eb38482b48764906691dabdb4bc1eb5510a5c70dc761d2aec79507382**
+- IPTV-Playlist.m3u SHA-256: **f395b1103799e242ca5a10c87865e2814344a5cbde85df73e066146ba1c598c5**
 - International-Playlist.m3u SHA-256: **d5561ad9916345af177f716b28ef6ef43a5e422de75986953dd5cb65168be1fc**
 
 ## Summary
@@ -16,9 +16,9 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **160**
-- Exact-byte duplicate asset clusters: **782**
-- Playlist references whose asset stem differs from the normalized channel name: **2051**
-- Unreferenced image assets immediately inside logos/: **993** (not deleted; other tooling or playlists may use them)
+- Exact-byte duplicate asset clusters: **783**
+- Playlist references whose asset stem differs from the normalized channel name: **2057**
+- Unreferenced image assets immediately inside logos/: **991** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -352,6 +352,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/ceacom-tv-0e4b08d706a12de51b6e.png, logos/international/ceacom-tv-1080p-not-24-7.png
 - logos/celestial-movies-ed30baf6b6d7f3161498.png, logos/international/celestial-movies-576i.png
 - logos/chamame-tv.png, logos/international/chamame-tv.png
+- logos/channel-s-bangladesh.png, logos/international/channel-s-bangladesh.png
 - logos/channel-win.png, logos/normalized/channel-win.png
 - logos/charge-1080p.png, logos/international/charge-1080p.png
 - logos/chc-action-1080p.png, logos/international/chc-action-1080p.png
@@ -1574,6 +1575,12 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
+| IPTV-Playlist.m3u | NAN TV (720p) | nan-tv.png | New Channels |
+| IPTV-Playlist.m3u | Malappuram Cable Vision (1080p) | malappuram-cable-vision-bb4b6da37bd6a3ad422c.png | New Channels |
+| IPTV-Playlist.m3u | Nattuvartha (1080p) | nattuvartha-38a552ca8800a418de29.png | New Channels |
+| IPTV-Playlist.m3u | Punjab Plus (1080p) | verified-punjab-plus-1080p-8d4d950f36.png | New Channels |
+| IPTV-Playlist.m3u | Zodiak TV (1080p) | zodiak-tv.png | New Channels |
+| IPTV-Playlist.m3u | Channel S (Bangladesh) (720p) | channel-s-bangladesh.png | New Backups |
 | IPTV-Playlist.m3u | 70-80 TV | 70-80-tv.png | Review |
 | IPTV-Playlist.m3u | A-Plus TV | a-plus-tv.png | Review |
 | IPTV-Playlist.m3u | AMN TV | amn-tv.png | Review |
