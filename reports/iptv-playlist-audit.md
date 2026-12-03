@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-03T06:51:45.347542+00:00**
-Source playlist SHA-256: **c84b6581f1d8f30f464ffa326f1fbcc74b4619f9c086b077c74890ecfc0d357b**
+Generated: **2026-12-03T07:32:36.665086+00:00**
+Source playlist SHA-256: **abd6e8002c6e5335a6df5302526fbfc5c05a77a3d72f9104c14ab99c6bc02cab**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -18,7 +18,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **2**
+- Logo exceptions requiring repair: **1**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1620**
@@ -1280,7 +1280,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1618**
+- Healthy/local references: **1619**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1288,14 +1288,13 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
 - **Genie K-Movie** [us200001137] — International — missing — (missing logo reference)
-- **RiC today** [rictoday.de@hd] — Kids — missing — (missing logo reference)
 
 ## Missing Logos in Discovery Queues
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **2**
+- missing: **1**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

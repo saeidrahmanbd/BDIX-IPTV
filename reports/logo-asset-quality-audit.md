@@ -1,17 +1,17 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-03T07:25:10+00:00**
+Generated: **2026-12-03T07:32:35+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **abd6e8002c6e5335a6df5302526fbfc5c05a77a3d72f9104c14ab99c6bc02cab**
-- International-Playlist.m3u SHA-256: **7395a7135d0e28f7c612b51e17abbf654204ffc23cc7bae6f5e82a50ac58d679**
+- International-Playlist.m3u SHA-256: **2b0587a86f9ef1dae19b7f492a329bdf8ee2365ce41b654e39bf8bda8e50d8ab**
 
 ## Summary
 
-- Safe repairs applied this run: **3**
+- Safe repairs applied this run: **0 (read-only mode)**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **3**
@@ -25,9 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| genie-k-drama-1a590e75b051b4aee202.png | JPEG | PNG | 476×476 | 300×300 | re-encoded to match extension, downscaled, re-encoded/compressed |
-| genie-k-movie-1e7a8d92b0f8ad90b0fd.png | JPEG | PNG | 476×476 | 476×476 | re-encoded to match extension |
-| that-s-80s-4af0c9b2e64d5ffc483a.png | PNG | PNG | 1024×576 | 387×217 | downscaled, re-encoded/compressed |
+| — | — | — | — | — | none |
 
 ## Remaining extension mismatches
 

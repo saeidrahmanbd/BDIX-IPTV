@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-03T06:52:58+00:00**
-IPTV-Playlist.m3u SHA-256: **c84b6581f1d8f30f464ffa326f1fbcc74b4619f9c086b077c74890ecfc0d357b**
+Generated: **2026-12-03T07:34:12+00:00**
+IPTV-Playlist.m3u SHA-256: **abd6e8002c6e5335a6df5302526fbfc5c05a77a3d72f9104c14ab99c6bc02cab**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1620 |
-| Reachable | 1467 |
-| Failed this check | 153 |
+| Reachable | 1425 |
+| Failed this check | 195 |
 | Persistent failures (3+ consecutive) | 12 |
 
 ### Persistent failures
@@ -39,7 +39,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Hindi Hits** — Review — consecutive failed days: **4** — HTTP 404
 - **Medina Live** — Review — consecutive failed days: **4** — HTTP 404
 - **Only Music** — Review — consecutive failed days: **3** — HTTP 404
-- **Rupashi Bangla TV** — Review — consecutive failed days: **3** — HTTP 404
+- **Rupashi Bangla TV** — Review — consecutive failed days: **3** — Timeout
 - **Zee Bangla** — Review — consecutive failed days: **5** — HTTP 404
 
 ## /streamtest/ Endpoints
