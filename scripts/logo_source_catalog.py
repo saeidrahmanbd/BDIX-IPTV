@@ -920,8 +920,7 @@ DIRECT_LOGO_HINTS = {
         "license_url": "https://www.jiotv.com/",
     },
     "Genie K-Drama": {
-        "url": "https://tvpnlogous.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2000012KX_20260819T010653SQUARE.png",
-        "format": "PNG",
+        "url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2000012KX_20260819T010653SQUARE.png",
         "page": "https://i.mjh.nz/SamsungTVPlus/us.xml",
         "source": "Samsung TV Plus US artwork for the exact US2000012KX channel identity",
         "license": "Samsung/channel brand artwork; source attribution only, rights remain with owner",
@@ -929,7 +928,6 @@ DIRECT_LOGO_HINTS = {
     },
     "Genie K-Movie": {
         "url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US200001137_20260819T010646SQUARE.png",
-        "format": "PNG",
         "referer": "https://www.samsungtvplus.com/",
         "page": "https://i.mjh.nz/SamsungTVPlus/us.xml",
         "source": "Samsung TV Plus US artwork for the exact US200001137 channel identity",
@@ -1133,11 +1131,12 @@ DIRECT_LOGO_HINTS = {
 
 
     "RiC today": {
-        "url": "https://www.yfe.tv/storage/2024/06/RiC.today_-uai-2064x2695.png",
-        "format": "PNG",
-        "page": "https://www.yfe.tv/sender/ric-today/",
-        "source": "Official RiC.today channel logo image hosted on Your Family Entertainment AG's own website",
-        "license": "YFE/channel brand artwork; source attribution only, trademark and copyright rights remain with Your Family Entertainment AG",
+        "url": "https://www.dwdl.de/images/1612969583_rictoday.jpg",
+        "format": "JPG",
+        "referer": "https://www.dwdl.de/nachrichten/81489/kindersender_ric_international_erhaelt_neuen_namen/",
+        "page": "https://www.dwdl.de/nachrichten/81489/kindersender_ric_international_erhaelt_neuen_namen/",
+        "source": "DWDL editorial image of the official RiC.today logo, credited to Your Family Entertainment AG",
+        "license": "YFE channel artwork shown in DWDL editorial coverage; source attribution only, trademark and copyright rights remain with Your Family Entertainment AG",
         "license_url": "https://www.yfe.tv/",
     },
 
@@ -1224,35 +1223,33 @@ def is_generic_logo_url(value):
 
 
 def valid_image(raw, content_type, file_format=""):
+    """Validate the actual image signature; MIME headers can be wrong on logo CDNs."""
     if len(raw) < 200:
         return False
     fmt = (file_format or "").upper()
-    if content_type == "image/svg+xml" or fmt == "SVG" or raw.lstrip().startswith(b"<?xml") or b"<svg" in raw[:1000].lower():
+    signatures = {
+        "PNG": raw.startswith(b"\x89PNG\r\n\x1a\n"),
+        "JPEG": raw.startswith(b"\xff\xd8\xff"),
+        "JPG": raw.startswith(b"\xff\xd8\xff"),
+        "WEBP": raw[:4] == b"RIFF" and raw[8:12] == b"WEBP",
+        "AVIF": b"ftypavif" in raw[:40] or b"ftypavis" in raw[:40],
+    }
+    if fmt in signatures:
+        return signatures[fmt]
+    if fmt == "SVG":
+        head = raw.lstrip()[:1000].lower()
+        if b"<svg" not in head and not head.startswith(b"<?xml"):
+            return False
+        text = raw.decode("utf-8", errors="ignore")
+        return "CHANNEL MARK" not in text.upper() and "<script" not in text.lower()
+    # If a source did not explicitly pin a format, trust the bytes over a
+    # mismatched Content-Type header (some Samsung image CDN responses do this).
+    if any(signatures.values()):
+        return True
+    head = raw.lstrip()[:1000].lower()
+    if b"<svg" in head or head.startswith(b"<?xml") or content_type == "image/svg+xml":
         text = raw.decode("utf-8", errors="ignore")
         return "<svg" in text.lower() and "CHANNEL MARK" not in text.upper() and "<script" not in text.lower()
-    if content_type == "image/png" or fmt == "PNG":
-        return raw.startswith(b"\x89PNG\r\n\x1a\n")
-    if content_type in ("image/jpeg", "image/jpg") or fmt in ("JPEG", "JPG"):
-        return raw.startswith(b"\xff\xd8\xff")
-    if content_type == "image/webp" or fmt == "WEBP":
-        return raw[:4] == b"RIFF" and raw[8:12] == b"WEBP"
-    if content_type == "image/avif" or fmt == "AVIF":
-        return b"ftypavif" in raw[:40] or b"ftypavis" in raw[:40]
-    # Some station/image CDNs send application/octet-stream or an empty MIME.
-    # For source entries with no forced format, sniff standard image signatures.
-    if not fmt:
-        if raw.startswith(bytes([137, 80, 78, 71, 13, 10, 26, 10])):
-            return True
-        if raw.startswith(bytes([255, 216, 255])):
-            return True
-        if raw[:4] == b"RIFF" and raw[8:12] == b"WEBP":
-            return True
-        if b"ftypavif" in raw[:40] or b"ftypavis" in raw[:40]:
-            return True
-        head = raw.lstrip()[:500].lower()
-        if b"<svg" in head:
-            text = raw.decode("utf-8", errors="ignore")
-            return "CHANNEL MARK" not in text.upper() and "<script" not in text.lower()
     return False
 
 
