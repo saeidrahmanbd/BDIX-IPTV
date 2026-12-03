@@ -18,13 +18,21 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-03 — `International-Playlist.m3u`
 
-- New channel identities: **0**
+- New channel identities: **6**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- Stream URLs added / removed: **10 / 0**
 - Backup URL updates: **0**
 - Logo reference changes: **3684**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- Radio Norba TV
+- Channel S
+- NM Media Channel
+- Sharjah Radio Quran
+- SRK TV
+- Star News
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
