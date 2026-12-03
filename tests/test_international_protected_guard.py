@@ -465,17 +465,6 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertNotIn('group-title="Backup"', output)
 
 
-class InternationalDiscoveryWorkflowWiringTests(unittest.TestCase):
-    def test_international_discovery_is_append_only_before_validation(self):
-        workflow = (ROOT / ".github" / "workflows" / "international-channel-discovery.yml").read_text(encoding="utf-8")
-        self.assertNotIn("reorganize_international_playlist.py", workflow)
-        discovery = workflow.index("python scripts/discover_international_channels.py")
-        validation = workflow.index("python scripts/validate_international_playlist.py --baseline")
-        protected_check = workflow.index("python scripts/verify_international_protected.py verify")
-        self.assertLess(discovery, validation)
-        self.assertLess(validation, protected_check)
-
-
     def test_fixed_bangladesh_group_is_not_consolidated_by_foreign_threshold(self):
         row = entry(
             "Amar Bangla", "Bangladesh", "http://bd.example/amar-bangla.m3u8",
@@ -483,7 +472,7 @@ class InternationalDiscoveryWorkflowWiringTests(unittest.TestCase):
         )
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "International-Playlist.m3u").write_text(
-                "#EXTM3U\\n#PLAYLIST-STUDIO-NAME: Test\\n" + row, encoding="utf-8"
+                "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n" + row, encoding="utf-8"
             )
             Path(tmp, "reports").mkdir()
             result = subprocess.run(
@@ -495,6 +484,17 @@ class InternationalDiscoveryWorkflowWiringTests(unittest.TestCase):
             output = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
         self.assertIn('group-title="Bangladesh"', output)
         self.assertNotIn('group-title="International"', output)
+
+
+class InternationalDiscoveryWorkflowWiringTests(unittest.TestCase):
+    def test_international_discovery_is_append_only_before_validation(self):
+        workflow = (ROOT / ".github" / "workflows" / "international-channel-discovery.yml").read_text(encoding="utf-8")
+        self.assertNotIn("reorganize_international_playlist.py", workflow)
+        discovery = workflow.index("python scripts/discover_international_channels.py")
+        validation = workflow.index("python scripts/validate_international_playlist.py --baseline")
+        protected_check = workflow.index("python scripts/verify_international_protected.py verify")
+        self.assertLess(discovery, validation)
+        self.assertLess(validation, protected_check)
 
 
 if __name__ == "__main__":
