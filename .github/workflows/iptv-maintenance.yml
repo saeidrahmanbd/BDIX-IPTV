@@ -323,6 +323,8 @@ jobs:
             # fingerprint report against both completed playlist byte streams.
             python scripts/iptv_metadata_backfill.py
             python scripts/backfill_cross_playlist_metadata.py
+            # Convert all referenced logos, including the three supplied assets, to verified PNGs.
+            python scripts/convert_referenced_logos_to_png.py
             # Cross-playlist backfill may correct IPTV metadata after the IPTV-specific
             # report was generated. Refresh only its final fingerprint; do not rerun the
             # mutating backfill and risk undoing exact cross-playlist corrections.
