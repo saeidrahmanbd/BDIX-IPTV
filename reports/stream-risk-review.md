@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-03T00:24:09+00:00**
-IPTV-Playlist.m3u SHA-256: **3d9508fa6417ae54cef4ff7a56aeb630c938a689ac8e609e183282967dfa1836**
+Generated: **2026-12-03T04:00:17+00:00**
+IPTV-Playlist.m3u SHA-256: **182e180eee6feb9ed4d2787a74611c7b0f995cf8f64ef66c0e7e9d43b20949c4**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -9,12 +9,12 @@ Generated from the current playlist and latest available stream-health report. C
 
 - /streamtest/ endpoints: **16**
 - Signed/token-query endpoints: **10**
-- Static route-selector parameters (not auth tokens): **4**
+- Static route-selector parameters (not auth tokens): **1**
 - Signed endpoints with expired embedded expiry: **0**
 - Signed endpoints expiring within 72 hours: **0**
 - Signed endpoints with no parseable expiry: **0**
 - Xtream-style credential paths (credentials redacted): **16**
-- Proxy/worker-host routes: **13** (2 primary, 11 Backup)
+- Proxy/worker-host routes: **13** (0 primary, 13 Backup)
 - /api/play/ relay routes: **0**
 - Expiry is parsed only from explicit Unix timestamps; opaque signatures remain UNKNOWN and are never guessed.
 
@@ -22,9 +22,9 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1635 |
-| Reachable | 1491 |
-| Failed this check | 144 |
+| Streams tested | 1622 |
+| Reachable | 1469 |
+| Failed this check | 153 |
 | Persistent failures (3+ consecutive) | 12 |
 
 ### Persistent failures
@@ -89,9 +89,6 @@ The exact token=scn marker is a static route selector, not a per-user authentica
 | Channel | Group | Host | Parameter |
 |---|---|---|---|
 | Colors Bangla Cinema | Review | 103.114.11.37:8081 | token=scn |
-| Star Sports 1 | Review | 103.114.11.37:8081 | token=scn |
-| Star Sports Select 1 | Review | 103.114.11.37:8081 | token=scn |
-| Star Sports Select 2 | Review | 103.114.11.37:8081 | token=scn |
 
 ## Xtream-Style Credential Paths
 
@@ -105,7 +102,6 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | beIN Sports 7 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/652316.ts |
 | Fox Sports 501 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/4748.ts |
 | SKY SPORTS | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/581307.ts |
-| Sony Sports Ten 3 HD Hindi | Sports | rgkkw.live:8080 | /live/[REDACTED]/[REDACTED]/98863.ts |
 | Star Sports Select 2 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/148801.ts |
 | Ten Sports | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/98.ts |
 | beIN SPORTS 3 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/89342.ts |
@@ -115,6 +111,7 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | Zee Action | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/967.ts |
 | Zee Anmol | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/203.ts |
 | Zee Bangla | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
+| Sony Sports Ten 3 HD Hindi | Review | rgkkw.live:8080 | /live/[REDACTED]/[REDACTED]/98863.ts |
 
 ## Proxy / Worker-Host Routes
 
@@ -125,6 +122,7 @@ Worker routes are relayed endpoints, not direct broadcaster sources. The Sananda
 | ATN News | Backup | iptv-proxy.ahmed-bd-org.workers.dev |
 | Bhojpuri Cinema | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Boishakhi TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
+| Channel S | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Jago News 24 | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Jamuna TV | Backup | iptv-proxy.ahmed-bd-org.workers.dev |
 | Jamuna TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
@@ -132,9 +130,8 @@ Worker routes are relayed endpoints, not direct broadcaster sources. The Sananda
 | Movie Bangla | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | News 24 | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | PTC Music | Backup | iptvlive.ahmed-bd-org.workers.dev |
+| SA TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Somoy TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| Channel S | Review | iptvlive.ahmed-bd-org.workers.dev |
-| SA TV | Review | iptvlive.ahmed-bd-org.workers.dev |
 
 ## Hosted /api/play/ Relay Routes
 

@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-03T00:24:23+00:00**
+Generated: **2026-12-03T04:00:36+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **3d9508fa6417ae54cef4ff7a56aeb630c938a689ac8e609e183282967dfa1836**
+- IPTV-Playlist.m3u SHA-256: **182e180eee6feb9ed4d2787a74611c7b0f995cf8f64ef66c0e7e9d43b20949c4**
 - International-Playlist.m3u SHA-256: **1869b85aac509a8869a2f9b7a7ed37d9b98904a58a4ea0eb7ddc6d169930bc91**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 95 | 2 | 1538 |
+| IPTV-Playlist.m3u | 0 | 94 | 1 | 1527 |
 | International-Playlist.m3u | 0 | 1039 | 0 | 3062 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4600**
-- Unofficial fallback logos: **2**
+- Logos needing attribution review: **4589**
+- Unofficial fallback logos: **1**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4600 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4589 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -149,10 +149,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | maasranga-tv.png | Maasranga TV | MaasrangaTV.bd@SD |
 | mytime-movie-network.png | MyTime Movie Network (Brazil) | MyTimeMovieNetwork.br |
 | mytime-movie-network.png | MyTime Movie Network | MyTimeMovieNetworkEast.us@SD |
-| peace-tv-english.png | Peace TV English | PeaceTVEnglish.ae |
-| peace-tv-english.png | Peace TV English | PeaceTVEnglish.in |
-| peace-tv-urdu.png | Peace TV Urdu | PeaceTVUrdu.ae@SD |
-| peace-tv-urdu.png | Peace TV Urdu | PeaceTVUrdu.in |
 | ptc-punjabi.png | PTC Punjabi | PTCPunjabi.in@SD |
 | ptc-punjabi.png | PTC Punjabi Canada | PTCPunjabiCanada.ca |
 | repaired-star-plus-166000bdde.png | Star Plus | StarPlus.in |
