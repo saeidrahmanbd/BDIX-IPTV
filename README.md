@@ -63,8 +63,6 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <!-- CHANNEL_SHOWCASE:START -->
 ## 🖼️ Explore the Channel Collection
 
-A visual selection of five featured channels from each playlist group.
-
 ### 🇧🇩 Bangladesh
 
 <table><tr>
@@ -215,41 +213,6 @@ Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports 
 | **File** | `IPTV-Playlist.m3u` | `International-Playlist.m3u` |
 | **Download** | [Download Main Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 
-
-
----
-
-## Playlist organization
-
-The two playlists have independent category registries and ordering rules.
-
-**Master Playlist — `IPTV-Playlist.m3u`** is organized in this permanent order:
-
-`Bangladesh → Indian Bangla → Indian Movies → Indian Music → Indian Entertainment → Pakistani → Sports → International → Documentaries → Kids → Religious → Backup → New Channels → New Backups → Review`
-
-**International Playlist — `International-Playlist.m3u`** has its own country-and-category order. It includes the complete Master Playlist channel set, additional country groups, a separate Review and Backup area, and an Adult category that is exclusive to this playlist. Never assume that one playlist inherits the other's group order.
-
-The **Review** group is a quarantine for entries requiring manual assessment. Backup entries are alternate stream references, not additional primary channel identities. Operational review/discovery groups may be hidden from Xtream-facing views; the published M3U files remain the source of truth for their current contents.
-
----
-
-## Project status and maintenance
-
-Playlist validation, stream diagnostics, channel discovery and XMLTV generation are maintained through GitHub Actions. For the latest results, use the generated reports rather than fixed channel counts or manually copied status figures:
-
-- [GitHub Actions — latest workflow runs](https://github.com/saeidrahmanbd/BDIX-IPTV/actions)
-- [Master playlist audit](reports/iptv-playlist-audit.md)
-- [EPG coverage and mapping](reports/epg-coverage.md)
-- [Stream health report](reports/stream-health.md)
-- [Channel discovery report](reports/iptv-channel-discovery.md)
-
-A successful workflow run does not guarantee that every third-party stream will play on every network. Reports are point-in-time diagnostics and can change as providers update their services.
-
----
-
-## Search and discovery
-
-BDIX-IPTV brings together Bangladesh IPTV M3U playlists, Bangla TV channels, Indian and Pakistani TV groups, sports and international channels, plus a shared XMLTV EPG. Use the playlist comparison above to choose the collection that matches your viewing preferences.
 
 ---
 
