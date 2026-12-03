@@ -9643,5 +9643,40 @@
     "status": "third_party_verified",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Travel_Channel_-_Logo.svg",
     "notes": "Wikimedia Commons logo authored by Travel Channel International Ltd. Public-domain text logo per Wikimedia Commons; trademark rights may still apply Source page: https://commons.wikimedia.org/wiki/File:Travel_Channel_-_Logo.svg"
+  },
+  "International-Playlist.m3u|TVRodina.bg@SD|TV Rodina|logos/tv-rodina-1f4bcd15a1f648008535.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Rodina_TV_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "notes": "Wikimedia Commons exact-logo search CC0 Source page: https://commons.wikimedia.org/wiki/File:Rodina_TV_logo.png"
+  },
+  "International-Playlist.m3u|VantageBase.ee@SD|Vantage Base|logos/vantage-base-c15f3256e5c93eaa0d06.png": {
+    "status": "third_party_verified",
+    "source_url": "https://vantagetv.eu/vantage_base.png",
+    "notes": "IPTV-org exact ID: VantageBase.ee IPTV-org public logo dataset Source page: https://vantagetv.eu/vantage_base.png"
+  },
+  "International-Playlist.m3u|VantageXmas.ee@SD|Vantage Xmas|logos/vantage-xmas-9e52b40e61f7fc486f8b.png": {
+    "status": "third_party_verified",
+    "source_url": "https://vantagetv.eu/vantage_christmas.png",
+    "notes": "IPTV-org exact ID: VantageXmas.ee IPTV-org public logo dataset Source page: https://vantagetv.eu/vantage_christmas.png"
+  },
+  "International-Playlist.m3u|AirConnectTV.fr@SD|Air Connect TV|logos/air-connect-tv-cef44f78ab79a3607b88.png": {
+    "status": "third_party_verified",
+    "source_url": "https://airconnectradio.com/img/ac-grand-rouge.png",
+    "notes": "IPTV-org exact ID: AirConnectTV.fr IPTV-org public logo dataset Source page: https://airconnectradio.com/img/ac-grand-rouge.png"
+  },
+  "International-Playlist.m3u|IBMSoulTV.gn@SD|IBM Soul TV|logos/ibm-soul-tv-119f98f72300cc5e3a3a.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/k8QBM5W.png",
+    "notes": "IPTV-org exact ID: IBMSoulTV.gn IPTV-org public logo dataset Source page: https://i.imgur.com/k8QBM5W.png"
+  },
+  "International-Playlist.m3u|TvCarigso.bo@SD|Tv Carigso|logos/tv-carigso-ecb6aadbb964b9acf232.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/nhg1uM9.png",
+    "notes": "IPTV-org exact ID: TvCarigso.bo IPTV-org public logo dataset Source page: https://i.imgur.com/nhg1uM9.png"
+  },
+  "International-Playlist.m3u|Verba.ru@SD|Verba [ ]|logos/verba-2420678bdf9edfc83305.svg": {
+    "status": "third_party_verified",
+    "source_url": "https://bridgemusic.ru/s/img/channels/verba-white.svg",
+    "notes": "IPTV-org exact ID: Verba.ru IPTV-org public logo dataset Source page: https://bridgemusic.ru/s/img/channels/verba-white.svg"
   }
 }
