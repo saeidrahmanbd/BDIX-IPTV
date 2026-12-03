@@ -228,10 +228,10 @@ https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
 https://appletree-mytimeau-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.br@SD" tvg-language="und" channel-id="MyTimeMovieNetwork.br@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mytime-movie-network-brazil-0641ac6cd5.png" tvg-country="BR" tvg-content="Movies" group-title="Brazil" tvg-name="MyTime Movie Network (Brazil)",MyTime Movie Network (Brazil)
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="custom.radio-temas-de-novelas-br-music" channel-id="custom.radio-temas-de-novelas-br-music" tvg-language="por" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/radio-temas-de-novelas-52562d10f48bddf24188.png" tvg-country="BR" tvg-content="Music" group-title="Brazil" tvg-name="Rádio Temas de Novelas",Rádio Temas de Novelas
-https://eu1.servers10.com:8081/8126/index.m3u8
 #EXTINF:-1 tvg-id="RSSports2.sports" channel-id="RSSports2.sports" tvg-language="por" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rs-sports-2.png" tvg-country="BR" group-title="Brazil" tvg-name="RS Sports 2",RS Sports 2
 https://video07.logicahost.com.br/rssports02/rssports02/playlist.m3u8
+#EXTINF:-1 tvg-id="custom.radio-temas-de-novelas-br-music" channel-id="custom.radio-temas-de-novelas-br-music" tvg-language="por" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/radio-temas-de-novelas-52562d10f48bddf24188.png" tvg-country="BR" tvg-content="Music" group-title="Brazil" tvg-name="Rádio Temas de Novelas",Rádio Temas de Novelas
+https://eu1.servers10.com:8081/8126/index.m3u8
 #EXTINF:-1 tvg-id="TelecineAction.br@SD" tvg-language="por" channel-id="TelecineAction.br@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/telecine-action-aff752fd7a.png" tvg-country="BR" tvg-content="Movies" group-title="Brazil" tvg-name="Telecine Action",Telecine Action
 http://46.151.196.223:14326/
 #EXTINF:-1 tvg-id="TelecineCult.br@SD" channel-id="TelecineCult.br@SD" tvg-language="por" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/verified-telecine-cult-9dd1e5a93a.png" tvg-country="BR" tvg-content="Movies" group-title="Brazil" tvg-name="Telecine Cult",Telecine Cult
@@ -284,6 +284,8 @@ https://streamer103.neterra.tv/tiankov-folk/live.m3u8
 https://streamer103.neterra.tv/tiankov-orient/live.m3u8
 #EXTINF:-1 tvg-id="TV1000.bg@SD" tvg-language="und" channel-id="TV1000.bg@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv1000-6966d40fed.png" tvg-country="BG" tvg-content="Movies" group-title="Bulgaria" tvg-name="TV1000",TV1000
 http://85.14.32.26:8800/udp/239.100.10.100:5000
+#EXTINF:-1 tvg-id="TVRodina.bg@SD" tvg-name="TV Rodina (1080p)" tvg-country="BG" channel-id="TVRodina.bg@SD" group-title="Bulgaria" tvg-content="Music",TV Rodina (1080p)
+https://shift03.isp.bg/RodinaTV/index.m3u8
 #EXTINF:-1 tvg-id="CanadaOne.ca" channel-id="CanadaOne.ca" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canada-one-bc3f9a03c63b5bc072c7.png" tvg-country="CA" group-title="Canada" tvg-name="Canada One",Canada One
 http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DesheBideshe.ca" channel-id="DesheBideshe.ca" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/deshe-bideshe.png" tvg-country="CA" group-title="Canada" tvg-name="Deshe Bideshe",Deshe Bideshe
@@ -790,16 +792,22 @@ https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
 https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
 #EXTINF:-1 tvg-id="DanceTVTechnoWarehouse.ee@SD" tvg-language="eng" channel-id="DanceTVTechnoWarehouse.ee@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dancetv-techno-warehouse-1080p.png" tvg-country="EE" tvg-content="Music" group-title="Estonia" tvg-name="DanceTV Techno Warehouse",DanceTV Techno Warehouse
 https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
+#EXTINF:-1 tvg-id="VantageBase.ee@SD" tvg-name="Vantage Base (720p)" tvg-country="EE" channel-id="VantageBase.ee@SD" group-title="Estonia" tvg-content="Music",Vantage Base (720p)
+https://hls.lulzy.eu/vbase_1080/index.m3u8
 #EXTINF:-1 tvg-id="VantageMusic.ee@HD" channel-id="VantageMusic.ee@HD" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vantage-music-uk-c4b67fcec8.png" tvg-country="EE" tvg-content="Music" group-title="Estonia" tvg-name="Vantage Music",Vantage Music
 https://hls.vantagetv.ee/vmusic_stream/main_stream.m3u8
 #EXTINF:-1 tvg-id="VantageRock.ee@HD" tvg-language="eng" channel-id="VantageRock.ee@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vantage-rock-720p-65f9597043.png" tvg-country="EE" tvg-content="Music" group-title="Estonia" tvg-name="Vantage Rock",Vantage Rock
 https://hls.vantagetv.ee/vrock_stream/index.m3u8
+#EXTINF:-1 tvg-id="VantageXmas.ee@SD" tvg-name="Vantage Xmas" tvg-country="EE" channel-id="VantageXmas.ee@SD" group-title="Estonia" tvg-content="Music",Vantage Xmas
+https://hls.lulzy.eu/vxmas_1080/index.m3u8
 #EXTINF:-1 tvg-id="4Music.fr@SD" tvg-language="fas" channel-id="4Music.fr@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/4-music.png" tvg-country="FR" tvg-content="Music" group-title="France" tvg-name="4 Music",4 Music
 https://musichls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4Kurd.fr@SD" tvg-language="fas;kur" channel-id="4Kurd.fr@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/4kurd-fc0383f503.png" tvg-country="FR" tvg-content="Music" group-title="France" tvg-name="4Kurd",4Kurd
 https://4kuhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-language="fra" tvg-id="Action.fr@SD" channel-id="Action.fr@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/action-540p.png" tvg-country="FR" tvg-content="Movies" group-title="France" tvg-name="Action",Action
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="AirConnectTV.fr@SD" tvg-name="Air Connect TV (576p)" tvg-country="FR" channel-id="AirConnectTV.fr@SD" group-title="France" tvg-content="Music",Air Connect TV (576p)
+https://tv.airconnectradio.com/live.m3u8
 #EXTINF:-1 tvg-id="CineNanar.fr@SD" tvg-language="fra" channel-id="CineNanar.fr@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cine-nanar-1080p.png" tvg-country="FR" tvg-content="Movies" group-title="France" tvg-name="Cine Nanar",Cine Nanar
 https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CineWestern.fr@SD" tvg-language="und" channel-id="CineWestern.fr@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cine-western-france-1080p.png" tvg-country="FR" tvg-content="Movies" group-title="France" tvg-name="Cine Western (France)",Cine Western (France)
@@ -1962,6 +1970,8 @@ https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
 https://live-fi.tvkaista.net/hero/live.m3u8?hd=true
 #EXTINF:-1 tvg-id="HMTV.ng@SD" tvg-language="und" channel-id="HMTV.ng@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hmtv-nigeria-8973e91330.png" tvg-country="NG" tvg-content="Music" group-title="International" tvg-name="HMTV (Nigeria)",HMTV (Nigeria)
 https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8
+#EXTINF:-1 tvg-id="IBMSoulTV.gn@SD" tvg-name="IBM Soul TV (1080p)" tvg-country="GN" channel-id="IBMSoulTV.gn@SD" group-title="International" tvg-content="Movies",IBM Soul TV (1080p)
+https://playtv4k.live/live/ibmsoultv/index.m3u8
 #EXTINF:-1 tvg-id="IdentiteTeleCaraibes.mq@SD" tvg-language="fra" channel-id="IdentiteTeleCaraibes.mq@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/identite-tele-caraibes-0ece3120cf.png" tvg-country="MQ" tvg-content="Music" group-title="International" tvg-name="Identite Tele Caraibes",Identite Tele Caraibes
 https://vdo2.pro-fhi.net:3769/stream/play.m3u8
 #EXTINF:-1 tvg-id="IDJTV.rs@SD" channel-id="IDJTV.rs@SD" tvg-language="srp" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/idjtv-ccff674ab1ff82bdffcf.png" tvg-country="RS" tvg-content="Music" group-title="International" tvg-name="IDJTV",IDJTV
@@ -2068,8 +2078,12 @@ https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6
 http://hls.tmacaraibes.com/live/index.m3u8
 #EXTINF:-1 tvg-id="TurkmenOwazy.tm@SD" tvg-language="tuk" channel-id="TurkmenOwazy.tm@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/turkmen-owazy-280815816e.png" tvg-country="TM" tvg-content="Music" group-title="International" tvg-name="Turkmen Owazy",Turkmen Owazy
 https://alpha.tv.online.tm/hls/ch005.m3u8
+#EXTINF:-1 tvg-id="TvCarigso.bo@SD" tvg-name="Tv Carigso (720p)" tvg-country="BO" channel-id="TvCarigso.bo@SD" group-title="International" tvg-content="Music",Tv Carigso (720p)
+https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCidade.cv@SD" tvg-language="und" channel-id="TVCidade.cv@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv-cidade-0e0b8f944f.png" tvg-country="CV" tvg-content="Music" group-title="International" tvg-name="TV Cidade",TV Cidade
 https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8
+#EXTINF:-1 tvg-id="TVDugaPlus.rs@SD" tvg-name="TV Duga+ (720p) [Not 24/7]" tvg-logo="logos/international/tv-duga-480p-not-24-7.png" tvg-country="RS" channel-id="TVDugaPlus.rs@SD" group-title="International" tvg-content="Music",TV Duga+ (720p) [Not 24/7]
+http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8
 #EXTINF:-1 tvg-id="TVCARiBCinema.sx@SD" tvg-language="eng;nld" channel-id="TVCARiBCinema.sx@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvcarib-cinema-00d1d6c83c.png" tvg-country="SX" tvg-content="Movies" group-title="International" tvg-name="TVCARiB Cinema",TVCARiB Cinema
 https://cdn.mycloudstream.io/hls/live/broadcast/l3vslw4i/index.m3u8
 #EXTINF:-1 tvg-id="TVONENicaragua.ni@SD" tvg-language="spa" channel-id="TVONENicaragua.ni@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvone-nicaragua-c901157da3.png" tvg-country="NI" tvg-content="Music" group-title="International" tvg-name="TVONE Nicaragua",TVONE Nicaragua
@@ -2604,8 +2618,12 @@ https://sistemastr.tropicalmoonmedia.com/live/7C452409423F57ADC960F6405635267F/7
 https://vcp8.myplaytv.com:1936/superq/superq/playlist.m3u8
 #EXTINF:-1 tvg-id="TropicalMoonUrbanTV.pa@SD" tvg-language="spa" channel-id="TropicalMoonUrbanTV.pa@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tropical-moon-urban-tv-bfad62c13e.png" tvg-country="PA" tvg-content="Music" group-title="Panama" tvg-name="Tropical Moon Urban TV",Tropical Moon Urban TV
 https://sistemastr.tropicalmoonmedia.com:443/live/D8E123ACA054EF85B153C354A481A406/4.m3u8
+#EXTINF:-1 tvg-id="TropicalMoonUrbanTV.pa@SD" tvg-name="Tropical Moon Urban TV [Not 24/7]" tvg-country="PA" channel-id="TropicalMoonUrbanTV.pa@SD" group-title="Panama" tvg-content="Music",Tropical Moon Urban TV [Not 24/7]
+https://sistemastr.tropicalmoonmedia.com/live/D8E123ACA054EF85B153C354A481A406/4.m3u8
 #EXTINF:-1 tvg-id="E40.py@SD" tvg-language="spa" channel-id="E40.py@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/e40-1080p.png" tvg-country="PY" tvg-content="Music" group-title="Paraguay" tvg-name="E40",E40
 https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion
+#EXTINF:-1 tvg-id="FarraPlay.py@SD" tvg-name="Farra Play (576p)" tvg-logo="logos/international/farra-play-576p.png" tvg-country="PY" channel-id="FarraPlay.py@SD" group-title="Paraguay" tvg-content="Music",Farra Play (576p)
+https://stream.farra.com.py/live/farra_low.m3u8
 #EXTINF:-1 tvg-id="GOTV.py@SD" channel-id="GOTV.py@SD" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/go-tv-720p.png" tvg-country="PY" tvg-content="Music" group-title="Paraguay" tvg-name="GO TV",GO TV
 https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8
 #EXTINF:-1 tvg-id="HEiNow.py@SD" tvg-language="spa" channel-id="HEiNow.py@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hei-now-10360941af.png" tvg-country="PY" tvg-content="Music" group-title="Paraguay" tvg-name="HEi Now",HEi Now
@@ -2816,6 +2834,12 @@ https://online.tvimpact.live/hls/impact_tv.m3u8
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
 #EXTINF:-1 tvg-id="MagicTV.ro@SD" tvg-language="und" channel-id="MagicTV.ro@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/magic-tv-romania-b0daf58fd7.png" tvg-country="RO" tvg-content="Music" group-title="Romania" tvg-name="Magic TV (Romania)",Magic TV (Romania)
 https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
+#EXTINF:-1 tvg-id="MoozDance.ro@HD" tvg-name="Mooz Dance HD" tvg-logo="logos/mooz-dance.png" tvg-country="RO" channel-id="MoozDance.ro@HD" group-title="Romania" tvg-content="Music",Mooz Dance HD
+http://91.235.165.117:8001/play/a07s/index.m3u8
+#EXTINF:-1 tvg-id="MoozHits.ro@SD" tvg-name="Mooz Hits" tvg-logo="logos/international/mooz-hits.png" tvg-country="RO" channel-id="MoozHits.ro@SD" group-title="Romania" tvg-content="Music",Mooz Hits
+http://91.235.165.117:8001/play/a06g/index.m3u8
+#EXTINF:-1 tvg-id="MoozRo.ro@SD" tvg-name="Mooz Ro!" tvg-logo="logos/international/mooz-ro.png" tvg-country="RO" channel-id="MoozRo.ro@SD" group-title="Romania" tvg-content="Music",Mooz Ro!
+http://91.235.165.117:8001/play/a06f/index.m3u8
 #EXTINF:-1 tvg-id="MusicChannel.ro@SD" channel-id="MusicChannel.ro@SD" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/music-channel-sd-576i-871cba0ea5849f458362.png" tvg-country="RO" tvg-content="Music" group-title="Romania" tvg-name="Music Channel",Music Channel
 http://91.235.165.117:8001/play/a01u/index.m3u8
 #EXTINF:-1 tvg-id="NBAAntenaPlay.intl" channel-id="NBAAntenaPlay.intl" tvg-language="ron" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nba-antenaplay-3833b6e9a963454d77b3.png" tvg-country="RO" group-title="Romania" tvg-name="NBA AntenaPlay",NBA AntenaPlay
@@ -2962,6 +2986,8 @@ https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
 https://autopilot.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 tvg-id="custom.maturtv" channel-id="custom.maturtv" tvg-language="rus" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-118787e52776ee648504.png" tvg-country="RU" group-title="Russia" tvg-name="Матур ТВ",Матур ТВ
 https://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8
+#EXTINF:-1 tvg-id="AbdulmajeedAbdullah.sa@SD" tvg-name="Abdulmajeed Abdullah (1080p)" tvg-country="SA" channel-id="AbdulmajeedAbdullah.sa@SD" group-title="Saudi Arabia" tvg-content="Music",Abdulmajeed Abdullah (1080p)
+https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8
 #EXTINF:-1 tvg-id="custom.aflam" tvg-language="ara" channel-id="custom.aflam" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aflam-f98fdc113e.png" tvg-country="SA" tvg-content="Movies" group-title="Saudi Arabia" tvg-name="Aflam",Aflam
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 #EXTINF:-1 tvg-id="Fairuz.sa@HD" tvg-language="ara" channel-id="Fairuz.sa@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fairuz-e7705bdddf.png" tvg-country="SA" tvg-content="Music" group-title="Saudi Arabia" tvg-name="Fairuz",Fairuz
@@ -4042,6 +4068,8 @@ http://45.167.1.138:8000/play/a06m
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7ad8ce96-5a3f-413e-ae15-7c2cef7bc8f8/manifest.m3u8
 #EXTINF:-1 tvg-id="custom.usaaccn" channel-id="custom.usaaccn" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/usa-accn-1cefabddc7941e59bee5.png" tvg-country="US" group-title="United States" tvg-name="USA ACCN",USA ACCN
 http://23.237.104.106:8080/USA_ACCN/index.m3u8
+#EXTINF:-1 tvg-id="Vevo2K.us@SD" tvg-name="Vevo 2K (1080p)" tvg-logo="logos/international/vevo-2k-1080p.png" tvg-country="US" channel-id="Vevo2K.us@SD" group-title="United States" tvg-content="Music",Vevo 2K (1080p)
+https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8
 #EXTINF:-1 tvg-id="Vevo70s80s.us" channel-id="Vevo70s80s.us" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vevo-70s-80s.png" tvg-country="US" tvg-content="Music" group-title="United States" tvg-name="Vevo '70s & '80s",Vevo '70s & '80s
 https://d38e11bvtr8xdq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jlzlygsoesvmj/Vevo70sand80s_GB.m3u8
 #EXTINF:-1 tvg-id="Vevo90s00s.us" channel-id="Vevo90s00s.us" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vevo-90s-00s.png" tvg-country="US" tvg-content="Music" group-title="United States" tvg-name="Vevo '90s & '00s",Vevo '90s & '00s
@@ -5250,6 +5278,8 @@ https://mumt03.tangotv.in/Dsly5z3HMAZHAVILMANORAMAINT/index.m3u8
 https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/mazhavilmanorama_nim_https/050522/mazhavilmanorama/playlist.m3u8
 #EXTINF:-1 tvg-id="MBCTV.in@SD" channel-id="MBCTV.in@SD" tvg-language="ori" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mbc-tv.png" tvg-country="IN" group-title="Review" tvg-name="MBC TV",MBC TV
 https://mumbai-edge.smartplaytv.in/MBCTV/index.m3u8
+#EXTINF:-1 x-discovery-hold-reason="inconclusive-new-international-discovery" tvg-id="MCMPop.fr@SD" tvg-name="MCM Pop" tvg-country="FR" channel-id="MCMPop.fr@SD" group-title="Review" tvg-content="Music",MCM Pop
+http://176.65.153.78:8201/play/a070/index.m3u8
 #EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-language="und" channel-id="MCMTop.fr@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mcm-top-france-821b5da224.png" tvg-country="FR" tvg-content="Music" group-title="Review" tvg-name="MCM Top (France)",MCM Top (France)
 http://185.228.163.146:8000/play/a00g/index.m3u8
 #EXTINF:-1 tvg-id="MCMTop.ru@SD" tvg-language="und" channel-id="MCMTop.ru@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mcm-top-russia-821b5da22478bf89ef92.png" tvg-country="RU" tvg-content="Music" group-title="Review" tvg-name="MCM Top (Russia)",MCM Top (Russia)
@@ -6080,6 +6110,10 @@ https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-tvsturbo/index.m3u8
 #EXTINF:-1 tvg-id="TVSWomenSports.us@SD" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvs-women-sports-06d36b4271.png" tvg-country="US" group-title="Review" tvg-name="TVS Women Sports",TVS Women Sports
 https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
+#EXTINF:-1 x-discovery-hold-reason="inconclusive-new-international-discovery" tvg-id="TZiK.fr@SD" tvg-name="TZiK [Not 24/7]" tvg-logo="logos/international/tzik-not-24-7.png" tvg-country="FR" channel-id="TZiK.fr@SD" group-title="Review" tvg-content="Music",TZiK [Not 24/7]
+https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8
+#EXTINF:-1 x-discovery-hold-reason="inconclusive-new-international-discovery" tvg-id="UAMusic.ua@HD" tvg-name="UA Music (1080p)" tvg-logo="logos/ua-music.png" tvg-country="UA" channel-id="UAMusic.ua@HD" group-title="Review" tvg-content="Music",UA Music (1080p)
+http://stream.mcquack.net/281/index.m3u8
 #EXTINF:-1 tvg-id="UnchainedTV.intl" channel-id="UnchainedTV.intl" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/unchained-tv-f197e989303df8595618.png" group-title="Review" tvg-name="Unchained TV",Unchained TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e6fe3169-15ec-4f33-b16c-c9fc37853d61/manifest.m3u8
 #EXTINF:-1 tvg-id="UndercoverBossGlobal.us@UK" channel-id="UndercoverBossGlobal.us@UK" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/undercover-boss-7ce8104a694626c27241.png" tvg-country="GB" group-title="Review" tvg-name="Undercover Boss",Undercover Boss
@@ -6088,6 +6122,14 @@ https://all3media-international-undercoverboss-1-au.samsung.wurl.tv/playlist.m3u
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8
 #EXTINF:-1 tvg-id="VClassicTV.cl@SD" tvg-language="und" channel-id="VClassicTV.cl@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/v-classic-tv-d65ee442c7.png" tvg-country="CL" group-title="Review" tvg-name="V Classic TV",V Classic TV
 http://186.148.196.100:8000/play/a02z
+#EXTINF:-1 x-discovery-hold-reason="inconclusive-new-international-discovery" tvg-id="VallenatoInternacional.us@SD" tvg-name="Vallenato Internacional (720p) [Not 24/7]" tvg-logo="logos/international/vallenato-internacional-720p-not-24-7.png" tvg-country="US" channel-id="VallenatoInternacional.us@SD" group-title="Review" tvg-content="Music",Vallenato Internacional (720p) [Not 24/7]
+https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8
+#EXTINF:-1 x-discovery-hold-reason="inconclusive-new-international-discovery" tvg-id="VantageClassic.ee@HD" tvg-name="Vantage Classic (720p)" tvg-logo="logos/international/vantage-classic-720p.png" tvg-country="EE" channel-id="VantageClassic.ee@HD" group-title="Review" tvg-content="Music",Vantage Classic (720p)
+https://cdn-backup.lulzy.eu/vclassic_stream/index.m3u8
+#EXTINF:-1 x-discovery-hold-reason="inconclusive-new-international-discovery" tvg-id="VantageDance.ee@HD" tvg-name="Vantage Dance (720p)" tvg-logo="logos/international/vantage-dance-720p.png" tvg-country="EE" channel-id="VantageDance.ee@HD" group-title="Review" tvg-content="Music",Vantage Dance (720p)
+https://cdn-backup.lulzy.eu/vdance_stream/index.m3u8
+#EXTINF:-1 x-discovery-hold-reason="inconclusive-new-international-discovery" tvg-id="VantageMusic.ee@HD" tvg-name="Vantage Music (720p) [Geo-blocked]" tvg-logo="logos/international/vantage-music-720p-geo-blocked.png" tvg-country="EE" channel-id="VantageMusic.ee@HD" group-title="Review" tvg-content="Music",Vantage Music (720p) [Geo-blocked]
+https://cdn-backup.lulzy.eu/vmusic_stream/index.m3u8
 #EXTINF:-1 tvg-id="VelvetEuropeanMovies.ru@HD" tvg-language="und" channel-id="VelvetEuropeanMovies.ru@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/verified-velvet-european-movies-1080p-6b58e5de0a.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="Velvet. European Movies",Velvet. European Movies
 https://cdn.rostelekom-tv.xyz/live/LQ3j0n7j0Kq4OQm8.m3u8
 #EXTINF:-1 tvg-id="VelvetGoldenCollection.ru@HD" tvg-language="und" channel-id="VelvetGoldenCollection.ru@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/verified-velvet-golden-collection-1080p-675e0e5a91.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="Velvet. Golden Collection",Velvet. Golden Collection
@@ -6096,6 +6138,8 @@ https://cdn.rostelekom-tv.xyz/live/v804qFZr0QVQ1s9Z.m3u8
 https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8
 #EXTINF:-1 tvg-id="VelvetSovetskoeKino.ru@HD" tvg-language="und" channel-id="VelvetSovetskoeKino.ru@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/verified-velvet-sovetskoe-kino-1080p-a41576b407.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="Velvet. Sovetskoe Kino",Velvet. Sovetskoe Kino
 https://cdn.rostelekom-tv.xyz/live/nF4sFCa49nFPHSF_.m3u8
+#EXTINF:-1 x-discovery-hold-reason="inconclusive-new-international-discovery" tvg-id="Verba.ru@SD" tvg-name="Verba (720p) [Geo-blocked]" tvg-country="RU" channel-id="Verba.ru@SD" group-title="Review" tvg-content="Music",Verba (720p) [Geo-blocked]
+https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
 #EXTINF:-1 tvg-id="VevoPop.us" tvg-language="eng" channel-id="VevoPop.us" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vevo-pop.png" tvg-country="US" group-title="Review" tvg-name="Vevo Pop",Vevo Pop
 https://d128y56w6v2kax.cloudfront.net/playlist/amg00056-vevotv-vevopopau-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="vh1.us" channel-id="vh1.us" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vh1.png" tvg-country="US" group-title="Review" tvg-name="VH1",VH1
@@ -6296,10 +6340,10 @@ https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8
 https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ASIANETHD.m3u8
 #EXTINF:-1 tvg-id="ATNBangla.bd" channel-id="ATNBangla.bd" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-bangla.png" tvg-country="BD" group-title="Backup" tvg-name="ATN Bangla",ATN Bangla
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="ATNBangla.bd" channel-id="ATNBangla.bd" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-bangla.png" tvg-country="BD" group-title="Backup" tvg-name="ATN Bangla",ATN Bangla
-https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8
 #EXTINF:-1 tvg-id="ATNBangla.bd" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-bangla.png" tvg-country="BD" group-title="Backup" tvg-name="ATN Bangla",ATN Bangla
 https://tvsen5.aynaott.com/atnbangla/index.m3u8
+#EXTINF:-1 tvg-id="ATNBangla.bd" channel-id="ATNBangla.bd" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-bangla.png" tvg-country="BD" group-title="Backup" tvg-name="ATN Bangla",ATN Bangla
+https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8
 #EXTINF:-1 tvg-id="ATNNews.bd" channel-id="ATNNews.bd" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-news-e0442addb4.png" tvg-country="BD" group-title="Backup" tvg-name="ATN News",ATN News
 https://iptv-proxy.ahmed-bd-org.workers.dev/atn-news/index.m3u8
 #EXTINF:-1 tvg-id="ATNNews.bd" channel-id="ATNNews.bd" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/atn-news-e0442addb4.png" tvg-country="BD" group-title="Backup" tvg-name="ATN News",ATN News
@@ -7010,8 +7054,6 @@ https://cdn.pishow.tv/ott/live/233/master.m3u8
 https://fta.ektv.in/live/348/master.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us" channel-id="OuterSphere.us" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/outersphere.png" tvg-country="US" group-title="Backup" tvg-name="OuterSphere",OuterSphere
 https://d3o593mz1glx8d.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1ca6ra6358f5t/OuterSphere_US.m3u8
-#EXTINF:-1 tvg-id="Ocko.cz" channel-id="Ocko.cz" tvg-language="ces" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ocko-ed36d5b5e2.png" tvg-country="CZ" group-title="Backup" tvg-name="Ócko",Ócko
-http://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_lq.m3u8
 #EXTINF:-1 tvg-id="PardesiTV.ca" channel-id="PardesiTV.ca" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pardesi-tv.png" tvg-country="CA" group-title="Backup" tvg-name="Pardesi TV",Pardesi TV
 http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="PasandTV.in@SD" channel-id="PasandTV.in@SD" tvg-language="hin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pasand-tv.png" tvg-country="IN" group-title="Backup" tvg-name="Pasand TV",Pasand TV
@@ -7145,9 +7187,9 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 #EXTINF:-1 tvg-id="RTV.bd" channel-id="RTV.bd" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rtv.png" tvg-country="BD" group-title="Backup" tvg-name="RTV",RTV
 https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8
 #EXTINF:-1 tvg-id="RTV.bd" channel-id="RTV.bd" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rtv.png" tvg-country="BD" group-title="Backup" tvg-name="RTV",RTV
-https://tvsen5.aynaott.com/RtvHD/index.m3u8
-#EXTINF:-1 tvg-id="RTV.bd" channel-id="RTV.bd" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rtv.png" tvg-country="BD" group-title="Backup" tvg-name="RTV",RTV
 https://tvsen5.aynaott.com/ba47dHpDk3Se/index.m3u8
+#EXTINF:-1 tvg-id="RTV.bd" channel-id="RTV.bd" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rtv.png" tvg-country="BD" group-title="Backup" tvg-name="RTV",RTV
+https://tvsen5.aynaott.com/RtvHD/index.m3u8
 #EXTINF:-1 tvg-language="ben" tvg-id="RTV.bd" channel-id="RTV.bd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rtv.png" tvg-country="BD" group-title="Backup" tvg-name="RTV",RTV
 https://tvsen6.aynaott.com/rtv/index.m3u8
 #EXTINF:-1 tvg-id="RTV.bd" channel-id="RTV.bd" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rtv.png" tvg-country="BD" group-title="Backup" tvg-name="RTV",RTV
@@ -7432,6 +7474,8 @@ https://lotus.stingray.com/manifest/zenlife-zen001-montreal/webapp/master.m3u8
 https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
 #EXTINF:-1 tvg-id="ZooMoo.sg" channel-id="ZooMoo.sg" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoomoo.png" tvg-country="SG" group-title="Backup" tvg-name="ZooMoo",ZooMoo
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Ocko.cz" channel-id="Ocko.cz" tvg-language="ces" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ocko-ed36d5b5e2.png" tvg-country="CZ" group-title="Backup" tvg-name="Ócko",Ócko
+http://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_lq.m3u8
 #EXTINF:-1 tvg-id="custom.1-international-ru-music" channel-id="custom.1-international-ru-music" tvg-language="rus" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/1-international.png" tvg-country="RU" group-title="Backup" tvg-name="Музыка 1 International",Музыка 1 International
 https://kino-1.catcast.tv/content/37742/index.m3u8
 #EXTINF:-1 tvg-id="custom.24-7-xxx-abella-danger" channel-id="custom.24-7-xxx-abella-danger" tvg-language="und" group-title="Adult" tvg-name="Abella Danger",Abella Danger
