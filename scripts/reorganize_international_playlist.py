@@ -724,7 +724,8 @@ def main():
             # Backup/Review rows are not in primary and cannot inflate counts.
             canonical_country_group = discovery.country_group(row["country"])
             if (
-                canonical_country_group
+                row["country"] not in {"BD", "IN"}
+                and canonical_country_group
                 and row["group"] == canonical_country_group
                 and row["country"] not in qualifying_countries
             ):
