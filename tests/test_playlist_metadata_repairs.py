@@ -59,8 +59,8 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
             )
             self.assertEqual(result.returncode, 0, result.stderr)
             output = (root / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
-        self.assertIn('tvg-logo="logos/desh-tv.png"', output)
-        self.assertNotIn('tvg-logo="https://raw.githubusercontent.com/', output)
+        self.assertIn('tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/desh-tv.png"', output)
+        self.assertNotIn('tvg-logo="logos/desh-tv.png"', output)
         self.assertNotIn('tvg-logo="logos/a-sports-5485adff.png"', output)
 
     def test_main_playlist_has_no_empty_logo_attributes(self):
