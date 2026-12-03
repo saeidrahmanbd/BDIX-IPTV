@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-03T07:36:23.801077+00:00**
-Source playlist SHA-256: **abd6e8002c6e5335a6df5302526fbfc5c05a77a3d72f9104c14ab99c6bc02cab**
+Generated: **2026-12-03T08:28:36.835783+00:00**
+Source playlist SHA-256: **0131d84eb38482b48764906691dabdb4bc1eb5510a5c70dc761d2aec79507382**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -8,17 +8,17 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 ## Summary
 
 - Playlist entries: **1620**
-- Unique channel IDs: **1076**
-- IDs with multiple streams: **280**
+- Unique channel IDs: **1075**
+- IDs with multiple streams: **279**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **1**
 - Cross-queue same-ID name variants (review): **0**
-- Cross-queue normalized-name/different-ID groups (review): **13**
+- Cross-queue normalized-name/different-ID groups (review): **12**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **1**
+- Logo exceptions requiring repair: **0**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1620**
@@ -73,7 +73,6 @@ No same-ID label variants found across groups.
 
 - Same normalized name: Amar Bangla [aamarbangla.in] (Indian Bangla); Amar Bangla [amarbangla.bd] (Bangladesh)
 - Same normalized name: ATN Bangla [atnbangla.bd] (Backup); ATN Bangla [atnbangla.bd] (Bangladesh); ATN Bangla [atnbangla.bd@sd] (Review)
-- Same normalized name: Boishakhi TV [boishakhitv.bd] (Backup); Boishakhi TV [boishakhitv.bd] (Bangladesh); Boishakhi TV [boishakhitv.bd@sd] (Backup)
 - Same normalized name: Colors Bangla [colorsbangla.in@hd] (Review); Colors Bangla [colorsbangla.in@sd] (Review)
 - Same normalized name: DBC News [dbcnews.bd] (Backup); DBC News [dbcnews.bd] (Bangladesh); DBC News [dbcnews.bd] (Review); DBC News [dbcnews.bd@sd] (Review)
 - Same normalized name: Duronto TV [durontotv.bd] (Backup); Duronto TV [durontotv.bd] (Kids); Duronto TV [durontotv.bd] (Review); Duronto TV [durontotv.bd@sd] (Review)
@@ -256,10 +255,11 @@ No same-ID label variants found across groups.
 ### biswabangla24.us@sd (2 streams)
 - Biswa Bangla 24 — Bangladesh — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8
 - Biswa Bangla 24 — Backup — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8
-### boishakhitv.bd (3 streams)
+### boishakhitv.bd (4 streams)
 - Boishakhi TV — Bangladesh — https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
 - Boishakhi TV — Backup — https://iptvlive.ahmed-bd-org.workers.dev/boishakhi-tv-1/index.m3u8
 - Boishakhi TV — Backup — https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/tracks-v1a1/mono.ts.m3u8
+- Boishakhi TV — Backup — https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 ### bollywoodmasala.in@sd (2 streams)
 - Bollywood Masala — Indian Entertainment — https://lamhas.net/bollywoodmasala/index.m3u8
 - Bollywood Masala — Backup — https://sofast-lg.vgcdn.net/sofastplayout/751631cf-7a0d-356e-676e-b84cfec03391_0_HLS/manifest.m3u8
@@ -1054,12 +1054,10 @@ No same-ID label variants found across groups.
 ### sonykalhindi.us (2 streams)
 - Sony KAL — Indian Entertainment — https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 - Sony KAL — Backup — https://e77bef9b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2FfU29ueUtBTF9ITFM/playlist.m3u8
-### sonymax.in@hd (2 streams)
-- Sony Max HD — Backup — https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8
-- Sony Max HD — Review — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/50.m3u8
-### sonymax.in@sd (2 streams)
+### sonymax.in@sd (3 streams)
 - Sony Max — Indian Movies — https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 - Sony Max — Backup — https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s.m3u8
+- Sony Max — Backup — https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8
 ### sonysportsten1.in@hd (2 streams)
 - Sony Sports Ten 1 — Sports — https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
 - Sony Sports Ten 1 — Review — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8
@@ -1280,21 +1278,21 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1619**
+- Healthy/local references: **1620**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
 
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
-- **Genie K-Movie** [us200001137] — International — missing — (missing logo reference)
+None.
 
 ## Missing Logos in Discovery Queues
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **1**
+- missing: **0**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

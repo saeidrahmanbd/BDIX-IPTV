@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-03T07:36:24+00:00**
-Source playlist SHA-256: **abd6e8002c6e5335a6df5302526fbfc5c05a77a3d72f9104c14ab99c6bc02cab**
+Generated: **2026-12-03T08:28:37+00:00**
+Source playlist SHA-256: **0131d84eb38482b48764906691dabdb4bc1eb5510a5c70dc761d2aec79507382**
 
 Status: **PASS**
 
@@ -25,18 +25,18 @@ Status: **PASS**
 - Numbered review entries: **0**
 - Same-ID metadata name conflicts: **0**
 - Orphan Backup entries: **2**
-- Active rows with incomplete required metadata: **30**
+- Active rows with incomplete required metadata: **25**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **14**
+- Entries missing tvg-language: **10**
 - Raw resolution/geoblock name tags: **0**
-- Missing logos in active groups: **1**
+- Missing logos in active groups: **0**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
 - Entries removed this run: **0**
-- Entries modified this run: **0**
+- Entries modified this run: **1**
 
 ## Protected-queue policy
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
@@ -58,9 +58,8 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 ## Warnings / Manual Review
 
 - orphan Backup entries awaiting owner review: 2
-- active entries with incomplete identity/country/logo metadata: 30
-- entries missing tvg-language: 14
-- missing logos: 1
+- active entries with incomplete identity/country/logo metadata: 25
+- entries missing tvg-language: 10
 
 ## Review-queue logo gaps
 

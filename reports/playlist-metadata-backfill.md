@@ -1,11 +1,11 @@
 # Cross-Playlist Metadata Backfill
 
-Generated: **2026-12-03T00:22:31+00:00**
+Generated: **2026-12-03T08:28:16+00:00**
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **3d9508fa6417ae54cef4ff7a56aeb630c938a689ac8e609e183282967dfa1836**
-- International-Playlist.m3u SHA-256: **1869b85aac509a8869a2f9b7a7ed37d9b98904a58a4ea0eb7ddc6d169930bc91**
+- IPTV-Playlist.m3u SHA-256: **0131d84eb38482b48764906691dabdb4bc1eb5510a5c70dc761d2aec79507382**
+- International-Playlist.m3u SHA-256: **0384c84bfdb6513b030c45eb26bf9325b32f280a3431907178fc0ef065421b89**
 
 Only missing country/language fields, exact `und` language corrections, and blank channel-id fields were filled in both playlists. Country may also come from dedicated country-group labels; generic genre groups are never used as country evidence. Sources: exact playlist tvg-id/channel-id, unique exact channel names, and iptv-org channel/feed metadata. Unresolved broadcast languages are marked und (ISO 639-2 undetermined), never guessed. iptv-org catalogue status: loaded.
 The script does not modify tvg-id, tvg-name, tvg-logo, tvg-chno, group-title, stream URLs, or Backup/Review/Adult/Not Playing entries. Existing channel-id values are preserved.
@@ -14,8 +14,8 @@ The script does not modify tvg-id, tvg-name, tvg-logo, tvg-chno, group-title, st
 
 | Playlist | Entries changed | Country fields filled | Language fields filled/corrected | Language corrections | Channel IDs filled | Country-group fills | Language marked undetermined | Active entries still missing either field | Stream URL inventory | SHA-256 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
-| IPTV-Playlist.m3u | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 25 | unchanged (34d7fd37e79c...) | 3d9508fa6417ae54cef4ff7a56aeb630c938a689ac8e609e183282967dfa1836 |
-| International-Playlist.m3u | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 327 | unchanged (ee4f0df2a57c...) | 1869b85aac509a8869a2f9b7a7ed37d9b98904a58a4ea0eb7ddc6d169930bc91 |
+| IPTV-Playlist.m3u | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 25 | unchanged (04b1973a0369...) | 0131d84eb38482b48764906691dabdb4bc1eb5510a5c70dc761d2aec79507382 |
+| International-Playlist.m3u | 7 | 0 | 7 | 6 | 0 | 0 | 0 | 317 | unchanged (d20f89e646f3...) | 0384c84bfdb6513b030c45eb26bf9325b32f280a3431907178fc0ef065421b89 |
 
 ## Policy
 

@@ -1,7 +1,7 @@
 # Playlist Metadata Normalization
 
-Generated: **2026-12-03T07:37:58+00:00**
-Source playlist SHA-256: **abd6e8002c6e5335a6df5302526fbfc5c05a77a3d72f9104c14ab99c6bc02cab**
+Generated: **2026-12-03T08:30:06+00:00**
+Source playlist SHA-256: **0131d84eb38482b48764906691dabdb4bc1eb5510a5c70dc761d2aec79507382**
 
 Read-only snapshot of the current playlist. It does not apply or imply any metadata changes.
 
@@ -11,8 +11,8 @@ Read-only snapshot of the current playlist. It does not apply or imply any metad
 - Active entries missing tvg-chno: **0**
 - Active entries missing tvg-country: **19**
 - Active entries missing tvg-language: **0**
-- Entries missing tvg-logo: **1**
-- Local repository logo references: **1619**
+- Entries missing tvg-logo: **0**
+- Local repository logo references: **1620**
 - Broken local logo references: **0**
 - External logo references: **0**
 - Invalid / unsafe logo references: **0**

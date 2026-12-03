@@ -1,14 +1,14 @@
 # Logo Provenance Review
 
-Generated: **2026-12-03T07:37:57+00:00**
+Generated: **2026-12-03T08:30:06+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **abd6e8002c6e5335a6df5302526fbfc5c05a77a3d72f9104c14ab99c6bc02cab**
-- International-Playlist.m3u SHA-256: **2b0587a86f9ef1dae19b7f492a329bdf8ee2365ce41b654e39bf8bda8e50d8ab**
+- IPTV-Playlist.m3u SHA-256: **0131d84eb38482b48764906691dabdb4bc1eb5510a5c70dc761d2aec79507382**
+- International-Playlist.m3u SHA-256: **0384c84bfdb6513b030c45eb26bf9325b32f280a3431907178fc0ef065421b89**
 
 ## Provenance status by playlist
 
@@ -91,8 +91,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | bein-sports-xtra-en-espanol.png | beIN SPORTS XTRA en Español | custom.beinsportsxtraenespanol |
 | bein-sports.png | beIN SPORTS Arabic | beINSports.qa@MENA |
 | bein-sports.png | beIN SPORTS | custom.beinsports.qa |
-| boishakhi-tv.png | Boishakhi TV | BoishakhiTV.bd |
-| boishakhi-tv.png | Boishakhi TV | BoishakhiTV.bd@SD |
 | channel-118787e52776ee648504.png | Первый Музыкальный Канал Россия | custom.firstmusicchannelruhd |
 | channel-118787e52776ee648504.png | Матур ТВ | custom.maturtv |
 | dangal.png | Dangal | DangalTV.in@SD |
