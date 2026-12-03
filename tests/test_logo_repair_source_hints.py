@@ -435,7 +435,7 @@ class LogoRepairSourceTests(unittest.TestCase):
             "Urban Action": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/urban-action.png",
             "Oye Music": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/f61c3b5bb79f9be2c6ac08a6f93fa59e.png",
             "Genie K-Drama": "https://tvpnlogous.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2000012KX_20260819T010653SQUARE.png",
-            "Genie K-Movie": "https://tvpnlogous.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US200001137_20260819T010646SQUARE.png",
+            "Genie K-Movie": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US200001137_20260819T010646SQUARE.png",
             "Popflix": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBAJ400045P5_20250107T025757SQUARE.png",
             "Wipeout Xtra Powered by Banijay": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD3000001QB_20250107T030832SQUARE.png",
             "Rana Cable Music": "http://ranacabletv.alwaysdata.net/images/rana%20_cable_music.png",
