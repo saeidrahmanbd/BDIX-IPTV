@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-03T04:49:41+00:00**
-IPTV-Playlist.m3u SHA-256: **d4d9c791e50926d78c155c415665eda428593c08315d2983a88d7cac3264f3dc**
+Generated: **2026-12-03T05:39:17+00:00**
+IPTV-Playlist.m3u SHA-256: **891340c5b8df05a1a0c0b9e3b2077f33da9f68813036826bd9934e9360ada999**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -22,9 +22,9 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1622 |
+| Streams tested | 1620 |
 | Reachable | 1477 |
-| Failed this check | 145 |
+| Failed this check | 143 |
 | Persistent failures (3+ consecutive) | 12 |
 
 ### Persistent failures
@@ -100,11 +100,11 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | BEIN SPORTS 4 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78381.ts |
 | BEIN SPORTS 5 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78382.ts |
 | beIN Sports 7 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/652316.ts |
+| Cricbuzz | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/2494.ts |
 | Fox Sports 501 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/4748.ts |
 | SKY SPORTS | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/581307.ts |
 | Star Sports Select 2 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/148801.ts |
 | Ten Sports | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/98.ts |
-| Cricbuzz | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/2494.ts |
 | beIN SPORTS 3 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/89342.ts |
 | beIN SPORTS 6 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78383.ts |
 | Disney Channel | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/19741.ts |

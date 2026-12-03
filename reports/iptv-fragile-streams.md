@@ -1,7 +1,7 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-03T04:49:41+00:00**
-IPTV-Playlist.m3u SHA-256: **d4d9c791e50926d78c155c415665eda428593c08315d2983a88d7cac3264f3dc**
+Generated: **2026-12-03T05:39:17+00:00**
+IPTV-Playlist.m3u SHA-256: **891340c5b8df05a1a0c0b9e3b2077f33da9f68813036826bd9934e9360ada999**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
@@ -14,8 +14,8 @@ These streams are not automatically removed. URL credentials, user information a
 | Independent TV | Bangladesh | credential-bearing route pattern (values redacted) | `http://premiumtvs.space/live/REDACTED/REDACTED/423.ts` |
 | TBN 24 USA | Bangladesh | credential-bearing route pattern (values redacted) | `http://cdn01.palki.tv/live/TBN24-M/index.m3u8` |
 | Dhoom Music | Indian Bangla | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/378/master.m3u8` |
-| Orange Bangla TV | Indian Bangla | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1499/master.m3u8` |
 | NK TV Bangla | Indian Bangla | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/10012/master.m3u8` |
+| Orange Bangla TV | Indian Bangla | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1499/master.m3u8` |
 | Anmol Cinema | Indian Movies | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/271/271_0.m3u8` |
 | Anmol Cinema 2 | Indian Movies | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/257/257_0.m3u8` |
 | B4U Movies | Indian Movies | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/419/master.m3u8` |
@@ -95,6 +95,7 @@ These streams are not automatically removed. URL credentials, user information a
 | BEIN SPORTS 4 | Sports | credential-bearing route pattern (values redacted) | `http://foxbleu-cdn.com/live/REDACTED/REDACTED/78381.ts` |
 | BEIN SPORTS 5 | Sports | credential-bearing route pattern (values redacted) | `http://foxbleu-cdn.com/live/REDACTED/REDACTED/78382.ts` |
 | beIN Sports 7 | Sports | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/652316.ts` |
+| Cricbuzz | Sports | credential-bearing route pattern (values redacted) | `http://rgkkw.live/live/REDACTED/REDACTED/2494.ts` |
 | CT Sport | Sports | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8` |
 | Euro Sport 2 Czechia | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8` |
 | Euro Sport 2 Hungary | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/esp2_hun/index.m3u8` |
@@ -116,18 +117,17 @@ These streams are not automatically removed. URL credentials, user information a
 | SKY SPORTS | Sports | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/581307.ts` |
 | Spiler 1 | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/spiler1/index.m3u8` |
 | Spiler 2 | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/spiler2/index.m3u8` |
-| Sport (Slovakia) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8` |
-| Sport 1 (Hungary) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/sport1_hun/index.m3u8` |
-| Sport 2 (Hungary) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/sport2_hun/index.m3u8` |
 | Sport1 (Czech Republic) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8` |
 | Sport2 (Czech Republic) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8` |
 | Sport5 | Sports | credential-bearing route pattern (values redacted) | `https://rgelive.akamaized.net/hls/live/REDACTED/REDACTED/playlist.m3u8` |
+| Sport 1 (Hungary) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/sport1_hun/index.m3u8` |
+| Sport 2 (Hungary) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/sport2_hun/index.m3u8` |
+| Sport (Slovakia) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8` |
 | Star Sports Khel | Sports | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/151/151_0.m3u8` |
 | Star Sports Select 2 | Sports | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/148801.ts` |
 | Ten Sports | Sports | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/98.ts` |
 | TR Sport | Sports | credential-bearing route pattern (values redacted) | `https://livetr.teleromagna.it/mia/live/playlist.m3u8` |
 | TVRI Sport | Sports | credential-bearing route pattern (values redacted) | `https://ott-balancer.tvri.go.id/live/REDACTED/REDACTED/hls/SportHD.m3u8` |
-| Cricbuzz | Sports | credential-bearing route pattern (values redacted) | `http://rgkkw.live/live/REDACTED/REDACTED/2494.ts` |
 | 360TuneBox | International | credential-bearing route pattern (values redacted) | `https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8` |
 | DW News | International | credential-bearing route pattern (values redacted) | `https://dwamdstream102.akamaized.net/hls/live/REDACTED/REDACTED/stream02/streamPlaylist.m3u8` |
 | FashionBox | International | credential-bearing route pattern (values redacted) | `https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8` |
@@ -169,20 +169,20 @@ These streams are not automatically removed. URL credentials, user information a
 | 7S Music | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/771/master.m3u8` |
 | 9X Jalwa | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/161/master.m3u8` |
 | 9X Jhakaas | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/6/master.m3u8` |
-| 9X Tashan | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/178/master.m3u8` |
 | 9X Tashan | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1613/master.m3u8` |
-| 9XM | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/155/master.m3u8` |
+| 9X Tashan | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/178/master.m3u8` |
 | 9XM | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/155/155_0.m3u8` |
+| 9XM | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/155/master.m3u8` |
 | Aakaash Aath | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/969/master.m3u8` |
 | All Time Movies | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/54/54_0.m3u8` |
 | Asianet Middle East | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/697/master.m3u8` |
 | ATN News | Backup | dynamic/proxy endpoint | `https://iptv-proxy.ahmed-bd-org.workers.dev/atn-news/index.m3u8` |
 | B4U Kadak | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/44/44_0.m3u8` |
 | B4U Movies | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/43/43_0.m3u8` |
+| B4U Music | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/157/157_0.m3u8` |
 | B4U Music | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/157/master.m3u8` |
 | B4U Music | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/415/master.m3u8` |
 | B4U Music | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/157/master.m3u8` |
-| B4U Music | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/157/157_0.m3u8` |
 | Bahrain Quran | Backup | credential-bearing route pattern (values redacted) | `https://5c7b683162943.streamlock.net:443/live/ngrp:bahrainquran_all/chunklist_w1461721754_b978000.m3u8` |
 | Balle Balle | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/987/master.m3u8` |
 | Balle Balle | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/365/master.m3u8` |
@@ -206,8 +206,8 @@ These streams are not automatically removed. URL credentials, user information a
 | DD Jharkhand | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1617/master.m3u8` |
 | DD Madhya Pradesh | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/31/master.m3u8` |
 | DD Malayalam | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/680/master.m3u8` |
+| DD National | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/11/master.m3u8` |
 | DD National | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/15/master.m3u8` |
-| DD National (576p) | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/11/master.m3u8` |
 | DD Odia | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/384/master.m3u8` |
 | DD Rajasthan | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/34/master.m3u8` |
 | DD Sahyadri | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/187/master.m3u8` |
@@ -216,11 +216,11 @@ These streams are not automatically removed. URL credentials, user information a
 | DD Tamil | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/679/master.m3u8` |
 | DD Urdu | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/8/master.m3u8` |
 | DD Yadagiri | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/678/master.m3u8` |
-| Dhoom Music | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1456/master.m3u8` |
 | Dhoom Music | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/378/378_0.m3u8` |
+| Dhoom Music | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1456/master.m3u8` |
 | Disney Channel | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live/live/REDACTED/REDACTED/19741.ts` |
-| E24 | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/159/master.m3u8` |
 | E24 | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/159/159_0.m3u8` |
+| E24 | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/159/master.m3u8` |
 | Epic Bharat | Backup | credential-bearing route pattern (values redacted) | `https://epiconvh.akamaized.net/live/nazara/master.m3u8` |
 | Epic Bharat | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/471/master.m3u8` |
 | Epic Bhojpuri | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/467/master.m3u8` |
@@ -252,9 +252,9 @@ These streams are not automatically removed. URL credentials, user information a
 | MH One Dil Se | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/351/master.m3u8` |
 | MH One Movies | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/639/master.m3u8` |
 | Movie Bangla | Backup | dynamic/proxy endpoint | `https://iptvlive.ahmed-bd-org.workers.dev/movie-bangla-1/index.m3u8` |
+| Music India | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/158/158_0.m3u8` |
 | Music India | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/226/master.m3u8` |
 | Music India | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/158/master.m3u8` |
-| Music India | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/158/158_0.m3u8` |
 | News 24 | Backup | dynamic/proxy endpoint | `https://iptvlive.ahmed-bd-org.workers.dev/news-24-hd-1/index.m3u8` |
 | Oscar Movies Bhojpuri | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/233/master.m3u8` |
 | Oscar Movies Bhojpuri | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/348/master.m3u8` |
@@ -270,8 +270,8 @@ These streams are not automatically removed. URL credentials, user information a
 | Public Movies | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/239/master.m3u8` |
 | Public Music | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/441/master.m3u8` |
 | Public Music | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/240/master.m3u8` |
-| R Plus Gold | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1231/master.m3u8` |
 | R Plus Gold | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/198/198_0.m3u8` |
+| R Plus Gold | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1231/master.m3u8` |
 | Rengoni | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/709/master.m3u8` |
 | Rongeen TV | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/202/master.m3u8` |
 | Ruposhi Bangla | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/664/664_0.m3u8` |

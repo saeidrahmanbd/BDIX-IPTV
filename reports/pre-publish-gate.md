@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-03T04:48:27+00:00**
-Source playlist SHA-256: **d4d9c791e50926d78c155c415665eda428593c08315d2983a88d7cac3264f3dc**
+Generated: **2026-12-03T05:38:02+00:00**
+Source playlist SHA-256: **891340c5b8df05a1a0c0b9e3b2077f33da9f68813036826bd9934e9360ada999**
 
 Status: **PASS**
 
-- Current entries: **1622**
+- Current entries: **1620**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -20,16 +20,16 @@ Status: **PASS**
 - New/changed duplicate primary channel numbers (blocking): **0**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
 - Permanently banned channel entries across all IPTV groups: **0**
-- Primary entries missing channel numbers: **19**
-- Primary channel-number sequence issues (non-blocking; existing row order is protected): **183**
-- Numbered review entries: **39**
-- Same-ID metadata name conflicts: **4**
+- Primary entries missing channel numbers: **0**
+- Primary channel-number sequence issues (non-blocking; existing row order is protected): **0**
+- Numbered review entries: **0**
+- Same-ID metadata name conflicts: **0**
 - Orphan Backup entries: **2**
-- Active rows with incomplete required metadata: **37**
+- Active rows with incomplete required metadata: **34**
 - tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **14**
-- Raw resolution/geoblock name tags: **13**
-- Missing logos in active groups: **8**
+- Raw resolution/geoblock name tags: **0**
+- Missing logos in active groups: **5**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
@@ -42,7 +42,7 @@ Status: **PASS**
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
 
 ## Channel-Number Sequence Review
-Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **183**.
+Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **0**.
 
 ## Blocking Reasons
 No hard safety blockers detected.
@@ -58,13 +58,9 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 ## Warnings / Manual Review
 
 - orphan Backup entries awaiting owner review: 2
-- active entries with incomplete identity/country/logo metadata: 37
+- active entries with incomplete identity/country/logo metadata: 34
 - entries missing tvg-language: 14
-- primary entries missing tvg-chno: 19
-- Backup/Review/discovery entries still numbered: 39
-- same-ID metadata name conflicts: 4
-- raw resolution/geoblock tags in channel names: 13
-- missing logos: 8
+- missing logos: 5
 
 ## Review-queue logo gaps
 
@@ -74,26 +70,11 @@ None.
 
 ## Metadata conflicts
 
-- **9xm.in@sd** — 9XM [Indian Music]; 9XM [Backup]; 9XM [Backup]; 9XM [Backup]; 9XM [Backup]; 9XM (1080p) [Backup]
-- **ddnational.in@sd** — DD National [Indian Entertainment]; DD National [Backup]; DD National [Backup]; DD National (576p) [Backup]
-- **sanandatv.in** — Sananda [Indian Bangla]; Sananda TV [Backup]; Sananda [Backup]
-- **zeebangla.in@hd** — Zee Bangla [Indian Bangla]; Zee Bangla [Backup]; Zee Bangla [Backup]; Zee Bangla [Backup]; Zee Bangla HD (720p) [Backup]
+None.
 
 ## Raw name tags
 
-- **9XM (1080p)** — Backup
-- **DD National (576p)** — Backup
-- **Zee Bangla HD (720p)** — Backup
-- **9X Jhakaas (1080p)** — Review
-- **9X Tashan (1080p)** — Review
-- **BS Film (576p)** — Review
-- **Cine Jomjomat (1080p)** — Review
-- **Green TV (1080p)** — Review
-- **Mango Mobile TV (1080p)** — Review
-- **Pashto 1 (1080p)** — Review
-- **Zee Dil Se (1080p)** — Review
-- **Zee Horror Nights (1080p)** — Review
-- **Zee South Flix (1080p)** — Review
+None.
 
 ## Queue validation
 

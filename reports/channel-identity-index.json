@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T04:49:41+00:00",
+  "generated": "2026-12-03T05:39:17+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -217,8 +217,7 @@
     },
     "9xjhakaas": {
       "names": [
-        "9X Jhakaas",
-        "9X Jhakaas (1080p)"
+        "9X Jhakaas"
       ],
       "ids": [
         "9xjhakaas.in@sd"
@@ -234,8 +233,7 @@
     },
     "9xm": {
       "names": [
-        "9XM",
-        "9XM (1080p)"
+        "9XM"
       ],
       "ids": [
         "9xm.in@sd"
@@ -250,8 +248,7 @@
     },
     "9xtashan": {
       "names": [
-        "9X Tashan",
-        "9X Tashan (1080p)"
+        "9X Tashan"
       ],
       "ids": [
         "9xtashan.in@sd"
@@ -429,20 +426,6 @@
       ],
       "groups": [
         "Indian Entertainment"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "alatabaquran": {
-      "names": [
-        "Al-Ataba Al-Alawiya Quran TV"
-      ],
-      "ids": [
-        "alatabaquran.iq"
-      ],
-      "groups": [
-        "Religious"
       ],
       "streams": 1,
       "primary": 1,
@@ -1907,7 +1890,7 @@
     },
     "bsfilm": {
       "names": [
-        "BS Film (576p)"
+        "BS Film"
       ],
       "ids": [
         "bsfilm.pk@sd"
@@ -2253,7 +2236,7 @@
     },
     "cinejomjomat": {
       "names": [
-        "Cine Jomjomat (1080p)"
+        "Cine Jomjomat"
       ],
       "ids": [
         "cinejomjomat.in@sd"
@@ -4961,8 +4944,7 @@
     },
     "ddnational": {
       "names": [
-        "DD National",
-        "DD National (576p)"
+        "DD National"
       ],
       "ids": [
         "ddnational.in@sd"
@@ -6983,7 +6965,7 @@
     },
     "greentv": {
       "names": [
-        "Green TV (1080p)"
+        "Green TV"
       ],
       "ids": [
         "greentv.bd@sd"
@@ -8435,7 +8417,7 @@
     },
     "mangomobiletv": {
       "names": [
-        "Mango Mobile TV (1080p)"
+        "Mango Mobile TV"
       ],
       "ids": [
         "mangomobiletv.in@hd"
@@ -10240,7 +10222,7 @@
     },
     "pashto1": {
       "names": [
-        "Pashto 1 (1080p)"
+        "Pashto 1"
       ],
       "ids": [
         "pashto1.pk@sd"
@@ -11607,8 +11589,7 @@
     },
     "sanandatv": {
       "names": [
-        "Sananda",
-        "Sananda TV"
+        "Sananda"
       ],
       "ids": [
         "sanandatv.in"
@@ -14309,20 +14290,6 @@
       "primary": 1,
       "backup": 0
     },
-    "visionpunjab": {
-      "names": [
-        "Vision Punjab"
-      ],
-      "ids": [
-        "visionpunjab.in"
-      ],
-      "groups": [
-        "Indian Entertainment"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "vissatv": {
       "names": [
         "Vissa TV"
@@ -14839,8 +14806,7 @@
     },
     "zeebangla": {
       "names": [
-        "Zee Bangla",
-        "Zee Bangla HD (720p)"
+        "Zee Bangla"
       ],
       "ids": [
         "zeebangla.in@hd",
@@ -14871,7 +14837,7 @@
     },
     "zeedilse": {
       "names": [
-        "Zee Dil Se (1080p)"
+        "Zee Dil Se"
       ],
       "ids": [
         "zeedilse.in@hd"
@@ -14885,7 +14851,7 @@
     },
     "zeehorrornights": {
       "names": [
-        "Zee Horror Nights (1080p)"
+        "Zee Horror Nights"
       ],
       "ids": [
         "zeehorrornights.in@hd"
@@ -14927,7 +14893,7 @@
     },
     "zeesouthflix": {
       "names": [
-        "Zee South Flix (1080p)"
+        "Zee South Flix"
       ],
       "ids": [
         "zeesouthflix.in@hd"
