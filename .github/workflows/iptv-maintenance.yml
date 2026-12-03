@@ -201,6 +201,7 @@ jobs:
             scripts/remove_exact_duplicate_backup_streams.py \
             scripts/renumber_active_channels.py \
             scripts/migrate_external_logos_fixed.py \
+            scripts/convert_referenced_logos_to_png.py \
             scripts/repair_logo_asset_technical_quality.py \
             scripts/backfill_cross_playlist_metadata.py \
             scripts/build_identity_index.py \
