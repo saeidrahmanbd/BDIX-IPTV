@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-12-03T05:39:17+00:00**
+Generated: **2026-12-03T05:49:52+00:00**
 Stream URL inventory SHA-256: **4b81b5be55e5638d366a78fa13aefc378ad8b420e75878fec2bbb9df4cbdff36**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -53,24 +53,25 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Kerala Vision** — Backup — streak 0 days — HTTP 403
 - **Mahaa Max** — Backup — streak 0 days — HTTP 403
 - **Mazhavil Manorama** — Backup — streak 0 days — HTTP 403
+- **Movie Bangla** — Backup — streak 0 days — HTTP 500
+- **Music Bangla** — Backup — streak 0 days — HTTP 500
 - **PTV Sports** — Backup — streak 0 days — HTTP 403
 - **PTV Sports** — Backup — streak 0 days — HTTP 403
 - **Shanson TV** — Backup — streak 0 days — HTTP 403
 - **Shubh Cinema TV** — Backup — streak 0 days — HTTP 403
+- **Win+ Sport** — Backup — streak 0 days — HTTP 404
 - **Asianet Middle East** — Indian Entertainment — streak 0 days — HTTP 403
 - **Kairali Arabia** — Indian Entertainment — streak 0 days — HTTP 403
-- **Periyar Vision** — Indian Entertainment — streak 0 days — HTTP 503
+- **Periyar Vision** — Indian Entertainment — streak 0 days — HTTP 403
 - **Siri Kannada** — Indian Entertainment — streak 0 days — HTTP 403
 - **Sun Surya** — Indian Entertainment — streak 0 days — HTTP 403
 - **Goldmines 2** — Indian Movies — streak 0 days — HTTP 403
 - **Goldmines Action** — Indian Movies — streak 0 days — HTTP 403
 - **MH One Movies** — Indian Movies — streak 0 days — HTTP 403
 - **Andy Haryana** — Indian Music — streak 0 days — HTTP 403
-- **Cine Canal** — International — streak 0 days — Timeout
 - **Konul Music TV** — International — streak 0 days — HTTP 403
 - **Teleritmo** — International — streak 0 days — HTTP 403
 - **ZB Cartoon** — Kids — streak 0 days — HTTP 404
-- **Iqra Bangla** — Religious — streak 0 days — HTTP 500
 - **Islam TV** — Religious — streak 0 days — HTTP 404
 - **Madani Channel Bangla** — Religious — streak 0 days — HTTP 403
 - **8XM** — Review — streak 4 days — HTTP 404
@@ -154,7 +155,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Sony Sports Ten 2** — Review — streak 0 days — Timeout
 - **Sony Sports Ten 3** — Review — streak 0 days — Timeout
 - **Sony Sports Ten 3** — Review — streak 0 days — HTTP 403
-- **Sony Sports Ten 3 HD Hindi** — Review — streak 0 days — HTTP 404
 - **Sony Sports Ten 5** — Review — streak 0 days — Timeout
 - **Sony Yay!** — Review — streak 0 days — Timeout
 - **Sooriyan TV** — Review — streak 0 days — TLS

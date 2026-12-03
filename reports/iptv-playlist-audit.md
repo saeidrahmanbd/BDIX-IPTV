@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-03T05:38:01.881694+00:00**
-Source playlist SHA-256: **891340c5b8df05a1a0c0b9e3b2077f33da9f68813036826bd9934e9360ada999**
+Generated: **2026-12-03T05:48:38.941691+00:00**
+Source playlist SHA-256: **c84b6581f1d8f30f464ffa326f1fbcc74b4619f9c086b077c74890ecfc0d357b**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -18,7 +18,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **5**
+- Logo exceptions requiring repair: **2**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1620**
@@ -1280,25 +1280,22 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1615**
+- Healthy/local references: **1618**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
 
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
-- **RS Sports 2** [rssports2.sports] — Sports — missing — (missing logo reference)
-- **Cinevault Murder and Mayhem** [cinevaultmurder.us] — International — missing — (missing logo reference)
 - **Genie K-Movie** [us200001137] — International — missing — (missing logo reference)
 - **RiC today** [rictoday.de@hd] — Kids — missing — (missing logo reference)
-- **Salam Bangla** [salambangla.in] — Religious — missing — (missing logo reference)
 
 ## Missing Logos in Discovery Queues
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **5**
+- missing: **2**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
