@@ -2186,6 +2186,8 @@ https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/p
 https://gto2000-sportoutdoortv-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.v2beat" tvg-language="ita" channel-id="custom.v2beat" tvg-logo="logos/v2beat.png" tvg-country="IT" tvg-content="Music" group-title="Italy" tvg-name="V2BEAT",V2BEAT
 https://de1se01.v2beat.live/playlist.m3u8
+#EXTINF:-1 tvg-id="RadionorbaTV.it" tvg-name="Radio Norba TV" tvg-logo="logos/radio-norba-tv.png" channel-id="RadionorbaTV.it" tvg-country="IT" tvg-language="ita" tvg-content="Music" group-title="Italy",Radio Norba TV
+https://router.xdevel.com/video0s975885-462/stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="ADNTVPlus.fr" channel-id="ADNTVPlus.fr" tvg-language="eng" tvg-logo="logos/adn-tv-plus-eb66676d396728cd4f8d.png" tvg-country="FR" group-title="Kids" tvg-name="ADN TV+",ADN TV+
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
 #EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-language="ara;fra" channel-id="AmouYazidTV.dz@SD" tvg-logo="logos/amou-yazid-tv-cfe5c90833.png" tvg-country="DZ" group-title="Kids" tvg-name="Amou Yazid TV",Amou Yazid TV
@@ -6200,6 +6202,24 @@ https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 http://stream.mcquack.net/285/index.m3u8
 #EXTINF:-1 tvg-id="RUBY.intl" channel-id="RUBY.intl" tvg-language="rus" tvg-country="BY" group-title="Review" tvg-name="Первый Музыкальный RU BY",Первый Музыкальный RU BY
 http://rtmp.one.by:2200
+#EXTINF:-1 tvg-id="ChannelS.bd" tvg-name="Channel S" tvg-logo="logos/channel-s.png" channel-id="ChannelS.bd" tvg-country="BD" tvg-language="ben" group-title="Review",Channel S
+https://app.ncare.live/live-orgin/channels.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="NMMediaChannelHD.in@SD" tvg-name="NM Media Channel" tvg-logo="logos/nm-media-channel-adf4a8ecc0dbe61589c3.png" channel-id="NMMediaChannelHD.in@SD" tvg-country="IN" tvg-language="hin" group-title="Review" x-discovery-source-country="IN",NM Media Channel
+https://live.skystream.in/live/newmedia2924/index.m3u8
+#EXTINF:-1 tvg-id="SharjahRadioQuran.ae" tvg-name="Sharjah Radio Quran" tvg-logo="logos/quran-radio-tv-smc-5a89eb563b0115e7405d.png" channel-id="SharjahRadioQuran.ae" tvg-country="AE" tvg-language="ara" group-title="Review",Sharjah Radio Quran
+https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
+#EXTINF:-1 tvg-id="SonySportsTen1.in@HD" tvg-name="Sony Sports Ten 1" tvg-logo="logos/sony-sports-ten-1.png" channel-id="SonySportsTen1.in@HD" tvg-country="IN" tvg-language="eng" group-title="Review",Sony Sports Ten 1
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
+#EXTINF:-1 tvg-id="SonySportsTen2.in@HD" tvg-name="Sony Sports Ten 2" tvg-logo="logos/sony-sports-ten-2.png" channel-id="SonySportsTen2.in@HD" tvg-country="IN" tvg-language="eng" group-title="Review",Sony Sports Ten 2
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
+#EXTINF:-1 tvg-id="SonySportsTen5.in@SD" tvg-name="Sony Sports Ten 5" tvg-logo="logos/sony-sports-ten-5.png" channel-id="SonySportsTen5.in@SD" tvg-country="IN" tvg-language="eng" group-title="Review",Sony Sports Ten 5
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
+#EXTINF:-1 tvg-id="SRKTV.bd" tvg-name="SRK TV" tvg-logo="logos/srk.png" channel-id="SRKTV.bd" tvg-country="BD" tvg-language="ben" group-title="Review",SRK TV
+https://mumbai-edge.smartplaytv.in/RKTV/index.m3u8
+#EXTINF:-1 tvg-id="StarNews.bd@SD" tvg-name="Star News" tvg-logo="logos/star-news.png" channel-id="StarNews.bd@SD" tvg-country="BD" tvg-language="ben" group-title="Review",Star News
+https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=star_news&sm=.m3u8
+#EXTINF:-1 tvg-id="custom.tencricket" tvg-name="Ten Cricket" tvg-logo="logos/ten-cricket.png" channel-id="custom.tencricket" tvg-country="IN" tvg-language="eng;hin" group-title="Review",Ten Cricket
+https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 #EXTINF:-1 tvg-id="7SMusic.in@SD" channel-id="7SMusic.in@SD" tvg-language="tam" tvg-logo="logos/7s-music.png" tvg-country="IN" group-title="Backup" tvg-name="7S Music",7S Music
 https://fta.ektv.in/live/771/master.m3u8
 #EXTINF:-1 tvg-id="9XJalwa.in" channel-id="9XJalwa.in" tvg-language="hin" tvg-logo="logos/9x-jalwa.png" tvg-country="IN" group-title="Backup" tvg-name="9X Jalwa",9X Jalwa
