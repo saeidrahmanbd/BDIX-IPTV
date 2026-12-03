@@ -45651,12 +45651,13 @@
       "country": "RU",
       "original_group": "Review",
       "auto_review": false,
-      "consecutive_failures": 2,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-03",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_failure_date": "2026-12-03"
+      "last_failure_date": "2026-12-03",
+      "last_ok_date": "2026-12-03"
     },
     "a593054456aaa0ad716b13071e5f71547a360be0a7b2c5aefc001ef742f4f93b": {
       "name": "CEACOM TV [ ]",

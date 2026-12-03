@@ -2842,6 +2842,8 @@ https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8
 http://91.235.165.117:8001/play/a055/index.m3u8
 #EXTINF:-1 tvg-id="custom.astrakhanrusport" channel-id="custom.astrakhanrusport" tvg-language="rus" tvg-logo="logos/astrahan-ru-sport-8c965f341f.png" tvg-country="RU" group-title="Russia" tvg-name="Astrakhan RU Sport",Astrakhan RU Sport
 http://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
+#EXTINF:-1 tvg-id="BRIDGEHits.ru@SD" channel-id="BRIDGEHits.ru@SD" tvg-logo="logos/international/bridge-hits-576p.png" tvg-country="RU" tvg-content="Music" group-title="Russia" tvg-name="BRIDGE Hits",BRIDGE Hits
+http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGERock.ru@SD" tvg-language="rus" channel-id="BRIDGERock.ru@SD" tvg-logo="logos/bridge-rock-1abe531ff3.png" tvg-country="RU" tvg-content="Music" group-title="Russia" tvg-name="BRIDGE Rock",BRIDGE Rock
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
 #EXTINF:-1 tvg-id="Cinema.ru@SD" tvg-language="und" channel-id="Cinema.ru@SD" tvg-logo="logos/cinema-russia-576p.png" tvg-country="RU" tvg-content="Movies" group-title="Russia" tvg-name="Cinema (Russia)",Cinema (Russia)
@@ -4396,8 +4398,6 @@ https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
 http://31.148.48.15/Bridge_TV_HD/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGEDeluxe.ru@SD" channel-id="BRIDGEDeluxe.ru@SD" tvg-language="rus" tvg-logo="logos/bridge-deluxe-1080p.png" tvg-country="RU" group-title="Review" tvg-name="BRIDGE Deluxe",BRIDGE Deluxe
 http://stream.mcquack.net/92/index.m3u8
-#EXTINF:-1 tvg-id="BRIDGEHits.ru@SD" channel-id="BRIDGEHits.ru@SD" tvg-logo="logos/international/bridge-hits-576p.png" tvg-country="RU" tvg-content="Music" group-title="Review" tvg-name="BRIDGE Hits",BRIDGE Hits
-http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGEJazz.ru@SD" tvg-language="und" channel-id="BRIDGEJazz.ru@SD" tvg-logo="logos/bridge-jazz-720p-geo-blocked-87f95b66247ee3252561.png" tvg-country="RU" tvg-content="Music" group-title="Review" tvg-name="BRIDGE Jazz [ ]",BRIDGE Jazz [ ]
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0a0390affe00013a80aa/720p.m3u8
 #EXTINF:-1 tvg-id="BRIDGERap.ru@SD" tvg-language="und" channel-id="BRIDGERap.ru@SD" tvg-logo="logos/bridge-rap-720p-geo-blocked-94129cc28e94aba754b1.png" tvg-country="RU" tvg-content="Music" group-title="Review" tvg-name="BRIDGE Rap [ ]",BRIDGE Rap [ ]

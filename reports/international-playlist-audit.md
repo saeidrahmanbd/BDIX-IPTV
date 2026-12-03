@@ -7,8 +7,8 @@
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1647
-- Pre-existing Review rows preserved: **1031**
+- Backup, Review and protected holding rows examined: 1646
+- Pre-existing Review rows preserved: **1030**
 - Protected/legacy rows quarantined in Review: **1**
 - Matching alternate streams retained in Backup: 606
 - True orphan Backup rows evaluated: 9
@@ -74,7 +74,7 @@
 - Qatar: 8
 - Religious: 25
 - Romania: 40
-- Russia: 54
+- Russia: 55
 - Saudi Arabia: 12
 - Singapore: 7
 - Slovakia: 6
@@ -89,7 +89,7 @@
 - Uzbekistan: 5
 - Venezuela: 5
 - Vietnam: 11
-- Review: 1046
+- Review: 1045
 - Backup: 606
 - Adult: 392
 - Fashion TV: 1
