@@ -726,6 +726,7 @@ def main():
             if (
                 canonical_country_group
                 and row["group"] == canonical_country_group
+                and row["country"] not in {"BD", "IN"}
                 and row["country"] not in qualifying_countries
             ):
                 row["group"] = "International"
