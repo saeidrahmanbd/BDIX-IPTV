@@ -124,8 +124,6 @@ https://app.ncare.live/live-orgin/nrb-eu.stream/playlist.m3u8
 https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
 #EXTINF:-1 tvg-id="NTVEurope.bd" tvg-name="NTV Europe" tvg-logo="logos/ntv-europe.png" tvg-chno="56" channel-id="NTVEurope.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",NTV Europe
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
-#EXTINF:-1 channel-id="custom.tentvprime" tvg-logo="logos/ten-tv-prime.png" tvg-id="custom.tentvprime" tvg-name="Ten TV Prime" tvg-language="ben" tvg-country="IN" group-title="Review",Ten TV Prime
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ProbashiTV.bd" tvg-name="Probashi TV" tvg-logo="logos/probashi-tv.png" tvg-chno="57" channel-id="ProbashiTV.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Probashi TV
 http://158.69.24.53:8080/probashi_tv/index.m3u8
 #EXTINF:-1 tvg-id="RajdhaniTV.bd" tvg-name="Rajdhani TV" tvg-logo="logos/rajdhani-tv.png" tvg-chno="58" channel-id="RajdhaniTV.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Rajdhani TV
@@ -182,8 +180,6 @@ https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8
 https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8
 #EXTINF:-1 tvg-id="MONTVBangla.in" tvg-name="Mon Bangla" tvg-logo="logos/mon-bangla-4a53249503.png" tvg-chno="86" channel-id="MONTVBangla.in" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Mon Bangla
 http://115.187.41.216:8080/hls/montvbangla/index.m3u8
-#EXTINF:-1 channel-id="NK TV Bangla" tvg-logo="logos/nk-tv-bangla.png" tvg-id="NK TV Bangla" tvg-name="NK TV Bangla" tvg-chno="890" tvg-language="ben" tvg-country="BD" group-title="Review",NK TV Bangla
-https://cdn.pishow.tv/ott/live/10012/master.m3u8
 #EXTINF:-1 tvg-id="OrangeBanglaTV.in@SD" tvg-name="Orange Bangla TV" tvg-logo="logos/orange-bangla-tv.png" tvg-chno="87" channel-id="OrangeBanglaTV.in@SD" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Orange Bangla TV
 https://cdn.pishow.tv/ott/live/1499/master.m3u8
 #EXTINF:-1 tvg-id="RPlusGold.in@SD" tvg-name="R Plus Gold" tvg-logo="logos/r-plus-gold.png" tvg-chno="88" channel-id="RPlusGold.in@SD" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",R Plus Gold
@@ -1880,6 +1876,8 @@ https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?h
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="ZooMoo.sg" tvg-name="Zoo Moo" tvg-logo="logos/zoomoo.png" tvg-chno="578" channel-id="ZooMoo.sg" tvg-country="SG" tvg-language="eng" group-title="Kids",Zoo Moo
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ZBCartoon.in" tvg-name="ZB Cartoon" tvg-logo="logos/zb-cartoon.png" tvg-chno="577" channel-id="ZBCartoon.in" tvg-country="IN" tvg-language="eng" group-title="Kids",ZB Cartoon
+https://server.zillarbarta.com/zbcatun/video.m3u8
 #EXTINF:-1 tvg-id="AhlulbaytTV.uk" tvg-name="Ahlulbayt TV" tvg-logo="logos/international/ahlulbayttv.png" tvg-chno="1126" channel-id="AhlulbaytTV.uk" tvg-country="GB" tvg-language="eng" group-title="Religious",Ahlulbayt TV
 https://cd198.anystream.uk:8082/hls/abtv3ng/1_2/index.m3u8
 #EXTINF:-1 tvg-id="AlistiqamaTV.om" tvg-name="Al Istiqama" tvg-logo="logos/al-istiqama.png" tvg-chno="579" channel-id="AlistiqamaTV.om" tvg-country="OM" tvg-language="ara" group-title="Religious",Al Istiqama
@@ -3234,8 +3232,6 @@ https://d726x48n2pd5h.cloudfront.net/XITE_Hits.m3u8
 https://dvnftgdlbnemm.cloudfront.net/XITE_Just_Chill.m3u8
 #EXTINF:-1 tvg-id="XITERockxMetal.nl" tvg-name="XITE Rock x Metal" tvg-logo="logos/xite-rock-x-metal.png" tvg-chno="877" channel-id="XITERockxMetal.nl" tvg-country="NL" tvg-language="eng" group-title="Review",XITE Rock x Metal
 https://d198ro05q94rc4.cloudfront.net/XITE_Rock_On.m3u8
-#EXTINF:-1 tvg-id="ZBCartoon.in" tvg-name="ZB Cartoon" tvg-logo="logos/zb-cartoon.png" tvg-chno="577" channel-id="ZBCartoon.in" tvg-country="IN" tvg-language="eng" group-title="Review",ZB Cartoon
-https://server.zillarbarta.com/zbcatun/video.m3u8
 #EXTINF:-1 tvg-id="ZeeBangla.in@SD" tvg-name="Zee Bangla" tvg-logo="logos/zee-bangla.png" channel-id="ZeeBangla.in@SD" tvg-country="IN" tvg-language="hin" group-title="Review" x-discovery-source-country="BD",Zee Bangla
 http://103.16.24.4:8083/10.m3u8
 #EXTINF:-1 tvg-id="ZeeBangla.in@HD" tvg-name="Zee Bangla" tvg-logo="logos/zee-bangla.png" channel-id="ZeeBangla.in@HD" tvg-country="IN" tvg-language="ben" group-title="Review",Zee Bangla
@@ -3252,3 +3248,7 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8
 https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ZEETELUGUHD.m3u8
 #EXTINF:-1 tvg-id="ZeeTV.in@SD" tvg-name="Zee TV" tvg-logo="logos/repaired-zee-tv-b659c984ad.png" channel-id="ZeeTV.in@SD" tvg-country="IN" tvg-language="hin" group-title="Review",Zee TV
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/52.m3u8
+#EXTINF:-1 channel-id="NK TV Bangla" tvg-logo="logos/nk-tv-bangla.png" tvg-id="NK TV Bangla" tvg-name="NK TV Bangla" tvg-chno="890" tvg-language="ben" tvg-country="BD" group-title="Review",NK TV Bangla
+https://cdn.pishow.tv/ott/live/10012/master.m3u8
+#EXTINF:-1 channel-id="custom.tentvprime" tvg-logo="logos/ten-tv-prime.png" tvg-id="custom.tentvprime" tvg-name="Ten TV Prime" tvg-language="ben" tvg-country="IN" group-title="Review",Ten TV Prime
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/tracks-v1a1/mono.m3u8
