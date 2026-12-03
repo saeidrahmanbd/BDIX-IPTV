@@ -717,6 +717,18 @@ def main():
         elif row["country"] == "PK" and row["group"] == "Pakistani":
             if "PK" not in qualifying_countries:
                 row["group"] = "International"
+        else:
+            # Existing foreign country groups are subject to the same minimum
+            # of five distinct primary channel identities as newly discovered
+            # groups. Reconcile them after health removals and Review recovery;
+            # Backup/Review rows are not in primary and cannot inflate counts.
+            canonical_country_group = discovery.country_group(row["country"])
+            if (
+                canonical_country_group
+                and row["group"] == canonical_country_group
+                and row["country"] not in qualifying_countries
+            ):
+                row["group"] = "International"
     group_order = group_order_policy.merge_order({row["group"] for row in primary})
     group_rank = {group: index for index, group in enumerate(group_order)}
     primary.sort(key=lambda row: (group_rank.get(row["group"], len(group_rank)), natural_key(row["name"]), stream_url_key(row["url"])))
