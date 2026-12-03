@@ -2152,6 +2152,8 @@ https://58f12ffd2447a.streamlock.net/KKMulti/livestream/playlist.m3u8
 http://102.129.186.182:81/la7d/index.m3u8
 #EXTINF:-1 tvg-id="m2oTV.it@SD" tvg-language="ita" channel-id="m2oTV.it@SD" tvg-logo="logos/m2o-tv-b7f4f35984.png" tvg-country="IT" tvg-content="Music" group-title="Italy" tvg-name="m2o TV",m2o TV
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
+#EXTINF:-1 tvg-id="R101TV.it" tvg-language="ita" channel-id="R101TV.it" tvg-logo="logos/r101-tv.png" tvg-country="IT" tvg-content="Music" group-title="Italy" tvg-name="R101 TV",R101 TV
+https://live02-seg.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="Radiofreccia.it@SD" tvg-language="ita" channel-id="Radiofreccia.it@SD" tvg-logo="logos/radiofreccia-f59c485942.png" tvg-country="IT" tvg-content="Music" group-title="Italy" tvg-name="Radiofreccia",Radiofreccia
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
 #EXTINF:-1 tvg-id="RadioItaliaTV.it" tvg-language="ita" channel-id="RadioItaliaTV.it" tvg-logo="logos/radioitaliatv.png" tvg-country="IT" tvg-content="Music" group-title="Italy" tvg-name="RadioItaliaTV",RadioItaliaTV
@@ -5606,8 +5608,6 @@ http://158.172.155.130:8000/play/a00a/index.m3u8
 https://download.quranicaudio.com/qdc/abdurrahmaan_as_sudais/murattal/96.mp3
 #EXTINF:-1 tvg-id="custom.quran-w3y9b" channel-id="custom.quran-w3y9b" tvg-language="und" tvg-logo="logos/quran.png" group-title="Review" tvg-name="Quran",Quran
 https://vodzong.mjunoon.tv:8087/streamtest/SaudiQuran-142/playlist.m3u8
-#EXTINF:-1 tvg-id="R101TV.it" tvg-language="ita" channel-id="R101TV.it" tvg-logo="logos/r101-tv.png" tvg-country="IT" tvg-content="Music" group-title="Review" tvg-name="R101 TV",R101 TV
-https://live02-seg.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="RPlusGold.in@SD" channel-id="RPlusGold.in@SD" tvg-language="ben" tvg-logo="logos/r-plus-gold.png" tvg-country="IN" group-title="Review" tvg-name="R Plus Gold",R Plus Gold
 https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/5552ef1c-ee8a-4743-8321-08b260d3b1f3/0.m3u8
 #EXTINF:-1 tvg-id="RPlusGold.in@SD" channel-id="RPlusGold.in@SD" tvg-language="ben" tvg-logo="logos/r-plus-gold.png" tvg-country="IN" group-title="Review" tvg-name="R Plus Gold",R Plus Gold

@@ -7,8 +7,8 @@
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1646
-- Pre-existing Review rows preserved: **1030**
+- Backup, Review and protected holding rows examined: 1645
+- Pre-existing Review rows preserved: **1029**
 - Protected/legacy rows quarantined in Review: **1**
 - Matching alternate streams retained in Backup: 606
 - True orphan Backup rows evaluated: 9
@@ -59,7 +59,7 @@
 - International: 83
 - Iran: 21
 - Iraq: 8
-- Italy: 23
+- Italy: 24
 - Kids: 126
 - Lebanon: 6
 - Mexico: 17
@@ -89,7 +89,7 @@
 - Uzbekistan: 5
 - Venezuela: 5
 - Vietnam: 11
-- Review: 1045
+- Review: 1044
 - Backup: 606
 - Adult: 392
 - Fashion TV: 1

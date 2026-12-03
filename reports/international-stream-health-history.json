@@ -10596,13 +10596,13 @@
       "tvg_id": "R101TV.it",
       "country": "IT",
       "original_group": "Italy",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-03",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-26",
-      "consecutive_inconclusive": 7
+      "last_ok_date": "2026-12-03",
+      "consecutive_inconclusive": 0
     },
     "59cdc4fb54f4fc584ca8fd01d01d10ca8df62e8f6defd5fd07b5b11bacd742b6": {
       "name": "Radio Bruno TV",
