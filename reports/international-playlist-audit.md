@@ -2,20 +2,20 @@
 
 - Entries before: 4098
 - Entries after: 4098
-- Channel names normalized: 17
+- Channel names normalized: 0
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1659
-- Pre-existing Review rows preserved: **1038**
+- Backup, Review and protected holding rows examined: 1648
+- Pre-existing Review rows preserved: **1034**
 - Protected/legacy rows quarantined in Review: **1**
-- Matching alternate streams retained in Backup: 602
-- True orphan Backup rows evaluated: 18
-- Eligible orphan Backup rows promoted to primary: 7
+- Matching alternate streams retained in Backup: 604
+- True orphan Backup rows evaluated: 9
+- Eligible orphan Backup rows promoted to primary: 0
 - Clearly identified Adult orphans restored to Adult: 0
-- Ineligible/unclassified orphan Backup rows retained: 11
-- Unverified orphan Backup rows quarantined in Review: **11**
+- Ineligible/unclassified orphan Backup rows retained: 9
+- Unverified orphan Backup rows quarantined in Review: **9**
 - Bangladesh and Pakistan use fixed country groups and accept all genres; India uses fixed Indian groups, excludes News/Religious/Education/Knowledge/Business/Finance/Farming, and permits Kids/Sports.
 - All other countries are Movies/Music only. A dedicated non-fixed country group requires at least five unique primary identities; Backup and Review never count.
 - Legacy Fashion TV and Adult entries remain protected; new Fashion TV discoveries are not eligible. Ineligible, ambiguous and unknown-country rows are quarantined in Review.
@@ -53,12 +53,12 @@
 - Hungary: 18
 - Indian Bangla: 36
 - Indian Entertainment: 250
-- Indian Movies: 70
+- Indian Movies: 71
 - Indian Music: 62
 - Indonesia: 6
 - International: 83
 - Iran: 21
-- Iraq: 7
+- Iraq: 8
 - Italy: 23
 - Kids: 126
 - Lebanon: 6
@@ -83,13 +83,13 @@
 - Sweden: 49
 - Türkiye: 14
 - Ukraine: 16
-- United Arab Emirates: 6
+- United Arab Emirates: 7
 - United Kingdom: 42
-- United States: 219
+- United States: 220
 - Uzbekistan: 5
 - Venezuela: 5
 - Vietnam: 11
-- Review: 1055
-- Backup: 602
+- Review: 1049
+- Backup: 604
 - Adult: 392
 - Fashion TV: 1
