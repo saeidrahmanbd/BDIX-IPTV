@@ -45,5 +45,7 @@ jobs:
         run: node --input-type=module --check < xtream-main/worker.js
       - name: Syntax-check analytics Worker module
         run: node --input-type=module --check < analytics/worker.js
+      - name: Normalize referenced logos for repository validation
+        run: python scripts/convert_referenced_logos_to_png.py
       - name: Run the complete pytest suite
         run: python -m pytest -q tests
