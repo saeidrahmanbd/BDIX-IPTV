@@ -278,6 +278,8 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         epg = (root / "epg-refresh.yml").read_text(encoding="utf-8")
         self.assertIn("workflow_run:", epg)
         self.assertIn('"IPTV Playlist Update"', epg)
+        self.assertIn('"IPTV New Channel Discovery"', epg)
+        self.assertIn('"International Channel Discovery"', epg)
         self.assertIn('"International Stream Health"', epg)
         self.assertIn('"Playlist Logo Repair and Localization"', epg)
         self.assertIn("github.event.workflow_run.conclusion == 'success'", epg)

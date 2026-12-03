@@ -916,6 +916,8 @@ class EpgConfigTests(unittest.TestCase):
         self.assertIn("workflow_dispatch:", workflow)
         self.assertIn("workflow_run:", workflow)
         self.assertIn('"IPTV Playlist Update"', workflow)
+        self.assertIn('"IPTV New Channel Discovery"', workflow)
+        self.assertIn('"International Channel Discovery"', workflow)
         self.assertIn('"International Stream Health"', workflow)
         self.assertIn('"Playlist Logo Repair and Localization"', workflow)
         self.assertIn("github.event.workflow_run.conclusion == 'success'", workflow)

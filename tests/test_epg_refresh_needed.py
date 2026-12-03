@@ -44,6 +44,8 @@ class EPGRefreshNeededTests(unittest.TestCase):
         workflow = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
         self.assertIn("workflow_run:", workflow)
         self.assertIn('"IPTV Playlist Update"', workflow)
+        self.assertIn('"IPTV New Channel Discovery"', workflow)
+        self.assertIn('"International Channel Discovery"', workflow)
         self.assertIn('"International Stream Health"', workflow)
         self.assertIn('"Playlist Logo Repair and Localization"', workflow)
         self.assertIn("github.event.workflow_run.conclusion == 'success'", workflow)
