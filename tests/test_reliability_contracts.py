@@ -58,10 +58,10 @@ class ReliabilityFoundationTests(unittest.TestCase):
             with self.subTest(workflow=item["id"]):
                 top_level = source.split("\njobs:", 1)[0]
                 writer_jobs = source.split("\njobs:", 1)[1]
-                # Keep the active run and one newest pending run per workflow.
+                # Preserve all pending workflow events; callbacks must not replace a real production push.
                 self.assertIn("concurrency:", top_level)
                 self.assertIn("cancel-in-progress: false", top_level)
-                self.assertNotIn("queue: max", top_level)
+                self.assertIn("queue: max", top_level)
                 # Different production writers still serialize on one shared lock.
                 self.assertIn("group: iptv-playlist-main-writer-v5", writer_jobs)
                 self.assertIn("cancel-in-progress: false", writer_jobs)
