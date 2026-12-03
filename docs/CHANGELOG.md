@@ -8,27 +8,27 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 ### 2026-12-03 — `IPTV-Playlist.m3u`
 
 - New channel identities: **0**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **0 / 0**
+- Backup URL updates: **0**
+- Logo reference changes: **3**
+- Replaced channel identities: **0**
+- Duplicate URL occurrences removed: **0**
+
+<!-- playlist-changelog:International-Playlist.m3u -->
+### 2026-12-03 — `International-Playlist.m3u`
+
+- New channel identities: **0**
 - Channel identities removed: **2**
 - Stream URLs added / removed: **0 / 2**
 - Backup URL updates: **0**
-- Logo reference changes: **4**
+- Logo reference changes: **3**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Removed channel identities (up to 10):
 - Vision Punjab
 - Al-Ataba Al-Alawiya Quran TV
-
-<!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-03 — `International-Playlist.m3u`
-
-- New channel identities: **0**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
-- Backup URL updates: **0**
-- Logo reference changes: **4**
-- Replaced channel identities: **0**
-- Duplicate URL occurrences removed: **0**
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
