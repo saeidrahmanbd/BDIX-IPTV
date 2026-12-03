@@ -127,7 +127,7 @@ def normalize_playlist_text(text: str) -> tuple[str, int]:
     result = newline.join(preamble + [line for record in ordered for line in record])
     if had_final_newline:
         result += newline
-    return result, len(primary)
+    return result, next_number - 1
 
 
 def main() -> int:
