@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 import re
 import json
 import unicodedata
-from urllib.parse import unquote
+from urllib.parse import unquote, quote
 from logo_asset_naming import is_blocked_logo_basename
 P=Path("IPTV-Playlist.m3u"); R=Path("reports/metadata-normalization.md")
 RAW_BASE="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
@@ -456,15 +456,15 @@ review_groups={"Review","Not Playing","New Channels","New Backups"}
 # Metadata normalization must never sort, group, promote or relocate existing rows.
 lines=preamble+[line for rec in records for line in rec]
 lines = [canonicalize_extinf(line) if line.startswith("#EXTINF:") else line for line in lines]
-# Canonicalize all repository-owned logos, not only missing/forced values.
-# This prevents later maintenance runs from restoring absolute raw.githubusercontent.com URLs.
+# Canonicalize all repository-owned logos to the absolute Raw URL format required
+# by validate_logo_references.py. Never downgrade them to relative logos/ paths.
 for index, line in enumerate(lines):
  if not line.startswith("#EXTINF:"):
   continue
  current_logo = attrs(line).get("tvg-logo", "").strip()
  relative_logo = local_logo_ref(current_logo)
  if relative_logo and relative_logo != current_logo:
-  lines[index] = set_attr(line, "tvg-logo", relative_logo)
+  lines[index] = set_attr(line, "tvg-logo", RAW_BASE + quote(relative_logo.removeprefix("logos/"), safe="/-._~"))
   stats["logos"] += 1
 P.write_text("\n".join(lines)+"\n",encoding="utf-8")
 digest=hashlib.sha256(P.read_bytes()).hexdigest()
