@@ -147,8 +147,13 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             )
             self.assertEqual(result.returncode, 0, result.stderr)
             output = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
-        for group in ("Australia", "Austria", "Dominican Republic", "Iraq", "Qatar", "Singapore",
-                      "Religious", "Documentary & Wildlife", "Review"):
+        # Existing country groups are not grandfathered below the five-primary
+        # identity minimum; the six one-channel country groups consolidate into
+        # International. Non-country curated groups and Review remain intact.
+        for group in ("Australia", "Austria", "Dominican Republic", "Iraq", "Qatar", "Singapore"):
+            self.assertNotIn(f'group-title="{group}"', output)
+        self.assertEqual(output.count('group-title="International"'), 6)
+        for group in ("Religious", "Documentary & Wildlife", "Review"):
             self.assertIn(f'group-title="{group}"', output)
 
     def test_discovery_policy_scope_is_review_queues_only(self):
