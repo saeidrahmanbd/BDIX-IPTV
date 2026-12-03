@@ -9,6 +9,7 @@ concurrency:
 # [manual-logo-localization] Owner-requested retry after correcting post-conversion provenance lookup.
 # [manual-logo-localization] Trigger a genuine manual retry recognized by the shared Bangladesh-date guard.
 # [manual-logo-localization] Force one full run after the daily guard incorrectly skipped the logo repair.
+# [manual-logo-localization] Re-run on the current playlist/group-order revision after owner-approved metadata repairs.
 # Localize authentic repository-local logos after discovery; playlist stream URLs remain protected.
 # [post-repair-production-run] 2026-12-03: execute against the latest repaired playlists.
 
