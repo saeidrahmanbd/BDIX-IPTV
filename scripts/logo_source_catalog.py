@@ -928,7 +928,7 @@ DIRECT_LOGO_HINTS = {
         "license_url": "https://www.samsungtvplus.com/",
     },
     "Genie K-Movie": {
-        "url": "https://tvpnlogous.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US200001137_20260819T010646SQUARE.png",
+        "url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US200001137_20260819T010646SQUARE.png",
         "format": "PNG",
         "page": "https://i.mjh.nz/SamsungTVPlus/us.xml",
         "source": "Samsung TV Plus US artwork for the exact US200001137 channel identity",
