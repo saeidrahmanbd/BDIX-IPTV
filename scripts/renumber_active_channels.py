@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Preserve curated IPTV row order and existing primary numbers; fill only missing values.
+"""Alphabetize IPTV channels within approved groups and assign contiguous primary numbers.
 
 Backup, Review, New Channels and New Backups remain unnumbered. Legacy Not Playing
 rows are normalized to Review; stream URLs are never rewritten.
@@ -97,39 +97,31 @@ def normalize_playlist_text(text: str) -> tuple[str, int]:
     for record in records:
         if attrs(record[0]).get("group-title", "").strip() == "Not Playing":
             record[0] = re.sub(r'group-title="Not Playing"', 'group-title="Review"', record[0], count=1)
-    primary = []
-    review = []
+    grouped: dict[str, list[list[str]]] = {}
     for record in records:
         group = attrs(record[0]).get("group-title", "").strip()
+        if group not in CATEGORY_RANK:
+            raise ValueError(f"Unknown IPTV category; refusing to reorder: {group!r}")
         if group in REVIEW_GROUPS:
             record[0] = re.sub(r'\s+tvg-chno="[^"]*"', "", record[0], count=1)
-            review.append(record)
-        else:
-            if group not in CATEGORY_RANK:
-                raise ValueError(f"Unknown IPTV category; refusing to reorder: {group!r}")
-            primary.append(record)
+        grouped.setdefault(group, []).append(record)
 
-    # Preserve every existing primary channel number. Fill only missing/invalid
-    # primary numbers with the lowest unused positive integers; this repairs gaps
-    # without renumbering the owner's already-numbered channels.
-    used_numbers = set()
-    for record in primary:
-        raw = attrs(record[0]).get("tvg-chno", "").strip()
-        if raw.isdigit() and int(raw) > 0:
-            used_numbers.add(int(raw))
+    # Alphabetize within each approved category and assign contiguous primary
+    # channel numbers in final display order. Protected queues stay unnumbered.
+    ordered: list[list[str]] = []
     next_number = 1
-    for record in primary:
-        raw = attrs(record[0]).get("tvg-chno", "").strip()
-        if raw.isdigit() and int(raw) > 0:
-            continue
-        while next_number in used_numbers:
-            next_number += 1
-        record[0] = set_channel_number(record[0], next_number)
-        used_numbers.add(next_number)
-        next_number += 1
-    # Review/Backup/discovery queues are intentionally unnumbered.
-
-    ordered = records
+    for group in CATEGORY_ORDER:
+        rows = grouped.get(group, [])
+        rows.sort(key=lambda record: (
+            natural_key(display_name(record)),
+            attrs(record[0]).get("tvg-id", "").casefold(),
+            stream_url(record).casefold(),
+        ))
+        if group not in REVIEW_GROUPS:
+            for record in rows:
+                record[0] = set_channel_number(record[0], next_number)
+                next_number += 1
+        ordered.extend(rows)
     if sorted(url_inventory(ordered)) != sorted(original_urls):
         raise ValueError("Stream URL inventory changed during primary ordering/numbering.")
     result = newline.join(preamble + [line for record in ordered for line in record])
@@ -155,7 +147,7 @@ def main() -> int:
         return 0
     if after != before:
         path.write_text(after, encoding="utf-8", newline="")
-        print(f"Normalized {count} active channels in place; all playlist row positions and stream URLs were preserved.")
+        print(f"Alphabetized {count} active channels and assigned contiguous primary numbers; all stream URLs were preserved.")
     else:
         print(f"No changes needed: {count} active channels are already canonical.")
     return 0
