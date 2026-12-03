@@ -476,5 +476,26 @@ class InternationalDiscoveryWorkflowWiringTests(unittest.TestCase):
         self.assertLess(validation, protected_check)
 
 
+    def test_fixed_bangladesh_group_is_not_consolidated_by_foreign_threshold(self):
+        row = entry(
+            "Amar Bangla", "Bangladesh", "http://bd.example/amar-bangla.m3u8",
+            'tvg-country="BD" '
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            Path(tmp, "International-Playlist.m3u").write_text(
+                "#EXTM3U\\n#PLAYLIST-STUDIO-NAME: Test\\n" + row, encoding="utf-8"
+            )
+            Path(tmp, "reports").mkdir()
+            result = subprocess.run(
+                [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
+                cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)),
+                capture_output=True, text=True,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            output = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
+        self.assertIn('group-title="Bangladesh"', output)
+        self.assertNotIn('group-title="International"', output)
+
+
 if __name__ == "__main__":
     unittest.main()
