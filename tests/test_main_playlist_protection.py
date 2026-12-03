@@ -91,6 +91,14 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             ("Star Sports Select 1", "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8", "Sports"),
             # Preserve the previously approved exact Star Sports Select 1 endpoint too.
             ("Star Sports Select 1", "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8", "Sports"),
+            ("Comedy Central", "https://tvsen3.aynaott.com/5fUWDMxZ/index.m3u8", "International"),
+            ("Cricbuzz", "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/2494.ts", "Sports"),
+            ("Peace TV Bangla", "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8", "Religious"),
+            ("RDS Social TV", "https://tvsen6.aynaott.com/RDSSocialTV/index.m3u8", "International"),
+            ("Sony Sports Ten 1", "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8", "Sports"),
+            ("Sony Sports Ten 2", "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8", "Sports"),
+            ("Sony Sports Ten 5", "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8", "Sports"),
+            ("Ten Cricket", "https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8", "Sports"),
         ]
         for name, url, target in cases:
             info = f'#EXTINF:-1 tvg-name="{name}" group-title="Backup",{name}'

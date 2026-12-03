@@ -59,8 +59,8 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
             )
             self.assertEqual(result.returncode, 0, result.stderr)
             output = (root / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
-        self.assertIn('tvg-logo="logos/desh-tv.png"', output)
-        self.assertNotIn('tvg-logo="https://raw.githubusercontent.com/', output)
+        self.assertIn('tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/desh-tv.png"', output)
+        self.assertNotIn('tvg-logo="logos/desh-tv.png"', output)
         self.assertNotIn('tvg-logo="logos/a-sports-5485adff.png"', output)
 
     def test_main_playlist_has_no_empty_logo_attributes(self):
@@ -246,6 +246,34 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         backup = next(row for row in rows if row["attrs"].get("group-title") == "Backup")
         self.assertEqual(backup["attrs"].get("tvg-id"), "thikana.us")
         self.assertEqual(backup["attrs"].get("channel-id"), "thikana.us")
+
+
+    def test_normalizer_keeps_repository_logos_as_absolute_raw_urls(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "logos").mkdir()
+            (root / "reports").mkdir()
+            (root / "logos" / "sample-channel.png").write_bytes(b"test image")
+            playlist = (
+                "#EXTM3U\n"
+                '#EXTINF:-1 tvg-id="sample.in" tvg-name="Sample" '
+                'tvg-logo="logos/sample-channel.png" tvg-country="IN" '
+                'tvg-language="hin" group-title="Indian Entertainment",Sample\n'
+                "https://example.test/sample.m3u8\n"
+            )
+            (root / "IPTV-Playlist.m3u").write_text(playlist, encoding="utf-8")
+            env = dict(os.environ, PYTHONPATH=str(ROOT / "scripts"))
+            result = subprocess.run(
+                [sys.executable, str(ROOT / "scripts" / "normalize_metadata.py")],
+                cwd=root, env=env, capture_output=True, text=True,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            output = (root / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
+        self.assertIn(
+            'tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sample-channel.png"',
+            output,
+        )
+        self.assertNotIn('tvg-logo="logos/', output)
 
 
 if __name__ == "__main__":
