@@ -35,7 +35,7 @@ FEATURED_CHANNELS = {
         "Somoy TV"
     ],
     "Indian Bangla": [
-        "Colors Bangla",
+        "Aakaash Aath",
         "DD Bangla",
         "Jalsha Movies",
         "Star Jalsha",
