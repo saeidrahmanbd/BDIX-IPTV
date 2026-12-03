@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-03T04:51:29+00:00**
+Generated: **2026-12-03T04:59:22+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **d4d9c791e50926d78c155c415665eda428593c08315d2983a88d7cac3264f3dc**
-- International-Playlist.m3u SHA-256: **226f682b4d2e7fbe9a5f3bda2a618ae93132cf1d239ca45d3027df9405294b99**
+- International-Playlist.m3u SHA-256: **c7ae5890efe768301d63d3d6d19f8ee41fcb684265ae5ee398278e3244fd4430**
 
 ## Summary
 
@@ -2342,6 +2342,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Viasat Kino | verified-viasat-kino-576p-2637d9d888.png | Ukraine |
 | International-Playlist.m3u | Viasat Kino Action | verified-viasat-kino-action-576p-4e357b151a.png | Ukraine |
 | International-Playlist.m3u | Viasat Serial | verified-viasat-serial-f54ca1d451.png | Ukraine |
+| International-Playlist.m3u | Peace TV Bangla | peace-tv-bangla.png | United Arab Emirates |
 | International-Playlist.m3u | Spacetoon Arabic | verified-spacetoon-arabic-576p-b1f9a1996f.png | United Arab Emirates |
 | International-Playlist.m3u | Ahlulbayt TV | ahlulbayttv.png | United Kingdom |
 | International-Playlist.m3u | Alb UK TV | alb-uk-tv-d01f11c9284a724ed69f.png | United Kingdom |
@@ -2419,6 +2420,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Pure Flix TV [ ] | pure-flix-tv-9faa41b4c022e0898b19.png | United States |
 | International-Playlist.m3u | Runtime | verified-runtime-720p-39cd2ffb76.png | United States |
 | International-Playlist.m3u | Scares by Shudder | verified-scares-by-shudder-1080p-87e2403895.png | United States |
+| International-Playlist.m3u | Sony Movies (United States) | verified-sony-movies-united-states-720p-328b3d63ae.png | United States |
 | International-Playlist.m3u | Spirit TV [ ] | spirit-tv-d31d5ceac43a41e19e74.png | United States |
 | International-Playlist.m3u | Star Action | verified-star-action-720p-092c301e31.png | United States |
 | International-Playlist.m3u | Star Channel Latin America | star-channel-latin-america-8eaa8f6d2cf40342914f.png | United States |
@@ -2458,7 +2460,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | AMusic Channel | amusic-channel-480p-59acbdb4c0.png | Review |
 | International-Playlist.m3u | Apna Channel | apna-channel.png | Review |
 | International-Playlist.m3u | Asian Sony Max 2 | sony-max-2.png | Review |
-| International-Playlist.m3u | Asian TV | asian-tv.png | Review |
 | International-Playlist.m3u | Asian TV | asian-tv.png | Review |
 | International-Playlist.m3u | Ayna TV | ayna-tv.png | Review |
 | International-Playlist.m3u | B+ TV | b-plus-tv-68b069d563dceee7ee57.png | Review |
@@ -2707,8 +2708,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Paramount+ Picks | paramount-plus-picks-1f9a19406d1a42d7d192.png | Review |
 | International-Playlist.m3u | Parvasi TV | parvasi-tv-a9eb84467672ed676df8.png | Review |
 | International-Playlist.m3u | Peace TV Bangla | peace-tv-bangla.png | Review |
-| International-Playlist.m3u | Peace TV Bangla | peace-tv-bangla.png | Review |
-| International-Playlist.m3u | Peace TV Bangla | peace-tv-bangla.png | Review |
 | International-Playlist.m3u | Peace TV English | peace-tv-english.png | Review |
 | International-Playlist.m3u | Pixel TV | pixel-tv.png | Review |
 | International-Playlist.m3u | Plim Plim | verified-plim-plim-1080p-f20a40cc08.png | Review |
@@ -2800,7 +2799,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Sony Aath | sony-aath-kids-ba874646e482b0c99781.png | Review |
 | International-Playlist.m3u | Sony Entertainment Television | verified-sony-entertainment-television-fe9e40a5a2.png | Review |
 | International-Playlist.m3u | Sony Entertainment Television | verified-sony-entertainment-television-fe9e40a5a2.png | Review |
-| International-Playlist.m3u | Sony Movies (United States) | verified-sony-movies-united-states-720p-328b3d63ae.png | Review |
 | International-Playlist.m3u | Sony Sports Ten 3 | sony-sports-ten-3-hindi.png | Review |
 | International-Playlist.m3u | Sooriyan TV | sooriyan-tv.png | Review |
 | International-Playlist.m3u | Sport TV | sport-tv-c190ab4c27.png | Review |
@@ -2869,6 +2867,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Ananda TV | ananda-tv.png | Backup |
 | International-Playlist.m3u | Ananda TV | ananda-tv.png | Backup |
 | International-Playlist.m3u | Anjan TV | anjan-tv.png | Backup |
+| International-Playlist.m3u | Asian TV | asian-tv.png | Backup |
 | International-Playlist.m3u | Azan TV | azan-tv-15e8ac79.png | Backup |
 | International-Playlist.m3u | Baby Shark TV | baby-shark-tv.png | Backup |
 | International-Playlist.m3u | Bangla TV | bangla-tv-9e5f3366c8.png | Backup |
@@ -2984,6 +2983,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Ócko | ocko-ed36d5b5e2.png | Backup |
 | International-Playlist.m3u | Pardesi TV | pardesi-tv.png | Backup |
 | International-Playlist.m3u | Pasand TV | pasand-tv.png | Backup |
+| International-Playlist.m3u | Peace TV Bangla | peace-tv-bangla.png | Backup |
 | International-Playlist.m3u | Pear TV | pear-tv.png | Backup |
 | International-Playlist.m3u | Pitaara | pitaara-tv.png | Backup |
 | International-Playlist.m3u | Pitaara | pitaara-tv.png | Backup |
