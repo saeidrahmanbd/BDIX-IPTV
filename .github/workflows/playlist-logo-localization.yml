@@ -10,6 +10,7 @@ concurrency:
 # [manual-logo-localization] Trigger a genuine manual retry recognized by the shared Bangladesh-date guard.
 # [manual-logo-localization] Force one full run after the daily guard incorrectly skipped the logo repair.
 # Localize authentic repository-local logos after discovery; playlist stream URLs remain protected.
+# [post-repair-production-run] 2026-12-03: execute against the latest repaired playlists.
 
 on:
   push:
