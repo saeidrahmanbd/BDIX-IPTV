@@ -266,6 +266,7 @@ jobs:
             "scripts/audit_playlist.py" \
             "scripts/protect_main_playlist.py" \
             "scripts/renumber_active_channels.py" \
+            "scripts/convert_referenced_logos_to_png.py" \
             "xtream-main/worker.js" \
             "tests/test_main_playlist_group_order.py" \
             "tests/test_iptv_group_order.py" \
