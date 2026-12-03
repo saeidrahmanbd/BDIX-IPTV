@@ -146,6 +146,13 @@ EXTRA_DIRECT_HINTS = {
         "license": "Exact FIGHT | MVMT Culture logo paired with the same channel identity in a public Free Live Sports playlist; validate image bytes before localization",
         "license_url": "",
     },
+    "MVMT Culture": {
+        "url": "https://media.unreel.me/prod/freelivesports/logo/98403785-3bba-4f7d-bee8-0eada4d790c8",
+        "format": "",
+        "page": "https://gist.github.com/sh400sp-ctrl/6bbd74b685e6bd0b79d329767e237949",
+        "license": "Exact MVMT Culture channel artwork paired with the matching stream identity in a public Free Live Sports playlist; validate image bytes before localization",
+        "license_url": "",
+    },
     "WWE Superstar Central": {
         "url": "https://static.trademarkia.com/images/99048431",
         "format": "",
