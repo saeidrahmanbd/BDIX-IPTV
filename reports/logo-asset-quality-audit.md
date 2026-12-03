@@ -1,31 +1,31 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-03T07:36:22+00:00**
+Generated: **2026-12-03T07:52:07+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **abd6e8002c6e5335a6df5302526fbfc5c05a77a3d72f9104c14ab99c6bc02cab**
-- International-Playlist.m3u SHA-256: **2b0587a86f9ef1dae19b7f492a329bdf8ee2365ce41b654e39bf8bda8e50d8ab**
+- IPTV-Playlist.m3u SHA-256: **5547da9dd9d43c00a0c4e6b5f4861814f570627dabda293d39a94ef4cf46851d**
+- International-Playlist.m3u SHA-256: **9fd656c0021742f5ef86271119d7e3bb6ddf3d1a65c37450258812c3a2eac12c**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **1**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
-- Raster assets over 153600 bytes: **3**
+- Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **160**
 - Exact-byte duplicate asset clusters: **782**
 - Playlist references whose asset stem differs from the normalized channel name: **2047**
-- Unreferenced image assets immediately inside logos/: **995** (not deleted; other tooling or playlists may use them)
+- Unreferenced image assets immediately inside logos/: **993** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| genie-k-movie-1e7a8d92b0f8ad90b0fd.png | PNG | PNG | 476×476 | 300×300 | downscaled, re-encoded/compressed |
 
 ## Remaining extension mismatches
 
@@ -44,7 +44,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | Asset | Dimensions | Bytes | Active reference |
 |---|---|---|---|
 | famatv-9f148af63b823030a3ad.png | 512×202 | 423696 | no |
-| genie-k-movie-1e7a8d92b0f8ad90b0fd.png | 476×476 | 287429 | no |
 | famatv-1080p-not-24-7.png | 221×87 | 401832 | no |
 
 ## Technical read/repair errors

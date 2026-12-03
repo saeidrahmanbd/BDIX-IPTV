@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5553,
-  "all_explicitly_referenced_logo_files": 2862,
-  "runtime_referenced_logo_files": 2860,
-  "playlist_referenced_logo_files": 2802,
-  "apparently_unreferenced_by_any_text_file": 2691,
-  "apparently_unreferenced_by_runtime_sources": 2693,
+  "all_explicitly_referenced_logo_files": 2864,
+  "runtime_referenced_logo_files": 2862,
+  "playlist_referenced_logo_files": 2804,
+  "apparently_unreferenced_by_any_text_file": 2689,
+  "apparently_unreferenced_by_runtime_sources": 2691,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -13871,6 +13871,7 @@
     ],
     "logos/dancetv-edm-mainstage-7d4357f94b7f5a0aa039.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/dancetv-house-floor-1080p.png": [
@@ -13879,6 +13880,7 @@
     ],
     "logos/dancetv-minimal-tech-7d4357f94b7f5a0aa039.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/dancetv-techno-warehouse-1080p.png": [
@@ -14775,7 +14777,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/en-fx2-c065daf48fefbf42bf7c.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/enter-film-1080p-3d86ec1568.png": [
       "International-Playlist.m3u",
@@ -15792,6 +15795,13 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/genie-k-drama-1a590e75b051b4aee202.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/genie-k-movie-1e7a8d92b0f8ad90b0fd.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u"
+    ],
     "logos/get-factual.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -16405,6 +16415,7 @@
     ],
     "logos/id-investigation-discovery-810c402cdf75a057dfe1.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/identite-tele-caraibes-0ece3120cf.png": [
@@ -18781,6 +18792,7 @@
     ],
     "logos/nick-jr-east-88856e732a3824ab6322.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/nick-jr-hungary-ebae9a06bb82364c7cb5.png": [
@@ -19371,6 +19383,7 @@
     ],
     "logos/persiana-latino-7d4357f94b7f5a0aa039.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/persiana-nostalgia-66d519d28e.png": [
@@ -20120,7 +20133,8 @@
     ],
     "logos/ric-today-a58d61ccaabcd22dd8d1.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/right-now-tv-cf8660a9fb.png": [
       "IPTV-Playlist.m3u",
@@ -21025,7 +21039,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sportoutdoor-tv-4702f178a0894458ed7e.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/sports-first-tv.png": [
       "IPTV-Playlist.m3u",
@@ -21733,6 +21748,7 @@
     ],
     "logos/tennis-tv-classics-eacfd4cc751260f24e12.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tensions-tv-01b59f0a6efe8b0d2522.png": [
@@ -21783,7 +21799,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/that-s-80s-4af0c9b2e64d5ffc483a.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/the-graham-norton-show-d8e28cde5a5fc8f7f370.png": [
       "International-Playlist.m3u",
@@ -22041,10 +22058,12 @@
     ],
     "logos/trace-gospel-nigeria-and-east-africa-16d9639934e9b17cf7a2.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/trace-gospel-southern-africa-16d9639934e9b17cf7a2.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/trace-ivoire-fffbf7a0d2.png": [
@@ -22150,7 +22169,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/travel-channel-east-a06fe1d766760813b344.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/travel-channel.png": [
       "International-Playlist.m3u",
@@ -27293,6 +27313,7 @@
     ],
     "logos/dancetv-edm-mainstage-7d4357f94b7f5a0aa039.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/dancetv-house-floor-1080p.png": [
@@ -27301,6 +27322,7 @@
     ],
     "logos/dancetv-minimal-tech-7d4357f94b7f5a0aa039.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/dancetv-techno-warehouse-1080p.png": [
@@ -28203,7 +28225,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/en-fx2-c065daf48fefbf42bf7c.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/enter-film-1080p-3d86ec1568.png": [
       "International-Playlist.m3u",
@@ -29224,6 +29247,13 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/genie-k-drama-1a590e75b051b4aee202.png": [
+      "International-Playlist.m3u"
+    ],
+    "logos/genie-k-movie-1e7a8d92b0f8ad90b0fd.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u"
+    ],
     "logos/get-factual.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -29841,6 +29871,7 @@
     ],
     "logos/id-investigation-discovery-810c402cdf75a057dfe1.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/identite-tele-caraibes-0ece3120cf.png": [
@@ -32228,6 +32259,7 @@
     ],
     "logos/nick-jr-east-88856e732a3824ab6322.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/nick-jr-hungary-ebae9a06bb82364c7cb5.png": [
@@ -32819,6 +32851,7 @@
     ],
     "logos/persiana-latino-7d4357f94b7f5a0aa039.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/persiana-nostalgia-66d519d28e.png": [
@@ -33575,7 +33608,8 @@
     ],
     "logos/ric-today-a58d61ccaabcd22dd8d1.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/right-now-tv-cf8660a9fb.png": [
       "IPTV-Playlist.m3u",
@@ -34486,7 +34520,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sportoutdoor-tv-4702f178a0894458ed7e.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/sports-first-tv.png": [
       "IPTV-Playlist.m3u",
@@ -35199,6 +35234,7 @@
     ],
     "logos/tennis-tv-classics-eacfd4cc751260f24e12.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tensions-tv-01b59f0a6efe8b0d2522.png": [
@@ -35249,7 +35285,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/that-s-80s-4af0c9b2e64d5ffc483a.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/the-graham-norton-show-d8e28cde5a5fc8f7f370.png": [
       "International-Playlist.m3u",
@@ -35507,10 +35544,12 @@
     ],
     "logos/trace-gospel-nigeria-and-east-africa-16d9639934e9b17cf7a2.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/trace-gospel-southern-africa-16d9639934e9b17cf7a2.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/trace-ivoire-fffbf7a0d2.png": [
@@ -35617,7 +35656,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/travel-channel-east-a06fe1d766760813b344.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/travel-channel.png": [
       "International-Playlist.m3u",
@@ -38044,8 +38084,6 @@
     "logos/fm-plus-tv-720p.png",
     "logos/france-24.png",
     "logos/gangaur.png",
-    "logos/genie-k-drama-1a590e75b051b4aee202.png",
-    "logos/genie-k-movie-1e7a8d92b0f8ad90b0fd.png",
     "logos/geo-kahani.png",
     "logos/geo-news.png",
     "logos/global-tv.png",
