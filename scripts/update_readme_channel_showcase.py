@@ -45,7 +45,7 @@ FEATURED_CHANNELS = {
         "B4U Movies",
         "Colors Cineplex",
         "Goldmines",
-        "Sony Max HD",
+        "Sony Max",
         "Zee Cinema"
     ],
     "Indian Music": [
@@ -79,16 +79,16 @@ FEATURED_CHANNELS = {
     "Documentaries": [
         "Animal Planet",
         "BBC Earth",
-        "Discovery Bangla",
+        "WildEarth",
         "Love Nature",
         "Nat Geo TV"
     ],
     "Kids": [
-        "Cartoon Network",
+        "Duronto TV",
         "Disney Channel",
         "Disney Jr",
-        "Nick Bangla",
-        "Pogo"
+        "Green Gold TV",
+        "WOW Kidz Hindi"
     ],
     "Religious": [
         "Al Quran Al Kareem TV",
