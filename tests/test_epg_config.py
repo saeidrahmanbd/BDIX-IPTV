@@ -1190,9 +1190,14 @@ class EpgMappingAugmentationTests(unittest.TestCase):
         self.assertEqual(rows["Trace UK"]["epg_id"], "GBBD19000026B")
         self.assertEqual(rows["Trace UK"]["source"], source)
         self.assertEqual(rows["Trace UK"]["status"], "MAPPED")
-        # Popflix and Wipeout Xtra are deliberately quarantined in Review;
-        # inactive review candidates must never receive active EPG mappings.
-        self.assertNotIn("Popflix", rows)
+        # Popflix is an active United Kingdom primary in the published playlist.
+        # Its exact Samsung TV Plus UK identity is verified; do not confuse it
+        # with Wipeout Xtra, which remains quarantined and must not be mapped.
+        self.assertEqual(rows["Popflix"]["group"], "United Kingdom")
+        self.assertEqual(rows["Popflix"]["tvg_id"], "GBAJ400045P5")
+        self.assertEqual(rows["Popflix"]["epg_id"], "GBAJ400045P5")
+        self.assertEqual(rows["Popflix"]["source"], source)
+        self.assertEqual(rows["Popflix"]["status"], "MAPPED")
         self.assertNotIn("Wipeout Xtra Powered by Banijay", rows)
 
 
