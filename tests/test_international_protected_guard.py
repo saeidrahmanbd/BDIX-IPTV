@@ -465,6 +465,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertNotIn('group-title="Backup"', output)
 
 
+    # BD and IN are exempt from the five-primary-identity foreign-country threshold.
     def test_fixed_bangladesh_group_is_not_consolidated_by_foreign_threshold(self):
         row = entry(
             "Amar Bangla", "Bangladesh", "http://bd.example/amar-bangla.m3u8",
