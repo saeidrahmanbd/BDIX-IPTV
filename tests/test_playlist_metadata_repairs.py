@@ -255,11 +255,11 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
             (root / "reports").mkdir()
             (root / "logos" / "sample-channel.png").write_bytes(b"test image")
             playlist = (
-                "#EXTM3U\\n"
+                "#EXTM3U\n"
                 '#EXTINF:-1 tvg-id="sample.in" tvg-name="Sample" '
                 'tvg-logo="logos/sample-channel.png" tvg-country="IN" '
-                'tvg-language="hin" group-title="Indian Entertainment",Sample\\n'
-                "https://example.test/sample.m3u8\\n"
+                'tvg-language="hin" group-title="Indian Entertainment",Sample\n'
+                "https://example.test/sample.m3u8\n"
             )
             (root / "IPTV-Playlist.m3u").write_text(playlist, encoding="utf-8")
             env = dict(os.environ, PYTHONPATH=str(ROOT / "scripts"))
