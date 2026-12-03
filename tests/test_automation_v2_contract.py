@@ -96,11 +96,23 @@ class AutomationV2PolicyTests(unittest.TestCase):
     def test_baseline_playlists_parse_without_losing_rows(self):
         from playlist_contract import parse_rows
         for filename in ("IPTV-Playlist.m3u", "International-Playlist.m3u"):
-            text = (ROOT / filename).read_text(encoding="utf-8-sig")
-            expected = sum(line.startswith("#EXTINF:") for line in text.splitlines())
-            parsed = parse_rows(text)
-            self.assertEqual(len(parsed), expected, filename)
-            self.assertTrue(all(row.url.startswith(("http://", "https://")) for row in parsed), filename)
+            with self.subTest(playlist=filename):
+                text = (ROOT / filename).read_text(encoding="utf-8-sig")
+                expected = sum(line.startswith("#EXTINF:") for line in text.splitlines())
+                parsed = parse_rows(text)
+                self.assertEqual(len(parsed), expected, filename)
+                self.assertTrue(all(row.url.startswith(("http://", "https://")) for row in parsed), filename)
+
+    def test_parser_reports_the_orphaned_extinf_line(self):
+        from playlist_contract import parse_rows
+        malformed = (
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-name="Broken",Broken\n'
+            '#EXTINF:-1 tvg-name="Next",Next\n'
+            "https://example.test/next.m3u8\n"
+        )
+        with self.assertRaisesRegex(ValueError, r"line 2 has no stream URL before line 3"):
+            parse_rows(malformed)
 
     def test_discovery_queues_are_not_xtream_publishable(self):
         with self.assertRaisesRegex(ValueError, "excluded from Xtream"):

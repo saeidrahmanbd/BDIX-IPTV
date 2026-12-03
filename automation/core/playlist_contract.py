@@ -16,18 +16,23 @@ class PlaylistRow:
 def parse_rows(text: str) -> list[PlaylistRow]:
     rows = []
     current = None
-    for raw in text.replace("\r", "").splitlines():
+    current_line = None
+    for line_no, raw in enumerate(text.replace("\r", "").splitlines(), 1):
         line = raw.strip()
         if line.startswith("#EXTINF:"):
             if current is not None:
-                raise ValueError("EXTINF record has no stream URL")
+                raise ValueError(
+                    f"EXTINF record on line {current_line} has no stream URL before line {line_no}"
+                )
             current = line
+            current_line = line_no
         elif current is not None and line.startswith(("http://", "https://")):
             attrs = dict(ATTR_RE.findall(current))
             rows.append(PlaylistRow(line, attrs.get("group-title", ""), attrs.get("tvg-chno", ""), current))
             current = None
+            current_line = None
     if current is not None:
-        raise ValueError("Final EXTINF record has no stream URL")
+        raise ValueError(f"Final EXTINF record on line {current_line} has no stream URL")
     return rows
 
 def assert_iptv_existing_rows_preserved(before: str, after: str) -> None:
