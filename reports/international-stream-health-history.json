@@ -15977,9 +15977,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-03",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "consecutive_inconclusive": 0
+      "consecutive_inconclusive": 0,
+      "last_ok_date": "2026-12-03"
     },
     "9a4fa136eaef2dffa36fa9bd5c9a3d3a02cb1ad1e75fce70477705cd1ff7d66a": {
       "name": "Cine Premium (1080p)",
