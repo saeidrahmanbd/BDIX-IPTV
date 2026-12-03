@@ -36,6 +36,22 @@ class LogoRepairSourceTests(unittest.TestCase):
             "https://example.org/assets/channel-logo.png",
         )
 
+    def test_new_missing_logo_sources_are_exact_and_attributed(self):
+        direct = logo_source_catalog.DIRECT_LOGO_HINTS
+        names = [
+            "Bangla Jago TV", "SportOutdoor tv", "That's 80s", "EN | FX2",
+            "Tennis TV Classics", "Nick Jr East", "ID Investigation Discovery",
+            "Trace Gospel Nigeria and East Africa", "Trace Gospel Southern Africa",
+            "Travel Channel East", "DanceTV EDM Mainstage", "DanceTV Minimal Tech",
+            "Persiana Latino", "First Music Channel Russia",
+        ]
+        for name in names:
+            with self.subTest(name=name):
+                self.assertTrue(direct[name]["url"])
+                self.assertTrue(direct[name]["page"])
+                self.assertTrue(direct[name]["source"])
+                self.assertTrue(direct[name]["license"])
+
     def test_image_magic_signature_overrides_mismatched_mime_when_format_is_not_pinned(self):
         png = b"\x89PNG\r\n\x1a\n" + (b"\x00" * 256)
         jpeg = b"\xff\xd8\xff" + (b"\x00" * 256)
