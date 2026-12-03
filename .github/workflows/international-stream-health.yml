@@ -167,7 +167,7 @@ jobs:
           playlist = Path("International-Playlist.m3u").read_bytes()
           report = Path("reports/international-stream-health.md")
           text = report.read_text(encoding="utf-8") if report.is_file() else ""
-          match = re.search(r"International-Playlist\\.m3u SHA-256:\\s*\\*\\*([0-9a-f]{64})\\*\\*", text)
+          match = re.search(r"International-Playlist\.m3u SHA-256:\s*\*\*([0-9a-f]{64})\*\*", text)
           current = hashlib.sha256(playlist).hexdigest()
           raise SystemExit(0 if match and match.group(1) == current else 1)
           PY
