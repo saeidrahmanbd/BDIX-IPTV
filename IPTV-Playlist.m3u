@@ -1174,7 +1174,7 @@ https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
 http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 #EXTINF:-1 tvg-id="RightNowTV.us@SD" tvg-name="RightNow TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/right-now-tv-cf8660a9fb.png" tvg-chno="583" channel-id="RightNowTV.us@SD" tvg-country="US" tvg-language="eng" group-title="Sports",RightNow TV
 https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="RSSports2.sports" tvg-name="RS Sports 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rs-sports-2.jpg" tvg-chno="584" channel-id="RSSports2.sports" tvg-country="BR" tvg-language="por" group-title="Sports",RS Sports 2
+#EXTINF:-1 tvg-id="RSSports2.sports" tvg-name="RS Sports 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rs-sports-2.png" tvg-chno="584" channel-id="RSSports2.sports" tvg-country="BR" tvg-language="por" group-title="Sports",RS Sports 2
 https://video07.logicahost.com.br/rssports02/rssports02/playlist.m3u8
 #EXTINF:-1 tvg-id="RugbyPass TV" tvg-name="RugbyPass TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rugby-pass-tv-int.png" tvg-chno="585" channel-id="RugbyPass TV" tvg-country="GB" tvg-language="eng" group-title="Sports",RugbyPass TV
 https://97bf7b92.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9SdWdieVBhc3NUVl9ITFM/playlist.m3u8?ads.wurl_channel=1872&ads.wurl_name=RugbyPassTV&ads.coppa=0&ads.psid=%7BPSID%7D&ads.targetopt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D
@@ -1364,7 +1364,7 @@ http://45.228.234.30:16000/play/a027/index.m3u8
 http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 #EXTINF:-1 tvg-id="Cinevault80s.us" tvg-name="Cinevault 80s" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinevault-80s-720p.png" tvg-chno="678" channel-id="Cinevault80s.us" tvg-country="US" tvg-language="eng" group-title="International",Cinevault 80s
 https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="CinevaultMurder.us" tvg-name="Cinevault Murder and Mayhem" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinevault-murder-and-mayhem.jpg" tvg-chno="679" channel-id="CinevaultMurder.us" tvg-country="US" tvg-language="und" group-title="International",Cinevault Murder and Mayhem
+#EXTINF:-1 tvg-id="CinevaultMurder.us" tvg-name="Cinevault Murder and Mayhem" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinevault-murder-and-mayhem.png" tvg-chno="679" channel-id="CinevaultMurder.us" tvg-country="US" tvg-language="und" group-title="International",Cinevault Murder and Mayhem
 https://gsn-cinevault-70s-2-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CinevaultWesterns.us" tvg-name="Cinevault Westerns" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinevault-westerns.png" tvg-chno="680" channel-id="CinevaultWesterns.us" tvg-country="US" tvg-language="eng" group-title="International",Cinevault Westerns
 https://gsn-cinevault-westerns-2-us.roku.wurl.tv/playlist.m3u8
@@ -1980,7 +1980,7 @@ https://vodzong.mjunoon.tv:8087/streamtest/SaudiQuran-142/playlist.m3u8
 https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpublish/shqurantv_source/chunks.m3u8
 #EXTINF:-1 tvg-id="SafeerTV.uk" tvg-name="Safeer TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/safeer-tv-815e5f4a5adbf5a281a5.png" tvg-chno="986" channel-id="SafeerTV.uk" tvg-country="GB" tvg-language="ara;eng" group-title="Religious",Safeer TV
 https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-id="SalamBangla.in" tvg-name="Salam Bangla" channel-id="SalamBangla.in" tvg-country="IN" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/salam-bangla.jpg" tvg-chno="987" group-title="Religious",Salam Bangla
+#EXTINF:-1 tvg-id="SalamBangla.in" tvg-name="Salam Bangla" channel-id="SalamBangla.in" tvg-country="IN" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/salam-bangla.png" tvg-chno="987" group-title="Religious",Salam Bangla
 http://115.187.41.216:8080/hls/salambangla/index.m3u8
 #EXTINF:-1 tvg-id="saudi_quran" tvg-name="Saudi Quran" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/saudi-quran-168a35b98fb7c665bce6.png" tvg-chno="988" channel-id="saudi_quran" tvg-country="SA" tvg-language="ara" group-title="Religious",Saudi Quran
 https://drk6xq0vhn.gpcdn.net/hls/saudi_quran.m3u8

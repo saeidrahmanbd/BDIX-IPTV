@@ -1,25 +1,25 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-03T06:51:44+00:00**
+Generated: **2026-12-03T07:06:45+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **c84b6581f1d8f30f464ffa326f1fbcc74b4619f9c086b077c74890ecfc0d357b**
-- International-Playlist.m3u SHA-256: **2e3b6ef73ca23680e69c4d658ea828824fac0b032aace524f19957b735f680f4**
+- IPTV-Playlist.m3u SHA-256: **8c3f3116ad06cd8e74b39b93309e76b7c315d2b2a1e02b5e5c7c3c51a76886bb**
+- International-Playlist.m3u SHA-256: **ed54afb63d29c72399dbd2ab561db69415fdc1bcf413b9abc02c1378fe84e6c0**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
-- Raster/SVG assets with short side under 64 px: **159**
+- Raster/SVG assets with short side under 64 px: **160**
 - Exact-byte duplicate asset clusters: **780**
 - Playlist references whose asset stem differs from the normalized channel name: **2044**
 - Unreferenced image assets immediately inside logos/: **993** (not deleted; other tooling or playlists may use them)
-- Technical read/repair errors: **1**
+- Technical read/repair errors: **0**
 
 ## Safe repairs applied
 
@@ -50,7 +50,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Detected format | Error |
 |---|---|---|
-| logos/rs-sports-2.jpg |  | broken data stream when reading image file |
+| — | — | — |
 
 ## Small assets requiring visual review
 
@@ -162,9 +162,10 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | rally-tv.png | 194×61 | yes |
 | retro-music-tv-1080p-610715c3c9.png | 256×60 | yes |
 | retro-music-tv.png | 256×60 | yes |
+| rs-sports-2.png | 260×39 | yes |
 | ryan-and-friends-a5fae48e0c.png | 512×63 | yes |
 | sa-tv.png | 187×53 | yes |
-| salam-bangla.jpg | 100×59 | yes |
+| salam-bangla.png | 100×59 | yes |
 | songtv-russia-53ffc24d1b.png | 141×30 | yes |
 | sport-3-be6e1e361e.png | 325×60 | no |
 | sport-4-19a83fa7a4.png | 329×60 | no |

@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5535,
-  "all_explicitly_referenced_logo_files": 2846,
-  "runtime_referenced_logo_files": 2844,
-  "playlist_referenced_logo_files": 2786,
+  "logo_image_files": 5538,
+  "all_explicitly_referenced_logo_files": 2849,
+  "runtime_referenced_logo_files": 2847,
+  "playlist_referenced_logo_files": 2789,
   "apparently_unreferenced_by_any_text_file": 2689,
   "apparently_unreferenced_by_runtime_sources": 2691,
   "missing_explicit_logo_targets": [
@@ -218,6 +218,7 @@
     "logos/cine-plus-frisson-8ed92ebd854efc32930a.jpg",
     "logos/cine34-6969b2509c.png",
     "logos/cinemax-hits-d7aa5bbda6.svg",
+    "logos/cinevault-murder-and-mayhem.jpg",
     "logos/city-channel-ccf4f79ac480e997303f.jpg",
     "logos/city-eden-birma-play-c04db7f6ee.png",
     "logos/city-eden-kinoaction-bb30b4455e.png",
@@ -802,10 +803,12 @@
     "logos/rotana-khalijia-88647d9b79.png",
     "logos/rotana-music-4a8082a2db.png",
     "logos/rouge-tv-5bb327e21c.png",
+    "logos/rs-sports-2.jpg",
     "logos/rtl-102-5-6840fce10f.png",
     "logos/ru-tv-1e1acce47e.svg",
     "logos/russia-movie.png",
     "logos/russian-night-ff8fe66902.png",
+    "logos/salam-bangla.jpg",
     "logos/salsa-gorda-television-ce7324b2d1.jpg",
     "logos/salto-brasa-music-6617146108.png",
     "logos/sample-channel.png",
@@ -1629,6 +1632,9 @@
     ],
     "logos/cinemax-hits-d7aa5bbda6.svg": [
       "reports/logo-source-registry.json"
+    ],
+    "logos/cinevault-murder-and-mayhem.jpg": [
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/city-channel-ccf4f79ac480e997303f.jpg": [
       "reports/logo-source-registry.json"
@@ -3433,6 +3439,9 @@
     "logos/rouge-tv-5bb327e21c.png": [
       "reports/logo-source-registry.json"
     ],
+    "logos/rs-sports-2.jpg": [
+      "reports/logo-authenticity-manifest.json"
+    ],
     "logos/rtl-102-5-6840fce10f.png": [
       "reports/logo-source-registry.json"
     ],
@@ -3444,6 +3453,9 @@
     ],
     "logos/russian-night-ff8fe66902.png": [
       "reports/logo-source-registry.json"
+    ],
+    "logos/salam-bangla.jpg": [
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/salsa-gorda-television-ce7324b2d1.jpg": [
       "reports/logo-source-registry.json"
@@ -4140,6 +4152,7 @@
     "logos/cine-plus-frisson-8ed92ebd854efc32930a.jpg",
     "logos/cine34-6969b2509c.png",
     "logos/cinemax-hits-d7aa5bbda6.svg",
+    "logos/cinevault-murder-and-mayhem.jpg",
     "logos/city-channel-ccf4f79ac480e997303f.jpg",
     "logos/city-eden-birma-play-c04db7f6ee.png",
     "logos/city-eden-kinoaction-bb30b4455e.png",
@@ -4692,9 +4705,11 @@
     "logos/rotana-khalijia-88647d9b79.png",
     "logos/rotana-music-4a8082a2db.png",
     "logos/rouge-tv-5bb327e21c.png",
+    "logos/rs-sports-2.jpg",
     "logos/rtl-102-5-6840fce10f.png",
     "logos/ru-tv-1e1acce47e.svg",
     "logos/russian-night-ff8fe66902.png",
+    "logos/salam-bangla.jpg",
     "logos/salsa-gorda-television-ce7324b2d1.jpg",
     "logos/salto-brasa-music-6617146108.png",
     "logos/sananda-tv-af0df4f34c.jpg",
@@ -13351,6 +13366,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/cinevault-murder-and-mayhem.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u"
+    ],
     "logos/cinevault-westerns.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -18418,6 +18437,7 @@
     "logos/mvmt-culture-59547b7a05983fc3c515.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/mwd-documentary-fbdc0a1ba5.png": [
@@ -20112,6 +20132,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/rs-sports-2.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u"
+    ],
     "logos/rt-documentary-russian-f759eaee4d.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -20275,6 +20299,10 @@
     "logos/sai-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/salam-bangla.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u"
     ],
     "logos/salsa-gorda-television-ce7324b2d1.png": [
       "International-Playlist.m3u",
@@ -26706,6 +26734,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/cinevault-murder-and-mayhem.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u"
+    ],
     "logos/cinevault-westerns.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -31799,6 +31831,7 @@
     "logos/mvmt-culture-59547b7a05983fc3c515.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/mwd-documentary-fbdc0a1ba5.png": [
@@ -33503,6 +33536,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/rs-sports-2.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u"
+    ],
     "logos/rt-documentary-russian-f759eaee4d.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -33666,6 +33703,10 @@
     "logos/sai-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/salam-bangla.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u"
     ],
     "logos/salsa-gorda-television-ce7324b2d1.png": [
       "International-Playlist.m3u",
