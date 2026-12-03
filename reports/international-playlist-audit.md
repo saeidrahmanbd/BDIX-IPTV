@@ -1,18 +1,18 @@
 # International Playlist Organization Audit
 
-- Entries before: 4106
-- Entries after: 4106
-- Channel names normalized: 0
+- Entries before: 4122
+- Entries after: 4122
+- Channel names normalized: 18
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
-- Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1646
-- Pre-existing Review rows preserved: **1029**
+- Additional same-channel streams moved to Backup: 1
+- Backup, Review and protected holding rows examined: 1673
+- Pre-existing Review rows preserved: **1062**
 - Protected/legacy rows quarantined in Review: **1**
-- Matching alternate streams retained in Backup: 607
-- True orphan Backup rows evaluated: 9
-- Eligible orphan Backup rows promoted to primary: 0
+- Matching alternate streams retained in Backup: 598
+- True orphan Backup rows evaluated: 12
+- Eligible orphan Backup rows promoted to primary: 3
 - Clearly identified Adult orphans restored to Adult: 0
 - Ineligible/unclassified orphan Backup rows retained: 9
 - Unverified orphan Backup rows quarantined in Review: **9**
@@ -26,6 +26,7 @@
 
 ## Removal summary
 
+- duplicate channel stream moved to Backup: 1
 
 ## Protected Backup/Review/Not Playing entries preserved (policy would have removed them)
 
@@ -37,22 +38,22 @@
 - Austria: 9
 - Bangladesh: 70
 - Brazil: 15
-- Bulgaria: 21
+- Bulgaria: 22
 - Canada: 37
 - Chile: 13
 - China: 7
 - Colombia: 14
 - Costa Rica: 10
 - Czech Republic: 28
-- Documentary & Wildlife: 123
+- Documentary & Wildlife: 122
 - Dominican Republic: 16
-- Estonia: 7
-- France: 27
-- Germany: 79
+- Estonia: 9
+- France: 28
+- Germany: 78
 - Greece: 9
-- Hungary: 18
+- Hungary: 16
 - Indian Bangla: 36
-- Indian Entertainment: 252
+- Indian Entertainment: 250
 - Indian Movies: 71
 - Indian Music: 63
 - Indonesia: 6
@@ -60,36 +61,36 @@
 - Iran: 21
 - Iraq: 7
 - Italy: 25
-- Kids: 126
+- Kids: 124
 - Lebanon: 6
 - Mexico: 17
-- Netherlands: 15
+- Netherlands: 14
 - North Macedonia: 7
-- Pakistani: 31
+- Pakistani: 30
 - Panama: 5
-- Paraguay: 6
-- Peru: 9
-- Poland: 28
+- Paraguay: 7
+- Peru: 8
+- Poland: 27
 - Portugal: 8
 - Qatar: 8
 - Religious: 25
-- Romania: 40
-- Russia: 55
+- Romania: 43
+- Russia: 54
 - Saudi Arabia: 12
 - Singapore: 7
 - Slovakia: 6
 - Spain: 18
-- Sports: 171
+- Sports: 169
 - Sweden: 49
 - Türkiye: 14
 - Ukraine: 16
 - United Arab Emirates: 7
-- United Kingdom: 43
+- United Kingdom: 41
 - United States: 221
 - Uzbekistan: 5
 - Venezuela: 5
 - Vietnam: 11
-- Review: 1044
-- Backup: 607
+- Review: 1077
+- Backup: 599
 - Adult: 392
 - Fashion TV: 1
