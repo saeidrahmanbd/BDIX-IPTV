@@ -14,6 +14,7 @@ concurrency:
 # Localize authentic repository-local logos after discovery; playlist stream URLs remain protected.
 # [post-repair-production-run] 2026-12-03: execute against the latest repaired playlists.
 # [post-repair-production-run] 2026-12-03: final International group blocks and IPTV queue registry revalidated.
+# [manual-logo-localization] Retry repository-first localization after the stabilized production playlist writers (2026-12-03).
 
 on:
   push:
