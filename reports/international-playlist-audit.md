@@ -1,7 +1,7 @@
 # International Playlist Organization Audit
 
-- Entries before: 4098
-- Entries after: 4098
+- Entries before: 4096
+- Entries after: 4096
 - Channel names normalized: 0
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
@@ -52,13 +52,13 @@
 - Greece: 9
 - Hungary: 18
 - Indian Bangla: 36
-- Indian Entertainment: 252
+- Indian Entertainment: 251
 - Indian Movies: 71
 - Indian Music: 62
 - Indonesia: 6
 - International: 83
 - Iran: 21
-- Iraq: 8
+- Iraq: 7
 - Italy: 24
 - Kids: 126
 - Lebanon: 6
