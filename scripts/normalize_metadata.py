@@ -463,9 +463,11 @@ for index, line in enumerate(lines):
   continue
  current_logo = attrs(line).get("tvg-logo", "").strip()
  relative_logo = local_logo_ref(current_logo)
- if relative_logo and relative_logo != current_logo:
-  lines[index] = set_attr(line, "tvg-logo", RAW_BASE + quote(relative_logo.removeprefix("logos/"), safe="/-._~"))
-  stats["logos"] += 1
+ if relative_logo:
+  canonical_logo = RAW_BASE + quote(relative_logo.removeprefix("logos/"), safe="/-._~")
+  if canonical_logo != current_logo:
+   lines[index] = set_attr(line, "tvg-logo", canonical_logo)
+   stats["logos"] += 1
 P.write_text("\n".join(lines)+"\n",encoding="utf-8")
 digest=hashlib.sha256(P.read_bytes()).hexdigest()
 R.write_text("# Playlist Metadata Normalization\n\n"+f"Generated: **{datetime.now(timezone.utc).isoformat(timespec='seconds')}**\nSource playlist SHA-256: **{digest}**\n\n"+f"- Entries processed: **{len(rows)}**\n- Primary channel numbers added: **{stats['numbers']}**\n- Logo references repaired: **{stats['logos']}**\n- Backup/review entries normalized: **{stats['backups']}**\n",encoding="utf-8")
