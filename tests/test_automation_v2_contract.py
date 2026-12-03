@@ -106,10 +106,10 @@ class AutomationV2PolicyTests(unittest.TestCase):
     def test_parser_reports_the_orphaned_extinf_line(self):
         from playlist_contract import parse_rows
         malformed = (
-            "#EXTM3U\\n"
-            '#EXTINF:-1 tvg-name="Broken",Broken\\n'
-            '#EXTINF:-1 tvg-name="Next",Next\\n'
-            "https://example.test/next.m3u8\\n"
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-name="Broken",Broken\n'
+            '#EXTINF:-1 tvg-name="Next",Next\n'
+            "https://example.test/next.m3u8\n"
         )
         with self.assertRaisesRegex(ValueError, r"line 2 has no stream URL before line 3"):
             parse_rows(malformed)
