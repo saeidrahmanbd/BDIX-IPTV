@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5534,
-  "all_explicitly_referenced_logo_files": 2850,
-  "runtime_referenced_logo_files": 2848,
-  "playlist_referenced_logo_files": 2791,
-  "apparently_unreferenced_by_any_text_file": 2684,
-  "apparently_unreferenced_by_runtime_sources": 2686,
+  "all_explicitly_referenced_logo_files": 2845,
+  "runtime_referenced_logo_files": 2843,
+  "playlist_referenced_logo_files": 2785,
+  "apparently_unreferenced_by_any_text_file": 2689,
+  "apparently_unreferenced_by_runtime_sources": 2691,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -808,6 +808,7 @@
     "logos/russian-night-ff8fe66902.png",
     "logos/salsa-gorda-television-ce7324b2d1.jpg",
     "logos/salto-brasa-music-6617146108.png",
+    "logos/sample-channel.png",
     "logos/sample-converted-0123456789.png",
     "logos/sample.png",
     "logos/sample.svg",
@@ -3449,6 +3450,9 @@
     ],
     "logos/salto-brasa-music-6617146108.png": [
       "reports/logo-source-registry.json"
+    ],
+    "logos/sample-channel.png": [
+      "tests/test_playlist_metadata_repairs.py"
     ],
     "logos/sample-converted-0123456789.png": [
       "tests/test_logo_authenticity_manifest.py"
@@ -17631,8 +17635,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/malappuram-cable-vision-bb4b6da37bd6a3ad422c.png": [
-      "IPTV-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/mango-india-224e210d95.png": [
@@ -18493,10 +18495,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/nan-tv.png": [
-      "IPTV-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/nandighosha-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -18580,7 +18578,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nattuvartha-38a552ca8800a418de29.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -18841,10 +18838,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
-    ],
-    "logos/normalized/channel-win.png": [
-      "IPTV-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/noroc-tv-c5ab96fe0c.png": [
       "International-Playlist.m3u",
@@ -19652,10 +19645,6 @@
     "logos/pulari-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/punjab-plus-1080p.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/punjabi-hits.png": [
@@ -21072,12 +21061,7 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/star-sports-1.png": [
-      "IPTV-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/star-sports-2-telugu-fd5f54f558.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -21106,10 +21090,6 @@
     "logos/star-sports-select-2.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/star-tamil-television-360p.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/star-utsav-movies.png": [
@@ -24338,7 +24318,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/zodiak-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -31030,8 +31009,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/malappuram-cable-vision-bb4b6da37bd6a3ad422c.png": [
-      "IPTV-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/mango-india-224e210d95.png": [
@@ -31894,10 +31871,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/nan-tv.png": [
-      "IPTV-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/nandighosha-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -31982,7 +31955,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nattuvartha-38a552ca8800a418de29.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -32244,10 +32216,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
-    ],
-    "logos/normalized/channel-win.png": [
-      "IPTV-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/noroc-tv-c5ab96fe0c.png": [
       "International-Playlist.m3u",
@@ -33060,10 +33028,6 @@
     "logos/pulari-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/punjab-plus-1080p.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/punjabi-hits.png": [
@@ -34491,12 +34455,7 @@
       "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/star-sports-1.png": [
-      "IPTV-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/star-sports-2-telugu-fd5f54f558.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -34525,10 +34484,6 @@
     "logos/star-sports-select-2.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/star-tamil-television-360p.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/star-utsav-movies.png": [
@@ -37766,7 +37721,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/zodiak-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -39052,6 +39006,7 @@
     "logos/mytime-movie-network-east.png",
     "logos/nagorik.png",
     "logos/nakshatra-digital-tv-576p.png",
+    "logos/nan-tv.png",
     "logos/nande-portetepe-tv.png",
     "logos/nasa-tv.png",
     "logos/nashe-hd-576p.png",
@@ -39080,6 +39035,7 @@
     "logos/nonstop-kung-fu-no.png",
     "logos/nonstop-kung-fu.png",
     "logos/normalized/apn.png",
+    "logos/normalized/channel-win.png",
     "logos/normalized/fashion-one.png",
     "logos/normalized/mbc-1.png",
     "logos/normalized/mbc-4.png",
@@ -39513,6 +39469,7 @@
     "logos/premialnoe-hd-1080p.png",
     "logos/probashi-tv-news.png",
     "logos/ptv.png",
+    "logos/punjab-plus-1080p.png",
     "logos/punjabi-beats.png",
     "logos/qazsport.png",
     "logos/qmusic.png",
@@ -39615,12 +39572,14 @@
     "logos/star-movies-select.png",
     "logos/star-movies-slovenia.png",
     "logos/star-plus.png",
+    "logos/star-sports-1.png",
     "logos/star-sports-2-hindi.png",
     "logos/star-sports-4k.png",
     "logos/star-sports-sl-1.png",
     "logos/star-sports-sl-2.png",
     "logos/star-suvarna-hd.png",
     "logos/star-suvarna-plus-576p.png",
+    "logos/star-tamil-television-360p.png",
     "logos/star-trek-movies-dk.png",
     "logos/star-trek-movies-no.png",
     "logos/star-trek-movies.png",
