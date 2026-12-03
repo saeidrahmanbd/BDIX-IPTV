@@ -7,32 +7,44 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-12-03 — `IPTV-Playlist.m3u`
 
-- New channel identities: **0**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
-- Backup URL updates: **0**
-- Logo reference changes: **1**
-- Replaced channel identities: **0**
-- Duplicate URL occurrences removed: **0**
-
-<!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-03 — `International-Playlist.m3u`
-
 - New channel identities: **6**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **10 / 0**
+- Stream URLs added / removed: **6 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **3684**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- Radio Norba TV
-- Channel S
-- NM Media Channel
-- Sharjah Radio Quran
-- SRK TV
-- Star News
+- NAN TV (720p)
+- Malappuram Cable Vision (1080p)
+- Nattuvartha (1080p)
+- Punjab Plus (1080p)
+- Zodiak TV (1080p)
+- Channel S (Bangladesh) (720p)
+
+<!-- playlist-changelog:International-Playlist.m3u -->
+### 2026-12-03 — `International-Playlist.m3u`
+
+- New channel identities: **19**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **22 / 0**
+- Backup URL updates: **0**
+- Logo reference changes: **3694**
+- Replaced channel identities: **0**
+- Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- TV Rodina (1080p)
+- Vantage Base (720p)
+- Vantage Xmas
+- Air Connect TV (576p)
+- IBM Soul TV (1080p)
+- Tv Carigso (720p)
+- TV Duga+ (720p) [Not 24/7]
+- Farra Play (576p)
+- Mooz Hits
+- Mooz Ro!
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
