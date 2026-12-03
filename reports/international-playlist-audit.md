@@ -7,10 +7,10 @@
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1648
-- Pre-existing Review rows preserved: **1034**
+- Backup, Review and protected holding rows examined: 1647
+- Pre-existing Review rows preserved: **1032**
 - Protected/legacy rows quarantined in Review: **1**
-- Matching alternate streams retained in Backup: 604
+- Matching alternate streams retained in Backup: 605
 - True orphan Backup rows evaluated: 9
 - Eligible orphan Backup rows promoted to primary: 0
 - Clearly identified Adult orphans restored to Adult: 0
@@ -79,7 +79,7 @@
 - Singapore: 7
 - Slovakia: 6
 - Spain: 18
-- Sports: 170
+- Sports: 171
 - Sweden: 49
 - Türkiye: 14
 - Ukraine: 16
@@ -89,7 +89,7 @@
 - Uzbekistan: 5
 - Venezuela: 5
 - Vietnam: 11
-- Review: 1049
-- Backup: 604
+- Review: 1047
+- Backup: 605
 - Adult: 392
 - Fashion TV: 1
