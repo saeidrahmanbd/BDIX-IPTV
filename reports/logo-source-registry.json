@@ -9573,5 +9573,10 @@
     "status": "third_party_verified",
     "source_url": "https://i.vimeocdn.com/portrait/31947989_640x640",
     "notes": "IPTV-org exact ID: SaltoBrasaMusic.nl IPTV-org public logo dataset Source page: https://i.vimeocdn.com/portrait/31947989_640x640"
+  },
+  "IPTV-Playlist.m3u|MVMT Culture|MVMT Culture|logos/mvmt-culture-59547b7a05983fc3c515.png": {
+    "status": "third_party_verified",
+    "source_url": "https://media.unreel.me/prod/freelivesports/logo/98403785-3bba-4f7d-bee8-0eada4d790c8",
+    "notes": "Exact external logo asset Exact MVMT Culture channel artwork paired with the matching stream identity in a public Free Live Sports playlist; validate image bytes before localization Source page: https://gist.github.com/sh400sp-ctrl/6bbd74b685e6bd0b79d329767e237949"
   }
 }
