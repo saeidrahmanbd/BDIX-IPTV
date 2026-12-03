@@ -133,7 +133,6 @@ def local_logo_url(url: str) -> str | None:
 
 def build_section(channels):
     counts = Counter(group for group, _, _ in channels)
-    lookup = {(group, name): logo for group, name, logo in channels}
     lines = [
         START,
         "## 🖼️ Explore the Channel Collection",
@@ -148,14 +147,40 @@ def build_section(channels):
         if not total:
             continue
         featured = []
-        for name in FEATURED_CHANNELS[group]:
-            logo = lookup.get((group, name), "")
+        seen_names = set()
+        seen_urls = set()
+
+        def add_candidate(name: str, logo: str) -> bool:
+            if name in seen_names or len(featured) >= 5:
+                return False
             safe_url = local_logo_url(logo)
-            if safe_url:
-                featured.append((name, safe_url))
+            if not safe_url or safe_url in seen_urls:
+                return False
+            featured.append((name, safe_url))
+            seen_names.add(name)
+            seen_urls.add(safe_url)
+            return True
+
+        # Try the curated selections first, but don't let a stale/missing local
+        # file for one featured row break the entire README refresh. If needed,
+        # choose the next verified local artwork from this same playlist group.
+        for name in FEATURED_CHANNELS[group]:
+            for candidate_group, candidate_name, logo in channels:
+                if candidate_group == group and candidate_name == name:
+                    if add_candidate(candidate_name, logo):
+                        break
+        if len(featured) < 5:
+            for candidate_group, candidate_name, logo in channels:
+                if candidate_group == group:
+                    add_candidate(candidate_name, logo)
+                if len(featured) >= 5:
+                    break
+
         if len(featured) != 5:
+            missing = [name for name in FEATURED_CHANNELS[group] if name not in seen_names]
             raise SystemExit(
-                f"Expected 5 verified featured logos for {group}, found {len(featured)}."
+                f"Expected 5 verified local logos for {group}, found {len(featured)}; "
+                f"unresolved curated selections: {', '.join(missing)}."
             )
         lines.extend([f"### {label}", "", '<table><tr>'])
         for name, safe_url in featured:
