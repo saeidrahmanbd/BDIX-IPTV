@@ -30,14 +30,14 @@ class ActiveChannelNumberingTests(unittest.TestCase):
             'https://stream.example/movie.m3u8\n'
         )
 
-    def test_only_missing_active_numbers_are_filled_and_existing_numbers_are_preserved(self):
+    def test_primary_groups_are_alphabetical_and_numbers_contiguous(self):
         updated, count = normalize_playlist_text(self.sample)
         self.assertEqual(count, 3)
-        self.assertIn('tvg-name="Zeta" tvg-chno="99"', updated)
-        self.assertIn('tvg-name="Alpha" tvg-chno="12"', updated)
-        self.assertIn('tvg-name="Movie" tvg-chno="1"', updated)
-        self.assertLess(updated.index(",Zeta"), updated.index(",Alpha"))
-        self.assertLess(updated.index(",Alpha"), updated.index(",Movie"))
+        self.assertIn('tvg-name="Alpha" tvg-chno="1"', updated)
+        self.assertIn('tvg-name="Zeta" tvg-chno="2"', updated)
+        self.assertIn('tvg-name="Movie" tvg-chno="3"', updated)
+        self.assertLess(updated.index(",Alpha"), updated.index(",Zeta"))
+        self.assertLess(updated.index(",Zeta"), updated.index(",Movie"))
 
     def test_review_and_discovery_queues_are_unnumbered(self):
         updated, _ = normalize_playlist_text(self.sample)
@@ -58,6 +58,12 @@ class ActiveChannelNumberingTests(unittest.TestCase):
         before = [line for line in self.sample.splitlines() if line.startswith("http")]
         after = [line for line in updated.splitlines() if line.startswith("http")]
         self.assertEqual(sorted(before), sorted(after))
+
+    def test_current_playlist_is_alphabetical_and_contiguously_numbered(self):
+        current = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
+        normalized, count = normalize_playlist_text(current)
+        self.assertEqual(normalized, current)
+        self.assertEqual(count, 997)
 
     def test_operation_is_idempotent(self):
         updated, _ = normalize_playlist_text(self.sample)
