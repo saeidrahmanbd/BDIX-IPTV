@@ -1,13 +1,13 @@
 # IPTV-Playlist EPG Priority Audit
 
-Generated: **2026-12-03T12:32:40+00:00**
+Generated: **2026-12-03T13:10:47+00:00**
 
 This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an automatic mapping mechanism. Backup, Review, Test and discovery-queue groups are excluded using the same active-group policy as the main EPG audit.
 
 - Active unique IPTV-Playlist identities: **995**
 - IDs with a retained source mapping: **497**
-- IDs with current/future source schedules: **445**
-- IDs with published current/future programmes: **438**
+- IDs with current/future source schedules: **446**
+- IDs with published current/future programmes: **436**
 - IDs without a source mapping: **498**
 
 ## Channel-level priorities
@@ -551,6 +551,7 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | NO CURRENT SOURCE SCHEDULE | Kids | Zoo Moo | ZooMoo.sg | MAPPED_NOT_CURRENTLY_FOUND | USBC2400019EF \| ZooMoo.us2 | - | CHANNEL ONLY |
 | NO CURRENT SOURCE SCHEDULE | Sports | Chrono | Chrono.intl | MAPPED_NOT_CURRENTLY_FOUND | 6592 | - | CHANNEL ONLY |
 | NO CURRENT SOURCE SCHEDULE | Sports | ESPN 2 Argentina | ESPN2.ar | MAPPED_NOT_CURRENTLY_FOUND | ESPN2.ar | - | CHANNEL ONLY |
+| NO CURRENT SOURCE SCHEDULE | Sports | FITE 24/7 | FITE247.us@SD | MAPPED_NOT_CURRENTLY_FOUND | FITE247.us | - | CHANNEL ONLY |
 | NO CURRENT SOURCE SCHEDULE | Sports | L'Equipe | custom.lequipe | MAPPED_NOT_CURRENTLY_FOUND | L'Equipe.fr | - | CHANNEL ONLY |
 | NOT IN PUBLISHED GUIDE | Indian Bangla | Amar Bangla | AamarBangla.in | MAPPED | Amar.Bangla.TV.in \| jtv1962 | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz \| https://epg.lat/files/in.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN1.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | CHANNEL ONLY |
 | NOT IN PUBLISHED GUIDE | Indian Bangla | KTV Bangla | KTVBangla.in@SD | MAPPED | jtv1891 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | CHANNEL ONLY |
@@ -571,6 +572,7 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | NOT IN PUBLISHED GUIDE | International | Stingray The Spa | StingrayTheSpa.ca | MAPPED | StingrayTheSpa.ca \| Stingray.The.Spa.ca2 | https://iptv-epg.org/files/epg-ca.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz | CHANNEL ONLY |
 | NOT IN PUBLISHED GUIDE | International | Stingray Today's KPOP | StingrayTodaySKPOP.us | MAPPED | USBD3500016NH | https://i.mjh.nz/SamsungTVPlus/us.xml | CHANNEL ONLY |
 | NOT IN PUBLISHED GUIDE | International | Trace Latina | TraceLatina.us | MAPPED | plex.tv.TRACE.Latina.plex | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | CHANNEL ONLY |
+| NOT IN PUBLISHED GUIDE | Sports | FITE 24 | FITE247.us | MAPPED | FITE247.us | https://iptv-epg.org/files/epg-us.xml.gz | CHANNEL ONLY |
 | PUBLISHED | Bangladesh | ATN Bangla UK | ATNBanglaUK.uk | MAPPED | ATNBanglaUK.uk@SD | iptv-org/epg (targeted build-time guide) | YES |
 | PUBLISHED | Bangladesh | BTV National | BTVNational.bd | MAPPED | BTVNational.bd | https://migrate.btvlive.gov.bd/channel/BTV | YES |
 | PUBLISHED | Bangladesh | Maasranga TV | MaasrangaTV.bd | MAPPED | MaasrangaTV.bd | Maasranga official weekly grid (undated) | YES |
@@ -610,7 +612,7 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | PUBLISHED | Documentaries | Witness to Justice | WitnessToJustice.us | MAPPED | US700010XK | https://i.mjh.nz/SamsungTVPlus/us.xml | YES |
 | PUBLISHED | Documentaries | Wonder | Wonder.us | MAPPED | plex.tv.Wonder.plex \| Wonder.us | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz \| https://iptv-epg.org/files/epg-us.xml.gz | YES |
 | PUBLISHED | Documentaries | World War TV | WorldWarTV.us | MAPPED | WorldWarTV.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
-| PUBLISHED | Indian Bangla | Aakaash Aath | AakaashAath.in@SD | MAPPED_NOT_CURRENTLY_FOUND | AakaashAath.in \| ts129 | - | YES |
+| PUBLISHED | Indian Bangla | Aakaash Aath | AakaashAath.in@SD | MAPPED | AakaashAath.in@SD | iptv-org/epg (targeted build-time guide) | YES |
 | PUBLISHED | Indian Bangla | Amar Bangla Digital | AmarBanglaDigital.in | MAPPED | jtv1962 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
 | PUBLISHED | Indian Bangla | BHI Channel | BHI.Channel.in | MAPPED | BHI.Channel.in \| jtv2914 | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz \| https://epg.lat/files/in.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN1.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
 | PUBLISHED | Indian Bangla | DD Bangla | DDBangla.in@SD | MAPPED | DD.Bangla.in \| 577363 \| 142778 \| LIVETV_LIVETVCHANNEL_DD_BANGLA \| jtv690 | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz \| https://epg.lat/files/in.xml.gz \| https://www.free-epg.de/api/epg/in.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml \| https://m3u-edit.com/epg-source.php?file=IN1.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
@@ -910,7 +912,7 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | PUBLISHED | Religious | Eman Channel | EmanChannel | MAPPED | EmanChannel.uk \| Eman.Channel.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
 | PUBLISHED | Religious | iON TV UK | IONTV.uk@SD | MAPPED | ionTV.uk \| iON.TV.uk \| IONTV.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
 | PUBLISHED | Religious | Iqra Bangla | IqraBangla.uk | MAPPED | IQRABANGLA.uk \| IQRA.BANGLA.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz | YES |
-| PUBLISHED | Religious | Islam TV | 019de785-3c04-7852-b09a-dbcacbe4740e | MAPPED | IslamChannel.uk \| IslamTV.uk \| Islam.Channel.uk \| Islam.TV.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
+| PUBLISHED | Religious | Islam TV | 019de785-3c04-7852-b09a-dbcacbe4740e | MAPPED | IslamTV.uk \| IslamChannel.uk \| Islam.Channel.uk \| Islam.TV.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
 | PUBLISHED | Religious | Noor TV UK | NoorTV.uk | MAPPED | NoorTV.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
 | PUBLISHED | Religious | Takbeer TV UK | TakbeerTV.uk | MAPPED | TakbeerTV.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
 | PUBLISHED | Religious | TV One UK | TVOne.uk | MAPPED | TVOne.uk \| TV.One.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
@@ -946,10 +948,8 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | PUBLISHED | Sports | FIFA+ | custom.fifa | MAPPED | plex.tv.FIFA+.plex | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | YES |
 | PUBLISHED | Sports | FIFA+ Women | FIFAPlusWomen.uk@English | MAPPED | GB3800009F0 | https://i.mjh.nz/SamsungTVPlus/gb.xml | YES |
 | PUBLISHED | Sports | Fight Network | custom.fightnetwork | MAPPED | plex.tv.Fight.Network.plex | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | YES |
-| PUBLISHED | Sports | FITE 24 | FITE247.us | MAPPED | FITE247.us | https://iptv-epg.org/files/epg-us.xml.gz | YES |
-| PUBLISHED | Sports | FITE 24/7 | FITE247.us@SD | MAPPED_NOT_CURRENTLY_FOUND | FITE247.us | - | YES |
 | PUBLISHED | Sports | FOX Sports | fox.sports.com | MAPPED | US2700001QY \| plex.tv.FOX.Sports.plex | https://i.mjh.nz/SamsungTVPlus/us.xml \| https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | YES |
-| PUBLISHED | Sports | Fox Sports 1 | FoxSports1.us | MAPPED | FoxSports1.us \| FoxSports1.us@HD | https://iptv-epg.org/files/epg-us.xml.gz \| iptv-org/epg (targeted build-time guide) | YES |
+| PUBLISHED | Sports | Fox Sports 1 | FoxSports1.us | MAPPED | FoxSports1.us | https://iptv-epg.org/files/epg-us.xml.gz | YES |
 | PUBLISHED | Sports | Fuel TV | custom.fueltv | MAPPED | plex.tv.FUEL.TV.plex | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | YES |
 | PUBLISHED | Sports | Game+ | GamePlus.ca@SD | MAPPED_NOT_CURRENTLY_FOUND | GAMEPLUS.ca | - | YES |
 | PUBLISHED | Sports | Golf Channel | GolfChannel.cz@SD | MAPPED | Golf.Channel.cz | https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz | YES |
@@ -1022,4 +1022,4 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 ## Source Playlist Fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **0131d84eb38482b48764906691dabdb4bc1eb5510a5c70dc761d2aec79507382**
-- International-Playlist.m3u SHA-256: **0260bbbbc697d82d8ab4e6c2f7da22cd395f99e6ca15e1f3baffa23320d6ba7c**
+- International-Playlist.m3u SHA-256: **62224d538cca4fec20cfd0f687fac0b3a9b2736c97739186ac38cde9df1d8033**
