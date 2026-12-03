@@ -1446,6 +1446,8 @@ https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8
 https://samitaorigin.tangotv.in/PANKH/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="PardesiTV.ca" channel-id="PardesiTV.ca" tvg-language="eng" tvg-logo="logos/pardesi-tv.png" tvg-country="CA" group-title="Indian Entertainment" tvg-name="Pardesi TV",Pardesi TV
 http://stream.pardesitv.online/pardesi/index.m3u8
+#EXTINF:-1 tvg-id="ParvasiTV.in@HD" channel-id="ParvasiTV.in@HD" tvg-language="hin" tvg-logo="logos/parvasi-tv-a9eb84467672ed676df8.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Parvasi TV",Parvasi TV
+https://yuppnimrestreammum.akamaized.net/181224/smil:pravasi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="PasandTV.in@SD" tvg-language="hin" channel-id="PasandTV.in@SD" tvg-logo="logos/pasand-tv.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Pasand TV",Pasand TV
 https://d1msejlow1t3l4.cloudfront.net/fta/pasand/playlist.m3u8
 #EXTINF:-1 tvg-id="PearTV.in@SD" tvg-language="asm" channel-id="PearTV.in@SD" tvg-logo="logos/pear-tv.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Pear TV",Pear TV
@@ -5456,8 +5458,6 @@ https://live21.bozztv.com/akamaissh101/ssh101/pantallaclasics/playlist.m3u8
 https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
 #EXTINF:-1 tvg-id="ParamountPlusPicks.us@SD" channel-id="ParamountPlusPicks.us@SD" tvg-language="eng" tvg-logo="logos/paramount-plus-picks-1f9a19406d1a42d7d192.png" tvg-country="US" tvg-content="Movies" group-title="Review" tvg-name="Paramount+ Picks",Paramount+ Picks
 https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8
-#EXTINF:-1 tvg-id="ParvasiTV.in@HD" channel-id="ParvasiTV.in@HD" tvg-language="hin" tvg-logo="logos/parvasi-tv-a9eb84467672ed676df8.png" tvg-country="IN" group-title="Review" tvg-name="Parvasi TV",Parvasi TV
-https://yuppnimrestreammum.akamaized.net/181224/smil:pravasi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="Pashto1.pk@SD" tvg-language="und" channel-id="Pashto1.pk@SD" tvg-logo="logos/pashto-1.png" tvg-country="PK" group-title="Review" tvg-name="Pashto 1",Pashto 1
 http://103.250.28.74:8000/play/a00t/index.m3u8
 #EXTINF:-1 tvg-id="PeaceTVEnglish.ae" channel-id="PeaceTVEnglish.ae" tvg-language="eng" tvg-logo="logos/peace-tv-english.png" tvg-country="AE" group-title="Review" tvg-name="Peace TV English",Peace TV English

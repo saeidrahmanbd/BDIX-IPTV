@@ -51697,13 +51697,13 @@
       "tvg_id": "ParvasiTV.in@HD",
       "country": "IN",
       "original_group": "Indian Entertainment",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-03",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-02",
+      "last_ok_date": "2026-12-03",
       "last_failure_date": "2026-12-03"
     },
     "20e46fa84ca6077768ba04d21f2c83ac50d29bb7a79b8d74f9dee8c00a95d3fb": {

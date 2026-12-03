@@ -1,17 +1,17 @@
 # International Stream Health
 
-- Generated: **2026-12-03T05:44:45+00:00**
+- Generated: **2026-12-03T05:55:03+00:00**
 - Bangladesh check date: **2026-12-03**
-- International-Playlist.m3u SHA-256: **15aa1183d23be29c4ab8d3f2717b8253c0c537097f0fb5662e3d30014636e272**
+- International-Playlist.m3u SHA-256: **7fe54dd6b0da049cbe9d43aa25d26e9be1294455e7a9e61349f6d86613894f66**
 - Playlist rows checked: **4098**
 - Reachable media streams: **2991**
-- Definitive failures today: **57**
-- Inconclusive checks: **1050**
+- Definitive failures today: **55**
+- Inconclusive checks: **1052**
 - Newly moved to Review: **0**
 - Moved to Review after three consecutive inconclusive days: **0**
-- Restored from Review to primary/Backup: **0**
+- Restored from Review to primary/Backup: **1**
 - Removed after three consecutive failed days: **0**
-- Automatically flagged rows still under Review: **363**
+- Automatically flagged rows still under Review: **362**
 
 ## Rules
 
@@ -30,9 +30,7 @@ None.
 
 ## Failed streams still under Review
 
-- **T Sports** — 0/3 consecutive days — HTTP 404
 - **Tunes 6** — 0/3 consecutive days — HTTP 404
-- **PTV Sports** — 0/3 consecutive days — HTTP 404
 - **BRIDGE Hits** — 0/3 consecutive days — HTTP 404
 - **1HD Music Television** — 0/3 consecutive days — HTTP 404
 - **8XM** — 2/3 consecutive days — HTTP 404
@@ -61,10 +59,8 @@ None.
 - **Metropolitana del Cuzco** — 1/3 consecutive days — HTTP 404
 - **Mohammed Abdo** — 2/3 consecutive days — HTTP 404
 - **NTV** — 1/3 consecutive days — HTTP 404
-- **Parvasi TV** — 1/3 consecutive days — HTTP 404
 - **Rashid AlMajed** — 1/3 consecutive days — HTTP 404
 - **Real Madrid TV** — 1/3 consecutive days — HTTP 404
-- **Reino Infantil** — 0/3 consecutive days — HTTP 404
 - **START Air** — 0/3 consecutive days — HTTP 404
 - **That's 70s** — 1/3 consecutive days — HTTP 404
 - **Total Crime** — 2/3 consecutive days — HTTP 404
@@ -73,24 +69,26 @@ None.
 - **Zee Cinema APAC** — 0/3 consecutive days — HTTP 404
 - **Zee Telugu** — 0/3 consecutive days — HTTP 404
 - **Peace TV Bangla** — 0/3 consecutive days — HTTP 404
+- **Bridgette B** — 0/3 consecutive days — HTTP 404
 - **Day With A Pornstar** — 0/3 consecutive days — HTTP 404
 - **Ero Xxx** — 0/3 consecutive days — HTTP 404
 - **Hustler** — 0/3 consecutive days — HTTP 404
-- **Mature** — 0/3 consecutive days — HTTP 404
+- **Luna Star** — 0/3 consecutive days — HTTP 404
 - **Mctv Big Dick** — 0/3 consecutive days — HTTP 404
 - **Mctv Big Tits** — 0/3 consecutive days — HTTP 404
 - **Mctv Pornstar** — 0/3 consecutive days — HTTP 404
 - **Mctv Rough** — 0/3 consecutive days — HTTP 404
-- **Pink Erotic 5** — 0/3 consecutive days — HTTP 404
-- **PORNBOX: SHAGGING MOMS** — 0/3 consecutive days — HTTP 404
+- **PORNBOX: MASSAGE ROOMS** — 0/3 consecutive days — HTTP 404
 - **Russian Night** — 0/3 consecutive days — HTTP 404
 - **Super One** — 0/3 consecutive days — HTTP 404
+- **Trans** — 0/3 consecutive days — HTTP 404
+- **Veronica Avluv** — 0/3 consecutive days — HTTP 404
 - **Vivid Red** — 0/3 consecutive days — HTTP 404
 - **Xy Max** — 0/3 consecutive days — HTTP 404
 
 ## Recovered streams
 
-None.
+- **Parvasi TV** — restored to **Indian Entertainment**
 
 ## Successfully probed; retained in Review by policy
 
@@ -259,41 +257,42 @@ None.
 ## Inconclusive reason summary
 
 - **HTTP 403** — 257
-- **Timeout** — 215
-- **HTTP 503** — 109
+- **Timeout** — 212
+- **HTTP 503** — 99
 - **HTTP 401** — 89
 - **HTTP 444** — 80
 - **Connection** — 60
-- **Other** — 46
+- **HTTP 429** — 51
+- **Other** — 48
 - **DNS** — 46
 - **TLS** — 45
-- **HTTP 429** — 41
 - **HTTP 400** — 25
+- **Empty response; not proof of a dead stream** — 8
 - **HTTP 504** — 8
-- **Empty response; not proof of a dead stream** — 7
 - **HTML/JSON response may be an access restriction, not media** — 6
+- **HLS nesting limit; media status unconfirmed** — 5
 - **HTTP 500** — 4
-- **HLS nesting limit; media status unconfirmed** — 3
-- **HTTP 416** — 2
 - **HTTP 451** — 2
 - **HTTP 502** — 2
 - **Network** — 2
+- **Invalid/unrecognized DASH manifest; endpoint status inconclusive** — 1
 - **HTTP 567** — 1
+- **HTTP 416** — 1
 
 ### HTTP status breakdown
 
-- **HTTP 200** — 8
-- **HTTP 206** — 8
+- **HTTP 200** — 9
+- **HTTP 206** — 11
 - **HTTP 400** — 25
 - **HTTP 401** — 89
 - **HTTP 403** — 257
-- **HTTP 416** — 2
-- **HTTP 429** — 41
+- **HTTP 416** — 1
+- **HTTP 429** — 51
 - **HTTP 444** — 80
 - **HTTP 451** — 2
 - **HTTP 500** — 4
 - **HTTP 502** — 2
-- **HTTP 503** — 109
+- **HTTP 503** — 99
 - **HTTP 504** — 8
 - **HTTP 567** — 1
 
@@ -306,6 +305,7 @@ None.
 - **CDN Deportes** — HTTP 401 — HTTP 401
 - **Cine Action by Pluto TV** — HTTP 401 — HTTP 401
 - **Cine by Pluto TV** — HTTP 401 — HTTP 401
+- **Cine Sci-Fi by Pluto TV** — HTTP 401 — HTTP 401
 - **Finest TV [ ]** — Timeout
 - **Pluto TV Cine Comedia (Germany)** — HTTP 401 — HTTP 401
 - **Pluto TV Cinema Orientale** — HTTP 401 — HTTP 401
@@ -315,18 +315,19 @@ None.
 - **Cinemax 2 Central Europe** — Timeout
 - **Cinemax Central Europe** — Timeout
 - **Colors Bangla** — HTTP 200 — Empty response; not proof of a dead stream
-- **Colors Super** — HTTP 416 — HTTP 416
+- **Colors Rishtey Americas** — Other
+- **JTBS Classic** — Timeout
+- **Periyar Vision** — HTTP 503 — HTTP 503
 - **Sun Surya** — HTTP 403 — HTTP 403
-- **WOW Kidz Telugu** — Other
 - **Sony Max** — HTTP 200 — Empty response; not proof of a dead stream
 - **Sony Wah** — HTTP 429 — HTTP 429
 - **B4U Music** — DNS
-- **K100** — Other
+- **2TV** — HTTP 206 — Invalid/unrecognized DASH manifest; endpoint status inconclusive
 - **Konul Music TV** — HTTP 403 — HTTP 403
 - **NogoumFMTV** — HTTP 403 — HTTP 403
 - **Tjil TV** — Other
-- **70-80 TV** — Timeout
 - **R101 TV** — HTTP 451 — HTTP 451
+- **Balapan** — Other
 - **Nickelodeon (India)** — Connection
 - **Canal+ Action Europe Magyar** — Timeout
 - **XITE Hits** — DNS
@@ -337,26 +338,25 @@ None.
 - **GO TV** — Timeout
 - **Top Latino TV** — Timeout
 - **Music Box Polska Ukraine** — HTTP 401 — HTTP 401
-- **SkyShowtime 1** — Timeout
-- **SkyShowtime 2** — Timeout
-- **Traditional TV** — HTTP 503 — HTTP 503
-- **SONGTV Russia** — HTTP 503 — HTTP 503
+- **Muzhskoy** — Other
 - **Futbol TV** — HTTP 206 — HLS nesting limit; media status unconfirmed
+- **Horse TV** — Other
+- **KTV Sport Plus** — Other
+- **Nautical Channel** — Other
+- **Oman Sports TV** — Other
 - **Sony Sports Ten 3** — HTTP 403 — HTTP 403
-- **Pluto TV Bud & Terence (Sweden)** — Timeout
-- **CMC-USA Country Music Channel** — Other
-- **Great Entertainment Television** — Other
+- **Swerve Sports** — Other
+- **Comedy TV** — Other
 - **NEW K-POP** — HTTP 400 — HTTP 400
+- **NOST** — HTTP 206 — HLS nesting limit; media status unconfirmed
 - **Pluto TV Cine Romance** — HTTP 401 — HTTP 401
-- **Pluto TV Filmes Aventura** — HTTP 401 — HTTP 401
 - **Pluto TV Horror (United States) CA** — HTTP 401 — HTTP 401
 - **Stryk TV** — DNS
-- **TCM [ ]** — Other
-- **TCM West [ ]** — Other
 - **XITE 90's Throwback** — DNS
 - **XITE Celebrates** — DNS
 - **XITE Nuevo Latino** — DNS
 - **XITE Siempre Latino** — DNS
+- **Box Hits** — HTTP 200 — Empty response; not proof of a dead stream
 - **CinemaWorld Vietnam** — HTTP 200 — Empty response; not proof of a dead stream
 - **00s Replay** — HTTP 401 — HTTP 401
 - **4ever Cinema** — HTTP 403 — HTTP 403
@@ -439,7 +439,6 @@ None.
 - **BET Cinema** — HTTP 401 — HTTP 401
 - **BET Comedy Movies** — HTTP 401 — HTTP 401
 - **BET Visionaries** — HTTP 401 — HTTP 401
-- **Biswa Bangla 24** — HTTP 500 — HTTP 500
 - **BIZ Cinema** — HTTP 403 — HTTP 403
 - **BIZ Music** — HTTP 403 — HTTP 403
 - **Black** — HTTP 403 — HTTP 403
@@ -650,6 +649,7 @@ None.
 - **Galaxy** — Timeout
 - **Galaxy Premium** — Timeout
 - **Galaxy TV [ ]** — HTTP 403 — HTTP 403
+- **Game+** — Other
 - **GAZI TV** — Connection
 - **GAZI TV** — Network
 - **GEM Pixel** — DNS
@@ -1067,7 +1067,7 @@ None.
 - **Suspilne. Sport** — HTTP 403 — HTTP 403
 - **T Sports** — Timeout
 - **T Sports** — Timeout
-- **Tabbar Hits** — Other
+- **Tabbar Hits** — HTTP 206 — HLS nesting limit; media status unconfirmed
 - **Teen Nick** — HTTP 403 — HTTP 403
 - **TeleHit** — HTTP 403 — HTTP 403
 - **Telehit Musica** — HTTP 403 — HTTP 403
@@ -1111,7 +1111,6 @@ None.
 - **Travel Channel East** — HTTP 444 — HTTP 444
 - **Travelxp** — HTTP 403 — HTTP 403
 - **Tropical Moon Cumbia TV** — Timeout
-- **TRT Cocuk** — Other
 - **TSN 1** — HTTP 403 — HTTP 403
 - **TSN 2** — HTTP 403 — HTTP 403
 - **TSN 3** — HTTP 403 — HTTP 403
@@ -1176,9 +1175,10 @@ None.
 - **Zoom** — HTTP 206 — HTML/JSON response may be an access restriction, not media
 - **Zoom** — HTTP 206 — HTML/JSON response may be an access restriction, not media
 - **¡Viva Latino!** — HTTP 403 — HTTP 403
-- **Ananda TV** — HTTP 500 — HTTP 500
 - **B4U Kadak** — DNS
 - **B4U Movies** — DNS
+- **Jago News 24** — HTTP 500 — HTTP 500
+- **Music Bangla** — HTTP 500 — HTTP 500
 - **Sony Movies Latin America** — Timeout
 - **Vevo Hip Hop** — HTTP 403 — HTTP 403
 - **Vevo R&B** — HTTP 403 — HTTP 403
@@ -1190,22 +1190,20 @@ None.
 - **Babes TV Russia** — HTTP 444 — HTTP 444
 - **Bang U** — HTTP 444 — HTTP 444
 - **Blonde** — HTTP 444 — HTTP 444
-- **Brazzzers 2** — HTTP 503 — HTTP 503
-- **Brazzzers 3** — HTTP 503 — HTTP 503
 - **Brunette** — HTTP 444 — HTTP 444
 - **Cuckold** — HTTP 444 — HTTP 444
-- **Dorcel Club** — HTTP 503 — HTTP 503
-- **Euro Girls On Girls** — HTTP 503 — HTTP 503
+- **Ebony** — HTTP 503 — HTTP 503
+- **Erox XXX** — HTTP 503 — HTTP 503
 - **Evil Angel** — HTTP 503 — HTTP 503
 - **Evolved Fights** — HTTP 503 — HTTP 503
 - **Exxxotica TV** — HTTP 444 — HTTP 444
+- **Fake Taxi 1** — HTTP 503 — HTTP 503
 - **Fap TV 6** — HTTP 444 — HTTP 444
 - **Glory Hole** — HTTP 503 — HTTP 503
-- **Group** — HTTP 503 — HTTP 503
-- **Group 2** — HTTP 503 — HTTP 503
 - **Hilary Scott** — HTTP 503 — HTTP 503
 - **Holly Hendrix** — HTTP 503 — HTTP 503
 - **Hot Guys Fuck** — HTTP 503 — HTTP 503
+- **Jada Stevens** — HTTP 503 — HTTP 503
 - **Karma RX** — HTTP 503 — HTTP 503
 - **Kelly Divine** — HTTP 503 — HTTP 503
 - **Latina** — HTTP 444 — HTTP 444
@@ -1218,134 +1216,137 @@ None.
 - **Penthouse Reality TV** — HTTP 444 — HTTP 444
 - **Penthouse TV** — HTTP 444 — HTTP 444
 - **Pink Erotic 1** — HTTP 444 — HTTP 444
+- **Pink Erotic 5** — HTTP 429 — HTTP 429
 - **Pink Erotic 5** — HTTP 444 — HTTP 444
 - **PORNBOX 4K: BAEB** — HTTP 503 — HTTP 503
-- **PORNBOX 4K: GIRL CUM** — HTTP 503 — HTTP 503
 - **PORNBOX 4K: JAYS POV** — HTTP 503 — HTTP 503
+- **PORNBOX 4K: LUBED PORN** — HTTP 503 — HTTP 503
 - **PORNBOX 4K: NANNY SPY** — HTTP 503 — HTTP 503
 - **PORNBOX 4K: SPANK MONSTER** — HTTP 503 — HTTP 503
 - **PORNBOX 4K: SPY FAM** — HTTP 503 — HTTP 503
-- **PORNBOX 4K: TINY** — HTTP 503 — HTTP 503
+- **PORNBOX GAY: BEEFCAKE HUNTER** — HTTP 503 — HTTP 503
 - **PORNBOX GAY: BOY FUN** — HTTP 503 — HTTP 503
-- **PORNBOX GAY: MAN** — HTTP 503 — HTTP 503
-- **PORNBOX: 1111 CUSTOMS** — HTTP 503 — HTTP 503
 - **PORNBOX: ADULT TIME** — HTTP 503 — HTTP 503
+- **PORNBOX: ALEX LEGEND** — HTTP 503 — HTTP 503
 - **PORNBOX: ALL GROUP SEX** — HTTP 503 — HTTP 503
+- **PORNBOX: AMATEUR EURO** — HTTP 503 — HTTP 503
 - **PORNBOX: ASIAN FOOTJOB** — HTTP 503 — HTTP 503
 - **PORNBOX: ATK GIRLFRIENDS** — HTTP 503 — HTTP 503
-- **PORNBOX: AV TAXI** — HTTP 503 — HTTP 503
 - **PORNBOX: BABES** — HTTP 503 — HTTP 503
 - **PORNBOX: BIG BOOTY CITY** — HTTP 503 — HTTP 503
 - **PORNBOX: BLACKED** — HTTP 503 — HTTP 503
-- **PORNBOX: BRATTY SIS** — HTTP 503 — HTTP 503
+- **PORNBOX: BLOW ME POV** — HTTP 503 — HTTP 503
+- **PORNBOX: BOX OF PORN** — HTTP 503 — HTTP 503
 - **PORNBOX: BRAZZERS** — HTTP 503 — HTTP 503
+- **PORNBOX: CASTING COUCH** — HTTP 503 — HTTP 503
 - **PORNBOX: DDF BUSTY** — HTTP 503 — HTTP 503
-- **PORNBOX: DEEPER** — HTTP 503 — HTTP 503
 - **PORNBOX: DIGITAL PLAYGROUND** — HTTP 503 — HTTP 503
 - **PORNBOX: DOG HOUSE** — HTTP 503 — HTTP 503
 - **PORNBOX: DOGFART NETWORK** — HTTP 503 — HTTP 503
 - **PORNBOX: DORCEL CLUB** — HTTP 503 — HTTP 503
-- **PORNBOX: DREAMROOM** — HTTP 503 — HTTP 503
+- **PORNBOX: EXOTIC** — HTTP 503 — HTTP 503
 - **PORNBOX: FAKE HOSTEL** — HTTP 503 — HTTP 503
+- **PORNBOX: FAKE TAXI** — HTTP 503 — HTTP 503
+- **PORNBOX: FAMILY STROKES** — HTTP 503 — HTTP 503
 - **PORNBOX: FAMILY SWAP XXX** — HTTP 503 — HTTP 503
 - **PORNBOX: FAPADOO** — HTTP 503 — HTTP 503
-- **PORNBOX: FILTHY KINGS** — HTTP 503 — HTTP 503
 - **PORNBOX: FIRST ANAL QUEST** — HTTP 503 — HTTP 503
 - **PORNBOX: FIRST CLASS POV** — HTTP 503 — HTTP 503
 - **PORNBOX: FIT 18** — HTTP 503 — HTTP 503
-- **PORNBOX: GANGBANG CREAMPIE** — HTTP 503 — HTTP 503
 - **PORNBOX: HENTAINED** — HTTP 503 — HTTP 503
 - **PORNBOX: HER LIMIT** — HTTP 503 — HTTP 503
 - **PORNBOX: HOLED** — HTTP 503 — HTTP 503
 - **PORNBOX: HORNY DREAM BABEZ** — HTTP 503 — HTTP 503
-- **PORNBOX: HORNY HOSTEL** — HTTP 503 — HTTP 503
+- **PORNBOX: HORNY HOSTEL** — HTTP 429 — HTTP 429
 - **PORNBOX: HOT WIFE XXX** — HTTP 503 — HTTP 503
-- **PORNBOX: HUSSIE PASS** — HTTP 429 — HTTP 429
-- **PORNBOX: INTERRACIAL PASS** — HTTP 503 — HTTP 503
+- **PORNBOX: HUSSIE PASS** — HTTP 503 — HTTP 503
+- **PORNBOX: JOI BABES** — HTTP 503 — HTTP 503
 - **PORNBOX: KINKY FAMILY** — HTTP 429 — HTTP 429
-- **PORNBOX: KINKY INLAWS** — HTTP 429 — HTTP 429
+- **PORNBOX: KINKY SPA** — HTTP 429 — HTTP 429
 - **PORNBOX: LETHAL TEENS** — HTTP 503 — HTTP 503
 - **PORNBOX: LETS DOE IT** — HTTP 503 — HTTP 503
+- **PORNBOX: LIFE SELECTOR** — HTTP 503 — HTTP 503
 - **PORNBOX: LUBED** — HTTP 503 — HTTP 503
-- **PORNBOX: MAMACITAZ** — HTTP 503 — HTTP 503
-- **PORNBOX: MANO JOB** — HTTP 429 — HTTP 429
-- **PORNBOX: MASSAGE ROOMS** — HTTP 429 — HTTP 429
-- **PORNBOX: MAX J** — HTTP 503 — HTTP 503
+- **PORNBOX: LW PRODUCTIONS** — HTTP 503 — HTTP 503
+- **PORNBOX: MANO JOB** — HTTP 503 — HTTP 503
 - **PORNBOX: MOFOS** — HTTP 429 — HTTP 429
-- **PORNBOX: MOM XXX** — HTTP 503 — HTTP 503
+- **PORNBOX: MOM TEACH SEX** — HTTP 429 — HTTP 429
+- **PORNBOX: MOM XXX** — HTTP 429 — HTTP 429
 - **PORNBOX: MY 18 TEENS** — HTTP 429 — HTTP 429
 - **PORNBOX: MY FAMILY PIES** — HTTP 429 — HTTP 429
 - **PORNBOX: MY LIFE IN MIAMI** — HTTP 429 — HTTP 429
-- **PORNBOX: MY PERVY FAMILY** — HTTP 503 — HTTP 503
+- **PORNBOX: MY PERVY FAMILY** — HTTP 429 — HTTP 429
 - **PORNBOX: MYLF** — HTTP 429 — HTTP 429
 - **PORNBOX: NEW SENSATIONS** — HTTP 429 — HTTP 429
-- **PORNBOX: NUBILE FILMS** — HTTP 429 — HTTP 429
-- **PORNBOX: PASSION** — HTTP 503 — HTTP 503
+- **PORNBOX: NF BUSTY** — HTTP 429 — HTTP 429
+- **PORNBOX: PASSION** — HTTP 429 — HTTP 429
 - **PORNBOX: PERV CITY** — HTTP 503 — HTTP 503
 - **PORNBOX: PERV MOM** — HTTP 429 — HTTP 429
-- **PORNBOX: PORN WORLD HARDCORE** — HTTP 429 — HTTP 429
-- **PORNBOX: POV MASTERS** — HTTP 429 — HTTP 429
-- **PORNBOX: PRIVATE** — HTTP 503 — HTTP 503
+- **PORNBOX: PORN WORLD HARDCORE** — HTTP 503 — HTTP 503
+- **PORNBOX: PORNHOCHIC** — HTTP 503 — HTTP 503
+- **PORNBOX: PRIVATE** — HTTP 429 — HTTP 429
 - **PORNBOX: PUBA** — HTTP 429 — HTTP 429
-- **PORNBOX: PUBLIC AGENT** — HTTP 429 — HTTP 429
-- **PORNBOX: PURE MATURE** — HTTP 503 — HTTP 503
-- **PORNBOX: RAW ATTACK** — HTTP 429 — HTTP 429
-- **PORNBOX: REALITY JUNKIES** — HTTP 503 — HTTP 503
+- **PORNBOX: PUBLIC AGENT** — HTTP 503 — HTTP 503
+- **PORNBOX: RAW ATTACK** — HTTP 503 — HTTP 503
+- **PORNBOX: REALITY JUNKIES** — HTTP 429 — HTTP 429
 - **PORNBOX: REALITY KINGS** — HTTP 429 — HTTP 429
-- **PORNBOX: SHE IS NERDY** — HTTP 429 — HTTP 429
+- **PORNBOX: SHAGGING MOMS** — HTTP 429 — HTTP 429
+- **PORNBOX: SHE IS NERDY** — HTTP 503 — HTTP 503
 - **PORNBOX: SLIM** — HTTP 429 — HTTP 429
 - **PORNBOX: SOFIE MARIE XXX** — HTTP 503 — HTTP 503
-- **PORNBOX: STROKIES** — HTTP 503 — HTTP 503
+- **PORNBOX: STROKIES** — HTTP 429 — HTTP 429
 - **PORNBOX: SUGAR BABES TV** — HTTP 429 — HTTP 429
+- **PORNBOX: SWEET SINNER** — HTTP 503 — HTTP 503
+- **PORNBOX: SWEETHEART PORN** — HTTP 429 — HTTP 429
 - **PORNBOX: THE WHITE BOXXX** — HTTP 429 — HTTP 429
-- **PORNBOX: TRUE AMATEURS** — HTTP 503 — HTTP 503
-- **PORNBOX: TWISTY** — HTTP 429 — HTTP 429
+- **PORNBOX: TRUE AMATEURS** — HTTP 429 — HTTP 429
 - **Pure Babes** — HTTP 444 — HTTP 444
+- **Pure Taboo** — HTTP 503 — HTTP 503
 - **Rated** — HTTP 503 — HTTP 503
-- **Rated 3** — HTTP 503 — HTTP 503
 - **Real Wife Stories** — HTTP 503 — HTTP 503
 - **Reality Kings** — HTTP 503 — HTTP 503
 - **Riley Reid** — HTTP 503 — HTTP 503
-- **Sexto Sento** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: ABELLA DANGER** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: ADRIANA CHECHIK** — HTTP 429 — HTTP 429
-- **STARS EXCLUSIVE: ALINA LOPEZ** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: ALINA LOPEZ** — HTTP 429 — HTTP 429
+- **STARS EXCLUSIVE: ANGELA WHITE** — HTTP 429 — HTTP 429
 - **STARS EXCLUSIVE: ARIANA MARIE** — HTTP 429 — HTTP 429
 - **STARS EXCLUSIVE: AUGUST AMES** — HTTP 429 — HTTP 429
-- **STARS EXCLUSIVE: AUTUMN FALLS** — HTTP 429 — HTTP 429
-- **STARS EXCLUSIVE: BRANDI LOVE** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: AUTUMN FALLS** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: BLAKE BLOSSOM** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: DANI DANIELS** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: ELSA JEAN** — HTTP 503 — HTTP 503
-- **STARS EXCLUSIVE: EMILY WILLIS** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: GINA VALENTINA** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: LANA RHOADES** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: LENA PAUL** — HTTP 429 — HTTP 429
 - **STARS EXCLUSIVE: LISA ANN** — HTTP 503 — HTTP 503
-- **STARS EXCLUSIVE: MADISON IVY** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: MIA MALKOVA** — HTTP 429 — HTTP 429
 - **STARS EXCLUSIVE: NICOLE ANISTON** — HTTP 429 — HTTP 429
-- **STARS EXCLUSIVE: RILEY REID** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: RILEY REID** — HTTP 429 — HTTP 429
 - **STARS EXCLUSIVE: UMA JOLIE** — HTTP 429 — HTTP 429
 - **Swallowed** — HTTP 503 — HTTP 503
-- **Tiny** — HTTP 503 — HTTP 503
+- **Teen Red TV** — HTTP 503 — HTTP 503
 - **True Anal** — HTTP 503 — HTTP 503
 - **Uniform** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: BIGTITTYGOTHEGG** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: CHERRY GRACE** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: CHESSIE RAE** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: CARLACUTE** — HTTP 429 — HTTP 429
+- **VERIFIED AMATEURS: CHERRY GRACE** — HTTP 429 — HTTP 429
 - **VERIFIED AMATEURS: DIANA DANIELS** — HTTP 429 — HTTP 429
-- **VERIFIED AMATEURS: ELLA KOJIRO** — HTTP 429 — HTTP 429
-- **VERIFIED AMATEURS: KRISS KISS** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: LEAH MEOW** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: ELLA KOJIRO** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: KRISS KISS** — HTTP 429 — HTTP 429
+- **VERIFIED AMATEURS: LEAH MEOW** — HTTP 429 — HTTP 429
+- **VERIFIED AMATEURS: LUXURYGIRL** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: MIKANIKA69** — HTTP 429 — HTTP 429
-- **VERIFIED AMATEURS: MINI DIVA** — HTTP 429 — HTTP 429
 - **VERIFIED AMATEURS: MOLLYREDWOLF** — HTTP 429 — HTTP 429
 - **VERIFIED AMATEURS: NOFACEGIRL** — HTTP 429 — HTTP 429
-- **VERIFIED AMATEURS: NOTSOAMATEUR** — HTTP 429 — HTTP 429
+- **VERIFIED AMATEURS: NOTSOAMATEUR** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: NYNA FERRAGNI** — HTTP 429 — HTTP 429
-- **VERIFIED AMATEURS: PURPLE BITCH** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: PAMSNUSNU** — HTTP 429 — HTTP 429
+- **VERIFIED AMATEURS: SECRETCRUSH** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: SHAIDEN ROUGE** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: SOLAZOLA** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: SOLAZOLA** — HTTP 429 — HTTP 429
 - **VERIFIED AMATEURS: TESSA WINTERS** — HTTP 429 — HTTP 429
-- **VERIFIED AMATEURS: TINNA ANGEL** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: YINYLEON** — HTTP 503 — HTTP 503
-- **Violet Myers** — HTTP 503 — HTTP 503
+- **Violet Myers** — HTTP 429 — HTTP 429
 - **Vivid TV Europe** — HTTP 444 — HTTP 444
 - **Vixen** — HTTP 444 — HTTP 444
