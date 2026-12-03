@@ -1,6 +1,6 @@
 # Cross-Playlist Metadata Backfill
 
-Generated: **2026-12-02T18:36:49+00:00**
+Generated: **2026-12-03T00:22:31+00:00**
 
 ## Source playlist fingerprints
 
@@ -15,7 +15,7 @@ The script does not modify tvg-id, tvg-name, tvg-logo, tvg-chno, group-title, st
 | Playlist | Entries changed | Country fields filled | Language fields filled/corrected | Language corrections | Channel IDs filled | Country-group fills | Language marked undetermined | Active entries still missing either field | Stream URL inventory | SHA-256 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
 | IPTV-Playlist.m3u | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 25 | unchanged (34d7fd37e79c...) | 3d9508fa6417ae54cef4ff7a56aeb630c938a689ac8e609e183282967dfa1836 |
-| International-Playlist.m3u | 46 | 2 | 36 | 26 | 14 | 0 | 6 | 327 | unchanged (ee4f0df2a57c...) | 1869b85aac509a8869a2f9b7a7ed37d9b98904a58a4ea0eb7ddc6d169930bc91 |
+| International-Playlist.m3u | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 327 | unchanged (ee4f0df2a57c...) | 1869b85aac509a8869a2f9b7a7ed37d9b98904a58a4ea0eb7ddc6d169930bc91 |
 
 ## Policy
 
