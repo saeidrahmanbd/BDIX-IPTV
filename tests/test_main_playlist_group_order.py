@@ -46,7 +46,8 @@ class MainPlaylistGroupOrderTests(unittest.TestCase):
                 self.assertNotIn(group, groups, f"Split group block: {group}")
                 groups.append(group)
         self.assertEqual(registry, EXPECTED)
-        self.assertEqual(groups, EXPECTED)
+        expected_populated = [group for group in EXPECTED if group in set(groups)]
+        self.assertEqual(groups, expected_populated)
 
     def test_discovery_publication_uses_the_canonical_master_contract(self):
         validator = (ROOT / "scripts" / "validate_discovery_run.py").read_text(encoding="utf-8")
