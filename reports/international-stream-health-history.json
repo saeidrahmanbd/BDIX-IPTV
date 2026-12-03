@@ -39832,13 +39832,13 @@
       "tvg_id": "ShansonTV.ru",
       "country": "RU",
       "original_group": "Backup",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-03",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-27",
-      "consecutive_inconclusive": 6
+      "last_ok_date": "2026-12-03",
+      "consecutive_inconclusive": 0
     },
     "e365b3d52428091702393fb967df9ae74d1418d2c4ed8bccc4da95707429e357": {
       "name": "Shanson TV",
