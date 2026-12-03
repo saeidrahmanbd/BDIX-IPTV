@@ -930,6 +930,7 @@ DIRECT_LOGO_HINTS = {
     "Genie K-Movie": {
         "url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US200001137_20260819T010646SQUARE.png",
         "format": "PNG",
+        "referer": "https://www.samsungtvplus.com/",
         "page": "https://i.mjh.nz/SamsungTVPlus/us.xml",
         "source": "Samsung TV Plus US artwork for the exact US200001137 channel identity",
         "license": "Samsung/channel brand artwork; source attribution only, rights remain with owner",
