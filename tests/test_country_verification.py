@@ -22,18 +22,18 @@ class CountryVerificationTests(unittest.TestCase):
         self.assertEqual((verdict.country, verdict.basis), ("PK", "id"))
         self.assertFalse(cv.verify_country({"tvg-id": "ARYMusic.pk"}, "ARY Music", feed_country="IN").ok)
 
-    def test_ten_tv_prime_custom_id_is_verified_as_indian(self):
+    def test_prime_tv_custom_id_is_verified_as_indian(self):
         a = {
             "tvg-id": "custom.tentvprime",
             "channel-id": "custom.tentvprime",
             "tvg-country": "IN",
             "tvg-language": "ben",
         }
-        verdict = cv.verify_country(a, "Ten TV Prime")
+        verdict = cv.verify_country(a, "Prime TV")
         self.assertEqual((verdict.country, verdict.basis), ("IN", "curated-exact-id-override"))
-        self.assertFalse(cv.verify_country({**a, "tvg-country": "BD"}, "Ten TV Prime").ok)
-        self.assertFalse(cv.verify_country(a, "Ten TV Prime", feed_country="BD").ok)
-        self.assertFalse(cv.verify_country({**a, "tvg-id": "custom.other", "channel-id": "custom.other"}, "Ten TV Prime").ok)
+        self.assertFalse(cv.verify_country({**a, "tvg-country": "BD"}, "Prime TV").ok)
+        self.assertFalse(cv.verify_country(a, "Prime TV", feed_country="BD").ok)
+        self.assertFalse(cv.verify_country({**a, "tvg-id": "custom.other", "channel-id": "custom.other"}, "Prime TV").ok)
 
     def test_indian_bangla_primary_playlist_classification(self):
         root = Path(__file__).resolve().parent.parent
@@ -41,7 +41,7 @@ class CountryVerificationTests(unittest.TestCase):
             "JTV Bangla": ("JTVBangla.in@SD", "IN", "Indian Bangla"),
             # Channel identity is verified as Indian Bengali, but this exact
             # provider-encoded stream remains in the manual Review queue.
-            "Ten TV Prime": ("custom.tentvprime", "IN", "Review"),
+            "Prime TV": ("custom.tentvprime", "IN", "Review"),
             "Jalsha Bangla BD": ("JalshaBanglaBD.bd", "BD", "Bangladesh"),  # Current maintained BD primary feed.
         }
         for channel, (channel_id, country, group) in expected.items():
