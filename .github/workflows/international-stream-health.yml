@@ -153,9 +153,31 @@ jobs:
               exit 0
             fi
           done
-          echo "current=true" >> "$GITHUB_OUTPUT"
           git reset --hard origin/main
           git clean -fd
+          # Workflow-run callbacks caused by report-only/code-only commits should
+          # not re-probe 4,000 streams when the published health report already
+          # fingerprints the exact current International playlist. Scheduled
+          # daily probes always run, even when the playlist bytes are unchanged.
+          if [[ "${GITHUB_EVENT_NAME}" != "schedule" ]]; then
+            if python - <<'PY'
+          import hashlib
+          import re
+          from pathlib import Path
+          playlist = Path("International-Playlist.m3u").read_bytes()
+          report = Path("reports/international-stream-health.md")
+          text = report.read_text(encoding="utf-8") if report.is_file() else ""
+          match = re.search(r"International-Playlist\\.m3u SHA-256:\\s*\\*\\*([0-9a-f]{64})\\*\\*", text)
+          current = hashlib.sha256(playlist).hexdigest()
+          raise SystemExit(0 if match and match.group(1) == current else 1)
+          PY
+            then
+              echo "current=false" >> "$GITHUB_OUTPUT"
+              echo "::notice::Skipping redundant health callback; the published report already matches the current International playlist fingerprint."
+              exit 0
+            fi
+          fi
+          echo "current=true" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         if: steps.revision.outputs.current == 'true'
         with:
