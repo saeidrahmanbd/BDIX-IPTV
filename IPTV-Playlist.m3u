@@ -124,7 +124,7 @@ https://app.ncare.live/live-orgin/nrb-eu.stream/playlist.m3u8
 https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
 #EXTINF:-1 tvg-id="NTVEurope.bd" tvg-name="NTV Europe" tvg-logo="logos/ntv-europe.png" tvg-chno="56" channel-id="NTVEurope.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",NTV Europe
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
-#EXTINF:-1 channel-id="custom.tentvprime" tvg-logo="logos/ten-tv-prime.png" tvg-id="custom.primetv" tvg-name="Prime TV" tvg-language="ben" tvg-country="BD" group-title="Bangladesh",Prime TV
+#EXTINF:-1 channel-id="custom.tentvprime" tvg-logo="logos/ten-tv-prime.png" tvg-id="custom.tentvprime" tvg-name="Ten TV Prime" tvg-language="ben" tvg-country="IN" group-title="Review",Prime TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ProbashiTV.bd" tvg-name="Probashi TV" tvg-logo="logos/probashi-tv.png" tvg-chno="57" channel-id="ProbashiTV.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Probashi TV
 http://158.69.24.53:8080/probashi_tv/index.m3u8
@@ -182,7 +182,7 @@ https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8
 https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8
 #EXTINF:-1 tvg-id="MONTVBangla.in" tvg-name="Mon Bangla" tvg-logo="logos/mon-bangla-4a53249503.png" tvg-chno="86" channel-id="MONTVBangla.in" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Mon Bangla
 http://115.187.41.216:8080/hls/montvbangla/index.m3u8
-#EXTINF:-1 channel-id="NK TV Bangla" tvg-logo="logos/nk-tv-bangla.png" tvg-id="NK TV Bangla" tvg-name="NK TV Bangla" tvg-chno="890" tvg-language="ben" tvg-country="BD" group-title="Indian Bangla",NK TV Bangla
+#EXTINF:-1 channel-id="NK TV Bangla" tvg-logo="logos/nk-tv-bangla.png" tvg-id="NK TV Bangla" tvg-name="NK TV Bangla" tvg-chno="890" tvg-language="ben" tvg-country="BD" group-title="Review",NK TV Bangla
 https://cdn.pishow.tv/ott/live/10012/master.m3u8
 #EXTINF:-1 tvg-id="OrangeBanglaTV.in@SD" tvg-name="Orange Bangla TV" tvg-logo="logos/orange-bangla-tv.png" tvg-chno="87" channel-id="OrangeBanglaTV.in@SD" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Orange Bangla TV
 https://cdn.pishow.tv/ott/live/1499/master.m3u8
