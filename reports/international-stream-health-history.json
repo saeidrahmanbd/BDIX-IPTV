@@ -5257,10 +5257,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-03",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "consecutive_inconclusive": 3,
-      "last_ok_date": "2026-11-30"
+      "consecutive_inconclusive": 0,
+      "last_ok_date": "2026-12-03"
     },
     "91297ad9fe9435b3a2ee1c7d600ef32a77a97df47266b90219713a35166de604": {
       "name": "Sooriyan TV",
