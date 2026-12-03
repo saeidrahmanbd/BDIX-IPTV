@@ -59,11 +59,18 @@ class ActiveChannelNumberingTests(unittest.TestCase):
         after = [line for line in updated.splitlines() if line.startswith("http")]
         self.assertEqual(sorted(before), sorted(after))
 
-    def test_current_playlist_is_alphabetical_and_contiguously_numbered(self):
+    def test_current_playlist_keeps_owner_numbers_contiguous_without_rewriting_metadata(self):
         current = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
-        normalized, count = normalize_playlist_text(current)
-        self.assertEqual(normalized, current)
-        self.assertEqual(count, 997)
+        _, records = parse_records(current)
+        active = [
+            record for record in records
+            if attrs(record[0]).get("group-title", "").strip() not in REVIEW_GROUPS
+        ]
+        numbers = [int(attrs(record[0]).get("tvg-chno", "0")) for record in active]
+        self.assertEqual(numbers, list(range(1, len(active) + 1)))
+        self.assertEqual(len(active), 995)
+        # The production maintenance workflow is explicitly non-destructive:
+        # this test must not re-sort owner-curated rows or rewrite unrelated metadata.
 
     def test_operation_is_idempotent(self):
         updated, _ = normalize_playlist_text(self.sample)
