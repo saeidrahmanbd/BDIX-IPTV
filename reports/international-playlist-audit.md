@@ -8,9 +8,9 @@
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
 - Backup, Review and protected holding rows examined: 1647
-- Pre-existing Review rows preserved: **1032**
+- Pre-existing Review rows preserved: **1031**
 - Protected/legacy rows quarantined in Review: **1**
-- Matching alternate streams retained in Backup: 605
+- Matching alternate streams retained in Backup: 606
 - True orphan Backup rows evaluated: 9
 - Eligible orphan Backup rows promoted to primary: 0
 - Clearly identified Adult orphans restored to Adult: 0
@@ -89,7 +89,7 @@
 - Uzbekistan: 5
 - Venezuela: 5
 - Vietnam: 11
-- Review: 1047
-- Backup: 605
+- Review: 1046
+- Backup: 606
 - Adult: 392
 - Fashion TV: 1

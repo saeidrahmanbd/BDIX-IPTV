@@ -4500,8 +4500,6 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8
 https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8
 #EXTINF:-1 tvg-id="CinePremium.us@SD" channel-id="CinePremium.us@SD" tvg-language="spa" tvg-logo="logos/cine-premium-1080p.png" tvg-country="US" tvg-content="Movies" group-title="Review" tvg-name="Cine Premium",Cine Premium
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinepremium.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="CineSony.us@SD" tvg-language="eng;spa" channel-id="CineSony.us@SD" tvg-logo="logos/cine-sony-720p-c27cf4bb09.png" tvg-country="US" tvg-content="Movies" group-title="Review" tvg-name="Cine Sony",Cine Sony
-https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="CineTerror.us@US" channel-id="CineTerror.us@US" tvg-language="por;spa" tvg-logo="logos/cine-terror.png" tvg-country="US" tvg-content="Movies" group-title="Review" tvg-name="Cine Terror",Cine Terror
 https://jmp2.uk/plu-5d8d180092e97a5e107638d3.m3u8
 #EXTINF:-1 tvg-id="CineTerror.us@LatAm" channel-id="CineTerror.us@LatAm" tvg-language="und" tvg-logo="logos/cine-terror-latam.png" tvg-country="US" tvg-content="Movies" group-title="Review" tvg-name="Cine Terror LatAm",Cine Terror LatAm
@@ -6426,6 +6424,8 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8
 #EXTINF:-1 tvg-id="Choppertown.us" channel-id="Choppertown.us" tvg-language="eng" tvg-logo="logos/choppertown.png" tvg-country="US" group-title="Backup" tvg-name="Choppertown",Choppertown
 https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="CineSony.us@SD" tvg-language="eng;spa" channel-id="CineSony.us@SD" tvg-logo="logos/cine-sony-720p-c27cf4bb09.png" tvg-country="US" group-title="Backup" tvg-name="Cine Sony",Cine Sony
+https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="CinePlus.ua@SD" tvg-language="und" channel-id="CinePlus.ua@SD" tvg-logo="logos/cine-plus-54bc891b49.png" tvg-country="UA" group-title="Backup" tvg-name="Cine+",Cine+
 http://777905.live.tvstitch.com/playlist.m3u8?master=567&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2gzMy90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1MjM2MiZzdD12bmp2elZKY2JtUndKMkFzY1l0UWpR
 #EXTINF:-1 tvg-id="CinePlusHit.ua@SD" tvg-language="und" channel-id="CinePlusHit.ua@SD" tvg-logo="logos/cine-plus-hit-9c94876b05.png" tvg-country="UA" group-title="Backup" tvg-name="Cine+ Hit",Cine+ Hit
