@@ -1,6 +1,6 @@
 # Update Report
 
-_Last generated: **2026-12-03 17:31 UTC**_
+_Last generated: **2026-12-03 17:59 UTC**_
 
 Source playlist SHA-256: **0131d84eb38482b48764906691dabdb4bc1eb5510a5c70dc761d2aec79507382**
 
@@ -58,7 +58,7 @@ Source playlist SHA-256: **0131d84eb38482b48764906691dabdb4bc1eb5510a5c70dc761d2
 ## EPG
 - EPG IDs audited: **995**
 - Mapped: **497 (49.9%)**
-- Current/future programme coverage: **447/995 (44.9%)**
+- Current/future programme coverage: **448/995 (45.0%)**
 - No mapping: **498**
 - EPG metric scope: **IPTV-Playlist.m3u published-guide row (verified against both current playlist inventories)**
 - Programme coverage and freshness are measured from the published XMLTV; technical validation checks data integrity, not upstream licensing.
@@ -67,7 +67,7 @@ Source playlist SHA-256: **0131d84eb38482b48764906691dabdb4bc1eb5510a5c70dc761d2
 | Report | Last generated | Input freshness |
 |---|---|---|
 | Playlist audit | **2026-12-03T09:16:48.503106+00:00** | **CURRENT** |
-| EPG coverage / two-playlist inventory | **2026-12-03T17:23:38+00:00** | **CURRENT** |
+| EPG coverage / two-playlist inventory | **2026-12-03T17:59:31+00:00** | **CURRENT** |
 | Stream health | **2026-12-03T09:18:04+00:00** | **CURRENT** |
 | Pre-publish gate | **2026-12-03T09:16:49+00:00** | **CURRENT** |
 

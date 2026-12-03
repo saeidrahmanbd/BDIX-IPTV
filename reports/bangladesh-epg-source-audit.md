@@ -1,6 +1,6 @@
 # Bangladesh EPG Source Audit
 
-Generated: **2026-12-03T17:23:38+00:00**
+Generated: **2026-12-03T17:59:31+00:00**
 
 - Active Bangladesh playlist identities: **83**
 - Identities with a retained source mapping: **5**
