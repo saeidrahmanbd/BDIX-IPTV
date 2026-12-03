@@ -37,8 +37,8 @@ class LogoRepairSourceTests(unittest.TestCase):
         )
 
     def test_image_magic_signature_overrides_mismatched_mime_when_format_is_not_pinned(self):
-        png = b"\\x89PNG\\r\\n\\x1a\\n" + (b"\x00" * 256)
-        jpeg = b"\\xff\\xd8\\xff" + (b"\x00" * 256)
+        png = b"\x89PNG\r\n\x1a\n" + (b"\x00" * 256)
+        jpeg = b"\xff\xd8\xff" + (b"\x00" * 256)
         self.assertTrue(logo_source_catalog.valid_image(png, "image/jpeg"))
         self.assertTrue(logo_source_catalog.valid_image(jpeg, "image/png"))
         self.assertFalse(logo_source_catalog.valid_image(png, "image/jpeg", "JPEG"))
