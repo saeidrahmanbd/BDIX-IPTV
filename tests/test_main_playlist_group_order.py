@@ -46,6 +46,8 @@ class MainPlaylistGroupOrderTests(unittest.TestCase):
                 self.assertNotIn(group, groups, f"Split group block: {group}")
                 groups.append(group)
         self.assertEqual(registry, EXPECTED)
+        self.assertIn("New Channels", registry)
+        self.assertIn("New Backups", registry)
         expected_populated = [group for group in EXPECTED if group in set(groups)]
         self.assertEqual(groups, expected_populated)
 
