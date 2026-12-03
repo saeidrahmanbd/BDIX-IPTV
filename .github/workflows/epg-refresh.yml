@@ -35,6 +35,14 @@ on:
       - tests/test_*epg*.py
   schedule:
     - cron: '7 0 * * *' # 06:07 Asia/Dhaka, after the daily playlist writers
+  # Actions-token commits do not trigger push workflows. Rebuild after both
+  # production writers finish so the guide and its fingerprints use final M3Us.
+  workflow_run:
+    workflows:
+      - "IPTV Playlist Update"
+      - "International Stream Health"
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
     inputs:
       watchdog_recovery:
@@ -72,7 +80,7 @@ jobs:
     needs: daily_guard
     # The scheduled run follows the daily discovery job; manual dispatch is
     # available for an owner-requested immediate refresh.
-    if: ${{ always() && (github.event_name == 'push' || needs.daily_guard.outputs.should_run == 'true') }}
+    if: ${{ always() && (github.event_name == 'push' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success') || needs.daily_guard.outputs.should_run == 'true') }}
     concurrency:
       group: iptv-playlist-main-writer-v5
       queue: max
