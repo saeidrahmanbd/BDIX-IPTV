@@ -124,7 +124,8 @@ class MaintenanceReportOrderTests(unittest.TestCase):
             audit,
         )
         renumber = (ROOT / "scripts" / "renumber_active_channels.py").read_text(encoding="utf-8")
-        self.assertIn("ordered = records", renumber)
+        self.assertIn("rows.sort(key=lambda record:", renumber)
+        self.assertIn("ordered.extend(rows)", renumber)
         self.assertNotIn("primary.sort(", renumber)
         # Structural sorter is intentionally retired: the owner-curated
         # IPTV playlist must never be automatically reordered or regrouped.
