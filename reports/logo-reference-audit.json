@@ -15796,11 +15796,13 @@
       "reports/logo-source-registry.json"
     ],
     "logos/genie-k-drama-1a590e75b051b4aee202.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/genie-k-movie-1e7a8d92b0f8ad90b0fd.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/get-factual.png": [
       "IPTV-Playlist.m3u",
@@ -24700,6 +24702,7 @@
     "logos/aakaash-aath.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/aamar-bangla-42cb7ef19268183f3c72.png": [
@@ -27061,7 +27064,6 @@
     "logos/colors-bangla-hd.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json",
       "scripts/migrate_external_logos_fixed.py"
     ],
@@ -27779,7 +27781,6 @@
     "logos/discovery-hd.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/discovery-kids-latin-america-387f33e092.png": [
@@ -28061,6 +28062,7 @@
     "logos/duronto-tv-2b3c7dd202.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dust-1080p.png": [
@@ -29248,11 +29250,13 @@
       "reports/logo-source-registry.json"
     ],
     "logos/genie-k-drama-1a590e75b051b4aee202.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/genie-k-movie-1e7a8d92b0f8ad90b0fd.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/get-factual.png": [
       "IPTV-Playlist.m3u",
@@ -29420,6 +29424,7 @@
     "logos/green-gold-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/green-tv-1080p.png": [
@@ -30013,7 +30018,6 @@
     "logos/international/cartoon-network-india-720p.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/concert-channel-720p.png": [
@@ -32248,7 +32252,6 @@
     "logos/nick-bangla-26fef2ac19.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -32989,7 +32992,6 @@
     "logos/pogo-576p.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/pogo.png": [
@@ -37557,6 +37559,7 @@
     "logos/wildearth.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/willow-extra.png": [
@@ -37658,6 +37661,7 @@
     "logos/wow-kidz.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/wu-tang-collection-180efd0d49.png": [
