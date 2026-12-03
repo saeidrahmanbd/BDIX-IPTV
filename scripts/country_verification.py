@@ -37,7 +37,7 @@ INDIA_FEED_ID_OVERRIDES = {
 # Owner-confirmed Indian Bengali-language service with a repository-local ID.
 # The Jagobd directory listing is a stream/source listing, not proof of origin.
 INDIA_CUSTOM_ID_OVERRIDES = {
-    "custom.tentvprime": "Ten TV Prime",
+    "custom.tentvprime": "Prime TV",
 }
 
 QUALITY = {"uhd", "fhd", "hd", "sd", "4k", "1080p", "720p", "576p", "480p", "360p", "240p"}
