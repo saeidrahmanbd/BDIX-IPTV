@@ -173,13 +173,13 @@ class LogoRepairSourceTests(unittest.TestCase):
 
     def test_new_official_logo_sources_are_exact_and_attributed(self):
         direct = logo_source_catalog.DIRECT_LOGO_HINTS
-        self.assertEqual(direct["RiC today"]["url"], "https://www.yfe.tv/storage/2024/06/RiC.today_-uai-2064x2695.png")
-        self.assertEqual(direct["RiC today"]["format"], "PNG")
+        self.assertEqual(direct["RiC today"]["url"], "https://www.dwdl.de/images/1612969583_rictoday.jpg")
+        self.assertEqual(direct["RiC today"]["format"], "JPG")
         self.assertEqual(direct["Comedy Tadka"]["url"], "https://blr1.vultrobjects.com/images/trademark/6309201/imageshrine/87714ed108b8a456e0ee3c50185f2c49.jpg")
         self.assertEqual(direct["Comedy Tadka"]["format"], "JPG")
         self.assertIn("2724565-comedy-tadka", direct["Comedy Tadka"]["page"])
         self.assertIn("Sarthak Entertainment", direct["Comedy Tadka"]["source"])
-        self.assertIn("yfe.tv/sender/ric-today", direct["RiC today"]["page"])
+        self.assertIn("dwdl.de/nachrichten/81489", direct["RiC today"]["page"])
         self.assertIn("Your Family Entertainment", direct["RiC today"]["source"])
         self.assertEqual(direct["Arena Life"]["url"], "https://www.cem.bg/files/176457840753645.png")
         self.assertNotIn("Sky Sport LaLiga", direct)  # TVCL file is community-uploaded, not an official broadcaster asset.
@@ -441,7 +441,7 @@ class LogoRepairSourceTests(unittest.TestCase):
             "Unchained TV": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/gjwmjv.png",
             "Urban Action": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/urban-action.png",
             "Oye Music": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/f61c3b5bb79f9be2c6ac08a6f93fa59e.png",
-            "Genie K-Drama": "https://tvpnlogous.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2000012KX_20260819T010653SQUARE.png",
+            "Genie K-Drama": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2000012KX_20260819T010653SQUARE.png",
             "Genie K-Movie": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US200001137_20260819T010646SQUARE.png",
             "Popflix": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBAJ400045P5_20250107T025757SQUARE.png",
             "Wipeout Xtra Powered by Banijay": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD3000001QB_20250107T030832SQUARE.png",
