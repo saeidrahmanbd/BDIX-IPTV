@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-03T04:02:47+00:00**
-Source playlist SHA-256: **182e180eee6feb9ed4d2787a74611c7b0f995cf8f64ef66c0e7e9d43b20949c4**
+Generated: **2026-12-03T04:11:40+00:00**
+Source playlist SHA-256: **c752241de50e1e795d622d1db4199140fe38fbf627bb4d0fccbc13e551484f64**
 
 Status: **PASS**
 
@@ -20,13 +20,13 @@ Status: **PASS**
 - New/changed duplicate primary channel numbers (blocking): **0**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
 - Permanently banned channel entries across all IPTV groups: **0**
-- Primary entries missing channel numbers: **22**
+- Primary entries missing channel numbers: **21**
 - Primary channel-number sequence issues (non-blocking; existing row order is protected): **183**
 - Numbered review entries: **40**
 - Same-ID metadata name conflicts: **4**
 - Orphan Backup entries: **11**
 - Active rows with incomplete required metadata: **38**
-- tvg-id/channel-id inconsistencies: **1**
+- tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **14**
 - Raw resolution/geoblock name tags: **13**
 - Missing logos in active groups: **9**
@@ -60,9 +60,8 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 - pre-existing duplicate primary identities preserved unchanged: 3
 - orphan Backup entries awaiting owner review: 11
 - active entries with incomplete identity/country/logo metadata: 38
-- tvg-id/channel-id inconsistencies: 1
 - entries missing tvg-language: 14
-- primary entries missing tvg-chno: 22
+- primary entries missing tvg-chno: 21
 - Backup/Review/discovery entries still numbered: 40
 - same-ID metadata name conflicts: 4
 - raw resolution/geoblock tags in channel names: 13

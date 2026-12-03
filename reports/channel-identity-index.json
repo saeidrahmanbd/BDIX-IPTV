@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T04:04:02+00:00",
+  "generated": "2026-12-03T04:12:56+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -3926,20 +3926,6 @@
       "primary": 1,
       "backup": 0
     },
-    "custom.primetv": {
-      "names": [
-        "Prime TV"
-      ],
-      "ids": [
-        "custom.primetv"
-      ],
-      "groups": [
-        "Bangladesh"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "custom.quran": {
       "names": [
         "Quran"
@@ -4319,6 +4305,20 @@
       "streams": 2,
       "primary": 1,
       "backup": 1
+    },
+    "custom.tentvprime": {
+      "names": [
+        "Ten TV Prime"
+      ],
+      "ids": [
+        "custom.tentvprime"
+      ],
+      "groups": [
+        "Review"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "custom.tntsportspremium": {
       "names": [
@@ -9730,7 +9730,7 @@
         "nk tv bangla"
       ],
       "groups": [
-        "Indian Bangla"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -14771,7 +14771,7 @@
         "zbcartoon.in"
       ],
       "groups": [
-        "Review"
+        "Kids"
       ],
       "streams": 1,
       "primary": 1,

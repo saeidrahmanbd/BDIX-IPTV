@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-03T04:02:46.684333+00:00**
-Source playlist SHA-256: **182e180eee6feb9ed4d2787a74611c7b0f995cf8f64ef66c0e7e9d43b20949c4**
+Generated: **2026-12-03T04:11:39.625139+00:00**
+Source playlist SHA-256: **c752241de50e1e795d622d1db4199140fe38fbf627bb4d0fccbc13e551484f64**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -26,13 +26,13 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Potential near-duplicate primary name groups (review only): **11**
 - Primary channel-number collisions: **0**
 - Primary channel-number sequence issues (review only): **183**
-- Primary entries missing channel numbers: **22**
+- Primary entries missing channel numbers: **21**
 - Primary entries missing tvg-country: **19**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **12**
+- Alphabetical ordering issues: **13**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **10**
@@ -1225,7 +1225,6 @@ None.
 - **Ananda TV** — expected channel number a number above 1263, found 1
 - **Jago News 24** — expected channel number a number above 888, found 41
 - **Star News** — expected channel number a number above 63, found 9
-- **Orange Bangla TV** — expected channel number a number above 890, found 87
 - **Rongeen TV** — expected channel number a number above 899, found 89
 - **Sananda TV** — expected channel number a number above 91, found 36
 - **Tara TV** — expected channel number a number above 824, found 97
@@ -1272,6 +1271,7 @@ None.
 - **See TV** — expected channel number a number above 811, found 402
 - **A Sports** — expected channel number a number above 717, found 606
 - **ACI Sport TV** — expected channel number a number above 1261, found 608
+- **Arena4** — expected channel number a number above 1154, found 719
 
 ## Malformed EXTINF Entries
 
@@ -1292,6 +1292,7 @@ Category block order: OK.
 - **International** — **Tele7music** appears after **Tele Zoukla**
 - **International** — **V2 Beat** appears after **V Classic TV**
 - **International** — **Ócko** appears after **XITE Summer**
+- **Kids** — **ZB Cartoon** appears after **Zoo Moo**
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
 
 ## Suspicious URLs

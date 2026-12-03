@@ -1,14 +1,14 @@
 # Playlist Metadata Normalization
 
-Generated: **2026-12-03T04:04:12+00:00**
-Source playlist SHA-256: **182e180eee6feb9ed4d2787a74611c7b0f995cf8f64ef66c0e7e9d43b20949c4**
+Generated: **2026-12-03T04:13:09+00:00**
+Source playlist SHA-256: **c752241de50e1e795d622d1db4199140fe38fbf627bb4d0fccbc13e551484f64**
 
 Read-only snapshot of the current playlist. It does not apply or imply any metadata changes.
 
 - Complete EXTINF entries: **1622**
-- Active primary entries: **991**
-- Backup / Review / discovery review entries: **631**
-- Active entries missing tvg-chno: **22**
+- Active primary entries: **990**
+- Backup / Review / discovery review entries: **632**
+- Active entries missing tvg-chno: **21**
 - Active entries missing tvg-country: **19**
 - Active entries missing tvg-language: **0**
 - Entries missing tvg-logo: **9**
