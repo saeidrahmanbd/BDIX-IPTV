@@ -276,8 +276,10 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         self.assertLess(maintenance.index("python scripts/backfill_cross_playlist_metadata.py"), maintenance.index("python scripts/validate_international_playlist.py"))
         self.assertLess(maintenance.index("python scripts/maintenance_helpers.py canonicalize-extinf"), maintenance.index("python scripts/validate_international_playlist.py"))
         epg = (root / "epg-refresh.yml").read_text(encoding="utf-8")
-        self.assertNotIn("workflow_run:", epg)
-        self.assertNotIn('"International Stream Health"', epg)
+        self.assertIn("workflow_run:", epg)
+        self.assertIn('"IPTV Playlist Update"', epg)
+        self.assertIn('"International Stream Health"', epg)
+        self.assertIn("github.event.workflow_run.conclusion == 'success'", epg)
 
     def test_international_health_reconciles_country_threshold_after_stream_actions(self):
         workflow = (ROOT / ".github" / "workflows" / "international-stream-health.yml").read_text(encoding="utf-8")
