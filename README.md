@@ -8,7 +8,7 @@
 
 ### Bangla TV · India · Pakistan · Sports · International Channels · XMLTV EPG
 
-BDIX-IPTV is a publicly accessible Bangladesh-focused IPTV M3U/M3U8 playlist project. It maintains Bangla TV, Indian, Pakistani, sports and international channel collections, locally hosted channel logos, structured channel metadata, backup stream references and a shared XMLTV Electronic Programme Guide (EPG) for compatible IPTV players. The repository publishes playlist references; it does not host or retransmit television broadcasts.
+BDIX-IPTV is a publicly accessible Bangladeshi IPTV M3U/M3U8 playlist project. It maintains Bangla TV, Indian, Pakistani, sports and international channel collections, locally hosted channel logos, structured channel metadata, backup stream references and a shared XMLTV Electronic Programme Guide (EPG) for compatible IPTV players. The repository publishes playlist references; it does not host or retransmit television broadcasts.
 
 
 
