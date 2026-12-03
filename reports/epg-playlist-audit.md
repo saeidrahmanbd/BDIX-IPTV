@@ -1,13 +1,13 @@
 # EPG Audit — Published Playlists
 
-Generated: **2026-12-03T03:50:17+00:00**
+Generated: **2026-12-03T08:27:15+00:00**
 
 This report measures the two maintained M3U playlists included in the automated EPG pipeline. This report covers only the two maintained playlists.
 
 | Playlist | Stream entries | Active unique IDs | Mapped IDs | Current/future source schedules | IDs in published guide | IDs with published schedules | No mapping | EPG header |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| IPTV-Playlist.m3u | 1635 | 1010 | 511 | 462 | 511 | 452 | 499 | OK |
-| International-Playlist.m3u | 4101 | 2491 | 923 | 803 | 909 | 812 | 1568 | OK |
+| IPTV-Playlist.m3u | 1620 | 995 | 497 | 448 | 497 | 438 | 498 | OK |
+| International-Playlist.m3u | 4096 | 2448 | 897 | 765 | 883 | 789 | 1551 | OK |
 
 ## Group coverage
 
@@ -17,57 +17,57 @@ This report measures the two maintained M3U playlists included in the automated 
 | Argentina | 10 | 0 | 0 | 10 |
 | Australia | 5 | 3 | 3 | 2 |
 | Austria | 7 | 0 | 0 | 7 |
-| Bangladesh | 78 | 5 | 4 | 73 |
+| Bangladesh | 77 | 5 | 4 | 72 |
 | Brazil | 13 | 9 | 8 | 4 |
 | Bulgaria | 21 | 6 | 4 | 15 |
-| Canada | 30 | 19 | 14 | 11 |
+| Canada | 30 | 19 | 15 | 11 |
 | Chile | 11 | 0 | 0 | 11 |
 | China | 7 | 3 | 3 | 4 |
-| Colombia | 8 | 0 | 0 | 8 |
+| Colombia | 7 | 0 | 0 | 7 |
 | Costa Rica | 9 | 0 | 0 | 9 |
 | Czech Republic | 21 | 12 | 11 | 9 |
-| Documentaries | 58 | 43 | 34 | 15 |
-| Documentary & Wildlife | 97 | 57 | 41 | 40 |
-| Dominican Republic | 14 | 1 | 1 | 13 |
+| Documentaries | 57 | 43 | 34 | 14 |
+| Documentary & Wildlife | 97 | 57 | 35 | 40 |
+| Dominican Republic | 15 | 1 | 1 | 14 |
 | Estonia | 5 | 0 | 0 | 5 |
 | France | 19 | 13 | 11 | 6 |
 | Germany | 73 | 18 | 12 | 55 |
 | Greece | 8 | 2 | 2 | 6 |
 | Hungary | 17 | 7 | 6 | 10 |
-| Indian Bangla | 47 | 35 | 30 | 12 |
-| Indian Entertainment | 270 | 201 | 183 | 69 |
-| Indian Movies | 88 | 63 | 55 | 25 |
-| Indian Music | 77 | 61 | 58 | 16 |
+| Indian Bangla | 44 | 34 | 30 | 10 |
+| Indian Entertainment | 259 | 191 | 176 | 68 |
+| Indian Movies | 84 | 59 | 53 | 25 |
+| Indian Music | 80 | 63 | 58 | 17 |
 | Indonesia | 2 | 0 | 0 | 2 |
-| International | 282 | 82 | 68 | 200 |
+| International | 274 | 77 | 63 | 197 |
 | Iran | 20 | 0 | 0 | 20 |
 | Iraq | 2 | 0 | 0 | 2 |
-| Italy | 19 | 9 | 9 | 10 |
-| Kids | 144 | 78 | 62 | 66 |
+| Italy | 20 | 10 | 10 | 10 |
+| Kids | 140 | 74 | 52 | 66 |
 | Lebanon | 6 | 1 | 0 | 5 |
 | Mexico | 14 | 7 | 4 | 7 |
-| Netherlands | 9 | 3 | 3 | 6 |
+| Netherlands | 11 | 5 | 5 | 6 |
 | North Macedonia | 5 | 0 | 0 | 5 |
 | Pakistani | 28 | 2 | 2 | 26 |
 | Panama | 5 | 0 | 0 | 5 |
 | Paraguay | 5 | 0 | 0 | 5 |
-| Peru | 7 | 0 | 0 | 7 |
-| Poland | 26 | 14 | 11 | 12 |
+| Peru | 6 | 0 | 0 | 6 |
+| Poland | 26 | 14 | 10 | 12 |
 | Portugal | 6 | 2 | 1 | 4 |
-| Religious | 56 | 9 | 9 | 47 |
+| Religious | 58 | 9 | 9 | 49 |
 | Romania | 29 | 9 | 6 | 20 |
-| Russia | 48 | 12 | 12 | 36 |
-| Saudi Arabia | 11 | 0 | 0 | 11 |
+| Russia | 46 | 11 | 9 | 35 |
+| Saudi Arabia | 10 | 0 | 0 | 10 |
 | Singapore | 5 | 0 | 0 | 5 |
 | Slovakia | 3 | 2 | 2 | 1 |
 | Spain | 17 | 4 | 3 | 13 |
-| Sports | 306 | 141 | 126 | 165 |
+| Sports | 299 | 138 | 120 | 161 |
 | Sweden | 49 | 12 | 12 | 37 |
 | Türkiye | 5 | 0 | 0 | 5 |
 | Ukraine | 12 | 4 | 4 | 8 |
 | United Arab Emirates | 5 | 2 | 1 | 3 |
-| United Kingdom | 27 | 11 | 11 | 16 |
-| United States | 153 | 73 | 69 | 80 |
+| United Kingdom | 27 | 13 | 13 | 14 |
+| United States | 151 | 71 | 67 | 80 |
 | Uzbekistan | 3 | 0 | 0 | 3 |
 | Venezuela | 4 | 0 | 0 | 4 |
 | Vietnam | 10 | 0 | 0 | 10 |
@@ -82,5 +82,5 @@ This report measures the two maintained M3U playlists included in the automated 
 
 ## Source Playlist Fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **3d9508fa6417ae54cef4ff7a56aeb630c938a689ac8e609e183282967dfa1836**
-- International-Playlist.m3u SHA-256: **1869b85aac509a8869a2f9b7a7ed37d9b98904a58a4ea0eb7ddc6d169930bc91**
+- IPTV-Playlist.m3u SHA-256: **5547da9dd9d43c00a0c4e6b5f4861814f570627dabda293d39a94ef4cf46851d**
+- International-Playlist.m3u SHA-256: **69e342d0cc1ab00a26f0e9fcaa3642beeafd6218f8f226a8641814a3a9480af9**
