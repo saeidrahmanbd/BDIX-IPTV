@@ -193,7 +193,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
 
 
     def test_existing_country_group_below_five_primary_identities_moves_to_international(self):
-        header = "#EXTM3U\\n#PLAYLIST-STUDIO-NAME: Test\\n"
+        header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
         four = "".join(
             entry(f"Venezuela Movie {i}", "Venezuela", f"http://ve.example/{i}.m3u8",
                   'tvg-country="VE" tvg-content="Movies" ')
