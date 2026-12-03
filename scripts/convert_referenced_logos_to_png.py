@@ -118,21 +118,37 @@ def image_bytes_to_png(raw: bytes, source_extension: str) -> bytes:
             finally:
                 ImageFile.LOAD_TRUNCATED_IMAGES = previous_truncated_setting
 
+    def encode_raster(allow_truncated: bool = False) -> bytes:
+        previous_truncated_setting = ImageFile.LOAD_TRUNCATED_IMAGES
+        try:
+            ImageFile.LOAD_TRUNCATED_IMAGES = allow_truncated
+            with Image.open(io.BytesIO(raw)) as source_image:
+                source_image.seek(0)
+                image = ImageOps.exif_transpose(source_image)
+                image.load()
+                if image.width < 1 or image.height < 1:
+                    raise ValueError("image has invalid dimensions")
+                image.thumbnail((1024, 1024), Image.Resampling.LANCZOS)
+                if image.mode in ("RGBA", "LA") or "transparency" in image.info:
+                    image = image.convert("RGBA")
+                else:
+                    image = image.convert("RGB")
+                output = io.BytesIO()
+                image.save(output, format="PNG", optimize=True)
+                return output.getvalue()
+        finally:
+            ImageFile.LOAD_TRUNCATED_IMAGES = previous_truncated_setting
+
     try:
-        with Image.open(io.BytesIO(raw)) as source_image:
-            source_image.seek(0)
-            image = ImageOps.exif_transpose(source_image)
-            image.load()
-            if image.width < 1 or image.height < 1:
-                raise ValueError("image has invalid dimensions")
-            image.thumbnail((1024, 1024), Image.Resampling.LANCZOS)
-            if image.mode in ("RGBA", "LA") or "transparency" in image.info:
-                image = image.convert("RGBA")
-            else:
-                image = image.convert("RGB")
-            output = io.BytesIO()
-            image.save(output, format="PNG", optimize=True)
-            png = output.getvalue()
+        try:
+            png = encode_raster()
+        except Exception as exc:
+            # The three owner-supplied JPEGs include a truncated RS Sports 2
+            # stream. Retry only that specific recoverable JPEG condition;
+            # the resulting PNG is still fully decoded and verified below.
+            if extension not in {".jpg", ".jpeg"} or "broken data stream" not in str(exc).casefold():
+                raise
+            png = encode_raster(allow_truncated=True)
     except Exception as exc:
         raise ValueError(f"cannot decode {extension} logo: {type(exc).__name__}: {exc}") from exc
 
