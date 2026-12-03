@@ -39,9 +39,8 @@ class CountryVerificationTests(unittest.TestCase):
         root = Path(__file__).resolve().parent.parent
         expected = {
             "JTV Bangla": ("JTVBangla.in@SD", "IN", "Indian Bangla"),
-            # Channel identity is verified as Indian Bengali, but this exact
-            # provider-encoded stream remains in the manual Review queue.
-            "Prime TV": ("custom.tentvprime", "IN", "Review"),
+            # Owner-confirmed Indian Bengali channel; retain in its permanent primary group.
+            "Prime TV": ("custom.tentvprime", "IN", "Indian Bangla"),
             "Jalsha Bangla BD": ("JalshaBanglaBD.bd", "BD", "Bangladesh"),  # Current maintained BD primary feed.
         }
         for channel, (channel_id, country, group) in expected.items():
