@@ -85,6 +85,8 @@ AUTHORIZED_BACKUP_MIGRATIONS = {
     "rajdhanitv": ("https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8", "Bangladesh"),
     "satv": ("https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8", "Bangladesh"),
     "channel52": ("http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
+    "comedycentral": ("https://tvsen3.aynaott.com/5fUWDMxZ/index.m3u8", "International"),
+    "rdssocialtv": ("https://tvsen6.aynaott.com/RDSSocialTV/index.m3u8", "International"),
     # Only verified, reachable Indian feed; all old Review alternatives remain quarantined.
     "animalplanet": ("https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8", "Documentaries"),
     # Repeated non-geographic failures: keep the exact failed alternates in Review.
@@ -100,6 +102,8 @@ AUTHORIZED_MIGRATION_SOURCE_GROUPS = {
     "ptvsports": "Backup",
     "starsportsselect1": "Backup",
     "channel52": "Not Playing",
+    "comedycentral": "Backup",
+    "rdssocialtv": "Backup",
     "animalplanet": "Backup",
     "jatv": "Backup",
     "ddyadagiri": "Backup",
