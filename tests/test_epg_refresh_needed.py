@@ -42,7 +42,10 @@ class EPGRefreshNeededTests(unittest.TestCase):
 
     def test_epg_workflow_runs_once_daily_after_discovery_or_manual_dispatch(self):
         workflow = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
-        self.assertNotIn("workflow_run:", workflow)
+        self.assertIn("workflow_run:", workflow)
+        self.assertIn('"IPTV Playlist Update"', workflow)
+        self.assertIn('"International Stream Health"', workflow)
+        self.assertIn("github.event.workflow_run.conclusion == 'success'", workflow)
         self.assertIn("push:", workflow)
         self.assertIn("- IPTV-Playlist.m3u", workflow)
         self.assertIn("- International-Playlist.m3u", workflow)
