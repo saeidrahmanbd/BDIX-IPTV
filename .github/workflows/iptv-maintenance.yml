@@ -267,6 +267,11 @@ jobs:
             "scripts/protect_main_playlist.py" \
             "scripts/renumber_active_channels.py" \
             "scripts/convert_referenced_logos_to_png.py" \
+            "scripts/logo_source_catalog.py" \
+            "scripts/repair_playlist_logos.py" \
+            "tests/test_logo_repair_source_hints.py" \
+            "IPTV-Playlist.m3u" \
+            "International-Playlist.m3u" \
             "xtream-main/worker.js" \
             "tests/test_main_playlist_group_order.py" \
             "tests/test_iptv_group_order.py" \
