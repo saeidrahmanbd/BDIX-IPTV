@@ -30,7 +30,9 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
                 with patch.object(reorg, "PLAYLIST", target):
                     reorg.main()
                 with patch.object(validator, "PLAYLIST", target):
-                    validator.main(["--metadata-only"])
+                    # Run the full country/content validator after reorganization; metadata-only
+                    # mode would miss Bangladesh/India being incorrectly demoted to International.
+                    validator.main([])
             finally:
                 os.chdir(previous_cwd)
             text = target.read_text(encoding="utf-8")
