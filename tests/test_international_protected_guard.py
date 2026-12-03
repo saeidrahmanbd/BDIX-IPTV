@@ -192,6 +192,33 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertIn('"International"', output)
 
 
+    def test_existing_country_group_below_five_primary_identities_moves_to_international(self):
+        header = "#EXTM3U\\n#PLAYLIST-STUDIO-NAME: Test\\n"
+        four = "".join(
+            entry(f"Venezuela Movie {i}", "Venezuela", f"http://ve.example/{i}.m3u8",
+                  'tvg-country="VE" tvg-content="Movies" ')
+            for i in range(1, 5)
+        )
+        five = "".join(
+            entry(f"Chile Movie {i}", "Chile", f"http://cl.example/{i}.m3u8",
+                  'tvg-country="CL" tvg-content="Movies" ')
+            for i in range(1, 6)
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            Path(tmp, "International-Playlist.m3u").write_text(header + four + five, encoding="utf-8")
+            Path(tmp, "reports").mkdir()
+            result = subprocess.run(
+                [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
+                cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)),
+                capture_output=True, text=True,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            output = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
+        self.assertEqual(output.count('group-title="International"'), 4)
+        self.assertEqual(output.count('group-title="Chile"'), 5)
+        self.assertNotIn('group-title="Venezuela"', output)
+        self.assertNotIn('group-title="Backup"', output)
+
     def test_pakistan_uses_the_same_five_unique_primary_channel_threshold(self):
         header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
         four = "".join(
