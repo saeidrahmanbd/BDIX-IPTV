@@ -15,6 +15,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/international-stream-health.yml'
+      - 'International-Playlist.m3u'
       - 'scripts/international_stream_health.py'
       - 'scripts/reorganize_international_playlist.py'
       - 'scripts/international_group_order.py'

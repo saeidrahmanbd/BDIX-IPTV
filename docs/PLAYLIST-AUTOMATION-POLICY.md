@@ -74,6 +74,7 @@ The former one-time owner-requested migration authorization was revoked on 2026-
 Daily automation must:
 - Maintain channel metadata, authentic local logos, EPG mappings and correct country/genre grouping.
 - Probe all streams and maintain consecutive Bangladesh-calendar-day failure history.
+- Never retire an exact stream URL while it remains in the Master playlist primary inventory. After three definitive failed days, keep that Master-owned stream in `Review`; normal three-day retirement resumes only after the owner removes the URL from the Master primary playlist.
 - Move a first-day definitive failure to `Review`; remove a stream only after three consecutive definitive failed days. A missed day restarts the streak; an inconclusive/authentication/rate-limit/geo-block result is not a definitive failure and cannot authorize deletion.
 - Re-test `Review` entries. When a row is confirmed working and still satisfies the country/genre policy, migrate it to its correct primary group; if the channel identity already has a primary stream, place the working alternate in `Backup`. Keep policy-ineligible or ambiguous rows in `Review` for manual review; never auto-promote them. `Review` also holds temporarily unavailable streams pending rechecks.
 - Create a dedicated country group only when there are at least five unique primary channel identities for that country. Backup/alternate streams and Review rows do not count. Bangladesh and India retain their established fixed groups; Pakistan and all other country-specific groups follow the five-identity threshold.

@@ -22,6 +22,7 @@ from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
 PLAYLIST = Path("International-Playlist.m3u")
+MASTER_PLAYLIST = Path("IPTV-Playlist.m3u")
 HISTORY = Path("reports/international-stream-health-history.json")
 REPORT = Path("reports/international-stream-health.md")
 REVIEW = "Review"
@@ -80,6 +81,22 @@ def parse(text):
 
 def urls(block):
     return [s.strip() for s in block[1:] if s.strip().startswith(("http://", "https://"))]
+
+
+def master_primary_stream_urls(master_text=None):
+    """Return exact stream URLs still protected by the owner's Master primary playlist."""
+    if master_text is None:
+        if not MASTER_PLAYLIST.is_file():
+            return set()
+        master_text = MASTER_PLAYLIST.read_text(encoding="utf-8-sig")
+    _, master_blocks = parse(master_text)
+    excluded = {"backup", "review", "new channels", "new backup", "new backups"}
+    return {
+        url
+        for block in master_blocks
+        if group_of(block[0]).casefold() not in excluded
+        for url in urls(block)
+    }
 
 
 def norm_name(s):
@@ -559,10 +576,13 @@ def _review_recovery_target(info: str, original_group: str,
     return target
 
 
-def apply_results(text, results, history, check_date):
+def apply_results(text, results, history, check_date, protected_master_urls=None):
     pre, blocks = parse(text)
     if len(results) != len(blocks):
         raise ValueError("Probe-result count differs from playlist-entry count")
+    if protected_master_urls is None:
+        protected_master_urls = master_primary_stream_urls()
+    protected_master_urls = set(protected_master_urls)
     today = date.fromisoformat(check_date)
     yesterday = (today - timedelta(days=1)).isoformat()
     entries = history.setdefault("entries", {})
@@ -577,6 +597,7 @@ def apply_results(text, results, history, check_date):
         info, url = block[0], entry_urls[0]
         key, a, current = stream_key(info, url), attrs(info), group_of(info)
         name = name_of(info)
+        master_owned = url in protected_master_urls
         state = result.get("state", "inconclusive")
         if state not in {"ok", "fail", "inconclusive"}:
             state = "inconclusive"
@@ -682,9 +703,16 @@ def apply_results(text, results, history, check_date):
                     current = REVIEW
                     action = "moved-to-review"
                 if streak >= FAILURE_LIMIT:
-                    rec["removed"] = True
-                    rec["removed_date"] = check_date
-                    action = "removed-after-three-failed-days"
+                    if master_owned:
+                        # The owner-curated Master playlist is the source of truth
+                        # for shared streams. Keep its exact URL represented in
+                        # International even after repeated definitive failures.
+                        rec["removed"] = False
+                        action = "master-stream-retained-in-review"
+                    else:
+                        rec["removed"] = True
+                        rec["removed_date"] = check_date
+                        action = "removed-after-three-failed-days"
                 rec["last_status"] = "fail"
                 rec["last_failure_date"] = check_date
             else:
@@ -1035,6 +1063,7 @@ def build_report(events, history, check_date, generated, total, playlist_sha256=
     inconclusive_moved = [e for e in events if e["action"] == "moved-to-review-after-inconclusive-streak"]
     recovered = [e for e in events if e["action"] in {"restored", "restored-to-primary", "restored-to-backup"}]
     removed = [e for e in events if e["action"] == "removed-after-three-failed-days"]
+    master_retained = [e for e in events if e["action"] == "master-stream-retained-in-review"]
     flagged = sum(1 for r in history["entries"].values() if r.get("auto_review") and not r.get("removed"))
     inconclusive_reasons = Counter(
         (e.get("reason") or (f"HTTP {e['status']}" if e.get("status") else "Unspecified"))
@@ -1056,11 +1085,12 @@ def build_report(events, history, check_date, generated, total, playlist_sha256=
         f"- Moved to Review after three consecutive inconclusive days: **{len(inconclusive_moved)}**",
         f"- Restored from Review to primary/Backup: **{len(recovered)}**",
         f"- Removed after three consecutive failed days: **{len(removed)}**",
+        f"- Master-owned streams retained in Review after three failures: **{len(master_retained)}**",
         f"- Automatically flagged rows still under Review: **{flagged}**", "",
         "## Rules", "",
         "- First definitive failed day: move the row to Review; all metadata and its logo stay intact.",
         "- A successful later check reclassifies a Review row to its eligible primary category; a working alternate whose identity already has a primary is placed in Backup.",
-        "- Third consecutive definitive failed Bangladesh calendar day: remove the stream row.",
+        "- Third consecutive definitive failed Bangladesh calendar day: remove the stream row, except exact URLs still present in the Master primary playlist; those remain in Review to preserve Master–International parity.",
         "- Third consecutive inconclusive Bangladesh calendar day: move a Primary/Backup stream to Review without deleting it; inconclusive checks never advance the definitive-failure retirement streak.",
         "- A working Review row that is not eligible under the country/genre policy remains in Review.",
         "- Reruns on the same Bangladesh date do not increase the streak; a missed day restarts it.",
