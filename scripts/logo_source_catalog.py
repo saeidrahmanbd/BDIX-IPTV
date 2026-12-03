@@ -1132,7 +1132,7 @@ DIRECT_LOGO_HINTS = {
 
 
     "RiC today": {
-        "url": "https://www.yfe.tv/storage/2024/06/RiC.today-weltweit.png",
+        "url": "https://www.yfe.tv/storage/2024/06/RiC.today_-uai-2064x2695.png",
         "format": "PNG",
         "page": "https://www.yfe.tv/sender/ric-today/",
         "source": "Official RiC.today channel logo image hosted on Your Family Entertainment AG's own website",
