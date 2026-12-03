@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-03T04:11:40+00:00**
-Source playlist SHA-256: **c752241de50e1e795d622d1db4199140fe38fbf627bb4d0fccbc13e551484f64**
+Generated: **2026-12-03T04:32:34+00:00**
+Source playlist SHA-256: **d4d9c791e50926d78c155c415665eda428593c08315d2983a88d7cac3264f3dc**
 
 Status: **PASS**
 
@@ -13,23 +13,23 @@ Status: **PASS**
 - Review entries reclassified: **0**
 - Review entries promoted: **0**
 - Review entries deleted: **0**
-- Duplicate primary identities (all): **3**
+- Duplicate primary identities (all): **0**
 - New/changed duplicate primary identities (blocking): **0**
-- Pre-existing duplicate primary identities preserved unchanged: **3**
+- Pre-existing duplicate primary identities preserved unchanged: **0**
 - Duplicate primary channel numbers (all): **0**
 - New/changed duplicate primary channel numbers (blocking): **0**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
 - Permanently banned channel entries across all IPTV groups: **0**
-- Primary entries missing channel numbers: **21**
+- Primary entries missing channel numbers: **19**
 - Primary channel-number sequence issues (non-blocking; existing row order is protected): **183**
-- Numbered review entries: **40**
+- Numbered review entries: **39**
 - Same-ID metadata name conflicts: **4**
-- Orphan Backup entries: **11**
-- Active rows with incomplete required metadata: **38**
+- Orphan Backup entries: **2**
+- Active rows with incomplete required metadata: **37**
 - tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **14**
 - Raw resolution/geoblock name tags: **13**
-- Missing logos in active groups: **9**
+- Missing logos in active groups: **8**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
@@ -57,15 +57,14 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- pre-existing duplicate primary identities preserved unchanged: 3
-- orphan Backup entries awaiting owner review: 11
-- active entries with incomplete identity/country/logo metadata: 38
+- orphan Backup entries awaiting owner review: 2
+- active entries with incomplete identity/country/logo metadata: 37
 - entries missing tvg-language: 14
-- primary entries missing tvg-chno: 21
-- Backup/Review/discovery entries still numbered: 40
+- primary entries missing tvg-chno: 19
+- Backup/Review/discovery entries still numbered: 39
 - same-ID metadata name conflicts: 4
 - raw resolution/geoblock tags in channel names: 13
-- missing logos: 9
+- missing logos: 8
 
 ## Review-queue logo gaps
 
@@ -77,7 +76,7 @@ None.
 
 - **9xm.in@sd** — 9XM [Indian Music]; 9XM [Backup]; 9XM [Backup]; 9XM [Backup]; 9XM [Backup]; 9XM (1080p) [Backup]
 - **ddnational.in@sd** — DD National [Indian Entertainment]; DD National [Backup]; DD National [Backup]; DD National (576p) [Backup]
-- **sanandatv.in** — Sananda [Indian Bangla]; Sananda TV [Indian Bangla]; Sananda [Backup]
+- **sanandatv.in** — Sananda [Indian Bangla]; Sananda TV [Backup]; Sananda [Backup]
 - **zeebangla.in@hd** — Zee Bangla [Indian Bangla]; Zee Bangla [Backup]; Zee Bangla [Backup]; Zee Bangla [Backup]; Zee Bangla HD (720p) [Backup]
 
 ## Raw name tags

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T04:12:56+00:00",
+  "generated": "2026-12-03T04:33:45+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -787,8 +787,8 @@
         "Indian Entertainment"
       ],
       "streams": 3,
-      "primary": 2,
-      "backup": 1
+      "primary": 1,
+      "backup": 2
     },
     "anmolcinema": {
       "names": [
@@ -2654,11 +2654,11 @@
         "comedycentral.us"
       ],
       "groups": [
-        "Backup"
+        "International"
       ],
       "streams": 1,
-      "primary": 0,
-      "backup": 1
+      "primary": 1,
+      "backup": 0
     },
     "comedytadka.intl": {
       "names": [
@@ -3111,12 +3111,12 @@
         "custom.cricbuzz"
       ],
       "groups": [
-        "Backup",
-        "Review"
+        "Review",
+        "Sports"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "custom.deadlywomen": {
       "names": [
@@ -4299,22 +4299,22 @@
         "custom.tencricket"
       ],
       "groups": [
-        "Backup",
-        "Review"
+        "Review",
+        "Sports"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "custom.tentvprime": {
       "names": [
-        "Ten TV Prime"
+        "Prime TV"
       ],
       "ids": [
         "custom.tentvprime"
       ],
       "groups": [
-        "Review"
+        "Indian Bangla"
       ],
       "streams": 1,
       "primary": 1,
@@ -7548,12 +7548,13 @@
         "islamictv.bd"
       ],
       "groups": [
+        "Backup",
         "Religious",
         "Review"
       ],
       "streams": 3,
-      "primary": 3,
-      "backup": 0
+      "primary": 2,
+      "backup": 1
     },
     "izzahtv": {
       "names": [
@@ -9730,7 +9731,7 @@
         "nk tv bangla"
       ],
       "groups": [
-        "Review"
+        "Indian Bangla"
       ],
       "streams": 1,
       "primary": 1,
@@ -10288,11 +10289,12 @@
       ],
       "groups": [
         "Backup",
+        "Religious",
         "Review"
       ],
       "streams": 3,
-      "primary": 1,
-      "backup": 2
+      "primary": 2,
+      "backup": 1
     },
     "peacetvenglish": {
       "names": [
@@ -11211,11 +11213,11 @@
         "rdssocialtv.it"
       ],
       "groups": [
-        "Backup"
+        "International"
       ],
       "streams": 1,
-      "primary": 0,
-      "backup": 1
+      "primary": 1,
+      "backup": 0
     },
     "realitateasportiva": {
       "names": [
@@ -11616,8 +11618,8 @@
         "Indian Bangla"
       ],
       "streams": 3,
-      "primary": 2,
-      "backup": 1
+      "primary": 1,
+      "backup": 2
     },
     "sanaplus": {
       "names": [
@@ -12237,12 +12239,12 @@
         "sonysportsten1.in@hd"
       ],
       "groups": [
-        "Backup",
-        "Review"
+        "Review",
+        "Sports"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "sonysportsten2": {
       "names": [
@@ -12252,12 +12254,12 @@
         "sonysportsten2.in@hd"
       ],
       "groups": [
-        "Backup",
-        "Review"
+        "Review",
+        "Sports"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "sonysportsten3": {
       "names": [
@@ -12295,12 +12297,12 @@
         "sonysportsten5.in@sd"
       ],
       "groups": [
-        "Backup",
-        "Review"
+        "Review",
+        "Sports"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "sonyyay": {
       "names": [

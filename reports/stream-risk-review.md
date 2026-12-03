@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-03T04:12:56+00:00**
-IPTV-Playlist.m3u SHA-256: **c752241de50e1e795d622d1db4199140fe38fbf627bb4d0fccbc13e551484f64**
+Generated: **2026-12-03T04:33:45+00:00**
+IPTV-Playlist.m3u SHA-256: **d4d9c791e50926d78c155c415665eda428593c08315d2983a88d7cac3264f3dc**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1622 |
-| Reachable | 1475 |
-| Failed this check | 147 |
+| Reachable | 1471 |
+| Failed this check | 151 |
 | Persistent failures (3+ consecutive) | 12 |
 
 ### Persistent failures
@@ -104,9 +104,9 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | SKY SPORTS | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/581307.ts |
 | Star Sports Select 2 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/148801.ts |
 | Ten Sports | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/98.ts |
+| Cricbuzz | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/2494.ts |
 | beIN SPORTS 3 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/89342.ts |
 | beIN SPORTS 6 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78383.ts |
-| Cricbuzz | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/2494.ts |
 | Disney Channel | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/19741.ts |
 | Zee Action | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/967.ts |
 | Zee Anmol | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/203.ts |
