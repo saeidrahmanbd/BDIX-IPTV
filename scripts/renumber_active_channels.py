@@ -81,8 +81,7 @@ def normalize_playlist_text(text: str) -> tuple[str, int]:
     had_final_newline = text.endswith(("\n", "\r"))
     normalized = text.replace("\r\n", "\n").replace("\r", "\n")
     preamble, records = parse_records(normalized)
-    # Keep Playlist Studio's category registry aligned with the owner's current
-    # category order. This does not authorize moving any playlist record.
+    # Keep Playlist Studio's registry aligned with the owner's approved category order.
     registry_prefix = "#PLAYLIST-STUDIO-CATEGORIES:"
     registry_positions = [i for i, line in enumerate(preamble) if line.startswith(registry_prefix)]
     if len(registry_positions) > 1:
@@ -142,8 +141,8 @@ def main() -> int:
     after, count = normalize_playlist_text(before)
     if args.check:
         if after != before:
-            raise SystemExit("Category registry or in-place channel numbering is not canonical.")
-        print(f"OK: {count} active channels are numbered in existing row order.")
+            raise SystemExit("Category registry, alphabetical group order, or contiguous channel numbering is not canonical.")
+        print(f"OK: {count} active channels are alphabetized and contiguously numbered.")
         return 0
     if after != before:
         path.write_text(after, encoding="utf-8", newline="")
