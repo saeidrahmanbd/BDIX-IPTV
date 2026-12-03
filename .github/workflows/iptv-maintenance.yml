@@ -21,6 +21,7 @@ on:
       - config/iptv-group-order.json
       - scripts/iptv_group_order.py
       - scripts/international_group_order.py
+      - scripts/discovery_schedule_guard.py
       - tests/test_iptv_group_order.py
       - tests/test_main_playlist_group_order.py
       - tests/test_international_group_order.py
