@@ -190,7 +190,7 @@ https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8
 https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
 #EXTINF:-1 tvg-id="NickBangla.bd" channel-id="NickBangla.bd" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nick-bangla-26fef2ac19.png" tvg-country="BD" group-title="Bangladesh" tvg-name="Nick Bangla",Nick Bangla
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/64.m3u8
-#EXTINF:-1 tvg-id="NK TV Bangla" channel-id="NK TV Bangla" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nk-tv-bangla.png" tvg-country="BD" group-title="Bangladesh" tvg-name="NK TV Bangla",NK TV Bangla
+#EXTINF:-1 tvg-id="NK TV Bangla" channel-id="NK TV Bangla" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nk-tv-bangla.png" tvg-country="IN" group-title="Indian Bangla" tvg-name="NK TV Bangla",NK TV Bangla
 https://cdn.pishow.tv/ott/live/10012/master.m3u8
 #EXTINF:-1 tvg-id="custom.bdix.nrb-hd" tvg-language="und" channel-id="custom.bdix.nrb-hd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nrb-68691f4727039d59e03f.png" tvg-country="BD" group-title="Bangladesh" tvg-name="NRB",NRB
 https://app.ncare.live/live-orgin/nrb-eu.stream/playlist.m3u8
@@ -1132,7 +1132,7 @@ https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8
 http://27.124.71.27/Sun_Bangla/index.m3u8
 #EXTINF:-1 tvg-id="TaraTV.in" channel-id="TaraTV.in" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tara-tv.png" tvg-country="IN" group-title="Indian Bangla" tvg-name="Tara TV",Tara TV
 https://legitpro.co.in/taratv/taratv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="custom.tentvprime" channel-id="custom.tentvprime" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-tv-prime.png" tvg-country="IN" group-title="Indian Bangla" tvg-name="Ten TV Prime",Ten TV Prime
+#EXTINF:-1 tvg-id="custom.tentvprime" channel-id="custom.tentvprime" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-tv-prime.png" tvg-country="IN" group-title="Indian Bangla" tvg-name="Prime TV",Prime TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="UBangla.in@SD" tvg-language="ben" channel-id="UBangla.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/u-bangla.png" tvg-country="IN" group-title="Indian Bangla" tvg-name="U Bangla",U Bangla
 https://stream.ottlive.co.in/ubangla/index.m3u8
