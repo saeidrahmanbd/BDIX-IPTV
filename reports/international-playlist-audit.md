@@ -2,17 +2,17 @@
 
 - Entries before: 4122
 - Entries after: 4122
-- Channel names normalized: 18
+- Channel names normalized: 0
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
-- Additional same-channel streams moved to Backup: 1
-- Backup, Review and protected holding rows examined: 1673
+- Additional same-channel streams moved to Backup: 0
+- Backup, Review and protected holding rows examined: 1671
 - Pre-existing Review rows preserved: **1062**
 - Protected/legacy rows quarantined in Review: **1**
-- Matching alternate streams retained in Backup: 598
-- True orphan Backup rows evaluated: 12
-- Eligible orphan Backup rows promoted to primary: 3
+- Matching alternate streams retained in Backup: 599
+- True orphan Backup rows evaluated: 9
+- Eligible orphan Backup rows promoted to primary: 0
 - Clearly identified Adult orphans restored to Adult: 0
 - Ineligible/unclassified orphan Backup rows retained: 9
 - Unverified orphan Backup rows quarantined in Review: **9**
@@ -26,7 +26,6 @@
 
 ## Removal summary
 
-- duplicate channel stream moved to Backup: 1
 
 ## Protected Backup/Review/Not Playing entries preserved (policy would have removed them)
 
@@ -68,7 +67,7 @@
 - North Macedonia: 7
 - Pakistani: 30
 - Panama: 5
-- Paraguay: 7
+- Paraguay: 6
 - Peru: 8
 - Poland: 27
 - Portugal: 8
@@ -80,7 +79,7 @@
 - Singapore: 7
 - Slovakia: 6
 - Spain: 18
-- Sports: 169
+- Sports: 170
 - Sweden: 49
 - Türkiye: 14
 - Ukraine: 16
