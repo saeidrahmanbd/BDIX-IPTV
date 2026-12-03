@@ -190,8 +190,6 @@ https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8
 https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
 #EXTINF:-1 tvg-id="NickBangla.bd" channel-id="NickBangla.bd" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nick-bangla-26fef2ac19.png" tvg-country="BD" group-title="Bangladesh" tvg-name="Nick Bangla",Nick Bangla
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/64.m3u8
-#EXTINF:-1 tvg-id="NK TV Bangla" channel-id="NK TV Bangla" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nk-tv-bangla.png" tvg-country="IN" group-title="Indian Bangla" tvg-name="NK TV Bangla",NK TV Bangla
-https://cdn.pishow.tv/ott/live/10012/master.m3u8
 #EXTINF:-1 tvg-id="custom.bdix.nrb-hd" tvg-language="und" channel-id="custom.bdix.nrb-hd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nrb-68691f4727039d59e03f.png" tvg-country="BD" group-title="Bangladesh" tvg-name="NRB",NRB
 https://app.ncare.live/live-orgin/nrb-eu.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="NTV-IN" tvg-language="ben" channel-id="NTV-IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ntv.png" tvg-country="BD" group-title="Bangladesh" tvg-name="NTV",NTV
@@ -1070,6 +1068,8 @@ http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 #EXTINF:-1 tvg-id="SlagerTV.hu@SD" tvg-language="hun" channel-id="SlagerTV.hu@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/slager-tv-790f69c611.png" tvg-country="HU" tvg-content="Music" group-title="Hungary" tvg-name="Slager TV",Slager TV
 http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="NK TV Bangla" channel-id="NK TV Bangla" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nk-tv-bangla.png" tvg-country="IN" group-title="Indian Bangla" tvg-name="NK TV Bangla",NK TV Bangla
+https://cdn.pishow.tv/ott/live/10012/master.m3u8
 #EXTINF:-1 tvg-id="AamarBangla.in" channel-id="AamarBangla.in" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aamar-bangla-42cb7ef19268183f3c72.png" tvg-country="IN" group-title="Indian Bangla" tvg-name="Aamar Bangla",Aamar Bangla
 http://115.187.41.216:8080/hls/amarbangla/index.m3u8
 #EXTINF:-1 tvg-id="AmarBanglaDigital.in" channel-id="AmarBanglaDigital.in" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla-digital.png" tvg-country="IN" group-title="Indian Bangla" tvg-name="Amar Bangla Digital",Amar Bangla Digital
@@ -8210,3 +8210,4 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791812.ts
 http://neorcqds.top:8080/4241763327415375/f206ced7f9fb/73823
 #EXTINF:-1 tvg-id="FashionTVParisLOriginal.fr@SD" channel-id="FashionTVParisLOriginal.fr@SD" tvg-language="fra" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fashiontv-paris-l-original-1080p-ccf00a0d8f.png" tvg-country="FR" group-title="Fashion TV" tvg-name="FashionTV Paris L'Original",FashionTV Paris L'Original
 https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+
