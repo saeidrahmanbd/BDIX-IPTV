@@ -209,6 +209,10 @@ jobs:
             scripts/generate_dashboard.py \
             scripts/refresh_dashboard_diagnostics.py \
             scripts/enforce_playlist_attribution.py
+      - name: Normalize both playlists before maintenance regression tests
+        run: |
+          python scripts/iptv_group_order.py
+          python scripts/international_group_order.py
       - name: Run code-level maintenance and report-freshness tests
         run: |
           python -m unittest discover -s tests -p 'test_stream_url_identity.py'
