@@ -1483,13 +1483,13 @@
       "tvg_id": "AllTimeMovies.in@SD",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-03",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
       "last_failure_date": "2026-12-03",
-      "last_ok_date": "2026-12-02",
+      "last_ok_date": "2026-12-03",
       "consecutive_inconclusive": 0
     },
     "3b0cfbd9de2aa8f6a199c24b8da86046631b29bd81a68fa262a2cfcf6e55e99b": {
