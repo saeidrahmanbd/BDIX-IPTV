@@ -5,15 +5,23 @@ Automatic corrections require four repeated title/duration matches, >=75% agreem
 ## Detected corrections
 
 - **Alankar TV** (AlankarTV.in@SD): source ID Alankar.in from https://www.open-epg.com/files/india.xml.gz shifted by -5.5 hours after repeated cross-source agreement.
+
+### Large source-offset proposals — manual review only
+
+- **Asianet** (Asianet.in): source ID LIVETV_LIVETVCHANNEL_ASIANET has a proposed -24-hour displacement from 4/4 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+
+### Large source-offset proposals — manual review only
+
+- **Asianet** (Asianet.in@HD): source ID LIVETV_LIVETVCHANNEL_ASIANET has a proposed -24-hour displacement from 4/4 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
 - **Balle Balle** (BalleBalle.in@SD): source ID BalleBalle.in from https://www.open-epg.com/files/india.xml.gz shifted by -5.5 hours after repeated cross-source agreement.
 
 ### Large source-offset proposals — manual review only
 
-- **Colors** (Colors.in@HD): source ID Colors.in has a proposed -24-hour displacement from 5/6 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+- **Colors** (Colors.in@HD): source ID LIVETV_LIVETVCHANNEL_COLORS has a proposed -24-hour displacement from 4/4 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
 
 ### Large source-offset proposals — manual review only
 
-- **Colors** (Colors.in@SD): source ID Colors.in has a proposed -24-hour displacement from 5/6 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+- **Colors** (Colors.in@SD): source ID LIVETV_LIVETVCHANNEL_COLORS has a proposed -24-hour displacement from 4/4 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
 - **DD Bihar** (DDBihar.in@SD): source ID DDBihar.in from https://www.open-epg.com/files/india.xml.gz shifted by -5.5 hours after repeated cross-source agreement.
 - **DD Kashir** (DDKashir.in@SD): source ID DDKashir.in from https://www.open-epg.com/files/india.xml.gz shifted by -5.5 hours after repeated cross-source agreement.
 - **DD Malayalam** (DDMalayalam.in@SD): source ID DDMalayalam.in from https://www.open-epg.com/files/india.xml.gz shifted by -5.5 hours after repeated cross-source agreement.
