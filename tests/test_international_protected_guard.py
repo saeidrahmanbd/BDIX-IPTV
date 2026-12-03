@@ -483,7 +483,7 @@ class InternationalDiscoveryWorkflowWiringTests(unittest.TestCase):
         )
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "International-Playlist.m3u").write_text(
-                "#EXTM3U\\n#PLAYLIST-STUDIO-NAME: Test\\n" + row, encoding="utf-8"
+                "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n" + row, encoding="utf-8"
             )
             Path(tmp, "reports").mkdir()
             result = subprocess.run(
