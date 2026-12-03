@@ -1,8 +1,8 @@
 # Update Report
 
-_Last generated: **2026-12-03 22:31 UTC**_
+_Last generated: **2026-12-03 23:06 UTC**_
 
-Source playlist SHA-256: **9eb6193559034771f757b71dadf802672ae82893f151a8b2d20f1e8f34a61b32**
+Source playlist SHA-256: **f395b1103799e242ca5a10c87865e2814344a5cbde85df73e066146ba1c598c5**
 
 ## Playlist Definitions
 - **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
@@ -67,7 +67,7 @@ Source playlist SHA-256: **9eb6193559034771f757b71dadf802672ae82893f151a8b2d20f1
 | Report | Last generated | Input freshness |
 |---|---|---|
 | Playlist audit | **2026-12-03T09:16:48.503106+00:00** | **STALE** |
-| EPG coverage / two-playlist inventory | **2026-12-03T22:31:18+00:00** | **CURRENT** |
+| EPG coverage / two-playlist inventory | **2026-12-03T23:06:18+00:00** | **CURRENT** |
 | Stream health | **2026-12-03T09:18:04+00:00** | **STALE** |
 | Pre-publish gate | **2026-12-03T09:16:49+00:00** | **STALE** |
 
