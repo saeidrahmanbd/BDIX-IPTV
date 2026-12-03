@@ -85,6 +85,14 @@ AUTHORIZED_BACKUP_MIGRATIONS = {
     "rajdhanitv": ("https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8", "Bangladesh"),
     "satv": ("https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8", "Bangladesh"),
     "channel52": ("http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
+    "comedycentral": ("https://tvsen3.aynaott.com/5fUWDMxZ/index.m3u8", "International"),
+    "cricbuzz": ("http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/2494.ts", "Sports"),
+    "peacetvbangla": ("https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8", "Religious"),
+    "rdssocialtv": ("https://tvsen6.aynaott.com/RDSSocialTV/index.m3u8", "International"),
+    "sonysportsten1": ("https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8", "Sports"),
+    "sonysportsten2": ("https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8", "Sports"),
+    "sonysportsten5": ("https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8", "Sports"),
+    "tencricket": ("https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8", "Sports"),
     # Only verified, reachable Indian feed; all old Review alternatives remain quarantined.
     "animalplanet": ("https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8", "Documentaries"),
     # Repeated non-geographic failures: keep the exact failed alternates in Review.
