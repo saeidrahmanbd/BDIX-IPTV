@@ -5,15 +5,27 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-12-02 — `IPTV-Playlist.m3u`
+### 2026-12-03 — `IPTV-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- Channel identities removed: **11**
+- Stream URLs added / removed: **0 / 14**
 - Backup URL updates: **0**
-- Logo reference changes: **1626**
+- Logo reference changes: **1613**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Removed channel identities (up to 10):
+- Punjab Plus
+- NAN TV (720p)
+- Nattuvartha (1080p)
+- Zodiak TV (1080p)
+- Peace TV English
+- Peace TV Urdu
+- Malappuram Cable Vision
+- Star Sports 1
+- Star Sports 2 Telugu
+- Star Tamil Television
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-02 — `International-Playlist.m3u`
