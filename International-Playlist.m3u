@@ -2844,7 +2844,7 @@ https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8
 http://91.235.165.117:8001/play/a055/index.m3u8
 #EXTINF:-1 tvg-id="custom.astrakhanrusport" channel-id="custom.astrakhanrusport" tvg-language="rus" tvg-logo="logos/astrahan-ru-sport-8c965f341f.png" tvg-country="RU" group-title="Russia" tvg-name="Astrakhan RU Sport",Astrakhan RU Sport
 http://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
-#EXTINF:-1 tvg-id="BRIDGEHits.ru@SD" channel-id="BRIDGEHits.ru@SD" tvg-logo="logos/international/bridge-hits-576p.png" tvg-country="RU" tvg-content="Music" tvg-language="rus" group-title="Russia" tvg-name="BRIDGE Hits",BRIDGE Hits
+#EXTINF:-1 tvg-id="BRIDGEHits.ru@SD" channel-id="BRIDGEHits.ru@SD" tvg-language="rus" tvg-logo="logos/international/bridge-hits-576p.png" tvg-country="RU" tvg-content="Music" group-title="Russia" tvg-name="BRIDGE Hits",BRIDGE Hits
 http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGERock.ru@SD" tvg-language="rus" channel-id="BRIDGERock.ru@SD" tvg-logo="logos/bridge-rock-1abe531ff3.png" tvg-country="RU" tvg-content="Music" group-title="Russia" tvg-name="BRIDGE Rock",BRIDGE Rock
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
@@ -3584,6 +3584,8 @@ https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/a
 https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.horseandcountry" channel-id="custom.horseandcountry" tvg-language="eng" tvg-logo="logos/horse-country.png" tvg-country="GB" group-title="United Kingdom" tvg-name="Horse & Country",Horse & Country
 https://hncfree-sportstribal.amagi.tv/hls/amagi_hls_data_sportstri-hncfree-sportstribal/CDN/playlist.m3u8
+#EXTINF:-1 tvg-id="019de785-3c04-7852-b09a-dbcacbe4740e" channel-id="019de785-3c04-7852-b09a-dbcacbe4740e" tvg-language="eng" tvg-logo="logos/islam-tv.png" tvg-country="GB" group-title="United Kingdom" tvg-name="Islam TV",Islam TV
+https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
 #EXTINF:-1 tvg-id="custom.moviesphere-uk" tvg-language="eng" channel-id="custom.moviesphere-uk" tvg-logo="logos/moviesphere-uk.png" tvg-country="GB" tvg-content="Movies" group-title="United Kingdom" tvg-name="MovieSphere UK",MovieSphere UK
 https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MTVGlobal.uk@SD" channel-id="MTVGlobal.uk@SD" tvg-language="eng" tvg-logo="logos/mtv.png" tvg-country="GB" tvg-content="Music" group-title="United Kingdom" tvg-name="MTV Global",MTV Global
@@ -5062,8 +5064,6 @@ http://stream.mcquack.net/147/index.m3u8
 http://fortv.cc:8080/live/yd6H5yb2kK/nrkVd2ex3X/53687.ts
 #EXTINF:-1 tvg-id="custom.islamchannelbangla" channel-id="custom.islamchannelbangla" tvg-language="ben" tvg-logo="logos/islam-channel-bangla.png" tvg-country="GB" group-title="Review" tvg-name="Islam Channel Bangla",Islam Channel Bangla
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchbangla.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="019de785-3c04-7852-b09a-dbcacbe4740e" channel-id="019de785-3c04-7852-b09a-dbcacbe4740e" tvg-language="eng" tvg-logo="logos/islam-tv.png" tvg-country="GB" group-title="Review" tvg-name="Islam TV",Islam TV
-https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
 #EXTINF:-1 tvg-id="223000" tvg-language="und" channel-id="223000" tvg-logo="logos/islamic-tv.png" group-title="Review" tvg-name="Islamic TV",Islamic TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8
 #EXTINF:-1 tvg-id="IslandLuckTV.bs@SD" channel-id="IslandLuckTV.bs@SD" tvg-language="eng" tvg-logo="logos/island-luck-tv-4c5519f8b505909327b5.png" tvg-country="BS" group-title="Review" tvg-name="Island Luck TV",Island Luck TV
