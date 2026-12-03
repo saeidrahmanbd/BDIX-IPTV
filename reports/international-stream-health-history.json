@@ -24314,9 +24314,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-03",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-02",
+      "last_ok_date": "2026-12-03",
       "last_failure_date": "2026-12-03",
       "consecutive_inconclusive": 0
     },
@@ -60051,12 +60051,13 @@
       "tvg_id": "Zoom.in",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 3,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-03",
-      "last_status": "inconclusive",
-      "removed": false
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-03"
     },
     "233aac567a2acb27c94ad2863e463a9408ea4894680af1e0098d80c3bf8be814": {
       "name": "Zoom",
