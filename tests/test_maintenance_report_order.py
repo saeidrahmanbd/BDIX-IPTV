@@ -279,6 +279,7 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         self.assertIn("workflow_run:", epg)
         self.assertIn('"IPTV Playlist Update"', epg)
         self.assertIn('"International Stream Health"', epg)
+        self.assertIn('"Playlist Logo Repair and Localization"', epg)
         self.assertIn("github.event.workflow_run.conclusion == 'success'", epg)
 
     def test_international_health_reconciles_country_threshold_after_stream_actions(self):

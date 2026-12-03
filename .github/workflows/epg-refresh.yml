@@ -41,6 +41,7 @@ on:
     workflows:
       - "IPTV Playlist Update"
       - "International Stream Health"
+      - "Playlist Logo Repair and Localization"
     types: [completed]
     branches: [main]
   workflow_dispatch:
