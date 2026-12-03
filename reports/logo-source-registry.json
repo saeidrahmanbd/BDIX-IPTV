@@ -9578,5 +9578,70 @@
     "status": "third_party_verified",
     "source_url": "https://media.unreel.me/prod/freelivesports/logo/98403785-3bba-4f7d-bee8-0eada4d790c8",
     "notes": "Exact external logo asset Exact MVMT Culture channel artwork paired with the matching stream identity in a public Free Live Sports playlist; validate image bytes before localization Source page: https://gist.github.com/sh400sp-ctrl/6bbd74b685e6bd0b79d329767e237949"
+  },
+  "IPTV-Playlist.m3u|RiCtoday.de@HD|RiC today|logos/ric-today-a58d61ccaabcd22dd8d1.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://www.dwdl.de/images/1612969583_rictoday.jpg",
+    "notes": "DWDL editorial image of the official RiC.today logo, credited to Your Family Entertainment AG YFE channel artwork shown in DWDL editorial coverage; source attribution only, trademark and copyright rights remain with Your Family Entertainment AG Source page: https://www.dwdl.de/nachrichten/81489/kindersender_ric_international_erhaelt_neuen_namen/"
+  },
+  "International-Playlist.m3u|FX2|EN | FX2|logos/en-fx2-c065daf48fefbf42bf7c.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://chosfil.com/upload/photos/2025/08/5N8rYtGK7n7qYzM7ts8J_19_fc6245e0a9cf21a80aa435299f003207_image.jpg",
+    "notes": "FX2 channel logo image; Shernik's official channel page confirms the FX2 service identity Channel brand artwork; rights remain with FX2 and its rights holder Source page: https://shernik.com/live/fx2/"
+  },
+  "International-Playlist.m3u|SportOutdoorTV.it|SportOutdoor tv|logos/sportoutdoor-tv-4702f178a0894458ed7e.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://www.dtti.it/wp-content/uploads/2014/07/sportoutdoor_logo.jpg",
+    "notes": "DTTI launch article image identifying the SportOutdoor TV channel logo Channel logo shown in editorial coverage; rights remain with SportOutdoor TV Source page: https://www.dtti.it/digitale-terrestre/nasce-sportoutdoor-tv-prima-piattaforma-tv-web-interamente-dedicata-mondo-sport-outdoor-39207/"
+  },
+  "International-Playlist.m3u|Tennis TV Classics|Tennis TV Classics|logos/tennis-tv-classics-eacfd4cc751260f24e12.png": {
+    "status": "third_party_verified",
+    "source_url": "https://media.unreel.me/prod/freelivesports/logo/ea15b263-636c-4536-9a75-bde70ab88423",
+    "notes": "Provider playlist's Tennis TV Classics entry points to this Unreel-hosted channel artwork Provider-served channel artwork; rights remain with ATP Media and the provider Source page: https://www.tennistv.com/"
+  },
+  "International-Playlist.m3u|Thats80s.uk@SD|That's 80s|logos/that-s-80s-4af0c9b2e64d5ffc483a.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/d1bd1f06-f3a0-47ec-abac-62342ff42fdb.jpeg",
+    "notes": "Rakuten TV provider artwork for the That's 80s live music channel Provider-served channel artwork; rights remain with Rakuten TV and the channel owner Source page: https://www.rakuten.tv/ie/lists/free-channels-music"
+  },
+  "International-Playlist.m3u|DanceTVEDMMainstage.ee@SD|DanceTV EDM Mainstage|logos/dancetv-edm-mainstage-7d4357f94b7f5a0aa039.png": {
+    "status": "third_party_verified",
+    "source_url": "https://www.lyngsat.com/logo/tv/dd/dance-tv-nl.png",
+    "notes": "LyngSat DanceTV network logo used as the shared brand mark for DanceTV subchannels Channel-family logo reference; rights remain with DanceTV and LyngSat Source page: https://www.dancetv.net/"
+  },
+  "International-Playlist.m3u|DanceTVMinimalTech.ee@SD|DanceTV Minimal Tech|logos/dancetv-minimal-tech-7d4357f94b7f5a0aa039.png": {
+    "status": "third_party_verified",
+    "source_url": "https://www.lyngsat.com/logo/tv/dd/dance-tv-nl.png",
+    "notes": "LyngSat DanceTV network logo used as the shared brand mark for DanceTV subchannels Channel-family logo reference; rights remain with DanceTV and LyngSat Source page: https://www.dancetv.net/"
+  },
+  "International-Playlist.m3u|custom.id-investigation-discovery|Id Investigation Discovery|logos/id-investigation-discovery-810c402cdf75a057dfe1.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+    "notes": "Wikimedia Commons Investigation Discovery network logo Wikimedia Commons file license; trademark rights remain with Warner Bros. Discovery Source page: https://commons.wikimedia.org/wiki/File:Investigation_Discovery_logo.svg"
+  },
+  "International-Playlist.m3u|custom.nick-jr-east|Nick Jr East|logos/nick-jr-east-88856e732a3824ab6322.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/KT4tdQs.png",
+    "notes": "IPTV-org logo asset for the Nick Jr United States East feed Third-party channel logo reference; rights remain with Nickelodeon and the source publisher Source page: https://github.com/iptv-org/logos"
+  },
+  "International-Playlist.m3u|PersianaLatino.fr@SD|Persiana Latino|logos/persiana-latino-7d4357f94b7f5a0aa039.png": {
+    "status": "third_party_verified",
+    "source_url": "https://www.lyngsat.com/logo/tv/pp/persiana-latino-fr.png",
+    "notes": "LyngSat exact Persiana Latino channel logo Third-party channel logo reference; rights remain with Persiana Media Group and LyngSat Source page: https://www.lyngsat.com/stream/tvchannels/fr/Persiana-Latino.html"
+  },
+  "International-Playlist.m3u|custom.trace-gospel-nigeria-and-east-africa-fr-music|Trace Gospel Nigeria and East Africa|logos/trace-gospel-nigeria-and-east-africa-16d9639934e9b17cf7a2.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/X0UmU3K.png",
+    "notes": "IPTV-org Trace Gospel channel-family logo, reused for the same TRACE Gospel regional brand Third-party channel logo reference; rights remain with TRACE and the source publisher Source page: https://github.com/iptv-org/logos"
+  },
+  "International-Playlist.m3u|custom.trace-gospel-southern-africa-fr-music|Trace Gospel Southern Africa|logos/trace-gospel-southern-africa-16d9639934e9b17cf7a2.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/X0UmU3K.png",
+    "notes": "IPTV-org Trace Gospel channel-family logo, reused for the same TRACE Gospel regional brand Third-party channel logo reference; rights remain with TRACE and the source publisher Source page: https://github.com/iptv-org/logos"
+  },
+  "International-Playlist.m3u|travel.us|Travel Channel East|logos/travel-channel-east-a06fe1d766760813b344.svg": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Travel_Channel_-_Logo.svg",
+    "notes": "Wikimedia Commons logo authored by Travel Channel International Ltd. Public-domain text logo per Wikimedia Commons; trademark rights may still apply Source page: https://commons.wikimedia.org/wiki/File:Travel_Channel_-_Logo.svg"
   }
 }

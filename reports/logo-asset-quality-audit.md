@@ -1,31 +1,33 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-03T07:06:45+00:00**
+Generated: **2026-12-03T07:25:10+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **8c3f3116ad06cd8e74b39b93309e76b7c315d2b2a1e02b5e5c7c3c51a76886bb**
-- International-Playlist.m3u SHA-256: **ed54afb63d29c72399dbd2ab561db69415fdc1bcf413b9abc02c1378fe84e6c0**
+- IPTV-Playlist.m3u SHA-256: **abd6e8002c6e5335a6df5302526fbfc5c05a77a3d72f9104c14ab99c6bc02cab**
+- International-Playlist.m3u SHA-256: **7395a7135d0e28f7c612b51e17abbf654204ffc23cc7bae6f5e82a50ac58d679**
 
 ## Summary
 
-- Safe repairs applied this run: **0**
+- Safe repairs applied this run: **3**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
-- Raster assets over 153600 bytes: **2**
+- Raster assets over 153600 bytes: **3**
 - Raster/SVG assets with short side under 64 px: **160**
-- Exact-byte duplicate asset clusters: **780**
-- Playlist references whose asset stem differs from the normalized channel name: **2044**
-- Unreferenced image assets immediately inside logos/: **993** (not deleted; other tooling or playlists may use them)
+- Exact-byte duplicate asset clusters: **782**
+- Playlist references whose asset stem differs from the normalized channel name: **2047**
+- Unreferenced image assets immediately inside logos/: **995** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| genie-k-drama-1a590e75b051b4aee202.png | JPEG | PNG | 476×476 | 300×300 | re-encoded to match extension, downscaled, re-encoded/compressed |
+| genie-k-movie-1e7a8d92b0f8ad90b0fd.png | JPEG | PNG | 476×476 | 476×476 | re-encoded to match extension |
+| that-s-80s-4af0c9b2e64d5ffc483a.png | PNG | PNG | 1024×576 | 387×217 | downscaled, re-encoded/compressed |
 
 ## Remaining extension mismatches
 
@@ -44,6 +46,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | Asset | Dimensions | Bytes | Active reference |
 |---|---|---|---|
 | famatv-9f148af63b823030a3ad.png | 512×202 | 423696 | no |
+| genie-k-movie-1e7a8d92b0f8ad90b0fd.png | 476×476 | 287429 | no |
 | famatv-1080p-not-24-7.png | 221×87 | 401832 | no |
 
 ## Technical read/repair errors
@@ -436,7 +439,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/cricbuzz-cb3cb39a6d687801bce3.png, logos/nvisionbd-official-cricbuzz.png
 - logos/ctb-perth-movies-channel-720p.png, logos/international/ctb-perth-movies-channel-720p.png
 - logos/dance-television-1080p.png, logos/international/dance-television-1080p.png
-- logos/dancetv-algorhythm-7d4357f94b7f5a0aa039.png, logos/persiana-vibe-7d4357f94b7f5a0aa039.png
+- logos/dancetv-algorhythm-7d4357f94b7f5a0aa039.png, logos/dancetv-edm-mainstage-7d4357f94b7f5a0aa039.png, logos/dancetv-minimal-tech-7d4357f94b7f5a0aa039.png, logos/persiana-latino-7d4357f94b7f5a0aa039.png, logos/persiana-vibe-7d4357f94b7f5a0aa039.png
 - logos/dancetv-deep-house-district-1080p.png, logos/international/dancetv-deep-house-district-1080p.png
 - logos/dancetv-house-floor-1080p.png, logos/international/dancetv-house-floor-1080p.png
 - logos/dancetv-techno-warehouse-1080p.png, logos/international/dancetv-techno-warehouse-1080p.png
@@ -569,6 +572,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/hits-360-tv-8c164fc95c9429d1a704.png, logos/international/hits-360-tv-720p-not-24-7.png
 - logos/hits-movies-576p.png, logos/international/hits-movies-576p.png
 - logos/htv-argentina-720p.png, logos/htv-e3435cf5aa.png, logos/international/htv-argentina-720p.png
+- logos/id-investigation-discovery-810c402cdf75a057dfe1.png, logos/investigation-discovery-united-states-810c402cdf75a057dfe1.png
 - logos/ifilm-arabic-ec5dbb3a2a.png, logos/ifilm-english-ec5dbb3a2a50944e9fe3.png, logos/ifilm-persian-ec5dbb3a2a50944e9fe3.png
 - logos/india-talkies-360p.png, logos/international/india-talkies-360p.png
 - logos/international/22.png, logos/unused/2-2-1080p-1547852552.png
@@ -930,7 +934,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/national-geographic-czech-republic-562182afb02a2d1b2fb1.png, logos/national-geographic-hungary-562182afb02a2d1b2fb1.png, logos/national-geographic-poland-562182afb02a2d1b2fb1.png, logos/national-geographic-united-states-562182afb02a2d1b2fb1.png
 - logos/naturetime-au-89beb43c58.png, logos/naturetime-france-89beb43c58ac620765c1.png
 - logos/nbc-sports-now-48667e2ba4.png, logos/unused/nbc-sports.png
-- logos/nick-jr-czech-republic-88856e732a3824ab6322.png, logos/nick-jr-latin-america-88856e732a.png, logos/nick-jr-united-states-88856e732a3824ab6322.png
+- logos/nick-jr-czech-republic-88856e732a3824ab6322.png, logos/nick-jr-east-88856e732a3824ab6322.png, logos/nick-jr-latin-america-88856e732a.png, logos/nick-jr-united-states-88856e732a3824ab6322.png
 - logos/nickelodeon-9bff2e9298cee7d7f2d6.png, logos/nickelodeon-cis-9bff2e9298.png, logos/nickelodeon-czech-republic-9bff2e9298cee7d7f2d6.png, logos/nickelodeon-germany-9bff2e9298cee7d7f2d6.png, logos/nickelodeon-poland-9bff2e9298cee7d7f2d6.png, logos/unused/nickelodeon-73ebd264b3.png
 - logos/nickelodeon-hungary-034dfb11a2.png, logos/unused/nickelodeon-312f4b9648.png
 - logos/nicktoons-czech-republic-8af9304b51464fc7a806.png, logos/nicktoons-hungary-8af9304b51464fc7a806.png
@@ -976,6 +980,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/takbeer-tv-4f036ac57f.png, logos/takbeer-tv-uk-4f036ac57fbe44b152f2.png
 - logos/tcm-bee455e5bdf9888ab9c7.png, logos/tcm-west-bee455e5bdf9888ab9c7.png
 - logos/tcm-latin-america-chile-f645084339.png, logos/tcm-latin-america-south-f645084339e78dc16106.png
+- logos/trace-gospel-16d9639934.png, logos/trace-gospel-nigeria-and-east-africa-16d9639934e9b17cf7a2.png, logos/trace-gospel-southern-africa-16d9639934e9b17cf7a2.png
 - logos/trace-urban-africa-franco-c4541d5301.png, logos/trace-urban-caribbean-and-indian-ocean-c4541d5301e3929d60cd.png, logos/trace-urban-southern-africa-c4541d5301e3929d60cd.png
 - logos/travel-xp-english-b3aa521bb125b0495ef7.png, logos/travelxp-4k-hdr-2160p-geo-blocked-b3aa521bb125b0495ef7.png
 - logos/tudn-ef81b44e4bdc20615179.png, logos/tudn-mx-ef81b44e4bdc20615179.png
@@ -2054,6 +2059,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | RDS Social TV | rds-social-tv.png | Italy |
 | International-Playlist.m3u | RTL 102.5 Bro&Sis | rtl-102-5-bro-and-sis-dd72d1e17b.png | Italy |
 | International-Playlist.m3u | RTL 102.5 TV | rtl-102-5-tv-6840fce10f.png | Italy |
+| International-Playlist.m3u | SportOutdoor tv | sportoutdoor-tv-4702f178a0894458ed7e.png | Italy |
 | International-Playlist.m3u | ADN TV+ | adn-tv-plus-eb66676d396728cd4f8d.png | Kids |
 | International-Playlist.m3u | Amou Yazid TV | amou-yazid-tv-cfe5c90833.png | Kids |
 | International-Playlist.m3u | Atfal & Mawaheb TV | atfal-and-mawaheb-tv-a4a991b463.png | Kids |
@@ -2272,6 +2278,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Sqala TV | sqala-tv-1080p-d174c17569.png | Sports |
 | International-Playlist.m3u | Tennis Channel | tennis-channel-33d8a8afe2.png | Sports |
 | International-Playlist.m3u | Tennis Channel 2 | tennis-channel-2-e549657b98.png | Sports |
+| International-Playlist.m3u | Tennis TV Classics | tennis-tv-classics-eacfd4cc751260f24e12.png | Sports |
 | International-Playlist.m3u | Tennis+ | cctv-golf-and-tennis-68e8bff175.png | Sports |
 | International-Playlist.m3u | TJK TV | tjk-tv-1dac3e1586.png | Sports |
 | International-Playlist.m3u | Trace Sports Stars | trace-sport.png | Sports |
@@ -2815,6 +2822,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Toonami Aftermath West | verified-toonami-aftermath-west-480p-e4688cd178.png | Review |
 | International-Playlist.m3u | Trace Brazuca | verified-trace-brazuca-hd-9cefc38510.png | Review |
 | International-Playlist.m3u | Trace Urban International | trace-urban-international-hd-1080p.png | Review |
+| International-Playlist.m3u | Travel Channel East | travel-channel-east-a06fe1d766760813b344.png | Review |
 | International-Playlist.m3u | Tropical Moon Cumbia TV | tropical-moon-cumbia-tv-720p.png | Review |
 | International-Playlist.m3u | TV Direct 13 | tv-direct-13-72a5fe5d30c7deb43e9e.png | Review |
 | International-Playlist.m3u | TVPlus | tv-plus.png | Review |

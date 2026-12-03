@@ -1860,7 +1860,7 @@ https://amg01753-narrativeentert-popkids-samsunguk-yjjil.amagi.tv/ts-eu-w1-n2/pl
 https://cc-j2qrmdlg5y7lg.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-j2qrmdlg5y7lg/powerkids.m3u8
 #EXTINF:-1 tvg-id="RedApple21.us@SD" tvg-name="Red Apple 21 (Fairfax County Public Schools)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/red-apple-21-fairfax-county-public-schools-2ee6d293c17b039ba8ab.png" tvg-chno="926" channel-id="RedApple21.us@SD" tvg-country="US" tvg-language="eng" group-title="Kids",Red Apple 21 (Fairfax County Public Schools)
 https://cs.ebmcdn.net/eastbay-live-hs-1/fcps/mp4:fcps/playlist.m3u8
-#EXTINF:-1 tvg-id="RiCtoday.de@HD" tvg-name="RiC today" tvg-chno="927" channel-id="RiCtoday.de@HD" tvg-country="DE" tvg-language="eng" group-title="Kids",RiC today
+#EXTINF:-1 tvg-id="RiCtoday.de@HD" tvg-name="RiC today" tvg-chno="927" channel-id="RiCtoday.de@HD" tvg-country="DE" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ric-today-a58d61ccaabcd22dd8d1.png" group-title="Kids",RiC today
 http://88.212.7.14/live/test_ric_international_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="SmurfTV.us" tvg-name="Smurf TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/smurf-tv.png" tvg-chno="928" channel-id="SmurfTV.us" tvg-country="US" tvg-language="eng" group-title="Kids",Smurf TV
 https://d144py1prrd7ns.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-affg2ev32s0dq/smrfe.m3u8
