@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-03T16:52:06+00:00**
+Generated: **2026-12-03T17:24:41+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **0131d84eb38482b48764906691dabdb4bc1eb5510a5c70dc761d2aec79507382**
-- International-Playlist.m3u SHA-256: **a68c487298a1dadd094d752f6a0b17ee35d0dbc9b249b9f4ba6f97203fd85bd5**
+- International-Playlist.m3u SHA-256: **d5561ad9916345af177f716b28ef6ef43a5e422de75986953dd5cb65168be1fc**
 
 ## Summary
 
@@ -2055,11 +2055,11 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Kiss Kiss TV | kiss-kiss-tv-bc8787d9bc.png | Italy |
 | International-Playlist.m3u | m2o TV | m2o-tv-b7f4f35984.png | Italy |
 | International-Playlist.m3u | R101 TV | r101-tv.png | Italy |
+| International-Playlist.m3u | Radio Norba TV | radio-norba-tv.png | Italy |
 | International-Playlist.m3u | RDS Social TV | rds-social-tv.png | Italy |
 | International-Playlist.m3u | RTL 102.5 Bro&Sis | rtl-102-5-bro-and-sis-dd72d1e17b.png | Italy |
 | International-Playlist.m3u | RTL 102.5 TV | rtl-102-5-tv-6840fce10f.png | Italy |
 | International-Playlist.m3u | SportOutdoor tv | sportoutdoor-tv-4702f178a0894458ed7e.png | Italy |
-| International-Playlist.m3u | Radio Norba TV | radio-norba-tv.png | Italy |
 | International-Playlist.m3u | ADN TV+ | adn-tv-plus-eb66676d396728cd4f8d.png | Kids |
 | International-Playlist.m3u | Amou Yazid TV | amou-yazid-tv-cfe5c90833.png | Kids |
 | International-Playlist.m3u | Atfal & Mawaheb TV | atfal-and-mawaheb-tv-a4a991b463.png | Kids |
@@ -2509,6 +2509,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Channel S | channel-s.png | Review |
 | International-Playlist.m3u | Channel S | channel-s.png | Review |
 | International-Playlist.m3u | Channel S | channel-s.png | Review |
+| International-Playlist.m3u | Channel S | channel-s.png | Review |
 | International-Playlist.m3u | Chinola TV | chinola-tv-73b6331ca0.png | Review |
 | International-Playlist.m3u | Cine34 | cine34-hd-1080p.png | Review |
 | International-Playlist.m3u | Cine34 [ ] | cine34-hd-1080p.png | Review |
@@ -2694,6 +2695,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Nat Geo TV | nat-geo-tv-3ec65d6036cedcccbd1a.png | Review |
 | International-Playlist.m3u | NEW K.MOVIES | verified-new-k-movies-1080p-6bb161f67a.png | Review |
 | International-Playlist.m3u | NEWS 21 BANGLA | news-21-bangla-tv.png | Review |
+| International-Playlist.m3u | NM Media Channel | nm-media-channel-adf4a8ecc0dbe61589c3.png | Review |
 | International-Playlist.m3u | NRB TV | nrb-tv.png | Review |
 | International-Playlist.m3u | Oli TV (India) | oli-tv-india-b4a7917c53.png | Review |
 | International-Playlist.m3u | Ondambiental TV | ondambiental-tv-360p.png | Review |
@@ -2784,6 +2786,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Setanta Sports 2 | setanta-sports-2-eurasia.png | Review |
 | International-Playlist.m3u | Shanson TV | shanson-tv.png | Review |
 | International-Playlist.m3u | Shanson TV | shanson-tv.png | Review |
+| International-Playlist.m3u | Sharjah Radio Quran | quran-radio-tv-smc-5a89eb563b0115e7405d.png | Review |
 | International-Playlist.m3u | Shiksha TV | shiksha-tv.png | Review |
 | International-Playlist.m3u | Shokiruyushchee | verified-shokiruyushchee-hd-1080p-8703e1e591.png | Review |
 | International-Playlist.m3u | Shot TV | shot-tv-576p.png | Review |
@@ -2853,9 +2856,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Zoom | zoom-tv.png | Review |
 | International-Playlist.m3u | Zoom | zoom-tv.png | Review |
 | International-Playlist.m3u | ¡Viva Latino! | verified-viva-latino-1080p-6de6ba7d8f.png | Review |
-| International-Playlist.m3u | Channel S | channel-s.png | Review |
-| International-Playlist.m3u | NM Media Channel | nm-media-channel-adf4a8ecc0dbe61589c3.png | Review |
-| International-Playlist.m3u | Sharjah Radio Quran | quran-radio-tv-smc-5a89eb563b0115e7405d.png | Review |
 | International-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | International-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | International-Playlist.m3u | Amrita TV | amrita-tv.png | Backup |
