@@ -472,7 +472,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "iptv")
             output = playlist.read_text(encoding="utf-8")
-            self.assertIn('group-title="Review"', output)
+            self.assertNotIn("Bangladesh Network One", output)
             self.assertIn('x-discovery-hold-reason="unverified-backup-stream"', output)
             self.assertNotIn('group-title="New Backups"', output)
             self.assertIn("Moved unverified alternate stream Travelxp from New Backups to Review", report.read_text(encoding="utf-8"))
@@ -724,7 +724,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         )
         self.assertEqual(decisions, [])
 
-    def test_inconclusive_movie_candidate_without_local_logo_is_preserved_in_new_channels(self):
+    def test_inconclusive_new_international_candidate_is_excluded_not_queued(self):
         import os
         import tempfile
         from unittest.mock import patch
@@ -750,7 +750,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             output = playlist.read_text(encoding="utf-8")
             self.assertIn('group-title="Review"', output)
             self.assertNotIn('group-title="New Channels"', output)
-            self.assertIn("https://example.org/bd-test.m3u8", output)
+            self.assertNotIn("https://example.org/bd-test.m3u8", output)
             previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
             os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
             try:
