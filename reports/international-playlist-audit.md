@@ -7,8 +7,8 @@
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1664
-- Pre-existing Review rows preserved: **1055**
+- Backup, Review and protected holding rows examined: 1663
+- Pre-existing Review rows preserved: **1054**
 - Protected/legacy rows quarantined in Review: **1**
 - Matching alternate streams retained in Backup: 599
 - True orphan Backup rows evaluated: 9
@@ -67,7 +67,7 @@
 - North Macedonia: 7
 - Pakistani: 31
 - Panama: 5
-- Paraguay: 6
+- Paraguay: 7
 - Peru: 8
 - Poland: 27
 - Portugal: 8
@@ -89,7 +89,7 @@
 - Uzbekistan: 5
 - Venezuela: 5
 - Vietnam: 11
-- Review: 1070
+- Review: 1069
 - Backup: 599
 - Adult: 392
 - Fashion TV: 1

@@ -32724,10 +32724,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-04",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
       "consecutive_inconclusive": 0,
-      "last_ok_date": "2026-12-02"
+      "last_ok_date": "2026-12-04"
     },
     "52169e77e94db7056a3e91c702e5b4f4bdd91422fb023c16c77edb8ddcb08c05": {
       "name": "Pluto TV Crime Drama",
@@ -45489,13 +45489,14 @@
       "tvg_id": "FarraPlay.py@SD",
       "country": "PY",
       "original_group": "Paraguay",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-04",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_failure_date": "2026-12-04"
+      "last_failure_date": "2026-12-04",
+      "last_ok_date": "2026-12-04"
     },
     "0ae18da91c7f27c90a536e77547d80735a355a39653c5674e967970ff80b8dfc": {
       "name": "ARY News",
