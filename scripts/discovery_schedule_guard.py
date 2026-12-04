@@ -312,7 +312,7 @@ def maintenance_publication_matches_inputs(root: str | Path = ".", target_date: 
         if not playlist_path.is_file():
             return False
         generated_date = _report_bangladesh_date(report)
-        fingerprint = re.search(r"Source playlist SHA-256: \\*\\*([0-9a-f]{64})\\*\\*", report, re.I)
+        fingerprint = re.search(r"Source playlist SHA-256: \*\*([0-9a-f]{64})\*\*", report, re.I)
         if not generated_date or not fingerprint:
             return False
         if target_date is not None and generated_date != target_date:
