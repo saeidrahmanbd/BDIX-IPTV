@@ -11419,6 +11419,7 @@
     ],
     "logos/air-connect-tv-cef44f78ab79a3607b88.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ajyal-tv-de3e2e0bb9d338d9965b.png": [
@@ -16422,6 +16423,7 @@
     ],
     "logos/ibm-soul-tv-119f98f72300cc5e3a3a.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ibn-tv-0402a2fa0cdbea5e1616.png": [
@@ -16596,7 +16598,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/international/farra-play-576p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/fashiontv-india-576p.png": [
       "International-Playlist.m3u",
@@ -16660,10 +16663,12 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/mooz-hits.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/mooz-ro.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/movie-punjab-720p.png": [
       "IPTV-Playlist.m3u",
@@ -16768,25 +16773,32 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/tv-duga-480p-not-24-7.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/tzik-not-24-7.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/vallenato-internacional-720p-not-24-7.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/vantage-classic-720p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/vantage-dance-720p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/vantage-music-720p-geo-blocked.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/vevo-2k-1080p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/vevo-hip-hop-1080p.png": [
       "International-Playlist.m3u",
@@ -18242,7 +18254,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/mooz-dance.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/more-than-sports-tv.png": [
       "IPTV-Playlist.m3u",
@@ -22062,7 +22075,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/total-crime-5fb03c1af1.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/total-tv-haryana.png": [
@@ -22371,6 +22383,7 @@
     ],
     "logos/tv-carigso-ecb6aadbb964b9acf232.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tv-cidade-0e0b8f944f.png": [
@@ -22413,6 +22426,7 @@
     ],
     "logos/tv-rodina-1f4bcd15a1f648008535.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tv.png": [
@@ -22585,7 +22599,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ua-music.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/ufc-tv.png": [
       "IPTV-Playlist.m3u",
@@ -22708,6 +22723,7 @@
     ],
     "logos/vantage-base-c15f3256e5c93eaa0d06.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/vantage-music-uk-c4b67fcec8.png": [
@@ -22722,6 +22738,7 @@
     ],
     "logos/vantage-xmas-9e52b40e61f7fc486f8b.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/vasanth-tv.png": [
@@ -22746,7 +22763,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/verba-2420678bdf9edfc83305.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-global-tv-1080p-5ffc043912-095e7dad7b.png": [
       "International-Playlist.m3u",
@@ -22869,7 +22887,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-mcm-pop-580p-1f74592475.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-medium-germany-cb25255168.png": [
       "International-Playlist.m3u",
@@ -24931,6 +24950,7 @@
     ],
     "logos/air-connect-tv-cef44f78ab79a3607b88.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ajyal-tv-de3e2e0bb9d338d9965b.png": [
@@ -29963,6 +29983,7 @@
     ],
     "logos/ibm-soul-tv-119f98f72300cc5e3a3a.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ibn-tv-0402a2fa0cdbea5e1616.png": [
@@ -30138,7 +30159,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/international/farra-play-576p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/fashiontv-india-576p.png": [
       "International-Playlist.m3u",
@@ -30203,10 +30225,12 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/mooz-hits.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/mooz-ro.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/movie-punjab-720p.png": [
       "IPTV-Playlist.m3u",
@@ -30311,25 +30335,32 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/tv-duga-480p-not-24-7.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/tzik-not-24-7.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/vallenato-internacional-720p-not-24-7.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/vantage-classic-720p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/vantage-dance-720p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/vantage-music-720p-geo-blocked.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/vevo-2k-1080p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/vevo-hip-hop-1080p.png": [
       "International-Playlist.m3u",
@@ -31790,7 +31821,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/mooz-dance.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/more-than-sports-tv.png": [
       "IPTV-Playlist.m3u",
@@ -35630,7 +35662,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/total-crime-5fb03c1af1.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/total-tv-haryana.png": [
@@ -35940,6 +35971,7 @@
     ],
     "logos/tv-carigso-ecb6aadbb964b9acf232.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tv-cidade-0e0b8f944f.png": [
@@ -35982,6 +36014,7 @@
     ],
     "logos/tv-rodina-1f4bcd15a1f648008535.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tv.png": [
@@ -36154,7 +36187,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ua-music.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/ufc-tv.png": [
       "IPTV-Playlist.m3u",
@@ -36277,6 +36311,7 @@
     ],
     "logos/vantage-base-c15f3256e5c93eaa0d06.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/vantage-music-uk-c4b67fcec8.png": [
@@ -36291,6 +36326,7 @@
     ],
     "logos/vantage-xmas-9e52b40e61f7fc486f8b.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/vasanth-tv.png": [
@@ -36315,7 +36351,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/verba-2420678bdf9edfc83305.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-global-tv-1080p-5ffc043912-095e7dad7b.png": [
       "International-Playlist.m3u",
@@ -36438,7 +36475,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-mcm-pop-580p-1f74592475.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-medium-germany-cb25255168.png": [
       "International-Playlist.m3u",

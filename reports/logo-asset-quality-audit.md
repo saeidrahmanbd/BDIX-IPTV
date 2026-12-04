@@ -1,17 +1,17 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-03T23:08:34+00:00**
+Generated: **2026-12-04T02:36:12+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **f395b1103799e242ca5a10c87865e2814344a5cbde85df73e066146ba1c598c5**
-- International-Playlist.m3u SHA-256: **d62e86b66f0181bf2346689221034467964ecebd9ef6f8ff960cb07f1a272b88**
+- International-Playlist.m3u SHA-256: **87f5c62407f9d4e930361357cb67603fd1cbf4741c4c84f9b08dd161a53a9930**
 
 ## Summary
 
-- Safe repairs applied this run: **1**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
@@ -25,7 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| air-connect-tv-cef44f78ab79a3607b88.png | PNG | PNG | 1946×364 | 1024×192 | downscaled |
+| — | — | — | — | — | none |
 
 ## Remaining extension mismatches
 
