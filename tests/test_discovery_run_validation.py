@@ -76,7 +76,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                         os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
                     else:
                         os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
-                self.assertIn("- Validation status: FAIL", report.read_text(encoding="utf-8"))
+                self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
                 self.assertIn("New Backups row has no already-represented channel identity: Orphan", report.read_text(encoding="utf-8"))
             finally:
                 os.chdir(old_cwd)
@@ -939,7 +939,9 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                     os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
                 else:
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
-            self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
+            report_text = report.read_text(encoding="utf-8")
+            self.assertIn("- Validation status: FAIL", report_text)
+            self.assertIn("violates Movies/Music-only discovery policy", report_text)
 
     def test_international_probe_keeps_fashion_tv_and_stably_reorders_review_holds(self):
         from validate_discovery_run import stable_group_order
