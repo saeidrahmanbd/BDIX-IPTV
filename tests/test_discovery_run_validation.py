@@ -941,7 +941,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
 
-    def test_international_probe_keeps_fashion_tv_and_stably_reorders_review_holds(self):
+    def test_international_probe_does_not_create_manual_review_holds(self):
         from validate_discovery_run import stable_group_order
 
         registry = ["Fashion TV", "Review", "New Channels", "New Backups", "Backup"]
@@ -960,7 +960,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             line.split('group-title="', 1)[1].split('"', 1)[0]
             for line in ordered if line.startswith("#EXTINF:")
         ]
-        self.assertEqual(groups, ["Fashion TV", "Review", "New Backups"])
+        self.assertEqual(groups, ["Fashion TV", "New Backups"])
         self.assertLess(
             next(i for i, line in enumerate(ordered) if 'tvg-name="FashionTV Europe"' in line),
             next(i for i, line in enumerate(ordered) if 'tvg-name="Existing Review"' in line),
