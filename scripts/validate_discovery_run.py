@@ -472,15 +472,12 @@ def probe_mode(playlist, report, baseline, mode):
         status, reason = results[e["start"]]
         counts[f"stream status: {status}"] += 1
         if status == "dead":
-            # A dead newly discovered International alternate is preserved in Review;
-            # an ordinary dead new primary is removed under the discovery safety gate.
-            if mode == "international" and e["group"].casefold() in {"backup", "backups", "review", "not playing"}:
-                current = update_lines.get(e["start"], e["extinf"])
-                current = discovery.set_attr(current, "group-title", "Review")
-                current = discovery.set_attr(current, "x-discovery-hold-reason", "definitively-dead-protected-stream")
-                update_lines[e["start"]] = current
-                counts["protected dead streams retained in Review"] += 1
-                details.append(f"- Retained protected {e['group']} stream {e['name']} in Review — probe reported {reason}; no automatic deletion.")
+            # Every probe target is a newly discovered URL. International has no
+            # manual-review intake: definitive failures are excluded, never moved to Review.
+            if mode == "international":
+                remove_starts.add(e["start"])
+                counts["definitively dead new candidates removed"] += 1
+                details.append(f"- Excluded newly discovered {e['name']} from {e['group']} — {reason}.")
                 continue
             # A definitive dead/invalid response removes only an unprotected
             # newly sourced discovery candidate.
@@ -494,29 +491,27 @@ def probe_mode(playlist, report, baseline, mode):
             verified_starts.add(e["start"])
         else:
             inconclusive_starts.add(e["start"])
-            if (e["group"].casefold() in {"new backup", "new backups", "adult"} or mode == "international"):
-                # Every inconclusive International candidate is quarantined in Review.
-
+            if mode == "international":
+                # No manual-review queue exists for International discovery.
+                # Inconclusive streams are not published as permanent primaries or Backup.
+                remove_starts.add(e["start"])
+                counts["inconclusive new International candidates excluded"] += 1
+                details.append(
+                    f"- Excluded inconclusive International candidate {e['name']} from {e['group']} — {reason}; no manual-review queue."
+                )
+                continue
+            if e["group"].casefold() in {"new backup", "new backups", "adult"}:
                 current = update_lines.get(e["start"], e["extinf"])
                 current = discovery.set_attr(current, "group-title", "Review")
-                hold_reason = ("unverified-backup-stream" if e["group"].casefold() in {"new backup", "new backups", "backup", "backups"} else "inconclusive-new-international-discovery" if mode == "international" else "unverified-special-primary")
+                hold_reason = ("unverified-backup-stream" if e["group"].casefold() in {"new backup", "new backups", "backup", "backups"} else "unverified-special-primary")
                 current = discovery.set_attr(current, "x-discovery-hold-reason", hold_reason)
                 update_lines[e["start"]] = current
                 if hold_reason == "unverified-backup-stream":
                     counts["unverified backup streams moved to Review"] += 1
-                    details.append(
-                        f"- Moved unverified alternate stream {e['name']} from {e['group']} to Review — probe was inconclusive ({reason})."
-                    )
-                elif mode == "international":
-                    counts["inconclusive new International candidates moved to Review"] += 1
-                    details.append(
-                        f"- Moved unverified new International candidate {e['name']} from {e['group']} to Review — probe was inconclusive ({reason})."
-                    )
+                    details.append(f"- Moved unverified alternate stream {e['name']} from {e['group']} to Review — probe was inconclusive ({reason}).")
                 else:
                     counts["unverified Adult primary streams moved to Review"] += 1
-                    details.append(
-                        f"- Moved unverified {e['group']} candidate {e['name']} to Review — probe was inconclusive ({reason})."
-                    )
+                    details.append(f"- Moved unverified {e['group']} candidate {e['name']} to Review — probe was inconclusive ({reason}).")
             else:
                 counts["inconclusive streams retained for manual review"] += 1
                 details.append(
@@ -562,7 +557,7 @@ def probe_mode(playlist, report, baseline, mode):
         f"- Verified new primary channels added to permanent groups: {counts['verified primary channels added to permanent groups']}",
         f"- Verified alternate streams retained in Backup: {counts['verified alternate streams added to Backup']}",
         f"- Inconclusive candidates retained for manual review: {counts['inconclusive streams retained for manual review']}",
-        f"- Inconclusive new International candidates moved to Review: {counts['inconclusive new International candidates moved to Review']}",
+        f"- Inconclusive new International candidates excluded (no manual review): {counts['inconclusive new International candidates excluded']}",
         f"- Unverified backup streams moved to Review: {counts['unverified backup streams moved to Review']}",
         f"- Definitively dead new candidates removed: {counts['definitively dead new candidates removed']}",
         f"- Duplicate newly discovered stream entries removed: {counts['duplicate discovery entries removed']}",
@@ -748,7 +743,7 @@ def final_mode(playlist, report, baseline, mode):
             f"- Discovery queue rows with non-local/broken logos: {len(queue_logo_issues)}",
             f"- New Backup identity/duplicate-primary issues: {len(backup_identity_issues)}",
             "- Existing unrelated playlist defects and incomplete nonessential country metadata do not block discovery.",
-            "- International new discovery accepts clearly identified Adult channels into Adult and dedicated Movies/Music channels into their permanent groups. Fashion TV and other non-Movie/Music genres remain excluded; ineligible or ambiguous candidates stay in Review.",
+            "- International discovery has no manual-review intake: only verified Movies/Music primaries enter permanent groups and verified alternates enter Backup; dead or inconclusive new streams are excluded. Existing legacy Review rows are preserved.",
         ]
         if errors:
             body += ["", "### Blockers", *(f"- {error}" for error in errors[:100])]
@@ -807,6 +802,11 @@ def final_mode(playlist, report, baseline, mode):
         key = identity(entry)
         if group_key in {"backup", "backups"} and (not key or key not in represented_for_backup):
             errors.append(f"Backup row has no already-represented primary identity: {entry['name']}")
+
+    if mode == "international":
+        review_new = [e["name"] for e in new_entries if e["group"].casefold() in {"review", "new channels", "new backup", "new backups", "not playing"}]
+        if review_new:
+            errors.append("International new discoveries must not enter manual-review queues: " + ", ".join(review_new[:20]))
 
     url_counts = Counter(stream_url_key(e["url"]) for e in entries)
     duplicate_count = sum(max(0, count - max(1, baseline_url_counts[url])) for url, count in url_counts.items())
