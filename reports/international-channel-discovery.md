@@ -1,172 +1,175 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-04T04:33:36+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-05T05:55:42+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
-- Source records parsed: 12086
-- Existing playlist records: 4106
+- Source records parsed: 12122
+- Existing playlist records: 4122
 - Existing stream blocks preserved byte-for-byte; group consolidation and A-Z sorting may change their positions.
-- Exact source URLs already in playlist: 2358
+- Exact source URLs already in playlist: 2368
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 63
-New International discovery accepts clearly identified Movies, Music and Adult channels from any verified country. Adult channels are placed directly in the permanent Adult group; all other new channels must be dedicated Movies or Music. News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. Existing protected legacy rows remain governed by the preservation and permanent group-order rules.
+- New eligible source records after URL/policy filtering: 53
+New International discovery accepts only clearly identified Movies and Music channels from any verified country. Every new primary is placed directly in its permanent country/category group; verified alternate streams enter Backup. News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. Existing protected legacy rows remain governed by the preservation and permanent group-order rules.
 - Country threshold: 5 unique primary identities for every country except Bangladesh and India, including Pakistan.
 First-time eligible channel identities are inserted directly into their permanent country/category group. Verified alternate streams are inserted directly into Backup.
 Only authentic local /logos/ assets are assigned to new candidates; no remote, invented, or placeholder artwork is used.
 Only newly added rows are probed; inconclusive candidates are retained in Review by the validation/recovery workflow.
-- New primary channels added to permanent groups: 50
-- Alternate streams added to Backup: 0
+- New primary channels added to permanent groups: 47
+- Alternate streams added to Backup: 6
 - New Channels queue rows created: 0
 - New Backups queue rows created: 0
 
 ## New primary channels
 
+- **Alfa Dramas (720p)** — Greece — GR — https://av.hellasnet.tv/rst/alf/index.m3u8
 - **AMC (United States) (1080p) [Geo-blocked]** — United States — US — http://41.205.93.154/AMC/index.m3u8
 - **AMC Latin America (1080p)** — United States — US — http://15.204.246.24:8080/AMCHD/index.m3u8
 - **Az Cinema (1080p)** — Mexico — MX — http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 - **Film & Arts (1080p)** — Argentina — AR — http://15.204.246.24:8080/FilmArtsHD/index.m3u8
 - **FilmUA Live** — Ukraine — UA — https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
 - **HomePlus** — Iran — IR — https://homeplushls.wns.live/hls/stream.m3u8
-- **IBM Soul TV (1080p)** — International — GN — https://playtv4k.live/live/ibmsoultv/index.m3u8
 - **ICC plus (1080p)** — United States — US — https://icchls.wns.live/hls/stream.m3u8
 - **Kino TV HD (1080p)** — Russia — RU — http://176.118.197.101/KinoTvHD/playlist.m3u8
+- **Kinoman (576p)** — Russia — RU — http://185.121.1.163:8083/Kinoman/index.m3u8
 - **Mosfilm Gold Collection (576p)** — Russia — RU — http://31.222.235.15/mosfilm/index.m3u8
 - **Patriot (720p)** — Russia — RU — https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
 - **Sundance TV (Spain)** — Spain — ES — https://cdn.stmify.com/zapitv/stream/SUNDANCE_TV/sundance_hd.mpd
 - **TVS Film Noir Network (720p)** — United States — US — https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
+- **Viasat Kino (Ukraine)** — Ukraine — UA — http://138.201.201.47/playlist.php?id=viasat_kino
 - **7 RadioVisione (720p)** — Italy — IT — https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
-- **Abdulmajeed Abdullah (1080p)** — Saudi Arabia — SA — https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8
-- **Air Connect TV (576p)** — France — FR — https://tv.airconnectradio.com/live.m3u8
 - **Andina RTV (720p)** — Peru — PE — https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8
 - **ATN Music (360p)** — Bangladesh — BD — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
 - **BRIDGE Classic (576p)** — Russia — RU — http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8
+- **Busuioc TV (1080p)** — International — MD — https://live.busuioctv.md/hls/busuioctv/index.m3u8
 - **D Music (1280p) [Not 24/7]** — International — KH — http://43.252.18.195:5080/live/streams/WCVNews.playlist.m3u8
-- **Farra Play (576p)** — Paraguay — PY — https://stream.farra.com.py/live/farra_low.m3u8
 - **GMTV (1080p)** — United States — US — https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341
 - **Italianissimo (360p) [Not 24/7]** — Venezuela — VE — https://vcp.myplaytv.com/italianissimo/italianissimo/playlist.m3u8
 - **La Hermandad Salsera (1080p) [Not 24/7]** — Colombia — CO — https://streamlov.alsolnet.com/hermandadsalsera/live/playlist.m3u8
 - **La Voz del Tropico (480p) [Geo-blocked]** — Dominican Republic — DO — https://ss2.tvrdomi.com:1936/lavozdeltropico/lavozdeltropico/playlist.m3u8
 - **LaPuraCrema Television** — Venezuela — VE — https://streamlov.alsolnet.com/lapuracrema/live/playlist.m3u8
-- **MCM Pop** — France — FR — http://176.65.153.78:8201/play/a070/index.m3u8
 - **Mi Musica Hits (720p)** — United States — US — http://38.188.186.47:4000/play/a04n/index.m3u8
-- **Mooz Dance HD** — Romania — RO — http://91.235.165.117:8001/play/a07s/index.m3u8
-- **Mooz Hits** — Romania — RO — http://91.235.165.117:8001/play/a06g/index.m3u8
-- **Mooz Ro!** — Romania — RO — http://91.235.165.117:8001/play/a06f/index.m3u8
+- **Mohammed Abdo (1080p)** — Saudi Arabia — SA — https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8
 - **Nande Portetepe TV** — Paraguay — PY — https://video.hostingcaaguazu.com:19360/nandeportetepe/nandeportetepe.m3u8
 - **Online TV Nusantara (720p) [Not 24/7]** — Indonesia — ID — https://5bf7b725107e5.streamlock.net/onlinetvnusantara/onlinetvnusantara/playlist.m3u8
 - **Oxigeno TV (360p) [Not 24/7]** — Venezuela — VE — https://vcp.myplaytv.com/oxigenotv/oxigenotv/playlist.m3u8
+- **Real Music TV (720p)** — Greece — GR — https://webtv.topwebhost.gr:3302/stream/play.m3u8
 - **Rewind TV (1080p)** — Chile — CL — https://tls-cl.cdnz.cl/rewindtv/live/playlist.m3u8
 - **Totovision** — International — GT — https://cdn.streamhispanatv.net:3652/live/totovisiongtlive.m3u8
-- **Tropical Moon Urban TV [Not 24/7]** — Panama — PA — https://sistemastr.tropicalmoonmedia.com/live/D8E123ACA054EF85B153C354A481A406/4.m3u8
-- **Tv Carigso (720p)** — International — BO — https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8
-- **TV Duga+ (720p) [Not 24/7]** — International — RS — http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8
-- **TV Rodina (1080p)** — Bulgaria — BG — https://shift03.isp.bg/RodinaTV/index.m3u8
-- **TZiK [Not 24/7]** — France — FR — https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8
-- **UA Music (1080p)** — Ukraine — UA — http://stream.mcquack.net/281/index.m3u8
-- **Vallenato Internacional (720p) [Not 24/7]** — United States — US — https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8
-- **Vantage Base (720p)** — Estonia — EE — https://hls.lulzy.eu/vbase_1080/index.m3u8
-- **Vantage Classic (720p)** — Estonia — EE — https://cdn-backup.lulzy.eu/vclassic_stream/index.m3u8
-- **Vantage Dance (720p)** — Estonia — EE — https://cdn-backup.lulzy.eu/vdance_stream/index.m3u8
-- **Vantage Music (720p) [Geo-blocked]** — Estonia — EE — https://cdn-backup.lulzy.eu/vmusic_stream/index.m3u8
-- **Vantage Xmas** — Estonia — EE — https://hls.lulzy.eu/vxmas_1080/index.m3u8
-- **Verba (720p) [Geo-blocked]** — Russia — RU — https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8
-- **Vevo 2K (1080p)** — United States — US — https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8
+- **Vevo '70s (1080p)** — United States — US — https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8
+- **Vevo '80s (1080p)** — United States — US — https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8
+- **Vevo '90s (1080p)** — United States — US — https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8
+- **Vevo Country** — United States — US — https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8
+- **Vevo Retro Rock (1080p)** — United States — US — https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8
+- **Vevo True School Hip-Hop** — United States — US — https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
+- **Video Rola (1080p)** — Italy — IT — https://d3b2epqdk0p7vd.cloudfront.net/out/v1/8a448b5e16384af4a3c8146a7b049c32/index.m3u8
+- **Vijay Takkar APAC (1080p)** — Indian Music — IN — https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd
+- **WOX TV (1080p)** — United States — US — https://www.woxtv.net/senal/woxtv.m3u8
+- **Yo! MTV (1080p)** — United States — US — https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
+- **Yo! MTV CA (1080p)** — United States — US — https://jmp2.uk/plu-654102ed770cf1000866c307.m3u8
+- **ZFM Zoetermeer TV (720p)** — Netherlands — NL — https://zfmzoetermeer.nl/live/master.m3u8
+- **Zona Music TV (1080p)** — Costa Rica — CR — https://acceso.radiosportstv.online:3022/stream/play.m3u8
 
 ## Backup alternates
 
+- **Cinemax Latin America** — US — https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
+- **HBO Xtreme Latin America** — US — https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
+- **Viasat Kino Action** — UA — http://138.201.201.47/playlist.php?id=viasat_action
+- **Viasat Kino Comedy** — UA — http://138.201.201.47/playlist.php?id=viasat_comedy
+- **Viasat Kino World** — UA — http://138.201.201.47/playlist.php?id=viasat_world
+- **8XM** — PK — https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 
 ## Rejections
 
 - Indian news channel is prohibited: 289
 - Indian religious channel is prohibited: 122
-- News is outside the Movies/Music-only discovery policy: 752
+- News is outside the Movies/Music-only discovery policy: 753
 - Pakistani news channel is prohibited: 29
 - Pakistani religious channel is prohibited: 16
 - TV series is not a dedicated Movie/Music channel: 24
-- channel is not clearly dedicated to Movies or Music: 37
+- channel is not clearly dedicated to Movies or Music: 39
 - country is unknown or ambiguous: 11
 - general entertainment is not a dedicated Movie/Music channel: 63
 - known Indian prohibited brand/category is prohibited: 19
-- non-Movie/Music genre is outside the discovery policy: 1371
+- non-Movie/Music genre is outside the discovery policy: 1377
 - non-real/test channel: 1
 - permanently banned channel: 11
-- source category is not Movies or Music: 6422
+- source category is not Movies or Music: 6449
 - test/VOD/non-TV name: 301
 - unsafe or tokenized URL: 197
 
 ## Stream verification
 
-- Run timestamp: 2026-12-04T04:33:46+06:00
+- Run timestamp: 2026-12-05T05:55:46+06:00
 - Mode: international
-- New discovery entries probed: 50
-- Verified live media responses: 14
-- Verified new primary channels added to permanent groups: 14
-- Verified alternate streams retained in Backup: 0
+- New discovery entries probed: 53
+- Verified live media responses: 17
+- Verified new primary channels added to permanent groups: 15
+- Verified alternate streams retained in Backup: 2
 - Inconclusive candidates retained for manual review: 0
-- Inconclusive new International candidates moved to Review: 8
+- Inconclusive new International candidates excluded (no manual review): 6
 - Unverified backup streams moved to Review: 0
-- Definitively dead new candidates removed: 28
+- Definitively dead new candidates removed: 30
 - Duplicate newly discovered stream entries removed: 0
 - Existing country groups changed by discovery: 0
 - Logo references localized to authentic repository assets: 0
-- Candidates retained without authentic local logos (no placeholder used): 10
+- Candidates retained without authentic local logos (no placeholder used): 6
 
 ### Stream probe details
-- Removed newly discovered Film & Arts (1080p) from Argentina — HTTP 404.
-- Removed newly discovered ATN Music (360p) from Bangladesh — HTTP 404.
-- Kept TV Rodina (1080p) in Bulgaria without tvg-logo — no authentic local repository asset was available.
-- Removed newly discovered Rewind TV (1080p) from Chile — HTTP 404.
-- Removed newly discovered La Hermandad Salsera (1080p) [Not 24/7] from Colombia — HTTP 404.
-- Removed newly discovered La Voz del Tropico (480p) [Geo-blocked] from Dominican Republic — HTTP 404.
-- Kept Vantage Base (720p) in Estonia without tvg-logo — no authentic local repository asset was available.
-- Moved unverified new International candidate Vantage Classic (720p) from Estonia to Review — probe was inconclusive (connection could not be confirmed: URLError).
-- Moved unverified new International candidate Vantage Dance (720p) from Estonia to Review — probe was inconclusive (connection could not be confirmed: URLError).
-- Moved unverified new International candidate Vantage Music (720p) [Geo-blocked] from Estonia to Review — probe was inconclusive (connection could not be confirmed: URLError).
-- Kept Vantage Xmas in Estonia without tvg-logo — no authentic local repository asset was available.
-- Kept Air Connect TV (576p) in France without tvg-logo — no authentic local repository asset was available.
-- Moved unverified new International candidate MCM Pop from France to Review — probe was inconclusive (HTTP 403; access/availability could not be confirmed).
-- Kept MCM Pop in France without tvg-logo — no authentic local repository asset was available.
-- Moved unverified new International candidate TZiK [Not 24/7] from France to Review — probe was inconclusive (connection could not be confirmed: URLError).
-- Removed newly discovered Online TV Nusantara (720p) [Not 24/7] from Indonesia — HTTP 404.
-- Removed newly discovered D Music (1280p) [Not 24/7] from International — HTTP 404.
-- Kept IBM Soul TV (1080p) in International without tvg-logo — no authentic local repository asset was available.
-- Removed newly discovered Totovision from International — HTTP 404.
-- Kept Tv Carigso (720p) in International without tvg-logo — no authentic local repository asset was available.
-- Removed newly discovered HomePlus from Iran — HTTP 404.
-- Removed newly discovered 7 RadioVisione (720p) from Italy — HTTP 404.
-- Removed newly discovered Az Cinema (1080p) from Mexico — HTTP 404.
-- Kept Tropical Moon Urban TV [Not 24/7] in Panama without tvg-logo — no authentic local repository asset was available.
-- Removed newly discovered Nande Portetepe TV from Paraguay — HTTP 404.
-- Removed newly discovered Andina RTV (720p) from Peru — HTTP 404.
-- Removed newly discovered BRIDGE Classic (576p) from Russia — HTTP 404.
-- Removed newly discovered Kino TV HD (1080p) from Russia — HTTP 404.
-- Removed newly discovered Mosfilm Gold Collection (576p) from Russia — HTTP 404.
-- Removed newly discovered Patriot (720p) from Russia — HTTP 404.
-- Moved unverified new International candidate Verba (720p) [Geo-blocked] from Russia to Review — probe was inconclusive (HTTP 403; access/availability could not be confirmed).
-- Kept Verba (720p) [Geo-blocked] in Russia without tvg-logo — no authentic local repository asset was available.
-- Kept Abdulmajeed Abdullah (1080p) in Saudi Arabia without tvg-logo — no authentic local repository asset was available.
-- Removed newly discovered Sundance TV (Spain) from Spain — HTTP 404.
-- Removed newly discovered FilmUA Live from Ukraine — HTTP 404.
-- Moved unverified new International candidate UA Music (1080p) from Ukraine to Review — probe was inconclusive (HTTP 403; access/availability could not be confirmed).
-- Removed newly discovered AMC (United States) (1080p) [Geo-blocked] from United States — HTTP 404.
-- Removed newly discovered AMC Latin America (1080p) from United States — HTTP 404.
-- Removed newly discovered GMTV (1080p) from United States — HTTP 404.
-- Removed newly discovered ICC plus (1080p) from United States — HTTP 404.
-- Removed newly discovered Mi Musica Hits (720p) from United States — HTTP 404.
-- Removed newly discovered TVS Film Noir Network (720p) from United States — HTTP success returned an HTML/error page, not a TV stream.
-- Moved unverified new International candidate Vallenato Internacional (720p) [Not 24/7] from United States to Review — probe was inconclusive (connection could not be confirmed: URLError).
-- Removed newly discovered Italianissimo (360p) [Not 24/7] from Venezuela — HTTP 404.
-- Removed newly discovered LaPuraCrema Television from Venezuela — HTTP 404.
-- Removed newly discovered Oxigeno TV (360p) [Not 24/7] from Venezuela — HTTP 404.
+- Excluded newly discovered Film & Arts (1080p) from Argentina — HTTP 404.
+- Excluded newly discovered ATN Music (360p) from Bangladesh — HTTP 404.
+- Excluded newly discovered Rewind TV (1080p) from Chile — HTTP 404.
+- Excluded newly discovered La Hermandad Salsera (1080p) [Not 24/7] from Colombia — HTTP 404.
+- Excluded inconclusive International candidate Zona Music TV (1080p) from Costa Rica — connection could not be confirmed: URLError; no manual-review queue.
+- Excluded newly discovered La Voz del Tropico (480p) [Geo-blocked] from Dominican Republic — HTTP 404.
+- Kept Alfa Dramas (720p) in Greece without tvg-logo — no authentic local repository asset was available.
+- Kept Real Music TV (720p) in Greece without tvg-logo — no authentic local repository asset was available.
+- Excluded newly discovered Online TV Nusantara (720p) [Not 24/7] from Indonesia — HTTP 404.
+- Kept Busuioc TV (1080p) in International without tvg-logo — no authentic local repository asset was available.
+- Excluded newly discovered D Music (1280p) [Not 24/7] from International — HTTP 404.
+- Excluded newly discovered Totovision from International — HTTP 404.
+- Excluded newly discovered HomePlus from Iran — HTTP 404.
+- Excluded newly discovered 7 RadioVisione (720p) from Italy — HTTP 404.
+- Excluded inconclusive International candidate Video Rola (1080p) from Italy — HTTP 403; access/availability could not be confirmed; no manual-review queue.
+- Excluded newly discovered Az Cinema (1080p) from Mexico — HTTP 404.
+- Excluded newly discovered ZFM Zoetermeer TV (720p) from Netherlands — HTTP 404.
+- Excluded newly discovered Nande Portetepe TV from Paraguay — HTTP 404.
+- Excluded newly discovered Andina RTV (720p) from Peru — HTTP 404.
+- Excluded newly discovered BRIDGE Classic (576p) from Russia — HTTP 404.
+- Excluded newly discovered Kino TV HD (1080p) from Russia — HTTP 404.
+- Kept Kinoman (576p) in Russia without tvg-logo — no authentic local repository asset was available.
+- Excluded newly discovered Mosfilm Gold Collection (576p) from Russia — HTTP 404.
+- Excluded newly discovered Patriot (720p) from Russia — HTTP 404.
+- Kept Mohammed Abdo (1080p) in Saudi Arabia without tvg-logo — no authentic local repository asset was available.
+- Excluded newly discovered Sundance TV (Spain) from Spain — HTTP 404.
+- Excluded newly discovered FilmUA Live from Ukraine — HTTP 404.
+- Excluded inconclusive International candidate Viasat Kino (Ukraine) from Ukraine — HTTP 500; access/availability could not be confirmed; no manual-review queue.
+- Excluded newly discovered AMC (United States) (1080p) [Geo-blocked] from United States — HTTP 404.
+- Excluded newly discovered AMC Latin America (1080p) from United States — HTTP 404.
+- Excluded newly discovered GMTV (1080p) from United States — HTTP 404.
+- Excluded newly discovered ICC plus (1080p) from United States — HTTP 404.
+- Excluded newly discovered Mi Musica Hits (720p) from United States — HTTP 404.
+- Excluded newly discovered TVS Film Noir Network (720p) from United States — HTTP success returned an HTML/error page, not a TV stream.
+- Kept WOX TV (1080p) in United States without tvg-logo — no authentic local repository asset was available.
+- Excluded newly discovered Italianissimo (360p) [Not 24/7] from Venezuela — HTTP 404.
+- Excluded newly discovered LaPuraCrema Television from Venezuela — HTTP 404.
+- Excluded newly discovered Oxigeno TV (360p) [Not 24/7] from Venezuela — HTTP 404.
+- Excluded newly discovered 8XM from Backup — HTTP 404.
+- Excluded inconclusive International candidate Viasat Kino Action from Backup — HTTP 500; access/availability could not be confirmed; no manual-review queue.
+- Excluded inconclusive International candidate Viasat Kino Comedy from Backup — HTTP 500; access/availability could not be confirmed; no manual-review queue.
+- Excluded inconclusive International candidate Viasat Kino World from Backup — HTTP 500; access/availability could not be confirmed; no manual-review queue.
 
 ## Final validation
 
-- Run timestamp: 2026-12-04T04:33:47+06:00
-- Validation status: PASS
-- M3U entries parsed: 4128
+- Run timestamp: 2026-12-05T05:55:47+06:00
+- Validation status: FAIL
+- M3U entries parsed: 4139
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 10
+- Discovery entries missing a logo (left blank rather than using a placeholder): 6
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
+
+### Blockers
+- International new primary is in the wrong permanent group: Vijay Takkar APAC (1080p) is in Indian Music, expected International Music or its qualified country group
+- International new primary is in the wrong permanent group: Busuioc TV (1080p) is in International, expected International Music or its qualified country group
