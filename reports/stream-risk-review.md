@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-12-04T05:00:53+00:00**
+Generated: **2026-12-04T12:16:51+00:00**
 IPTV-Playlist.m3u SHA-256: **f395b1103799e242ca5a10c87865e2814344a5cbde85df73e066146ba1c598c5**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
