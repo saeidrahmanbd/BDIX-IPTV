@@ -807,6 +807,14 @@ def final_mode(playlist, report, baseline, mode):
         review_new = [e["name"] for e in new_entries if e["group"].casefold() in {"review", "new channels", "new backup", "new backups", "not playing"}]
         if review_new:
             errors.append("International new discoveries must not enter manual-review queues: " + ", ".join(review_new[:20]))
+        for entry in new_entries:
+            if entry["group"].casefold() in {"backup", "backups"}:
+                continue
+            expected_group, policy_reason, _ = discovery.discovery_eligibility(entry["attrs"], entry["name"])
+            if not expected_group:
+                errors.append(f"International new primary violates Movies/Music-only discovery policy: {entry['name']} — {policy_reason}")
+            elif entry["group"] != expected_group:
+                errors.append(f"International new primary is in the wrong permanent group: {entry['name']} is in {entry['group']}, expected {expected_group}")
 
     url_counts = Counter(stream_url_key(e["url"]) for e in entries)
     duplicate_count = sum(max(0, count - max(1, baseline_url_counts[url])) for url, count in url_counts.items())
