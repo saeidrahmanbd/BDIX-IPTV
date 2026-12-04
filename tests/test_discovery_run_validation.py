@@ -941,7 +941,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
 
-    def test_international_probe_does_not_create_manual_review_holds(self):
+    def test_international_probe_keeps_fashion_tv_and_stably_reorders_review_holds(self):
         from validate_discovery_run import stable_group_order
 
         registry = ["Fashion TV", "Review", "New Channels", "New Backups", "Backup"]
@@ -960,7 +960,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             line.split('group-title="', 1)[1].split('"', 1)[0]
             for line in ordered if line.startswith("#EXTINF:")
         ]
-        self.assertEqual(groups, ["Fashion TV", "New Backups"])
+        self.assertEqual(groups, ["Fashion TV", "Review", "New Backups"])
         self.assertLess(
             next(i for i, line in enumerate(ordered) if 'tvg-name="FashionTV Europe"' in line),
             next(i for i, line in enumerate(ordered) if 'tvg-name="Existing Review"' in line),
@@ -1078,6 +1078,31 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         self.assertIn("directly into their permanent country/category group", international)
         self.assertNotIn("normalized.sort(", international)
         self.assertNotIn("reorganize_international_playlist.py", workflow)
+
+    def test_international_probe_excludes_inconclusive_new_candidate_instead_of_review(self):
+        import tempfile
+        from unittest.mock import patch
+        import validate_discovery_run as validation
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "baseline.m3u"
+            report = root / "report.md"
+            header = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","International Movies","Review","Backup"]\n'
+            row = (
+                '#EXTINF:-1 tvg-id="NewMovie.us" tvg-name="New Movie" tvg-country="US" '
+                'tvg-content="Movies" group-title="International Movies",New Movie\n'
+                'https://example.org/new-movie.m3u8\n'
+            )
+            baseline.write_text(header, encoding="utf-8")
+            playlist.write_text(header + row, encoding="utf-8")
+            report.write_text("# Report\n", encoding="utf-8")
+            with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")):
+                validation.probe_mode(str(playlist), str(report), str(baseline), "international")
+            output = playlist.read_text(encoding="utf-8")
+            self.assertNotIn("New Movie", output)
+            self.assertIn("no manual-review queue", report.read_text(encoding="utf-8"))
 
 if __name__ == "__main__":
     unittest.main()
