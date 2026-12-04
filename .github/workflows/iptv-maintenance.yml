@@ -1,7 +1,7 @@
 name: IPTV Playlist Update
 run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recovery' || github.workflow }}
 # IPTV-Playlist.m3u is owner-curated: existing rows are immutable; only metadata/logo/EPG repairs and new manual-queue rows are allowed.
-# A queued run superseded by later commits must be retriggered from the current main revision.
+# A queued run always reconciles against latest main; only changed workflow/guard code blocks execution.
 # Rebuild all playlist-owned audit, gate, stream-health, logo and dashboard snapshots.
 # Playlist-only maintenance. EPG generation/validation is owned by Refresh IPTV EPG.
 # Stream URL identity must use scripts/stream_url_identity.py; never lowercase an entire stream URL.
@@ -259,34 +259,9 @@ jobs:
           CURRENT_WORKFLOW_BLOB="$(git rev-parse "FETCH_HEAD:.github/workflows/iptv-maintenance.yml")"
           EVENT_GUARD_BLOB="$(git rev-parse "${GITHUB_SHA}:scripts/discovery_schedule_guard.py")"
           CURRENT_GUARD_BLOB="$(git rev-parse "FETCH_HEAD:scripts/discovery_schedule_guard.py")"
-          for path in \
-            "config/iptv-group-order.json" \
-            "config/international-group-order.json" \
-            "scripts/iptv_group_order.py" \
-            "scripts/international_group_order.py" \
-            "scripts/audit_playlist.py" \
-            "scripts/protect_main_playlist.py" \
-            "scripts/renumber_active_channels.py" \
-            "scripts/convert_referenced_logos_to_png.py" \
-            "scripts/logo_source_catalog.py" \
-            "scripts/repair_playlist_logos.py" \
-            "tests/test_logo_repair_source_hints.py" \
-            "IPTV-Playlist.m3u" \
-            "International-Playlist.m3u" \
-            "xtream-main/worker.js" \
-            "tests/test_main_playlist_group_order.py" \
-            "tests/test_iptv_group_order.py" \
-            "tests/test_international_group_order.py"; do
-            EVENT_CONTRACT_BLOB="$(git rev-parse "${GITHUB_SHA}:${path}" 2>/dev/null || true)"
-            CURRENT_CONTRACT_BLOB="$(git rev-parse "FETCH_HEAD:${path}" 2>/dev/null || true)"
-            if [[ "$EVENT_CONTRACT_BLOB" != "$CURRENT_CONTRACT_BLOB" ]]; then
-              echo "::notice::Skipping superseded maintenance run; playlist group-order contract inputs changed on main."
-              exit 0
-            fi
-          done
           if [[ "$EVENT_WORKFLOW_BLOB" != "$CURRENT_WORKFLOW_BLOB" || "$EVENT_GUARD_BLOB" != "$CURRENT_GUARD_BLOB" ]]; then
-            echo "::notice::Skipping superseded queued IPTV maintenance run; a newer workflow or daily-guard definition is on main. No playlist files were changed."
-            exit 0
+            echo "::error::Superseded maintenance workflow or daily-guard definition detected. This run did not execute the writer; watchdog recovery must retry from current main."
+            exit 78
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
