@@ -815,8 +815,14 @@ def final_mode(playlist, report, baseline, mode):
             expected_group, policy_reason, _ = discovery.discovery_eligibility(policy_attrs, entry["name"])
             if not expected_group:
                 errors.append(f"International new primary violates Movies/Music-only discovery policy: {entry['name']} — {policy_reason}")
-            elif entry["group"] != expected_group:
-                errors.append(f"International new primary is in the wrong permanent group: {entry['name']} is in {entry['group']}, expected {expected_group}")
+            else:
+                country_code = discovery.country_code(entry["attrs"])
+                is_qualified_country_group = (
+                    country_code in qualified_country_groups
+                    and entry["group"] == discovery.country_group(country_code)
+                )
+                if entry["group"] != expected_group and not is_qualified_country_group:
+                    errors.append(f"International new primary is in the wrong permanent group: {entry['name']} is in {entry['group']}, expected {expected_group} or its qualified country group")
 
     url_counts = Counter(stream_url_key(e["url"]) for e in entries)
     duplicate_count = sum(max(0, count - max(1, baseline_url_counts[url])) for url, count in url_counts.items())
