@@ -301,31 +301,36 @@ def international_health_publication_matches_inputs(
         return False
 
 
-def maintenance_publication_matches_inputs(
-    root: str | Path = ".", target_date: date | None = None
-) -> bool:
-    """Require the maintenance report to describe today's exact IPTV playlist."""
+def maintenance_publication_matches_inputs(root: str | Path = ".", target_date: date | None = None, run_id: int | None = None) -> bool:
+    """Require a fresh maintenance report and, for watchdog ownership, its exact run marker."""
     root = Path(root)
     report_path = root / "reports" / "maintenance-report.md"
+    marker_path = root / "reports" / "maintenance-publication.json"
     playlist_path = root / "IPTV-Playlist.m3u"
     try:
         report = report_path.read_text(encoding="utf-8")
         if not playlist_path.is_file():
             return False
         generated_date = _report_bangladesh_date(report)
-        fingerprint = re.search(
-            r"Source playlist SHA-256: \*\*([0-9a-f]{64})\*\*",
-            report, re.I,
-        )
+        fingerprint = re.search(r"Source playlist SHA-256: \*\*([0-9a-f]{64})\*\*", report, re.I)
         if not generated_date or not fingerprint:
             return False
         if target_date is not None and generated_date != target_date:
             return False
         actual = hashlib.sha256(playlist_path.read_bytes()).hexdigest()
-        return actual.casefold() == fingerprint.group(1).casefold()
-    except (OSError, UnicodeError, ValueError):
+        if actual.casefold() != fingerprint.group(1).casefold():
+            return False
+        if run_id is not None:
+            marker = json.loads(marker_path.read_text(encoding="utf-8"))
+            if int(marker.get("run_id", -1)) != int(run_id):
+                return False
+            if target_date is not None and marker.get("bangladesh_date") != target_date.isoformat():
+                return False
+            if str(marker.get("iptv_playlist_sha256", "")).casefold() != actual.casefold():
+                return False
+        return True
+    except (OSError, UnicodeError, ValueError, TypeError):
         return False
-
 
 def watchdog_run_blocks_retry(
     run: dict[str, Any],
@@ -352,7 +357,7 @@ def watchdog_run_blocks_retry(
             )
             return False
     if status == "completed" and workflow_file == "iptv-maintenance.yml":
-        if not created_at or not maintenance_publication_matches_inputs(".", bangladesh_date(created_at)):
+        if not created_at or not maintenance_publication_matches_inputs(".", bangladesh_date(created_at), int(run.get("id", -1))):
             print(
                 f"Maintenance run {run.get('id')} does not satisfy today's obligation: "
                 "maintenance report is stale or its playlist fingerprint does not match."

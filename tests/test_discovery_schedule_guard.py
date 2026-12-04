@@ -61,6 +61,20 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         with patch.object(guard, "international_health_publication_matches_inputs", return_value=True):
             self.assertTrue(guard.watchdog_run_blocks_retry(run, workflow_file="international-stream-health.yml"))
 
+    def test_maintenance_publication_requires_exact_run_marker(self):
+        import hashlib, json, tempfile
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "reports").mkdir()
+            playlist = b"#EXTM3U\\nowner-curated"
+            (root / "IPTV-Playlist.m3u").write_bytes(playlist)
+            digest = hashlib.sha256(playlist).hexdigest()
+            (root / "reports" / "maintenance-report.md").write_text(f"Generated: **2026-11-29T07:40:27+06:00**\\nSource playlist SHA-256: **{digest}**", encoding="utf-8")
+            marker = {"run_id": 904, "bangladesh_date": "2026-11-29", "iptv_playlist_sha256": digest}
+            (root / "reports" / "maintenance-publication.json").write_text(json.dumps(marker), encoding="utf-8")
+            self.assertTrue(guard.maintenance_publication_matches_inputs(root, date(2026, 11, 29), 904))
+            self.assertFalse(guard.maintenance_publication_matches_inputs(root, date(2026, 11, 29), 903))
+
     def test_successful_but_stale_maintenance_run_does_not_satisfy_watchdog(self):
         run = {
             "id": 903, "event": "schedule", "status": "completed", "conclusion": "success",
