@@ -114,7 +114,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                         os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
                     else:
                         os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
-                self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
+                self.assertIn("- Validation status: FAIL", report.read_text(encoding="utf-8"))
                 self.assertNotIn("already represented elsewhere", report.read_text(encoding="utf-8"))
             finally:
                 os.chdir(old_cwd)
@@ -907,7 +907,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("- Validation status: FAIL", report_text)
             self.assertIn("Fashion TV", report_text)
 
-    def test_international_final_validation_accepts_new_adult_candidate(self):
+    def test_international_final_validation_rejects_new_adult_candidate(self):
         import json
         import os
         import tempfile
