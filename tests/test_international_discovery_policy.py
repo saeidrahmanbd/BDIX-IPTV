@@ -28,12 +28,13 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
     def test_dominican_republic_iso_code_maps_to_permanent_group_title(self):
         self.assertEqual(discovery.country_group("DO"), "Dominican Republic")
 
-    def test_report_states_adult_exception_and_worldwide_movies_music_policy(self):
+    def test_report_states_strict_worldwide_movies_music_only_policy(self):
         summary = discovery.INTERNATIONAL_DISCOVERY_POLICY_SUMMARY
         self.assertIn("any verified country", summary)
-        self.assertIn("Adult channels", summary)
+        self.assertNotIn("Adult", summary)
         self.assertIn("dedicated Movies or Music", summary)
         self.assertNotIn("accept all genres", summary)
+        self.assertIn("verified alternate streams enter Backup", summary)
 
     def test_bd_in_pk_do_not_receive_non_movie_music_discovery_exemptions(self):
         cases = [
@@ -182,6 +183,13 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             reorg.classify(backup_attrs, "Adult Channel Alpha", "Backup", "US", promote_backup=True),
             ("Adult", None, None),
         )
+
+    def test_new_adult_candidates_are_not_eligible_for_international_discovery(self):
+        attrs = {"tvg-country": "US", "tvg-id": "adult.us", "group-title": "Adult", "tvg-content": "Adult"}
+        target, reason, country = discovery.discovery_eligibility(attrs, "Adult Channel")
+        self.assertIsNone(target)
+        self.assertIn("Adult channels are outside", reason)
+        self.assertEqual(country, "US")
 
     def test_explicit_adult_backup_ids_are_restored_to_adult_group(self):
         attrs = {"group-title": "Backup", "tvg-id": "custom.xxx-bang-bus", "tvg-content": ""}
