@@ -928,12 +928,12 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
         ):
             target, reason, verified = self.eligible(name, genre, country, ident)
             self.assertEqual((target is None, "Adult channels are outside" in reason, verified), (True, True, country))
-            self.assertEqual(
+            self.assertIn(
+                "Adult channels are outside",
                 intl_validator.foreign_movie_music_error(
                     {"tvg-id": ident, "tvg-country": country, "tvg-content": genre},
                     name, country
                 ),
-                "",
             )
 
     def test_raw_repository_logo_url_is_resolved_to_a_local_asset(self):
