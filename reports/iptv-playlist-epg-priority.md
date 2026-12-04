@@ -1,13 +1,13 @@
 # IPTV-Playlist EPG Priority Audit
 
-Generated: **2026-12-04T03:51:45+00:00**
+Generated: **2026-12-04T04:21:31+00:00**
 
 This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an automatic mapping mechanism. Backup, Review, Test and discovery-queue groups are excluded using the same active-group policy as the main EPG audit.
 
 - Active unique IPTV-Playlist identities: **995**
 - IDs with a retained source mapping: **497**
 - IDs with current/future source schedules: **444**
-- IDs with published current/future programmes: **429**
+- IDs with published current/future programmes: **430**
 - IDs without a source mapping: **498**
 
 ## Channel-level priorities
@@ -532,7 +532,6 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | NO CURRENT SOURCE SCHEDULE | Indian Entertainment | Suriyan TV | SuriyanTV.in@SD | MAPPED_NOT_CURRENTLY_FOUND | ts1384 | - | CHANNEL ONLY |
 | NO CURRENT SOURCE SCHEDULE | Indian Entertainment | The Q India | TheQIndia.us@SD | MAPPED_NOT_CURRENTLY_FOUND | The.Q.India.in | - | CHANNEL ONLY |
 | NO CURRENT SOURCE SCHEDULE | Indian Entertainment | Zingabad | Zingabad.in@SD | MAPPED_NOT_CURRENTLY_FOUND | 7258 | - | CHANNEL ONLY |
-| NO CURRENT SOURCE SCHEDULE | Indian Movies | B4U Movies | B4UMovies.in@India | MAPPED_ENDED | B4U.Movies.in \| B4UMovies.in \| 577237 \| 140063 \| LIVETV_LIVETVCHANNEL_B4U_MOVIES \| jtv182 \| 182 | https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz \| https://iptv-epg.org/files/epg-in.xml.gz \| https://www.free-epg.de/api/epg/in.xml.gz \| https://www.open-epg.com/files/india.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml \| https://m3u-edit.com/epg-source.php?file=IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml \| https://avkb.short.gy/epg.xml.gz | CHANNEL ONLY |
 | NO CURRENT SOURCE SCHEDULE | Indian Movies | Colour Blind | ColourBlind.intl | MAPPED_ENDED | 6464 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml | CHANNEL ONLY |
 | NO CURRENT SOURCE SCHEDULE | Indian Movies | Ekamra Cinema | EkamraCinema.in | MAPPED_NOT_CURRENTLY_FOUND | Ekamra.Cinema.in | - | CHANNEL ONLY |
 | NO CURRENT SOURCE SCHEDULE | Indian Movies | Manoranjan Prime | ManoranjanPrime.in@SD | MAPPED_NOT_CURRENTLY_FOUND | 154892 \| 10000000075992492 | - | CHANNEL ONLY |
@@ -617,7 +616,7 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | PUBLISHED | Documentaries | Witness to Justice | WitnessToJustice.us | MAPPED | US700010XK | https://i.mjh.nz/SamsungTVPlus/us.xml | YES |
 | PUBLISHED | Documentaries | Wonder | Wonder.us | MAPPED | plex.tv.Wonder.plex | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | YES |
 | PUBLISHED | Documentaries | World War TV | WorldWarTV.us | MAPPED | WorldWarTV.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
-| PUBLISHED | Indian Bangla | Aakaash Aath | AakaashAath.in@SD | MAPPED | AakaashAath.in@SD | iptv-org/epg (targeted build-time guide) | YES |
+| PUBLISHED | Indian Bangla | Aakaash Aath | AakaashAath.in@SD | MAPPED_NOT_CURRENTLY_FOUND | AakaashAath.in \| ts129 | - | YES |
 | PUBLISHED | Indian Bangla | Amar Bangla Digital | AmarBanglaDigital.in | MAPPED | jtv1962 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
 | PUBLISHED | Indian Bangla | BHI Channel | BHI.Channel.in | MAPPED | BHI.Channel.in \| jtv2914 | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz \| https://epg.lat/files/in.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN1.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
 | PUBLISHED | Indian Bangla | DD Bangla | DDBangla.in@SD | MAPPED | DD.Bangla.in \| 577363 \| 142778 \| LIVETV_LIVETVCHANNEL_DD_BANGLA \| jtv690 | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz \| https://epg.lat/files/in.xml.gz \| https://www.free-epg.de/api/epg/in.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml \| https://m3u-edit.com/epg-source.php?file=IN1.xml.gz \| https://m3u-edit.com/epg-source.php?file=IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
@@ -756,6 +755,7 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | PUBLISHED | Indian Movies | Anmol Cinema 2 | AnmolCinema2.in@SD | MAPPED | 144449 \| LIVETV_LIVETVCHANNEL_ZEE_ANMOL_CINEMA_2 \| Anmol.Cinema.2.in \| 0-9-bigganga | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/zee5.xml | YES |
 | PUBLISHED | Indian Movies | Asianet Movies | AsianetMovies.in@SD | MAPPED | ASIANET.MOVIES.in \| 576949 \| 577209 \| 142677 \| 158302 \| LIVETV_LIVETVCHANNEL_ASIANET_MOVIES \| LIVETV_LIVETVCHANNEL_ASIANET_MOVIES_HD \| jtv1153 \| jtv459 | https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz \| https://www.free-epg.de/api/epg/in.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml \| https://m3u-edit.com/epg-source.php?file=IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | YES |
 | PUBLISHED | Indian Movies | B4U Bhojpuri | B4UBhojpuri.in@SD | MAPPED | LIVETV_LIVETVCHANNEL_B4U_BHOJPURI \| 1296 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://avkb.short.gy/epg.xml.gz | YES |
+| PUBLISHED | Indian Movies | B4U Movies | B4UMovies.in@India | MAPPED | B4UMovies.in@India | https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz \| https://iptv-epg.org/files/epg-in.xml.gz \| https://www.free-epg.de/api/epg/in.xml.gz \| https://www.open-epg.com/files/india.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml \| https://m3u-edit.com/epg-source.php?file=IN4.xml.gz \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml \| https://avkb.short.gy/epg.xml.gz \| iptv-org/epg (targeted build-time guide) | YES |
 | PUBLISHED | Indian Movies | Bhojpuri Cinema | BhojpuriCinema.in@SD | MAPPED | LIVETV_LIVETVCHANNEL_BHOJPURI_CINEMA \| jtv486 \| 486 | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml \| https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml \| https://avkb.short.gy/epg.xml.gz | YES |
 | PUBLISHED | Indian Movies | Bollygold | Bollygold.in@HD | MAPPED | IN4000600Q | https://i.mjh.nz/SamsungTVPlus/in.xml | YES |
 | PUBLISHED | Indian Movies | Colors Cineplex | ColorsCineplex.uk | MAPPED | ColorsCineplex.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
@@ -913,7 +913,7 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 | PUBLISHED | Religious | Eman Channel | EmanChannel | MAPPED | EmanChannel.uk \| Eman.Channel.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
 | PUBLISHED | Religious | iON TV UK | IONTV.uk@SD | MAPPED | ionTV.uk \| iON.TV.uk \| IONTV.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
 | PUBLISHED | Religious | Iqra Bangla | IqraBangla.uk | MAPPED | IQRABANGLA.uk \| IQRA.BANGLA.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz | YES |
-| PUBLISHED | Religious | Islam TV | 019de785-3c04-7852-b09a-dbcacbe4740e | MAPPED | IslamTV.uk \| IslamChannel.uk \| Islam.Channel.uk \| Islam.TV.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
+| PUBLISHED | Religious | Islam TV | 019de785-3c04-7852-b09a-dbcacbe4740e | MAPPED | IslamChannel.uk \| IslamTV.uk \| Islam.Channel.uk \| Islam.TV.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
 | PUBLISHED | Religious | Noor TV UK | NoorTV.uk | MAPPED | NoorTV.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
 | PUBLISHED | Religious | Takbeer TV UK | TakbeerTV.uk | MAPPED | TakbeerTV.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
 | PUBLISHED | Religious | TV One UK | TVOne.uk | MAPPED | TVOne.uk \| TV.One.uk | https://iptv-epg.org/files/epg-gb.xml.gz \| https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz \| https://www.open-epg.com/files/unitedkingdom.xml.gz | YES |
@@ -1022,4 +1022,4 @@ This report is scoped only to IPTV-Playlist.m3u. It is an action list, not an au
 ## Source Playlist Fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **f395b1103799e242ca5a10c87865e2814344a5cbde85df73e066146ba1c598c5**
-- International-Playlist.m3u SHA-256: **6669c8d502d78b5ed622f84a628831558b36a0be9ed8d0e55ecf2ba0218a8de7**
+- International-Playlist.m3u SHA-256: **0e9cc4689edd6ebeabf52fda7598c75eec548e22cd898f500a48d33f91fa178c**
