@@ -9581,13 +9581,13 @@
       "tvg_id": "FinestTV.de@SD",
       "country": "DE",
       "original_group": "Germany",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-04",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-01",
-      "consecutive_inconclusive": 3
+      "last_ok_date": "2026-12-04",
+      "consecutive_inconclusive": 0
     },
     "f5387f35d29ac47150dc593912c2ed9ce3c325ddb024496ac201e38719bc881b": {
       "name": "Folx Music Television",
@@ -19073,12 +19073,12 @@
       "tvg_id": "PlayTV.cm@SD",
       "country": "CM",
       "original_group": "International",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-04",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-03",
+      "last_ok_date": "2026-12-04",
       "last_failure_date": "2026-12-04",
       "consecutive_inconclusive": 0
     },
@@ -43787,13 +43787,13 @@
       "tvg_id": "BolEntertainment.pk@HD",
       "country": "PK",
       "original_group": "Pakistani",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-04",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-03",
+      "last_ok_date": "2026-12-04",
       "last_failure_date": "2026-12-04"
     },
     "382822da1bdcb71860d1ac4de3eb31546f92e205fc1f21f1ee8d9511033c7122": {
@@ -51615,13 +51615,13 @@
       "tvg_id": "KeralaTodayTV.in@SD",
       "country": "IN",
       "original_group": "Indian Entertainment",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-04",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-03",
+      "last_ok_date": "2026-12-04",
       "last_failure_date": "2026-12-04"
     },
     "ce1ea7522094b649a64e10ce3ce7c462d637517f2a366667b3040ece15ccff15": {
@@ -60274,11 +60274,11 @@
       "original_group": "Review",
       "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 1,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-04",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-03"
+      "last_ok_date": "2026-12-04"
     },
     "59bd56cf07b05e27ec20414337819dc3670b7eefa0521102f58b2d3bc3414d20": {
       "name": "Eurosport 2 Bulgaria",
@@ -60287,11 +60287,11 @@
       "original_group": "Review",
       "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 1,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-04",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-03"
+      "last_ok_date": "2026-12-04"
     },
     "27e1bd3a76eb368360b483fe85c6c769425c1c32416853a77e2d1caa53d2e1eb": {
       "name": "The Islamic Network (TIN TV)",
