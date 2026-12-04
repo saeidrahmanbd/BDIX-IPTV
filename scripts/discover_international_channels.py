@@ -216,7 +216,7 @@ def is_adult_channel(a,name):
  return group in {'adult','xxx','adultentertainment','erotic','porn'} or content in {'adult','xxx','porn','erotic','adultentertainment'} or bool(adult_names.search(text))
 
 def discovery_eligibility(a,name,allow_legacy_group=False):
-  """Accept clearly identified Adult channels or dedicated Movies/Music from verified countries."""
+  """Accept only clearly identified Movies/Music channels from verified countries."""
   code=country_code(a)
   permanent_reason=bd_discovery.prohibited_channel(a,name,"US",discovery=True)
   if permanent_reason: return None,permanent_reason,code
