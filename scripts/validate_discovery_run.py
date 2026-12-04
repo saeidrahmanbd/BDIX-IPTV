@@ -810,7 +810,9 @@ def final_mode(playlist, report, baseline, mode):
         for entry in new_entries:
             if entry["group"].casefold() in {"backup", "backups"}:
                 continue
-            expected_group, policy_reason, _ = discovery.discovery_eligibility(entry["attrs"], entry["name"])
+            policy_attrs = dict(entry["attrs"])
+            policy_attrs["group-title"] = ""
+            expected_group, policy_reason, _ = discovery.discovery_eligibility(policy_attrs, entry["name"])
             if not expected_group:
                 errors.append(f"International new primary violates Movies/Music-only discovery policy: {entry['name']} — {policy_reason}")
             elif entry["group"] != expected_group:
