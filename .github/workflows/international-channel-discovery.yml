@@ -189,7 +189,7 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add International-Playlist.m3u reports/international-channel-discovery.md logos/ scripts/validate_discovery_run.py tests/test_discovery_run_validation.py
+          git add International-Playlist.m3u reports/international-channel-discovery.md logos/ scripts/discover_international_channels.py scripts/validate_discovery_run.py tests/test_international_discovery_policy.py tests/test_discovery_run_validation.py
           if git diff --cached --quiet; then
             echo "No International discovery changes to publish."
             exit 0

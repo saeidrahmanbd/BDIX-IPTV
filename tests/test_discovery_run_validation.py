@@ -114,7 +114,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                         os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
                     else:
                         os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
-                self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
+                self.assertIn("- Validation status: FAIL", report.read_text(encoding="utf-8"))
                 self.assertNotIn("already represented elsewhere", report.read_text(encoding="utf-8"))
             finally:
                 os.chdir(old_cwd)
@@ -472,7 +472,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "iptv")
             output = playlist.read_text(encoding="utf-8")
-            self.assertIn('group-title="Review"', output)
+            self.assertNotIn("Bangladesh Network One", output)
             self.assertIn('x-discovery-hold-reason="unverified-backup-stream"', output)
             self.assertNotIn('group-title="New Backups"', output)
             self.assertIn("Moved unverified alternate stream Travelxp from New Backups to Review", report.read_text(encoding="utf-8"))
@@ -724,7 +724,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         )
         self.assertEqual(decisions, [])
 
-    def test_inconclusive_movie_candidate_without_local_logo_is_preserved_in_new_channels(self):
+    def test_inconclusive_new_international_candidate_is_excluded_not_queued(self):
         import os
         import tempfile
         from unittest.mock import patch
@@ -748,9 +748,9 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                  patch.object(validation, "ensure_local_logo", side_effect=lambda entry: (entry["extinf"], False, True)):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "international")
             output = playlist.read_text(encoding="utf-8")
-            self.assertIn('group-title="Review"', output)
+            self.assertNotIn("Bangladesh Network One", output)
             self.assertNotIn('group-title="New Channels"', output)
-            self.assertIn("https://example.org/bd-test.m3u8", output)
+            self.assertNotIn("https://example.org/bd-test.m3u8", output)
             previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
             os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
             try:
@@ -907,7 +907,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("- Validation status: FAIL", report_text)
             self.assertIn("Fashion TV", report_text)
 
-    def test_international_final_validation_accepts_new_adult_candidate(self):
+    def test_international_final_validation_rejects_new_adult_candidate(self):
         import json
         import os
         import tempfile
@@ -921,15 +921,15 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             registry = ["Adult", "Review", "Backup"]
             row = (
                 '#EXTINF:-1 tvg-id="adult.us" tvg-name="Adult Channel" tvg-country="US" '
-                'tvg-content="Adult" group-title="Adult",Adult Channel\\n'
-                'https://example.org/adult.m3u8\\n'
+                'tvg-content="Adult" group-title="Adult",Adult Channel\n'
+                'https://example.org/adult.m3u8\n'
             )
             playlist.write_text(
-                "#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\\n" + row,
+                "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n" + row,
                 encoding="utf-8",
             )
-            baseline.write_text("#EXTM3U\\n", encoding="utf-8")
-            report.write_text("# Report\\n", encoding="utf-8")
+            baseline.write_text("#EXTM3U\n", encoding="utf-8")
+            report.write_text("# Report\n", encoding="utf-8")
             previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
             os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
             try:
@@ -939,7 +939,9 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                     os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
                 else:
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
-            self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
+            report_text = report.read_text(encoding="utf-8")
+            self.assertIn("- Validation status: FAIL", report_text)
+            self.assertIn("violates Movies/Music-only discovery policy", report_text)
 
     def test_international_probe_keeps_fashion_tv_and_stably_reorders_review_holds(self):
         from validate_discovery_run import stable_group_order
@@ -1078,6 +1080,31 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         self.assertIn("directly into their permanent country/category group", international)
         self.assertNotIn("normalized.sort(", international)
         self.assertNotIn("reorganize_international_playlist.py", workflow)
+
+    def test_international_probe_excludes_inconclusive_new_candidate_instead_of_review(self):
+        import tempfile
+        from unittest.mock import patch
+        import validate_discovery_run as validation
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "baseline.m3u"
+            report = root / "report.md"
+            header = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","International Movies","Review","Backup"]\n'
+            row = (
+                '#EXTINF:-1 tvg-id="NewMovie.us" tvg-name="New Movie" tvg-country="US" '
+                'tvg-content="Movies" group-title="International Movies",New Movie\n'
+                'https://example.org/new-movie.m3u8\n'
+            )
+            baseline.write_text(header, encoding="utf-8")
+            playlist.write_text(header + row, encoding="utf-8")
+            report.write_text("# Report\n", encoding="utf-8")
+            with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")):
+                validation.probe_mode(str(playlist), str(report), str(baseline), "international")
+            output = playlist.read_text(encoding="utf-8")
+            self.assertNotIn("New Movie", output)
+            self.assertIn("no manual-review queue", report.read_text(encoding="utf-8"))
 
 if __name__ == "__main__":
     unittest.main()
