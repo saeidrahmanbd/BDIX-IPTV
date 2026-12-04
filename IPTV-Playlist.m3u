@@ -2977,7 +2977,7 @@ https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
 https://punjabplustv.akamaized.net/punjabplustv/master.m3u8
 #EXTINF:-1 tvg-id="ZodiakTV.in@SD" tvg-country="IN" tvg-name="Zodiak TV (1080p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zodiak-tv.png" group-title="New Channels",Zodiak TV (1080p)
 https://ranacable.duckdns.org/ZodiakTv/index.m3u8
-#EXTINF:-1 tvg-id="KasargodVision.in@SD" tvg-country="IN" tvg-name="Kasargod Vision (576p) [Not 24/7]" x-discovery-source-country="IN" group-title="New Channels",Kasargod Vision (576p) [Not 24/7]
+#EXTINF:-1 tvg-id="KasargodVision.in@SD" tvg-country="IN" tvg-name="Kasargod Vision (576p) [Not 24/7]" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kasargod-vision-9087ad218648d7b61827.png" group-title="New Channels",Kasargod Vision (576p) [Not 24/7]
 https://live.skystream.in/live/kasaragodvsn/index.m3u8
 #EXTINF:-1 tvg-id="ChannelS.bd@SD" tvg-country="BD" tvg-name="Channel S (Bangladesh) (720p)" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-s-bangladesh.png" group-title="New Backups",Channel S (Bangladesh) (720p)
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
