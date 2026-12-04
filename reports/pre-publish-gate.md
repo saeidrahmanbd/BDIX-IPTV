@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-03T09:16:49+00:00**
-Source playlist SHA-256: **0131d84eb38482b48764906691dabdb4bc1eb5510a5c70dc761d2aec79507382**
+Generated: **2026-12-04T03:04:19+00:00**
+Source playlist SHA-256: **f395b1103799e242ca5a10c87865e2814344a5cbde85df73e066146ba1c598c5**
 
 Status: **PASS**
 
-- Current entries: **1620**
+- Current entries: **1626**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,8 +27,8 @@ Status: **PASS**
 - Orphan Backup entries: **2**
 - Active rows with incomplete required metadata: **25**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **10**
-- Raw resolution/geoblock name tags: **0**
+- Entries missing tvg-language: **16**
+- Raw resolution/geoblock name tags: **6**
 - Missing logos in active groups: **0**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
@@ -59,7 +59,8 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 - orphan Backup entries awaiting owner review: 2
 - active entries with incomplete identity/country/logo metadata: 25
-- entries missing tvg-language: 10
+- entries missing tvg-language: 16
+- raw resolution/geoblock tags in channel names: 6
 
 ## Review-queue logo gaps
 
@@ -73,7 +74,12 @@ None.
 
 ## Raw name tags
 
-None.
+- **NAN TV (720p)** — New Channels
+- **Malappuram Cable Vision (1080p)** — New Channels
+- **Nattuvartha (1080p)** — New Channels
+- **Punjab Plus (1080p)** — New Channels
+- **Zodiak TV (1080p)** — New Channels
+- **Channel S (Bangladesh) (720p)** — New Backups
 
 ## Queue validation
 

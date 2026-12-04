@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T09:18:04+00:00",
+  "generated": "2026-12-04T03:05:38+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -2149,18 +2149,21 @@
     "channels": {
       "names": [
         "Channel S",
+        "Channel S (Bangladesh) (720p)",
         "Channel S UK"
       ],
       "ids": [
         "channels.bd",
+        "channels.bd@sd",
         "channels.uk@679aa9"
       ],
       "groups": [
         "Backup",
-        "Bangladesh"
+        "Bangladesh",
+        "New Backups"
       ],
-      "streams": 6,
-      "primary": 2,
+      "streams": 7,
+      "primary": 3,
       "backup": 4
     },
     "channely": {
@@ -8400,6 +8403,20 @@
       "primary": 1,
       "backup": 0
     },
+    "malappuramcablevision": {
+      "names": [
+        "Malappuram Cable Vision (1080p)"
+      ],
+      "ids": [
+        "malappuramcablevision.in@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "mango": {
       "names": [
         "Mango"
@@ -9420,6 +9437,20 @@
       "primary": 1,
       "backup": 0
     },
+    "nantv": {
+      "names": [
+        "NAN TV (720p)"
+      ],
+      "ids": [
+        "nantv.bd@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "nascar.intl": {
       "names": [
         "Nascar"
@@ -9443,6 +9474,20 @@
       ],
       "groups": [
         "Documentaries"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "nattuvartha": {
+      "names": [
+        "Nattuvartha (1080p)"
+      ],
+      "ids": [
+        "nattuvartha.in@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -10925,6 +10970,20 @@
       "streams": 2,
       "primary": 1,
       "backup": 1
+    },
+    "punjabplus": {
+      "names": [
+        "Punjab Plus (1080p)"
+      ],
+      "ids": [
+        "punjabplus.in@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "puthuyugamtv": {
       "names": [
@@ -14957,6 +15016,20 @@
       ],
       "groups": [
         "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "zodiaktv": {
+      "names": [
+        "Zodiak TV (1080p)"
+      ],
+      "ids": [
+        "zodiaktv.in@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
