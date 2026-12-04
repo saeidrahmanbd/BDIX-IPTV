@@ -32583,9 +32583,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-04",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "consecutive_inconclusive": 0
+      "consecutive_inconclusive": 0,
+      "last_ok_date": "2026-12-04"
     },
     "88faef801693a0e01b18da66c6eeeb97cf839ea3f26dce798f4fdff6befee201": {
       "name": "Pluto TV Cine Inspiracao",
@@ -39846,10 +39847,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-04",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-03",
-      "consecutive_inconclusive": 1
+      "last_ok_date": "2026-12-04",
+      "consecutive_inconclusive": 0
     },
     "e365b3d52428091702393fb967df9ae74d1418d2c4ed8bccc4da95707429e357": {
       "name": "Shanson TV",
