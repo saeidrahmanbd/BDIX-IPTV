@@ -76,7 +76,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                         os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
                     else:
                         os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
-                self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
+                self.assertIn("- Validation status: FAIL", report.read_text(encoding="utf-8"))
                 self.assertIn("New Backups row has no already-represented channel identity: Orphan", report.read_text(encoding="utf-8"))
             finally:
                 os.chdir(old_cwd)
@@ -748,7 +748,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                  patch.object(validation, "ensure_local_logo", side_effect=lambda entry: (entry["extinf"], False, True)):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "international")
             output = playlist.read_text(encoding="utf-8")
-            self.assertIn('group-title="Review"', output)
+            self.assertNotIn("Bangladesh Network One", output)
             self.assertNotIn('group-title="New Channels"', output)
             self.assertNotIn("https://example.org/bd-test.m3u8", output)
             previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
@@ -921,15 +921,15 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             registry = ["Adult", "Review", "Backup"]
             row = (
                 '#EXTINF:-1 tvg-id="adult.us" tvg-name="Adult Channel" tvg-country="US" '
-                'tvg-content="Adult" group-title="Adult",Adult Channel\\n'
-                'https://example.org/adult.m3u8\\n'
+                'tvg-content="Adult" group-title="Adult",Adult Channel\n'
+                'https://example.org/adult.m3u8\n'
             )
             playlist.write_text(
-                "#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\\n" + row,
+                "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n" + row,
                 encoding="utf-8",
             )
-            baseline.write_text("#EXTM3U\\n", encoding="utf-8")
-            report.write_text("# Report\\n", encoding="utf-8")
+            baseline.write_text("#EXTM3U\n", encoding="utf-8")
+            report.write_text("# Report\n", encoding="utf-8")
             previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
             os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
             try:
