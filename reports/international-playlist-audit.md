@@ -7,8 +7,8 @@
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1689
-- Pre-existing Review rows preserved: **1100**
+- Backup, Review and protected holding rows examined: 1687
+- Pre-existing Review rows preserved: **1098**
 - Protected/legacy rows quarantined in Review: **1**
 - Matching alternate streams retained in Backup: 579
 - True orphan Backup rows evaluated: 9
@@ -81,15 +81,15 @@
 - Spain: 18
 - Sports: 170
 - Sweden: 49
-- Türkiye: 13
+- Türkiye: 14
 - Ukraine: 16
 - United Arab Emirates: 7
 - United Kingdom: 41
 - United States: 215
 - Uzbekistan: 5
 - Venezuela: 5
-- Vietnam: 10
-- Review: 1115
+- Vietnam: 11
+- Review: 1113
 - Backup: 579
 - Adult: 392
 - Fashion TV: 1
