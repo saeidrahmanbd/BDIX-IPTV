@@ -4,7 +4,7 @@
   "logo_image_files": 5561,
   "all_explicitly_referenced_logo_files": 2887,
   "runtime_referenced_logo_files": 2885,
-  "playlist_referenced_logo_files": 2827,
+  "playlist_referenced_logo_files": 2823,
   "apparently_unreferenced_by_any_text_file": 2674,
   "apparently_unreferenced_by_runtime_sources": 2676,
   "missing_explicit_logo_targets": [
@@ -13941,7 +13941,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/dazn-ringside.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dbc-news.png": [
@@ -14674,7 +14673,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ebs-cinema-720p-cbd595f089.png": [
@@ -15241,7 +15239,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/fiesta-tv-fe64588220.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -15642,7 +15639,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/formula-2-antenaplay-7a720128718520a08fe3.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -27490,7 +27486,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/dazn-ringside.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dbc-news.png": [
@@ -28229,7 +28224,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ebs-cinema-720p-cbd595f089.png": [
@@ -28799,7 +28793,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/fiesta-tv-fe64588220.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -29200,7 +29193,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/formula-2-antenaplay-7a720128718520a08fe3.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
