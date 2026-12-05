@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5561,
-  "all_explicitly_referenced_logo_files": 2887,
-  "runtime_referenced_logo_files": 2885,
+  "all_explicitly_referenced_logo_files": 2885,
+  "runtime_referenced_logo_files": 2883,
   "playlist_referenced_logo_files": 2823,
-  "apparently_unreferenced_by_any_text_file": 2674,
-  "apparently_unreferenced_by_runtime_sources": 2676,
+  "apparently_unreferenced_by_any_text_file": 2676,
+  "apparently_unreferenced_by_runtime_sources": 2678,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -13940,9 +13940,6 @@
     "logos/dazn-3-f06dda72e8c387422ecb.png": [
       "reports/logo-source-registry.json"
     ],
-    "logos/dazn-ringside.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/dbc-news.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -14672,9 +14669,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/ebs-cinema-720p-cbd595f089.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -15239,7 +15233,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/fiesta-tv-fe64588220.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/fifa-plus-french-68fe723cf8e2f7593bac.png": [
@@ -15639,7 +15632,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/formula-2-antenaplay-7a720128718520a08fe3.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/fox-sports-1.png": [
@@ -27485,9 +27477,6 @@
     "logos/dazn-3-f06dda72e8c387422ecb.png": [
       "reports/logo-source-registry.json"
     ],
-    "logos/dazn-ringside.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/dbc-news.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -28223,9 +28212,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/ebs-cinema-720p-cbd595f089.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -28793,7 +28779,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/fiesta-tv-fe64588220.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/fifa-plus-french-68fe723cf8e2f7593bac.png": [
@@ -29193,7 +29178,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/formula-2-antenaplay-7a720128718520a08fe3.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/fox-sports-1.png": [
@@ -38265,6 +38249,7 @@
     "logos/cool-fm-98-9-720p.png",
     "logos/cp24.png",
     "logos/dabangg.png",
+    "logos/dazn-ringside.png",
     "logos/dd-kisan.png",
     "logos/dd-news.png",
     "logos/deewana-hd.png",
@@ -38281,6 +38266,7 @@
     "logos/doyel-radio.png",
     "logos/duronto-tv.png",
     "logos/e-vidya-4.png",
+    "logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png",
     "logos/ekamra-nilach-akra.png",
     "logos/ekushey-tv.png",
     "logos/ellinikos-fm-720p.png",
