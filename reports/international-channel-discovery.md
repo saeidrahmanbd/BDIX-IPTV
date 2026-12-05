@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-05T06:35:49+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-05T10:24:16+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12143
 - Existing playlist records: 4122
@@ -101,20 +101,20 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 
 ## Stream verification
 
-- Run timestamp: 2026-12-05T06:35:55+06:00
+- Run timestamp: 2026-12-05T10:24:21+06:00
 - Mode: international
 - New discovery entries probed: 56
-- Verified live media responses: 22
-- Verified new primary channels added to permanent groups: 19
+- Verified live media responses: 23
+- Verified new primary channels added to permanent groups: 20
 - Verified alternate streams retained in Backup: 3
 - Inconclusive candidates retained for manual review: 0
-- Inconclusive new International candidates excluded (no manual review): 6
+- Inconclusive new International candidates excluded (no manual review): 5
 - Unverified backup streams moved to Review: 0
 - Definitively dead new candidates removed: 28
 - Duplicate newly discovered stream entries removed: 0
 - Existing country groups changed by discovery: 0
 - Logo references localized to authentic repository assets: 0
-- Candidates retained without authentic local logos (no placeholder used): 8
+- Candidates retained without authentic local logos (no placeholder used): 9
 
 ### Stream probe details
 - Excluded newly discovered Film & Arts (1080p) from Argentina — HTTP 404.
@@ -146,7 +146,7 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 - Kept Mohammed Abdo (1080p) in Saudi Arabia without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered Sundance TV (Spain) from Spain — HTTP 404.
 - Excluded newly discovered FilmUA Live from Ukraine — HTTP 404.
-- Excluded inconclusive International candidate Viasat Kino (Ukraine) from Ukraine — HTTP 500; access/availability could not be confirmed; no manual-review queue.
+- Kept Viasat Kino (Ukraine) in Ukraine without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered AMC Latin America (1080p) from United States — HTTP 404.
 - Excluded newly discovered GMTV (1080p) from United States — HTTP 404.
 - Excluded newly discovered ICC plus (1080p) from United States — HTTP 404.
@@ -162,13 +162,13 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 
 ## Final validation
 
-- Run timestamp: 2026-12-05T06:35:56+06:00
+- Run timestamp: 2026-12-05T10:24:21+06:00
 - Validation status: FAIL
-- M3U entries parsed: 4144
+- M3U entries parsed: 4145
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 8
+- Discovery entries missing a logo (left blank rather than using a placeholder): 9
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
