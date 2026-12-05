@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-12-05T05:28:13+06:00** (Asia/Dhaka)
+Generated: **2026-12-05T10:15:27+06:00** (Asia/Dhaka)
 
 - Sources: Bangladesh + India + Pakistan iptv-org country feeds
 - **Discovery scope: Bangladesh, India and Pakistan. Candidate country must resolve from corroborated ID, source-feed and declared-country evidence; conflicting or unresolved country evidence is held out of automatic queues.**
@@ -11,7 +11,7 @@ Generated: **2026-12-05T05:28:13+06:00** (Asia/Dhaka)
 - Permanent denylist: E-Vidya 4–12, Friends TV, HSTV, and 31 additional channel IDs/names listed in the canonical permanent denylist.
 - Country-group threshold: **5** legitimate primary identities
 - Only new candidates are appended to the two discovery queues; every existing playlist entry remains unchanged.
-- New channels: **1**
+- New channels: **0**
 - New backups: **1**
 - Rejected/held candidates: **968**
 - Country metadata, channel IDs, language and logos are advisory at this stage; retain uncertain values for owner review and repair later.
@@ -45,7 +45,6 @@ Generated: **2026-12-05T05:28:13+06:00** (Asia/Dhaka)
 
 ## New Channels
 
-- Kasargod Vision (576p) [Not 24/7] (source feed: India) — https://live.skystream.in/live/kasaragodvsn/index.m3u8
 
 ## New Backups
 
@@ -57,10 +56,10 @@ Generated: **2026-12-05T05:28:13+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-12-05T05:28:14+06:00
+- Run timestamp: 2026-12-05T10:15:28+06:00
 - Mode: iptv
-- New discovery entries probed: 2
-- Verified live media responses: 1
+- New discovery entries probed: 1
+- Verified live media responses: 0
 - Verified new primary channels added to permanent groups: 0
 - Verified alternate streams retained in Backup: 0
 - Inconclusive candidates retained for manual review: 0
@@ -70,20 +69,19 @@ Generated: **2026-12-05T05:28:13+06:00** (Asia/Dhaka)
 - Duplicate newly discovered stream entries removed: 0
 - Existing country groups changed by discovery: 0
 - Logo references localized to authentic repository assets: 0
-- Candidates retained without authentic local logos (no placeholder used): 1
+- Candidates retained without authentic local logos (no placeholder used): 0
 
 ### Stream probe details
-- Kept Kasargod Vision (576p) [Not 24/7] in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered T Sports (1080p) from New Backups — HTTP 404.
 
 ## Final validation
 
-- Run timestamp: 2026-12-05T05:28:14+06:00
+- Run timestamp: 2026-12-05T10:15:28+06:00
 - Validation status: PASS
-- New manual-review candidates retained: 1
+- New manual-review candidates retained: 0
 - New malformed EXTINF/URL pairs: 0
 - New duplicate stream URL occurrences: 0
-- New candidates missing an authentic local logo: 1 (warning only)
+- New candidates missing an authentic local logo: 0 (warning only)
 - New candidates with non-local logo references: 0 (warning only)
 - New candidates with country metadata requiring manual review: 0 (warning only)
 - New candidates outside New Channels/New Backups or approved Review holds: 0
