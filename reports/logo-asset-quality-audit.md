@@ -1,17 +1,17 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-05T04:57:22+00:00**
+Generated: **2026-12-05T05:04:00+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **533ba0ad6b18efb0f1cf4692292353a5b33741b266d58837e5864a34f71ed2af**
-- International-Playlist.m3u SHA-256: **ef1f82eab6f524478dd53025f1dd285745aa8973a6ee013d32a25f8e8c8dfe87**
+- International-Playlist.m3u SHA-256: **221e29796ea4823bb42f43c93cb1f929538291fdd84c8c00cacdb15a89e76d64**
 
 ## Summary
 
-- Safe repairs applied this run: **0**
+- Safe repairs applied this run: **0 (read-only mode)**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
@@ -2100,6 +2100,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Claro Sports 1 | claro-sports-1f0c0ac492.png | Mexico |
 | International-Playlist.m3u | Conecta TV | conecta-tv-720p.png | Mexico |
 | International-Playlist.m3u | Lobo TV | lobo-tv-6d5f18136c.png | Mexico |
+| International-Playlist.m3u | Canal+ Action Europe Magyar | canal-plus-action-europe-magyar-f9ffc6ff7ad51470b031.png | Netherlands |
 | International-Playlist.m3u | FashionBox | fashion-tv-aa7f9461cf.png | Netherlands |
 | International-Playlist.m3u | Qmusic | verified-qmusic-b62fda38fe.png | Netherlands |
 | International-Playlist.m3u | RadioNL TV | radionl-tv-74c47e0f78.png | Netherlands |
@@ -2436,7 +2437,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | KandelaTV | verified-kandelatv-480p-90ac12180c.png | Venezuela |
 | International-Playlist.m3u | ShowVen TV | showven-tv-af7e6903a5.png | Venezuela |
 | International-Playlist.m3u | Tra Vinh TV | verified-tra-vinh-tv-1080p-549e4e27d4.png | Vietnam |
-| International-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
+| International-Playlist.m3u | Vinh Long TV 3 | vinh-long-tv-3-31bea4254b.png | Vietnam |
 | International-Playlist.m3u | 15+ Music | 15-plus-music-7d60391fa12232989535.png | Review |
 | International-Playlist.m3u | &pictures | and-pictures.png | Review |
 | International-Playlist.m3u | &pictures | and-pictures.png | Review |
@@ -2483,7 +2484,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Canal 3 KMK TV | canal-3-kmk-tv-720p.png | Review |
 | International-Playlist.m3u | Canal+ Action Europe | canal-plus-action-europe-f9ffc6ff7ad51470b031.png | Review |
 | International-Playlist.m3u | Canal+ Action Europe Czechia | canal-plus-action-europe-czechia-f9ffc6ff7ad51470b031.png | Review |
-| International-Playlist.m3u | Canal+ Action Europe Magyar | canal-plus-action-europe-magyar-f9ffc6ff7ad51470b031.png | Review |
 | International-Playlist.m3u | Canal+ Action Europe Slovakia | canal-plus-action-europe-slovakia-f9ffc6ff7ad51470b031.png | Review |
 | International-Playlist.m3u | Canal+ Sport 2 SK | canal-plus-sport-2-sk-430a3721ba.png | Review |
 | International-Playlist.m3u | Canal+ Sport 3 SK | canal-plus-sport-3-sk-0f6ba1bda5.png | Review |
@@ -2865,7 +2865,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | viju+ Sport | viju-plus-sport-14b136d70c.png | Review |
 | International-Playlist.m3u | viju+ Sport | viju-plus-sport-14b136d70c.png | Review |
 | International-Playlist.m3u | viju+ Sport | viju-plus-sport-14b136d70c.png | Review |
-| International-Playlist.m3u | Vinh Long TV 3 | vinh-long-tv-3-31bea4254b.png | Review |
 | International-Playlist.m3u | Vokta TV | vokta-tv.png | Review |
 | International-Playlist.m3u | Vos y TV | vos-y-tv-d82c272b3d.png | Review |
 | International-Playlist.m3u | Waseb TV | waseb-tv.png | Review |
@@ -2881,6 +2880,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Zoom | zoom-tv.png | Review |
 | International-Playlist.m3u | Zoom | zoom-tv.png | Review |
 | International-Playlist.m3u | ¡Viva Latino! | verified-viva-latino-1080p-6de6ba7d8f.png | Review |
+| International-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | International-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | International-Playlist.m3u | Amrita TV | amrita-tv.png | Backup |
 | International-Playlist.m3u | Amrita TV | amrita-tv.png | Backup |

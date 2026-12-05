@@ -1,42 +1,25 @@
-# IPTV Playlist Logo Repair Results
+# IPTV Playlist Logo Repair Results — Current Status
 
-Run time: **2026-12-05 04:57 UTC**  
-Repository-first local logo search completed before external lookup.  
-IPTV-org data: loaded  
-Historical mapping index: loaded 336 historical name mappings
+Generated: **2026-12-05T05:05:32+00:00**
+Source playlist SHA-256: **533ba0ad6b18efb0f1cf4692292353a5b33741b266d58837e5864a34f71ed2af**
 
-## Results by playlist
+This is the current logo status. The 2026-10-17 repair history is preserved separately in `reports/playlist-logo-repair-history-2026-10-17.md`.
 
-| Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 1627 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| International-Playlist.m3u | 4115 | 0 | 6 | 8 | 374 | 397 | 0 | 0 | 14 |
+## Current results
 
-## Repair log
+| Metric | Current |
+|---|---:|
+| Playlist entries | **1627** |
+| Officially verified | **0** |
+| Third-party verified | **98** |
+| Generated fallback | **1** |
+| Needs review | **1528** |
+| Missing logo references | **0** |
+| External/non-repository logo references | **0** |
 
-| Playlist | Line | Channel | Previous logo | Replacement | Source | Attribution | Result |
-|---|---:|---|---|---|---|---|---|
-| International-Playlist.m3u | 1057 | Bangla Jago TV | (missing) | (none) | Official Bangla Jago TV website masthead logo |  | Download/validation failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)> |
-| International-Playlist.m3u | 1057 | Bangla Jago TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 1901 | Asia Flix TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 1907 | Bigscreen TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 2025 | Sine Plus | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 3239 | Sky Sports GT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 3527 | Four in a Bed | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 4123 | Abdulmajeed Abdullah | (missing) | (none) | IPTV-org exact ID: AbdulmajeedAbdullah.sa |  | Download/validation failed: HTTP Error 403: Forbidden |
-| International-Playlist.m3u | 4123 | Abdulmajeed Abdullah | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 4483 | Cinema | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 4953 | Gopal Bhar TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 5393 | NewFlix | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 5753 | Sky Sport LaLiga | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 6083 | TV 21 International | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 6085 | TV 21 International | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 6299 | Первый Музыкальный RU BY | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+## Policy
 
-## Quality rule
-
-- Exact, clean local assets are searched first; then curated, source-attributed external logo URLs are downloaded and validated.
-- If no exact authentic asset is available, leave the logo unresolved for manual verification; never generate substitute artwork.
-- Contaminated, mismatched, placeholder, generic, and generated-fallback assets are never assigned to tvg-logo.
-- Nvision-branded filenames are prohibited in all maintained playlists.
-- Original playlist entries, channel metadata, categories, and stream URLs are preserved.
+- Exact clean local assets are preferred over external references.
+- Generated fallback artwork is explicitly non-official and remains distinguishable from broadcaster branding.
+- Logo integrity and logo authenticity are separate checks: a readable image is not automatically an authentic broadcaster logo.
+- Playlist stream URLs are never deleted or reclassified by logo repair.

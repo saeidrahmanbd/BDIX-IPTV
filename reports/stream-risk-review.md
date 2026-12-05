@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-12-05T00:54:15+00:00**
+Generated: **2026-12-05T05:05:19+00:00**
 IPTV-Playlist.m3u SHA-256: **533ba0ad6b18efb0f1cf4692292353a5b33741b266d58837e5864a34f71ed2af**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1627 |
-| Reachable | 1473 |
-| Failed this check | 154 |
+| Reachable | 1433 |
+| Failed this check | 194 |
 | Persistent failures (3+ consecutive) | 14 |
 
 ### Persistent failures
@@ -37,7 +37,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Colors Bangla** — Review — consecutive failed days: **7** — HTTP 404
 - **Duronto TV** — Review — consecutive failed days: **9** — HTTP 404
 - **Green TV** — Review — consecutive failed days: **4** — HTTP 404
-- **Hindi Hits** — Review — consecutive failed days: **6** — HTTP 404
+- **Hindi Hits** — Review — consecutive failed days: **6** — Timeout
 - **Medina Live** — Review — consecutive failed days: **6** — HTTP 404
 - **Only Music** — Review — consecutive failed days: **5** — HTTP 404
 - **Rupashi Bangla TV** — Review — consecutive failed days: **5** — HTTP 404
