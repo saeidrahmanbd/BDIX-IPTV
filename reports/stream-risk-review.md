@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-04T12:16:51+00:00**
-IPTV-Playlist.m3u SHA-256: **f395b1103799e242ca5a10c87865e2814344a5cbde85df73e066146ba1c598c5**
+Generated: **2026-12-05T00:38:01+00:00**
+IPTV-Playlist.m3u SHA-256: **533ba0ad6b18efb0f1cf4692292353a5b33741b266d58837e5864a34f71ed2af**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -22,25 +22,27 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1626 |
-| Reachable | 1460 |
-| Failed this check | 166 |
-| Persistent failures (3+ consecutive) | 12 |
+| Streams tested | 1627 |
+| Reachable | 1474 |
+| Failed this check | 153 |
+| Persistent failures (3+ consecutive) | 14 |
 
 ### Persistent failures
 
-- **8XM** — Review — consecutive failed days: **5** — HTTP 404
-- **AMN TV** — Review — consecutive failed days: **8** — HTTP 404
-- **ATN Music** — Review — consecutive failed days: **5** — HTTP 404
-- **Bollywood** — Review — consecutive failed days: **4** — HTTP 404
-- **Colors Bangla** — Review — consecutive failed days: **6** — HTTP 404
-- **Duronto TV** — Review — consecutive failed days: **8** — HTTP 404
-- **Green TV** — Review — consecutive failed days: **3** — HTTP 404
-- **Hindi Hits** — Review — consecutive failed days: **5** — HTTP 404
-- **Medina Live** — Review — consecutive failed days: **5** — HTTP 404
-- **Only Music** — Review — consecutive failed days: **4** — HTTP 404
-- **Rupashi Bangla TV** — Review — consecutive failed days: **4** — HTTP 404
-- **Zee Bangla** — Review — consecutive failed days: **6** — HTTP 404
+- **8XM** — Review — consecutive failed days: **6** — HTTP 404
+- **AMN TV** — Review — consecutive failed days: **9** — HTTP 404
+- **ATN Music** — Review — consecutive failed days: **6** — HTTP 404
+- **Bollywood** — Review — consecutive failed days: **5** — HTTP 404
+- **CCTV Kunnamkulam** — Review — consecutive failed days: **3** — HTTP 404
+- **Colors Bangla** — Review — consecutive failed days: **7** — HTTP 404
+- **Duronto TV** — Review — consecutive failed days: **9** — HTTP 404
+- **Green TV** — Review — consecutive failed days: **4** — HTTP 404
+- **Hindi Hits** — Review — consecutive failed days: **6** — HTTP 404
+- **Medina Live** — Review — consecutive failed days: **6** — HTTP 404
+- **Only Music** — Review — consecutive failed days: **5** — HTTP 404
+- **Rupashi Bangla TV** — Review — consecutive failed days: **5** — HTTP 404
+- **Sangeet Bangla** — Review — consecutive failed days: **3** — HTTP 404
+- **Zee Bangla** — Review — consecutive failed days: **7** — HTTP 404
 
 ## /streamtest/ Endpoints
 

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T12:16:51+00:00",
+  "generated": "2026-12-05T00:38:01+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -7856,6 +7856,20 @@
       ],
       "groups": [
         "Kids"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "kasargodvision": {
+      "names": [
+        "Kasargod Vision (576p) [Not 24/7]"
+      ],
+      "ids": [
+        "kasargodvision.in@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
