@@ -1,29 +1,30 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-05T05:55:42+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-05T06:35:49+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
-- Source records parsed: 12122
+- Source records parsed: 12143
 - Existing playlist records: 4122
 - Existing stream blocks preserved byte-for-byte; group consolidation and A-Z sorting may change their positions.
-- Exact source URLs already in playlist: 2368
+- Exact source URLs already in playlist: 2364
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 53
+- New eligible source records after URL/policy filtering: 56
 New International discovery accepts only clearly identified Movies and Music channels from any verified country. Every new primary is placed directly in its permanent country/category group; verified alternate streams enter Backup. News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. Existing protected legacy rows remain governed by the preservation and permanent group-order rules.
 - Country threshold: 5 unique primary identities for every country except Bangladesh and India, including Pakistan.
 First-time eligible channel identities are inserted directly into their permanent country/category group. Verified alternate streams are inserted directly into Backup.
 Only authentic local /logos/ assets are assigned to new candidates; no remote, invented, or placeholder artwork is used.
 Only newly added rows are probed; inconclusive candidates are retained in Review by the validation/recovery workflow.
-- New primary channels added to permanent groups: 47
-- Alternate streams added to Backup: 6
+- New primary channels added to permanent groups: 49
+- Alternate streams added to Backup: 7
 - New Channels queue rows created: 0
 - New Backups queue rows created: 0
 
 ## New primary channels
 
 - **Alfa Dramas (720p)** — Greece — GR — https://av.hellasnet.tv/rst/alf/index.m3u8
-- **AMC (United States) (1080p) [Geo-blocked]** — United States — US — http://41.205.93.154/AMC/index.m3u8
 - **AMC Latin America (1080p)** — United States — US — http://15.204.246.24:8080/AMCHD/index.m3u8
 - **Az Cinema (1080p)** — Mexico — MX — http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
+- **Bollywood HD (1080p)** — Russia — RU — http://185.121.1.163:8083/Bollywood/index.m3u8
+- **CineMaraton** — Romania — RO — https://dokagents.site/live/cinemaraton/mono.m3u8
 - **Film & Arts (1080p)** — Argentina — AR — http://15.204.246.24:8080/FilmArtsHD/index.m3u8
 - **FilmUA Live** — Ukraine — UA — https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
 - **HomePlus** — Iran — IR — https://homeplushls.wns.live/hls/stream.m3u8
@@ -43,9 +44,10 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 - **D Music (1280p) [Not 24/7]** — International — KH — http://43.252.18.195:5080/live/streams/WCVNews.playlist.m3u8
 - **GMTV (1080p)** — United States — US — https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341
 - **Italianissimo (360p) [Not 24/7]** — Venezuela — VE — https://vcp.myplaytv.com/italianissimo/italianissimo/playlist.m3u8
+- **KpopTV Play (720p)** — Brazil — BR — https://live.kpoptv.top/cdn/index.m3u8
 - **La Hermandad Salsera (1080p) [Not 24/7]** — Colombia — CO — https://streamlov.alsolnet.com/hermandadsalsera/live/playlist.m3u8
 - **La Voz del Tropico (480p) [Geo-blocked]** — Dominican Republic — DO — https://ss2.tvrdomi.com:1936/lavozdeltropico/lavozdeltropico/playlist.m3u8
-- **LaPuraCrema Television** — Venezuela — VE — https://streamlov.alsolnet.com/lapuracrema/live/playlist.m3u8
+- **LaPuraCrema Television (1080p)** — Venezuela — VE — https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
 - **Mi Musica Hits (720p)** — United States — US — http://38.188.186.47:4000/play/a04n/index.m3u8
 - **Mohammed Abdo (1080p)** — Saudi Arabia — SA — https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8
 - **Nande Portetepe TV** — Paraguay — PY — https://video.hostingcaaguazu.com:19360/nandeportetepe/nandeportetepe.m3u8
@@ -72,6 +74,7 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 
 - **Cinemax Latin America** — US — https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
 - **HBO Xtreme Latin America** — US — https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
+- **Sony Movies Latin America** — US — https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 - **Viasat Kino Action** — UA — http://138.201.201.47/playlist.php?id=viasat_action
 - **Viasat Kino Comedy** — UA — http://138.201.201.47/playlist.php?id=viasat_comedy
 - **Viasat Kino World** — UA — http://138.201.201.47/playlist.php?id=viasat_world
@@ -81,7 +84,7 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 
 - Indian news channel is prohibited: 289
 - Indian religious channel is prohibited: 122
-- News is outside the Movies/Music-only discovery policy: 753
+- News is outside the Movies/Music-only discovery policy: 755
 - Pakistani news channel is prohibited: 29
 - Pakistani religious channel is prohibited: 16
 - TV series is not a dedicated Movie/Music channel: 24
@@ -89,33 +92,34 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 - country is unknown or ambiguous: 11
 - general entertainment is not a dedicated Movie/Music channel: 63
 - known Indian prohibited brand/category is prohibited: 19
-- non-Movie/Music genre is outside the discovery policy: 1377
+- non-Movie/Music genre is outside the discovery policy: 1382
 - non-real/test channel: 1
 - permanently banned channel: 11
-- source category is not Movies or Music: 6449
+- source category is not Movies or Music: 6464
 - test/VOD/non-TV name: 301
 - unsafe or tokenized URL: 197
 
 ## Stream verification
 
-- Run timestamp: 2026-12-05T05:55:46+06:00
+- Run timestamp: 2026-12-05T06:35:55+06:00
 - Mode: international
-- New discovery entries probed: 53
-- Verified live media responses: 17
-- Verified new primary channels added to permanent groups: 15
-- Verified alternate streams retained in Backup: 2
+- New discovery entries probed: 56
+- Verified live media responses: 22
+- Verified new primary channels added to permanent groups: 19
+- Verified alternate streams retained in Backup: 3
 - Inconclusive candidates retained for manual review: 0
 - Inconclusive new International candidates excluded (no manual review): 6
 - Unverified backup streams moved to Review: 0
-- Definitively dead new candidates removed: 30
+- Definitively dead new candidates removed: 28
 - Duplicate newly discovered stream entries removed: 0
 - Existing country groups changed by discovery: 0
 - Logo references localized to authentic repository assets: 0
-- Candidates retained without authentic local logos (no placeholder used): 6
+- Candidates retained without authentic local logos (no placeholder used): 8
 
 ### Stream probe details
 - Excluded newly discovered Film & Arts (1080p) from Argentina — HTTP 404.
 - Excluded newly discovered ATN Music (360p) from Bangladesh — HTTP 404.
+- Kept KpopTV Play (720p) in Brazil without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered Rewind TV (1080p) from Chile — HTTP 404.
 - Excluded newly discovered La Hermandad Salsera (1080p) [Not 24/7] from Colombia — HTTP 404.
 - Excluded inconclusive International candidate Zona Music TV (1080p) from Costa Rica — connection could not be confirmed: URLError; no manual-review queue.
@@ -133,6 +137,7 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 - Excluded newly discovered ZFM Zoetermeer TV (720p) from Netherlands — HTTP 404.
 - Excluded newly discovered Nande Portetepe TV from Paraguay — HTTP 404.
 - Excluded newly discovered Andina RTV (720p) from Peru — HTTP 404.
+- Kept CineMaraton in Romania without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered BRIDGE Classic (576p) from Russia — HTTP 404.
 - Excluded newly discovered Kino TV HD (1080p) from Russia — HTTP 404.
 - Kept Kinoman (576p) in Russia without tvg-logo — no authentic local repository asset was available.
@@ -142,7 +147,6 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 - Excluded newly discovered Sundance TV (Spain) from Spain — HTTP 404.
 - Excluded newly discovered FilmUA Live from Ukraine — HTTP 404.
 - Excluded inconclusive International candidate Viasat Kino (Ukraine) from Ukraine — HTTP 500; access/availability could not be confirmed; no manual-review queue.
-- Excluded newly discovered AMC (United States) (1080p) [Geo-blocked] from United States — HTTP 404.
 - Excluded newly discovered AMC Latin America (1080p) from United States — HTTP 404.
 - Excluded newly discovered GMTV (1080p) from United States — HTTP 404.
 - Excluded newly discovered ICC plus (1080p) from United States — HTTP 404.
@@ -150,7 +154,6 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 - Excluded newly discovered TVS Film Noir Network (720p) from United States — HTTP success returned an HTML/error page, not a TV stream.
 - Kept WOX TV (1080p) in United States without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered Italianissimo (360p) [Not 24/7] from Venezuela — HTTP 404.
-- Excluded newly discovered LaPuraCrema Television from Venezuela — HTTP 404.
 - Excluded newly discovered Oxigeno TV (360p) [Not 24/7] from Venezuela — HTTP 404.
 - Excluded newly discovered 8XM from Backup — HTTP 404.
 - Excluded inconclusive International candidate Viasat Kino Action from Backup — HTTP 500; access/availability could not be confirmed; no manual-review queue.
@@ -159,13 +162,13 @@ Only newly added rows are probed; inconclusive candidates are retained in Review
 
 ## Final validation
 
-- Run timestamp: 2026-12-05T05:55:47+06:00
+- Run timestamp: 2026-12-05T06:35:56+06:00
 - Validation status: FAIL
-- M3U entries parsed: 4139
+- M3U entries parsed: 4144
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 6
+- Discovery entries missing a logo (left blank rather than using a placeholder): 8
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
