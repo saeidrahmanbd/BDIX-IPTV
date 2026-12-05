@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-12-05T00:38:01+00:00**
+Generated: **2026-12-05T00:54:15+00:00**
 Stream URL inventory SHA-256: **35af09d195270ca11392a3947a9fa048ce1321a2a1c1b151e4d12220aa33b695**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **1627**
-- Reachable: **1474**
-- Failed this check: **153**
+- Reachable: **1473**
+- Failed this check: **154**
 - Persistent failures (3+ consecutive): **14**
-- Intermittent failures: **139**
+- Intermittent failures: **140**
 - Primary tested: **995**
 - Backup tested: **485**
 - Review-queue entries tested: **147**
@@ -23,8 +23,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Only HTTP 404 and 410 count as definitive failures; all other HTTP statuses and network/authentication errors are inconclusive.
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
-- HTTP 404/410 (definitive): **36**
-- Inconclusive HTTP/network failure: **117**
+- HTTP 404/410 (definitive): **33**
+- Inconclusive HTTP/network failure: **121**
 
 ## Persistent Failures
 
@@ -52,21 +52,21 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Channel 52** — Backup — streak 1 days — HTTP 404
 - **Channel 52** — Backup — streak 1 days — HTTP 404
 - **Dangal 2** — Backup — streak 0 days — HTTP 403
-- **Ekhon TV** — Backup — streak 0 days — HTTP 500
 - **Goldmines Bollywood** — Backup — streak 0 days — HTTP 403
 - **Kappa TV** — Backup — streak 0 days — HTTP 403
 - **Kerala Vision** — Backup — streak 0 days — HTTP 403
 - **Mahaa Max** — Backup — streak 0 days — HTTP 403
 - **Mazhavil Manorama** — Backup — streak 0 days — HTTP 403
+- **Music Bangla** — Backup — streak 0 days — HTTP 500
 - **PTV Sports** — Backup — streak 0 days — HTTP 403
 - **PTV Sports** — Backup — streak 0 days — HTTP 403
 - **Punjabi TV** — Backup — streak 1 days — HTTP 404
 - **R Plus Gold** — Backup — streak 1 days — HTTP 404
-- **Sananda TV** — Backup — streak 1 days — HTTP 404
 - **Shanson TV** — Backup — streak 0 days — HTTP 403
 - **Shubh Cinema TV** — Backup — streak 0 days — HTTP 403
-- **Banglar Kontho 24** — Bangladesh — streak 1 days — HTTP 404
+- **Banglar Kontho 24** — Bangladesh — streak 1 days — HTTP 500
 - **Biswa Bangla 24** — Bangladesh — streak 2 days — HTTP 404
+- **Channel 16** — Bangladesh — streak 0 days — HTTP 500
 - **Channel 52** — Bangladesh — streak 1 days — HTTP 404
 - **Asianet Middle East** — Indian Entertainment — streak 0 days — HTTP 403
 - **CCV** — Indian Entertainment — streak 1 days — HTTP 404
@@ -74,7 +74,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Kerala Today TV** — Indian Entertainment — streak 2 days — HTTP 404
 - **MNTV (Tamil)** — Indian Entertainment — streak 1 days — HTTP 404
 - **NTC TV** — Indian Entertainment — streak 1 days — HTTP 404
-- **Periyar Vision** — Indian Entertainment — streak 0 days — HTTP 403
 - **Raj TV** — Indian Entertainment — streak 1 days — HTTP 404
 - **Siri Kannada** — Indian Entertainment — streak 0 days — HTTP 403
 - **Sun Surya** — Indian Entertainment — streak 0 days — HTTP 403
@@ -86,12 +85,14 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Kalika TV** — Indian Music — streak 1 days — HTTP 404
 - **Punjabi Music** — Indian Music — streak 1 days — HTTP 404
 - **Punjabi TV** — Indian Music — streak 1 days — HTTP 404
-- **Totalmusic 2000s** — Indian Music — streak 0 days — Timeout
-- **Blues TV** — International — streak 1 days — HTTP 404
+- **Cine Canal** — International — streak 0 days — Timeout
 - **KN Music TV** — International — streak 0 days — HTTP 403
 - **Konul Music TV** — International — streak 0 days — HTTP 403
 - **Mi Musica Popular** — International — streak 1 days — HTTP 404
 - **Teleritmo** — International — streak 0 days — HTTP 403
+- **Totalmusic** — International — streak 0 days — Timeout
+- **Totalmusic 80s** — International — streak 0 days — Timeout
+- **Totalmusic Dance** — International — streak 0 days — Timeout
 - **Madani Channel Bangla** — Religious — streak 0 days — HTTP 403
 - **8XM** — Review — streak 6 days — HTTP 404
 - **A Sports** — Review — streak 0 days — Timeout
