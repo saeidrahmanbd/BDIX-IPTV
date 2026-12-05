@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-05T05:43:09+00:00**
+Generated: **2026-12-05T06:10:29+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **533ba0ad6b18efb0f1cf4692292353a5b33741b266d58837e5864a34f71ed2af**
-- International-Playlist.m3u SHA-256: **8358e9866c283652a4be006cc48fe67cf2fabc29bbe1e13821b20d322dda5159**
+- International-Playlist.m3u SHA-256: **8d4fb12a259d43b88ba41617150b0a2e2ffec537d79bd6c67f8af06995a971d3**
 
 ## Summary
 
@@ -2331,6 +2331,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Viafree Movies | verified-viafree-movies-b8132a8c29.png | Sweden |
 | International-Playlist.m3u | Viafree Movies DK | verified-viafree-movies-dk-b8132a8c29.png | Sweden |
 | International-Playlist.m3u | Viafree Movies NO | verified-viafree-movies-no-b8132a8c29.png | Sweden |
+| International-Playlist.m3u | Number 1 TV | number-1-tv-757229b80e.png | Türkiye |
 | International-Playlist.m3u | Cine+ | cine-plus-54bc891b49.png | Ukraine |
 | International-Playlist.m3u | Cine+ Hit | cine-plus-hit-9c94876b05.png | Ukraine |
 | International-Playlist.m3u | Cine+ Legend | cine-plus-legend-b6fde6ec94.png | Ukraine |
@@ -2705,7 +2706,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | NEWS 21 BANGLA | news-21-bangla-tv.png | Review |
 | International-Playlist.m3u | NM Media Channel | nm-media-channel-adf4a8ecc0dbe61589c3.png | Review |
 | International-Playlist.m3u | NRB TV | nrb-tv.png | Review |
-| International-Playlist.m3u | Number 1 TV | number-1-tv-757229b80e.png | Review |
 | International-Playlist.m3u | Oli TV (India) | oli-tv-india-b4a7917c53.png | Review |
 | International-Playlist.m3u | Ondambiental TV | ondambiental-tv-360p.png | Review |
 | International-Playlist.m3u | OSN Movies Action | verified-osn-movies-action-1080p-96ca44b7bc.png | Review |
