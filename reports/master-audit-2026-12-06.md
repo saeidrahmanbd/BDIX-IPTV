@@ -129,7 +129,7 @@ The Xtream worker explicitly excludes `Review`, `New Channels` and `New Backups`
 
 The latest available combined EPG coverage report was generated at **2026-12-06 06:11 UTC** and audits both maintained playlists, not this IPTV playlist alone. It reports 1,013 of 2,644 active IDs mapped (38.3%) and 871 with usable current/future schedules (32.9%). Those figures are a historical combined baseline, not a current IPTV-only coverage result.
 
-The latest `Refresh IPTV EPG` workflow run (#2357) was still pending during this audit. Therefore this report does not claim that the current XMLTV publication or IPTV-only EPG coverage has passed. Re-check the completed workflow and regenerate the EPG coverage report before treating guide coverage as current.
+The main-playlist update run #2142 completed successfully on commit `e12b2cf`. The EPG run triggered by that push (#2358) was cancelled, its workflow-run successor (#2359) was also cancelled, and the latest successor (#2360) is still pending. An older EPG run (#2353, older commit `b08bf98`) remains in progress at the XMLTV regeneration/publication step and may be holding the concurrency slot. No successful EPG publication for the post-PR #548 playlist has been verified. The logo-localization workflow run #1800 is also pending, with no completed result yet. Do not treat either the XMLTV publication or logo localization as complete.
 
 ## Outstanding work
 
