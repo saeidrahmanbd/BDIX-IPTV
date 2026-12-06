@@ -85,7 +85,7 @@ The remaining gaps are deliberate evidence gates, not claims that every field is
 
 ## CI note
 
-The Test Suite previously reported **1,382 passed, 1 failed, 665 subtests passed**. The only failure was an integration assertion requiring every primary stream in `IPTV-Playlist.m3u` to also appear in `International-Playlist.m3u`. That is not a valid release invariant for this independently maintained playlist. The obsolete integration assertion was removed; the read-only parity audit utility and its unit tests remain. `International-Playlist.m3u` was verified byte-for-byte unchanged from `main`. The latest PR Test Suite run must pass before merge. The diagnostic legacy-regression workflow also reports a pre-existing permanently banned PowerTürk TV entry in the untouched International playlist; it is outside this IPTV-only change and was not modified.
+The initial Test Suite failure was an obsolete integration assertion requiring every primary stream in `IPTV-Playlist.m3u` to also appear in `International-Playlist.m3u`. That is not a valid release invariant for this independently maintained playlist. The obsolete assertion was removed; the read-only parity audit utility and its unit tests remain. A separate pre-publish safety check also found permanently banned PowerTürk TV in the `International` group of `IPTV-Playlist.m3u`; that row was removed. `International-Playlist.m3u` was verified byte-for-byte unchanged from `main`. Final checks on commit `04d668d7888ea990ece2ca4ac7f2de5f990a59c3` passed: Test Suite run `47622566534`, Playlist Policy Regression run `47622566532`, and Automation V2 Legacy Regression Audit run `47622566575`.
 
 ## Research references
 
