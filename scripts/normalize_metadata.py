@@ -252,7 +252,7 @@ def split_extinf(line):
 # every key/value pair, display label, playlist record position and stream URL.
 ATTRIBUTE_ORDER = (
     "tvg-id", "tvg-name", "tvg-logo", "tvg-chno",
-    "channel-id", "tvg-country", "tvg-language", "group-title",
+    "channel-id", "tvg-country", "tvg-language", "x-discovery-source-country", "group-title",
 )
 
 def canonicalize_extinf(line):
@@ -268,7 +268,7 @@ def canonicalize_extinf(line):
         return line
     rank = {key: index for index, key in enumerate(ATTRIBUTE_ORDER)}
     pairs = [(match.group(1), match.group(2), index) for index, match in enumerate(matches)]
-    pairs.sort(key=lambda item: (rank.get(item[0], len(rank)), item[2]))
+    pairs.sort(key=lambda item: ((len(rank) + 1 if item[0] == "group-title" else rank.get(item[0], len(rank))), item[2]))
     return duration.group(0) + " " + " ".join(
         f'{key}="{value}"' for key, value, _ in pairs
     ) + "," + display
