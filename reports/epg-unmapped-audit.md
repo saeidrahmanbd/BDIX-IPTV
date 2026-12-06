@@ -1,6 +1,6 @@
 # Strict Unmapped EPG Audit
 
-Generated: **2026-12-06T05:45:25+00:00**
+Generated: **2026-12-06T06:11:09+00:00**
 
 Only exact normalized display-name matches or exact matches after removing a recognized territory/language suffix are listed below. Every candidate has current/future schedule rows in a configured feed, but candidates remain review-only and are never automatically applied.
 Bangladesh-group channels are not name-matched here. Their domestic schedules require exact ID/explicit alias evidence; a similar Indian or foreign channel is not acceptable.
@@ -25,5 +25,5 @@ No dependable public, current XMLTV feed for the domestic Bangladesh channel set
 ## Source Playlist Fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **e73127f9d3647f3527797717b190e573b35246a7dcf078eb14efe80559c96e5e**
-- International-Playlist.m3u SHA-256: **992947680782593721e93c26bad6da719bbb3d6d1981e8f8f46a5bea3f0ed608**
+- International-Playlist.m3u SHA-256: **99b2b86c428e50c803e8b37c85a50e2f03b849d24c0e2c642528ce692c7cc95d**
 
