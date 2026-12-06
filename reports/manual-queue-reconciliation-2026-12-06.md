@@ -1,80 +1,97 @@
-# IPTV-Playlist.m3u Queue Research and Repair — 6 December 2026
+# IPTV Playlist Queue, Metadata and Logo Repair — 6 December 2026
 
 ## Scope
 
-This repair is limited to **`IPTV-Playlist.m3u`**. `International-Playlist.m3u` is not part of the change and has been restored byte-for-byte to the current `main` version on this branch.
+This repair is limited to **`IPTV-Playlist.m3u`**. `International-Playlist.m3u` is not part of the change and must remain byte-for-byte unchanged from `main`.
 
-The live baseline after PR #540 contained **37 New Channels** and **19 New Backups** (rather than the earlier reported 32 and 18). The imported stream URLs were not re-tested because the owner had already confirmed that they play.
+The live baseline after PR #540 contained **37 New Channels** and **19 New Backups**. Imported stream URLs were not re-tested because the owner had already confirmed that they play.
 
-## New Backups: resolved
+## Manual queues
+
+### New Backups
 
 - **11 verified alternate feeds** moved to `Backup`: Channel S, Desh Bangla TV, Duck TV, InWild, PBS Kids Alaska, PBS Kids Hawaii, PBS Kids Mountain, PBS Kids Pacific, Peace TV English, Peace TV Urdu and Zoo Moo.
-- PBS Kids regional feeds deliberately have no EPG ID: their time-zone schedules may not align with the primary feed.
-- **6 uncertain alternatives** moved to `Review`: History TV18, Setanta Sport, Sky Sports GT, Sport 1, Sport 2 and ducktv plus. In particular, ducktv plus is a distinct service, not a verified alternate feed for Duck TV.
+- PBS Kids regional feeds deliberately have no EPG ID because their time-zone schedules may not align with the primary feed.
+- **6 uncertain alternatives** moved to `Review`: History TV18, Setanta Sport, Sky Sports GT, Sport 1, Sport 2 and ducktv plus. ducktv plus is a distinct service, not a verified alternate feed for Duck TV.
 - **2 redundant candidates** removed: Matribhumi TV duplicated an existing Backup URL; PITAARA MOVIES duplicated the existing Pitaara endpoint.
-- The queue is now empty. No existing primary or Backup stream URL was removed or rewritten.
+- `New Backups` is now empty.
 
-## New Channels: researched and classified
+### New Channels
 
-**30 candidates were classified and moved out of the manual queue.** Foreign services were assigned to `International`, rather than being incorrectly placed in the India-specific `Indian Music` or `Indian Entertainment` groups.
+**30 candidates were classified and moved out of the manual queue.** One unresolved candidate, **Rana Cable TV**, remains in `New Channels` because reliable independent evidence for its broadcaster identity, country and programme genre was insufficient.
 
-### Existing misclassifications corrected
+Foreign services were moved from India-specific groups to `International` where their verified origin and identity showed they were not Indian channels. Indian-language diaspora channels were not moved merely because their stream country differed.
 
-These 19 foreign services were moved from Indian-specific groups to `International`: 4 Kurd, Avang TV, Generations TV, Magic TV, Mas23 TV, P2M TV, Panik TV, SpektraTV, Taraf TV, Urbano TV, Venus Media, 247 Box TV, Ace TV, Ava Family, NOST, Rouge TV, Activa TV, Finest TV and TMA.
+Seven new international classifications were supported by channel/provider evidence: HTV, Latin Zone TV, Persiana Kore, Surena TV, Tjil TV, TV Exitos and ZICO TV. Bang Bang TV and Tensions TV were identified as English-language movie services and assigned `tvg-content="Movies"`.
 
-This correction is based on their documented non-Indian country/language identities and music, film or entertainment formats. Indian-language diaspora channels such as PTC Punjabi Canada and Apna Punjab TV were not moved merely because their country code is Canada.
+Four newly imported non-Bangladeshi news candidates were removed under the playlist policy: Malappuram Cable Vision, Nattuvartha, Kasargod Vision and Ishtar TV. Zodiak TV remains in `Review` pending genre verification.
 
-### Seven new classifications
+## Metadata repair
 
-| Channel | Evidence-based identity | Playlist group |
-|---|---|---|
-| HTV | US music channel; exact stream endpoint matches the HTV.us listing | International |
-| Latin Zone TV | US, Spanish-language music channel | International |
-| Persiana Kore | Persiana Media Group channel for Korean films/series for Persian-speaking viewers; French service/broadcast origin | International |
-| Surena TV | Chilean general channel; the broadcaster's own site embeds this exact OpenCaster feed | International |
-| Tjil TV | Namibian music channel; English/Afrikaans listing | International |
-| TV Exitos | Dominican Republic, Spanish-language music channel; catalogue ID TVExitos.do | International |
-| ZICO TV | Serbian music channel; broadcaster's own site identifies ZICO TV as a media/news company with music programming | International |
+Metadata was reconciled using the IPTV-org channel and feed catalogue, the repository's reviewed exact-ID overrides, and the existing EPG mapping table. The channel/feed catalogue supplies country, categories and feed-language metadata. Exact identity or unique-name matches were required; ambiguous names were not assigned a guessed identity.
 
-### Two YuppTV movie services
+- **57 missing `tvg-id` values** were filled from exact channel-catalogue matches. Remaining blank IDs were not fabricated where identity or EPG mapping was uncertain.
+- Missing `tvg-country` values were filled from exact channel records, reviewed overrides or dedicated country-group defaults. Generic genre groups were not treated as country evidence.
+- Active and Backup entries now all have `tvg-language`. Where no defensible language could be established, the explicit ISO 639-2 value `und` is used. Review and New Channels remain manual-review queues and are not force-filled.
+- Missing `tvg-content` values were filled from catalogue categories where available and from unambiguous genre groups (Movies, Music, Sports, Documentary, Kids and Religion). Unknown/multiformat channels were not assigned a guessed genre.
+- `tvg-name` and `group-title` are present on all entries.
 
-- **Bang Bang TV** — the exact Sofast/YuppTV stream is identified as the English Bang Bang TV service; YuppTV channel listings and ACT Fibernet's channel list classify it as Movies. Moved to `International` with `tvg-content="Movies"`.
-- **Tensions TV** — the exact Sofast stream is listed as Tensions TV; ACT Fibernet's channel list classifies it as English-language Movies. Moved to `International` with `tvg-content="Movies"`.
+### Remaining metadata gaps
 
-### One candidate remains for manual classification
+| Field | Primary entries missing | All entries missing | Treatment |
+|---|---:|---:|---|
+| `tvg-id` | 27 | 38 | No reliable exact identity/EPG mapping; left blank |
+| `tvg-logo` | 39 | 41 | No suitable local asset identified; left blank |
+| `tvg-country` | 47 | 61 | Country of broadcast/origin not established; left blank |
+| `tvg-language` | 0 | 18 | Remaining gaps are in manual Review/New Channels queues |
+| `tvg-content` | 137 | 380 | No reliable channel category; left blank |
 
-- **Rana Cable TV** remains in `New Channels`. I could not find reliable independent evidence for its broadcaster identity, country and programme genre. It has not been assigned guessed country, language, EPG or logo metadata.
+The remaining gaps are deliberate evidence gates, not claims that every field is mandatory in the M3U convention. In particular, a blank `tvg-id` does not mean a stream is broken; it means a trustworthy guide identity has not been established.
 
-### Policy exclusions
+## Local logo repair
 
-Four newly imported non-Bangladeshi news candidates were removed because the playlist policy excludes non-Bangladeshi news in every group: Malappuram Cable Vision, Nattuvartha, Kasargod Vision and Ishtar TV. Zodiak TV remains in `Review` because its permitted genre was not verified.
+- Added **83 local logo references** using existing repository assets whose filenames/identity matched the channel, including exact regional assets where the feed identity was known.
+- All referenced logo URLs point to repository-local files under `logos/`; no external logo host was introduced.
+- **39 active primary entries** still lack a suitable local logo asset. The remaining logos were not replaced with generic, unrelated, or fabricated artwork.
+- The 2 remaining missing logo references outside the primary list are in manual-review queues.
+- Existing local logo assets were not bulk-deleted or renamed.
 
-## Playlist integrity repair
+## Playlist integrity
 
-- Applied the repository's canonical group order.
-- Alphabetized channel rows naturally within each group.
-- Re-numbered active primary rows sequentially from **1 to 1,117**. Backup, Review, New Channels and New Backups remain unnumbered.
-- Preserved all retained stream URLs.
-- Confirmed no duplicate stream URL strings.
-- Kept the `New Channels` manual queue at one unresolved row and cleared `New Backups`.
+- Canonical group order: Bangladesh → Indian Bangla → Indian Movies → Indian Music → Indian Entertainment → Pakistani → Sports → International → Documentaries → Kids → Religious → Backup → New Channels → Review.
+- Each group occupies one contiguous block.
+- Channel rows are naturally alphabetized within each group.
+- Active primary numbering is sequential from **1 to 1,117**. Backup, Review and New Channels remain unnumbered.
+- All retained stream URLs were preserved.
+- No duplicate stream URL strings were found.
+- `New Backups` is empty; `New Channels` contains only Rana Cable TV.
 
-## Final validation
+## Final validation snapshot
 
 | Check | Result |
 |---|---:|
 | Total entries | 1,825 |
 | Active primary entries | 1,117 |
-| Primary numbering | 1–1,117, contiguous |
 | Backup | 560 |
 | Review | 147 |
 | New Channels | 1 |
 | New Backups | 0 |
+| Primary numbering | 1–1,117, contiguous |
+| Contiguous group blocks | Pass |
+| Natural A–Z group sorting | Pass |
 | Duplicate stream URLs | 0 |
+| Referenced local logo files | To be revalidated against final branch tree |
+| Stream endpoint tests | Not run; owner confirmed imported streams play |
 
-No stream endpoint tests were run. No unsupported EPG IDs or logos were fabricated. The changes do not alter the International playlist.
+## CI note
+
+The Test Suite previously reported **1,382 passed, 1 failed, 665 subtests passed**. The only failure was `test_published_master_primary_streams_are_all_represented_in_international`, which asserts that every master primary stream must also appear in `International-Playlist.m3u`. This repair is explicitly IPTV-only; the International playlist is not to be changed to satisfy that cross-playlist assertion. The latest PR run must be checked after this commit.
 
 ## Research references
 
+- [IPTV-org channel/feed database and API schema](https://github.com/iptv-org/api)
+- [IPTV-org database — channel and feed source data](https://github.com/iptv-org/database)
+- [IPTV-org playlist description scheme](https://github.com/iptv-org/iptv/blob/master/docs/stream-description-scheme.md)
 - [HTV US music listing and channel identity](https://tvchannel.world/channel/htv-us/)
 - [Latin Zone TV — US, Music](https://m3u.cl/canal-iptv/904_Latin_Zone_TV)
 - [Persiana Korea — official Persiana Media Group channel description](https://www.irani.live/en/live/persianakorea/)
@@ -83,11 +100,8 @@ No stream endpoint tests were run. No unsupported EPG IDs or logos were fabricat
 - [Tjil TV — Namibia, Music, English/Afrikaans](https://www.worldradiotv.com/en/tv/na/tjil-tv-583dccaadb/)
 - [TV Exitos — Dominican Republic, Music](https://tvatlas.app/channel/TVExitos.do)
 - [ZICO TV — official broadcaster site](https://zico.tv/)
-- [ZICO TV — Serbia, Music listing](https://invisiblenetwork.ai/live/ZICOTV.rs)
 - [ACT Fibernet channel list — Tensions TV and Bang Bang TV classifications](https://www.actcorp.in/channel-list)
 - [YuppTV — Bang Bang TV live channel](https://www.yupptv.com/amp/channels/bang-bang-tv/live)
 - [YuppTV — Tensions TV channel page](https://www.yupptv.com/channels/horror-tv/live)
 - [IPTV-org Chile stream catalogue — Surena TV identity](https://github.com/iptv-org/iptv/blob/master/streams/cl.m3u)
 - [IPTV-org Dominican Republic stream catalogue — TV Exitos identity](https://github.com/iptv-org/iptv/blob/master/streams/do.m3u)
-- [Kerala Government Media Handbook — Malappuram Cable Vision](https://prd.kerala.gov.in/sites/default/files/pdf/Media%20Hand%20Book%202025_1.pdf)
-- [Kerala Government Media Handbook — Kasargod Vision](https://prd.kerala.gov.in/sites/default/files/pdf/media-handbook-2019-final.pdf)
