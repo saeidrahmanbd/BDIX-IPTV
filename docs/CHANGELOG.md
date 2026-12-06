@@ -7,25 +7,25 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-12-06 — `IPTV-Playlist.m3u`
 
-- New channel identities: **141**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **204 / 0**
+- New channel identities: **0**
+- Channel identities removed: **38**
+- Stream URLs added / removed: **0 / 95**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Added channel identities (up to 10):
-- MBC Bollywood
-- Madras FM TV
-- Anand TV (India) (1080p)
-- Colors Infinity HD
-- Milan TV
-- NBC Sports
-- NFL Network
-- Real Madrid TV
-- Vivacom Arena
-- 51 Radio TV
+Removed channel identities (up to 10):
+- ESPN 2 Argentina
+- ESPN 2 Latin America
+- ESPN Argentina
+- ESPN CO
+- ESPN Colombia
+- ESPN Premium
+- ESPN Premium (Argentina)
+- ESPN Premium Chile
+- ESPN S2
+- Eurosport 1 Bulgaria
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-06 — `International-Playlist.m3u`
