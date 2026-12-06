@@ -69,9 +69,9 @@ def parse_hls(data,base):
             else: segments.append(u)
     return txt.startswith("#EXTM3U"),variants,segments,seq,durations
 
-def playlist_rows():
+def playlist_rows(content):
     rows=[]; cur=None
-    for line in PLAYLIST.read_text(encoding="utf-8-sig").splitlines():
+    for line in content.lstrip("\\ufeff").splitlines():
         if line.startswith("#EXTINF:"):
             if cur: rows.append(cur)
             a=attrs(line); cur={"name":(a.get("tvg-name") or line.rsplit(",",1)[-1]).strip(),"id":a.get("tvg-id","").strip(),"group":a.get("group-title","").strip(),"country":a.get("tvg-country","").strip(),"info":line,"url":None}
@@ -81,19 +81,27 @@ def playlist_rows():
 
 def select_targets():
     old=json.loads(BASE.read_text(encoding="utf-8"))
+    import subprocess
+    snapshot_commit=old["audit_code_commit"]
+    snapshot_sha=subprocess.check_output(["git","rev-parse",f"{snapshot_commit}:IPTV-Playlist.m3u"],text=True).strip()
+    if snapshot_sha != old["playlist_blob_sha"]:
+        raise RuntimeError(f"Historical playlist snapshot mismatch: expected {old['playlist_blob_sha']}, got {snapshot_sha}")
+    snapshot=subprocess.check_output(["git","show",f"{snapshot_commit}:IPTV-Playlist.m3u"],text=True,encoding="utf-8")
     targets=[x for x in old["streams"] if x.get("classification","").startswith("Confirmed duplicate")]
     from collections import Counter
     wanted=Counter((x["name"],x["id"],x["group"],x["source"]) for x in targets)
     selected=[]
-    for row in playlist_rows():
+    for row in playlist_rows(snapshot):
         key=(row["name"],row["id"],row["group"],safe_url(row["url"]))
         if wanted[key] > 0:
             selected.append(row); wanted[key]-=1
     missing=sum(wanted.values())
     if missing:
-        raise RuntimeError(f"Could not resolve {missing} flagged source rows against current playlist; refusing partial audit")
+        raise RuntimeError(f"Could not resolve {missing} flagged source rows against the original audited playlist snapshot; refusing partial audit")
     if len(selected)!=len(targets):
         raise RuntimeError(f"Expected {len(targets)} flagged rows; matched {len(selected)}")
+    old["verified_snapshot_commit"]=snapshot_commit
+    old["verified_snapshot_blob_sha"]=snapshot_sha
     return selected,old
 
 def probe(row):
