@@ -228,12 +228,24 @@ AUTHORIZED_BACKUP_MIGRATIONS.update({
     "setantasport": ("http://217.174.225.146/hls/ch004_720/index.m3u8", "Sports"),
     "sport1": ("http://212.102.38.45/live/test_sport1_25p/playlist.m3u8", "Sports"),
     "sport2": ("http://212.102.38.45/live/test_sport_2/playlist.m3u8", "Sports"),
+    # Unpaired Backup identities are preserved in Review until verified/promoted.
+    "beinsports": [
+        ("http://ua.online24.pm/play/1101/350B326FB34F4B8/video.m3u8", "Review"),
+        ("https://tvsen6.aynaott.com/beinsports/index.m3u8", "Review"),
+    ],
+    "channel24": ("https://tvsen6.aynaott.com/YrVDF8gujkdh/index.m3u8", "Review"),
+    "choppertown": ("https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8", "Review"),
+    "radionorbatv": ("https://stream12.xdevel.com/video0s975885-2349/stream/playlist_dvr.m3u8", "Review"),
+    "sanandatv": ("http://115.187.41.216:8080/sanandatv.ts", "Review"),
+    "tvm3": ("http://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8", "Review"),
 })
 AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
     "channels": "Backup", "ddyadagiri": "Backup", "deshbanglatv": "Backup",
     "eurosport1": "Backup", "matribhumi": "Backup", "peacetvenglish": "Backup",
     "peacetvurdu": "Backup", "pitaaramovies": "Backup", "setantasport": "Backup",
     "sport1": "Backup", "sport2": "Backup",
+    "beinsports": "Backup", "channel24": "Backup", "choppertown": "Backup",
+    "radionorbatv": "Backup", "sanandatv": "Backup", "tvm3": "Backup",
 })
 AUTHORIZED_NEW_CHANNEL_PROMOTIONS = {
     "acetv": ("https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8", "International"),
