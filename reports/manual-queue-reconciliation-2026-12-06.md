@@ -17,7 +17,7 @@
 - **5 ambiguous alternatives** moved to `Review`: History TV18, Setanta Sport, Sky Sports GT, Sport 1 and Sport 2. The repository already contains several language/country editions of these brands, so a generic name is not enough to assign a safe channel identity.
 - **ducktv plus** was moved to `Review`, not Backup: it is a distinct service rather than a verified alternate for Duck TV, and its source path contains a `test_duck_plus` segment.
 - **2 redundant candidates** were removed from the queue only: Matribhumi TV duplicated an existing Backup URL; PITAARA MOVIES pointed to the same underlying Pitaara stream endpoint with only a trailing empty query marker.
-- No existing primary or Backup row was removed or had its URL changed.
+- No pre-existing primary or Backup row was removed or had its URL changed. The four removals were newly imported queue candidates that violated the explicit non-Bangladeshi-news exclusion.
 
 ### New Channels
 
@@ -41,18 +41,17 @@
 
 The owner’s existing group rule is content-based: Indian Music and Indian Entertainment accept qualifying programming regardless of broadcaster country/language. New primary channel numbers were assigned sequentially **1088–1100**. No unsupported EPG IDs or external logos were invented.
 
-Five rows were moved to `Review` rather than promoted:
-- Malappuram Cable Vision — Kerala government media handbook identifies its news desk/reporting staff; Indian news is not eligible.
-- Nattuvartha — India/Malayalam identity is established, but positive permitted-genre evidence was not found; retained for review rather than guessed.
-- Kasargod Vision — Kerala government media handbook identifies its editor/reporters; treated as a news-led local service and held for review.
-- Zodiak TV — India identity is present, but a permitted genre could not be verified.
-- Ishtar TV — the broadcaster says it carries daily news and Iraqi affairs; non-Bangladeshi news is not eligible.
+One India-origin candidate with no confirmed permitted genre was moved to `Review`: Zodiak TV. Four newly imported news candidates were removed from the playlist because the owner policy prohibits Indian and other non-Bangladeshi news in every group, including Review:
+- Malappuram Cable Vision — Kerala Government media handbook identifies its news desk/reporting staff.
+- Nattuvartha — its official site and Manorama News programme page identify it as Malayalam regional news.
+- Kasargod Vision — Kerala Government media handbook identifies its chief editor, editor and reporters; classified as a news-led local service.
+- Ishtar TV — the broadcaster says it carries daily news and Iraqi affairs; non-Bangladeshi news is prohibited.
 
 The remaining **18** first-time candidates stay in `New Channels` because their channel identity, country or programme genre could not be established reliably: Activa TV, Bang Bang TV, Finest TV, HTV, Latin Zone TV, Mas23 TV, P2M TV, Persiana Kore, Rana Cable TV, SpektraTV, Surena TV, Tensions TV, Tjil TV, TMA, TV Exitos, Urbano TV, Venus Media and ZICO TV. They were not given guessed country codes, EPG IDs or logos.
 
 ## Validation
 
-- Playlist entries: **1,831 → 1,829** (two redundant queue candidates removed).
+- Playlist entries: **1,831 → 1,825** (two duplicate queue candidates and four prohibited non-Bangladeshi news candidates removed).
 - Active primary channels: **1,087 → 1,100**.
 - Primary channel numbers: contiguous **1–1,100**, with **0** missing numbers.
 - `New Backups`: **0** unresolved rows; only verified alternate identities remain in `Backup`.
@@ -74,6 +73,8 @@ The remaining **18** first-time candidates stay in `New Channels` because their 
 - [247 Box TV — official site](https://247box.live/)
 - [AVA Family — broadcaster site](https://avafamily.avatv.live/)
 - [Ishtar TV — official About page](https://ishtartv.com/en/about.html)
+- [Nattuvartha — official regional news site](https://www.nattuvartha.news/)
+- [Manorama News — Nattuvartha news programme](https://www.manoramanews.com/daily-programs/nattuvartha.html)
 - [Kerala Government Media Handbook — Malappuram Cable Vision](https://prd.kerala.gov.in/sites/default/files/pdf/Media%20Hand%20Book%202025_1.pdf)
 - [Kerala Government Media Handbook — Kasargod Vision](https://prd.kerala.gov.in/sites/default/files/pdf/media-handbook-2019-final.pdf)
 - [IPTV-org US stream catalogue — Ace TV stream identity](https://github.com/iptv-org/iptv/blob/master/streams/us.m3u)
