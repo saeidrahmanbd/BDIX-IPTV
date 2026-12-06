@@ -638,14 +638,15 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
     if resolved_country not in {"BD", "IN", "PK"} and not international_news:
         return None, "country is unknown, conflicting, or outside Bangladesh/India/Pakistan"
 
-    declared_country = str(a.get("tvg-country", "")).strip().upper()
-    if re.fullmatch(r"[A-Z]{2}", declared_country) and declared_country != resolved_country:
-        if not (diaspora or fashion or international_news):
-            return None, f"country metadata conflict: declared {declared_country}, resolved {resolved_country}"
     explicit_id_countries = {
         code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
         if (code := id_country(value))
     }
+    declared_country = str(a.get("tvg-country", "")).strip().upper()
+    id_confirms_resolved_country = resolved_country in explicit_id_countries
+    if re.fullmatch(r"[A-Z]{2}", declared_country) and declared_country != resolved_country:
+        if not (diaspora or fashion or international_news or id_confirms_resolved_country):
+            return None, f"country metadata conflict: declared {declared_country}, resolved {resolved_country}"
     if explicit_id_countries - {resolved_country} and not (diaspora or fashion or international_news):
         return None, "channel ID country conflicts with the resolved country"
 
