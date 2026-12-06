@@ -1,0 +1,50 @@
+name: IPTV Duplicate Third-Stage Verification
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/iptv-duplicate-third-stage.yml'
+      - 'scripts/iptv_duplicate_third_stage.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iptv-duplicate-third-stage
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Verify flagged stream URLs, redirects, manifests and segments
+        env:
+          PYTHONUNBUFFERED: '1'
+        run: python scripts/iptv_duplicate_third_stage.py
+      - name: Publish verification report
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/iptv-duplicate-third-stage.md reports/iptv-duplicate-third-stage.json
+          if git diff --cached --quiet; then
+            echo "No report changes to publish."
+          else
+            git commit -m "Publish third-stage IPTV duplicate verification"
+            git push origin HEAD:main
+          fi
+      - name: Upload structured evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: iptv-duplicate-third-stage
+          path: |
+            reports/iptv-duplicate-third-stage.md
+            reports/iptv-duplicate-third-stage.json
+          retention-days: 30
