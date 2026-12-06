@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/iptv-manifest-fingerprint-audit.yml'
+      - 'IPTV-Playlist.m3u'
       - 'scripts/iptv_manifest_fingerprint_audit.py'
 
 permissions:

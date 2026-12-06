@@ -2,11 +2,17 @@
 #!/usr/bin/env python3
 """Discover Bangladesh/India/Pakistan candidates into manual-review queues.
 
-Bangladesh channels of all genres are eligible. Indian and Pakistani candidates
-must be positively identified as Movies, Music or Entertainment. Other genres,
-including News, Kids, Sports, Religious, Education, Business and Documentary,
-are excluded. International discovery has a separate worldwide Movies/Music-only
-policy. Existing primary playlist rows are not removed by discovery exclusions.
+Current IPTV policy: Bangladesh channels are broadly eligible; Indian Bangla
+channels are eligible when Bengali-language and not news; Indian/Pakistani
+Movies, Music and Entertainment are eligible, as are Sports, Kids and
+Documentaries. Religious channels require positive Islamic identity evidence.
+Fashion and the four owner-approved international news identities are eligible
+for International. South Asian diaspora channels are allowed regardless of
+broadcast country when their language/community identity is supported.
+Education, knowledge-only, business, agriculture, non-Islamic/uncertain
+religious, adult and unverified genres remain excluded. International-Playlist
+discovery has its own separate policy. Existing primary rows are not removed
+by discovery exclusions.
 """
 # Owner-authorized policy-alignment retry marker (2026-11-19).
 # [manual-new-channel-discovery] Fresh daily discovery trigger for 2026-11-20.
@@ -53,10 +59,43 @@ IPTV_KNOWN_INDIAN_EDUCATION_IDS = {
 }
 IPTV_FORBIDDEN_CATEGORY_PATTERNS = {
     "news": re.compile(r"\b(?:news(?:\s*\d+)?|headlines?|current affairs|newsroom|bulletin|breaking news|gnt|aaj tak|india today|times now|republic(?:\s+(?:bharat|bangla))?|abp(?:\s+ananda)?|zee news|wion|tv\s*9)\b", re.I),
-    "kids": re.compile(r"\b(?:kids?|children|childrens|cartoon|animation|animated|junior|nick jr|nickelodeon|disney junior|disney channel|baby tv|pogo|hungama|sonic|discovery kids|green gold|sony yay)\b", re.I),
     "education": re.compile(r"\b(?:education(?:al)?|higher education|university|universities|college|school|e[ -]?learning|learning channel|academic|curriculum|lecture|classroom|courseware|shiksha|vidya|vyas channel|gyandarshan|gyan darshan|swayam|victers|diksha|e[ -]?vidya|educational television|vtu)\b", re.I),
     "business": re.compile(r"\b(?:business|finance|financial|stock market|share market|market news|economy|economic|corporate|investment|investing|trading|money|cnbc|zee business|ndtv profit|et now|moneycontrol|bloomberg)\b", re.I),
-    "religious": re.compile(r"\b(?:religious|religion|devotional|bhakti|bhakthi|spiritual|worship|gospel|christian|christ|hindu|hinduism|sanatan|sikh|gurbani|gurubani|church|temple|sermons?|prayer|islam|islamic|muslim|quran|quranic|koran|allah|muhammad|mohammed|hadith|sunnah|salafi|sufi|ramadan|mecca|makkah|madinah|medina|masjid|mosque|ummah|fiqh|tafsir|azan|adhan|jumuah|hajj|umrah|kaaba|sharia|peace\s*tv|angel|hosanna|madani|iqra|huda|noor|deen|mta|qtv|aastha|sadhna|sanskar|jinvani|satsang|jagran|krishna|shiva|ganesh|hanuman|bhagwan|vedic|bhagavad|gita|mantra|calvary|santvani|sharnam|disha tv)\b", re.I),
+    "agriculture": re.compile(r"\b(?:farming|agriculture|agri|krishi|horticulture)\b", re.I),
+    "knowledge": re.compile(r"\bknowledge\b", re.I),
+}
+IPTV_KNOWN_ISLAMIC_RELIGIOUS_IDS = {
+    "ahlulbayttv.uk", "alistiqamatv.om", "alqamartv.ae", "alwafatarim.ye", "almahditv.us",
+    "alzahratvturkic.sa", "amozhgarytv.iq", "duachannel.sa", "eslahtv.af",
+    "channelwin.in", "deentv.uk", "emanchannel", "fgnchannel.in", "haditv1.pk", "haditvdua.pk", "hudatv.eg", "hydertv.ca",
+    "ibntv.tz", "ibntvafrica.tz", "iplustv.in", "izzahtv.id", "iqrabangla.uk", "iqraatv",
+    "madanichannelbangla.bd", "madanitv.sa", "medinalive.bd", "safeertv.uk",
+    "muslimnetworktv.us", "noortv.uk", "takbeertv.uk", "tvone.uk", "velayattv.ir", "zainabiachannel.sa",
+}
+IPTV_ISLAMIC_MARKERS = re.compile(
+    r"\b(?:islam|islamic|muslim|quran|quranic|koran|allah|muhammad|mohammed|"
+    r"hadith|sunnah|salafi|sufi|ramadan|mecca|makkah|madinah|medina|masjid|"
+    r"mosque|ummah|deen|fiqh|tafsir|azan|adhan|jumuah|hajj|umrah|kaaba|"
+    r"sharia|peace\s*tv|madani|iqra|huda|noor|mta|qtv|karbala|najaf|ashura|"
+    r"zainab|zainabia|hussain|imam|shia|sunni|ahlulbayt|deentv|eman|safeer|takbeer|velayat)\b", re.I
+)
+IPTV_NON_ISLAMIC_RELIGIOUS_MARKERS = re.compile(
+    r"\b(?:christian|christ|church|gospel|bible|jesus|catholic|protestant|"
+    r"evangelical|pastor|sermon|hindu|hinduism|sanatan|bhakti|krishna|ram|"
+    r"shiva|hanuman|ganesh|jain|jainism|sikh|gurbani|gurubani|buddhist|"
+    r"buddhism|buddha|aastha|sadhna|sanskar|jinvani|satsang|jagran|"
+    r"disha|darshana|shekinah|calvary|santvani|sharnam|sai\s*tv|sarv\s*dharm\s*sangam|"
+    r"amrit\s*gurbani)\b", re.I
+)
+IPTV_DOCUMENTARY_MARKERS = re.compile(
+    r"\b(?:documentar(?:y|ies)|wildlife|nature|history|science|discovery(?:\s+(?:channel|world|turbo))?|"
+    r"national\s+geographic|nat\s*geo|animal\s+planet|history\s*tv)\b", re.I
+)
+SOUTH_ASIAN_LANGUAGE_CODES = {
+    "ben", "beng", "bn", "hin", "hi", "urd", "ur", "pan", "pun", "pa",
+    "tam", "ta", "tel", "te", "mal", "ml", "kan", "kn", "guj", "gu",
+    "mar", "mr", "ori", "or", "asm", "as", "snd", "sd", "nep", "ne",
+    "kas", "ks", "kok", "mai", "mni", "brx", "doi", "san", "sa",
 }
 DISCOVERY_EXTRA_CATEGORY_PATTERNS = {}
 
@@ -68,7 +107,6 @@ def canonical_channel_name(value: str) -> str:
 
 IPTV_KNOWN_INDIAN_CATEGORY_NAMES = {
     "news": {"r plus", "bhi channel", "tv 100", "tv 100 national"},
-    "kids": {"sony yay", "disney channel", "jungle book", "doraemon"},
     "education": {"vtu"},
     "knowledge": {"dd kisan", "krishi darshan", "cvr health"},
     "religious": {"disha tv", "shekinah tv", "darshana tv"},
@@ -76,7 +114,7 @@ IPTV_KNOWN_INDIAN_CATEGORY_NAMES = {
 IPTV_KNOWN_INDIAN_CATEGORY_IDS = {
     "rplus.in": "news", "bhi.channel.in": "news", "tv100.in": "news", "tv100national.in": "news",
     "metrotv.in": "news",
-    "sonyyay.in": "kids", "vtu.in": "education", "dishatv.in": "religious", "shekinahtv.in": "religious", "darshanatv.in": "religious",
+    "vtu.in": "education", "dishatv.in": "religious", "shekinahtv.in": "religious", "darshanatv.in": "religious",
     "ddkisan.in": "knowledge", "krishidarshan.in": "knowledge", "cvrhealth.in": "knowledge",
     "ayushnextcommunicationnetwork.in": "knowledge",
 }
@@ -396,6 +434,56 @@ def channel_country(a: dict[str, str], fallback: str | None = None) -> str | Non
     return None
 
 
+
+def is_exceptional_international_news(a: dict[str, str]) -> bool:
+    ids = {base_id(a.get(k, "")) for k in ("tvg-id", "channel-id") if a.get(k)}
+    return bool(ids & EXCEPTIONAL_INTERNATIONAL_NEWS_IDS)
+
+
+def is_fashion_channel(a: dict[str, str], name: str) -> bool:
+    fields = ("tvg-genre", "tvg-category", "tvg-content", "group-title", "tvg-description", "description", "tvg-name")
+    values = " ".join([name] + [str(a.get(k, "")) for k in fields])
+    return bool(re.search(r"\b(?:fashion|fashiontv|fashion\s*tv|runway|style\s*channel)\b", values, re.I))
+
+
+def is_diaspora_channel(a: dict[str, str], name: str) -> bool:
+    languages = {
+        part.strip().casefold()
+        for part in re.split(r"[;,/|\s]+", str(a.get("tvg-language", "")))
+        if part.strip()
+    }
+    if languages & SOUTH_ASIAN_LANGUAGE_CODES:
+        return True
+    values = " ".join((name, a.get("tvg-name", ""), a.get("tvg-description", ""), a.get("description", "")))
+    return bool(re.search(
+        r"\b(?:bangla|bengali|punjabi|urdu|hindi|tamil|telugu|malayalam|kannada|"
+        r"gujarati|marathi|odia|assamese|sindhi|nepali|bhojpuri|konkani)\b",
+        values, re.I
+    ))
+
+
+def is_religious_context(a: dict[str, str], name: str) -> bool:
+    genre_fields = ("group-title", "tvg-content", "tvg-genre", "tvg-category", "tvg-categories", "category", "categories")
+    genre_text = " ".join(str(a.get(k, "")) for k in genre_fields)
+    identity_text = " ".join((name, a.get("tvg-name", ""), a.get("tvg-id", ""), a.get("channel-id", ""), a.get("tvg-description", ""), a.get("description", "")))
+    return bool(
+        re.search(r"\b(?:religious|religion|devotional|spiritual|worship|faith|prayer|sermon)\b", genre_text, re.I)
+        or IPTV_ISLAMIC_MARKERS.search(identity_text)
+        or IPTV_NON_ISLAMIC_RELIGIOUS_MARKERS.search(identity_text)
+    )
+
+
+def is_islamic_religious_channel(a: dict[str, str], name: str) -> bool:
+    ids = {base_id(a.get(k, "")) for k in ("tvg-id", "channel-id") if a.get(k)}
+    if ids & IPTV_KNOWN_ISLAMIC_RELIGIOUS_IDS:
+        return True
+    values = " ".join([name] + [str(a.get(k, "")) for k in (
+        "tvg-name", "tvg-id", "channel-id", "tvg-description", "description",
+        "tvg-content", "tvg-genre", "tvg-category", "group-title",
+    )])
+    return bool(IPTV_ISLAMIC_MARKERS.search(values) and not IPTV_NON_ISLAMIC_RELIGIOUS_MARKERS.search(values))
+
+
 def prohibited_channel(
     a: dict[str, str],
     name: str,
@@ -404,19 +492,19 @@ def prohibited_channel(
     discovery: bool = False,
     iptv_discovery: bool = False,
 ) -> str | None:
-    """Apply legacy active-channel exclusions, plus optional IPTV discovery-only genres."""
+    """Apply permanent exclusions and the current owner-approved IPTV policy."""
     ids = {
         (value or "").strip().casefold().split("@", 1)[0]
         for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
         if (value or "").strip()
     }
-    if ids & EXCEPTIONAL_INTERNATIONAL_NEWS_IDS:
-        return None
     if ids & PERMANENTLY_BANNED_CHANNEL_IDS:
         return "permanently banned channel"
     for candidate in (name, a.get("tvg-name", "")):
         if canonical_channel_name(candidate) in PERMANENTLY_BANNED_CHANNEL_NAMES:
             return "permanently banned channel"
+    if ids & EXCEPTIONAL_INTERNATIONAL_NEWS_IDS:
+        return None
 
     if iptv_discovery:
         foreign_country = explicit_foreign_country(a, name, country)
@@ -425,101 +513,148 @@ def prohibited_channel(
         source_country = str(a.get("x-discovery-source-country", "")).strip().upper()
         if country is None and source_country in {"BD", "IN", "PK"}:
             country = source_country
-    resolved_country = channel_country(a, country)
-    values = " ".join((name, a.get("tvg-name", ""), a.get("tvg-id", ""), a.get("channel-id", "")))
-    if iptv_discovery and resolved_country in {None, "IN"} and is_indian_discovery_candidate(a, name):
-        known_category = known_indian_forbidden_category(a, name)
-        if known_category:
-            return f"Indian {known_category} channel is prohibited"
-    if resolved_country == "IN" and re.search(r"\bmh\s*1\s*prime\b|\bmh1prime\b", values, re.IGNORECASE):
-        return "known Indian prohibited MH One Prime channel is prohibited"
-    # Bangladesh is unrestricted by these India-only genre rules.
-    if resolved_country not in {"IN", "PK"}:
-        return None
 
-    # Inspect descriptive and classification metadata in addition to display
-    # names and group-title. .bd/.in IDs determine country first; other regional
-    # suffixes do not override BD/IN feed evidence for diaspora channels.
-    metadata_keys = (
-        "tvg-id", "channel-id", "tvg-name", "tvg-description", "description",
-        "tvg-content", "tvg-genre", "tvg-category", "tvg-categories",
-        "genre", "genres", "category", "categories", "group-title",
-        "tvg-network", "network", "provider",
-    )
-    values = " ".join([name] + [str(a.get(key, "")) for key in metadata_keys])
-    group = a.get("group-title", "").strip()
+    resolved_country = channel_country(a, country)
     if iptv_discovery:
-        normalized_ids = {
-            re.sub(r"@.*$", "", str(a.get(key, "")).strip().casefold())
-            for key in ("tvg-id", "channel-id") if a.get(key)
-        }
-        known_category = known_indian_forbidden_category(a, name)
-        if known_category:
-            return f"Indian {known_category} channel is prohibited"
+        if is_religious_context(a, name):
+            identity_text = " ".join((name, a.get("tvg-name", ""), a.get("tvg-id", ""), a.get("channel-id", ""), a.get("tvg-description", ""), a.get("description", "")))
+            if IPTV_NON_ISLAMIC_RELIGIOUS_MARKERS.search(identity_text):
+                return "non-Islamic religious channel is prohibited"
+            if not is_islamic_religious_channel(a, name):
+                return "religious channel is not confirmed Islamic"
+
+        if resolved_country in {None, "IN"} and is_indian_discovery_candidate(a, name):
+            known_category = known_indian_forbidden_category(a, name)
+            if known_category:
+                return f"Indian {known_category} channel is prohibited"
+        if resolved_country == "IN" and re.search(r"\bmh\s*(?:1|one)\s*prime\b|\bmh1prime\b", name, re.IGNORECASE):
+            return "known Indian prohibited MH One Prime channel is prohibited"
+        if resolved_country not in {"IN", "PK"}:
+            return None
+
+        metadata_keys = (
+            "tvg-id", "channel-id", "tvg-name", "tvg-description", "description",
+            "tvg-content", "tvg-genre", "tvg-category", "tvg-categories",
+            "genre", "genres", "category", "categories", "group-title",
+            "tvg-network", "network", "provider",
+        )
+        values = " ".join([name] + [str(a.get(key, "")) for key in metadata_keys])
         expanded_values = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", values)
         for category, pattern in IPTV_FORBIDDEN_CATEGORY_PATTERNS.items():
             if pattern.search(expanded_values):
-                return f"{('Indian' if resolved_country == 'IN' else 'Pakistani')} {category} channel is prohibited"
+                if category in {"knowledge", "agriculture"} and IPTV_DOCUMENTARY_MARKERS.search(expanded_values):
+                    continue
+                return f"{'Indian' if resolved_country == 'IN' else 'Pakistani'} {category} channel is prohibited"
+        known_category = known_indian_forbidden_category(a, name)
+        if known_category:
+            return f"Indian {known_category} channel is prohibited"
     else:
+        group = a.get("group-title", "").strip()
+        values = " ".join((name, a.get("tvg-name", ""), a.get("tvg-id", ""), a.get("channel-id", "")))
+        if resolved_country not in {"IN", "PK"}:
+            return None
         for category, pattern in FORBIDDEN_CATEGORY_PATTERNS.items():
             if pattern.search(group) or pattern.search(values):
-                return f"{('Indian' if resolved_country == 'IN' else 'Pakistani')} {category} channel is prohibited"
+                return f"{'Indian' if resolved_country == 'IN' else 'Pakistani'} {category} channel is prohibited"
         if discovery:
             for category, pattern in DISCOVERY_EXTRA_CATEGORY_PATTERNS.items():
                 if pattern.search(group) or pattern.search(values):
-                    return f"{('Indian' if resolved_country == 'IN' else 'Pakistani')} {category} channel is prohibited"
-    if FORBIDDEN_BRANDS.search(values):
-        return "known Indian prohibited brand/category is prohibited"
-    for word in FORBIDDEN_WORDS:
-        if re.search(r"(?<![\\w])" + re.escape(word) + r"(?![\\w])", values, re.UNICODE):
-            return f"Indian {word} channel is prohibited"
+                    return f"{'Indian' if resolved_country == 'IN' else 'Pakistani'} {category} channel is prohibited"
+
+    if resolved_country in {"IN", "PK"}:
+        values = " ".join((name, a.get("tvg-name", ""), a.get("tvg-id", ""), a.get("channel-id", "")))
+        if FORBIDDEN_BRANDS.search(values):
+            return "known Indian prohibited brand/category is prohibited"
+        for word in FORBIDDEN_WORDS:
+            if re.search(r"(?<![\w])" + re.escape(word) + r"(?![\w])", values, re.UNICODE):
+                return f"Indian {word} channel is prohibited"
     return None
 
-def iptv_discovery_genre(a: dict[str, str], name: str) -> tuple[str | None, str]:
-    """Positive genre gate for Indian/Pakistani Movies, Music or Entertainment candidates."""
-    fields = ("tvg-content", "tvg-genre", "tvg-category", "tvg-categories", "genre", "genres", "category", "categories", "group-title", "tvg-description", "description", "tvg-name", "tvg-network")
+def iptv_discovery_genre(a: dict[str, str], name: str, country: str | None = None) -> tuple[str | None, str]:
+    """Positive genre gate implementing the current IPTV owner policy."""
+    fields = (
+        "tvg-content", "tvg-genre", "tvg-category", "tvg-categories", "genre",
+        "genres", "category", "categories", "group-title", "tvg-description",
+        "description", "tvg-name", "tvg-network",
+    )
     values = " ".join([name] + [str(a.get(k, "")) for k in fields])
     expanded = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", values)
-    for category, pattern in IPTV_FORBIDDEN_CATEGORY_PATTERNS.items():
-        if pattern.search(expanded): return None, f"{category} content is not eligible for Indian/Pakistani discovery"
-    if re.search(r"\b(?:sports?|cricket|football|soccer|tennis|kids?|children|cartoon|religious|devotional|education|knowledge|business|finance|farming|agriculture|documentary|wildlife|lifestyle|fashion|adult|xxx|porn|erotic)\b", expanded, re.I):
+    if is_exceptional_international_news(a):
+        return "International", ""
+    if IPTV_FORBIDDEN_CATEGORY_PATTERNS["news"].search(expanded):
+        return None, "news is not eligible outside the four owner-approved International exceptions"
+    if is_religious_context(a, name):
+        if is_islamic_religious_channel(a, name):
+            return "Religious", ""
+        return None, "religious channel is not confirmed Islamic"
+    if is_fashion_channel(a, name):
+        return "International", ""
+    if re.search(r"\b(?:sports?|cricket|football|soccer|tennis|kabaddi|wrestling|motorsport|eurosport|formula\s*1|basketball|volleyball|hockey|badminton|rugby|golf|boxing|mma|pickleball|racing|beinsports?)\b", expanded, re.I):
+        return "Sports", ""
+    if re.search(r"\b(?:kids?|children|childrens|cartoon|animation|animated|junior|nick\s*jr|nickelodeon|disney\s*(?:junior|channel)|baby\s*tv|pogo|hungama|sonic|discovery\s*kids|green\s*gold|sony\s*yay|doraemon)\b", expanded, re.I):
+        return "Kids", ""
+    documentary = bool(IPTV_DOCUMENTARY_MARKERS.search(expanded))
+    if documentary:
+        return "Documentaries", ""
+    if re.search(r"\b(?:knowledge)\b", expanded, re.I):
+        return None, "knowledge channel is not positively verified as documentary"
+    if re.search(r"\b(?:farming|agriculture|agri|krishi|horticulture|education|educational|business|finance|financial|lifestyle|adult|xxx|porn|erotic)\b", expanded, re.I):
         return None, "non-permitted genre is not eligible for Indian/Pakistani discovery"
-    genre_text = " ".join((str(a.get("group-title", "")), str(a.get("tvg-content", "")), values, name)).casefold()
+    if (country or channel_country(a) or "").upper() == "IN":
+        languages = {
+            part.strip().casefold()
+            for part in re.split(r"[;,/|\s]+", str(a.get("tvg-language", "")))
+            if part.strip()
+        }
+        if languages & {"ben", "beng", "bn"} or re.search(r"\b(?:bangla|bengali)\b", expanded, re.I):
+            return "Indian Bangla", ""
     matches = []
-    if re.search(r"\b(?:movie|movies|film|films|cinema)\b", genre_text): matches.append("Movies")
-    if re.search(r"\b(?:music|musical|songs?|concerts?|music video)\b", genre_text): matches.append("Music")
-    if re.search(r"\b(?:entertainment|general entertainment|drama|serials?|soap opera|variety)\b", genre_text): matches.append("Entertainment")
-    if len(matches) == 1: return matches[0], ""
-    if len(matches) > 1: return None, "channel has mixed or ambiguous genre signals"
-    return None, "genre is not positively verified as Music, Movies or Entertainment"
-def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=None):
-    """Keep only BD/IN/PK identities; explicit foreign IDs/countries are rejected.
+    if re.search(r"\b(?:movie|movies|film|films|cinema)\b", expanded, re.I):
+        matches.append("Movies")
+    if re.search(r"\b(?:music|musical|songs?|concerts?|music video)\b", expanded, re.I):
+        matches.append("Music")
+    if re.search(r"\b(?:entertainment|general entertainment|drama|serials?|soap opera|variety)\b", expanded, re.I):
+        matches.append("Entertainment")
+    if len(matches) == 1:
+        return matches[0], ""
+    if len(matches) > 1:
+        return None, "channel has mixed or ambiguous genre signals"
+    if is_diaspora_channel(a, name):
+        return "Entertainment", ""
+    return None, "genre is not positively verified as an eligible category"
 
-    Missing country metadata can fall back to the matching BD/IN/PK source feed. A .in ID
-    takes precedence over that feed, so Indian exclusions still apply when an
-    Indian channel appears in the BD source.
-    """
+def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=None):
+    """Evaluate BD/IN/PK-feed candidates under current owner rules, including diaspora."""
     if country not in COUNTRY_CODE:
         return None, "unknown source feed"
     forbidden = prohibited_channel(a, name, country, discovery=True, iptv_discovery=True)
     if forbidden:
         return None, forbidden
+
     resolved_country = channel_country(a, country)
-    if resolved_country not in {"BD", "IN", "PK"}:
+    diaspora = is_diaspora_channel(a, name)
+    fashion = is_fashion_channel(a, name)
+    international_news = is_exceptional_international_news(a)
+    if resolved_country not in {"BD", "IN", "PK"} and not international_news:
         return None, "country is unknown, conflicting, or outside Bangladesh/India/Pakistan"
-    declared_country = str(a.get("tvg-country", "")).strip().upper()
-    if declared_country in ISO_CODES and declared_country != resolved_country:
-        return None, f"country metadata conflict: declared {declared_country}, resolved {resolved_country}"
+
     explicit_id_countries = {
         code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
         if (code := id_country(value))
     }
-    if explicit_id_countries - {resolved_country}:
+    declared_country = str(a.get("tvg-country", "")).strip().upper()
+    id_confirms_resolved_country = resolved_country in explicit_id_countries
+    if re.fullmatch(r"[A-Z]{2}", declared_country) and declared_country != resolved_country:
+        if not (diaspora or fashion or international_news or id_confirms_resolved_country):
+            return None, f"country metadata conflict: declared {declared_country}, resolved {resolved_country}"
+    if explicit_id_countries - {resolved_country} and not (diaspora or fashion or international_news):
         return None, "channel ID country conflicts with the resolved country"
-    if resolved_country in {"IN", "PK"}:
-        genre, genre_reason = iptv_discovery_genre(a, name)
+
+    if resolved_country in {"IN", "PK"} or international_news:
+        genre, genre_reason = iptv_discovery_genre(a, name, resolved_country)
         if not genre:
             return None, genre_reason
+
     p = urlparse(url)
     if p.scheme not in {"http", "https"} or not p.netloc or p.fragment:
         return None, "invalid stream URL"
@@ -535,7 +670,6 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
     if not (p.path.casefold().endswith((".m3u8", ".m3u", ".ts")) and "vod" not in p.path.casefold() and "catchup" not in p.path.casefold()):
         return None, "unsupported stream path"
     return dict(a), ""
-
 
 def acceptable(country: str, a: dict[str, str], name: str, url: str, reference=None) -> bool:
     return evaluate(country, a, name, url, reference)[0] is not None

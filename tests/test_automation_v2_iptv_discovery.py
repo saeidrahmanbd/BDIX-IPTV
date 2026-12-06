@@ -21,14 +21,14 @@ class IptvDiscoveryAdapterTests(unittest.TestCase):
         self.assertTrue(any("country conflicts" in warning for warning in result.warnings))
         self.assertTrue(any("no authentic local logo" in warning for warning in result.warnings))
 
-    def test_indian_movie_music_and_entertainment_are_allowed_but_sports_and_news_are_rejected(self):
+    def test_indian_movies_music_entertainment_and_sports_are_allowed_but_news_is_rejected(self):
         with tempfile.TemporaryDirectory() as temp:
             result=build_discovery_batch(BASE,{"India":IN_FEED},temp)
         names = [candidate.extinf.split(",",1)[-1] for candidate in result.candidates]
-        self.assertEqual(set(names), {"India Music", "India Movie", "India Entertainment"})
+        self.assertEqual(set(names), {"India Music", "India Movie", "India Entertainment", "Cricket Sports"})
         reasons = dict(result.rejected_reasons)
-        self.assertGreater(sum(count for reason,count in reasons.items() if "sports" in reason or "genre" in reason), 0)
         self.assertGreater(sum(count for reason,count in reasons.items() if "news" in reason), 0)
+        self.assertFalse(any("sports" in reason for reason in reasons))
 
     def test_pakistan_feed_accepts_only_movie_music_and_entertainment(self):
         feed='#EXTM3U\n#EXTINF:-1 tvg-id="music.pk" tvg-name="Pakistan Music" group-title="Music",Pakistan Music\nhttps://music.pk.example/live.m3u8\n#EXTINF:-1 tvg-id="movie.pk" tvg-name="Pakistan Movie" group-title="Movies",Pakistan Movie\nhttps://movie.pk.example/live.m3u8\n#EXTINF:-1 tvg-id="entertainment.pk" tvg-name="Pakistan Entertainment" group-title="Entertainment",Pakistan Entertainment\nhttps://ent.pk.example/live.m3u8\n#EXTINF:-1 tvg-id="news.pk" tvg-name="Pakistan News" group-title="News",Pakistan News\nhttps://news.pk.example/live.m3u8\n'
