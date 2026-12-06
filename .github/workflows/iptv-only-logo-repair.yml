@@ -70,15 +70,204 @@ jobs:
           )
           PY
 
+      - name: Apply exact catalogue metadata and normalize IPTV logo references to PNG
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib
+          import io
+          import re
+          from pathlib import Path
+          from urllib.parse import quote, unquote
+          from PIL import Image, ImageOps
+
+          playlist_path = Path("IPTV-Playlist.m3u")
+          international_path = Path("International-Playlist.m3u")
+          international_before = hashlib.sha256(international_path.read_bytes()).hexdigest()
+          original = playlist_path.read_text(encoding="utf-8")
+          lines = original.splitlines(keepends=True)
+
+          def attrs(line):
+              return dict(re.findall(r'([\w-]+)="([^"]*)"', line.split(",", 1)[0]))
+
+          # Exact IPTV-org catalogue/feed matches; do not infer ambiguous IDs.
+          fuego_count = 0
+          for index, line in enumerate(lines):
+              if not line.startswith("#EXTINF:") or 'tvg-name="Fuego TV"' not in line:
+                  continue
+              prefix, title = line.split(",", 1)
+              data = attrs(line)
+              data.update({
+                  "tvg-id": "FuegoTV.do",
+                  "channel-id": "FuegoTV.do",
+                  "tvg-country": "DO",
+                  "tvg-language": "spa",
+                  "tvg-content": "Music",
+              })
+              order = [
+                  "tvg-id", "tvg-name", "tvg-logo", "tvg-chno", "channel-id",
+                  "tvg-country", "tvg-language", "tvg-content", "group-title",
+              ]
+              extra = [key for key in data if key not in order]
+              duration = prefix.split(" ", 1)[0]
+              lines[index] = duration + "".join(
+                  f' {key}="{data[key]}"' for key in order + extra if key in data
+              ) + "," + title
+              fuego_count += 1
+          if fuego_count != 1:
+              raise RuntimeError(f"Expected exactly one Fuego TV primary row; found {fuego_count}")
+
+          def set_content(channel_id, content, expected):
+              changed = 0
+              for index, line in enumerate(lines):
+                  if not line.startswith("#EXTINF:") or f'tvg-id="{channel_id}"' not in line:
+                      continue
+                  if 'tvg-content="' not in line:
+                      if ' group-title="' not in line:
+                          raise RuntimeError(f"Missing group-title on {channel_id}")
+                      lines[index] = line.replace(
+                          ' group-title="',
+                          f' tvg-content="{content}" group-title="',
+                          1,
+                      )
+                      changed += 1
+              if changed != expected:
+                  raise RuntimeError(
+                      f"Expected {expected} missing-category rows for {channel_id}; found {changed}"
+                  )
+
+          set_content("ETVComedy.in", "Comedy", 2)
+          set_content("ComedyCentral.us", "Comedy", 1)
+          set_content("CinevaultWesterns.us", "Movies", 1)
+
+          updated = "".join(lines)
+          raw_base = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
+          logo_pattern = re.compile(r'tvg-logo="([^"]*)"')
+          converted = []
+
+          def convert_logo(match):
+              url = match.group(1).strip()
+              if not url or url.lower().split("?", 1)[0].endswith(".png"):
+                  return match.group(0)
+              if not url.startswith(raw_base):
+                  raise RuntimeError(f"Non-repository logo URL in IPTV playlist: {url}")
+              relative = unquote(url[len(raw_base):].split("?", 1)[0].split("#", 1)[0])
+              source = Path("logos") / relative
+              if not source.is_file():
+                  raise FileNotFoundError(f"Referenced source logo is missing: {source}")
+              with Image.open(source) as opened:
+                  opened.seek(0)
+                  image = ImageOps.exif_transpose(opened)
+                  image.load()
+                  image.thumbnail((1024, 1024), Image.Resampling.LANCZOS)
+                  if image.mode in ("RGBA", "LA") or "transparency" in image.info:
+                      image = image.convert("RGBA")
+                  else:
+                      image = image.convert("RGB")
+                  output = io.BytesIO()
+                  image.save(output, format="PNG", optimize=True)
+                  png_bytes = output.getvalue()
+              with Image.open(io.BytesIO(png_bytes)) as check:
+                  if check.format != "PNG":
+                      raise RuntimeError(f"PNG conversion failed for {source}")
+                  check.verify()
+              digest = hashlib.sha256(png_bytes).hexdigest()[:10]
+              target = source.with_suffix(".png")
+              if target.exists() and target.read_bytes() != png_bytes:
+                  target = source.with_name(f"{source.stem}-converted-{digest}.png")
+              if not target.exists():
+                  target.write_bytes(png_bytes)
+              with Image.open(target) as check:
+                  check.load()
+                  if check.format != "PNG":
+                      raise RuntimeError(f"Invalid PNG target: {target}")
+              new_relative = target.relative_to(Path("logos")).as_posix()
+              new_url = raw_base + quote(new_relative, safe="/-._~")
+              converted.append((source.name, target.name))
+              return f'tvg-logo="{new_url}"'
+
+          updated = logo_pattern.sub(convert_logo, updated)
+          if not converted:
+              raise RuntimeError("Expected the four known non-PNG IPTV logo references to be normalized")
+          if len(converted) != 4:
+              raise RuntimeError(f"Expected 4 IPTV PNG conversions; converted {len(converted)}")
+          for logo in logo_pattern.findall(updated):
+              if not logo:
+                  continue
+              if not logo.lower().split("?", 1)[0].endswith(".png"):
+                  raise RuntimeError(f"Non-PNG IPTV logo reference remains: {logo}")
+              if not logo.startswith(raw_base):
+                  raise RuntimeError(f"Non-local IPTV logo reference remains: {logo}")
+              relative = unquote(logo[len(raw_base):].split("?", 1)[0].split("#", 1)[0])
+              path = Path("logos") / relative
+              if not path.is_file():
+                  raise FileNotFoundError(f"PNG logo target missing: {path}")
+              with Image.open(path) as check:
+                  check.load()
+                  if check.format != "PNG":
+                      raise RuntimeError(f"Logo is not a valid PNG: {path}")
+
+          playlist_path.write_text(updated, encoding="utf-8")
+          if hashlib.sha256(international_path.read_bytes()).hexdigest() != international_before:
+              raise RuntimeError("International-Playlist.m3u changed; refusing the scoped repair")
+
+          report_path = Path("reports/manual-queue-reconciliation-2026-12-06.md")
+          report = report_path.read_text(encoding="utf-8")
+          tick = chr(96)
+          replacements = [
+              (f"| {tick}tvg-id{tick} | 27 | 38 |", f"| {tick}tvg-id{tick} | 26 | 37 |"),
+              (f"| {tick}tvg-logo{tick} | 40 | 42 |", f"| {tick}tvg-logo{tick} | 16 | 16 |"),
+              (f"| {tick}tvg-country{tick} | 47 | 61 |", f"| {tick}tvg-country{tick} | 46 | 60 |"),
+              (f"| {tick}tvg-language{tick} | 0 | 18 |", f"| {tick}tvg-language{tick} | 0 | 17 |"),
+              (f"| {tick}tvg-content{tick} | 136 | 379 |", f"| {tick}tvg-content{tick} | 132 | 374 |"),
+              ("**40 active primary entries** still lack a suitable local logo asset.",
+               "**16 active primary entries** still lack a suitable local logo asset."),
+              ("The 2 remaining missing logo references outside the primary list are in manual-review queues.",
+               "No Review or New Channels entries remain without a logo reference; all 16 remaining gaps are active primary entries."),
+              ("| Referenced local logo files | 1,782; all 1,782 targets exist in the branch tree |",
+               "| Referenced local logo files | 1,808 references across 1,119 unique assets; all targets exist in the branch tree |"),
+          ]
+          for old, new in replacements:
+              if old not in report:
+                  raise RuntimeError(f"Expected report text not found: {old}")
+              report = report.replace(old, new, 1)
+
+          metadata_old = "- " + tick + "tvg-name" + tick + " and " + tick + "group-title" + tick + " are present on all entries.\n"
+          metadata_new = metadata_old + (
+              "- A final exact catalogue/feed check resolved Fuego TV as FuegoTV.do "
+              "(Dominican Republic; Spanish; Music). It also classified ETV Comedy and "
+              "Comedy Central as Comedy, and Cinevault Westerns as Movies based on its "
+              "official channel description.\n"
+          )
+          if metadata_old not in report:
+              raise RuntimeError("Metadata report insertion point missing")
+          report = report.replace(metadata_old, metadata_new, 1)
+
+          logo_old = "- All referenced logo URLs point to repository-local files under " + tick + "logos/" + tick + "; no external logo host was introduced.\n"
+          logo_new = logo_old + (
+              "- The scoped logo repair changed 26 references. A follow-up IPTV-only "
+              "normalization converted 4 referenced assets (51 Radio TV, MeTV Toons, "
+              "Nicktoons and Setanta Sport) to PNG; original non-PNG source files were retained.\n"
+          )
+          if logo_old not in report:
+              raise RuntimeError("Logo report insertion point missing")
+          report = report.replace(logo_old, logo_new, 1)
+          report_path.write_text(report, encoding="utf-8")
+          print("Exact metadata corrections: Fuego TV, ETV Comedy (2 rows), Comedy Central, Cinevault Westerns.")
+          print("IPTV-only PNG conversions:", converted)
+          print("International-Playlist.m3u unchanged.")
+          PY
+
       - name: Enforce IPTV-only change scope
         shell: bash
         run: |
           set -euo pipefail
           git diff --exit-code -- International-Playlist.m3u
-          git add IPTV-Playlist.m3u logos/ reports/logo-source-registry.json reports/playlist-logo-repair-results.md
+          git add IPTV-Playlist.m3u logos/ reports/logo-source-registry.json reports/playlist-logo-repair-results.md reports/manual-queue-reconciliation-2026-12-06.md
           git diff --cached --name-only | while IFS= read -r path; do
             case "$path" in
-              IPTV-Playlist.m3u|logos/*|reports/logo-source-registry.json|reports/playlist-logo-repair-results.md) ;;
+              IPTV-Playlist.m3u|logos/*|reports/logo-source-registry.json|reports/playlist-logo-repair-results.md|reports/manual-queue-reconciliation-2026-12-06.md) ;;
               *) echo "::error::Unexpected staged path: $path"; exit 1 ;;
             esac
           done
