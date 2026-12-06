@@ -13,9 +13,6 @@
 ![Sports Channels](https://img.shields.io/badge/Collection-Sports%20Channels-DA6B22?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/Maintenance-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![MIT License — Original Code & Documentation](https://img.shields.io/badge/License-MIT%20for%20Original%20Code%20%26%20Docs-yellow?style=flat-square)
-<a href="https://github.com/saeidrahmanbd/BDIX-IPTV/stargazers"><img src="https://img.shields.io/github/stars/saeidrahmanbd/BDIX-IPTV?style=for-the-badge&label=GitHub%20Stars&logo=github&color=F5C542" alt="GitHub Stars"></a>
-<a href="https://github.com/saeidrahmanbd/BDIX-IPTV/commits/main"><img src="https://img.shields.io/github/last-commit/saeidrahmanbd/BDIX-IPTV/main?style=flat-square" alt="Last commit"></a>
-
 <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u"><img src="https://img.shields.io/badge/▶_MAIN_IPTV_PLAYLIST-0969DA?style=for-the-badge" alt="Download Main IPTV Playlist"></a>
 <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u"><img src="https://img.shields.io/badge/▶_INTERNATIONAL_PLAYLIST-8957E5?style=for-the-badge" alt="Download International Playlist"></a>
 <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml"><img src="https://img.shields.io/badge/🗓_XMLTV_EPG-238636?style=for-the-badge" alt="Open XMLTV EPG"></a>
@@ -25,10 +22,12 @@
 [🇧🇩 বাংলা গাইড](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html) ·
 [FAQ](#frequently-asked-questions)
 
+<p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/stargazers"><img src="https://img.shields.io/github/stars/saeidrahmanbd/BDIX-IPTV?style=for-the-badge&label=GitHub%20Stars&logo=github&color=F5C542" alt="GitHub Stars"></a></p>
+<p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/commits/main"><img src="https://img.shields.io/github/last-commit/saeidrahmanbd/BDIX-IPTV/main?style=flat-square" alt="Last commit"></a></p>
 <div align="left">
 
 ### Bangla TV · India · Pakistan · Sports · International Channels · XMLTV EPG
-BDIX-IPTV is a free Bangladeshi IPTV M3U/M3U8 playlist project bringing together Bangladeshi, Indian, Pakistani, sports and international channel collections. The project maintains locally hosted channel logos, structured channel metadata, backup stream references and a shared XMLTV Electronic Programme Guide (EPG), giving compatible IPTV players an organized viewing resource.
+BDIX-IPTV is a free Bangladeshi IPTV M3U/M3U8 playlist project bringing together Bangladeshi, Indian, Pakistani, sports and international channel collections. The project maintains locally hosted channel logos, structured channel metadata, backup stream references and a shared XMLTV Electronic Programme Guide (EPG), giving compatible IPTV players an organized viewing resource. The repository publishes playlist references and related metadata; it does not host or operate television channels or video streams.
 
 
 <div align="left">
@@ -47,7 +46,7 @@ The core collection brings together channels from Bangladesh, India and Pakistan
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u
 ```
 
-Explore an extensive worldwide IPTV collection featuring channels from Bangladesh, India, Pakistan and countries around the globe. Country-based organization, broad channel variety and a dedicated Adult category make it a versatile companion to the Master Playlist.
+The International Playlist includes every channel in the Master Playlist, plus additional eligible channels from Bangladesh, India, Pakistan and countries around the globe. Country-based organization, broad channel variety and a dedicated Adult category make it an expanded companion collection.
 
 Both playlists use locally maintained channel artwork and metadata and share the project's XMLTV programme guide.
 
@@ -59,7 +58,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <!-- CHANNEL_SHOWCASE:START -->
 ## 🖼️ Explore the Channel Collection
 
-A visual selection of five featured channels from each playlist group.
+A curated visual selection from the Master Playlist's principal groups. Featured artwork is checked against locally hosted logo files, and the remaining-channel counts are regenerated automatically from the current playlist.
 
 ### 🇧🇩 Bangladesh
 
@@ -199,13 +198,13 @@ A visual selection of five featured channels from each playlist group.
 
 ## Choose Your Playlist
 
-Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports and selected international collection, with religious, kids and documentary channels as complementary categories. Choose the **International Playlist** for an extensive worldwide selection, country-based channel categories, broad entertainment variety and an Adult category exclusive to this playlist.
+Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports and selected international collection, with religious, kids and documentary channels as complementary categories. The **International Playlist** contains the complete Master Playlist channel set plus additional eligible channels from countries worldwide, with an Adult category exclusive to that playlist.
 
 | | [Master Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 |---|---|---|
-| **Primary focus** | Bangladesh, India, Pakistan, sports and selected international channels | Expanded worldwide selection with additional channels from multiple countries |
-| **Content scope** | Core country and sports channels, with religious, kids and documentary categories | Extensive worldwide channel selection, country-based categories and an exclusive Adult category |
-| **Best for** | Everyday viewing across core South Asian and selected international categories | Exploring a wider worldwide lineup with country-based groups and a dedicated Adult category |
+| **Primary focus** | Bangladesh, India, Pakistan, sports and selected international channels | Complete Master Playlist plus additional eligible channels from multiple countries |
+| **Content scope** | Core country and sports channels, with religious, kids and documentary categories | All Master Playlist channels, expanded country coverage and an exclusive Adult category |
+| **Best for** | Everyday viewing across core South Asian and selected international categories | Keeping the full Master Playlist lineup while exploring additional worldwide channels |
 | **Sports group** | Yes — dedicated group | Yes — dedicated group |
 | **Dedicated Adult category** | The Master Playlist focuses on its core country, sports and complementary categories | Available as an additional category in the International Playlist |
 | **File** | `IPTV-Playlist.m3u` | `International-Playlist.m3u` |
@@ -218,14 +217,16 @@ Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports 
 
 The M3U/M3U8 playlists work with many IPTV applications and media players, including:
 
-- [TiviMate](https://tivimate.com/) · Android TV
-- XCIPTV · Android
-- [OTT Navigator](https://faq.ott-nav.com/) · Android
-- [IPTV Smarters](https://www.iptvsmarters.com/) · Multiple platforms
-- [VLC](https://www.videolan.org/vlc/) · Desktop and mobile
-- [Kodi](https://kodi.tv/) · Multiple platforms
+| Player | Platform | Setup |
+|---|---|---|
+| [TiviMate](https://tivimate.com/) | Android TV | Add the Master or International playlist as an M3U playlist; add the XMLTV URL separately in EPG settings. |
+| XCIPTV | Android | Add the playlist URL in the app's playlist setup and configure the shared XMLTV source if your version supports external EPG. |
+| [OTT Navigator](https://faq.ott-nav.com/) | Android | Add an M3U playlist by URL, then configure the XMLTV source in EPG settings. |
+| [IPTV Smarters](https://www.iptvsmarters.com/) | Multiple platforms | Use the M3U playlist option and enter the playlist URL; EPG configuration depends on the app version. |
+| [VLC](https://www.videolan.org/vlc/) | Desktop and mobile | Open the network playlist URL. XMLTV guide support is limited and may require a separate player. |
+| [Kodi](https://kodi.tv/) | Multiple platforms | Use a compatible IPTV/PVR add-on and provide the M3U and XMLTV URLs in its settings. |
 
-Add a playlist using its URL; menu names and features vary by application and device. BDIX-IPTV playlists are designed for use with compatible players listed above.
+**Setup tip:** Add the playlist URL as the channel source and the shared XMLTV URL as a separate guide source when the player supports it. Menu names and features vary by application, version and device. See [Quick Start](#-quick-start) and [Shared XMLTV EPG](#shared-xmltv-epg) for the URLs and guide setup.
 
 ---
 
@@ -296,7 +297,7 @@ The playlists and project information are publicly accessible. BDIX-IPTV brings 
 <details>
 <summary><strong>2. Which playlist should I use?</strong></summary>
 
-Choose `IPTV-Playlist.m3u` as the **Master Playlist** for a versatile core collection of Bangladesh, India, Pakistan, sports and selected international channels, complemented by religious, kids and documentary categories. Choose `International-Playlist.m3u` to explore an extensive worldwide selection, country-based organization and a dedicated Adult category. Both playlists are maintained as separate collections and share the project's XMLTV programme guide.
+Choose `IPTV-Playlist.m3u` as the **Master Playlist** for a versatile core collection of Bangladesh, India, Pakistan, sports and selected international channels, complemented by religious, kids and documentary categories. `International-Playlist.m3u` contains every channel in the Master Playlist plus additional eligible worldwide channels and a dedicated Adult category. Both playlists share the project's XMLTV programme guide.
 </details>
 
 <details>
