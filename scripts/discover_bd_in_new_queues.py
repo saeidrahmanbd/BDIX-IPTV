@@ -581,7 +581,7 @@ def iptv_discovery_genre(a: dict[str, str], name: str, country: str | None = Non
         return None, "religious channel is not confirmed Islamic"
     if is_fashion_channel(a, name):
         return "International", ""
-    if re.search(r"\b(?:sports?|cricket|football|soccer|tennis|kabaddi|wrestling|motorsport|formula\s*1|basketball|volleyball|hockey|badminton|rugby|golf|boxing|mma|pickleball|racing|beinsports?)\b", expanded, re.I):
+    if re.search(r"\b(?:sports?|cricket|football|soccer|tennis|kabaddi|wrestling|motorsport|eurosport|formula\s*1|basketball|volleyball|hockey|badminton|rugby|golf|boxing|mma|pickleball|racing|beinsports?)\b", expanded, re.I):
         return "Sports", ""
     if re.search(r"\b(?:kids?|children|childrens|cartoon|animation|animated|junior|nick\s*jr|nickelodeon|disney\s*(?:junior|channel)|baby\s*tv|pogo|hungama|sonic|discovery\s*kids|green\s*gold|sony\s*yay|doraemon)\b", expanded, re.I):
         return "Kids", ""
