@@ -639,7 +639,7 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
         return None, "country is unknown, conflicting, or outside Bangladesh/India/Pakistan"
 
     declared_country = str(a.get("tvg-country", "")).strip().upper()
-    if declared_country in ISO_CODES and declared_country != resolved_country:
+    if re.fullmatch(r"[A-Z]{2}", declared_country) and declared_country != resolved_country:
         if not (diaspora or fashion or international_news):
             return None, f"country metadata conflict: declared {declared_country}, resolved {resolved_country}"
     explicit_id_countries = {
