@@ -1992,7 +1992,7 @@ http://168.228.44.241:9997/play/a07u/index.m3u8
 https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Barbie and Friends" tvg-chno="992" tvg-language="und" tvg-content="Kids" group-title="Kids",Barbie and Friends
 https://d1xqdnwy1bo05f.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/barb.m3u8
-#EXTINF:-1 tvg-name="BBC CBeebies (Poland)" tvg-chno="993" tvg-language="und" tvg-content="Kids" group-title="Kids",BBC CBeebies (Poland)
+#EXTINF:-1 tvg-id="CBeebies.pl" tvg-name="BBC CBeebies (Poland)" tvg-chno="993" channel-id="CBeebies.pl" tvg-country="PL" tvg-language="pol" tvg-content="Kids" group-title="Kids",BBC CBeebies (Poland)
 http://92.114.85.87:8017/play/a004/index.m3u8
 #EXTINF:-1 tvg-name="Boomerang" tvg-chno="994" tvg-id="Boomerang.us@SD" tvg-language="und" tvg-content="Kids" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/boomerang-a974605153.png" tvg-country="US" group-title="Kids",Boomerang
 http://41.205.93.154/BOOMERANG/index.m3u8
@@ -2002,7 +2002,7 @@ http://45.228.234.30:16000/play/a00h/index.m3u8
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 #EXTINF:-1 tvg-name="Discovery Family" tvg-chno="997" tvg-language="und" tvg-content="Kids" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-family.png" tvg-id="DiscoveryFamily.us" tvg-country="US" group-title="Kids",Discovery Family
 https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
-#EXTINF:-1 tvg-name="Discovery Kids Brazil" tvg-chno="998" tvg-language="und" tvg-content="Kids" group-title="Kids",Discovery Kids Brazil
+#EXTINF:-1 tvg-name="Discovery Kids Brazil" tvg-chno="998" tvg-country="BR" tvg-language="por" tvg-content="Kids" group-title="Kids",Discovery Kids Brazil
 http://45.228.234.30:16000/play/a01s/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Kids Latin America" tvg-chno="999" tvg-language="und" tvg-content="Kids" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-kids-latin-america-387f33e092.png" tvg-id="DiscoveryKidsLatinAmerica.us" tvg-country="US" group-title="Kids",Discovery Kids Latin America
 http://38.224.231.176:8000/play/a01j/index.m3u8
@@ -2058,7 +2058,7 @@ https://moonbug-rokuus.amagi.tv/playlist.m3u8
 https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
 #EXTINF:-1 tvg-name="Nickelodeon Arabia" tvg-chno="1025" tvg-language="und" tvg-content="Kids" tvg-id="NickelodeonArabia.ae" tvg-country="AE" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nickelodeon-arabia-9bff2e9298cee7d7f2d6.png" group-title="Kids",Nickelodeon Arabia
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
-#EXTINF:-1 tvg-name="Nickelodeon Germany" tvg-chno="1026" tvg-language="und" tvg-content="Kids" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nickelodeon-germany-9bff2e9298cee7d7f2d6.png" group-title="Kids",Nickelodeon Germany
+#EXTINF:-1 tvg-id="Nickelodeon.de" tvg-name="Nickelodeon Germany" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nickelodeon-germany-9bff2e9298cee7d7f2d6.png" tvg-chno="1026" channel-id="Nickelodeon.de" tvg-country="DE" tvg-language="deu" tvg-content="Kids" group-title="Kids",Nickelodeon Germany
 http://90.183.52.46:4000/play/a046/index.m3u8
 #EXTINF:-1 tvg-name="Nickelodeon Latin America" tvg-chno="1027" tvg-language="und" tvg-content="Kids" tvg-id="NickelodeonLatinAmerica.us" tvg-country="US" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nickelodeon-latin-america-9bff2e9298cee7d7f2d6.png" group-title="Kids",Nickelodeon Latin America
 http://181.78.79.131:8000/play/a0qm
