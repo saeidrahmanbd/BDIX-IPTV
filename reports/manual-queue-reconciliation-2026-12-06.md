@@ -41,7 +41,7 @@ Metadata was reconciled using the IPTV-org channel and feed catalogue, the repos
 | Field | Primary entries missing | All entries missing | Treatment |
 |---|---:|---:|---|
 | `tvg-id` | 27 | 38 | No reliable exact identity/EPG mapping; left blank |
-| `tvg-logo` | 39 | 41 | No suitable local asset identified; left blank |
+| `tvg-logo` | 40 | 42 | No suitable local asset identified; left blank |
 | `tvg-country` | 47 | 61 | Country of broadcast/origin not established; left blank |
 | `tvg-language` | 0 | 18 | Remaining gaps are in manual Review/New Channels queues |
 | `tvg-content` | 137 | 380 | No reliable channel category; left blank |
@@ -50,9 +50,9 @@ The remaining gaps are deliberate evidence gates, not claims that every field is
 
 ## Local logo repair
 
-- Added **83 local logo references** using existing repository assets whose filenames/identity matched the channel, including exact regional assets where the feed identity was known.
+- Added **82 local logo references** using existing repository assets whose filenames/identity matched the channel, including exact regional assets where the feed identity was known.
 - All referenced logo URLs point to repository-local files under `logos/`; no external logo host was introduced.
-- **39 active primary entries** still lack a suitable local logo asset. The remaining logos were not replaced with generic, unrelated, or fabricated artwork.
+- **40 active primary entries** still lack a suitable local logo asset. The remaining logos were not replaced with generic, unrelated, or fabricated artwork.
 - The 2 remaining missing logo references outside the primary list are in manual-review queues.
 - Existing local logo assets were not bulk-deleted or renamed.
 
@@ -80,12 +80,12 @@ The remaining gaps are deliberate evidence gates, not claims that every field is
 | Contiguous group blocks | Pass |
 | Natural A–Z group sorting | Pass |
 | Duplicate stream URLs | 0 |
-| Referenced local logo files | 1,784; all 1,784 targets exist in the branch tree |
+| Referenced local logo files | 1,783; all 1,783 targets exist in the branch tree |
 | Stream endpoint tests | Not run; owner confirmed imported streams play |
 
 ## CI note
 
-The Test Suite previously reported **1,382 passed, 1 failed, 665 subtests passed**. The only failure was an integration assertion requiring every primary stream in `IPTV-Playlist.m3u` to also appear in `International-Playlist.m3u`. That is not a valid release invariant for this independently maintained playlist. The obsolete integration assertion was removed; the read-only parity audit utility and its unit tests remain. `International-Playlist.m3u` was verified byte-for-byte unchanged from `main`. The latest PR Test Suite run must pass before merge.
+The Test Suite previously reported **1,382 passed, 1 failed, 665 subtests passed**. The only failure was an integration assertion requiring every primary stream in `IPTV-Playlist.m3u` to also appear in `International-Playlist.m3u`. That is not a valid release invariant for this independently maintained playlist. The obsolete integration assertion was removed; the read-only parity audit utility and its unit tests remain. `International-Playlist.m3u` was verified byte-for-byte unchanged from `main`. The latest PR Test Suite run must pass before merge. The diagnostic legacy-regression workflow also reports a pre-existing permanently banned PowerTürk TV entry in the untouched International playlist; it is outside this IPTV-only change and was not modified.
 
 ## Research references
 
