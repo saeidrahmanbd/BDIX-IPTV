@@ -459,7 +459,7 @@ def is_diaspora_channel(a: dict[str, str], name: str) -> bool:
 def is_religious_context(a: dict[str, str], name: str) -> bool:
     genre_fields = ("group-title", "tvg-content", "tvg-genre", "tvg-category", "tvg-categories", "category", "categories")
     genre_text = " ".join(str(a.get(k, "")) for k in genre_fields)
-    identity_text = " ".join((name, a.get("tvg-name", ""), a.get("tvg-id", ""), a.get("channel-id", "")))
+    identity_text = " ".join((name, a.get("tvg-name", ""), a.get("tvg-id", ""), a.get("channel-id", ""), a.get("tvg-description", ""), a.get("description", "")))
     return bool(
         re.search(r"\b(?:religious|religion|devotional|spiritual|worship|faith|prayer|sermon)\b", genre_text, re.I)
         or IPTV_ISLAMIC_MARKERS.search(identity_text)
@@ -511,7 +511,7 @@ def prohibited_channel(
     resolved_country = channel_country(a, country)
     if iptv_discovery:
         if is_religious_context(a, name):
-            identity_text = " ".join((name, a.get("tvg-name", ""), a.get("tvg-id", ""), a.get("channel-id", "")))
+            identity_text = " ".join((name, a.get("tvg-name", ""), a.get("tvg-id", ""), a.get("channel-id", ""), a.get("tvg-description", ""), a.get("description", "")))
             if IPTV_NON_ISLAMIC_RELIGIOUS_MARKERS.search(identity_text):
                 return "non-Islamic religious channel is prohibited"
             if not is_islamic_religious_channel(a, name):
