@@ -63,19 +63,19 @@ IPTV_FORBIDDEN_CATEGORY_PATTERNS = {
     "business": re.compile(r"\b(?:business|finance|financial|stock market|share market|market news|economy|economic|corporate|investment|investing|trading|money|cnbc|zee business|ndtv profit|et now|moneycontrol|bloomberg)\b", re.I),
 }
 IPTV_KNOWN_ISLAMIC_RELIGIOUS_IDS = {
-    "alistiqamatv.om", "alqamartv.ae", "alwafatarim.ye", "almahditv.us",
+    "ahlulbayttv.uk", "alistiqamatv.om", "alqamartv.ae", "alwafatarim.ye", "almahditv.us",
     "alzahratvturkic.sa", "amozhgarytv.iq", "duachannel.sa", "eslahtv.af",
-    "fgnchannel.in", "haditv1.pk", "haditvdua.pk", "hydertv.ca",
-    "ibntv.tz", "ibntvafrica.tz", "iplustv.in", "izzahtv.id",
+    "channelwin.in", "deentv.uk", "emanchannel", "fgnchannel.in", "haditv1.pk", "haditvdua.pk", "hudatv.eg", "hydertv.ca",
+    "ibntv.tz", "ibntvafrica.tz", "iplustv.in", "izzahtv.id", "iqrabangla.uk", "iqraatv",
     "madanichannelbangla.bd", "madanitv.sa", "medinalive.bd", "safeertv.uk",
-    "takbeertv.uk", "tvone.uk", "velayattv.ir",
+    "muslimnetworktv.us", "noortv.uk", "takbeertv.uk", "tvone.uk", "velayattv.ir", "zainabiachannel.sa",
 }
 IPTV_ISLAMIC_MARKERS = re.compile(
     r"\b(?:islam|islamic|muslim|quran|quranic|koran|allah|muhammad|mohammed|"
     r"hadith|sunnah|salafi|sufi|ramadan|mecca|makkah|madinah|medina|masjid|"
     r"mosque|ummah|deen|fiqh|tafsir|azan|adhan|jumuah|hajj|umrah|kaaba|"
     r"sharia|peace\s*tv|madani|iqra|huda|noor|mta|qtv|karbala|najaf|ashura|"
-    r"zainab|hussain|imam|shia|sunni)\b", re.I
+    r"zainab|zainabia|hussain|imam|shia|sunni|ahlulbayt|deentv|eman|safeer|takbeer|velayat)\b", re.I
 )
 IPTV_NON_ISLAMIC_RELIGIOUS_MARKERS = re.compile(
     r"\b(?:christian|christ|church|gospel|bible|jesus|catholic|protestant|"
@@ -108,7 +108,7 @@ IPTV_KNOWN_INDIAN_CATEGORY_NAMES = {
 IPTV_KNOWN_INDIAN_CATEGORY_IDS = {
     "rplus.in": "news", "bhi.channel.in": "news", "tv100.in": "news", "tv100national.in": "news",
     "metrotv.in": "news",
-    "sonyyay.in": "kids", "vtu.in": "education", "dishatv.in": "religious", "shekinahtv.in": "religious", "darshanatv.in": "religious",
+"vtu.in": "education", "dishatv.in": "religious", "shekinahtv.in": "religious", "darshanatv.in": "religious",
     "ddkisan.in": "knowledge", "krishidarshan.in": "knowledge", "cvrhealth.in": "knowledge",
     "ayushnextcommunicationnetwork.in": "knowledge",
 }
