@@ -80,12 +80,6 @@ def international_group_layout_issues(entries):
     last_group = ""
     previous_by_group = {}
 
-    def natural_name(value):
-        return tuple(
-            int(part) if part.isdigit() else part.casefold()
-            for part in re.split(r"(\d+)", value or "")
-        )
-
     for entry in entries:
         group = (entry.get("group") or "").strip()
         if not group:
@@ -96,11 +90,14 @@ def international_group_layout_issues(entries):
             if last_group:
                 closed_groups.add(last_group)
             last_group = group
-        # Match stable_group_order exactly: natural channel-name ordering,
-        # then the case-insensitive literal URL as a deterministic tie-breaker.
+        # Match the discovery publisher exactly: natural channel-name order,
+        # then normalized stream identity (not the raw URL string).
         sort_key = (
-            natural_name(entry.get("name", "")),
-            str(entry.get("url", "")).casefold(),
+            tuple(
+                int(part) if part.isdigit() else part.casefold()
+                for part in re.split(r"(\d+)", entry.get("name", "") or "")
+            ),
+            stream_url_key(entry.get("url", "")),
         )
         previous = previous_by_group.get(group)
         if previous is not None and sort_key < previous:
