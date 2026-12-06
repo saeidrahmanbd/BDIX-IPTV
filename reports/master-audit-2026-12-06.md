@@ -10,8 +10,8 @@
 |---|---:|
 | Total playlist entries | 1,613 |
 | Primary entries | 982 |
-| Backup entries | 499 |
-| Review entries | 132 |
+| Backup entries | 492 |
+| Review entries | 139 |
 | Total protected queue entries | 631 |
 | Primary entries missing channel numbers | 0 |
 | Protected queue entries incorrectly numbered | 0 |
@@ -19,7 +19,7 @@
 | Exact duplicate stream URLs | 0 |
 | Primary entries missing a local-logo reference | 9 |
 | Primary entries with `tvg-language=und` | 47 |
-| Backup entries without an exact primary `tvg-id` match | 15 |
+| Backup entries without an exact primary `tvg-id` match | 8 |
 
 ## Group distribution
 
@@ -36,8 +36,8 @@
 | Documentaries | 60 |
 | Kids | 62 |
 | Religious | 54 |
-| Backup | 499 |
-| Review | 132 |
+| Backup | 492 |
+| Review | 139 |
 
 The existing group-block order matches the configured IPTV playlist order. The New Channels and New Backups queues are currently empty and therefore do not appear as populated blocks.
 
@@ -52,8 +52,9 @@ The existing group-block order matches the configured IPTV playlist order. The N
 - Moved the exact, owner-approved DD Yadagiri and G TV backup routes into Review.
 - Moved the five previous primary feeds for Channel S, Desh Bangla TV, Peace TV English, Peace TV Urdu and SA TV into Backup, retaining one primary feed per identity.
 - Assigned new primary numbers 996–1002 to the seven promoted streams. Existing numbers on retained primary rows were not changed.
+- Moved seven unpaired Backup rows into Review: two beIN SPORTS alternatives, Channel 24, Choppertown, Radio Norba TV, Sananda TV and TVM3. Their streams remain preserved for verification rather than being published as unmatched Backup identities.
 
-No stream URL was changed and no playlist row was deleted. All promoted, demoted and reviewed feeds remain present. Channel 24 remains in Backup because no exact Backup-to-primary allowlist entry applies to its current route; Matribhumi TV remains in Backup because its current HTTP URL does not exactly match the HTTPS owner-approved migration.
+No stream URL was changed and no playlist row was deleted. All promoted, demoted and reviewed feeds remain present. Matribhumi TV remains in Backup because its current HTTP URL does not exactly match the HTTPS owner-approved migration.
 
 ## Current owner eligibility criteria
 
@@ -88,12 +89,9 @@ Additional primary metadata checks:
 
 ## Backup identity review
 
-Fifteen Backup rows do not have an exact `tvg-id` match in the primary groups. This is a review flag, not proof that the entries are invalid:
+Eight Backup rows do not have an exact `tvg-id` match in the primary groups, but all eight have a same-name primary: Amar Bangla, Channel S, Discovery, G Series Drama, Matribhumi TV, Peace TV Urdu, Sony Entertainment and Star Plus. They remain in Backup as possible alternate feeds pending exact identity/region verification. There are now **zero Backup rows without any primary identity match** by normalized name or channel ID.
 
-- **8 entries** have a same-name primary under a different ID: Amar Bangla, Channel S, Discovery, G Series Drama, Matribhumi TV, Peace TV Urdu, Sony Entertainment and Star Plus.
-- **7 entries** have no same-name primary: beIN SPORTS (two rows), Channel 24, Choppertown, Radio Norba TV, Sananda TV and TVM3.
-
-These are identity-review candidates, not automatic promotion instructions. Country, language, channel identity and programme type need confirmation before any further move. All remain in Backup. Backup rows are not automatically deleted or promoted.
+The seven previously unpaired Backup identities (beIN SPORTS ×2, Channel 24, Choppertown, Radio Norba TV, Sananda TV and TVM3) were moved to Review, not deleted. Their eligibility and stream status can be checked before any promotion.
 
 ## Stream duplicate verification
 
@@ -124,7 +122,7 @@ Fifty-one URLs match a broad Xtream-like path shape, but that pattern alone does
 
 ## Xtream and protected queues
 
-The Xtream worker explicitly excludes `Review`, `New Channels` and `New Backups` (and the legacy `Not Playing` alias). The playlist leaves all protected queue entries unnumbered.
+The Xtream worker explicitly excludes `Review`, `New Channels` and `New Backups` (and the legacy `Not Playing` alias). The playlist leaves all 631 protected queue entries unnumbered.
 
 ## EPG status
 
@@ -135,7 +133,7 @@ The latest `Refresh IPTV EPG` workflow run (#2357) was still pending during this
 ## Outstanding work
 
 1. Complete source-verified localization for the nine missing logos.
-2. Review the 15 Backup entries without an exact primary ID match individually; do not auto-promote or delete them.
+2. Review the eight same-name/different-ID Backup variants individually; do not auto-delete or promote them.
 3. Regenerate the older `reports/iptv-playlist-audit.md` from the current playlist. Its recorded snapshot predates this audit and must not be treated as current.
 4. Re-run the source-aware EPG publication and logo-localization workflows after the playlist repair is merged, then verify their final published artifacts.
 5. Continue treating provider access failures, geo-blocking, authentication errors and transient HTTP failures as diagnostics—not permission to replace or remove valid URLs.
