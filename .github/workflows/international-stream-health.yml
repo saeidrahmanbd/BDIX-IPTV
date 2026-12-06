@@ -118,7 +118,7 @@ jobs:
     # The guard alone authorizes the writer for every production event.
     # A plain push must not bypass daily deduplication; explicit marker
     # pushes and watchdog dispatches already receive should_run=true.
-    if: needs.daily_guard.outputs.should_run == 'true'
+    if: needs.daily_guard.outputs.should_run == 'true' && github.event_name != 'push' && github.event_name != 'workflow_run'
     # Shared main-branch writer queue. Set on the writing job, not the workflow,
     # so runs whose jobs are skipped do not hold the queue.
     concurrency:

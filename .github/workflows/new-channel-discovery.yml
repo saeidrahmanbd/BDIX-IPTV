@@ -72,7 +72,7 @@ jobs:
 
   discover:
     needs: daily_guard
-    if: needs.daily_guard.outputs.should_run == 'true'
+    if: needs.daily_guard.outputs.should_run == 'true' && github.event_name != 'push'
     concurrency:
       group: iptv-playlist-main-writer-v5
       cancel-in-progress: false

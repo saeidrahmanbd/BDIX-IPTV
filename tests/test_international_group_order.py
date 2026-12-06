@@ -11,28 +11,32 @@ import international_group_order as policy
 class InternationalGroupOrderTests(unittest.TestCase):
     def test_permanent_order_is_independent_and_existing_groups_are_prefix(self):
         baseline = policy.load_order()
-        self.assertEqual(len(baseline), 60)
+        self.assertEqual(len(baseline), 63)
         merged = policy.merge_order(set(baseline) | {"New Country"})
         self.assertEqual(merged[:len(baseline)], baseline)
         self.assertEqual(merged[-1], "New Country")
 
-    def test_international_contract_rejects_master_manual_review_queues(self):
+    def test_international_contract_allows_its_own_queues_but_rejects_singular_new_backup(self):
         baseline = policy.load_order()
-        for queue in ("New Channels", "New Backups", "New Backup"):
+        for queue in ("New Channels", "New Backups"):
             with self.subTest(queue=queue):
-                with self.assertRaises(SystemExit):
-                    policy.merge_order(set(baseline) | {queue})
-                with self.assertRaises(SystemExit):
-                    policy.validate_order(baseline + [queue], [])
+                self.assertEqual(policy.merge_order(set(baseline) | {queue}), baseline)
+                self.assertTrue(policy.validate_order(baseline, [queue]))
+        with self.assertRaises(SystemExit):
+            policy.merge_order(set(baseline) | {"New Backup"})
+        with self.assertRaises(SystemExit):
+            policy.validate_order(baseline + ["New Backup"], [])
 
-    def test_published_international_playlist_has_no_manual_discovery_queues(self):
+    def test_published_international_registry_declares_its_own_queues_without_existing_queue_rows(self):
         playlist = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8")
         registry_line = next(
             line for line in playlist.splitlines()
             if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")
         )
         registry = json.loads(registry_line.split(":", 1)[1])
-        self.assertFalse({"New Channels", "New Backups", "New Backup"} & set(registry))
+        self.assertIn("New Channels", registry)
+        self.assertIn("New Backups", registry)
+        self.assertNotIn("New Backup", registry)
         self.assertNotRegex(playlist, r'group-title="New Backups?"')
 
     def test_rejects_reordered_or_renamed_permanent_groups(self):
