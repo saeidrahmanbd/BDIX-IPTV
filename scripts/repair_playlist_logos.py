@@ -544,6 +544,43 @@ EXTRA_DIRECT_HINTS = {
         "license": "Official Sharjah Broadcasting Authority Sharjah Quran Radio channel artwork; the current playlist stream URL is the same Sharjah Quran Radio service; source attribution only.",
         "license_url": "",
     },
+
+    "LooLoo Kids TV": {
+        "url": "https://loolookids.tv/assets/images/general/loolookids-tv-thumbnail.jpeg",
+        "format": "JPEG",
+        "page": "https://www.loolookids.tv/",
+        "license": "Official LooLoo Kids TV channel artwork published on the broadcaster's own website; source attribution only, no separate copyright licence asserted.",
+        "license_url": "",
+    },
+    "History Hunters": {
+        "url": "https://hearstnetworkscorp.s3.eu-west-2.amazonaws.com/s3fs-public/styles/brand_mobile/public/2025-03/HistoryHunters_1380%20x%201080.jpg?VersionId=hGbSkZesPg6XdH68MA.7JAprexechxyg&itok=byHTC_J3",
+        "format": "JPEG",
+        "page": "https://www.hearstnetworks.com/news/ae-networks-emea-boosts-its-fast-offering-uk",
+        "license": "Official History Hunters FAST channel artwork published by Hearst Networks EMEA; source attribution only, no separate copyright licence asserted.",
+        "license_url": "",
+    },
+    "History2": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/1200px-History2_logo_%282022%29.svg.png",
+        "format": "PNG",
+        "page": "https://commons.wikimedia.org/wiki/File:History2_logo_(2022).svg",
+        "license": "Wikimedia Commons public-domain text logo; A+E Networks attribution and trademark notice retained.",
+        "license_url": "https://commons.wikimedia.org/wiki/Template:PD-textlogo",
+    },
+    "Untold Stories of the E.R.": {
+        "url": "https://us1-prod-images.disco-api.com/2026/12/01/b7380bb9-3cb5-329b-aa1f-6a816988f954.png?w=272",
+        "format": "PNG",
+        "page": "https://www.tlc.com/shows/untold-stories-of-the-er",
+        "license": "Official Untold Stories of the E.R. logo delivered on TLC's official show page; source attribution only, no separate copyright licence asserted.",
+        "license_url": "",
+    },
+    "RADIO CLUB DJ TV": {
+        "url": "https://caspianlive.com/logos/RADIOCLUBDJTV_pl.webp",
+        "format": "WEBP",
+        "page": "https://caspianlive.com/watch/RADIOCLUBDJTV.pl",
+        "license": "Exact channel logo served by a third-party channel directory; source attribution retained, with no separate reuse licence asserted.",
+        "license_url": "",
+    },
+
 }
 
 IMAGE_EXTS = {".svg", ".png", ".jpg", ".jpeg", ".webp", ".avif"}
