@@ -1,17 +1,17 @@
 # Master Audit — IPTV-Playlist.m3u
 
 **Audit date:** 2026-12-06 (Bangladesh time)  
-**Scope:** Current main-branch playlist snapshot after the non-destructive repairs in PR #548 and PR #549 (merged). Current playlist blob SHA: `85ae4763e1a03c300606dc88f4744bc7e59ae976`.  
+**Scope:** Current main branch after PR #548, #549 and #550, plus the proposed non-destructive identity repairs in PR #551. Playlist blob SHA on this branch: `449cf2682dffe906b98705d5e945f19350ca1737`.  
 **Playlist:** [IPTV-Playlist.m3u](../IPTV-Playlist.m3u)
 
-## Snapshot after PR #549 repairs
+## Snapshot after proposed PR #551 repairs
 
 | Measure | Result |
 |---|---:|
 | Total playlist entries | 1,613 |
 | Primary entries | 981 |
-| Backup entries | 492 |
-| Review entries | 140 |
+| Backup entries | 481 |
+| Review entries | 151 |
 | Total protected queue entries | 632 |
 | Primary entries missing channel numbers | 0 |
 | Protected queue entries incorrectly numbered | 0 |
@@ -19,7 +19,7 @@
 | Exact duplicate stream URLs | 0 |
 | Primary entries missing a local-logo reference | 9 |
 | Primary entries with `tvg-language=und` | 47 |
-| Backup entries without an exact primary `tvg-id` match | 8 |
+| Backup entries without an exact primary `tvg-id` match | 0 |
 
 ## Group distribution
 
@@ -36,12 +36,12 @@
 | Documentaries | 60 |
 | Kids | 62 |
 | Religious | 53 |
-| Backup | 492 |
-| Review | 140 |
+| Backup | 481 |
+| Review | 151 |
 
 The existing group-block order matches the configured IPTV playlist order. The New Channels and New Backups queues are currently empty and therefore do not appear as populated blocks.
 
-## Repairs applied in PR #548 and PR #549
+## Repairs applied in PR #548/#549 and proposed in PR #551
 
 - Filled 12 blank primary `tvg-chno` values by assigning numbers after the existing maximum.
 - Preserved all 968 previously assigned primary numbers, row order, group membership and stream URLs.
@@ -55,13 +55,17 @@ The existing group-block order matches the configured IPTV playlist order. The N
 - Moved seven unpaired Backup rows into Review: two beIN SPORTS alternatives, Channel 24, Choppertown, Radio Norba TV, Sananda TV and TVM3. Their streams remain preserved for verification rather than being published as unmatched Backup identities.
 - Moved Salam Bangla from Religious to Review because its Islamic programming could not be confirmed from a reliable source; it can be promoted back if verified.
 
-No stream URL was changed and no playlist row was deleted. All promoted, demoted and reviewed feeds remain present. Matribhumi TV has an HTTP Backup entry whose host and path match the HTTPS primary and differ only by scheme. Treat it as a likely transport duplicate; keep it for review rather than counting it as a distinct verified alternative.
+No stream URL was changed and no playlist row was deleted. All promoted, demoted and reviewed feeds remain present. Moved the HTTP-only Matribhumi TV variant to Review because its host and path match the HTTPS primary and differ only by scheme. The distinct JagoBD Backup stream remains.
+
+- Moved eleven unverified or metadata-conflicting Backup rows to Review: Amar Bangla, Discovery, G Series Drama, Matribhumi TV, Sony Entertainment, ESPN 4/5/6 with US/English identity metadata, DD Assam with Hindi metadata against the Assamese primary, ESPN 3 with US country metadata against the International primary, and Rongeen TV with Hindi metadata against the Bengali primary. All original stream URLs and metadata were preserved.
+- Normalized the Backup `tvg-id` values for Channel S, Peace TV Urdu and Star Plus to match their exact primary identities.
+- The Backup group now has zero entries without an exact primary `tvg-id` match. No playlist row was deleted and no stream URL was changed.
 
 ## Current owner eligibility criteria
 
 This audit uses the latest owner criteria, not older repository policy text: Bangladesh channels are broadly eligible; Indian Bangla channels must be Bengali-language and not news; Indian Movies, Indian Music and Indian Entertainment accept Indian languages; Pakistani primary channels are music, movies and entertainment; prominent Sports, Documentaries and Kids channels are eligible; International is for notable news, movies and music, with all Fashion channels allowed; Religious is Islamic-only; diaspora channels are allowed regardless of country. Backup is for alternatives to existing identities, and Review holds uncertain/unclassified streams.
 
-PR #550 updates `docs/PLAYLIST-AUTOMATION-POLICY.md`, the discovery eligibility code and regression tests to match the current owner criteria. It removes stale Indian Kids/Sports exclusions, allows eligible Documentaries and diaspora channels, permits Fashion and approved International-news exceptions, and requires positive Islamic identity evidence for Religious. It also adds automatic first-stage manifest auditing on playlist changes and runs third-stage verification after a successful first-stage audit. These changes are awaiting CI and merge.
+PR #550 is merged. The policy document, discovery code and regression tests now align with the current owner criteria: eligible Indian Kids/Sports and Documentaries, South Asian diaspora, Fashion and approved International-news exceptions are allowed; Religious requires positive Islamic identity evidence; education, business, agriculture and knowledge-only categories remain excluded. The manifest audit now triggers on playlist changes, and third-stage verification follows a successful first-stage audit.
 
 ## Metadata and logo findings
 
@@ -90,13 +94,14 @@ Additional primary metadata checks:
 
 ## Backup identity review
 
-Eight Backup rows do not have an exact `tvg-id` match in the primary groups, but all eight have a same-name primary: Amar Bangla, Channel S, Discovery, G Series Drama, Matribhumi TV, Peace TV Urdu, Sony Entertainment and Star Plus. They remain in Backup as possible alternate feeds pending exact identity/region verification. There are now **zero Backup rows without any primary identity match** by normalized name or channel ID.
+The eight previously flagged same-name/different-ID Backup identities have been resolved conservatively. Channel S, Peace TV Urdu and Star Plus had only suffix-level ID differences; their Backup IDs were normalized to the exact primary IDs. Amar Bangla, Discovery, G Series Drama, Matribhumi TV and Sony Entertainment were moved to Review because their country, language, ID or endpoint evidence did not establish an exact alternate identity. Three additional ESPN 4/5/6 Backup rows using `ESPN.us` with US/English metadata were moved to Review because their corresponding primaries are INT/Spanish. Three more Backup rows with country/language conflicts were moved to Review: DD Assam (Hindi versus Assamese), ESPN 3 (US versus INT) and Rongeen TV (Hindi versus Bengali).
 
-The seven previously unpaired Backup identities (beIN SPORTS ×2, Channel 24, Choppertown, Radio Norba TV, Sananda TV and TVM3) were moved to Review, not deleted. Their eligibility and stream status can be checked before any promotion. Salam Bangla was also moved from Religious to Review pending confirmation that its programming is Islamic.
+The Backup group now contains 481 rows and every Backup `tvg-id` matches a primary identity exactly. The eleven moved rows remain preserved in Review; no stream URL was changed or deleted. The seven earlier unpaired Backup identities and Salam Bangla remain in Review pending their separate verification.
+
 
 ## Stream duplicate verification
 
-The existing third-stage report at [reports/iptv-duplicate-third-stage.json](iptv-duplicate-third-stage.json) checked 53 flagged stream entries. It was generated against playlist blob `0b109552b7d788fda646bb560d102d6cf5cee290`, while the current playlist is `85ae4763e1a03c300606dc88f4744bc7e59ae976`; it is therefore historical, not verified for the current snapshot. The first-stage manifest report is also stale (blob `b535e900...`). PR #550 adds sequential automatic reruns so the first-stage report refreshes before third-stage verification.
+The existing third-stage report at [reports/iptv-duplicate-third-stage.json](iptv-duplicate-third-stage.json) checked 53 flagged stream entries and recorded 37 pair comparisons: 33 strong duplicate-evidence pairs, 2 possible-overlap pairs and 2 with no sampled overlap. It was generated against an older playlist blob and is historical, not verified for this branch snapshot. The first-stage manifest audit run #6 (GitHub run `47646009291`) is currently in progress against the post-PR #550 main snapshot; third-stage verification is configured to run after it succeeds. The playlist changes in PR #551 will trigger another fresh audit after merge.
 
 - 37 pair comparisons were recorded.
 - 33 pairs had strong duplicate evidence from matching segment fingerprints or identical manifest bytes.
@@ -129,16 +134,15 @@ The Xtream worker explicitly excludes `Review`, `New Channels` and `New Backups`
 
 The latest available combined EPG coverage report was generated at **2026-12-06 06:11 UTC** and audits both maintained playlists, not this IPTV playlist alone. It reports 1,013 of 2,644 active IDs mapped (38.3%) and 871 with usable current/future schedules (32.9%). Those figures are a historical combined baseline, not a current IPTV-only coverage result.
 
-The main-playlist update run #2142 completed successfully on commit `e12b2cf`. EPG run #2358 and successor #2359 were cancelled; #2360 remains pending. Older EPG run #2353 (commit `b08bf98`) is still in progress at XMLTV regeneration/publication. The post-PR #549 EPG run #47644249069 was cancelled. No successful EPG publication for the current playlist snapshot has been verified. Logo-localization run #1800 (GitHub run #47644249169) is pending with no completed result. Do not treat XMLTV publication or logo localization as complete.
+The EPG workflow has run #2364 (GitHub run `47644410281`) in progress and #2366 (`47646098819`) pending; intervening runs #2361–#2363 and #2365 were cancelled. No successful XMLTV publication for the current playlist snapshot has been verified. Playlist Logo Repair and Localization runs #1801–#1805 are pending; none has completed. The nine missing local logos therefore remain unresolved.
 
 ## Outstanding work
 
-1. Complete source-verified localization for the nine missing logos.
-2. Resolve the eight same-name/different-ID Backup variants individually. Three additional ESPN 4/5/6 Backup rows use US/English identity metadata while their corresponding primaries are INT/Spanish; keep these under review until exact identity is verified. Do not delete valid provider URLs.
-3. Regenerate the older `reports/iptv-playlist-audit.md` from the current playlist.
-4. After PR #550 merges, verify the fresh manifest-fingerprint and third-stage reports against the current playlist blob; only then consider cleanup of confirmed redundant Backup alternatives.
-5. Re-run EPG publication and logo localization, then verify the published XMLTV and local assets.
-6. Continue treating provider access failures, geo-blocking, authentication errors and transient HTTP failures as diagnostics—not permission to replace or remove valid URLs.
+1. Complete source-verified localization for the nine missing logos; runs #1801–#1805 are queued/pending and need a successful final result.
+2. Verify manifest audit run #6 and its subsequent third-stage report. Only then decide whether any remaining Backup streams are redundant; preserve primary rows and valid provider URLs.
+3. Regenerate the older `reports/iptv-playlist-audit.md` from the current playlist snapshot.
+4. Verify successful EPG publication after run #2364/#2366; no current XMLTV publication has yet been confirmed.
+5. Continue source-aware review of the 345 HTTP endpoints and the single token-parameter URL. Preserve provider-specific `#EXTHTTP` headers and do not replace working URLs based solely on transport scheme, geo-blocking or transient failures.
 
 ## Safety boundary
 
