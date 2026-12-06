@@ -282,7 +282,8 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         self.assertIn('"International Channel Discovery"', epg)
         self.assertIn('"International Stream Health"', epg)
         self.assertIn('"Playlist Logo Repair and Localization"', epg)
-        self.assertIn("github.event.workflow_run.conclusion == 'success'", epg)
+        self.assertIn("needs.daily_guard.outputs.should_run == 'true'", epg)
+        self.assertNotIn("github.event.workflow_run.conclusion == 'success'", epg)
 
     def test_international_health_reconciles_country_threshold_after_stream_actions(self):
         workflow = (ROOT / ".github" / "workflows" / "international-stream-health.yml").read_text(encoding="utf-8")
