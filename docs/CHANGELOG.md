@@ -5,46 +5,39 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-12-03 — `IPTV-Playlist.m3u`
+### 2026-12-06 — `IPTV-Playlist.m3u`
 
-- New channel identities: **6**
+- New channel identities: **1**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **6 / 0**
+- Stream URLs added / removed: **1 / 0**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- NAN TV (720p)
-- Malappuram Cable Vision (1080p)
-- Nattuvartha (1080p)
-- Punjab Plus (1080p)
-- Zodiak TV (1080p)
-- Channel S (Bangladesh) (720p)
+- Kasargod Vision (576p) [Not 24/7]
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-03 — `International-Playlist.m3u`
+### 2026-12-06 — `International-Playlist.m3u`
 
-- New channel identities: **19**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **22 / 0**
+- New channel identities: **0**
+- Channel identities removed: **8**
+- Stream URLs added / removed: **0 / 13**
 - Backup URL updates: **0**
-- Logo reference changes: **3694**
+- Logo reference changes: **21**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Added channel identities (up to 10):
-- TV Rodina (1080p)
-- Vantage Base (720p)
-- Vantage Xmas
-- Air Connect TV (576p)
-- IBM Soul TV (1080p)
-- Tv Carigso (720p)
-- TV Duga+ (720p) [Not 24/7]
-- Farra Play (576p)
-- Mooz Hits
-- Mooz Ro!
+Removed channel identities (up to 10):
+- Dazn Ringside
+- Ebony TV by Lionsgate
+- Fiesta TV
+- Formula 1 AntenaPlay
+- Formula 2 AntenaPlay
+- Mohammed Abdo
+- Rashid AlMajed
+- Total Crime
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
