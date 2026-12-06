@@ -47,7 +47,7 @@
 | Urbano TV | Indian Music | Exact stream match is catalogued as a Costa Rican music channel |
 | Venus Media | Indian Music | Official Venus site carries the channel stream; catalogue identifies it as Paraguayan music television |
 
-The owner’s existing group rule is content-based: Indian Music and Indian Entertainment accept qualifying programming regardless of broadcaster country/language. New primary channel numbers were assigned sequentially **1088–1100**. No unsupported EPG IDs or external logos were invented.
+The owner’s existing group rule is content-based: Indian Music and Indian Entertainment accept qualifying programming regardless of broadcaster country/language. New primary channel numbers were assigned sequentially **1088–1108**. No unsupported EPG IDs or external logos were invented.
 
 One India-origin candidate with no confirmed permitted genre was moved to `Review`: Zodiak TV. Four newly imported news candidates were removed from the playlist because the owner policy prohibits Indian and other non-Bangladeshi news in every group, including Review:
 - Malappuram Cable Vision — Kerala Government media handbook identifies its news desk/reporting staff.
