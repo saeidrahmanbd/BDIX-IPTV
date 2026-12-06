@@ -122,10 +122,10 @@ A visual selection of five featured channels from each playlist group.
 <table><tr>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/arydigital.png" alt="Ary Digital channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bol-entertainment.png" alt="Bol Entertainment channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discover-pakistan.png" alt="Discover Pakistan channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/greenentertainment.png" alt="Green Entertainment channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hum-tv.png" alt="Hum TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+14</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/8xm.png" alt="8XM channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%"><strong>+12</strong><br>more channels</td>
 </tr></table>
 
 ### 🏅 Sports
@@ -147,7 +147,7 @@ A visual selection of five featured channels from each playlist group.
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" alt="HBO 2 channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-urban.png" alt="Trace Urban channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/1mus.png" alt="1Mus channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+241</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+237</strong><br>more channels</td>
 </tr></table>
 
 ### 🌿 Documentaries
@@ -158,7 +158,7 @@ A visual selection of five featured channels from each playlist group.
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/wildearth.png" alt="WildEarth channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/love-nature.png" alt="Love Nature channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/national-geographic.png" alt="Nat Geo TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+61</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+62</strong><br>more channels</td>
 </tr></table>
 
 ### 🧸 Kids
