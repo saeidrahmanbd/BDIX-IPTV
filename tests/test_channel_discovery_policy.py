@@ -260,12 +260,11 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertNotIn("BTL TV", filtered)
         self.assertIn("Valid BD", filtered)
 
-    def test_indian_id_suffix_rejects_stale_foreign_country_metadata_during_evaluation(self):
+    def test_indian_id_suffix_overrides_stale_foreign_country_metadata(self):
         attrs = {"tvg-country": "US", "tvg-id": "DisneyChannel.in@HD", "group-title": "Backup"}
         self.assertIsNone(prohibited_channel(attrs, "Disney Channel", iptv_discovery=True))
         candidate, reason = evaluate("India", attrs, "Disney Channel", "https://example.org/disney/index.m3u8")
-        self.assertIsNone(candidate)
-        self.assertIn("country metadata conflict", reason)
+        self.assertIsNotNone(candidate, reason)
 
     def test_indian_channel_id_overrides_source_feed_for_indian_exclusion_policy(self):
         attrs = {
