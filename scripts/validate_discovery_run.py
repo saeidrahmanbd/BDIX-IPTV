@@ -95,7 +95,7 @@ def international_group_layout_issues(entries):
         sort_key = (
             tuple(
                 int(part) if part.isdigit() else part.casefold()
-                for part in re.split(r"(\\d+)", entry.get("name", "") or "")
+                for part in re.split(r"(\d+)", entry.get("name", "") or "")
             ),
             stream_url_key(entry.get("url", "")),
         )
