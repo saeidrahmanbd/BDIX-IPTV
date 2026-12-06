@@ -191,13 +191,18 @@ def pair_evidence(rows):
                 common=sorted(ah & bh)
                 ca=[(x.get("status"),x.get("from_url_sha256"),x.get("to_url_sha256")) for x in a["redirect_chain"]]
                 cb=[(x.get("status"),x.get("from_url_sha256"),x.get("to_url_sha256")) for x in b["redirect_chain"]]
+                same_manifest=bool(a["manifest_sha256"] and a["manifest_sha256"]==b["manifest_sha256"])
+                verdict=("Strong duplicate evidence — identical manifest bytes" if same_manifest else
+                         "Strong duplicate evidence — matching segment fingerprints" if len(common)>=3 else
+                         "Possible overlap; insufficient to conclude" if common else
+                         "No sampled overlap; not proof of independent programming")
                 pairs.append({"channel":a["name"],"id":a["id"],"source_a":a["source"],"source_b":b["source"],
                   "shared_segment_hashes":len(common),"shared_hashes":common,
                   "same_source_url_exact":bool(a["source_url_sha256"] and a["source_url_sha256"]==b["source_url_sha256"]),
                   "same_final_url_exact":bool(a["final_url_sha256"] and a["final_url_sha256"]==b["final_url_sha256"]),
-                  "same_manifest_hash":bool(a["manifest_sha256"] and a["manifest_sha256"]==b["manifest_sha256"]),
+                  "same_manifest_hash":same_manifest,
                   "same_redirect_chain_exact":bool(ca and cb and ca==cb),
-                  "verdict":"Strong duplicate evidence" if len(common)>=3 else "Possible overlap; insufficient to conclude" if common else "No sampled overlap; not proof of independent programming"})
+                  "verdict":verdict})
     return pairs
 
 def main():
@@ -217,7 +222,9 @@ def main():
       "sampling":{"max_segments_per_media_playlist":MAX_SEGMENTS,"max_segment_bytes":MAX_SEGMENT_BYTES,
        "max_variants_per_master":2,"segment_selection":"last 12 listed media segments","redirects":"every HTTP redirect hop captured, redacted",
        "relative_segment_resolution":"against each child media playlist final URL"},
-      "probe_status_counts":dict(counts),"pair_count":len(pairs),"pairs":pairs,"streams":results,
+      "probe_status_counts":dict(counts),"pair_count":len(pairs),
+      "pair_verdict_counts":dict(Counter(p["verdict"].split(" — ")[0] for p in pairs)),
+      "pairs":pairs,"streams":results,
       "read_only":True,"caveats":["Sampling is a single live time window; no overlap does not prove distinct feeds.",
        "Matching content segments are strong overlap evidence but do not prove full-stream identity.",
        "URLs, redirect paths, and segment paths are redacted; credentials and query strings are never published.",
