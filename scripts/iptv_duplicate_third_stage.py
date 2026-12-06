@@ -83,6 +83,8 @@ def select_targets():
     old=json.loads(BASE.read_text(encoding="utf-8"))
     import subprocess
     snapshot_commit=old["audit_code_commit"]
+    # The workflow uses a shallow checkout; fetch the exact historical commit explicitly.
+    subprocess.run(["git","fetch","--no-tags","--depth=1","origin",snapshot_commit],check=True,capture_output=True,text=True)
     snapshot_sha=subprocess.check_output(["git","rev-parse",f"{snapshot_commit}:IPTV-Playlist.m3u"],text=True).strip()
     if snapshot_sha != old["playlist_blob_sha"]:
         raise RuntimeError(f"Historical playlist snapshot mismatch: expected {old['playlist_blob_sha']}, got {snapshot_sha}")
