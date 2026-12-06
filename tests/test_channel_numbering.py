@@ -96,6 +96,8 @@ class ActiveChannelNumberingTests(unittest.TestCase):
         self.assertTrue(all(number.isdigit() and int(number) > 0 for number in raw_numbers))
         numbers = [int(number) for number in raw_numbers]
         self.assertEqual(len(numbers), len(set(numbers)))
+        queues = [record for record in records if attrs(record[0]).get("group-title", "").strip() in REVIEW_GROUPS]
+        self.assertTrue(all(not attrs(record[0]).get("tvg-chno") for record in queues))
         # Existing owner-assigned numbers need not be globally contiguous; only
         # blank primary numbers are appended, while all existing numbers remain fixed.
 
