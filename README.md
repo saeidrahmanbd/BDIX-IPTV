@@ -60,6 +60,8 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <!-- CHANNEL_SHOWCASE:START -->
 ## 🖼️ Explore the Channel Collection
 
+A visual selection of five featured channels from each playlist group.
+
 ### 🇧🇩 Bangladesh
 
 <table><tr>
@@ -90,7 +92,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png" alt="Goldmines channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max.png" alt="Sony Max channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-cinema.png" alt="Zee Cinema channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+63</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+64</strong><br>more channels</td>
 </tr></table>
 
 ### 🇮🇳 Indian Music
@@ -101,7 +103,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mastiii.png" alt="Mastiii channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/music-india.png" alt="Music India channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" alt="Zoom channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+64</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+65</strong><br>more channels</td>
 </tr></table>
 
 ### 🇮🇳 Indian Entertainment
@@ -112,7 +114,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-entertainment-tv.png" alt="Sony Entertainment TV channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-star-plus-166000bdde.png" alt="Star Plus channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-zee-tv-b659c984ad.png" alt="Zee TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+166</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+168</strong><br>more channels</td>
 </tr></table>
 
 ### 🇵🇰 Pakistani
@@ -134,7 +136,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-1.png" alt="Sony Sports Ten 1 channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-1-hindi.png" alt="Star Sports 1 Hindi channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/t-sports.png" alt="T Sports channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+214</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+219</strong><br>more channels</td>
 </tr></table>
 
 ### 🌐 International
@@ -145,7 +147,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" alt="HBO 2 channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-movies-563051ab.png" alt="Sony Movies channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-urban.png" alt="Trace Urban channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+192</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+220</strong><br>more channels</td>
 </tr></table>
 
 ### 🌿 Documentaries
@@ -156,7 +158,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/wildearth.png" alt="WildEarth channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/love-nature.png" alt="Love Nature channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/national-geographic.png" alt="Nat Geo TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+52</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+65</strong><br>more channels</td>
 </tr></table>
 
 ### 🧸 Kids
@@ -167,7 +169,7 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-jr.png" alt="Disney Jr channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/green-gold-tv.png" alt="Green Gold TV channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/wow-kidz.png" alt="WOW Kidz Hindi channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+29</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+70</strong><br>more channels</td>
 </tr></table>
 
 ### 🕌 Religious
@@ -178,9 +180,10 @@ Both playlists use locally maintained channel artwork and metadata and share the
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/iqra-bangla.png" alt="Iqra Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/peace-tv-bangla.png" alt="Peace TV Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/quran-tv.png" alt="Quran TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+49</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+50</strong><br>more channels</td>
 </tr></table>
 
+[Browse all channel artwork](logos/)
 <!-- CHANNEL_SHOWCASE:END -->
 
 ---
