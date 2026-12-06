@@ -1,60 +1,25 @@
-# IPTV Playlist Logo Repair Results
+# IPTV Playlist Logo Repair Results — Current Status
 
-Run time: **2026-12-06 13:52 UTC**  
-Repository-first local logo search completed before external lookup.  
-IPTV-org data: loaded  
-Historical mapping index: loaded 336 historical name mappings
+Generated: **2026-12-06T15:39:26+00:00**
+Source playlist SHA-256: **990b0e041325c7195aa4ddaa067024230c081d98f58640e950b22432cf832456**
 
-## Results by playlist
+This is the current logo status. The 2026-10-17 repair history is preserved separately in `reports/playlist-logo-repair-history-2026-10-17.md`.
 
-| Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 1613 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
-| International-Playlist.m3u | 4153 | 0 | 17 | 7 | 374 | 397 | 0 | 0 | 24 |
+## Current results
 
-## Repair log
+| Metric | Current |
+|---|---:|
+| Playlist entries | **1613** |
+| Officially verified | **0** |
+| Third-party verified | **99** |
+| Generated fallback | **1** |
+| Needs review | **1513** |
+| Missing logo references | **5** |
+| External/non-repository logo references | **0** |
 
-| Playlist | Line | Channel | Previous logo | Replacement | Source | Attribution | Result |
-|---|---:|---|---|---|---|---|---|
-| IPTV-Playlist.m3u | 1661 | Heritage+ | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1673 | History2 | (missing) | (none) | Exact external logo asset |  | Download/validation failed: HTTP Error 400: Use thumbnail sizes listed on https://w.wiki/GHai |
-| IPTV-Playlist.m3u | 1673 | History2 | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1741 | Xplore | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1797 | Mattel Jr. | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1879 | Al-Ataba Al-Alawiya Quran TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 1054 | Bangla Jago TV | (missing) | (none) | Official Bangla Jago TV website masthead logo |  | Download/validation failed: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)> |
-| International-Playlist.m3u | 1054 | Bangla Jago TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 1878 | Asia Flix TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 1884 | Bigscreen TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 2003 | Sine Plus | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 2043 | Dove Channel | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 2049 | RADIO CLUB DJ TV | (missing) | (none) | Exact external logo asset |  | Download/validation failed: HTTP Error 403: Forbidden |
-| International-Playlist.m3u | 2049 | RADIO CLUB DJ TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 2061 | Vintage Radio Tv | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 2413 | Barbie and Friends | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 2421 | Discovery Kids Brazil | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 2425 | Mattel Jr. | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 2755 | Al-Ataba Al-Alawiya Quran TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 3274 | Sky Sports GT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 3572 | Four in a Bed | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 4520 | Cinema | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 4986 | Gopal Bhar TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 5446 | NewFlix | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 5802 | Sky Sport LaLiga | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 6144 | TV 21 International | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 6146 | TV 21 International | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 6358 | Первый Музыкальный RU BY | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 8303 | Heritage+ | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 8307 | History2 | (missing) | (none) | Exact external logo asset |  | Download/validation failed: HTTP Error 400: Use thumbnail sizes listed on https://w.wiki/GHai |
-| International-Playlist.m3u | 8307 | History2 | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 8313 | True History | (missing) | (none) | IPTV-org exact unique channel name: TrueHistory.us |  | Download/validation failed: HTTP Error 403: Forbidden |
-| International-Playlist.m3u | 8313 | True History | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 8319 | Xplore | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+## Policy
 
-## Quality rule
-
-- Exact, clean local assets are searched first; then curated, source-attributed external logo URLs are downloaded and validated.
-- If no exact authentic asset is available, leave the logo unresolved for manual verification; never generate substitute artwork.
-- Contaminated, mismatched, placeholder, generic, and generated-fallback assets are never assigned to tvg-logo.
-- Nvision-branded filenames are prohibited in all maintained playlists.
-- Original playlist entries, channel metadata, categories, and stream URLs are preserved.
+- Exact clean local assets are preferred over external references.
+- Generated fallback artwork is explicitly non-official and remains distinguishable from broadcaster branding.
+- Logo integrity and logo authenticity are separate checks: a readable image is not automatically an authentic broadcaster logo.
+- Playlist stream URLs are never deleted or reclassified by logo repair.

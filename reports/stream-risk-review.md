@@ -1,20 +1,20 @@
 # Stream Risk Review
 
-Generated: **2026-12-06T04:31:58+00:00**
-IPTV-Playlist.m3u SHA-256: **e73127f9d3647f3527797717b190e573b35246a7dcf078eb14efe80559c96e5e**
+Generated: **2026-12-06T15:39:15+00:00**
+IPTV-Playlist.m3u SHA-256: **990b0e041325c7195aa4ddaa067024230c081d98f58640e950b22432cf832456**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
 ## Summary
 
 - /streamtest/ endpoints: **16**
-- Signed/token-query endpoints: **10**
+- Signed/token-query endpoints: **9**
 - Static route-selector parameters (not auth tokens): **1**
 - Signed endpoints with expired embedded expiry: **0**
 - Signed endpoints expiring within 72 hours: **0**
 - Signed endpoints with no parseable expiry: **0**
-- Xtream-style credential paths (credentials redacted): **16**
-- Proxy/worker-host routes: **13** (0 primary, 13 Backup)
+- Xtream-style credential paths (credentials redacted): **15**
+- Proxy/worker-host routes: **12** (0 primary, 12 Backup)
 - /api/play/ relay routes: **0**
 - Expiry is parsed only from explicit Unix timestamps; opaque signatures remain UNKNOWN and are never guessed.
 
@@ -22,9 +22,9 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1627 |
-| Reachable | 1437 |
-| Failed this check | 190 |
+| Streams tested | 1613 |
+| Reachable | 1464 |
+| Failed this check | 149 |
 | Persistent failures (3+ consecutive) | 14 |
 
 ### Persistent failures
@@ -51,7 +51,6 @@ Generated from the current playlist and latest available stream-health report. C
 | 8XM | Pakistani | vodzong.mjunoon.tv:8087 | /streamtest/8XM-131/playlist.m3u8 |
 | A Plus | Pakistani | cdn4.mjunoon.tv:8087 | /streamtest/118M/chunks.m3u8 |
 | Ary Digital | Pakistani | cdn4.mjunoon.tv:8087 | /streamtest/84M/chunks.m3u8 |
-| AVT Khyber | Pakistani | vodzong.mjunoon.tv:8087 | /streamtest/AVTKhyber-114/playlist.m3u8 |
 | Bol Entertainment | Pakistani | vodzong.mjunoon.tv:8087 | /streamtest/Channel5-159-4/playlist.m3u8 |
 | Green Entertainment | Pakistani | cdn4.mjunoon.tv:8087 | /streamtest/166M/chunks.m3u8 |
 | Jalwa TV | Pakistani | cdn4.mjunoon.tv:8087 | /streamtest/135M/chunks.m3u8 |
@@ -59,11 +58,12 @@ Generated from the current playlist and latest available stream-health report. C
 | See TV | Pakistani | vodzong.mjunoon.tv:8087 | /streamtest/SeeTV-156/playlist.m3u8 |
 | Waseb TV | Pakistani | vodzong.mjunoon.tv:8087 | /streamtest/WASEB-130/playlist.m3u8 |
 | Animal Planet | Documentaries | vodzong.mjunoon.tv:8087 | /streamtest/Animal-Planet-158-3/playlist.m3u8 |
-| Paighan TV | Religious | cdn4.mjunoon.tv:8087 | /streamtest/107M/chunks.m3u8 |
 | Quran | Religious | vodzong.mjunoon.tv:8087 | /streamtest/SaudiQuran-142/playlist.m3u8 |
 | Hum TV | Backup | cdn4.mjunoon.tv:8087 | /streamtest/82M/chunks.m3u8 |
 | Jalwa TV | Backup | vodzong.mjunoon.tv:8087 | /streamtest/JalwaTV-135/live/135M/chunks.m3u8 |
 | 8XM | Review | cdn4.mjunoon.tv:8087 | /streamtest/131M/chunks.m3u8 |
+| AVT Khyber | Review | vodzong.mjunoon.tv:8087 | /streamtest/AVTKhyber-114/playlist.m3u8 |
+| Paighan TV | Review | cdn4.mjunoon.tv:8087 | /streamtest/107M/chunks.m3u8 |
 
 ## Signed / Token-Query Endpoints
 
@@ -82,7 +82,6 @@ Expiry is classified only when a numeric Unix timestamp is explicitly present (i
 | WOW Kidz Hindi | Kids | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | WOW Kidz Tamil | Kids | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | WOW Kidz Telugu | Kids | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
-| Studio Yuva | Backup | d2gvyg6lvauoko.cloudfront.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 
 ## Static Route Selector Parameters
 
@@ -105,15 +104,14 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | Cricbuzz | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/2494.ts |
 | Fox Sports 501 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/4748.ts |
 | SKY SPORTS | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/581307.ts |
+| Sony Sports Ten 3 | Sports | rgkkw.live:8080 | /live/[REDACTED]/[REDACTED]/98863.ts |
 | Star Sports Select 2 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/148801.ts |
 | Ten Sports | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/98.ts |
 | beIN SPORTS 3 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/89342.ts |
 | beIN SPORTS 6 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78383.ts |
-| Disney Channel | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/19741.ts |
 | Zee Action | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/967.ts |
 | Zee Anmol | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/203.ts |
 | Zee Bangla | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
-| Sony Sports Ten 3 HD Hindi | Review | rgkkw.live:8080 | /live/[REDACTED]/[REDACTED]/98863.ts |
 
 ## Proxy / Worker-Host Routes
 
@@ -122,7 +120,6 @@ Worker routes are relayed endpoints, not direct broadcaster sources. The Sananda
 | Channel | Group | Host |
 |---|---|---|
 | ATN News | Backup | iptv-proxy.ahmed-bd-org.workers.dev |
-| Bhojpuri Cinema | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Boishakhi TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Channel S | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Jago News 24 | Backup | iptvlive.ahmed-bd-org.workers.dev |
