@@ -2,13 +2,31 @@
 
 This policy is mandatory for every scheduled workflow, maintenance script, discovery job, repair utility and future automation change.
 
+## Current owner eligibility policy — 2026-12-06
+
+This is the authoritative policy for **IPTV-Playlist.m3u**. It supersedes all older dated rules below wherever they conflict. The separate `International-Playlist.m3u` retains its own policy.
+
+- **Bangladesh:** all channel genres are eligible, except religious channels must be positively verified as Islamic.
+- **Indian Bangla:** all Indian Bengali-language channels are eligible except news channels. Bengali diaspora channels are allowed.
+- **Indian Movies, Indian Music and Indian Entertainment:** all Indian languages are eligible.
+- **Pakistani:** music, movies and entertainment are eligible.
+- **Sports, Kids and Documentaries:** prominent channels are eligible, including Indian and Pakistani channels. Indian Kids and Sports are not prohibited categories. Documentary includes established nature, wildlife, history, science and documentary services.
+- **Religious:** Islamic channels only. Require positive Islamic identity/programming evidence. Non-Islamic or unverified religious channels must not be placed in the primary Religious group; preserve uncertain entries in Review pending verification.
+- **International:** notable news, movies and music are eligible. All Fashion channels are allowed and belong in International. The four exact owner-approved international news IDs remain exceptions to the Indian/Pakistani news exclusion.
+- **Diaspora:** South Asian-language/community channels are allowed regardless of broadcast country when their language or community identity is supported. Foreign country metadata alone is not grounds for rejection.
+- **Backup:** only alternate streams for an existing primary channel identity. Unpaired or unclassified streams belong in Review until their identity and eligibility are confirmed.
+- **Review, New Channels and New Backups:** remain unnumbered and excluded from Xtream publication. Review is a preservation queue, not a primary category.
+
+The older dated entries below are historical change records. Do not reactivate a superseded restriction (for example, Indian Kids/Sports/Documentary exclusions) unless the owner explicitly changes this current policy.
+
+
 ## IPTV-Playlist.m3u — owner-curated, manually reviewed by the owner
 
 Daily automation may:
 - Correct channel names, IDs, country/language metadata and other metadata when supported by reliable evidence.
 - Replace invalid/external logo references only with verified authentic repository-local assets.
 - Improve EPG identity mappings and report schedule gaps; the dedicated EPG workflow owns XMLTV generation/publication.
-- Discover eligible new Bangladesh/India channels and alternate streams into the manual `New Channels` / `New Backups` queues.
+- Discover eligible Bangladesh/India/Pakistan and supported diaspora channels, plus alternate streams, into the manual `New Channels` / `New Backups` queues.
 - Keep streamable new candidates in those queues when country/language/name metadata or an authentic local logo is unresolved. These are warning-only manual-review items and must not stop discovery or block other valid candidates. Never invent metadata or use a placeholder logo.
 - Diagnose broken, blocked, restricted, fragile and inconclusive endpoints. Use reliable evidence to correct metadata or queue a discovered alternate in `New Backups`; stream access failures never authorize URL replacement.
 - Routine maintenance preserves existing `group-title`, `tvg-chno`, category position and relative row order. Only exact owner-approved Backup migrations and duplicate-feed moves to Backup declared in `restore_protected_review.py` are permitted. New discoveries may be appended only to the manual `New Channels` / `New Backups` queues.
