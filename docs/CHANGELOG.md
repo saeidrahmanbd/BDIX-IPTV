@@ -8,47 +8,23 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 ### 2026-12-06 — `IPTV-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **35**
-- Stream URLs added / removed: **2 / 37**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **4**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
-
-Removed channel identities (up to 10):
-- DSports 1
-- SN TV
-- 70-80 TV
-- Ava Family
-- beIN SPORTS Arabic
-- BSTV
-- BVG
-- Comedy Central
-- Estrella TV
-- Eurosport
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-06 — `International-Playlist.m3u`
 
-- New channel identities: **46**
+- New channel identities: **0**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **46 / 0**
+- Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **3697**
+- Logo reference changes: **35**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
-
-Added channel identities (up to 10):
-- Madras FM TV
-- Colors Infinity HD
-- NBC Sports
-- NFL Network
-- Real Madrid TV
-- Vivacom Arena
-- 51 Radio TV
-- Chroma TV
-- Dove Channel
-- FX TV
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
