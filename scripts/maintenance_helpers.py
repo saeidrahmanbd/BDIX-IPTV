@@ -58,7 +58,7 @@ AUTHORIZED_DUPLICATE_BACKUPS = {
 
 ATTRIBUTE_ORDER = (
     "tvg-id", "tvg-name", "tvg-logo", "tvg-chno",
-    "channel-id", "tvg-country", "tvg-language", "group-title",
+    "channel-id", "tvg-country", "tvg-language", "x-discovery-source-country", "group-title",
 )
 
 
@@ -83,7 +83,7 @@ def _canonical_extinf(info: str) -> str:
         return info
     rank = {key: index for index, key in enumerate(ATTRIBUTE_ORDER)}
     found = [(match.group(1), match.group(2), index) for index, match in enumerate(pairs)]
-    found.sort(key=lambda item: (rank.get(item[0], len(rank)), item[2]))
+    found.sort(key=lambda item: ((len(rank) + 1 if item[0] == "group-title" else rank.get(item[0], len(rank))), item[2]))
     return duration.group(0) + " " + " ".join(
         f'{key}="{value}"' for key, value, _ in found
     ) + display
