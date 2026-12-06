@@ -833,6 +833,10 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertIn("not confirmed Islamic", prohibited_channel(unverified, "Religious Bangladesh", "BD", iptv_discovery=True))
         non_islamic = {"tvg-id": "ChristianTV.bd", "tvg-country": "BD", "group-title": "Religious"}
         self.assertIn("non-Islamic", prohibited_channel(non_islamic, "Christian TV", "BD", iptv_discovery=True))
+        self.assertIsNotNone(prohibited_channel(
+            {"tvg-id": "DishaTV.bd", "tvg-country": "BD", "group-title": "Religious"},
+            "Disha TV", "BD", iptv_discovery=True
+        ))
 
 
 
