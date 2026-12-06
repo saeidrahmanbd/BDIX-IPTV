@@ -334,9 +334,13 @@ def main(argv=None):
         sample = "; ".join(f"{name}: {path}" for name, path in broken_logos[:5])
         raise SystemExit(f"Broken local logo references: {len(broken_logos)}. Examples: {sample}")
 
-    threshold_issues = discovery.country_group_threshold_issues(blocks)
-    if threshold_issues:
-        raise SystemExit("Country-group threshold policy failed: " + " | ".join(threshold_issues))
+    # IPTV maintenance invokes this validator in --metadata-only mode because it
+    # must not reorganize International country groups. Threshold enforcement is
+    # structural and belongs to the dedicated International reorganization run.
+    if not args.metadata_only:
+        threshold_issues = discovery.country_group_threshold_issues(blocks)
+        if threshold_issues:
+            raise SystemExit("Country-group threshold policy failed: " + " | ".join(threshold_issues))
 
     group_order_policy.validate_order(registry, groups_seen)
 
