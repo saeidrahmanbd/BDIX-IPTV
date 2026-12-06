@@ -9768,5 +9768,10 @@
     "status": "third_party_verified",
     "source_url": "https://github.com/AeonCoreX-Lab/streamx-iptv-data/blob/main/logos/us/Tooncast.us.png",
     "notes": "Exact channel logo downloaded to a local repository PNG from the cited public channel-logo collection."
+  },
+  "IPTV-Playlist.m3u|TVM3.ch@SD|TVM3|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvm3-ch.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/AeonCoreX-Lab/streamx-iptv-data/blob/main/logos/ch/TVM3.ch.png",
+    "notes": "TVM3 Switzerland channel mark copied into the repository as a local PNG from a public channel-logo repository."
   }
 }
