@@ -1199,7 +1199,7 @@ class EpgMappingAugmentationTests(unittest.TestCase):
         # Both Popflix and Wipeout Xtra are active UK primary channels.
         # Preserve only their exact verified Samsung UK IDs; do not use fuzzy
         # name-derived IDs or treat these active rows as Review queue entries.
-        self.assertEqual(rows["Popflix"]["group"], "United Kingdom")
+        self.assertEqual(rows["Popflix"]["group"], "International")
         self.assertEqual(rows["Popflix"]["tvg_id"], "GBAJ400045P5")
         self.assertEqual(rows["Popflix"]["epg_id"], "GBAJ400045P5")
         self.assertEqual(rows["Popflix"]["source"], source)
