@@ -36,10 +36,10 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python - <<'PY'
+          PYTHONPATH=scripts python - <<'PY'
           import json
           from pathlib import Path
-          import scripts.repair_playlist_logos as repair
+          import repair_playlist_logos as repair
 
           registry_path = Path("reports/logo-source-registry.json")
           original_registry = json.loads(registry_path.read_text(encoding="utf-8"))
