@@ -82,7 +82,7 @@ IPTV_NON_ISLAMIC_RELIGIOUS_MARKERS = re.compile(
     r"evangelical|pastor|sermon|hindu|hinduism|sanatan|bhakti|krishna|ram|"
     r"shiva|hanuman|ganesh|jain|jainism|sikh|gurbani|gurubani|buddhist|"
     r"buddhism|buddha|aastha|sadhna|sanskar|jinvani|satsang|jagran|"
-    r"darshana|shekinah|calvary|santvani|sharnam|sarv\s*dharm\s*sangam|"
+    r"darshana|shekinah|calvary|santvani|sharnam|sai\s*tv|sarv\s*dharm\s*sangam|"
     r"amrit\s*gurbani)\b", re.I
 )
 SOUTH_ASIAN_LANGUAGE_CODES = {
