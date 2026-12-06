@@ -29,7 +29,7 @@
 <div align="left">
 
 ### Bangla TV · India · Pakistan · Sports · International Channels · XMLTV EPG
-BDIX-IPTV is a free Bangladeshi IPTV M3U/M3U8 playlist project. It maintains Bangladeshi, Indian, Pakistani, sports and international channel collections, locally hosted channel logos, structured channel metadata, backup stream references and a shared XMLTV Electronic Programme Guide (EPG) for compatible IPTV players. The repository publishes playlist references; it does not host or retransmit television broadcasts.
+BDIX-IPTV is a free Bangladeshi IPTV M3U/M3U8 playlist project bringing together Bangladeshi, Indian, Pakistani, sports and international channel collections. The project maintains locally hosted channel logos, structured channel metadata, backup stream references and a shared XMLTV Electronic Programme Guide (EPG), giving compatible IPTV players an organized viewing resource.
 
 
 <div align="left">
@@ -40,7 +40,7 @@ BDIX-IPTV is a free Bangladeshi IPTV M3U/M3U8 playlist project. It maintains Ban
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u
 ```
 
-The core collection, featuring channels from Bangladesh, India and Pakistan, alongside sports and selected international channels. Religious, kids and documentary channels provide additional variety.
+The core collection brings together channels from Bangladesh, India and Pakistan, alongside sports and selected international channels. Religious, kids and documentary categories add even more variety.
 
 **[International Playlist — `International-Playlist.m3u`](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u)**
 
@@ -48,7 +48,7 @@ The core collection, featuring channels from Bangladesh, India and Pakistan, alo
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u
 ```
 
-An extensive worldwide IPTV collection featuring channels from Bangladesh, India, Pakistan and countries around the globe. Its country-based organization, broad channel variety and exclusive Adult category make it a versatile companion to the Master Playlist.
+Explore an extensive worldwide IPTV collection featuring channels from Bangladesh, India, Pakistan and countries around the globe. Country-based organization, broad channel variety and a dedicated Adult category make it a versatile companion to the Master Playlist.
 
 Both playlists use locally maintained channel artwork and metadata and share the project's XMLTV programme guide.
 
@@ -288,13 +288,13 @@ Playlist Studio is a separate Windows application for editing M3U/M3U8 playlists
 <details>
 <summary><strong>1. Is BDIX-IPTV free, and is it a streaming service?</strong></summary>
 
-The playlists and project information are publicly accessible. BDIX-IPTV is a playlist project: it provides M3U/M3U8 references and EPG resources, but does not host or transmit television broadcasts.
+The playlists and project information are publicly accessible. BDIX-IPTV brings together organized M3U/M3U8 playlist references, channel metadata, locally maintained artwork and XMLTV EPG resources for compatible IPTV players.
 </details>
 
 <details>
 <summary><strong>2. Which playlist should I use?</strong></summary>
 
-Choose `IPTV-Playlist.m3u` as the **Master Playlist** for the core Bangladesh, India, Pakistan, sports and selected international collection, with religious, kids and documentary categories as complementary content. It does not contain adult channels. Choose `International-Playlist.m3u` for an extensive worldwide channel selection, country-based organization and an Adult category exclusive to that playlist. Both playlists are maintained as separate collections and share the project's XMLTV programme guide.
+Choose `IPTV-Playlist.m3u` as the **Master Playlist** for a versatile core collection of Bangladesh, India, Pakistan, sports and selected international channels, complemented by religious, kids and documentary categories. Choose `International-Playlist.m3u` to explore an extensive worldwide selection, country-based organization and a dedicated Adult category. Both playlists are maintained as separate collections and share the project's XMLTV programme guide.
 </details>
 
 <details>
@@ -366,11 +366,11 @@ Third-party broadcaster names, channel logos, trademarks, programme information,
 
 | Important point | Explanation |
 |---|---|
-| Hosting | BDIX-IPTV does not host or transmit television broadcasts or video content. |
+| Project resources | BDIX-IPTV maintains playlist references, channel information, artwork, metadata and XMLTV programme-guide resources for compatible IPTV players. |
 | Playlist references | The project provides stream references and associated playlist information. |
 | Third-party availability | Streams may become unavailable, restricted or discontinued. |
 | Programme schedules | EPG data depends on external sources and successful channel mapping. |
-| Service limitations | Continuous playback, specific channel availability and complete EPG coverage are not guaranteed. |
+| Playback and guide information | Stream performance, channel availability and programme schedules can vary by provider, region, network and data coverage. |
 | User responsibility | Users must comply with applicable laws, copyright requirements, broadcaster rights and third-party service terms. |
 
 ---
