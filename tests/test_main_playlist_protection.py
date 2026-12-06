@@ -126,7 +126,8 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         self.assert_guard_blocks(
             [("Backup", "B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "107", "B4UKadak.in@SD")],
             [("Indian Music", "B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "107", "B4UKadak.in@SD")],
- 
+        )
+
     def test_current_backup_rows_match_a_primary_identity_or_are_quarantined(self):
         playlist = Path(__file__).resolve().parents[1] / "IPTV-Playlist.m3u"
         rows = guard.records(playlist)
@@ -150,7 +151,6 @@ class MainPlaylistProtectionTests(unittest.TestCase):
                 unmatched.append(row["name"])
         self.assertEqual(unmatched, [])
 
-       )
 
     def test_unapproved_existing_group_change_is_blocked(self):
         self.assert_guard_blocks(
