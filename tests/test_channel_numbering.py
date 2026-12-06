@@ -61,15 +61,15 @@ class ActiveChannelNumberingTests(unittest.TestCase):
 
     def test_blank_primary_numbers_are_filled_without_changing_existing_numbers_or_urls(self):
         sample = (
-            '#EXTM3U\\n'
-            '#EXTINF:-1 tvg-id="a.bd" tvg-name="A" tvg-chno="8" group-title="Bangladesh",A\\n'
-            'https://stream.example/a.m3u8\\n'
-            '#EXTINF:-1 tvg-id="b.in" tvg-name="B" group-title="Indian Movies",B\\n'
-            'https://stream.example/b.m3u8\\n'
-            '#EXTINF:-1 tvg-id="q.bd" tvg-name="Queue" group-title="Backup",Queue\\n'
-            'https://stream.example/q.m3u8\\n'
-            '#EXTINF:-1 tvg-id="r.bd" tvg-name="Review" group-title="Review",Review\\n'
-            'https://stream.example/r.m3u8\\n'
+            '#EXTM3U\n'
+            '#EXTINF:-1 tvg-id="a.bd" tvg-name="A" tvg-chno="8" group-title="Bangladesh",A\n'
+            'https://stream.example/a.m3u8\n'
+            '#EXTINF:-1 tvg-id="b.in" tvg-name="B" group-title="Indian Movies",B\n'
+            'https://stream.example/b.m3u8\n'
+            '#EXTINF:-1 tvg-id="q.bd" tvg-name="Queue" group-title="Backup",Queue\n'
+            'https://stream.example/q.m3u8\n'
+            '#EXTINF:-1 tvg-id="r.bd" tvg-name="Review" group-title="Review",Review\n'
+            'https://stream.example/r.m3u8\n'
         )
         updated, assigned = fill_missing_primary_numbers_preserving_order(sample)
         self.assertEqual(assigned, 1)
