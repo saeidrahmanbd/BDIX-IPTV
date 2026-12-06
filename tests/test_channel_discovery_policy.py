@@ -260,9 +260,12 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertNotIn("BTL TV", filtered)
         self.assertIn("Valid BD", filtered)
 
-    def test_indian_id_suffix_catches_conflict_with_stale_foreign_country(self):
+    def test_indian_id_suffix_rejects_stale_foreign_country_metadata_during_evaluation(self):
         attrs = {"tvg-country": "US", "tvg-id": "DisneyChannel.in@HD", "group-title": "Backup"}
-        self.assertIsNotNone(prohibited_channel(attrs, "Disney Channel", iptv_discovery=True))
+        self.assertIsNone(prohibited_channel(attrs, "Disney Channel", iptv_discovery=True))
+        candidate, reason = evaluate("India", attrs, "Disney Channel", "https://example.org/disney/index.m3u8")
+        self.assertIsNone(candidate)
+        self.assertIn("country metadata conflict", reason)
 
     def test_indian_channel_id_overrides_source_feed_for_indian_exclusion_policy(self):
         attrs = {
@@ -582,10 +585,10 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(set(removed), {
             "TV 100", "R Plus", "Disha TV", "VTU",
             "DD Kisan (1080p)", "Gyandarshan (720p)", "Kite Victers (720p)",
-            "Shiksha TV (720p)", "Vyas Channel (576p)",
+            "Shiksha TV (720p)", "Vyas Channel (576p)", "Safari TV (576p)",
         })
         for keep in ("Sony Yay!", "Nick Jr. (India) (576p)", "Discovery Channel (India) HD (1080p)",
-                     "History TV18 HD (1080p)", "Safari TV (576p)", "Channel 24"):
+                     "History TV18 HD (1080p)", "Channel 24"):
             self.assertIn(keep, filtered)
     def test_iptv_evaluate_uses_india_source_country_despite_misleading_metadata(self):
         attrs = {"tvg-country": "US", "tvg-id": "VyasChannel.us", "group-title": "General"}
@@ -691,10 +694,10 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "https://example.invalid/channel24.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
-        self.assertEqual(removed, [])
+        self.assertEqual(removed, ["Gopal Bhar"])
         self.assertIn('group-title="New Channels",ARY Music', filtered)
         self.assertIn('group-title="New Channels",Madani Channel', filtered)
-        self.assertIn('group-title="New Channels",Gopal Bhar', filtered)
+        self.assertNotIn('group-title="New Channels",Gopal Bhar', filtered)
         self.assertIn('group-title="New Channels",Channel 24', filtered)
 
     def test_only_bd_in_pk_source_feeds_are_allowed_with_country_genre_rules(self):
