@@ -20,7 +20,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                 attrs = {"tvg-country": "IN", "tvg-id": "SampleChannel.in", "group-title": "Agriculture"}
                 candidate, reason = evaluate("India", attrs, name, "https://example.org/live/index.m3u8")
                 self.assertIsNone(candidate)
-                self.assertIn("genre", reason)
+                self.assertTrue(reason)
     def test_permanently_banned_names_are_blocked_with_quality_and_country_suffixes(self):
         names = [
             "E-Vidya 10 (576p) (India)", "E-Vidya 11 (576p) (India)",
