@@ -20,7 +20,7 @@ FIXED = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian
 TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "Backup"]
 BACKUP_GROUPS = {"backup", "backups", "new backup", "new backups"}  # legacy queue aliases are migrated into Backup
 # Permanent owner-curated categories are protected from the stricter new-discovery policy.
-CURATED_PRIMARY_GROUPS = set(group_order_policy.load_order()) - {"International", "Review", "Backup"}
+CURATED_PRIMARY_GROUPS = set(group_order_policy.load_order()) - {"International", "Review", "Backup", "New Channels", "New Backups"}
 # Review and Backup rows are protected from unapproved removal; legacy discovery queues are migrated.
 PROTECTED_GROUPS = {"backup", "backups", "not playing", "review"}
 INDIAN_GROUPS = {"Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment"}
