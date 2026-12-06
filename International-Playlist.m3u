@@ -278,7 +278,7 @@ https://streamer103.neterra.tv/tiankov-folk/live.m3u8
 https://streamer103.neterra.tv/tiankov-orient/live.m3u8
 #EXTINF:-1 tvg-id="TV1000.bg@SD" tvg-language="und" channel-id="TV1000.bg@SD" tvg-logo="logos/tv1000-6966d40fed.png" tvg-country="BG" tvg-content="Movies" group-title="Bulgaria" tvg-name="TV1000",TV1000
 http://85.14.32.26:8800/udp/239.100.10.100:5000
-#EXTINF:-1 tvg-id="TVRodina.bg@SD" channel-id="TVRodina.bg@SD" tvg-logo="logos/tv-rodina-1f4bcd15a1f648008535.png" tvg-country="BG" tvg-content="Music" group-title="Bulgaria" tvg-name="TV Rodina",TV Rodina
+#EXTINF:-1 tvg-id="TVRodina.bg@SD" channel-id="TVRodina.bg@SD" tvg-logo="logos/tv-rodina-1f4bcd15a1f648008535.png" tvg-country="BG" tvg-content="Music" tvg-language="bul" group-title="Bulgaria" tvg-name="TV Rodina",TV Rodina
 https://shift03.isp.bg/RodinaTV/index.m3u8
 #EXTINF:-1 tvg-id="CanadaOne.ca" channel-id="CanadaOne.ca" tvg-language="eng" tvg-logo="logos/canada-one-bc3f9a03c63b5bc072c7.png" tvg-country="CA" group-title="Canada" tvg-name="Canada One",Canada One
 http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8
@@ -772,13 +772,13 @@ https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
 https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
 #EXTINF:-1 tvg-id="DanceTVTechnoWarehouse.ee@SD" tvg-language="eng" channel-id="DanceTVTechnoWarehouse.ee@SD" tvg-logo="logos/dancetv-techno-warehouse-1080p.png" tvg-country="EE" tvg-content="Music" group-title="Estonia" tvg-name="DanceTV Techno Warehouse",DanceTV Techno Warehouse
 https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
-#EXTINF:-1 tvg-id="VantageBase.ee@SD" channel-id="VantageBase.ee@SD" tvg-logo="logos/vantage-base-c15f3256e5c93eaa0d06.png" tvg-country="EE" tvg-content="Music" group-title="Estonia" tvg-name="Vantage Base",Vantage Base
+#EXTINF:-1 tvg-id="VantageBase.ee@SD" channel-id="VantageBase.ee@SD" tvg-logo="logos/vantage-base-c15f3256e5c93eaa0d06.png" tvg-country="EE" tvg-content="Music" tvg-language="eng" group-title="Estonia" tvg-name="Vantage Base",Vantage Base
 https://hls.lulzy.eu/vbase_1080/index.m3u8
 #EXTINF:-1 tvg-id="VantageMusic.ee@HD" channel-id="VantageMusic.ee@HD" tvg-language="eng" tvg-logo="logos/vantage-music-uk-c4b67fcec8.png" tvg-country="EE" tvg-content="Music" group-title="Estonia" tvg-name="Vantage Music",Vantage Music
 https://hls.vantagetv.ee/vmusic_stream/main_stream.m3u8
 #EXTINF:-1 tvg-id="VantageRock.ee@HD" tvg-language="eng" channel-id="VantageRock.ee@HD" tvg-logo="logos/vantage-rock-720p-65f9597043.png" tvg-country="EE" tvg-content="Music" group-title="Estonia" tvg-name="Vantage Rock",Vantage Rock
 https://hls.vantagetv.ee/vrock_stream/index.m3u8
-#EXTINF:-1 tvg-id="VantageXmas.ee@SD" channel-id="VantageXmas.ee@SD" tvg-logo="logos/vantage-xmas-9e52b40e61f7fc486f8b.png" tvg-country="EE" tvg-content="Music" group-title="Estonia" tvg-name="Vantage Xmas",Vantage Xmas
+#EXTINF:-1 tvg-id="VantageXmas.ee@SD" channel-id="VantageXmas.ee@SD" tvg-logo="logos/vantage-xmas-9e52b40e61f7fc486f8b.png" tvg-country="EE" tvg-content="Music" tvg-language="eng" group-title="Estonia" tvg-name="Vantage Xmas",Vantage Xmas
 https://hls.lulzy.eu/vxmas_1080/index.m3u8
 #EXTINF:-1 tvg-id="4Music.fr@SD" tvg-language="fas" channel-id="4Music.fr@SD" tvg-logo="logos/4-music.png" tvg-country="FR" tvg-content="Music" group-title="France" tvg-name="4 Music",4 Music
 https://musichls.persiana.live/hls/stream.m3u8
@@ -786,7 +786,7 @@ https://musichls.persiana.live/hls/stream.m3u8
 https://4kuhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-language="fra" tvg-id="Action.fr@SD" channel-id="Action.fr@SD" tvg-logo="logos/action-540p.png" tvg-country="FR" tvg-content="Movies" group-title="France" tvg-name="Action",Action
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="AirConnectTV.fr@SD" channel-id="AirConnectTV.fr@SD" tvg-logo="logos/air-connect-tv-cef44f78ab79a3607b88.png" tvg-country="FR" tvg-content="Music" group-title="France" tvg-name="Air Connect TV",Air Connect TV
+#EXTINF:-1 tvg-id="AirConnectTV.fr@SD" channel-id="AirConnectTV.fr@SD" tvg-logo="logos/air-connect-tv-cef44f78ab79a3607b88.png" tvg-country="FR" tvg-content="Music" tvg-language="fra" group-title="France" tvg-name="Air Connect TV",Air Connect TV
 https://tv.airconnectradio.com/live.m3u8
 #EXTINF:-1 tvg-id="CineNanar.fr@SD" tvg-language="fra" channel-id="CineNanar.fr@SD" tvg-logo="logos/cine-nanar-1080p.png" tvg-country="FR" tvg-content="Movies" group-title="France" tvg-name="Cine Nanar",Cine Nanar
 https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
@@ -2008,11 +2008,11 @@ https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6
 http://hls.tmacaraibes.com/live/index.m3u8
 #EXTINF:-1 tvg-id="TurkmenOwazy.tm@SD" tvg-language="tuk" channel-id="TurkmenOwazy.tm@SD" tvg-logo="logos/turkmen-owazy-280815816e.png" tvg-country="TM" tvg-content="Music" group-title="International" tvg-name="Turkmen Owazy",Turkmen Owazy
 https://alpha.tv.online.tm/hls/ch005.m3u8
-#EXTINF:-1 tvg-id="TvCarigso.bo@SD" channel-id="TvCarigso.bo@SD" tvg-logo="logos/tv-carigso-ecb6aadbb964b9acf232.png" tvg-country="BO" tvg-content="Music" group-title="International" tvg-name="Tv Carigso",Tv Carigso
+#EXTINF:-1 tvg-id="TvCarigso.bo@SD" channel-id="TvCarigso.bo@SD" tvg-logo="logos/tv-carigso-ecb6aadbb964b9acf232.png" tvg-country="BO" tvg-content="Music" tvg-language="spa" group-title="International" tvg-name="Tv Carigso",Tv Carigso
 https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCidade.cv@SD" tvg-language="und" channel-id="TVCidade.cv@SD" tvg-logo="logos/tv-cidade-0e0b8f944f.png" tvg-country="CV" tvg-content="Music" group-title="International" tvg-name="TV Cidade",TV Cidade
 https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8
-#EXTINF:-1 tvg-id="TVDugaPlus.rs@SD" channel-id="TVDugaPlus.rs@SD" tvg-logo="logos/international/tv-duga-480p-not-24-7.png" tvg-country="RS" tvg-content="Music" group-title="International" tvg-name="TV Duga+ [ ]",TV Duga+ [ ]
+#EXTINF:-1 tvg-id="TVDugaPlus.rs@SD" channel-id="TVDugaPlus.rs@SD" tvg-logo="logos/international/tv-duga-480p-not-24-7.png" tvg-country="RS" tvg-content="Music" tvg-language="und" group-title="International" tvg-name="TV Duga+ [ ]",TV Duga+ [ ]
 http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8
 #EXTINF:-1 tvg-id="TVCARiBCinema.sx@SD" tvg-language="eng;nld" channel-id="TVCARiBCinema.sx@SD" tvg-logo="logos/tvcarib-cinema-00d1d6c83c.png" tvg-country="SX" tvg-content="Movies" group-title="International" tvg-name="TVCARiB Cinema",TVCARiB Cinema
 https://cdn.mycloudstream.io/hls/live/broadcast/l3vslw4i/index.m3u8
@@ -2728,11 +2728,11 @@ https://online.tvimpact.live/hls/impact_tv.m3u8
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
 #EXTINF:-1 tvg-id="MagicTV.ro@SD" tvg-language="und" channel-id="MagicTV.ro@SD" tvg-logo="logos/magic-tv-romania-b0daf58fd7.png" tvg-country="RO" tvg-content="Music" group-title="Romania" tvg-name="Magic TV (Romania)",Magic TV (Romania)
 https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
-#EXTINF:-1 tvg-id="MoozDance.ro@HD" channel-id="MoozDance.ro@HD" tvg-logo="logos/mooz-dance.png" tvg-country="RO" tvg-content="Music" group-title="Romania" tvg-name="Mooz Dance",Mooz Dance
+#EXTINF:-1 tvg-id="MoozDance.ro@HD" channel-id="MoozDance.ro@HD" tvg-logo="logos/mooz-dance.png" tvg-country="RO" tvg-content="Music" tvg-language="ron" group-title="Romania" tvg-name="Mooz Dance",Mooz Dance
 http://91.235.165.117:8001/play/a07s/index.m3u8
-#EXTINF:-1 tvg-id="MoozHits.ro@SD" channel-id="MoozHits.ro@SD" tvg-logo="logos/international/mooz-hits.png" tvg-country="RO" tvg-content="Music" group-title="Romania" tvg-name="Mooz Hits",Mooz Hits
+#EXTINF:-1 tvg-id="MoozHits.ro@SD" channel-id="MoozHits.ro@SD" tvg-logo="logos/international/mooz-hits.png" tvg-country="RO" tvg-content="Music" tvg-language="ron" group-title="Romania" tvg-name="Mooz Hits",Mooz Hits
 http://91.235.165.117:8001/play/a06g/index.m3u8
-#EXTINF:-1 tvg-id="MoozRo.ro@SD" channel-id="MoozRo.ro@SD" tvg-logo="logos/international/mooz-ro.png" tvg-country="RO" tvg-content="Music" group-title="Romania" tvg-name="Mooz Ro!",Mooz Ro!
+#EXTINF:-1 tvg-id="MoozRo.ro@SD" channel-id="MoozRo.ro@SD" tvg-logo="logos/international/mooz-ro.png" tvg-country="RO" tvg-content="Music" tvg-language="ron" group-title="Romania" tvg-name="Mooz Ro!",Mooz Ro!
 http://91.235.165.117:8001/play/a06f/index.m3u8
 #EXTINF:-1 tvg-id="MusicChannel.ro@SD" channel-id="MusicChannel.ro@SD" tvg-language="und" tvg-logo="logos/music-channel-sd-576i-871cba0ea5849f458362.png" tvg-country="RO" tvg-content="Music" group-title="Romania" tvg-name="Music Channel",Music Channel
 http://91.235.165.117:8001/play/a01u/index.m3u8
