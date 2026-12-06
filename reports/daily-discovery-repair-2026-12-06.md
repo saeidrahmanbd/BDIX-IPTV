@@ -154,3 +154,5 @@ Workflow run: [#47589986877](https://github.com/saeidrahmanbd/BDIX-IPTV/actions/
 
 - The legacy International reorganization helper now refuses to rewrite a playlist containing `New Channels` or `New Backups`; it leaves the file byte-for-byte unchanged rather than promoting or deleting manual-review rows.
 - International discovery now rejects radio-only services explicitly, in addition to VOD, one-off, non-TV and non-Movies/Music candidates.
+
+CI follow-up — latest repair commit: `ae56e28`. The regression suite now also verifies that legacy queue rows are left byte-for-byte unchanged by the reorganization helper and that radio-only services are excluded. Awaiting fresh checks on this revision.
