@@ -1,0 +1,92 @@
+name: IPTV-only Logo Repair (Scoped PR Run)
+
+on:
+  push:
+    branches:
+      - manual-queue-reconciliation-20261206
+    paths:
+      - .github/workflows/iptv-only-logo-repair.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iptv-only-logo-repair-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  repair:
+    if: github.ref == 'refs/heads/manual-queue-reconciliation-20261206'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.ref }}
+          fetch-depth: 20
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+
+      - name: Install logo repair dependencies
+        run: python -m pip install --disable-pip-version-check -r docs/requirements.txt
+
+      - name: Repair IPTV-Playlist.m3u only (no generated fallback art)
+        shell: bash
+        run: |
+          set -euo pipefail
+          PYTHONPATH=scripts python - <<'PY'
+          import json
+          from pathlib import Path
+          import repair_playlist_logos as repair
+
+          registry_path = Path("reports/logo-source-registry.json")
+          original_registry = json.loads(registry_path.read_text(encoding="utf-8"))
+
+          # Explicitly constrain this run to the requested playlist.
+          repair.PLAYLISTS = ["IPTV-Playlist.m3u"]
+          repair.ALLOW_GENERATED_FALLBACKS = False
+
+          # Do not retire/delete assets that may still be referenced by the
+          # separately maintained International playlist.
+          repair.replace_orphaned_generated_fallback_assets = lambda *args, **kwargs: []
+
+          repair.main()
+
+          # Preserve every non-IPTV provenance record byte-for-byte in meaning.
+          repaired_registry = json.loads(registry_path.read_text(encoding="utf-8"))
+          merged_registry = {
+              key: value for key, value in original_registry.items()
+              if not key.startswith("IPTV-Playlist.m3u|")
+          }
+          merged_registry.update({
+              key: value for key, value in repaired_registry.items()
+              if key.startswith("IPTV-Playlist.m3u|")
+          })
+          registry_path.write_text(
+              json.dumps(merged_registry, ensure_ascii=False, indent=2) + "\n",
+              encoding="utf-8",
+          )
+          PY
+
+      - name: Enforce IPTV-only change scope
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --exit-code -- International-Playlist.m3u
+          git add IPTV-Playlist.m3u logos/ reports/logo-source-registry.json reports/playlist-logo-repair-results.md
+          git diff --cached --name-only | while IFS= read -r path; do
+            case "$path" in
+              IPTV-Playlist.m3u|logos/*|reports/logo-source-registry.json|reports/playlist-logo-repair-results.md) ;;
+              *) echo "::error::Unexpected staged path: $path"; exit 1 ;;
+            esac
+          done
+          if git diff --cached --quiet; then
+            echo "No authentic logo repairs were available."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Repair verified IPTV playlist logos only [manual-logo-repair]"
+          git push origin HEAD:refs/heads/manual-queue-reconciliation-20261206
