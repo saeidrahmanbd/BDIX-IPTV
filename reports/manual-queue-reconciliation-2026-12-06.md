@@ -24,7 +24,7 @@ Foreign services were moved from India-specific groups to `International` where 
 
 Seven new international classifications were supported by channel/provider evidence: HTV, Latin Zone TV, Persiana Kore, Surena TV, Tjil TV, TV Exitos and ZICO TV. Bang Bang TV and Tensions TV were identified as English-language movie services and assigned `tvg-content="Movies"`.
 
-Four newly imported non-Bangladeshi news candidates were removed under the playlist policy: Malappuram Cable Vision, Nattuvartha, Kasargod Vision and Ishtar TV. Zodiak TV remains in `Review` pending genre verification.
+Four newly imported non-Bangladeshi news candidates were removed under the playlist policy: Malappuram Cable Vision, Nattuvartha, Kasargod Vision and Ishtar TV. Permanently banned PowerTürk TV was also removed from the IPTV playlist. Zodiak TV remains in `Review` pending genre verification.
 
 ## Metadata repair
 
@@ -44,7 +44,7 @@ Metadata was reconciled using the IPTV-org channel and feed catalogue, the repos
 | `tvg-logo` | 40 | 42 | No suitable local asset identified; left blank |
 | `tvg-country` | 47 | 61 | Country of broadcast/origin not established; left blank |
 | `tvg-language` | 0 | 18 | Remaining gaps are in manual Review/New Channels queues |
-| `tvg-content` | 137 | 380 | No reliable channel category; left blank |
+| `tvg-content` | 136 | 379 | No reliable channel category; left blank |
 
 The remaining gaps are deliberate evidence gates, not claims that every field is mandatory in the M3U convention. In particular, a blank `tvg-id` does not mean a stream is broken; it means a trustworthy guide identity has not been established.
 
@@ -61,7 +61,7 @@ The remaining gaps are deliberate evidence gates, not claims that every field is
 - Canonical group order: Bangladesh → Indian Bangla → Indian Movies → Indian Music → Indian Entertainment → Pakistani → Sports → International → Documentaries → Kids → Religious → Backup → New Channels → Review.
 - Each group occupies one contiguous block.
 - Channel rows are naturally alphabetized within each group.
-- Active primary numbering is sequential from **1 to 1,117**. Backup, Review and New Channels remain unnumbered.
+- Active primary numbering is sequential from **1 to 1,116**. Backup, Review and New Channels remain unnumbered.
 - All retained stream URLs were preserved.
 - No duplicate stream URL strings were found.
 - `New Backups` is empty; `New Channels` contains only Rana Cable TV.
@@ -70,17 +70,17 @@ The remaining gaps are deliberate evidence gates, not claims that every field is
 
 | Check | Result |
 |---|---:|
-| Total entries | 1,825 |
-| Active primary entries | 1,117 |
+| Total entries | 1,824 |
+| Active primary entries | 1,116 |
 | Backup | 560 |
 | Review | 147 |
 | New Channels | 1 |
 | New Backups | 0 |
-| Primary numbering | 1–1,117, contiguous |
+| Primary numbering | 1–1,116, contiguous |
 | Contiguous group blocks | Pass |
 | Natural A–Z group sorting | Pass |
 | Duplicate stream URLs | 0 |
-| Referenced local logo files | 1,783; all 1,783 targets exist in the branch tree |
+| Referenced local logo files | 1,782; all 1,782 targets exist in the branch tree |
 | Stream endpoint tests | Not run; owner confirmed imported streams play |
 
 ## CI note
