@@ -131,6 +131,7 @@ Workflow run: [#47589986877](https://github.com/saeidrahmanbd/BDIX-IPTV/actions/
 - The International registry and its independent group-order contract now include `New Channels` and `New Backups`. Existing EXTINF/URL rows, groups and relative order are preserved; only the registry header is extended.
 - Discovery and validators now preserve pre-run row order and do not consolidate or alphabetically rewrite existing blocks.
 - Strict Movies/Music checks are applied to new International rows only. Existing legacy entries are not reclassified by discovery or by a health-only validation run without a baseline.
+- International stream health accepts the two queues, preserves their rows, and does not auto-promote or retire queue-origin entries. Existing row order within each group is preserved.
 - New tests cover queue routing, CTV/Busuioc Music classification, represented-identity backups, queue validation, relative-order preservation, legacy-row health validation and the permanent group-order contract.
 - Push and workflow-run callbacks cannot bypass the daily guard to start production writers; discovery, health and maintenance writers require an authorized schedule or workflow-dispatch event plus the guard. The watchdog remains the recovery dispatcher.
 - The maintenance heredoc syntax error is corrected without bypassing the protected-stream safeguards.

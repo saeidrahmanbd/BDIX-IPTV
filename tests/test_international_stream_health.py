@@ -322,7 +322,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertIn('group-title="Review"', output)
         self.assertNotEqual(events[0]["action"], "restored-to-backup")
 
-    def test_requeued_channel_updates_old_health_history_recovery_destination(self):
+    def test_new_channel_queue_row_is_never_auto_moved_or_promoted_by_health(self):
         url = "https://example.test/requeued-world-movie.m3u8"
         source = self.playlist(row(
             name="World Movie",
@@ -339,11 +339,11 @@ class InternationalStreamHealthTests(unittest.TestCase):
             "last_status": "fail", "removed": False,
         }}, "removed": []}
         output, history, events = apply(source, "fail", history, "2026-11-07")
-        self.assertIn('group-title="Review"', output)
+        self.assertIn('group-title="New Channels"', output)
         self.assertEqual(history["entries"][key]["original_group"], "New Channels")
         output, history, events = apply(output, "ok", history, "2026-11-08", status=200, reason="Media bytes received")
         self.assertIn('group-title="Review"', output)
-        self.assertNotEqual(events[0]["action"], "restored-to-primary")
+        self.assertEqual(events[0]["action"], "manual-queue-preserved")
 
     def test_third_consecutive_daily_failure_removes_row(self):
         output, history = self.playlist(row()), {}
@@ -645,7 +645,44 @@ class InternationalStreamHealthTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Duplicate stream URL"):
             health.validate_rendered_playlist(source)
 
-    def test_review_category_added_and_rows_sorted(self):
+    def test_new_discovery_queues_are_preserved_after_repeated_health_failures(self):
+        primary = row(name="World Movie", group="New Channels", url="https://example.test/new-primary.m3u8", extra='tvg-content="Movies" ')
+        alternate = row(name="World Movie", group="New Backups", url="https://example.test/new-alternate.m3u8", extra='tvg-content="Movies" ')
+        output, history = self.playlist(primary + alternate), {}
+        for day in range(7, 11):
+            output, history, events = apply(output, "fail", history, f"2026-11-{day:02d}")
+            self.assertIn('group-title="New Channels"', output)
+            self.assertIn('group-title="New Backups"', output)
+            self.assertIn("https://example.test/new-primary.m3u8", output)
+            self.assertIn("https://example.test/new-alternate.m3u8", output)
+            self.assertEqual([event["action"] for event in events], ["manual-queue-preserved", "manual-queue-preserved"])
+        output, history, events = apply(output, "ok", history, "2026-11-11", status=200, reason="Media bytes received")
+        self.assertIn('group-title="New Channels"', output)
+        self.assertIn('group-title="New Backups"', output)
+        self.assertEqual([event["action"] for event in events], ["manual-queue-preserved", "manual-queue-preserved"])
+
+    def test_verified_review_row_from_new_channel_queue_is_not_auto_promoted(self):
+        source = self.playlist(row(name="World Movie", group="Review", extra='tvg-content="Movies" '))
+        info, url = health.parse(source)[1][0][0], "https://example.test/live/test.m3u8"
+        key = health.stream_key(info, url)
+        history = {"entries": {key: {
+            "name": "World Movie", "tvg_id": "testmovie.us", "country": "US",
+            "original_group": "New Channels", "auto_review": True,
+            "consecutive_failures": 1, "last_checked_date": "2026-11-07",
+            "last_status": "fail", "removed": False,
+        }}, "removed": []}
+        output, _, events = apply(source, "ok", history, "2026-11-08", status=200, reason="Media bytes received")
+        self.assertIn('group-title="Review"', output)
+        self.assertEqual(events[0]["action"], "manual-queue-review-preserved")
+    def test_structural_validator_rejects_invalid_singular_new_backup_group(self):
+        source = (
+            "#EXTM3U\n"
+            '#PLAYLIST-STUDIO-CATEGORIES:["International","Review","New Backup","Backup"]\n'
+            + row(name="World Movie", group="International")
+        )
+        with self.assertRaisesRegex(ValueError, "invalid singular New Backup group"):
+            health.validate_rendered_playlist(source)
+    def test_review_category_added_and_existing_row_order_preserved(self):
         source = (
             "#EXTM3U\n"
             '#PLAYLIST-STUDIO-CATEGORIES:["International Movies","New Channels","New Backups","Backup"]\n'
@@ -655,7 +692,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         output, _, _ = apply(source, "ok", {}, "2026-11-07", status=200, reason="Media bytes received")
         reg = next(x for x in output.splitlines() if x.startswith("#PLAYLIST-STUDIO-CATEGORIES:"))
         self.assertIn('"Review"', reg)
-        self.assertLess(output.index("Alpha Movie"), output.index("Zed Movie"))
+        self.assertLess(output.index("Zed Movie"), output.index("Alpha Movie"))
 
 
     def test_recovery_accounting_accepts_repeated_stream_fingerprints_without_losing_row_counts(self):
@@ -699,8 +736,8 @@ if __name__ == "__main__":
 
     def test_adult_entries_are_never_moved_to_review_or_removed(self):
         source = (
-            "#EXTM3U\\n"
-            '#PLAYLIST-STUDIO-CATEGORIES:["Adult","Review","New Channels","New Backups","Backup"]\\n'
+            "#EXTM3U\n"
+            '#PLAYLIST-STUDIO-CATEGORIES:["Adult","Review","New Channels","New Backups","Backup"]\n'
             + row(name="Protected Adult", group="Adult", url="https://example.test/adult/live.m3u8")
         )
         output, history = source, {}
@@ -715,8 +752,97 @@ if __name__ == "__main__":
 
     def test_adult_origin_already_in_review_is_restored_and_protected(self):
         source = (
-            "#EXTM3U\\n"
-            '#PLAYLIST-STUDIO-CATEGORIES:["Adult","Review","New Channels","New Backups","Backup"]\\n'
+            "#EXTM3U\n"
+            '#PLAYLIST-STUDIO-CATEGORIES:["Adult","Review","New Channels","New Backups","Backup"]\n'
+            + row(name="Legacy Adult", group="Review", url="https://example.test/adult/legacy.m3u8")
+        )
+        key = health.stream_key(
+            health.parse(source)[1][0][0],
+            "https://example.test/adult/legacy.m3u8",
+        )
+        history = {"entries": {key: {
+            "name": "Legacy Adult", "tvg_id": "testmovie.us", "country": "US",
+            "original_group": "Adult", "auto_review": True,
+            "consecutive_failures": 2, "last_checked_date": "2026-11-06",
+            "last_status": "fail", "removed": False,
+        }}, "removed": []}
+        output, history, events = apply(source, "fail", history, "2026-11-07")
+        self.assertIn('group-title="Adult"', output)
+        self.assertIn("https://example.test/adult/legacy.m3u8", output)
+        self.assertEqual(events[0]["action"], "restored-protected-adult")
+        self.assertFalse(history["entries"][key]["removed"])
+
+        source = (
+            "#EXTM3U\n"
+            '#PLAYLIST-STUDIO-CATEGORIES:["International Movies","New Channels","New Backups","Backup"]\n'
+            + row(name="Zed Movie", url="https://example.test/z.m3u8")
+            + row(name="Alpha Movie", url="https://example.test/a.m3u8")
+        )
+        output, _, _ = apply(source, "ok", {}, "2026-11-07", status=200, reason="Media bytes received")
+        reg = next(x for x in output.splitlines() if x.startswith("#PLAYLIST-STUDIO-CATEGORIES:"))
+        self.assertIn('"Review"', reg)
+        self.assertLess(output.index("Zed Movie"), output.index("Alpha Movie"))
+
+
+    def test_recovery_accounting_accepts_repeated_stream_fingerprints_without_losing_row_counts(self):
+        source = self.playlist(
+            row(name="Repeated Movie", group="Review", url="https://example.test/repeated.m3u8")
+            + row(name="Repeated Movie", group="Review", url="https://example.test/repeated.m3u8")
+        )
+        info, url = health.parse(source)[1][0][0], "https://example.test/repeated.m3u8"
+        key = health.stream_key(info, url)
+        updated = self.playlist(
+            row(name="Repeated Movie", group="International Movies", url=url)
+            + row(name="Repeated Movie", group="International Movies", url=url)
+        )
+        events = [
+            {"stream_key": key, "state": "ok", "action": "restored-to-primary",
+             "group_before": "Review", "group_after": "International Movies", "name": "Repeated Movie"},
+            {"stream_key": key, "state": "ok", "action": "restored-to-primary",
+             "group_before": "Review", "group_after": "International Movies", "name": "Repeated Movie"},
+        ]
+        report = health.build_report(events, {"entries": {}}, "2026-11-25", "2026-11-25T00:00:00+00:00", 2)
+        accounting = health.validate_recovery_accounting(source, updated, events, report)
+        self.assertEqual(accounting["recovered"], 2)
+
+    def test_recovery_accounting_rejects_unaccounted_duplicate_row_departure(self):
+        source = self.playlist(
+            row(name="Repeated Movie", group="Review", url="https://example.test/repeated.m3u8")
+            + row(name="Repeated Movie", group="Review", url="https://example.test/repeated.m3u8")
+        )
+        info, url = health.parse(source)[1][0][0], "https://example.test/repeated.m3u8"
+        key = health.stream_key(info, url)
+        updated = self.playlist(row(name="Repeated Movie", group="International Movies", url=url))
+        events = [{"stream_key": key, "state": "ok", "action": "restored-to-primary",
+                   "group_before": "Review", "group_after": "International Movies", "name": "Repeated Movie"}]
+        report = health.build_report(events, {"entries": {}}, "2026-11-25", "2026-11-25T00:00:00+00:00", 2)
+        with self.assertRaisesRegex(ValueError, "not fully accounted"):
+            health.validate_recovery_accounting(source, updated, events, report)
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+    def test_adult_entries_are_never_moved_to_review_or_removed(self):
+        source = (
+            "#EXTM3U\n"
+            '#PLAYLIST-STUDIO-CATEGORIES:["Adult","Review","New Channels","New Backups","Backup"]\n'
+            + row(name="Protected Adult", group="Adult", url="https://example.test/adult/live.m3u8")
+        )
+        output, history = source, {}
+        for day in range(7, 11):
+            output, history, events = apply(output, "fail", history, f"2026-11-{day:02d}")
+            self.assertIn('group-title="Adult"', output)
+            self.assertNotIn('group-title="Review"', output)
+            self.assertIn("https://example.test/adult/live.m3u8", output)
+            self.assertFalse(next(iter(history["entries"].values()))["removed"])
+            self.assertEqual(events[0]["action"], "protected-adult-diagnostic")
+            self.assertEqual(events[0]["streak"], 0)
+
+    def test_adult_origin_already_in_review_is_restored_and_protected(self):
+        source = (
+            "#EXTM3U\n"
+            '#PLAYLIST-STUDIO-CATEGORIES:["Adult","Review","New Channels","New Backups","Backup"]\n'
             + row(name="Legacy Adult", group="Review", url="https://example.test/adult/legacy.m3u8")
         )
         key = health.stream_key(
