@@ -130,10 +130,7 @@ AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS = {
     "kiddomatix": ("https://cc-le0kohm4qt3mk.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-le0kohm4qt3mk/OTM/OTM_KiddoMatix-SCTE_SAMSUNG/playlist.m3u8", "Kids"),
     "channel24": ("https://tvsen6.aynaott.com/YrVDF8gujkdh/index.m3u8", "Bangladesh"),
     "zbcartoon": ("https://server.zillarbarta.com/zbcatun/video.m3u8", "Kids"),
-    # Exact policy quarantines: Indian Religious channels are excluded, including Islamic feeds.
-    "channelwin": ("https://cdn.pishow.tv/ott/live/229/master.m3u8", "Religious"),
-    "fgnchannel": ("http://103.175.73.12:8080/live/856/856_0.m3u8", "Religious"),
-    "iplustv": ("https://5dd3981940faa.streamlock.net/iplustv/iplustv/chunklist_w1445132565.m3u8", "Religious"),
+    # Salam Bangla remains unclassified until its religious programming is source-verified.
     "salambangla": ("http://115.187.41.216:8080/hls/salambangla/index.m3u8", "Religious"),
 }
 
@@ -218,7 +215,10 @@ def authorized_review_to_primary_target(
 # Explicit owner-approved one-time Backup promotions for the 2026-12-06 master-playlist curation.
 AUTHORIZED_BACKUP_MIGRATIONS.update({
     "channels": ("https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8", "Bangladesh"),
-    "ddyadagiri": ("https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/c89fa6d6f5864ac29670d6f91cb7e32a/index.m3u8", "Indian Entertainment"),
+    "ddyadagiri": [
+        ("https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/c89fa6d6f5864ac29670d6f91cb7e32a/index.m3u8", "Indian Entertainment"),
+        ("https://fta.ektv.in/live/678/master.m3u8", "Review"),
+    ],
     "deshbanglatv": ("https://play-gencdn.easypecker.com/gencdn/glaxytv/index.m3u8", "Bangladesh"),
     "eurosport1": ("http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8", "Sports"),
     "matribhumi": ("https://live.playmax.live/matribhumi/index.m3u8", "Bangladesh"),
@@ -228,12 +228,25 @@ AUTHORIZED_BACKUP_MIGRATIONS.update({
     "setantasport": ("http://217.174.225.146/hls/ch004_720/index.m3u8", "Sports"),
     "sport1": ("http://212.102.38.45/live/test_sport1_25p/playlist.m3u8", "Sports"),
     "sport2": ("http://212.102.38.45/live/test_sport_2/playlist.m3u8", "Sports"),
+    # Unpaired Backup identities are preserved in Review until verified/promoted.
+    "beinsports": [
+        ("http://ua.online24.pm/play/1101/350B326FB34F4B8/video.m3u8", "Review"),
+        ("https://tvsen6.aynaott.com/beinsports/index.m3u8", "Review"),
+    ],
+    "channel24": ("https://tvsen6.aynaott.com/YrVDF8gujkdh/index.m3u8", "Review"),
+    "choppertown": ("https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8", "Review"),
+    "radionorbatv": ("https://stream12.xdevel.com/video0s975885-2349/stream/playlist_dvr.m3u8", "Review"),
+    "sanandatv": ("http://115.187.41.216:8080/sanandatv.ts", "Review"),
+    "tvm3": ("http://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8", "Review"),
+    "gtv": ("https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8", "Review"),
 })
 AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
     "channels": "Backup", "ddyadagiri": "Backup", "deshbanglatv": "Backup",
     "eurosport1": "Backup", "matribhumi": "Backup", "peacetvenglish": "Backup",
     "peacetvurdu": "Backup", "pitaaramovies": "Backup", "setantasport": "Backup",
     "sport1": "Backup", "sport2": "Backup",
+    "beinsports": "Backup", "channel24": "Backup", "choppertown": "Backup",
+    "radionorbatv": "Backup", "sanandatv": "Backup", "tvm3": "Backup",
 })
 AUTHORIZED_NEW_CHANNEL_PROMOTIONS = {
     "acetv": ("https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8", "International"),
