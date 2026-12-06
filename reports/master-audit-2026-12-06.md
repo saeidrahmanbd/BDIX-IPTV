@@ -78,7 +78,12 @@ Additional primary metadata checks:
 
 ## Backup identity review
 
-Nineteen Backup rows do not have an exact `tvg-id` match in the primary groups. This is a review flag, not proof that the entries are invalid: some may be alternate regional feeds or may have a legitimate identity mismatch. They remain in Backup pending channel-by-channel identity verification. Backup rows are not automatically deleted or promoted.
+Nineteen Backup rows do not have an exact `tvg-id` match in the primary groups. This is a review flag, not proof that the entries are invalid:
+
+- **10 entries** have a same-name primary under a different ID (8 unique names): Amar Bangla, Channel S (three alternate rows), Discovery, G Series Drama, Matribhumi TV, Peace TV Urdu, Sony Entertainment and Star Plus.
+- **9 entries** have no same-name primary (8 unique names): beIN SPORTS (two rows), Channel 24, Choppertown, Radio Norba TV, Sananda TV, Sport 1, Sport 2 and TVM3.
+
+These are identity-review candidates, not automatic promotion instructions. Country, language, channel identity and programme type need confirmation before any move. All remain in Backup. Backup rows are not automatically deleted or promoted.
 
 ## Stream duplicate verification
 
