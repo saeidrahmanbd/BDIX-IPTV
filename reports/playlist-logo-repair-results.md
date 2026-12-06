@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-12-06 16:16 UTC**  
+Run time: **2026-12-06 16:41 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -9,15 +9,14 @@ Historical mapping index: loaded 336 historical name mappings
 
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 1613 | 1 | 4 | 0 | 0 | 0 | 0 | 0 | 4 |
-| International-Playlist.m3u | 4153 | 1 | 16 | 7 | 374 | 397 | 0 | 0 | 23 |
+| IPTV-Playlist.m3u | 1613 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 4 |
+| International-Playlist.m3u | 4153 | 0 | 16 | 7 | 374 | 397 | 0 | 0 | 23 |
 
 ## Repair log
 
 | Playlist | Line | Channel | Previous logo | Replacement | Source | Attribution | Result |
 |---|---:|---|---|---|---|---|---|
 | IPTV-Playlist.m3u | 1661 | Heritage+ | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1673 | History2 | (missing) | history2-f33d5987d7729a805ebd.png | [Exact external logo asset](https://commons.wikimedia.org/wiki/File:History2_logo_(2022).svg) | Wikimedia Commons public-domain text logo; A+E Networks attribution and trademark notice retained. — https://commons.wikimedia.org/wiki/Template:PD-textlogo | replaced |
 | IPTV-Playlist.m3u | 1741 | Xplore | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 1797 | Mattel Jr. | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 1879 | Al-Ataba Al-Alawiya Quran TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
@@ -44,7 +43,6 @@ Historical mapping index: loaded 336 historical name mappings
 | International-Playlist.m3u | 6146 | TV 21 International | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 6358 | Первый Музыкальный RU BY | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 8303 | Heritage+ | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 8307 | History2 | (missing) | history2-f33d5987d7729a805ebd.png | Reused repaired exact-name logo |  | replaced |
 | International-Playlist.m3u | 8313 | True History | (missing) | (none) | IPTV-org exact unique channel name: TrueHistory.us |  | Download/validation failed: HTTP Error 403: Forbidden |
 | International-Playlist.m3u | 8313 | True History | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 8319 | Xplore | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
