@@ -39,7 +39,9 @@ def safe_url(url):
 class TraceRedirect(HTTPRedirectHandler):
     def __init__(self): super().__init__(); self.chain=[]
     def redirect_request(self, req, fp, code, msg, headers, newurl):
-        self.chain.append({"status":code,"from":safe_url(req.full_url),"to":safe_url(newurl)})
+        self.chain.append({"status":code,"from":safe_url(req.full_url),"to":safe_url(newurl),
+                           "from_url_sha256":hashlib.sha256(req.full_url.encode()).hexdigest(),
+                           "to_url_sha256":hashlib.sha256(newurl.encode()).hexdigest()})
         return super().redirect_request(req,fp,code,msg,headers,newurl)
 
 def get(url,headers=None,limit=MAX_MANIFEST):
@@ -109,8 +111,9 @@ def select_targets():
 def probe(row):
     started=time.monotonic()
     out={"name":row["name"],"id":row["id"],"group":row["group"],"country":row["country"],
-         "source":safe_url(row["url"]),"host":urlsplit(row["url"]).hostname or "",
-         "http_status":0,"final_url":"","redirect_chain":[],"manifest_type":"unknown",
+         "source":safe_url(row["url"]),"source_url_sha256":hashlib.sha256(row["url"].encode()).hexdigest(),
+         "host":urlsplit(row["url"]).hostname or "",
+         "http_status":0,"final_url":"","final_url_sha256":"","redirect_chain":[],"manifest_type":"unknown",
          "variant_count":0,"variant_urls":[],"media_sequence":None,"segment_count":0,
          "segments":[],"manifest_sha256":"","status":"uncertain","error":""}
     a=attrs(row["info"]); headers={}
@@ -118,7 +121,8 @@ def probe(row):
         if a.get(k): headers[h]=a[k]
     try:
         st,data,final,hdr,chain=get(row["url"],headers)
-        out.update(http_status=st,final_url=safe_url(final),redirect_chain=chain,manifest_sha256=hashlib.sha256(data).hexdigest())
+        out.update(http_status=st,final_url=safe_url(final),final_url_sha256=hashlib.sha256(final.encode()).hexdigest(),
+                   redirect_chain=chain,manifest_sha256=hashlib.sha256(data).hexdigest())
         if not data: out["error"]="empty response"; return done(out,started)
         ok,variants,segs,seq,durs=parse_hls(data,final)
         ctype=hdr.get("Content-Type","").casefold()
@@ -133,7 +137,9 @@ def probe(row):
                 try:
                     vst,child,cf,vhdr,vchain=get(variant,headers)
                     cok,cv,cs,cseq,cdurs=parse_hls(child,cf)
-                    out["variant_urls"].append({"url":safe_url(variant),"final_url":safe_url(cf),"redirect_chain":vchain,"http_status":vst,"manifest_sha256":hashlib.sha256(child).hexdigest(),"media_sequence":cseq})
+                    out["variant_urls"].append({"url":safe_url(variant),"final_url":safe_url(cf),
+                        "final_url_sha256":hashlib.sha256(cf.encode()).hexdigest(),"redirect_chain":vchain,
+                        "http_status":vst,"manifest_sha256":hashlib.sha256(child).hexdigest(),"media_sequence":cseq})
                     if vst<400 and cok and cs:
                         all_samples.extend((u,cf,cseq) for u in cs[-MAX_SEGMENTS:])
                     elif cv:
@@ -183,10 +189,14 @@ def pair_evidence(rows):
                 ah={x["sha256"] for x in a["segments"] if "sha256" in x}
                 bh={x["sha256"] for x in b["segments"] if "sha256" in x}
                 common=sorted(ah & bh)
+                ca=[(x.get("status"),x.get("from_url_sha256"),x.get("to_url_sha256")) for x in a["redirect_chain"]]
+                cb=[(x.get("status"),x.get("from_url_sha256"),x.get("to_url_sha256")) for x in b["redirect_chain"]]
                 pairs.append({"channel":a["name"],"id":a["id"],"source_a":a["source"],"source_b":b["source"],
                   "shared_segment_hashes":len(common),"shared_hashes":common,
-                  "same_final_manifest":a["final_url"]==b["final_url"] and bool(a["final_url"]),
+                  "same_source_url_exact":bool(a["source_url_sha256"] and a["source_url_sha256"]==b["source_url_sha256"]),
+                  "same_final_url_exact":bool(a["final_url_sha256"] and a["final_url_sha256"]==b["final_url_sha256"]),
                   "same_manifest_hash":bool(a["manifest_sha256"] and a["manifest_sha256"]==b["manifest_sha256"]),
+                  "same_redirect_chain_exact":bool(ca and cb and ca==cb),
                   "verdict":"Strong duplicate evidence" if len(common)>=3 else "Possible overlap; insufficient to conclude" if common else "No sampled overlap; not proof of independent programming"})
     return pairs
 
@@ -218,9 +228,9 @@ def main():
       f"- Playlist blob SHA: {payload['playlist_blob_sha']}",f"- Entries verified: **{len(results)}**",
       f"- Pair comparisons: **{len(pairs)}**","", "## Probe outcomes","",
       "| Outcome | Entries |","|---|---:|"]+[f"| {k} | {v} |" for k,v in sorted(counts.items())]
-    lines += ["","## Pair-by-pair comparison","","| Channel | Source A | Source B | Shared segment hashes | Final manifest same | Verdict |","|---|---|---|---:|---|---|"]
+    lines += ["","## Pair-by-pair comparison","","| Channel | Source A | Source B | Shared segment hashes | Exact final URL | Same manifest bytes | Same redirect chain | Verdict |","|---|---|---|---:|---|---|---|---|"]
     for p in pairs:
-        lines.append("| "+" | ".join([p["channel"],p["source_a"],p["source_b"],str(p["shared_segment_hashes"]),str(p["same_final_manifest"]),p["verdict"]])+" |")
+        lines.append("| "+" | ".join([p["channel"],p["source_a"],p["source_b"],str(p["shared_segment_hashes"]),str(p["same_final_url_exact"]),str(p["same_manifest_hash"]),str(p["same_redirect_chain_exact"]),p["verdict"]])+" |")
     lines += ["","## Per-entry evidence","","| Channel | Source | HTTP | Redirect hops | Manifest | Segments sampled | Error |","|---|---|---:|---:|---|---:|---|"]
     for r in results:
         lines.append("| "+" | ".join([r["name"],r["source"],str(r["http_status"]),str(len(r["redirect_chain"])),r["manifest_type"],str(r["segment_count"]),r["error"].replace("|","/")])+" |")
