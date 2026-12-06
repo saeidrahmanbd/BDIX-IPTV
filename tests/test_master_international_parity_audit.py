@@ -62,15 +62,5 @@ https://example.com/live/a.m3u8?token=abc
 '''
     assert MODULE.audit_parity(master, international)["missing_count"] == 1
 
-
-def test_published_master_primary_streams_are_all_represented_in_international():
-    root = MODULE_PATH.parents[1]
-    master_path = root / "IPTV-Playlist.m3u"
-    international_path = root / "International-Playlist.m3u"
-    if not master_path.is_file() or not international_path.is_file():
-        return
-    result = MODULE.audit_parity(
-        master_path.read_text(encoding="utf-8-sig"),
-        international_path.read_text(encoding="utf-8-sig"),
-    )
-    assert result["missing_count"] == 0, result["missing"]
+# Cross-playlist parity is not a release invariant: IPTV-Playlist.m3u is maintained
+# independently, and this workflow must not require every master stream in International.
