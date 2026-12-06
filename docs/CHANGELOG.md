@@ -8,20 +8,12 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 ### 2026-12-06 — `IPTV-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **6**
-- Stream URLs added / removed: **0 / 7**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **0 / 2**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
-
-Removed channel identities (up to 10):
-- Autentic Adventure Earth
-- Escape TV
-- Robot Wars by Mech+
-- Survivor
-- Watch Mojo
-- WeatherSpy (India)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-06 — `International-Playlist.m3u`
