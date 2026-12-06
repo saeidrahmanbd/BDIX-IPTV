@@ -4026,26 +4026,6 @@ http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 https://freem3u.xyz/api/live/play.m3u8?vid=91
 #EXTINF:-1 tvg-id="VinhLongTV3.vn@SD" tvg-language="vie" channel-id="VinhLongTV3.vn@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vinh-long-tv-3-31bea4254b.png" tvg-country="VN" tvg-content="Movies" group-title="Vietnam" tvg-name="Vinh Long TV 3",Vinh Long TV 3
 https://dethich.pw/thvl3/index.m3u8
-#EXTINF:-1 tvg-id="PitaaraMovies.in@SD" tvg-name="Pitaara Movies" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pitaara-720p-b8ea7f3162.png" tvg-chno="170" channel-id="PitaaraMovies.in@SD" tvg-country="IN" tvg-language="pan" group-title="International",Pitaara Movies
-https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8?
-#EXTINF:-1 tvg-id="SetantaSports.intl" tvg-name="Setanta Sport" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/setanta-sports-1-eurasia.png" tvg-chno="631" channel-id="SetantaSports.intl" tvg-country="INT" tvg-language="eng" group-title="International",Setanta Sport
-http://217.174.225.146/hls/ch004_720/index.m3u8
-#EXTINF:-1 tvg-id="AVAFamily.ir" tvg-name="Ava Family" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ava-family.png" tvg-chno="856" channel-id="AVAFamily.ir" tvg-country="IR" tvg-language="fas" group-title="International",Ava Family
-https://familyhls.avatv.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="BarazaTV.gr@SD" tvg-name="Baraza TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/baraza-tv-1080p.png" tvg-chno="858" channel-id="BarazaTV.gr@SD" tvg-country="GR" tvg-language="ell" group-title="International",Baraza TV
-https://eco.streams.ovh:8081/barazatv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/generations-tv-fr.png" tvg-id="GenerationsTV.fr" tvg-name="Generations TV" tvg-chno="860" channel-id="GenerationsTV.fr" tvg-country="FR" tvg-language="fra" group-title="International",Generations TV
-https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/latin-zone-tv-us.png" tvg-id="custom.latinzonetv" tvg-name="Latin Zone TV" tvg-chno="863" channel-id="custom.latinzonetv" tvg-country="US" tvg-language="spa" group-title="International",Latin Zone TV
-https://cdn.streamingcpanel.com:3784/live/latinzonetvlive.m3u8
-#EXTINF:-1 tvg-id="RougeTV.ch@SD" tvg-name="Rouge TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/unused/rouge-tv-switzerland.png" tvg-chno="870" channel-id="RougeTV.ch@SD" tvg-country="CH" tvg-language="fra" group-title="International",Rouge TV
-https://rougetv.vedge.infomaniak.com/livecast/rougetv/playlist.m3u8
-#EXTINF:-1 tvg-id="SurenaTV.cl@SD" tvg-name="Surena TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/unused/surena-tv-063c25a727.png" tvg-chno="872" channel-id="SurenaTV.cl@SD" tvg-country="CL" tvg-language="spa" group-title="International",Surena TV
-https://vs20.live.opencaster.com/surenatv_187f915a/index.m3u8
-#EXTINF:-1 tvg-id="TarafTV.ro@SD" tvg-name="Taraf TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/taraf-tv-ro.png" tvg-chno="873" channel-id="TarafTV.ro@SD" tvg-country="RO" tvg-language="ron" group-title="International",Taraf TV
-https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8
-#EXTINF:-1 tvg-id="BangBangTV" tvg-name="Bang Bang TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bang-bang-tv.png" tvg-chno="1021" channel-id="BangBangTV" tvg-country="US" tvg-language="eng" group-title="International",Bang Bang TV
-https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6a98fce2-bf4c-4bfb-91f4-c43851bb3801/manifest.m3u8
 #EXTINF:-1 tvg-id="00sReplay.us@SD" channel-id="00sReplay.us@SD" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/00s-replay.png" tvg-country="US" tvg-content="Movies" group-title="Review" tvg-name="00s Replay",00s Replay
 https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
 #EXTINF:-1 tvg-id="1HDMusicTelevision.ru@HD" tvg-language="rus" channel-id="1HDMusicTelevision.ru@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/1hd-music-television-1080p-f2f072fd85.png" tvg-country="RU" tvg-content="Music" group-title="Review" tvg-name="1HD Music Television",1HD Music Television
@@ -8281,6 +8261,26 @@ http://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
 https://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
 #EXTINF:-1 tvg-name="Vintage Radio Tv" tvg-chno="1029" group-title="International",Vintage Radio Tv
 https://5f22d76e220e1.streamlock.net/vintageradiotv/vintageradiotv/playlist.m3u8
+#EXTINF:-1 tvg-id="PitaaraMovies.in@SD" tvg-name="Pitaara Movies" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pitaara-720p-b8ea7f3162.png" tvg-chno="170" channel-id="PitaaraMovies.in@SD" tvg-country="IN" tvg-language="pan" group-title="International",Pitaara Movies
+https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8?
+#EXTINF:-1 tvg-id="SetantaSports.intl" tvg-name="Setanta Sport" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/setanta-sports-1-eurasia.png" tvg-chno="631" channel-id="SetantaSports.intl" tvg-country="INT" tvg-language="eng" group-title="International",Setanta Sport
+http://217.174.225.146/hls/ch004_720/index.m3u8
+#EXTINF:-1 tvg-id="AVAFamily.ir" tvg-name="Ava Family" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ava-family.png" tvg-chno="856" channel-id="AVAFamily.ir" tvg-country="IR" tvg-language="fas" group-title="International",Ava Family
+https://familyhls.avatv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="BarazaTV.gr@SD" tvg-name="Baraza TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/baraza-tv-1080p.png" tvg-chno="858" channel-id="BarazaTV.gr@SD" tvg-country="GR" tvg-language="ell" group-title="International",Baraza TV
+https://eco.streams.ovh:8081/barazatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/generations-tv-fr.png" tvg-id="GenerationsTV.fr" tvg-name="Generations TV" tvg-chno="860" channel-id="GenerationsTV.fr" tvg-country="FR" tvg-language="fra" group-title="International",Generations TV
+https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/latin-zone-tv-us.png" tvg-id="custom.latinzonetv" tvg-name="Latin Zone TV" tvg-chno="863" channel-id="custom.latinzonetv" tvg-country="US" tvg-language="spa" group-title="International",Latin Zone TV
+https://cdn.streamingcpanel.com:3784/live/latinzonetvlive.m3u8
+#EXTINF:-1 tvg-id="RougeTV.ch@SD" tvg-name="Rouge TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/unused/rouge-tv-switzerland.png" tvg-chno="870" channel-id="RougeTV.ch@SD" tvg-country="CH" tvg-language="fra" group-title="International",Rouge TV
+https://rougetv.vedge.infomaniak.com/livecast/rougetv/playlist.m3u8
+#EXTINF:-1 tvg-id="SurenaTV.cl@SD" tvg-name="Surena TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/unused/surena-tv-063c25a727.png" tvg-chno="872" channel-id="SurenaTV.cl@SD" tvg-country="CL" tvg-language="spa" group-title="International",Surena TV
+https://vs20.live.opencaster.com/surenatv_187f915a/index.m3u8
+#EXTINF:-1 tvg-id="TarafTV.ro@SD" tvg-name="Taraf TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/taraf-tv-ro.png" tvg-chno="873" channel-id="TarafTV.ro@SD" tvg-country="RO" tvg-language="ron" group-title="International",Taraf TV
+https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8
+#EXTINF:-1 tvg-id="BangBangTV" tvg-name="Bang Bang TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bang-bang-tv.png" tvg-chno="1021" channel-id="BangBangTV" tvg-country="US" tvg-language="eng" group-title="International",Bang Bang TV
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6a98fce2-bf4c-4bfb-91f4-c43851bb3801/manifest.m3u8
 #EXTINF:-1 tvg-name="Heritage+" tvg-chno="1037" group-title="Documentaries",Heritage+
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e4523706-f2a8-4b0f-b081-40fe59a46f81/manifest.m3u8
 #EXTINF:-1 tvg-name="History Hunters" tvg-chno="1038" group-title="Documentaries",History Hunters
