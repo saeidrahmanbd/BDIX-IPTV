@@ -1,7 +1,7 @@
 # Master Audit — IPTV-Playlist.m3u
 
 **Audit date:** 2026-12-06 (Bangladesh time)  
-**Scope:** Current main branch after PR #548, #549 and #550, plus the proposed non-destructive identity repairs in PR #551. Playlist blob SHA on this branch: `2f1febe3d732f3f0c0912519a3ba76c19f5fd7c6`.  
+**Scope:** Current main branch after PR #548, #549 and #550, plus the proposed non-destructive identity repairs in PR #551. Playlist blob SHA on this branch: `449cf2682dffe906b98705d5e945f19350ca1737`.  
 **Playlist:** [IPTV-Playlist.m3u](../IPTV-Playlist.m3u)
 
 ## Snapshot after proposed PR #551 repairs
@@ -10,8 +10,8 @@
 |---|---:|
 | Total playlist entries | 1,613 |
 | Primary entries | 981 |
-| Backup entries | 484 |
-| Review entries | 148 |
+| Backup entries | 481 |
+| Review entries | 151 |
 | Total protected queue entries | 632 |
 | Primary entries missing channel numbers | 0 |
 | Protected queue entries incorrectly numbered | 0 |
@@ -36,8 +36,8 @@
 | Documentaries | 60 |
 | Kids | 62 |
 | Religious | 53 |
-| Backup | 484 |
-| Review | 148 |
+| Backup | 481 |
+| Review | 151 |
 
 The existing group-block order matches the configured IPTV playlist order. The New Channels and New Backups queues are currently empty and therefore do not appear as populated blocks.
 
@@ -57,7 +57,7 @@ The existing group-block order matches the configured IPTV playlist order. The N
 
 No stream URL was changed and no playlist row was deleted. All promoted, demoted and reviewed feeds remain present. Moved the HTTP-only Matribhumi TV variant to Review because its host and path match the HTTPS primary and differ only by scheme. The distinct JagoBD Backup stream remains.
 
-- Moved eight unverified Backup identities to Review: Amar Bangla, Discovery, G Series Drama, Matribhumi TV, Sony Entertainment, and the ESPN 4/5/6 rows carrying US/English identity metadata. All original stream URLs and metadata were preserved.
+- Moved eleven unverified or metadata-conflicting Backup rows to Review: Amar Bangla, Discovery, G Series Drama, Matribhumi TV, Sony Entertainment, ESPN 4/5/6 with US/English identity metadata, DD Assam with Hindi metadata against the Assamese primary, ESPN 3 with US country metadata against the International primary, and Rongeen TV with Hindi metadata against the Bengali primary. All original stream URLs and metadata were preserved.
 - Normalized the Backup `tvg-id` values for Channel S, Peace TV Urdu and Star Plus to match their exact primary identities.
 - The Backup group now has zero entries without an exact primary `tvg-id` match. No playlist row was deleted and no stream URL was changed.
 
@@ -94,9 +94,9 @@ Additional primary metadata checks:
 
 ## Backup identity review
 
-The eight previously flagged same-name/different-ID Backup identities have been resolved conservatively. Channel S, Peace TV Urdu and Star Plus had only suffix-level ID differences; their Backup IDs were normalized to the exact primary IDs. Amar Bangla, Discovery, G Series Drama, Matribhumi TV and Sony Entertainment were moved to Review because their country, language, ID or endpoint evidence did not establish an exact alternate identity. Three additional ESPN 4/5/6 Backup rows using `ESPN.us` with US/English metadata were also moved to Review because their corresponding primaries are INT/Spanish.
+The eight previously flagged same-name/different-ID Backup identities have been resolved conservatively. Channel S, Peace TV Urdu and Star Plus had only suffix-level ID differences; their Backup IDs were normalized to the exact primary IDs. Amar Bangla, Discovery, G Series Drama, Matribhumi TV and Sony Entertainment were moved to Review because their country, language, ID or endpoint evidence did not establish an exact alternate identity. Three additional ESPN 4/5/6 Backup rows using `ESPN.us` with US/English metadata were moved to Review because their corresponding primaries are INT/Spanish. Three more Backup rows with country/language conflicts were moved to Review: DD Assam (Hindi versus Assamese), ESPN 3 (US versus INT) and Rongeen TV (Hindi versus Bengali).
 
-The Backup group now contains 484 rows and every Backup `tvg-id` matches a primary identity exactly. The eight moved rows remain preserved in Review; no stream URL was changed or deleted. The seven earlier unpaired Backup identities and Salam Bangla remain in Review pending their separate verification.
+The Backup group now contains 481 rows and every Backup `tvg-id` matches a primary identity exactly. The eleven moved rows remain preserved in Review; no stream URL was changed or deleted. The seven earlier unpaired Backup identities and Salam Bangla remain in Review pending their separate verification.
 
 
 ## Stream duplicate verification
