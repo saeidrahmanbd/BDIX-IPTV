@@ -80,7 +80,7 @@ The remaining gaps are deliberate evidence gates, not claims that every field is
 | Contiguous group blocks | Pass |
 | Natural A–Z group sorting | Pass |
 | Duplicate stream URLs | 0 |
-| Referenced local logo files | To be revalidated against final branch tree |
+| Referenced local logo files | 1,784; all 1,784 targets exist in the branch tree |
 | Stream endpoint tests | Not run; owner confirmed imported streams play |
 
 ## CI note
