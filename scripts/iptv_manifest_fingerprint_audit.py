@@ -120,7 +120,7 @@ def classify(rows):
                     a["matched_with"]=b["source"]; b["matched_with"]=a["source"]
                 elif a["status"].startswith("hls-") and b["status"].startswith("hls-") and a["host"]!=b["host"] and a["segment_count"] and b["segment_count"]:
                     if a["classification"].startswith("Uncertain"): a["classification"]="Same channel, likely independent source — no sampled segment match"
-                    if b["classification"].startswith("Uncertain"): b["classification"]="Same channel, independent source — no sampled segment match"
+                    if b["classification"].startswith("Uncertain"): b["classification"]="Same channel, likely independent source — no sampled segment match"
         if len(group)==1 and group[0]["status"].startswith("hls-"):
             group[0]["classification"]="Uncertain — only one source sampled; no duplicate comparison"
     for r in rows:
