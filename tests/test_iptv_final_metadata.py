@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PLAYLIST = ROOT / "IPTV-Playlist.m3u"
-ATTR_RE = re.compile(r'([\\w-]+)="([^"]*)"')
+ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
 
 
 def entries():
