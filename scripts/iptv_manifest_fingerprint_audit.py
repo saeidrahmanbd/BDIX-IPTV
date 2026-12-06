@@ -119,7 +119,7 @@ def classify(rows):
                     a["classification"]=b["classification"]="Confirmed duplicate — matching segment fingerprints"
                     a["matched_with"]=b["source"]; b["matched_with"]=a["source"]
                 elif a["status"].startswith("hls-") and b["status"].startswith("hls-") and a["host"]!=b["host"] and a["segment_count"] and b["segment_count"]:
-                    if a["classification"].startswith("Uncertain"): a["classification"]="Same channel, independent source — no sampled segment match"
+                    if a["classification"].startswith("Uncertain"): a["classification"]="Same channel, likely independent source — no sampled segment match"
                     if b["classification"].startswith("Uncertain"): b["classification"]="Same channel, independent source — no sampled segment match"
         if len(group)==1 and group[0]["status"].startswith("hls-"):
             group[0]["classification"]="Uncertain — only one source sampled; no duplicate comparison"
@@ -141,11 +141,11 @@ def main():
     statuses=Counter(r["status"] for r in results)
     now=datetime.now(timezone.utc).isoformat()
     import subprocess
-    sha=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
-    payload={"generated_utc":now,"playlist":"IPTV-Playlist.m3u","commit":sha,"entry_count":len(results),"classification_counts":dict(counts),"probe_status_counts":dict(statuses),"streams":results,"method":"Follow HTTP redirects; inspect HLS master/media manifests; sample up to 2 variants and 3 segments per source; SHA-256 of up to 32 KiB per segment. Read-only; no playlist changes."}
+    sha=subprocess.check_output(["git","rev-parse","HEAD:IPTV-Playlist.m3u"],text=True).strip()\n    code_commit=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
+    payload={"generated_utc":now,"playlist":"IPTV-Playlist.m3u","playlist_blob_sha":sha,"audit_code_commit":code_commit,"entry_count":len(results),"classification_counts":dict(counts),"probe_status_counts":dict(statuses),"streams":results,"method":"Follow HTTP redirects; inspect HLS master/media manifests; sample up to 2 variants and 3 segments per source; SHA-256 of up to 32 KiB per segment. Read-only; no playlist changes."}
     OUT_JSON.parent.mkdir(parents=True,exist_ok=True)
     OUT_JSON.write_text(json.dumps(payload,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
-    lines=["# IPTV Manifest & Segment Fingerprint Audit","",f"- Generated UTC: {now}",f"- Playlist revision: {sha}",f"- Entries probed: **{len(results)}**","","## Classification summary","","| Classification | Streams |","|---|---:|"]
+    lines=["# IPTV Manifest & Segment Fingerprint Audit","",f"- Generated UTC: {now}",f"- Playlist blob SHA-1: {sha}",f"- Audit code commit: {code_commit}",f"- Entries probed: **{len(results)}**","","## Classification summary","","| Classification | Streams |","|---|---:|"]
     lines += [f"| {k} | {v} |" for k,v in sorted(counts.items())]
     lines += ["","## Probe outcomes","","| Outcome | Streams |","|---|---:|"]
     lines += [f"| {k} | {v} |" for k,v in sorted(statuses.items())]
@@ -157,7 +157,7 @@ def main():
     lines += ["","## Interpretation and safety","",
       "- Read-only: no playlist entries are edited, reordered, promoted, demoted, or deleted.",
       "- Confirmed duplicate requires at least two identical sampled segment SHA-256 fingerprints within the same normalized channel identity; it is strong evidence, not proof of full-stream identity.",
-      "- Different sources without sampled matches are candidates, not proof of independent broadcasts.",
+      "- Different sources without sampled matches are labelled likely independent-source candidates only; a non-match at one live sampling window is not proof of independent programming.\n- Summary counts are stream rows, not unique duplicate pairs.",
       "- Regional-feed candidates are retained; name suffixes alone do not prove different programming.",
       "- Query strings and long opaque path tokens are omitted/redacted. Raw stream URLs and media payloads are not published.",
       "- Network, geo-block, token-expiry, anti-bot, and transient failures are inconclusive—not proof a stream is dead."]
