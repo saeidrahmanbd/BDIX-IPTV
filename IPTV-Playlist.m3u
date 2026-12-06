@@ -1670,7 +1670,7 @@ https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAA
 https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.historytv18hindi" tvg-name="History TV18 Hindi" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/history-tv18.png" tvg-chno="832" channel-id="custom.historytv18hindi" tvg-country="IN" tvg-language="hin" group-title="Documentaries",History TV18 Hindi
 https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="custom.history2" tvg-name="History2" tvg-chno="833" channel-id="custom.history2" tvg-country="INT" tvg-language="und" group-title="Documentaries",History2
+#EXTINF:-1 tvg-id="custom.history2" tvg-name="History2" tvg-chno="833" channel-id="custom.history2" tvg-country="INT" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/history2-f33d5987d7729a805ebd.png" group-title="Documentaries",History2
 http://88.212.15.50/live/test_h2/playlist.m3u8
 #EXTINF:-1 tvg-id="HouseOfCrime.us" tvg-name="House of Crime" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/house-of-crime.png" tvg-chno="834" channel-id="HouseOfCrime.us" tvg-country="US" tvg-language="eng" group-title="Documentaries",House of Crime
 https://cc-y2z89muounal4.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-y2z89muounal4/IQJW/WBD/HouseOfCrime_IN/HouseOfCrime_IN.m3u8

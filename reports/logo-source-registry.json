@@ -9853,5 +9853,10 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/De3khrX.png",
     "notes": "IPTV-org exact unique channel name: UnsolvedMysteries.us IPTV-org public logo dataset Source page: https://i.imgur.com/De3khrX.png"
+  },
+  "IPTV-Playlist.m3u|custom.history2|History2|logos/history2-f33d5987d7729a805ebd.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png",
+    "notes": "Exact external logo asset Wikimedia Commons public-domain text logo; A+E Networks attribution and trademark notice retained. Source page: https://commons.wikimedia.org/wiki/File:History2_logo_(2022).svg"
   }
 }

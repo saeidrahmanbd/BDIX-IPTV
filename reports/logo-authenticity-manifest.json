@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T15:39:26.827876+00:00",
+  "generated_at_utc": "2026-12-06T16:17:06.202915+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,19 +11,19 @@
     "International-Playlist.m3u": 4153
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "990b0e041325c7195aa4ddaa067024230c081d98f58640e950b22432cf832456",
-    "International-Playlist.m3u": "f034f8119bcf29cad33113f89e110b38ccea13966919fbe6cce297f6a56734f7"
+    "IPTV-Playlist.m3u": "a04ca34c487abd9b4c3f8fbd0f72fb731790be30d06a7b432ada9836b090d11f",
+    "International-Playlist.m3u": "94bf3ab52ddb2fd0303815fca387e307f4fda1c60bb4d6961c7380cb06d10998"
   },
   "status_counts": {
-    "needs_review": 4605,
+    "needs_review": 4604,
     "generated_fallback": 1,
-    "third_party_verified": 1160
+    "third_party_verified": 1161
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
-      "needs_review": 1513,
+      "needs_review": 1512,
       "generated_fallback": 1,
-      "third_party_verified": 99
+      "third_party_verified": 100
     },
     "International-Playlist.m3u": {
       "needs_review": 3092,
@@ -10841,11 +10841,11 @@
       "channel_name": "History2",
       "tvg_id": "custom.history2",
       "channel_id": "custom.history2",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/history2-f33d5987d7729a805ebd.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png",
+      "reason": "Exact external logo asset Wikimedia Commons public-domain text logo; A+E Networks attribution and trademark notice retained. Source page: https://commons.wikimedia.org/wiki/File:History2_logo_(2022).svg",
       "registry_conflict": ""
     },
     {
@@ -74905,7 +74905,7 @@
       "channel_name": "History2",
       "tvg_id": "",
       "channel_id": "",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/history2-f33d5987d7729a805ebd.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
