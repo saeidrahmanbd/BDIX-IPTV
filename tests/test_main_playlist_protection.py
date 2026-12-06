@@ -200,16 +200,21 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             ],
         )
 
-    def test_authorized_indian_religious_rows_can_move_to_review(self):
+    def test_unverified_salam_bangla_can_move_to_review(self):
+        self.run_guard(
+            [("Religious", "Salam Bangla", "http://115.187.41.216:8080/hls/salambangla/index.m3u8", "449", "SalamBangla.in")],
+            [("Review", "Salam Bangla", "http://115.187.41.216:8080/hls/salambangla/index.m3u8", "", "SalamBangla.in")],
+        )
+
+    def test_verified_islamic_indian_religious_channels_are_not_quarantined(self):
         examples = [
             ("Channel WIN", "https://cdn.pishow.tv/ott/live/229/master.m3u8", "291", "ChannelWIN.in@SD"),
             ("FGN Channel", "http://103.175.73.12:8080/live/856/856_0.m3u8", "356", "FGNChannel.in"),
             ("iPlus TV", "https://5dd3981940faa.streamlock.net/iplustv/iplustv/chunklist_w1445132565.m3u8", "362", "iPlusTV.in"),
-            ("Salam Bangla", "http://115.187.41.216:8080/hls/salambangla/index.m3u8", "449", "SalamBangla.in"),
         ]
         for name, url, number, channel_id in examples:
             with self.subTest(name=name):
-                self.run_guard(
+                self.assert_guard_blocks(
                     [("Religious", name, url, number, channel_id)],
                     [("Review", name, url, "", channel_id)],
                 )
