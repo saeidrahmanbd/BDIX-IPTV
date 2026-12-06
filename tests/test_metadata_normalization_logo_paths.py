@@ -6,9 +6,22 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import generate_metadata_normalization_report as report
+import maintenance_helpers as maintenance
 
 
 class MetadataNormalizationLogoReferenceTests(unittest.TestCase):
+    def test_group_title_is_last_extinf_attribute_after_custom_metadata(self):
+        source = '#EXTINF:-1 tvg-id="Example.in" group-title="Indian Movies" x-discovery-source-country="IN",Example'
+        normalized = maintenance._canonical_extinf(source)
+        self.assertTrue(normalized.endswith('group-title="Indian Movies",Example'))
+        self.assertIn('x-discovery-source-country="IN"', normalized)
+        self.assertEqual(normalized.count('group-title='), 1)
+
+    def test_group_title_is_last_when_channel_number_follows_it(self):
+        source = '#EXTINF:-1 group-title="Documentaries" tvg-chno="818",Discover Pakistan'
+        normalized = maintenance._canonical_extinf(source)
+        self.assertTrue(normalized.endswith('group-title="Documentaries",Discover Pakistan'))
+        self.assertIn('tvg-chno="818"', normalized)
     def test_raw_github_logo_url_resolves_to_repository_asset(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "logos"
