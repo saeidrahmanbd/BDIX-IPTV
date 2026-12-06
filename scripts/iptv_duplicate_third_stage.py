@@ -71,7 +71,7 @@ def parse_hls(data,base):
 
 def playlist_rows(content):
     rows=[]; cur=None
-    for line in content.lstrip("\\ufeff").splitlines():
+    for line in content.removeprefix(chr(65279)).splitlines():
         if line.startswith("#EXTINF:"):
             if cur: rows.append(cur)
             a=attrs(line); cur={"name":(a.get("tvg-name") or line.rsplit(",",1)[-1]).strip(),"id":a.get("tvg-id","").strip(),"group":a.get("group-title","").strip(),"country":a.get("tvg-country","").strip(),"info":line,"url":None}
