@@ -254,7 +254,9 @@ def classify(a, name, group, country, promote_backup=False):
         group = discovery.country_group(group_key.upper()) or group
         group_key = group.casefold()
     key = channel_key(name)
-    joined = f"{name} {a.get('tvg-id', '')} {a.get('channel-id', '')}"
+    joined = f"{name} {a.get('tvg-name', '')} {a.get('tvg-id', '')} {a.get('channel-id', '')} {a.get('group-title', '')}"
+    if re.search(r"\b(?:radio station|radio|fm radio|am radio)\b", joined, re.I) or group_key == "radio":
+        return None, None, "test/VOD/non-TV name"
 
     # Known religious identities must never be relabelled as Music by provider metadata.
     # Other already-curated owner groups remain protected; new/International candidates
