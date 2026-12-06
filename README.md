@@ -169,7 +169,7 @@ A visual selection of five featured channels from each playlist group.
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-jr.png" alt="Disney Jr channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/green-gold-tv.png" alt="Green Gold TV channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/wow-kidz.png" alt="WOW Kidz Hindi channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+68</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+57</strong><br>more channels</td>
 </tr></table>
 
 ### 🕌 Religious
