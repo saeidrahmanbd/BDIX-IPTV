@@ -1,0 +1,101 @@
+# Master Audit — IPTV-Playlist.m3u
+
+**Audit date:** 2026-12-06 (Bangladesh time)  
+**Scope:** Current main-branch playlist snapshot plus the non-destructive repairs prepared in PR #548.  
+**Playlist:** [IPTV-Playlist.m3u](../IPTV-Playlist.m3u)
+
+## Snapshot after the prepared repairs
+
+| Measure | Result |
+|---|---:|
+| Total playlist entries | 1,613 |
+| Primary entries | 980 |
+| Backup entries | 503 |
+| Review entries | 130 |
+| Total protected queue entries | 633 |
+| Primary entries missing channel numbers | 0 |
+| Protected queue entries incorrectly numbered | 0 |
+| Duplicate primary `tvg-id` values | 0 |
+| Exact duplicate stream URLs | 0 |
+| Primary entries missing a local-logo reference | 9 |
+| Primary entries with `tvg-language=und` | 45 |
+| Backup entries without an exact primary `tvg-id` match | 19 |
+
+## Group distribution
+
+| Group | Entries |
+|---|---:|
+| Bangladesh | 67 |
+| Indian Bangla | 34 |
+| Indian Movies | 73 |
+| Indian Music | 64 |
+| Indian Entertainment | 169 |
+| Pakistani | 17 |
+| Sports | 195 |
+| International | 185 |
+| Documentaries | 60 |
+| Kids | 62 |
+| Religious | 54 |
+| Backup | 503 |
+| Review | 130 |
+
+The existing group-block order matches the configured IPTV playlist order. The New Channels and New Backups queues are currently empty and therefore do not appear as populated blocks.
+
+## Repairs prepared in PR #548
+
+- Filled 12 blank primary `tvg-chno` values by assigning numbers after the existing maximum.
+- Preserved all 968 previously assigned primary numbers, row order, group membership and stream URLs.
+- Removed channel numbers from seven Backup/Review queue rows.
+- Corrected the one `channel-id` / `tvg-id` mismatch on RK TV by aligning `channel-id` with its existing `RKTV.in` value.
+- Corrected the regression test so it enforces the documented owner-preserving numbering policy rather than demanding a global renumbering.
+
+No channel was deleted, promoted, regrouped or reclassified. No EPG ID or logo was fabricated.
+
+## Metadata and logo findings
+
+All 980 primary entries have `tvg-id`, `tvg-name`, `channel-id`, `tvg-country`, `tvg-language`, `tvg-chno` and `group-title` values.
+
+Nine primary rows still lack a logo reference:
+
+- RK TV
+- Heritage+
+- History Hunters
+- History2
+- Untold Stories of the E.R.
+- Xplore
+- LooLoo Kids TV
+- Mattel Jr.
+- Al-Ataba Al-Alawiya Quran TV
+
+Forty-five primary rows use `tvg-language=und`. These values are retained where a reliable language source is not established; they must not be guessed. The nine missing logo assets remain unresolved until an authentic image can be verified and stored locally. Placeholder artwork and remote logo URLs are not acceptable repairs.
+
+## Backup identity review
+
+Nineteen Backup rows do not have an exact `tvg-id` match in the primary groups. This is a review flag, not proof that the entries are invalid: some may be alternate regional feeds or may have a legitimate identity mismatch. They remain in Backup pending channel-by-channel identity verification. Backup rows are not automatically deleted or promoted.
+
+## Stream duplicate verification
+
+The dedicated third-stage report at [reports/iptv-duplicate-third-stage.json](iptv-duplicate-third-stage.json) checked 53 flagged stream entries. All 53 were already in Backup.
+
+- 37 pair comparisons were recorded.
+- 33 pairs had strong duplicate evidence from matching segment fingerprints or identical manifest bytes.
+- 2 pairs showed possible overlap but insufficient evidence.
+- 2 pairs had no sampled overlap; that does not prove independent programming.
+
+These results do not imply 33 channels should be deleted. The rows are protected Backup alternatives, and no stream URLs were changed. The first/second/third-stage reports should be used together before any future owner-approved backup cleanup.
+
+## Xtream and protected queues
+
+The Xtream worker explicitly excludes `Review`, `New Channels` and `New Backups` (and the legacy `Not Playing` alias). The prepared playlist also leaves all protected queue entries unnumbered.
+
+## Outstanding work
+
+1. Complete source-verified localization for the nine missing logos.
+2. Review the 19 Backup entries without an exact primary ID match individually; do not auto-promote or delete them.
+3. Regenerate the older `reports/iptv-playlist-audit.md` from the current playlist. Its recorded snapshot predates this audit and must not be treated as current.
+4. Re-run the source-aware EPG publication and logo-localization workflows after the playlist repair is merged, then verify their final published artifacts.
+5. Continue treating provider access failures, geo-blocking, authentication errors and transient HTTP failures as diagnostics—not permission to replace or remove valid URLs.
+
+## Safety boundary
+
+This audit is read-only except for the explicitly listed, non-destructive metadata and queue-number repairs in PR #548. Existing stream URLs, Backup entries, Review entries, channel eligibility and group placements remain protected.
