@@ -1,4 +1,5 @@
 import json
+import re
 import tempfile
 import unittest
 from pathlib import Path
@@ -99,6 +100,21 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             ("Sony Sports Ten 2", "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8", "Sports"),
             ("Sony Sports Ten 5", "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8", "Sports"),
             ("Ten Cricket", "https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8", "Sports"),
+            ("Channel S", "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8", "Bangladesh"),
+            ("Desh Bangla TV", "https://play-gencdn.easypecker.com/gencdn/glaxytv/index.m3u8", "Bangladesh"),
+            ("Peace TV English", "https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/tracks-v4a1/mono.m3u8", "Religious"),
+            ("Peace TV Urdu", "https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/tracks-v4a1/mono.m3u8", "Religious"),
+            ("Sport 1", "http://212.102.38.45/live/test_sport1_25p/playlist.m3u8", "Sports"),
+            ("Sport 2", "http://212.102.38.45/live/test_sport_2/playlist.m3u8", "Sports"),
+            ("DD Yadagiri", "https://fta.ektv.in/live/678/master.m3u8", "Review"),
+            ("G TV", "https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8", "Review"),
+            ("beIN SPORTS", "http://ua.online24.pm/play/1101/350B326FB34F4B8/video.m3u8", "Review"),
+            ("beIN SPORTS", "https://tvsen6.aynaott.com/beinsports/index.m3u8", "Review"),
+            ("Channel 24", "https://tvsen6.aynaott.com/YrVDF8gujkdh/index.m3u8", "Review"),
+            ("Choppertown", "https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8", "Review"),
+            ("Radio Norba TV", "https://stream12.xdevel.com/video0s975885-2349/stream/playlist_dvr.m3u8", "Review"),
+            ("Sananda TV", "http://115.187.41.216:8080/sanandatv.ts", "Review"),
+            ("TVM3", "http://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8", "Review"),
         ]
         for name, url, target in cases:
             info = f'#EXTINF:-1 tvg-name="{name}" group-title="Backup",{name}'
@@ -110,7 +126,31 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         self.assert_guard_blocks(
             [("Backup", "B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "107", "B4UKadak.in@SD")],
             [("Indian Music", "B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "107", "B4UKadak.in@SD")],
-        )
+ 
+    def test_current_backup_rows_match_a_primary_identity_or_are_quarantined(self):
+        playlist = Path(__file__).resolve().parents[1] / "IPTV-Playlist.m3u"
+        rows = guard.records(playlist)
+        primary_keys = set()
+        normalize = lambda value: re.sub(r"[^a-z0-9]+", "", str(value).casefold())
+        for row in rows:
+            if row["group"] in guard.PRIMARY_GROUPS:
+                primary_keys.update(row["ids"])
+                name_key = normalize(row["name"])
+                if name_key:
+                    primary_keys.add("name:" + name_key)
+        unmatched = []
+        for row in rows:
+            if row["group"] != "Backup":
+                continue
+            keys = set(row["ids"])
+            name_key = normalize(row["name"])
+            if name_key:
+                keys.add("name:" + name_key)
+            if not keys.intersection(primary_keys):
+                unmatched.append(row["name"])
+        self.assertEqual(unmatched, [])
+
+       )
 
     def test_unapproved_existing_group_change_is_blocked(self):
         self.assert_guard_blocks(
