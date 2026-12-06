@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-06T15:38:08.867153+00:00**
-Source playlist SHA-256: **990b0e041325c7195aa4ddaa067024230c081d98f58640e950b22432cf832456**
+Generated: **2026-12-06T17:14:21.761472+00:00**
+Source playlist SHA-256: **a04ca34c487abd9b4c3f8fbd0f72fb731790be30d06a7b432ada9836b090d11f**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -18,7 +18,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **2**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **5**
+- Logo exceptions requiring repair: **4**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1613**
@@ -1309,7 +1309,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1608**
+- Healthy/local references: **1609**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1317,7 +1317,6 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
 - **Heritage+** [custom.heritage] — Documentaries — missing — (missing logo reference)
-- **History2** [custom.history2] — Documentaries — missing — (missing logo reference)
 - **Xplore** [custom.xplore] — Documentaries — missing — (missing logo reference)
 - **Mattel Jr.** [custom.matteljr] — Kids — missing — (missing logo reference)
 - **Al-Ataba Al-Alawiya Quran TV** [custom.alatabaalalawiyaqurantv] — Religious — missing — (missing logo reference)
@@ -1327,7 +1326,7 @@ Active playlist entries with missing or invalid logo references. These rows are 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **5**
+- missing: **4**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
