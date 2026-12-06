@@ -35,16 +35,17 @@ Metadata was reconciled using the IPTV-org channel and feed catalogue, the repos
 - Active and Backup entries now all have `tvg-language`. Where no defensible language could be established, the explicit ISO 639-2 value `und` is used. Review and New Channels remain manual-review queues and are not force-filled.
 - Missing `tvg-content` values were filled from catalogue categories where available and from unambiguous genre groups (Movies, Music, Sports, Documentary, Kids and Religion). Unknown/multiformat channels were not assigned a guessed genre.
 - `tvg-name` and `group-title` are present on all entries.
+- A final exact catalogue/feed check resolved Fuego TV as FuegoTV.do (Dominican Republic; Spanish; Music). It also classified ETV Comedy and Comedy Central as Comedy, and Cinevault Westerns as Movies based on its official channel description.
 
 ### Remaining metadata gaps
 
 | Field | Primary entries missing | All entries missing | Treatment |
 |---|---:|---:|---|
-| `tvg-id` | 27 | 38 | No reliable exact identity/EPG mapping; left blank |
-| `tvg-logo` | 40 | 42 | No suitable local asset identified; left blank |
-| `tvg-country` | 47 | 61 | Country of broadcast/origin not established; left blank |
-| `tvg-language` | 0 | 18 | Remaining gaps are in manual Review/New Channels queues |
-| `tvg-content` | 136 | 379 | No reliable channel category; left blank |
+| `tvg-id` | 26 | 37 | No reliable exact identity/EPG mapping; left blank |
+| `tvg-logo` | 16 | 16 | No suitable local asset identified; left blank |
+| `tvg-country` | 46 | 60 | Country of broadcast/origin not established; left blank |
+| `tvg-language` | 0 | 17 | Remaining gaps are in manual Review/New Channels queues |
+| `tvg-content` | 132 | 374 | No reliable channel category; left blank |
 
 The remaining gaps are deliberate evidence gates, not claims that every field is mandatory in the M3U convention. In particular, a blank `tvg-id` does not mean a stream is broken; it means a trustworthy guide identity has not been established.
 
@@ -52,8 +53,9 @@ The remaining gaps are deliberate evidence gates, not claims that every field is
 
 - Added **82 local logo references** using existing repository assets whose filenames/identity matched the channel, including exact regional assets where the feed identity was known.
 - All referenced logo URLs point to repository-local files under `logos/`; no external logo host was introduced.
-- **40 active primary entries** still lack a suitable local logo asset. The remaining logos were not replaced with generic, unrelated, or fabricated artwork.
-- The 2 remaining missing logo references outside the primary list are in manual-review queues.
+- The scoped logo repair changed 26 references. A follow-up IPTV-only normalization converted 4 referenced assets (51 Radio TV, MeTV Toons, Nicktoons and Setanta Sport) to PNG; original non-PNG source files were retained.
+- **16 active primary entries** still lack a suitable local logo asset. The remaining logos were not replaced with generic, unrelated, or fabricated artwork.
+- No Review or New Channels entries remain without a logo reference; all 16 remaining gaps are active primary entries.
 - Existing local logo assets were not bulk-deleted or renamed.
 
 ## Playlist integrity
@@ -80,7 +82,7 @@ The remaining gaps are deliberate evidence gates, not claims that every field is
 | Contiguous group blocks | Pass |
 | Natural A–Z group sorting | Pass |
 | Duplicate stream URLs | 0 |
-| Referenced local logo files | 1,782; all 1,782 targets exist in the branch tree |
+| Referenced local logo files | 1,808 references across 1,119 unique assets; all targets exist in the branch tree |
 | Stream endpoint tests | Not run; owner confirmed imported streams play |
 
 ## CI note
