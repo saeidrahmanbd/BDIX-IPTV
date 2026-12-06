@@ -8,12 +8,24 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 ### 2026-12-06 — `IPTV-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 2**
+- Channel identities removed: **35**
+- Stream URLs added / removed: **2 / 37**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Removed channel identities (up to 10):
+- DSports 1
+- SN TV
+- 70-80 TV
+- Ava Family
+- beIN SPORTS Arabic
+- BSTV
+- BVG
+- Comedy Central
+- Estrella TV
+- Eurosport
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-06 — `International-Playlist.m3u`
