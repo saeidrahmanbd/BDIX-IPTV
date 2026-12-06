@@ -21,7 +21,7 @@
 
 ### New Channels
 
-13 first-time identities were promoted after positive identity/genre evidence:
+21 first-time identities were promoted after positive identity/genre evidence:
 
 | Channel | Destination | Evidence / metadata decision |
 |---|---|---|
@@ -38,6 +38,14 @@
 | Panik TV | Indian Music | Official Panik schedule is predominantly music programming; local logo reused |
 | Rouge TV | Indian Entertainment | Swiss audiovisual service register classifies Rouge TV as Entertainment |
 | Taraf TV | Indian Music | Official Taraf TV site describes it as a Romanian music television channel |
+| Activa TV | Indian Music | Exact stream match in the Spanish catalogue identifies it as a music service |
+| Finest TV | Indian Music | Exact stream match is catalogued as a German music channel; German/Turkish audio |
+| Mas23 TV | Indian Music | Exact stream match is catalogued as a Panamanian Spanish-language music channel |
+| P2M TV | Indian Music | Exact stream match is catalogued as a French-language music channel |
+| SpektraTV | Indian Music | iptv-org channel record identifies a Spanish music channel |
+| TMA | Indian Music | Official broadcaster describes itself as Antillean music television |
+| Urbano TV | Indian Music | Exact stream match is catalogued as a Costa Rican music channel |
+| Venus Media | Indian Music | Official Venus site carries the channel stream; catalogue identifies it as Paraguayan music television |
 
 The owner’s existing group rule is content-based: Indian Music and Indian Entertainment accept qualifying programming regardless of broadcaster country/language. New primary channel numbers were assigned sequentially **1088–1100**. No unsupported EPG IDs or external logos were invented.
 
@@ -47,15 +55,15 @@ One India-origin candidate with no confirmed permitted genre was moved to `Revie
 - Kasargod Vision — Kerala Government media handbook identifies its chief editor, editor and reporters; classified as a news-led local service.
 - Ishtar TV — the broadcaster says it carries daily news and Iraqi affairs; non-Bangladeshi news is prohibited.
 
-The remaining **18** first-time candidates stay in `New Channels` because their channel identity, country or programme genre could not be established reliably: Activa TV, Bang Bang TV, Finest TV, HTV, Latin Zone TV, Mas23 TV, P2M TV, Persiana Kore, Rana Cable TV, SpektraTV, Surena TV, Tensions TV, Tjil TV, TMA, TV Exitos, Urbano TV, Venus Media and ZICO TV. They were not given guessed country codes, EPG IDs or logos.
+The remaining **10** first-time candidates stay in `New Channels` because their channel identity, country or programme genre could not be established reliably: Bang Bang TV, HTV, Latin Zone TV, Persiana Kore, Rana Cable TV, Surena TV, Tensions TV, Tjil TV, TV Exitos and ZICO TV. They were not given guessed country codes, EPG IDs or logos.
 
 ## Validation
 
 - Playlist entries: **1,831 → 1,825** (two duplicate queue candidates and four prohibited non-Bangladeshi news candidates removed).
-- Active primary channels: **1,087 → 1,100**.
-- Primary channel numbers: contiguous **1–1,100**, with **0** missing numbers.
+- Active primary channels: **1,087 → 1,108**.
+- Primary channel numbers: contiguous **1–1,108**, with **0** missing numbers.
 - `New Backups`: **0** unresolved rows; only verified alternate identities remain in `Backup`.
-- `New Channels`: **18** unresolved first-time identities, retained for manual research.
+- `New Channels`: **10** unresolved first-time identities, retained for manual research.
 - No duplicate stream URL strings remain in the resulting playlist.
 - Canonical group order preserved.
 - All existing stream URLs were preserved; no endpoint tests or URL rewrites were performed.
@@ -78,4 +86,12 @@ The remaining **18** first-time candidates stay in `New Channels` because their 
 - [Kerala Government Media Handbook — Malappuram Cable Vision](https://prd.kerala.gov.in/sites/default/files/pdf/Media%20Hand%20Book%202025_1.pdf)
 - [Kerala Government Media Handbook — Kasargod Vision](https://prd.kerala.gov.in/sites/default/files/pdf/media-handbook-2019-final.pdf)
 - [IPTV-org US stream catalogue — Ace TV stream identity](https://github.com/iptv-org/iptv/blob/master/streams/us.m3u)
+- [IPTV-org Spain stream catalogue — Activa TV](https://github.com/iptv-org/iptv/blob/master/streams/es.m3u)
+- [Finest TV — German channel listing](https://publiciptv.com/countries/de/m3u)
+- [P2M TV — French music channel listing](https://tvizle.tr/en/watch/p2m-tv)
+- [SpektraTV — iptv-org channel record](https://iptv-org.github.io/channels/es/SpektraTV)
+- [TMA Caraïbes — official music television site](https://www.tmacaraibes.com/)
+- [Urbano TV — Costa Rica stream catalogue](https://github.com/iptv-org/iptv/blob/master/streams/cr.m3u)
+- [Venus Media — official TV page](https://www.venus.com.py/tv)
+- [Mas23 TV — Panama music channel listing](https://www.worldradiotv.com/en/tv/pa/mas23-tv-aae710e4de/)
 - [Public IPTV — PBS Kids Mountain regional feed identity](https://iptvshub.net/channels/stations/us/pbskidsmountain/)
