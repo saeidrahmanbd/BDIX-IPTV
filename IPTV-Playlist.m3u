@@ -355,7 +355,7 @@ https://online.wayanadvision.in/hls/wvmovies.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w_720/index.m3u8
 #EXTINF:-1 tvg-id="ZeeCinema.in@HD" tvg-name="Zee Cinema" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-cinema.png" tvg-chno="174" channel-id="ZeeCinema.in@HD" tvg-country="IN" tvg-language="hin" group-title="Indian Movies",Zee Cinema
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
-#EXTINF:-1 tvg-name="MBC Bollywood" group-title="Indian Movies",MBC Bollywood
+#EXTINF:-1 tvg-name="MBC Bollywood" tvg-chno="996" group-title="Indian Movies",MBC Bollywood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 #EXTINF:-1 tvg-id="7SMusic.in@SD" tvg-name="7S Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7s-music.png" tvg-chno="175" channel-id="7SMusic.in@SD" tvg-country="IN" tvg-language="tam" group-title="Indian Music",7S Music
 https://cdn.pishow.tv/ott/live/1257/master.m3u8
@@ -495,7 +495,7 @@ https://yuppnimrestreammum.akamaized.net/181224/smil:wahpunjabi.smil/playlist.m3
 https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-id="Zoom.in" tvg-name="Zoom" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" tvg-chno="243" channel-id="Zoom.in" tvg-country="IN" tvg-language="hin" group-title="Indian Music",Zoom
 https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-name="Madras FM TV" group-title="Indian Music",Madras FM TV
+#EXTINF:-1 tvg-name="Madras FM TV" tvg-chno="997" group-title="Indian Music",Madras FM TV
 https://edge12.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8
 #EXTINF:-1 tvg-id="AndTV.in@SD" tvg-name="&TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv.png" tvg-chno="244" channel-id="AndTV.in@SD" tvg-country="IN" tvg-language="hin" group-title="Indian Entertainment",&TV
 https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
@@ -839,9 +839,9 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="Zingabad.in@SD" tvg-name="Zingabad" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zingabad-d05910f0bb.png" tvg-chno="414" channel-id="Zingabad.in@SD" tvg-country="IN" tvg-language="hin" group-title="Indian Entertainment",Zingabad
 https://stream.ottlive.co.in/zingabad/index.m3u8
-#EXTINF:-1 tvg-name="Anand TV (India) (1080p)" group-title="Indian Entertainment",Anand TV (India) (1080p)
+#EXTINF:-1 tvg-name="Anand TV (India) (1080p)" tvg-chno="998" group-title="Indian Entertainment",Anand TV (India) (1080p)
 https://live.legitpro.co.in/anandtv/index.m3u8
-#EXTINF:-1 tvg-name="Colors Infinity HD" group-title="Indian Entertainment",Colors Infinity HD
+#EXTINF:-1 tvg-name="Colors Infinity HD" tvg-chno="999" group-title="Indian Entertainment",Colors Infinity HD
 http://103.175.73.12:8080/live/29/29_0.m3u8
 #EXTINF:-1 tvg-id="8XM.pk@SD" tvg-name="8XM" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/8xm.png" tvg-chno="415" channel-id="8XM.pk@SD" tvg-country="PK" tvg-language="urd" group-title="Pakistani",8XM
 https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
@@ -1321,15 +1321,15 @@ https://dpv6ceilvhyrw.cloudfront.net/playlist.m3u8
 http://iptv.prosto.tv:7000/ch109/video.m3u8
 #EXTINF:-1 tvg-id="XtremSports.es@SD" tvg-name="Xtrem Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/xtrem-sports-1d0aff4f7e.png" tvg-chno="653" channel-id="XtremSports.es@SD" tvg-country="ES" tvg-language="spa" group-title="Sports",Xtrem Sports
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
-#EXTINF:-1 tvg-name="Milan TV" group-title="Sports",Milan TV
+#EXTINF:-1 tvg-name="Milan TV" tvg-chno="1000" group-title="Sports",Milan TV
 http://team-tv.co:81/milan/index.m3u8
-#EXTINF:-1 tvg-name="NBC Sports" group-title="Sports",NBC Sports
+#EXTINF:-1 tvg-name="NBC Sports" tvg-chno="1001" group-title="Sports",NBC Sports
 https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 tvg-name="NFL Network" group-title="Sports",NFL Network
+#EXTINF:-1 tvg-name="NFL Network" tvg-chno="1002" group-title="Sports",NFL Network
 https://tvsen6.aynaott.com/nfl/index.m3u8
-#EXTINF:-1 tvg-name="Real Madrid TV" group-title="Sports",Real Madrid TV
+#EXTINF:-1 tvg-name="Real Madrid TV" tvg-chno="1003" group-title="Sports",Real Madrid TV
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
-#EXTINF:-1 tvg-name="Vivacom Arena" group-title="Sports",Vivacom Arena
+#EXTINF:-1 tvg-name="Vivacom Arena" tvg-chno="1004" group-title="Sports",Vivacom Arena
 http://213.91.179.28:8000/play/a053
 #EXTINF:-1 tvg-id="1Mus" tvg-name="1Mus" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/1mus.png" tvg-chno="654" channel-id="1Mus" tvg-country="BY" tvg-language="rus" group-title="International",1Mus
 http://hz1.teleport.cc/HLS/HD.m3u8
@@ -1725,61 +1725,61 @@ https://kino-1.catcast.tv/content/37739/index.m3u8
 http://rtmp.one.by:2200
 #EXTINF:-1 tvg-id="custom.firstmusicchannelruhd" tvg-name="Первый Музыкальный Канал Россия" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-118787e52776ee648504.png" tvg-chno="850" channel-id="custom.firstmusicchannelruhd" tvg-country="RU" tvg-language="rus" group-title="International",Первый Музыкальный Канал Россия
 http://rtmp.one.by:2300
-#EXTINF:-1 tvg-name="51 Radio TV" group-title="International",51 Radio TV
+#EXTINF:-1 tvg-name="51 Radio TV" tvg-chno="1005" group-title="International",51 Radio TV
 http://wms.shared.streamshow.it/canale51/canale51/playlist.m3u8
-#EXTINF:-1 tvg-name="Afra Film" group-title="International",Afra Film
+#EXTINF:-1 tvg-name="Afra Film" tvg-chno="1006" group-title="International",Afra Film
 https://afrafhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Atomic TV" group-title="International",Atomic TV
+#EXTINF:-1 tvg-name="Atomic TV" tvg-chno="1007" group-title="International",Atomic TV
 https://atomic.streamnet.ro/atomictv.m3u8
-#EXTINF:-1 tvg-name="Chroma TV" group-title="International",Chroma TV
+#EXTINF:-1 tvg-name="Chroma TV" tvg-chno="1008" group-title="International",Chroma TV
 https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
-#EXTINF:-1 tvg-name="Circle" group-title="International",Circle
+#EXTINF:-1 tvg-name="Circle" tvg-chno="1009" group-title="International",Circle
 https://circle-roku.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Dove Channel" group-title="International",Dove Channel
+#EXTINF:-1 tvg-name="Dove Channel" tvg-chno="1010" group-title="International",Dove Channel
 https://linear-896.frequency.stream/dist/xumo/896/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-name="EMI TV" group-title="International",EMI TV
+#EXTINF:-1 tvg-name="EMI TV" tvg-chno="1011" group-title="International",EMI TV
 https://hls01ns.antenaplay.ro/hls/emi-tv-sd/index.m3u8
-#EXTINF:-1 tvg-name="Fuego TV" group-title="International",Fuego TV
+#EXTINF:-1 tvg-name="Fuego TV" tvg-chno="1012" group-title="International",Fuego TV
 https://streamunoapp.com:3553/live/cromtvlive.m3u8
-#EXTINF:-1 tvg-name="FX TV" group-title="International",FX TV
+#EXTINF:-1 tvg-name="FX TV" tvg-chno="1013" group-title="International",FX TV
 https://tvsen3.aynaott.com/jTqkTE8W/index.m3u8
-#EXTINF:-1 tvg-name="Great Entertainment Television" group-title="International",Great Entertainment Television
+#EXTINF:-1 tvg-name="Great Entertainment Television" tvg-chno="1014" group-title="International",Great Entertainment Television
 https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8
-#EXTINF:-1 tvg-name="GROOVE" group-title="International",GROOVE
+#EXTINF:-1 tvg-name="GROOVE" tvg-chno="1015" group-title="International",GROOVE
 http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8
-#EXTINF:-1 tvg-name="Impact TV Dance" group-title="International",Impact TV Dance
+#EXTINF:-1 tvg-name="Impact TV Dance" tvg-chno="1016" group-title="International",Impact TV Dance
 https://online.tvimpact.live/hls/dancetv.m3u8
-#EXTINF:-1 tvg-name="Impact TV Manele" group-title="International",Impact TV Manele
+#EXTINF:-1 tvg-name="Impact TV Manele" tvg-chno="1017" group-title="International",Impact TV Manele
 https://online.tvimpact.live/hls/impact_tv.m3u8
-#EXTINF:-1 tvg-name="Metaleitor TV" group-title="International",Metaleitor TV
+#EXTINF:-1 tvg-name="Metaleitor TV" tvg-chno="1018" group-title="International",Metaleitor TV
 https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
-#EXTINF:-1 tvg-name="MN+" group-title="International",MN+
+#EXTINF:-1 tvg-name="MN+" tvg-chno="1019" group-title="International",MN+
 https://cdn4.skygo.mn/live/disk1/MNplus91/HLSv3-FTA/MNplus91.m3u8
-#EXTINF:-1 tvg-name="Popflix" group-title="International",Popflix
+#EXTINF:-1 tvg-name="Popflix" tvg-chno="1020" group-title="International",Popflix
 https://jmp2.uk/stvp-GBAJ400045P5
-#EXTINF:-1 tvg-name="PowerTürk TV" group-title="International",PowerTürk TV
+#EXTINF:-1 tvg-name="PowerTürk TV" tvg-chno="1021" group-title="International",PowerTürk TV
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
-#EXTINF:-1 tvg-name="Radio Bruno TV" group-title="International",Radio Bruno TV
+#EXTINF:-1 tvg-name="Radio Bruno TV" tvg-chno="1022" group-title="International",Radio Bruno TV
 http://stream7.xdevel.com/video0s975758-1051/stream/playlist.m3u8
-#EXTINF:-1 tvg-name="RADIO CLUB DJ TV" group-title="International",RADIO CLUB DJ TV
+#EXTINF:-1 tvg-name="RADIO CLUB DJ TV" tvg-chno="1023" group-title="International",RADIO CLUB DJ TV
 https://radioclubdj.pro/stream/tv.m3u8
-#EXTINF:-1 tvg-name="Radio Ibiza TV" group-title="International",Radio Ibiza TV
+#EXTINF:-1 tvg-name="Radio Ibiza TV" tvg-chno="1024" group-title="International",Radio Ibiza TV
 https://5929b138b139d.streamlock.net/RadioIbizaTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-name="Radio Italia TV" group-title="International",Radio Italia TV
+#EXTINF:-1 tvg-name="Radio Italia TV" tvg-chno="1025" group-title="International",Radio Italia TV
 https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/stream03/streamPlaylist.m3u8
-#EXTINF:-1 tvg-name="Radio SWH TV" group-title="International",Radio SWH TV
+#EXTINF:-1 tvg-name="Radio SWH TV" tvg-chno="1026" group-title="International",Radio SWH TV
 https://00ff00.latnet.media/edge/swh_tv.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TVM 3" group-title="International",TVM 3
+#EXTINF:-1 tvg-name="TVM 3" tvg-chno="1027" group-title="International",TVM 3
 http://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
-#EXTINF:-1 tvg-name="TVM3" group-title="International",TVM3
+#EXTINF:-1 tvg-name="TVM3" tvg-chno="1028" group-title="International",TVM3
 https://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
-#EXTINF:-1 tvg-name="Vintage Radio Tv" group-title="International",Vintage Radio Tv
+#EXTINF:-1 tvg-name="Vintage Radio Tv" tvg-chno="1029" group-title="International",Vintage Radio Tv
 https://5f22d76e220e1.streamlock.net/vintageradiotv/vintageradiotv/playlist.m3u8
-#EXTINF:-1 tvg-name="VIVA Russia" group-title="International",VIVA Russia
+#EXTINF:-1 tvg-name="VIVA Russia" tvg-chno="1030" group-title="International",VIVA Russia
 https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
-#EXTINF:-1 tvg-name="VM Latino" group-title="International",VM Latino
+#EXTINF:-1 tvg-name="VM Latino" tvg-chno="1031" group-title="International",VM Latino
 http://45.163.139.42:8000/play/a03d/index.m3u8
-#EXTINF:-1 tvg-name="Wild West TV" group-title="International",Wild West TV
+#EXTINF:-1 tvg-name="Wild West TV" tvg-chno="1032" group-title="International",Wild West TV
 https://linear-799.frequency.stream/dist/xumo/799/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="Travel.us" tvg-name="4K Travel" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/4k-travel.png" tvg-chno="851" channel-id="Travel.us" tvg-country="US" tvg-language="eng" group-title="Documentaries",4K Travel
 https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8
@@ -1895,31 +1895,31 @@ https://dxwldsv8fdzik.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 https://lds-wonder-plex.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldWarTV.us" tvg-name="World War TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/world-war-tv.png" tvg-chno="907" channel-id="WorldWarTV.us" tvg-country="US" tvg-language="eng" group-title="Documentaries",World War TV
 https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Discovering China" group-title="Documentaries",Discovering China
+#EXTINF:-1 tvg-name="Discovering China" tvg-chno="1033" group-title="Documentaries",Discovering China
 https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
-#EXTINF:-1 tvg-name="Discovery Channel" group-title="Documentaries",Discovery Channel
+#EXTINF:-1 tvg-name="Discovery Channel" tvg-chno="1034" group-title="Documentaries",Discovery Channel
 http://88.212.7.14/live/discovery_hungary/index.m3u8
-#EXTINF:-1 tvg-name="Discovery HD" group-title="Documentaries",Discovery HD
+#EXTINF:-1 tvg-name="Discovery HD" tvg-chno="1035" group-title="Documentaries",Discovery HD
 https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8
-#EXTINF:-1 tvg-name="DocuBox" group-title="Documentaries",DocuBox
+#EXTINF:-1 tvg-name="DocuBox" tvg-chno="1036" group-title="Documentaries",DocuBox
 https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
-#EXTINF:-1 tvg-name="Heritage+" group-title="Documentaries",Heritage+
+#EXTINF:-1 tvg-name="Heritage+" tvg-chno="1037" group-title="Documentaries",Heritage+
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e4523706-f2a8-4b0f-b081-40fe59a46f81/manifest.m3u8
-#EXTINF:-1 tvg-name="History Hunters" group-title="Documentaries",History Hunters
+#EXTINF:-1 tvg-name="History Hunters" tvg-chno="1038" group-title="Documentaries",History Hunters
 https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-name="History2" group-title="Documentaries",History2
+#EXTINF:-1 tvg-name="History2" tvg-chno="1039" group-title="Documentaries",History2
 http://88.212.15.50/live/test_h2/playlist.m3u8
-#EXTINF:-1 tvg-name="Law & Crime" group-title="Documentaries",Law & Crime
+#EXTINF:-1 tvg-name="Law & Crime" tvg-chno="1040" group-title="Documentaries",Law & Crime
 https://a-cdn.klowdtv.com/live3/law_720p/chunks.m3u8
-#EXTINF:-1 tvg-name="PBS America" group-title="Documentaries",PBS America
+#EXTINF:-1 tvg-name="PBS America" tvg-chno="1041" group-title="Documentaries",PBS America
 http://185.19.191.2:8090/PBS/index.m3u8
-#EXTINF:-1 tvg-name="True History" group-title="Documentaries",True History
+#EXTINF:-1 tvg-name="True History" tvg-chno="1042" group-title="Documentaries",True History
 https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-name="Unsolved Mysteries" group-title="Documentaries",Unsolved Mysteries
+#EXTINF:-1 tvg-name="Unsolved Mysteries" tvg-chno="1043" group-title="Documentaries",Unsolved Mysteries
 https://d31z96rdrmwfsp.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-name="Untold Stories of the E.R." group-title="Documentaries",Untold Stories of the E.R.
+#EXTINF:-1 tvg-name="Untold Stories of the E.R." tvg-chno="1044" group-title="Documentaries",Untold Stories of the E.R.
 https://aegis-cloudfront-1.tubi.video/a0b550d8-29c6-49f5-a4f7-939d9eeec962/master.m3u8
-#EXTINF:-1 tvg-name="Xplore" group-title="Documentaries",Xplore
+#EXTINF:-1 tvg-name="Xplore" tvg-chno="1045" group-title="Documentaries",Xplore
 http://web.onair-radio.eu:1935/explorecy/explorecy/playlist.m3u8
 #EXTINF:-1 tvg-id="ADNTVPlus.fr" tvg-name="ADN TV+" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/adn-tv.png" tvg-chno="908" channel-id="ADNTVPlus.fr" tvg-country="FR" tvg-language="eng" group-title="Kids",ADN TV+
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
@@ -1989,87 +1989,87 @@ https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8
 https://server.zillarbarta.com/zbcatun/video.m3u8
 #EXTINF:-1 tvg-id="ZooMoo.sg" tvg-name="Zoo Moo" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoomoo.png" tvg-chno="941" channel-id="ZooMoo.sg" tvg-country="SG" tvg-language="eng" group-title="Kids",Zoo Moo
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="BabyFirst" group-title="Kids",BabyFirst
+#EXTINF:-1 tvg-name="BabyFirst" tvg-chno="1046" group-title="Kids",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-#EXTINF:-1 tvg-name="BabyFirst Spanish" group-title="Kids",BabyFirst Spanish
+#EXTINF:-1 tvg-name="BabyFirst Spanish" tvg-chno="1047" group-title="Kids",BabyFirst Spanish
 http://168.228.44.241:9997/play/a07u/index.m3u8
-#EXTINF:-1 tvg-name="Barbie and Friends" group-title="Kids",Barbie and Friends
+#EXTINF:-1 tvg-name="Barbie and Friends" tvg-chno="1048" group-title="Kids",Barbie and Friends
 https://d1xqdnwy1bo05f.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/barb.m3u8
-#EXTINF:-1 tvg-name="BBC CBeebies (Poland)" group-title="Kids",BBC CBeebies (Poland)
+#EXTINF:-1 tvg-name="BBC CBeebies (Poland)" tvg-chno="1049" group-title="Kids",BBC CBeebies (Poland)
 http://92.114.85.87:8017/play/a004/index.m3u8
-#EXTINF:-1 tvg-name="Boomerang" group-title="Kids",Boomerang
+#EXTINF:-1 tvg-name="Boomerang" tvg-chno="1050" group-title="Kids",Boomerang
 http://41.205.93.154/BOOMERANG/index.m3u8
-#EXTINF:-1 tvg-name="Cartoonito Latin America" group-title="Kids",Cartoonito Latin America
+#EXTINF:-1 tvg-name="Cartoonito Latin America" tvg-chno="1051" group-title="Kids",Cartoonito Latin America
 http://45.228.234.30:16000/play/a00h/index.m3u8
-#EXTINF:-1 tvg-name="Clan (RTVE)" group-title="Kids",Clan (RTVE)
+#EXTINF:-1 tvg-name="Clan (RTVE)" tvg-chno="1052" group-title="Kids",Clan (RTVE)
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
-#EXTINF:-1 tvg-name="Discovery Family" group-title="Kids",Discovery Family
+#EXTINF:-1 tvg-name="Discovery Family" tvg-chno="1053" group-title="Kids",Discovery Family
 https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
-#EXTINF:-1 tvg-name="Discovery Kids Brazil" group-title="Kids",Discovery Kids Brazil
+#EXTINF:-1 tvg-name="Discovery Kids Brazil" tvg-chno="1054" group-title="Kids",Discovery Kids Brazil
 http://45.228.234.30:16000/play/a01s/index.m3u8
-#EXTINF:-1 tvg-name="Discovery Kids Latin America" group-title="Kids",Discovery Kids Latin America
+#EXTINF:-1 tvg-name="Discovery Kids Latin America" tvg-chno="1055" group-title="Kids",Discovery Kids Latin America
 http://38.224.231.176:8000/play/a01j/index.m3u8
-#EXTINF:-1 tvg-name="Disney XD" group-title="Kids",Disney XD
+#EXTINF:-1 tvg-name="Disney XD" tvg-chno="1056" group-title="Kids",Disney XD
 http://185.227.34.179:8080/disney-xd/index.m3u8
-#EXTINF:-1 tvg-name="EBS Kids" group-title="Kids",EBS Kids
+#EXTINF:-1 tvg-name="EBS Kids" tvg-chno="1057" group-title="Kids",EBS Kids
 https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
-#EXTINF:-1 tvg-name="Gulli" group-title="Kids",Gulli
+#EXTINF:-1 tvg-name="Gulli" tvg-chno="1058" group-title="Kids",Gulli
 http://99.27.51.147:8080/Gulli/index.m3u8
-#EXTINF:-1 tvg-name="Gulli Girl" group-title="Kids",Gulli Girl
+#EXTINF:-1 tvg-name="Gulli Girl" tvg-chno="1059" group-title="Kids",Gulli Girl
 https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="JimJam" group-title="Kids",JimJam
+#EXTINF:-1 tvg-name="JimJam" tvg-chno="1060" group-title="Kids",JimJam
 http://88.212.7.14/live/jim_jam_hun/index.m3u8
-#EXTINF:-1 tvg-name="KiKA HD" group-title="Kids",KiKA HD
+#EXTINF:-1 tvg-name="KiKA HD" tvg-chno="1061" group-title="Kids",KiKA HD
 https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
-#EXTINF:-1 tvg-name="Kölyökklub" group-title="Kids",Kölyökklub
+#EXTINF:-1 tvg-name="Kölyökklub" tvg-chno="1062" group-title="Kids",Kölyökklub
 http://88.212.7.14/live/kolyokklub_atk/index.m3u8
-#EXTINF:-1 tvg-name="LooLoo Kids TV" group-title="Kids",LooLoo Kids TV
+#EXTINF:-1 tvg-name="LooLoo Kids TV" tvg-chno="1063" group-title="Kids",LooLoo Kids TV
 https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8
-#EXTINF:-1 tvg-name="Mattel Jr." group-title="Kids",Mattel Jr.
+#EXTINF:-1 tvg-name="Mattel Jr." tvg-chno="1064" group-title="Kids",Mattel Jr.
 https://dc6v647pwrp79.cloudfront.net/matjr.m3u8
-#EXTINF:-1 tvg-name="MBC 3 USA" group-title="Kids",MBC 3 USA
+#EXTINF:-1 tvg-name="MBC 3 USA" tvg-chno="1065" group-title="Kids",MBC 3 USA
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
-#EXTINF:-1 tvg-name="MeTV Toons" group-title="Kids",MeTV Toons
+#EXTINF:-1 tvg-name="MeTV Toons" tvg-chno="1066" group-title="Kids",MeTV Toons
 https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
-#EXTINF:-1 tvg-name="Minimax" group-title="Kids",Minimax
+#EXTINF:-1 tvg-name="Minimax" tvg-chno="1067" group-title="Kids",Minimax
 http://88.212.7.14/live/minimax_hun/index.m3u8
-#EXTINF:-1 tvg-name="Minimax CEE" group-title="Kids",Minimax CEE
+#EXTINF:-1 tvg-name="Minimax CEE" tvg-chno="1068" group-title="Kids",Minimax CEE
 http://88.212.15.50/live/test_minimax/playlist.m3u8
-#EXTINF:-1 tvg-name="Nick Jr." group-title="Kids",Nick Jr.
+#EXTINF:-1 tvg-name="Nick Jr." tvg-chno="1069" group-title="Kids",Nick Jr.
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
-#EXTINF:-1 tvg-name="Nick Jr. CEE" group-title="Kids",Nick Jr. CEE
+#EXTINF:-1 tvg-name="Nick Jr. CEE" tvg-chno="1070" group-title="Kids",Nick Jr. CEE
 http://88.212.7.14/live/nick_junior_hun/index.m3u8
-#EXTINF:-1 tvg-name="Nickelodeon Arabia" group-title="Kids",Nickelodeon Arabia
+#EXTINF:-1 tvg-name="Nickelodeon Arabia" tvg-chno="1071" group-title="Kids",Nickelodeon Arabia
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
-#EXTINF:-1 tvg-name="Nickelodeon Germany" group-title="Kids",Nickelodeon Germany
+#EXTINF:-1 tvg-name="Nickelodeon Germany" tvg-chno="1072" group-title="Kids",Nickelodeon Germany
 http://90.183.52.46:4000/play/a046/index.m3u8
-#EXTINF:-1 tvg-name="Nickelodeon Latin America" group-title="Kids",Nickelodeon Latin America
+#EXTINF:-1 tvg-name="Nickelodeon Latin America" tvg-chno="1073" group-title="Kids",Nickelodeon Latin America
 http://181.78.79.131:8000/play/a0qm
-#EXTINF:-1 tvg-name="Nicktoons" group-title="Kids",Nicktoons
+#EXTINF:-1 tvg-name="Nicktoons" tvg-chno="1074" group-title="Kids",Nicktoons
 http://41.205.93.154/NICKTOONS/index.m3u8
-#EXTINF:-1 tvg-name="Nicktoons CEE" group-title="Kids",Nicktoons CEE
+#EXTINF:-1 tvg-name="Nicktoons CEE" tvg-chno="1075" group-title="Kids",Nicktoons CEE
 http://88.212.15.50/live/test_nicktoons/playlist.m3u8
-#EXTINF:-1 tvg-name="Plim Plim" group-title="Kids",Plim Plim
+#EXTINF:-1 tvg-name="Plim Plim" tvg-chno="1076" group-title="Kids",Plim Plim
 http://45.70.168.162:1503/play/a02a/index.m3u8
-#EXTINF:-1 tvg-name="Polsat JimJam" group-title="Kids",Polsat JimJam
+#EXTINF:-1 tvg-name="Polsat JimJam" tvg-chno="1077" group-title="Kids",Polsat JimJam
 http://185.227.34.179:8080/jimjam/index.m3u8
-#EXTINF:-1 tvg-name="RTL Super HD" group-title="Kids",RTL Super HD
+#EXTINF:-1 tvg-name="RTL Super HD" tvg-chno="1078" group-title="Kids",RTL Super HD
 https://s6.hopslan.com/superX/index.m3u8
-#EXTINF:-1 tvg-name="Semillitas TV" group-title="Kids",Semillitas TV
+#EXTINF:-1 tvg-name="Semillitas TV" tvg-chno="1079" group-title="Kids",Semillitas TV
 http://168.196.127.137:6001/play/a04y/index.m3u8
-#EXTINF:-1 tvg-name="Spacetoon Arabic" group-title="Kids",Spacetoon Arabic
+#EXTINF:-1 tvg-name="Spacetoon Arabic" tvg-chno="1080" group-title="Kids",Spacetoon Arabic
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
-#EXTINF:-1 tvg-name="Super Simple Songs" group-title="Kids",Super Simple Songs
+#EXTINF:-1 tvg-name="Super Simple Songs" tvg-chno="1081" group-title="Kids",Super Simple Songs
 https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Super!" group-title="Kids",Super!
+#EXTINF:-1 tvg-name="Super!" tvg-chno="1082" group-title="Kids",Super!
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
-#EXTINF:-1 tvg-name="TiJi" group-title="Kids",TiJi
+#EXTINF:-1 tvg-name="TiJi" tvg-chno="1083" group-title="Kids",TiJi
 https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Tom and Jerry" group-title="Kids",Tom and Jerry
+#EXTINF:-1 tvg-name="Tom and Jerry" tvg-chno="1084" group-title="Kids",Tom and Jerry
 https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
-#EXTINF:-1 tvg-name="Tooncast" group-title="Kids",Tooncast
+#EXTINF:-1 tvg-name="Tooncast" tvg-chno="1085" group-title="Kids",Tooncast
 http://45.228.234.30:16000/play/a019/index.m3u8
-#EXTINF:-1 tvg-name="TV2 Kids" group-title="Kids",TV2 Kids
+#EXTINF:-1 tvg-name="TV2 Kids" tvg-chno="1086" group-title="Kids",TV2 Kids
 http://88.212.7.14/live/tv2_kids/index.m3u8
 #EXTINF:-1 tvg-id="AhlulbaytTV.uk" tvg-name="Ahlulbayt TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/ahlulbayttv.png" tvg-chno="942" channel-id="AhlulbaytTV.uk" tvg-country="GB" tvg-language="eng" group-title="Religious",Ahlulbayt TV
 https://cd198.anystream.uk:8082/hls/abtv3ng/1_2/index.m3u8
@@ -2179,7 +2179,7 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://nl.livekadeh.com/hls2/velayattv.m3u8
 #EXTINF:-1 tvg-id="ZainabiaChannel.sa" tvg-name="Zainabia Channel" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zainabia-channel.png" tvg-chno="995" channel-id="ZainabiaChannel.sa" tvg-country="SA" tvg-language="ara" group-title="Religious",Zainabia Channel
 https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8
-#EXTINF:-1 tvg-name="Al-Ataba Al-Alawiya Quran TV" group-title="Religious",Al-Ataba Al-Alawiya Quran TV
+#EXTINF:-1 tvg-name="Al-Ataba Al-Alawiya Quran TV" tvg-chno="1087" group-title="Religious",Al-Ataba Al-Alawiya Quran TV
 https://ktvlive.online/stream/hls/ch1.m3u8
 #EXTINF:-1 tvg-id="7SMusic.in@SD" tvg-name="7S Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7s-music.png" channel-id="7SMusic.in@SD" tvg-country="IN" tvg-language="tam" group-title="Backup",7S Music
 https://fta.ektv.in/live/771/master.m3u8
@@ -3325,8 +3325,6 @@ https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8
 https://vdo2.pro-fhi.net:3207/stream/play.m3u8
 #EXTINF:-1 tvg-name="Panik TV" group-title="New Channels",Panik TV
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
-#EXTINF:-1 tvg-name="Pankh (360p)" group-title="New Channels",Pankh (360p)
-https://samitaorigin.tangotv.in/PANKH/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-name="Persiana Kore" group-title="New Channels",Persiana Kore
 https://korhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Rana Cable TV" group-title="New Channels",Rana Cable TV
@@ -3671,3 +3669,4 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8
 https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ZEETELUGUHD.m3u8
 #EXTINF:-1 tvg-id="ZeeTV.in@SD" tvg-name="Zee TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-zee-tv-b659c984ad.png" channel-id="ZeeTV.in@SD" tvg-country="IN" tvg-language="hin" group-title="Review",Zee TV
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/52.m3u8
+
