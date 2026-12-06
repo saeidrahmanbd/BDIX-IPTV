@@ -9,10 +9,10 @@
 | Measure | Result |
 |---|---:|
 | Total playlist entries | 1,613 |
-| Primary entries | 982 |
+| Primary entries | 981 |
 | Backup entries | 492 |
 | Review entries | 139 |
-| Total protected queue entries | 631 |
+| Total protected queue entries | 632 |
 | Primary entries missing channel numbers | 0 |
 | Protected queue entries incorrectly numbered | 0 |
 | Duplicate primary `tvg-id` values | 0 |
@@ -35,9 +35,9 @@
 | International | 185 |
 | Documentaries | 60 |
 | Kids | 62 |
-| Religious | 54 |
+| Religious | 53 |
 | Backup | 492 |
-| Review | 139 |
+| Review | 140 |
 
 The existing group-block order matches the configured IPTV playlist order. The New Channels and New Backups queues are currently empty and therefore do not appear as populated blocks.
 
@@ -53,6 +53,7 @@ The existing group-block order matches the configured IPTV playlist order. The N
 - Moved the five previous primary feeds for Channel S, Desh Bangla TV, Peace TV English, Peace TV Urdu and SA TV into Backup, retaining one primary feed per identity.
 - Assigned new primary numbers 996–1002 to the seven promoted streams. Existing numbers on retained primary rows were not changed.
 - Moved seven unpaired Backup rows into Review: two beIN SPORTS alternatives, Channel 24, Choppertown, Radio Norba TV, Sananda TV and TVM3. Their streams remain preserved for verification rather than being published as unmatched Backup identities.
+- Moved Salam Bangla from Religious to Review because its Islamic programming could not be confirmed from a reliable source; it can be promoted back if verified.
 
 No stream URL was changed and no playlist row was deleted. All promoted, demoted and reviewed feeds remain present. Matribhumi TV remains in Backup because its current HTTP URL does not exactly match the HTTPS owner-approved migration.
 
@@ -64,7 +65,7 @@ The older `docs/PLAYLIST-AUTOMATION-POLICY.md` and discovery tests still contain
 
 ## Metadata and logo findings
 
-All 982 primary entries have `tvg-id`, `tvg-name`, `channel-id`, `tvg-country`, `tvg-language`, `tvg-chno` and `group-title` values.
+All 981 primary entries have `tvg-id`, `tvg-name`, `channel-id`, `tvg-country`, `tvg-language`, `tvg-chno` and `group-title` values.
 
 Nine primary rows still lack a logo reference:
 
@@ -82,7 +83,7 @@ Forty-seven primary rows use `tvg-language=und`. These values are retained where
 
 Additional primary metadata checks:
 
-- `tvg-name` and the displayed channel name match on all 982 primary rows.
+- `tvg-name` and the displayed channel name match on all 981 primary rows.
 - No remaining primary `channel-id` / `tvg-id` mismatches after the RK TV correction.
 - No duplicate primary channel IDs or duplicate exact stream URLs.
 - No obvious resolution/codec suffix clutter was found in display names; the one `4K Travel` match is part of the channel name, not a resolution tag.
@@ -91,7 +92,7 @@ Additional primary metadata checks:
 
 Eight Backup rows do not have an exact `tvg-id` match in the primary groups, but all eight have a same-name primary: Amar Bangla, Channel S, Discovery, G Series Drama, Matribhumi TV, Peace TV Urdu, Sony Entertainment and Star Plus. They remain in Backup as possible alternate feeds pending exact identity/region verification. There are now **zero Backup rows without any primary identity match** by normalized name or channel ID.
 
-The seven previously unpaired Backup identities (beIN SPORTS ×2, Channel 24, Choppertown, Radio Norba TV, Sananda TV and TVM3) were moved to Review, not deleted. Their eligibility and stream status can be checked before any promotion.
+The seven previously unpaired Backup identities (beIN SPORTS ×2, Channel 24, Choppertown, Radio Norba TV, Sananda TV and TVM3) were moved to Review, not deleted. Their eligibility and stream status can be checked before any promotion. Salam Bangla was also moved from Religious to Review pending confirmation that its programming is Islamic.
 
 ## Stream duplicate verification
 
@@ -122,7 +123,7 @@ Fifty-one URLs match a broad Xtream-like path shape, but that pattern alone does
 
 ## Xtream and protected queues
 
-The Xtream worker explicitly excludes `Review`, `New Channels` and `New Backups` (and the legacy `Not Playing` alias). The playlist leaves all 631 protected queue entries unnumbered.
+The Xtream worker explicitly excludes `Review`, `New Channels` and `New Backups` (and the legacy `Not Playing` alias). The playlist leaves all 632 protected queue entries unnumbered.
 
 ## EPG status
 
