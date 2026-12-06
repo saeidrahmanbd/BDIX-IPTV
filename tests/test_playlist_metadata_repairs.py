@@ -68,6 +68,13 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         self.assertGreater(len(rows), 900)
         self.assertFalse([row for row in rows if row["attrs"].get("tvg-logo") == ""])
 
+    def test_reorganization_classify_never_promotes_manual_review_queues(self):
+        attrs = {"tvg-id": "WorldMovie.us", "tvg-country": "US", "tvg-content": "Movies"}
+        for group in ("New Channels", "New Backups"):
+            target, kind, reason = international_reorg.classify(attrs, "World Movie", group, "US")
+            self.assertEqual(target, group)
+            self.assertEqual(kind, "movie")
+            self.assertIsNone(reason)
     def test_foreign_radio_and_vod_names_cannot_be_queued_as_movie_music(self):
         target, kind, reason = international_reorg.classify(
             {"tvg-id": "DismarRadioTV.py@SD", "tvg-content": "Music"},
