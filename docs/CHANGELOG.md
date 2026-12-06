@@ -22,22 +22,23 @@ Added channel identities (up to 10):
 ### 2026-12-06 — `International-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **8**
-- Stream URLs added / removed: **0 / 13**
+- Channel identities removed: **9**
+- Stream URLs added / removed: **0 / 9**
 - Backup URL updates: **0**
-- Logo reference changes: **21**
+- Logo reference changes: **3696**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Removed channel identities (up to 10):
-- Dazn Ringside
-- Ebony TV by Lionsgate
-- Fiesta TV
-- Formula 1 AntenaPlay
-- Formula 2 AntenaPlay
-- Mohammed Abdo
-- Rashid AlMajed
-- Total Crime
+- Rádio Temas de Novelas
+- Radio Norba TV
+- Abdulmajeed Abdullah
+- BBC Top Gear
+- BRIDGE Hits
+- BritBox Mysteries
+- Duck Dynasty
+- Retro Cartoon
+- Silent Witness & New Tricks
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
