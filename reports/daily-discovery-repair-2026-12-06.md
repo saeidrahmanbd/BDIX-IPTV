@@ -145,3 +145,9 @@ Workflow run: [#47589986877](https://github.com/saeidrahmanbd/BDIX-IPTV/actions/
 - Investigate missing `event=schedule` runs separately. The cron YAML remains present, but the absence of schedule events is not proof of a YAML defect and no cron-delivery fix is claimed.
 
 **Overall result: incomplete.** IPTV discovery is verified with zero retained additions. International discovery is blocked pending the queue-routing repair and a guarded retry. No unvalidated International playlist changes were published.
+
+## CI follow-up — 09:25 Bangladesh time
+
+- The first PR check identified that the International stream-health validator still rejected the two new queue groups. The health engine was updated to retain `New Channels` and `New Backups`, preserve queue rows and queue-origin Review holds, and avoid automatic promotion or retirement of those rows.
+- Health rendering now preserves the original row order within each group instead of globally alphabetizing the playlist. The maintenance, health and discovery writer jobs are gated so push/workflow-run callbacks cannot bypass the watchdog's recovery path.
+- The first health test rerun exposed a newline-escaping defect in the revised renderer; that was corrected in the latest repair commit. Final CI results are pending; the PR remains unmerged.
