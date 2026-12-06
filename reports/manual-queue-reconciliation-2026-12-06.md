@@ -47,7 +47,7 @@
 | Urbano TV | Indian Music | Exact stream match is catalogued as a Costa Rican music channel |
 | Venus Media | Indian Music | Official Venus site carries the channel stream; catalogue identifies it as Paraguayan music television |
 
-The owner’s existing group rule is content-based: Indian Music and Indian Entertainment accept qualifying programming regardless of broadcaster country/language. New primary channel numbers were assigned sequentially **1088–1108**. No unsupported EPG IDs or external logos were invented.
+The owner’s existing group rule is content-based: Indian Music and Indian Entertainment accept qualifying programming regardless of broadcaster country/language. The active primary list was then normalized in canonical category order and natural A–Z order, with contiguous channel numbers **1–1,108**. This necessarily renumbered existing primary rows after insertion points; stream URLs and non-number metadata were preserved. No unsupported EPG IDs or external logos were invented.
 
 One India-origin candidate with no confirmed permitted genre was moved to `Review`: Zodiak TV. Four newly imported news candidates were removed from the playlist because the owner policy prohibits Indian and other non-Bangladeshi news in every group, including Review:
 - Malappuram Cable Vision — Kerala Government media handbook identifies its news desk/reporting staff.
@@ -65,8 +65,9 @@ The remaining **10** first-time candidates stay in `New Channels` because their 
 - `New Backups`: **0** unresolved rows; only verified alternate identities remain in `Backup`.
 - `New Channels`: **10** unresolved first-time identities, retained for manual research.
 - No duplicate stream URL strings remain in the resulting playlist.
-- Canonical group order preserved.
-- All existing stream URLs were preserved; no endpoint tests or URL rewrites were performed.
+- Canonical group order and natural A–Z ordering restored for all approved primary groups.
+- `International-Playlist.m3u` now contains **4,158** entries and represents every active primary stream from the master playlist; parity audit reports **0 missing**.
+- All retained stream URLs were preserved; no endpoint tests or URL rewrites were performed.
 
 ## Research references
 
