@@ -11,6 +11,22 @@ Historical mapping index: loaded 336 historical name mappings
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | IPTV-Playlist.m3u | 1824 | 0 | 16 | 0 | 0 | 0 | 0 | 0 | 16 |
 
+## Post-repair PNG normalization
+
+The scoped IPTV-only follow-up converted the four remaining non-PNG references:
+
+| Channel | Previous local asset | Final local asset |
+|---|---|---|
+| 51 Radio TV | 51-radio-tv-e8d259fe6ea7ecbc097d.webp | 51-radio-tv-e8d259fe6ea7ecbc097d.png |
+| MeTV Toons | metv-toons-cc4c8bbba73b8caa0b02.jpg | metv-toons-cc4c8bbba73b8caa0b02.png |
+| Nicktoons | nicktoons-ac0a77e3852327846d3f.jpg | nicktoons-ac0a77e3852327846d3f.png |
+| Setanta Sport | setanta-sport-ba0b75e241d4dde4da38.jpg | setanta-sport-ba0b75e241d4dde4da38.png |
+
+- All four new PNG files were decoded and validated before playlist references were changed.
+- Original WEBP/JPEG files were retained; no source asset was deleted.
+- Final IPTV playlist: **0 non-PNG logo references**, **1,808 logo references**, **1,119 unique local logo assets**, and **0 missing referenced files**.
+- International-Playlist.m3u remained byte-for-byte unchanged.
+
 ## Repair log
 
 | Playlist | Line | Channel | Previous logo | Replacement | Source | Attribution | Result |
