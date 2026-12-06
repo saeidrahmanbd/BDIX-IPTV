@@ -29,7 +29,7 @@ on:
       - tests/test_main_playlist_group_order.py
       - tests/test_iptv_group_order.py
       - tests/test_international_group_order.py
-      - scripts/repair_playlist_logos.py scripts/iptv_group_order.py scripts/international_group_order.py
+      - scripts/repair_playlist_logos.py
       - scripts/validate_logo_references.py
       - scripts/repair_logo_asset_technical_quality.py
       - scripts/audit_logo_references.py
