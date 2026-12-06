@@ -8,24 +8,17 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 ### 2026-12-06 — `IPTV-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **57**
-- Stream URLs added / removed: **0 / 59**
+- Channel identities removed: **3**
+- Stream URLs added / removed: **0 / 3**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Removed channel identities (up to 10):
-- 24 Hour Free Movies
-- 51 Radio TV
-- A2i Music
-- Ace TV
-- Activa TV
-- Albania Music
-- Baraza TV
-- BIZ Music
-- Blues TV
-- BRIDGE
+- Bein ESP
+- El PuertoTV
+- talkSPORT
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-06 — `International-Playlist.m3u`
