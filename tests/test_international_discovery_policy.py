@@ -920,6 +920,11 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             (None, "Adult channels are outside the Movies/Music-only discovery policy", "US"),
         )
 
+    def test_radio_only_services_are_rejected_from_movie_music_discovery(self):
+        target, reason, code = self.eligible("Dismar Radio TV", "Music", "PY", "DismarRadioTV.py@SD")
+        self.assertIsNone(target)
+        self.assertIn("radio-only service", reason)
+        self.assertEqual(code, "PY")
     def test_permanently_banned_identity_is_rejected_before_kids_genre_shortcut(self):
         attrs={"tvg-id":"UniqueTV.in@SD","tvg-country":"IN","group-title":"Kids"}
         target,reason,code=discovery.discovery_eligibility(attrs,"Unique TV")

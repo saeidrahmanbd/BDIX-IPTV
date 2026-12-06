@@ -245,7 +245,7 @@ def is_adult_channel(a, name, group):
 
 
 def classify(a, name, group, country, promote_backup=False):
-    """Apply regional policy; migrate legacy discovery queues into permanent groups and Backup."""
+    """Apply regional policy to legacy rows without promoting manual-review queues."""
     group = str(group or "").strip()
     group_key = group.casefold()
     # Normalize accidental ISO-3166 alpha-2 group titles (for example "DO")
@@ -257,6 +257,9 @@ def classify(a, name, group, country, promote_backup=False):
     joined = f"{name} {a.get('tvg-name', '')} {a.get('tvg-id', '')} {a.get('channel-id', '')} {a.get('group-title', '')}"
     if re.search(r"\b(?:radio station|radio|fm radio|am radio)\b", joined, re.I) or group_key == "radio":
         return None, None, "test/VOD/non-TV name"
+    if group_key in QUEUE_GROUPS:
+        # Discovery queues are manual-review destinations, never migration sources.
+        return group, infer_kind(name, group, a), None
 
     # Known religious identities must never be relabelled as Music by provider metadata.
     # Other already-curated owner groups remain protected; new/International candidates
