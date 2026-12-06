@@ -1,17 +1,17 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-06T13:31:47+00:00**
+Generated: **2026-12-06T13:52:31+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **8d06a05aa1f6c8ad180e5408a0d6f560696c525cac4ab7481ae1f34929a00e16**
+- IPTV-Playlist.m3u SHA-256: **b7b552cd4f9db5f6ac499e35d4404682894ab2e88292efd139eeadac90b55acc**
 - International-Playlist.m3u SHA-256: **f034f8119bcf29cad33113f89e110b38ccea13966919fbe6cce297f6a56734f7**
 
 ## Summary
 
-- Safe repairs applied this run: **2**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
@@ -25,8 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| history-hunters-2d7ea250f1724b0908df.png | PNG | PNG | 687×386 | 492×276 | downscaled, re-encoded/compressed |
-| looloo-kids-tv-db6956ffa1f60c1b4d8b.png | PNG | PNG | 1024×576 | 470×264 | downscaled, re-encoded/compressed |
+| — | — | — | — | — | none |
 
 ## Remaining extension mismatches
 
