@@ -530,6 +530,13 @@ def main():
         raise SystemExit("International-Playlist.m3u is missing; refusing to create it.")
     original = PLAYLIST.read_text(encoding="utf-8-sig")
     preamble, blocks = parse_playlist(original)
+    discovery_queue_groups = {"new channels", "new backups", "new backup"}
+    if any(
+        attrs(block[0]).get("group-title", "").strip().casefold() in discovery_queue_groups
+        for block in blocks if block and block[0].startswith("#EXTINF:")
+    ):
+        print("Manual-review discovery queues detected; automatic reorganization is disabled and the playlist is left unchanged.")
+        return 0
     staged, removed, preserved = [], Counter(), Counter()
     names_normalized = malformed_options = invalid_logos = 0
 

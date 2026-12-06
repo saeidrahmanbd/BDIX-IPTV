@@ -151,3 +151,6 @@ Workflow run: [#47589986877](https://github.com/saeidrahmanbd/BDIX-IPTV/actions/
 - The first PR check identified that the International stream-health validator still rejected the two new queue groups. The health engine was updated to retain `New Channels` and `New Backups`, preserve queue rows and queue-origin Review holds, and avoid automatic promotion or retirement of those rows.
 - Health rendering now preserves the original row order within each group instead of globally alphabetizing the playlist. The maintenance, health and discovery writer jobs are gated so push/workflow-run callbacks cannot bypass the watchdog's recovery path.
 - The first health test rerun exposed a newline-escaping defect in the revised renderer; that was corrected in the latest repair commit. Final CI results are pending; the PR remains unmerged.
+
+- The legacy International reorganization helper now refuses to rewrite a playlist containing `New Channels` or `New Backups`; it leaves the file byte-for-byte unchanged rather than promoting or deleting manual-review rows.
+- International discovery now rejects radio-only services explicitly, in addition to VOD, one-off, non-TV and non-Movies/Music candidates.

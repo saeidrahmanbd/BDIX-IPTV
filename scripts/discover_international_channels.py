@@ -151,6 +151,8 @@ def policy(a,name,allow_legacy_group=False):
  name_key=norm(name)
  if not name or name_key in {"","na","unknown","test","demo","sample","placeholder","newchannel","unnamed","noname","notavailable","channel","tv"}:
   return None,"non-real/test channel",code
+ if re.search(r"\b(?:radio station|radio|fm radio|am radio)\b", text, re.I) or "radio" in group_parts:
+  return None,"radio-only service is not a television channel",code
 
  # Genre classification is deliberately independent of discovery eligibility.
  # This supports consistent placement of already-curated/imported channels.
