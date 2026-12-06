@@ -294,7 +294,7 @@ def verify(playlist: Path, state: Path):
             explicit_review_hold = (
                 row["group"] == "Review"
                 and re.search(
-                    r'\\bx-discovery-hold-reason="(?:unverified-backup-stream|unverified-special-primary)"',
+                    r'\bx-discovery-hold-reason="(?:unverified-backup-stream|unverified-special-primary)"',
                     str(row.get("info", "")),
                     re.I,
                 )

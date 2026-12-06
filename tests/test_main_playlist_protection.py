@@ -222,8 +222,8 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             text = playlist.read_text(encoding="utf-8")
             text += (
                 '#EXTINF:-1 tvg-id="B4UMusic.in" tvg-name="B4U Music" '
-                'group-title="Review" x-discovery-hold-reason="unverified-backup-stream",B4U Music\\n'
-                'https://example.org/b4u-music.m3u8\\n'
+                'group-title="Review" x-discovery-hold-reason="unverified-backup-stream",B4U Music\n'
+                'https://example.org/b4u-music.m3u8\n'
             )
             playlist.write_text(text, encoding="utf-8")
             guard.verify(playlist, state)
