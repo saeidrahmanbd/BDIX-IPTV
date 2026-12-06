@@ -84,6 +84,22 @@ The dedicated third-stage report at [reports/iptv-duplicate-third-stage.json](ip
 
 These results do not imply 33 channels should be deleted. The rows are protected Backup alternatives, and no stream URLs were changed. The first/second/third-stage reports should be used together before any future owner-approved backup cleanup.
 
+## Transport and URL-risk review
+
+| Measure | Result |
+|---|---:|
+| HTTPS stream URLs | 1,268 |
+| HTTP stream URLs | 345 |
+| Unique hosts serving HTTP URLs | 128 |
+| HTTP entries using IP-literal hosts | 217 |
+| Unique IP-literal HTTP hosts | 79 |
+| URLs with a query parameter named `token` | 1 |
+| Exact duplicate stream URLs | 0 |
+
+The current snapshot has 345 HTTP endpoints (not the 374 counted in an earlier audit). HTTP is not automatically a defect: some providers publish only HTTP endpoints, and changing schemes or hosts without a provider-side check can break working streams. No URL was upgraded, rewritten or removed.
+
+Fifty-one URLs match a broad Xtream-like path shape, but that pattern alone does not prove that a username/password is embedded. They remain flagged for source-aware review rather than being treated as confirmed credentials. One URL (Colors Bangla Cinema) contains a query parameter named `token`; its value is deliberately not reproduced in this report. Review its provider authorization and exposure before any rotation or URL change.
+
 ## Xtream and protected queues
 
 The Xtream worker explicitly excludes `Review`, `New Channels` and `New Backups` (and the legacy `Not Playing` alias). The prepared playlist also leaves all protected queue entries unnumbered.
