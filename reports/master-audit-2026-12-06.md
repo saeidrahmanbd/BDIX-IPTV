@@ -104,6 +104,12 @@ Fifty-one URLs match a broad Xtream-like path shape, but that pattern alone does
 
 The Xtream worker explicitly excludes `Review`, `New Channels` and `New Backups` (and the legacy `Not Playing` alias). The prepared playlist also leaves all protected queue entries unnumbered.
 
+## EPG status
+
+The latest available combined EPG coverage report was generated at **2026-12-06 06:11 UTC** and audits both maintained playlists, not this IPTV playlist alone. It reports 1,013 of 2,644 active IDs mapped (38.3%) and 871 with usable current/future schedules (32.9%). Those figures are a historical combined baseline, not a current IPTV-only coverage result.
+
+The latest `Refresh IPTV EPG` workflow run (#2357) was still pending during this audit. Therefore this report does not claim that the current XMLTV publication or IPTV-only EPG coverage has passed. Re-check the completed workflow and regenerate the EPG coverage report before treating guide coverage as current.
+
 ## Outstanding work
 
 1. Complete source-verified localization for the nine missing logos.
