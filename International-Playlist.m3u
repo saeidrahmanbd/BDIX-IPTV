@@ -8224,3 +8224,96 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791812.ts
 http://neorcqds.top:8080/4241763327415375/f206ced7f9fb/73823
 #EXTINF:-1 tvg-id="FashionTVParisLOriginal.fr@SD" channel-id="FashionTVParisLOriginal.fr@SD" tvg-language="fra" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fashiontv-paris-l-original-1080p-ccf00a0d8f.png" tvg-country="FR" group-title="Fashion TV" tvg-name="FashionTV Paris L'Original",FashionTV Paris L'Original
 https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+
+#EXTINF:-1 tvg-name="Madras FM TV" tvg-chno="997" group-title="Indian Music",Madras FM TV
+https://edge12.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8
+#EXTINF:-1 tvg-name="Colors Infinity HD" tvg-chno="999" group-title="Indian Entertainment",Colors Infinity HD
+http://103.175.73.12:8080/live/29/29_0.m3u8
+#EXTINF:-1 tvg-name="NBC Sports" tvg-chno="1001" group-title="Sports",NBC Sports
+https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-name="NFL Network" tvg-chno="1002" group-title="Sports",NFL Network
+https://tvsen6.aynaott.com/nfl/index.m3u8
+#EXTINF:-1 tvg-name="Real Madrid TV" tvg-chno="1003" group-title="Sports",Real Madrid TV
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
+#EXTINF:-1 tvg-name="Vivacom Arena" tvg-chno="1004" group-title="Sports",Vivacom Arena
+http://213.91.179.28:8000/play/a053
+#EXTINF:-1 tvg-name="51 Radio TV" tvg-chno="1005" group-title="International",51 Radio TV
+http://wms.shared.streamshow.it/canale51/canale51/playlist.m3u8
+#EXTINF:-1 tvg-name="Chroma TV" tvg-chno="1008" group-title="International",Chroma TV
+https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
+#EXTINF:-1 tvg-name="Dove Channel" tvg-chno="1010" group-title="International",Dove Channel
+https://linear-896.frequency.stream/dist/xumo/896/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-name="FX TV" tvg-chno="1013" group-title="International",FX TV
+https://tvsen3.aynaott.com/jTqkTE8W/index.m3u8
+#EXTINF:-1 tvg-name="Radio Bruno TV" tvg-chno="1022" group-title="International",Radio Bruno TV
+http://stream7.xdevel.com/video0s975758-1051/stream/playlist.m3u8
+#EXTINF:-1 tvg-name="RADIO CLUB DJ TV" tvg-chno="1023" group-title="International",RADIO CLUB DJ TV
+https://radioclubdj.pro/stream/tv.m3u8
+#EXTINF:-1 tvg-name="Radio Ibiza TV" tvg-chno="1024" group-title="International",Radio Ibiza TV
+https://5929b138b139d.streamlock.net/RadioIbizaTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Italia TV" tvg-chno="1025" group-title="International",Radio Italia TV
+https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/stream03/streamPlaylist.m3u8
+#EXTINF:-1 tvg-name="Radio SWH TV" tvg-chno="1026" group-title="International",Radio SWH TV
+https://00ff00.latnet.media/edge/swh_tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TVM 3" tvg-chno="1027" group-title="International",TVM 3
+http://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
+#EXTINF:-1 tvg-name="TVM3" tvg-chno="1028" group-title="International",TVM3
+https://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
+#EXTINF:-1 tvg-name="Vintage Radio Tv" tvg-chno="1029" group-title="International",Vintage Radio Tv
+https://5f22d76e220e1.streamlock.net/vintageradiotv/vintageradiotv/playlist.m3u8
+#EXTINF:-1 tvg-name="Heritage+" tvg-chno="1037" group-title="Documentaries",Heritage+
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e4523706-f2a8-4b0f-b081-40fe59a46f81/manifest.m3u8
+#EXTINF:-1 tvg-name="History Hunters" tvg-chno="1038" group-title="Documentaries",History Hunters
+https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-name="History2" tvg-chno="1039" group-title="Documentaries",History2
+http://88.212.15.50/live/test_h2/playlist.m3u8
+#EXTINF:-1 tvg-name="Law & Crime" tvg-chno="1040" group-title="Documentaries",Law & Crime
+https://a-cdn.klowdtv.com/live3/law_720p/chunks.m3u8
+#EXTINF:-1 tvg-name="PBS America" tvg-chno="1041" group-title="Documentaries",PBS America
+http://185.19.191.2:8090/PBS/index.m3u8
+#EXTINF:-1 tvg-name="True History" tvg-chno="1042" group-title="Documentaries",True History
+https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-name="Unsolved Mysteries" tvg-chno="1043" group-title="Documentaries",Unsolved Mysteries
+https://d31z96rdrmwfsp.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-name="Untold Stories of the E.R." tvg-chno="1044" group-title="Documentaries",Untold Stories of the E.R.
+https://aegis-cloudfront-1.tubi.video/a0b550d8-29c6-49f5-a4f7-939d9eeec962/master.m3u8
+#EXTINF:-1 tvg-name="Xplore" tvg-chno="1045" group-title="Documentaries",Xplore
+http://web.onair-radio.eu:1935/explorecy/explorecy/playlist.m3u8
+#EXTINF:-1 tvg-name="BabyFirst Spanish" tvg-chno="1047" group-title="Kids",BabyFirst Spanish
+http://168.228.44.241:9997/play/a07u/index.m3u8
+#EXTINF:-1 tvg-name="Barbie and Friends" tvg-chno="1048" group-title="Kids",Barbie and Friends
+https://d1xqdnwy1bo05f.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/barb.m3u8
+#EXTINF:-1 tvg-name="Boomerang" tvg-chno="1050" group-title="Kids",Boomerang
+http://41.205.93.154/BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-name="Cartoonito Latin America" tvg-chno="1051" group-title="Kids",Cartoonito Latin America
+http://45.228.234.30:16000/play/a00h/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Family" tvg-chno="1053" group-title="Kids",Discovery Family
+https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Kids Brazil" tvg-chno="1054" group-title="Kids",Discovery Kids Brazil
+http://45.228.234.30:16000/play/a01s/index.m3u8
+#EXTINF:-1 tvg-name="LooLoo Kids TV" tvg-chno="1063" group-title="Kids",LooLoo Kids TV
+https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8
+#EXTINF:-1 tvg-name="Mattel Jr." tvg-chno="1064" group-title="Kids",Mattel Jr.
+https://dc6v647pwrp79.cloudfront.net/matjr.m3u8
+#EXTINF:-1 tvg-name="MeTV Toons" tvg-chno="1066" group-title="Kids",MeTV Toons
+https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
+#EXTINF:-1 tvg-name="Nickelodeon Arabia" tvg-chno="1071" group-title="Kids",Nickelodeon Arabia
+http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-name="Nickelodeon Germany" tvg-chno="1072" group-title="Kids",Nickelodeon Germany
+http://90.183.52.46:4000/play/a046/index.m3u8
+#EXTINF:-1 tvg-name="Nickelodeon Latin America" tvg-chno="1073" group-title="Kids",Nickelodeon Latin America
+http://181.78.79.131:8000/play/a0qm
+#EXTINF:-1 tvg-name="Plim Plim" tvg-chno="1076" group-title="Kids",Plim Plim
+http://45.70.168.162:1503/play/a02a/index.m3u8
+#EXTINF:-1 tvg-name="RTL Super HD" tvg-chno="1078" group-title="Kids",RTL Super HD
+https://s6.hopslan.com/superX/index.m3u8
+#EXTINF:-1 tvg-name="Semillitas TV" tvg-chno="1079" group-title="Kids",Semillitas TV
+http://168.196.127.137:6001/play/a04y/index.m3u8
+#EXTINF:-1 tvg-name="TiJi" tvg-chno="1083" group-title="Kids",TiJi
+https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Tom and Jerry" tvg-chno="1084" group-title="Kids",Tom and Jerry
+https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
+#EXTINF:-1 tvg-name="Tooncast" tvg-chno="1085" group-title="Kids",Tooncast
+http://45.228.234.30:16000/play/a019/index.m3u8
+#EXTINF:-1 tvg-name="Al-Ataba Al-Alawiya Quran TV" tvg-chno="1087" group-title="Religious",Al-Ataba Al-Alawiya Quran TV
+https://ktvlive.online/stream/hls/ch1.m3u8
