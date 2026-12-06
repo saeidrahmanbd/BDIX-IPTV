@@ -16,8 +16,8 @@ LOGOS = Path("logos")
 RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
 ATTR_RE = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 FIXED = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani"]
-TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "Backup"]
-FORBIDDEN = {"international movies", "international music", "backups", "test", "new channels", "new backups", "new backup"}
+TAIL = ["Review", "Backup", "Adult", "Fashion TV", "New Channels", "New Backups"]
+FORBIDDEN = {"international movies", "international music", "backups", "test", "new backup"}
 BD_TZ = ZoneInfo("Asia/Dhaka")
 
 
@@ -101,10 +101,10 @@ GENRE_GROUPS_WITH_FOREIGN_RESTRICTIONS = {"news","religious","documentary & wild
 def genre_group_policy_error(a, name, group):
     """Enforce the same country-specific policy used by discovery and recovery."""
     key=(group or "").strip().casefold()
-    # Review and Backup are operational holding groups; obsolete discovery queues are forbidden.
+    # Review, Backup and the two discovery queues are operational holding groups.
     if key == "fashion tv":
         return "" if discovery.FASHION_RE.search(name) else "Fashion TV group contains a non-Fashion TV channel"
-    if key in {"backup","review","adult","test"}:
+    if key in {"backup","review","adult","test","new channels","new backups"}:
         return ""
     fixed_country = {
         "bangladesh":"BD", "pakistani":"PK", "indian bangla":"IN",
@@ -219,13 +219,10 @@ def main(argv=None):
             baseline_blocks.append(current)
         baseline_pairs = Counter(tuple(block) for block in baseline_blocks)
         current_pairs = Counter(tuple(block) for block in blocks)
-        # Reorganization may consolidate groups and alphabetize rows. Preserve
-        # every pre-existing block byte-for-byte, but do not require its former
-        # position; identity/content changes and removals remain forbidden.
-        missing = [block for block, count in baseline_pairs.items()
-                   if current_pairs[block] < count]
-        if missing:
-            raise SystemExit("An existing International EXTINF/URL block changed or disappeared.")
+        # Discovery may insert queue rows, but existing blocks stay byte-for-byte and in relative order.
+        current_cursor = iter(tuple(block) for block in blocks)
+        if not all(any(candidate == tuple(old) for candidate in current_cursor) for old in baseline_blocks):
+            raise SystemExit("An existing International EXTINF/URL block changed, disappeared or changed relative order.")
     new_pair_counts = baseline_pairs.copy()
 
     urls, groups_seen, group_set = [], [], set()
@@ -256,7 +253,7 @@ def main(argv=None):
         code = country_group_labels.get(group_key)
         if code is None:
             code = discovery.country_code(a)
-        if not args.metadata_only and (not args.baseline or is_new):
+        if not args.metadata_only and args.baseline and is_new:
             if group_key in country_group_labels or group_key == "pakistani":
                 # Existing dedicated country groups are owner-curated legacy content.
                 # The strict Movies/Music-only rule applies to new discovery queues and
@@ -264,33 +261,25 @@ def main(argv=None):
                 # Keep country identity authoritative here; do not block maintenance merely
                 # because a legacy country group contains sports/news/general TV.
                 code = country_group_labels.get(group_key, "PK")
-            if args.baseline and is_new:
-                if group_key in {"new channels", "new backup", "new backups"}:
-                    raise SystemExit(f"Obsolete International discovery queue group is forbidden: {group!r} ({name}).")
-                stream_for_policy = next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
-                if not discovery.safe_url(stream_for_policy):
-                    raise SystemExit(f"New International discovery row has an unsafe or tokenized URL: {name!r}.")
-                if group_key == "backup":
-                    represented = discovery.existing_primary_index(blocks)
-                    if discovery.norm(name) not in represented:
-                        raise SystemExit(f"New Backup stream has no represented primary identity: {name!r}.")
-                elif group_key != "review":
-                    target, reason, code = new_discovery_policy_result(a, name)
-                    if target is None:
-                        raise SystemExit(f"New International channel violates discovery policy: {name!r} ({reason or 'not eligible'}).")
-                    country_primary_ids = defaultdict(set)
-                    for candidate_block in blocks:
-                        candidate_attrs = attrs(candidate_block[0])
-                        candidate_group = candidate_attrs.get("group-title", "").strip()
-                        candidate_code = discovery.country_code(candidate_attrs)
-                        if candidate_code in discovery.ISO_CODES and discovery.counts_toward_country_group(candidate_group, candidate_code):
-                            identity = discovery.primary_identity(candidate_attrs, (candidate_attrs.get("tvg-name") or candidate_block[0].rsplit(",", 1)[-1]).strip())
-                            if identity:
-                                country_primary_ids[candidate_code].add(identity)
-                    qualified = discovery.qualified_country_groups(country_primary_ids)
-                    expected_group = discovery.primary_target(target, code, qualified)
-                    if group != expected_group:
-                        raise SystemExit(f"New International channel is in {group!r}; expected permanent group {expected_group!r}: {name!r}.")
+            stream_for_policy = next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
+            if not discovery.safe_url(stream_for_policy):
+                raise SystemExit(f"New International discovery row has an unsafe or tokenized URL: {name!r}.")
+            if group_key == "new backups":
+                represented = discovery.existing_primary_index(blocks)
+                if discovery.norm(name) not in represented:
+                    raise SystemExit(f"New Backups stream has no represented primary identity: {name!r}.")
+            elif group_key == "new channels":
+                target, reason, code = new_discovery_policy_result(a, name)
+                if target is None:
+                    raise SystemExit(f"New International channel violates discovery policy: {name!r} ({reason or 'not eligible'}).")
+                genre = discovery.infer_genre({**a, "group-title": "International"}, name)
+                declared = (a.get("tvg-content") or "").strip()
+                if declared.casefold() != genre.casefold():
+                    raise SystemExit(f"New International channel must declare verified tvg-content={genre}: {name!r}.")
+                if code not in discovery.ISO_CODES:
+                    raise SystemExit(f"New International channel has unknown country evidence: {name!r}.")
+            else:
+                raise SystemExit(f"New International discovery row must use New Channels/New Backups: {group!r} ({name}).")
             genre_issue = genre_group_policy_error(a, name, group)
             if genre_issue:
                 raise SystemExit(

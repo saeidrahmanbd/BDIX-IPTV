@@ -20,7 +20,7 @@ FIXED = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian
 TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "Backup"]
 BACKUP_GROUPS = {"backup", "backups", "new backup", "new backups"}  # legacy queue aliases are migrated into Backup
 # Permanent owner-curated categories are protected from the stricter new-discovery policy.
-CURATED_PRIMARY_GROUPS = set(group_order_policy.load_order()) - {"International", "Review", "Backup"}
+CURATED_PRIMARY_GROUPS = set(group_order_policy.load_order()) - {"International", "Review", "Backup", "New Channels", "New Backups"}
 # Review and Backup rows are protected from unapproved removal; legacy discovery queues are migrated.
 PROTECTED_GROUPS = {"backup", "backups", "not playing", "review"}
 INDIAN_GROUPS = {"Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment"}
@@ -245,7 +245,7 @@ def is_adult_channel(a, name, group):
 
 
 def classify(a, name, group, country, promote_backup=False):
-    """Apply regional policy; migrate legacy discovery queues into permanent groups and Backup."""
+    """Apply regional policy to legacy rows without promoting manual-review queues."""
     group = str(group or "").strip()
     group_key = group.casefold()
     # Normalize accidental ISO-3166 alpha-2 group titles (for example "DO")
@@ -254,7 +254,12 @@ def classify(a, name, group, country, promote_backup=False):
         group = discovery.country_group(group_key.upper()) or group
         group_key = group.casefold()
     key = channel_key(name)
-    joined = f"{name} {a.get('tvg-id', '')} {a.get('channel-id', '')}"
+    joined = f"{name} {a.get('tvg-name', '')} {a.get('tvg-id', '')} {a.get('channel-id', '')} {a.get('group-title', '')}"
+    if re.search(r"\b(?:radio station|radio|fm radio|am radio)\b", joined, re.I) or group_key == "radio":
+        return None, None, "test/VOD/non-TV name"
+    if group_key in QUEUE_GROUPS:
+        # Discovery queues are manual-review destinations, never migration sources.
+        return group, infer_kind(name, group, a), None
 
     # Known religious identities must never be relabelled as Music by provider metadata.
     # Other already-curated owner groups remain protected; new/International candidates
@@ -530,6 +535,13 @@ def main():
         raise SystemExit("International-Playlist.m3u is missing; refusing to create it.")
     original = PLAYLIST.read_text(encoding="utf-8-sig")
     preamble, blocks = parse_playlist(original)
+    discovery_queue_groups = {"new channels", "new backups", "new backup"}
+    if any(
+        attrs(block[0]).get("group-title", "").strip().casefold() in discovery_queue_groups
+        for block in blocks if block and block[0].startswith("#EXTINF:")
+    ):
+        print("Manual-review discovery queues detected; automatic reorganization is disabled and the playlist is left unchanged.")
+        return 0
     staged, removed, preserved = [], Counter(), Counter()
     names_normalized = malformed_options = invalid_logos = 0
 

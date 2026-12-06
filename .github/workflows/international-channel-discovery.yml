@@ -1,7 +1,7 @@
 name: International Channel Discovery
 run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recovery' || github.workflow }}
 
-# Direct-to-permanent-group International discovery; strict worldwide Movies/Music-only policy.
+# Queue-only International discovery; strict worldwide Movies/Music-only policy.
 
 # [manual-international-discovery] Execute a real post-repair publication verification on 2026-12-02.
 
@@ -19,7 +19,7 @@ concurrency:
   group: international-channel-discovery-run-v1
   cancel-in-progress: false
 # Dedicated International discovery and country/genre grouping owner.
-# New primaries enter permanent groups; represented-identity alternates enter Backup.
+# First-time identities enter New Channels; verified represented-identity alternates enter New Backups. No automatic promotion.
 on:
   push:
     branches: [main]
@@ -101,7 +101,7 @@ jobs:
 
   discover:
     needs: [daily_guard, policy_tests]
-    if: needs.daily_guard.outputs.should_run == 'true'
+    if: needs.daily_guard.outputs.should_run == 'true' && github.event_name != 'push'
     # Shared main-branch writer queue. Set on the writing job, not the workflow,
     # so runs whose jobs are skipped do not occupy the queue.
     concurrency:
@@ -139,7 +139,7 @@ jobs:
         run: python scripts/enforce_playlist_attribution.py International-Playlist.m3u
       - name: Verify newly discovered streams and local logos
         run: python scripts/validate_discovery_run.py probe International-Playlist.m3u reports/international-channel-discovery.md /tmp/International-Playlist.before.m3u international
-      - name: Validate International permanent-group discovery and Backup placement
+      - name: Validate International New Channels/New Backups placement and preservation
         id: validate_international_playlist
         run: python scripts/validate_international_playlist.py --baseline /tmp/International-Playlist.before.m3u
       - name: Verify protected International stream URLs survived reorganization
@@ -189,7 +189,7 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add International-Playlist.m3u reports/international-channel-discovery.md logos/ scripts/discover_international_channels.py scripts/validate_discovery_run.py tests/test_international_discovery_policy.py tests/test_discovery_run_validation.py
+          git add International-Playlist.m3u reports/international-channel-discovery.md logos/ config/international-group-order.json scripts/discover_international_channels.py scripts/validate_discovery_run.py scripts/validate_international_playlist.py scripts/international_group_order.py tests/test_international_discovery_policy.py tests/test_discovery_run_validation.py tests/test_international_group_order.py
           if git diff --cached --quiet; then
             echo "No International discovery changes to publish."
             exit 0

@@ -340,11 +340,11 @@ def validate_rendered_playlist(playlist_text):
         raise ValueError("Category registry must contain unique category names")
     baseline = international_policy.group_order_policy.load_order()
     has_permanent_contract = registry[:len(baseline)] == baseline
+    if any(str(group).strip().casefold() == "new backup" for group in registry):
+        raise ValueError("International registry must not contain the invalid singular New Backup group")
     if has_permanent_contract:
         if REVIEW not in registry:
             raise ValueError("Review must remain in the permanent International registry")
-        if any(str(group).strip().casefold() in {"new channels", "new backups", "new backup"} for group in registry):
-            raise ValueError("International registry must not contain discovery queue groups")
 
     seen_urls = set()
     seen_groups = []
@@ -377,7 +377,8 @@ def render_playlist(preamble, blocks):
     registry = json.loads(preamble[idx].split(":", 1)[1])
     if not isinstance(registry, list):
         raise ValueError("Playlist category registry is not a list")
-    registry = [g for g in registry if str(g).strip().casefold() not in {"new channels", "new backups", "new backup"}]
+    if any(str(g).strip().casefold() == "new backup" for g in registry):
+        raise ValueError("International registry contains the invalid singular New Backup group")
     if REVIEW not in registry:
         pos = next((i for i, g in enumerate(registry) if g == "Backup"), len(registry))
         registry.insert(pos, REVIEW)
@@ -387,11 +388,14 @@ def render_playlist(preamble, blocks):
     present_groups = {group_of(block[0]) for block in blocks if group_of(block[0])}
     registry = international_policy.group_order_policy.merge_order(set(registry) | present_groups)
     preamble[idx] = "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry, ensure_ascii=False)
-    rank = {g: i for i, g in enumerate(registry)}
-    def natural(s):
-        return tuple(int(x) if x.isdigit() else x.casefold() for x in re.split(r"(\d+)", s or ""))
-    blocks.sort(key=lambda b: (rank.get(group_of(b[0]), len(rank)), natural(name_of(b[0])), (urls(b)[0] if urls(b) else "").casefold()))
-    return "\n".join(preamble + [line for b in blocks for line in b]).rstrip() + "\n"
+    # Preserve existing row order within each group. Only rows whose group
+    # changed through an explicitly authorized Review recovery move to the
+    # registered destination group; no global alphabetical rewrite is done.
+    grouped = {group: [] for group in registry}
+    for block in blocks:
+        grouped.setdefault(group_of(block[0]), []).append(block)
+    ordered_blocks = [block for group in registry for block in grouped.get(group, [])]
+    return "\n".join(preamble + [line for b in ordered_blocks for line in b]).rstrip() + "\n"
 
 
 
@@ -446,46 +450,9 @@ def _review_recovery_target(info: str, original_group: str,
     a = attrs(info)
     name = name_of(info)
     if original_key in {"new channels", "new backup", "new backups"}:
-        # Legacy staged rows are never returned to obsolete queues. A verified
-        # alternate joins Backup only when its identity already has a primary;
-        # otherwise it is classified as a first-time permanent-group channel.
-        country = international_policy.country_code(a, "International", name)
-        if not country or country == "ZZ":
-            return None
-        eligible_target, eligibility_reason, _ = international_policy.discovery.discovery_eligibility(
-            {**a, "group-title": "International"}, name
-        )
-        if not eligible_target or eligibility_reason:
-            return None
-        identity_keys = _row_identity_keys(info, country)
-        if original_key in {"new backup", "new backups"} and identity_keys & primary_keys:
-            return "Backup"
-        target, kind, reason = international_policy.classify(
-            {**a, "group-title": "International"}, name, "International", country, promote_backup=True
-        )
-        if reason or not target or target in {"Review", "Backup"}:
-            return None
-        if identity_keys & primary_keys:
-            return "Backup"
-        if target == "__FOREIGN__":
-            candidates = set(country_ids.get(country, set()))
-            name_key = international_policy.channel_key(name)
-            if name_key:
-                candidates.add(name_key)
-            target = (
-                international_policy.discovery.country_group(country)
-                if len(candidates) >= international_policy.discovery.COUNTRY_THRESHOLD
-                else "International"
-            ) or "International"
-        elif target == "Pakistani":
-            candidates = set(country_ids.get("PK", set()))
-            candidates.add(international_policy.channel_key(name))
-            if len(candidates) < international_policy.discovery.COUNTRY_THRESHOLD:
-                target = "International"
-        primary_keys.update(identity_keys)
-        if country not in {"BD", "IN"} and target in {"International", "Pakistani"} | set(international_policy.discovery.COUNTRY_NAMES.values()):
-            country_ids[country].add(international_policy.channel_key(name))
-        return target
+        # These queues are explicitly owner/manual-review destinations.
+        # A successful health probe is diagnostic and never promotes them.
+        return REVIEW
     context_group = original_group if original_group and original_group.casefold() != REVIEW.casefold() else "International"
     country = international_policy.country_code(a, context_group, name)
     # A stream with trusted primary-group provenance should return to that
@@ -628,6 +595,13 @@ def apply_results(text, results, history, check_date, protected_master_urls=None
                 and str(rec.get("original_group", "")).casefold() == "adult"
             )
         )
+        protected_discovery_queue = (
+            current.casefold() in {"new channels", "new backup", "new backups"}
+            or (
+                current.casefold() == REVIEW.casefold()
+                and str(rec.get("original_group", "")).casefold() in {"new channels", "new backup", "new backups"}
+            )
+        )
         # A successful probe of a row that is still in Review may be
         # re-evaluated on the same Bangladesh date. This is essential when a
         # policy/recovery fix is deployed after an earlier same-day health run:
@@ -635,12 +609,30 @@ def apply_results(text, results, history, check_date, protected_master_urls=None
         # already recorded today's successful probe. Failures and inconclusive
         # results remain idempotent and never advance twice on the same date.
         if rec.get("last_checked_date") == check_date and not (
-            state == "ok" and current.casefold() == REVIEW.casefold()
+            state == "ok" and current.casefold() == REVIEW.casefold() and not protected_discovery_queue
         ):
             action = "already-checked-today"
         else:
             previous_date, previous_status = rec.get("last_checked_date", ""), rec.get("last_status", "")
-            if protected_adult:
+            if protected_discovery_queue:
+                # Discovery queues and rows previously held from them remain
+                # manual-review destinations; health never promotes or retires them.
+                if current.casefold() in {"new channels", "new backup", "new backups"}:
+                    rec["original_group"] = current
+                rec["consecutive_failures"] = 0
+                rec["consecutive_inconclusive"] = 0
+                rec["auto_review"] = False
+                rec["last_status"] = state
+                if state == "ok":
+                    rec["last_ok_date"] = check_date
+                elif state == "fail":
+                    rec["last_failure_date"] = check_date
+                action = (
+                    "manual-queue-preserved"
+                    if current.casefold() in {"new channels", "new backup", "new backups"}
+                    else "manual-queue-review-preserved"
+                )
+            elif protected_adult:
                 # Keep Adult-origin rows present and out of Review regardless of
                 # probe outcome. Health results remain diagnostic only.
                 if current.casefold() == REVIEW.casefold():

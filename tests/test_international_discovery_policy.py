@@ -34,7 +34,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertNotIn("Adult", summary)
         self.assertIn("only clearly identified Movies and Music", summary)
         self.assertNotIn("accept all genres", summary)
-        self.assertIn("verified alternate streams enter Backup", summary)
+        self.assertIn("verified alternate streams for represented identities enter New Backups", summary)
 
     def test_bd_in_pk_do_not_receive_non_movie_music_discovery_exemptions(self):
         cases = [
@@ -58,7 +58,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 self.assertTrue(reason)
                 self.assertEqual(verified, country)
 
-    def test_existing_primary_index_excludes_review_and_backup_but_counts_primary_queue(self):
+    def test_existing_primary_index_counts_new_channels_but_excludes_new_backups_review_and_backup(self):
         blocks = [
             ['#EXTINF:-1 tvg-name="Star Gold" group-title="Review",Star Gold', "https://example.org/star-gold-review.m3u8"],
             ['#EXTINF:-1 tvg-name="Star Movies Select" group-title="Backup",Star Movies Select', "https://example.org/star-movies-select-backup.m3u8"],
@@ -69,10 +69,39 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         index = discovery.existing_primary_index(blocks)
         self.assertNotIn(discovery.norm("Star Gold"), index)
         self.assertNotIn(discovery.norm("Star Movies Select"), index)
-        self.assertNotIn(discovery.norm("New Candidate"), index)
+        self.assertIn(discovery.norm("New Candidate"), index)
         self.assertNotIn(discovery.norm("Queued Alternate"), index)
         self.assertNotIn(discovery.norm("Ignored Test"), index)
 
+    def test_ctv_and_busuioc_are_classified_as_music_and_queued_as_new_channels(self):
+        cases = [
+            ("CTV (India)", "IN", "CTV.in"),
+            ("Busuioc TV", "MD", "BusuiocTV.md"),
+        ]
+        for name, country, ident in cases:
+            with self.subTest(name=name):
+                attrs = {"tvg-country": country, "tvg-id": ident, "group-title": "Music", "tvg-content": "Music"}
+                target, reason, verified = discovery.discovery_eligibility(attrs, name)
+                self.assertEqual((target, reason, verified), ("International Music", None, country))
+                self.assertEqual(discovery.infer_genre(attrs, name), "Music")
+                self.assertEqual(discovery.discovery_queue_target(False), "New Channels")
+                self.assertEqual(discovery.discovery_queue_target(True), "New Backups")
+    def test_health_validation_preserves_legacy_non_movie_rows_but_rejects_new_ones(self):
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            playlist = Path(tmp) / "International-Playlist.m3u"
+            baseline = Path(tmp) / "before.m3u"
+            registry = intl_validator.group_order_policy.load_order()
+            header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(), "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
+            legacy = '#EXTINF:-1 tvg-id="AS3SportTV.us" tvg-name="AS3 Sport TV" tvg-country="US" tvg-content="Sports" group-title="International",AS3 Sport TV\nhttps://example.org/as3-sport.m3u8\n'
+            playlist.write_text(header + legacy, encoding="utf-8")
+            with patch.object(intl_validator, "PLAYLIST", playlist):
+                intl_validator.main([])
+                baseline.write_text(header, encoding="utf-8")
+                new_queue_row = '#EXTINF:-1 tvg-id="NewSport.us" tvg-name="New Sports Channel" tvg-country="US" tvg-content="Sports" group-title="New Channels",New Sports Channel\nhttps://example.org/new-sports.m3u8\n'
+                playlist.write_text(header + new_queue_row, encoding="utf-8")
+                with self.assertRaises(SystemExit):
+                    intl_validator.main(["--baseline", str(baseline)])
     def test_safe_url_rejects_proxy_and_worker_routes(self):
         self.assertFalse(discovery.safe_url("https://rundle.tv/proxy5.php?src=https://origin.example/live.m3u8"))
         self.assertFalse(discovery.safe_url("https://relay.example/worker/live.m3u8"))
@@ -891,6 +920,11 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             (None, "Adult channels are outside the Movies/Music-only discovery policy", "US"),
         )
 
+    def test_radio_only_services_are_rejected_from_movie_music_discovery(self):
+        target, reason, code = self.eligible("Dismar Radio TV", "Music", "PY", "DismarRadioTV.py@SD")
+        self.assertIsNone(target)
+        self.assertIn("non-TV", reason)
+        self.assertEqual(code, "PY")
     def test_permanently_banned_identity_is_rejected_before_kids_genre_shortcut(self):
         attrs={"tvg-id":"UniqueTV.in@SD","tvg-country":"IN","group-title":"Kids"}
         target,reason,code=discovery.discovery_eligibility(attrs,"Unique TV")
