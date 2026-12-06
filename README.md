@@ -136,7 +136,7 @@ A visual selection of five featured channels from each playlist group.
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-1.png" alt="Sony Sports Ten 1 channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-1-hindi.png" alt="Star Sports 1 Hindi channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/t-sports.png" alt="T Sports channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+200</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+197</strong><br>more channels</td>
 </tr></table>
 
 ### 🌐 International
