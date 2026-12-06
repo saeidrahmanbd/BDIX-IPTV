@@ -69,6 +69,13 @@ Nine primary rows still lack a logo reference:
 
 Forty-five primary rows use `tvg-language=und`. These values are retained where a reliable language source is not established; they must not be guessed. The nine missing logo assets remain unresolved until an authentic image can be verified and stored locally. Placeholder artwork and remote logo URLs are not acceptable repairs.
 
+Additional primary metadata checks:
+
+- `tvg-name` and the displayed channel name match on all 980 primary rows.
+- No remaining primary `channel-id` / `tvg-id` mismatches after the RK TV correction.
+- No duplicate primary channel IDs or duplicate exact stream URLs.
+- No obvious resolution/codec suffix clutter was found in display names; the one `4K Travel` match is part of the channel name, not a resolution tag.
+
 ## Backup identity review
 
 Nineteen Backup rows do not have an exact `tvg-id` match in the primary groups. This is a review flag, not proof that the entries are invalid: some may be alternate regional feeds or may have a legitimate identity mismatch. They remain in Backup pending channel-by-channel identity verification. Backup rows are not automatically deleted or promoted.
