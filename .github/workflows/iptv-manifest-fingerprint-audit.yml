@@ -1,0 +1,52 @@
+name: IPTV Manifest Fingerprint Audit
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/iptv-manifest-fingerprint-audit.yml'
+      - 'scripts/iptv_manifest_fingerprint_audit.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iptv-manifest-fingerprint-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Run read-only manifest and segment comparison
+        env:
+          PYTHONUNBUFFERED: '1'
+        run: python scripts/iptv_manifest_fingerprint_audit.py
+      - name: Publish report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/iptv-manifest-fingerprint-audit.md reports/iptv-manifest-fingerprint-audit.json
+          if git diff --cached --quiet; then
+            echo "No report changes to publish."
+          else
+            git commit -m "Publish IPTV manifest fingerprint audit"
+            git push origin HEAD:main
+          fi
+      - name: Upload raw structured report
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: iptv-manifest-fingerprint-audit
+          path: |
+            reports/iptv-manifest-fingerprint-audit.md
+            reports/iptv-manifest-fingerprint-audit.json
+          retention-days: 30
