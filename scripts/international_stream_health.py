@@ -594,7 +594,8 @@ def apply_results(text, results, history, check_date, protected_master_urls=None
                 current.casefold() == REVIEW.casefold()
                 and str(rec.get("original_group", "")).casefold() == "adult"
             )
-        )        protected_discovery_queue = (
+        )
+        protected_discovery_queue = (
             current.casefold() in {"new channels", "new backup", "new backups"}
             or (
                 current.casefold() == REVIEW.casefold()
