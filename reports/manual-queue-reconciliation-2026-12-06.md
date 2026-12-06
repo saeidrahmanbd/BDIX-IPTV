@@ -36,14 +36,15 @@ Metadata was reconciled using the IPTV-org channel and feed catalogue, the repos
 - Missing `tvg-content` values were filled from catalogue categories where available and from unambiguous genre groups (Movies, Music, Sports, Documentary, Kids and Religion). Unknown/multiformat channels were not assigned a guessed genre.
 - `tvg-name` and `group-title` are present on all entries.
 - A final exact catalogue/feed check resolved Fuego TV as FuegoTV.do (Dominican Republic; Spanish; Music). It also classified ETV Comedy and Comedy Central as Comedy, and Cinevault Westerns as Movies based on its official channel description.
+- The regional kids feeds were also resolved: BBC CBeebies (Poland) uses CBeebies.pl (PL/pol), Nickelodeon Germany uses Nickelodeon.de (DE/deu), and Discovery Kids Brazil is identified as BR/por; no catalogue ID was assigned to the latter because no exact channel ID was found.
 
 ### Remaining metadata gaps
 
 | Field | Primary entries missing | All entries missing | Treatment |
 |---|---:|---:|---|
-| `tvg-id` | 26 | 37 | No reliable exact identity/EPG mapping; left blank |
+| `tvg-id` | 24 | 35 | No reliable exact identity/EPG mapping; left blank |
 | `tvg-logo` | 16 | 16 | No suitable local asset identified; left blank |
-| `tvg-country` | 46 | 60 | Country of broadcast/origin not established; left blank |
+| `tvg-country` | 43 | 57 | Country of broadcast/origin not established; left blank |
 | `tvg-language` | 0 | 18 | Remaining gaps are in manual Review/New Channels queues |
 | `tvg-content` | 132 | 374 | No reliable channel category; left blank |
 
@@ -92,6 +93,9 @@ The initial Test Suite failure was an obsolete integration assertion requiring e
 ## Research references
 
 - [IPTV-org channel/feed database and API schema](https://github.com/iptv-org/api)
+- [CBeebies Poland feed record](https://iptvshub.net/channels/stations/pl/cbeebies/)
+- [Nickelodeon Germany territory and language reference](https://ir.paramount.com/static-files/4e428819-6570-4ac7-8fc2-4f11fb370152#page=8)
+- [Discovery Kids Brasil official channel](https://www.youtube.com/@DiscoveryKidsBR)
 - [IPTV-org database — channel and feed source data](https://github.com/iptv-org/database)
 - [IPTV-org playlist description scheme](https://github.com/iptv-org/iptv/blob/master/docs/stream-description-scheme.md)
 - [HTV US music listing and channel identity](https://tvchannel.world/channel/htv-us/)
