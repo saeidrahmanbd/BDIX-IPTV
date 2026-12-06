@@ -61,6 +61,8 @@ IPTV_FORBIDDEN_CATEGORY_PATTERNS = {
     "news": re.compile(r"\b(?:news(?:\s*\d+)?|headlines?|current affairs|newsroom|bulletin|breaking news|gnt|aaj tak|india today|times now|republic(?:\s+(?:bharat|bangla))?|abp(?:\s+ananda)?|zee news|wion|tv\s*9)\b", re.I),
     "education": re.compile(r"\b(?:education(?:al)?|higher education|university|universities|college|school|e[ -]?learning|learning channel|academic|curriculum|lecture|classroom|courseware|shiksha|vidya|vyas channel|gyandarshan|gyan darshan|swayam|victers|diksha|e[ -]?vidya|educational television|vtu)\b", re.I),
     "business": re.compile(r"\b(?:business|finance|financial|stock market|share market|market news|economy|economic|corporate|investment|investing|trading|money|cnbc|zee business|ndtv profit|et now|moneycontrol|bloomberg)\b", re.I),
+    "agriculture": re.compile(r"\b(?:farming|agriculture|agri|krishi|horticulture)\b", re.I),
+    "knowledge": re.compile(r"\bknowledge\b", re.I),
 }
 IPTV_KNOWN_ISLAMIC_RELIGIOUS_IDS = {
     "ahlulbayttv.uk", "alistiqamatv.om", "alqamartv.ae", "alwafatarim.ye", "almahditv.us",
@@ -84,6 +86,10 @@ IPTV_NON_ISLAMIC_RELIGIOUS_MARKERS = re.compile(
     r"buddhism|buddha|aastha|sadhna|sanskar|jinvani|satsang|jagran|"
     r"disha|darshana|shekinah|calvary|santvani|sharnam|sai\s*tv|sarv\s*dharm\s*sangam|"
     r"amrit\s*gurbani)\b", re.I
+)
+IPTV_DOCUMENTARY_MARKERS = re.compile(
+    r"\b(?:documentar(?:y|ies)|wildlife|nature|history|science|discovery(?:\s+(?:channel|world|turbo))?|"
+    r"national\s+geographic|nat\s*geo|animal\s+planet|history\s*tv)\b", re.I
 )
 SOUTH_ASIAN_LANGUAGE_CODES = {
     "ben", "beng", "bn", "hin", "hi", "urd", "ur", "pan", "pun", "pa",
@@ -536,6 +542,8 @@ def prohibited_channel(
         expanded_values = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", values)
         for category, pattern in IPTV_FORBIDDEN_CATEGORY_PATTERNS.items():
             if pattern.search(expanded_values):
+                if category in {"knowledge", "agriculture"} and IPTV_DOCUMENTARY_MARKERS.search(expanded_values):
+                    continue
                 return f"{'Indian' if resolved_country == 'IN' else 'Pakistani'} {category} channel is prohibited"
         known_category = known_indian_forbidden_category(a, name)
         if known_category:
@@ -585,11 +593,7 @@ def iptv_discovery_genre(a: dict[str, str], name: str, country: str | None = Non
         return "Sports", ""
     if re.search(r"\b(?:kids?|children|childrens|cartoon|animation|animated|junior|nick\s*jr|nickelodeon|disney\s*(?:junior|channel)|baby\s*tv|pogo|hungama|sonic|discovery\s*kids|green\s*gold|sony\s*yay|doraemon)\b", expanded, re.I):
         return "Kids", ""
-    documentary = bool(re.search(
-        r"\b(?:documentar(?:y|ies)|wildlife|nature|history|science|discovery(?:\s+(?:channel|world|turbo))?|"
-        r"national\s+geographic|nat\s*geo|animal\s+planet|history\s*tv)\b",
-        expanded, re.I
-    ))
+    documentary = bool(IPTV_DOCUMENTARY_MARKERS.search(expanded))
     if documentary:
         return "Documentaries", ""
     if re.search(r"\b(?:knowledge)\b", expanded, re.I):
