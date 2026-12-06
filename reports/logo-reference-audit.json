@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5561,
-  "all_explicitly_referenced_logo_files": 2885,
-  "runtime_referenced_logo_files": 2883,
-  "playlist_referenced_logo_files": 2823,
-  "apparently_unreferenced_by_any_text_file": 2676,
-  "apparently_unreferenced_by_runtime_sources": 2678,
+  "all_explicitly_referenced_logo_files": 2883,
+  "runtime_referenced_logo_files": 2881,
+  "playlist_referenced_logo_files": 2816,
+  "apparently_unreferenced_by_any_text_file": 2678,
+  "apparently_unreferenced_by_runtime_sources": 2680,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -12303,10 +12303,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/bbc-top-gear-0ef30aa07b1c15e263ba.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/bbc-top-gear-finland-0ef30aa07b1c15e263ba.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -12683,8 +12679,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/britbox-mysteries-21a47f13c9.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bs-film.png": [
@@ -14604,8 +14598,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/duck-dynasty-d7d5e0544521e2170265.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/duck-tv.png": [
@@ -16562,10 +16554,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/blonde.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/international/bridge-hits-576p.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -19935,8 +19923,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-temas-de-novelas-52562d10f48bddf24188.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/radiofreccia-f59c485942.png": [
@@ -20159,8 +20145,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/retro-cartoon-bae559b525.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/retro-music-tv-1080p-610715c3c9.png": [
@@ -20641,8 +20625,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/silent-witness-and-new-tricks-b365a9c76bdd0203e114.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/silk-way-cinema-d08f775e0b.png": [
@@ -25834,10 +25816,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/bbc-top-gear-0ef30aa07b1c15e263ba.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/bbc-top-gear-finland-0ef30aa07b1c15e263ba.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -26217,8 +26195,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/britbox-mysteries-21a47f13c9.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bs-film.png": [
@@ -28146,8 +28122,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/duck-dynasty-d7d5e0544521e2170265.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/duck-tv.png": [
@@ -30115,10 +30089,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/blonde.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/international/bridge-hits-576p.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -33501,8 +33471,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-temas-de-novelas-52562d10f48bddf24188.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/radiofreccia-f59c485942.png": [
@@ -33727,8 +33695,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/retro-cartoon-bae559b525.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/retro-music-tv-1080p-610715c3c9.png": [
@@ -34210,8 +34176,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/silent-witness-and-new-tricks-b365a9c76bdd0203e114.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/silk-way-cinema-d08f775e0b.png": [
@@ -38215,6 +38179,7 @@
     "logos/bangla-cinema.png",
     "logos/bangla-tv.png",
     "logos/bbc-news.png",
+    "logos/bbc-top-gear-0ef30aa07b1c15e263ba.png",
     "logos/bein-sports-3.png",
     "logos/bflix-movies.png",
     "logos/bhakthi-tv.png",
@@ -38469,6 +38434,7 @@
     "logos/international/bravo-farsi-tv-360p.png",
     "logos/international/bridge-classic-576p.png",
     "logos/international/bridge-deluxe-1080p.png",
+    "logos/international/bridge-hits-576p.png",
     "logos/international/bridge.png",
     "logos/international/bstv-pakistan-576p.png",
     "logos/international/bt-tv-720p.png",
