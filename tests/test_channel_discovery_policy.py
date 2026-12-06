@@ -738,13 +738,20 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
 
     def test_existing_indian_kids_remain_allowed_in_curated_playlist(self):
         playlist = (Path(__file__).resolve().parents[1] / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
-        expected = ["Disney Channel", "Green Gold TV", "WOW Kidz Hindi", "WOW Kidz Tamil", "WOW Kidz Telugu", "ZB Cartoon"]
+        expected = ["Disney Channel", "Green Gold TV", "WOW Kidz Hindi", "WOW Kidz Tamil", "WOW Kidz Telugu"]
         for name in expected:
             with self.subTest(name=name):
                 self.assertRegex(playlist, rf'tvg-name="{re.escape(name)}".*group-title="Kids"|group-title="Kids".*tvg-name="{re.escape(name)}"')
                 attrs = {"tvg-id": "SampleChannel.in", "tvg-country": "IN", "group-title": "Kids"}
                 self.assertIsNone(prohibited_channel(attrs, name))
                 self.assertIn("kids", prohibited_channel(attrs, name, iptv_discovery=True))
+
+        # ZB Cartoon remains an eligible Indian kids identity, but its exact
+        # repeatedly failing stream is quarantined in Review pending a working feed.
+        self.assertRegex(playlist, r'tvg-name="ZB Cartoon".*group-title="Review"|group-title="Review".*tvg-name="ZB Cartoon"')
+        attrs = {"tvg-id": "ZBCartoon.in", "tvg-country": "IN", "group-title": "Kids"}
+        self.assertIsNone(prohibited_channel(attrs, "ZB Cartoon"))
+        self.assertIn("kids", prohibited_channel(attrs, "ZB Cartoon", iptv_discovery=True))
 
     def test_bollywood_old_is_consolidated_under_hindi_movie_classic_and_not_rediscovered(self):
         from stream_url_identity import stream_endpoint_family_key
