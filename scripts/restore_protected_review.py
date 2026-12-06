@@ -215,7 +215,10 @@ def authorized_review_to_primary_target(
 # Explicit owner-approved one-time Backup promotions for the 2026-12-06 master-playlist curation.
 AUTHORIZED_BACKUP_MIGRATIONS.update({
     "channels": ("https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8", "Bangladesh"),
-    "ddyadagiri": ("https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/c89fa6d6f5864ac29670d6f91cb7e32a/index.m3u8", "Indian Entertainment"),
+    "ddyadagiri": [
+        ("https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/c89fa6d6f5864ac29670d6f91cb7e32a/index.m3u8", "Indian Entertainment"),
+        ("https://fta.ektv.in/live/678/master.m3u8", "Review"),
+    ],
     "deshbanglatv": ("https://play-gencdn.easypecker.com/gencdn/glaxytv/index.m3u8", "Bangladesh"),
     "eurosport1": ("http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8", "Sports"),
     "matribhumi": ("https://live.playmax.live/matribhumi/index.m3u8", "Bangladesh"),
@@ -235,6 +238,7 @@ AUTHORIZED_BACKUP_MIGRATIONS.update({
     "radionorbatv": ("https://stream12.xdevel.com/video0s975885-2349/stream/playlist_dvr.m3u8", "Review"),
     "sanandatv": ("http://115.187.41.216:8080/sanandatv.ts", "Review"),
     "tvm3": ("http://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8", "Review"),
+    "gtv": ("https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8", "Review"),
 })
 AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
     "channels": "Backup", "ddyadagiri": "Backup", "deshbanglatv": "Backup",
