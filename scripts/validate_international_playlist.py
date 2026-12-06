@@ -334,7 +334,8 @@ def main(argv=None):
         sample = "; ".join(f"{name}: {path}" for name, path in broken_logos[:5])
         raise SystemExit(f"Broken local logo references: {len(broken_logos)}. Examples: {sample}")
 
-    # IPTV maintenance invokes this validator in --metadata-only mode because it
+    # [master-audit] Keep the metadata-only contract explicit for owner-requested IPTV maintenance.
+# IPTV maintenance invokes this validator in --metadata-only mode because it
     # must not reorganize International country groups. Threshold enforcement is
     # structural and belongs to the dedicated International reorganization run.
     if not args.metadata_only:
