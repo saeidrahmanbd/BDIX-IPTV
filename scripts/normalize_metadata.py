@@ -8,6 +8,7 @@ import json
 import unicodedata
 from urllib.parse import unquote, quote
 from logo_asset_naming import is_blocked_logo_basename
+from renumber_active_channels import fill_missing_primary_numbers_preserving_order
 P=Path("IPTV-Playlist.m3u"); R=Path("reports/metadata-normalization.md")
 RAW_BASE="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
 
@@ -468,7 +469,10 @@ for index, line in enumerate(lines):
   if canonical_logo != current_logo:
    lines[index] = set_attr(line, "tvg-logo", canonical_logo)
    stats["logos"] += 1
-P.write_text("\n".join(lines)+"\n",encoding="utf-8")
+normalized_text = "\n".join(lines) + "\n"
+normalized_text, assigned_numbers = fill_missing_primary_numbers_preserving_order(normalized_text)
+stats["numbers"] += assigned_numbers
+P.write_text(normalized_text,encoding="utf-8")
 digest=hashlib.sha256(P.read_bytes()).hexdigest()
 R.write_text("# Playlist Metadata Normalization\n\n"+f"Generated: **{datetime.now(timezone.utc).isoformat(timespec='seconds')}**\nSource playlist SHA-256: **{digest}**\n\n"+f"- Entries processed: **{len(rows)}**\n- Primary channel numbers added: **{stats['numbers']}**\n- Logo references repaired: **{stats['logos']}**\n- Backup/review entries normalized: **{stats['backups']}**\n",encoding="utf-8")
 print(f"Normalization: entries={len(rows)} numbers={stats['numbers']} logos={stats['logos']} backup_entries={stats['backups']}")
