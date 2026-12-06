@@ -83,7 +83,7 @@ jobs:
     needs: daily_guard
     # The scheduled run follows the daily discovery job; manual dispatch is
     # available for an owner-requested immediate refresh.
-    if: ${{ always() && (github.event_name == 'push' || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success') || needs.daily_guard.outputs.should_run == 'true') }}
+    if: ${{ always() && (github.event_name == 'push' || needs.daily_guard.outputs.should_run == 'true') }}
     concurrency:
       group: iptv-playlist-main-writer-v5
       queue: max
