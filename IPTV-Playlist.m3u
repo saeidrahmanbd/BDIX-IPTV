@@ -511,6 +511,22 @@ https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
 #EXTINF:-1 tvg-name="Taraf TV" tvg-country="RO" tvg-language="ron" tvg-content="Music" tvg-chno="1094" group-title="Indian Music",Taraf TV
 https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8
+#EXTINF:-1 tvg-name="Activa TV" tvg-id="ActivaTV.es@SD" channel-id="ActivaTV.es@SD" tvg-country="ES" tvg-language="spa" tvg-content="Music" tvg-chno="1101" group-title="Indian Music",Activa TV
+https://streamtv.mediasector.es/hls/activatv/index.m3u8
+#EXTINF:-1 tvg-name="Finest TV" tvg-id="FinestTV.de" channel-id="FinestTV.de" tvg-country="DE" tvg-language="deu;tur" tvg-content="Music" tvg-chno="1102" group-title="Indian Music",Finest TV
+https://media.finest.tv/hls/live.m3u8
+#EXTINF:-1 tvg-name="Mas23 TV" tvg-country="PA" tvg-language="spa" tvg-content="Music" tvg-chno="1103" group-title="Indian Music",Mas23 TV
+https://movil.ejeserver.com/live/mas23tv.m3u8
+#EXTINF:-1 tvg-name="P2M TV" tvg-id="P2MTV.fr" channel-id="P2MTV.fr" tvg-country="FR" tvg-language="fra" tvg-content="Music" tvg-chno="1104" group-title="Indian Music",P2M TV
+https://vdo2.pro-fhi.net:3207/stream/play.m3u8
+#EXTINF:-1 tvg-name="SpektraTV" tvg-id="SpektraTV.es" channel-id="SpektraTV.es" tvg-country="ES" tvg-language="spa;eng" tvg-content="Music" tvg-chno="1105" group-title="Indian Music",SpektraTV
+https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-name="TMA" tvg-content="Music" tvg-chno="1106" group-title="Indian Music",TMA
+http://hls.tmacaraibes.com/live/index.m3u8
+#EXTINF:-1 tvg-name="Urbano TV" tvg-id="UrbanoTV.cr@SD" channel-id="UrbanoTV.cr@SD" tvg-country="CR" tvg-language="spa" tvg-content="Music" tvg-chno="1107" group-title="Indian Music",Urbano TV
+https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/chunklist_w248233257.m3u8
+#EXTINF:-1 tvg-name="Venus Media" tvg-country="PY" tvg-language="spa" tvg-content="Music" tvg-chno="1108" group-title="Indian Music",Venus Media
+https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
 #EXTINF:-1 tvg-id="AndTV.in@SD" tvg-name="&TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv.png" tvg-chno="246" channel-id="AndTV.in@SD" tvg-country="IN" tvg-language="hin" group-title="Indian Entertainment",&TV
 https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="AlankarTV.in@SD" tvg-name="Alankar TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/alankar-tv.png" tvg-chno="247" channel-id="AlankarTV.in@SD" tvg-country="IN" tvg-language="ori" group-title="Indian Entertainment",Alankar TV
@@ -3327,40 +3343,24 @@ https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
 https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
 #EXTINF:-1 tvg-id="Baraza Music TV" tvg-name="Baraza Music TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/baraza-music-tv.png" channel-id="Baraza Music TV" tvg-country="GR" tvg-language="ell" group-title="Backup",Baraza Music TV
 https://eco.streams.ovh:8081/barazatv/playlist.m3u8
-#EXTINF:-1 tvg-name="Activa TV" group-title="New Channels",Activa TV
-https://streamtv.mediasector.es/hls/activatv/index.m3u8
 #EXTINF:-1 tvg-name="Bang Bang TV" group-title="New Channels",Bang Bang TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6a98fce2-bf4c-4bfb-91f4-c43851bb3801/manifest.m3u8
-#EXTINF:-1 tvg-name="Finest TV" group-title="New Channels",Finest TV
-https://media.finest.tv/hls/live.m3u8
 #EXTINF:-1 tvg-name="HTV" group-title="New Channels",HTV
 http://45.171.64.30:6060/play/a012/index.m3u8
 #EXTINF:-1 tvg-name="Latin Zone TV" group-title="New Channels",Latin Zone TV
 https://cdn.streamingcpanel.com:3784/live/latinzonetvlive.m3u8
-#EXTINF:-1 tvg-name="Mas23 TV" group-title="New Channels",Mas23 TV
-https://movil.ejeserver.com/live/mas23tv.m3u8
-#EXTINF:-1 tvg-name="P2M TV" group-title="New Channels",P2M TV
-https://vdo2.pro-fhi.net:3207/stream/play.m3u8
 #EXTINF:-1 tvg-name="Persiana Kore" group-title="New Channels",Persiana Kore
 https://korhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Rana Cable TV" group-title="New Channels",Rana Cable TV
 https://ranacable.duckdns.org/RanaCableTV/index.m3u8
-#EXTINF:-1 tvg-name="SpektraTV" group-title="New Channels",SpektraTV
-https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
 #EXTINF:-1 tvg-name="Surena TV" group-title="New Channels",Surena TV
 https://vs20.live.opencaster.com/surenatv_187f915a/index.m3u8
 #EXTINF:-1 tvg-name="Tensions TV" group-title="New Channels",Tensions TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9db01cea-0af6-4382-b2c6-e23525f6640d/manifest.m3u8
 #EXTINF:-1 tvg-name="Tjil TV" group-title="New Channels",Tjil TV
 https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6EWJb/rewind-3600.m3u8
-#EXTINF:-1 tvg-name="TMA" group-title="New Channels",TMA
-http://hls.tmacaraibes.com/live/index.m3u8
 #EXTINF:-1 tvg-name="TV Exitos" group-title="New Channels",TV Exitos
 https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
-#EXTINF:-1 tvg-name="Urbano TV" group-title="New Channels",Urbano TV
-https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/chunklist_w248233257.m3u8
-#EXTINF:-1 tvg-name="Venus Media" group-title="New Channels",Venus Media
-https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
 #EXTINF:-1 tvg-name="ZICO TV" group-title="New Channels",ZICO TV
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
 #EXTINF:-1 tvg-id="8XM.pk@SD" tvg-name="8XM" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/8xm.png" channel-id="8XM.pk@SD" tvg-country="PK" tvg-language="urd" group-title="Review",8XM
