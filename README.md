@@ -203,9 +203,9 @@ Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports 
 |---|---|---|
 | **Primary focus** | Bangladesh, India, Pakistan, sports and selected international channels | Expanded worldwide selection with additional channels from multiple countries |
 | **Content scope** | Core country and sports channels, with religious, kids and documentary categories | Extensive worldwide channel selection, country-based categories and an exclusive Adult category |
-| **Best for** | The core all-round collection without adult channels | A broader worldwide collection with an exclusive Adult category |
+| **Best for** | Everyday viewing across core South Asian and selected international categories | Exploring a wider worldwide lineup with country-based groups and a dedicated Adult category |
 | **Sports group** | Yes — dedicated group | Yes — dedicated group |
-| **Adult channels** | No | Yes — additional category, exclusive to this playlist |
+| **Dedicated Adult category** | The Master Playlist focuses on its core country, sports and complementary categories | Available as an additional category in the International Playlist |
 | **File** | `IPTV-Playlist.m3u` | `International-Playlist.m3u` |
 | **Download** | [Download Main Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 
@@ -223,7 +223,7 @@ The M3U/M3U8 playlists work with many IPTV applications and media players, inclu
 - [VLC](https://www.videolan.org/vlc/) · Desktop and mobile
 - [Kodi](https://kodi.tv/) · Multiple platforms
 
-Add a playlist using its URL; the exact menu names vary by application and device. BDIX-IPTV is independent and is not affiliated with these applications.
+Add a playlist using its URL; menu names and features vary by application and device. BDIX-IPTV playlists are designed for use with compatible players listed above.
 
 ---
 
@@ -273,7 +273,7 @@ Browse the project's main files, documentation and maintenance resources.
 
 [<img src="assets/Playlist-Studio-5.1.JPG" alt="Playlist Studio 5.1 Windows playlist and EPG management interface" width="85%">](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/tag/v5.1)
 
-Playlist Studio is a separate Windows application for editing M3U/M3U8 playlists, managing channel metadata and XMLTV EPG, and reviewing stream diagnostics. It is optional and is not required to use BDIX-IPTV.
+Playlist Studio is a Windows companion application for editing M3U/M3U8 playlists, managing channel metadata and XMLTV EPG, and reviewing stream diagnostics. It adds a dedicated desktop workspace to the BDIX-IPTV ecosystem.
 
 [Explore Playlist Studio](https://github.com/saeidrahmanbd/Playlist-Studio) · [Download v5.1](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/tag/v5.1) · [Build instructions](docs/PLAYLIST-STUDIO.md)
 
@@ -300,7 +300,7 @@ Choose `IPTV-Playlist.m3u` as the **Master Playlist** for a versatile core colle
 <details>
 <summary><strong>3. Does the main IPTV playlist include sports channels?</strong></summary>
 
-Yes. Both published playlists include a dedicated Sports group. The Master Playlist focuses on the core Bangladesh, India, Pakistan, sports and selected international collection, with no adult channels. The International Playlist offers an extensive worldwide selection, broader country coverage and an Adult category exclusive to that playlist. The two collections serve complementary viewing preferences and are maintained as separate playlist options. External stream availability and event coverage may change.
+Yes. Both published playlists feature a dedicated Sports group. The Master Playlist brings together Bangladesh, India, Pakistan, sports and selected international channels, complemented by religious, kids and documentary categories. The International Playlist adds an extensive worldwide selection, broader country coverage and a dedicated Adult category. Together, the two collections offer complementary ways to explore the channel lineup.
 </details>
 
 <details>
@@ -360,16 +360,16 @@ For technical support, project suggestions, collaboration and documentation enqu
 
 ## License, Rights & Disclaimer
 
-The repository's original code and documentation are licensed under the [MIT License](LICENSE), to the extent owned by the maintainer.
+The project's original code and documentation are available under the [MIT License](LICENSE), to the extent owned by the maintainer.
 
-Third-party broadcaster names, channel logos, trademarks, programme information, stream endpoints, artwork and other third-party materials are not covered by that license. They remain subject to their respective owners' rights and applicable terms. Their presence in this repository does not establish ownership, authorization or official affiliation.
+Broadcaster names, channel logos, trademarks, programme information, stream endpoints, artwork and other third-party materials remain the property of their respective owners and are subject to their applicable rights and terms. The project identifies and organizes these materials as part of its channel-reference resources.
 
 | Important point | Explanation |
 |---|---|
 | Project resources | BDIX-IPTV maintains playlist references, channel information, artwork, metadata and XMLTV programme-guide resources for compatible IPTV players. |
 | Playlist references | The project provides stream references and associated playlist information. |
-| Third-party availability | Streams may become unavailable, restricted or discontinued. |
-| Programme schedules | EPG data depends on external sources and successful channel mapping. |
+| Stream sources | Stream endpoints are maintained by their respective providers and their availability can change. |
+| Programme schedules | The shared XMLTV EPG brings together programme data where source schedules and channel mappings are available. |
 | Playback and guide information | Stream performance, channel availability and programme schedules can vary by provider, region, network and data coverage. |
 | User responsibility | Users must comply with applicable laws, copyright requirements, broadcaster rights and third-party service terms. |
 
