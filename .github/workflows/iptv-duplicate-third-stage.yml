@@ -13,7 +13,7 @@ permissions:
 
 concurrency:
   group: iptv-duplicate-third-stage
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   verify:
