@@ -27,20 +27,23 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         self.assertTrue(reason)
         self.assertEqual(code, "IN")
 
-    def test_international_group_layout_uses_the_same_name_and_url_key_as_publisher(self):
+    def test_international_group_layout_uses_publisher_natural_name_and_normalized_url_key(self):
         from validate_discovery_run import international_group_layout_issues
         import discover_international_channels as discovery
 
         rows = [
+            {"group": "Backup", "name": "Channel 10", "url": "https://example.org/stream-c"},
             {"group": "Backup", "name": "Channel 2", "url": "https://example.org/stream-b"},
             {"group": "Backup", "name": "Channel 2", "url": "https://example.org/stream-a"},
-            {"group": "Backup", "name": "Channel 10", "url": "https://example.org/stream-c"},
             {"group": "Brazil", "name": "Alpha", "url": "https://example.org/alpha"},
             {"group": "Brazil", "name": "Beta", "url": "https://example.org/beta"},
         ]
         expected = sorted(
             rows[:3],
-            key=lambda row: (row["name"].casefold(), discovery.stream_url_key(row["url"])),
+            key=lambda row: (
+                discovery.natural_key(row["name"]),
+                discovery.stream_url_key(row["url"]),
+            ),
         ) + rows[3:]
         self.assertEqual(international_group_layout_issues(expected), [])
 

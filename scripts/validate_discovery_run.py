@@ -90,11 +90,13 @@ def international_group_layout_issues(entries):
             if last_group:
                 closed_groups.add(last_group)
             last_group = group
-        # Match the discovery publisher exactly: case-folded channel name,
-        # then normalized stream identity. Natural-number sorting and raw URL
-        # ordering are different contracts and can reject valid published blocks.
+        # Match the discovery publisher exactly: natural channel-name order,
+        # then normalized stream identity (not the raw URL string).
         sort_key = (
-            str(entry.get("name", "")).casefold(),
+            tuple(
+                int(part) if part.isdigit() else part.casefold()
+                for part in re.split(r"(\\d+)", entry.get("name", "") or "")
+            ),
             stream_url_key(entry.get("url", "")),
         )
         previous = previous_by_group.get(group)
