@@ -158,3 +158,5 @@ Workflow run: [#47589986877](https://github.com/saeidrahmanbd/BDIX-IPTV/actions/
 CI follow-up — latest repair commit: `ae56e28`. The regression suite now also verifies that legacy queue rows are left byte-for-byte unchanged by the reorganization helper and that radio-only services are excluded. Awaiting fresh checks on this revision.
 
 CI follow-up — the legacy reorganization helper's direct `classify()` path now rejects radio-only channel names as non-TV, matching the discovery gate. This closes the remaining legacy regression identified by the audit.
+
+Additional regression coverage now verifies that direct legacy classification preserves both manual-review queue names and that radio-only candidates are rejected by both the discovery and legacy policy helpers.
