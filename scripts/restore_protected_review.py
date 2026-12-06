@@ -214,6 +214,73 @@ def authorized_review_to_primary_target(
     return target_group
 
 
+
+# Explicit owner-approved one-time Backup promotions for the 2026-12-06 master-playlist curation.
+AUTHORIZED_BACKUP_MIGRATIONS.update({
+    "channels": ("https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8", "Bangladesh"),
+    "ddyadagiri": ("https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/c89fa6d6f5864ac29670d6f91cb7e32a/index.m3u8", "Indian Entertainment"),
+    "deshbanglatv": ("https://play-gencdn.easypecker.com/gencdn/glaxytv/index.m3u8", "Bangladesh"),
+    "eurosport1": ("http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8", "Sports"),
+    "matribhumi": ("https://live.playmax.live/matribhumi/index.m3u8", "Bangladesh"),
+    "peacetvenglish": ("https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/tracks-v4a1/mono.m3u8", "Religious"),
+    "peacetvurdu": ("https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/tracks-v4a1/mono.m3u8", "Religious"),
+    "pitaaramovies": ("https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8?", "Indian Movies"),
+    "setantasport": ("http://217.174.225.146/hls/ch004_720/index.m3u8", "Sports"),
+    "sport1": ("http://212.102.38.45/live/test_sport1_25p/playlist.m3u8", "Sports"),
+    "sport2": ("http://212.102.38.45/live/test_sport_2/playlist.m3u8", "Sports"),
+})
+AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
+    "channels": "Backup", "ddyadagiri": "Backup", "deshbanglatv": "Backup",
+    "eurosport1": "Backup", "matribhumi": "Backup", "peacetvenglish": "Backup",
+    "peacetvurdu": "Backup", "pitaaramovies": "Backup", "setantasport": "Backup",
+    "sport1": "Backup", "sport2": "Backup",
+})
+AUTHORIZED_NEW_CHANNEL_PROMOTIONS = {
+    "acetv": ("https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8", "International"),
+    "activatv": ("https://streamtv.mediasector.es/hls/activatv/index.m3u8", "International"),
+    "avafamily": ("https://familyhls.avatv.live/hls/stream.m3u8", "International"),
+    "avangtv": ("https://hls.avang.live/hls/stream.m3u8", "International"),
+    "bangbangtv": ("https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6a98fce2-bf4c-4bfb-91f4-c43851bb3801/manifest.m3u8", "Kids"),
+    "barazatv": ("https://eco.streams.ovh:8081/barazatv/playlist.m3u8", "International"),
+    "finesttv": ("https://media.finest.tv/hls/live.m3u8", "International"),
+    "generationstv": ("https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8", "International"),
+    "htv": ("http://45.171.64.30:6060/play/a012/index.m3u8", "International"),
+    "ishtartv": ("https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8", "International"),
+    "latinzonetv": ("https://cdn.streamingcpanel.com:3784/live/latinzonetvlive.m3u8", "International"),
+    "magictv": ("https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8", "International"),
+    "mas23tv": ("https://movil.ejeserver.com/live/mas23tv.m3u8", "International"),
+    "nost": ("https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8", "International"),
+    "p2mtv": ("https://vdo2.pro-fhi.net:3207/stream/play.m3u8", "International"),
+    "paniktv": ("https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8", "International"),
+    "persianakore": ("https://korhls.persiana.live/hls/stream.m3u8", "International"),
+    "punjabplus": ("https://punjabplustv.akamaized.net/punjabplustv/master.m3u8", "Indian Entertainment"),
+    "rougetv": ("https://rougetv.vedge.infomaniak.com/livecast/rougetv/playlist.m3u8", "International"),
+    "spektratv": ("https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8", "International"),
+    "surenatv": ("https://vs20.live.opencaster.com/surenatv_187f915a/index.m3u8", "International"),
+    "taraftv": ("https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8", "International"),
+    "tensionstv": ("https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9db01cea-0af6-4382-b2c6-e23525f6640d/manifest.m3u8", "International"),
+    "tjiltv": ("https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6EWJb/rewind-3600.m3u8", "International"),
+    "tma": ("http://hls.tmacaraibes.com/live/index.m3u8", "International"),
+    "tvexitos": ("https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8", "International"),
+    "urbanotv": ("https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/chunklist_w248233257.m3u8", "International"),
+    "venusmedia": ("https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8", "International"),
+    "zicotv": ("https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8", "International"),
+}
+
+def authorized_new_channel_promotion_target(info: str, url: str, original_group: str) -> str | None:
+    """Authorize this owner-directed one-time New Channels -> primary migration."""
+    if original_group.strip() != "New Channels":
+        return None
+    key = normalize_name(display_name(info))
+    rule = AUTHORIZED_NEW_CHANNEL_PROMOTIONS.get(key)
+    if not rule:
+        return None
+    expected_url, target_group = rule
+    if group_of(info) != target_group or stream_url_key(url) != stream_url_key(expected_url):
+        return None
+    return target_group
+
+
 def authorized_backup_migration_target(info: str | dict[str, str], url: str) -> str | None:
     """Return the target group only for an explicitly allowlisted name + exact URL."""
     key = normalize_name(display_name(info))

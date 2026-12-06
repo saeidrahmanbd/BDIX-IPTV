@@ -9678,5 +9678,25 @@
     "status": "third_party_verified",
     "source_url": "https://bridgemusic.ru/s/img/channels/verba-white.svg",
     "notes": "IPTV-org exact ID: Verba.ru IPTV-org public logo dataset Source page: https://bridgemusic.ru/s/img/channels/verba-white.svg"
+  },
+  "IPTV-Playlist.m3u|TarafTV.ro@SD|Taraf TV|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/taraf-tv-ro.png": {
+    "status": "third_party_verified",
+    "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/romania/taraf-tv-ro.png",
+    "notes": "Public TV Logos Romania channel-logo asset."
+  },
+  "IPTV-Playlist.m3u|VivacomArena.bg@SD|Vivacom Arena|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vivacom-arena-bg.png": {
+    "status": "third_party_verified",
+    "source_url": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bg/VivacomArena.bg.png",
+    "notes": "Vivacom Arena channel logo sourced from a public channel-logo repository; broadcaster trademark remains with Vivacom."
+  },
+  "IPTV-Playlist.m3u|TVM3.ch@SD|TVM 3|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvm3-ch.png": {
+    "status": "third_party_verified",
+    "source_url": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ch/TVM3.ch.png",
+    "notes": "TVM3 Switzerland channel logo sourced from a public channel-logo repository."
+  },
+  "IPTV-Playlist.m3u|custom.semillitas|Semillitas TV|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/semillitas-tv.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/tst4ckr/bun-postgresql-streamio-magnet/blob/main/tv/logo/tv_semillitas.png",
+    "notes": "Semillitas TV logo sourced from a public repository asset."
   }
 }
