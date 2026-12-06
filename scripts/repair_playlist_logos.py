@@ -560,7 +560,7 @@ EXTRA_DIRECT_HINTS = {
         "license_url": "",
     },
     "History2": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/1200px-History2_logo_%282022%29.svg.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png",
         "format": "PNG",
         "page": "https://commons.wikimedia.org/wiki/File:History2_logo_(2022).svg",
         "license": "Wikimedia Commons public-domain text logo; A+E Networks attribution and trademark notice retained.",
