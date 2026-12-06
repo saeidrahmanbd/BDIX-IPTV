@@ -147,7 +147,7 @@ A visual selection of five featured channels from each playlist group.
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" alt="HBO 2 channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-urban.png" alt="Trace Urban channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/1mus.png" alt="1Mus channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+237</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+178</strong><br>more channels</td>
 </tr></table>
 
 ### 🌿 Documentaries
