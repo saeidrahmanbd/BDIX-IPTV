@@ -5,11 +5,31 @@
      width="100%">
 
 # BDIX-IPTV — Bangladesh IPTV M3U/M3U8 Playlists
+বাংলা ও স্পোর্টস আইপিটিভি প্লেলিস্ট — বাংলাদেশ, ভারত, পাকিস্তানসহ জনপ্রিয় আন্তর্জাতিক টিভি চ্যানেলের সেরা সংগ্রহ।
+
+![Public Access](https://img.shields.io/badge/Access-Public-238636?style=flat-square)
+![M3U/M3U8](https://img.shields.io/badge/Format-M3U%20%2F%20M3U8-0969DA?style=flat-square)
+![XMLTV EPG](https://img.shields.io/badge/Guide-XMLTV-8957E5?style=flat-square)
+![Sports Channels](https://img.shields.io/badge/Collection-Sports%20Channels-DA6B22?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/Maintenance-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![MIT License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
+
+<a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u"><img src="https://img.shields.io/badge/▶_MAIN_IPTV_PLAYLIST-0969DA?style=for-the-badge" alt="Download Main IPTV Playlist"></a>
+<a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u"><img src="https://img.shields.io/badge/▶_INTERNATIONAL_PLAYLIST-8957E5?style=for-the-badge" alt="Download International Playlist"></a>
+<a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml"><img src="https://img.shields.io/badge/🗓_XMLTV_EPG-238636?style=for-the-badge" alt="Open XMLTV EPG"></a>
+
+[🌐 Project Website](https://saeidrahmanbd.github.io/BDIX-IPTV/) ·
+[📖 Playlist Guide](https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html) ·
+[🇧🇩 বাংলা গাইড](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html) ·
+[FAQ](#frequently-asked-questions)
+
+<p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/stargazers"><img src="https://img.shields.io/github/stars/saeidrahmanbd/BDIX-IPTV?style=for-the-badge&label=GitHub%20Stars&logo=github&color=F5C542" alt="GitHub Stars"></a></p> 
+<p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/commits/main"><img src="https://img.shields.io/github/last-commit/saeidrahmanbd/BDIX-IPTV/main?style=flat-square" alt="Last commit"></a></p>
+
+<div align="left">
 
 ### Bangla TV · India · Pakistan · Sports · International Channels · XMLTV EPG
-
-BDIX-IPTV is a publicly accessible Bangladeshi IPTV M3U/M3U8 playlist project. It maintains Bangla TV, Indian, Pakistani, sports and international channel collections, locally hosted channel logos, structured channel metadata, backup stream references and a shared XMLTV Electronic Programme Guide (EPG) for compatible IPTV players. The repository publishes playlist references; it does not host or retransmit television broadcasts.
-
+BDIX-IPTV is a free Bangladeshi IPTV M3U/M3U8 playlist project. It maintains Bangladeshi, Indian, Pakistani, sports and international channel collections, locally hosted channel logos, structured channel metadata, backup stream references and a shared XMLTV Electronic Programme Guide (EPG) for compatible IPTV players. The repository publishes playlist references; it does not host or retransmit television broadcasts.
 
 
 <div align="left">
@@ -35,35 +55,10 @@ Both playlists use locally maintained channel artwork and metadata and share the
 
 </div>
 
-বাংলা ও স্পোর্টস আইপিটিভি প্লেলিস্ট — বাংলাদেশ, ভারত, পাকিস্তানসহ জনপ্রিয় আন্তর্জাতিক টিভি চ্যানেলের সেরা সংগ্রহ।
-
-![Public Access](https://img.shields.io/badge/Access-Public-238636?style=flat-square)
-![M3U/M3U8](https://img.shields.io/badge/Format-M3U%20%2F%20M3U8-0969DA?style=flat-square)
-![XMLTV EPG](https://img.shields.io/badge/Guide-XMLTV-8957E5?style=flat-square)
-![Sports Channels](https://img.shields.io/badge/Collection-Sports%20Channels-DA6B22?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/Maintenance-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![MIT License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
-
-<a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u"><img src="https://img.shields.io/badge/▶_MAIN_IPTV_PLAYLIST-0969DA?style=for-the-badge" alt="Download Main IPTV Playlist"></a>
-<a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u"><img src="https://img.shields.io/badge/▶_INTERNATIONAL_PLAYLIST-8957E5?style=for-the-badge" alt="Download International Playlist"></a>
-<a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml"><img src="https://img.shields.io/badge/🗓_XMLTV_EPG-238636?style=for-the-badge" alt="Open XMLTV EPG"></a>
-
-[🌐 Project Website](https://saeidrahmanbd.github.io/BDIX-IPTV/) ·
-[📖 Playlist Guide](https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html) ·
-[🇧🇩 বাংলা গাইড](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html) ·
-[FAQ](#frequently-asked-questions)
-
-<p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/stargazers"><img src="https://img.shields.io/github/stars/saeidrahmanbd/BDIX-IPTV?style=for-the-badge&label=GitHub%20Stars&logo=github&color=F5C542" alt="GitHub Stars"></a></p> 
-<p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/commits/main"><img src="https://img.shields.io/github/last-commit/saeidrahmanbd/BDIX-IPTV/main?style=flat-square" alt="Last commit"></a></p>
-
-</div>
-
 ---
 
 <!-- CHANNEL_SHOWCASE:START -->
 ## 🖼️ Explore the Channel Collection
-
-A visual selection of five featured channels from each playlist group.
 
 ### 🇧🇩 Bangladesh
 
@@ -186,7 +181,6 @@ A visual selection of five featured channels from each playlist group.
 <td align="center" valign="middle" width="16.66%"><strong>+49</strong><br>more channels</td>
 </tr></table>
 
-[Browse all channel artwork](logos/)
 <!-- CHANNEL_SHOWCASE:END -->
 
 ---
