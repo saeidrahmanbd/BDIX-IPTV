@@ -18,7 +18,7 @@ CATEGORY_ORDER = [
     "Kids", "Religious", "Backup", "New Channels", "New Backups", "Review",
 ]
 CATEGORY_RANK = {name: index for index, name in enumerate(CATEGORY_ORDER)}
-REVIEW_GROUPS = {"Backup", "Review", "Not Playing", "New Channels", "New Backups", "New Backup"}
+REVIEW_GROUPS = {"Backup", "Review", "Not Playing", "New Channels", "New Backups", "New Backup", "Adult"}
 ATTR_RE = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 
 
@@ -51,6 +51,65 @@ def set_channel_number(info: str, number: int) -> str:
     if comma >= 0:
         return info[:comma] + " " + replacement + info[comma:]
     raise ValueError(f"Cannot insert tvg-chno into malformed EXTINF: {info[:120]}")
+
+
+
+def fill_missing_primary_numbers_preserving_order(text: str) -> tuple[str, int]:
+    """Fill blank primary numbers after the current maximum without changing owner numbers or row order.
+
+    Backup, Review, discovery queues and Adult rows remain unnumbered. Existing
+    numbers, EXTINF order, group membership and stream URLs are immutable.
+    """
+    newline = "\r\n" if "\r\n" in text else "\n"
+    had_final_newline = text.endswith(("\n", "\r"))
+    normalized = text.replace("\r\n", "\n").replace("\r", "\n")
+    preamble, records = parse_records(normalized)
+
+    used: set[int] = set()
+    for record in records:
+        metadata = attrs(record[0])
+        group = metadata.get("group-title", "").strip()
+        raw_number = metadata.get("tvg-chno", "").strip()
+        if group in REVIEW_GROUPS or not raw_number:
+            continue
+        if raw_number.isdigit() and int(raw_number) > 0:
+            used.add(int(raw_number))
+
+    next_number = max(used, default=0) + 1
+    assigned = 0
+    original_urls = url_inventory(records)
+    original_numbers = [
+        attrs(record[0]).get("tvg-chno", "").strip()
+        for record in records
+    ]
+
+    for record in records:
+        metadata = attrs(record[0])
+        group = metadata.get("group-title", "").strip()
+        if group in REVIEW_GROUPS or metadata.get("tvg-chno", "").strip():
+            continue
+        while next_number in used:
+            next_number += 1
+        record[0] = set_channel_number(record[0], next_number)
+        used.add(next_number)
+        next_number += 1
+        assigned += 1
+
+    for index, record in enumerate(records):
+        before = original_numbers[index]
+        after = attrs(record[0]).get("tvg-chno", "").strip()
+        if before and before != after:
+            raise ValueError("Existing owner-assigned channel number changed.")
+        if attrs(record[0]).get("group-title", "").strip() in REVIEW_GROUPS and after:
+            raise ValueError("A protected queue row received a channel number.")
+
+    if sorted(url_inventory(records)) != sorted(original_urls):
+        raise ValueError("Stream URL inventory changed while filling blank channel numbers.")
+
+    result = newline.join(preamble + [line for record in records for line in record])
+    if had_final_newline:
+        result += newline
+    return result, assigned
 
 
 def parse_records(text: str):

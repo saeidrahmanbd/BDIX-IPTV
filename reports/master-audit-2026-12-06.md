@@ -1,0 +1,135 @@
+# Master Audit — IPTV-Playlist.m3u
+
+**Audit date:** 2026-12-06 (Bangladesh time)  
+**Scope:** Current main-branch playlist snapshot plus the non-destructive repairs prepared in PR #548.  
+**Playlist:** [IPTV-Playlist.m3u](../IPTV-Playlist.m3u)
+
+## Snapshot after the prepared repairs
+
+| Measure | Result |
+|---|---:|
+| Total playlist entries | 1,613 |
+| Primary entries | 980 |
+| Backup entries | 503 |
+| Review entries | 130 |
+| Total protected queue entries | 633 |
+| Primary entries missing channel numbers | 0 |
+| Protected queue entries incorrectly numbered | 0 |
+| Duplicate primary `tvg-id` values | 0 |
+| Exact duplicate stream URLs | 0 |
+| Primary entries missing a local-logo reference | 9 |
+| Primary entries with `tvg-language=und` | 45 |
+| Backup entries without an exact primary `tvg-id` match | 19 |
+
+## Group distribution
+
+| Group | Entries |
+|---|---:|
+| Bangladesh | 67 |
+| Indian Bangla | 34 |
+| Indian Movies | 73 |
+| Indian Music | 64 |
+| Indian Entertainment | 169 |
+| Pakistani | 17 |
+| Sports | 195 |
+| International | 185 |
+| Documentaries | 60 |
+| Kids | 62 |
+| Religious | 54 |
+| Backup | 503 |
+| Review | 130 |
+
+The existing group-block order matches the configured IPTV playlist order. The New Channels and New Backups queues are currently empty and therefore do not appear as populated blocks.
+
+## Repairs prepared in PR #548
+
+- Filled 12 blank primary `tvg-chno` values by assigning numbers after the existing maximum.
+- Preserved all 968 previously assigned primary numbers, row order, group membership and stream URLs.
+- Removed channel numbers from seven Backup/Review queue rows.
+- Corrected the one `channel-id` / `tvg-id` mismatch on RK TV by aligning `channel-id` with its existing `RKTV.in` value.
+- Corrected the regression test so it enforces the documented owner-preserving numbering policy rather than demanding a global renumbering.
+
+No channel was deleted, promoted, regrouped or reclassified. No EPG ID or logo was fabricated.
+
+## Metadata and logo findings
+
+All 980 primary entries have `tvg-id`, `tvg-name`, `channel-id`, `tvg-country`, `tvg-language`, `tvg-chno` and `group-title` values.
+
+Nine primary rows still lack a logo reference:
+
+- RK TV
+- Heritage+
+- History Hunters
+- History2
+- Untold Stories of the E.R.
+- Xplore
+- LooLoo Kids TV
+- Mattel Jr.
+- Al-Ataba Al-Alawiya Quran TV
+
+Forty-five primary rows use `tvg-language=und`. These values are retained where a reliable language source is not established; they must not be guessed. The nine missing logo assets remain unresolved until an authentic image can be verified and stored locally. Placeholder artwork and remote logo URLs are not acceptable repairs.
+
+Additional primary metadata checks:
+
+- `tvg-name` and the displayed channel name match on all 980 primary rows.
+- No remaining primary `channel-id` / `tvg-id` mismatches after the RK TV correction.
+- No duplicate primary channel IDs or duplicate exact stream URLs.
+- No obvious resolution/codec suffix clutter was found in display names; the one `4K Travel` match is part of the channel name, not a resolution tag.
+
+## Backup identity review
+
+Nineteen Backup rows do not have an exact `tvg-id` match in the primary groups. This is a review flag, not proof that the entries are invalid:
+
+- **10 entries** have a same-name primary under a different ID (8 unique names): Amar Bangla, Channel S (three alternate rows), Discovery, G Series Drama, Matribhumi TV, Peace TV Urdu, Sony Entertainment and Star Plus.
+- **9 entries** have no same-name primary (8 unique names): beIN SPORTS (two rows), Channel 24, Choppertown, Radio Norba TV, Sananda TV, Sport 1, Sport 2 and TVM3.
+
+These are identity-review candidates, not automatic promotion instructions. Country, language, channel identity and programme type need confirmation before any move. All remain in Backup. Backup rows are not automatically deleted or promoted.
+
+## Stream duplicate verification
+
+The dedicated third-stage report at [reports/iptv-duplicate-third-stage.json](iptv-duplicate-third-stage.json) checked 53 flagged stream entries. All 53 were already in Backup.
+
+- 37 pair comparisons were recorded.
+- 33 pairs had strong duplicate evidence from matching segment fingerprints or identical manifest bytes.
+- 2 pairs showed possible overlap but insufficient evidence.
+- 2 pairs had no sampled overlap; that does not prove independent programming.
+
+These results do not imply 33 channels should be deleted. The rows are protected Backup alternatives, and no stream URLs were changed. The first/second/third-stage reports should be used together before any future owner-approved backup cleanup.
+
+## Transport and URL-risk review
+
+| Measure | Result |
+|---|---:|
+| HTTPS stream URLs | 1,268 |
+| HTTP stream URLs | 345 |
+| Unique hosts serving HTTP URLs | 128 |
+| HTTP entries using IP-literal hosts | 217 |
+| Unique IP-literal HTTP hosts | 79 |
+| URLs with a query parameter named `token` | 1 |
+| Exact duplicate stream URLs | 0 |
+
+The current snapshot has 345 HTTP endpoints (not the 374 counted in an earlier audit). HTTP is not automatically a defect: some providers publish only HTTP endpoints, and changing schemes or hosts without a provider-side check can break working streams. No URL was upgraded, rewritten or removed.
+
+Fifty-one URLs match a broad Xtream-like path shape, but that pattern alone does not prove that a username/password is embedded. They remain flagged for source-aware review rather than being treated as confirmed credentials. One URL (Colors Bangla Cinema) contains a query parameter named `token`; its value is deliberately not reproduced in this report. Review its provider authorization and exposure before any rotation or URL change.
+
+## Xtream and protected queues
+
+The Xtream worker explicitly excludes `Review`, `New Channels` and `New Backups` (and the legacy `Not Playing` alias). The prepared playlist also leaves all protected queue entries unnumbered.
+
+## EPG status
+
+The latest available combined EPG coverage report was generated at **2026-12-06 06:11 UTC** and audits both maintained playlists, not this IPTV playlist alone. It reports 1,013 of 2,644 active IDs mapped (38.3%) and 871 with usable current/future schedules (32.9%). Those figures are a historical combined baseline, not a current IPTV-only coverage result.
+
+The latest `Refresh IPTV EPG` workflow run (#2357) was still pending during this audit. Therefore this report does not claim that the current XMLTV publication or IPTV-only EPG coverage has passed. Re-check the completed workflow and regenerate the EPG coverage report before treating guide coverage as current.
+
+## Outstanding work
+
+1. Complete source-verified localization for the nine missing logos.
+2. Review the 19 Backup entries without an exact primary ID match individually; do not auto-promote or delete them.
+3. Regenerate the older `reports/iptv-playlist-audit.md` from the current playlist. Its recorded snapshot predates this audit and must not be treated as current.
+4. Re-run the source-aware EPG publication and logo-localization workflows after the playlist repair is merged, then verify their final published artifacts.
+5. Continue treating provider access failures, geo-blocking, authentication errors and transient HTTP failures as diagnostics—not permission to replace or remove valid URLs.
+
+## Safety boundary
+
+This audit is read-only except for the explicitly listed, non-destructive metadata and queue-number repairs in PR #548. Existing stream URLs, Backup entries, Review entries, channel eligibility and group placements remain protected.

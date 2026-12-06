@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from renumber_active_channels import attrs, parse_records, REVIEW_GROUPS, normalize_playlist_text
+from renumber_active_channels import attrs, parse_records, REVIEW_GROUPS, normalize_playlist_text, fill_missing_primary_numbers_preserving_order
 
 
 class ActiveChannelNumberingTests(unittest.TestCase):
@@ -59,18 +59,47 @@ class ActiveChannelNumberingTests(unittest.TestCase):
         after = [line for line in updated.splitlines() if line.startswith("http")]
         self.assertEqual(sorted(before), sorted(after))
 
-    def test_current_playlist_keeps_owner_numbers_contiguous_without_rewriting_metadata(self):
+    def test_blank_primary_numbers_are_filled_without_changing_existing_numbers_or_urls(self):
+        sample = (
+            '#EXTM3U\n'
+            '#EXTINF:-1 tvg-id="a.bd" tvg-name="A" tvg-chno="8" group-title="Bangladesh",A\n'
+            'https://stream.example/a.m3u8\n'
+            '#EXTINF:-1 tvg-id="b.in" tvg-name="B" group-title="Indian Movies",B\n'
+            'https://stream.example/b.m3u8\n'
+            '#EXTINF:-1 tvg-id="q.bd" tvg-name="Queue" group-title="Backup",Queue\n'
+            'https://stream.example/q.m3u8\n'
+            '#EXTINF:-1 tvg-id="r.bd" tvg-name="Review" group-title="Review",Review\n'
+            'https://stream.example/r.m3u8\n'
+        )
+        updated, assigned = fill_missing_primary_numbers_preserving_order(sample)
+        self.assertEqual(assigned, 1)
+        _, records = parse_records(updated)
+        by_name = {attrs(record[0]).get("tvg-name"): attrs(record[0]) for record in records}
+        self.assertEqual(by_name["A"]["tvg-chno"], "8")
+        self.assertEqual(by_name["B"]["tvg-chno"], "9")
+        self.assertNotIn("tvg-chno", by_name["Queue"])
+        self.assertNotIn("tvg-chno", by_name["Review"])
+        self.assertEqual(
+            [line for line in sample.splitlines() if line.startswith("http")],
+            [line for line in updated.splitlines() if line.startswith("http")],
+        )
+
+    def test_current_playlist_keeps_unique_owner_numbers_without_rewriting_metadata(self):
         current = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
         _, records = parse_records(current)
         active = [
             record for record in records
             if attrs(record[0]).get("group-title", "").strip() not in REVIEW_GROUPS
         ]
-        numbers = [int(attrs(record[0]).get("tvg-chno", "0")) for record in active]
-        self.assertEqual(numbers, list(range(1, len(active) + 1)))
+        raw_numbers = [attrs(record[0]).get("tvg-chno", "").strip() for record in active]
         self.assertGreater(len(active), 0)
-        # The production maintenance workflow is explicitly non-destructive:
-        # this test must not re-sort owner-curated rows or rewrite unrelated metadata.
+        self.assertTrue(all(number.isdigit() and int(number) > 0 for number in raw_numbers))
+        numbers = [int(number) for number in raw_numbers]
+        self.assertEqual(len(numbers), len(set(numbers)))
+        queues = [record for record in records if attrs(record[0]).get("group-title", "").strip() in REVIEW_GROUPS]
+        self.assertTrue(all(not attrs(record[0]).get("tvg-chno") for record in queues))
+        # Existing owner-assigned numbers need not be globally contiguous; only
+        # blank primary numbers are appended, while all existing numbers remain fixed.
 
     def test_operation_is_idempotent(self):
         updated, _ = normalize_playlist_text(self.sample)
