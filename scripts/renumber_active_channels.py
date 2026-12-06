@@ -60,9 +60,9 @@ def fill_missing_primary_numbers_preserving_order(text: str) -> tuple[str, int]:
     Backup, Review, discovery queues and Adult rows remain unnumbered. Existing
     numbers, EXTINF order, group membership and stream URLs are immutable.
     """
-    newline = "\\r\\n" if "\\r\\n" in text else "\\n"
-    had_final_newline = text.endswith(("\\n", "\\r"))
-    normalized = text.replace("\\r\\n", "\\n").replace("\\r", "\\n")
+    newline = "\r\n" if "\r\n" in text else "\n"
+    had_final_newline = text.endswith(("\n", "\r"))
+    normalized = text.replace("\r\n", "\n").replace("\r", "\n")
     preamble, records = parse_records(normalized)
 
     used: set[int] = set()
@@ -110,6 +110,7 @@ def fill_missing_primary_numbers_preserving_order(text: str) -> tuple[str, int]:
     if had_final_newline:
         result += newline
     return result, assigned
+
 
 def parse_records(text: str):
     lines = text.splitlines()
