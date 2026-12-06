@@ -12,7 +12,7 @@
 ![XMLTV EPG](https://img.shields.io/badge/Guide-XMLTV-8957E5?style=flat-square)
 ![Sports Channels](https://img.shields.io/badge/Collection-Sports%20Channels-DA6B22?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/Maintenance-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![MIT License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
+![MIT License — Original Code & Documentation](https://img.shields.io/badge/License-MIT%20for%20Original%20Code%20%26%20Docs-yellow?style=flat-square)
 
 <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u"><img src="https://img.shields.io/badge/▶_MAIN_IPTV_PLAYLIST-0969DA?style=for-the-badge" alt="Download Main IPTV Playlist"></a>
 <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u"><img src="https://img.shields.io/badge/▶_INTERNATIONAL_PLAYLIST-8957E5?style=for-the-badge" alt="Download International Playlist"></a>
@@ -48,7 +48,7 @@ The core collection, featuring channels from Bangladesh, India and Pakistan, alo
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u
 ```
 
-The expanded collection for worldwide viewing. It includes every channel in the Master Playlist, with additional channels from countries across the world and an exclusive Adult category.
+The expanded worldwide collection, with additional channels organized by country and an Adult category exclusive to this playlist. It is designed to complement the Master Playlist; however, exact channel parity is not currently guaranteed while the published inventories are being reconciled. Check the playlist contents before assuming that every Master Playlist entry is included.
 
 Both playlists use locally maintained channel artwork and metadata and share the project's XMLTV programme guide.
 
@@ -197,13 +197,13 @@ Both playlists use locally maintained channel artwork and metadata and share the
 
 ## Choose Your Playlist
 
-Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports and selected international collection, with religious, kids and documentary channels as complementary categories. Choose the **International Playlist** for every Master Playlist channel plus additional multi-country channels and an Adult category.
+Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports and selected international collection, with religious, kids and documentary channels as complementary categories. Choose the **International Playlist** for broader worldwide country coverage, additional channels and an Adult category. Its published inventory is being reconciled with the Master Playlist, so exact channel parity is not currently guaranteed.
 
 | | [Master Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 |---|---|---|
-| **Primary focus** | Bangladesh, India, Pakistan, sports and selected international channels | The complete Master Playlist, plus additional channels from countries around the world |
-| **Content scope** | Core country and sports channels; religious, kids and documentary channels are complementary | Every Master Playlist channel, plus additional worldwide channels and an Adult category |
-| **Best for** | The core all-round collection without adult channels | The complete Master collection, wider country coverage and adult channels |
+| **Primary focus** | Bangladesh, India, Pakistan, sports and selected international channels | Expanded worldwide selection with additional channels from multiple countries |
+| **Content scope** | Core country and sports channels; religious, kids and documentary channels are complementary | Additional worldwide channels and an Adult category; channel parity with the Master Playlist is being reconciled |
+| **Best for** | The core all-round collection without adult channels | A broader worldwide collection with an exclusive Adult category |
 | **Sports group** | Yes — dedicated group | Yes — dedicated group |
 | **Adult channels** | No | Yes — additional category, exclusive to this playlist |
 | **File** | `IPTV-Playlist.m3u` | `International-Playlist.m3u` |
@@ -294,13 +294,13 @@ The playlists and project information are publicly accessible. BDIX-IPTV is a pl
 <details>
 <summary><strong>2. Which playlist should I use?</strong></summary>
 
-Choose `IPTV-Playlist.m3u` as the **Master Playlist** for Bangladesh, India, Pakistan, sports and selected international channels, with religious, kids and documentary categories as complementary content. It does not contain adult channels. `International-Playlist.m3u` is the **complete superset**: it contains every channel in the Master Playlist, adds channels from countries around the world, and includes an Adult category exclusive to the International Playlist. It is the expanded option—not a replacement that omits Master Playlist channels. You can add either playlist; both are maintained as separate files.
+Choose `IPTV-Playlist.m3u` as the **Master Playlist** for Bangladesh, India, Pakistan, sports and selected international channels, with religious, kids and documentary categories as complementary content. It does not contain adult channels. `International-Playlist.m3u` is the expanded worldwide collection, with additional country coverage and an Adult category exclusive to that playlist. The International inventory is currently being reconciled against the Master Playlist; exact channel parity is not guaranteed until that work is complete. You can add either playlist; both are maintained as separate files.
 </details>
 
 <details>
 <summary><strong>3. Does the main IPTV playlist include sports channels?</strong></summary>
 
-Yes. Both playlists include a dedicated Sports group. The Master Playlist focuses on the project's core country and sports collection and contains no adult channels. The International Playlist retains all Master Playlist channels, adds further multi-country channels, and includes an Adult category that is not present in the Master Playlist. The collection changes as the playlist is maintained; external stream availability and event coverage are not guaranteed.
+Yes. Both published playlists include a dedicated Sports group. The Master Playlist contains no adult channels. The International Playlist provides broader country coverage and an Adult category that is not present in the Master Playlist. Its channel inventory is being reconciled against the Master Playlist, so do not assume exact channel parity until that work is complete. The collection changes as the playlist is maintained; external stream availability and event coverage are not guaranteed.
 </details>
 
 <details>
