@@ -8,18 +8,24 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 ### 2026-12-06 — `IPTV-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **4**
-- Stream URLs added / removed: **0 / 5**
+- Channel identities removed: **11**
+- Stream URLs added / removed: **0 / 11**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Removed channel identities (up to 10):
-- FrankenPlus
-- FS1 Salzburg
-- Kuwait Sport 2
-- Nitro
+- BabyFirst Spanish
+- Bang Bang TV
+- Epic Kids Digital
+- Hooray Kids
+- Jungle Book
+- Red Apple 21 (Fairfax County Public Schools)
+- Smurf TV
+- Sonic The Hedgehog
+- Strawberry Shortcake
+- Tom and Jerry
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-06 — `International-Playlist.m3u`
