@@ -7,7 +7,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from restore_protected_review import authorized_backup_migration_target, is_authorized_primary_to_review_migration
+from restore_protected_review import authorized_backup_migration_target, authorized_new_channel_promotion_target, is_authorized_primary_to_review_migration
 from stream_credential_policy import classify_sensitive_stream_url
 
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
@@ -196,7 +196,16 @@ def verify(playlist: Path, state: Path):
             target = authorized_backup_migration_target(new_row.get("info", ""), url)
             if target and str(new_row.get("group", "")).strip() == target:
                 approved_backup_promotions.add(url)
-    order_exceptions = moved_to_review | approved_backup_promotions
+    approved_new_channel_promotions = set()
+    for old_row in expected_rows:
+        url = str(old_row["url"])
+        if str(old_row.get("group", "")).strip() != "New Channels":
+            continue
+        for new_row in after_by_url.get(url, []):
+            target = authorized_new_channel_promotion_target(new_row.get("info", ""), url, "New Channels")
+            if target and str(new_row.get("group", "")).strip() == target:
+                approved_new_channel_promotions.add(url)
+    order_exceptions = moved_to_review | approved_backup_promotions | approved_new_channel_promotions
     old_order = [
         str(row["url"]) for row in expected_rows
         if str(row["url"]) not in order_exceptions
@@ -237,6 +246,10 @@ def verify(playlist: Path, state: Path):
                 old_group in PRIMARY_GROUPS and new_group == "Backup"
                 and bool(identity_keys(new) & active_identity_keys)
             )
+            new_channel_promotion = (
+                old_group == "New Channels" and new_group in PRIMARY_GROUPS
+                and authorized_new_channel_promotion_target(new.get("info", ""), url, old_group) == new_group
+            )
             backup_to_review = (
                 old_group == "Backup" and new_group == "Review"
                 and bool(classify_sensitive_stream_url(url))
@@ -253,7 +266,7 @@ def verify(playlist: Path, state: Path):
                 and old_group == "Documentary & Wildlife"
                 and new_group == "Documentaries"
             )
-            migration_allowed = backup_promotion or duplicate_backup or backup_to_review or authorized_primary_to_review or category_rename_migration
+            migration_allowed = backup_promotion or duplicate_backup or new_channel_promotion or backup_to_review or authorized_primary_to_review or category_rename_migration
             if old_group != new_group and not migration_allowed:
                 failures.append(f"Unapproved existing group change for {new['name']}: {old_group} -> {new_group}.")
             old_number = str(old.get("number", "")).strip()
@@ -271,7 +284,10 @@ def verify(playlist: Path, state: Path):
                 ):
                     failures.append(f"Existing channel number changed for {new['name']}.")
             elif not old_number and new_number:
-                valid_promotion_number = backup_promotion and new_number.isdigit() and int(new_number) > 0
+                valid_promotion_number = (
+                    (backup_promotion or new_channel_promotion)
+                    and new_number.isdigit() and int(new_number) > 0
+                )
                 # Existing primary rows are owner-curated: a blank channel number is
                 # immutable during routine maintenance. Only an explicitly approved
                 # Backup-to-primary promotion may receive a new primary number.

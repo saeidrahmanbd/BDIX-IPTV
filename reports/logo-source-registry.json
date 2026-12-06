@@ -9678,5 +9678,100 @@
     "status": "third_party_verified",
     "source_url": "https://bridgemusic.ru/s/img/channels/verba-white.svg",
     "notes": "IPTV-org exact ID: Verba.ru IPTV-org public logo dataset Source page: https://bridgemusic.ru/s/img/channels/verba-white.svg"
+  },
+  "IPTV-Playlist.m3u|TarafTV.ro@SD|Taraf TV|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/taraf-tv-ro.png": {
+    "status": "third_party_verified",
+    "source_url": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/romania/taraf-tv-ro.png",
+    "notes": "Public TV Logos Romania channel-logo asset."
+  },
+  "IPTV-Playlist.m3u|VivacomArena.bg@SD|Vivacom Arena|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vivacom-arena-bg.png": {
+    "status": "third_party_verified",
+    "source_url": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/bg/VivacomArena.bg.png",
+    "notes": "Vivacom Arena channel logo sourced from a public channel-logo repository; broadcaster trademark remains with Vivacom."
+  },
+  "IPTV-Playlist.m3u|TVM3.ch@SD|TVM 3|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvm3-ch.png": {
+    "status": "third_party_verified",
+    "source_url": "https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ch/TVM3.ch.png",
+    "notes": "TVM3 Switzerland channel logo sourced from a public channel-logo repository."
+  },
+  "IPTV-Playlist.m3u|custom.semillitas|Semillitas TV|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/semillitas-tv.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/tst4ckr/bun-postgresql-streamio-magnet/blob/main/tv/logo/tv_semillitas.png",
+    "notes": "Semillitas TV logo sourced from a public repository asset."
+  },
+  "IPTV-Playlist.m3u|MadrasFMTV.gp@SD|Madras FM TV|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/madras-fm-tv.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/AeonCoreX-Lab/streamx-iptv-data/blob/main/logos/gp/MadrasFMTV.gp.png",
+    "notes": "Exact channel logo downloaded to a local repository PNG from the cited public channel-logo collection."
+  },
+  "IPTV-Playlist.m3u|custom.nbcsports|NBC Sports|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nbc-sports-us.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/nbc-sports-us.png",
+    "notes": "Exact channel logo downloaded to a local repository PNG from the cited public channel-logo collection."
+  },
+  "IPTV-Playlist.m3u|ChromaTV.br@SD|Chroma TV|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/chroma-tv.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/AeonCoreX-Lab/streamx-iptv-data/blob/main/logos/br/ChromaTV.br.png",
+    "notes": "Exact channel logo downloaded to a local repository PNG from the cited public channel-logo collection."
+  },
+  "IPTV-Playlist.m3u|DoveChannel.us@SD|Dove Channel|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dove-channel-us.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/dove-channel-us.png",
+    "notes": "Exact channel logo downloaded to a local repository PNG from the cited public channel-logo collection."
+  },
+  "IPTV-Playlist.m3u|RadioItaliaTV.it@SD|Radio Italia TV|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/radio-italia-tv.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/AeonCoreX-Lab/streamx-iptv-data/blob/main/logos/it/RadioItaliaTV.it.png",
+    "notes": "Exact channel logo downloaded to a local repository PNG from the cited public channel-logo collection."
+  },
+  "IPTV-Playlist.m3u|RadioSWHTV.lv@SD|Radio SWH TV|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/radio-swh-tv.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/AeonCoreX-Lab/streamx-iptv-data/blob/main/logos/lv/RadioSWHTV.lv.png",
+    "notes": "Exact channel logo downloaded to a local repository PNG from the cited public channel-logo collection."
+  },
+  "IPTV-Playlist.m3u|GenerationsTV.fr|Generations TV|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/generations-tv-fr.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/AeonCoreX-Lab/streamx-iptv-data/blob/main/logos/fr/GenerationsTV.fr.png",
+    "notes": "Exact channel logo downloaded to a local repository PNG from the cited public channel-logo collection."
+  },
+  "IPTV-Playlist.m3u|PBSAmerica.uk|PBS America|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pbs-america-uk.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/AeonCoreX-Lab/streamx-iptv-data/blob/main/logos/uk/PBSAmerica.uk.png",
+    "notes": "Exact channel logo downloaded to a local repository PNG from the cited public channel-logo collection."
+  },
+  "IPTV-Playlist.m3u|TrueHistory.us|True History|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/true-history-us.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/AeonCoreX-Lab/streamx-iptv-data/blob/main/logos/us/TrueHistory.us.png",
+    "notes": "Exact channel logo downloaded to a local repository PNG from the cited public channel-logo collection."
+  },
+  "IPTV-Playlist.m3u|UnsolvedMysteries.us|Unsolved Mysteries|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/unsolved-mysteries-us.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/AeonCoreX-Lab/streamx-iptv-data/blob/main/logos/us/UnsolvedMysteries.us.png",
+    "notes": "Exact channel logo downloaded to a local repository PNG from the cited public channel-logo collection."
+  },
+  "IPTV-Playlist.m3u|KiKA.de|KiKA|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kika-de.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/AeonCoreX-Lab/streamx-iptv-data/blob/main/logos/de/KiKA.de.png",
+    "notes": "Exact channel logo downloaded to a local repository PNG from the cited public channel-logo collection."
+  },
+  "IPTV-Playlist.m3u|MeTVToons.us|MeTV Toons|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/me-tv-toons-us.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/me-tv-toons-us.png",
+    "notes": "Exact channel logo downloaded to a local repository PNG from the cited public channel-logo collection."
+  },
+  "IPTV-Playlist.m3u|RTLSuper.de|RTL Super|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rtl-super-de.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/AeonCoreX-Lab/streamx-iptv-data/blob/main/logos/de/RTLSuper.de.png",
+    "notes": "Exact channel logo downloaded to a local repository PNG from the cited public channel-logo collection."
+  },
+  "IPTV-Playlist.m3u|Tooncast.us|Tooncast|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tooncast-us.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/AeonCoreX-Lab/streamx-iptv-data/blob/main/logos/us/Tooncast.us.png",
+    "notes": "Exact channel logo downloaded to a local repository PNG from the cited public channel-logo collection."
+  },
+  "IPTV-Playlist.m3u|TVM3.ch@SD|TVM3|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvm3-ch.png": {
+    "status": "third_party_verified",
+    "source_url": "https://github.com/AeonCoreX-Lab/streamx-iptv-data/blob/main/logos/ch/TVM3.ch.png",
+    "notes": "TVM3 Switzerland channel mark copied into the repository as a local PNG from a public channel-logo repository."
   }
 }

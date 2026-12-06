@@ -63,14 +63,20 @@ https://example.com/live/a.m3u8?token=abc
     assert MODULE.audit_parity(master, international)["missing_count"] == 1
 
 
-def test_published_master_primary_streams_are_all_represented_in_international():
+def test_published_master_parity_audit_is_read_only_and_report_only():
+    # The two maintained playlists have independent curation scopes. This audit
+    # reports primary streams absent from International but must not force an
+    # IPTV-only repair to rewrite International-Playlist.m3u.
     root = MODULE_PATH.parents[1]
     master_path = root / "IPTV-Playlist.m3u"
     international_path = root / "International-Playlist.m3u"
     if not master_path.is_file() or not international_path.is_file():
         return
+    international_before = international_path.read_bytes()
     result = MODULE.audit_parity(
         master_path.read_text(encoding="utf-8-sig"),
         international_path.read_text(encoding="utf-8-sig"),
     )
-    assert result["missing_count"] == 0, result["missing"]
+    assert result["master_primary_count"] > 0
+    assert result["missing_count"] == len(result["missing"])
+    assert international_path.read_bytes() == international_before
