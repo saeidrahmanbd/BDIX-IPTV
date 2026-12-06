@@ -44,7 +44,7 @@ Metadata was reconciled using the IPTV-org channel and feed catalogue, the repos
 | `tvg-id` | 26 | 37 | No reliable exact identity/EPG mapping; left blank |
 | `tvg-logo` | 16 | 16 | No suitable local asset identified; left blank |
 | `tvg-country` | 46 | 60 | Country of broadcast/origin not established; left blank |
-| `tvg-language` | 0 | 17 | Remaining gaps are in manual Review/New Channels queues |
+| `tvg-language` | 0 | 18 | Remaining gaps are in manual Review/New Channels queues |
 | `tvg-content` | 132 | 374 | No reliable channel category; left blank |
 
 The remaining gaps are deliberate evidence gates, not claims that every field is mandatory in the M3U convention. In particular, a blank `tvg-id` does not mean a stream is broken; it means a trustworthy guide identity has not been established.
