@@ -65,7 +65,7 @@ FEATURED_CHANNELS = {
     "Pakistani": [
         "Ary Digital",
         "Bol Entertainment",
-        "Discover Pakistan",
+        "KTN TV",
         "Green Entertainment",
         "Hum TV"
     ],
@@ -137,7 +137,7 @@ def build_section(channels):
         START,
         "## 🖼️ Explore the Channel Collection",
         "",
-        "A visual selection of five featured channels from each playlist group.",
+        "A curated visual selection from the Master Playlist's principal groups. Featured artwork is checked against locally hosted logo files, and the remaining-channel counts are regenerated automatically from the current playlist.",
         "",
     ]
     for group, label in GROUPS:
