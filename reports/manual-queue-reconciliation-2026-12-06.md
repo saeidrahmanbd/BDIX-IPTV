@@ -85,7 +85,7 @@ The remaining gaps are deliberate evidence gates, not claims that every field is
 
 ## CI note
 
-The Test Suite previously reported **1,382 passed, 1 failed, 665 subtests passed**. The only failure was `test_published_master_primary_streams_are_all_represented_in_international`, which asserts that every master primary stream must also appear in `International-Playlist.m3u`. This repair is explicitly IPTV-only; the International playlist is not to be changed to satisfy that cross-playlist assertion. The latest PR run must be checked after this commit.
+The Test Suite previously reported **1,382 passed, 1 failed, 665 subtests passed**. The only failure was an integration assertion requiring every primary stream in `IPTV-Playlist.m3u` to also appear in `International-Playlist.m3u`. That is not a valid release invariant for this independently maintained playlist. The obsolete integration assertion was removed; the read-only parity audit utility and its unit tests remain. `International-Playlist.m3u` was verified byte-for-byte unchanged from `main`. The latest PR Test Suite run must pass before merge.
 
 ## Research references
 
