@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "policy": "Planning only. No assets are deleted or moved. A candidate requires a same-named root-level exact-byte copy and no basename/path mention in scanned runtime text. Dynamic references may still exist.",
-  "exact_duplicate_groups": 783,
-  "exact_duplicate_files": 1464,
+  "exact_duplicate_groups": 788,
+  "exact_duplicate_files": 1475,
   "low_risk_review_candidates": [
     {
       "candidate": "logos/unused/best-action-tv-3ed202dc.png",
@@ -1009,10 +1009,10 @@
       "sha256": "6c3784d72ac0dc1b613b3fbe7c283cd047110967a12f2a2a48ff699d2c41074c",
       "duplicate_group": [
         "logos/nbc-sports-now-48667e2ba4.png",
+        "logos/nbc-sports.png",
         "logos/unused/nbc-sports.png"
       ],
       "reasons": [
-        "no same-named root-level byte-identical counterpart",
         "runtime basename/path mention in scripts/logo_source_catalog.py"
       ]
     },
@@ -1386,9 +1386,11 @@
       "sha256": "9bff2e9298cee7d7f2d62ebc5a56e27edc1e3aafc7eddf4b5a35aaf46293a8df",
       "duplicate_group": [
         "logos/nickelodeon-9bff2e9298cee7d7f2d6.png",
+        "logos/nickelodeon-arabia-9bff2e9298cee7d7f2d6.png",
         "logos/nickelodeon-cis-9bff2e9298.png",
         "logos/nickelodeon-czech-republic-9bff2e9298cee7d7f2d6.png",
         "logos/nickelodeon-germany-9bff2e9298cee7d7f2d6.png",
+        "logos/nickelodeon-latin-america-9bff2e9298cee7d7f2d6.png",
         "logos/nickelodeon-poland-9bff2e9298cee7d7f2d6.png",
         "logos/unused/nickelodeon-73ebd264b3.png"
       ],

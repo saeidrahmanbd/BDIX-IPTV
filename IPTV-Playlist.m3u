@@ -728,7 +728,7 @@ https://cdn.pishow.tv/ott/live/10017/master.m3u8
 https://live.ekamraott.com/rr/rr/video.m3u8
 #EXTINF:-1 tvg-id="Rengoni.in@SD" tvg-name="Rengoni" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rengoni.png" tvg-chno="364" channel-id="Rengoni.in@SD" tvg-country="IN" tvg-language="asm" group-title="Indian Entertainment",Rengoni
 https://d1msejlow1t3l4.cloudfront.net/fta/rengonitv/playlist.m3u8
-#EXTINF:-1 channel-id="RKTV.in" tvg-id="RKTV.in" tvg-name="RK TV" tvg-chno="64" tvg-language="tel" tvg-country="IN" group-title="Indian Entertainment",RK TV
+#EXTINF:-1 channel-id="RKTV.in" tvg-id="RKTV.in" tvg-name="RK TV" tvg-chno="64" tvg-language="tel" tvg-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rk-tv-a1dc3f858f40faafe983.png" group-title="Indian Entertainment",RK TV
 https://mumbai-edge.smartplaytv.in/RKTV/index.m3u8
 #EXTINF:-1 tvg-id="RojaTV.in" tvg-name="Roja TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/roja-tv.png" tvg-chno="365" channel-id="RojaTV.in" tvg-country="IN" tvg-language="tam" group-title="Indian Entertainment",Roja TV
 https://live.rojatv.cloud/rojatv/rojatv/index.m3u8
@@ -1666,7 +1666,7 @@ https://amg00627-amg00627c15-rakuten-uk-4803.playouts.now.amagi.tv/playlist.m3u8
 https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8
 #EXTINF:-1 tvg-id="HistoryHit.uk" tvg-name="History Hit" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/history-hit.png" tvg-chno="830" channel-id="HistoryHit.uk" tvg-country="GB" tvg-language="eng" group-title="Documentaries",History Hit
 https://ldsaaaaaa-timeline-samsung-uk-azlgu.amagi.tv/ts-eu-w1-n2/playlist/ldsAAAAAA-timeline-samsung-uk/playlist.m3u8
-#EXTINF:-1 tvg-id="custom.historyhunters" tvg-name="History Hunters" tvg-chno="831" channel-id="custom.historyhunters" tvg-country="INT" tvg-language="und" group-title="Documentaries",History Hunters
+#EXTINF:-1 tvg-id="custom.historyhunters" tvg-name="History Hunters" tvg-chno="831" channel-id="custom.historyhunters" tvg-country="INT" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/history-hunters-2d7ea250f1724b0908df.png" group-title="Documentaries",History Hunters
 https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.historytv18hindi" tvg-name="History TV18 Hindi" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/history-tv18.png" tvg-chno="832" channel-id="custom.historytv18hindi" tvg-country="IN" tvg-language="hin" group-title="Documentaries",History TV18 Hindi
 https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/master.m3u8
@@ -1720,7 +1720,7 @@ https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/unsolved-mysteries-us.png" tvg-id="UnsolvedMysteries.us" tvg-name="Unsolved Mysteries" tvg-chno="859" channel-id="UnsolvedMysteries.us" tvg-country="US" tvg-language="eng" group-title="Documentaries",Unsolved Mysteries
 https://d31z96rdrmwfsp.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="custom.untoldstoriesoftheer" tvg-name="Untold Stories of the E.R." tvg-chno="860" channel-id="custom.untoldstoriesoftheer" tvg-country="INT" tvg-language="und" group-title="Documentaries",Untold Stories of the E.R.
+#EXTINF:-1 tvg-id="custom.untoldstoriesoftheer" tvg-name="Untold Stories of the E.R." tvg-chno="860" channel-id="custom.untoldstoriesoftheer" tvg-country="INT" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/untold-stories-of-the-e-r-0545e069092f326c13bf.png" group-title="Documentaries",Untold Stories of the E.R.
 https://aegis-cloudfront-1.tubi.video/a0b550d8-29c6-49f5-a4f7-939d9eeec962/master.m3u8
 #EXTINF:-1 tvg-id="WheelWorld.us" tvg-name="Wheel World" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/wheel-world.png" tvg-chno="863" channel-id="WheelWorld.us" tvg-country="US" tvg-language="eng" group-title="Documentaries",Wheel World
 https://cc-ii7599ywyixac.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ii7599ywyixac/IQJW/WBD/WheelWorld_IN/WheelWorld_IN.m3u8
@@ -1792,7 +1792,7 @@ https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 http://88.212.7.14/live/kolyokklub_atk/index.m3u8
 #EXTINF:-1 tvg-id="LegoChannel.us@SD" tvg-name="Lego Channel" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/lego-channel-1080p.png" tvg-chno="897" channel-id="LegoChannel.us@SD" tvg-country="US" tvg-language="eng" group-title="Kids",Lego Channel
 https://dltiqboxjw21d.cloudfront.net/index.m3u8
-#EXTINF:-1 tvg-id="custom.loolookidstv" tvg-name="LooLoo Kids TV" tvg-chno="898" channel-id="custom.loolookidstv" tvg-country="INT" tvg-language="und" group-title="Kids",LooLoo Kids TV
+#EXTINF:-1 tvg-id="custom.loolookidstv" tvg-name="LooLoo Kids TV" tvg-chno="898" channel-id="custom.loolookidstv" tvg-country="INT" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/looloo-kids-tv-db6956ffa1f60c1b4d8b.png" group-title="Kids",LooLoo Kids TV
 https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.matteljr" tvg-name="Mattel Jr." tvg-chno="899" channel-id="custom.matteljr" tvg-country="INT" tvg-language="und" group-title="Kids",Mattel Jr.
 https://dc6v647pwrp79.cloudfront.net/matjr.m3u8
