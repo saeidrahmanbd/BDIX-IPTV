@@ -395,7 +395,7 @@ def render_playlist(preamble, blocks):
     for block in blocks:
         grouped.setdefault(group_of(block[0]), []).append(block)
     ordered_blocks = [block for group in registry for block in grouped.get(group, [])]
-    return "\\n".join(preamble + [line for b in ordered_blocks for line in b]).rstrip() + "\\n"
+    return "\n".join(preamble + [line for b in ordered_blocks for line in b]).rstrip() + "\n"
 
 
 
