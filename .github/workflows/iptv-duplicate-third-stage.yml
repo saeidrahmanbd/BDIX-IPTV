@@ -2,11 +2,10 @@ name: IPTV Duplicate Third-Stage Verification
 
 on:
   workflow_dispatch:
-  push:
+  workflow_run:
+    workflows: ["IPTV Manifest Fingerprint Audit"]
+    types: [completed]
     branches: [main]
-    paths:
-      - '.github/workflows/iptv-duplicate-third-stage.yml'
-      - 'scripts/iptv_duplicate_third_stage.py'
 
 permissions:
   contents: write
@@ -17,6 +16,7 @@ concurrency:
 
 jobs:
   verify:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
