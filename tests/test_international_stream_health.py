@@ -342,7 +342,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertIn('group-title="New Channels"', output)
         self.assertEqual(history["entries"][key]["original_group"], "New Channels")
         output, history, events = apply(output, "ok", history, "2026-11-08", status=200, reason="Media bytes received")
-        self.assertIn('group-title="Review"', output)
+        self.assertIn('group-title="New Channels"', output)
         self.assertEqual(events[0]["action"], "manual-queue-preserved")
 
     def test_third_consecutive_daily_failure_removes_row(self):

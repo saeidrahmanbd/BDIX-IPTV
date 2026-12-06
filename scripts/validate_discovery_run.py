@@ -943,8 +943,8 @@ def final_mode(playlist, report, baseline, mode):
                     if (attrs.get("tvg-content") or "").strip().casefold() != genre.casefold():
                         policy_issues.append(f"New Channels row has incorrect or missing genre metadata: {e['name']}")
             elif group_key == "new backups":
-                if identity(e) not in represented_for_backup:
-                    policy_issues.append(f"New Backups row has no represented primary identity: {e['name']}")
+                # Represented-primary enforcement is handled once in the queue validator above.
+                continue
             else:
                 policy_issues.append(
                     f"New International discovery row is outside New Channels/New Backups: {e['name']} in {e['group']}"
