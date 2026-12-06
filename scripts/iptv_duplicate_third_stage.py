@@ -82,14 +82,16 @@ def playlist_rows():
 def select_targets():
     old=json.loads(BASE.read_text(encoding="utf-8"))
     targets=[x for x in old["streams"] if x.get("classification","").startswith("Confirmed duplicate")]
-    wanted={(x["name"],x["id"],x["group"],x["source"]) for x in targets}
+    from collections import Counter
+    wanted=Counter((x["name"],x["id"],x["group"],x["source"]) for x in targets)
     selected=[]
     for row in playlist_rows():
         key=(row["name"],row["id"],row["group"],safe_url(row["url"]))
-        if key in wanted:
-            selected.append(row); wanted.remove(key)
-    if wanted:
-        raise RuntimeError(f"Could not resolve {len(wanted)} flagged source rows against current playlist; refusing partial audit")
+        if wanted[key] > 0:
+            selected.append(row); wanted[key]-=1
+    missing=sum(wanted.values())
+    if missing:
+        raise RuntimeError(f"Could not resolve {missing} flagged source rows against current playlist; refusing partial audit")
     if len(selected)!=len(targets):
         raise RuntimeError(f"Expected {len(targets)} flagged rows; matched {len(selected)}")
     return selected,old
