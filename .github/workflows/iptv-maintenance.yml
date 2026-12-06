@@ -132,7 +132,8 @@ jobs:
         run: python scripts/discovery_schedule_guard.py guard iptv-maintenance.yml
   maintain:
     needs: daily_guard
-    if: ${{ github.event_name != 'push' && needs.daily_guard.outputs.should_run == 'true' && !(github.actor == 'github-actions[bot]' && (startsWith(github.event.head_commit.message, 'Run IPTV playlist maintenance') || startsWith(github.event.head_commit.message, 'Synchronize IPTV generated reports') || startsWith(github.event.head_commit.message, 'Synchronize IPTV generated reports and EPG'))) }}
+    # A narrowly scoped commit marker permits an owner-requested full audit on demand; ordinary pushes remain guard-only.
+    if: ${{ (github.event_name == 'push' && startsWith(github.event.head_commit.message, '[master-audit]')) || (github.event_name != 'push' && needs.daily_guard.outputs.should_run == 'true' && !(github.actor == 'github-actions[bot]' && (startsWith(github.event.head_commit.message, 'Run IPTV playlist maintenance') || startsWith(github.event.head_commit.message, 'Synchronize IPTV generated reports') || startsWith(github.event.head_commit.message, 'Synchronize IPTV generated reports and EPG')))) }}
     # Shared main-branch writer queue. Set on the writing job, not the workflow,
     # so runs whose jobs are skipped do not occupy the queue.
     concurrency:
