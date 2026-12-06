@@ -2107,7 +2107,7 @@ https://dv8lsrd8fecw9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TinyPop.uk" tvg-name="Tiny Pop" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tiny-pop.png" tvg-chno="1050" channel-id="TinyPop.uk" tvg-country="GB" tvg-language="eng" tvg-content="Kids" group-title="Kids",Tiny Pop
 https://amg01753-narrativeentert-tinypop-samsunguk-hvvb7.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-tinypop-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-name="Tom and Jerry" tvg-chno="1051" tvg-language="und" tvg-content="Kids" tvg-id="TomAndJerry.do" tvg-country="DO" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tom-and-jerry.png" group-title="Kids",Tom and Jerry
+#EXTINF:-1 tvg-name="Tom and Jerry" tvg-chno="1051" tvg-language="und" tvg-content="Kids" tvg-id="TomAndJerry.do" tvg-country="DO" group-title="Kids",Tom and Jerry
 https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
 #EXTINF:-1 tvg-id="Tooku.ru" tvg-name="Tooku" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tooku.png" tvg-chno="1052" channel-id="Tooku.ru" tvg-country="RU" tvg-language="eng" tvg-content="Kids" group-title="Kids",Tooku
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
