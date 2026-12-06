@@ -291,8 +291,18 @@ def verify(playlist: Path, state: Path):
         if actual[url] != 1:
             failures.append("A new discovery URL is duplicated.")
         for row in new_by_url[url]:
-            if row["group"] not in DISCOVERY_GROUPS:
+            explicit_review_hold = (
+                row["group"] == "Review"
+                and re.search(
+                    r'\\bx-discovery-hold-reason="(?:unverified-backup-stream|unverified-special-primary)"',
+                    str(row.get("info", "")),
+                    re.I,
+                )
+            )
+            if row["group"] not in DISCOVERY_GROUPS and not explicit_review_hold:
                 failures.append(f"New row outside manual queues: {row['name']} ({row['group']}).")
+            if explicit_review_hold and str(row.get("number", "")).strip():
+                failures.append(f"New Review hold must not have a channel number: {row['name']}.")
 
     if failures:
         for item in failures[:30]:

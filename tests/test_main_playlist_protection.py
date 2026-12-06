@@ -213,6 +213,28 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         rows = [("Bangladesh", "A", "https://a", "1", "a.bd")]
         self.assert_guard_blocks(rows, rows, guard.CATEGORY_ORDER, list(reversed(guard.CATEGORY_ORDER)))
 
+    def test_explicit_unverified_discovery_holds_may_be_added_to_review(self):
+        with tempfile.TemporaryDirectory() as directory:
+            playlist = Path(directory) / "IPTV-Playlist.m3u"
+            state = Path(directory) / "state.json"
+            self.write(playlist, [("Bangladesh", "A", "https://a", "1", "a.bd")])
+            guard.snapshot(playlist, state)
+            text = playlist.read_text(encoding="utf-8")
+            text += (
+                '#EXTINF:-1 tvg-id="B4UMusic.in" tvg-name="B4U Music" '
+                'group-title="Review" x-discovery-hold-reason="unverified-backup-stream",B4U Music\\n'
+                'https://example.org/b4u-music.m3u8\\n'
+            )
+            playlist.write_text(text, encoding="utf-8")
+            guard.verify(playlist, state)
+
+    def test_new_review_rows_without_an_explicit_discovery_hold_are_blocked(self):
+        self.assert_guard_blocks(
+            [("Bangladesh", "A", "https://a", "1", "a.bd")],
+            [("Bangladesh", "A", "https://a", "1", "a.bd"),
+             ("Review", "Unexplained new row", "https://new", "", "new.in")],
+        )
+
     def test_new_rows_outside_discovery_queues_are_blocked(self):
         self.assert_guard_blocks(
             [("Bangladesh", "A", "https://a", "1", "a.bd")],
