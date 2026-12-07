@@ -1,0 +1,43 @@
+name: Measure Website Core Web Vitals
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 2 * * 1"
+  push:
+    branches: [main]
+    paths:
+      - "docs/*.html"
+      - "docs/site.css"
+      - "docs/assets/**"
+      - "scripts/collect_pagespeed.py"
+      - ".github/workflows/core-web-vitals.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bdix-website-core-web-vitals
+  cancel-in-progress: false
+
+jobs:
+  pagespeed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      - name: Collect mobile and desktop field and lab performance data
+        run: python scripts/collect_pagespeed.py
+      - name: Upload raw PageSpeed responses and summaries
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bdix-website-pagespeed-${{ github.run_number }}
+          path: pagespeed-results/
+          if-no-files-found: warn
+          retention-days: 90
