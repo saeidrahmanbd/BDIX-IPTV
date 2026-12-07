@@ -12,6 +12,20 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import repair_playlist_logos as logo_repair
 import logo_source_catalog as logo_source_catalog
 
+    def test_samsung_channel_logos_use_exact_region_ids_and_official_cdn_assets(self):
+        expected = {
+            "Xplore": "INBA4900023QJ_20220427T054726SQUARE.png_20220427054727.png",
+            "Mattel Jr.": "US4500002UB_20260421T141738SQUARE.png",
+        }
+        for channel, filename in expected.items():
+            with self.subTest(channel=channel):
+                hint = logo_source_catalog.DIRECT_LOGO_HINTS[channel]
+                self.assertTrue(hint["url"].startswith("https://tvpnlogopus.samsungcloud.tv/"))
+                self.assertTrue(hint["url"].endswith(filename))
+                self.assertIn("Samsung", hint["source"])
+                self.assertTrue(hint["page"])
+                self.assertTrue(hint["license"])
+
 
 class LogoRepairSourceTests(unittest.TestCase):
     @patch("logo_source_catalog.fetch_bytes")
@@ -39,7 +53,7 @@ class LogoRepairSourceTests(unittest.TestCase):
     def test_new_missing_logo_sources_are_exact_and_attributed(self):
         direct = logo_source_catalog.DIRECT_LOGO_HINTS
         names = [
-            "Bangla Jago TV", "SportOutdoor tv", "That's 80s", "EN | FX2",
+            "Bangla Jago TV", "Xplore", "Mattel Jr.", "SportOutdoor tv", "That's 80s", "EN | FX2",
             "Tennis TV Classics", "Nick Jr East", "ID Investigation Discovery",
             "Trace Gospel Nigeria and East Africa", "Trace Gospel Southern Africa",
             "Travel Channel East", "DanceTV EDM Mainstage", "DanceTV Minimal Tech",
