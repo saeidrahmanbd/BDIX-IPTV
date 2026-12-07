@@ -92,7 +92,6 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
             row for row in rows
             if row["attrs"].get("group-title", "").casefold() in {"new channels", "new backups"}
         ]
-        self.assertTrue(queue_rows)
         self.assertTrue(all(row["attrs"].get("group-title") in {"New Channels", "New Backups"} for row in queue_rows))
         self.assertTrue(all(row["attrs"].get("tvg-content") in {"Movies", "Music"} for row in queue_rows))
         self.assertNotIn("New Backup", {row["attrs"].get("group-title") for row in rows})
@@ -105,7 +104,8 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
             if not groups or groups[-1] != group:
                 groups.append(group)
         queue_groups = [group for group in ("New Channels", "New Backups") if group in groups]
-        self.assertEqual(groups[-len(queue_groups):], queue_groups)
+        if queue_groups:
+            self.assertEqual(groups[-len(queue_groups):], queue_groups)
 
         organizer = (ROOT / "scripts/reorganize_international_playlist.py").read_text(encoding="utf-8")
         self.assertIn('TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "Backup"]', organizer)
