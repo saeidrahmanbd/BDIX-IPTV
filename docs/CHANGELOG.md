@@ -24,24 +24,12 @@ Added channel identities (up to 10):
 ### 2026-12-07 — `International-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **16**
-- Stream URLs added / removed: **0 / 20**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **3716**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
-
-Removed channel identities (up to 10):
-- Radio Norba TV
-- 51 Radio TV
-- Radio Bruno TV
-- RADIO CLUB DJ TV
-- Radio Ibiza TV
-- Radio Italia TV
-- Radio SWH TV
-- Vintage Radio Tv
-- Farra Play
-- Kalika TV
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
