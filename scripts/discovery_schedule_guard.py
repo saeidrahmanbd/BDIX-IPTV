@@ -151,13 +151,19 @@ def is_production_run(run: dict[str, Any]) -> bool:
 
 
 def is_active_production_run(run: dict[str, Any]) -> bool:
-    """Treat queued production dispatches/schedules as owners, not PR/callback noise."""
+    """Treat active schedules/dispatches/pushes as owners, not guard-only callbacks."""
     if not is_production_run(run):
+        return False
+    event = str(run.get("event") or "").casefold()
+    # workflow_run is only a completion callback. It may be in progress while
+    # its daily_guard runs even though the real writer/probe job is skipped.
+    # run_blocks_retry inspects the required job before deciding whether such a
+    # callback actually owns the daily slot.
+    if event == "workflow_run":
         return False
     status = str(run.get("status") or "").casefold()
     if status in {"in_progress", "waiting"}:
         return True
-    event = str(run.get("event") or "").casefold()
     return status in {"queued", "pending"} and event in {"schedule", "workflow_dispatch", "push"}
 
 
@@ -199,9 +205,21 @@ def run_blocks_retry(run: dict[str, Any], client=None, workflow_file: str = "new
     if not is_production_run(run):
         return False
     status = str(run.get("status") or "").casefold()
+    event = str(run.get("event") or "").casefold()
     conclusion = str(run.get("conclusion") or "").casefold()
+    if event == "workflow_run" and status in {"in_progress", "waiting"}:
+        # A callback can be active only because daily_guard/policy_tests are
+        # running. It owns the slot only when the actual writer/probe job has
+        # itself started; skipped or not-yet-created required jobs must not
+        # suppress watchdog recovery.
+        jobs = client.workflow_run_jobs(int(run["id"])) if client is not None else run.get("jobs", [])
+        required_job = REQUIRED_JOB_BY_WORKFLOW.get(workflow_file, "discover")
+        return any(
+            str(job.get("name") or "").casefold() == required_job.casefold()
+            and str(job.get("status") or "").casefold() in {"queued", "pending", "waiting", "in_progress"}
+            for job in (jobs if isinstance(jobs, list) else [])
+        )
     # A queued schedule/manual/push run is already a real production attempt.
-    # Keep it as the daily owner; only guard-only workflow_run callbacks are ignored.
     if is_active_production_run(run):
         return True
     if status != "completed" or conclusion not in {"success", "neutral"}:
