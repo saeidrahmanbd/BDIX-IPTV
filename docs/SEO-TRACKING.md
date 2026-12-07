@@ -2,30 +2,33 @@
 
 This document records the repository's search-engine setup, the public pages intended for indexing, and the off-site actions that help people discover the project. It is an operational checklist, not a claim that the site currently ranks for particular keywords.
 
-## Latest SEO maintenance — 2026-11-23
+## Latest SEO maintenance — 2026-12-07
 
-- Corrected the English homepage title, H1, meta description, Open Graph title and Twitter title to consistently describe Bangladesh, India and the wider multi-country collection.
+- Differentiated homepage brand intent from the Bangladesh IPTV M3U playlist guide, while retaining natural keyword coverage and aligning social titles.
 - Updated the English playlist guide title and description and aligned its social-sharing titles.
 - Updated structured-data modification dates for changed English pages and kept the XML sitemap dates aligned with actual page changes.
-- Confirmed all three public pages have unique titles and descriptions, matching canonical and Open Graph URLs, and valid JSON-LD blocks.
+- Added dedicated XMLTV EPG and sports IPTV guides with unique metadata, canonical URLs, internal links and FAQ structured data.
+- Expanded automated checks for HTML nesting, metadata consistency, hreflang, JSON-LD validity and sitemap parity.
 - GitHub Actions completed the SEO validation successfully and the GitHub Pages deployment succeeded.
-- The IndexNow workflow confirmed that its verification-key file is publicly reachable and received HTTP 200 after submitting the three canonical landing-page URLs. This is a successful notification, not proof of crawling or indexing.
+- The IndexNow workflow confirmed that its verification-key file is publicly reachable and received HTTP 200 after submitting the six canonical landing-page URLs. This is a successful notification, not proof of crawling or indexing.
 
 ## Public pages
 
-The canonical English and Bengali landing pages, including the dedicated Playlist Studio product page, are:
+The six canonical public pages are:
 
 - [English homepage](https://saeidrahmanbd.github.io/BDIX-IPTV/)
 - [Multi-country IPTV M3U playlist guide](https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html)
 - [বাংলা IPTV পৃষ্ঠা](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html)
 - [Playlist Studio for Windows](https://saeidrahmanbd.github.io/BDIX-IPTV/playlist-studio.html)
+- [XMLTV EPG setup and troubleshooting guide](https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html)
+- [Sports IPTV M3U guide](https://saeidrahmanbd.github.io/BDIX-IPTV/sports-iptv.html)
 
 The public sitemap files are:
 
 - [XML sitemap](https://saeidrahmanbd.github.io/BDIX-IPTV/sitemap.xml)
 - [Text sitemap](https://saeidrahmanbd.github.io/BDIX-IPTV/sitemap.txt)
 
-All four canonical HTML pages (homepage, playlist guide, Bengali page and Playlist Studio page) are listed. Playlist files, generated reports, internal documentation, logos and workflow files are not standalone search landing pages and are not included in the sitemap.
+All six canonical HTML pages (homepage, playlist guide, Bengali page, Playlist Studio page, XMLTV EPG guide and sports IPTV guide) are listed. Playlist files, generated reports, internal documentation, logos and workflow files are not standalone search landing pages and are not included in the sitemap.
 
 ## Implemented on the website and in the repository
 
@@ -34,7 +37,7 @@ All four canonical HTML pages (homepage, playlist guide, Bengali page and Playli
 - Reciprocal English/Bengali language alternates on the English homepage and Bengali page.
 - Open Graph and Twitter sharing metadata with descriptive image alternatives.
 - WebSite, WebPage, CollectionPage and BreadcrumbList structured data where appropriate.
-- Descriptive internal links between the homepage, playlist guide and Bengali page.
+- Descriptive internal links connecting the homepage, playlist guide, Bengali page, EPG guide, sports guide and Playlist Studio page.
 - XML and plain-text sitemaps containing only the canonical public landing pages.
 - An IndexNow key file and GitHub Actions notification workflow for participating search engines when public landing pages change.
 - A GitHub Actions SEO validation workflow that checks titles, descriptions, canonical URLs, indexability, H1 headings, image alt text, local links and sitemap consistency.
@@ -61,7 +64,7 @@ Google treats sitemap submission as a discovery hint, not a guarantee of crawlin
 
 ## Bing and other IndexNow participants
 
-The repository includes an IndexNow workflow. When one of the public landing pages or the XML sitemap changes on main, GitHub Actions checks that the public verification-key file is reachable and submits the three canonical page URLs to IndexNow.
+The repository includes an IndexNow workflow. When one of the public landing pages or the XML sitemap changes on main, GitHub Actions checks that the public verification-key file is reachable and submits all six canonical page URLs to IndexNow.
 
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/about)
 - [Bing URL Inspection](https://www.bing.com/webmasters/help/URL-Inspection-55a30305)
@@ -113,6 +116,8 @@ These are query themes to observe in actual search reports; they are not claims 
 | India collection | India IPTV M3U, Indian Bangla TV playlist |
 | Master Playlist | Bangladesh IPTV M3U, India IPTV M3U, Pakistan IPTV, sports IPTV playlist |
 | International collection | International IPTV M3U, worldwide country-based TV channels, expanded Master Playlist superset, Adult IPTV category |
+| Sports IPTV | Sports IPTV M3U playlist, cricket IPTV channels, football IPTV M3U |
+| XMLTV EPG | IPTV XMLTV EPG setup, tvg-id matching, missing IPTV programme guide |
 | Bengali-language discovery | বাংলাদেশি IPTV, বাংলা IPTV M3U, বাংলা টিভি প্লেলিস্ট |
 
 Use Search Console data to decide which topics merit clearer explanations. Do not repeat search phrases unnaturally or add content that does not help a visitor.
@@ -133,6 +138,14 @@ Use Search Console data to decide which topics merit clearer explanations. Do no
 - A click on an M3U URL does not prove that a stream played.
 - Public search-result spot checks are not a substitute for Search Console or Bing Webmaster Tools indexing reports.
 - No README, keyword, structured-data block or backlink guarantees a ranking position or AI Overview citation.
+
+## SEO roadmap implementation — 2026-12-07
+
+- Homepage positioning now emphasizes the BDIX-IPTV brand, Bangla TV and multi-country collections; the playlist guide retains the Bangladesh IPTV M3U download intent.
+- Added focused sports IPTV and XMLTV EPG guides to answer distinct setup and troubleshooting searches.
+- Added both guides to the XML and text sitemaps and the IndexNow URL submission list.
+- Removed the ineffective project-subdirectory `docs/robots.txt`; GitHub Pages project sites require host-root robots directives, which must be managed in the user-site Pages repository. The sitemap remains directly submit-able in webmaster tools.
+- Playlist data, stream references, logos, playlist maintenance workflows and schedules were not modified.
 
 ## Live project statistics — 2026-11-23
 
