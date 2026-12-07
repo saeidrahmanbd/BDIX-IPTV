@@ -538,10 +538,29 @@ def probe_mode(playlist, report, baseline, mode):
         )
     remove_indices = set()
     by_start = {e["start"]: e for e in entries}
+    review_hold_blocks = []
     for start in remove_starts:
         e = by_start[start]
         remove_indices.update(range(e["start"], e["end"] + 1))
+    if mode == "iptv":
+        # An unverified new backup must be quarantined in Review, but changing
+        # its group-title in place would create a second Review segment between
+        # New Backups and the existing Review block at the playlist tail.
+        # Move only this run's new hold block to the end of Review. Existing
+        # owner-curated blocks remain byte-for-byte and in their original order.
+        for start, updated_extinf in update_lines.items():
+            entry = by_start[start]
+            if attrs(updated_extinf).get("group-title", "").strip().casefold() != "review":
+                continue
+            if attrs(updated_extinf).get("x-discovery-hold-reason") not in {
+                "unverified-backup-stream", "unverified-special-primary"
+            }:
+                continue
+            review_hold_blocks.append([updated_extinf, *lines[entry["start"] + 1:entry["end"] + 1]])
+            remove_indices.update(range(entry["start"], entry["end"] + 1))
     new_lines = [update_lines.get(i, line) for i, line in enumerate(lines) if i not in remove_indices]
+    if review_hold_blocks:
+        new_lines.extend(line for block in review_hold_blocks for line in block)
     if mode == "international":
         new_lines = reconcile_international_registry(new_lines)
     p.write_text("\n".join(new_lines).rstrip() + "\n", encoding="utf-8")

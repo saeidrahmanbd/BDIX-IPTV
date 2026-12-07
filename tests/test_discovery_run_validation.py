@@ -492,14 +492,22 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             baseline = root / "baseline.m3u"
             report = root / "report.md"
             registry = ["Bangladesh", "New Channels", "New Backups", "Backup", "Review"]
-            content = (
+            existing_review = (
+                '#EXTINF:-1 tvg-id="OwnerReview.bd" group-title="Review" tvg-name="Owner Review",Owner Review\n'
+                "https://example.org/owner-review.m3u8\n"
+            )
+            prefix = (
                 "#EXTM3U\n"
                 "#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(registry) + "\n"
-                '#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-country="IN" group-title="New Backups" tvg-name="Travelxp",Travelxp\n'
-                "https://example.org/travelxp.m3u8\n"
+            )
+            content = (
+                prefix
+                + '#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-country="IN" group-title="New Backups" tvg-name="Travelxp",Travelxp\n'
+                + "https://example.org/travelxp.m3u8\n"
+                + existing_review
             )
             playlist.write_text(content, encoding="utf-8")
-            baseline.write_text("#EXTM3U\n", encoding="utf-8")
+            baseline.write_text(prefix + existing_review, encoding="utf-8")
             report.write_text("# Report\n", encoding="utf-8")
             with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "iptv")
@@ -508,6 +516,13 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn('x-discovery-hold-reason="unverified-backup-stream"', output)
             self.assertNotIn('group-title="New Backups"', output)
             self.assertIn("Moved unverified alternate stream Travelxp from New Backups to Review", report.read_text(encoding="utf-8"))
+            groups = [
+                (line.split('group-title="', 1)[1].split('"', 1)[0])
+                for line in output.splitlines()
+                if line.startswith("#EXTINF:")
+            ]
+            self.assertEqual(groups, ["Review", "Review"])
+            self.assertLess(output.index("Owner Review"), output.index("Travelxp"))
 
     def test_final_iptv_validation_allows_explicitly_tagged_unverified_backup_review_hold(self):
         import os
