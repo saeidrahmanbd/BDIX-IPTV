@@ -21,6 +21,25 @@ def identity_key(value):
     value = str(value or "").strip().casefold()
     return value.split("@", 1)[0] if value else ""
 
+QUALITY_ID_SUFFIX = re.compile(
+    r"@(?:SD|HD|FHD|UHD|4K|8K|360P|480P|576P|720P|1080P|1440P|2160P)$",
+    re.IGNORECASE,
+)
+
+
+def channel_ids_equivalent(left, right):
+    """Compare channel IDs while ignoring only a terminal broadcast-quality suffix.
+
+    Do not strip other @suffixes such as @India or @UK: those may distinguish
+    separate regional feeds and are meaningful EPG identity data.
+    """
+    def canonical(value):
+        value = str(value or "").strip()
+        return QUALITY_ID_SUFFIX.sub("", value).casefold()
+
+    left_key, right_key = canonical(left), canonical(right)
+    return bool(left_key and right_key and left_key == right_key)
+
 
 def parse(text):
     lines=text.replace("\r","").splitlines(); out=[]; cur=None
@@ -239,7 +258,7 @@ def main():
         group=a.get("group-title","").strip()
         ids={identity_key(value) for value in (a.get("tvg-id",""),a.get("channel-id","")) if value.strip()}
         if group=="Backup" and not (ids & primary_ids): orphan_backups.append(a.get("tvg-name",""))
-        if a.get("tvg-id","").strip() and a.get("channel-id","").strip() and a["tvg-id"].strip().casefold()!=a["channel-id"].strip().casefold():
+        if a.get("tvg-id","").strip() and a.get("channel-id","").strip() and not channel_ids_equivalent(a["tvg-id"], a["channel-id"]):
             id_pair_conflicts.append(a.get("tvg-name",""))
         if not a.get("tvg-language","").strip(): missing_languages.append(a.get("tvg-name",""))
         if group not in {"Review","Not Playing","New Channels","New Backups"}:

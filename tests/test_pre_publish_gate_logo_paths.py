@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from pre_publish_gate import referenced_logo_file, referenced_logo_relative_path, review_state, logo_audit, LOCAL_BASE, EXCLUDE, REVIEW_QUEUES, identity_key, parse, permanently_banned_playlist_errors
+from pre_publish_gate import referenced_logo_file, referenced_logo_relative_path, review_state, logo_audit, LOCAL_BASE, EXCLUDE, REVIEW_QUEUES, identity_key, channel_ids_equivalent, parse, permanently_banned_playlist_errors
 
 
 class PrePublishLogoPathTests(unittest.TestCase):
@@ -100,6 +100,19 @@ class PrePublishLogoPathTests(unittest.TestCase):
         self.assertEqual(referenced_logo_relative_path(url), Path("channel.png"))
         self.assertEqual(referenced_logo_file(url, self.root), path.resolve())
         self.assertEqual(logo_audit([("", {"tvg-name": "Channel", "group-title": "Bangladesh", "tvg-logo": url}, "")])[2], [])
+
+    def test_channel_id_consistency_ignores_only_terminal_quality_suffix(self):
+        for left, right in (
+            ("ChannelS.bd@SD", "ChannelS.bd"),
+            ("PeaceTVUrdu.ae", "PeaceTVUrdu.ae@SD"),
+            ("StarPlus.in", "StarPlus.in@HD"),
+            ("Service.in@720p", "Service.in"),
+        ):
+            with self.subTest(left=left, right=right):
+                self.assertTrue(channel_ids_equivalent(left, right))
+        self.assertFalse(channel_ids_equivalent("Service.in@India", "Service.in@UK"))
+        self.assertFalse(channel_ids_equivalent("Service.in@India", "Service.in@HD"))
+        self.assertFalse(channel_ids_equivalent("Service.in", ""))
 
     def test_identity_key_ignores_hd_sd_quality_suffix(self):
         self.assertEqual(identity_key("AnandaTV.bd@HD"), identity_key("AnandaTV.bd@SD"))
