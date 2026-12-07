@@ -1032,6 +1032,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         active = {
             "id": 181, "event": "workflow_run", "status": "in_progress", "conclusion": None,
             "created_at": "2026-11-07T00:20:00Z",
+            "jobs": [{"name": "refresh", "status": "in_progress", "conclusion": None}],
         }
 
         class FakeClient:
@@ -1298,6 +1299,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         current_workflow_run = {
             "id": 159, "event": "workflow_run", "status": "in_progress", "conclusion": None,
             "created_at": "2026-11-07T00:15:00Z",
+            "jobs": [{"name": "refresh", "status": "in_progress", "conclusion": None}],
         }
         runs = [early_push, current_workflow_run]
         self.assertTrue(guard.should_current_run_execute(
