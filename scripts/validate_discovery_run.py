@@ -384,6 +384,57 @@ def append_section(report_path, heading, body):
     p.write_text(original + "\n\n## " + heading + "\n\n" + body.rstrip() + "\n", encoding="utf-8")
 
 
+def insert_review_hold_blocks(lines, review_hold_blocks):
+    """Insert new Review holds into the existing contiguous Review block.
+
+    Discovery may only add rows. Appending a second Review block at EOF can
+    split the owner-managed group when trailing playlist rows exist. Insert
+    immediately after the current Review block, or at Review's registry rank
+    when the group does not yet exist.
+    """
+    if not review_hold_blocks:
+        return lines
+
+    review_starts = [
+        index for index, line in enumerate(lines)
+        if line.startswith("#EXTINF:")
+        and attrs(line).get("group-title", "").strip().casefold() == "review"
+    ]
+    if review_starts:
+        last_review = review_starts[-1]
+        insert_at = next(
+            (index for index in range(last_review + 1, len(lines))
+             if lines[index].startswith("#EXTINF:")),
+            len(lines),
+        )
+    else:
+        registry_line = next(
+            (line for line in lines if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")),
+            "",
+        )
+        try:
+            registry = json.loads(registry_line.split(":", 1)[1]) if registry_line else []
+        except (IndexError, json.JSONDecodeError):
+            registry = []
+        ranks = {str(group).casefold(): index for index, group in enumerate(registry)}
+        if "review" not in ranks:
+            raise SystemExit("Review is absent from the permanent category registry; refusing to place discovery holds.")
+        review_rank = ranks["review"]
+        insert_at = len(lines)
+        for index, line in enumerate(lines):
+            if not line.startswith("#EXTINF:"):
+                continue
+            group = attrs(line).get("group-title", "").strip().casefold()
+            if group not in ranks:
+                raise SystemExit(f"Unregistered playlist group {group!r}; refusing to place discovery holds.")
+            if ranks[group] > review_rank:
+                insert_at = index
+                break
+
+    additions = [line for block in review_hold_blocks for line in block]
+    return lines[:insert_at] + additions + lines[insert_at:]
+
+
 def promote_verified_candidates(entries, verified_starts, inconclusive_starts, update_lines, removed_starts=None):
     """Deprecated compatibility shim; production discovery never promotes queue rows."""
     return []
@@ -560,7 +611,7 @@ def probe_mode(playlist, report, baseline, mode):
             remove_indices.update(range(entry["start"], entry["end"] + 1))
     new_lines = [update_lines.get(i, line) for i, line in enumerate(lines) if i not in remove_indices]
     if review_hold_blocks:
-        new_lines.extend(line for block in review_hold_blocks for line in block)
+        new_lines = insert_review_hold_blocks(new_lines, review_hold_blocks)
     if mode == "international":
         new_lines = reconcile_international_registry(new_lines)
     p.write_text("\n".join(new_lines).rstrip() + "\n", encoding="utf-8")
@@ -974,7 +1025,15 @@ def final_mode(playlist, report, baseline, mode):
                 )
     if mode == "international":
         _, threshold_blocks = discovery.parse(text)
-        policy_issues.extend(discovery.country_group_threshold_issues(threshold_blocks))
+        # Discovery is append-only: unchanged legacy threshold violations in
+        # owner-curated country groups must not block new queue intake. Reject
+        # only a new or worsened threshold violation relative to the snapshot.
+        baseline_threshold_blocks = [list(entry.get("block", ())) for entry in before_entries]
+        policy_issues.extend(
+            discovery.country_group_threshold_issues(
+                threshold_blocks, baseline_threshold_blocks
+            )
+        )
     if policy_issues:
         errors.extend(policy_issues)
     status = "PASS" if not errors else "FAIL"
