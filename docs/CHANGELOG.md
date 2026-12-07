@@ -7,22 +7,25 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-12-07 — `IPTV-Playlist.m3u`
 
-- New channel identities: **0**
-- Channel identities removed: **7**
-- Stream URLs added / removed: **0 / 8**
+- New channel identities: **22**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **28 / 0**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Removed channel identities (up to 10):
-- RTL Super
-- Choppertown
-- Radio Norba TV
-- CDN Deportes
-- Citi Channel Online
-- Kozoom TV
-- Malabar Channel
+Added channel identities (up to 10):
+- NAN TV (720p)
+- Channel WIN (720p)
+- Citi Channel Online (720p)
+- Epic Kids Digital (1080p)
+- Filmazia (576p)
+- History TV18 HD (1080p) [Geo-blocked]
+- Kasargod Vision (576p) [Not 24/7]
+- Kids Zone (720p)
+- Madani Channel English (720p)
+- Madani Channel Urdu (720p)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-07 — `International-Playlist.m3u`
