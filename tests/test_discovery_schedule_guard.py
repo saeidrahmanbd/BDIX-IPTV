@@ -189,6 +189,47 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertTrue(guard.is_active_production_run(active, client, "epg-refresh.yml"))
         self.assertTrue(guard.run_blocks_retry(active, client=client, workflow_file="epg-refresh.yml"))
 
+    def test_in_progress_push_with_skipped_required_job_does_not_block_watchdog(self):
+        client = guard.GitHubActions("owner/repo", "token")
+        push_run = {
+            "id": 47791211292,
+            "event": "push",
+            "status": "in_progress",
+            "conclusion": None,
+            "created_at": "2026-12-07T09:33:00Z",
+        }
+        client.workflow_run_jobs = lambda run_id: [
+            {"name": "daily_guard", "status": "completed", "conclusion": "success"},
+            {"name": "maintain", "status": "completed", "conclusion": "skipped"},
+            {"name": "dashboard_recovery", "status": "completed", "conclusion": "skipped"},
+        ]
+        self.assertFalse(guard.is_active_production_run(
+            push_run, client, "iptv-maintenance.yml"
+        ))
+        self.assertFalse(guard.run_blocks_retry(
+            push_run, client=client, workflow_file="iptv-maintenance.yml"
+        ))
+
+    def test_in_progress_push_blocks_only_while_required_writer_job_is_active(self):
+        client = guard.GitHubActions("owner/repo", "token")
+        push_run = {
+            "id": 47791211293,
+            "event": "push",
+            "status": "in_progress",
+            "conclusion": None,
+            "created_at": "2026-12-07T09:33:00Z",
+        }
+        client.workflow_run_jobs = lambda run_id: [
+            {"name": "daily_guard", "status": "completed", "conclusion": "success"},
+            {"name": "maintain", "status": "in_progress", "conclusion": None},
+        ]
+        self.assertTrue(guard.is_active_production_run(
+            push_run, client, "iptv-maintenance.yml"
+        ))
+        self.assertTrue(guard.run_blocks_retry(
+            push_run, client=client, workflow_file="iptv-maintenance.yml"
+        ))
+
     def test_active_workflow_run_callback_with_only_guard_job_does_not_block_recovery(self):
         client = guard.GitHubActions("owner/repo", "token")
         callback = {
@@ -473,8 +514,10 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
     def test_only_the_first_active_run_of_the_bangladesh_day_executes(self):
         runs = [
-            {"id": 20, "status": "in_progress", "created_at": "2026-11-07T01:10:00Z"},
-            {"id": 21, "status": "in_progress", "created_at": "2026-11-07T01:05:00Z"},
+            {"id": 20, "status": "in_progress", "created_at": "2026-11-07T01:10:00Z",
+             "jobs": [{"name": "discover", "status": "in_progress", "conclusion": None}]},
+            {"id": 21, "status": "in_progress", "created_at": "2026-11-07T01:05:00Z",
+             "jobs": [{"name": "discover", "status": "in_progress", "conclusion": None}]},
             {"id": 22, "status": "in_progress", "created_at": "2026-11-06T17:59:59Z"},
         ]
         self.assertTrue(guard.should_current_run_execute(runs, 21, self.today))
@@ -495,6 +538,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             "status": "in_progress",
             "conclusion": None,
             "created_at": "2026-11-07T01:10:00Z",
+            "jobs": [{"name": "discover", "status": "in_progress", "conclusion": None}],
         }
         self.assertFalse(guard.is_production_run(pr_run))
         self.assertFalse(guard.run_blocks_retry(pr_run))
@@ -557,6 +601,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             {
                 "id": 52, "status": "in_progress", "conclusion": None,
                 "created_at": "2026-11-07T01:10:00Z",
+                "jobs": [{"name": "discover", "status": "in_progress", "conclusion": None}],
             },
         ]
         self.assertEqual(guard.first_run_id(runs), 52)
@@ -577,6 +622,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         current = {
             "id": 79, "status": "in_progress", "conclusion": None,
             "created_at": "2026-11-07T01:00:00Z",
+            "jobs": [{"name": "discover", "status": "in_progress", "conclusion": None}],
         }
         merged = {run["id"]: run for run in listed}
         merged[current["id"]] = current
@@ -773,6 +819,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         active_health = {
             "id": 96, "status": "in_progress", "conclusion": None,
             "created_at": "2026-11-07T00:15:00Z",
+            "jobs": [{"name": "check", "status": "in_progress", "conclusion": None}],
         }
         self.assertTrue(
             guard.run_blocks_retry(
@@ -853,6 +900,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             "status": "in_progress",
             "conclusion": None,
             "created_at": "2026-11-07T01:00:00Z",
+            "jobs": [{"name": "discover", "status": "in_progress", "conclusion": None}],
         }
         manual_run = {
             "id": 111,
@@ -1128,6 +1176,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         active = {
             "id": 173, "event": "push", "status": "in_progress", "conclusion": None,
             "created_at": "2026-11-07T00:09:00Z",
+            "jobs": [{"name": "refresh", "status": "in_progress", "conclusion": None}],
         }
         self.assertTrue(guard.watchdog_run_blocks_retry(
             active, workflow_file="epg-refresh.yml"
@@ -1193,9 +1242,11 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
     def test_earlier_active_run_owns_daily_slot(self):
         earlier = {"id": 152, "status": "in_progress", "conclusion": None,
-                   "created_at": "2026-11-06T23:59:00Z"}
+                   "created_at": "2026-11-06T23:59:00Z",
+                   "jobs": [{"name": "refresh", "status": "in_progress", "conclusion": None}]}
         current = {"id": 153, "status": "in_progress", "conclusion": None,
-                   "created_at": "2026-11-07T00:00:00Z"}
+                   "created_at": "2026-11-07T00:00:00Z",
+                   "jobs": [{"name": "refresh", "status": "in_progress", "conclusion": None}]}
         self.assertFalse(guard.should_current_run_execute(
             [earlier, current], 153, self.today, event="workflow_run", workflow_file="epg-refresh.yml"
         ))
@@ -1205,9 +1256,11 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
     def test_later_active_run_does_not_displace_earlier_current_run(self):
         current = {"id": 154, "status": "in_progress", "conclusion": None,
-                   "created_at": "2026-11-07T00:00:00Z"}
+                   "created_at": "2026-11-07T00:00:00Z",
+                   "jobs": [{"name": "refresh", "status": "in_progress", "conclusion": None}]}
         later = {"id": 155, "status": "in_progress", "conclusion": None,
-                 "created_at": "2026-11-07T03:01:00Z"}
+                 "created_at": "2026-11-07T03:01:00Z",
+                 "jobs": [{"name": "refresh", "status": "in_progress", "conclusion": None}]}
         self.assertTrue(guard.should_current_run_execute(
             [current, later], 154, self.today, event="workflow_run", workflow_file="epg-refresh.yml"
         ))
@@ -1852,7 +1905,10 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
     def test_xtream_active_run_blocks_duplicate_dispatch(self):
         running = self._xtream_run(702, status="in_progress", conclusion=None)
-        result, dispatched = self._watch_with({"check-xtream.yml": [running]})
+        result, dispatched = self._watch_with(
+            {"check-xtream.yml": [running]},
+            {702: [{"name": "check", "status": "in_progress", "conclusion": None}]},
+        )
         self.assertEqual((result, dispatched), (0, []))
 
     def test_xtream_recovery_defers_while_any_playlist_writer_is_active(self):
