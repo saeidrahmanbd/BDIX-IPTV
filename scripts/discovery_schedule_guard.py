@@ -652,7 +652,7 @@ class GitHubActions:
         # Merge the independently queried active runs with the full history.
         # Prefer the active-status snapshot if the same run appears in both.
         by_id = {}
-        for run in all_runs + active_runs:
+        for run in all_runs:
             run_id = run.get("id")
             if run_id is not None:
                 by_id[int(run_id)] = run
