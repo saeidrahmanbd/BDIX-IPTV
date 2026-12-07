@@ -514,8 +514,10 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
     def test_only_the_first_active_run_of_the_bangladesh_day_executes(self):
         runs = [
-            {"id": 20, "status": "in_progress", "created_at": "2026-11-07T01:10:00Z"},
-            {"id": 21, "status": "in_progress", "created_at": "2026-11-07T01:05:00Z"},
+            {"id": 20, "status": "in_progress", "created_at": "2026-11-07T01:10:00Z",
+             "jobs": [{"name": "discover", "status": "in_progress", "conclusion": None}]},
+            {"id": 21, "status": "in_progress", "created_at": "2026-11-07T01:05:00Z",
+             "jobs": [{"name": "discover", "status": "in_progress", "conclusion": None}]},
             {"id": 22, "status": "in_progress", "created_at": "2026-11-06T17:59:59Z"},
         ]
         self.assertTrue(guard.should_current_run_execute(runs, 21, self.today))
