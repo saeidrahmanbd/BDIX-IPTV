@@ -71,7 +71,11 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         self.assertEqual(len(pitaara), 1)
         self.assertEqual(pitaara[0]["attrs"].get("tvg-chno"), "149")
         self.assertEqual(duplicate_name, [])
-        pocket_films = [row for row in rows if row["attrs"].get("tvg-id") == "PocketFilms.in"]
+        pocket_films = [
+            row for row in rows
+            if row["attrs"].get("tvg-id") == "PocketFilms.in"
+            and row["attrs"].get("group-title") == "Indian Movies"
+        ]
         self.assertEqual(len(pocket_films), 1)
         self.assertEqual(pocket_films[0]["attrs"].get("tvg-chno"), "151")
         from collections import Counter
