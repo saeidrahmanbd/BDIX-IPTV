@@ -13,6 +13,7 @@ on:
     paths:
       - '.github/workflows/discovery-schedule-watchdog.yml'
       - 'scripts/discovery_schedule_guard.py'
+      - 'scripts/validate_discovery_run.py'
       # EPG config-test fixes can unblock the daily publication gate.
       - 'tests/test_epg_config.py'
   # On-demand recovery check. Every schedule checkpoint below shares GitHub's
