@@ -71,8 +71,8 @@ class ReliabilityFoundationTests(unittest.TestCase):
                     self.assertIn("cancel-in-progress: ${{ github.event_name == 'push' }}", top_level)
                 else:
                     self.assertIn("cancel-in-progress: false", top_level)
-                if item["id"] in {"playlist_logo_localization", "iptv_playlist_maintenance"}:
-                    # These workflows receive no-op workflow_run callbacks as well as real push events.
+                if item["id"] == "playlist_logo_localization":
+                    # This workflow receives no-op workflow_run callbacks as well as real push events.
                     # Queue all events so callbacks cannot replace a pending production push.
                     self.assertIn("queue: max", top_level)
                 else:
