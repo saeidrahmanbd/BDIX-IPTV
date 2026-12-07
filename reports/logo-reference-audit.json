@@ -4,7 +4,7 @@
   "logo_image_files": 5604,
   "all_explicitly_referenced_logo_files": 2921,
   "runtime_referenced_logo_files": 2919,
-  "playlist_referenced_logo_files": 2842,
+  "playlist_referenced_logo_files": 2840,
   "apparently_unreferenced_by_any_text_file": 2683,
   "apparently_unreferenced_by_runtime_sources": 2685,
   "missing_explicit_logo_targets": [
@@ -13181,7 +13181,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cdn-deportes-dc6a48f41c.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -13315,7 +13314,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/choppertown.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -13601,7 +13599,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/citi-channel-online-e6479cf31989ea1e9f53.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -17487,7 +17484,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kozoom-tv-43858e0b25.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -17930,7 +17926,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/malabar-channel-live-f6ee2386e83095547b67.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -20174,7 +20169,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/radio-norba-tv.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-swh-tv.png": [
@@ -20588,7 +20582,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/rtl-super-de.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -24942,7 +24935,6 @@
     "logos/2tv-1080p.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/30a-golf-kingdom.png": [
@@ -26208,6 +26200,7 @@
     "logos/bein-sports.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/bejoy-kids-823648ad26.png": [
@@ -26852,7 +26845,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cdn-deportes-dc6a48f41c.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -26987,7 +26979,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/choppertown.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -27273,7 +27264,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/citi-channel-online-e6479cf31989ea1e9f53.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -31179,7 +31169,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kozoom-tv-43858e0b25.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -31625,7 +31614,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/malabar-channel-live-f6ee2386e83095547b67.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -33877,7 +33865,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/radio-norba-tv.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-swh-tv.png": [
@@ -34293,7 +34280,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/rtl-super-de.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
