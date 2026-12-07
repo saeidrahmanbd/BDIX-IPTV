@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-07T10:17:20+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-07T14:51:28+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12270
 - Existing playlist records: 4133
@@ -79,14 +79,14 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2026-12-07T10:17:32+06:00
+- Run timestamp: 2026-12-07T14:51:40+06:00
 - Mode: international
 - New discovery entries probed: 36
-- Verified live media responses: 25
+- Verified live media responses: 28
 - Verified first-time identities retained in New Channels: 21
-- Verified alternate streams retained in New Backups: 4
+- Verified alternate streams retained in New Backups: 7
 - Inconclusive candidates retained for manual review: 0
-- Inconclusive new International candidates excluded from automatic queues: 5
+- Inconclusive new International candidates excluded from automatic queues: 2
 - Unverified backup streams moved to Review: 0
 - Definitively dead new candidates removed: 6
 - Duplicate newly discovered stream entries removed: 0
@@ -123,15 +123,12 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Excluded inconclusive International candidate B4U Music from New Backups — connection could not be confirmed: URLError; no manual-review queue.
 - Excluded inconclusive International candidate Sony Movies Latin America from New Backups — connection could not be confirmed: TimeoutError; no manual-review queue.
 - Excluded newly discovered That's 70s from New Backups — HTTP 404.
-- Excluded inconclusive International candidate Viasat Kino Action from New Backups — HTTP 500; access/availability could not be confirmed; no manual-review queue.
-- Excluded inconclusive International candidate Viasat Kino Comedy from New Backups — HTTP 500; access/availability could not be confirmed; no manual-review queue.
-- Excluded inconclusive International candidate Viasat Kino World from New Backups — HTTP 500; access/availability could not be confirmed; no manual-review queue.
 
 ## Final validation
 
-- Run timestamp: 2026-12-07T10:17:33+06:00
-- Validation status: FAIL
-- M3U entries parsed: 4158
+- Run timestamp: 2026-12-07T14:51:41+06:00
+- Validation status: PASS
+- M3U entries parsed: 4161
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
@@ -142,7 +139,4 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - First-time verified identities remain in New Channels; verified alternates for represented identities remain in New Backups.
 - Discovery does not promote new candidates into permanent groups or Backup.
 - New Channels entries in this run: 21
-- New Backups entries in this run: 4
-
-### Blockers
-- International group is not sorted A-Z: Backup
+- New Backups entries in this run: 7
