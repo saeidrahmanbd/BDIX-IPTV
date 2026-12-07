@@ -189,6 +189,47 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertTrue(guard.is_active_production_run(active, client, "epg-refresh.yml"))
         self.assertTrue(guard.run_blocks_retry(active, client=client, workflow_file="epg-refresh.yml"))
 
+    def test_in_progress_push_with_skipped_required_job_does_not_block_watchdog(self):
+        client = guard.GitHubActions("owner/repo", "token")
+        push_run = {
+            "id": 47791211292,
+            "event": "push",
+            "status": "in_progress",
+            "conclusion": None,
+            "created_at": "2026-12-07T09:33:00Z",
+        }
+        client.workflow_run_jobs = lambda run_id: [
+            {"name": "daily_guard", "status": "completed", "conclusion": "success"},
+            {"name": "maintain", "status": "completed", "conclusion": "skipped"},
+            {"name": "dashboard_recovery", "status": "completed", "conclusion": "skipped"},
+        ]
+        self.assertFalse(guard.is_active_production_run(
+            push_run, client, "iptv-maintenance.yml"
+        ))
+        self.assertFalse(guard.run_blocks_retry(
+            push_run, client=client, workflow_file="iptv-maintenance.yml"
+        ))
+
+    def test_in_progress_push_blocks_only_while_required_writer_job_is_active(self):
+        client = guard.GitHubActions("owner/repo", "token")
+        push_run = {
+            "id": 47791211293,
+            "event": "push",
+            "status": "in_progress",
+            "conclusion": None,
+            "created_at": "2026-12-07T09:33:00Z",
+        }
+        client.workflow_run_jobs = lambda run_id: [
+            {"name": "daily_guard", "status": "completed", "conclusion": "success"},
+            {"name": "maintain", "status": "in_progress", "conclusion": None},
+        ]
+        self.assertTrue(guard.is_active_production_run(
+            push_run, client, "iptv-maintenance.yml"
+        ))
+        self.assertTrue(guard.run_blocks_retry(
+            push_run, client=client, workflow_file="iptv-maintenance.yml"
+        ))
+
     def test_active_workflow_run_callback_with_only_guard_job_does_not_block_recovery(self):
         client = guard.GitHubActions("owner/repo", "token")
         callback = {
