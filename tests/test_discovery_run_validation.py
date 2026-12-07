@@ -580,33 +580,33 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 "New Backups", "Review",
             ]
             prefix = (
-                "#EXTM3U\\n"
-                "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\\n"
+                "#EXTM3U\n"
+                "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n"
             )
             owner_bangladesh = (
                 '#EXTINF:-1 tvg-id="Owner.bd" tvg-name="Owner Bangladesh" '
-                'group-title="Bangladesh",Owner Bangladesh\\n'
-                "https://example.org/owner-bangladesh.m3u8\\n"
+                'group-title="Bangladesh",Owner Bangladesh\n'
+                "https://example.org/owner-bangladesh.m3u8\n"
             )
             owner_backup = (
                 '#EXTINF:-1 tvg-id="OwnerBackup.bd" tvg-name="Owner Backup" '
-                'group-title="Backup",Owner Backup\\n'
-                "https://example.org/owner-backup.m3u8\\n"
+                'group-title="Backup",Owner Backup\n'
+                "https://example.org/owner-backup.m3u8\n"
             )
             owner_queue = (
                 '#EXTINF:-1 tvg-id="OldQueue.bd" tvg-name="Old Queue Row" '
-                'group-title="New Channels",Old Queue Row\\n'
-                "https://example.org/old-queue.m3u8\\n"
+                'group-title="New Channels",Old Queue Row\n'
+                "https://example.org/old-queue.m3u8\n"
             )
             existing_review = (
                 '#EXTINF:-1 tvg-id="OwnerReview.bd" group-title="Review" '
-                'tvg-name="Owner Review",Owner Review\\n'
-                "https://example.org/owner-review.m3u8\\n"
+                'tvg-name="Owner Review",Owner Review\n'
+                "https://example.org/owner-review.m3u8\n"
             )
             new_backup = (
                 '#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-country="IN" '
-                'group-title="New Backups" tvg-name="Travelxp",Travelxp\\n'
-                "https://example.org/travelxp.m3u8\\n"
+                'group-title="New Backups" tvg-name="Travelxp",Travelxp\n'
+                "https://example.org/travelxp.m3u8\n"
             )
             baseline_text = prefix + owner_bangladesh + owner_backup + owner_queue + existing_review
             playlist.write_text(
@@ -614,7 +614,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 encoding="utf-8",
             )
             baseline.write_text(baseline_text, encoding="utf-8")
-            report.write_text("# Report\\n", encoding="utf-8")
+            report.write_text("# Report\n", encoding="utf-8")
             with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")):
                 with patch.object(
                     validation,
@@ -670,7 +670,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             "https://example.org/held-backup.m3u8",
         ]
         output = validation.insert_review_hold_blocks(prefix + base_rows, [hold])
-        validation.iptv_group_order.validate_text("\\n".join(output) + "\\n")
+        validation.iptv_group_order.validate_text("\n".join(output) + "\n")
         groups = [
             validation.attrs(line).get("group-title", "")
             for line in output if line.startswith("#EXTINF:")
