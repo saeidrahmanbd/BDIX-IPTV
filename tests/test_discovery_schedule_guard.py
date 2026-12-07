@@ -552,6 +552,26 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             runs, 31, self.today, event="workflow_dispatch"
         ))
 
+    def test_queued_workflow_run_callback_with_real_required_job_blocks_duplicate_dispatch(self):
+        client = guard.GitHubActions("owner/repo", "token")
+        queued_callback = {
+            "id": 47790007918,
+            "event": "workflow_run",
+            "status": "pending",
+            "conclusion": None,
+            "created_at": "2026-12-07T09:26:43Z",
+        }
+        client.workflow_run_jobs = lambda run_id: [
+            {"name": "daily_guard", "status": "completed", "conclusion": "success"},
+            {"name": "discover", "status": "queued", "conclusion": None},
+        ]
+        self.assertTrue(guard.is_active_production_run(
+            queued_callback, client, "new-channel-discovery.yml"
+        ))
+        self.assertTrue(guard.run_blocks_retry(
+            queued_callback, client=client, workflow_file="new-channel-discovery.yml"
+        ))
+
     def test_queued_workflow_run_callback_does_not_reserve_daily_discovery_slot(self):
         queued_callback = {
             "id": 30,
