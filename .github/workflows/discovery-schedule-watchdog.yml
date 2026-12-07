@@ -12,6 +12,8 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/discovery-schedule-watchdog.yml'
+      - '.github/workflows/new-channel-discovery.yml'
+      - '.github/workflows/international-channel-discovery.yml'
       - 'scripts/discovery_schedule_guard.py'
       # EPG config-test fixes can unblock the daily publication gate.
       - 'tests/test_epg_config.py'
