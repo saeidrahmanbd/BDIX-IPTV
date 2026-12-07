@@ -7,12 +7,12 @@
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1693
-- Pre-existing Review rows preserved: **1105**
+- Backup, Review and protected holding rows examined: 1690
+- Pre-existing Review rows preserved: **1103**
 - Protected/legacy rows quarantined in Review: **1**
 - Matching alternate streams retained in Backup: 577
-- True orphan Backup rows evaluated: 9
-- Eligible orphan Backup rows promoted to primary: 1
+- True orphan Backup rows evaluated: 8
+- Eligible orphan Backup rows promoted to primary: 0
 - Clearly identified Adult orphans restored to Adult: 0
 - Ineligible/unclassified orphan Backup rows retained: 8
 - Unverified orphan Backup rows quarantined in Review: **8**
@@ -36,7 +36,7 @@
 - Argentina: 16
 - Australia: 7
 - Austria: 9
-- Bangladesh: 66
+- Bangladesh: 67
 - Brazil: 14
 - Bulgaria: 22
 - Canada: 37
@@ -89,7 +89,7 @@
 - Uzbekistan: 5
 - Venezuela: 5
 - Vietnam: 11
-- Review: 1119
+- Review: 1118
 - Backup: 577
 - Adult: 392
 - Fashion TV: 1
