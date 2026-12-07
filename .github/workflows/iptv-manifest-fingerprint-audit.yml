@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: main
-          fetch-depth: 1
+          fetch-depth: 20
       - name: Run read-only manifest and segment comparison
         env:
           PYTHONUNBUFFERED: '1'
@@ -45,22 +45,39 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin main
 
-            # The report is valid only for the exact playlist and audit-code
-            # snapshot that produced it. If either input advanced, discard the
-            # stale report and repeat the read-only probe on the new main.
+            # A local report commit may have been discarded after a failed push.
+            # Rebuild when there is no unpushed candidate, or when its input
+            # playlist/audit-code snapshot differs from current main.
+            AHEAD="$(git rev-list --count origin/main..HEAD)"
+            INPUT_CHANGED=false
             if ! git diff --quiet HEAD origin/main -- IPTV-Playlist.m3u scripts/iptv_manifest_fingerprint_audit.py; then
-              echo "::notice::Playlist or audit code changed during probing; rebuilding against latest main."
+              INPUT_CHANGED=true
+            fi
+
+            if [[ "$INPUT_CHANGED" == true || "$AHEAD" == "0" ]]; then
               git reset --hard origin/main
               python scripts/iptv_manifest_fingerprint_audit.py
+              git add reports/iptv-manifest-fingerprint-audit.md reports/iptv-manifest-fingerprint-audit.json
+              if git diff --cached --quiet; then
+                echo "Audit report is already current; nothing to publish."
+                exit 0
+              fi
+              git commit -m "Publish IPTV manifest fingerprint audit"
             else
-              # Rebase generated output over unrelated concurrent commits.
-              # If another publisher changed the same report, regenerate from
-              # the latest tree instead of forcing or overwriting its commit.
+              # Stage/commit happens before rebase, so the working tree is clean.
+              # If a concurrent report publisher causes a conflict, rebuild on
+              # latest main instead of overwriting it or force-pushing.
               if ! git rebase origin/main; then
                 git rebase --abort || true
                 echo "::warning::Report rebase conflicted; regenerating against latest main."
                 git reset --hard origin/main
                 python scripts/iptv_manifest_fingerprint_audit.py
+                git add reports/iptv-manifest-fingerprint-audit.md reports/iptv-manifest-fingerprint-audit.json
+                if git diff --cached --quiet; then
+                  echo "Audit report is already current after conflict recovery."
+                  exit 0
+                fi
+                git commit -m "Publish IPTV manifest fingerprint audit"
               fi
             fi
 
@@ -72,21 +89,12 @@ jobs:
               ["git", "rev-parse", "HEAD:IPTV-Playlist.m3u"], text=True
           ).strip()
           if report.get("playlist_blob_sha") != actual:
-              raise SystemExit(
-                  "Audit report playlist fingerprint does not match the publication tree"
-              )
+              raise SystemExit("Audit report playlist fingerprint does not match the publication tree")
           if report.get("entry_count") != len(report.get("streams", [])):
               raise SystemExit("Audit report entry count does not match its stream rows")
           print("Audit report fingerprint and row count match the publication tree.")
           PY
 
-            git add reports/iptv-manifest-fingerprint-audit.md reports/iptv-manifest-fingerprint-audit.json
-            if git diff --cached --quiet; then
-              echo "No report changes to publish."
-              exit 0
-            fi
-
-            git commit -m "Publish IPTV manifest fingerprint audit"
             if git push origin HEAD:main; then
               echo "Manifest fingerprint audit report published."
               exit 0
