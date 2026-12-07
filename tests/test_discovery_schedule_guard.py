@@ -536,6 +536,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             "status": "in_progress",
             "conclusion": None,
             "created_at": "2026-11-07T01:10:00Z",
+            "jobs": [{"name": "discover", "status": "in_progress", "conclusion": None}],
         }
         self.assertFalse(guard.is_production_run(pr_run))
         self.assertFalse(guard.run_blocks_retry(pr_run))
@@ -814,6 +815,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         active_health = {
             "id": 96, "status": "in_progress", "conclusion": None,
             "created_at": "2026-11-07T00:15:00Z",
+            "jobs": [{"name": "check", "status": "in_progress", "conclusion": None}],
         }
         self.assertTrue(
             guard.run_blocks_retry(
