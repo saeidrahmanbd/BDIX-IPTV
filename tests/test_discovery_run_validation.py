@@ -27,25 +27,37 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         self.assertTrue(reason)
         self.assertEqual(code, "IN")
 
-    def test_international_group_layout_uses_publisher_natural_name_and_normalized_url_key(self):
+    def test_international_group_layout_preserves_protected_backup_order_and_sorts_mutable_groups(self):
         from validate_discovery_run import international_group_layout_issues
         import discover_international_channels as discovery
 
         rows = [
+            # Backup is owner-curated: preserve its original relative order.
             {"group": "Backup", "name": "Channel 10", "url": "https://example.org/stream-c"},
             {"group": "Backup", "name": "Channel 2", "url": "https://example.org/stream-b"},
             {"group": "Backup", "name": "Channel 2", "url": "https://example.org/stream-a"},
-            {"group": "Brazil", "name": "Alpha", "url": "https://example.org/alpha"},
-            {"group": "Brazil", "name": "Beta", "url": "https://example.org/beta"},
+            {"group": "Brazil", "name": "Channel 10", "url": "https://example.org/beta"},
+            {"group": "Brazil", "name": "Channel 2", "url": "https://example.org/alpha"},
+            {"group": "Brazil", "name": "Channel 2", "url": "https://example.org/alpha-2"},
         ]
-        expected = sorted(
-            rows[:3],
+        expected = rows[:3] + sorted(
+            rows[3:],
             key=lambda row: (
                 discovery.natural_key(row["name"]),
                 discovery.stream_url_key(row["url"]),
             ),
-        ) + rows[3:]
+        )
         self.assertEqual(international_group_layout_issues(expected), [])
+
+    def test_international_review_group_order_is_preserved(self):
+        from validate_discovery_run import international_group_layout_issues
+
+        rows = [
+            {"group": "Review", "name": "Zeta", "url": "https://example.org/zeta"},
+            {"group": "Review", "name": "Alpha", "url": "https://example.org/alpha"},
+            {"group": "International", "name": "Alpha", "url": "https://example.org/alpha"},
+        ]
+        self.assertEqual(international_group_layout_issues(rows), [])
 
     def test_discovery_report_timestamps_use_bangladesh_offset(self):
         self.assertTrue(now().endswith("+06:00"))

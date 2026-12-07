@@ -74,11 +74,17 @@ def baseline_entries_preserved(before_entries, current_entries):
 
 
 def international_group_layout_issues(entries):
-    """Require contiguous groups and the same natural A-Z order used by publication."""
+    """Require contiguous groups; check A-Z only for discovery-managed groups.
+
+    Existing Backup and Review rows are owner-curated protected queues. Their
+    byte-for-byte content and relative order must survive discovery, so they
+    must not be rejected merely because their historical order is not A-Z.
+    """
     issues = []
     closed_groups = set()
     last_group = ""
     previous_by_group = {}
+    protected_order_groups = {"backup", "review"}
 
     for entry in entries:
         group = (entry.get("group") or "").strip()
@@ -90,8 +96,10 @@ def international_group_layout_issues(entries):
             if last_group:
                 closed_groups.add(last_group)
             last_group = group
-        # Match the discovery publisher exactly: natural channel-name order,
-        # then normalized stream identity (not the raw URL string).
+        if group.casefold() in protected_order_groups:
+            continue
+        # Match the discovery publisher exactly for mutable/non-protected groups:
+        # natural channel-name order, then normalized stream identity.
         sort_key = (
             tuple(
                 int(part) if part.isdigit() else part.casefold()
@@ -104,7 +112,6 @@ def international_group_layout_issues(entries):
             issues.append(f"International group is not sorted A-Z: {group}")
         previous_by_group[group] = sort_key
     return issues
-
 
 def stable_group_order(lines):
     """Order channel blocks by registry group and A-Z name within each group."""
