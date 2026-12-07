@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-07T11:53:31+00:00**
-Source playlist SHA-256: **1f1fdd00a6a3a69e63a79e9f9c2244f1194285e274a3c6068489123f43918864**
+Generated: **2026-12-07T12:07:54+00:00**
+Source playlist SHA-256: **1fce7ab56b8641c6091fcbbf8e2d0fe3b979f88a9f67dee15f8682a3500fd31a**
 
 Status: **PASS**
 
-- Current entries: **1645**
+- Current entries: **1646**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,16 +27,16 @@ Status: **PASS**
 - Orphan Backup entries: **3**
 - Active rows with incomplete required metadata: **1**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **28**
-- Raw resolution/geoblock name tags: **27**
+- Entries missing tvg-language: **29**
+- Raw resolution/geoblock name tags: **28**
 - Missing logos in active groups: **1**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **1**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
 - Entries removed this run: **0**
-- Entries modified this run: **4**
+- Entries modified this run: **0**
 
 ## Protected-queue policy
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
@@ -59,8 +59,8 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 - orphan Backup entries awaiting owner review: 3
 - active entries with incomplete identity/country/logo metadata: 1
-- entries missing tvg-language: 28
-- raw resolution/geoblock tags in channel names: 27
+- entries missing tvg-language: 29
+- raw resolution/geoblock tags in channel names: 28
 - missing logos: 1
 - New queue candidates pending owner review: 6
 
@@ -68,7 +68,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-None.
+- **CTV (India) (1080p)**
 
 ## Metadata conflicts
 
@@ -93,6 +93,7 @@ None.
 - **The Jungle Book (1080p)** — New Channels
 - **Zee Horror Nights (1080p)** — New Channels
 - **Zodiak TV (1080p)** — New Channels
+- **CTV (India) (1080p)** — New Channels
 - **Balle Balle HD (1080p)** — New Backups
 - **Bhojpuri Cinema (1080p)** — New Backups
 - **FGN Channel (360p)** — New Backups

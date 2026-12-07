@@ -1,14 +1,14 @@
 # IPTV Playlist Audit
-Generated: **2026-12-07T11:53:30.547579+00:00**
-Source playlist SHA-256: **1f1fdd00a6a3a69e63a79e9f9c2244f1194285e274a3c6068489123f43918864**
+Generated: **2026-12-07T12:07:54.014411+00:00**
+Source playlist SHA-256: **1fce7ab56b8641c6091fcbbf8e2d0fe3b979f88a9f67dee15f8682a3500fd31a**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1645**
-- Unique channel IDs: **1084**
+- Playlist entries: **1646**
+- Unique channel IDs: **1085**
 - IDs with multiple streams: **285**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
@@ -19,9 +19,9 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - IDs with multiple logo references: **2**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **1**
-- Missing logos in review queues (review only): **0**
+- Missing logos in review queues (review only): **1**
 - External logo references (review only): **0**
-- Logo references checked: **1645**
+- Logo references checked: **1646**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **9**
 - Primary channel-number collisions: **0**
@@ -1371,8 +1371,8 @@ Active playlist entries with missing or invalid logo references. These rows are 
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
-None.
-- missing: **1**
+- **CTV (India) (1080p)** [ctv.in@sd]
+- missing: **2**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
