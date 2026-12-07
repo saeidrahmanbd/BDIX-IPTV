@@ -1281,6 +1281,14 @@ DIRECT_LOGO_HINTS = {
         "license": "Artwork served from Samsung's official CDN; source attribution only, no separate reuse licence asserted.",
         "license_url": "",
     },
+    "Al-Ataba Al-Alawiya Quran TV": {
+        "url": "https://www.imamali.net/design/image/temp/tv_logo.webp",
+        "format": "WEBP",
+        "page": "https://www.imamali.net/?page=live",
+        "source": "Official Alawi Shrine live page links its Al-Ataba Al-Alawiya Satellite Channel; the adjacent tv_logo.webp is the channel-section mark",
+        "license": "Artwork hosted by the official shrine website; source attribution only, no separate reuse licence asserted.",
+        "license_url": "",
+    },
 }
 
 STOP_WORDS = {"hd", "uhd", "fhd", "sd", "4k", "8k", "1080p", "720p", "576p", "hevc", "h265", "h264"}
