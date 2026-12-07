@@ -18,12 +18,16 @@ class LogoRepairSourceTests(unittest.TestCase):
         expected = {
             "Xplore": "INBA4900023QJ_20220427T054726SQUARE.png_20220427054727.png",
             "Mattel Jr.": "US4500002UB_20260421T141738SQUARE.png",
+            "Al-Ataba Al-Alawiya Quran TV": "tv_logo.webp",
         }
         for channel, filename in expected.items():
             with self.subTest(channel=channel):
                 hint = logo_source_catalog.DIRECT_LOGO_HINTS[channel]
-                self.assertTrue(hint["url"].startswith("https://tvpnlogopus.samsungcloud.tv/"))
-                self.assertTrue(hint["url"].endswith(filename))
+                if channel == "Al-Ataba Al-Alawiya Quran TV":
+                    self.assertEqual(hint["url"], "https://www.imamali.net/design/image/temp/tv_logo.webp")
+                else:
+                    self.assertTrue(hint["url"].startswith("https://tvpnlogopus.samsungcloud.tv/"))
+                    self.assertTrue(hint["url"].endswith(filename))
                 self.assertIn("Samsung", hint["source"])
                 self.assertTrue(hint["page"])
                 self.assertTrue(hint["license"])
@@ -53,7 +57,7 @@ class LogoRepairSourceTests(unittest.TestCase):
     def test_new_missing_logo_sources_are_exact_and_attributed(self):
         direct = logo_source_catalog.DIRECT_LOGO_HINTS
         names = [
-            "Bangla Jago TV", "Xplore", "Mattel Jr.", "SportOutdoor tv", "That's 80s", "EN | FX2",
+            "Bangla Jago TV", "Xplore", "Mattel Jr.", "Al-Ataba Al-Alawiya Quran TV", "SportOutdoor tv", "That's 80s", "EN | FX2",
             "Tennis TV Classics", "Nick Jr East", "ID Investigation Discovery",
             "Trace Gospel Nigeria and East Africa", "Trace Gospel Southern Africa",
             "Travel Channel East", "DanceTV EDM Mainstage", "DanceTV Minimal Tech",
