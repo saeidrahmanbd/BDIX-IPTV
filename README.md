@@ -45,7 +45,7 @@ The core collection brings together channels from Bangladesh, India and Pakistan
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u
 ```
 
-The International Playlist is a separate, wider collection. It shares many channels with the Master Playlist, adds eligible channels from Bangladesh, India, Pakistan and countries around the globe, is organized by country, and includes a dedicated Adult group.
+The International Playlist is a separate, wider collection. It overlaps substantially with the Master Playlist but does not contain every Master Playlist channel. It adds eligible channels from Bangladesh, India, Pakistan and countries around the globe, is organized by country, and includes a dedicated Adult group.
 
 Both playlists use locally maintained channel artwork and metadata and share the project's XMLTV program guide.
 
@@ -199,13 +199,13 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 
 ## Choose Your Playlist
 
-Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports and selected international collection, with religious, kids and documentary channels as complementary categories. The **International Playlist** is a separate, wider collection that shares many channels with the Master Playlist and adds eligible channels from countries worldwide, plus an Adult group.
+Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports and selected international collection, with religious, kids and documentary channels as complementary categories. The **International Playlist** is a separate, wider collection that overlaps substantially with the Master Playlist, adds eligible channels from countries worldwide, and includes an Adult group. It does not contain every Master Playlist channel.
 
 | | [Master Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 |---|---|---|
-| **Primary focus** | Bangladesh, India, Pakistan, sports and selected international channels | Complete Master Playlist plus additional eligible channels from multiple countries |
+| **Primary focus** | Bangladesh, India, Pakistan, sports and selected international channels | A wider country-based collection with substantial overlap with the Master Playlist and additional eligible channels from multiple countries |
 | **Content scope** | Core country and sports channels, with religious, kids and documentary categories | Wider country coverage, including many channels not in the Master Playlist, and an Adult group |
-| **Best for** | Everyday viewing across core South Asian and selected international categories | Keeping the full Master Playlist lineup while exploring additional worldwide channels |
+| **Best for** | Everyday viewing across core South Asian and selected international categories | Exploring a wider worldwide lineup alongside many channels available in the Master Playlist |
 | **Sports group** | Yes — dedicated group | Yes — dedicated group |
 | **Adult group** | Not included | Included as a separate `Adult` group |
 | **File** | `IPTV-Playlist.m3u` | `International-Playlist.m3u` |
@@ -221,14 +221,14 @@ Both playlists contain two groups outside the regular channel lineup. They are l
 | Group | What it contains | How to use it |
 |---|---|---|
 | **Backup** | Alternative stream addresses for channels that also have an entry in a primary group. Backup entries share the same `tvg-id` as their primary entry, so they use the same guide data. | If a primary entry does not play, try the Backup entry for the same channel. |
-| **Review** | Entries awaiting manual review. Some duplicate a primary channel; others have no primary entry. | Unverified. Test before relying on them. Entries may be fixed, renamed, moved or removed. |
+| **Review** | Entries awaiting manual review. Some duplicate a primary channel; others have no primary entry. | **Not part of the regular published viewing lineup.** These are unverified review candidates; test only when investigating or helping improve the playlist. Entries may be fixed, renamed, moved or removed. |
 
 Counts at the time of writing (7 December 2026). Channel counts are unique `tvg-id` values.
 
 | Playlist | Backup entries (channels) | Review entries (channels) |
 |---|---|---|
 | Master | 486 (259) | 151 (140) |
-| International | 577 (354) | 1,118 (957) |
+| International | 577 (354) | 1,118 (956) |
 
 ---
 
@@ -261,6 +261,8 @@ A shared XMLTV program guide is available for compatible players. Program inform
 ### What to expect
 
 - **Coverage is partial.** In the [EPG Coverage Report](reports/epg-coverage.md) dated 7 December 2026, 1,035 of 2,668 audited channel IDs (38.8%) had a source mapping, and 903 (33.8%) had usable current or future schedules. Many channels will have no guide data. This is expected, not a fault in your setup.
+
+  ![Usable EPG schedule coverage: 33.8%](https://img.shields.io/badge/Usable%20EPG%20schedule%20coverage-33.8%25-orange?style=for-the-badge)
 - **Matching is by `tvg-id`.** The guide uses each playlist entry's `tvg-id` as its channel ID. These are not the upstream provider's source IDs, so a channel can have a working stream and still show no guide data.
 - **Times are UTC.** Program times include an explicit `+0000` offset. Players convert them to local time when they read the offset correctly. If times look shifted, check your player's time zone setting before reporting a problem.
 - **The guide updates daily.** The [EPG refresh workflow](.github/workflows/epg-refresh.yml) runs on a daily schedule and when playlist or EPG inputs change. If a new guide fails its quality checks, the last validated guide is kept.
@@ -307,6 +309,12 @@ Browse the project's main files, documentation and maintenance resources.
 [<img src="assets/Playlist-Studio-5.1.JPG" alt="Playlist Studio 5.1 Windows playlist and EPG management interface" width="85%">](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/tag/v5.1)
 
 Playlist Studio is a Windows companion application for editing M3U/M3U8 playlists, managing channel metadata and XMLTV EPG, and reviewing stream diagnostics. It adds a dedicated desktop workspace to the BDIX-IPTV ecosystem.
+
+Key capabilities include:
+- **EPG Centre:** Load and compare XMLTV sources, inspect guide coverage, edit `tvg-id` values and manage manual corrections.
+- **Stream scanner:** Check selected channels and categories, distinguish dead streams from restricted or unreachable endpoints, and export diagnostic results.
+- **Provider imports:** Work with Xtream Codes and MAC/Stalker sources, with safer import handling and credential protection.
+- **Playlist editing and playback:** Organize channel metadata, preserve playlist directives, recover edits and play supported streams within the application.
 
 [Explore Playlist Studio](https://github.com/saeidrahmanbd/Playlist-Studio) · [Download v5.1](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/tag/v5.1) · [Build instructions](docs/PLAYLIST-STUDIO.md)
 
