@@ -62,7 +62,7 @@ class ReliabilityFoundationTests(unittest.TestCase):
                 if item["id"] == "epg_refresh":
                     # EPG publishes only XMLTV/reports and validates playlist fingerprints
                     # after rebasing; it must not hold the shared playlist-writer lock.
-                    self.assertIn("cancel-in-progress: false", top_level)
+                    self.assertIn("cancel-in-progress: true", top_level)
                                 self.assertNotIn("group: iptv-playlist-main-writer-v5", writer_jobs)
                     self.assertIn("validate_report_freshness.py --mode epg", writer_jobs)
                     continue
