@@ -1,4 +1,7 @@
-"""Regression tests for append-only IPTV discovery queue placement."""
+"""Regression tests for append-only IPTV discovery queue placement.
+
+Group labels must match the permanent Playlist Studio registry exactly.
+"""
 import json
 import sys
 import unittest
