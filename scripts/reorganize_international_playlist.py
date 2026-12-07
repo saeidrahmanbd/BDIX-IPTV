@@ -1010,5 +1010,8 @@ def main():
 
 if __name__ == "__main__":
     if "--country-groups-only" in sys.argv[1:]:
-        raise SystemExit(reconcile_country_groups_only())
+        # Reconciliation reports the number of reassigned rows for diagnostics;
+        # that count is not a process failure code (e.g. 4 rows != exit status 4).
+        reconcile_country_groups_only()
+        raise SystemExit(0)
     main()
