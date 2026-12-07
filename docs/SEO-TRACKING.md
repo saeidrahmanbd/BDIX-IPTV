@@ -9,8 +9,9 @@ This document records the repository's search-engine setup, the public pages int
 - Updated structured-data modification dates for changed English pages and kept the XML sitemap dates aligned with actual page changes.
 - Added dedicated XMLTV EPG and sports IPTV guides with unique metadata, canonical URLs, internal links and FAQ structured data.
 - Expanded automated checks for HTML nesting, metadata consistency, hreflang, JSON-LD validity and sitemap parity.
-- The pull-request SEO validation completed successfully. GitHub Pages deployment and the six-URL IndexNow notification are pending merge to `main`.
-- The previous IndexNow submission returned HTTP 200 for the smaller page set configured at that time. The workflow now targets all six canonical pages; its post-merge result must be checked separately. An accepted notification is not proof of crawling or indexing.
+- The SEO validation workflow completed successfully on `main`.
+- After merge, IndexNow verified its public key and accepted the notification for all six canonical pages (HTTP 200). This confirms receipt, not crawling or indexing.
+- GitHub Pages deployment validation is being aligned with the six-page sitemap and the existing robots-file packaging requirement; deployment must be confirmed after this compatibility change.
 
 ## Public pages
 
