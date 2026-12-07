@@ -60,6 +60,8 @@ jobs:
               base + "playlists.html",
               base + "playlist-studio.html",
               base + "bangla-iptv.html",
+              base + "epg-guide.html",
+              base + "sports-iptv.html",
           }
           root = ET.parse("docs/sitemap.xml").getroot()
           namespace = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
