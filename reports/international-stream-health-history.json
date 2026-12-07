@@ -5273,13 +5273,13 @@
       "tvg_id": "SonyKALHindi.us",
       "country": "US",
       "original_group": "Indian Entertainment",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-07",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "consecutive_inconclusive": 4,
-      "last_ok_date": "2026-12-03"
+      "consecutive_inconclusive": 0,
+      "last_ok_date": "2026-12-07"
     },
     "91297ad9fe9435b3a2ee1c7d600ef32a77a97df47266b90219713a35166de604": {
       "name": "Sooriyan TV",
@@ -5464,9 +5464,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-07",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-06",
+      "last_ok_date": "2026-12-07",
       "consecutive_inconclusive": 0,
       "last_failure_date": "2026-12-07"
     },
@@ -9783,13 +9783,13 @@
       "tvg_id": "PlutoTVCinedeautor.de@ES",
       "country": "DE",
       "original_group": "Germany",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-07",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-03",
-      "consecutive_inconclusive": 4
+      "last_ok_date": "2026-12-07",
+      "consecutive_inconclusive": 0
     },
     "235f0f3ae1752d9689f8c0b22658e984d3b876121d85c0b14f6d70a0eeec1f10": {
       "name": "Rakuten TV Action Movies Germany",
@@ -36290,12 +36290,12 @@
       "tvg_id": "BalleBalle.in@SD",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-07",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-06",
+      "last_ok_date": "2026-12-07",
       "consecutive_inconclusive": 0,
       "last_failure_date": "2026-12-07"
     },
@@ -52106,13 +52106,13 @@
       "tvg_id": "custom.cinecanal",
       "country": "AR",
       "original_group": "Argentina",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 3,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-07",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-04"
+      "last_ok_date": "2026-12-07"
     },
     "5c7331329ec7181520968bd6aee8f8a5fb1c409c4e8d4c69b9c891ec41897bdc": {
       "name": "ESPN 2 Argentina",
@@ -53446,13 +53446,13 @@
       "tvg_id": "MTV.in",
       "country": "IN",
       "original_group": "Indian Music",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-07",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-06",
+      "last_ok_date": "2026-12-07",
       "last_failure_date": "2026-12-07"
     },
     "bad05197c153e105b7c91fbd42dfc1384f7c47728f5ea693f00719a3da9653b8": {
@@ -57901,12 +57901,12 @@
       "country": "US",
       "original_group": "Backup",
       "auto_review": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-07",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-06",
+      "last_ok_date": "2026-12-07",
       "last_failure_date": "2026-12-07"
     },
     "a52086556a4e0fefba09b19d32a197f2275305866d98b2475be214989975e922": {
@@ -60869,13 +60869,13 @@
       "tvg_id": "CinemaxLatinAmerica.us@SD",
       "country": "US",
       "original_group": "Backup",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-07",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-06",
+      "last_ok_date": "2026-12-07",
       "last_failure_date": "2026-12-07"
     },
     "45dae3b980491c5a17216ad0918e135d47a7cd226b15102c10d880b077a82329": {
@@ -63045,7 +63045,7 @@
       "last_ok_date": "2026-12-07"
     },
     "8a96401a166d8456518469ef39509b694ecb67db3f4d74803974cd816e8e3a48": {
-      "name": "Mattel Jr.",
+      "name": "Mattel Jr",
       "tvg_id": "",
       "country": "",
       "original_group": "Kids",
@@ -63343,7 +63343,7 @@
       "last_ok_date": "2026-12-07"
     },
     "00a13948485665d76803330cce2f51faca5fcfef8f7922fd7014a7267c637947": {
-      "name": "Untold Stories of the E.R.",
+      "name": "Untold Stories of the E.R",
       "tvg_id": "",
       "country": "",
       "original_group": "Documentaries",
@@ -63367,6 +63367,44 @@
       "last_status": "ok",
       "removed": false,
       "last_ok_date": "2026-12-07"
+    },
+    "3b9e4c533d5d307d11d9a4f3a446eb27d73dcb1dc32b105ded21ccb2c75edd49": {
+      "name": "Colors Infinity",
+      "tvg_id": "",
+      "country": "IN",
+      "original_group": "Indian Entertainment",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-07",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-07"
+    },
+    "1b9865cb520b8ea827a2989de325915b6daff16734e289db75adf3e763fca26d": {
+      "name": "Madras FM TV",
+      "tvg_id": "",
+      "country": "IN",
+      "original_group": "Indian Music",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-07",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-07"
+    },
+    "39a07a03b553b67f747e3ffff31db6157a63de781e84e2c10f0cf491aea08d75": {
+      "name": "RTL Super",
+      "tvg_id": "",
+      "country": "",
+      "original_group": "Kids",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 1,
+      "last_checked_date": "2026-12-07",
+      "last_status": "inconclusive",
+      "removed": false
     }
   },
   "removed": [

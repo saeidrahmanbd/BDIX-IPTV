@@ -1,18 +1,18 @@
 # International Playlist Organization Audit
 
-- Entries before: 4141
+- Entries before: 4133
 - Entries after: 4133
-- Channel names normalized: 4
+- Channel names normalized: 0
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1681
-- Pre-existing Review rows preserved: **1095**
+- Backup, Review and protected holding rows examined: 1693
+- Pre-existing Review rows preserved: **1105**
 - Protected/legacy rows quarantined in Review: **1**
-- Matching alternate streams retained in Backup: 576
-- True orphan Backup rows evaluated: 8
-- Eligible orphan Backup rows promoted to primary: 0
+- Matching alternate streams retained in Backup: 577
+- True orphan Backup rows evaluated: 9
+- Eligible orphan Backup rows promoted to primary: 1
 - Clearly identified Adult orphans restored to Adult: 0
 - Ineligible/unclassified orphan Backup rows retained: 8
 - Unverified orphan Backup rows quarantined in Review: **8**
@@ -26,7 +26,6 @@
 
 ## Removal summary
 
-- test/VOD/non-TV name: 8
 
 ## Protected Backup/Review/Not Playing entries preserved (policy would have removed them)
 
@@ -34,7 +33,7 @@
 
 ## Category counts
 
-- Argentina: 15
+- Argentina: 16
 - Australia: 7
 - Austria: 9
 - Bangladesh: 66
@@ -50,13 +49,13 @@
 - Dominican Republic: 14
 - Estonia: 8
 - France: 28
-- Germany: 75
+- Germany: 76
 - Greece: 9
 - Hungary: 17
 - Indian Bangla: 36
-- Indian Entertainment: 249
+- Indian Entertainment: 250
 - Indian Movies: 70
-- Indian Music: 61
+- Indian Music: 62
 - Indonesia: 6
 - International: 89
 - Iran: 21
@@ -90,7 +89,7 @@
 - Uzbekistan: 5
 - Venezuela: 5
 - Vietnam: 11
-- Review: 1124
-- Backup: 576
+- Review: 1119
+- Backup: 577
 - Adult: 392
 - Fashion TV: 1
