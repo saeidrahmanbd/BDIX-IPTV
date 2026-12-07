@@ -1,27 +1,27 @@
 # IPTV Playlist Audit
-Generated: **2026-12-07T11:37:36.344030+00:00**
-Source playlist SHA-256: **2467021e8c454d3892c2ace30cbd13f0b2eb7de7f0b841e078a0227afa7365cd**
+Generated: **2026-12-07T11:46:09.764377+00:00**
+Source playlist SHA-256: **85a6b41f1f40417ec725559bac8b46c0b4aaeff4ea63564d2a511d83af86b481**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1646**
-- Unique channel IDs: **1086**
+- Playlist entries: **1645**
+- Unique channel IDs: **1085**
 - IDs with multiple streams: **285**
-- Duplicate stream URLs: **1**
+- Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
-- Same-name / different-ID collisions: **7**
-- Cross-queue same-ID name variants (review): **2**
-- Cross-queue normalized-name/different-ID groups (review): **21**
+- Same-name / different-ID collisions: **4**
+- Cross-queue same-ID name variants (review): **1**
+- Cross-queue normalized-name/different-ID groups (review): **18**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **3**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **1**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1646**
+- Logo references checked: **1645**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **9**
 - Primary channel-number collisions: **0**
@@ -43,7 +43,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 
 ## Duplicate Stream URL Conflicts
 
-- `11eedd12696f1cfe` — Pitaara [Indian Movies] (Pitaara.in@SD); Pitaara Movies [Indian Movies] (PitaaraMovies.in@SD)
+None.
 
 ## Primary Metadata Completeness
 
@@ -66,7 +66,6 @@ Canonical registry matches the permanent IPTV category order.
 
 These diagnostics include canonical and review groups. Name/ID differences can be legitimate; this section does not merge identities, remove entries, or print stream URLs.
 
-- Same ID espn.us: ESPN [Backup]; ESPN [Sports]; ESPN 4 [Backup]; ESPN 5 [Backup]; ESPN 6 [Backup]
 - Same ID olitv.in@sd: Oli TV [Indian Music]; Oli TV (India) (1080p) [New Backups]
 
 - Same normalized name: ATN Bangla [atnbangla.bd] (Backup); ATN Bangla [atnbangla.bd] (Bangladesh); ATN Bangla [atnbangla.bd@sd] (Review)
@@ -75,9 +74,6 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same normalized name: Discovery [custom.discovery] (Backup); Discovery [custom.discoveryhd] (Documentaries)
 - Same normalized name: Duronto TV [durontotv.bd] (Backup); Duronto TV [durontotv.bd] (Kids); Duronto TV [durontotv.bd] (Review); Duronto TV [durontotv.bd@sd] (Review)
 - Same normalized name: Ekhon TV [ekhontv.bd] (Backup); Ekhon TV [ekhontv.bd] (Bangladesh); Ekhon TV [ekhontv.bd@sd] (Review)
-- Same normalized name: ESPN 4 [custom.espn4latinamerica] (Backup); ESPN 4 [custom.espn4latinamerica] (Sports); ESPN 4 [espn.us] (Backup)
-- Same normalized name: ESPN 5 [custom.espn5latinamerica] (Backup); ESPN 5 [custom.espn5latinamerica] (Sports); ESPN 5 [espn.us] (Backup)
-- Same normalized name: ESPN 6 [custom.espn6latinamerica] (Backup); ESPN 6 [custom.espn6latinamerica] (Sports); ESPN 6 [espn.us] (Backup)
 - Same normalized name: FGN Channel [fgnchannel.in] (Religious); FGN Channel (360p) [fgnchannel.in@sd] (New Backups)
 - Same normalized name: G Series Drama [019de785-3995-7e6d-9338-21fd1417ccee] (Backup); G Series Drama [gseriesdrama.bd] (Bangladesh)
 - Same normalized name: G TV [gazitv.bd] (Backup); G TV [gazitv.bd] (Bangladesh); Gazi TV [gazitv.bd@sd] (Review)
@@ -336,18 +332,21 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### custom.espn3 (2 streams)
 - ESPN 3 — Sports — http://45.167.1.136:8000/play/a02k
 - ESPN 3 — Backup — http://181.78.197.59:8000/play/a081/index.m3u8
-### custom.espn4latinamerica (2 streams)
+### custom.espn4latinamerica (3 streams)
 - ESPN 4 — Sports — http://45.167.1.136:8000/play/a02l
 - ESPN 4 — Backup — http://181.78.49.113:9999/play/a07e/index.m3u8
-### custom.espn5latinamerica (3 streams)
+- ESPN 4 — Backup — https://s2.bufaloweb.com/bufalo6/index.m3u8
+### custom.espn5latinamerica (4 streams)
 - ESPN 5 — Sports — http://45.167.1.136:8000/play/a04g
 - ESPN 5 — Backup — http://181.205.130.194:4000/play/a0fs
 - ESPN 5 — Backup — http://181.78.49.113:9999/play/a07f/index.m3u8
-### custom.espn6latinamerica (4 streams)
+- ESPN 5 — Backup — https://s2.bufaloweb.com/bufalo7/index.m3u8
+### custom.espn6latinamerica (5 streams)
 - ESPN 6 — Sports — http://45.167.1.136:8000/play/a06d
 - ESPN 6 — Backup — http://181.205.130.194:4000/play/a0eh
 - ESPN 6 — Backup — http://38.226.49.253:8000/play/a05p/index.m3u8
 - ESPN 6 — Backup — http://45.228.234.30:16000/play/a00r/index.m3u8
+- ESPN 6 — Backup — https://s2.bufaloweb.com/bufalo8/index.m3u8
 ### custom.espn7 (2 streams)
 - ESPN 7 — Sports — http://205.235.6.29:8000/play/a0zv/index.m3u8
 - ESPN 7 — Backup — http://38.199.5.160:8000/play/a07w/index.m3u8
@@ -557,15 +556,12 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Epic Music — Backup — https://fta.ektv.in/live/469/master.m3u8
 - Epic Music — Backup — https://jmp2.uk/stvp-IN8000196E
 - Epic Music — Backup — https://streams.tangotv.in/EPICMUSIC/ORIGIN/index.m3u8
-### espn.us (8 streams)
+### espn.us (5 streams)
 - ESPN — Sports — http://181.78.197.59:8000/play/a07z/index.m3u8
 - ESPN — Backup — http://181.205.130.194:4000/play/a07j
 - ESPN — Backup — http://205.235.6.29:8000/play/a0zf/index.m3u8
 - ESPN — Backup — http://212.5.144.156:8080/espn/index.m3u8
 - ESPN — Backup — http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-- ESPN 4 — Backup — https://s2.bufaloweb.com/bufalo6/index.m3u8
-- ESPN 5 — Backup — https://s2.bufaloweb.com/bufalo7/index.m3u8
-- ESPN 6 — Backup — https://s2.bufaloweb.com/bufalo8/index.m3u8
 ### etvbeats.in@hd (2 streams)
 - ETV Beats — Indian Music — https://jmp2.uk/stvp-IN4900002RV
 - ETV Beats — Backup — https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
@@ -1362,7 +1358,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1645**
+- Healthy/local references: **1644**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair

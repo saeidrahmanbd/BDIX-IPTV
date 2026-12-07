@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-07T11:38:50+00:00**
-IPTV-Playlist.m3u SHA-256: **2467021e8c454d3892c2ace30cbd13f0b2eb7de7f0b841e078a0227afa7365cd**
+Generated: **2026-12-07T11:47:26+00:00**
+IPTV-Playlist.m3u SHA-256: **85a6b41f1f40417ec725559bac8b46c0b4aaeff4ea63564d2a511d83af86b481**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -22,9 +22,9 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1646 |
-| Reachable | 1506 |
-| Failed this check | 140 |
+| Streams tested | 1645 |
+| Reachable | 1501 |
+| Failed this check | 144 |
 | Persistent failures (3+ consecutive) | 22 |
 
 ### Persistent failures
@@ -48,7 +48,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Punjabi TV** — Review — consecutive failed days: **3** — 206
 - **Punjabi TV** — Review — consecutive failed days: **3** — 206
 - **Rupashi Bangla TV** — Review — consecutive failed days: **7** — HTTP 404
-- **Sangeet Bangla** — Review — consecutive failed days: **5** — 206
+- **Sangeet Bangla** — Review — consecutive failed days: **5** — HTTP 404
 - **Thanima** — Review — consecutive failed days: **3** — 206
 - **Zee Bangla** — Review — consecutive failed days: **9** — HTTP 404
 

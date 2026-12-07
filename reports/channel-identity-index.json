@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T11:38:50+00:00",
+  "generated": "2026-12-07T11:47:26+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -3198,9 +3198,9 @@
         "Backup",
         "Sports"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "custom.espn5latinamerica": {
       "names": [
@@ -3213,9 +3213,9 @@
         "Backup",
         "Sports"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 1,
-      "backup": 2
+      "backup": 3
     },
     "custom.espn6latinamerica": {
       "names": [
@@ -3228,9 +3228,9 @@
         "Backup",
         "Sports"
       ],
-      "streams": 4,
+      "streams": 5,
       "primary": 1,
-      "backup": 3
+      "backup": 4
     },
     "custom.espn7": {
       "names": [
@@ -5907,10 +5907,7 @@
     },
     "espn": {
       "names": [
-        "ESPN",
-        "ESPN 4",
-        "ESPN 5",
-        "ESPN 6"
+        "ESPN"
       ],
       "ids": [
         "espn.us"
@@ -5919,9 +5916,9 @@
         "Backup",
         "Sports"
       ],
-      "streams": 8,
+      "streams": 5,
       "primary": 1,
-      "backup": 7
+      "backup": 4
     },
     "espn2": {
       "names": [
@@ -10660,20 +10657,6 @@
       "streams": 4,
       "primary": 1,
       "backup": 3
-    },
-    "pitaaramovies": {
-      "names": [
-        "Pitaara Movies"
-      ],
-      "ids": [
-        "pitaaramovies.in@sd"
-      ],
-      "groups": [
-        "Indian Movies"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
     },
     "pksports": {
       "names": [

@@ -1,12 +1,12 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-07T11:37:36+00:00**
-Source playlist SHA-256: **2467021e8c454d3892c2ace30cbd13f0b2eb7de7f0b841e078a0227afa7365cd**
+Generated: **2026-12-07T11:46:10+00:00**
+Source playlist SHA-256: **85a6b41f1f40417ec725559bac8b46c0b4aaeff4ea63564d2a511d83af86b481**
 
-Status: **BLOCK**
+Status: **PASS**
 
-- Current entries: **1646**
-- Duplicate stream URLs: **1**
+- Current entries: **1645**
+- Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
 - Primary streams quarantined: **0**
@@ -23,10 +23,10 @@ Status: **BLOCK**
 - Primary entries missing channel numbers: **0**
 - Primary channel-number sequence issues (non-blocking; existing row order is protected): **51**
 - Numbered review entries: **0**
-- Same-ID metadata name conflicts: **1**
+- Same-ID metadata name conflicts: **0**
 - Orphan Backup entries: **4**
 - Active rows with incomplete required metadata: **1**
-- tvg-id/channel-id inconsistencies: **3**
+- tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **28**
 - Raw resolution/geoblock name tags: **27**
 - Missing logos in active groups: **1**
@@ -45,7 +45,7 @@ New Channels and New Backups are discovery queues. Backup and Review remain prot
 Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **51**.
 
 ## Blocking Reasons
-- duplicate stream URLs: 1
+No hard safety blockers detected.
 
 ## Channel-number collision review
 
@@ -59,9 +59,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 - orphan Backup entries awaiting owner review: 4
 - active entries with incomplete identity/country/logo metadata: 1
-- tvg-id/channel-id inconsistencies: 3
 - entries missing tvg-language: 28
-- same-ID metadata name conflicts: 1
 - raw resolution/geoblock tags in channel names: 27
 - missing logos: 1
 - New queue candidates pending owner review: 6
@@ -74,7 +72,7 @@ None.
 
 ## Metadata conflicts
 
-- **espn.us** — ESPN [Sports]; ESPN [Backup]; ESPN [Backup]; ESPN [Backup]; ESPN [Backup]; ESPN 4 [Backup]; ESPN 5 [Backup]; ESPN 6 [Backup]
+None.
 
 ## Raw name tags
 
