@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-07T01:46:56+00:00**
+Generated: **2026-12-07T02:19:57+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **125be757f0fbb3879ec506a3a03c38dbef33948d0181dedca47bc94ba57fed78**
-- International-Playlist.m3u SHA-256: **1d6d0e2f4587ca91c21c472e94b7d78317bba6733fc1fc6e88ed31b42af966f7**
+- International-Playlist.m3u SHA-256: **fd8e8385bd37417d102bd9131985165d0df841aaf5bd71fce80506b4974b3643**
 
 ## Summary
 
@@ -1660,6 +1660,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Rongeen TV | rongeen-tv.png | Review |
 | International-Playlist.m3u | AlternaTV [ ] | alternatv-720p-not-24-7.png | Argentina |
 | International-Playlist.m3u | Chamame TV | chamame-tv.png | Argentina |
+| International-Playlist.m3u | Cine Canal | cinecanal-1080p.png | Argentina |
 | International-Playlist.m3u | Cosmos Tv | cosmos-tv-7521381461.png | Argentina |
 | International-Playlist.m3u | ESPN 2 Argentina | espn-2-latin-america-884126da40.png | Argentina |
 | International-Playlist.m3u | ESPN Argentina | espn.png | Argentina |
@@ -1832,6 +1833,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Pluto TV Catastrofes | verified-pluto-tv-catastrofes-3b03f45003.png | Germany |
 | International-Playlist.m3u | Pluto TV Christmas tutto l'anno | verified-pluto-tv-christmas-tutto-l-anno-6b7b051c07.png | Germany |
 | International-Playlist.m3u | Pluto TV Cine Comedia (Germany) | verified-pluto-tv-cine-comedia-germany-83a96eb0c7.png | Germany |
+| International-Playlist.m3u | Pluto TV Cine de autor | verified-pluto-tv-cine-de-autor-ad510c72b0.png | Germany |
 | International-Playlist.m3u | Pluto TV Cine Romantico | verified-pluto-tv-cine-romantico-2f0321ab93.png | Germany |
 | International-Playlist.m3u | Pluto TV Cinema Italiano | verified-pluto-tv-cinema-italiano-cb5933e48e.png | Germany |
 | International-Playlist.m3u | Pluto TV Cinema Orientale | verified-pluto-tv-cinema-orientale-465bc31763.png | Germany |
@@ -2008,6 +2010,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Kappa TV (Music) | kappa-tv-music-53d014bd887255130e2c.png | Indian Music |
 | International-Playlist.m3u | Madras FM TV | madras-fm-tv.png | Indian Music |
 | International-Playlist.m3u | MTV (India) | mtv-india-hd-720p.png | Indian Music |
+| International-Playlist.m3u | MTV Local | mtv.png | Indian Music |
 | International-Playlist.m3u | Peppers TV | peppers-tv.png | Indian Music |
 | International-Playlist.m3u | Raj Music Telugu | raj-musix-telugu-720p-e8fd0fb178.png | Indian Music |
 | International-Playlist.m3u | Songdew TV | songdew-tv.png | Indian Music |
@@ -2533,7 +2536,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Chroma TV | chroma-tv.png | Review |
 | International-Playlist.m3u | Cine34 | cine34-hd-1080p.png | Review |
 | International-Playlist.m3u | Cine34 [ ] | cine34-hd-1080p.png | Review |
-| International-Playlist.m3u | Cine Canal | cinecanal-1080p.png | Review |
 | International-Playlist.m3u | Cine+ Classic | cine-plus-classic-bc41b278d8f839451504.png | Review |
 | International-Playlist.m3u | Cine+ Frisson | cine-plus-frisson-8ed92ebd854efc32930a.png | Review |
 | International-Playlist.m3u | Cinemax Asia | cinemax-asia-hd-1080p.png | Review |
@@ -2717,7 +2719,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | MTV Classic CA | verified-mtv-classic-ca-720p-a32712dea1.png | Review |
 | International-Playlist.m3u | MTV Classic LatAm | verified-mtv-classic-latam-720p-a32712dea1.png | Review |
 | International-Playlist.m3u | MTV Flow Latino LatAm | verified-mtv-flow-latino-latam-720p-55b8877f51.png | Review |
-| International-Playlist.m3u | MTV Local | mtv.png | Review |
 | International-Playlist.m3u | MTV Spankin' New CA | verified-mtv-spankin-new-ca-1080p-1b2737bd34.png | Review |
 | International-Playlist.m3u | Music Box Brazil | verified-music-box-brazil-720p-7048d9d406.png | Review |
 | International-Playlist.m3u | Muzhskoe kino | verified-muzhskoe-kino-576p-df2e056d60.png | Review |
@@ -2758,7 +2759,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Pluto TV Cine Comedia (United States) | verified-pluto-tv-cine-comedia-united-states-43f75938d8.png | Review |
 | International-Playlist.m3u | Pluto TV Cine Comedia (United States) LatAm | verified-pluto-tv-cine-comedia-united-states-latam-43f75938d8.png | Review |
 | International-Playlist.m3u | Pluto TV Cine Crimen | verified-pluto-tv-cine-crimen-2f57556cbb.png | Review |
-| International-Playlist.m3u | Pluto TV Cine de autor | verified-pluto-tv-cine-de-autor-ad510c72b0.png | Review |
 | International-Playlist.m3u | Pluto TV Cine Drama LatAm | verified-pluto-tv-cine-drama-latam-9f10c4aaa8.png | Review |
 | International-Playlist.m3u | Pluto TV Cine Estelar | verified-pluto-tv-cine-estelar-cf8ea3b97f.png | Review |
 | International-Playlist.m3u | Pluto TV Cine Familia LatAm | verified-pluto-tv-cine-familia-latam-c5868c98e3.png | Review |
