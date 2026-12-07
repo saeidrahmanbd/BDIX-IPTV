@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-12-07T17:56:15+06:00** (Asia/Dhaka)
+Generated: **2026-12-08T05:27:25+06:00** (Asia/Dhaka)
 
 - Sources: Bangladesh + India + Pakistan iptv-org country feeds
 - **Discovery scope: Bangladesh, India and Pakistan. Candidate country must resolve from corroborated ID, source-feed and declared-country evidence; conflicting or unresolved country evidence is held out of automatic queues.**
@@ -11,9 +11,9 @@ Generated: **2026-12-07T17:56:15+06:00** (Asia/Dhaka)
 - Permanent denylist: E-Vidya 4–12, Friends TV, HSTV, and 31 additional channel IDs/names listed in the canonical permanent denylist.
 - Country-group threshold: **5** legitimate primary identities
 - Only new candidates are appended to the two discovery queues; every existing playlist entry remains unchanged.
-- New channels: **1**
+- New channels: **0**
 - New backups: **2**
-- Rejected/held candidates: **967**
+- Rejected/held candidates: **968**
 - Country metadata, channel IDs, language and logos are advisory at this stage; retain uncertain values for owner review and repair later.
 
 ## Rejection reasons
@@ -28,7 +28,7 @@ Generated: **2026-12-07T17:56:15+06:00** (Asia/Dhaka)
 - channel country NL is outside Bangladesh/India/Pakistan: 3
 - channel has mixed or ambiguous genre signals: 2
 - duplicate channel identity already staged in a discovery queue: 2
-- duplicate stream URL: 301
+- duplicate stream URL: 302
 - genre is not positively verified as an eligible category: 82
 - known Indian prohibited MH One Prime channel is prohibited: 1
 - known Indian prohibited brand/category is prohibited: 9
@@ -42,7 +42,6 @@ Generated: **2026-12-07T17:56:15+06:00** (Asia/Dhaka)
 
 ## New Channels
 
-- CTV (India) (1080p) (source feed: India) — https://stream.ottlive.co.in/ctv/index.m3u8
 
 ## New Backups
 
@@ -55,10 +54,10 @@ Generated: **2026-12-07T17:56:15+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-12-07T17:56:16+06:00
+- Run timestamp: 2026-12-08T05:27:26+06:00
 - Mode: iptv
-- New discovery entries probed: 3
-- Verified live media responses: 1
+- New discovery entries probed: 2
+- Verified live media responses: 0
 - Verified first-time identities retained in New Channels: 0
 - Verified alternate streams retained in New Backups: 0
 - Inconclusive candidates retained for manual review: 0
@@ -68,21 +67,20 @@ Generated: **2026-12-07T17:56:15+06:00** (Asia/Dhaka)
 - Duplicate newly discovered stream entries removed: 0
 - Existing country groups changed by discovery: 0
 - Logo references localized to authentic repository assets: 0
-- Candidates retained without authentic local logos (no placeholder used): 1
+- Candidates retained without authentic local logos (no placeholder used): 0
 
 ### Stream probe details
-- Kept CTV (India) (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered T Sports (1080p) from New Backups — HTTP 404.
 - Removed newly discovered DD Punjabi (576p) from New Backups — HTTP 404.
 
 ## Final validation
 
-- Run timestamp: 2026-12-07T17:56:17+06:00
+- Run timestamp: 2026-12-08T05:27:26+06:00
 - Validation status: PASS
-- New manual-review candidates retained: 1
+- New manual-review candidates retained: 0
 - New malformed EXTINF/URL pairs: 0
 - New duplicate stream URL occurrences: 0
-- New candidates missing an authentic local logo: 1 (warning only)
+- New candidates missing an authentic local logo: 0 (warning only)
 - New candidates with non-local logo references: 0 (warning only)
 - New candidates with country metadata requiring manual review: 0 (warning only)
 - New candidates outside New Channels/New Backups or approved Review holds: 0
