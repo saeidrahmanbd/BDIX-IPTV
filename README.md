@@ -39,6 +39,20 @@ Free M3U/M3U8 playlist references for compatible IPTV players, featuring Banglad
 | **Adult** | Not included | Separate Adult group |
 | **Get it** | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 
+## Direct playlist URLs
+
+Copy either URL into your IPTV player's **Add Playlist by URL** field:
+
+**Master Playlist**
+```text
+https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u
+```
+
+**International Playlist**
+```text
+https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u
+```
+
 ## Get started
 
 ![Quick Start: choose a playlist, add it to a compatible IPTV player, and configure the XMLTV guide](assets/quickstart-flow.svg)
