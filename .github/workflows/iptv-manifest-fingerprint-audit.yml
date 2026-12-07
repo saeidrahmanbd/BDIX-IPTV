@@ -12,17 +12,18 @@ on:
 permissions:
   contents: write
 
+# A newer audit supersedes an older read-only probe. Its publisher validates the
+# playlist blob and rebases before committing report files.
 concurrency:
   group: iptv-manifest-fingerprint-audit
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   audit:
     runs-on: ubuntu-latest
-    concurrency:
-      group: iptv-playlist-main-writer-v5
-      cancel-in-progress: false
-      queue: max
+    # This job probes streams and publishes reports only. The report publisher
+    # verifies the exact playlist blob and safely rebases, so it must not hold
+    # the shared playlist-writer lock during potentially long network probes.
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
