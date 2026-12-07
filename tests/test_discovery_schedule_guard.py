@@ -116,13 +116,12 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
         client.request = fake_request
         client.workflow_runs("new-channel-discovery.yml", self.today)
-        self.assertEqual(len(calls), 2)
-        self.assertTrue(any("status=in_progress" in path for _, path in calls))
-        for _, path in calls:
-            self.assertIn(
-                "created=2026-11-06T18%3A00%3A00Z..2026-11-07T17%3A59%3A59Z",
-                path,
-            )
+        self.assertEqual(len(calls), 1)
+        self.assertNotIn("status=in_progress", calls[0][1])
+        self.assertIn(
+            "created=2026-11-06T18%3A00%3A00Z..2026-11-07T17%3A59%3A59Z",
+            calls[0][1],
+        )
 
     def test_workflow_run_listing_is_cached_and_paginates_all_same_day_runs(self):
         client = guard.GitHubActions("owner/repo", "token")
@@ -131,25 +130,20 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         def fake_request(method, path, payload=None):
             calls.append(path)
             import re
-            if "status=in_progress" in path:
-                return {
-                    "total_count": 1,
-                    "workflow_runs": [{"id": 999, "status": "in_progress"}],
-                }
             page = int(re.search(r"[?&]page=(\d+)", path).group(1))
             count = min(100, 350 - (page - 1) * 100)
-            return {
-                "total_count": 350,
-                "workflow_runs": [{"id": (page - 1) * 100 + i} for i in range(count)],
-            }
+            runs = [{"id": (page - 1) * 100 + i, "status": "completed"} for i in range(count)]
+            if page == 1:
+                runs[0].update({"status": "in_progress", "event": "workflow_run"})
+            return {"total_count": 350, "workflow_runs": runs}
 
         client.request = fake_request
         first = client.workflow_runs("new-channel-discovery.yml", self.today)
         second = client.workflow_runs("new-channel-discovery.yml", self.today)
-        self.assertEqual(len(first), 351)
-        self.assertIn(999, [run["id"] for run in first])
+        self.assertEqual(len(first), 350)
+        self.assertTrue(any(run["id"] == 0 and run["status"] == "in_progress" for run in first))
         self.assertEqual(first, second)
-        self.assertEqual(len(calls), 5)
+        self.assertEqual(len(calls), 4)
 
     def test_workflow_run_listing_fails_closed_above_one_thousand_runs(self):
         client = guard.GitHubActions("owner/repo", "token")
@@ -157,8 +151,6 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
         def fake_request(method, path, payload=None):
             calls.append(path)
-            if "status=in_progress" in path:
-                return {"total_count": 0, "workflow_runs": []}
             return {
                 "total_count": 1001,
                 "workflow_runs": [{"id": len(calls)} for _ in range(100)],
@@ -167,26 +159,21 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         client.request = fake_request
         with self.assertRaisesRegex(RuntimeError, "exceeding the 1,000-run safety limit"):
             client.workflow_runs("new-channel-discovery.yml", self.today)
-        self.assertEqual(len(calls), 11)
+        self.assertEqual(len(calls), 10)
 
     def test_active_run_is_not_lost_when_history_page_contains_only_completed_runs(self):
         client = guard.GitHubActions("owner/repo", "token")
 
         def fake_request(method, path, payload=None):
-            if "status=in_progress" in path:
-                return {
-                    "total_count": 1,
-                    "workflow_runs": [{
-                        "id": 47776560855,
-                        "status": "in_progress",
-                        "event": "workflow_run",
-                        "created_at": "2026-12-07T08:01:00Z",
-                    }],
-                }
             return {
                 "total_count": 100,
                 "workflow_runs": [
-                    {"id": i, "status": "completed", "event": "workflow_run"}
+                    {
+                        "id": 47776560855 if i == 0 else i,
+                        "status": "in_progress" if i == 0 else "completed",
+                        "event": "workflow_run",
+                        "created_at": "2026-12-07T08:01:00Z",
+                    }
                     for i in range(100)
                 ],
             }
