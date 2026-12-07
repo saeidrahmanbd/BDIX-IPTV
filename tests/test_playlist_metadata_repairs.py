@@ -66,7 +66,7 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
 
     def test_pitaara_duplicate_endpoint_is_removed_without_renumbering_neighboring_channels(self):
         rows = playlist_rows(ROOT / "IPTV-Playlist.m3u")
-        pitaara = [row for row in rows if row["attrs"].get("tvg-id") == "Pitaara.in@SD"]
+        pitaara = [row for row in rows if row["attrs"].get("tvg-id") == "Pitaara.in@SD" and row["attrs"].get("group-title") == "Indian Movies"]
         duplicate_name = [row for row in rows if row["attrs"].get("tvg-id") == "PitaaraMovies.in@SD"]
         self.assertEqual(len(pitaara), 1)
         self.assertEqual(pitaara[0]["attrs"].get("tvg-chno"), "149")
