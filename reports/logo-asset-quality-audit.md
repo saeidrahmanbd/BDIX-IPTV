@@ -1,32 +1,31 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-07T05:41:16+00:00**
+Generated: **2026-12-07T07:13:29+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **3a943a8a0531202fe803fc7a05160d56992522412be1de5397f437d806a0ddef**
+- IPTV-Playlist.m3u SHA-256: **9b12ce17d7078d7da1bccbce3d1d3ca5d6928a7b2ac8871eeec0f1c3edfa14e5**
 - International-Playlist.m3u SHA-256: **eb3dbaee74e12eb8358ef4cbd488b0ac71f86c903a89175a6e6b90dc139af02b**
 
 ## Summary
 
-- Safe repairs applied this run: **2**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **164**
 - Exact-byte duplicate asset clusters: **788**
-- Playlist references whose asset stem differs from the normalized channel name: **2089**
-- Unreferenced image assets immediately inside logos/: **1017** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2090**
+- Unreferenced image assets immediately inside logos/: **1016** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| al-ataba-al-alawiya-quran-tv-aed574e01676be422f78.png | PNG | PNG | 512×512 | 261×261 | downscaled, re-encoded/compressed |
-| mattel-jr-fbdeef4fd77c18e5f64e.png | PNG | PNG | 1000×1000 | 1000×1000 | re-encoded/compressed |
+| — | — | — | — | — | none |
 
 ## Remaining extension mismatches
 
@@ -86,9 +85,9 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | eurosport-2-germany.png | 512×52 | no |
 | eurosport-4k-czechia-1a359dc9dd.png | 576×54 | yes |
 | eurosport-france.png | 512×52 | no |
-| express-entertainment.png | 304×61 | no |
+| express-entertainment.png | 304×61 | yes |
 | fazal-tv-3fa60cbd5c0da05753bf.png | 132×58 | no |
-| filmax.png | 124×45 | no |
+| filmax.png | 124×45 | yes |
 | filmazia.png | 128×23 | no |
 | filmuadrama-1080p.png | 512×49 | yes |
 | futbol-fe33fdb4361de22aa1cb.png | 132×55 | yes |
@@ -1175,9 +1174,11 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Hum TV | hum-tv.png | Pakistani |
 | IPTV-Playlist.m3u | Jalwa TV | jalwa-tv.png | Pakistani |
 | IPTV-Playlist.m3u | KTN TV | ktn-tv-811221a8174dfa2fb737.png | Pakistani |
+| IPTV-Playlist.m3u | SAB TV | sab-tv.png | Pakistani |
 | IPTV-Playlist.m3u | See TV | see-tv.png | Pakistani |
 | IPTV-Playlist.m3u | Sindh TV | sindh-tv.png | Pakistani |
 | IPTV-Playlist.m3u | Tag TV | tag-tv.png | Pakistani |
+| IPTV-Playlist.m3u | TV One Global | tvone.png | Pakistani |
 | IPTV-Playlist.m3u | Waseb TV | waseb-tv.png | Pakistani |
 | IPTV-Playlist.m3u | 2TV Sport | 2tv-1080p.png | Sports |
 | IPTV-Playlist.m3u | ACE TV Sports | ace-tv-4e1e9439edac46b8673d.png | Sports |
@@ -1650,7 +1651,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Punjabi TV | punjabi-tv-9b4d7425b3.png | Review |
 | IPTV-Playlist.m3u | RTV | verified-rtv-bangladesh-720p-6421f55b0f.png | Review |
 | IPTV-Playlist.m3u | Rupashi Bangla TV | rupashi-bangla-tv.png | Review |
-| IPTV-Playlist.m3u | SAB TV | sab-tv.png | Review |
 | IPTV-Playlist.m3u | Somoy TV | somoy-tv.png | Review |
 | IPTV-Playlist.m3u | Sony Sports Ten 3 | sony-sports-ten-3-hindi.png | Review |
 | IPTV-Playlist.m3u | Sony Sports Ten 3 | sony-sports-ten-3-hindi.png | Review |
