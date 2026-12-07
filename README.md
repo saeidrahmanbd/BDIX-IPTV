@@ -64,7 +64,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/g-tv.png" alt="G TV channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/banglavision.png" alt="Bangla Vision channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/somoy-tv.png" alt="Somoy TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+64</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+63</strong><br>more channels</td>
 </tr></table>
 
 ### 🇮🇳 Indian Bangla
@@ -86,7 +86,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png" alt="Goldmines channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max.png" alt="Sony Max channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-cinema.png" alt="Zee Cinema channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+69</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+68</strong><br>more channels</td>
 </tr></table>
 
 ### 🇮🇳 Indian Music
@@ -97,7 +97,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mastiii.png" alt="Mastiii channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/music-india.png" alt="Music India channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" alt="Zoom channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+59</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+60</strong><br>more channels</td>
 </tr></table>
 
 ### 🇮🇳 Indian Entertainment
@@ -119,17 +119,17 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ktn-tv-811221a8174dfa2fb737.png" alt="KTN TV channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/greenentertainment.png" alt="Green Entertainment channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hum-tv.png" alt="Hum TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+23</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+12</strong><br>more channels</td>
 </tr></table>
 
 ### 🏅 Sports
 
 <table><tr>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-sports.png" alt="beIN SPORTS channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/espn.png" alt="ESPN channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-sports-ten-1.png" alt="Sony Sports Ten 1 channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-1-hindi.png" alt="Star Sports 1 Hindi channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/t-sports.png" alt="T Sports channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/2tv-1080p.png" alt="2TV Sport channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%"><strong>+192</strong><br>more channels</td>
 </tr></table>
 
@@ -141,7 +141,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" alt="HBO 2 channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-urban.png" alt="Trace Urban channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/1mus.png" alt="1Mus channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+180</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+183</strong><br>more channels</td>
 </tr></table>
 
 ### 🌿 Documentaries
