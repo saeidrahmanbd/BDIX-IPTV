@@ -162,6 +162,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description="Validate International playlist structure and policy.")
     parser.add_argument("--metadata-only", action="store_true", help="Skip country/genre eligibility while IPTV maintenance leaves International structure untouched.")
     parser.add_argument("--baseline", help="Pre-discovery snapshot; enforce discovery policy only on new rows.")
+    parser.add_argument("--threshold-baseline", help="Pre-health snapshot; allow unchanged legacy country-threshold issues but block new or worsened ones.")
     args = parser.parse_args(argv)
 
     if not PLAYLIST.is_file():
@@ -224,6 +225,25 @@ def main(argv=None):
         current_cursor = iter(tuple(block) for block in blocks)
         if not all(any(candidate == tuple(old) for candidate in current_cursor) for old in baseline_blocks):
             raise SystemExit("An existing International EXTINF/URL block changed, disappeared or changed relative order.")
+    threshold_baseline_blocks = None
+    if args.threshold_baseline:
+        threshold_path = Path(args.threshold_baseline)
+        if not threshold_path.is_file():
+            raise SystemExit("Pre-health threshold baseline snapshot is missing.")
+        threshold_lines = threshold_path.read_text(encoding="utf-8-sig").replace("\r", "").splitlines()
+        threshold_baseline_blocks, current = [], None
+        for line in threshold_lines:
+            if line.startswith("#EXTINF:"):
+                if current is not None:
+                    threshold_baseline_blocks.append(current)
+                current = [line]
+            elif current is not None:
+                current.append(line)
+        if current is not None:
+            threshold_baseline_blocks.append(current)
+        if not threshold_baseline_blocks:
+            raise SystemExit("Pre-health threshold baseline contains no channel entries.")
+
     new_pair_counts = baseline_pairs.copy()
 
     urls, groups_seen, group_set = [], [], set()
@@ -340,7 +360,8 @@ def main(argv=None):
     # must not reorganize International country groups. Threshold enforcement is
     # structural and belongs to the dedicated International reorganization run.
     if not args.metadata_only:
-        threshold_issues = discovery.country_group_threshold_issues(blocks, baseline_blocks if args.baseline else None)
+        threshold_baseline = threshold_baseline_blocks if threshold_baseline_blocks is not None else (baseline_blocks if args.baseline else None)
+        threshold_issues = discovery.country_group_threshold_issues(blocks, threshold_baseline)
         if threshold_issues:
             raise SystemExit("Country-group threshold policy failed: " + " | ".join(threshold_issues))
 

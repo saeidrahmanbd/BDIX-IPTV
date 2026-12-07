@@ -17,6 +17,9 @@ on:
       - '.github/workflows/international-stream-health.yml'
       - 'International-Playlist.m3u'
       - 'scripts/international_stream_health.py'
+      - 'scripts/discover_international_channels.py'
+      - 'scripts/validate_international_playlist.py'
+      - 'tests/test_international_threshold_baseline.py'
       - 'scripts/reorganize_international_playlist.py'
       - 'scripts/international_group_order.py'
       - 'config/international-group-order.json'
@@ -150,6 +153,8 @@ jobs:
             "tests/test_international_group_order.py" \
             "xtream-main/worker.js" \
             "scripts/international_stream_health.py" \
+            "scripts/discover_international_channels.py" \
+            "scripts/validate_international_playlist.py" \
             "scripts/reorganize_international_playlist.py" \
             "scripts/validate_international_health_output.py" \
             "tests/test_international_stream_health.py"; do
@@ -197,6 +202,9 @@ jobs:
           python -m unittest discover -s tests -p 'test_international_stream_health.py'
           python -m unittest discover -s tests -p 'test_international_protected_guard.py'
           python -m unittest discover -s tests -p 'test_international_discovery_policy.py'
+      - name: Snapshot country-group thresholds before health reconciliation
+        if: steps.revision.outputs.current == 'true'
+        run: cp International-Playlist.m3u /tmp/International-Playlist.pre-health.m3u
       - name: Probe all International streams and apply three-day policy
         if: steps.revision.outputs.current == 'true'
         run: python scripts/international_stream_health.py
@@ -208,7 +216,7 @@ jobs:
           # and country grouping in the same International-only automation path.
           python scripts/reorganize_international_playlist.py
           python scripts/enforce_playlist_attribution.py International-Playlist.m3u
-          python scripts/validate_international_playlist.py
+          python scripts/validate_international_playlist.py --threshold-baseline /tmp/International-Playlist.pre-health.m3u
       - name: Reconcile recovery report with final policy groups and validate output
         if: steps.revision.outputs.current == 'true'
         run: python scripts/validate_international_health_output.py --reconcile

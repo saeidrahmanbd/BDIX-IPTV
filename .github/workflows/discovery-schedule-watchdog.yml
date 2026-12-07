@@ -14,6 +14,10 @@ on:
       - '.github/workflows/discovery-schedule-watchdog.yml'
       - '.github/workflows/new-channel-discovery.yml'
       - '.github/workflows/international-channel-discovery.yml'
+      - '.github/workflows/international-stream-health.yml'
+      - 'scripts/discover_international_channels.py'
+      - 'scripts/validate_international_playlist.py'
+      - 'tests/test_international_threshold_baseline.py'
       - 'scripts/discovery_schedule_guard.py'
       - 'scripts/validate_discovery_run.py'
       # EPG config-test fixes can unblock the daily publication gate.
