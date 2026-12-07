@@ -8,7 +8,8 @@ on:
       - "docs/playlists.html"
       - "docs/playlist-studio.html"
       - "docs/bangla-iptv.html"
-      - "docs/robots.txt"
+      - "docs/epg-guide.html"
+      - "docs/sports-iptv.html"
       - "docs/sitemap.xml"
       - "docs/4e1c93ab76d25f0881a4b7c3e9d6205f.txt"
       - ".github/workflows/indexnow.yml"
@@ -55,7 +56,9 @@ jobs:
               "https://saeidrahmanbd.github.io/BDIX-IPTV/",
               "https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html",
               "https://saeidrahmanbd.github.io/BDIX-IPTV/playlist-studio.html",
-              "https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html"
+              "https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html",
+              "https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html",
+              "https://saeidrahmanbd.github.io/BDIX-IPTV/sports-iptv.html"
             ]' \
             '{host:$host,key:$key,keyLocation:$keyLocation,urlList:$urlList}')"
 
