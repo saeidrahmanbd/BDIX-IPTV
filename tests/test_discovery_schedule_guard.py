@@ -136,7 +136,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                     "total_count": 1,
                     "workflow_runs": [{"id": 999, "status": "in_progress"}],
                 }
-            page = int(re.search(r"[?&]page=(\\d+)", path).group(1))
+            page = int(re.search(r"[?&]page=(\d+)", path).group(1))
             count = min(100, 350 - (page - 1) * 100)
             return {
                 "total_count": 350,
