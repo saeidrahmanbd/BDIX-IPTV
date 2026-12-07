@@ -100,7 +100,7 @@ class EPGPublicationSafetyTests(unittest.TestCase):
         refresh = (ROOT / ".github/workflows/epg-refresh.yml").read_text(encoding="utf-8")
         self.assertNotIn("LAST_GOOD_EPG_COMMIT", refresh)
         self.assertIn("HAVE_PUBLISHED_FALLBACK=false", refresh)
-        top_level, refresh_job = refresh.split("\\njobs:", 1)
+        top_level, refresh_job = refresh.split("\njobs:", 1)
         self.assertIn("group: epg-refresh-run-v1", top_level)
         self.assertIn("cancel-in-progress: true", top_level)
         self.assertNotIn("group: iptv-playlist-main-writer-v5", refresh_job)
