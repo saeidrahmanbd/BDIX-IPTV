@@ -177,3 +177,16 @@ For Google measurement, use the exact URL-prefix property and the steps in the [
 - Improved the dashboard header contrast in both the generated SVG and its generator so future snapshots retain readable text.
 - Kept the four canonical landing pages as the only sitemap entries. The operational dashboard is supporting content, not a separate search landing page.
 
+
+
+## Core Web Vitals monitoring — 2026-12-07
+
+A dedicated GitHub Actions workflow, `.github/workflows/core-web-vitals.yml`, measures all six canonical website pages on mobile and desktop using Google's PageSpeed Insights API. It runs weekly (Monday 08:17 Bangladesh time), on public page/style/asset changes, and by manual dispatch.
+
+The workflow stores raw PageSpeed JSON, a CSV summary and a Markdown report as a 90-day Actions artifact. It separates:
+- **Field data:** URL-level Chrome UX Report (CrUX) 75th-percentile LCP, INP and CLS when available; origin-level CrUX is clearly labelled as a fallback.
+- **Lab data:** Lighthouse performance score, LCP, CLS and Total Blocking Time. TBT is a diagnostic and is not presented as INP.
+
+Field thresholds are LCP ≤2.5 s, INP ≤200 ms and CLS ≤0.10 for good; LCP ≤4 s, INP ≤500 ms and CLS ≤0.25 for needs improvement. If CrUX has insufficient traffic, the report says field data is unavailable rather than inferring a pass from lab tests.
+
+The PageSpeed Insights API is used at low volume (12 requests per run); Google documents the endpoint and mobile/desktop request patterns in its [Core Web Vitals measurement guide](https://developers.google.com/codelabs/chrome-web-vitals-psi-crux).
