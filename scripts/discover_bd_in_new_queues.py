@@ -872,8 +872,8 @@ def insert_queue_rows(current_lines, group, additions, registry):
     """Insert only new queue blocks at the contract position; preserve every old block."""
     if not additions:
         return current_lines
-    rank = {str(value).casefold(): index for index, value in enumerate(registry)}
-    target_key = str(group).strip().casefold()
+    rank = {str(value).strip(): index for index, value in enumerate(registry)}
+    target_key = str(group).strip()
     if target_key not in rank:
         raise SystemExit(f"Queue group {group!r} is absent from the permanent registry.")
 
@@ -898,7 +898,7 @@ def insert_queue_rows(current_lines, group, additions, registry):
     for block in blocks:
         info = next((line for line in block if line.startswith("#EXTINF:")), "")
         existing_group = (attrs(info).get("group-title") or "").strip()
-        key = existing_group.casefold()
+        key = existing_group
         if not key or key not in rank:
             raise SystemExit(f"Existing IPTV row has an empty or unregistered group {existing_group!r}; discovery write refused.")
         if key != last:
@@ -919,12 +919,12 @@ def insert_queue_rows(current_lines, group, additions, registry):
         if not info.startswith("#EXTINF:") or not block[1].strip().startswith(("http://", "https://")):
             raise SystemExit(f"Queue addition for {group!r} is malformed; discovery write refused.")
         actual_group = (attrs(info).get("group-title") or "").strip()
-        if actual_group.casefold() != target_key:
+        if actual_group != target_key:
             raise SystemExit(f"Queue addition targets {actual_group!r}, expected {group!r}.")
         additions_blocks.append(block)
 
     matching = [i for i, block in enumerate(blocks)
-                if (attrs(next(line for line in block if line.startswith("#EXTINF:"))).get("group-title") or "").strip().casefold() == target_key]
+                if (attrs(next(line for line in block if line.startswith("#EXTINF:"))).get("group-title") or "").strip() == target_key]
     if matching:
         if matching != list(range(matching[0], matching[-1] + 1)):
             raise SystemExit(f"Existing IPTV queue group {group!r} is split; refusing to modify the playlist.")
@@ -932,7 +932,7 @@ def insert_queue_rows(current_lines, group, additions, registry):
     else:
         insert_at = next(
             (i for i, block in enumerate(blocks)
-             if rank[(attrs(next(line for line in block if line.startswith("#EXTINF:"))).get("group-title") or "").strip().casefold()] > rank[target_key]),
+             if rank[(attrs(next(line for line in block if line.startswith("#EXTINF:"))).get("group-title") or "").strip()] > rank[target_key]),
             len(blocks),
         )
     blocks[insert_at:insert_at] = additions_blocks
@@ -941,7 +941,7 @@ def insert_queue_rows(current_lines, group, additions, registry):
     for block in blocks:
         info = next(line for line in block if line.startswith("#EXTINF:"))
         value = (attrs(info).get("group-title") or "").strip()
-        key = value.casefold()
+        key = value
         if key != last:
             if key in closed:
                 raise SystemExit(f"Queue insertion would split IPTV group {value}; playlist left unchanged.")

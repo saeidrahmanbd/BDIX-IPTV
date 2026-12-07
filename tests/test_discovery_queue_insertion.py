@@ -1,4 +1,7 @@
-"""Regression tests for append-only IPTV discovery queue placement."""
+"""Regression tests for append-only IPTV discovery queue placement.
+
+Group labels must match the permanent Playlist Studio registry exactly.
+"""
 import json
 import sys
 import unittest
@@ -82,5 +85,33 @@ class DiscoveryQueueInsertionTests(unittest.TestCase):
             discovery.insert_queue_rows(
                 original, "New Channels",
                 row("New Candidate", "New Channels", "https://example.org/new.m3u8"),
+                REGISTRY,
+            )
+
+    def test_case_variant_existing_review_rows_fail_closed(self):
+        original = [
+            "#EXTM3U",
+            "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(REGISTRY),
+            *row("Review One", "Review", "https://example.org/review.m3u8"),
+            *row("Review Variant", "review", "https://example.org/review-variant.m3u8"),
+            *row("Review Two", "Review", "https://example.org/review2.m3u8"),
+        ]
+        with self.assertRaisesRegex(SystemExit, "unregistered group .review."):
+            discovery.insert_queue_rows(
+                original, "New Channels",
+                row("New Candidate", "New Channels", "https://example.org/new.m3u8"),
+                REGISTRY,
+            )
+
+    def test_case_variant_new_queue_label_is_rejected(self):
+        original = [
+            "#EXTM3U",
+            "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(REGISTRY),
+            *row("Review One", "Review", "https://example.org/review.m3u8"),
+        ]
+        with self.assertRaisesRegex(SystemExit, "targets 'new channels'"):
+            discovery.insert_queue_rows(
+                original, "New Channels",
+                row("New Candidate", "new channels", "https://example.org/new.m3u8"),
                 REGISTRY,
             )
