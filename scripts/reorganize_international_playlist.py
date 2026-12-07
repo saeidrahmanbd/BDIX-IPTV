@@ -609,7 +609,7 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
         if target and target != current:
             pattern = re.compile(r'(\bgroup-title=")[^"]*(")')
             if not pattern.search(block[0]):
-                raise SystemExit(f"Cannot safely update missing group-title for {name_of(block[0])!r}.")
+                raise SystemExit(f"Cannot safely update missing group-title for {clean_name(attrs(block[0]).get('tvg-name') or split_info(block[0])[1])!r}.")
             block[0] = pattern.sub(lambda match: match.group(1) + target + match.group(2), block[0], count=1)
             changes += 1
 
