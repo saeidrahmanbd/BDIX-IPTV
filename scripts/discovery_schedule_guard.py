@@ -160,23 +160,31 @@ def is_active_production_run(
         return False
     event = str(run.get("event") or "").casefold()
     status = str(run.get("status") or "").casefold()
-    if event == "workflow_run":
-        if status not in {"queued", "pending", "waiting", "in_progress"}:
-            return False
-        jobs = (
-            client.workflow_run_jobs(int(run["id"]))
-            if client is not None and hasattr(client, "workflow_run_jobs") and run.get("id") is not None
-            else run.get("jobs", [])
-        )
-        required_job = REQUIRED_JOB_BY_WORKFLOW.get(str(workflow_file or ""), "discover")
-        return any(
-            str(job.get("name") or "").casefold() == required_job.casefold()
-            and str(job.get("status") or "").casefold() in {"queued", "pending", "waiting", "in_progress"}
-            for job in (jobs if isinstance(jobs, list) else [])
-        )
-    if status in {"in_progress", "waiting"}:
+    if status in {"queued", "pending"}:
+        # A real production event already waiting to start reserves the slot.
+        # workflow_run callbacks are only wrappers and do not own it.
+        return event in {"schedule", "workflow_dispatch", "push"}
+    if status not in {"in_progress", "waiting"}:
+        return False
+
+    # A wrapper workflow can remain in_progress while its actual writer/probe
+    # job is skipped (for example, a push event whose job-level condition is
+    # false). Such a run must not suppress watchdog recovery. Inspect the
+    # workflow's required job for every event type, not only workflow_run.
+    jobs = (
+        client.workflow_run_jobs(int(run["id"]))
+        if client is not None and hasattr(client, "workflow_run_jobs") and run.get("id") is not None
+        else run.get("jobs", [])
+    )
+    jobs = jobs if isinstance(jobs, list) else []
+    if successful_required_job(jobs, str(workflow_file or "new-channel-discovery.yml")):
         return True
-    return status in {"queued", "pending"} and event in {"schedule", "workflow_dispatch", "push"}
+    required_job = REQUIRED_JOB_BY_WORKFLOW.get(str(workflow_file or ""), "discover")
+    return any(
+        str(job.get("name") or "").casefold() == required_job.casefold()
+        and str(job.get("status") or "").casefold() in {"queued", "pending", "waiting", "in_progress"}
+        for job in jobs
+    )
 
 
 def successful_required_job(jobs: list[dict[str, Any]], workflow_file: str) -> bool:
