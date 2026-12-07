@@ -1,24 +1,24 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-07T09:56:27+00:00**
+Generated: **2026-12-07T10:28:55+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **6cc12ff14cc8a5e5dc46afc1c432c6b70149a6fa4a1ab9755f9f7b08be9f560c**
-- International-Playlist.m3u SHA-256: **55b463c83e65bd1f77e787c744ecaa510a81fb7346cc60ad6bebca3df96bf460**
+- IPTV-Playlist.m3u SHA-256: **2467021e8c454d3892c2ace30cbd13f0b2eb7de7f0b841e078a0227afa7365cd**
+- International-Playlist.m3u SHA-256: **b7cfcff52a6c9fbe60fcb0cdd172baaf13e9011aba9f00a0099535d3c200ea57**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **164**
 - Exact-byte duplicate asset clusters: **788**
-- Playlist references whose asset stem differs from the normalized channel name: **2088**
-- Unreferenced image assets immediately inside logos/: **1018** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2120**
+- Unreferenced image assets immediately inside logos/: **1012** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -1609,6 +1609,30 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
+| IPTV-Playlist.m3u | NAN TV (720p) | nan-tv.png | New Channels |
+| IPTV-Playlist.m3u | Channel WIN (720p) | channel-win.png | New Channels |
+| IPTV-Playlist.m3u | Citi Channel Online (720p) | citi-channel-online-e6479cf31989ea1e9f53.png | New Channels |
+| IPTV-Playlist.m3u | Epic Kids Digital (1080p) | epic-kids-digital.png | New Channels |
+| IPTV-Playlist.m3u | Filmazia (576p) | filmazia.png | New Channels |
+| IPTV-Playlist.m3u | History TV18 HD (1080p) [Geo-blocked] | history-tv18.png | New Channels |
+| IPTV-Playlist.m3u | Kasargod Vision (576p) [Not 24/7] | kasargod-vision-9087ad218648d7b61827.png | New Channels |
+| IPTV-Playlist.m3u | Kids Zone (720p) | verified-kids-zone-720p-7bb8e15fad.png | New Channels |
+| IPTV-Playlist.m3u | Madani Channel English (720p) | madani-channel-english.png | New Channels |
+| IPTV-Playlist.m3u | Madani Channel Urdu (720p) | madani-channel-urdu.png | New Channels |
+| IPTV-Playlist.m3u | Malabar Channel Live (720p) | malabar-channel-live-f6ee2386e83095547b67.png | New Channels |
+| IPTV-Playlist.m3u | Malappuram Cable Vision (1080p) | malappuram-cable-vision-bb4b6da37bd6a3ad422c.png | New Channels |
+| IPTV-Playlist.m3u | N Vision (1080p) | n-vision-dca55fe8b5825ff1d796.png | New Channels |
+| IPTV-Playlist.m3u | One Golf (720p) | one-golf-36270d54cd690374be10.png | New Channels |
+| IPTV-Playlist.m3u | The Jungle Book (1080p) | verified-the-jungle-book-1080p-7ab3a6112f.png | New Channels |
+| IPTV-Playlist.m3u | Zee Horror Nights (1080p) | zee-horror-nights.png | New Channels |
+| IPTV-Playlist.m3u | Zodiak TV (1080p) | zodiak-tv.png | New Channels |
+| IPTV-Playlist.m3u | Balle Balle HD (1080p) | balle-balle.png | New Backups |
+| IPTV-Playlist.m3u | Bhojpuri Cinema (1080p) | bhojpuri-cinema.png | New Backups |
+| IPTV-Playlist.m3u | FGN Channel (360p) | fgn-channel-457deb675633d43440bd.png | New Backups |
+| IPTV-Playlist.m3u | Minimax (Pakistan) (360p) | minimax-pakistan-a7981ff0af.png | New Backups |
+| IPTV-Playlist.m3u | Oli TV (India) (1080p) | oli-tv-india-b4a7917c53.png | New Backups |
+| IPTV-Playlist.m3u | Safari TV (576p) | safari-tv.png | New Backups |
+| IPTV-Playlist.m3u | The Movie Club (1080p) | the-movie-club.png | New Backups |
 | IPTV-Playlist.m3u | A-Plus TV | a-plus-tv.png | Review |
 | IPTV-Playlist.m3u | AMN TV | amn-tv.png | Review |
 | IPTV-Playlist.m3u | Apna Channel | apna-channel.png | Review |
@@ -1664,6 +1688,9 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | TV One Global | tvone.png | Review |
 | IPTV-Playlist.m3u | Zee Telugu | zee-telugu-hd-720p.png | Review |
 | IPTV-Playlist.m3u | Zee TV | repaired-zee-tv-b659c984ad.png | Review |
+| IPTV-Playlist.m3u | B4U Music (576p) | b4u-music.png | Review |
+| IPTV-Playlist.m3u | PTV Sports (1080p) | ptv-sports.png | Review |
+| IPTV-Playlist.m3u | Quran TV (Pakistan) (576p) | quran-tv-pakistan-4c08390450d75855e699.png | Review |
 | International-Playlist.m3u | AlternaTV [ ] | alternatv-720p-not-24-7.png | Argentina |
 | International-Playlist.m3u | Chamame TV | chamame-tv.png | Argentina |
 | International-Playlist.m3u | Cine Canal | cinecanal-1080p.png | Argentina |
@@ -3103,6 +3130,11 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | LEO TV | leo-tv-bc74fabc68cff548f98b.png | Adult |
 | International-Playlist.m3u | Penthouse Reality TV | penthouse-reality-tv-c629c3d96199c74bb85b.png | Adult |
 | International-Playlist.m3u | Vivid TV Europe | vivid-tv-europe-284f3c1ed8fec64d2ef3.png | Adult |
+| International-Playlist.m3u | Alfa Dramas (720p) | alfa-dramas-22232d2644dc7bf410ad.png | New Channels |
+| International-Playlist.m3u | ANTENNA China & Hong Kong | antenna-china-and-hong-kong-93e41317519501c62ded.png | New Channels |
+| International-Playlist.m3u | ANTENNA Epics & Legends | antenna-epics-and-legends-806f6875a6ebe05a2cf6.png | New Channels |
+| International-Playlist.m3u | ANTENNA Mafia & Gangsters | antenna-mafia-and-gangsters-418c129dd8f9b0c63fe0.png | New Channels |
+| International-Playlist.m3u | ANTENNA Monsters & Zombies | antenna-monsters-and-zombies-81f4518a5ffaf8ff000f.png | New Channels |
 | International-Playlist.m3u | Bollywood HD (1080p) | bollywood-hd-576p.png | New Channels |
 
 ## Policy

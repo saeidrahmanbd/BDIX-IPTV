@@ -9873,5 +9873,110 @@
     "status": "third_party_verified",
     "source_url": "https://www.imamali.net/design/image/temp/tv_logo.webp",
     "notes": "Official Alawi Shrine live page links its Al-Ataba Al-Alawiya Satellite Channel; the adjacent tv_logo.webp is the channel-section mark Artwork hosted by the official shrine website; source attribution only, no separate reuse licence asserted. Source page: https://www.imamali.net/?page=live"
+  },
+  "IPTV-Playlist.m3u|QuranTV.pk@SD|Quran TV (Pakistan) (576p)|logos/quran-tv-pakistan-4c08390450d75855e699.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/nc7X3Ux.png",
+    "notes": "IPTV-org exact ID: QuranTV.pk IPTV-org public logo dataset Source page: https://i.imgur.com/nc7X3Ux.png"
+  },
+  "International-Playlist.m3u|AlfaDramas.gr@SD|Alfa Dramas (720p)|logos/alfa-dramas-22232d2644dc7bf410ad.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/wnVEvRM.png",
+    "notes": "IPTV-org exact ID: AlfaDramas.gr IPTV-org public logo dataset Source page: https://i.imgur.com/wnVEvRM.png"
+  },
+  "International-Playlist.m3u|ANTENNA2000sMovies.ru@HD|ANTENNA 2000s Movies|logos/antenna-2000s-movies-f1a16a24d596cdceebb1.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNA2000sMovies.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNAAdventure.ru@HD|ANTENNA Adventure|logos/antenna-adventure-4eb000406a6f5f6ebfb4.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNAAdventure.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNAAmoral.ru@HD|ANTENNA Amoral|logos/antenna-amoral-95e48991a421ac9f198c.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNAAmoral.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNAChinaHongKong.ru@HD|ANTENNA China & Hong Kong|logos/antenna-china-and-hong-kong-93e41317519501c62ded.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNAChinaHongKong.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNACrime.ru@HD|ANTENNA Crime|logos/antenna-crime-5278711db830dc32dee9.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNACrime.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNADetective.ru@HD|ANTENNA Detective|logos/antenna-detective-2127c9a32cc9b29ca3d1.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNADetective.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNADisasterMovies.ru@HD|ANTENNA Disaster Movies|logos/antenna-disaster-movies-2011a5ca77b5ac728ede.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNADisasterMovies.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNAEpicsLegends.ru@HD|ANTENNA Epics & Legends|logos/antenna-epics-and-legends-806f6875a6ebe05a2cf6.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNAEpicsLegends.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNAFantasy.ru@HD|ANTENNA Fantasy|logos/antenna-fantasy-c69d07c39607e7b04773.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNAFantasy.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNAGermanCinema.ru@HD|ANTENNA German Cinema|logos/antenna-german-cinema-7b5e40d3d14b14ef3dbf.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNAGermanCinema.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNAHorror.ru@HD|ANTENNA Horror|logos/antenna-horror-07162b3f1d851600bbe6.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNAHorror.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNAKoreanCinema.ru@HD|ANTENNA Korean Cinema|logos/antenna-korean-cinema-ad29c8318bb9d94383c2.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNAKoreanCinema.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNAMafiaGangsters.ru@HD|ANTENNA Mafia & Gangsters|logos/antenna-mafia-and-gangsters-418c129dd8f9b0c63fe0.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNAMafiaGangsters.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNAMartialArts.ru@HD|ANTENNA Martial Arts|logos/antenna-martial-arts-21df49cbcd60058e2b8c.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNAMartialArts.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNAMonstersZombies.ru@HD|ANTENNA Monsters & Zombies|logos/antenna-monsters-and-zombies-81f4518a5ffaf8ff000f.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNAMonstersZombies.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNANewReleases.ru@HD|ANTENNA New Releases|logos/antenna-new-releases-08904feed499d6474fa9.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNANewReleases.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNAWar.ru@HD|ANTENNA War|logos/antenna-war-f0b60fab943f32a619a8.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNAWar.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png"
+  },
+  "International-Playlist.m3u|ANTENNAWesterns.ru@HD|ANTENNA Westerns|logos/antenna-westerns-7527f02fedf9de42e957.png": {
+    "status": "third_party_verified",
+    "source_url": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png",
+    "notes": "IPTV-org exact ID: ANTENNAWesterns.ru IPTV-org public logo dataset Source page: https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png"
+  },
+  "International-Playlist.m3u|CineMaraton.ro@SD|CineMaraton|logos/cinemaraton-4aa45c9a5225e784df5c.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/BY8UZa0.png",
+    "notes": "IPTV-org exact ID: CineMaraton.ro IPTV-org public logo dataset Source page: https://i.imgur.com/BY8UZa0.png"
   }
 }
