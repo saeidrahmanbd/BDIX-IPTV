@@ -42,7 +42,7 @@ All six canonical HTML pages (homepage, playlist guide, Bengali page, Playlist S
 - An IndexNow key file and GitHub Actions notification workflow for participating search engines when public landing pages change.
 - A GitHub Actions SEO validation workflow that checks titles, descriptions, canonical URLs, indexability, H1 headings, image alt text, local links and sitemap consistency.
 
-The project homepage uses a GitHub Pages project URL under the saeidrahmanbd.github.io host and the BDIX-IPTV path. Search engines look for robots.txt at the host root (https://saeidrahmanbd.github.io/robots.txt), not at /BDIX-IPTV/robots.txt. The ineffective project-path docs/robots.txt has been removed. Manage host-root robots directives in the user-site Pages repository that publishes the host root, after checking its existing rules. Submit the project's sitemap directly in Search Console and Bing Webmaster Tools. If host-root robots directives are needed, manage them in the user-site Pages repository that publishes the host root, after checking its existing rules.
+The project homepage uses a GitHub Pages project URL under the saeidrahmanbd.github.io host and the BDIX-IPTV path. Search engines look for robots.txt at the host root (https://saeidrahmanbd.github.io/robots.txt), not at /BDIX-IPTV/robots.txt. The project-path docs/robots.txt is retained because the existing GitHub Pages deployment pipeline packages and validates it. It is served under /BDIX-IPTV/ and does not satisfy the host-root robots.txt location searched by crawlers. Manage host-root robots directives in the user-site Pages repository that publishes the host root. Submit this project's sitemap directly in Search Console and Bing Webmaster Tools.
 
 ## Google Search Console
 
@@ -144,7 +144,7 @@ Use Search Console data to decide which topics merit clearer explanations. Do no
 - Homepage positioning now emphasizes the BDIX-IPTV brand, Bangla TV and multi-country collections; the playlist guide retains the Bangladesh IPTV M3U download intent.
 - Added focused sports IPTV and XMLTV EPG guides to answer distinct setup and troubleshooting searches.
 - Added both guides to the XML and text sitemaps and the IndexNow URL submission list.
-- Removed the ineffective project-subdirectory `docs/robots.txt`; GitHub Pages project sites require host-root robots directives, which must be managed in the user-site Pages repository. The sitemap remains directly submit-able in webmaster tools.
+- Retained `docs/robots.txt` for compatibility with the existing Pages deployment pipeline, while documenting that project-subpath robots files do not replace host-root robots directives. Host-root rules remain a user-site Pages repository task.
 - Playlist data, stream references, logos, playlist maintenance workflows and schedules were not modified.
 
 ## Live project statistics — 2026-11-23
