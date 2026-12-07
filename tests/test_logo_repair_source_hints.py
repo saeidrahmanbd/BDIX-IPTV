@@ -28,7 +28,7 @@ class LogoRepairSourceTests(unittest.TestCase):
                 else:
                     self.assertTrue(hint["url"].startswith("https://tvpnlogopus.samsungcloud.tv/"))
                     self.assertTrue(hint["url"].endswith(filename))
-                self.assertIn("Samsung", hint["source"])
+                self.assertIn("Alawi Shrine" if channel == "Al-Ataba Al-Alawiya Quran TV" else "Samsung", hint["source"])
                 self.assertTrue(hint["page"])
                 self.assertTrue(hint["license"])
 
