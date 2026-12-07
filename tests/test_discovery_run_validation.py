@@ -562,7 +562,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("Out-of-scope queue row: BTL TV", final_report)
             self.assertIn("explicit country NL is outside Bangladesh/India", final_report)
 
-    def test_iptv_inconclusive_backup_moves_to_review_not_new_backups(self):
+    def test_iptv_inconclusive_backup_moves_to_review_without_splitting_groups_or_rewriting_owner_rows(self):
+        import json
         import tempfile
         from unittest.mock import patch
         import validate_discovery_run as validation
@@ -572,38 +573,109 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "IPTV-Playlist.m3u"
             baseline = root / "baseline.m3u"
             report = root / "report.md"
-            registry = ["Bangladesh", "New Channels", "New Backups", "Backup", "Review"]
-            existing_review = (
-                '#EXTINF:-1 tvg-id="OwnerReview.bd" group-title="Review" tvg-name="Owner Review",Owner Review\n'
-                "https://example.org/owner-review.m3u8\n"
-            )
+            registry = [
+                "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
+                "Indian Entertainment", "Pakistani", "Sports", "International",
+                "Documentaries", "Kids", "Religious", "Backup", "New Channels",
+                "New Backups", "Review",
+            ]
             prefix = (
                 "#EXTM3U\n"
-                "#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(registry) + "\n"
+                "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n"
             )
-            content = (
-                prefix
-                + '#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-country="IN" group-title="New Backups" tvg-name="Travelxp",Travelxp\n'
-                + "https://example.org/travelxp.m3u8\n"
-                + existing_review
+            owner_bangladesh = (
+                '#EXTINF:-1 tvg-id="Owner.bd" tvg-name="Owner Bangladesh" '
+                'group-title="Bangladesh",Owner Bangladesh\n'
+                "https://example.org/owner-bangladesh.m3u8\n"
             )
-            playlist.write_text(content, encoding="utf-8")
-            baseline.write_text(prefix + existing_review, encoding="utf-8")
+            owner_backup = (
+                '#EXTINF:-1 tvg-id="OwnerBackup.bd" tvg-name="Owner Backup" '
+                'group-title="Backup",Owner Backup\n'
+                "https://example.org/owner-backup.m3u8\n"
+            )
+            owner_queue = (
+                '#EXTINF:-1 tvg-id="OldQueue.bd" tvg-name="Old Queue Row" '
+                'group-title="New Channels",Old Queue Row\n'
+                "https://example.org/old-queue.m3u8\n"
+            )
+            existing_review = (
+                '#EXTINF:-1 tvg-id="OwnerReview.bd" group-title="Review" '
+                'tvg-name="Owner Review",Owner Review\n'
+                "https://example.org/owner-review.m3u8\n"
+            )
+            new_backup = (
+                '#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-country="IN" '
+                'group-title="New Backups" tvg-name="Travelxp",Travelxp\n'
+                "https://example.org/travelxp.m3u8\n"
+            )
+            baseline_text = prefix + owner_bangladesh + owner_backup + owner_queue + existing_review
+            playlist.write_text(
+                prefix + owner_bangladesh + owner_backup + owner_queue + new_backup + existing_review,
+                encoding="utf-8",
+            )
+            baseline.write_text(baseline_text, encoding="utf-8")
             report.write_text("# Report\n", encoding="utf-8")
             with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")):
-                validation.probe_mode(str(playlist), str(report), str(baseline), "iptv")
+                with patch.object(
+                    validation,
+                    "ensure_local_logo",
+                    side_effect=lambda entry: (entry["extinf"], False, True),
+                ):
+                    validation.probe_mode(str(playlist), str(report), str(baseline), "iptv")
+
             output = playlist.read_text(encoding="utf-8")
-            self.assertNotIn("Bangladesh Network One", output)
+            _, before_entries, _ = validation.parse_playlist(baseline_text)
+            _, after_entries, _ = validation.parse_playlist(output)
+            self.assertTrue(validation.baseline_entries_preserved(before_entries, after_entries))
+            self.assertEqual(
+                [entry["group"] for entry in after_entries],
+                ["Bangladesh", "Backup", "New Channels", "Review", "Review"],
+            )
             self.assertIn('x-discovery-hold-reason="unverified-backup-stream"', output)
-            self.assertNotIn('group-title="New Backups"', output)
-            self.assertIn("Moved unverified alternate stream Travelxp from New Backups to Review", report.read_text(encoding="utf-8"))
-            groups = [
-                (line.split('group-title="', 1)[1].split('"', 1)[0])
-                for line in output.splitlines()
-                if line.startswith("#EXTINF:")
-            ]
-            self.assertEqual(groups, ["Review", "Review"])
-            self.assertLess(output.index("Owner Review"), output.index("Travelxp"))
+            self.assertIn('tvg-name="Old Queue Row"', output)
+            self.assertIn('tvg-name="Owner Backup"', output)
+            self.assertLess(output.index("Owner Review"), output.index('tvg-name="Travelxp"'))
+            validation.iptv_group_order.validate_text(output)
+            self.assertIn(
+                "Moved unverified alternate stream Travelxp from New Backups to Review",
+                report.read_text(encoding="utf-8"),
+            )
+
+    def test_insert_review_holds_uses_permanent_registry_rank_when_review_is_empty(self):
+        import json
+        import validate_discovery_run as validation
+
+        registry = [
+            "Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music",
+            "Indian Entertainment", "Pakistani", "Sports", "International",
+            "Documentaries", "Kids", "Religious", "Backup", "New Channels",
+            "New Backups", "Review",
+        ]
+        prefix = [
+            "#EXTM3U",
+            "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry),
+        ]
+        base_rows = [
+            '#EXTINF:-1 tvg-name="Bangladesh One" group-title="Bangladesh",Bangladesh One',
+            "https://example.org/bd.m3u8",
+            '#EXTINF:-1 tvg-name="Backup One" group-title="Backup",Backup One',
+            "https://example.org/backup.m3u8",
+            '#EXTINF:-1 tvg-name="Queue One" group-title="New Channels",Queue One',
+            "https://example.org/queue.m3u8",
+            '#EXTINF:-1 tvg-name="Queue Backup" group-title="New Backups",Queue Backup',
+            "https://example.org/queue-backup.m3u8",
+        ]
+        hold = [
+            '#EXTINF:-1 tvg-name="Held Backup" x-discovery-hold-reason="unverified-backup-stream" group-title="Review",Held Backup',
+            "https://example.org/held-backup.m3u8",
+        ]
+        output = validation.insert_review_hold_blocks(prefix + base_rows, [hold])
+        validation.iptv_group_order.validate_text("\n".join(output) + "\n")
+        groups = [
+            validation.attrs(line).get("group-title", "")
+            for line in output if line.startswith("#EXTINF:")
+        ]
+        self.assertEqual(groups, ["Bangladesh", "Backup", "New Channels", "New Backups", "Review"])
 
     def test_final_iptv_validation_allows_explicitly_tagged_unverified_backup_review_hold(self):
         import os
