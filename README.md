@@ -24,13 +24,11 @@
 
 </div>
 
----
-
-## About
+## 📺 About
 
 Free M3U/M3U8 playlist references for compatible IPTV players, featuring Bangladeshi, Indian, Pakistani, sports and international channels. Streams come from external sources; BDIX-IPTV does not host or operate TV channels.
 
-## Choose a playlist
+## 📋 Choose a playlist
 
 | | **Master Playlist** | **International Playlist** |
 |---|---|---|
@@ -39,7 +37,7 @@ Free M3U/M3U8 playlist references for compatible IPTV players, featuring Banglad
 | **Adult** | Not included | Separate Adult group |
 | **Get it** | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 
-## Direct playlist URLs
+## 🔗 Direct playlist URLs
 
 Copy either URL into your IPTV player's **Add Playlist by URL** field:
 
@@ -53,24 +51,8 @@ https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u
 ```
 
-## Get started
-
-![Quick Start: choose a playlist, add it to a compatible IPTV player, and configure the XMLTV guide](assets/quickstart-flow.svg)
-
-1. Copy the playlist URL above.
-2. Add it to a compatible IPTV app using **Add Playlist by URL**.
-3. To use the TV guide, add the [XMLTV EPG URL](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml) in the app's EPG settings.
-
-**Compatible players:** [TiviMate](https://tivimate.com/) · XCIPTV · [OTT Navigator](https://faq.ott-nav.com/) · [IPTV Smarters](https://www.iptvsmarters.com/) · [VLC](https://www.videolan.org/vlc/) · [Kodi](https://kodi.tv/)
-
-EPG availability is partial: only channels with matching IDs and available schedule data display programme information. See the [EPG coverage report](reports/epg-coverage.md) for details.
-
----
-
 <!-- CHANNEL_SHOWCASE:START -->
 ## 🖼️ Explore the Channel Collection
-
-A curated visual selection from the Master Playlist's principal groups. Featured artwork is checked against locally hosted logo files, and the remaining-channel counts are regenerated automatically from the current playlist.
 
 ### 🇧🇩 Bangladesh
 
@@ -135,7 +117,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ktn-tv-811221a8174dfa2fb737.png" alt="KTN TV channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/greenentertainment.png" alt="Green Entertainment channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hum-tv.png" alt="Hum TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+16</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+12</strong><br>more channels</td>
 </tr></table>
 
 ### 🏅 Sports
@@ -198,9 +180,74 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 
 ---
 
-**Playlist queues:** Backup contains alternate streams for primary channels. Review contains unverified entries and is not part of the regular viewing lineup.
+## 🚀 Get started
 
-## Playlist Studio 5.1
+![Quick Start: choose a playlist, add it to a compatible IPTV player, and configure the XMLTV guide](assets/quickstart-flow.svg)
+
+1. Copy the playlist URL above.
+2. Add it to a compatible IPTV app using **Add Playlist by URL**.
+3. To use the TV guide, add the [XMLTV EPG URL](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml) in the app's EPG settings.
+
+## 📱 Compatible IPTV players
+
+The M3U/M3U8 playlists work with many IPTV applications and media players. Menu names and features vary by app, version and device.
+
+| Player | Platform | Setup |
+|---|---|---|
+| [TiviMate](https://tivimate.com/) | Android TV | Add the Master or International playlist as an M3U playlist; add the XMLTV URL separately in EPG settings. |
+| XCIPTV | Android | Add the playlist URL in the app's playlist setup and configure the shared XMLTV source if your version supports external EPG. |
+| [OTT Navigator](https://faq.ott-nav.com/) | Android | Add an M3U playlist by URL, then configure the XMLTV source in EPG settings. |
+| [IPTV Smarters](https://www.iptvsmarters.com/) | Multiple platforms | Use the M3U playlist option and enter the playlist URL; EPG configuration depends on the app version. |
+| [VLC](https://www.videolan.org/vlc/) | Desktop and mobile | Open the network playlist URL. XMLTV guide support is limited and may require a separate player. |
+| [Kodi](https://kodi.tv/) | Multiple platforms | Use a compatible IPTV/PVR add-on and provide the M3U and XMLTV URLs in its settings. |
+
+## 🗓️ Shared XMLTV EPG
+
+A shared XMLTV program guide is available for compatible players. Program information appears only where a channel's `tvg-id` matches a channel in the guide and schedule data exists for it.
+
+![Illustrative XMLTV program guide preview; program titles are examples, not live schedules](assets/epg-timeline.svg)
+
+**XMLTV URL:**
+<https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml>
+
+### What to expect
+
+- **Coverage is partial.** In the [EPG Coverage Report](reports/epg-coverage.md), generated 7 December 2026, 1,035 of 2,668 audited channel IDs (38.8%) had a source mapping, and 890 (33.4%) had usable current or future schedules. Many channels will have no guide data. This is expected.
+- **Matching is by `tvg-id`.** The guide uses each playlist entry's `tvg-id` as its channel ID. These are not the upstream provider's source IDs, so a channel can play and still show no guide data.
+- **Times are UTC.** Program times include a `+0000` offset. Players convert them to local time when they read the offset correctly. If times look shifted, check your player's time zone setting before reporting a problem.
+- **The guide updates daily.** The [EPG refresh workflow](.github/workflows/epg-refresh.yml) runs on a daily schedule and when playlist or EPG inputs change. If a new guide fails its quality checks, the last validated guide is kept.
+
+### If a channel's guide is empty
+
+1. Confirm the channel's `tvg-id` matches a channel ID in [`epg/epg.xml`](epg/epg.xml).
+2. Refresh the guide in your player.
+3. Check the [EPG Coverage Report](reports/epg-coverage.md) for that channel's status.
+
+**EPG resources:** [Coverage & Mapping Report](reports/epg-coverage.md) · [EPG Documentation](epg/README.md) · [EPG files](epg/)
+
+---
+
+
+
+## 🧭 Backup and Review groups
+
+Both playlists include two groups outside the main lineup. They are listed for transparency and behave differently from the main groups.
+
+| Group | What it contains | How to use it |
+|---|---|---|
+| **Backup** | Alternative stream addresses for channels that also have an entry in a primary group. Backup entries share their primary entry's `tvg-id`, so they use the same guide data. | If a primary entry does not play, try the Backup entry for the same channel. |
+| **Review** | Entries awaiting manual review. Some duplicate a primary channel; others have no primary entry. | Unverified. Test before relying on them. Entries may be fixed, renamed, moved or removed. |
+
+Counts at the time of writing (7 December 2026). Channel counts are unique `tvg-id` values.
+
+| Playlist | Backup entries (channels) | Review entries (channels) |
+|---|---|---|
+| Master | 486 (259) | 151 (140) |
+| International | 577 (354) | 1,118 (957) |
+
+Review entries appear in the playlist under their own group name, so they will show in your player unless it filters them out.
+
+## 🛠️ Playlist Studio 5.1
 
 [<img src="assets/Playlist-Studio-5.1.JPG" alt="Playlist Studio 5.1 Windows application" width="78%">](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/tag/v5.1)
 
@@ -210,22 +257,22 @@ A Windows companion for playlist editing, XMLTV management, stream diagnostics, 
 
 *Windows 10/11, 64-bit. The portable executable is unsigned; download only from the official GitHub release.*
 
-## More
+## 📚 More
 
-[Playlist guide](https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html) · [বাংলা গাইড](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html) · [Documentation](docs/README.md) · [Contributing](docs/CONTRIBUTING.md) · [Audit reports](reports/) · [GitHub Actions](https://github.com/saeidrahmanbd/BDIX-IPTV/actions)
+[Playlist guide](https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html) · [বাংলা গাইড](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html) · [Stream health report](reports/stream-health.md) · [EPG coverage report](reports/epg-coverage.md) · [Playlist audit](reports/iptv-playlist-audit.md) · [Documentation](docs/README.md) · [Contributing](docs/CONTRIBUTING.md) · [GitHub Actions](https://github.com/saeidrahmanbd/BDIX-IPTV/actions)
 
 ## FAQ
 
 <details>
 <summary><strong>Why might a channel not play?</strong></summary>
 
-Streams are provided by external sources and may become unavailable, restricted or region-dependent.
+Streams are provided by external sources and may become unavailable, restricted or region-dependent. See the [stream health report](reports/stream-health.md) for recent test results.
 </details>
 
 <details>
 <summary><strong>Why is the TV guide empty?</strong></summary>
 
-Not every channel has schedule data. The playlist's `tvg-id` must match an ID in the XMLTV guide.
+Not every channel has schedule data. The playlist's `tvg-id` must match an ID in the XMLTV guide. See the [EPG coverage report](reports/epg-coverage.md).
 </details>
 
 <details>
@@ -248,7 +295,7 @@ Not every channel has schedule data. The playlist's `tvg-id` must match an ID in
 
 ## License & disclaimer
 
-Original project code and documentation are available under the [MIT License](LICENSE), to the extent owned by the maintainer. Third-party names, logos, trademarks, programme information and stream references remain subject to their respective owners' rights and terms. Users are responsible for complying with applicable laws and third-party service terms.
+Original project code and documentation are available under the [MIT License](LICENSE), to the extent owned by the maintainer. Third-party names, logos, trademarks, program information and stream references remain subject to their respective owners' rights and terms. Users are responsible for complying with applicable laws and third-party service terms.
 
 ---
 
