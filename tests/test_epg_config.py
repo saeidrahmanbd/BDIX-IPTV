@@ -921,7 +921,7 @@ class EpgConfigTests(unittest.TestCase):
         self.assertIn('"International Stream Health"', workflow)
         self.assertIn('"Playlist Logo Repair and Localization"', workflow)
         self.assertIn("needs.daily_guard.outputs.should_run == 'true'", workflow)
-        self.assertNotIn("github.event.workflow_run.conclusion == 'success'", workflow)
+        self.assertIn("github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'", workflow)
         self.assertIn("push:", workflow)
         self.assertIn("- IPTV-Playlist.m3u", workflow)
         self.assertIn("- reports/epg-channel-mapping.csv", workflow)
