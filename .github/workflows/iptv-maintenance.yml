@@ -13,7 +13,6 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 concurrency:
   group: iptv-playlist-update-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'push' }}
-  queue: max
 
 on:
   push:
@@ -412,7 +411,6 @@ jobs:
     concurrency:
       group: iptv-dashboard-diagnostics-${{ github.ref }}
       cancel-in-progress: true
-      queue: max
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
