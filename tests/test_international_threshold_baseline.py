@@ -50,18 +50,17 @@ class InternationalThresholdBaselineTests(unittest.TestCase):
         rows = []
         # Five Paraguay primary identities are represented overall; four are
         # in the generic International group in the known legacy baseline.
-        for index in range(1, 2):
-            name = f"Paraguay Movie {index}"
-            rows.extend([
-                f'#EXTINF:-1 tvg-id="paraguay{index}.py" tvg-name="{name}" tvg-country="PY" tvg-content="Movies" group-title="Paraguay",{name}',
-                f"https://example.org/paraguay-{index}.m3u8",
-            ])
-        for index in range(2, 2 + generic_count):
+        for index in range(1, 1 + generic_count):
             name = f"Paraguay Movie {index}"
             rows.extend([
                 f'#EXTINF:-1 tvg-id="paraguay{index}.py" tvg-name="{name}" tvg-country="PY" tvg-content="Movies" group-title="International",{name}',
                 f"https://example.org/paraguay-{index}.m3u8",
             ])
+        name = f"Paraguay Movie {generic_count + 1}"
+        rows.extend([
+            f'#EXTINF:-1 tvg-id="paraguay{generic_count + 1}.py" tvg-name="{name}" tvg-country="PY" tvg-content="Movies" group-title="Paraguay",{name}',
+            f"https://example.org/paraguay-{generic_count + 1}.m3u8",
+        ])
         content = "\n".join([
             "#EXTM3U",
             *validator.expected_attribution(),
