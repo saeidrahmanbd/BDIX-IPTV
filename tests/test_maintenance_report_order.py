@@ -346,7 +346,9 @@ class MaintenanceReportOrderTests(unittest.TestCase):
 
     def test_blocked_maintenance_dashboard_recovery_never_writes_playlist_bytes(self):
         workflow = WORKFLOW.read_text(encoding="utf-8")
-        recovery = workflow[workflow.index("Publish fresh dashboard diagnostics after blocked maintenance"):]
+        recovery = workflow[workflow.index("  dashboard_diagnostics:"):]
+        self.assertIn("group: iptv-dashboard-diagnostics-${{ github.ref }}", recovery)
+        self.assertNotIn("group: iptv-playlist-main-writer-v5", recovery)
         self.assertNotIn("git add IPTV-Playlist.m3u International-Playlist.m3u", recovery)
         self.assertIn("git diff --exit-code -- IPTV-Playlist.m3u International-Playlist.m3u", recovery)
         recovery_script = (ROOT / "scripts" / "refresh_dashboard_diagnostics.py").read_text(encoding="utf-8")
@@ -370,7 +372,7 @@ class MaintenanceReportOrderTests(unittest.TestCase):
 
     def test_maintenance_retries_concurrent_main_pushes_safely(self):
         workflow = WORKFLOW.read_text(encoding="utf-8")
-        run = workflow[workflow.index("- name: Run maintenance"):workflow.index("- name: Publish fresh dashboard diagnostics")]
+        run = workflow[workflow.index("- name: Run maintenance"):workflow.index("- name: Upload maintenance safety reports")]
         self.assertIn("for attempt in 1 2 3 4 5; do", run)
         self.assertIn("git fetch origin main", run)
         self.assertIn("git reset --hard origin/main", run)
