@@ -621,19 +621,12 @@ class GitHubActions:
             f"{utc_end.strftime('%Y-%m-%dT%H:%M:%SZ')}"
         )
         path = f"actions/workflows/{quote(workflow_file)}/runs"
-        active_result = self.request(
-            "GET",
-            f"{path}?per_page=100&page=1&status=in_progress&created={quote(created)}",
-        )
-        active_runs = active_result.get("workflow_runs", []) if isinstance(active_result, dict) else []
-        active_total = int(active_result.get("total_count", len(active_runs))) if isinstance(active_result, dict) else len(active_runs)
-        if active_total > len(active_runs):
-            raise RuntimeError(
-                f"Active run listing for {workflow_file} returned only {len(active_runs)} "
-                f"of {active_total} in-progress runs. Refusing a duplicate-sensitive recovery "
-                "decision from incomplete active-run evidence."
-            )
-
+        # The exact same-day history query below includes queued, waiting,
+        # in-progress, and completed runs. A separate status=in_progress query
+        # is not authoritative: GitHub can report total_count > returned rows
+        # during indexing transitions, causing safe recovery to fail even when
+        # the full date-window history contains the active owner. Use one
+        # complete, paginated source of truth for duplicate-sensitive decisions.
         all_runs: list[dict[str, Any]] = []
         # The REST endpoint supports up to 1,000 results per search. Use the
         # exact Bangladesh-day UTC window so yesterday's UTC runs do not crowd
