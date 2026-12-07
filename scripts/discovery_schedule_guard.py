@@ -837,11 +837,21 @@ def watchdog_dispatch_count(
     as display_title, which distinguishes recovery dispatches from owner-manual
     runs without weakening the daily circuit breaker.
     """
-    return sum(
-        1 for run in runs
-        if str(run.get("event") or "").casefold() == "workflow_dispatch"
-        and str(run.get("display_title") or "").strip().casefold() == "watchdog recovery"
-    )
+    count = 0
+    for run in runs:
+        if (
+            str(run.get("event") or "").casefold() != "workflow_dispatch"
+            or str(run.get("display_title") or "").strip().casefold() != "watchdog recovery"
+        ):
+            continue
+        run_revision = str(run.get("head_sha") or "").strip()
+        # The retry budget applies to one code revision. A corrected main
+        # revision must be eligible for recovery after older-code attempts fail.
+        # Unknown SHAs remain counted so missing metadata cannot grant retries.
+        if current_revision and run_revision and run_revision != current_revision:
+            continue
+        count += 1
+    return count
 
 
 def active_blocking_writer(client, workflow_file: str, target_date: date) -> str | None:

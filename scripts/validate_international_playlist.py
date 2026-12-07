@@ -202,6 +202,7 @@ def main(argv=None):
         return next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
 
     baseline_pairs = Counter()
+    baseline_blocks = []
     if args.baseline:
         baseline_path = Path(args.baseline)
         if not baseline_path.is_file():
@@ -339,7 +340,7 @@ def main(argv=None):
     # must not reorganize International country groups. Threshold enforcement is
     # structural and belongs to the dedicated International reorganization run.
     if not args.metadata_only:
-        threshold_issues = discovery.country_group_threshold_issues(blocks)
+        threshold_issues = discovery.country_group_threshold_issues(blocks, baseline_blocks if args.baseline else None)
         if threshold_issues:
             raise SystemExit("Country-group threshold policy failed: " + " | ".join(threshold_issues))
 
