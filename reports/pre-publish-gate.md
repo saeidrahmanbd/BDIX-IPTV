@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-07T05:04:11+00:00**
-Source playlist SHA-256: **574f128bfaecc6ac6cfec7aea631bc783d9b8e7e986eb71adb8e10e25662eb86**
+Generated: **2026-12-07T08:53:28+00:00**
+Source playlist SHA-256: **2ad7edab42a7ce1c1e0fc6974a683f1b7db97921b211bbe3d0c089d171723e35**
 
 Status: **BLOCK**
 
-- Current entries: **1623**
+- Current entries: **1618**
 - Duplicate stream URLs: **1**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -21,15 +21,15 @@ Status: **BLOCK**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
 - Permanently banned channel entries across all IPTV groups: **0**
 - Primary entries missing channel numbers: **0**
-- Primary channel-number sequence issues (non-blocking; existing row order is protected): **15**
+- Primary channel-number sequence issues (non-blocking; existing row order is protected): **51**
 - Numbered review entries: **0**
-- Same-ID metadata name conflicts: **0**
-- Orphan Backup entries: **0**
-- Active rows with incomplete required metadata: **4**
+- Same-ID metadata name conflicts: **1**
+- Orphan Backup entries: **4**
+- Active rows with incomplete required metadata: **1**
 - tvg-id/channel-id inconsistencies: **3**
 - Entries missing tvg-language: **0**
 - Raw resolution/geoblock name tags: **0**
-- Missing logos in active groups: **4**
+- Missing logos in active groups: **1**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
@@ -42,7 +42,7 @@ Status: **BLOCK**
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
 
 ## Channel-Number Sequence Review
-Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **15**.
+Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **51**.
 
 ## Blocking Reasons
 - duplicate stream URLs: 1
@@ -57,9 +57,11 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- active entries with incomplete identity/country/logo metadata: 4
+- orphan Backup entries awaiting owner review: 4
+- active entries with incomplete identity/country/logo metadata: 1
 - tvg-id/channel-id inconsistencies: 3
-- missing logos: 4
+- same-ID metadata name conflicts: 1
+- missing logos: 1
 
 ## Review-queue logo gaps
 
@@ -69,7 +71,7 @@ None.
 
 ## Metadata conflicts
 
-None.
+- **espn.us** — ESPN [Sports]; ESPN [Backup]; ESPN [Backup]; ESPN [Backup]; ESPN [Backup]; ESPN 4 [Backup]; ESPN 5 [Backup]; ESPN 6 [Backup]
 
 ## Raw name tags
 

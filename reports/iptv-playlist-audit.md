@@ -1,44 +1,44 @@
 # IPTV Playlist Audit
-Generated: **2026-12-07T05:04:10.290497+00:00**
-Source playlist SHA-256: **574f128bfaecc6ac6cfec7aea631bc783d9b8e7e986eb71adb8e10e25662eb86**
+Generated: **2026-12-07T08:53:28.306379+00:00**
+Source playlist SHA-256: **2ad7edab42a7ce1c1e0fc6974a683f1b7db97921b211bbe3d0c089d171723e35**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1623**
-- Unique channel IDs: **1068**
-- IDs with multiple streams: **283**
+- Playlist entries: **1618**
+- Unique channel IDs: **1064**
+- IDs with multiple streams: **282**
 - Duplicate stream URLs: **1**
 - Metadata conflicts: **0**
-- Same-name / different-ID collisions: **0**
+- Same-name / different-ID collisions: **7**
 - Cross-queue same-ID name variants (review): **1**
-- Cross-queue normalized-name/different-ID groups (review): **21**
+- Cross-queue normalized-name/different-ID groups (review): **20**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **2**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **4**
+- Logo exceptions requiring repair: **1**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1623**
+- Logo references checked: **1618**
 - Duplicate primary identities: **0**
-- Potential near-duplicate primary name groups (review only): **7**
+- Potential near-duplicate primary name groups (review only): **9**
 - Primary channel-number collisions: **0**
-- Primary channel-number sequence issues (review only): **15**
+- Primary channel-number sequence issues (review only): **51**
 - Primary entries missing channel numbers: **0**
 - Primary entries missing tvg-country: **0**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **19**
+- Alphabetical ordering issues: **0**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **9**
 - Static route-selector parameters (not auth tokens): **1**
 - Embedded Xtream-style credential paths (redacted): **20**
-- Sensitive routes quarantined in Review: **0**
+- Sensitive routes quarantined in Review: **1**
 
 
 ## Duplicate Stream URL Conflicts
@@ -66,27 +66,26 @@ Canonical registry matches the permanent IPTV category order.
 
 These diagnostics include canonical and review groups. Name/ID differences can be legitimate; this section does not merge identities, remove entries, or print stream URLs.
 
-- Same ID espn.us: ESPN [Backup]; ESPN [Sports]; ESPN 4 [Review]; ESPN 5 [Review]; ESPN 6 [Review]
+- Same ID espn.us: ESPN [Backup]; ESPN [Sports]; ESPN 4 [Backup]; ESPN 5 [Backup]; ESPN 6 [Backup]
 
-- Same normalized name: Amar Bangla [aamarbangla.in] (Indian Bangla); Amar Bangla [amarbangla.bd] (Review)
 - Same normalized name: ATN Bangla [atnbangla.bd] (Backup); ATN Bangla [atnbangla.bd] (Bangladesh); ATN Bangla [atnbangla.bd@sd] (Review)
 - Same normalized name: Colors Bangla [colorsbangla.in@hd] (Indian Bangla); Colors Bangla [colorsbangla.in@hd] (Review); Colors Bangla [colorsbangla.in@sd] (Review)
 - Same normalized name: DBC News [dbcnews.bd] (Backup); DBC News [dbcnews.bd] (Bangladesh); DBC News [dbcnews.bd] (Review); DBC News [dbcnews.bd@sd] (Review)
-- Same normalized name: Discovery [custom.discovery] (Review); Discovery [custom.discoveryhd] (Documentaries)
+- Same normalized name: Discovery [custom.discovery] (Backup); Discovery [custom.discoveryhd] (Documentaries)
 - Same normalized name: Duronto TV [durontotv.bd] (Backup); Duronto TV [durontotv.bd] (Kids); Duronto TV [durontotv.bd] (Review); Duronto TV [durontotv.bd@sd] (Review)
 - Same normalized name: Ekhon TV [ekhontv.bd] (Backup); Ekhon TV [ekhontv.bd] (Bangladesh); Ekhon TV [ekhontv.bd@sd] (Review)
-- Same normalized name: ESPN 4 [custom.espn4latinamerica] (Backup); ESPN 4 [custom.espn4latinamerica] (Sports); ESPN 4 [espn.us] (Review)
-- Same normalized name: ESPN 5 [custom.espn5latinamerica] (Backup); ESPN 5 [custom.espn5latinamerica] (Sports); ESPN 5 [espn.us] (Review)
-- Same normalized name: ESPN 6 [custom.espn6latinamerica] (Backup); ESPN 6 [custom.espn6latinamerica] (Sports); ESPN 6 [espn.us] (Review)
-- Same normalized name: G Series Drama [019de785-3995-7e6d-9338-21fd1417ccee] (Review); G Series Drama [gseriesdrama.bd] (Bangladesh)
-- Same normalized name: G TV [gazitv.bd] (Backup); G TV [gazitv.bd] (Bangladesh); G TV [gazitv.bd] (Review); Gazi TV [gazitv.bd@sd] (Review)
+- Same normalized name: ESPN 4 [custom.espn4latinamerica] (Backup); ESPN 4 [custom.espn4latinamerica] (Sports); ESPN 4 [espn.us] (Backup)
+- Same normalized name: ESPN 5 [custom.espn5latinamerica] (Backup); ESPN 5 [custom.espn5latinamerica] (Sports); ESPN 5 [espn.us] (Backup)
+- Same normalized name: ESPN 6 [custom.espn6latinamerica] (Backup); ESPN 6 [custom.espn6latinamerica] (Sports); ESPN 6 [espn.us] (Backup)
+- Same normalized name: G Series Drama [019de785-3995-7e6d-9338-21fd1417ccee] (Backup); G Series Drama [gseriesdrama.bd] (Bangladesh)
+- Same normalized name: G TV [gazitv.bd] (Backup); G TV [gazitv.bd] (Bangladesh); Gazi TV [gazitv.bd@sd] (Review)
 - Same normalized name: Maasranga TV [maasrangatv.bd] (Backup); Maasranga TV [maasrangatv.bd] (Bangladesh); Maasranga TV [maasrangatv.bd] (Review); Maasranga TV [maasrangatv.bd@sd] (Review)
-- Same normalized name: Matribhumi TV [custom.matribhumitv] (Review); Matribhumi TV [matribhumitv.bd] (Backup); Matribhumi TV [matribhumitv.bd] (Bangladesh)
+- Same normalized name: Matribhumi TV [custom.matribhumitv] (Backup); Matribhumi TV [matribhumitv.bd] (Backup); Matribhumi TV [matribhumitv.bd] (Bangladesh)
 - Same normalized name: ON Sports [onsports.vn@hd] (Sports); ON Sports+ [onsportsplus.vn@sd] (Sports)
 - Same normalized name: RTV [rtv.bd] (Backup); RTV [rtv.bd] (Bangladesh); RTV [rtv.bd@sd] (Review)
-- Same normalized name: Sony Entertainment [sony_entertainmaint_hd] (Backup); Sony Entertainment [sony_entertainmaint_hd] (Indian Entertainment); Sony Entertainment [sonyentertainmenttelevision.in@hd] (Review)
+- Same normalized name: Sony Entertainment [sony_entertainmaint_hd] (Backup); Sony Entertainment [sony_entertainmaint_hd] (Indian Entertainment); Sony Entertainment [sonyentertainmenttelevision.in@hd] (Backup)
 - Same normalized name: Sony Max [sonymax.in@hd] (Review); Sony Max [sonymax.in@sd] (Backup); Sony Max [sonymax.in@sd] (Indian Movies)
-- Same normalized name: Sony Sports Ten 3 [sonysportsten3.in] (Sports); Sony Sports Ten 3 [sonysportsten3hindi.in@sd] (Review)
+- Same normalized name: Sony Sports Ten 3 [sonysportsten3.in] (Review); Sony Sports Ten 3 [sonysportsten3hindi.in@sd] (Review)
 - Same normalized name: Star Plus [starplus.in] (Backup); Star Plus [starplus.in] (Indian Entertainment); Star Plus [starplus.in@hd] (Review)
 - Same normalized name: Zee Bangla [zeebangla.in@hd] (Backup); Zee Bangla [zeebangla.in@hd] (Indian Bangla); Zee Bangla [zeebangla.in@hd] (Review); Zee Bangla [zeebangla.in@sd] (Review)
 
@@ -130,7 +129,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### aakaashaath.in@sd (3 streams)
 - Aakaash Aath — Indian Bangla — https://tvsen5.aynaott.com/Wm9Lv2RjZGT6/index.m3u8
 - Aakaash Aath — Backup — https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8
-- Aakaash Aath — Review — https://cdn.pishow.tv/ott/live/969/master.m3u8
+- Aakaash Aath — Backup — https://cdn.pishow.tv/ott/live/969/master.m3u8
 ### aljazeera.qa (2 streams)
 - Al Jazeera — International — https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 - Al Jazeera — Backup — https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8
@@ -254,8 +253,8 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Bijoy TV — Bangladesh — https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8
 - Bijoy TV — Backup — https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
 ### biswabangla24.us@sd (2 streams)
-- Biswa Bangla 24 — Bangladesh — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8
-- Biswa Bangla 24 — Backup — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8
+- Biswa Bangla 24 — Review — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8
+- Biswa Bangla 24 — Review — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8
 ### boishakhitv.bd (4 streams)
 - Boishakhi TV — Bangladesh — https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
 - Boishakhi TV — Backup — https://iptvlive.ahmed-bd-org.workers.dev/boishakhi-tv-1/index.m3u8
@@ -266,7 +265,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Bollywood Masala — Backup — https://sofast-lg.vgcdn.net/sofastplayout/751631cf-7a0d-356e-676e-b84cfec03391_0_HLS/manifest.m3u8
 ### channel1.bd (2 streams)
 - Channel 1 — Bangladesh — http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8
-- Channel 1 — Review — https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=channel_1&sm=.m3u8
+- Channel 1 — Backup — https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=channel_1&sm=.m3u8
 ### channel16.bd (2 streams)
 - Channel 16 — Bangladesh — http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8
 - Channel 16 — Backup — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8
@@ -315,9 +314,6 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### custom.azantv (2 streams)
 - Azan TV — Religious — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/azantv.stream/tracks-v1a1/mono.m3u8
 - Azan TV — Backup — https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
-### custom.beinsports.qa (2 streams)
-- beIN SPORTS — Review — http://ua.online24.pm/play/1101/350B326FB34F4B8/video.m3u8
-- beIN SPORTS — Review — https://tvsen6.aynaott.com/beinsports/index.m3u8
 ### custom.beinsports1 (4 streams)
 - beIN SPORTS 1 — Sports — http://27.124.71.27/beIN_Sports_1/index.m3u8
 - beIN SPORTS 1 — Backup — http://s.only4.tv/5588/index.m3u8
@@ -335,7 +331,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Cricbuzz — Review — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
 ### custom.espn3 (2 streams)
 - ESPN 3 — Sports — http://45.167.1.136:8000/play/a02k
-- ESPN 3 — Review — http://181.78.197.59:8000/play/a081/index.m3u8
+- ESPN 3 — Backup — http://181.78.197.59:8000/play/a081/index.m3u8
 ### custom.espn4latinamerica (2 streams)
 - ESPN 4 — Sports — http://45.167.1.136:8000/play/a02l
 - ESPN 4 — Backup — http://181.78.49.113:9999/play/a07e/index.m3u8
@@ -396,7 +392,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - DD Arun Prabha — Backup — https://cdn.pishow.tv/ott/live/32/master.m3u8
 ### ddassam.in@sd (2 streams)
 - DD Assam — Indian Entertainment — https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
-- DD Assam — Review — https://fta.ektv.in/live/672/master.m3u8
+- DD Assam — Backup — https://fta.ektv.in/live/672/master.m3u8
 ### ddbangla.in@sd (5 streams)
 - DD Bangla — Indian Bangla — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index.m3u8
 - DD Bangla — Backup — https://cdn.pishow.tv/ott/live/37/master.m3u8
@@ -414,7 +410,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - DD Chhattisgarh — Backup — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/5078083881bc489ea14f4c85e7abe4d6/index.m3u8
 ### ddgirnar.in@sd (2 streams)
 - DD Girnar — Indian Entertainment — https://d2lk5u59tns74c.cloudfront.net/out/v1/558fdb9aebb54bb5bbbf0ced03686148/index.m3u8
-- DD Girnar — Backup — https://fta.ektv.in/live/368/master.m3u8
+- DD Girnar — Review — https://fta.ektv.in/live/368/master.m3u8
 ### ddgoa.in@sd (2 streams)
 - DD Goa — Indian Entertainment — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e5b9db1cc184406bb97159da2f120f91/index.m3u8
 - DD Goa — Backup — https://fta.ektv.in/live/367/master.m3u8
@@ -441,7 +437,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - DD National — Indian Entertainment — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8
 - DD National — Backup — https://fta.ektv.in/live/15/master.m3u8
 - DD National — Backup — https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8
-- DD National — Review — https://cdn.pishow.tv/ott/live/11/master.m3u8
+- DD National — Backup — https://cdn.pishow.tv/ott/live/11/master.m3u8
 ### ddodia.in@sd (3 streams)
 - DD Odia — Indian Entertainment — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ef4ea632b77a480ebd77106968aa99a9/index.m3u8
 - DD Odia — Backup — https://fta.ektv.in/live/384/master.m3u8
@@ -477,7 +473,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - DD Uttar Pradesh — Review — https://cdn.pishow.tv/ott/live/36/master.m3u8
 ### ddyadagiri.in@sd (3 streams)
 - DD Yadagiri — Indian Entertainment — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/c89fa6d6f5864ac29670d6f91cb7e32a/index.m3u8
-- DD Yadagiri — Review — https://fta.ektv.in/live/678/master.m3u8
+- DD Yadagiri — Backup — https://fta.ektv.in/live/678/master.m3u8
 - DD Yadagiri — Review — https://cdn.pishow.tv/ott/live/21/master.m3u8
 ### deentv.uk (3 streams)
 - Deen TV — Religious — https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
@@ -505,7 +501,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Dhoom Music — Backup — http://103.175.73.12:8080/live/378/378_0.m3u8
 - Dhoom Music — Backup — https://cdn.devm3u.top/server5/dhoom.m3u8
 - Dhoom Music — Backup — https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8
-- Dhoom Music — Review — https://cdn.pishow.tv/ott/live/1456/master.m3u8
+- Dhoom Music — Backup — https://cdn.pishow.tv/ott/live/1456/master.m3u8
 ### discoverpakistan.pk@sd (2 streams)
 - Discover Pakistan — Documentaries — https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 - Discover Pakistan — Backup — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/discoverpakistan.stream/playlist.m3u8
@@ -563,9 +559,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - ESPN — Backup — http://205.235.6.29:8000/play/a0zf/index.m3u8
 - ESPN — Backup — http://212.5.144.156:8080/espn/index.m3u8
 - ESPN — Backup — http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-- ESPN 4 — Review — https://s2.bufaloweb.com/bufalo6/index.m3u8
-- ESPN 5 — Review — https://s2.bufaloweb.com/bufalo7/index.m3u8
-- ESPN 6 — Review — https://s2.bufaloweb.com/bufalo8/index.m3u8
+- ESPN 4 — Backup — https://s2.bufaloweb.com/bufalo6/index.m3u8
+- ESPN 5 — Backup — https://s2.bufaloweb.com/bufalo7/index.m3u8
+- ESPN 6 — Backup — https://s2.bufaloweb.com/bufalo8/index.m3u8
 ### etvbeats.in@hd (2 streams)
 - ETV Beats — Indian Music — https://jmp2.uk/stvp-IN4900002RV
 - ETV Beats — Backup — https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
@@ -596,7 +592,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - G TV — Bangladesh — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
 - G TV — Backup — https://app.ncare.live/live-orgin/gazibdz.stream/playlist.m3u8
 - G TV — Backup — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8
-- G TV — Review — https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8
+- G TV — Backup — https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8
 ### getfactual.us (2 streams)
 - Get Factual — Documentaries — https://d1nhni5l2n8hjt.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rzh07me7cf8x7/gf.m3u8
 - Get Factual — Backup — https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
@@ -610,7 +606,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Goldmines — Backup — https://cdn.pishow.tv/ott/live/1459/master.m3u8
 - Goldmines — Backup — https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
 - Goldmines — Backup — https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
-- Goldmines — Backup — https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
+- Goldmines — Review — https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
 ### goldminesaction.in (2 streams)
 - Goldmines Action — Indian Movies — https://mumt03.tangotv.in/Dsly5z3HGOLDMINESACTION/index.m3u8
 - Goldmines Action — Backup — https://fta.ektv.in/live/584/master.m3u8
@@ -737,9 +733,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Makkah TV — Backup — https://media2.streambrothers.com:1936/8122/8122/chunklist_w1247854077.m3u8
 ### manoranjangrand.in (4 streams)
 - Manoranjan Grand — Indian Entertainment — https://mumt06.tangotv.in/qYyB8fXVMANORANJANGRAND/index.m3u8
-- Manoranjan Grand — Backup — https://cdn.pishow.tv/ott/live/1011/master.m3u8
 - Manoranjan Grand — Backup — https://streams.tangotv.in/MANORANJANGRAND/ORIGIN/index.m3u8
 - Manoranjan Grand — Backup — http://103.175.73.12:8080/live/19/19_0.m3u8
+- Manoranjan Grand — Review — https://cdn.pishow.tv/ott/live/1011/master.m3u8
 ### manoranjanmovies.in@sd (3 streams)
 - Manoranjan Movies — Indian Movies — https://mumt04.tangotv.in/m18aqlK4MANORANJANMOVIES/index.m3u8
 - Manoranjan Movies — Backup — https://fta.ektv.in/live/47/47_0.m3u8
@@ -766,7 +762,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### medinalive.bd (3 streams)
 - Medina Live — Religious — https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
 - Medina Live — Backup — http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/playlist.m3u8
-- Medina Live — Review — http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
+- Medina Live — Backup — http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
 ### metv.bd (2 streams)
 - ME TV — Bangladesh — https://iptvbd.live/metv1080/1080.m3u8
 - ME TV — Backup — https://iptvlive.ahmed-bd-org.workers.dev/me-tv-1/index.m3u8
@@ -994,12 +990,12 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Retro Music TV — International — https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
 - Retro Music TV — Backup — http://stream.mediawork.cz/retrotv//retrotvHQ1/playlist.m3u8
 ### rongeentv.in@sd (6 streams)
-- Rongeen TV — Indian Bangla — https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
+- Rongeen TV — Kids — https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
 - Rongeen TV — Backup — https://fta.ektv.in/live/202/master.m3u8
 - Rongeen TV — Backup — https://mumbai-edge.smartplaytv.in/RongeenTV/index.m3u8
 - Rongeen TV — Backup — https://mumt05.tangotv.in/87NeALx2RONGEENTV/index.m3u8
 - Rongeen TV — Backup — https://stream.ottlive.co.in/rongeentv/index.m3u8
-- Rongeen TV — Review — https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
+- Rongeen TV — Backup — https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
 ### rplusgold.in@sd (6 streams)
 - R Plus Gold — Indian Bangla — https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8
 - R Plus Gold — Backup — http://103.175.73.12:8080/live/198/198_0.m3u8
@@ -1017,7 +1013,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Ruposhi Bangla — Indian Bangla — https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/index.m3u8
 - Ruposhi Bangla — Backup — http://103.175.73.12:8080/live/664/664_0.m3u8
 - Ruposhi Bangla — Backup — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:rupashibangla.smil/playlist.m3u8
-- Ruposhi Bangla — Review — https://cdn.pishow.tv/ott/live/1039/master.m3u8
+- Ruposhi Bangla — Backup — https://cdn.pishow.tv/ott/live/1039/master.m3u8
 ### sanandatv.in (3 streams)
 - Sananda — Indian Bangla — http://27.124.71.27/Sun_Bangla/index.m3u8
 - Sananda — Backup — http://115.187.41.216:8080/hls/sanandatv/index.m3u8
@@ -1119,10 +1115,10 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - SRK — Backup — https://srktv.net/srktvhls/cdnlive_srktv.m3u8
 ### starjalsha.in@hd (3 streams)
 - Star Jalsha — Indian Bangla — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-- Star Jalsha — Review — https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8
+- Star Jalsha — Backup — https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8
 - Star Jalsha — Review — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/58.m3u8
 ### starmovies.in@hd (2 streams)
-- Star Movies — Indian Movies — http://rgkkw.live/live/[REDACTED]/[REDACTED]/98842.ts
+- Star Movies — International — http://rgkkw.live/live/[REDACTED]/[REDACTED]/98842.ts
 - Star Movies — Review — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/54.m3u8
 ### starplus.in (2 streams)
 - Star Plus — Indian Entertainment — https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
@@ -1221,9 +1217,11 @@ None.
 ## Potential Near-Duplicate Primary Names (Review Only)
 
 - Apna Punjab TV (Canada) [apnapunjabtv.ca@sd] (Indian Entertainment); Apna Punjab TV (India) [apnapunjabtv.in@sd] (Indian Entertainment)
+- MBC [mbcbollywood.ae] (International); MBC TV [mbctv.in@sd] (Indian Entertainment)
 - MyTime Movie Network [mytimemovienetworkeast.us@sd] (International); MyTime Movie Network (Brazil) [mytimemovienetwork.br] (International)
 - ON Sports [onsports.vn@hd] (Sports); ON Sports+ [onsportsplus.vn@sd] (Sports)
 - Quran [custom.quran] (Religious); Quran TV [qurantv.iq] (Religious)
+- Sananda [sanandatv.in] (Indian Bangla); Sananda TV [custom.sananda-tv] (Indian Bangla)
 - Sport (Slovakia) [sport.sk@sd] (Sports); Sport TV [custom.sporttv] (Sports)
 - Sport 1 [sport1.intl] (Sports); Sport 1 (Hungary) [custom.sport1hungary] (Sports); Sport1 (Czech Republic) [sport1.cz@sd] (Sports)
 - Sport 2 [sport2.intl] (Sports); Sport 2 (Hungary) [custom.sport2hungary] (Sports); Sport 2 (Ukraine) [sport2.ua@sd] (Sports); Sport2 (Czech Republic) [sport2.cz@sd] (Sports)
@@ -1236,21 +1234,56 @@ None.
 
 ## Primary Channel-Number Sequence (Review Only)
 
-- **Channel 9** — expected channel number a number above 17, found 16
+- **Ananda TV** — expected channel number a number above 1014, found 2
+- **Bangla TV** — expected channel number a number above 1003, found 8
+- **Channel S UK** — expected channel number a number above 996, found 21
+- **Desh TV** — expected channel number a number above 997, found 26
 - **Jago News 24** — expected channel number a number above 984, found 40
+- **Maasranga TV** — expected channel number a number above 1004, found 43
+- **Shikor TV Canada** — expected channel number a number above 998, found 61
+- **TBN 24 USA** — expected channel number a number above 1013, found 65
+- **DD Bangla** — expected channel number a number above 1005, found 75
+- **Sangeet Bangla** — expected channel number a number above 1015, found 92
 - **Colors Cineplex** — expected channel number a number above 985, found 116
-- **Public Movies** — expected channel number a number above 986, found 152
 - **Thalaa TV** — expected channel number a number above 987, found 167
+- **NH BollyRaga** — expected channel number a number above 1016, found 205
+- **DD Bihar** — expected channel number a number above 1007, found 275
+- **Manoranjan Grand** — expected channel number a number above 1017, found 334
 - **RK TV** — expected channel number a number above 364, found 64
 - **Utsav Plus** — expected channel number a number above 989, found 394
-- **Türkmenistan Sport** — expected channel number a number above 607, found 602
+- **ACC Digital Network** — expected channel number a number above 1008, found 429
+- **ACI Sport TV** — expected channel number a number above 1009, found 431
+- **Arena4** — expected channel number a number above 1011, found 434
+- **AYM Sports** — expected channel number a number above 1012, found 437
+- **beIN SPORTS 1** — expected channel number a number above 1018, found 440
+- **ESPN 3** — expected channel number a number above 474, found 469
+- **L'Equipe** — expected channel number a number above 508, found 507
+- **M Sports** — expected channel number a number above 510, found 509
+- **Match! Premier** — expected channel number a number above 516, found 514
+- **Sport1 (Czech Republic)** — expected channel number a number above 999, found 579
+- **Sport 1 (Hungary)** — expected channel number a number above 579, found 574
+- **Sport2 (Czech Republic)** — expected channel number a number above 1000, found 580
+- **Sport 2 (Hungary)** — expected channel number a number above 580, found 575
+- **Sport (Slovakia)** — expected channel number a number above 581, found 573
 - **Vía X Sport** — expected channel number a number above 613, found 611
+- **30A Music** — expected channel number a number above 626, found 623
 - **GREAT! Movies** — expected channel number a number above 990, found 668
 - **Magic TV** — expected channel number a number above 991, found 688
-- **Ócko** — expected channel number a number above 799, found 727
+- **MBC** — expected channel number a number above 689, found 143
+- **Mi Musica Reggaeton** — expected channel number a number above 1019, found 692
+- **Movies Thriller** — expected channel number a number above 1020, found 699
+- **Ócko** — expected channel number a number above 731, found 727
+- **Sony Movies** — expected channel number a number above 752, found 161
+- **Stingray Classic Rock** — expected channel number a number above 1006, found 755
+- **TVS Music Network** — expected channel number a number above 1021, found 775
+- **V Classic TV** — expected channel number a number above 781, found 780
+- **VIVA Russia** — expected channel number a number above 1022, found 792
+- **History & Warfare Now** — expected channel number a number above 833, found 829
+- **Rongeen TV** — expected channel number a number above 917, found 89
 - **Hadi TV 1** — expected channel number a number above 992, found 951
 - **Iqra Bangla** — expected channel number a number above 993, found 957
-- **Sharjah Radio Quran** — expected channel number a number above 995, found 978
+- **Qatar Quran TV** — expected channel number a number above 1002, found 973
+- **Saudi Quran** — expected channel number a number above 1023, found 977
 
 ## Malformed EXTINF Entries
 
@@ -1259,25 +1292,7 @@ None.
 ## Ordering
 
 Category block order: OK.
-- **Bangladesh** — **Channel 9** appears after **Channel 16**
-- **Bangladesh** — **Channel S** appears after **Vision 24**
-- **Bangladesh** — **Ayna TV** appears after **SA TV**
-- **Indian Bangla** — **Colors Bangla** appears after **Zee Bangla**
-- **Indian Movies** — **Star Movies** appears after **Zee Cinema**
-- **Indian Entertainment** — **DD Bharati** appears after **Zingabad**
-- **Sports** — **ESPN2** appears after **ESPN 7**
-- **Sports** — **L1 Max** appears after **L'Equipe**
-- **Sports** — **M4 Sport** appears after **M Sports**
-- **Sports** — **Match4** appears after **Match! Ultra**
-- **Sports** — **Sport 1 (Hungary)** appears after **Sport (Slovakia)**
-- **Sports** — **Sport1 (Czech Republic)** appears after **Sport TV**
-- **Sports** — **Türkmenistan Sport** appears after **TyC Sports USA**
-- **Sports** — **Sport 1** appears after **Xtrem Sports**
-- **International** — **4 Kurd** appears after **360TuneBox**
-- **International** — **V2 Beat** appears after **V Classic TV**
-- **International** — **Ócko** appears after **ZICO TV**
-- **Documentaries** — **History2** appears after **History TV18 Hindi**
-- **Religious** — **Peace TV English** appears after **Zainabia Channel**
+Primary-category alphabetical/channel-number order: OK.
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
 
 ## Suspicious URLs
@@ -1312,16 +1327,15 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 - **Independent TV** — Bangladesh — http://premiumtvs.space/live/[REDACTED]/[REDACTED]/423.ts
 - **Colors Bangla** — Indian Bangla — http://premiumtvs.space:80/live/[REDACTED]/[REDACTED]/98882.ts
-- **Star Movies** — Indian Movies — http://rgkkw.live/live/[REDACTED]/[REDACTED]/98842.ts
 - **BEIN SPORTS 4** — Sports — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78381.ts
 - **BEIN SPORTS 5** — Sports — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78382.ts
 - **beIN Sports 7** — Sports — https://rgkkw.live/live/[REDACTED]/[REDACTED]/652316.ts
 - **Cricbuzz** — Sports — http://rgkkw.live/live/[REDACTED]/[REDACTED]/2494.ts
 - **Fox Sports 501** — Sports — https://rgkkw.live/live/[REDACTED]/[REDACTED]/4748.ts
 - **SKY SPORTS** — Sports — https://rgkkw.live/live/[REDACTED]/[REDACTED]/581307.ts
-- **Sony Sports Ten 3** — Sports — http://rgkkw.live:8080/live/[REDACTED]/[REDACTED]/98863.ts
 - **Star Sports Select 2** — Sports — https://rgkkw.live/live/[REDACTED]/[REDACTED]/148801.ts
 - **Ten Sports** — Sports — https://rgkkw.live/live/[REDACTED]/[REDACTED]/98.ts
+- **Star Movies** — International — http://rgkkw.live/live/[REDACTED]/[REDACTED]/98842.ts
 - **beIN SPORTS 3** — Backup — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/89342.ts
 - **beIN SPORTS 6** — Backup — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78383.ts
 - **Nexus TV** — Backup — http://premiumtvs.space/live/[REDACTED]/[REDACTED]/411.ts
@@ -1330,10 +1344,11 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 - **Zee Action** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/967.ts
 - **Zee Anmol** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/203.ts
 - **Zee Bangla** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/98881.ts
+- **Sony Sports Ten 3** — Review — http://rgkkw.live:8080/live/[REDACTED]/[REDACTED]/98863.ts
 
 ## Logo Integrity
 
-- Healthy/local references: **1619**
+- Healthy/local references: **1617**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1341,16 +1356,13 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
 - **Heritage+** [custom.heritage] — Documentaries — missing — (missing logo reference)
-- **Xplore** [custom.xplore] — Documentaries — missing — (missing logo reference)
-- **Mattel Jr.** [custom.matteljr] — Kids — missing — (missing logo reference)
-- **Al-Ataba Al-Alawiya Quran TV** [custom.alatabaalalawiyaqurantv] — Religious — missing — (missing logo reference)
 
 ## Missing Logos in Discovery Queues
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **4**
+- missing: **1**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

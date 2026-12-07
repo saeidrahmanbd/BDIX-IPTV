@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-07T05:05:20+00:00**
-IPTV-Playlist.m3u SHA-256: **574f128bfaecc6ac6cfec7aea631bc783d9b8e7e986eb71adb8e10e25662eb86**
+Generated: **2026-12-07T08:54:42+00:00**
+IPTV-Playlist.m3u SHA-256: **2ad7edab42a7ce1c1e0fc6974a683f1b7db97921b211bbe3d0c089d171723e35**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -22,16 +22,16 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1623 |
-| Reachable | 1478 |
-| Failed this check | 145 |
+| Streams tested | 1618 |
+| Reachable | 1464 |
+| Failed this check | 154 |
 | Persistent failures (3+ consecutive) | 22 |
 
 ### Persistent failures
 
 - **8XM** — Review — consecutive failed days: **8** — HTTP 404
 - **AMN TV** — Review — consecutive failed days: **11** — HTTP 404
-- **ATN Music** — Review — consecutive failed days: **8** — HTTP 500
+- **ATN Music** — Review — consecutive failed days: **8** — HTTP 404
 - **Bollywood** — Review — consecutive failed days: **7** — HTTP 404
 - **CCTV Kunnamkulam** — Review — consecutive failed days: **5** — HTTP 404
 - **Channel 52** — Review — consecutive failed days: **3** — HTTP 404
@@ -48,7 +48,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Punjabi TV** — Review — consecutive failed days: **3** — HTTP 404
 - **Punjabi TV** — Review — consecutive failed days: **3** — HTTP 404
 - **Rupashi Bangla TV** — Review — consecutive failed days: **7** — HTTP 404
-- **Sangeet Bangla** — Review — consecutive failed days: **5** — 206
+- **Sangeet Bangla** — Review — consecutive failed days: **5** — HTTP 404
 - **Thanima** — Review — consecutive failed days: **3** — HTTP 404
 - **Zee Bangla** — Review — consecutive failed days: **9** — HTTP 404
 
@@ -107,16 +107,15 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 |---|---|---|---|
 | Independent TV | Bangladesh | premiumtvs.space | /live/[REDACTED]/[REDACTED]/423.ts |
 | Colors Bangla | Indian Bangla | premiumtvs.space:80 | /live/[REDACTED]/[REDACTED]/98882.ts |
-| Star Movies | Indian Movies | rgkkw.live | /live/[REDACTED]/[REDACTED]/98842.ts |
 | BEIN SPORTS 4 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78381.ts |
 | BEIN SPORTS 5 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78382.ts |
 | beIN Sports 7 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/652316.ts |
 | Cricbuzz | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/2494.ts |
 | Fox Sports 501 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/4748.ts |
 | SKY SPORTS | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/581307.ts |
-| Sony Sports Ten 3 | Sports | rgkkw.live:8080 | /live/[REDACTED]/[REDACTED]/98863.ts |
 | Star Sports Select 2 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/148801.ts |
 | Ten Sports | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/98.ts |
+| Star Movies | International | rgkkw.live | /live/[REDACTED]/[REDACTED]/98842.ts |
 | beIN SPORTS 3 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/89342.ts |
 | beIN SPORTS 6 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78383.ts |
 | Nexus TV | Backup | premiumtvs.space | /live/[REDACTED]/[REDACTED]/411.ts |
@@ -125,6 +124,7 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | Zee Action | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/967.ts |
 | Zee Anmol | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/203.ts |
 | Zee Bangla | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
+| Sony Sports Ten 3 | Review | rgkkw.live:8080 | /live/[REDACTED]/[REDACTED]/98863.ts |
 
 ## Proxy / Worker-Host Routes
 

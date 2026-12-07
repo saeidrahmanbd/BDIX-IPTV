@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-07T05:05:32+00:00**
+Generated: **2026-12-07T08:54:55+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **574f128bfaecc6ac6cfec7aea631bc783d9b8e7e986eb71adb8e10e25662eb86**
-- International-Playlist.m3u SHA-256: **3ba01195d3ccae4fce58afa09db88777fc2a723bf92a4d85e1b128b66dc986f9**
+- IPTV-Playlist.m3u SHA-256: **2ad7edab42a7ce1c1e0fc6974a683f1b7db97921b211bbe3d0c089d171723e35**
+- International-Playlist.m3u SHA-256: **55b463c83e65bd1f77e787c744ecaa510a81fb7346cc60ad6bebca3df96bf460**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 100 | 1 | 1522 |
-| International-Playlist.m3u | 0 | 1055 | 0 | 3078 |
+| IPTV-Playlist.m3u | 0 | 102 | 1 | 1515 |
+| International-Playlist.m3u | 0 | 1055 | 0 | 3106 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4600**
+- Logos needing attribution review: **4621**
 - Unofficial fallback logos: **1**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4600 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4621 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -78,7 +78,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | Local asset | Channel identity | tvg-id |
 |---|---|---|
 | amar-bangla.png | Amar Bangla | AamarBangla.in |
-| amar-bangla.png | Amar Bangla | amarbangla.bd |
+| amar-bangla.png | Amar Bangla Ind | amarbangla.bd |
 | atn-bangla.png | ATN Bangla | ATNBangla.bd |
 | atn-bangla.png | ATN Bangla | ATNBangla.bd@SD |
 | atv.png | Kiss Kiss Italia TV | ATV |
