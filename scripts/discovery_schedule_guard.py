@@ -165,7 +165,7 @@ def is_active_production_run(
             return False
         jobs = (
             client.workflow_run_jobs(int(run["id"]))
-            if client is not None and run.get("id") is not None
+            if client is not None and hasattr(client, "workflow_run_jobs") and run.get("id") is not None
             else run.get("jobs", [])
         )
         required_job = REQUIRED_JOB_BY_WORKFLOW.get(str(workflow_file or ""), "discover")
