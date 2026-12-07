@@ -1,21 +1,21 @@
 # IPTV Playlist Metadata Backfill
 
-Generated: **2026-12-06T04:30:12+00:00**
+Generated: **2026-12-07T11:52:58+00:00**
 
 Status: **PASS**
 Sources: https://iptv-org.github.io/api/channels.json + https://iptv-org.github.io/api/feeds.json + controlled playlist category defaults
-Before playlist SHA-256: **e73127f9d3647f3527797717b190e573b35246a7dcf078eb14efe80559c96e5e**
-After playlist SHA-256: **e73127f9d3647f3527797717b190e573b35246a7dcf078eb14efe80559c96e5e**
-- Exact catalogue IDs matched: **645**
+Before playlist SHA-256: **d1c45069e76415c3afbd54f5d3691f0f4a1db970697f0c5baeec5fcd14b4cf96**
+After playlist SHA-256: **1f1fdd00a6a3a69e63a79e9f9c2244f1194285e274a3c6068489123f43918864**
+- Exact catalogue IDs matched: **639**
 - Entries updated: **0**
 - tvg-country fields filled: **0**
 - tvg-country fields corrected from exact overrides: **0**
 - tvg-language fields filled: **0**
 - tvg-language fields corrected from exact overrides: **0**
-- Category fallback entries: **415**
+- Category fallback entries: **413**
 - Language source: **iptv-org channel/feed metadata, exact-ID primary inheritance, explicit channel overrides, then undetermined**
 - Active and Backup entries with required metadata gaps: **0**
-- Active and Backup entries with country intentionally unresolved (no reliable source): **25**
+- Active and Backup entries with country intentionally unresolved (no reliable source): **0**
 
 ## Remaining active / Backup metadata gaps
 
@@ -27,28 +27,4 @@ After playlist SHA-256: **e73127f9d3647f3527797717b190e573b35246a7dcf078eb14efe8
 
 | Group | Channel | tvg-id |
 |---|---|---|
-| Sports | Chrono | Chrono.intl |
-| Sports | DIRECTV Sports | custom.directvsports |
-| Sports | DSports 1 | DSports1.sports |
-| Sports | Eliminatorias CONCACAF | custom.eliminatoriasconcacaf |
-| Sports | ESPN 3 | custom.espn3 |
-| Sports | ESPN 4 | custom.espn4latinamerica |
-| Sports | ESPN 5 | custom.espn5latinamerica |
-| Sports | ESPN 6 | custom.espn6latinamerica |
-| Sports | ESPN 7 | custom.espn7 |
-| Sports | ESPN S2 | ESPNS2.sports |
-| Sports | TUDN | custom.tudn |
-| International | Best Thriller TV | BestThrillerTV.intl |
-| International | Horror TV | HorrorTV.intl |
-| International | Kung Fu+ | KungFuPlus.intl |
-| International | Music Reload | custom.musicreload |
-| International | Music Time | custom.musictime |
-| International | Outer Vision TV | OuterVisionTV.intl |
-| International | Sci-Fi World | SciFiWorld.intl |
-| Documentaries | Escape TV | 672a67138e0fe64b11195701 |
-| Backup | ESPN 4 | custom.espn4latinamerica |
-| Backup | ESPN 5 | custom.espn5latinamerica |
-| Backup | ESPN 5 | custom.espn5latinamerica |
-| Backup | ESPN 6 | custom.espn6latinamerica |
-| Backup | ESPN 6 | custom.espn6latinamerica |
-| Backup | ESPN 7 | custom.espn7 |
+| — | — | — |

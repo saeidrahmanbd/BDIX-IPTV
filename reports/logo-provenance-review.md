@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-07T11:47:38+00:00**
+Generated: **2026-12-07T11:55:07+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **85a6b41f1f40417ec725559bac8b46c0b4aaeff4ea63564d2a511d83af86b481**
-- International-Playlist.m3u SHA-256: **b7cfcff52a6c9fbe60fcb0cdd172baaf13e9011aba9f00a0099535d3c200ea57**
+- IPTV-Playlist.m3u SHA-256: **1f1fdd00a6a3a69e63a79e9f9c2244f1194285e274a3c6068489123f43918864**
+- International-Playlist.m3u SHA-256: **6efcb59147eeaebc111b791968dbc0ab795c17776c826ce65c861281984c5e3b**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 108 | 1 | 1536 |
+| IPTV-Playlist.m3u | 0 | 106 | 1 | 1538 |
 | International-Playlist.m3u | 0 | 1075 | 0 | 3086 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4622**
+- Logos needing attribution review: **4624**
 - Unofficial fallback logos: **1**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4622 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4624 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -149,8 +149,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | setanta-sports-1-eurasia.png | Setanta Sports | custom.setantasports |
 | setanta-sports-1-eurasia.png | Setanta Sports 1 | custom.setantasports1 |
 | setanta-sports-1-eurasia.png | Setanta Sports 3 | custom.setantasports3 |
-| sony-entertainment-tv.png | Sony Entertainment | SonyEntertainmentTelevision.in@HD |
-| sony-entertainment-tv.png | Sony Entertainment | sony_entertainmaint_hd |
 | sony-max.png | Sony Max | SonyMax.in@HD |
 | sony-max.png | Sony Max | SonyMax.in@SD |
 | sony-sports-ten-3-hindi.png | Sony Sports Ten 3 | SonySportsTen3.in |

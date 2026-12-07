@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-07T11:50:38+00:00**
+Generated: **2026-12-07T11:53:28+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **85a6b41f1f40417ec725559bac8b46c0b4aaeff4ea63564d2a511d83af86b481**
-- International-Playlist.m3u SHA-256: **b7cfcff52a6c9fbe60fcb0cdd172baaf13e9011aba9f00a0099535d3c200ea57**
+- IPTV-Playlist.m3u SHA-256: **1f1fdd00a6a3a69e63a79e9f9c2244f1194285e274a3c6068489123f43918864**
+- International-Playlist.m3u SHA-256: **6efcb59147eeaebc111b791968dbc0ab795c17776c826ce65c861281984c5e3b**
 
 ## Summary
 
@@ -1363,7 +1363,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Lego Channel | lego-channel-1080p.png | Kids |
 | IPTV-Playlist.m3u | LooLoo Kids TV | looloo-kids-tv-db6956ffa1f60c1b4d8b.png | Kids |
 | IPTV-Playlist.m3u | MeTV Toons | me-tv-toons-us.png | Kids |
-| IPTV-Playlist.m3u | Nick Jr. CEE | nick-jr-poland-a865fd62c7.png | Kids |
+| IPTV-Playlist.m3u | Nick Jr CEE | nick-jr-poland-a865fd62c7.png | Kids |
 | IPTV-Playlist.m3u | Nickelodeon Arabia | nickelodeon-9bff2e9298cee7d7f2d6.png | Kids |
 | IPTV-Playlist.m3u | Nickelodeon Germany | nickelodeon-9bff2e9298cee7d7f2d6.png | Kids |
 | IPTV-Playlist.m3u | Nickelodeon Latin America | nickelodeon-9bff2e9298cee7d7f2d6.png | Kids |
@@ -1456,7 +1456,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Channel I | channel-i.png | Backup |
 | IPTV-Playlist.m3u | Channel I | channel-i.png | Backup |
 | IPTV-Playlist.m3u | Channel I | channel-i.png | Backup |
-| IPTV-Playlist.m3u | Channel S | channel-s.png | Backup |
+| IPTV-Playlist.m3u | Channel S | channel-s-bangladesh.png | Backup |
 | IPTV-Playlist.m3u | Channel S | channel-s-bangladesh.png | Backup |
 | IPTV-Playlist.m3u | Channel S | channel-s-bangladesh.png | Backup |
 | IPTV-Playlist.m3u | Channel S UK | channel-s-uk.png | Backup |

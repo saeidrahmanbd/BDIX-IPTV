@@ -1,7 +1,7 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-07T11:47:26+00:00**
-IPTV-Playlist.m3u SHA-256: **85a6b41f1f40417ec725559bac8b46c0b4aaeff4ea63564d2a511d83af86b481**
+Generated: **2026-12-07T11:54:47+00:00**
+IPTV-Playlist.m3u SHA-256: **1f1fdd00a6a3a69e63a79e9f9c2244f1194285e274a3c6068489123f43918864**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
@@ -163,7 +163,7 @@ These streams are not automatically removed. URL credentials, user information a
 | MBC 3 USA | Kids | credential-bearing route pattern (values redacted) | `https://shd-gcp-live.edgenextcdn.net/live/REDACTED/REDACTED/index.m3u8` |
 | Minimax | Kids | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/minimax_hun/index.m3u8` |
 | Minimax CEE | Kids | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/test_minimax/playlist.m3u8` |
-| Nick Jr. CEE | Kids | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/nick_junior_hun/index.m3u8` |
+| Nick Jr CEE | Kids | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/nick_junior_hun/index.m3u8` |
 | Nicktoons CEE | Kids | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/test_nicktoons/playlist.m3u8` |
 | RiC today | Kids | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/test_ric_international_avc_25p/playlist.m3u8` |
 | TV2 Kids | Kids | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/tv2_kids/index.m3u8` |

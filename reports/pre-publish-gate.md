@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-07T11:46:10+00:00**
-Source playlist SHA-256: **85a6b41f1f40417ec725559bac8b46c0b4aaeff4ea63564d2a511d83af86b481**
+Generated: **2026-12-07T11:53:31+00:00**
+Source playlist SHA-256: **1f1fdd00a6a3a69e63a79e9f9c2244f1194285e274a3c6068489123f43918864**
 
 Status: **PASS**
 
@@ -24,7 +24,7 @@ Status: **PASS**
 - Primary channel-number sequence issues (non-blocking; existing row order is protected): **51**
 - Numbered review entries: **0**
 - Same-ID metadata name conflicts: **0**
-- Orphan Backup entries: **4**
+- Orphan Backup entries: **3**
 - Active rows with incomplete required metadata: **1**
 - tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **28**
@@ -36,7 +36,7 @@ Status: **PASS**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
 - Entries removed this run: **0**
-- Entries modified this run: **0**
+- Entries modified this run: **4**
 
 ## Protected-queue policy
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
@@ -57,7 +57,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- orphan Backup entries awaiting owner review: 4
+- orphan Backup entries awaiting owner review: 3
 - active entries with incomplete identity/country/logo metadata: 1
 - entries missing tvg-language: 28
 - raw resolution/geoblock tags in channel names: 27

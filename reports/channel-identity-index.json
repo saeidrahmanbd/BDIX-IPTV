@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T11:47:26+00:00",
+  "generated": "2026-12-07T11:54:47+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -3575,7 +3575,7 @@
     },
     "custom.matteljr": {
       "names": [
-        "Mattel Jr."
+        "Mattel Jr"
       ],
       "ids": [
         "custom.matteljr"
@@ -3841,7 +3841,7 @@
     },
     "custom.nickjr": {
       "names": [
-        "Nick Jr."
+        "Nick Jr"
       ],
       "ids": [
         "custom.nickjr"
@@ -3855,7 +3855,7 @@
     },
     "custom.nickjrcee": {
       "names": [
-        "Nick Jr. CEE"
+        "Nick Jr CEE"
       ],
       "ids": [
         "custom.nickjrcee"
@@ -4445,7 +4445,7 @@
     },
     "custom.untoldstoriesoftheer": {
       "names": [
-        "Untold Stories of the E.R."
+        "Untold Stories of the E R"
       ],
       "ids": [
         "custom.untoldstoriesoftheer"
@@ -12292,9 +12292,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "sony_max_2": {
       "names": [
@@ -12352,20 +12352,6 @@
       ],
       "streams": 3,
       "primary": 2,
-      "backup": 1
-    },
-    "sonyentertainmenttelevision": {
-      "names": [
-        "Sony Entertainment"
-      ],
-      "ids": [
-        "sonyentertainmenttelevision.in@hd"
-      ],
-      "groups": [
-        "Backup"
-      ],
-      "streams": 1,
-      "primary": 0,
       "backup": 1
     },
     "sonykalhindi": {
