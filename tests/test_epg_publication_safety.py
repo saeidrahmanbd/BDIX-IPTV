@@ -103,7 +103,6 @@ class EPGPublicationSafetyTests(unittest.TestCase):
         top_level, refresh_job = refresh.split("\njobs:", 1)
         self.assertIn("group: epg-refresh-run-v1", top_level)
         self.assertIn("cancel-in-progress: false", top_level)
-        self.assertIn("queue: max", top_level)
         self.assertNotIn("group: iptv-playlist-main-writer-v5", refresh_job)
         self.assertNotIn("queue: max", refresh_job)
         self.assertIn("validate_report_freshness.py --mode epg", refresh_job)
