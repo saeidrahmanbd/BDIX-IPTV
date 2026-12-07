@@ -83,7 +83,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             for line in updated if line.startswith("#EXTINF:")
         ]
         self.assertEqual(groups, ["Review", "Review", "Later"])
-        self.assertEqual(updated.count('group-title="Review"'), 2)
+        self.assertEqual(sum('group-title="Review"' in line for line in updated), 2)
         self.assertLess(updated.index("https://example.org/existing-review.m3u8"),
                         updated.index("https://example.org/new-hold.m3u8"))
         self.assertLess(updated.index("https://example.org/new-hold.m3u8"),
