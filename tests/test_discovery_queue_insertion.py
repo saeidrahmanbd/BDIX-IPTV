@@ -78,7 +78,7 @@ class DiscoveryQueueInsertionTests(unittest.TestCase):
             *row("Backup One", "Backup", "https://example.org/backup.m3u8"),
             *row("Review Two", "Review", "https://example.org/review2.m3u8"),
         ]
-        with self.assertRaisesRegex(SystemExit, "already split"):
+        with self.assertRaisesRegex(SystemExit, "before discovery"):
             discovery.insert_queue_rows(
                 original, "New Channels",
                 row("New Candidate", "New Channels", "https://example.org/new.m3u8"),
