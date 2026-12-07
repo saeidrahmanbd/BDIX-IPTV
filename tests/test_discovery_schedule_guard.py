@@ -130,7 +130,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         def fake_request(method, path, payload=None):
             calls.append(path)
             import re
-            page = int(re.search(r"[?&]page=(\\d+)", path).group(1))
+            page = int(re.search(r"[?&]page=(\d+)", path).group(1))
             count = min(100, 350 - (page - 1) * 100)
             runs = [{"id": (page - 1) * 100 + i, "status": "completed"} for i in range(count)]
             if page == 1:
