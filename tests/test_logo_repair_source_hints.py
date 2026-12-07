@@ -12,6 +12,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import repair_playlist_logos as logo_repair
 import logo_source_catalog as logo_source_catalog
 
+
+class LogoRepairSourceTests(unittest.TestCase):
     def test_samsung_channel_logos_use_exact_region_ids_and_official_cdn_assets(self):
         expected = {
             "Xplore": "INBA4900023QJ_20220427T054726SQUARE.png_20220427054727.png",
@@ -26,8 +28,6 @@ import logo_source_catalog as logo_source_catalog
                 self.assertTrue(hint["page"])
                 self.assertTrue(hint["license"])
 
-
-class LogoRepairSourceTests(unittest.TestCase):
     @patch("logo_source_catalog.fetch_bytes")
     def test_find_page_logo_parses_img_attributes(self, fetch_bytes):
         fetch_bytes.return_value = (
