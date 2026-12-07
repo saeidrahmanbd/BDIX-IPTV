@@ -7,48 +7,27 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-12-07 — `IPTV-Playlist.m3u`
 
-- New channel identities: **22**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **28 / 0**
+- New channel identities: **0**
+- Channel identities removed: **1**
+- Stream URLs added / removed: **0 / 1**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **28**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Added channel identities (up to 10):
-- NAN TV (720p)
-- Channel WIN (720p)
-- Citi Channel Online (720p)
-- Epic Kids Digital (1080p)
-- Filmazia (576p)
-- History TV18 HD (1080p) [Geo-blocked]
-- Kasargod Vision (576p) [Not 24/7]
-- Kids Zone (720p)
-- Madani Channel English (720p)
-- Madani Channel Urdu (720p)
+Removed channel identities (up to 10):
+- Pitaara Movies
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-07 — `International-Playlist.m3u`
 
-- New channel identities: **20**
+- New channel identities: **0**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **28 / 0**
+- Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **28**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
-
-Added channel identities (up to 10):
-- Alfa Dramas (720p)
-- ANTENNA 2000s Movies
-- ANTENNA Adventure
-- ANTENNA Amoral
-- ANTENNA China & Hong Kong
-- ANTENNA Crime
-- ANTENNA Detective
-- ANTENNA Disaster Movies
-- ANTENNA Epics & Legends
-- ANTENNA Fantasy
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
