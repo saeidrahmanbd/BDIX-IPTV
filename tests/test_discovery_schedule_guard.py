@@ -529,7 +529,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertIn("if: needs.daily_guard.outputs.should_run == 'true'", check_section)
         self.assertNotIn("|| github.event_name == 'push'", check_section)
 
-    def test_watchdog_dispatch_budget_does_not_reset_for_a_new_main_revision(self):
+    def test_watchdog_dispatch_budget_resets_only_for_a_new_main_revision(self):
         runs = [
             {"event": "workflow_dispatch", "display_title": "Watchdog recovery", "head_sha": "old-revision"},
             {"event": "workflow_dispatch", "display_title": "Watchdog recovery", "head_sha": "old-revision"},
@@ -537,8 +537,16 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             {"event": "workflow_dispatch", "display_title": "Refresh IPTV EPG", "head_sha": "current-revision"},
         ]
         self.assertEqual(guard.watchdog_dispatch_count(runs), 3)
-        self.assertEqual(guard.watchdog_dispatch_count(runs, "current-revision"), 3)
-        self.assertEqual(guard.watchdog_dispatch_count(runs, "new-fixed-revision"), 3)
+        self.assertEqual(guard.watchdog_dispatch_count(runs, "old-revision"), 2)
+        self.assertEqual(guard.watchdog_dispatch_count(runs, "current-revision"), 1)
+        self.assertEqual(guard.watchdog_dispatch_count(runs, "new-fixed-revision"), 0)
+
+    def test_watchdog_dispatch_with_unknown_revision_counts_fail_closed(self):
+        runs = [
+            {"event": "workflow_dispatch", "display_title": "Watchdog recovery"},
+            {"event": "workflow_dispatch", "display_title": "Watchdog recovery", "head_sha": "old-revision"},
+        ]
+        self.assertEqual(guard.watchdog_dispatch_count(runs, "new-revision"), 1)
 
     def test_watchdog_dispatch_limit_is_two_per_day(self):
         self.assertEqual(guard.MAX_WATCHDOG_DISPATCHES_PER_DAY, 2)
