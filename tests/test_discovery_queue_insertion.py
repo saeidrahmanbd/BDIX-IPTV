@@ -93,7 +93,7 @@ class DiscoveryQueueInsertionTests(unittest.TestCase):
             *row("Review Variant", "review", "https://example.org/review-variant.m3u8"),
             *row("Review Two", "Review", "https://example.org/review2.m3u8"),
         ]
-        with self.assertRaisesRegex(SystemExit, "already split before discovery"):
+        with self.assertRaisesRegex(SystemExit, "unregistered group .review."):
             discovery.insert_queue_rows(
                 original, "New Channels",
                 row("New Candidate", "New Channels", "https://example.org/new.m3u8"),
