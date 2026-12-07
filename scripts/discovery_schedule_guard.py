@@ -160,11 +160,10 @@ def is_active_production_run(
         return False
     event = str(run.get("event") or "").casefold()
     status = str(run.get("status") or "").casefold()
-    if status in {"queued", "pending"}:
+    if status in {"queued", "pending"} and event in {"schedule", "workflow_dispatch", "push"}:
         # A real production event already waiting to start reserves the slot.
-        # workflow_run callbacks are only wrappers and do not own it.
-        return event in {"schedule", "workflow_dispatch", "push"}
-    if status not in {"in_progress", "waiting"}:
+        return True
+    if status not in {"queued", "pending", "in_progress", "waiting"}:
         return False
 
     # A wrapper workflow can remain in_progress while its actual writer/probe
@@ -227,19 +226,9 @@ def run_blocks_retry(run: dict[str, Any], client=None, workflow_file: str = "new
     status = str(run.get("status") or "").casefold()
     event = str(run.get("event") or "").casefold()
     conclusion = str(run.get("conclusion") or "").casefold()
-    if event == "workflow_run" and status in {"in_progress", "waiting"}:
-        # A callback can be active only because daily_guard/policy_tests are
-        # running. It owns the slot only when the actual writer/probe job has
-        # itself started; skipped or not-yet-created required jobs must not
-        # suppress watchdog recovery.
-        jobs = client.workflow_run_jobs(int(run["id"])) if client is not None else run.get("jobs", [])
-        required_job = REQUIRED_JOB_BY_WORKFLOW.get(workflow_file, "discover")
-        return any(
-            str(job.get("name") or "").casefold() == required_job.casefold()
-            and str(job.get("status") or "").casefold() in {"queued", "pending", "waiting", "in_progress"}
-            for job in (jobs if isinstance(jobs, list) else [])
-        )
-    # A queued schedule/manual/push run is already a real production attempt.
+    # A wrapper remains an owner only while its real writer/probe job is
+    # queued/active, or after that required job has succeeded. Guard-only and
+    # skipped callbacks never reserve the production slot.
     if is_active_production_run(run, client, workflow_file):
         return True
     if status != "completed" or conclusion not in {"success", "neutral"}:
