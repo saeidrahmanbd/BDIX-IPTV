@@ -7,12 +7,11 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 # Do not trigger XMLTV generation for every playlist/report/logo push.
 
 # Never cancel an active XMLTV build: multiple upstream workflow-completion
-# callbacks can arrive close together. Queue them; the Bangladesh-date guard and
-# playlist-fingerprint checks make redundant queued callbacks harmless.
+# callbacks can arrive close together. Let the active build finish and retain
+# only the newest pending run; fingerprint checks reject stale candidates.
 concurrency:
   group: epg-refresh-run-v1
   cancel-in-progress: false
-  queue: max
 
 on:
   push:
