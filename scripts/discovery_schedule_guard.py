@@ -160,11 +160,10 @@ def is_active_production_run(
         return False
     event = str(run.get("event") or "").casefold()
     status = str(run.get("status") or "").casefold()
-    if status in {"queued", "pending"}:
+    if status in {"queued", "pending"} and event in {"schedule", "workflow_dispatch", "push"}:
         # A real production event already waiting to start reserves the slot.
-        # workflow_run callbacks are only wrappers and do not own it.
-        return event in {"schedule", "workflow_dispatch", "push"}
-    if status not in {"in_progress", "waiting"}:
+        return True
+    if status not in {"queued", "pending", "in_progress", "waiting"}:
         return False
 
     # A wrapper workflow can remain in_progress while its actual writer/probe
