@@ -230,7 +230,7 @@ def main(argv=None):
         threshold_path = Path(args.threshold_baseline)
         if not threshold_path.is_file():
             raise SystemExit("Pre-health threshold baseline snapshot is missing.")
-        threshold_lines = threshold_path.read_text(encoding="utf-8-sig").replace("\\r", "").splitlines()
+        threshold_lines = threshold_path.read_text(encoding="utf-8-sig").replace("\r", "").splitlines()
         threshold_baseline_blocks, current = [], None
         for line in threshold_lines:
             if line.startswith("#EXTINF:"):
