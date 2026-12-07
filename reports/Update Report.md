@@ -1,8 +1,8 @@
 # Update Report
 
-_Last generated: **2026-12-07 06:24 UTC**_
+_Last generated: **2026-12-07 07:10 UTC**_
 
-Source playlist SHA-256: **3a943a8a0531202fe803fc7a05160d56992522412be1de5397f437d806a0ddef**
+Source playlist SHA-256: **9b12ce17d7078d7da1bccbce3d1d3ca5d6928a7b2ac8871eeec0f1c3edfa14e5**
 
 ## Playlist Definitions
 - **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
@@ -10,19 +10,19 @@ Source playlist SHA-256: **3a943a8a0531202fe803fc7a05160d56992522412be1de5397f43
 
 | Metric | Current |
 |---|---:|
-| Streams | **1623** |
-| Active Channel Identities | **986** |
-| Active Primary Streams | **986** |
+| Streams | **1626** |
+| Active Channel Identities | **997** |
+| Active Primary Streams | **997** |
 | Bangladesh | **69** |
 | India | **343** |
 | Backup Stream Entries | **486** |
 | IPTV Local Logos | **STALE** |
 | IPTV EPG Programme Coverage | **47%** |
-| IPTV EPG Mapping | **53.1%** |
-| Stream Health Tested | **1623** |
-| Stream Health Failures | **145** |
-| Persistent Failures | **22** |
-| Near-Duplicate URL Families | **10** |
+| IPTV EPG Mapping | **52.6%** |
+| Stream Health Tested | **STALE** |
+| Stream Health Failures | **STALE** |
+| Persistent Failures | **STALE** |
+| Near-Duplicate URL Families | **STALE / UNKNOWN** |
 | Audit findings (review warnings included) | **STALE / UNKNOWN** |
 | Pre-Publish Gate | **STALE / UNKNOWN** |
 | Pre-Publish Gate Generated | **2026-12-07T05:04:11+00:00** |
@@ -56,10 +56,10 @@ Source playlist SHA-256: **3a943a8a0531202fe803fc7a05160d56992522412be1de5397f43
 - **Backup Stream Entries** count playlist rows, not independent CDN/origin infrastructures. Backup independence is reviewed separately.
 
 ## EPG
-- EPG IDs audited: **986**
-- Mapped: **524 (53.1%)**
-- Current/future programme coverage: **467/986 (47.4%)**
-- No mapping: **462**
+- EPG IDs audited: **997**
+- Mapped: **524 (52.6%)**
+- Current/future programme coverage: **470/997 (47.1%)**
+- No mapping: **473**
 - EPG metric scope: **IPTV-Playlist.m3u published-guide row (verified against both current playlist inventories)**
 - Programme coverage and freshness are measured from the published XMLTV; technical validation checks data integrity, not upstream licensing.
 
@@ -67,8 +67,8 @@ Source playlist SHA-256: **3a943a8a0531202fe803fc7a05160d56992522412be1de5397f43
 | Report | Last generated | Input freshness |
 |---|---|---|
 | Playlist audit | **2026-12-07T05:04:10.290497+00:00** | **STALE** |
-| EPG coverage / two-playlist inventory | **2026-12-07T06:19:13+00:00** | **CURRENT** |
-| Stream health | **2026-12-07T05:05:20+00:00** | **CURRENT** |
+| EPG coverage / two-playlist inventory | **2026-12-07T07:10:39+00:00** | **CURRENT** |
+| Stream health | **2026-12-07T05:05:20+00:00** | **STALE** |
 | Pre-publish gate | **2026-12-07T05:04:11+00:00** | **STALE** |
 
 ## Maintenance History
