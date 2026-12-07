@@ -42,6 +42,15 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+          # Commit the generated report before any rebase; rebasing with a dirty
+          # working tree would fail and mask the original push-race problem.
+          git add reports/iptv-manifest-fingerprint-audit.md reports/iptv-manifest-fingerprint-audit.json
+          if git diff --cached --quiet; then
+            echo "No report changes to publish."
+            exit 0
+          fi
+          git commit -m "Publish IPTV manifest fingerprint audit"
+
           for attempt in 1 2 3; do
             git fetch origin main
 
