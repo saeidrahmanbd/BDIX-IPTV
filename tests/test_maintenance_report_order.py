@@ -41,7 +41,6 @@ class MaintenanceReportOrderTests(unittest.TestCase):
             ".github/workflows/international-stream-health.yml",
             ".github/workflows/logo-localization.yml",
             ".github/workflows/changelog.yml",
-            ".github/workflows/epg-refresh.yml",
         )
         for relative in writer_workflows:
             with self.subTest(workflow=relative):
@@ -57,6 +56,14 @@ class MaintenanceReportOrderTests(unittest.TestCase):
                     rf"(?m)^ {{4}}concurrency:\n {{6}}group:\s*{re.escape(expected)}(?:\s|$)",
                     f"{relative}: missing shared job-level writer queue",
                 )
+
+    def test_epg_report_writer_does_not_hold_playlist_lock(self):
+        source = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
+        top_level, refresh_job = source.split("\\njobs:", 1)
+        self.assertIn("group: epg-refresh-run-v1", top_level)
+        self.assertIn("cancel-in-progress: true", top_level)
+        self.assertNotIn("group: iptv-playlist-main-writer-v5", refresh_job)
+        self.assertIn("validate_report_freshness.py --mode epg", refresh_job)
 
     def test_guarded_workflows_serialize_the_full_run_before_daily_deduplication(self):
         expected = {
