@@ -614,7 +614,20 @@ def probe_mode(playlist, report, baseline, mode):
         new_lines = insert_review_hold_blocks(new_lines, review_hold_blocks)
     if mode == "international":
         new_lines = reconcile_international_registry(new_lines)
-    p.write_text("\n".join(new_lines).rstrip() + "\n", encoding="utf-8")
+    # Re-check the reconstructed playlist, not just the input snapshot. This
+    # catches accidental loss or rewriting of owner-curated blocks during
+    # Review insertion, queue cleanup, or future block assembly changes.
+    new_text = "\n".join(new_lines).rstrip() + "\n"
+    _, reconstructed_entries, _ = parse_playlist(new_text)
+    if not baseline_entries_preserved(before_entries, reconstructed_entries):
+        append_section(
+            report,
+            "Stream verification",
+            "- Run timestamp: " + now()
+            + "\n- BLOCKER: playlist reconstruction changed or removed a pre-existing EXTINF/URL block; publication is forbidden.",
+        )
+        raise SystemExit(1)
+    p.write_text(new_text, encoding="utf-8")
     report_body = [
         f"- Run timestamp: {now()}",
         f"- Mode: {mode}",
