@@ -1,8 +1,8 @@
 # Update Report
 
-_Last generated: **2026-12-07 12:09 UTC**_
+_Last generated: **2026-12-07 13:39 UTC**_
 
-Source playlist SHA-256: **1fce7ab56b8641c6091fcbbf8e2d0fe3b979f88a9f67dee15f8682a3500fd31a**
+Source playlist SHA-256: **2ac53f6093a9508ca4436da361dece576a9af05e9752cfdc652e0dbbd79cb6cb**
 
 ## Playlist Definitions
 - **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
@@ -20,12 +20,12 @@ Source playlist SHA-256: **1fce7ab56b8641c6091fcbbf8e2d0fe3b979f88a9f67dee15f868
 | IPTV EPG Programme Coverage | **PENDING** |
 | IPTV EPG Mapping | **PENDING** |
 | Stream Health Tested | **1646** |
-| Stream Health Failures | **148** |
+| Stream Health Failures | **161** |
 | Persistent Failures | **22** |
 | Near-Duplicate URL Families | **9** |
 | Audit findings (review warnings included) | **1** |
 | Pre-Publish Gate | **PASS** |
-| Pre-Publish Gate Generated | **2026-12-07T12:07:54+00:00** |
+| Pre-Publish Gate Generated | **2026-12-07T13:38:25+00:00** |
 
 ## Quality Controls 
 - Duplicate stream URLs: **0**
@@ -66,14 +66,14 @@ Source playlist SHA-256: **1fce7ab56b8641c6091fcbbf8e2d0fe3b979f88a9f67dee15f868
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-12-07T12:07:54.014411+00:00** | **CURRENT** |
+| Playlist audit | **2026-12-07T13:38:25.271036+00:00** | **CURRENT** |
 | EPG coverage / two-playlist inventory | **2026-12-07T10:54:33+00:00** | **PENDING — guide missing or freshness not PASS** |
-| Stream health | **2026-12-07T12:09:06+00:00** | **CURRENT** |
-| Pre-publish gate | **2026-12-07T12:07:54+00:00** | **CURRENT** |
+| Stream health | **2026-12-07T13:39:41+00:00** | **CURRENT** |
+| Pre-publish gate | **2026-12-07T13:38:25+00:00** | **CURRENT** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
-- Latest entries change: **1645 → 1646**
-- Latest health failures: **140 → 148**
+- Latest entries change: **1646 → 1646**
+- Latest health failures: **148 → 161**
 
 Historical records are retained in reports/maintenance-history.json.

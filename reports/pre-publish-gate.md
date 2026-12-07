@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-07T12:07:54+00:00**
-Source playlist SHA-256: **1fce7ab56b8641c6091fcbbf8e2d0fe3b979f88a9f67dee15f8682a3500fd31a**
+Generated: **2026-12-07T13:38:25+00:00**
+Source playlist SHA-256: **2ac53f6093a9508ca4436da361dece576a9af05e9752cfdc652e0dbbd79cb6cb**
 
 Status: **PASS**
 
@@ -30,7 +30,7 @@ Status: **PASS**
 - Entries missing tvg-language: **29**
 - Raw resolution/geoblock name tags: **28**
 - Missing logos in active groups: **1**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **1**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
@@ -68,7 +68,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-- **CTV (India) (1080p)**
+None.
 
 ## Metadata conflicts
 
