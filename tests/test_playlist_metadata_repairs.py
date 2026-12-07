@@ -85,17 +85,31 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         self.assertIsNone(target)
         self.assertEqual(reason, "test/VOD/non-TV name")
 
-    def test_international_playlist_has_no_discovery_queue_contract(self):
-        rows = playlist_rows(ROOT / "International-Playlist.m3u")
+    def test_international_discovery_queues_follow_their_separate_contract(self):
+        playlist = ROOT / "International-Playlist.m3u"
+        rows = playlist_rows(playlist)
         queue_rows = [
             row for row in rows
-            if row["attrs"].get("group-title", "").casefold() in {"new channels", "new backup", "new backups"}
+            if row["attrs"].get("group-title", "").casefold() in {"new channels", "new backups"}
         ]
-        self.assertEqual(queue_rows, [])
+        self.assertTrue(queue_rows)
+        self.assertTrue(all(row["attrs"].get("group-title") in {"New Channels", "New Backups"} for row in queue_rows))
+        self.assertTrue(all(row["attrs"].get("tvg-content") in {"Movies", "Music"} for row in queue_rows))
+        self.assertNotIn("New Backup", {row["attrs"].get("group-title") for row in rows})
+        from international_group_order import validate_playlist
+        self.assertTrue(validate_playlist(playlist))
+
+        groups = []
+        for row in rows:
+            group = row["attrs"].get("group-title", "")
+            if not groups or groups[-1] != group:
+                groups.append(group)
+        queue_groups = [group for group in ("New Channels", "New Backups") if group in groups]
+        self.assertEqual(groups[-len(queue_groups):], queue_groups)
 
         organizer = (ROOT / "scripts/reorganize_international_playlist.py").read_text(encoding="utf-8")
         self.assertIn('TAIL = ["News", "Fashion TV", "Documentary & Wildlife", "Kids", "Religious", "Sports", "Adult", "Review", "Backup"]', organizer)
-        self.assertNotIn('emit(row, "New Backups"', organizer)
+        self.assertIn('if group_key in QUEUE_GROUPS:', organizer)
         self.assertIn('emit(row, "Backup"', organizer)
 
     def test_international_playlist_names_are_present_and_empty_logos_removed(self):
