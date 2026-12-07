@@ -78,7 +78,7 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
             self.assertEqual(groups_by_id["review.py"], "Review")
 
             def without_group(line):
-                return re.sub(r'\\s+group-title="[^"]*"', "", line)
+                return re.sub(r'\s+group-title="[^"]*"', "", line)
             before_by_id = {
                 reorg.attrs(block[0]).get("tvg-id"): block[0]
                 for block in reorg.parse_playlist(before)[1]
