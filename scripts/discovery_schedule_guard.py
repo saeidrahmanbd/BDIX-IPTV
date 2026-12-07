@@ -150,18 +150,30 @@ def is_production_run(run: dict[str, Any]) -> bool:
     return event not in {"pull_request", "pull_request_target", "merge_group"}
 
 
-def is_active_production_run(run: dict[str, Any]) -> bool:
-    """Treat active schedules/dispatches/pushes as owners, not guard-only callbacks."""
+def is_active_production_run(
+    run: dict[str, Any],
+    client=None,
+    workflow_file: str | None = None,
+) -> bool:
+    """Treat a workflow_run callback as active only while its real required job is active."""
     if not is_production_run(run):
         return False
     event = str(run.get("event") or "").casefold()
-    # workflow_run is only a completion callback. It may be in progress while
-    # its daily_guard runs even though the real writer/probe job is skipped.
-    # run_blocks_retry inspects the required job before deciding whether such a
-    # callback actually owns the daily slot.
-    if event == "workflow_run":
-        return False
     status = str(run.get("status") or "").casefold()
+    if event == "workflow_run":
+        if status not in {"queued", "pending", "waiting", "in_progress"}:
+            return False
+        jobs = (
+            client.workflow_run_jobs(int(run["id"]))
+            if client is not None and run.get("id") is not None
+            else run.get("jobs", [])
+        )
+        required_job = REQUIRED_JOB_BY_WORKFLOW.get(str(workflow_file or ""), "discover")
+        return any(
+            str(job.get("name") or "").casefold() == required_job.casefold()
+            and str(job.get("status") or "").casefold() in {"queued", "pending", "waiting", "in_progress"}
+            for job in (jobs if isinstance(jobs, list) else [])
+        )
     if status in {"in_progress", "waiting"}:
         return True
     return status in {"queued", "pending"} and event in {"schedule", "workflow_dispatch", "push"}
@@ -220,7 +232,7 @@ def run_blocks_retry(run: dict[str, Any], client=None, workflow_file: str = "new
             for job in (jobs if isinstance(jobs, list) else [])
         )
     # A queued schedule/manual/push run is already a real production attempt.
-    if is_active_production_run(run):
+    if is_active_production_run(run, client, workflow_file):
         return True
     if status != "completed" or conclusion not in {"success", "neutral"}:
         return False
@@ -446,7 +458,7 @@ def should_current_run_execute(
         if workflow_file in {"epg-refresh.yml", "international-stream-health.yml", "iptv-maintenance.yml"}
         else run_blocks_retry
     )
-    active_others = [run for run in others if is_active_production_run(run)]
+    active_others = [run for run in others if is_active_production_run(run, client, workflow_file)]
     if manual:
         # Logo localization has its own shared main-branch writer concurrency
         # queue. A stale/guard-only workflow_run can remain pending indefinitely;
@@ -898,7 +910,7 @@ def active_blocking_writer(client, workflow_file: str, target_date: date) -> str
     """Return the first writer workflow with a queued/running run today, if this workflow defers to writers."""
     for writer in DEFER_WHILE_WRITERS_ACTIVE.get(workflow_file, ()):
         for run in runs_for_date(client.workflow_runs(writer, target_date), target_date):
-            if is_active_production_run(run):
+            if is_active_production_run(run, client, writer):
                 return writer
     return None
 
