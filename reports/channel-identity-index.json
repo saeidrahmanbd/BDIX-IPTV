@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T01:11:51+00:00",
+  "generated": "2026-12-07T05:05:20+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -1222,6 +1222,20 @@
       "primary": 1,
       "backup": 0
     },
+    "aynatv": {
+      "names": [
+        "Ayna TV"
+      ],
+      "ids": [
+        "aynatv.bd@sd"
+      ],
+      "groups": [
+        "Bangladesh"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "b4ubhojpuri": {
       "names": [
         "B4U Bhojpuri",
@@ -2297,10 +2311,11 @@
         "colorsbangla.in@sd"
       ],
       "groups": [
+        "Indian Bangla",
         "Review"
       ],
-      "streams": 2,
-      "primary": 2,
+      "streams": 3,
+      "primary": 3,
       "backup": 0
     },
     "colorsbanglacinema": {
@@ -2969,6 +2984,20 @@
       ],
       "streams": 2,
       "primary": 2,
+      "backup": 0
+    },
+    "custom.ddbharati": {
+      "names": [
+        "DD Bharati"
+      ],
+      "ids": [
+        "custom.ddbharati"
+      ],
+      "groups": [
+        "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
       "backup": 0
     },
     "custom.deadlywomen": {
@@ -7588,6 +7617,20 @@
       "primary": 1,
       "backup": 1
     },
+    "jonmobhumitv": {
+      "names": [
+        "Jonmo Bhumi TV"
+      ],
+      "ids": [
+        "jonmobhumitv.bd@sd"
+      ],
+      "groups": [
+        "Bangladesh"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "joomusic": {
       "names": [
         "Joo Music"
@@ -9635,9 +9678,9 @@
         "Backup",
         "Bangladesh"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "nhbollyflix": {
       "names": [
@@ -10492,11 +10535,12 @@
         "plex.tv.action.hollywood.movies.plex"
       ],
       "groups": [
+        "Backup",
         "International"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "plex.tv.amc.thrillers.plex": {
       "names": [
@@ -11101,9 +11145,9 @@
         "Backup",
         "Bangladesh"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "rajdigitalplus": {
       "names": [
@@ -12110,11 +12154,12 @@
         "sony_entertainmaint_hd"
       ],
       "groups": [
+        "Backup",
         "Indian Entertainment"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "sony_max_2": {
       "names": [
@@ -12216,9 +12261,9 @@
         "Indian Movies",
         "Review"
       ],
-      "streams": 4,
+      "streams": 5,
       "primary": 2,
-      "backup": 2
+      "backup": 3
     },
     "sonymovies": {
       "names": [
@@ -12615,10 +12660,11 @@
         "starmovies.in@hd"
       ],
       "groups": [
+        "Indian Movies",
         "Review"
       ],
-      "streams": 1,
-      "primary": 1,
+      "streams": 2,
+      "primary": 2,
       "backup": 0
     },
     "starnews": {

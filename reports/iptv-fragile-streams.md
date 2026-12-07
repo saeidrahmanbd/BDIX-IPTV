@@ -1,11 +1,11 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-07T01:11:51+00:00**
-IPTV-Playlist.m3u SHA-256: **125be757f0fbb3879ec506a3a03c38dbef33948d0181dedca47bc94ba57fed78**
+Generated: **2026-12-07T05:05:20+00:00**
+IPTV-Playlist.m3u SHA-256: **574f128bfaecc6ac6cfec7aea631bc783d9b8e7e986eb71adb8e10e25662eb86**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
-- Flagged streams: **364**
+- Flagged streams: **369**
 
 | Channel | Group | Reason | Sanitized URL |
 |---|---|---|---|
@@ -17,6 +17,7 @@ These streams are not automatically removed. URL credentials, user information a
 | Dhoom Music | Indian Bangla | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/378/master.m3u8` |
 | NK TV Bangla | Indian Bangla | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/10012/master.m3u8` |
 | Orange Bangla TV | Indian Bangla | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1499/master.m3u8` |
+| Colors Bangla | Indian Bangla | credential-bearing route pattern (values redacted) | `http://premiumtvs.space:80/live/REDACTED/REDACTED/98882.ts` |
 | Anmol Cinema | Indian Movies | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/271/271_0.m3u8` |
 | Anmol Cinema 2 | Indian Movies | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/257/257_0.m3u8` |
 | B4U Movies | Indian Movies | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/419/master.m3u8` |
@@ -32,6 +33,7 @@ These streams are not automatically removed. URL credentials, user information a
 | Sun Gemini | Indian Movies | credential-bearing route pattern (values redacted) | `http://ptuf.ridsys.in/riptv/live/GEMINI_TV/index.m3u8` |
 | Swantham | Indian Movies | credential-bearing route pattern (values redacted) | `http://cloud.logichost.in:1935/SWANTHAM/live/index.m3u8` |
 | Vision (India) | Indian Movies | credential-bearing route pattern (values redacted) | `http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8` |
+| Star Movies | Indian Movies | credential-bearing route pattern (values redacted) | `http://rgkkw.live/live/REDACTED/REDACTED/98842.ts` |
 | 7S Music | Indian Music | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1257/master.m3u8` |
 | Boogle Bollywood | Indian Music | sensitive query parameter (value redacted) | `https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=REDACTED` |
 | MH One Music | Indian Music | credential-bearing route pattern (values redacted) | `https://livestream.jswk.online/playlisttest/live/playlist.m3u8` |
@@ -273,6 +275,7 @@ These streams are not automatically removed. URL credentials, user information a
 | Music India | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/226/master.m3u8` |
 | Music India | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/158/master.m3u8` |
 | News 24 | Backup | dynamic/proxy endpoint | `https://iptvlive.ahmed-bd-org.workers.dev/news-24-hd-1/index.m3u8` |
+| Nexus TV | Backup | credential-bearing route pattern (values redacted) | `http://premiumtvs.space/live/REDACTED/REDACTED/411.ts` |
 | Oscar Movies Bhojpuri | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/233/master.m3u8` |
 | Oscar Movies Bhojpuri | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/348/master.m3u8` |
 | Pear TV | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/695/master.m3u8` |
@@ -305,6 +308,8 @@ These streams are not automatically removed. URL credentials, user information a
 | Shemaroo Umang | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/258/258_0.m3u8` |
 | Shubh Cinema TV | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/49/49_0.m3u8` |
 | Somoy TV | Backup | dynamic/proxy endpoint | `https://iptvlive.ahmed-bd-org.workers.dev/somoy-tv-2/index.m3u8` |
+| Sony Entertainment | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/144.ts` |
+| Sony Max | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/151.ts` |
 | Totalmusic | Backup | credential-bearing route pattern (values redacted) | `https://cdn.40mediagroup.com/live/REDACTED/REDACTED/SA_LIVE_hls_enc/master.m3u8` |
 | V2 Beat | Backup | credential-bearing route pattern (values redacted) | `https://abr.de1se01.v2beat.live/live/live6/chunks.m3u8` |
 | Vasanth TV | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/228/master.m3u8` |

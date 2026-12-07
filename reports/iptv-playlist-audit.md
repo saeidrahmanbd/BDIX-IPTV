@@ -1,15 +1,15 @@
 # IPTV Playlist Audit
-Generated: **2026-12-07T01:10:46.221354+00:00**
-Source playlist SHA-256: **125be757f0fbb3879ec506a3a03c38dbef33948d0181dedca47bc94ba57fed78**
+Generated: **2026-12-07T05:04:10.290497+00:00**
+Source playlist SHA-256: **574f128bfaecc6ac6cfec7aea631bc783d9b8e7e986eb71adb8e10e25662eb86**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1613**
-- Unique channel IDs: **1065**
-- IDs with multiple streams: **279**
+- Playlist entries: **1623**
+- Unique channel IDs: **1068**
+- IDs with multiple streams: **283**
 - Duplicate stream URLs: **1**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **0**
@@ -21,7 +21,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Logo exceptions requiring repair: **4**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1613**
+- Logo references checked: **1623**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **7**
 - Primary channel-number collisions: **0**
@@ -32,12 +32,12 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **15**
+- Alphabetical ordering issues: **19**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **9**
 - Static route-selector parameters (not auth tokens): **1**
-- Embedded Xtream-style credential paths (redacted): **15**
+- Embedded Xtream-style credential paths (redacted): **20**
 - Sensitive routes quarantined in Review: **0**
 
 
@@ -70,7 +70,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 
 - Same normalized name: Amar Bangla [aamarbangla.in] (Indian Bangla); Amar Bangla [amarbangla.bd] (Review)
 - Same normalized name: ATN Bangla [atnbangla.bd] (Backup); ATN Bangla [atnbangla.bd] (Bangladesh); ATN Bangla [atnbangla.bd@sd] (Review)
-- Same normalized name: Colors Bangla [colorsbangla.in@hd] (Review); Colors Bangla [colorsbangla.in@sd] (Review)
+- Same normalized name: Colors Bangla [colorsbangla.in@hd] (Indian Bangla); Colors Bangla [colorsbangla.in@hd] (Review); Colors Bangla [colorsbangla.in@sd] (Review)
 - Same normalized name: DBC News [dbcnews.bd] (Backup); DBC News [dbcnews.bd] (Bangladesh); DBC News [dbcnews.bd] (Review); DBC News [dbcnews.bd@sd] (Review)
 - Same normalized name: Discovery [custom.discovery] (Review); Discovery [custom.discoveryhd] (Documentaries)
 - Same normalized name: Duronto TV [durontotv.bd] (Backup); Duronto TV [durontotv.bd] (Kids); Duronto TV [durontotv.bd] (Review); Duronto TV [durontotv.bd@sd] (Review)
@@ -84,7 +84,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same normalized name: Matribhumi TV [custom.matribhumitv] (Review); Matribhumi TV [matribhumitv.bd] (Backup); Matribhumi TV [matribhumitv.bd] (Bangladesh)
 - Same normalized name: ON Sports [onsports.vn@hd] (Sports); ON Sports+ [onsportsplus.vn@sd] (Sports)
 - Same normalized name: RTV [rtv.bd] (Backup); RTV [rtv.bd] (Bangladesh); RTV [rtv.bd@sd] (Review)
-- Same normalized name: Sony Entertainment [sony_entertainmaint_hd] (Indian Entertainment); Sony Entertainment [sonyentertainmenttelevision.in@hd] (Review)
+- Same normalized name: Sony Entertainment [sony_entertainmaint_hd] (Backup); Sony Entertainment [sony_entertainmaint_hd] (Indian Entertainment); Sony Entertainment [sonyentertainmenttelevision.in@hd] (Review)
 - Same normalized name: Sony Max [sonymax.in@hd] (Review); Sony Max [sonymax.in@sd] (Backup); Sony Max [sonymax.in@sd] (Indian Movies)
 - Same normalized name: Sony Sports Ten 3 [sonysportsten3.in] (Sports); Sony Sports Ten 3 [sonysportsten3hindi.in@sd] (Review)
 - Same normalized name: Star Plus [starplus.in] (Backup); Star Plus [starplus.in] (Indian Entertainment); Star Plus [starplus.in@hd] (Review)
@@ -298,6 +298,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Channel S UK — Bangladesh — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8
 - Channel S UK — Backup — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/chsukoff.stream/live-orgin/chsukoff.stream/chunks.m3u8
 - Channel S UK — Backup — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/chsukoff.stream/playlist.m3u8
+### colorsbangla.in@hd (2 streams)
+- Colors Bangla — Indian Bangla — http://premiumtvs.space:80/live/[REDACTED]/[REDACTED]/98882.ts
+- Colors Bangla — Review — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/60.m3u8
 ### colorscineplex.uk (2 streams)
 - Colors Cineplex — Indian Movies — https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
 - Colors Cineplex — Backup — https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
@@ -827,9 +830,10 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - News 24 — Bangladesh — https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8
 - News 24 — Backup — https://amg13643-amg13643c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c1-amgplt0016/playlist.m3u8
 - News 24 — Backup — https://iptvlive.ahmed-bd-org.workers.dev/news-24-hd-1/index.m3u8
-### nexustv.bd (2 streams)
+### nexustv.bd (3 streams)
 - Nexus TV — Bangladesh — https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
 - Nexus TV — Backup — https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8
+- Nexus TV — Backup — http://premiumtvs.space/live/[REDACTED]/[REDACTED]/411.ts
 ### nhbollyflix.in (4 streams)
 - NH BollyFlix — Indian Movies — https://cc-r5hupcym5oehh.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-r5hupcym5oehh/SBUM/RunnTV/BollyFlix_IN/BollyFlix_IN.m3u8
 - NH BollyFlix — Backup — https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-r5hupcym5oehh/d47d1910-8862-4b83-a8a6-00ac11307859/0.m3u8
@@ -891,6 +895,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Pitaara Comedy — Backup — https://janya-pitaaralive.akamaized.net/ptnr-monitoring/v1/vglive-sk-217489/live/PitaaraComedy_15/chunks.m3u8
 - Pitaara Comedy — Backup — https://pitaara-lg.vgcdn.net/v1/vglive-sk-217489/playlist.m3u8
 - Pitaara Comedy — Backup — https://vg-pitaaratvyupp.akamaized.net/ptnr-yupptv/title-Pitaara_Comedy/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-343626/playlist.m3u8
+### plex.tv.action.hollywood.movies.plex (2 streams)
+- Action Hollywood Movies — International — https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
+- Action Hollywood Movies — Backup — https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 ### pocketfilms.in (2 streams)
 - Pocket Films — Indian Movies — https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8
 - Pocket Films — Backup — https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/6408f97591ee7861ab0d4839eefdbbee/0.m3u8
@@ -959,9 +966,10 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### racerinternational.pl@fast (2 streams)
 - RACER International — Sports — https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
 - RACER International — Backup — https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetworkint-sportstribalemea/playlist.m3u8
-### rajdhanitv.bd (2 streams)
+### rajdhanitv.bd (3 streams)
 - Rajdhani TV — Bangladesh — https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8
 - Rajdhani TV — Backup — https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
+- Rajdhani TV — Backup — https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 ### rajmusixkannada.in@sd (2 streams)
 - Raj Musix Kannada — Indian Music — https://mumt01.tangotv.in/O5aw8Zn3RAJMUSIXKANDA/index.m3u8
 - Raj Musix Kannada — Backup — https://samitaorigin.tangotv.in/RAJMUSIXKANDA/SAMITAORIGIN/index.m3u8
@@ -1073,6 +1081,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### sonarbangla.in@sd (2 streams)
 - Sonar Bangla — Indian Bangla — https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 - Sonar Bangla — Backup — https://mumt04.tangotv.in/m18aqlK4SONARBANGLA/index.m3u8
+### sony_entertainmaint_hd (2 streams)
+- Sony Entertainment — Indian Entertainment — https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8
+- Sony Entertainment — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/144.ts
 ### sonyaath.in@sd (3 streams)
 - Sony Aath — Indian Bangla — http://27.124.71.27/Sony_Aath/index.m3u8
 - Sony Aath — Backup — https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
@@ -1080,10 +1091,11 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### sonykalhindi.us (2 streams)
 - Sony KAL — Indian Entertainment — https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 - Sony KAL — Backup — https://e77bef9b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2FfU29ueUtBTF9ITFM/playlist.m3u8
-### sonymax.in@sd (3 streams)
+### sonymax.in@sd (4 streams)
 - Sony Max — Indian Movies — https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 - Sony Max — Backup — https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s.m3u8
 - Sony Max — Backup — https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8
+- Sony Max — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/151.ts
 ### sonysportsten1.in@hd (2 streams)
 - Sony Sports Ten 1 — Sports — https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
 - Sony Sports Ten 1 — Review — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8
@@ -1109,6 +1121,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Star Jalsha — Indian Bangla — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 - Star Jalsha — Review — https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8
 - Star Jalsha — Review — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/58.m3u8
+### starmovies.in@hd (2 streams)
+- Star Movies — Indian Movies — http://rgkkw.live/live/[REDACTED]/[REDACTED]/98842.ts
+- Star Movies — Review — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/54.m3u8
 ### starplus.in (2 streams)
 - Star Plus — Indian Entertainment — https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
 - Star Plus — Backup — http://38.96.178.205/STARPLUS/index.m3u8
@@ -1246,6 +1261,10 @@ None.
 Category block order: OK.
 - **Bangladesh** — **Channel 9** appears after **Channel 16**
 - **Bangladesh** — **Channel S** appears after **Vision 24**
+- **Bangladesh** — **Ayna TV** appears after **SA TV**
+- **Indian Bangla** — **Colors Bangla** appears after **Zee Bangla**
+- **Indian Movies** — **Star Movies** appears after **Zee Cinema**
+- **Indian Entertainment** — **DD Bharati** appears after **Zingabad**
 - **Sports** — **ESPN2** appears after **ESPN 7**
 - **Sports** — **L1 Max** appears after **L'Equipe**
 - **Sports** — **M4 Sport** appears after **M Sports**
@@ -1292,6 +1311,8 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 ## Embedded Xtream-Style Credential Paths (redacted)
 
 - **Independent TV** — Bangladesh — http://premiumtvs.space/live/[REDACTED]/[REDACTED]/423.ts
+- **Colors Bangla** — Indian Bangla — http://premiumtvs.space:80/live/[REDACTED]/[REDACTED]/98882.ts
+- **Star Movies** — Indian Movies — http://rgkkw.live/live/[REDACTED]/[REDACTED]/98842.ts
 - **BEIN SPORTS 4** — Sports — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78381.ts
 - **BEIN SPORTS 5** — Sports — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78382.ts
 - **beIN Sports 7** — Sports — https://rgkkw.live/live/[REDACTED]/[REDACTED]/652316.ts
@@ -1303,13 +1324,16 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 - **Ten Sports** — Sports — https://rgkkw.live/live/[REDACTED]/[REDACTED]/98.ts
 - **beIN SPORTS 3** — Backup — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/89342.ts
 - **beIN SPORTS 6** — Backup — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78383.ts
+- **Nexus TV** — Backup — http://premiumtvs.space/live/[REDACTED]/[REDACTED]/411.ts
+- **Sony Entertainment** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/144.ts
+- **Sony Max** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/151.ts
 - **Zee Action** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/967.ts
 - **Zee Anmol** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/203.ts
 - **Zee Bangla** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/98881.ts
 
 ## Logo Integrity
 
-- Healthy/local references: **1609**
+- Healthy/local references: **1619**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair

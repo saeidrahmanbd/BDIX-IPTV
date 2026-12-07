@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-07T01:10:47+00:00**
-Source playlist SHA-256: **125be757f0fbb3879ec506a3a03c38dbef33948d0181dedca47bc94ba57fed78**
+Generated: **2026-12-07T05:04:11+00:00**
+Source playlist SHA-256: **574f128bfaecc6ac6cfec7aea631bc783d9b8e7e986eb71adb8e10e25662eb86**
 
 Status: **BLOCK**
 
-- Current entries: **1613**
+- Current entries: **1623**
 - Duplicate stream URLs: **1**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**

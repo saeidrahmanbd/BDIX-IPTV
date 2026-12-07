@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-07T01:11:51+00:00**
-IPTV-Playlist.m3u SHA-256: **125be757f0fbb3879ec506a3a03c38dbef33948d0181dedca47bc94ba57fed78**
+Generated: **2026-12-07T05:05:20+00:00**
+IPTV-Playlist.m3u SHA-256: **574f128bfaecc6ac6cfec7aea631bc783d9b8e7e986eb71adb8e10e25662eb86**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -13,7 +13,7 @@ Generated from the current playlist and latest available stream-health report. C
 - Signed endpoints with expired embedded expiry: **0**
 - Signed endpoints expiring within 72 hours: **0**
 - Signed endpoints with no parseable expiry: **0**
-- Xtream-style credential paths (credentials redacted): **15**
+- Xtream-style credential paths (credentials redacted): **20**
 - Proxy/worker-host routes: **12** (0 primary, 12 Backup)
 - /api/play/ relay routes: **0**
 - Expiry is parsed only from explicit Unix timestamps; opaque signatures remain UNKNOWN and are never guessed.
@@ -22,16 +22,16 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1613 |
-| Reachable | 1475 |
-| Failed this check | 138 |
+| Streams tested | 1623 |
+| Reachable | 1478 |
+| Failed this check | 145 |
 | Persistent failures (3+ consecutive) | 22 |
 
 ### Persistent failures
 
 - **8XM** — Review — consecutive failed days: **8** — HTTP 404
 - **AMN TV** — Review — consecutive failed days: **11** — HTTP 404
-- **ATN Music** — Review — consecutive failed days: **8** — HTTP 404
+- **ATN Music** — Review — consecutive failed days: **8** — HTTP 500
 - **Bollywood** — Review — consecutive failed days: **7** — HTTP 404
 - **CCTV Kunnamkulam** — Review — consecutive failed days: **5** — HTTP 404
 - **Channel 52** — Review — consecutive failed days: **3** — HTTP 404
@@ -48,7 +48,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Punjabi TV** — Review — consecutive failed days: **3** — HTTP 404
 - **Punjabi TV** — Review — consecutive failed days: **3** — HTTP 404
 - **Rupashi Bangla TV** — Review — consecutive failed days: **7** — HTTP 404
-- **Sangeet Bangla** — Review — consecutive failed days: **5** — HTTP 404
+- **Sangeet Bangla** — Review — consecutive failed days: **5** — 206
 - **Thanima** — Review — consecutive failed days: **3** — HTTP 404
 - **Zee Bangla** — Review — consecutive failed days: **9** — HTTP 404
 
@@ -106,6 +106,8 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | Channel | Group | Host | Redacted path |
 |---|---|---|---|
 | Independent TV | Bangladesh | premiumtvs.space | /live/[REDACTED]/[REDACTED]/423.ts |
+| Colors Bangla | Indian Bangla | premiumtvs.space:80 | /live/[REDACTED]/[REDACTED]/98882.ts |
+| Star Movies | Indian Movies | rgkkw.live | /live/[REDACTED]/[REDACTED]/98842.ts |
 | BEIN SPORTS 4 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78381.ts |
 | BEIN SPORTS 5 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78382.ts |
 | beIN Sports 7 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/652316.ts |
@@ -117,6 +119,9 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | Ten Sports | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/98.ts |
 | beIN SPORTS 3 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/89342.ts |
 | beIN SPORTS 6 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78383.ts |
+| Nexus TV | Backup | premiumtvs.space | /live/[REDACTED]/[REDACTED]/411.ts |
+| Sony Entertainment | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/144.ts |
+| Sony Max | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/151.ts |
 | Zee Action | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/967.ts |
 | Zee Anmol | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/203.ts |
 | Zee Bangla | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
