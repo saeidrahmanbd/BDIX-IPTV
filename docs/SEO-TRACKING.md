@@ -42,7 +42,7 @@ All six canonical HTML pages (homepage, playlist guide, Bengali page, Playlist S
 - An IndexNow key file and GitHub Actions notification workflow for participating search engines when public landing pages change.
 - A GitHub Actions SEO validation workflow that checks titles, descriptions, canonical URLs, indexability, H1 headings, image alt text, local links and sitemap consistency.
 
-The project homepage uses a GitHub Pages project URL under the saeidrahmanbd.github.io host and the BDIX-IPTV path. Search engines look for robots.txt at the host root (https://saeidrahmanbd.github.io/robots.txt), not at /BDIX-IPTV/robots.txt. This project repository's docs/ directory cannot publish that host-root file; do not add docs/robots.txt as a substitute. Submit the project's sitemap directly in Search Console and Bing Webmaster Tools. If host-root robots directives are needed, manage them in the user-site Pages repository that publishes the host root, after checking its existing rules.
+The project homepage uses a GitHub Pages project URL under the saeidrahmanbd.github.io host and the BDIX-IPTV path. Search engines look for robots.txt at the host root (https://saeidrahmanbd.github.io/robots.txt), not at /BDIX-IPTV/robots.txt. The ineffective project-path docs/robots.txt has been removed. Manage host-root robots directives in the user-site Pages repository that publishes the host root, after checking its existing rules. Submit the project's sitemap directly in Search Console and Bing Webmaster Tools. If host-root robots directives are needed, manage them in the user-site Pages repository that publishes the host root, after checking its existing rules.
 
 ## Google Search Console
 
@@ -79,7 +79,7 @@ An initial repository workflow run received HTTP 202 from IndexNow, which means 
 
 The repository's GitHub description, topics, homepage field and README are also discovery surfaces. The current repository already has a homepage URL and relevant topics such as bangladesh-iptv, bangla-iptv, bdix-iptv, iptv-m3u, iptv-m3u8, iptv-playlist and epg.
 
-The repository's live GitHub **About** description and topic list were checked on 2026-11-09.
+The repository's live GitHub **About** description and topic list were last checked on 2026-11-09. The current GitHub connector does not expose the repository About/topics editor, so those account-level fields remain a manual follow-up; the README and website have been aligned in this SEO branch.
 
 Current description:
 
