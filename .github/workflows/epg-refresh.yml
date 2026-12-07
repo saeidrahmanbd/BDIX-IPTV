@@ -81,7 +81,7 @@ jobs:
     needs: daily_guard
     # The scheduled run follows the daily discovery job; manual dispatch is
     # available for an owner-requested immediate refresh.
-    if: ${{ always() && (github.event_name == 'push' || needs.daily_guard.outputs.should_run == 'true') }}
+    if: ${{ always() && (github.event_name == 'push' || needs.daily_guard.outputs.should_run == 'true') && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success') }}
     # EPG generation only writes XMLTV and derived reports, never either M3U.
     # The publish loop rebases and revalidates playlist fingerprints before push;
     # if a playlist changed during generation, it refuses the stale candidate.
