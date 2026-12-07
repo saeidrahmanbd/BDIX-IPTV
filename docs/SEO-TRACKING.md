@@ -5,13 +5,12 @@ This document records the repository's search-engine setup, the public pages int
 ## Latest SEO maintenance — 2026-12-07
 
 - Differentiated homepage brand intent from the Bangladesh IPTV M3U playlist guide, while retaining natural keyword coverage and aligning social titles.
-- Updated the English playlist guide title and description and aligned its social-sharing titles.
+- Added contextual links from the playlist guide to the new sports and XMLTV guides, and updated its structured-data modification date.
 - Updated structured-data modification dates for changed English pages and kept the XML sitemap dates aligned with actual page changes.
 - Added dedicated XMLTV EPG and sports IPTV guides with unique metadata, canonical URLs, internal links and FAQ structured data.
 - Expanded automated checks for HTML nesting, metadata consistency, hreflang, JSON-LD validity and sitemap parity.
-- The SEO validation workflow completed successfully on `main`.
-- After merge, IndexNow verified its public key and accepted the notification for all six canonical pages (HTTP 200). This confirms receipt, not crawling or indexing.
-- GitHub Pages deployment validation is being aligned with the six-page sitemap and the existing robots-file packaging requirement; deployment must be confirmed after this compatibility change.
+- The SEO validation workflow passed on `main`, and the GitHub Pages deployment completed successfully with the six-page sitemap and existing robots-file packaging checks.
+- IndexNow verified its public key and accepted the notification for all six canonical pages (HTTP 200). This confirms receipt, not crawling or indexing.
 
 ## Public pages
 
@@ -43,7 +42,7 @@ All six canonical HTML pages (homepage, playlist guide, Bengali page, Playlist S
 - An IndexNow key file and GitHub Actions notification workflow for participating search engines when public landing pages change.
 - A GitHub Actions SEO validation workflow that checks titles, descriptions, canonical URLs, indexability, H1 headings, image alt text, local links and sitemap consistency.
 
-The project homepage uses a GitHub Pages project URL under the saeidrahmanbd.github.io host and the BDIX-IPTV path. Search engines look for robots.txt at the host root (https://saeidrahmanbd.github.io/robots.txt), not at /BDIX-IPTV/robots.txt. The project-path docs/robots.txt is retained because the existing GitHub Pages deployment pipeline packages and validates it. It is served under /BDIX-IPTV/ and does not satisfy the host-root robots.txt location searched by crawlers. Manage host-root robots directives in the user-site Pages repository that publishes the host root. Submit this project's sitemap directly in Search Console and Bing Webmaster Tools.
+The project homepage uses a GitHub Pages project URL under the saeidrahmanbd.github.io host and the BDIX-IPTV path. Search engines look for robots.txt at the host root (https://saeidrahmanbd.github.io/robots.txt), not at /BDIX-IPTV/robots.txt. The project-path docs/robots.txt is retained because the GitHub Pages deployment pipeline packages and validates it. It is served under /BDIX-IPTV/ and does not satisfy the host-root robots.txt location searched by crawlers. Manage host-root robots directives in the user-site Pages repository that publishes the host root. The deployment workflow now runs when public HTML pages, the shared stylesheet or website assets change. Submit this project's sitemap directly in Search Console and Bing Webmaster Tools.
 
 ## Google Search Console
 
@@ -56,7 +55,7 @@ Then:
 1. Open [Google Search Console](https://search.google.com/search-console).
 2. Select the exact URL-prefix property above.
 3. Open **Sitemaps** and submit sitemap.xml (the URL is https://saeidrahmanbd.github.io/BDIX-IPTV/sitemap.xml).
-4. Use **URL Inspection** for the homepage, playlist guide and Bengali page. Check the indexed canonical URL, last crawl and any page indexing issue.
+4. Use **URL Inspection** for all six public pages. Check the indexed canonical URL, last crawl and any page indexing issue.
 5. Use **Performance → Search results** to compare clicks, impressions, CTR and average position over 28-day periods.
 6. Review **Queries**, **Pages**, **Countries** and **Devices** separately. Prioritize Bangladesh and India, and compare desktop with mobile.
 7. Request indexing after meaningful page changes only. Repeatedly submitting an unchanged URL does not make Google crawl it faster.
