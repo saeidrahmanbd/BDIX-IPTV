@@ -48,6 +48,17 @@ class DiscoveryReportOrderTests(unittest.TestCase):
         self.assertIn("Commit discovery queue additions only", source)
         self.assertIn("git add IPTV-Playlist.m3u reports/iptv-channel-discovery.md", source)
 
+    def test_discovery_push_retry_requires_explicit_manual_marker(self):
+        source = WORKFLOW.read_text(encoding="utf-8")
+        self.assertIn(
+            "github.event_name != 'push' || contains(github.event.head_commit.message, '[manual-new-channel-discovery]')",
+            source,
+        )
+        # The regular push remains non-executing; only the matching marker can
+        # take the already-guarded manual retry path.
+        guard_source = (ROOT / "scripts" / "discovery_schedule_guard.py").read_text(encoding="utf-8")
+        self.assertIn('"new-channel-discovery.yml": "[manual-new-channel-discovery]"', guard_source)
+
     def test_workflow_triggers_and_runs_the_relevant_discovery_regressions(self):
         source = WORKFLOW.read_text(encoding="utf-8")
         for path in (
