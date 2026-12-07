@@ -6,13 +6,11 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 # Manual dispatch remains available for an owner-requested immediate rebuild.
 # Do not trigger XMLTV generation for every playlist/report/logo push.
 
-# Serialize the full run, including the daily guard, so simultaneous manual
-# refreshes cannot mutually skip before reaching the shared playlist writer queue.
-# Keep one active refresh plus one newest pending refresh; never queue stale rebuilds.
-# The shared writer job lock below still waits for any active playlist writer.
+# Serialize EPG runs with latest-run-wins semantics. A newer EPG build supersedes
+# an older candidate; its publisher revalidates the exact playlist fingerprints.
 concurrency:
   group: epg-refresh-run-v1
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 on:
   push:
@@ -54,8 +52,8 @@ on:
         type: boolean
         default: false
 
-# EPG generation is a main-branch writer. Keep it in the shared writer queue so it
-# cannot publish concurrently with playlist, logo, discovery or dashboard commits.
+# EPG generation writes XMLTV and derived reports only, never either M3U.
+# The publish loop safely rebases and refuses stale candidates if playlist inputs change.
 permissions:
   contents: write
 
@@ -84,10 +82,9 @@ jobs:
     # The scheduled run follows the daily discovery job; manual dispatch is
     # available for an owner-requested immediate refresh.
     if: ${{ always() && (github.event_name == 'push' || needs.daily_guard.outputs.should_run == 'true') }}
-    concurrency:
-      group: iptv-playlist-main-writer-v5
-      queue: max
-      cancel-in-progress: false
+    # EPG generation only writes XMLTV and derived reports, never either M3U.
+    # The publish loop rebases and revalidates playlist fingerprints before push;
+    # if a playlist changed during generation, it refuses the stale candidate.
     # EPG publishes with an input-SHA guard and a rebase loop below. The shared
     # job-level writer lock serializes this publication with all other main writers.
     runs-on: ubuntu-latest

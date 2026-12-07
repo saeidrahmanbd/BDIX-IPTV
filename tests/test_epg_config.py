@@ -961,14 +961,14 @@ class EpgConfigTests(unittest.TestCase):
             )
             self.assertIn(expected, lines[index + 1], marker)
 
-    def test_epg_refresh_coalesces_obsolete_runs_and_serializes_main_writes(self):
+    def test_epg_refresh_coalesces_obsolete_runs_without_blocking_playlist_writers(self):
         workflow = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
+        top_level, refresh_job = workflow.split("\njobs:", 1)
         self.assertNotIn("group: iptv-epg-refresh-${{ github.ref }}", workflow)
-        self.assertRegex(
-            workflow,
-            r"(?m)^    concurrency:\n      group: iptv-playlist-main-writer-v5\n      queue: max\n      cancel-in-progress: false$",
-        )
-        self.assertIn("queue: max", workflow)
+        self.assertIn("group: epg-refresh-run-v1", top_level)
+        self.assertIn("cancel-in-progress: true", top_level)
+        self.assertNotIn("group: iptv-playlist-main-writer-v5", refresh_job)
+        self.assertIn("validate_report_freshness.py --mode epg", refresh_job)
         self.assertIn("Skip superseded queued EPG refresh", workflow)
         self.assertIn("refusing to publish stale output", workflow)
         self.assertIn("last known-good public guide", workflow)

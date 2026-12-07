@@ -739,7 +739,7 @@ def final_mode(playlist, report, baseline, mode):
             f"- Discovery queue rows with non-local/broken logos: {len(queue_logo_issues)}",
             f"- New Backup identity/duplicate-primary issues: {len(backup_identity_issues)}",
             "- Existing unrelated playlist defects and incomplete nonessential country metadata do not block discovery.",
-            "- International discovery has no manual-review intake: only verified Movies/Music primaries enter permanent groups and verified alternates enter Backup; dead or inconclusive new streams are excluded. Existing legacy Review rows are preserved.",
+            "- International discovery retains only verified Movies/Music first-time identities in New Channels and verified alternates in New Backups; dead or inconclusive new streams are excluded. Existing permanent groups and legacy Review rows are preserved.",
         ]
         if errors:
             body += ["", "### Blockers", *(f"- {error}" for error in errors[:100])]

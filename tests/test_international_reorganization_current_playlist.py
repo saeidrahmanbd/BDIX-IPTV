@@ -27,29 +27,25 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
         self.assertEqual(target, "Review")
         self.assertIsNone(reason)
 
-    def test_current_published_playlist_reorganizes_without_policy_or_queue_errors(self):
+    def test_current_published_playlist_with_discovery_queues_is_left_untouched(self):
         source = ROOT / "International-Playlist.m3u"
         self.assertTrue(source.is_file())
+        original = source.read_bytes()
         with tempfile.TemporaryDirectory() as directory:
-            temp = Path(directory)
-            target = temp / "International-Playlist.m3u"
-            target.write_bytes(source.read_bytes())
+            target = Path(directory) / "International-Playlist.m3u"
+            target.write_bytes(original)
             previous_cwd = Path.cwd()
             try:
-                os.chdir(temp)
+                os.chdir(target.parent)
                 with patch.object(reorg, "PLAYLIST", target):
                     reorg.main()
-                with patch.object(validator, "PLAYLIST", target):
-                    # Run the full country/content validator after reorganization; metadata-only
-                    # mode would miss Bangladesh/India being incorrectly demoted to International.
-                    validator.main([])
             finally:
                 os.chdir(previous_cwd)
-            text = target.read_text(encoding="utf-8")
-            self.assertTrue(text.startswith("#EXTM3U"))
-            self.assertEqual(text.count("#EXTINF:"), len(set(line for line in text.splitlines() if line.startswith("http"))))
-            report = temp / "reports" / "international-playlist-audit.md"
-            self.assertTrue(report.is_file())
+            # Manual-review discovery queues deliberately suspend full reorganization.
+            # The owner must review them before any broad normalization or logo migration.
+            self.assertEqual(target.read_bytes(), original)
+            from international_group_order import validate_playlist
+            self.assertTrue(validate_playlist(target))
 
 if __name__ == "__main__":
     unittest.main()

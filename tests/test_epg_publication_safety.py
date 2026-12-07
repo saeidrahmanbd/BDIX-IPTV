@@ -100,12 +100,12 @@ class EPGPublicationSafetyTests(unittest.TestCase):
         refresh = (ROOT / ".github/workflows/epg-refresh.yml").read_text(encoding="utf-8")
         self.assertNotIn("LAST_GOOD_EPG_COMMIT", refresh)
         self.assertIn("HAVE_PUBLISHED_FALLBACK=false", refresh)
-        self.assertIn("group: iptv-playlist-main-writer-v5", refresh)
-        self.assertIn("cancel-in-progress: false", refresh)
-        top_level = refresh.split("\njobs:", 1)[0]
-        writer_jobs = refresh.split("\njobs:", 1)[1]
-        self.assertNotIn("queue: max", top_level)
-        self.assertIn("queue: max", writer_jobs)
+        top_level, refresh_job = refresh.split("\njobs:", 1)
+        self.assertIn("group: epg-refresh-run-v1", top_level)
+        self.assertIn("cancel-in-progress: true", top_level)
+        self.assertNotIn("group: iptv-playlist-main-writer-v5", refresh_job)
+        self.assertNotIn("queue: max", refresh_job)
+        self.assertIn("validate_report_freshness.py --mode epg", refresh_job)
         self.assertGreater(
             refresh.rfind("python scripts/validate_report_freshness.py --mode epg"),
             refresh.rfind("git rebase origin/main"),
