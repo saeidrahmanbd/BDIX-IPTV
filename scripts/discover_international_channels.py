@@ -383,8 +383,8 @@ def qualified_country_groups(existing_ids, added_ids=None):
   if len(set(existing_ids.get(code,set()))|set(added_ids.get(code,set())))>=COUNTRY_THRESHOLD:
    groups.add(code)
  return groups
-def country_group_threshold_issues(blocks):
- """Report dynamic-country groups that violate the five-unique-name rule."""
+def country_group_threshold_issues(blocks, baseline_blocks=None):
+ """Report threshold violations introduced by this run, not unrelated legacy defects."""
  labels={("pakistani" if code=="PK" else country_group(code).casefold()):code
           for code in ISO_CODES if code not in {"BD","IN"}}
  identities=defaultdict(set); dedicated=defaultdict(set); international=defaultdict(set)
@@ -407,7 +407,10 @@ def country_group_threshold_issues(blocks):
    issues.append(f"Country group {label!r} has only {total} unique primary channel names; it must be consolidated into International until it reaches {COUNTRY_THRESHOLD}.")
   if international[code] and total>=COUNTRY_THRESHOLD:
    issues.append(f"International still contains {len(international[code])} channel name(s) from {label!r}, which has {total} unique primary channel names; promote them into the country group or move alternate streams to Backup.")
- return issues
+ if baseline_blocks is None:
+  return issues
+ baseline_issues=set(country_group_threshold_issues(baseline_blocks))
+ return [issue for issue in issues if issue not in baseline_issues]
 
 def primary_target(base,code,country_groups):
  # Used only when reclassifying legacy curated International rows.
