@@ -6,12 +6,11 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 # Manual dispatch remains available for an owner-requested immediate rebuild.
 # Do not trigger XMLTV generation for every playlist/report/logo push.
 
-# Never cancel an active XMLTV build: multiple upstream workflow-completion
-# callbacks can arrive close together. Let the active build finish and retain
-# only the newest pending run; fingerprint checks reject stale candidates.
+# Serialize EPG runs with latest-run-wins semantics. A newer EPG build supersedes
+# an older candidate; its publisher revalidates the exact playlist fingerprints.
 concurrency:
   group: epg-refresh-run-v1
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 on:
   push:
@@ -42,6 +41,7 @@ on:
       - "IPTV New Channel Discovery"
       - "International Channel Discovery"
       - "International Stream Health"
+      - "Playlist Logo Repair and Localization"
     types: [completed]
     branches: [main]
   workflow_dispatch:
