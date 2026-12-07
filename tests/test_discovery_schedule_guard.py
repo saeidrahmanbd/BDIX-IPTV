@@ -181,12 +181,12 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         client.request = fake_request
         runs = client.workflow_runs("epg-refresh.yml", date(2026, 12, 7))
         active = next(run for run in runs if run["id"] == 47776560855)
-        self.assertFalse(guard.is_active_production_run(active))
         client.workflow_run_jobs = lambda run_id: [{
             "name": "refresh",
             "status": "in_progress",
             "conclusion": None,
         }]
+        self.assertTrue(guard.is_active_production_run(active, client, "epg-refresh.yml"))
         self.assertTrue(guard.run_blocks_retry(active, client=client, workflow_file="epg-refresh.yml"))
 
     def test_active_workflow_run_callback_with_only_guard_job_does_not_block_recovery(self):
@@ -202,7 +202,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             {"name": "daily_guard", "status": "in_progress", "conclusion": None},
             {"name": "check", "status": "skipped", "conclusion": "skipped"},
         ]
-        self.assertFalse(guard.is_active_production_run(callback))
+        self.assertFalse(guard.is_active_production_run(callback, client, "international-stream-health.yml"))
         self.assertFalse(guard.run_blocks_retry(
             callback, client=client, workflow_file="international-stream-health.yml"
         ))
@@ -220,8 +220,26 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             {"name": "daily_guard", "status": "completed", "conclusion": "success"},
             {"name": "discover", "status": "queued", "conclusion": None},
         ]
+        self.assertTrue(guard.is_active_production_run(callback, client, "new-channel-discovery.yml"))
         self.assertTrue(guard.run_blocks_retry(
             callback, client=client, workflow_file="new-channel-discovery.yml"
+        ))
+
+    def test_completed_guard_only_workflow_callback_does_not_own_daily_slot(self):
+        client = guard.GitHubActions("owner/repo", "token")
+        callback = {
+            "id": 47790007917,
+            "event": "workflow_run",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-12-07T09:26:43Z",
+        }
+        client.workflow_run_jobs = lambda run_id: [
+            {"name": "daily_guard", "status": "completed", "conclusion": "success"},
+            {"name": "check", "status": "completed", "conclusion": "skipped", "steps": []},
+        ]
+        self.assertFalse(guard.run_blocks_retry(
+            callback, client=client, workflow_file="international-stream-health.yml"
         ))
 
     def test_installation_rate_limit_is_recognized(self):
