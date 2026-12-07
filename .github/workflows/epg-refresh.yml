@@ -10,9 +10,11 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 # refreshes cannot mutually skip before reaching the shared playlist writer queue.
 # Keep one active refresh plus one newest pending refresh; never queue stale rebuilds.
 # The shared writer job lock below still waits for any active playlist writer.
+# A newer playlist revision supersedes an older EPG build. Publication is
+# fingerprint-gated after rebasing, so stale candidates safely abort.
 concurrency:
   group: epg-refresh-run-v1
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 on:
   push:
@@ -84,10 +86,9 @@ jobs:
     # The scheduled run follows the daily discovery job; manual dispatch is
     # available for an owner-requested immediate refresh.
     if: ${{ always() && (github.event_name == 'push' || needs.daily_guard.outputs.should_run == 'true') }}
-    concurrency:
-      group: iptv-playlist-main-writer-v5
-      queue: max
-      cancel-in-progress: false
+    # EPG generation only writes XMLTV and derived reports, never either M3U.
+    # The publish loop rebases and revalidates playlist fingerprints before push;
+    # if a playlist changed during generation, it refuses the stale candidate.
     # EPG publishes with an input-SHA guard and a rebase loop below. The shared
     # job-level writer lock serializes this publication with all other main writers.
     runs-on: ubuntu-latest
