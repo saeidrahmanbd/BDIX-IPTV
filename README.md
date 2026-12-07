@@ -26,11 +26,9 @@
 
 ---
 
-## Welcome to BDIX-IPTV
+## About
 
-A free, community-oriented collection of M3U/M3U8 playlist references for compatible IPTV players. Explore Bangladeshi, Indian, Pakistani, sports and international channels, with a separate worldwide collection.
-
-**Please note:** BDIX-IPTV provides playlist references; it does not host or operate television channels or video streams. Availability depends on external sources.
+Free M3U/M3U8 playlist references for compatible IPTV players, featuring Bangladeshi, Indian, Pakistani, sports and international channels. Streams come from external sources; BDIX-IPTV does not host or operate TV channels.
 
 ## Choose a playlist
 
@@ -40,8 +38,6 @@ A free, community-oriented collection of M3U/M3U8 playlist references for compat
 | **Sports** | Included | Included |
 | **Adult** | Not included | Separate Adult group |
 | **Get it** | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
-
-The International Playlist is a broader alternative, not a complete copy of every Master Playlist channel.
 
 ## Get started
 
@@ -59,8 +55,6 @@ EPG availability is partial: only channels with matching IDs and available sched
 
 <!-- CHANNEL_SHOWCASE:START -->
 ## 🖼️ Explore the Channel Collection
-
-A curated visual selection from the Master Playlist's principal groups. Featured artwork is checked against locally hosted logo files, and the remaining-channel counts are regenerated automatically from the current playlist.
 
 ### 🇧🇩 Bangladesh
 
@@ -188,10 +182,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 
 ---
 
-## Backup and Review
-
-- **Backup:** Alternative stream entries for channels already listed in the main groups.
-- **Review:** Unverified entries awaiting manual checking; not intended as part of the regular viewing lineup.
+**Playlist queues:** Backup contains alternate streams for primary channels. Review contains unverified entries and is not part of the regular viewing lineup.
 
 ## Playlist Studio 5.1
 
@@ -203,19 +194,11 @@ A Windows companion for playlist editing, XMLTV management, stream diagnostics, 
 
 *Windows 10/11, 64-bit. The portable executable is unsigned; download only from the official GitHub release.*
 
-## Project resources
+## More
 
-- [Playlist guide](https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html) · [বাংলা গাইড](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html)
-- [Playlist audit](reports/iptv-playlist-audit.md) · [EPG coverage](reports/epg-coverage.md) · [Stream health](reports/stream-health.md)
-- [Documentation](docs/README.md) · [Contributing](docs/CONTRIBUTING.md) · [GitHub Actions](https://github.com/saeidrahmanbd/BDIX-IPTV/actions)
+[Playlist guide](https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html) · [বাংলা গাইড](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html) · [Documentation](docs/README.md) · [Contributing](docs/CONTRIBUTING.md) · [Audit reports](reports/) · [GitHub Actions](https://github.com/saeidrahmanbd/BDIX-IPTV/actions)
 
 ## FAQ
-
-<details>
-<summary><strong>Is BDIX-IPTV free? Is it a streaming service?</strong></summary>
-
-The playlists are publicly accessible and free to use. BDIX-IPTV is a playlist project, not a broadcaster or streaming host.
-</details>
 
 <details>
 <summary><strong>Why might a channel not play?</strong></summary>
@@ -235,11 +218,11 @@ Not every channel has schedule data. The playlist's `tvg-id` must match an ID in
 [Open an issue](https://github.com/saeidrahmanbd/BDIX-IPTV/issues) or read the [contributing guide](docs/CONTRIBUTING.md). Never post private provider credentials or access tokens.
 </details>
 
-## Maintainer & contact
+## Contact
 
 <div align="center">
 
-**Saeid Rahman** · Project Maintainer
+**Saeid Rahman** · Maintainer
 
 [![Email](https://img.shields.io/badge/EMAIL-saeidrahman.mkt%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saeidrahman.mkt@gmail.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-saeidrahmanbd-181717?style=for-the-badge&logo=github)](https://github.com/saeidrahmanbd)
@@ -257,9 +240,7 @@ Original project code and documentation are available under the [MIT License](LI
 
 **Enjoying BDIX-IPTV?** [Give the repository a star](https://github.com/saeidrahmanbd/BDIX-IPTV/stargazers).
 
-[🌐 Website](https://saeidrahmanbd.github.io/BDIX-IPTV/) · [📖 Playlist Guide](https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html)
-
-Maintained with ❤️ by [Saeid Rahman](https://github.com/saeidrahmanbd)
+[🌐 Website](https://saeidrahmanbd.github.io/BDIX-IPTV/)
 
 <img src="assets/footer.svg" alt="" width="100%">
 
