@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-12-07T00:39:30+00:00**
+Generated: **2026-12-07T01:11:51+00:00**
 Stream URL inventory SHA-256: **00b0ddc7d4738a9f3d905b9e6bb600c321340dde9698712268027419d5ac6701**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -59,7 +59,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Channel 9** — Backup — streak 1 days — HTTP 404
 - **Dangal 2** — Backup — streak 0 days — HTTP 403
 - **Desh Bangla TV** — Backup — streak 1 days — HTTP 404
-- **ESPN** — Backup — streak 0 days — HTTP 403
 - **Goldmines Bollywood** — Backup — streak 0 days — HTTP 403
 - **Kappa TV** — Backup — streak 0 days — HTTP 403
 - **Kerala Vision** — Backup — streak 0 days — HTTP 403
@@ -78,14 +77,13 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **CC NET** — Indian Entertainment — streak 1 days — HTTP 404
 - **Kairali Arabia** — Indian Entertainment — streak 0 days — HTTP 403
 - **Siri Kannada** — Indian Entertainment — streak 0 days — HTTP 403
+- **Sun Surya** — Indian Entertainment — streak 0 days — HTTP 403
 - **Goldmines 2** — Indian Movies — streak 0 days — HTTP 403
 - **Goldmines Action** — Indian Movies — streak 0 days — HTTP 403
 - **MH One Movies** — Indian Movies — streak 0 days — HTTP 403
+- **Powran Media** — Indian Movies — streak 0 days — HTTP 503
 - **Andy Haryana** — Indian Music — streak 0 days — HTTP 403
-- **MTV Local** — Indian Music — streak 1 days — HTTP 404
-- **Cine Canal** — International — streak 0 days — Timeout
 - **Teleritmo** — International — streak 0 days — HTTP 403
-- **Disney Channel** — Kids — streak 0 days — HTTP 403
 - **RTL Super** — Kids — streak 0 days — Timeout
 - **Madani Channel Bangla** — Religious — streak 0 days — HTTP 403
 - **8XM** — Review — streak 8 days — HTTP 404
@@ -115,7 +113,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Channel I** — Review — streak 0 days — Timeout
 - **Colors Bangla** — Review — streak 0 days — Timeout
 - **Colors Bangla** — Review — streak 9 days — HTTP 404
-- **Colors Bangla Cinema** — Review — streak 0 days — Timeout
+- **Colors Bangla Cinema** — Review — streak 0 days — HTTP 403
 - **Cricbuzz** — Review — streak 0 days — Timeout
 - **DBC News** — Review — streak 0 days — Timeout
 - **DBC News** — Review — streak 0 days — Network
@@ -150,6 +148,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **PTV Sports** — Review — streak 0 days — Timeout
 - **Paighan TV** — Review — streak 2 days — HTTP 404
 - **Pashto 1** — Review — streak 0 days — Timeout
+- **Periyar Vision** — Review — streak 0 days — HTTP 403
 - **Play Entertainment** — Review — streak 0 days — Timeout
 - **Punjabi Music** — Review — streak 3 days — HTTP 404
 - **Punjabi TV** — Review — streak 3 days — HTTP 404
@@ -189,6 +188,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **beIN SPORTS 1** — Review — streak 0 days — Timeout
 - **beIN SPORTS 2** — Review — streak 0 days — Timeout
 - **A Sports** — Sports — streak 0 days — HTTP 403
+- **Al Iraqia Sport** — Sports — streak 0 days — HTTP 404
 - **Star Sports 2** — Sports — streak 0 days — HTTP 403
 - **TIGO SPORTS** — Sports — streak 1 days — HTTP 404
 
