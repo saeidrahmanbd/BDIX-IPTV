@@ -7,18 +7,16 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-12-07 — `IPTV-Playlist.m3u`
 
-- New channel identities: **3**
+- New channel identities: **1**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **10 / 0**
+- Stream URLs added / removed: **1 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **3**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- Ayna TV
-- Jonmo Bhumi TV
-- DD Bharati
+- Filmax
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-07 — `International-Playlist.m3u`
@@ -27,7 +25,7 @@ Added channel identities (up to 10):
 - Channel identities removed: **0**
 - Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **3716**
+- Logo reference changes: **3719**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
