@@ -14,6 +14,24 @@ import logo_source_catalog as logo_source_catalog
 
 
 class LogoRepairSourceTests(unittest.TestCase):
+    def test_samsung_channel_logos_use_exact_region_ids_and_official_cdn_assets(self):
+        expected = {
+            "Xplore": "INBA4900023QJ_20220427T054726SQUARE.png_20220427054727.png",
+            "Mattel Jr.": "US4500002UB_20260421T141738SQUARE.png",
+            "Al-Ataba Al-Alawiya Quran TV": "tv_logo.webp",
+        }
+        for channel, filename in expected.items():
+            with self.subTest(channel=channel):
+                hint = logo_source_catalog.DIRECT_LOGO_HINTS[channel]
+                if channel == "Al-Ataba Al-Alawiya Quran TV":
+                    self.assertEqual(hint["url"], "https://www.imamali.net/design/image/temp/tv_logo.webp")
+                else:
+                    self.assertTrue(hint["url"].startswith("https://tvpnlogopus.samsungcloud.tv/"))
+                    self.assertTrue(hint["url"].endswith(filename))
+                self.assertIn("Alawi Shrine" if channel == "Al-Ataba Al-Alawiya Quran TV" else "Samsung", hint["source"])
+                self.assertTrue(hint["page"])
+                self.assertTrue(hint["license"])
+
     @patch("logo_source_catalog.fetch_bytes")
     def test_find_page_logo_parses_img_attributes(self, fetch_bytes):
         fetch_bytes.return_value = (
@@ -39,7 +57,7 @@ class LogoRepairSourceTests(unittest.TestCase):
     def test_new_missing_logo_sources_are_exact_and_attributed(self):
         direct = logo_source_catalog.DIRECT_LOGO_HINTS
         names = [
-            "Bangla Jago TV", "SportOutdoor tv", "That's 80s", "EN | FX2",
+            "Bangla Jago TV", "Xplore", "Mattel Jr.", "Al-Ataba Al-Alawiya Quran TV", "SportOutdoor tv", "That's 80s", "EN | FX2",
             "Tennis TV Classics", "Nick Jr East", "ID Investigation Discovery",
             "Trace Gospel Nigeria and East Africa", "Trace Gospel Southern Africa",
             "Travel Channel East", "DanceTV EDM Mainstage", "DanceTV Minimal Tech",

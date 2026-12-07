@@ -1265,6 +1265,30 @@ DIRECT_LOGO_HINTS = {
         "license": "Trademark registry image; attribution/source identification only, trademark and copyright rights remain with Sarthak Entertainment",
         "license_url": "https://www.quickcompany.in/trademarks/2724565-comedy-tadka",
     },
+    "Xplore": {
+        "url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBA4900023QJ_20220427T054726SQUARE.png_20220427054727.png",
+        "format": "PNG",
+        "page": "https://i.mjh.nz/SamsungTVPlus/in.m3u8",
+        "source": "Samsung TV Plus India catalogue entry INBA4900023QJ; exact channel identity and Samsung CDN logo URL matched",
+        "license": "Artwork served from Samsung's official CDN; source attribution only, no separate reuse licence asserted.",
+        "license_url": "",
+    },
+    "Mattel Jr.": {
+        "url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500002UB_20260421T141738SQUARE.png",
+        "format": "PNG",
+        "page": "https://news.samsung.com/us/samsung-mattel-brings-barbie-hot-wheels-action-mattel-jr-samsung-tv-plus/",
+        "source": "Samsung TV Plus channel asset US4500002UB, corroborated by Samsung's official Mattel channel launch announcement",
+        "license": "Artwork served from Samsung's official CDN; source attribution only, no separate reuse licence asserted.",
+        "license_url": "",
+    },
+    "Al-Ataba Al-Alawiya Quran TV": {
+        "url": "https://www.imamali.net/design/image/temp/tv_logo.webp",
+        "format": "WEBP",
+        "page": "https://www.imamali.net/?page=live",
+        "source": "Official Alawi Shrine live page links its Al-Ataba Al-Alawiya Satellite Channel; the adjacent tv_logo.webp is the channel-section mark",
+        "license": "Artwork hosted by the official shrine website; source attribution only, no separate reuse licence asserted.",
+        "license_url": "",
+    },
 }
 
 STOP_WORDS = {"hd", "uhd", "fhd", "sd", "4k", "8k", "1080p", "720p", "576p", "hevc", "h265", "h264"}
