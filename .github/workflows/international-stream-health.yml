@@ -200,6 +200,7 @@ jobs:
         run: |
           python -m py_compile scripts/international_stream_health.py scripts/reorganize_international_playlist.py scripts/discover_international_channels.py scripts/validate_international_health_output.py
           python -m unittest discover -s tests -p 'test_international_stream_health.py'
+          python -m unittest discover -s tests -p 'test_international_reorganization_current_playlist.py'
           python -m unittest discover -s tests -p 'test_international_protected_guard.py'
           python -m unittest discover -s tests -p 'test_international_discovery_policy.py'
       - name: Snapshot country-group thresholds before health reconciliation
@@ -215,6 +216,9 @@ jobs:
           # Review rows are restored; keep eligible orphan Backup reconciliation
           # and country grouping in the same International-only automation path.
           python scripts/reorganize_international_playlist.py
+          # Full reorganization pauses while manual discovery queues exist.
+          # Still reconcile the five-identity rule without editing those queues.
+          python scripts/reorganize_international_playlist.py --country-groups-only
           python scripts/enforce_playlist_attribution.py International-Playlist.m3u
           python scripts/validate_international_playlist.py --threshold-baseline /tmp/International-Playlist.pre-health.m3u
       - name: Reconcile recovery report with final policy groups and validate output
