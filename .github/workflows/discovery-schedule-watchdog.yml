@@ -58,6 +58,19 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: main
+          # The repository contains a large logo inventory; watchdog decisions
+          # need only the guard script, current playlists, and publication reports.
+          sparse-checkout: |
+            /scripts/discovery_schedule_guard.py
+            /reports/epg-playlist-audit.md
+            /reports/epg-publish-freshness.md
+            /reports/international-stream-health.md
+            /reports/maintenance-report.md
+            /reports/maintenance-publication.json
+            /IPTV-Playlist.m3u
+            /International-Playlist.m3u
+            /epg/epg.xml
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.12'
