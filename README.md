@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="assets/BDIX-IPTV Neon Global Channel Hub.png"
      alt="BDIX-IPTV hero banner featuring Bangladesh, India and Pakistan IPTV categories, sports, international channels, M3U playlists, channel logos and XMLTV EPG"
@@ -24,10 +24,9 @@
 
 <p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/stargazers"><img src="https://img.shields.io/github/stars/saeidrahmanbd/BDIX-IPTV?style=for-the-badge&label=GitHub%20Stars&logo=github&color=F5C542" alt="GitHub Stars"></a></p>
 <p><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/commits/main"><img src="https://img.shields.io/github/last-commit/saeidrahmanbd/BDIX-IPTV/main?style=flat-square" alt="Last commit"></a></p>
-<div align="left">
 
 ### Bangla TV · India · Pakistan · Sports · International Channels · XMLTV EPG
-BDIX-IPTV is a free Bangladeshi IPTV M3U/M3U8 playlist project bringing together Bangladeshi, Indian, Pakistani, sports and international channel collections. The project maintains locally hosted channel logos, structured channel metadata, backup stream references and a shared XMLTV Electronic Programme Guide (EPG), giving compatible IPTV players an organized viewing resource. The repository publishes playlist references and related metadata; it does not host or operate television channels or video streams.
+BDIX-IPTV is a free Bangladeshi IPTV M3U/M3U8 playlist project bringing together Bangladeshi, Indian, Pakistani, sports and international channel collections. The project maintains locally hosted channel logos, structured channel metadata, backup stream references and a shared XMLTV Electronic Program Guide (EPG), giving compatible IPTV players an organized viewing resource. The repository publishes playlist references and related metadata; it does not host or operate television channels or video streams.
 
 
 <div align="left">
@@ -46,10 +45,12 @@ The core collection brings together channels from Bangladesh, India and Pakistan
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u
 ```
 
-The International Playlist includes every channel in the Master Playlist, plus additional eligible channels from Bangladesh, India, Pakistan and countries around the globe. Country-based organization, broad channel variety and a dedicated Adult category make it an expanded companion collection.
+The International Playlist is a separate, wider collection. It shares many channels with the Master Playlist, adds eligible channels from Bangladesh, India, Pakistan and countries around the globe, is organized by country, and includes a dedicated Adult group.
 
-Both playlists use locally maintained channel artwork and metadata and share the project's XMLTV programme guide.
+Both playlists use locally maintained channel artwork and metadata and share the project's XMLTV program guide.
 
+
+</div>
 
 </div>
 
@@ -198,18 +199,36 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 
 ## Choose Your Playlist
 
-Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports and selected international collection, with religious, kids and documentary channels as complementary categories. The **International Playlist** contains the complete Master Playlist channel set plus additional eligible channels from countries worldwide, with an Adult category exclusive to that playlist.
+Choose the **Master Playlist** for the core Bangladesh, India, Pakistan, sports and selected international collection, with religious, kids and documentary channels as complementary categories. The **International Playlist** is a separate, wider collection that shares many channels with the Master Playlist and adds eligible channels from countries worldwide, plus an Adult group.
 
 | | [Master Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 |---|---|---|
 | **Primary focus** | Bangladesh, India, Pakistan, sports and selected international channels | Complete Master Playlist plus additional eligible channels from multiple countries |
-| **Content scope** | Core country and sports channels, with religious, kids and documentary categories | All Master Playlist channels, expanded country coverage and an exclusive Adult category |
+| **Content scope** | Core country and sports channels, with religious, kids and documentary categories | Wider country coverage, including many channels not in the Master Playlist, and an Adult group |
 | **Best for** | Everyday viewing across core South Asian and selected international categories | Keeping the full Master Playlist lineup while exploring additional worldwide channels |
 | **Sports group** | Yes — dedicated group | Yes — dedicated group |
-| **Dedicated Adult category** | The Master Playlist focuses on its core country, sports and complementary categories | Available as an additional category in the International Playlist |
+| **Adult group** | Not included | Included as a separate `Adult` group |
 | **File** | `IPTV-Playlist.m3u` | `International-Playlist.m3u` |
 | **Download** | [Download Main Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download International Playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 
+
+---
+
+## Understanding the Backup and Review Groups
+
+Both playlists contain two groups outside the regular channel lineup. They are listed for transparency, but they behave differently from the main groups.
+
+| Group | What it contains | How to use it |
+|---|---|---|
+| **Backup** | Alternative stream addresses for channels that also have an entry in a primary group. Backup entries share the same `tvg-id` as their primary entry, so they use the same guide data. | If a primary entry does not play, try the Backup entry for the same channel. |
+| **Review** | Entries awaiting manual review. Some duplicate a primary channel; others have no primary entry. | Unverified. Test before relying on them. Entries may be fixed, renamed, moved or removed. |
+
+Counts at the time of writing (7 December 2026). Channel counts are unique `tvg-id` values.
+
+| Playlist | Backup entries (channels) | Review entries (channels) |
+|---|---|---|
+| Master | 486 (259) | 151 (140) |
+| International | 577 (354) | 1,118 (957) |
 
 ---
 
@@ -232,12 +251,19 @@ The M3U/M3U8 playlists work with many IPTV applications and media players, inclu
 
 ## Shared XMLTV EPG
 
-A shared XMLTV Electronic Programme Guide is available for compatible players. Programme information appears only where channel identifiers match and schedule data is available.
+A shared XMLTV program guide is available for compatible players. Program information appears only where a channel's `tvg-id` matches a channel in the guide and schedule data exists for that channel.
 
-![Illustrative XMLTV programme guide preview; programme titles are examples, not live schedules](assets/epg-timeline.svg)
+![Illustrative XMLTV program guide preview; program titles are examples, not live schedules](assets/epg-timeline.svg)
 
 **XMLTV URL:**
 <https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml>
+
+### What to expect
+
+- **Coverage is partial.** In the [EPG Coverage Report](reports/epg-coverage.md) dated 7 December 2026, 1,035 of 2,668 audited channel IDs (38.8%) had a source mapping, and 903 (33.8%) had usable current or future schedules. Many channels will have no guide data. This is expected, not a fault in your setup.
+- **Matching is by `tvg-id`.** The guide uses each playlist entry's `tvg-id` as its channel ID. These are not the upstream provider's source IDs, so a channel can have a working stream and still show no guide data.
+- **Times are UTC.** Program times include an explicit `+0000` offset. Players convert them to local time when they read the offset correctly. If times look shifted, check your player's time zone setting before reporting a problem.
+- **The guide updates daily.** The [EPG refresh workflow](.github/workflows/epg-refresh.yml) runs on a daily schedule and when playlist or EPG inputs change. If a new guide fails its quality checks, the last validated guide is kept.
 
 ### Configure the EPG
 
@@ -245,7 +271,11 @@ A shared XMLTV Electronic Programme Guide is available for compatible players. P
 2. Add an external XMLTV source.
 3. Paste the URL above, save and refresh the guide.
 
-EPG coverage varies by channel. If a guide is empty, check the channel's `tvg-id`, refresh the EPG and confirm that matching schedule data exists.
+### If a channel's guide is empty
+
+1. Confirm the channel's `tvg-id` in the playlist matches a channel ID in [`epg/epg.xml`](epg/epg.xml).
+2. Refresh the guide in your player.
+3. Check the [EPG Coverage Report](reports/epg-coverage.md) to see whether schedule data exists for that channel.
 
 **EPG resources:** [Coverage & Mapping Report](reports/epg-coverage.md) · [EPG Documentation](epg/README.md) · [EPG files](epg/)
 
@@ -258,7 +288,7 @@ Browse the project's main files, documentation and maintenance resources.
 | Resource | Contents |
 |---|---|
 | [🖼️ Channel logos](logos/) | Locally maintained artwork |
-| [🗓️ XMLTV EPG](epg/) | Programme guide, mappings and source files |
+| [🗓️ XMLTV EPG](epg/) | Program guide, mappings and source files |
 | [📊 Playlist audit](reports/iptv-playlist-audit.md) | Playlist quality and metadata findings |
 | [📈 EPG coverage](reports/epg-coverage.md) | EPG mapping and schedule coverage |
 | [🩺 Stream health](reports/stream-health.md) | Stream diagnostic results |
@@ -268,7 +298,7 @@ Browse the project's main files, documentation and maintenance resources.
 | [⚙️ Workflows](.github/workflows/) | Scheduled checks and automation |
 | [🧰 Scripts](scripts/) | Validation and maintenance tools |
 
-[View GitHub Actions activity](https://github.com/saeidrahmanbd/BDIX-IPTV/actions). Reports reflect the time of testing; external streams and programme schedules can change.
+[View GitHub Actions activity](https://github.com/saeidrahmanbd/BDIX-IPTV/actions). Reports reflect the time of testing; external streams and program schedules can change.
 
 ---
 
@@ -297,13 +327,13 @@ The playlists and project information are publicly accessible. BDIX-IPTV brings 
 <details>
 <summary><strong>2. Which playlist should I use?</strong></summary>
 
-Choose `IPTV-Playlist.m3u` as the **Master Playlist** for a versatile core collection of Bangladesh, India, Pakistan, sports and selected international channels, complemented by religious, kids and documentary categories. `International-Playlist.m3u` contains every channel in the Master Playlist plus additional eligible worldwide channels and a dedicated Adult category. Both playlists share the project's XMLTV programme guide.
+Use `IPTV-Playlist.m3u` (the **Master Playlist**) for the core Bangladesh, India, Pakistan, sports and selected international collection. Use `International-Playlist.m3u` for the wider worldwide lineup and its Adult group. Both playlists share the same program guide.
 </details>
 
 <details>
 <summary><strong>3. Does the main IPTV playlist include sports channels?</strong></summary>
 
-Yes. Both published playlists feature a dedicated Sports group. The Master Playlist brings together Bangladesh, India, Pakistan, sports and selected international channels, complemented by religious, kids and documentary categories. The International Playlist adds an extensive worldwide selection, broader country coverage and a dedicated Adult category. Together, the two collections offer complementary ways to explore the channel lineup.
+Yes. Both playlists have a dedicated Sports group.
 </details>
 
 <details>
@@ -321,7 +351,7 @@ External stream endpoints may become unavailable, restricted or temporarily unre
 <details>
 <summary><strong>6. Why is the TV guide empty for some channels?</strong></summary>
 
-Not every channel has programme schedules. Check its `tvg-id`, refresh the EPG and consult the [EPG Coverage Report](reports/epg-coverage.md).
+Not every channel has program schedules. Check its `tvg-id`, refresh the EPG and consult the [EPG Coverage Report](reports/epg-coverage.md).
 </details>
 
 <details>
@@ -349,7 +379,7 @@ Help improve channel identification, playlist organization, metadata accuracy an
 **Saeid Rahman**  
 _Project Maintainer_
 
-For technical support, project suggestions, collaboration and documentation enquiries:
+For technical support, project suggestions, collaboration and documentation inquiries:
 
 [![Email](https://img.shields.io/badge/EMAIL-saeidrahman.mkt%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saeidrahman.mkt@gmail.com)
 
@@ -365,15 +395,15 @@ For technical support, project suggestions, collaboration and documentation enqu
 
 The project's original code and documentation are available under the [MIT License](LICENSE), to the extent owned by the maintainer.
 
-Broadcaster names, channel logos, trademarks, programme information, stream endpoints, artwork and other third-party materials remain the property of their respective owners and are subject to their applicable rights and terms. The project identifies and organizes these materials as part of its channel-reference resources.
+Broadcaster names, channel logos, trademarks, program information, stream endpoints, artwork and other third-party materials remain the property of their respective owners and are subject to their applicable rights and terms. The project identifies and organizes these materials as part of its channel-reference resources.
 
 | Important point | Explanation |
 |---|---|
-| Project resources | BDIX-IPTV maintains playlist references, channel information, artwork, metadata and XMLTV programme-guide resources for compatible IPTV players. |
+| Project resources | BDIX-IPTV maintains playlist references, channel information, artwork, metadata and XMLTV program-guide resources for compatible IPTV players. |
 | Playlist references | The project provides stream references and associated playlist information. |
 | Stream sources | Stream endpoints are maintained by their respective providers and their availability can change. |
-| Programme schedules | The shared XMLTV EPG brings together programme data where source schedules and channel mappings are available. |
-| Playback and guide information | Stream performance, channel availability and programme schedules can vary by provider, region, network and data coverage. |
+| Program schedules | The shared XMLTV EPG brings together program data where source schedules and channel mappings are available. |
+| Playback and guide information | Stream performance, channel availability and program schedules can vary by provider, region, network and data coverage. |
 | User responsibility | Users must comply with applicable laws, copyright requirements, broadcaster rights and third-party service terms. |
 
 ---
