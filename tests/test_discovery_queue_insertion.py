@@ -84,3 +84,31 @@ class DiscoveryQueueInsertionTests(unittest.TestCase):
                 row("New Candidate", "New Channels", "https://example.org/new.m3u8"),
                 REGISTRY,
             )
+
+    def test_case_variant_existing_review_rows_fail_closed(self):
+        original = [
+            "#EXTM3U",
+            "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(REGISTRY),
+            *row("Review One", "Review", "https://example.org/review.m3u8"),
+            *row("Review Variant", "review", "https://example.org/review-variant.m3u8"),
+            *row("Review Two", "Review", "https://example.org/review2.m3u8"),
+        ]
+        with self.assertRaisesRegex(SystemExit, "already split before discovery"):
+            discovery.insert_queue_rows(
+                original, "New Channels",
+                row("New Candidate", "New Channels", "https://example.org/new.m3u8"),
+                REGISTRY,
+            )
+
+    def test_case_variant_new_queue_label_is_rejected(self):
+        original = [
+            "#EXTM3U",
+            "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(REGISTRY),
+            *row("Review One", "Review", "https://example.org/review.m3u8"),
+        ]
+        with self.assertRaisesRegex(SystemExit, "targets 'new channels'"):
+            discovery.insert_queue_rows(
+                original, "New Channels",
+                row("New Candidate", "new channels", "https://example.org/new.m3u8"),
+                REGISTRY,
+            )
