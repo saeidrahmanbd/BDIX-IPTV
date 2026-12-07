@@ -868,6 +868,91 @@ def queue_extinf(a: dict[str, str], name: str, group: str, country: str, logo_ro
     return normalize_queue_logo(extinf(a, name, group, country), logo_root)
 
 
+def insert_queue_rows(current_lines, group, additions, registry):
+    """Insert only new queue blocks at the contract position; preserve every old block."""
+    if not additions:
+        return current_lines
+    rank = {str(value).casefold(): index for index, value in enumerate(registry)}
+    target_key = str(group).strip().casefold()
+    if target_key not in rank:
+        raise SystemExit(f"Queue group {group!r} is absent from the permanent registry.")
+
+    def split(lines):
+        first = next((i for i, line in enumerate(lines) if line.startswith("#EXTINF:")), len(lines))
+        prefix, blocks, current = list(lines[:first]), [], None
+        for line in lines[first:]:
+            if line.startswith("#EXTINF:"):
+                if current is not None:
+                    blocks.append(current)
+                current = [line]
+            elif current is None:
+                prefix.append(line)
+            else:
+                current.append(line)
+        if current is not None:
+            blocks.append(current)
+        return prefix, blocks
+
+    prefix, blocks = split(current_lines)
+    seen, closed, last, last_rank = set(), set(), "", -1
+    for block in blocks:
+        info = next((line for line in block if line.startswith("#EXTINF:")), "")
+        existing_group = (attrs(info).get("group-title") or "").strip()
+        key = existing_group.casefold()
+        if not key or key not in rank:
+            raise SystemExit(f"Existing IPTV row has an empty or unregistered group {existing_group!r}; discovery write refused.")
+        if key != last:
+            if key in closed:
+                raise SystemExit(f"Existing IPTV group is already split before discovery: {existing_group}")
+            if last and rank[key] < last_rank:
+                raise SystemExit(f"Existing IPTV group order is already invalid before discovery: {existing_group}")
+            if last:
+                closed.add(last)
+            last, last_rank = key, rank[key]
+
+    if len(additions) % 2:
+        raise SystemExit(f"Queue additions for {group!r} are not complete EXTINF/URL pairs.")
+    additions_blocks = []
+    for index in range(0, len(additions), 2):
+        block = additions[index:index + 2]
+        info = block[0]
+        if not info.startswith("#EXTINF:") or not block[1].strip().startswith(("http://", "https://")):
+            raise SystemExit(f"Queue addition for {group!r} is malformed; discovery write refused.")
+        actual_group = (attrs(info).get("group-title") or "").strip()
+        if actual_group.casefold() != target_key:
+            raise SystemExit(f"Queue addition targets {actual_group!r}, expected {group!r}.")
+        additions_blocks.append(block)
+
+    matching = [i for i, block in enumerate(blocks)
+                if (attrs(next(line for line in block if line.startswith("#EXTINF:"))).get("group-title") or "").strip().casefold() == target_key]
+    if matching:
+        if matching != list(range(matching[0], matching[-1] + 1)):
+            raise SystemExit(f"Existing IPTV queue group {group!r} is split; refusing to modify the playlist.")
+        insert_at = matching[-1] + 1
+    else:
+        insert_at = next(
+            (i for i, block in enumerate(blocks)
+             if rank[(attrs(next(line for line in block if line.startswith("#EXTINF:"))).get("group-title") or "").strip().casefold()] > rank[target_key]),
+            len(blocks),
+        )
+    blocks[insert_at:insert_at] = additions_blocks
+
+    closed, last, last_rank = set(), "", -1
+    for block in blocks:
+        info = next(line for line in block if line.startswith("#EXTINF:"))
+        value = (attrs(info).get("group-title") or "").strip()
+        key = value.casefold()
+        if key != last:
+            if key in closed:
+                raise SystemExit(f"Queue insertion would split IPTV group {value}; playlist left unchanged.")
+            if last:
+                closed.add(last)
+            if rank[key] < last_rank:
+                raise SystemExit(f"Queue insertion would violate permanent IPTV group order at {value}; playlist left unchanged.")
+            last, last_rank = key, rank[key]
+    return prefix + [line for block in blocks for line in block]
+
+
 def main() -> int:
     # Discovery is append-only: never purge, normalize, migrate, or rewrite an
     # existing EXTINF/URL block. Existing rows are used only as identity/URL indexes.
@@ -938,31 +1023,6 @@ def main() -> int:
     new_channels = new_channels[:40]
     new_backups = new_backups[:80]
 
-    def insert_queue_rows(current_lines, group, additions):
-        if not additions:
-            return current_lines
-        rank = {value: index for index, value in enumerate(registry)}
-        matching = [
-            i for i, line in enumerate(current_lines)
-            if line.startswith("#EXTINF:") and attrs(line).get("group-title", "").strip() == group
-        ]
-        if matching:
-            last = matching[-1]
-            insert_at = next(
-                (i for i in range(last + 1, len(current_lines)) if current_lines[i].startswith("#EXTINF:")),
-                len(current_lines),
-            )
-        else:
-            target_rank = rank[group]
-            insert_at = next(
-                (i for i, line in enumerate(current_lines)
-                 if line.startswith("#EXTINF:")
-                 and rank.get(attrs(line).get("group-title", "").strip(), len(rank)) > target_rank),
-                len(current_lines),
-            )
-        current_lines[insert_at:insert_at] = additions
-        return current_lines
-
     lines = original.replace("\r", "").splitlines()
     registry_indexes = [i for i, line in enumerate(lines)
                         if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")]
@@ -982,8 +1042,8 @@ def main() -> int:
     for country, a, name, url in new_backups:
         new_backup_rows.extend([queue_extinf(a, name, "New Backups", country), url])
     # Modify only the two discovery queues; do not sort or normalize old records.
-    lines = insert_queue_rows(lines, "New Channels", new_channel_rows)
-    lines = insert_queue_rows(lines, "New Backups", new_backup_rows)
+    lines = insert_queue_rows(lines, "New Channels", new_channel_rows, registry)
+    lines = insert_queue_rows(lines, "New Backups", new_backup_rows, registry)
 
     # The permanent category registry is read-only during discovery.
     PLAYLIST.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
