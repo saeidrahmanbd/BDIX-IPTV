@@ -9,10 +9,10 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 # [post-repair-production-run] 2026-12-03: run maintenance on the corrected main revision.
 # [master-audit] 2026-12-07: rerun full maintenance against the latest protected playlists after discovery-probe repair.
 
-# Coalesce repeated pushes while preserving the active run and newest pending run.
+# A new main push supersedes stale maintenance code; manual/scheduled runs remain serialized.
 concurrency:
   group: iptv-playlist-update-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'push' }}
   queue: max
 
 on:
@@ -385,8 +385,43 @@ jobs:
             sleep 5
           done
           exit 1
-      - name: Publish fresh dashboard diagnostics after blocked maintenance
-        if: ${{ failure() }}
+      - name: Upload maintenance safety reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: iptv-maintenance-safety-${{ github.run_number }}
+          path: |
+            reports/proposed-removals.md
+            reports/iptv-metadata-backfill.md
+            reports/iptv-playlist-audit.md
+            reports/stream-health.md
+            reports/stream-risk-review.md
+            reports/pre-publish-gate.md
+          if-no-files-found: warn
+          retention-days: 14
+# Recovery verification trigger: 2026-12-02
+# Trigger targeted recovery check: [manual-iptv-maintenance] run maintenance verification
+
+  dashboard_diagnostics:
+    needs: [daily_guard, maintain]
+    if: ${{ always() && needs.maintain.result == 'failure' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    concurrency:
+      group: iptv-dashboard-diagnostics-${{ github.ref }}
+      cancel-in-progress: true
+      queue: max
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          fetch-depth: 50
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - name: Publish fresh dashboard diagnostics outside the playlist writer lock
         shell: bash
         run: |
           set -euo pipefail
@@ -397,9 +432,12 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             git clean -fd
-            python scripts/refresh_dashboard_diagnostics.py
+            if ! python scripts/refresh_dashboard_diagnostics.py; then
+              echo "::warning::Dashboard inputs changed or diagnostics failed; retrying against latest main."
+              sleep 3
+              continue
+            fi
             git reset
-            # Recovery may publish reports/dashboard only; never stage playlist bytes.
             if ! git diff --exit-code -- IPTV-Playlist.m3u International-Playlist.m3u; then
               echo "::error::Dashboard recovery modified a playlist; refusing to publish."
               exit 1
@@ -419,19 +457,3 @@ jobs:
           done
           echo "::error::Could not publish fresh dashboard diagnostics after 3 attempts."
           exit 1
-      - name: Upload maintenance safety reports
-        if: always()
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
-        with:
-          name: iptv-maintenance-safety-${{ github.run_number }}
-          path: |
-            reports/proposed-removals.md
-            reports/iptv-metadata-backfill.md
-            reports/iptv-playlist-audit.md
-            reports/stream-health.md
-            reports/stream-risk-review.md
-            reports/pre-publish-gate.md
-          if-no-files-found: warn
-          retention-days: 14
-# Recovery verification trigger: 2026-12-02
-# Trigger targeted recovery check: [manual-iptv-maintenance] run maintenance verification
