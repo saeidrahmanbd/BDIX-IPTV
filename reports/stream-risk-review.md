@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-12-07T09:03:54+00:00**
+Generated: **2026-12-07T09:17:04+00:00**
 IPTV-Playlist.m3u SHA-256: **2ad7edab42a7ce1c1e0fc6974a683f1b7db97921b211bbe3d0c089d171723e35**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1618 |
-| Reachable | 1465 |
-| Failed this check | 153 |
+| Reachable | 1469 |
+| Failed this check | 149 |
 | Persistent failures (3+ consecutive) | 22 |
 
 ### Persistent failures
@@ -37,7 +37,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Channel 52** — Review — consecutive failed days: **3** — HTTP 404
 - **Channel 52** — Review — consecutive failed days: **3** — HTTP 404
 - **Channel 52** — Review — consecutive failed days: **3** — HTTP 404
-- **Colors Bangla** — Review — consecutive failed days: **9** — HTTP 404
+- **Colors Bangla** — Review — consecutive failed days: **9** — 200
 - **Duronto TV** — Review — consecutive failed days: **11** — HTTP 404
 - **Green TV** — Review — consecutive failed days: **6** — HTTP 404
 - **Hindi Hits** — Review — consecutive failed days: **8** — HTTP 404
@@ -46,7 +46,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Only Music** — Review — consecutive failed days: **7** — HTTP 404
 - **Punjabi Music** — Review — consecutive failed days: **3** — HTTP 404
 - **Punjabi TV** — Review — consecutive failed days: **3** — HTTP 404
-- **Punjabi TV** — Review — consecutive failed days: **3** — HTTP 404
+- **Punjabi TV** — Review — consecutive failed days: **3** — Timeout
 - **Rupashi Bangla TV** — Review — consecutive failed days: **7** — HTTP 404
 - **Sangeet Bangla** — Review — consecutive failed days: **5** — HTTP 404
 - **Thanima** — Review — consecutive failed days: **3** — HTTP 404
