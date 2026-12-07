@@ -27,6 +27,34 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
         self.assertEqual(target, "Review")
         self.assertIsNone(reason)
 
+    def test_country_group_cli_returns_zero_when_rows_are_reassigned(self):
+        import json
+        import subprocess
+
+        registry = reorg.group_order_policy.merge_order({"International", "Paraguay"})
+        lines = [
+            "#EXTM3U",
+            "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry, ensure_ascii=False),
+        ]
+        for index in range(1, 5):
+            name = f"Paraguay Movie {index}"
+            lines.extend([
+                f'#EXTINF:-1 tvg-id="paraguay{index}.py" tvg-name="{name}" tvg-country="PY" tvg-content="Movies" group-title="International",{name}',
+                f"https://example.org/paraguay-{index}.m3u8",
+            ])
+        lines.extend([
+            '#EXTINF:-1 tvg-id="paraguay5.py" tvg-name="Paraguay Movie 5" tvg-country="PY" tvg-content="Movies" group-title="Paraguay",Paraguay Movie 5',
+            "https://example.org/paraguay-5.m3u8",
+        ])
+        with tempfile.TemporaryDirectory() as directory:
+            Path(directory, "International-Playlist.m3u").write_text("\\n".join(lines) + "\\n", encoding="utf-8")
+            result = subprocess.run(
+                [sys.executable, str(ROOT / "scripts" / "reorganize_international_playlist.py"), "--country-groups-only"],
+                cwd=directory, capture_output=True, text=True,
+            )
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            self.assertIn('"rows_reassigned": 4', result.stdout)
+
     def test_country_group_threshold_reconciliation_preserves_discovery_and_protected_queues(self):
         import json
         import re
