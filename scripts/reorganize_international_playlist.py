@@ -8,6 +8,7 @@ import json
 import re
 import unicodedata
 import urllib.parse
+import sys
 import discover_international_channels as discovery
 import discover_bd_in_new_queues as bd_policy
 import international_group_order as group_order_policy
@@ -530,6 +531,121 @@ def natural_key(value):
     value = unicodedata.normalize("NFKD", str(value or "")).casefold()
     return tuple((1, int(item)) if item.isdigit() else (0, item) for item in re.split(r"(\d+)", value))
 
+def reconcile_country_groups_only(playlist_path=PLAYLIST):
+    """Reconcile the five-identity rule without touching manual-review queues.
+
+    This narrow mode is used by International health after stream removals and
+    Review recovery. Full reorganization intentionally pauses when discovery
+    queues exist, but country-threshold validation must still be able to move
+    eligible primary rows between International and their dedicated country
+    groups. Backup, Review, Adult and discovery-queue rows are never counted or
+    modified.
+    """
+    playlist_path = Path(playlist_path)
+    if not playlist_path.is_file():
+        raise SystemExit("International-Playlist.m3u is missing; refusing country-group reconciliation.")
+    original = playlist_path.read_text(encoding="utf-8-sig")
+    preamble, blocks = parse_playlist(original)
+    registry_indices = [
+        index for index, line in enumerate(preamble)
+        if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")
+    ]
+    if len(registry_indices) != 1:
+        raise SystemExit(f"Expected one category registry; found {len(registry_indices)}.")
+    registry_index = registry_indices[0]
+    try:
+        registry = json.loads(preamble[registry_index].split(":", 1)[1])
+    except (IndexError, json.JSONDecodeError) as exc:
+        raise SystemExit(f"Invalid International category registry: {exc}") from exc
+    if not isinstance(registry, list):
+        raise SystemExit("International category registry must be a list.")
+
+    country_labels = {
+        ("pakistani" if code == "PK" else discovery.country_group(code).casefold()): code
+        for code in discovery.ISO_CODES
+        if code not in {"BD", "IN"} and discovery.country_group(code)
+    }
+    identities = defaultdict(set)
+    row_codes = {}
+    for index, block in enumerate(blocks):
+        if not block or not block[0].startswith("#EXTINF:"):
+            continue
+        a = attrs(block[0])
+        group = str(a.get("group-title") or "").strip()
+        group_key = group.casefold()
+        name = clean_name(a.get("tvg-name") or split_info(block[0])[1])
+        if group_key in country_labels:
+            code = country_labels[group_key]
+        elif group_key == "international":
+            code = discovery.country_code(a)
+        else:
+            continue
+        if code not in discovery.ISO_CODES or code in {"BD", "IN"} or not discovery.country_group(code):
+            continue
+        if not discovery.counts_toward_country_group(group, code):
+            continue
+        identity = discovery.primary_identity(a, name)
+        if identity:
+            identities[code].add(identity)
+            row_codes[index] = code
+
+    qualifying = {
+        code for code, names in identities.items()
+        if len(names) >= discovery.COUNTRY_THRESHOLD
+    }
+    changes = 0
+    for index, block in enumerate(blocks):
+        code = row_codes.get(index)
+        if not code or not block or not block[0].startswith("#EXTINF:"):
+            continue
+        current = str(attrs(block[0]).get("group-title") or "").strip()
+        current_key = current.casefold()
+        if current_key == "international" and code in qualifying:
+            target = "Pakistani" if code == "PK" else discovery.country_group(code)
+        elif current_key in country_labels and code not in qualifying:
+            target = "International"
+        else:
+            continue
+        if target and target != current:
+            pattern = re.compile(r'(\bgroup-title=")[^"]*(")')
+            if not pattern.search(block[0]):
+                raise SystemExit(f"Cannot safely update missing group-title for {clean_name(attrs(block[0]).get('tvg-name') or split_info(block[0])[1])!r}.")
+            block[0] = pattern.sub(lambda match: match.group(1) + target + match.group(2), block[0], count=1)
+            changes += 1
+
+    if not changes:
+        print("Country-group threshold reconciliation: no changes required; playlist left untouched.")
+        return 0
+
+    present_groups = {
+        str(attrs(block[0]).get("group-title") or "").strip()
+        for block in blocks if block and block[0].startswith("#EXTINF:")
+    }
+    registry = group_order_policy.merge_order(set(registry) | present_groups)
+    preamble[registry_index] = "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry, ensure_ascii=False)
+    rank = {group: index for index, group in enumerate(registry)}
+    # Python's stable sort consolidates groups while preserving the original
+    # relative order of every row within its destination group.
+    blocks.sort(key=lambda block: rank.get(
+        str(attrs(block[0]).get("group-title") or "").strip(), len(rank)
+    ))
+    seen_groups = []
+    for block in blocks:
+        group = str(attrs(block[0]).get("group-title") or "").strip()
+        if group and (not seen_groups or seen_groups[-1] != group):
+            seen_groups.append(group)
+    group_order_policy.validate_order(registry, seen_groups)
+    updated = "\n".join(preamble + [line for block in blocks for line in block]).rstrip() + "\n"
+    playlist_path.write_text(updated, encoding="utf-8")
+    print(json.dumps({
+        "country_group_threshold_reconciliation": "PASS",
+        "rows_reassigned": changes,
+        "qualifying_countries": sorted(qualifying),
+        "protected_queues_untouched": True,
+    }, ensure_ascii=False))
+    return changes
+
+
 def main():
     if not PLAYLIST.is_file():
         raise SystemExit("International-Playlist.m3u is missing; refusing to create it.")
@@ -893,4 +1009,6 @@ def main():
                       "groups": dict(group_counts)}, ensure_ascii=False))
 
 if __name__ == "__main__":
+    if "--country-groups-only" in sys.argv[1:]:
+        raise SystemExit(reconcile_country_groups_only())
     main()
