@@ -47,7 +47,7 @@ class EPGRefreshNeededTests(unittest.TestCase):
         self.assertIn('"IPTV New Channel Discovery"', workflow)
         self.assertIn('"International Channel Discovery"', workflow)
         self.assertIn('"International Stream Health"', workflow)
-        self.assertNotIn('"Playlist Logo Repair and Localization"', workflow)
+        self.assertIn('"Playlist Logo Repair and Localization"', workflow)
         self.assertIn("needs.daily_guard.outputs.should_run == 'true'", workflow)
         self.assertIn("github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'", workflow)
         self.assertIn("push:", workflow)
