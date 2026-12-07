@@ -27,13 +27,25 @@ Removed channel identities (up to 10):
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-07 — `International-Playlist.m3u`
 
-- New channel identities: **0**
+- New channel identities: **20**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- Stream URLs added / removed: **28 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **3719**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- Alfa Dramas (720p)
+- ANTENNA 2000s Movies
+- ANTENNA Adventure
+- ANTENNA Amoral
+- ANTENNA China & Hong Kong
+- ANTENNA Crime
+- ANTENNA Detective
+- ANTENNA Disaster Movies
+- ANTENNA Epics & Legends
+- ANTENNA Fantasy
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
