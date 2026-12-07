@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
     paths:
+      - "docs/*.html"
+      - docs/site.css
+      - "docs/assets/**"
       - docs/sitemap.xml
       - docs/sitemap.txt
       - docs/robots.txt
