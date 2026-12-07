@@ -17,7 +17,7 @@
 <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u"><img src="https://img.shields.io/badge/▶_INTERNATIONAL_PLAYLIST-8957E5?style=for-the-badge" alt="Download International Playlist"></a>
 <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml"><img src="https://img.shields.io/badge/🗓_XMLTV_EPG-238636?style=for-the-badge" alt="Open XMLTV EPG"></a>
 
-[🌐 Website](https://saeidrahmanbd.github.io/BDIX-IPTV/) · [📖 Playlist Guide](https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html) · [🇧🇩 বাংলা গাইড](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html) · [FAQ](#faq)
+[🌐 Website](https://saeidrahmanbd.github.io/BDIX-IPTV/) · [📖 Playlist Guide](https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html) · [🏅 Sports IPTV](https://saeidrahmanbd.github.io/BDIX-IPTV/sports-iptv.html) · [🗓️ XMLTV EPG Guide](https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html) · [🇧🇩 বাংলা গাইড](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html) · [FAQ](#faq)
 
 [![GitHub Stars](https://img.shields.io/github/stars/saeidrahmanbd/BDIX-IPTV?style=flat-square&label=Stars)](https://github.com/saeidrahmanbd/BDIX-IPTV/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/saeidrahmanbd/BDIX-IPTV/main?style=flat-square)](https://github.com/saeidrahmanbd/BDIX-IPTV/commits/main)
@@ -190,7 +190,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 2. Add it to a compatible IPTV app using **Add Playlist by URL**.
 3. To use the TV guide, add the [XMLTV EPG URL](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml) in the app's EPG settings.
 
-## 📱 Compatible IPTV players
+For sports categories and setup notes, see the [Sports IPTV guide](https://saeidrahmanbd.github.io/BDIX-IPTV/sports-iptv.html).\n\n## 📱 Compatible IPTV players
 
 The M3U/M3U8 playlists work with many IPTV applications and media players. Menu names and features vary by app, version and device.
 
@@ -225,7 +225,7 @@ A shared XMLTV program guide is available for compatible players. Program inform
 2. Refresh the guide in your player.
 3. Check the [EPG Coverage Report](reports/epg-coverage.md) for that channel's status.
 
-**EPG resources:** [Coverage & Mapping Report](reports/epg-coverage.md) · [EPG Documentation](epg/README.md) · [EPG files](epg/)
+**EPG resources:** [Setup and troubleshooting guide](https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html) · [Coverage & Mapping Report](reports/epg-coverage.md) · [EPG Documentation](epg/README.md) · [EPG files](epg/)
 
 ---
 
