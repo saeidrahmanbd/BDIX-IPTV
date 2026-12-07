@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5600,
-  "all_explicitly_referenced_logo_files": 2917,
-  "runtime_referenced_logo_files": 2915,
-  "playlist_referenced_logo_files": 2843,
-  "apparently_unreferenced_by_any_text_file": 2683,
-  "apparently_unreferenced_by_runtime_sources": 2685,
+  "all_explicitly_referenced_logo_files": 2915,
+  "runtime_referenced_logo_files": 2913,
+  "playlist_referenced_logo_files": 2836,
+  "apparently_unreferenced_by_any_text_file": 2685,
+  "apparently_unreferenced_by_runtime_sources": 2687,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -11354,10 +11354,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/51-radio-tv-e8d259fe6ea7ecbc097d.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/70-80-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -16744,10 +16740,6 @@
     "logos/international/famatv-1080p-not-24-7.png": [
       "reports/logo-source-registry.json"
     ],
-    "logos/international/farra-play-576p.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/international/fashiontv-india-576p.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -17270,7 +17262,6 @@
     ],
     "logos/kalika-tv.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kanal1-sport-725b778c574c5e1a5ad2.png": [
@@ -17882,8 +17873,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/maimon-tv-canal-3-022efdea1e.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/maincast-cybersport-0b6e1be6a1932f909cbf.png": [
@@ -17973,8 +17962,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/marutam-tv-5f5ac641e3.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/mas23-tv-e8228c1913.png": [
@@ -18829,8 +18816,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/nascar-6df5f912964a80b9ca63.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/nash-kinopokaz-b05fcffc7d.png": [
@@ -20038,7 +20023,6 @@
     ],
     "logos/punjabi-music-43b14c7be7.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -20152,28 +20136,21 @@
     ],
     "logos/radio-bruno-tv.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-ibiza-tv-8295672707edc5478b02.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/radio-italia-tv.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/radio-norba-tv.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-swh-tv.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/radio-temas-de-novelas-52562d10f48bddf24188.png": [
@@ -22117,7 +22094,6 @@
     ],
     "logos/thanima-83afbf82b637391714f3.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -25002,10 +24978,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/50-cent-action-720p-2a1be4355a.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/51-radio-tv-e8d259fe6ea7ecbc097d.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -30425,10 +30397,6 @@
     "logos/international/famatv-1080p-not-24-7.png": [
       "reports/logo-source-registry.json"
     ],
-    "logos/international/farra-play-576p.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/international/fashiontv-india-576p.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -30954,7 +30922,6 @@
     ],
     "logos/kalika-tv.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kanal1-sport-725b778c574c5e1a5ad2.png": [
@@ -31569,8 +31536,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/maimon-tv-canal-3-022efdea1e.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/maincast-cybersport-0b6e1be6a1932f909cbf.png": [
@@ -31660,8 +31625,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/marutam-tv-5f5ac641e3.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/mas23-tv-e8228c1913.png": [
@@ -32518,8 +32481,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/nascar-6df5f912964a80b9ca63.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/nash-kinopokaz-b05fcffc7d.png": [
@@ -33732,7 +33693,6 @@
     ],
     "logos/punjabi-music-43b14c7be7.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -33847,28 +33807,21 @@
     ],
     "logos/radio-bruno-tv.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-ibiza-tv-8295672707edc5478b02.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/radio-italia-tv.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/radio-norba-tv.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-swh-tv.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/radio-temas-de-novelas-52562d10f48bddf24188.png": [
@@ -35823,7 +35776,6 @@
     ],
     "logos/thanima-83afbf82b637391714f3.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -38599,6 +38551,7 @@
   },
   "apparently_unreferenced_by_runtime": [
     "logos/30a-golf-kingdom-720p-a0db6020af.png",
+    "logos/51-radio-tv-e8d259fe6ea7ecbc097d.png",
     "logos/5aab-tv.png",
     "logos/9.png",
     "logos/98-1-pearl-fm-720p.png",
@@ -39103,6 +39056,7 @@
     "logos/international/extrema-kids-tv-not-24-7.png",
     "logos/international/fabulosa-estereo-100-5-fm-720p.png",
     "logos/international/fan-1080p.png",
+    "logos/international/farra-play-576p.png",
     "logos/international/feniks-plus-kino-576p.png",
     "logos/international/fierro-a-fondo-tv-1080p.png",
     "logos/international/film-arts-1080p.png",
