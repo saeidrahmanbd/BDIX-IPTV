@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5600,
-  "all_explicitly_referenced_logo_files": 2915,
-  "runtime_referenced_logo_files": 2913,
-  "playlist_referenced_logo_files": 2836,
+  "logo_image_files": 5604,
+  "all_explicitly_referenced_logo_files": 2919,
+  "runtime_referenced_logo_files": 2917,
+  "playlist_referenced_logo_files": 2840,
   "apparently_unreferenced_by_any_text_file": 2685,
   "apparently_unreferenced_by_runtime_sources": 2687,
   "missing_explicit_logo_targets": [
@@ -54,6 +54,7 @@
     "logos/ae-radio-tv-21a10aa91b.jpg",
     "logos/ajyal-tv-de3e2e0bb9d338d9965b.jpg",
     "logos/ajzsbi.png",
+    "logos/al-ataba-al-alawiya-quran-tv-aed574e01676be422f78.webp",
     "logos/al-iraqia-sport-71c10ac19a.png",
     "logos/al-sunnah-tv-d39578df44305df801dd.jpg",
     "logos/alba-xxx-hd1-7e85684680.png",
@@ -1149,6 +1150,9 @@
       "reports/logo-source-registry.json"
     ],
     "logos/ajzsbi.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/al-ataba-al-alawiya-quran-tv-aed574e01676be422f78.webp": [
       "reports/logo-source-registry.json"
     ],
     "logos/al-iraqia-sport-71c10ac19a.png": [
@@ -4118,6 +4122,7 @@
     "logos/ae-radio-tv-21a10aa91b.jpg",
     "logos/ajyal-tv-de3e2e0bb9d338d9965b.jpg",
     "logos/ajzsbi.png",
+    "logos/al-ataba-al-alawiya-quran-tv-aed574e01676be422f78.webp",
     "logos/al-iraqia-sport-71c10ac19a.png",
     "logos/al-sunnah-tv-d39578df44305df801dd.jpg",
     "logos/alba-xxx-hd1-7e85684680.png",
@@ -11597,6 +11602,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/al-ataba-al-alawiya-quran-tv-aed574e01676be422f78.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u"
+    ],
     "logos/al-iraqia-sport-71c10ac19a2337539343.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -12267,6 +12276,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ayna-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -14114,6 +14124,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-bharati.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -17165,6 +17176,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/jonmo-bhumi-tv.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
     "logos/joo-music.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -18006,6 +18021,11 @@
     "logos/matribhumi-tv-2bb36a4f0f.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/mattel-jr-fbdeef4fd77c18e5f64e.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/maverick-black-cinema-1080p-8369c6f55f.png": [
       "International-Playlist.m3u",
@@ -24630,6 +24650,11 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/xplore-b53d74b3c122cf03662f.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/xptv1-b2a3b31756.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -25225,6 +25250,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
+    ],
+    "logos/al-ataba-al-alawiya-quran-tv-aed574e01676be422f78.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u"
     ],
     "logos/al-iraqia-sport-71c10ac19a2337539343.png": [
       "IPTV-Playlist.m3u",
@@ -25900,6 +25929,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ayna-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -27757,6 +27787,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-bharati.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -30825,6 +30856,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/jonmo-bhumi-tv.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
     "logos/joo-music.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -31670,6 +31705,11 @@
     "logos/matribhumi-tv-2bb36a4f0f.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/mattel-jr-fbdeef4fd77c18e5f64e.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/maverick-black-cinema-1080p-8369c6f55f.png": [
       "International-Playlist.m3u",
@@ -38315,6 +38355,11 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/xplore-b53d74b3c122cf03662f.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/xptv1-b2a3b31756.png": [
       "International-Playlist.m3u",

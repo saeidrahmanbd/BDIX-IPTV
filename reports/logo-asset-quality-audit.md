@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-07T05:04:09+00:00**
+Generated: **2026-12-07T05:41:16+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **574f128bfaecc6ac6cfec7aea631bc783d9b8e7e986eb71adb8e10e25662eb86**
-- International-Playlist.m3u SHA-256: **3ba01195d3ccae4fce58afa09db88777fc2a723bf92a4d85e1b128b66dc986f9**
+- IPTV-Playlist.m3u SHA-256: **3a943a8a0531202fe803fc7a05160d56992522412be1de5397f437d806a0ddef**
+- International-Playlist.m3u SHA-256: **eb3dbaee74e12eb8358ef4cbd488b0ac71f86c903a89175a6e6b90dc139af02b**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **2**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **164**
 - Exact-byte duplicate asset clusters: **788**
-- Playlist references whose asset stem differs from the normalized channel name: **2087**
+- Playlist references whose asset stem differs from the normalized channel name: **2089**
 - Unreferenced image assets immediately inside logos/: **1017** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -25,7 +25,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| al-ataba-al-alawiya-quran-tv-aed574e01676be422f78.png | PNG | PNG | 512×512 | 261×261 | downscaled, re-encoded/compressed |
+| mattel-jr-fbdeef4fd77c18e5f64e.png | PNG | PNG | 1000×1000 | 1000×1000 | re-encoded/compressed |
 
 ## Remaining extension mismatches
 
@@ -1386,6 +1387,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Al Quran Al Kareem TV | al-quran-al-kareem-tv.png | Religious |
 | IPTV-Playlist.m3u | Al Sunnah Al Nabawiyah | sunnah-tv.png | Religious |
 | IPTV-Playlist.m3u | Al Wafa Tarim TV | al-wafa-tarim-tv-1751aa129e150565dedc.png | Religious |
+| IPTV-Playlist.m3u | Al-Ataba Al-Alawiya Quran TV | al-ataba-al-alawiya-quran-tv-aed574e01676be422f78.png | Religious |
 | IPTV-Playlist.m3u | Al-Mahdi TV | al-mahdi-tv-0df1ad3872fe2f9c36c9.png | Religious |
 | IPTV-Playlist.m3u | Al-Zahra TV Turkic | al-zahra-tv-turkic.png | Religious |
 | IPTV-Playlist.m3u | Amozhgary TV | amozhgary-tv-7ce77ef6727231d4a13b.png | Religious |
@@ -2194,6 +2196,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | BEIN SPORTS 5 | bein-sports-5-int.png | Qatar |
 | International-Playlist.m3u | Qatar Quran TV | qatar-quran-tv-abd79078b30c00731308.png | Qatar |
 | International-Playlist.m3u | Al Sunnah Al Nabawiyah | sunnah-tv.png | Religious |
+| International-Playlist.m3u | Al-Ataba Al-Alawiya Quran TV | al-ataba-al-alawiya-quran-tv-aed574e01676be422f78.png | Religious |
 | International-Playlist.m3u | Al-Zahra TV Turkic | al-zahra-tv-turkic.png | Religious |
 | International-Playlist.m3u | Deen TV | deen-tv-576p.png | Religious |
 | International-Playlist.m3u | Dua Channel | dua-channel.png | Religious |
