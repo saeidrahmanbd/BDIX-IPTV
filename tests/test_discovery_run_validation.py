@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from validate_discovery_run import NEWS_RE, append_section, classify_response, consolidate_international_country_groups, ensure_local_logo, final_mode, now, parse_playlist
+from validate_discovery_run import NEWS_RE, append_section, classify_response, consolidate_international_country_groups, ensure_local_logo, final_mode, insert_review_hold_blocks, now, parse_playlist
 from discover_bd_in_new_queues import parse as parse_bd_playlist
 
 
@@ -61,6 +61,51 @@ class DiscoveryRunValidationTests(unittest.TestCase):
 
     def test_discovery_report_timestamps_use_bangladesh_offset(self):
         self.assertTrue(now().endswith("+06:00"))
+
+    def test_review_holds_join_existing_group_instead_of_creating_a_split_block(self):
+        import json
+
+        lines = [
+            "#EXTM3U",
+            '#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Later"]',
+            '#EXTINF:-1 tvg-name="Existing Review" group-title="Review",Existing Review',
+            "https://example.org/existing-review.m3u8",
+            '#EXTINF:-1 tvg-name="Later Group" group-title="Later",Later Group',
+            "https://example.org/later.m3u8",
+        ]
+        hold = [
+            '#EXTINF:-1 tvg-name="New Hold" group-title="Review",New Hold',
+            "https://example.org/new-hold.m3u8",
+        ]
+        updated = insert_review_hold_blocks(lines, [hold])
+        groups = [
+            __import__("re").search(r'group-title="([^"]+)"', line).group(1)
+            for line in updated if line.startswith("#EXTINF:")
+        ]
+        self.assertEqual(groups, ["Review", "Review", "Later"])
+        self.assertEqual(updated.count('group-title="Review"'), 2)
+        self.assertLess(updated.index("https://example.org/existing-review.m3u8"),
+                        updated.index("https://example.org/new-hold.m3u8"))
+        self.assertLess(updated.index("https://example.org/new-hold.m3u8"),
+                        updated.index("https://example.org/later.m3u8"))
+
+    def test_review_holds_create_group_at_registry_position_when_absent(self):
+        lines = [
+            "#EXTM3U",
+            '#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Backup"]',
+            '#EXTINF:-1 tvg-name="Backup" group-title="Backup",Backup',
+            "https://example.org/backup.m3u8",
+        ]
+        hold = [
+            '#EXTINF:-1 tvg-name="Hold" group-title="Review",Hold',
+            "https://example.org/hold.m3u8",
+        ]
+        updated = insert_review_hold_blocks(lines, [hold])
+        groups = [
+            __import__("re").search(r'group-title="([^"]+)"', line).group(1)
+            for line in updated if line.startswith("#EXTINF:")
+        ]
+        self.assertEqual(groups, ["Review", "Backup"])
 
     def test_ensure_local_logo_converts_verified_repo_raw_url_to_relative_path(self):
         import os
@@ -182,6 +227,42 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("## Stream verification", content)
             self.assertIn("Verified streams: 2", content)
             self.assertIn("## Final validation", content)
+
+    def test_final_validation_ignores_unchanged_legacy_country_threshold_issue(self):
+        import os
+        import tempfile
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "logos").mkdir()
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "before.m3u"
+            report = root / "report.md"
+            content = (
+                "#EXTM3U\\n"
+                '#PLAYLIST-STUDIO-CATEGORIES:["Italy","International","Review","Backup"]\\n'
+                '#EXTINF:-1 tvg-id="ItalianOne.it" tvg-name="Italian One" tvg-country="IT" group-title="Italy",Italian One\\n'
+                "https://example.org/italy-one.m3u8\\n"
+                '#EXTINF:-1 tvg-id="ItalianTwo.it" tvg-name="Italian Two" tvg-country="IT" group-title="International",Italian Two\\n'
+                "https://example.org/italy-two.m3u8\\n"
+                '#EXTINF:-1 tvg-name="Backup One" group-title="Backup",Backup One\\n'
+                "https://example.org/backup-one.m3u8\\n"
+            )
+            playlist.write_text(content, encoding="utf-8")
+            baseline.write_text(content, encoding="utf-8")
+            report.write_text("# Report\\n", encoding="utf-8")
+            previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
+            os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
+            old_cwd = Path.cwd()
+            os.chdir(root)
+            try:
+                final_mode(str(playlist), str(report), str(baseline), "international")
+            finally:
+                os.chdir(old_cwd)
+                if previous is None:
+                    os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
+                else:
+                    os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
+            self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
 
     def test_country_group_is_promoted_when_five_primary_identities_exist_after_probe(self):
         import tempfile
