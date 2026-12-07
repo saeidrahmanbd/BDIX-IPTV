@@ -68,7 +68,7 @@ class DiscoveryQueueInsertionTests(unittest.TestCase):
         addition = row("Another Candidate", "New Channels", "https://example.org/new.m3u8")
         final = discovery.insert_queue_rows(original, "New Channels", addition, REGISTRY)
         self.assertEqual(groups(final), ["New Channels", "Review"])
-        self.assertEqual(final[-6:], original[-4:] + addition)
+        self.assertEqual(final[-6:], original[-4:-2] + addition + original[-2:])
 
     def test_existing_split_review_group_fails_closed(self):
         original = [
