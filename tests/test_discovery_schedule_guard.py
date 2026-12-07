@@ -554,6 +554,11 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertIn("if: needs.daily_guard.outputs.should_run == 'true'", check_section)
         self.assertNotIn("|| github.event_name == 'push'", check_section)
 
+    def test_watchdog_push_triggers_on_discovery_workflow_changes(self):
+        workflow = (ROOT / ".github" / "workflows" / "discovery-schedule-watchdog.yml").read_text(encoding="utf-8")
+        self.assertIn(".github/workflows/new-channel-discovery.yml", workflow)
+        self.assertIn(".github/workflows/international-channel-discovery.yml", workflow)
+
     def test_watchdog_dispatch_budget_resets_only_for_a_new_main_revision(self):
         runs = [
             {"event": "workflow_dispatch", "display_title": "Watchdog recovery", "head_sha": "old-revision"},
