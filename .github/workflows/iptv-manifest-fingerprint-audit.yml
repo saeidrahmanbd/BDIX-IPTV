@@ -19,6 +19,10 @@ concurrency:
 jobs:
   audit:
     runs-on: ubuntu-latest
+    concurrency:
+      group: iptv-playlist-main-writer-v5
+      cancel-in-progress: false
+      queue: max
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -29,20 +33,71 @@ jobs:
         env:
           PYTHONUNBUFFERED: '1'
         run: python scripts/iptv_manifest_fingerprint_audit.py
-      - name: Publish report
+      - name: Publish report safely against latest main
         env:
           GH_TOKEN: ${{ github.token }}
+        shell: bash
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add reports/iptv-manifest-fingerprint-audit.md reports/iptv-manifest-fingerprint-audit.json
-          if git diff --cached --quiet; then
-            echo "No report changes to publish."
-          else
+
+          for attempt in 1 2 3; do
+            git fetch origin main
+
+            # The report is valid only for the exact playlist and audit-code
+            # snapshot that produced it. If either input advanced, discard the
+            # stale report and repeat the read-only probe on the new main.
+            if ! git diff --quiet HEAD origin/main -- IPTV-Playlist.m3u scripts/iptv_manifest_fingerprint_audit.py; then
+              echo "::notice::Playlist or audit code changed during probing; rebuilding against latest main."
+              git reset --hard origin/main
+              python scripts/iptv_manifest_fingerprint_audit.py
+            else
+              # Rebase generated output over unrelated concurrent commits.
+              # If another publisher changed the same report, regenerate from
+              # the latest tree instead of forcing or overwriting its commit.
+              if ! git rebase origin/main; then
+                git rebase --abort || true
+                echo "::warning::Report rebase conflicted; regenerating against latest main."
+                git reset --hard origin/main
+                python scripts/iptv_manifest_fingerprint_audit.py
+              fi
+            fi
+
+            python - <<'PY'
+          import json, subprocess
+          with open("reports/iptv-manifest-fingerprint-audit.json", encoding="utf-8") as f:
+              report = json.load(f)
+          actual = subprocess.check_output(
+              ["git", "rev-parse", "HEAD:IPTV-Playlist.m3u"], text=True
+          ).strip()
+          if report.get("playlist_blob_sha") != actual:
+              raise SystemExit(
+                  "Audit report playlist fingerprint does not match the publication tree"
+              )
+          if report.get("entry_count") != len(report.get("streams", [])):
+              raise SystemExit("Audit report entry count does not match its stream rows")
+          print("Audit report fingerprint and row count match the publication tree.")
+          PY
+
+            git add reports/iptv-manifest-fingerprint-audit.md reports/iptv-manifest-fingerprint-audit.json
+            if git diff --cached --quiet; then
+              echo "No report changes to publish."
+              exit 0
+            fi
+
             git commit -m "Publish IPTV manifest fingerprint audit"
-            git push origin HEAD:main
-          fi
+            if git push origin HEAD:main; then
+              echo "Manifest fingerprint audit report published."
+              exit 0
+            fi
+
+            echo "::warning::Publish attempt ${attempt} lost a concurrent main-branch update; retrying from the latest snapshot."
+            git reset --hard origin/main
+          done
+
+          echo "::error::Could not publish the manifest audit after three fresh-main attempts."
+          exit 1
       - name: Upload raw structured report
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
