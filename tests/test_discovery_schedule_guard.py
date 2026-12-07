@@ -558,6 +558,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         workflow = (ROOT / ".github" / "workflows" / "discovery-schedule-watchdog.yml").read_text(encoding="utf-8")
         self.assertIn(".github/workflows/new-channel-discovery.yml", workflow)
         self.assertIn(".github/workflows/international-channel-discovery.yml", workflow)
+        self.assertIn(".github/workflows/iptv-maintenance.yml", workflow)
 
     def test_watchdog_dispatch_budget_resets_only_for_a_new_main_revision(self):
         runs = [
