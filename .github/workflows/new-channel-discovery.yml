@@ -114,6 +114,8 @@ jobs:
           python scripts/iptv_group_order.py
       - name: Discover Bangladesh, India and Pakistan candidates into manual-review queues
         run: python scripts/run_bd_discovery_with_policy.py
+      - name: Validate exact permanent group order immediately after queue insertion
+        run: python scripts/iptv_group_order.py
       - name: Probe only newly discovered streams; retain uncertain or incomplete candidates
         run: |
           python scripts/enforce_playlist_attribution.py IPTV-Playlist.m3u
