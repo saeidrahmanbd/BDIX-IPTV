@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Saeid Rahman">
+  <title>IPTV XMLTV EPG Guide | Setup, tvg-id &amp; Troubleshooting</title>
+  <meta name="description" content="Learn how to add the BDIX-IPTV XMLTV EPG to an IPTV player, match tvg-id values and troubleshoot missing programme schedules.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html">
+  <link rel="sitemap" type="application/xml" href="https://saeidrahmanbd.github.io/BDIX-IPTV/sitemap.xml">
+  <link rel="alternate" hreflang="en" href="https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html">
+  <link rel="stylesheet" href="site.css">
+  <meta name="theme-color" content="#091a33">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="BDIX-IPTV">
+  <meta property="og:title" content="IPTV XMLTV EPG Guide | Setup, tvg-id &amp; Troubleshooting">
+  <meta property="og:description" content="Learn how to add the BDIX-IPTV XMLTV EPG to an IPTV player, match tvg-id values and troubleshoot missing programme schedules.">
+  <meta property="og:url" content="https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html">
+  <meta property="og:image" content="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/bdix-iptv-hero.webp">
+  <meta property="og:image:alt" content="BDIX-IPTV M3U playlists and XMLTV electronic programme guide">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IPTV XMLTV EPG Guide | Setup, tvg-id &amp; Troubleshooting">
+  <meta name="twitter:description" content="Learn how to add the BDIX-IPTV XMLTV EPG to an IPTV player, match tvg-id values and troubleshoot missing programme schedules.">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/bdix-iptv-hero.webp">
+  <meta name="twitter:image:alt" content="BDIX-IPTV M3U playlists and XMLTV electronic programme guide">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html#webpage",
+    "url": "https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html",
+    "name": "IPTV XMLTV EPG Guide | Setup, tvg-id & Troubleshooting",
+    "description": "Learn how to add the BDIX-IPTV XMLTV EPG to an IPTV player, match tvg-id values and troubleshoot missing programme schedules.",
+    "inLanguage": "en",
+    "isPartOf": {"@id": "https://saeidrahmanbd.github.io/BDIX-IPTV/#website"},
+    "dateModified": "2026-12-07"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"What is an XMLTV EPG?","acceptedAnswer":{"@type":"Answer","text":"XMLTV is a format for electronic programme guide data. An IPTV player can use it to display programme titles and schedules when playlist channel IDs match guide channel IDs."}},
+      {"@type":"Question","name":"Why is the EPG empty for a channel?","acceptedAnswer":{"@type":"Answer","text":"The playlist tvg-id must match a channel id in the XMLTV file, and that channel must have schedule data for the period being viewed. Coverage is partial, so some channels have no programme information."}},
+      {"@type":"Question","name":"Are XMLTV programme times shown in Bangladesh time?","acceptedAnswer":{"@type":"Answer","text":"The BDIX-IPTV guide publishes programme timestamps with UTC offsets. Compatible players should convert them to the device's local time zone, including Bangladesh Standard Time."}},
+      {"@type":"Question","name":"Does an EPG issue mean the stream is broken?","acceptedAnswer":{"@type":"Answer","text":"No. Stream playback and programme guide data are separate. A channel can play normally while its EPG mapping or schedule is unavailable."}}
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="./">📺 BDIX-IPTV</a>
+    <div class="navlinks">
+      <a href="playlists.html">Playlist guide</a>
+      <a href="sports-iptv.html">Sports IPTV</a>
+      <a href="bangla-iptv.html" lang="bn">বাংলা</a>
+      <a href="https://github.com/saeidrahmanbd/BDIX-IPTV">GitHub</a>
+    </div>
+  </nav>
+</header>
+<main id="main">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> / <a href="playlists.html">Playlist guide</a> / XMLTV EPG guide</nav>
+  <section class="hero" aria-labelledby="page-title">
+    <div class="eyebrow">IPTV PROGRAMME GUIDE · XMLTV</div>
+    <h1 id="page-title">How to Set Up an XMLTV EPG for IPTV</h1>
+    <p class="lead">Use the BDIX-IPTV XMLTV electronic programme guide with a compatible IPTV player. This guide explains the EPG URL, channel matching through <code>tvg-id</code>, schedule coverage and common troubleshooting steps.</p>
+    <div class="actions">
+      <a class="button primary" href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml">Open XMLTV EPG</a>
+      <a class="button" href="playlists.html">Choose an M3U playlist</a>
+    </div>
+  </section>
+  <section aria-labelledby="url-heading">
+    <div class="section-heading"><div><span class="section-kicker">DIRECT GUIDE URL</span><h2 id="url-heading">BDIX-IPTV XMLTV address</h2></div></div>
+    <p>Add this URL in the EPG or TV guide settings of your IPTV application:</p>
+    <p><code>https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml</code></p>
+    <p>The guide is published as XMLTV. Some applications accept a plain XML URL; others may request a compressed XMLTV file or require a separate refresh action. Follow the format supported by your player.</p>
+  </section>
+  <section aria-labelledby="matching-heading">
+    <div class="section-heading"><div><span class="section-kicker">HOW CHANNEL MATCHING WORKS</span><h2 id="matching-heading">Understand tvg-id and XMLTV channel IDs</h2></div></div>
+    <p>An IPTV playlist entry can include a <code>tvg-id</code> attribute. The XMLTV document contains channel declarations with corresponding IDs and programme records that refer to those IDs. The player uses this identifier to connect a playlist channel with its programme schedule.</p>
+    <p>A channel name or logo alone does not guarantee a guide match. If the playlist's <code>tvg-id</code> differs from the XMLTV channel's <code>id</code>, the player may show an empty guide even while the stream itself plays.</p>
+    <ul>
+      <li>Check the exact <code>tvg-id</code> in the playlist entry.</li>
+      <li>Find the same ID in the XMLTV file's channel declarations.</li>
+      <li>Confirm that programme records exist for that ID and the date being viewed.</li>
+      <li>Refresh or reload the guide in your IPTV application after changes.</li>
+    </ul>
+  </section>
+  <section aria-labelledby="coverage-heading">
+    <div class="section-heading"><div><span class="section-kicker">TRANSPARENT COVERAGE</span><h2 id="coverage-heading">Why some channels have no programme data</h2></div></div>
+    <p>EPG coverage is partial and depends on available schedule sources, accurate channel mapping and current programme records. A channel can be present in an M3U playlist without having an XMLTV schedule. Coverage can also vary between countries, channel variants and time periods.</p>
+    <p>Consult the <a href="https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/reports/epg-coverage.md">EPG coverage and mapping report</a> for the latest audited figures. Treat report numbers as time-stamped snapshots, not permanent guarantees.</p>
+    <p>EPG availability is independent of stream health. A blank programme guide does not by itself mean that a channel's video stream is offline.</p>
+  </section>
+  <section aria-labelledby="time-heading">
+    <div class="section-heading"><div><span class="section-kicker">TIME ZONES</span><h2 id="time-heading">Programme times and Bangladesh time</h2></div></div>
+    <p>XMLTV programme records can include explicit UTC offsets. BDIX-IPTV's published guide uses UTC timestamps with an offset. A compatible player should interpret that offset and display the programme time in the device's local time zone. Bangladesh Standard Time is UTC+06:00.</p>
+    <p>If programme times appear shifted, check the device time zone, the IPTV player's EPG time-shift setting and whether the player correctly handles the timestamp offset. Avoid applying an additional manual offset until the source of the difference is clear.</p>
+  </section>
+  <section aria-labelledby="troubleshooting-heading">
+    <div class="section-heading"><div><span class="section-kicker">TROUBLESHOOTING</span><h2 id="troubleshooting-heading">Fix a missing or incorrect IPTV guide</h2></div></div>
+    <ol>
+      <li><strong>Confirm the EPG URL.</strong> Open the XMLTV address above and check that the file is reachable.</li>
+      <li><strong>Refresh the guide.</strong> Use the player's update, reload or refresh EPG option.</li>
+      <li><strong>Check channel matching.</strong> Compare the playlist's <code>tvg-id</code> with the XMLTV channel ID exactly.</li>
+      <li><strong>Check schedule availability.</strong> Consult the coverage report to see whether programme data is mapped for that channel.</li>
+      <li><strong>Check time-zone settings.</strong> Verify the device clock and player EPG offset.</li>
+      <li><strong>Separate playback from guide errors.</strong> Test the stream independently; EPG data and video delivery are separate systems.</li>
+    </ol>
+  </section>
+  <section aria-labelledby="faq-heading">
+    <div class="section-heading"><div><span class="section-kicker">COMMON QUESTIONS</span><h2 id="faq-heading">XMLTV EPG FAQ</h2></div></div>
+    <details><summary><strong>What is an XMLTV EPG?</strong></summary><p>XMLTV is a structured format for electronic programme guide data. IPTV players use matching channel IDs to display programme titles and schedules.</p></details>
+    <details><summary><strong>Why is the EPG empty for a channel?</strong></summary><p>The playlist <code>tvg-id</code> must match an XMLTV channel ID, and programme records must exist for the selected time period. Not every channel has schedule coverage.</p></details>
+    <details><summary><strong>Are programme times shown in Bangladesh time?</strong></summary><p>The guide contains timestamps with UTC offsets. A compatible player should convert them to the device's local time zone.</p></details>
+    <details><summary><strong>Does an EPG issue mean the stream is broken?</strong></summary><p>No. Playback and EPG are separate. A channel may play normally without available programme data.</p></details>
+  </section>
+  <section class="related-resources" aria-labelledby="related-heading">
+    <span class="section-kicker">RELATED RESOURCES</span><h2 id="related-heading">More BDIX-IPTV guides</h2>
+    <p>Choose an <a href="playlists.html">IPTV M3U playlist</a>, learn about <a href="sports-iptv.html">sports IPTV channels</a>, or read the <a href="bangla-iptv.html" lang="bn">বাংলা IPTV নির্দেশিকা</a>.</p>
+  </section>
+</main>
+<footer><div class="footer-inner footer-main"><div><strong>📺 BDIX-IPTV</strong><span>Maintained by <a href="https://github.com/saeidrahmanbd">Saeid Rahman</a></span></div><div class="footer-links"><a href="./">Home</a><a href="playlists.html">Playlist guide</a><a href="sports-iptv.html">Sports IPTV</a><a href="bangla-iptv.html" lang="bn">বাংলা</a><a href="https://github.com/saeidrahmanbd/BDIX-IPTV">GitHub</a></div></div></footer>
+</body>
+</html>
