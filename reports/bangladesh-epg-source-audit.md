@@ -1,11 +1,11 @@
 # Bangladesh EPG Source Audit
 
-Generated: **2026-12-07T02:53:29+00:00**
+Generated: **2026-12-07T04:54:15+00:00**
 
-- Active Bangladesh playlist identities: **81**
+- Active Bangladesh playlist identities: **83**
 - Identities with a retained source mapping: **5**
 - Identities with usable current/future schedules: **4**
-- Identities without a source mapping: **76**
+- Identities without a source mapping: **78**
 
 This report distinguishes a feed's overall channel count from an exact/explicit match to a Bangladesh playlist identity. Source availability alone does not count as Bangladesh coverage.
 Scope note: the Bangladesh denominator includes active rows whose group-title is Bangladesh OR whose tvg-id has a .bd country suffix, even when that row is currently placed in another group. The Bangladesh row in reports/epg-coverage.md is grouped strictly by group-title, so its denominator can differ; the two figures measure different scopes.
@@ -23,7 +23,7 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 | Status | Source | Source channel IDs | Source IDs with current/future programmes | Eligible programme rows | Error / note |
 |---|---|---:|---:|---:|---|
 | FAILED | RTV official daily schedule (Bangladesh) | 0 | 0 | 0 | Could not obtain a current official RTV schedule over verified HTTPS (rtvbd.tv/schedule.php: URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011 |
-| OK | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | 67 | - |
+| OK | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | 70 | - |
 | FAILED | M3U4U XMLTV (private Actions secret) | 0 | 0 | 0 | details suppressed for private source |
 
 ## Unmapped Bangladesh identities
@@ -36,6 +36,7 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 | ATN Bangla | ATNBangla.bd | NO_GUIDE_HIT |
 | ATN News | ATNNews.bd | NO_GUIDE_HIT |
 | ATV USA | ATVUSA.us@SD | NO_GUIDE_HIT |
+| Ayna TV | AynaTV.bd@SD | NO_GUIDE_HIT |
 | Bangla TV | BanglaTV.bd | NO_GUIDE_HIT |
 | Bangla Vision | BanglaVision.bd | NO_GUIDE_HIT |
 | Bijoy TV | BijoyTV.bd | NO_GUIDE_HIT |
@@ -76,6 +77,7 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 | Jago News 24 | JagoNews24.bd | NO_GUIDE_HIT |
 | Jalsha Bangla BD | JalshaBanglaBD.bd | NO_GUIDE_HIT |
 | Jamuna TV | JamunaTV.bd | NO_GUIDE_HIT |
+| Jonmo Bhumi TV | JonmoBhumiTV.bd@SD | NO_GUIDE_HIT |
 | Madani Channel Bangla | MadaniChannelBangla.bd@SD | NO_GUIDE_HIT |
 | Matribhumi TV | MatribhumiTV.bd | NO_GUIDE_HIT |
 | ME TV | METV.bd | NO_GUIDE_HIT |
