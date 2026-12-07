@@ -27,6 +27,75 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
         self.assertEqual(target, "Review")
         self.assertIsNone(reason)
 
+    def test_country_group_threshold_reconciliation_preserves_discovery_and_protected_queues(self):
+        import json
+        import re
+        import discover_international_channels as discovery
+
+        registry = reorg.group_order_policy.merge_order({
+            "International", "Paraguay", "Review", "Backup", "New Channels", "New Backups"
+        })
+        lines = [
+            "#EXTM3U",
+            "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry, ensure_ascii=False),
+        ]
+        for index in range(1, 5):
+            name = f"Paraguay Movie {index}"
+            lines.extend([
+                f'#EXTINF:-1 tvg-id="paraguay{index}.py" tvg-name="{name}" tvg-country="PY" tvg-content="Movies" group-title="International",{name}',
+                f"https://example.org/paraguay-{index}.m3u8",
+            ])
+        lines.extend([
+            '#EXTINF:-1 tvg-id="paraguay5.py" tvg-name="Paraguay Movie 5" tvg-country="PY" tvg-content="Movies" group-title="Paraguay",Paraguay Movie 5',
+            "https://example.org/paraguay-5.m3u8",
+            '#EXTINF:-1 tvg-id="queue.py" tvg-name="Queue Candidate" tvg-country="PY" group-title="New Channels",Queue Candidate',
+            "https://example.org/queue.m3u8",
+            '#EXTINF:-1 tvg-id="newbackup.py" tvg-name="Queue Backup" tvg-country="PY" group-title="New Backups",Queue Backup',
+            "https://example.org/newbackup.m3u8",
+            '#EXTINF:-1 tvg-id="backup.py" tvg-name="Protected Backup" tvg-country="PY" group-title="Backup",Protected Backup',
+            "https://example.org/backup.m3u8",
+            '#EXTINF:-1 tvg-id="review.py" tvg-name="Protected Review" tvg-country="PY" group-title="Review",Protected Review',
+            "https://example.org/review.m3u8",
+        ])
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / "International-Playlist.m3u"
+            target.write_text("\n".join(lines) + "\n", encoding="utf-8")
+            before = target.read_text(encoding="utf-8")
+            changed = reorg.reconcile_country_groups_only(target)
+            after = target.read_text(encoding="utf-8")
+            preamble, blocks = reorg.parse_playlist(after)
+
+            self.assertEqual(changed, 4)
+            groups_by_id = {
+                reorg.attrs(block[0]).get("tvg-id"): reorg.attrs(block[0]).get("group-title")
+                for block in blocks
+            }
+            for index in range(1, 6):
+                self.assertEqual(groups_by_id[f"paraguay{index}.py"], "Paraguay")
+            self.assertEqual(groups_by_id["queue.py"], "New Channels")
+            self.assertEqual(groups_by_id["newbackup.py"], "New Backups")
+            self.assertEqual(groups_by_id["backup.py"], "Backup")
+            self.assertEqual(groups_by_id["review.py"], "Review")
+
+            def without_group(line):
+                return re.sub(r'\\s+group-title="[^"]*"', "", line)
+            before_by_id = {
+                reorg.attrs(block[0]).get("tvg-id"): block[0]
+                for block in reorg.parse_playlist(before)[1]
+            }
+            after_by_id = {reorg.attrs(block[0]).get("tvg-id"): block[0] for block in blocks}
+            for channel_id in before_by_id:
+                if channel_id in {f"paraguay{i}.py" for i in range(1, 5)}:
+                    self.assertEqual(without_group(before_by_id[channel_id]), without_group(after_by_id[channel_id]))
+                else:
+                    self.assertEqual(before_by_id[channel_id], after_by_id[channel_id])
+            self.assertEqual(
+                {reorg.url_of(block) for block in reorg.parse_playlist(before)[1]},
+                {reorg.url_of(block) for block in blocks},
+            )
+            self.assertEqual(discovery.country_group_threshold_issues(blocks), [])
+            self.assertTrue(reorg.group_order_policy.validate_playlist(target))
+
     def test_current_published_playlist_with_discovery_queues_is_left_untouched(self):
         source = ROOT / "International-Playlist.m3u"
         self.assertTrue(source.is_file())
