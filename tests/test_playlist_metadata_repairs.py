@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import reorganize_international_playlist as international_reorg
 import permanent_removals
+import pre_publish_gate
 
 
 def playlist_rows(path):
@@ -62,6 +63,46 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         self.assertIn('tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/desh-tv.png"', output)
         self.assertNotIn('tvg-logo="logos/desh-tv.png"', output)
         self.assertNotIn('tvg-logo="logos/a-sports-5485adff.png"', output)
+
+    def test_pitaara_duplicate_endpoint_is_removed_without_renumbering_neighboring_channels(self):
+        rows = playlist_rows(ROOT / "IPTV-Playlist.m3u")
+        pitaara = [row for row in rows if row["attrs"].get("tvg-id") == "Pitaara.in@SD"]
+        duplicate_name = [row for row in rows if row["attrs"].get("tvg-id") == "PitaaraMovies.in@SD"]
+        self.assertEqual(len(pitaara), 1)
+        self.assertEqual(pitaara[0]["attrs"].get("tvg-chno"), "149")
+        self.assertEqual(duplicate_name, [])
+        pocket_films = [row for row in rows if row["attrs"].get("tvg-id") == "PocketFilms.in"]
+        self.assertEqual(len(pocket_films), 1)
+        self.assertEqual(pocket_films[0]["attrs"].get("tvg-chno"), "151")
+        from collections import Counter
+        stream_keys = [pre_publish_gate.stream_url_key(url) for _, _, url in pre_publish_gate.parse(
+            (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
+        )]
+        self.assertFalse([url for url, count in Counter(stream_keys).items() if count > 1])
+
+    def test_espn_backup_metadata_matches_the_canonical_primary_identity(self):
+        rows = playlist_rows(ROOT / "IPTV-Playlist.m3u")
+        expected = {
+            "ESPN 3": ("custom.espn3", "espn-3-latin-america-5d7066620a.png"),
+            "ESPN 4": ("custom.espn4latinamerica", "espn-4-latin-america-36fdd20088255ff1effc.png"),
+            "ESPN 5": ("custom.espn5latinamerica", "espn-5-latin-america-9728fabc58979185abf9.png"),
+            "ESPN 6": ("custom.espn6latinamerica", "espn-6-latin-america-d2cb135b2b4f86ef5cd3.png"),
+        }
+        for name, (channel_id, logo_filename) in expected.items():
+            with self.subTest(channel=name):
+                backups = [
+                    row for row in rows
+                    if row["attrs"].get("group-title") == "Backup"
+                    and row["attrs"].get("tvg-name") == name
+                ]
+                self.assertTrue(backups)
+                for row in backups:
+                    attrs = row["attrs"]
+                    self.assertEqual(attrs.get("tvg-id"), channel_id)
+                    self.assertEqual(attrs.get("channel-id"), channel_id)
+                    self.assertEqual(attrs.get("tvg-country"), "INT")
+                    self.assertEqual(attrs.get("tvg-language"), "spa")
+                    self.assertTrue(attrs.get("tvg-logo", "").endswith("/" + logo_filename))
 
     def test_main_playlist_has_no_empty_logo_attributes(self):
         rows = playlist_rows(ROOT / "IPTV-Playlist.m3u")
