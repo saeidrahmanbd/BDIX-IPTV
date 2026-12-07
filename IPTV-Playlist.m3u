@@ -2987,6 +2987,56 @@ https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #EXTINF:-1 tvg-id="Zoom.in" tvg-name="Zoom" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" channel-id="Zoom.in" tvg-country="IN" tvg-language="hin" group-title="Backup",Zoom
 https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
+#EXTINF:-1 tvg-id="NANTV.bd@SD" tvg-country="BD" tvg-name="NAN TV (720p)" x-discovery-source-country="BD" group-title="New Channels",NAN TV (720p)
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="ChannelWIN.in@SD" tvg-country="IN" tvg-name="Channel WIN (720p)" x-discovery-source-country="IN" group-title="New Channels",Channel WIN (720p)
+https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8
+#EXTINF:-1 tvg-id="CitiChannelOnline.in@SD" tvg-country="IN" tvg-name="Citi Channel Online (720p)" x-discovery-source-country="IN" group-title="New Channels",Citi Channel Online (720p)
+http://cloud.logichost.in:1935/live/citi/playlist.m3u8
+#EXTINF:-1 tvg-id="EpicKids.in@Digital" tvg-country="IN" tvg-name="Epic Kids Digital (1080p)" x-discovery-source-country="IN" group-title="New Channels",Epic Kids Digital (1080p)
+https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
+#EXTINF:-1 tvg-id="Filmazia.pk@SD" tvg-country="PK" tvg-name="Filmazia (576p)" x-discovery-source-country="PK" group-title="New Channels",Filmazia (576p)
+http://103.250.28.74:8000/play/a02k/index.m3u8
+#EXTINF:-1 tvg-id="HistoryTV18.in@HD" tvg-country="IN" tvg-name="History TV18 HD (1080p) [Geo-blocked]" x-discovery-source-country="IN" group-title="New Channels",History TV18 HD (1080p) [Geo-blocked]
+https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="KasargodVision.in@SD" tvg-country="IN" tvg-name="Kasargod Vision (576p) [Not 24/7]" x-discovery-source-country="IN" group-title="New Channels",Kasargod Vision (576p) [Not 24/7]
+https://live.skystream.in/live/kasaragodvsn/index.m3u8
+#EXTINF:-1 tvg-id="KidsZone.pk@SD" tvg-country="PK" tvg-name="Kids Zone (720p)" x-discovery-source-country="PK" group-title="New Channels",Kids Zone (720p)
+http://103.250.28.74:8000/play/a04m/index.m3u8
+#EXTINF:-1 tvg-id="MadaniChannelEnglish.pk@SD" tvg-country="PK" tvg-name="Madani Channel English (720p)" x-discovery-source-country="PK" group-title="New Channels",Madani Channel English (720p)
+http://tvsen7.aynascope.net/MadaniTV/index.m3u8
+#EXTINF:-1 tvg-id="MadaniChannelUrdu.pk@SD" tvg-country="PK" tvg-name="Madani Channel Urdu (720p)" x-discovery-source-country="PK" group-title="New Channels",Madani Channel Urdu (720p)
+https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8
+#EXTINF:-1 tvg-id="MalabarChannelLive.in@SD" tvg-country="IN" tvg-name="Malabar Channel Live (720p)" x-discovery-source-country="IN" group-title="New Channels",Malabar Channel Live (720p)
+http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
+#EXTINF:-1 tvg-id="MalappuramCableVision.in@SD" tvg-country="IN" tvg-name="Malappuram Cable Vision (1080p)" x-discovery-source-country="IN" group-title="New Channels",Malappuram Cable Vision (1080p)
+http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8
+#EXTINF:-1 tvg-id="NVision.in@SD" tvg-country="IN" tvg-name="N Vision (1080p)" x-discovery-source-country="IN" group-title="New Channels",N Vision (1080p)
+https://ipcloud.live/nvision/nvisionhd/index.m3u8
+#EXTINF:-1 tvg-id="OneGolf.pk@SD" tvg-country="PK" tvg-name="One Golf (720p)" x-discovery-source-country="PK" group-title="New Channels",One Golf (720p)
+http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8
+#EXTINF:-1 tvg-id="PickleballNow.in@SD" tvg-country="IN" tvg-name="Pickleball Now (720p) [Geo-blocked]" x-discovery-source-country="IN" group-title="New Channels",Pickleball Now (720p) [Geo-blocked]
+https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
+#EXTINF:-1 tvg-id="TheJungleBook.in@SD" tvg-country="IN" tvg-name="The Jungle Book (1080p)" x-discovery-source-country="IN" group-title="New Channels",The Jungle Book (1080p)
+https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
+#EXTINF:-1 tvg-id="ZeeHorrorNights.in@HD" tvg-country="IN" tvg-name="Zee Horror Nights (1080p)" x-discovery-source-country="IN" group-title="New Channels",Zee Horror Nights (1080p)
+https://amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c7-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-id="ZodiakTV.in@SD" tvg-country="IN" tvg-name="Zodiak TV (1080p)" x-discovery-source-country="IN" group-title="New Channels",Zodiak TV (1080p)
+https://ranacable.duckdns.org/ZodiakTv/index.m3u8
+#EXTINF:-1 tvg-id="BalleBalle.in@HD" tvg-country="IN" tvg-name="Balle Balle HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Balle Balle HD (1080p)
+https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="BhojpuriCinema.in@SD" tvg-country="IN" tvg-name="Bhojpuri Cinema (1080p)" x-discovery-source-country="IN" group-title="New Backups",Bhojpuri Cinema (1080p)
+https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="FGNChannel.in@SD" tvg-country="IN" tvg-name="FGN Channel (360p)" x-discovery-source-country="IN" group-title="New Backups",FGN Channel (360p)
+https://samitaorigin.tangotv.in/FGNCHANNEL/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="Minimax.pk@SD" tvg-country="PK" tvg-name="Minimax (Pakistan) (360p)" x-discovery-source-country="PK" group-title="New Backups",Minimax (Pakistan) (360p)
+https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
+#EXTINF:-1 tvg-id="OliTV.in@SD" tvg-country="IN" tvg-name="Oli TV (India) (1080p)" x-discovery-source-country="IN" group-title="New Backups",Oli TV (India) (1080p)
+https://hlslive.olidigital.in/olitv/olitv/index.m3u8
+#EXTINF:-1 tvg-id="SafariTV.in@SD" tvg-country="IN" tvg-name="Safari TV (576p)" x-discovery-source-country="IN" group-title="New Backups",Safari TV (576p)
+https://fta.ektv.in/live/410/master.m3u8
+#EXTINF:-1 tvg-id="TheMovieClub.in@HD" tvg-country="IN" tvg-name="The Movie Club (1080p)" x-discovery-source-country="IN" group-title="New Backups",The Movie Club (1080p)
+https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
 #EXTINF:-1 tvg-id="8XM.pk@SD" tvg-name="8XM" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/8xm.png" channel-id="8XM.pk@SD" tvg-country="PK" tvg-language="urd" group-title="Review",8XM
 https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 #EXTINF:-1 tvg-id="9XJhakaas.in@SD" tvg-name="9X Jhakaas" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/9x-jhakaas.png" channel-id="9XJhakaas.in@SD" tvg-country="IN" tvg-language="mar" x-discovery-source-country="IN" group-title="Review",9X Jhakaas
@@ -3245,3 +3295,9 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8
 https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ZEETELUGUHD.m3u8
 #EXTINF:-1 tvg-id="ZeeTV.in@SD" tvg-name="Zee TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-zee-tv-b659c984ad.png" channel-id="ZeeTV.in@SD" tvg-country="IN" tvg-language="hin" group-title="Review",Zee TV
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/52.m3u8
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="B4UMusic.in@India" tvg-country="IN" tvg-name="B4U Music (576p)" x-discovery-source-country="IN" group-title="Review",B4U Music (576p)
+http://66.102.126.10:8000/play/a01e/index.m3u8
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="PTVSports.pk@SD" tvg-country="PK" tvg-name="PTV Sports (1080p)" x-discovery-source-country="PK" group-title="Review",PTV Sports (1080p)
+http://103.250.28.74:8000/play/a019/index.m3u8
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="QuranTV.pk@SD" tvg-country="PK" tvg-name="Quran TV (Pakistan) (576p)" x-discovery-source-country="PK" group-title="Review",Quran TV (Pakistan) (576p)
+http://103.250.28.74:8000/play/a03e/index.m3u8
