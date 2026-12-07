@@ -27,7 +27,7 @@ class InternationalGroupOrderTests(unittest.TestCase):
         with self.assertRaises(SystemExit):
             policy.validate_order(baseline + ["New Backup"], [])
 
-    def test_published_international_registry_declares_its_own_queues_without_existing_queue_rows(self):
+    def test_published_international_registry_accepts_verified_discovery_queues(self):
         playlist = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8")
         registry_line = next(
             line for line in playlist.splitlines()
@@ -37,7 +37,14 @@ class InternationalGroupOrderTests(unittest.TestCase):
         self.assertIn("New Channels", registry)
         self.assertIn("New Backups", registry)
         self.assertNotIn("New Backup", registry)
-        self.assertNotRegex(playlist, r'group-title="New Backups?"')
+        self.assertNotRegex(playlist, r'group-title="New Backup"')
+        queue_rows = [
+            line for line in playlist.splitlines()
+            if line.startswith("#EXTINF:") and
+            re.search(r'group-title="New (?:Channels|Backups)"', line)
+        ]
+        self.assertTrue(all(re.search(r'tvg-content="(?:Movies|Music)"', line) for line in queue_rows))
+        self.assertTrue(policy.validate_playlist(ROOT / "International-Playlist.m3u"))
 
     def test_rejects_reordered_or_renamed_permanent_groups(self):
         baseline = policy.load_order()
