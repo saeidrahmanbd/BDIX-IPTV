@@ -598,7 +598,13 @@ class GitHubActions:
                 raise RuntimeError(f"GitHub API {method} {path} failed: {exc}") from exc
 
     def workflow_runs(self, workflow_file: str, target_date: date | None = None) -> list[dict[str, Any]]:
-        """Fetch a bounded, cached set of runs overlapping one Bangladesh day."""
+        """Fetch same-day history and independently include active runs.
+
+        GitHub's workflow-runs collection can be crowded by many short-lived
+        workflow_run callbacks. A long-running writer must still block a
+        duplicate recovery dispatch even if it falls outside the history page
+        returned for the day, so query in-progress runs separately first.
+        """
         if workflow_file not in VALID_WORKFLOWS:
             raise ValueError(f"Unsupported discovery workflow: {workflow_file}")
         target = target_date or today_in_bangladesh()
@@ -615,11 +621,25 @@ class GitHubActions:
             f"{utc_end.strftime('%Y-%m-%dT%H:%M:%SZ')}"
         )
         path = f"actions/workflows/{quote(workflow_file)}/runs"
+        active_result = self.request(
+            "GET",
+            f"{path}?per_page=100&page=1&status=in_progress&created={quote(created)}",
+        )
+        active_runs = active_result.get("workflow_runs", []) if isinstance(active_result, dict) else []
+        active_total = int(active_result.get("total_count", len(active_runs))) if isinstance(active_result, dict) else len(active_runs)
+        if active_total > len(active_runs):
+            raise RuntimeError(
+                f"Active run listing for {workflow_file} returned only {len(active_runs)} "
+                f"of {active_total} in-progress runs. Refusing a duplicate-sensitive recovery "
+                "decision from incomplete active-run evidence."
+            )
+
         all_runs: list[dict[str, Any]] = []
         # The REST endpoint supports up to 1,000 results per search. Use the
         # exact Bangladesh-day UTC window so yesterday's UTC runs do not crowd
         # out today's owner, then paginate the complete same-day history.
         max_pages = 10
+        total_count = 0
         for page in range(1, max_pages + 1):
             result = self.request("GET", f"{path}?per_page=100&page={page}&created={quote(created)}")
             page_runs = result.get("workflow_runs", []) if isinstance(result, dict) else []
@@ -635,8 +655,17 @@ class GitHubActions:
                     "limit. Refusing to make a duplicate-sensitive owner decision "
                     "from incomplete history."
                 )
-        self._workflow_runs_cache[cache_key] = all_runs
-        return all_runs
+
+        # Merge the independently queried active runs with the full history.
+        # Prefer the active-status snapshot if the same run appears in both.
+        by_id = {}
+        for run in all_runs + active_runs:
+            run_id = run.get("id")
+            if run_id is not None:
+                by_id[int(run_id)] = run
+        merged_runs = list(by_id.values())
+        self._workflow_runs_cache[cache_key] = merged_runs
+        return merged_runs
 
     def workflow_run_jobs(self, run_id: int) -> list[dict[str, Any]]:
         """Return cached job-level outcomes so repeated guard checks do not spend API calls."""
