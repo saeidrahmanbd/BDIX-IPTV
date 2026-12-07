@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-08T05:36:49+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-08T05:51:50+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12270
 - Existing playlist records: 4161
@@ -72,20 +72,20 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2026-12-08T05:37:00+06:00
+- Run timestamp: 2026-12-08T05:52:01+06:00
 - Mode: international
 - New discovery entries probed: 29
-- Verified live media responses: 11
-- Verified first-time identities retained in New Channels: 10
+- Verified live media responses: 10
+- Verified first-time identities retained in New Channels: 9
 - Verified alternate streams retained in New Backups: 1
 - Inconclusive candidates retained for manual review: 0
-- Inconclusive new International candidates excluded from automatic queues: 2
+- Inconclusive new International candidates excluded from automatic queues: 3
 - Unverified backup streams moved to Review: 0
 - Definitively dead new candidates removed: 16
 - Duplicate newly discovered stream entries removed: 0
 - Existing country groups changed by discovery: 0
 - Logo references localized to authentic repository assets: 0
-- Candidates retained without authentic local logos (no placeholder used): 10
+- Candidates retained without authentic local logos (no placeholder used): 9
 
 ### Stream probe details
 - Kept 7 RadioVisione (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
@@ -112,26 +112,26 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Kept Tvoye Kino Hit in New Channels without tvg-logo — no authentic local repository asset was available.
 - Kept Tvoye Kino Relax in New Channels without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered TVS Film Noir Network (720p) from New Channels — HTTP success returned an HTML/error page, not a TV stream.
-- Kept Viasat Kino (Ukraine) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded inconclusive International candidate Viasat Kino (Ukraine) from New Channels — HTTP 500; access/availability could not be confirmed; no manual-review queue.
 - Excluded newly discovered 8XM from New Backups — HTTP 404.
 - Excluded inconclusive International candidate B4U Music from New Backups — connection could not be confirmed: URLError; no manual-review queue.
 - Excluded newly discovered That's 70s from New Backups — HTTP 404.
 
 ## Final validation
 
-- Run timestamp: 2026-12-08T05:37:01+06:00
+- Run timestamp: 2026-12-08T05:52:01+06:00
 - Validation status: FAIL
-- M3U entries parsed: 4172
+- M3U entries parsed: 4171
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 10
+- Discovery entries missing a logo (left blank rather than using a placeholder): 9
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
 - First-time verified identities remain in New Channels; verified alternates for represented identities remain in New Backups.
 - Discovery does not promote new candidates into permanent groups or Backup.
-- New Channels entries in this run: 10
+- New Channels entries in this run: 9
 - New Backups entries in this run: 1
 
 ### Blockers
