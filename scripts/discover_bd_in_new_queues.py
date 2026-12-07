@@ -932,7 +932,7 @@ def insert_queue_rows(current_lines, group, additions, registry):
     else:
         insert_at = next(
             (i for i, block in enumerate(blocks)
-             if rank[(attrs(next(line for line in block if line.startswith("#EXTINF:"))).get("group-title") or "").strip().casefold()] > rank[target_key]),
+             if rank[(attrs(next(line for line in block if line.startswith("#EXTINF:"))).get("group-title") or "").strip()] > rank[target_key]),
             len(blocks),
         )
     blocks[insert_at:insert_at] = additions_blocks
