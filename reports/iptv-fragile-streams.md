@@ -1,11 +1,11 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-07T09:17:04+00:00**
-IPTV-Playlist.m3u SHA-256: **2ad7edab42a7ce1c1e0fc6974a683f1b7db97921b211bbe3d0c089d171723e35**
+Generated: **2026-12-07T09:25:17+00:00**
+IPTV-Playlist.m3u SHA-256: **6cc12ff14cc8a5e5dc46afc1c432c6b70149a6fa4a1ab9755f9f7b08be9f560c**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
-- Flagged streams: **367**
+- Flagged streams: **372**
 
 | Channel | Group | Reason | Sanitized URL |
 |---|---|---|---|
@@ -325,6 +325,11 @@ These streams are not automatically removed. URL credentials, user information a
 | Zee Action | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/967.ts` |
 | Zee Anmol | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/203.ts` |
 | Zee Bangla | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/98881.ts` |
+| Citi Channel Online (720p) | New Channels | credential-bearing route pattern (values redacted) | `http://cloud.logichost.in:1935/live/citi/playlist.m3u8` |
+| Kasargod Vision (576p) [Not 24/7] | New Channels | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/kasaragodvsn/index.m3u8` |
+| Malabar Channel Live (720p) | New Channels | credential-bearing route pattern (values redacted) | `http://cloud.logichost.in:1935/live/malabarnews/index.m3u8` |
+| Malappuram Cable Vision (1080p) | New Channels | credential-bearing route pattern (values redacted) | `http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8` |
+| Safari TV (576p) | New Backups | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/410/master.m3u8` |
 | A Sports | Review | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/17.m3u8` |
 | Bangla Vision | Review | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/44.m3u8` |
 | beIN SPORTS 1 | Review | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/30.m3u8` |

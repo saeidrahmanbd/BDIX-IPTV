@@ -1,27 +1,27 @@
 # IPTV Playlist Audit
-Generated: **2026-12-07T09:15:51.296363+00:00**
-Source playlist SHA-256: **2ad7edab42a7ce1c1e0fc6974a683f1b7db97921b211bbe3d0c089d171723e35**
+Generated: **2026-12-07T09:23:58.350926+00:00**
+Source playlist SHA-256: **6cc12ff14cc8a5e5dc46afc1c432c6b70149a6fa4a1ab9755f9f7b08be9f560c**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1618**
-- Unique channel IDs: **1064**
-- IDs with multiple streams: **282**
+- Playlist entries: **1646**
+- Unique channel IDs: **1086**
+- IDs with multiple streams: **285**
 - Duplicate stream URLs: **1**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **7**
-- Cross-queue same-ID name variants (review): **1**
-- Cross-queue normalized-name/different-ID groups (review): **20**
+- Cross-queue same-ID name variants (review): **2**
+- Cross-queue normalized-name/different-ID groups (review): **21**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **2**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **1**
-- Missing logos in review queues (review only): **0**
+- Logo exceptions requiring repair: **4**
+- Missing logos in review queues (review only): **25**
 - External logo references (review only): **0**
-- Logo references checked: **1618**
+- Logo references checked: **1646**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **9**
 - Primary channel-number collisions: **0**
@@ -67,6 +67,7 @@ Canonical registry matches the permanent IPTV category order.
 These diagnostics include canonical and review groups. Name/ID differences can be legitimate; this section does not merge identities, remove entries, or print stream URLs.
 
 - Same ID espn.us: ESPN [Backup]; ESPN [Sports]; ESPN 4 [Backup]; ESPN 5 [Backup]; ESPN 6 [Backup]
+- Same ID olitv.in@sd: Oli TV [Indian Music]; Oli TV (India) (1080p) [New Backups]
 
 - Same normalized name: ATN Bangla [atnbangla.bd] (Backup); ATN Bangla [atnbangla.bd] (Bangladesh); ATN Bangla [atnbangla.bd@sd] (Review)
 - Same normalized name: Colors Bangla [colorsbangla.in@hd] (Indian Bangla); Colors Bangla [colorsbangla.in@hd] (Review); Colors Bangla [colorsbangla.in@sd] (Review)
@@ -77,6 +78,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same normalized name: ESPN 4 [custom.espn4latinamerica] (Backup); ESPN 4 [custom.espn4latinamerica] (Sports); ESPN 4 [espn.us] (Backup)
 - Same normalized name: ESPN 5 [custom.espn5latinamerica] (Backup); ESPN 5 [custom.espn5latinamerica] (Sports); ESPN 5 [espn.us] (Backup)
 - Same normalized name: ESPN 6 [custom.espn6latinamerica] (Backup); ESPN 6 [custom.espn6latinamerica] (Sports); ESPN 6 [espn.us] (Backup)
+- Same normalized name: FGN Channel [fgnchannel.in] (Religious); FGN Channel (360p) [fgnchannel.in@sd] (New Backups)
 - Same normalized name: G Series Drama [019de785-3995-7e6d-9338-21fd1417ccee] (Backup); G Series Drama [gseriesdrama.bd] (Bangladesh)
 - Same normalized name: G TV [gazitv.bd] (Backup); G TV [gazitv.bd] (Bangladesh); Gazi TV [gazitv.bd@sd] (Review)
 - Same normalized name: Maasranga TV [maasrangatv.bd] (Backup); Maasranga TV [maasrangatv.bd] (Bangladesh); Maasranga TV [maasrangatv.bd] (Review); Maasranga TV [maasrangatv.bd@sd] (Review)
@@ -205,7 +207,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - B4U Movies — Backup — https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8
 - B4U Movies — Backup — https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8
 - B4U Movies — Review — https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8
-### b4umusic.in@india (8 streams)
+### b4umusic.in@india (9 streams)
 - B4U Music — Indian Music — https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8
 - B4U Music — Backup — http://103.175.73.12:8080/live/157/157_0.m3u8
 - B4U Music — Backup — http://103.175.73.12:8080/live/157/master.m3u8
@@ -214,6 +216,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - B4U Music — Backup — https://fta.ektv.in/live/157/master.m3u8
 - B4U Music — Backup — https://mumt04.tangotv.in/m18aqlK4B4UMUSIC/index.m3u8
 - B4U Music — Review — https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8
+- B4U Music (576p) — Review — http://66.102.126.10:8000/play/a01e/index.m3u8
 ### balleballe.in@sd (6 streams)
 - Balle Balle — Indian Music — https://mcncdndigital.com/balleballetv/index.m3u8
 - Balle Balle — Backup — https://cdn.pishow.tv/ott/live/987/master.m3u8
@@ -243,12 +246,13 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### bhi.channel.in (2 streams)
 - BHI Channel — Indian Bangla — https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
 - BHI Channel — Backup — https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8
-### bhojpuricinema.in@sd (5 streams)
+### bhojpuricinema.in@sd (6 streams)
 - Bhojpuri Cinema — Indian Movies — https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
 - Bhojpuri Cinema — Backup — https://fta.ektv.in/live/646/master.m3u8
 - Bhojpuri Cinema — Backup — https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_720p/chunks.m3u8
 - Bhojpuri Cinema — Backup — https://mumt05.tangotv.in/87NeALx2BHOJPURICINEMA/index.m3u8
 - Bhojpuri Cinema — Backup — https://streams.tangotv.in/BHOJPURICINEMA/ORIGIN/index.m3u8
+- Bhojpuri Cinema (1080p) — New Backups — https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8
 ### bijoytv.bd (2 streams)
 - Bijoy TV — Bangladesh — https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8
 - Bijoy TV — Backup — https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
@@ -850,6 +854,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### ntveurope.bd (2 streams)
 - NTV Europe — Bangladesh — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
 - NTV Europe — Backup — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/live-orgin/ntvuk00332211.stream/chunks.m3u8
+### olitv.in@sd (2 streams)
+- Oli TV — Indian Music — https://live.olidigital.in/olitv/olitv/index.m3u8
+- Oli TV (India) (1080p) — New Backups — https://hlslive.olidigital.in/olitv/olitv/index.m3u8
 ### only.music.in (2 streams)
 - Only Music — Indian Music — https://livestream.unlimitedcdn.com/onlymusic/index.m3u8
 - Only Music — Review — https://mumbai-edge.smartplaytv.in/OnlyMusic/index.m3u8
@@ -925,13 +932,14 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - PTC Punjabi Gold — Backup — https://fta.ektv.in/live/176/master.m3u8
 - PTC Punjabi Gold — Backup — https://mumt04.tangotv.in/m18aqlK4PTCPUNJABIGOLD/index.m3u8
 - PTC Punjabi Gold — Backup — https://streams.tangotv.in/PTCPUNJABIGOLD/ORIGIN/index.m3u8
-### ptvsports.pk@sd (6 streams)
+### ptvsports.pk@sd (7 streams)
 - PTV Sports — Sports — https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8
 - PTV Sports — Backup — http://103.16.24.4:8083/4.m3u8
 - PTV Sports — Backup — https://live.msnetworks.net/ptv-sports/master.m3u8
 - PTV Sports — Backup — https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8
 - PTV Sports — Backup — https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8?e=1784102651&u=[REDACTED]&ip=52.157.32.49
 - PTV Sports — Review — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/21.m3u8
+- PTV Sports (1080p) — Review — http://103.250.28.74:8000/play/a019/index.m3u8
 ### publicmovies.in@sd (2 streams)
 - Public Movies — Indian Movies — https://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/index.m3u8
 - Public Movies — Backup — https://fta.ektv.in/live/239/master.m3u8
@@ -1014,6 +1022,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Ruposhi Bangla — Backup — http://103.175.73.12:8080/live/664/664_0.m3u8
 - Ruposhi Bangla — Backup — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:rupashibangla.smil/playlist.m3u8
 - Ruposhi Bangla — Backup — https://cdn.pishow.tv/ott/live/1039/master.m3u8
+### safaritv.in@sd (2 streams)
+- Safari TV — Documentaries — https://mumt04.tangotv.in/m18aqlK4SAFARITV/index.m3u8
+- Safari TV (576p) — New Backups — https://fta.ektv.in/live/410/master.m3u8
 ### sanandatv.in (3 streams)
 - Sananda — Indian Bangla — http://27.124.71.27/Sun_Bangla/index.m3u8
 - Sananda — Backup — http://115.187.41.216:8080/hls/sanandatv/index.m3u8
@@ -1146,6 +1157,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### thalaatv.in@hd (2 streams)
 - Thalaa TV — Indian Movies — https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2069c593-3c07-4d62-9d44-746be5c3a5d6/manifest.m3u8
 - Thalaa TV — Backup — https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8
+### themovieclub.in@hd (2 streams)
+- The Movie Club — Indian Movies — https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
+- The Movie Club (1080p) — New Backups — https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
 ### thikanatv.us (3 streams)
 - Thikana TV — Bangladesh — https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8
 - Thikana TV — Backup — https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
@@ -1356,13 +1370,40 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
 - **Heritage+** [custom.heritage] — Documentaries — missing — (missing logo reference)
+- **B4U Music (576p)** [b4umusic.in@india] — Review — missing — (missing logo reference)
+- **PTV Sports (1080p)** [ptvsports.pk@sd] — Review — missing — (missing logo reference)
+- **Quran TV (Pakistan) (576p)** [qurantv.pk@sd] — Review — missing — (missing logo reference)
 
 ## Missing Logos in Discovery Queues
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
-None.
-- missing: **1**
+- **NAN TV (720p)** [nantv.bd@sd]
+- **Channel WIN (720p)** [channelwin.in@sd]
+- **Citi Channel Online (720p)** [citichannelonline.in@sd]
+- **Epic Kids Digital (1080p)** [epickids.in@digital]
+- **Filmazia (576p)** [filmazia.pk@sd]
+- **History TV18 HD (1080p) [Geo-blocked]** [historytv18.in@hd]
+- **Kasargod Vision (576p) [Not 24/7]** [kasargodvision.in@sd]
+- **Kids Zone (720p)** [kidszone.pk@sd]
+- **Madani Channel English (720p)** [madanichannelenglish.pk@sd]
+- **Madani Channel Urdu (720p)** [madanichannelurdu.pk@sd]
+- **Malabar Channel Live (720p)** [malabarchannellive.in@sd]
+- **Malappuram Cable Vision (1080p)** [malappuramcablevision.in@sd]
+- **N Vision (1080p)** [nvision.in@sd]
+- **One Golf (720p)** [onegolf.pk@sd]
+- **Pickleball Now (720p) [Geo-blocked]** [pickleballnow.in@sd]
+- **The Jungle Book (1080p)** [thejunglebook.in@sd]
+- **Zee Horror Nights (1080p)** [zeehorrornights.in@hd]
+- **Zodiak TV (1080p)** [zodiaktv.in@sd]
+- **Balle Balle HD (1080p)** [balleballe.in@hd]
+- **Bhojpuri Cinema (1080p)** [bhojpuricinema.in@sd]
+- **FGN Channel (360p)** [fgnchannel.in@sd]
+- **Minimax (Pakistan) (360p)** [minimax.pk@sd]
+- **Oli TV (India) (1080p)** [olitv.in@sd]
+- **Safari TV (576p)** [safaritv.in@sd]
+- **The Movie Club (1080p)** [themovieclub.in@hd]
+- missing: **29**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

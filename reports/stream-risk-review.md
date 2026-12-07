@@ -1,13 +1,13 @@
 # Stream Risk Review
 
-Generated: **2026-12-07T09:17:04+00:00**
-IPTV-Playlist.m3u SHA-256: **2ad7edab42a7ce1c1e0fc6974a683f1b7db97921b211bbe3d0c089d171723e35**
+Generated: **2026-12-07T09:25:17+00:00**
+IPTV-Playlist.m3u SHA-256: **6cc12ff14cc8a5e5dc46afc1c432c6b70149a6fa4a1ab9755f9f7b08be9f560c**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
 ## Summary
 
-- /streamtest/ endpoints: **16**
+- /streamtest/ endpoints: **17**
 - Signed/token-query endpoints: **9**
 - Static route-selector parameters (not auth tokens): **1**
 - Signed endpoints with expired embedded expiry: **0**
@@ -22,9 +22,9 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1618 |
-| Reachable | 1469 |
-| Failed this check | 149 |
+| Streams tested | 1646 |
+| Reachable | 1486 |
+| Failed this check | 160 |
 | Persistent failures (3+ consecutive) | 22 |
 
 ### Persistent failures
@@ -69,6 +69,7 @@ Generated from the current playlist and latest available stream-health report. C
 | Quran | Religious | vodzong.mjunoon.tv:8087 | /streamtest/SaudiQuran-142/playlist.m3u8 |
 | Hum TV | Backup | cdn4.mjunoon.tv:8087 | /streamtest/82M/chunks.m3u8 |
 | Jalwa TV | Backup | vodzong.mjunoon.tv:8087 | /streamtest/JalwaTV-135/live/135M/chunks.m3u8 |
+| Minimax (Pakistan) (360p) | New Backups | vodzong.mjunoon.tv:8087 | /streamtest/disckids-157-1/playlist.m3u8 |
 | 8XM | Review | cdn4.mjunoon.tv:8087 | /streamtest/131M/chunks.m3u8 |
 | AVT Khyber | Review | vodzong.mjunoon.tv:8087 | /streamtest/AVTKhyber-114/playlist.m3u8 |
 | Paighan TV | Review | cdn4.mjunoon.tv:8087 | /streamtest/107M/chunks.m3u8 |
