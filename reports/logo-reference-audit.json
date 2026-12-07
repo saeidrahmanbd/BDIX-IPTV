@@ -16929,7 +16929,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/tvone.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/tzik-not-24-7.png": [
       "International-Playlist.m3u",
@@ -23044,7 +23045,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/venus.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/verba-2420678bdf9edfc83305.png": [
       "International-Playlist.m3u",
@@ -30617,7 +30619,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/tvone.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/tzik-not-24-7.png": [
       "International-Playlist.m3u",
@@ -36758,7 +36761,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/venus.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/verba-2420678bdf9edfc83305.png": [
       "International-Playlist.m3u",
