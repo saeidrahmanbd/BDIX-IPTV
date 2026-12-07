@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-07T12:07:52+00:00**
+Generated: **2026-12-07T12:20:55+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **1fce7ab56b8641c6091fcbbf8e2d0fe3b979f88a9f67dee15f8682a3500fd31a**
+- IPTV-Playlist.m3u SHA-256: **da5ca9e9adb7442077748a81824af54d9a9f58735b746368cb034409cd779cbd**
 - International-Playlist.m3u SHA-256: **6efcb59147eeaebc111b791968dbc0ab795c17776c826ce65c861281984c5e3b**
 
 ## Summary
@@ -17,7 +17,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **164**
 - Exact-byte duplicate asset clusters: **788**
-- Playlist references whose asset stem differs from the normalized channel name: **2119**
+- Playlist references whose asset stem differs from the normalized channel name: **2120**
 - Unreferenced image assets immediately inside logos/: **1012** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -1625,6 +1625,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | The Jungle Book (1080p) | verified-the-jungle-book-1080p-7ab3a6112f.png | New Channels |
 | IPTV-Playlist.m3u | Zee Horror Nights (1080p) | zee-horror-nights.png | New Channels |
 | IPTV-Playlist.m3u | Zodiak TV (1080p) | zodiak-tv.png | New Channels |
+| IPTV-Playlist.m3u | CTV (India) (1080p) | ctv-india-962e9951b95522be8f59.png | New Channels |
 | IPTV-Playlist.m3u | Balle Balle HD (1080p) | balle-balle.png | New Backups |
 | IPTV-Playlist.m3u | Bhojpuri Cinema (1080p) | bhojpuri-cinema.png | New Backups |
 | IPTV-Playlist.m3u | FGN Channel (360p) | fgn-channel-457deb675633d43440bd.png | New Backups |

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T12:09:20.987170+00:00",
+  "generated_at_utc": "2026-12-07T12:21:08.411062+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,19 +11,19 @@
     "International-Playlist.m3u": 4161
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "1fce7ab56b8641c6091fcbbf8e2d0fe3b979f88a9f67dee15f8682a3500fd31a",
+    "IPTV-Playlist.m3u": "da5ca9e9adb7442077748a81824af54d9a9f58735b746368cb034409cd779cbd",
     "International-Playlist.m3u": "6efcb59147eeaebc111b791968dbc0ab795c17776c826ce65c861281984c5e3b"
   },
   "status_counts": {
-    "needs_review": 4625,
+    "needs_review": 4624,
     "generated_fallback": 1,
-    "third_party_verified": 1181
+    "third_party_verified": 1182
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
-      "needs_review": 1539,
+      "needs_review": 1538,
       "generated_fallback": 1,
-      "third_party_verified": 106
+      "third_party_verified": 107
     },
     "International-Playlist.m3u": {
       "needs_review": 3086,
@@ -19616,11 +19616,11 @@
       "channel_name": "CTV (India) (1080p)",
       "tvg_id": "CTV.in@SD",
       "channel_id": "",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ctv-india-962e9951b95522be8f59.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/38fc08d3-8427-4330-b42e-23e92744c146.jpg",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CTV.in IPTV-org public logo dataset Source page: https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/38fc08d3-8427-4330-b42e-23e92744c146.jpg",
       "registry_conflict": ""
     },
     {

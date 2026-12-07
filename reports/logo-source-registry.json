@@ -9978,5 +9978,10 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/BY8UZa0.png",
     "notes": "IPTV-org exact ID: CineMaraton.ro IPTV-org public logo dataset Source page: https://i.imgur.com/BY8UZa0.png"
+  },
+  "IPTV-Playlist.m3u|CTV.in@SD|CTV (India) (1080p)|logos/ctv-india-962e9951b95522be8f59.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/38fc08d3-8427-4330-b42e-23e92744c146.jpg",
+    "notes": "IPTV-org exact ID: CTV.in IPTV-org public logo dataset Source page: https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/38fc08d3-8427-4330-b42e-23e92744c146.jpg"
   }
 }
