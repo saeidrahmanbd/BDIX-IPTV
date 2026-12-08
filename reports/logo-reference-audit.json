@@ -4,7 +4,7 @@
   "logo_image_files": 5626,
   "all_explicitly_referenced_logo_files": 2948,
   "runtime_referenced_logo_files": 2946,
-  "playlist_referenced_logo_files": 2870,
+  "playlist_referenced_logo_files": 2868,
   "apparently_unreferenced_by_any_text_file": 2678,
   "apparently_unreferenced_by_runtime_sources": 2680,
   "missing_explicit_logo_targets": [
@@ -12315,7 +12315,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/axn-black-united-states-hungary-576p.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/axn-black-united-states-poland-5dd5d2539aab890ab087.png": [
@@ -14743,7 +14742,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/disney-jr-latin-america-north-044dc1f3664ee8cd8eb8.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/disney-jr.png": [
@@ -26115,7 +26113,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/axn-black-united-states-hungary-576p.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/axn-black-united-states-poland-5dd5d2539aab890ab087.png": [
@@ -28556,7 +28553,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/disney-jr-latin-america-north-044dc1f3664ee8cd8eb8.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/disney-jr.png": [
