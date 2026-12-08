@@ -1339,7 +1339,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         self.assertEqual(international_group_layout_issues(legacy + additions, legacy), [])
         unsorted_additions = [additions[1], additions[0]]
         issues = international_group_layout_issues(legacy + unsorted_additions, legacy)
-        self.assertTrue(any("New International discovery rows are not sorted A-Z" in issue for issue in issues))
+        self.assertTrue(any("not sorted A-Z: New Channels" in issue for issue in issues))
 
     def test_discovery_scripts_do_not_rewrite_existing_queue_rows(self):
         root = Path(__file__).resolve().parents[1]
