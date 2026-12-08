@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-12-08T00:19:49+00:00**
+Generated: **2026-12-08T08:40:55+00:00**
 IPTV-Playlist.m3u SHA-256: **b03f0990768d98c6efea4c1dd08a59ad060a9ef6889f2b6769a1d20534a5faf7**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1646 |
-| Reachable | 1455 |
-| Failed this check | 191 |
+| Reachable | 1482 |
+| Failed this check | 164 |
 | Persistent failures (3+ consecutive) | 17 |
 
 ### Persistent failures
@@ -32,9 +32,9 @@ Generated from the current playlist and latest available stream-health report. C
 - **8XM** — Review — consecutive failed days: **9** — HTTP 404
 - **AMN TV** — Review — consecutive failed days: **12** — HTTP 404
 - **ATN Music** — Review — consecutive failed days: **9** — HTTP 404
-- **AVT Khyber** — Review — consecutive failed days: **3** — HTTP 404
+- **AVT Khyber** — Review — consecutive failed days: **3** — 206
 - **Bollywood** — Review — consecutive failed days: **8** — HTTP 404
-- **CCTV Kunnamkulam** — Review — consecutive failed days: **6** — HTTP 404
+- **CCTV Kunnamkulam** — Review — consecutive failed days: **6** — 206
 - **Channel 52** — Review — consecutive failed days: **4** — HTTP 404
 - **Channel 52** — Review — consecutive failed days: **4** — HTTP 404
 - **Duronto TV** — Review — consecutive failed days: **12** — HTTP 404
@@ -43,7 +43,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Kalika TV** — Review — consecutive failed days: **4** — HTTP 404
 - **MNTV (Tamil)** — Review — consecutive failed days: **4** — HTTP 404
 - **Only Music** — Review — consecutive failed days: **8** — HTTP 404
-- **Sangeet Bangla** — Review — consecutive failed days: **6** — HTTP 404
+- **Sangeet Bangla** — Review — consecutive failed days: **6** — 206
 - **Thanima** — Review — consecutive failed days: **4** — HTTP 404
 - **Zee Bangla** — Review — consecutive failed days: **10** — HTTP 404
 
