@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T08:49:18.879373+00:00",
+  "generated_at_utc": "2026-12-08T09:02:00.960065+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -8,14 +8,14 @@
   },
   "counts_by_playlist": {
     "IPTV-Playlist.m3u": 1646,
-    "International-Playlist.m3u": 4158
+    "International-Playlist.m3u": 4160
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "b03f0990768d98c6efea4c1dd08a59ad060a9ef6889f2b6769a1d20534a5faf7",
-    "International-Playlist.m3u": "ce51c26dc506bf4bc12c6de08a33fe944714f1765ef0b267e38cc9a3552d7b24"
+    "International-Playlist.m3u": "e71a1d2c03e966f0946caed2401d075721ac7c6ca8f2575296d84576dde7750e"
   },
   "status_counts": {
-    "needs_review": 4622,
+    "needs_review": 4624,
     "generated_fallback": 1,
     "third_party_verified": 1181
   },
@@ -26,11 +26,11 @@
       "third_party_verified": 107
     },
     "International-Playlist.m3u": {
-      "needs_review": 3084,
+      "needs_review": 3086,
       "third_party_verified": 1074
     }
   },
-  "entry_count": 5804,
+  "entry_count": 5806,
   "entries": [
     {
       "playlist": "IPTV-Playlist.m3u",
@@ -75435,6 +75435,19 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 8319,
+      "channel_name": "FON Music",
+      "tvg_id": "FONMusic.us",
+      "channel_id": "FONMusic.us",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fon-music.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8321,
       "channel_name": "HBO Xtreme Latin America",
       "tvg_id": "HBOXtremeLatinAmerica.us@SD",
       "channel_id": "HBOXtremeLatinAmerica.us@SD",
@@ -75447,7 +75460,20 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8321,
+      "line": 8323,
+      "channel_name": "Sony Movies Latin America",
+      "tvg_id": "SonyMoviesLatinAmerica.us@SD",
+      "channel_id": "SonyMoviesLatinAmerica.us@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/sony-movies-latin-america-1080p.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8325,
       "channel_name": "Viasat Kino Action",
       "tvg_id": "custom.viasat-kino-action-ua-movie",
       "channel_id": "custom.viasat-kino-action-ua-movie",
@@ -75460,7 +75486,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8323,
+      "line": 8327,
       "channel_name": "Viasat Kino Comedy",
       "tvg_id": "ViasatKinoComedy.ua@SD",
       "channel_id": "ViasatKinoComedy.ua@SD",
@@ -75473,7 +75499,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8325,
+      "line": 8329,
       "channel_name": "Viasat Kino World",
       "tvg_id": "ViasatKinoWorld.ua@SD",
       "channel_id": "ViasatKinoWorld.ua@SD",

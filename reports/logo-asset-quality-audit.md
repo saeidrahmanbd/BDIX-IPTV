@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-08T08:49:05+00:00**
+Generated: **2026-12-08T09:01:36+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **b03f0990768d98c6efea4c1dd08a59ad060a9ef6889f2b6769a1d20534a5faf7**
-- International-Playlist.m3u SHA-256: **ce51c26dc506bf4bc12c6de08a33fe944714f1765ef0b267e38cc9a3552d7b24**
+- International-Playlist.m3u SHA-256: **e71a1d2c03e966f0946caed2401d075721ac7c6ca8f2575296d84576dde7750e**
 
 ## Summary
 
