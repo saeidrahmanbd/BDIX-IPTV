@@ -22,6 +22,14 @@ def apply(text, state, history, day, status=404, reason="HTTP 404", protected_ma
 
 
 class InternationalStreamHealthTests(unittest.TestCase):
+    def test_health_workflow_runs_after_successful_playlist_writer_callbacks(self):
+        workflow = (ROOT / ".github" / "workflows" / "international-stream-health.yml").read_text(encoding="utf-8")
+        self.assertIn("workflow_run:", workflow)
+        self.assertIn("needs.daily_guard.outputs.should_run == 'true'", workflow)
+        self.assertNotIn("github.event_name != 'workflow_run'", workflow)
+        self.assertIn("contains(github.event.head_commit.message, '[manual-international-health]')", workflow)
+        self.assertIn("published report already matches the current International playlist fingerprint", workflow)
+
     def test_pull_request_validation_does_not_reserve_production_daily_guard(self):
         workflow = (ROOT / ".github" / "workflows" / "international-stream-health.yml").read_text(encoding="utf-8")
         self.assertIn("daily_guard:\n    if: github.event_name != 'pull_request'", workflow)
