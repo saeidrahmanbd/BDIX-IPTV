@@ -226,3 +226,4 @@ jobs:
 # Recovery verification trigger: [manual-international-discovery] 2026-12-02
 # Trigger targeted recovery check: [manual-international-discovery] run discovery verification
 # Recovery verification trigger: [manual-international-discovery] after permanent queue restoration
+# [manual-international-discovery] Re-run after logo-independent candidate retention repair (2026-12-08).
