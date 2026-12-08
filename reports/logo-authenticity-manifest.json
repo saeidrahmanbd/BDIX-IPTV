@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T11:35:11.820254+00:00",
+  "generated_at_utc": "2026-12-08T11:59:11.264172+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -8,16 +8,16 @@
   },
   "counts_by_playlist": {
     "IPTV-Playlist.m3u": 1646,
-    "International-Playlist.m3u": 4160
+    "International-Playlist.m3u": 4167
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "b03f0990768d98c6efea4c1dd08a59ad060a9ef6889f2b6769a1d20534a5faf7",
-    "International-Playlist.m3u": "e77f2f6f83bb6ae3961df340a677dc7ba3bf18bc81e89b61862a4898c89e4c5a"
+    "International-Playlist.m3u": "e9206a3227a5e35346241bff9daec6b9d59fe4cc997c023f72e3c7bb643de21d"
   },
   "status_counts": {
-    "needs_review": 4624,
+    "needs_review": 4625,
     "generated_fallback": 1,
-    "third_party_verified": 1181
+    "third_party_verified": 1187
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
@@ -26,11 +26,11 @@
       "third_party_verified": 107
     },
     "International-Playlist.m3u": {
-      "needs_review": 3086,
-      "third_party_verified": 1074
+      "needs_review": 3087,
+      "third_party_verified": 1080
     }
   },
-  "entry_count": 5806,
+  "entry_count": 5813,
   "entries": [
     {
       "playlist": "IPTV-Playlist.m3u",
@@ -75123,6 +75123,19 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 8271,
+      "channel_name": "7 RadioVisione (720p)",
+      "tvg_id": "7RadioVisione.it@HD",
+      "channel_id": "7RadioVisione.it@HD",
+      "logo": "",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8273,
       "channel_name": "Alfa Dramas (720p)",
       "tvg_id": "AlfaDramas.gr@SD",
       "channel_id": "AlfaDramas.gr@SD",
@@ -75135,7 +75148,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8273,
+      "line": 8275,
       "channel_name": "ANTENNA 2000s Movies",
       "tvg_id": "ANTENNA2000sMovies.ru@HD",
       "channel_id": "ANTENNA2000sMovies.ru@HD",
@@ -75148,7 +75161,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8275,
+      "line": 8277,
       "channel_name": "ANTENNA Adventure",
       "tvg_id": "ANTENNAAdventure.ru@HD",
       "channel_id": "ANTENNAAdventure.ru@HD",
@@ -75161,7 +75174,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8277,
+      "line": 8279,
       "channel_name": "ANTENNA Amoral",
       "tvg_id": "ANTENNAAmoral.ru@HD",
       "channel_id": "ANTENNAAmoral.ru@HD",
@@ -75174,7 +75187,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8279,
+      "line": 8281,
       "channel_name": "ANTENNA China & Hong Kong",
       "tvg_id": "ANTENNAChinaHongKong.ru@HD",
       "channel_id": "ANTENNAChinaHongKong.ru@HD",
@@ -75187,7 +75200,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8281,
+      "line": 8283,
       "channel_name": "ANTENNA Crime",
       "tvg_id": "ANTENNACrime.ru@HD",
       "channel_id": "ANTENNACrime.ru@HD",
@@ -75200,7 +75213,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8283,
+      "line": 8285,
       "channel_name": "ANTENNA Detective",
       "tvg_id": "ANTENNADetective.ru@HD",
       "channel_id": "ANTENNADetective.ru@HD",
@@ -75213,7 +75226,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8285,
+      "line": 8287,
       "channel_name": "ANTENNA Disaster Movies",
       "tvg_id": "ANTENNADisasterMovies.ru@HD",
       "channel_id": "ANTENNADisasterMovies.ru@HD",
@@ -75226,7 +75239,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8287,
+      "line": 8289,
       "channel_name": "ANTENNA Epics & Legends",
       "tvg_id": "ANTENNAEpicsLegends.ru@HD",
       "channel_id": "ANTENNAEpicsLegends.ru@HD",
@@ -75239,7 +75252,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8289,
+      "line": 8291,
       "channel_name": "ANTENNA Fantasy",
       "tvg_id": "ANTENNAFantasy.ru@HD",
       "channel_id": "ANTENNAFantasy.ru@HD",
@@ -75252,7 +75265,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8291,
+      "line": 8293,
       "channel_name": "ANTENNA German Cinema",
       "tvg_id": "ANTENNAGermanCinema.ru@HD",
       "channel_id": "ANTENNAGermanCinema.ru@HD",
@@ -75265,7 +75278,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8293,
+      "line": 8295,
       "channel_name": "ANTENNA Horror",
       "tvg_id": "ANTENNAHorror.ru@HD",
       "channel_id": "ANTENNAHorror.ru@HD",
@@ -75278,7 +75291,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8295,
+      "line": 8297,
       "channel_name": "ANTENNA Korean Cinema",
       "tvg_id": "ANTENNAKoreanCinema.ru@HD",
       "channel_id": "ANTENNAKoreanCinema.ru@HD",
@@ -75291,7 +75304,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8297,
+      "line": 8299,
       "channel_name": "ANTENNA Mafia & Gangsters",
       "tvg_id": "ANTENNAMafiaGangsters.ru@HD",
       "channel_id": "ANTENNAMafiaGangsters.ru@HD",
@@ -75304,7 +75317,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8299,
+      "line": 8301,
       "channel_name": "ANTENNA Martial Arts",
       "tvg_id": "ANTENNAMartialArts.ru@HD",
       "channel_id": "ANTENNAMartialArts.ru@HD",
@@ -75317,7 +75330,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8301,
+      "line": 8303,
       "channel_name": "ANTENNA Monsters & Zombies",
       "tvg_id": "ANTENNAMonstersZombies.ru@HD",
       "channel_id": "ANTENNAMonstersZombies.ru@HD",
@@ -75330,7 +75343,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8303,
+      "line": 8305,
       "channel_name": "ANTENNA New Releases",
       "tvg_id": "ANTENNANewReleases.ru@HD",
       "channel_id": "ANTENNANewReleases.ru@HD",
@@ -75343,7 +75356,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8305,
+      "line": 8307,
       "channel_name": "ANTENNA War",
       "tvg_id": "ANTENNAWar.ru@HD",
       "channel_id": "ANTENNAWar.ru@HD",
@@ -75356,7 +75369,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8307,
+      "line": 8309,
       "channel_name": "ANTENNA Westerns",
       "tvg_id": "ANTENNAWesterns.ru@HD",
       "channel_id": "ANTENNAWesterns.ru@HD",
@@ -75369,7 +75382,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8309,
+      "line": 8311,
       "channel_name": "Bollywood HD (1080p)",
       "tvg_id": "Bollywood.ru@HD",
       "channel_id": "Bollywood.ru@HD",
@@ -75382,7 +75395,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8311,
+      "line": 8313,
       "channel_name": "CineMaraton",
       "tvg_id": "CineMaraton.ro@SD",
       "channel_id": "CineMaraton.ro@SD",
@@ -75395,7 +75408,85 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8313,
+      "line": 8315,
+      "channel_name": "KCM",
+      "tvg_id": "KCM.sg@SD",
+      "channel_id": "KCM.sg@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kcm-14b4e9cf80ebb33b7fbe.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://img1.wsimg.com/isteam/ip/31e9f2fb-aa91-4437-b7ce-f34ad0f7e457/blob-c09ea31.png",
+      "reason": "IPTV-org exact ID: KCM.sg IPTV-org public logo dataset Source page: https://img1.wsimg.com/isteam/ip/31e9f2fb-aa91-4437-b7ce-f34ad0f7e457/blob-c09ea31.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8317,
+      "channel_name": "Kinoman (576p)",
+      "tvg_id": "Kinoman.ru@SD",
+      "channel_id": "Kinoman.ru@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kinoman-93efa0de1ebfafffddac.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/38yMv7L.png",
+      "reason": "IPTV-org exact ID: Kinoman.ru IPTV-org public logo dataset Source page: https://i.imgur.com/38yMv7L.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8319,
+      "channel_name": "Pro Cinema (576i)",
+      "tvg_id": "ProCinema.ro@SD",
+      "channel_id": "ProCinema.ro@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pro-cinema-576i-7689898615d235c583c8.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: ProCinema.ro IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8321,
+      "channel_name": "Tvoye Kino Action",
+      "tvg_id": "TvoyeKinoAction.ua@SD",
+      "channel_id": "TvoyeKinoAction.ua@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvoye-kino-action-5c9f359e011ee1979061.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Action_2025.png",
+      "reason": "IPTV-org exact ID: TvoyeKinoAction.ua IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Action_2025.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8323,
+      "channel_name": "Tvoye Kino Hit",
+      "tvg_id": "TvoyeKinoHit.ua@SD",
+      "channel_id": "TvoyeKinoHit.ua@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvoye-kino-hit-4b5ff601aa6003e96848.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_%D0%A5%D1%96%D1%82_2025.jpg",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: TvoyeKinoHit.ua IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_%D0%A5%D1%96%D1%82_2025.jpg",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8325,
+      "channel_name": "Tvoye Kino Relax",
+      "tvg_id": "TvoyeKinoRelax.ua@SD",
+      "channel_id": "TvoyeKinoRelax.ua@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvoye-kino-relax-976b16693edd9503da99.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: TvoyeKinoRelax.ua IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8327,
       "channel_name": "Balle Balle",
       "tvg_id": "BalleBalle.in@SD",
       "channel_id": "BalleBalle.in@SD",
@@ -75408,7 +75499,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8315,
+      "line": 8329,
       "channel_name": "Bhojpuri Cinema",
       "tvg_id": "BhojpuriCinema.in@SD",
       "channel_id": "BhojpuriCinema.in@SD",
@@ -75421,7 +75512,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8317,
+      "line": 8331,
       "channel_name": "Cinemax Latin America",
       "tvg_id": "CinemaxLatinAmerica.us@SD",
       "channel_id": "CinemaxLatinAmerica.us@SD",
@@ -75434,7 +75525,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8319,
+      "line": 8333,
       "channel_name": "FON Music",
       "tvg_id": "FONMusic.us",
       "channel_id": "FONMusic.us",
@@ -75447,7 +75538,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8321,
+      "line": 8335,
       "channel_name": "HBO Xtreme Latin America",
       "tvg_id": "HBOXtremeLatinAmerica.us@SD",
       "channel_id": "HBOXtremeLatinAmerica.us@SD",
@@ -75460,7 +75551,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8323,
+      "line": 8337,
       "channel_name": "Sony Movies Latin America",
       "tvg_id": "SonyMoviesLatinAmerica.us@SD",
       "channel_id": "SonyMoviesLatinAmerica.us@SD",
@@ -75473,7 +75564,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8325,
+      "line": 8339,
       "channel_name": "Viasat Kino Action",
       "tvg_id": "custom.viasat-kino-action-ua-movie",
       "channel_id": "custom.viasat-kino-action-ua-movie",
@@ -75486,7 +75577,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8327,
+      "line": 8341,
       "channel_name": "Viasat Kino Comedy",
       "tvg_id": "ViasatKinoComedy.ua@SD",
       "channel_id": "ViasatKinoComedy.ua@SD",
@@ -75499,7 +75590,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8329,
+      "line": 8343,
       "channel_name": "Viasat Kino World",
       "tvg_id": "ViasatKinoWorld.ua@SD",
       "channel_id": "ViasatKinoWorld.ua@SD",

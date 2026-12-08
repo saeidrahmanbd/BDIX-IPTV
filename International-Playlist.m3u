@@ -8312,17 +8312,17 @@ https://live.antenna-tv.com/vesterny/index.m3u8
 http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 tvg-id="CineMaraton.ro@SD" tvg-name="CineMaraton" tvg-country="RO" channel-id="CineMaraton.ro@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinemaraton-4aa45c9a5225e784df5c.png" group-title="New Channels" tvg-content="Movies",CineMaraton
 https://dokagents.site/live/cinemaraton/mono.m3u8
-#EXTINF:-1 tvg-id="KCM.sg@SD" tvg-name="KCM" tvg-country="SG" channel-id="KCM.sg@SD" group-title="New Channels" tvg-content="Movies",KCM
+#EXTINF:-1 tvg-id="KCM.sg@SD" tvg-name="KCM" tvg-country="SG" channel-id="KCM.sg@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kcm-14b4e9cf80ebb33b7fbe.png" group-title="New Channels" tvg-content="Movies",KCM
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
-#EXTINF:-1 tvg-id="Kinoman.ru@SD" tvg-name="Kinoman (576p)" tvg-country="RU" channel-id="Kinoman.ru@SD" group-title="New Channels" tvg-content="Movies",Kinoman (576p)
+#EXTINF:-1 tvg-id="Kinoman.ru@SD" tvg-name="Kinoman (576p)" tvg-country="RU" channel-id="Kinoman.ru@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kinoman-93efa0de1ebfafffddac.png" group-title="New Channels" tvg-content="Movies",Kinoman (576p)
 http://185.121.1.163:8083/Kinoman/index.m3u8
-#EXTINF:-1 tvg-id="ProCinema.ro@SD" tvg-name="Pro Cinema (576i)" tvg-country="RO" channel-id="ProCinema.ro@SD" group-title="New Channels" tvg-content="Movies",Pro Cinema (576i)
+#EXTINF:-1 tvg-id="ProCinema.ro@SD" tvg-name="Pro Cinema (576i)" tvg-country="RO" channel-id="ProCinema.ro@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pro-cinema-576i-7689898615d235c583c8.png" group-title="New Channels" tvg-content="Movies",Pro Cinema (576i)
 https://dokagents.site/live/procinema/mono.m3u8
-#EXTINF:-1 tvg-id="TvoyeKinoAction.ua@SD" tvg-name="Tvoye Kino Action" tvg-country="UA" channel-id="TvoyeKinoAction.ua@SD" group-title="New Channels" tvg-content="Movies",Tvoye Kino Action
+#EXTINF:-1 tvg-id="TvoyeKinoAction.ua@SD" tvg-name="Tvoye Kino Action" tvg-country="UA" channel-id="TvoyeKinoAction.ua@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvoye-kino-action-5c9f359e011ee1979061.png" group-title="New Channels" tvg-content="Movies",Tvoye Kino Action
 http://194.213.121.1:4321/udp/228.0.3.174:1234
-#EXTINF:-1 tvg-id="TvoyeKinoHit.ua@SD" tvg-name="Tvoye Kino Hit" tvg-country="UA" channel-id="TvoyeKinoHit.ua@SD" group-title="New Channels" tvg-content="Movies",Tvoye Kino Hit
+#EXTINF:-1 tvg-id="TvoyeKinoHit.ua@SD" tvg-name="Tvoye Kino Hit" tvg-country="UA" channel-id="TvoyeKinoHit.ua@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvoye-kino-hit-4b5ff601aa6003e96848.png" group-title="New Channels" tvg-content="Movies",Tvoye Kino Hit
 http://194.213.121.1:4321/udp/228.0.3.173:1234
-#EXTINF:-1 tvg-id="TvoyeKinoRelax.ua@SD" tvg-name="Tvoye Kino Relax" tvg-country="UA" channel-id="TvoyeKinoRelax.ua@SD" group-title="New Channels" tvg-content="Movies",Tvoye Kino Relax
+#EXTINF:-1 tvg-id="TvoyeKinoRelax.ua@SD" tvg-name="Tvoye Kino Relax" tvg-country="UA" channel-id="TvoyeKinoRelax.ua@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvoye-kino-relax-976b16693edd9503da99.png" group-title="New Channels" tvg-content="Movies",Tvoye Kino Relax
 http://194.213.121.1:4321/udp/228.0.3.175:1234
 #EXTINF:-1 tvg-id="BalleBalle.in@SD" tvg-name="Balle Balle" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/balle-balle.png" tvg-country="IN" tvg-language="hin" channel-id="BalleBalle.in@SD" group-title="New Backups" tvg-content="Music",Balle Balle
 https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8

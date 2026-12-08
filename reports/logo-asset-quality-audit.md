@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-08T11:34:56+00:00**
+Generated: **2026-12-08T11:58:48+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **b03f0990768d98c6efea4c1dd08a59ad060a9ef6889f2b6769a1d20534a5faf7**
-- International-Playlist.m3u SHA-256: **e77f2f6f83bb6ae3961df340a677dc7ba3bf18bc81e89b61862a4898c89e4c5a**
+- International-Playlist.m3u SHA-256: **e9206a3227a5e35346241bff9daec6b9d59fe4cc997c023f72e3c7bb643de21d**
 
 ## Summary
 
-- Safe repairs applied this run: **0**
+- Safe repairs applied this run: **1**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
-- Raster/SVG assets with short side under 64 px: **164**
-- Exact-byte duplicate asset clusters: **788**
-- Playlist references whose asset stem differs from the normalized channel name: **2120**
+- Raster/SVG assets with short side under 64 px: **167**
+- Exact-byte duplicate asset clusters: **789**
+- Playlist references whose asset stem differs from the normalized channel name: **2121**
 - Unreferenced image assets immediately inside logos/: **1014** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -25,7 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| kcm-14b4e9cf80ebb33b7fbe.png | PNG | PNG | 2560×1810 | 1024×724 | downscaled, re-encoded/compressed |
 
 ## Remaining extension mismatches
 
@@ -182,6 +182,9 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | tvm-3-8bc6c9e124cce9475673.png | 110×47 | no |
 | tvm3-8bc6c9e124cce9475673.png | 110×47 | no |
 | tvm3-ch.png | 110×47 | yes |
+| tvoye-kino-action-5c9f359e011ee1979061.png | 75×55 | no |
+| tvoye-kino-hit-4b5ff601aa6003e96848.png | 75×55 | no |
+| tvoye-kino-relax-976b16693edd9503da99.png | 75×55 | no |
 | 2-tv-720p-727302c803.png | 124×58 | no |
 | al-horreya-tv-1080p-d9e00a5578.png | 51×69 | no |
 | altena-tv-720p-d781fda1d9.png | 62×9 | no |
@@ -957,6 +960,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/pluto-tv-bud-and-terence-germany-92919e25e140f71cc91a.png, logos/pluto-tv-bud-and-terence-sweden-92919e25e140f71cc91a.png, logos/pluto-tv-bud-and-terence-sweden-dk-92919e25e140f71cc91a.png, logos/pluto-tv-bud-and-terence-sweden-no-92919e25e140f71cc91a.png
 - logos/pooya-tv-6fbf1da8c1.png, logos/unused/pooya-tv-plus-576p-5bf2ade748.png
 - logos/powran-media-720p-not-24-7-d326e8b214151a457ce1.png, logos/powran-media-d326e8b214151a457ce1.png
+- logos/pro-cinema-576i-7689898615d235c583c8.png, logos/pro-cinema-7689898615.png
 - logos/public-music.png, logos/unused/public-music-576p-278a70b9ab.png
 - logos/pure-flix-tv-1080p-geo-blocked-9faa41b4c022e0898b19.png, logos/pure-flix-tv-9faa41b4c022e0898b19.png
 - logos/rajdhani-tv-backup-1.png, logos/unused/rajdhani-alt.png
@@ -3136,6 +3140,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | ANTENNA Mafia & Gangsters | antenna-mafia-and-gangsters-418c129dd8f9b0c63fe0.png | New Channels |
 | International-Playlist.m3u | ANTENNA Monsters & Zombies | antenna-monsters-and-zombies-81f4518a5ffaf8ff000f.png | New Channels |
 | International-Playlist.m3u | Bollywood HD (1080p) | bollywood-hd-576p.png | New Channels |
+| International-Playlist.m3u | Kinoman (576p) | kinoman-93efa0de1ebfafffddac.png | New Channels |
 
 ## Policy
 

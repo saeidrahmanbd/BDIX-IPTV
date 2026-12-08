@@ -9983,5 +9983,35 @@
     "status": "third_party_verified",
     "source_url": "https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/38fc08d3-8427-4330-b42e-23e92744c146.jpg",
     "notes": "IPTV-org exact ID: CTV.in IPTV-org public logo dataset Source page: https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/38fc08d3-8427-4330-b42e-23e92744c146.jpg"
+  },
+  "International-Playlist.m3u|KCM.sg@SD|KCM|logos/kcm-14b4e9cf80ebb33b7fbe.png": {
+    "status": "third_party_verified",
+    "source_url": "https://img1.wsimg.com/isteam/ip/31e9f2fb-aa91-4437-b7ce-f34ad0f7e457/blob-c09ea31.png",
+    "notes": "IPTV-org exact ID: KCM.sg IPTV-org public logo dataset Source page: https://img1.wsimg.com/isteam/ip/31e9f2fb-aa91-4437-b7ce-f34ad0f7e457/blob-c09ea31.png"
+  },
+  "International-Playlist.m3u|Kinoman.ru@SD|Kinoman (576p)|logos/kinoman-93efa0de1ebfafffddac.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/38yMv7L.png",
+    "notes": "IPTV-org exact ID: Kinoman.ru IPTV-org public logo dataset Source page: https://i.imgur.com/38yMv7L.png"
+  },
+  "International-Playlist.m3u|ProCinema.ro@SD|Pro Cinema (576i)|logos/pro-cinema-576i-7689898615d235c583c8.webp": {
+    "status": "third_party_verified",
+    "source_url": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
+    "notes": "IPTV-org exact ID: ProCinema.ro IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521"
+  },
+  "International-Playlist.m3u|TvoyeKinoAction.ua@SD|Tvoye Kino Action|logos/tvoye-kino-action-5c9f359e011ee1979061.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Action_2025.png",
+    "notes": "IPTV-org exact ID: TvoyeKinoAction.ua IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Action_2025.png"
+  },
+  "International-Playlist.m3u|TvoyeKinoHit.ua@SD|Tvoye Kino Hit|logos/tvoye-kino-hit-4b5ff601aa6003e96848.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_%D0%A5%D1%96%D1%82_2025.jpg",
+    "notes": "IPTV-org exact ID: TvoyeKinoHit.ua IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_%D0%A5%D1%96%D1%82_2025.jpg"
+  },
+  "International-Playlist.m3u|TvoyeKinoRelax.ua@SD|Tvoye Kino Relax|logos/tvoye-kino-relax-976b16693edd9503da99.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg",
+    "notes": "IPTV-org exact ID: TvoyeKinoRelax.ua IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg"
   }
 }
