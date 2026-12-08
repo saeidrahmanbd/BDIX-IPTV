@@ -66,6 +66,10 @@ class DiscoveryReportOrderTests(unittest.TestCase):
         guard_source = (ROOT / "scripts" / "discovery_schedule_guard.py").read_text(encoding="utf-8")
         self.assertIn('"new-channel-discovery.yml": "[manual-new-channel-discovery]"', guard_source)
         self.assertIn('"international-channel-discovery.yml": "[manual-international-discovery]"', guard_source)
+        watchdog_source = (
+            ROOT / ".github" / "workflows" / "discovery-schedule-watchdog.yml"
+        ).read_text(encoding="utf-8")
+        self.assertIn("!contains(github.event.head_commit.message, '[manual-international-discovery]')", watchdog_source)
 
     def test_workflow_triggers_and_runs_the_relevant_discovery_regressions(self):
         source = WORKFLOW.read_text(encoding="utf-8")
