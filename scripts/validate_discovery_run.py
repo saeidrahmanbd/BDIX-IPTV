@@ -111,14 +111,17 @@ def international_group_layout_issues(entries, baseline_entries=()):
         group = (entry.get("group") or "").strip()
         if not group or group.casefold() in protected_order_groups:
             continue
-        # Match the discovery publisher exactly for newly added rows:
-        # natural channel-name order, then normalized stream identity.
+        # Match stable_group_order() exactly: natural channel-name order,
+        # then case-insensitive raw URL text. stream_url_key() deliberately
+        # preserves path/query case for identity safety, so it is NOT a valid
+        # ordering tie-breaker and caused false failures for otherwise sorted
+        # discovery rows.
         sort_key = (
             tuple(
                 int(part) if part.isdigit() else part.casefold()
                 for part in re.split(r"(\d+)", entry.get("name", "") or "")
             ),
-            stream_url_key(entry.get("url", "")),
+            (entry.get("url", "") or "").casefold(),
         )
         previous = previous_by_group.get(group)
         if previous is not None and sort_key < previous:
