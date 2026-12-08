@@ -1,20 +1,20 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-08T14:59:11+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-08T17:28:07+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12122
-- Existing playlist records: 4158
+- Existing playlist records: 4160
 - Existing stream blocks preserved byte-for-byte and in their original relative order.
-- Exact source URLs already in playlist: 2321
+- Exact source URLs already in playlist: 2323
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 77
+- New eligible source records after URL/policy filtering: 75
 New International discovery accepts only clearly identified Movies and Music channels from any verified country. First-time eligible identities enter New Channels; verified alternate streams for represented identities enter New Backups. News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. No automatic promotion occurs; existing permanent, Review and Backup rows remain unchanged.
 - Verified first-time identities are staged only in New Channels; verified alternates for represented identities are staged only in New Backups.
 - No new candidate is automatically promoted into a permanent group or Backup.
 - Ambiguous, unknown-country, dead, inconclusive and prohibited candidates remain out of automatic queues and are reported as rejected/held.
 Only authentic local /logos/ assets are assigned to new candidates; no remote, invented, or placeholder artwork is used.
 - New primary identities staged in New Channels: 25
-- Verified alternate streams staged in New Backups: 4
+- Verified alternate streams staged in New Backups: 2
 
 ## New Channels
 
@@ -46,10 +46,8 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## New Backups
 
-- **Sony Movies Latin America** — US — https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 - **8XM** — PK — https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 - **B4U Music** — IN — http://66.102.126.10:8000/play/a01e/index.m3u8
-- **FON Music** — US — https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8
 
 ## Rejections
 
@@ -72,20 +70,20 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2026-12-08T14:59:22+06:00
+- Run timestamp: 2026-12-08T17:28:17+06:00
 - Mode: international
-- New discovery entries probed: 29
-- Verified live media responses: 10
-- Verified first-time identities retained in New Channels: 8
-- Verified alternate streams retained in New Backups: 2
+- New discovery entries probed: 27
+- Verified live media responses: 7
+- Verified first-time identities retained in New Channels: 7
+- Verified alternate streams retained in New Backups: 0
 - Inconclusive candidates retained for manual review: 0
-- Inconclusive new International candidates excluded from automatic queues: 6
+- Inconclusive new International candidates excluded from automatic queues: 7
 - Unverified backup streams moved to Review: 0
 - Definitively dead new candidates removed: 13
 - Duplicate newly discovered stream entries removed: 0
 - Existing country groups changed by discovery: 0
 - Logo references localized to authentic repository assets: 0
-- Candidates excluded without authentic local logos: 8
+- Candidates excluded without authentic local logos: 7
 - Candidates retained without authentic local logos (no placeholder used): 0
 
 ### Stream probe details
@@ -103,7 +101,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Excluded newly discovered Kino TV HD (1080p) from New Channels — HTTP 404.
 - Excluded Kinoman (576p) from New Channels — no authentic local repository logo was available.
 - Excluded newly discovered Mosfilm Gold Collection (576p) from New Channels — HTTP 404.
-- Excluded Novosilky TV (720p) from New Channels — no authentic local repository logo was available.
+- Excluded inconclusive International candidate Novosilky TV (720p) from New Channels — connection could not be confirmed: URLError; no manual-review queue.
 - Excluded newly discovered Patriot (720p) from New Channels — HTTP 404.
 - Excluded Pro Cinema (576i) from New Channels — no authentic local repository logo was available.
 - Excluded inconclusive International candidate Russkiy Bestseller (576p) from New Channels — connection could not be confirmed: URLError; no manual-review queue.
@@ -119,7 +117,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2026-12-08T14:59:23+06:00
+- Run timestamp: 2026-12-08T17:28:18+06:00
 - Validation status: PASS
 - M3U entries parsed: 4160
 - Malformed EXTINF/URL pairs: 0
@@ -132,4 +130,4 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - First-time verified identities remain in New Channels; verified alternates for represented identities remain in New Backups.
 - Discovery does not promote new candidates into permanent groups or Backup.
 - New Channels entries in this run: 0
-- New Backups entries in this run: 2
+- New Backups entries in this run: 0
