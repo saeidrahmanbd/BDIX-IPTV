@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-07T13:39:41+00:00**
-IPTV-Playlist.m3u SHA-256: **2ac53f6093a9508ca4436da361dece576a9af05e9752cfdc652e0dbbd79cb6cb**
+Generated: **2026-12-08T00:19:49+00:00**
+IPTV-Playlist.m3u SHA-256: **b03f0990768d98c6efea4c1dd08a59ad060a9ef6889f2b6769a1d20534a5faf7**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,34 +23,29 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1646 |
-| Reachable | 1485 |
-| Failed this check | 161 |
-| Persistent failures (3+ consecutive) | 22 |
+| Reachable | 1455 |
+| Failed this check | 191 |
+| Persistent failures (3+ consecutive) | 17 |
 
 ### Persistent failures
 
-- **8XM** — Review — consecutive failed days: **8** — HTTP 404
-- **AMN TV** — Review — consecutive failed days: **11** — HTTP 404
-- **ATN Music** — Review — consecutive failed days: **8** — HTTP 404
-- **Bollywood** — Review — consecutive failed days: **7** — HTTP 404
-- **CCTV Kunnamkulam** — Review — consecutive failed days: **5** — HTTP 404
-- **Channel 52** — Review — consecutive failed days: **3** — HTTP 404
-- **Channel 52** — Review — consecutive failed days: **3** — HTTP 404
-- **Channel 52** — Review — consecutive failed days: **3** — HTTP 404
-- **Colors Bangla** — Review — consecutive failed days: **9** — 200
-- **Duronto TV** — Review — consecutive failed days: **11** — HTTP 404
-- **Green TV** — Review — consecutive failed days: **6** — HTTP 404
-- **Hindi Hits** — Review — consecutive failed days: **8** — HTTP 404
-- **Kalika TV** — Review — consecutive failed days: **3** — HTTP 404
-- **MNTV (Tamil)** — Review — consecutive failed days: **3** — HTTP 404
-- **Only Music** — Review — consecutive failed days: **7** — HTTP 404
-- **Punjabi Music** — Review — consecutive failed days: **3** — 206
-- **Punjabi TV** — Review — consecutive failed days: **3** — 206
-- **Punjabi TV** — Review — consecutive failed days: **3** — 206
-- **Rupashi Bangla TV** — Review — consecutive failed days: **7** — HTTP 404
-- **Sangeet Bangla** — Review — consecutive failed days: **5** — HTTP 404
-- **Thanima** — Review — consecutive failed days: **3** — 206
-- **Zee Bangla** — Review — consecutive failed days: **9** — HTTP 404
+- **8XM** — Review — consecutive failed days: **9** — HTTP 404
+- **AMN TV** — Review — consecutive failed days: **12** — HTTP 404
+- **ATN Music** — Review — consecutive failed days: **9** — HTTP 404
+- **AVT Khyber** — Review — consecutive failed days: **3** — HTTP 404
+- **Bollywood** — Review — consecutive failed days: **8** — HTTP 404
+- **CCTV Kunnamkulam** — Review — consecutive failed days: **6** — HTTP 404
+- **Channel 52** — Review — consecutive failed days: **4** — HTTP 404
+- **Channel 52** — Review — consecutive failed days: **4** — HTTP 404
+- **Duronto TV** — Review — consecutive failed days: **12** — HTTP 404
+- **Green TV** — Review — consecutive failed days: **7** — HTTP 404
+- **Hindi Hits** — Review — consecutive failed days: **9** — HTTP 404
+- **Kalika TV** — Review — consecutive failed days: **4** — HTTP 404
+- **MNTV (Tamil)** — Review — consecutive failed days: **4** — HTTP 404
+- **Only Music** — Review — consecutive failed days: **8** — HTTP 404
+- **Sangeet Bangla** — Review — consecutive failed days: **6** — HTTP 404
+- **Thanima** — Review — consecutive failed days: **4** — HTTP 404
+- **Zee Bangla** — Review — consecutive failed days: **10** — HTTP 404
 
 ## /streamtest/ Endpoints
 
