@@ -586,7 +586,7 @@ def probe_mode(playlist, report, baseline, mode):
         if localized:
             counts["logos localized to repository assets"] += 1
         if unavailable:
-            if e["group"].casefold() in queues:
+            if mode == "international" and e["group"].casefold() in queues:
                 remove_starts.add(e["start"])
                 counts["candidates excluded without authentic local logo"] += 1
                 details.append(
