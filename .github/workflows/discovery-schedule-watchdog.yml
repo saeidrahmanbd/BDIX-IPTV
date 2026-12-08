@@ -52,7 +52,7 @@ jobs:
     # full watchdog sweep. Only scheduled production completions are recovery
     # signals; owner pushes and the watchdog's own dispatches remain covered by
     # their respective push/schedule/manual entry points.
-    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
+    if: github.event_name != 'push' || (github.actor != 'github-actions[bot]' && !contains(github.event.head_commit.message, '[manual-new-channel-discovery]') && !contains(github.event.head_commit.message, '[manual-international-discovery]'))
     # The guard is idempotent and dispatches only genuinely missing required jobs.
     # Keep one active check and only the newest pending scheduled/manual checkpoint.
     concurrency:
