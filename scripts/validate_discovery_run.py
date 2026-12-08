@@ -73,32 +73,45 @@ def baseline_entries_preserved(before_entries, current_entries):
     return all(any(candidate == entry.get("block", (entry["extinf"], entry["url"])) for candidate in current_blocks) for entry in before_entries)
 
 
-def international_group_layout_issues(entries):
-    """Require contiguous groups; check A-Z only for discovery-managed groups.
+def international_group_layout_issues(entries, baseline_entries=()):
+    """Validate only the layout introduced by this discovery run.
 
-    Existing Backup and Review rows are owner-curated protected queues. Their
-    byte-for-byte content and relative order must survive discovery, so they
-    must not be rejected merely because their historical order is not A-Z.
+    Existing playlist groups are owner-curated. Their historical ordering (and
+    any pre-existing split blocks) must not be reinterpreted as a discovery
+    regression. New queue rows are checked for natural A-Z order, and a queue
+    receiving new rows must remain one contiguous block.
     """
+    baseline_urls = Counter(stream_url_key(entry.get("url", "")) for entry in baseline_entries)
+    consumed_urls = Counter()
+    new_entries = []
+    for entry in entries:
+        key = stream_url_key(entry.get("url", ""))
+        if consumed_urls[key] < baseline_urls[key]:
+            consumed_urls[key] += 1
+        else:
+            new_entries.append(entry)
+
     issues = []
-    closed_groups = set()
-    last_group = ""
+    new_groups = {
+        (entry.get("group") or "").strip()
+        for entry in new_entries
+        if (entry.get("group") or "").strip()
+    }
+    for group in new_groups:
+        positions = [
+            index for index, entry in enumerate(entries)
+            if (entry.get("group") or "").strip() == group
+        ]
+        if positions and positions != list(range(positions[0], positions[-1] + 1)):
+            issues.append(f"International discovery queue group is split across playlist rows: {group}")
+
     previous_by_group = {}
     protected_order_groups = {"backup", "review"}
-
-    for entry in entries:
+    for entry in new_entries:
         group = (entry.get("group") or "").strip()
-        if not group:
+        if not group or group.casefold() in protected_order_groups:
             continue
-        if group != last_group:
-            if group in closed_groups:
-                issues.append(f"International group is split across playlist rows: {group}")
-            if last_group:
-                closed_groups.add(last_group)
-            last_group = group
-        if group.casefold() in protected_order_groups:
-            continue
-        # Match the discovery publisher exactly for mutable/non-protected groups:
+        # Match the discovery publisher exactly for newly added rows:
         # natural channel-name order, then normalized stream identity.
         sort_key = (
             tuple(
@@ -109,7 +122,7 @@ def international_group_layout_issues(entries):
         )
         previous = previous_by_group.get(group)
         if previous is not None and sort_key < previous:
-            issues.append(f"International group is not sorted A-Z: {group}")
+            issues.append(f"New International discovery rows are not sorted A-Z in {group}")
         previous_by_group[group] = sort_key
     return issues
 
@@ -573,6 +586,13 @@ def probe_mode(playlist, report, baseline, mode):
         if localized:
             counts["logos localized to repository assets"] += 1
         if unavailable:
+            if e["group"].casefold() in queues:
+                remove_starts.add(e["start"])
+                counts["candidates excluded without authentic local logo"] += 1
+                details.append(
+                    f"- Excluded {e['name']} from {e['group']} — no authentic local repository logo was available."
+                )
+                continue
             counts["candidates retained without authentic local logo"] += 1
             details.append(
                 f"- Kept {e['name']} in {e['group']} without tvg-logo — no authentic local repository asset was available."
@@ -642,6 +662,7 @@ def probe_mode(playlist, report, baseline, mode):
         f"- Duplicate newly discovered stream entries removed: {counts['duplicate discovery entries removed']}",
         "- Existing country groups changed by discovery: 0",
         f"- Logo references localized to authentic repository assets: {counts['logos localized to repository assets']}",
+        f"- Candidates excluded without authentic local logos: {counts['candidates excluded without authentic local logo']}",
         f"- Candidates retained without authentic local logos (no placeholder used): {counts['candidates retained without authentic local logo']}",
         "",
         "### Stream probe details",
@@ -724,6 +745,8 @@ def final_mode(playlist, report, baseline, mode):
             logo_path = local_logo_path(entry["logo"])
             if logo_path is None or not logo_path.is_file():
                 missing_logo += 1
+                if mode == "international":
+                    errors.append(f"new International candidate lacks an authentic local logo: {entry['name']}")
                 if entry["logo"]:
                     nonlocal_logo += 1
                     errors.append(f"new candidate has a non-local logo reference: {entry['name']}")
@@ -981,7 +1004,7 @@ def final_mode(playlist, report, baseline, mode):
             )
 
     if mode == "international":
-        errors.extend(international_group_layout_issues(entries))
+        errors.extend(international_group_layout_issues(entries, before_entries))
 
     if not ordering_ok and mode == "international" and not any(
         error.startswith("International permanent group-order contract:")
