@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from validate_discovery_run import NEWS_RE, append_section, classify_response, consolidate_international_country_groups, ensure_local_logo, final_mode, insert_review_hold_blocks, now, parse_playlist
+from validate_discovery_run import NEWS_RE, append_section, classify_response, consolidate_international_country_groups, ensure_local_logo, final_mode, insert_review_hold_blocks, now, parse_playlist, probe_mode
 from discover_bd_in_new_queues import parse as parse_bd_playlist
 
 
@@ -118,6 +118,73 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             for line in updated if line.startswith("#EXTINF:")
         ]
         self.assertEqual(groups, ["Review", "Backup"])
+
+    def test_international_verified_candidate_is_retained_without_local_logo(self):
+        import os
+        import tempfile
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "before.m3u"
+            report = root / "report.md"
+            prefix = '#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Backup"]\\n'
+            candidate = (
+                '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" '
+                'tvg-country="US" tvg-content="Music" group-title="New Channels",World Music\\n'
+                'https://example.org/world-music.m3u8\\n'
+            )
+            playlist.write_text(prefix + candidate, encoding="utf-8")
+            baseline.write_text(prefix, encoding="utf-8")
+            report.write_text("# Report\\n", encoding="utf-8")
+            old_cwd = Path.cwd()
+            os.chdir(root)
+            try:
+                with patch("validate_discovery_run.probe_url", return_value=("verified", "HLS playlist response")):
+                    probe_mode(str(playlist), str(report), str(baseline), "international")
+            finally:
+                os.chdir(old_cwd)
+
+            current = playlist.read_text(encoding="utf-8")
+            result = report.read_text(encoding="utf-8")
+            self.assertIn("https://example.org/world-music.m3u8", current)
+            self.assertIn('group-title="New Channels"', current)
+            self.assertNotIn("tvg-logo=", current)
+            self.assertIn("- Candidates retained without authentic local logos (no placeholder used): 1", result)
+            self.assertNotIn("- Candidates excluded without authentic local logos: 1", result)
+
+    def test_final_validation_allows_international_candidate_without_logo(self):
+        import os
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "before.m3u"
+            report = root / "report.md"
+            prefix = '#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Backup"]\\n'
+            candidate = (
+                '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" '
+                'tvg-country="US" tvg-content="Music" group-title="New Channels",World Music\\n'
+                'https://example.org/world-music.m3u8\\n'
+            )
+            playlist.write_text(prefix + candidate, encoding="utf-8")
+            baseline.write_text(prefix, encoding="utf-8")
+            report.write_text("# Report\\n", encoding="utf-8")
+            previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
+            os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
+            try:
+                final_mode(str(playlist), str(report), str(baseline), "international")
+            finally:
+                if previous is None:
+                    os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
+                else:
+                    os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
+
+            result = report.read_text(encoding="utf-8")
+            self.assertIn("- Validation status: PASS", result)
+            self.assertIn("- Discovery entries missing a logo (left blank rather than using a placeholder): 1", result)
 
     def test_ensure_local_logo_converts_verified_repo_raw_url_to_relative_path(self):
         import os
