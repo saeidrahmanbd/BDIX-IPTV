@@ -238,18 +238,18 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             baseline = root / "before.m3u"
             report = root / "report.md"
             content = (
-                "#EXTM3U\\n"
-                '#PLAYLIST-STUDIO-CATEGORIES:["Italy","International","Review","Backup"]\\n'
-                '#EXTINF:-1 tvg-id="ItalianOne.it" tvg-name="Italian One" tvg-country="IT" group-title="Italy",Italian One\\n'
-                "https://example.org/italy-one.m3u8\\n"
-                '#EXTINF:-1 tvg-id="ItalianTwo.it" tvg-name="Italian Two" tvg-country="IT" group-title="International",Italian Two\\n'
-                "https://example.org/italy-two.m3u8\\n"
-                '#EXTINF:-1 tvg-name="Backup One" group-title="Backup",Backup One\\n'
-                "https://example.org/backup-one.m3u8\\n"
+                "#EXTM3U\n"
+                '#PLAYLIST-STUDIO-CATEGORIES:["Italy","International","Review","Backup"]\n'
+                '#EXTINF:-1 tvg-id="ItalianOne.it" tvg-name="Italian One" tvg-country="IT" group-title="Italy",Italian One\n'
+                "https://example.org/italy-one.m3u8\n"
+                '#EXTINF:-1 tvg-id="ItalianTwo.it" tvg-name="Italian Two" tvg-country="IT" group-title="International",Italian Two\n'
+                "https://example.org/italy-two.m3u8\n"
+                '#EXTINF:-1 tvg-name="Backup One" group-title="Backup",Backup One\n'
+                "https://example.org/backup-one.m3u8\n"
             )
             playlist.write_text(content, encoding="utf-8")
             baseline.write_text(content, encoding="utf-8")
-            report.write_text("# Report\\n", encoding="utf-8")
+            report.write_text("# Report\n", encoding="utf-8")
             previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
             os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
             old_cwd = Path.cwd()
@@ -842,16 +842,16 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             baseline = root / "baseline.m3u"
             report = root / "report.md"
             prefix = (
-                "#EXTM3U\\n"
-                '#PLAYLIST-STUDIO-CATEGORIES:["International","Review","New Channels","New Backups","Backup"]\\n'
+                "#EXTM3U\n"
+                '#PLAYLIST-STUDIO-CATEGORIES:["International","Review","New Channels","New Backups","Backup"]\n'
             )
             row = (
-                '#EXTINF:-1 tvg-id="NoLogoMovie.us" tvg-name="No Logo Movie" tvg-country="US" tvg-content="Movies" group-title="New Channels",No Logo Movie\\n'
-                'https://example.org/no-logo-movie.m3u8\\n'
+                '#EXTINF:-1 tvg-id="NoLogoMovie.us" tvg-name="No Logo Movie" tvg-country="US" tvg-content="Movies" group-title="New Channels",No Logo Movie\n'
+                'https://example.org/no-logo-movie.m3u8\n'
             )
             playlist.write_text(prefix + row, encoding="utf-8")
             baseline.write_text(prefix, encoding="utf-8")
-            report.write_text("# Report\\n", encoding="utf-8")
+            report.write_text("# Report\n", encoding="utf-8")
             with patch.object(validation, "probe_url", return_value=("verified", "Media bytes received")), patch.object(
                 validation, "ensure_local_logo",
                 side_effect=lambda entry: (entry["extinf"], False, True),
