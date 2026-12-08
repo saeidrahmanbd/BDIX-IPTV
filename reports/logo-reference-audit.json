@@ -17483,6 +17483,7 @@
     ],
     "logos/kcm-14b4e9cf80ebb33b7fbe.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/kcm-india-14b4e9cf80.png": [
@@ -17558,6 +17559,7 @@
     ],
     "logos/kinoman-93efa0de1ebfafffddac.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/kinomix-6b219cb733.png": [
@@ -20153,7 +20155,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/pro-cinema-576i-7689898615d235c583c8.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/pro-cinema-7689898615.png": [
       "International-Playlist.m3u",
@@ -22925,13 +22928,16 @@
     ],
     "logos/tvoye-kino-action-5c9f359e011ee1979061.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tvoye-kino-hit-4b5ff601aa6003e96848.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/tvoye-kino-relax-976b16693edd9503da99.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/tvp-abc-0484871e2b.png": [
       "reports/logo-source-registry.json"
@@ -31328,6 +31334,7 @@
     ],
     "logos/kcm-14b4e9cf80ebb33b7fbe.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/kcm-india-14b4e9cf80.png": [
@@ -31403,6 +31410,7 @@
     ],
     "logos/kinoman-93efa0de1ebfafffddac.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/kinomix-6b219cb733.png": [
@@ -34008,7 +34016,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/pro-cinema-576i-7689898615d235c583c8.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/pro-cinema-7689898615.png": [
       "International-Playlist.m3u",
@@ -36795,13 +36804,16 @@
     ],
     "logos/tvoye-kino-action-5c9f359e011ee1979061.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tvoye-kino-hit-4b5ff601aa6003e96848.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/tvoye-kino-relax-976b16693edd9503da99.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/tvp-abc-0484871e2b.png": [
       "reports/logo-source-registry.json"
