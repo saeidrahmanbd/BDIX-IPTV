@@ -8268,6 +8268,8 @@ http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791812.ts
 http://neorcqds.top:8080/4241763327415375/f206ced7f9fb/73823
 #EXTINF:-1 tvg-id="FashionTVParisLOriginal.fr@SD" channel-id="FashionTVParisLOriginal.fr@SD" tvg-language="fra" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fashiontv-paris-l-original-1080p-ccf00a0d8f.png" tvg-country="FR" group-title="Fashion TV" tvg-name="FashionTV Paris L'Original",FashionTV Paris L'Original
 https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+#EXTINF:-1 tvg-id="7RadioVisione.it@HD" tvg-name="7 RadioVisione (720p)" tvg-country="IT" channel-id="7RadioVisione.it@HD" group-title="New Channels" tvg-content="Music",7 RadioVisione (720p)
+https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="AlfaDramas.gr@SD" tvg-name="Alfa Dramas (720p)" tvg-country="GR" channel-id="AlfaDramas.gr@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/alfa-dramas-22232d2644dc7bf410ad.png" group-title="New Channels" tvg-content="Movies",Alfa Dramas (720p)
 https://av.hellasnet.tv/rst/alf/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNA2000sMovies.ru@HD" tvg-name="ANTENNA 2000s Movies" tvg-country="RU" channel-id="ANTENNA2000sMovies.ru@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/antenna-2000s-movies-f1a16a24d596cdceebb1.png" group-title="New Channels" tvg-content="Movies",ANTENNA 2000s Movies
@@ -8310,6 +8312,18 @@ https://live.antenna-tv.com/vesterny/index.m3u8
 http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 tvg-id="CineMaraton.ro@SD" tvg-name="CineMaraton" tvg-country="RO" channel-id="CineMaraton.ro@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinemaraton-4aa45c9a5225e784df5c.png" group-title="New Channels" tvg-content="Movies",CineMaraton
 https://dokagents.site/live/cinemaraton/mono.m3u8
+#EXTINF:-1 tvg-id="KCM.sg@SD" tvg-name="KCM" tvg-country="SG" channel-id="KCM.sg@SD" group-title="New Channels" tvg-content="Movies",KCM
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
+#EXTINF:-1 tvg-id="Kinoman.ru@SD" tvg-name="Kinoman (576p)" tvg-country="RU" channel-id="Kinoman.ru@SD" group-title="New Channels" tvg-content="Movies",Kinoman (576p)
+http://185.121.1.163:8083/Kinoman/index.m3u8
+#EXTINF:-1 tvg-id="ProCinema.ro@SD" tvg-name="Pro Cinema (576i)" tvg-country="RO" channel-id="ProCinema.ro@SD" group-title="New Channels" tvg-content="Movies",Pro Cinema (576i)
+https://dokagents.site/live/procinema/mono.m3u8
+#EXTINF:-1 tvg-id="TvoyeKinoAction.ua@SD" tvg-name="Tvoye Kino Action" tvg-country="UA" channel-id="TvoyeKinoAction.ua@SD" group-title="New Channels" tvg-content="Movies",Tvoye Kino Action
+http://194.213.121.1:4321/udp/228.0.3.174:1234
+#EXTINF:-1 tvg-id="TvoyeKinoHit.ua@SD" tvg-name="Tvoye Kino Hit" tvg-country="UA" channel-id="TvoyeKinoHit.ua@SD" group-title="New Channels" tvg-content="Movies",Tvoye Kino Hit
+http://194.213.121.1:4321/udp/228.0.3.173:1234
+#EXTINF:-1 tvg-id="TvoyeKinoRelax.ua@SD" tvg-name="Tvoye Kino Relax" tvg-country="UA" channel-id="TvoyeKinoRelax.ua@SD" group-title="New Channels" tvg-content="Movies",Tvoye Kino Relax
+http://194.213.121.1:4321/udp/228.0.3.175:1234
 #EXTINF:-1 tvg-id="BalleBalle.in@SD" tvg-name="Balle Balle" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/balle-balle.png" tvg-country="IN" tvg-language="hin" channel-id="BalleBalle.in@SD" group-title="New Backups" tvg-content="Music",Balle Balle
 https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="BhojpuriCinema.in@SD" tvg-name="Bhojpuri Cinema" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bhojpuri-cinema.png" tvg-country="IN" tvg-language="bho" channel-id="BhojpuriCinema.in@SD" group-title="New Backups" tvg-content="Movies",Bhojpuri Cinema
