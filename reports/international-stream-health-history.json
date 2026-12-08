@@ -5465,9 +5465,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-08",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-07",
+      "last_ok_date": "2026-12-08",
       "consecutive_inconclusive": 0,
       "last_failure_date": "2026-12-08"
     },
@@ -13337,12 +13337,12 @@
       "tvg_id": "Kinomix.ru@SD",
       "country": "RU",
       "original_group": "Russia",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-08",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-07",
+      "last_ok_date": "2026-12-08",
       "consecutive_inconclusive": 0,
       "last_failure_date": "2026-12-08"
     },
@@ -43618,10 +43618,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-08",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-07",
-      "consecutive_inconclusive": 1
+      "last_ok_date": "2026-12-08",
+      "consecutive_inconclusive": 0
     },
     "1d3be039162899a8667612f78ee5127be8269b799a0f96647eae7433ebea7f6c": {
       "name": "Meridiano TV",
@@ -43695,12 +43695,12 @@
       "country": "MZ",
       "original_group": "Backup",
       "auto_review": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-08",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
       "last_failure_date": "2026-12-08",
-      "last_ok_date": "2026-12-07",
+      "last_ok_date": "2026-12-08",
       "consecutive_inconclusive": 0
     },
     "ee058c9d3466a1d3cc7a40a3ac8639fd612de785e10e9203e28160a34f8ad7df": {
@@ -51600,13 +51600,13 @@
       "tvg_id": "DrishyaTV.in@SD",
       "country": "IN",
       "original_group": "Indian Entertainment",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-08",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-07",
+      "last_ok_date": "2026-12-08",
       "last_failure_date": "2026-12-08"
     },
     "d95382d75d74469f8484b36ada3ac7dde60f1e201a48509c20beffb85a11204e": {
@@ -53978,14 +53978,14 @@
       "tvg_id": "AlIraqiaSport.sports",
       "country": "IQ",
       "original_group": "Iraq",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-08",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
       "last_failure_date": "2026-12-08",
-      "last_ok_date": "2026-12-07"
+      "last_ok_date": "2026-12-08"
     },
     "7dc3812d6a5a73776c87823df3654010312d8cc772066d30f586a9e0c366073c": {
       "name": "Al-Ataba Al-Alawiya Quran TV",
@@ -57886,11 +57886,11 @@
       "original_group": "Backup",
       "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 1,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-08",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-07"
+      "last_ok_date": "2026-12-08"
     },
     "8979bcc4642dcd985cda302790f89bdaa9ac560b332f32347a17495c644bbf91": {
       "name": "ESPN",
