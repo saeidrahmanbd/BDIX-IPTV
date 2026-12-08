@@ -909,7 +909,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("Verified first-time identities retained in New Channels: 1", result)
             self.assertIn("Verified alternate streams retained in New Backups: 1", result)
 
-    def test_international_probe_excludes_verified_candidate_without_local_logo(self):
+    def test_international_probe_keeps_verified_candidate_without_local_logo(self):
         import os
         import tempfile
         from unittest.mock import patch
@@ -937,8 +937,10 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             ):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "international")
             output = playlist.read_text(encoding="utf-8")
-            self.assertNotIn("No Logo Movie", output)
-            self.assertIn("Excluded No Logo Movie from New Channels", report.read_text(encoding="utf-8"))
+            self.assertIn("No Logo Movie", output)
+            self.assertIn('group-title="New Channels"', output)
+            self.assertNotIn("tvg-logo=", output)
+            self.assertIn("Kept No Logo Movie in New Channels without tvg-logo", report.read_text(encoding="utf-8"))
             previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
             os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
             try:
