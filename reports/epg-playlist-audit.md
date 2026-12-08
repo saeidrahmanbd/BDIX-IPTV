@@ -1,13 +1,13 @@
 # EPG Audit — Published Playlists
 
-Generated: **2026-12-08T00:49:12+00:00**
+Generated: **2026-12-08T01:46:35+00:00**
 
 This report measures the two maintained M3U playlists included in the automated EPG pipeline. This report covers only the two maintained playlists.
 
 | Playlist | Stream entries | Active unique IDs | Mapped IDs | Current/future source schedules | IDs in published guide | IDs with published schedules | No mapping | EPG header |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| IPTV-Playlist.m3u | 1646 | 987 | 524 | 478 | 524 | 469 | 463 | OK |
-| International-Playlist.m3u | 4158 | 2397 | 885 | 754 | 871 | 774 | 1512 | OK |
+| IPTV-Playlist.m3u | 1646 | 987 | 524 | 475 | 524 | 468 | 463 | OK |
+| International-Playlist.m3u | 4158 | 2400 | 886 | 766 | 872 | 776 | 1514 | OK |
 
 ## Group coverage
 
@@ -20,29 +20,29 @@ This report measures the two maintained M3U playlists included in the automated 
 | Bangladesh | 76 | 5 | 4 | 71 |
 | Brazil | 12 | 9 | 8 | 3 |
 | Bulgaria | 21 | 6 | 4 | 15 |
-| Canada | 30 | 19 | 15 | 11 |
+| Canada | 30 | 19 | 14 | 11 |
 | Chile | 11 | 0 | 0 | 11 |
 | China | 7 | 3 | 3 | 4 |
 | Colombia | 10 | 0 | 0 | 10 |
 | Costa Rica | 7 | 0 | 0 | 7 |
 | Czech Republic | 19 | 12 | 11 | 7 |
 | Documentaries | 60 | 47 | 40 | 13 |
-| Documentary & Wildlife | 101 | 61 | 40 | 40 |
+| Documentary & Wildlife | 101 | 61 | 44 | 40 |
 | Dominican Republic | 14 | 1 | 1 | 13 |
 | Estonia | 6 | 0 | 0 | 6 |
 | France | 20 | 13 | 11 | 7 |
 | Germany | 72 | 18 | 11 | 54 |
 | Greece | 7 | 1 | 1 | 6 |
 | Hungary | 14 | 7 | 6 | 7 |
-| Indian Bangla | 44 | 35 | 30 | 9 |
-| Indian Entertainment | 260 | 197 | 182 | 63 |
+| Indian Bangla | 44 | 35 | 29 | 9 |
+| Indian Entertainment | 260 | 197 | 181 | 63 |
 | Indian Movies | 85 | 60 | 54 | 25 |
 | Indian Music | 76 | 63 | 58 | 13 |
-| International | 273 | 77 | 66 | 196 |
+| International | 273 | 77 | 65 | 196 |
 | Iran | 19 | 0 | 0 | 19 |
 | Iraq | 2 | 0 | 0 | 2 |
 | Italy | 21 | 10 | 10 | 11 |
-| Kids | 159 | 85 | 63 | 74 |
+| Kids | 159 | 85 | 69 | 74 |
 | Lebanon | 6 | 1 | 0 | 5 |
 | Mexico | 14 | 7 | 4 | 7 |
 | Netherlands | 7 | 2 | 2 | 5 |
@@ -51,16 +51,16 @@ This report measures the two maintained M3U playlists included in the automated 
 | Panama | 4 | 0 | 0 | 4 |
 | Paraguay | 5 | 0 | 0 | 5 |
 | Peru | 6 | 0 | 0 | 6 |
-| Poland | 26 | 15 | 11 | 11 |
+| Poland | 26 | 15 | 12 | 11 |
 | Portugal | 6 | 2 | 1 | 4 |
 | Religious | 57 | 8 | 8 | 49 |
 | Romania | 29 | 11 | 9 | 18 |
-| Russia | 46 | 10 | 8 | 36 |
+| Russia | 47 | 11 | 11 | 36 |
 | Saudi Arabia | 9 | 0 | 0 | 9 |
 | Singapore | 5 | 0 | 0 | 5 |
 | Slovakia | 3 | 2 | 2 | 1 |
 | Spain | 17 | 4 | 3 | 13 |
-| Sports | 276 | 134 | 118 | 142 |
+| Sports | 276 | 134 | 119 | 142 |
 | Sweden | 49 | 12 | 12 | 37 |
 | Türkiye | 7 | 0 | 0 | 7 |
 | Ukraine | 12 | 4 | 4 | 8 |
@@ -81,4 +81,4 @@ This report measures the two maintained M3U playlists included in the automated 
 ## Source Playlist Fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **b03f0990768d98c6efea4c1dd08a59ad060a9ef6889f2b6769a1d20534a5faf7**
-- International-Playlist.m3u SHA-256: **3856a10e5264bedca4eef1157df19ca94b727e795e0aa3642d50c31a1c92641c**
+- International-Playlist.m3u SHA-256: **149beae519d87457d6a880716d16b6eab6ba38bb01d996490d42b22038c3333c**
