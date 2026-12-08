@@ -35,6 +35,7 @@ Metadata/logo repairs are allowed without changing stream URLs. Existing group a
 Daily automation manages the International playlist end to end:
 
 - Maintain channel metadata, authentic local logos, EPG mappings and correct country/genre grouping.
+- A missing authentic local logo is warning-only for discovery: retain an otherwise eligible, stream-verified candidate in its prescribed destination with `tvg-logo` omitted. Never invent, substitute or attach an unverified logo; report the artwork gap for later repair.
 - Probe all stream entries and retain a consecutive Bangladesh-calendar-day failure history.
 - On the first definitive failure, move the stream to `Review`. Remove it only after **three consecutive Bangladesh calendar days** of definitive failure.
 - A missed calendar day restarts the failure streak. Inconclusive results—including authentication, rate-limit and geo-restriction responses—do not count as definitive failures and cannot authorize deletion.
