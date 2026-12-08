@@ -122,7 +122,7 @@ def international_group_layout_issues(entries, baseline_entries=()):
         )
         previous = previous_by_group.get(group)
         if previous is not None and sort_key < previous:
-            issues.append(f"New International discovery rows are not sorted A-Z in {group}")
+            issues.append(f"International group is not sorted A-Z: {group} (new discovery rows only)")
         previous_by_group[group] = sort_key
     return issues
 
