@@ -590,13 +590,8 @@ def probe_mode(playlist, report, baseline, mode):
         if localized:
             counts["logos localized to repository assets"] += 1
         if unavailable:
-            if mode == "international" and e["group"].casefold() in queues:
-                remove_starts.add(e["start"])
-                counts["candidates excluded without authentic local logo"] += 1
-                details.append(
-                    f"- Excluded {e['name']} from {e['group']} — no authentic local repository logo was available."
-                )
-                continue
+            # Missing authentic artwork is a nonessential metadata gap. Keep
+            # verified candidates in their designated queue; never invent art.
             counts["candidates retained without authentic local logo"] += 1
             details.append(
                 f"- Kept {e['name']} in {e['group']} without tvg-logo — no authentic local repository asset was available."
