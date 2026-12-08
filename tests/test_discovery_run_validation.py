@@ -830,7 +830,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("Verified first-time identities retained in New Channels: 1", result)
             self.assertIn("Verified alternate streams retained in New Backups: 1", result)
 
-    def test_international_probe_keeps_valid_candidate_without_logo_in_new_channels(self):
+    def test_international_probe_excludes_verified_candidate_without_local_logo(self):
+        import os
         import tempfile
         from unittest.mock import patch
         import validate_discovery_run as validation
@@ -857,9 +858,18 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             ):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "international")
             output = playlist.read_text(encoding="utf-8")
-            self.assertIn('group-title="New Channels"', output)
-            self.assertNotIn('tvg-logo=""', output)
-            self.assertIn("without tvg-logo", report.read_text(encoding="utf-8"))
+            self.assertNotIn("No Logo Movie", output)
+            self.assertIn("Excluded No Logo Movie from New Channels", report.read_text(encoding="utf-8"))
+            previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
+            os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
+            try:
+                validation.final_mode(str(playlist), str(report), str(baseline), "international")
+            finally:
+                if previous is None:
+                    os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
+                else:
+                    os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
+            self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
 
     def test_legacy_promotion_helper_is_disabled(self):
         import validate_discovery_run as validation
@@ -1313,6 +1323,23 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             {"group": "Nepal", "name": "Channel 10", "url": "https://example.org/10"},
         ]
         self.assertEqual(international_group_layout_issues(naturally_sorted), [])
+
+    def test_international_layout_validator_ignores_legacy_order_but_checks_new_rows(self):
+        from validate_discovery_run import international_group_layout_issues
+        legacy = [
+            {"group": "Germany", "name": "Zulu Legacy", "url": "https://example.org/germany-z"},
+            {"group": "Germany", "name": "Alpha Legacy", "url": "https://example.org/germany-a"},
+            {"group": "Indian Entertainment", "name": "Zulu Legacy", "url": "https://example.org/india-z"},
+            {"group": "Indian Entertainment", "name": "Alpha Legacy", "url": "https://example.org/india-a"},
+        ]
+        additions = [
+            {"group": "New Channels", "name": "Alpha New", "url": "https://example.org/new-a"},
+            {"group": "New Channels", "name": "Zulu New", "url": "https://example.org/new-z"},
+        ]
+        self.assertEqual(international_group_layout_issues(legacy + additions, legacy), [])
+        unsorted_additions = [additions[1], additions[0]]
+        issues = international_group_layout_issues(legacy + unsorted_additions, legacy)
+        self.assertTrue(any("not sorted A-Z: New Channels" in issue for issue in issues))
 
     def test_discovery_scripts_do_not_rewrite_existing_queue_rows(self):
         root = Path(__file__).resolve().parents[1]

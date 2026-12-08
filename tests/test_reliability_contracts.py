@@ -63,13 +63,14 @@ class ReliabilityFoundationTests(unittest.TestCase):
                     # EPG publishes only XMLTV/reports and validates playlist fingerprints
                     # after rebasing; it must not hold the shared playlist-writer lock.
                     self.assertIn("cancel-in-progress: true", top_level)
-                                self.assertNotIn("group: iptv-playlist-main-writer-v5", writer_jobs)
+                    self.assertNotIn("group: iptv-playlist-main-writer-v5", writer_jobs)
                     self.assertIn("validate_report_freshness.py --mode epg", writer_jobs)
                     continue
                 self.assertIn("cancel-in-progress: false", top_level)
                 if item["id"] in {"playlist_logo_localization", "iptv_playlist_maintenance"}:
                     # These workflows receive no-op workflow_run callbacks as well as real push events.
                     # Queue all events so callbacks cannot replace a pending production push.
+                    pass
                 else:
                     # Other workflows intentionally coalesce to one newest pending run.
                     self.assertNotIn("queue: max", top_level)
