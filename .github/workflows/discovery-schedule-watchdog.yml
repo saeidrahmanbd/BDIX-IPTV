@@ -3,7 +3,7 @@ name: Discovery Schedule Watchdog
 # [manual-watchdog-check] Reconcile EPG after maintenance #2057 and Adult playlist update (2026-12-02).
 # [manual-watchdog-check] Recheck after EPG candidate #1980 safely rejected superseded source code (2026-12-02).
 # GitHub schedule events are best-effort and may be delayed or dropped.
-# Independent checkpoints and owner-triggered workflow_dispatch recover missed
+# Non-round UTC minutes reduce contention with common cron boundaries, but GitHub may still delay delivery.\n# Independent checkpoints and owner-triggered workflow_dispatch recover missed
 # production jobs throughout the Bangladesh morning. Avoid workflow_run fan-out:
 # every upstream completion creates a callback even when no recovery is due.
 # The guard checks each workflow's actual writer/probe job, not wrapper conclusions.
@@ -27,18 +27,18 @@ on:
   # scheduler) needs a way to run the same idempotent check without a code push.
   workflow_dispatch:
   schedule:
-    - cron: '15 23 * * *'  # 05:15 early discovery checkpoint
-    - cron: '30 23 * * *'  # 05:30 discovery recovery
-    - cron: '45 23 * * *'  # 05:45 logo recovery
-    - cron: '0 0 * * *'    # 06:00 International health recovery
-    - cron: '15 0 * * *'   # 06:15 maintenance recovery
-    - cron: '30 0 * * *'   # 06:30 EPG recovery
-    - cron: '45 0 * * *'   # 06:45 final recovery checkpoint
-    - cron: '55 0 * * *'   # 06:55 last early checkpoint
-    - cron: '15 1 * * *'   # 07:15 independent morning recovery
-    - cron: '15 2 * * *'   # 08:15 independent morning recovery
-    - cron: '15 3 * * *'   # 09:15 independent morning recovery
-    - cron: '15 4 * * *'   # 10:15 final recovery checkpoint
+    - cron: '23 23 * * *'  # 05:23 early discovery checkpoint
+    - cron: '37 23 * * *'  # 05:37 discovery recovery
+    - cron: '53 23 * * *'  # 05:53 logo recovery
+    - cron: '8 0 * * *'    # 06:08 International health recovery
+    - cron: '23 0 * * *'   # 06:23 maintenance recovery
+    - cron: '38 0 * * *'   # 06:38 EPG recovery
+    - cron: '53 0 * * *'   # 06:53 final recovery checkpoint
+    - cron: '3 1 * * *'    # 07:03 last early checkpoint
+    - cron: '23 1 * * *'   # 07:23 independent morning recovery
+    - cron: '23 2 * * *'   # 08:23 independent morning recovery
+    - cron: '23 3 * * *'   # 09:23 independent morning recovery
+    - cron: '23 4 * * *'   # 10:23 final recovery checkpoint
 
 permissions:
   actions: write
