@@ -78,8 +78,9 @@ def international_group_layout_issues(entries, baseline_entries=()):
 
     Existing playlist groups are owner-curated. Their historical ordering (and
     any pre-existing split blocks) must not be reinterpreted as a discovery
-    regression. New queue rows are checked for natural A-Z order, and a queue
-    receiving new rows must remain one contiguous block.
+    regression. New queue rows are checked for natural A-Z order using the
+    exact same case-insensitive raw-URL tie-breaker as stable_group_order(),
+    and a queue receiving new rows must remain one contiguous block.
     """
     baseline_urls = Counter(stream_url_key(entry.get("url", "")) for entry in baseline_entries)
     consumed_urls = Counter()
