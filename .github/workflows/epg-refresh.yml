@@ -6,11 +6,13 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 # Manual dispatch remains available for an owner-requested immediate rebuild.
 # Do not trigger XMLTV generation for every playlist/report/logo push.
 
-# Serialize EPG runs with latest-run-wins semantics. A newer EPG build supersedes
-# an older candidate; its publisher revalidates the exact playlist fingerprints.
+# Serialize EPG builds without cancelling an active publication. Multiple
+# workflow_run callbacks are expected after playlist writers; the in-job
+# superseded-input guard safely skips stale queued builds before generation.
 concurrency:
   group: epg-refresh-run-v1
-  cancel-in-progress: true
+  cancel-in-progress: false
+  queue: max
 
 on:
   push:
