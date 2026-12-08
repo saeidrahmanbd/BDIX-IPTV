@@ -44,10 +44,22 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             rows[3:],
             key=lambda row: (
                 discovery.natural_key(row["name"]),
-                discovery.stream_url_key(row["url"]),
+                row["url"].casefold(),
             ),
         )
         self.assertEqual(international_group_layout_issues(expected), [])
+
+    def test_international_group_layout_uses_publisher_url_tiebreaker_not_identity_key(self):
+        from validate_discovery_run import international_group_layout_issues
+
+        # The publisher sorts URL text case-insensitively. The identity helper
+        # intentionally preserves case-sensitive paths, so using it here
+        # falsely rejects this correctly ordered pair.
+        rows = [
+            {"group": "International", "name": "Same Channel", "url": "https://example.org/a"},
+            {"group": "International", "name": "Same Channel", "url": "https://example.org/B"},
+        ]
+        self.assertEqual(international_group_layout_issues(rows), [])
 
     def test_international_review_group_order_is_preserved(self):
         from validate_discovery_run import international_group_layout_issues
