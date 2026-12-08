@@ -8316,8 +8316,12 @@ https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
 https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="CinemaxLatinAmerica.us@SD" tvg-name="Cinemax Latin America" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinemax-latin-america-720p.png" tvg-country="US" tvg-language="spa" channel-id="CinemaxLatinAmerica.us@SD" group-title="New Backups" tvg-content="Movies",Cinemax Latin America
 https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
+#EXTINF:-1 tvg-id="FONMusic.us" tvg-name="FON Music" tvg-logo="logos/fon-music.png" tvg-country="US" tvg-language="eng" channel-id="FONMusic.us" group-title="New Backups" tvg-content="Music",FON Music
+https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="HBO Xtreme Latin America" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-xtreme-latin-america.png" tvg-country="US" tvg-language="spa" channel-id="HBOXtremeLatinAmerica.us@SD" group-title="New Backups" tvg-content="Movies",HBO Xtreme Latin America
 https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
+#EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="Sony Movies Latin America" tvg-logo="logos/international/sony-movies-latin-america-1080p.png" tvg-country="US" tvg-language="spa" channel-id="SonyMoviesLatinAmerica.us@SD" group-title="New Backups" tvg-content="Movies",Sony Movies Latin America
+https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 #EXTINF:-1 tvg-id="custom.viasat-kino-action-ua-movie" tvg-name="Viasat Kino Action" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/viasat-kino-action-576p.png" tvg-country="UA" tvg-language="eng;lat;rus" channel-id="custom.viasat-kino-action-ua-movie" group-title="New Backups" tvg-content="Movies",Viasat Kino Action
 http://138.201.201.47/playlist.php?id=viasat_action
 #EXTINF:-1 tvg-id="ViasatKinoComedy.ua@SD" tvg-name="Viasat Kino Comedy" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/viasat-kino-comedy.png" tvg-country="UA" tvg-language="eng;lat;rus" channel-id="ViasatKinoComedy.ua@SD" group-title="New Backups" tvg-content="Movies",Viasat Kino Comedy

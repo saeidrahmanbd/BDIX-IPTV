@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-08T14:41:37+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-08T14:59:11+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12122
 - Existing playlist records: 4158
@@ -72,7 +72,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2026-12-08T14:41:47+06:00
+- Run timestamp: 2026-12-08T14:59:22+06:00
 - Mode: international
 - New discovery entries probed: 29
 - Verified live media responses: 10
@@ -85,10 +85,11 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Duplicate newly discovered stream entries removed: 0
 - Existing country groups changed by discovery: 0
 - Logo references localized to authentic repository assets: 0
-- Candidates retained without authentic local logos (no placeholder used): 8
+- Candidates excluded without authentic local logos: 8
+- Candidates retained without authentic local logos (no placeholder used): 0
 
 ### Stream probe details
-- Kept 7 RadioVisione (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded 7 RadioVisione (720p) from New Channels — no authentic local repository logo was available.
 - Excluded newly discovered AMC Latin America (1080p) from New Channels — HTTP 404.
 - Excluded inconclusive International candidate Amedia Hit (720p) from New Channels — connection could not be confirmed: URLError; no manual-review queue.
 - Excluded newly discovered Az Cinema (1080p) from New Channels — HTTP 404.
@@ -98,19 +99,19 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Excluded newly discovered FilmUA Live from New Channels — HTTP 404.
 - Excluded newly discovered HomePlus from New Channels — HTTP 404.
 - Excluded newly discovered ICC plus (1080p) from New Channels — HTTP 404.
-- Kept KCM in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded KCM from New Channels — no authentic local repository logo was available.
 - Excluded newly discovered Kino TV HD (1080p) from New Channels — HTTP 404.
-- Kept Kinoman (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded Kinoman (576p) from New Channels — no authentic local repository logo was available.
 - Excluded newly discovered Mosfilm Gold Collection (576p) from New Channels — HTTP 404.
-- Kept Novosilky TV (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded Novosilky TV (720p) from New Channels — no authentic local repository logo was available.
 - Excluded newly discovered Patriot (720p) from New Channels — HTTP 404.
-- Kept Pro Cinema (576i) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded Pro Cinema (576i) from New Channels — no authentic local repository logo was available.
 - Excluded inconclusive International candidate Russkiy Bestseller (576p) from New Channels — connection could not be confirmed: URLError; no manual-review queue.
 - Excluded inconclusive International candidate Russkiy Detektiv (576p) from New Channels — connection could not be confirmed: URLError; no manual-review queue.
 - Excluded newly discovered Sundance TV (Spain) from New Channels — HTTP 404.
-- Kept Tvoye Kino Action in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Tvoye Kino Hit in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Tvoye Kino Relax in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded Tvoye Kino Action from New Channels — no authentic local repository logo was available.
+- Excluded Tvoye Kino Hit from New Channels — no authentic local repository logo was available.
+- Excluded Tvoye Kino Relax from New Channels — no authentic local repository logo was available.
 - Excluded newly discovered TVS Film Noir Network (720p) from New Channels — HTTP success returned an HTML/error page, not a TV stream.
 - Excluded inconclusive International candidate Viasat Kino (Ukraine) from New Channels — HTTP 500; access/availability could not be confirmed; no manual-review queue.
 - Excluded newly discovered 8XM from New Backups — HTTP 404.
@@ -118,35 +119,17 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2026-12-08T14:41:48+06:00
-- Validation status: FAIL
-- M3U entries parsed: 4168
+- Run timestamp: 2026-12-08T14:59:23+06:00
+- Validation status: PASS
+- M3U entries parsed: 4160
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 8
+- Discovery entries missing a logo (left blank rather than using a placeholder): 0
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
 - First-time verified identities remain in New Channels; verified alternates for represented identities remain in New Backups.
 - Discovery does not promote new candidates into permanent groups or Backup.
-- New Channels entries in this run: 8
+- New Channels entries in this run: 0
 - New Backups entries in this run: 2
-
-### Blockers
-- International group is not sorted A-Z: Documentary & Wildlife
-- International group is not sorted A-Z: Germany
-- International group is not sorted A-Z: Indian Bangla
-- International group is not sorted A-Z: Indian Entertainment
-- International group is not sorted A-Z: Indian Entertainment
-- International group is not sorted A-Z: Indian Music
-- International group is not sorted A-Z: International
-- International group is not sorted A-Z: Iraq
-- International group is not sorted A-Z: Italy
-- International group is not sorted A-Z: Pakistani
-- International group is not sorted A-Z: Paraguay
-- International group is not sorted A-Z: Russia
-- International group is not sorted A-Z: Sports
-- International group is not sorted A-Z: Türkiye
-- International group is not sorted A-Z: United States
-- International group is not sorted A-Z: Venezuela
