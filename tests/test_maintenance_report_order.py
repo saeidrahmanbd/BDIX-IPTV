@@ -61,7 +61,8 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         source = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
         top_level, refresh_job = source.split("\njobs:", 1)
         self.assertIn("group: epg-refresh-run-v1", top_level)
-        self.assertIn("cancel-in-progress: true", top_level)
+        self.assertIn("cancel-in-progress: false", top_level)
+        self.assertIn("queue: max", top_level)
         self.assertNotIn("group: iptv-playlist-main-writer-v5", refresh_job)
         self.assertIn("validate_report_freshness.py --mode epg", refresh_job)
 
