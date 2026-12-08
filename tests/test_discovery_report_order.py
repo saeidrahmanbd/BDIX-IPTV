@@ -54,10 +54,18 @@ class DiscoveryReportOrderTests(unittest.TestCase):
             "github.event_name != 'push' || contains(github.event.head_commit.message, '[manual-new-channel-discovery]')",
             source,
         )
-        # The regular push remains non-executing; only the matching marker can
+        international_workflow = (
+            ROOT / ".github" / "workflows" / "international-channel-discovery.yml"
+        ).read_text(encoding="utf-8")
+        self.assertIn(
+            "github.event_name != 'push' || contains(github.event.head_commit.message, '[manual-international-discovery]')",
+            international_workflow,
+        )
+        # Ordinary pushes remain guard-only; only workflow-specific markers can
         # take the already-guarded manual retry path.
         guard_source = (ROOT / "scripts" / "discovery_schedule_guard.py").read_text(encoding="utf-8")
         self.assertIn('"new-channel-discovery.yml": "[manual-new-channel-discovery]"', guard_source)
+        self.assertIn('"international-channel-discovery.yml": "[manual-international-discovery]"', guard_source)
 
     def test_workflow_triggers_and_runs_the_relevant_discovery_regressions(self):
         source = WORKFLOW.read_text(encoding="utf-8")
