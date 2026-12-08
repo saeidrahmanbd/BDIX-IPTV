@@ -3,7 +3,8 @@ name: Discovery Schedule Watchdog
 # [manual-watchdog-check] Reconcile EPG after maintenance #2057 and Adult playlist update (2026-12-02).
 # [manual-watchdog-check] Recheck after EPG candidate #1980 safely rejected superseded source code (2026-12-02).
 # GitHub schedule events are best-effort and may be delayed or dropped.
-# Non-round UTC minutes reduce contention with common cron boundaries, but GitHub may still delay delivery.\n# Independent checkpoints and owner-triggered workflow_dispatch recover missed
+# Non-round UTC minutes reduce contention with common cron boundaries, but GitHub may still delay delivery.
+# Independent checkpoints and owner-triggered workflow_dispatch recover missed
 # production jobs throughout the Bangladesh morning. Avoid workflow_run fan-out:
 # every upstream completion creates a callback even when no recovery is due.
 # The guard checks each workflow's actual writer/probe job, not wrapper conclusions.
