@@ -1,13 +1,13 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-08T06:01:51+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-08T06:16:53+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
-- Source records parsed: 12270
-- Existing playlist records: 4161
+- Source records parsed: 12122
+- Existing playlist records: 4158
 - Existing stream blocks preserved byte-for-byte and in their original relative order.
-- Exact source URLs already in playlist: 2393
+- Exact source URLs already in playlist: 2321
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 68
+- New eligible source records after URL/policy filtering: 77
 New International discovery accepts only clearly identified Movies and Music channels from any verified country. First-time eligible identities enter New Channels; verified alternate streams for represented identities enter New Backups. News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. No automatic promotion occurs; existing permanent, Review and Backup rows remain unchanged.
 - Verified first-time identities are staged only in New Channels; verified alternates for represented identities are staged only in New Backups.
 - No new candidate is automatically promoted into a permanent group or Backup.
@@ -19,6 +19,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 ## New Channels
 
 - **AMC Latin America (1080p)** — New Channels — US — http://15.204.246.24:8080/AMCHD/index.m3u8
+- **Amedia Hit (720p)** — New Channels — RU — http://31.148.48.15/Amedia_HIT_HD/index.m3u8
 - **Az Cinema (1080p)** — New Channels — MX — http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 - **Ebony TV by Lionsgate (1080p)** — New Channels — US — https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8
 - **Film & Arts (1080p)** — New Channels — AR — http://15.204.246.24:8080/FilmArtsHD/index.m3u8
@@ -33,6 +34,8 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - **Novosilky TV (720p)** — New Channels — UA — https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 - **Patriot (720p)** — New Channels — RU — https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
 - **Pro Cinema (576i)** — New Channels — RO — https://dokagents.site/live/procinema/mono.m3u8
+- **Russkiy Bestseller (576p)** — New Channels — RU — http://31.148.48.15/Russkiy_Bestseller/index.m3u8
+- **Russkiy Detektiv (576p)** — New Channels — RU — http://31.148.48.15/Russkiy_Detektiv/index.m3u8
 - **Sundance TV (Spain)** — New Channels — ES — https://cdn.stmify.com/zapitv/stream/SUNDANCE_TV/sundance_hd.mpd
 - **Tvoye Kino Action** — New Channels — UA — http://194.213.121.1:4321/udp/228.0.3.174:1234
 - **Tvoye Kino Hit** — New Channels — UA — http://194.213.121.1:4321/udp/228.0.3.173:1234
@@ -40,59 +43,54 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - **TVS Film Noir Network (720p)** — New Channels — US — https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
 - **Viasat Kino (Ukraine)** — New Channels — UA — http://138.201.201.47/playlist.php?id=viasat_kino
 - **7 RadioVisione (720p)** — New Channels — IT — https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
-- **Abdulmajeed Abdullah (1080p)** — New Channels — SA — https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8
-- **Andina RTV (720p)** — New Channels — PE — https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8
-- **ATN Music (360p)** — New Channels — BD — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
 
 ## New Backups
 
 - **Sony Movies Latin America** — US — https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 - **8XM** — PK — https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 - **B4U Music** — IN — http://66.102.126.10:8000/play/a01e/index.m3u8
-- **That's 70s** — GB — http://92.114.85.72:8000/play/a0lc
+- **FON Music** — US — https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8
 
 ## Rejections
 
 - Indian news channel is prohibited: 290
 - Indian religious channel is prohibited: 122
-- News is outside the Movies/Music-only discovery policy: 760
+- News is outside the Movies/Music-only discovery policy: 758
 - Pakistani news channel is prohibited: 29
 - Pakistani religious channel is prohibited: 16
 - TV series is not a dedicated Movie/Music channel: 24
 - channel is not clearly dedicated to Movies or Music: 41
 - country is unknown or ambiguous: 11
-- general entertainment is not a dedicated Movie/Music channel: 63
+- general entertainment is not a dedicated Movie/Music channel: 64
 - known Indian prohibited brand/category is prohibited: 19
-- non-Movie/Music genre is outside the discovery policy: 1393
+- non-Movie/Music genre is outside the discovery policy: 1377
 - non-real/test channel: 1
 - permanently banned channel: 11
-- source category is not Movies or Music: 6530
-- test/VOD/non-TV name: 302
-- unsafe or tokenized URL: 197
+- source category is not Movies or Music: 6447
+- test/VOD/non-TV name: 298
+- unsafe or tokenized URL: 216
 
 ## Stream verification
 
-- Run timestamp: 2026-12-08T06:02:02+06:00
+- Run timestamp: 2026-12-08T06:17:04+06:00
 - Mode: international
 - New discovery entries probed: 29
 - Verified live media responses: 11
-- Verified first-time identities retained in New Channels: 10
-- Verified alternate streams retained in New Backups: 1
+- Verified first-time identities retained in New Channels: 9
+- Verified alternate streams retained in New Backups: 2
 - Inconclusive candidates retained for manual review: 0
-- Inconclusive new International candidates excluded from automatic queues: 2
+- Inconclusive new International candidates excluded from automatic queues: 5
 - Unverified backup streams moved to Review: 0
-- Definitively dead new candidates removed: 16
+- Definitively dead new candidates removed: 13
 - Duplicate newly discovered stream entries removed: 0
 - Existing country groups changed by discovery: 0
 - Logo references localized to authentic repository assets: 0
-- Candidates retained without authentic local logos (no placeholder used): 10
+- Candidates retained without authentic local logos (no placeholder used): 9
 
 ### Stream probe details
 - Kept 7 RadioVisione (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Abdulmajeed Abdullah (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered AMC Latin America (1080p) from New Channels — HTTP 404.
-- Excluded newly discovered Andina RTV (720p) from New Channels — HTTP 404.
-- Excluded newly discovered ATN Music (360p) from New Channels — HTTP 404.
+- Excluded inconclusive International candidate Amedia Hit (720p) from New Channels — connection could not be confirmed: URLError; no manual-review queue.
 - Excluded newly discovered Az Cinema (1080p) from New Channels — HTTP 404.
 - Excluded newly discovered Ebony TV by Lionsgate (1080p) from New Channels — HTTP 404.
 - Excluded newly discovered Film & Arts (1080p) from New Channels — HTTP 404.
@@ -107,6 +105,8 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Kept Novosilky TV (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered Patriot (720p) from New Channels — HTTP 404.
 - Kept Pro Cinema (576i) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded inconclusive International candidate Russkiy Bestseller (576p) from New Channels — connection could not be confirmed: URLError; no manual-review queue.
+- Excluded inconclusive International candidate Russkiy Detektiv (576p) from New Channels — connection could not be confirmed: URLError; no manual-review queue.
 - Excluded newly discovered Sundance TV (Spain) from New Channels — HTTP 404.
 - Kept Tvoye Kino Action in New Channels without tvg-logo — no authentic local repository asset was available.
 - Kept Tvoye Kino Hit in New Channels without tvg-logo — no authentic local repository asset was available.
@@ -115,30 +115,31 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Kept Viasat Kino (Ukraine) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered 8XM from New Backups — HTTP 404.
 - Excluded inconclusive International candidate B4U Music from New Backups — connection could not be confirmed: URLError; no manual-review queue.
-- Excluded newly discovered That's 70s from New Backups — HTTP 404.
 
 ## Final validation
 
-- Run timestamp: 2026-12-08T06:02:02+06:00
+- Run timestamp: 2026-12-08T06:17:04+06:00
 - Validation status: FAIL
-- M3U entries parsed: 4172
+- M3U entries parsed: 4169
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 10
+- Discovery entries missing a logo (left blank rather than using a placeholder): 9
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
 - First-time verified identities remain in New Channels; verified alternates for represented identities remain in New Backups.
 - Discovery does not promote new candidates into permanent groups or Backup.
-- New Channels entries in this run: 10
-- New Backups entries in this run: 1
+- New Channels entries in this run: 9
+- New Backups entries in this run: 2
 
 ### Blockers
 - International group is not sorted A-Z: Documentary & Wildlife
 - International group is not sorted A-Z: Germany
 - International group is not sorted A-Z: Indian Bangla
 - International group is not sorted A-Z: Indian Entertainment
+- International group is not sorted A-Z: International
+- International group is not sorted A-Z: International
 - International group is not sorted A-Z: International
 - International group is not sorted A-Z: Italy
 - International group is not sorted A-Z: Pakistani
