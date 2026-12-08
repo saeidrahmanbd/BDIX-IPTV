@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-08T06:51:52+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-08T07:31:49+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12122
 - Existing playlist records: 4158
@@ -72,7 +72,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2026-12-08T06:52:03+06:00
+- Run timestamp: 2026-12-08T07:32:00+06:00
 - Mode: international
 - New discovery entries probed: 29
 - Verified live media responses: 10
@@ -118,7 +118,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2026-12-08T06:52:04+06:00
+- Run timestamp: 2026-12-08T07:32:00+06:00
 - Validation status: FAIL
 - M3U entries parsed: 4168
 - Malformed EXTINF/URL pairs: 0
@@ -138,10 +138,13 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - International group is not sorted A-Z: Germany
 - International group is not sorted A-Z: Indian Bangla
 - International group is not sorted A-Z: Indian Entertainment
+- International group is not sorted A-Z: Indian Entertainment
 - International group is not sorted A-Z: International
 - International group is not sorted A-Z: International
 - International group is not sorted A-Z: International
+- International group is not sorted A-Z: Iraq
 - International group is not sorted A-Z: Italy
 - International group is not sorted A-Z: Pakistani
 - International group is not sorted A-Z: Paraguay
+- International group is not sorted A-Z: Russia
 - International group is not sorted A-Z: Türkiye
