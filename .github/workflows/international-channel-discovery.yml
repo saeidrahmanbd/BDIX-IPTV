@@ -39,7 +39,7 @@ on:
       - 'tests/test_international_protected_guard.py'
       - 'tests/test_international_discovery_policy.py'
   schedule:
-    - cron: '18 23 * * *' # 05:17 Asia/Dhaka (UTC+6)
+    - cron: '18 23 * * *' # 05:18 Asia/Dhaka (UTC+6)
   workflow_dispatch:
     inputs:
       watchdog_recovery:

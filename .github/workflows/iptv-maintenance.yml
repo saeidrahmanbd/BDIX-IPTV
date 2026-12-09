@@ -96,7 +96,7 @@ on:
       - tests/test_channel_numbering.py
       - tests/test_backup_metadata_reconcile.py
   schedule:
-    - cron: '48 23 * * *' # 05:47 Asia/Dhaka (UTC+6), after discovery, logo and International health
+    - cron: '48 23 * * *' # 05:48 Asia/Dhaka (UTC+6), after discovery, logo and International health
   workflow_dispatch:
     inputs:
       watchdog_recovery:
