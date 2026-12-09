@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5632,
-  "all_explicitly_referenced_logo_files": 2953,
-  "runtime_referenced_logo_files": 2951,
-  "playlist_referenced_logo_files": 2874,
+  "logo_image_files": 5635,
+  "all_explicitly_referenced_logo_files": 2956,
+  "runtime_referenced_logo_files": 2954,
+  "playlist_referenced_logo_files": 2877,
   "apparently_unreferenced_by_any_text_file": 2679,
   "apparently_unreferenced_by_runtime_sources": 2681,
   "missing_explicit_logo_targets": [
@@ -693,6 +693,7 @@
     "logos/nile-drama-e6458ea665.png",
     "logos/nm-media-channel-adf4a8ecc0dbe61589c3.jpg",
     "logos/nost-5d9e212ea1.jpg",
+    "logos/novosilky-tv-6ef61fba74ca9ed61df5.jpg",
     "logos/now-90s-and-00s-1d733d9115.png",
     "logos/nrb-68691f4727.png",
     "logos/nvisionbd-chan.png",
@@ -3140,6 +3141,9 @@
     "logos/nost-5d9e212ea1.jpg": [
       "reports/logo-source-registry.json"
     ],
+    "logos/novosilky-tv-6ef61fba74ca9ed61df5.jpg": [
+      "reports/logo-source-registry.json"
+    ],
     "logos/now-90s-and-00s-1d733d9115.png": [
       "reports/logo-source-registry.json"
     ],
@@ -4739,6 +4743,7 @@
     "logos/nile-drama-e6458ea665.png",
     "logos/nm-media-channel-adf4a8ecc0dbe61589c3.jpg",
     "logos/nost-5d9e212ea1.jpg",
+    "logos/novosilky-tv-6ef61fba74ca9ed61df5.jpg",
     "logos/now-90s-and-00s-1d733d9115.png",
     "logos/nrb-68691f4727.png",
     "logos/o-la-la-47f236ce93.png",
@@ -13016,6 +13021,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/busuioc-tv-22566afff171bef8190a.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/buzzr-d24d42cb2a9547773879.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -19397,6 +19406,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/novosilky-tv-6ef61fba74ca9ed61df5.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/now-70s.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -20611,6 +20623,10 @@
     "logos/rht-guadeloupe-fb3a2cf7e4.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/riah-tv-3b5347a71a23317d2ec6.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/ric-749282c803.png": [
@@ -26843,6 +26859,10 @@
     "logos/btv-news-ebbebf7ffd6cc8116fbe.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/busuioc-tv-22566afff171bef8190a.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/buzzr-d24d42cb2a9547773879.png": [
       "International-Playlist.m3u",
@@ -33252,6 +33272,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/novosilky-tv-6ef61fba74ca9ed61df5.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/now-70s.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -34473,6 +34496,10 @@
     "logos/rht-guadeloupe-fb3a2cf7e4.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/riah-tv-3b5347a71a23317d2ec6.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/ric-749282c803.png": [

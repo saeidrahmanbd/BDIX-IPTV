@@ -10013,5 +10013,20 @@
     "status": "third_party_verified",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg",
     "notes": "IPTV-org exact ID: TvoyeKinoRelax.ua IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg"
+  },
+  "International-Playlist.m3u|BusuiocTV.md@SD|Busuioc TV (1080p)|logos/busuioc-tv-22566afff171bef8190a.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/CQtfBPu.png",
+    "notes": "IPTV-org exact ID: BusuiocTV.md IPTV-org public logo dataset Source page: https://i.imgur.com/CQtfBPu.png"
+  },
+  "International-Playlist.m3u|NovosilkyTV.ua@SD|Novosilky TV (720p)|logos/novosilky-tv-6ef61fba74ca9ed61df5.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg",
+    "notes": "IPTV-org exact ID: NovosilkyTV.ua IPTV-org public logo dataset Source page: https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg"
+  },
+  "International-Playlist.m3u|RiahTV.us@HD|Riah TV (720p)|logos/riah-tv-3b5347a71a23317d2ec6.png": {
+    "status": "third_party_verified",
+    "source_url": "https://riahstudio.github.io/riah-tv/logo-512.png",
+    "notes": "IPTV-org exact ID: RiahTV.us IPTV-org public logo dataset Source page: https://riahstudio.github.io/riah-tv/logo-512.png"
   }
 }
