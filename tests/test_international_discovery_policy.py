@@ -1043,6 +1043,41 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             with patch.object(intl_validator, "PLAYLIST", playlist):
                 intl_validator.main(["--baseline", str(baseline)])
 
+    def test_baseline_validator_blocks_legacy_new_channels_duplicate_of_review_identity(self):
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "before.m3u"
+            registry = intl_validator.group_order_policy.load_order()
+            header = "\\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
+                                 "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\\n"
+            review = '#EXTINF:-1 tvg-id="same.movie.us" tvg-name="Same Movie" tvg-country="US" group-title="Review",Same Movie\\nhttps://example.org/review.m3u8\\n'
+            queued = '#EXTINF:-1 tvg-id="same.movie.us" tvg-name="Same Movie" tvg-country="US" tvg-content="Movies" group-title="New Channels",Same Movie\\nhttps://example.org/queued.m3u8\\n'
+            content = header + review + queued
+            baseline.write_text(content, encoding="utf-8")
+            playlist.write_text(content, encoding="utf-8")
+            with patch.object(intl_validator, "PLAYLIST", playlist):
+                with self.assertRaisesRegex(SystemExit, "Existing New Channels identity overlaps"):
+                    intl_validator.main(["--baseline", str(baseline)])
+
+    def test_baseline_validator_accepts_existing_new_backup_represented_by_review(self):
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "before.m3u"
+            registry = intl_validator.group_order_policy.load_order()
+            header = "\\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
+                                 "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\\n"
+            review = '#EXTINF:-1 tvg-id="review.music.us" tvg-name="Review Music" tvg-country="US" group-title="Review",Review Music\\nhttps://example.org/review.m3u8\\n'
+            queued = '#EXTINF:-1 tvg-id="review.music.us" tvg-name="Review Music" tvg-country="US" tvg-content="Music" group-title="New Backups",Review Music\\nhttps://example.org/alternate.m3u8\\n'
+            content = header + review + queued
+            baseline.write_text(content, encoding="utf-8")
+            playlist.write_text(content, encoding="utf-8")
+            with patch.object(intl_validator, "PLAYLIST", playlist):
+                intl_validator.main(["--baseline", str(baseline)])
+
     def test_baseline_validator_rejects_unrepresented_new_backup(self):
         import json
         with tempfile.TemporaryDirectory() as tmp:
