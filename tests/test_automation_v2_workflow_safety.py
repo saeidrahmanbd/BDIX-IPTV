@@ -45,7 +45,7 @@ class WorkflowSafetyTests(unittest.TestCase):
         source = workflow_text("discovery-schedule-watchdog.yml")
         self.assertNotIn("workflow_run:", source)
         self.assertIn("workflow_dispatch:", source)
-        for checkpoint in ("23 1", "23 2", "23 3", "23 4"):
+        for checkpoint in ("24 1", "24 2", "24 3", "24 4"):
             self.assertIn(f"cron: '{checkpoint}", source)
         self.assertEqual(source.count("- cron:"), 12)
         self.assertIn("actions: write", source)

@@ -252,13 +252,13 @@ class MaintenanceReportOrderTests(unittest.TestCase):
     def test_daily_pipeline_order_and_maintenance_ownership_are_consistent(self):
         root = ROOT / ".github" / "workflows"
         expected = {
-            "new-channel-discovery.yml": "7 23 * * *",
-            "international-channel-discovery.yml": "17 23 * * *",
-            "playlist-logo-localization.yml": "27 23 * * *",
-            "international-stream-health.yml": "37 23 * * *",
-            "iptv-maintenance.yml": "47 23 * * *",
-            "epg-refresh.yml": "7 0 * * *",
-            "check-xtream.yml": "30 0 * * *",
+            "new-channel-discovery.yml": "8 23 * * *",
+            "international-channel-discovery.yml": "18 23 * * *",
+            "playlist-logo-localization.yml": "28 23 * * *",
+            "international-stream-health.yml": "39 23 * * *",
+            "iptv-maintenance.yml": "48 23 * * *",
+            "epg-refresh.yml": "8 0 * * *",
+            "check-xtream.yml": "31 0 * * *",
         }
         for filename, cron in expected.items():
             source = (root / filename).read_text(encoding="utf-8")

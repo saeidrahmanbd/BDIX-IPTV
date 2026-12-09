@@ -912,7 +912,7 @@ class EpgConfigTests(unittest.TestCase):
     def test_epg_refresh_runs_once_daily_and_supports_manual_dispatch(self):
         workflow = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
         self.assertIn("schedule:", workflow)
-        self.assertIn("cron: '7 0 * * *'", workflow)
+        self.assertIn("cron: '8 0 * * *'", workflow)
         self.assertIn("workflow_dispatch:", workflow)
         self.assertIn("workflow_run:", workflow)
         self.assertIn('"IPTV Playlist Update"', workflow)
@@ -926,7 +926,7 @@ class EpgConfigTests(unittest.TestCase):
         self.assertIn("- IPTV-Playlist.m3u", workflow)
         self.assertIn("- reports/epg-channel-mapping.csv", workflow)
         self.assertIn("github.event_name == 'push'", workflow)
-        self.assertIn("# 06:07 Asia/Dhaka", workflow)
+        self.assertIn("# 06:08 Asia/Dhaka", workflow)
         self.assertIn("epg_refresh_needed.py --max-age-hours 8", workflow)
 
 

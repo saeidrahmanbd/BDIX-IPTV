@@ -54,7 +54,7 @@ class EPGRefreshNeededTests(unittest.TestCase):
         self.assertIn("- IPTV-Playlist.m3u", workflow)
         self.assertIn("- International-Playlist.m3u", workflow)
         self.assertIn("github.event_name == 'push'", workflow)
-        self.assertIn("cron: '7 0 * * *'", workflow)
+        self.assertIn("cron: '8 0 * * *'", workflow)
         self.assertIn("workflow_dispatch:", workflow)
         self.assertIn("--max-age-hours 8", workflow)
 
