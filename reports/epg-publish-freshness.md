@@ -1,13 +1,13 @@
 # EPG Publish Freshness Check
 
-Checked: **2026-12-08T12:26:29+00:00**
+Checked: **2026-12-09T01:28:26+00:00**
 Guide path: epg/epg.xml
 
-- Valid titled programmes: **106545**
-- Programmes in current window: **106298 (99.8%)**
-- Channel IDs with programmes in current window: **931**
-- Programmes airing at check time: **918** across **918** channel IDs
-- Window: **2026-12-08T06:26:29+00:00** to **2026-12-15T12:26:29+00:00**
+- Valid titled programmes: **100092**
+- Programmes in current window: **99899 (99.8%)**
+- Channel IDs with programmes in current window: **927**
+- Programmes airing at check time: **889** across **889** channel IDs
+- Window: **2026-12-08T19:28:26+00:00** to **2026-12-16T01:28:26+00:00**
 - Invalid programme intervals: **0**
 - Missing programme titles: **0**
 
