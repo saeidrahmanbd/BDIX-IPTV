@@ -26511,13 +26511,13 @@
       "tvg_id": "OmanSportsTV.om@SD",
       "country": "OM",
       "original_group": "Sports",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-09",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-06",
-      "consecutive_inconclusive": 3
+      "last_ok_date": "2026-12-09",
+      "consecutive_inconclusive": 0
     },
     "4d09c234e4bde02b9cfe439fa4a9d442db194ea717817856e94a111f57b61bfb": {
       "name": "Ovacion TV",
