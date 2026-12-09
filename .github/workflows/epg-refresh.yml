@@ -53,7 +53,7 @@ on:
 # EPG generation writes XMLTV and derived reports only, never either M3U.
 # The publish loop safely rebases and refuses stale candidates if playlist inputs change.
 permissions:
-  actions: write
+  actions: read
   contents: write
 
 jobs:
@@ -125,27 +125,6 @@ jobs:
             echo "::notice::Continuing despite newer generated-output commits; this run still needs to apply the latest EPG code."
           fi
           echo 'skip=false' >> "$GITHUB_OUTPUT"
-      - name: Cancel superseded queued EPG callbacks
-        if: steps.superseded_guard.outputs.skip != 'true'
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          git fetch origin main
-          while IFS='|' read -r run_id run_sha; do
-            [[ -n "$run_id" && -n "$run_sha" ]] || continue
-            [[ "$run_id" == "$GITHUB_RUN_ID" ]] && continue
-            # Cancel only queued callbacks whose source commit is already
-            # contained in this latest push. Newer commits are left untouched.
-            if git merge-base --is-ancestor "$run_sha" "$GITHUB_SHA"; then
-              if gh api --method POST "repos/${GITHUB_REPOSITORY}/actions/runs/${run_id}/cancel" >/dev/null 2>&1; then
-                echo "::notice::Cancelled superseded queued EPG callback run ${run_id}."
-              else
-                echo "::notice::EPG callback ${run_id} already started or was cancelled; its own superseded guard remains authoritative."
-              fi
-            fi
-          done < <(gh api --paginate "repos/${GITHUB_REPOSITORY}/actions/workflows/epg-refresh.yml/runs?per_page=100" --jq '.workflow_runs[] | select((.status == "queued" or .status == "pending") and .event == "workflow_run") | "\(.id)|\(.head_sha)"')
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         if: steps.superseded_guard.outputs.skip != 'true'
         with:
