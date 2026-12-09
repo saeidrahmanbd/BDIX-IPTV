@@ -1107,9 +1107,10 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             def __init__(self):
                 self.calls = 0
 
-            def workflow_runs(self, workflow_file, target_date=None):
+            def workflow_runs(self, workflow_file, target_date=None, *, refresh=False):
                 self.calls += 1
                 self.assert_epg_workflow = workflow_file == "epg-refresh.yml"
+                self.assertTrue(refresh)
                 return [completed_skip] if self.calls == 1 else [completed_skip]
 
         client = FakeClient()
@@ -1130,7 +1131,8 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         }
 
         class FakeClient:
-            def workflow_runs(self, workflow_file, target_date=None):
+            def workflow_runs(self, workflow_file, target_date=None, *, refresh=False):
+                self.assertTrue(refresh)
                 return [active]
 
         settled = guard.wait_for_epg_runs_to_settle(
