@@ -154,6 +154,7 @@ def is_active_production_run(
     run: dict[str, Any],
     client=None,
     workflow_file: str | None = None,
+    refresh_jobs: bool = False,
 ) -> bool:
     """Treat a workflow_run callback as active only while its real required job is active."""
     if not is_production_run(run):
@@ -171,11 +172,15 @@ def is_active_production_run(
     # false). Such a run must not suppress watchdog recovery. Inspect the
     # workflow's required job for every event type, not only workflow_run.
     jobs = (
-        client.workflow_run_jobs(int(run["id"]))
+        client.workflow_run_jobs(int(run["id"]), refresh=refresh_jobs)
         if client is not None and hasattr(client, "workflow_run_jobs") and run.get("id") is not None
         else run.get("jobs", [])
     )
     jobs = jobs if isinstance(jobs, list) else []
+    # During GitHub indexing, an in-progress run can briefly have no job rows.
+    # Fail closed and reserve the writer slot until a fresh jobs snapshot exists.
+    if not jobs and status in {"in_progress", "waiting"}:
+        return True
     if successful_required_job(jobs, str(workflow_file or "new-channel-discovery.yml")):
         return True
     required_job = REQUIRED_JOB_BY_WORKFLOW.get(str(workflow_file or ""), "discover")
@@ -624,7 +629,9 @@ class GitHubActions:
                     continue
                 raise RuntimeError(f"GitHub API {method} {path} failed: {exc}") from exc
 
-    def workflow_runs(self, workflow_file: str, target_date: date | None = None) -> list[dict[str, Any]]:
+    def workflow_runs(
+        self, workflow_file: str, target_date: date | None = None, *, refresh: bool = False
+    ) -> list[dict[str, Any]]:
         """Fetch same-day history and independently include active runs.
 
         GitHub's workflow-runs collection can be crowded by many short-lived
@@ -636,6 +643,8 @@ class GitHubActions:
             raise ValueError(f"Unsupported discovery workflow: {workflow_file}")
         target = target_date or today_in_bangladesh()
         cache_key = (workflow_file, target)
+        if refresh:
+            self._workflow_runs_cache.pop(cache_key, None)
         if cache_key in self._workflow_runs_cache:
             return self._workflow_runs_cache[cache_key]
 
@@ -687,9 +696,11 @@ class GitHubActions:
         self._workflow_runs_cache[cache_key] = merged_runs
         return merged_runs
 
-    def workflow_run_jobs(self, run_id: int) -> list[dict[str, Any]]:
-        """Return cached job-level outcomes so repeated guard checks do not spend API calls."""
+    def workflow_run_jobs(self, run_id: int, *, refresh: bool = False) -> list[dict[str, Any]]:
+        """Return job outcomes, refreshing when a recovery decision needs current state."""
         key = int(run_id)
+        if refresh:
+            self._jobs_cache.pop(key, None)
         if key not in self._jobs_cache:
             result = self.request("GET", f"actions/runs/{key}/jobs?per_page=100")
             jobs = result.get("jobs", []) if isinstance(result, dict) else []
@@ -850,7 +861,9 @@ def wait_for_epg_runs_to_settle(
     def active_today(items):
         return [
             run for run in runs_for_date(items, target_date)
-            if str(run.get("status") or "").casefold() != "completed"
+            if is_active_production_run(
+                run, client, "epg-refresh.yml", refresh_jobs=True
+            )
         ]
 
     active = active_today(runs)
@@ -862,7 +875,10 @@ def wait_for_epg_runs_to_settle(
             f"before recovery decision ({poll + 1}/{max_polls})."
         )
         sleep_fn(poll_interval)
-        runs = client.workflow_runs("epg-refresh.yml", target_date)
+        # Force a fresh Actions API read on every poll. The ordinary daily
+        # cache is intentionally retained for guards, but must never be reused
+        # while waiting for a long-running publication owner to settle.
+        runs = client.workflow_runs("epg-refresh.yml", target_date, refresh=True)
         active = active_today(runs)
 
     if active:
@@ -906,7 +922,7 @@ def watchdog_dispatch_count(
 def active_blocking_writer(client, workflow_file: str, target_date: date) -> str | None:
     """Return the first writer workflow with a queued/running run today, if this workflow defers to writers."""
     for writer in DEFER_WHILE_WRITERS_ACTIVE.get(workflow_file, ()):
-        for run in runs_for_date(client.workflow_runs(writer, target_date), target_date):
+        for run in runs_for_date(client.workflow_runs(writer, target_date, refresh=True), target_date):
             if is_active_production_run(run, client, writer):
                 return writer
     return None
@@ -920,7 +936,9 @@ def _recover_workflow(
         hour, minute = RECOVERY_AFTER_LOCAL[workflow_file]
         print(f"Recovery deferred for {workflow_file} until {hour:02d}:{minute:02d} Asia/Dhaka.")
         return
-    runs = client.workflow_runs(workflow_file, target_date)
+    # Recovery decisions must use a fresh same-day snapshot, not a list cached
+    # by an earlier writer/guard check in this watchdog process.
+    runs = client.workflow_runs(workflow_file, target_date, refresh=True)
     if workflow_file == "epg-refresh.yml":
         runs = wait_for_epg_runs_to_settle(client, target_date, runs)
     todays = runs_for_date(runs, target_date)
