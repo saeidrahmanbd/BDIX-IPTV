@@ -48,13 +48,11 @@ on:
     - cron: '39 23 * * *' # 05:39 Asia/Dhaka (UTC+6)
   # Keep the maintenance completion hook as a secondary trigger for manual recovery only.
   workflow_run:
-    # Re-check the International playlist after any workflow that can publish
-    # a new or changed stream/logo revision. The fingerprint gate below keeps
-    # callbacks from triggering redundant 4,000-channel probes when bytes are
-    # unchanged.
+    # Re-check after playlist writers that can add or change stream rows.
+    # Logo localization is downstream of health; do not listen to its completion
+    # or the logo/health workflow_run hooks would form a mutual callback loop.
     workflows:
       - "IPTV Playlist Update"
-      - "Playlist Logo Repair and Localization"
       - "International Channel Discovery"
     types: [completed]
     branches: [main]

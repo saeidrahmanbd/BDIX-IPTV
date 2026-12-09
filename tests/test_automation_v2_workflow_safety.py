@@ -52,6 +52,16 @@ class WorkflowSafetyTests(unittest.TestCase):
         self.assertIn("contents: read", source)
         self.assertNotIn("contents: write", source)
 
+    def test_logo_and_health_workflow_run_hooks_are_acyclic(self):
+        logo = workflow_text("playlist-logo-localization.yml")
+        health = workflow_text("international-stream-health.yml")
+        logo_block = logo.split("  workflow_run:", 1)[1].split("  schedule:", 1)[0]
+        health_block = health.split("  workflow_run:", 1)[1].split("  workflow_dispatch:", 1)[0]
+        # Health may trigger downstream logo localization, but logo-only changes
+        # must never trigger another health probe.
+        self.assertIn("International Stream Health", logo_block)
+        self.assertNotIn("Playlist Logo Repair and Localization", health_block)
+
     def test_candidate_bundle_has_no_production_push_or_pull_request_authority(self):
         source = workflow_text("automation-v2-candidate-bundle.yml")
         runner = (ROOT / "scripts" / "run_automation_v2_candidate_bundle.py").read_text(encoding="utf-8")
