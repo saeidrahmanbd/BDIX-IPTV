@@ -1193,7 +1193,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
     def test_epg_watchdog_ignores_successful_pre_schedule_refresh(self):
         midnight_push = {
             "id": 170, "event": "push", "status": "completed", "conclusion": "success",
-            "created_at": "2026-11-07T00:06:00Z",  # 06:06 Dhaka, before the 06:07 cron
+            "created_at": "2026-11-07T00:06:00Z",  # 06:06 Dhaka, before the 06:08 cron
             "jobs": [{
                 "name": "refresh", "status": "completed", "conclusion": "success",
                 "steps": [{
@@ -1871,12 +1871,12 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertEqual(len(dispatched), 5)
 
     def test_epg_watchdog_accepts_on_time_scheduled_refresh_at_the_cron_minute(self):
-        # epg-refresh.yml is scheduled for 06:07 Dhaka (00:07 UTC). An on-time
+        # epg-refresh.yml is scheduled for 06:08 Dhaka (00:07 UTC). An on-time
         # run must satisfy the daily obligation, otherwise the 06:45
         # checkpoint would dispatch a redundant second publication.
         on_time = {
             "id": 173, "event": "schedule", "status": "completed", "conclusion": "success",
-            "created_at": "2026-11-07T00:07:00Z",
+            "created_at": "2026-11-07T00:08:00Z",
             "jobs": [{
                 "name": "refresh", "status": "completed", "conclusion": "success",
                 "steps": [{

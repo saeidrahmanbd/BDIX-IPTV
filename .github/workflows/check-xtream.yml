@@ -14,7 +14,7 @@ on:
       - ".github/workflows/check-xtream.yml"
       - "xtream-main/**"
   schedule:
-    - cron: "30 0 * * *" # 06:30 Asia/Dhaka (UTC+6); playlist/deploy changes also trigger checks
+    - cron: "31 0 * * *" # 06:31 Asia/Dhaka (UTC+6); playlist/deploy changes also trigger checks
   workflow_dispatch:
     inputs:
       watchdog_recovery:

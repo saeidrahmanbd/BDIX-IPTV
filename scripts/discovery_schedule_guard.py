@@ -74,8 +74,8 @@ DEFER_WHILE_WRITERS_ACTIVE = {
 }
 # Earliest Bangladesh-local creation time of an EPG run that counts as the
 # daily publication. Keep in step with the cron in .github/workflows/epg-refresh.yml
-# ('7 0 * * *' UTC == 06:07 Asia/Dhaka); tests assert the two agree.
-EPG_DAILY_REFRESH_LOCAL = (6, 7)
+# ('8 0 * * *' UTC == 06:08 Asia/Dhaka); tests assert the two agree.
+EPG_DAILY_REFRESH_LOCAL = (6, 8)
 
 
 def recovery_is_due(workflow_file: str, now: datetime | None = None) -> bool:
@@ -366,7 +366,7 @@ def watchdog_run_blocks_retry(
 ) -> bool:
     """Decide whether a completed run satisfies the watchdog's daily obligation.
 
-    EPG's canonical daily refresh is scheduled for 06:07 Asia/Dhaka
+    EPG's canonical daily refresh is scheduled for 06:08 Asia/Dhaka
     (``epg-refresh.yml`` cron ``7 0 * * *``), after the playlist writers.
     Active runs still block overlapping dispatches; successful EPG runs
     created at/after EPG_DAILY_REFRESH_LOCAL satisfy the daily obligation.
@@ -484,7 +484,7 @@ def should_current_run_execute(
         )
         return not any(owner_check(run, client, workflow_file) for run in prior_scheduled)
 
-    # EPG has a fixed 06:07 Asia/Dhaka daily refresh, after playlist maintenance.
+    # EPG has a fixed 06:08 Asia/Dhaka daily refresh, after playlist maintenance.
     # Same-day runs are deduplicated by their input revision.
     if workflow_file == "epg-refresh.yml":
         scheduled_others = sorted(

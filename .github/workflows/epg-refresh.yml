@@ -35,7 +35,7 @@ on:
       - scripts/generate_dashboard.py
       - tests/test_*epg*.py
   schedule:
-    - cron: '7 0 * * *' # 06:07 Asia/Dhaka, after the daily playlist writers
+    - cron: '8 0 * * *' # 06:08 Asia/Dhaka, after the daily playlist writers
   # Actions-token commits do not trigger push workflows. Rebuild after both
   # production writers finish so the guide and its fingerprints use final M3Us.
   workflow_run:

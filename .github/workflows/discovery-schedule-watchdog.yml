@@ -28,18 +28,18 @@ on:
   # scheduler) needs a way to run the same idempotent check without a code push.
   workflow_dispatch:
   schedule:
-    - cron: '23 23 * * *'  # 05:23 early discovery checkpoint
-    - cron: '37 23 * * *'  # 05:37 discovery recovery
-    - cron: '53 23 * * *'  # 05:53 logo recovery
-    - cron: '8 0 * * *'    # 06:08 International health recovery
-    - cron: '23 0 * * *'   # 06:23 maintenance recovery
-    - cron: '38 0 * * *'   # 06:38 EPG recovery
-    - cron: '53 0 * * *'   # 06:53 final recovery checkpoint
-    - cron: '3 1 * * *'    # 07:03 last early checkpoint
-    - cron: '23 1 * * *'   # 07:23 independent morning recovery
-    - cron: '23 2 * * *'   # 08:23 independent morning recovery
-    - cron: '23 3 * * *'   # 09:23 independent morning recovery
-    - cron: '23 4 * * *'   # 10:23 final recovery checkpoint
+    - cron: '24 23 * * *'  # 05:23 early discovery checkpoint
+    - cron: '38 23 * * *'  # 05:37 discovery recovery
+    - cron: '54 23 * * *'  # 05:53 logo recovery
+    - cron: '9 0 * * *'    # 06:08 International health recovery
+    - cron: '24 0 * * *'   # 06:23 maintenance recovery
+    - cron: '39 0 * * *'   # 06:38 EPG recovery
+    - cron: '54 0 * * *'   # 06:53 final recovery checkpoint
+    - cron: '4 1 * * *'    # 07:03 last early checkpoint
+    - cron: '24 1 * * *'   # 07:23 independent morning recovery
+    - cron: '24 2 * * *'   # 08:23 independent morning recovery
+    - cron: '24 3 * * *'   # 09:23 independent morning recovery
+    - cron: '24 4 * * *'   # 10:23 final recovery checkpoint
 
 permissions:
   actions: write
