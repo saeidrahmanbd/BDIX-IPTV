@@ -2042,6 +2042,8 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertIsNotNone(concurrency)
         self.assertIn("cancel-in-progress: false", concurrency.group(1))
         self.assertNotIn("queue: max", concurrency.group(1))
+        self.assertNotIn("Cancel superseded queued EPG callbacks", source)
+        self.assertNotIn("gh api --paginate", source)
 
         callback = re.search(r"(?ms)^  workflow_run:\n(.*?)(?=^  workflow_dispatch:|^jobs:)", source)
         self.assertIsNotNone(callback)
