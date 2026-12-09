@@ -60,7 +60,7 @@ class MaintenanceReportOrderTests(unittest.TestCase):
     def test_epg_report_writer_does_not_hold_playlist_lock(self):
         source = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
         top_level, refresh_job = source.split("\njobs:", 1)
-        self.assertIn("group: epg-refresh-run-v1", top_level)
+        self.assertIn("group: epg-refresh-run-v2", top_level)
         self.assertIn("cancel-in-progress: false", top_level)
         self.assertIn("queue: max", top_level)
         self.assertNotIn("group: iptv-playlist-main-writer-v5", refresh_job)
@@ -69,7 +69,7 @@ class MaintenanceReportOrderTests(unittest.TestCase):
     def test_guarded_workflows_serialize_the_full_run_before_daily_deduplication(self):
         expected = {
             "new-channel-discovery.yml": "iptv-new-channel-discovery-run-v1",
-            "epg-refresh.yml": "epg-refresh-run-v1",
+            "epg-refresh.yml": "epg-refresh-run-v2",
         }
         for filename, group in expected.items():
             source = (ROOT / ".github" / "workflows" / filename).read_text(encoding="utf-8")
