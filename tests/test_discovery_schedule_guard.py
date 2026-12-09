@@ -2038,12 +2038,12 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         import re
 
         source = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
-        concurrency = re.search(r"(?ms)^concurrency:\\n(.*?)(?=^on:)", source)
+        concurrency = re.search(r"(?ms)^concurrency:\n(.*?)(?=^on:)", source)
         self.assertIsNotNone(concurrency)
         self.assertIn("cancel-in-progress: false", concurrency.group(1))
         self.assertNotIn("queue: max", concurrency.group(1))
 
-        callback = re.search(r"(?ms)^  workflow_run:\\n(.*?)(?=^  workflow_dispatch:|^jobs:)", source)
+        callback = re.search(r"(?ms)^  workflow_run:\n(.*?)(?=^  workflow_dispatch:|^jobs:)", source)
         self.assertIsNotNone(callback)
         self.assertIn('"IPTV Playlist Update"', callback.group(1))
         for redundant_source in (
