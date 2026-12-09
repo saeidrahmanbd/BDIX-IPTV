@@ -6,14 +6,12 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 # Manual dispatch remains available for an owner-requested immediate rebuild.
 # Do not trigger XMLTV generation for every playlist/report/logo push.
 
-# Serialize EPG builds without cancelling an active publication. The v2 group
-# isolates the stale v1 callback backlog; the latest push refresh safely cancels
-# only older queued workflow_run callbacks after confirming their SHA is an ancestor.
-# Keep queue:max so out-of-order callbacks cannot replace a newer input revision.
+# Serialize EPG builds without cancelling an active publication. Keep one
+# active run and one newest pending run; the superseded guard rechecks main and
+# validates both playlist fingerprints before any XMLTV publication.
 concurrency:
   group: epg-refresh-run-v2
   cancel-in-progress: false
-  queue: max
 
 on:
   push:
@@ -36,15 +34,12 @@ on:
       - tests/test_*epg*.py
   schedule:
     - cron: '8 0 * * *' # 06:08 Asia/Dhaka, after the daily playlist writers
-  # Actions-token commits do not trigger push workflows. Rebuild after both
-  # production writers finish so the guide and its fingerprints use final M3Us.
+  # Maintenance is the serialized final playlist writer after discovery,
+  # health and logo updates. Listen only to its completion to avoid redundant
+  # callbacks from every upstream workflow and the resulting deployment fan-out.
   workflow_run:
     workflows:
       - "IPTV Playlist Update"
-      - "IPTV New Channel Discovery"
-      - "International Channel Discovery"
-      - "International Stream Health"
-      - "Playlist Logo Repair and Localization"
     types: [completed]
     branches: [main]
   workflow_dispatch:
