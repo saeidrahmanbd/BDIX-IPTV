@@ -699,7 +699,9 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
     def test_international_health_writer_cannot_bypass_daily_guard_on_push(self):
         workflow = (ROOT / ".github" / "workflows" / "international-stream-health.yml").read_text(encoding="utf-8")
         check_section = workflow.split("  check:", 1)[1].split("    steps:", 1)[0]
-        self.assertIn("if: needs.daily_guard.outputs.should_run == 'true'", check_section)
+        normalized_check = " ".join(check_section.split())
+        self.assertIn("if: >- needs.daily_guard.outputs.should_run == 'true' &&", normalized_check)
+        self.assertIn("github.event_name != 'push'", normalized_check)
         self.assertNotIn("|| github.event_name == 'push'", check_section)
 
     def test_watchdog_push_triggers_on_discovery_workflow_changes(self):
