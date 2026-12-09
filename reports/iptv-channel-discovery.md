@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-12-08T15:00:28+06:00** (Asia/Dhaka)
+Generated: **2026-12-09T08:22:13+06:00** (Asia/Dhaka)
 
 - Sources: Bangladesh + India + Pakistan iptv-org country feeds
 - **Discovery scope: Bangladesh, India and Pakistan. Candidate country must resolve from corroborated ID, source-feed and declared-country evidence; conflicting or unresolved country evidence is held out of automatic queues.**
@@ -13,7 +13,7 @@ Generated: **2026-12-08T15:00:28+06:00** (Asia/Dhaka)
 - Only new candidates are appended to the two discovery queues; every existing playlist entry remains unchanged.
 - New channels: **0**
 - New backups: **2**
-- Rejected/held candidates: **968**
+- Rejected/held candidates: **969**
 - Country metadata, channel IDs, language and logos are advisory at this stage; retain uncertain values for owner review and repair later.
 
 ## Rejection reasons
@@ -29,7 +29,7 @@ Generated: **2026-12-08T15:00:28+06:00** (Asia/Dhaka)
 - channel has mixed or ambiguous genre signals: 2
 - duplicate channel identity already staged in a discovery queue: 2
 - duplicate stream URL: 302
-- genre is not positively verified as an eligible category: 82
+- genre is not positively verified as an eligible category: 83
 - known Indian prohibited MH One Prime channel is prohibited: 1
 - known Indian prohibited brand/category is prohibited: 9
 - non-Islamic religious channel is prohibited: 34
@@ -54,7 +54,7 @@ Generated: **2026-12-08T15:00:28+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-12-08T15:00:29+06:00
+- Run timestamp: 2026-12-09T08:22:17+06:00
 - Mode: iptv
 - New discovery entries probed: 2
 - Verified live media responses: 0
@@ -76,7 +76,7 @@ Generated: **2026-12-08T15:00:28+06:00** (Asia/Dhaka)
 
 ## Final validation
 
-- Run timestamp: 2026-12-08T15:00:30+06:00
+- Run timestamp: 2026-12-09T08:22:18+06:00
 - Validation status: PASS
 - New manual-review candidates retained: 0
 - New malformed EXTINF/URL pairs: 0
