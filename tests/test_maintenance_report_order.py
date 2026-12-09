@@ -286,10 +286,13 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         epg = (root / "epg-refresh.yml").read_text(encoding="utf-8")
         self.assertIn("workflow_run:", epg)
         self.assertIn('"IPTV Playlist Update"', epg)
-        self.assertIn('"IPTV New Channel Discovery"', epg)
-        self.assertIn('"International Channel Discovery"', epg)
-        self.assertIn('"International Stream Health"', epg)
-        self.assertIn('"Playlist Logo Repair and Localization"', epg)
+        for redundant_source in (
+            '"IPTV New Channel Discovery"',
+            '"International Channel Discovery"',
+            '"International Stream Health"',
+            '"Playlist Logo Repair and Localization"',
+        ):
+            self.assertNotIn(redundant_source, epg)
         self.assertIn("needs.daily_guard.outputs.should_run == 'true'", epg)
         self.assertIn("github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'", epg)
 
