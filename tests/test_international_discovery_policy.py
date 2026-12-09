@@ -1050,10 +1050,10 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             playlist = root / "International-Playlist.m3u"
             baseline = root / "before.m3u"
             registry = intl_validator.group_order_policy.load_order()
-            header = "\\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
-                                 "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\\n"
-            review = '#EXTINF:-1 tvg-id="same.movie.us" tvg-name="Same Movie" tvg-country="US" group-title="Review",Same Movie\\nhttps://example.org/review.m3u8\\n'
-            queued = '#EXTINF:-1 tvg-id="same.movie.us" tvg-name="Same Movie" tvg-country="US" tvg-content="Movies" group-title="New Channels",Same Movie\\nhttps://example.org/queued.m3u8\\n'
+            header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
+                                 "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
+            review = '#EXTINF:-1 tvg-id="same.movie.us" tvg-name="Same Movie" tvg-country="US" group-title="Review",Same Movie\nhttps://example.org/review.m3u8\n'
+            queued = '#EXTINF:-1 tvg-id="same.movie.us" tvg-name="Same Movie" tvg-country="US" tvg-content="Movies" group-title="New Channels",Same Movie\nhttps://example.org/queued.m3u8\n'
             content = header + review + queued
             baseline.write_text(content, encoding="utf-8")
             playlist.write_text(content, encoding="utf-8")
@@ -1068,10 +1068,10 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             playlist = root / "International-Playlist.m3u"
             baseline = root / "before.m3u"
             registry = intl_validator.group_order_policy.load_order()
-            header = "\\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
-                                 "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\\n"
-            review = '#EXTINF:-1 tvg-id="review.music.us" tvg-name="Review Music" tvg-country="US" group-title="Review",Review Music\\nhttps://example.org/review.m3u8\\n'
-            queued = '#EXTINF:-1 tvg-id="review.music.us" tvg-name="Review Music" tvg-country="US" tvg-content="Music" group-title="New Backups",Review Music\\nhttps://example.org/alternate.m3u8\\n'
+            header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
+                                 "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
+            review = '#EXTINF:-1 tvg-id="review.music.us" tvg-name="Review Music" tvg-country="US" group-title="Review",Review Music\nhttps://example.org/review.m3u8\n'
+            queued = '#EXTINF:-1 tvg-id="review.music.us" tvg-name="Review Music" tvg-country="US" tvg-content="Music" group-title="New Backups",Review Music\nhttps://example.org/alternate.m3u8\n'
             content = header + review + queued
             baseline.write_text(content, encoding="utf-8")
             playlist.write_text(content, encoding="utf-8")
