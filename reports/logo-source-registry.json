@@ -10028,5 +10028,15 @@
     "status": "third_party_verified",
     "source_url": "https://riahstudio.github.io/riah-tv/logo-512.png",
     "notes": "IPTV-org exact ID: RiahTV.us IPTV-org public logo dataset Source page: https://riahstudio.github.io/riah-tv/logo-512.png"
+  },
+  "International-Playlist.m3u|CelebTVUK.uk@HD|Celeb TV UK (1080p)|logos/celeb-tv-uk-12cb2a94c10df05c4119.png": {
+    "status": "third_party_verified",
+    "source_url": "https://phil.rocks/wp-content/uploads/2026/12/Logo-transparent1.png",
+    "notes": "IPTV-org exact ID: CelebTVUK.uk IPTV-org public logo dataset Source page: https://phil.rocks/wp-content/uploads/2026/12/Logo-transparent1.png"
+  },
+  "International-Playlist.m3u|ClublandTV.uk@SD|Clubland TV (576i)|logos/clubland-tv-576i-2d6f410c0f8b839972c7.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Clubland_TV_Logo_2022.svg/960px-Clubland_TV_Logo_2022.svg.png",
+    "notes": "IPTV-org exact ID: ClublandTV.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Clubland_TV_Logo_2022.svg/960px-Clubland_TV_Logo_2022.svg.png"
   }
 }

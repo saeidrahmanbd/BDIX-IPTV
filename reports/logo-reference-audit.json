@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5635,
-  "all_explicitly_referenced_logo_files": 2956,
-  "runtime_referenced_logo_files": 2954,
-  "playlist_referenced_logo_files": 2877,
+  "logo_image_files": 5637,
+  "all_explicitly_referenced_logo_files": 2958,
+  "runtime_referenced_logo_files": 2956,
+  "playlist_referenced_logo_files": 2878,
   "apparently_unreferenced_by_any_text_file": 2679,
   "apparently_unreferenced_by_runtime_sources": 2681,
   "missing_explicit_logo_targets": [
@@ -13304,7 +13304,6 @@
     ],
     "logos/ccv.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cdn-deportes-dc6a48f41c.png": [
@@ -13315,6 +13314,10 @@
     "logos/ceacom-tv-0e4b08d706a12de51b6e.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/celeb-tv-uk-12cb2a94c10df05c4119.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/celestial-movies-ed30baf6b6d7f3161498.png": [
@@ -13881,6 +13884,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/clubland-tv-576i-2d6f410c0f8b839972c7.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/cmc-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -14144,6 +14151,7 @@
     ],
     "logos/ctv-india-962e9951b95522be8f59.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cumbia-mix-532fc42401.png": [
@@ -21585,7 +21593,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/sqala-tv-1080p-d174c17569.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sristi-tv-772e078ab196764d315f.png": [
@@ -27146,7 +27153,6 @@
     ],
     "logos/ccv.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cdn-deportes-dc6a48f41c.png": [
@@ -27157,6 +27163,10 @@
     "logos/ceacom-tv-0e4b08d706a12de51b6e.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/celeb-tv-uk-12cb2a94c10df05c4119.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/celestial-movies-ed30baf6b6d7f3161498.png": [
@@ -27724,6 +27734,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/clubland-tv-576i-2d6f410c0f8b839972c7.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/cmc-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -27989,6 +28003,7 @@
     ],
     "logos/ctv-india-962e9951b95522be8f59.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cumbia-mix-532fc42401.png": [
@@ -35466,7 +35481,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/sqala-tv-1080p-d174c17569.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sristi-tv-772e078ab196764d315f.png": [
