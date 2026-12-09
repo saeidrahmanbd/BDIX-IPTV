@@ -91,11 +91,11 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         ]
         index = discovery.existing_primary_index(blocks)
         self.assertEqual(
-            discovery.discovery_queue_target(bool(discovery.matching_identity_records(index, {"tvg-id": "review.movie.us"}, "Review Movie")),
+            discovery.discovery_queue_target(bool(discovery.matching_identity_records(index, {"tvg-id": "review.movie.us"}, "Review Movie"))),
             "New Backups",
         )
         self.assertEqual(
-            discovery.discovery_queue_target(bool(discovery.matching_identity_records(index, {"tvg-id": "first.time.us"}, "First Time")),
+            discovery.discovery_queue_target(bool(discovery.matching_identity_records(index, {"tvg-id": "first.time.us"}, "First Time"))),
             "New Channels",
         )
 
