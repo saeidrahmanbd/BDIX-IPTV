@@ -848,10 +848,20 @@ def wait_for_epg_runs_to_settle(
     from a guard-only no-op.
     """
     def active_today(items):
-        return [
-            run for run in runs_for_date(items, target_date)
-            if str(run.get("status") or "").casefold() != "completed"
-        ]
+        active = []
+        for run in runs_for_date(items, target_date):
+            status = str(run.get("status") or "").casefold()
+            # A workflow_run callback can sit in GitHub's concurrency queue as
+            # pending/queued without ever creating a job. It is not an active
+            # EPG build and must not hold watchdog recovery hostage. Preserve
+            # in-progress/waiting runs while GitHub is still materializing jobs;
+            # for queued/pending events, require the real refresh job (or a
+            # schedule/manual/push event that has reserved the production slot).
+            if status in {"in_progress", "waiting"} or is_active_production_run(
+                run, client, "epg-refresh.yml"
+            ):
+                active.append(run)
+        return active
 
     active = active_today(runs)
     for poll in range(max_polls):
