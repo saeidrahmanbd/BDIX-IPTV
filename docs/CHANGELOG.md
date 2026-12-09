@@ -16,23 +16,18 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 - Duplicate URL occurrences removed: **0**
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-08 — `International-Playlist.m3u`
+### 2026-12-09 — `International-Playlist.m3u`
 
-- New channel identities: **6**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **9 / 0**
+- New channel identities: **0**
+- Channel identities removed: **1**
+- Stream URLs added / removed: **0 / 1**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **6**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Added channel identities (up to 10):
-- 7 RadioVisione (720p)
-- KCM
-- Kinoman (576p)
-- Tvoye Kino Action
-- Tvoye Kino Hit
-- Tvoye Kino Relax
+Removed channel identities (up to 10):
+- Vantage Xmas
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
