@@ -1447,7 +1447,48 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         self.assertIn("github.event_name != 'push'", iptv_workflow)
         self.assertIn("github.event_name != 'push'", international_workflow)
         self.assertIn("github.event_name != 'push'", health_workflow)
-        self.assertIn("github.event_name != 'workflow_run'", health_workflow)
+        # Health deliberately accepts successful writer-completion callbacks;
+        # the daily guard and revision fingerprint prevent duplicate probes.
+        self.assertIn("workflow_run:", health_workflow)
+        self.assertIn("types: [completed]", health_workflow)
+        self.assertIn("needs.daily_guard.outputs.should_run == 'true'", health_workflow)
+        self.assertIn("Check whether this queued health revision is current", health_workflow)
+
+    def test_backup_identity_matches_quality_and_region_variants(self):
+        from discover_bd_in_new_queues import channel_identity_keys
+
+        # FGN has the same canonical ID with and without the @SD rendition suffix.
+        primary_fgn = {"tvg-id": "FGNChannel.in", "channel-id": "FGNChannel.in"}
+        backup_fgn = {"tvg-id": "FGNChannel.in@SD"}
+        self.assertTrue(channel_identity_keys(primary_fgn, "FGN Channel") &
+                        channel_identity_keys(backup_fgn, "FGN Channel (360p)"))
+
+        # Minimax Pakistan is an alternate regional feed of the curated Minimax identity.
+        primary_minimax = {"tvg-id": "custom.minimax", "channel-id": "custom.minimax"}
+        backup_minimax = {"tvg-id": "Minimax.pk@SD"}
+        self.assertTrue(channel_identity_keys(primary_minimax, "Minimax") &
+                        channel_identity_keys(backup_minimax, "Minimax (Pakistan) (360p)"))
+
+    def test_current_iptv_new_backups_all_match_a_represented_primary(self):
+        from discover_bd_in_new_queues import channel_identity_keys
+
+        playlist = (Path(__file__).resolve().parents[1] / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
+        rows = parse_bd_playlist(playlist)
+        queue_groups = {"new channels", "new backup", "new backups"}
+        excluded_primary_groups = queue_groups | {"backup", "review", "not playing", "adult", "test"}
+        represented = [
+            channel_identity_keys(attrs, name)
+            for attrs, name, _url in rows
+            if (attrs.get("group-title") or "").strip().casefold() not in excluded_primary_groups
+        ]
+        new_backups = [
+            (attrs, name) for attrs, name, _url in rows
+            if (attrs.get("group-title") or "").strip().casefold() == "new backups"
+        ]
+        for attrs, name in new_backups:
+            keys = channel_identity_keys(attrs, name)
+            self.assertTrue(any(keys & primary for primary in represented),
+                            msg=f"New Backups row lacks a represented identity: {name}")
 
     def test_international_probe_excludes_inconclusive_new_candidate_instead_of_review(self):
         import tempfile
