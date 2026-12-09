@@ -1452,6 +1452,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         self.assertIn("workflow_run:", health_workflow)
         self.assertIn("types: [completed]", health_workflow)
         self.assertIn("needs.daily_guard.outputs.should_run == 'true'", health_workflow)
+        normalized_health_workflow = " ".join(health_workflow.split())
+        self.assertIn("if: >- needs.daily_guard.outputs.should_run == 'true' &&", normalized_health_workflow)
         self.assertIn("Check whether this queued health revision is current", health_workflow)
 
     def test_backup_identity_matches_quality_and_region_variants(self):
