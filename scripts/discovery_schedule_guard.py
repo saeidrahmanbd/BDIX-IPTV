@@ -171,11 +171,13 @@ def is_active_production_run(
     # job is skipped (for example, a push event whose job-level condition is
     # false). Such a run must not suppress watchdog recovery. Inspect the
     # workflow's required job for every event type, not only workflow_run.
-    jobs = (
-        client.workflow_run_jobs(int(run["id"]), refresh=refresh_jobs)
-        if client is not None and hasattr(client, "workflow_run_jobs") and run.get("id") is not None
-        else run.get("jobs", [])
-    )
+    if client is not None and hasattr(client, "workflow_run_jobs") and run.get("id") is not None:
+        jobs = (
+            client.workflow_run_jobs(int(run["id"]), refresh=True)
+            if refresh_jobs else client.workflow_run_jobs(int(run["id"]))
+        )
+    else:
+        jobs = run.get("jobs", [])
     jobs = jobs if isinstance(jobs, list) else []
     # During GitHub indexing, an in-progress run can briefly have no job rows.
     # Fail closed and reserve the writer slot until a fresh jobs snapshot exists.
@@ -922,7 +924,7 @@ def watchdog_dispatch_count(
 def active_blocking_writer(client, workflow_file: str, target_date: date) -> str | None:
     """Return the first writer workflow with a queued/running run today, if this workflow defers to writers."""
     for writer in DEFER_WHILE_WRITERS_ACTIVE.get(workflow_file, ()):
-        for run in runs_for_date(client.workflow_runs(writer, target_date, refresh=True), target_date):
+        for run in runs_for_date(client.workflow_runs(writer, target_date), target_date):
             if is_active_production_run(run, client, writer):
                 return writer
     return None
@@ -936,9 +938,7 @@ def _recover_workflow(
         hour, minute = RECOVERY_AFTER_LOCAL[workflow_file]
         print(f"Recovery deferred for {workflow_file} until {hour:02d}:{minute:02d} Asia/Dhaka.")
         return
-    # Recovery decisions must use a fresh same-day snapshot, not a list cached
-    # by an earlier writer/guard check in this watchdog process.
-    runs = client.workflow_runs(workflow_file, target_date, refresh=True)
+    runs = client.workflow_runs(workflow_file, target_date)
     if workflow_file == "epg-refresh.yml":
         runs = wait_for_epg_runs_to_settle(client, target_date, runs)
     todays = runs_for_date(runs, target_date)
