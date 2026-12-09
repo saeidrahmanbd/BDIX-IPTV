@@ -1086,6 +1086,28 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             workflow_file="playlist-logo-localization.yml",
         ))
 
+    def test_epg_watchdog_ignores_queued_workflow_run_callbacks_without_jobs(self):
+        queued = {
+            "id": 179, "event": "workflow_run", "status": "pending", "conclusion": None,
+            "created_at": "2026-11-07T00:20:00Z",
+        }
+
+        class FakeClient:
+            def __init__(self):
+                self.calls = 0
+
+            def workflow_runs(self, workflow_file, target_date=None):
+                self.calls += 1
+                return [queued]
+
+        client = FakeClient()
+        settled = guard.wait_for_epg_runs_to_settle(
+            client, self.today, [queued], max_polls=2, poll_interval=0,
+            sleep_fn=lambda _seconds: self.fail("queued callback must not delay recovery"),
+        )
+        self.assertEqual(client.calls, 0)
+        self.assertEqual(settled, [queued])
+
     def test_epg_watchdog_waits_for_active_guard_only_run_then_recovers(self):
         active = {
             "id": 180, "event": "workflow_run", "status": "in_progress", "conclusion": None,
