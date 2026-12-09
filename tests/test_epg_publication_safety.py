@@ -106,9 +106,9 @@ class EPGPublicationSafetyTests(unittest.TestCase):
         self.assertNotIn("queue: max", top_level)
         self.assertNotIn("group: iptv-playlist-main-writer-v5", refresh_job)
         self.assertNotIn("queue: max", refresh_job)
-        self.assertIn("Cancel superseded queued EPG callbacks", refresh)
-        self.assertIn('and .event == "workflow_run"', refresh)
-        self.assertIn('git merge-base --is-ancestor "$run_sha" "$GITHUB_SHA"', refresh)
+        self.assertNotIn("Cancel superseded queued EPG callbacks", refresh)
+        self.assertNotIn("gh api --paginate", refresh)
+        self.assertNotIn("gh api --method POST", refresh)
         self.assertIn("validate_report_freshness.py --mode epg", refresh_job)
         self.assertGreater(
             refresh.rfind("python scripts/validate_report_freshness.py --mode epg"),
