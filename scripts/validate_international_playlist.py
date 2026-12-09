@@ -245,6 +245,10 @@ def main(argv=None):
             raise SystemExit("Pre-health threshold baseline contains no channel entries.")
 
     new_pair_counts = baseline_pairs.copy()
+    # Baseline-aware identity index includes every existing group, including
+    # Backup, Review and both queues. Legacy overlaps are not rewritten here,
+    # but new rows cannot introduce additional cross-group duplicates.
+    known_identity_index = discovery.existing_primary_index(baseline_blocks) if args.baseline else {}
 
     urls, groups_seen, group_set = [], [], set()
     closed_groups, last_group = set(), ""
@@ -285,22 +289,35 @@ def main(argv=None):
             stream_for_policy = next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
             if not discovery.safe_url(stream_for_policy):
                 raise SystemExit(f"New International discovery row has an unsafe or tokenized URL: {name!r}.")
-            if group_key == "new backups":
-                represented = discovery.existing_primary_index(blocks)
-                if discovery.norm(name) not in represented:
-                    raise SystemExit(f"New Backups stream has no represented primary identity: {name!r}.")
-            elif group_key == "new channels":
-                target, reason, code = new_discovery_policy_result(a, name)
-                if target is None:
-                    raise SystemExit(f"New International channel violates discovery policy: {name!r} ({reason or 'not eligible'}).")
-                genre = discovery.infer_genre({**a, "group-title": "International"}, name)
-                declared = (a.get("tvg-content") or "").strip()
-                if declared.casefold() != genre.casefold():
-                    raise SystemExit(f"New International channel must declare verified tvg-content={genre}: {name!r}.")
-                if code not in discovery.ISO_CODES:
-                    raise SystemExit(f"New International channel has unknown country evidence: {name!r}.")
-            else:
+            if group_key not in {"new channels", "new backups"}:
                 raise SystemExit(f"New International discovery row must use New Channels/New Backups: {group!r} ({name}).")
+            target, reason, code = new_discovery_policy_result(a, name)
+            if target is None:
+                raise SystemExit(f"New International queue row violates worldwide Movies/Music policy: {name!r} ({reason or 'not eligible'}).")
+            genre = discovery.infer_genre({**a, "group-title": "International"}, name)
+            declared = (a.get("tvg-content") or "").strip()
+            if genre not in {"Movies", "Music"} or declared.casefold() != genre.casefold():
+                raise SystemExit(f"New International queue row must declare verified Movies/Music tvg-content: {name!r}.")
+            if code not in discovery.ISO_CODES:
+                raise SystemExit(f"New International queue row has unknown country evidence: {name!r}.")
+            matches = discovery.matching_identity_records(known_identity_index, a, name)
+            if group_key == "new channels" and matches:
+                represented_groups = sorted({
+                    (item.get("group-title") or "").strip() or "(missing group)"
+                    for item in matches
+                })
+                raise SystemExit(
+                    f"New Channels identity already exists in another International group: "
+                    f"{name!r} ({', '.join(represented_groups)}); use New Backups only for a verified alternate."
+                )
+            if group_key == "new backups":
+                if not matches:
+                    raise SystemExit(f"New Backups stream has no represented International identity: {name!r}.")
+                if any((item.get("group-title") or "").strip().casefold() in {"adult", "test"}
+                       for item in matches):
+                    raise SystemExit(f"New Backups stream conflicts with protected Adult/Test identity: {name!r}.")
+            for identity_key in discovery.identity_index_keys(a, name):
+                known_identity_index.setdefault(identity_key, []).append(a)
             genre_issue = genre_group_policy_error(a, name, group)
             if genre_issue:
                 raise SystemExit(
