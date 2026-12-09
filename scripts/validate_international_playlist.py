@@ -220,6 +220,55 @@ def main(argv=None):
         if current is not None:
             baseline_blocks.append(current)
         baseline_pairs = Counter(tuple(block) for block in baseline_blocks)
+        # Existing New Channels must be first-time identities across the entire
+        # playlist. Existing New Backups must match a represented identity in
+        # a non-New-Backups group. Legacy violations are blocked, not silently
+        # moved or deleted by discovery.
+        queue_groups = {"new channels", "new backups"}
+        baseline_nonqueue = [
+            block for block in baseline_blocks
+            if (attrs(block[0]).get("group-title") or "").strip().casefold() not in queue_groups
+        ]
+        baseline_represented = discovery.existing_primary_index(baseline_nonqueue)
+        baseline_new_channels_index = {}
+        for baseline_block in baseline_blocks:
+            baseline_attrs = attrs(baseline_block[0])
+            baseline_name = (baseline_attrs.get("tvg-name") or baseline_block[0].rsplit(",", 1)[-1]).strip()
+            baseline_group = (baseline_attrs.get("group-title") or "").strip().casefold()
+            if baseline_group == "new channels":
+                matches = discovery.matching_identity_records(
+                    baseline_represented, baseline_attrs, baseline_name
+                ) + discovery.matching_identity_records(
+                    baseline_new_channels_index, baseline_attrs, baseline_name
+                )
+                if matches:
+                    groups = sorted({
+                        (item.get("group-title") or "").strip() or "(missing group)"
+                        for item in matches
+                    })
+                    raise SystemExit(
+                        f"Existing New Channels identity overlaps another International group: "
+                        f"{baseline_name!r} ({', '.join(groups)}); owner reconciliation is required."
+                    )
+                for identity_key in discovery.identity_index_keys(baseline_attrs, baseline_name):
+                    baseline_new_channels_index.setdefault(identity_key, []).append(baseline_attrs)
+            elif baseline_group == "new backups":
+                matches = discovery.matching_identity_records(
+                    baseline_represented, baseline_attrs, baseline_name
+                ) + discovery.matching_identity_records(
+                    baseline_new_channels_index, baseline_attrs, baseline_name
+                )
+                if not matches:
+                    raise SystemExit(
+                        f"Existing New Backups identity has no represented International row: "
+                        f"{baseline_name!r}; owner reconciliation is required."
+                    )
+                if any((item.get("group-title") or "").strip().casefold() in {"adult", "test"}
+                       for item in matches):
+                    raise SystemExit(
+                        f"Existing New Backups identity conflicts with protected Adult/Test content: "
+                        f"{baseline_name!r}; owner reconciliation is required."
+                    )
         current_pairs = Counter(tuple(block) for block in blocks)
         # Discovery may insert queue rows, but existing blocks stay byte-for-byte and in relative order.
         current_cursor = iter(tuple(block) for block in blocks)
