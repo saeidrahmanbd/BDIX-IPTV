@@ -273,7 +273,7 @@ SOURCES = [
     "https://iptv-epg.org/files/epg-pa.xml.gz",
     "https://iptv-epg.org/files/epg-py.xml.gz",
     "https://iptv-epg.org/files/epg-sg.xml.gz",
-    # Targeted FreeEPG country guides for regions represented in International-Playlist.m3u.
+    # Regional FreeEPG guides are selected from active primary-playlist territories.
     "https://free-epg.de/api/epg/at.xml.gz",
     "https://free-epg.de/api/epg/cn.xml.gz",
     "https://free-epg.de/api/epg/cr.xml.gz",
