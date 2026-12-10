@@ -25696,6 +25696,7 @@
     "logos/ananda-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -26078,7 +26079,6 @@
     "logos/atn-bangla-uk.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/atn-bangla.png": [
@@ -26111,7 +26111,6 @@
     "logos/atv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/audiokiss-1080p.png": [
@@ -26227,7 +26226,6 @@
     "logos/ayna-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ayush-tv.png": [
@@ -27216,6 +27214,7 @@
     "logos/channel-i.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/channel-s-bangladesh.png": [
@@ -35117,6 +35116,7 @@
     "logos/somoy-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
