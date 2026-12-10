@@ -2,12 +2,11 @@
 
 Generated: **2026-12-10T07:04:47+00:00**
 
-This report measures the two maintained M3U playlists included in the automated EPG pipeline. This report covers only the two maintained playlists.
+This report measures IPTV-Playlist.m3u only. International-Playlist.m3u is not an EPG input.
 
 | Playlist | Stream entries | Active unique IDs | Mapped IDs | Current/future source schedules | IDs in published guide | IDs with published schedules | No mapping | EPG header |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
 | IPTV-Playlist.m3u | 1643 | 985 | 519 | 477 | 519 | 469 | 466 | OK |
-| International-Playlist.m3u | 4170 | 2361 | 889 | 765 | 874 | 788 | 1472 | OK |
 
 ## Group coverage
 
@@ -78,8 +77,6 @@ This report measures the two maintained M3U playlists included in the automated 
 - IDs in published guide and IDs with published schedules are verified against XMLTV using the playlist's tvg-id identities; these counts are not source-provider IDs.
 - Domestic Bangladesh channels are not fuzzy-matched to similarly named Indian or foreign services. They remain unmapped until a trustworthy listing source or an exact explicit mapping can be verified.
 
+## Primary Playlist Fingerprint
 
-## Source Playlist Fingerprints
-
-- IPTV-Playlist.m3u SHA-256: **d9f6a798e3b3be41e15f753371c22f677c1012cdaade7e652de05206dc4ffcfd**
-- International-Playlist.m3u SHA-256: **6715c14c74748a287e8bd9d5c4dd029dcdfa2fd1d42018ecdb29a50bd5c9cbc6**
+This report will be regenerated for IPTV-Playlist.m3u by the primary-scoped EPG run.

@@ -16,3 +16,5 @@ Thresholds: at least 70% of valid programmes must overlap the current window, wi
 Status: **PASS**
 
 The guide contains substantial current/future schedule data and is eligible for publication.
+
+EPG input scope: IPTV-Playlist.m3u only. International-Playlist.m3u is outside the EPG generation and validation boundary.

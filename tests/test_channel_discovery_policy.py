@@ -82,8 +82,16 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             with self.subTest(channel_id=channel_id):
                 rows = [line for line in playlist.splitlines() if line.startswith("#EXTINF:") and f'tvg-id="{channel_id}"' in line]
                 primary = [line for line in rows if 'group-title="International"' in line and 'tvg-chno="' in line]
-                self.assertEqual(len(primary), 1)
-                self.assertTrue(all('group-title="Backup"' in line for line in rows if line not in primary))
+                review = [line for line in rows if 'group-title="Review"' in line]
+                if channel_id == "CNN.us":
+                    # CNN's exceptional news identity remains policy-eligible, but its
+                    # current stream is deliberately held in Review pending verification.
+                    self.assertEqual(primary, [])
+                    self.assertEqual(len(review), 1)
+                    self.assertNotIn('tvg-chno="', review[0])
+                else:
+                    self.assertEqual(len(primary), 1)
+                    self.assertTrue(all('group-title="Backup"' in line for line in rows if line not in primary))
                 attrs = {"tvg-id": channel_id, "channel-id": channel_id, "tvg-country": country, "group-title": "News"}
                 self.assertIsNone(prohibited_channel(attrs, name, iptv_discovery=True))
                 candidate, reason = evaluate("India", attrs, name, "https://example.org/news/index.m3u8")

@@ -55,7 +55,7 @@ class EPGRefreshNeededTests(unittest.TestCase):
         self.assertIn("github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'", workflow)
         self.assertIn("push:", workflow)
         self.assertIn("- IPTV-Playlist.m3u", workflow)
-        self.assertIn("- International-Playlist.m3u", workflow)
+        self.assertNotIn("- International-Playlist.m3u", workflow)
         self.assertIn("github.event_name == 'push'", workflow)
         self.assertIn("cron: '8 0 * * *'", workflow)
         self.assertIn("workflow_dispatch:", workflow)
@@ -71,6 +71,12 @@ class EPGRefreshNeededTests(unittest.TestCase):
         skip, reasons = assess_freshness(self.root, now=self.now, max_age_hours=8)
         self.assertFalse(skip)
         self.assertTrue(any("fingerprint does not match current IPTV-Playlist.m3u" in x for x in reasons))
+
+    def test_international_playlist_changes_do_not_invalidate_epg_freshness(self):
+        international = self.root / "International-Playlist.m3u"
+        international.write_text("#EXTM3U\n# unrelated change\n", encoding="utf-8")
+        skip, reasons = assess_freshness(self.root, now=self.now, max_age_hours=8)
+        self.assertTrue(skip, reasons)
 
     def test_stale_freshness_report_requires_refresh(self):
         freshness = self.root / "reports" / "epg-publish-freshness.md"

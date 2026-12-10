@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add conservative Indian EPG mappings from both maintained playlists.
+"""Add conservative Indian EPG mappings from IPTV-Playlist.m3u only.
 
 Only active Indian identities are considered, including Indian channels placed
 in the International playlist. A mapping is added or extended only when a
@@ -18,10 +18,7 @@ from pathlib import Path
 from epg_coverage import EPG_LOCKS
 from generate_epg import playlist_entry_country_code
 
-PLAYLISTS = (
-    Path("IPTV-Playlist.m3u"),
-    Path("International-Playlist.m3u"),
-)
+PLAYLISTS = (Path("IPTV-Playlist.m3u"),)
 MAPPING = Path("reports/epg-channel-mapping.csv")
 
 # New sources supplied for this repair. US feeds are intentionally omitted here;

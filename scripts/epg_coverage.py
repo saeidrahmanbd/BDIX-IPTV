@@ -273,7 +273,7 @@ SOURCES = [
     "https://iptv-epg.org/files/epg-pa.xml.gz",
     "https://iptv-epg.org/files/epg-py.xml.gz",
     "https://iptv-epg.org/files/epg-sg.xml.gz",
-    # Targeted FreeEPG country guides for regions represented in International-Playlist.m3u.
+    # Regional FreeEPG guides are selected from active primary-playlist territories.
     "https://free-epg.de/api/epg/at.xml.gz",
     "https://free-epg.de/api/epg/cn.xml.gz",
     "https://free-epg.de/api/epg/cr.xml.gz",
@@ -416,7 +416,7 @@ def parse_stamp(value):
         return dt.astimezone(timezone.utc)
     except ValueError: return None
 
-PLAYLISTS = [Path("IPTV-Playlist.m3u"), Path("International-Playlist.m3u")]
+PLAYLISTS = [PLAYLIST]  # Primary playlist only.
 INACTIVE_GROUPS = {"Backup", "Review", "Test", "Not Playing", "New Channels", "New Backups", "New Backup"}
 
 def playlist_records(path):
@@ -804,7 +804,7 @@ def source_candidate_identity_compatible(
 def main():
     channels=parse_playlist(); previous=load_previous(); source_data=[]; source_status=[]
     # Retain feeds already represented in mappings and add country-specific
-    # discovery feeds for active regions in both maintained playlists. Targeted
+    # discovery feeds for active regions in the primary maintained playlist. Targeted
     # provider and iptv-org augmentation then adds exact source identities.
     source_urls = sources_with_mapped_channels(configured_sources())
     source_data, source_status = fetch_all_sources(source_urls)
@@ -1022,7 +1022,7 @@ def main():
         "",
         f"Generated: **{datetime.now(timezone.utc).isoformat(timespec='seconds')}**",
         "",
-        "This report audits active unique channel identities across the two maintained playlists configured in the automated EPG pipeline. A source mapping is not counted as usable current/future coverage unless it has a valid programme interval and valid non-empty multilingual title data within the generator's -6-hour/+7-day window; English titles rank first, then Bengali, then other valid languages.",
+        "This report audits active unique channel identities in IPTV-Playlist.m3u only. A source mapping is not counted as usable current/future coverage unless it has a valid programme interval and valid non-empty multilingual title data within the generator's -6-hour/+7-day window; English titles rank first, then Bengali, then other valid languages.",
         f"The XMLTV guide is published at **{EPG_PUBLISHED_PATH.as_posix()}**. The published guide uses the playlist's tvg-id as the XMLTV channel ID, not the upstream provider's source ID.",
         "",
         "## Overall Coverage",
@@ -1303,11 +1303,11 @@ def main():
 
     mapping_by_id = {r["tvg_id"]: r for r in rows if r["tvg_id"]}
     report_lines = [
-        "# EPG Audit — Published Playlists",
+        "# EPG Audit — Primary IPTV Playlist",
         "",
         f"Generated: **{datetime.now(timezone.utc).isoformat(timespec='seconds')}**",
         "",
-        "This report measures the two maintained M3U playlists included in the automated EPG pipeline. This report covers only the two maintained playlists.",
+        "This report measures active channel identities from the primary IPTV playlist only.",
         "",
         "| Playlist | Stream entries | Active unique IDs | Mapped IDs | Current/future source schedules | IDs in published guide | IDs with published schedules | No mapping | EPG header |",
         "|---|---:|---:|---:|---:|---:|---:|---:|---|",
@@ -1346,10 +1346,8 @@ def main():
     report_lines += ["", "## Source Playlist Fingerprints", "", *source_fingerprints, ""]
     PLAYLIST_AUDIT_REPORT.write_text("\n".join(report_lines), encoding="utf-8")
 
-    # A dedicated IPTV-Playlist action list prevents the larger International
-    # playlist from hiding gaps in the primary playlist. It reports identity,
-    # source-schedule and published-guide states separately; it never edits
-    # mappings or promotes channels.
+    # A primary-playlist action list reports identity, source-schedule and
+    # published-guide states separately; it never edits mappings or promotes channels.
     primary_path = Path("IPTV-Playlist.m3u")
     primary_records = playlist_records(primary_path)
     primary_active = {}

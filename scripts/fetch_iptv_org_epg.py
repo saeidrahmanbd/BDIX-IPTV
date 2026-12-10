@@ -22,10 +22,7 @@ REPO = "https://github.com/iptv-org/epg.git"
 WORK = Path("/tmp/iptv-org-epg")
 OUTPUT = Path("/tmp/iptv-org-guide.xml")
 TARGET_CHANNELS = Path("/tmp/iptv-org-target.channels.xml")
-PLAYLISTS = (
-    Path("IPTV-Playlist.m3u"),
-    Path("International-Playlist.m3u"),
-)
+PLAYLISTS = (Path("IPTV-Playlist.m3u"),)
 MAPPING = Path("reports/epg-channel-mapping.csv")
 SITES = (
     # India: retain the provider catalogues already used by the repository.
@@ -414,7 +411,7 @@ def main():
     target_names_by_id = read_active_target_names()
     target_name_to_ids = read_active_target_name_to_ids(targets)
     if not targets:
-        write_empty_guide("no active tvg-ids found across the published playlists")
+        write_empty_guide("no active tvg-ids found in IPTV-Playlist.m3u")
         return
 
     if WORK.exists():

@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-PLAYLIST_NAMES = ("IPTV-Playlist.m3u", "International-Playlist.m3u")
+PLAYLIST_NAMES = ("IPTV-Playlist.m3u",)
 MAX_REPORT_AGE = timedelta(hours=48)
 SINGLE_PLAYLIST_REPORTS = {
     "reports/iptv-playlist-audit.md": ("IPTV-Playlist.m3u", ("Source playlist SHA-256", "Playlist SHA-256")),
@@ -26,11 +26,7 @@ SHARED_EPG_REPORTS = ("reports/epg-coverage.md", "reports/epg-playlist-audit.md"
 SHARED_PLAYLIST_REPORTS = ("reports/logo-asset-quality-audit.md",)
 TIMESTAMP_ONLY_REPORTS = ("reports/epg-publish-freshness.md",)
 INTERNATIONAL_HEALTH_REPORT = "reports/international-stream-health.md"
-INTERNATIONAL_HEALTH_REPORTS = {
-    INTERNATIONAL_HEALTH_REPORT: (
-        "International-Playlist.m3u", ("International-Playlist.m3u SHA-256",)
-    ),
-}
+INTERNATIONAL_HEALTH_REPORTS = {}  # International playlist health is not an EPG input.
 PROVENANCE_REPORT = "reports/logo-provenance-review.md"
 CROSS_PLAYLIST_METADATA_REPORT = "reports/playlist-metadata-backfill.md"
 STREAM_HEALTH_REPORT = "reports/stream-health.md"
