@@ -15,7 +15,7 @@ from pathlib import Path
 OLD = Path("/tmp/iptv-epg-previous.xml")
 NEW = Path("epg/epg.xml")
 MIN_CHANNEL_RETENTION = 0.95  # Require at least 95% of prior current-window channel coverage.
-PLAYLISTS = (Path("IPTV-Playlist.m3u"), Path("International-Playlist.m3u"))
+PLAYLISTS = (Path("IPTV-Playlist.m3u"),)
 INACTIVE_GROUPS = {"Backup", "Review", "Test", "Not Playing", "New Channels", "New Backups", "New Backup"}
 GENERIC = {"movie", "movies", "program", "programme", "entertainment", "live", "live tv", "tba", "to be announced", "unknown", "schedule", "telecast", "show", "music", "test", "testing", "coming soon", "no data", "no information", "no info", "n/a", "none", "no title", "no program", "no programs", "no programme", "no programmes", "no schedule", "no schedule available", "not available", "program not available", "programme not available"}
 # Blank time slots labelled like "Program @ 5:00 AM" carry no programme information.
@@ -57,7 +57,7 @@ def parse(path):
 
 
 def active_playlist_ids():
-    """Return IDs with a stream in a currently active group in either playlist."""
+    """Return IDs with a stream in a currently active group in the primary playlist."""
     active = set()
     for playlist in PLAYLISTS:
         if not playlist.is_file():
