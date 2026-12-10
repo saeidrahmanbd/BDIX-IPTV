@@ -7,13 +7,20 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-12-10 — `IPTV-Playlist.m3u`
 
-- New channel identities: **0**
+- New channel identities: **5**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- Stream URLs added / removed: **5 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **1**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- +MaisUm
+- 24 Hour Free Movies
+- Paramount Network
+- TLC
+- Travel XP Bangla
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-10 — `International-Playlist.m3u`
