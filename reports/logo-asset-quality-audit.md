@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-10T11:26:07+00:00**
+Generated: **2026-12-10T11:29:46+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **d9f6a798e3b3be41e15f753371c22f677c1012cdaade7e652de05206dc4ffcfd**
-- International-Playlist.m3u SHA-256: **b9486f18e2bcaaae23b9c62c6ef372079775314075776826b6ff1c7b8f5b5563**
+- International-Playlist.m3u SHA-256: **575e956faf1120b7de75b0a89d708bf4f353f4cf3dc17d86b5274b333618b585**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **167**
 - Exact-byte duplicate asset clusters: **789**
-- Playlist references whose asset stem differs from the normalized channel name: **2116**
+- Playlist references whose asset stem differs from the normalized channel name: **2117**
 - Unreferenced image assets immediately inside logos/: **1017** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -3132,6 +3132,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Celeb TV UK (1080p) | celeb-tv-uk-12cb2a94c10df05c4119.png | New Channels |
 | International-Playlist.m3u | Clubland TV (576i) | clubland-tv-576i-2d6f410c0f8b839972c7.png | New Channels |
 | International-Playlist.m3u | CTV (India) (1080p) | ctv-india-962e9951b95522be8f59.png | New Channels |
+| International-Playlist.m3u | iHypnosis TV (360p) | ihypnosis-tv-bfc59eddc7a2ceaadcde.png | New Channels |
 | International-Playlist.m3u | Kinoman (576p) | kinoman-93efa0de1ebfafffddac.png | New Channels |
 | International-Playlist.m3u | Novosilky TV (720p) | novosilky-tv-6ef61fba74ca9ed61df5.png | New Channels |
 | International-Playlist.m3u | Riah TV (720p) | riah-tv-3b5347a71a23317d2ec6.png | New Channels |

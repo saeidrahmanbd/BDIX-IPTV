@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T11:27:39.203728+00:00",
+  "generated_at_utc": "2026-12-10T11:30:10.102426+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -12,12 +12,12 @@
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "d9f6a798e3b3be41e15f753371c22f677c1012cdaade7e652de05206dc4ffcfd",
-    "International-Playlist.m3u": "b9486f18e2bcaaae23b9c62c6ef372079775314075776826b6ff1c7b8f5b5563"
+    "International-Playlist.m3u": "575e956faf1120b7de75b0a89d708bf4f353f4cf3dc17d86b5274b333618b585"
   },
   "status_counts": {
-    "needs_review": 4633,
+    "needs_review": 4630,
     "generated_fallback": 1,
-    "third_party_verified": 1185
+    "third_party_verified": 1188
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
@@ -26,8 +26,8 @@
       "third_party_verified": 101
     },
     "International-Playlist.m3u": {
-      "needs_review": 3092,
-      "third_party_verified": 1084
+      "needs_review": 3089,
+      "third_party_verified": 1087
     }
   },
   "entry_count": 5819,
@@ -75308,7 +75308,7 @@
       "channel_name": "Bom Cine (576p)",
       "tvg_id": "BomCine.es@SD",
       "channel_id": "BomCine.es@SD",
-      "logo": "logos/bom-cine-576p.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bom-cine-576p.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -75386,11 +75386,11 @@
       "channel_name": "iHypnosis TV (360p)",
       "tvg_id": "iHypnosisTV.uk@SD",
       "channel_id": "iHypnosisTV.uk@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ihypnosis-tv-bfc59eddc7a2ceaadcde.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://tv.ihypnosis.org.uk/logo.png",
+      "reason": "IPTV-org exact ID: iHypnosisTV.uk IPTV-org public logo dataset Source page: https://tv.ihypnosis.org.uk/logo.png",
       "registry_conflict": ""
     },
     {
@@ -75464,7 +75464,7 @@
       "channel_name": "Squirrel (576p)",
       "tvg_id": "Squirrel.es@SD",
       "channel_id": "Squirrel.es@SD",
-      "logo": "logos/squirrel-576p.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/squirrel-576p.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -75568,7 +75568,7 @@
       "channel_name": "FON Music",
       "tvg_id": "FONMusic.us",
       "channel_id": "FONMusic.us",
-      "logo": "logos/fon-music.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fon-music.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -75607,11 +75607,11 @@
       "channel_name": "Kinoteatr",
       "tvg_id": "Kinoteatr.uz@SD",
       "channel_id": "Kinoteatr.uz@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kinoteatr-c903e540cd.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/emH1BgC.png",
+      "reason": "IPTV-org exact ID: Kinoteatr.uz IPTV-org public logo dataset Source page: https://i.imgur.com/emH1BgC.png",
       "registry_conflict": ""
     },
     {
@@ -75620,11 +75620,11 @@
       "channel_name": "Nashe Novoe Kino",
       "tvg_id": "NasheNovoeKino.ru@SD",
       "channel_id": "NasheNovoeKino.ru@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nashe-novoe-kino-1486528d18.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/IOxIsPj.png",
+      "reason": "IPTV-org exact ID: NasheNovoeKino.ru IPTV-org public logo dataset Source page: https://i.imgur.com/IOxIsPj.png",
       "registry_conflict": ""
     },
     {

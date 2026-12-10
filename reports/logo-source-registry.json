@@ -10038,5 +10038,10 @@
     "status": "third_party_verified",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Clubland_TV_Logo_2022.svg/960px-Clubland_TV_Logo_2022.svg.png",
     "notes": "IPTV-org exact ID: ClublandTV.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Clubland_TV_Logo_2022.svg/960px-Clubland_TV_Logo_2022.svg.png"
+  },
+  "International-Playlist.m3u|iHypnosisTV.uk@SD|iHypnosis TV (360p)|logos/ihypnosis-tv-bfc59eddc7a2ceaadcde.png": {
+    "status": "third_party_verified",
+    "source_url": "https://tv.ihypnosis.org.uk/logo.png",
+    "notes": "IPTV-org exact ID: iHypnosisTV.uk IPTV-org public logo dataset Source page: https://tv.ihypnosis.org.uk/logo.png"
   }
 }
