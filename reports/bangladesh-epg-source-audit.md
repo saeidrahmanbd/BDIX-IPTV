@@ -1,11 +1,11 @@
 # Bangladesh EPG Source Audit
 
-Generated: **2026-12-09T05:03:12+00:00**
+Generated: **2026-12-10T00:55:57+00:00**
 
-- Active Bangladesh playlist identities: **78**
+- Active Bangladesh playlist identities: **80**
 - Identities with a retained source mapping: **5**
 - Identities with usable current/future schedules: **4**
-- Identities without a source mapping: **73**
+- Identities without a source mapping: **75**
 
 This report distinguishes a feed's overall channel count from an exact/explicit match to a Bangladesh playlist identity. Source availability alone does not count as Bangladesh coverage.
 Scope note: the Bangladesh denominator includes active rows whose group-title is Bangladesh OR whose tvg-id has a .bd country suffix, even when that row is currently placed in another group. The Bangladesh row in reports/epg-coverage.md is grouped strictly by group-title, so its denominator can differ; the two figures measure different scopes.
@@ -22,8 +22,8 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 
 | Status | Source | Source channel IDs | Source IDs with current/future programmes | Eligible programme rows | Error / note |
 |---|---|---:|---:|---:|---|
-| FAILED | RTV official daily schedule (Bangladesh) | 0 | 0 | 0 | Could not obtain a current official RTV schedule over verified HTTPS (rtvbd.tv/schedule.php: URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011 |
-| OK | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | 70 | - |
+| FAILED | RTV official daily schedule (Bangladesh) | 0 | 0 | 0 | Could not obtain a current official RTV schedule over verified HTTPS (rtvbd.tv/schedule.php: HTTPError: Not Found; rtvonline.com: no daily schedule article link; rtvonline.com: no daily schedule article link; RTV live-pa |
+| OK | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | 66 | - |
 | FAILED | M3U4U XMLTV (private Actions secret) | 0 | 0 | 0 | details suppressed for private source |
 
 ## Unmapped Bangladesh identities
@@ -39,11 +39,13 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 | Ayna TV | AynaTV.bd@SD | NO_GUIDE_HIT |
 | Bangla TV | BanglaTV.bd | NO_GUIDE_HIT |
 | Bangla Vision | BanglaVision.bd | NO_GUIDE_HIT |
+| Banglar Kontho 24 | BanglarKontho24.bd@SD | NO_GUIDE_HIT |
 | Bijoy TV | BijoyTV.bd | NO_GUIDE_HIT |
 | Boishakhi TV | BoishakhiTV.bd | NO_GUIDE_HIT |
 | BTV Chattogram | BTVChattogram.bd | NO_GUIDE_HIT |
 | Channel 1 | Channel1.bd | NO_GUIDE_HIT |
 | Channel 16 | Channel16.bd | NO_GUIDE_HIT |
+| Channel 52 | Channel52.bd | NO_GUIDE_HIT |
 | Channel 9 | Channel9.bd | NO_GUIDE_HIT |
 | Channel Europe | ChannelEurope.uk | NO_GUIDE_HIT |
 | Channel I | ChannelI.bd | NO_GUIDE_HIT |
