@@ -220,6 +220,55 @@ def main(argv=None):
         if current is not None:
             baseline_blocks.append(current)
         baseline_pairs = Counter(tuple(block) for block in baseline_blocks)
+        # Existing New Channels must be first-time identities across the entire
+        # playlist. Existing New Backups must match a represented identity in
+        # a non-New-Backups group. Legacy violations are blocked, not silently
+        # moved or deleted by discovery.
+        queue_groups = {"new channels", "new backups"}
+        baseline_nonqueue = [
+            block for block in baseline_blocks
+            if (attrs(block[0]).get("group-title") or "").strip().casefold() not in queue_groups
+        ]
+        baseline_represented = discovery.existing_primary_index(baseline_nonqueue)
+        baseline_new_channels_index = {}
+        for baseline_block in baseline_blocks:
+            baseline_attrs = attrs(baseline_block[0])
+            baseline_name = (baseline_attrs.get("tvg-name") or baseline_block[0].rsplit(",", 1)[-1]).strip()
+            baseline_group = (baseline_attrs.get("group-title") or "").strip().casefold()
+            if baseline_group == "new channels":
+                matches = discovery.matching_identity_records(
+                    baseline_represented, baseline_attrs, baseline_name
+                ) + discovery.matching_identity_records(
+                    baseline_new_channels_index, baseline_attrs, baseline_name
+                )
+                if matches:
+                    groups = sorted({
+                        (item.get("group-title") or "").strip() or "(missing group)"
+                        for item in matches
+                    })
+                    raise SystemExit(
+                        f"Existing New Channels identity overlaps another International group: "
+                        f"{baseline_name!r} ({', '.join(groups)}); owner reconciliation is required."
+                    )
+                for identity_key in discovery.identity_index_keys(baseline_attrs, baseline_name):
+                    baseline_new_channels_index.setdefault(identity_key, []).append(baseline_attrs)
+            elif baseline_group == "new backups":
+                matches = discovery.matching_identity_records(
+                    baseline_represented, baseline_attrs, baseline_name
+                ) + discovery.matching_identity_records(
+                    baseline_new_channels_index, baseline_attrs, baseline_name
+                )
+                if not matches:
+                    raise SystemExit(
+                        f"Existing New Backups identity has no represented International row: "
+                        f"{baseline_name!r}; owner reconciliation is required."
+                    )
+                if any((item.get("group-title") or "").strip().casefold() in {"adult", "test"}
+                       for item in matches):
+                    raise SystemExit(
+                        f"Existing New Backups identity conflicts with protected Adult/Test content: "
+                        f"{baseline_name!r}; owner reconciliation is required."
+                    )
         current_pairs = Counter(tuple(block) for block in blocks)
         # Discovery may insert queue rows, but existing blocks stay byte-for-byte and in relative order.
         current_cursor = iter(tuple(block) for block in blocks)
@@ -245,6 +294,10 @@ def main(argv=None):
             raise SystemExit("Pre-health threshold baseline contains no channel entries.")
 
     new_pair_counts = baseline_pairs.copy()
+    # Baseline-aware identity index includes every existing group, including
+    # Backup, Review and both queues. Legacy overlaps are not rewritten here,
+    # but new rows cannot introduce additional cross-group duplicates.
+    known_identity_index = discovery.existing_primary_index(baseline_blocks) if args.baseline else {}
 
     urls, groups_seen, group_set = [], [], set()
     closed_groups, last_group = set(), ""
@@ -285,22 +338,35 @@ def main(argv=None):
             stream_for_policy = next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
             if not discovery.safe_url(stream_for_policy):
                 raise SystemExit(f"New International discovery row has an unsafe or tokenized URL: {name!r}.")
-            if group_key == "new backups":
-                represented = discovery.existing_primary_index(blocks)
-                if discovery.norm(name) not in represented:
-                    raise SystemExit(f"New Backups stream has no represented primary identity: {name!r}.")
-            elif group_key == "new channels":
-                target, reason, code = new_discovery_policy_result(a, name)
-                if target is None:
-                    raise SystemExit(f"New International channel violates discovery policy: {name!r} ({reason or 'not eligible'}).")
-                genre = discovery.infer_genre({**a, "group-title": "International"}, name)
-                declared = (a.get("tvg-content") or "").strip()
-                if declared.casefold() != genre.casefold():
-                    raise SystemExit(f"New International channel must declare verified tvg-content={genre}: {name!r}.")
-                if code not in discovery.ISO_CODES:
-                    raise SystemExit(f"New International channel has unknown country evidence: {name!r}.")
-            else:
+            if group_key not in {"new channels", "new backups"}:
                 raise SystemExit(f"New International discovery row must use New Channels/New Backups: {group!r} ({name}).")
+            target, reason, code = new_discovery_policy_result(a, name)
+            if target is None:
+                raise SystemExit(f"New International queue row violates worldwide Movies/Music policy: {name!r} ({reason or 'not eligible'}).")
+            genre = discovery.infer_genre({**a, "group-title": "International"}, name)
+            declared = (a.get("tvg-content") or "").strip()
+            if genre not in {"Movies", "Music"} or declared.casefold() != genre.casefold():
+                raise SystemExit(f"New International queue row must declare verified Movies/Music tvg-content: {name!r}.")
+            if code not in discovery.ISO_CODES:
+                raise SystemExit(f"New International queue row has unknown country evidence: {name!r}.")
+            matches = discovery.matching_identity_records(known_identity_index, a, name)
+            if group_key == "new channels" and matches:
+                represented_groups = sorted({
+                    (item.get("group-title") or "").strip() or "(missing group)"
+                    for item in matches
+                })
+                raise SystemExit(
+                    f"New Channels identity already exists in another International group: "
+                    f"{name!r} ({', '.join(represented_groups)}); use New Backups only for a verified alternate."
+                )
+            if group_key == "new backups":
+                if not matches:
+                    raise SystemExit(f"New Backups stream has no represented International identity: {name!r}.")
+                if any((item.get("group-title") or "").strip().casefold() in {"adult", "test"}
+                       for item in matches):
+                    raise SystemExit(f"New Backups stream conflicts with protected Adult/Test identity: {name!r}.")
+            for identity_key in discovery.identity_index_keys(a, name):
+                known_identity_index.setdefault(identity_key, []).append(a)
             genre_issue = genre_group_policy_error(a, name, group)
             if genre_issue:
                 raise SystemExit(

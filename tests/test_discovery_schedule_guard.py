@@ -1129,9 +1129,11 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             def __init__(self):
                 self.calls = 0
 
-            def workflow_runs(self, workflow_file, target_date=None):
+            def workflow_runs(self, workflow_file, target_date=None, *, refresh=False):
                 self.calls += 1
                 self.assert_epg_workflow = workflow_file == "epg-refresh.yml"
+                if not refresh:
+                    raise AssertionError("EPG settle poll must force a fresh run inventory")
                 return [completed_skip] if self.calls == 1 else [completed_skip]
 
         client = FakeClient()
@@ -1152,7 +1154,9 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         }
 
         class FakeClient:
-            def workflow_runs(self, workflow_file, target_date=None):
+            def workflow_runs(self, workflow_file, target_date=None, *, refresh=False):
+                if not refresh:
+                    raise AssertionError("EPG settle poll must force a fresh run inventory")
                 return [active]
 
         settled = guard.wait_for_epg_runs_to_settle(
@@ -2059,6 +2063,74 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertRegex(source, r"(?m)^  schedule:")
         self.assertRegex(source, r"(?m)^  workflow_dispatch:")
 
+
+    def test_workflow_run_listing_force_refresh_replaces_cached_snapshot(self):
+        client = guard.GitHubActions("owner/repo", "token")
+        calls = []
+
+        def fake_request(method, path, payload=None):
+            calls.append(path)
+            status = "in_progress" if len(calls) == 1 else "completed"
+            return {"total_count": 1, "workflow_runs": [
+                {"id": 77, "status": status, "event": "workflow_dispatch"}
+            ]}
+
+        client.request = fake_request
+        first = client.workflow_runs("epg-refresh.yml", self.today)
+        refreshed = client.workflow_runs("epg-refresh.yml", self.today, refresh=True)
+        cached = client.workflow_runs("epg-refresh.yml", self.today)
+        self.assertEqual(first[0]["status"], "in_progress")
+        self.assertEqual(refreshed[0]["status"], "completed")
+        self.assertEqual(cached[0]["status"], "completed")
+        self.assertEqual(len(calls), 2)
+
+    def test_epg_wait_refreshes_run_and_job_snapshots_before_recovery_decision(self):
+        active = {
+            "id": 78, "event": "workflow_dispatch", "status": "in_progress",
+            "created_at": "2026-11-07T01:00:00Z",
+        }
+
+        class FakeClient:
+            def __init__(self):
+                self.run_refreshes = []
+                self.job_refreshes = []
+
+            def workflow_run_jobs(self, run_id, *, refresh=False):
+                self.job_refreshes.append(refresh)
+                return [{"name": "refresh", "status": "in_progress", "conclusion": None}]
+
+            def workflow_runs(self, workflow_file, target_date, *, refresh=False):
+                self.run_refreshes.append(refresh)
+                return [{
+                    **active, "status": "completed", "conclusion": "success"
+                }] if refresh else [active]
+
+        client = FakeClient()
+        settled = guard.wait_for_epg_runs_to_settle(
+            client, self.today, [active], max_polls=2, poll_interval=0,
+            sleep_fn=lambda _: None,
+        )
+        self.assertEqual(settled[0]["status"], "completed")
+        self.assertEqual(client.run_refreshes, [True])
+        self.assertTrue(client.job_refreshes)
+        self.assertTrue(all(client.job_refreshes))
+
+    def test_in_progress_epg_wrapper_with_skipped_refresh_job_does_not_block(self):
+        run = {
+            "id": 79, "event": "workflow_run", "status": "in_progress",
+            "created_at": "2026-11-07T01:00:00Z",
+        }
+
+        class FakeClient:
+            def workflow_run_jobs(self, run_id, *, refresh=False):
+                return [
+                    {"name": "daily_guard", "status": "completed", "conclusion": "success"},
+                    {"name": "refresh", "status": "completed", "conclusion": "skipped"},
+                ]
+
+        self.assertFalse(guard.is_active_production_run(
+            run, FakeClient(), "epg-refresh.yml", refresh_jobs=True
+        ))
 
 if __name__ == "__main__":
     unittest.main()
