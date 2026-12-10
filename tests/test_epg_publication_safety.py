@@ -159,6 +159,7 @@ class EPGPublicationSafetyTests(unittest.TestCase):
             source = (ROOT / relative).read_text(encoding="utf-8")
             self.assertIn("IPTV-Playlist.m3u", source)
             self.assertNotIn('Path("International-Playlist.m3u")', source, relative)
+            self.assertNotIn("International-Playlist.m3u", source, relative)
         refresh = (ROOT / ".github/workflows/epg-refresh.yml").read_text(encoding="utf-8")
         self.assertNotIn("- International-Playlist.m3u", refresh)
         self.assertNotIn("International\\\\.m3u", refresh)
