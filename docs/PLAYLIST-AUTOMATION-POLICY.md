@@ -168,3 +168,17 @@ This owner-approved clarification supersedes older International discovery text 
 - Adult entries must never be copied into `IPTV-Playlist.m3u`.
 - All other new International channels remain subject to the dedicated Movies/Music policy. News, Sports, Kids, Religious, Documentary/Wildlife, Fashion TV, general entertainment, TV-series and ambiguous identities remain ineligible.
 - Existing Adult rows and protected Backup/Review identities remain preserved; this clarification does not authorize broad deletion or relabelling.
+
+
+## Owner-directed manual curation — 2026-12-10
+
+The owner explicitly authorized this one-time curation of the current `IPTV-Playlist.m3u`. These exact retained stream rows are approved exceptions to the normal discovery eligibility rules; this does not relax those rules for future candidates.
+
+- Promote the ten existing `New Channels` rows to their reviewed primary groups: Channel WIN → `Religious` (Islamic programming verified); Citi Channel Online → `Indian Entertainment`; CTV → `Indian Music`; Epic Kids → `Kids`; Kasargod Vision → `Indian Entertainment`; Malabar Channel Live → `Indian Entertainment`; Malappuram Cable Vision → `Indian Entertainment`; N Vision → `Indian Entertainment`; NAN TV → `Bangladesh`; The Jungle Book → `Kids`.
+- Of the seven `New Backups` rows, Balle Balle is an unpaired identity and is promoted to `Indian Music`. Bhojpuri Cinema, FGN Channel, Minimax, Oli TV, Safari TV and The Movie Club are exact alternate feeds for existing primary identities and are moved to `Backup`.
+- Promote one existing orphan Backup feed for each of these 20 Bangladesh identities to `Bangladesh`: Ananda TV, Asian TV, ATN Bangla, Bangla TV, Bijoy TV, Boishakhi TV, Channel I, Desh Bangla TV, Ekattor TV, Ekhon TV, Ekushey TV, Global TV, Jamuna TV, Mohona TV, My TV, News 24, Nexus TV, NTV, Somoy TV and T Sports. Retain every additional alternate feed in `Backup`.
+- Remove resolution, availability and country qualifiers from the promoted display names. Set channel identity, country, language and primary channel-number metadata from the reviewed source data. The new primary channel numbers are 1024–1054.
+- Preserve every original stream URL occurrence. Do not remove or replace endpoints. Keep all groups contiguous in the canonical order. The discovery queues are empty after this one-time migration.
+- The religious entries promoted or touched in this curation (Channel WIN, FGN Channel and Amozhgary TV) have positive Islamic programming evidence. Salam Bangla was moved from `Religious` to `Review` pending positive Islamic-programming verification. Non-Islamic religious channels remain prohibited; uncertain religious identities must stay out of the primary `Religious` group pending verification.
+
+The exact URL and group migrations are allowlisted in `scripts/restore_protected_review.py` and enforced by `scripts/protect_main_playlist.py`. The exception is limited to the exact identities and URLs above; future discoveries remain subject to the current owner eligibility policy.

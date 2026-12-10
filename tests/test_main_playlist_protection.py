@@ -84,6 +84,27 @@ class MainPlaylistProtectionTests(unittest.TestCase):
     def test_owner_approved_backup_migrations_require_exact_url_and_target_group(self):
         cases = [
             ("B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "Indian Entertainment"),
+
+            ("Ananda TV", "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8", "Bangladesh"),
+            ("Asian TV", "https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8", "Bangladesh"),
+            ("ATN Bangla", "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
+            ("Bangla TV", "https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8", "Bangladesh"),
+            ("Bijoy TV", "https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8", "Bangladesh"),
+            ("Boishakhi TV", "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8", "Bangladesh"),
+            ("Channel I", "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
+            ("Desh Bangla TV", "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
+            ("Ekattor TV", "https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8", "Bangladesh"),
+            ("Ekhon TV", "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8", "Bangladesh"),
+            ("Ekushey TV", "http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8", "Bangladesh"),
+            ("Global TV", "http://190.93.224.42/GLOBAL/index.m3u8", "Bangladesh"),
+            ("Jamuna TV", "https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8", "Bangladesh"),
+            ("Mohona TV", "https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8", "Bangladesh"),
+            ("My TV", "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/index.m3u8", "Bangladesh"),
+            ("News 24", "https://amg13643-amg13643c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c1-amgplt0016/playlist.m3u8", "Bangladesh"),
+            ("Nexus TV", "https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8", "Bangladesh"),
+            ("NTV", "https://tvsen5.aynaott.com/JHPxHAWonztVucyc4GzF/index.m3u8", "Bangladesh"),
+            ("Somoy TV", "https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8", "Bangladesh"),
+            ("T Sports", "http://27.124.71.27/T-Sports/index.m3u8", "Bangladesh"),
             ("Islamic TV", "https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8", "Bangladesh"),
             ("Manoranjan TV", "https://fta.ektv.in/live/23/master.m3u8", "Indian Entertainment"),
             ("Only Music", "https://livestream.unlimitedcdn.com/onlymusic/index.m3u8", "Indian Music"),
@@ -200,6 +221,13 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             ],
         )
 
+    def test_salam_bangla_is_held_in_review_until_islamic_identity_is_verified(self):
+        rows = guard.records(Path(__file__).resolve().parents[1] / "IPTV-Playlist.m3u")
+        salam = [row for row in rows if row["name"] == "Salam Bangla"]
+        self.assertEqual(len(salam), 1)
+        self.assertEqual(salam[0]["group"], "Review")
+        self.assertFalse(salam[0].get("number"))
+
     def test_unverified_salam_bangla_can_move_to_review(self):
         self.run_guard(
             [("Religious", "Salam Bangla", "http://115.187.41.216:8080/hls/salambangla/index.m3u8", "449", "SalamBangla.in")],
@@ -211,6 +239,7 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             ("Channel WIN", "https://cdn.pishow.tv/ott/live/229/master.m3u8", "291", "ChannelWIN.in@SD"),
             ("FGN Channel", "http://103.175.73.12:8080/live/856/856_0.m3u8", "356", "FGNChannel.in"),
             ("iPlus TV", "https://5dd3981940faa.streamlock.net/iplustv/iplustv/chunklist_w1445132565.m3u8", "362", "iPlusTV.in"),
+            ("Amozhgary TV", "https://app-live.org/live/3268334b/index.m3u8", "943", "AmozhgaryTV.iq"),
         ]
         for name, url, number, channel_id in examples:
             with self.subTest(name=name):
@@ -367,6 +396,69 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             ("Indian Movies", "Sony Max", "https://sony.example/hd", "154", "SonyMax.in@HD"),
             ("Indian Movies", "Sony Max SD", "https://sony.example/sd", "153", "SonyMax.in@HD"),
         ])
+
+
+    def test_exact_owner_approved_new_channel_promotions(self):
+        cases = [
+            ("Channel WIN", "https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8", "Religious"),
+            ("Citi Channel Online", "http://cloud.logichost.in:1935/live/citi/playlist.m3u8", "Indian Entertainment"),
+            ("CTV", "https://stream.ottlive.co.in/ctv/index.m3u8", "Indian Music"),
+            ("Epic Kids", "https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8", "Kids"),
+            ("Kasargod Vision", "https://live.skystream.in/live/kasaragodvsn/index.m3u8", "Indian Entertainment"),
+            ("Malabar Channel Live", "http://cloud.logichost.in:1935/live/malabarnews/index.m3u8", "Indian Entertainment"),
+            ("Malappuram Cable Vision", "http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8", "Indian Entertainment"),
+            ("N Vision", "https://ipcloud.live/nvision/nvisionhd/index.m3u8", "Indian Entertainment"),
+            ("NAN TV", "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8", "Bangladesh"),
+            ("The Jungle Book", "https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8", "Kids"),
+        ]
+        for name, url, target in cases:
+            info = f'#EXTINF:-1 tvg-name="{name}" group-title="{target}",{name}'
+            with self.subTest(name=name):
+                self.assertEqual(guard.authorized_new_channel_promotion_target(info, url, "New Channels"), target)
+                self.assertIsNone(guard.authorized_new_channel_promotion_target(info, url + "?changed=1", "New Channels"))
+
+    def test_exact_new_backup_alternates_can_move_to_backup_only_with_a_primary_identity(self):
+        cases = [
+            ("Bhojpuri Cinema", "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8", "BhojpuriCinema.in@SD"),
+            ("FGN Channel", "https://samitaorigin.tangotv.in/FGNCHANNEL/SAMITAORIGIN/index.m3u8", "FGNChannel.in"),
+            ("Minimax", "https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8", "custom.minimax"),
+            ("Oli TV", "https://hlslive.olidigital.in/olitv/olitv/index.m3u8", "OliTV.in@SD"),
+            ("Safari TV", "https://fta.ektv.in/live/410/master.m3u8", "SafariTV.in@SD"),
+            ("The Movie Club", "https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8", "TheMovieClub.in@HD"),
+        ]
+        before = [
+            ("Indian Movies", "Bhojpuri Cinema", "https://primary.example/bhojpuri.m3u8", "112", "BhojpuriCinema.in@SD"),
+            ("Indian Movies", "The Movie Club", "https://primary.example/movieclub.m3u8", "168", "TheMovieClub.in@HD"),
+            ("Indian Music", "Oli TV", "https://primary.example/oli.m3u8", "206", "OliTV.in@SD"),
+            ("Documentaries", "Safari TV", "https://primary.example/safari.m3u8", "853", "SafariTV.in@SD"),
+            ("Kids", "Minimax", "https://primary.example/minimax.m3u8", "902", "custom.minimax"),
+            ("Religious", "FGN Channel", "https://primary.example/fgn.m3u8", "992", "FGNChannel.in"),
+        ]
+        before_with_queue = list(before) + [("New Backups", name, url, "", channel_id) for name, url, channel_id in cases]
+        after = list(before) + [("Backup", name, url, "", channel_id) for name, url, channel_id in cases]
+        self.run_guard(before_with_queue, after)
+        for name, url, _ in cases:
+            info = f'#EXTINF:-1 tvg-name="{name}" group-title="Backup",{name}'
+            self.assertTrue(guard.is_authorized_new_backup_to_backup_migration(info, url, "New Backups"))
+            self.assertFalse(guard.is_authorized_new_backup_to_backup_migration(info, url + "?changed=1", "New Backups"))
+
+    def test_new_backup_orphan_can_be_promoted_to_primary_only_by_exact_rule(self):
+        url = "https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8"
+        info = '#EXTINF:-1 tvg-name="Balle Balle" group-title="Indian Music",Balle Balle'
+        self.assertEqual(guard.authorized_new_backup_primary_promotion_target(info, url, "New Backups"), "Indian Music")
+        self.assertIsNone(guard.authorized_new_backup_primary_promotion_target(info, url + "?changed=1", "New Backups"))
+        self.run_guard(
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd"),
+             ("New Backups", "Balle Balle", url, "", "BalleBalle.in@HD")],
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd"),
+             ("Indian Music", "Balle Balle", url, "1024", "BalleBalle.in@HD")],
+        )
+
+    def test_new_backup_cannot_move_to_backup_without_a_primary_identity(self):
+        self.assert_guard_blocks(
+            [("New Backups", "Bhojpuri Cinema", "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8", "", "BhojpuriCinema.in@SD")],
+            [("Backup", "Bhojpuri Cinema", "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8", "", "BhojpuriCinema.in@SD")],
+        )
 
 
 if __name__ == "__main__":
