@@ -1,14 +1,14 @@
 name: Refresh IPTV EPG
 run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recovery' || github.workflow }}
 # Publish one validated XMLTV guide daily, after the 05:50 Bangladesh playlist-maintenance run.
-# [manual-epg-refresh] Rebuild against the latest verified playlists and refresh the published fingerprints (2026-12-02).
-# [manual-epg-refresh] Rebuild once after International health publishes its final playlist revision (2026-12-03).
+# [manual-epg-refresh] Rebuild against IPTV-Playlist.m3u and refresh its published fingerprint (2026-12-10).
+# International playlist health and revisions are outside EPG scope.
 # Manual dispatch remains available for an owner-requested immediate rebuild.
 # Do not trigger XMLTV generation for every playlist/report/logo push.
 
 # Serialize EPG builds without cancelling an active publication. Keep one
 # active run and one newest pending run; the superseded guard rechecks main and
-# validates both playlist fingerprints before any XMLTV publication.
+# validates the primary playlist fingerprint before any XMLTV publication.
 concurrency:
   group: epg-refresh-run-v2
   cancel-in-progress: false
@@ -26,7 +26,6 @@ on:
       - tests/test_iptv_group_order.py
       - tests/test_international_group_order.py
       - IPTV-Playlist.m3u
-      - International-Playlist.m3u
       - reports/epg-channel-mapping.csv
       - scripts/*epg*.py
       - scripts/official_epg_sources.py
@@ -82,7 +81,7 @@ jobs:
     # available for an owner-requested immediate refresh.
     if: ${{ always() && (github.event_name == 'push' || needs.daily_guard.outputs.should_run == 'true') && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success') }}
     # EPG generation only writes XMLTV and derived reports, never either M3U.
-    # The publish loop rebases and revalidates playlist fingerprints before push;
+    # The publish loop rebases and revalidates the primary playlist fingerprint before push;
     # if a playlist changed during generation, it refuses the stale candidate.
     # EPG publishes with an input-SHA guard and a rebase loop below. The shared
     # job-level writer lock serializes this publication with all other main writers.
@@ -115,7 +114,7 @@ jobs:
           git fetch origin main
           CURRENT_MAIN_SHA="$(git rev-parse FETCH_HEAD)"
           if [[ "${GITHUB_SHA}" != "$CURRENT_MAIN_SHA" ]]; then
-              CHANGED_INPUTS="$(git diff --name-only "${GITHUB_SHA}..${CURRENT_MAIN_SHA}" | grep -E '^(IPTV-Playlist\.m3u|International-Playlist\.m3u|\.github/workflows/epg-refresh\.yml|reports/epg-channel-mapping\.csv|config/(iptv-group-order|international-group-order)\.json|xtream-main/worker\.js|scripts/(discovery_schedule_guard\.py|[^/]*epg[^/]*\.py|official_epg_sources\.py|validate_report_freshness\.py|generate_dashboard\.py|iptv_group_order\.py|international_group_order\.py|audit_playlist\.py|protect_main_playlist\.py|renumber_active_channels\.py)|tests/test_(epg_[^/]*|[^/]*epg[^/]*|iptv_org_epg_targeting|report_freshness|dashboard_freshness|main_playlist_group_order|iptv_group_order|international_group_order)\.py|docs/requirements\.txt)$' || true)"
+              CHANGED_INPUTS="$(git diff --name-only "${GITHUB_SHA}..${CURRENT_MAIN_SHA}" | grep -E '^(IPTV-Playlist\.m3u|\.github/workflows/epg-refresh\.yml|reports/epg-channel-mapping\.csv|config/(iptv-group-order|international-group-order)\.json|xtream-main/worker\.js|scripts/(discovery_schedule_guard\.py|[^/]*epg[^/]*\.py|official_epg_sources\.py|validate_report_freshness\.py|generate_dashboard\.py|iptv_group_order\.py|international_group_order\.py|audit_playlist\.py|protect_main_playlist\.py|renumber_active_channels\.py)|tests/test_(epg_[^/]*|[^/]*epg[^/]*|iptv_org_epg_targeting|report_freshness|dashboard_freshness|main_playlist_group_order|iptv_group_order|international_group_order)\.py|docs/requirements\.txt)$' || true)"
             if [[ -n "$CHANGED_INPUTS" ]]; then
               echo 'skip=true' >> "$GITHUB_OUTPUT"
               echo "::notice::Skipping superseded EPG refresh because newer commits changed EPG inputs or code."
