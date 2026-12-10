@@ -63,8 +63,8 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-i.png" alt="Channel I channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/g-tv.png" alt="G TV channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/somoy-tv.png" alt="Somoy TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" alt="Amar Bangla Ind channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+63</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asian-tv.png" alt="Asian TV channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%"><strong>+62</strong><br>more channels</td>
 </tr></table>
 
 ### 🇮🇳 Indian Bangla
@@ -141,7 +141,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-movies-563051ab.png" alt="Sony Movies channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-urban.png" alt="Trace Urban channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/1mus.png" alt="1Mus channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+180</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+181</strong><br>more channels</td>
 </tr></table>
 
 ### 🌿 Documentaries
@@ -174,7 +174,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/iqra-bangla.png" alt="Iqra Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/peace-tv-bangla.png" alt="Peace TV Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/quran-tv.png" alt="Quran TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+50</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+51</strong><br>more channels</td>
 </tr></table>
 
 [Browse all channel artwork](logos/)
