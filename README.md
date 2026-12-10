@@ -86,7 +86,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png" alt="Goldmines channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max.png" alt="Sony Max channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-cinema.png" alt="Zee Cinema channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+66</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+65</strong><br>more channels</td>
 </tr></table>
 
 ### 🇮🇳 Indian Music
@@ -141,7 +141,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-movies-563051ab.png" alt="Sony Movies channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-urban.png" alt="Trace Urban channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/plus-maisum-44a49d02ed438fcd1607.png" alt="+MaisUm channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+185</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+184</strong><br>more channels</td>
 </tr></table>
 
 ### 🌿 Documentaries
@@ -174,7 +174,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/iqra-bangla.png" alt="Iqra Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/peace-tv-bangla.png" alt="Peace TV Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/quran-tv.png" alt="Quran TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+51</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+50</strong><br>more channels</td>
 </tr></table>
 
 [Browse all channel artwork](logos/)
