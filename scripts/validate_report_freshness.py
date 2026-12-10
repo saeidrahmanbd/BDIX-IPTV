@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-PLAYLIST_NAMES = ("IPTV-Playlist.m3u", "International-Playlist.m3u")
+PLAYLIST_NAMES = ("IPTV-Playlist.m3u",)
 MAX_REPORT_AGE = timedelta(hours=48)
 SINGLE_PLAYLIST_REPORTS = {
     "reports/iptv-playlist-audit.md": ("IPTV-Playlist.m3u", ("Source playlist SHA-256", "Playlist SHA-256")),
