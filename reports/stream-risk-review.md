@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-09T00:19:57+00:00**
-IPTV-Playlist.m3u SHA-256: **1729648e6bf4e65d55f9d1027099fdb987177446a0ddecf8763fbf619b3001ee**
+Generated: **2026-12-10T00:18:56+00:00**
+IPTV-Playlist.m3u SHA-256: **8e0bc36b918130a5a9859e34063cc505e761f67aca04e80131fd14211769b3a4**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,27 +23,30 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1646 |
-| Reachable | 1436 |
-| Failed this check | 210 |
-| Persistent failures (3+ consecutive) | 15 |
+| Reachable | 1446 |
+| Failed this check | 200 |
+| Persistent failures (3+ consecutive) | 18 |
 
 ### Persistent failures
 
-- **8XM** — Review — consecutive failed days: **10** — HTTP 404
-- **AMN TV** — Review — consecutive failed days: **13** — HTTP 404
-- **ATN Music** — Review — consecutive failed days: **10** — HTTP 404
-- **Bollywood** — Review — consecutive failed days: **9** — HTTP 404
-- **Channel 52** — Review — consecutive failed days: **5** — HTTP 404
-- **Channel 52** — Review — consecutive failed days: **5** — HTTP 404
-- **Duronto TV** — Review — consecutive failed days: **13** — HTTP 404
-- **Green TV** — Review — consecutive failed days: **8** — HTTP 404
-- **Hindi Hits** — Review — consecutive failed days: **10** — HTTP 404
-- **Kalika TV** — Review — consecutive failed days: **5** — HTTP 404
-- **MNTV (Tamil)** — Review — consecutive failed days: **5** — HTTP 404
-- **Only Music** — Review — consecutive failed days: **9** — HTTP 404
-- **Sangeet Bangla** — Review — consecutive failed days: **7** — HTTP 404
-- **Thanima** — Review — consecutive failed days: **5** — HTTP 404
-- **Zee Bangla** — Review — consecutive failed days: **11** — HTTP 404
+- **R Plus Gold** — Backup — consecutive failed days: **3** — HTTP 404
+- **Untold Stories of the E R** — Documentaries — consecutive failed days: **3** — HTTP 404
+- **Mix Hollywood** — International — consecutive failed days: **3** — HTTP 404
+- **8XM** — Review — consecutive failed days: **11** — HTTP 404
+- **AMN TV** — Review — consecutive failed days: **14** — HTTP 404
+- **ATN Music** — Review — consecutive failed days: **11** — HTTP 404
+- **Bollywood** — Review — consecutive failed days: **10** — HTTP 404
+- **CCV** — Review — consecutive failed days: **3** — HTTP 404
+- **Channel 52** — Review — consecutive failed days: **6** — HTTP 404
+- **DD Girnar** — Review — consecutive failed days: **3** — HTTP 404
+- **Duronto TV** — Review — consecutive failed days: **14** — HTTP 404
+- **Green TV** — Review — consecutive failed days: **9** — HTTP 404
+- **Hindi Hits** — Review — consecutive failed days: **11** — HTTP 404
+- **Kalika TV** — Review — consecutive failed days: **6** — HTTP 404
+- **MNTV (Tamil)** — Review — consecutive failed days: **6** — HTTP 404
+- **Only Music** — Review — consecutive failed days: **10** — HTTP 404
+- **Thanima** — Review — consecutive failed days: **6** — HTTP 404
+- **Zee Bangla** — Review — consecutive failed days: **12** — HTTP 404
 
 ## /streamtest/ Endpoints
 
