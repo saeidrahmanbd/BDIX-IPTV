@@ -22,6 +22,6 @@
 - Every group is contiguous and appears in canonical order.
 - Every promoted primary has tvg-id, tvg-name, tvg-logo, tvg-chno, channel-id, tvg-country, tvg-language and group-title.
 - All six represented New Backups rows are unnumbered in Backup; Balle Balle is numbered as a primary.
-- The religious entries involved in this curation (Channel WIN, FGN Channel and Amozhgary TV) have positive Islamic programming evidence. No non-Islamic religious entry was introduced.
+- The religious entries promoted or checked (Channel WIN, FGN Channel and Amozhgary TV) have positive Islamic programming evidence. Salam Bangla was moved from `Religious` to `Review` pending positive Islamic-programming verification; no unverified religious channel remains in the primary religious block.
 - This was a metadata/group curation, not a live stream health test. No stream endpoint was probed or rewritten.
 
