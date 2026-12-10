@@ -16525,7 +16525,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/hindi-movies.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/history-2-latin-america-c95e464122.png": [
       "International-Playlist.m3u",
@@ -22699,6 +22700,7 @@
     ],
     "logos/travel-xp-bangla-915b903e5920a0475a26.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/travel-xp-english-b3aa521bb125b0495ef7.png": [
@@ -23121,7 +23123,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/unused/fon-music-tnt-music.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/unused/global-tv-1080p-5ffc043912.png": [
       "reports/logo-source-registry.json"
@@ -30383,7 +30386,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/hindi-movies.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/history-2-latin-america-c95e464122.png": [
       "International-Playlist.m3u",
@@ -36585,6 +36589,7 @@
     ],
     "logos/travel-xp-bangla-915b903e5920a0475a26.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/travel-xp-english-b3aa521bb125b0495ef7.png": [
@@ -37008,7 +37013,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/unused/fon-music-tnt-music.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/unused/global-tv-1080p-5ffc043912.png": [
       "reports/logo-source-registry.json"
