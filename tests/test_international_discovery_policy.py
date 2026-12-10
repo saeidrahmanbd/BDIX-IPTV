@@ -58,20 +58,46 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 self.assertTrue(reason)
                 self.assertEqual(verified, country)
 
-    def test_existing_primary_index_counts_new_channels_but_excludes_new_backups_review_and_backup(self):
+    def test_identity_index_includes_primary_backup_review_and_both_discovery_queues(self):
         blocks = [
-            ['#EXTINF:-1 tvg-name="Star Gold" group-title="Review",Star Gold', "https://example.org/star-gold-review.m3u8"],
-            ['#EXTINF:-1 tvg-name="Star Movies Select" group-title="Backup",Star Movies Select', "https://example.org/star-movies-select-backup.m3u8"],
-            ['#EXTINF:-1 tvg-name="New Candidate" group-title="New Channels",New Candidate', "https://example.org/new-candidate.m3u8"],
-            ['#EXTINF:-1 tvg-name="Queued Alternate" group-title="New Backups",Queued Alternate', "https://example.org/queued-alternate.m3u8"],
-            ['#EXTINF:-1 tvg-name="Ignored Test" group-title="Test",Ignored Test', "https://example.org/test.m3u8"],
+            ['#EXTINF:-1 tvg-id="star.gold.in" tvg-name="Star Gold" group-title="Review",Star Gold', "https://example.org/star-gold-review.m3u8"],
+            ['#EXTINF:-1 tvg-id="star.movies.in" tvg-name="Star Movies Select" group-title="Backup",Star Movies Select', "https://example.org/star-movies-select-backup.m3u8"],
+            ['#EXTINF:-1 tvg-id="new.candidate.us" tvg-name="New Candidate" group-title="New Channels",New Candidate', "https://example.org/new-candidate.m3u8"],
+            ['#EXTINF:-1 tvg-id="queued.alternate.us" tvg-name="Queued Alternate" group-title="New Backups",Queued Alternate', "https://example.org/queued-alternate.m3u8"],
+            ['#EXTINF:-1 tvg-id="ignored.test" tvg-name="Ignored Test" group-title="Test",Ignored Test', "https://example.org/test.m3u8"],
         ]
         index = discovery.existing_primary_index(blocks)
-        self.assertNotIn(discovery.norm("Star Gold"), index)
-        self.assertNotIn(discovery.norm("Star Movies Select"), index)
-        self.assertIn(discovery.norm("New Candidate"), index)
-        self.assertNotIn(discovery.norm("Queued Alternate"), index)
-        self.assertNotIn(discovery.norm("Ignored Test"), index)
+        for name in ("Star Gold", "Star Movies Select", "New Candidate", "Queued Alternate", "Ignored Test"):
+            self.assertIn(discovery.norm(name), index)
+        self.assertIn("id:star.gold.in", index)
+        self.assertIn("id:queued.alternate.us", index)
+
+    def test_identity_match_uses_provider_id_when_display_name_differs(self):
+        index = discovery.existing_primary_index([
+            ['#EXTINF:-1 tvg-id="shared.channel.in" tvg-name="Canonical Name" group-title="Review",Canonical Name',
+             "https://example.org/canonical.m3u8"],
+        ])
+        candidate = {"tvg-id": "shared.channel.in"}
+        matches = discovery.matching_identity_records(index, candidate, "Different Source Name")
+        self.assertEqual(len(matches), 1)
+        self.assertEqual(matches[0]["tvg-name"], "Canonical Name")
+
+    def test_discovery_queue_target_uses_review_and_backup_as_represented_identities(self):
+        blocks = [
+            ['#EXTINF:-1 tvg-id="review.movie.us" tvg-name="Review Movie" group-title="Review",Review Movie',
+             "https://example.org/review.m3u8"],
+            ['#EXTINF:-1 tvg-id="backup.music.us" tvg-name="Backup Music" group-title="Backup",Backup Music',
+             "https://example.org/backup.m3u8"],
+        ]
+        index = discovery.existing_primary_index(blocks)
+        self.assertEqual(
+            discovery.discovery_queue_target(bool(discovery.matching_identity_records(index, {"tvg-id": "review.movie.us"}, "Review Movie"))),
+            "New Backups",
+        )
+        self.assertEqual(
+            discovery.discovery_queue_target(bool(discovery.matching_identity_records(index, {"tvg-id": "first.time.us"}, "First Time"))),
+            "New Channels",
+        )
 
     def test_ctv_and_busuioc_are_classified_as_music_and_queued_as_new_channels(self):
         cases = [
@@ -982,6 +1008,91 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
         target, reason, _ = self.eligible("Adult Swim", "Entertainment", "US", "AdultSwim.us")
         self.assertIsNone(target)
         self.assertTrue(reason)
+
+
+    def test_baseline_validator_rejects_new_channels_identity_already_in_review_by_tvg_id(self):
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "before.m3u"
+            registry = intl_validator.group_order_policy.load_order()
+            header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
+                                "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
+            existing = '#EXTINF:-1 tvg-id="shared.movie.us" tvg-name="Existing Review Movie" tvg-country="US" group-title="Review",Existing Review Movie\nhttps://example.org/review.m3u8\n'
+            candidate = '#EXTINF:-1 tvg-id="shared.movie.us" tvg-name="Source Alias Movie" tvg-country="US" tvg-content="Movies" group-title="New Channels",Source Alias Movie\nhttps://example.org/new.m3u8\n'
+            baseline.write_text(header + existing, encoding="utf-8")
+            playlist.write_text(header + existing + candidate, encoding="utf-8")
+            with patch.object(intl_validator, "PLAYLIST", playlist):
+                with self.assertRaisesRegex(SystemExit, "identity already exists"):
+                    intl_validator.main(["--baseline", str(baseline)])
+
+    def test_baseline_validator_accepts_movie_alternate_for_review_identity_in_new_backups(self):
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "before.m3u"
+            registry = intl_validator.group_order_policy.load_order()
+            header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
+                                "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
+            existing = '#EXTINF:-1 tvg-id="review.movie.us" tvg-name="Review Movie" tvg-country="US" group-title="Review",Review Movie\nhttps://example.org/review.m3u8\n'
+            alternate = '#EXTINF:-1 tvg-id="review.movie.us" tvg-name="Review Movie" tvg-country="US" tvg-content="Movies" group-title="New Backups",Review Movie\nhttps://example.org/alternate.m3u8\n'
+            baseline.write_text(header + existing, encoding="utf-8")
+            playlist.write_text(header + existing + alternate, encoding="utf-8")
+            with patch.object(intl_validator, "PLAYLIST", playlist):
+                intl_validator.main(["--baseline", str(baseline)])
+
+    def test_baseline_validator_blocks_legacy_new_channels_duplicate_of_review_identity(self):
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "before.m3u"
+            registry = intl_validator.group_order_policy.load_order()
+            header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
+                                 "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
+            review = '#EXTINF:-1 tvg-id="same.movie.us" tvg-name="Same Movie" tvg-country="US" group-title="Review",Same Movie\nhttps://example.org/review.m3u8\n'
+            queued = '#EXTINF:-1 tvg-id="same.movie.us" tvg-name="Same Movie" tvg-country="US" tvg-content="Movies" group-title="New Channels",Same Movie\nhttps://example.org/queued.m3u8\n'
+            content = header + review + queued
+            baseline.write_text(content, encoding="utf-8")
+            playlist.write_text(content, encoding="utf-8")
+            with patch.object(intl_validator, "PLAYLIST", playlist):
+                with self.assertRaisesRegex(SystemExit, "Existing New Channels identity overlaps"):
+                    intl_validator.main(["--baseline", str(baseline)])
+
+    def test_baseline_validator_accepts_existing_new_backup_represented_by_review(self):
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "before.m3u"
+            registry = intl_validator.group_order_policy.load_order()
+            header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
+                                 "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
+            review = '#EXTINF:-1 tvg-id="review.music.us" tvg-name="Review Music" tvg-country="US" group-title="Review",Review Music\nhttps://example.org/review.m3u8\n'
+            queued = '#EXTINF:-1 tvg-id="review.music.us" tvg-name="Review Music" tvg-country="US" tvg-content="Music" group-title="New Backups",Review Music\nhttps://example.org/alternate.m3u8\n'
+            content = header + review + queued
+            baseline.write_text(content, encoding="utf-8")
+            playlist.write_text(content, encoding="utf-8")
+            with patch.object(intl_validator, "PLAYLIST", playlist):
+                intl_validator.main(["--baseline", str(baseline)])
+
+    def test_baseline_validator_rejects_unrepresented_new_backup(self):
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "before.m3u"
+            registry = intl_validator.group_order_policy.load_order()
+            header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
+                                "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
+            candidate = '#EXTINF:-1 tvg-id="orphan.movie.us" tvg-name="Orphan Movie" tvg-country="US" tvg-content="Movies" group-title="New Backups",Orphan Movie\nhttps://example.org/orphan.m3u8\n'
+            baseline.write_text(header, encoding="utf-8")
+            playlist.write_text(header + candidate, encoding="utf-8")
+            with patch.object(intl_validator, "PLAYLIST", playlist):
+                with self.assertRaisesRegex(SystemExit, "no represented International identity"):
+                    intl_validator.main(["--baseline", str(baseline)])
 
 if __name__ == "__main__":
     unittest.main()
