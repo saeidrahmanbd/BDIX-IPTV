@@ -411,7 +411,7 @@ def main():
     target_names_by_id = read_active_target_names()
     target_name_to_ids = read_active_target_name_to_ids(targets)
     if not targets:
-        write_empty_guide("no active tvg-ids found across the published playlists")
+        write_empty_guide("no active tvg-ids found in IPTV-Playlist.m3u")
         return
 
     if WORK.exists():
