@@ -16,15 +16,24 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 - Duplicate URL occurrences removed: **0**
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-09 — `International-Playlist.m3u`
+### 2026-12-10 — `International-Playlist.m3u`
 
-- New channel identities: **0**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- New channel identities: **3**
+- Channel identities removed: **2**
+- Stream URLs added / removed: **3 / 5**
 - Backup URL updates: **0**
-- Logo reference changes: **5**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- Celeb TV UK (1080p)
+- Clubland TV (576i)
+- CTV (India) (1080p)
+
+Removed channel identities (up to 10):
+- CCV
+- Sqala TV
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
