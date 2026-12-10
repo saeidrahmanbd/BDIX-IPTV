@@ -148,6 +148,21 @@ class EPGPublicationSafetyTests(unittest.TestCase):
         self.assertIn('git diff --name-only "${GITHUB_SHA}..${CURRENT_MAIN_SHA}"', refresh)
         self.assertIn("EPG input code/config changed while this candidate was being built", refresh)
 
+    def test_epg_scope_is_limited_to_primary_playlist_everywhere(self):
+        for relative in (
+            "scripts/epg_coverage.py", "scripts/generate_epg.py",
+            "scripts/epg_refresh_needed.py", "scripts/epg_publish_gate_v2.py",
+            "scripts/augment_epg_mapping_from_additional_sources.py",
+            "scripts/augment_epg_mapping_from_iptv_org.py",
+            "scripts/fetch_iptv_org_epg.py", "scripts/validate_report_freshness.py",
+        ):
+            source = (ROOT / relative).read_text(encoding="utf-8")
+            self.assertIn("IPTV-Playlist.m3u", source)
+            self.assertNotIn('Path("International-Playlist.m3u")', source, relative)
+        refresh = (ROOT / ".github/workflows/epg-refresh.yml").read_text(encoding="utf-8")
+        self.assertNotIn("- International-Playlist.m3u", refresh)
+        self.assertNotIn("International\\\\.m3u", refresh)
+        self.assertIn("IPTV-Playlist\\\\.m3u", refresh)
     def test_epg_reports_have_a_valid_current_publication_state(self):
         reports = (
             "reports/epg-coverage.md",
