@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5637,
-  "all_explicitly_referenced_logo_files": 2955,
-  "runtime_referenced_logo_files": 2953,
-  "playlist_referenced_logo_files": 2874,
-  "apparently_unreferenced_by_any_text_file": 2682,
-  "apparently_unreferenced_by_runtime_sources": 2684,
+  "all_explicitly_referenced_logo_files": 2957,
+  "runtime_referenced_logo_files": 2955,
+  "playlist_referenced_logo_files": 2877,
+  "apparently_unreferenced_by_any_text_file": 2680,
+  "apparently_unreferenced_by_runtime_sources": 2682,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -11303,6 +11303,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/24-hour-free-movies-720p-2a4fdea7cd.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -16523,6 +16524,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/hindi-movies.png": [
+      "IPTV-Playlist.m3u"
+    ],
     "logos/history-2-latin-america-c95e464122.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -19702,6 +19706,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/paramount-network-409048c42b.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -19952,6 +19957,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/plus-maisum-44a49d02ed438fcd1607.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -22425,6 +22431,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tlc.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -22691,6 +22698,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/travel-xp-bangla-915b903e5920a0475a26.png": [
+      "IPTV-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/travel-xp-english-b3aa521bb125b0495ef7.png": [
@@ -23111,6 +23119,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
+    ],
+    "logos/unused/fon-music-tnt-music.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/unused/global-tv-1080p-5ffc043912.png": [
       "reports/logo-source-registry.json"
@@ -25117,10 +25128,10 @@
     "logos/1mus.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/24-hour-free-movies-720p-2a4fdea7cd.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -30371,6 +30382,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/hindi-movies.png": [
+      "IPTV-Playlist.m3u"
+    ],
     "logos/history-2-latin-america-c95e464122.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -33560,6 +33574,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/paramount-network-409048c42b.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -33814,7 +33829,9 @@
       "reports/logo-source-registry.json"
     ],
     "logos/plus-maisum-44a49d02ed438fcd1607.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -36299,6 +36316,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tlc.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -36566,6 +36584,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/travel-xp-bangla-915b903e5920a0475a26.png": [
+      "IPTV-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/travel-xp-english-b3aa521bb125b0495ef7.png": [
@@ -36987,6 +37006,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
+    ],
+    "logos/unused/fon-music-tnt-music.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/unused/global-tv-1080p-5ffc043912.png": [
       "reports/logo-source-registry.json"
@@ -39100,7 +39122,6 @@
     "logos/harpal-geo.png",
     "logos/hero.png",
     "logos/hgtv.png",
-    "logos/hindi-movies.png",
     "logos/horse-and-country.png",
     "logos/hungama-tv.png",
     "logos/idman-tv.png",
@@ -41157,7 +41178,6 @@
     "logos/unused/filmrise-classic-tv-720p-0e9327c5d8.png",
     "logos/unused/filmrise-forensic-files-720p-56ce9d346d.png",
     "logos/unused/fon-music-tnt-music-converted-62a531494a.png",
-    "logos/unused/fon-music-tnt-music.png",
     "logos/unused/fortuna-tv-1080p-fc5cd47367.png",
     "logos/unused/fx-1-movies.png",
     "logos/unused/galicia-tv-europa-720p-1fd17e654d.png",
