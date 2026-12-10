@@ -247,6 +247,27 @@ AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
     "sport1": "Backup", "sport2": "Backup",
     "beinsports": "Backup", "channel24": "Backup", "choppertown": "Backup",
     "radionorbatv": "Backup", "sanandatv": "Backup", "tvm3": "Backup",
+    # Exact owner-approved orphan promotions from Backup.
+    "anandatv": "Backup",
+    "asiantv": "Backup",
+    "atnbangla": "Backup",
+    "banglatv": "Backup",
+    "bijoytv": "Backup",
+    "boishakhitv": "Backup",
+    "channeli": "Backup",
+    "deshbanglatv": "Backup",
+    "ekattortv": "Backup",
+    "ekhontv": "Backup",
+    "ekusheytv": "Backup",
+    "globaltv": "Backup",
+    "jamunatv": "Backup",
+    "mohonatv": "Backup",
+    "mytv": "Backup",
+    "news24": "Backup",
+    "nexustv": "Backup",
+    "ntv": "Backup",
+    "somoytv": "Backup",
+    "tsports": "Backup",
 })
 AUTHORIZED_NEW_CHANNEL_PROMOTIONS = {
     "acetv": ("https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8", "International"),
@@ -278,6 +299,17 @@ AUTHORIZED_NEW_CHANNEL_PROMOTIONS = {
     "urbanotv": ("https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/chunklist_w248233257.m3u8", "International"),
     "venusmedia": ("https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8", "International"),
     "zicotv": ("https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8", "International"),
+    # Owner-directed 2026-12-10 exact New Channels promotions.
+    "channelwin": ("https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8", "Religious"),
+    "citichannelonline": ("http://cloud.logichost.in:1935/live/citi/playlist.m3u8", "Indian Entertainment"),
+    "ctv": ("https://stream.ottlive.co.in/ctv/index.m3u8", "Indian Music"),
+    "epickids": ("https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8", "Kids"),
+    "kasargodvision": ("https://live.skystream.in/live/kasaragodvsn/index.m3u8", "Indian Entertainment"),
+    "malabarchannellive": ("http://cloud.logichost.in:1935/live/malabarnews/index.m3u8", "Indian Entertainment"),
+    "malappuramcablevision": ("http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8", "Indian Entertainment"),
+    "nvision": ("https://ipcloud.live/nvision/nvisionhd/index.m3u8", "Indian Entertainment"),
+    "nantv": ("https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8", "Bangladesh"),
+    "thejunglebook": ("https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8", "Kids"),
 }
 
 def authorized_new_channel_promotion_target(info: str, url: str, original_group: str) -> str | None:
@@ -286,6 +318,43 @@ def authorized_new_channel_promotion_target(info: str, url: str, original_group:
         return None
     key = normalize_name(display_name(info))
     rule = AUTHORIZED_NEW_CHANNEL_PROMOTIONS.get(key)
+    if not rule:
+        return None
+    expected_url, target_group = rule
+    if group_of(info) != target_group or stream_url_key(url) != stream_url_key(expected_url):
+        return None
+    return target_group
+
+
+
+# Exact owner-approved 2026-12-10 New Backups -> Backup migrations.
+AUTHORIZED_NEW_BACKUP_TO_BACKUP_MIGRATIONS = {
+    "bhojpuricinema": "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8",
+    "fgnchannel": "https://samitaorigin.tangotv.in/FGNCHANNEL/SAMITAORIGIN/index.m3u8",
+    "minimax": "https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8",
+    "olitv": "https://hlslive.olidigital.in/olitv/olitv/index.m3u8",
+    "safaritv": "https://fta.ektv.in/live/410/master.m3u8",
+    "themovieclub": "https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8",
+}
+
+# One unpaired New Backups identity is promoted to its true primary group.
+AUTHORIZED_NEW_BACKUP_ORPHAN_PROMOTIONS = {
+    "balleballe": ("https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8", "Indian Music"),
+}
+
+def is_authorized_new_backup_to_backup_migration(info: str, url: str, original_group: str) -> bool:
+    """Allow only exact owner-approved New Backups alternates to enter Backup."""
+    if original_group.strip() != "New Backups" or group_of(info) != "Backup":
+        return False
+    expected_url = AUTHORIZED_NEW_BACKUP_TO_BACKUP_MIGRATIONS.get(normalize_name(display_name(info)))
+    return bool(expected_url and stream_url_key(url) == stream_url_key(expected_url))
+
+
+def authorized_new_backup_primary_promotion_target(info: str, url: str, original_group: str) -> str | None:
+    """Allow an exact, owner-approved unpaired New Backups identity to become primary."""
+    if original_group.strip() != "New Backups":
+        return None
+    rule = AUTHORIZED_NEW_BACKUP_ORPHAN_PROMOTIONS.get(normalize_name(display_name(info)))
     if not rule:
         return None
     expected_url, target_group = rule
@@ -789,6 +858,7 @@ def restore() -> None:
             if not (
                 is_authorized_primary_to_backup_migration(record[0], url, original["group"])
                 or is_duplicate_primary_to_backup_migration(record[0], original["group"], current_active_identity_keys)
+                or (is_authorized_new_backup_to_backup_migration(record[0], url, original["group"]) and bool(identity_keys(record[0]) & primary_identity_keys))
                 or is_authorized_primary_to_review_migration(record[0], url, original["group"])
             ):
                 record[0] = original["info"]
