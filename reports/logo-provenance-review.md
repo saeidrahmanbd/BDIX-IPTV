@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-10T00:19:08+00:00**
+Generated: **2026-12-10T06:05:03+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **8e0bc36b918130a5a9859e34063cc505e761f67aca04e80131fd14211769b3a4**
+- IPTV-Playlist.m3u SHA-256: **86b97c587650db576460b3afc53ad946925f6c3403330e5d14e0c8edc7798e67**
 - International-Playlist.m3u SHA-256: **6715c14c74748a287e8bd9d5c4dd029dcdfa2fd1d42018ecdb29a50bd5c9cbc6**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 107 | 1 | 1538 |
+| IPTV-Playlist.m3u | 0 | 101 | 1 | 1534 |
 | International-Playlist.m3u | 0 | 1084 | 0 | 3086 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4624**
+- Logos needing attribution review: **4620**
 - Unofficial fallback logos: **1**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4624 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4620 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -87,7 +87,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | b4u-bhojpuri.png | B4U Bhojpuri | B4UBhojpuri.in@SD |
 | b4u-kadak.png | B4U Kadak | B4UKadak.in@SD |
 | b4u-kadak.png | Kadak | Kadak |
-| balle-balle.png | Balle Balle HD (1080p) | BalleBalle.in@HD |
+| balle-balle.png | Balle Balle | BalleBalle.in@HD |
 | balle-balle.png | Balle Balle | BalleBalle.in@SD |
 | channel-118787e52776ee648504.png | Первый Музыкальный Канал Россия | custom.firstmusicchannelruhd |
 | channel-118787e52776ee648504.png | Матур ТВ | custom.maturtv |
@@ -108,8 +108,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | fashion-tv-aa7f9461cf.png | FashionTV | FashionTV.ru@SD |
 | fashion-tv-aa7f9461cf.png | FashionTV Paris L'Original | FashionTVParisLOriginal.fr@SD |
 | fashion-tv-aa7f9461cf.png | FashionTV Secrets | FashionTVSecrets.fr@HD |
-| fgn-channel-457deb675633d43440bd.png | FGN Channel | FGNChannel.in |
-| fgn-channel-457deb675633d43440bd.png | FGN Channel (360p) | FGNChannel.in@SD |
 | fox-sports.png | Fox Sports 501 | Fox.501.uk |
 | fox-sports.png | FOX Sports | fox.sports.com |
 | g-series-drama.png | G Series Drama | 019de785-3995-7e6d-9338-21fd1417ccee |
@@ -125,8 +123,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | hadi-tv-1-38c0fcb267a0bae57a0e.png | Hadi TV Dua | HadiTVDua.pk |
 | hbo.png | HBO | HBOAsia.sg@SD |
 | hbo.png | HBO Sur 2 | custom.hbosur2 |
-| history-tv18.png | History TV18 HD (1080p) [Geo-blocked] | HistoryTV18.in@HD |
-| history-tv18.png | History TV18 Hindi | custom.historytv18hindi |
 | m-sports.png | AYM Sports | M-Sports |
 | m-sports.png | M Sports | MSports.pk@SD |
 | maasranga-tv.png | Maasranga TV | MaasrangaTV.bd |

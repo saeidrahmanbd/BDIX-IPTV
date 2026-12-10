@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-10T00:17:35+00:00**
-Source playlist SHA-256: **8e0bc36b918130a5a9859e34063cc505e761f67aca04e80131fd14211769b3a4**
+Generated: **2026-12-10T06:03:14+00:00**
+Source playlist SHA-256: **86b97c587650db576460b3afc53ad946925f6c3403330e5d14e0c8edc7798e67**
 
 Status: **PASS**
 
-- Current entries: **1646**
+- Current entries: **1636**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -20,15 +20,15 @@ Status: **PASS**
 - New/changed duplicate primary channel numbers (blocking): **0**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
 - Permanently banned channel entries across all IPTV groups: **0**
-- Primary entries missing channel numbers: **0**
-- Primary channel-number sequence issues (non-blocking; existing row order is protected): **51**
-- Numbered review entries: **0**
+- Primary entries missing channel numbers: **12**
+- Primary channel-number sequence issues (non-blocking; existing row order is protected): **56**
+- Numbered review entries: **50**
 - Same-ID metadata name conflicts: **0**
-- Orphan Backup entries: **3**
-- Active rows with incomplete required metadata: **1**
-- tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **29**
-- Raw resolution/geoblock name tags: **28**
+- Orphan Backup entries: **8**
+- Active rows with incomplete required metadata: **2**
+- tvg-id/channel-id inconsistencies: **1**
+- Entries missing tvg-language: **3**
+- Raw resolution/geoblock name tags: **3**
 - Missing logos in active groups: **1**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
@@ -42,7 +42,7 @@ Status: **PASS**
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
 
 ## Channel-Number Sequence Review
-Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **51**.
+Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **56**.
 
 ## Blocking Reasons
 No hard safety blockers detected.
@@ -57,12 +57,14 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- orphan Backup entries awaiting owner review: 3
-- active entries with incomplete identity/country/logo metadata: 1
-- entries missing tvg-language: 29
-- raw resolution/geoblock tags in channel names: 28
+- orphan Backup entries awaiting owner review: 8
+- active entries with incomplete identity/country/logo metadata: 2
+- tvg-id/channel-id inconsistencies: 1
+- entries missing tvg-language: 3
+- primary entries missing tvg-chno: 12
+- Backup/Review/discovery entries still numbered: 50
+- raw resolution/geoblock tags in channel names: 3
 - missing logos: 1
-- New queue candidates pending owner review: 6
 
 ## Review-queue logo gaps
 
@@ -76,43 +78,13 @@ None.
 
 ## Raw name tags
 
-- **NAN TV (720p)** — New Channels
-- **Channel WIN (720p)** — New Channels
-- **Citi Channel Online (720p)** — New Channels
-- **Epic Kids Digital (1080p)** — New Channels
-- **Filmazia (576p)** — New Channels
-- **History TV18 HD (1080p) [Geo-blocked]** — New Channels
-- **Kids Zone (720p)** — New Channels
-- **Madani Channel English (720p)** — New Channels
-- **Madani Channel Urdu (720p)** — New Channels
-- **Malabar Channel Live (720p)** — New Channels
-- **Malappuram Cable Vision (1080p)** — New Channels
-- **N Vision (1080p)** — New Channels
-- **One Golf (720p)** — New Channels
-- **Pickleball Now (720p) [Geo-blocked]** — New Channels
-- **The Jungle Book (1080p)** — New Channels
-- **Zee Horror Nights (1080p)** — New Channels
-- **Zodiak TV (1080p)** — New Channels
-- **CTV (India) (1080p)** — New Channels
-- **Balle Balle HD (1080p)** — New Backups
-- **Bhojpuri Cinema (1080p)** — New Backups
-- **FGN Channel (360p)** — New Backups
-- **Minimax (Pakistan) (360p)** — New Backups
-- **Oli TV (India) (1080p)** — New Backups
-- **Safari TV (576p)** — New Backups
-- **The Movie Club (1080p)** — New Backups
 - **B4U Music (576p)** — Review
 - **PTV Sports (1080p)** — Review
 - **Quran TV (Pakistan) (576p)** — Review
 
 ## Queue validation
 
-- Filmazia (576p) has provisional/unverified queue country PK
-- Kids Zone (720p) has provisional/unverified queue country PK
-- Madani Channel English (720p) has provisional/unverified queue country PK
-- Madani Channel Urdu (720p) has provisional/unverified queue country PK
-- One Golf (720p) has provisional/unverified queue country PK
-- Minimax (Pakistan) (360p) has provisional/unverified queue country PK
+Queue country checks completed.
 
 ## Missing local logo files
 

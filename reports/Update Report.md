@@ -1,6 +1,6 @@
 # Update Report
 
-_Last generated: **2026-12-10 05:21 UTC**_
+_Last generated: **2026-12-10 06:05 UTC**_
 
 Source playlist SHA-256: **86b97c587650db576460b3afc53ad946925f6c3403330e5d14e0c8edc7798e67**
 
@@ -16,37 +16,37 @@ Source playlist SHA-256: **86b97c587650db576460b3afc53ad946925f6c3403330e5d14e0c
 | Bangladesh | **67** |
 | India | **346** |
 | Backup Stream Entries | **455** |
-| IPTV Local Logos | **STALE** |
+| IPTV Local Logos | **99.9%** |
 | IPTV EPG Programme Coverage | **48%** |
 | IPTV EPG Mapping | **52.9%** |
-| Stream Health Tested | **STALE** |
-| Stream Health Failures | **STALE** |
-| Persistent Failures | **STALE** |
-| Near-Duplicate URL Families | **STALE / UNKNOWN** |
-| Audit findings (review warnings included) | **STALE / UNKNOWN** |
-| Pre-Publish Gate | **STALE / UNKNOWN** |
-| Pre-Publish Gate Generated | **2026-12-10T00:17:35+00:00** |
+| Stream Health Tested | **1636** |
+| Stream Health Failures | **249** |
+| Persistent Failures | **18** |
+| Near-Duplicate URL Families | **9** |
+| Audit findings (review warnings included) | **25** |
+| Pre-Publish Gate | **PASS** |
+| Pre-Publish Gate Generated | **2026-12-10T06:03:14+00:00** |
 
-## Quality Controls (STALE / UNKNOWN — saved audit values shown for reference)
-- Duplicate stream URLs: **STALE / UNKNOWN (last saved: 0)**
-- Metadata conflicts (canonical primary scope): **STALE / UNKNOWN (last saved: 0)**
-- Same-name / different-ID collisions (canonical primary scope): **STALE / UNKNOWN (last saved: 3)**
+## Quality Controls 
+- Duplicate stream URLs: **0**
+- Metadata conflicts (canonical primary scope): **0**
+- Same-name / different-ID collisions (canonical primary scope): **5**
 - Cross-queue metadata identity variants: **0**
 - Cross-queue same-name / different-ID collisions: **16**
-- Duplicate primary identities: **STALE / UNKNOWN (last saved: 0)**
-- Primary channel-number collisions: **STALE / UNKNOWN (last saved: 0)**
-- Primary entries missing channel numbers: **STALE / UNKNOWN (last saved: 0)**
-- Logo exceptions: **STALE / UNKNOWN (last saved: 1)**
-- Malformed EXTINF entries: **STALE / UNKNOWN (last saved: 0)**
-- Category block-order issues: **STALE / UNKNOWN (last saved: 0)**
-- Alphabetical ordering issues: **STALE / UNKNOWN (last saved: 0)**
-- Signed/tokenized URLs: **STALE / UNKNOWN (last saved: 9)**
+- Duplicate primary identities: **0**
+- Primary channel-number collisions: **0**
+- Primary entries missing channel numbers: **12**
+- Logo exceptions: **1**
+- Malformed EXTINF entries: **0**
+- Category block-order issues: **0**
+- Alphabetical ordering issues: **12**
+- Signed/tokenized URLs: **9**
 
 ## Safety & Automation
 - Stream health is non-destructive and keeps per-URL failure history.
 - Backup streams are never automatically deleted because of health failures.
 - `Backup` stores alternate streams; `Review`, `New Channels`, and `New Backups` are review-only queues and are excluded from Xtream.
-- Pre-publish gate status: **STALE / UNKNOWN**
+- Pre-publish gate status: **PASS**
 - Canonical channel identity index: reports/channel-identity-index.json
 
 ## Counting Scope
@@ -66,14 +66,14 @@ Source playlist SHA-256: **86b97c587650db576460b3afc53ad946925f6c3403330e5d14e0c
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-12-10T00:17:34.619246+00:00** | **STALE** |
+| Playlist audit | **2026-12-10T06:03:13.677676+00:00** | **CURRENT** |
 | EPG coverage / two-playlist inventory | **2026-12-10T05:21:06+00:00** | **CURRENT** |
-| Stream health | **2026-12-10T00:18:56+00:00** | **STALE** |
-| Pre-publish gate | **2026-12-10T00:17:35+00:00** | **STALE** |
+| Stream health | **2026-12-10T06:04:48+00:00** | **CURRENT** |
+| Pre-publish gate | **2026-12-10T06:03:14+00:00** | **CURRENT** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
-- Latest entries change: **1646 → 1646**
-- Latest health failures: **210 → 200**
+- Latest entries change: **1646 → 1636**
+- Latest health failures: **200 → 249**
 
 Historical records are retained in reports/maintenance-history.json.

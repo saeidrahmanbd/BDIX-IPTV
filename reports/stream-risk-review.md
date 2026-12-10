@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-10T00:18:56+00:00**
-IPTV-Playlist.m3u SHA-256: **8e0bc36b918130a5a9859e34063cc505e761f67aca04e80131fd14211769b3a4**
+Generated: **2026-12-10T06:04:48+00:00**
+IPTV-Playlist.m3u SHA-256: **86b97c587650db576460b3afc53ad946925f6c3403330e5d14e0c8edc7798e67**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -14,7 +14,7 @@ Generated from the current playlist and latest available stream-health report. C
 - Signed endpoints expiring within 72 hours: **0**
 - Signed endpoints with no parseable expiry: **0**
 - Xtream-style credential paths (credentials redacted): **20**
-- Proxy/worker-host routes: **12** (0 primary, 12 Backup)
+- Proxy/worker-host routes: **11** (5 primary, 6 Backup)
 - /api/play/ relay routes: **0**
 - Expiry is parsed only from explicit Unix timestamps; opaque signatures remain UNKNOWN and are never guessed.
 
@@ -22,16 +22,14 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1646 |
-| Reachable | 1446 |
-| Failed this check | 200 |
+| Streams tested | 1636 |
+| Reachable | 1387 |
+| Failed this check | 249 |
 | Persistent failures (3+ consecutive) | 18 |
 
 ### Persistent failures
 
-- **R Plus Gold** — Backup — consecutive failed days: **3** — HTTP 404
-- **Untold Stories of the E R** — Documentaries — consecutive failed days: **3** — HTTP 404
-- **Mix Hollywood** — International — consecutive failed days: **3** — HTTP 404
+- **R Plus Gold** — Backup — consecutive failed days: **3** — 206
 - **8XM** — Review — consecutive failed days: **11** — HTTP 404
 - **AMN TV** — Review — consecutive failed days: **14** — HTTP 404
 - **ATN Music** — Review — consecutive failed days: **11** — HTTP 404
@@ -44,8 +42,10 @@ Generated from the current playlist and latest available stream-health report. C
 - **Hindi Hits** — Review — consecutive failed days: **11** — HTTP 404
 - **Kalika TV** — Review — consecutive failed days: **6** — HTTP 404
 - **MNTV (Tamil)** — Review — consecutive failed days: **6** — HTTP 404
+- **Mix Hollywood** — Review — consecutive failed days: **3** — HTTP 404
 - **Only Music** — Review — consecutive failed days: **10** — HTTP 404
 - **Thanima** — Review — consecutive failed days: **6** — HTTP 404
+- **Untold Stories of the E R** — Review — consecutive failed days: **3** — HTTP 404
 - **Zee Bangla** — Review — consecutive failed days: **12** — HTTP 404
 
 ## /streamtest/ Endpoints
@@ -55,6 +55,7 @@ Generated from the current playlist and latest available stream-health report. C
 | 8XM | Pakistani | vodzong.mjunoon.tv:8087 | /streamtest/8XM-131/playlist.m3u8 |
 | A Plus | Pakistani | cdn4.mjunoon.tv:8087 | /streamtest/118M/chunks.m3u8 |
 | Ary Digital | Pakistani | cdn4.mjunoon.tv:8087 | /streamtest/84M/chunks.m3u8 |
+| AVT Khyber | Pakistani | vodzong.mjunoon.tv:8087 | /streamtest/AVTKhyber-114/playlist.m3u8 |
 | Bol Entertainment | Pakistani | vodzong.mjunoon.tv:8087 | /streamtest/Channel5-159-4/playlist.m3u8 |
 | Green Entertainment | Pakistani | cdn4.mjunoon.tv:8087 | /streamtest/166M/chunks.m3u8 |
 | Jalwa TV | Pakistani | cdn4.mjunoon.tv:8087 | /streamtest/135M/chunks.m3u8 |
@@ -62,13 +63,12 @@ Generated from the current playlist and latest available stream-health report. C
 | See TV | Pakistani | vodzong.mjunoon.tv:8087 | /streamtest/SeeTV-156/playlist.m3u8 |
 | Waseb TV | Pakistani | vodzong.mjunoon.tv:8087 | /streamtest/WASEB-130/playlist.m3u8 |
 | Animal Planet | Documentaries | vodzong.mjunoon.tv:8087 | /streamtest/Animal-Planet-158-3/playlist.m3u8 |
+| Paighan TV | Religious | cdn4.mjunoon.tv:8087 | /streamtest/107M/chunks.m3u8 |
 | Quran | Religious | vodzong.mjunoon.tv:8087 | /streamtest/SaudiQuran-142/playlist.m3u8 |
 | Hum TV | Backup | cdn4.mjunoon.tv:8087 | /streamtest/82M/chunks.m3u8 |
 | Jalwa TV | Backup | vodzong.mjunoon.tv:8087 | /streamtest/JalwaTV-135/live/135M/chunks.m3u8 |
-| Minimax (Pakistan) (360p) | New Backups | vodzong.mjunoon.tv:8087 | /streamtest/disckids-157-1/playlist.m3u8 |
+| Minimax | Backup | vodzong.mjunoon.tv:8087 | /streamtest/disckids-157-1/playlist.m3u8 |
 | 8XM | Review | cdn4.mjunoon.tv:8087 | /streamtest/131M/chunks.m3u8 |
-| AVT Khyber | Review | vodzong.mjunoon.tv:8087 | /streamtest/AVTKhyber-114/playlist.m3u8 |
-| Paighan TV | Review | cdn4.mjunoon.tv:8087 | /streamtest/107M/chunks.m3u8 |
 
 ## Signed / Token-Query Endpoints
 
@@ -129,18 +129,17 @@ Worker routes are relayed endpoints, not direct broadcaster sources. The Sananda
 
 | Channel | Group | Host |
 |---|---|---|
-| ATN News | Backup | iptv-proxy.ahmed-bd-org.workers.dev |
-| Boishakhi TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Channel S | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Jago News 24 | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| Jamuna TV | Backup | iptv-proxy.ahmed-bd-org.workers.dev |
-| Jamuna TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | ME TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | Movie Bangla | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| News 24 | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | PTC Music | Backup | iptvlive.ahmed-bd-org.workers.dev |
 | SA TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| Somoy TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
+| ATN News | Review | iptv-proxy.ahmed-bd-org.workers.dev |
+| Boishakhi TV | Review | iptvlive.ahmed-bd-org.workers.dev |
+| Jamuna TV | Review | iptvlive.ahmed-bd-org.workers.dev |
+| News 24 | Review | iptvlive.ahmed-bd-org.workers.dev |
+| Somoy TV | Review | iptvlive.ahmed-bd-org.workers.dev |
 
 ## Hosted /api/play/ Relay Routes
 
