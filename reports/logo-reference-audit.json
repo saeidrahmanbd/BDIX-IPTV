@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5637,
-  "all_explicitly_referenced_logo_files": 2958,
-  "runtime_referenced_logo_files": 2956,
+  "all_explicitly_referenced_logo_files": 2957,
+  "runtime_referenced_logo_files": 2955,
   "playlist_referenced_logo_files": 2878,
-  "apparently_unreferenced_by_any_text_file": 2679,
-  "apparently_unreferenced_by_runtime_sources": 2681,
+  "apparently_unreferenced_by_any_text_file": 2680,
+  "apparently_unreferenced_by_runtime_sources": 2682,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -13318,6 +13318,7 @@
     ],
     "logos/celeb-tv-uk-12cb2a94c10df05c4119.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/celestial-movies-ed30baf6b6d7f3161498.png": [
@@ -13886,6 +13887,7 @@
     ],
     "logos/clubland-tv-576i-2d6f410c0f8b839972c7.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/cmc-tv.png": [
@@ -21592,9 +21594,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/sqala-tv-1080p-d174c17569.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/sristi-tv-772e078ab196764d315f.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -27167,6 +27166,7 @@
     ],
     "logos/celeb-tv-uk-12cb2a94c10df05c4119.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/celestial-movies-ed30baf6b6d7f3161498.png": [
@@ -27736,6 +27736,7 @@
     ],
     "logos/clubland-tv-576i-2d6f410c0f8b839972c7.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/cmc-tv.png": [
@@ -35480,9 +35481,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/sqala-tv-1080p-d174c17569.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/sristi-tv-772e078ab196764d315f.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -40804,6 +40802,7 @@
     "logos/sony-tv-hd.png",
     "logos/spacetoon-arabic-576p.png",
     "logos/spocetoon.png",
+    "logos/sqala-tv-1080p-d174c17569.png",
     "logos/squirrel-576p.png",
     "logos/star-bangla.png",
     "logos/star-channel.png",
