@@ -799,7 +799,7 @@ def restore() -> None:
                     f"ERROR: baseline contains repeated stream URL for {url}; refusing ambiguous restore."
                 )
             baseline_by_url[key] = {"url": url, "group": group, "info": info}
-        if group not in PROTECTED and info and not is_authorized_removal(info, url):
+        if group in PRIMARY_GROUPS and info and not is_authorized_removal(info, url):
             primary_identity_keys.update(identity_keys(info))
 
     used_numbers: set[int] = set()
