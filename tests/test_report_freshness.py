@@ -62,18 +62,15 @@ class ReportFreshnessTests(unittest.TestCase):
     def tearDown(self):
         self.temp.cleanup()
 
-    def test_current_reports_match_both_core_playlists(self):
+    def test_current_reports_match_primary_playlist_scope(self):
         self.assertEqual(check_reports(self.root, now=self.now), [])
 
-    def test_health_mode_requires_current_international_playlist_fingerprint(self):
+    def test_health_mode_does_not_make_international_playlist_an_epg_input(self):
         self.assertEqual(check_reports(self.root, now=self.now, mode="health"), [])
         with (self.root / "International-Playlist.m3u").open("a", encoding="utf-8") as stream:
             stream.write("# health changed playlist bytes\n")
         errors = check_reports(self.root, now=self.now, mode="health")
-        self.assertTrue(any(
-            "international-stream-health.md: fingerprint does not match current International-Playlist.m3u" in item
-            for item in errors
-        ))
+        self.assertEqual(errors, [])
 
     def test_generated_mode_also_requires_current_stream_health(self):
         self.assertEqual(check_reports(self.root, now=self.now, mode="generated"), [])
@@ -88,12 +85,11 @@ class ReportFreshnessTests(unittest.TestCase):
         errors = check_reports(self.root, now=self.now)
         self.assertTrue(any("fingerprint does not match current IPTV-Playlist.m3u" in item for item in errors))
 
-    def test_international_change_invalidates_shared_epg_and_logo_reports(self):
+    def test_international_change_does_not_invalidate_shared_epg_reports(self):
         with (self.root / "International-Playlist.m3u").open("a", encoding="utf-8") as stream:
             stream.write("# change\n")
-        errors = check_reports(self.root, now=self.now, epg_publication_approved=False)
-        self.assertTrue(any("epg-coverage.md: fingerprint does not match current International-Playlist.m3u" in item for item in errors))
-        self.assertTrue(any("logo-authenticity-manifest.json: fingerprint does not match current International-Playlist.m3u" in item for item in errors))
+        errors = check_reports(self.root, now=self.now, mode="epg", epg_publication_approved=False)
+        self.assertEqual(errors, [])
 
     def test_stale_epg_report_is_reported(self):
         report = self.root / "reports" / "epg-coverage.md"
