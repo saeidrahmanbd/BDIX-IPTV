@@ -1964,7 +1964,6 @@ The table includes every active channel identity without usable current/future g
 | Playlist | Header status |
 |---|---|
 | IPTV-Playlist.m3u | OK |
-| International-Playlist.m3u | OK |
 
 ## Primary Playlist Fingerprint
 
