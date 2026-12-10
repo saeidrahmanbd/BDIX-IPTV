@@ -2,15 +2,15 @@
 
 Generated: **2026-12-10T07:04:44+00:00**
 
-This report audits active unique channel identities across the two maintained playlists configured in the automated EPG pipeline. A source mapping is not counted as usable current/future coverage unless it has a valid programme interval and valid non-empty multilingual title data within the generator's -6-hour/+7-day window; English titles rank first, then Bengali, then other valid languages.
+This report audits active unique channel identities in IPTV-Playlist.m3u only. A source mapping is not counted as usable current/future coverage unless it has a valid programme interval and valid non-empty multilingual title data within the generator's -6-hour/+7-day window; English titles rank first, then Bengali, then other valid languages.
 The XMLTV guide is published at **epg/epg.xml**. The published guide uses the playlist's tvg-id as the XMLTV channel ID, not the upstream provider's source ID.
 
 ## Overall Coverage
 
-- Active unique playlist channel IDs audited: **2639**
-- IDs with an EPG source mapping: **1039/2639 (39.4%)**
-- IDs with usable current/future source schedules (nonblank multilingual titles (English preferred, then Bengali, then other valid languages)): **900/2639 (34.1%)**
-- IDs with no EPG source mapping: **1600**
+- Active unique playlist channel IDs audited: **985** (last primary-only audit)
+- IDs with an EPG source mapping: **519/985 (52.7%)** (last primary-only audit)
+- IDs with usable current/future source schedules: **477/985 (48.4%)** (last primary-only audit)
+- IDs with no EPG source mapping: **466** (last primary-only audit)
 
 ## Coverage by Playlist Group
 
@@ -1966,8 +1966,6 @@ The table includes every active channel identity without usable current/future g
 | IPTV-Playlist.m3u | OK |
 | International-Playlist.m3u | OK |
 
-## Source Playlist Fingerprints
+## Primary Playlist Fingerprint
 
-- IPTV-Playlist.m3u SHA-256: **d9f6a798e3b3be41e15f753371c22f677c1012cdaade7e652de05206dc4ffcfd**
-- International-Playlist.m3u SHA-256: **6715c14c74748a287e8bd9d5c4dd029dcdfa2fd1d42018ecdb29a50bd5c9cbc6**
-
+This report will be regenerated for IPTV-Playlist.m3u by the primary-scoped EPG run.
