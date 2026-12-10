@@ -23,10 +23,7 @@ from official_epg_sources import (
     MAASRANGA_SOURCE, MAASRANGA_CHANNEL_ID, fetch_maasranga_programmes,
 )
 
-PLAYLISTS = [
-    Path("IPTV-Playlist.m3u"),
-    Path("International-Playlist.m3u"),
-]
+PLAYLISTS = [Path("IPTV-Playlist.m3u")]
 INACTIVE_GROUPS = {"Backup", "Review", "Test", "Not Playing", "New Channels", "New Backups", "New Backup"}
 MAPPING = Path("reports/epg-channel-mapping.csv")
 OUTPUT = Path("epg/epg.xml")
@@ -270,7 +267,7 @@ def playlist_entry_country_code(tvg_id, tvg_country="", group=""):
 
 
 def active_playlist_country_codes():
-    """Return country codes represented by active entries in the two maintained playlists."""
+    """Return country codes represented by active entries in IPTV-Playlist.m3u."""
     countries = set()
     for playlist_path in PLAYLISTS:
         if not playlist_path.is_file():
@@ -508,7 +505,7 @@ def fetch_xmltv_sources_concurrently(source_urls, max_workers=SOURCE_FETCH_WORKE
 
 
 def playlist_channels():
-    """Include primary channel IDs from the two maintained playlists, keeping main-list names first."""
+    """Include active channel IDs from IPTV-Playlist.m3u only."""
     out = {}
     for playlist_path in PLAYLISTS:
         if not playlist_path.exists():
