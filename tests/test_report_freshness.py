@@ -65,12 +65,11 @@ class ReportFreshnessTests(unittest.TestCase):
     def test_current_reports_match_primary_playlist_scope(self):
         self.assertEqual(check_reports(self.root, now=self.now), [])
 
-    def test_health_mode_does_not_make_international_playlist_an_epg_input(self):
+    def test_health_mode_ignores_international_playlist_fingerprint(self):
         self.assertEqual(check_reports(self.root, now=self.now, mode="health"), [])
         with (self.root / "International-Playlist.m3u").open("a", encoding="utf-8") as stream:
-            stream.write("# health changed playlist bytes\n")
-        errors = check_reports(self.root, now=self.now, mode="health")
-        self.assertEqual(errors, [])
+            stream.write("# health changed playlist bytes\\n")
+        self.assertEqual(check_reports(self.root, now=self.now, mode="health"), [])
 
     def test_generated_mode_also_requires_current_stream_health(self):
         self.assertEqual(check_reports(self.root, now=self.now, mode="generated"), [])
@@ -87,7 +86,7 @@ class ReportFreshnessTests(unittest.TestCase):
 
     def test_international_change_does_not_invalidate_shared_epg_reports(self):
         with (self.root / "International-Playlist.m3u").open("a", encoding="utf-8") as stream:
-            stream.write("# change\n")
+            stream.write("# change\\n")
         errors = check_reports(self.root, now=self.now, mode="epg", epg_publication_approved=False)
         self.assertEqual(errors, [])
 
