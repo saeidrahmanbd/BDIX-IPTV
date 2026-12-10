@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5638,
-  "all_explicitly_referenced_logo_files": 2959,
-  "runtime_referenced_logo_files": 2957,
+  "all_explicitly_referenced_logo_files": 2957,
+  "runtime_referenced_logo_files": 2955,
   "playlist_referenced_logo_files": 2877,
-  "apparently_unreferenced_by_any_text_file": 2679,
-  "apparently_unreferenced_by_runtime_sources": 2681,
+  "apparently_unreferenced_by_any_text_file": 2681,
+  "apparently_unreferenced_by_runtime_sources": 2683,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -16524,9 +16524,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/hindi-movies.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/history-2-latin-america-c95e464122.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -19554,7 +19551,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/oli-tv-india-b4a7917c53.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -23129,9 +23125,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
-    ],
-    "logos/unused/fon-music-tnt-music.png": [
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/unused/global-tv-1080p-5ffc043912.png": [
       "reports/logo-source-registry.json"
@@ -30392,9 +30385,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/hindi-movies.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/history-2-latin-america-c95e464122.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -33432,7 +33422,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/oli-tv-india-b4a7917c53.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -37027,9 +37016,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/unused/fon-music-tnt-music.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/unused/global-tv-1080p-5ffc043912.png": [
       "reports/logo-source-registry.json"
     ],
@@ -39142,6 +39128,7 @@
     "logos/harpal-geo.png",
     "logos/hero.png",
     "logos/hgtv.png",
+    "logos/hindi-movies.png",
     "logos/horse-and-country.png",
     "logos/hungama-tv.png",
     "logos/idman-tv.png",
@@ -41197,6 +41184,7 @@
     "logos/unused/filmrise-classic-tv-720p-0e9327c5d8.png",
     "logos/unused/filmrise-forensic-files-720p-56ce9d346d.png",
     "logos/unused/fon-music-tnt-music-converted-62a531494a.png",
+    "logos/unused/fon-music-tnt-music.png",
     "logos/unused/fortuna-tv-1080p-fc5cd47367.png",
     "logos/unused/fx-1-movies.png",
     "logos/unused/galicia-tv-europa-720p-1fd17e654d.png",
