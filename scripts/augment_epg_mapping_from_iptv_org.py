@@ -36,7 +36,7 @@ def parse_xmltv_time(value):
 
 
 def playlist_channels():
-    """Read active identities from both maintained playlists, preserving alternate labels."""
+    """Read active identities from IPTV-Playlist.m3u, preserving alternate labels."""
     channels = []
     seen = set()
     for playlist in PLAYLISTS:
