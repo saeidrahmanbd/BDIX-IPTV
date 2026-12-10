@@ -22,10 +22,7 @@ REPO = "https://github.com/iptv-org/epg.git"
 WORK = Path("/tmp/iptv-org-epg")
 OUTPUT = Path("/tmp/iptv-org-guide.xml")
 TARGET_CHANNELS = Path("/tmp/iptv-org-target.channels.xml")
-PLAYLISTS = (
-    Path("IPTV-Playlist.m3u"),
-    Path("International-Playlist.m3u"),
-)
+PLAYLISTS = (Path("IPTV-Playlist.m3u"),)
 MAPPING = Path("reports/epg-channel-mapping.csv")
 SITES = (
     # India: retain the provider catalogues already used by the repository.
