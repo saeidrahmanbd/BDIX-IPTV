@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5637,
-  "all_explicitly_referenced_logo_files": 2957,
-  "runtime_referenced_logo_files": 2955,
+  "all_explicitly_referenced_logo_files": 2955,
+  "runtime_referenced_logo_files": 2953,
   "playlist_referenced_logo_files": 2874,
-  "apparently_unreferenced_by_any_text_file": 2680,
-  "apparently_unreferenced_by_runtime_sources": 2682,
+  "apparently_unreferenced_by_any_text_file": 2682,
+  "apparently_unreferenced_by_runtime_sources": 2684,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -1370,7 +1370,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/india/dhinchaak-in.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/india/gnt-in.png": [
@@ -2796,7 +2795,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/main/countries/india/dhinchaak-in.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/main/countries/india/sony-ten-3-hd-in.png": [
@@ -14536,7 +14534,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dhinchaak-580df26d1a347f20843d.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/dhool-tv.png": [
@@ -17985,12 +17982,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/madani-channel-english.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/madani-channel-urdu.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/madani-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -19598,7 +19589,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/one-golf-36270d54cd690374be10.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/one-music-television-fed2160d53.png": [
@@ -25127,6 +25117,7 @@
     "logos/1mus.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/24-hour-free-movies-720p-2a4fdea7cd.png": [
@@ -25140,6 +25131,7 @@
     "logos/2tv-1080p.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/30a-golf-kingdom.png": [
@@ -25288,6 +25280,7 @@
     "logos/a-spor-537eb67565.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -25569,6 +25562,7 @@
     "logos/amar-bangla.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/amc-afghanistan-1080p.png": [
@@ -25702,7 +25696,6 @@
     "logos/ananda-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -26085,6 +26078,7 @@
     "logos/atn-bangla-uk.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/atn-bangla.png": [
@@ -26117,6 +26111,7 @@
     "logos/atv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/audiokiss-1080p.png": [
@@ -26232,6 +26227,7 @@
     "logos/ayna-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ayush-tv.png": [
@@ -26383,7 +26379,6 @@
     "logos/banglavision.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/bantul-the-great-35f9777f.png": [
@@ -26496,7 +26491,6 @@
     "logos/bein-sports.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/bejoy-kids-823648ad26.png": [
@@ -27222,7 +27216,6 @@
     "logos/channel-i.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/channel-s-bangladesh.png": [
@@ -28379,7 +28372,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dhinchaak-580df26d1a347f20843d.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/dhool-tv.png": [
@@ -31710,7 +31702,6 @@
     ],
     "logos/local-logo-cnn.png": [
       "IPTV-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/lol-tv.png": [
@@ -31845,12 +31836,6 @@
     "logos/madani-channel-bangla.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/madani-channel-english.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/madani-channel-urdu.png": [
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/madani-tv.png": [
@@ -33463,7 +33448,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/one-golf-36270d54cd690374be10.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/one-music-television-fed2160d53.png": [
@@ -35133,7 +35117,6 @@
     "logos/somoy-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -35955,7 +35938,6 @@
     "logos/t-sports.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -40193,6 +40175,8 @@
     "logos/lollywood-hd-tv.png",
     "logos/lotus-tv.png",
     "logos/mad.png",
+    "logos/madani-channel-english.png",
+    "logos/madani-channel-urdu.png",
     "logos/magentamusik-360-1080p.png",
     "logos/magnificent-movies-network.png",
     "logos/makkal-tv.png",
