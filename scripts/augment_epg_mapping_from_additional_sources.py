@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add conservative Indian EPG mappings from both maintained playlists.
+"""Add conservative Indian EPG mappings from IPTV-Playlist.m3u only.
 
 Only active Indian identities are considered, including Indian channels placed
 in the International playlist. A mapping is added or extended only when a
