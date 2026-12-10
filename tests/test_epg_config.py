@@ -744,7 +744,7 @@ class EpgConfigTests(unittest.TestCase):
              generate_epg.HUM_TV_SOURCE, generate_epg.RTV_SOURCE, generate_epg.BTV_SOURCE],
         )
 
-    def test_generator_covers_both_maintained_playlists(self):
+    def test_generator_uses_only_the_primary_playlist(self):
         tree = ast.parse(GEN)
         playlists = next(
             node.value
@@ -761,7 +761,7 @@ class EpgConfigTests(unittest.TestCase):
             and elt.args
             and isinstance(elt.args[0], ast.Constant)
         ]
-        self.assertEqual(paths, ["IPTV-Playlist.m3u", "International-Playlist.m3u"])
+        self.assertEqual(paths, ["IPTV-Playlist.m3u"])
 
     def test_rtv_official_schedule_source_is_configured(self):
         coverage_sources = literal(COV, "SOURCES")
@@ -1101,18 +1101,17 @@ class EpgMappingAugmentationTests(unittest.TestCase):
             "https://example.test/live.m3u8\n"
         )
 
-    def test_iptv_org_mapping_reads_both_maintained_playlists_and_infers_regions(self):
+    def test_iptv_org_mapping_reads_only_primary_playlist_and_infers_regions(self):
         with tempfile.TemporaryDirectory() as tmp:
             iptv = Path(tmp) / "IPTV-Playlist.m3u"
             international = Path(tmp) / "International-Playlist.m3u"
             iptv.write_text("#EXTM3U\n" + self._entry("ColorsBangla.in@HD", "Colors Bangla", "Indian Bangla", "IN"), encoding="utf-8")
             international.write_text("#EXTM3U\n" + self._entry("CCTV6.cn@HD", "CCTV6", "China"), encoding="utf-8")
-            with patch.object(iptv_org_augment, "PLAYLISTS", (iptv, international)):
+            with patch.object(iptv_org_augment, "PLAYLISTS", (iptv,)):
                 channels = iptv_org_augment.playlist_channels()
         by_id = {channel[0]: channel for channel in channels}
-        self.assertEqual(set(by_id), {"ColorsBangla.in@HD", "CCTV6.cn@HD"})
+        self.assertEqual(set(by_id), {"ColorsBangla.in@HD"})
         self.assertEqual(by_id["ColorsBangla.in@HD"][3], "IN")
-        self.assertEqual(by_id["CCTV6.cn@HD"][3], "CN")
 
     def test_indian_provider_discovery_respects_explicit_territory_qualifier(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -1125,11 +1124,11 @@ class EpgMappingAugmentationTests(unittest.TestCase):
                 + self._entry("Channel.in@India", "Channel India", "International"),
                 encoding="utf-8",
             )
-            with patch.object(additional_augment, "PLAYLISTS", (iptv, international)):
+            with patch.object(additional_augment, "PLAYLISTS", (iptv,)):
                 channels = additional_augment.playlist_channels()
-        self.assertEqual([channel["tvg_id"] for channel in channels], ["Channel.in@India"])
+        self.assertEqual(channels, [])
 
-    def test_indian_provider_discovery_includes_indian_ids_in_international_playlist(self):
+    def test_indian_provider_discovery_ignores_international_playlist(self):
         with tempfile.TemporaryDirectory() as tmp:
             iptv = Path(tmp) / "IPTV-Playlist.m3u"
             international = Path(tmp) / "International-Playlist.m3u"
@@ -1140,9 +1139,9 @@ class EpgMappingAugmentationTests(unittest.TestCase):
                 + self._entry("CCTV6.cn@HD", "CCTV6", "China"),
                 encoding="utf-8",
             )
-            with patch.object(additional_augment, "PLAYLISTS", (iptv, international)):
+            with patch.object(additional_augment, "PLAYLISTS", (iptv,)):
                 channels = additional_augment.playlist_channels()
-        self.assertEqual([channel["tvg_id"] for channel in channels], ["ColorsBangla.in@HD"])
+        self.assertEqual(channels, [])
 
     def test_iptv_org_can_append_a_current_schedule_to_a_stale_existing_mapping(self):
         rows = [{
