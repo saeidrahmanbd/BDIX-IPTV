@@ -250,7 +250,7 @@ AUTHORIZED_BACKUP_MIGRATIONS.update({
     "bijoytv": ("https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8", "Bangladesh"),
     "boishakhitv": ("https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8", "Bangladesh"),
     "channeli": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
-    "deshbanglatv": [\n        ("https://play-gencdn.easypecker.com/gencdn/glaxytv/index.m3u8", "Bangladesh"),\n        ("http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),\n    ],
+    "deshbanglatv": [("https://play-gencdn.easypecker.com/gencdn/glaxytv/index.m3u8", "Bangladesh"), ("http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/tracks-v1a1/mono.m3u8", "Bangladesh")],
     "ekattortv": ("https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8", "Bangladesh"),
     "ekhontv": ("http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8", "Bangladesh"),
     "ekusheytv": ("http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8", "Bangladesh"),
