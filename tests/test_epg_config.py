@@ -1212,11 +1212,9 @@ class EpgMappingAugmentationTests(unittest.TestCase):
         self.assertEqual(rows["Popflix"]["epg_id"], "GBAJ400045P5")
         self.assertEqual(rows["Popflix"]["source"], source)
         self.assertEqual(rows["Popflix"]["status"], "MAPPED")
-        self.assertEqual(rows["Wipeout Xtra Powered by Banijay"]["group"], "United Kingdom")
-        self.assertEqual(rows["Wipeout Xtra Powered by Banijay"]["tvg_id"], "Wipeout Xtra Powered by Banijay")
-        self.assertEqual(rows["Wipeout Xtra Powered by Banijay"]["epg_id"], "GBBD3000001QB")
-        self.assertEqual(rows["Wipeout Xtra Powered by Banijay"]["source"], source)
-        self.assertEqual(rows["Wipeout Xtra Powered by Banijay"]["status"], "MAPPED")
+        # Wipeout Xtra was removed from the maintained primary playlist.
+        # Do not require a stale mapping row for an inactive channel.
+        self.assertNotIn("Wipeout Xtra Powered by Banijay", rows)
 
 
 if __name__ == "__main__":
