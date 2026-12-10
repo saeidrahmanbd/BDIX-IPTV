@@ -162,8 +162,8 @@ class EPGPublicationSafetyTests(unittest.TestCase):
             self.assertNotIn("International-Playlist.m3u", source, relative)
         refresh = (ROOT / ".github/workflows/epg-refresh.yml").read_text(encoding="utf-8")
         self.assertNotIn("- International-Playlist.m3u", refresh)
-        self.assertNotIn("International\\\\.m3u", refresh)
-        self.assertIn("IPTV-Playlist\\\\.m3u", refresh)
+        self.assertNotIn("International\\.m3u", refresh)
+        self.assertIn("IPTV-Playlist\.m3u", refresh)
     def test_epg_reports_have_a_valid_current_publication_state(self):
         reports = (
             "reports/epg-coverage.md",
