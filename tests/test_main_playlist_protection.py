@@ -84,6 +84,27 @@ class MainPlaylistProtectionTests(unittest.TestCase):
     def test_owner_approved_backup_migrations_require_exact_url_and_target_group(self):
         cases = [
             ("B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "Indian Entertainment"),
+
+            ("Ananda TV", "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8", "Bangladesh"),
+            ("Asian TV", "https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8", "Bangladesh"),
+            ("ATN Bangla", "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
+            ("Bangla TV", "https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8", "Bangladesh"),
+            ("Bijoy TV", "https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8", "Bangladesh"),
+            ("Boishakhi TV", "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8", "Bangladesh"),
+            ("Channel I", "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
+            ("Desh Bangla TV", "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
+            ("Ekattor TV", "https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8", "Bangladesh"),
+            ("Ekhon TV", "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8", "Bangladesh"),
+            ("Ekushey TV", "http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8", "Bangladesh"),
+            ("Global TV", "http://190.93.224.42/GLOBAL/index.m3u8", "Bangladesh"),
+            ("Jamuna TV", "https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8", "Bangladesh"),
+            ("Mohona TV", "https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8", "Bangladesh"),
+            ("My TV", "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/index.m3u8", "Bangladesh"),
+            ("News 24", "https://amg13643-amg13643c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c1-amgplt0016/playlist.m3u8", "Bangladesh"),
+            ("Nexus TV", "https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8", "Bangladesh"),
+            ("NTV", "https://tvsen5.aynaott.com/JHPxHAWonztVucyc4GzF/index.m3u8", "Bangladesh"),
+            ("Somoy TV", "https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8", "Bangladesh"),
+            ("T Sports", "http://27.124.71.27/T-Sports/index.m3u8", "Bangladesh"),
             ("Islamic TV", "https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8", "Bangladesh"),
             ("Manoranjan TV", "https://fta.ektv.in/live/23/master.m3u8", "Indian Entertainment"),
             ("Only Music", "https://livestream.unlimitedcdn.com/onlymusic/index.m3u8", "Indian Music"),
@@ -211,6 +232,7 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             ("Channel WIN", "https://cdn.pishow.tv/ott/live/229/master.m3u8", "291", "ChannelWIN.in@SD"),
             ("FGN Channel", "http://103.175.73.12:8080/live/856/856_0.m3u8", "356", "FGNChannel.in"),
             ("iPlus TV", "https://5dd3981940faa.streamlock.net/iplustv/iplustv/chunklist_w1445132565.m3u8", "362", "iPlusTV.in"),
+            ("Amozhgary TV", "https://app-live.org/live/3268334b/index.m3u8", "943", "AmozhgaryTV.iq"),
         ]
         for name, url, number, channel_id in examples:
             with self.subTest(name=name):
@@ -399,10 +421,10 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         ]
         before = [
             ("Indian Movies", "Bhojpuri Cinema", "https://primary.example/bhojpuri.m3u8", "112", "BhojpuriCinema.in@SD"),
+            ("Indian Movies", "The Movie Club", "https://primary.example/movieclub.m3u8", "168", "TheMovieClub.in@HD"),
             ("Indian Music", "Oli TV", "https://primary.example/oli.m3u8", "206", "OliTV.in@SD"),
             ("Documentaries", "Safari TV", "https://primary.example/safari.m3u8", "853", "SafariTV.in@SD"),
             ("Kids", "Minimax", "https://primary.example/minimax.m3u8", "902", "custom.minimax"),
-            ("Indian Movies", "The Movie Club", "https://primary.example/movieclub.m3u8", "168", "TheMovieClub.in@HD"),
             ("Religious", "FGN Channel", "https://primary.example/fgn.m3u8", "992", "FGNChannel.in"),
         ]
         after = list(before) + [("Backup", name, url, "", channel_id) for name, url, channel_id in cases]
