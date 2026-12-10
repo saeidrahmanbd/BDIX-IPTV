@@ -1307,7 +1307,7 @@ def main():
         "",
         f"Generated: **{datetime.now(timezone.utc).isoformat(timespec='seconds')}**",
         "",
-        "This report measures IPTV-Playlist.m3u only. International-Playlist.m3u is not an EPG input.",
+        "This report measures active channel identities from the primary IPTV playlist only.",
         "",
         "| Playlist | Stream entries | Active unique IDs | Mapped IDs | Current/future source schedules | IDs in published guide | IDs with published schedules | No mapping | EPG header |",
         "|---|---:|---:|---:|---:|---:|---:|---:|---|",
