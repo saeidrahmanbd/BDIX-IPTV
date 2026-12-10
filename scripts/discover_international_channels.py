@@ -443,16 +443,40 @@ def discovery_queue_target(is_represented):
  return "New Backups" if is_represented else "New Channels"
 
 
+def identity_index_keys(a,name):
+ """Return normalized display-name and provider-ID keys for one channel identity."""
+ keys=set()
+ name_key=norm(name or a.get("tvg-name",""))
+ if name_key:keys.add(name_key)
+ for field in ("tvg-id","channel-id"):
+  value=str(a.get(field) or "").strip().casefold()
+  if value:keys.add("id:"+value)
+ return keys
+
+
+def matching_identity_records(index,a,name):
+ """Find represented rows by normalized name or either stable channel identifier."""
+ found=[]; seen=set()
+ for key in identity_index_keys(a,name):
+  for record in index.get(key,[]):
+   marker=id(record)
+   if marker not in seen:
+    seen.add(marker); found.append(record)
+ return found
+
+
 def existing_primary_index(blocks):
- """Index represented primaries, including New Channels but excluding alternate/hold queues."""
- existing_primary=defaultdict(list)
- excluded={"not playing","test","review","backup","backups","adult","new backup","new backups"}
+ """Index every existing identity, including Primary, Backup, Review and both queues.
+
+ Adult and Test identities are indexed too: a new candidate must not silently
+ duplicate or reclassify protected content merely because it is not a primary.
+ """
+ represented=defaultdict(list)
  for block in blocks:
-  a=attrs(block[0]); name=name_of(block); key=norm(name)
-  group=(a.get("group-title") or "").strip().casefold()
-  if key and group not in excluded:
-   existing_primary[key].append(a)
- return existing_primary
+  a=attrs(block[0]); name=name_of(block)
+  for key in identity_index_keys(a,name):
+   represented[key].append(a)
+ return represented
 
 def main():
  if not PLAYLIST.exists():raise SystemExit("International-Playlist.m3u not found; refusing to create it.")
@@ -495,26 +519,43 @@ def main():
  planned={k:list(v) for k,v in existing_primary.items()}
  for a,name,url,key,base,code in candidates:
   if not key:continue
-  is_backup=key in planned
+  matches=matching_identity_records(planned,a,name)
+  if matches:
+   matched_names={norm(item.get("tvg-name","")) for item in matches if norm(item.get("tvg-name",""))}
+   if len(matched_names)>1:
+    rejected["ambiguous cross-group identity match"]+=1; continue
+   matched_groups={(item.get("group-title") or "").strip().casefold() for item in matches}
+   if "adult" in matched_groups:
+    rejected["protected Adult identity collision"]+=1; continue
+   if "test" in matched_groups:
+    rejected["test identity collision"]+=1; continue
+   is_backup=True
+   canonical=matches[0]
+  else:
+   is_backup=False
+   canonical=a
   if is_backup:
    if len(backup_rows)>=MAX_NEW_BACKUPS:continue
-   target=discovery_queue_target(is_backup); canonical=planned[key][0]; cname=canonical.get("tvg-name",name).strip(); ccode=country_code(canonical)
+   target=discovery_queue_target(True)
+   cname=canonical.get("tvg-name",name).strip(); ccode=country_code(canonical)
   else:
    if len(new_rows)>=MAX_NEW_CHANNELS:continue
-   target=discovery_queue_target(is_backup)
+   target=discovery_queue_target(False)
    if code in ISO_CODES and code not in {"BD","IN","PK"}:
     if per_country[code]>=MAX_NEW_PER_GROUP:continue
     per_country[code]+=1
    if per_group[target]>=MAX_NEW_PER_GROUP:continue
-   canonical=a; cname=name; ccode=code
+   cname=name; ccode=code
   logo=local_logo(a,cname)
   if is_backup and not logo:logo=local_logo(canonical,cname)
-  additions.append([make_extinf(canonical,cname,target,ccode,logo,base),url])
+  additions.append([make_extinf(a,cname,target,ccode,logo,base),url])
   if is_backup:backup_rows.append((cname,ccode,url))
   else:
    new_rows.append((cname,target,ccode,url))
    per_group[target]+=1
-   planned.setdefault(key,[]).append(attrs(additions[-1][0]))
+  staged_attrs=attrs(additions[-1][0])
+  for identity_key in identity_index_keys(staged_attrs,cname):
+   planned.setdefault(identity_key,[]).append(staged_attrs)
  # The independent International contract explicitly includes New Channels and New Backups.
  existing_group_names=[attrs(b[0]).get("group-title","").strip() for b in existing]
  registry=category_registry(existing_group_names+[attrs(row[0]).get("group-title","").strip() for row in additions])
