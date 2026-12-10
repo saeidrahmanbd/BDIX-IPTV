@@ -15,7 +15,13 @@ ARY_DIGITAL_CHANNEL_ID = "ary.digital.pk"
 RTV_SOURCE = "https://rtvonline.com/home/"
 # The current site surfaces its dated daily schedule article on this section page;
 # retain the legacy homepage as a fallback for layout changes.
-RTV_HOME_SOURCES = ("https://rtvonline.com/index.php/bangladesh", RTV_SOURCE)
+# The current daily schedule article is consistently listed on RTV's social-media
+# category page; the older Bangladesh section/homepage often omit its link.
+RTV_HOME_SOURCES = (
+    "https://rtvonline.com/index.php/feed/atom/social-media",
+    "https://rtvonline.com/index.php/bangladesh",
+    RTV_SOURCE,
+)
 RTV_LIVE_SOURCE = "https://www.rtvbd.tv/live.php"
 # Keep the apex host as a verified-HTTPS fallback when the www certificate chain is broken.
 RTV_LIVE_SOURCES = (RTV_LIVE_SOURCE, "https://rtvbd.tv/live.php")

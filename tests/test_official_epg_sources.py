@@ -12,6 +12,7 @@ from official_epg_sources import (
     ARY_DIGITAL_SOURCE, ARY_DIGITAL_CHANNEL_ID,
     _parse_ary_weekly_events, fetch_ary_digital_programmes,
     _RtvArticleLinkParser,
+    fetch_rtv_programmes,
     _parse_rtv_daily_programmes,
     _parse_rtv_live_programmes,
     _fetch_rtv_live_programmes,
@@ -63,6 +64,51 @@ class RtvArticleLinkParserTests(unittest.TestCase):
             '<a href="/news/123">বাংলাদেশ-পাকিস্তানের ম্যাচসহ টিভিতে আজকের খেলা</a>'
         )
         self.assertEqual(links, [])
+
+    def test_daily_schedule_discovered_from_social_media_listing(self):
+        from io import BytesIO
+        from unittest.mock import patch
+        from urllib.error import URLError
+
+        listing = (
+            '<a href="/entertainment/rtv/420758">'
+            'আরটিভিতে আজ (১০ ডিসেম্বর) যা দেখবেন</a>'
+        )
+        article = """
+        <p>বৃহস্পতিবার, ১০ ডিসেম্বর ২০২৬, ২৫ অগ্রহায়ণ ১৪৩৩।</p>
+        <p>সকাল ৯টায় টকশো ‘আজ পত্রিকায়’।</p>
+        <p>সকাল ৯টা ৪৫ মিনিটে ‘সকালের সংবাদ’।</p>
+        <p>সকাল ১০টা ১০ মিনিটে বাংলা ছায়াছবি ‘প্রেমের প্রতিদান’।</p>
+        <p>দুপুর ২টা ১০ মিনিটে বাংলা ছায়াছবি ‘চরম অপমান’।</p>
+        <p>বিকেল ৫টা ৩০ মিনিটে নির্বাচিত ধারাবাহিক নাটক।</p>
+        <p>সন্ধ্যা ৬টা ৫ মিনিটে ‘লিটল স্টার সিজন-২’।</p>
+        <p>সন্ধ্যা ৬টা ৪৫ মিনিটে ‘সন্ধ্যার সংবাদ’।</p>
+        <p>সন্ধ্যা ৭টা ৩০ মিনিটে ‘এই রাত তোমার আমার’।</p>
+        <p>রাত ৮টায় নির্বাচিত একক নাটক ‘গোলাপজান’।</p>
+        <p>রাত ৯টা ২০ মিনিটে ধারাবাহিক নাটক ‘মোস্তফা’।</p>
+        <p>রাত ১০টায় ধারাবাহিক নাটক ‘এই ঘর এই সংসার’।</p>
+        <p>রাত ১০টা ৪৫ মিনিটে ‘রাতের সংবাদ’।</p>
+        <p>রাত ১১টা ২৫ মিনিটে লাইভ ‘মিউজিক স্টেশন’。</p>
+        """
+        now = datetime(2026, 12, 10, 3, 0, tzinfo=timezone.utc)
+        with patch(
+            "official_epg_sources.urllib.request.urlopen",
+            side_effect=[
+                URLError("legacy weekly schedule unavailable"),
+                BytesIO(listing.encode("utf-8")),
+                BytesIO(article.encode("utf-8")),
+            ],
+        ) as open_url:
+            programmes = fetch_rtv_programmes(now)
+
+        self.assertEqual(open_url.call_count, 3)
+        self.assertIn(
+            "feed/atom/social-media",
+            open_url.call_args_list[1].args[0].full_url,
+        )
+        self.assertGreaterEqual(len(programmes), 8)
+        self.assertTrue(all(item["channel_id"] == "RTV.bd" for item in programmes))
+        self.assertTrue(all(item["stop_dt"] > item["start_dt"] for item in programmes))
 
 
 
