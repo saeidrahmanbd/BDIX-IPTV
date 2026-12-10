@@ -74,7 +74,7 @@ class EPGRefreshNeededTests(unittest.TestCase):
 
     def test_international_playlist_changes_do_not_invalidate_epg_freshness(self):
         international = self.root / "International-Playlist.m3u"
-        international.write_text("#EXTM3U\\n# unrelated change\\n", encoding="utf-8")
+        international.write_text("#EXTM3U\n# unrelated change\n", encoding="utf-8")
         skip, reasons = assess_freshness(self.root, now=self.now, max_age_hours=8)
         self.assertTrue(skip, reasons)
 
