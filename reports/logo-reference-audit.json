@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5638,
-  "all_explicitly_referenced_logo_files": 2959,
-  "runtime_referenced_logo_files": 2957,
+  "all_explicitly_referenced_logo_files": 2958,
+  "runtime_referenced_logo_files": 2956,
   "playlist_referenced_logo_files": 2874,
-  "apparently_unreferenced_by_any_text_file": 2679,
-  "apparently_unreferenced_by_runtime_sources": 2681,
+  "apparently_unreferenced_by_any_text_file": 2680,
+  "apparently_unreferenced_by_runtime_sources": 2682,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -12392,9 +12392,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/axs-tv-576p.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/ayna-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -12535,7 +12532,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/bangla-vision-b1aa5e5d03.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/banglar-kontho.png": [
@@ -13911,7 +13907,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cnn-e3b37e3419bea3acd269.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/code-fashion-tv-1080p-eba84a3007.png": [
@@ -15465,7 +15460,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/family-feud-fb6a0afeb0695598f853.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/fan-1080p.png": [
@@ -18383,7 +18377,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/messatida-tv-a5ca95c15e.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/meta-film-tv.png": [
@@ -20045,7 +20038,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/pooya-tv-6fbf1da8c1.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/pop-world-tv-720p-3faede8b6c.png": [
@@ -26233,9 +26225,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/axs-tv-576p.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/ayna-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -26378,7 +26367,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/bangla-vision-b1aa5e5d03.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/banglar-kontho.png": [
@@ -27758,7 +27746,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cnn-e3b37e3419bea3acd269.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/code-fashion-tv-1080p-eba84a3007.png": [
@@ -29322,7 +29309,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/family-feud-fb6a0afeb0695598f853.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/fan-1080p.png": [
@@ -32253,7 +32239,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/messatida-tv-a5ca95c15e.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/meta-film-tv.png": [
@@ -33922,7 +33907,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/pooya-tv-6fbf1da8c1.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/pop-world-tv-720p-3faede8b6c.png": [
@@ -39036,6 +39020,7 @@
     "logos/axn-black-poland.png",
     "logos/axn-black-united-states-hungary-576p.png",
     "logos/axn.png",
+    "logos/axs-tv-576p.png",
     "logos/axs.png",
     "logos/ayush-next-communication-network-f7c7f33323dd3095ae15.png",
     "logos/az-cinema-1080p.png",
