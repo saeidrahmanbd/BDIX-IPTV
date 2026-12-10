@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-10T11:58:09+00:00**
+Generated: **2026-12-10T12:05:23+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **fc2cb975cef75be0002f053ca68d00bb74466b1a8b0df13dca369a179a83beac**
+- IPTV-Playlist.m3u SHA-256: **7e16420de5298bcfc179ca876a705c3cbfe900df106c1251a6e3631a27c93a0e**
 - International-Playlist.m3u SHA-256: **575e956faf1120b7de75b0a89d708bf4f353f4cf3dc17d86b5274b333618b585**
 
 ## Summary
@@ -1512,7 +1512,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Nagorik TV | nagorik-tv-90b5d16aaf.png | Backup |
 | IPTV-Playlist.m3u | Nexus TV | nexus-tv.png | Backup |
 | IPTV-Playlist.m3u | NRB TV | nrb-tv.png | Backup |
-| IPTV-Playlist.m3u | Oli TV | oli-tv-india-b4a7917c53.png | Backup |
+| IPTV-Playlist.m3u | Oli TV | oli-tv.png | Backup |
 | IPTV-Playlist.m3u | Pardesi TV | pardesi-tv.png | Backup |
 | IPTV-Playlist.m3u | Pasand TV | pasand-tv.png | Backup |
 | IPTV-Playlist.m3u | Peace TV Bangla | peace-tv-bangla.png | Backup |

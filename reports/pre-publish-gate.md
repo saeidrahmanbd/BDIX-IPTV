@@ -1,12 +1,12 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-10T11:43:51+00:00**
-Source playlist SHA-256: **d9f6a798e3b3be41e15f753371c22f677c1012cdaade7e652de05206dc4ffcfd**
+Generated: **2026-12-10T12:05:26+00:00**
+Source playlist SHA-256: **7e16420de5298bcfc179ca876a705c3cbfe900df106c1251a6e3631a27c93a0e**
 
-Status: **BLOCK**
+Status: **PASS**
 
-- Current entries: **1643**
-- Duplicate stream URLs: **2**
+- Current entries: **1641**
+- Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
 - Primary streams quarantined: **0**
@@ -20,13 +20,13 @@ Status: **BLOCK**
 - New/changed duplicate primary channel numbers (blocking): **0**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
 - Permanently banned channel entries across all IPTV groups: **0**
-- Primary entries missing channel numbers: **19**
-- Primary channel-number sequence issues (non-blocking; existing row order is protected): **56**
-- Numbered review entries: **50**
+- Primary entries missing channel numbers: **0**
+- Primary channel-number sequence issues (non-blocking; existing row order is protected): **66**
+- Numbered review entries: **0**
 - Same-ID metadata name conflicts: **0**
-- Orphan Backup entries: **8**
-- Active rows with incomplete required metadata: **2**
-- tvg-id/channel-id inconsistencies: **1**
+- Orphan Backup entries: **4**
+- Active rows with incomplete required metadata: **1**
+- tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **3**
 - Raw resolution/geoblock name tags: **3**
 - Missing logos in active groups: **1**
@@ -42,10 +42,10 @@ Status: **BLOCK**
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
 
 ## Channel-Number Sequence Review
-Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **56**.
+Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **66**.
 
 ## Blocking Reasons
-- duplicate stream URLs: 2
+No hard safety blockers detected.
 
 ## Channel-number collision review
 
@@ -57,12 +57,9 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- orphan Backup entries awaiting owner review: 8
-- active entries with incomplete identity/country/logo metadata: 2
-- tvg-id/channel-id inconsistencies: 1
+- orphan Backup entries awaiting owner review: 4
+- active entries with incomplete identity/country/logo metadata: 1
 - entries missing tvg-language: 3
-- primary entries missing tvg-chno: 19
-- Backup/Review/discovery entries still numbered: 50
 - raw resolution/geoblock tags in channel names: 3
 - missing logos: 1
 

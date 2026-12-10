@@ -1,38 +1,38 @@
 # IPTV Playlist Audit
-Generated: **2026-12-10T11:43:50.418660+00:00**
-Source playlist SHA-256: **d9f6a798e3b3be41e15f753371c22f677c1012cdaade7e652de05206dc4ffcfd**
+Generated: **2026-12-10T12:05:25.183585+00:00**
+Source playlist SHA-256: **7e16420de5298bcfc179ca876a705c3cbfe900df106c1251a6e3631a27c93a0e**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1643**
-- Unique channel IDs: **1081**
-- IDs with multiple streams: **286**
-- Duplicate stream URLs: **2**
+- Playlist entries: **1641**
+- Unique channel IDs: **1079**
+- IDs with multiple streams: **287**
+- Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
-- Same-name / different-ID collisions: **5**
+- Same-name / different-ID collisions: **4**
 - Cross-queue same-ID name variants (review): **0**
 - Cross-queue normalized-name/different-ID groups (review): **17**
 - Cross-country backup collisions: **0**
-- IDs with multiple logo references: **2**
+- IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **1**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1643**
+- Logo references checked: **1641**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **9**
 - Primary channel-number collisions: **0**
-- Primary channel-number sequence issues (review only): **56**
-- Primary entries missing channel numbers: **19**
+- Primary channel-number sequence issues (review only): **66**
+- Primary entries missing channel numbers: **0**
 - Primary entries missing tvg-country: **0**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **13**
+- Alphabetical ordering issues: **11**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **9**
@@ -43,8 +43,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 
 ## Duplicate Stream URL Conflicts
 
-- `e1256401671c0518` — FON Music [International] (FONMusic.us); TNT Music [International] (custom.tntmusic)
-- `7c4e1a0a6a647bc2` — Hindi Movie Classic 24 [Indian Movies] (new.hindi.movie.classic.24); Hindi Movies 3 [Indian Movies] (custom.hindimovies3)
+None.
 
 ## Primary Metadata Completeness
 
@@ -85,7 +84,7 @@ No same-ID label variants found across groups.
 - Same normalized name: Sony Max [sonymax.in@hd] (Review); Sony Max [sonymax.in@sd] (Backup); Sony Max [sonymax.in@sd] (Indian Movies)
 - Same normalized name: Sony Sports Ten 3 [sonysportsten3.in] (Review); Sony Sports Ten 3 [sonysportsten3hindi.in@sd] (Review)
 - Same normalized name: Star Plus [starplus.in] (Backup); Star Plus [starplus.in] (Indian Entertainment); Star Plus [starplus.in@hd] (Review)
-- Same normalized name: Zee Bangla [colorsbangla.in@sd] (Indian Bangla); Zee Bangla [zeebangla.in@hd] (Backup); Zee Bangla [zeebangla.in@hd] (Review); Zee Bangla [zeebangla.in@sd] (Review)
+- Same normalized name: Zee Bangla [colorsbangla.in@sd] (Backup); Zee Bangla [colorsbangla.in@sd] (Indian Bangla); Zee Bangla [zeebangla.in@hd] (Review); Zee Bangla [zeebangla.in@sd] (Review)
 
 ## Duplicate IDs
 
@@ -301,6 +300,12 @@ No same-ID label variants found across groups.
 ### colorsbangla.in@hd (2 streams)
 - Colors Bangla — Indian Bangla — http://premiumtvs.space:80/live/[REDACTED]/[REDACTED]/98882.ts
 - Colors Bangla — Review — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/60.m3u8
+### colorsbangla.in@sd (5 streams)
+- Zee Bangla — Indian Bangla — http://103.16.24.4:8083/12.m3u8
+- Zee Bangla — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/98881.ts
+- Zee Bangla — Backup — https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
+- Zee Bangla — Backup — https://raw.githubusercontent.com/ahan443/vibe-tv/refs/heads/main/ZeeBanglaHD.m3u8
+- Zee Bangla — Backup — https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
 ### colorscineplex.uk (2 streams)
 - Colors Cineplex — Indian Movies — https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
 - Colors Cineplex — Backup — https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
@@ -1206,11 +1211,7 @@ No same-ID label variants found across groups.
 ### zeeanmol.in (2 streams)
 - Zee Anmol — Indian Entertainment — https://drk6xq0vhn.gpcdn.net/hls/zee_anmol_h8tq4lm2rv6wz1p.m3u8
 - Zee Anmol — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/203.ts
-### zeebangla.in@hd (6 streams)
-- Zee Bangla — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/98881.ts
-- Zee Bangla — Backup — https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
-- Zee Bangla — Backup — https://raw.githubusercontent.com/ahan443/vibe-tv/refs/heads/main/ZeeBanglaHD.m3u8
-- Zee Bangla — Backup — https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
+### zeebangla.in@hd (2 streams)
 - Zee Bangla — Review — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/59.m3u8
 - Zee Bangla — Review — https://tvsen6.aynaott.com/ZeeBangla/index.m3u8
 ### zeetv.in@sd (3 streams)
@@ -1249,8 +1250,9 @@ None.
 ## Primary Channel-Number Sequence (Review Only)
 
 - **ATN Bangla UK** — expected channel number a number above 1026, found 5
+- **Bijoy TV** — expected channel number a number above 1055, found 1028
+- **Boishakhi TV** — expected channel number a number above 1056, found 1029
 - **BTV National** — expected channel number a number above 1029, found 14
-- **Channel 9** — expected channel number a number above 17, found 16
 - **Channel S** — expected channel number a number above 1030, found 996
 - **Channel S UK** — expected channel number a number above 996, found 21
 - **Desh TV** — expected channel number a number above 1031, found 26
@@ -1260,6 +1262,7 @@ None.
 - **Maasranga TV** — expected channel number a number above 1036, found 43
 - **Movie Bangla** — expected channel number a number above 1037, found 47
 - **Nagorik TV** — expected channel number a number above 1038, found 50
+- **News 24** — expected channel number a number above 1057, found 1040
 - **NRB TV** — expected channel number a number above 1041, found 54
 - **NTV Europe** — expected channel number a number above 1042, found 56
 - **Shikor TV Canada** — expected channel number a number above 998, found 61
@@ -1267,37 +1270,35 @@ None.
 - **TBN 24 USA** — expected channel number a number above 1044, found 65
 - **DD Bangla** — expected channel number a number above 1005, found 75
 - **Sangeet Bangla** — expected channel number a number above 1015, found 92
+- **Chhaya Chitram Telugu** — expected channel number a number above 1059, found 115
 - **Colors Cineplex** — expected channel number a number above 985, found 116
+- **Pitaara** — expected channel number a number above 1060, found 149
 - **Thalaa TV** — expected channel number a number above 987, found 167
-- **Boogle Bollywood** — expected channel number a number above 1045, found 185
+- **Balle Balle** — expected channel number a number above 1045, found 184
 - **Dhool TV** — expected channel number a number above 1046, found 188
+- **Raj Musix Kannada** — expected channel number a number above 1061, found 216
 - **City Channel** — expected channel number a number above 1047, found 259
 - **DD Bihar** — expected channel number a number above 1007, found 275
 - **KCM India** — expected channel number a number above 1048, found 327
 - **Malabar Plus** — expected channel number a number above 1049, found 1017
 - **Manoranjan Grand** — expected channel number a number above 1050, found 334
 - **Namma Bangalore** — expected channel number a number above 1051, found 340
+- **Puthuyugam TV** — expected channel number a number above 1062, found 359
 - **RK TV** — expected channel number a number above 364, found 64
 - **Utsav Plus** — expected channel number a number above 989, found 394
+- **Bol Entertainment** — expected channel number a number above 1063, found 416
 - **ACC Digital Network** — expected channel number a number above 1008, found 429
 - **ACI Sport TV** — expected channel number a number above 1009, found 431
 - **Arena4** — expected channel number a number above 1011, found 434
 - **AYM Sports** — expected channel number a number above 1012, found 437
 - **Sport 1 (Hungary)** — expected channel number a number above 999, found 574
 - **Sport 2 (Hungary)** — expected channel number a number above 1000, found 575
-- **Türkmenistan Sport** — expected channel number a number above 607, found 602
-- **Vía X Sport** — expected channel number a number above 613, found 611
+- **1Mus** — expected channel number a number above 1064, found 622
+- **30A Music** — expected channel number a number above 1065, found 623
 - **GREAT! Movies** — expected channel number a number above 990, found 668
 - **Magic TV** — expected channel number a number above 991, found 688
 - **MBC** — expected channel number a number above 689, found 143
 - **Mi Musica Reggaeton** — expected channel number a number above 1019, found 692
-- **Sony Movies** — expected channel number a number above 752, found 161
-- **Stingray Classic Rock** — expected channel number a number above 1006, found 755
-- **TVS Music Network** — expected channel number a number above 1021, found 775
-- **VIVA Russia** — expected channel number a number above 1022, found 792
-- **Ócko** — expected channel number a number above 799, found 727
-- **Green Gold TV** — expected channel number a number above 1052, found 890
-- **Rongeen TV** — expected channel number a number above 917, found 89
 
 ## Malformed EXTINF Entries
 
@@ -1306,18 +1307,16 @@ None.
 ## Ordering
 
 Category block order: OK.
-- **Bangladesh** — **Channel 9** appears after **Channel 16**
 - **Sports** — **ESPN2** appears after **ESPN 7**
 - **Sports** — **L1 Max** appears after **L'Equipe**
 - **Sports** — **M4 Sport** appears after **M Sports**
 - **Sports** — **Match4** appears after **Match! Premier**
 - **Sports** — **Sport 1** appears after **Sport (Slovakia)**
 - **Sports** — **Sport1 (Czech Republic)** appears after **Sport TV**
-- **Sports** — **Türkmenistan Sport** appears after **TyC Sports USA**
+- **Sports** — **viju+ Sport** appears after **Vía X Sport**
 - **International** — **1Mus** appears after **+MaisUm**
-- **International** — **4 Kurd** appears after **360TuneBox**
+- **International** — **Ocko Black** appears after **Ócko**
 - **International** — **V2 Beat** appears after **V Classic TV**
-- **International** — **Ócko** appears after **ZICO TV**
 - **Documentaries** — **History2** appears after **History TV18 Hindi**
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
 
@@ -1376,7 +1375,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1642**
+- Healthy/local references: **1640**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair

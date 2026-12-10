@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T11:45:05+00:00",
+  "generated": "2026-12-10T12:06:41+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -2298,12 +2298,13 @@
         "colorsbangla.in@sd"
       ],
       "groups": [
+        "Backup",
         "Indian Bangla",
         "Review"
       ],
-      "streams": 3,
+      "streams": 7,
       "primary": 3,
-      "backup": 0
+      "backup": 4
     },
     "colorsbanglacinema": {
       "names": [
@@ -3387,20 +3388,6 @@
       "primary": 1,
       "backup": 0
     },
-    "custom.hindimovies3": {
-      "names": [
-        "Hindi Movies 3"
-      ],
-      "ids": [
-        "custom.hindimovies3"
-      ],
-      "groups": [
-        "Indian Movies"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "custom.history2": {
       "names": [
         "History2"
@@ -4393,20 +4380,6 @@
       ],
       "groups": [
         "Documentaries"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "custom.tntmusic": {
-      "names": [
-        "TNT Music"
-      ],
-      "ids": [
-        "custom.tntmusic"
-      ],
-      "groups": [
-        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -11819,7 +11792,7 @@
         "salambangla.in"
       ],
       "groups": [
-        "Religious"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -14947,12 +14920,11 @@
         "zeebangla.in@sd"
       ],
       "groups": [
-        "Backup",
         "Review"
       ],
-      "streams": 7,
+      "streams": 3,
       "primary": 3,
-      "backup": 4
+      "backup": 0
     },
     "zeecinema": {
       "names": [
