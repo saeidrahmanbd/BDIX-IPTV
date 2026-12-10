@@ -8,10 +8,7 @@ from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PLAYLISTS = (
-    ("IPTV-Playlist.m3u", "Main IPTV"),
-    ("International-Playlist.m3u", "International"),
-)
+PLAYLISTS = (("IPTV-Playlist.m3u", "Primary IPTV"),)
 GUIDE = ROOT / "epg" / "epg.xml"
 FRESHNESS = ROOT / "reports" / "epg-publish-freshness.md"
 MAPPING = ROOT / "reports" / "epg-channel-mapping.csv"
