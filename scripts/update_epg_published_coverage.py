@@ -144,7 +144,7 @@ def main():
         f"- Active playlist IDs with in-window programmes: **{ratio(len(active_ids & window_ids), len(active_ids))}**",
         f"- IDs with source mappings in the retained mapping snapshot: **{len(mapped_ids)}**",
         "- Current guide coverage is calculated from the validated XMLTV file, not historical mapping percentages.",
-        "", "## Coverage by Playlist", "",
+        "", "## Primary Playlist Coverage", "",
         "| Playlist | Entries | Active IDs | IDs in guide | IDs with current/future programmes | IDs with in-window programmes | Mapped IDs | EPG header |",
         "|---|---:|---:|---:|---:|---:|---:|---|",
     ]
@@ -152,6 +152,7 @@ def main():
         lines.append(f"| {item['label']} ({filename}) | {item['entries']} | {item['ids']} | {item['present']} | {item['scheduled']} | {item['window']} | {item['mapped']} | {'OK' if item['header_ok'] else 'MISMATCH'} |")
     lines += [
         "", "## Source Usage", "",
+        "- Target identity set: IPTV-Playlist.m3u only; International-Playlist.m3u never contributes IDs or coverage.",
         "- The EPG pipeline may use useful public or otherwise accessible feeds for discovery, mapping and schedule acquisition.",
         "- Sources are combined and deduplicated; current/future schedules and stronger channel identity matches are preferred.",
         "- Private credentials, session tokens and personalized feed URLs are never committed to the repository.",
@@ -165,7 +166,7 @@ def main():
         lines.append(f"_Only the first 200 of {len(missing_live)} IDs are listed._")
     lines += [
         "", f"- Programme window: **{lower.isoformat(timespec='minutes')} to {upper.isoformat(timespec='minutes')}**",
-        "- Freshness validation: **PASS**.", "", "## Source Playlist Fingerprints", "",
+        "- Freshness validation: **PASS**.", "", "## Primary Playlist Fingerprint", "",
         *source_fingerprints, "",
     ]
     (reports / "epg-coverage.md").write_text("\n".join(lines), encoding="utf-8")
