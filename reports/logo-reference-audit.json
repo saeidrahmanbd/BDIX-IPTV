@@ -25562,7 +25562,6 @@
     "logos/amar-bangla.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/amc-afghanistan-1080p.png": [
@@ -26030,6 +26029,7 @@
     "logos/asian-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
