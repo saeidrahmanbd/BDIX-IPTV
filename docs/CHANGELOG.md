@@ -8,23 +8,12 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 ### 2026-12-10 — `IPTV-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **9**
-- Stream URLs added / removed: **0 / 10**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
 - Logo reference changes: **1**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
-
-Removed channel identities (up to 10):
-- Filmazia (576p)
-- History TV18 HD (1080p) [Geo-blocked]
-- Kids Zone (720p)
-- Madani Channel English (720p)
-- Madani Channel Urdu (720p)
-- One Golf (720p)
-- Pickleball Now (720p) [Geo-blocked]
-- Zee Horror Nights (1080p)
-- Zodiak TV (1080p)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-10 — `International-Playlist.m3u`
