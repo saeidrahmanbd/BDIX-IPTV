@@ -18,10 +18,7 @@ from pathlib import Path
 from epg_coverage import EPG_LOCKS
 from generate_epg import playlist_entry_country_code
 
-PLAYLISTS = (
-    Path("IPTV-Playlist.m3u"),
-    Path("International-Playlist.m3u"),
-)
+PLAYLISTS = (Path("IPTV-Playlist.m3u"),)
 MAPPING = Path("reports/epg-channel-mapping.csv")
 
 # New sources supplied for this repair. US feeds are intentionally omitted here;
