@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-10T12:18:45+00:00**
+Generated: **2026-12-10T23:29:44+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **7e16420de5298bcfc179ca876a705c3cbfe900df106c1251a6e3631a27c93a0e**
+- IPTV-Playlist.m3u SHA-256: **ad660c1eca724b5af73726dc2770873e4ac99142bfc2add7723881dd0b4ad231**
 - International-Playlist.m3u SHA-256: **575e956faf1120b7de75b0a89d708bf4f353f4cf3dc17d86b5274b333618b585**
 
 ## Summary
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **167**
 - Exact-byte duplicate asset clusters: **789**
-- Playlist references whose asset stem differs from the normalized channel name: **2115**
-- Unreferenced image assets immediately inside logos/: **1018** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2123**
+- Unreferenced image assets immediately inside logos/: **1015** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -1580,6 +1580,14 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
+| IPTV-Playlist.m3u | Filmazia (576p) | filmazia.png | New Channels |
+| IPTV-Playlist.m3u | History TV18 HD (1080p) [Geo-blocked] | history-tv18.png | New Channels |
+| IPTV-Playlist.m3u | Kids Zone (720p) | verified-kids-zone-720p-7bb8e15fad.png | New Channels |
+| IPTV-Playlist.m3u | Madani Channel English (720p) | madani-channel-english.png | New Channels |
+| IPTV-Playlist.m3u | Madani Channel Urdu (720p) | madani-channel-urdu.png | New Channels |
+| IPTV-Playlist.m3u | One Golf (720p) | one-golf-36270d54cd690374be10.png | New Channels |
+| IPTV-Playlist.m3u | Zee Horror Nights (1080p) | zee-horror-nights.png | New Channels |
+| IPTV-Playlist.m3u | Zodiak TV (1080p) | zodiak-tv.png | New Channels |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
 | IPTV-Playlist.m3u | A-Plus TV | a-plus-tv.png | Review |
 | IPTV-Playlist.m3u | Amar Bangla Ind | amar-bangla.png | Review |

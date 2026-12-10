@@ -2883,23 +2883,23 @@ https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #EXTINF:-1 tvg-id="Zoom.in" tvg-name="Zoom" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" channel-id="Zoom.in" tvg-country="IN" tvg-language="hin" group-title="Backup",Zoom
 https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
-#EXTINF:-1 tvg-id="Filmazia.pk@SD" tvg-country="PK" tvg-name="Filmazia (576p)" x-discovery-source-country="PK" group-title="New Channels",Filmazia (576p)
+#EXTINF:-1 tvg-id="Filmazia.pk@SD" tvg-country="PK" tvg-name="Filmazia (576p)" x-discovery-source-country="PK" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/filmazia.png" group-title="New Channels",Filmazia (576p)
 http://103.250.28.74:8000/play/a02k/index.m3u8
-#EXTINF:-1 tvg-id="HistoryTV18.in@HD" tvg-country="IN" tvg-name="History TV18 HD (1080p) [Geo-blocked]" x-discovery-source-country="IN" group-title="New Channels",History TV18 HD (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="HistoryTV18.in@HD" tvg-country="IN" tvg-name="History TV18 HD (1080p) [Geo-blocked]" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/history-tv18.png" group-title="New Channels",History TV18 HD (1080p) [Geo-blocked]
 https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8
-#EXTINF:-1 tvg-id="KidsZone.pk@SD" tvg-country="PK" tvg-name="Kids Zone (720p)" x-discovery-source-country="PK" group-title="New Channels",Kids Zone (720p)
+#EXTINF:-1 tvg-id="KidsZone.pk@SD" tvg-country="PK" tvg-name="Kids Zone (720p)" x-discovery-source-country="PK" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/verified-kids-zone-720p-7bb8e15fad.png" group-title="New Channels",Kids Zone (720p)
 http://103.250.28.74:8000/play/a04m/index.m3u8
-#EXTINF:-1 tvg-id="MadaniChannelEnglish.pk@SD" tvg-country="PK" tvg-name="Madani Channel English (720p)" x-discovery-source-country="PK" group-title="New Channels",Madani Channel English (720p)
+#EXTINF:-1 tvg-id="MadaniChannelEnglish.pk@SD" tvg-country="PK" tvg-name="Madani Channel English (720p)" x-discovery-source-country="PK" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/madani-channel-english.png" group-title="New Channels",Madani Channel English (720p)
 http://tvsen7.aynascope.net/MadaniTV/index.m3u8
-#EXTINF:-1 tvg-id="MadaniChannelUrdu.pk@SD" tvg-country="PK" tvg-name="Madani Channel Urdu (720p)" x-discovery-source-country="PK" group-title="New Channels",Madani Channel Urdu (720p)
+#EXTINF:-1 tvg-id="MadaniChannelUrdu.pk@SD" tvg-country="PK" tvg-name="Madani Channel Urdu (720p)" x-discovery-source-country="PK" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/madani-channel-urdu.png" group-title="New Channels",Madani Channel Urdu (720p)
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8
-#EXTINF:-1 tvg-id="OneGolf.pk@SD" tvg-country="PK" tvg-name="One Golf (720p)" x-discovery-source-country="PK" group-title="New Channels",One Golf (720p)
+#EXTINF:-1 tvg-id="OneGolf.pk@SD" tvg-country="PK" tvg-name="One Golf (720p)" x-discovery-source-country="PK" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/one-golf-36270d54cd690374be10.png" group-title="New Channels",One Golf (720p)
 http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8
-#EXTINF:-1 tvg-id="PickleballNow.in@SD" tvg-country="IN" tvg-name="Pickleball Now (720p) [Geo-blocked]" x-discovery-source-country="IN" group-title="New Channels",Pickleball Now (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="PickleballNow.in@SD" tvg-country="IN" tvg-name="Pickleball Now (720p) [Geo-blocked]" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pickleball-now-720p-geo-blocked-0b59f9270029b91e10eb.png" group-title="New Channels",Pickleball Now (720p) [Geo-blocked]
 https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
-#EXTINF:-1 tvg-id="ZeeHorrorNights.in@HD" tvg-country="IN" tvg-name="Zee Horror Nights (1080p)" x-discovery-source-country="IN" group-title="New Channels",Zee Horror Nights (1080p)
+#EXTINF:-1 tvg-id="ZeeHorrorNights.in@HD" tvg-country="IN" tvg-name="Zee Horror Nights (1080p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-horror-nights.png" group-title="New Channels",Zee Horror Nights (1080p)
 https://amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c7-amgplt0173/playlist.m3u8
-#EXTINF:-1 tvg-id="ZodiakTV.in@SD" tvg-country="IN" tvg-name="Zodiak TV (1080p)" x-discovery-source-country="IN" group-title="New Channels",Zodiak TV (1080p)
+#EXTINF:-1 tvg-id="ZodiakTV.in@SD" tvg-country="IN" tvg-name="Zodiak TV (1080p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zodiak-tv.png" group-title="New Channels",Zodiak TV (1080p)
 https://ranacable.duckdns.org/ZodiakTv/index.m3u8
 #EXTINF:-1 tvg-id="8XM.pk@SD" tvg-name="8XM" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/8xm.png" channel-id="8XM.pk@SD" tvg-country="PK" tvg-language="urd" group-title="Review",8XM
 https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
