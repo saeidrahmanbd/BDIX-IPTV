@@ -8302,6 +8302,8 @@ https://live.antenna-tv.com/voennye/index.m3u8
 https://live.antenna-tv.com/vesterny/index.m3u8
 #EXTINF:-1 tvg-id="Bollywood.ru@HD" tvg-name="Bollywood HD (1080p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bollywood-hd-576p.png" tvg-country="RU" channel-id="Bollywood.ru@HD" group-title="New Channels" tvg-content="Movies",Bollywood HD (1080p)
 http://185.121.1.163:8083/Bollywood/index.m3u8
+#EXTINF:-1 tvg-id="BomCine.es@SD" tvg-name="Bom Cine (576p)" tvg-logo="logos/bom-cine-576p.png" tvg-country="ES" channel-id="BomCine.es@SD" group-title="New Channels" tvg-content="Movies",Bom Cine (576p)
+https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:-1 tvg-id="BusuiocTV.md@SD" tvg-name="Busuioc TV (1080p)" tvg-country="MD" channel-id="BusuiocTV.md@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/busuioc-tv-22566afff171bef8190a.png" group-title="New Channels" tvg-content="Music",Busuioc TV (1080p)
 https://live.busuioctv.md/hls/busuioctv/index.m3u8
 #EXTINF:-1 tvg-id="CelebTVUK.uk@HD" tvg-name="Celeb TV UK (1080p)" tvg-country="GB" channel-id="CelebTVUK.uk@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/celeb-tv-uk-12cb2a94c10df05c4119.png" group-title="New Channels" tvg-content="Music",Celeb TV UK (1080p)
@@ -8312,6 +8314,8 @@ https://dokagents.site/live/cinemaraton/mono.m3u8
 http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001
 #EXTINF:-1 tvg-id="CTV.in@SD" tvg-name="CTV (India) (1080p)" tvg-country="IN" channel-id="CTV.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ctv-india-962e9951b95522be8f59.png" group-title="New Channels" tvg-content="Music",CTV (India) (1080p)
 https://stream.ottlive.co.in/ctv/index.m3u8
+#EXTINF:-1 tvg-id="iHypnosisTV.uk@SD" tvg-name="iHypnosis TV (360p)" tvg-country="GB" channel-id="iHypnosisTV.uk@SD" group-title="New Channels" tvg-content="Music",iHypnosis TV (360p)
+https://tv.ihypnosis.org.uk/live/index.m3u8
 #EXTINF:-1 tvg-id="KCM.sg@SD" tvg-name="KCM" tvg-country="SG" channel-id="KCM.sg@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kcm-14b4e9cf80ebb33b7fbe.png" group-title="New Channels" tvg-content="Movies",KCM
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 #EXTINF:-1 tvg-id="Kinoman.ru@SD" tvg-name="Kinoman (576p)" tvg-country="RU" channel-id="Kinoman.ru@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kinoman-93efa0de1ebfafffddac.png" group-title="New Channels" tvg-content="Movies",Kinoman (576p)
@@ -8322,6 +8326,8 @@ https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 https://dokagents.site/live/procinema/mono.m3u8
 #EXTINF:-1 tvg-id="RiahTV.us@HD" tvg-name="Riah TV (720p)" tvg-country="US" channel-id="RiahTV.us@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/riah-tv-3b5347a71a23317d2ec6.png" group-title="New Channels" tvg-content="Movies",Riah TV (720p)
 https://tv.riahstudio.com/live.m3u8
+#EXTINF:-1 tvg-id="Squirrel.es@SD" tvg-name="Squirrel (576p)" tvg-logo="logos/squirrel-576p.png" tvg-country="ES" channel-id="Squirrel.es@SD" group-title="New Channels" tvg-content="Movies",Squirrel (576p)
+https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
 #EXTINF:-1 tvg-id="TvoyeKinoAction.ua@SD" tvg-name="Tvoye Kino Action" tvg-country="UA" channel-id="TvoyeKinoAction.ua@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvoye-kino-action-5c9f359e011ee1979061.png" group-title="New Channels" tvg-content="Movies",Tvoye Kino Action
 http://194.213.121.1:4321/udp/228.0.3.174:1234
 #EXTINF:-1 tvg-id="TvoyeKinoHit.ua@SD" tvg-name="Tvoye Kino Hit" tvg-country="UA" channel-id="TvoyeKinoHit.ua@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvoye-kino-hit-4b5ff601aa6003e96848.png" group-title="New Channels" tvg-content="Movies",Tvoye Kino Hit
@@ -8336,10 +8342,16 @@ https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
 https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="CinemaxLatinAmerica.us@SD" tvg-name="Cinemax Latin America" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinemax-latin-america-720p.png" tvg-country="US" tvg-language="spa" channel-id="CinemaxLatinAmerica.us@SD" group-title="New Backups" tvg-content="Movies",Cinemax Latin America
 https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
+#EXTINF:-1 tvg-id="FONMusic.us" tvg-name="FON Music" tvg-logo="logos/fon-music.png" tvg-country="US" tvg-language="eng" channel-id="FONMusic.us" group-title="New Backups" tvg-content="Music",FON Music
+http://185.121.1.163:8083/THTMusic/index.m3u8
 #EXTINF:-1 tvg-id="FONMusic.us" tvg-name="FON Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fon-music.png" tvg-country="US" tvg-language="eng" channel-id="FONMusic.us" group-title="New Backups" tvg-content="Music",FON Music
 https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="HBO Xtreme Latin America" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-xtreme-latin-america.png" tvg-country="US" tvg-language="spa" channel-id="HBOXtremeLatinAmerica.us@SD" group-title="New Backups" tvg-content="Movies",HBO Xtreme Latin America
 https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
+#EXTINF:-1 tvg-id="Kinoteatr.uz@SD" tvg-name="Kinoteatr" tvg-country="UZ" tvg-language="uzb" channel-id="Kinoteatr.uz@SD" group-title="New Backups" tvg-content="Movies",Kinoteatr
+http://185.121.1.163:8083/Kinoteatr/index.m3u8
+#EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD" tvg-name="Nashe Novoe Kino" tvg-country="RU" tvg-language="rus" channel-id="NasheNovoeKino.ru@SD" group-title="New Backups" tvg-content="Movies",Nashe Novoe Kino
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="Sony Movies Latin America" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/sony-movies-latin-america-1080p.png" tvg-country="US" tvg-language="spa" channel-id="SonyMoviesLatinAmerica.us@SD" group-title="New Backups" tvg-content="Movies",Sony Movies Latin America
 https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 #EXTINF:-1 tvg-id="custom.viasat-kino-action-ua-movie" tvg-name="Viasat Kino Action" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/viasat-kino-action-576p.png" tvg-country="UA" tvg-language="eng;lat;rus" channel-id="custom.viasat-kino-action-ua-movie" group-title="New Backups" tvg-content="Movies",Viasat Kino Action

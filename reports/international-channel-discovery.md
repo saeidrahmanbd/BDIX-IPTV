@@ -1,26 +1,27 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-10T05:37:02+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-10T17:19:05+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
-- Source records parsed: 12133
-- Existing playlist records: 4172
+- Source records parsed: 12067
+- Existing playlist records: 4170
 - Existing stream blocks preserved byte-for-byte and in their original relative order.
-- Exact source URLs already in playlist: 2337
+- Exact source URLs already in playlist: 2307
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 65
+- New eligible source records after URL/policy filtering: 69
 New International discovery accepts only clearly identified Movies and Music channels from any verified country. First-time eligible identities enter New Channels; verified alternate streams for represented identities enter New Backups. News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. No automatic promotion occurs; existing permanent, Review and Backup rows remain unchanged.
 - Verified first-time identities are staged only in New Channels; verified alternates for represented identities are staged only in New Backups.
 - No new candidate is automatically promoted into a permanent group or Backup.
 - Ambiguous, unknown-country, dead, inconclusive and prohibited candidates remain out of automatic queues and are reported as rejected/held.
 Only authentic local /logos/ assets are assigned to new candidates; no remote, invented, or placeholder artwork is used.
 - New primary identities staged in New Channels: 25
-- Verified alternate streams staged in New Backups: 2
+- Verified alternate streams staged in New Backups: 8
 
 ## New Channels
 
 - **AMC Latin America (1080p)** — New Channels — US — http://15.204.246.24:8080/AMCHD/index.m3u8
 - **Amedia Hit (720p)** — New Channels — RU — http://31.148.48.15/Amedia_HIT_HD/index.m3u8
 - **Az Cinema (1080p)** — New Channels — MX — http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
+- **Bom Cine (576p)** — New Channels — ES — https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 - **Ebony TV by Lionsgate (1080p)** — New Channels — US — https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8
 - **Film & Arts (1080p)** — New Channels — AR — http://15.204.246.24:8080/FilmArtsHD/index.m3u8
 - **Film Mania Poland** — New Channels — HU — https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608
@@ -32,52 +33,57 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - **Patriot (720p)** — New Channels — RU — https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
 - **Russkiy Bestseller (576p)** — New Channels — RU — http://31.148.48.15/Russkiy_Bestseller/index.m3u8
 - **Russkiy Detektiv (576p)** — New Channels — RU — http://31.148.48.15/Russkiy_Detektiv/index.m3u8
-- **Sundance TV (Spain)** — New Channels — ES — https://cdn.stmify.com/zapitv/stream/SUNDANCE_TV/sundance_hd.mpd
+- **Squirrel (576p)** — New Channels — ES — https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
 - **TVS Film Noir Network (720p)** — New Channels — US — https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
 - **Andina RTV (720p)** — New Channels — PE — https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8
 - **ATN Music (360p)** — New Channels — BD — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
 - **BRIDGE Hits (576p)** — New Channels — RU — http://31.148.48.15/Bridge_TV_Dance/index.m3u8
-- **Celeb TV UK (1080p)** — New Channels — GB — https://tv.phil.rocks/live/stream.m3u8
-- **Clubland TV (576i)** — New Channels — GB — http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001
-- **CTV (India) (1080p)** — New Channels — IN — https://stream.ottlive.co.in/ctv/index.m3u8
 - **D Music (1280p) [Not 24/7]** — New Channels — KH — http://43.252.18.195:5080/live/streams/WCVNews.playlist.m3u8
 - **Farra Play (576p)** — New Channels — PY — https://stream.farra.com.py/live/farra_low.m3u8
 - **Fiesta TV** — New Channels — CO — https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8
+- **GMTV (1080p)** — New Channels — US — https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341
+- **iHypnosis TV (360p)** — New Channels — GB — https://tv.ihypnosis.org.uk/live/index.m3u8
 
 ## New Backups
 
+- **B4U Movies** — IN — http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass
+- **Kinopokaz** — RU — http://31.148.48.15/Kinopokaz/index.m3u8
+- **Kinoteatr** — UZ — http://185.121.1.163:8083/Kinoteatr/index.m3u8
+- **Nashe Novoe Kino** — RU — http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+- **Rodnoe Kino** — RU — http://31.148.48.15/Rodnoe_kino/index.m3u8
 - **8XM** — PK — https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 - **B4U Music** — IN — http://66.102.126.10:8000/play/a01e/index.m3u8
+- **FON Music** — US — http://185.121.1.163:8083/THTMusic/index.m3u8
 
 ## Rejections
 
 - Indian news channel is prohibited: 290
 - Indian religious channel is prohibited: 122
-- News is outside the Movies/Music-only discovery policy: 758
+- News is outside the Movies/Music-only discovery policy: 756
 - Pakistani news channel is prohibited: 29
 - Pakistani religious channel is prohibited: 16
 - TV series is not a dedicated Movie/Music channel: 24
-- channel is not clearly dedicated to Movies or Music: 42
+- channel is not clearly dedicated to Movies or Music: 44
 - country is unknown or ambiguous: 11
-- general entertainment is not a dedicated Movie/Music channel: 66
+- general entertainment is not a dedicated Movie/Music channel: 64
 - known Indian prohibited brand/category is prohibited: 19
-- non-Movie/Music genre is outside the discovery policy: 1383
+- non-Movie/Music genre is outside the discovery policy: 1379
 - non-real/test channel: 1
 - permanently banned channel: 11
-- source category is not Movies or Music: 6450
-- test/VOD/non-TV name: 298
-- unsafe or tokenized URL: 211
+- source category is not Movies or Music: 6420
+- test/VOD/non-TV name: 297
+- unsafe or tokenized URL: 208
 
 ## Stream verification
 
-- Run timestamp: 2026-12-10T05:37:13+06:00
+- Run timestamp: 2026-12-10T17:19:16+06:00
 - Mode: international
-- New discovery entries probed: 27
-- Verified live media responses: 3
+- New discovery entries probed: 33
+- Verified live media responses: 6
 - Verified first-time identities retained in New Channels: 3
-- Verified alternate streams retained in New Backups: 0
+- Verified alternate streams retained in New Backups: 3
 - Inconclusive candidates retained for manual review: 0
-- Inconclusive new International candidates excluded from automatic queues: 6
+- Inconclusive new International candidates excluded from automatic queues: 9
 - Unverified backup streams moved to Review: 0
 - Definitively dead new candidates removed: 18
 - Duplicate newly discovered stream entries removed: 0
@@ -93,9 +99,6 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Excluded newly discovered ATN Music (360p) from New Channels — HTTP 404.
 - Excluded newly discovered Az Cinema (1080p) from New Channels — HTTP 404.
 - Excluded inconclusive International candidate BRIDGE Hits (576p) from New Channels — connection could not be confirmed: URLError; no manual-review queue.
-- Kept Celeb TV UK (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Clubland TV (576i) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept CTV (India) (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered D Music (1280p) [Not 24/7] from New Channels — HTTP 404.
 - Excluded newly discovered Ebony TV by Lionsgate (1080p) from New Channels — HTTP 404.
 - Excluded newly discovered Farra Play (576p) from New Channels — HTTP 404.
@@ -103,23 +106,29 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Excluded newly discovered Film & Arts (1080p) from New Channels — HTTP 404.
 - Excluded inconclusive International candidate Film Mania Poland from New Channels — connection could not be confirmed: URLError; no manual-review queue.
 - Excluded newly discovered FilmUA Live from New Channels — HTTP 404.
+- Excluded newly discovered GMTV (1080p) from New Channels — HTTP 404.
 - Excluded newly discovered HomePlus from New Channels — HTTP 404.
 - Excluded newly discovered ICC plus (1080p) from New Channels — HTTP 404.
+- Kept iHypnosis TV (360p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered Kino TV HD (1080p) from New Channels — HTTP 404.
 - Excluded newly discovered Mosfilm Gold Collection (576p) from New Channels — HTTP 404.
 - Excluded newly discovered Patriot (720p) from New Channels — HTTP 404.
 - Excluded inconclusive International candidate Russkiy Bestseller (576p) from New Channels — connection could not be confirmed: URLError; no manual-review queue.
 - Excluded inconclusive International candidate Russkiy Detektiv (576p) from New Channels — connection could not be confirmed: URLError; no manual-review queue.
-- Excluded newly discovered Sundance TV (Spain) from New Channels — HTTP 404.
 - Excluded newly discovered TVS Film Noir Network (720p) from New Channels — HTTP success returned an HTML/error page, not a TV stream.
 - Excluded newly discovered 8XM from New Backups — HTTP 404.
+- Excluded inconclusive International candidate B4U Movies from New Backups — connection could not be confirmed: RemoteDisconnected; no manual-review queue.
 - Excluded inconclusive International candidate B4U Music from New Backups — connection could not be confirmed: URLError; no manual-review queue.
+- Excluded inconclusive International candidate Kinopokaz from New Backups — connection could not be confirmed: URLError; no manual-review queue.
+- Kept Kinoteatr in New Backups without tvg-logo — no authentic local repository asset was available.
+- Kept Nashe Novoe Kino in New Backups without tvg-logo — no authentic local repository asset was available.
+- Excluded inconclusive International candidate Rodnoe Kino from New Backups — connection could not be confirmed: URLError; no manual-review queue.
 
 ## Final validation
 
-- Run timestamp: 2026-12-10T05:37:13+06:00
+- Run timestamp: 2026-12-10T17:19:16+06:00
 - Validation status: PASS
-- M3U entries parsed: 4175
+- M3U entries parsed: 4176
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
@@ -130,4 +139,4 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - First-time verified identities remain in New Channels; verified alternates for represented identities remain in New Backups.
 - Discovery does not promote new candidates into permanent groups or Backup.
 - New Channels entries in this run: 3
-- New Backups entries in this run: 0
+- New Backups entries in this run: 3
