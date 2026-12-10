@@ -434,8 +434,9 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             ("Kids", "Minimax", "https://primary.example/minimax.m3u8", "902", "custom.minimax"),
             ("Religious", "FGN Channel", "https://primary.example/fgn.m3u8", "992", "FGNChannel.in"),
         ]
+        before_with_queue = list(before) + [("New Backups", name, url, "", channel_id) for name, url, channel_id in cases]
         after = list(before) + [("Backup", name, url, "", channel_id) for name, url, channel_id in cases]
-        self.run_guard(before, after)
+        self.run_guard(before_with_queue, after)
         for name, url, _ in cases:
             info = f'#EXTINF:-1 tvg-name="{name}" group-title="Backup",{name}'
             self.assertTrue(guard.is_authorized_new_backup_to_backup_migration(info, url, "New Backups"))
