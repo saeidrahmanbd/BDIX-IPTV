@@ -804,7 +804,7 @@ def source_candidate_identity_compatible(
 def main():
     channels=parse_playlist(); previous=load_previous(); source_data=[]; source_status=[]
     # Retain feeds already represented in mappings and add country-specific
-    # discovery feeds for active regions in both maintained playlists. Targeted
+    # discovery feeds for active regions in the primary maintained playlist. Targeted
     # provider and iptv-org augmentation then adds exact source identities.
     source_urls = sources_with_mapped_channels(configured_sources())
     source_data, source_status = fetch_all_sources(source_urls)
@@ -1303,7 +1303,7 @@ def main():
 
     mapping_by_id = {r["tvg_id"]: r for r in rows if r["tvg_id"]}
     report_lines = [
-        "# EPG Audit — Published Playlists",
+        "# EPG Audit — Primary IPTV Playlist",
         "",
         f"Generated: **{datetime.now(timezone.utc).isoformat(timespec='seconds')}**",
         "",
