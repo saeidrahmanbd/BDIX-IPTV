@@ -240,6 +240,31 @@ AUTHORIZED_BACKUP_MIGRATIONS.update({
     "tvm3": ("http://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8", "Review"),
     "gtv": ("https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8", "Review"),
 })
+
+# Owner-approved 2026-12-10 orphan Backup promotions. Exact channel identity + URL required.
+AUTHORIZED_BACKUP_MIGRATIONS.update({
+    "anandatv": ("http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8", "Bangladesh"),
+    "asiantv": ("https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8", "Bangladesh"),
+    "atnbangla": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
+    "banglatv": ("https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8", "Bangladesh"),
+    "bijoytv": ("https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8", "Bangladesh"),
+    "boishakhitv": ("https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8", "Bangladesh"),
+    "channeli": ("https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),
+    "deshbanglatv": [\n        ("https://play-gencdn.easypecker.com/gencdn/glaxytv/index.m3u8", "Bangladesh"),\n        ("http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/tracks-v1a1/mono.m3u8", "Bangladesh"),\n    ],
+    "ekattortv": ("https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8", "Bangladesh"),
+    "ekhontv": ("http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8", "Bangladesh"),
+    "ekusheytv": ("http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8", "Bangladesh"),
+    "globaltv": ("http://190.93.224.42/GLOBAL/index.m3u8", "Bangladesh"),
+    "jamunatv": ("https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8", "Bangladesh"),
+    "mohonatv": ("https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8", "Bangladesh"),
+    "mytv": ("http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/index.m3u8", "Bangladesh"),
+    "news24": ("https://amg13643-amg13643c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c1-amgplt0016/playlist.m3u8", "Bangladesh"),
+    "nexustv": ("https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8", "Bangladesh"),
+    "ntv": ("https://tvsen5.aynaott.com/JHPxHAWonztVucyc4GzF/index.m3u8", "Bangladesh"),
+    "somoytv": ("https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8", "Bangladesh"),
+    "tsports": ("http://27.124.71.27/T-Sports/index.m3u8", "Bangladesh"),
+})
+
 AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
     "channels": "Backup", "ddyadagiri": "Backup", "deshbanglatv": "Backup",
     "eurosport1": "Backup", "matribhumi": "Backup", "peacetvenglish": "Backup",
