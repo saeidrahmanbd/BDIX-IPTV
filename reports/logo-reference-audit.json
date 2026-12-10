@@ -4,7 +4,7 @@
   "logo_image_files": 5637,
   "all_explicitly_referenced_logo_files": 2957,
   "runtime_referenced_logo_files": 2955,
-  "playlist_referenced_logo_files": 2878,
+  "playlist_referenced_logo_files": 2874,
   "apparently_unreferenced_by_any_text_file": 2680,
   "apparently_unreferenced_by_runtime_sources": 2682,
   "missing_explicit_logo_targets": [
@@ -13947,7 +13947,6 @@
       "scripts/migrate_external_logos_fixed.py"
     ],
     "logos/colors-bangla.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
@@ -14537,7 +14536,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dhinchaak-580df26d1a347f20843d.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -15659,7 +15657,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/filmazia.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -17989,11 +17986,9 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/madani-channel-english.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/madani-channel-urdu.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/madani-tv.png": [
@@ -19603,7 +19598,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/one-golf-36270d54cd690374be10.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -19921,7 +19915,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/pickleball-now-720p-geo-blocked-0b59f9270029b91e10eb.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -23294,7 +23287,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-kids-zone-720p-7bb8e15fad.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -25009,7 +25001,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-horror-nights.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -25074,7 +25065,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/zodiak-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -27797,7 +27787,6 @@
       "scripts/migrate_external_logos_fixed.py"
     ],
     "logos/colors-bangla.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
@@ -28390,7 +28379,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dhinchaak-580df26d1a347f20843d.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -29518,7 +29506,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/filmazia.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -31861,11 +31848,9 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/madani-channel-english.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/madani-channel-urdu.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/madani-tv.png": [
@@ -33478,7 +33463,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/one-golf-36270d54cd690374be10.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -33797,7 +33781,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/pickleball-now-720p-geo-blocked-0b59f9270029b91e10eb.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -37188,7 +37171,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-kids-zone-720p-7bb8e15fad.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -38907,7 +38889,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-horror-nights.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -38975,7 +38956,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/zodiak-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
