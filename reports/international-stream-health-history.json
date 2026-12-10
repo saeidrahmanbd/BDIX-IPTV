@@ -43774,12 +43774,12 @@
       "country": "MZ",
       "original_group": "Backup",
       "auto_review": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-10",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
       "last_failure_date": "2026-12-10",
-      "last_ok_date": "2026-12-09",
+      "last_ok_date": "2026-12-10",
       "consecutive_inconclusive": 0
     },
     "ee058c9d3466a1d3cc7a40a3ac8639fd612de785e10e9203e28160a34f8ad7df": {
