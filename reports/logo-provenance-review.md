@@ -1,37 +1,39 @@
 # Logo Provenance Review
 
-Generated: **2026-12-10T06:05:03+00:00**
+Generated: **2026-12-10T11:27:39+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **86b97c587650db576460b3afc53ad946925f6c3403330e5d14e0c8edc7798e67**
-- International-Playlist.m3u SHA-256: **6715c14c74748a287e8bd9d5c4dd029dcdfa2fd1d42018ecdb29a50bd5c9cbc6**
+- IPTV-Playlist.m3u SHA-256: **d9f6a798e3b3be41e15f753371c22f677c1012cdaade7e652de05206dc4ffcfd**
+- International-Playlist.m3u SHA-256: **b9486f18e2bcaaae23b9c62c6ef372079775314075776826b6ff1c7b8f5b5563**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 101 | 1 | 1534 |
-| International-Playlist.m3u | 0 | 1084 | 0 | 3086 |
+| IPTV-Playlist.m3u | 0 | 101 | 1 | 1541 |
+| International-Playlist.m3u | 0 | 1084 | 0 | 3092 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4620**
+- Logos needing attribution review: **4633**
 - Unofficial fallback logos: **1**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4620 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4633 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
 | IPTV-Playlist.m3u | &TV | AndTV.in@SD | tv.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
+| IPTV-Playlist.m3u | +MaisUm | custom.maisum | plus-maisum-44a49d02ed438fcd1607.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 1Mus | 1Mus | 1mus.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
+| IPTV-Playlist.m3u | 24 Hour Free Movies | custom.24hourfreemovies | 24-hour-free-movies-720p-2a4fdea7cd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 2TV Sport | custom.2tvsport | 2tv-1080p.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 30A Music | 30AMusic.us | 30a-music-720p-950f250b00.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 360TuneBox | 360TuneBox.nl@SD | 360tunebox-1080p-c81dfec860.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
@@ -68,8 +70,6 @@ Showing up to 40 of 4620 items. The complete inventory, including all status rea
 | IPTV-Playlist.m3u | 9XM | 9XM.in@SD | 9xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | A Plus | APlus.pk | a-plus.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | A Spor | ASpor.tr@SD | a-spor-537eb67565.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
-| IPTV-Playlist.m3u | A Sports | ASports.pk | a-sports-65a3e1d8fd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
-| IPTV-Playlist.m3u | A Sports | ASports.pk | a-sports-65a3e1d8fd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 
 ## Shared logo assets across distinct channel identities
 

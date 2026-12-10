@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T06:04:48+00:00",
+  "generated": "2026-12-10T11:27:26+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -2560,6 +2560,20 @@
       "primary": 1,
       "backup": 0
     },
+    "custom.24hourfreemovies": {
+      "names": [
+        "24 Hour Free Movies"
+      ],
+      "ids": [
+        "custom.24hourfreemovies"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "custom.2tvsport": {
       "names": [
         "2TV Sport"
@@ -3373,6 +3387,20 @@
       "primary": 1,
       "backup": 0
     },
+    "custom.hindimovies3": {
+      "names": [
+        "Hindi Movies 3"
+      ],
+      "ids": [
+        "custom.hindimovies3"
+      ],
+      "groups": [
+        "Indian Movies"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "custom.history2": {
       "names": [
         "History2"
@@ -3551,6 +3579,20 @@
       ],
       "groups": [
         "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "custom.maisum": {
+      "names": [
+        "+MaisUm"
+      ],
+      "ids": [
+        "custom.maisum"
+      ],
+      "groups": [
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -3898,6 +3940,20 @@
       ],
       "ids": [
         "custom.ockoexpres"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "custom.paramountnetwork": {
+      "names": [
+        "Paramount Network"
+      ],
+      "ids": [
+        "custom.paramountnetwork"
       ],
       "groups": [
         "International"
@@ -4328,6 +4384,34 @@
       "primary": 1,
       "backup": 0
     },
+    "custom.tlc": {
+      "names": [
+        "TLC"
+      ],
+      "ids": [
+        "custom.tlc"
+      ],
+      "groups": [
+        "Documentaries"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "custom.tntmusic": {
+      "names": [
+        "TNT Music"
+      ],
+      "ids": [
+        "custom.tntmusic"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "custom.tntsportspremium": {
       "names": [
         "TNT Sports Premium"
@@ -4365,6 +4449,20 @@
       ],
       "groups": [
         "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "custom.travelxp.bangla": {
+      "names": [
+        "Travel XP Bangla"
+      ],
+      "ids": [
+        "custom.travelxp.bangla"
+      ],
+      "groups": [
+        "Documentaries"
       ],
       "streams": 1,
       "primary": 1,

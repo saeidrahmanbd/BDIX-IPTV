@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-10T06:04:48+00:00**
-IPTV-Playlist.m3u SHA-256: **86b97c587650db576460b3afc53ad946925f6c3403330e5d14e0c8edc7798e67**
+Generated: **2026-12-10T11:27:26+00:00**
+IPTV-Playlist.m3u SHA-256: **d9f6a798e3b3be41e15f753371c22f677c1012cdaade7e652de05206dc4ffcfd**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -13,7 +13,7 @@ Generated from the current playlist and latest available stream-health report. C
 - Signed endpoints with expired embedded expiry: **0**
 - Signed endpoints expiring within 72 hours: **0**
 - Signed endpoints with no parseable expiry: **0**
-- Xtream-style credential paths (credentials redacted): **20**
+- Xtream-style credential paths (credentials redacted): **22**
 - Proxy/worker-host routes: **11** (5 primary, 6 Backup)
 - /api/play/ relay routes: **0**
 - Expiry is parsed only from explicit Unix timestamps; opaque signatures remain UNKNOWN and are never guessed.
@@ -22,9 +22,9 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1636 |
-| Reachable | 1387 |
-| Failed this check | 249 |
+| Streams tested | 1643 |
+| Reachable | 1430 |
+| Failed this check | 213 |
 | Persistent failures (3+ consecutive) | 18 |
 
 ### Persistent failures
@@ -113,6 +113,8 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | Star Sports Select 2 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/148801.ts |
 | Ten Sports | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/98.ts |
 | Star Movies | International | rgkkw.live | /live/[REDACTED]/[REDACTED]/98842.ts |
+| TLC | Documentaries | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/36.ts |
+| Travel XP Bangla | Documentaries | premiumtvs.space | /live/[REDACTED]/[REDACTED]/20622.ts |
 | beIN SPORTS 3 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/89342.ts |
 | beIN SPORTS 6 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78383.ts |
 | Nexus TV | Backup | premiumtvs.space | /live/[REDACTED]/[REDACTED]/411.ts |

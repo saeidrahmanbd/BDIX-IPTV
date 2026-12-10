@@ -1,11 +1,11 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-10T06:04:48+00:00**
-IPTV-Playlist.m3u SHA-256: **86b97c587650db576460b3afc53ad946925f6c3403330e5d14e0c8edc7798e67**
+Generated: **2026-12-10T11:27:26+00:00**
+IPTV-Playlist.m3u SHA-256: **d9f6a798e3b3be41e15f753371c22f677c1012cdaade7e652de05206dc4ffcfd**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
-- Flagged streams: **371**
+- Flagged streams: **373**
 
 | Channel | Group | Reason | Sanitized URL |
 |---|---|---|---|
@@ -158,6 +158,8 @@ These streams are not automatically removed. URL credentials, user information a
 | DocuBox | Documentaries | credential-bearing route pattern (values redacted) | `https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8` |
 | History2 | Documentaries | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/test_h2/playlist.m3u8` |
 | Love Nature | Documentaries | credential-bearing route pattern (values redacted) | `https://cdn1.logichost.in/ajmantv/live/playlist.m3u8` |
+| TLC | Documentaries | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/36.ts` |
+| Travel XP Bangla | Documentaries | credential-bearing route pattern (values redacted) | `http://premiumtvs.space/live/REDACTED/REDACTED/20622.ts` |
 | JimJam | Kids | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/jim_jam_hun/index.m3u8` |
 | KiKA | Kids | credential-bearing route pattern (values redacted) | `https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8` |
 | Kölyökklub | Kids | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/kolyokklub_atk/index.m3u8` |

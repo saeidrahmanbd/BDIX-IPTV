@@ -1,16 +1,16 @@
 # IPTV Playlist Audit
-Generated: **2026-12-10T06:03:13.677676+00:00**
-Source playlist SHA-256: **86b97c587650db576460b3afc53ad946925f6c3403330e5d14e0c8edc7798e67**
+Generated: **2026-12-10T11:26:08.242461+00:00**
+Source playlist SHA-256: **d9f6a798e3b3be41e15f753371c22f677c1012cdaade7e652de05206dc4ffcfd**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1636**
-- Unique channel IDs: **1074**
+- Playlist entries: **1643**
+- Unique channel IDs: **1081**
 - IDs with multiple streams: **286**
-- Duplicate stream URLs: **0**
+- Duplicate stream URLs: **2**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **5**
 - Cross-queue same-ID name variants (review): **0**
@@ -21,29 +21,30 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Logo exceptions requiring repair: **1**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1636**
+- Logo references checked: **1643**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **9**
 - Primary channel-number collisions: **0**
 - Primary channel-number sequence issues (review only): **56**
-- Primary entries missing channel numbers: **12**
+- Primary entries missing channel numbers: **19**
 - Primary entries missing tvg-country: **0**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **12**
+- Alphabetical ordering issues: **13**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **9**
 - Static route-selector parameters (not auth tokens): **1**
-- Embedded Xtream-style credential paths (redacted): **20**
+- Embedded Xtream-style credential paths (redacted): **22**
 - Sensitive routes quarantined in Review: **1**
 
 
 ## Duplicate Stream URL Conflicts
 
-None.
+- `e1256401671c0518` — FON Music [International] (FONMusic.us); TNT Music [International] (custom.tntmusic)
+- `7c4e1a0a6a647bc2` — Hindi Movie Classic 24 [Indian Movies] (new.hindi.movie.classic.24); Hindi Movies 3 [Indian Movies] (custom.hindimovies3)
 
 ## Primary Metadata Completeness
 
@@ -1313,6 +1314,7 @@ Category block order: OK.
 - **Sports** — **Sport 1** appears after **Sport (Slovakia)**
 - **Sports** — **Sport1 (Czech Republic)** appears after **Sport TV**
 - **Sports** — **Türkmenistan Sport** appears after **TyC Sports USA**
+- **International** — **1Mus** appears after **+MaisUm**
 - **International** — **4 Kurd** appears after **360TuneBox**
 - **International** — **V2 Beat** appears after **V Classic TV**
 - **International** — **Ócko** appears after **ZICO TV**
@@ -1360,6 +1362,8 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 - **Star Sports Select 2** — Sports — https://rgkkw.live/live/[REDACTED]/[REDACTED]/148801.ts
 - **Ten Sports** — Sports — https://rgkkw.live/live/[REDACTED]/[REDACTED]/98.ts
 - **Star Movies** — International — http://rgkkw.live/live/[REDACTED]/[REDACTED]/98842.ts
+- **TLC** — Documentaries — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/36.ts
+- **Travel XP Bangla** — Documentaries — http://premiumtvs.space/live/[REDACTED]/[REDACTED]/20622.ts
 - **beIN SPORTS 3** — Backup — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/89342.ts
 - **beIN SPORTS 6** — Backup — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78383.ts
 - **Nexus TV** — Backup — http://premiumtvs.space/live/[REDACTED]/[REDACTED]/411.ts
@@ -1372,7 +1376,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1635**
+- Healthy/local references: **1642**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
