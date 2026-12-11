@@ -520,7 +520,7 @@ def prohibited_channel(
         # positive Islamic identity evidence. Indian/Pakistani religious
         # channels are categorically excluded from new discovery.
         if resolved_country == "BD" and is_religious_context(a, name) and not is_islamic_religious_channel(a, name):
-            return "Bangladesh non-Islamic or unverified religious channel is not eligible"
+            return "Bangladesh non-Islamic or unverified religious channel is not confirmed Islamic and is not eligible"
         if resolved_country not in {"IN", "PK"}:
             return None
 
