@@ -327,7 +327,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             ("National Geographic Wild", "Documentary"), ("Animal Planet", "Entertainment"),
             ("History TV18", "Documentary"), ("Discovery Turbo India", "Documentary"),
             ("Corporate Channel", "Business"), ("Money TV", "Finance"),
-            ("Education TV", "Education"), ("Krishi Darshan", "Agriculture"),
+            ("Education TV", "Education"), ("Krishi Darshan", "Agriculture"), ("Fashion TV", "Fashion"),
         ]:
             attrs = {"group-title": group, "tvg-country": "IN", "tvg-id": "SampleChannel.in"}
             with self.subTest(name=name, group=group):
@@ -340,7 +340,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             ("One Golf", "Sports"), ("Pakistan Cricket", "Sports"),
             ("Kids Zone", "Kids"), ("Cartoon Network Pakistan", "Kids"),
             ("Madani Channel English", "Religious"), ("Madani Channel Urdu", "Religious"),
-            ("History Pakistan", "Documentary"),
+            ("History Pakistan", "Documentary"), ("Fashion TV Pakistan", "Fashion"),
         ]:
             attrs = {"group-title": group, "tvg-country": "PK", "tvg-id": "SampleChannel.pk"}
             with self.subTest(name=name, group=group):
@@ -852,10 +852,11 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertIsNone(candidate)
         self.assertIn("news", reason)
 
-    def test_fashion_channels_are_allowed_in_international(self):
-        attrs = {"tvg-id": "FashionTV.fr", "tvg-country": "FR", "group-title": "Fashion"}
+    def test_indian_fashion_channels_are_rejected_from_iptv_discovery(self):
+        attrs = {"tvg-id": "FashionTV.in", "tvg-country": "IN", "group-title": "Fashion"}
         candidate, reason = evaluate("India", attrs, "Fashion TV", "https://example.org/fashion/index.m3u8")
-        self.assertIsNotNone(candidate, reason)
+        self.assertIsNone(candidate)
+        self.assertIn("fashion", reason.lower())
 
     def test_religious_channels_must_be_confirmed_islamic_for_all_source_countries(self):
         islamic = {"tvg-id": "QuranTV.bd", "tvg-country": "BD", "group-title": "Religious"}
