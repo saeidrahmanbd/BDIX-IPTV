@@ -133,7 +133,7 @@ class AdditionalIndianSourceMappingTests(unittest.TestCase):
             playlist = Path(tmp) / "IPTV-Playlist.m3u"
             playlist.write_text(
                 '#EXTM3U\\n'
-                '#EXTINF:-1 tvg-id="Active.pk" tvg-name="Active PTV" group-title="Pakistani",Active PTV\\n'
+                '#EXTINF:-1 tvg-id="Active.pk" tvg-name="Active PTV" tvg-country="PK" group-title="Pakistani",Active PTV\\n'
                 'https://example.test/active.m3u8\\n'
                 '#EXTINF:-1 tvg-id="Review.pk" tvg-name="Review PTV" group-title="Review",Review PTV\\n'
                 'https://example.test/review.m3u8\\n'
