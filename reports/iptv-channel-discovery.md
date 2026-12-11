@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-12-11T05:27:29+06:00** (Asia/Dhaka)
+Generated: **2026-12-11T18:01:36+06:00** (Asia/Dhaka)
 
 - Sources: Bangladesh + India + Pakistan iptv-org country feeds
 - **Discovery scope: Bangladesh, India and Pakistan. Candidate country must resolve from corroborated ID, source-feed and declared-country evidence; conflicting or unresolved country evidence is held out of automatic queues.**
@@ -11,9 +11,9 @@ Generated: **2026-12-11T05:27:29+06:00** (Asia/Dhaka)
 - Permanent denylist: E-Vidya 4–12, Friends TV, HSTV, and 31 additional channel IDs/names listed in the canonical permanent denylist.
 - Country-group threshold: **5** legitimate primary identities
 - Only new candidates are appended to the two discovery queues; every existing playlist entry remains unchanged.
-- New channels: **9**
+- New channels: **0**
 - New backups: **2**
-- Rejected/held candidates: **960**
+- Rejected/held candidates: **969**
 - Country metadata, channel IDs, language and logos are advisory at this stage; retain uncertain values for owner review and repair later.
 
 ## Rejection reasons
@@ -28,7 +28,7 @@ Generated: **2026-12-11T05:27:29+06:00** (Asia/Dhaka)
 - channel country NL is outside Bangladesh/India/Pakistan: 3
 - channel has mixed or ambiguous genre signals: 2
 - duplicate channel identity already staged in a discovery queue: 2
-- duplicate stream URL: 292
+- duplicate stream URL: 301
 - genre is not positively verified as an eligible category: 83
 - known Indian prohibited MH One Prime channel is prohibited: 1
 - known Indian prohibited brand/category is prohibited: 9
@@ -42,15 +42,6 @@ Generated: **2026-12-11T05:27:29+06:00** (Asia/Dhaka)
 
 ## New Channels
 
-- Filmazia (576p) (source feed: Pakistan) — http://103.250.28.74:8000/play/a02k/index.m3u8
-- History TV18 HD (1080p) [Geo-blocked] (source feed: India) — https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8
-- Kids Zone (720p) (source feed: Pakistan) — http://103.250.28.74:8000/play/a04m/index.m3u8
-- Madani Channel English (720p) (source feed: Pakistan) — http://tvsen7.aynascope.net/MadaniTV/index.m3u8
-- Madani Channel Urdu (720p) (source feed: Pakistan) — https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8
-- One Golf (720p) (source feed: Pakistan) — http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8
-- Pickleball Now (720p) [Geo-blocked] (source feed: India) — https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
-- Zee Horror Nights (1080p) (source feed: India) — https://amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c7-amgplt0173/playlist.m3u8
-- Zodiak TV (1080p) (source feed: India) — https://ranacable.duckdns.org/ZodiakTv/index.m3u8
 
 ## New Backups
 
@@ -63,44 +54,36 @@ Generated: **2026-12-11T05:27:29+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-12-11T05:27:39+06:00
+- Run timestamp: 2026-12-11T18:01:37+06:00
 - Mode: iptv
-- New discovery entries probed: 11
-- Verified live media responses: 4
+- New discovery entries probed: 2
+- Verified live media responses: 0
 - Verified first-time identities retained in New Channels: 0
 - Verified alternate streams retained in New Backups: 0
-- Inconclusive candidates retained for manual review: 5
+- Inconclusive candidates retained for manual review: 0
 - Inconclusive new International candidates excluded from automatic queues: 0
 - Unverified backup streams moved to Review: 0
 - Definitively dead new candidates removed: 2
 - Duplicate newly discovered stream entries removed: 0
 - Existing country groups changed by discovery: 0
-- Logo references localized to authentic repository assets: 6
+- Logo references localized to authentic repository assets: 0
 - Candidates excluded without authentic local logos: 0
-- Candidates retained without authentic local logos (no placeholder used): 3
+- Candidates retained without authentic local logos (no placeholder used): 0
 
 ### Stream probe details
-- Retained Filmazia (576p) in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: URLError).
-- Retained Kids Zone (720p) in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: URLError).
-- Kept Kids Zone (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Madani Channel English (720p) in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: URLError).
-- Retained One Golf (720p) in New Channels for manual review — stream probe was inconclusive (connection could not be confirmed: URLError).
-- Kept One Golf (720p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept Pickleball Now (720p) [Geo-blocked] in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Zee Horror Nights (1080p) in New Channels for manual review — stream probe was inconclusive (HTTP 403; access/availability could not be confirmed).
 - Removed newly discovered T Sports (1080p) from New Backups — HTTP 404.
 - Removed newly discovered DD Punjabi (576p) from New Backups — HTTP 404.
 
 ## Final validation
 
-- Run timestamp: 2026-12-11T05:27:39+06:00
+- Run timestamp: 2026-12-11T18:01:38+06:00
 - Validation status: PASS
-- New manual-review candidates retained: 9
+- New manual-review candidates retained: 0
 - New malformed EXTINF/URL pairs: 0
 - New duplicate stream URL occurrences: 0
-- New candidates missing an authentic local logo: 9 (warning only)
+- New candidates missing an authentic local logo: 0 (warning only)
 - New candidates with non-local logo references: 0 (warning only)
-- New candidates with country metadata requiring manual review: 5 (warning only)
+- New candidates with country metadata requiring manual review: 0 (warning only)
 - New candidates outside New Channels/New Backups or approved Review holds: 0
 - Out-of-scope/prohibited Indian rows remaining in New Channels/New Backups: 0
 - Discovery queue rows with non-local/broken logos: 0
