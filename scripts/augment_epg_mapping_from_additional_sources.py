@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""Add conservative Indian EPG mappings from IPTV-Playlist.m3u only.
+"""Add conservative India/Pakistan EPG mappings from IPTV-Playlist.m3u only.
 
-Only active Indian identities are considered, including Indian channels placed
-in the International playlist. A mapping is added or extended only when a
-normalized channel name has exactly one channel ID in a source. Existing IDs
-are preserved and new provider IDs/source URLs are appended. Strict identity
-locks are never modified.
+Only active Indian and Pakistani identities are considered. A mapping is added
+or extended only when a normalized channel name has exactly one channel ID in
+a country-compatible source. Existing IDs are preserved and new provider
+IDs/source URLs are appended. Strict identity locks are never modified.
 """
 import csv
 import gzip
@@ -16,7 +15,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from epg_coverage import EPG_LOCKS
-from generate_epg import playlist_entry_country_code
+from generate_epg import playlist_entry_country_code, source_country_codes
 
 PLAYLISTS = (Path("IPTV-Playlist.m3u"),)
 MAPPING = Path("reports/epg-channel-mapping.csv")
@@ -31,6 +30,7 @@ SOURCES = [
     "https://epg.lat/files/in.xml.gz",
     "https://www.free-epg.de/api/epg/in.xml.gz",
     "https://www.open-epg.com/files/india.xml.gz",
+    "https://www.open-epg.com/files/pakistan.xml.gz",
     # Provider feeds already consumed by the XMLTV generator; scan their
     # channel catalogues too so active playlist IDs can acquire exact mappings.
     "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml",
@@ -47,8 +47,7 @@ SOURCES = [
     "https://avkb.short.gy/tsepg.xml.gz",
 ]
 
-EXCLUDED_GROUPS = {"Backup", "Test", "Not Playing"}
-INDIAN_GROUPS = {"Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment"}
+EXCLUDED_GROUPS = {"Backup", "Review", "Test", "Not Playing", "New Channels", "New Backups", "New Backup"}
 GENERIC_NAME_KEYS = {
     "news", "movie", "movies", "music", "live", "entertainment", "kids",
     "sports", "star", "zee", "colors", "sony", "cinema", "world", "plus",
@@ -96,7 +95,7 @@ def playlist_channels():
                     # Respect explicit territory variants; do not attach Indian
                     # provider schedules to a UK/US/etc. regional channel merely
                     # because its base broadcaster ID ends in .in.
-                    if current["country"] == "IN":
+                    if current["country"] in {"IN", "PK"}:
                         key = (current["tvg_id"], current["name"])
                         if key not in seen:
                             channels.append(current)
@@ -124,9 +123,10 @@ def source_channels(data):
     return by_name
 
 
-def apply_exact_source_matches(rows, channels, source_hits, locked_targets=None):
-    """Append unique exact-name provider IDs and source URLs without replacing trusted mappings."""
+def apply_exact_source_matches(rows, channels, source_hits, locked_targets=None, source_countries=None):
+    """Append unique exact-name, region-compatible provider IDs without replacing trusted mappings."""
     locked_targets = set(EPG_LOCKS) if locked_targets is None else set(locked_targets)
+    source_countries = source_countries or {}
     by_id = {
         row.get("tvg_id", "").strip(): row
         for row in rows
@@ -146,6 +146,9 @@ def apply_exact_source_matches(rows, channels, source_hits, locked_targets=None)
 
         matches = []
         for source, names in sorted(source_hits.items()):
+            allowed_regions = set(source_countries.get(source, set()))
+            if allowed_regions and channel.get("country") not in allowed_regions:
+                continue
             ids = sorted(names.get(key, set()))
             if len(ids) == 1:
                 matches.append((source, ids[0]))
@@ -219,6 +222,7 @@ def main():
         rows,
         channels,
         source_hits,
+        source_countries={source: source_country_codes(source) for source in source_hits},
     )
 
     fieldnames = ["group", "channel", "tvg_id", "epg_id", "source", "status", "note"]
@@ -228,7 +232,7 @@ def main():
         writer.writerows(rows)
 
     print(
-        f"Additional India EPG mappings updated: {updated_channels} channels; "
+        f"Additional South Asia EPG mappings updated: {updated_channels} channels; "
         f"{added_ids} new provider IDs."
     )
 
