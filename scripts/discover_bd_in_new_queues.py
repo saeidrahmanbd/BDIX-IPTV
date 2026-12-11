@@ -531,6 +531,8 @@ def prohibited_channel(
             return f"{'Indian' if resolved_country == 'IN' else 'Pakistani'} religious channel is prohibited"
         if IPTV_DOCUMENTARY_MARKERS.search(expanded_identity):
             return f"{'Indian' if resolved_country == 'IN' else 'Pakistani'} documentary/wildlife channel is prohibited"
+        if is_fashion_channel(a, name):
+            return f"{'Indian' if resolved_country == 'IN' else 'Pakistani'} fashion/lifestyle channel is prohibited"
         if resolved_country == "PK":
             if re.search(r"\\b(?:sports?|cricket|football|soccer|tennis|kabaddi|wrestling|motorsport|eurosport|formula\\s*1|basketball|volleyball|hockey|badminton|rugby|golf|boxing|mma|pickleball|racing|beinsports?)\\b", expanded_identity, re.I):
                 return "Pakistani sports channel is prohibited"
@@ -596,7 +598,7 @@ def iptv_discovery_genre(a: dict[str, str], name: str, country: str | None = Non
     if IPTV_DOCUMENTARY_MARKERS.search(expanded):
         return None, "documentary/wildlife channels are prohibited for Indian/Pakistani discovery"
     if is_fashion_channel(a, name):
-        return "International", ""
+        return None, "fashion/lifestyle channels are not eligible for Indian/Pakistani discovery"
 
     sports = re.search(
         r"\\b(?:sports?|cricket|football|soccer|tennis|kabaddi|wrestling|motorsport|eurosport|formula\\s*1|basketball|volleyball|hockey|badminton|rugby|golf|boxing|mma|pickleball|racing|beinsports?)\\b",
