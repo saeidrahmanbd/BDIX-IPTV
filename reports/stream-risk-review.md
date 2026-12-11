@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-12-11T16:22:32+00:00**
+Generated: **2026-12-11T16:38:25+00:00**
 IPTV-Playlist.m3u SHA-256: **ffe499528acbc0200ae578d5b588fd3833b43e98217ecc0fdc8596dfc17d7ab4**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1650 |
-| Reachable | 1426 |
-| Failed this check | 224 |
+| Reachable | 1389 |
+| Failed this check | 261 |
 | Persistent failures (3+ consecutive) | 73 |
 
 ### Persistent failures
@@ -56,7 +56,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Channel 1** — Review — consecutive failed days: **3** — HTTP 404
 - **Channel 24** — Review — consecutive failed days: **3** — HTTP 404
 - **Channel 52** — Review — consecutive failed days: **7** — HTTP 404
-- **Channel 52** — Review — consecutive failed days: **3** — HTTP 404
+- **Channel 52** — Review — consecutive failed days: **3** — Timeout
 - **Channel I** — Review — consecutive failed days: **3** — HTTP 404
 - **DBC News** — Review — consecutive failed days: **3** — HTTP 404
 - **DD Girnar** — Review — consecutive failed days: **4** — HTTP 404
@@ -68,7 +68,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Ekushey TV** — Review — consecutive failed days: **3** — HTTP 404
 - **Ekushey TV** — Review — consecutive failed days: **3** — HTTP 404
 - **Global TV** — Review — consecutive failed days: **3** — HTTP 404
-- **Green TV** — Review — consecutive failed days: **10** — HTTP 404
+- **Green TV** — Review — consecutive failed days: **10** — HTTP 500
 - **Hindi Hits** — Review — consecutive failed days: **12** — HTTP 404
 - **Jamuna TV** — Review — consecutive failed days: **3** — HTTP 404
 - **Kalika TV** — Review — consecutive failed days: **7** — HTTP 404
@@ -90,7 +90,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Nexus TV** — Review — consecutive failed days: **3** — HTTP 404
 - **Only Music** — Review — consecutive failed days: **11** — HTTP 404
 - **RTV** — Review — consecutive failed days: **3** — HTTP 404
-- **Rupashi Bangla TV** — Review — consecutive failed days: **3** — HTTP 404
+- **Rupashi Bangla TV** — Review — consecutive failed days: **3** — Timeout
 - **SA TV** — Review — consecutive failed days: **3** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **3** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **3** — HTTP 404
