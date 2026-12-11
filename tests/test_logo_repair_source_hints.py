@@ -99,6 +99,16 @@ class LogoRepairSourceTests(unittest.TestCase):
         self.assertIn("youtube.com/channel/", hint["page"])
         self.assertIn("without the incorrect Hindi-language suffix", hint["license"])
 
+    def test_heritage_plus_uses_official_samsung_tv_plus_logo_source(self):
+        hint = logo_repair.EXTRA_DIRECT_HINTS["Heritage+"]
+        self.assertEqual(
+            hint["url"],
+            "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000526Y_20260623T015034SQUARE.png",
+        )
+        self.assertIn("samsungtvplus.com/channel/IN4000526Y", hint["page"])
+        self.assertIn("Samsung TV Plus", hint["license"])
+        self.assertEqual(hint["format"], "PNG")
+
     def test_channel_52_uses_published_original_logo_source(self):
         hint = logo_repair.EXTRA_DIRECT_HINTS["Channel 52"]
         self.assertEqual(hint["url"], "https://wsrv.nl/?url=cdn.risingbd.com%2Fmedia%2FimgAll%2F2013December%2F4420131228144155.jpg")
