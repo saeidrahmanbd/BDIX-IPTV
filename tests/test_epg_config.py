@@ -27,6 +27,13 @@ def literal(src, name):
 
 
 class EpgConfigTests(unittest.TestCase):
+    def test_generation_and_coverage_are_strictly_main_playlist_only(self):
+        self.assertEqual(generate_epg.PLAYLISTS, [Path("IPTV-Playlist.m3u")])
+        self.assertEqual(epg_coverage.PLAYLIST, Path("IPTV-Playlist.m3u"))
+        self.assertTrue({
+            "Backup", "Review", "New Channels", "New Backups", "New Backup", "Test"
+        }.issubset(generate_epg.INACTIVE_GROUPS))
+
     def test_iptv_org_local_guide_uses_streamable_path_payload(self):
         xml = b'<?xml version="1.0"?><tv><channel id="demo"><display-name>Demo</display-name></channel></tv>'
         with tempfile.TemporaryDirectory() as tmp:
