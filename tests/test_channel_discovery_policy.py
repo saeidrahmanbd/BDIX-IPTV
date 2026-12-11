@@ -242,7 +242,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             with self.subTest(channel_id=channel_id):
                 attrs = {"tvg-id": channel_id, "x-discovery-source-country": "BD", "group-title": "Documentary"}
                 self.assertTrue(is_indian_discovery_candidate(attrs, name))
-                self.assertIsNone(prohibited_channel(attrs, name, "BD", discovery=True, iptv_discovery=True))
+                self.assertIn("documentary", prohibited_channel(attrs, name, "BD", discovery=True, iptv_discovery=True).lower())
         attrs = {"tvg-id": "NickJr.in@SD", "x-discovery-source-country": "BD", "group-title": "Kids"}
         self.assertTrue(is_indian_discovery_candidate(attrs, "Nick Jr."))
         self.assertIsNone(prohibited_channel(attrs, "Nick Jr.", "BD", discovery=True, iptv_discovery=True))
