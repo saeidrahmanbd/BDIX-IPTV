@@ -112,6 +112,53 @@ class RtvArticleLinkParserTests(unittest.TestCase):
 
 
 
+    def test_daily_schedule_discovered_from_entertainment_listing(self):
+        from io import BytesIO
+        from unittest.mock import patch
+        from urllib.error import URLError
+
+        no_schedule = "<html><body><p>Latest entertainment news</p></body></html>"
+        listing = (
+            '<a href="/entertainment/rtv/420996">'
+            '<img alt="আরটিভিতে আজ (১১ ডিসেম্বর) যা দেখবেন">'
+            '</a>'
+        )
+        article = """
+        <p>শুক্রবার, ১১ ডিসেম্বর ২০২৬, ২৬ অগ্রহায়ণ ১৪৩৩।</p>
+        <p>সকাল ০৯টা : লাইভ টকশোঃ আজ পত্রিকায়</p>
+        <p>সকাল ০৯টা ৪৫ মিনিটে : সকালের সংবাদ</p>
+        <p>সকাল ১১টা ০২ মিনিটে : সুস্থ চোখ স্বচ্ছ দৃষ্টি</p>
+        <p>দুপুর ১২টা ১০মিনিটে : চায়না আওয়ার</p>
+        <p>দুপুর ২টা ১০মিনিটে : বাংলা ছায়াছবি রংবাজ</p>
+        <p>সন্ধ্যা ৬টা ৫মিনিটে : হাত বাড়িয়ে দিলাম</p>
+        <p>রাত ৮টায় : নির্বাচিত নাটক ভাই ভাই দ্বন্দ্ব</p>
+        <p>রাত ৯টা ২০ মিনিটে : ধারাবাহিক নাটক মোস্তফা</p>
+        <p>রাত ১০টা ৪৫ মিনিটে : রাতের সংবাদ</p>
+        <p>রাত ১১টা ২৫ মিনিটে : টকশো রোড টু ডেমোক্রেসি</p>
+        """
+        now = datetime(2026, 12, 11, 3, 0, tzinfo=timezone.utc)
+        with patch(
+            "official_epg_sources.urllib.request.urlopen",
+            side_effect=[
+                URLError("legacy weekly schedule unavailable"),
+                BytesIO(no_schedule.encode("utf-8")),
+                BytesIO(no_schedule.encode("utf-8")),
+                BytesIO(listing.encode("utf-8")),
+                BytesIO(article.encode("utf-8")),
+            ],
+        ) as open_url:
+            programmes = fetch_rtv_programmes(now)
+
+        self.assertEqual(open_url.call_count, 5)
+        self.assertIn(
+            "index.php/entertainment",
+            open_url.call_args_list[3].args[0].full_url,
+        )
+        self.assertGreaterEqual(len(programmes), 8)
+        self.assertTrue(all(item["channel_id"] == "RTV.bd" for item in programmes))
+        self.assertTrue(all(item["stop_dt"] > item["start_dt"] for item in programmes))
+
+
 class RtvWeeklyScheduleParsingTests(unittest.TestCase):
     def test_official_weekday_schedule_layout_produces_dated_programmes(self):
         html = """
