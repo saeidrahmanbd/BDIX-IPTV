@@ -240,6 +240,7 @@ SOURCES = [
     "https://www.free-epg.de/api/epg/in.xml.gz",
     "https://www.free-epg.de/api/epg/us.xml.gz",
     "https://www.open-epg.com/files/india.xml.gz",
+    "https://www.open-epg.com/files/pakistan.xml.gz",
     # Supplemental country guides for international playlist regions improve schedule coverage.
     "https://iptv-epg.org/files/epg-ar.xml.gz",
     "https://iptv-epg.org/files/epg-bg.xml.gz",
