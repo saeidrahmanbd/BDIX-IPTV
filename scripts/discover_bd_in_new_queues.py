@@ -2,8 +2,9 @@
 #!/usr/bin/env python3
 """Discover Bangladesh/India/Pakistan candidates into manual-review queues.
 
-Current IPTV policy: Bangladesh channels are broadly eligible. Indian
-channels may be Movies, Music, Entertainment, Kids or Sports; Indian News,
+Current IPTV policy: Bangladesh channels are broadly eligible, but religious
+channels require positive Islamic identity evidence. Indian channels may be
+Movies, Music, Entertainment, Kids or Sports; Indian News,
 Religious, Education/Knowledge, Business/Finance, Farming/Agriculture,
 Documentary/Wildlife and lifestyle channels are excluded. Pakistani discovery
 is limited to dedicated Movies, Music and Entertainment; Pakistani News,
