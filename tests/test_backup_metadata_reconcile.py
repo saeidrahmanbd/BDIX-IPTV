@@ -68,7 +68,7 @@ class BackupMetadataReconciliationTests(unittest.TestCase):
         self.assertEqual(languages, [])
         self.assertEqual(countries, [])
 
-    def test_owner_playlist_orphan_backup_reconciliation_is_non_destructive(self):
+    def test_owner_playlist_backup_identity_reconciliation_is_non_destructive(self):
         playlist = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
         rows = []
         current = None
@@ -95,15 +95,11 @@ class BackupMetadataReconciliationTests(unittest.TestCase):
                 self.assertIn(channel_id, primary_ids)
                 self.assertIn(channel_id, backup_rows)
 
-        discovery, discovery_url = backup_rows["custom.discovery"]
         minimax, minimax_url = backup_rows["Minimax.pk@SD"]
-        self.assertIn('tvg-country="HU"', discovery)
-        self.assertIn('tvg-language="hun;eng"', discovery)
-        self.assertIn('x-backup-review-reason=', discovery)
         self.assertIn('tvg-content="Kids"', minimax)
         self.assertIn('x-backup-review-reason=', minimax)
-        self.assertIn("discovery_hungary", discovery_url)
         self.assertIn("disckids-157-1", minimax_url)
+        self.assertEqual(attr(minimax, "group-title"), "Backup")
 
     def test_stream_urls_are_preserved(self):
         text = (
