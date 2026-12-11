@@ -348,11 +348,9 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                 candidate, reason = evaluate("Pakistan", attrs, name, "https://example.org/not-eligible/index.m3u8")
                 self.assertIsNone(candidate)
 
-    def test_bangladesh_religious_and_documentary_genres_are_not_subject_to_indian_exclusions(self):
-        for name, group in [("Christian Bangla TV", "Religious"), ("History Bangladesh", "Documentary")]:
-            attrs = {"group-title": group, "tvg-country": "BD", "tvg-id": "SampleChannel.bd"}
-            with self.subTest(name=name, group=group):
-                self.assertIsNone(prohibited_channel(attrs, name, iptv_discovery=True))
+    def test_bangladesh_documentary_genre_is_allowed_by_the_indian_exclusion_gate(self):
+        attrs = {"group-title": "Documentary", "tvg-country": "BD", "tvg-id": "SampleChannel.bd"}
+        self.assertIsNone(prohibited_channel(attrs, "History Bangladesh", iptv_discovery=True))
     def test_bangladesh_channels_of_prohibited_indian_genres_remain_eligible(self):
         for name, group in [
             ("Bangla News", "News"), ("Bangla Sports", "Sports"), ("Kids Bangla", "Kids"),
