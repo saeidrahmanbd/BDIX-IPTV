@@ -478,6 +478,22 @@ def existing_primary_index(blocks):
    represented[key].append(a)
  return represented
 
+def represented_and_queue_indexes(blocks):
+ """Separate represented playlist identities from already-staged queue identities.
+
+ Backup/Review and permanent groups can represent an existing channel for an
+ alternate stream. New Channels/New Backups cannot: matching an old queue row
+ must be treated as a duplicate queue candidate, not as authority to create a
+ fresh New Backups row that the independent validator will correctly reject.
+ """
+ queue_groups = {"new channels", "new backup", "new backups"}
+ represented_blocks = []
+ queued_blocks = []
+ for block in blocks:
+  group = (attrs(block[0]).get("group-title") or "").strip().casefold()
+  (queued_blocks if group in queue_groups else represented_blocks).append(block)
+ return existing_primary_index(represented_blocks), existing_primary_index(queued_blocks)
+
 def main():
  if not PLAYLIST.exists():raise SystemExit("International-Playlist.m3u not found; refusing to create it.")
  req=urllib.request.Request(SOURCE_URL,headers={"User-Agent":"BDIX-IPTV-International-Discovery/1.0"})
@@ -490,7 +506,7 @@ def main():
  retired_data=json.loads(RETIRED_ENDPOINTS_FILE.read_text(encoding="utf-8"))
  retired_endpoint_families=set(retired_data.get("endpoint_keys", []))
  seen_endpoint_families=existing_endpoint_families | retired_endpoint_families
- existing_primary=existing_primary_index(existing); country_primary_ids=defaultdict(set)
+ existing_primary, existing_queue=represented_and_queue_indexes(existing); country_primary_ids=defaultdict(set)
  nonprimary_groups={"backup","backups","not playing","review","adult","test","new channels","new backup","new backups"}
  for b in existing:
   a=attrs(b[0]); name=name_of(b); group=a.get("group-title","").strip()
@@ -519,6 +535,10 @@ def main():
  planned={k:list(v) for k,v in existing_primary.items()}
  for a,name,url,key,base,code in candidates:
   if not key:continue
+  queued_matches=matching_identity_records(existing_queue,a,name)
+  if queued_matches:
+   rejected["duplicate identity already present in a discovery queue"]+=1
+   continue
   matches=matching_identity_records(planned,a,name)
   if matches:
    matched_names={norm(item.get("tvg-name","")) for item in matches if norm(item.get("tvg-name",""))}

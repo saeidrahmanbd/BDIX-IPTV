@@ -27,7 +27,6 @@ HISTORY = Path("reports/international-stream-health-history.json")
 REPORT = Path("reports/international-stream-health.md")
 REVIEW = "Review"
 FAILURE_LIMIT = 3
-INCONCLUSIVE_REVIEW_LIMIT = 3
 WORKERS = 48
 TIMEOUT = 8
 RETRIES = 2
@@ -708,23 +707,14 @@ def apply_results(text, results, history, check_date, protected_master_urls=None
                 rec["last_status"] = "fail"
                 rec["last_failure_date"] = check_date
             else:
-                # An inconclusive result never advances the destructive
-                # three-definitive-failure retirement streak. However, a stream
-                # that cannot be verified on three consecutive Bangladesh
-                # dates must leave Primary/Backup and enter Review so it is not
-                # advertised as active indefinitely.
+                # Inconclusive results are diagnostic only. Auth/rate-limit,
+                # geo-block, provider-denial, network and transient failures must
+                # never move a stream or advance its definitive-failure streak.
                 streak = int(rec.get("consecutive_inconclusive", 0))
                 streak = streak + 1 if previous_date == yesterday and previous_status == "inconclusive" else 1
                 rec["consecutive_inconclusive"] = streak
                 rec["consecutive_failures"] = 0
-                if current.casefold() != REVIEW.casefold() and streak >= INCONCLUSIVE_REVIEW_LIMIT:
-                    rec["original_group"] = current
-                    rec["auto_review"] = True
-                    info = set_group(info, REVIEW)
-                    current = REVIEW
-                    action = "moved-to-review-after-inconclusive-streak"
-                else:
-                    action = "inconclusive-streak"
+                action = "inconclusive-diagnostic-only"
                 rec["last_status"] = "inconclusive"
             rec["last_checked_date"] = check_date
 
@@ -1052,7 +1042,6 @@ def build_report(events, history, check_date, generated, total, playlist_sha256=
     failures = [e for e in events if e["state"] == "fail"]
     uncertain = [e for e in events if e["state"] == "inconclusive"]
     moved = [e for e in events if e["action"] in {"moved-to-review", "moved-to-review-after-inconclusive-streak"}]
-    inconclusive_moved = [e for e in events if e["action"] == "moved-to-review-after-inconclusive-streak"]
     recovered = [e for e in events if e["action"] in {"restored", "restored-to-primary", "restored-to-backup"}]
     removed = [e for e in events if e["action"] == "removed-after-three-failed-days"]
     master_retained = [e for e in events if e["action"] == "master-stream-retained-in-review"]
@@ -1074,7 +1063,7 @@ def build_report(events, history, check_date, generated, total, playlist_sha256=
         f"- Definitive failures today: **{len(failures)}**",
         f"- Inconclusive checks: **{len(uncertain)}**",
         f"- Newly moved to Review: **{len(moved)}**",
-        f"- Moved to Review after three consecutive inconclusive days: **{len(inconclusive_moved)}**",
+        "- Inconclusive results moved to Review: **0 (diagnostic only)**",
         f"- Restored from Review to primary/Backup: **{len(recovered)}**",
         f"- Removed after three consecutive failed days: **{len(removed)}**",
         f"- Master-owned streams retained in Review after three failures: **{len(master_retained)}**",
@@ -1083,7 +1072,7 @@ def build_report(events, history, check_date, generated, total, playlist_sha256=
         "- First definitive failed day: move the row to Review; all metadata and its logo stay intact.",
         "- A successful later check reclassifies a Review row to its eligible primary category; a working alternate whose identity already has a primary is placed in Backup.",
         "- Third consecutive definitive failed Bangladesh calendar day: remove the stream row, except exact URLs still present in the Master primary playlist; those remain in Review to preserve Master–International parity.",
-        "- Third consecutive inconclusive Bangladesh calendar day: move a Primary/Backup stream to Review without deleting it; inconclusive checks never advance the definitive-failure retirement streak.",
+        "- Inconclusive results (including auth, rate-limit, geo-block, access-denial, network and transient errors) are diagnostic only; they never move a row to Review or advance the definitive-failure retirement streak.",
         "- A working Review row that is not eligible under the country/genre policy remains in Review.",
         "- Reruns on the same Bangladesh date do not increase the streak; a missed day restarts it.",
         "- Only HTTP 404/410 are definitive HTTP failures. All other HTTP errors, access-denial pages, empty responses, DNS/TLS/timeouts and connection failures are inconclusive and never advance the three-day retirement streak.",
@@ -1153,7 +1142,7 @@ def main():
         f"ok={sum(e['state']=='ok' for e in events)} "
         f"failed={sum(e['state']=='fail' for e in events)} "
         f"inconclusive={sum(e['state']=='inconclusive' for e in events)} "
-        f"reviewed={sum(e['action'] in {'moved-to-review', 'moved-to-review-after-inconclusive-streak'} for e in events)} "
+        f"reviewed={sum(e['action'] == 'moved-to-review' for e in events)} "
         f"recovered={accounting['recovered']} "
         f"protected_restored={accounting['protected_restored']} "
         f"removed={accounting['retired']}"

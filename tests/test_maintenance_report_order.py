@@ -31,6 +31,12 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         ):
             self.assertIn(f"      - tests/{name}", workflow)
 
+    def test_main_playlist_maintenance_cannot_delete_existing_backup_rows(self):
+        workflow = WORKFLOW.read_text(encoding="utf-8")
+        self.assertNotIn("remove_exact_duplicate_backup_streams.py", workflow)
+        self.assertFalse((ROOT / "scripts" / "remove_exact_duplicate_backup_streams.py").exists())
+        self.assertFalse((ROOT / "tests" / "test_exact_duplicate_backup_cleanup.py").exists())
+
     def test_all_main_branch_writers_share_one_concurrency_group(self):
         expected = "iptv-playlist-main-writer-v5"
         writer_workflows = (
@@ -209,11 +215,9 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         ):
             self.assertNotIn(retired, workflow)
         self.assertNotIn("python scripts/renumber_active_channels.py IPTV-Playlist.m3u", mutations)
-        self.assertIn("python scripts/remove_exact_duplicate_backup_streams.py IPTV-Playlist.m3u", mutations)
-        self.assertLess(
-            mutations.index("python scripts/strip_queue_channel_numbers.py IPTV-Playlist.m3u"),
-            mutations.index("python scripts/remove_exact_duplicate_backup_streams.py IPTV-Playlist.m3u"),
-        )
+        self.assertNotIn("python scripts/strip_queue_channel_numbers.py IPTV-Playlist.m3u", mutations)
+        self.assertNotIn("python scripts/remove_exact_duplicate_backup_streams.py IPTV-Playlist.m3u", mutations)
+        self.assertFalse((ROOT / "scripts" / "remove_exact_duplicate_backup_streams.py").exists())
         self.assertIn("python scripts/repair_logo_asset_technical_quality.py --fix", mutations)
         self.assertIn("python scripts/maintenance_helpers.py canonicalize-extinf", mutations)
         policy = (ROOT / "docs" / "PLAYLIST-AUTOMATION-POLICY.md").read_text(encoding="utf-8")
@@ -338,15 +342,18 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         self.assertIn("preserving owner order", audit)
         self.assertIn("manual review", audit)
 
-    def test_queue_number_cleanup_is_run_without_primary_renumbering(self):
+    def test_maintenance_preserves_existing_queue_channel_numbers(self):
         workflow = WORKFLOW.read_text(encoding="utf-8")
         mutations = workflow[workflow.index("run_mutations() {"):workflow.index("\n          }", workflow.index("run_mutations() {"))]
-        self.assertIn("python scripts/strip_queue_channel_numbers.py IPTV-Playlist.m3u", mutations)
+        self.assertNotIn("python scripts/strip_queue_channel_numbers.py IPTV-Playlist.m3u", mutations)
         self.assertNotIn("python scripts/renumber_active_channels.py IPTV-Playlist.m3u", mutations)
-        self.assertLess(
-            mutations.index("python scripts/normalize_metadata.py"),
-            mutations.index("python scripts/strip_queue_channel_numbers.py IPTV-Playlist.m3u"),
-        )
+        playlist = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
+        for line in playlist.splitlines():
+            if line.startswith("#EXTINF:") and any(
+                f'group-title="{group}"' in line
+                for group in ("Backup", "New Channels", "New Backups", "Review")
+            ):
+                self.assertNotIn('tvg-chno="', line)
 
     def test_blocked_maintenance_dashboard_recovery_never_writes_playlist_bytes(self):
         workflow = WORKFLOW.read_text(encoding="utf-8")

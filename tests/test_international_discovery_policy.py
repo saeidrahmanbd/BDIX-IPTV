@@ -82,6 +82,37 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(len(matches), 1)
         self.assertEqual(matches[0]["tvg-name"], "Canonical Name")
 
+    def test_existing_discovery_queue_rows_do_not_authorize_new_backup_candidates(self):
+        blocks = [
+            ['#EXTINF:-1 tvg-id="review.movie.ec" tvg-name="Review Movie" group-title="Review",Review Movie',
+             "https://example.org/review.m3u8"],
+            ['#EXTINF:-1 tvg-id="backup.music.br" tvg-name="Backup Music" group-title="Backup",Backup Music',
+             "https://example.org/backup.m3u8"],
+            ['#EXTINF:-1 tvg-id="queued.new.us" tvg-name="Queued New" group-title="New Channels",Queued New',
+             "https://example.org/queued-new.m3u8"],
+            ['#EXTINF:-1 tvg-id="queued.alt.us" tvg-name="Queued Alternate" group-title="New Backups",Queued Alternate',
+             "https://example.org/queued-alt.m3u8"],
+        ]
+        represented, queued = discovery.represented_and_queue_indexes(blocks)
+        self.assertTrue(discovery.matching_identity_records(
+            represented, {"tvg-id": "review.movie.ec"}, "Review Movie"
+        ))
+        self.assertTrue(discovery.matching_identity_records(
+            represented, {"tvg-id": "backup.music.br"}, "Backup Music"
+        ))
+        self.assertFalse(discovery.matching_identity_records(
+            represented, {"tvg-id": "queued.new.us"}, "Queued New"
+        ))
+        self.assertFalse(discovery.matching_identity_records(
+            represented, {"tvg-id": "queued.alt.us"}, "Queued Alternate"
+        ))
+        self.assertTrue(discovery.matching_identity_records(
+            queued, {"tvg-id": "queued.new.us"}, "Queued New"
+        ))
+        self.assertTrue(discovery.matching_identity_records(
+            queued, {"tvg-id": "queued.alt.us"}, "Queued Alternate"
+        ))
+
     def test_discovery_queue_target_uses_review_and_backup_as_represented_identities(self):
         blocks = [
             ['#EXTINF:-1 tvg-id="review.movie.us" tvg-name="Review Movie" group-title="Review",Review Movie',

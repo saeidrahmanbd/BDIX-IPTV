@@ -68,6 +68,39 @@ class BackupMetadataReconciliationTests(unittest.TestCase):
         self.assertEqual(languages, [])
         self.assertEqual(countries, [])
 
+    def test_owner_playlist_backup_identity_reconciliation_is_non_destructive(self):
+        playlist = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
+        rows = []
+        current = None
+        for line in playlist.splitlines():
+            if line.startswith("#EXTINF:"):
+                current = line
+            elif current is not None and line.startswith(("http://", "https://")):
+                rows.append((current, line))
+                current = None
+
+        def attr(info, key):
+            import re
+            match = re.search(rf'\b{re.escape(key)}="([^"]*)"', info)
+            return match.group(1) if match else ""
+
+        primary_ids = {
+            attr(info, "tvg-id")
+            for info, _ in rows
+            if attr(info, "group-title") not in {"Backup", "Review", "New Channels", "New Backups", "New Backup", "Test", "Not Playing"}
+        }
+        backup_rows = {attr(info, "tvg-id"): (info, url) for info, url in rows if attr(info, "group-title") == "Backup"}
+        for channel_id in ("GSeriesDrama.bd", "MatribhumiTV.bd"):
+            with self.subTest(channel_id=channel_id):
+                self.assertIn(channel_id, primary_ids)
+                self.assertIn(channel_id, backup_rows)
+
+        minimax, minimax_url = backup_rows["Minimax.pk@SD"]
+        self.assertIn('tvg-content="Kids"', minimax)
+        self.assertIn('x-backup-review-reason=', minimax)
+        self.assertIn("disckids-157-1", minimax_url)
+        self.assertEqual(attr(minimax, "group-title"), "Backup")
+
     def test_stream_urls_are_preserved(self):
         text = (
             '#EXTINF:-1 tvg-id="X.in" tvg-name="Example" tvg-country="IN" tvg-language="hin" group-title="Indian Entertainment",Example\n'

@@ -392,7 +392,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         output, history, events = apply(output, "fail", history, "2026-11-09")
         self.assertEqual(events[0]["streak"], 1)
 
-    def test_three_consecutive_inconclusive_days_move_primary_to_review_without_deleting(self):
+    def test_consecutive_inconclusive_days_are_diagnostic_only_and_never_move_or_delete(self):
         source = self.playlist(row(name="Unverified Movie"))
         output, history, _ = apply(
             source, "inconclusive", {}, "2026-11-07",
@@ -402,20 +402,20 @@ class InternationalStreamHealthTests(unittest.TestCase):
             output, "inconclusive", history, "2026-11-08",
             status=403, reason="HTTP 403",
         )
-        self.assertIn('group-title="International Movies"', output)
         output, history, events = apply(
             output, "inconclusive", history, "2026-11-09",
             status=403, reason="HTTP 403",
         )
-        self.assertIn('group-title="Review"', output)
+        self.assertIn('group-title="International Movies"', output)
+        self.assertNotIn('group-title="Review"', output)
         self.assertIn("https://example.test/live/test.m3u8", output)
-        self.assertEqual(events[0]["action"], "moved-to-review-after-inconclusive-streak")
+        self.assertEqual(events[0]["action"], "inconclusive-diagnostic-only")
         record = next(iter(history["entries"].values()))
         self.assertEqual(record["consecutive_failures"], 0)
         self.assertEqual(record["consecutive_inconclusive"], 3)
         self.assertFalse(record["removed"])
 
-    def test_working_stream_recovers_after_inconclusive_quarantine(self):
+    def test_later_success_after_inconclusive_checks_does_not_require_quarantine_recovery(self):
         source = self.playlist(row(name="Recoverable Movie"))
         output, history, _ = apply(
             source, "inconclusive", {}, "2026-11-07",
@@ -434,7 +434,8 @@ class InternationalStreamHealthTests(unittest.TestCase):
             status=200, reason="Media bytes received",
         )
         self.assertIn('group-title="International Movies"', output)
-        self.assertEqual(events[0]["action"], "restored-to-primary")
+        self.assertNotIn('group-title="Review"', output)
+        self.assertEqual(events[0]["action"], "unchanged")
 
     def test_missing_day_restarts_inconclusive_quarantine_streak(self):
         source = self.playlist(row(name="Intermittent Movie"))
@@ -447,7 +448,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
             status=403, reason="HTTP 403",
         )
         self.assertIn('group-title="International Movies"', output)
-        self.assertEqual(events[0]["action"], "inconclusive-streak")
+        self.assertEqual(events[0]["action"], "inconclusive-diagnostic-only")
         record = next(iter(history["entries"].values()))
         self.assertEqual(record["consecutive_inconclusive"], 1)
 
