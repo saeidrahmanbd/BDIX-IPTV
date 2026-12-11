@@ -1,6 +1,6 @@
 # EPG Audit — Primary IPTV Playlist
 
-Generated: **2026-12-11T03:20:27+00:00**
+Generated: **2026-12-11T06:29:32+00:00**
 
 This report measures active channel identities from the primary IPTV playlist only.
 
@@ -14,10 +14,10 @@ This report measures active channel identities from the primary IPTV playlist on
 |---|---:|---:|---:|---:|
 | Bangladesh | 67 | 5 | 4 | 62 |
 | Documentaries | 61 | 46 | 39 | 15 |
-| Indian Bangla | 35 | 27 | 24 | 8 |
+| Indian Bangla | 35 | 27 | 23 | 8 |
 | Indian Entertainment | 174 | 128 | 120 | 46 |
 | Indian Movies | 70 | 48 | 42 | 22 |
-| Indian Music | 67 | 55 | 49 | 12 |
+| Indian Music | 67 | 55 | 50 | 12 |
 | International | 189 | 74 | 62 | 115 |
 | Kids | 64 | 36 | 33 | 28 |
 | Pakistani | 17 | 2 | 2 | 15 |
