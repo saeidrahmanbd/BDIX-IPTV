@@ -152,7 +152,7 @@ class RtvArticleLinkParserTests(unittest.TestCase):
         self.assertEqual(open_url.call_count, 5)
         self.assertIn(
             "index.php/entertainment",
-            str(open_url.call_args_list[3].args[0]),
+            open_url.call_args_list[3].args[0].full_url,
         )
         self.assertGreaterEqual(len(programmes), 8)
         self.assertTrue(all(item["channel_id"] == "RTV.bd" for item in programmes))
