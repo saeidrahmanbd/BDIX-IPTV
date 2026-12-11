@@ -308,15 +308,14 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                 attrs = {"group-title": group, "tvg-country": "IN", "tvg-id": "SampleChannel.in"}
                 candidate, reason = evaluate("India", attrs, name, "https://example.org/kids/index.m3u8")
                 self.assertIsNotNone(candidate, reason)
-    def test_indian_sports_kids_and_documentaries_are_allowed_but_business_education_remain_rejected(self):
+    def test_indian_sports_and_kids_remain_allowed_but_documentaries_are_rejected(self):
         for name, group in [
             ("Star Sports", "Sports"), ("Sony Sports Ten 1 HD", "Entertainment"),
             ("Unite8 Sports 1", "Entertainment"), ("Kabaddi 24x7", "Entertainment"),
             ("Pickleball Now", "Entertainment"), ("Eurosport India", "Entertainment"),
             ("Cricket 24", "Cricket"), ("Football Live", "Football"),
-            ("Discovery Channel", "Knowledge"), ("National Geographic", "Documentary"),
-            ("National Geographic Wild", "Documentary"), ("Animal Planet", "Entertainment"),
-            ("History TV18", "Documentary"), ("Discovery Turbo India", "Documentary"),
+            ("Kids TV", "Kids"), ("Cartoon Network", "Entertainment"),
+            ("Green Gold TV", "Entertainment"), ("Pogo", "Entertainment"),
         ]:
             attrs = {"group-title": group, "tvg-country": "IN", "tvg-id": "SampleChannel.in"}
             with self.subTest(name=name, group=group):
@@ -324,6 +323,9 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                 candidate, reason = evaluate("India", attrs, name, "https://example.org/eligible/index.m3u8")
                 self.assertIsNotNone(candidate, reason)
         for name, group in [
+            ("Discovery Channel", "Knowledge"), ("National Geographic", "Documentary"),
+            ("National Geographic Wild", "Documentary"), ("Animal Planet", "Entertainment"),
+            ("History TV18", "Documentary"), ("Discovery Turbo India", "Documentary"),
             ("Corporate Channel", "Business"), ("Money TV", "Finance"),
             ("Education TV", "Education"), ("Krishi Darshan", "Agriculture"),
         ]:
@@ -332,6 +334,25 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                 self.assertIsNotNone(prohibited_channel(attrs, name, iptv_discovery=True))
                 candidate, reason = evaluate("India", attrs, name, "https://example.org/not-eligible/index.m3u8")
                 self.assertIsNone(candidate)
+
+    def test_pakistani_discovery_rejects_sports_kids_religious_and_documentaries(self):
+        for name, group in [
+            ("One Golf", "Sports"), ("Pakistan Cricket", "Sports"),
+            ("Kids Zone", "Kids"), ("Cartoon Network Pakistan", "Kids"),
+            ("Madani Channel English", "Religious"), ("Madani Channel Urdu", "Religious"),
+            ("History Pakistan", "Documentary"),
+        ]:
+            attrs = {"group-title": group, "tvg-country": "PK", "tvg-id": "SampleChannel.pk"}
+            with self.subTest(name=name, group=group):
+                self.assertIsNotNone(prohibited_channel(attrs, name, iptv_discovery=True))
+                candidate, reason = evaluate("Pakistan", attrs, name, "https://example.org/not-eligible/index.m3u8")
+                self.assertIsNone(candidate)
+
+    def test_bangladesh_religious_and_documentary_genres_are_not_subject_to_indian_exclusions(self):
+        for name, group in [("Christian Bangla TV", "Religious"), ("History Bangladesh", "Documentary")]:
+            attrs = {"group-title": group, "tvg-country": "BD", "tvg-id": "SampleChannel.bd"}
+            with self.subTest(name=name, group=group):
+                self.assertIsNone(prohibited_channel(attrs, name, iptv_discovery=True))
     def test_bangladesh_channels_of_prohibited_indian_genres_remain_eligible(self):
         for name, group in [
             ("Bangla News", "News"), ("Bangla Sports", "Sports"), ("Kids Bangla", "Kids"),
