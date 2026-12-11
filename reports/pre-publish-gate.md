@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-10T12:05:26+00:00**
-Source playlist SHA-256: **7e16420de5298bcfc179ca876a705c3cbfe900df106c1251a6e3631a27c93a0e**
+Generated: **2026-12-11T00:17:29+00:00**
+Source playlist SHA-256: **ced1f758cffe24da033561d2804e5e5546463c60e500afed9f256d8ce46f578e**
 
 Status: **PASS**
 
-- Current entries: **1641**
+- Current entries: **1650**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,8 +27,8 @@ Status: **PASS**
 - Orphan Backup entries: **4**
 - Active rows with incomplete required metadata: **1**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **3**
-- Raw resolution/geoblock name tags: **3**
+- Entries missing tvg-language: **12**
+- Raw resolution/geoblock name tags: **12**
 - Missing logos in active groups: **1**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
@@ -59,9 +59,10 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 - orphan Backup entries awaiting owner review: 4
 - active entries with incomplete identity/country/logo metadata: 1
-- entries missing tvg-language: 3
-- raw resolution/geoblock tags in channel names: 3
+- entries missing tvg-language: 12
+- raw resolution/geoblock tags in channel names: 12
 - missing logos: 1
+- New queue candidates pending owner review: 5
 
 ## Review-queue logo gaps
 
@@ -75,13 +76,26 @@ None.
 
 ## Raw name tags
 
+- **Filmazia (576p)** — New Channels
+- **History TV18 HD (1080p) [Geo-blocked]** — New Channels
+- **Kids Zone (720p)** — New Channels
+- **Madani Channel English (720p)** — New Channels
+- **Madani Channel Urdu (720p)** — New Channels
+- **One Golf (720p)** — New Channels
+- **Pickleball Now (720p) [Geo-blocked]** — New Channels
+- **Zee Horror Nights (1080p)** — New Channels
+- **Zodiak TV (1080p)** — New Channels
 - **B4U Music (576p)** — Review
 - **PTV Sports (1080p)** — Review
 - **Quran TV (Pakistan) (576p)** — Review
 
 ## Queue validation
 
-Queue country checks completed.
+- Filmazia (576p) has provisional/unverified queue country PK
+- Kids Zone (720p) has provisional/unverified queue country PK
+- Madani Channel English (720p) has provisional/unverified queue country PK
+- Madani Channel Urdu (720p) has provisional/unverified queue country PK
+- One Golf (720p) has provisional/unverified queue country PK
 
 ## Missing local logo files
 

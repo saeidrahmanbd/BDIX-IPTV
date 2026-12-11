@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T12:06:41+00:00",
+  "generated": "2026-12-11T00:18:47+00:00",
   "channels": {
     "019de785-3995-7e6d-9338-21fd1417ccee": {
       "names": [
@@ -6391,6 +6391,20 @@
       "primary": 1,
       "backup": 0
     },
+    "filmazia": {
+      "names": [
+        "Filmazia (576p)"
+      ],
+      "ids": [
+        "filmazia.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "filmboxplusemotion": {
       "names": [
         "FILMBOX+ Emotion Bulgaria"
@@ -7149,6 +7163,20 @@
       ],
       "groups": [
         "Documentaries"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "historytv18": {
+      "names": [
+        "History TV18 HD (1080p) [Geo-blocked]"
+      ],
+      "ids": [
+        "historytv18.in@hd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -8001,6 +8029,20 @@
       "primary": 1,
       "backup": 1
     },
+    "kidszone": {
+      "names": [
+        "Kids Zone (720p)"
+      ],
+      "ids": [
+        "kidszone.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "kika": {
       "names": [
         "KiKA"
@@ -8229,6 +8271,34 @@
       ],
       "streams": 2,
       "primary": 2,
+      "backup": 0
+    },
+    "madanichannelenglish": {
+      "names": [
+        "Madani Channel English (720p)"
+      ],
+      "ids": [
+        "madanichannelenglish.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "madanichannelurdu": {
+      "names": [
+        "Madani Channel Urdu (720p)"
+      ],
+      "ids": [
+        "madanichannelurdu.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
       "backup": 0
     },
     "madanitv": {
@@ -10167,6 +10237,20 @@
       "primary": 1,
       "backup": 0
     },
+    "onegolf": {
+      "names": [
+        "One Golf (720p)"
+      ],
+      "ids": [
+        "onegolf.pk@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "onepaschima": {
       "names": [
         "One Paschima"
@@ -10590,6 +10674,20 @@
       ],
       "groups": [
         "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "pickleballnow": {
+      "names": [
+        "Pickleball Now (720p) [Geo-blocked]"
+      ],
+      "ids": [
+        "pickleballnow.in@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -14954,6 +15052,20 @@
       "primary": 1,
       "backup": 0
     },
+    "zeehorrornights": {
+      "names": [
+        "Zee Horror Nights (1080p)"
+      ],
+      "ids": [
+        "zeehorrornights.in@hd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "zeekannada": {
       "names": [
         "Zee Kannada"
@@ -15063,6 +15175,20 @@
       ],
       "groups": [
         "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "zodiaktv": {
+      "names": [
+        "Zodiak TV (1080p)"
+      ],
+      "ids": [
+        "zodiaktv.in@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,

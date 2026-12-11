@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T00:06:13.141528+00:00",
+  "generated_at_utc": "2026-12-11T00:19:00.308181+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,7 +11,7 @@
     "International-Playlist.m3u": 4090
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "ad660c1eca724b5af73726dc2770873e4ac99142bfc2add7723881dd0b4ad231",
+    "IPTV-Playlist.m3u": "ced1f758cffe24da033561d2804e5e5546463c60e500afed9f256d8ce46f578e",
     "International-Playlist.m3u": "abb98993f7f723516f3a89e7d7f55011c2cfcb455d4370600cf13c1b557ad2a3"
   },
   "status_counts": {
