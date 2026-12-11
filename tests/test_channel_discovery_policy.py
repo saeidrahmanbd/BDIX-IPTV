@@ -720,9 +720,9 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "https://example.invalid/channel24.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
-        self.assertEqual(removed, ["Gopal Bhar"])
+        self.assertEqual(removed, ["Madani Channel", "Gopal Bhar"])
         self.assertIn('group-title="New Channels",ARY Music', filtered)
-        self.assertIn('group-title="New Channels",Madani Channel', filtered)
+        self.assertNotIn('group-title="New Channels",Madani Channel', filtered)
         self.assertNotIn('group-title="New Channels",Gopal Bhar', filtered)
         self.assertIn('group-title="New Channels",Channel 24', filtered)
 
