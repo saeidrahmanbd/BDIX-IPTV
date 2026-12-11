@@ -117,6 +117,7 @@ class EpgConfigTests(unittest.TestCase):
             "https://www.free-epg.de/api/epg/in.xml.gz",
             "https://www.free-epg.de/api/epg/us.xml.gz",
             "https://www.open-epg.com/files/india.xml.gz",
+            "https://www.open-epg.com/files/pakistan.xml.gz",
             "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
             "https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz",
             "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz",
@@ -160,6 +161,7 @@ class EpgConfigTests(unittest.TestCase):
             "https://epg.lat/files/in.xml.gz",
             "https://www.free-epg.de/api/epg/in.xml.gz",
             "https://www.open-epg.com/files/india.xml.gz",
+            "https://www.open-epg.com/files/pakistan.xml.gz",
             "https://m3u-edit.com/epg-source.php?file=india_dishtv.in.xml",
             "https://m3u-edit.com/epg-source.php?file=india_tataplay.xml.gz",
             "https://m3u-edit.com/epg-source.php?file=IN1.xml.gz",
@@ -174,6 +176,11 @@ class EpgConfigTests(unittest.TestCase):
         self.assertTrue(epg_coverage.source_region_compatible("US", "ShemarooBollywood.us", sling))
         self.assertTrue(epg_coverage.source_region_compatible("US", "SonyKALHindi.us", sling))
         self.assertFalse(epg_coverage.source_region_compatible("IN", "B4UMusic.in", sling))
+
+    def test_open_epg_pakistan_feed_is_region_scoped(self):
+        source = "https://www.open-epg.com/files/pakistan.xml.gz"
+        self.assertIn(source, literal(COV, "SOURCES"))
+        self.assertEqual(generate_epg.source_country_codes(source), {"PK"})
 
     def test_private_m3u4u_source_is_selected_for_discovery_without_mapping(self):
         with tempfile.TemporaryDirectory() as tmp:
