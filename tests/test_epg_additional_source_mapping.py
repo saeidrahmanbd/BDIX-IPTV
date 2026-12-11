@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from augment_epg_mapping_from_additional_sources import apply_exact_source_matches
+from augment_epg_mapping_from_additional_sources import apply_exact_source_matches, playlist_channels
 
 
 class AdditionalIndianSourceMappingTests(unittest.TestCase):
@@ -79,6 +79,74 @@ class AdditionalIndianSourceMappingTests(unittest.TestCase):
         self.assertEqual(updated[0]["status"], "MAPPED_ID_ONLY")
         self.assertEqual(added_ids, 1)
         self.assertEqual(updated_channels, 1)
+
+    def test_pakistan_exact_names_map_only_from_pakistan_open_epg_feed(self):
+        source = "https://www.open-epg.com/files/pakistan.xml.gz"
+        rows = [
+            {"group": "Pakistani", "channel": "PTV Home", "tvg_id": "PTVHome.pk@SD",
+             "epg_id": "", "source": "", "status": "NO_GUIDE_HIT", "note": ""},
+            {"group": "Pakistani", "channel": "PTV Sports", "tvg_id": "PTVSports.pk@SD",
+             "epg_id": "", "source": "", "status": "NO_GUIDE_HIT", "note": ""},
+            {"group": "Pakistani", "channel": "Green Entertainment", "tvg_id": "green.entertainment.pk",
+             "epg_id": "", "source": "", "status": "NO_GUIDE_HIT", "note": ""},
+        ]
+        channels = [
+            {"tvg_id": "PTVHome.pk@SD", "name": "PTV Home", "country": "PK"},
+            {"tvg_id": "PTVSports.pk@SD", "name": "PTV Sports", "country": "PK"},
+            {"tvg_id": "green.entertainment.pk", "name": "Green Entertainment", "country": "PK"},
+        ]
+        source_hits = {source: {
+            "ptvhome": {"PTVHome.pk"},
+            "ptvsports": {"PTVSports.pk"},
+            "greenentertainment": {"GreenEntertainment.pk"},
+        }}
+        updated, added_ids, updated_channels = apply_exact_source_matches(
+            rows, channels, source_hits, locked_targets=set(), source_countries={source: {"PK"}}
+        )
+        self.assertEqual([row["epg_id"] for row in updated], [
+            "PTVHome.pk", "PTVSports.pk", "GreenEntertainment.pk"
+        ])
+        self.assertTrue(all(row["status"] == "MAPPED_ID_ONLY" for row in updated))
+        self.assertTrue(all(source in row["source"] for row in updated))
+        self.assertEqual(added_ids, 3)
+        self.assertEqual(updated_channels, 3)
+
+    def test_country_mismatch_does_not_map_same_display_name(self):
+        india_source = "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
+        rows = [{
+            "group": "Pakistani", "channel": "PTV Home", "tvg_id": "PTVHome.pk@SD",
+            "epg_id": "", "source": "", "status": "NO_GUIDE_HIT", "note": "",
+        }]
+        channels = [{"tvg_id": "PTVHome.pk@SD", "name": "PTV Home", "country": "PK"}]
+        source_hits = {india_source: {"ptvhome": {"PTVHome.in"}}}
+        updated, added_ids, updated_channels = apply_exact_source_matches(
+            rows, channels, source_hits, locked_targets=set(), source_countries={india_source: {"IN"}}
+        )
+        self.assertEqual(updated[0]["epg_id"], "")
+        self.assertEqual(added_ids, 0)
+        self.assertEqual(updated_channels, 0)
+
+    def test_playlist_mapping_discovery_excludes_review_and_new_queues(self):
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        with TemporaryDirectory() as tmp:
+            playlist = Path(tmp) / "IPTV-Playlist.m3u"
+            playlist.write_text(
+                '#EXTM3U\\n'
+                '#EXTINF:-1 tvg-id="Active.pk" tvg-name="Active PTV" group-title="Pakistani",Active PTV\\n'
+                'https://example.test/active.m3u8\\n'
+                '#EXTINF:-1 tvg-id="Review.pk" tvg-name="Review PTV" group-title="Review",Review PTV\\n'
+                'https://example.test/review.m3u8\\n'
+                '#EXTINF:-1 tvg-id="Queue.pk" tvg-name="Queue PTV" group-title="New Channels",Queue PTV\\n'
+                'https://example.test/queue.m3u8\\n'
+                '#EXTINF:-1 tvg-id="Backup.pk" tvg-name="Backup PTV" group-title="Backup",Backup PTV\\n'
+                'https://example.test/backup.m3u8\\n',
+                encoding="utf-8",
+            )
+            with patch("augment_epg_mapping_from_additional_sources.PLAYLISTS", (playlist,)):
+                channels = playlist_channels()
+        self.assertEqual([channel["tvg_id"] for channel in channels], ["Active.pk"])
+        self.assertEqual(channels[0]["country"], "PK")
 
     def test_strict_locked_identity_is_never_extended(self):
         rows = [{
