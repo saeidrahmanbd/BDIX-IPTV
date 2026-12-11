@@ -117,6 +117,13 @@ FORCED_CHANNEL_LOGOS = {
 # only consulted after the repository-wide local logo search. Keep them here
 # so all playlist variants reuse the same locally stored image.
 EXTRA_DIRECT_HINTS = {
+    "Heritage+": {
+        "url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000526Y_20260623T015034SQUARE.png",
+        "format": "PNG",
+        "page": "https://www.samsungtvplus.com/channel/IN4000526Y",
+        "license": "Official Samsung TV Plus source-logo asset for Heritage+; source attribution only, no separate copyright licence asserted.",
+        "license_url": "",
+    },
     "TV One Global": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/TV_One_Pakistan_logo.png",
         "format": "PNG",
