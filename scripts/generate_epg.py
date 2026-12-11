@@ -44,6 +44,7 @@ SOURCES = [
     "https://www.free-epg.de/api/epg/in.xml.gz",
     "https://www.free-epg.de/api/epg/us.xml.gz",
     "https://www.open-epg.com/files/india.xml.gz",
+    "https://www.open-epg.com/files/pakistan.xml.gz",
     # Supplemental country guides for international playlist regions improve schedule coverage.
     "https://iptv-epg.org/files/epg-ar.xml.gz",
     "https://iptv-epg.org/files/epg-bg.xml.gz",
@@ -327,6 +328,8 @@ def source_country_codes(source):
         filename = Path(path).name
         if filename.startswith("india."):
             code = "IN"
+        elif filename.startswith("pakistan."):
+            code = "PK"
         elif filename.startswith("unitedkingdom."):
             code = "GB"
     elif host == "raw.githubusercontent.com" and "/jasonramg/iptv-epg/main/epg/" in path:
