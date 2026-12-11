@@ -31,6 +31,12 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         ):
             self.assertIn(f"      - tests/{name}", workflow)
 
+    def test_main_playlist_maintenance_cannot_delete_existing_backup_rows(self):
+        workflow = WORKFLOW.read_text(encoding="utf-8")
+        self.assertNotIn("remove_exact_duplicate_backup_streams.py", workflow)
+        self.assertFalse((ROOT / "scripts" / "remove_exact_duplicate_backup_streams.py").exists())
+        self.assertFalse((ROOT / "tests" / "test_exact_duplicate_backup_cleanup.py").exists())
+
     def test_all_main_branch_writers_share_one_concurrency_group(self):
         expected = "iptv-playlist-main-writer-v5"
         writer_workflows = (
