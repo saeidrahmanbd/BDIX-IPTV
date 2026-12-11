@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-11T12:24:36.994344+00:00**
-Source playlist SHA-256: **ced1f758cffe24da033561d2804e5e5546463c60e500afed9f256d8ce46f578e**
+Generated: **2026-12-11T16:02:27.362557+00:00**
+Source playlist SHA-256: **ffe499528acbc0200ae578d5b588fd3833b43e98217ecc0fdc8596dfc17d7ab4**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -8,13 +8,13 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 ## Summary
 
 - Playlist entries: **1650**
-- Unique channel IDs: **1088**
-- IDs with multiple streams: **287**
+- Unique channel IDs: **1086**
+- IDs with multiple streams: **288**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
-- Same-name / different-ID collisions: **4**
+- Same-name / different-ID collisions: **1**
 - Cross-queue same-ID name variants (review): **0**
-- Cross-queue normalized-name/different-ID groups (review): **17**
+- Cross-queue normalized-name/different-ID groups (review): **15**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
@@ -25,14 +25,14 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **9**
 - Primary channel-number collisions: **0**
-- Primary channel-number sequence issues (review only): **66**
+- Primary channel-number sequence issues (review only): **75**
 - Primary entries missing channel numbers: **0**
 - Primary entries missing tvg-country: **0**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
-- Category block-order issues: **0**
+- Category block-order issues: **2**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **11**
+- Alphabetical ordering issues: **2**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **9**
@@ -71,13 +71,11 @@ No same-ID label variants found across groups.
 - Same normalized name: ATN Bangla [atnbangla.bd] (Bangladesh); ATN Bangla [atnbangla.bd] (Review); ATN Bangla [atnbangla.bd@sd] (Review)
 - Same normalized name: Balle Balle [balleballe.in@hd] (Indian Music); Balle Balle [balleballe.in@sd] (Backup); Balle Balle [balleballe.in@sd] (Indian Music)
 - Same normalized name: DBC News [dbcnews.bd] (Bangladesh); DBC News [dbcnews.bd] (Review); DBC News [dbcnews.bd@sd] (Review)
-- Same normalized name: Discovery [custom.discovery] (Backup); Discovery [custom.discoveryhd] (Documentaries)
+- Same normalized name: Discovery [custom.discoveryhd] (Documentaries); Discovery [discoverychannel.hu@sd] (Review)
 - Same normalized name: Duronto TV [durontotv.bd] (Kids); Duronto TV [durontotv.bd] (Review); Duronto TV [durontotv.bd@sd] (Review)
 - Same normalized name: Ekhon TV [ekhontv.bd] (Bangladesh); Ekhon TV [ekhontv.bd] (Review); Ekhon TV [ekhontv.bd@sd] (Review)
-- Same normalized name: G Series Drama [019de785-3995-7e6d-9338-21fd1417ccee] (Backup); G Series Drama [gseriesdrama.bd] (Bangladesh)
 - Same normalized name: G TV [gazitv.bd] (Backup); G TV [gazitv.bd] (Bangladesh); Gazi TV [gazitv.bd@sd] (Review)
 - Same normalized name: Maasranga TV [maasrangatv.bd] (Backup); Maasranga TV [maasrangatv.bd] (Bangladesh); Maasranga TV [maasrangatv.bd] (Review); Maasranga TV [maasrangatv.bd@sd] (Review)
-- Same normalized name: Matribhumi TV [custom.matribhumitv] (Backup); Matribhumi TV [matribhumitv.bd] (Backup); Matribhumi TV [matribhumitv.bd] (Bangladesh)
 - Same normalized name: Minimax [custom.minimax] (Kids); Minimax [minimax.pk@sd] (Backup)
 - Same normalized name: ON Sports [onsports.vn@hd] (Sports); ON Sports+ [onsportsplus.vn@sd] (Sports)
 - Same normalized name: RTV [rtv.bd] (Backup); RTV [rtv.bd] (Bangladesh); RTV [rtv.bd] (Review); RTV [rtv.bd@sd] (Review)
@@ -212,7 +210,7 @@ No same-ID label variants found across groups.
 - B4U Music — Backup — https://fta.ektv.in/live/157/master.m3u8
 - B4U Music — Backup — https://mumt04.tangotv.in/m18aqlK4B4UMUSIC/index.m3u8
 - B4U Music — Review — https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8
-- B4U Music (576p) — Review — http://66.102.126.10:8000/play/a01e/index.m3u8
+- B4U Music — Review — http://66.102.126.10:8000/play/a01e/index.m3u8
 ### balleballe.in@sd (6 streams)
 - Balle Balle — Indian Music — https://mcncdndigital.com/balleballetv/index.m3u8
 - Balle Balle — Backup — https://cdn.pishow.tv/ott/live/987/master.m3u8
@@ -633,6 +631,9 @@ No same-ID label variants found across groups.
 ### greatromance.uk (2 streams)
 - GREAT! Romance — International — https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8
 - GREAT! Romance — Backup — https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8
+### gseriesdrama.bd (2 streams)
+- G Series Drama — Bangladesh — https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8
+- G Series Drama — Backup — https://vods2.aynaott.com/gseriesDrama/index.m3u8
 ### gtcpunjabi.in@sd (2 streams)
 - GTC Punjabi — Indian Entertainment — https://gtc-yupp.vgcdn.net/vglive-sk-254807/index.m3u8
 - GTC Punjabi — Backup — https://cdn.ottlive.co.in/gtcpunjabi/index.m3u8
@@ -756,8 +757,9 @@ No same-ID label variants found across groups.
 - Manoranjan TV — Indian Entertainment — https://fta.ektv.in/live/23/master.m3u8
 - Manoranjan TV — Backup — https://cdn.pishow.tv/ott/live/1013/master.m3u8
 - Manoranjan TV — Backup — https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
-### matribhumitv.bd (2 streams)
+### matribhumitv.bd (3 streams)
 - Matribhumi TV — Bangladesh — https://live.playmax.live/matribhumi/index.m3u8
+- Matribhumi TV — Backup — http://live.playmax.live/matribhumi/index.m3u8
 - Matribhumi TV — Backup — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/matribhumitv.stream/playlist.m3u8
 ### mazhavilmanorama.in@sd (7 streams)
 - Mazhavil Manorama — Indian Entertainment — https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/mazhavilmanorama_nim_https/050522/mazhavilmanorama/playlist.m3u8
@@ -943,7 +945,7 @@ No same-ID label variants found across groups.
 - PTV Sports — Backup — https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8
 - PTV Sports — Backup — https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8?e=1784102651&u=[REDACTED]&ip=52.157.32.49
 - PTV Sports — Review — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/21.m3u8
-- PTV Sports (1080p) — Review — http://103.250.28.74:8000/play/a019/index.m3u8
+- PTV Sports — Review — http://103.250.28.74:8000/play/a019/index.m3u8
 ### publicmovies.in@sd (2 streams)
 - Public Movies — Indian Movies — https://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/index.m3u8
 - Public Movies — Backup — https://fta.ektv.in/live/239/master.m3u8
@@ -1291,14 +1293,14 @@ None.
 - **ACI Sport TV** — expected channel number a number above 1009, found 431
 - **Arena4** — expected channel number a number above 1011, found 434
 - **AYM Sports** — expected channel number a number above 1012, found 437
-- **Sport 1 (Hungary)** — expected channel number a number above 999, found 574
-- **Sport 2 (Hungary)** — expected channel number a number above 1000, found 575
-- **1Mus** — expected channel number a number above 1064, found 622
-- **30A Music** — expected channel number a number above 1065, found 623
-- **GREAT! Movies** — expected channel number a number above 990, found 668
-- **Magic TV** — expected channel number a number above 991, found 688
-- **MBC** — expected channel number a number above 689, found 143
-- **Mi Musica Reggaeton** — expected channel number a number above 1019, found 692
+- **ESPN 3** — expected channel number a number above 474, found 469
+- **L'Equipe** — expected channel number a number above 508, found 507
+- **M Sports** — expected channel number a number above 510, found 509
+- **Match! Premier** — expected channel number a number above 516, found 514
+- **Sport1 (Czech Republic)** — expected channel number a number above 999, found 579
+- **Sport 1 (Hungary)** — expected channel number a number above 579, found 574
+- **Sport2 (Czech Republic)** — expected channel number a number above 1000, found 580
+- **Sport 2 (Hungary)** — expected channel number a number above 580, found 575
 
 ## Malformed EXTINF Entries
 
@@ -1306,18 +1308,10 @@ None.
 
 ## Ordering
 
-Category block order: OK.
-- **Sports** — **ESPN2** appears after **ESPN 7**
-- **Sports** — **L1 Max** appears after **L'Equipe**
-- **Sports** — **M4 Sport** appears after **M Sports**
-- **Sports** — **Match4** appears after **Match! Premier**
-- **Sports** — **Sport 1** appears after **Sport (Slovakia)**
-- **Sports** — **Sport1 (Czech Republic)** appears after **Sport TV**
+- category block **Backup** — out of canonical block order
+- category block **New Channels** — out of canonical block order
 - **Sports** — **viju+ Sport** appears after **Vía X Sport**
-- **International** — **1Mus** appears after **+MaisUm**
 - **International** — **Ocko Black** appears after **Ócko**
-- **International** — **V2 Beat** appears after **V Classic TV**
-- **Documentaries** — **History2** appears after **History TV18 Hindi**
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
 
 ## Suspicious URLs

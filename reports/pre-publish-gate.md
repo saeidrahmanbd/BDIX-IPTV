@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-11T12:24:37+00:00**
-Source playlist SHA-256: **ced1f758cffe24da033561d2804e5e5546463c60e500afed9f256d8ce46f578e**
+Generated: **2026-12-11T16:02:28+00:00**
+Source playlist SHA-256: **ffe499528acbc0200ae578d5b588fd3833b43e98217ecc0fdc8596dfc17d7ab4**
 
 Status: **PASS**
 
@@ -21,14 +21,14 @@ Status: **PASS**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
 - Permanently banned channel entries across all IPTV groups: **0**
 - Primary entries missing channel numbers: **0**
-- Primary channel-number sequence issues (non-blocking; existing row order is protected): **66**
+- Primary channel-number sequence issues (non-blocking; existing row order is protected): **75**
 - Numbered review entries: **0**
 - Same-ID metadata name conflicts: **0**
-- Orphan Backup entries: **4**
+- Orphan Backup entries: **1**
 - Active rows with incomplete required metadata: **1**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **12**
-- Raw resolution/geoblock name tags: **12**
+- Entries missing tvg-language: **0**
+- Raw resolution/geoblock name tags: **0**
 - Missing logos in active groups: **1**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
@@ -42,7 +42,7 @@ Status: **PASS**
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
 
 ## Channel-Number Sequence Review
-Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **66**.
+Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **75**.
 
 ## Blocking Reasons
 No hard safety blockers detected.
@@ -57,10 +57,8 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- orphan Backup entries awaiting owner review: 4
+- orphan Backup entries awaiting owner review: 1
 - active entries with incomplete identity/country/logo metadata: 1
-- entries missing tvg-language: 12
-- raw resolution/geoblock tags in channel names: 12
 - missing logos: 1
 - New queue candidates pending owner review: 5
 
@@ -76,26 +74,15 @@ None.
 
 ## Raw name tags
 
-- **Filmazia (576p)** — New Channels
-- **History TV18 HD (1080p) [Geo-blocked]** — New Channels
-- **Kids Zone (720p)** — New Channels
-- **Madani Channel English (720p)** — New Channels
-- **Madani Channel Urdu (720p)** — New Channels
-- **One Golf (720p)** — New Channels
-- **Pickleball Now (720p) [Geo-blocked]** — New Channels
-- **Zee Horror Nights (1080p)** — New Channels
-- **Zodiak TV (1080p)** — New Channels
-- **B4U Music (576p)** — Review
-- **PTV Sports (1080p)** — Review
-- **Quran TV (Pakistan) (576p)** — Review
+None.
 
 ## Queue validation
 
-- Filmazia (576p) has provisional/unverified queue country PK
-- Kids Zone (720p) has provisional/unverified queue country PK
-- Madani Channel English (720p) has provisional/unverified queue country PK
-- Madani Channel Urdu (720p) has provisional/unverified queue country PK
-- One Golf (720p) has provisional/unverified queue country PK
+- Filmazia has provisional/unverified queue country PK
+- Kids Zone has provisional/unverified queue country PK
+- Madani Channel English has provisional/unverified queue country PK
+- Madani Channel Urdu has provisional/unverified queue country PK
+- One Golf has provisional/unverified queue country PK
 
 ## Missing local logo files
 

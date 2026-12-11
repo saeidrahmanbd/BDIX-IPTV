@@ -1,8 +1,8 @@
 # Update Report
 
-_Last generated: **2026-12-11 15:42 UTC**_
+_Last generated: **2026-12-11 16:04 UTC**_
 
-Source playlist SHA-256: **ced1f758cffe24da033561d2804e5e5546463c60e500afed9f256d8ce46f578e**
+Source playlist SHA-256: **ffe499528acbc0200ae578d5b588fd3833b43e98217ecc0fdc8596dfc17d7ab4**
 
 ## Playlist Definitions
 - **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
@@ -15,31 +15,31 @@ Source playlist SHA-256: **ced1f758cffe24da033561d2804e5e5546463c60e500afed9f256
 | Active Primary Streams | **983** |
 | Bangladesh | **67** |
 | India | **346** |
-| Backup Stream Entries | **455** |
+| Backup Stream Entries | **454** |
 | IPTV Local Logos | **99.9%** |
 | IPTV EPG Programme Coverage | **PENDING** |
 | IPTV EPG Mapping | **PENDING** |
 | Stream Health Tested | **1650** |
-| Stream Health Failures | **220** |
+| Stream Health Failures | **219** |
 | Persistent Failures | **73** |
 | Near-Duplicate URL Families | **9** |
-| Audit findings (review warnings included) | **12** |
+| Audit findings (review warnings included) | **5** |
 | Pre-Publish Gate | **PASS** |
-| Pre-Publish Gate Generated | **2026-12-11T12:24:37+00:00** |
+| Pre-Publish Gate Generated | **2026-12-11T16:02:28+00:00** |
 
 ## Quality Controls 
 - Duplicate stream URLs: **0**
 - Metadata conflicts (canonical primary scope): **0**
-- Same-name / different-ID collisions (canonical primary scope): **4**
+- Same-name / different-ID collisions (canonical primary scope): **1**
 - Cross-queue metadata identity variants: **0**
-- Cross-queue same-name / different-ID collisions: **16**
+- Cross-queue same-name / different-ID collisions: **14**
 - Duplicate primary identities: **0**
 - Primary channel-number collisions: **0**
 - Primary entries missing channel numbers: **0**
 - Logo exceptions: **1**
 - Malformed EXTINF entries: **0**
-- Category block-order issues: **0**
-- Alphabetical ordering issues: **11**
+- Category block-order issues: **2**
+- Alphabetical ordering issues: **2**
 - Signed/tokenized URLs: **9**
 
 ## Safety & Automation
@@ -66,14 +66,14 @@ Source playlist SHA-256: **ced1f758cffe24da033561d2804e5e5546463c60e500afed9f256
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-12-11T12:24:36.994344+00:00** | **CURRENT** |
+| Playlist audit | **2026-12-11T16:02:27.362557+00:00** | **CURRENT** |
 | EPG coverage / two-playlist inventory | **2026-12-11T15:42:22+00:00** | **PENDING — guide missing or freshness not PASS** |
-| Stream health | **2026-12-11T12:25:56+00:00** | **CURRENT** |
-| Pre-publish gate | **2026-12-11T12:24:37+00:00** | **CURRENT** |
+| Stream health | **2026-12-11T16:03:40+00:00** | **CURRENT** |
+| Pre-publish gate | **2026-12-11T16:02:28+00:00** | **CURRENT** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
 - Latest entries change: **1650 → 1650**
-- Latest health failures: **222 → 220**
+- Latest health failures: **220 → 219**
 
 Historical records are retained in reports/maintenance-history.json.

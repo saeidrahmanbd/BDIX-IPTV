@@ -1,7 +1,7 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-11T12:25:56+00:00**
-IPTV-Playlist.m3u SHA-256: **ced1f758cffe24da033561d2804e5e5546463c60e500afed9f256d8ce46f578e**
+Generated: **2026-12-11T16:03:40+00:00**
+IPTV-Playlist.m3u SHA-256: **ffe499528acbc0200ae578d5b588fd3833b43e98217ecc0fdc8596dfc17d7ab4**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
@@ -116,14 +116,14 @@ These streams are not automatically removed. URL credentials, user information a
 | SKY SPORTS | Sports | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/581307.ts` |
 | Spiler 1 | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/spiler1/index.m3u8` |
 | Spiler 2 | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/spiler2/index.m3u8` |
-| Sport (Slovakia) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8` |
 | Sport 1 | Sports | credential-bearing route pattern (values redacted) | `http://212.102.38.45/live/test_sport1_25p/playlist.m3u8` |
+| Sport1 (Czech Republic) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8` |
 | Sport 1 (Hungary) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/sport1_hun/index.m3u8` |
 | Sport 2 | Sports | credential-bearing route pattern (values redacted) | `http://212.102.38.45/live/test_sport_2/playlist.m3u8` |
-| Sport 2 (Hungary) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/sport2_hun/index.m3u8` |
-| Sport1 (Czech Republic) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8` |
 | Sport2 (Czech Republic) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8` |
+| Sport 2 (Hungary) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/sport2_hun/index.m3u8` |
 | Sport5 | Sports | credential-bearing route pattern (values redacted) | `https://rgelive.akamaized.net/hls/live/REDACTED/REDACTED/playlist.m3u8` |
+| Sport (Slovakia) | Sports | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8` |
 | Star Sports Khel | Sports | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/151/151_0.m3u8` |
 | Star Sports Select 2 | Sports | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/148801.ts` |
 | Ten Sports | Sports | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/98.ts` |
@@ -234,7 +234,7 @@ These streams are not automatically removed. URL credentials, user information a
 | DD Yadagiri | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/678/master.m3u8` |
 | Dhoom Music | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/378/378_0.m3u8` |
 | Dhoom Music | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1456/master.m3u8` |
-| Discovery | Backup | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/discovery_hungary/index.m3u8` |
+| Discovery | Review | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/discovery_hungary/index.m3u8` |
 | E24 | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/159/159_0.m3u8` |
 | E24 | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/159/master.m3u8` |
 | Epic Bharat | Backup | credential-bearing route pattern (values redacted) | `https://epiconvh.akamaized.net/live/nazara/master.m3u8` |

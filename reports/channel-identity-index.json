@@ -1,20 +1,6 @@
 {
-  "generated": "2026-12-11T12:25:56+00:00",
+  "generated": "2026-12-11T16:03:40+00:00",
   "channels": {
-    "019de785-3995-7e6d-9338-21fd1417ccee": {
-      "names": [
-        "G Series Drama"
-      ],
-      "ids": [
-        "019de785-3995-7e6d-9338-21fd1417ccee"
-      ],
-      "groups": [
-        "Backup"
-      ],
-      "streams": 1,
-      "primary": 0,
-      "backup": 1
-    },
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
         "TNT Sports 1"
@@ -1288,8 +1274,7 @@
     },
     "b4umusic": {
       "names": [
-        "B4U Music",
-        "B4U Music (576p)"
+        "B4U Music"
       ],
       "ids": [
         "b4umusic.in@india"
@@ -3058,20 +3043,6 @@
       "primary": 1,
       "backup": 0
     },
-    "custom.discovery": {
-      "names": [
-        "Discovery"
-      ],
-      "ids": [
-        "custom.discovery"
-      ],
-      "groups": [
-        "Backup"
-      ],
-      "streams": 1,
-      "primary": 0,
-      "backup": 1
-    },
     "custom.discoverybangla": {
       "names": [
         "Discovery Bangla"
@@ -3584,20 +3555,6 @@
       "streams": 1,
       "primary": 1,
       "backup": 0
-    },
-    "custom.matribhumitv": {
-      "names": [
-        "Matribhumi TV"
-      ],
-      "ids": [
-        "custom.matribhumitv"
-      ],
-      "groups": [
-        "Backup"
-      ],
-      "streams": 1,
-      "primary": 0,
-      "backup": 1
     },
     "custom.matteljr": {
       "names": [
@@ -5409,6 +5366,20 @@
       "primary": 1,
       "backup": 1
     },
+    "discoverychannel": {
+      "names": [
+        "Discovery"
+      ],
+      "ids": [
+        "discoverychannel.hu@sd"
+      ],
+      "groups": [
+        "Review"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "discoverykidslatinamerica": {
       "names": [
         "Discovery Kids Latin America"
@@ -6393,7 +6364,7 @@
     },
     "filmazia": {
       "names": [
-        "Filmazia (576p)"
+        "Filmazia"
       ],
       "ids": [
         "filmazia.pk@sd"
@@ -6987,11 +6958,12 @@
         "gseriesdrama.bd"
       ],
       "groups": [
+        "Backup",
         "Bangladesh"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "gtcpunjabi": {
       "names": [
@@ -7170,7 +7142,7 @@
     },
     "historytv18": {
       "names": [
-        "History TV18 HD (1080p) [Geo-blocked]"
+        "History TV18 HD"
       ],
       "ids": [
         "historytv18.in@hd"
@@ -8031,7 +8003,7 @@
     },
     "kidszone": {
       "names": [
-        "Kids Zone (720p)"
+        "Kids Zone"
       ],
       "ids": [
         "kidszone.pk@sd"
@@ -8275,7 +8247,7 @@
     },
     "madanichannelenglish": {
       "names": [
-        "Madani Channel English (720p)"
+        "Madani Channel English"
       ],
       "ids": [
         "madanichannelenglish.pk@sd"
@@ -8289,7 +8261,7 @@
     },
     "madanichannelurdu": {
       "names": [
-        "Madani Channel Urdu (720p)"
+        "Madani Channel Urdu"
       ],
       "ids": [
         "madanichannelurdu.pk@sd"
@@ -8725,9 +8697,9 @@
         "Backup",
         "Bangladesh"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "mazhavilmanorama": {
       "names": [
@@ -10239,7 +10211,7 @@
     },
     "onegolf": {
       "names": [
-        "One Golf (720p)"
+        "One Golf"
       ],
       "ids": [
         "onegolf.pk@sd"
@@ -10681,7 +10653,7 @@
     },
     "pickleballnow": {
       "names": [
-        "Pickleball Now (720p) [Geo-blocked]"
+        "Pickleball Now"
       ],
       "ids": [
         "pickleballnow.in@sd"
@@ -11098,8 +11070,7 @@
     },
     "ptvsports": {
       "names": [
-        "PTV Sports",
-        "PTV Sports (1080p)"
+        "PTV Sports"
       ],
       "ids": [
         "ptvsports.pk@sd"
@@ -11291,7 +11262,7 @@
     "qurantv": {
       "names": [
         "Quran TV",
-        "Quran TV (Pakistan) (576p)"
+        "Quran TV (Pakistan)"
       ],
       "ids": [
         "qurantv.iq",
@@ -15054,7 +15025,7 @@
     },
     "zeehorrornights": {
       "names": [
-        "Zee Horror Nights (1080p)"
+        "Zee Horror Nights"
       ],
       "ids": [
         "zeehorrornights.in@hd"
@@ -15182,7 +15153,7 @@
     },
     "zodiaktv": {
       "names": [
-        "Zodiak TV (1080p)"
+        "Zodiak TV"
       ],
       "ids": [
         "zodiaktv.in@sd"

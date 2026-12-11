@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-11T12:26:11+00:00**
+Generated: **2026-12-11T16:04:00+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **ced1f758cffe24da033561d2804e5e5546463c60e500afed9f256d8ce46f578e**
+- IPTV-Playlist.m3u SHA-256: **ffe499528acbc0200ae578d5b588fd3833b43e98217ecc0fdc8596dfc17d7ab4**
 - International-Playlist.m3u SHA-256: **daa8e3fd82eb78b6a77fb355ca14feb05937110e6ee9e1f841d4899dd1b71c24**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 102 | 1 | 1547 |
+| IPTV-Playlist.m3u | 0 | 101 | 1 | 1548 |
 | International-Playlist.m3u | 0 | 1082 | 0 | 3008 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4555**
+- Logos needing attribution review: **4556**
 - Unofficial fallback logos: **1**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4555 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4556 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -110,8 +110,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | fashion-tv-aa7f9461cf.png | FashionTV Secrets | FashionTVSecrets.fr@HD |
 | fox-sports.png | Fox Sports 501 | Fox.501.uk |
 | fox-sports.png | FOX Sports | fox.sports.com |
-| g-series-drama.png | G Series Drama | 019de785-3995-7e6d-9338-21fd1417ccee |
-| g-series-drama.png | G Series Drama | GSeriesDrama.bd |
 | goldmines-movies.png | Goldmines Movies | GoldminesMovies.in@SD |
 | goldmines-movies.png | Goldmines Movies 2 | goldmines.movies.2.in |
 | golf-channel-73bed53091.png | Golf Channel | GolfChannel.cz@SD |
@@ -123,14 +121,12 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | hadi-tv-1-38c0fcb267a0bae57a0e.png | Hadi TV Dua | HadiTVDua.pk |
 | hbo.png | HBO | HBOAsia.sg@SD |
 | hbo.png | HBO Sur 2 | custom.hbosur2 |
-| history-tv18.png | History TV18 HD (1080p) [Geo-blocked] | HistoryTV18.in@HD |
+| history-tv18.png | History TV18 HD | HistoryTV18.in@HD |
 | history-tv18.png | History TV18 Hindi | custom.historytv18hindi |
 | m-sports.png | AYM Sports | M-Sports |
 | m-sports.png | M Sports | MSports.pk@SD |
 | maasranga-tv.png | Maasranga TV | MaasrangaTV.bd |
 | maasranga-tv.png | Maasranga TV | MaasrangaTV.bd@SD |
-| matri-bhumi-tv.png | Matribhumi TV | MatribhumiTV.bd |
-| matri-bhumi-tv.png | Matribhumi TV | custom.matribhumitv |
 | mytime-movie-network.png | MyTime Movie Network (Brazil) | MyTimeMovieNetwork.br |
 | mytime-movie-network.png | MyTime Movie Network | MyTimeMovieNetworkEast.us@SD |
 | nickelodeon-9bff2e9298cee7d7f2d6.png | Nickelodeon Arabia | custom.nickelodeonarabia |
