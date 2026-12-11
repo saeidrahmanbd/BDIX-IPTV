@@ -41,7 +41,6 @@ on:
       - scripts/strip_queue_channel_numbers.py
       - scripts/stream_credential_policy.py
       - scripts/quarantine_credential_streams.py
-      - scripts/remove_exact_duplicate_backup_streams.py
       - scripts/renumber_active_channels.py
       - tests/test_cross_playlist_metadata_backfill.py
       - scripts/reconcile_backup_metadata_exact_id.py
@@ -74,7 +73,6 @@ on:
       - tests/test_stream_health_privacy.py
       - tests/test_main_playlist_protection.py
       - tests/test_queue_channel_number_cleanup.py
-      - tests/test_exact_duplicate_backup_cleanup.py
       - tests/test_report_freshness.py
       - tests/test_maintenance_extinf_canonicalization.py
       - tests/test_pre_publish_gate_logo_paths.py
@@ -201,7 +199,6 @@ jobs:
             scripts/validate_international_playlist.py \
             scripts/normalize_metadata.py \
             scripts/strip_queue_channel_numbers.py \
-            scripts/remove_exact_duplicate_backup_streams.py \
             scripts/renumber_active_channels.py \
             scripts/migrate_external_logos_fixed.py \
             scripts/convert_referenced_logos_to_png.py \
@@ -286,7 +283,6 @@ jobs:
             python scripts/normalize_metadata.py
             python scripts/strip_queue_channel_numbers.py IPTV-Playlist.m3u
             # Credential-bearing routes stay in owner-selected groups; audit/risk reports flag them for manual review.
-            python scripts/remove_exact_duplicate_backup_streams.py IPTV-Playlist.m3u
             # IPTV is owner-curated: never assign or change existing channel numbers.
             if grep -Eiq 'group-title="New"' IPTV-Playlist.m3u; then echo '::error::Forbidden staging playlist category detected after normalization.'; exit 1; fi
             python scripts/country_verification.py validate IPTV-Playlist.m3u
