@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T15:31:48.862883+00:00",
+  "generated_at_utc": "2026-12-11T15:52:11.372851+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,19 +11,19 @@
     "International-Playlist.m3u": 4090
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "ced1f758cffe24da033561d2804e5e5546463c60e500afed9f256d8ce46f578e",
+    "IPTV-Playlist.m3u": "532424f5e80a2d39276fb43c34a7041dbc072974910ade581c6ac209a78b246e",
     "International-Playlist.m3u": "daa8e3fd82eb78b6a77fb355ca14feb05937110e6ee9e1f841d4899dd1b71c24"
   },
   "status_counts": {
-    "needs_review": 4555,
+    "needs_review": 4556,
     "generated_fallback": 1,
-    "third_party_verified": 1184
+    "third_party_verified": 1183
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
-      "needs_review": 1547,
+      "needs_review": 1548,
       "generated_fallback": 1,
-      "third_party_verified": 102
+      "third_party_verified": 101
     },
     "International-Playlist.m3u": {
       "needs_review": 3008,
@@ -14635,8 +14635,8 @@
       "playlist": "IPTV-Playlist.m3u",
       "line": 2256,
       "channel_name": "Discovery",
-      "tvg_id": "custom.discovery",
-      "channel_id": "custom.discovery",
+      "tvg_id": "custom.discoveryhd",
+      "channel_id": "custom.discoveryhd",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-channel-82927394a8.png",
       "status": "needs_review",
       "registry_match": "none",
@@ -15207,8 +15207,8 @@
       "playlist": "IPTV-Playlist.m3u",
       "line": 2344,
       "channel_name": "G Series Drama",
-      "tvg_id": "019de785-3995-7e6d-9338-21fd1417ccee",
-      "channel_id": "019de785-3995-7e6d-9338-21fd1417ccee",
+      "tvg_id": "GSeriesDrama.bd",
+      "channel_id": "GSeriesDrama.bd",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/g-series-drama.png",
       "status": "needs_review",
       "registry_match": "none",
@@ -16156,8 +16156,8 @@
       "playlist": "IPTV-Playlist.m3u",
       "line": 2490,
       "channel_name": "Matribhumi TV",
-      "tvg_id": "custom.matribhumitv",
-      "channel_id": "custom.matribhumitv",
+      "tvg_id": "MatribhumiTV.bd",
+      "channel_id": "MatribhumiTV.bd",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/matri-bhumi-tv.png",
       "status": "needs_review",
       "registry_match": "none",
@@ -18729,7 +18729,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2886,
-      "channel_name": "Filmazia (576p)",
+      "channel_name": "Filmazia",
       "tvg_id": "Filmazia.pk@SD",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/filmazia.png",
@@ -18742,7 +18742,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2888,
-      "channel_name": "History TV18 HD (1080p) [Geo-blocked]",
+      "channel_name": "History TV18 HD",
       "tvg_id": "HistoryTV18.in@HD",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/history-tv18.png",
@@ -18755,7 +18755,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2890,
-      "channel_name": "Kids Zone (720p)",
+      "channel_name": "Kids Zone",
       "tvg_id": "KidsZone.pk@SD",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/verified-kids-zone-720p-7bb8e15fad.png",
@@ -18768,7 +18768,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2892,
-      "channel_name": "Madani Channel English (720p)",
+      "channel_name": "Madani Channel English",
       "tvg_id": "MadaniChannelEnglish.pk@SD",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/madani-channel-english.png",
@@ -18781,7 +18781,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2894,
-      "channel_name": "Madani Channel Urdu (720p)",
+      "channel_name": "Madani Channel Urdu",
       "tvg_id": "MadaniChannelUrdu.pk@SD",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/madani-channel-urdu.png",
@@ -18794,10 +18794,23 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2896,
-      "channel_name": "One Golf (720p)",
+      "channel_name": "One Golf",
       "tvg_id": "OneGolf.pk@SD",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/one-golf-36270d54cd690374be10.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/7JhaEW5.png",
+      "reason": "IPTV-org exact ID: OneGolf.pk IPTV-org public logo dataset Source page: https://i.imgur.com/7JhaEW5.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 2898,
+      "channel_name": "Pickleball Now",
+      "tvg_id": "PickleballNow.in@SD",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pickleball-now-720p-geo-blocked-0b59f9270029b91e10eb.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -18806,21 +18819,8 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2898,
-      "channel_name": "Pickleball Now (720p) [Geo-blocked]",
-      "tvg_id": "PickleballNow.in@SD",
-      "channel_id": "",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pickleball-now-720p-geo-blocked-0b59f9270029b91e10eb.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://jiotvimages.cdn.jio.com/dare_images/images/Pickleball_Now.png",
-      "reason": "IPTV-org exact ID: PickleballNow.in IPTV-org public logo dataset Source page: https://jiotvimages.cdn.jio.com/dare_images/images/Pickleball_Now.png",
-      "registry_conflict": ""
-    },
-    {
-      "playlist": "IPTV-Playlist.m3u",
       "line": 2900,
-      "channel_name": "Zee Horror Nights (1080p)",
+      "channel_name": "Zee Horror Nights",
       "tvg_id": "ZeeHorrorNights.in@HD",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-horror-nights.png",
@@ -18833,7 +18833,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2902,
-      "channel_name": "Zodiak TV (1080p)",
+      "channel_name": "Zodiak TV",
       "tvg_id": "ZodiakTV.in@SD",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zodiak-tv.png",
@@ -19275,7 +19275,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2970,
-      "channel_name": "B4U Music (576p)",
+      "channel_name": "B4U Music",
       "tvg_id": "B4UMusic.in@India",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-music.png",
@@ -20809,7 +20809,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 3206,
-      "channel_name": "PTV Sports (1080p)",
+      "channel_name": "PTV Sports",
       "tvg_id": "PTVSports.pk@SD",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ptv-sports.png",
@@ -20822,14 +20822,14 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 3208,
-      "channel_name": "Quran TV (Pakistan) (576p)",
+      "channel_name": "Quran TV (Pakistan)",
       "tvg_id": "QuranTV.pk@SD",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/quran-tv-pakistan-4c08390450d75855e699.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/nc7X3Ux.png",
-      "reason": "IPTV-org exact ID: QuranTV.pk IPTV-org public logo dataset Source page: https://i.imgur.com/nc7X3Ux.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {

@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-11T15:31:33+00:00**
+Generated: **2026-12-11T15:51:58+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **ced1f758cffe24da033561d2804e5e5546463c60e500afed9f256d8ce46f578e**
+- IPTV-Playlist.m3u SHA-256: **532424f5e80a2d39276fb43c34a7041dbc072974910ade581c6ac209a78b246e**
 - International-Playlist.m3u SHA-256: **daa8e3fd82eb78b6a77fb355ca14feb05937110e6ee9e1f841d4899dd1b71c24**
 
 ## Summary
@@ -17,7 +17,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **167**
 - Exact-byte duplicate asset clusters: **789**
-- Playlist references whose asset stem differs from the normalized channel name: **2079**
+- Playlist references whose asset stem differs from the normalized channel name: **2074**
 - Unreferenced image assets immediately inside logos/: **1021** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -1580,14 +1580,11 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
-| IPTV-Playlist.m3u | Filmazia (576p) | filmazia.png | New Channels |
-| IPTV-Playlist.m3u | History TV18 HD (1080p) [Geo-blocked] | history-tv18.png | New Channels |
-| IPTV-Playlist.m3u | Kids Zone (720p) | verified-kids-zone-720p-7bb8e15fad.png | New Channels |
-| IPTV-Playlist.m3u | Madani Channel English (720p) | madani-channel-english.png | New Channels |
-| IPTV-Playlist.m3u | Madani Channel Urdu (720p) | madani-channel-urdu.png | New Channels |
-| IPTV-Playlist.m3u | One Golf (720p) | one-golf-36270d54cd690374be10.png | New Channels |
-| IPTV-Playlist.m3u | Zee Horror Nights (1080p) | zee-horror-nights.png | New Channels |
-| IPTV-Playlist.m3u | Zodiak TV (1080p) | zodiak-tv.png | New Channels |
+| IPTV-Playlist.m3u | Kids Zone | verified-kids-zone-720p-7bb8e15fad.png | New Channels |
+| IPTV-Playlist.m3u | Madani Channel English | madani-channel-english.png | New Channels |
+| IPTV-Playlist.m3u | Madani Channel Urdu | madani-channel-urdu.png | New Channels |
+| IPTV-Playlist.m3u | Pickleball Now | pickleball-now-720p-geo-blocked-0b59f9270029b91e10eb.png | New Channels |
+| IPTV-Playlist.m3u | Zodiak TV | zodiak-tv.png | New Channels |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
 | IPTV-Playlist.m3u | A-Plus TV | a-plus-tv.png | Review |
 | IPTV-Playlist.m3u | Amar Bangla Ind | amar-bangla.png | Review |
@@ -1601,7 +1598,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Asian TV | asian-tv.png | Review |
 | IPTV-Playlist.m3u | aur LIFE | aurlife.png | Review |
 | IPTV-Playlist.m3u | B4U Bhojpuri Plus | b4u-bhojpuri.png | Review |
-| IPTV-Playlist.m3u | B4U Music (576p) | b4u-music.png | Review |
 | IPTV-Playlist.m3u | Bangla TV | bangla-tv-9e5f3366c8.png | Review |
 | IPTV-Playlist.m3u | Bangla TV | bangla-tv-9e5f3366c8.png | Review |
 | IPTV-Playlist.m3u | Bangla Vision | banglavision.png | Review |
@@ -1670,8 +1666,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Nexus TV | nexus-tv.png | Review |
 | IPTV-Playlist.m3u | NM Media Channel | nm-media-channel-adf4a8ecc0dbe61589c3.png | Review |
 | IPTV-Playlist.m3u | Powran Media | powran-media-720p-not-24-7-d326e8b214151a457ce1.png | Review |
-| IPTV-Playlist.m3u | PTV Sports (1080p) | ptv-sports.png | Review |
-| IPTV-Playlist.m3u | Quran TV (Pakistan) (576p) | quran-tv-pakistan-4c08390450d75855e699.png | Review |
+| IPTV-Playlist.m3u | Quran TV (Pakistan) | quran-tv-pakistan-4c08390450d75855e699.png | Review |
 | IPTV-Playlist.m3u | Red Bull TV | red-bull-tv.png | Review |
 | IPTV-Playlist.m3u | RTV | verified-rtv-bangladesh-720p-6421f55b0f.png | Review |
 | IPTV-Playlist.m3u | Rupashi Bangla TV | rupashi-bangla-tv.png | Review |
