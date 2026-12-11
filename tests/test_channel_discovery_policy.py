@@ -129,8 +129,8 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                 primary_number = re.search(r'tvg-chno="([^"]+)"', primary[0]).group(1)
                 backups = [line for line in rows if 'group-title="Backup"' in line]
                 for backup in backups:
-                    # Backup is a protected non-primary queue and is intentionally
-                    # unnumbered by strip_queue_channel_numbers.py.
+                    # Backup is a protected non-primary queue. Existing channel numbers
+                    # must be preserved; current Backup rows are already unnumbered.
                     self.assertNotIn('tvg-chno="', backup)
         international_playlist = (Path(__file__).resolve().parents[1] / "International-Playlist.m3u").read_text(encoding="utf-8")
         mbc_rows = [
