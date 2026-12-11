@@ -81,7 +81,7 @@ class BackupMetadataReconciliationTests(unittest.TestCase):
 
         def attr(info, key):
             import re
-            match = re.search(rf'\\b{re.escape(key)}="([^"]*)"', info)
+            match = re.search(rf'\b{re.escape(key)}="([^"]*)"', info)
             return match.group(1) if match else ""
 
         primary_ids = {
