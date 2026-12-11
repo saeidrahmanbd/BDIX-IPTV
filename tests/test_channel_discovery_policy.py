@@ -282,7 +282,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertIsNone(prohibited_channel(attrs, "Disney Channel", "BD", iptv_discovery=True))
         candidate, reason = evaluate("Bangladesh", attrs, "Disney Channel", "https://example.org/disney/index.m3u8")
         self.assertIsNotNone(candidate, reason)
-    def test_indian_islamic_religious_channels_are_allowed_for_iptv_policy(self):
+    def test_indian_religious_channels_are_rejected_for_iptv_policy(self):
         examples = [
             ("Islamic TV", "SampleChannel.in"),
             ("Q TV", "QTV.in"),
@@ -297,7 +297,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         for name, channel_id in examples:
             attrs = {"group-title": "Religious", "tvg-country": "IN", "tvg-id": channel_id}
             with self.subTest(name=name):
-                self.assertIsNone(prohibited_channel(attrs, name, iptv_discovery=True))
+                self.assertIn("religious", prohibited_channel(attrs, name, iptv_discovery=True).lower())
     def test_indian_kids_are_allowed_for_new_discovery(self):
         for name, group in [
             ("Kids TV", "Kids"), ("Cartoon Network", "Entertainment"),
