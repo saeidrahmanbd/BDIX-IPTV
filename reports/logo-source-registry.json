@@ -10043,5 +10043,25 @@
     "status": "third_party_verified",
     "source_url": "https://tv.ihypnosis.org.uk/logo.png",
     "notes": "IPTV-org exact ID: iHypnosisTV.uk IPTV-org public logo dataset Source page: https://tv.ihypnosis.org.uk/logo.png"
+  },
+  "International-Playlist.m3u|4Y.lv@SD|4Y|logos/4y-c2051cfb54294e0612e4.svg": {
+    "status": "third_party_verified",
+    "source_url": "https://static.wikia.nocookie.net/logopedia/images/f/f5/4Y_2025.svg",
+    "notes": "IPTV-org exact ID: 4Y.lv IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/f/f5/4Y_2025.svg"
+  },
+  "International-Playlist.m3u|AMCEurope.uk@Ukraine|AMC Europe Ukraine|logos/amc-europe-ukraine-6da084f825659b4e7d0e.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+    "notes": "IPTV-org exact ID: AMCEurope.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png"
+  },
+  "International-Playlist.m3u|FilmMania.hu@Poland|Film Mania Poland|logos/film-mania-poland-2d4c70546eef48721541.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/crhsomk.png",
+    "notes": "IPTV-org exact ID: FilmMania.hu IPTV-org public logo dataset Source page: https://i.imgur.com/crhsomk.png"
+  },
+  "International-Playlist.m3u|MemoriasTVFilm.co@SD|Memorias TV Film (1080p)|logos/memorias-tv-film-e792e655d52e18e1df61.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/vNfjW6Y.png",
+    "notes": "IPTV-org exact ID: MemoriasTVFilm.co IPTV-org public logo dataset Source page: https://i.imgur.com/vNfjW6Y.png"
   }
 }

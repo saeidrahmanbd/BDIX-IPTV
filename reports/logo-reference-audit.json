@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5638,
-  "all_explicitly_referenced_logo_files": 2958,
-  "runtime_referenced_logo_files": 2956,
-  "playlist_referenced_logo_files": 2874,
-  "apparently_unreferenced_by_any_text_file": 2680,
-  "apparently_unreferenced_by_runtime_sources": 2682,
+  "logo_image_files": 5642,
+  "all_explicitly_referenced_logo_files": 2961,
+  "runtime_referenced_logo_files": 2959,
+  "playlist_referenced_logo_files": 2876,
+  "apparently_unreferenced_by_any_text_file": 2681,
+  "apparently_unreferenced_by_runtime_sources": 2683,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -20,6 +20,7 @@
     "logos/21-sextury-63a03a393b.png",
     "logos/23-6e806a20b7.png",
     "logos/30a-tv-classic-movies-0f29f1694e.jpg",
+    "logos/4y-c2051cfb54294e0612e4.svg",
     "logos/51-radio-tv-e8d259fe6e.webp",
     "logos/51-radio-tv-e8d259fe6ea7ecbc097d.webp",
     "logos/512/512/skychb1306.png",
@@ -1042,6 +1043,9 @@
       "reports/logo-source-registry.json"
     ],
     "logos/30a-tv-classic-movies-0f29f1694e.jpg": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/4y-c2051cfb54294e0612e4.svg": [
       "reports/logo-source-registry.json"
     ],
     "logos/51-radio-tv-e8d259fe6e.webp": [
@@ -4108,6 +4112,7 @@
     "logos/21-sextury-63a03a393b.png",
     "logos/23-6e806a20b7.png",
     "logos/30a-tv-classic-movies-0f29f1694e.jpg",
+    "logos/4y-c2051cfb54294e0612e4.svg",
     "logos/51-radio-tv-e8d259fe6e.webp",
     "logos/51-radio-tv-e8d259fe6ea7ecbc097d.webp",
     "logos/512/512/skychb1306.png",
@@ -5024,7 +5029,7 @@
     "logos/zoom-israel-ed459937c9.png"
   ],
   "exact_duplicate_groups": 789,
-  "exact_duplicate_files": 1476,
+  "exact_duplicate_files": 1478,
   "exact_duplicates": [
     {
       "sha256": "00a4ffa0d7bcad1340e0bf42cd0a5652b04c140a61451be1b63eb7b6bea30e55",
@@ -5983,6 +5988,7 @@
     {
       "sha256": "2d4c70546eef48721541e80824dbb22831d460d24b3311ce44eb42cdd7c378a7",
       "files": [
+        "logos/film-mania-poland-2d4c70546eef48721541.png",
         "logos/film-mania-romania-576i-2d4c70546eef48721541.png",
         "logos/film-mania.png",
         "logos/international/film-mania.png"
@@ -7427,6 +7433,7 @@
         "logos/amc-europe-hungary-6da084f825659b4e7d0e.png",
         "logos/amc-europe-romania-576i-6da084f825659b4e7d0e.png",
         "logos/amc-europe-romania.png",
+        "logos/amc-europe-ukraine-6da084f825659b4e7d0e.png",
         "logos/amc-latin-america-brazil-6da084f825659b4e7d0e.png",
         "logos/international/amc-europe-romania.png",
         "logos/international/amc-latin-america-1080p.png"
@@ -11385,6 +11392,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/4y-c2051cfb54294e0612e4.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/50-cent-action-720p-2a1be4355a.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -11765,6 +11775,10 @@
     "logos/amc-europe-romania.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/amc-europe-ukraine-6da084f825659b4e7d0e.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/amc-latin-america-brazil-6da084f825659b4e7d0e.png": [
       "International-Playlist.m3u",
@@ -15596,6 +15610,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/film-mania-poland-2d4c70546eef48721541.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/film-mania-romania-576i-2d4c70546eef48721541.png": [
       "reports/logo-source-registry.json"
     ],
@@ -16470,8 +16488,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/hei-now-10360941af.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/hersphere-1080p-geo-blocked-bfaee8d861d4a239eea1.png": [
@@ -17731,10 +17747,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/la-granja-tv-720p-19f40bd590.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/la-top-102-9-d8535e9176.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -18374,6 +18386,10 @@
     "logos/melody-1fa108e209.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/memorias-tv-film-e792e655d52e18e1df61.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/messatida-tv-a5ca95c15e.png": [
@@ -25124,6 +25140,7 @@
     "logos/1mus.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/24-hour-free-movies-720p-2a4fdea7cd.png": [
@@ -25209,6 +25226,9 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/4y-c2051cfb54294e0612e4.png": [
+      "International-Playlist.m3u"
     ],
     "logos/50-cent-action-720p-2a1be4355a.png": [
       "International-Playlist.m3u",
@@ -25594,6 +25614,10 @@
     "logos/amc-europe-romania.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/amc-europe-ukraine-6da084f825659b4e7d0e.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/amc-latin-america-brazil-6da084f825659b4e7d0e.png": [
       "International-Playlist.m3u",
@@ -29445,6 +29469,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/film-mania-poland-2d4c70546eef48721541.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/film-mania-romania-576i-2d4c70546eef48721541.png": [
       "reports/logo-source-registry.json"
     ],
@@ -30324,8 +30352,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/hei-now-10360941af.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/hersphere-1080p-geo-blocked-bfaee8d861d4a239eea1.png": [
@@ -31591,10 +31617,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/la-granja-tv-720p-19f40bd590.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/la-top-102-9-d8535e9176.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -32236,6 +32258,10 @@
     "logos/melody-1fa108e209.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/memorias-tv-film-e792e655d52e18e1df61.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/messatida-tv-a5ca95c15e.png": [
@@ -33822,7 +33848,6 @@
     "logos/plus-maisum-44a49d02ed438fcd1607.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -40165,6 +40190,7 @@
     "logos/kolkata-tv.png",
     "logos/kronehit-tv.png",
     "logos/kuriakos-kids-1080p.png",
+    "logos/la-granja-tv-720p-19f40bd590.png",
     "logos/la-kalle-1080p.png",
     "logos/life-style.png",
     "logos/lifetimemovies.png",

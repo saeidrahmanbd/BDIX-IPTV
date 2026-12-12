@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T17:29:36.273716+00:00",
+  "generated_at_utc": "2026-12-12T17:40:09.108064+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -12,12 +12,12 @@
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "1a0b2e6af19a3659625e8bb13f9db7d0ca95126a01d7b72ff42aa40a40841468",
-    "International-Playlist.m3u": "98ffd728761d48726650fa770e54112028a815ec0ec4593d08a40eccb9744cd2"
+    "International-Playlist.m3u": "682b07772a5eb1a56d1dccb5f153afec6053126067eadc82e4da1cc701b435ec"
   },
   "status_counts": {
-    "needs_review": 4556,
+    "needs_review": 4552,
     "generated_fallback": 1,
-    "third_party_verified": 1182
+    "third_party_verified": 1186
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
@@ -26,8 +26,8 @@
       "third_party_verified": 101
     },
     "International-Playlist.m3u": {
-      "needs_review": 3008,
-      "third_party_verified": 1081
+      "needs_review": 3004,
+      "third_party_verified": 1085
     }
   },
   "entry_count": 5739,
@@ -73995,11 +73995,11 @@
       "channel_name": "4Y",
       "tvg_id": "4Y.lv@SD",
       "channel_id": "4Y.lv@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/4y-c2051cfb54294e0612e4.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://static.wikia.nocookie.net/logopedia/images/f/f5/4Y_2025.svg",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: 4Y.lv IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/f/f5/4Y_2025.svg",
       "registry_conflict": ""
     },
     {
@@ -74047,11 +74047,11 @@
       "channel_name": "AMC Europe Ukraine",
       "tvg_id": "AMCEurope.uk@Ukraine",
       "channel_id": "AMCEurope.uk@Ukraine",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amc-europe-ukraine-6da084f825659b4e7d0e.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+      "reason": "IPTV-org exact ID: AMCEurope.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
       "registry_conflict": ""
     },
     {
@@ -74359,11 +74359,11 @@
       "channel_name": "Film Mania Poland",
       "tvg_id": "FilmMania.hu@Poland",
       "channel_id": "FilmMania.hu@Poland",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/film-mania-poland-2d4c70546eef48721541.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/crhsomk.png",
+      "reason": "IPTV-org exact ID: FilmMania.hu IPTV-org public logo dataset Source page: https://i.imgur.com/crhsomk.png",
       "registry_conflict": ""
     },
     {
@@ -74411,11 +74411,11 @@
       "channel_name": "Memorias TV Film (1080p)",
       "tvg_id": "MemoriasTVFilm.co@SD",
       "channel_id": "MemoriasTVFilm.co@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/memorias-tv-film-e792e655d52e18e1df61.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/vNfjW6Y.png",
+      "reason": "IPTV-org exact ID: MemoriasTVFilm.co IPTV-org public logo dataset Source page: https://i.imgur.com/vNfjW6Y.png",
       "registry_conflict": ""
     },
     {

@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-12T17:28:03+00:00**
+Generated: **2026-12-12T17:39:48+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **1a0b2e6af19a3659625e8bb13f9db7d0ca95126a01d7b72ff42aa40a40841468**
-- International-Playlist.m3u SHA-256: **98ffd728761d48726650fa770e54112028a815ec0ec4593d08a40eccb9744cd2**
+- International-Playlist.m3u SHA-256: **682b07772a5eb1a56d1dccb5f153afec6053126067eadc82e4da1cc701b435ec**
 
 ## Summary
 
@@ -17,7 +17,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **167**
 - Exact-byte duplicate asset clusters: **789**
-- Playlist references whose asset stem differs from the normalized channel name: **2070**
+- Playlist references whose asset stem differs from the normalized channel name: **2071**
 - Unreferenced image assets immediately inside logos/: **1023** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -268,7 +268,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/alternatv-55a3825bbb.png, logos/international/alternatv-720p-not-24-7.png
 - logos/amc-afghanistan-1080p.png, logos/international/amc-afghanistan-1080p.png
 - logos/amc-europe-bulgary-576p.png, logos/amc-europe-czech-republic.png, logos/amc-united-states-720p.png, logos/international/amc-europe-bulgary-576p.png, logos/international/amc-europe-czech-republic.png, logos/international/amc-united-states-1080p-geo-blocked.png, logos/international/amc-united-states-720p.png
-- logos/amc-europe-hungary-6da084f825659b4e7d0e.png, logos/amc-europe-romania-576i-6da084f825659b4e7d0e.png, logos/amc-europe-romania.png, logos/amc-latin-america-brazil-6da084f825659b4e7d0e.png, logos/international/amc-europe-romania.png, logos/international/amc-latin-america-1080p.png
+- logos/amc-europe-hungary-6da084f825659b4e7d0e.png, logos/amc-europe-romania-576i-6da084f825659b4e7d0e.png, logos/amc-europe-romania.png, logos/amc-europe-ukraine-6da084f825659b4e7d0e.png, logos/amc-latin-america-brazil-6da084f825659b4e7d0e.png, logos/international/amc-europe-romania.png, logos/international/amc-latin-america-1080p.png
 - logos/amc-latin-america-1080p-95485d9836.png, logos/unused/amc-europe-95485d9836.png, logos/unused/amc-latin-america-1080p-95485d9836.png
 - logos/amedia-hit-1080p.png, logos/international/amedia-hit-1080p.png
 - logos/amedia-premium-720p.png, logos/international/amedia-premium-720p.png
@@ -514,7 +514,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/fifa-plus-french-68fe723cf8e2f7593bac.png, logos/fifa-plus-german-68fe723cf8e2f7593bac.png, logos/fifa-plus-hispanic-america-68fe723cf8e2f7593bac.png, logos/fifa-plus-italy-68fe723cf8.png, logos/fifa-plus-portuguese-68fe723cf8e2f7593bac.png, logos/fifa-plus-spain-68fe723cf8e2f7593bac.png, logos/fifa-plus-united-states-68fe723cf8e2f7593bac.png
 - logos/fightbox-45d2349fcb.png, logos/fightbox-poland-45d2349fcb018c8b4aa8.png
 - logos/film-cafe-1b91ed9674.png, logos/film-cafe-romania-576i-1b91ed96741005136704.png, logos/film-cafe-romania.png, logos/international/film-cafe-romania.png
-- logos/film-mania-romania-576i-2d4c70546eef48721541.png, logos/film-mania.png, logos/international/film-mania.png
+- logos/film-mania-poland-2d4c70546eef48721541.png, logos/film-mania-romania-576i-2d4c70546eef48721541.png, logos/film-mania.png, logos/international/film-mania.png
 - logos/film-now-576i-72c93ef08b1bd87ee590.png, logos/international/film-now-hd-1080i.png, logos/international/film-now.png
 - logos/film1-action.png, logos/international/film1-action.png
 - logos/film1-drama.png, logos/international/film1-drama.png
@@ -3088,6 +3088,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | CTV (India) (1080p) | ctv-india-962e9951b95522be8f59.png | New Channels |
 | International-Playlist.m3u | iHypnosis TV (360p) | ihypnosis-tv-bfc59eddc7a2ceaadcde.png | New Channels |
 | International-Playlist.m3u | Kinoman (576p) | kinoman-93efa0de1ebfafffddac.png | New Channels |
+| International-Playlist.m3u | Memorias TV Film (1080p) | memorias-tv-film-e792e655d52e18e1df61.png | New Channels |
 | International-Playlist.m3u | Novosilky TV (720p) | novosilky-tv-6ef61fba74ca9ed61df5.png | New Channels |
 | International-Playlist.m3u | Riah TV (720p) | riah-tv-3b5347a71a23317d2ec6.png | New Channels |
 
