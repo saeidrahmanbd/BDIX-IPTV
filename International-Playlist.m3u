@@ -4,7 +4,7 @@
 # Developed by: SAEID RAHMAN
 # Facebook: https://www.facebook.com/saeid.rahman.sr
 # Email: saeidrahman.mkt@gmail.com
-# Last Updated: 11-12-2026 (BD Time)
+# Last Updated: 12-12-2026 (BD Time)
 #=================================
 #PLAYLIST-STUDIO-NAME:"International Playlist"
 #PLAYLIST-STUDIO-CATEGORIES:["Argentina", "Australia", "Austria", "Bangladesh", "Brazil", "Bulgaria", "Canada", "Chile", "China", "Colombia", "Costa Rica", "Czech Republic", "Documentary & Wildlife", "Dominican Republic", "Estonia", "France", "Germany", "Greece", "Hungary", "Indian Bangla", "Indian Entertainment", "Indian Movies", "Indian Music", "Indonesia", "International", "Iran", "Iraq", "Italy", "Kids", "Lebanon", "Mexico", "Netherlands", "North Macedonia", "Pakistani", "Panama", "Paraguay", "Peru", "Poland", "Portugal", "Qatar", "Religious", "Romania", "Russia", "Saudi Arabia", "Singapore", "Slovakia", "Spain", "Sports", "Sweden", "Türkiye", "Ukraine", "United Arab Emirates", "United Kingdom", "United States", "Uzbekistan", "Venezuela", "Vietnam", "Review", "Backup", "Adult", "Fashion TV", "New Channels", "New Backups"]
@@ -4006,6 +4006,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=91
 https://dethich.pw/thvl3/index.m3u8
 #EXTINF:-1 tvg-id="CinemaWorld.my@Vietnam" tvg-language="und" channel-id="CinemaWorld.my@Vietnam" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinemaworld-vietnam-63a787bdacac567262e7.png" tvg-country="VN" tvg-content="Movies" group-title="Vietnam" tvg-name="CinemaWorld Vietnam",CinemaWorld Vietnam
 http://antm.dynu.net:14285/rtp/232.84.1.44:8244
+#EXTINF:-1 tvg-id="A1.ru@SD" tvg-name="A1 (576p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/a1-576p.png" tvg-country="RU" channel-id="A1.ru@SD" group-title="Review" tvg-content="Music",A1 (576p)
+http://58.147.140.106:8000/play/a0ji/index.m3u8
 #EXTINF:-1 tvg-id="NagorikTV.bd" channel-id="NagorikTV.bd" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nagorik-tv-90b5d16aaf.png" tvg-country="BD" group-title="Review" tvg-name="Nagorik TV",Nagorik TV
 https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TVExitos.do@SD" tvg-language="spa" channel-id="TVExitos.do@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv-exitos-a7aac8d99c.png" tvg-country="DO" tvg-content="Music" group-title="Review" tvg-name="TV Exitos",TV Exitos
@@ -8086,8 +8088,6 @@ http://neorcqds.top:8080/4241763327415375/f206ced7f9fb/73823
 https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
 #EXTINF:-1 tvg-id="7RadioVisione.it@HD" tvg-name="7 RadioVisione (720p)" tvg-country="IT" channel-id="7RadioVisione.it@HD" group-title="New Channels" tvg-content="Music",7 RadioVisione (720p)
 https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="A1.ru@SD" tvg-name="A1 (576p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/a1-576p.png" tvg-country="RU" channel-id="A1.ru@SD" group-title="New Channels" tvg-content="Music",A1 (576p)
-http://58.147.140.106:8000/play/a0ji/index.m3u8
 #EXTINF:-1 tvg-id="AbdulmajeedAbdullah.sa@SD" tvg-name="Abdulmajeed Abdullah (1080p)" tvg-country="SA" channel-id="AbdulmajeedAbdullah.sa@SD" group-title="New Channels" tvg-content="Music",Abdulmajeed Abdullah (1080p)
 https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8
 #EXTINF:-1 tvg-id="AlfaDramas.gr@SD" tvg-name="Alfa Dramas (720p)" tvg-country="GR" channel-id="AlfaDramas.gr@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/alfa-dramas-22232d2644dc7bf410ad.png" group-title="New Channels" tvg-content="Movies",Alfa Dramas (720p)

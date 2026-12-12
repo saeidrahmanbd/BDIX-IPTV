@@ -229,7 +229,10 @@ def main(argv=None):
             block for block in baseline_blocks
             if (attrs(block[0]).get("group-title") or "").strip().casefold() not in queue_groups
         ]
-        baseline_represented = discovery.existing_primary_index(baseline_nonqueue)
+        # Any non-queue identity blocks New Channels; only permanent
+        # Movies/Music primary groups can authorize New Backups.
+        baseline_identity_index = discovery.existing_primary_index(baseline_nonqueue)
+        baseline_represented = discovery.existing_primary_group_index(baseline_nonqueue)
         baseline_new_channels_index = {}
         for baseline_block in baseline_blocks:
             baseline_attrs = attrs(baseline_block[0])
@@ -237,7 +240,7 @@ def main(argv=None):
             baseline_group = (baseline_attrs.get("group-title") or "").strip().casefold()
             if baseline_group == "new channels":
                 matches = discovery.matching_identity_records(
-                    baseline_represented, baseline_attrs, baseline_name
+                    baseline_identity_index, baseline_attrs, baseline_name
                 ) + discovery.matching_identity_records(
                     baseline_new_channels_index, baseline_attrs, baseline_name
                 )
@@ -255,8 +258,6 @@ def main(argv=None):
             elif baseline_group == "new backups":
                 matches = discovery.matching_identity_records(
                     baseline_represented, baseline_attrs, baseline_name
-                ) + discovery.matching_identity_records(
-                    baseline_new_channels_index, baseline_attrs, baseline_name
                 )
                 if not matches:
                     raise SystemExit(
@@ -298,6 +299,8 @@ def main(argv=None):
     # Backup, Review and both queues. Legacy overlaps are not rewritten here,
     # but new rows cannot introduce additional cross-group duplicates.
     known_identity_index = discovery.existing_primary_index(baseline_blocks) if args.baseline else {}
+    known_primary_index = discovery.existing_primary_group_index(baseline_blocks) if args.baseline else {}
+    new_primary_index = {}
 
     urls, groups_seen, group_set = [], [], set()
     closed_groups, last_group = set(), ""
@@ -349,24 +352,28 @@ def main(argv=None):
                 raise SystemExit(f"New International queue row must declare verified Movies/Music tvg-content: {name!r}.")
             if code not in discovery.ISO_CODES:
                 raise SystemExit(f"New International queue row has unknown country evidence: {name!r}.")
-            matches = discovery.matching_identity_records(known_identity_index, a, name)
-            if group_key == "new channels" and matches:
+            all_matches = discovery.matching_identity_records(known_identity_index, a, name)
+            if group_key == "new channels" and all_matches:
                 represented_groups = sorted({
                     (item.get("group-title") or "").strip() or "(missing group)"
-                    for item in matches
+                    for item in all_matches
                 })
                 raise SystemExit(
                     f"New Channels identity already exists in another International group: "
                     f"{name!r} ({', '.join(represented_groups)}); use New Backups only for a verified alternate."
                 )
             if group_key == "new backups":
-                if not matches:
-                    raise SystemExit(f"New Backups stream has no represented International identity: {name!r}.")
+                primary_matches = discovery.matching_identity_records(known_primary_index, a, name)
+                primary_matches += discovery.matching_identity_records(new_primary_index, a, name)
+                if not primary_matches:
+                    raise SystemExit(f"New Backups stream has no represented permanent Movies/Music primary identity: {name!r}.")
                 if any((item.get("group-title") or "").strip().casefold() in {"adult", "test"}
-                       for item in matches):
+                       for item in all_matches):
                     raise SystemExit(f"New Backups stream conflicts with protected Adult/Test identity: {name!r}.")
             for identity_key in discovery.identity_index_keys(a, name):
                 known_identity_index.setdefault(identity_key, []).append(a)
+                if group_key == "new channels":
+                    new_primary_index.setdefault(identity_key, []).append(a)
             genre_issue = genre_group_policy_error(a, name, group)
             if genre_issue:
                 raise SystemExit(

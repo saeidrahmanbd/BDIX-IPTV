@@ -33,6 +33,7 @@ INTERNATIONAL_DISCOVERY_POLICY_SUMMARY = (
 FIXED_GROUPS=["Bangladesh","Indian Bangla","Indian Movies","Indian Music","Indian Entertainment","Pakistani"]
 TAIL_GROUPS=["News","Documentary & Wildlife","Kids","Religious","Sports","Review","Backup","Adult","Fashion TV","New Channels","New Backups"]
 LEGACY_GROUPS={"new channels","new backup","new backups","not playing","review","international","backup","international movies","international music","test"}
+NON_PRIMARY_IDENTITY_GROUPS={"backup","backups","not playing","review","adult","test","new channels","new backup","new backups","fashion tv"}
 COUNTRY_NAMES={"BD":"Bangladesh","IN":"India","PK":"Pakistan","NP":"Nepal","TH":"Thailand","JP":"Japan","KR":"South Korea","ID":"Indonesia","MY":"Malaysia","PH":"Philippines","VN":"Vietnam","CN":"China","TW":"Taiwan","HK":"Hong Kong","SG":"Singapore","AU":"Australia","NZ":"New Zealand","GB":"United Kingdom","US":"United States","CA":"Canada","MX":"Mexico","BR":"Brazil","AR":"Argentina","CL":"Chile","CO":"Colombia","DO":"Dominican Republic","PE":"Peru","ES":"Spain","PT":"Portugal","FR":"France","DE":"Germany","IT":"Italy","NL":"Netherlands","BE":"Belgium","CH":"Switzerland","AT":"Austria","SE":"Sweden","NO":"Norway","DK":"Denmark","FI":"Finland","IS":"Iceland","IE":"Ireland","PL":"Poland","CZ":"Czech Republic","SK":"Slovakia","HU":"Hungary","RO":"Romania","BG":"Bulgaria","GR":"Greece","TR":"Türkiye","RU":"Russia","UA":"Ukraine","IL":"Israel","AE":"United Arab Emirates","SA":"Saudi Arabia","QA":"Qatar","KW":"Kuwait","OM":"Oman","BH":"Bahrain","JO":"Jordan","LB":"Lebanon","EG":"Egypt","MA":"Morocco","DZ":"Algeria","TN":"Tunisia","ZA":"South Africa","NG":"Nigeria","KE":"Kenya","GH":"Ghana","TZ":"Tanzania","UG":"Uganda","ZW":"Zimbabwe","ET":"Ethiopia","LK":"Sri Lanka","MM":"Myanmar","KH":"Cambodia","LA":"Laos","MN":"Mongolia","KZ":"Kazakhstan","UZ":"Uzbekistan","AZ":"Azerbaijan","GE":"Georgia","AM":"Armenia","AL":"Albania","RS":"Serbia","HR":"Croatia","SI":"Slovenia","BA":"Bosnia and Herzegovina","ME":"Montenegro","MK":"North Macedonia","LT":"Lithuania","LV":"Latvia","EE":"Estonia","IR":"Iran","IQ":"Iraq","SY":"Syria","PS":"Palestine","FJ":"Fiji","WS":"Samoa","PG":"Papua New Guinea","BT":"Bhutan","MV":"Maldives","AW":"Aruba","BQ":"Bonaire","BO":"Bolivia","CD":"Congo - Kinshasa","CR":"Costa Rica","CV":"Cabo Verde","CW":"Curaçao","GU":"Guam","GP":"Guadeloupe","GT":"Guatemala","HT":"Haiti","HN":"Honduras","MQ":"Martinique","NA":"Namibia","PA":"Panama","PY":"Paraguay","PR":"Puerto Rico","SX":"Sint Maarten","VE":"Venezuela","CI":"Ivory Coast","TT":"Trinidad and Tobago","UY":"Uruguay","SN":"Senegal","RW":"Rwanda","AO":"Angola","BY":"Belarus","CM":"Cameroon","NI":"Nicaragua","AF":"Afghanistan","LV":"Latvia"}
 ISO_CODES={code.upper() for code in ALL_ISO_CODES}; ALIASES={"UK":"GB","EL":"GR"}; ATTR_RE=re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 NEWS_GROUPS={"news"}; SPORTS_GROUPS={"sport","sports"}; DOC_GROUPS={"documentary","documentaries","wildlife","nature"}; KIDS_GROUPS={"kids","kid","children","childrens"}; RELIGIOUS_GROUPS={"religious","religion","faith"}; MOVIE_GROUPS={"movie","movies","cinema","film","films"}; MUSIC_GROUPS={"music","musics"}
@@ -478,6 +479,49 @@ def existing_primary_index(blocks):
    represented[key].append(a)
  return represented
 
+def existing_primary_group_index(blocks):
+ """Index established permanent Movies/Music identities only."""
+ primary_blocks = []
+ for block in blocks:
+  a = attrs(block[0])
+  group = (a.get("group-title") or "").strip().casefold()
+  if group in NON_PRIMARY_IDENTITY_GROUPS:
+   continue
+  if infer_genre(a, name_of(block)) not in {"Movies", "Music"}:
+   continue
+  primary_blocks.append(block)
+ return existing_primary_index(primary_blocks)
+
+
+def classify_discovery_identity(a, name, all_index, primary_index):
+ """Only permanent Movies/Music identities can authorize a New Backups row."""
+ all_matches = matching_identity_records(all_index, a, name)
+ primary_matches = matching_identity_records(primary_index, a, name)
+ if not primary_matches:
+  if all_matches:
+   groups = sorted({
+    (item.get("group-title") or "").strip() or "(missing group)"
+    for item in all_matches
+   }, key=str.casefold)
+   return None, None, "identity exists only in non-primary/holding or non-Movies/Music group(s): " + ", ".join(groups)
+  return "New Channels", a, None
+ matched_names = {
+  norm(item.get("tvg-name", "")) for item in all_matches
+  if norm(item.get("tvg-name", ""))
+ }
+ if len(matched_names) > 1:
+  return None, None, "ambiguous cross-group identity match"
+ matched_groups = {
+  (item.get("group-title") or "").strip().casefold()
+  for item in all_matches
+ }
+ if "adult" in matched_groups:
+  return None, None, "protected Adult identity collision"
+ if "test" in matched_groups:
+  return None, None, "test identity collision"
+ return "New Backups", primary_matches[0], None
+
+
 def main():
  if not PLAYLIST.exists():raise SystemExit("International-Playlist.m3u not found; refusing to create it.")
  req=urllib.request.Request(SOURCE_URL,headers={"User-Agent":"BDIX-IPTV-International-Discovery/1.0"})
@@ -490,8 +534,10 @@ def main():
  retired_data=json.loads(RETIRED_ENDPOINTS_FILE.read_text(encoding="utf-8"))
  retired_endpoint_families=set(retired_data.get("endpoint_keys", []))
  seen_endpoint_families=existing_endpoint_families | retired_endpoint_families
- existing_primary=existing_primary_index(existing); country_primary_ids=defaultdict(set)
- nonprimary_groups={"backup","backups","not playing","review","adult","test","new channels","new backup","new backups"}
+ existing_identity=existing_primary_index(existing)
+ existing_primary=existing_primary_group_index(existing)
+ country_primary_ids=defaultdict(set)
+ nonprimary_groups=NON_PRIMARY_IDENTITY_GROUPS
  for b in existing:
   a=attrs(b[0]); name=name_of(b); group=a.get("group-title","").strip()
   code=country_code(a)
@@ -516,31 +562,20 @@ def main():
  # represented immediately, so a verified alternate discovered in the same scan
  # is routed to New Backups rather than creating a second primary identity.
  additions=[]; new_rows=[]; backup_rows=[]; per_group=Counter(); per_country=Counter()
- planned={k:list(v) for k,v in existing_primary.items()}
+ planned_identity={k:list(v) for k,v in existing_identity.items()}
+ planned_primary={k:list(v) for k,v in existing_primary.items()}
  for a,name,url,key,base,code in candidates:
   if not key:continue
-  matches=matching_identity_records(planned,a,name)
-  if matches:
-   matched_names={norm(item.get("tvg-name","")) for item in matches if norm(item.get("tvg-name",""))}
-   if len(matched_names)>1:
-    rejected["ambiguous cross-group identity match"]+=1; continue
-   matched_groups={(item.get("group-title") or "").strip().casefold() for item in matches}
-   if "adult" in matched_groups:
-    rejected["protected Adult identity collision"]+=1; continue
-   if "test" in matched_groups:
-    rejected["test identity collision"]+=1; continue
-   is_backup=True
-   canonical=matches[0]
-  else:
-   is_backup=False
-   canonical=a
+  target,canonical,identity_error=classify_discovery_identity(a,name,planned_identity,planned_primary)
+  if identity_error:
+   rejected[identity_error]+=1
+   continue
+  is_backup=target=="New Backups"
   if is_backup:
    if len(backup_rows)>=MAX_NEW_BACKUPS:continue
-   target=discovery_queue_target(True)
    cname=canonical.get("tvg-name",name).strip(); ccode=country_code(canonical)
   else:
    if len(new_rows)>=MAX_NEW_CHANNELS:continue
-   target=discovery_queue_target(False)
    if code in ISO_CODES and code not in {"BD","IN","PK"}:
     if per_country[code]>=MAX_NEW_PER_GROUP:continue
     per_country[code]+=1
@@ -555,7 +590,9 @@ def main():
    per_group[target]+=1
   staged_attrs=attrs(additions[-1][0])
   for identity_key in identity_index_keys(staged_attrs,cname):
-   planned.setdefault(identity_key,[]).append(staged_attrs)
+   planned_identity.setdefault(identity_key,[]).append(staged_attrs)
+   if not is_backup:
+    planned_primary.setdefault(identity_key,[]).append(staged_attrs)
  # The independent International contract explicitly includes New Channels and New Backups.
  existing_group_names=[attrs(b[0]).get("group-title","").strip() for b in existing]
  registry=category_registry(existing_group_names+[attrs(row[0]).get("group-title","").strip() for row in additions])

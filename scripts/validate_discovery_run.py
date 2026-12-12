@@ -885,9 +885,12 @@ def final_mode(playlist, report, baseline, mode):
 
     represented_for_backup = {
         identity(e) for e in entries
-        if identity(e) and e["group"].casefold() not in {
-            "backup", "backups", "review", "not playing", "test", "adult", "new backup", "new backups"
+        if identity(e)
+        and e["group"].casefold() not in {
+            "backup", "backups", "review", "not playing", "test", "adult",
+            "new backup", "new backups", "fashion tv"
         }
+        and discovery.infer_genre(e["attrs"], e["name"]) in {"Movies", "Music"}
     }
     baseline_primary_ids = {
         identity(e) for e in before_entries
@@ -896,6 +899,10 @@ def final_mode(playlist, report, baseline, mode):
         }
     }
     new_primary_ids = set()
+    same_run_primary_ids = {
+        identity(entry) for entry in new_entries
+        if entry["group"].casefold() == "new channels" and identity(entry)
+    }
     for entry in new_entries:
         group_key = entry["group"].casefold()
         key = identity(entry)
@@ -909,8 +916,8 @@ def final_mode(playlist, report, baseline, mode):
             if key:
                 new_primary_ids.add(key)
         elif group_key == "new backups":
-            if not key or key not in represented_for_backup:
-                errors.append(f"New Backups row has no already-represented primary identity: {entry['name']}")
+            if not key or (key not in represented_for_backup and key not in same_run_primary_ids):
+                errors.append(f"New Backups row has no already-represented Movies/Music primary identity: {entry['name']}")
         else:
             errors.append(
                 f"New International discovery must use New Channels/New Backups, not {entry['group']!r}: {entry['name']}"

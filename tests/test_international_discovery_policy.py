@@ -82,22 +82,51 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(len(matches), 1)
         self.assertEqual(matches[0]["tvg-name"], "Canonical Name")
 
-    def test_discovery_queue_target_uses_review_and_backup_as_represented_identities(self):
+    def test_review_backup_and_queue_only_identities_cannot_authorize_new_backups(self):
         blocks = [
-            ['#EXTINF:-1 tvg-id="review.movie.us" tvg-name="Review Movie" group-title="Review",Review Movie',
-             "https://example.org/review.m3u8"],
-            ['#EXTINF:-1 tvg-id="backup.music.us" tvg-name="Backup Music" group-title="Backup",Backup Music',
-             "https://example.org/backup.m3u8"],
+            ['#EXTINF:-1 tvg-id="review.movie.us" tvg-name="Review Movie" group-title="Review",Review Movie', "https://example.org/review.m3u8"],
+            ['#EXTINF:-1 tvg-id="backup.music.us" tvg-name="Backup Music" group-title="Backup",Backup Music', "https://example.org/backup.m3u8"],
+            ['#EXTINF:-1 tvg-id="queued.primary.us" tvg-name="Queued Primary" group-title="New Channels",Queued Primary', "https://example.org/queued-primary.m3u8"],
+            ['#EXTINF:-1 tvg-id="queued.alternate.us" tvg-name="Queued Alternate" group-title="New Backups",Queued Alternate', "https://example.org/queued-alternate.m3u8"],
+            ['#EXTINF:-1 tvg-id="adult.channel.us" tvg-name="Adult Channel" group-title="Adult",Adult Channel', "https://example.org/adult.m3u8"],
         ]
-        index = discovery.existing_primary_index(blocks)
-        self.assertEqual(
-            discovery.discovery_queue_target(bool(discovery.matching_identity_records(index, {"tvg-id": "review.movie.us"}, "Review Movie"))),
-            "New Backups",
-        )
-        self.assertEqual(
-            discovery.discovery_queue_target(bool(discovery.matching_identity_records(index, {"tvg-id": "first.time.us"}, "First Time"))),
-            "New Channels",
-        )
+        all_index = discovery.existing_primary_index(blocks)
+        primary_index = discovery.existing_primary_group_index(blocks)
+        for channel_id, name in [
+            ("review.movie.us", "Review Movie"), ("backup.music.us", "Backup Music"),
+            ("queued.primary.us", "Queued Primary"), ("queued.alternate.us", "Queued Alternate"),
+            ("adult.channel.us", "Adult Channel"),
+        ]:
+            with self.subTest(channel_id=channel_id):
+                target, canonical, reason = discovery.classify_discovery_identity({"tvg-id": channel_id}, name, all_index, primary_index)
+                self.assertIsNone(target)
+                self.assertIsNone(canonical)
+                self.assertIn("non-primary/holding", reason)
+        target, _, reason = discovery.classify_discovery_identity({"tvg-id": "first.time.us"}, "First Time", all_index, primary_index)
+        self.assertEqual(target, "New Channels")
+        self.assertIsNone(reason)
+
+    def test_existing_primary_identity_routes_verified_alternate_to_new_backups(self):
+        blocks = [
+            ['#EXTINF:-1 tvg-id="primary.music.us" tvg-name="Primary Music" group-title="United States" tvg-content="Music",Primary Music', "https://example.org/primary.m3u8"],
+        ]
+        all_index = discovery.existing_primary_index(blocks)
+        primary_index = discovery.existing_primary_group_index(blocks)
+        target, canonical, reason = discovery.classify_discovery_identity({"tvg-id": "primary.music.us"}, "Primary Music", all_index, primary_index)
+        self.assertEqual(target, "New Backups")
+        self.assertEqual(canonical["tvg-name"], "Primary Music")
+        self.assertIsNone(reason)
+
+    def test_non_movie_music_primary_cannot_authorize_a_new_backup(self):
+        blocks = [
+            ['#EXTINF:-1 tvg-id="sports.channel.us" tvg-name="Sports Channel" group-title="Sports" tvg-content="Sports",Sports Channel', "https://example.org/sports.m3u8"],
+        ]
+        all_index = discovery.existing_primary_index(blocks)
+        primary_index = discovery.existing_primary_group_index(blocks)
+        target, canonical, reason = discovery.classify_discovery_identity({"tvg-id": "sports.channel.us"}, "Sports Channel", all_index, primary_index)
+        self.assertIsNone(target)
+        self.assertIsNone(canonical)
+        self.assertIn("non-Movies/Music", reason)
 
     def test_ctv_and_busuioc_are_classified_as_music_and_queued_as_new_channels(self):
         cases = [
