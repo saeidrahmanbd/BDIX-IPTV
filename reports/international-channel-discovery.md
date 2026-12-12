@@ -1,13 +1,13 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-12T06:01:57+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-12T06:19:23+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
-- Source records parsed: 12094
+- Source records parsed: 12052
 - Existing playlist records: 4090
 - Existing stream blocks preserved byte-for-byte and in their original relative order.
-- Exact source URLs already in playlist: 2304
+- Exact source URLs already in playlist: 2299
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 72
+- New eligible source records after URL/policy filtering: 73
 New International discovery accepts only clearly identified Movies and Music channels from any verified country. First-time eligible identities enter New Channels; verified alternate streams for represented identities enter New Backups. News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. No automatic promotion occurs; existing permanent, Review and Backup rows remain unchanged.
 - Verified first-time identities are staged only in New Channels; verified alternates for represented identities are staged only in New Backups.
 - No new candidate is automatically promoted into a permanent group or Backup.
@@ -75,13 +75,13 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - non-Movie/Music genre is outside the discovery policy: 1389
 - non-real/test channel: 1
 - permanently banned channel: 11
-- source category is not Movies or Music: 6428
-- test/VOD/non-TV name: 295
-- unsafe or tokenized URL: 212
+- source category is not Movies or Music: 6396
+- test/VOD/non-TV name: 290
+- unsafe or tokenized URL: 211
 
 ## Stream verification
 
-- Run timestamp: 2026-12-12T06:02:08+06:00
+- Run timestamp: 2026-12-12T06:19:34+06:00
 - Mode: international
 - New discovery entries probed: 38
 - Verified live media responses: 5
@@ -138,7 +138,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2026-12-12T06:02:09+06:00
+- Run timestamp: 2026-12-12T06:19:35+06:00
 - Validation status: FAIL
 - M3U entries parsed: 4095
 - Malformed EXTINF/URL pairs: 0
