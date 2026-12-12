@@ -2,6 +2,7 @@
 """Permanent, independent group-order contract for IPTV-Playlist.m3u."""
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -70,6 +71,50 @@ def validate_text(text):
     return True
 
 
+def normalize_text(text):
+    """Merge split group blocks into the permanent order without changing row data."""
+    expected = load_order()
+    if extract_registry(text) != expected:
+        raise SystemExit("IPTV Playlist Studio registry changed title/order; normalization blocked.")
+    lines = text.replace("\r\n", "\n").replace("\r", "\n").splitlines()
+    first_entry = next((i for i, line in enumerate(lines) if line.startswith("#EXTINF:")), None)
+    if first_entry is None:
+        raise SystemExit("IPTV playlist contains no EXTINF entries; normalization blocked.")
+    prefix, blocks, current = lines[:first_entry], [], None
+    for line in lines[first_entry:]:
+        if line.startswith("#EXTINF:"):
+            if current is not None:
+                blocks.append(current)
+            current = [line]
+        elif current is not None:
+            current.append(line)
+    if current is not None:
+        blocks.append(current)
+    rank = {group: index for index, group in enumerate(expected)}
+    ranked = []
+    for index, block in enumerate(blocks):
+        match = re.search(r'group-title="([^"]*)"', block[0])
+        group = match.group(1).strip() if match else ""
+        if not group:
+            raise SystemExit("IPTV entry is missing group-title; normalization blocked.")
+        if group not in rank:
+            raise SystemExit("Unexpected IPTV group; normalization blocked: " + group)
+        ranked.append((rank[group], index, block))
+    ranked.sort(key=lambda item: (item[0], item[1]))
+    normalized = "\n".join(prefix + [line for _, _, block in ranked for line in block]).rstrip() + "\n"
+    validate_text(normalized)
+    return normalized
+
+
+def normalize_playlist(path=None):
+    path = Path(path) if path else PLAYLIST
+    original = path.read_text(encoding="utf-8-sig")
+    normalized = normalize_text(original)
+    if normalized != original:
+        path.write_text(normalized, encoding="utf-8")
+    return normalized != original
+
+
 def validate_playlist(path=None):
     path = Path(path) if path else PLAYLIST
     return validate_text(path.read_text(encoding="utf-8"))
@@ -82,6 +127,11 @@ def validate_transition(before_text, after_text):
 
 
 def main():
+    if len(sys.argv) > 2 or (len(sys.argv) == 2 and sys.argv[1] != "--normalize"):
+        raise SystemExit("Usage: iptv_group_order.py [--normalize]")
+    if len(sys.argv) == 2:
+        changed = normalize_playlist()
+        print("IPTV group blocks normalized." if changed else "IPTV group blocks already canonical.")
     validate_playlist()
     print("IPTV permanent group order and Playlist Studio registry: PASS")
 

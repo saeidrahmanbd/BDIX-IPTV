@@ -51,6 +51,12 @@ class MainPlaylistGroupOrderTests(unittest.TestCase):
         expected_populated = [group for group in EXPECTED if group in set(groups)]
         self.assertEqual(groups, expected_populated)
 
+    def test_maintenance_runs_group_normalization_before_regression_tests(self):
+        workflow = (ROOT / ".github" / "workflows" / "iptv-maintenance.yml").read_text(encoding="utf-8")
+        normalize = workflow.index("python scripts/iptv_group_order.py --normalize")
+        regression = workflow.index("test_main_playlist_group_order.py")
+        self.assertLess(normalize, regression)
+
     def test_discovery_publication_uses_the_canonical_master_contract(self):
         validator = (ROOT / "scripts" / "validate_discovery_run.py").read_text(encoding="utf-8")
         self.assertIn("import iptv_group_order as iptv_group_order", validator)

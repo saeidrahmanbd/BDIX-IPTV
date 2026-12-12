@@ -48,6 +48,43 @@ class IPTVGroupOrderTests(unittest.TestCase):
         with self.assertRaises(SystemExit):
             policy.extract_groups(text)
 
+    def test_normalizer_merges_split_blocks_in_contract_order_without_losing_rows(self):
+        baseline = policy.load_order()
+        text = (
+            "#EXTM3U\n"
+            f'#PLAYLIST-STUDIO-CATEGORIES:{json.dumps(baseline)}\n'
+            f'#EXTINF:-1 group-title="Bangladesh",A\nhttps://a.example/live\n'
+            f'#EXTINF:-1 group-title="Backup",B1\nhttps://b1.example/live\n'
+            f'#EXTINF:-1 group-title="Review",R\nhttps://r.example/live\n'
+            f'#EXTINF:-1 group-title="Backup",B2\nhttps://b2.example/live\n'
+        )
+        normalized = policy.normalize_text(text)
+        self.assertTrue(policy.validate_text(normalized))
+        self.assertEqual(policy.extract_groups(normalized), ["Bangladesh", "Backup", "Review"])
+        self.assertEqual(
+            {line for line in normalized.splitlines() if line.startswith("https://")},
+            {"https://a.example/live", "https://b1.example/live", "https://b2.example/live", "https://r.example/live"},
+        )
+        self.assertEqual(
+            [line for line in normalized.splitlines() if line.startswith("#EXTINF:")],
+            [
+                '#EXTINF:-1 group-title="Bangladesh",A',
+                '#EXTINF:-1 group-title="Backup",B1',
+                '#EXTINF:-1 group-title="Backup",B2',
+                '#EXTINF:-1 group-title="Review",R',
+            ],
+        )
+
+    def test_normalizer_rejects_unapproved_groups(self):
+        baseline = policy.load_order()
+        text = (
+            "#EXTM3U\n"
+            f'#PLAYLIST-STUDIO-CATEGORIES:{json.dumps(baseline)}\n'
+            '#EXTINF:-1 group-title="Unapproved",X\nhttps://x.example/live\n'
+        )
+        with self.assertRaises(SystemExit):
+            policy.normalize_text(text)
+
     def test_rejects_registry_title_or_order_change(self):
         baseline = policy.load_order()
         changed = list(baseline)
