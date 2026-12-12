@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-12T21:42:44+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-12T23:06:10+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12052
 - Existing playlist records: 4090
@@ -14,7 +14,7 @@ New International discovery accepts only clearly identified Movies and Music cha
 - Ambiguous, unknown-country, dead, inconclusive and prohibited candidates remain out of automatic queues and are reported as rejected/held.
 Only authentic local /logos/ assets are assigned to new candidates; no remote, invented, or placeholder artwork is used.
 - New primary identities staged in New Channels: 25
-- Verified alternate streams staged in New Backups: 13
+- Verified alternate streams staged in New Backups: 5
 
 ## New Channels
 
@@ -46,19 +46,11 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## New Backups
 
-- **Amedia Hit** — RU — http://31.148.48.15/Amedia_HIT_HD/index.m3u8
 - **B4U Movies** — IN — http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass
-- **Kino TV** — RU — http://176.118.197.101/KinoTvHD/playlist.m3u8
 - **Kinopokaz** — RU — http://31.148.48.15/Kinopokaz/index.m3u8
 - **Rodnoe Kino** — RU — http://31.148.48.15/Rodnoe_kino/index.m3u8
-- **Russkiy Bestseller** — RU — http://31.148.48.15/Russkiy_Bestseller/index.m3u8
-- **Russkiy Detektiv** — RU — http://31.148.48.15/Russkiy_Detektiv/index.m3u8
 - **8XM** — PK — https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 - **B4U Music** — IN — http://66.102.126.10:8000/play/a01e/index.m3u8
-- **El Sol Network TV** — EC — https://streamtv.wnetwork.app/elsolnetworktv.m3u8
-- **KpopTV Play** — BR — https://live.kpoptv.top/cdn/index.m3u8
-- **Mezzo Live** — FR — http://45.84.187.172:3001/udp/239.10.10.76:5000
-- **Montones TV** — DO — https://183.giatvcdn.com/ssh101/ssh101/montonestv1/playlist.m3u8
 
 ## Rejections
 
@@ -71,6 +63,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - channel is not clearly dedicated to Movies or Music: 46
 - country is unknown or ambiguous: 11
 - general entertainment is not a dedicated Movie/Music channel: 64
+- identity exists only in non-primary/holding or non-Movies/Music group(s): Review: 8
 - known Indian prohibited brand/category is prohibited: 19
 - non-Movie/Music genre is outside the discovery policy: 1389
 - non-real/test channel: 1
@@ -81,21 +74,21 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2026-12-12T21:42:56+06:00
+- Run timestamp: 2026-12-12T23:06:20+06:00
 - Mode: international
-- New discovery entries probed: 38
-- Verified live media responses: 6
+- New discovery entries probed: 30
+- Verified live media responses: 4
 - Verified first-time identities retained in New Channels: 4
-- Verified alternate streams retained in New Backups: 2
+- Verified alternate streams retained in New Backups: 0
 - Inconclusive candidates retained for manual review: 0
-- Inconclusive new International candidates excluded from automatic queues: 9
+- Inconclusive new International candidates excluded from automatic queues: 5
 - Unverified backup streams moved to Review: 0
-- Definitively dead new candidates removed: 23
+- Definitively dead new candidates removed: 21
 - Duplicate newly discovered stream entries removed: 0
 - Existing country groups changed by discovery: 0
 - Logo references localized to authentic repository assets: 0
 - Candidates excluded without authentic local logos: 0
-- Candidates retained without authentic local logos (no placeholder used): 5
+- Candidates retained without authentic local logos (no placeholder used): 4
 
 ### Stream probe details
 - Kept 4Y in New Channels without tvg-logo — no authentic local repository asset was available.
@@ -124,36 +117,27 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Excluded newly discovered Patriot (720p) from New Channels — HTTP 404.
 - Excluded newly discovered TVS Film Noir Network (720p) from New Channels — HTTP success returned an HTML/error page, not a TV stream.
 - Excluded newly discovered 8XM from New Backups — HTTP 404.
-- Excluded inconclusive International candidate Amedia Hit from New Backups — connection could not be confirmed: URLError; no manual-review queue.
 - Excluded inconclusive International candidate B4U Movies from New Backups — connection could not be confirmed: RemoteDisconnected; no manual-review queue.
 - Excluded inconclusive International candidate B4U Music from New Backups — connection could not be confirmed: URLError; no manual-review queue.
-- Excluded newly discovered Kino TV from New Backups — HTTP 404.
 - Excluded inconclusive International candidate Kinopokaz from New Backups — connection could not be confirmed: URLError; no manual-review queue.
-- Kept KpopTV Play in New Backups without tvg-logo — no authentic local repository asset was available.
-- Excluded inconclusive International candidate Mezzo Live from New Backups — connection could not be confirmed: URLError; no manual-review queue.
-- Excluded newly discovered Montones TV from New Backups — HTTP 404.
 - Excluded inconclusive International candidate Rodnoe Kino from New Backups — connection could not be confirmed: URLError; no manual-review queue.
-- Excluded inconclusive International candidate Russkiy Bestseller from New Backups — connection could not be confirmed: URLError; no manual-review queue.
-- Excluded inconclusive International candidate Russkiy Detektiv from New Backups — connection could not be confirmed: URLError; no manual-review queue.
 
 ## Final validation
 
-- Run timestamp: 2026-12-12T21:42:56+06:00
+- Run timestamp: 2026-12-12T23:06:21+06:00
 - Validation status: FAIL
-- M3U entries parsed: 4096
+- M3U entries parsed: 4094
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 5
+- Discovery entries missing a logo (left blank rather than using a placeholder): 4
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
 - First-time verified identities remain in New Channels; verified alternates for represented identities remain in New Backups.
 - Discovery does not promote new candidates into permanent groups or Backup.
 - New Channels entries in this run: 4
-- New Backups entries in this run: 2
+- New Backups entries in this run: 0
 
 ### Blockers
-- New Backups row has no already-represented primary identity: El Sol Network TV
-- New Backups row has no already-represented primary identity: KpopTV Play
 - official validator result: failure
