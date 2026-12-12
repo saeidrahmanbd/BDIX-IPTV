@@ -117,7 +117,7 @@ jobs:
           echo "::error::Could not publish the manifest audit after three fresh-main attempts."
           exit 1
       - name: Upload raw structured report
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: iptv-manifest-fingerprint-audit
           path: |
