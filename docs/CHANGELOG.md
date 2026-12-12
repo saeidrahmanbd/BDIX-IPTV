@@ -29,19 +29,18 @@ Added channel identities (up to 10):
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-12 — `International-Playlist.m3u`
 
-- New channel identities: **4**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **4 / 0**
+- New channel identities: **0**
+- Channel identities removed: **4**
+- Stream URLs added / removed: **0 / 5**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Added channel identities (up to 10):
-- 4Y
-- AMC Europe Ukraine
-- Film Mania Poland
-- Memorias TV Film (1080p)
+Removed channel identities (up to 10):
+- Red Bull TV
+- La Granja TV
+- HEi Now
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
