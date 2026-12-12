@@ -27,27 +27,21 @@ Added channel identities (up to 10):
 - Zodiak TV (1080p)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-11 — `International-Playlist.m3u`
+### 2026-12-12 — `International-Playlist.m3u`
 
-- New channel identities: **0**
-- Channel identities removed: **24**
-- Stream URLs added / removed: **0 / 86**
+- New channel identities: **4**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **4 / 0**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Removed channel identities (up to 10):
-- ATN News
-- Boishakhi TV
-- BTV Chattogram
-- Nexus TV
-- Messatida TV
-- NFL Network
-- Marquee Sports Network
-- AMC TV
-- AXS TV
-- Family Feud
+Added channel identities (up to 10):
+- 4Y
+- AMC Europe Ukraine
+- Film Mania Poland
+- Memorias TV Film (1080p)
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
