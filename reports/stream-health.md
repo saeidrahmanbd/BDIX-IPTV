@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-12-12T03:06:00+00:00**
+Generated: **2026-12-12T06:05:28+00:00**
 Stream URL inventory SHA-256: **64439902e92a81b4ec69a7a014d70b991c299021f86bf75c5b7944603d720221**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **1650**
-- Reachable: **1425**
-- Failed this check: **225**
+- Reachable: **1419**
+- Failed this check: **231**
 - Persistent failures (3+ consecutive): **74**
-- Intermittent failures: **151**
+- Intermittent failures: **157**
 - Primary tested: **983**
 - Backup tested: **454**
 - Review-queue entries tested: **213**
@@ -24,7 +24,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
 - HTTP 404/410 (definitive): **100**
-- Inconclusive HTTP/network failure: **125**
+- Inconclusive HTTP/network failure: **131**
 
 ## Persistent Failures
 
@@ -108,42 +108,47 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **7S Music** — Backup — streak 0 days — HTTP 403
 - **9X Jalwa** — Backup — streak 0 days — HTTP 403
 - **Aakaash Aath** — Backup — streak 0 days — HTTP 403
-- **All Time Movies** — Backup — streak 0 days — HTTP 404
+- **Ananda TV** — Backup — streak 0 days — HTTP 404
 - **Animal Planet** — Backup — streak 1 days — HTTP 404
-- **Channel 16** — Backup — streak 0 days — HTTP 500
 - **Channel 9** — Backup — streak 1 days — HTTP 404
 - **Dangal 2** — Backup — streak 0 days — HTTP 403
-- **Dangal 2** — Backup — streak 1 days — HTTP 404
 - **ESPN 6** — Backup — streak 0 days — Connection
+- **Ekushey TV** — Backup — streak 0 days — HTTP 500
+- **Global TV** — Backup — streak 0 days — HTTP 500
 - **Goldmines Bollywood** — Backup — streak 0 days — HTTP 403
+- **Goldmines Bollywood** — Backup — streak 0 days — HTTP 404
+- **Islam Channel Bangla** — Backup — streak 0 days — HTTP 500
 - **Jalsha Movies** — Backup — streak 2 days — HTTP 404
 - **Jalsha Movies** — Backup — streak 2 days — HTTP 404
 - **Kappa TV** — Backup — streak 0 days — HTTP 403
 - **Kerala Vision** — Backup — streak 0 days — HTTP 403
 - **Mahaa Max** — Backup — streak 0 days — HTTP 403
-- **Manoranjan Grand** — Backup — streak 1 days — HTTP 404
-- **Manoranjan Prime** — Backup — streak 0 days — HTTP 404
 - **Matribhumi TV** — Backup — streak 1 days — HTTP 404
 - **Matribhumi TV** — Backup — streak 1 days — HTTP 404
 - **Mazhavil Manorama** — Backup — streak 0 days — HTTP 403
 - **Nagorik TV** — Backup — streak 2 days — HTTP 404
 - **PTV Sports** — Backup — streak 0 days — HTTP 403
 - **PTV Sports** — Backup — streak 0 days — HTTP 403
-- **R Plus Gold** — Backup — streak 1 days — HTTP 404
-- **RTV** — Backup — streak 0 days — HTTP 500
 - **Shanson TV** — Backup — streak 0 days — HTTP 403
 - **Shubh Cinema TV** — Backup — streak 0 days — HTTP 403
-- **Channel 1** — Bangladesh — streak 0 days — HTTP 500
-- **Channel 16** — Bangladesh — streak 0 days — HTTP 404
+- **Ananda TV** — Bangladesh — streak 0 days — HTTP 404
+- **Channel 16** — Bangladesh — streak 0 days — HTTP 500
+- **Channel Europe** — Bangladesh — streak 0 days — HTTP 404
+- **Channel S** — Bangladesh — streak 0 days — HTTP 500
+- **DBC News** — Bangladesh — streak 0 days — HTTP 500
+- **Desh TV** — Bangladesh — streak 0 days — HTTP 500
 - **Matribhumi TV** — Bangladesh — streak 1 days — HTTP 404
+- **Music Bangla** — Bangladesh — streak 0 days — HTTP 500
 - **Nagorik TV** — Bangladesh — streak 2 days — HTTP 404
 - **T Sports** — Bangladesh — streak 1 days — HTTP 404
+- **Vision 24** — Bangladesh — streak 0 days — HTTP 500
 - **TLC** — Documentaries — streak 0 days — HTTP 403
 - **Jalsha Movies** — Indian Bangla — streak 2 days — HTTP 404
 - **Asianet Middle East** — Indian Entertainment — streak 0 days — HTTP 403
 - **Citi Channel Online** — Indian Entertainment — streak 2 days — HTTP 404
-- **Drisya TV** — Indian Entertainment — streak 1 days — HTTP 404
 - **Kairali Arabia** — Indian Entertainment — streak 0 days — HTTP 403
+- **Malappuram Cable Vision** — Indian Entertainment — streak 0 days — HTTP 404
+- **N Vision** — Indian Entertainment — streak 0 days — HTTP 403
 - **Siri Kannada** — Indian Entertainment — streak 0 days — HTTP 403
 - **Sun Surya** — Indian Entertainment — streak 0 days — HTTP 403
 - **UTV Palakkad** — Indian Entertainment — streak 1 days — HTTP 404
@@ -160,6 +165,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **One Golf** — New Channels — streak 0 days — Timeout
 - **Zee Horror Nights** — New Channels — streak 0 days — HTTP 403
 - **Madani Channel Bangla** — Religious — streak 0 days — HTTP 403
+- **Noor TV UK** — Religious — streak 0 days — HTTP 404
 - **8XM** — Review — streak 13 days — HTTP 404
 - **A Sports** — Review — streak 0 days — Timeout
 - **A Sports** — Review — streak 4 days — HTTP 404
@@ -214,8 +220,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **DBC News** — Review — streak 4 days — HTTP 404
 - **DBC News** — Review — streak 0 days — Network
 - **DD Girnar** — Review — streak 5 days — HTTP 404
+- **Dangal** — Review — streak 0 days — HTTP 404
 - **Deepto TV** — Review — streak 0 days — Timeout
-- **Desh Bangla TV** — Review — streak 1 days — HTTP 404
 - **Desh TV** — Review — streak 4 days — HTTP 404
 - **Discovery Bangla** — Review — streak 0 days — Timeout
 - **Duronto TV** — Review — streak 0 days — Timeout
@@ -327,7 +333,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **beIN SPORTS 1** — Review — streak 0 days — Timeout
 - **beIN SPORTS 2** — Review — streak 0 days — Timeout
 - **A Sports** — Sports — streak 0 days — HTTP 403
-- **BEIN SPORTS 4** — Sports — streak 0 days — HTTP 407
+- **Al Iraqia Sport** — Sports — streak 0 days — HTTP 404
 - **Real Madrid TV** — Sports — streak 2 days — HTTP 404
 - **Vía X Sport** — Sports — streak 0 days — Connection
 
