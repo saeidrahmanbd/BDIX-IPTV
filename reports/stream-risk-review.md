@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-12-12T17:18:34+00:00**
+Generated: **2026-12-12T17:25:49+00:00**
 IPTV-Playlist.m3u SHA-256: **cea85e1fe8948afb65054297331851648763802b5ce497ff48d7ec20edaf8e16**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1650 |
-| Reachable | 1391 |
-| Failed this check | 259 |
+| Reachable | 1415 |
+| Failed this check | 235 |
 | Persistent failures (3+ consecutive) | 74 |
 
 ### Persistent failures
@@ -55,7 +55,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Channel 1** — Review — consecutive failed days: **4** — HTTP 404
 - **Channel 24** — Review — consecutive failed days: **4** — HTTP 404
 - **Channel 52** — Review — consecutive failed days: **8** — HTTP 404
-- **Channel 52** — Review — consecutive failed days: **4** — Timeout
+- **Channel 52** — Review — consecutive failed days: **4** — HTTP 404
 - **Channel I** — Review — consecutive failed days: **4** — HTTP 404
 - **DBC News** — Review — consecutive failed days: **4** — HTTP 404
 - **DD Girnar** — Review — consecutive failed days: **5** — HTTP 404
@@ -91,7 +91,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Only Music** — Review — consecutive failed days: **12** — HTTP 404
 - **RTV** — Review — consecutive failed days: **4** — HTTP 404
 - **Red Bull TV** — Review — consecutive failed days: **3** — HTTP 404
-- **Rupashi Bangla TV** — Review — consecutive failed days: **4** — Timeout
+- **Rupashi Bangla TV** — Review — consecutive failed days: **4** — HTTP 404
 - **SA TV** — Review — consecutive failed days: **4** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **4** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **4** — HTTP 404
