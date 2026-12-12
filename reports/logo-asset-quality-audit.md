@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-12T15:43:44+00:00**
+Generated: **2026-12-12T17:16:55+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **ffe499528acbc0200ae578d5b588fd3833b43e98217ecc0fdc8596dfc17d7ab4**
-- International-Playlist.m3u SHA-256: **daa8e3fd82eb78b6a77fb355ca14feb05937110e6ee9e1f841d4899dd1b71c24**
+- IPTV-Playlist.m3u SHA-256: **cea85e1fe8948afb65054297331851648763802b5ce497ff48d7ec20edaf8e16**
+- International-Playlist.m3u SHA-256: **a12006dd37c7d2de6248d8c477bde8fa0805f149a69ac2e9f9523ded73fc046c**
 
 ## Summary
 
@@ -1457,7 +1457,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Deepto TV | deepto-tv.png | Backup |
 | IPTV-Playlist.m3u | Deepto TV | deepto-tv.png | Backup |
 | IPTV-Playlist.m3u | Desi Channel | desi-channel.png | Backup |
-| IPTV-Playlist.m3u | Discovery | discovery-channel-82927394a8.png | Review |
 | IPTV-Playlist.m3u | DTV USA | dtv.png | Backup |
 | IPTV-Playlist.m3u | Ekushey TV | ekushey-tv-d9479035b4.png | Backup |
 | IPTV-Playlist.m3u | Ekushey TV | ekushey-tv-d9479035b4.png | Backup |
@@ -1623,6 +1622,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Deepto TV | deepto-tv.png | Review |
 | IPTV-Playlist.m3u | Desh Bangla TV | desh-bangla-tv.png | Review |
 | IPTV-Playlist.m3u | Desh TV | desh-tv.png | Review |
+| IPTV-Playlist.m3u | Discovery | discovery-channel-82927394a8.png | Review |
 | IPTV-Playlist.m3u | Discovery Bangla | discovery-hd.png | Review |
 | IPTV-Playlist.m3u | Duronto TV | duronto-tv-2b3c7dd202.png | Review |
 | IPTV-Playlist.m3u | Duronto TV | duronto-tv-2b3c7dd202.png | Review |
@@ -2467,6 +2467,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | KandelaTV | verified-kandelatv-480p-90ac12180c.png | Venezuela |
 | International-Playlist.m3u | Tra Vinh TV | verified-tra-vinh-tv-1080p-549e4e27d4.png | Vietnam |
 | International-Playlist.m3u | Vinh Long TV 3 | vinh-long-tv-3-31bea4254b.png | Vietnam |
+| International-Playlist.m3u | A1 (576p) | a1-576p.png | Review |
 | International-Playlist.m3u | Nagorik TV | nagorik-tv-90b5d16aaf.png | Review |
 | International-Playlist.m3u | TV Exitos | tv-exitos-a7aac8d99c.png | Review |
 | International-Playlist.m3u | Citi Channel Online | citi-channel-online-e6479cf31989ea1e9f53.png | Review |
@@ -2915,6 +2916,9 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Sansad TV 2 | sansad-tv-2.png | Review |
 | International-Playlist.m3u | Bangla Vision | banglavision.png | Review |
 | International-Playlist.m3u | Muz-TV | muz-tv-576p.png | Review |
+| International-Playlist.m3u | Bollywood HD (1080p) | bollywood-hd-576p.png | Review |
+| International-Playlist.m3u | Bom Cine (576p) | bom-cine-576p.png | Review |
+| International-Playlist.m3u | Squirrel (576p) | squirrel-576p.png | Review |
 | International-Playlist.m3u | Kappa TV (Music) | kappa-tv-music-53d014bd887255130e2c.png | Backup |
 | International-Playlist.m3u | Disney Channel Latin America North | disney-channel-latin-america-north-1b160711f2.png | Backup |
 | International-Playlist.m3u | Mr Bean Animated ES | verified-mr-bean-animated-es-1080p-d25e7d73b7.png | Backup |
@@ -3077,14 +3081,11 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | LEO TV | leo-tv-bc74fabc68cff548f98b.png | Adult |
 | International-Playlist.m3u | Penthouse Reality TV | penthouse-reality-tv-c629c3d96199c74bb85b.png | Adult |
 | International-Playlist.m3u | Vivid TV Europe | vivid-tv-europe-284f3c1ed8fec64d2ef3.png | Adult |
-| International-Playlist.m3u | A1 (576p) | a1-576p.png | New Channels |
 | International-Playlist.m3u | Alfa Dramas (720p) | alfa-dramas-22232d2644dc7bf410ad.png | New Channels |
 | International-Playlist.m3u | ANTENNA China & Hong Kong | antenna-china-and-hong-kong-93e41317519501c62ded.png | New Channels |
 | International-Playlist.m3u | ANTENNA Epics & Legends | antenna-epics-and-legends-806f6875a6ebe05a2cf6.png | New Channels |
 | International-Playlist.m3u | ANTENNA Mafia & Gangsters | antenna-mafia-and-gangsters-418c129dd8f9b0c63fe0.png | New Channels |
 | International-Playlist.m3u | ANTENNA Monsters & Zombies | antenna-monsters-and-zombies-81f4518a5ffaf8ff000f.png | New Channels |
-| International-Playlist.m3u | Bollywood HD (1080p) | bollywood-hd-576p.png | New Channels |
-| International-Playlist.m3u | Bom Cine (576p) | bom-cine-576p.png | New Channels |
 | International-Playlist.m3u | Busuioc TV (1080p) | busuioc-tv-22566afff171bef8190a.png | New Channels |
 | International-Playlist.m3u | Celeb TV UK (1080p) | celeb-tv-uk-12cb2a94c10df05c4119.png | New Channels |
 | International-Playlist.m3u | Clubland TV (576i) | clubland-tv-576i-2d6f410c0f8b839972c7.png | New Channels |
@@ -3093,7 +3094,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Kinoman (576p) | kinoman-93efa0de1ebfafffddac.png | New Channels |
 | International-Playlist.m3u | Novosilky TV (720p) | novosilky-tv-6ef61fba74ca9ed61df5.png | New Channels |
 | International-Playlist.m3u | Riah TV (720p) | riah-tv-3b5347a71a23317d2ec6.png | New Channels |
-| International-Playlist.m3u | Squirrel (576p) | squirrel-576p.png | New Channels |
 
 ## Policy
 

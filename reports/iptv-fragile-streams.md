@@ -1,7 +1,7 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-12T15:45:00+00:00**
-IPTV-Playlist.m3u SHA-256: **ffe499528acbc0200ae578d5b588fd3833b43e98217ecc0fdc8596dfc17d7ab4**
+Generated: **2026-12-12T17:18:34+00:00**
+IPTV-Playlist.m3u SHA-256: **cea85e1fe8948afb65054297331851648763802b5ce497ff48d7ec20edaf8e16**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
@@ -234,7 +234,6 @@ These streams are not automatically removed. URL credentials, user information a
 | DD Yadagiri | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/678/master.m3u8` |
 | Dhoom Music | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/378/378_0.m3u8` |
 | Dhoom Music | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1456/master.m3u8` |
-| Discovery | Review | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/discovery_hungary/index.m3u8` |
 | E24 | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/159/159_0.m3u8` |
 | E24 | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/159/master.m3u8` |
 | Epic Bharat | Backup | credential-bearing route pattern (values redacted) | `https://epiconvh.akamaized.net/live/nazara/master.m3u8` |
@@ -342,6 +341,7 @@ These streams are not automatically removed. URL credentials, user information a
 | DD Uttar Pradesh | Review | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/36/master.m3u8` |
 | DD Yadagiri | Review | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/21/master.m3u8` |
 | Deepto TV | Review | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/47.m3u8` |
+| Discovery | Review | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/discovery_hungary/index.m3u8` |
 | Discovery Bangla | Review | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/63.m3u8` |
 | Duronto TV | Review | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/55.m3u8` |
 | Ekattor TV | Review | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/39.m3u8` |

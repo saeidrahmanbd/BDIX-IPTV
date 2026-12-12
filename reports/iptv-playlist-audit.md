@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-12T15:43:45.808945+00:00**
-Source playlist SHA-256: **ffe499528acbc0200ae578d5b588fd3833b43e98217ecc0fdc8596dfc17d7ab4**
+Generated: **2026-12-12T17:16:56.371779+00:00**
+Source playlist SHA-256: **cea85e1fe8948afb65054297331851648763802b5ce497ff48d7ec20edaf8e16**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -30,7 +30,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Primary entries missing tvg-country: **0**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
-- Category block-order issues: **2**
+- Category block-order issues: **0**
 - Category registry issues: **0**
 - Alphabetical ordering issues: **2**
 - Suspicious URL credentials/syntax: **0**
@@ -1308,8 +1308,7 @@ None.
 
 ## Ordering
 
-- category block **Backup** — out of canonical block order
-- category block **New Channels** — out of canonical block order
+Category block order: OK.
 - **Sports** — **viju+ Sport** appears after **Vía X Sport**
 - **International** — **Ocko Black** appears after **Ócko**
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
