@@ -480,7 +480,7 @@ def existing_primary_index(blocks):
  return represented
 
 def existing_primary_group_index(blocks):
- """Index established permanent Movies/Music identities only."""
+ """Index permanent Movies/Music primaries only; holding rows never authorize backups."""
  primary_blocks = []
  for block in blocks:
   a = attrs(block[0])
