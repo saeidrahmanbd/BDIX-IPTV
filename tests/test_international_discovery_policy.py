@@ -1056,7 +1056,7 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
                 with self.assertRaisesRegex(SystemExit, "identity already exists"):
                     intl_validator.main(["--baseline", str(baseline)])
 
-    def test_baseline_validator_accepts_movie_alternate_for_review_identity_in_new_backups(self):
+    def test_baseline_validator_rejects_movie_alternate_for_review_only_identity_in_new_backups(self):
         import json
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -1070,7 +1070,8 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             baseline.write_text(header + existing, encoding="utf-8")
             playlist.write_text(header + existing + alternate, encoding="utf-8")
             with patch.object(intl_validator, "PLAYLIST", playlist):
-                intl_validator.main(["--baseline", str(baseline)])
+                with self.assertRaisesRegex(SystemExit, "no represented permanent Movies/Music primary identity"):
+                    intl_validator.main(["--baseline", str(baseline)])
 
     def test_baseline_validator_blocks_legacy_new_channels_duplicate_of_review_identity(self):
         import json
@@ -1090,7 +1091,7 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
                 with self.assertRaisesRegex(SystemExit, "Existing New Channels identity overlaps"):
                     intl_validator.main(["--baseline", str(baseline)])
 
-    def test_baseline_validator_accepts_existing_new_backup_represented_by_review(self):
+    def test_baseline_validator_rejects_existing_new_backup_represented_only_by_review(self):
         import json
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -1104,6 +1105,23 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             content = header + review + queued
             baseline.write_text(content, encoding="utf-8")
             playlist.write_text(content, encoding="utf-8")
+            with patch.object(intl_validator, "PLAYLIST", playlist):
+                with self.assertRaisesRegex(SystemExit, "no represented International row"):
+                    intl_validator.main(["--baseline", str(baseline)])
+
+    def test_baseline_validator_accepts_new_backup_for_permanent_movie_primary(self):
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "before.m3u"
+            registry = intl_validator.group_order_policy.load_order()
+            header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
+                                "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
+            primary = '#EXTINF:-1 tvg-id="us.movie.primary" tvg-name="US Movie Primary" tvg-country="US" tvg-content="Movies" group-title="United States",US Movie Primary\nhttps://example.org/primary.m3u8\n'
+            alternate = '#EXTINF:-1 tvg-id="us.movie.primary" tvg-name="US Movie Primary" tvg-country="US" tvg-content="Movies" group-title="New Backups",US Movie Primary\nhttps://example.org/alternate.m3u8\n'
+            baseline.write_text(header + primary, encoding="utf-8")
+            playlist.write_text(header + primary + alternate, encoding="utf-8")
             with patch.object(intl_validator, "PLAYLIST", playlist):
                 intl_validator.main(["--baseline", str(baseline)])
 
@@ -1120,7 +1138,7 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             baseline.write_text(header, encoding="utf-8")
             playlist.write_text(header + candidate, encoding="utf-8")
             with patch.object(intl_validator, "PLAYLIST", playlist):
-                with self.assertRaisesRegex(SystemExit, "no represented International identity"):
+                with self.assertRaisesRegex(SystemExit, "no represented permanent Movies/Music primary identity"):
                     intl_validator.main(["--baseline", str(baseline)])
 
 if __name__ == "__main__":
