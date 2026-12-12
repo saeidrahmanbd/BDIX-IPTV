@@ -53,9 +53,10 @@ class MainPlaylistGroupOrderTests(unittest.TestCase):
 
     def test_maintenance_runs_group_normalization_before_regression_tests(self):
         workflow = (ROOT / ".github" / "workflows" / "iptv-maintenance.yml").read_text(encoding="utf-8")
-        normalize = workflow.index("python scripts/iptv_group_order.py --normalize")
-        regression = workflow.index("test_main_playlist_group_order.py")
-        self.assertLess(normalize, regression)
+        normalize_step = workflow.index("      - name: Normalize both playlists before maintenance regression tests")
+        tests_step = workflow.index("      - name: Run code-level maintenance and report-freshness tests")
+        self.assertLess(normalize_step, tests_step)
+        self.assertIn("python scripts/iptv_group_order.py --normalize", workflow[normalize_step:tests_step])
 
     def test_discovery_publication_uses_the_canonical_master_contract(self):
         validator = (ROOT / "scripts" / "validate_discovery_run.py").read_text(encoding="utf-8")
