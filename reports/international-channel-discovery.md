@@ -1,13 +1,13 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-12T23:15:26+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-13T05:36:49+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12052
-- Existing playlist records: 4090
+- Existing playlist records: 4089
 - Existing stream blocks preserved byte-for-byte and in their original relative order.
 - Exact source URLs already in playlist: 2299
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 73
+- New eligible source records after URL/policy filtering: 71
 New International discovery accepts only clearly identified Movies and Music channels from any verified country. First-time eligible identities enter New Channels; verified alternate streams for represented identities enter New Backups. News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. No automatic promotion occurs; existing permanent, Review and Backup rows remain unchanged.
 - Verified first-time identities are staged only in New Channels; verified alternates for represented identities are staged only in New Backups.
 - No new candidate is automatically promoted into a permanent group or Backup.
@@ -18,17 +18,13 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## New Channels
 
-- **4Y** — New Channels — LV — https://allinonereborn2.online/xc/index.php?id=293545
-- **AMC Europe Ukraine** — New Channels — GB — https://allinonereborn2.online/xc/index.php?id=293286
 - **AMC Latin America (1080p)** — New Channels — US — http://15.204.246.24:8080/AMCHD/index.m3u8
 - **Az Cinema (1080p)** — New Channels — MX — http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 - **Ebony TV by Lionsgate (1080p)** — New Channels — US — https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8
 - **Film & Arts (1080p)** — New Channels — AR — http://15.204.246.24:8080/FilmArtsHD/index.m3u8
-- **Film Mania Poland** — New Channels — HU — https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608
 - **FilmUA Live** — New Channels — UA — https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
 - **HomePlus** — New Channels — IR — https://homeplushls.wns.live/hls/stream.m3u8
 - **ICC plus (1080p)** — New Channels — US — https://icchls.wns.live/hls/stream.m3u8
-- **Memorias TV Film (1080p)** — New Channels — CO — http://190.60.41.52:25000/play/a052/index.m3u8
 - **Mix Hollywood (1080p)** — New Channels — EG — https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
 - **Mosfilm Gold Collection (576p)** — New Channels — RU — http://31.222.235.15/mosfilm/index.m3u8
 - **Patriot (720p)** — New Channels — RU — https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
@@ -40,9 +36,13 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - **D Music (1280p) [Not 24/7]** — New Channels — KH — http://43.252.18.195:5080/live/streams/WCVNews.playlist.m3u8
 - **Farra Play (576p)** — New Channels — PY — https://stream.farra.com.py/live/farra_low.m3u8
 - **GMTV (1080p)** — New Channels — US — https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341
+- **HEi Now (1080p)** — New Channels — PY — https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion
 - **Italianissimo (360p) [Not 24/7]** — New Channels — VE — https://vcp.myplaytv.com/italianissimo/italianissimo/playlist.m3u8
 - **Kalika TV (576p)** — New Channels — IN — http://server.applelive.in/kalikatv/kalikatv.m3u8
+- **La Granja TV (1080p)** — New Channels — CL — https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
 - **La Voz del Tropico (480p) [Geo-blocked]** — New Channels — DO — https://ss2.tvrdomi.com:1936/lavozdeltropico/lavozdeltropico/playlist.m3u8
+- **LaPuraCrema Television (1080p)** — New Channels — VE — https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
+- **Maimon TV Canal 3 (720p) [Not 24/7]** — New Channels — DO — https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8
 
 ## New Backups
 
@@ -65,34 +65,32 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - general entertainment is not a dedicated Movie/Music channel: 64
 - identity exists only in non-primary/holding or non-Movies/Music group(s): Review: 8
 - known Indian prohibited brand/category is prohibited: 19
-- non-Movie/Music genre is outside the discovery policy: 1389
+- non-Movie/Music genre is outside the discovery policy: 1390
 - non-real/test channel: 1
 - permanently banned channel: 11
-- source category is not Movies or Music: 6396
+- source category is not Movies or Music: 6397
 - test/VOD/non-TV name: 290
 - unsafe or tokenized URL: 211
 
 ## Stream verification
 
-- Run timestamp: 2026-12-12T23:15:37+06:00
+- Run timestamp: 2026-12-13T05:36:59+06:00
 - Mode: international
 - New discovery entries probed: 30
-- Verified live media responses: 4
-- Verified first-time identities retained in New Channels: 4
+- Verified live media responses: 2
+- Verified first-time identities retained in New Channels: 2
 - Verified alternate streams retained in New Backups: 0
 - Inconclusive candidates retained for manual review: 0
 - Inconclusive new International candidates excluded from automatic queues: 5
 - Unverified backup streams moved to Review: 0
-- Definitively dead new candidates removed: 21
+- Definitively dead new candidates removed: 23
 - Duplicate newly discovered stream entries removed: 0
 - Existing country groups changed by discovery: 0
 - Logo references localized to authentic repository assets: 0
 - Candidates excluded without authentic local logos: 0
-- Candidates retained without authentic local logos (no placeholder used): 4
+- Candidates retained without authentic local logos (no placeholder used): 1
 
 ### Stream probe details
-- Kept 4Y in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept AMC Europe Ukraine in New Channels without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered AMC Latin America (1080p) from New Channels — HTTP 404.
 - Excluded newly discovered Andina RTV (720p) from New Channels — HTTP 404.
 - Excluded newly discovered ATN Music (360p) from New Channels — HTTP 404.
@@ -103,15 +101,16 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Excluded newly discovered Ebony TV by Lionsgate (1080p) from New Channels — HTTP 404.
 - Excluded newly discovered Farra Play (576p) from New Channels — HTTP 404.
 - Excluded newly discovered Film & Arts (1080p) from New Channels — HTTP 404.
-- Kept Film Mania Poland in New Channels without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered FilmUA Live from New Channels — HTTP 404.
 - Excluded newly discovered GMTV (1080p) from New Channels — HTTP 404.
+- Excluded newly discovered HEi Now (1080p) from New Channels — HTTP 404.
 - Excluded newly discovered HomePlus from New Channels — HTTP 404.
 - Excluded newly discovered ICC plus (1080p) from New Channels — HTTP 404.
 - Excluded newly discovered Italianissimo (360p) [Not 24/7] from New Channels — HTTP 404.
 - Excluded newly discovered Kalika TV (576p) from New Channels — HTTP 404.
+- Excluded newly discovered La Granja TV (1080p) from New Channels — HTTP 404.
 - Excluded newly discovered La Voz del Tropico (480p) [Geo-blocked] from New Channels — HTTP 404.
-- Kept Memorias TV Film (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Kept Maimon TV Canal 3 (720p) [Not 24/7] in New Channels without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered Mix Hollywood (1080p) from New Channels — HTTP 404.
 - Excluded newly discovered Mosfilm Gold Collection (576p) from New Channels — HTTP 404.
 - Excluded newly discovered Patriot (720p) from New Channels — HTTP 404.
@@ -124,17 +123,17 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2026-12-12T23:15:38+06:00
+- Run timestamp: 2026-12-13T05:37:00+06:00
 - Validation status: PASS
-- M3U entries parsed: 4094
+- M3U entries parsed: 4091
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 4
+- Discovery entries missing a logo (left blank rather than using a placeholder): 1
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
 - First-time verified identities remain in New Channels; verified alternates for represented identities remain in New Backups.
 - Discovery does not promote new candidates into permanent groups or Backup.
-- New Channels entries in this run: 4
+- New Channels entries in this run: 2
 - New Backups entries in this run: 0
