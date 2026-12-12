@@ -337,7 +337,7 @@ def infer_genre(a,name):
  content=norm(str(a.get("tvg-content","")))
  group_text=(a.get("group-title") or "").strip().casefold()
  group_key=re.sub(r"[^a-z0-9]+","",group_text)
- group_parts=[re.sub(r"[^a-z0-9]+","",part) for part in re.split(r"[;,|/]+",group_text) if part.strip()]
+ group_parts=[re.sub(r"[^a-z0-9]+","",part) for part in re.split(r"[\\s;,|/]+",group_text) if part.strip()]
  text=f"{name} {a.get('tvg-name','')} {a.get('tvg-id','')} {a.get('channel-id','')}"
  movie=content in {"movie","movies","film","films"} or any(p in MOVIE_CATEGORY_PARTS for p in group_parts) or bool(MOVIE_NAME_RE.search(text))
  music=content in {"music","musics"} or any(p in MUSIC_CATEGORY_PARTS for p in group_parts) or bool(MUSIC_NAME_RE.search(text))

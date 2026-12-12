@@ -106,6 +106,12 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(target, "New Channels")
         self.assertIsNone(reason)
 
+    def test_infer_genre_recognizes_indian_and_international_movie_music_group_titles(self):
+        self.assertEqual(discovery.infer_genre({"group-title": "Indian Music"}, "Balle Balle"), "Music")
+        self.assertEqual(discovery.infer_genre({"group-title": "Indian Movies"}, "Bhojpuri Cinema"), "Movies")
+        self.assertEqual(discovery.infer_genre({"group-title": "International Music"}, "Radio"), "Music")
+        self.assertEqual(discovery.infer_genre({"group-title": "International Movies"}, "Cinema"), "Movies")
+
     def test_existing_primary_identity_routes_verified_alternate_to_new_backups(self):
         blocks = [
             ['#EXTINF:-1 tvg-id="primary.music.us" tvg-name="Primary Music" group-title="United States" tvg-content="Music",Primary Music', "https://example.org/primary.m3u8"],
