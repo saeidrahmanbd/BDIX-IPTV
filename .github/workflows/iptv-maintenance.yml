@@ -170,6 +170,20 @@ jobs:
         with: {node-version: '20'}
       - name: Install dependencies
         run: python -m pip install --disable-pip-version-check -r docs/requirements.txt
+      - name: Reconcile latest main before maintenance regression tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          EVENT_WORKFLOW_BLOB="$(git rev-parse "${GITHUB_SHA}:.github/workflows/iptv-maintenance.yml")"
+          CURRENT_WORKFLOW_BLOB="$(git rev-parse "FETCH_HEAD:.github/workflows/iptv-maintenance.yml")"
+          EVENT_GUARD_BLOB="$(git rev-parse "${GITHUB_SHA}:scripts/discovery_schedule_guard.py")"
+          CURRENT_GUARD_BLOB="$(git rev-parse "FETCH_HEAD:scripts/discovery_schedule_guard.py")"
+          if [[ "$EVENT_WORKFLOW_BLOB" != "$CURRENT_WORKFLOW_BLOB" || "$EVENT_GUARD_BLOB" != "$CURRENT_GUARD_BLOB" ]]; then
+            echo "::error::Superseded maintenance workflow or daily-guard definition; this queued run must not test or write stale code."
+            exit 78
+          fi
+          git reset --hard FETCH_HEAD
       - name: Validate playlist maintenance helpers
         run: |
           python -m py_compile \

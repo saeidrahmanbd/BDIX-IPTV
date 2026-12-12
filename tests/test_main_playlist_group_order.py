@@ -51,6 +51,13 @@ class MainPlaylistGroupOrderTests(unittest.TestCase):
         expected_populated = [group for group in EXPECTED if group in set(groups)]
         self.assertEqual(groups, expected_populated)
 
+    def test_maintenance_reconciles_latest_main_before_regression_tests(self):
+        workflow = (ROOT / ".github" / "workflows" / "iptv-maintenance.yml").read_text(encoding="utf-8")
+        reconcile = workflow.index("      - name: Reconcile latest main before maintenance regression tests")
+        normalize = workflow.index("      - name: Normalize both playlists before maintenance regression tests")
+        self.assertLess(reconcile, normalize)
+        self.assertIn("git reset --hard FETCH_HEAD", workflow[reconcile:normalize])
+
     def test_maintenance_runs_group_normalization_before_regression_tests(self):
         workflow = (ROOT / ".github" / "workflows" / "iptv-maintenance.yml").read_text(encoding="utf-8")
         normalize_step = workflow.index("      - name: Normalize both playlists before maintenance regression tests")
