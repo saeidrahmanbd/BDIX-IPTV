@@ -10088,5 +10088,10 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/A02CptP.png",
     "notes": "IPTV-org exact ID: MBCMax.sa IPTV-org public logo dataset Source page: https://i.imgur.com/A02CptP.png"
+  },
+  "International-Playlist.m3u|KaraokeChannel.il@SD|Karaoke Channel|logos/karaoke-channel-fc8d0a4ac46513a101ab.png": {
+    "status": "third_party_verified",
+    "source_url": "https://www.karaoketv.co.il/images/logo.png",
+    "notes": "IPTV-org exact ID: KaraokeChannel.il IPTV-org public logo dataset Source page: https://www.karaoketv.co.il/images/logo.png"
   }
 }

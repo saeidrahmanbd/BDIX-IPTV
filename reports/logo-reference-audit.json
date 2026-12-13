@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5647,
-  "all_explicitly_referenced_logo_files": 2967,
-  "runtime_referenced_logo_files": 2965,
-  "playlist_referenced_logo_files": 2882,
-  "apparently_unreferenced_by_any_text_file": 2680,
-  "apparently_unreferenced_by_runtime_sources": 2682,
+  "logo_image_files": 5648,
+  "all_explicitly_referenced_logo_files": 2969,
+  "runtime_referenced_logo_files": 2967,
+  "playlist_referenced_logo_files": 2880,
+  "apparently_unreferenced_by_any_text_file": 2679,
+  "apparently_unreferenced_by_runtime_sources": 2681,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -17505,6 +17505,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/karaoke-channel-fc8d0a4ac46513a101ab.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/karibena-5efc355713.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -17782,6 +17786,9 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/la-granja-tv-720p-19f40bd590.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/la-top-102-9-d8535e9176.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -17896,7 +17903,6 @@
       "scripts/migrate_external_logos_fixed.py"
     ],
     "logos/look-thoong-tv-2c41090ebcf122f4ded0.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -18986,7 +18992,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/my-cinema-europe-720p-d2e0976c4f.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/my-cinema.png": [
@@ -20100,7 +20105,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/pop-world-tv-720p-3faede8b6c.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/pop.png": [
@@ -22919,7 +22923,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tv-plus.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/tv-rodina-1f4bcd15a1f648008535.png": [
@@ -31408,6 +31411,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/karaoke-channel-fc8d0a4ac46513a101ab.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/karibena-5efc355713.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -31686,6 +31693,9 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/la-granja-tv-720p-19f40bd590.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/la-top-102-9-d8535e9176.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -31800,7 +31810,6 @@
       "scripts/migrate_external_logos_fixed.py"
     ],
     "logos/look-thoong-tv-2c41090ebcf122f4ded0.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -32893,7 +32902,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/my-cinema-europe-720p-d2e0976c4f.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/my-cinema.png": [
@@ -34012,7 +34020,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/pop-world-tv-720p-3faede8b6c.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/pop.png": [
@@ -36844,7 +36851,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tv-plus.png": [
-      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/tv-rodina-1f4bcd15a1f648008535.png": [
@@ -40264,7 +40270,6 @@
     "logos/kolkata-tv.png",
     "logos/kronehit-tv.png",
     "logos/kuriakos-kids-1080p.png",
-    "logos/la-granja-tv-720p-19f40bd590.png",
     "logos/la-kalle-1080p.png",
     "logos/life-style.png",
     "logos/lifetimemovies.png",
