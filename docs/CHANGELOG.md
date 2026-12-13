@@ -5,45 +5,33 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-12-11 — `IPTV-Playlist.m3u`
+### 2026-12-13 — `IPTV-Playlist.m3u`
 
-- New channel identities: **9**
+- New channel identities: **0**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **9 / 0**
+- Stream URLs added / removed: **1 / 0**
+- Backup URL updates: **0**
+- Logo reference changes: **0**
+- Replaced channel identities: **0**
+- Duplicate URL occurrences removed: **0**
+
+<!-- playlist-changelog:International-Playlist.m3u -->
+### 2026-12-13 — `International-Playlist.m3u`
+
+- New channel identities: **5**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **5 / 0**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- Filmazia (576p)
-- History TV18 HD (1080p) [Geo-blocked]
-- Kids Zone (720p)
-- Madani Channel English (720p)
-- Madani Channel Urdu (720p)
-- One Golf (720p)
-- Pickleball Now (720p) [Geo-blocked]
-- Zee Horror Nights (1080p)
-- Zodiak TV (1080p)
-
-<!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-13 — `International-Playlist.m3u`
-
-- New channel identities: **2**
-- Channel identities removed: **2**
-- Stream URLs added / removed: **2 / 3**
-- Backup URL updates: **0**
-- Logo reference changes: **4**
-- Replaced channel identities: **0**
-- Duplicate URL occurrences removed: **0**
-
-Added channel identities (up to 10):
-- LaPuraCrema Television (1080p)
-- Maimon TV Canal 3 (720p) [Not 24/7]
-
-Removed channel identities (up to 10):
-- TV Exitos
-- Duronto TV
+- FreeTV Movies Feel Good
+- HBO 2 Central Europe HD (1080p) [Geo-blocked]
+- HBO 3 Central Europe HD (1080p) [Geo-blocked]
+- HBO Central Europe HD (1080p) [Geo-blocked]
+- MBC Max (1080p)
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
