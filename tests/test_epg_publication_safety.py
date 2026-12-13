@@ -145,7 +145,9 @@ class EPGPublicationSafetyTests(unittest.TestCase):
     def test_refresh_rejects_candidates_when_epg_inputs_change_during_build(self):
         refresh = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
         self.assertIn('CURRENT_MAIN_SHA="$(git rev-parse origin/main)"', refresh)
-        self.assertIn('git diff --name-only "${GITHUB_SHA}..${CURRENT_MAIN_SHA}"', refresh)
+        self.assertIn('BUILD_BASE_SHA="${EPG_BUILD_BASE_SHA:-$GITHUB_SHA}"', refresh)
+        self.assertIn('git diff --name-only "$BUILD_BASE_SHA..${CURRENT_MAIN_SHA}"', refresh)
+        self.assertIn('git reset --hard "$CURRENT_MAIN_SHA"', refresh)
         self.assertIn("EPG input code/config changed while this candidate was being built", refresh)
 
     def test_epg_scope_is_limited_to_primary_playlist_everywhere(self):
