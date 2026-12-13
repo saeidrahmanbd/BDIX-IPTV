@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-12T23:43:56+00:00**
+Generated: **2026-12-13T00:08:03+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **4a2a8a1e8b7592822f5e99538ed519631f2f5495fa30a90e809f465a2ee1a07d**
-- International-Playlist.m3u SHA-256: **87c5b1ee3e9225bdcc3f1a9c6cc17319da784b2f17a335f7a1daefb8e75b8893**
+- International-Playlist.m3u SHA-256: **e6576cbda76fe6a123f3063b002d2cc749abea41880906d7ed07d985f92f07be**
 
 ## Summary
 
@@ -2020,6 +2020,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Songdew TV | songdew-tv.png | Indian Music |
 | International-Playlist.m3u | Ultimate TV | ultimate-tv.png | Indian Music |
 | International-Playlist.m3u | Vaanavil TV | vaanavil-tv.png | Indian Music |
+| International-Playlist.m3u | Channel Y | channel-y-6ae6f1983c5d70e277de.png | Indian Music |
 | International-Playlist.m3u | Al Wafa Tarim TV | al-wafa-tarim-tv-1751aa129e150565dedc.png | Indonesia |
 | International-Playlist.m3u | Kawanua TV | kawanua-tv-720p-c2ddafde8d.png | Indonesia |
 | International-Playlist.m3u | Lingkar TV | verified-lingkar-tv-4df413ebfc.png | Indonesia |
@@ -2457,7 +2458,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Tra Vinh TV | verified-tra-vinh-tv-1080p-549e4e27d4.png | Vietnam |
 | International-Playlist.m3u | Vinh Long TV 3 | vinh-long-tv-3-31bea4254b.png | Vietnam |
 | International-Playlist.m3u | Pasand TV | pasand-tv.png | Review |
-| International-Playlist.m3u | Channel Y | channel-y-6ae6f1983c5d70e277de.png | Review |
 | International-Playlist.m3u | Music Information Channel | music-information-channel-720p.png | Review |
 | International-Playlist.m3u | Tv Carigso | tv-carigso-ecb6aadbb964b9acf232.png | Review |
 | International-Playlist.m3u | Canal+ Action Europe Magyar | canal-plus-action-europe-magyar-f9ffc6ff7ad51470b031.png | Review |

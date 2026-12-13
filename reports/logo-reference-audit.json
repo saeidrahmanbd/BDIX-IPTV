@@ -16960,7 +16960,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/lapuracrema-television.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/latina.png": [
       "International-Playlist.m3u",
@@ -18076,6 +18077,7 @@
     ],
     "logos/maimon-tv-canal-3-022efdea1e.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/maincast-cybersport-0b6e1be6a1932f909cbf.png": [
@@ -22863,7 +22865,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tv-exitos-a7aac8d99c.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tv-johaniter-30060a15cbcdc7b5d166.png": [
@@ -30834,7 +30835,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/lapuracrema-television.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/latina.png": [
       "International-Playlist.m3u",
@@ -31954,6 +31956,7 @@
     ],
     "logos/maimon-tv-canal-3-022efdea1e.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/maincast-cybersport-0b6e1be6a1932f909cbf.png": [
@@ -36761,7 +36764,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tv-exitos-a7aac8d99c.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tv-johaniter-30060a15cbcdc7b5d166.png": [
