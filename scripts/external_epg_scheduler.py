@@ -124,7 +124,7 @@ def publication_is_fresh(fetch_text=fetch_raw, fetch_json=None, now=None) -> boo
             if not isinstance(metadata, dict) or int(metadata.get("size") or 0) <= 0:
                 return False
         return True
-    except (OSError, RuntimeError, ValueError, TypeError):
+    except (OSError, ValueError, TypeError):
         return False
 
 
