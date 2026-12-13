@@ -27,20 +27,23 @@ Added channel identities (up to 10):
 - Zodiak TV (1080p)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-12 — `International-Playlist.m3u`
+### 2026-12-13 — `International-Playlist.m3u`
 
-- New channel identities: **0**
-- Channel identities removed: **4**
-- Stream URLs added / removed: **0 / 5**
+- New channel identities: **2**
+- Channel identities removed: **2**
+- Stream URLs added / removed: **2 / 3**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **4**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
+Added channel identities (up to 10):
+- LaPuraCrema Television (1080p)
+- Maimon TV Canal 3 (720p) [Not 24/7]
+
 Removed channel identities (up to 10):
-- Red Bull TV
-- La Granja TV
-- HEi Now
+- TV Exitos
+- Duronto TV
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
