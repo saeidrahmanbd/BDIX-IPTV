@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-12-13T16:00:50+06:00** (Asia/Dhaka)
+Generated: **2026-12-14T05:27:18+06:00** (Asia/Dhaka)
 
 - Sources: Bangladesh + India + Pakistan iptv-org country feeds
 - **Discovery scope: Bangladesh, India and Pakistan. Candidate country must resolve from corroborated ID, source-feed and declared-country evidence; conflicting or unresolved country evidence is held out of automatic queues.**
@@ -12,8 +12,8 @@ Generated: **2026-12-13T16:00:50+06:00** (Asia/Dhaka)
 - Country-group threshold: **5** legitimate primary identities
 - Only new candidates are appended to the two discovery queues; every existing playlist entry remains unchanged.
 - New channels: **0**
-- New backups: **3**
-- Rejected/held candidates: **958**
+- New backups: **2**
+- Rejected/held candidates: **959**
 - Country metadata, channel IDs, language and logos are advisory at this stage; retain uncertain values for owner review and repair later.
 
 ## Rejection reasons
@@ -28,7 +28,7 @@ Generated: **2026-12-13T16:00:50+06:00** (Asia/Dhaka)
 - channel country NL is outside Bangladesh/India/Pakistan: 3
 - channel has mixed or ambiguous genre signals: 2
 - duplicate channel identity already staged in a discovery queue: 2
-- duplicate stream URL: 298
+- duplicate stream URL: 299
 - genre is not positively verified as an eligible category: 82
 - known Indian prohibited MH One Prime channel is prohibited: 1
 - known Indian prohibited brand/category is prohibited: 9
@@ -46,7 +46,6 @@ Generated: **2026-12-13T16:00:50+06:00** (Asia/Dhaka)
 ## New Backups
 
 - T Sports (1080p) (source feed: Bangladesh) — https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
-- B4U Bhojpuri Plus (576p) [Geo-blocked] (source feed: India) — https://b4u-bhojpuri.cdn.runn.tv/master.m3u8
 - FashionTV (India) (576p) (source feed: India) — https://fta.ektv.in/live/144/144_0.m3u8
 
 ## Existing queue-role corrections
@@ -55,36 +54,34 @@ Generated: **2026-12-13T16:00:50+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-12-13T16:00:51+06:00
+- Run timestamp: 2026-12-14T05:27:19+06:00
 - Mode: iptv
-- New discovery entries probed: 3
+- New discovery entries probed: 2
 - Verified live media responses: 0
 - Verified first-time identities retained in New Channels: 0
 - Verified alternate streams retained in New Backups: 0
 - Inconclusive candidates retained for manual review: 0
 - Inconclusive new International candidates excluded from automatic queues: 0
-- Unverified backup streams moved to Review: 1
+- Unverified backup streams moved to Review: 0
 - Definitively dead new candidates removed: 2
 - Duplicate newly discovered stream entries removed: 0
 - Existing country groups changed by discovery: 0
 - Logo references localized to authentic repository assets: 0
 - Candidates excluded without authentic local logos: 0
-- Candidates retained without authentic local logos (no placeholder used): 1
+- Candidates retained without authentic local logos (no placeholder used): 0
 
 ### Stream probe details
 - Removed newly discovered T Sports (1080p) from New Backups — HTTP 404.
-- Moved unverified alternate stream B4U Bhojpuri Plus (576p) [Geo-blocked] from New Backups to Review — probe was inconclusive (HTTP 403; access/availability could not be confirmed).
-- Kept B4U Bhojpuri Plus (576p) [Geo-blocked] in New Backups without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered FashionTV (India) (576p) from New Backups — HTTP 404.
 
 ## Final validation
 
-- Run timestamp: 2026-12-13T16:00:51+06:00
+- Run timestamp: 2026-12-14T05:27:19+06:00
 - Validation status: PASS
-- New manual-review candidates retained: 1
+- New manual-review candidates retained: 0
 - New malformed EXTINF/URL pairs: 0
 - New duplicate stream URL occurrences: 0
-- New candidates missing an authentic local logo: 1 (warning only)
+- New candidates missing an authentic local logo: 0 (warning only)
 - New candidates with non-local logo references: 0 (warning only)
 - New candidates with country metadata requiring manual review: 0 (warning only)
 - New candidates outside New Channels/New Backups or approved Review holds: 0
