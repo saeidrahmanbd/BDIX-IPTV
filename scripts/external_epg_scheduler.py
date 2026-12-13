@@ -82,7 +82,7 @@ def fetch_raw(path: str) -> str:
     request = Request(url, headers={"User-Agent": "bdix-iptv-independent-epg-scheduler"})
     try:
         with urlopen(request, timeout=45) as response:
-            return response.read().decode("utf-8-sig")
+            return response.read().decode("utf-8")
     except (HTTPError, URLError, UnicodeError) as exc:
         raise RuntimeError(f"Could not read published file {path}: {exc}") from exc
 
