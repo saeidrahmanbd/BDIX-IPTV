@@ -61,6 +61,15 @@ class EPGRefreshNeededTests(unittest.TestCase):
         self.assertIn("workflow_dispatch:", workflow)
         self.assertIn("--max-age-hours 8", workflow)
 
+    def test_queued_refresh_rebases_to_latest_main_before_building(self):
+        workflow = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
+        self.assertIn('git reset --hard "$CURRENT_MAIN_SHA"', workflow)
+        self.assertIn('EPG_BUILD_BASE_SHA=', workflow)
+        self.assertIn('BUILD_BASE_SHA="${EPG_BUILD_BASE_SHA:-$GITHUB_SHA}"', workflow)
+        self.assertIn('git diff --quiet "${GITHUB_SHA}" "$CURRENT_MAIN_SHA" -- .github/workflows/epg-refresh.yml', workflow)
+        initial_guard = workflow.split("Skip superseded queued EPG refresh", 1)[1].split("uses: actions/setup-python", 1)[0]
+        self.assertNotIn("reports/epg-channel-mapping\\.csv", initial_guard)
+
     def test_fresh_current_guide_skips_duplicate_refresh(self):
         skip, reasons = assess_freshness(self.root, now=self.now, max_age_hours=8)
         self.assertTrue(skip, reasons)
