@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T00:18:51+00:00",
+  "generated": "2026-12-13T10:09:21+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -1225,7 +1225,8 @@
     "b4ubhojpuri": {
       "names": [
         "B4U Bhojpuri",
-        "B4U Bhojpuri Plus"
+        "B4U Bhojpuri Plus",
+        "B4U Bhojpuri Plus (576p) [Geo-blocked]"
       ],
       "ids": [
         "b4ubhojpuri.in@plus",
@@ -1236,8 +1237,8 @@
         "Indian Movies",
         "Review"
       ],
-      "streams": 4,
-      "primary": 3,
+      "streams": 5,
+      "primary": 4,
       "backup": 1
     },
     "b4ukadak": {

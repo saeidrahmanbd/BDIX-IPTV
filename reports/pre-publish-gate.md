@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-13T00:17:32+00:00**
-Source playlist SHA-256: **4a2a8a1e8b7592822f5e99538ed519631f2f5495fa30a90e809f465a2ee1a07d**
+Generated: **2026-12-13T10:08:07+00:00**
+Source playlist SHA-256: **bab37e58c2238738cc7550f70274b2c9af9d2fef2c3e38208e547782a0cce667**
 
 Status: **PASS**
 
-- Current entries: **1650**
+- Current entries: **1651**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,10 +27,10 @@ Status: **PASS**
 - Orphan Backup entries: **1**
 - Active rows with incomplete required metadata: **1**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **0**
-- Raw resolution/geoblock name tags: **0**
+- Entries missing tvg-language: **1**
+- Raw resolution/geoblock name tags: **1**
 - Missing logos in active groups: **1**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **1**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
@@ -59,6 +59,8 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 - orphan Backup entries awaiting owner review: 1
 - active entries with incomplete identity/country/logo metadata: 1
+- entries missing tvg-language: 1
+- raw resolution/geoblock tags in channel names: 1
 - missing logos: 1
 - New queue candidates pending owner review: 5
 
@@ -66,7 +68,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-None.
+- **B4U Bhojpuri Plus (576p) [Geo-blocked]**
 
 ## Metadata conflicts
 
@@ -74,7 +76,7 @@ None.
 
 ## Raw name tags
 
-None.
+- **B4U Bhojpuri Plus (576p) [Geo-blocked]** — Review
 
 ## Queue validation
 

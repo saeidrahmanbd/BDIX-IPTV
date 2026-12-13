@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-13T00:18:51+00:00**
-IPTV-Playlist.m3u SHA-256: **4a2a8a1e8b7592822f5e99538ed519631f2f5495fa30a90e809f465a2ee1a07d**
+Generated: **2026-12-13T10:09:21+00:00**
+IPTV-Playlist.m3u SHA-256: **bab37e58c2238738cc7550f70274b2c9af9d2fef2c3e38208e547782a0cce667**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -22,9 +22,9 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1650 |
-| Reachable | 1439 |
-| Failed this check | 211 |
+| Streams tested | 1651 |
+| Reachable | 1431 |
+| Failed this check | 220 |
 | Persistent failures (3+ consecutive) | 79 |
 
 ### Persistent failures
@@ -34,7 +34,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Nagorik TV** — Backup — consecutive failed days: **3** — HTTP 404
 - **Nagorik TV** — Bangladesh — consecutive failed days: **3** — HTTP 404
 - **Jalsha Movies** — Indian Bangla — consecutive failed days: **3** — HTTP 404
-- **Citi Channel Online** — Indian Entertainment — consecutive failed days: **3** — HTTP 404
+- **Citi Channel Online** — Indian Entertainment — consecutive failed days: **3** — 206
 - **8XM** — Review — consecutive failed days: **14** — HTTP 404
 - **A Sports** — Review — consecutive failed days: **5** — HTTP 404
 - **AMN TV** — Review — consecutive failed days: **17** — HTTP 404

@@ -1,27 +1,27 @@
 # IPTV Playlist Audit
-Generated: **2026-12-13T00:17:31.508683+00:00**
-Source playlist SHA-256: **4a2a8a1e8b7592822f5e99538ed519631f2f5495fa30a90e809f465a2ee1a07d**
+Generated: **2026-12-13T10:08:06.703586+00:00**
+Source playlist SHA-256: **bab37e58c2238738cc7550f70274b2c9af9d2fef2c3e38208e547782a0cce667**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1650**
+- Playlist entries: **1651**
 - Unique channel IDs: **1086**
-- IDs with multiple streams: **288**
+- IDs with multiple streams: **289**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **1**
-- Cross-queue same-ID name variants (review): **0**
+- Cross-queue same-ID name variants (review): **1**
 - Cross-queue normalized-name/different-ID groups (review): **15**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **1**
+- Logo exceptions requiring repair: **2**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1650**
+- Logo references checked: **1651**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **9**
 - Primary channel-number collisions: **0**
@@ -66,7 +66,7 @@ Canonical registry matches the permanent IPTV category order.
 
 These diagnostics include canonical and review groups. Name/ID differences can be legitimate; this section does not merge identities, remove entries, or print stream URLs.
 
-No same-ID label variants found across groups.
+- Same ID b4ubhojpuri.in@plus: B4U Bhojpuri Plus [Review]; B4U Bhojpuri Plus (576p) [Geo-blocked] [Review]
 
 - Same normalized name: ATN Bangla [atnbangla.bd] (Bangladesh); ATN Bangla [atnbangla.bd] (Review); ATN Bangla [atnbangla.bd@sd] (Review)
 - Same normalized name: Balle Balle [balleballe.in@hd] (Indian Music); Balle Balle [balleballe.in@sd] (Backup); Balle Balle [balleballe.in@sd] (Indian Music)
@@ -184,6 +184,9 @@ No same-ID label variants found across groups.
 - ATN News — Review — https://tvsen6.aynaott.com/da6WMXAk/index.m3u8
 - ATN News — Review — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnws-sg.stream/tracks-v1a1/mono.m3u8
 - ATN News — Review — https://iptv-proxy.ahmed-bd-org.workers.dev/atn-news/index.m3u8
+### b4ubhojpuri.in@plus (2 streams)
+- B4U Bhojpuri Plus — Review — https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8
+- B4U Bhojpuri Plus (576p) [Geo-blocked] — Review — https://b4u-bhojpuri.cdn.runn.tv/master.m3u8
 ### b4ubhojpuri.in@sd (3 streams)
 - B4U Bhojpuri — Indian Movies — https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8
 - B4U Bhojpuri — Backup — https://fta.ektv.in/live/174/master.m3u8
@@ -1376,13 +1379,14 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
 - **Heritage+** [custom.heritage] — Documentaries — missing — (missing logo reference)
+- **B4U Bhojpuri Plus (576p) [Geo-blocked]** [b4ubhojpuri.in@plus] — Review — missing — (missing logo reference)
 
 ## Missing Logos in Discovery Queues
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **1**
+- missing: **2**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
