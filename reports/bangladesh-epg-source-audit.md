@@ -1,10 +1,10 @@
 # Bangladesh EPG Source Audit
 
-Generated: **2026-12-13T06:20:52+00:00**
+Generated: **2026-12-13T11:15:06+00:00**
 
 - Active Bangladesh playlist identities: **71**
 - Identities with a retained source mapping: **5**
-- Identities with usable current/future schedules: **2**
+- Identities with usable current/future schedules: **4**
 - Identities without a source mapping: **66**
 
 This report distinguishes a feed's overall channel count from an exact/explicit match to a Bangladesh playlist identity. Source availability alone does not count as Bangladesh coverage.
@@ -15,14 +15,15 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 | Source label | Matched Bangladesh IDs | IDs with usable current/future schedules | Source health | Error / note |
 |---|---:|---:|---|---|
 | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | OK | - |
+| iptv-org/epg (targeted build-time guide) | 2 | 2 | OK | - |
 | Maasranga official weekly grid (undated) | 1 | 1 | OK | - |
 
 ## Bangladesh-relevant source health
 
 | Status | Source | Source channel IDs | Source IDs with current/future programmes | Eligible programme rows | Error / note |
 |---|---|---:|---:|---:|---|
-| FAILED | RTV official daily schedule (Bangladesh) | 0 | 0 | 0 | Could not obtain a current official RTV schedule over verified HTTPS (rtvbd.tv/schedule.php: no valid weekday programme slots; rtvonline.com: no daily schedule article link; rtvonline.com: no daily schedule article link; |
-| OK | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | 73 | - |
+| FAILED | RTV official daily schedule (Bangladesh) | 0 | 0 | 0 | Could not obtain a current official RTV schedule over verified HTTPS (rtvbd.tv/schedule.php: HTTPError: Not Found; rtvonline.com: no daily schedule article link; rtvonline.com: no daily schedule article link; rtvonline.c |
+| OK | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | 66 | - |
 | FAILED | M3U4U XMLTV (private Actions secret) | 0 | 0 | 0 | details suppressed for private source |
 
 ## Unmapped Bangladesh identities
