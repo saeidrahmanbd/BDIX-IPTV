@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-13T10:12:52+00:00**
+Generated: **2026-12-13T10:21:29+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **dc2d8ef5a7d359aa20a3d086a8249bca0b538bbf899f5d276f18b769d60f16ff**
-- International-Playlist.m3u SHA-256: **36cfd7dcbad9db23c8a86d8f7190b8ac7752dd6f5abb1e8c8fffef3689710c14**
+- IPTV-Playlist.m3u SHA-256: **92bec78802770392ed12ffdc130fb9980cd1fa07a7d6867a50295c054454a13f**
+- International-Playlist.m3u SHA-256: **a814071e63758142b81112b0fcb41d2769be9db3e9a1819cbad171b2e4084c28**
 
 ## Summary
 
@@ -167,7 +167,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | ryan-and-friends-a5fae48e0c.png | 512×63 | yes |
 | sa-tv.png | 187×53 | yes |
 | salam-bangla.png | 100×59 | yes |
-| songtv-russia-53ffc24d1b.png | 141×30 | no |
+| songtv-russia-53ffc24d1b.png | 141×30 | yes |
 | sport-3-be6e1e361e.png | 325×60 | no |
 | sport-4-19a83fa7a4.png | 329×60 | no |
 | sports-grid.png | 141×42 | yes |

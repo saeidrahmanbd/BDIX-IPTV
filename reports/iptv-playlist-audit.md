@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-13T10:08:06.703586+00:00**
-Source playlist SHA-256: **bab37e58c2238738cc7550f70274b2c9af9d2fef2c3e38208e547782a0cce667**
+Generated: **2026-12-13T10:21:30.523001+00:00**
+Source playlist SHA-256: **92bec78802770392ed12ffdc130fb9980cd1fa07a7d6867a50295c054454a13f**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -16,9 +16,9 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Cross-queue same-ID name variants (review): **1**
 - Cross-queue normalized-name/different-ID groups (review): **15**
 - Cross-country backup collisions: **0**
-- IDs with multiple logo references: **1**
+- IDs with multiple logo references: **2**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **2**
+- Logo exceptions requiring repair: **1**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1651**
@@ -1371,7 +1371,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1649**
+- Healthy/local references: **1650**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1379,14 +1379,13 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
 - **Heritage+** [custom.heritage] — Documentaries — missing — (missing logo reference)
-- **B4U Bhojpuri Plus (576p) [Geo-blocked]** [b4ubhojpuri.in@plus] — Review — missing — (missing logo reference)
 
 ## Missing Logos in Discovery Queues
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **2**
+- missing: **1**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

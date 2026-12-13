@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-13T10:08:07+00:00**
-Source playlist SHA-256: **bab37e58c2238738cc7550f70274b2c9af9d2fef2c3e38208e547782a0cce667**
+Generated: **2026-12-13T10:21:31+00:00**
+Source playlist SHA-256: **92bec78802770392ed12ffdc130fb9980cd1fa07a7d6867a50295c054454a13f**
 
 Status: **PASS**
 
@@ -30,7 +30,7 @@ Status: **PASS**
 - Entries missing tvg-language: **1**
 - Raw resolution/geoblock name tags: **1**
 - Missing logos in active groups: **1**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **1**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
@@ -68,7 +68,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-- **B4U Bhojpuri Plus (576p) [Geo-blocked]**
+None.
 
 ## Metadata conflicts
 

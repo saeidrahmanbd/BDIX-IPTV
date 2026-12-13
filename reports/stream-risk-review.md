@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-13T10:09:21+00:00**
-IPTV-Playlist.m3u SHA-256: **bab37e58c2238738cc7550f70274b2c9af9d2fef2c3e38208e547782a0cce667**
+Generated: **2026-12-13T10:23:09+00:00**
+IPTV-Playlist.m3u SHA-256: **92bec78802770392ed12ffdc130fb9980cd1fa07a7d6867a50295c054454a13f**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1651 |
-| Reachable | 1431 |
-| Failed this check | 220 |
+| Reachable | 1394 |
+| Failed this check | 257 |
 | Persistent failures (3+ consecutive) | 79 |
 
 ### Persistent failures
@@ -61,7 +61,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Channel 1** — Review — consecutive failed days: **5** — HTTP 404
 - **Channel 24** — Review — consecutive failed days: **5** — HTTP 404
 - **Channel 52** — Review — consecutive failed days: **9** — HTTP 404
-- **Channel 52** — Review — consecutive failed days: **5** — HTTP 404
+- **Channel 52** — Review — consecutive failed days: **5** — Timeout
 - **Channel I** — Review — consecutive failed days: **5** — HTTP 404
 - **DBC News** — Review — consecutive failed days: **5** — HTTP 404
 - **DD Girnar** — Review — consecutive failed days: **6** — HTTP 404
@@ -95,7 +95,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Only Music** — Review — consecutive failed days: **13** — HTTP 404
 - **RTV** — Review — consecutive failed days: **5** — HTTP 404
 - **Red Bull TV** — Review — consecutive failed days: **4** — HTTP 404
-- **Rupashi Bangla TV** — Review — consecutive failed days: **5** — HTTP 404
+- **Rupashi Bangla TV** — Review — consecutive failed days: **5** — Timeout
 - **SA TV** — Review — consecutive failed days: **5** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **5** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **5** — HTTP 404
