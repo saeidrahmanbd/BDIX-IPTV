@@ -8148,10 +8148,14 @@ http://141.94.193.53/HBO3_HD/index.m3u8
 http://141.94.193.53/HBO_HD/index.m3u8
 #EXTINF:-1 tvg-id="iHypnosisTV.uk@SD" tvg-name="iHypnosis TV (360p)" tvg-country="GB" channel-id="iHypnosisTV.uk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ihypnosis-tv-bfc59eddc7a2ceaadcde.png" group-title="New Channels" tvg-content="Music",iHypnosis TV (360p)
 https://tv.ihypnosis.org.uk/live/index.m3u8
+#EXTINF:-1 tvg-id="KaraokeChannel.il@SD" tvg-name="Karaoke Channel" tvg-country="IL" channel-id="KaraokeChannel.il@SD" group-title="New Channels" tvg-content="Music",Karaoke Channel
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="KCM.sg@SD" tvg-name="KCM" tvg-country="SG" channel-id="KCM.sg@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kcm-14b4e9cf80ebb33b7fbe.png" group-title="New Channels" tvg-content="Movies",KCM
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 #EXTINF:-1 tvg-id="Kinoman.ru@SD" tvg-name="Kinoman (576p)" tvg-country="RU" channel-id="Kinoman.ru@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kinoman-93efa0de1ebfafffddac.png" group-title="New Channels" tvg-content="Movies",Kinoman (576p)
 http://185.121.1.163:8083/Kinoman/index.m3u8
+#EXTINF:-1 tvg-id="LaGranjaTV.cl@SD" tvg-name="La Granja TV (1080p)" tvg-country="CL" channel-id="LaGranjaTV.cl@SD" group-title="New Channels" tvg-content="Music",La Granja TV (1080p)
+https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
 #EXTINF:-1 tvg-id="LaPuraCremaTelevision.ve@SD" tvg-name="LaPuraCrema Television (1080p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/lapuracrema-television.png" tvg-country="VE" channel-id="LaPuraCremaTelevision.ve@SD" group-title="New Channels" tvg-content="Music",LaPuraCrema Television (1080p)
 https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
 #EXTINF:-1 tvg-id="MaimonTVCanal3.do@SD" tvg-name="Maimon TV Canal 3 (720p) [Not 24/7]" tvg-country="DO" channel-id="MaimonTVCanal3.do@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/maimon-tv-canal-3-022efdea1e.png" group-title="New Channels" tvg-content="Music",Maimon TV Canal 3 (720p) [Not 24/7]

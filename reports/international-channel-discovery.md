@@ -1,13 +1,13 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-13T16:01:16+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-14T05:36:48+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12103
-- Existing playlist records: 4088
+- Existing playlist records: 4093
 - Existing stream blocks preserved byte-for-byte and in their original relative order.
-- Exact source URLs already in playlist: 2286
+- Exact source URLs already in playlist: 2291
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 81
+- New eligible source records after URL/policy filtering: 76
 New International discovery accepts only clearly identified Movies and Music channels from any verified country. First-time eligible identities enter New Channels; verified alternate streams for represented identities enter New Backups. News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. No automatic promotion occurs; existing permanent, Review and Backup rows remain unchanged.
 - Verified first-time identities are staged only in New Channels; verified alternates for represented identities are staged only in New Backups.
 - No new candidate is automatically promoted into a permanent group or Backup.
@@ -24,13 +24,8 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - **Film & Arts (1080p)** — New Channels — AR — http://15.204.246.24:8080/FilmArtsHD/index.m3u8
 - **Film Mania Romania (480p)** — New Channels — HU — https://live.colatvromania.com/filmmania/manifest
 - **FilmUA Live** — New Channels — UA — https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
-- **FreeTV Movies Feel Good** — New Channels — IL — https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
-- **HBO 2 Central Europe HD (1080p) [Geo-blocked]** — New Channels — HU — http://141.94.193.53/HBO2_HD/index.m3u8
-- **HBO 3 Central Europe HD (1080p) [Geo-blocked]** — New Channels — HU — http://141.94.193.53/HBO3_HD/index.m3u8
-- **HBO Central Europe HD (1080p) [Geo-blocked]** — New Channels — HU — http://141.94.193.53/HBO_HD/index.m3u8
 - **HomePlus** — New Channels — IR — https://homeplushls.wns.live/hls/stream.m3u8
 - **ICC plus (1080p)** — New Channels — US — https://icchls.wns.live/hls/stream.m3u8
-- **MBC Max (1080p)** — New Channels — SA — http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
 - **Mix Hollywood (1080p)** — New Channels — EG — https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
 - **Mosfilm Gold Collection (576p)** — New Channels — RU — http://31.222.235.15/mosfilm/index.m3u8
 - **Patriot (720p)** — New Channels — RU — https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
@@ -43,6 +38,11 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - **D Music (1280p) [Not 24/7]** — New Channels — KH — http://43.252.18.195:5080/live/streams/WCVNews.playlist.m3u8
 - **Farra Play (576p)** — New Channels — PY — https://stream.farra.com.py/live/farra_low.m3u8
 - **GMTV (1080p)** — New Channels — US — https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341
+- **HEi Now (1080p)** — New Channels — PY — https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion
+- **Italianissimo (360p) [Not 24/7]** — New Channels — VE — https://vcp.myplaytv.com/italianissimo/italianissimo/playlist.m3u8
+- **Karaoke Channel** — New Channels — IL — https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
+- **La Granja TV (1080p)** — New Channels — CL — https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
+- **La Voz del Tropico (480p) [Geo-blocked]** — New Channels — DO — https://ss2.tvrdomi.com:1936/lavozdeltropico/lavozdeltropico/playlist.m3u8
 
 ## New Backups
 
@@ -75,21 +75,21 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2026-12-13T16:01:26+06:00
+- Run timestamp: 2026-12-14T05:36:59+06:00
 - Mode: international
 - New discovery entries probed: 29
-- Verified live media responses: 5
-- Verified first-time identities retained in New Channels: 5
+- Verified live media responses: 2
+- Verified first-time identities retained in New Channels: 2
 - Verified alternate streams retained in New Backups: 0
 - Inconclusive candidates retained for manual review: 0
 - Inconclusive new International candidates excluded from automatic queues: 6
 - Unverified backup streams moved to Review: 0
-- Definitively dead new candidates removed: 18
+- Definitively dead new candidates removed: 21
 - Duplicate newly discovered stream entries removed: 0
 - Existing country groups changed by discovery: 0
 - Logo references localized to authentic repository assets: 0
 - Candidates excluded without authentic local logos: 0
-- Candidates retained without authentic local logos (no placeholder used): 5
+- Candidates retained without authentic local logos (no placeholder used): 2
 
 ### Stream probe details
 - Excluded newly discovered AMC Latin America (1080p) from New Channels — HTTP 404.
@@ -104,14 +104,14 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Excluded newly discovered Film & Arts (1080p) from New Channels — HTTP 404.
 - Excluded inconclusive International candidate Film Mania Romania (480p) from New Channels — HTTP 429; access/availability could not be confirmed; no manual-review queue.
 - Excluded newly discovered FilmUA Live from New Channels — HTTP 404.
-- Kept FreeTV Movies Feel Good in New Channels without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered GMTV (1080p) from New Channels — HTTP 404.
-- Kept HBO 2 Central Europe HD (1080p) [Geo-blocked] in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept HBO 3 Central Europe HD (1080p) [Geo-blocked] in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept HBO Central Europe HD (1080p) [Geo-blocked] in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded newly discovered HEi Now (1080p) from New Channels — HTTP 404.
 - Excluded newly discovered HomePlus from New Channels — HTTP 404.
 - Excluded newly discovered ICC plus (1080p) from New Channels — HTTP 404.
-- Kept MBC Max (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded newly discovered Italianissimo (360p) [Not 24/7] from New Channels — HTTP 404.
+- Kept Karaoke Channel in New Channels without tvg-logo — no authentic local repository asset was available.
+- Kept La Granja TV (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded newly discovered La Voz del Tropico (480p) [Geo-blocked] from New Channels — HTTP 404.
 - Excluded newly discovered Mix Hollywood (1080p) from New Channels — HTTP 404.
 - Excluded newly discovered Mosfilm Gold Collection (576p) from New Channels — HTTP 404.
 - Excluded newly discovered Patriot (720p) from New Channels — HTTP 404.
@@ -124,17 +124,17 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2026-12-13T16:01:27+06:00
+- Run timestamp: 2026-12-14T05:37:00+06:00
 - Validation status: PASS
-- M3U entries parsed: 4093
+- M3U entries parsed: 4095
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
-- Discovery entries missing a logo (left blank rather than using a placeholder): 5
+- Discovery entries missing a logo (left blank rather than using a placeholder): 2
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
 - First-time verified identities remain in New Channels; verified alternates for represented identities remain in New Backups.
 - Discovery does not promote new candidates into permanent groups or Backup.
-- New Channels entries in this run: 5
+- New Channels entries in this run: 2
 - New Backups entries in this run: 0
