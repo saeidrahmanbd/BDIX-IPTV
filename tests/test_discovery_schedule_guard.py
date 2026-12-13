@@ -14,7 +14,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
     def setUp(self):
         self.today = date(2026, 11, 7)
 
-    def test_epg_publication_requires_current_fingerprints_for_both_playlists(self):
+    def test_epg_publication_requires_current_iptv_fingerprint_only(self):
         import hashlib
         import tempfile
         with tempfile.TemporaryDirectory() as directory:
@@ -22,21 +22,24 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             (root / "reports").mkdir()
             (root / "epg").mkdir()
             iptv = b"#EXTM3U\\niptv"
-            international = b"#EXTM3U\\ninternational"
             (root / "IPTV-Playlist.m3u").write_bytes(iptv)
-            (root / "International-Playlist.m3u").write_bytes(international)
             (root / "epg" / "epg.xml").write_text("<tv><channel id='x'/></tv>", encoding="utf-8")
             report = "\\n".join([
                 "Generated: **2026-11-29T07:40:27+00:00**",
                 f"IPTV-Playlist.m3u SHA-256: **{hashlib.sha256(iptv).hexdigest()}**",
-                f"International-Playlist.m3u SHA-256: **{hashlib.sha256(international).hexdigest()}**",
             ])
             (root / "reports" / "epg-playlist-audit.md").write_text(report, encoding="utf-8")
             (root / "reports" / "epg-publish-freshness.md").write_text(
                 "Checked: **2026-11-29T07:40:27+00:00**\\nStatus: **PASS**", encoding="utf-8"
             )
+
+            # International playlist is neither required nor part of EPG freshness.
             self.assertTrue(guard.epg_publication_matches_inputs(root, date(2026, 11, 29)))
-            (root / "International-Playlist.m3u").write_bytes(international + b"\\nchanged")
+            (root / "International-Playlist.m3u").write_bytes(b"#EXTM3U\\nchanged")
+            self.assertTrue(guard.epg_publication_matches_inputs(root, date(2026, 11, 29)))
+
+            # The primary IPTV playlist remains strictly fingerprint-protected.
+            (root / "IPTV-Playlist.m3u").write_bytes(iptv + b"\\nchanged")
             self.assertFalse(guard.epg_publication_matches_inputs(root, date(2026, 11, 29)))
 
     def test_successful_but_stale_epg_run_does_not_satisfy_watchdog(self):
@@ -93,18 +96,18 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "reports").mkdir(); (root / "epg").mkdir()
-            for filename in ("IPTV-Playlist.m3u", "International-Playlist.m3u"):
-                data = b"#EXTM3U"
-                (root / filename).write_bytes(data)
-            hashes = [hashlib.sha256(b"#EXTM3U").hexdigest()] * 2
+            iptv = b"#EXTM3U"
+            (root / "IPTV-Playlist.m3u").write_bytes(iptv)
             (root / "epg" / "epg.xml").write_text("<tv/>", encoding="utf-8")
+            digest = hashlib.sha256(iptv).hexdigest()
             (root / "reports" / "epg-playlist-audit.md").write_text(
-                f"Generated: **2026-11-28T07:40:27+00:00**\\nIPTV-Playlist.m3u SHA-256: **{hashes[0]}**\\nInternational-Playlist.m3u SHA-256: **{hashes[1]}**",
+                f"Generated: **2026-11-28T07:40:27+00:00**\\nIPTV-Playlist.m3u SHA-256: **{digest}**",
                 encoding="utf-8"
             )
             (root / "reports" / "epg-publish-freshness.md").write_text(
                 "Checked: **2026-11-29T07:40:27+00:00**\\nStatus: **FAIL**", encoding="utf-8"
             )
+            # International playlist is deliberately absent: only date/PASS and IPTV matter.
             self.assertFalse(guard.epg_publication_matches_inputs(root, date(2026, 11, 29)))
     def test_workflow_run_listing_uses_exact_bangladesh_date_utc_window(self):
         client = guard.GitHubActions("owner/repo", "token")
