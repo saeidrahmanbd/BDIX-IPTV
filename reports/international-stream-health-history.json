@@ -13761,13 +13761,13 @@
       "tvg_id": "SONGTVRussia.ru@SD",
       "country": "RU",
       "original_group": "Russia",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-13",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-08",
-      "consecutive_inconclusive": 5
+      "last_ok_date": "2026-12-13",
+      "consecutive_inconclusive": 0
     },
     "3da62030c548f59101ccb608349a551e5a7c8756d7dbed9f634b995f56fbd859": {
       "name": "Star Cinema",
