@@ -2,11 +2,11 @@ services:
   - type: cron
     name: bdix-iptv-epg-external-scheduler
     runtime: python
-    plan: starter
+    plan: free
     region: singapore
     branch: main
     repo: https://github.com/saeidrahmanbd/BDIX-IPTV
-    autoDeploy: true
+    autoDeployTrigger: checksPass
     schedule: "0 1-5 * * *" # 07:00–11:00 Asia/Dhaka, hourly recovery checks
     buildCommand: "true"
     startCommand: "python scripts/external_epg_scheduler.py"
