@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-13T10:08:04+00:00**
+Generated: **2026-12-13T10:12:52+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **bab37e58c2238738cc7550f70274b2c9af9d2fef2c3e38208e547782a0cce667**
-- International-Playlist.m3u SHA-256: **91d730063e18829bc34e9f0b09ab14da2207054f310327f1babd1801f3c2e0e9**
+- IPTV-Playlist.m3u SHA-256: **dc2d8ef5a7d359aa20a3d086a8249bca0b538bbf899f5d276f18b769d60f16ff**
+- International-Playlist.m3u SHA-256: **36cfd7dcbad9db23c8a86d8f7190b8ac7752dd6f5abb1e8c8fffef3689710c14**
 
 ## Summary
 
@@ -16,8 +16,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **167**
-- Exact-byte duplicate asset clusters: **789**
-- Playlist references whose asset stem differs from the normalized channel name: **2070**
+- Exact-byte duplicate asset clusters: **790**
+- Playlist references whose asset stem differs from the normalized channel name: **2075**
 - Unreferenced image assets immediately inside logos/: **1023** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -564,6 +564,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/hallmark-mystery-bdb1e4a1f085435fb2f4.png, logos/international/hallmark-mystery-720p-geo-blocked.png
 - logos/hbo-2-poland-1080p.png, logos/international/hbo-2-poland-1080p.png
 - logos/hbo-asia-sd.png, logos/international/hbo-asia-sd.png
+- logos/hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png, logos/hbo-latin-america-e891377a8e.png
 - logos/hbo-hits-1080p-27da015c1f.png, logos/unused/hbo-hits-1080p-27da015c1f.png
 - logos/hbo-hits-asia-hd-1080p.png, logos/international/hbo-hits-asia-hd-1080p.png
 - logos/hbo-mundi-latin-america.png, logos/international/hbo-mundi-latin-america.png
@@ -1684,6 +1685,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | TV One Global | tvone.png | Review |
 | IPTV-Playlist.m3u | Zee Telugu | zee-telugu-hd-720p.png | Review |
 | IPTV-Playlist.m3u | Zee TV | repaired-zee-tv-b659c984ad.png | Review |
+| IPTV-Playlist.m3u | B4U Bhojpuri Plus (576p) [Geo-blocked] | b4u-bhojpuri-plus-452c9a587ea15489f8f2.png | Review |
 | International-Playlist.m3u | AlternaTV [ ] | alternatv-720p-not-24-7.png | Argentina |
 | International-Playlist.m3u | Chamame TV | chamame-tv.png | Argentina |
 | International-Playlist.m3u | Cine Canal | cinecanal-1080p.png | Argentina |
@@ -3083,10 +3085,14 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Celeb TV UK (1080p) | celeb-tv-uk-12cb2a94c10df05c4119.png | New Channels |
 | International-Playlist.m3u | Clubland TV (576i) | clubland-tv-576i-2d6f410c0f8b839972c7.png | New Channels |
 | International-Playlist.m3u | CTV (India) (1080p) | ctv-india-962e9951b95522be8f59.png | New Channels |
+| International-Playlist.m3u | HBO 2 Central Europe HD (1080p) [Geo-blocked] | hbo-2-central-europe-hd-1080p-geo-blocked-ffbdb056d7511d30d004.png | New Channels |
+| International-Playlist.m3u | HBO 3 Central Europe HD (1080p) [Geo-blocked] | hbo-3-central-europe-hd-1080p-geo-blocked-f9f96cec292020cfa7b9.png | New Channels |
+| International-Playlist.m3u | HBO Central Europe HD (1080p) [Geo-blocked] | hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png | New Channels |
 | International-Playlist.m3u | iHypnosis TV (360p) | ihypnosis-tv-bfc59eddc7a2ceaadcde.png | New Channels |
 | International-Playlist.m3u | Kinoman (576p) | kinoman-93efa0de1ebfafffddac.png | New Channels |
 | International-Playlist.m3u | LaPuraCrema Television (1080p) | lapuracrema-television.png | New Channels |
 | International-Playlist.m3u | Maimon TV Canal 3 (720p) [Not 24/7] | maimon-tv-canal-3-022efdea1e.png | New Channels |
+| International-Playlist.m3u | MBC Max (1080p) | mbc-max-28093ba22efa2d3a6cc4.png | New Channels |
 | International-Playlist.m3u | Memorias TV Film (1080p) | memorias-tv-film-e792e655d52e18e1df61.png | New Channels |
 | International-Playlist.m3u | Novosilky TV (720p) | novosilky-tv-6ef61fba74ca9ed61df5.png | New Channels |
 | International-Playlist.m3u | Riah TV (720p) | riah-tv-3b5347a71a23317d2ec6.png | New Channels |

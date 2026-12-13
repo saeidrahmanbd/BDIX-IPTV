@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T10:09:40.652058+00:00",
+  "generated_at_utc": "2026-12-13T10:13:17.745965+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,13 +11,13 @@
     "International-Playlist.m3u": 4093
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "bab37e58c2238738cc7550f70274b2c9af9d2fef2c3e38208e547782a0cce667",
-    "International-Playlist.m3u": "91d730063e18829bc34e9f0b09ab14da2207054f310327f1babd1801f3c2e0e9"
+    "IPTV-Playlist.m3u": "dc2d8ef5a7d359aa20a3d086a8249bca0b538bbf899f5d276f18b769d60f16ff",
+    "International-Playlist.m3u": "36cfd7dcbad9db23c8a86d8f7190b8ac7752dd6f5abb1e8c8fffef3689710c14"
   },
   "status_counts": {
-    "needs_review": 4558,
+    "needs_review": 4553,
     "generated_fallback": 1,
-    "third_party_verified": 1185
+    "third_party_verified": 1190
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
@@ -26,8 +26,8 @@
       "third_party_verified": 101
     },
     "International-Playlist.m3u": {
-      "needs_review": 3009,
-      "third_party_verified": 1084
+      "needs_review": 3004,
+      "third_party_verified": 1089
     }
   },
   "entry_count": 5744,
@@ -21488,7 +21488,7 @@
       "channel_name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "tvg_id": "B4UBhojpuri.in@Plus",
       "channel_id": "",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-bhojpuri-plus-452c9a587ea15489f8f2.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -74346,11 +74346,11 @@
       "channel_name": "FreeTV Movies Feel Good",
       "tvg_id": "FreeTVMoviesFeelGood.il@SD",
       "channel_id": "FreeTVMoviesFeelGood.il@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/freetv-movies-feel-good-48d6dd0e672f2fa9e9fb.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://cms.freetv.tv/uploads/feelgood1_ee5753ba4b.png",
+      "reason": "IPTV-org exact ID: FreeTVMoviesFeelGood.il IPTV-org public logo dataset Source page: https://cms.freetv.tv/uploads/feelgood1_ee5753ba4b.png",
       "registry_conflict": ""
     },
     {
@@ -74359,11 +74359,11 @@
       "channel_name": "HBO 2 Central Europe HD (1080p) [Geo-blocked]",
       "tvg_id": "HBO2CentralEurope.hu@HD",
       "channel_id": "HBO2CentralEurope.hu@HD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2-central-europe-hd-1080p-geo-blocked-ffbdb056d7511d30d004.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/JiWBsLQ.png",
+      "reason": "IPTV-org exact ID: HBO2CentralEurope.hu IPTV-org public logo dataset Source page: https://i.imgur.com/JiWBsLQ.png",
       "registry_conflict": ""
     },
     {
@@ -74372,11 +74372,11 @@
       "channel_name": "HBO 3 Central Europe HD (1080p) [Geo-blocked]",
       "tvg_id": "HBO3CentralEurope.hu@HD",
       "channel_id": "HBO3CentralEurope.hu@HD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-3-central-europe-hd-1080p-geo-blocked-f9f96cec292020cfa7b9.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/3QIHh2V.png",
+      "reason": "IPTV-org exact ID: HBO3CentralEurope.hu IPTV-org public logo dataset Source page: https://i.imgur.com/3QIHh2V.png",
       "registry_conflict": ""
     },
     {
@@ -74385,11 +74385,11 @@
       "channel_name": "HBO Central Europe HD (1080p) [Geo-blocked]",
       "tvg_id": "HBOCentralEurope.hu@HD",
       "channel_id": "HBOCentralEurope.hu@HD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+      "reason": "IPTV-org exact ID: HBOCentralEurope.hu IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
       "registry_conflict": ""
     },
     {
@@ -74463,11 +74463,11 @@
       "channel_name": "MBC Max (1080p)",
       "tvg_id": "MBCMax.sa@SD",
       "channel_id": "MBCMax.sa@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mbc-max-28093ba22efa2d3a6cc4.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/A02CptP.png",
+      "reason": "IPTV-org exact ID: MBCMax.sa IPTV-org public logo dataset Source page: https://i.imgur.com/A02CptP.png",
       "registry_conflict": ""
     },
     {

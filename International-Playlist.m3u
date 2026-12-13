@@ -8138,13 +8138,13 @@ http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001
 https://stream.ottlive.co.in/ctv/index.m3u8
 #EXTINF:-1 tvg-id="FilmMania.hu@Poland" tvg-name="Film Mania Poland" tvg-country="HU" channel-id="FilmMania.hu@Poland" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/film-mania-poland-2d4c70546eef48721541.png" group-title="New Channels" tvg-content="Movies",Film Mania Poland
 https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608
-#EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il@SD" tvg-name="FreeTV Movies Feel Good" tvg-country="IL" channel-id="FreeTVMoviesFeelGood.il@SD" group-title="New Channels" tvg-content="Movies",FreeTV Movies Feel Good
+#EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il@SD" tvg-name="FreeTV Movies Feel Good" tvg-country="IL" channel-id="FreeTVMoviesFeelGood.il@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/freetv-movies-feel-good-48d6dd0e672f2fa9e9fb.png" group-title="New Channels" tvg-content="Movies",FreeTV Movies Feel Good
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="HBO2CentralEurope.hu@HD" tvg-name="HBO 2 Central Europe HD (1080p) [Geo-blocked]" tvg-country="HU" channel-id="HBO2CentralEurope.hu@HD" group-title="New Channels" tvg-content="Movies",HBO 2 Central Europe HD (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="HBO2CentralEurope.hu@HD" tvg-name="HBO 2 Central Europe HD (1080p) [Geo-blocked]" tvg-country="HU" channel-id="HBO2CentralEurope.hu@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2-central-europe-hd-1080p-geo-blocked-ffbdb056d7511d30d004.png" group-title="New Channels" tvg-content="Movies",HBO 2 Central Europe HD (1080p) [Geo-blocked]
 http://141.94.193.53/HBO2_HD/index.m3u8
-#EXTINF:-1 tvg-id="HBO3CentralEurope.hu@HD" tvg-name="HBO 3 Central Europe HD (1080p) [Geo-blocked]" tvg-country="HU" channel-id="HBO3CentralEurope.hu@HD" group-title="New Channels" tvg-content="Movies",HBO 3 Central Europe HD (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="HBO3CentralEurope.hu@HD" tvg-name="HBO 3 Central Europe HD (1080p) [Geo-blocked]" tvg-country="HU" channel-id="HBO3CentralEurope.hu@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-3-central-europe-hd-1080p-geo-blocked-f9f96cec292020cfa7b9.png" group-title="New Channels" tvg-content="Movies",HBO 3 Central Europe HD (1080p) [Geo-blocked]
 http://141.94.193.53/HBO3_HD/index.m3u8
-#EXTINF:-1 tvg-id="HBOCentralEurope.hu@HD" tvg-name="HBO Central Europe HD (1080p) [Geo-blocked]" tvg-country="HU" channel-id="HBOCentralEurope.hu@HD" group-title="New Channels" tvg-content="Movies",HBO Central Europe HD (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="HBOCentralEurope.hu@HD" tvg-name="HBO Central Europe HD (1080p) [Geo-blocked]" tvg-country="HU" channel-id="HBOCentralEurope.hu@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png" group-title="New Channels" tvg-content="Movies",HBO Central Europe HD (1080p) [Geo-blocked]
 http://141.94.193.53/HBO_HD/index.m3u8
 #EXTINF:-1 tvg-id="iHypnosisTV.uk@SD" tvg-name="iHypnosis TV (360p)" tvg-country="GB" channel-id="iHypnosisTV.uk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ihypnosis-tv-bfc59eddc7a2ceaadcde.png" group-title="New Channels" tvg-content="Music",iHypnosis TV (360p)
 https://tv.ihypnosis.org.uk/live/index.m3u8
@@ -8156,7 +8156,7 @@ http://185.121.1.163:8083/Kinoman/index.m3u8
 https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
 #EXTINF:-1 tvg-id="MaimonTVCanal3.do@SD" tvg-name="Maimon TV Canal 3 (720p) [Not 24/7]" tvg-country="DO" channel-id="MaimonTVCanal3.do@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/maimon-tv-canal-3-022efdea1e.png" group-title="New Channels" tvg-content="Music",Maimon TV Canal 3 (720p) [Not 24/7]
 https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8
-#EXTINF:-1 tvg-id="MBCMax.sa@SD" tvg-name="MBC Max (1080p)" tvg-country="SA" channel-id="MBCMax.sa@SD" group-title="New Channels" tvg-content="Movies",MBC Max (1080p)
+#EXTINF:-1 tvg-id="MBCMax.sa@SD" tvg-name="MBC Max (1080p)" tvg-country="SA" channel-id="MBCMax.sa@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mbc-max-28093ba22efa2d3a6cc4.png" group-title="New Channels" tvg-content="Movies",MBC Max (1080p)
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
 #EXTINF:-1 tvg-id="MemoriasTVFilm.co@SD" tvg-name="Memorias TV Film (1080p)" tvg-country="CO" channel-id="MemoriasTVFilm.co@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/memorias-tv-film-e792e655d52e18e1df61.png" group-title="New Channels" tvg-content="Movies",Memorias TV Film (1080p)
 http://190.60.41.52:25000/play/a052/index.m3u8

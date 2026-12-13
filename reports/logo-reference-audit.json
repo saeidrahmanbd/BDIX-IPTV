@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5642,
-  "all_explicitly_referenced_logo_files": 2962,
-  "runtime_referenced_logo_files": 2960,
-  "playlist_referenced_logo_files": 2877,
+  "logo_image_files": 5647,
+  "all_explicitly_referenced_logo_files": 2967,
+  "runtime_referenced_logo_files": 2965,
+  "playlist_referenced_logo_files": 2882,
   "apparently_unreferenced_by_any_text_file": 2680,
   "apparently_unreferenced_by_runtime_sources": 2682,
   "missing_explicit_logo_targets": [
@@ -5028,8 +5028,8 @@
     "logos/zoom-india-27531244ca.png",
     "logos/zoom-israel-ed459937c9.png"
   ],
-  "exact_duplicate_groups": 789,
-  "exact_duplicate_files": 1478,
+  "exact_duplicate_groups": 790,
+  "exact_duplicate_files": 1479,
   "exact_duplicates": [
     {
       "sha256": "00a4ffa0d7bcad1340e0bf42cd0a5652b04c140a61451be1b63eb7b6bea30e55",
@@ -10658,6 +10658,13 @@
       ]
     },
     {
+      "sha256": "e891377a8ea33453abed919c4034608fabe2b7e876c7c3f6840b8b5f0facb3be",
+      "files": [
+        "logos/hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png",
+        "logos/hbo-latin-america-e891377a8e.png"
+      ]
+    },
+    {
       "sha256": "e8b46e2442b11cdd51791b78b42efcea72182edea575252879e215c935b25ba2",
       "files": [
         "logos/cine-by-pluto-tv.png",
@@ -12440,6 +12447,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/b4u-bhojpuri-plus-452c9a587ea15489f8f2.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -15955,6 +15963,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/freetv-movies-feel-good-48d6dd0e672f2fa9e9fb.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/friends-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -16399,6 +16411,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/hbo-2-central-europe-hd-1080p-geo-blocked-ffbdb056d7511d30d004.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/hbo-2-latin-america-435c0310d3.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -16420,6 +16436,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/hbo-3-central-europe-hd-1080p-geo-blocked-f9f96cec292020cfa7b9.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/hbo-asia-sd.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -16427,6 +16447,10 @@
     "logos/hbo-asia-taiwan-65f59e073c.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/hbo-czech-republic-eb91a42c95.png": [
@@ -18314,6 +18338,10 @@
     "logos/mbc-loud-0f87ce91ac.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/mbc-max-28093ba22efa2d3a6cc4.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/mbc-mood-ce5185f523.png": [
@@ -26291,6 +26319,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/b4u-bhojpuri-plus-452c9a587ea15489f8f2.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -29822,6 +29851,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/freetv-movies-feel-good-48d6dd0e672f2fa9e9fb.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/friends-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -30270,6 +30303,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/hbo-2-central-europe-hd-1080p-geo-blocked-ffbdb056d7511d30d004.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/hbo-2-latin-america-435c0310d3.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -30292,6 +30329,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/hbo-3-central-europe-hd-1080p-geo-blocked-f9f96cec292020cfa7b9.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/hbo-asia-sd.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -30299,6 +30340,10 @@
     "logos/hbo-asia-taiwan-65f59e073c.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/hbo-czech-republic-eb91a42c95.png": [
@@ -32194,6 +32239,10 @@
     "logos/mbc-loud-0f87ce91ac.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/mbc-max-28093ba22efa2d3a6cc4.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/mbc-mood-ce5185f523.png": [
