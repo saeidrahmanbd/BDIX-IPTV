@@ -23,6 +23,10 @@ Automatic corrections require four repeated title/duration matches, >=75% agreem
 - **Siri Kannada** (SiriKannada.in@SD): source ID SiriKannada.in from https://www.open-epg.com/files/india.xml.gz shifted by -5.5 hours after repeated cross-source agreement.
 - **Star Sports Khel** (StarSportsKhel.in@SD): source ID StarSportsKhel.in from https://www.open-epg.com/files/india.xml.gz shifted by -5.5 hours after repeated cross-source agreement.
 
+### Large source-offset proposals — manual review only
+
+- **History TV18 Hindi** (custom.historytv18hindi): source ID HistoryTV18HDHindi.in has a proposed +48-hour displacement from 6/7 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+
 ## Feed-wide offset patterns
 
 - **https://www.open-epg.com/files/india.xml.gz**: 18 channels were corrected by the same -5.5 hours. This looks like a feed-wide timezone problem; other channels from this feed without cross-source overlap may still be shifted and should be reviewed.
