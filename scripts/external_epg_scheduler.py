@@ -30,12 +30,11 @@ COVERAGE_REPORTS = (
 )
 FRESHNESS_REPORT = "reports/epg-publish-freshness.md"
 PLAYLIST = "IPTV-Playlist.m3u"
-GUIDE = "epg/epg.xml"
 TIMESTAMP_RE = re.compile(
-    r"(?im)^_?(?:Generated|Last generated|Checked):\\s*\\*\\*([^*]+)\\*\\*"
+    r"(?im)^_?(?:Generated|Last generated|Checked):\s*\*\*([^*]+)\*\*"
 )
 FINGERPRINT_RE = re.compile(
-    r"(?im)^\\s*(?:-\\s*)?IPTV-Playlist\\.m3u SHA-256:\\s*\\*\\*([0-9a-f]{64})\\*\\*\\s*$"
+    r"(?im)^\s*(?:-\s*)?IPTV-Playlist\.m3u SHA-256:\s*\*\*([0-9a-f]{64})\*\*\s*$"
 )
 ACTIVE_STATES = {"queued", "pending", "in_progress", "waiting"}
 MAX_RECOVERY_DISPATCHES_PER_DAY = 2
@@ -118,7 +117,7 @@ def publication_is_fresh(fetch_text=fetch_raw, fetch_json=None, now=None) -> boo
         freshness = fetch_text(FRESHNESS_REPORT)
         if not report_is_current(freshness, now):
             return False
-        if not re.search(r"(?im)^Status:\\s*\\*\\*PASS\\*\\*\\s*$", freshness):
+        if not re.search(r"(?im)^Status:\s*\*\*PASS\*\*\s*$", freshness):
             return False
         if fetch_json is not None:
             metadata = fetch_json("contents/epg/epg.xml?ref=main")
@@ -129,7 +128,7 @@ def publication_is_fresh(fetch_text=fetch_raw, fetch_json=None, now=None) -> boo
         return False
 
 
-def run_date(run: dict) -> object | None:
+def run_date(run: dict):
     created = parse_timestamp(run.get("created_at", ""))
     return created.astimezone(BD_TZ).date() if created else None
 
