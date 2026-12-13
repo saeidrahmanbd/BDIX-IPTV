@@ -2619,12 +2619,12 @@
       "tvg_id": "DhoomMusic.in@SD",
       "country": "IN",
       "original_group": "Indian Music",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-13",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-12",
+      "last_ok_date": "2026-12-13",
       "last_failure_date": "2026-12-13",
       "consecutive_inconclusive": 0
     },
@@ -24258,11 +24258,11 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-13",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-12",
+      "last_ok_date": "2026-12-13",
       "last_failure_date": "2026-11-12",
-      "consecutive_inconclusive": 1
+      "consecutive_inconclusive": 0
     },
     "111d1e0ab8be3392c153e9f2a495cd6ed5639344069421c0e3dacef467938dcd": {
       "name": "TV2 Kids",
@@ -51913,13 +51913,13 @@
       "tvg_id": "NVision.in@SD",
       "country": "IN",
       "original_group": "Indian Entertainment",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 3,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-13",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-10"
+      "last_ok_date": "2026-12-13"
     },
     "cd628f735e6b349ff81ded788aac61798e776e973eb9664fb6906a2bbe324dea": {
       "name": "Network Payyanur",
@@ -53611,13 +53611,13 @@
       "tvg_id": "ChannelY",
       "country": "IN",
       "original_group": "Indian Music",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-13",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-12",
+      "last_ok_date": "2026-12-13",
       "last_failure_date": "2026-12-13"
     },
     "0b543183cbd60d447810c514ef708455b17cf8ec97985f90707e12458109903d": {
@@ -54176,14 +54176,14 @@
       "tvg_id": "AlIraqiaSport.sports",
       "country": "IQ",
       "original_group": "Iraq",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-13",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
       "last_failure_date": "2026-12-13",
-      "last_ok_date": "2026-12-12"
+      "last_ok_date": "2026-12-13"
     },
     "7dc3812d6a5a73776c87823df3654010312d8cc772066d30f586a9e0c366073c": {
       "name": "Al-Ataba Al-Alawiya Quran TV",
