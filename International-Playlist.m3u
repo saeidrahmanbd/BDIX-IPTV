@@ -8178,6 +8178,8 @@ https://dokagents.site/live/cinemaraton/mono.m3u8
 http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001
 #EXTINF:-1 tvg-id="CTV.in@SD" tvg-name="CTV (India) (1080p)" tvg-country="IN" channel-id="CTV.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ctv-india-962e9951b95522be8f59.png" group-title="New Channels" tvg-content="Music",CTV (India) (1080p)
 https://stream.ottlive.co.in/ctv/index.m3u8
+#EXTINF:-1 tvg-id="FarraPlay.py@SD" tvg-name="Farra Play (576p)" tvg-logo="logos/international/farra-play-576p.png" tvg-country="PY" channel-id="FarraPlay.py@SD" group-title="New Channels" tvg-content="Music",Farra Play (576p)
+https://stream.farra.com.py/live/farra_low.m3u8
 #EXTINF:-1 tvg-id="FilmMania.hu@Poland" tvg-name="Film Mania Poland" tvg-country="HU" channel-id="FilmMania.hu@Poland" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/film-mania-poland-2d4c70546eef48721541.png" group-title="New Channels" tvg-content="Movies",Film Mania Poland
 https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608
 #EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il@SD" tvg-name="FreeTV Movies Feel Good" tvg-country="IL" channel-id="FreeTVMoviesFeelGood.il@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/freetv-movies-feel-good-48d6dd0e672f2fa9e9fb.png" group-title="New Channels" tvg-content="Movies",FreeTV Movies Feel Good
@@ -8200,6 +8202,8 @@ http://185.121.1.163:8083/Kinoman/index.m3u8
 https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
 #EXTINF:-1 tvg-id="LaPuraCremaTelevision.ve@SD" tvg-name="LaPuraCrema Television (1080p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/lapuracrema-television.png" tvg-country="VE" channel-id="LaPuraCremaTelevision.ve@SD" group-title="New Channels" tvg-content="Music",LaPuraCrema Television (1080p)
 https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
+#EXTINF:-1 tvg-id="LibelulaChileTV.cl@HD" tvg-name="LibelulaChile TV (720p)" tvg-country="CL" channel-id="LibelulaChileTV.cl@HD" group-title="New Channels" tvg-content="Music",LibelulaChile TV (720p)
+https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8
 #EXTINF:-1 tvg-id="MaimonTVCanal3.do@SD" tvg-name="Maimon TV Canal 3 (720p) [Not 24/7]" tvg-country="DO" channel-id="MaimonTVCanal3.do@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/maimon-tv-canal-3-022efdea1e.png" group-title="New Channels" tvg-content="Music",Maimon TV Canal 3 (720p) [Not 24/7]
 https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8
 #EXTINF:-1 tvg-id="MBCMax.sa@SD" tvg-name="MBC Max (1080p)" tvg-country="SA" channel-id="MBCMax.sa@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mbc-max-28093ba22efa2d3a6cc4.png" group-title="New Channels" tvg-content="Movies",MBC Max (1080p)
