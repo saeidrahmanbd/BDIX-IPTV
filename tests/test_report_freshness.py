@@ -32,7 +32,8 @@ class ReportFreshnessTests(unittest.TestCase):
         report_dir.mkdir()
         one = self.hashes["IPTV-Playlist.m3u"]
         two = self.hashes["International-Playlist.m3u"]
-        epg = f"Generated: **{self.timestamp}**\n- IPTV-Playlist.m3u SHA-256: **{one}**\n- International-Playlist.m3u SHA-256: **{two}**\n"
+        epg = f"Generated: **{self.timestamp}**\n- IPTV-Playlist.m3u SHA-256: **{one}**\n"
+        both_playlists = epg + f"- International-Playlist.m3u SHA-256: **{two}**\n"
         reports = {
             "iptv-playlist-audit.md": f"Generated: **{self.timestamp}**\nSource playlist SHA-256: **{one}**\n",
             "pre-publish-gate.md": f"Generated: **{self.timestamp}**\nSource playlist SHA-256: **{one}**\n",
@@ -41,9 +42,9 @@ class ReportFreshnessTests(unittest.TestCase):
             "iptv-fragile-streams.md": f"Generated: **{self.timestamp}**\nIPTV-Playlist.m3u SHA-256: **{one}**\n",
             "stream-risk-review.md": f"Generated: **{self.timestamp}**\nIPTV-Playlist.m3u SHA-256: **{one}**\n",
             "epg-publish-freshness.md": f"Checked: **{self.timestamp}**\nStatus: **PASS**\n",
-            "logo-provenance-review.md": epg,
-            "logo-asset-quality-audit.md": epg,
-            "playlist-metadata-backfill.md": epg,
+            "logo-provenance-review.md": both_playlists,
+            "logo-asset-quality-audit.md": both_playlists,
+            "playlist-metadata-backfill.md": both_playlists,
             "iptv-channel-discovery.md": f"# IPTV Channel Discovery\n\nGenerated: **{self.timestamp}**\n",
             "metadata-normalization.md": f"Generated: **{self.timestamp}**\nSource playlist SHA-256: **{one}**\n",
             "Update Report.md": f"_Last generated: **{self.timestamp}**_\n\nSource playlist SHA-256: **{one}**\n",
