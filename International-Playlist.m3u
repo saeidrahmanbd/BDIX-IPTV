@@ -8118,6 +8118,14 @@ https://live.antenna-tv.com/novinki/index.m3u8
 https://live.antenna-tv.com/voennye/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAWesterns.ru@HD" tvg-name="ANTENNA Westerns" tvg-country="RU" channel-id="ANTENNAWesterns.ru@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/antenna-westerns-7527f02fedf9de42e957.png" group-title="New Channels" tvg-content="Movies",ANTENNA Westerns
 https://live.antenna-tv.com/vesterny/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies1Premiere.qa@SD" tvg-name="beIN Movies 1 Premiere (720p)" tvg-country="QA" channel-id="beINMovies1Premiere.qa@SD" group-title="New Channels" tvg-content="Movies",beIN Movies 1 Premiere (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies2Action.qa@SD" tvg-name="beIN Movies 2 Action (720p)" tvg-country="QA" channel-id="beINMovies2Action.qa@SD" group-title="New Channels" tvg-content="Movies",beIN Movies 2 Action (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies3Drama.qa@SD" tvg-name="beIN Movies 3 Drama (720p)" tvg-country="QA" channel-id="beINMovies3Drama.qa@SD" group-title="New Channels" tvg-content="Movies",beIN Movies 3 Drama (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies4Family.qa@SD" tvg-name="beIN Movies 4 Family (720p)" tvg-country="QA" channel-id="beINMovies4Family.qa@SD" group-title="New Channels" tvg-content="Movies",beIN Movies 4 Family (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
 #EXTINF:-1 tvg-id="BusuiocTV.md@SD" tvg-name="Busuioc TV (1080p)" tvg-country="MD" channel-id="BusuiocTV.md@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/busuioc-tv-22566afff171bef8190a.png" group-title="New Channels" tvg-content="Music",Busuioc TV (1080p)
 https://live.busuioctv.md/hls/busuioctv/index.m3u8
 #EXTINF:-1 tvg-id="CelebTVUK.uk@HD" tvg-name="Celeb TV UK (1080p)" tvg-country="GB" channel-id="CelebTVUK.uk@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/celeb-tv-uk-12cb2a94c10df05c4119.png" group-title="New Channels" tvg-content="Music",Celeb TV UK (1080p)
@@ -8156,6 +8164,8 @@ https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
 #EXTINF:-1 tvg-id="MemoriasTVFilm.co@SD" tvg-name="Memorias TV Film (1080p)" tvg-country="CO" channel-id="MemoriasTVFilm.co@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/memorias-tv-film-e792e655d52e18e1df61.png" group-title="New Channels" tvg-content="Movies",Memorias TV Film (1080p)
 http://190.60.41.52:25000/play/a052/index.m3u8
+#EXTINF:-1 tvg-id="MyCinemaEurope.ch@SD" tvg-name="My Cinema Europe" tvg-country="CH" channel-id="MyCinemaEurope.ch@SD" group-title="New Channels" tvg-content="Movies",My Cinema Europe
+https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8
 #EXTINF:-1 tvg-id="NovosilkyTV.ua@SD" tvg-name="Novosilky TV (720p)" tvg-country="UA" channel-id="NovosilkyTV.ua@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/novosilky-tv-6ef61fba74ca9ed61df5.png" group-title="New Channels" tvg-content="Movies",Novosilky TV (720p)
 https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 #EXTINF:-1 tvg-id="RiahTV.us@HD" tvg-name="Riah TV (720p)" tvg-country="US" channel-id="RiahTV.us@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/riah-tv-3b5347a71a23317d2ec6.png" group-title="New Channels" tvg-content="Movies",Riah TV (720p)
