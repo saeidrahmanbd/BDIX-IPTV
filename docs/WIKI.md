@@ -34,7 +34,7 @@ Metadata/logo repairs are allowed without changing stream URLs. Existing group a
 
 Daily automation manages the International playlist end to end:
 
-- Maintain channel metadata, authentic local logos, EPG mappings and correct country/genre grouping.
+- Maintain channel metadata, authentic local logos and correct country/genre grouping. EPG mappings are maintained only for the Master IPTV playlist.
 - A missing authentic local logo is warning-only for discovery: retain an otherwise eligible, stream-verified candidate in its prescribed destination with `tvg-logo` omitted. Never invent, substitute or attach an unverified logo; report the artwork gap for later repair.
 - Probe all stream entries and retain a consecutive Bangladesh-calendar-day failure history.
 - On the first definitive failure, move the stream to `Review`. Remove it only after **three consecutive Bangladesh calendar days** of definitive failure.
@@ -68,7 +68,7 @@ The Master Playlist's source scope for new discovery is Bangladesh and India; it
 
 Keep channel IDs, names, logo paths, country, language, group, channel number and displayed name consistent. Do not invent channel IDs or assign a logo merely because a filename looks similar. Published playlists use repository-local logo files under `/logos/`; only verified identity matches are accepted.
 
-The all-playlist EPG mapping registry is `reports/epg-channel-mapping.csv`. The EPG refresh workflow audits both maintained playlists and publishes the public guide to `epg/epg.xml` only after source, freshness and quality checks pass. The last-known-good guide is protected from empty, stale or degraded publication. Adult-group rows are excluded from the public mapping report.
+The IPTV-only EPG mapping registry is `reports/epg-channel-mapping.csv`. The EPG refresh workflow audits only `IPTV-Playlist.m3u` and publishes the public guide to `epg/epg.xml` only after source, freshness and quality checks pass. International-only channel IDs never contribute to EPG coverage. The last-known-good guide is protected from empty, stale or degraded publication. Adult-group rows are excluded from the public mapping report.
 
 ## Daily automation schedule
 
@@ -81,7 +81,7 @@ All times below are Bangladesh time (`Asia/Dhaka`). GitHub Actions cron expressi
 | 05:25 | Playlist Logo Repair and Localization | `25 23 * * *` (previous UTC day) | Repair authentic repository-local logos for both playlists |
 | 05:35 | International Stream Health | `35 23 * * *` (previous UTC day) | Probe International streams, recover Review entries and enforce the three-day failure policy |
 | 05:50 | IPTV Playlist Update | `50 23 * * *` (previous UTC day) | Owner-safe IPTV metadata/report maintenance and policy-based International maintenance |
-| 06:10 | Refresh IPTV EPG | `10 0 * * *` | Audit EPG mappings and regenerate, validate and publish XMLTV for both playlists |
+| 06:10 | Refresh IPTV EPG | `10 0 * * *` | Audit IPTV master mappings and regenerate, validate and publish XMLTV for IPTV-Playlist.m3u only |
 | 06:30 | Xtream health check | `30 0 * * *` | Check the configured Xtream gateway and related deployment health |
 
 ### Recovery checkpoints

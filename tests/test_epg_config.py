@@ -473,20 +473,15 @@ class EpgConfigTests(unittest.TestCase):
             self.assertEqual(urlopen.call_count, 1)
             self.assertNotIn("private-feed-token", first_path.name)
 
-    def test_country_specific_feeds_are_scanned_for_active_playlist_regions(self):
+    def test_country_specific_feeds_are_scanned_for_active_master_playlist_regions(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             main_playlist = root / "IPTV-Playlist.m3u"
-            international_playlist = root / "International-Playlist.m3u"
             mapping = root / "mapping.csv"
             main_playlist.write_text(
                 '#EXTM3U\n'
                 '#EXTINF:-1 tvg-id="ColorsBangla.in" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Colors Bangla",Colors Bangla\n'
-                'https://example.test/india.m3u8\n',
-                encoding="utf-8",
-            )
-            international_playlist.write_text(
-                '#EXTM3U\n'
+                'https://example.test/india.m3u8\n'
                 '#EXTINF:-1 tvg-id="TVN.pa" tvg-country="PA" group-title="Panama" tvg-name="TVN",TVN\n'
                 'https://example.test/panama.m3u8\n'
                 '#EXTINF:-1 tvg-id="Channel.sg" group-title="Singapore" tvg-name="Channel",Channel\n'
@@ -516,7 +511,7 @@ class EpgConfigTests(unittest.TestCase):
                 "https://iptv-epg.org/files/epg-br.xml.gz",
             ]
             with (
-                patch.object(generate_epg, "PLAYLISTS", [main_playlist, international_playlist]),
+                patch.object(generate_epg, "PLAYLISTS", [main_playlist]),
                 patch.object(generate_epg, "MAPPING", mapping),
             ):
                 countries = generate_epg.active_playlist_country_codes()
@@ -678,19 +673,14 @@ class EpgConfigTests(unittest.TestCase):
 
     def test_mytime_movie_network_east_uses_exact_us_samsung_identity(self):
         self.assertEqual(
-            epg_coverage.EPG_ALIASES["MyTimeMovieNetworkEast.us"],
-            ["USBC3900018K6"],
+            epg_coverage.EPG_ALIASES.get("MyTimeMovieNetworkEast.us"),
+            None,
         )
-        self.assertTrue(
-            epg_coverage.source_region_compatible(
-                "US", "USBC3900018K6", "https://i.mjh.nz/SamsungTVPlus/us.xml"
-            )
-        )
-        self.assertFalse(
-            epg_coverage.source_region_compatible(
-                "US", "USBC3900018K6", "https://i.mjh.nz/SamsungTVPlus/in.xml"
-            )
-        )
+        self.assertNotIn("MyTimeMovieNetworkEast.us", epg_coverage.EPG_ALIASES)
+
+    def test_provider_source_ids_with_numeric_region_suffix_keep_country(self):
+        self.assertEqual(epg_coverage.source_id_country("Willow.2.Xtra.us2"), "US")
+        self.assertEqual(epg_coverage.source_id_country("BBC.World.uk1"), "GB")
 
     def test_source_country_codes_recognize_public_feed_families(self):
         self.assertEqual(
@@ -796,21 +786,25 @@ class EpgConfigTests(unittest.TestCase):
         )
         self.assertTrue(
             epg_coverage.source_region_compatible(
-                "US", aliases["DePeliculaUS.us@SD"][0],
+                "US", aliases["custom.willowextra"][0],
                 "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
             )
         )
-        self.assertTrue(
+        self.assertNotIn("custom.bbcworld", aliases)
+        self.assertFalse(
             epg_coverage.source_region_compatible(
-                "US", aliases["BBCEarth.uk@US"][0],
-                "https://i.mjh.nz/SamsungTVPlus/us.xml",
+                "GB", "BBC.World.News.id",
+                "https://epgshare01.online/epgshare01/epg_ripper_GB1.xml.gz",
             )
         )
         iptv = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
         international = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8-sig")
         self.assertIn('tvg-id="Vision.in@SD"', iptv)
-        self.assertIn('tvg-id="DePeliculaUS.us@SD"', international)
-        self.assertIn('tvg-id="BBCEarth.uk@US"', international)
+        self.assertIn('tvg-id="custom.willowextra"', iptv)
+        self.assertIn('tvg-id="custom.bbcworld"', iptv)
+        # International is a strict superset of the active master playlist.
+        self.assertIn('tvg-id="custom.willowextra"', international)
+        self.assertIn('tvg-id="custom.bbcworld"', international)
 
     def test_shared_source_cache_reuses_download_without_exposing_private_url(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -849,36 +843,23 @@ class EpgConfigTests(unittest.TestCase):
 
     def test_new_aliases(self):
         al = literal(COV, "EPG_ALIASES")
-        self.assertEqual(al["Hungama.in@SD"], ["143150"])
         self.assertEqual(al["ZBMusic.in@HD"], ["jtv3319"])
-        self.assertEqual(al["DeenTV.uk"], ["1235", "DeenTV.uk", "DeenTV.uk@SD"])
-        self.assertEqual(al["Cinemax.cz@Czechia"], ["Cinemax.cz"])
-        self.assertEqual(al["History.cz@SD"], ["History.Channel.cz"])
-        self.assertEqual(al["WeatherSpy.in@SD"], ["INBA5100028R4"])
         self.assertEqual(al["Vision.in@SD"], ["Channel.Vision.in", "jtv1762"])
-        self.assertEqual(al["DePeliculaUS.us@SD"], ["De.Pelicula.us2"])
-        self.assertEqual(al["BBCEarth.uk@US"], ["USBD1700001RW"])
+        self.assertNotIn("Hungama.in@SD", al)
+        self.assertNotIn("TraceUrban.fr@InternationalHD", al)
         self.assertNotIn("ZBBhakti.in@HD", al)
 
-    def test_nick_bangla_uses_verified_exact_jiotv_channel_identity(self):
+    def test_review_only_nick_bangla_is_not_an_epg_target(self):
         locks = literal(COV, "EPG_LOCKS")
-        self.assertEqual(locks["NickBangla.bd"], ["jtv1341"])
-        self.assertIn('NickBangla.bd', (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig"))
+        self.assertNotIn("NickBangla.bd", locks)
+        playlist = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
+        row = next(line for line in playlist.splitlines() if 'tvg-id="NickBangla.bd"' in line)
+        self.assertIn('group-title="Review"', row)
 
-    def test_trace_urban_international_uses_verified_french_xmltv_identities(self):
+    def test_international_only_ids_are_not_epg_alias_targets(self):
         aliases = literal(COV, "EPG_ALIASES")
-        self.assertEqual(
-            aliases["TraceUrban.fr@InternationalHD"],
-            ["Trace.Urban.fr", "TraceUrban.fr"],
-        )
-        playlist = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8-sig")
-        self.assertIn('tvg-id="TraceUrban.fr@InternationalHD"', playlist)
-        self.assertTrue(
-            epg_coverage.source_region_compatible(
-                "FR", "Trace.Urban.fr",
-                "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
-            )
-        )
+        self.assertNotIn("TraceUrban.fr@InternationalHD", aliases)
+        self.assertNotIn("Hungama.in@SD", aliases)
 
     def test_m3u4u_exact_ids_are_enabled_without_weakening_bangladesh_matching(self):
         locks = literal(COV, "EPG_LOCKS")
@@ -901,13 +882,25 @@ class EpgConfigTests(unittest.TestCase):
             if re.search(r"\.bd(@|$)", key):
                 self.assertTrue(all(i.endswith(".bd") or i == key for i in ids), key)
 
-    def test_alias_ids_exist_in_their_current_playlist(self):
+    def test_epg_alias_targets_are_active_master_playlist_ids_only(self):
         iptv = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
-        international = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8-sig")
-        # Hungama is maintained in the International playlist, not the main IPTV playlist.
-        self.assertIn('tvg-id="Hungama.in@SD"', international)
-        self.assertIn('tvg-id="ZBMusic.in@HD"', iptv)
-        self.assertNotIn('tvg-id="ZBBhakti.in@HD"', iptv)
+        inactive = {"backup", "review", "new channels", "new backups", "not playing"}
+        active_ids = set()
+        for line in iptv.splitlines():
+            if not line.startswith("#EXTINF:"):
+                continue
+            attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', line))
+            if attrs.get("tvg-id") and attrs.get("group-title", "").casefold() not in inactive:
+                active_ids.add(attrs["tvg-id"])
+        aliases = set(literal(COV, "EPG_ALIASES"))
+        self.assertTrue(aliases.issubset(active_ids), sorted(aliases - active_ids))
+        locks = set(literal(COV, "EPG_LOCKS"))
+        self.assertTrue(locks.issubset(active_ids), sorted(locks - active_ids))
+        mapping = list(csv.DictReader((ROOT / "reports" / "epg-channel-mapping.csv").open(encoding="utf-8")))
+        mapped_ids = {row["tvg_id"] for row in mapping if row.get("tvg_id")}
+        self.assertTrue(mapped_ids.issubset(active_ids), sorted(mapped_ids - active_ids))
+        self.assertIn("ZBMusic.in@HD", active_ids)
+        self.assertNotIn("Hungama.in@SD", active_ids)
 
     def test_epg_refresh_runs_once_daily_and_supports_manual_dispatch(self):
         workflow = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
@@ -1062,28 +1055,16 @@ class VerifiedAliasTests(unittest.TestCase):
         self.assertEqual(al["AmarBanglaDigital.in"], ["jtv1962"])
         self.assertNotIn("AamarBangla.in@SD", al)
         self.assertIn("jtv3384", al["EpicBhojpuriDigital.in"])
-        self.assertEqual(al["SonyMax2.in@SD"], ["143801", "LIVETV_LIVETVCHANNEL_SONY_MAX_2", "jtv483"])
         self.assertEqual(al["Enter10Bangla.in"], ["ENTER10.BANGLA.in", "Enterr10Bangla.in", "Enterr10Bangla.in@SD"])
-        self.assertEqual(al["StarMovies.in"], ["LIVETV_LIVETVCHANNEL_STAR_MOVIES_HD"])
-        self.assertEqual(al["custom.nick-jr-east"], ["Nick.Jr.HD.us2"])
-        self.assertEqual(al["DeluxeRap.de"], ["DeluxeRap.de@SD"])
-        self.assertEqual(al["DeejayTV.it"], ["Deejay.TV.it", "DeejayTV.it@SD"])
-        self.assertEqual(al["R101TV.it"], ["R101tv.it", "R101TV.it@SD"])
-        self.assertEqual(al["RadioItaliaTV.it"], ["Radio.Italia.TV.HD.it", "RadioItaliaTV.it@HD", "RadioItaliaTV.it@SD"])
-        self.assertEqual(al["RTL1025TV.it"], ["RTL.102.5.HD.it", "RTL1025TV.it@HD"])
-        self.assertEqual(al["RusskiyBestseller.ru@SD"], ["RusskiyBestseller.ru"])
-        self.assertEqual(al["RusskiyDetektiv.ru@SD"], ["RusskiyDetektiv.ru"])
+        self.assertEqual(al["ZBMusic.in@HD"], ["jtv3319"])
+        self.assertNotIn("custom.nick-jr-east", al)
+        self.assertNotIn("Hungama.in@SD", al)
 
-    def test_verified_international_ids_exist_in_playlist(self):
-        pl = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8-sig")
-        for tid in (
-            "custom.nick-jr-east", "DeluxeRap.de", "DeejayTV.it", "R101TV.it", "RadioItaliaTV.it",
-            "Kino1.ua", "Kino2.ua",
-            "RDSSocialTV.it", "RTL1025TV.it", "RusskiyBestseller.ru@SD",
-            "RusskiyDetektiv.ru@SD",
-            "4everMusic.ua", "EUMusic.ua", "30AMusic.us",
-        ):
-            self.assertIn(f'tvg-id="{tid}"', pl)
+    def test_no_international_only_alias_ids_are_required(self):
+        al = literal(COV, "EPG_ALIASES")
+        self.assertNotIn("custom.nick-jr-east", al)
+        self.assertNotIn("DeluxeRap.de", al)
+        self.assertNotIn("TraceUrban.fr@InternationalHD", al)
 
     def test_new_alias_ids_exist_in_playlist(self):
         pl = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
@@ -1117,9 +1098,9 @@ class EpgMappingAugmentationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             iptv = Path(tmp) / "IPTV-Playlist.m3u"
             international = Path(tmp) / "International-Playlist.m3u"
-            iptv.write_text("#EXTM3U\\n", encoding="utf-8")
+            iptv.write_text("#EXTM3U\n", encoding="utf-8")
             international.write_text(
-                "#EXTM3U\\n"
+                "#EXTM3U\n"
                 + self._entry("Channel.in@UK", "Channel UK", "Indian Entertainment")
                 + self._entry("Channel.in@India", "Channel India", "International"),
                 encoding="utf-8",

@@ -171,12 +171,10 @@ def run_candidate_bundle(repository_root: str | Path, today: date,
             root,
             timeout_seconds=epg_timeout_seconds,
             iptv_playlist_text=iptv_candidate,
-            international_playlist_text=international_candidate,
         )
         print(f"V2 bundle: EPG source candidate acquired ({len(source_candidate.encode('utf-8'))} bytes).", flush=True)
-        active_candidate_playlists = iptv_candidate + "\n" + international_candidate
         epg_run = build_epg_candidate(
-            active_candidate_playlists,
+            iptv_candidate,
             epg_baseline,
             source_candidate,
             approved_aliases=None,

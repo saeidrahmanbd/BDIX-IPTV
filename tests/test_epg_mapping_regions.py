@@ -101,15 +101,9 @@ class EpgMappingRegionTests(unittest.TestCase):
         self.assertEqual(len(backups), 1, "The distinct working alternate must remain in Backup")
         self.assertIn('tvg-country="IN"', primary[0])
         self.assertIn('channel-id="BHI.Channel.in"', primary[0])
-    def test_new_channel_aliases_point_to_catalogued_source_ids(self):
-        self.assertEqual(
-            epg_coverage.EPG_ALIASES["custom.mggtv"],
-            ["MGG.TV.fr"],
-        )
-        self.assertEqual(
-            epg_coverage.EPG_ALIASES["custom.sport2ukraine"],
-            ["Sport.2.[UA-RU].ua", "Sport.2.[UA-UA].ua"],
-        )
+    def test_international_only_aliases_are_not_in_public_epg_registry(self):
+        self.assertNotIn("custom.mggtv", epg_coverage.EPG_ALIASES)
+        self.assertNotIn("custom.sport2ukraine", epg_coverage.EPG_ALIASES)
 
     def test_coverage_and_generator_share_the_same_region_policy(self):
         self.assertIs(epg_coverage.mapping_id_region_compatible, mapping_id_region_compatible)

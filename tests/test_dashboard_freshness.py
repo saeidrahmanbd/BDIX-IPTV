@@ -50,7 +50,7 @@ class DashboardFreshnessTests(unittest.TestCase):
     def test_dashboard_report_reader_handles_existing_and_missing_files(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "report.md"
-            path.write_text("Generated: **2026-11-02T00:00:00Z**\\nStatus: **PASS**\\n", encoding="utf-8")
+            path.write_text("Generated: **2026-11-02T00:00:00Z**\nStatus: **PASS**\n", encoding="utf-8")
             self.assertIn("Status: **PASS**", read(path))
             self.assertIn("2026-11-02T00:00:00Z", timestamp(path))
             missing = Path(directory) / "missing.md"
@@ -64,36 +64,33 @@ class DashboardFreshnessTests(unittest.TestCase):
         self.assertIn("gate_status=prepublish_status(gate)", source)
         self.assertNotIn("gm.group", source)
     def test_logo_exception_metric_accepts_current_audit_label(self):
-        report = "- Logo exceptions requiring repair: **7**\\n"
+        report = "- Logo exceptions requiring repair: **7**\n"
         self.assertEqual(metric(report, "Logo exceptions"), 7)
         self.assertEqual(metric(report, "Duplicate stream URLs"), 0)
-    def test_epg_report_uses_exact_playlist_fingerprints(self):
+    def test_epg_report_uses_only_master_playlist_fingerprint(self):
         with tempfile.TemporaryDirectory() as directory:
-            paths = []
-            report_lines = []
-            for name, content in (
-                ("IPTV-Playlist.m3u", "#EXTM3U\nA\n"),
-                ("International-Playlist.m3u", "#EXTM3U\nC\n"),
-            ):
-                path = Path(directory) / name
-                path.write_text(content, encoding="utf-8")
-                paths.append((name, path))
-                digest = hashlib.sha256(path.read_bytes()).hexdigest()
-                report_lines.append(f"- {name} SHA-256: **{digest}**")
-            report = "\n".join(report_lines)
+            iptv = Path(directory) / "IPTV-Playlist.m3u"
+            international = Path(directory) / "International-Playlist.m3u"
+            iptv.write_text("#EXTM3U\nA\n", encoding="utf-8")
+            international.write_text("#EXTM3U\nC\n", encoding="utf-8")
+            paths = [("IPTV-Playlist.m3u", iptv)]
+            digest = hashlib.sha256(iptv.read_bytes()).hexdigest()
+            report = f"- IPTV-Playlist.m3u SHA-256: **{digest}**"
             self.assertTrue(epg_report_fingerprints_match(report, paths))
-            paths[1][1].write_text("#EXTM3U\nchanged\n", encoding="utf-8")
+            international.write_text("#EXTM3U\nchanged\n", encoding="utf-8")
+            self.assertTrue(epg_report_fingerprints_match(report, paths))
+            iptv.write_text("#EXTM3U\nchanged\n", encoding="utf-8")
             self.assertFalse(epg_report_fingerprints_match(report, paths))
 
-    def test_epg_audit_requires_both_headers_ok(self):
+    def test_epg_audit_requires_only_master_header_ok(self):
         report = (
             "| IPTV-Playlist.m3u | 10 | 5 | OK |\n"
-            "| International-Playlist.m3u | 20 | 12 | OK |\n"
+            "| International-Playlist.m3u | 20 | 12 | MISMATCH |\n"
         )
         self.assertTrue(epg_audit_headers_ok(report))
         self.assertFalse(epg_audit_headers_ok(report.replace(
-            "International-Playlist.m3u | 20 | 12 | OK",
-            "International-Playlist.m3u | 20 | 12 | MISMATCH",
+            "IPTV-Playlist.m3u | 10 | 5 | OK",
+            "IPTV-Playlist.m3u | 10 | 5 | MISMATCH",
         )))
 
 

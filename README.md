@@ -196,8 +196,8 @@ The M3U/M3U8 playlists work with many IPTV applications and media players. Menu 
 
 | Player | Platform | Setup |
 |---|---|---|
-| [TiviMate](https://tivimate.com/) | Android TV | Add the Master or International playlist as an M3U playlist; add the XMLTV URL separately in EPG settings. |
-| XCIPTV | Android | Add the playlist URL in the app's playlist setup and configure the shared XMLTV source if your version supports external EPG. |
+| [TiviMate](https://tivimate.com/) | Android TV | Add the Master playlist as an M3U playlist, then add the XMLTV URL separately in EPG settings. The International playlist is not EPG-enabled. |
+| XCIPTV | Android | Add the Master playlist URL and configure the XMLTV source if your version supports external EPG. International-only entries are not included in the guide. |
 | [OTT Navigator](https://faq.ott-nav.com/) | Android | Add an M3U playlist by URL, then configure the XMLTV source in EPG settings. |
 | [IPTV Smarters](https://www.iptvsmarters.com/) | Multiple platforms | Use the M3U playlist option and enter the playlist URL; EPG configuration depends on the app version. |
 | [VLC](https://www.videolan.org/vlc/) | Desktop and mobile | Open the network playlist URL. XMLTV guide support is limited and may require a separate player. |
@@ -205,7 +205,7 @@ The M3U/M3U8 playlists work with many IPTV applications and media players. Menu 
 
 ## 🗓️ Shared XMLTV EPG
 
-A shared XMLTV program guide is available for compatible players. Program information appears only where a channel's `tvg-id` matches a channel in the guide and schedule data exists for it.
+A public XMLTV program guide is available for the Master IPTV playlist. The International playlist is not an EPG target. Program information appears only where a master channel's `tvg-id` matches a channel in the guide and schedule data exists for it.
 
 ![Illustrative XMLTV program guide preview; program titles are examples, not live schedules](assets/epg-timeline.svg)
 

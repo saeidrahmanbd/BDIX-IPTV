@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Add conservative Indian EPG mappings from IPTV-Playlist.m3u only.
 
-Only active Indian identities are considered, including Indian channels placed
-in the International playlist. A mapping is added or extended only when a
+Only active Indian identities in IPTV-Playlist.m3u are considered; International-only
+identities never enter the public EPG mapping. A mapping is added or extended only when a
 normalized channel name has exactly one channel ID in a source. Existing IDs
 are preserved and new provider IDs/source URLs are appended. Strict identity
 locks are never modified.

@@ -115,7 +115,7 @@ class PersistedOrchestratorTests(unittest.TestCase):
                 )
         self.assertTrue(decision.allowed)
         self.assertIs(value, fake)
-        source.assert_called_once_with(".", iptv_playlist_text=None, international_playlist_text=None)
+        source.assert_called_once_with(".", iptv_playlist_text=None)
         build.assert_called_once()
 
 

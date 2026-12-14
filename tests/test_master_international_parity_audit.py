@@ -79,4 +79,27 @@ def test_published_master_parity_audit_is_read_only_and_report_only():
     )
     assert result["master_primary_count"] > 0
     assert result["missing_count"] == len(result["missing"])
+    assert result["missing_count"] == 0, result["missing"]
     assert international_path.read_bytes() == international_before
+
+
+def test_international_playlist_does_not_advertise_the_iptv_only_epg():
+    root = MODULE_PATH.parents[1]
+    international = (root / "International-Playlist.m3u").read_text(encoding="utf-8-sig")
+    header = international.splitlines()[0]
+    assert "url-tvg=" not in header
+    assert "x-tvg-url=" not in header
+
+
+def test_international_active_rows_have_stable_identity_mirrors():
+    root = MODULE_PATH.parents[1]
+    content = (root / "International-Playlist.m3u").read_text(encoding="utf-8-sig")
+    excluded = {"backup", "review", "new channels", "new backups", "not playing"}
+    for line in content.splitlines():
+        if not line.startswith("#EXTINF:"):
+            continue
+        attrs = dict(__import__("re").findall(r'([\w-]+)="([^"]*)"', line))
+        if attrs.get("group-title", "").casefold() in excluded:
+            continue
+        assert attrs.get("tvg-id"), line
+        assert attrs.get("channel-id") == attrs.get("tvg-id"), line
