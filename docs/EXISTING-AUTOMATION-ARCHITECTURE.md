@@ -33,7 +33,7 @@ The former one-time owner-requested IPTV migration was revoked on 2026-11-14. It
 
 ### International-Playlist.m3u — automation-managed
 
-Automation may maintain metadata, local logos, EPG mappings, country/category groups and ordering. It owns stream-health checks, failure history, Review recovery and retirement under the established three-consecutive-Bangladesh-calendar-day rule. Inconclusive, authentication, rate-limit, geo-block and runner-wide connectivity failures are not definitive failures.
+Automation may maintain metadata, local logos, country/category groups and ordering. Public EPG mappings are maintained only for IPTV-Playlist.m3u. It owns stream-health checks, failure history, Review recovery and retirement under the established three-consecutive-Bangladesh-calendar-day rule. Inconclusive, authentication, rate-limit, geo-block and runner-wide connectivity failures are not definitive failures.
 
 A country-specific group requires at least five unique primary channel identities, except the established fixed groups. The International automation must never apply its reorganization or removal authority to IPTV-Playlist.m3u.
 
