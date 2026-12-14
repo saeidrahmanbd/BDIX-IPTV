@@ -124,3 +124,5 @@ print(json.dumps({"head":head,"summary":summary,"reports":["reports/logo-deep-au
 # Audit-only reporting enhancement: include byte totals for unused and exact-copy review candidates.
 
 # Audit validation trigger: behavior remains read-only; cleanup requires reference-safe review.
+
+# Dedicated branch push trigger: run the current read-only audit against this exact main snapshot.
