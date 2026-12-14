@@ -2,6 +2,15 @@
 
 This document records the repository's search-engine setup, the public pages intended for indexing, and the off-site actions that help people discover the project. It is an operational checklist, not a claim that the site currently ranks for particular keywords.
 
+## Latest SEO follow-up — 2026-12-14
+
+- Fresh technical crawl: all six public landing pages returned HTTP 200, were indexable, had unique titles and descriptions, one H1 each, no missing image alt text and zero detected crawl issues.
+- The crawler did not associate any of the six pages with the XML sitemap, although the repository sitemap contains all six canonical URLs. The sitemap source is structurally consistent; verify Google's sitemap submission and processing in Search Console.
+- Google URL Inspection: homepage, Bangla guide, playlist guide and Playlist Studio remain "Crawled — currently not indexed". The EPG and Sports guide URLs are currently "URL is unknown to Google".
+- Final Search Console data for Nov 14–Dec 11: 27 clicks and 260 impressions. Page totals: homepage 14/105, playlist guide 9/111, Bangla guide 2/33, Playlist Studio 2/9. Daily reporting shows zero data from Nov 24 onward; confirm this reporting gap in Search Console before treating it as a visibility loss.
+- Strengthened the shared main navigation so all six canonical landing pages are directly linked from every public page. Updated the affected pages' structured-data modification dates and XML sitemap lastmod values.
+- The project repository's `docs/robots.txt` is served below `/BDIX-IPTV/`; it cannot act as the host-root `https://saeidrahmanbd.github.io/robots.txt`. The connected GitHub account does not currently expose a `saeidrahmanbd.github.io` user-site repository, so host-root robots configuration remains an account-level hosting task.
+
 ## Latest SEO maintenance — 2026-12-07
 
 - Differentiated homepage brand intent from the Bangladesh IPTV M3U playlist guide, while retaining natural keyword coverage and aligning social titles.

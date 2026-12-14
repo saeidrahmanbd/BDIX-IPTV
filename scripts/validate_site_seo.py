@@ -50,12 +50,16 @@ class PageParser(HTMLParser):
         self.image_missing_alt: list[str] = []
         self.images: list[str] = []
         self.links: list[str] = []
+        self.nav_depth = 0
+        self.nav_links: list[str] = []
         self.hreflang: dict[str, str] = {}
         self.schema_blocks: list[str] = []
         self._schema_current: list[str] | None = None
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         a = {k: (v or "") for k, v in attrs}
+        if tag == "nav":
+            self.nav_depth += 1
         if "id" in a:
             if a["id"] in self.ids:
                 self.duplicate_ids.add(a["id"])
@@ -85,9 +89,14 @@ class PageParser(HTMLParser):
         elif tag == "script" and a.get("type", "").lower() == "application/ld+json":
             self._schema_current = []
         if tag in {"a", "area"} and a.get("href"):
-            self.links.append(a["href"].strip())
+            href = a["href"].strip()
+            self.links.append(href)
+            if self.nav_depth:
+                self.nav_links.append(href)
 
     def handle_endtag(self, tag: str) -> None:
+        if tag == "nav" and self.nav_depth:
+            self.nav_depth -= 1
         if tag == "title":
             self.in_title = False
         elif tag == "h1" and self._h1_current is not None:
@@ -198,6 +207,10 @@ def check_page(filename: str, config: dict[str, object]) -> None:
         fail(f"docs/{filename} meta description should be 70–160 characters; found {len(description)}.")
     if parser.canonical != canonical:
         fail(f"docs/{filename} canonical mismatch: {parser.canonical!r}")
+    required_nav = {"./", "playlists.html", "playlist-studio.html", "bangla-iptv.html", "epg-guide.html", "sports-iptv.html"}
+    missing_nav = sorted(required_nav - set(parser.nav_links))
+    if missing_nav:
+        fail(f"docs/{filename} main navigation is missing canonical landing-page links: {missing_nav}")
     if parser.og_url != canonical:
         fail(f"docs/{filename} og:url must match its canonical URL.")
     if "noindex" in robots:
