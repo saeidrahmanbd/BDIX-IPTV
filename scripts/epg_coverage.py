@@ -76,7 +76,6 @@ EPG_ALIASES = {
     "Vision.in@SD": ["Channel.Vision.in", "jtv1762"],
     "custom.ddbharati": ["DD.bharati.in"],
     "custom.historytv18hindi": ["History.TV18.HD.Hindi.in"],
-    "custom.bbcworld": ["BBC.World.News.id"],
     "custom.beinsports1": ["beIN_SPORTS1_DIGITAL_Mono_EN.bein"],
     "custom.beinsports2": ["beIN_SPORTS2_DIGITAL_Mono_EN.bein"],
     "custom.beinsports3": ["beIN_SPORTS3_DIGITAL_Mono_EN.bein"],
@@ -640,7 +639,7 @@ def source_id_country(source_id):
     if country:
         return country
     match = re.search(r"\.([a-z]{2})\d+$", value, flags=re.I)
-    if match and match.group(1).upper() in PLAYLIST_ID_COUNTRY_CODES:
+    if match and match.group(1).lower() in PLAYLIST_ID_COUNTRY_CODES:
         return normalize_country_code(match.group(1))
     return ""
 
