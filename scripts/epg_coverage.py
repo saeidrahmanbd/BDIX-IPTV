@@ -43,47 +43,19 @@ SOURCE_FETCH_WORKERS = 8
 EPG_ALIASES = {
     "SiSoloCalcio.it": ["Si Solo Calcio.it"],
     "DDHimachalPradesh.in@SD": ["ts1217", "1217", "LIVETV_LIVETVCHANNEL_DD_SHIMLA"],
-    "MTVIndia.in@SD": ["jtv248", "248"], "MusicMastii.in": ["jtv584", "584", "IN4#MASTII.in"],
     "KappaTV.in@ALT1": ["jtv786", "786", "377"], "IqraBangla.uk": ["3914", "IqraBangla.uk", "IqraBangla.uk@SD"], "DeenTV.uk": ["1235", "DeenTV.uk", "DeenTV.uk@SD"],
     "ATNBanglaUK.uk": ["6753"],
-    "TamilanTV.in": ["jtv2958", "2958"],
     "SonyKALHindi.us": ["US1#Sony.KAL.us"], "custom.bdix.aakashaath": ["AakaashAath.in@SD"],
-    "custom.bdix.abpananda": ["ABPAnanda.in@SD"], "custom.abp.ananda": ["ABPAnanda.in@SD"],
-    "custom.bdix.9bangla": ["TV9Bangla.in@SD"], "custom.ctvn.akd.plus": ["CTVNAKDPlus.in@SD"],
-    "RepublicBangla.in": ["RepublicBangla.in@SD"], "custom.anmol.cinema": ["AnmolCinema.in@SD", "Zee.Anmol.Cinema.Today.Movies.in2"],
-    "custom.anmol.cinema.2": ["AnmolCinema2.in@SD", "Zee.Anmol.Cinema.2.in2"], "custom.the.q.india": ["TheQIndia.us@SD"],
-    "custom.news.18.bangla": ["News18Bangla.in@SD"], "custom.news.18.assam": ["News18AssamNorthEast.in@SD"],
-    "custom.aaj.tak": ["AajTak.in@SD"], "custom.10.tv": ["10TV.in@SD"], "custom.good.news.today": ["GoodNewsToday.in@SD"],
-    "custom.india.today": ["IndiaToday.in@SD"], "SETASHD": ["SonyEntertainmentTelevision.in@HD"],
     "SouthStation.in": ["SouthStation.in@HD"],
-    "custom.epic": ["EpicTV.in@SD"], "custom.isai.aruvi.tv": ["IsaiAruvi.in@SD"], "custom.the.q": ["TheQIndia.us@SD"],
-
- "ColorsInfinity.in": ["ColorsInfinity.in@HD", "ColorsInfinity.in@SD"],
     "Enter10Bangla.in": ["ENTER10.BANGLA.in", "Enterr10Bangla.in", "Enterr10Bangla.in@SD"], "tntsports1.uk": ["TNTSport1.uk", "TNTSports1.uk", "tntsports1.uk"],
-    "tntsports2.uk": ["TNTSport2.uk", "TNTSports2.uk", "tntsports2.uk"], "tntsports3.uk": ["TNTSport3.uk", "TNTSports3.uk", "tntsports3.uk"],
-    "tntsports4.uk": ["TNTSport4.uk", "TNTSports4.uk", "tntsports4.uk"], "skysportsmainevent.uk": ["SkySportsMainEvent.uk", "SkySpMainEvHD.uk", "SkySpMainEv.uk"],
-    "skysportspremiereleague.uk": ["SkySportsPremierLeague.uk", "SkySp.PL.HD.uk", "SkySp.PL.uk"],
-
-    # Verified identities found in existing source feeds during the strict unmapped audit.
     "TravelxpEnglish.us": ["Travelxp.uk"],
     "WildFlixHindi.in": ["IN460000585"],
     "WorldWarTV.us": ["WorldWarTV.uk"],
-    "XXTremeJobsHindi.in": ["IN46000011Q"],
-    "SonyMax2.in@SD": ["143801", "LIVETV_LIVETVCHANNEL_SONY_MAX_2", "jtv483"],
-    "MovieSphere.us@AU": ["Moviesphere.au"],
-    # Same AU service: exact name match after region suffix, with 64 current
-    # programme rows in epg_ripper_AU1 (2026-10-26 strict unmapped audit).
-    "custom.moviesphere-au": ["Moviesphere.au"],
-    # Exact AU-region candidate from the 2026-11-06 strict unmapped audit:
-    # MovieSphere AU -> Moviesphere.au (68 usable current/future programme rows).
     "custom.moviesphereau": ["Moviesphere.au"],
     # Exact Poland-region candidate from the 2026-11-06 strict unmapped audit:
     # FightBox Poland -> FightBox.pl (56 usable current/future programme rows).
-    "FightBox.nl@Poland": ["FightBox.pl"],
-
     "MTV.in@SD": ["MTV.in", "jtv248", "248"],
     "DDNational.in@SD": ["DD.National.in", "DDNational.in", "577110", "158252", "158253", "ts1218", "ts191", "LIVETV_LIVETVCHANNEL_DD_NATIONAL", "LIVETV_LIVETVCHANNEL_DD_NATIONAL_HD", "jtv202", "202"],
-    "JaihindTV.in@SD": ["Jaihind.tv.in", "JAI.HIND.in", "577033", "143217", "ts370", "LIVETV_LIVETVCHANNEL_JAIHIND_TV", "jtv465", "307", "465"],
     "DangalTV.in@SD": ["DANGAL.in", "Dangal.in", "576965", "142771", "LIVETV_LIVETVCHANNEL_DANGAL", "jtv701", "701"],
     "ShemarooTV.in@SD": ["Shemaroo.TV.in", "ShemarooTV.in", "577145", "143778", "ts818", "LIVETV_LIVETVCHANNEL_SHEMAROO_TV", "jtv1961", "1961"],
     "9XJalwa.in": ["9X.Jalwa.in", "407811", "9XJalwa.in", "INBC2800013L6", "LIVETV_LIVETVCHANNEL_9X_JALWA", "jtv440", "440"],
@@ -93,34 +65,12 @@ EPG_ALIASES = {
     # 2026-10-26 against the feed repo's current files: each ID had >=20
     # programme rows in the next 7 days and sample titles matched the channel.
     # All are Indian-service (.in) playlist IDs; none is a Bangladesh identity.
-    "NationalGeographic.in@SD": ["LIVETV_LIVETVCHANNEL_NATIONAL_GEOGRAPHIC_CHANNEL"],
-    "NationalGeographic.in@HD": ["LIVETV_LIVETVCHANNEL_NATIONAL_GEOGRAPHIC_CHANNEL_HD"],
-    "ColorsSuper.in@SD": ["LIVETV_LIVETVCHANNEL_COLORS_SUPER"],
-    "DarshanaTV.in@SD": ["3354"],
-    "ETVComedy.in@HD": ["jtv3561"],
     "EpicBharat.in@Digital": ["jtv3383"],
-    "SuperHungama.in@SD": ["LIVETV_LIVETVCHANNEL_SUPER_HUNGAMA"],
-    "ZeeCineClassic.in@SD": ["ZEEFAST_LIVECHANNEL_5"],
-    "ZeeComedyNation.in@HD": ["ZEEFAST_LIVECHANNEL_4"],
-    "ZeeSouthFlix.in@HD": ["ZEEFAST_LIVECHANNEL_3"],
-    "JalshaMovies.in@HD": ["LIVETV_LIVETVCHANNEL_JALSHA_MOVIES_HD"],
-    "NHBollyFlix.in@HD": ["jtv3336"],
-    "PunjabiShorts.in@SD": ["jtv3471"],
-    "SonyPix.in@HD": ["LIVETV_LIVETVCHANNEL_SONY_PIX_HD"],
-    "StarMovies.in": ["LIVETV_LIVETVCHANNEL_STAR_MOVIES_HD"],
     "ThalaaTV.in@HD": ["6601"],
-    "TollyTV.in@HD": ["6613"],
     "DisneyChannel.in@HD": ["LIVETV_LIVETVCHANNEL_DISNEY_CHANNEL_HD"],
     # SunDirect GO / airtel exact-name matches (2026-10-26). Epic Music titles
     # agree across both feeds (Astro Tunes, Sunrise 90's); airtel has more rows.
     "KeralaVision.in@SD": ["149044"],
-    "EpicMusic.in@Digital": ["LIVETV_LIVETVCHANNEL_SHOWBOX"],
-    "custom.bdix.cnninternationla": ["157679"],
-    "ToonamiAftermathEast.us": ["ToonamiAftermath.us"],
-    "DocumentaryPlus": ["plex.tv.Documentary+.plex"],
-    # Reuses the prior mapped EPG identity for the same channel after ID normalization.
-    # Verified against fresh dishtv/jiotv feeds (exact display name, current English rows).
-    "Hungama.in@SD": ["143150"],
     "ZBMusic.in@HD": ["jtv3319"],
     # Verified against current JioTV/Dish TV source IDs for the same channels.
     "AmarBanglaDigital.in": ["jtv1962"],
@@ -129,77 +79,34 @@ EPG_ALIASES = {
     # Cinemax and History resolve to Czech XMLTV identities with current schedules
     # in the Czech regional feed; WeatherSpy resolves to the India Samsung TV Plus
     # identity. These are explicit aliases, not broad name-matching rules.
-    "Cinemax.cz@Czechia": ["Cinemax.cz"],
-    "History.cz@SD": ["History.Channel.cz"],
-    "WeatherSpy.in@SD": ["INBA5100028R4"],
-    # Trace Urban is the French-origin international music channel; iptv-org
-    # identifies its canonical XMLTV ID as TraceUrban.fr (broadcast area includes EU/Africa).
-    "TraceUrban.fr@InternationalHD": ["Trace.Urban.fr", "TraceUrban.fr"],
-    # Exact, region-compatible Samsung TV Plus US identity from the strict unmapped audit.
-    "MyTimeMovieNetwork.us@SD": ["plex.tv.MyTime.Movie.Network.plex"],
-    "MyTimeMovieNetworkEast.us": ["USBC3900018K6"],
-    # Exact, region-compatible matches from the latest strict unmapped audit.
     "Vision.in@SD": ["Channel.Vision.in", "jtv1762"],
-    "DePeliculaUS.us@SD": ["De.Pelicula.us2"],
-    "BBCEarth.uk@US": ["USBD1700001RW"],
-    # The playlist entry is explicitly Nick Jr East (US); this exact EPGShare
-    # US2 identity has current/future schedule rows and avoids West/UK variants.
-    "custom.nick-jr-east": ["Nick.Jr.HD.us2"],
-    # Exact EPGShare IT1 identities verified in its channel catalogue.
-    "DeluxeRap.de": ["DeluxeRap.de@SD"],
-    "DeejayTV.it": ["Deejay.TV.it", "DeejayTV.it@SD"],
-    "R101TV.it": ["R101tv.it", "R101TV.it@SD"],
-    "RadioItaliaTV.it": ["Radio.Italia.TV.HD.it", "RadioItaliaTV.it@HD", "RadioItaliaTV.it@SD"],
-    "RTL1025TV.it": ["RTL.102.5.HD.it", "RTL1025TV.it@HD"],
-    # Some regional XMLTV feeds publish these Russian channels without the SD suffix.
-    "RusskiyBestseller.ru@SD": ["RusskiyBestseller.ru"],
-    "RusskiyDetektiv.ru@SD": ["RusskiyDetektiv.ru"],
-    # Exact channel identities from the M3U Edit regional/provider catalogues (2026-11-16).
-    # The EPG generator still requires current/future programme rows before publishing.
     "custom.ddbharati": ["DD.bharati.in"],
     "custom.historytv18hindi": ["History.TV18.HD.Hindi.in"],
     "custom.bbcworld": ["BBC.World.News.id"],
     "custom.beinsports1": ["beIN_SPORTS1_DIGITAL_Mono_EN.bein"],
     "custom.beinsports2": ["beIN_SPORTS2_DIGITAL_Mono_EN.bein"],
     "custom.beinsports3": ["beIN_SPORTS3_DIGITAL_Mono_EN.bein"],
-    "custom.go3sport1": ["Go3.Sport.1.lt"],
     "custom.lequipe": ["L\'Equipe.fr"],
     "custom.m4sport": ["m4.hu"],
     "custom.maxsport1": ["MAX.Sport.1.bg"],
     "custom.maxsport2": ["MAX.Sport.2.bg"],
     "custom.maxsport3": ["MAX.Sport.3.bg"],
     "custom.maxsport4": ["MAX.Sport.4.bg"],
-    "custom.mggtv": ["MGG.TV.fr"],
-    "custom.setantasports1eurasia": ["Setanta.Sports.1.[EU].ua"],
     "custom.spiler1": ["Spíler1.TV.hu"],
     "custom.spiler2": ["Spíler2.TV.hu"],
     "custom.sport1hungary": ["Sport1.hu"],
     "custom.sport2hungary": ["Sport2.hu"],
-    "custom.sport2ukraine": ["Sport.2.[UA-RU].ua", "Sport.2.[UA-UA].ua"],
-    "custom.sport4": ["Sport.4.[UA-RU].ua"],
     "custom.willowextra": ["Willow.2.Xtra.us2"],
-    "custom.thewalkingdeaduniverse": ["plex.tv.The.Walking.Dead.Universe.plex"],
     "custom.highwaythruhell": ["plex.tv.Highway.Thru.Hell.plex"],
     # Verified India EPG source identities for the 2026-11-22 playlist import.
-    "AndTV.in@HD": ["AndTV.in@SD"],
     "DDKashir.in@SD": ["DD.Kashir.in", "577429", "142788", "LIVETV_LIVETVCHANNEL_DD_KASHIR", "jtv716", "716"],
     "ETVPlus.in@HD": ["ETV.PLUS.in", "577159", "143030", "LIVETV_LIVETVCHANNEL_ETV_PLUS", "jtv2956", "jtv692", "692"],
     "ETVBeats.in@HD": ["IN4900002RV", "3559"],
-    "ETVCinema.in@HD": ["ETV.CINEMA.in", "ETVCinema.in", "577195", "143026", "LIVETV_LIVETVCHANNEL_ETV_CINEMA", "jtv1665", "jtv252", "252", "1665"],
-    "ETVJosh.in@HD": ["IN4900004LP", "jtv3560"],
-    "ETVMusic.in@SD": ["143023", "LIVETV_LIVETVCHANNEL_ETV_ABHIRUCHI", "jtv3559", "565"],
     "MHOne.in@SD": ["MH.ONE.in", "577353", "143539"],
     "MHOneDilSe.in@SD": ["143536"],
-    "MNX.in@SD": ["MNX.HD.in", "MNX.in", "577121", "143549", "147570", "LIVETV_LIVETVCHANNEL_MNX", "LIVETV_LIVETVCHANNEL_MNX_HD", "jtv462", "jtv877", "877"],
-    "MoviesNow.in@HD": ["MOVIES.NOW.in", "577100", "143554", "147571", "LIVETV_LIVETVCHANNEL_MOVIES_NOW", "LIVETV_LIVETVCHANNEL_MOVIES_NOW_HD", "jtv151", "151"],
-    "MTV.in@HD": ["MTV.HD.in", "MTV.in", "577408", "143558", "159093", "LIVETV_LIVETVCHANNEL_MTV", "jtv1145", "jtv248"],
-    "Nepal1.in@SD": ["NEPAL.1.in", "577312", "143584"],
-    "SonyMax.in@HD": ["Sony.Max.SD.in", "SONY.MAX.in", "157590", "159098", "LIVETV_LIVETVCHANNEL_SONY_MAX", "Sony.Max.in", "476"],
     "Spondon.in@SD": ["Spondon.in", "jtv2435"],
     "StarMovies.in@HD": ["LIVETV_LIVETVCHANNEL_STAR_MOVIES_HD"],
-    "StarMoviesSelect.in@HD": ["STAR.MOVIES.SELECT.in", "143830", "158863", "LIVETV_LIVETVCHANNEL_STAR_MOVIES_SELECT", "LIVETV_LIVETVCHANNEL_STAR_MOVIES_SELECT_HD", "jtv1110", "jtv3276"],
     "StarSports1Hindi.in@HD": ["STAR.SPORTS.1.HINDI.in", "StarSports1Hindi.in", "576985", "577203", "143838", "143839", "jtv1108", "jtv362"],
-    "StarSports2.in@HD": ["STAR.SPORTS.2.HD.in", "STAR.SPORTS.2.in", "StarSports2.in", "143844", "143845", "LIVETV_LIVETVCHANNEL_STAR_SPORTS_2", "LIVETV_LIVETVCHANNEL_STAR_SPORTS_2_HD", "jtv1109", "jtv1141"],
 }
 
 EPG_LOCKS = {
