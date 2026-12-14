@@ -18246,14 +18246,14 @@
       "tvg_id": "custom.asia-flix-tv-ph-movie",
       "country": "PH",
       "original_group": "International",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-14",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-11",
+      "last_ok_date": "2026-12-14",
       "last_failure_date": "2026-11-12",
-      "consecutive_inconclusive": 3
+      "consecutive_inconclusive": 0
     },
     "1ea6cf085a17b32ab588f76aa34e8291eddf22d1d6546b7381b1e5a744bc54f5": {
       "name": "Audiokiss",
@@ -18287,14 +18287,14 @@
       "tvg_id": "custom.bigscreen-tv-ph-movie",
       "country": "PH",
       "original_group": "International",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-14",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-11",
+      "last_ok_date": "2026-12-14",
       "last_failure_date": "2026-11-12",
-      "consecutive_inconclusive": 3
+      "consecutive_inconclusive": 0
     },
     "658c1fe07e321bd2459c87816fd63936088b52ef7c4c9115c49aa1e856649859": {
       "name": "BOKTV",
@@ -19286,14 +19286,14 @@
       "tvg_id": "custom.sine-plus-ph-movie",
       "country": "PH",
       "original_group": "International",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-14",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-11",
+      "last_ok_date": "2026-12-14",
       "last_failure_date": "2026-11-12",
-      "consecutive_inconclusive": 3
+      "consecutive_inconclusive": 0
     },
     "4cb3be85b59863d17d19282624d4f41e36604817f955da6fb70109bed2d1d009": {
       "name": "Sky Folk TV",
@@ -26731,12 +26731,12 @@
       "tvg_id": "RealMadridTV.es@SD",
       "country": "ES",
       "original_group": "Sports",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-14",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-13",
+      "last_ok_date": "2026-12-14",
       "last_failure_date": "2026-12-14",
       "consecutive_inconclusive": 0
     },
@@ -39632,10 +39632,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-14",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-13",
-      "consecutive_inconclusive": 1
+      "last_ok_date": "2026-12-14",
+      "consecutive_inconclusive": 0
     },
     "61a88c47f46fd3ccfad818a1e07bdd9bee6562f824aa4958bcbe9c15d28be4e4": {
       "name": "R Plus Gold",
@@ -40076,10 +40076,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-14",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-12",
-      "consecutive_inconclusive": 2
+      "last_ok_date": "2026-12-14",
+      "consecutive_inconclusive": 0
     },
     "e365b3d52428091702393fb967df9ae74d1418d2c4ed8bccc4da95707429e357": {
       "name": "Shanson TV",
@@ -53354,13 +53354,13 @@
       "tvg_id": "SonySportsTen3.in",
       "country": "IN",
       "original_group": "Sports",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-14",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-07",
+      "last_ok_date": "2026-12-14",
       "last_failure_date": "2026-12-14"
     },
     "db6d1a12910b9c813f3d1a54de27a05d3ee343dcb1b2c07f40e66f1ab14e1f9c": {
