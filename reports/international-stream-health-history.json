@@ -46237,11 +46237,11 @@
       "country": "BD",
       "original_group": "Backup",
       "auto_review": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-14",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-13",
+      "last_ok_date": "2026-12-14",
       "consecutive_inconclusive": 0,
       "last_failure_date": "2026-12-14"
     },
@@ -64737,13 +64737,14 @@
       "tvg_id": "019de785-3b53-76ae-be98-097222da30c8",
       "country": "IN",
       "original_group": "Indian Entertainment",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-14",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_failure_date": "2026-12-14"
+      "last_failure_date": "2026-12-14",
+      "last_ok_date": "2026-12-14"
     },
     "2ee97027b9346ce1f661a3c5a8a829927adbcee567e7f0b675232943e6e915d0": {
       "name": "Madras FM TV",
