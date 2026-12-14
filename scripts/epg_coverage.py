@@ -634,8 +634,15 @@ def retained_mapping(
 
 
 def source_id_country(source_id):
-    """Infer a country only from a recognized terminal ISO-style XMLTV ID suffix."""
-    return playlist_id_country_code(source_id)
+    """Infer a country from a terminal ISO suffix, including provider feed variants such as .us2."""
+    value = str(source_id or "").strip()
+    country = playlist_id_country_code(value)
+    if country:
+        return country
+    match = re.search(r"\.([a-z]{2})\d+$", value, flags=re.I)
+    if match and match.group(1).upper() in PLAYLIST_ID_COUNTRY_CODES:
+        return normalize_country_code(match.group(1))
+    return ""
 
 def source_region_compatible(target_country, source_id, source_url="", target_id=""):
     """Require region agreement for name-derived candidates."""
