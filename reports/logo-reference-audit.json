@@ -310,7 +310,6 @@
       "tests/test_validate_logo_references.py"
     ],
     "logos/armenia-premium-9b5936f4006146e4e1e9.png": [
-      "reports/logo-authenticity-manifest.json",
       "tests/test_logo_authenticity_manifest.py"
     ],
     "logos/atv.svg": [
@@ -437,7 +436,6 @@
       "tests/test_discovery_run_validation.py"
     ],
     "logos/cctv-9-9b5936f4006146e4e1e9.png": [
-      "reports/logo-authenticity-manifest.json",
       "tests/test_logo_authenticity_manifest.py"
     ],
     "logos/ch/TVM3.ch.png": [
@@ -840,7 +838,6 @@
       "tests/test_logo_provenance.py"
     ],
     "logos/tvs-music-network-9b5936f4006146e4e1e9.png": [
-      "reports/logo-authenticity-manifest.json",
       "tests/test_logo_authenticity_manifest.py"
     ],
     "logos/tvs-sports-bureau.png": [
@@ -929,7 +926,6 @@
     "logos/VelayatTV.ir.png",
     "logos/a/74/animal-planet.png",
     "logos/ajzsbi.png",
-    "logos/armenia-premium-9b5936f4006146e4e1e9.png",
     "logos/bg/VivacomArena.bg.png",
     "logos/blob/main/countries/france/eurosport-1-fr.png",
     "logos/blob/main/countries/france/mgg-tv-fr.png",
@@ -961,7 +957,6 @@
     "logos/blob/main/misc/vod/amc-thrillers-vod.png",
     "logos/blob/main/misc/vod/rakuten-viki-vod.png",
     "logos/br/ChromaTV.br.png",
-    "logos/cctv-9-9b5936f4006146e4e1e9.png",
     "logos/ch/TVM3.ch.png",
     "logos/channel/logos/zingabad.png",
     "logos/de/KiKA.de.png",
@@ -1021,7 +1016,6 @@
     "logos/radio-bd-com/zenith.png",
     "logos/rajdhani-alt.png",
     "logos/tensions-tv.png",
-    "logos/tvs-music-network-9b5936f4006146e4e1e9.png",
     "logos/uk/PBSAmerica.uk.png",
     "logos/urban-action.png",
     "logos/us/Tooncast.us.png",
