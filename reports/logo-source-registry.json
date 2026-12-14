@@ -6163,5 +6163,10 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/CjFA3mj.png",
     "notes": "IPTV-org exact ID: beINMovies4Family.qa IPTV-org public logo dataset Source page: https://i.imgur.com/CjFA3mj.png"
+  },
+  "International-Playlist.m3u|LibelulaChileTV.cl@HD|LibelulaChile TV (720p)|logos/libelulachile-tv-0057ba00751706c8d7dc.png": {
+    "status": "third_party_verified",
+    "source_url": "https://libelulachile.cl/logoTV.png",
+    "notes": "IPTV-org exact ID: LibelulaChileTV.cl IPTV-org public logo dataset Source page: https://libelulachile.cl/logoTV.png"
   }
 }
