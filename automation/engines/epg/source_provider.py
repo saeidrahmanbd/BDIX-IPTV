@@ -1,7 +1,6 @@
 """Isolated EPG source acquisition using the repository's tested generator.
 
-The generator runs in a temporary workspace populated with read-only snapshots of
-both playlists, the approved mapping file, and the last-known-good guide. It
+The generator runs in a temporary workspace populated with a read-only snapshot of the master IPTV playlist, the approved mapping file, and the last-known-good guide. It
 cannot write the checked-out production paths.
 """
 from __future__ import annotations
@@ -20,8 +19,7 @@ DEFAULT_TIMEOUT_SECONDS = 20 * 60
 def build_epg_source_candidate(repository_root: str | Path,
                                timeout_seconds: int = DEFAULT_TIMEOUT_SECONDS,
                                max_workers: int = 8,
-                               iptv_playlist_text: str | None = None,
-                               international_playlist_text: str | None = None) -> str:
+                               iptv_playlist_text: str | None = None) -> str:
     """Generate a candidate XMLTV file in an isolated temporary workspace."""
     if timeout_seconds < 60 or timeout_seconds > 60 * 60:
         raise ValueError("EPG source timeout must be between 60 and 3600 seconds")
@@ -36,7 +34,6 @@ def build_epg_source_candidate(repository_root: str | Path,
         root / "scripts" / "official_epg_sources.py",
         root / "reports" / "epg-channel-mapping.csv",
         root / "IPTV-Playlist.m3u",
-        root / "International-Playlist.m3u",
         root / "epg" / "epg.xml",
     )
     missing = [str(path.relative_to(root)) for path in required if not path.is_file()]
@@ -50,7 +47,6 @@ def build_epg_source_candidate(repository_root: str | Path,
         (workspace / "epg").mkdir()
         for relative in (
             "IPTV-Playlist.m3u",
-            "International-Playlist.m3u",
             "reports/epg-channel-mapping.csv",
             "epg/epg.xml",
         ):
@@ -58,8 +54,6 @@ def build_epg_source_candidate(repository_root: str | Path,
             destination.parent.mkdir(parents=True, exist_ok=True)
             if relative == "IPTV-Playlist.m3u" and iptv_playlist_text is not None:
                 destination.write_text(iptv_playlist_text, encoding="utf-8")
-            elif relative == "International-Playlist.m3u" and international_playlist_text is not None:
-                destination.write_text(international_playlist_text, encoding="utf-8")
             else:
                 shutil.copy2(root / relative, destination)
 
@@ -69,7 +63,7 @@ def build_epg_source_candidate(repository_root: str | Path,
             "import sys\n"
             "sys.path.insert(0, str(Path('scripts').resolve()))\n"
             "import generate_epg\n"
-            "generate_epg.PLAYLISTS = [Path('IPTV-Playlist.m3u'), Path('International-Playlist.m3u')]\n"
+            "generate_epg.PLAYLISTS = [Path('IPTV-Playlist.m3u')]\n"
             "generate_epg.MAPPING = Path('reports/epg-channel-mapping.csv')\n"
             "generate_epg.OUTPUT = Path('epg/epg.xml')\n"
             f"generate_epg.SOURCE_FETCH_WORKERS = {max_workers}\n"
