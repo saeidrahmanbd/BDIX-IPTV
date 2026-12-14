@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5622,
+  "logo_image_files": 5621,
   "all_explicitly_referenced_logo_files": 2967,
   "runtime_referenced_logo_files": 2965,
   "playlist_referenced_logo_files": 2882,
-  "apparently_unreferenced_by_any_text_file": 2655,
-  "apparently_unreferenced_by_runtime_sources": 2657,
+  "apparently_unreferenced_by_any_text_file": 2654,
+  "apparently_unreferenced_by_runtime_sources": 2656,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -36936,7 +36936,6 @@
     "logos/unused/alabbassia-tv-1080p-a283442ef0.png",
     "logos/unused/alanya-posta-tv-240p-1820df71a6.png",
     "logos/unused/alawla-tv-1080p-33c7a600c4.png",
-    "logos/unused/albania-music.png",
     "logos/unused/alcarria-tv-576p-85a12f36d3.png",
     "logos/unused/alfa-omega-tv-1080p-182277a764.png",
     "logos/unused/alkarma-tv-australia-1080p-a1cb6b6f85.png",
