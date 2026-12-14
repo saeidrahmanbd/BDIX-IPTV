@@ -16,7 +16,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **167**
-- Exact-byte duplicate asset clusters: **772**
+- Exact-byte duplicate asset clusters: **771**
 - Playlist references whose asset stem differs from the normalized channel name: **2093**
 - Unreferenced image assets immediately inside logos/: **1024** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
@@ -258,7 +258,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/afn-tv.png, logos/international/afn-tv.png
 - logos/afrobeats.png, logos/unused/afrobeats.png
 - logos/aghani-aghani-tv-1080p.png, logos/international/aghani-aghani-tv-1080p.png
-- logos/albania-music.png, logos/unused/albania-music.png
 - logos/albkanale-music-tv-hd-1080p.png, logos/international/albkanale-music-tv-hd-1080p.png
 - logos/alcance-fm-play-tv.png, logos/international/alcance-fm-play-tv.png
 - logos/alegria-tv-720p-d83a7253e3.png, logos/international/alegria-tv-720p.png

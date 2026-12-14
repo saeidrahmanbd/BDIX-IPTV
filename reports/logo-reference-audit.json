@@ -1030,8 +1030,8 @@
     "logos/vfjgky.png",
     "logos/z/39/zee-classic_800.png"
   ],
-  "exact_duplicate_groups": 772,
-  "exact_duplicate_files": 1451,
+  "exact_duplicate_groups": 771,
+  "exact_duplicate_files": 1450,
   "exact_duplicates": [
     {
       "sha256": "00a4ffa0d7bcad1340e0bf42cd0a5652b04c140a61451be1b63eb7b6bea30e55",
@@ -6195,13 +6195,6 @@
       "files": [
         "logos/cine-plus-frisson-8ed92ebd854efc32930a.png",
         "logos/international/cine-frisson-1080p.png"
-      ]
-    },
-    {
-      "sha256": "d6e1b250226341b06ab4041bca9f6c0cfae2ae6c8f7884c424fee2a103dd501f",
-      "files": [
-        "logos/albania-music.png",
-        "logos/unused/albania-music.png"
       ]
     },
     {

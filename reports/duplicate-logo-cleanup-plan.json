@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "policy": "Planning only. No assets are deleted or moved. A candidate requires a same-named root-level exact-byte copy and no basename/path mention in scanned runtime text. Dynamic references may still exist.",
-  "exact_duplicate_groups": 772,
-  "exact_duplicate_files": 1451,
+  "exact_duplicate_groups": 771,
+  "exact_duplicate_files": 1450,
   "low_risk_review_candidates": [
     {
       "candidate": "logos/unused/best-action-tv-3ed202dc.png",
@@ -50,13 +50,6 @@
       "candidate": "logos/unused/amc-latin-america-1080p-95485d9836.png",
       "retain": "logos/amc-latin-america-1080p-95485d9836.png",
       "sha256": "ac1868f03c710541ecb621733e10d7f89055633a7d72a6b7810861417dce282a",
-      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
-      "requires_review": true
-    },
-    {
-      "candidate": "logos/unused/albania-music.png",
-      "retain": "logos/albania-music.png",
-      "sha256": "d6e1b250226341b06ab4041bca9f6c0cfae2ae6c8f7884c424fee2a103dd501f",
       "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
       "requires_review": true
     },
