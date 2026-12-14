@@ -17,7 +17,7 @@ from pathlib import Path
 from epg_source_cache import fetch_source_bytes
 from epg_mapping_policy import mapping_id_region_compatible, CURATED_REGION_OVERRIDES
 from generate_epg import (
-    ALWAYS_DROP_GENERIC_TITLES, COUNTRY_GROUP_CODES, is_slot_placeholder,
+    ALWAYS_DROP_GENERIC_TITLES, COUNTRY_GROUP_CODES, PLAYLIST_ID_COUNTRY_CODES, is_slot_placeholder,
     normalized_title, normalize_country_code, playlist_entry_country_code, playlist_id_country_code,
     source_country_codes, sources_with_mapped_channels,
 )
