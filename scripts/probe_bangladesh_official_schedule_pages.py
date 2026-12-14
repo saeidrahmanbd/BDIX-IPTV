@@ -23,7 +23,7 @@ from official_epg_sources import (  # noqa: E402
     fetch_maasranga_programmes,
 )
 
-PLAYLISTS = ("IPTV-Playlist.m3u", "International-Playlist.m3u")
+PLAYLISTS = ("IPTV-Playlist.m3u",)
 INACTIVE_GROUPS = {
     "backup", "review", "test", "not playing", "new channels",
     "new backups", "new backup",
@@ -257,7 +257,7 @@ def main():
         "- No subscriber login, app token, private endpoint, session cookie or API key is used.",
         "- Backup, Review, New Channels and New Backups are counted as inactive groups for the active-match column.",
         "",
-        f"- Bangladesh-scope unique IDs in both playlists (group-title Bangladesh or .bd ID): **{in_scope}**",
+        f"- Bangladesh-scope unique IDs in IPTV-Playlist.m3u (group-title Bangladesh or .bd ID): **{in_scope}**",
         f"- IDs currently in active groups: **{active}**",
         f"- Schedule window: **-6 hours to +7 days**",
         "",
