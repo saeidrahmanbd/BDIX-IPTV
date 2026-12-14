@@ -1,19 +1,35 @@
 # Repository hygiene cleanup — 14 December 2026
 
+## Round 1 — obsolete one-time workflow
+
 Branch: `cleanup/repository-hygiene-2026-12-14`
 
-## Scope
+- Removed `.github/workflows/international-not-playing-one-time.yml`, which targeted the retired `Not Playing` group.
+- Preserved its generated CSV at `reports/archive/legacy-international-not-playing-probe.csv`.
+- Kept separately gated manual import, Automation V2, recovery and production workflows.
+- Verified both playlists, EPG and logo paths were unchanged by that cleanup.
 
-This conservative cleanup removes a confirmed obsolete one-time probe workflow and archives its generated output. It does not change either published playlist, channel metadata, stream URLs, logo files, EPG data, production automation schedules, deployment code, or Git history.
+## Round 2 — stale report organization and duplicate license
 
-## Changes
+Branch: `cleanup/archive-stale-reports-2026-12-14`
 
-- Removed `.github/workflows/international-not-playing-one-time.yml`. Its one-time probe targets the retired `Not Playing` group, while the maintained playlist convention is `Review`. The workflow has no scheduled role and its only in-repository reference is its own workflow definition.
-- Moved the historical output `reports/international-not-playing-probe.csv` to `reports/archive/legacy-international-not-playing-probe.csv`. The data is retained for audit; the old workflow is not retained as an active action.
-- Kept `.github/workflows/one-time-international-import.yml` because it is a separately gated manual recovery/import tool. It requires explicit boolean confirmation and runs under the shared playlist writer lock.
-- Kept dated country and logo research CSVs in place because they contain evidence and are referenced by existing audit documentation. These should not be deleted as mere clutter.
-- Kept `logos/unused/`, Automation V2, legacy production workflows, EPG, Xtream and Analytics components because active scripts, recovery paths, deployment documentation or migration contracts depend on them.
+- Moved 12 dated discovery/check snapshots from `reports/` into `reports/archive/`. They are historical run records, not current operational dashboards; their contents are preserved byte-for-byte.
+- Moved `reports/international-not-playing-promotions.csv` into the archive as `legacy-international-not-playing-promotions.csv`. Its legacy queue terminology is historical; the CSV data is retained.
+- Removed `docs/LICENSE`, an exact byte-identical duplicate of the canonical root `LICENSE`; updated `docs/README.md` to link to the root license.
+- Updated the archive index so historical reports remain discoverable.
 
-## Verification required
+## Inventory observations
 
-Run the full repository regression suite and inspect the PR diff before merging. Confirm the two production playlist blobs, EPG publication and all logo assets are unchanged. No direct commit to `main` and no history rewrite is part of this cleanup.
+At the audited main-branch tree, the repository contained 6,210 tree entries, including 5,653 logo images (about 255 MB by tracked path size), 99 report files (about 12.9 MB), 48 documentation files, and 37 workflow files. A Git-blob comparison found 791 duplicate-image groups. Duplicate images are not automatically deletable: many are deliberately mirrored between root, country, and unused/recovery locations.
+
+## Explicit preservation
+
+Neither round changes playlist entries or URLs, EPG content, logo assets, stream-protection rules, production workflow definitions (other than the retired one-time workflow in Round 1), automation code, worker deployments, or Git history. No history rewrite or bulk logo deletion is included.
+
+## Follow-up candidates — audit before any removal
+
+- Review duplicate logos only with path-level reference, dynamic loader, recovery and provenance checks. Keep `logos/unused/` until its recovery dependencies are conclusively retired.
+- Consider generated report retention/rotation only after identifying all producer, consumer, dashboard and freshness-guard contracts. Active histories and manifests remain in place.
+- Review documentation overlap only where links and compatibility bookmarks can be preserved.
+
+All archival moves preserve source content; no channel, stream or logo identity was inferred or fabricated.
