@@ -101,3 +101,21 @@ The active provenance registry contains **1,233 records**. The reconciliation ar
 Localization left **12 active entries** without verified logo artwork (2 IPTV and 10 International), plus 10 Review-queue entries. A further 374 adult entries remain intentionally excluded from logo localization by the current policy. No external, relative, Nvision, invalid/blocked, or non-PNG logo references remain.
 
 The refreshed reference audit still reports **117 missing runtime logo targets** and **29 dynamic-reference source files** for separate investigation. These are retained as audit findings rather than treated as proof that any particular channel logo is safe to delete or replace.
+
+
+## Post-cleanup verification
+
+A second read-only deep scan was run after the 27 evidence-backed `logos/unused/` removals and the three known-placeholder removals:
+
+- Run: [#49338634663](https://github.com/saeidrahmanbd/BDIX-IPTV/actions/runs/49338634663)
+- Audit commit: `939131befe570238991649b37d3f3043f49a33f5`
+- Assets scanned: **5,621** (254,435,663 bytes)
+- `logos/unused/`: **709** files (34,337,241 bytes)
+- Image decode failures: **0**
+- Exact duplicate groups: **771**
+- Exact duplicate extra copies: **1,450** (46,758,145 bytes)
+- Perceptual similarity pairs requiring identity review: **16,033**
+- Dynamic-reference source files flagged: **29**
+- Remaining unused exact-copy review candidates: **90** (4,992,037 bytes)
+
+This verification run is read-only and performed no further deletion. The remaining 90 candidates and perceptual matches are preserved because static reference absence alone does not prove that dynamically constructed recovery paths are unused. The current logo reference audit reports zero known placeholder files and zero playlist-referenced placeholder assets.
