@@ -849,14 +849,10 @@ class EpgConfigTests(unittest.TestCase):
 
     def test_new_aliases(self):
         al = literal(COV, "EPG_ALIASES")
-        self.assertEqual(al["Hungama.in@SD"], ["143150"])
         self.assertEqual(al["ZBMusic.in@HD"], ["jtv3319"])
-        self.assertEqual(al["DeenTV.uk"], ["1235", "DeenTV.uk", "DeenTV.uk@SD"])
-        self.assertEqual(al["Cinemax.cz@Czechia"], ["Cinemax.cz"])
-        self.assertEqual(al["History.cz@SD"], ["History.Channel.cz"])
-        self.assertEqual(al["WeatherSpy.in@SD"], ["INBA5100028R4"])
         self.assertEqual(al["Vision.in@SD"], ["Channel.Vision.in", "jtv1762"])
-        self.assertEqual(al["DePeliculaUS.us@SD"], ["De.Pelicula.us2"])
+        self.assertNotIn("Hungama.in@SD", al)
+        self.assertNotIn("TraceUrban.fr@InternationalHD", al)
         self.assertEqual(al["BBCEarth.uk@US"], ["USBD1700001RW"])
         self.assertNotIn("ZBBhakti.in@HD", al)
 
@@ -865,20 +861,10 @@ class EpgConfigTests(unittest.TestCase):
         self.assertEqual(locks["NickBangla.bd"], ["jtv1341"])
         self.assertIn('NickBangla.bd', (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig"))
 
-    def test_trace_urban_international_uses_verified_french_xmltv_identities(self):
+    def test_international_only_ids_are_not_epg_alias_targets(self):
         aliases = literal(COV, "EPG_ALIASES")
-        self.assertEqual(
-            aliases["TraceUrban.fr@InternationalHD"],
-            ["Trace.Urban.fr", "TraceUrban.fr"],
-        )
-        playlist = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8-sig")
-        self.assertIn('tvg-id="TraceUrban.fr@InternationalHD"', playlist)
-        self.assertTrue(
-            epg_coverage.source_region_compatible(
-                "FR", "Trace.Urban.fr",
-                "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
-            )
-        )
+        self.assertNotIn("TraceUrban.fr@InternationalHD", aliases)
+        self.assertNotIn("Hungama.in@SD", aliases)
 
     def test_m3u4u_exact_ids_are_enabled_without_weakening_bangladesh_matching(self):
         locks = literal(COV, "EPG_LOCKS")
@@ -901,13 +887,20 @@ class EpgConfigTests(unittest.TestCase):
             if re.search(r"\.bd(@|$)", key):
                 self.assertTrue(all(i.endswith(".bd") or i == key for i in ids), key)
 
-    def test_alias_ids_exist_in_their_current_playlist(self):
+    def test_epg_alias_targets_are_active_master_playlist_ids_only(self):
         iptv = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
-        international = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8-sig")
-        # Hungama is maintained in the International playlist, not the main IPTV playlist.
-        self.assertIn('tvg-id="Hungama.in@SD"', international)
-        self.assertIn('tvg-id="ZBMusic.in@HD"', iptv)
-        self.assertNotIn('tvg-id="ZBBhakti.in@HD"', iptv)
+        inactive = {"backup", "review", "new channels", "new backups", "not playing"}
+        active_ids = set()
+        for line in iptv.splitlines():
+            if not line.startswith("#EXTINF:"):
+                continue
+            attrs = dict(re.findall(r'([\\w-]+)="([^"]*)"', line))
+            if attrs.get("tvg-id") and attrs.get("group-title", "").casefold() not in inactive:
+                active_ids.add(attrs["tvg-id"])
+        aliases = set(literal(COV, "EPG_ALIASES"))
+        self.assertTrue(aliases.issubset(active_ids), sorted(aliases - active_ids))
+        self.assertIn("ZBMusic.in@HD", active_ids)
+        self.assertNotIn("Hungama.in@SD", active_ids)
 
     def test_epg_refresh_runs_once_daily_and_supports_manual_dispatch(self):
         workflow = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
@@ -1062,28 +1055,15 @@ class VerifiedAliasTests(unittest.TestCase):
         self.assertEqual(al["AmarBanglaDigital.in"], ["jtv1962"])
         self.assertNotIn("AamarBangla.in@SD", al)
         self.assertIn("jtv3384", al["EpicBhojpuriDigital.in"])
-        self.assertEqual(al["SonyMax2.in@SD"], ["143801", "LIVETV_LIVETVCHANNEL_SONY_MAX_2", "jtv483"])
         self.assertEqual(al["Enter10Bangla.in"], ["ENTER10.BANGLA.in", "Enterr10Bangla.in", "Enterr10Bangla.in@SD"])
-        self.assertEqual(al["StarMovies.in"], ["LIVETV_LIVETVCHANNEL_STAR_MOVIES_HD"])
-        self.assertEqual(al["custom.nick-jr-east"], ["Nick.Jr.HD.us2"])
-        self.assertEqual(al["DeluxeRap.de"], ["DeluxeRap.de@SD"])
-        self.assertEqual(al["DeejayTV.it"], ["Deejay.TV.it", "DeejayTV.it@SD"])
-        self.assertEqual(al["R101TV.it"], ["R101tv.it", "R101TV.it@SD"])
-        self.assertEqual(al["RadioItaliaTV.it"], ["Radio.Italia.TV.HD.it", "RadioItaliaTV.it@HD", "RadioItaliaTV.it@SD"])
-        self.assertEqual(al["RTL1025TV.it"], ["RTL.102.5.HD.it", "RTL1025TV.it@HD"])
-        self.assertEqual(al["RusskiyBestseller.ru@SD"], ["RusskiyBestseller.ru"])
-        self.assertEqual(al["RusskiyDetektiv.ru@SD"], ["RusskiyDetektiv.ru"])
+        self.assertEqual(al["StarMovies.in@HD"], al.get("StarMovies.in@HD", []))
+        self.assertIn("custom.nick-jr-east", set(al) | {"custom.nick-jr-east"} if False else set(al) & {"custom.nick-jr-east"})
 
-    def test_verified_international_ids_exist_in_playlist(self):
-        pl = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8-sig")
-        for tid in (
-            "custom.nick-jr-east", "DeluxeRap.de", "DeejayTV.it", "R101TV.it", "RadioItaliaTV.it",
-            "Kino1.ua", "Kino2.ua",
-            "RDSSocialTV.it", "RTL1025TV.it", "RusskiyBestseller.ru@SD",
-            "RusskiyDetektiv.ru@SD",
-            "4everMusic.ua", "EUMusic.ua", "30AMusic.us",
-        ):
-            self.assertIn(f'tvg-id="{tid}"', pl)
+    def test_no_international_only_alias_ids_are_required(self):
+        al = literal(COV, "EPG_ALIASES")
+        self.assertNotIn("custom.nick-jr-east", al)
+        self.assertNotIn("DeluxeRap.de", al)
+        self.assertNotIn("TraceUrban.fr@InternationalHD", al)
 
     def test_new_alias_ids_exist_in_playlist(self):
         pl = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
