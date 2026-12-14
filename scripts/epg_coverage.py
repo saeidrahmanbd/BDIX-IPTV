@@ -52,8 +52,6 @@ EPG_ALIASES = {
     "WildFlixHindi.in": ["IN460000585"],
     "WorldWarTV.us": ["WorldWarTV.uk"],
     "custom.moviesphereau": ["Moviesphere.au"],
-    # Exact Poland-region candidate from the 2026-11-06 strict unmapped audit:
-    # FightBox Poland -> FightBox.pl (56 usable current/future programme rows).
     "MTV.in@SD": ["MTV.in", "jtv248", "248"],
     "DDNational.in@SD": ["DD.National.in", "DDNational.in", "577110", "158252", "158253", "ts1218", "ts191", "LIVETV_LIVETVCHANNEL_DD_NATIONAL", "LIVETV_LIVETVCHANNEL_DD_NATIONAL_HD", "jtv202", "202"],
     "DangalTV.in@SD": ["DANGAL.in", "Dangal.in", "576965", "142771", "LIVETV_LIVETVCHANNEL_DANGAL", "jtv701", "701"],
@@ -75,10 +73,6 @@ EPG_ALIASES = {
     # Verified against current JioTV/Dish TV source IDs for the same channels.
     "AmarBanglaDigital.in": ["jtv1962"],
     "EpicBhojpuriDigital.in": ["157803", "jtv3384"],
-    # Exact, region-compatible candidates from the 2026-11-04 strict unmapped audit.
-    # Cinemax and History resolve to Czech XMLTV identities with current schedules
-    # in the Czech regional feed; WeatherSpy resolves to the India Samsung TV Plus
-    # identity. These are explicit aliases, not broad name-matching rules.
     "Vision.in@SD": ["Channel.Vision.in", "jtv1762"],
     "custom.ddbharati": ["DD.bharati.in"],
     "custom.historytv18hindi": ["History.TV18.HD.Hindi.in"],
