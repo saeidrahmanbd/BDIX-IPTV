@@ -90,7 +90,7 @@ The former one-time owner-requested migration authorization was revoked on 2026-
 ## International-Playlist.m3u — automation-controlled
 
 Daily automation must:
-- Maintain channel metadata, authentic local logos, EPG mappings and correct country/genre grouping.
+- Maintain channel metadata, authentic local logos and correct country/genre grouping. EPG mappings are outside the International playlist's scope.
 - Probe all streams and maintain consecutive Bangladesh-calendar-day failure history.
 - Never retire an exact stream URL while it remains in the Master playlist primary inventory. After three definitive failed days, keep that Master-owned stream in `Review`; normal three-day retirement resumes only after the owner removes the URL from the Master primary playlist.
 - Move a first-day definitive failure to `Review`; remove a stream only after three consecutive definitive failed days. A missed day restarts the streak; an inconclusive/authentication/rate-limit/geo-block result is not a definitive failure and cannot authorize deletion.
