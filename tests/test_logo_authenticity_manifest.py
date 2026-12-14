@@ -41,9 +41,12 @@ class LogoAuthenticityManifestTests(unittest.TestCase):
         self.assertEqual(match, "same-asset-stem-format-conversion")
         self.assertEqual(source.get("status"), "third_party_verified")
 
-    def test_classic_movies_fallback_is_explicitly_unofficial(self):
+    def test_classic_movies_fallback_provenance_is_preserved_as_history(self):
         registry = json.loads(
             (ROOT / "reports" / "logo-source-registry.json").read_text(encoding="utf-8")
+        )
+        archive = json.loads(
+            (ROOT / "reports" / "archive" / "logo-source-registry-reconciliation-2026-12-14.json").read_text(encoding="utf-8")
         )
         logo = (
             "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/"
@@ -53,11 +56,46 @@ class LogoAuthenticityManifestTests(unittest.TestCase):
         source, match = provenance_for(
             registry, "IPTV-Playlist.m3u", metadata, "Classic Movies", logo
         )
+        key = "IPTV-Playlist.m3u|custom.classic.movies|Classic Movies|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/classic-movies-27994c39.png"
+        historical = archive["entries"][key]
 
-        self.assertEqual(match, "exact-key")
-        self.assertEqual(source.get("status"), "generated_fallback")
-        self.assertFalse(source.get("source_url"))
-        self.assertIn("unofficial fallback", source.get("notes", "").casefold())
+        self.assertEqual(match, "none")
+        self.assertEqual(source, {})
+        self.assertEqual(historical.get("status"), "generated_fallback")
+        self.assertEqual(historical.get("_archive_reason"), "stale_asset_path")
+        self.assertFalse(historical.get("source_url"))
+        self.assertIn("unofficial fallback", historical.get("notes", "").casefold())
+
+    def test_four_confirmed_placeholder_assets_are_removed_and_archived(self):
+        archive = json.loads(
+            (ROOT / "reports" / "archive" / "logo-source-registry-reconciliation-2026-12-14.json").read_text(encoding="utf-8")
+        )
+        paths = (
+            "logos/armenia-premium-9b5936f4006146e4e1e9.png",
+            "logos/cctv-9-9b5936f4006146e4e1e9.png",
+            "logos/tvs-music-network-9b5936f4006146e4e1e9.png",
+            "logos/tvs-sports-bureau.png",
+        )
+        archived = {item["path"] for item in archive["removed_placeholder_assets"]}
+        for path in paths:
+            with self.subTest(path=path):
+                self.assertFalse((ROOT / path).exists())
+                self.assertIn(path, archived)
+                for playlist in ("IPTV-Playlist.m3u", "International-Playlist.m3u"):
+                    text = (ROOT / playlist).read_text(encoding="utf-8")
+                    self.assertNotIn(path, text)
+
+    def test_stale_registry_paths_are_archived_without_losing_original_records(self):
+        registry = json.loads(
+            (ROOT / "reports" / "logo-source-registry.json").read_text(encoding="utf-8")
+        )
+        archive = json.loads(
+            (ROOT / "reports" / "archive" / "logo-source-registry-reconciliation-2026-12-14.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(archive["reconciliation"]["stale_registry_path_entries"], 787)
+        self.assertEqual(archive["reconciliation"]["archived_entry_count"], 790)
+        self.assertEqual(len(registry), 1233)
+        self.assertEqual(len(archive["entries"]), 790)
 
 
 if __name__ == "__main__":

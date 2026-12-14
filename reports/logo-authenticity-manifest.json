@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T15:53:14.615060+00:00",
+  "generated_at_utc": "2026-12-14T16:16:00+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,13 +11,13 @@
     "International-Playlist.m3u": 4117
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "52d6bd960452fc48578debebc36dbe4d0ffdf8d4e7d1965ae6fb2dfa06b88340",
-    "International-Playlist.m3u": "25d4c90102089dff3ff11daf555b706cd74c1990ea0debdf38487d9642a83d07"
+    "IPTV-Playlist.m3u": "5a7444c8650c397cbc6cf1325deca89134695d4ccf4877b833432151c5468dad",
+    "International-Playlist.m3u": "3a9b12436e8d4a5de2538fbd2269e5542e8e12f87a031818a06a5915d36cf5cb"
   },
   "status_counts": {
-    "needs_review": 4577,
+    "needs_review": 4580,
     "generated_fallback": 1,
-    "third_party_verified": 1190
+    "third_party_verified": 1187
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
@@ -26,8 +26,8 @@
       "third_party_verified": 101
     },
     "International-Playlist.m3u": {
-      "needs_review": 3028,
-      "third_party_verified": 1089
+      "needs_review": 3031,
+      "third_party_verified": 1086
     }
   },
   "entry_count": 5768,
@@ -10074,11 +10074,11 @@
       "channel_name": "TVS Music Network",
       "tvg_id": "TVSMusicNetwork.us@SD",
       "channel_id": "TVSMusicNetwork.us@SD",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvs-music-network-9b5936f4006146e4e1e9.png",
+      "logo": "",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "reason": "Known Imgur missing-image placeholder removed. No replacement logo is asserted; original source attribution is retained in the dated provenance archive.",
       "registry_conflict": ""
     },
     {
@@ -46968,11 +46968,11 @@
       "channel_name": "TVS Music Network",
       "tvg_id": "TVSMusicNetwork.us@SD",
       "channel_id": "TVSMusicNetwork.us@SD",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvs-music-network-9b5936f4006146e4e1e9.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/pXOyNEy.png",
-      "reason": "Exact TVSMusicNetwork.us entry and matching logo reference in a public channel playlist Community playlist source attribution; original TVS branding rights retained by the broadcaster Source page: https://github.com/vbelevcev/SkyTV/blob/main/UzbaTVFull.m3u8",
+      "logo": "",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "Known Imgur missing-image placeholder removed. No replacement logo is asserted; original source attribution is retained in the dated provenance archive.",
       "registry_conflict": ""
     },
     {
@@ -48515,11 +48515,11 @@
       "channel_name": "Armenia Premium",
       "tvg_id": "ArmeniaPremium.am@SD",
       "channel_id": "ArmeniaPremium.am@SD",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/armenia-premium-9b5936f4006146e4e1e9.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/IxOFvqz.png",
-      "reason": "Exact Armenia Premium channel listing Broadcaster logo served by a community playlist; reuse rights not specified Source page: https://gist.github.com/Hyperat0m/d33781da55beef57e91956f9e35b31b3",
+      "logo": "",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "Known Imgur missing-image placeholder removed. No replacement logo is asserted; original source attribution is retained in the dated provenance archive.",
       "registry_conflict": ""
     },
     {
@@ -49932,11 +49932,11 @@
       "channel_name": "CCTV-9",
       "tvg_id": "CCTV9.cn@SD",
       "channel_id": "CCTV9.cn@SD",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv-9-9b5936f4006146e4e1e9.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/3tivvMm.png",
-      "reason": "IPTV-org exact ID: CCTV9.cn IPTV-org public logo dataset Source page: https://i.imgur.com/3tivvMm.png",
+      "logo": "",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "Known Imgur missing-image placeholder removed. No replacement logo is asserted; original source attribution is retained in the dated provenance archive.",
       "registry_conflict": ""
     },
     {
@@ -60969,11 +60969,11 @@
       "channel_name": "TVS Sports Bureau",
       "tvg_id": "TVSSportsBureau.us@SD",
       "channel_id": "TVSSportsBureau.us@SD",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvs-sports-bureau.png",
+      "logo": "",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "reason": "Known Imgur missing-image placeholder removed. No replacement logo is asserted; original source attribution is retained in the dated provenance archive.",
       "registry_conflict": ""
     },
     {
