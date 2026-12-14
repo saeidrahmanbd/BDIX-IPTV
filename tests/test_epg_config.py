@@ -1056,8 +1056,9 @@ class VerifiedAliasTests(unittest.TestCase):
         self.assertNotIn("AamarBangla.in@SD", al)
         self.assertIn("jtv3384", al["EpicBhojpuriDigital.in"])
         self.assertEqual(al["Enter10Bangla.in"], ["ENTER10.BANGLA.in", "Enterr10Bangla.in", "Enterr10Bangla.in@SD"])
-        self.assertEqual(al["StarMovies.in@HD"], al.get("StarMovies.in@HD", []))
-        self.assertIn("custom.nick-jr-east", set(al) | {"custom.nick-jr-east"} if False else set(al) & {"custom.nick-jr-east"})
+        self.assertEqual(al["ZBMusic.in@HD"], ["jtv3319"])
+        self.assertNotIn("custom.nick-jr-east", al)
+        self.assertNotIn("Hungama.in@SD", al)
 
     def test_no_international_only_alias_ids_are_required(self):
         al = literal(COV, "EPG_ALIASES")
