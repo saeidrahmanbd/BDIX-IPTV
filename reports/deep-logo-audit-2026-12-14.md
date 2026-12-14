@@ -2,25 +2,25 @@
 
 ## Audit evidence
 
-- Deep Logo Reference and Perceptual Audit: [GitHub Actions run #49333975462](https://github.com/saeidrahmanbd/BDIX-IPTV/actions/runs/49333975462)
-- Audit commit: `c240c978de192f1c1c5ae7fc8f383e8294451fa3`
-- Artifact: `deep-logo-audit` (JSON and Markdown; SHA-256 `1f29b9277d58b6ecd064b38b3ca3faf36dacae3fc3b5246ddcd3eae04dab6d41`)
+- Deep Logo Reference and Perceptual Audit: [GitHub Actions run #49337118128](https://github.com/saeidrahmanbd/BDIX-IPTV/actions/runs/49333975462)
+- Audit commit: `c4873af86e376dbb836f134d9b6c8dc38c516793`
+- Artifact: `deep-logo-audit` (JSON and Markdown; SHA-256 `e0372d75d32534aba4cb00b8a34c52b69b9e1e54548e4865df2cbd9bdec2b2a4`)
 
 ## Full scan
 
 | Measure | Result |
 |---|---:|
-| Image assets scanned | 5,651 |
-| Total asset bytes | 255,212,664 |
-| `logos/unused/` assets | 736 |
-| Exact duplicate groups | 790 |
-| Exact duplicate extra copies | 1,479 |
-| Exact duplicate extra bytes | 47,534,643 |
+| Image assets scanned | 5,621 |
+| Total asset bytes | 254,435,663 |
+| `logos/unused/` assets | 709 |
+| Exact duplicate groups | 771 |
+| Exact duplicate extra copies | 1,450 |
+| Exact duplicate extra bytes | 46,758,145 |
 | Decode failures | 0 |
-| Assets without scanned playlist/runtime references | 2,600 |
+| Assets without scanned playlist/runtime references | 2,573 |
 | Dynamic-reference source files flagged | 29 |
-| Perceptual similarity pairs for manual review | 16,055 |
-| Exact-copy review candidates in `logos/unused/` | 116 |
+| Perceptual similarity pairs for manual review | 16,033 |
+| Exact-copy review candidates in `logos/unused/` | 90 |
 
 Perceptual matches were not used as deletion authority. Similar artwork can represent distinct regional or channel variants.
 
@@ -81,4 +81,23 @@ This change:
 - Blocks the known placeholder by content hash in shared logo validation, so a different filename or source URL cannot bypass the block.
 - Adds regression coverage for content-hash blocking and archive/registry consistency.
 
-The next successful logo-localization run will regenerate the derived authenticity and reference reports from the corrected playlists and registry.
+
+## Final localization and authenticity manifest
+
+The final localization workflow completed successfully in [run #49337481281](https://github.com/saeidrahmanbd/BDIX-IPTV/actions/runs/49337481281). Its final commit, `7fc2c5efa6867d5b55dba40ca28a220c0020f1c6`, updated derived reports only; neither playlist file nor any stream URL was changed in that pass.
+
+The regenerated manifest contains **5,768 playlist entries**:
+- Third-party verified: **1,027**
+- Needs authenticity review: **4,741**
+- Officially verified: **0**
+- Generated fallback artwork: **0**
+
+Playlist fingerprints in the manifest were independently checked against the current playlist contents:
+- `IPTV-Playlist.m3u`: `5a7444c8650c397cbc6cf1325deca89134695d4ccf4877b833432151c5468dad`
+- `International-Playlist.m3u`: `3a9b12436e8d4a5de2538fbd2269e5542e8e12f87a031818a06a5915d36cf5cb`
+
+The active provenance registry contains **1,233 records**. The reconciliation archive preserves **787 stale-path records** and the placeholder provenance history; all **four** confirmed placeholder assets are archived as removed. The refreshed reference audit reports **zero known placeholder files** and **zero playlist references** to them.
+
+Localization left **12 active entries** without verified logo artwork (2 IPTV and 10 International), plus 10 Review-queue entries. A further 374 adult entries remain intentionally excluded from logo localization by the current policy. No external, relative, Nvision, invalid/blocked, or non-PNG logo references remain.
+
+The refreshed reference audit still reports **117 missing runtime logo targets** and **29 dynamic-reference source files** for separate investigation. These are retained as audit findings rather than treated as proof that any particular channel logo is safe to delete or replace.
