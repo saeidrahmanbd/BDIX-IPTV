@@ -6,9 +6,11 @@
   "reconciliation": {
     "stale_registry_path_entries": 787,
     "placeholder_provenance_entries": 3,
-    "archived_entry_count": 790,
+    "archived_entry_count": 791,
     "active_registry_entry_count": 1233,
-    "policy": "Original registry keys and record fields are retained verbatim; _archive_reason is additive. Historical records are not deleted."
+    "policy": "Original registry keys and record fields are retained verbatim; _archive_reason is additive. Historical records are not deleted.",
+    "known_placeholder_content_entries": 3,
+    "blocked_placeholder_sha256": "9b5936f4006146e4e1e9025b474c02863c0b5614132ad40db4b925a10e8bfbb9"
   },
   "entries": {
     "IPTV-Playlist.m3u|custom.tv9.bangla|TV9 Bangla|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/generated-fallback-tv9-bangla.svg": {
@@ -4101,7 +4103,8 @@
       "status": "third_party_verified",
       "source_url": "https://i.imgur.com/IxOFvqz.png",
       "notes": "Exact Armenia Premium channel listing Broadcaster logo served by a community playlist; reuse rights not specified Source page: https://gist.github.com/Hyperat0m/d33781da55beef57e91956f9e35b31b3",
-      "_archive_reason": "confirmed_placeholder_asset_removed"
+      "_archive_reason": "confirmed_placeholder_asset_content_sha256",
+      "_placeholder_sha256": "9b5936f4006146e4e1e9025b474c02863c0b5614132ad40db4b925a10e8bfbb9"
     },
     "International-Playlist.m3u|KantipurMax.np@SD|Kantipur Max [ ]|logos/kantipur-max-aa9dcce37bc9ecc63583.jpg": {
       "status": "third_party_verified",
@@ -4137,7 +4140,8 @@
       "status": "third_party_verified",
       "source_url": "https://i.imgur.com/3tivvMm.png",
       "notes": "IPTV-org exact ID: CCTV9.cn IPTV-org public logo dataset Source page: https://i.imgur.com/3tivvMm.png",
-      "_archive_reason": "confirmed_placeholder_asset_removed"
+      "_archive_reason": "confirmed_placeholder_asset_content_sha256",
+      "_placeholder_sha256": "9b5936f4006146e4e1e9025b474c02863c0b5614132ad40db4b925a10e8bfbb9"
     },
     "International-Playlist.m3u|CinePlusClassic.fr@SD|Cine+ Classic|logos/cine-plus-classic-bc41b278d8f839451504.jpg": {
       "status": "third_party_verified",
@@ -4750,6 +4754,13 @@
       "source_url": "https://static.wikia.nocookie.net/logopedia/images/f/f5/4Y_2025.svg",
       "notes": "IPTV-org exact ID: 4Y.lv IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/f/f5/4Y_2025.svg",
       "_archive_reason": "stale_asset_path"
+    },
+    "IPTV-Playlist.m3u|TVSMusicNetwork.us@SD|TVS Music Network|logos/tvs-music-network-9b5936f4006146e4e1e9.png": {
+      "status": "third_party_verified",
+      "source_url": "https://i.imgur.com/pXOyNEy.png",
+      "notes": "Exact TVSMusicNetwork.us entry and matching logo reference in a public channel playlist Community playlist source attribution; original TVS branding rights retained by the broadcaster Source page: https://github.com/vbelevcev/SkyTV/blob/main/UzbaTVFull.m3u8",
+      "_archive_reason": "confirmed_placeholder_asset_content_sha256",
+      "_placeholder_sha256": "9b5936f4006146e4e1e9025b474c02863c0b5614132ad40db4b925a10e8bfbb9"
     }
   },
   "removed_placeholder_assets": [
