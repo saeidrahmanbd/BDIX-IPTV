@@ -50,15 +50,19 @@ runtime_roots=("scripts/","automation/",".github/")
 for p in ROOT.rglob("*"):
  if not p.is_file() or p.is_symlink() or "logos" in p.relative_to(ROOT).parts:continue
  rel=p.relative_to(ROOT).as_posix()
- if rel.startswith("reports/") or p.suffix.lower() not in TEXT_EXT:continue
+ registries=("reports/logo-source-registry.json","reports/logo-authenticity-manifest.json")
+ if (rel.startswith("reports/") and rel not in registries) or p.suffix.lower() not in TEXT_EXT:continue
  try:t=p.read_text(encoding="utf-8")
  except Exception:continue
  for m in EXPLICIT.finditer(t):explicit[m.group(1)].add(rel)
- if rel in PLAYLISTS or rel.startswith(runtime_roots) or rel in ("reports/logo-source-registry.json","reports/logo-authenticity-manifest.json"):
+ if rel.startswith(runtime_roots):
+  # Executable code may resolve a logo by basename. Do not apply this to
+  # playlists or explicit registries: they contain concrete paths, and a
+  # root-level path must not falsely mark an unused/ subdirectory copy used.
   for name in paths:
    if Path(name).name in t:basename[name].add(rel)
-  if rel.startswith(runtime_roots) or rel in ("reports/logo-source-registry.json","reports/logo-authenticity-manifest.json"):
-   if DYNAMIC.search(t):dynamic.append({"source":rel,"matches":DYNAMIC.findall(t)[:20]})
+ if rel.startswith(runtime_roots) or rel in registries:
+  if DYNAMIC.search(t):dynamic.append({"source":rel,"matches":DYNAMIC.findall(t)[:20]})
 playlist=defaultdict(set)
 for pl in PLAYLISTS:
  p=ROOT/pl
@@ -105,7 +109,7 @@ for group in exact:
   manifest.append({"delete_candidate":candidate,"retain_candidates":referenced,"sha256":r["sha256"],"git_blob":r["git_blob"],"bytes":r["bytes"],"checks":{"exact_bytes_identical_to_retained_candidate":True,"playlist_reference_absent":True,"runtime_reference_absent_in_scanned_sources":True,"stored_under_unused_directory":True},"review_status":"manual review required","deletion_authorized":False})
 
 head=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
-summary={"assets":len(assets),"decode_failures":sum(bool(x["decode_error"]) for x in records.values()),"explicit_reference_targets":len(explicit),"assets_with_playlist_refs":sum(bool(x["playlist_references"]) for x in records.values()),"assets_with_runtime_refs":sum(bool(x["runtime_references"]) for x in records.values()),"assets_without_scanned_playlist_or_runtime_refs":sum(not x["playlist_references"] and not x["runtime_references"] for x in records.values()),"exact_duplicate_groups":len(exact),"exact_duplicate_extra_copies":sum(len(x["files"])-1 for x in exact),"nonidentical_perceptual_pairs_hamming_le_8":len(pairs),"dynamic_reference_sources_flagged":len(dynamic),"unused_exact_duplicate_review_candidates":len(manifest)}
+summary={"assets":len(assets),"asset_bytes":sum(p.stat().st_size for p in assets),"unused_directory_assets":sum(name.startswith("logos/unused/") for name in paths),"unused_directory_bytes":sum(p.stat().st_size for name,p in paths.items() if name.startswith("logos/unused/")),"decode_failures":sum(bool(x["decode_error"]) for x in records.values()),"explicit_reference_targets":len(explicit),"assets_with_playlist_refs":sum(bool(x["playlist_references"]) for x in records.values()),"assets_with_runtime_refs":sum(bool(x["runtime_references"]) for x in records.values()),"assets_without_scanned_playlist_or_runtime_refs":sum(not x["playlist_references"] and not x["runtime_references"] for x in records.values()),"exact_duplicate_groups":len(exact),"exact_duplicate_extra_copies":sum(len(x["files"])-1 for x in exact),"exact_duplicate_extra_bytes":sum(records[name]["bytes"] for group in exact for name in sorted(group["files"])[1:]),"nonidentical_perceptual_pairs_hamming_le_8":len(pairs),"dynamic_reference_sources_flagged":len(dynamic),"unused_exact_duplicate_review_candidates":len(manifest),"unused_exact_duplicate_review_bytes":sum(x["bytes"] for x in manifest)}
 report={"schema_version":1,"repository_head":head,"summary":summary,"dynamic_reference_sources":dynamic,"exact_duplicate_groups":exact,"perceptual_pairs":pairs,"deletion_manifest":manifest,"assets":records,"safety":{"playlists_modified":False,"assets_deleted":False,"deletion_performed":False,"limitations":["Dynamic runtime construction is flagged but cannot be proven safe by static scanning alone.","Perceptual hash matches are candidates, not proof of same channel identity.","Manifest candidates are not deletion authorization."]}}
 out=ROOT/"reports";out.mkdir(exist_ok=True)
 (out/"logo-deep-audit.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
@@ -116,3 +120,5 @@ md+=["","## Exact-copy manifest"]+[f"- DELETE REVIEW: {x['delete_candidate']}; R
 md+=["","## Safety","- No playlist modified.","- No asset deleted."]
 (out/"logo-deep-audit.md").write_text("\n".join(md)+"\n",encoding="utf-8")
 print(json.dumps({"head":head,"summary":summary,"reports":["reports/logo-deep-audit.json","reports/logo-deep-audit.md"]},indent=2))
+
+# Audit-only reporting enhancement: include byte totals for unused and exact-copy review candidates.
