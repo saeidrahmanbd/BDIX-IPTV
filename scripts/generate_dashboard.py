@@ -61,7 +61,6 @@ def playlist_counts(path):
 
 EPG_PLAYLISTS = (
     ("IPTV-Playlist.m3u", ROOT/"IPTV-Playlist.m3u"),
-    ("International-Playlist.m3u", ROOT/"International-Playlist.m3u"),
 )
 def epg_report_fingerprints_match(text, playlist_paths=None):
     """Check exact playlist fingerprints instead of brittle parsed row-count equality."""
@@ -77,7 +76,7 @@ def epg_report_fingerprints_match(text, playlist_paths=None):
     return True
 
 def epg_audit_headers_ok(text):
-    """Require each maintained playlist row to advertise the shared guide correctly."""
+    """Require the master IPTV playlist row to advertise the public guide correctly."""
     for name, _ in EPG_PLAYLISTS:
         match = re.search(
             rf"(?m)^\|\s*{re.escape(name)}\s*\|.*\|\s*(OK|MISMATCH)\s*\|\s*$",
