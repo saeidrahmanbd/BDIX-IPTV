@@ -479,25 +479,25 @@ class EpgConfigTests(unittest.TestCase):
             main_playlist = root / "IPTV-Playlist.m3u"
             mapping = root / "mapping.csv"
             main_playlist.write_text(
-                '#EXTM3U\\n'
-                '#EXTINF:-1 tvg-id="ColorsBangla.in" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Colors Bangla",Colors Bangla\\n'
-                'https://example.test/india.m3u8\\n'
-                '#EXTINF:-1 tvg-id="TVN.pa" tvg-country="PA" group-title="Panama" tvg-name="TVN",TVN\\n'
-                'https://example.test/panama.m3u8\\n'
-                '#EXTINF:-1 tvg-id="Channel.sg" group-title="Singapore" tvg-name="Channel",Channel\\n'
-                'https://example.test/singapore.m3u8\\n'
-                '#EXTINF:-1 tvg-id="CCTV6.cn@HD" group-title="International" tvg-name="CCTV-6",CCTV-6\\n'
-                'https://example.test/cctv6.m3u8\\n'
-                '#EXTINF:-1 tvg-id="KidsChannel.uk@HD" group-title="Kids" tvg-name="Kids Channel",Kids Channel\\n'
-                'https://example.test/kids.m3u8\\n'
-                '#EXTINF:-1 tvg-id="CanalBrasil.br" tvg-country="BR" group-title="International" tvg-name="Canal Brasil",Canal Brasil\\n'
-                'https://example.test/brazil.m3u8\\n'
-                '#EXTINF:-1 tvg-id="NotACountry.hd" group-title="International" tvg-name="Invalid",Invalid\\n'
-                'https://example.test/invalid.m3u8\\n',
+                '#EXTM3U\n'
+                '#EXTINF:-1 tvg-id="ColorsBangla.in" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Colors Bangla",Colors Bangla\n'
+                'https://example.test/india.m3u8\n'
+                '#EXTINF:-1 tvg-id="TVN.pa" tvg-country="PA" group-title="Panama" tvg-name="TVN",TVN\n'
+                'https://example.test/panama.m3u8\n'
+                '#EXTINF:-1 tvg-id="Channel.sg" group-title="Singapore" tvg-name="Channel",Channel\n'
+                'https://example.test/singapore.m3u8\n'
+                '#EXTINF:-1 tvg-id="CCTV6.cn@HD" group-title="International" tvg-name="CCTV-6",CCTV-6\n'
+                'https://example.test/cctv6.m3u8\n'
+                '#EXTINF:-1 tvg-id="KidsChannel.uk@HD" group-title="Kids" tvg-name="Kids Channel",Kids Channel\n'
+                'https://example.test/kids.m3u8\n'
+                '#EXTINF:-1 tvg-id="CanalBrasil.br" tvg-country="BR" group-title="International" tvg-name="Canal Brasil",Canal Brasil\n'
+                'https://example.test/brazil.m3u8\n'
+                '#EXTINF:-1 tvg-id="NotACountry.hd" group-title="International" tvg-name="Invalid",Invalid\n'
+                'https://example.test/invalid.m3u8\n',
                 encoding="utf-8",
             )
             mapping.write_text(
-                "group,channel,tvg_id,epg_id,source,status,note\\n",
+                "group,channel,tvg_id,epg_id,source,status,note\n",
                 encoding="utf-8",
             )
             configured = [
@@ -1092,9 +1092,9 @@ class EpgMappingAugmentationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             iptv = Path(tmp) / "IPTV-Playlist.m3u"
             international = Path(tmp) / "International-Playlist.m3u"
-            iptv.write_text("#EXTM3U\\n", encoding="utf-8")
+            iptv.write_text("#EXTM3U\n", encoding="utf-8")
             international.write_text(
-                "#EXTM3U\\n"
+                "#EXTM3U\n"
                 + self._entry("Channel.in@UK", "Channel UK", "Indian Entertainment")
                 + self._entry("Channel.in@India", "Channel India", "International"),
                 encoding="utf-8",
