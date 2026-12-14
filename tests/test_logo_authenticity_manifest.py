@@ -56,7 +56,7 @@ class LogoAuthenticityManifestTests(unittest.TestCase):
         source, match = provenance_for(
             registry, "IPTV-Playlist.m3u", metadata, "Classic Movies", logo
         )
-        key = "IPTV-Playlist.m3u|custom.classic.movies|Classic Movies|logos/classic-movies-27994c39.png"
+        key = "IPTV-Playlist.m3u|custom.classic.movies|Classic Movies|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/classic-movies-27994c39.png"
         historical = archive["entries"][key]
 
         self.assertEqual(match, "none")
