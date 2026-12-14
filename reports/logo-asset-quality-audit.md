@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-14T10:44:04+00:00**
+Generated: **2026-12-14T10:49:28+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **2aab4e7e2677db3f1d51fc17b032f3b2ac9edd1c84c03da56916614bdcc2325d**
-- International-Playlist.m3u SHA-256: **980370b523611bcab1c4459edc97fc53d73e6d02204aa2c78b0cf26acf9484b2**
+- International-Playlist.m3u SHA-256: **561cdfe575c498f2706c7bb3f2ebcc0a3049ce39c6ec6b851c8de7dea57c67fb**
 
 ## Summary
 
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **167**
 - Exact-byte duplicate asset clusters: **790**
-- Playlist references whose asset stem differs from the normalized channel name: **2074**
-- Unreferenced image assets immediately inside logos/: **1026** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2078**
+- Unreferenced image assets immediately inside logos/: **1025** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -3078,6 +3078,10 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | ANTENNA Epics & Legends | antenna-epics-and-legends-806f6875a6ebe05a2cf6.png | New Channels |
 | International-Playlist.m3u | ANTENNA Mafia & Gangsters | antenna-mafia-and-gangsters-418c129dd8f9b0c63fe0.png | New Channels |
 | International-Playlist.m3u | ANTENNA Monsters & Zombies | antenna-monsters-and-zombies-81f4518a5ffaf8ff000f.png | New Channels |
+| International-Playlist.m3u | beIN Movies 1 Premiere (720p) | bein-movies-1-premiere-827407d05bfe7ea79622.png | New Channels |
+| International-Playlist.m3u | beIN Movies 2 Action (720p) | bein-movies-2-action-b49ed71afed6ab0e0ec4.png | New Channels |
+| International-Playlist.m3u | beIN Movies 3 Drama (720p) | bein-movies-3-drama-d80df5065a8f4caa1626.png | New Channels |
+| International-Playlist.m3u | beIN Movies 4 Family (720p) | bein-movies-4-family-3bcedc6c94cc3fcd2823.png | New Channels |
 | International-Playlist.m3u | Busuioc TV (1080p) | busuioc-tv-22566afff171bef8190a.png | New Channels |
 | International-Playlist.m3u | Celeb TV UK (1080p) | celeb-tv-uk-12cb2a94c10df05c4119.png | New Channels |
 | International-Playlist.m3u | Clubland TV (576i) | clubland-tv-576i-2d6f410c0f8b839972c7.png | New Channels |

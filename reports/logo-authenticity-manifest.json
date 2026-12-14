@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T10:44:20.582726+00:00",
+  "generated_at_utc": "2026-12-14T10:49:44.220921+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -8,16 +8,16 @@
   },
   "counts_by_playlist": {
     "IPTV-Playlist.m3u": 1651,
-    "International-Playlist.m3u": 4091
+    "International-Playlist.m3u": 4096
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "2aab4e7e2677db3f1d51fc17b032f3b2ac9edd1c84c03da56916614bdcc2325d",
-    "International-Playlist.m3u": "980370b523611bcab1c4459edc97fc53d73e6d02204aa2c78b0cf26acf9484b2"
+    "International-Playlist.m3u": "561cdfe575c498f2706c7bb3f2ebcc0a3049ce39c6ec6b851c8de7dea57c67fb"
   },
   "status_counts": {
-    "needs_review": 4551,
+    "needs_review": 4552,
     "generated_fallback": 1,
-    "third_party_verified": 1190
+    "third_party_verified": 1194
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
@@ -26,11 +26,11 @@
       "third_party_verified": 101
     },
     "International-Playlist.m3u": {
-      "needs_review": 3002,
-      "third_party_verified": 1089
+      "needs_review": 3003,
+      "third_party_verified": 1093
     }
   },
-  "entry_count": 5742,
+  "entry_count": 5747,
   "entries": [
     {
       "playlist": "IPTV-Playlist.m3u",
@@ -74213,6 +74213,58 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 8121,
+      "channel_name": "beIN Movies 1 Premiere (720p)",
+      "tvg_id": "beINMovies1Premiere.qa@SD",
+      "channel_id": "beINMovies1Premiere.qa@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-movies-1-premiere-827407d05bfe7ea79622.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/SmAq8yM.png",
+      "reason": "IPTV-org exact ID: beINMovies1Premiere.qa IPTV-org public logo dataset Source page: https://i.imgur.com/SmAq8yM.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8123,
+      "channel_name": "beIN Movies 2 Action (720p)",
+      "tvg_id": "beINMovies2Action.qa@SD",
+      "channel_id": "beINMovies2Action.qa@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-movies-2-action-b49ed71afed6ab0e0ec4.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/jMGd93V.png",
+      "reason": "IPTV-org exact ID: beINMovies2Action.qa IPTV-org public logo dataset Source page: https://i.imgur.com/jMGd93V.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8125,
+      "channel_name": "beIN Movies 3 Drama (720p)",
+      "tvg_id": "beINMovies3Drama.qa@SD",
+      "channel_id": "beINMovies3Drama.qa@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-movies-3-drama-d80df5065a8f4caa1626.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/STmIWSa.png",
+      "reason": "IPTV-org exact ID: beINMovies3Drama.qa IPTV-org public logo dataset Source page: https://i.imgur.com/STmIWSa.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8127,
+      "channel_name": "beIN Movies 4 Family (720p)",
+      "tvg_id": "beINMovies4Family.qa@SD",
+      "channel_id": "beINMovies4Family.qa@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-movies-4-family-3bcedc6c94cc3fcd2823.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/CjFA3mj.png",
+      "reason": "IPTV-org exact ID: beINMovies4Family.qa IPTV-org public logo dataset Source page: https://i.imgur.com/CjFA3mj.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8129,
       "channel_name": "Busuioc TV (1080p)",
       "tvg_id": "BusuiocTV.md@SD",
       "channel_id": "BusuiocTV.md@SD",
@@ -74225,7 +74277,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8123,
+      "line": 8131,
       "channel_name": "Celeb TV UK (1080p)",
       "tvg_id": "CelebTVUK.uk@HD",
       "channel_id": "CelebTVUK.uk@HD",
@@ -74238,7 +74290,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8125,
+      "line": 8133,
       "channel_name": "CineMaraton",
       "tvg_id": "CineMaraton.ro@SD",
       "channel_id": "CineMaraton.ro@SD",
@@ -74251,7 +74303,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8127,
+      "line": 8135,
       "channel_name": "Clubland TV (576i)",
       "tvg_id": "ClublandTV.uk@SD",
       "channel_id": "ClublandTV.uk@SD",
@@ -74264,7 +74316,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8129,
+      "line": 8137,
       "channel_name": "CTV (India) (1080p)",
       "tvg_id": "CTV.in@SD",
       "channel_id": "CTV.in@SD",
@@ -74277,7 +74329,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8131,
+      "line": 8139,
       "channel_name": "Film Mania Poland",
       "tvg_id": "FilmMania.hu@Poland",
       "channel_id": "FilmMania.hu@Poland",
@@ -74290,7 +74342,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8133,
+      "line": 8141,
       "channel_name": "FreeTV Movies Feel Good",
       "tvg_id": "FreeTVMoviesFeelGood.il@SD",
       "channel_id": "FreeTVMoviesFeelGood.il@SD",
@@ -74303,7 +74355,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8135,
+      "line": 8143,
       "channel_name": "HBO 2 Central Europe HD (1080p) [Geo-blocked]",
       "tvg_id": "HBO2CentralEurope.hu@HD",
       "channel_id": "HBO2CentralEurope.hu@HD",
@@ -74316,7 +74368,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8137,
+      "line": 8145,
       "channel_name": "HBO 3 Central Europe HD (1080p) [Geo-blocked]",
       "tvg_id": "HBO3CentralEurope.hu@HD",
       "channel_id": "HBO3CentralEurope.hu@HD",
@@ -74329,7 +74381,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8139,
+      "line": 8147,
       "channel_name": "HBO Central Europe HD (1080p) [Geo-blocked]",
       "tvg_id": "HBOCentralEurope.hu@HD",
       "channel_id": "HBOCentralEurope.hu@HD",
@@ -74342,7 +74394,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8141,
+      "line": 8149,
       "channel_name": "iHypnosis TV (360p)",
       "tvg_id": "iHypnosisTV.uk@SD",
       "channel_id": "iHypnosisTV.uk@SD",
@@ -74355,7 +74407,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8143,
+      "line": 8151,
       "channel_name": "Karaoke Channel",
       "tvg_id": "KaraokeChannel.il@SD",
       "channel_id": "KaraokeChannel.il@SD",
@@ -74368,7 +74420,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8145,
+      "line": 8153,
       "channel_name": "KCM",
       "tvg_id": "KCM.sg@SD",
       "channel_id": "KCM.sg@SD",
@@ -74381,7 +74433,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8147,
+      "line": 8155,
       "channel_name": "Kinoman (576p)",
       "tvg_id": "Kinoman.ru@SD",
       "channel_id": "Kinoman.ru@SD",
@@ -74394,7 +74446,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8149,
+      "line": 8157,
       "channel_name": "La Granja TV (1080p)",
       "tvg_id": "LaGranjaTV.cl@SD",
       "channel_id": "LaGranjaTV.cl@SD",
@@ -74407,7 +74459,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8151,
+      "line": 8159,
       "channel_name": "LaPuraCrema Television (1080p)",
       "tvg_id": "LaPuraCremaTelevision.ve@SD",
       "channel_id": "LaPuraCremaTelevision.ve@SD",
@@ -74420,7 +74472,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8153,
+      "line": 8161,
       "channel_name": "Maimon TV Canal 3 (720p) [Not 24/7]",
       "tvg_id": "MaimonTVCanal3.do@SD",
       "channel_id": "MaimonTVCanal3.do@SD",
@@ -74433,7 +74485,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8155,
+      "line": 8163,
       "channel_name": "MBC Max (1080p)",
       "tvg_id": "MBCMax.sa@SD",
       "channel_id": "MBCMax.sa@SD",
@@ -74446,7 +74498,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8157,
+      "line": 8165,
       "channel_name": "Memorias TV Film (1080p)",
       "tvg_id": "MemoriasTVFilm.co@SD",
       "channel_id": "MemoriasTVFilm.co@SD",
@@ -74459,7 +74511,20 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8159,
+      "line": 8167,
+      "channel_name": "My Cinema Europe",
+      "tvg_id": "MyCinemaEurope.ch@SD",
+      "channel_id": "MyCinemaEurope.ch@SD",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/my-cinema-europe-720p-d2e0976c4f.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8169,
       "channel_name": "Novosilky TV (720p)",
       "tvg_id": "NovosilkyTV.ua@SD",
       "channel_id": "NovosilkyTV.ua@SD",
@@ -74472,7 +74537,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8161,
+      "line": 8171,
       "channel_name": "Riah TV (720p)",
       "tvg_id": "RiahTV.us@HD",
       "channel_id": "RiahTV.us@HD",
@@ -74485,7 +74550,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8163,
+      "line": 8173,
       "channel_name": "Tvoye Kino Action",
       "tvg_id": "TvoyeKinoAction.ua@SD",
       "channel_id": "TvoyeKinoAction.ua@SD",
@@ -74498,7 +74563,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8165,
+      "line": 8175,
       "channel_name": "Tvoye Kino Hit",
       "tvg_id": "TvoyeKinoHit.ua@SD",
       "channel_id": "TvoyeKinoHit.ua@SD",
@@ -74511,7 +74576,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8167,
+      "line": 8177,
       "channel_name": "Tvoye Kino Relax",
       "tvg_id": "TvoyeKinoRelax.ua@SD",
       "channel_id": "TvoyeKinoRelax.ua@SD",
@@ -74524,7 +74589,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8169,
+      "line": 8179,
       "channel_name": "Balle Balle",
       "tvg_id": "BalleBalle.in@SD",
       "channel_id": "BalleBalle.in@SD",
@@ -74537,7 +74602,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8171,
+      "line": 8181,
       "channel_name": "Bhojpuri Cinema",
       "tvg_id": "BhojpuriCinema.in@SD",
       "channel_id": "BhojpuriCinema.in@SD",
@@ -74550,7 +74615,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8173,
+      "line": 8183,
       "channel_name": "Cinemax Latin America",
       "tvg_id": "CinemaxLatinAmerica.us@SD",
       "channel_id": "CinemaxLatinAmerica.us@SD",
@@ -74563,7 +74628,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8175,
+      "line": 8185,
       "channel_name": "FON Music",
       "tvg_id": "FONMusic.us",
       "channel_id": "FONMusic.us",
@@ -74576,7 +74641,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8177,
+      "line": 8187,
       "channel_name": "FON Music",
       "tvg_id": "FONMusic.us",
       "channel_id": "FONMusic.us",
@@ -74589,7 +74654,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8179,
+      "line": 8189,
       "channel_name": "HBO Xtreme Latin America",
       "tvg_id": "HBOXtremeLatinAmerica.us@SD",
       "channel_id": "HBOXtremeLatinAmerica.us@SD",
@@ -74602,7 +74667,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8181,
+      "line": 8191,
       "channel_name": "Kinoteatr",
       "tvg_id": "Kinoteatr.uz@SD",
       "channel_id": "Kinoteatr.uz@SD",
@@ -74615,7 +74680,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8183,
+      "line": 8193,
       "channel_name": "Nashe Novoe Kino",
       "tvg_id": "NasheNovoeKino.ru@SD",
       "channel_id": "NasheNovoeKino.ru@SD",
@@ -74628,7 +74693,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8185,
+      "line": 8195,
       "channel_name": "Sony Movies Latin America",
       "tvg_id": "SonyMoviesLatinAmerica.us@SD",
       "channel_id": "SonyMoviesLatinAmerica.us@SD",
@@ -74641,7 +74706,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8187,
+      "line": 8197,
       "channel_name": "Viasat Kino Action",
       "tvg_id": "custom.viasat-kino-action-ua-movie",
       "channel_id": "custom.viasat-kino-action-ua-movie",
@@ -74654,7 +74719,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8189,
+      "line": 8199,
       "channel_name": "Viasat Kino Comedy",
       "tvg_id": "ViasatKinoComedy.ua@SD",
       "channel_id": "ViasatKinoComedy.ua@SD",
@@ -74667,7 +74732,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8191,
+      "line": 8201,
       "channel_name": "Viasat Kino World",
       "tvg_id": "ViasatKinoWorld.ua@SD",
       "channel_id": "ViasatKinoWorld.ua@SD",

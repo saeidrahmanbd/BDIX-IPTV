@@ -10093,5 +10093,25 @@
     "status": "third_party_verified",
     "source_url": "https://www.karaoketv.co.il/images/logo.png",
     "notes": "IPTV-org exact ID: KaraokeChannel.il IPTV-org public logo dataset Source page: https://www.karaoketv.co.il/images/logo.png"
+  },
+  "International-Playlist.m3u|beINMovies1Premiere.qa@SD|beIN Movies 1 Premiere (720p)|logos/bein-movies-1-premiere-827407d05bfe7ea79622.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/SmAq8yM.png",
+    "notes": "IPTV-org exact ID: beINMovies1Premiere.qa IPTV-org public logo dataset Source page: https://i.imgur.com/SmAq8yM.png"
+  },
+  "International-Playlist.m3u|beINMovies2Action.qa@SD|beIN Movies 2 Action (720p)|logos/bein-movies-2-action-b49ed71afed6ab0e0ec4.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/jMGd93V.png",
+    "notes": "IPTV-org exact ID: beINMovies2Action.qa IPTV-org public logo dataset Source page: https://i.imgur.com/jMGd93V.png"
+  },
+  "International-Playlist.m3u|beINMovies3Drama.qa@SD|beIN Movies 3 Drama (720p)|logos/bein-movies-3-drama-d80df5065a8f4caa1626.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/STmIWSa.png",
+    "notes": "IPTV-org exact ID: beINMovies3Drama.qa IPTV-org public logo dataset Source page: https://i.imgur.com/STmIWSa.png"
+  },
+  "International-Playlist.m3u|beINMovies4Family.qa@SD|beIN Movies 4 Family (720p)|logos/bein-movies-4-family-3bcedc6c94cc3fcd2823.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/CjFA3mj.png",
+    "notes": "IPTV-org exact ID: beINMovies4Family.qa IPTV-org public logo dataset Source page: https://i.imgur.com/CjFA3mj.png"
   }
 }
