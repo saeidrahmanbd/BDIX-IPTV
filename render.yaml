@@ -2,7 +2,7 @@ services:
   - type: cron
     name: bdix-iptv-epg-external-scheduler
     runtime: python
-    plan: free
+    plan: starter
     region: singapore
     branch: main
     repo: https://github.com/saeidrahmanbd/BDIX-IPTV
