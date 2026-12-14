@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-14T15:39:26+00:00**
+Generated: **2026-12-14T17:48:55+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **52d6bd960452fc48578debebc36dbe4d0ffdf8d4e7d1965ae6fb2dfa06b88340**
-- International-Playlist.m3u SHA-256: **25d4c90102089dff3ff11daf555b706cd74c1990ea0debdf38487d9642a83d07**
+- IPTV-Playlist.m3u SHA-256: **5a7444c8650c397cbc6cf1325deca89134695d4ccf4877b833432151c5468dad**
+- International-Playlist.m3u SHA-256: **3a9b12436e8d4a5de2538fbd2269e5542e8e12f87a031818a06a5915d36cf5cb**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 101 | 1 | 1549 |
-| International-Playlist.m3u | 0 | 1089 | 0 | 3028 |
+| IPTV-Playlist.m3u | 0 | 87 | 0 | 1564 |
+| International-Playlist.m3u | 0 | 940 | 0 | 3177 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4577**
-- Unofficial fallback logos: **1**
+- Logos needing attribution review: **4741**
+- Unofficial fallback logos: **0**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4577 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4741 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
