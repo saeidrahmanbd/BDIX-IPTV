@@ -3,7 +3,7 @@
 
 This deliberately does not add the feeds to the public EPG generator. It checks
 reachability, XMLTV structure, valid current/future schedules, and strict channel
-identity matches against both maintained playlists. Results are evidence for
+identity matches against the IPTV master playlist only. Results are evidence for
 manual source/rights review, not automatic mapping instructions.
 """
 import gzip
@@ -19,7 +19,7 @@ from io import BytesIO
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PLAYLISTS = ("IPTV-Playlist.m3u", "International-Playlist.m3u")
+PLAYLISTS = ("IPTV-Playlist.m3u",)
 TIMEOUT_SECONDS = 45
 MAX_FEED_BYTES = 35 * 1024 * 1024
 USER_AGENT = "BDIX-IPTV-EPG-Source-Probe/1.0"
