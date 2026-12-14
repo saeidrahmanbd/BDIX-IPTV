@@ -57571,13 +57571,13 @@
       "tvg_id": "Channel52.bd",
       "country": "BD",
       "original_group": "Bangladesh",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 10,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-14",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-04"
+      "last_ok_date": "2026-12-14"
     },
     "54c24d63015081b74ad874ca596c8d9f0e9bcacce3d9b07111616dc173258e3d": {
       "name": "Channel 9",
@@ -65219,6 +65219,19 @@
       "tvg_id": "custom.tiji",
       "country": "FR",
       "original_group": "Kids",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-14",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-14"
+    },
+    "9da1170970eb71dd6afd265e00019ce1fc07604b1ddfbc7396e82e412c94ab79": {
+      "name": "Al-Ataba Al-Alawiya Quran TV",
+      "tvg_id": "custom.al-ataba-al-alawiya-quran-tv",
+      "country": "IQ",
+      "original_group": "Religious",
       "auto_review": false,
       "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
