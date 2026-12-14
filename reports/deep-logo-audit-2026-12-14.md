@@ -26,7 +26,7 @@ Perceptual matches were not used as deletion authority. Similar artwork can repr
 
 ## Safe exact-copy removals
 
-Removed 26 files from `logos/unused/` (760,574 bytes). Each had:
+Removed 27 files from `logos/unused/` (775,492 bytes). Each had:
 1. A byte-identical root-level retained copy with the same filename and SHA-256.
 2. No playlist or scanned runtime reference to the `unused/` path.
 3. Git history showing only the 2026-09-28 batch move into `logos/unused/`, with no later path-specific maintenance use.
@@ -59,6 +59,11 @@ Removed paths:
 - `logos/unused/speed-sports-1.png`
 - `logos/unused/alegria-tv-720p-d83a7253e3.png`
 - `logos/unused/disney-jr-latin-america-1080p-d4a5b563e8.png`
+- `logos/unused/albania-music.png` (follow-up path-history check after the first localization pass)
+
+## Follow-up path-history check
+
+After the first logo-localization pass regenerated the cleanup plan, six additional same-name root-copy candidates were checked against Git history. Five showed a later 2026-11-16 maintenance touch and remain preserved. `logos/unused/albania-music.png` had only the 2026-09-28 move into the recovery directory, no playlist/runtime references, and a byte-identical root copy; that redundant recovery copy was removed. The root-level copy remains.
 
 ## Candidates deliberately retained
 
