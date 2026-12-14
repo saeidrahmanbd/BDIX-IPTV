@@ -2118,13 +2118,13 @@ https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8
 http://178.134.1.158:8081/babytime/index.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" channel-id="BabyFirst.us@US" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/babyfirst-9844e5635e.png" tvg-country="US" group-title="Kids" tvg-name="BabyFirst",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/babyfirst-spanish-9844e5635e15ea8983a2.png" tvg-language="und" tvg-id="custom.babyfirst-spanish" channel-id="custom.babyfirst-spanish" group-title="Kids" tvg-name="BabyFirst Spanish",BabyFirst Spanish
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/babyfirst-spanish-9844e5635e15ea8983a2.png" tvg-language="und" tvg-id="custom.babyfirst-spanish" channel-id="custom.babyfirst-spanish" tvg-country="US" group-title="Kids" tvg-name="BabyFirst Spanish",BabyFirst Spanish
 http://168.228.44.241:9997/play/a07u/index.m3u8
 #EXTINF:-1 tvg-id="Balapan.kz@HD" tvg-language="kaz" channel-id="Balapan.kz@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/balapan-aadd3c70ef.png" tvg-country="KZ" group-title="Kids" tvg-name="Balapan",Balapan
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
 #EXTINF:-1 tvg-id="BangBangTV" channel-id="BangBangTV" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bang-bang-tv.png" tvg-country="US" group-title="Kids" tvg-name="Bang Bang TV",Bang Bang TV
 https://streams.sofast.tv/ptnr-yupptv/title-BANG-BANG-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6a98fce2-bf4c-4bfb-91f4-c43851bb3801/manifest.m3u8
-#EXTINF:-1 tvg-language="und" tvg-id="custom.barbie-and-friends" channel-id="custom.barbie-and-friends" group-title="Kids" tvg-name="Barbie and Friends",Barbie and Friends
+#EXTINF:-1 tvg-language="und" tvg-id="custom.barbie-and-friends" channel-id="custom.barbie-and-friends" tvg-country="US" group-title="Kids" tvg-name="Barbie and Friends",Barbie and Friends
 https://d1xqdnwy1bo05f.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/barb.m3u8
 #EXTINF:-1 tvg-id="BeJoykids.it@HD" tvg-language="ita" channel-id="BeJoykids.it@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bejoy-kids-823648ad26.png" tvg-country="IT" group-title="Kids" tvg-name="BeJoy.kids",BeJoy.kids
 https://stream.paroledivita.org/bejoy.m3u8
@@ -2238,7 +2238,7 @@ https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
 https://dltiqboxjw21d.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/looloo-kids-tv-db6956ffa1f60c1b4d8b.png" tvg-language="und" tvg-id="custom.looloo-kids-tv" channel-id="custom.looloo-kids-tv" group-title="Kids" tvg-name="LooLoo Kids TV",LooLoo Kids TV
 https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mattel-jr-fbdeef4fd77c18e5f64e.png" tvg-language="und" tvg-id="custom.mattel-jr" channel-id="custom.mattel-jr" group-title="Kids" tvg-name="Mattel Jr",Mattel Jr
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mattel-jr-fbdeef4fd77c18e5f64e.png" tvg-language="und" tvg-id="custom.mattel-jr" channel-id="custom.mattel-jr" tvg-country="US" group-title="Kids" tvg-name="Mattel Jr",Mattel Jr
 https://dc6v647pwrp79.cloudfront.net/matjr.m3u8
 #EXTINF:-1 tvg-id="MBC3USA.us@SD" tvg-language="ara;eng" channel-id="MBC3USA.us@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mbc-3-usa.png" tvg-country="US" group-title="Kids" tvg-name="MBC 3 USA",MBC 3 USA
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
@@ -2344,7 +2344,7 @@ http://92.114.85.87:8009/play/a006/index.m3u8
 https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
 #EXTINF:-1 tvg-id="TheJungleBook.in@SD" channel-id="TheJungleBook.in@SD" tvg-language="hin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/verified-the-jungle-book-1080p-7ab3a6112f.png" tvg-country="IN" group-title="Kids" tvg-name="The Jungle Book",The Jungle Book
 https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tiji-7b36cffacd.png" tvg-language="und" tvg-id="custom.tiji" channel-id="custom.tiji" group-title="Kids" tvg-name="TiJi",TiJi
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tiji-7b36cffacd.png" tvg-language="und" tvg-id="custom.tiji" channel-id="custom.tiji" tvg-country="FR" group-title="Kids" tvg-name="TiJi",TiJi
 https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TinyPop.uk" channel-id="TinyPop.uk" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tiny-pop.png" tvg-country="GB" group-title="Kids" tvg-name="Tiny Pop",Tiny Pop
 https://amg01753-narrativeentert-tinypop-samsunguk-hvvb7.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-tinypop-samsunguk/playlist.m3u8
