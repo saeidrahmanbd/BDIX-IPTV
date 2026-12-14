@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-14T16:18:41+00:00**
+Generated: **2026-12-14T16:33:07+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **da813befa4ce390b3f906b22a97031c1f87169ad8d4dfcb1ebb5e00dc452ea7e**
-- International-Playlist.m3u SHA-256: **ddc479118f5c73c5ffc66103cf928d3a3db7da932762703c6662b978abf9629b**
+- IPTV-Playlist.m3u SHA-256: **5a7444c8650c397cbc6cf1325deca89134695d4ccf4877b833432151c5468dad**
+- International-Playlist.m3u SHA-256: **3a9b12436e8d4a5de2538fbd2269e5542e8e12f87a031818a06a5915d36cf5cb**
 
 ## Summary
 
@@ -16,7 +16,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **167**
-- Exact-byte duplicate asset clusters: **790**
+- Exact-byte duplicate asset clusters: **772**
 - Playlist references whose asset stem differs from the normalized channel name: **2093**
 - Unreferenced image assets immediately inside logos/: **1024** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
@@ -230,7 +230,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/1-international.png, logos/unused/1-1-international-720p-de12d72328.png
 - logos/13-festival-1080p-c89c0ee60b.png, logos/international/13-festival-1080p.png
 - logos/15-plus-music-7d60391fa12232989535.png, logos/international/15-music-1080p.png
-- logos/247-box-tv-35f4cc5ed3.png, logos/unused/247-box-tv-35f4cc5ed3.png
 - logos/2tv-1080p.png, logos/international/2tv-1080p.png
 - logos/30a-music-720p-950f250b00.png, logos/international/30a-music-720p.png
 - logos/312-kino-406p.png, logos/international/312-kino-406p.png
@@ -253,7 +252,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/action-24-bd0edfe28d.png, logos/international/action-24-1080p-not-24-7.png
 - logos/action-540p.png, logos/international/action-540p.png
 - logos/acw-ug-tv-480p.png, logos/international/acw-ug-tv-480p.png
-- logos/adrenalina-pura-tv-720p-85f6a8f4d8.png, logos/adrenalina-pura-tv-brazil.png, logos/international/adrenalina-pura-tv-720p.png, logos/international/adrenalina-pura-tv-brazil.png, logos/unused/adrenalina-pura-tv-720p-85f6a8f4d8.png
+- logos/adrenalina-pura-tv-720p-85f6a8f4d8.png, logos/adrenalina-pura-tv-brazil.png, logos/international/adrenalina-pura-tv-720p.png, logos/international/adrenalina-pura-tv-brazil.png
 - logos/adria-music-television.png, logos/international/adria-music-television.png
 - logos/afghan-nobel-movies-720p.png, logos/international/afghan-nobel-movies-720p.png
 - logos/afn-tv.png, logos/international/afn-tv.png
@@ -262,7 +261,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/albania-music.png, logos/unused/albania-music.png
 - logos/albkanale-music-tv-hd-1080p.png, logos/international/albkanale-music-tv-hd-1080p.png
 - logos/alcance-fm-play-tv.png, logos/international/alcance-fm-play-tv.png
-- logos/alegria-tv-720p-d83a7253e3.png, logos/international/alegria-tv-720p.png, logos/unused/alegria-tv-720p-d83a7253e3.png
+- logos/alegria-tv-720p-d83a7253e3.png, logos/international/alegria-tv-720p.png
 - logos/allegro-hd-1080p.png, logos/international/allegro-hd-1080p.png
 - logos/alpha-cinema-1080p.png, logos/international/alpha-cinema-1080p.png
 - logos/alternatv-55a3825bbb.png, logos/international/alternatv-720p-not-24-7.png
@@ -282,8 +281,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/arena-sport-1-725b778c57.png, logos/kanal1-sport-725b778c574c5e1a5ad2.png
 - logos/arena-sport-1-premium-serbia-e0c0ac701c.png, logos/arena-sport-1-premium-slovenia-e0c0ac701ca95f47160f.png
 - logos/arena-sport-2-1f37fbeb06.png, logos/kanal1-xtra-1f37fbeb062df4578ca5.png
-- logos/armenia-premium-9b5936f4006146e4e1e9.png, logos/cctv-9-9b5936f4006146e4e1e9.png, logos/tvs-music-network-9b5936f4006146e4e1e9.png
-- logos/artflix-movie-classics-720p-1888c5698d.png, logos/international/artflix-movie-classics-720p.png, logos/unused/artflix-movie-classics-720p-1888c5698d.png
+- logos/artflix-movie-classics-720p-1888c5698d.png, logos/international/artflix-movie-classics-720p.png
 - logos/ary-q-tv.png, logos/ary-qtv-0c58bdebd27499b37fc2.png
 - logos/asianet-middle-east-576p.png, logos/international/asianet-middle-east-576p.png
 - logos/atn-music-360p.png, logos/international/atn-music-360p.png
@@ -296,7 +294,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/axn-black-united-states-576p.png, logos/axn-black-united-states-czech-republic.png, logos/axn-black-united-states-hungary-576p.png, logos/axn-black-united-states-poland-5dd5d2539aab890ab087.png, logos/international/axn-black-united-states-576p.png, logos/international/axn-black-united-states-czech-republic.png, logos/international/axn-black-united-states-hungary-576p.png, logos/international/axn-black-united-states-romania.png, logos/unused/axn-black-576p-08cff274cc.png
 - logos/axn-brazil-720p.png, logos/axn-latin-america-347e66792471b4b27549.png, logos/axn-latin-america-andes-347e66792471b4b27549.png, logos/international/axn-adria.png, logos/international/axn-asia-taiwan-1080p.png, logos/international/axn-brazil-720p.png, logos/international/axn-cee-bulgary.png, logos/international/axn-latin-america-mexico.png, logos/international/axn-portugal-1080p.png
 - logos/axn-cee-czech-republic-67d0a7bf5d.png, logos/international/axn-asia-indonesia.png, logos/international/axn-latin-america-south.png
-- logos/axn-movies-720p-8e8860221a.png, logos/axn-movies-portugal-720p.png, logos/international/axn-movies-portugal-720p.png, logos/unused/axn-movies-720p-8e8860221a.png
+- logos/axn-movies-720p-8e8860221a.png, logos/axn-movies-portugal-720p.png, logos/international/axn-movies-portugal-720p.png
 - logos/axn-movies-spain.png, logos/international/axn-movies-spain.png
 - logos/axn-poland-1080p.png, logos/international/axn-poland-1080p.png
 - logos/axn-white-poland-3de47dac1d.png, logos/international/axn-white-poland-576i.png
@@ -435,7 +433,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/cmt-equal-play-720p.png, logos/international/cmt-equal-play-720p.png
 - logos/cmt.png, logos/unused/cmtv-720p-5bf23d265d.png
 - logos/cnd-film-middle-school-channel.png, logos/international/cnd-film-middle-school-channel.png
-- logos/code-fashion-tv-1080p-eba84a3007.png, logos/unused/code-fashion-tv-1080p-eba84a3007.png
 - logos/colors-super-7ff1b18f5f.png, logos/international/colors-super-396p.png
 - logos/company-tv-720p.png, logos/international/company-tv-720p.png
 - logos/conecta-tv-720p.png, logos/international/conecta-tv-720p.png
@@ -464,7 +461,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/digi-sport-2-9f639b41883e51000b5d.png, logos/nvisionbd-official-digi-sport-2.png
 - logos/disco-mix-576p.png, logos/international/disco-mix-576i-geo-blocked.png, logos/international/disco-mix-576p.png
 - logos/disco-polo-music-2b6aaf92aa.png, logos/international/disco-polo-music.png
-- logos/discovery-channel-82927394a8.png, logos/unused/discovery-channel-82927394a8.png
 - logos/discovery-channel-east-6d42cd67796a2a723561.png, logos/discovery-channel-hungary-6d42cd67796a2a723561.png, logos/discovery-channel-latin-america-6d42cd67796a2a723561.png, logos/discovery-channel-united-states-6d42cd67796a2a723561.png
 - logos/discovery-kids-latin-america-chile-c30410f75b3f91d95f94.png, logos/discovery-kids-latin-america-colombia-c30410f75b3f91d95f94.png
 - logos/discovery-turbo-italy-1080p.png, logos/international/discovery-turbo-italy-1080p.png
@@ -472,7 +468,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/discovery-turbo-united-states-720p.png, logos/international/discovery-turbo-united-states-720p.png
 - logos/disney-channel-czech-republic-9b9957f643dd65e29eca.png, logos/disney-channel-germany-9b9957f643dd65e29eca.png, logos/disney-channel-poland-9b9957f643.png
 - logos/disney-channel-latin-america-center-1b160711f200f90f70b1.png, logos/disney-channel-latin-america-mexico-1b160711f200f90f70b1.png, logos/disney-channel-latin-america-north-1b160711f2.png, logos/disney-channel-latin-america-panregional-1b160711f200f90f70b1.png, logos/international/disneychannellatinamerica.png
-- logos/disney-jr-latin-america-1080p-d4a5b563e8.png, logos/unused/disney-jr-latin-america-1080p-d4a5b563e8.png, logos/unused/disney-junior-d4a5b563e8.png
+- logos/disney-jr-latin-america-1080p-d4a5b563e8.png, logos/unused/disney-junior-d4a5b563e8.png
 - logos/disney-jr-latin-america-north-044dc1f3664ee8cd8eb8.png, logos/disney-junior-czech-republic-044dc1f366.png, logos/international/disney-jr-latin-america-1080p.png, logos/unused/disney-jr-044dc1f3.png
 - logos/disney-xd-poland-7c7a974680.png, logos/disney-xd-united-states-7c7a9746803ea75a8ad7.png
 - logos/disney-xd.png, logos/unused/disney-xd-576p-010b4670bf.png, logos/unused/disney-xd-720p-bc0fb95cc7.png
@@ -508,8 +504,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/failarmy-international-2b88c871437e9012f774.png, logos/nvisionbd-official-fail-army.png
 - logos/fan-1080p.png, logos/international/fan-1080p.png
 - logos/fashiontv-europe-73cb96c4010c448b6740.png, logos/fashiontv-russia-73cb96c4010c448b6740.png
-- logos/fashiontv-paris-l-original-1080p-ccf00a0d8f.png, logos/unused/fashiontv-paris-l-original-1080p-ccf00a0d8f.png
-- logos/fashiontv-secrets-1080p-e90e2c8d5b.png, logos/unused/fashiontv-secrets-1080p-e90e2c8d5b.png
 - logos/feniks-plus-kino-576p.png, logos/international/feniks-plus-kino-576p.png
 - logos/fifa-plus-french-68fe723cf8e2f7593bac.png, logos/fifa-plus-german-68fe723cf8e2f7593bac.png, logos/fifa-plus-hispanic-america-68fe723cf8e2f7593bac.png, logos/fifa-plus-italy-68fe723cf8.png, logos/fifa-plus-portuguese-68fe723cf8e2f7593bac.png, logos/fifa-plus-spain-68fe723cf8e2f7593bac.png, logos/fifa-plus-united-states-68fe723cf8e2f7593bac.png
 - logos/fightbox-45d2349fcb.png, logos/fightbox-poland-45d2349fcb018c8b4aa8.png
@@ -529,7 +523,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/filmes-suspense.png, logos/international/filmes-suspense.png, logos/unused/filmes-suspense-19ef6540fd.png
 - logos/filmex-517bec3e445ceabe7eda.png, logos/international/filmex-1080p-geo-blocked.png
 - logos/filmex-clasico-0d11a8a4ec49831c5269.png, logos/international/filmex-clasico-1080p-geo-blocked.png
-- logos/filmrise-forensic-files-720p-56ce9d346d.png, logos/international/filmrise-forensic-files-720p-geo-blocked.png, logos/unused/filmrise-forensic-files-720p-56ce9d346d.png
+- logos/filmrise-forensic-files-720p-56ce9d346d.png, logos/international/filmrise-forensic-files-720p-geo-blocked.png
 - logos/filmuadrama-1080p.png, logos/international/filmuadrama-1080p.png
 - logos/finest-tv-a2a7f32059bd91379269.png, logos/international/finest-tv-288p-not-24-7.png
 - logos/first-music-channel-fcfb3caf85.png, logos/first-music-channel-russia-1080p.png, logos/international/first-music-channel-russia-1080p.png
@@ -553,7 +547,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/god-stands-kids-club-tv-arabic.png, logos/god-stands-kids-club-tv-chinese.png, logos/god-stands-kids-club-tv.png, logos/international/god-stands-kids-club-tv-arabic.png, logos/international/god-stands-kids-club-tv-chinese.png, logos/international/god-stands-kids-club-tv.png
 - logos/golden-premier-1080p.png, logos/golden-premier-2-1080p.png, logos/international/golden-premier-1080p.png, logos/international/golden-premier-2-1080p.png
 - logos/goldmines-2.png, logos/goldmines.png, logos/international/goldmines-2.png, logos/unused/goldmines-576p-99e087b760.png
-- logos/golf-network.png, logos/unused/golf-network.png
 - logos/great-movies-1080p-9cc0399e3e.png, logos/great-movies.png, logos/international/great-movies.png
 - logos/great-romance-1080p-7315cca1df.png, logos/great-romance.png, logos/international/great-romance.png
 - logos/green-entertainment-d659ccd3fc622bfcc99a.png, logos/international/greenentertainment.png
@@ -565,7 +558,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/hbo-2-poland-1080p.png, logos/international/hbo-2-poland-1080p.png
 - logos/hbo-asia-sd.png, logos/international/hbo-asia-sd.png
 - logos/hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png, logos/hbo-latin-america-e891377a8e.png
-- logos/hbo-hits-1080p-27da015c1f.png, logos/unused/hbo-hits-1080p-27da015c1f.png
 - logos/hbo-hits-asia-hd-1080p.png, logos/international/hbo-hits-asia-hd-1080p.png
 - logos/hbo-mundi-latin-america.png, logos/international/hbo-mundi-latin-america.png
 - logos/hbo-romania-576i-f7ef5b3f2cd5d724db12.png, logos/hbo-united-states-720p.png, logos/international/hbo-united-states-720p.png
@@ -624,7 +616,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/international/kinouzhas-576p.png, logos/kinouzhas-576p.png, logos/verified-kinouzhas-576p-9428b415cc.png
 - logos/international/kinowood-1080p.png, logos/kinowood-1080p.png, logos/verified-kinowood-1080p-0e8cd8d071.png
 - logos/international/klasik-576p-not-24-7.png, logos/klasik-b928ced42a84864bc3c6.png
-- logos/international/kral-pop-tv-720p.png, logos/kral-pop-tv-720p-bd49bfe47b.png, logos/unused/kral-pop-tv-720p-bd49bfe47b.png
+- logos/international/kral-pop-tv-720p.png, logos/kral-pop-tv-720p-bd49bfe47b.png
 - logos/international/kuriakos-kids-1080p.png, logos/kuriakos-kids-1080p.png, logos/verified-kuriakos-kids-1080p-1324fbe131.png
 - logos/international/la-98-1-tv-720p-not-24-7.png, logos/la-98-1-tv-fe804f21561133d620da.png
 - logos/international/la-kalle-1080p.png, logos/la-kalle-1080p.png, logos/verified-la-kalle-1080p-f69c4ca5ea.png
@@ -662,7 +654,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/international/movie-punjab-720p.png, logos/movie-punjab-720p.png, logos/verified-movie-punjab-720p-82d197a4e5.png
 - logos/international/movie-star-720p.png, logos/movie-star-720p.png, logos/verified-movie-star-720p-645bcab73f.png
 - logos/international/moviebox-1080p.png, logos/moviebox-1080p.png, logos/verified-moviebox-1080p-971b4799f7.png
-- logos/international/moviedome-720p.png, logos/moviedome-720p-96c8b044c7.png, logos/unused/moviedome-720p-96c8b044c7.png
+- logos/international/moviedome-720p.png, logos/moviedome-720p-96c8b044c7.png
 - logos/international/moviesmart-turk-576p.png, logos/moviesmart-turk-576p.png, logos/verified-moviesmart-turk-576p-1d087a031e.png
 - logos/international/movify-kino-576p.png, logos/movify-kino-576p.png, logos/verified-movify-kino-576p-b50c36670c.png
 - logos/international/mr-bean-animated-es-1080p-converted-3d6f10f486.png, logos/international/mr-bean-animated-fr-1080p-converted-3d6f10f486.png
@@ -670,7 +662,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/international/mtv-biggest-pop-1080p.png, logos/international/mtv-biggest-pop-br-1080p.png, logos/international/mtv-biggest-pop-ca-1080p.png, logos/international/mtv-biggest-pop-latam-1080p.png, logos/mtv-biggest-pop-br-1080p.png, logos/mtv-biggest-pop-ca-1080p.png, logos/mtv-biggest-pop-latam-1080p.png, logos/unused/mtv-biggest-pop-1080p-4508e1a99c.png, logos/verified-mtv-biggest-pop-br-1080p-61995cdf8b.png, logos/verified-mtv-biggest-pop-ca-1080p-61995cdf8b.png, logos/verified-mtv-biggest-pop-latam-1080p-61995cdf8b.png
 - logos/international/mtv-classic-br-720p.png, logos/international/mtv-classic-ca-720p.png, logos/international/mtv-classic-latam-720p.png, logos/mtv-classic-br-720p.png, logos/mtv-classic-ca-720p.png, logos/mtv-classic-latam-720p.png, logos/verified-mtv-classic-br-720p-a32712dea1.png, logos/verified-mtv-classic-ca-720p-a32712dea1.png, logos/verified-mtv-classic-latam-720p-a32712dea1.png
 - logos/international/mtv-flow-latino-720p.png, logos/international/mtv-flow-latino-latam-720p.png, logos/mtv-flow-latino-latam-720p.png, logos/unused/mtv-flow-latino-720p-a200c973ae.png, logos/verified-mtv-flow-latino-latam-720p-55b8877f51.png
-- logos/international/mtv-spankin-new-1080p.png, logos/international/mtv-spankin-new-ca-1080p.png, logos/mtv-spankin-new-1080p-f62e001de6.png, logos/mtv-spankin-new-ca-1080p.png, logos/unused/mtv-spankin-new-1080p-f62e001de6.png, logos/verified-mtv-spankin-new-ca-1080p-1b2737bd34.png
+- logos/international/mtv-spankin-new-1080p.png, logos/international/mtv-spankin-new-ca-1080p.png, logos/mtv-spankin-new-1080p-f62e001de6.png, logos/mtv-spankin-new-ca-1080p.png, logos/verified-mtv-spankin-new-ca-1080p-1b2737bd34.png
 - logos/international/music-480p-not-24-7.png, logos/music-d1c3c5c0df7404d1bb75.png
 - logos/international/music-box-brazil-720p.png, logos/music-box-brazil-720p.png, logos/verified-music-box-brazil-720p-7048d9d406.png
 - logos/international/music-information-channel-720p.png, logos/unused/music-information-channel-720p-052e9aeeaa.png
@@ -921,9 +913,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/international/zee-tv-converted-4946c72750.png, logos/zee-tv-2fb6673cf7.png
 - logos/international-d9e7991e3a0043d4afe0.png, logos/muzyka-kino-d9e7991e3a.png
 - logos/jimjam-6eb2a52d5d.png, logos/jimjam-europe-6eb2a52d5dbbd8da009c.png
-- logos/kawanua-tv-720p-c2ddafde8d.png, logos/unused/kawanua-tv-720p-c2ddafde8d.png
 - logos/ktv-sport-plus.png, logos/unused/ktv-sport-plus.png
-- logos/la-granja-tv-720p-19f40bd590.png, logos/unused/la-granja-tv-720p-19f40bd590.png
 - logos/lacrosse-tv-e4d354c47d664a100c3b.png, logos/nvisionbd-official-lacrosse-tv.png
 - logos/look-thoong-tv-2c41090ebcf122f4ded0.png, logos/look-thoong-tv-720p-not-24-7-2c41090ebcf122f4ded0.png
 - logos/m2-c3501f1c1f3d6bfa7303.png, logos/m2-ukraine-c3501f1c1f.png
@@ -932,10 +922,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/mei-ah-movie-channel.png, logos/unused/mei-ah-movie-channel-b6a14207.png
 - logos/metro-tv-india-0625d4e893.png, logos/unused/metro-tv.png
 - logos/minimax-cee-c3c7e32bdc.png, logos/minimax-hungary-c3c7e32bdcb9ebd16431.png
-- logos/mnx.png, logos/unused/mnx.png
-- logos/movies-480p-741fd393f0.png, logos/unused/movies-480p-741fd393f0.png
 - logos/moviesphere-ca-dca4df10da50fd07391e.png, logos/moviesphere.png
-- logos/mtv-live-1080p-40e9c3993c.png, logos/unused/mtv-live-1080p-40e9c3993c.png
 - logos/music-box-hits.png, logos/unused/music-box-hits-7f2dd7fb76.png
 - logos/mytime-movie-network-brazil-0641ac6cd5.png, logos/unused/mytime-movie-network-720p-cc34ff46f5.png
 - logos/mytime-movie-network-mexico-5d68663811df48e787a4.png, logos/mytime-movie-network-spain-5d68663811.png, logos/unused/mytime-movie-network-1080p-79e6ec3226.png
@@ -947,15 +934,12 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/nickelodeon-hungary-034dfb11a2.png, logos/unused/nickelodeon-312f4b9648.png
 - logos/nicktoons-czech-republic-8af9304b51464fc7a806.png, logos/nicktoons-hungary-8af9304b51464fc7a806.png
 - logos/normalized/tehzeeb-tv.png, logos/tehzeeb-tv.png, logos/verified-tehzeeb-tv-54651d8dc5.png
-- logos/nostv-bonaire-2-b330cf944d.png, logos/unused/nostv-bonaire-2-b330cf944d.png
 - logos/now-70s.png, logos/unused/now-70s-720p-bc6643964d.png
 - logos/now-80s-1080p-90e990d562.png, logos/unused/now-80s-1080p-90e990d562.png
 - logos/now-90s-7f9e21b040ab05dfa6f4.png, logos/now-rock-1080p-033d8aedc8.png, logos/now-rock.png, logos/unused/now-rock.png
 - logos/nvisionbd-official-unite8-sports-1.png, logos/unite8-sports-1-c39b236b6693e186f49c.png
 - logos/oman-sports-tv.png, logos/unused/oman-sports-tv.png
 - logos/paighan-tv.png, logos/unused/paighan-tv-00a9e59079.png
-- logos/paramount-network-409048c42b.png, logos/unused/paramount-network-409048c42b.png
-- logos/persiana-kore.png, logos/unused/persiana-kore.png
 - logos/pictures.png, logos/unused/pictures.png
 - logos/pitaara-720p-b8ea7f3162.png, logos/unused/pitaara-720p-b8ea7f3162.png
 - logos/pluto-tv-bud-and-terence-germany-92919e25e140f71cc91a.png, logos/pluto-tv-bud-and-terence-sweden-92919e25e140f71cc91a.png, logos/pluto-tv-bud-and-terence-sweden-dk-92919e25e140f71cc91a.png, logos/pluto-tv-bud-and-terence-sweden-no-92919e25e140f71cc91a.png
@@ -968,12 +952,10 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/ramdhenu.png, logos/unused/ramdhenu-360p-5f64a8de13.png
 - logos/real-madrid-tv-a93e7915a6.png, logos/real-madrid-tv-english-a93e7915a6ac7c68b267.png
 - logos/red-bull-tv-au-4ec4c704c2.png, logos/red-bull-tv-br-4ec4c704c2e362eb256f.png, logos/red-bull-tv-de-4ec4c704c2e362eb256f.png, logos/red-bull-tv-es-4ec4c704c2e362eb256f.png, logos/red-bull-tv-uk-4ec4c704c2e362eb256f.png, logos/red-bull-tv-us-4ec4c704c2e362eb256f.png
-- logos/red-carpet-tv-international.png, logos/unused/red-carpet-tv-international.png
 - logos/repaired-star-plus-166000bdde.png, logos/unused/starplus-1080p-a57bfc74af.png
 - logos/rtl-102-5-6840fce10f801947cffb.png, logos/rtl-102-5-tv-6840fce10f.png
 - logos/shemaroo-josh.png, logos/unused/shemaroo-josh-360p-28e43c141a.png
 - logos/sony-movies-latin-america-576p-bf6439568c.png, logos/unused/sony-movies-latin-america-576p-bf6439568c.png
-- logos/speed-sports-1.png, logos/unused/speed-sports-1.png
 - logos/spektratv.png, logos/unused/spektratv-720p-24da903cfa.png
 - logos/spektrum-czech-republic-0eaf56bb6e535e5cc9d3.png, logos/spektrum-hungary-0eaf56bb6e.png
 - logos/sport-1-hungary-d42479c51808e5171424.png, logos/sport1-d42479c518.png

@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5651,
-  "all_explicitly_referenced_logo_files": 2970,
-  "runtime_referenced_logo_files": 2968,
-  "playlist_referenced_logo_files": 2885,
-  "apparently_unreferenced_by_any_text_file": 2681,
-  "apparently_unreferenced_by_runtime_sources": 2683,
+  "logo_image_files": 5622,
+  "all_explicitly_referenced_logo_files": 2967,
+  "runtime_referenced_logo_files": 2965,
+  "playlist_referenced_logo_files": 2882,
+  "apparently_unreferenced_by_any_text_file": 2655,
+  "apparently_unreferenced_by_runtime_sources": 2657,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -37,8 +37,8 @@
     "logos/ajzsbi.png",
     "logos/albania.png",
     "logos/also-gone.png",
+    "logos/armenia-premium-9b5936f4006146e4e1e9.png",
     "logos/atv.svg",
-    "logos/az/konul-music-tv-badge.webp",
     "logos/bad.png",
     "logos/bangladesh-news.png",
     "logos/bangladesh-religious-alternate.png",
@@ -75,6 +75,7 @@
     "logos/br/ChromaTV.br.png",
     "logos/broadcaster.png",
     "logos/bstv.svg",
+    "logos/cctv-9-9b5936f4006146e4e1e9.png",
     "logos/ch/TVM3.ch.png",
     "logos/chan-converted-0123456789.png",
     "logos/chan-generic-logo.png",
@@ -99,7 +100,6 @@
     "logos/fake.png",
     "logos/foreign-movie.png",
     "logos/fr/GenerationsTV.fr.png",
-    "logos/fr/persiana-setmix-badge.webp",
     "logos/generated-fallback-chan-1.png",
     "logos/generated-fallback-hstv.png",
     "logos/generated-fallback-the-movie-club-plus-2-c82c401f.png",
@@ -189,6 +189,7 @@
     "logos/test.png",
     "logos/test.svg",
     "logos/the-movie-club-plus-2-abc123.png",
+    "logos/tvs-music-network-9b5936f4006146e4e1e9.png",
     "logos/tvs-sports-bureau.png",
     "logos/two.png",
     "logos/uk/PBSAmerica.uk.png",
@@ -308,11 +309,12 @@
     "logos/also-gone.png": [
       "tests/test_validate_logo_references.py"
     ],
+    "logos/armenia-premium-9b5936f4006146e4e1e9.png": [
+      "reports/logo-authenticity-manifest.json",
+      "tests/test_logo_authenticity_manifest.py"
+    ],
     "logos/atv.svg": [
       "tests/test_discovery_run_validation.py"
-    ],
-    "logos/az/konul-music-tv-badge.webp": [
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/bad.png": [
       "tests/test_logo_placeholder_detection.py"
@@ -434,6 +436,10 @@
     "logos/bstv.svg": [
       "tests/test_discovery_run_validation.py"
     ],
+    "logos/cctv-9-9b5936f4006146e4e1e9.png": [
+      "reports/logo-authenticity-manifest.json",
+      "tests/test_logo_authenticity_manifest.py"
+    ],
     "logos/ch/TVM3.ch.png": [
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -522,9 +528,6 @@
     ],
     "logos/fr/GenerationsTV.fr.png": [
       "reports/logo-source-registry.json"
-    ],
-    "logos/fr/persiana-setmix-badge.webp": [
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/generated-fallback-chan-1.png": [
       "tests/test_logo_provenance.py"
@@ -836,6 +839,10 @@
     "logos/the-movie-club-plus-2-abc123.png": [
       "tests/test_logo_provenance.py"
     ],
+    "logos/tvs-music-network-9b5936f4006146e4e1e9.png": [
+      "reports/logo-authenticity-manifest.json",
+      "tests/test_logo_authenticity_manifest.py"
+    ],
     "logos/tvs-sports-bureau.png": [
       "tests/test_logo_authenticity_manifest.py"
     ],
@@ -922,7 +929,7 @@
     "logos/VelayatTV.ir.png",
     "logos/a/74/animal-planet.png",
     "logos/ajzsbi.png",
-    "logos/az/konul-music-tv-badge.webp",
+    "logos/armenia-premium-9b5936f4006146e4e1e9.png",
     "logos/bg/VivacomArena.bg.png",
     "logos/blob/main/countries/france/eurosport-1-fr.png",
     "logos/blob/main/countries/france/mgg-tv-fr.png",
@@ -954,6 +961,7 @@
     "logos/blob/main/misc/vod/amc-thrillers-vod.png",
     "logos/blob/main/misc/vod/rakuten-viki-vod.png",
     "logos/br/ChromaTV.br.png",
+    "logos/cctv-9-9b5936f4006146e4e1e9.png",
     "logos/ch/TVM3.ch.png",
     "logos/channel/logos/zingabad.png",
     "logos/de/KiKA.de.png",
@@ -964,7 +972,6 @@
     "logos/ewwdxf.png",
     "logos/f/439.png",
     "logos/fr/GenerationsTV.fr.png",
-    "logos/fr/persiana-setmix-badge.webp",
     "logos/gjwmjv.png",
     "logos/gp/MadrasFMTV.gp.png",
     "logos/horror-tv.png",
@@ -1014,6 +1021,7 @@
     "logos/radio-bd-com/zenith.png",
     "logos/rajdhani-alt.png",
     "logos/tensions-tv.png",
+    "logos/tvs-music-network-9b5936f4006146e4e1e9.png",
     "logos/uk/PBSAmerica.uk.png",
     "logos/urban-action.png",
     "logos/us/Tooncast.us.png",
@@ -1022,8 +1030,8 @@
     "logos/vfjgky.png",
     "logos/z/39/zee-classic_800.png"
   ],
-  "exact_duplicate_groups": 790,
-  "exact_duplicate_files": 1479,
+  "exact_duplicate_groups": 772,
+  "exact_duplicate_files": 1451,
   "exact_duplicates": [
     {
       "sha256": "00a4ffa0d7bcad1340e0bf42cd0a5652b04c140a61451be1b63eb7b6bea30e55",
@@ -1247,8 +1255,7 @@
       "sha256": "0db219325857b94eac1bf43feb7c60c44a4bbd0a7f203a05b4b7b7cb5ced9522",
       "files": [
         "logos/filmrise-forensic-files-720p-56ce9d346d.png",
-        "logos/international/filmrise-forensic-files-720p-geo-blocked.png",
-        "logos/unused/filmrise-forensic-files-720p-56ce9d346d.png"
+        "logos/international/filmrise-forensic-files-720p-geo-blocked.png"
       ]
     },
     {
@@ -1405,13 +1412,6 @@
       "files": [
         "logos/international/la-urban-tv-1080p-not-24-7.png",
         "logos/la-urban-tv-15ef41e1b04da724cd06.png"
-      ]
-    },
-    {
-      "sha256": "162b633e955dac8265ac5cbc9b90462ad23357dcdfbb4944850e6f41e3d1a33b",
-      "files": [
-        "logos/247-box-tv-35f4cc5ed3.png",
-        "logos/unused/247-box-tv-35f4cc5ed3.png"
       ]
     },
     {
@@ -1601,7 +1601,6 @@
         "logos/international/mtv-spankin-new-ca-1080p.png",
         "logos/mtv-spankin-new-1080p-f62e001de6.png",
         "logos/mtv-spankin-new-ca-1080p.png",
-        "logos/unused/mtv-spankin-new-1080p-f62e001de6.png",
         "logos/verified-mtv-spankin-new-ca-1080p-1b2737bd34.png"
       ]
     },
@@ -1887,8 +1886,7 @@
       "sha256": "2acfb4fe384071fba0dfb0855554663f3e434bcfaa40c24f1c087980b4271953",
       "files": [
         "logos/international/moviedome-720p.png",
-        "logos/moviedome-720p-96c8b044c7.png",
-        "logos/unused/moviedome-720p-96c8b044c7.png"
+        "logos/moviedome-720p-96c8b044c7.png"
       ]
     },
     {
@@ -1967,8 +1965,7 @@
       "sha256": "2cfae868dc567b9b93b5e43490705897cb3c1de5a27a739c306dc7760281cbae",
       "files": [
         "logos/international/kral-pop-tv-720p.png",
-        "logos/kral-pop-tv-720p-bd49bfe47b.png",
-        "logos/unused/kral-pop-tv-720p-bd49bfe47b.png"
+        "logos/kral-pop-tv-720p-bd49bfe47b.png"
       ]
     },
     {
@@ -2387,13 +2384,6 @@
       ]
     },
     {
-      "sha256": "40960115cfa3582543b38a3d1cb8ae166607e4aab39b534affcd634b4c9b6342",
-      "files": [
-        "logos/mnx.png",
-        "logos/unused/mnx.png"
-      ]
-    },
-    {
       "sha256": "4298572e378e9a03dad75ef188276b3ae62a92303d0c5562f759cbac7de22d54",
       "files": [
         "logos/international/maxcine-comedy-720p.png",
@@ -2569,13 +2559,6 @@
       ]
     },
     {
-      "sha256": "49ba893cad0504f545f818eca3522ef0d1b4048b286e2cc02def6713e9189801",
-      "files": [
-        "logos/la-granja-tv-720p-19f40bd590.png",
-        "logos/unused/la-granja-tv-720p-19f40bd590.png"
-      ]
-    },
-    {
       "sha256": "4b0fdc71fe49f9d4607572b7330885a5c35c1ff5a390b0413be105dc1312685f",
       "files": [
         "logos/international/tcm-720p-geo-blocked.png",
@@ -2601,8 +2584,7 @@
       "files": [
         "logos/axn-movies-720p-8e8860221a.png",
         "logos/axn-movies-portugal-720p.png",
-        "logos/international/axn-movies-portugal-720p.png",
-        "logos/unused/axn-movies-720p-8e8860221a.png"
+        "logos/international/axn-movies-portugal-720p.png"
       ]
     },
     {
@@ -2903,13 +2885,6 @@
         "logos/international/tamasha.png",
         "logos/tamasha.png",
         "logos/verified-tamasha-58e1b4ad70.png"
-      ]
-    },
-    {
-      "sha256": "58fe677e299ba35074356f700f7dbc0750ffa34bda4433578ef527088f472df7",
-      "files": [
-        "logos/mtv-live-1080p-40e9c3993c.png",
-        "logos/unused/mtv-live-1080p-40e9c3993c.png"
       ]
     },
     {
@@ -3570,13 +3545,6 @@
       ]
     },
     {
-      "sha256": "74771d151176884675d93c06fa49012ba743e0c380ff7d9dea7cc722bfa60c23",
-      "files": [
-        "logos/golf-network.png",
-        "logos/unused/golf-network.png"
-      ]
-    },
-    {
       "sha256": "748e5b53a68adb55ae83de4c415b6c1213dda6455a3c0acda812807a734c961d",
       "files": [
         "logos/darshana-tv.png",
@@ -3851,13 +3819,6 @@
       ]
     },
     {
-      "sha256": "7f9979e3ee84aae6e62bdfcffaee944457e4829ab70b887c223fbee78eb17ebf",
-      "files": [
-        "logos/fashiontv-paris-l-original-1080p-ccf00a0d8f.png",
-        "logos/unused/fashiontv-paris-l-original-1080p-ccf00a0d8f.png"
-      ]
-    },
-    {
       "sha256": "7faba4c54268ef0a6121b8945edde1d4c0ecb9dda65505c7cd7563f82bcd9dc6",
       "files": [
         "logos/unused/sl1.png",
@@ -3929,13 +3890,6 @@
         "logos/international/mcm-top-576p.png",
         "logos/mcm-top-france-821b5da224.png",
         "logos/mcm-top-russia-821b5da22478bf89ef92.png"
-      ]
-    },
-    {
-      "sha256": "82c46def8efec888fe7475e2aafdb03b3f9711efc73fd0ec920dc4a94380d557",
-      "files": [
-        "logos/fashiontv-secrets-1080p-e90e2c8d5b.png",
-        "logos/unused/fashiontv-secrets-1080p-e90e2c8d5b.png"
       ]
     },
     {
@@ -4091,13 +4045,6 @@
       ]
     },
     {
-      "sha256": "891bfd1cb57ec056124413ecf8e8d464b32b4d9c8da3461aed5ccae8cb221ef6",
-      "files": [
-        "logos/movies-480p-741fd393f0.png",
-        "logos/unused/movies-480p-741fd393f0.png"
-      ]
-    },
-    {
       "sha256": "89b5335faaddeb98b07516e046145a197e0aba19d657161cb4158f246af9c4fc",
       "files": [
         "logos/international/tvs-film-noir-network-720p.png",
@@ -4116,20 +4063,6 @@
       "files": [
         "logos/hits-360-tv-8c164fc95c9429d1a704.png",
         "logos/international/hits-360-tv-720p-not-24-7.png"
-      ]
-    },
-    {
-      "sha256": "8b5d5c415dadc8783f794d4c2799ef70c5331a5e158eb6130174ea9962161cbe",
-      "files": [
-        "logos/kawanua-tv-720p-c2ddafde8d.png",
-        "logos/unused/kawanua-tv-720p-c2ddafde8d.png"
-      ]
-    },
-    {
-      "sha256": "8b62fae6b399e0a25fb8863196e24560c219e255322311a50da3ae294e90dd49",
-      "files": [
-        "logos/persiana-kore.png",
-        "logos/unused/persiana-kore.png"
       ]
     },
     {
@@ -4422,13 +4355,6 @@
       ]
     },
     {
-      "sha256": "96e37328dabb5723ede091bb0cb003720bdc66c2816417254b3622ca2ae76562",
-      "files": [
-        "logos/red-carpet-tv-international.png",
-        "logos/unused/red-carpet-tv-international.png"
-      ]
-    },
-    {
       "sha256": "96f2b4f936f89eac57f5201be6093fd4849219f2af78cfc45ef73dc25f60aafe",
       "files": [
         "logos/cinestar-1-bulgaria.png",
@@ -4595,14 +4521,6 @@
         "logos/international/kineko-1080p.png",
         "logos/kineko-1080p.png",
         "logos/verified-kineko-1080p-9b52409008.png"
-      ]
-    },
-    {
-      "sha256": "9b5936f4006146e4e1e9025b474c02863c0b5614132ad40db4b925a10e8bfbb9",
-      "files": [
-        "logos/armenia-premium-9b5936f4006146e4e1e9.png",
-        "logos/cctv-9-9b5936f4006146e4e1e9.png",
-        "logos/tvs-music-network-9b5936f4006146e4e1e9.png"
       ]
     },
     {
@@ -5078,15 +4996,7 @@
         "logos/adrenalina-pura-tv-720p-85f6a8f4d8.png",
         "logos/adrenalina-pura-tv-brazil.png",
         "logos/international/adrenalina-pura-tv-720p.png",
-        "logos/international/adrenalina-pura-tv-brazil.png",
-        "logos/unused/adrenalina-pura-tv-720p-85f6a8f4d8.png"
-      ]
-    },
-    {
-      "sha256": "ac9f7338ded899cec1d72e605425dc03ea19b74bb7324a223577719ffcd9c689",
-      "files": [
-        "logos/hbo-hits-1080p-27da015c1f.png",
-        "logos/unused/hbo-hits-1080p-27da015c1f.png"
+        "logos/international/adrenalina-pura-tv-brazil.png"
       ]
     },
     {
@@ -5173,13 +5083,6 @@
         "logos/international/muz-soyuz-576p.png",
         "logos/muz-soyuz-576p.png",
         "logos/verified-muz-soyuz-576p-aee2903b69.png"
-      ]
-    },
-    {
-      "sha256": "aeee86f2e170d4acc4f30d02d0ad25cf88e0bc0f5a87fb8dadba0d1bc8f04ef3",
-      "files": [
-        "logos/code-fashion-tv-1080p-eba84a3007.png",
-        "logos/unused/code-fashion-tv-1080p-eba84a3007.png"
       ]
     },
     {
@@ -5463,8 +5366,7 @@
       "sha256": "b951fa934f607173bf16c67bd65922fba591ba520f8ea468e2cc959a34f96e4d",
       "files": [
         "logos/artflix-movie-classics-720p-1888c5698d.png",
-        "logos/international/artflix-movie-classics-720p.png",
-        "logos/unused/artflix-movie-classics-720p-1888c5698d.png"
+        "logos/international/artflix-movie-classics-720p.png"
       ]
     },
     {
@@ -5488,13 +5390,6 @@
         "logos/international/m1-ukraine-1080p.png",
         "logos/m1-ukraine-1080p.png",
         "logos/verified-m1-ukraine-1080p-ba792a5bcf.png"
-      ]
-    },
-    {
-      "sha256": "bab9b8924a4c18918849ac707eaa72a2f9993a152bb753bd83f7d23cefcec059",
-      "files": [
-        "logos/paramount-network-409048c42b.png",
-        "logos/unused/paramount-network-409048c42b.png"
       ]
     },
     {
@@ -6456,13 +6351,6 @@
       ]
     },
     {
-      "sha256": "df6c76ba9c2ddd4316c62bec4c6ccf83eed98f85ab8502c126a5cc85ae557426",
-      "files": [
-        "logos/discovery-channel-82927394a8.png",
-        "logos/unused/discovery-channel-82927394a8.png"
-      ]
-    },
-    {
       "sha256": "dfb0189c4d8d3089f3b858920b7ffd525b2104ebf10fa8e4e3d6c2dde29c5376",
       "files": [
         "logos/pluto-tv-bud-and-terence-germany-92919e25e140f71cc91a.png",
@@ -6492,13 +6380,6 @@
       "files": [
         "logos/arena-sport-1-premium-serbia-e0c0ac701c.png",
         "logos/arena-sport-1-premium-slovenia-e0c0ac701ca95f47160f.png"
-      ]
-    },
-    {
-      "sha256": "e16e459c45261baac4cffc70f2b4be1630711a36ae49e30c2099d986b16a51cd",
-      "files": [
-        "logos/nostv-bonaire-2-b330cf944d.png",
-        "logos/unused/nostv-bonaire-2-b330cf944d.png"
       ]
     },
     {
@@ -6718,13 +6599,6 @@
       ]
     },
     {
-      "sha256": "eaceb62500795f228b8f5bbeada160f1b841a877ed1f7464dab65b18578a3b7f",
-      "files": [
-        "logos/speed-sports-1.png",
-        "logos/unused/speed-sports-1.png"
-      ]
-    },
-    {
       "sha256": "ec13d258152378a7e26996dd728d4327eaf5e058e07610839f83028eb22b87c0",
       "files": [
         "logos/international/jilin-movie-channel.png",
@@ -6751,8 +6625,7 @@
       "sha256": "ec943525812f25f7c32b532a6348d74eb85ac35cb49f86fde199c4888bc543dc",
       "files": [
         "logos/alegria-tv-720p-d83a7253e3.png",
-        "logos/international/alegria-tv-720p.png",
-        "logos/unused/alegria-tv-720p-d83a7253e3.png"
+        "logos/international/alegria-tv-720p.png"
       ]
     },
     {
@@ -7080,7 +6953,6 @@
       "sha256": "fb2559f246f25657912f1993b0d0b707e49b3045498f4e56690e322af751cba0",
       "files": [
         "logos/disney-jr-latin-america-1080p-d4a5b563e8.png",
-        "logos/unused/disney-jr-latin-america-1080p-d4a5b563e8.png",
         "logos/unused/disney-junior-d4a5b563e8.png"
       ]
     },
@@ -7245,27 +7117,9 @@
       ]
     }
   ],
-  "known_placeholder_asset_groups": [
-    {
-      "sha256": "9b5936f4006146e4e1e9025b474c02863c0b5614132ad40db4b925a10e8bfbb9",
-      "reason": "Imgur missing-image placeholder",
-      "files": [
-        "logos/armenia-premium-9b5936f4006146e4e1e9.png",
-        "logos/cctv-9-9b5936f4006146e4e1e9.png",
-        "logos/tvs-music-network-9b5936f4006146e4e1e9.png"
-      ]
-    }
-  ],
-  "known_placeholder_asset_files": [
-    "logos/armenia-premium-9b5936f4006146e4e1e9.png",
-    "logos/cctv-9-9b5936f4006146e4e1e9.png",
-    "logos/tvs-music-network-9b5936f4006146e4e1e9.png"
-  ],
-  "playlist_referenced_placeholder_assets": [
-    "logos/armenia-premium-9b5936f4006146e4e1e9.png",
-    "logos/cctv-9-9b5936f4006146e4e1e9.png",
-    "logos/tvs-music-network-9b5936f4006146e4e1e9.png"
-  ],
+  "known_placeholder_asset_groups": [],
+  "known_placeholder_asset_files": [],
+  "playlist_referenced_placeholder_assets": [],
   "runtime_references": {
     "logos/00s-replay.png": [
       "International-Playlist.m3u",
@@ -8145,10 +7999,6 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
-      "reports/logo-source-registry.json"
-    ],
-    "logos/armenia-premium-9b5936f4006146e4e1e9.png": [
-      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/arryadia-0fab366a0d.png": [
@@ -9280,10 +9130,6 @@
     "logos/cctv-6-hd-1080p-341f1954fa.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/cctv-9-9b5936f4006146e4e1e9.png": [
-      "International-Playlist.m3u",
-      "reports/logo-source-registry.json"
     ],
     "logos/cctv-billiards-1080p-b0f7f58939.png": [
       "International-Playlist.m3u",
@@ -19073,11 +18919,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/tvs-music-network-9b5936f4006146e4e1e9.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
-      "reports/logo-source-registry.json"
-    ],
     "logos/tvs-nostalgia-movies-480p-1058c2772e.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -22048,11 +21889,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/armenia-premium-9b5936f4006146e4e1e9.png": [
-      "International-Playlist.m3u",
-      "reports/logo-source-registry.json",
-      "tests/test_logo_authenticity_manifest.py"
-    ],
     "logos/arryadia-0fab366a0d.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -23189,11 +23025,6 @@
     "logos/cctv-6-hd-1080p-341f1954fa.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/cctv-9-9b5936f4006146e4e1e9.png": [
-      "International-Playlist.m3u",
-      "reports/logo-source-registry.json",
-      "tests/test_logo_authenticity_manifest.py"
     ],
     "logos/cctv-billiards-1080p-b0f7f58939.png": [
       "International-Playlist.m3u",
@@ -33028,12 +32859,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/tvs-music-network-9b5936f4006146e4e1e9.png": [
-      "IPTV-Playlist.m3u",
-      "International-Playlist.m3u",
-      "reports/logo-source-registry.json",
-      "tests/test_logo_authenticity_manifest.py"
-    ],
     "logos/tvs-nostalgia-movies-480p-1058c2772e.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -37032,7 +36857,6 @@
     "logos/unused/2-2-1080p-1547852552.png",
     "logos/unused/2-tv-720p-727302c803.png",
     "logos/unused/20-minutes-tv-1080p-3209535aab.png",
-    "logos/unused/247-box-tv-35f4cc5ed3.png",
     "logos/unused/28-kanala-bd9c9335bc.png",
     "logos/unused/2900-happiness-3962f2f163.png",
     "logos/unused/2m-576p-5871dc9421.png",
@@ -37100,7 +36924,6 @@
     "logos/unused/academy-tv.png",
     "logos/unused/ada-tv-1080p-32a5bea8f9.png",
     "logos/unused/adoram-tv-720p-f670d73f7a.png",
-    "logos/unused/adrenalina-pura-tv-720p-85f6a8f4d8.png",
     "logos/unused/adult-swim-latin-america-720p-c7e6275b6e.png",
     "logos/unused/afn-tv.png",
     "logos/unused/afrobeats.png",
@@ -37122,7 +36945,6 @@
     "logos/unused/alawla-tv-1080p-33c7a600c4.png",
     "logos/unused/albania-music.png",
     "logos/unused/alcarria-tv-576p-85a12f36d3.png",
-    "logos/unused/alegria-tv-720p-d83a7253e3.png",
     "logos/unused/alfa-omega-tv-1080p-182277a764.png",
     "logos/unused/alkarma-tv-australia-1080p-a1cb6b6f85.png",
     "logos/unused/alkarma-tv-family-1080p-ee6e590f35.png",
@@ -37154,7 +36976,6 @@
     "logos/unused/apsua-tv-1080p-cfea502a65.png",
     "logos/unused/ara-tv-720p-94255596ad.png",
     "logos/unused/araruna-tv-1080p-27a2b193da.png",
-    "logos/unused/artflix-movie-classics-720p-1888c5698d.png",
     "logos/unused/aryan-tv-national.png",
     "logos/unused/asian-drama-1080p-5da5c4d647.png",
     "logos/unused/astana-tv-576p-4f42e04434.png",
@@ -37172,7 +36993,6 @@
     "logos/unused/axn-asia-1080p-e1b23acc44.png",
     "logos/unused/axn-black-576p-08cff274cc.png",
     "logos/unused/axn-cee-e8caac66d8.png",
-    "logos/unused/axn-movies-720p-8e8860221a.png",
     "logos/unused/axn-spin-7cee26abb8.png",
     "logos/unused/axn-white-576p-52497fac95.png",
     "logos/unused/aza-tv-hd-1080p-b59b0305df.png",
@@ -37251,7 +37071,6 @@
     "logos/unused/classic-tv-drama-f5e8cc5c9a.png",
     "logos/unused/cmm-tv-1080p-9a09717ac6.png",
     "logos/unused/cmtv-720p-5bf23d265d.png",
-    "logos/unused/code-fashion-tv-1080p-eba84a3007.png",
     "logos/unused/colors-bangla.png",
     "logos/unused/colors-mena-720p-64195c4b38.png",
     "logos/unused/columna-tv-720p-8d4d4b11a6.png",
@@ -37274,14 +37093,12 @@
     "logos/unused/decima-tv-720p-bbd677259b.png",
     "logos/unused/dellatv-720p-e5cbfd4de7.png",
     "logos/unused/delta-tv-123428a1e9.png",
-    "logos/unused/discovery-channel-82927394a8.png",
     "logos/unused/discovery-science-06c04bcc.png",
     "logos/unused/discovery-turbo-e8fbc7f6.png",
     "logos/unused/disney-channel-40855c7484.png",
     "logos/unused/disney-channel-720p-4686c26017.png",
     "logos/unused/disney-channel-latin-america-1080p-94455ff877.png",
     "logos/unused/disney-jr-044dc1f3.png",
-    "logos/unused/disney-jr-latin-america-1080p-d4a5b563e8.png",
     "logos/unused/disney-junior-d4a5b563e8.png",
     "logos/unused/disney-xd-576p-010b4670bf.png",
     "logos/unused/disney-xd-720p-bc0fb95cc7.png",
@@ -37303,14 +37120,11 @@
     "logos/unused/extra-tv-42-720p-07d6d24401.png",
     "logos/unused/farmodatv-1080p-6f583b21ac.png",
     "logos/unused/fashiontv-1080p-37cc035c2c.png",
-    "logos/unused/fashiontv-paris-l-original-1080p-ccf00a0d8f.png",
-    "logos/unused/fashiontv-secrets-1080p-e90e2c8d5b.png",
     "logos/unused/feel-good-drama-ffa7dcc678.png",
     "logos/unused/filamtv-network-720p-787b684a7e.png",
     "logos/unused/filmes-suspense-19ef6540fd.png",
     "logos/unused/filmrise-anime-720p-8438bdb320.png",
     "logos/unused/filmrise-classic-tv-720p-0e9327c5d8.png",
-    "logos/unused/filmrise-forensic-files-720p-56ce9d346d.png",
     "logos/unused/fon-music-tnt-music-converted-62a531494a.png",
     "logos/unused/fon-music-tnt-music.png",
     "logos/unused/fortuna-tv-1080p-fc5cd47367.png",
@@ -37321,7 +37135,6 @@
     "logos/unused/girlfriends-films-4990caa383.png",
     "logos/unused/global-tv-1080p-eb7015986e.png",
     "logos/unused/goldmines-576p-99e087b760.png",
-    "logos/unused/golf-network.png",
     "logos/unused/good-idea-tv-1080p-d45c1d9d62.png",
     "logos/unused/great-movies.png",
     "logos/unused/great-romance.png",
@@ -37330,7 +37143,6 @@
     "logos/unused/gyandarshan.png",
     "logos/unused/hallmark-movies-more-1080p-9526bb5c86.png",
     "logos/unused/hare-krsna-tv-1080p-4d437fce39.png",
-    "logos/unused/hbo-hits-1080p-27da015c1f.png",
     "logos/unused/hbo-movies-1080p-ab2a081e20.png",
     "logos/unused/hbo-movies-fbbc0604.png",
     "logos/unused/hbo-movies.png",
@@ -37360,16 +37172,13 @@
     "logos/unused/kanal-d2-360p-53e10c2cb9.png",
     "logos/unused/kangba-tv-0c24c61427.png",
     "logos/unused/kappa-tv-576p-8bd1b9f690.png",
-    "logos/unused/kawanua-tv-720p-c2ddafde8d.png",
     "logos/unused/kbs-world-720p-d4518e9176.png",
     "logos/unused/khushboo-bangla-576p-44856f0a5f.png",
     "logos/unused/kids-movie-club-0ab968ea43.png",
     "logos/unused/komala-tv-a8a80cdc8a.png",
     "logos/unused/kordestan-tv-1080p-2f2bc58a23.png",
-    "logos/unused/kral-pop-tv-720p-bd49bfe47b.png",
     "logos/unused/ktv-sport-plus.png",
     "logos/unused/la-caleta-tv-720p-5fbddf0ef2.png",
-    "logos/unused/la-granja-tv-720p-19f40bd590.png",
     "logos/unused/la-ruta-tv-40cff89f1f.png",
     "logos/unused/laliga-hd.png",
     "logos/unused/lana-tv-576p-881f957f1b.png",
@@ -37400,11 +37209,8 @@
     "logos/unused/mk-six-576p-9192c82581.png",
     "logos/unused/mnet-info-a2aa926f1e.png",
     "logos/unused/mntv-075accb781.png",
-    "logos/unused/mnx.png",
     "logos/unused/moldova-tv-1080p-4da3ee2f75.png",
     "logos/unused/more-tv-drama-061fbc9550.png",
-    "logos/unused/moviedome-720p-96c8b044c7.png",
-    "logos/unused/movies-480p-741fd393f0.png",
     "logos/unused/movies-now-a2de1f12.png",
     "logos/unused/movies-now-hd.png",
     "logos/unused/movies-thriller.png",
@@ -37432,7 +37238,6 @@
     "logos/unused/mtv-jerseys-ee0e242d8e.png",
     "logos/unused/mtv-jovens-e-maes-720p-b31ac2c251.png",
     "logos/unused/mtv-latin-america-1080p-112262215e.png",
-    "logos/unused/mtv-live-1080p-40e9c3993c.png",
     "logos/unused/mtv-originals-efc6e7d40a.png",
     "logos/unused/mtv-pluto-tv-720p-ddd873d927.png",
     "logos/unused/mtv-reality-720p-f58631e3a4.png",
@@ -37445,7 +37250,6 @@
     "logos/unused/mtv-rocks-3f485d47.png",
     "logos/unused/mtv-rocks-68dc70bae4.png",
     "logos/unused/mtv-shore-89193181bc.png",
-    "logos/unused/mtv-spankin-new-1080p-f62e001de6.png",
     "logos/unused/mtv-teen-mom-720p-9fe02025cb.png",
     "logos/unused/mtv-the-hills-f03d6e9595.png",
     "logos/unused/mtv-uutiset-live-7a825e278b.png",
@@ -37480,7 +37284,6 @@
     "logos/unused/nika-tv-720p-ba7a010e73.png",
     "logos/unused/nireekshana-tv-576p-2ba7698321.png",
     "logos/unused/nos-isla-tv-1080p-f523e37439.png",
-    "logos/unused/nostv-bonaire-2-b330cf944d.png",
     "logos/unused/nova-tv-1080p-8c4fe1ebe4.png",
     "logos/unused/now-70s-720p-bc6643964d.png",
     "logos/unused/now-80s-1080p-90e990d562.png",
@@ -37506,11 +37309,9 @@
     "logos/unused/paighan-tv-00a9e59079.png",
     "logos/unused/panamericana-tv-1080p-2219e05e40.png",
     "logos/unused/paramount-movie-channel-d46b22ff12.png",
-    "logos/unused/paramount-network-409048c42b.png",
     "logos/unused/paramount-picks-26e6b381c6.png",
     "logos/unused/payam-e-afghan-tv-1080p-8d84ddad34.png",
     "logos/unused/payam-javan-tv-720p-2c2a75d317.png",
-    "logos/unused/persiana-kore.png",
     "logos/unused/pictures.png",
     "logos/unused/pitaara-720p-b8ea7f3162.png",
     "logos/unused/planea-tv-1080p-479f375d17.png",
@@ -37574,7 +37375,6 @@
     "logos/unused/ramdhenu-360p-5f64a8de13.png",
     "logos/unused/rcc-tv-1080p-7944c25e8b.png",
     "logos/unused/rds-social-tv-156ca4c078.png",
-    "logos/unused/red-carpet-tv-international.png",
     "logos/unused/red-cctv-480p-d14b9d5056.png",
     "logos/unused/regio-tv-bodensee-1080p-7a5c6d98bb.png",
     "logos/unused/rete-biella-tv-720p-80dc972edd.png",
@@ -37632,7 +37432,6 @@
     "logos/unused/sony-sports-ten-3-hindi-1080p-8dfd79004b.png",
     "logos/unused/sony-ten-cricket-27f5fdd5.png",
     "logos/unused/sophia-tv-720p-5ac7f65b4d.png",
-    "logos/unused/speed-sports-1.png",
     "logos/unused/spektratv-720p-24da903cfa.png",
     "logos/unused/sperantatv-1080p-39e54fca3d.png",
     "logos/unused/sriwijaya-tv-720p-47872eb670.png",

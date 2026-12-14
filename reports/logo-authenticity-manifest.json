@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T16:18:59.331067+00:00",
+  "generated_at_utc": "2026-12-14T16:33:17.025089+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,21 +11,21 @@
     "International-Playlist.m3u": 4117
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "da813befa4ce390b3f906b22a97031c1f87169ad8d4dfcb1ebb5e00dc452ea7e",
-    "International-Playlist.m3u": "ddc479118f5c73c5ffc66103cf928d3a3db7da932762703c6662b978abf9629b"
+    "IPTV-Playlist.m3u": "5a7444c8650c397cbc6cf1325deca89134695d4ccf4877b833432151c5468dad",
+    "International-Playlist.m3u": "3a9b12436e8d4a5de2538fbd2269e5542e8e12f87a031818a06a5915d36cf5cb"
   },
   "status_counts": {
-    "needs_review": 4738,
-    "third_party_verified": 1030
+    "needs_review": 4741,
+    "third_party_verified": 1027
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
-      "needs_review": 1563,
-      "third_party_verified": 88
+      "needs_review": 1564,
+      "third_party_verified": 87
     },
     "International-Playlist.m3u": {
-      "needs_review": 3175,
-      "third_party_verified": 942
+      "needs_review": 3177,
+      "third_party_verified": 940
     }
   },
   "entry_count": 5768,
@@ -10072,11 +10072,11 @@
       "channel_name": "TVS Music Network",
       "tvg_id": "TVSMusicNetwork.us@SD",
       "channel_id": "TVSMusicNetwork.us@SD",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvs-music-network-9b5936f4006146e4e1e9.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/pXOyNEy.png",
-      "reason": "Exact TVSMusicNetwork.us entry and matching logo reference in a public channel playlist Community playlist source attribution; original TVS branding rights retained by the broadcaster Source page: https://github.com/vbelevcev/SkyTV/blob/main/UzbaTVFull.m3u8",
+      "logo": "",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -46966,7 +46966,7 @@
       "channel_name": "TVS Music Network",
       "tvg_id": "TVSMusicNetwork.us@SD",
       "channel_id": "TVSMusicNetwork.us@SD",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvs-music-network-9b5936f4006146e4e1e9.png",
+      "logo": "",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -48513,11 +48513,11 @@
       "channel_name": "Armenia Premium",
       "tvg_id": "ArmeniaPremium.am@SD",
       "channel_id": "ArmeniaPremium.am@SD",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/armenia-premium-9b5936f4006146e4e1e9.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/IxOFvqz.png",
-      "reason": "Exact Armenia Premium channel listing Broadcaster logo served by a community playlist; reuse rights not specified Source page: https://gist.github.com/Hyperat0m/d33781da55beef57e91956f9e35b31b3",
+      "logo": "",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -49930,11 +49930,11 @@
       "channel_name": "CCTV-9",
       "tvg_id": "CCTV9.cn@SD",
       "channel_id": "CCTV9.cn@SD",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv-9-9b5936f4006146e4e1e9.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/3tivvMm.png",
-      "reason": "IPTV-org exact ID: CCTV9.cn IPTV-org public logo dataset Source page: https://i.imgur.com/3tivvMm.png",
+      "logo": "",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
