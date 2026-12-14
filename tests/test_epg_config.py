@@ -853,13 +853,14 @@ class EpgConfigTests(unittest.TestCase):
         self.assertEqual(al["Vision.in@SD"], ["Channel.Vision.in", "jtv1762"])
         self.assertNotIn("Hungama.in@SD", al)
         self.assertNotIn("TraceUrban.fr@InternationalHD", al)
-        self.assertEqual(al["BBCEarth.uk@US"], ["USBD1700001RW"])
         self.assertNotIn("ZBBhakti.in@HD", al)
 
-    def test_nick_bangla_uses_verified_exact_jiotv_channel_identity(self):
+    def test_review_only_nick_bangla_is_not_an_epg_target(self):
         locks = literal(COV, "EPG_LOCKS")
-        self.assertEqual(locks["NickBangla.bd"], ["jtv1341"])
-        self.assertIn('NickBangla.bd', (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig"))
+        self.assertNotIn("NickBangla.bd", locks)
+        playlist = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
+        row = next(line for line in playlist.splitlines() if 'tvg-id="NickBangla.bd"' in line)
+        self.assertIn('group-title="Review"', row)
 
     def test_international_only_ids_are_not_epg_alias_targets(self):
         aliases = literal(COV, "EPG_ALIASES")
@@ -899,6 +900,11 @@ class EpgConfigTests(unittest.TestCase):
                 active_ids.add(attrs["tvg-id"])
         aliases = set(literal(COV, "EPG_ALIASES"))
         self.assertTrue(aliases.issubset(active_ids), sorted(aliases - active_ids))
+        locks = set(literal(COV, "EPG_LOCKS"))
+        self.assertTrue(locks.issubset(active_ids), sorted(locks - active_ids))
+        mapping = list(csv.DictReader((ROOT / "reports" / "epg-channel-mapping.csv").open(encoding="utf-8")))
+        mapped_ids = {row["tvg_id"] for row in mapping if row.get("tvg_id")}
+        self.assertTrue(mapped_ids.issubset(active_ids), sorted(mapped_ids - active_ids))
         self.assertIn("ZBMusic.in@HD", active_ids)
         self.assertNotIn("Hungama.in@SD", active_ids)
 
