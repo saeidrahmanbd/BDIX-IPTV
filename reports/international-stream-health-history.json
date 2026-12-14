@@ -65174,6 +65174,58 @@
       "last_status": "ok",
       "removed": false,
       "last_ok_date": "2026-12-14"
+    },
+    "7d8495237f0d534a42a1f41461110b05947d683c87981a29332f6f8a389b390f": {
+      "name": "BabyFirst Spanish",
+      "tvg_id": "custom.babyfirst-spanish",
+      "country": "US",
+      "original_group": "Kids",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-14",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-14"
+    },
+    "b3476cfd008786b2b151e7334f462d8356b9bbe3ae82083ea176b169ad58d11d": {
+      "name": "Barbie and Friends",
+      "tvg_id": "custom.barbie-and-friends",
+      "country": "US",
+      "original_group": "Kids",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-14",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-14"
+    },
+    "9b545adc2d82c7ec82fb7f221e596eded730ca4babd2a78133ebd3c3bf0919dd": {
+      "name": "Mattel Jr",
+      "tvg_id": "custom.mattel-jr",
+      "country": "US",
+      "original_group": "Kids",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-14",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-14"
+    },
+    "997f011a893e758849336b2b97ae78151f49258e510e16148a6b94dc6ab56cf2": {
+      "name": "TiJi",
+      "tvg_id": "custom.tiji",
+      "country": "FR",
+      "original_group": "Kids",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-14",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-14"
     }
   },
   "removed": [
