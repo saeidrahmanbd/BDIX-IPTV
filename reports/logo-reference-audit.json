@@ -12630,18 +12630,22 @@
     ],
     "logos/bein-movies-1-premiere-827407d05bfe7ea79622.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bein-movies-2-action-b49ed71afed6ab0e0ec4.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bein-movies-3-drama-d80df5065a8f4caa1626.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bein-movies-4-family-3bcedc6c94cc3fcd2823.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bein-sports-1.png": [
@@ -19009,7 +19013,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/my-cinema-europe-720p-d2e0976c4f.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/my-cinema.png": [
       "IPTV-Playlist.m3u",
@@ -26525,18 +26530,22 @@
     ],
     "logos/bein-movies-1-premiere-827407d05bfe7ea79622.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bein-movies-2-action-b49ed71afed6ab0e0ec4.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bein-movies-3-drama-d80df5065a8f4caa1626.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bein-movies-4-family-3bcedc6c94cc3fcd2823.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bein-sports-1.png": [
@@ -32930,7 +32939,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/my-cinema-europe-720p-d2e0976c4f.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/my-cinema.png": [
       "IPTV-Playlist.m3u",
