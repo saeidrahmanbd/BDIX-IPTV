@@ -2,11 +2,14 @@ import json
 import sys
 import unittest
 from pathlib import Path
+from tempfile import NamedTemporaryFile
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import logo_source_catalog as source
 from generate_logo_authenticity_manifest import asset_stem, provenance_for
-from repair_playlist_logos import GENERIC_ASSETS
+from repair_playlist_logos import BAD_ASSETS, GENERIC_ASSETS, file_is_valid
 
 
 class LogoAuthenticityManifestTests(unittest.TestCase):
@@ -23,6 +26,26 @@ class LogoAuthenticityManifestTests(unittest.TestCase):
             with self.subTest(filename=filename):
                 self.assertNotIn(filename, GENERIC_ASSETS)
         self.assertIn("placeholder-btv-news.png", GENERIC_ASSETS)
+
+    def test_known_placeholder_bytes_are_blocked_even_after_renaming(self):
+        class Digest:
+            def hexdigest(self):
+                return next(iter(source.BLOCKED_IMAGE_SHA256))
+
+        raw = b"\\x89PNG\\r\\n\\x1a\\n" + (b"x" * 220)
+        for filename in (
+            "armenia-premium-9b5936f4006146e4e1e9.png",
+            "cctv-9-9b5936f4006146e4e1e9.png",
+            "tvs-music-network-9b5936f4006146e4e1e9.png",
+        ):
+            self.assertIn(filename, BAD_ASSETS)
+        with NamedTemporaryFile(suffix=".png") as handle:
+            handle.write(raw)
+            handle.flush()
+            with patch.object(source.hashlib, "sha256", return_value=Digest()):
+                self.assertFalse(source.valid_image(raw, "image/png", "PNG"))
+                self.assertTrue(source.is_generic_file(Path(handle.name)))
+                self.assertFalse(file_is_valid(Path(handle.name)))
 
     def test_converted_digest_suffix_retains_exact_asset_provenance(self):
         registry = {
@@ -93,9 +116,12 @@ class LogoAuthenticityManifestTests(unittest.TestCase):
             (ROOT / "reports" / "archive" / "logo-source-registry-reconciliation-2026-12-14.json").read_text(encoding="utf-8")
         )
         self.assertEqual(archive["reconciliation"]["stale_registry_path_entries"], 787)
-        self.assertEqual(archive["reconciliation"]["archived_entry_count"], 790)
+        self.assertEqual(archive["reconciliation"]["known_placeholder_content_entries"], 3)
+        self.assertEqual(archive["reconciliation"]["archived_entry_count"], len(archive["entries"]))
+        self.assertEqual(archive["reconciliation"]["active_registry_entry_count"], len(registry))
         self.assertEqual(len(registry), 1233)
-        self.assertEqual(len(archive["entries"]), 790)
+        self.assertEqual(len(archive["entries"]), 793)
+        self.assertTrue(set(registry).isdisjoint(archive["entries"]))
 
 
 if __name__ == "__main__":
