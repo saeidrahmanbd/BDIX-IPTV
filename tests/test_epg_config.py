@@ -473,36 +473,31 @@ class EpgConfigTests(unittest.TestCase):
             self.assertEqual(urlopen.call_count, 1)
             self.assertNotIn("private-feed-token", first_path.name)
 
-    def test_country_specific_feeds_are_scanned_for_active_playlist_regions(self):
+    def test_country_specific_feeds_are_scanned_for_active_master_playlist_regions(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             main_playlist = root / "IPTV-Playlist.m3u"
-            international_playlist = root / "International-Playlist.m3u"
             mapping = root / "mapping.csv"
             main_playlist.write_text(
-                '#EXTM3U\n'
-                '#EXTINF:-1 tvg-id="ColorsBangla.in" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Colors Bangla",Colors Bangla\n'
-                'https://example.test/india.m3u8\n',
-                encoding="utf-8",
-            )
-            international_playlist.write_text(
-                '#EXTM3U\n'
-                '#EXTINF:-1 tvg-id="TVN.pa" tvg-country="PA" group-title="Panama" tvg-name="TVN",TVN\n'
-                'https://example.test/panama.m3u8\n'
-                '#EXTINF:-1 tvg-id="Channel.sg" group-title="Singapore" tvg-name="Channel",Channel\n'
-                'https://example.test/singapore.m3u8\n'
-                '#EXTINF:-1 tvg-id="CCTV6.cn@HD" group-title="International" tvg-name="CCTV-6",CCTV-6\n'
-                'https://example.test/cctv6.m3u8\n'
-                '#EXTINF:-1 tvg-id="KidsChannel.uk@HD" group-title="Kids" tvg-name="Kids Channel",Kids Channel\n'
-                'https://example.test/kids.m3u8\n'
-                '#EXTINF:-1 tvg-id="CanalBrasil.br" tvg-country="BR" group-title="International" tvg-name="Canal Brasil",Canal Brasil\n'
-                'https://example.test/brazil.m3u8\n'
-                '#EXTINF:-1 tvg-id="NotACountry.hd" group-title="International" tvg-name="Invalid",Invalid\n'
-                'https://example.test/invalid.m3u8\n',
+                '#EXTM3U\\n'
+                '#EXTINF:-1 tvg-id="ColorsBangla.in" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Colors Bangla",Colors Bangla\\n'
+                'https://example.test/india.m3u8\\n'
+                '#EXTINF:-1 tvg-id="TVN.pa" tvg-country="PA" group-title="Panama" tvg-name="TVN",TVN\\n'
+                'https://example.test/panama.m3u8\\n'
+                '#EXTINF:-1 tvg-id="Channel.sg" group-title="Singapore" tvg-name="Channel",Channel\\n'
+                'https://example.test/singapore.m3u8\\n'
+                '#EXTINF:-1 tvg-id="CCTV6.cn@HD" group-title="International" tvg-name="CCTV-6",CCTV-6\\n'
+                'https://example.test/cctv6.m3u8\\n'
+                '#EXTINF:-1 tvg-id="KidsChannel.uk@HD" group-title="Kids" tvg-name="Kids Channel",Kids Channel\\n'
+                'https://example.test/kids.m3u8\\n'
+                '#EXTINF:-1 tvg-id="CanalBrasil.br" tvg-country="BR" group-title="International" tvg-name="Canal Brasil",Canal Brasil\\n'
+                'https://example.test/brazil.m3u8\\n'
+                '#EXTINF:-1 tvg-id="NotACountry.hd" group-title="International" tvg-name="Invalid",Invalid\\n'
+                'https://example.test/invalid.m3u8\\n',
                 encoding="utf-8",
             )
             mapping.write_text(
-                "group,channel,tvg_id,epg_id,source,status,note\n",
+                "group,channel,tvg_id,epg_id,source,status,note\\n",
                 encoding="utf-8",
             )
             configured = [
@@ -516,7 +511,7 @@ class EpgConfigTests(unittest.TestCase):
                 "https://iptv-epg.org/files/epg-br.xml.gz",
             ]
             with (
-                patch.object(generate_epg, "PLAYLISTS", [main_playlist, international_playlist]),
+                patch.object(generate_epg, "PLAYLISTS", [main_playlist]),
                 patch.object(generate_epg, "MAPPING", mapping),
             ):
                 countries = generate_epg.active_playlist_country_codes()
@@ -796,21 +791,23 @@ class EpgConfigTests(unittest.TestCase):
         )
         self.assertTrue(
             epg_coverage.source_region_compatible(
-                "US", aliases["DePeliculaUS.us@SD"][0],
+                "US", aliases["custom.willowextra"][0],
                 "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
             )
         )
         self.assertTrue(
             epg_coverage.source_region_compatible(
-                "US", aliases["BBCEarth.uk@US"][0],
-                "https://i.mjh.nz/SamsungTVPlus/us.xml",
+                "GB", aliases["custom.bbcworld"][0],
+                "https://epgshare01.online/epgshare01/epg_ripper_GB1.xml.gz",
             )
         )
         iptv = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
         international = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8-sig")
         self.assertIn('tvg-id="Vision.in@SD"', iptv)
-        self.assertIn('tvg-id="DePeliculaUS.us@SD"', international)
-        self.assertIn('tvg-id="BBCEarth.uk@US"', international)
+        self.assertIn('tvg-id="custom.willowextra"', iptv)
+        self.assertIn('tvg-id="custom.bbcworld"', iptv)
+        self.assertNotIn('tvg-id="custom.willowextra"', international)
+        self.assertNotIn('tvg-id="custom.bbcworld"', international)
 
     def test_shared_source_cache_reuses_download_without_exposing_private_url(self):
         with tempfile.TemporaryDirectory() as tmp:
