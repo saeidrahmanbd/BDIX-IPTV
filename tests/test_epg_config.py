@@ -790,9 +790,10 @@ class EpgConfigTests(unittest.TestCase):
                 "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
             )
         )
-        self.assertTrue(
+        self.assertNotIn("custom.bbcworld", aliases)
+        self.assertFalse(
             epg_coverage.source_region_compatible(
-                "GB", aliases["custom.bbcworld"][0],
+                "GB", "BBC.World.News.id",
                 "https://epgshare01.online/epgshare01/epg_ripper_GB1.xml.gz",
             )
         )
