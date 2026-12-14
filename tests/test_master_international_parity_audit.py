@@ -98,7 +98,7 @@ def test_international_active_rows_have_stable_identity_mirrors():
     for line in content.splitlines():
         if not line.startswith("#EXTINF:"):
             continue
-        attrs = dict(__import__("re").findall(r'([\\w-]+)="([^"]*)"', line))
+        attrs = dict(__import__("re").findall(r'([\w-]+)="([^"]*)"', line))
         if attrs.get("group-title", "").casefold() in excluded:
             continue
         assert attrs.get("tvg-id"), line
