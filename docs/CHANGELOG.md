@@ -18,20 +18,25 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-14 — `International-Playlist.m3u`
 
-- New channel identities: **5**
+- New channel identities: **17**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **5 / 0**
+- Stream URLs added / removed: **21 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **1**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- beIN Movies 1 Premiere (720p)
-- beIN Movies 2 Action (720p)
-- beIN Movies 3 Drama (720p)
-- beIN Movies 4 Family (720p)
-- My Cinema Europe
+- Boishakhi TV
+- NAN TV
+- Travel XP Bangla
+- Kasargod Vision
+- Malappuram Cable Vision
+- TheQ
+- CCTV Kunnamkulam
+- Punjabi Music
+- Latin Zone TV
+- Radio Bruno TV
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
