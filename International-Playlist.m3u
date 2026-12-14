@@ -2636,7 +2636,7 @@ https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
 https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8
 #EXTINF:-1 tvg-id="custom.alsunnahalnabawiyah" channel-id="custom.alsunnahalnabawiyah" tvg-language="ara" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sunnah-tv.png" tvg-country="SA" group-title="Religious" tvg-name="Al Sunnah Al Nabawiyah",Al Sunnah Al Nabawiyah
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-ataba-al-alawiya-quran-tv-aed574e01676be422f78.png" tvg-language="und" tvg-id="custom.al-ataba-al-alawiya-quran-tv" channel-id="custom.al-ataba-al-alawiya-quran-tv" group-title="Religious" tvg-name="Al-Ataba Al-Alawiya Quran TV",Al-Ataba Al-Alawiya Quran TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-ataba-al-alawiya-quran-tv-aed574e01676be422f78.png" tvg-language="und" tvg-id="custom.al-ataba-al-alawiya-quran-tv" channel-id="custom.al-ataba-al-alawiya-quran-tv" tvg-country="IQ" group-title="Religious" tvg-name="Al-Ataba Al-Alawiya Quran TV",Al-Ataba Al-Alawiya Quran TV
 https://ktvlive.online/stream/hls/ch1.m3u8
 #EXTINF:-1 tvg-id="AlZahraTVTurkic.sa" channel-id="AlZahraTVTurkic.sa" tvg-language="ara" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-zahra-tv-turkic.png" tvg-country="SA" group-title="Religious" tvg-name="Al-Zahra TV Turkic",Al-Zahra TV Turkic
 https://live.al-zahratv.com/live/playlist.m3u8
