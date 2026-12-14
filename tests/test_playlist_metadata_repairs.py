@@ -29,13 +29,14 @@ def playlist_rows(path):
 
 
 class PlaylistMetadataRepairTests(unittest.TestCase):
-    def test_all_playlists_advertise_the_public_xmltv_guide(self):
+    def test_only_master_playlist_advertises_the_public_xmltv_guide(self):
         expected = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml"
-        for name in ("IPTV-Playlist.m3u", "International-Playlist.m3u"):
-            with self.subTest(playlist=name):
-                header = (ROOT / name).read_text(encoding="utf-8-sig").splitlines()[0]
-                self.assertIn(f'url-tvg="{expected}"', header)
-                self.assertIn(f'x-tvg-url="{expected}"', header)
+        iptv_header = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig").splitlines()[0]
+        self.assertIn(f'url-tvg="{expected}"', iptv_header)
+        self.assertIn(f'x-tvg-url="{expected}"', iptv_header)
+        international_header = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8-sig").splitlines()[0]
+        self.assertNotIn("url-tvg=", international_header)
+        self.assertNotIn("x-tvg-url=", international_header)
 
     def test_metadata_normalizer_only_writes_existing_local_unblocked_logos(self):
         with tempfile.TemporaryDirectory() as tmp:
