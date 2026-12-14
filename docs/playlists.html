@@ -112,7 +112,7 @@
       "name": "Does the playlist include an XMLTV EPG?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Both collections use the shared XMLTV EPG file (https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml). Programme data appears only for channels with matching IDs and available schedules, so coverage varies."
+        "text": "The Master IPTV playlist uses the public XMLTV EPG file (https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml). The International playlist is not an EPG target. Programme data appears only for master channels with matching IDs and available schedules, so coverage varies."
       }
     },
     {
@@ -120,7 +120,7 @@
       "name": "Does BDIX-IPTV host live TV channels?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "BDIX-IPTV is a curated IPTV resource featuring organized M3U/M3U8 playlists, channel information, artwork and a shared XMLTV programme guide. Compatible players connect to the respective stream providers, with playback shaped by source, network, region and player."
+        "text": "BDIX-IPTV is a curated IPTV resource featuring organized M3U/M3U8 playlists, channel information, artwork and a public XMLTV programme guide for the Master Playlist. International playlist entries are not included in EPG mapping. Compatible players connect to the respective stream providers, with playback shaped by source, network, region and player."
       }
     },
     {
@@ -155,7 +155,7 @@
   <section class="hero" aria-labelledby="page-title">
     <div class="eyebrow">Bangladesh · India · International</div>
     <h1 id="page-title">Bangladesh IPTV M3U Playlist &amp; Sports Channels: Direct URLs and Setup Guide</h1>
-    <p>Explore the two BDIX-IPTV collections in this Bangladesh IPTV M3U playlist guide. The <strong>Master Playlist</strong> brings together Bangladesh, India, Pakistan, sports and selected international channels, with religious, kids and documentary categories adding variety. The <strong>International Playlist</strong> expands the journey with worldwide coverage, country-based channel categories and a dedicated Adult category. Copy either M3U/M3U8 URL into a compatible IPTV player and use this guide to get started with the collections and shared XMLTV programme guide.</p>
+    <p>Explore the two BDIX-IPTV collections in this Bangladesh IPTV M3U playlist guide. The <strong>Master Playlist</strong> brings together Bangladesh, India, Pakistan, sports and selected international channels, with religious, kids and documentary categories adding variety. The <strong>International Playlist</strong> expands the journey with worldwide coverage, country-based channel categories and a dedicated Adult category. Copy either M3U/M3U8 URL into a compatible IPTV player. The XMLTV programme guide is for the Master Playlist only.</p>
     <div class="actions">
       <a class="button primary" href="#main-playlist">Multi-country main playlist</a>
       <a class="button" href="#international">International playlist</a>
@@ -227,7 +227,7 @@
     <div class="epg-copy">
       <span class="section-kicker">ELECTRONIC PROGRAMME GUIDE</span>
       <h2 id="epg-heading">XMLTV EPG</h2>
-      <p>Use the shared XMLTV programme guide with an EPG-compatible player. Programme data is available for channels with matching schedules in the configured sources; coverage varies.</p>
+      <p>Use the XMLTV programme guide with the Master IPTV playlist in an EPG-compatible player. The International playlist is not an EPG target. Programme data is available for master channels with matching schedules in the configured sources; coverage varies.</p>
       <div class="epg-actions">
         <a class="button epg-open" href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml">Open XMLTV EPG</a>
         <button class="copy-button copy-button-light" type="button" data-copy-url="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml">Copy EPG URL</button>
