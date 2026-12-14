@@ -69,6 +69,10 @@ BAD_ASSETS = {
     "shikor-tv-canada-ac43f0fa9e.png",
     "ten-tv-prime-ac43f0fa9e.png",
     "tv-one-uk-ac43f0fa9e.png",
+    # Same 503-byte placeholder image was returned for three unrelated channels.
+    "armenia-premium-9b5936f4006146e4e1e9.png",
+    "cctv-9-9b5936f4006146e4e1e9.png",
+    "tvs-music-network-9b5936f4006146e4e1e9.png",
 }
 # Generated fallback artwork is disabled: never invent channel logos.
 # If an authentic local or source-attributed logo cannot be verified, leave
@@ -658,6 +662,8 @@ def is_adult_playlist_entry(playlist, group_name, channel_id, channel_key):
 def file_is_valid(path):
     try:
         raw = path.read_bytes()
+        if source.is_blocked_image(raw):
+            return False
         if len(raw) < 100:
             return False
         suffix = path.suffix.lower()
