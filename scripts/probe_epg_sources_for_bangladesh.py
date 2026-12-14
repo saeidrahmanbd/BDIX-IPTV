@@ -2,7 +2,7 @@
 """Read-only probe: which reachable XMLTV feeds carry Bangladeshi channels?
 
 For every configured XMLTV source (plus feeds listed on the epgshare01 index) this
-reports, per Bangladesh-group playlist channel, feed channels whose XMLTV ID equals
+reports, per Bangladesh-group master playlist channel, feed channels whose XMLTV ID equals
 the playlist tvg-id or whose display name equals the playlist name after strict
 normalisation (case, punctuation and a trailing HD/SD only). It never edits
 mappings, playlists or the guide: the output is evidence for a human to approve,
@@ -23,7 +23,7 @@ from io import BytesIO
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PLAYLISTS = ("IPTV-Playlist.m3u", "International-Playlist.m3u")
+PLAYLISTS = ("IPTV-Playlist.m3u",)
 INDEX_URL = "https://epgshare01.online/epgshare01/"
 TIMEOUT = 40
 MAX_BYTES = 120 * 1024 * 1024
