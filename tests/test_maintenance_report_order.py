@@ -338,7 +338,7 @@ class MaintenanceReportOrderTests(unittest.TestCase):
 
     def test_maintenance_does_not_rewrite_existing_queue_channel_numbers(self):
         workflow = WORKFLOW.read_text(encoding="utf-8")
-        mutations = workflow[workflow.index("run_mutations() {"):workflow.index("\\n          }", workflow.index("run_mutations() {"))]
+        mutations = workflow[workflow.index("run_mutations() {"):workflow.index("\n          }", workflow.index("run_mutations() {"))]
         self.assertNotIn("python scripts/strip_queue_channel_numbers.py IPTV-Playlist.m3u", mutations)
         self.assertNotIn("python scripts/renumber_active_channels.py IPTV-Playlist.m3u", mutations)
 
