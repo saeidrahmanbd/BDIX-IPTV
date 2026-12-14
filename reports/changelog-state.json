@@ -2,11 +2,11 @@
   "schema_version": 2,
   "playlists": {
     "IPTV-Playlist.m3u": {
-      "commit": "59f7dfc00c21e5fc3bfe95bb5d35fb45491fab7b"
+      "commit": "fe637bc43289b61b9f724061fdb904a01a6ab5c4"
     },
     "International-Playlist.m3u": {
-      "commit": "808a9ebfb3d471fafcfd29dcc8d3fc271b0c7dda"
+      "commit": "fe637bc43289b61b9f724061fdb904a01a6ab5c4"
     }
   },
-  "generated": "2026-12-14T15:42:15.435141+00:00"
+  "generated": "2026-12-14T16:20:28.893171+00:00"
 }
