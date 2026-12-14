@@ -18,23 +18,20 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-14 — `International-Playlist.m3u`
 
-- New channel identities: **2**
-- Channel identities removed: **4**
-- Stream URLs added / removed: **2 / 4**
+- New channel identities: **5**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **5 / 0**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- Karaoke Channel
-- La Granja TV (1080p)
-
-Removed channel identities (up to 10):
-- Look Thoong TV [ ]
+- beIN Movies 1 Premiere (720p)
+- beIN Movies 2 Action (720p)
+- beIN Movies 3 Drama (720p)
+- beIN Movies 4 Family (720p)
 - My Cinema Europe
-- POP World TV
-- TVPlus
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
