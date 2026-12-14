@@ -802,8 +802,9 @@ class EpgConfigTests(unittest.TestCase):
         self.assertIn('tvg-id="Vision.in@SD"', iptv)
         self.assertIn('tvg-id="custom.willowextra"', iptv)
         self.assertIn('tvg-id="custom.bbcworld"', iptv)
-        self.assertNotIn('tvg-id="custom.willowextra"', international)
-        self.assertNotIn('tvg-id="custom.bbcworld"', international)
+        # International is a strict superset of the active master playlist.
+        self.assertIn('tvg-id="custom.willowextra"', international)
+        self.assertIn('tvg-id="custom.bbcworld"', international)
 
     def test_shared_source_cache_reuses_download_without_exposing_private_url(self):
         with tempfile.TemporaryDirectory() as tmp:
