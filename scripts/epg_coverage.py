@@ -173,7 +173,7 @@ SOURCES = [
     "https://iptv-epg.org/files/epg-se.xml.gz",
     "https://iptv-epg.org/files/epg-tr.xml.gz",
     "https://iptv-epg.org/files/epg-gb.xml.gz",
-    # Additional country feeds from iptv-epg.org for active International groups.
+    # Additional country feeds for the International group inside IPTV-Playlist.m3u.
     "https://iptv-epg.org/files/epg-at.xml.gz",
     "https://iptv-epg.org/files/epg-au.xml.gz",
     "https://iptv-epg.org/files/epg-cr.xml.gz",
