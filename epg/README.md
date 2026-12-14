@@ -8,13 +8,13 @@ This directory contains the repository's public XMLTV programme guide and the su
 
 `https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml`
 
-Both maintained playlists and the main Xtream worker use this URL as their common EPG endpoint.
+Only `IPTV-Playlist.m3u` advertises this public EPG. `International-Playlist.m3u` is deliberately outside the EPG target scope.
 
 ## EPG Pipeline
 
 The EPG workflow:
 
-1. Reads the current channel inventory from the maintained playlists.
+1. Reads active channel identities from `IPTV-Playlist.m3u` only. The International playlist never contributes target IDs or coverage.
 2. Discovers and refreshes channel-to-EPG mappings.
 3. Collects schedules from useful accessible EPG/XMLTV sources.
 4. Combines and deduplicates programme data, preferring stronger/current matches.
@@ -36,7 +36,7 @@ EPG.PW is evaluated separately from other third-party sources. Its currently pub
 
 EPG coverage is continuously improved by:
 
-- Expanding channel mappings across all maintained playlists, with priority for Bangladesh and high-use Indian channels.
+- Expanding channel mappings for active `IPTV-Playlist.m3u` identities only, with priority for Bangladesh and high-use Indian channels.
 - Enforcing region compatibility for exact, normalized, and name-based source IDs; a country-specific feed cannot populate another region simply because its channel name or normalized ID matches.
 - Preserving only explicitly documented cross-territory aliases (currently Travelxp English and World War TV).
 - Using multiple useful XMLTV/EPG sources rather than relying on a single provider.
@@ -59,7 +59,7 @@ Current coverage should always be taken from the latest generated reports rather
 - [`epg.xml`](epg.xml) — published XMLTV guide.
 - [`epg-channel-mapping.csv`](../reports/epg-channel-mapping.csv) — current channel-to-EPG mapping data.
 - [`epg-coverage.md`](../reports/epg-coverage.md) — current coverage and publication metrics.
-- [`epg-playlist-audit.md`](../reports/epg-playlist-audit.md) — published-guide audit across both maintained playlists.
+- [`epg-playlist-audit.md`](../reports/epg-playlist-audit.md) — published-guide audit for `IPTV-Playlist.m3u` only.
 - [`epg-source-audit.md`](../reports/epg-source-audit.md) — per-source availability, usable schedule counts, and failure details.
 - [`bangladesh-epg-source-audit.md`](../reports/bangladesh-epg-source-audit.md) — Bangladesh-specific source health, exact mappings, and unmapped channel identities.
 - [`epg-publish-freshness.md`](../reports/epg-publish-freshness.md) — guide freshness and publication validation.
