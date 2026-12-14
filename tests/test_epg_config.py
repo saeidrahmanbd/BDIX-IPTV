@@ -678,6 +678,10 @@ class EpgConfigTests(unittest.TestCase):
         )
         self.assertNotIn("MyTimeMovieNetworkEast.us", epg_coverage.EPG_ALIASES)
 
+    def test_provider_source_ids_with_numeric_region_suffix_keep_country(self):
+        self.assertEqual(epg_coverage.source_id_country("Willow.2.Xtra.us2"), "US")
+        self.assertEqual(epg_coverage.source_id_country("BBC.World.uk1"), "GB")
+
     def test_source_country_codes_recognize_public_feed_families(self):
         self.assertEqual(
             generate_epg.source_country_codes("https://iptv-epg.org/files/epg-at.xml.gz"),
