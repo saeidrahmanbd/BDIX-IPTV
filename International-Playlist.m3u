@@ -3926,7 +3926,7 @@ https://amg01131-tracetv-tracelatina-klowdtv-v10em.amagi.tv/playlist/amg01131-tr
 https://rpn.bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8
 #EXTINF:-1 tvg-id="TVSDriveInMovie.us@SD" tvg-language="eng" channel-id="TVSDriveInMovie.us@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvs-drive-in-movie-576p-d0b4166233.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="TVS Drive In Movie",TVS Drive In Movie
 https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
-#EXTINF:-1 tvg-id="TVSMusicNetwork.us@SD" tvg-language="eng" channel-id="TVSMusicNetwork.us@SD" tvg-country="US" tvg-content="Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvs-music-network-9b5936f4006146e4e1e9.png" group-title="United States" tvg-name="TVS Music Network",TVS Music Network
+#EXTINF:-1 tvg-id="TVSMusicNetwork.us@SD" tvg-language="eng" channel-id="TVSMusicNetwork.us@SD" tvg-country="US" tvg-content="Music" group-title="United States" tvg-name="TVS Music Network",TVS Music Network
 https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8
 #EXTINF:-1 tvg-id="TVSNostalgiaMovies.us@SD" tvg-language="eng" channel-id="TVSNostalgiaMovies.us@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvs-nostalgia-movies-480p-1058c2772e.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="TVS Nostalgia Movies",TVS Nostalgia Movies
 https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/index.m3u8
@@ -4164,7 +4164,7 @@ http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqQgI
 http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqR25sVNOuyj97sUY8aJBFf4
 #EXTINF:-1 tvg-id="ArenaSportPremiumM3.mk@SD" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/arena-sport-premium-m3-fb932579db.png" tvg-country="MK" group-title="Review" tvg-name="Arena Sport Premium M3" channel-id="ArenaSportPremiumM3.mk@SD",Arena Sport Premium M3
 http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqSVr5S9_a_TNo_sg7gE1yvH
-#EXTINF:-1 tvg-id="ArmeniaPremium.am@SD" channel-id="ArmeniaPremium.am@SD" tvg-language="hye" tvg-country="AM" tvg-content="Movies" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/armenia-premium-9b5936f4006146e4e1e9.png" group-title="Review" tvg-name="Armenia Premium",Armenia Premium
+#EXTINF:-1 tvg-id="ArmeniaPremium.am@SD" channel-id="ArmeniaPremium.am@SD" tvg-language="hye" tvg-country="AM" tvg-content="Movies" group-title="Review" tvg-name="Armenia Premium",Armenia Premium
 http://stream.mcquack.net/123/index.m3u8
 #EXTINF:-1 tvg-id="ARYMusik.pk@SD" tvg-language="und" channel-id="ARYMusik.pk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ary-musik.png" tvg-country="PK" tvg-content="Music" group-title="Review" tvg-name="ARY Musik",ARY Musik
 https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8
@@ -4382,7 +4382,7 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://live.skystream.in/live/ccnet7082/index.m3u8
 #EXTINF:-1 tvg-id="CCTV6.cn@SD" tvg-language="und" channel-id="CCTV6.cn@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv-6-hd-1080p-341f1954fa.png" tvg-country="CN" group-title="Review" tvg-name="CCTV-6 [ ]",CCTV-6 [ ]
 https://live.eac-news.com/CCTV/streams/cctv6.m3u8
-#EXTINF:-1 tvg-id="CCTV9.cn@SD" tvg-language="zho" channel-id="CCTV9.cn@SD" tvg-country="CN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv-9-9b5936f4006146e4e1e9.png" group-title="Review" tvg-name="CCTV-9",CCTV-9
+#EXTINF:-1 tvg-id="CCTV9.cn@SD" tvg-language="zho" channel-id="CCTV9.cn@SD" tvg-country="CN" group-title="Review" tvg-name="CCTV-9",CCTV-9
 https://xykt-fix.github.io/Y77.m3u8
 #EXTINF:-1 tvg-id="CDNDeportes.do@SD" tvg-language="spa" channel-id="CDNDeportes.do@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cdn-deportes-dc6a48f41c.png" tvg-country="DO" group-title="Review" tvg-name="CDN Deportes",CDN Deportes
 https://hls.tvabierta.net/hls/036.m3u8

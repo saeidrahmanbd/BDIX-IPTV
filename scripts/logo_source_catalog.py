@@ -5,6 +5,7 @@ This module contains reusable data and helper functions only. Playlist mutation 
 """
 import json
 import html
+import hashlib
 import shutil
 import re
 import time
@@ -19,6 +20,14 @@ RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos
 UA = "BDIX-IPTV-logo-audit/2.0 (https://github.com/saeidrahmanbd/BDIX-IPTV)"
 IPTV_CHANNELS_URL = "https://iptv-org.github.io/api/channels.json"
 IPTV_LOGOS_URL = "https://iptv-org.github.io/api/logos.json"
+
+# A 503-byte generic placeholder was served for three unrelated channels.
+# Block by content hash so renamed downloads cannot bypass filename deny-lists.
+BLOCKED_IMAGE_SHA256 = frozenset({"9b5936f4006146e4e1e9025b474c02863c0b5614132ad40db4b925a10e8bfbb9"})
+
+
+def is_blocked_image(raw):
+    return hashlib.sha256(raw).hexdigest() in BLOCKED_IMAGE_SHA256
 
 # These three lookalike matches from the prior pass were not the right logo.
 REJECTED_PREVIOUS_MATCHES = {
@@ -1354,8 +1363,14 @@ def is_generic_file(path):
     path = Path(path)
     if not path.is_file():
         return False
+    try:
+        raw = path.read_bytes()
+    except OSError:
+        return False
+    if is_blocked_image(raw):
+        return True
     if path.suffix.lower() == ".svg":
-        return "CHANNEL MARK" in path.read_text(encoding="utf-8", errors="ignore").upper()
+        return "CHANNEL MARK" in raw.decode("utf-8", errors="ignore").upper()
     return False
 
 
@@ -1365,7 +1380,7 @@ def is_generic_logo_url(value):
 
 def valid_image(raw, content_type, file_format=""):
     """Validate the actual image signature; MIME headers can be wrong on logo CDNs."""
-    if len(raw) < 200:
+    if len(raw) < 200 or is_blocked_image(raw):
         return False
     fmt = (file_format or "").upper()
     signatures = {
