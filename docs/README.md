@@ -43,7 +43,7 @@
 
 - [Contributing](CONTRIBUTING.md)
 - [Security Policy](SECURITY.md)
-- [License](LICENSE)
+- [License](../LICENSE)
 - [Python requirements](requirements.txt)
 
 ## Releases
