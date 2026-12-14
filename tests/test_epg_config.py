@@ -894,7 +894,7 @@ class EpgConfigTests(unittest.TestCase):
         for line in iptv.splitlines():
             if not line.startswith("#EXTINF:"):
                 continue
-            attrs = dict(re.findall(r'([\\w-]+)="([^"]*)"', line))
+            attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', line))
             if attrs.get("tvg-id") and attrs.get("group-title", "").casefold() not in inactive:
                 active_ids.add(attrs["tvg-id"])
         aliases = set(literal(COV, "EPG_ALIASES"))
