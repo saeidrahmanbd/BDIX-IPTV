@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-14T11:06:27+00:00**
-IPTV-Playlist.m3u SHA-256: **2aab4e7e2677db3f1d51fc17b032f3b2ac9edd1c84c03da56916614bdcc2325d**
+Generated: **2026-12-14T15:39:05+00:00**
+IPTV-Playlist.m3u SHA-256: **52d6bd960452fc48578debebc36dbe4d0ffdf8d4e7d1965ae6fb2dfa06b88340**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1651 |
-| Reachable | 1424 |
-| Failed this check | 227 |
+| Reachable | 1430 |
+| Failed this check | 221 |
 | Persistent failures (3+ consecutive) | 76 |
 
 ### Persistent failures
@@ -59,7 +59,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **CNN** — Review — consecutive failed days: **6** — HTTP 404
 - **Channel 1** — Review — consecutive failed days: **6** — HTTP 404
 - **Channel 24** — Review — consecutive failed days: **6** — HTTP 404
-- **Channel 52** — Review — consecutive failed days: **10** — HTTP 404
+- **Channel 52** — Review — consecutive failed days: **10** — 206
 - **Channel I** — Review — consecutive failed days: **6** — HTTP 404
 - **DBC News** — Review — consecutive failed days: **6** — HTTP 404
 - **DD Girnar** — Review — consecutive failed days: **7** — HTTP 404
@@ -76,7 +76,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Independent TV** — Review — consecutive failed days: **5** — HTTP 404
 - **Jamuna TV** — Review — consecutive failed days: **6** — HTTP 404
 - **Kalika TV** — Review — consecutive failed days: **10** — HTTP 404
-- **MNTV (Tamil)** — Review — consecutive failed days: **10** — HTTP 404
+- **MNTV (Tamil)** — Review — consecutive failed days: **10** — 206
 - **Maasranga TV** — Review — consecutive failed days: **6** — HTTP 404
 - **Maasranga TV** — Review — consecutive failed days: **6** — HTTP 404
 - **Marquee Sports Network** — Review — consecutive failed days: **6** — HTTP 404

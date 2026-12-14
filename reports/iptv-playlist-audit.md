@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-14T11:05:09.519079+00:00**
-Source playlist SHA-256: **2aab4e7e2677db3f1d51fc17b032f3b2ac9edd1c84c03da56916614bdcc2325d**
+Generated: **2026-12-14T15:37:47.401210+00:00**
+Source playlist SHA-256: **52d6bd960452fc48578debebc36dbe4d0ffdf8d4e7d1965ae6fb2dfa06b88340**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -25,14 +25,14 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **9**
 - Primary channel-number collisions: **0**
-- Primary channel-number sequence issues (review only): **75**
+- Primary channel-number sequence issues (review only): **66**
 - Primary entries missing channel numbers: **0**
 - Primary entries missing tvg-country: **0**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **2**
+- Alphabetical ordering issues: **11**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **9**
@@ -1296,14 +1296,14 @@ None.
 - **ACI Sport TV** — expected channel number a number above 1009, found 431
 - **Arena4** — expected channel number a number above 1011, found 434
 - **AYM Sports** — expected channel number a number above 1012, found 437
-- **ESPN 3** — expected channel number a number above 474, found 469
-- **L'Equipe** — expected channel number a number above 508, found 507
-- **M Sports** — expected channel number a number above 510, found 509
-- **Match! Premier** — expected channel number a number above 516, found 514
-- **Sport1 (Czech Republic)** — expected channel number a number above 999, found 579
-- **Sport 1 (Hungary)** — expected channel number a number above 579, found 574
-- **Sport2 (Czech Republic)** — expected channel number a number above 1000, found 580
-- **Sport 2 (Hungary)** — expected channel number a number above 580, found 575
+- **Sport 1 (Hungary)** — expected channel number a number above 999, found 574
+- **Sport 2 (Hungary)** — expected channel number a number above 1000, found 575
+- **1Mus** — expected channel number a number above 1064, found 622
+- **30A Music** — expected channel number a number above 1065, found 623
+- **GREAT! Movies** — expected channel number a number above 990, found 668
+- **Magic TV** — expected channel number a number above 991, found 688
+- **MBC** — expected channel number a number above 689, found 143
+- **Mi Musica Reggaeton** — expected channel number a number above 1019, found 692
 
 ## Malformed EXTINF Entries
 
@@ -1312,8 +1312,17 @@ None.
 ## Ordering
 
 Category block order: OK.
+- **Sports** — **ESPN2** appears after **ESPN 7**
+- **Sports** — **L1 Max** appears after **L'Equipe**
+- **Sports** — **M4 Sport** appears after **M Sports**
+- **Sports** — **Match4** appears after **Match! Premier**
+- **Sports** — **Sport 1** appears after **Sport (Slovakia)**
+- **Sports** — **Sport1 (Czech Republic)** appears after **Sport TV**
 - **Sports** — **viju+ Sport** appears after **Vía X Sport**
+- **International** — **1Mus** appears after **+MaisUm**
 - **International** — **Ocko Black** appears after **Ócko**
+- **International** — **V2 Beat** appears after **V Classic TV**
+- **Documentaries** — **History2** appears after **History TV18 Hindi**
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
 
 ## Suspicious URLs

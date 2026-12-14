@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-14T15:19:52+00:00**
+Generated: **2026-12-14T15:37:45+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **0058a1a644e7a3957cc2a427b312dcad863224af269fcfeafaae8d3904a73cbc**
-- International-Playlist.m3u SHA-256: **30921df687546a141fed17a1121f99a2f7ca772b4efd557fa51fc196261463dc**
+- IPTV-Playlist.m3u SHA-256: **52d6bd960452fc48578debebc36dbe4d0ffdf8d4e7d1965ae6fb2dfa06b88340**
+- International-Playlist.m3u SHA-256: **25d4c90102089dff3ff11daf555b706cd74c1990ea0debdf38487d9642a83d07**
 
 ## Summary
 
@@ -2542,7 +2542,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Channel 9 | channel-9.png | Review |
 | International-Playlist.m3u | Channel 16 | channel-16.png | Review |
 | International-Playlist.m3u | Channel 24 | channel-24.png | Review |
-| International-Playlist.m3u | Channel 52 | channel-52.png | Review |
 | International-Playlist.m3u | Channel I | channel-i.png | Review |
 | International-Playlist.m3u | Channel S | channel-s.png | Review |
 | International-Playlist.m3u | Channel S | channel-s.png | Review |
@@ -2925,6 +2924,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Zee TV | repaired-zee-tv-b659c984ad.png | Review |
 | International-Playlist.m3u | Zoom | zoom-tv.png | Review |
 | International-Playlist.m3u | Zoom | zoom-tv.png | Review |
+| International-Playlist.m3u | Channel 52 | channel-52.png | Backup |
 | International-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | International-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | International-Playlist.m3u | Amrita TV | amrita-tv.png | Backup |

@@ -1,8 +1,8 @@
 # IPTV Maintenance Report
 
-_Generated: **2026-12-14 13:54 UTC**_
+_Generated: **2026-12-14 15:39 UTC**_
 
-Source playlist SHA-256: **2aab4e7e2677db3f1d51fc17b032f3b2ac9edd1c84c03da56916614bdcc2325d**
+Source playlist SHA-256: **52d6bd960452fc48578debebc36dbe4d0ffdf8d4e7d1965ae6fb2dfa06b88340**
 
 | Item | Result |
 |---|---:|
@@ -13,9 +13,9 @@ Source playlist SHA-256: **2aab4e7e2677db3f1d51fc17b032f3b2ac9edd1c84c03da569166
 | Logo exceptions | **1** |
 | EPG mapping | **PENDING — guide not current** |
 | EPG programme coverage | **PENDING** |
-| Health failures | **227** |
+| Health failures | **221** |
 | Persistent health failures | **76** |
-| Audit findings (review warnings included) | **3** |
+| Audit findings (review warnings included) | **12** |
 | Pre-publish gate | **PASS** |
 
 ## Playlist Definitions
