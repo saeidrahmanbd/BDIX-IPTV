@@ -122,3 +122,5 @@ md+=["","## Safety","- No playlist modified.","- No asset deleted."]
 print(json.dumps({"head":head,"summary":summary,"reports":["reports/logo-deep-audit.json","reports/logo-deep-audit.md"]},indent=2))
 
 # Audit-only reporting enhancement: include byte totals for unused and exact-copy review candidates.
+
+# Audit validation trigger: behavior remains read-only; cleanup requires reference-safe review.
