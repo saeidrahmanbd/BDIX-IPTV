@@ -49312,9 +49312,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-14",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-13",
+      "last_ok_date": "2026-12-14",
       "consecutive_inconclusive": 0,
       "last_failure_date": "2026-12-14"
     },
