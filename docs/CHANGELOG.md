@@ -18,25 +18,13 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-14 — `International-Playlist.m3u`
 
-- New channel identities: **17**
+- New channel identities: **0**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **21 / 0**
+- Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **1**
+- Logo reference changes: **2**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
-
-Added channel identities (up to 10):
-- Boishakhi TV
-- NAN TV
-- Travel XP Bangla
-- Kasargod Vision
-- Malappuram Cable Vision
-- TheQ
-- CCTV Kunnamkulam
-- Punjabi Music
-- Latin Zone TV
-- Radio Bruno TV
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
