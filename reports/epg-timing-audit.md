@@ -20,7 +20,7 @@ Automatic corrections require four repeated title/duration matches, >=75% agreem
 
 ### Large source-offset proposals — manual review only
 
-- **ETV Telugu** (ETVTelugu.in@HD): source ID ETVTelugu.in has a proposed -24-hour displacement from 9/11 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+- **ETV Telugu** (ETVTelugu.in@HD): source ID ETVTelugu.in has a proposed -24-hour displacement from 8/10 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
 - **Enterr10 Bangla** (Enter10Bangla.in): source ID Enterr10Bangla.in from https://www.open-epg.com/files/india.xml.gz shifted by -5.5 hours after repeated cross-source agreement.
 - **Fakt Marathi** (FaktMarathi.in@SD): source ID FaktMarathi.in from https://www.open-epg.com/files/india.xml.gz shifted by -5.5 hours after repeated cross-source agreement.
 - **MBC TV** (MBCTV.in@SD): source ID MBCTV.in from https://www.open-epg.com/files/india.xml.gz shifted by -5.5 hours after repeated cross-source agreement.
