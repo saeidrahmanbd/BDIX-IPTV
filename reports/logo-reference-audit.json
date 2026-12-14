@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5648,
-  "all_explicitly_referenced_logo_files": 2967,
-  "runtime_referenced_logo_files": 2965,
-  "playlist_referenced_logo_files": 2882,
+  "logo_image_files": 5651,
+  "all_explicitly_referenced_logo_files": 2970,
+  "runtime_referenced_logo_files": 2968,
+  "playlist_referenced_logo_files": 2885,
   "apparently_unreferenced_by_any_text_file": 2681,
   "apparently_unreferenced_by_runtime_sources": 2683,
   "missing_explicit_logo_targets": [
@@ -17,6 +17,14 @@
     "logos/ATN-News.png",
     "logos/CafeFilm.ir.png",
     "logos/EFVAMB.png",
+    "logos/GEMPixel.tr.png",
+    "logos/GoldStar.ir.png",
+    "logos/HomePlus.ir.png",
+    "logos/ICCplus.us.png",
+    "logos/MetaFilmTV.ir.png",
+    "logos/PMCRoyale.ae.png",
+    "logos/PersianaDocs.fr.png",
+    "logos/PersianaFight.fr.png",
     "logos/PersianaFolk.fr.png",
     "logos/PersianaTravel.fr.png",
     "logos/R13IIV.png",
@@ -26,6 +34,7 @@
     "logos/a-sports-5485adff.png",
     "logos/a.png",
     "logos/a/74/animal-planet.png",
+    "logos/ajzsbi.png",
     "logos/albania.png",
     "logos/also-gone.png",
     "logos/atv.svg",
@@ -33,18 +42,28 @@
     "logos/bad.png",
     "logos/bangladesh-news.png",
     "logos/bangladesh-religious-alternate.png",
+    "logos/bg/VivacomArena.bg.png",
+    "logos/blob/main/countries/france/eurosport-1-fr.png",
+    "logos/blob/main/countries/france/mgg-tv-fr.png",
+    "logos/blob/main/countries/germany/eurosport-2-de.png",
     "logos/blob/main/countries/india/and-pictures-hd-in.png",
+    "logos/blob/main/countries/india/dhinchaak-in.png",
     "logos/blob/main/countries/india/sony-ten-3-hd-in.png",
     "logos/blob/main/countries/india/the-q-in.png",
     "logos/blob/main/countries/international/bbc-world-news-int.png",
     "logos/blob/main/countries/international/beinsports/old/horizontal/bein-sports-xtra-hz-int.png",
     "logos/blob/main/countries/international/disney-channel-int.png",
     "logos/blob/main/countries/international/fashion-tv-int.png",
+    "logos/blob/main/countries/romania/digi-sport-1-ro.png",
+    "logos/blob/main/countries/romania/digi-sport-2-ro.png",
+    "logos/blob/main/countries/singapore/channel-5-sg.png",
     "logos/blob/main/countries/turkey/powerturk-tr.png",
     "logos/blob/main/countries/united-kingdom/hd/tnt-sports-1-hd-uk.png",
     "logos/blob/main/countries/united-kingdom/mtv-classic-uk.png",
     "logos/blob/main/countries/united-states/boomerang-us.png",
+    "logos/blob/main/countries/united-states/bravo-us.png",
     "logos/blob/main/countries/united-states/cinemax-us.png",
+    "logos/blob/main/countries/united-states/dove-channel-us.png",
     "logos/blob/main/countries/united-states/epix-us.png",
     "logos/blob/main/countries/united-states/fx-us.png",
     "logos/blob/main/countries/united-states/me-tv-toons-us.png",
@@ -52,6 +71,8 @@
     "logos/blob/main/countries/united-states/nbc-sports-us.png",
     "logos/blob/main/countries/world-middle-east/bein-sports/bein-sports-arabic-mea.png",
     "logos/blob/main/misc/vod/amc-thrillers-vod.png",
+    "logos/blob/main/misc/vod/rakuten-viki-vod.png",
+    "logos/br/ChromaTV.br.png",
     "logos/broadcaster.png",
     "logos/bstv.svg",
     "logos/ch/TVM3.ch.png",
@@ -65,6 +86,7 @@
     "logos/channel/logos/zingabad.png",
     "logos/classic-movies-27994c39.png",
     "logos/de/KiKA.de.png",
+    "logos/de/RTLSuper.de.png",
     "logos/diema.png",
     "logos/different-image.png",
     "logos/dxqsmq.png",
@@ -76,6 +98,7 @@
     "logos/f/439.png",
     "logos/fake.png",
     "logos/foreign-movie.png",
+    "logos/fr/GenerationsTV.fr.png",
     "logos/fr/persiana-setmix-badge.webp",
     "logos/generated-fallback-chan-1.png",
     "logos/generated-fallback-hstv.png",
@@ -98,21 +121,29 @@
     "logos/kung-fu.png",
     "logos/linked.png",
     "logos/logo_14_1752798826.png",
+    "logos/lv/RadioSWHTV.lv.png",
     "logos/main/countries/india/and-pictures-hd-in.png",
+    "logos/main/countries/india/dhinchaak-in.png",
     "logos/main/countries/india/sony-ten-3-hd-in.png",
     "logos/main/countries/india/the-q-in.png",
     "logos/main/countries/international/beinsports/old/horizontal/bein-sports-xtra-hz-int.png",
     "logos/main/countries/international/disney-channel-int.png",
     "logos/main/countries/international/fashion-tv-int.png",
+    "logos/main/countries/romania/digi-sport-1-ro.png",
+    "logos/main/countries/romania/digi-sport-2-ro.png",
+    "logos/main/countries/romania/taraf-tv-ro.png",
+    "logos/main/countries/singapore/channel-5-sg.png",
     "logos/main/countries/turkey/powerturk-tr.png",
     "logos/main/countries/united-kingdom/hd/tnt-sports-1-hd-uk.png",
     "logos/main/countries/united-kingdom/mtv-classic-uk.png",
     "logos/main/countries/united-states/boomerang-us.png",
+    "logos/main/countries/united-states/bravo-us.png",
     "logos/main/countries/united-states/cinemax-us.png",
     "logos/main/countries/united-states/epix-us.png",
     "logos/main/countries/united-states/fx-us.png",
     "logos/main/countries/united-states/nbc-golf-channel-us.png",
     "logos/main/countries/world-middle-east/bein-sports/bein-sports-arabic-mea.png",
+    "logos/main/misc/vod/rakuten-viki-vod.png",
     "logos/mei-ah-movie-channel-1080p-427874b362.png",
     "logos/missing.png",
     "logos/missing.svg",
@@ -158,6 +189,7 @@
     "logos/test.png",
     "logos/test.svg",
     "logos/the-movie-club-plus-2-abc123.png",
+    "logos/tvs-sports-bureau.png",
     "logos/two.png",
     "logos/uk/PBSAmerica.uk.png",
     "logos/unknown-chan.png",
@@ -173,7 +205,8 @@
     "logos/vfjgky.png",
     "logos/world-cinema.png",
     "logos/world-movie.svg",
-    "logos/world-music.svg"
+    "logos/world-music.svg",
+    "logos/z/39/zee-classic_800.png"
   ],
   "missing_explicit_logo_references": {
     "logos/../../outside.png": [
@@ -193,24 +226,52 @@
       "scripts/logo_source_catalog.py"
     ],
     "logos/512/512/skychb1834.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/ATN-News.png": [
       "tests/test_logo_asset_naming.py"
     ],
     "logos/CafeFilm.ir.png": [
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json",
       "scripts/repair_playlist_logos.py"
     ],
     "logos/EFVAMB.png": [
       "scripts/logo_source_catalog.py"
     ],
+    "logos/GEMPixel.tr.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/GoldStar.ir.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/HomePlus.ir.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/ICCplus.us.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/MetaFilmTV.ir.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/PMCRoyale.ae.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/PersianaDocs.fr.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/PersianaFight.fr.png": [
+      "reports/logo-source-registry.json"
+    ],
     "logos/PersianaFolk.fr.png": [
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py"
     ],
     "logos/PersianaTravel.fr.png": [
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json",
       "scripts/repair_playlist_logos.py"
     ],
     "logos/R13IIV.png": [
@@ -224,6 +285,7 @@
     ],
     "logos/VelayatTV.ir.png": [
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
     ],
@@ -236,6 +298,9 @@
     ],
     "logos/a/74/animal-planet.png": [
       "scripts/repair_approved_logos_20261107.py"
+    ],
+    "logos/ajzsbi.png": [
+      "reports/logo-source-registry.json"
     ],
     "logos/albania.png": [
       "tests/test_international_stream_health.py"
@@ -258,17 +323,35 @@
     "logos/bangladesh-religious-alternate.png": [
       "tests/test_international_protected_guard.py"
     ],
+    "logos/bg/VivacomArena.bg.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/blob/main/countries/france/eurosport-1-fr.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/blob/main/countries/france/mgg-tv-fr.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/blob/main/countries/germany/eurosport-2-de.png": [
+      "reports/logo-source-registry.json"
+    ],
     "logos/blob/main/countries/india/and-pictures-hd-in.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/blob/main/countries/india/dhinchaak-in.png": [
+      "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/india/sony-ten-3-hd-in.png": [
       "scripts/repair_playlist_logos.py"
     ],
     "logos/blob/main/countries/india/the-q-in.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/international/bbc-world-news-int.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/international/beinsports/old/horizontal/bein-sports-xtra-hz-int.png": [
       "scripts/repair_playlist_logos.py"
@@ -277,7 +360,17 @@
       "scripts/repair_playlist_logos.py"
     ],
     "logos/blob/main/countries/international/fashion-tv-int.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/blob/main/countries/romania/digi-sport-1-ro.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/blob/main/countries/romania/digi-sport-2-ro.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/blob/main/countries/singapore/channel-5-sg.png": [
+      "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/turkey/powerturk-tr.png": [
       "scripts/repair_playlist_logos.py"
@@ -286,34 +379,54 @@
       "scripts/repair_playlist_logos.py"
     ],
     "logos/blob/main/countries/united-kingdom/mtv-classic-uk.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/united-states/boomerang-us.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/blob/main/countries/united-states/bravo-us.png": [
+      "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/united-states/cinemax-us.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/blob/main/countries/united-states/dove-channel-us.png": [
+      "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/united-states/epix-us.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/united-states/fx-us.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/united-states/me-tv-toons-us.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/united-states/nbc-golf-channel-us.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/united-states/nbc-sports-us.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/world-middle-east/bein-sports/bein-sports-arabic-mea.png": [
       "scripts/repair_playlist_logos.py"
     ],
     "logos/blob/main/misc/vod/amc-thrillers-vod.png": [
       "scripts/migrate_external_logos_fixed.py"
+    ],
+    "logos/blob/main/misc/vod/rakuten-viki-vod.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/br/ChromaTV.br.png": [
+      "reports/logo-source-registry.json"
     ],
     "logos/broadcaster.png": [
       "tests/test_channel_discovery_policy.py"
@@ -322,7 +435,8 @@
       "tests/test_discovery_run_validation.py"
     ],
     "logos/ch/TVM3.ch.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/chan-converted-0123456789.png": [
       "tests/test_logo_provenance.py"
@@ -350,14 +464,19 @@
       "tests/test_pre_publish_gate_logo_paths.py"
     ],
     "logos/channel/logos/zingabad.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/classic-movies-27994c39.png": [
       "tests/test_logo_authenticity_manifest.py",
       "tests/test_logo_provenance.py"
     ],
     "logos/de/KiKA.de.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/de/RTLSuper.de.png": [
+      "reports/logo-source-registry.json"
     ],
     "logos/diema.png": [
       "tests/test_logo_repair_source_hints.py"
@@ -370,15 +489,18 @@
       "tests/test_logo_repair_source_hints.py"
     ],
     "logos/epxndj.png": [
+      "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
     ],
     "logos/ewehpt.png": [
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
     ],
     "logos/ewwdxf.png": [
+      "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
     ],
@@ -397,6 +519,9 @@
     ],
     "logos/foreign-movie.png": [
       "tests/test_international_protected_guard.py"
+    ],
+    "logos/fr/GenerationsTV.fr.png": [
+      "reports/logo-source-registry.json"
     ],
     "logos/fr/persiana-setmix-badge.webp": [
       "reports/logo-authenticity-manifest.json"
@@ -427,6 +552,7 @@
       "tests/test_logo_reference_audit.py"
     ],
     "logos/gjwmjv.png": [
+      "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
     ],
@@ -434,20 +560,24 @@
       "tests/test_validate_logo_references.py"
     ],
     "logos/gp/MadrasFMTV.gp.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/horror-tv.png": [
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
     ],
     "logos/idvans.png": [
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
     ],
     "logos/imwzux.png": [
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
     ],
@@ -461,9 +591,11 @@
       "tests/test_international_protected_guard.py"
     ],
     "logos/it/RadioItaliaTV.it.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/kung-fu.png": [
+      "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
     ],
@@ -473,16 +605,25 @@
       "tests/test_automation_v2_iptv_metadata_repair.py"
     ],
     "logos/logo_14_1752798826.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/lv/RadioSWHTV.lv.png": [
+      "reports/logo-source-registry.json"
     ],
     "logos/main/countries/india/and-pictures-hd-in.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/main/countries/india/dhinchaak-in.png": [
+      "reports/logo-source-registry.json"
     ],
     "logos/main/countries/india/sony-ten-3-hd-in.png": [
       "scripts/repair_playlist_logos.py"
     ],
     "logos/main/countries/india/the-q-in.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/main/countries/international/beinsports/old/horizontal/bein-sports-xtra-hz-int.png": [
       "scripts/repair_playlist_logos.py"
@@ -491,7 +632,20 @@
       "scripts/repair_playlist_logos.py"
     ],
     "logos/main/countries/international/fashion-tv-int.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/main/countries/romania/digi-sport-1-ro.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/main/countries/romania/digi-sport-2-ro.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/main/countries/romania/taraf-tv-ro.png": [
+      "reports/logo-source-registry.json"
+    ],
+    "logos/main/countries/singapore/channel-5-sg.png": [
+      "reports/logo-source-registry.json"
     ],
     "logos/main/countries/turkey/powerturk-tr.png": [
       "scripts/repair_playlist_logos.py"
@@ -500,25 +654,37 @@
       "scripts/repair_playlist_logos.py"
     ],
     "logos/main/countries/united-kingdom/mtv-classic-uk.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/main/countries/united-states/boomerang-us.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/main/countries/united-states/bravo-us.png": [
+      "reports/logo-source-registry.json"
     ],
     "logos/main/countries/united-states/cinemax-us.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/main/countries/united-states/epix-us.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/main/countries/united-states/fx-us.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/main/countries/united-states/nbc-golf-channel-us.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/main/countries/world-middle-east/bein-sports/bein-sports-arabic-mea.png": [
       "scripts/repair_playlist_logos.py"
+    ],
+    "logos/main/misc/vod/rakuten-viki-vod.png": [
+      "reports/logo-source-registry.json"
     ],
     "logos/mei-ah-movie-channel-1080p-427874b362.png": [
       "scripts/migrate_external_logos_fixed.py"
@@ -558,7 +724,8 @@
       "tests/test_automation_v2_iptv_metadata_repair.py"
     ],
     "logos/on-dark/flohockey-white.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/one.png": [
       "tests/test_maintenance_extinf_canonicalization.py"
@@ -570,6 +737,7 @@
       "tests/test_automation_v2_logo_audit.py"
     ],
     "logos/oxsgsi.png": [
+      "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
     ],
@@ -652,6 +820,7 @@
     ],
     "logos/tensions-tv.png": [
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
     ],
@@ -667,11 +836,15 @@
     "logos/the-movie-club-plus-2-abc123.png": [
       "tests/test_logo_provenance.py"
     ],
+    "logos/tvs-sports-bureau.png": [
+      "tests/test_logo_authenticity_manifest.py"
+    ],
     "logos/two.png": [
       "tests/test_maintenance_extinf_canonicalization.py"
     ],
     "logos/uk/PBSAmerica.uk.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/unknown-chan.png": [
       "tests/test_validate_logo_references.py"
@@ -687,17 +860,21 @@
     ],
     "logos/urban-action.png": [
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
     ],
     "logos/us/Tooncast.us.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/us/TrueHistory.us.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/us/UnsolvedMysteries.us.png": [
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
     ],
     "logos/used.png": [
       "tests/test_automation_v2_logo_audit.py"
@@ -707,6 +884,7 @@
       "tests/test_automation_v2_iptv_discovery.py"
     ],
     "logos/vfjgky.png": [
+      "reports/logo-source-registry.json",
       "scripts/logo_source_catalog.py",
       "tests/test_logo_repair_source_hints.py"
     ],
@@ -718,6 +896,9 @@
     ],
     "logos/world-music.svg": [
       "tests/test_discovery_run_validation.py"
+    ],
+    "logos/z/39/zee-classic_800.png": [
+      "reports/logo-source-registry.json"
     ]
   },
   "missing_runtime_logo_targets": [
@@ -725,6 +906,14 @@
     "logos/512/512/skychb1834.png",
     "logos/CafeFilm.ir.png",
     "logos/EFVAMB.png",
+    "logos/GEMPixel.tr.png",
+    "logos/GoldStar.ir.png",
+    "logos/HomePlus.ir.png",
+    "logos/ICCplus.us.png",
+    "logos/MetaFilmTV.ir.png",
+    "logos/PMCRoyale.ae.png",
+    "logos/PersianaDocs.fr.png",
+    "logos/PersianaFight.fr.png",
     "logos/PersianaFolk.fr.png",
     "logos/PersianaTravel.fr.png",
     "logos/R13IIV.png",
@@ -732,19 +921,30 @@
     "logos/Sony_Sports_Ten_3_Hindi_HD.png",
     "logos/VelayatTV.ir.png",
     "logos/a/74/animal-planet.png",
+    "logos/ajzsbi.png",
     "logos/az/konul-music-tv-badge.webp",
+    "logos/bg/VivacomArena.bg.png",
+    "logos/blob/main/countries/france/eurosport-1-fr.png",
+    "logos/blob/main/countries/france/mgg-tv-fr.png",
+    "logos/blob/main/countries/germany/eurosport-2-de.png",
     "logos/blob/main/countries/india/and-pictures-hd-in.png",
+    "logos/blob/main/countries/india/dhinchaak-in.png",
     "logos/blob/main/countries/india/sony-ten-3-hd-in.png",
     "logos/blob/main/countries/india/the-q-in.png",
     "logos/blob/main/countries/international/bbc-world-news-int.png",
     "logos/blob/main/countries/international/beinsports/old/horizontal/bein-sports-xtra-hz-int.png",
     "logos/blob/main/countries/international/disney-channel-int.png",
     "logos/blob/main/countries/international/fashion-tv-int.png",
+    "logos/blob/main/countries/romania/digi-sport-1-ro.png",
+    "logos/blob/main/countries/romania/digi-sport-2-ro.png",
+    "logos/blob/main/countries/singapore/channel-5-sg.png",
     "logos/blob/main/countries/turkey/powerturk-tr.png",
     "logos/blob/main/countries/united-kingdom/hd/tnt-sports-1-hd-uk.png",
     "logos/blob/main/countries/united-kingdom/mtv-classic-uk.png",
     "logos/blob/main/countries/united-states/boomerang-us.png",
+    "logos/blob/main/countries/united-states/bravo-us.png",
     "logos/blob/main/countries/united-states/cinemax-us.png",
+    "logos/blob/main/countries/united-states/dove-channel-us.png",
     "logos/blob/main/countries/united-states/epix-us.png",
     "logos/blob/main/countries/united-states/fx-us.png",
     "logos/blob/main/countries/united-states/me-tv-toons-us.png",
@@ -752,14 +952,18 @@
     "logos/blob/main/countries/united-states/nbc-sports-us.png",
     "logos/blob/main/countries/world-middle-east/bein-sports/bein-sports-arabic-mea.png",
     "logos/blob/main/misc/vod/amc-thrillers-vod.png",
+    "logos/blob/main/misc/vod/rakuten-viki-vod.png",
+    "logos/br/ChromaTV.br.png",
     "logos/ch/TVM3.ch.png",
     "logos/channel/logos/zingabad.png",
     "logos/de/KiKA.de.png",
+    "logos/de/RTLSuper.de.png",
     "logos/dxqsmq.png",
     "logos/epxndj.png",
     "logos/ewehpt.png",
     "logos/ewwdxf.png",
     "logos/f/439.png",
+    "logos/fr/GenerationsTV.fr.png",
     "logos/fr/persiana-setmix-badge.webp",
     "logos/gjwmjv.png",
     "logos/gp/MadrasFMTV.gp.png",
@@ -769,21 +973,29 @@
     "logos/it/RadioItaliaTV.it.png",
     "logos/kung-fu.png",
     "logos/logo_14_1752798826.png",
+    "logos/lv/RadioSWHTV.lv.png",
     "logos/main/countries/india/and-pictures-hd-in.png",
+    "logos/main/countries/india/dhinchaak-in.png",
     "logos/main/countries/india/sony-ten-3-hd-in.png",
     "logos/main/countries/india/the-q-in.png",
     "logos/main/countries/international/beinsports/old/horizontal/bein-sports-xtra-hz-int.png",
     "logos/main/countries/international/disney-channel-int.png",
     "logos/main/countries/international/fashion-tv-int.png",
+    "logos/main/countries/romania/digi-sport-1-ro.png",
+    "logos/main/countries/romania/digi-sport-2-ro.png",
+    "logos/main/countries/romania/taraf-tv-ro.png",
+    "logos/main/countries/singapore/channel-5-sg.png",
     "logos/main/countries/turkey/powerturk-tr.png",
     "logos/main/countries/united-kingdom/hd/tnt-sports-1-hd-uk.png",
     "logos/main/countries/united-kingdom/mtv-classic-uk.png",
     "logos/main/countries/united-states/boomerang-us.png",
+    "logos/main/countries/united-states/bravo-us.png",
     "logos/main/countries/united-states/cinemax-us.png",
     "logos/main/countries/united-states/epix-us.png",
     "logos/main/countries/united-states/fx-us.png",
     "logos/main/countries/united-states/nbc-golf-channel-us.png",
     "logos/main/countries/world-middle-east/bein-sports/bein-sports-arabic-mea.png",
+    "logos/main/misc/vod/rakuten-viki-vod.png",
     "logos/mei-ah-movie-channel-1080p-427874b362.png",
     "logos/mytime-movie-network-1080p-79e6ec3226.png",
     "logos/mytime-movie-network-720p-cc34ff46f5.png",
@@ -807,10 +1019,11 @@
     "logos/us/Tooncast.us.png",
     "logos/us/TrueHistory.us.png",
     "logos/us/UnsolvedMysteries.us.png",
-    "logos/vfjgky.png"
+    "logos/vfjgky.png",
+    "logos/z/39/zee-classic_800.png"
   ],
-  "exact_duplicate_groups": 788,
-  "exact_duplicate_files": 1477,
+  "exact_duplicate_groups": 790,
+  "exact_duplicate_files": 1479,
   "exact_duplicates": [
     {
       "sha256": "00a4ffa0d7bcad1340e0bf42cd0a5652b04c140a61451be1b63eb7b6bea30e55",
@@ -4385,6 +4598,14 @@
       ]
     },
     {
+      "sha256": "9b5936f4006146e4e1e9025b474c02863c0b5614132ad40db4b925a10e8bfbb9",
+      "files": [
+        "logos/armenia-premium-9b5936f4006146e4e1e9.png",
+        "logos/cctv-9-9b5936f4006146e4e1e9.png",
+        "logos/tvs-music-network-9b5936f4006146e4e1e9.png"
+      ]
+    },
+    {
       "sha256": "9bd52aa87fdb5f2fc7a284da419cc4a6082b32f09a62bd48aa9cb04753d1dbb7",
       "files": [
         "logos/stingray-today-s-latin-pop-9bd52aa87fdb5f2fc7a2.png",
@@ -7024,9 +7245,27 @@
       ]
     }
   ],
-  "known_placeholder_asset_groups": [],
-  "known_placeholder_asset_files": [],
-  "playlist_referenced_placeholder_assets": [],
+  "known_placeholder_asset_groups": [
+    {
+      "sha256": "9b5936f4006146e4e1e9025b474c02863c0b5614132ad40db4b925a10e8bfbb9",
+      "reason": "Imgur missing-image placeholder",
+      "files": [
+        "logos/armenia-premium-9b5936f4006146e4e1e9.png",
+        "logos/cctv-9-9b5936f4006146e4e1e9.png",
+        "logos/tvs-music-network-9b5936f4006146e4e1e9.png"
+      ]
+    }
+  ],
+  "known_placeholder_asset_files": [
+    "logos/armenia-premium-9b5936f4006146e4e1e9.png",
+    "logos/cctv-9-9b5936f4006146e4e1e9.png",
+    "logos/tvs-music-network-9b5936f4006146e4e1e9.png"
+  ],
+  "playlist_referenced_placeholder_assets": [
+    "logos/armenia-premium-9b5936f4006146e4e1e9.png",
+    "logos/cctv-9-9b5936f4006146e4e1e9.png",
+    "logos/tvs-music-network-9b5936f4006146e4e1e9.png"
+  ],
   "runtime_references": {
     "logos/00s-replay.png": [
       "International-Playlist.m3u",
@@ -7906,6 +8145,10 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/armenia-premium-9b5936f4006146e4e1e9.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/arryadia-0fab366a0d.png": [
@@ -9037,6 +9280,10 @@
     "logos/cctv-6-hd-1080p-341f1954fa.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/cctv-9-9b5936f4006146e4e1e9.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/cctv-billiards-1080p-b0f7f58939.png": [
       "International-Playlist.m3u",
@@ -18826,6 +19073,11 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/tvs-music-network-9b5936f4006146e4e1e9.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/tvs-nostalgia-movies-480p-1058c2772e.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -21796,6 +22048,11 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/armenia-premium-9b5936f4006146e4e1e9.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json",
+      "tests/test_logo_authenticity_manifest.py"
+    ],
     "logos/arryadia-0fab366a0d.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -22932,6 +23189,11 @@
     "logos/cctv-6-hd-1080p-341f1954fa.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/cctv-9-9b5936f4006146e4e1e9.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json",
+      "tests/test_logo_authenticity_manifest.py"
     ],
     "logos/cctv-billiards-1080p-b0f7f58939.png": [
       "International-Playlist.m3u",
@@ -32765,6 +33027,12 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
+    ],
+    "logos/tvs-music-network-9b5936f4006146e4e1e9.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json",
+      "tests/test_logo_authenticity_manifest.py"
     ],
     "logos/tvs-nostalgia-movies-480p-1058c2772e.png": [
       "International-Playlist.m3u",

@@ -6163,5 +6163,20 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/CjFA3mj.png",
     "notes": "IPTV-org exact ID: beINMovies4Family.qa IPTV-org public logo dataset Source page: https://i.imgur.com/CjFA3mj.png"
+  },
+  "IPTV-Playlist.m3u|TVSMusicNetwork.us@SD|TVS Music Network|logos/tvs-music-network-9b5936f4006146e4e1e9.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/pXOyNEy.png",
+    "notes": "Exact TVSMusicNetwork.us entry and matching logo reference in a public channel playlist Community playlist source attribution; original TVS branding rights retained by the broadcaster Source page: https://github.com/vbelevcev/SkyTV/blob/main/UzbaTVFull.m3u8"
+  },
+  "International-Playlist.m3u|ArmeniaPremium.am@SD|Armenia Premium|logos/armenia-premium-9b5936f4006146e4e1e9.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/IxOFvqz.png",
+    "notes": "Exact Armenia Premium channel listing Broadcaster logo served by a community playlist; reuse rights not specified Source page: https://gist.github.com/Hyperat0m/d33781da55beef57e91956f9e35b31b3"
+  },
+  "International-Playlist.m3u|CCTV9.cn@SD|CCTV-9|logos/cctv-9-9b5936f4006146e4e1e9.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/3tivvMm.png",
+    "notes": "IPTV-org exact ID: CCTV9.cn IPTV-org public logo dataset Source page: https://i.imgur.com/3tivvMm.png"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T16:16:00+00:00",
+  "generated_at_utc": "2026-12-14T16:18:59.331067+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,23 +11,21 @@
     "International-Playlist.m3u": 4117
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "5a7444c8650c397cbc6cf1325deca89134695d4ccf4877b833432151c5468dad",
-    "International-Playlist.m3u": "3a9b12436e8d4a5de2538fbd2269e5542e8e12f87a031818a06a5915d36cf5cb"
+    "IPTV-Playlist.m3u": "da813befa4ce390b3f906b22a97031c1f87169ad8d4dfcb1ebb5e00dc452ea7e",
+    "International-Playlist.m3u": "ddc479118f5c73c5ffc66103cf928d3a3db7da932762703c6662b978abf9629b"
   },
   "status_counts": {
-    "needs_review": 4580,
-    "generated_fallback": 1,
-    "third_party_verified": 1187
+    "needs_review": 4738,
+    "third_party_verified": 1030
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
-      "needs_review": 1549,
-      "generated_fallback": 1,
-      "third_party_verified": 101
+      "needs_review": 1563,
+      "third_party_verified": 88
     },
     "International-Playlist.m3u": {
-      "needs_review": 3031,
-      "third_party_verified": 1086
+      "needs_review": 3175,
+      "third_party_verified": 942
     }
   },
   "entry_count": 5768,
@@ -806,10 +804,10 @@
       "tvg_id": "custom.shikortvcanada",
       "channel_id": "custom.shikortvcanada",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/shikor-tv-canada.png",
-      "status": "generated_fallback",
-      "registry_match": "same-asset-stem-format-conversion",
+      "status": "needs_review",
+      "registry_match": "none",
       "source_url": "",
-      "reason": "Custom-created local channel artwork, preserved from the previously approved design. This is an unofficial fallback asset and not an official broadcaster logo.",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -3523,10 +3521,10 @@
       "tvg_id": "ComedyTadka.intl",
       "channel_id": "ComedyTadka.intl",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/comedy-tadka-4e70c883d7eefbe854f0.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://blr1.vultrobjects.com/images/trademark/6309201/imageshrine/87714ed108b8a456e0ee3c50185f2c49.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Registered Indian Class 38 broadcast trademark 2724565 for Comedy Tadka, proprietor Sarthak Entertainment; channel is also listed in YuppTV's official channel package Trademark registry image; attribution/source identification only, trademark and copyright rights remain with Sarthak Entertainment Source page: https://www.quickcompany.in/trademarks/2724565-comedy-tadka",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -5720,10 +5718,10 @@
       "tvg_id": "AntenaPlayEvents.ro@SD",
       "channel_id": "AntenaPlayEvents.ro@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/antenaplay-events-ba6a10c72b88250698f0.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/8/87/Antena_Play_symbol_white_2022.svg/revision/latest/scale-to-width-down/1000?cb=20251128201145",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: AntenaPlayEvents.ro IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/8/87/Antena_Play_symbol_white_2022.svg/revision/latest/scale-to-width-down/1000?cb=20251128201145",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -8619,10 +8617,10 @@
       "tvg_id": "GreatEntertainmentTelevision.us",
       "channel_id": "GreatEntertainmentTelevision.us",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/great-entertainment-television-47af4b111ee330a95581.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://cdn01.cimediacloud.com/cifiles/782e35e908d4416091758c46aca4fae8/renditions/thumbnail.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKjovL2NkbjAxLmNpbWVkaWFjbG91ZC5jb20vY2lmaWxlcy83ODJlMzVlOTA4ZDQ0MTYwOTE3NThjNDZhY2E0ZmFlOC9yZW5kaXRpb25zL3RodW1ibmFpbC5qcGciLCJDb25kaXRpb24iOnsiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9LCJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MjE0NTgzMDQwMH19fV19&Signature=DiLjktG2J7VL8LOfmC0Dlc6Xv5LjyqAFz985TJNPEU0StighCSow8LDKct~xn7daQw7ejjc43Xr1H4xFFfPmOd-UBnA5xLgasQ5Cc0sUJX3O7VKerMWRatKzBJnTFHbj5-Crzn6yWL5Rf1ASzB3s~pw7Dt0129YcDqXM0AVL9a8_&Key-Pair-Id=APKAJNUSFH4IKQRZ44WA",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: GreatEntertainmentTelevision.us IPTV-org public logo dataset Source page: https://cdn01.cimediacloud.com/cifiles/782e35e908d4416091758c46aca4fae8/renditions/thumbnail.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKjovL2NkbjAxLmNpbWVkaWFjbG91ZC5jb20vY2lmaWxlcy83ODJlMzVlOTA4ZDQ0MTYwOTE3NThjNDZhY2E0ZmFlOC9yZW5kaXRpb25zL3RodW1ibmFpbC5qcGciLCJDb25kaXRpb24iOnsiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9LCJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MjE0NTgzMDQwMH19fV19&Signature=DiLjktG2J7VL8LOfmC0Dlc6Xv5LjyqAFz985TJNPEU0StighCSow8LDKct~xn7daQw7ejjc43Xr1H4xFFfPmOd-UBnA5xLgasQ5Cc0sUJX3O7VKerMWRatKzBJnTFHbj5-Crzn6yWL5Rf1ASzB3s~pw7Dt0129YcDqXM0AVL9a8_&Key-Pair-Id=APKAJNUSFH4IKQRZ44WA",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -10074,11 +10072,11 @@
       "channel_name": "TVS Music Network",
       "tvg_id": "TVSMusicNetwork.us@SD",
       "channel_id": "TVSMusicNetwork.us@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "Known Imgur missing-image placeholder removed. No replacement logo is asserted; original source attribution is retained in the dated provenance archive.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvs-music-network-9b5936f4006146e4e1e9.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/pXOyNEy.png",
+      "reason": "Exact TVSMusicNetwork.us entry and matching logo reference in a public channel playlist Community playlist source attribution; original TVS branding rights retained by the broadcaster Source page: https://github.com/vbelevcev/SkyTV/blob/main/UzbaTVFull.m3u8",
       "registry_conflict": ""
     },
     {
@@ -10738,10 +10736,10 @@
       "tvg_id": "custom.highwaythruhell",
       "channel_id": "custom.highwaythruhell",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/highway-thru-hell-57465669971530cb4d6f.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://cdn.prod.website-files.com/62067d72bbc8c16db7c95ddd/62150b781ed5d6594d599e2a_Weather%20Group%20Logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Broadcaster/station page Logo image served on the broadcaster/station page Source page: https://www.weathergroup.com/shows/highway-thru-hell",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -10777,10 +10775,10 @@
       "tvg_id": "custom.historyhunters",
       "channel_id": "custom.historyhunters",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/history-hunters-2d7ea250f1724b0908df.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://hearstnetworkscorp.s3.eu-west-2.amazonaws.com/s3fs-public/styles/brand_mobile/public/2025-03/HistoryHunters_1380%20x%201080.jpg?VersionId=hGbSkZesPg6XdH68MA.7JAprexechxyg&itok=byHTC_J3",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact external logo asset Official History Hunters FAST channel artwork published by Hearst Networks EMEA; source attribution only, no separate copyright licence asserted. Source page: https://www.hearstnetworks.com/news/ae-networks-emea-boosts-its-fast-offering-uk",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -11622,10 +11620,10 @@
       "tvg_id": "custom.loolookidstv",
       "channel_id": "custom.loolookidstv",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/looloo-kids-tv-db6956ffa1f60c1b4d8b.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://loolookids.tv/assets/images/general/loolookids-tv-thumbnail.jpeg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact external logo asset Official LooLoo Kids TV channel artwork published on the broadcaster's own website; source attribution only, no separate copyright licence asserted. Source page: https://www.loolookids.tv/",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -11869,10 +11867,10 @@
       "tvg_id": "RiCtoday.de@HD",
       "channel_id": "RiCtoday.de@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ric-today-a58d61ccaabcd22dd8d1.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://www.dwdl.de/images/1612969583_rictoday.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. DWDL editorial image of the official RiC.today logo, credited to Your Family Entertainment AG YFE channel artwork shown in DWDL editorial coverage; source attribution only, trademark and copyright rights remain with Your Family Entertainment AG Source page: https://www.dwdl.de/nachrichten/81489/kindersender_ric_international_erhaelt_neuen_namen/",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -12181,10 +12179,10 @@
       "tvg_id": "custom.alatabaalalawiyaqurantv",
       "channel_id": "custom.alatabaalalawiyaqurantv",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-ataba-al-alawiya-quran-tv-aed574e01676be422f78.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://www.imamali.net/design/image/temp/tv_logo.webp",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Official Alawi Shrine live page links its Al-Ataba Al-Alawiya Satellite Channel; the adjacent tv_logo.webp is the channel-section mark Artwork hosted by the official shrine website; source attribution only, no separate reuse licence asserted. Source page: https://www.imamali.net/?page=live",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -12337,10 +12335,10 @@
       "tvg_id": "FGNChannel.in",
       "channel_id": "FGNChannel.in",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fgn-channel-457deb675633d43440bd.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://yt3.googleusercontent.com/rDtVRwirMau7LnqmpkNHMrsqCQ7TtWTIbXePXFcY_GWDMs4z64A-w2XBG92t-IV4-C8UoEI=s900-c-k-c0x00ffffff-no-rj",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: FGNChannel.in IPTV-org public logo dataset Source page: https://yt3.googleusercontent.com/rDtVRwirMau7LnqmpkNHMrsqCQ7TtWTIbXePXFcY_GWDMs4z64A-w2XBG92t-IV4-C8UoEI=s900-c-k-c0x00ffffff-no-rj",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -12662,10 +12660,10 @@
       "tvg_id": "QatarQuranTV.qa",
       "channel_id": "QatarQuranTV.qa",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/qatar-quran-tv-abd79078b30c00731308.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://gulf-times.com/gulftimes/uploads/images/2026/02/16/417825.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Official Qatar TV Holy Quran channel identity artwork accompanying the Qatar Media Corporation launch announcement Qatar TV/channel artwork; source attribution only, rights remain with Qatar Media Corporation Source page: https://www.gulf-times.com/article/720638/qatar/all-set-for-dedicated-quran-tv-channel",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -12753,10 +12751,10 @@
       "tvg_id": "TakbeerTV.uk",
       "channel_id": "TakbeerTV.uk",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/takbeer-tv-uk-4f036ac57fbe44b152f2.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/Cvnps2J.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: TakbeerTV.uk IPTV-org public logo dataset Source page: https://i.imgur.com/Cvnps2J.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -15145,10 +15143,10 @@
       "tvg_id": "FGNChannel.in",
       "channel_id": "FGNChannel.in",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fgn-channel-457deb675633d43440bd.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://yt3.googleusercontent.com/rDtVRwirMau7LnqmpkNHMrsqCQ7TtWTIbXePXFcY_GWDMs4z64A-w2XBG92t-IV4-C8UoEI=s900-c-k-c0x00ffffff-no-rj",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: FGNChannel.in IPTV-org public logo dataset Source page: https://yt3.googleusercontent.com/rDtVRwirMau7LnqmpkNHMrsqCQ7TtWTIbXePXFcY_GWDMs4z64A-w2XBG92t-IV4-C8UoEI=s900-c-k-c0x00ffffff-no-rj",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -20774,10 +20772,10 @@
       "tvg_id": "PrimaSport1.ro@SD",
       "channel_id": "PrimaSport1.ro@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/prima-sport-1-54244b386036945b6e3c.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Prima_Sport_1_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205121905",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: PrimaSport1.ro IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/tvfanon6528/images/5/52/Prima_Sport_1_%282022-.n.v.%29.png/revision/latest/scale-to-width-down/1000?cb=20240205121905",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -21320,10 +21318,10 @@
       "tvg_id": "TenSportsPakistan.pk@SD",
       "channel_id": "TenSportsPakistan.pk@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ten-sports-pakistan-34682c032cf2dc5d12e9.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/58dIRkS.jpeg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: TenSportsPakistan.pk IPTV-org public logo dataset Source page: https://i.imgur.com/58dIRkS.jpeg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -21554,10 +21552,10 @@
       "tvg_id": "CosmosTv.ar@HD",
       "channel_id": "CosmosTv.ar@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cosmos-tv-7521381461.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://cdn4.fmcosmos.com/s4/2025/11/03/fmcosmos/images/15/92/159284_a18e887e336fef3bc6b188314a173ce10cbe5157966e839517e2b0428d7aed46/xs.webp",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CosmosTv.ar IPTV-org public logo dataset Source page: https://cdn4.fmcosmos.com/s4/2025/11/03/fmcosmos/images/15/92/159284_a18e887e336fef3bc6b188314a173ce10cbe5157966e839517e2b0428d7aed46/xs.webp",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -22802,10 +22800,10 @@
       "tvg_id": "Diema.bg@SD",
       "channel_id": "Diema.bg@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/diema-3c3f67264b.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Diema_Bulgaria_logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact external logo asset Wikimedia Commons PD-textlogo; source credited to Nova Broadcasting Group via Predavatel; current Diema logo dated 12 May 2024 Source page: https://commons.wikimedia.org/wiki/File:Diema_Bulgaria_logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -23439,10 +23437,10 @@
       "tvg_id": "ZenLIFEbyStingray.ca@HD",
       "channel_id": "ZenLIFEbyStingray.ca@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zenlife-by-stingray-7d01288f39.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: ZenLIFEbyStingray.ca IPTV-org public logo dataset Source page: https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -23764,10 +23762,10 @@
       "tvg_id": "ParrandaVallenata.co@SD",
       "channel_id": "ParrandaVallenata.co@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/parranda-vallenata-a860ad16cd.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/BzBX7Qx.jpeg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: ParrandaVallenata.co IPTV-org public logo dataset Source page: https://i.imgur.com/BzBX7Qx.jpeg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -23777,10 +23775,10 @@
       "tvg_id": "RadiolaTV.co@SD",
       "channel_id": "RadiolaTV.co@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/radiola-tv-85f3f1c401.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/3AXjotA.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: RadiolaTV.co IPTV-org public logo dataset Source page: https://i.imgur.com/3AXjotA.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -23829,10 +23827,10 @@
       "tvg_id": "SupermusicaTV.co@SD",
       "channel_id": "SupermusicaTV.co@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/supermusica-tv-52340ed26b.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/MiVs42N.jpeg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: SupermusicaTV.co IPTV-org public logo dataset Source page: https://i.imgur.com/MiVs42N.jpeg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -23868,10 +23866,10 @@
       "tvg_id": "88Stereo.cr@SD",
       "channel_id": "88Stereo.cr@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/88-stereo-82d858a135.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://cdn-profiles.tunein.com/s10749/images/logod.jpg?t=637503840760000000",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact external logo asset Station logo served by TuneIn Source page: https://tunein.com/radio/Radio-88-Stereo-887-s10749/",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -23933,10 +23931,10 @@
       "tvg_id": "SOYPlanchaTV.cr@SD",
       "channel_id": "SOYPlanchaTV.cr@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/soy-plancha-tv-0a254093f8.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.ibb.co/P4kpMgk/1689344714578.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: SOYPlanchaTV.cr IPTV-org public logo dataset Source page: https://i.ibb.co/P4kpMgk/1689344714578.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -24154,10 +24152,10 @@
       "tvg_id": "HBO.cz@SD",
       "channel_id": "HBO.cz@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-czech-republic-eb91a42c95.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/a/a9/HBO_Silver_glossy_logo.svg/revision/latest?cb=20260529155924",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: HBO.cz IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/a/a9/HBO_Silver_glossy_logo.svg/revision/latest?cb=20260529155924",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -24180,10 +24178,10 @@
       "tvg_id": "HBO3.cz@SD",
       "channel_id": "HBO3.cz@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-3-13a578a1a8.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: HBO3.cz IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -24297,10 +24295,10 @@
       "tvg_id": "OckoGold.cz@SD",
       "channel_id": "OckoGold.cz@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ocko-gold-14752c70a2.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/nrWNyLc.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: OckoGold.cz IPTV-org public logo dataset Source page: https://i.imgur.com/nrWNyLc.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -24375,10 +24373,10 @@
       "tvg_id": "AnimalPlanet.cz@SD",
       "channel_id": "AnimalPlanet.cz@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/animal-planet-czech-republic-9d9539fb66.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/5/5c/Animal_Planet_2018_%28Vertical%29.svg/revision/latest?cb=20190715124953",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: AnimalPlanet.cz IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/5/5c/Animal_Planet_2018_%28Vertical%29.svg/revision/latest?cb=20190715124953",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -24388,10 +24386,10 @@
       "tvg_id": "AnimalPlanet.hu@SD",
       "channel_id": "AnimalPlanet.hu@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/animal-planet-hungary-e8be83885f.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/3/30/Animal_Planet_2018_II.svg/revision/latest?cb=20191206182106",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: AnimalPlanet.hu IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/3/30/Animal_Planet_2018_II.svg/revision/latest?cb=20191206182106",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -24479,10 +24477,10 @@
       "tvg_id": "BBCEarth.uk@Czechia",
       "channel_id": "BBCEarth.uk@Czechia",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bbc-earth-czechia-9e87fe37a196ba24470e.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: BBCEarth.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -24492,10 +24490,10 @@
       "tvg_id": "BBCEarth.uk@Hungary",
       "channel_id": "BBCEarth.uk@Hungary",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bbc-earth-hungary-9e87fe37a196ba24470e.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: BBCEarth.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -24687,10 +24685,10 @@
       "tvg_id": "DiscoveryChannel.cz@SD",
       "channel_id": "DiscoveryChannel.cz@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-channel-czech-republic-1c5cac427a.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/2/27/Discovery_Channel_2019_symbol.svg/revision/latest?cb=20210804150956",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: DiscoveryChannel.cz IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/2/27/Discovery_Channel_2019_symbol.svg/revision/latest?cb=20210804150956",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -24921,10 +24919,10 @@
       "tvg_id": "FoodNetwork.cz@SD",
       "channel_id": "FoodNetwork.cz@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/food-network-czech-republic-20c97211c9.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/7/75/FN-Logo.svg/revision/latest?cb=20171221110545",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: FoodNetwork.cz IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/7/75/FN-Logo.svg/revision/latest?cb=20171221110545",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -25129,10 +25127,10 @@
       "tvg_id": "InvestigationDiscovery.cz@SD",
       "channel_id": "InvestigationDiscovery.cz@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/investigation-discovery-czech-republic-1b1d1536ce.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/0/01/ID_%28Print%29.svg/revision/latest?cb=20210101125600",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: InvestigationDiscovery.cz IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/0/01/ID_%28Print%29.svg/revision/latest?cb=20210101125600",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -25194,10 +25192,10 @@
       "tvg_id": "Italiana.it@SD",
       "channel_id": "Italiana.it@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/italiana-ddd72b4787.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/9/98/Italiana_%282026%29.svg/revision/latest?cb=20260824144626",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: Italiana.it IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/9/98/Italiana_%282026%29.svg/revision/latest?cb=20260824144626",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -26104,10 +26102,10 @@
       "tvg_id": "TigueritoTV.do@HD",
       "channel_id": "TigueritoTV.do@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tiguerito-tv-464395cdf0.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: TigueritoTV.do IPTV-org public logo dataset Source page: https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -26377,10 +26375,10 @@
       "tvg_id": "M6Music.fr@SD",
       "channel_id": "M6Music.fr@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/m6-music-20701275e5.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: M6Music.fr IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -26455,10 +26453,10 @@
       "tvg_id": "custom.persiana-setmix-fr-music",
       "channel_id": "custom.persiana-setmix-fr-music",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/persiana-setmix-b30c1117a9.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://www.archytele.com/assets/logos/fr/persiana-setmix-badge.webp",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Broadcaster/station page Logo image served on the broadcaster/station page Source page: https://www.archytele.com/live/france/persiana-setmix",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -26819,10 +26817,10 @@
       "tvg_id": "DMF.de@SD",
       "channel_id": "DMF.de@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dmf-99a7cc8162.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/sJaBU7X.jpeg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: DMF.de IPTV-org public logo dataset Source page: https://i.imgur.com/sJaBU7X.jpeg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -27001,10 +26999,10 @@
       "tvg_id": "PlutoTVBudTerence.de@DACH",
       "channel_id": "PlutoTVBudTerence.de@DACH",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pluto-tv-bud-and-terence-germany-92919e25e140f71cc91a.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoSVG_1776936976930.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: PlutoTVBudTerence.de IPTV-org public logo dataset Source page: https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoSVG_1776936976930.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -27157,10 +27155,10 @@
       "tvg_id": "PlutoTVFantasyHorror.de@GB",
       "channel_id": "PlutoTVFantasyHorror.de@GB",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pluto-tv-fantasy-and-horror-456f4e1235890034f428.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://images.pluto.tv/channels/685041d936c9361b1921c26c/colorLogoSVG_1753696742028.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: PlutoTVFantasyHorror.de IPTV-org public logo dataset Source page: https://images.pluto.tv/channels/685041d936c9361b1921c26c/colorLogoSVG_1753696742028.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -28184,10 +28182,10 @@
       "tvg_id": "custom.sananda-tv",
       "channel_id": "custom.sananda-tv",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sananda-tv-af0df4f34c.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiy-eN4aE_QgRNRcZmOezNCNMP1DJUolSnmxoSfA8ZSQ&s",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact original tvg-logo URL from playlist history Historical source URL; reuse rights not specified Source page: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/cde4fc51a5fe73858c167366ae5651b138433fb8/NVisionBD-Playlist.m3u",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -29614,10 +29612,10 @@
       "tvg_id": "GNT.in",
       "channel_id": "GNT.in",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/gnt-ae93ca21ea7d536c51ba.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/LOGO_GNT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Wikimedia Commons exact-logo search CC BY-SA 4.0 Source page: https://commons.wikimedia.org/wiki/File:LOGO_GNT.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -29666,10 +29664,10 @@
       "tvg_id": "GTCPunjabi.in@UK",
       "channel_id": "GTCPunjabi.in@UK",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/gtc-punjabi-uk-10d69bf6c069ef1a79c2.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: GTCPunjabi.in IPTV-org public logo dataset Source page: https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -29679,10 +29677,10 @@
       "tvg_id": "GTCPunjabi.in@US",
       "channel_id": "GTCPunjabi.in@US",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/gtc-punjabi-us-10d69bf6c069ef1a79c2.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: GTCPunjabi.in IPTV-org public logo dataset Source page: https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -31395,10 +31393,10 @@
       "tvg_id": "Vision.in@SD",
       "channel_id": "Vision.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vision-india-66f24a5c85bc7afa92d4.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/YozqNL3.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: Vision.in IPTV-org public logo dataset Source page: https://i.imgur.com/YozqNL3.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -33358,10 +33356,10 @@
       "tvg_id": "A2iMusic.sn@SD",
       "channel_id": "A2iMusic.sn@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/a2i-music-b2b7a2a426.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/Fykhzxh.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: A2iMusic.sn IPTV-org public logo dataset Source page: https://i.imgur.com/Fykhzxh.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -33631,10 +33629,10 @@
       "tvg_id": "HMTV.ng@SD",
       "channel_id": "HMTV.ng@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hmtv-nigeria-8973e91330.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://watchhmtv.com/hmtv_logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: HMTV.ng IPTV-org public logo dataset Source page: https://watchhmtv.com/hmtv_logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -33748,10 +33746,10 @@
       "tvg_id": "JRTVJarviradio.fi@SD",
       "channel_id": "JRTVJarviradio.fi@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jrtv-jarviradio-a2313c8574.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://jarviradio.fi/jrtv2/wp-content/uploads/2022/01/jrtv1.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: JRTVJarviradio.fi IPTV-org public logo dataset Source page: https://jarviradio.fi/jrtv2/wp-content/uploads/2022/01/jrtv1.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -33813,10 +33811,10 @@
       "tvg_id": "LaTop1029.hn@SD",
       "channel_id": "LaTop1029.hn@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/la-top-102-9-d8535e9176.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/ZqwLPag.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: LaTop1029.hn IPTV-org public logo dataset Source page: https://i.imgur.com/ZqwLPag.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -33826,10 +33824,10 @@
       "tvg_id": "LaTop1077.hn@SD",
       "channel_id": "LaTop1077.hn@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/la-top-107-7-c9b97b2bd3.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/vgHhh1W.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: LaTop1077.hn IPTV-org public logo dataset Source page: https://i.imgur.com/vgHhh1W.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -33969,10 +33967,10 @@
       "tvg_id": "MetropoliMediosTV.ec@SD",
       "channel_id": "MetropoliMediosTV.ec@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/metropoli-medios-tv-266701e2d9.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/yID5T2S.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: MetropoliMediosTV.ec IPTV-org public logo dataset Source page: https://i.imgur.com/yID5T2S.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -34255,10 +34253,10 @@
       "tvg_id": "custom.the-retro-channel-pr-music",
       "channel_id": "custom.the-retro-channel-pr-music",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/the-retro-channel-1a8ccc02f4.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/t3i1HtE.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact unique channel name: TheRetroChannel.pr IPTV-org public logo dataset Source page: https://i.imgur.com/t3i1HtE.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -34333,10 +34331,10 @@
       "tvg_id": "TVCidade.cv@SD",
       "channel_id": "TVCidade.cv@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv-cidade-0e0b8f944f.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/gmSu21X.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: TVCidade.cv IPTV-org public logo dataset Source page: https://i.imgur.com/gmSu21X.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -35113,10 +35111,10 @@
       "tvg_id": "SportOutdoorTV.it",
       "channel_id": "SportOutdoorTV.it",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sportoutdoor-tv-4702f178a0894458ed7e.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://www.dtti.it/wp-content/uploads/2014/07/sportoutdoor_logo.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. DTTI launch article image identifying the SportOutdoor TV channel logo Channel logo shown in editorial coverage; rights remain with SportOutdoor TV Source page: https://www.dtti.it/digitale-terrestre/nasce-sportoutdoor-tv-prima-piattaforma-tv-web-interamente-dedicata-mondo-sport-outdoor-39207/",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -35217,10 +35215,10 @@
       "tvg_id": "BabyFirst.us@US",
       "channel_id": "BabyFirst.us@US",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/babyfirst-9844e5635e.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/babyfirsttv/images/5/56/BabyFirst_Logo_2019.png/revision/latest?cb=20260612182539",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: BabyFirst.us IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/babyfirsttv/images/5/56/BabyFirst_Logo_2019.png/revision/latest?cb=20260612182539",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -35360,10 +35358,10 @@
       "tvg_id": "CampSpoopy.us@SD",
       "channel_id": "CampSpoopy.us@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/camp-spoopy-3d8eac6bf9.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://img2.static-ottera.com/prod/tg/linear_channel/logo/640x360/camp-spoopy-2021_1920-x-1080_option-5.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CampSpoopy.us IPTV-org public logo dataset Source page: https://img2.static-ottera.com/prod/tg/linear_channel/logo/640x360/camp-spoopy-2021_1920-x-1080_option-5.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -35529,10 +35527,10 @@
       "tvg_id": "Clan.es@SD",
       "channel_id": "Clan.es@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/clan-adcd13d9a5.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Clan_2026.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: Clan.es IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/6/63/Clan_2026.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -35659,10 +35657,10 @@
       "tvg_id": "DisneyChannel.cz@SD",
       "channel_id": "DisneyChannel.cz@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-channel-czech-republic-9b9957f643dd65e29eca.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: DisneyChannel.cz IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -35685,10 +35683,10 @@
       "tvg_id": "DisneyChannel.pl@HD",
       "channel_id": "DisneyChannel.pl@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-channel-poland-9b9957f643.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: DisneyChannel.pl IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -35698,10 +35696,10 @@
       "tvg_id": "DisneyChannelLatinAmerica.ar@Center",
       "channel_id": "DisneyChannelLatinAmerica.ar@Center",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-channel-latin-america-center-1b160711f200f90f70b1.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: DisneyChannelLatinAmerica.ar IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -35711,10 +35709,10 @@
       "tvg_id": "DisneyChannelLatinAmerica.ar@Mexico",
       "channel_id": "DisneyChannelLatinAmerica.ar@Mexico",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-channel-latin-america-mexico-1b160711f200f90f70b1.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: DisneyChannelLatinAmerica.ar IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -35750,10 +35748,10 @@
       "tvg_id": "DisneyJunior.cz@SD",
       "channel_id": "DisneyJunior.cz@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-junior-czech-republic-044dc1f366.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: DisneyJunior.cz IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -35763,10 +35761,10 @@
       "tvg_id": "DisneyXD.pl@SD",
       "channel_id": "DisneyXD.pl@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-xd-poland-7c7a974680.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: DisneyXD.pl IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -36205,10 +36203,10 @@
       "tvg_id": "Nickelodeon.br@SD",
       "channel_id": "Nickelodeon.br@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nickelodeon-brazil-7ca6654cc0.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/nickelodeon/images/7/7e/2023_Nick_3D.png",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: Nickelodeon.br IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/nickelodeon/images/7/7e/2023_Nick_3D.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -36348,10 +36346,10 @@
       "tvg_id": "Nicktoons.pl@SD",
       "channel_id": "Nicktoons.pl@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nicktoons-poland-e9e40cdf81.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: Nicktoons.pl IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -36387,10 +36385,10 @@
       "tvg_id": "ONKids.vn@SD",
       "channel_id": "ONKids.vn@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/on-kids-1d65f54b99.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.ibb.co/RGsg8XfM/IMG-2512.webp",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: ONKids.vn IPTV-org public logo dataset Source page: https://i.ibb.co/RGsg8XfM/IMG-2512.webp",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -36634,10 +36632,10 @@
       "tvg_id": "Super.it@SD",
       "channel_id": "Super.it@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/super-bd0192dc15.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Super%21_logo_2015.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: Super.it IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/d/d8/Super%21_logo_2015.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -36959,10 +36957,10 @@
       "tvg_id": "mfm.lb@HD",
       "channel_id": "mfm.lb@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mfm-3e54afd7b1.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://www.mtv.com.lb/images/header/mfm-logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: mfm.lb IPTV-org public logo dataset Source page: https://www.mtv.com.lb/images/header/mfm-logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -37856,10 +37854,10 @@
       "tvg_id": "PindinTV.pa@SD",
       "channel_id": "PindinTV.pa@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pindin-tv-2850b210f4.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/UaQC0l8.jpeg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: PindinTV.pa IPTV-org public logo dataset Source page: https://i.imgur.com/UaQC0l8.jpeg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -38285,10 +38283,10 @@
       "tvg_id": "custom.stingray-greatest-hits-pl-music",
       "channel_id": "custom.stingray-greatest-hits-pl-music",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/stingray-greatest-hits-c8bdd84a88.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://provider-static.plex.tv/epg/cms/production/b91ee9d9-43db-4505-bd6b-d76e6544156c/Greatest_hits_RDX_VERT.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact external logo asset Exact Stingray Greatest Hits channel artwork displayed on Plex's channel page; third-party source attribution only, no separate copyright licence asserted. Source page: https://watch.plex.tv/live-tv/channel/stingray-greatest-hits",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -38415,10 +38413,10 @@
       "tvg_id": "KuriakosMusic.pt@SD",
       "channel_id": "KuriakosMusic.pt@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kuriakos-music-c86ebafd5c.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/Zl40NYi.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: KuriakosMusic.pt IPTV-org public logo dataset Source page: https://i.imgur.com/Zl40NYi.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -38805,10 +38803,10 @@
       "tvg_id": "MakkahLive.sa",
       "channel_id": "MakkahLive.sa",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/makkah-live-1a0eb3b2d86c8c2581d7.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://www.jagobd.com/wp-content/uploads/2020/05/MakkahLive.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact unique channel name: MakkahLive.bd IPTV-org public logo dataset Source page: https://www.jagobd.com/wp-content/uploads/2020/05/MakkahLive.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -38857,10 +38855,10 @@
       "tvg_id": "custom.saudi-quran-y9quu",
       "channel_id": "custom.saudi-quran-y9quu",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/saudi-quran-168a35b98fb7c665bce6.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://pbs.twimg.com/profile_images/1313539609268285442/86vzT1LT.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact external logo asset Official Saudi Quran TV channel avatar, documented as the source of the channel logo on Wikimedia Commons; Creative Commons Attribution-ShareAlike 4.0 International. Source page: https://commons.wikimedia.org/wiki/File:قناة_القرآن_الكريم.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -39273,10 +39271,10 @@
       "tvg_id": "OrizontTV.ro@SD",
       "channel_id": "OrizontTV.ro@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/orizont-tv-86d90ff35c.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/8/8b/Orizont_TV.svg/revision/latest/scale-to-width-down/1000?cb=20241219232954",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: OrizontTV.ro IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/8/8b/Orizont_TV.svg/revision/latest/scale-to-width-down/1000?cb=20241219232954",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -39286,10 +39284,10 @@
       "tvg_id": "PartyMix.ro@HD",
       "channel_id": "PartyMix.ro@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/party-mix-4d7c657613.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://yt3.googleusercontent.com/ytc/AIdro_lCn4ThcMw7giX9jeLHURb1oqoNIYN3YlObhwLkrsSNfg=w226-c-h226-k-c0x00ffffff-no-l90-rj",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: PartyMix.ro IPTV-org public logo dataset Source page: https://yt3.googleusercontent.com/ytc/AIdro_lCn4ThcMw7giX9jeLHURb1oqoNIYN3YlObhwLkrsSNfg=w226-c-h226-k-c0x00ffffff-no-l90-rj",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -39351,10 +39349,10 @@
       "tvg_id": "SkyShowtime1.ro@HD",
       "channel_id": "SkyShowtime1.ro@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/skyshowtime-1-f3376493660540500c72.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: SkyShowtime1.ro IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -39364,10 +39362,10 @@
       "tvg_id": "SkyShowtime2.ro@HD",
       "channel_id": "SkyShowtime2.ro@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/skyshowtime-2-a6b2e424242748b15bb1.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/0/09/SkyShowtime_2.svg/revision/latest?cb=20220920074646",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: SkyShowtime2.ro IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/0/09/SkyShowtime_2.svg/revision/latest?cb=20220920074646",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -39416,10 +39414,10 @@
       "tvg_id": "TVAS.ro@SD",
       "channel_id": "TVAS.ro@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv-as-81959ea5ae.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/0/06/TV_AS.png/revision/latest/scale-to-width-down/1000?cb=20241117150631",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: TVAS.ro IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/0/06/TV_AS.png/revision/latest/scale-to-width-down/1000?cb=20241117150631",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -39949,10 +39947,10 @@
       "tvg_id": "RUTV.ru@SD",
       "channel_id": "RUTV.ru@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ru-tv-1e1acce47e.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://ru.tv/_nuxt/img/logo.e3ca789.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: RUTV.ru IPTV-org public logo dataset Source page: https://ru.tv/_nuxt/img/logo.e3ca789.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -40183,10 +40181,10 @@
       "tvg_id": "MajidAlMohandis.sa@SD",
       "channel_id": "MajidAlMohandis.sa@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/majid-al-mohandis-be4ee7c613.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: MajidAlMohandis.sa IPTV-org public logo dataset Source page: https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -40287,10 +40285,10 @@
       "tvg_id": "Tarab.sa@SD",
       "channel_id": "Tarab.sa@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tarab-e06d57815e72e673bfef.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://shahid.mbc.net/mediaObject/8af707a5-59b5-476d-9476-da3433ac6105?height=253&width=450&croppingPoint=&version=1&type=avif",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Broadcaster/station page Logo image served on the broadcaster/station page Source page: https://shahid.mbc.net/en/livestream/Tarab/livechannel-49922763510387",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -40352,10 +40350,10 @@
       "tvg_id": "CNAOriginals.sg@SD",
       "channel_id": "CNAOriginals.sg@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cna-originals-3a3fdcc32c.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/CNA_new_logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CNAOriginals.sg IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/8/83/CNA_new_logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -40963,10 +40961,10 @@
       "tvg_id": "CRTV.cl@SD",
       "channel_id": "CRTV.cl@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/crtv-chile-ad1c87ebf07836430e31.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://crtvchile.cl/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-06-at-13.49.04.jpeg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact external logo asset Exact CRTV Chile logo published on the broadcaster's official website under its 'Nuestro logo' section; source attribution only, no separate copyright licence asserted. Source page: https://crtvchile.cl/acerca-de/",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -41327,10 +41325,10 @@
       "tvg_id": "FIFAPlus.uk@Italy",
       "channel_id": "FIFAPlus.uk@Italy",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fifa-plus-italy-68fe723cf8.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: FIFAPlus.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -41340,10 +41338,10 @@
       "tvg_id": "FIFAPlus.uk@Spain",
       "channel_id": "FIFAPlus.uk@Spain",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fifa-plus-spain-68fe723cf8e2f7593bac.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: FIFAPlus.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -41353,10 +41351,10 @@
       "tvg_id": "FIFAPlus.uk@UnitedStates",
       "channel_id": "FIFAPlus.uk@UnitedStates",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fifa-plus-united-states-68fe723cf8e2f7593bac.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: FIFAPlus.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -42003,10 +42001,10 @@
       "tvg_id": "PrimaSportCzechia.cz@SD",
       "channel_id": "PrimaSportCzechia.cz@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/prima-sport-czechia-dbfebefa13.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/6/69/Prima_Sport_%28Czech_Republic%29.svg/revision/latest?cb=20260728085614",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: PrimaSportCzechia.cz IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/6/69/Prima_Sport_%28Czech_Republic%29.svg/revision/latest?cb=20260728085614",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -43004,10 +43002,10 @@
       "tvg_id": "PlutoTVBudTerence.se@SE",
       "channel_id": "PlutoTVBudTerence.se@SE",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pluto-tv-bud-and-terence-sweden-92919e25e140f71cc91a.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoSVG_1776936976930.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: PlutoTVBudTerence.se IPTV-org public logo dataset Source page: https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoSVG_1776936976930.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -43017,10 +43015,10 @@
       "tvg_id": "PlutoTVBudTerence.se@DK",
       "channel_id": "PlutoTVBudTerence.se@DK",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pluto-tv-bud-and-terence-sweden-dk-92919e25e140f71cc91a.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoSVG_1776936976930.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: PlutoTVBudTerence.se IPTV-org public logo dataset Source page: https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoSVG_1776936976930.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -43030,10 +43028,10 @@
       "tvg_id": "PlutoTVBudTerence.se@NO",
       "channel_id": "PlutoTVBudTerence.se@NO",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pluto-tv-bud-and-terence-sweden-no-92919e25e140f71cc91a.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoSVG_1776936976930.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: PlutoTVBudTerence.se IPTV-org public logo dataset Source page: https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoSVG_1776936976930.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -44317,10 +44315,10 @@
       "tvg_id": "Thats80s.uk@SD",
       "channel_id": "Thats80s.uk@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/that-s-80s-4af0c9b2e64d5ffc483a.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/d1bd1f06-f3a0-47ec-abac-62342ff42fdb.jpeg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Rakuten TV provider artwork for the That's 80s live music channel Provider-served channel artwork; rights remain with Rakuten TV and the channel owner Source page: https://www.rakuten.tv/ie/lists/free-channels-music",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -44395,10 +44393,10 @@
       "tvg_id": "Totalmusic2000s.uk@HD",
       "channel_id": "Totalmusic2000s.uk@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/totalmusic-2000s-88a31d48db.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://www.40mediagroup.com/channels/sm/totalmusic-00s.webp",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Official 40media Group channel artwork Exact Totalmusic 00s channel artwork displayed on the official 40media Group website; source attribution only, no separate copyright licence asserted. Source page: https://www.40mediagroup.com/",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -44551,10 +44549,10 @@
       "tvg_id": "30ATVClassicMovies.us@SD",
       "channel_id": "30ATVClassicMovies.us@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/30a-tv-classic-movies-0f29f1694e.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://images.weserv.nl/?url=babaktv.com/wp-content/uploads/2023/09/30A-Classi-Movies.jpeg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact 30A TV Classic Movies logo from a published channel listing Broadcaster logo served by a channel listing through an image proxy; reuse rights not specified Source page: https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -44876,10 +44874,10 @@
       "tvg_id": "BotflixRadioo.us@HD",
       "channel_id": "BotflixRadioo.us@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/botflix-radioo-90c6a6f9a4.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: BotflixRadioo.us IPTV-org public logo dataset Source page: https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -45604,10 +45602,10 @@
       "tvg_id": "HallmarkMystery.us@East",
       "channel_id": "HallmarkMystery.us@East",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hallmark-mystery-bdb1e4a1f085435fb2f4.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Hallmark_Mystery_2024.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: HallmarkMystery.us IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/3/32/Hallmark_Mystery_2024.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -46111,10 +46109,10 @@
       "tvg_id": "MovieSphereGold.us@WFXT",
       "channel_id": "MovieSphereGold.us@WFXT",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/moviesphere-gold-wfxt-fda6a3a097.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/MovieSphere_Gold_2025_logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: MovieSphereGold.us IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/8/87/MovieSphere_Gold_2025_logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -46254,10 +46252,10 @@
       "tvg_id": "NOST.us@SD",
       "channel_id": "NOST.us@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nost-5d9e212ea1.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/NOST-1080x1080.jpg/250px-NOST-1080x1080.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: NOST.us IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/NOST-1080x1080.jpg/250px-NOST-1080x1080.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -46968,11 +46966,11 @@
       "channel_name": "TVS Music Network",
       "tvg_id": "TVSMusicNetwork.us@SD",
       "channel_id": "TVSMusicNetwork.us@SD",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvs-music-network-9b5936f4006146e4e1e9.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
-      "reason": "Known Imgur missing-image placeholder removed. No replacement logo is asserted; original source attribution is retained in the dated provenance archive.",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -47333,10 +47331,10 @@
       "tvg_id": "FTV.uz@SD",
       "channel_id": "FTV.uz@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ftv-uzbekistan-eaff76a41d.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/7lpISyN.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: FTV.uz IPTV-org public logo dataset Source page: https://i.imgur.com/7lpISyN.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -47359,10 +47357,10 @@
       "tvg_id": "MuzTVUzbekistan.uz@SD",
       "channel_id": "MuzTVUzbekistan.uz@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/muz-tv-uzbekistan-218f3c70a9.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://s8.vcdn.biz/static/f/6010782281/image.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: MuzTVUzbekistan.uz IPTV-org public logo dataset Source page: https://s8.vcdn.biz/static/f/6010782281/image.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -47372,10 +47370,10 @@
       "tvg_id": "AS3SportTV.ve@SD",
       "channel_id": "AS3SportTV.ve@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/as3-sport-tv-9b8dc8f78a.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: AS3SportTV.ve IPTV-org public logo dataset Source page: https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -47515,10 +47513,10 @@
       "tvg_id": "ONMovies.vn@SD",
       "channel_id": "ONMovies.vn@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/on-movies-e521135430.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.ibb.co/fdbgvtT8/IMG-2523.webp",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: ONMovies.vn IPTV-org public logo dataset Source page: https://i.ibb.co/fdbgvtT8/IMG-2523.webp",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -47528,10 +47526,10 @@
       "tvg_id": "ONMusic.vn@SD",
       "channel_id": "ONMusic.vn@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/on-music-d304b15bd2.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.ibb.co/DHk2gv86/IMG-2524.webp",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: ONMusic.vn IPTV-org public logo dataset Source page: https://i.ibb.co/DHk2gv86/IMG-2524.webp",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -48515,11 +48513,11 @@
       "channel_name": "Armenia Premium",
       "tvg_id": "ArmeniaPremium.am@SD",
       "channel_id": "ArmeniaPremium.am@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "Known Imgur missing-image placeholder removed. No replacement logo is asserted; original source attribution is retained in the dated provenance archive.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/armenia-premium-9b5936f4006146e4e1e9.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/IxOFvqz.png",
+      "reason": "Exact Armenia Premium channel listing Broadcaster logo served by a community playlist; reuse rights not specified Source page: https://gist.github.com/Hyperat0m/d33781da55beef57e91956f9e35b31b3",
       "registry_conflict": ""
     },
     {
@@ -48633,10 +48631,10 @@
       "tvg_id": "aurLIFE.pk",
       "channel_id": "aurLIFE.pk",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aur-life-d7f877a6582e084d2d83.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/GfWLn3O.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact unique channel name: aurLifeHD.pk IPTV-org public logo dataset Source page: https://i.imgur.com/GfWLn3O.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -48919,10 +48917,10 @@
       "tvg_id": "BBCEarth.uk@US",
       "channel_id": "BBCEarth.uk@US",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bbc-earth-us-9e87fe37a1.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: BBCEarth.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -49621,10 +49619,10 @@
       "tvg_id": "BTVNews.bd",
       "channel_id": "BTVNews.bd",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-news-ebbebf7ffd6cc8116fbe.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://www.btvlive.gov.bd/_next/image?url=https%3A%2F%2Fd38ll44lbmt52p.cloudfront.net%2Fcms%2Fchannel_poster%2F1735648543857_Poster.jpg&w=3840&q=75",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: BTVNews.bd IPTV-org public logo dataset Source page: https://www.btvlive.gov.bd/_next/image?url=https%3A%2F%2Fd38ll44lbmt52p.cloudfront.net%2Fcms%2Fchannel_poster%2F1735648543857_Poster.jpg&w=3840&q=75",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -49699,10 +49697,10 @@
       "tvg_id": "CanalPlusSport2SK.sk@SD",
       "channel_id": "CanalPlusSport2SK.sk@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-2-sk-430a3721ba.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CanalPlusSport2SK.sk IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -49712,10 +49710,10 @@
       "tvg_id": "CanalPlusSport3SK.sk@SD",
       "channel_id": "CanalPlusSport3SK.sk@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-3-sk-0f6ba1bda5.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/4/4c/CANAL%2B_SPORT_3.svg/revision/latest?cb=20241028202810",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CanalPlusSport3SK.sk IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/4/4c/CANAL%2B_SPORT_3.svg/revision/latest?cb=20241028202810",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -49725,10 +49723,10 @@
       "tvg_id": "CanalPlusSport4SK.sk@SD",
       "channel_id": "CanalPlusSport4SK.sk@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-4-sk-e97029935f.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/8/82/CANAL%2B_SPORT_4.svg/revision/latest?cb=20241028202820",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CanalPlusSport4SK.sk IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/8/82/CANAL%2B_SPORT_4.svg/revision/latest?cb=20241028202820",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -49738,10 +49736,10 @@
       "tvg_id": "CanalPlusSport5SK.sk@SD",
       "channel_id": "CanalPlusSport5SK.sk@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-5-sk-609ac24858.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/3/39/CANAL%2B_SPORT_5.svg/revision/latest?cb=20241028202829",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CanalPlusSport5SK.sk IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/3/39/CANAL%2B_SPORT_5.svg/revision/latest?cb=20241028202829",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -49751,10 +49749,10 @@
       "tvg_id": "CanalPlusSport6SK.sk@SD",
       "channel_id": "CanalPlusSport6SK.sk@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-6-sk-7f3a567411.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/3/3b/Canal%2B_Sport_6.svg/revision/latest?cb=20251106141229",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CanalPlusSport6SK.sk IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/3/3b/Canal%2B_Sport_6.svg/revision/latest?cb=20251106141229",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -49764,10 +49762,10 @@
       "tvg_id": "CanalPlusSport7SK.sk@SD",
       "channel_id": "CanalPlusSport7SK.sk@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-7-sk-177b54a908.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/0/03/Canal%2B_Sport_7.svg/revision/latest?cb=20251106141245",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CanalPlusSport7SK.sk IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/0/03/Canal%2B_Sport_7.svg/revision/latest?cb=20251106141245",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -49777,10 +49775,10 @@
       "tvg_id": "CanalPlusSport8SK.sk@SD",
       "channel_id": "CanalPlusSport8SK.sk@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-8-sk-1d0abb2873.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/6/64/Canal%2B_Sport_8.svg/revision/latest?cb=20251106141257",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CanalPlusSport8SK.sk IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/6/64/Canal%2B_Sport_8.svg/revision/latest?cb=20251106141257",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -49790,10 +49788,10 @@
       "tvg_id": "CanalPlusSportSK.sk@SD",
       "channel_id": "CanalPlusSportSK.sk@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-sport-sk-0d5ef8dd23.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CanalPlusSportSK.sk IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/2/25/Canal%2B_Sport_2023.svg/revision/latest?cb=20230901182304",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -49932,11 +49930,11 @@
       "channel_name": "CCTV-9",
       "tvg_id": "CCTV9.cn@SD",
       "channel_id": "CCTV9.cn@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "Known Imgur missing-image placeholder removed. No replacement logo is asserted; original source attribution is retained in the dated provenance archive.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv-9-9b5936f4006146e4e1e9.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/3tivvMm.png",
+      "reason": "IPTV-org exact ID: CCTV9.cn IPTV-org public logo dataset Source page: https://i.imgur.com/3tivvMm.png",
       "registry_conflict": ""
     },
     {
@@ -50232,10 +50230,10 @@
       "tvg_id": "CinePlusClassic.fr@SD",
       "channel_id": "CinePlusClassic.fr@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cine-plus-classic-bc41b278d8f839451504.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/y2zeLS3.jpeg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CinePlusClassic.fr IPTV-org public logo dataset Source page: https://i.imgur.com/y2zeLS3.jpeg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -50245,10 +50243,10 @@
       "tvg_id": "CinePlusFrisson.fr@SD",
       "channel_id": "CinePlusFrisson.fr@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cine-plus-frisson-8ed92ebd854efc32930a.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/MwFtbnR.jpeg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CinePlusFrisson.fr IPTV-org public logo dataset Source page: https://i.imgur.com/MwFtbnR.jpeg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -50726,10 +50724,10 @@
       "tvg_id": "custom.cooking.channel",
       "channel_id": "custom.cooking.channel",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cooking-channel-f2ef6f609a12512f6a8e.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Cooking_Channel.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact external logo asset Cooking Channel logo attributed to Discovery, Inc., sourced through Wikimedia Commons; PD-textlogo classification with trademark notice. Source page: https://commons.wikimedia.org/wiki/File:Cooking_Channel.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -50739,10 +50737,10 @@
       "tvg_id": "custom.cooking.channel",
       "channel_id": "custom.cooking.channel",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cooking-channel-f2ef6f609a12512f6a8e.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Cooking_Channel.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact external logo asset Cooking Channel logo attributed to Discovery, Inc., sourced through Wikimedia Commons; PD-textlogo classification with trademark notice. Source page: https://commons.wikimedia.org/wiki/File:Cooking_Channel.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -51337,10 +51335,10 @@
       "tvg_id": "DisneyChannel.de@SD",
       "channel_id": "DisneyChannel.de@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-channel-germany-9b9957f643dd65e29eca.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: DisneyChannel.de IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -51389,10 +51387,10 @@
       "tvg_id": "DisneyChannelLatinAmerica.ar@PanregionalHD",
       "channel_id": "DisneyChannelLatinAmerica.ar@PanregionalHD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-channel-latin-america-panregional-1b160711f200f90f70b1.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: DisneyChannelLatinAmerica.ar IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -51428,10 +51426,10 @@
       "tvg_id": "DisneyXD.us@East",
       "channel_id": "DisneyXD.us@East",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-xd-united-states-7c7a9746803ea75a8ad7.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: DisneyXD.us IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -51558,10 +51556,10 @@
       "tvg_id": "DumDum.br@SD",
       "channel_id": "DumDum.br@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dumdum-8be5079872.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: DumDum.br IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -51649,10 +51647,10 @@
       "tvg_id": "EKids.bg@SD",
       "channel_id": "EKids.bg@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ekids-a496dce1a5deb826a721.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/E-Kids_logo_2024.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact external logo asset Original EKids channel artwork uploaded from the broadcaster's official ekids.bg website; Creative Commons Attribution 4.0 International Source page: https://commons.wikimedia.org/wiki/File:E-Kids_logo_2024.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -52429,10 +52427,10 @@
       "tvg_id": "Famatv.pt@SD",
       "channel_id": "Famatv.pt@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/famatv-9f148af63b823030a3ad.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.ibb.co/tMmRp18/Fama-TV-cor-whitebg-hotizontal.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: Famatv.pt IPTV-org public logo dataset Source page: https://i.ibb.co/tMmRp18/Fama-TV-cor-whitebg-hotizontal.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -52559,10 +52557,10 @@
       "tvg_id": "FIFAPlus.uk@French",
       "channel_id": "FIFAPlus.uk@French",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fifa-plus-french-68fe723cf8e2f7593bac.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: FIFAPlus.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -52572,10 +52570,10 @@
       "tvg_id": "FIFAPlus.uk@German",
       "channel_id": "FIFAPlus.uk@German",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fifa-plus-german-68fe723cf8e2f7593bac.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: FIFAPlus.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -52585,10 +52583,10 @@
       "tvg_id": "FIFAPlus.uk@HispanicAmerica",
       "channel_id": "FIFAPlus.uk@HispanicAmerica",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fifa-plus-hispanic-america-68fe723cf8e2f7593bac.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: FIFAPlus.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -52598,10 +52596,10 @@
       "tvg_id": "FIFAPlus.uk@Portuguese",
       "channel_id": "FIFAPlus.uk@Portuguese",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fifa-plus-portuguese-68fe723cf8e2f7593bac.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: FIFAPlus.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -53794,10 +53792,10 @@
       "tvg_id": "Hits360TV.do@SD",
       "channel_id": "Hits360TV.do@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hits-360-tv-8c164fc95c9429d1a704.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/Cx5V233.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: Hits360TV.do IPTV-org public logo dataset Source page: https://i.imgur.com/Cx5V233.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -54210,10 +54208,10 @@
       "tvg_id": "KantipurMax.np@SD",
       "channel_id": "KantipurMax.np@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kantipur-max-aa9dcce37bc9ecc63583.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/EZUyzhG.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: KantipurMax.np IPTV-org public logo dataset Source page: https://i.imgur.com/EZUyzhG.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -54600,10 +54598,10 @@
       "tvg_id": "custom.konul-music-tv-az-music",
       "channel_id": "custom.konul-music-tv-az-music",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/konul-music-tv-40b05f1d627fd4ad7bd9.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://www.archytele.com/assets/logos/az/konul-music-tv-badge.webp",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Broadcaster/station page Logo image served on the broadcaster/station page Source page: https://www.archytele.com/live/azerbaijan/konul-music-tv",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -54743,10 +54741,10 @@
       "tvg_id": "LawCrime.us@SD",
       "channel_id": "LawCrime.us@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/law-and-crime-f698aa08fe.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://yt3.googleusercontent.com/CRP3YudPa55QypbDnIvuh3erLZTsn2HK8ESR-2fJFFiLJVf7US2CKQELCKK_UowmHA3wCjAdxg=s512-c-k-c0x00ffffff-no-rj",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: LawCrime.us IPTV-org public logo dataset Source page: https://yt3.googleusercontent.com/CRP3YudPa55QypbDnIvuh3erLZTsn2HK8ESR-2fJFFiLJVf7US2CKQELCKK_UowmHA3wCjAdxg=s512-c-k-c0x00ffffff-no-rj",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -55133,10 +55131,10 @@
       "tvg_id": "MatchUltra.ru@4K",
       "channel_id": "MatchUltra.ru@4K",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/match-ultra-d5f0557d59.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: MatchUltra.ru IPTV-org public logo dataset Source page: https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -55146,10 +55144,10 @@
       "tvg_id": "MatribhumiTV.bd@HD",
       "channel_id": "MatribhumiTV.bd@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/matribhumi-tv-2bb36a4f0f.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: MatribhumiTV.bd IPTV-org public logo dataset Source page: https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -55796,10 +55794,10 @@
       "tvg_id": "MTVBiggestPop.us@US",
       "channel_id": "MTVBiggestPop.us@US",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mtv-biggest-pop-4cea92f0d8e929f8fa05.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoSVG.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: MTVBiggestPop.us IPTV-org public logo dataset Source page: https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoSVG.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -55874,10 +55872,10 @@
       "tvg_id": "MTVFlowLatino.us@SD",
       "channel_id": "MTVFlowLatino.us@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mtv-flow-latino-157c95b47293e03d7de7.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoSVG.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: MTVFlowLatino.us IPTV-org public logo dataset Source page: https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoSVG.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -56251,10 +56249,10 @@
       "tvg_id": "NatGeoTV.us",
       "channel_id": "NatGeoTV.us",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nat-geo-tv-3ec65d6036cedcccbd1a.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://s3.aynaott.com/storage/2dce8297266bbc9c235c27119f914e1b",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact original tvg-logo URL from playlist history Historical source URL; reuse rights not specified Source page: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/cde4fc51a5fe73858c167366ae5651b138433fb8/NVisionBD-Playlist.m3u",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -56264,10 +56262,10 @@
       "tvg_id": "NatGeoTV.us",
       "channel_id": "NatGeoTV.us",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nat-geo-tv-3ec65d6036cedcccbd1a.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://s3.aynaott.com/storage/2dce8297266bbc9c235c27119f914e1b",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact original tvg-logo URL from playlist history Historical source URL; reuse rights not specified Source page: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/cde4fc51a5fe73858c167366ae5651b138433fb8/NVisionBD-Playlist.m3u",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -56459,10 +56457,10 @@
       "tvg_id": "Nicktoons.us@East",
       "channel_id": "Nicktoons.us@East",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nicktoons-united-states-2da2648c2b.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoSVG_1751457678313.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: Nicktoons.us IPTV-org public logo dataset Source page: https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoSVG_1751457678313.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -56732,10 +56730,10 @@
       "tvg_id": "PantallaClasicaEC.ec@SD",
       "channel_id": "PantallaClasicaEC.ec@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pantalla-clasica-ec-0ebb35a01dacbc6e3a85.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/mhbERF9.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: PantallaClasicaEC.ec IPTV-org public logo dataset Source page: https://i.imgur.com/mhbERF9.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -56758,10 +56756,10 @@
       "tvg_id": "ParamountPlusPicks.us@SD",
       "channel_id": "ParamountPlusPicks.us@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/paramount-plus-picks-1f9a19406d1a42d7d192.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://images.pluto.tv/channels/5ff8c708653d080007361b14/featuredImage.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: ParamountPlusPicks.us IPTV-org public logo dataset Source page: https://images.pluto.tv/channels/5ff8c708653d080007361b14/featuredImage.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -57590,10 +57588,10 @@
       "tvg_id": "ProCinema.ro@SD",
       "channel_id": "ProCinema.ro@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pro-cinema-7689898615.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: ProCinema.ro IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -57603,10 +57601,10 @@
       "tvg_id": "ProCinema.ro@SD",
       "channel_id": "ProCinema.ro@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pro-cinema-576i-7689898615d235c583c8.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: ProCinema.ro IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -58318,10 +58316,10 @@
       "tvg_id": "SalsaGordaTelevision.co@SD",
       "channel_id": "SalsaGordaTelevision.co@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/salsa-gorda-television-ce7324b2d1.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/3IhYd7G.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: SalsaGordaTelevision.co IPTV-org public logo dataset Source page: https://i.imgur.com/3IhYd7G.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -58331,10 +58329,10 @@
       "tvg_id": "SalsaGordaTelevision.co@SD",
       "channel_id": "SalsaGordaTelevision.co@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/salsa-gorda-television-ce7324b2d1.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/3IhYd7G.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: SalsaGordaTelevision.co IPTV-org public logo dataset Source page: https://i.imgur.com/3IhYd7G.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -58682,10 +58680,10 @@
       "tvg_id": "SkyCinemaUno.it@SD",
       "channel_id": "SkyCinemaUno.it@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-cinema-uno-36672bcce8b918d42136.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Sky_Cinema_Uno_-_Logo_2020.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact external logo asset Sky Italia / Sky Group channel logo; Wikimedia Commons PD-textlogo classification. Source attribution retained; trademark rights remain with Sky. Source page: https://commons.wikimedia.org/wiki/File:Sky_Cinema_Uno_-_Logo_2020.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -59969,10 +59967,10 @@
       "tvg_id": "TakbeerTV.uk@SD",
       "channel_id": "TakbeerTV.uk@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/takbeer-tv-4f036ac57f.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/Cvnps2J.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: TakbeerTV.uk IPTV-org public logo dataset Source page: https://i.imgur.com/Cvnps2J.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -60255,10 +60253,10 @@
       "tvg_id": "TomAndJerry.do",
       "channel_id": "TomAndJerry.do",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tom-and-jerry-927bd66719.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://gia.tv/streams/pptv/208314.jpg?1750373428",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: TomAndJerry.do IPTV-org public logo dataset Source page: https://gia.tv/streams/pptv/208314.jpg?1750373428",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -60645,10 +60643,10 @@
       "tvg_id": "travel.us",
       "channel_id": "travel.us",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/travel-channel-east-a06fe1d766760813b344.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Travel_Channel_-_Logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Wikimedia Commons logo authored by Travel Channel International Ltd. Public-domain text logo per Wikimedia Commons; trademark rights may still apply Source page: https://commons.wikimedia.org/wiki/File:Travel_Channel_-_Logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -60973,7 +60971,7 @@
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
-      "reason": "Known Imgur missing-image placeholder removed. No replacement logo is asserted; original source attribution is retained in the dated provenance archive.",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -61204,10 +61202,10 @@
       "tvg_id": "Verba.ru@SD",
       "channel_id": "Verba.ru@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/verba-2420678bdf9edfc83305.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://bridgemusic.ru/s/img/channels/verba-white.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: Verba.ru IPTV-org public logo dataset Source page: https://bridgemusic.ru/s/img/channels/verba-white.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -61685,10 +61683,10 @@
       "tvg_id": "XLevelMedia.ar@SD",
       "channel_id": "XLevelMedia.ar@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/x-level-media-4cf7940385.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.imgur.com/BGwQdQW.jpeg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: XLevelMedia.ar IPTV-org public logo dataset Source page: https://i.imgur.com/BGwQdQW.jpeg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -62881,10 +62879,10 @@
       "tvg_id": "BabyFirst.us@Spanish",
       "channel_id": "BabyFirst.us@Spanish",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/babyfirst-spanish-9844e5635e15ea8983a2.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/babyfirsttv/images/5/56/BabyFirst_Logo_2019.png/revision/latest?cb=20260612182539",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: BabyFirst.us IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/babyfirsttv/images/5/56/BabyFirst_Logo_2019.png/revision/latest?cb=20260612182539",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -63466,10 +63464,10 @@
       "tvg_id": "CosmosTv.ar@HD",
       "channel_id": "CosmosTv.ar@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cosmos-tv-7521381461.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://cdn4.fmcosmos.com/s4/2025/11/03/fmcosmos/images/15/92/159284_a18e887e336fef3bc6b188314a173ce10cbe5157966e839517e2b0428d7aed46/xs.webp",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CosmosTv.ar IPTV-org public logo dataset Source page: https://cdn4.fmcosmos.com/s4/2025/11/03/fmcosmos/images/15/92/159284_a18e887e336fef3bc6b188314a173ce10cbe5157966e839517e2b0428d7aed46/xs.webp",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -64194,10 +64192,10 @@
       "tvg_id": "DisneyChannelLatinAmerica.ar@North",
       "channel_id": "DisneyChannelLatinAmerica.ar@North",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-channel-latin-america-north-1b160711f2.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: DisneyChannelLatinAmerica.ar IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -67535,10 +67533,10 @@
       "tvg_id": "custom.sananda-tv",
       "channel_id": "custom.sananda-tv",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sananda-tv-af0df4f34c.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiy-eN4aE_QgRNRcZmOezNCNMP1DJUolSnmxoSfA8ZSQ&s",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact original tvg-logo URL from playlist history Historical source URL; reuse rights not specified Source page: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/cde4fc51a5fe73858c167366ae5651b138433fb8/NVisionBD-Playlist.m3u",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -67548,10 +67546,10 @@
       "tvg_id": "custom.sananda-tv",
       "channel_id": "custom.sananda-tv",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sananda-tv-af0df4f34c.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiy-eN4aE_QgRNRcZmOezNCNMP1DJUolSnmxoSfA8ZSQ&s",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Exact original tvg-logo URL from playlist history Historical source URL; reuse rights not specified Source page: https://github.com/saeidrahmanbd/BDIX-IPTV/blob/cde4fc51a5fe73858c167366ae5651b138433fb8/NVisionBD-Playlist.m3u",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -69030,10 +69028,10 @@
       "tvg_id": "ZenLIFEbyStingray.ca@HD",
       "channel_id": "ZenLIFEbyStingray.ca@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zenlife-by-stingray-7d01288f39.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: ZenLIFEbyStingray.ca IPTV-org public logo dataset Source page: https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -71435,10 +71433,10 @@
       "tvg_id": "PenthouseRealityTV.us",
       "channel_id": "PenthouseRealityTV.us",
       "logo": "logos/penthouse-reality-tv-c629c3d96199c74bb85b.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://www.penthousetv.com/images/phRealityTV_TEMP.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: PenthouseRealityTV.us IPTV-org public logo dataset Source page: https://www.penthousetv.com/images/phRealityTV_TEMP.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -74191,10 +74189,10 @@
       "tvg_id": "4Y.lv@SD",
       "channel_id": "4Y.lv@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/4y-c2051cfb54294e0612e4.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://static.wikia.nocookie.net/logopedia/images/f/f5/4Y_2025.svg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: 4Y.lv IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/f/f5/4Y_2025.svg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -74802,10 +74800,10 @@
       "tvg_id": "NovosilkyTV.ua@SD",
       "channel_id": "NovosilkyTV.ua@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/novosilky-tv-6ef61fba74ca9ed61df5.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: NovosilkyTV.ua IPTV-org public logo dataset Source page: https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -74841,10 +74839,10 @@
       "tvg_id": "TvoyeKinoHit.ua@SD",
       "channel_id": "TvoyeKinoHit.ua@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvoye-kino-hit-4b5ff601aa6003e96848.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_%D0%A5%D1%96%D1%82_2025.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: TvoyeKinoHit.ua IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_%D0%A5%D1%96%D1%82_2025.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -74854,10 +74852,10 @@
       "tvg_id": "TvoyeKinoRelax.ua@SD",
       "channel_id": "TvoyeKinoRelax.ua@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvoye-kino-relax-976b16693edd9503da99.png",
-      "status": "third_party_verified",
-      "registry_match": "same-asset-stem-format-conversion",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg",
-      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: TvoyeKinoRelax.ua IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
