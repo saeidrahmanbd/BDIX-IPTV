@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-15T03:04:07+00:00**
-IPTV-Playlist.m3u SHA-256: **8d54362e55bcf590f3bd9553060e6c489307e4ef15e7b37cc99b010a7cce1f98**
+Generated: **2026-12-15T06:03:56+00:00**
+IPTV-Playlist.m3u SHA-256: **b52ff868271aa1133a801d33fb71ca8f99a6a818e0209c43a0ac041a3491d600**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -14,7 +14,7 @@ Generated from the current playlist and latest available stream-health report. C
 - Signed endpoints expiring within 72 hours: **0**
 - Signed endpoints with no parseable expiry: **0**
 - Xtream-style credential paths (credentials redacted): **22**
-- Proxy/worker-host routes: **11** (5 primary, 6 Backup)
+- Proxy/worker-host routes: **0** (0 primary, 0 Backup)
 - /api/play/ relay routes: **0**
 - Expiry is parsed only from explicit Unix timestamps; opaque signatures remain UNKNOWN and are never guessed.
 
@@ -22,10 +22,10 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1651 |
-| Reachable | 1436 |
-| Failed this check | 215 |
-| Persistent failures (3+ consecutive) | 74 |
+| Streams tested | 1667 |
+| Reachable | 1449 |
+| Failed this check | 218 |
+| Persistent failures (3+ consecutive) | 70 |
 
 ### Persistent failures
 
@@ -45,7 +45,6 @@ Generated from the current playlist and latest available stream-health report. C
 - **Ananda TV** — Review — consecutive failed days: **7** — HTTP 404
 - **Asian TV** — Review — consecutive failed days: **7** — HTTP 404
 - **Asian TV** — Review — consecutive failed days: **7** — HTTP 404
-- **BTV Chattogram** — Review — consecutive failed days: **7** — HTTP 404
 - **Bangla TV** — Review — consecutive failed days: **7** — HTTP 404
 - **Bangla TV** — Review — consecutive failed days: **7** — HTTP 404
 - **Bangla Vision** — Review — consecutive failed days: **7** — HTTP 404
@@ -57,7 +56,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **CC NET** — Review — consecutive failed days: **7** — HTTP 404
 - **CCV** — Review — consecutive failed days: **8** — HTTP 404
 - **CNN** — Review — consecutive failed days: **7** — HTTP 404
-- **Channel 1** — Review — consecutive failed days: **7** — HTTP 404
+- **Channel 1** — Review — consecutive failed days: **7** — HTTP 500
 - **Channel 24** — Review — consecutive failed days: **7** — HTTP 404
 - **Channel I** — Review — consecutive failed days: **7** — HTTP 404
 - **DBC News** — Review — consecutive failed days: **7** — HTTP 404
@@ -86,15 +85,12 @@ Generated from the current playlist and latest available stream-health report. C
 - **NTV** — Review — consecutive failed days: **7** — HTTP 404
 - **NTV** — Review — consecutive failed days: **7** — HTTP 404
 - **News 24** — Review — consecutive failed days: **7** — HTTP 404
-- **News 24** — Review — consecutive failed days: **7** — HTTP 404
 - **Nexus TV** — Review — consecutive failed days: **7** — HTTP 404
 - **Only Music** — Review — consecutive failed days: **15** — HTTP 404
 - **RTV** — Review — consecutive failed days: **7** — HTTP 404
-- **Red Bull TV** — Review — consecutive failed days: **6** — HTTP 404
 - **SA TV** — Review — consecutive failed days: **7** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **7** — HTTP 404
-- **Somoy TV** — Review — consecutive failed days: **7** — HTTP 404
-- **Star News** — Review — consecutive failed days: **7** — HTTP 404
+- **Star News** — Review — consecutive failed days: **7** — HTTP 500
 - **Star Sports 2** — Review — consecutive failed days: **7** — HTTP 404
 - **T Sports** — Review — consecutive failed days: **7** — HTTP 404
 - **Thanima** — Review — consecutive failed days: **11** — HTTP 404
@@ -134,15 +130,15 @@ Expiry is classified only when a numeric Unix timestamp is explicitly present (i
 
 | Channel | Group | Host | Parameter names | Expiry status | Expiry (UTC) |
 |---|---|---|---|---|---|
-| ETV Cinema | Indian Movies | yupplivegcpusa.yuppcdn.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
-| Boogle Bollywood | Indian Music | yuppnimrestreammum.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
-| Songdew TV | Indian Music | yuppnimrestreammum.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
-| Wah Punjabi | Indian Music | yuppnimrestreammum.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
-| Colors Super | Indian Entertainment | d1rc86nwwc9fag.cloudfront.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
-| Zee Kannada | Indian Entertainment | yuppnimresmum.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
-| WOW Kidz Hindi | Kids | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
-| WOW Kidz Tamil | Kids | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
-| WOW Kidz Telugu | Kids | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
+| Boogle Bollywood | Review | yuppnimrestreammum.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
+| Colors Super | Review | d1rc86nwwc9fag.cloudfront.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
+| ETV Cinema | Review | yupplivegcpusa.yuppcdn.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
+| Songdew TV | Review | yuppnimrestreammum.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
+| Wah Punjabi | Review | yuppnimrestreammum.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
+| WOW Kidz Hindi | Review | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
+| WOW Kidz Tamil | Review | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
+| WOW Kidz Telugu | Review | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
+| Zee Kannada | Review | yuppnimresmum.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 
 ## Static Route Selector Parameters
 
@@ -158,28 +154,28 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 
 | Channel | Group | Host | Redacted path |
 |---|---|---|---|
-| Independent TV | Bangladesh | premiumtvs.space | /live/[REDACTED]/[REDACTED]/423.ts |
-| Colors Bangla | Indian Bangla | premiumtvs.space:80 | /live/[REDACTED]/[REDACTED]/98882.ts |
-| BEIN SPORTS 4 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78381.ts |
-| BEIN SPORTS 5 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78382.ts |
-| beIN Sports 7 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/652316.ts |
-| Cricbuzz | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/2494.ts |
-| Fox Sports 501 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/4748.ts |
-| SKY SPORTS | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/581307.ts |
-| Star Sports Select 2 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/148801.ts |
-| Ten Sports | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/98.ts |
-| Star Movies | International | rgkkw.live | /live/[REDACTED]/[REDACTED]/98842.ts |
-| TLC | Documentaries | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/36.ts |
-| Travel XP Bangla | Documentaries | premiumtvs.space | /live/[REDACTED]/[REDACTED]/20622.ts |
-| beIN SPORTS 3 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/89342.ts |
-| beIN SPORTS 6 | Backup | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78383.ts |
-| Nexus TV | Backup | premiumtvs.space | /live/[REDACTED]/[REDACTED]/411.ts |
-| Sony Entertainment | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/144.ts |
-| Sony Max | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/151.ts |
-| Zee Action | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/967.ts |
-| Zee Anmol | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/203.ts |
-| Zee Bangla | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
+| beIN SPORTS 3 | Review | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/89342.ts |
+| BEIN SPORTS 4 | Review | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78381.ts |
+| BEIN SPORTS 5 | Review | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78382.ts |
+| beIN SPORTS 6 | Review | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78383.ts |
+| beIN Sports 7 | Review | rgkkw.live | /live/[REDACTED]/[REDACTED]/652316.ts |
+| Colors Bangla | Review | premiumtvs.space:80 | /live/[REDACTED]/[REDACTED]/98882.ts |
+| Cricbuzz | Review | rgkkw.live | /live/[REDACTED]/[REDACTED]/2494.ts |
+| Fox Sports 501 | Review | rgkkw.live | /live/[REDACTED]/[REDACTED]/4748.ts |
+| Independent TV | Review | premiumtvs.space | /live/[REDACTED]/[REDACTED]/423.ts |
+| Nexus TV | Review | premiumtvs.space | /live/[REDACTED]/[REDACTED]/411.ts |
+| SKY SPORTS | Review | rgkkw.live | /live/[REDACTED]/[REDACTED]/581307.ts |
+| Sony Entertainment | Review | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/144.ts |
+| Sony Max | Review | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/151.ts |
 | Sony Sports Ten 3 | Review | rgkkw.live:8080 | /live/[REDACTED]/[REDACTED]/98863.ts |
+| Star Movies | Review | rgkkw.live | /live/[REDACTED]/[REDACTED]/98842.ts |
+| Star Sports Select 2 | Review | rgkkw.live | /live/[REDACTED]/[REDACTED]/148801.ts |
+| Ten Sports | Review | rgkkw.live | /live/[REDACTED]/[REDACTED]/98.ts |
+| TLC | Review | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/36.ts |
+| Travel XP Bangla | Review | premiumtvs.space | /live/[REDACTED]/[REDACTED]/20622.ts |
+| Zee Action | Review | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/967.ts |
+| Zee Anmol | Review | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/203.ts |
+| Zee Bangla | Review | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
 
 ## Proxy / Worker-Host Routes
 
@@ -187,17 +183,7 @@ Worker routes are relayed endpoints, not direct broadcaster sources. The Sananda
 
 | Channel | Group | Host |
 |---|---|---|
-| Channel S | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| Jago News 24 | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| ME TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| Movie Bangla | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| PTC Music | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| SA TV | Backup | iptvlive.ahmed-bd-org.workers.dev |
-| ATN News | Review | iptv-proxy.ahmed-bd-org.workers.dev |
-| Boishakhi TV | Review | iptvlive.ahmed-bd-org.workers.dev |
-| Jamuna TV | Review | iptvlive.ahmed-bd-org.workers.dev |
-| News 24 | Review | iptvlive.ahmed-bd-org.workers.dev |
-| Somoy TV | Review | iptvlive.ahmed-bd-org.workers.dev |
+| — | — | — |
 
 ## Hosted /api/play/ Relay Routes
 

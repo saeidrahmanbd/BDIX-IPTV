@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-15T03:02:48+00:00**
-Source playlist SHA-256: **8d54362e55bcf590f3bd9553060e6c489307e4ef15e7b37cc99b010a7cce1f98**
+Generated: **2026-12-15T06:02:40+00:00**
+Source playlist SHA-256: **b52ff868271aa1133a801d33fb71ca8f99a6a818e0209c43a0ac041a3491d600**
 
 Status: **PASS**
 
-- Current entries: **1651**
+- Current entries: **1667**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -21,14 +21,14 @@ Status: **PASS**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
 - Permanently banned channel entries across all IPTV groups: **0**
 - Primary entries missing channel numbers: **0**
-- Primary channel-number sequence issues (non-blocking; existing row order is protected): **66**
+- Primary channel-number sequence issues (non-blocking; existing row order is protected): **0**
 - Numbered review entries: **0**
 - Same-ID metadata name conflicts: **0**
-- Orphan Backup entries: **1**
+- Orphan Backup entries: **5**
 - Active rows with incomplete required metadata: **2**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **1**
-- Raw resolution/geoblock name tags: **1**
+- Entries missing tvg-language: **0**
+- Raw resolution/geoblock name tags: **0**
 - Missing logos in active groups: **2**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
@@ -42,7 +42,7 @@ Status: **PASS**
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
 
 ## Channel-Number Sequence Review
-Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **66**.
+Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **0**.
 
 ## Blocking Reasons
 No hard safety blockers detected.
@@ -57,10 +57,8 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- orphan Backup entries awaiting owner review: 1
+- orphan Backup entries awaiting owner review: 5
 - active entries with incomplete identity/country/logo metadata: 2
-- entries missing tvg-language: 1
-- raw resolution/geoblock tags in channel names: 1
 - missing logos: 2
 - New queue candidates pending owner review: 5
 
@@ -76,7 +74,7 @@ None.
 
 ## Raw name tags
 
-- **B4U Bhojpuri Plus (576p) [Geo-blocked]** — Review
+None.
 
 ## Queue validation
 

@@ -1,8 +1,8 @@
 # Update Report
 
-_Last generated: **2026-12-15 03:04 UTC**_
+_Last generated: **2026-12-15 06:04 UTC**_
 
-Source playlist SHA-256: **8d54362e55bcf590f3bd9553060e6c489307e4ef15e7b37cc99b010a7cce1f98**
+Source playlist SHA-256: **b52ff868271aa1133a801d33fb71ca8f99a6a818e0209c43a0ac041a3491d600**
 
 ## Playlist Definitions
 - **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
@@ -10,28 +10,28 @@ Source playlist SHA-256: **8d54362e55bcf590f3bd9553060e6c489307e4ef15e7b37cc99b0
 
 | Metric | Current |
 |---|---:|
-| Streams | **1651** |
-| Active Channel Identities | **983** |
-| Active Primary Streams | **983** |
+| Streams | **1667** |
+| Active Channel Identities | **991** |
+| Active Primary Streams | **991** |
 | Bangladesh | **67** |
-| India | **346** |
-| Backup Stream Entries | **454** |
+| India | **339** |
+| Backup Stream Entries | **440** |
 | IPTV Local Logos | **99.9%** |
-| IPTV EPG Programme Coverage | **47%** |
-| IPTV EPG Mapping | **53.0%** |
-| Stream Health Tested | **1651** |
-| Stream Health Failures | **215** |
-| Persistent Failures | **74** |
+| IPTV EPG Programme Coverage | **PENDING** |
+| IPTV EPG Mapping | **PENDING** |
+| Stream Health Tested | **1667** |
+| Stream Health Failures | **218** |
+| Persistent Failures | **70** |
 | Near-Duplicate URL Families | **9** |
-| Audit findings (review warnings included) | **13** |
+| Audit findings (review warnings included) | **6** |
 | Pre-Publish Gate | **PASS** |
-| Pre-Publish Gate Generated | **2026-12-15T03:02:48+00:00** |
+| Pre-Publish Gate Generated | **2026-12-15T06:02:40+00:00** |
 
 ## Quality Controls 
 - Duplicate stream URLs: **0**
 - Metadata conflicts (canonical primary scope): **0**
 - Same-name / different-ID collisions (canonical primary scope): **1**
-- Cross-queue metadata identity variants: **1**
+- Cross-queue metadata identity variants: **0**
 - Cross-queue same-name / different-ID collisions: **14**
 - Duplicate primary identities: **0**
 - Primary channel-number collisions: **0**
@@ -39,7 +39,7 @@ Source playlist SHA-256: **8d54362e55bcf590f3bd9553060e6c489307e4ef15e7b37cc99b0
 - Logo exceptions: **2**
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
-- Alphabetical ordering issues: **11**
+- Alphabetical ordering issues: **4**
 - Signed/tokenized URLs: **9**
 
 ## Safety & Automation
@@ -56,24 +56,24 @@ Source playlist SHA-256: **8d54362e55bcf590f3bd9553060e6c489307e4ef15e7b37cc99b0
 - **Backup Stream Entries** count playlist rows, not independent CDN/origin infrastructures. Backup independence is reviewed separately.
 
 ## EPG
-- EPG IDs audited: **983**
-- Mapped: **521 (53.0%)**
-- Current/future programme coverage: **465/983 (47.3%)**
-- No mapping: **462**
-- EPG metric scope: **IPTV-Playlist.m3u published-guide row (verified against both current playlist inventories)**
+- EPG IDs audited: **PENDING — guide not current**
+- Mapped: **PENDING — no current validated guide**
+- Current/future programme coverage: **PENDING — no current validated guide**
+- No mapping: **PENDING — guide not current**
+- EPG metric scope: **IPTV-Playlist.m3u published-guide row (awaiting a valid, fresh published guide)**
 - Programme coverage and freshness are measured from the published XMLTV; technical validation checks data integrity, not upstream licensing.
 
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-12-15T03:02:47.496929+00:00** | **CURRENT** |
-| EPG coverage / two-playlist inventory | **2026-12-15T01:10:03+00:00** | **CURRENT** |
-| Stream health | **2026-12-15T03:04:07+00:00** | **CURRENT** |
-| Pre-publish gate | **2026-12-15T03:02:48+00:00** | **CURRENT** |
+| Playlist audit | **2026-12-15T06:02:39.558698+00:00** | **CURRENT** |
+| EPG coverage / two-playlist inventory | **2026-12-15T01:10:03+00:00** | **PENDING — guide missing or freshness not PASS** |
+| Stream health | **2026-12-15T06:03:55+00:00** | **CURRENT** |
+| Pre-publish gate | **2026-12-15T06:02:40+00:00** | **CURRENT** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
-- Latest entries change: **1651 → 1651**
-- Latest health failures: **215 → 215**
+- Latest entries change: **1651 → 1667**
+- Latest health failures: **215 → 218**
 
 Historical records are retained in reports/maintenance-history.json.

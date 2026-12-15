@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-15T03:04:18+00:00**
+Generated: **2026-12-15T06:04:04+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **8d54362e55bcf590f3bd9553060e6c489307e4ef15e7b37cc99b010a7cce1f98**
+- IPTV-Playlist.m3u SHA-256: **b52ff868271aa1133a801d33fb71ca8f99a6a818e0209c43a0ac041a3491d600**
 - International-Playlist.m3u SHA-256: **911b5ccb30e582d339716d10fe619a767b970b4b28e93dc2100b5bf3b1264974**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 87 | 0 | 1564 |
+| IPTV-Playlist.m3u | 0 | 87 | 0 | 1580 |
 | International-Playlist.m3u | 0 | 941 | 0 | 3178 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4742**
+- Logos needing attribution review: **4758**
 - Unofficial fallback logos: **0**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4742 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4758 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -35,6 +35,7 @@ Showing up to 40 of 4742 items. The complete inventory, including all status rea
 | IPTV-Playlist.m3u | 1Mus | 1Mus | 1mus.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 24 Hour Free Movies | custom.24hourfreemovies | 24-hour-free-movies-720p-2a4fdea7cd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 2TV Sport | custom.2tvsport | 2tv-1080p.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
+| IPTV-Playlist.m3u | 30A Golf Kingdom | custom.30agolfkingdom | 30a-golf-kingdom.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 30A Music | 30AMusic.us | 30a-music-720p-950f250b00.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 360TuneBox | 360TuneBox.nl@SD | 360tunebox-1080p-c81dfec860.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 4 Kurd | custom.4kurd | 4kurd-fc0383f503.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
@@ -69,7 +70,6 @@ Showing up to 40 of 4742 items. The complete inventory, including all status rea
 | IPTV-Playlist.m3u | 9XM | 9XM.in@SD | 9xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 9XM | 9XM.in@SD | 9xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | A Plus | APlus.pk | a-plus.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
-| IPTV-Playlist.m3u | A Spor | ASpor.tr@SD | a-spor-537eb67565.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 
 ## Shared logo assets across distinct channel identities
 
@@ -104,6 +104,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | euro-sport-hd.png | Euro Sport 1 Romania | Eurosport1.fr@Romania |
 | euro-sport-hd.png | Euro Sport 2 Czechia | Eurosport2.fr@Czechia |
 | euro-sport-hd.png | Euro Sport 2 Romania | Eurosport2.fr@Romania |
+| euro-sport-hd.png | Eurosport 1 Hungary | custom.eurosport1hungary |
 | fashion-tv-aa7f9461cf.png | FashionBox | FashionBox.nl@SD |
 | fashion-tv-aa7f9461cf.png | FashionTV | FashionTV.ru@SD |
 | fashion-tv-aa7f9461cf.png | FashionTV Paris L'Original | FashionTVParisLOriginal.fr@SD |
