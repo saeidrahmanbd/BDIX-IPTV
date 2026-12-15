@@ -5440,13 +5440,13 @@
       "tvg_id": "SunSurya.in@HD",
       "country": "IN",
       "original_group": "Indian Entertainment",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-15",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-10",
-      "consecutive_inconclusive": 5
+      "last_ok_date": "2026-12-15",
+      "consecutive_inconclusive": 0
     },
     "48c3050e79ef2435da464edd45f4011c964af34ab8158b364176cd3effd9cad7": {
       "name": "Sun TV",
@@ -9650,13 +9650,13 @@
       "tvg_id": "FinestTV.de@SD",
       "country": "DE",
       "original_group": "Germany",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-15",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-04",
-      "consecutive_inconclusive": 11
+      "last_ok_date": "2026-12-15",
+      "consecutive_inconclusive": 0
     },
     "f5387f35d29ac47150dc593912c2ed9ce3c325ddb024496ac201e38719bc881b": {
       "name": "Folx Music Television",
@@ -19122,13 +19122,13 @@
       "tvg_id": "NogoumFMTV.eg@SD",
       "country": "EG",
       "original_group": "International",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-15",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-10",
-      "consecutive_inconclusive": 5
+      "last_ok_date": "2026-12-15",
+      "consecutive_inconclusive": 0
     },
     "270e98a663110aae64526ebc1b9bd91b96b3d721a703e5c10414c38ce72db738": {
       "name": "Noroc TV",
