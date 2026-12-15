@@ -8,20 +8,24 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 ### 2026-12-15 — `IPTV-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **6**
-- Stream URLs added / removed: **0 / 6**
+- Channel identities removed: **18**
+- Stream URLs added / removed: **0 / 18**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Removed channel identities (up to 10):
-- Zodiak TV
-- Cine Canal
-- NM Media Channel
-- Prima Sport 1
-- Prima Sport 2
-- Prima Sport 4
+- +MaisUm
+- Cinemax (United States) West
+- DanceTV Deep House District
+- DanceTV House Floor
+- DanceTV Techno Warehouse
+- Great Entertainment Television
+- MovieSphere AU
+- MovieSphere UK
+- MyTime Movie (UK)
+- MyTime Movie Network (Brazil)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-15 — `International-Playlist.m3u`
