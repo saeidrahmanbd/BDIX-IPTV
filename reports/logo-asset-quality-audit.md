@@ -1,17 +1,17 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-14T23:44:05+00:00**
+Generated: **2026-12-15T00:17:47+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **8d54362e55bcf590f3bd9553060e6c489307e4ef15e7b37cc99b010a7cce1f98**
-- International-Playlist.m3u SHA-256: **6f277ee485ee31c336a169c9fdddef4a2bc057fff073894c10992d9ef7546ceb**
+- International-Playlist.m3u SHA-256: **911b5ccb30e582d339716d10fe619a767b970b4b28e93dc2100b5bf3b1264974**
 
 ## Summary
 
-- Safe repairs applied this run: **1**
+- Safe repairs applied this run: **0 (read-only mode)**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
@@ -25,7 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| libelulachile-tv-0057ba00751706c8d7dc.png | PNG | PNG | 812×422 | 511×265 | downscaled, re-encoded/compressed |
+| — | — | — | — | — | none |
 
 ## Remaining extension mismatches
 
@@ -2222,6 +2222,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Tequila Music TV | tequila-music-tv-f31787c376.png | Romania |
 | International-Playlist.m3u | TV AS | tv-as-81959ea5ae.png | Romania |
 | International-Playlist.m3u | Viasat Kino (Romania) | viasat-kino-romania-576i-96dae76d5fcac63f6132.png | Romania |
+| International-Playlist.m3u | Traditional TV | traditional-tv-2d093e74ee.png | Romania |
 | International-Playlist.m3u | Astrakhan RU Sport | astrahan-ru-sport-8c965f341f.png | Russia |
 | International-Playlist.m3u | City Eden Sirtaki TV [ ] | city-eden-sirtaki-tv-00cefab928f6517f0261.png | Russia |
 | International-Playlist.m3u | Kinopokaz | verified-kinopokaz-ad1d4126d2.png | Russia |
@@ -2869,7 +2870,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Top Latino TV | verified-top-latino-tv-80297e4820.png | Review |
 | International-Playlist.m3u | Trace Brazuca | verified-trace-brazuca-hd-9cefc38510.png | Review |
 | International-Playlist.m3u | Trace Urban International | trace-urban-international-hd-1080p.png | Review |
-| International-Playlist.m3u | Traditional TV | traditional-tv-2d093e74ee.png | Review |
 | International-Playlist.m3u | Travel Channel East | travel-channel-east-a06fe1d766760813b344.png | Review |
 | International-Playlist.m3u | Tropical Moon Cumbia TV | tropical-moon-cumbia-tv-720p.png | Review |
 | International-Playlist.m3u | True History | true-history-us.png | Review |
