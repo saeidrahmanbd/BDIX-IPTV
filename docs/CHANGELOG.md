@@ -5,26 +5,36 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-12-14 — `IPTV-Playlist.m3u`
+### 2026-12-15 — `IPTV-Playlist.m3u`
 
-- New channel identities: **0**
+- New channel identities: **4**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- Stream URLs added / removed: **5 / 1**
 - Backup URL updates: **0**
-- Logo reference changes: **1**
-- Replaced channel identities: **0**
+- Logo reference changes: **0**
+- Replaced channel identities: **1**
 - Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- Cinemax (United States) West
+- Cinemax 2
+- Qmusic
+- Telecine Cult
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-14 — `International-Playlist.m3u`
+### 2026-12-15 — `International-Playlist.m3u`
 
-- New channel identities: **0**
+- New channel identities: **2**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- Stream URLs added / removed: **2 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **4**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- Farra Play (576p)
+- LibelulaChile TV (720p)
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
