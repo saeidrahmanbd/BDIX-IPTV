@@ -1,7 +1,7 @@
 # Third-stage verification: 53 flagged stream entries
 
-- Generated UTC: 2026-12-15T08:15:36.237913+00:00
-- Playlist blob SHA: 52283f9175deecc332ca4f5c4543cdadbf024bb2
+- Generated UTC: 2026-12-15T08:36:47.255561+00:00
+- Playlist blob SHA: e40d5d49f65ff7de57187821f48471b80072f73c
 - Entries verified: **37**
 - Pair comparisons: **23**
 
@@ -20,17 +20,17 @@
 | beIN SPORTS XTRA | https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8 | https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8 | 20 | False | True | False | Strong duplicate evidence — identical manifest bytes |
 | beIN SPORTS XTRA | https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8 | https://bein-xtra-bein.amagi.tv/playlist.m3u8 | 20 | False | True | False | Strong duplicate evidence — identical manifest bytes |
 | beIN SPORTS XTRA | https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8 | https://bein-xtra-bein.amagi.tv/playlist.m3u8 | 20 | False | True | False | Strong duplicate evidence — identical manifest bytes |
-| Channel S UK | https://app.ncare.live/{opaque}/chsukoff.stream/live-orgin/chsukoff.stream/chunks.m3u8 | https://app.ncare.live/{opaque}/chsukoff.stream/playlist.m3u8 | 3 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
+| Channel S UK | https://app.ncare.live/{opaque}/chsukoff.stream/live-orgin/chsukoff.stream/chunks.m3u8 | https://app.ncare.live/{opaque}/chsukoff.stream/playlist.m3u8 | 4 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | Cricket Gold | https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8 | https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8 | 24 | False | True | False | Strong duplicate evidence — identical manifest bytes |
 | Epic Music | https://cc-3cyxq80qusspd.akamaized.net/v1/master/{opaque}/cc-3cyxq80qusspd/playlist.m3u8 | https://jmp2.uk/stvp-IN8000196E | 11 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | G TV | https://app.ncare.live/live-orgin/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8 | https://app.ncare.live/live-orgin/gazibdz.stream/playlist.m3u8 | 4 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | Islamic TV | http://app24.jagobd.com.bd/{opaque}/islamictvbd.stream/index.m3u8 | https://app24.jagobd.com.bd/{opaque}/islamictvbd.stream/index.m3u8 | 3 | False | True | False | Strong duplicate evidence — identical manifest bytes |
-| Jago News 24 | https://app.ncare.live/live-orgin/jagonews24.stream/live-orgin/jagonews24.stream/chunks.m3u8 | https://app.ncare.live/{opaque}/jagonews24.stream/playlist.m3u8 | 2 | False | False | False | Possible overlap; insufficient to conclude |
-| Music Bangla | http://app24.jagobd.com.bd/{opaque}/musicbangla2025.stream/playlist.m3u8 | https://app24.jagobd.com.bd/{opaque}/musicbangla2025.stream/playlist.m3u8 | 1 | False | True | False | Strong duplicate evidence — identical manifest bytes |
+| Jago News 24 | https://app.ncare.live/live-orgin/jagonews24.stream/live-orgin/jagonews24.stream/chunks.m3u8 | https://app.ncare.live/{opaque}/jagonews24.stream/playlist.m3u8 | 3 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | NH BollyFlix | https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/{opaque}/cc-r5hupcym5oehh/{opaque}/0.m3u8 | https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/{opaque}/cc-r5hupcym5oehh/{opaque}/0.m3u8 | 10 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | NH BollyFlix | https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/{opaque}/cc-r5hupcym5oehh/{opaque}/0.m3u8 | https://jmp2.uk/stvp-IN46000140Q | 9 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | NH BollyFlix | https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/{opaque}/cc-r5hupcym5oehh/{opaque}/0.m3u8 | https://jmp2.uk/stvp-IN46000140Q | 9 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
-| Peace TV English | http://dzkyvlfyge.erbvr.com/PeaceTvEnglish/tracks-v3a1/mono.m3u8 | https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8 | 4 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
+| NH BollyRaga | https://cc-up9j649x4thrj.akamaized.net/v1/manifest/{opaque}/cc-up9j649x4thrj/{opaque}/0.m3u8 | https://jmp2.uk/stvp-IN460001373 | 10 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
+| Peace TV English | http://dzkyvlfyge.erbvr.com/PeaceTvEnglish/tracks-v3a1/mono.m3u8 | https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8 | 2 | False | False | False | Possible overlap; insufficient to conclude |
 | Pitaara | https://d3i5c1nmken8bh.cloudfront.net/Live/{redacted}/{redacted} | https://pitaara-lg.vgcdn.net/v1/vglive-sk-326599/playlist.m3u8 | 20 | True | True | False | Strong duplicate evidence — identical manifest bytes |
 | Pitaara Comedy | https://janya-pitaaralive.akamaized.net/ptnr-monitoring/v1/vglive-sk-217489/live/{redacted}/{redacted} | https://pitaara-lg.vgcdn.net/v1/vglive-sk-217489/playlist.m3u8 | 4 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
 | R Plus Gold | https://stream.ottlive.co.in/rplusgold/index.m3u8 | https://vglivessai.akamaized.net/sg/v1/manifest/{opaque}/{opaque}/{opaque}/0.m3u8 | 4 | False | False | False | Strong duplicate evidence — matching segment fingerprints |
@@ -50,7 +50,7 @@
 | beIN SPORTS XTRA | https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8 | 200 | 0 | master | 20 |  |
 | beIN SPORTS XTRA | https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8 | 200 | 0 | master | 20 |  |
 | beIN SPORTS XTRA | https://bein-xtra-bein.amagi.tv/playlist.m3u8 | 200 | 0 | master | 20 |  |
-| Channel S UK | https://app.ncare.live/{opaque}/chsukoff.stream/live-orgin/chsukoff.stream/chunks.m3u8 | 200 | 0 | media | 3 |  |
+| Channel S UK | https://app.ncare.live/{opaque}/chsukoff.stream/live-orgin/chsukoff.stream/chunks.m3u8 | 200 | 0 | media | 4 |  |
 | Channel S UK | https://app.ncare.live/{opaque}/chsukoff.stream/playlist.m3u8 | 200 | 0 | master | 4 |  |
 | Cricket Gold | https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8 | 200 | 0 | master | 24 |  |
 | Cricket Gold | https://streams2.sofast.tv/scheduler/scheduleMaster/418.m3u8 | 200 | 0 | master | 24 |  |
@@ -60,20 +60,20 @@
 | G TV | https://app.ncare.live/live-orgin/gazibdz.stream/playlist.m3u8 | 200 | 0 | master | 4 |  |
 | Islamic TV | http://app24.jagobd.com.bd/{opaque}/islamictvbd.stream/index.m3u8 | 200 | 0 | master | 4 |  |
 | Islamic TV | https://app24.jagobd.com.bd/{opaque}/islamictvbd.stream/index.m3u8 | 200 | 0 | master | 4 |  |
-| Jago News 24 | https://app.ncare.live/live-orgin/jagonews24.stream/live-orgin/jagonews24.stream/chunks.m3u8 | 200 | 0 | media | 4 |  |
-| Jago News 24 | https://app.ncare.live/{opaque}/jagonews24.stream/playlist.m3u8 | 200 | 0 | master | 3 |  |
-| Music Bangla | http://app24.jagobd.com.bd/{opaque}/musicbangla2025.stream/playlist.m3u8 | 200 | 0 | master | 3 |  |
-| Music Bangla | https://app24.jagobd.com.bd/{opaque}/musicbangla2025.stream/playlist.m3u8 | 200 | 0 | master | 4 |  |
+| Jago News 24 | https://app.ncare.live/live-orgin/jagonews24.stream/live-orgin/jagonews24.stream/chunks.m3u8 | 200 | 0 | media | 3 |  |
+| Jago News 24 | https://app.ncare.live/{opaque}/jagonews24.stream/playlist.m3u8 | 200 | 0 | master | 4 |  |
 | NH BollyFlix | https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/{opaque}/cc-r5hupcym5oehh/{opaque}/0.m3u8 | 200 | 0 | media | 10 |  |
 | NH BollyFlix | https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/{opaque}/cc-r5hupcym5oehh/{opaque}/0.m3u8 | 200 | 0 | media | 10 |  |
 | NH BollyFlix | https://jmp2.uk/stvp-IN46000140Q | 200 | 2 | master | 20 |  |
+| NH BollyRaga | https://cc-up9j649x4thrj.akamaized.net/v1/manifest/{opaque}/cc-up9j649x4thrj/{opaque}/0.m3u8 | 200 | 0 | media | 10 |  |
+| NH BollyRaga | https://jmp2.uk/stvp-IN460001373 | 200 | 2 | master | 20 |  |
 | Peace TV English | http://dzkyvlfyge.erbvr.com/PeaceTvEnglish/tracks-v3a1/mono.m3u8 | 200 | 1 | media | 4 |  |
-| Peace TV English | https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8 | 200 | 1 | master | 8 |  |
+| Peace TV English | https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8 | 200 | 1 | master | 7 |  |
 | Pitaara | https://d3i5c1nmken8bh.cloudfront.net/Live/{redacted}/{redacted} | 200 | 0 | master | 20 |  |
 | Pitaara | https://pitaara-lg.vgcdn.net/v1/vglive-sk-326599/playlist.m3u8 | 200 | 1 | master | 20 |  |
 | Pitaara Comedy | https://janya-pitaaralive.akamaized.net/ptnr-monitoring/v1/vglive-sk-217489/live/{redacted}/{redacted} | 200 | 0 | media | 4 |  |
 | Pitaara Comedy | https://pitaara-lg.vgcdn.net/v1/vglive-sk-217489/playlist.m3u8 | 200 | 0 | master | 8 |  |
-| R Plus Gold | https://stream.ottlive.co.in/rplusgold/index.m3u8 | 200 | 0 | master | 8 |  |
+| R Plus Gold | https://stream.ottlive.co.in/rplusgold/index.m3u8 | 200 | 0 | master | 7 |  |
 | R Plus Gold | https://vglivessai.akamaized.net/sg/v1/manifest/{opaque}/{opaque}/{opaque}/0.m3u8 | 200 | 1 | media | 4 |  |
 | Ten Sports | https://live.incableinternet.com/ten-sports/master.m3u8 | 200 | 0 | master | 24 |  |
 | Ten Sports | https://live.msnetworks.net/ten-sports/master.m3u8 | 200 | 0 | master | 24 |  |
