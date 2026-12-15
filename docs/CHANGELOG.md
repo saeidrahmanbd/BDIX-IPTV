@@ -7,19 +7,25 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-12-15 — `IPTV-Playlist.m3u`
 
-- New channel identities: **4**
+- New channel identities: **23**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **5 / 1**
+- Stream URLs added / removed: **25 / 2**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
-- Replaced channel identities: **1**
+- Replaced channel identities: **2**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- Cinemax (United States) West
-- Cinemax 2
-- Qmusic
-- Telecine Cult
+- 30A Golf Kingdom
+- Eurosport 1 Hungary
+- FloHockey
+- FloRacing
+- Trace Sports Stars
+- BIZ Cinema
+- CCTV-15
+- Cine Nanar
+- Cine Romantico
+- Cine Western (France)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-15 — `International-Playlist.m3u`
