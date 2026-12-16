@@ -292,7 +292,9 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         ):
             self.assertNotIn(redundant_source, epg)
         self.assertIn("needs.daily_guard.outputs.should_run == 'true'", epg)
-        self.assertIn("github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'", epg)
+        self.assertIn("github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success'", epg)
+        self.assertIn("!startsWith(github.event.head_commit.message, '[master-audit]')", epg)
+        self.assertIn("!startsWith(github.event.head_commit.message, 'Run IPTV playlist maintenance')", epg)
 
     def test_international_health_reconciles_country_threshold_after_stream_actions(self):
         workflow = (ROOT / ".github" / "workflows" / "international-stream-health.yml").read_text(encoding="utf-8")
