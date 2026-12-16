@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-12-16T12:02:25+00:00**
+Generated: **2026-12-16T12:19:50+00:00**
 IPTV-Playlist.m3u SHA-256: **01fa58dc06cd4c408574b69b989fadb18804dc1ee1dc7123eb4075381ce5f497**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1645 |
-| Reachable | 1410 |
-| Failed this check | 235 |
+| Reachable | 1400 |
+| Failed this check | 245 |
 | Persistent failures (3+ consecutive) | 73 |
 
 ### Persistent failures
@@ -72,7 +72,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Jalsha Movies** — Review — consecutive failed days: **6** — HTTP 404
 - **Jamuna TV** — Review — consecutive failed days: **8** — HTTP 404
 - **Kalika TV** — Review — consecutive failed days: **12** — HTTP 404
-- **Kerala Today TV** — Review — consecutive failed days: **3** — 206
+- **Kerala Today TV** — Review — consecutive failed days: **3** — HTTP 404
 - **Maasranga TV** — Review — consecutive failed days: **8** — HTTP 404
 - **Maasranga TV** — Review — consecutive failed days: **8** — HTTP 404
 - **Marquee Sports Network** — Review — consecutive failed days: **8** — HTTP 404
