@@ -221,16 +221,16 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             ],
         )
 
-    def test_salam_bangla_is_held_in_review_until_islamic_identity_is_verified(self):
+    def test_verified_salam_bangla_remains_in_religious_with_primary_number(self):
         rows = guard.records(Path(__file__).resolve().parents[1] / "IPTV-Playlist.m3u")
         salam = [row for row in rows if row["name"] == "Salam Bangla"]
         self.assertEqual(len(salam), 1)
-        self.assertEqual(salam[0]["group"], "Review")
-        self.assertFalse(salam[0].get("number"))
+        self.assertEqual(salam[0]["group"], "Religious")
+        self.assertTrue(salam[0].get("number"))
 
-    def test_unverified_salam_bangla_can_move_to_review(self):
-        self.run_guard(
-            [("Religious", "Salam Bangla", "http://115.187.41.216:8080/hls/salambangla/index.m3u8", "449", "SalamBangla.in")],
+    def test_verified_salam_bangla_cannot_be_quarantined_to_review(self):
+        self.assert_guard_blocks(
+            [("Religious", "Salam Bangla", "http://115.187.41.216:8080/hls/salambangla/index.m3u8", "994", "SalamBangla.in")],
             [("Review", "Salam Bangla", "http://115.187.41.216:8080/hls/salambangla/index.m3u8", "", "SalamBangla.in")],
         )
 

@@ -51,7 +51,6 @@ EPG_ALIASES = {
     "TravelxpEnglish.us": ["Travelxp.uk"],
     "WildFlixHindi.in": ["IN460000585"],
     "WorldWarTV.us": ["WorldWarTV.uk"],
-    "custom.moviesphereau": ["Moviesphere.au"],
     "MTV.in@SD": ["MTV.in", "jtv248", "248"],
     "DDNational.in@SD": ["DD.National.in", "DDNational.in", "577110", "158252", "158253", "ts1218", "ts191", "LIVETV_LIVETVCHANNEL_DD_NATIONAL", "LIVETV_LIVETVCHANNEL_DD_NATIONAL_HD", "jtv202", "202"],
     "DangalTV.in@SD": ["DANGAL.in", "Dangal.in", "576965", "142771", "LIVETV_LIVETVCHANNEL_DANGAL", "jtv701", "701"],
