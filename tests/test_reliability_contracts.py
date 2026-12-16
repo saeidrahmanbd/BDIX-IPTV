@@ -58,6 +58,25 @@ class ReliabilityFoundationTests(unittest.TestCase):
             with self.subTest(workflow=item["id"]):
                 top_level = source.split("\njobs:", 1)[0]
                 writer_jobs = source.split("\njobs:", 1)[1]
+                if item["id"] == "iptv_playlist_maintenance":
+                    # Maintenance keeps its writer lock on the mutating job only;
+                    # read-only dashboard recovery must not occupy the shared queue.
+                    self.assertNotIn("concurrency:", top_level)
+                    maintain = re.search(
+                        r"(?ms)^  maintain:\\n(.*?)(?=^  [A-Za-z0-9_-]+:\\n|\\Z)",
+                        writer_jobs,
+                    )
+                    self.assertIsNotNone(maintain)
+                    self.assertIn("group: iptv-playlist-main-writer-v5", maintain.group(1))
+                    self.assertIn("cancel-in-progress: false", maintain.group(1))
+                    self.assertIn("queue: max", maintain.group(1))
+                    recovery = re.search(
+                        r"(?ms)^  dashboard_recovery:\\n(.*?)(?=^  [A-Za-z0-9_-]+:\\n|\\Z)",
+                        writer_jobs,
+                    )
+                    if recovery:
+                        self.assertNotIn("iptv-playlist-main-writer-v5", recovery.group(1))
+                    continue
                 self.assertIn("concurrency:", top_level)
                 if item["id"] == "epg_refresh":
                     # EPG publishes only XMLTV/reports and validates playlist fingerprints
