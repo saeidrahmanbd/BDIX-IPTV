@@ -22,6 +22,17 @@ class CountryVerificationTests(unittest.TestCase):
         self.assertEqual((verdict.country, verdict.basis), ("PK", "id"))
         self.assertFalse(cv.verify_country({"tvg-id": "ARYMusic.pk"}, "ARY Music", feed_country="IN").ok)
 
+    def test_amar_bangla_legacy_provider_id_is_verified_as_indian(self):
+        attrs = {
+            "tvg-id": "amarbangla.bd",
+            "channel-id": "amarbangla.bd",
+            "tvg-country": "IN",
+        }
+        verdict = cv.verify_country(attrs, "Amar Bangla Ind", feed_country="IN")
+        self.assertEqual((verdict.country, verdict.basis), ("IN", "curated-exact-id-override"))
+        self.assertFalse(cv.verify_country(attrs, "Different Channel", feed_country="IN").ok)
+        self.assertFalse(cv.verify_country(attrs, "Amar Bangla Ind", feed_country="BD").ok)
+
     def test_prime_tv_custom_id_is_verified_as_indian(self):
         a = {
             "tvg-id": "custom.tentvprime",
@@ -41,6 +52,7 @@ class CountryVerificationTests(unittest.TestCase):
             "JTV Bangla": ("JTVBangla.in@SD", "IN", "Indian Bangla"),
             # Owner-confirmed Indian Bengali channel; retain in its permanent primary group.
             "Prime TV": ("custom.tentvprime", "IN", "Indian Bangla"),
+            "Amar Bangla Ind": ("amarbangla.bd", "IN", "Indian Bangla"),
             "Jalsha Bangla BD": ("JalshaBanglaBD.bd", "BD", "Bangladesh"),  # Current maintained BD primary feed.
         }
         for channel, (channel_id, country, group) in expected.items():
@@ -57,7 +69,13 @@ class CountryVerificationTests(unittest.TestCase):
     def test_primary_country_and_indian_bangla_group_consistency(self):
         root = Path(__file__).resolve().parent.parent
         # Explicitly regionalized UK feed; the broadcaster has a UK edition.
-        feed_country_exceptions = {"GTCPunjabi.in@UK": "GB", "YRFMusic.in@Nepal": "NP"}
+        # Amar Bangla's legacy provider ID retains a .bd suffix, but its exact
+        # channel identity is independently verified as an Indian Bengali service.
+        feed_country_exceptions = {
+            "GTCPunjabi.in@UK": "GB",
+            "YRFMusic.in@Nepal": "NP",
+            "amarbangla.bd": "IN",
+        }
         for playlist in ("IPTV-Playlist.m3u", "International-Playlist.m3u"):
             for line in (root / playlist).read_text(encoding="utf-8").splitlines():
                 if not line.startswith("#EXTINF:"):
