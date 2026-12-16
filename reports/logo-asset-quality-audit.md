@@ -1,31 +1,31 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-16T05:31:55+00:00**
+Generated: **2026-12-16T05:37:04+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **ccc3227a8acd6400d7147842c58d53850de17b5e49f21f15ec659581db4abc64**
-- International-Playlist.m3u SHA-256: **d28a232e9aca2e49e19ae76eee16b28e3b8547d3bf08c3f70fc5ceff35c7e025**
+- IPTV-Playlist.m3u SHA-256: **01fa58dc06cd4c408574b69b989fadb18804dc1ee1dc7123eb4075381ce5f497**
+- International-Playlist.m3u SHA-256: **c661dfe306427497c8cf0bb50b4ac3cabf67b8bcacea3e130e433fd13afc089b**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **1**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
-- Raster/SVG assets with short side under 64 px: **167**
+- Raster/SVG assets with short side under 64 px: **170**
 - Exact-byte duplicate asset clusters: **771**
-- Playlist references whose asset stem differs from the normalized channel name: **2081**
-- Unreferenced image assets immediately inside logos/: **1018** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2094**
+- Unreferenced image assets immediately inside logos/: **1017** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| memorias-del-corazon-0e5012525307561e4e18.png | PNG | PNG | 704×395 | 571×320 | downscaled, re-encoded/compressed |
 
 ## Remaining extension mismatches
 
@@ -73,6 +73,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | cbs-news.png | 16×16 | no |
 | cdn-deportes-dc6a48f41c.png | 512×57 | no |
 | cine-romantico-720p.png | 200×53 | yes |
+| cinema-1-d29a4b9447337b1c810f.png | 167×46 | no |
+| cinema-2-be6b795dabc7517bdb76.png | 173×46 | no |
 | cinemaworld-720p.png | 428×60 | no |
 | cinemaworld-vietnam-63a787bdacac567262e7.png | 428×60 | yes |
 | comedy-tadka-4e70c883d7eefbe854f0.png | 314×41 | yes |
@@ -172,6 +174,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | sport-4-19a83fa7a4.png | 329×60 | no |
 | sports-grid.png | 141×42 | yes |
 | sportsgrid-bb9303e31f.png | 141×42 | no |
+| star-movies-middle-east-365e6bc34ae927c48567.png | 151×52 | no |
 | stingray-holiday-hits.png | 110×40 | yes |
 | ten-cricket.png | 132×32 | yes |
 | the-islamic-network-tin-tv-38993d50c3f58ec7219a.png | 71×62 | yes |
@@ -400,9 +403,9 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/cinemaworld-720p.png, logos/cinemaworld-vietnam-63a787bdacac567262e7.png, logos/international/cinemaworld-720p.png
 - logos/cinemax-2-central-europe.png, logos/cinemax-2.png, logos/international/cinemax-2-central-europe.png, logos/international/cinemax-2.png
 - logos/cinemax-asia-hd-1080p.png, logos/international/cinemax-asia-720p-geo-blocked.png, logos/international/cinemax-asia-hd-1080p.png
+- logos/cinemax-brazil-fcb28c1c04a19e784534.png, logos/cinemax-latin-america-720p.png, logos/international/cinemax-latin-america-720p.png
 - logos/cinemax-central-europe.png, logos/cinemax-czech-republic.png, logos/cinemax-united-states-west-720p.png, logos/international/cinemax-central-europe.png, logos/international/cinemax-czech-republic.png, logos/international/cinemax-united-states-west-720p.png
 - logos/cinemax-classics-1080p.png, logos/international/cinemax-classics-1080p.png
-- logos/cinemax-latin-america-720p.png, logos/international/cinemax-latin-america-720p.png
 - logos/cinestar-1-bulgaria.png, logos/international/cinestar-1-bulgaria.png
 - logos/cinestar-action-bulgaria.png, logos/international/cinestar-action-bulgaria.png
 - logos/cinevault-80s-720p.png, logos/international/cinevault-80s-720p.png
@@ -556,10 +559,10 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/hallmark-mystery-bdb1e4a1f085435fb2f4.png, logos/international/hallmark-mystery-720p-geo-blocked.png
 - logos/hbo-2-poland-1080p.png, logos/international/hbo-2-poland-1080p.png
 - logos/hbo-asia-sd.png, logos/international/hbo-asia-sd.png
+- logos/hbo-brazil-f7ef5b3f2cd5d724db12.png, logos/hbo-romania-576i-f7ef5b3f2cd5d724db12.png, logos/hbo-united-states-720p.png, logos/international/hbo-united-states-720p.png
 - logos/hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png, logos/hbo-latin-america-e891377a8e.png
 - logos/hbo-hits-asia-hd-1080p.png, logos/international/hbo-hits-asia-hd-1080p.png
-- logos/hbo-mundi-latin-america.png, logos/international/hbo-mundi-latin-america.png
-- logos/hbo-romania-576i-f7ef5b3f2cd5d724db12.png, logos/hbo-united-states-720p.png, logos/international/hbo-united-states-720p.png
+- logos/hbo-mundi-973615502094b80eac18.png, logos/hbo-mundi-latin-america.png, logos/international/hbo-mundi-latin-america.png
 - logos/hbo-signature-asia-hd-1080p.png, logos/international/hbo-signature-asia-hd-1080p.png
 - logos/hbo-xtreme-latin-america.png, logos/international/hbo-xtreme-latin-america.png
 - logos/hero.png, logos/international/hero-720p-not-24-7.png, logos/international/hero.png
@@ -1554,6 +1557,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
+| IPTV-Playlist.m3u | NM Media Channel HD (1080p) [Not 24/7] | nm-media-channel-adf4a8ecc0dbe61589c3.png | New Channels |
+| IPTV-Playlist.m3u | Zodiak TV (1080p) | zodiak-tv.png | New Channels |
 | IPTV-Playlist.m3u | A-Plus TV | a-plus-tv.png | Review |
 | IPTV-Playlist.m3u | Al Wafa Tarim TV | al-wafa-tarim-tv-1751aa129e150565dedc.png | Review |
 | IPTV-Playlist.m3u | AMN TV | amn-tv.png | Review |
@@ -3065,12 +3070,20 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | beIN Movies 4 Family (720p) | bein-movies-4-family-3bcedc6c94cc3fcd2823.png | New Channels |
 | International-Playlist.m3u | Busuioc TV (1080p) | busuioc-tv-22566afff171bef8190a.png | New Channels |
 | International-Playlist.m3u | Celeb TV UK (1080p) | celeb-tv-uk-12cb2a94c10df05c4119.png | New Channels |
+| International-Playlist.m3u | Cinema 1 (540p) | cinema-1-d29a4b9447337b1c810f.png | New Channels |
+| International-Playlist.m3u | Cinema 2 (540p) | cinema-2-be6b795dabc7517bdb76.png | New Channels |
+| International-Playlist.m3u | Cinemax (Brazil) (720p) | cinemax-brazil-fcb28c1c04a19e784534.png | New Channels |
 | International-Playlist.m3u | Clubland TV (576i) | clubland-tv-576i-2d6f410c0f8b839972c7.png | New Channels |
 | International-Playlist.m3u | CTV (India) (1080p) | ctv-india-962e9951b95522be8f59.png | New Channels |
 | International-Playlist.m3u | Farra Play (576p) | farra-play-576p.png | New Channels |
+| International-Playlist.m3u | HBO 2 (Brazil) (720p) | hbo-2-brazil-ce01cee671720b3009e5.png | New Channels |
 | International-Playlist.m3u | HBO 2 Central Europe HD (1080p) [Geo-blocked] | hbo-2-central-europe-hd-1080p-geo-blocked-ffbdb056d7511d30d004.png | New Channels |
 | International-Playlist.m3u | HBO 3 Central Europe HD (1080p) [Geo-blocked] | hbo-3-central-europe-hd-1080p-geo-blocked-f9f96cec292020cfa7b9.png | New Channels |
+| International-Playlist.m3u | HBO (Brazil) HD (720p) | hbo-brazil-f7ef5b3f2cd5d724db12.png | New Channels |
 | International-Playlist.m3u | HBO Central Europe HD (1080p) [Geo-blocked] | hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png | New Channels |
+| International-Playlist.m3u | HBO Mundi (720p) | hbo-mundi-973615502094b80eac18.png | New Channels |
+| International-Playlist.m3u | HBO Pop (720p) | hbo-pop-d6528beac08081f59222.png | New Channels |
+| International-Playlist.m3u | HEi Now (1080p) | hei-now-10360941af.png | New Channels |
 | International-Playlist.m3u | iHypnosis TV (360p) | ihypnosis-tv-bfc59eddc7a2ceaadcde.png | New Channels |
 | International-Playlist.m3u | Karaoke Channel | karaoke-channel-fc8d0a4ac46513a101ab.png | New Channels |
 | International-Playlist.m3u | Kinoman (576p) | kinoman-93efa0de1ebfafffddac.png | New Channels |
@@ -3078,10 +3091,13 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | LaPuraCrema Television (1080p) | lapuracrema-television.png | New Channels |
 | International-Playlist.m3u | LibelulaChile TV (720p) | libelulachile-tv-0057ba00751706c8d7dc.png | New Channels |
 | International-Playlist.m3u | Maimon TV Canal 3 (720p) [Not 24/7] | maimon-tv-canal-3-022efdea1e.png | New Channels |
+| International-Playlist.m3u | Mas Network Television (720p) | mas-network-television-1c7b0c628c967018b361.png | New Channels |
 | International-Playlist.m3u | MBC Max (1080p) | mbc-max-28093ba22efa2d3a6cc4.png | New Channels |
+| International-Playlist.m3u | Memorias del Corazon (1080p) | memorias-del-corazon-0e5012525307561e4e18.png | New Channels |
 | International-Playlist.m3u | Memorias TV Film (1080p) | memorias-tv-film-e792e655d52e18e1df61.png | New Channels |
 | International-Playlist.m3u | Novosilky TV (720p) | novosilky-tv-6ef61fba74ca9ed61df5.png | New Channels |
 | International-Playlist.m3u | Riah TV (720p) | riah-tv-3b5347a71a23317d2ec6.png | New Channels |
+| International-Playlist.m3u | Star Movies Middle East (720p) | star-movies-middle-east-365e6bc34ae927c48567.png | New Channels |
 | International-Playlist.m3u | Cinemax Asia [ ] | cinemax-asia-hd-1080p.png | New Backups |
 
 ## Policy

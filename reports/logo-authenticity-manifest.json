@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T05:33:45.124303+00:00",
+  "generated_at_utc": "2026-12-16T05:37:21.979331+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,12 +11,12 @@
     "International-Playlist.m3u": 4123
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "ccc3227a8acd6400d7147842c58d53850de17b5e49f21f15ec659581db4abc64",
-    "International-Playlist.m3u": "d28a232e9aca2e49e19ae76eee16b28e3b8547d3bf08c3f70fc5ceff35c7e025"
+    "IPTV-Playlist.m3u": "01fa58dc06cd4c408574b69b989fadb18804dc1ee1dc7123eb4075381ce5f497",
+    "International-Playlist.m3u": "c661dfe306427497c8cf0bb50b4ac3cabf67b8bcacea3e130e433fd13afc089b"
   },
   "status_counts": {
-    "needs_review": 4743,
-    "third_party_verified": 1025
+    "needs_review": 4732,
+    "third_party_verified": 1036
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
@@ -24,8 +24,8 @@
       "third_party_verified": 84
     },
     "International-Playlist.m3u": {
-      "needs_review": 3182,
-      "third_party_verified": 941
+      "needs_review": 3171,
+      "third_party_verified": 952
     }
   },
   "entry_count": 5768,
@@ -18548,7 +18548,7 @@
       "channel_name": "NM Media Channel HD (1080p) [Not 24/7]",
       "tvg_id": "NMMediaChannelHD.in@SD",
       "channel_id": "",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nm-media-channel-adf4a8ecc0dbe61589c3.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -18561,7 +18561,7 @@
       "channel_name": "Zodiak TV (1080p)",
       "tvg_id": "ZodiakTV.in@SD",
       "channel_id": "",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zodiak-tv.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -74370,11 +74370,11 @@
       "channel_name": "Cinema 1 (540p)",
       "tvg_id": "Cinema1.ae@SD",
       "channel_id": "Cinema1.ae@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinema-1-d29a4b9447337b1c810f.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/qvfmqE1.png",
+      "reason": "IPTV-org exact ID: Cinema1.ae IPTV-org public logo dataset Source page: https://i.imgur.com/qvfmqE1.png",
       "registry_conflict": ""
     },
     {
@@ -74383,11 +74383,11 @@
       "channel_name": "Cinema 2 (540p)",
       "tvg_id": "Cinema2.ae@SD",
       "channel_id": "Cinema2.ae@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinema-2-be6b795dabc7517bdb76.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/rOvgTZf.png",
+      "reason": "IPTV-org exact ID: Cinema2.ae IPTV-org public logo dataset Source page: https://i.imgur.com/rOvgTZf.png",
       "registry_conflict": ""
     },
     {
@@ -74409,11 +74409,11 @@
       "channel_name": "Cinemax (Brazil) (720p)",
       "tvg_id": "Cinemax.br@SD",
       "channel_id": "Cinemax.br@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinemax-brazil-fcb28c1c04a19e784534.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/cZWoJWD.png",
+      "reason": "IPTV-org exact ID: Cinemax.br IPTV-org public logo dataset Source page: https://i.imgur.com/cZWoJWD.png",
       "registry_conflict": ""
     },
     {
@@ -74474,11 +74474,11 @@
       "channel_name": "FreeTV Movies 10 Stars",
       "tvg_id": "FreeTVMovies10Stars.il@SD",
       "channel_id": "FreeTVMovies10Stars.il@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/freetv-movies-10-stars-f8cc903ebf4925faa333.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png",
+      "reason": "IPTV-org exact ID: FreeTVMovies10Stars.il IPTV-org public logo dataset Source page: https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png",
       "registry_conflict": ""
     },
     {
@@ -74500,11 +74500,11 @@
       "channel_name": "HBO 2 (Brazil) (720p)",
       "tvg_id": "HBO2.br@SD",
       "channel_id": "HBO2.br@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2-brazil-ce01cee671720b3009e5.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
+      "reason": "IPTV-org exact ID: HBO2.br IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
       "registry_conflict": ""
     },
     {
@@ -74539,11 +74539,11 @@
       "channel_name": "HBO (Brazil) HD (720p)",
       "tvg_id": "HBO.br@HD",
       "channel_id": "HBO.br@HD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-brazil-f7ef5b3f2cd5d724db12.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+      "reason": "IPTV-org exact ID: HBO.br IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
       "registry_conflict": ""
     },
     {
@@ -74565,11 +74565,11 @@
       "channel_name": "HBO Mundi (720p)",
       "tvg_id": "HBOMundi.br@SD",
       "channel_id": "HBOMundi.br@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-mundi-973615502094b80eac18.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png",
+      "reason": "IPTV-org exact ID: HBOMundi.br IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png",
       "registry_conflict": ""
     },
     {
@@ -74578,11 +74578,11 @@
       "channel_name": "HBO Pop (720p)",
       "tvg_id": "HBOPop.br@SD",
       "channel_id": "HBOPop.br@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-pop-d6528beac08081f59222.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png",
+      "reason": "IPTV-org exact ID: HBOPop.br IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png",
       "registry_conflict": ""
     },
     {
@@ -74591,7 +74591,7 @@
       "channel_name": "HEi Now (1080p)",
       "tvg_id": "HEiNow.py@SD",
       "channel_id": "HEiNow.py@SD",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hei-now-10360941af.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -74708,11 +74708,11 @@
       "channel_name": "Mas Network Television (720p)",
       "tvg_id": "MasNetworkTelevision.ve@SD",
       "channel_id": "MasNetworkTelevision.ve@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mas-network-television-1c7b0c628c967018b361.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: MasNetworkTelevision.ve IPTV-org public logo dataset Source page: https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg",
       "registry_conflict": ""
     },
     {
@@ -74734,11 +74734,11 @@
       "channel_name": "Memorias del Corazon (1080p)",
       "tvg_id": "MemoriasdelCorazon.co@SD",
       "channel_id": "MemoriasdelCorazon.co@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/memorias-del-corazon-0e5012525307561e4e18.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/sVLDzzM.png",
+      "reason": "IPTV-org exact ID: MemoriasdelCorazon.co IPTV-org public logo dataset Source page: https://i.imgur.com/sVLDzzM.png",
       "registry_conflict": ""
     },
     {
@@ -74799,11 +74799,11 @@
       "channel_name": "Star Movies Middle East (720p)",
       "tvg_id": "StarMoviesMiddleEast.ae@SD",
       "channel_id": "StarMoviesMiddleEast.ae@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-movies-middle-east-365e6bc34ae927c48567.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/JhT3k6R.png",
+      "reason": "IPTV-org exact ID: StarMoviesMiddleEast.ae IPTV-org public logo dataset Source page: https://i.imgur.com/JhT3k6R.png",
       "registry_conflict": ""
     },
     {
@@ -74877,7 +74877,7 @@
       "channel_name": "Cinemax Asia [ ]",
       "tvg_id": "CinemaxAsia.sg@HD",
       "channel_id": "CinemaxAsia.sg@HD",
-      "logo": "logos/cinemax-asia-hd-1080p.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinemax-asia-hd-1080p.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",

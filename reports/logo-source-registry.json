@@ -6168,5 +6168,60 @@
     "status": "third_party_verified",
     "source_url": "https://libelulachile.cl/logoTV.png",
     "notes": "IPTV-org exact ID: LibelulaChileTV.cl IPTV-org public logo dataset Source page: https://libelulachile.cl/logoTV.png"
+  },
+  "International-Playlist.m3u|Cinema1.ae@SD|Cinema 1 (540p)|logos/cinema-1-d29a4b9447337b1c810f.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/qvfmqE1.png",
+    "notes": "IPTV-org exact ID: Cinema1.ae IPTV-org public logo dataset Source page: https://i.imgur.com/qvfmqE1.png"
+  },
+  "International-Playlist.m3u|Cinema2.ae@SD|Cinema 2 (540p)|logos/cinema-2-be6b795dabc7517bdb76.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/rOvgTZf.png",
+    "notes": "IPTV-org exact ID: Cinema2.ae IPTV-org public logo dataset Source page: https://i.imgur.com/rOvgTZf.png"
+  },
+  "International-Playlist.m3u|Cinemax.br@SD|Cinemax (Brazil) (720p)|logos/cinemax-brazil-fcb28c1c04a19e784534.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/cZWoJWD.png",
+    "notes": "IPTV-org exact ID: Cinemax.br IPTV-org public logo dataset Source page: https://i.imgur.com/cZWoJWD.png"
+  },
+  "International-Playlist.m3u|FreeTVMovies10Stars.il@SD|FreeTV Movies 10 Stars|logos/freetv-movies-10-stars-f8cc903ebf4925faa333.png": {
+    "status": "third_party_verified",
+    "source_url": "https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png",
+    "notes": "IPTV-org exact ID: FreeTVMovies10Stars.il IPTV-org public logo dataset Source page: https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png"
+  },
+  "International-Playlist.m3u|HBO2.br@SD|HBO 2 (Brazil) (720p)|logos/hbo-2-brazil-ce01cee671720b3009e5.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
+    "notes": "IPTV-org exact ID: HBO2.br IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png"
+  },
+  "International-Playlist.m3u|HBO.br@HD|HBO (Brazil) HD (720p)|logos/hbo-brazil-f7ef5b3f2cd5d724db12.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+    "notes": "IPTV-org exact ID: HBO.br IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"
+  },
+  "International-Playlist.m3u|HBOMundi.br@SD|HBO Mundi (720p)|logos/hbo-mundi-973615502094b80eac18.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png",
+    "notes": "IPTV-org exact ID: HBOMundi.br IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png"
+  },
+  "International-Playlist.m3u|HBOPop.br@SD|HBO Pop (720p)|logos/hbo-pop-d6528beac08081f59222.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png",
+    "notes": "IPTV-org exact ID: HBOPop.br IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png"
+  },
+  "International-Playlist.m3u|MasNetworkTelevision.ve@SD|Mas Network Television (720p)|logos/mas-network-television-1c7b0c628c967018b361.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg",
+    "notes": "IPTV-org exact ID: MasNetworkTelevision.ve IPTV-org public logo dataset Source page: https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg"
+  },
+  "International-Playlist.m3u|MemoriasdelCorazon.co@SD|Memorias del Corazon (1080p)|logos/memorias-del-corazon-0e5012525307561e4e18.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/sVLDzzM.png",
+    "notes": "IPTV-org exact ID: MemoriasdelCorazon.co IPTV-org public logo dataset Source page: https://i.imgur.com/sVLDzzM.png"
+  },
+  "International-Playlist.m3u|StarMoviesMiddleEast.ae@SD|Star Movies Middle East (720p)|logos/star-movies-middle-east-365e6bc34ae927c48567.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/JhT3k6R.png",
+    "notes": "IPTV-org exact ID: StarMoviesMiddleEast.ae IPTV-org public logo dataset Source page: https://i.imgur.com/JhT3k6R.png"
   }
 }
