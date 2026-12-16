@@ -53,6 +53,19 @@ https://international.example/channel52.m3u8
     assert result["represented_master_count"] == 1
 
 
+def test_review_only_identity_does_not_satisfy_master_primary_parity():
+    master = '''#EXTM3U
+#EXTINF:-1 tvg-id="Example.bd" group-title="Bangladesh",Example Channel
+https://master.example/live.m3u8
+'''
+    international = '''#EXTM3U
+#EXTINF:-1 tvg-id="Example.bd" group-title="Review",Example Channel
+https://review.example/live.m3u8
+'''
+    result = MODULE.audit_parity(master, international)
+    assert result["missing_count"] == 1
+
+
 def test_missing_primary_stream_is_reported_without_rewriting_or_guessing():
     master = '''#EXTM3U
 #EXTINF:-1 tvg-id="missing.id" group-title="Sports",Sports Channel
