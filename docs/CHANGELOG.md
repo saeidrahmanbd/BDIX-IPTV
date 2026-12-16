@@ -5,30 +5,7 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-12-15 — `IPTV-Playlist.m3u`
-
-- New channel identities: **0**
-- Channel identities removed: **18**
-- Stream URLs added / removed: **0 / 18**
-- Backup URL updates: **0**
-- Logo reference changes: **0**
-- Replaced channel identities: **0**
-- Duplicate URL occurrences removed: **0**
-
-Removed channel identities (up to 10):
-- +MaisUm
-- Cinemax (United States) West
-- DanceTV Deep House District
-- DanceTV House Floor
-- DanceTV Techno Warehouse
-- Great Entertainment Television
-- MovieSphere AU
-- MovieSphere UK
-- MyTime Movie (UK)
-- MyTime Movie Network (Brazil)
-
-<!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-15 — `International-Playlist.m3u`
+### 2026-12-16 — `IPTV-Playlist.m3u`
 
 - New channel identities: **2**
 - Channel identities removed: **0**
@@ -39,8 +16,38 @@ Removed channel identities (up to 10):
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- Farra Play (576p)
-- LibelulaChile TV (720p)
+- NM Media Channel HD (1080p) [Not 24/7]
+- Zodiak TV (1080p)
+
+<!-- playlist-changelog:International-Playlist.m3u -->
+### 2026-12-16 — `International-Playlist.m3u`
+
+- New channel identities: **14**
+- Channel identities removed: **5**
+- Stream URLs added / removed: **15 / 11**
+- Backup URL updates: **0**
+- Logo reference changes: **0**
+- Replaced channel identities: **0**
+- Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- BTV Chattogram
+- MNTV (Tamil)
+- Cinema 1 (540p)
+- Cinema 2 (540p)
+- Cinemax (Brazil) (720p)
+- FreeTV Movies 10 Stars
+- HBO 2 (Brazil) (720p)
+- HBO (Brazil) HD (720p)
+- HBO Mundi (720p)
+- HBO Pop (720p)
+
+Removed channel identities (up to 10):
+- Kerala Today TV
+- Real Madrid TV
+- WOW Kidz
+- WOW Kidz Tamil
+- WOW Kidz Telugu
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
