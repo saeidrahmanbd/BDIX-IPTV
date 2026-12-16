@@ -744,20 +744,41 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(reason, "tokenized URL")
 
 
-    def test_existing_indian_kids_remain_allowed_in_curated_playlist(self):
+    def test_existing_indian_kids_keep_playback_review_assignments(self):
         playlist = (Path(__file__).resolve().parents[1] / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
-        expected = ["Disney Channel", "Green Gold TV", "WOW Kidz Hindi", "WOW Kidz Tamil", "WOW Kidz Telugu"]
-        for name in expected:
+        expected_primary = ["Disney Channel", "Green Gold TV"]
+        expected_review = ["WOW Kidz Hindi", "WOW Kidz Tamil", "WOW Kidz Telugu"]
+
+        for name in expected_primary:
             with self.subTest(name=name):
-                self.assertRegex(playlist, rf'tvg-name="{re.escape(name)}".*group-title="Kids"|group-title="Kids".*tvg-name="{re.escape(name)}"')
-                attrs = {"tvg-id": "SampleChannel.in", "tvg-country": "IN", "group-title": "Kids"}
-                self.assertIsNone(prohibited_channel(attrs, name))
-                self.assertIsNone(prohibited_channel(attrs, name, iptv_discovery=True))
+                self.assertRegex(
+                    playlist,
+                    rf'tvg-name="{re.escape(name)}".*group-title="Kids"|group-title="Kids".*tvg-name="{re.escape(name)}"',
+                )
+
+        for name in expected_review:
+            with self.subTest(name=name):
+                rows = [
+                    line for line in playlist.splitlines()
+                    if line.startswith("#EXTINF:") and f'tvg-name="{name}"' in line
+                ]
+                self.assertEqual(len(rows), 1)
+                self.assertIn('group-title="Review"', rows[0])
+                self.assertNotRegex(rows[0], r'tvg-chno="')
+
+        # Genre eligibility does not override the playback gate. These remain
+        # eligible Indian kids identities, but their current streams are held
+        # in Review until playback can be verified.
+        for name in expected_primary + expected_review:
+            attrs = {"tvg-id": "SampleChannel.in", "tvg-country": "IN", "group-title": "Kids"}
+            self.assertIsNone(prohibited_channel(attrs, name))
+            self.assertIsNone(prohibited_channel(attrs, name, iptv_discovery=True))
 
         self.assertRegex(playlist, r'tvg-name="ZB Cartoon".*group-title="Review"|group-title="Review".*tvg-name="ZB Cartoon"')
         attrs = {"tvg-id": "ZBCartoon.in", "tvg-country": "IN", "group-title": "Kids"}
         self.assertIsNone(prohibited_channel(attrs, "ZB Cartoon"))
         self.assertIsNone(prohibited_channel(attrs, "ZB Cartoon", iptv_discovery=True))
+
     def test_bollywood_old_is_consolidated_under_hindi_movie_classic_and_not_rediscovered(self):
         from stream_url_identity import stream_endpoint_family_key
         a = {"tvg-id": "mov.bollywood.old.in", "channel-id": "mov.bollywood.old.in"}
