@@ -39,6 +39,20 @@ https://example.com/new-backup.m3u8
     assert result["missing_count"] == 0
 
 
+def test_same_stable_channel_id_with_alternate_stream_is_represented():
+    master = '''#EXTM3U
+#EXTINF:-1 tvg-id="Channel52.bd" group-title="Bangladesh",Channel 52
+https://master.example/channel52.m3u8
+'''
+    international = '''#EXTM3U
+#EXTINF:-1 tvg-id="Channel52.bd" group-title="Bangladesh",Channel 52
+https://international.example/channel52.m3u8
+'''
+    result = MODULE.audit_parity(master, international)
+    assert result["missing_count"] == 0
+    assert result["represented_master_count"] == 1
+
+
 def test_missing_primary_stream_is_reported_without_rewriting_or_guessing():
     master = '''#EXTM3U
 #EXTINF:-1 tvg-id="missing.id" group-title="Sports",Sports Channel
