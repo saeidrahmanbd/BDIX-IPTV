@@ -208,6 +208,15 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         self.assertLess(attempt.index(normalizer), attempt.index("python scripts/maintenance_helpers.py snapshot-playlist"))
 
 
+    def test_maintenance_writer_lock_is_job_scoped_not_workflow_scoped(self):
+        workflow = WORKFLOW.read_text(encoding="utf-8")
+        header = workflow.split("\non:", 1)[0]
+        self.assertNotIn("\nconcurrency:\n", header)
+        maintain = workflow.split("\n  maintain:\n", 1)[1].split("\n  # Report/dashboard recovery", 1)[0]
+        self.assertIn("group: iptv-playlist-main-writer-v5", maintain)
+        self.assertIn("concurrency:", maintain)
+
+
     def test_owner_curated_main_playlist_has_no_automatic_migration_path(self):
         workflow = WORKFLOW.read_text(encoding="utf-8")
         mutations = workflow[workflow.index("run_mutations() {"):workflow.index("\n          }", workflow.index("run_mutations() {"))]

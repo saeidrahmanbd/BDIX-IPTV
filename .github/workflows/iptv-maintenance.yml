@@ -9,12 +9,8 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 # [post-repair-production-run] 2026-12-03: run maintenance on the corrected main revision.
 # [master-audit] 2026-12-07: rerun full maintenance against the latest protected playlists after discovery-probe repair.
 
-# Coalesce repeated pushes while preserving the active run and newest pending run.
-concurrency:
-  group: iptv-playlist-update-${{ github.ref }}
-  cancel-in-progress: false
-  queue: max
-
+# The maintain job below owns the shared playlist-writer lock.
+# Keep read-only dashboard recovery outside that lock so it cannot delay the next writer.
 on:
   push:
     branches: [main]
