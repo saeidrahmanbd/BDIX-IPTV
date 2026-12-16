@@ -500,7 +500,7 @@ https://d1mgh147xpmgs8.cloudfront.net/DeadlyWomen_GB.m3u8
 https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.cz@SD" tvg-language="und" channel-id="DiscoveryChannel.cz@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-channel-czech-republic-1c5cac427a.png" tvg-country="CZ" group-title="Documentary & Wildlife" tvg-name="Discovery Channel (Czech Republic)",Discovery Channel (Czech Republic)
 http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="DiscoveryChannel.hu@SD" tvg-language="und" channel-id="DiscoveryChannel.hu@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-channel-hungary-6d42cd67796a2a723561.png" tvg-country="HU" group-title="Documentary & Wildlife" tvg-name="Discovery Channel (Hungary)",Discovery Channel (Hungary)
+#EXTINF:-1 tvg-id="DiscoveryChannel.hu@SD" tvg-language="hun" channel-id="DiscoveryChannel.hu@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-channel-hungary-6d42cd67796a2a723561.png" tvg-country="HU" group-title="Documentary & Wildlife" tvg-name="Discovery Channel (Hungary)",Discovery Channel (Hungary)
 http://88.212.7.14/live/discovery_hungary/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.it@SD" tvg-language="und" channel-id="DiscoveryChannel.it@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-channel-italy-bf08bd4c8d.png" tvg-country="IT" group-title="Documentary & Wildlife" tvg-name="Discovery Channel (Italy)",Discovery Channel (Italy)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
@@ -2496,7 +2496,7 @@ https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
 https://vodzong.mjunoon.tv:8087/streamtest/KTN-149/playlist.m3u8
 #EXTINF:-1 tvg-id="MSports.pk@SD" tvg-language="urd" channel-id="MSports.pk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/m-sports.png" tvg-country="PK" group-title="Pakistani" tvg-name="M Sports",M Sports
 https://cdn.rabta.stream/M-Sports/index.m3u8
-#EXTINF:-1 tvg-id="Minimax.pk@SD" tvg-language="und" channel-id="Minimax.pk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/minimax-pakistan-a7981ff0af.png" tvg-country="PK" group-title="Pakistani" tvg-name="Minimax (Pakistan)",Minimax (Pakistan)
+#EXTINF:-1 tvg-id="Minimax.pk@SD" tvg-language="urd" channel-id="Minimax.pk@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/minimax-pakistan-a7981ff0af.png" tvg-country="PK" group-title="Pakistani" tvg-name="Minimax (Pakistan)",Minimax (Pakistan)
 https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
 #EXTINF:-1 tvg-id="PaighanTV.pk@SD" channel-id="PaighanTV.pk@SD" tvg-language="urd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/paighan-tv.png" tvg-country="PK" group-title="Pakistani" tvg-name="Paighan TV",Paighan TV
 https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8

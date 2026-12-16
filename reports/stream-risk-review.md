@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-16T05:19:36+00:00**
-IPTV-Playlist.m3u SHA-256: **4d6ca25b0cfa8c80c02df6dd9d183625f71c683b9e9b61eb6a2e7a0169e551ea**
+Generated: **2026-12-16T05:24:12+00:00**
+IPTV-Playlist.m3u SHA-256: **ccc3227a8acd6400d7147842c58d53850de17b5e49f21f15ec659581db4abc64**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -22,9 +22,9 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1643 |
-| Reachable | 1422 |
-| Failed this check | 221 |
+| Streams tested | 1645 |
+| Reachable | 1421 |
+| Failed this check | 224 |
 | Persistent failures (3+ consecutive) | 73 |
 
 ### Persistent failures
@@ -118,11 +118,11 @@ Generated from the current playlist and latest available stream-health report. C
 | See TV | Pakistani | vodzong.mjunoon.tv:8087 | /streamtest/SeeTV-156/playlist.m3u8 |
 | Waseb TV | Pakistani | vodzong.mjunoon.tv:8087 | /streamtest/WASEB-130/playlist.m3u8 |
 | Animal Planet | Documentaries | vodzong.mjunoon.tv:8087 | /streamtest/Animal-Planet-158-3/playlist.m3u8 |
+| Minimax | Kids | vodzong.mjunoon.tv:8087 | /streamtest/disckids-157-1/playlist.m3u8 |
 | Paighan TV | Religious | cdn4.mjunoon.tv:8087 | /streamtest/107M/chunks.m3u8 |
 | Quran | Religious | vodzong.mjunoon.tv:8087 | /streamtest/SaudiQuran-142/playlist.m3u8 |
 | Hum TV | Backup | cdn4.mjunoon.tv:8087 | /streamtest/82M/chunks.m3u8 |
 | Jalwa TV | Backup | vodzong.mjunoon.tv:8087 | /streamtest/JalwaTV-135/live/135M/chunks.m3u8 |
-| Minimax | Kids | vodzong.mjunoon.tv:8087 | /streamtest/disckids-157-1/playlist.m3u8 |
 | 8XM | Review | cdn4.mjunoon.tv:8087 | /streamtest/131M/chunks.m3u8 |
 
 ## Signed / Token-Query Endpoints

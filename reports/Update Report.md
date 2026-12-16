@@ -1,8 +1,8 @@
 # Update Report
 
-_Last generated: **2026-12-16 05:19 UTC**_
+_Last generated: **2026-12-16 05:24 UTC**_
 
-Source playlist SHA-256: **4d6ca25b0cfa8c80c02df6dd9d183625f71c683b9e9b61eb6a2e7a0169e551ea**
+Source playlist SHA-256: **ccc3227a8acd6400d7147842c58d53850de17b5e49f21f15ec659581db4abc64**
 
 ## Playlist Definitions
 - **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
@@ -10,22 +10,22 @@ Source playlist SHA-256: **4d6ca25b0cfa8c80c02df6dd9d183625f71c683b9e9b61eb6a2e7
 
 | Metric | Current |
 |---|---:|
-| Streams | **1643** |
+| Streams | **1645** |
 | Active Channel Identities | **980** |
 | Active Primary Streams | **980** |
 | Bangladesh | **67** |
 | India | **343** |
 | Backup Stream Entries | **444** |
-| IPTV Local Logos | **99.9%** |
+| IPTV Local Logos | **99.8%** |
 | IPTV EPG Programme Coverage | **PENDING** |
 | IPTV EPG Mapping | **PENDING** |
-| Stream Health Tested | **1643** |
-| Stream Health Failures | **221** |
+| Stream Health Tested | **1645** |
+| Stream Health Failures | **224** |
 | Persistent Failures | **73** |
 | Near-Duplicate URL Families | **8** |
-| Audit findings (review warnings included) | **26** |
+| Audit findings (review warnings included) | **17** |
 | Pre-Publish Gate | **PASS** |
-| Pre-Publish Gate Generated | **2026-12-16T05:18:18+00:00** |
+| Pre-Publish Gate Generated | **2026-12-16T05:22:53+00:00** |
 
 ## Quality Controls 
 - Duplicate stream URLs: **0**
@@ -38,8 +38,8 @@ Source playlist SHA-256: **4d6ca25b0cfa8c80c02df6dd9d183625f71c683b9e9b61eb6a2e7
 - Primary entries missing channel numbers: **0**
 - Logo exceptions: **2**
 - Malformed EXTINF entries: **0**
-- Category block-order issues: **4**
-- Alphabetical ordering issues: **20**
+- Category block-order issues: **0**
+- Alphabetical ordering issues: **15**
 - Signed/tokenized URLs: **9**
 
 ## Safety & Automation
@@ -66,14 +66,14 @@ Source playlist SHA-256: **4d6ca25b0cfa8c80c02df6dd9d183625f71c683b9e9b61eb6a2e7
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-12-16T05:18:18.157680+00:00** | **CURRENT** |
+| Playlist audit | **2026-12-16T05:22:52.455225+00:00** | **CURRENT** |
 | EPG coverage / two-playlist inventory | **2026-12-15T01:10:03+00:00** | **PENDING — guide missing or freshness not PASS** |
-| Stream health | **2026-12-16T05:19:36+00:00** | **CURRENT** |
-| Pre-publish gate | **2026-12-16T05:18:18+00:00** | **CURRENT** |
+| Stream health | **2026-12-16T05:24:12+00:00** | **CURRENT** |
+| Pre-publish gate | **2026-12-16T05:22:53+00:00** | **CURRENT** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
-- Latest entries change: **1643 → 1643**
-- Latest health failures: **226 → 221**
+- Latest entries change: **1643 → 1645**
+- Latest health failures: **221 → 224**
 
 Historical records are retained in reports/maintenance-history.json.

@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-16T05:19:44+00:00**
+Generated: **2026-12-16T05:24:20+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **4d6ca25b0cfa8c80c02df6dd9d183625f71c683b9e9b61eb6a2e7a0169e551ea**
-- International-Playlist.m3u SHA-256: **f2d27249b7c4acf220d0de3b5549cfcd504151735d4e692cd7501d53939cc7df**
+- IPTV-Playlist.m3u SHA-256: **ccc3227a8acd6400d7147842c58d53850de17b5e49f21f15ec659581db4abc64**
+- International-Playlist.m3u SHA-256: **d28a232e9aca2e49e19ae76eee16b28e3b8547d3bf08c3f70fc5ceff35c7e025**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 84 | 0 | 1559 |
+| IPTV-Playlist.m3u | 0 | 84 | 0 | 1561 |
 | International-Playlist.m3u | 0 | 941 | 0 | 3182 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4741**
+- Logos needing attribution review: **4743**
 - Unofficial fallback logos: **0**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4741 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4743 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -91,8 +91,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | balle-balle.png | Balle Balle | BalleBalle.in@SD |
 | channel-118787e52776ee648504.png | Первый Музыкальный Канал Россия | custom.firstmusicchannelruhd |
 | channel-118787e52776ee648504.png | Матур ТВ | custom.maturtv |
-| dangal.png | Dangal | DangalTV.in@SD |
-| dangal.png | Dangal | dangaltv.in@sd |
 | dbc-news.png | DBC News | DBCNews.bd |
 | dbc-news.png | DBC News | DBCNews.bd@SD |
 | duronto-tv-2b3c7dd202.png | Duronto TV | DurontoTV.bd |

@@ -1,14 +1,14 @@
 # IPTV Playlist Audit
-Generated: **2026-12-16T05:18:18.157680+00:00**
-Source playlist SHA-256: **4d6ca25b0cfa8c80c02df6dd9d183625f71c683b9e9b61eb6a2e7a0169e551ea**
+Generated: **2026-12-16T05:22:52.455225+00:00**
+Source playlist SHA-256: **ccc3227a8acd6400d7147842c58d53850de17b5e49f21f15ec659581db4abc64**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1643**
-- Unique channel IDs: **1089**
+- Playlist entries: **1645**
+- Unique channel IDs: **1091**
 - IDs with multiple streams: **288**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
@@ -19,9 +19,9 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - IDs with multiple logo references: **2**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **2**
-- Missing logos in review queues (review only): **0**
+- Missing logos in review queues (review only): **2**
 - External logo references (review only): **0**
-- Logo references checked: **1643**
+- Logo references checked: **1645**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **8**
 - Primary channel-number collisions: **0**
@@ -30,9 +30,9 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Primary entries missing tvg-country: **0**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
-- Category block-order issues: **4**
+- Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **20**
+- Alphabetical ordering issues: **15**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **9**
@@ -729,8 +729,8 @@ No same-ID label variants found across groups.
 - Madani Channel Bangla — Religious — https://tvsen7.aynaott.com/MadaniTV/index.m3u8
 - Madani Channel Bangla — Review — https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
 ### mahaamax.in (3 streams)
-- Mahaa Max — Backup — https://cdn.pishow.tv/ott/live/1147/master.m3u8
 - Mahaa Max — Indian Movies — https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8
+- Mahaa Max — Backup — https://cdn.pishow.tv/ott/live/1147/master.m3u8
 - Mahaa Max — Review — https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8
 ### mahamovie.in@sd (2 streams)
 - Maha Movie — Indian Movies — https://cdn.pishow.tv/ott/live/10007/master.m3u8
@@ -1284,10 +1284,7 @@ None.
 
 ## Ordering
 
-- category block **Bangladesh** — out of canonical block order
-- category block **Indian Movies** — out of canonical block order
-- category block **Kids** — out of canonical block order
-- category block **Indian Entertainment** — out of canonical block order
+Category block order: OK.
 - **Bangladesh** — **Channel 9** appears after **Channel 52**
 - **Bangladesh** — **Channel 16** appears after **Vision 24**
 - **Indian Movies** — **Mahaa Max** appears after **Zee Cinema**
@@ -1303,11 +1300,6 @@ None.
 - **International** — **Ócko** appears after **ZICO TV**
 - **Documentaries** — **History2** appears after **History TV18 Hindi**
 - **Kids** — **Minimax** appears after **Zoo Moo**
-- **Bangladesh** — **Channel 9** appears after **Channel 52**
-- **Bangladesh** — **Channel 16** appears after **Vision 24**
-- **Indian Movies** — **Mahaa Max** appears after **Zee Cinema**
-- **Kids** — **Minimax** appears after **Zoo Moo**
-- **Indian Entertainment** — **Pasand TV** appears after **Zingabad**
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
 
 ## Suspicious URLs
@@ -1379,8 +1371,9 @@ Active playlist entries with missing or invalid logo references. These rows are 
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
-None.
-- missing: **2**
+- **NM Media Channel HD (1080p) [Not 24/7]** [nmmediachannelhd.in@sd]
+- **Zodiak TV (1080p)** [zodiaktv.in@sd]
+- missing: **4**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
