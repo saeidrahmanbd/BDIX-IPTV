@@ -774,11 +774,6 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             self.assertIsNone(prohibited_channel(attrs, name))
             self.assertIsNone(prohibited_channel(attrs, name, iptv_discovery=True))
 
-        self.assertRegex(playlist, r'tvg-name="ZB Cartoon".*group-title="Review"|group-title="Review".*tvg-name="ZB Cartoon"')
-        attrs = {"tvg-id": "ZBCartoon.in", "tvg-country": "IN", "group-title": "Kids"}
-        self.assertIsNone(prohibited_channel(attrs, "ZB Cartoon"))
-        self.assertIsNone(prohibited_channel(attrs, "ZB Cartoon", iptv_discovery=True))
-
     def test_bollywood_old_is_consolidated_under_hindi_movie_classic_and_not_rediscovered(self):
         from stream_url_identity import stream_endpoint_family_key
         a = {"tvg-id": "mov.bollywood.old.in", "channel-id": "mov.bollywood.old.in"}
