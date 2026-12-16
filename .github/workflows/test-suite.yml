@@ -3,6 +3,11 @@ name: Test Suite
 on:
   pull_request:
     branches: [main]
+  workflow_run:
+    workflows:
+      - "IPTV Playlist Update"
+      - "IPTV New Channel Discovery"
+    types: [completed]
   push:
     branches: [main]
     paths:
@@ -26,6 +31,7 @@ concurrency:
 
 jobs:
   python-tests:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
