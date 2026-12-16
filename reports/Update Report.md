@@ -1,8 +1,8 @@
 # Update Report
 
-_Last generated: **2026-12-16 05:33 UTC**_
+_Last generated: **2026-12-16 06:04 UTC**_
 
-Source playlist SHA-256: **ccc3227a8acd6400d7147842c58d53850de17b5e49f21f15ec659581db4abc64**
+Source playlist SHA-256: **01fa58dc06cd4c408574b69b989fadb18804dc1ee1dc7123eb4075381ce5f497**
 
 ## Playlist Definitions
 - **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
@@ -16,16 +16,16 @@ Source playlist SHA-256: **ccc3227a8acd6400d7147842c58d53850de17b5e49f21f15ec659
 | Bangladesh | **67** |
 | India | **343** |
 | Backup Stream Entries | **444** |
-| IPTV Local Logos | **99.8%** |
+| IPTV Local Logos | **99.9%** |
 | IPTV EPG Programme Coverage | **PENDING** |
 | IPTV EPG Mapping | **PENDING** |
 | Stream Health Tested | **1645** |
-| Stream Health Failures | **270** |
+| Stream Health Failures | **237** |
 | Persistent Failures | **73** |
 | Near-Duplicate URL Families | **8** |
 | Audit findings (review warnings included) | **17** |
 | Pre-Publish Gate | **PASS** |
-| Pre-Publish Gate Generated | **2026-12-16T05:31:57+00:00** |
+| Pre-Publish Gate Generated | **2026-12-16T06:02:41+00:00** |
 
 ## Quality Controls 
 - Duplicate stream URLs: **0**
@@ -66,14 +66,14 @@ Source playlist SHA-256: **ccc3227a8acd6400d7147842c58d53850de17b5e49f21f15ec659
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-12-16T05:31:56.753024+00:00** | **CURRENT** |
+| Playlist audit | **2026-12-16T06:02:40.842278+00:00** | **CURRENT** |
 | EPG coverage / two-playlist inventory | **2026-12-15T01:10:03+00:00** | **PENDING — guide missing or freshness not PASS** |
-| Stream health | **2026-12-16T05:33:36+00:00** | **CURRENT** |
-| Pre-publish gate | **2026-12-16T05:31:57+00:00** | **CURRENT** |
+| Stream health | **2026-12-16T06:03:56+00:00** | **CURRENT** |
+| Pre-publish gate | **2026-12-16T06:02:41+00:00** | **CURRENT** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
 - Latest entries change: **1645 → 1645**
-- Latest health failures: **223 → 270**
+- Latest health failures: **270 → 237**
 
 Historical records are retained in reports/maintenance-history.json.

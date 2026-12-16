@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-16T05:31:57+00:00**
-Source playlist SHA-256: **ccc3227a8acd6400d7147842c58d53850de17b5e49f21f15ec659581db4abc64**
+Generated: **2026-12-16T06:02:41+00:00**
+Source playlist SHA-256: **01fa58dc06cd4c408574b69b989fadb18804dc1ee1dc7123eb4075381ce5f497**
 
 Status: **PASS**
 
@@ -30,7 +30,7 @@ Status: **PASS**
 - Entries missing tvg-language: **2**
 - Raw resolution/geoblock name tags: **1**
 - Missing logos in active groups: **2**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **2**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
@@ -66,8 +66,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-- **NM Media Channel HD (1080p) [Not 24/7]**
-- **Zodiak TV (1080p)**
+None.
 
 ## Metadata conflicts
 

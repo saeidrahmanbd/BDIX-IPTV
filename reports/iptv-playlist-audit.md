@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-16T05:31:56.753024+00:00**
-Source playlist SHA-256: **ccc3227a8acd6400d7147842c58d53850de17b5e49f21f15ec659581db4abc64**
+Generated: **2026-12-16T06:02:40.842278+00:00**
+Source playlist SHA-256: **01fa58dc06cd4c408574b69b989fadb18804dc1ee1dc7123eb4075381ce5f497**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -19,7 +19,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - IDs with multiple logo references: **2**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **2**
-- Missing logos in review queues (review only): **2**
+- Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1645**
 - Duplicate primary identities: **0**
@@ -1357,7 +1357,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1641**
+- Healthy/local references: **1643**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1371,9 +1371,8 @@ Active playlist entries with missing or invalid logo references. These rows are 
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
-- **NM Media Channel HD (1080p) [Not 24/7]** [nmmediachannelhd.in@sd]
-- **Zodiak TV (1080p)** [zodiaktv.in@sd]
-- missing: **4**
+None.
+- missing: **2**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
