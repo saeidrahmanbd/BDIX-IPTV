@@ -8687,11 +8687,11 @@
       "country": "EC",
       "original_group": "Backup",
       "auto_review": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-15",
+      "last_ok_date": "2026-12-16",
       "last_failure_date": "2026-12-16",
       "consecutive_inconclusive": 0
     },
@@ -16141,9 +16141,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-11",
+      "last_ok_date": "2026-12-16",
       "consecutive_inconclusive": 0
     },
     "1d961af1eaf55748ed20fc50747e7ab793427e3aa6abde42b979bef49074dddf": {
@@ -42562,9 +42562,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-29",
+      "last_ok_date": "2026-12-16",
       "consecutive_inconclusive": 0
     },
     "ea24fdcf7b8d3ee272fa52ad0b1d5c0242ca38a7ba22cdaa8373231cfb894ac1": {
@@ -42575,9 +42575,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-29",
+      "last_ok_date": "2026-12-16",
       "consecutive_inconclusive": 0
     },
     "dc93e1dc2d28c9948db4693eb7a9c4073705c42dd047457e2e695d7d204d5ddb": {
@@ -42893,9 +42893,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-27",
+      "last_ok_date": "2026-12-16",
       "consecutive_inconclusive": 0
     },
     "98022804e0bbeadc5630e26e82d91b807e68b2880f810d6d9ab04d17418817c0": {
@@ -43007,9 +43007,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-29",
+      "last_ok_date": "2026-12-16",
       "consecutive_inconclusive": 0
     },
     "9fba51a0197f4f0434f13df2cfea82eec18f243f358768d65166ea25b34789bd": {
@@ -43182,13 +43182,13 @@
       "tvg_id": "ColorsRishtey.in",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-29",
-      "consecutive_inconclusive": 17
+      "last_ok_date": "2026-12-16",
+      "consecutive_inconclusive": 0
     },
     "819ee00a882ad50d02e8aef4ee29ab3bfc8adc2f20ebfe49e3aac62b08cfc892": {
       "name": "Corazon TV",
@@ -43208,13 +43208,13 @@
       "tvg_id": "DDNational.in@SD",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-29",
-      "consecutive_inconclusive": 17
+      "last_ok_date": "2026-12-16",
+      "consecutive_inconclusive": 0
     },
     "c9a57bb91f1b6a33e2636a63b15e0cdeddc136fafaff94545108b1a9f7a67a2b": {
       "name": "Discovery Channel (India)",
@@ -43414,13 +43414,13 @@
       "tvg_id": "SonyWah.in@SD",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-29",
-      "consecutive_inconclusive": 17
+      "last_ok_date": "2026-12-16",
+      "consecutive_inconclusive": 0
     },
     "35df859cce545971ec5a99f968ed3c14fade8f6ae319335c7b89711c365ba476": {
       "name": "Star Jalsha",
@@ -44748,9 +44748,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-29",
+      "last_ok_date": "2026-12-16",
       "consecutive_inconclusive": 0
     },
     "cb6e198f9c18da3dff5f257e3ac72910e85eb4a12f902ff4e631b5a6f689d1bc": {
@@ -47943,52 +47943,52 @@
       "tvg_id": "Goldmines.in@SD",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-29",
-      "consecutive_inconclusive": 17
+      "last_ok_date": "2026-12-16",
+      "consecutive_inconclusive": 0
     },
     "12d95d9ad69d2ec75a2cb86fab3918e5d8efc6bdb5169c59378a463991f598dc": {
       "name": "Goldmines Bollywood",
       "tvg_id": "GoldminesBollywood.in@SD",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-29",
-      "consecutive_inconclusive": 17
+      "last_ok_date": "2026-12-16",
+      "consecutive_inconclusive": 0
     },
     "1907615bad6e06b81f749773b115178d5a6b1baf7a59cc589531c26865b3f59c": {
       "name": "Goldmines Movies",
       "tvg_id": "GoldminesMovies.in@SD",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-29",
-      "consecutive_inconclusive": 17
+      "last_ok_date": "2026-12-16",
+      "consecutive_inconclusive": 0
     },
     "901a04c376398a9bcb73d9ca0023f1aed15b7e3d87d15a3eafd9a4c3d3ff8a2d": {
       "name": "Manoranjan Movies",
       "tvg_id": "ManoranjanMovies.in@SD",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-29",
-      "consecutive_inconclusive": 17
+      "last_ok_date": "2026-12-16",
+      "consecutive_inconclusive": 0
     },
     "96eef3fa479311d00c4c288fc72c5213f97dc9284363a5577ece058c5b7f63e5": {
       "name": "Scares by Shudder",
@@ -49629,13 +49629,13 @@
       "tvg_id": "FashionTV.in@SD",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 22,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-23"
+      "last_ok_date": "2026-12-16"
     },
     "e5beeb4299f95587537ccf1bef6f58eb2cf5acb7835302461f6341cbb2858b41": {
       "name": "Code Fashion TV",
@@ -50996,12 +50996,13 @@
       "tvg_id": "DDPunjabi.in@SD",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 17,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
-      "removed": false
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-16"
     },
     "d25b3d0daae552947fdc7c455a09c7df95276191174bd734d6f5dc9207034bd3": {
       "name": "Duronto TV",
@@ -52138,20 +52139,22 @@
       "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
-      "removed": false
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-16"
     },
     "add9af23ec3d9f94a54539e249e2472d09e7364cfea34424fde6acfdaa6e483d": {
       "name": "Sony Pal",
       "tvg_id": "SonyPal.in@SD",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 17,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
-      "removed": false
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-16"
     },
     "52503ce05d874e6c2d724576f65475dcf05a8b1919f532254dd8636950017f44": {
       "name": "Sony Yay!",
@@ -53673,13 +53676,13 @@
       "tvg_id": "MTV.in",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
-      "consecutive_failures": 2,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-14",
+      "last_ok_date": "2026-12-16",
       "last_failure_date": "2026-12-16"
     },
     "bad05197c153e105b7c91fbd42dfc1384f7c47728f5ea693f00719a3da9653b8": {
@@ -60469,12 +60472,13 @@
       "tvg_id": "FashionTV.in@SD",
       "country": "IN",
       "original_group": "Indian Entertainment",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 16,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-16",
-      "last_status": "inconclusive",
-      "removed": false
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-16"
     },
     "36048e8300fe9c858a0a0786443237287b6c15b88e2cc44c2b72ebcc6e992cd1": {
       "name": "Pocket Films",
