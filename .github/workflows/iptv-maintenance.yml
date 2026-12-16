@@ -332,6 +332,9 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             git clean -fd
+            # Normalize only group-block contiguity before protection snapshots.
+            # Existing channel groups, numbers, stream URLs and within-group order remain unchanged.
+            python scripts/iptv_group_order.py --normalize
             python scripts/maintenance_helpers.py snapshot-playlist
             python scripts/maintenance_helpers.py snapshot
             python scripts/verify_international_protected.py snapshot

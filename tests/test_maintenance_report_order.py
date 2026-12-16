@@ -198,6 +198,16 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         self.assertIn("git add -f epg/epg.xml", refresh)
         self.assertIn("workflow_dispatch:", refresh)
 
+    def test_maintenance_normalizes_group_blocks_before_owner_protection_snapshot(self):
+        workflow = WORKFLOW.read_text(encoding="utf-8")
+        attempt = workflow.split("for attempt in 1 2 3 4 5", 1)[1]
+        normalizer = "python scripts/iptv_group_order.py --normalize"
+        protection_snapshot = "python scripts/protect_main_playlist.py snapshot IPTV-Playlist.m3u"
+        self.assertIn(normalizer, attempt)
+        self.assertLess(attempt.index(normalizer), attempt.index(protection_snapshot))
+        self.assertLess(attempt.index(normalizer), attempt.index("python scripts/maintenance_helpers.py snapshot-playlist"))
+
+
     def test_owner_curated_main_playlist_has_no_automatic_migration_path(self):
         workflow = WORKFLOW.read_text(encoding="utf-8")
         mutations = workflow[workflow.index("run_mutations() {"):workflow.index("\n          }", workflow.index("run_mutations() {"))]
