@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-16T05:07:06+00:00**
-IPTV-Playlist.m3u SHA-256: **a2ce2073ce3e92773ad5478582311dec7038c7d99e43ee940e98dd8089e31463**
+Generated: **2026-12-16T05:19:36+00:00**
+IPTV-Playlist.m3u SHA-256: **4d6ca25b0cfa8c80c02df6dd9d183625f71c683b9e9b61eb6a2e7a0169e551ea**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1643 |
-| Reachable | 1417 |
-| Failed this check | 226 |
+| Reachable | 1422 |
+| Failed this check | 221 |
 | Persistent failures (3+ consecutive) | 73 |
 
 ### Persistent failures
@@ -51,7 +51,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **CC NET** — Review — consecutive failed days: **8** — HTTP 404
 - **CCV** — Review — consecutive failed days: **9** — HTTP 404
 - **CNN** — Review — consecutive failed days: **8** — HTTP 404
-- **Channel 1** — Review — consecutive failed days: **8** — Timeout
+- **Channel 1** — Review — consecutive failed days: **8** — HTTP 404
 - **Channel 24** — Review — consecutive failed days: **8** — HTTP 404
 - **Channel I** — Review — consecutive failed days: **8** — HTTP 404
 - **DBC News** — Review — consecutive failed days: **8** — HTTP 404
@@ -94,7 +94,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Real Madrid TV** — Review — consecutive failed days: **6** — HTTP 404
 - **SA TV** — Review — consecutive failed days: **8** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **8** — HTTP 404
-- **Star News** — Review — consecutive failed days: **8** — Timeout
+- **Star News** — Review — consecutive failed days: **8** — HTTP 404
 - **Star Sports 2** — Review — consecutive failed days: **8** — HTTP 404
 - **T Sports** — Review — consecutive failed days: **8** — HTTP 404
 - **Thanima** — Review — consecutive failed days: **12** — HTTP 404
