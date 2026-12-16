@@ -17,6 +17,7 @@ from urllib.parse import urlsplit
 MASTER = Path("IPTV-Playlist.m3u")
 INTERNATIONAL = Path("International-Playlist.m3u")
 EXCLUDED_MASTER_GROUPS = {"backup", "review", "new channels", "new backup", "new backups"}
+EXCLUDED_INTERNATIONAL_GROUPS = {"backup", "review", "new channels", "new backup", "new backups", "not playing"}
 ATTR_RE = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 
 
@@ -62,8 +63,12 @@ def audit_parity(master_content: str, international_content: str) -> dict:
         if row["group"].casefold() not in EXCLUDED_MASTER_GROUPS
     ]
     international_entries = parse_entries(international_content)
-    represented_urls = {stream_identity(row["url"]) for row in international_entries}
-    represented_ids = {row["tvg_id"] for row in international_entries if row["tvg_id"]}
+    international_primary = [
+        row for row in international_entries
+        if row["group"].casefold() not in EXCLUDED_INTERNATIONAL_GROUPS
+    ]
+    represented_urls = {stream_identity(row["url"]) for row in international_primary}
+    represented_ids = {row["tvg_id"] for row in international_primary if row["tvg_id"]}
     missing = [
         row for row in master_entries
         if stream_identity(row["url"]) not in represented_urls
