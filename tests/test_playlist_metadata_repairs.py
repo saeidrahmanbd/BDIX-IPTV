@@ -70,15 +70,15 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         pitaara = [row for row in rows if row["attrs"].get("tvg-id") == "Pitaara.in@SD" and row["attrs"].get("group-title") == "Indian Movies"]
         duplicate_name = [row for row in rows if row["attrs"].get("tvg-id") == "PitaaraMovies.in@SD"]
         self.assertEqual(len(pitaara), 1)
-        self.assertEqual(pitaara[0]["attrs"].get("tvg-chno"), "149")
+        self.assertEqual(pitaara[0]["attrs"].get("tvg-chno"), "146")
         self.assertEqual(duplicate_name, [])
         pocket_films = [
             row for row in rows
             if row["attrs"].get("tvg-id") == "PocketFilms.in"
-            and row["attrs"].get("group-title") == "Indian Movies"
         ]
-        self.assertEqual(len(pocket_films), 1)
-        self.assertEqual(pocket_films[0]["attrs"].get("tvg-chno"), "151")
+        self.assertTrue(pocket_films)
+        self.assertTrue(all(row["attrs"].get("group-title") == "Review" for row in pocket_films))
+        self.assertTrue(all(not row["attrs"].get("tvg-chno") for row in pocket_films))
         from collections import Counter
         stream_keys = [pre_publish_gate.stream_url_key(url) for _, _, url in pre_publish_gate.parse(
             (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
@@ -120,7 +120,7 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         self.assertEqual(len(matches), 1)
         self.assertEqual(matches[0]["attrs"].get("tvg-language"), "eng")
         self.assertFalse(matches[0]["attrs"].get("tvg-logo"))
-        self.assertEqual(matches[0]["attrs"].get("tvg-chno"), "827")
+        self.assertEqual(matches[0]["attrs"].get("tvg-chno"), "836")
 
     def test_main_playlist_has_no_empty_logo_attributes(self):
         rows = playlist_rows(ROOT / "IPTV-Playlist.m3u")

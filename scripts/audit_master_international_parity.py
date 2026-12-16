@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Audit whether every active master-playlist stream is represented in the International playlist.
+"""Audit whether every active master channel is represented in the International playlist.
 
 This is deliberately read-only: it never copies, deletes, reclassifies, or rewrites streams.
-Stream URL identity is used instead of tvg-id because the same stream is often assigned
-different EPG aliases or HD/SD suffixes in the two playlists.
+An exact stream URL is strongest evidence; an exact stable tvg-id is an acceptable
+identity fallback when the same channel is carried from a different endpoint.
+Display names alone are never used to claim parity.
 """
 from __future__ import annotations
 
@@ -61,10 +62,12 @@ def audit_parity(master_content: str, international_content: str) -> dict:
         if row["group"].casefold() not in EXCLUDED_MASTER_GROUPS
     ]
     international_entries = parse_entries(international_content)
-    represented = {stream_identity(row["url"]) for row in international_entries}
+    represented_urls = {stream_identity(row["url"]) for row in international_entries}
+    represented_ids = {row["tvg_id"] for row in international_entries if row["tvg_id"]}
     missing = [
         row for row in master_entries
-        if stream_identity(row["url"]) not in represented
+        if stream_identity(row["url"]) not in represented_urls
+        and (not row["tvg_id"] or row["tvg_id"] not in represented_ids)
     ]
     return {
         "master_primary_count": len(master_entries),
