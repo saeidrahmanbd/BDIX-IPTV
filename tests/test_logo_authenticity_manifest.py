@@ -121,7 +121,7 @@ class LogoAuthenticityManifestTests(unittest.TestCase):
         # The archive count is a historical 14 December snapshot; the live registry may subsequently change.
         self.assertGreater(archive["reconciliation"]["active_registry_entry_count"], 0)
         self.assertGreater(len(registry), 0)
-        self.assertEqual(len(registry), 1233)
+        self.assertEqual(len(registry), 1234)
         self.assertEqual(len(archive["entries"]), 791)
         self.assertTrue(set(registry).isdisjoint(archive["entries"]))
 
