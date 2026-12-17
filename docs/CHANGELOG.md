@@ -7,13 +7,25 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-12-17 — `IPTV-Playlist.m3u`
 
-- New channel identities: **0**
+- New channel identities: **18**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- Stream URLs added / removed: **21 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **1**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- Friends TV
+- Colors Cineplex Bollywood
+- Colors Cineplex Superhits
+- Sony Wah
+- Star Gold HD
+- Star Movies Select
+- Star Utsav Movies
+- Deewana HD
+- Sony Pal
+- Star Utsav
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-17 — `International-Playlist.m3u`
