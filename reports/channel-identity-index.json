@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T06:49:15+00:00",
+  "generated": "2026-12-17T07:10:17+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -10000,7 +10000,7 @@
     },
     "nationalgeographic": {
       "names": [
-        "National Geographic HD"
+        "National Geographic"
       ],
       "ids": [
         "nationalgeographic.in"

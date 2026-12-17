@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-17T07:03:26+00:00**
+Generated: **2026-12-17T07:08:54+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **64c580db8d790ea881412fe336c5838d281edb26cc94bc859bdca72b4cbed511**
+- IPTV-Playlist.m3u SHA-256: **3bf144dd60467a7571021e98e92f064b2005055b1f318208c7662e0ddc5df522**
 - International-Playlist.m3u SHA-256: **10055b4075553e43059c1fb2639bdad638c4ed710ed908170e547d32b4206c19**
 
 ## Summary
@@ -1332,7 +1332,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Law & Crime | law-and-crime-f698aa08fe.png | Documentaries |
 | IPTV-Playlist.m3u | Mystery TV | mystery-tv.png | Documentaries |
 | IPTV-Playlist.m3u | Nat Geo TV | national-geographic.png | Documentaries |
-| IPTV-Playlist.m3u | National Geographic HD | national-geographic-india-hd-1080p.png | Documentaries |
+| IPTV-Playlist.m3u | National Geographic | national-geographic-india-hd-1080p.png | Documentaries |
 | IPTV-Playlist.m3u | Nature Time | naturetime.png | Documentaries |
 | IPTV-Playlist.m3u | PBS America | pbs-america-uk.png | Documentaries |
 | IPTV-Playlist.m3u | Safari TV | safari-tv.png | Documentaries |
