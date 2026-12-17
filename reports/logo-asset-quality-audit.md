@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-17T03:30:28+00:00**
+Generated: **2026-12-17T03:38:26+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **10976e39f82d2fa78e98541e1b4b2b7ecd7885c302faa45da40871af9a6dc03c**
-- International-Playlist.m3u SHA-256: **11fec3a1707d42eba4830a27d00d201faffbc08658b7c20c3ee36ff47aad520b**
+- International-Playlist.m3u SHA-256: **6e25c6fdb6d5f490046f5ec8b701b0e0e4fd2f1be9ce36bae8f5c408412769fb**
 
 ## Summary
 
@@ -76,7 +76,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | cinema-1-d29a4b9447337b1c810f.png | 167×46 | no |
 | cinema-2-be6b795dabc7517bdb76.png | 173×46 | no |
 | cinemaworld-720p.png | 428×60 | no |
-| cinemaworld-vietnam-63a787bdacac567262e7.png | 428×60 | no |
+| cinemaworld-vietnam-63a787bdacac567262e7.png | 428×60 | yes |
 | comedy-tadka-4e70c883d7eefbe854f0.png | 314×41 | yes |
 | discover-pakistan.png | 130×38 | yes |
 | documentary-plus-626a61d20e.png | 512×47 | yes |
