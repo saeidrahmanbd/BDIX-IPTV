@@ -420,9 +420,9 @@ def canonical_url_base(url: str) -> str:
 
 
 def is_authorized_orphan_backup_removal(info: str, url: str) -> bool:
-    """Authorize only the exact Backup identity and endpoint the owner rejected."""
+    """Authorize only an exact orphan Backup/New Backups identity and rejected endpoint."""
     a = attrs(info)
-    if a.get("group-title", "").strip() != "Backup":
+    if a.get("group-title", "").strip() not in {"Backup", "New Backups"}:
         return False
     ids = {
         value.strip().casefold()

@@ -337,6 +337,21 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             [("Bangladesh", "DD Rajasthan", "https://same", "1", "dd.rajasthan")],
         )
 
+    def test_exact_authorized_discovery_queue_removals_require_matching_identity_and_url(self):
+        friends = "https://server.playontv.in/friendstv/index.m3u8"
+        colors = "https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8"
+        jalsha = "https://livetv.shamon-cable.net:8443/Jalsha-Movies/index.m3u8"
+        before = [
+            ("New Channels", "Friends TV", friends, "", "FriendsTV.in"),
+            ("New Backups", "Colors Bangla Cinema", colors, "", "ColorsBanglaCinema.in@SD"),
+            ("New Backups", "Jalsha Movies", jalsha, "", "JalshaMovies.in@SD"),
+        ]
+        self.run_guard(before, [])
+        self.assert_guard_blocks(
+            [("New Backups", "Jalsha Movies", jalsha + "?changed=1", "", "JalshaMovies.in@SD")],
+            [],
+        )
+
     def test_existing_deletion_is_blocked(self):
         self.assert_guard_blocks(
             [("Bangladesh", "A", "https://a", "1", "a.bd"),

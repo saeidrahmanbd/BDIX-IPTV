@@ -153,6 +153,25 @@ def verify(playlist: Path, state: Path):
         if row in remaining:
             allowed_indexes.add(index)
             remaining.remove(row)
+
+    # Exact, owner-authorized removals from discovery queues are allowed only
+    # when the stored name/IDs/group and URL match the central removal policy.
+    for index, row in enumerate(before):
+        if str(row.get("group", "")).strip() not in {"New Channels", "New Backups"}:
+            continue
+        identifiers = sorted(str(value) for value in row.get("ids", []) if value)
+        id_attrs = " ".join(
+            f'{key}="{identifiers[i]}"'
+            for i, key in enumerate(("tvg-id", "channel-id"))
+            if i < len(identifiers)
+        )
+        info = (
+            f'#EXTINF:-1 {id_attrs} tvg-name="{row.get("name", "")}" '
+            f'group-title="{row.get("group", "")}",{row.get("name", "")}'
+        )
+        if is_authorized_removal(info, str(row.get("url", ""))):
+            allowed_indexes.add(index)
+
     expected_rows = [row for index, row in enumerate(before) if index not in allowed_indexes]
     expected = Counter(str(row["url"]) for row in expected_rows)
     actual = Counter(str(row["url"]) for row in after)

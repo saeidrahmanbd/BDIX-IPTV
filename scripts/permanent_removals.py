@@ -45,6 +45,7 @@ PERMANENTLY_REMOVED_NAMES = (
     "Movies Now+",
     "MyTime Movie Network (US)",
     "Travel Channel",
+    "Friends TV",
 )
 
 # Exact owner-authorized removal of orphan Backup rows. Both channel ID and URL
@@ -54,6 +55,9 @@ AUTHORIZED_ORPHAN_BACKUP_REMOVALS = {
     "rplus.in@sd": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8",
     # US kids feed is outside the IPTV-Playlist country/genre scope; retain its failed Review candidates.
     "cartoonnetwork.us": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8",
+    # Exact new Indian discovery streams with no active primary identity.
+    "colorsbanglacinema.in@sd": "https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8",
+    "jalshamovies.in@sd": "https://livetv.shamon-cable.net:8443/Jalsha-Movies/index.m3u8",
 }
 
 # Exact redundant Backup copies of streams already present in their primary groups.
