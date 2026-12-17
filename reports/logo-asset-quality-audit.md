@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-17T23:39:59+00:00**
+Generated: **2026-12-17T23:47:14+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **065cf1326cd5e89cd6d9a7a9e53e3955335d7255a5ae3bfa6f548d1ce4eee734**
-- International-Playlist.m3u SHA-256: **dc91cdbb2c7a52847598d8ba4f0a90105dd723968239c370281532645dbeda96**
+- IPTV-Playlist.m3u SHA-256: **cabd3a959a0f9bb0643a7313bb583eb731c7910f67553aaaf199bac7e2acbc0c**
+- International-Playlist.m3u SHA-256: **689b2ec6657339f41847eee612a2f5a0a0dfd8a52782e7db8b988a083a4d1862**
 
 ## Summary
 
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **172**
 - Exact-byte duplicate asset clusters: **773**
-- Playlist references whose asset stem differs from the normalized channel name: **2136**
-- Unreferenced image assets immediately inside logos/: **1009** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2130**
+- Unreferenced image assets immediately inside logos/: **1015** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -1708,12 +1708,10 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | ATV USA | atv.png | Bangladesh |
 | International-Playlist.m3u | Azan TV | azan-tv-15e8ac79.png | Bangladesh |
 | International-Playlist.m3u | Banglar Kontho 24 | banglar-kontho.png | Bangladesh |
-| International-Playlist.m3u | Boishakhi TV | boishakhi-tv.png | Bangladesh |
 | International-Playlist.m3u | Channel 1 | channel-1.png | Bangladesh |
 | International-Playlist.m3u | Channel 9 | channel-9.png | Bangladesh |
 | International-Playlist.m3u | Channel 16 | channel-16.png | Bangladesh |
 | International-Playlist.m3u | Channel 52 | channel-52.png | Bangladesh |
-| International-Playlist.m3u | Channel I | channel-i.png | Bangladesh |
 | International-Playlist.m3u | Channel S UK | channel-s-uk.png | Bangladesh |
 | International-Playlist.m3u | Community TV | community-tv.png | Bangladesh |
 | International-Playlist.m3u | Deepto TV | deepto-tv.png | Bangladesh |
@@ -1764,7 +1762,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Ritoque TV | ritoque-tv-c323d3ce16.png | Chile |
 | International-Playlist.m3u | Sabor TV | sabor-tv-bd755fd2fb.png | Chile |
 | International-Playlist.m3u | TNT Sports Premium | tnt-sports-1.png | Chile |
-| International-Playlist.m3u | Vía X Sport | x-sport.png | Chile |
 | International-Playlist.m3u | CCTV-6 | cctv-6-hd-1080p-341f1954fa.png | China |
 | International-Playlist.m3u | Harbin Movie Channel | harbin-movie-channel-41537a954e.png | China |
 | International-Playlist.m3u | Claro Musica TV | claro-musica-tv-1080p.png | Colombia |
@@ -1887,7 +1884,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | SensaCine TV x Pluto | verified-sensacine-tv-x-pluto-2ec2049147.png | Germany |
 | International-Playlist.m3u | TV Bozsike Hamburg | tv-bozsike-hamburg-aad2e10d17.png | Germany |
 | International-Playlist.m3u | Volksmusik TV | volksmusik-tv-7b239333b5.png | Germany |
-| International-Playlist.m3u | Finest TV [ ] | finest-tv-a2a7f32059bd91379269.png | Germany |
 | International-Playlist.m3u | Baraza Music TV | baraza-music-tv.png | Greece |
 | International-Playlist.m3u | Baraza TV | baraza-tv-1080p.png | Greece |
 | International-Playlist.m3u | Baraza TV Deep House | baraza-tv-deep-house-720p.png | Greece |
@@ -1950,7 +1946,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Kappa TV | kappa-tv.png | Indian Entertainment |
 | International-Playlist.m3u | Kaumudy TV | kaumudy-tv.png | Indian Entertainment |
 | International-Playlist.m3u | Madhimugam TV | madhimugam-tv-576p-80c57e3e48.png | Indian Entertainment |
-| International-Playlist.m3u | Malabar Channel Live | malabar-channel-live-f6ee2386e83095547b67.png | Indian Entertainment |
 | International-Playlist.m3u | Mango Mobile TV | mango-mobile-tv.png | Indian Entertainment |
 | International-Playlist.m3u | Manoranjan TV | manoranjan-tv.png | Indian Entertainment |
 | International-Playlist.m3u | MBC TV | mbc-tv.png | Indian Entertainment |
@@ -1971,7 +1966,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Pravasi Channel | pravasi-channel.png | Indian Entertainment |
 | International-Playlist.m3u | Pulari TV | pulari-tv.png | Indian Entertainment |
 | International-Playlist.m3u | Punjab Plus | verified-punjab-plus-1080p-8d4d950f36.png | Indian Entertainment |
-| International-Playlist.m3u | Punjabi TV | punjabi-tv-9b4d7425b3.png | Indian Entertainment |
 | International-Playlist.m3u | Puthuyugam TV | puthuyugam-tv.png | Indian Entertainment |
 | International-Playlist.m3u | Raj TV | raj-tv.png | Indian Entertainment |
 | International-Playlist.m3u | Roja TV | roja-tv.png | Indian Entertainment |
@@ -2004,10 +1998,10 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Vanitha TV | vanitha-tv.png | Indian Entertainment |
 | International-Playlist.m3u | Vasanth TV | vasanth-tv.png | Indian Entertainment |
 | International-Playlist.m3u | Vendhar TV | vendhar-tv.png | Indian Entertainment |
-| International-Playlist.m3u | Vissa TV | vissa-tv.png | Indian Entertainment |
 | International-Playlist.m3u | Zee TV | zee-tv-2fb6673cf7.png | Indian Entertainment |
 | International-Playlist.m3u | Zodiak TV | zodiak-tv.png | Indian Entertainment |
 | International-Playlist.m3u | Zoom | zoom-tv.png | Indian Entertainment |
+| International-Playlist.m3u | C Malayalam TV | c-malayalam-tv-1080p-3b1c6293f5.png | Indian Entertainment |
 | International-Playlist.m3u | Alankar TV | alankar-tv.png | Indian Movies |
 | International-Playlist.m3u | Bollygold | nh-bollygold-dbedeff9.png | Indian Movies |
 | International-Playlist.m3u | Goldmines Movies 2 | goldmines-movies.png | Indian Movies |
@@ -2029,7 +2023,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Madras FM TV | madras-fm-tv.png | Indian Music |
 | International-Playlist.m3u | MTV (India) | mtv-india-hd-720p.png | Indian Music |
 | International-Playlist.m3u | Peppers TV | peppers-tv.png | Indian Music |
-| International-Playlist.m3u | Raj Music Telugu | raj-musix-telugu-720p-e8fd0fb178.png | Indian Music |
 | International-Playlist.m3u | Songdew TV | songdew-tv.png | Indian Music |
 | International-Playlist.m3u | Ultimate TV | ultimate-tv.png | Indian Music |
 | International-Playlist.m3u | Vaanavil TV | vaanavil-tv.png | Indian Music |
@@ -2050,7 +2043,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | First Music Channel Russia | first-music-channel-russia-1080p.png | International |
 | International-Playlist.m3u | Fusion TV | fusion-tv-cf93fce641.png | International |
 | International-Playlist.m3u | Gugak TV | gugak-tv-af1d5c7e63.png | International |
-| International-Playlist.m3u | Hero [ ] | hero-720p-not-24-7.png | International |
 | International-Playlist.m3u | IBM Soul TV | ibm-soul-tv-119f98f72300cc5e3a3a.png | International |
 | International-Playlist.m3u | Infinita TV | infinita-tv-1080p-0108680fa6.png | International |
 | International-Playlist.m3u | Isango TV [ ] | isango-tv-bfb00cb121a2a18769fc.png | International |
@@ -2209,7 +2201,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | iON TV UK | ion-tv-uk.png | Religious |
 | International-Playlist.m3u | Iqraa TV | iqraa-tv.png | Religious |
 | International-Playlist.m3u | Islam Channel Bangla | islam-channel-bangla.png | Religious |
-| International-Playlist.m3u | Madani TV | madani-tv.png | Religious |
 | International-Playlist.m3u | Makkah TV | makkah-tv.png | Religious |
 | International-Playlist.m3u | Peace TV | peace-tv-english.png | Religious |
 | International-Playlist.m3u | Peace TV English | peace-tv-english.png | Religious |
@@ -2287,7 +2278,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | InTrouble | verified-introuble-1080p-a10859438e.png | Sports |
 | International-Playlist.m3u | MadeinBO TV | madeinbo-tv-57567d8c55.png | Sports |
 | International-Playlist.m3u | Milan TV | milan-tv-4eb09f758d.png | Sports |
-| International-Playlist.m3u | MMA-TV.com | mma-tv-com-85ca206b32.png | Sports |
 | International-Playlist.m3u | More Than Sports TV | more-than-sports-tv.png | Sports |
 | International-Playlist.m3u | Motorvision | verified-motorvision-1080p-98087182dd.png | Sports |
 | International-Playlist.m3u | Nautical Channel | nautical-channel-e60e83b7d0.png | Sports |
@@ -2392,10 +2382,10 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | RugbyPass TV | rugby-pass-tv-int.png | United Kingdom |
 | International-Playlist.m3u | V2BEAT TV | v2beat-tv-3e2b4ecb78.png | United Kingdom |
 | International-Playlist.m3u | wedotv Movies UK [ ] | wedotv-movies-uk-1080p-geo-blocked-8f25b43a88699e0befe3.png | United Kingdom |
+| International-Playlist.m3u | Safeer TV | safeer-tv-815e5f4a5adbf5a281a5.png | United Kingdom |
 | International-Playlist.m3u | 30A TV Classic Movies | 30a-tv-classic-movies-0f29f1694e.png | United States |
 | International-Playlist.m3u | ABN Bible Movies Channel | abn-bible-movies-channel-720p-cc14fe65bb.png | United States |
 | International-Playlist.m3u | Ace TV | ace-tv-4e1e9439edac46b8673d.png | United States |
-| International-Playlist.m3u | Al-Mahdi TV | al-mahdi-tv-0df1ad3872fe2f9c36c9.png | United States |
 | International-Playlist.m3u | AMG TV | amg-tv-4656f416cc2805b30c1a.png | United States |
 | International-Playlist.m3u | AMG TV Classic | amg-tv-classic.png | United States |
 | International-Playlist.m3u | Avang TV | avang-tv-17ceaac657.png | United States |
@@ -2468,9 +2458,20 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Muz TV Uzbekistan | muz-tv-uzbekistan-218f3c70a9.png | Uzbekistan |
 | International-Playlist.m3u | Tra Vinh TV | verified-tra-vinh-tv-1080p-549e4e27d4.png | Vietnam |
 | International-Playlist.m3u | Vinh Long TV 3 | vinh-long-tv-3-31bea4254b.png | Vietnam |
+| International-Playlist.m3u | Boishakhi TV | boishakhi-tv.png | Review |
+| International-Playlist.m3u | Channel I | channel-i.png | Review |
+| International-Playlist.m3u | Vía X Sport | x-sport.png | Review |
+| International-Playlist.m3u | Finest TV [ ] | finest-tv-a2a7f32059bd91379269.png | Review |
+| International-Playlist.m3u | Malabar Channel Live | malabar-channel-live-f6ee2386e83095547b67.png | Review |
+| International-Playlist.m3u | Punjabi TV | punjabi-tv-9b4d7425b3.png | Review |
+| International-Playlist.m3u | Vissa TV | vissa-tv.png | Review |
+| International-Playlist.m3u | Raj Music Telugu | raj-musix-telugu-720p-e8fd0fb178.png | Review |
+| International-Playlist.m3u | Hero [ ] | hero-720p-not-24-7.png | Review |
+| International-Playlist.m3u | Madani TV | madani-tv.png | Review |
+| International-Playlist.m3u | MMA-TV.com | mma-tv-com-85ca206b32.png | Review |
+| International-Playlist.m3u | Al-Mahdi TV | al-mahdi-tv-0df1ad3872fe2f9c36c9.png | Review |
 | International-Playlist.m3u | CCTV-5+ | cctv5-plus.png | Review |
 | International-Playlist.m3u | Pluto TV Comedias Romanticas | verified-pluto-tv-comedias-romanticas-e08fb60661.png | Review |
-| International-Playlist.m3u | C Malayalam TV | c-malayalam-tv-1080p-3b1c6293f5.png | Review |
 | International-Playlist.m3u | Teletoon+ | teletoon-plus-5964656136.png | Review |
 | International-Playlist.m3u | Eska Rock TV | eska-rock-tv-1b4de3f0e7.png | Review |
 | International-Playlist.m3u | Eska TV | eska-tv-30abfddc46.png | Review |
@@ -2482,14 +2483,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | FILMBOX+ Hits | filmbox-plus-hits-9c634ae1fd.png | Review |
 | International-Playlist.m3u | Sundance TV (Poland) | sundance-tv-poland-c763acfc1a.png | Review |
 | International-Playlist.m3u | VOX Music TV | vox-music-tv-9c1f881233.png | Review |
-| International-Playlist.m3u | Safeer TV | safeer-tv-815e5f4a5adbf5a281a5.png | Review |
 | International-Playlist.m3u | Magnificent Movies Network | verified-magnificent-movies-network-867c631f92.png | Review |
 | International-Playlist.m3u | KandelaTV | verified-kandelatv-480p-90ac12180c.png | Review |
-| International-Playlist.m3u | Cool TV | cool-tv-0c0edbae43d2be40eb55.png | Review |
-| International-Playlist.m3u | Folk TV | folk-tv-3f6cf20901.png | Review |
-| International-Playlist.m3u | Jazz TV [ ] | jazz-tv-c92d659066f939f86dcd.png | Review |
-| International-Playlist.m3u | Love TV | love-tv-de27ad2005.png | Review |
-| International-Playlist.m3u | Rock TV (North Macedonia) [ ] | rock-tv-north-macedonia-1080p-not-24-7.png | Review |
 | International-Playlist.m3u | GO TV | go-tv-720p.png | Review |
 | International-Playlist.m3u | ¡Viva Latino! | verified-viva-latino-1080p-6de6ba7d8f.png | Review |
 | International-Playlist.m3u | &pictures | and-pictures.png | Review |
@@ -2516,7 +2511,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Bangla TV | bangla-tv-9e5f3366c8.png | Review |
 | International-Playlist.m3u | Bangla Vision | banglavision.png | Review |
 | International-Playlist.m3u | Bangla Vision | banglavision.png | Review |
-| International-Playlist.m3u | BBC World | bbc-world-news.png | Review |
 | International-Playlist.m3u | beIN SPORTS Arabic | bein-sports.png | Review |
 | International-Playlist.m3u | Best Action TV | best-action-tv-3ed202dc.png | Review |
 | International-Playlist.m3u | Best Thriller TV | best-thriller-tv-47df1c4bac665b41849e.png | Review |
@@ -2932,10 +2926,13 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Zoom | zoom-tv.png | Review |
 | International-Playlist.m3u | Zoom | zoom-tv.png | Review |
 | International-Playlist.m3u | MTV Local | mtv.png | Review |
+| International-Playlist.m3u | Amrita TV | amrita-tv.png | Review |
+| International-Playlist.m3u | Channel I | channel-i.png | Review |
+| International-Playlist.m3u | Hum TV | hum-tv.png | Review |
+| International-Playlist.m3u | Somoy TV | somoy-tv.png | Review |
 | International-Playlist.m3u | Channel 52 | channel-52.png | Backup |
 | International-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | International-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
-| International-Playlist.m3u | Amrita TV | amrita-tv.png | Backup |
 | International-Playlist.m3u | Amrita TV | amrita-tv.png | Backup |
 | International-Playlist.m3u | Ananda TV | ananda-tv.png | Backup |
 | International-Playlist.m3u | Ananda TV | ananda-tv.png | Backup |
@@ -2950,7 +2947,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Channel 9 | channel-9.png | Backup |
 | International-Playlist.m3u | Channel 9 | channel-9.png | Backup |
 | International-Playlist.m3u | Channel 9 | channel-9.png | Backup |
-| International-Playlist.m3u | Channel I | channel-i.png | Backup |
 | International-Playlist.m3u | Channel I | channel-i.png | Backup |
 | International-Playlist.m3u | Channel S UK | channel-s-uk.png | Backup |
 | International-Playlist.m3u | Channel S UK | channel-s-uk.png | Backup |
@@ -2994,7 +2990,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Golf Channel | golf-channel-73bed53091.png | Backup |
 | International-Playlist.m3u | HBO Asia | hbo-asia-sd.png | Backup |
 | International-Playlist.m3u | HBO Asia SD [ ] | hbo-asia-sd.png | Backup |
-| International-Playlist.m3u | Hum TV | hum-tv.png | Backup |
 | International-Playlist.m3u | Hum TV | hum-tv.png | Backup |
 | International-Playlist.m3u | Hum TV | hum-tv.png | Backup |
 | International-Playlist.m3u | Hum TV | hum-tv.png | Backup |
@@ -3068,7 +3063,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Shubh Cinema TV | shubh-cinema-tv.png | Backup |
 | International-Playlist.m3u | Shubh Cinema TV | shubh-cinema-tv.png | Backup |
 | International-Playlist.m3u | Smurf TV | smurf-tv.png | Backup |
-| International-Playlist.m3u | Somoy TV | somoy-tv.png | Backup |
 | International-Playlist.m3u | Sport1 (Czech Republic) | sport1-d42479c518.png | Backup |
 | International-Playlist.m3u | Sport2 (Czech Republic) | sport2-620b031a4a.png | Backup |
 | International-Playlist.m3u | Star Plus | repaired-star-plus-166000bdde.png | Backup |
