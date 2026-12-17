@@ -1,12 +1,12 @@
 # EPG Audit — Primary IPTV Playlist
 
-Generated: **2026-12-17T06:00:31+00:00**
+Generated: **2026-12-17T08:14:36+00:00**
 
 This report measures active channel identities from the primary IPTV playlist only.
 
 | Playlist | Stream entries | Active unique IDs | Mapped IDs | Current/future source schedules | IDs in published guide | IDs with published schedules | No mapping | EPG header |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| IPTV-Playlist.m3u | 1687 | 994 | 527 | 483 | 527 | 480 | 467 | OK |
+| IPTV-Playlist.m3u | 1705 | 1011 | 540 | 495 | 540 | 492 | 471 | OK |
 
 ## Group coverage
 
@@ -14,15 +14,15 @@ This report measures active channel identities from the primary IPTV playlist on
 |---|---:|---:|---:|---:|
 | Bangladesh | 69 | 5 | 4 | 64 |
 | Documentaries | 64 | 50 | 43 | 14 |
-| Indian Bangla | 35 | 26 | 23 | 9 |
-| Indian Entertainment | 171 | 125 | 119 | 46 |
-| Indian Movies | 73 | 50 | 46 | 23 |
-| Indian Music | 67 | 54 | 50 | 13 |
-| International | 196 | 80 | 70 | 116 |
+| Indian Bangla | 35 | 26 | 22 | 9 |
+| Indian Entertainment | 173 | 127 | 120 | 46 |
+| Indian Movies | 79 | 56 | 53 | 23 |
+| Indian Music | 68 | 54 | 49 | 14 |
+| International | 204 | 85 | 75 | 119 |
 | Kids | 65 | 40 | 37 | 25 |
 | Pakistani | 17 | 2 | 2 | 15 |
 | Religious | 54 | 8 | 8 | 46 |
-| Sports | 183 | 87 | 81 | 96 |
+| Sports | 183 | 87 | 82 | 96 |
 
 ## Interpretation
 
@@ -34,4 +34,4 @@ This report measures active channel identities from the primary IPTV playlist on
 
 ## Source Playlist Fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **424d228162bb8102dd7f9f3fe02997a90b9af1e66ced5852ced4a91c456c339b**
+- IPTV-Playlist.m3u SHA-256: **da4781221807e142bfc7653a52d2851b6b398fef7e4f9160c5fea1130555fa74**
