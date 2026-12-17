@@ -7,7 +7,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from restore_protected_review import authorized_backup_migration_target, authorized_new_channel_promotion_target, authorized_new_backup_primary_promotion_target, is_authorized_new_backup_to_backup_migration, is_authorized_primary_to_review_migration, is_authorized_removal
+from restore_protected_review import authorized_primary_group_migration_target, authorized_backup_migration_target, authorized_new_channel_promotion_target, authorized_new_backup_primary_promotion_target, is_authorized_new_backup_to_backup_migration, is_authorized_primary_to_review_migration, is_authorized_removal
 from stream_credential_policy import classify_sensitive_stream_url
 
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
@@ -272,6 +272,7 @@ def verify(playlist: Path, state: Path):
             old_group = str(old.get("group", "")).strip()
             new_group = str(new.get("group", "")).strip()
             promotion_target = authorized_backup_migration_target(new.get("info", ""), url)
+            primary_reclassification = authorized_primary_group_migration_target(new.get("info", ""), url, old_group) == new_group
             backup_promotion = old_group == "Backup" and new_group in PRIMARY_GROUPS and promotion_target == new_group
             duplicate_backup = (
                 old_group in PRIMARY_GROUPS and new_group == "Backup"
@@ -306,7 +307,7 @@ def verify(playlist: Path, state: Path):
                 and old_group == "Documentary & Wildlife"
                 and new_group == "Documentaries"
             )
-            migration_allowed = backup_promotion or duplicate_backup or new_channel_promotion or new_backup_to_backup or new_backup_primary_promotion or backup_to_review or authorized_primary_to_review or category_rename_migration
+            migration_allowed = primary_reclassification or backup_promotion or duplicate_backup or new_channel_promotion or new_backup_to_backup or new_backup_primary_promotion or backup_to_review or authorized_primary_to_review or category_rename_migration
             if old_group != new_group and not migration_allowed:
                 failures.append(f"Unapproved existing group change for {new['name']}: {old_group} -> {new_group}.")
             old_number = str(old.get("number", "")).strip()
