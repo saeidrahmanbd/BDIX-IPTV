@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 <div align="center">
 
 <img src="assets/BDIX-IPTV Neon Global Channel Hub.png"
@@ -107,7 +109,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/colors-3cfc323d7c.png" alt="Colors channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-star-plus-166000bdde.png" alt="Star Plus channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-zee-tv-b659c984ad.png" alt="Zee TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv.png" alt="&TV channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv.png" alt="&amp;TV channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%"><strong>+166</strong><br>more channels</td>
 </tr></table>
 
@@ -240,12 +242,12 @@ Both playlists include two groups outside the main lineup. They are listed for t
 | **Backup** | Alternative stream addresses for channels that also have an entry in a primary group. Backup entries share their primary entry's `tvg-id`, so they use the same guide data. | If a primary entry does not play, try the Backup entry for the same channel. |
 | **Review** | Entries awaiting manual review. Some duplicate a primary channel; others have no primary entry. | Unverified. Test before relying on them. Entries may be fixed, renamed, moved or removed. |
 
-Counts are snapshots, not live totals. The Master Playlist Update Report generated 17 December 2026 records 456 Backup stream entries; it does not provide a current Review count. The International Playlist audit generated 14 December 2026 records 523 Backup entries and 1,134 Review entries. The latest reports are the source of truth; counts can change after maintenance. Channel counts are unique `tvg-id` values where shown.
+Counts below are playlist-row snapshots checked on 17 December 2026. The [Master Playlist Update Report](reports/Update%20Report.md) records the same Backup total; the [International Playlist Audit (14 December 2026)](reports/international-playlist-audit.md) is retained as a dated historical audit, while the International counts below reflect the current playlist.
 
-| Playlist | Backup entries (channels) | Review entries (channels) |
+| Playlist | Backup entries | Review entries |
 |---|---|---|
-| Master | 456 entries (17 Dec report) | Not reported in latest Update Report |
-| International | 523 entries (14 Dec audit) | 1,134 entries (14 Dec audit) |
+| Master | 456 | 246 |
+| International | 521 | 1,163 |
 
 Review entries appear in the playlist under their own group name, so they will show in your player unless it filters them out.
 
