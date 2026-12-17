@@ -216,7 +216,7 @@ A public XMLTV program guide is available for the Master IPTV playlist. The Inte
 
 ### What to expect
 
-- **Coverage is partial.** The [EPG Coverage Report](reports/epg-coverage.md), generated 17 December 2026, audited 1,011 Master Playlist channel IDs: 540 (53.4%) had a source mapping and 495 (49.0%) had usable current/future source schedules. **These are source-side audit figures, not published-guide coverage.** The latest Update Report marks published XMLTV mapping and programme coverage as PENDING because the guide has not passed current freshness validation. Many channels will have no guide data.
+- **Published-guide freshness is currently unverified.** The latest [Update Report](reports/Update%20Report.md), generated 17 December 2026 at 11:07 UTC, marks published XMLTV mapping and programme coverage as **PENDING** because no current validated guide is available. The separate [EPG Coverage Report](reports/epg-coverage.md) was generated earlier that morning, before the latest playlist update; its source-side figures should not be treated as current published-guide coverage. Check the reports before relying on programme schedules. Many channels may have no guide data.
 - **Matching is by `tvg-id`.** The guide uses each playlist entry's `tvg-id` as its channel ID. These are not the upstream provider's source IDs, so a channel can play and still show no guide data.
 - **Times are UTC.** Program times include a `+0000` offset. Players convert them to local time when they read the offset correctly. If times look shifted, check your player's time zone setting before reporting a problem.
 - **The guide updates daily.** The [EPG refresh workflow](.github/workflows/epg-refresh.yml) runs on a daily schedule and when playlist or EPG inputs change. If a new guide fails its quality checks, the last validated guide is kept.
@@ -231,8 +231,6 @@ A public XMLTV program guide is available for the Master IPTV playlist. The Inte
 
 ---
 
-
-
 ## 🧭 Backup and Review groups
 
 Both playlists include two groups outside the main lineup. They are listed for transparency and behave differently from the main groups.
@@ -242,11 +240,11 @@ Both playlists include two groups outside the main lineup. They are listed for t
 | **Backup** | Alternative stream addresses for channels that also have an entry in a primary group. Backup entries share their primary entry's `tvg-id`, so they use the same guide data. | If a primary entry does not play, try the Backup entry for the same channel. |
 | **Review** | Entries awaiting manual review. Some duplicate a primary channel; others have no primary entry. | Unverified. Test before relying on them. Entries may be fixed, renamed, moved or removed. |
 
-Counts are snapshots, not live totals. The Master Playlist Update Report generated 17 December 2026 records 456 Backup stream entries. The International Playlist audit generated 14 December 2026 records 523 Backup entries and 1,134 Review entries. The latest reports are the source of truth; counts can change after maintenance. Channel counts are unique `tvg-id` values where shown.
+Counts are snapshots, not live totals. The Master Playlist Update Report generated 17 December 2026 records 456 Backup stream entries; it does not provide a current Review count. The International Playlist audit generated 14 December 2026 records 523 Backup entries and 1,134 Review entries. The latest reports are the source of truth; counts can change after maintenance. Channel counts are unique `tvg-id` values where shown.
 
 | Playlist | Backup entries (channels) | Review entries (channels) |
 |---|---|---|
-| Master | 456 entries (current report) | See latest audit report |
+| Master | 456 entries (17 Dec report) | Not reported in latest Update Report |
 | International | 523 entries (14 Dec audit) | 1,134 entries (14 Dec audit) |
 
 Review entries appear in the playlist under their own group name, so they will show in your player unless it filters them out.
