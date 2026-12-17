@@ -390,7 +390,10 @@ def authorized_new_backup_primary_promotion_target(info: str, url: str, original
 # Exact normalized channel identity + exact URL are required by the protection guard.
 AUTHORIZED_BACKUP_MIGRATIONS.update({
     "discovery": ("https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8", "Documentaries"),
-    "somoytv": ("https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts", "Bangladesh"),
+    "somoytv": [
+        ("https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8", "Bangladesh"),
+        ("https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts", "Bangladesh"),
+    ],
     # Pakistani sports are excluded from the master playlist's eligible lineup;
     # keep these orphan feeds in Review rather than promoting them.
     "ptvsports": [
