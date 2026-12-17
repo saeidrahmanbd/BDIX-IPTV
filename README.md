@@ -32,7 +32,7 @@ Free M3U/M3U8 playlist references for compatible IPTV players, featuring Banglad
 
 | | **Master Playlist** | **International Playlist** |
 |---|---|---|
-| **Collection** | Bangladesh, India, Pakistan, sports and selected international channels; also includes Kids, Religious and Documentary groups | Wider country-based selection, with substantial overlap with the Master Playlist and additional channels |
+| **Collection** | Bangladesh, India, Pakistan, sports and selected international channels; also includes Kids, Religious and Documentary groups | Complete superset: every Master Playlist channel, additional worldwide channels and an Adult group exclusive to this playlist |
 | **Sports** | Included | Included |
 | **Adult** | Not included | Separate Adult group |
 | **Get it** | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
@@ -190,7 +190,9 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 2. Add it to a compatible IPTV app using **Add Playlist by URL**.
 3. To use the TV guide, add the [XMLTV EPG URL](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml) in the app's EPG settings.
 
-For sports categories and setup notes, see the [Sports IPTV guide](https://saeidrahmanbd.github.io/BDIX-IPTV/sports-iptv.html).\n\n## 📱 Compatible IPTV players
+For sports categories and setup notes, see the [Sports IPTV guide](https://saeidrahmanbd.github.io/BDIX-IPTV/sports-iptv.html).
+
+## 📱 Compatible IPTV players
 
 The M3U/M3U8 playlists work with many IPTV applications and media players. Menu names and features vary by app, version and device.
 
@@ -214,7 +216,7 @@ A public XMLTV program guide is available for the Master IPTV playlist. The Inte
 
 ### What to expect
 
-- **Coverage is partial.** In the [EPG Coverage Report](reports/epg-coverage.md), generated 7 December 2026, 1,035 of 2,668 audited channel IDs (38.8%) had a source mapping, and 890 (33.4%) had usable current or future schedules. Many channels will have no guide data. This is expected.
+- **Coverage is partial.** The [EPG Coverage Report](reports/epg-coverage.md), generated 17 December 2026, audited 1,011 Master Playlist channel IDs: 540 (53.4%) had a source mapping and 495 (49.0%) had usable current/future source schedules. **These are source-side audit figures, not published-guide coverage.** The latest Update Report marks published XMLTV mapping and programme coverage as PENDING because the guide has not passed current freshness validation. Many channels will have no guide data.
 - **Matching is by `tvg-id`.** The guide uses each playlist entry's `tvg-id` as its channel ID. These are not the upstream provider's source IDs, so a channel can play and still show no guide data.
 - **Times are UTC.** Program times include a `+0000` offset. Players convert them to local time when they read the offset correctly. If times look shifted, check your player's time zone setting before reporting a problem.
 - **The guide updates daily.** The [EPG refresh workflow](.github/workflows/epg-refresh.yml) runs on a daily schedule and when playlist or EPG inputs change. If a new guide fails its quality checks, the last validated guide is kept.
@@ -240,12 +242,12 @@ Both playlists include two groups outside the main lineup. They are listed for t
 | **Backup** | Alternative stream addresses for channels that also have an entry in a primary group. Backup entries share their primary entry's `tvg-id`, so they use the same guide data. | If a primary entry does not play, try the Backup entry for the same channel. |
 | **Review** | Entries awaiting manual review. Some duplicate a primary channel; others have no primary entry. | Unverified. Test before relying on them. Entries may be fixed, renamed, moved or removed. |
 
-Counts at the time of writing (7 December 2026). Channel counts are unique `tvg-id` values.
+Counts are snapshots, not live totals. The Master Playlist Update Report generated 17 December 2026 records 456 Backup stream entries. The International Playlist audit generated 14 December 2026 records 523 Backup entries and 1,134 Review entries. The latest reports are the source of truth; counts can change after maintenance. Channel counts are unique `tvg-id` values where shown.
 
 | Playlist | Backup entries (channels) | Review entries (channels) |
 |---|---|---|
-| Master | 486 (259) | 151 (140) |
-| International | 577 (354) | 1,118 (957) |
+| Master | 456 entries (current report) | See latest audit report |
+| International | 523 entries (14 Dec audit) | 1,134 entries (14 Dec audit) |
 
 Review entries appear in the playlist under their own group name, so they will show in your player unless it filters them out.
 
