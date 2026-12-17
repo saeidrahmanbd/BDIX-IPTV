@@ -311,5 +311,5 @@ Original project code and documentation are available under the [MIT License](LI
 
 <img src="assets/footer.svg" alt="" width="100%">
 
-[⬆ Back to Top](#bdix-iptv)
+[⬆ Back to Top](#top)
 </div>
