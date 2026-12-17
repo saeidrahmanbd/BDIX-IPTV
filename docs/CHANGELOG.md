@@ -5,49 +5,38 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-12-16 — `IPTV-Playlist.m3u`
+### 2026-12-17 — `IPTV-Playlist.m3u`
 
-- New channel identities: **2**
+- New channel identities: **0**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **2 / 0**
+- Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **2**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
-
-Added channel identities (up to 10):
-- NM Media Channel HD (1080p) [Not 24/7]
-- Zodiak TV (1080p)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-16 — `International-Playlist.m3u`
+### 2026-12-17 — `International-Playlist.m3u`
 
-- New channel identities: **14**
-- Channel identities removed: **5**
-- Stream URLs added / removed: **15 / 11**
+- New channel identities: **11**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **12 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **13**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- BTV Chattogram
-- MNTV (Tamil)
-- Cinema 1 (540p)
-- Cinema 2 (540p)
-- Cinemax (Brazil) (720p)
-- FreeTV Movies 10 Stars
-- HBO 2 (Brazil) (720p)
-- HBO (Brazil) HD (720p)
-- HBO Mundi (720p)
-- HBO Pop (720p)
-
-Removed channel identities (up to 10):
-- Kerala Today TV
-- Real Madrid TV
-- WOW Kidz
-- WOW Kidz Tamil
-- WOW Kidz Telugu
+- Cine.Ar (1080p)
+- Film Mania Romania (480p)
+- HBO 3 (Poland) (1080p)
+- HBO Signature Latin America (1080p)
+- Look Thoong TV (720p) [Not 24/7]
+- Memorias TV Classic (1080p)
+- Memorias TV Tropical (1080p)
+- Messatida TV (720p)
+- OSN Movies Hollywood (1080p)
+- TCM Middle East (1080p)
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
