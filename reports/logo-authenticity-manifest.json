@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T11:11:46.890597+00:00",
+  "generated_at_utc": "2026-12-17T23:40:16.171838+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -8,14 +8,14 @@
   },
   "counts_by_playlist": {
     "IPTV-Playlist.m3u": 1700,
-    "International-Playlist.m3u": 4148
+    "International-Playlist.m3u": 4149
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "065cf1326cd5e89cd6d9a7a9e53e3955335d7255a5ae3bfa6f548d1ce4eee734",
-    "International-Playlist.m3u": "10055b4075553e43059c1fb2639bdad638c4ed710ed908170e547d32b4206c19"
+    "International-Playlist.m3u": "dc91cdbb2c7a52847598d8ba4f0a90105dd723968239c370281532645dbeda96"
   },
   "status_counts": {
-    "needs_review": 4791,
+    "needs_review": 4792,
     "third_party_verified": 1057
   },
   "status_counts_by_playlist": {
@@ -24,11 +24,11 @@
       "third_party_verified": 93
     },
     "International-Playlist.m3u": {
-      "needs_review": 3184,
+      "needs_review": 3185,
       "third_party_verified": 964
     }
   },
-  "entry_count": 5848,
+  "entry_count": 5849,
   "entries": [
     {
       "playlist": "IPTV-Playlist.m3u",
@@ -75745,6 +75745,19 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 8259,
+      "channel_name": "Mohammed Abdo (1080p)",
+      "tvg_id": "MohammedAbdo.sa@SD",
+      "channel_id": "MohammedAbdo.sa@SD",
+      "logo": "",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8261,
       "channel_name": "My Cinema Europe",
       "tvg_id": "MyCinemaEurope.ch@SD",
       "channel_id": "MyCinemaEurope.ch@SD",
@@ -75757,7 +75770,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8261,
+      "line": 8263,
       "channel_name": "Novosilky TV (720p)",
       "tvg_id": "NovosilkyTV.ua@SD",
       "channel_id": "NovosilkyTV.ua@SD",
@@ -75770,7 +75783,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8263,
+      "line": 8265,
       "channel_name": "OSN Movies Hollywood (1080p)",
       "tvg_id": "OSNMoviesHollywood.ae@SD",
       "channel_id": "OSNMoviesHollywood.ae@SD",
@@ -75783,7 +75796,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8265,
+      "line": 8267,
       "channel_name": "Riah TV (720p)",
       "tvg_id": "RiahTV.us@HD",
       "channel_id": "RiahTV.us@HD",
@@ -75796,7 +75809,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8267,
+      "line": 8269,
       "channel_name": "Star Movies Middle East (720p)",
       "tvg_id": "StarMoviesMiddleEast.ae@SD",
       "channel_id": "StarMoviesMiddleEast.ae@SD",
@@ -75809,7 +75822,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8269,
+      "line": 8271,
       "channel_name": "TCM Middle East (1080p)",
       "tvg_id": "TCMMiddleEast.us@SD",
       "channel_id": "TCMMiddleEast.us@SD",
@@ -75822,7 +75835,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8271,
+      "line": 8273,
       "channel_name": "Tvoye Kino Action",
       "tvg_id": "TvoyeKinoAction.ua@SD",
       "channel_id": "TvoyeKinoAction.ua@SD",
@@ -75835,7 +75848,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8273,
+      "line": 8275,
       "channel_name": "Tvoye Kino Hit",
       "tvg_id": "TvoyeKinoHit.ua@SD",
       "channel_id": "TvoyeKinoHit.ua@SD",
@@ -75848,7 +75861,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8275,
+      "line": 8277,
       "channel_name": "Tvoye Kino Relax",
       "tvg_id": "TvoyeKinoRelax.ua@SD",
       "channel_id": "TvoyeKinoRelax.ua@SD",
@@ -75861,7 +75874,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8277,
+      "line": 8279,
       "channel_name": "B4U Music",
       "tvg_id": "B4UMusic.in@India",
       "channel_id": "B4UMusic.in@India",
@@ -75874,7 +75887,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8279,
+      "line": 8281,
       "channel_name": "Balle Balle",
       "tvg_id": "BalleBalle.in@SD",
       "channel_id": "BalleBalle.in@SD",
@@ -75887,7 +75900,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8281,
+      "line": 8283,
       "channel_name": "Bhojpuri Cinema",
       "tvg_id": "BhojpuriCinema.in@SD",
       "channel_id": "BhojpuriCinema.in@SD",
@@ -75900,7 +75913,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8283,
+      "line": 8285,
       "channel_name": "Cinemax Asia [ ]",
       "tvg_id": "CinemaxAsia.sg@HD",
       "channel_id": "CinemaxAsia.sg@HD",
@@ -75913,24 +75926,11 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8285,
+      "line": 8287,
       "channel_name": "Cinemax Latin America",
       "tvg_id": "CinemaxLatinAmerica.us@SD",
       "channel_id": "CinemaxLatinAmerica.us@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinemax-latin-america-720p.png",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
-      "registry_conflict": ""
-    },
-    {
-      "playlist": "International-Playlist.m3u",
-      "line": 8287,
-      "channel_name": "FON Music",
-      "tvg_id": "FONMusic.us",
-      "channel_id": "FONMusic.us",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fon-music.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -75953,6 +75953,19 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 8291,
+      "channel_name": "FON Music",
+      "tvg_id": "FONMusic.us",
+      "channel_id": "FONMusic.us",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fon-music.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 8293,
       "channel_name": "HBO Latin America",
       "tvg_id": "HBOLatinAmerica.us@HD",
       "channel_id": "HBOLatinAmerica.us@HD",
@@ -75965,7 +75978,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8293,
+      "line": 8295,
       "channel_name": "HBO Xtreme Latin America",
       "tvg_id": "HBOXtremeLatinAmerica.us@SD",
       "channel_id": "HBOXtremeLatinAmerica.us@SD",
@@ -75978,7 +75991,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8295,
+      "line": 8297,
       "channel_name": "Kinoteatr",
       "tvg_id": "Kinoteatr.uz@SD",
       "channel_id": "Kinoteatr.uz@SD",
@@ -75991,7 +76004,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8297,
+      "line": 8299,
       "channel_name": "Nashe Novoe Kino",
       "tvg_id": "NasheNovoeKino.ru@SD",
       "channel_id": "NasheNovoeKino.ru@SD",
@@ -76004,7 +76017,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8299,
+      "line": 8301,
       "channel_name": "Sony Movies Latin America",
       "tvg_id": "SonyMoviesLatinAmerica.us@SD",
       "channel_id": "SonyMoviesLatinAmerica.us@SD",
@@ -76017,7 +76030,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8301,
+      "line": 8303,
       "channel_name": "Viasat Kino Action",
       "tvg_id": "custom.viasat-kino-action-ua-movie",
       "channel_id": "custom.viasat-kino-action-ua-movie",
@@ -76030,7 +76043,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8303,
+      "line": 8305,
       "channel_name": "Viasat Kino Comedy",
       "tvg_id": "ViasatKinoComedy.ua@SD",
       "channel_id": "ViasatKinoComedy.ua@SD",
@@ -76043,7 +76056,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 8305,
+      "line": 8307,
       "channel_name": "Viasat Kino World",
       "tvg_id": "ViasatKinoWorld.ua@SD",
       "channel_id": "ViasatKinoWorld.ua@SD",
