@@ -1,8 +1,8 @@
 # Update Report
 
-_Last generated: **2026-12-17 03:40 UTC**_
+_Last generated: **2026-12-17 04:52 UTC**_
 
-Source playlist SHA-256: **10976e39f82d2fa78e98541e1b4b2b7ecd7885c302faa45da40871af9a6dc03c**
+Source playlist SHA-256: **832d9c6b0ee681c91999002a324b0e305642350f56015d2549fd286e13e6ed80**
 
 ## Playlist Definitions
 - **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
@@ -10,43 +10,43 @@ Source playlist SHA-256: **10976e39f82d2fa78e98541e1b4b2b7ecd7885c302faa45da4087
 
 | Metric | Current |
 |---|---:|
-| Streams | **1645** |
-| Active Channel Identities | **980** |
-| Active Primary Streams | **980** |
+| Streams | **1662** |
+| Active Channel Identities | **982** |
+| Active Primary Streams | **982** |
 | Bangladesh | **67** |
-| India | **343** |
-| Backup Stream Entries | **444** |
-| IPTV Local Logos | **99.9%** |
+| India | **345** |
+| Backup Stream Entries | **459** |
+| IPTV Local Logos | **STALE** |
 | IPTV EPG Programme Coverage | **48%** |
 | IPTV EPG Mapping | **52.7%** |
-| Stream Health Tested | **1645** |
-| Stream Health Failures | **274** |
-| Persistent Failures | **75** |
-| Near-Duplicate URL Families | **8** |
-| Audit findings (review warnings included) | **17** |
-| Pre-Publish Gate | **PASS** |
+| Stream Health Tested | **STALE** |
+| Stream Health Failures | **STALE** |
+| Persistent Failures | **STALE** |
+| Near-Duplicate URL Families | **STALE / UNKNOWN** |
+| Audit findings (review warnings included) | **STALE / UNKNOWN** |
+| Pre-Publish Gate | **STALE / UNKNOWN** |
 | Pre-Publish Gate Generated | **2026-12-17T03:38:28+00:00** |
 
-## Quality Controls 
-- Duplicate stream URLs: **0**
-- Metadata conflicts (canonical primary scope): **0**
-- Same-name / different-ID collisions (canonical primary scope): **2**
+## Quality Controls (STALE / UNKNOWN — saved audit values shown for reference)
+- Duplicate stream URLs: **STALE / UNKNOWN (last saved: 0)**
+- Metadata conflicts (canonical primary scope): **STALE / UNKNOWN (last saved: 0)**
+- Same-name / different-ID collisions (canonical primary scope): **STALE / UNKNOWN (last saved: 2)**
 - Cross-queue metadata identity variants: **0**
 - Cross-queue same-name / different-ID collisions: **14**
-- Duplicate primary identities: **0**
-- Primary channel-number collisions: **0**
-- Primary entries missing channel numbers: **0**
-- Logo exceptions: **2**
-- Malformed EXTINF entries: **0**
-- Category block-order issues: **0**
-- Alphabetical ordering issues: **15**
-- Signed/tokenized URLs: **9**
+- Duplicate primary identities: **STALE / UNKNOWN (last saved: 0)**
+- Primary channel-number collisions: **STALE / UNKNOWN (last saved: 0)**
+- Primary entries missing channel numbers: **STALE / UNKNOWN (last saved: 0)**
+- Logo exceptions: **STALE / UNKNOWN (last saved: 2)**
+- Malformed EXTINF entries: **STALE / UNKNOWN (last saved: 0)**
+- Category block-order issues: **STALE / UNKNOWN (last saved: 0)**
+- Alphabetical ordering issues: **STALE / UNKNOWN (last saved: 15)**
+- Signed/tokenized URLs: **STALE / UNKNOWN (last saved: 9)**
 
 ## Safety & Automation
 - Stream health is non-destructive and keeps per-URL failure history.
 - Backup streams are never automatically deleted because of health failures.
 - `Backup` stores alternate streams; `Review`, `New Channels`, and `New Backups` are review-only queues and are excluded from Xtream.
-- Pre-publish gate status: **PASS**
+- Pre-publish gate status: **STALE / UNKNOWN**
 - Canonical channel identity index: reports/channel-identity-index.json
 
 ## Counting Scope
@@ -56,9 +56,9 @@ Source playlist SHA-256: **10976e39f82d2fa78e98541e1b4b2b7ecd7885c302faa45da4087
 - **Backup Stream Entries** count playlist rows, not independent CDN/origin infrastructures. Backup independence is reviewed separately.
 
 ## EPG
-- EPG IDs audited: **980**
-- Mapped: **516 (52.7%)**
-- Current/future programme coverage: **470/980 (48.0%)**
+- EPG IDs audited: **982**
+- Mapped: **518 (52.7%)**
+- Current/future programme coverage: **471/982 (48.0%)**
 - No mapping: **464**
 - EPG metric scope: **IPTV-Playlist.m3u published-guide row (verified against both current playlist inventories)**
 - Programme coverage and freshness are measured from the published XMLTV; technical validation checks data integrity, not upstream licensing.
@@ -66,10 +66,10 @@ Source playlist SHA-256: **10976e39f82d2fa78e98541e1b4b2b7ecd7885c302faa45da4087
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
-| Playlist audit | **2026-12-17T03:38:27.515871+00:00** | **CURRENT** |
-| EPG coverage / two-playlist inventory | **2026-12-17T01:17:15+00:00** | **CURRENT** |
-| Stream health | **2026-12-17T03:40:04+00:00** | **CURRENT** |
-| Pre-publish gate | **2026-12-17T03:38:28+00:00** | **CURRENT** |
+| Playlist audit | **2026-12-17T03:38:27.515871+00:00** | **STALE** |
+| EPG coverage / two-playlist inventory | **2026-12-17T04:52:25+00:00** | **CURRENT** |
+| Stream health | **2026-12-17T03:40:04+00:00** | **STALE** |
+| Pre-publish gate | **2026-12-17T03:38:28+00:00** | **STALE** |
 
 ## Maintenance History
 - Recent records displayed: **30** (latest 30 entries; the stored history is retained separately)
