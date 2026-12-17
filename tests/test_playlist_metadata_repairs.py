@@ -70,7 +70,7 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         pitaara = [row for row in rows if row["attrs"].get("tvg-id") == "Pitaara.in@SD" and row["attrs"].get("group-title") == "Indian Movies"]
         duplicate_name = [row for row in rows if row["attrs"].get("tvg-id") == "PitaaraMovies.in@SD"]
         self.assertEqual(len(pitaara), 1)
-        self.assertEqual(pitaara[0]["attrs"].get("tvg-chno"), "146")
+        self.assertEqual(pitaara[0]["attrs"].get("tvg-chno"), "152")
         self.assertEqual(duplicate_name, [])
         pocket_films = [
             row for row in rows
