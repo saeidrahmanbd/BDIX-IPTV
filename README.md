@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/BDIX-IPTV Neon Global Channel Hub.png"
+<img src="assets/BDIX-IPTV-Neon-Global-Channel-Hub.png"
      alt="BDIX-IPTV: Bangladesh, India, Pakistan, sports and international IPTV playlists"
      width="100%">
 
@@ -265,7 +265,7 @@ A Windows companion for playlist editing, XMLTV management, stream diagnostics, 
 
 [Playlist guide](https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html) · [বাংলা গাইড](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html) · [Stream health report](reports/stream-health.md) · [EPG coverage report](reports/epg-coverage.md) · [Playlist audit](reports/iptv-playlist-audit.md) · [Documentation](docs/README.md) · [Contributing](docs/CONTRIBUTING.md) · [GitHub Actions](https://github.com/saeidrahmanbd/BDIX-IPTV/actions)
 
-## FAQ
+## ❓ FAQ
 
 <details>
 <summary><strong>Why might a channel not play?</strong></summary>
@@ -285,7 +285,7 @@ Not every channel has schedule data. The playlist's `tvg-id` must match an ID in
 [Open an issue](https://github.com/saeidrahmanbd/BDIX-IPTV/issues) or read the [contributing guide](docs/CONTRIBUTING.md). Never post private provider credentials or access tokens.
 </details>
 
-## Contact
+## 📬 Contact
 
 <div align="center">
 
@@ -297,7 +297,7 @@ Not every channel has schedule data. The playlist's `tvg-id` must match an ID in
 
 </div>
 
-## License & disclaimer
+## ⚖️ License & disclaimer
 
 Original project code and documentation are available under the [MIT License](LICENSE), to the extent owned by the maintainer. Third-party names, logos, trademarks, program information and stream references remain subject to their respective owners' rights and terms. Users are responsible for complying with applicable laws and third-party service terms.
 
