@@ -1,22 +1,22 @@
 # IPTV Maintenance Report
 
-_Generated: **2026-12-17 04:53 UTC**_
+_Generated: **2026-12-17 05:44 UTC**_
 
-Source playlist SHA-256: **832d9c6b0ee681c91999002a324b0e305642350f56015d2549fd286e13e6ed80**
+Source playlist SHA-256: **424d228162bb8102dd7f9f3fe02997a90b9af1e66ced5852ced4a91c456c339b**
 
 | Item | Result |
 |---|---:|
-| Current playlist streams | **1662** |
-| Active channel identities | **982** |
-| Backup stream entries | **459** |
-| EPG IDs audited | **982** |
-| Logo exceptions | **STALE / UNKNOWN** |
-| EPG mapping | **52.7%** |
-| EPG programme coverage | **48%** |
-| Health failures | **STALE** |
-| Persistent health failures | **STALE** |
-| Audit findings (review warnings included) | **STALE / UNKNOWN** |
-| Pre-publish gate | **STALE / UNKNOWN** |
+| Current playlist streams | **1687** |
+| Active channel identities | **994** |
+| Backup stream entries | **472** |
+| EPG IDs audited | **PENDING — guide not current** |
+| Logo exceptions | **2** |
+| EPG mapping | **PENDING — guide not current** |
+| EPG programme coverage | **PENDING** |
+| Health failures | **230** |
+| Persistent health failures | **75** |
+| Audit findings (review warnings included) | **5** |
+| Pre-publish gate | **PASS** |
 
 ## Playlist Definitions
 - **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels; religious, kids and documentary channels are complementary.

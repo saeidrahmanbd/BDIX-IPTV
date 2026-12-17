@@ -1,17 +1,17 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-17T05:25:22+00:00**
+Generated: **2026-12-17T05:43:09+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **0b1a44143f4ab7ffe756e8979997068a34e54f2cc13d4d1f6a809c1d2e93ef35**
-- International-Playlist.m3u SHA-256: **3ee42d34dbe4306e4e1af1ce6da08b02bb071408bf70092cfdecf050c13f8b13**
+- IPTV-Playlist.m3u SHA-256: **424d228162bb8102dd7f9f3fe02997a90b9af1e66ced5852ced4a91c456c339b**
+- International-Playlist.m3u SHA-256: **10055b4075553e43059c1fb2639bdad638c4ed710ed908170e547d32b4206c19**
 
 ## Summary
 
-- Safe repairs applied this run: **0**
+- Safe repairs applied this run: **0 (read-only mode)**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
@@ -2261,7 +2261,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | 2TV Sport | 2tv-1080p.png | Sports |
 | International-Playlist.m3u | ACE TV Sports | ace-tv-4e1e9439edac46b8673d.png | Sports |
 | International-Playlist.m3u | ACI Sport TV | aci-sport-tv-1cac42a81a.png | Sports |
-| International-Playlist.m3u | CCTV-5+ | cctv5-plus.png | Sports |
 | International-Playlist.m3u | CCTV-Golf & Tennis | cctv-golf-and-tennis-68e8bff175.png | Sports |
 | International-Playlist.m3u | Channel Fight | channel-fight.png | Sports |
 | International-Playlist.m3u | DSports 1 | dsports.png | Sports |
@@ -2464,6 +2463,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Muz TV Uzbekistan | muz-tv-uzbekistan-218f3c70a9.png | Uzbekistan |
 | International-Playlist.m3u | Tra Vinh TV | verified-tra-vinh-tv-1080p-549e4e27d4.png | Vietnam |
 | International-Playlist.m3u | Vinh Long TV 3 | vinh-long-tv-3-31bea4254b.png | Vietnam |
+| International-Playlist.m3u | CCTV-5+ | cctv5-plus.png | Review |
 | International-Playlist.m3u | Pluto TV Comedias Romanticas | verified-pluto-tv-comedias-romanticas-e08fb60661.png | Review |
 | International-Playlist.m3u | C Malayalam TV | c-malayalam-tv-1080p-3b1c6293f5.png | Review |
 | International-Playlist.m3u | Teletoon+ | teletoon-plus-5964656136.png | Review |
