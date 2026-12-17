@@ -8,15 +8,18 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 ### 2026-12-17 — `IPTV-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **1**
-- Stream URLs added / removed: **0 / 3**
+- Channel identities removed: **4**
+- Stream URLs added / removed: **0 / 5**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Removed channel identities (up to 10):
-- Friends TV
+- Max Sport 1
+- NM Media Channel HD (1080p) [Not 24/7]
+- Zodiak TV (1080p)
+- Sport Extra
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-17 — `International-Playlist.m3u`
