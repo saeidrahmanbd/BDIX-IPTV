@@ -144,6 +144,11 @@ AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS = {
         "Review",
         "Indian Bangla",
     ),
+    "ptvsports": (
+        "http://103.16.24.4:8083/4.m3u8",
+        "Review",
+        "Sports",
+    ),
     "tvoneuk": (
         "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tvoneuksni.stream/tracks-v1a1/mono.m3u8",
         "Review",
