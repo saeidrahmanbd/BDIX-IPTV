@@ -1,6 +1,6 @@
 # IPTV Maintenance Report
 
-_Generated: **2026-12-17 05:44 UTC**_
+_Generated: **2026-12-17 06:00 UTC**_
 
 Source playlist SHA-256: **424d228162bb8102dd7f9f3fe02997a90b9af1e66ced5852ced4a91c456c339b**
 
@@ -9,10 +9,10 @@ Source playlist SHA-256: **424d228162bb8102dd7f9f3fe02997a90b9af1e66ced5852ced4a
 | Current playlist streams | **1687** |
 | Active channel identities | **994** |
 | Backup stream entries | **472** |
-| EPG IDs audited | **PENDING — guide not current** |
+| EPG IDs audited | **994** |
 | Logo exceptions | **2** |
-| EPG mapping | **PENDING — guide not current** |
-| EPG programme coverage | **PENDING** |
+| EPG mapping | **53.0%** |
+| EPG programme coverage | **48%** |
 | Health failures | **230** |
 | Persistent health failures | **75** |
 | Audit findings (review warnings included) | **5** |
