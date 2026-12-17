@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-17T06:12:03+00:00**
+Generated: **2026-12-17T06:47:54+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **424d228162bb8102dd7f9f3fe02997a90b9af1e66ced5852ced4a91c456c339b**
+- IPTV-Playlist.m3u SHA-256: **64c580db8d790ea881412fe336c5838d281edb26cc94bc859bdca72b4cbed511**
 - International-Playlist.m3u SHA-256: **10055b4075553e43059c1fb2639bdad638c4ed710ed908170e547d32b4206c19**
 
 ## Summary
@@ -15,10 +15,10 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
-- Raster/SVG assets with short side under 64 px: **171**
+- Raster/SVG assets with short side under 64 px: **172**
 - Exact-byte duplicate asset clusters: **773**
-- Playlist references whose asset stem differs from the normalized channel name: **2132**
-- Unreferenced image assets immediately inside logos/: **1012** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2138**
+- Unreferenced image assets immediately inside logos/: **1009** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -165,6 +165,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | rally-tv.png | 194×61 | yes |
 | retro-music-tv-1080p-610715c3c9.png | 256×60 | yes |
 | retro-music-tv.png | 256×60 | yes |
+| revolt.png | 246×57 | no |
 | rk-tv-a1dc3f858f40faafe983.png | 496×62 | yes |
 | rs-sports-2.png | 260×39 | yes |
 | ryan-and-friends-a5fae48e0c.png | 512×63 | yes |
@@ -1582,8 +1583,14 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
+| IPTV-Playlist.m3u | Cinemax West | cinemax-united-states-west-720p.png | New Channels |
+| IPTV-Playlist.m3u | Deewana HD | deewana-hd.png | New Channels |
 | IPTV-Playlist.m3u | NM Media Channel HD (1080p) [Not 24/7] | nm-media-channel-adf4a8ecc0dbe61589c3.png | New Channels |
+| IPTV-Playlist.m3u | Star Channel Latin America | star-channel-latin-america-8eaa8f6d2cf40342914f.png | New Channels |
+| IPTV-Playlist.m3u | Star Gold HD | star-gold-hd-1080p.png | New Channels |
+| IPTV-Playlist.m3u | Warner Channel Mexico | warner-channel-mexico.png | New Channels |
 | IPTV-Playlist.m3u | Zodiak TV (1080p) | zodiak-tv.png | New Channels |
+| IPTV-Playlist.m3u | Somoy TV | somoy-tv.png | New Backups |
 | IPTV-Playlist.m3u | A-Plus TV | a-plus-tv.png | Review |
 | IPTV-Playlist.m3u | Al Wafa Tarim TV | al-wafa-tarim-tv-1751aa129e150565dedc.png | Review |
 | IPTV-Playlist.m3u | AMN TV | amn-tv.png | Review |

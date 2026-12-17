@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-17T06:13:26+00:00**
-IPTV-Playlist.m3u SHA-256: **424d228162bb8102dd7f9f3fe02997a90b9af1e66ced5852ced4a91c456c339b**
+Generated: **2026-12-17T06:49:15+00:00**
+IPTV-Playlist.m3u SHA-256: **64c580db8d790ea881412fe336c5838d281edb26cc94bc859bdca72b4cbed511**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -13,7 +13,7 @@ Generated from the current playlist and latest available stream-health report. C
 - Signed endpoints with expired embedded expiry: **0**
 - Signed endpoints expiring within 72 hours: **0**
 - Signed endpoints with no parseable expiry: **0**
-- Xtream-style credential paths (credentials redacted): **22**
+- Xtream-style credential paths (credentials redacted): **23**
 - Proxy/worker-host routes: **0** (0 primary, 0 Backup)
 - /api/play/ relay routes: **0**
 - Expiry is parsed only from explicit Unix timestamps; opaque signatures remain UNKNOWN and are never guessed.
@@ -22,9 +22,9 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1687 |
-| Reachable | 1449 |
-| Failed this check | 238 |
+| Streams tested | 1705 |
+| Reachable | 1464 |
+| Failed this check | 241 |
 | Persistent failures (3+ consecutive) | 75 |
 
 ### Persistent failures
@@ -74,7 +74,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Jamuna TV** — Review — consecutive failed days: **9** — HTTP 404
 - **Kalika TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Kerala Today TV** — Review — consecutive failed days: **4** — HTTP 404
-- **MTV Local** — Review — consecutive failed days: **3** — HTTP 404
+- **MTV Local** — Review — consecutive failed days: **3** — 206
 - **Maasranga TV** — Review — consecutive failed days: **9** — HTTP 404
 - **Maasranga TV** — Review — consecutive failed days: **9** — HTTP 404
 - **Marquee Sports Network** — Review — consecutive failed days: **9** — HTTP 404
@@ -174,6 +174,7 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | Zee Action | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/967.ts |
 | Zee Anmol | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/203.ts |
 | Zee Bangla | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
+| Somoy TV | New Backups | rgkkw.live | /live/[REDACTED]/[REDACTED]/422.ts |
 | beIN SPORTS 3 | Review | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/89342.ts |
 | BEIN SPORTS 4 | Review | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78381.ts |
 | BEIN SPORTS 5 | Review | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78382.ts |

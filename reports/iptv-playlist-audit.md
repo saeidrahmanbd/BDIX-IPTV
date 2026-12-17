@@ -1,14 +1,14 @@
 # IPTV Playlist Audit
-Generated: **2026-12-17T06:12:04.549871+00:00**
-Source playlist SHA-256: **424d228162bb8102dd7f9f3fe02997a90b9af1e66ced5852ced4a91c456c339b**
+Generated: **2026-12-17T06:47:55.745333+00:00**
+Source playlist SHA-256: **64c580db8d790ea881412fe336c5838d281edb26cc94bc859bdca72b4cbed511**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1687**
-- Unique channel IDs: **1104**
+- Playlist entries: **1705**
+- Unique channel IDs: **1121**
 - IDs with multiple streams: **291**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
@@ -21,7 +21,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Logo exceptions requiring repair: **2**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1687**
+- Logo references checked: **1705**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **8**
 - Primary channel-number collisions: **0**
@@ -37,7 +37,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **9**
 - Static route-selector parameters (not auth tokens): **1**
-- Embedded Xtream-style credential paths (redacted): **22**
+- Embedded Xtream-style credential paths (redacted): **23**
 - Sensitive routes quarantined in Review: **10**
 
 
@@ -1099,8 +1099,9 @@ No same-ID label variants found across groups.
 - Shubh Cinema TV — Backup — https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index_8.m3u8
 - Shubh Cinema TV — Backup — https://fta.ektv.in/live/49/49_0.m3u8
 - Shubh Cinema TV — Backup — https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8
-### somoynewstv.bd (3 streams)
+### somoynewstv.bd (4 streams)
 - Somoy TV — Bangladesh — https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8
+- Somoy TV — New Backups — https://rgkkw.live/live/[REDACTED]/[REDACTED]/422.ts
 - Somoy TV — Review — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/38.m3u8
 - Somoy TV — Review — https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8
 ### sonarbangla.in@sd (2 streams)
@@ -1334,6 +1335,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 - **Zee Action** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/967.ts
 - **Zee Anmol** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/203.ts
 - **Zee Bangla** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/98881.ts
+- **Somoy TV** — New Backups — https://rgkkw.live/live/[REDACTED]/[REDACTED]/422.ts
 - **beIN SPORTS 3** — Review — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/89342.ts
 - **BEIN SPORTS 4** — Review — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78381.ts
 - **BEIN SPORTS 5** — Review — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78382.ts
@@ -1344,7 +1346,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **1685**
+- Healthy/local references: **1703**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair

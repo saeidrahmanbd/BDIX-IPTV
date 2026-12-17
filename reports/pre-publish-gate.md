@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-17T06:12:05+00:00**
-Source playlist SHA-256: **424d228162bb8102dd7f9f3fe02997a90b9af1e66ced5852ced4a91c456c339b**
+Generated: **2026-12-17T06:47:56+00:00**
+Source playlist SHA-256: **64c580db8d790ea881412fe336c5838d281edb26cc94bc859bdca72b4cbed511**
 
 Status: **PASS**
 
-- Current entries: **1687**
+- Current entries: **1705**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -61,6 +61,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 - entries missing tvg-language: 2
 - raw resolution/geoblock tags in channel names: 1
 - missing logos: 2
+- New queue candidates pending owner review: 10
 
 ## Review-queue logo gaps
 
@@ -78,7 +79,16 @@ None.
 
 ## Queue validation
 
-Queue country checks completed.
+- Cinemax West has provisional/unverified queue country US
+- HBO+ Latin America has provisional/unverified queue country INT
+- Heartland has provisional/unverified queue country US
+- Revolt has provisional/unverified queue country US
+- Star Channel Latin America has provisional/unverified queue country INT
+- Star Gold HD country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Star Utsav Movies country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Starz West has provisional/unverified queue country US
+- Warner Channel Mexico has provisional/unverified queue country MX
+- XITE Hits UK has provisional/unverified queue country GB
 
 ## Missing local logo files
 

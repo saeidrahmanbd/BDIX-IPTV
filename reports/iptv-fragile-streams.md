@@ -1,11 +1,11 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-17T06:13:26+00:00**
-IPTV-Playlist.m3u SHA-256: **424d228162bb8102dd7f9f3fe02997a90b9af1e66ced5852ced4a91c456c339b**
+Generated: **2026-12-17T06:49:15+00:00**
+IPTV-Playlist.m3u SHA-256: **64c580db8d790ea881412fe336c5838d281edb26cc94bc859bdca72b4cbed511**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
-- Flagged streams: **366**
+- Flagged streams: **367**
 
 | Channel | Group | Reason | Sanitized URL |
 |---|---|---|---|
@@ -315,6 +315,7 @@ These streams are not automatically removed. URL credentials, user information a
 | Zee Anmol | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/203.ts` |
 | Zee Bangla | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/98881.ts` |
 | NM Media Channel HD (1080p) [Not 24/7] | New Channels | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/newmedia2924/index.m3u8` |
+| Somoy TV | New Backups | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/422.ts` |
 | A Sports | Review | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/17.m3u8` |
 | Al Wafa Tarim TV | Review | credential-bearing route pattern (values redacted) | `https://ammedia.siar.us/ammedia/live/playlist.m3u8` |
 | Bangla Vision | Review | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/44.m3u8` |

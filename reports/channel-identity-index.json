@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T06:13:26+00:00",
+  "generated": "2026-12-17T06:49:15+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -2149,6 +2149,20 @@
       "primary": 1,
       "backup": 0
     },
+    "cinemax": {
+      "names": [
+        "Cinemax West"
+      ],
+      "ids": [
+        "cinemax.us@west"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "cinemaxeast": {
       "names": [
         "Cinemax East"
@@ -2346,6 +2360,34 @@
       "streams": 2,
       "primary": 1,
       "backup": 1
+    },
+    "colorscineplexbollywood": {
+      "names": [
+        "Colors Cineplex Bollywood"
+      ],
+      "ids": [
+        "colorscineplexbollywood.in"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "colorscineplexsuperhits": {
+      "names": [
+        "Colors Cineplex Superhits"
+      ],
+      "ids": [
+        "colorscineplexsuperhits.in"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "colorsgujarati": {
       "names": [
@@ -5470,6 +5512,20 @@
       "primary": 2,
       "backup": 2
     },
+    "deewanahd": {
+      "names": [
+        "Deewana HD"
+      ],
+      "ids": [
+        "deewanahd.in"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "deshbanglatv": {
       "names": [
         "Desh Bangla TV"
@@ -7345,6 +7401,34 @@
       ],
       "groups": [
         "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "hbopluslatinamerica": {
+      "names": [
+        "HBO+ Latin America"
+      ],
+      "ids": [
+        "hbopluslatinamerica.us"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "heartland": {
+      "names": [
+        "Heartland"
+      ],
+      "ids": [
+        "heartland.us@eastern"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -11773,6 +11857,20 @@
       "primary": 1,
       "backup": 1
     },
+    "revolt": {
+      "names": [
+        "Revolt"
+      ],
+      "ids": [
+        "revolt.us"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "rictoday": {
       "names": [
         "RiC today"
@@ -12517,10 +12615,11 @@
       ],
       "groups": [
         "Bangladesh",
+        "New Backups",
         "Review"
       ],
-      "streams": 3,
-      "primary": 3,
+      "streams": 4,
+      "primary": 4,
       "backup": 0
     },
     "sonarbangla": {
@@ -12699,6 +12798,20 @@
       "primary": 1,
       "backup": 0
     },
+    "sonypal": {
+      "names": [
+        "Sony Pal"
+      ],
+      "ids": [
+        "sonypal.in@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "sonysportsten1": {
       "names": [
         "Sony Sports Ten 1"
@@ -12771,6 +12884,20 @@
       ],
       "streams": 2,
       "primary": 2,
+      "backup": 0
+    },
+    "sonywah": {
+      "names": [
+        "Sony Wah"
+      ],
+      "ids": [
+        "sonywah.in@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
       "backup": 0
     },
     "sonyyay": {
@@ -13031,6 +13158,34 @@
       "primary": 1,
       "backup": 0
     },
+    "starchannellatinamerica": {
+      "names": [
+        "Star Channel Latin America"
+      ],
+      "ids": [
+        "starchannellatinamerica.us"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "stargoldhd": {
+      "names": [
+        "Star Gold HD"
+      ],
+      "ids": [
+        "stargoldhd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "stargoldselect": {
       "names": [
         "Star Gold Select"
@@ -13102,6 +13257,20 @@
       ],
       "streams": 2,
       "primary": 2,
+      "backup": 0
+    },
+    "starmoviesselect": {
+      "names": [
+        "Star Movies Select"
+      ],
+      "ids": [
+        "starmoviesselect.in@hd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
       "backup": 0
     },
     "starnews": {
@@ -13234,6 +13403,34 @@
       "primary": 2,
       "backup": 0
     },
+    "starutsav": {
+      "names": [
+        "Star Utsav"
+      ],
+      "ids": [
+        "starutsav.in@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "starutsavmovies": {
+      "names": [
+        "Star Utsav Movies"
+      ],
+      "ids": [
+        "starutsavmovies"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "starvijay": {
       "names": [
         "Star Vijay"
@@ -13243,6 +13440,20 @@
       ],
       "groups": [
         "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "starz": {
+      "names": [
+        "Starz West"
+      ],
+      "ids": [
+        "starz.us@west"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -14807,6 +15018,20 @@
       "primary": 1,
       "backup": 0
     },
+    "warnerchannel": {
+      "names": [
+        "Warner Channel Mexico"
+      ],
+      "ids": [
+        "warnerchannel.us@mexico"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "wasebtv": {
       "names": [
         "Waseb TV"
@@ -15113,6 +15338,20 @@
       ],
       "groups": [
         "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "xitehits": {
+      "names": [
+        "XITE Hits UK"
+      ],
+      "ids": [
+        "xitehits.nl@uk"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
