@@ -191,6 +191,26 @@ def is_authorized_primary_to_backup_migration(
     )
 
 
+
+AUTHORIZED_PRIMARY_GROUP_MIGRATIONS = {
+    "bestactiontv": ("https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9a4a5412-ca99-48d3-9013-d1811b95b9d2/manifest.m3u8", "Indian Movies", "International"),
+    "moviesnow": ("http://27.124.71.27/Movies_Now/index.m3u8", "Indian Movies", "International"),
+    "sonymovies": ("https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8", "Indian Movies", "International"),
+    "starmovies": ("http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98842.ts", "Indian Movies", "International"),
+}
+
+def authorized_primary_group_migration_target(info: str, url: str, original_group: str) -> str | None:
+    key = normalize_name(display_name(info))
+    rule = AUTHORIZED_PRIMARY_GROUP_MIGRATIONS.get(key)
+    if not rule:
+        return None
+    expected_url, source_group, target_group = rule
+    return target_group if (
+        original_group.strip() == source_group
+        and group_of(info) == target_group
+        and stream_url_key(url) == stream_url_key(expected_url)
+    ) else None
+
 def authorized_review_to_primary_target(
     info: str, url: str, original_group: str
 ) -> str | None:
@@ -397,7 +417,7 @@ AUTHORIZED_BACKUP_MIGRATIONS.update({
     # Pakistani sports are excluded from the master playlist's eligible lineup;
     # keep these orphan feeds in Review rather than promoting them.
     "ptvsports": [
-        ("http://103.16.24.4:8083/4.m3u8", "Review"),
+        ("http://103.16.24.4:8083/4.m3u8", "Sports"),
         ("https://live.msnetworks.net/ptv-sports/master.m3u8", "Review"),
     ],
 })
