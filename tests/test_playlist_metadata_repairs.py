@@ -120,7 +120,7 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         self.assertEqual(len(matches), 1)
         self.assertEqual(matches[0]["attrs"].get("tvg-language"), "eng")
         self.assertFalse(matches[0]["attrs"].get("tvg-logo"))
-        self.assertEqual(matches[0]["attrs"].get("tvg-chno"), "836")
+        self.assertEqual(matches[0]["attrs"].get("tvg-chno"), "833")
 
     def test_main_playlist_has_no_empty_logo_attributes(self):
         rows = playlist_rows(ROOT / "IPTV-Playlist.m3u")

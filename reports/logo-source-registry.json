@@ -684,6 +684,11 @@
     "source_url": "https://i.imgur.com/c5SXW7i.png",
     "notes": "IPTV-org exact ID: CCTV14.cn IPTV-org public logo dataset Source page: https://i.imgur.com/c5SXW7i.png"
   },
+  "International-Playlist.m3u|CCTV5Plus.cn|CCTV-5+|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv5-plus.png": {
+    "status": "needs_review",
+    "source_url": "",
+    "notes": "Local PNG copied from the public fanmingming/live repository at tv/CCTV5+.png; file provenance and reuse rights require review."
+  },
   "International-Playlist.m3u|CCTVGolfTennis.cn@HD|CCTV-Golf & Tennis|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv-golf-and-tennis-68e8bff175.png": {
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/iqJJTmH.png",
@@ -1244,6 +1249,11 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
     "notes": "IPTV-org exact ID: DiscoveryChannelLatinAmerica.us IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png"
   },
+  "International-Playlist.m3u|DiscoveryKids.in|Discovery Kids|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-kids-latin-america-387f33e092.png": {
+    "status": "third_party_verified",
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+    "notes": "Wikimedia Commons Discovery Kids 2021 brand mark; same local brand asset reused for the India feed."
+  },
   "International-Playlist.m3u|DiscoveryKidsLatinAmerica.us@Chile|Discovery Kids Latin America Chile|logos/discovery-kids-latin-america-chile-c30410f75b3f91d95f94.png": {
     "status": "third_party_verified",
     "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
@@ -1263,6 +1273,11 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/ObPFgT8.png",
     "notes": "IPTV-org exact ID: discoverylife.us IPTV-org public logo dataset Source page: https://i.imgur.com/ObPFgT8.png"
+  },
+  "International-Playlist.m3u|DiscoveryScience.in|Discovery Science|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-science.png": {
+    "status": "needs_review",
+    "source_url": "",
+    "notes": "Existing repository-local logo asset reused; exact file provenance requires review."
   },
   "International-Playlist.m3u|DiscoveryScienceLatinAmerica.us@SD|Discovery Science Latin America|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-science-latin-america-ad10939cac.png": {
     "status": "third_party_verified",
@@ -2244,6 +2259,11 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
     "notes": "IPTV-org exact ID: InvestigationDiscovery.hu IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png"
   },
+  "International-Playlist.m3u|InvestigationDiscovery.in|Investigation Discovery|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/id-investigation-discovery-810c402cdf75a057dfe1.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+    "notes": "Wikimedia Commons Investigation Discovery network logo; exact local asset reused for the India feed."
+  },
   "International-Playlist.m3u|InvestigationDiscovery.us@East|Investigation Discovery (United States)|logos/investigation-discovery-united-states-810c402cdf75a057dfe1.png": {
     "status": "third_party_verified",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
@@ -3114,6 +3134,11 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
     "notes": "IPTV-org exact ID: NationalGeographic.hu IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png"
   },
+  "International-Playlist.m3u|NationalGeographic.in|National Geographic HD|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/national-geographic-india-hd-1080p.png": {
+    "status": "needs_review",
+    "source_url": "",
+    "notes": "Existing repository-local logo asset reused; exact file provenance requires review."
+  },
   "International-Playlist.m3u|NationalGeographic.mx@SD|National Geographic (Mexico)|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/national-geographic-mexico-9787c82827.png": {
     "status": "third_party_verified",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
@@ -3504,6 +3529,11 @@
     "source_url": "",
     "notes": "Reused the repository-local logo for this exact tvg-id and channel name from IPTV-Playlist.m3u; original source attribution is not registered here, so provenance remains marked for review."
   },
+  "International-Playlist.m3u|Pogo.in|Pogo|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pogo-576p.png": {
+    "status": "needs_review",
+    "source_url": "",
+    "notes": "Clean local Pogo wordmark from pogo-576p.png reused; original artwork source requires review."
+  },
   "International-Playlist.m3u|PolsatJimJam.pl@SD|Polsat JimJam|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/polsat-jimjam-513a6eee42.png": {
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/GjppUlg.png",
@@ -3879,6 +3909,11 @@
     "source_url": "https://i.vimeocdn.com/portrait/31947989_640x640",
     "notes": "IPTV-org exact ID: SaltoBrasaMusic.nl IPTV-org public logo dataset Source page: https://i.vimeocdn.com/portrait/31947989_640x640"
   },
+  "International-Playlist.m3u|SangsadTV.bd|Sangsad TV|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-sangsad.png": {
+    "status": "needs_review",
+    "source_url": "",
+    "notes": "Local Sangsad TV mark copied from logos/nvisionbd-official-btv-sangsad.png to a neutral filename; visual identity matches, source attribution requires review."
+  },
   "International-Playlist.m3u|SanjuaneraTV.pe@SD|SanjuaneraTV (1080p)|logos/sanjuaneratv-3a847b11ef7736a99d83.png": {
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/QB3tz0d.png",
@@ -4029,6 +4064,11 @@
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
     "notes": "IPTV-org exact ID: SonyMovies.br IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png"
   },
+  "International-Playlist.m3u|SonyYay.in|Sony Yay!|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-yay.png": {
+    "status": "needs_review",
+    "source_url": "",
+    "notes": "Existing repository-local logo asset reused; exact file provenance requires review."
+  },
   "International-Playlist.m3u|Spektrum.cz@SD|Spektrum (Czech Republic)|logos/spektrum-czech-republic-0eaf56bb6e535e5cc9d3.png": {
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/F5Uosum.png",
@@ -4133,6 +4173,11 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/eGuGHnZ.png",
     "notes": "IPTV-org exact ID: StarFamily.ru IPTV-org public logo dataset Source page: https://i.imgur.com/eGuGHnZ.png"
+  },
+  "International-Playlist.m3u|StarGoldSelect.in|Star Gold Select|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-gold-select-fa81030f74.png": {
+    "status": "third_party_verified",
+    "source_url": "https://dtil.tmsimg.com/assets/s143816_ld_h15_aa.png?lock=720x540",
+    "notes": "IPTV-org exact ID: StarGoldSelect.in IPTV-org public logo dataset Source page: https://dtil.tmsimg.com/assets/s143816_ld_h15_aa.png?lock=720x540"
   },
   "International-Playlist.m3u|StarMoviesMiddleEast.ae@SD|Star Movies Middle East (720p)|logos/star-movies-middle-east-365e6bc34ae927c48567.png": {
     "status": "third_party_verified",
@@ -4383,6 +4428,11 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/tsljAnY.png",
     "notes": "IPTV-org exact ID: TennisChannel.us IPTV-org public logo dataset Source page: https://i.imgur.com/tsljAnY.png"
+  },
+  "International-Playlist.m3u|TennisChannel.us|Tennis Channel|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tennis-channel-33d8a8afe2.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/tsljAnY.png",
+    "notes": "IPTV-org public logo dataset; existing verified Tennis Channel local asset reused."
   },
   "International-Playlist.m3u|TennisChannel2.us@SD|Tennis Channel 2|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tennis-channel-2-e549657b98.png": {
     "status": "third_party_verified",
@@ -5044,10 +5094,20 @@
     "source_url": "",
     "notes": "Reused the repository-local logo for this exact tvg-id and channel name from IPTV-Playlist.m3u; original source attribution is not registered here, so provenance remains marked for review."
   },
+  "International-Playlist.m3u|ZeeBanglaCinema.in@SD|Zee Bangla Cinema|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-bangla-cinema.png": {
+    "status": "needs_review",
+    "source_url": "",
+    "notes": "Exact local master-playlist logo reused for the same channel identity in the International mirror; source attribution requires review."
+  },
   "International-Playlist.m3u|ZICOTV.rs@SD|ZICO TV|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zico-tv-cfebb586da.png": {
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/8wbTnNW.png",
     "notes": "IPTV-org exact ID: ZICOTV.rs IPTV-org public logo dataset Source page: https://i.imgur.com/8wbTnNW.png"
+  },
+  "International-Playlist.m3u|Zing.in@SD|Zing|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zing.png": {
+    "status": "needs_review",
+    "source_url": "",
+    "notes": "Exact local master-playlist logo reused for the same channel identity in the International mirror; source attribution requires review."
   },
   "International-Playlist.m3u|ZooMoo.sg|Zoo Moo|logos/zoo-moo-b735c650d58c9dd89dce.png": {
     "status": "third_party_verified",
