@@ -2,6 +2,17 @@
 
 This document records the repository's search-engine setup, the public pages intended for indexing, and the off-site actions that help people discover the project. It is an operational checklist, not a claim that the site currently ranks for particular keywords.
 
+## Latest SEO follow-up — 2026-12-17
+
+- Corrected the repository README's playlist comparison: the International Playlist is explicitly documented as the complete superset containing every Master Playlist channel, plus eligible worldwide channels and its Adult-only category.
+- Aligned the English homepage and playlist guide hero/FAQ copy with the verified Master-to-International relationship. Updated their structured-data `dateModified` values and the corresponding XML sitemap `lastmod` dates.
+- Refreshed README EPG wording from the 17 December source audit: 1,011 Master Playlist IDs audited, 540 mapped (53.4%), and 495 with usable current/future source schedules (49.0%). These are upstream source-audit metrics only. The 17 December Update Report still marks published XMLTV mapping and programme coverage **PENDING**, so the README now clearly separates source availability from validated public-guide coverage.
+- Replaced the README's stale 7 December queue totals with current Master Backup row count (456) and explicitly dated International Backup/Review counts from the 14 December audit (523 / 1,134). The latest reports remain authoritative because queue contents change during maintenance.
+- Fixed a literal escaped-newline defect between the README's Sports IPTV guide link and the Compatible IPTV Players heading.
+- The six canonical pages remain listed in `docs/sitemap.xml`. The project-path `docs/robots.txt` still cannot satisfy the host-root `https://saeidrahmanbd.github.io/robots.txt` location. That requires a separate user-site Pages repository; it is not safely fixable inside this project repository.
+- Rechecked the public repository About description on 17 December. It accurately describes the two playlist collections and the EPG. The GitHub connector still does not expose the About/topics editor, so no unsupported metadata mutation was attempted.
+- Search indexing remains a separate Google Search Console task. No new Search Console crawl/indexing result was available during this repository edit; the 14 December indexing statuses and performance figures below are historical, not current confirmation.
+
 ## Latest SEO follow-up — 2026-12-14
 
 - Fresh technical crawl: all six public landing pages returned HTTP 200, were indexable, had unique titles and descriptions, one H1 each, no missing image alt text and zero detected crawl issues.
@@ -88,7 +99,7 @@ An initial repository workflow run received HTTP 202 from IndexNow, which means 
 
 The repository's GitHub description, topics, homepage field and README are also discovery surfaces. The current repository already has a homepage URL and relevant topics such as bangladesh-iptv, bangla-iptv, bdix-iptv, iptv-m3u, iptv-m3u8, iptv-playlist and epg.
 
-The repository's live GitHub **About** description and topic list were last checked on 2026-11-09. The current GitHub connector does not expose the repository About/topics editor, so those account-level fields remain a manual follow-up; the README and website have been aligned in this SEO branch.
+The repository's live GitHub **About** description and topic list were last checked on 2026-12-17. The current GitHub connector does not expose the repository About/topics editor, so those account-level fields remain a manual follow-up; the README and website have been aligned in this SEO branch.
 
 Current description:
 
