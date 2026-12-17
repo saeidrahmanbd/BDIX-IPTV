@@ -1548,6 +1548,8 @@ http://27.124.71.27/Sony_Aath/index.m3u8
 https://live.skystream.in/live/kasaragodvsn/index.m3u8
 #EXTINF:-1 tvg-id="SonyKALHindi.us" channel-id="SonyKALHindi.us" tvg-language="hin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-kal.png" tvg-country="US" group-title="Indian Entertainment" tvg-name="Sony KAL",Sony KAL
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="PowranMedia.in@SD" channel-id="PowranMedia.in@SD" tvg-language="hin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/powran-media-d326e8b214151a457ce1.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Powran Media [ ]",Powran Media [ ]
+https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
 #EXTINF:-1 tvg-id="AlankarTV.in@SD" tvg-language="hin" channel-id="AlankarTV.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/alankar-tv.png" tvg-country="IN" group-title="Indian Movies" tvg-name="Alankar TV",Alankar TV
 https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AllTimeMovies.in@SD" tvg-language="hin" channel-id="AllTimeMovies.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/all-time-movies.png" tvg-country="IN" group-title="Indian Movies" tvg-name="All Time Movies",All Time Movies
@@ -1806,6 +1808,8 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/pl
 https://stream.d6-pro.com/Tunes6music/live/video.m3u8
 #EXTINF:-1 tvg-id="SteelbirdMusic.in@SD" tvg-language="pan" channel-id="SteelbirdMusic.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/steelbird-music.png" tvg-country="IN" group-title="Indian Music" tvg-name="Steelbird Music",Steelbird Music
 https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
+#EXTINF:-1 tvg-id="custom.ds9music" channel-id="custom.ds9music" tvg-language="tel" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ds9-music-7a720128718520a08fe3.png" tvg-country="IN" group-title="Indian Music" tvg-name="DS9 Music",DS9 Music
+https://mumbai-edge.smartplaytv.in/Ds9music/index.m3u8
 #EXTINF:-1 tvg-id="AlWafaTarim.ye" channel-id="AlWafaTarim.ye" tvg-language="ind;msa" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-wafa-tarim-tv-1751aa129e150565dedc.png" tvg-country="YE" group-title="Indonesia" tvg-name="Al Wafa Tarim TV",Al Wafa Tarim TV
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="KawanuaTV.id@SD" channel-id="KawanuaTV.id@SD" tvg-language="ind" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kawanua-tv-720p-c2ddafde8d.png" tvg-country="ID" group-title="Indonesia" tvg-name="Kawanua TV",Kawanua TV
@@ -3938,6 +3942,8 @@ http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 https://freem3u.xyz/api/live/play.m3u8?vid=91
 #EXTINF:-1 tvg-id="VinhLongTV3.vn@SD" tvg-language="vie" channel-id="VinhLongTV3.vn@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vinh-long-tv-3-31bea4254b.png" tvg-country="VN" tvg-content="Movies" group-title="Vietnam" tvg-name="Vinh Long TV 3",Vinh Long TV 3
 https://dethich.pw/thvl3/index.m3u8
+#EXTINF:-1 tvg-id="CinemaWorld.my@Vietnam" tvg-language="und" channel-id="CinemaWorld.my@Vietnam" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinemaworld-vietnam-63a787bdacac567262e7.png" tvg-country="VN" tvg-content="Movies" group-title="Vietnam" tvg-name="CinemaWorld Vietnam",CinemaWorld Vietnam
+http://antm.dynu.net:14285/rtp/232.84.1.44:8244
 #EXTINF:-1 tvg-id="History.pl@SD" tvg-language="und" channel-id="History.pl@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/history-poland-63d8fb27449d7c0714d2.png" tvg-country="PL" group-title="Review" tvg-name="History (Poland)",History (Poland)
 http://92.114.85.87:8015/play/a00c/index.m3u8
 #EXTINF:-1 tvg-id="NatGeoPeople.pl@SD" tvg-language="und" channel-id="NatGeoPeople.pl@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nat-geo-people-0c9695a33c.png" tvg-country="PL" group-title="Review" tvg-name="Nat Geo People",Nat Geo People
@@ -3954,10 +3960,6 @@ https://jmp2.uk/plu-655b5d865812e80008843bd1.m3u8
 https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8
 #EXTINF:-1 tvg-id="NVision.in@SD" channel-id="NVision.in@SD" tvg-language="mal" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/n-vision-dca55fe8b5825ff1d796.png" tvg-country="IN" group-title="Review" tvg-name="N Vision",N Vision
 https://ipcloud.live/nvision/nvisionhd/index.m3u8
-#EXTINF:-1 tvg-id="PowranMedia.in@SD" channel-id="PowranMedia.in@SD" tvg-language="hin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/powran-media-d326e8b214151a457ce1.png" tvg-country="IN" group-title="Review" tvg-name="Powran Media [ ]",Powran Media [ ]
-https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
-#EXTINF:-1 tvg-id="custom.ds9music" channel-id="custom.ds9music" tvg-language="tel" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ds9-music-7a720128718520a08fe3.png" tvg-country="IN" group-title="Review" tvg-name="DS9 Music",DS9 Music
-https://mumbai-edge.smartplaytv.in/Ds9music/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Poland" channel-id="CartoonNetworkCEE.uk@Poland" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cartoon-network-cee-poland-3440860bc2a91fb4b4c7.png" tvg-country="PL" group-title="Review" tvg-name="Cartoon Network CEE Poland",Cartoon Network CEE Poland
 http://92.114.85.87:8007/play/a009
 #EXTINF:-1 tvg-id="CartoonitoCEE.uk@Poland" tvg-language="und" channel-id="CartoonitoCEE.uk@Poland" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cartoonito-cee-poland-c2ca264a25.png" tvg-country="PL" group-title="Review" tvg-name="Cartoonito CEE Poland",Cartoonito CEE Poland
@@ -4018,8 +4020,6 @@ https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8
 https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8
 #EXTINF:-1 tvg-language="spa" tvg-id="KandelaTV.ve@SD" channel-id="KandelaTV.ve@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/verified-kandelatv-480p-90ac12180c.png" tvg-country="VE" tvg-content="Music" group-title="Review" tvg-name="KandelaTV",KandelaTV
 https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8
-#EXTINF:-1 tvg-id="CinemaWorld.my@Vietnam" tvg-language="und" channel-id="CinemaWorld.my@Vietnam" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinemaworld-vietnam-63a787bdacac567262e7.png" tvg-country="VN" tvg-content="Movies" group-title="Review" tvg-name="CinemaWorld Vietnam",CinemaWorld Vietnam
-http://antm.dynu.net:14285/rtp/232.84.1.44:8244
 #EXTINF:-1 tvg-id="custom.discoveryhd" channel-id="custom.discoveryhd" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery.png" group-title="Review" tvg-name="Discovery",Discovery
 https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8
 #EXTINF:-1 tvg-id="YTV.ca@SD" channel-id="YTV.ca@SD" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ytv.png" tvg-country="CA" group-title="Review" tvg-name="YTV",YTV

@@ -50540,13 +50540,13 @@
       "tvg_id": "CinemaWorld.my@Vietnam",
       "country": "VN",
       "original_group": "Vietnam",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 3,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-17",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-14"
+      "last_ok_date": "2026-12-17"
     },
     "8ce9def1438d0c9a3b6331690c73e07a178104d14b8a31d731c2300a5add26a3": {
       "name": "Cinemax 2 Romania",
@@ -51711,13 +51711,13 @@
       "tvg_id": "PowranMedia.in@SD",
       "country": "IN",
       "original_group": "Indian Entertainment",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 3,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-17",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-14"
+      "last_ok_date": "2026-12-17"
     },
     "9fcbefbac068b40cdfe2cfc053e9fa5ba6f9205eb9aac9465c9945a1356ebcd0": {
       "name": "Apna Punjab TV (India)",
@@ -53655,13 +53655,13 @@
       "tvg_id": "custom.ds9music",
       "country": "IN",
       "original_group": "Indian Music",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-17",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-16",
+      "last_ok_date": "2026-12-17",
       "last_failure_date": "2026-12-17"
     },
     "5124b1dbca57180d48719a566907cbf1168c77db312b99fc1ed1d0f92672bab2": {
