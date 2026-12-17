@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-17T07:08:56.214911+00:00**
-Source playlist SHA-256: **3bf144dd60467a7571021e98e92f064b2005055b1f318208c7662e0ddc5df522**
+Generated: **2026-12-17T08:42:28.751853+00:00**
+Source playlist SHA-256: **da4781221807e142bfc7653a52d2851b6b398fef7e4f9160c5fea1130555fa74**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -25,14 +25,14 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **8**
 - Primary channel-number collisions: **0**
-- Primary channel-number sequence issues (review only): **0**
-- Primary entries missing channel numbers: **0**
+- Primary channel-number sequence issues (review only): **2**
+- Primary entries missing channel numbers: **17**
 - Primary entries missing tvg-country: **0**
 - Primary entries missing tvg-language: **0**
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **3**
+- Alphabetical ordering issues: **5**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **9**
@@ -1101,7 +1101,7 @@ No same-ID label variants found across groups.
 - Shubh Cinema TV — Backup — https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8
 ### somoynewstv.bd (4 streams)
 - Somoy TV — Bangladesh — https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8
-- Somoy TV — New Backups — https://rgkkw.live/live/[REDACTED]/[REDACTED]/422.ts
+- Somoy TV — Backup — https://rgkkw.live/live/[REDACTED]/[REDACTED]/422.ts
 - Somoy TV — Review — http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/38.m3u8
 - Somoy TV — Review — https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8
 ### sonarbangla.in@sd (2 streams)
@@ -1276,7 +1276,8 @@ None.
 
 ## Primary Channel-Number Sequence (Review Only)
 
-No sequence discrepancies detected.
+- **4 Kurd** — expected channel number a number above 621, found 617
+- **V2 Beat** — expected channel number a number above 791, found 790
 
 ## Malformed EXTINF Entries
 
@@ -1287,7 +1288,9 @@ None.
 Category block order: OK.
 - **Sports** — **Sport 1** appears after **Sport5**
 - **Sports** — **viju+ Sport** appears after **Vía X Sport**
+- **International** — **4 Kurd** appears after **360TuneBox**
 - **International** — **Ocko Black** appears after **Ócko**
+- **International** — **V2 Beat** appears after **V Classic TV**
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
 
 ## Suspicious URLs
@@ -1331,11 +1334,11 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 - **Star Movies** — International — http://rgkkw.live/live/[REDACTED]/[REDACTED]/98842.ts
 - **Travel XP Bangla** — Documentaries — http://premiumtvs.space/live/[REDACTED]/[REDACTED]/20622.ts
 - **Nexus TV** — Backup — http://premiumtvs.space/live/[REDACTED]/[REDACTED]/411.ts
+- **Somoy TV** — Backup — https://rgkkw.live/live/[REDACTED]/[REDACTED]/422.ts
 - **Sony Entertainment** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/144.ts
 - **Zee Action** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/967.ts
 - **Zee Anmol** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/203.ts
 - **Zee Bangla** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/98881.ts
-- **Somoy TV** — New Backups — https://rgkkw.live/live/[REDACTED]/[REDACTED]/422.ts
 - **beIN SPORTS 3** — Review — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/89342.ts
 - **BEIN SPORTS 4** — Review — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78381.ts
 - **BEIN SPORTS 5** — Review — http://foxbleu-cdn.com/live/[REDACTED]/[REDACTED]/78382.ts

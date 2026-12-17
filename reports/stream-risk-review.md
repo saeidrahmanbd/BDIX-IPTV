@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-17T07:10:17+00:00**
-IPTV-Playlist.m3u SHA-256: **3bf144dd60467a7571021e98e92f064b2005055b1f318208c7662e0ddc5df522**
+Generated: **2026-12-17T08:44:11+00:00**
+IPTV-Playlist.m3u SHA-256: **da4781221807e142bfc7653a52d2851b6b398fef7e4f9160c5fea1130555fa74**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1705 |
-| Reachable | 1459 |
-| Failed this check | 246 |
+| Reachable | 1412 |
+| Failed this check | 293 |
 | Persistent failures (3+ consecutive) | 75 |
 
 ### Persistent failures
@@ -74,7 +74,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Jamuna TV** — Review — consecutive failed days: **9** — HTTP 404
 - **Kalika TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Kerala Today TV** — Review — consecutive failed days: **4** — HTTP 404
-- **MTV Local** — Review — consecutive failed days: **3** — 206
+- **MTV Local** — Review — consecutive failed days: **3** — HTTP 404
 - **Maasranga TV** — Review — consecutive failed days: **9** — HTTP 404
 - **Maasranga TV** — Review — consecutive failed days: **9** — HTTP 404
 - **Marquee Sports Network** — Review — consecutive failed days: **9** — HTTP 404
@@ -170,11 +170,11 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | Star Movies | International | rgkkw.live | /live/[REDACTED]/[REDACTED]/98842.ts |
 | Travel XP Bangla | Documentaries | premiumtvs.space | /live/[REDACTED]/[REDACTED]/20622.ts |
 | Nexus TV | Backup | premiumtvs.space | /live/[REDACTED]/[REDACTED]/411.ts |
+| Somoy TV | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/422.ts |
 | Sony Entertainment | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/144.ts |
 | Zee Action | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/967.ts |
 | Zee Anmol | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/203.ts |
 | Zee Bangla | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
-| Somoy TV | New Backups | rgkkw.live | /live/[REDACTED]/[REDACTED]/422.ts |
 | beIN SPORTS 3 | Review | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/89342.ts |
 | BEIN SPORTS 4 | Review | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78381.ts |
 | BEIN SPORTS 5 | Review | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78382.ts |

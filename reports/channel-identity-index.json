@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T07:10:17+00:00",
+  "generated": "2026-12-17T08:44:11+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -2157,7 +2157,7 @@
         "cinemax.us@west"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -2369,7 +2369,7 @@
         "colorscineplexbollywood.in"
       ],
       "groups": [
-        "New Channels"
+        "Indian Movies"
       ],
       "streams": 1,
       "primary": 1,
@@ -2383,7 +2383,7 @@
         "colorscineplexsuperhits.in"
       ],
       "groups": [
-        "New Channels"
+        "Indian Movies"
       ],
       "streams": 1,
       "primary": 1,
@@ -5520,7 +5520,7 @@
         "deewanahd.in"
       ],
       "groups": [
-        "New Channels"
+        "Indian Music"
       ],
       "streams": 1,
       "primary": 1,
@@ -7414,7 +7414,7 @@
         "hbopluslatinamerica.us"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -7428,7 +7428,7 @@
         "heartland.us@eastern"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -11865,7 +11865,7 @@
         "revolt.us"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -12614,13 +12614,13 @@
         "somoynewstv.bd"
       ],
       "groups": [
+        "Backup",
         "Bangladesh",
-        "New Backups",
         "Review"
       ],
       "streams": 4,
-      "primary": 4,
-      "backup": 0
+      "primary": 3,
+      "backup": 1
     },
     "sonarbangla": {
       "names": [
@@ -12806,7 +12806,7 @@
         "sonypal.in@sd"
       ],
       "groups": [
-        "New Channels"
+        "Indian Entertainment"
       ],
       "streams": 1,
       "primary": 1,
@@ -12894,7 +12894,7 @@
         "sonywah.in@sd"
       ],
       "groups": [
-        "New Channels"
+        "Indian Movies"
       ],
       "streams": 1,
       "primary": 1,
@@ -13166,7 +13166,7 @@
         "starchannellatinamerica.us"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -13180,7 +13180,7 @@
         "stargoldhd"
       ],
       "groups": [
-        "New Channels"
+        "Indian Movies"
       ],
       "streams": 1,
       "primary": 1,
@@ -13267,7 +13267,7 @@
         "starmoviesselect.in@hd"
       ],
       "groups": [
-        "New Channels"
+        "Indian Movies"
       ],
       "streams": 1,
       "primary": 1,
@@ -13411,7 +13411,7 @@
         "starutsav.in@sd"
       ],
       "groups": [
-        "New Channels"
+        "Indian Entertainment"
       ],
       "streams": 1,
       "primary": 1,
@@ -13425,7 +13425,7 @@
         "starutsavmovies"
       ],
       "groups": [
-        "New Channels"
+        "Indian Movies"
       ],
       "streams": 1,
       "primary": 1,
@@ -13453,7 +13453,7 @@
         "starz.us@west"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -15026,7 +15026,7 @@
         "warnerchannel.us@mexico"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -15351,7 +15351,7 @@
         "xitehits.nl@uk"
       ],
       "groups": [
-        "New Channels"
+        "International"
       ],
       "streams": 1,
       "primary": 1,

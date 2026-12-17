@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-17T07:08:57+00:00**
-Source playlist SHA-256: **3bf144dd60467a7571021e98e92f064b2005055b1f318208c7662e0ddc5df522**
+Generated: **2026-12-17T08:42:29+00:00**
+Source playlist SHA-256: **da4781221807e142bfc7653a52d2851b6b398fef7e4f9160c5fea1130555fa74**
 
 Status: **PASS**
 
@@ -20,8 +20,8 @@ Status: **PASS**
 - New/changed duplicate primary channel numbers (blocking): **0**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
 - Permanently banned channel entries across all IPTV groups: **0**
-- Primary entries missing channel numbers: **0**
-- Primary channel-number sequence issues (non-blocking; existing row order is protected): **0**
+- Primary entries missing channel numbers: **17**
+- Primary channel-number sequence issues (non-blocking; existing row order is protected): **2**
 - Numbered review entries: **0**
 - Same-ID metadata name conflicts: **0**
 - Orphan Backup entries: **0**
@@ -36,13 +36,13 @@ Status: **PASS**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
 - Entries removed this run: **0**
-- Entries modified this run: **1**
+- Entries modified this run: **0**
 
 ## Protected-queue policy
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
 
 ## Channel-Number Sequence Review
-Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **0**.
+Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **2**.
 
 ## Blocking Reasons
 No hard safety blockers detected.
@@ -59,9 +59,9 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 - active entries with incomplete identity/country/logo metadata: 2
 - entries missing tvg-language: 2
+- primary entries missing tvg-chno: 17
 - raw resolution/geoblock tags in channel names: 1
 - missing logos: 2
-- New queue candidates pending owner review: 10
 
 ## Review-queue logo gaps
 
@@ -79,16 +79,7 @@ None.
 
 ## Queue validation
 
-- Cinemax West has provisional/unverified queue country US
-- HBO+ Latin America has provisional/unverified queue country INT
-- Heartland has provisional/unverified queue country US
-- Revolt has provisional/unverified queue country US
-- Star Channel Latin America has provisional/unverified queue country INT
-- Star Gold HD country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Star Utsav Movies country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Starz West has provisional/unverified queue country US
-- Warner Channel Mexico has provisional/unverified queue country MX
-- XITE Hits UK has provisional/unverified queue country GB
+Queue country checks completed.
 
 ## Missing local logo files
 
