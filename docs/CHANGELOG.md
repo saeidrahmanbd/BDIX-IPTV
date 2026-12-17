@@ -30,25 +30,25 @@ Added channel identities (up to 10):
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-17 — `International-Playlist.m3u`
 
-- New channel identities: **11**
+- New channel identities: **13**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **12 / 0**
+- Stream URLs added / removed: **13 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **13**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- Cine.Ar (1080p)
-- Film Mania Romania (480p)
-- HBO 3 (Poland) (1080p)
-- HBO Signature Latin America (1080p)
-- Look Thoong TV (720p) [Not 24/7]
-- Memorias TV Classic (1080p)
-- Memorias TV Tropical (1080p)
-- Messatida TV (720p)
-- OSN Movies Hollywood (1080p)
-- TCM Middle East (1080p)
+- Sangsad TV
+- Discovery Science
+- Investigation Discovery
+- National Geographic HD
+- Star Gold Select
+- Zee Bangla Cinema
+- Zing
+- Discovery Kids
+- Pogo
+- Sony Yay!
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
