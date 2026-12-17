@@ -6393,5 +6393,50 @@
     "status": "third_party_verified",
     "source_url": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/zingabad.png",
     "notes": "IPTV-org exact ID: Zingabad.in IPTV-org public logo dataset Source page: https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/zingabad.png"
+  },
+  "IPTV-Playlist.m3u|WSport.za|W-Sport|logos/w-sport-306e8a9dd1d3078d0406.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/K4GDwMp.png",
+    "notes": "IPTV-org exact ID: WSport.za IPTV-org public logo dataset Source page: https://i.imgur.com/K4GDwMp.png"
+  },
+  "International-Playlist.m3u|CineAr.ar@SD|Cine.Ar (1080p)|logos/cine-ar-08ccac46a968c5f155d2.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/Iozv4tT.png",
+    "notes": "IPTV-org exact ID: CineAr.ar IPTV-org public logo dataset Source page: https://i.imgur.com/Iozv4tT.png"
+  },
+  "International-Playlist.m3u|FilmMania.hu@Romania|Film Mania Romania (480p)|logos/film-mania-romania-2d4c70546eef48721541.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/crhsomk.png",
+    "notes": "IPTV-org exact ID: FilmMania.hu IPTV-org public logo dataset Source page: https://i.imgur.com/crhsomk.png"
+  },
+  "International-Playlist.m3u|HBO3.pl@SD|HBO 3 (Poland) (1080p)|logos/hbo-3-poland-f9f96cec292020cfa7b9.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/3QIHh2V.png",
+    "notes": "IPTV-org exact ID: HBO3.pl IPTV-org public logo dataset Source page: https://i.imgur.com/3QIHh2V.png"
+  },
+  "International-Playlist.m3u|HBOSignatureLatinAmerica.us@SD|HBO Signature Latin America (1080p)|logos/hbo-signature-latin-america-a831b11183c6ed49fb30.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png",
+    "notes": "IPTV-org exact ID: HBOSignatureLatinAmerica.us IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png"
+  },
+  "International-Playlist.m3u|MemoriasTVClassic.co@SD|Memorias TV Classic (1080p)|logos/memorias-tv-classic-e8b6c05541e571c70124.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/tLTQLnv.png",
+    "notes": "IPTV-org exact ID: MemoriasTVClassic.co IPTV-org public logo dataset Source page: https://i.imgur.com/tLTQLnv.png"
+  },
+  "International-Playlist.m3u|MemoriasTVTropical.co@SD|Memorias TV Tropical (1080p)|logos/memorias-tv-tropical-5ba1c194a467c71af963.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/Y9GFDcV.png",
+    "notes": "IPTV-org exact ID: MemoriasTVTropical.co IPTV-org public logo dataset Source page: https://i.imgur.com/Y9GFDcV.png"
+  },
+  "International-Playlist.m3u|OSNMoviesHollywood.ae@SD|OSN Movies Hollywood (1080p)|logos/osn-movies-hollywood-c43310d8839715d848ce.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/ygywH3O.png",
+    "notes": "IPTV-org exact ID: OSNMoviesHollywood.ae IPTV-org public logo dataset Source page: https://i.imgur.com/ygywH3O.png"
+  },
+  "International-Playlist.m3u|TCMMiddleEast.us@SD|TCM Middle East (1080p)|logos/tcm-middle-east-07f82920ace821835ec2.svg": {
+    "status": "third_party_verified",
+    "source_url": "https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600",
+    "notes": "IPTV-org exact ID: TCMMiddleEast.us IPTV-org public logo dataset Source page: https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600"
   }
 }

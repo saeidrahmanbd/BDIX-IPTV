@@ -1219,7 +1219,7 @@ http://38.226.49.253:8000/play/a042/index.m3u8
 https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="custom.vivacomarena" tvg-name="Vivacom Arena" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/vivacom-arena-bg.png" tvg-chno="606" channel-id="custom.vivacomarena" tvg-country="INT" tvg-language="bul" group-title="Sports",Vivacom Arena
 http://213.91.179.28:8000/play/a053
-#EXTINF:-1 tvg-id="WSport.za" tvg-name="W-Sport" tvg-chno="607" channel-id="WSport.za" tvg-country="ZA" tvg-language="eng" group-title="Sports",W-Sport
+#EXTINF:-1 tvg-id="WSport.za" tvg-name="W-Sport" tvg-chno="607" channel-id="WSport.za" tvg-country="ZA" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/w-sport-306e8a9dd1d3078d0406.png" group-title="Sports",W-Sport
 http://88.212.7.14/live/wsport_atk/index.m3u8
 #EXTINF:-1 tvg-id="custom.willowextra" tvg-name="Willow Extra" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/willow-extra.png" tvg-chno="608" channel-id="custom.willowextra" tvg-country="US" tvg-language="eng" group-title="Sports",Willow Extra
 http://27.124.71.27/Willow_Extra/index.m3u8
@@ -3381,5 +3381,3 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8
 https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ZEETELUGUHD.m3u8
 #EXTINF:-1 tvg-id="ZeeTV.in@SD" tvg-name="Zee TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-zee-tv-b659c984ad.png" channel-id="ZeeTV.in@SD" tvg-country="IN" tvg-language="hin" group-title="Review",Zee TV
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/52.m3u8
-
-
