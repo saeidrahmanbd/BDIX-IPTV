@@ -7,17 +7,25 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-12-17 — `IPTV-Playlist.m3u`
 
-- New channel identities: **2**
+- New channel identities: **12**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **17 / 0**
+- Stream URLs added / removed: **25 / 0**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- Zee Bangla Cinema
-- Zing
+- BTV News
+- CCTV-5+
+- Discovery Kids
+- Discovery Science
+- Investigation Discovery
+- National Geographic HD
+- Pogo
+- Sangsad TV
+- Sony Yay!
+- Star Gold Select
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-17 — `International-Playlist.m3u`
