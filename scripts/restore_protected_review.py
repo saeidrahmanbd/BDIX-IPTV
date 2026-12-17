@@ -386,6 +386,24 @@ def authorized_new_backup_primary_promotion_target(info: str, url: str, original
     return target_group
 
 
+# Owner-approved 2026-12-17 orphan Backup reconciliation.
+# Exact normalized channel identity + exact URL are required by the protection guard.
+AUTHORIZED_BACKUP_MIGRATIONS.update({
+    "discovery": ("https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8", "Documentaries"),
+    "somoytv": ("https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts", "Bangladesh"),
+    # Pakistani sports are excluded from the master playlist's eligible lineup;
+    # keep these orphan feeds in Review rather than promoting them.
+    "ptvsports": [
+        ("http://103.16.24.4:8083/4.m3u8", "Review"),
+        ("https://live.msnetworks.net/ptv-sports/master.m3u8", "Review"),
+    ],
+})
+AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
+    "discovery": "Backup",
+    "somoytv": "Backup",
+    "ptvsports": "Backup",
+})
+
 def authorized_backup_migration_target(info: str | dict[str, str], url: str) -> str | None:
     """Return the target group only for an explicitly allowlisted name + exact URL."""
     key = normalize_name(display_name(info))
