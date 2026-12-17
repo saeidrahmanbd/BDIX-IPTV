@@ -103,7 +103,7 @@ The repository's live GitHub **About** description and topic list were last chec
 
 Current description:
 
-> Free IPTV M3U/M3U8 collections: a Master Playlist focused on Bangladesh, India, Pakistan, sports and selected international channels, plus an expanded International Playlist containing every Master Playlist channel, additional worldwide channels and an Adult category exclusive to the International Playlist, with XMLTV EPG.
+> Free Bangladesh IPTV M3U/M3U8 playlists featuring Bangla TV, Indian, Pakistani, Sports, and international channels, with organized groups, local logos, backup streams, and XMLTV EPG.
 
 The homepage field points to the English landing page. Existing topics already cover Bangladesh IPTV, Bangla TV, BDIX, India IPTV, international IPTV, M3U/M3U8 and XMLTV/EPG. The repository currently uses GitHub's 20-topic allowance, so any future topic additions should replace a less useful topic rather than exceed the limit.
 
