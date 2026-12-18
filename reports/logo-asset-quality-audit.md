@@ -1,31 +1,33 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-18T01:38:42+00:00**
+Generated: **2026-12-18T02:29:48+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **cabd3a959a0f9bb0643a7313bb583eb731c7910f67553aaaf199bac7e2acbc0c**
-- International-Playlist.m3u SHA-256: **689b2ec6657339f41847eee612a2f5a0a0dfd8a52782e7db8b988a083a4d1862**
+- International-Playlist.m3u SHA-256: **683d95ae8f67c8ee814450955fae64250104f7403698cc146fc256d3f91cdea3**
 
 ## Summary
 
-- Safe repairs applied this run: **0**
+- Safe repairs applied this run: **3**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **172**
-- Exact-byte duplicate asset clusters: **773**
-- Playlist references whose asset stem differs from the normalized channel name: **2130**
-- Unreferenced image assets immediately inside logos/: **1015** (not deleted; other tooling or playlists may use them)
+- Exact-byte duplicate asset clusters: **775**
+- Playlist references whose asset stem differs from the normalized channel name: **2136**
+- Unreferenced image assets immediately inside logos/: **1013** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| sony-channel-argentina-61a7ee5a9a86caa329e4.png | PNG | PNG | 960×960 | 419×419 | downscaled, re-encoded/compressed |
+| sony-channel-brazil-61a7ee5a9a86caa329e4.png | PNG | PNG | 960×960 | 419×419 | downscaled, re-encoded/compressed |
+| sony-channel-mexico-61a7ee5a9a86caa329e4.png | PNG | PNG | 960×960 | 419×419 | downscaled, re-encoded/compressed |
 
 ## Remaining extension mismatches
 
@@ -961,6 +963,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/repaired-star-plus-166000bdde.png, logos/unused/starplus-1080p-a57bfc74af.png
 - logos/rtl-102-5-6840fce10f801947cffb.png, logos/rtl-102-5-tv-6840fce10f.png
 - logos/shemaroo-josh.png, logos/unused/shemaroo-josh-360p-28e43c141a.png
+- logos/sony-channel-andes-1080p-ed6adfc67d.png, logos/unused/sony-channel-andes-1080p-ed6adfc67d.png
+- logos/sony-channel-argentina-61a7ee5a9a86caa329e4.png, logos/sony-channel-brazil-61a7ee5a9a86caa329e4.png, logos/sony-channel-mexico-61a7ee5a9a86caa329e4.png
 - logos/sony-movies-latin-america-576p-bf6439568c.png, logos/unused/sony-movies-latin-america-576p-bf6439568c.png
 - logos/spektratv.png, logos/unused/spektratv-720p-24da903cfa.png
 - logos/spektrum-czech-republic-0eaf56bb6e535e5cc9d3.png, logos/spektrum-hungary-0eaf56bb6e.png
@@ -1734,6 +1738,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Sangsad TV | btv-sangsad.png | Bangladesh |
 | International-Playlist.m3u | Shikor TV Canada | shikor-tv-canada.png | Bangladesh |
 | International-Playlist.m3u | Vision 24 | vision.png | Bangladesh |
+| International-Playlist.m3u | Boishakhi TV | boishakhi-tv.png | Bangladesh |
+| International-Playlist.m3u | Channel I | channel-i.png | Bangladesh |
 | International-Playlist.m3u | +MaisUm | plus-maisum-44a49d02ed438fcd1607.png | Brazil |
 | International-Playlist.m3u | Adrenalina Pura TV Brazil | adrenalina-pura-tv-brazil.png | Brazil |
 | International-Playlist.m3u | CINDIE TV | cindie-tv-73d1d00274.png | Brazil |
@@ -2207,6 +2213,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | The Islamic Network (TIN TV) | the-islamic-network-tin-tv-38993d50c3f58ec7219a.png | Religious |
 | International-Playlist.m3u | TV One UK | tv-one-uk.png | Religious |
 | International-Playlist.m3u | Zainabia Channel | zainabia-channel.png | Religious |
+| International-Playlist.m3u | Madani TV | madani-tv.png | Religious |
 | International-Playlist.m3u | Atomic Academy TV | atomic-academy-tv-480p.png | Romania |
 | International-Playlist.m3u | Atomic TV | atomic-tv-360p.png | Romania |
 | International-Playlist.m3u | Boom TV | boom-tv-1080p-fdb4a495cb.png | Romania |
@@ -2458,8 +2465,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Muz TV Uzbekistan | muz-tv-uzbekistan-218f3c70a9.png | Uzbekistan |
 | International-Playlist.m3u | Tra Vinh TV | verified-tra-vinh-tv-1080p-549e4e27d4.png | Vietnam |
 | International-Playlist.m3u | Vinh Long TV 3 | vinh-long-tv-3-31bea4254b.png | Vietnam |
-| International-Playlist.m3u | Boishakhi TV | boishakhi-tv.png | Review |
-| International-Playlist.m3u | Channel I | channel-i.png | Review |
 | International-Playlist.m3u | Vía X Sport | x-sport.png | Review |
 | International-Playlist.m3u | Finest TV [ ] | finest-tv-a2a7f32059bd91379269.png | Review |
 | International-Playlist.m3u | Malabar Channel Live | malabar-channel-live-f6ee2386e83095547b67.png | Review |
@@ -2467,7 +2472,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Vissa TV | vissa-tv.png | Review |
 | International-Playlist.m3u | Raj Music Telugu | raj-musix-telugu-720p-e8fd0fb178.png | Review |
 | International-Playlist.m3u | Hero [ ] | hero-720p-not-24-7.png | Review |
-| International-Playlist.m3u | Madani TV | madani-tv.png | Review |
 | International-Playlist.m3u | MMA-TV.com | mma-tv-com-85ca206b32.png | Review |
 | International-Playlist.m3u | Al-Mahdi TV | al-mahdi-tv-0df1ad3872fe2f9c36c9.png | Review |
 | International-Playlist.m3u | CCTV-5+ | cctv5-plus.png | Review |
@@ -3106,6 +3110,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Cinemax (Brazil) (720p) | cinemax-brazil-fcb28c1c04a19e784534.png | New Channels |
 | International-Playlist.m3u | Clubland TV (576i) | clubland-tv-576i-2d6f410c0f8b839972c7.png | New Channels |
 | International-Playlist.m3u | CTV (India) (1080p) | ctv-india-962e9951b95522be8f59.png | New Channels |
+| International-Playlist.m3u | Ebony TV by Lionsgate (1080p) [Geo-blocked] | ebony-tv-by-lionsgate-1080p-f90858c31e.png | New Channels |
 | International-Playlist.m3u | Farra Play (576p) | farra-play-576p.png | New Channels |
 | International-Playlist.m3u | Film Mania Romania (480p) | film-mania-romania-2d4c70546eef48721541.png | New Channels |
 | International-Playlist.m3u | HBO 2 (Brazil) (720p) | hbo-2-brazil-ce01cee671720b3009e5.png | New Channels |
@@ -3136,9 +3141,14 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Novosilky TV (720p) | novosilky-tv-6ef61fba74ca9ed61df5.png | New Channels |
 | International-Playlist.m3u | OSN Movies Hollywood (1080p) | osn-movies-hollywood-c43310d8839715d848ce.png | New Channels |
 | International-Playlist.m3u | Riah TV (720p) | riah-tv-3b5347a71a23317d2ec6.png | New Channels |
+| International-Playlist.m3u | Sony Channel (Argentina) (1080p) | sony-channel-argentina-61a7ee5a9a86caa329e4.png | New Channels |
+| International-Playlist.m3u | Sony Channel (Brazil) (720p) | sony-channel-brazil-61a7ee5a9a86caa329e4.png | New Channels |
+| International-Playlist.m3u | Sony Channel (Mexico) (720p) | sony-channel-mexico-61a7ee5a9a86caa329e4.png | New Channels |
+| International-Playlist.m3u | Sony Channel Andes (1080p) | sony-channel-andes-1080p-ed6adfc67d.png | New Channels |
 | International-Playlist.m3u | Star Movies Middle East (720p) | star-movies-middle-east-365e6bc34ae927c48567.png | New Channels |
 | International-Playlist.m3u | TCM Middle East (1080p) | tcm-middle-east-07f82920ace821835ec2.png | New Channels |
 | International-Playlist.m3u | Cinemax Asia [ ] | cinemax-asia-hd-1080p.png | New Backups |
+| International-Playlist.m3u | Sony Channel Andes (1080p) | sony-channel-andes-1080p-ed6adfc67d.png | New Backups |
 
 ## Policy
 

@@ -6538,5 +6538,65 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/M7QKnH3.png",
     "notes": "IPTV-org exact unique channel name: VivacomArena.bg IPTV-org public logo dataset Source page: https://i.imgur.com/M7QKnH3.png"
+  },
+  "International-Playlist.m3u|Atrescine.es@SD|Atrescine (1080i)|logos/atrescine-1080i-eda3519dde8025e95b00.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Atrescine_logo.svg/960px-Atrescine_logo.svg.png",
+    "notes": "IPTV-org exact ID: Atrescine.es IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Atrescine_logo.svg/960px-Atrescine_logo.svg.png"
+  },
+  "International-Playlist.m3u|FreeTVMoviesAction.il@SD|FreeTV Movies Action|logos/freetv-movies-action-01cc08b3c6f41c348d8d.webp": {
+    "status": "third_party_verified",
+    "source_url": "https://cms.freetv.tv/uploads/movies_action_a5e6590270.webp",
+    "notes": "IPTV-org exact ID: FreeTVMoviesAction.il IPTV-org public logo dataset Source page: https://cms.freetv.tv/uploads/movies_action_a5e6590270.webp"
+  },
+  "International-Playlist.m3u|FreeTVMoviesComedy.il@SD|FreeTV Movies Comedy|logos/freetv-movies-comedy-fe97ef402f15909896ba.webp": {
+    "status": "third_party_verified",
+    "source_url": "https://cms.freetv.tv/uploads/movies_comedy_08ad949d19.webp",
+    "notes": "IPTV-org exact ID: FreeTVMoviesComedy.il IPTV-org public logo dataset Source page: https://cms.freetv.tv/uploads/movies_comedy_08ad949d19.webp"
+  },
+  "International-Playlist.m3u|FreeTVMoviesDrama.il@SD|FreeTV Movies Drama|logos/freetv-movies-drama-b4c1b86bf7ffa4b2e589.webp": {
+    "status": "third_party_verified",
+    "source_url": "https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp",
+    "notes": "IPTV-org exact ID: FreeTVMoviesDrama.il IPTV-org public logo dataset Source page: https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp"
+  },
+  "International-Playlist.m3u|FreeTVMoviesFamily.il@SD|FreeTV Movies Family|logos/freetv-movies-family-b9f82106160c61d7081f.png": {
+    "status": "third_party_verified",
+    "source_url": "https://cms.freetv.tv/uploads/movies_family_dba8c5d33e.png",
+    "notes": "IPTV-org exact ID: FreeTVMoviesFamily.il IPTV-org public logo dataset Source page: https://cms.freetv.tv/uploads/movies_family_dba8c5d33e.png"
+  },
+  "International-Playlist.m3u|FreeTVMoviesHorror.il@SD|FreeTV Movies Horror|logos/freetv-movies-horror-a7bbdcbea23f374cc47a.webp": {
+    "status": "third_party_verified",
+    "source_url": "https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp",
+    "notes": "IPTV-org exact ID: FreeTVMoviesHorror.il IPTV-org public logo dataset Source page: https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp"
+  },
+  "International-Playlist.m3u|FreeTVMoviesIsraeli.il@SD|FreeTV Movies Israeli|logos/freetv-movies-israeli-ebcef556485be362d526.webp": {
+    "status": "third_party_verified",
+    "source_url": "https://cms.freetv.tv/uploads/movies_israeli_cba89b2f95.webp",
+    "notes": "IPTV-org exact ID: FreeTVMoviesIsraeli.il IPTV-org public logo dataset Source page: https://cms.freetv.tv/uploads/movies_israeli_cba89b2f95.webp"
+  },
+  "International-Playlist.m3u|FreeTVMoviesRomantic.il@SD|FreeTV Movies Romantic|logos/freetv-movies-romantic-b7168cde031d5a0f50ca.webp": {
+    "status": "third_party_verified",
+    "source_url": "https://cms.freetv.tv/uploads/movie_romance_ad8b023d3f.webp",
+    "notes": "IPTV-org exact ID: FreeTVMoviesRomantic.il IPTV-org public logo dataset Source page: https://cms.freetv.tv/uploads/movie_romance_ad8b023d3f.webp"
+  },
+  "International-Playlist.m3u|FreeTVMoviesThriller.il@SD|FreeTV Movies Thriller|logos/freetv-movies-thriller-6ac5822f042fd35ad740.png": {
+    "status": "third_party_verified",
+    "source_url": "https://cms.freetv.tv/uploads/tvthriller_679621a6ed.png",
+    "notes": "IPTV-org exact ID: FreeTVMoviesThriller.il IPTV-org public logo dataset Source page: https://cms.freetv.tv/uploads/tvthriller_679621a6ed.png"
+  },
+  "International-Playlist.m3u|SonyChannel.ar@SD|Sony Channel (Argentina) (1080p)|logos/sony-channel-argentina-61a7ee5a9a86caa329e4.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
+    "notes": "IPTV-org exact ID: SonyChannel.ar IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png"
+  },
+  "International-Playlist.m3u|SonyChannel.br@SD|Sony Channel (Brazil) (720p)|logos/sony-channel-brazil-61a7ee5a9a86caa329e4.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
+    "notes": "IPTV-org exact ID: SonyChannel.br IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png"
+  },
+  "International-Playlist.m3u|SonyChannel.mx@SD|Sony Channel (Mexico) (720p)|logos/sony-channel-mexico-61a7ee5a9a86caa329e4.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
+    "notes": "IPTV-org exact ID: SonyChannel.mx IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png"
   }
 }

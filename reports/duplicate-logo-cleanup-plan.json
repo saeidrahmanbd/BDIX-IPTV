@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "policy": "Planning only. No assets are deleted or moved. A candidate requires a same-named root-level exact-byte copy and no basename/path mention in scanned runtime text. Dynamic references may still exist.",
-  "exact_duplicate_groups": 773,
-  "exact_duplicate_files": 1456,
+  "exact_duplicate_groups": 775,
+  "exact_duplicate_files": 1459,
   "low_risk_review_candidates": [
     {
       "candidate": "logos/unused/best-action-tv-3ed202dc.png",
@@ -29,6 +29,13 @@
       "candidate": "logos/unused/xite-hits.png",
       "retain": "logos/xite-hits.png",
       "sha256": "5c21087e3187b0407ec172d63e8181ad94640f84df9fdefab211521a9fe78e73",
+      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
+      "requires_review": true
+    },
+    {
+      "candidate": "logos/unused/sony-channel-andes-1080p-ed6adfc67d.png",
+      "retain": "logos/sony-channel-andes-1080p-ed6adfc67d.png",
+      "sha256": "7b48e3711285374d81070898969188e4b12700864ece70a7588750e2eaad2979",
       "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
       "requires_review": true
     },
