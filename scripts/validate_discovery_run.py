@@ -636,11 +636,20 @@ def probe_mode(playlist, report, baseline, mode):
                 continue
             keys = bd_discovery.channel_identity_keys(entry["attrs"], entry["name"])
             if keys & seen_new_primary_keys:
-                update_lines[entry["start"]] = discovery.set_attr(current_extinf, "group-title", "New Backups")
-                counts["duplicate primary candidates reclassified as alternate streams"] += 1
-                details.append(
-                    f"- Reclassified duplicate primary candidate {entry['name']} from New Channels to New Backups — the channel identity already has a primary candidate."
-                )
+                if keys & represented_keys:
+                    update_lines[entry["start"]] = discovery.set_attr(current_extinf, "group-title", "New Backups")
+                    counts["duplicate primary candidates reclassified as alternate streams"] += 1
+                    details.append(
+                        f"- Reclassified duplicate primary candidate {entry['name']} from New Channels to New Backups — the channel already has a represented primary."
+                    )
+                else:
+                    held = discovery.set_attr(current_extinf, "group-title", "Review")
+                    held = discovery.set_attr(held, "x-discovery-hold-reason", "unrepresented-new-channel-alternate")
+                    update_lines[entry["start"]] = held
+                    counts["new-channel alternates moved to Review"] += 1
+                    details.append(
+                        f"- Moved alternate candidate {entry['name']} from New Channels to Review — its first-time primary is still awaiting promotion."
+                    )
             else:
                 seen_new_primary_keys.update(keys)
 
@@ -674,7 +683,8 @@ def probe_mode(playlist, report, baseline, mode):
             if attrs(updated_extinf).get("group-title", "").strip().casefold() != "review":
                 continue
             if attrs(updated_extinf).get("x-discovery-hold-reason") not in {
-                "unverified-backup-stream", "unverified-special-primary"
+                "unverified-backup-stream", "unverified-special-primary",
+                "unrepresented-new-channel-alternate",
             }:
                 continue
             review_hold_blocks.append([updated_extinf, *lines[entry["start"] + 1:entry["end"] + 1]])
@@ -708,6 +718,7 @@ def probe_mode(playlist, report, baseline, mode):
         f"- Inconclusive candidates retained for manual review: {counts['inconclusive streams retained for manual review']}",
         f"- Inconclusive new International candidates excluded from automatic queues: {counts['inconclusive new International candidates excluded']}",
         f"- Unverified backup streams moved to Review: {counts['unverified backup streams moved to Review']}",
+        f"- Alternate streams awaiting promotion of their first-time primary moved to Review: {counts['new-channel alternates moved to Review']}",
         f"- Definitively dead new candidates removed: {counts['definitively dead new candidates removed']}",
         f"- Duplicate newly discovered stream entries removed: {counts['duplicate discovery entries removed']}",
         f"- Duplicate primary candidates reclassified as alternate streams: {counts['duplicate primary candidates reclassified as alternate streams']}",
