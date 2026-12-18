@@ -70,7 +70,7 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         pitaara = [row for row in rows if row["attrs"].get("tvg-id") == "Pitaara.in@SD" and row["attrs"].get("group-title") == "Indian Movies"]
         duplicate_name = [row for row in rows if row["attrs"].get("tvg-id") == "PitaaraMovies.in@SD"]
         self.assertEqual(len(pitaara), 1)
-        self.assertEqual(pitaara[0]["attrs"].get("tvg-chno"), "152")
+        self.assertEqual(pitaara[0]["attrs"].get("tvg-chno"), "151")
         self.assertEqual(duplicate_name, [])
         pocket_films = [
             row for row in rows
@@ -120,7 +120,7 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         self.assertEqual(len(matches), 1)
         self.assertEqual(matches[0]["attrs"].get("tvg-language"), "eng")
         self.assertFalse(matches[0]["attrs"].get("tvg-logo"))
-        self.assertEqual(matches[0]["attrs"].get("tvg-chno"), "833")
+        self.assertEqual(matches[0]["attrs"].get("tvg-chno"), "839")
 
     def test_main_playlist_has_no_empty_logo_attributes(self):
         rows = playlist_rows(ROOT / "IPTV-Playlist.m3u")
