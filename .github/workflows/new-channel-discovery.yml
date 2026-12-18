@@ -124,6 +124,8 @@ jobs:
         run: |
           python scripts/enforce_playlist_attribution.py IPTV-Playlist.m3u
           python scripts/validate_discovery_run.py probe IPTV-Playlist.m3u reports/iptv-channel-discovery.md /tmp/IPTV-Playlist.before.m3u iptv
+      - name: Reassemble reclassified discovery rows into contiguous permanent group blocks
+        run: python scripts/iptv_group_order.py --normalize
       - name: Record final discovery validation
         if: always()
         run: python scripts/validate_discovery_run.py finalize IPTV-Playlist.m3u reports/iptv-channel-discovery.md /tmp/IPTV-Playlist.before.m3u iptv
