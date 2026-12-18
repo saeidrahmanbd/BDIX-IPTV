@@ -1626,5 +1626,40 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("Verified first-time identities retained in New Channels: 1", result)
             self.assertIn("Verified alternate streams retained in New Backups: 1", result)
 
+
+    def test_duplicate_new_candidate_alternate_is_held_in_review_until_primary_exists(self):
+        import tempfile
+        from unittest.mock import patch
+        import validate_discovery_run as validation
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            playlist = root / "IPTV-Playlist.m3u"
+            baseline = root / "baseline.m3u"
+            report = root / "report.md"
+            header = '#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","New Channels","New Backups","Review","Backup"]\\n'
+            primary = (
+                '#EXTINF:-1 tvg-id="Fresh.bd" tvg-name="Fresh TV" tvg-country="BD" '
+                'group-title="New Channels",Fresh TV\\nhttps://example.org/fresh.m3u8\\n'
+            )
+            alternate = (
+                '#EXTINF:-1 tvg-id="Fresh.bd" tvg-name="Fresh TV" tvg-country="BD" '
+                'group-title="New Channels",Fresh TV\\nhttps://example.org/fresh-alt.m3u8\\n'
+            )
+            baseline.write_text(header, encoding="utf-8")
+            playlist.write_text(header + primary + alternate, encoding="utf-8")
+            report.write_text("# Report\\n", encoding="utf-8")
+
+            with patch.object(validation, "probe_url", return_value=("verified", "HLS playlist response")):
+                validation.probe_mode(str(playlist), str(report), str(baseline), "iptv")
+
+            output = playlist.read_text(encoding="utf-8")
+            self.assertIn('group-title="New Channels",Fresh TV', output)
+            self.assertIn('group-title="Review"', output)
+            self.assertIn('x-discovery-hold-reason="unrepresented-new-channel-alternate"', output)
+            self.assertNotIn('group-title="New Backups",Fresh TV', output)
+            self.assertIn("Alternate streams awaiting promotion of their first-time primary moved to Review: 1",
+                          report.read_text(encoding="utf-8"))
+
 if __name__ == "__main__":
     unittest.main()
