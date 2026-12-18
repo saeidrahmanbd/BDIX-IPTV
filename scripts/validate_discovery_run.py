@@ -633,8 +633,9 @@ def probe_mode(playlist, report, baseline, mode):
         # New Backups. This is a safe alternate-stream relationship, not a
         # second primary identity, and satisfies the queue identity contract.
         seen_new_primary_keys = set(represented_keys)
+        target_starts = {target["start"] for target in targets}
         for entry in entries:
-            if entry["start"] in remove_starts or entry["start"] not in targets:
+            if entry["start"] in remove_starts or entry["start"] not in target_starts:
                 continue
             current_extinf = update_lines.get(entry["start"], entry["extinf"])
             current_group = attrs(current_extinf).get("group-title", "").strip().casefold()
