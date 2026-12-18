@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "policy": "Planning only. No assets are deleted or moved. A candidate requires a same-named root-level exact-byte copy and no basename/path mention in scanned runtime text. Dynamic references may still exist.",
-  "exact_duplicate_groups": 775,
-  "exact_duplicate_files": 1459,
+  "exact_duplicate_groups": 785,
+  "exact_duplicate_files": 1473,
   "low_risk_review_candidates": [
     {
       "candidate": "logos/unused/best-action-tv-3ed202dc.png",
@@ -15,6 +15,20 @@
       "candidate": "logos/unused/sony-movies-latin-america-576p-bf6439568c.png",
       "retain": "logos/sony-movies-latin-america-576p-bf6439568c.png",
       "sha256": "13df605cda399a829cdf28a5bafedd0704128f74a757f99bc61868d48bee3769",
+      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
+      "requires_review": true
+    },
+    {
+      "candidate": "logos/unused/filmrise-classic-tv-720p-0e9327c5d8.png",
+      "retain": "logos/filmrise-classic-tv-720p-0e9327c5d8.png",
+      "sha256": "1a3e79285f8eec17e064d92941663395947e12f9deb5ab0f6482f163e4f8822e",
+      "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
+      "requires_review": true
+    },
+    {
+      "candidate": "logos/unused/starplus-1080p-a57bfc74af.png",
+      "retain": "logos/starplus-1080p-a57bfc74af.png",
+      "sha256": "2711f304e9533254bf218eb074b74ed5776527f4d26a114b7fa2e220303f3749",
       "reason": "same-named root-level exact-byte copy; no runtime basename/path mention found",
       "requires_review": true
     },
@@ -308,17 +322,6 @@
       ],
       "reasons": [
         "runtime basename/path mention in scripts/logo_source_catalog.py"
-      ]
-    },
-    {
-      "candidate": "logos/unused/starplus-1080p-a57bfc74af.png",
-      "sha256": "2711f304e9533254bf218eb074b74ed5776527f4d26a114b7fa2e220303f3749",
-      "duplicate_group": [
-        "logos/repaired-star-plus-166000bdde.png",
-        "logos/unused/starplus-1080p-a57bfc74af.png"
-      ],
-      "reasons": [
-        "no same-named root-level byte-identical counterpart"
       ]
     },
     {
@@ -1557,6 +1560,7 @@
       "candidate": "logos/unused/b4u-movies-576p-fd61c20d7c.png",
       "sha256": "cdd017fef90664b0c8e2b0a2e4daa551dd00e3feda3a69883801ed412d2fd88a",
       "duplicate_group": [
+        "logos/b4u-movies-apac-247c3e0e14fdd112b1ef.png",
         "logos/b4u-movies.png",
         "logos/unused/b4u-movies-576p-fd61c20d7c.png"
       ],

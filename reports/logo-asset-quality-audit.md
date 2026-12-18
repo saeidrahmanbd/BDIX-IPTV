@@ -1,31 +1,41 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-18T14:37:02+00:00**
+Generated: **2026-12-18T15:25:08+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **58b900cf32d1267e590bfe83425809f636bcd1ea209b8503fb01f01509f662b4**
+- IPTV-Playlist.m3u SHA-256: **f84c4f9ac0a0dd6454775b8ffa8ff8c2d1274b960e6977a2b3a1b142671451f2**
 - International-Playlist.m3u SHA-256: **827af91bd33094f7266f045b76b557da53d9d25a46771e4886b045588c513cc7**
 
 ## Summary
 
-- Safe repairs applied this run: **0**
+- Safe repairs applied this run: **11**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
-- Raster/SVG assets with short side under 64 px: **172**
-- Exact-byte duplicate asset clusters: **775**
-- Playlist references whose asset stem differs from the normalized channel name: **2139**
-- Unreferenced image assets immediately inside logos/: **1015** (not deleted; other tooling or playlists may use them)
+- Raster/SVG assets with short side under 64 px: **173**
+- Exact-byte duplicate asset clusters: **785**
+- Playlist references whose asset stem differs from the normalized channel name: **2470**
+- Unreferenced image assets immediately inside logos/: **981** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| anjan-1080p-not-24-7-822f82bb20bc839d58a1.png | PNG | PNG | 721×760 | 404×426 | downscaled, re-encoded/compressed |
+| asianet-movies-08eb319729fc1b491d34.png | PNG | PNG | 720×540 | 620×465 | downscaled, re-encoded/compressed |
+| b4u-movies-apac-247c3e0e14fdd112b1ef.png | PNG | PNG | 720×540 | 454×340 | downscaled, re-encoded/compressed |
+| dd-malayalam-850e9a6ef4363e21e8c8.png | PNG | PNG | 942×955 | 397×403 | downscaled, re-encoded/compressed |
+| enterr-10-rangeela-8380bfa472a03846386c.png | PNG | PNG | 468×449 | 338×324 | downscaled, re-encoded/compressed |
+| epic-tv-be1b5a906e758dc44934.png | PNG | PNG | 2000×1125 | 1024×576 | downscaled, re-encoded/compressed |
+| flowers-tv-330af4728db8da410b36.png | PNG | PNG | 720×540 | 720×540 | re-encoded/compressed |
+| grit-xtra-90046628306ca700db13.png | PNG | PNG | 1500×1000 | 1024×683 | downscaled, re-encoded/compressed |
+| j-movie-8aed829753036ce7c511.png | PNG | PNG | 2000×1125 | 514×289 | downscaled, re-encoded/compressed |
+| rev-n-action-49fb5573250bfb9d6c65.png | PNG | PNG | 1044×725 | 803×558 | downscaled, re-encoded/compressed |
+| starplus-hd-1080i-613d06717c122f855ffd.png | PNG | PNG | 720×540 | 648×486 | downscaled, re-encoded/compressed |
 
 ## Remaining extension mismatches
 
@@ -57,6 +67,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | Asset | Dimensions | Active reference |
 |---|---|---|
 | 80s-rewind.png | 502×58 | no |
+| abzy-dhakad-7dca30448c8821ab3ced.png | 132×39 | no |
 | aci-sport-tv-1cac42a81a.png | 512×63 | yes |
 | aci-sport-tv.png | 512×63 | yes |
 | afarin-baxcha-2a4de6bd4e.png | 154×54 | no |
@@ -278,6 +289,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/amusic-channel-480p-59acbdb4c0.png, logos/international/amusic-channel-720p.png
 - logos/and-tv-af1a6839d33bb0bcceb7.png, logos/and-tv-international-af1a6839d33bb0bcceb7.png
 - logos/aneflix-live-720p.png, logos/international/aneflix-live-720p.png
+- logos/anjan-1080p-not-24-7-822f82bb20bc839d58a1.png, logos/anjan-tv.png
 - logos/antenne-kaernten-720p.png, logos/international/antenne-kaernten-720p.png
 - logos/antenne-steiermark-720p.png, logos/international/antenne-steiermark-720p.png
 - logos/antenne-vorarlberg-cf1a891bb6a5feca87ad.png, logos/international/antenne-vorarlberg-720p-not-24-7.png
@@ -307,7 +319,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/azahares-radiovisual-multimedia-720p.png, logos/international/azahares-radiovisual-multimedia-720p.png
 - logos/b4u-bhojpuri-plus-452c9a587ea15489f8f2.png, logos/b4u-bhojpuri.png
 - logos/b4u-kadak.png, logos/unused/b4u-kadak-576p-f49a2a6e14.png
-- logos/b4u-movies.png, logos/unused/b4u-movies-576p-fd61c20d7c.png
+- logos/b4u-movies-apac-247c3e0e14fdd112b1ef.png, logos/b4u-movies.png, logos/unused/b4u-movies-576p-fd61c20d7c.png
 - logos/babyfirst-9844e5635e.png, logos/babyfirst-spanish-9844e5635e15ea8983a2.png
 - logos/bandamax-1080p.png, logos/international/bandamax-1080p.png
 - logos/bantul-the-great-35f9777f.png, logos/unused/bantul-the-great-35f9777f.png
@@ -347,7 +359,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/btv-action.png, logos/international/btv-action.png
 - logos/btv-cinema.png, logos/international/btv-cinema.png
 - logos/btv-lady.png, logos/international/btv-lady.png
-- logos/btv-sangsad.png, logos/nvisionbd-official-btv-sangsad.png
+- logos/btv-sangsad.png, logos/nvisionbd-official-btv-sangsad.png, logos/sangsad-tv-ac7acccd2ad2190c285a.png
 - logos/c-malayalam-tv-1080p-3b1c6293f5.png, logos/unused/c-malayalam-tv-720p-3b1c6293f5.png
 - logos/canal-3-kmk-tv-720p.png, logos/international/canal-3-kmk-tv-720p.png
 - logos/canal-cine-dios.png, logos/international/canal-cine-dios.png
@@ -438,7 +450,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/cmt-equal-play-720p.png, logos/international/cmt-equal-play-720p.png
 - logos/cmt.png, logos/unused/cmtv-720p-5bf23d265d.png
 - logos/cnd-film-middle-school-channel.png, logos/international/cnd-film-middle-school-channel.png
-- logos/colors-super-7ff1b18f5f.png, logos/international/colors-super-396p.png
+- logos/colors-super-7ff1b18f5f.png, logos/colors-super-7ff1b18f5fef4099a5ea.png, logos/international/colors-super-396p.png
 - logos/company-tv-720p.png, logos/international/company-tv-720p.png
 - logos/conecta-tv-720p.png, logos/international/conecta-tv-720p.png
 - logos/cool-fm-98-9-720p.png, logos/international/cool-fm-98-9-720p.png
@@ -528,11 +540,13 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/filmes-suspense.png, logos/international/filmes-suspense.png, logos/unused/filmes-suspense-19ef6540fd.png
 - logos/filmex-517bec3e445ceabe7eda.png, logos/international/filmex-1080p-geo-blocked.png
 - logos/filmex-clasico-0d11a8a4ec49831c5269.png, logos/international/filmex-clasico-1080p-geo-blocked.png
+- logos/filmrise-classic-tv-720p-0e9327c5d8.png, logos/unused/filmrise-classic-tv-720p-0e9327c5d8.png
 - logos/filmrise-forensic-files-720p-56ce9d346d.png, logos/international/filmrise-forensic-files-720p-geo-blocked.png
 - logos/filmuadrama-1080p.png, logos/international/filmuadrama-1080p.png
 - logos/finest-tv-a2a7f32059bd91379269.png, logos/international/finest-tv-288p-not-24-7.png
 - logos/first-music-channel-fcfb3caf85.png, logos/first-music-channel-russia-1080p.png, logos/international/first-music-channel-russia-1080p.png
 - logos/flicks-of-fury.png, logos/international/flicks-of-fury.png
+- logos/flowers-tv-330af4728db8da410b36.png, logos/international/flowerstv.png
 - logos/fm-plus-tv-720p.png, logos/international/fm-plus-tv-720p.png
 - logos/fmtv-83c0af144c.png, logos/international/fmtv-not-24-7.png
 - logos/folklore-tv-720p.png, logos/international/folklore-tv-720p.png
@@ -544,6 +558,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/fx-tv-b13cf07a73ace766a527.png, logos/nvisionbd-official-fx-tv.png
 - logos/galactica-tv.png, logos/international/galactica-tv.png
 - logos/galaxy-tv-de6e9f102086aef6c97c.png, logos/international/galaxy-tv-720p-not-24-7.png
+- logos/game-show-network-4a432d600ca6496684d9.png, logos/game-show-network-east-4a432d600ca6496684d9.png
 - logos/gazi-tv.png, logos/unused/gazi-tv-6df71ae4.png
 - logos/ghost-tv-232701c5195e3e93b7e7.png, logos/international/ghost-tv-712p-not-24-7.png
 - logos/girlfriends-films.png, logos/international/girlfriends-films.png, logos/unused/girlfriends-films-4990caa383.png
@@ -810,6 +825,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/international/qtv-3.png, logos/qtv-3.png, logos/verified-qtv-3-f79a28bb4f.png
 - logos/international/rakuten-tv-action-movies-austria-720p.png, logos/international/rakuten-tv-action-movies-germany-1080p.png, logos/international/rakuten-tv-action-movies-italy-1080p.png, logos/international/rakuten-tv-comedy-movies-austria-720p.png, logos/international/rakuten-tv-comedy-movies-germany-1080p.png, logos/international/rakuten-tv-comedy-movies-italy-1080p.png, logos/international/rakuten-tv-comedy-movies-uk-1080p.png, logos/international/rakuten-tv-drama-movies-austria-720p.png, logos/international/rakuten-tv-drama-movies-germany-1080p.png, logos/international/rakuten-tv-drama-movies-uk-1080p.png, logos/international/rakuten-tv-family-movies-austria-720p.png, logos/international/rakuten-tv-family-movies-germany-1080p.png, logos/international/rakuten-tv-family-movies-italy-1080p.png, logos/international/rakuten-tv-family-movies-switzerland-720p.png, logos/international/rakuten-tv-family-movies-uk-1080p.png, logos/international/rakuten-tv-top-movies-germany-1080p.png, logos/international/rakuten-tv-top-movies-italy-1080p.png, logos/international/rakuten-tv-top-movies-uk-1080p.png, logos/rakuten-tv-action-movies-austria-720p.png, logos/rakuten-tv-comedy-movies-166043b571489b238b1f.png, logos/rakuten-tv-comedy-movies-austria-720p.png, logos/rakuten-tv-comedy-movies-germany-1080p.png, logos/rakuten-tv-comedy-movies-italy-1080p.png, logos/rakuten-tv-comedy-movies-uk-1080p.png, logos/rakuten-tv-drama-movies-166043b571489b238b1f.png, logos/rakuten-tv-drama-movies-austria-720p.png, logos/rakuten-tv-drama-movies-germany-1080p.png, logos/rakuten-tv-drama-movies-uk-1080p.png, logos/rakuten-tv-family-movies-166043b571489b238b1f.png, logos/rakuten-tv-family-movies-austria-720p.png, logos/rakuten-tv-family-movies-germany-1080p.png, logos/rakuten-tv-family-movies-italy-1080p.png, logos/rakuten-tv-family-movies-switzerland-720p.png, logos/rakuten-tv-family-movies-uk-1080p.png, logos/verified-rakuten-tv-action-movies-austria-720p-166043b571.png, logos/verified-rakuten-tv-comedy-movies-austria-720p-166043b571.png, logos/verified-rakuten-tv-comedy-movies-germany-1080p-166043b571.png, logos/verified-rakuten-tv-comedy-movies-italy-1080p-166043b571.png, logos/verified-rakuten-tv-comedy-movies-uk-1080p-166043b571.png, logos/verified-rakuten-tv-drama-movies-austria-720p-166043b571.png, logos/verified-rakuten-tv-drama-movies-germany-1080p-166043b571.png, logos/verified-rakuten-tv-drama-movies-uk-1080p-166043b571.png, logos/verified-rakuten-tv-family-movies-austria-720p-166043b571.png, logos/verified-rakuten-tv-family-movies-germany-1080p-166043b571.png, logos/verified-rakuten-tv-family-movies-italy-1080p-166043b571.png, logos/verified-rakuten-tv-family-movies-switzerland-720p-166043b571.png, logos/verified-rakuten-tv-family-movies-uk-1080p-166043b571.png
 - logos/international/rawhide-united-states-ca.png, logos/international/rawhide-united-states.png, logos/rawhide-united-states-ca.png, logos/rawhide-united-states.png, logos/verified-rawhide-united-states-c7f9b8faf5.png, logos/verified-rawhide-united-states-ca-c7f9b8faf5.png
+- logos/international/rev-n-action-720p-geo-blocked.png, logos/rev-n-action-49fb5573250bfb9d6c65.png
 - logos/international/rodnoe-kino-576p.png, logos/rodnoe-kino-576p.png, logos/verified-rodnoe-kino-576p-31ab024ee6.png
 - logos/international/rotana-cinema-egypt-1080p-geo-blocked.png, logos/rotana-cinema-egypt-2f3fea24741b6067671e.png
 - logos/international/rotana-cinema-ksa-1080p-geo-blocked.png, logos/rotana-cinema-ksa-7d593b9f93819c244020.png
@@ -827,6 +843,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/international/smithsonianchannel.png, logos/smithsonian-channel-e41164cabff3cd779219.png
 - logos/international/soneri-cinema-360p.png, logos/soneri-cinema-360p.png, logos/verified-soneri-cinema-360p-0ba64f92f1.png
 - logos/international/sony-entertainment-television.png, logos/sony-entertainment-television-10c5801e3c.png, logos/sony-entertainment-television.png, logos/verified-sony-entertainment-television-fe9e40a5a2.png
+- logos/international/sony-max-1.png, logos/sony-max-1.png
 - logos/international/sony-movies-latin-america-1080p.png, logos/international/sony-movies-united-states-720p.png, logos/sony-movies-united-states-720p.png, logos/verified-sony-movies-united-states-720p-328b3d63ae.png
 - logos/international/south-park-armageddon-dk.png, logos/international/south-park-armageddon-no.png, logos/international/south-park-armageddon.png
 - logos/international/south-park-butters-collection-germany.png, logos/international/south-park-butters-collection-sweden-dk.png, logos/international/south-park-butters-collection-sweden-no.png, logos/international/south-park-butters-collection-sweden.png
@@ -868,6 +885,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/international/tf1-series-films-1080p.png, logos/tf1-series-films-6959599512.png
 - logos/international/the-cabbin-fm.png, logos/the-cabbin-fm.png
 - logos/international/the-country-network-1080p.png, logos/the-country-network-1080p.png, logos/verified-the-country-network-1080p-2dfbfe325a.png
+- logos/international/the-film-detective-720p.png, logos/the-film-detective-720p.png
 - logos/international/the-jungle-book-1080p.png, logos/the-jungle-book-1080p.png, logos/verified-the-jungle-book-1080p-7ab3a6112f.png
 - logos/international/the-twilight-zone-dk.png, logos/international/the-twilight-zone-no.png, logos/international/the-twilight-zone.png
 - logos/international/thrill-540p.png, logos/thrill-540p.png, logos/verified-thrill-540p-7464652cb0.png
@@ -958,7 +976,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/ramdhenu.png, logos/unused/ramdhenu-360p-5f64a8de13.png
 - logos/real-madrid-tv-a93e7915a6.png, logos/real-madrid-tv-english-a93e7915a6ac7c68b267.png
 - logos/red-bull-tv-au-4ec4c704c2.png, logos/red-bull-tv-br-4ec4c704c2e362eb256f.png, logos/red-bull-tv-de-4ec4c704c2e362eb256f.png, logos/red-bull-tv-es-4ec4c704c2e362eb256f.png, logos/red-bull-tv-uk-4ec4c704c2e362eb256f.png, logos/red-bull-tv-us-4ec4c704c2e362eb256f.png
-- logos/repaired-star-plus-166000bdde.png, logos/unused/starplus-1080p-a57bfc74af.png
+- logos/repaired-star-plus-166000bdde.png, logos/starplus-1080p-a57bfc74af.png, logos/unused/starplus-1080p-a57bfc74af.png
 - logos/rtl-102-5-6840fce10f801947cffb.png, logos/rtl-102-5-tv-6840fce10f.png
 - logos/shemaroo-josh.png, logos/unused/shemaroo-josh-360p-28e43c141a.png
 - logos/sony-channel-andes-1080p-ed6adfc67d.png, logos/unused/sony-channel-andes-1080p-ed6adfc67d.png
@@ -976,6 +994,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/strongman-0511571848.png, logos/strongman-uk-0511571848be545222a0.png
 - logos/studio-one-plus-f44320b0327b653063d3.png, logos/studio-one.png
 - logos/sun-bangla.png, logos/unused/sananda.png
+- logos/sun-surya-fbd1ea35f7.png, logos/surya-tv-fbd1ea35f77bd84ea37f.png
 - logos/takbeer-tv-4f036ac57f.png, logos/takbeer-tv-uk-4f036ac57fbe44b152f2.png
 - logos/tcm-bee455e5bdf9888ab9c7.png, logos/tcm-west-bee455e5bdf9888ab9c7.png
 - logos/tcm-latin-america-chile-f645084339.png, logos/tcm-latin-america-south-f645084339e78dc16106.png
@@ -987,6 +1006,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/tvcarib-cinema-00d1d6c83c.png, logos/tvcarib-kids-and-teens-00d1d6c83c7c23772c92.png
 - logos/tvm-3-8bc6c9e124cce9475673.png, logos/tvm3-8bc6c9e124cce9475673.png, logos/tvm3-ch.png
 - logos/ua-music.png, logos/unused/ua-music-1080p-5ea4b8d888.png
+- logos/undercover-boss-7ce8104a694626c27241.png, logos/undercover-boss-global-7ce8104a694626c27241.png
 - logos/unsolved-mysteries-00a4ffa0d7bcad1340e0.png, logos/unsolved-mysteries-us.png
 - logos/unused/axn-1080p-e8caac66d8.png, logos/unused/axn-adria-e8caac66d8.png, logos/unused/axn-cee-e8caac66d8.png
 - logos/unused/disney-channel-720p-4686c26017.png, logos/unused/disney-channel-latin-america-1080p-94455ff877.png
@@ -1006,6 +1026,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/unused/zee-talkies.png, logos/zee-talkies.png
 - logos/vivacom-arena-bg.png, logos/vivacom-arena-d8e37070c42ef81c41c0.png
 - logos/world-poker-tour-76e16779ab.png, logos/world-poker-tour-poland-76e16779aba2febd4882.png, logos/world-poker-tour-uk-76e16779aba2febd4882.png
+- logos/zee-bollymovies-1080p-geo-blocked-a580247e395485b35c28.png, logos/zee-bollymovies-australia-1080p-geo-blocked-a580247e395485b35c28.png
 
 ## Potential filename/name mismatches
 
@@ -1582,6 +1603,96 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
+| IPTV-Playlist.m3u | BTV World (1080p) | btv-world.png | New Channels |
+| IPTV-Playlist.m3u | 30A TV Classic Movies | 30a-tv-classic-movies-0f29f1694e.png | New Channels |
+| IPTV-Playlist.m3u | 7X Music (576p) | 7x-music.png | New Channels |
+| IPTV-Playlist.m3u | Abzy Dhakad (480p) | abzy-dhakad-7dca30448c8821ab3ced.png | New Channels |
+| IPTV-Playlist.m3u | Abzy Movies (480p) | abzy-movies-595c80dbb4e8d3c24c1b.png | New Channels |
+| IPTV-Playlist.m3u | Bflix Movies (576p) | bflix-movies.png | New Channels |
+| IPTV-Playlist.m3u | Box Cinema (1080p) | box-cinema-8da23c0fe28e1b10db68.png | New Channels |
+| IPTV-Playlist.m3u | Brio TV (576p) | brio-tv-1b13e8a3054610e87bac.png | New Channels |
+| IPTV-Playlist.m3u | California Music Channel | california-music-channel.png | New Channels |
+| IPTV-Playlist.m3u | Clubbing TV UK | clubbing-tv-uk-0506d64f69.png | New Channels |
+| IPTV-Playlist.m3u | Colors Gujarati Cinema (360p) | colors-gujarati-cinema-576p.png | New Channels |
+| IPTV-Playlist.m3u | Colors Kannada Cinema (576p) | colors-kannada-cinema-576p.png | New Channels |
+| IPTV-Playlist.m3u | Dark Matter TV | dark-matter-tv-cea3c35c6e0c40fb3297.png | New Channels |
+| IPTV-Playlist.m3u | EET TV (1080p) [Not 24/7] | eet-tv-1080p-not-24-7-4e718d71b59f4efd09f7.png | New Channels |
+| IPTV-Playlist.m3u | Enterr 10 Rangeela (1080p) | enterr-10-rangeela-8380bfa472a03846386c.png | New Channels |
+| IPTV-Playlist.m3u | Epic Parivar (576p) | epic-parivar-576p.png | New Channels |
+| IPTV-Playlist.m3u | Filamchi Bhojpuri (1080p) | filamchi-bhojpuri.png | New Channels |
+| IPTV-Playlist.m3u | FilmRise Classic TV | filmrise-classic-tv-720p-0e9327c5d8.png | New Channels |
+| IPTV-Playlist.m3u | &flix HD (1080p) | and-flix-a306cf8dd79953fa0c3f.png | New Channels |
+| IPTV-Playlist.m3u | Flowers TV (576p) | flowers-tv-330af4728db8da410b36.png | New Channels |
+| IPTV-Playlist.m3u | Geo Kahani (576p) | geo-kahani.png | New Channels |
+| IPTV-Playlist.m3u | Indywood TV | indywood-tv.png | New Channels |
+| IPTV-Playlist.m3u | Janapriyam TV (480p) | janapriyam-tv-24e16e43cf6a28a44c01.png | New Channels |
+| IPTV-Playlist.m3u | Jaya Max (576p) | jaya-max.png | New Channels |
+| IPTV-Playlist.m3u | Jaya TV (1080p) | jaya-tv.png | New Channels |
+| IPTV-Playlist.m3u | J Movie (576p) | j-movie-8aed829753036ce7c511.png | New Channels |
+| IPTV-Playlist.m3u | MNX HD (1080p) | mnx.png | New Channels |
+| IPTV-Playlist.m3u | Nakshatra Digital TV (576p) | nakshatra-digital-tv-576p.png | New Channels |
+| IPTV-Playlist.m3u | One TV (720p) | one-tv-1dd83a89b4.png | New Channels |
+| IPTV-Playlist.m3u | &pictures HD (1080p) | and-pictures.png | New Channels |
+| IPTV-Playlist.m3u | Pravah Picture HD (1080p) | pravah-picture-c52246fa1d19bf3cb533.png | New Channels |
+| IPTV-Playlist.m3u | &prive HD (1080p) | and-prive-hd.png | New Channels |
+| IPTV-Playlist.m3u | Qwest TV Jazz & Beyond | qwest-tv-jazz-and-beyond-0f7bec4642.png | New Channels |
+| IPTV-Playlist.m3u | Romedy Now (576p) | romedy-now.png | New Channels |
+| IPTV-Playlist.m3u | RS Bharat (576p) | rs-bharat.png | New Channels |
+| IPTV-Playlist.m3u | Sidharth Gold (576p) | sidharth-gold-576p.png | New Channels |
+| IPTV-Playlist.m3u | Sidharth TV (576p) | sidharth-tv-576p.png | New Channels |
+| IPTV-Playlist.m3u | Sony Entertainment Television (576p) | verified-sony-entertainment-television-fe9e40a5a2.png | New Channels |
+| IPTV-Playlist.m3u | Sony Max 1 (720p) | sony-max-1.png | New Channels |
+| IPTV-Playlist.m3u | Star Gold 2 HD (1080p) | star-gold-2.png | New Channels |
+| IPTV-Playlist.m3u | Star Gold Romance (576p) | star-gold-romance-c5fa568b2f3a21118f2b.png | New Channels |
+| IPTV-Playlist.m3u | Star Gold Thrills (576p) | star-gold-thrills.png | New Channels |
+| IPTV-Playlist.m3u | Star Kiran (576p) | star-kiran-576p.png | New Channels |
+| IPTV-Playlist.m3u | Star Maa Gold (576p) | star-maa-gold-576p.png | New Channels |
+| IPTV-Playlist.m3u | Star Maa Music (576p) | star-maa-music.png | New Channels |
+| IPTV-Playlist.m3u | Star Suvarna (576p) | star-suvarna-hd.png | New Channels |
+| IPTV-Playlist.m3u | Star Suvarna Plus (576p) | star-suvarna-plus-576p.png | New Channels |
+| IPTV-Playlist.m3u | Star Tamil Television (360p) | verified-star-tamil-television-360p-eca1011501.png | New Channels |
+| IPTV-Playlist.m3u | Sun TV HD (1080p) | sun-tv.png | New Channels |
+| IPTV-Playlist.m3u | Surya TV (1080p) | surya-tv-fbd1ea35f77bd84ea37f.png | New Channels |
+| IPTV-Playlist.m3u | Vijay Takkar (576p) | vijay-takkar-ccdc42726a663907740a.png | New Channels |
+| IPTV-Playlist.m3u | &xplor HD (1080p) | and-xplor-hd.png | New Channels |
+| IPTV-Playlist.m3u | YET Max (720p) | yet-max.png | New Channels |
+| IPTV-Playlist.m3u | YET TV (720p) | yet-tv.png | New Channels |
+| IPTV-Playlist.m3u | Zee Bangla Sonar (576p) | zee-bangla-sonar.png | New Channels |
+| IPTV-Playlist.m3u | Zee Bollywood (576p) | zee-bollywood.png | New Channels |
+| IPTV-Playlist.m3u | Zee Cinemalu (576p) | zee-cinemalu-hd.png | New Channels |
+| IPTV-Playlist.m3u | Zee Keralam HD (1080p) | zee-keralam-a38664ae29dfabcfe8fa.png | New Channels |
+| IPTV-Playlist.m3u | Zee Power HD (1080p) | zee-power-3af99da652f1686dfcae.png | New Channels |
+| IPTV-Playlist.m3u | Zee Punjabi (576p) | zee-punjabi-dfc7b010649aecad9a6b.png | New Channels |
+| IPTV-Playlist.m3u | Zee Sarthak (576p) | zee-sarthak.png | New Channels |
+| IPTV-Playlist.m3u | Zee Talkies HD (1080p) | zee-talkies-hd-1080p.png | New Channels |
+| IPTV-Playlist.m3u | Zee Yuva (576p) | zee-yuva-c04382249e3b0f6031f6.png | New Channels |
+| IPTV-Playlist.m3u | Zee Biskope (576p) | zee-biskope.png | New Channels |
+| IPTV-Playlist.m3u | Duronto TV (1080p) | duronto-tv-2b3c7dd202.png | New Backups |
+| IPTV-Playlist.m3u | 7S Music (576p) | 7s-music.png | New Backups |
+| IPTV-Playlist.m3u | Aamar Bangla (720p) | aamar-bangla-42cb7ef19268183f3c72.png | New Backups |
+| IPTV-Playlist.m3u | All Time Movies (576p) | all-time-movies.png | New Backups |
+| IPTV-Playlist.m3u | Asianet HD (720p) | asianet-576p.png | New Backups |
+| IPTV-Playlist.m3u | Asianet Middle East (576p) | asianet-middle-east-576p.png | New Backups |
+| IPTV-Playlist.m3u | B4U Movies (576p) | b4u-movies.png | New Backups |
+| IPTV-Playlist.m3u | Epic Bharat (576p) | epic-bharat.png | New Backups |
+| IPTV-Playlist.m3u | Epic TV (1080p) | epic-tv-be1b5a906e758dc44934.png | New Backups |
+| IPTV-Playlist.m3u | Epic TV Digital (1080p) | epic-tv-digital-1080p.png | New Backups |
+| IPTV-Playlist.m3u | Goldmines (576p) | goldmines.png | New Backups |
+| IPTV-Playlist.m3u | Goldmines (576p) | goldmines.png | New Backups |
+| IPTV-Playlist.m3u | Goldmines 2 (576p) | goldmines-2.png | New Backups |
+| IPTV-Playlist.m3u | Goldmines Bollywood (576p) | goldmines-bollywood.png | New Backups |
+| IPTV-Playlist.m3u | Insync (576p) | insync.png | New Backups |
+| IPTV-Playlist.m3u | Isai Aruvi (576p) | isai-aruvi.png | New Backups |
+| IPTV-Playlist.m3u | Nazara (1080p) | nazara.png | New Backups |
+| IPTV-Playlist.m3u | Pasand TV (576p) | pasand-tv.png | New Backups |
+| IPTV-Playlist.m3u | Pear TV (576p) | pear-tv.png | New Backups |
+| IPTV-Playlist.m3u | Public Movies (576p) | public-movies.png | New Backups |
+| IPTV-Playlist.m3u | Sana TV (576p) [Not 24/7] | sana-tv.png | New Backups |
+| IPTV-Playlist.m3u | Shemaroo Josh (720p) | shemaroo-josh.png | New Backups |
+| IPTV-Playlist.m3u | Zee Action (576p) | zee-action.png | New Backups |
+| IPTV-Playlist.m3u | Zee Bangla HD (1080p) | zee-bangla.png | New Backups |
+| IPTV-Playlist.m3u | Zee Cinema APAC (720p) | zee-cinema-apac-efd7650d72.png | New Backups |
+| IPTV-Playlist.m3u | Zoom (India) Nepal (720p) | zoom-india-nepal.png | New Backups |
 | IPTV-Playlist.m3u | A-Plus TV | a-plus-tv.png | Review |
 | IPTV-Playlist.m3u | AMN TV | amn-tv.png | Review |
 | IPTV-Playlist.m3u | Ananda TV | ananda-tv.png | Review |
@@ -1693,6 +1804,247 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | WOW Kidz Tamil | wow-kidz-tamil-converted-ff1aeb7aa9.png | Review |
 | IPTV-Playlist.m3u | Zee Telugu | zee-telugu-hd-720p.png | Review |
 | IPTV-Playlist.m3u | Zee TV | repaired-zee-tv-b659c984ad.png | Review |
+| IPTV-Playlist.m3u | Ananda TV (480p) | ananda-tv.png | Review |
+| IPTV-Playlist.m3u | Asian TV (720p) | asian-tv.png | Review |
+| IPTV-Playlist.m3u | BTV National (1080p) | btv-national-2db28e10.png | Review |
+| IPTV-Playlist.m3u | Channel 9 (1080p) | channel-9.png | Review |
+| IPTV-Playlist.m3u | Channel I (1080p) | channel-i.png | Review |
+| IPTV-Playlist.m3u | DBC News (1080p) | dbc-news.png | Review |
+| IPTV-Playlist.m3u | Deepto TV (1080p) | deepto-tv.png | Review |
+| IPTV-Playlist.m3u | Duronto TV (720p) | duronto-tv-2b3c7dd202.png | Review |
+| IPTV-Playlist.m3u | Duronto TV (720p) | duronto-tv-2b3c7dd202.png | Review |
+| IPTV-Playlist.m3u | Ekattor TV (1080p) | ekattor-tv.png | Review |
+| IPTV-Playlist.m3u | Maasranga TV (1080p) | maasranga-tv.png | Review |
+| IPTV-Playlist.m3u | MY TV | my-tv.png | Review |
+| IPTV-Playlist.m3u | NTV Europe (576p) | ntv-europe.png | Review |
+| IPTV-Playlist.m3u | Sangsad TV | sangsad-tv-ac7acccd2ad2190c285a.png | Review |
+| IPTV-Playlist.m3u | Somoy News TV (1080p) | somoy-news-tv-1224cc05688c92ea7bda.png | Review |
+| IPTV-Playlist.m3u | 9X Jalwa (1080p) | 9x-jalwa.png | Review |
+| IPTV-Playlist.m3u | 9X Jhakaas (1080p) | 9x-jhakaas.png | Review |
+| IPTV-Playlist.m3u | 9XM (1080p) | 9xm.png | Review |
+| IPTV-Playlist.m3u | 9X Tashan (1080p) | 9x-tashan.png | Review |
+| IPTV-Playlist.m3u | Aakaash Aath (576p) | aakaash-aath.png | Review |
+| IPTV-Playlist.m3u | All Time Movies (576p) | all-time-movies.png | Review |
+| IPTV-Playlist.m3u | Asianet (576p) | asianet-576p.png | Review |
+| IPTV-Playlist.m3u | Asianet HD (1080p) | asianet-576p.png | Review |
+| IPTV-Playlist.m3u | Asianet Movies HD (1080p) | asianet-movies-08eb319729fc1b491d34.png | Review |
+| IPTV-Playlist.m3u | Asianet Movies (576p) | asianet-movies-08eb319729fc1b491d34.png | Review |
+| IPTV-Playlist.m3u | Asianet Movies HD (1080p) | asianet-movies-08eb319729fc1b491d34.png | Review |
+| IPTV-Playlist.m3u | B4U Bhojpuri Plus (1080p) | b4u-bhojpuri-plus-452c9a587ea15489f8f2.png | Review |
+| IPTV-Playlist.m3u | B4U Kadak (1080p) | b4u-kadak.png | Review |
+| IPTV-Playlist.m3u | B4U Kadak (1080p) [Not 24/7] | b4u-kadak.png | Review |
+| IPTV-Playlist.m3u | B4U Movies (1080p) | b4u-movies.png | Review |
+| IPTV-Playlist.m3u | B4U Movies (720p) | b4u-movies.png | Review |
+| IPTV-Playlist.m3u | B4U Movies (1080p) [Geo-blocked] | b4u-movies.png | Review |
+| IPTV-Playlist.m3u | B4U Movies (1080p) | b4u-movies.png | Review |
+| IPTV-Playlist.m3u | B4U Movies APAC (720p) | b4u-movies-apac-247c3e0e14fdd112b1ef.png | Review |
+| IPTV-Playlist.m3u | B4U Movies India (1080p) | b4u-movies.png | Review |
+| IPTV-Playlist.m3u | B4U Music (1080p) | b4u-music.png | Review |
+| IPTV-Playlist.m3u | B4U Music (1080p) | b4u-music.png | Review |
+| IPTV-Playlist.m3u | B4U Music APAC (720p) | b4u-music-apac-5be12dd59db40e70225d.png | Review |
+| IPTV-Playlist.m3u | Balle Balle (1080p) | balle-balle.png | Review |
+| IPTV-Playlist.m3u | Bhojpuri Cinema (720p) | bhojpuri-cinema.png | Review |
+| IPTV-Playlist.m3u | Big Magic (576p) | big-magic-576p.png | Review |
+| IPTV-Playlist.m3u | Bol Entertainment (1080p) | bol-entertainment.png | Review |
+| IPTV-Playlist.m3u | Captain (576p) | captain.png | Review |
+| IPTV-Playlist.m3u | Colors HD (1080p) | colors-3cfc323d7c.png | Review |
+| IPTV-Playlist.m3u | Colors HD (1080p) | colors-3cfc323d7c.png | Review |
+| IPTV-Playlist.m3u | Colors (576p) | colors-3cfc323d7c.png | Review |
+| IPTV-Playlist.m3u | Colors HD (1080p) | colors-3cfc323d7c.png | Review |
+| IPTV-Playlist.m3u | Colors (576p) | colors-3cfc323d7c.png | Review |
+| IPTV-Playlist.m3u | Colors HD (1080p) | colors-3cfc323d7c.png | Review |
+| IPTV-Playlist.m3u | Colors Bangla HD (1080p) | colors-bangla.png | Review |
+| IPTV-Playlist.m3u | Colors Bangla HD (1080p) | colors-bangla.png | Review |
+| IPTV-Playlist.m3u | Colors Bangla (576p) | colors-bangla.png | Review |
+| IPTV-Playlist.m3u | Colors Bangla HD (1080p) | colors-bangla.png | Review |
+| IPTV-Playlist.m3u | Colors Bangla (576p) | colors-bangla.png | Review |
+| IPTV-Playlist.m3u | Colors Cineplex HD (1080p) | colors-cineplex-hd-1080p.png | Review |
+| IPTV-Playlist.m3u | Colors Cineplex HD (1080p) | colors-cineplex-hd-1080p.png | Review |
+| IPTV-Playlist.m3u | Colors Cineplex HD (1080p) | colors-cineplex-hd-1080p.png | Review |
+| IPTV-Playlist.m3u | Colors Cineplex HD (1080p) | colors-cineplex-hd-1080p.png | Review |
+| IPTV-Playlist.m3u | Colors Cineplex HD (1080p) | colors-cineplex-hd-1080p.png | Review |
+| IPTV-Playlist.m3u | Colors Cineplex (1080p) | colors-cineplex-hd-1080p.png | Review |
+| IPTV-Playlist.m3u | Colors Cineplex Bollywood (576p) | colors-cineplex-bollywood.png | Review |
+| IPTV-Playlist.m3u | Colors Cineplex Bollywood (576p) | colors-cineplex-bollywood.png | Review |
+| IPTV-Playlist.m3u | Colors Cineplex Bollywood (576p) | colors-cineplex-bollywood.png | Review |
+| IPTV-Playlist.m3u | Colors Cineplex Bollywood (576p) | colors-cineplex-bollywood.png | Review |
+| IPTV-Playlist.m3u | Colors Cineplex Superhits (576p) | colors-cineplex-superhits-576p.png | Review |
+| IPTV-Playlist.m3u | Colors Cineplex Superhits (576p) | colors-cineplex-superhits-576p.png | Review |
+| IPTV-Playlist.m3u | Colors Cineplex Superhits (576p) | colors-cineplex-superhits-576p.png | Review |
+| IPTV-Playlist.m3u | Colors Gujarati Cinema (576p) | colors-gujarati-cinema-576p.png | Review |
+| IPTV-Playlist.m3u | Colors Infinity HD (1080p) | colors-infinity.png | Review |
+| IPTV-Playlist.m3u | Colors Infinity HD (1080p) | colors-infinity.png | Review |
+| IPTV-Playlist.m3u | Colors Infinity HD (1080p) | colors-infinity.png | Review |
+| IPTV-Playlist.m3u | Colors Infinity (576p) | colors-infinity.png | Review |
+| IPTV-Playlist.m3u | Colors Infinity HD (1080p) | colors-infinity.png | Review |
+| IPTV-Playlist.m3u | Colors Kannada (576p) | colors-kannada.png | Review |
+| IPTV-Playlist.m3u | Colors Kannada HD (1080p) | colors-kannada.png | Review |
+| IPTV-Playlist.m3u | Colors Kannada (576p) | colors-kannada.png | Review |
+| IPTV-Playlist.m3u | Colors Kannada Cinema (576p) | colors-kannada-cinema-576p.png | Review |
+| IPTV-Playlist.m3u | Colors Marathi (576p) | colors-marathi.png | Review |
+| IPTV-Playlist.m3u | Colors Marathi HD (1080p) | colors-marathi.png | Review |
+| IPTV-Playlist.m3u | Colors Marathi (576p) | colors-marathi.png | Review |
+| IPTV-Playlist.m3u | Colors Super (1080p) | colors-super-7ff1b18f5fef4099a5ea.png | Review |
+| IPTV-Playlist.m3u | Colors Tamil HD (1080p) | colors-tamil.png | Review |
+| IPTV-Playlist.m3u | Colors Tamil (576p) | colors-tamil.png | Review |
+| IPTV-Playlist.m3u | Dangal 2 (720p) | dangal-2.png | Review |
+| IPTV-Playlist.m3u | DD Malayalam (576p) | dd-malayalam-850e9a6ef4363e21e8c8.png | Review |
+| IPTV-Playlist.m3u | Deewana HD (540p) | deewana-hd-540p.png | Review |
+| IPTV-Playlist.m3u | Dhamaal (576p) [Geo-blocked] | dhamaal.png | Review |
+| IPTV-Playlist.m3u | E 24 (576p) | e-24-cefaa5c6b8.png | Review |
+| IPTV-Playlist.m3u | Epic Bhojpuri (576p) | epic-bhojpuri.png | Review |
+| IPTV-Playlist.m3u | Epic Music (720p) | epic-music.png | Review |
+| IPTV-Playlist.m3u | Epic Music (576p) | epic-music.png | Review |
+| IPTV-Playlist.m3u | Epic TV (576p) | epic-tv-be1b5a906e758dc44934.png | Review |
+| IPTV-Playlist.m3u | ETV Cinema HD (1080p) | etv-cinema-d51a1139909f2fa18eff.png | Review |
+| IPTV-Playlist.m3u | ETV Plus HD (1080p) | etv-plus-hd-1080p.png | Review |
+| IPTV-Playlist.m3u | ETV Telugu HD (1080p) | etv-telugu-hd-1080p.png | Review |
+| IPTV-Playlist.m3u | &flix (1080p) | and-flix-a306cf8dd79953fa0c3f.png | Review |
+| IPTV-Playlist.m3u | Goldmines (576p) | goldmines.png | Review |
+| IPTV-Playlist.m3u | Goldmines Movies (720p) | goldmines-movies.png | Review |
+| IPTV-Playlist.m3u | Mahaa Max (1080p) | mahaa-max.png | Review |
+| IPTV-Playlist.m3u | Maiboli (720p) | maiboli-08bd06c59703138c441d.png | Review |
+| IPTV-Playlist.m3u | Manoranjan Movies (720p) | manoranjan-movies-576p-96091e62b1.png | Review |
+| IPTV-Playlist.m3u | Manoranjan TV (720p) | manoranjan-tv.png | Review |
+| IPTV-Playlist.m3u | Mastiii (576p) | mastiii.png | Review |
+| IPTV-Playlist.m3u | Mastiii (1080p) | mastiii.png | Review |
+| IPTV-Playlist.m3u | Mazhavil Manorama HD (1080p) | mazhavil-manorama.png | Review |
+| IPTV-Playlist.m3u | Mh 1 Music (720p) | mh-1-music.png | Review |
+| IPTV-Playlist.m3u | MNX (576p) | mnx.png | Review |
+| IPTV-Playlist.m3u | Movies Now + (1080p) | movies-now-plus-0cafc6cc49572c25cbc8.png | Review |
+| IPTV-Playlist.m3u | Movies Now HD (1080p) | movies-now.png | Review |
+| IPTV-Playlist.m3u | Movies Now HD (1080p) | movies-now.png | Review |
+| IPTV-Playlist.m3u | Movies Now HD (1080p) | movies-now.png | Review |
+| IPTV-Playlist.m3u | Movies Now + (1080p) | movies-now-plus-0cafc6cc49572c25cbc8.png | Review |
+| IPTV-Playlist.m3u | MTV (1080p) | mtv.png | Review |
+| IPTV-Playlist.m3u | MTV HD (1080p) | mtv.png | Review |
+| IPTV-Playlist.m3u | MTV (India) HD (720p) | mtv-india-hd-720p.png | Review |
+| IPTV-Playlist.m3u | &pictures HD (1080p) | and-pictures.png | Review |
+| IPTV-Playlist.m3u | &pictures (1080p) | and-pictures.png | Review |
+| IPTV-Playlist.m3u | &pictures (720p) | and-pictures.png | Review |
+| IPTV-Playlist.m3u | Pravah Picture HD (1080p) | pravah-picture-c52246fa1d19bf3cb533.png | Review |
+| IPTV-Playlist.m3u | PTC Punjabi (720p) | ptc-punjabi.png | Review |
+| IPTV-Playlist.m3u | Raj TV (576p) | raj-tv-a776466346158d0baf1d.png | Review |
+| IPTV-Playlist.m3u | Raj TV (1080p) | raj-tv-a776466346158d0baf1d.png | Review |
+| IPTV-Playlist.m3u | Romedy Now (1080p) | romedy-now.png | Review |
+| IPTV-Playlist.m3u | Sangeet Bhojpuri (1080p) | sangeet-bhojpuri.png | Review |
+| IPTV-Playlist.m3u | Shemaroo Josh (720p) | shemaroo-josh.png | Review |
+| IPTV-Playlist.m3u | Shemaroo Umang (720p) | shemaroo-umang.png | Review |
+| IPTV-Playlist.m3u | Siri Kannada (576p) | siri-kannada.png | Review |
+| IPTV-Playlist.m3u | Songdew TV (576p) | songdew-tv.png | Review |
+| IPTV-Playlist.m3u | Sony Aath (576p) | sony-aath.png | Review |
+| IPTV-Playlist.m3u | Sony Max HD (1080p) | sony-max.png | Review |
+| IPTV-Playlist.m3u | Sony Max HD (1080p) | sony-max.png | Review |
+| IPTV-Playlist.m3u | Sony Max HD (1080p) | sony-max.png | Review |
+| IPTV-Playlist.m3u | Sony Max 2 (576p) | sony-max-2.png | Review |
+| IPTV-Playlist.m3u | Sony Pal (576p) | sony-pal.png | Review |
+| IPTV-Playlist.m3u | Sony Pix HD (1080p) | sony-pix.png | Review |
+| IPTV-Playlist.m3u | Sony SAB (576p) | sony-sab.png | Review |
+| IPTV-Playlist.m3u | Sony SAB HD (1080p) | sony-sab.png | Review |
+| IPTV-Playlist.m3u | Spondon (1080p) | spondon.png | Review |
+| IPTV-Playlist.m3u | Star Bharat HD (1080p) | star-bharat.png | Review |
+| IPTV-Playlist.m3u | Star Gold HD (1080p) | verified-star-gold-hd-1080p-f2178a885b.png | Review |
+| IPTV-Playlist.m3u | Star Gold HD (1080p) | verified-star-gold-hd-1080p-f2178a885b.png | Review |
+| IPTV-Playlist.m3u | Star Gold (576p) | verified-star-gold-hd-1080p-f2178a885b.png | Review |
+| IPTV-Playlist.m3u | Star Gold HD (1080p) | verified-star-gold-hd-1080p-f2178a885b.png | Review |
+| IPTV-Playlist.m3u | Star Gold HD (1080p) | verified-star-gold-hd-1080p-f2178a885b.png | Review |
+| IPTV-Playlist.m3u | Star Gold 2 (576p) | star-gold-2.png | Review |
+| IPTV-Playlist.m3u | Star Gold 2 (576p) | star-gold-2.png | Review |
+| IPTV-Playlist.m3u | Star Gold 2 HD (1080p) | star-gold-2.png | Review |
+| IPTV-Playlist.m3u | Star Gold Romance (576p) | star-gold-romance-c5fa568b2f3a21118f2b.png | Review |
+| IPTV-Playlist.m3u | Star Gold Select HD (1080p) | star-gold-select-fa81030f74.png | Review |
+| IPTV-Playlist.m3u | Star Gold Select (576p) | star-gold-select-fa81030f74.png | Review |
+| IPTV-Playlist.m3u | Star Gold Select HD (1080p) | star-gold-select-fa81030f74.png | Review |
+| IPTV-Playlist.m3u | Star Gold Select HD (1080p) | star-gold-select-fa81030f74.png | Review |
+| IPTV-Playlist.m3u | Star Gold Thrills (576p) | star-gold-thrills.png | Review |
+| IPTV-Playlist.m3u | Star Jalsha HD (1080p) | star-jalsha.png | Review |
+| IPTV-Playlist.m3u | Star Jalsha (576p) | star-jalsha.png | Review |
+| IPTV-Playlist.m3u | Star Jalsha (576p) | star-jalsha.png | Review |
+| IPTV-Playlist.m3u | Star Jalsha HD (720p) | star-jalsha.png | Review |
+| IPTV-Playlist.m3u | Star Jalsha HD (1080p) | star-jalsha.png | Review |
+| IPTV-Playlist.m3u | Star Maa (576p) | star-maa.png | Review |
+| IPTV-Playlist.m3u | Star Maa HD (1080p) | star-maa.png | Review |
+| IPTV-Playlist.m3u | Star Maa Gold (576p) | star-maa-gold-576p.png | Review |
+| IPTV-Playlist.m3u | Star Maa Gold (576p) | star-maa-gold-576p.png | Review |
+| IPTV-Playlist.m3u | Star Maa Movies (576p) | star-maa-movies.png | Review |
+| IPTV-Playlist.m3u | Star Maa Movies HD (1080p) | star-maa-movies.png | Review |
+| IPTV-Playlist.m3u | Star Maa Music (576p) | star-maa-music.png | Review |
+| IPTV-Playlist.m3u | Star Movies (India) HD (1080p) | verified-star-movies-india-hd-1080p-5e3c4d8df5.png | Review |
+| IPTV-Playlist.m3u | Star Movies (India) HD (1080p) | verified-star-movies-india-hd-1080p-5e3c4d8df5.png | Review |
+| IPTV-Playlist.m3u | Star Movies (India) HD (1080p) | verified-star-movies-india-hd-1080p-5e3c4d8df5.png | Review |
+| IPTV-Playlist.m3u | Star Movies (India) HD (1080p) | verified-star-movies-india-hd-1080p-5e3c4d8df5.png | Review |
+| IPTV-Playlist.m3u | Star Movies HD (1080p) | star-movies-2087bb49.png | Review |
+| IPTV-Playlist.m3u | Star Movies (India) (576p) | verified-star-movies-india-hd-1080p-5e3c4d8df5.png | Review |
+| IPTV-Playlist.m3u | Star Movies (India) HD (1080p) | verified-star-movies-india-hd-1080p-5e3c4d8df5.png | Review |
+| IPTV-Playlist.m3u | Star Movies HD (1080p) | star-movies-2087bb49.png | Review |
+| IPTV-Playlist.m3u | Star Movies HD (1080p) | star-movies-2087bb49.png | Review |
+| IPTV-Playlist.m3u | Star Movies Select HD (1080p) | star-movies-select-dcc9fe2a06a39f9ac8ab.png | Review |
+| IPTV-Playlist.m3u | Star Movies Select HD (1080p) | star-movies-select-dcc9fe2a06a39f9ac8ab.png | Review |
+| IPTV-Playlist.m3u | Star Movies Select HD (1080p) | star-movies-select-dcc9fe2a06a39f9ac8ab.png | Review |
+| IPTV-Playlist.m3u | Star Movies Select HD (1080p) | star-movies-select-dcc9fe2a06a39f9ac8ab.png | Review |
+| IPTV-Playlist.m3u | Star Movies Select HD (1080p) | star-movies-select-dcc9fe2a06a39f9ac8ab.png | Review |
+| IPTV-Playlist.m3u | StarPlus HD (1080p) | starplus-1080p-a57bfc74af.png | Review |
+| IPTV-Playlist.m3u | StarPlus HD (1080i) | starplus-hd-1080i-613d06717c122f855ffd.png | Review |
+| IPTV-Playlist.m3u | StarPlus (India) (576p) | starplus-india.png | Review |
+| IPTV-Playlist.m3u | StarPlus (India) HD (1080p) | starplus-india.png | Review |
+| IPTV-Playlist.m3u | StarPlus HD (1080p) | starplus-1080p-a57bfc74af.png | Review |
+| IPTV-Playlist.m3u | Star Pravah (576p) | star-pravah.png | Review |
+| IPTV-Playlist.m3u | Star Pravah HD (1080p) | star-pravah.png | Review |
+| IPTV-Playlist.m3u | Star Suvarna (576p) | star-suvarna-hd.png | Review |
+| IPTV-Playlist.m3u | Star Utsav (576p) | star-utsav.png | Review |
+| IPTV-Playlist.m3u | Star Utsav (576p) | star-utsav.png | Review |
+| IPTV-Playlist.m3u | Star Utsav Movies (576p) | star-utsav-movies.png | Review |
+| IPTV-Playlist.m3u | Star Utsav Movies (576p) | star-utsav-movies.png | Review |
+| IPTV-Playlist.m3u | Star Utsav Movies (576p) | star-utsav-movies.png | Review |
+| IPTV-Playlist.m3u | Star Vijay HD (1080p) | star-vijay-576p.png | Review |
+| IPTV-Playlist.m3u | Star Vijay (576p) | star-vijay-576p.png | Review |
+| IPTV-Playlist.m3u | Star Vijay HD (1080p) | star-vijay-576p.png | Review |
+| IPTV-Playlist.m3u | Sun TV HD (1080p) | sun-tv.png | Review |
+| IPTV-Playlist.m3u | Suriyan TV (576p) | suriyan-tv.png | Review |
+| IPTV-Playlist.m3u | Thanthi One (576p) | thanthi-one.png | Review |
+| IPTV-Playlist.m3u | Thanthi One (576p) | thanthi-one.png | Review |
+| IPTV-Playlist.m3u | &TV (576p) | and-tv-af1a6839d33bb0bcceb7.png | Review |
+| IPTV-Playlist.m3u | &TV (576p) | and-tv-af1a6839d33bb0bcceb7.png | Review |
+| IPTV-Playlist.m3u | &TV HD (1080p) | and-tv-af1a6839d33bb0bcceb7.png | Review |
+| IPTV-Playlist.m3u | &TV (1080p) | and-tv-af1a6839d33bb0bcceb7.png | Review |
+| IPTV-Playlist.m3u | &TV International (1080p) | and-tv-international-af1a6839d33bb0bcceb7.png | Review |
+| IPTV-Playlist.m3u | Vijay Super (576p) | vijay-super-576p.png | Review |
+| IPTV-Playlist.m3u | Vijay Super HD (1080p) | vijay-super-576p.png | Review |
+| IPTV-Playlist.m3u | Vissa TV (576p) | vissa-tv.png | Review |
+| IPTV-Playlist.m3u | Wah Punjabi (576p) | wah-punjabi.png | Review |
+| IPTV-Playlist.m3u | &xplor HD (1080p) | and-xplor-hd.png | Review |
+| IPTV-Playlist.m3u | &xplor HD (1080p) | and-xplor-hd.png | Review |
+| IPTV-Playlist.m3u | &xplor HD (1080p) | and-xplor-hd.png | Review |
+| IPTV-Playlist.m3u | YRF Music (1080p) | yrf-music.png | Review |
+| IPTV-Playlist.m3u | Zee Action (576p) | zee-action.png | Review |
+| IPTV-Playlist.m3u | Zee Bangla (576p) | zee-bangla.png | Review |
+| IPTV-Playlist.m3u | Zee Bangla HD (1080p) | zee-bangla.png | Review |
+| IPTV-Playlist.m3u | Zee Bangla HD (1080p) | zee-bangla.png | Review |
+| IPTV-Playlist.m3u | Zee Bangla HD (1080p) | zee-bangla.png | Review |
+| IPTV-Playlist.m3u | Zee Bangla (1080p) | zee-bangla.png | Review |
+| IPTV-Playlist.m3u | Zee Bangla Sonar (576p) | zee-bangla-sonar.png | Review |
+| IPTV-Playlist.m3u | Zee Bangla Sonar (576p) | zee-bangla-sonar.png | Review |
+| IPTV-Playlist.m3u | Zee Bollywood (580p) | zee-bollywood.png | Review |
+| IPTV-Playlist.m3u | Zee Cinema HD (1080p) | zee-cinema.png | Review |
+| IPTV-Playlist.m3u | Zee Cinema HD (1080p) | zee-cinema.png | Review |
+| IPTV-Playlist.m3u | Zee Cinema HD (1080p) | zee-cinema.png | Review |
+| IPTV-Playlist.m3u | Zee Cinema (576p) | zee-cinema.png | Review |
+| IPTV-Playlist.m3u | Zee Cinema (720p) | zee-cinema.png | Review |
+| IPTV-Playlist.m3u | Zee Cinema APAC (1080p) [Geo-blocked] | zee-cinema-apac-efd7650d72.png | Review |
+| IPTV-Playlist.m3u | Zee Cinema APAC (1080p) [Geo-blocked] | zee-cinema-apac-efd7650d72.png | Review |
+| IPTV-Playlist.m3u | Zee Cinemalu HD (1080p) | zee-cinemalu-hd.png | Review |
+| IPTV-Playlist.m3u | Zee Cinemalu (1080p) | zee-cinemalu-hd.png | Review |
+| IPTV-Playlist.m3u | Zee Marathi HD (1080p) | zee-marathi.png | Review |
+| IPTV-Playlist.m3u | Zee Marathi (576p) | zee-marathi.png | Review |
+| IPTV-Playlist.m3u | Zee Marathi HD (1080p) | zee-marathi.png | Review |
+| IPTV-Playlist.m3u | Zee Power HD (1080p) | zee-power-3af99da652f1686dfcae.png | Review |
+| IPTV-Playlist.m3u | Zee Talkies HD (1080p) | zee-talkies-hd-1080p.png | Review |
+| IPTV-Playlist.m3u | Zee TV HD (1080p) | zee-tv-2fb6673cf7.png | Review |
+| IPTV-Playlist.m3u | Zee TV (576p) | zee-tv-2fb6673cf7.png | Review |
+| IPTV-Playlist.m3u | Zee TV (576p) | zee-tv-2fb6673cf7.png | Review |
+| IPTV-Playlist.m3u | Zing! (576p) | zing.png | Review |
+| IPTV-Playlist.m3u | Zoom Global (720p) | zoom-global-27531244ca60b7ed0507.png | Review |
+| IPTV-Playlist.m3u | Zee Biskope (576p) | zee-biskope.png | Review |
 | International-Playlist.m3u | AlternaTV [ ] | alternatv-720p-not-24-7.png | Argentina |
 | International-Playlist.m3u | Chamame TV | chamame-tv.png | Argentina |
 | International-Playlist.m3u | Cine Canal | cinecanal-1080p.png | Argentina |
