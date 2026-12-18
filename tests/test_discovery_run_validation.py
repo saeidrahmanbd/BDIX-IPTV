@@ -1601,22 +1601,22 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "IPTV-Playlist.m3u"
             baseline = root / "baseline.m3u"
             report = root / "report.md"
-            header = '#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","New Channels","New Backups","Review","Backup"]\\n'
+            header = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","New Channels","New Backups","Review","Backup"]\n'
             existing = (
                 '#EXTINF:-1 tvg-id="Existing.bd" tvg-name="Existing TV" tvg-country="BD" '
-                'group-title="Bangladesh",Existing TV\\nhttps://example.org/existing.m3u8\\n'
+                'group-title="Bangladesh",Existing TV\nhttps://example.org/existing.m3u8\n'
             )
             primary = (
                 '#EXTINF:-1 tvg-id="Fresh.bd" tvg-name="Fresh TV" tvg-country="BD" '
-                'group-title="New Channels",Fresh TV\\nhttps://example.org/fresh.m3u8\\n'
+                'group-title="New Channels",Fresh TV\nhttps://example.org/fresh.m3u8\n'
             )
             alternate = (
                 '#EXTINF:-1 tvg-id="Existing.bd" tvg-name="Existing TV Alternate" tvg-country="BD" '
-                'group-title="New Backups",Existing TV Alternate\\nhttps://example.org/existing-alt.m3u8\\n'
+                'group-title="New Backups",Existing TV Alternate\nhttps://example.org/existing-alt.m3u8\n'
             )
             baseline.write_text(header + existing, encoding="utf-8")
             playlist.write_text(header + existing + primary + alternate, encoding="utf-8")
-            report.write_text("# Report\\n", encoding="utf-8")
+            report.write_text("# Report\n", encoding="utf-8")
 
             with patch.object(validation, "probe_url", return_value=("verified", "HLS playlist response")):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "iptv")
