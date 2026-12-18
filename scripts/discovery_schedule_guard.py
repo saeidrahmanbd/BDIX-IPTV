@@ -563,6 +563,9 @@ class GitHubActions:
             raise ValueError("GITHUB_TOKEN is unavailable")
         self.repository = repository
         self.token = token
+        # Records only where the credential came from ("secret" or
+        # "github-token"), never its value, so a refused dispatch is diagnosable.
+        self.token_source = os.environ.get("WATCHDOG_TOKEN_SOURCE", "unknown")
         self._jobs_cache: dict[int, list[dict[str, Any]]] = {}
         self._workflow_runs_cache: dict[tuple[str, date], list[dict[str, Any]]] = {}
 
@@ -716,14 +719,29 @@ class GitHubActions:
     def dispatch(self, workflow_file: str) -> None:
         if workflow_file not in VALID_WORKFLOWS:
             raise ValueError(f"Unsupported discovery workflow: {workflow_file}")
-        self.request(
-            "POST",
-            f"actions/workflows/{quote(workflow_file)}/dispatches",
-            {
-                "ref": DEFAULT_BRANCH,
-                "inputs": {"watchdog_recovery": "true"},
-            },
-        )
+        try:
+            self.request(
+                "POST",
+                f"actions/workflows/{quote(workflow_file)}/dispatches",
+                {
+                    "ref": DEFAULT_BRANCH,
+                    "inputs": {"watchdog_recovery": "true"},
+                },
+            )
+        except RuntimeError as exc:
+            if "HTTP 403" not in str(exc):
+                raise
+            # A refused dispatch means the credential cannot start Actions runs,
+            # or the target does not accept workflow_dispatch. Say which
+            # credential was used so the owner can fix the right secret or
+            # setting. The token value is never included.
+            raise RuntimeError(
+                f"Dispatch of {workflow_file} was refused with HTTP 403 using the "
+                f"{self.token_source} credential. Verify that this token can run "
+                "workflows (Actions write), that the target workflow defines "
+                "workflow_dispatch, and that repository Actions permissions allow "
+                f"it. Original response: {exc}"
+            ) from exc
 
 
 def write_output(name: str, value: str) -> None:

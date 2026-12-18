@@ -7,6 +7,7 @@ import re
 import json
 import socket
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -210,7 +211,7 @@ def reconcile_international_registry(lines):
 
 
 def classify_response(status, headers, body, url):
-    if status in (404, 410):
+    if status in DEAD_STATUSES:
         return "dead", f"HTTP {status}"
     if status in (401, 403, 429) or status >= 500:
         return "unknown", f"HTTP {status}; access/availability could not be confirmed"
@@ -230,11 +231,21 @@ def classify_response(status, headers, body, url):
         return "dead", "HTTP success returned an HTML/error page, not a TV stream"
     return "unknown", "response did not clearly identify a live media stream"
 
-def probe_url(url):
-    req = urllib.request.Request(url, headers={
+# Definitive "gone" statuses. A single 404 can come from a transient CDN edge,
+# a token-expiry race or a Range-hostile origin, so it is confirmed before a
+# candidate is removed (see probe_url).
+DEAD_STATUSES = (404, 410)
+PROBE_DELAYS = (0, 2, 4)
+
+
+def _probe_once(url, range_header):
+    headers = {
         "User-Agent": "Mozilla/5.0 (compatible; BDIX-IPTV-Discovery-Validator/1.0)",
-        "Accept": "*/*", "Range": "bytes=0-4095"
-    })
+        "Accept": "*/*",
+    }
+    if range_header:
+        headers["Range"] = "bytes=0-4095"
+    req = urllib.request.Request(url, headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=9) as response:
             body = response.read(4096)
@@ -245,6 +256,33 @@ def probe_url(url):
         return "unknown", f"connection could not be confirmed: {type(exc).__name__}"
     except Exception as exc:
         return "unknown", f"probe error: {type(exc).__name__}"
+
+
+def probe_url(url, delays=PROBE_DELAYS, sleep=time.sleep):
+    """Classify one stream URL with confirmation before any removal.
+
+    - Any attempt that yields a verified live media response wins immediately
+      (redirects are followed by urllib; the verdict uses the final response).
+    - Alternating Range/no-Range attempts separate range-handling defects from
+      genuinely missing streams.
+    - "dead" is returned only when every attempt returned a definitive dead
+      status. Any inconclusive attempt keeps the candidate for review instead of
+      deleting it, so transient failures can no longer remove a live channel.
+    """
+    results = []
+    for index, delay in enumerate(delays):
+        if delay:
+            sleep(delay)
+        status, reason = _probe_once(url, range_header=(index % 2 == 0))
+        if status == "verified":
+            return status, reason
+        results.append((status, reason))
+    if results and all(status == "dead" for status, _ in results):
+        return "dead", f"{results[-1][1]} confirmed by {len(results)} independent attempts"
+    inconclusive = [reason for status, reason in results if status != "dead"]
+    reason = inconclusive[-1] if inconclusive else results[-1][1]
+    return "unknown", f"not confirmed dead or live: {reason}"
+
 
 def norm_key(value):
     value = re.sub(r"\b(?:\d{3,4}p|uhd|fhd|hd|sd|4k)\b", " ", str(value or ""), flags=re.I)
