@@ -535,7 +535,9 @@ def prohibited_channel(
     for candidate in (name, a.get("tvg-name", "")):
         if canonical_channel_name(candidate) in PERMANENTLY_BANNED_CHANNEL_NAMES:
             return "permanently banned channel"
-    if ids & EXCEPTIONAL_INTERNATIONAL_NEWS_IDS and not iptv_discovery:
+    if ids & EXCEPTIONAL_INTERNATIONAL_NEWS_IDS:
+        if iptv_discovery:
+            return "exceptional international news channel is excluded from automatic discovery"
         return None
 
     if iptv_discovery:
