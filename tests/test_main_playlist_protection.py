@@ -363,6 +363,20 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             [],
         )
 
+    def test_policy_invalid_discovery_queue_removal_is_allowed_but_valid_queue_removal_is_blocked(self):
+        before = [
+            ("New Channels", "Vyas Channel", "https://example.org/vyas.m3u8", "", "VyasChannel.in"),
+            ("New Channels", "Channel 24", "https://example.org/channel24.m3u8", "", "Channel24.bd"),
+        ]
+        after = [
+            ("New Channels", "Channel 24", "https://example.org/channel24.m3u8", "", "Channel24.bd"),
+        ]
+        self.run_guard(before, after)
+        self.assert_guard_blocks(
+            [("New Channels", "Channel 24", "https://example.org/channel24.m3u8", "", "Channel24.bd")],
+            [],
+        )
+
     def test_existing_deletion_is_blocked(self):
         self.assert_guard_blocks(
             [("Bangladesh", "A", "https://a", "1", "a.bd"),
