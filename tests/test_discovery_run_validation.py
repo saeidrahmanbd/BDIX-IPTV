@@ -1590,5 +1590,41 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 validation.final_mode(str(playlist), str(report), str(baseline), "iptv")
             self.assertIn("Validation status: PASS", report.read_text(encoding="utf-8"))
 
+
+    def test_iptv_probe_reports_verified_primary_and_backup_counts_after_reclassification(self):
+        import tempfile
+        from unittest.mock import patch
+        import validate_discovery_run as validation
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            playlist = root / "IPTV-Playlist.m3u"
+            baseline = root / "baseline.m3u"
+            report = root / "report.md"
+            header = '#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","New Channels","New Backups","Review","Backup"]\\n'
+            existing = (
+                '#EXTINF:-1 tvg-id="Existing.bd" tvg-name="Existing TV" tvg-country="BD" '
+                'group-title="Bangladesh",Existing TV\\nhttps://example.org/existing.m3u8\\n'
+            )
+            primary = (
+                '#EXTINF:-1 tvg-id="Fresh.bd" tvg-name="Fresh TV" tvg-country="BD" '
+                'group-title="New Channels",Fresh TV\\nhttps://example.org/fresh.m3u8\\n'
+            )
+            alternate = (
+                '#EXTINF:-1 tvg-id="Existing.bd" tvg-name="Existing TV Alternate" tvg-country="BD" '
+                'group-title="New Backups",Existing TV Alternate\\nhttps://example.org/existing-alt.m3u8\\n'
+            )
+            baseline.write_text(header + existing, encoding="utf-8")
+            playlist.write_text(header + existing + primary + alternate, encoding="utf-8")
+            report.write_text("# Report\\n", encoding="utf-8")
+
+            with patch.object(validation, "probe_url", return_value=("verified", "HLS playlist response")):
+                validation.probe_mode(str(playlist), str(report), str(baseline), "iptv")
+
+            result = report.read_text(encoding="utf-8")
+            self.assertIn("Verified live media responses: 2", result)
+            self.assertIn("Verified first-time identities retained in New Channels: 1", result)
+            self.assertIn("Verified alternate streams retained in New Backups: 1", result)
+
 if __name__ == "__main__":
     unittest.main()
