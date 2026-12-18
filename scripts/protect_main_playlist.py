@@ -175,7 +175,7 @@ def verify(playlist: Path, state: Path):
             # Reuse the discovery writer's exact policy to distinguish a
             # prohibited queue cleanup from accidental candidate loss.
             from discover_bd_in_new_queues import purge_forbidden_existing_queue_rows
-            one_row = "#EXTM3U\\n" + info + "\\n" + str(row.get("url", "")) + "\\n"
+            one_row = "#EXTM3U\n" + info + "\n" + str(row.get("url", "")) + "\n"
             _, removed = purge_forbidden_existing_queue_rows(one_row)
             if removed:
                 allowed_indexes.add(index)
