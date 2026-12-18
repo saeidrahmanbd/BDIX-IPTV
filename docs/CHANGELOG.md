@@ -7,17 +7,25 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-12-18 — `IPTV-Playlist.m3u`
 
-- New channel identities: **0**
-- Channel identities removed: **2**
-- Stream URLs added / removed: **0 / 2**
+- New channel identities: **238**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **387 / 0**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Removed channel identities (up to 10):
-- NM Media Channel HD (1080p) [Not 24/7]
-- Zodiak TV (1080p)
+Added channel identities (up to 10):
+- BTV World (1080p)
+- 30A TV Classic Movies
+- 7X Music (576p)
+- Abzy Dhakad (480p)
+- Abzy Movies (480p)
+- Alien Nation by DUST
+- Bflix Movies (576p)
+- Bounce XL
+- Box Cinema (1080p)
+- Brio TV (576p)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-18 — `International-Playlist.m3u`
