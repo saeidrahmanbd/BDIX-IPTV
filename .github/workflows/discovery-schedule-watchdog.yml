@@ -85,6 +85,8 @@ jobs:
       - name: Dispatch only workflows with no successful required job for today's Bangladesh date
         env:
           GH_TOKEN: ${{ secrets.WATCHDOG_GH_TOKEN || github.token }}
+          # Diagnostic only: which credential is in use, never its value.
+          WATCHDOG_TOKEN_SOURCE: ${{ secrets.WATCHDOG_GH_TOKEN != '' && 'secret' || 'github-token' }}
         run: |
           python scripts/discovery_schedule_guard.py watchdog \
             iptv-maintenance.yml \
