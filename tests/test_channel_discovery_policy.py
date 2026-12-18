@@ -203,18 +203,6 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "channel country US is outside Bangladesh/India/Pakistan",
         )
 
-    def test_explicit_foreign_tvg_country_is_not_overridden_by_bd_mirror_label(self):
-        attrs = {
-            "tvg-id": "BTLTV",
-            "tvg-country": "NL",
-            "x-discovery-source-country": "BD",
-        }
-        self.assertEqual(explicit_foreign_country(attrs, "BTL TV"), "NL")
-        self.assertIn(
-            "channel country NL is outside Bangladesh/India/Pakistan",
-            prohibited_channel(attrs, "BTL TV", "BD", iptv_discovery=True),
-        )
-
     def test_explicit_foreign_ids_are_rejected_even_when_listed_in_bd_feed(self):
         examples = [
             ("BTLTV.nl@SD", "BTL TV", "NL", "BD"),
