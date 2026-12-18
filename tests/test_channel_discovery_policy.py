@@ -928,14 +928,14 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
 
     def test_parser_preserves_only_safe_source_player_headers(self):
         sample = (
-            '#EXTM3U\\n'
-            '#EXTINF:-1 tvg-id="Sample.bd" tvg-name="Sample TV",Sample TV\\n'
-            '#EXTVLCOPT:http-referrer=https://origin.example/player/\\n'
-            '#EXTVLCOPT:http-origin=https://origin.example\\n'
-            '#EXTVLCOPT:http-user-agent=ExamplePlayer/1.0\\n'
-            '#EXTVLCOPT:http-cookie=session=secret\\n'
-            '#KODIPROP:inputstream.adaptive.license_key=secret\\n'
-            'https://stream.example/live/index.m3u8\\n'
+            '#EXTM3U\n'
+            '#EXTINF:-1 tvg-id="Sample.bd" tvg-name="Sample TV",Sample TV\n'
+            '#EXTVLCOPT:http-referrer=https://origin.example/player/\n'
+            '#EXTVLCOPT:http-origin=https://origin.example\n'
+            '#EXTVLCOPT:http-user-agent=ExamplePlayer/1.0\n'
+            '#EXTVLCOPT:http-cookie=session=secret\n'
+            '#KODIPROP:inputstream.adaptive.license_key=secret\n'
+            'https://stream.example/live/index.m3u8\n'
         )
         rows = parse(sample)
         self.assertEqual(len(rows), 1)
