@@ -1,3 +1,4 @@
+# Production workflow retry marker: repaired playlist and discovery policy are ready for controlled verification.
 import sys
 import unittest
 from pathlib import Path
