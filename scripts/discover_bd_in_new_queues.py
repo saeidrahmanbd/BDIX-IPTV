@@ -1027,7 +1027,7 @@ def main() -> int:
             normalized, reason = evaluate(source_country, a, name, url)
             if normalized is not None and key not in seen_source_urls and endpoint_family not in seen_endpoint_families:
                 resolved_country = channel_country(normalized, source_country if source_country in COUNTRY_CODE else None)
-                if resolved_country not in COUNTRY_CODE.values():
+                if resolved_country not in {"BD", "IN", "PK"}:
                     rejected += 1
                     reasons["supplemental feed lacks BD/IN/PK country evidence"] += 1
                     continue
