@@ -856,6 +856,13 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertIsNone(candidate)
         self.assertIn("news", reason)
 
+    def test_bangladesh_discovery_remains_broad_across_genres(self):
+        for genre in ("News", "Sports", "Kids", "Documentaries", "Education", "Business", "Knowledge", "Movies", "Music", "Entertainment"):
+            with self.subTest(genre=genre):
+                attrs = {"tvg-id": "SampleChannel.bd", "tvg-country": "BD", "group-title": genre}
+                candidate, reason = evaluate("Bangladesh", attrs, f"Bangladesh {genre} Channel", "https://example.org/live/index.m3u8")
+                self.assertIsNotNone(candidate, reason)
+
     def test_india_and_pakistan_only_allow_movies_music_and_entertainment(self):
         allowed = ("Movies", "Music", "Entertainment")
         rejected = ("News", "Sports", "Kids", "Documentaries", "Religious", "Education", "Business", "Knowledge", "Fashion", "Indian Bangla")
