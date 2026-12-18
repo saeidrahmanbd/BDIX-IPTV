@@ -166,6 +166,35 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertNotIn("Nepal 1", filtered)
         self.assertNotIn("Pulari TV", filtered)
 
+    def test_discovery_preflight_cleanup_preserves_valid_queue_and_primary_rows(self):
+        from cleanup_discovery_queues import clean_existing_queue_rows
+
+        with tempfile.TemporaryDirectory() as directory:
+            playlist = Path(directory) / "IPTV-Playlist.m3u"
+            playlist.write_text(
+                "#EXTM3U\\n"
+                '#EXTINF:-1 tvg-id="Owner.bd" tvg-name="Owner Channel" tvg-country="BD" group-title="Bangladesh",Owner Channel\\n'
+                "https://example.org/owner.m3u8\\n"
+                '#EXTINF:-1 tvg-id="Fresh.bd" tvg-name="Fresh Channel" tvg-country="BD" group-title="New Channels",Fresh Channel\\n'
+                "https://example.org/fresh.m3u8\\n"
+                '#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-name="BTL TV" tvg-country="NL" x-discovery-source-country="BD" group-title="New Channels",BTL TV\\n'
+                "https://example.org/btl.m3u8\\n"
+                '#EXTINF:-1 tvg-id="ZodiakTV.in@SD" tvg-name="Zodiak TV" tvg-country="IN" group-title="New Backups",Zodiak TV\\n'
+                "https://example.org/zodiak.m3u8\\n"
+                '#EXTINF:-1 tvg-id="OldReview.bd" tvg-name="Old Review" group-title="Review",Old Review\\n'
+                "https://example.org/review.m3u8\\n",
+                encoding="utf-8",
+            )
+            removed = clean_existing_queue_rows(playlist)
+            result = playlist.read_text(encoding="utf-8")
+
+        self.assertEqual(removed, ["BTL TV", "Zodiak TV"])
+        self.assertIn("Owner Channel", result)
+        self.assertIn("Fresh Channel", result)
+        self.assertIn("Old Review", result)
+        self.assertNotIn("BTL TV", result)
+        self.assertNotIn("Zodiak TV", result)
+
     def test_indian_news_and_unverified_or_non_islamic_religious_channels_are_rejected(self):
         examples = [
             ("Sample News Channel", "News"),
@@ -216,17 +245,20 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                     attrs, name, source, discovery=True, iptv_discovery=True
                 ))
 
-    def test_regional_diaspora_channel_with_ca_id_is_not_rejected_from_india_feed(self):
+    def test_regional_diaspora_channel_with_explicit_ca_id_is_rejected_from_india_feed(self):
         attrs = {
             "tvg-id": "GaundaPunjabTV.ca@SD", "tvg-country": "CA",
             "tvg-language": "pan", "group-title": "Entertainment",
             "x-discovery-source-country": "IN",
         }
-        self.assertIsNone(explicit_foreign_country(attrs, "Gaunda Punjab TV"))
-        self.assertTrue(is_indian_discovery_candidate(attrs, "Gaunda Punjab TV"))
-        self.assertIsNone(prohibited_channel(attrs, "Gaunda Punjab TV", "IN", discovery=True, iptv_discovery=True))
+        self.assertEqual(explicit_foreign_country(attrs, "Gaunda Punjab TV"), "CA")
+        self.assertEqual(
+            prohibited_channel(attrs, "Gaunda Punjab TV", "IN", discovery=True, iptv_discovery=True),
+            "channel country CA is outside Bangladesh/India/Pakistan",
+        )
         candidate, reason = evaluate("India", attrs, "Gaunda Punjab TV", "https://example.org/punjabi/live.m3u8")
-        self.assertIsNotNone(candidate, reason)
+        self.assertIsNone(candidate)
+        self.assertIn("CA", reason)
     def test_indian_id_suffix_applies_indian_genre_restrictions_even_in_bd_source_feed(self):
         for channel_id, name, genre in [
             ("NationalGeographic.in@HD", "National Geographic", "Documentary"),
@@ -592,13 +624,13 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "History TV18 HD (1080p)",
         })
         self.assertIn("Channel 24", filtered)
-    def test_iptv_evaluate_uses_india_source_country_despite_misleading_metadata(self):
+    def test_iptv_evaluate_does_not_override_explicit_foreign_metadata_from_india_feed(self):
         attrs = {"tvg-country": "US", "tvg-id": "VyasChannel.us", "group-title": "General"}
         candidate, reason = evaluate(
             "India", attrs, "Vyas Channel", "https://example.org/vyas.m3u8"
         )
         self.assertIsNone(candidate)
-        self.assertIn("education", reason)
+        self.assertEqual(reason, "channel country US is outside Bangladesh/India/Pakistan")
 
 
     def test_non_islamic_indian_religious_channels_are_rejected(self):
