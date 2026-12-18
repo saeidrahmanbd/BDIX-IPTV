@@ -619,7 +619,7 @@ def probe_mode(playlist, report, baseline, mode):
             if entry["group"].casefold() not in excluded_groups:
                 represented_keys.update(bd_discovery.channel_identity_keys(entry["attrs"], entry["name"]))
         for entry in entries:
-            if entry["start"] in remove_starts or entry["group"].casefold() not in {"new backup", "new backups"}:
+            if entry["start"] in remove_starts or entry["start"] not in verified_starts or entry["group"].casefold() not in {"new backup", "new backups"}:
                 continue
             keys = bd_discovery.channel_identity_keys(entry["attrs"], entry["name"])
             if keys and not (keys & represented_keys):
