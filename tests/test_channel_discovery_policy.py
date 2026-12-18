@@ -897,15 +897,15 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
 
     def test_existing_queue_rows_with_primary_id_name_conflicts_are_purged(self):
         text = (
-            '#EXTM3U\\n'
-            '#EXTINF:-1 tvg-id="rtv.bd" tvg-country="BD" group-title="Bangladesh",RTV\\n'
-            'https://primary.example/rtv.m3u8\\n'
-            '#EXTINF:-1 tvg-id="rtv.bd" tvg-country="BD" group-title="New Backups",SportOutdoor.tv\\n'
-            'https://candidate.example/sportoutdoor.m3u8\\n'
-            '#EXTINF:-1 tvg-id="tsports.bd" tvg-country="BD" group-title="Sports",T Sports\\n'
-            'https://primary.example/tsports.m3u8\\n'
-            '#EXTINF:-1 tvg-id="tsports.bd" tvg-country="BD" group-title="New Backups",T Sports HD\\n'
-            'https://candidate.example/tsports-hd.m3u8\\n'
+            '#EXTM3U\n'
+            '#EXTINF:-1 tvg-id="rtv.bd" tvg-country="BD" group-title="Bangladesh",RTV\n'
+            'https://primary.example/rtv.m3u8\n'
+            '#EXTINF:-1 tvg-id="rtv.bd" tvg-country="BD" group-title="New Backups",SportOutdoor.tv\n'
+            'https://candidate.example/sportoutdoor.m3u8\n'
+            '#EXTINF:-1 tvg-id="tsports.bd" tvg-country="BD" group-title="Sports",T Sports\n'
+            'https://primary.example/tsports.m3u8\n'
+            '#EXTINF:-1 tvg-id="tsports.bd" tvg-country="BD" group-title="New Backups",T Sports HD\n'
+            'https://candidate.example/tsports-hd.m3u8\n'
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
         self.assertIn("SportOutdoor.tv", removed)
