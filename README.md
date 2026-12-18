@@ -217,42 +217,10 @@ A public XMLTV programme guide is published for **IPTV-Playlist.m3u only**. The 
 <https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml>
 
 
-- **Coverage is partial.** The live snapshot above and the latest [EPG Coverage & Mapping Report](reports/epg-coverage.md) show how many Master Playlist channel IDs have mappings and current/future schedules. Do not assume every channel has guide data.
-- **Matching is by `tvg-id`.** The published guide uses each Master Playlist entry's `tvg-id` as its XMLTV channel ID, not the upstream provider's source ID. A channel can play while its guide remains empty.
-- **Times are UTC.** Programme times include a `+0000` offset. Players should convert them to local time when they interpret the offset correctly.
-- **Publication is validated.** The EPG workflow checks structure, channel IDs, programme titles, intervals, freshness and coverage. If a candidate fails its publication checks, the last validated guide is retained.
-- **Refresh cadence:** the [EPG refresh workflow](.github/workflows/epg-refresh.yml) runs on its configured schedule and relevant input changes. Check the latest report and workflow run for the actual publication status.
-
-
-1. Confirm the channel's `tvg-id` matches a channel ID in [`epg/epg.xml`](epg/epg.xml).
-2. Refresh the guide in your player.
-3. Check the [EPG Coverage Report](reports/epg-coverage.md) for that channel's mapping and schedule status.
-
 **EPG resources:** [Setup and troubleshooting guide](https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html) · [Coverage & Mapping Report](reports/epg-coverage.md) · [EPG Documentation](epg/README.md) · [EPG files](epg/)
 
 ---
 
-
-The Master Playlist keeps four clearly separated queues. They are not part of the normal channel lineup and are excluded from Xtream publication. They are retained for review and owner-controlled decisions.
-
-| Queue | Purpose | Handling |
-|---|---|---|
-| **Backup** | Alternate stream URLs for an existing primary channel identity. | Try when the primary stream fails. A backup should retain the same channel identity and metadata as its primary. Health failures alone never authorize automatic deletion. |
-| **Review** | Streams or channel identities requiring manual verification, including uncertain, temporarily unavailable or policy-ambiguous entries. | Recheck and classify manually. Review entries are not automatically promoted to primary groups. |
-| **New Channels** | Newly discovered channel identities awaiting owner review before entering a permanent primary group. | Verify channel identity, country, language, genre, stream and authentic local logo before approval. |
-| **New Backups** | Newly discovered alternate streams for existing channel identities, awaiting verification. | Confirm that the stream is a genuine alternate for the intended channel before moving it to Backup. |
-
-Queue counts for both published playlists are shown in the automatically refreshed [Live Repository Snapshot](#repository-snapshot). Counts represent playlist rows, not unique channel identities or independent CDN infrastructure.
-
-**Discovery eligibility for IPTV-Playlist.m3u**
-
-- **Bangladesh:** all channel genres may be discovered, with religious channels admitted to the primary Religious group only when their Islamic identity/programming is positively verified.
-- **India and Pakistan:** discovery is limited to music, movies and entertainment channels.
-- **Religious content:** non-Islamic religious channels are not permitted. Unclear religious candidates remain in Review rather than being guessed or promoted.
-- **Owner-blocked identities:** permanently excluded identities must not be reintroduced by automated discovery.
-- **Approval boundary:** new identities and alternate streams remain in their respective discovery queues until reviewed. Discovery does not mean automatic publication into a permanent primary group.
-
-The International playlist has its own country/genre rules and maintenance process. Its current queue rows are reported separately; the Master Playlist discovery policy must not be copied over as an International eligibility rule. See the [Playlist Automation Policy](docs/PLAYLIST-AUTOMATION-POLICY.md) and [Contributing Guide](docs/CONTRIBUTING.md) for operational details.
 
 ## 🛠️ Playlist Studio 5.1
 
@@ -264,17 +232,6 @@ A Windows companion for playlist editing, XMLTV management, stream diagnostics, 
 
 *Windows 10/11, 64-bit. The portable executable is unsigned; download only from the official GitHub release.*
 
-
-GitHub Actions and repository scripts maintain the playlists through controlled, auditable workflows:
-
-- **Channel discovery:** searches multiple eligible sources and stages new identities and alternate streams for review.
-- **Playlist validation:** checks M3U structure, channel identity, metadata, group ordering, numbering and duplicate stream URLs.
-- **Stream health:** probes stream availability and records failures without treating a temporary outage as permission to delete a protected Master Playlist entry.
-- **Logo integrity:** checks local logo references and avoids inventing or substituting unverified artwork.
-- **EPG maintenance:** refreshes mappings and XMLTV schedules for the Master Playlist only, then validates the candidate before publication.
-- **Pre-publish gates:** run quality checks before protected playlist/report changes are published.
-
-Workflow runs and implementation details are available in [GitHub Actions](https://github.com/saeidrahmanbd/BDIX-IPTV/actions), the [Update Report](reports/Update%20Report.md), and the [Playlist Automation Policy](docs/PLAYLIST-AUTOMATION-POLICY.md).
 
 ## 📚 More
 
