@@ -80,7 +80,6 @@ EPG_ALIASES = {
     "custom.beinsports3": ["beIN_SPORTS3_DIGITAL_Mono_EN.bein"],
     "custom.lequipe": ["L\'Equipe.fr"],
     "custom.m4sport": ["m4.hu"],
-    "custom.maxsport1": ["MAX.Sport.1.bg"],
     "custom.maxsport2": ["MAX.Sport.2.bg"],
     "custom.maxsport3": ["MAX.Sport.3.bg"],
     "custom.maxsport4": ["MAX.Sport.4.bg"],
