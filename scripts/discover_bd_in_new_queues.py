@@ -58,6 +58,15 @@ SOURCES = (
     ("South Asia", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"),
     ("India", "https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india-active.m3u"),
     ("India", "https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india.m3u"),
+    # Canonical per-country stream indexes expose individual endpoints directly.
+    # Keep these alongside the generated country playlists: their contents can
+    # differ while every candidate still passes the same country/genre/probe gates.
+    ("Bangladesh", "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bd.m3u"),
+    ("India", "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u"),
+    ("Pakistan", "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pk.m3u"),
+    # Independent maintained India mirror; it is a candidate index, not proof
+    # of availability. Strict genre, identity and live-stream checks still apply.
+    ("India", "https://raw.githubusercontent.com/ttmttm/iptv_2026/master/streams/in.m3u"),
     # Additional independently maintained regional sources. Their labels are
     # deliberately South Asia: country is accepted only from each row's own
     # country metadata or stable country-coded channel ID.
@@ -1037,7 +1046,7 @@ def main() -> int:
     source_order = {source: index for index, (_, source) in enumerate(SOURCES)}
     fetched_sources.sort(key=lambda item: source_order[item[1]])
     for source_country, source, source_entries, fetch_error in fetched_sources:
-        source_label = f"{source_country} [{urlparse(source).netloc}]"
+        source_label = f"{source_country} [{source}]"
         if fetch_error:
             source_stats[f"{source_label}: unavailable"] += 1
             print(f"Source unavailable: {source}: {fetch_error}")
