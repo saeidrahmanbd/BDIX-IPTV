@@ -1,19 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-12-01T11:07:39.170823+00:00",
-    "entries": 1612,
-    "unique_channel_ids": 1077,
-    "duplicate_ids": 279,
-    "duplicate_urls": 0,
-    "metadata_conflicts": 0,
-    "logo_exceptions": null,
-    "primary_number_collisions": 0,
-    "protected_primary_changes": 0,
-    "health_tested": 1612,
-    "health_failures": 146,
-    "health_persistent": 5
-  },
-  {
     "timestamp_utc": "2026-12-01T11:09:22.289734+00:00",
     "entries": 1612,
     "unique_channel_ids": 1077,
@@ -2517,6 +2503,20 @@
     "protected_primary_changes": 0,
     "health_tested": 1700,
     "health_failures": 254,
+    "health_persistent": 77
+  },
+  {
+    "timestamp_utc": "2026-12-18T06:04:10.090664+00:00",
+    "entries": 1700,
+    "unique_channel_ids": 1117,
+    "duplicate_ids": 291,
+    "duplicate_urls": 0,
+    "metadata_conflicts": 0,
+    "logo_exceptions": null,
+    "primary_number_collisions": 0,
+    "protected_primary_changes": 0,
+    "health_tested": 1700,
+    "health_failures": 262,
     "health_persistent": 77
   }
 ]
