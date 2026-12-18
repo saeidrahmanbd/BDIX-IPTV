@@ -58,6 +58,17 @@ SOURCES = (
     ("South Asia", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"),
     ("India", "https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india-active.m3u"),
     ("India", "https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india.m3u"),
+    # Additional independently maintained regional sources. Their labels are
+    # deliberately South Asia: country is accepted only from each row's own
+    # country metadata or stable country-coded channel ID.
+    ("South Asia", "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u"),
+    ("South Asia", "https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/main_working.m3u"),
+    ("South Asia", "https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/extended_working.m3u"),
+    # Category indexes recover eligible channels omitted from country/language
+    # lists; the same strict BD/IN/PK identity, genre, denylist and probe gates apply.
+    ("South Asia", "https://dibya-jyoti-main.github.io/iptv-playlists/playlists/categories/movies.m3u"),
+    ("South Asia", "https://dibya-jyoti-main.github.io/iptv-playlists/playlists/categories/music.m3u"),
+    ("South Asia", "https://dibya-jyoti-main.github.io/iptv-playlists/playlists/categories/entertainment.m3u"),
 )
 BAD_WORDS = {
     "vod", "catchup", "catch-up", "test", "demo", "proxy", "proxied",
@@ -1086,8 +1097,11 @@ def main() -> int:
             planned_identity_keys.update(keys)
             represented_identity_keys.update(keys)
 
-    new_channels = new_channels[:100]
-    new_backups = new_backups[:200]
+    # Keep the queue useful at scale: the previous 100/200 ceiling discarded
+    # qualified identities even when independent feeds supplied more candidates.
+    # Probe and validation remain mandatory before publication.
+    new_channels = new_channels[:200]
+    new_backups = new_backups[:400]
 
     lines = original.replace("\r", "").splitlines()
     registry_indexes = [i for i, line in enumerate(lines)
