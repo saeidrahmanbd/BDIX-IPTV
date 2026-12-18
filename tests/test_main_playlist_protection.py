@@ -503,8 +503,8 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             text = playlist.read_text(encoding="utf-8")
             text += (
                 '#EXTINF:-1 tvg-id="Alt.in" tvg-name="Alternate" group-title="Review" '
-                'x-discovery-hold-reason="unrepresented-new-channel-alternate",Alternate\\n'
-                'https://example.org/alternate.m3u8\\n'
+                'x-discovery-hold-reason="unrepresented-new-channel-alternate",Alternate\n'
+                'https://example.org/alternate.m3u8\n'
             )
             playlist.write_text(text, encoding="utf-8")
             guard.verify(playlist, state)
