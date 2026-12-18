@@ -106,7 +106,7 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             ("Somoy TV", "https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8", "Bangladesh"),
             ("Discovery", "https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8", "Documentaries"),
             ("Somoy TV", "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts", "Bangladesh"),
-            ("PTV Sports", "http://103.16.24.4:8083/4.m3u8", "Review"),
+            ("PTV Sports", "http://103.16.24.4:8083/4.m3u8", "Sports"),
             ("PTV Sports", "https://live.msnetworks.net/ptv-sports/master.m3u8", "Review"),
             ("T Sports", "http://27.124.71.27/T-Sports/index.m3u8", "Bangladesh"),
             ("Islamic TV", "https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8", "Bangladesh"),
@@ -146,6 +146,13 @@ class MainPlaylistProtectionTests(unittest.TestCase):
             with self.subTest(name=name, url=url):
                 self.assertEqual(guard.authorized_backup_migration_target(info, url), target)
                 self.assertIsNone(guard.authorized_backup_migration_target(info, url + "?changed=1"))
+
+    def test_owner_approved_bbc_world_review_promotion_requires_exact_endpoint(self):
+        info = '#EXTINF:-1 tvg-name="BBC World" group-title="International",BBC World'
+        url = "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8"
+        self.assertEqual(guard.authorized_review_to_primary_target(info, url, "Review"), "International")
+        self.assertIsNone(guard.authorized_review_to_primary_target(info, url + "?changed=1", "Review"))
+        self.assertIsNone(guard.authorized_review_to_primary_target(info, url, "Backup"))
 
     def test_owner_approved_backup_migration_cannot_use_the_wrong_target_group(self):
         self.assert_guard_blocks(
