@@ -606,6 +606,27 @@ def probe_mode(playlist, report, baseline, mode):
             1 for e in probe_targets
             if e["start"] in verified_starts and e["group"].casefold() in {"new backup", "new backups"}
         )
+    # If a newly discovered primary stream is definitively dead, its surviving
+    # alternate must not remain an orphan New Backups row. Promote the first
+    # verified alternate to New Channels; subsequent alternates can then refer
+    # to that surviving first-time identity. Existing primary rows are untouched.
+    if mode == "iptv":
+        excluded_groups = {"new channels", "new backup", "new backups", "backup", "backups", "review", "not playing", "adult", "test"}
+        represented_keys = set()
+        for entry in entries:
+            if entry["start"] in remove_starts:
+                continue
+            if entry["group"].casefold() not in excluded_groups:
+                represented_keys.update(bd_discovery.channel_identity_keys(entry["attrs"], entry["name"]))
+        for entry in entries:
+            if entry["start"] in remove_starts or entry["start"] not in verified_starts or entry["group"].casefold() not in {"new backup", "new backups"}:
+                continue
+            keys = bd_discovery.channel_identity_keys(entry["attrs"], entry["name"])
+            if keys and not (keys & represented_keys):
+                updated = update_lines.get(entry["start"], entry["extinf"])
+                update_lines[entry["start"]] = discovery.set_attr(updated, "group-title", "New Channels")
+                represented_keys.update(keys)
+
     remove_indices = set()
     by_start = {e["start"]: e for e in entries}
     review_hold_blocks = []
@@ -787,6 +808,7 @@ def final_mode(playlist, report, baseline, mode):
             entry for entry in entries
             if entry["group"].casefold() == "new channels" and entry in new_entries
         ]
+        backup_represented = represented + [identity_keys(entry) for entry in new_channel_rows if identity_keys(entry)]
         backup_identity_issues = []
         for index, entry in enumerate(new_channel_rows):
             keys = identity_keys(entry)
@@ -803,7 +825,7 @@ def final_mode(playlist, report, baseline, mode):
         for entry in new_entries:
             if entry["group"].casefold() in {"new backup", "new backups"}:
                 keys = identity_keys(entry)
-                if not any(keys & other for other in represented):
+                if not any(keys & other for other in backup_represented):
                     backup_identity_issues.append(
                         f"New Backups row has no already-represented channel identity: {entry['name']}"
                     )

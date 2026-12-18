@@ -1517,5 +1517,42 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertNotIn("New Movie", output)
             self.assertIn("no manual-review queue", report.read_text(encoding="utf-8"))
 
+
+    def test_dead_new_primary_promotes_verified_alternate_from_new_backups(self):
+        import tempfile
+        from unittest.mock import patch
+        import validate_discovery_run as validation
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            playlist = root / "IPTV-Playlist.m3u"
+            baseline = root / "baseline.m3u"
+            report = root / "report.md"
+            header = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","New Channels","New Backups","Review","Backup"]\n'
+            primary = (
+                '#EXTINF:-1 tvg-id="Example.in" tvg-name="Example TV" tvg-country="IN" '
+                'group-title="New Channels",Example TV\nhttps://example.org/dead.m3u8\n'
+            )
+            alternate = (
+                '#EXTINF:-1 tvg-id="Example.in" tvg-name="Example TV HD" tvg-country="IN" '
+                'group-title="New Backups",Example TV HD\nhttps://example.org/live.m3u8\n'
+            )
+            baseline.write_text(header, encoding="utf-8")
+            playlist.write_text(header + primary + alternate, encoding="utf-8")
+            report.write_text("# Report\n", encoding="utf-8")
+
+            def probe(url):
+                return ("dead", "HTTP 404") if url.endswith("dead.m3u8") else ("verified", "HLS playlist response")
+
+            with patch.object(validation, "probe_url", side_effect=probe):
+                validation.probe_mode(str(playlist), str(report), str(baseline), "iptv")
+
+            output = playlist.read_text(encoding="utf-8")
+            self.assertIn('group-title="New Channels",Example TV HD', output)
+            self.assertNotIn('group-title="New Backups",Example TV HD', output)
+            with patch.dict("os.environ", {"OFFICIAL_VALIDATOR_OUTCOME": "success"}):
+                validation.final_mode(str(playlist), str(report), str(baseline), "iptv")
+            self.assertIn("Validation status: PASS", report.read_text(encoding="utf-8"))
+
 if __name__ == "__main__":
     unittest.main()
