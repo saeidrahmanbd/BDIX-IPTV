@@ -884,6 +884,11 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
         blocks.append(lines[start:])
     kept, removed = [], []
     queue_groups = {"New Channels", "New Backup", "New Backups"}
+    primary_identity_keys = set()
+    for entry_attrs, entry_name, _ in parse(text):
+        entry_group = str(entry_attrs.get("group-title", "")).strip().casefold()
+        if entry_group not in {"review", "backup", "backups", "new channels", "new backup", "new backups"}:
+            primary_identity_keys.update(channel_identity_keys(entry_attrs, entry_name))
     for block in blocks:
         extinf_line = next((line for line in block if line.startswith("#EXTINF:")), "")
         if not extinf_line:
@@ -915,6 +920,8 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
         if is_discovery_queue:
             queue_country = channel_country(a)
             reason = prohibited_channel(a, name, queue_country, discovery=True, iptv_discovery=True)
+            if not reason and identity_id_conflicts(channel_identity_keys(a, name), primary_identity_keys):
+                reason = "channel ID conflicts with primary display name"
             if not reason and queue_country not in {"BD", "IN", "PK"}:
                 reason = "country is unknown or outside Bangladesh/India/Pakistan"
             if not reason and queue_country in {"IN", "PK"}:
@@ -1050,10 +1057,11 @@ def insert_queue_rows(current_lines, group, additions, registry):
 
 
 def main() -> int:
-    # Discovery is append-only: never purge, normalize, migrate, or rewrite an
-    # existing EXTINF/URL block. Existing rows are used only as identity/URL indexes.
+    # Preserve all valid existing rows byte-for-byte. Remove only discovery-queue
+    # rows that now violate the permanent denylist, country/genre policy, or
+    # primary channel identity; never rewrite unrelated primary/Backup/Review rows.
     original = PLAYLIST.read_text(encoding="utf-8-sig")
-    purged_existing: list[str] = []
+    original, purged_existing = purge_forbidden_existing_queue_rows(original)
     moved_to_channels: list[str] = []
     moved_to_backups: list[str] = []
     removed_queue_duplicates: list[str] = []
@@ -1195,12 +1203,14 @@ def main() -> int:
         "- Automated stream probes remain mandatory. Verified streams are distinguished from inconclusive responses; manual playback review remains the owner's final decision.",
         "- **Country feeds are primary; supplemental region/language feeds are candidate discovery indexes only. Every supplemental candidate must independently resolve to BD, IN or PK from channel ID or tvg-country.**",
         "- Bangladesh channels of all genres are eligible. Indian and Pakistani candidates must meet the existing positive genre gate and exclusions; no prohibited category is relaxed.",
-        "- Existing playlist rows are preserved except exact identities on the permanent owner denylist, which are removed from review queues during discovery.",
+        "- Existing valid playlist rows are preserved byte-for-byte; only prohibited discovery-queue rows and mismatched channel-ID/name backups are removed.",
+
         "- Existing playlist EXTINF/URL blocks, group assignments, channel numbers and relative order are preserved byte-for-byte.",
         "- New candidates use only authentic matching local /logos/ assets; otherwise the logo field is left blank.",
         "- Permanent denylist: E-Vidya 4–12, Friends TV, HSTV, and 31 additional channel IDs/names listed in the canonical permanent denylist.",
         f"- Country-group threshold: **{COUNTRY_THRESHOLD}** legitimate primary identities",
-        "- Only new candidates are appended to the two discovery queues; every existing playlist entry remains unchanged.",
+        "- Only newly qualified candidates are appended; existing discovery-queue rows are first rechecked against the permanent denylist, country/genre policy and primary channel identity.",
+
         f"- New channels: **{len(new_channels)}**",
         f"- New backups: **{len(new_backups)}**",
         f"- Rejected/held candidates: **{rejected}**",
@@ -1216,9 +1226,13 @@ def main() -> int:
     report.extend(f"- {name} (source feed: {country}) — {url}" for country, _, name, url in new_channels)
     report += ["", "## New Backups", ""]
     report.extend(f"- {name} (source feed: {country}) — {url}" for country, _, name, url in new_backups)
-    report += ["", "## Existing queue-role corrections", "", "- None. Existing queue rows were preserved unchanged."]
+    report += ["", "## Existing queue policy cleanup", ""]
+    report.extend(f"- Removed {name}: prohibited, permanently banned, or conflicting channel identity." for name in purged_existing)
+    if not purged_existing:
+        report.append("- None; all existing discovery-queue rows passed the current policy.")
+
     REPORT.write_text("\n".join(report) + "\n", encoding="utf-8")
-    print(f"Discovery: {len(new_channels)} new channels, {len(new_backups)} new backups, {rejected} rejected; {len(purged_existing)} prohibited Indian queue rows purged; {len(moved_to_channels)} moved to New Channels, {len(moved_to_backups)} moved to New Backups, {len(removed_queue_duplicates)} duplicate queue rows removed.")
+    print(f"Discovery: {len(new_channels)} new channels, {len(new_backups)} new backups, {rejected} rejected; {len(purged_existing)} prohibited/mismatched queue rows purged.")
     return 0
 
 
