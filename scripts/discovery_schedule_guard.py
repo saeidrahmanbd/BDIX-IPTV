@@ -618,7 +618,7 @@ class GitHubActions:
                     except (TypeError, ValueError):
                         delay = min(8, 2 ** attempt)
                     print(
-                        f"::warning::GitHub API returned HTTP {exc.code}; "
+                        f"WARNING: GitHub API returned HTTP {exc.code}; "
                         f"retrying {method} {path} in {delay}s "
                         f"(attempt {attempt + 2}/{max_attempts})."
                     )
@@ -631,7 +631,7 @@ class GitHubActions:
                 if attempt < max_attempts - 1:
                     delay = min(8, 2 ** attempt)
                     print(
-                        f"::warning::GitHub API network error; retrying {method} {path} "
+                        f"WARNING: GitHub API network error; retrying {method} {path} "
                         f"in {delay}s (attempt {attempt + 2}/{max_attempts})."
                     )
                     time.sleep(delay)
@@ -772,7 +772,7 @@ def guard(workflow_file: str) -> int:
         if not is_rate_limit_error(exc):
             raise
         print(
-            "::warning::GitHub Actions API rate limit prevented the duplicate-run lookup. "
+            "WARNING: GitHub Actions API rate limit prevented the duplicate-run lookup. "
             "The workflow-level concurrency group serializes this writer, so this run is "
             "allowed to proceed instead of being incorrectly skipped."
         )
@@ -796,7 +796,7 @@ def guard(workflow_file: str) -> int:
         if not is_rate_limit_error(exc):
             raise
         print(
-            "::warning::GitHub Actions API rate limit prevented the daily-run listing. "
+            "WARNING: GitHub Actions API rate limit prevented the daily-run listing. "
             "The workflow-level concurrency group serializes this writer, so this run is "
             "allowed to proceed instead of being incorrectly skipped."
         )
@@ -824,7 +824,7 @@ def guard(workflow_file: str) -> int:
         if not is_rate_limit_error(exc):
             raise
         print(
-            "::warning::GitHub Actions API rate limit prevented job-level owner verification. "
+            "WARNING: GitHub Actions API rate limit prevented job-level owner verification. "
             "The serialized writer queue protects playlist mutations; allowing this run "
             "avoids a false workflow failure while the API limit recovers."
         )
@@ -1023,8 +1023,8 @@ def watchdog(workflow_files: list[str]) -> int:
     token = os.environ.get("GH_TOKEN", "").strip()
     if not token:
         print(
-            "::warning::Watchdog recovery was not attempted because "
-            "WATCHDOG_GH_TOKEN is not configured. Add a repository secret "
+            "WARNING: Watchdog recovery was not attempted because "
+            "GITHUB_TOKEN is not available. Ensure the watchdog job grants Actions write permission "
             "with Actions write permission and access to this repository; "
             "the workflow will not fall back to the restricted GitHub App token."
         )
@@ -1053,17 +1053,17 @@ def watchdog(workflow_files: list[str]) -> int:
                 # dispatching without reliable duplicate-run evidence. The next
                 # independent checkpoint will retry after GitHub resets the quota.
                 print(
-                    "::warning::GitHub App installation API rate limit reached while "
+                    "WARNING: GitHub App installation API rate limit reached while "
                     f"checking {workflow_file}. Deferring remaining recovery checks "
                     "to the next watchdog checkpoint; no unverified dispatches were sent. "
                     f"Details: {detail}"
                 )
                 break
             failures.append(workflow_file)
-            print(f"::error::Recovery check for {workflow_file} failed: {detail}")
+            print(f"ERROR: Recovery check for {workflow_file} failed: {detail}")
     if failures:
         print(
-            "::error::Watchdog could not complete recovery for: "
+            "ERROR: Watchdog could not complete recovery for: "
             f"{', '.join(failures)}. The remaining workflows were still evaluated."
         )
         return 1
