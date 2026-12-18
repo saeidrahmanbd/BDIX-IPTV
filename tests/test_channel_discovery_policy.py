@@ -11,7 +11,7 @@ from discover_bd_in_new_queues import (
     PERMANENTLY_BANNED_CHANNEL_NAMES, PERMANENTLY_BANNED_CHANNEL_IDS, canonical_channel_name, SOURCES,
     evaluate, extinf, explicit_foreign_country, prohibited_channel, purge_forbidden_existing_queue_rows,
     is_indian_discovery_candidate, known_indian_forbidden_category, iptv_discovery_genre,
-    normalize_queue_logo, normalize_existing_queue_roles, channel_identity_keys, parse, queue_extinf,
+    normalize_queue_logo, normalize_existing_queue_roles, channel_identity_keys, parse, queue_extinf, insert_queue_rows,
 )
 
 
@@ -946,6 +946,22 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "#EXTVLCOPT:http-user-agent=ExamplePlayer/1.0",
         ])
         self.assertNotIn("secret", " ".join(options))
+
+    def test_queue_insertion_keeps_required_player_headers_inside_the_channel_block(self):
+        current = [
+            "#EXTM3U",
+            '#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Backup"]',
+        ]
+        additions = [
+            '#EXTINF:-1 tvg-id="Sample.bd" group-title="New Channels",Sample TV',
+            "#EXTVLCOPT:http-referrer=https://origin.example/player/",
+            "#EXTVLCOPT:http-user-agent=ExamplePlayer/1.0",
+            "https://stream.example/live/index.m3u8",
+        ]
+        result = insert_queue_rows(current, "New Channels", additions,
+                                   ["New Channels", "New Backups", "Review", "Backup"])
+        self.assertEqual(result[-4:], additions)
+        self.assertEqual(result.count("https://stream.example/live/index.m3u8"), 1)
 
     def test_supplemental_south_asia_feeds_are_used_without_trusting_feed_country(self):
         self.assertIn(("South Asia", "https://iptv-org.github.io/iptv/regions/sas.m3u"), SOURCES)
