@@ -3177,7 +3177,7 @@ https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-a
 https://amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c5-amgplt0173/playlist.m3u8
 #EXTINF:-1 tvg-id="54" tvg-name="tharun movies" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",tharun movies
 https://streaming.livebox.co.in/Tharunmovieshls/live.m3u8
-#EXTINF:-1 tvg-id="54" tvg-name="Smarty" tvg-country="BD" x-discovery-source-country="BD" group-title="New Backups",Smarty
+#EXTINF:-1 tvg-id="54" tvg-name="Smarty" tvg-country="BD" x-discovery-source-country="BD" group-title="Review",Smarty
 https://nomawnoijl.gpcdn.net/akash/smarty/playlist.m3u8
 #EXTINF:-1 tvg-id="DurontoTV.bd@SD" tvg-name="Duronto TV (1080p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/duronto-tv-2b3c7dd202.png" tvg-country="BD" x-discovery-source-country="BD" group-title="New Backups",Duronto TV (1080p)
 https://livetv.shamon-cable.net:8443/Duronto/index.m3u8
