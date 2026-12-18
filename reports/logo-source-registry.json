@@ -6813,5 +6813,40 @@
     "status": "third_party_verified",
     "source_url": "https://xstreamcp-assets-msp.streamready.in/assets/TIMESPLAY/LIVECHANNEL/6904ba4039f3b175376a61de/images/LOGO_HD/LOGO_HD_KN-eM9VvQ_ZoomTV1_1.png",
     "notes": "IPTV-org exact ID: Zoom.in IPTV-org public logo dataset Source page: https://xstreamcp-assets-msp.streamready.in/assets/TIMESPLAY/LIVECHANNEL/6904ba4039f3b175376a61de/images/LOGO_HD/LOGO_HD_KN-eM9VvQ_ZoomTV1_1.png"
+  },
+  "IPTV-Playlist.m3u|54|Smarty|logos/smarty-a7738131045b33559825.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Smarty_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "notes": "Wikimedia Commons exact-logo search CC BY-SA 4.0 Source page: https://commons.wikimedia.org/wiki/File:Smarty_logo.png"
+  },
+  "IPTV-Playlist.m3u|18|SATV HD|logos/satv-817fa04ef56ea0588b56.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/tL9kxxB.png",
+    "notes": "IPTV-org exact unique channel name: SATV.bd IPTV-org public logo dataset Source page: https://i.imgur.com/tL9kxxB.png"
+  },
+  "IPTV-Playlist.m3u|9XJalwa.in|9x Jalwa (2)|logos/9x-jalwa-2-c0acfdc99219da48e945.png": {
+    "status": "third_party_verified",
+    "source_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_JALWA/images/LOGO_HD/image.png",
+    "notes": "IPTV-org exact ID: 9XJalwa.in IPTV-org public logo dataset Source page: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_JALWA/images/LOGO_HD/image.png"
+  },
+  "IPTV-Playlist.m3u|9XJalwa.in|9x Jalwa (1)|logos/9x-jalwa-1-c0acfdc99219da48e945.png": {
+    "status": "third_party_verified",
+    "source_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_JALWA/images/LOGO_HD/image.png",
+    "notes": "IPTV-org exact ID: 9XJalwa.in IPTV-org public logo dataset Source page: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_JALWA/images/LOGO_HD/image.png"
+  },
+  "IPTV-Playlist.m3u|9XM.in|9xM (1)|logos/9xm-1-9bc9547f22ecb588093a.png": {
+    "status": "third_party_verified",
+    "source_url": "https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540",
+    "notes": "IPTV-org exact ID: 9XM.in IPTV-org public logo dataset Source page: https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540"
+  },
+  "IPTV-Playlist.m3u|ZeeCinema.in|Zee Cinema HD (1)|logos/zee-cinema-hd-1-efd7650d72161d3669a7.svg": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Zee_Cinema_2025.svg",
+    "notes": "IPTV-org exact ID: ZeeCinema.in IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/9/92/Zee_Cinema_2025.svg"
+  },
+  "IPTV-Playlist.m3u|ZeeCinema.in|Zee Cinema HD (2)|logos/zee-cinema-hd-2-efd7650d72161d3669a7.svg": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Zee_Cinema_2025.svg",
+    "notes": "IPTV-org exact ID: ZeeCinema.in IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/9/92/Zee_Cinema_2025.svg"
   }
 }

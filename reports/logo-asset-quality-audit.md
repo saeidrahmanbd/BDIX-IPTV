@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-18T15:40:23+00:00**
+Generated: **2026-12-18T16:27:19+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **fb5b3bdf1d5cac6496abff651a673e670bd83ed510d7f21ae3d10f5ec8cc853e**
+- IPTV-Playlist.m3u SHA-256: **0fa572e759b363e377b30ea16ee419568f4149a024a44e3b2aa67277bfff8f37**
 - International-Playlist.m3u SHA-256: **827af91bd33094f7266f045b76b557da53d9d25a46771e4886b045588c513cc7**
 
 ## Summary
 
-- Safe repairs applied this run: **0**
+- Safe repairs applied this run: **1**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
-- Raster/SVG assets with short side under 64 px: **173**
-- Exact-byte duplicate asset clusters: **785**
-- Playlist references whose asset stem differs from the normalized channel name: **2470**
+- Raster/SVG assets with short side under 64 px: **174**
+- Exact-byte duplicate asset clusters: **787**
+- Playlist references whose asset stem differs from the normalized channel name: **2499**
 - Unreferenced image assets immediately inside logos/: **981** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -25,7 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| smarty-a7738131045b33559825.png | PNG | PNG | 1200×1200 | 1024×1024 | downscaled |
 
 ## Remaining extension mismatches
 
@@ -172,6 +172,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | ryan-and-friends-a5fae48e0c.png | 512×63 | yes |
 | sa-tv.png | 187×53 | yes |
 | salam-bangla.png | 100×59 | yes |
+| satv-817fa04ef56ea0588b56.png | 187×53 | no |
 | songtv-russia-53ffc24d1b.png | 141×30 | yes |
 | sport-3-be6e1e361e.png | 325×60 | no |
 | sport-4-19a83fa7a4.png | 329×60 | no |
@@ -253,6 +254,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/9.png, logos/unused/9.png
 - logos/90s-throwback.png, logos/international/90s-throwback.png
 - logos/98-1-pearl-fm-720p.png, logos/international/98-1-pearl-fm-720p.png
+- logos/9x-jalwa-1-c0acfdc99219da48e945.png, logos/9x-jalwa-2-c0acfdc99219da48e945.png, logos/9x-jalwa.png
 - logos/a1-576p.png, logos/international/a1-576p.png
 - logos/a2i-music-b2b7a2a426.png, logos/international/a2i-music-720p-not-24-7.png
 - logos/action-24-bd0edfe28d.png, logos/international/action-24-1080p-not-24-7.png
@@ -1017,6 +1019,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/vivacom-arena-bg.png, logos/vivacom-arena-d8e37070c42ef81c41c0.png
 - logos/world-poker-tour-76e16779ab.png, logos/world-poker-tour-poland-76e16779aba2febd4882.png, logos/world-poker-tour-uk-76e16779aba2febd4882.png
 - logos/zee-bollymovies-1080p-geo-blocked-a580247e395485b35c28.png, logos/zee-bollymovies-australia-1080p-geo-blocked-a580247e395485b35c28.png
+- logos/zee-cinema-apac-efd7650d72.png, logos/zee-cinema-hd-1-efd7650d72161d3669a7.png, logos/zee-cinema-hd-2-efd7650d72161d3669a7.png
 
 ## Potential filename/name mismatches
 
@@ -1657,6 +1660,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zee Talkies HD (1080p) | zee-talkies-hd-1080p.png | New Channels |
 | IPTV-Playlist.m3u | Zee Yuva (576p) | zee-yuva-c04382249e3b0f6031f6.png | New Channels |
 | IPTV-Playlist.m3u | Zee Biskope (576p) | zee-biskope.png | New Channels |
+| IPTV-Playlist.m3u | Hare Krsna Music (1080p) | hare-krsna-music-83e4fc2956816434150e.png | New Channels |
 | IPTV-Playlist.m3u | Duronto TV (1080p) | duronto-tv-2b3c7dd202.png | New Backups |
 | IPTV-Playlist.m3u | 7S Music (576p) | 7s-music.png | New Backups |
 | IPTV-Playlist.m3u | Aamar Bangla (720p) | aamar-bangla-42cb7ef19268183f3c72.png | New Backups |
@@ -1683,6 +1687,17 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zee Bangla HD (1080p) | zee-bangla.png | New Backups |
 | IPTV-Playlist.m3u | Zee Cinema APAC (720p) | zee-cinema-apac-efd7650d72.png | New Backups |
 | IPTV-Playlist.m3u | Zoom (India) Nepal (720p) | zoom-india-nepal.png | New Backups |
+| IPTV-Playlist.m3u | Asianet Cinema (576p) | asianet-cinema-c13fe4ba5aedabe1fb3b.png | New Backups |
+| IPTV-Playlist.m3u | B4U Music (576p) | b4u-music.png | New Backups |
+| IPTV-Playlist.m3u | Bhojpuri Cinema (576p) | bhojpuri-cinema.png | New Backups |
+| IPTV-Playlist.m3u | Dhoom Music (576p) | dhoom-music-576p-ba62bd030a.png | New Backups |
+| IPTV-Playlist.m3u | ETV Cinema HD (1080p) | etv-cinema-d51a1139909f2fa18eff.png | New Backups |
+| IPTV-Playlist.m3u | ETV Cinema HD (1080p) | etv-cinema-d51a1139909f2fa18eff.png | New Backups |
+| IPTV-Playlist.m3u | ETV Music (1080p) | etv-music.png | New Backups |
+| IPTV-Playlist.m3u | ETV Music (1080p) | etv-music.png | New Backups |
+| IPTV-Playlist.m3u | PTC Music (576p) | ptc-music.png | New Backups |
+| IPTV-Playlist.m3u | Shubh Cinema TV (576p) | shubh-cinema-tv.png | New Backups |
+| IPTV-Playlist.m3u | Star Movies HD (1080p) | star-movies-2087bb49.png | New Backups |
 | IPTV-Playlist.m3u | A-Plus TV | a-plus-tv.png | Review |
 | IPTV-Playlist.m3u | AMN TV | amn-tv.png | Review |
 | IPTV-Playlist.m3u | Ananda TV | ananda-tv.png | Review |
@@ -2035,6 +2050,23 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zing! (576p) | zing.png | Review |
 | IPTV-Playlist.m3u | Zoom Global (720p) | zoom-global-27531244ca60b7ed0507.png | Review |
 | IPTV-Playlist.m3u | Zee Biskope (576p) | zee-biskope.png | Review |
+| IPTV-Playlist.m3u | Independent TV | independent-tv.png | Review |
+| IPTV-Playlist.m3u | Jamuna TV | jamuna-tv.png | Review |
+| IPTV-Playlist.m3u | RTV (480p) | rtv.png | Review |
+| IPTV-Playlist.m3u | Abzy Movies (504p) | abzy-movies-595c80dbb4e8d3c24c1b.png | Review |
+| IPTV-Playlist.m3u | Anmol Cinema (576p) | anmol-cinema-514724e20ade5c771e1e.png | Review |
+| IPTV-Playlist.m3u | B4U Music (576p) | b4u-music.png | Review |
+| IPTV-Playlist.m3u | B4U Music (576p) | b4u-music.png | Review |
+| IPTV-Playlist.m3u | ETV Cinema HD (1080p) | etv-cinema-d51a1139909f2fa18eff.png | Review |
+| IPTV-Playlist.m3u | Movies Now + (1080p) | movies-now-plus-0cafc6cc49572c25cbc8.png | Review |
+| IPTV-Playlist.m3u | Movies Now + (1080p) | movies-now-plus-0cafc6cc49572c25cbc8.png | Review |
+| IPTV-Playlist.m3u | Music India (576p) [Geo-blocked] | music-india.png | Review |
+| IPTV-Playlist.m3u | Public Music (576p) | public-music.png | Review |
+| IPTV-Playlist.m3u | Star Jalsha HD (720p) | star-jalsha.png | Review |
+| IPTV-Playlist.m3u | Star Movies HD (1080p) | star-movies-2087bb49.png | Review |
+| IPTV-Playlist.m3u | Zee Bangla HD (720p) | zee-bangla.png | Review |
+| IPTV-Playlist.m3u | Zee Cinema HD (1) | zee-cinema-hd-1-efd7650d72161d3669a7.png | Review |
+| IPTV-Playlist.m3u | Zee Cinema HD (2) | zee-cinema-hd-2-efd7650d72161d3669a7.png | Review |
 | International-Playlist.m3u | AlternaTV [ ] | alternatv-720p-not-24-7.png | Argentina |
 | International-Playlist.m3u | Chamame TV | chamame-tv.png | Argentina |
 | International-Playlist.m3u | Cine Canal | cinecanal-1080p.png | Argentina |

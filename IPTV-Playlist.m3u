@@ -3105,7 +3105,7 @@ http://103.72.101.252:8080/live/414.m3u8
 http://103.175.73.12:8080/live/347/master.m3u8
 #EXTINF:-1 tvg-country="BD" tvg-name="77.Discovery Kids" x-discovery-source-country="BD" group-title="New Channels",77.Discovery Kids
 https://itvorigin.multitvsolution.com/idvo/discoverykidshindi.m3u8
-#EXTINF:-1 tvg-id="31" tvg-name="ARY News" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",ARY News
+#EXTINF:-1 tvg-id="31" tvg-name="ARY News" tvg-country="BD" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ary-news.png" group-title="New Channels",ARY News
 https://owrcovcrpy.gpcdn.net/bpk-tv/1724/output/index.m3u8
 #EXTINF:-1 tvg-id="14" tvg-name="BTV" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",BTV
 https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/index.m3u8
@@ -3159,7 +3159,7 @@ https://nomawnoijl.gpcdn.net/akash/truestories/playlist.m3u8
 https://nomawnoijl.gpcdn.net/akash/uniques/playlist.m3u8
 #EXTINF:-1 tvg-id="bollywood4u" tvg-country="IN" tvg-name="Bollywood 4U" x-discovery-source-country="IN" group-title="New Channels",Bollywood 4U
 https://streams2.sofast.tv/ptnr-whaletv/title-BOLLYWOOD-4U-ENG_WHALETV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f89681f7-77ad-4107-aff3-74c8a14a0ad6/manifest.m3u8?ads.tag_id=148544&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.ic=IAB1&ads.url=&ads.channel_name=Bollywood+4U&ads.wtv_channel_id=0545&ads.content_id=&ads.content_genre=Movies+and+Series&ads.content_title=&ads.content_series=&ads.content_season=&ads.content_episode=&ads.language=&ads.content_len=&ads.rating=12%2B&ads.content_producer_name=SoFast_SoFast_Bollywood4U&ads.content_categories=IAB19-29%2CIAB1-5&ads.content_custom_1_param=SoFast&ads.content_custom_2_param=F%2CM&ads.content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&ads.tv_language=&ads.device_make=&ads.tv_vendor=&ads.brand_name=&ads.device_model=&ads.tv_model=&ads.gdpr=0&ads.gdpr_consent=&ads.did=56c9fa8b-52ac-4810-af9d-bff4cdee0a72&ads.dnt=0&ads.lmt=&ads.coppa=0&ads.us_privacy=1YNN&ads.min_dur=5&ads.max_dur=30&ads.sid=56c9fa8b-52ac-4810-af9d-bff4cdee0a72&ads.h=&ads.w=&ads.placement=1&ads.ap=1&ads.mute=0&ads.skip=0
-#EXTINF:-1 tvg-id="HareKrsnaMusic.in@SD" tvg-country="IN" tvg-name="Hare Krsna Music (1080p)" x-discovery-source-country="IN" group-title="New Channels",Hare Krsna Music (1080p)
+#EXTINF:-1 tvg-id="HareKrsnaMusic.in@SD" tvg-country="IN" tvg-name="Hare Krsna Music (1080p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hare-krsna-music-83e4fc2956816434150e.png" group-title="New Channels",Hare Krsna Music (1080p)
 https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8
 #EXTINF:-1 tvg-id="190" tvg-name="KC MUSIC" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",KC MUSIC
 https://rtmp.bmlive.net/bms/kcmusic/index.m3u8
@@ -3167,13 +3167,13 @@ https://rtmp.bmlive.net/bms/kcmusic/index.m3u8
 https://publictvtelugu.co.in/publictvfolkmusic_2/video.m3u8
 #EXTINF:-1 tvg-id="854" tvg-name="Rv tv folk songs" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",Rv tv folk songs
 https://vvsolutions-server14.in/siticablemovies_31/video.m3u8
-#EXTINF:-1 tvg-id="apsat-kogantvplus-shemaroobollywood" tvg-country="IN" tvg-name="Shemaroo Bollywood" x-discovery-source-country="IN" group-title="New Channels",Shemaroo Bollywood
+#EXTINF:-1 tvg-id="apsat-kogantvplus-shemaroobollywood" tvg-country="IN" tvg-name="Shemaroo Bollywood" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/shemaroo-bollywood.png" group-title="New Channels",Shemaroo Bollywood
 https://amg00864-amg00864c4-amgplt0637.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00864-amg00864c4-amgplt0637/playlist.m3u8?ads.network_name=shemaroo&ads.coppa=Replace_Me&ads.channel_name=shemaroobollywood&ads.did=Replace_Me&ads.age=Replace_Me&ads.ifa_type=Replace_Me&ads.language=Replace_Me&ads.us_privacy=Replace_Me&ads.lmt=Replace_Me&ads.ip=Replace_Me&ads.timezone=Replace_Me&ads.gpp_sid=Replace_Me&ads.dnt=Replace_Me&ads.cb=Replace_Me&ads.gpp=Replace_Me&ads.gender=Replace_Me&ads.app_bundle=Replace_Me&ads.gdpr=Replace_Me&ads.ifa=Replace_Me&ads.h=Replace_Me&ads.app_name=Replace_Me&ads.gdpr_consent=Replace_Me&ads.region=Replace_Me&ads.genre=Replace_Me&ads.ua=Replace_Me&ads.app_store_url=Replace_Me&ads.country=Replace_Me&ads.url=Replace_Me&ads.pod_max_dur=Replace_Me&ads.w=Replace_Me
 #EXTINF:-1 tvg-id="201" tvg-name="SR MUSIC" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",SR MUSIC
 http://srnet.bmlive.net:1935/srmusic/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="ZeeCineClassic.in" tvg-country="IN" tvg-name="Zee Cine Classic ᶠᴴᴰ" x-discovery-source-country="IN" group-title="New Channels",Zee Cine Classic ᶠᴴᴰ
+#EXTINF:-1 tvg-id="ZeeCineClassic.in" tvg-country="IN" tvg-name="Zee Cine Classic ᶠᴴᴰ" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-cine-classic.png" group-title="New Channels",Zee Cine Classic ᶠᴴᴰ
 https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8
-#EXTINF:-1 tvg-id="ZeeComedyNation.in" tvg-country="IN" tvg-name="Zee Comedy Nation ᶠᴴᴰ" x-discovery-source-country="IN" group-title="New Channels",Zee Comedy Nation ᶠᴴᴰ
+#EXTINF:-1 tvg-id="ZeeComedyNation.in" tvg-country="IN" tvg-name="Zee Comedy Nation ᶠᴴᴰ" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-comedy-nation.png" group-title="New Channels",Zee Comedy Nation ᶠᴴᴰ
 https://amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c5-amgplt0173/playlist.m3u8
 #EXTINF:-1 tvg-id="54" tvg-name="tharun movies" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",tharun movies
 https://streaming.livebox.co.in/Tharunmovieshls/live.m3u8
@@ -3269,31 +3269,31 @@ https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8
 #EXTINF:-1 tvg-id="Zoom.in@Nepal" tvg-name="Zoom (India) Nepal (720p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-india-nepal.png" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",Zoom (India) Nepal (720p)
 https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-#EXTINF:-1 tvg-id="AsianetCinema.in@SD" tvg-country="IN" tvg-name="Asianet Cinema (576p)" x-discovery-source-country="IN" group-title="New Backups",Asianet Cinema (576p)
+#EXTINF:-1 tvg-id="AsianetCinema.in@SD" tvg-country="IN" tvg-name="Asianet Cinema (576p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asianet-cinema-c13fe4ba5aedabe1fb3b.png" group-title="New Backups",Asianet Cinema (576p)
 https://d2de7cj2i2iwkc.cloudfront.net/asianet/master.m3u8
-#EXTINF:-1 tvg-id="B4UMusic.in@India" tvg-country="IN" tvg-name="B4U Music (576p)" x-discovery-source-country="IN" group-title="New Backups",B4U Music (576p)
+#EXTINF:-1 tvg-id="B4UMusic.in@India" tvg-country="IN" tvg-name="B4U Music (576p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-music.png" group-title="New Backups",B4U Music (576p)
 https://mumbai-edge.smartplaytv.in/B4uMusic/index.m3u8
-#EXTINF:-1 tvg-id="BhojpuriCinema.in@SD" tvg-country="IN" tvg-name="Bhojpuri Cinema (576p)" x-discovery-source-country="IN" group-title="New Backups",Bhojpuri Cinema (576p)
+#EXTINF:-1 tvg-id="BhojpuriCinema.in@SD" tvg-country="IN" tvg-name="Bhojpuri Cinema (576p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bhojpuri-cinema.png" group-title="New Backups",Bhojpuri Cinema (576p)
 https://cdn.pishow.tv/ott/live/1033/master.m3u8
-#EXTINF:-1 tvg-id="DhoomMusic.in@SD" tvg-country="IN" tvg-name="Dhoom Music (576p)" x-discovery-source-country="IN" group-title="New Backups",Dhoom Music (576p)
+#EXTINF:-1 tvg-id="DhoomMusic.in@SD" tvg-country="IN" tvg-name="Dhoom Music (576p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dhoom-music-576p-ba62bd030a.png" group-title="New Backups",Dhoom Music (576p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:dhoom.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ETVCinema.in@HD" tvg-country="IN" tvg-name="ETV Cinema HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",ETV Cinema HD (1080p)
+#EXTINF:-1 tvg-id="ETVCinema.in@HD" tvg-country="IN" tvg-name="ETV Cinema HD (1080p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-cinema-d51a1139909f2fa18eff.png" group-title="New Backups",ETV Cinema HD (1080p)
 https://d19no2mbkwydgn.cloudfront.net/v1/9f4a4268999d4404bcc570f313620c28/airtAOW5A.m3u8
-#EXTINF:-1 tvg-id="ETVCinema.in@HD" tvg-country="IN" tvg-name="ETV Cinema HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",ETV Cinema HD (1080p)
+#EXTINF:-1 tvg-id="ETVCinema.in@HD" tvg-country="IN" tvg-name="ETV Cinema HD (1080p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-cinema-d51a1139909f2fa18eff.png" group-title="New Backups",ETV Cinema HD (1080p)
 https://d9cjzj20aa5ed.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264-5_cloud_in/index.m3u8
-#EXTINF:-1 tvg-id="ETVMusic.in@SD" tvg-country="IN" tvg-name="ETV Music (1080p)" x-discovery-source-country="IN" group-title="New Backups",ETV Music (1080p)
+#EXTINF:-1 tvg-id="ETVMusic.in@SD" tvg-country="IN" tvg-name="ETV Music (1080p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-music.png" group-title="New Backups",ETV Music (1080p)
 https://d7exlqr5z2drf.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_ABHIRUCHI_H264-5_cloud-in/index.m3u8
-#EXTINF:-1 tvg-id="ETVMusic.in@SD" tvg-country="IN" tvg-name="ETV Music (1080p)" x-discovery-source-country="IN" group-title="New Backups",ETV Music (1080p)
+#EXTINF:-1 tvg-id="ETVMusic.in@SD" tvg-country="IN" tvg-name="ETV Music (1080p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-music.png" group-title="New Backups",ETV Music (1080p)
 https://diy3vq1irs76a.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
-#EXTINF:-1 tvg-id="51" tvg-country="IN" tvg-name="Goldmines Movies" x-discovery-source-country="IN" group-title="New Backups",Goldmines Movies
+#EXTINF:-1 tvg-id="51" tvg-country="IN" tvg-name="Goldmines Movies" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines-movies.png" group-title="New Backups",Goldmines Movies
 https://fta.ektv.in/live/51/51_0.m3u8
-#EXTINF:-1 tvg-id="PTCMusic.in@SD" tvg-country="IN" tvg-name="PTC Music (576p)" x-discovery-source-country="IN" group-title="New Backups",PTC Music (576p)
+#EXTINF:-1 tvg-id="PTCMusic.in@SD" tvg-country="IN" tvg-name="PTC Music (576p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ptc-music.png" group-title="New Backups",PTC Music (576p)
 https://cdn.pishow.tv/ott/live/1501/master.m3u8
-#EXTINF:-1 tvg-id="ShubhCinemaTV.in@SD" tvg-country="IN" tvg-name="Shubh Cinema TV (576p)" x-discovery-source-country="IN" group-title="New Backups",Shubh Cinema TV (576p)
+#EXTINF:-1 tvg-id="ShubhCinemaTV.in@SD" tvg-country="IN" tvg-name="Shubh Cinema TV (576p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/shubh-cinema-tv.png" group-title="New Backups",Shubh Cinema TV (576p)
 https://samitaorigin.tangotv.in/SHUBHCINEMA/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies HD (1080p)
+#EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies HD (1080p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-movies-2087bb49.png" group-title="New Backups",Star Movies HD (1080p)
 http://ptuf.ridsys.in/riptv/live/STAR_MOVIES_HD/index.m3u8
-#EXTINF:-1 tvg-id="54" tvg-name="Smarty" tvg-country="BD" x-discovery-source-country="BD" group-title="Review",Smarty
+#EXTINF:-1 tvg-id="54" tvg-name="Smarty" tvg-country="BD" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/smarty-a7738131045b33559825.png" group-title="Review",Smarty
 https://nomawnoijl.gpcdn.net/akash/smarty/playlist.m3u8
 #EXTINF:-1 tvg-id="8XM.pk@SD" tvg-name="8XM" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/8xm.png" channel-id="8XM.pk@SD" tvg-country="PK" tvg-language="urd" group-title="Review",8XM
 https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
@@ -4281,55 +4281,55 @@ http://103.72.101.252:8080/live/585.m3u8
 https://d14c63magvk61v.cloudfront.net/strm/channels/zoom/master.m3u8
 #EXTINF:-1 tvg-id="ZeeBiskope.in@SD" tvg-name="Zee Biskope (576p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-biskope.png" tvg-country="IN" x-discovery-source-country="IN" x-discovery-hold-reason="unrepresented-new-channel-alternate" group-title="Review",Zee Biskope (576p)
 http://103.154.3.101:5001/live/559.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="12" tvg-name="Al Jazeera" tvg-country="BD" x-discovery-source-country="BD" group-title="Review",Al Jazeera
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="12" tvg-name="Al Jazeera" tvg-country="BD" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-jazeera.png" group-title="Review",Al Jazeera
 https://owrcovcrpy.gpcdn.net/bpk-tv/1721/output/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="5" tvg-name="Independent TV" tvg-country="BD" x-discovery-source-country="BD" group-title="Review",Independent TV
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="5" tvg-name="Independent TV" tvg-country="BD" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/independent-tv.png" group-title="Review",Independent TV
 https://owrcovcrpy.gpcdn.net/bpk-tv/1704/output/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="3" tvg-name="Jamuna TV" tvg-country="BD" x-discovery-source-country="BD" group-title="Review",Jamuna TV
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="3" tvg-name="Jamuna TV" tvg-country="BD" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jamuna-tv.png" group-title="Review",Jamuna TV
 https://owrcovcrpy.gpcdn.net/bpk-tv/1701/output/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="8" tvg-name="News 24 HD" tvg-country="BD" x-discovery-source-country="BD" group-title="Review",News 24 HD
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="8" tvg-name="News 24 HD" tvg-country="BD" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/news-24.png" group-title="Review",News 24 HD
 https://owrcovcrpy.gpcdn.net/bpk-tv/1708/output/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="RTV.bd@SD" tvg-country="BD" tvg-name="RTV (480p)" x-discovery-source-country="BD" group-title="Review",RTV (480p)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="RTV.bd@SD" tvg-country="BD" tvg-name="RTV (480p)" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rtv.png" group-title="Review",RTV (480p)
 http://tvn3.chowdhury-shaheb.com/rtv/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="18" tvg-name="SATV HD" tvg-country="BD" x-discovery-source-country="BD" group-title="Review",SATV HD
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="18" tvg-name="SATV HD" tvg-country="BD" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/satv-817fa04ef56ea0588b56.png" group-title="Review",SATV HD
 https://owrcovcrpy.gpcdn.net/bpk-tv/1720/output/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="9XJalwa.in" tvg-name="9x Jalwa (2)" tvg-country="IN" x-discovery-source-country="IN" group-title="Review",9x Jalwa (2)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="9XJalwa.in" tvg-name="9x Jalwa (2)" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/9x-jalwa-2-c0acfdc99219da48e945.png" group-title="Review",9x Jalwa (2)
 http://d2q8p4pe5spbak.cloudfront.net/bpk-tv/9XJalwa/9XJalwa.isml/9XJalwa-audio_208482_und=208000-video=877600.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="9XJalwa.in" tvg-name="9x Jalwa (1)" tvg-country="IN" x-discovery-source-country="IN" group-title="Review",9x Jalwa (1)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="9XJalwa.in" tvg-name="9x Jalwa (1)" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/9x-jalwa-1-c0acfdc99219da48e945.png" group-title="Review",9x Jalwa (1)
 https://m-c01-j2apps.s.llnwi.net/live/0781.9XJalwa.in_480p/index.m3u8?Live-TV™
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="9XM.in" tvg-name="9xM (1)" tvg-country="IN" x-discovery-source-country="IN" group-title="Review",9xM (1)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="9XM.in" tvg-name="9xM (1)" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/9xm-1-9bc9547f22ecb588093a.png" group-title="Review",9xM (1)
 http://d2q8p4pe5spbak.cloudfront.net/bpk-tv/9XM/9XM.isml/9XM-audio_208482_und=208000-video=877600.m3u8?Live-TV™
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="9XTashan.in" tvg-name="9x Tashan" tvg-country="IN" x-discovery-source-country="IN" group-title="Review",9x Tashan
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="9XTashan.in" tvg-name="9x Tashan" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/9x-tashan.png" group-title="Review",9x Tashan
 https://m-c01-j2apps.s.llnwi.net/live/0730.9XTashan.in.m3u8?Live-TV™
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="AbzyMovies.in@SD" tvg-country="IN" tvg-name="Abzy Movies (504p)" x-discovery-source-country="IN" group-title="Review",Abzy Movies (504p)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="AbzyMovies.in@SD" tvg-country="IN" tvg-name="Abzy Movies (504p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/abzy-movies-595c80dbb4e8d3c24c1b.png" group-title="Review",Abzy Movies (504p)
 http://57.129.53.130:21001/ABZY_Movies/master.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="AnmolCinema.in@SD" tvg-country="IN" tvg-name="Anmol Cinema (576p)" x-discovery-source-country="IN" group-title="Review",Anmol Cinema (576p)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="AnmolCinema.in@SD" tvg-country="IN" tvg-name="Anmol Cinema (576p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/anmol-cinema-514724e20ade5c771e1e.png" group-title="Review",Anmol Cinema (576p)
 http://116.90.120.151:8000/play/a0j6/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="B4UMusic.in@India" tvg-country="IN" tvg-name="B4U Music (576p)" x-discovery-source-country="IN" group-title="Review",B4U Music (576p)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="B4UMusic.in@India" tvg-country="IN" tvg-name="B4U Music (576p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-music.png" group-title="Review",B4U Music (576p)
 http://103.213.31.109:90/B4UMusic/playlist.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="B4UMusic.in@India" tvg-country="IN" tvg-name="B4U Music (576p)" x-discovery-source-country="IN" group-title="Review",B4U Music (576p)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="B4UMusic.in@India" tvg-country="IN" tvg-name="B4U Music (576p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-music.png" group-title="Review",B4U Music (576p)
 https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="ETVCinema.in@HD" tvg-country="IN" tvg-name="ETV Cinema HD (1080p)" x-discovery-source-country="IN" group-title="Review",ETV Cinema HD (1080p)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="ETVCinema.in@HD" tvg-country="IN" tvg-name="ETV Cinema HD (1080p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-cinema-d51a1139909f2fa18eff.png" group-title="Review",ETV Cinema HD (1080p)
 https://d1q7j6ha51ro6f.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264-3_cloud_in/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="KalaignarIsaiAruvi.in" tvg-name="Isai Aruvi" tvg-country="IN" x-discovery-source-country="IN" group-title="Review",Isai Aruvi
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="KalaignarIsaiAruvi.in" tvg-name="Isai Aruvi" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/isai-aruvi.png" group-title="Review",Isai Aruvi
 http://103.199.161.254/Content/isaiaruvi/Live/Channel(IsaiAruvi)/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="MoviesNowPlus.in@SD" tvg-country="IN" tvg-name="Movies Now + (1080p)" x-discovery-source-country="IN" group-title="Review",Movies Now + (1080p)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="MoviesNowPlus.in@SD" tvg-country="IN" tvg-name="Movies Now + (1080p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/movies-now-plus-0cafc6cc49572c25cbc8.png" group-title="Review",Movies Now + (1080p)
 http://103.161.153.165:8000/play/a04o/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="MoviesNowPlus.in@SD" tvg-country="IN" tvg-name="Movies Now + (1080p)" x-discovery-source-country="IN" group-title="Review",Movies Now + (1080p)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="MoviesNowPlus.in@SD" tvg-country="IN" tvg-name="Movies Now + (1080p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/movies-now-plus-0cafc6cc49572c25cbc8.png" group-title="Review",Movies Now + (1080p)
 http://116.90.120.151:8000/play/a0i4/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="MusicIndia.in@SD" tvg-country="IN" tvg-name="Music India (576p) [Geo-blocked]" x-discovery-source-country="IN" group-title="Review",Music India (576p) [Geo-blocked]
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="MusicIndia.in@SD" tvg-country="IN" tvg-name="Music India (576p) [Geo-blocked]" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/music-india.png" group-title="Review",Music India (576p) [Geo-blocked]
 https://tvsen3.aynaott.com/Ydvf4ppw/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="PublicMusic.in@SD" tvg-country="IN" tvg-name="Public Music (576p)" x-discovery-source-country="IN" group-title="Review",Public Music (576p)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="PublicMusic.in@SD" tvg-country="IN" tvg-name="Public Music (576p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/public-music.png" group-title="Review",Public Music (576p)
 https://mumbai-edge.smartplaytv.in/publicmusickannada/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="SangeetBhojpuri.in" tvg-name="Sangeet Bhojpuri" tvg-country="IN" x-discovery-source-country="IN" group-title="Review",Sangeet Bhojpuri
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="SangeetBhojpuri.in" tvg-name="Sangeet Bhojpuri" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sangeet-bhojpuri.png" group-title="Review",Sangeet Bhojpuri
 https://m-c01-j2apps.s.llnwi.net/hls/0432.SangeetBhojpuri.in_480p/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="StarJalsha.in@HD" tvg-country="IN" tvg-name="Star Jalsha HD (720p)" x-discovery-source-country="IN" group-title="Review",Star Jalsha HD (720p)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="StarJalsha.in@HD" tvg-country="IN" tvg-name="Star Jalsha HD (720p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-jalsha.png" group-title="Review",Star Jalsha HD (720p)
 https://tvsen4.aynaott.com/n64PH4YL/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies HD (1080p)" x-discovery-source-country="IN" group-title="Review",Star Movies HD (1080p)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies HD (1080p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-movies-2087bb49.png" group-title="Review",Star Movies HD (1080p)
 http://103.157.248.140:8000/play/a01t/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="ZeeBangla.in@HD" tvg-country="IN" tvg-name="Zee Bangla HD (720p)" x-discovery-source-country="IN" group-title="Review",Zee Bangla HD (720p)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="ZeeBangla.in@HD" tvg-country="IN" tvg-name="Zee Bangla HD (720p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-bangla.png" group-title="Review",Zee Bangla HD (720p)
 http://217.20.112.199:8080/maamovies/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="ZeeCinema.in" tvg-name="Zee Cinema HD (1)" tvg-country="IN" x-discovery-source-country="IN" group-title="Review",Zee Cinema HD (1)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="ZeeCinema.in" tvg-name="Zee Cinema HD (1)" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-cinema-hd-1-efd7650d72161d3669a7.png" group-title="Review",Zee Cinema HD (1)
 http://z5amshls.akamaized.net/zcinemahd/tracks-v1a1/index.m3u8
-#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="ZeeCinema.in" tvg-name="Zee Cinema HD (2)" tvg-country="IN" x-discovery-source-country="IN" group-title="Review",Zee Cinema HD (2)
+#EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="ZeeCinema.in" tvg-name="Zee Cinema HD (2)" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-cinema-hd-2-efd7650d72161d3669a7.png" group-title="Review",Zee Cinema HD (2)
 https://y5w8j4a9.ssl.hwcdn.net/zcinemahd/index.m3u8
