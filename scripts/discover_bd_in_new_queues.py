@@ -13,6 +13,7 @@ primary rows are not removed by discovery exclusions.
 
 from __future__ import annotations
 import json, re, unicodedata, urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
@@ -48,6 +49,15 @@ SOURCES = (
     ("South Asia", "https://iptv-org.github.io/iptv/languages/mar.m3u"),
     ("South Asia", "https://iptv-org.github.io/iptv/languages/ori.m3u"),
     ("South Asia", "https://iptv-org.github.io/iptv/languages/asm.m3u"),
+    # Independent, separately maintained collections. These are candidate
+    # discovery sources only; the same country/genre/denylist/probe gates apply.
+    ("Bangladesh", "https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/bd.m3u"),
+    ("India", "https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/in.m3u"),
+    ("Pakistan", "https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/pk.m3u"),
+    ("South Asia", "https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u"),
+    ("South Asia", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"),
+    ("India", "https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india-active.m3u"),
+    ("India", "https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india.m3u"),
 )
 BAD_WORDS = {
     "vod", "catchup", "catch-up", "test", "demo", "proxy", "proxied",
@@ -1012,16 +1022,35 @@ def main() -> int:
     retired_endpoint_families = set(retired_data.get("endpoint_keys", []))
     seen_endpoint_families = existing_endpoint_families | retired_endpoint_families
     source_stats: Counter = Counter()
-    for source_country, source in SOURCES:
+
+    def fetch_source(item):
+        source_country, source = item
         try:
-            req = urllib.request.Request(source, headers={"User-Agent": "BDIX-IPTV-discovery/3.0"})
-            source_text = urllib.request.urlopen(req, timeout=45).read().decode("utf-8", "replace")
+            req = urllib.request.Request(source, headers={"User-Agent": "BDIX-IPTV-discovery/4.0"})
+            with urllib.request.urlopen(req, timeout=35) as response:
+                source_text = response.read().decode("utf-8", "replace")
+            return source_country, source, parse(source_text), None
         except Exception as exc:
-            source_stats[f"{source_country}: unavailable"] += 1
-            print(f"Source unavailable: {source}: {exc}")
+            return source_country, source, [], str(exc)
+
+    # Fetch independent indexes concurrently so adding sources does not turn
+    # the daily discovery run into a long serial chain of network timeouts.
+    fetched_sources = []
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        futures = [pool.submit(fetch_source, item) for item in SOURCES]
+        for future in as_completed(futures):
+            fetched_sources.append(future.result())
+
+    # Process results in configured source order for reproducible tie-breaking.
+    source_order = {source: index for index, (_, source) in enumerate(SOURCES)}
+    fetched_sources.sort(key=lambda item: source_order[item[1]])
+    for source_country, source, source_entries, fetch_error in fetched_sources:
+        source_label = f"{source_country} [{urlparse(source).netloc}]"
+        if fetch_error:
+            source_stats[f"{source_label}: unavailable"] += 1
+            print(f"Source unavailable: {source}: {fetch_error}")
             continue
-        source_entries = parse(source_text)
-        source_stats[f"{source_country}: records"] += len(source_entries)
+        source_stats[f"{source_label}: records"] += len(source_entries)
         for a, name, url in source_entries:
             key = stream_url_key(url)
             endpoint_family = stream_endpoint_family_key(url)
@@ -1034,7 +1063,7 @@ def main() -> int:
                     continue
                 resolved_country_name = {"BD": "Bangladesh", "IN": "India", "PK": "Pakistan"}[resolved_country]
                 candidates.append((resolved_country_name, normalized, name, url))
-                source_stats[f"{source_country}: eligible unique streams"] += 1
+                source_stats[f"{source_label}: eligible unique streams"] += 1
                 seen_source_urls.add(key)
                 seen_endpoint_families.add(endpoint_family)
             else:
@@ -1057,8 +1086,8 @@ def main() -> int:
             planned_identity_keys.update(keys)
             represented_identity_keys.update(keys)
 
-    new_channels = new_channels[:40]
-    new_backups = new_backups[:80]
+    new_channels = new_channels[:100]
+    new_backups = new_backups[:200]
 
     lines = original.replace("\r", "").splitlines()
     registry_indexes = [i for i, line in enumerate(lines)
@@ -1089,7 +1118,7 @@ def main() -> int:
     report = [
         "# IPTV Channel Discovery", "",
         f"Generated: **{datetime.now(BD_TZ).isoformat(timespec='seconds')}** (Asia/Dhaka)", "",
-        "- Sources: iptv-org Bangladesh/India/Pakistan country feeds, South Asia regional feed, and Bengali/Hindi/Urdu/Punjabi/Tamil/Telugu/Malayalam/Kannada/Gujarati/Marathi/Odia/Assamese language feeds.",
+        "- Sources: 16 iptv-org country/regional/language feeds plus independent Nexonic IPTV country/verified feeds, Free-TV global playlist, and gnaidu05 India active/full playlists (23 configured feeds total).",
         "- **Country feeds are primary; supplemental region/language feeds are candidate discovery indexes only. Every supplemental candidate must independently resolve to BD, IN or PK from channel ID or tvg-country.**",
         "- Bangladesh channels of all genres are eligible. Indian and Pakistani candidates must meet the existing positive genre gate and exclusions; no prohibited category is relaxed.",
         "- Existing playlist rows are preserved except exact identities on the permanent owner denylist, which are removed from review queues during discovery.",
