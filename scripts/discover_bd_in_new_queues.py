@@ -884,11 +884,6 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
         blocks.append(lines[start:])
     kept, removed = [], []
     queue_groups = {"New Channels", "New Backup", "New Backups"}
-    primary_identity_keys = set()
-    for entry_attrs, entry_name, _ in parse(text):
-        entry_group = str(entry_attrs.get("group-title", "")).strip().casefold()
-        if entry_group not in {"review", "backup", "backups", "new channels", "new backup", "new backups"}:
-            primary_identity_keys.update(channel_identity_keys(entry_attrs, entry_name))
     for block in blocks:
         extinf_line = next((line for line in block if line.startswith("#EXTINF:")), "")
         if not extinf_line:
@@ -920,8 +915,6 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
         if is_discovery_queue:
             queue_country = channel_country(a)
             reason = prohibited_channel(a, name, queue_country, discovery=True, iptv_discovery=True)
-            if not reason and identity_id_conflicts(channel_identity_keys(a, name), primary_identity_keys):
-                reason = "channel ID conflicts with primary display name"
             if not reason and queue_country not in {"BD", "IN", "PK"}:
                 reason = "country is unknown or outside Bangladesh/India/Pakistan"
             if not reason and queue_country in {"IN", "PK"}:
@@ -1203,13 +1196,13 @@ def main() -> int:
         "- Automated stream probes remain mandatory. Verified streams are distinguished from inconclusive responses; manual playback review remains the owner's final decision.",
         "- **Country feeds are primary; supplemental region/language feeds are candidate discovery indexes only. Every supplemental candidate must independently resolve to BD, IN or PK from channel ID or tvg-country.**",
         "- Bangladesh channels of all genres are eligible. Indian and Pakistani candidates must meet the existing positive genre gate and exclusions; no prohibited category is relaxed.",
-        "- Existing valid playlist rows are preserved byte-for-byte; only prohibited discovery-queue rows and mismatched channel-ID/name backups are removed.",
+        "- Existing primary, Backup and Review rows are preserved byte-for-byte; only policy-invalid rows in New Channels/New Backups are removed. Identity-only conflicts remain visible for manual inspection.",
 
         "- Existing playlist EXTINF/URL blocks, group assignments, channel numbers and relative order are preserved byte-for-byte.",
         "- New candidates use only authentic matching local /logos/ assets; otherwise the logo field is left blank.",
         "- Permanent denylist: E-Vidya 4–12, Friends TV, HSTV, and 31 additional channel IDs/names listed in the canonical permanent denylist.",
         f"- Country-group threshold: **{COUNTRY_THRESHOLD}** legitimate primary identities",
-        "- Only newly qualified candidates are appended; existing discovery-queue rows are first rechecked against the permanent denylist, country/genre policy and primary channel identity.",
+        "- Only newly qualified candidates are appended; existing discovery-queue rows are rechecked against permanent bans, country/genre policy and channel type. Identity-only conflicts remain visible for manual inspection.",
 
         f"- New channels: **{len(new_channels)}**",
         f"- New backups: **{len(new_backups)}**",
