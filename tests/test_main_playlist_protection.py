@@ -516,6 +516,21 @@ class MainPlaylistProtectionTests(unittest.TestCase):
              ("Indian Movies", "Unapproved primary", "https://new.example/live.m3u8", "99", "unapproved.in")],
         )
 
+    def test_allowlisted_new_backup_endpoint_cannot_be_injected_without_baseline_queue_row(self):
+        url = "https://samitaorigin.tangotv.in/FGNCHANNEL/SAMITAORIGIN/index.m3u8"
+        self.assert_guard_blocks(
+            [("Religious", "FGN Channel", "https://primary.example/fgn.m3u8", "992", "FGNChannel.in")],
+            [("Religious", "FGN Channel", "https://primary.example/fgn.m3u8", "992", "FGNChannel.in"),
+             ("Backup", "FGN Channel", url, "", "FGNChannel.in")],
+        )
+
+    def test_allowlisted_orphan_promotion_cannot_be_injected_without_baseline_queue_row(self):
+        url = "https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8"
+        self.assert_guard_blocks(
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd")],
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd"),
+             ("Indian Music", "Balle Balle", url, "1024", "BalleBalle.in@HD")],
+        )
     def test_new_backup_cannot_move_to_backup_without_a_primary_identity(self):
         self.assert_guard_blocks(
             [("New Backups", "Bhojpuri Cinema", "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8", "", "BhojpuriCinema.in@SD")],
