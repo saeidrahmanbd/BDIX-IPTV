@@ -597,15 +597,6 @@ def probe_mode(playlist, report, baseline, mode):
                 f"- Kept {e['name']} in {e['group']} without tvg-logo — no authentic local repository asset was available."
             )
 
-    if mode == "international":
-        counts["verified primary identities retained in New Channels"] += sum(
-            1 for e in probe_targets
-            if e["start"] in verified_starts and e["group"].casefold() == "new channels"
-        )
-        counts["verified alternate streams retained in New Backups"] += sum(
-            1 for e in probe_targets
-            if e["start"] in verified_starts and e["group"].casefold() in {"new backup", "new backups"}
-        )
     # If a newly discovered primary stream is definitively dead, its surviving
     # alternate must not remain an orphan New Backups row. Promote the first
     # verified alternate to New Channels; subsequent alternates can then refer
@@ -652,6 +643,19 @@ def probe_mode(playlist, report, baseline, mode):
                 )
             else:
                 seen_new_primary_keys.update(keys)
+
+    # Report the final post-reclassification queue groups for both IPTV and
+    # International runs. Counting original groups, or limiting these counters
+    # to International mode, silently reported zero for successful IPTV probes.
+    for e in probe_targets:
+        if e["start"] not in verified_starts:
+            continue
+        final_extinf = update_lines.get(e["start"], e["extinf"])
+        final_group = attrs(final_extinf).get("group-title", "").strip().casefold()
+        if final_group == "new channels":
+            counts["verified primary identities retained in New Channels"] += 1
+        elif final_group in {"new backup", "new backups"}:
+            counts["verified alternate streams retained in New Backups"] += 1
 
     remove_indices = set()
     by_start = {e["start"]: e for e in entries}
