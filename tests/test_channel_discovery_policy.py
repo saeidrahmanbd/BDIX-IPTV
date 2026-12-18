@@ -1,3 +1,4 @@
+# [manual-new-channel-discovery] Run the expanded source sweep after the permanent denylist repair (2026-12-18).
 import re
 import sys
 import tempfile
