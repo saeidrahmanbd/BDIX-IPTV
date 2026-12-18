@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Apply the discovery-queue policy cleanup before the protected run baseline is captured.
+"""Apply exact owner removals and queue policy cleanup before the protected baseline.
 
-This is deliberately separate from discovery: removed legacy queue rows must be
-excluded from the run's baseline so the later probe guard can still guarantee
-that every remaining pre-existing playlist row is preserved byte-for-byte.
+Only rows already authorized by the central permanent-removal registry may be
+removed from any group. Additional country/genre checks remain scoped to the
+discovery queues. The baseline then protects every remaining pre-existing row.
 """
 from __future__ import annotations
 
@@ -31,7 +31,6 @@ def purge_authorized_removals(text: str) -> tuple[str, list[str]]:
     kept, removed = [], []
     for block in blocks:
         info = next((line for line in block if line.startswith("#EXTINF:")), "")
-        group = attrs(info).get("group-title", "").strip().casefold() if info else ""
         if info and is_authorized_removal(info, url_of(block)):
             removed.append(display_name(info) or "(unnamed)")
         else:
