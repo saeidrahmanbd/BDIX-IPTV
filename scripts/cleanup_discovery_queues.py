@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Apply the discovery-queue policy cleanup before the protected run baseline is captured.
+"""Apply exact owner removals and queue policy cleanup before the protected baseline.
 
-This is deliberately separate from discovery: removed legacy queue rows must be
-excluded from the run's baseline so the later probe guard can still guarantee
-that every remaining pre-existing playlist row is preserved byte-for-byte.
+Only rows already authorized by the central permanent-removal registry may be
+removed from any group. Additional country/genre checks remain scoped to the
+discovery queues. The baseline then protects every remaining pre-existing row.
 """
 from __future__ import annotations
 
@@ -11,19 +11,47 @@ import sys
 from pathlib import Path
 
 from discover_bd_in_new_queues import purge_forbidden_existing_queue_rows
+from restore_protected_review import attrs, display_name, is_authorized_removal, url_of
 
+
+def purge_authorized_removals(text: str) -> tuple[str, list[str]]:
+    """Remove only exact owner-authorized removals from every playlist group."""
+    lines = text.replace("\r", "").splitlines()
+    first = next((i for i, line in enumerate(lines) if line.startswith("#EXTINF:")), len(lines))
+    prefix = lines[:first]
+    blocks = []
+    if first < len(lines):
+        start = first
+        for index in range(first + 1, len(lines)):
+            if lines[index].startswith("#EXTINF:"):
+                blocks.append(lines[start:index])
+                start = index
+        blocks.append(lines[start:])
+
+    kept, removed = [], []
+    for block in blocks:
+        info = next((line for line in block if line.startswith("#EXTINF:")), "")
+        if info and is_authorized_removal(info, url_of(block)):
+            removed.append(display_name(info) or "(unnamed)")
+        else:
+            kept.extend(block)
+    return "\n".join(prefix + kept).rstrip() + "\n", removed
 
 def clean_existing_queue_rows(path: str | Path) -> list[str]:
     playlist = Path(path)
     if not playlist.is_file():
         raise SystemExit(f"{playlist}: playlist not found; refusing discovery cleanup.")
     original = playlist.read_text(encoding="utf-8-sig")
-    cleaned, removed = purge_forbidden_existing_queue_rows(original)
+    without_authorized, owner_removed = purge_authorized_removals(original)
+    cleaned, queue_removed = purge_forbidden_existing_queue_rows(without_authorized)
+    removed = owner_removed + queue_removed
     if cleaned != original:
         playlist.write_text(cleaned, encoding="utf-8")
     print(
-        f"Discovery queue preflight: removed {len(removed)} prohibited, "
-        "out-of-scope or mismatched legacy queue row(s) before baseline snapshot."
+        "Discovery preflight: removed "
+        f"{len(owner_removed)} exact owner-authorized permanent-removal row(s) from all groups and "
+        f"{len(queue_removed)} prohibited, out-of-scope or mismatched legacy discovery-queue row(s) "
+        "before baseline snapshot."
     )
     for name in removed:
         print(f" - removed: {name}")
