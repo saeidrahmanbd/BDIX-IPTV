@@ -38,12 +38,12 @@ Automatically generated from the current playlist files and latest published rep
 
 | Metric | Master Playlist | International Playlist |
 |---|---:|---:|
-| Playlist entries / stream rows | 1,700 | 4,160 |
+| Playlist entries / stream rows | 2,087 | 4,160 |
 | Primary entries (excluding queues) | 999 | 2,360 |
 | Backup | 456 | 507 |
-| Review | 245 | 1,185 |
-| New Channels | 0 | 91 |
-| New Backups | 0 | 17 |
+| Review | 492 | 1,185 |
+| New Channels | 93 | 91 |
+| New Backups | 47 | 17 |
 
 ### Master Playlist EPG & quality snapshot
 
@@ -53,7 +53,7 @@ Automatically generated from the current playlist files and latest published rep
 | IDs with EPG mapping | 535/999 (53.6%) |
 | IDs with current/future programmes | 490/999 (49.0%) |
 | Local logo coverage | 99.9% |
-| Streams health-tested | 1,700 |
+| Streams health-tested | 1700 |
 | Stream health failures | 252 |
 | Pre-publish quality gate | PASS |
 | EPG publish freshness | PASS |
