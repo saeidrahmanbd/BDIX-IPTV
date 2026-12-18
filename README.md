@@ -34,7 +34,36 @@ Free M3U/M3U8 playlist references for compatible IPTV players, featuring Banglad
 <a id="repository-snapshot"></a>
 ## 📊 Live Repository Snapshot
 
-Statistics are regenerated automatically from the current playlist files and latest published reports.
+Automatically generated from the current playlist files and latest published reports. Playlist totals count M3U stream rows; primary entries exclude the four maintenance queues.
+
+| Metric | Master Playlist | International Playlist |
+|---|---:|---:|
+| Playlist entries / stream rows | 1,700 | 4,160 |
+| Primary entries (excluding queues) | 999 | 2,360 |
+| Backup | 456 | 507 |
+| Review | 245 | 1,185 |
+| New Channels | 0 | 91 |
+| New Backups | 0 | 17 |
+
+### Master Playlist EPG & quality snapshot
+
+| Metric | Latest reported value |
+|---|---:|
+| Channel IDs audited | 999 |
+| IDs with EPG mapping | 535/999 (53.6%) |
+| IDs with current/future programmes | 490/999 (49.0%) |
+| Local logo coverage | 99.9% |
+| Streams health-tested | 1,700 |
+| Stream health failures | 252 |
+| Pre-publish quality gate | PASS |
+| EPG publish freshness | PASS |
+| EPG report generated | 18 Dec 2026, 13:24 UTC |
+| EPG freshness checked | 18 Dec 2026, 13:24 UTC |
+| Update report generated | 18 Dec 2026, 13:33 UTC |
+
+[Update Report](reports/Update%20Report.md) · [EPG Coverage & Mapping](reports/epg-coverage.md) · [EPG Publish Freshness](reports/epg-publish-freshness.md) · [Stream Health](reports/stream-health.md)
+
+> Statistics are snapshots, not uptime guarantees. Stream availability can change at any time. EPG mapping means a source mapping exists; programme coverage means current/future schedule data was found. Neither guarantees that every player displays a guide.
 <!-- REPOSITORY_STATS:END -->
 
 ## 📋 Choose a playlist
