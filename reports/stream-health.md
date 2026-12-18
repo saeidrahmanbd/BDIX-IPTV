@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-12-18T14:39:58+00:00**
+Generated: **2026-12-18T15:42:54+00:00**
 Stream URL inventory SHA-256: **2e2863b2f34f0b46c22b380b89fc6f2d13f06a2b834b7fd037270d069735223e**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **2087**
-- Reachable: **1501**
-- Failed this check: **586**
+- Reachable: **1526**
+- Failed this check: **561**
 - Persistent failures (3+ consecutive): **77**
-- Intermittent failures: **509**
+- Intermittent failures: **484**
 - Primary tested: **999**
 - Backup tested: **456**
 - Review-queue entries tested: **632**
@@ -23,8 +23,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Only HTTP 404 and 410 count as definitive failures; all other HTTP statuses and network/authentication errors are inconclusive.
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
-- HTTP 404/410 (definitive): **109**
-- Inconclusive HTTP/network failure: **477**
+- HTTP 404/410 (definitive): **108**
+- Inconclusive HTTP/network failure: **453**
 
 ## Persistent Failures
 
@@ -110,68 +110,45 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 
 - **7S Music** — Backup — streak 0 days — HTTP 403
 - **9X Jalwa** — Backup — streak 0 days — HTTP 403
-- **9X Jalwa** — Backup — streak 0 days — HTTP 404
 - **Aakaash Aath** — Backup — streak 0 days — HTTP 403
 - **Amrita TV** — Backup — streak 0 days — HTTP 403
-- **Channel 9** — Backup — streak 2 days — HTTP 404
-- **DD National** — Backup — streak 0 days — Timeout
-- **DD Odia** — Backup — streak 0 days — Timeout
-- **DD Sports** — Backup — streak 0 days — Timeout
 - **Dangal 2** — Backup — streak 0 days — HTTP 403
-- **Desh Bangla TV** — Backup — streak 0 days — HTTP 404
 - **ESPN** — Backup — streak 0 days — HTTP 403
 - **Enterr10 Bangla** — Backup — streak 0 days — HTTP 403
+- **Global TV** — Backup — streak 0 days — HTTP 500
 - **Goldmines Bollywood** — Backup — streak 0 days — HTTP 403
-- **Jago News 24** — Backup — streak 0 days — HTTP 500
+- **Islamic TV** — Backup — streak 0 days — HTTP 500
 - **Kappa TV** — Backup — streak 0 days — HTTP 403
 - **Kerala Vision** — Backup — streak 0 days — HTTP 403
-- **Love Nature** — Backup — streak 0 days — Timeout
-- **Mahaa Max** — Backup — streak 0 days — Timeout
 - **Mazhavil Manorama** — Backup — streak 0 days — HTTP 403
 - **Mazhavil Manorama** — Backup — streak 0 days — HTTP 403
+- **My TV** — Backup — streak 0 days — HTTP 500
 - **Oli TV** — Backup — streak 0 days — HTTP 403
 - **Punjabi TV** — Backup — streak 0 days — HTTP 403
-- **RTV** — Backup — streak 0 days — HTTP 404
 - **Raj Musix Telugu** — Backup — streak 0 days — HTTP 403
-- **Rongeen TV** — Backup — streak 0 days — Timeout
 - **Sangeet Marathi** — Backup — streak 0 days — HTTP 403
 - **Shubh Cinema TV** — Backup — streak 0 days — HTTP 403
-- **The Movie Club** — Backup — streak 0 days — Timeout
-- **Ultimate TV** — Backup — streak 0 days — Timeout
-- **Zoom** — Backup — streak 0 days — Timeout
-- **Channel I** — Bangladesh — streak 0 days — HTTP 500
-- **Desh Bangla TV** — Bangladesh — streak 1 days — HTTP 404
-- **Desh TV** — Bangladesh — streak 0 days — HTTP 404
-- **NTV Europe** — Bangladesh — streak 0 days — HTTP 500
 - **Asianet Middle East** — Indian Entertainment — streak 0 days — HTTP 403
-- **DD Madhya Pradesh** — Indian Entertainment — streak 0 days — Timeout
 - **Fakt Marathi** — Indian Entertainment — streak 0 days — HTTP 403
 - **Kairali Arabia** — Indian Entertainment — streak 0 days — HTTP 403
-- **Pulari TV** — Indian Entertainment — streak 0 days — Timeout
-- **RK TV** — Indian Entertainment — streak 0 days — Timeout
 - **Siri Kannada** — Indian Entertainment — streak 0 days — HTTP 403
 - **Sun Surya** — Indian Entertainment — streak 0 days — HTTP 403
 - **Thanthi One** — Indian Entertainment — streak 0 days — HTTP 403
 - **Vissa TV** — Indian Entertainment — streak 0 days — HTTP 403
 - **Goldmines 2** — Indian Movies — streak 0 days — HTTP 403
 - **Goldmines Action** — Indian Movies — streak 0 days — HTTP 403
-- **JTV Classic** — Indian Movies — streak 0 days — Timeout
 - **MH One Movies** — Indian Movies — streak 0 days — HTTP 403
 - **Mahaa Max** — Indian Movies — streak 0 days — HTTP 403
 - **Periyar Vision** — Indian Movies — streak 0 days — HTTP 503
+- **Wayanad Vision Movies** — Indian Movies — streak 0 days — HTTP 404
 - **Andy Haryana** — Indian Music — streak 0 days — HTTP 403
-- **DS9 Music** — Indian Music — streak 0 days — Timeout
-- **Mastiii** — Indian Music — streak 0 days — Timeout
 - **Oli TV** — Indian Music — streak 0 days — HTTP 403
-- **Sana Plus** — Indian Music — streak 0 days — Timeout
 - **BBC World** — International — streak 3 days — HTTP 404
-- **Metaleitor TV** — International — streak 0 days — HTTP 403
 - **Sony Movies Latin America** — International — streak 0 days — HTTP 403
 - **Star Channel Latin America** — International — streak 0 days — HTTP 403
 - **Teleritmo** — International — streak 0 days — HTTP 403
 - **Warner Channel Mexico** — International — streak 0 days — HTTP 403
 - **Disney Channel** — Kids — streak 0 days — HTTP 403
-- **7S Music** — New Backups — streak 0 days — Timeout
 - **&flix HD (1080p)** — New Channels — streak 0 days — Timeout
 - **&pictures HD (1080p)** — New Channels — streak 0 days — Connection
 - **&prive HD (1080p)** — New Channels — streak 0 days — DNS
@@ -250,7 +227,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **8XM** — Review — streak 19 days — HTTP 404
 - **9X Jalwa (1080p)** — Review — streak 0 days — HTTP 503
 - **9X Jhakaas (1080p)** — Review — streak 0 days — HTTP 403
-- **9X Tashan** — Review — streak 0 days — HTTP 404
 - **9X Tashan (1080p)** — Review — streak 0 days — HTTP 403
 - **9XM (1080p)** — Review — streak 0 days — HTTP 403
 - **A Sports** — Review — streak 0 days — Timeout
@@ -325,9 +301,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **CC NET** — Review — streak 10 days — HTTP 404
 - **CCV** — Review — streak 11 days — HTTP 404
 - **CNN** — Review — streak 10 days — HTTP 404
-- **Captain (576p)** — Review — streak 0 days — Timeout
+- **Captain (576p)** — Review — streak 0 days — HTTP 404
 - **Cartoon Network** — Review — streak 0 days — Timeout
-- **Channel 1** — Review — streak 0 days — Timeout
 - **Channel 24** — Review — streak 0 days — Timeout
 - **Channel 24** — Review — streak 10 days — HTTP 404
 - **Channel 9 (1080p)** — Review — streak 0 days — HTTP 403
@@ -437,8 +412,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Global TV** — Review — streak 10 days — HTTP 404
 - **Golden Premier 2** — Review — streak 0 days — Timeout
 - **Goldmines (576p)** — Review — streak 0 days — HTTP 403
+- **Goldmines Movies** — Review — streak 0 days — HTTP 404
 - **Goldmines Movies (720p)** — Review — streak 0 days — Timeout
-- **Green Entertainment** — Review — streak 1 days — HTTP 404
 - **Green TV** — Review — streak 17 days — HTTP 404
 - **HBO 2** — Review — streak 3 days — HTTP 404
 - **Hindi Hits** — Review — streak 19 days — HTTP 404
@@ -459,7 +434,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **MTV (1080p)** — Review — streak 0 days — Timeout
 - **MTV (India) HD (720p)** — Review — streak 0 days — Connection
 - **MTV HD (1080p)** — Review — streak 0 days — Timeout
-- **MTV Local** — Review — streak 0 days — Timeout
 - **MY TV** — Review — streak 0 days — Timeout
 - **Maasranga TV** — Review — streak 0 days — Timeout
 - **Maasranga TV** — Review — streak 10 days — HTTP 404
@@ -507,7 +481,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Nexus TV** — Review — streak 1 days — HTTP 404
 - **Nick Bangla** — Review — streak 0 days — Timeout
 - **One Golf** — Review — streak 0 days — Timeout
-- **Only Music** — Review — streak 0 days — Timeout
+- **Only Music** — Review — streak 0 days — HTTP 404
 - **PK Sports** — Review — streak 0 days — DNS
 - **PTC Punjabi (720p)** — Review — streak 0 days — Timeout
 - **PTV Sports** — Review — streak 0 days — Timeout
@@ -530,6 +504,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Rupashi Bangla TV** — Review — streak 3 days — HTTP 404
 - **SA TV** — Review — streak 10 days — HTTP 404
 - **SAB TV** — Review — streak 0 days — Timeout
+- **Sangeet Bangla** — Review — streak 2 days — HTTP 404
 - **Sangeet Bhojpuri (1080p)** — Review — streak 0 days — Timeout
 - **Sangsad TV** — Review — streak 0 days — HTTP 403
 - **Shemaroo Filmi Gaane** — Review — streak 0 days — HTTP 403
@@ -605,7 +580,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Star Movies Select HD (1080p)** — Review — streak 0 days — Connection
 - **Star Movies Select HD (1080p)** — Review — streak 0 days — Timeout
 - **Star Movies Select HD (1080p)** — Review — streak 0 days — Timeout
-- **Star News** — Review — streak 0 days — Timeout
 - **Star Plus** — Review — streak 0 days — Timeout
 - **Star Pravah (576p)** — Review — streak 0 days — Connection
 - **Star Pravah HD (1080p)** — Review — streak 0 days — Timeout
@@ -634,12 +608,12 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **T Sports** — Review — streak 0 days — Timeout
 - **T Sports** — Review — streak 1 days — HTTP 404
 - **T Sports** — Review — streak 10 days — HTTP 404
-- **TLC** — Review — streak 0 days — HTTP 502
+- **TLC** — Review — streak 0 days — HTTP 403
 - **TV One Global** — Review — streak 0 days — Timeout
 - **Ten Cricket** — Review — streak 0 days — Timeout
 - **Ten Sports Pakistan** — Review — streak 0 days — Timeout
 - **Thanima** — Review — streak 14 days — HTTP 404
-- **Thanthi One (576p)** — Review — streak 0 days — Timeout
+- **Thanthi One (576p)** — Review — streak 0 days — HTTP 404
 - **Thanthi One (576p)** — Review — streak 0 days — Timeout
 - **Untold Stories of the E R** — Review — streak 11 days — HTTP 404
 - **Venus HD** — Review — streak 0 days — Timeout
@@ -693,7 +667,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **beIN SPORTS 2** — Review — streak 0 days — Timeout
 - **A Sports** — Sports — streak 1 days — HTTP 404
 - **Golf Channel Latin America** — Sports — streak 0 days — HTTP 403
-- **Tennis Channel 2** — Sports — streak 0 days — Timeout
+- **ON Sports** — Sports — streak 0 days — 200
+- **Sony Sports Ten 3** — Sports — streak 0 days — HTTP 404
 
 ## Near-Duplicate URL Families
 

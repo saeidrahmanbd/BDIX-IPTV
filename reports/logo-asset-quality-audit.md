@@ -1,17 +1,17 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-18T15:25:08+00:00**
+Generated: **2026-12-18T15:40:23+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **f84c4f9ac0a0dd6454775b8ffa8ff8c2d1274b960e6977a2b3a1b142671451f2**
+- IPTV-Playlist.m3u SHA-256: **fb5b3bdf1d5cac6496abff651a673e670bd83ed510d7f21ae3d10f5ec8cc853e**
 - International-Playlist.m3u SHA-256: **827af91bd33094f7266f045b76b557da53d9d25a46771e4886b045588c513cc7**
 
 ## Summary
 
-- Safe repairs applied this run: **11**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
@@ -25,17 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| anjan-1080p-not-24-7-822f82bb20bc839d58a1.png | PNG | PNG | 721×760 | 404×426 | downscaled, re-encoded/compressed |
-| asianet-movies-08eb319729fc1b491d34.png | PNG | PNG | 720×540 | 620×465 | downscaled, re-encoded/compressed |
-| b4u-movies-apac-247c3e0e14fdd112b1ef.png | PNG | PNG | 720×540 | 454×340 | downscaled, re-encoded/compressed |
-| dd-malayalam-850e9a6ef4363e21e8c8.png | PNG | PNG | 942×955 | 397×403 | downscaled, re-encoded/compressed |
-| enterr-10-rangeela-8380bfa472a03846386c.png | PNG | PNG | 468×449 | 338×324 | downscaled, re-encoded/compressed |
-| epic-tv-be1b5a906e758dc44934.png | PNG | PNG | 2000×1125 | 1024×576 | downscaled, re-encoded/compressed |
-| flowers-tv-330af4728db8da410b36.png | PNG | PNG | 720×540 | 720×540 | re-encoded/compressed |
-| grit-xtra-90046628306ca700db13.png | PNG | PNG | 1500×1000 | 1024×683 | downscaled, re-encoded/compressed |
-| j-movie-8aed829753036ce7c511.png | PNG | PNG | 2000×1125 | 514×289 | downscaled, re-encoded/compressed |
-| rev-n-action-49fb5573250bfb9d6c65.png | PNG | PNG | 1044×725 | 803×558 | downscaled, re-encoded/compressed |
-| starplus-hd-1080i-613d06717c122f855ffd.png | PNG | PNG | 720×540 | 648×486 | downscaled, re-encoded/compressed |
+| — | — | — | — | — | none |
 
 ## Remaining extension mismatches
 
