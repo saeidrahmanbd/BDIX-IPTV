@@ -796,38 +796,43 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         ]
         self.assertEqual(groups, ["Bangladesh", "Backup", "New Channels", "New Backups", "Review"])
 
-    def test_final_iptv_validation_allows_explicitly_tagged_unverified_backup_review_hold(self):
+    def test_final_iptv_validation_allows_each_explicit_discovery_review_hold(self):
         import os
         import tempfile
         import validate_discovery_run as validation
 
-        with tempfile.TemporaryDirectory() as directory:
-            root = Path(directory)
-            playlist = root / "IPTV-Playlist.m3u"
-            baseline = root / "baseline.m3u"
-            report = root / "report.md"
-            registry = ["Bangladesh", "New Channels", "New Backups", "Backup", "Review"]
-            content = (
-                "#EXTM3U\n"
-                "#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(registry) + "\n"
-                '#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-country="IN" x-discovery-hold-reason="unverified-backup-stream" group-title="Review" tvg-name="Travelxp",Travelxp\n'
-                "https://example.org/travelxp.m3u8\n"
-            )
-            playlist.write_text(content, encoding="utf-8")
-            baseline.write_text("#EXTM3U\n", encoding="utf-8")
-            report.write_text("# Report\n", encoding="utf-8")
-            previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
-            os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
-            try:
-                validation.final_mode(str(playlist), str(report), str(baseline), "iptv")
-            finally:
-                if previous is None:
-                    os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
-                else:
-                    os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
-            final_report = report.read_text(encoding="utf-8")
-            self.assertIn("- Validation status: PASS", final_report)
-            self.assertIn("New candidates outside New Channels/New Backups or approved Review holds: 0", final_report)
+        registry = ["Bangladesh", "New Channels", "New Backups", "Backup", "Review"]
+        for index, hold_reason in enumerate((
+            "unverified-backup-stream",
+            "unverified-special-primary",
+            "unrepresented-new-channel-alternate",
+        )):
+            with self.subTest(hold_reason=hold_reason), tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                playlist = root / "IPTV-Playlist.m3u"
+                baseline = root / "baseline.m3u"
+                report = root / "report.md"
+                content = (
+                    "#EXTM3U\\n"
+                    "#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(registry) + "\\n"
+                    f'#EXTINF:-1 tvg-id="Held{index}.bd" tvg-country="BD" x-discovery-hold-reason="{hold_reason}" group-title="Review" tvg-name="Held {index}",Held {index}\\n'
+                    f"https://example.org/held-{index}.m3u8\\n"
+                )
+                playlist.write_text(content, encoding="utf-8")
+                baseline.write_text("#EXTM3U\\n", encoding="utf-8")
+                report.write_text("# Report\\n", encoding="utf-8")
+                previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
+                os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
+                try:
+                    validation.final_mode(str(playlist), str(report), str(baseline), "iptv")
+                finally:
+                    if previous is None:
+                        os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
+                    else:
+                        os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
+                final_report = report.read_text(encoding="utf-8")
+                self.assertIn("- Validation status: PASS", final_report)
+                self.assertIn("New candidates outside New Channels/New Backups or approved Review holds: 0", final_report)
 
     def test_parser_skips_vlc_and_kodi_directives_before_media_url(self):
         text = (
