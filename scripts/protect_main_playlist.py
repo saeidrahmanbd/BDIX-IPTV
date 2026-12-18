@@ -177,7 +177,12 @@ def verify(playlist: Path, state: Path):
             from discover_bd_in_new_queues import purge_forbidden_existing_queue_rows
             one_row = "#EXTM3U\n" + info + "\n" + str(row.get("url", "")) + "\n"
             _, removed = purge_forbidden_existing_queue_rows(one_row)
-            if removed:
+            # A policy-invalid row is an authorized deletion only when its
+            # URL actually disappears. If the same stream is migrated to a
+            # permitted group, keep it in the baseline so exact migration
+            # rules—not deletion exceptions—must authorize that move.
+            url_still_present = any(str(current.get("url", "")) == str(row.get("url", "")) for current in after)
+            if removed and not url_still_present:
                 allowed_indexes.add(index)
 
     expected_rows = [row for index, row in enumerate(before) if index not in allowed_indexes]
