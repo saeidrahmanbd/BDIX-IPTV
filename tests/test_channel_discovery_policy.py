@@ -894,7 +894,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         # GitHub Pages and raw.githubusercontent.com may host unrelated
         # repositories under one hostname; assert independent collections,
         # not a brittle count of DNS hostnames.
-        self.assertEqual(len(SOURCES), 39)
+        self.assertEqual(len(SOURCES), 44)
         self.assertGreaterEqual(len({url.split("/")[3] for url in urls if "github.io/" in url}), 1)
         self.assertGreaterEqual(sum("raw.githubusercontent.com/" in url for url in urls), 3)
         self.assertTrue(any("nexonic-technologies.github.io" in url for url in urls))
@@ -920,6 +920,32 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertTrue(any(country == "India" for country, _ in SOURCES))
         self.assertTrue(any(country == "Pakistan" for country, _ in SOURCES))
         self.assertTrue(any(country == "South Asia" for country, _ in SOURCES))
+        self.assertIn(("South Asia", "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u"), SOURCES)
+        self.assertIn(("Bangladesh", "https://raw.githubusercontent.com/Mrbotrx/BDXI_KB/main/playlists/Bangladesh.m3u8"), SOURCES)
+        self.assertIn(("India", "https://raw.githubusercontent.com/Mrbotrx/BDXI_KB/main/playlists/India.m3u8"), SOURCES)
+        self.assertIn(("South Asia", "https://raw.githubusercontent.com/Mrbotrx/BD-OTT-PLAYLIST/main/india/India_vip.m3u"), SOURCES)
+        self.assertIn(("South Asia", "https://raw.githubusercontent.com/tunnabri-ops/BDIX-IPTV/main/bdix/playlist.m3u"), SOURCES)
+
+    def test_parser_preserves_only_safe_source_player_headers(self):
+        sample = (
+            '#EXTM3U\\n'
+            '#EXTINF:-1 tvg-id="Sample.bd" tvg-name="Sample TV",Sample TV\\n'
+            '#EXTVLCOPT:http-referrer=https://origin.example/player/\\n'
+            '#EXTVLCOPT:http-origin=https://origin.example\\n'
+            '#EXTVLCOPT:http-user-agent=ExamplePlayer/1.0\\n'
+            '#EXTVLCOPT:http-cookie=session=secret\\n'
+            '#KODIPROP:inputstream.adaptive.license_key=secret\\n'
+            'https://stream.example/live/index.m3u8\\n'
+        )
+        rows = parse(sample)
+        self.assertEqual(len(rows), 1)
+        options = rows[0][0].get("_discovery-player-options")
+        self.assertEqual(options, [
+            "#EXTVLCOPT:http-referrer=https://origin.example/player/",
+            "#EXTVLCOPT:http-origin=https://origin.example",
+            "#EXTVLCOPT:http-user-agent=ExamplePlayer/1.0",
+        ])
+        self.assertNotIn("secret", " ".join(options))
 
     def test_supplemental_south_asia_feeds_are_used_without_trusting_feed_country(self):
         self.assertIn(("South Asia", "https://iptv-org.github.io/iptv/regions/sas.m3u"), SOURCES)
