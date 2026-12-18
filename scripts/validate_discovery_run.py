@@ -841,7 +841,11 @@ def final_mode(playlist, report, baseline, mode):
             if entry["group"].casefold() not in {"new channels", "new backup", "new backups"}
             and not (
                 entry["group"].casefold() == "review"
-                and entry["attrs"].get("x-discovery-hold-reason") == "unverified-backup-stream"
+                and entry["attrs"].get("x-discovery-hold-reason") in {
+                    "unverified-backup-stream",
+                    "unverified-special-primary",
+                    "unrepresented-new-channel-alternate",
+                }
             )
         ]
         if wrong_queue:
