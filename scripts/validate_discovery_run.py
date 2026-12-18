@@ -575,7 +575,7 @@ def probe_mode(playlist, report, baseline, mode):
     for e in probe_targets:
         status, reason = results[e["start"]]
         counts[f"stream status: {status}"] += 1
-        host = (urlparse(e["url"]).hostname or "unknown-host").casefold()
+        host = (urllib.parse.urlparse(e["url"]).hostname or "unknown-host").casefold()
         probe_host_status[(host, status)] += 1
         if len(probe_host_examples[(host, status)]) < 3:
             probe_host_examples[(host, status)].append(e["name"])
