@@ -1471,6 +1471,15 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         iptv_workflow = (root / ".github" / "workflows" / "new-channel-discovery.yml").read_text(encoding="utf-8")
         international_workflow = (root / ".github" / "workflows" / "international-channel-discovery.yml").read_text(encoding="utf-8")
         health_workflow = (root / ".github" / "workflows" / "international-stream-health.yml").read_text(encoding="utf-8")
+        cleanup_script = (root / "scripts" / "cleanup_discovery_queues.py").read_text(encoding="utf-8")
+        cleanup_command = "python scripts/cleanup_discovery_queues.py IPTV-Playlist.m3u"
+        self.assertIn("purge_forbidden_existing_queue_rows", cleanup_script)
+        self.assertIn(cleanup_command, iptv_workflow)
+        self.assertLess(
+            iptv_workflow.index(cleanup_command),
+            iptv_workflow.index("- name: Snapshot playlist before discovery"),
+            "Prohibited legacy queue cleanup must finish before the protected baseline is captured.",
+        )
         self.assertIn("original, purged_existing = purge_forbidden_existing_queue_rows(original)", iptv)
         self.assertIn("only prohibited discovery-queue rows", iptv)
         self.assertNotIn("original, moved_to_channels, moved_to_backups", iptv)

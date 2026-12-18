@@ -29,6 +29,7 @@ on:
       - 'tests/test_main_playlist_group_order.py'
       - 'tests/test_iptv_group_order.py'
       - 'scripts/discover_bd_in_new_queues.py'
+      - 'scripts/cleanup_discovery_queues.py'
       - 'scripts/run_bd_discovery_with_policy.py'
       - 'scripts/validate_discovery_run.py'
       - 'scripts/stream_url_identity.py'
@@ -100,6 +101,8 @@ jobs:
       # authorize one controlled recovery after an earlier same-day attempt completes.
       - name: Normalize permanent IPTV group blocks before discovery
         run: python scripts/iptv_group_order.py --normalize
+      - name: Clean prohibited legacy discovery queue rows before protected baseline
+        run: python scripts/cleanup_discovery_queues.py IPTV-Playlist.m3u
       - name: Snapshot playlist before discovery
         run: |
           cp IPTV-Playlist.m3u /tmp/IPTV-Playlist.before.m3u
