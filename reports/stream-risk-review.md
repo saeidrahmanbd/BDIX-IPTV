@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-12-18T01:34:34+00:00**
+Generated: **2026-12-18T02:34:24+00:00**
 IPTV-Playlist.m3u SHA-256: **cabd3a959a0f9bb0643a7313bb583eb731c7910f67553aaaf199bac7e2acbc0c**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1700 |
-| Reachable | 1445 |
-| Failed this check | 255 |
+| Reachable | 1405 |
+| Failed this check | 295 |
 | Persistent failures (3+ consecutive) | 77 |
 
 ### Persistent failures
@@ -96,7 +96,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **PTV Sports** — Review — consecutive failed days: **5** — HTTP 404
 - **RTV** — Review — consecutive failed days: **10** — HTTP 404
 - **Real Madrid TV** — Review — consecutive failed days: **8** — HTTP 404
-- **Rupashi Bangla TV** — Review — consecutive failed days: **3** — HTTP 404
+- **Rupashi Bangla TV** — Review — consecutive failed days: **3** — Timeout
 - **SA TV** — Review — consecutive failed days: **10** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **10** — HTTP 404
 - **Star Sports 2** — Review — consecutive failed days: **10** — HTTP 404
