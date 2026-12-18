@@ -64,11 +64,7 @@ SOURCES = (
     ("South Asia", "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u"),
     ("South Asia", "https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/main_working.m3u"),
     ("South Asia", "https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/extended_working.m3u"),
-    # Category indexes recover eligible channels omitted from country/language
-    # lists; the same strict BD/IN/PK identity, genre, denylist and probe gates apply.
-    ("South Asia", "https://dibya-jyoti-main.github.io/iptv-playlists/playlists/categories/movies.m3u"),
-    ("South Asia", "https://dibya-jyoti-main.github.io/iptv-playlists/playlists/categories/music.m3u"),
-    ("South Asia", "https://dibya-jyoti-main.github.io/iptv-playlists/playlists/categories/entertainment.m3u"),
+    ("South Asia", "https://raw.githubusercontent.com/SC-MX02/IPTV-BD/main/all_tv_playlist.m3u"),
 )
 BAD_WORDS = {
     "vod", "catchup", "catch-up", "test", "demo", "proxy", "proxied",
@@ -1132,7 +1128,7 @@ def main() -> int:
     report = [
         "# IPTV Channel Discovery", "",
         f"Generated: **{datetime.now(BD_TZ).isoformat(timespec='seconds')}** (Asia/Dhaka)", "",
-        "- Sources: 16 iptv-org country/regional/language feeds plus independent Nexonic IPTV country/verified feeds, Free-TV global playlist, and gnaidu05 India active/full playlists (23 configured feeds total).",
+        f"- Sources: {len(SOURCES)} independent country, regional, language, and curated playlist feeds. Supplemental sources are candidate indexes only; country and genre policy is revalidated per channel.",
         "- **Country feeds are primary; supplemental region/language feeds are candidate discovery indexes only. Every supplemental candidate must independently resolve to BD, IN or PK from channel ID or tvg-country.**",
         "- Bangladesh channels of all genres are eligible. Indian and Pakistani candidates must meet the existing positive genre gate and exclusions; no prohibited category is relaxed.",
         "- Existing playlist rows are preserved except exact identities on the permanent owner denylist, which are removed from review queues during discovery.",
