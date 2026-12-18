@@ -157,6 +157,9 @@ def verify(playlist: Path, state: Path):
     # Exact, owner-authorized removals from discovery queues are allowed only
     # when the stored name/IDs/group and URL match the central removal policy.
     for index, row in enumerate(before):
+        group = str(row.get("group", "")).strip()
+        if group not in DISCOVERY_GROUPS | {"Review"}:
+            continue
         identifiers = sorted(str(value) for value in row.get("ids", []) if value)
         id_attrs = " ".join(
             f'{key}="{identifiers[i]}"'
@@ -165,13 +168,13 @@ def verify(playlist: Path, state: Path):
         )
         info = str(row.get("info") or (
             f'#EXTINF:-1 {id_attrs} tvg-name="{row.get("name", "")}" '
-            f'group-title="{row.get("group", "")}",{row.get("name", "")}'
+            f'group-title="{group}",{row.get("name", "")}'
         ))
         if is_authorized_removal(info, str(row.get("url", ""))):
             allowed_indexes.add(index)
             continue
 
-        if str(row.get("group", "")).strip() in DISCOVERY_GROUPS:
+        if group in DISCOVERY_GROUPS:
             # Reuse the discovery writer's exact policy to distinguish a
             # prohibited queue cleanup from accidental candidate loss.
             from discover_bd_in_new_queues import purge_forbidden_existing_queue_rows
