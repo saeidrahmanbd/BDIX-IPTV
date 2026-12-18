@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-12-18T20:46:59+06:00** (Asia/Dhaka)
+Generated: **2026-12-18T21:08:47+06:00** (Asia/Dhaka)
 
 - Sources: 27 independent country, regional, language, and curated playlist feeds. Supplemental sources are candidate indexes only; country and genre policy is revalidated per channel.
 - **Country feeds are primary; supplemental region/language feeds are candidate discovery indexes only. Every supplemental candidate must independently resolve to BD, IN or PK from channel ID or tvg-country.**
@@ -363,7 +363,7 @@ Generated: **2026-12-18T20:46:59+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-12-18T20:47:15+06:00
+- Run timestamp: 2026-12-18T21:10:28+06:00
 - Mode: iptv
 - New discovery entries probed: 110
 - Verified live media responses: 0
@@ -382,110 +382,110 @@ Generated: **2026-12-18T20:46:59+06:00** (Asia/Dhaka)
 - Candidates retained without authentic local logos (no placeholder used): 0
 
 ### Stream probe details
-- Removed newly discovered MAASRANGA HD from New Channels — HTTP 404.
-- Removed newly discovered Asianet Plus (1080p) from New Channels — HTTP 404.
-- Removed newly discovered Dabangg (576p) from New Channels — HTTP 404.
-- Removed newly discovered Dhamaka Movies B4U (576p) from New Channels — HTTP 404.
-- Removed newly discovered Ishara TV (1080p) from New Channels — HTTP 404.
-- Removed newly discovered Jaya Plus (576p) from New Channels — HTTP 404.
-- Removed newly discovered Magnificent Movies Network from New Channels — HTTP 404.
-- Removed newly discovered MK Tunes (720p) [Not 24/7] from New Channels — HTTP 404.
-- Removed newly discovered MK TV (720p) [Not 24/7] from New Channels — HTTP 404.
-- Removed newly discovered MoviePlex (576p) from New Channels — HTTP 404.
-- Removed newly discovered NH BollyGold (1080p) from New Channels — HTTP 404.
-- Removed newly discovered Public TV (720p) from New Channels — HTTP 404.
-- Removed newly discovered Punjabi Beats HD (720p) from New Channels — HTTP 404.
-- Removed newly discovered RC Music (720p) from New Channels — HTTP 404.
-- Removed newly discovered ShowBox from New Channels — HTTP 404.
-- Removed newly discovered Tamil Entertainment Television (1080p) from New Channels — HTTP 404.
-- Removed newly discovered TMZ from New Channels — HTTP 404.
-- Removed newly discovered Wanted: Dead or Alive from New Channels — HTTP 404.
-- Removed newly discovered Ananda TV (1080p) from New Backups — HTTP 404.
-- Removed newly discovered Asian TV (720p) from New Backups — HTTP 404.
-- Removed newly discovered Bangla TV (720p) from New Backups — HTTP 404.
-- Removed newly discovered Bijoy TV (720p) from New Backups — HTTP 404.
-- Removed newly discovered Boishakhi TV (720p) from New Backups — HTTP 404.
-- Removed newly discovered BTV Chattogram (1080p) from New Backups — HTTP 404.
-- Removed newly discovered BTV News (720p) from New Backups — HTTP 404.
-- Removed newly discovered Desh TV (1080p) from New Backups — HTTP 404.
-- Removed newly discovered Duronto TV (720p) from New Backups — HTTP 404.
-- Removed newly discovered Ekushey TV (720p) from New Backups — HTTP 404.
-- Removed newly discovered Global TV (720p) from New Backups — HTTP 404.
-- Removed newly discovered Independent TV (1080p) from New Backups — HTTP 404.
-- Removed newly discovered Jamuna TV (1080p) from New Backups — HTTP 404.
-- Removed newly discovered Mohona TV (1080p) from New Backups — HTTP 404.
-- Removed newly discovered My TV (720p) from New Backups — HTTP 404.
-- Removed newly discovered News 24 (1080p) from New Backups — HTTP 404.
-- Removed newly discovered RTV (1080p) from New Backups — HTTP 404.
-- Removed newly discovered Sangsad TV (1080p) from New Backups — HTTP 404.
-- Removed newly discovered SA TV (720p) from New Backups — HTTP 404.
-- Removed newly discovered Somoy News TV (1080p) from New Backups — HTTP 404.
-- Removed newly discovered T Sports (1080p) from New Backups — HTTP 404.
-- Removed newly discovered T Sports (720p) from New Backups — HTTP 404.
-- Removed newly discovered Aakaash Aath (720p) from New Backups — HTTP 404.
-- Removed newly discovered Aamar Bangla (720p) from New Backups — HTTP 404.
-- Removed newly discovered All Time Movies (576p) from New Backups — HTTP 404.
-- Removed newly discovered All Time Movies (576p) from New Backups — HTTP 404.
-- Removed newly discovered All Time Movies (576p) from New Backups — HTTP 404.
-- Removed newly discovered Anmol TV (720p) from New Backups — HTTP 404.
-- Removed newly discovered Anmol TV (576p) from New Backups — HTTP 404.
-- Removed newly discovered Asianet Middle East (576p) from New Backups — HTTP 404.
-- Removed newly discovered Asianet Movies HD (720p) from New Backups — HTTP 404.
-- Removed newly discovered B4U Movies from New Backups — HTTP 404.
-- Removed newly discovered B4U Music (576p) from New Backups — HTTP 404.
-- Removed newly discovered Bhojpuri Cinema from New Backups — HTTP 404.
-- Removed newly discovered Brio TV (576p) from New Backups — HTTP 404.
-- Removed newly discovered DD National SD (576p) from New Backups — HTTP 404.
-- Removed newly discovered Dhoom Music (720p) from New Backups — HTTP 404.
-- Removed newly discovered E 24 (576p) from New Backups — HTTP 404.
-- Removed newly discovered ETV Music (1080p) from New Backups — HTTP 404.
-- Removed newly discovered ETV Telugu HD (1080p) from New Backups — HTTP 404.
-- Removed newly discovered Fakt Marathi (720p) [Not 24/7] from New Backups — HTTP 404.
-- Removed newly discovered Geo Kahani (360p) from New Backups — HTTP 404.
-- Removed newly discovered Goldmines (576p) from New Backups — HTTP 404.
-- Removed newly discovered Goldmines 2 (576p) from New Backups — HTTP 404.
-- Removed newly discovered Hi Dost! (720p) from New Backups — HTTP 404.
-- Removed newly discovered Insync (576p) from New Backups — HTTP 404.
-- Removed newly discovered Kairali We (576p) from New Backups — HTTP 404.
-- Removed newly discovered Kerala Vision (576p) from New Backups — HTTP 404.
-- Removed newly discovered Khushboo Bangla (720p) from New Backups — HTTP 404.
-- Removed newly discovered Maha Movie (576p) from New Backups — HTTP 404.
-- Removed newly discovered Maha Punjabi from New Backups — HTTP 404.
-- Removed newly discovered Maha Punjabi (576p) from New Backups — HTTP 404.
-- Removed newly discovered Manoranjan Grand (720p) from New Backups — HTTP 404.
-- Removed newly discovered Manoranjan Movies (720p) from New Backups — HTTP 404.
-- Removed newly discovered Manoranjan Prime from New Backups — HTTP 404.
-- Removed newly discovered Manoranjan TV (720p) from New Backups — HTTP 404.
-- Removed newly discovered Mh 1 Music (576p) from New Backups — HTTP 404.
-- Removed newly discovered MH One Dil Se (576p) from New Backups — HTTP 404.
-- Removed newly discovered MH One Movies (576p) from New Backups — HTTP 404.
-- Removed newly discovered MK Six (720p) [Not 24/7] from New Backups — HTTP 404.
-- Removed newly discovered Movieplex (576p) from New Backups — HTTP 404.
-- Removed newly discovered MoviePlex (576p) from New Backups — HTTP 404.
-- Removed newly discovered Music India (720p) [Not 24/7] from New Backups — HTTP 404.
-- Removed newly discovered Orange Bangla TV (720p) from New Backups — HTTP 404.
-- Removed newly discovered Oscar Movies Bhojpuri (720p) from New Backups — HTTP 404.
-- Removed newly discovered Pasand TV (576p) from New Backups — HTTP 404.
-- Removed newly discovered Peppers TV (751p) from New Backups — HTTP 404.
-- Removed newly discovered Polimer TV (720p) from New Backups — HTTP 404.
-- Removed newly discovered PTC Chakde (720p) from New Backups — HTTP 404.
-- Removed newly discovered PTC Music from New Backups — HTTP 404.
-- Removed newly discovered Public Movies (576p) from New Backups — HTTP 404.
-- Removed newly discovered Public Music (720p) [Not 24/7] from New Backups — HTTP 404.
-- Removed newly discovered Punjabi Beats HD (576p) from New Backups — HTTP 404.
-- Removed newly discovered Raj Musix Kannada (576p) from New Backups — HTTP 404.
-- Removed newly discovered Raj Musix Malayalam (576p) from New Backups — HTTP 404.
-- Removed newly discovered Raj Musix Telugu (720p) from New Backups — HTTP 404.
-- Removed newly discovered RC Music (720p) from New Backups — HTTP 404.
-- Removed newly discovered Rupasi Bangla (720p) from New Backups — HTTP 404.
-- Removed newly discovered Sangeet Bangla (720p) from New Backups — HTTP 404.
-- Removed newly discovered Sangeet Marathi (720p) from New Backups — HTTP 404.
-- Removed newly discovered Shemaroo TV (720p) from New Backups — HTTP 404.
-- Removed newly discovered Sony SAB (720p) from New Backups — HTTP 404.
+- Removed newly discovered MAASRANGA HD from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Asianet Plus (1080p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Dabangg (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Dhamaka Movies B4U (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Ishara TV (1080p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Jaya Plus (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Magnificent Movies Network from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered MK Tunes (720p) [Not 24/7] from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered MK TV (720p) [Not 24/7] from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered MoviePlex (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered NH BollyGold (1080p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Public TV (720p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Punjabi Beats HD (720p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered RC Music (720p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered ShowBox from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Tamil Entertainment Television (1080p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered TMZ from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Wanted: Dead or Alive from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Ananda TV (1080p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Asian TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Bangla TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Bijoy TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Boishakhi TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered BTV Chattogram (1080p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered BTV News (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Desh TV (1080p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Duronto TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Ekushey TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Global TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Independent TV (1080p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Jamuna TV (1080p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Mohona TV (1080p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered My TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered News 24 (1080p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered RTV (1080p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Sangsad TV (1080p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered SA TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Somoy News TV (1080p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered T Sports (1080p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered T Sports (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Aakaash Aath (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Aamar Bangla (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered All Time Movies (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered All Time Movies (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered All Time Movies (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Anmol TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Anmol TV (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Asianet Middle East (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Asianet Movies HD (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered B4U Movies from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered B4U Music (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Bhojpuri Cinema from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Brio TV (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered DD National SD (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Dhoom Music (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered E 24 (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered ETV Music (1080p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered ETV Telugu HD (1080p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Fakt Marathi (720p) [Not 24/7] from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Geo Kahani (360p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Goldmines (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Goldmines 2 (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Hi Dost! (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Insync (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Kairali We (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Kerala Vision (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Khushboo Bangla (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Maha Movie (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Maha Punjabi from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Maha Punjabi (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Manoranjan Grand (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Manoranjan Movies (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Manoranjan Prime from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Manoranjan TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Mh 1 Music (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered MH One Dil Se (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered MH One Movies (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered MK Six (720p) [Not 24/7] from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Movieplex (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered MoviePlex (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Music India (720p) [Not 24/7] from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Orange Bangla TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Oscar Movies Bhojpuri (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Pasand TV (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Peppers TV (751p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Polimer TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered PTC Chakde (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered PTC Music from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Public Movies (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Public Music (720p) [Not 24/7] from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Punjabi Beats HD (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Raj Musix Kannada (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Raj Musix Malayalam (576p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Raj Musix Telugu (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered RC Music (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Rupasi Bangla (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Sangeet Bangla (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Sangeet Marathi (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Shemaroo TV (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Sony SAB (720p) from New Backups — HTTP 404 confirmed by 3 independent attempts.
 
 ## Final validation
 
-- Run timestamp: 2026-12-18T20:47:15+06:00
+- Run timestamp: 2026-12-18T21:10:29+06:00
 - Validation status: PASS
 - New manual-review candidates retained: 0
 - New malformed EXTINF/URL pairs: 0
