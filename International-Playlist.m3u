@@ -1532,8 +1532,6 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="Zingabad.in@SD" tvg-language="hin" channel-id="Zingabad.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zingabad-d05910f0bb.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Zingabad",Zingabad
 https://stream.ottlive.co.in/zingabad/index.m3u8
-#EXTINF:-1 tvg-id="ZodiakTV.in@SD" tvg-language="und" channel-id="ZodiakTV.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zodiak-tv.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Zodiak TV",Zodiak TV
-https://ranacable.duckdns.org/ZodiakTv/index.m3u8
 #EXTINF:-1 tvg-id="Zoom.in" channel-id="Zoom.in" tvg-language="hin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Zoom",Zoom
 http://138.121.15.230:9002/ZOOM/index.m3u8
 #EXTINF:-1 tvg-id="CMalayalamTV.ca@SD" channel-id="CMalayalamTV.ca@SD" tvg-language="mal" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/c-malayalam-tv-1080p-3b1c6293f5.png" tvg-country="CA" group-title="Indian Entertainment" tvg-name="C Malayalam TV",C Malayalam TV
@@ -5416,8 +5414,6 @@ http://103.185.24.134:3001/NICK/index.m3u8
 http://41.205.93.154/NICKTOONS/index.m3u8
 #EXTINF:-1 tvg-id="NikiJunior.ua@SD" tvg-language="und" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/niki-junior-6ace81a2d5.png" tvg-country="UA" group-title="Review" tvg-name="Niki Junior" channel-id="NikiJunior.ua@SD",Niki Junior
 http://stream.mcquack.net/262/index.m3u8
-#EXTINF:-1 tvg-id="NMMediaChannelHD.in@SD" channel-id="NMMediaChannelHD.in@SD" tvg-language="hin" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nm-media-channel-adf4a8ecc0dbe61589c3.png" tvg-country="IN" group-title="Review" tvg-name="NM Media Channel",NM Media Channel
-https://live.skystream.in/live/newmedia2924/index.m3u8
 #EXTINF:-1 tvg-id="NosTVBonaire2.bq" channel-id="NosTVBonaire2.bq" tvg-language="pap;nld" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nostv-bonaire-2-b330cf944d.png" tvg-country="BQ" group-title="Review" tvg-name="NosTV Bonaire 2",NosTV Bonaire 2
 https://stream2.nostvbonaire.com/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="NRBTV.ca" channel-id="NRBTV.ca" tvg-language="ben" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nrb-tv.png" tvg-country="CA" group-title="Review" tvg-name="NRB TV",NRB TV
