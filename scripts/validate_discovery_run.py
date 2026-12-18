@@ -606,6 +606,27 @@ def probe_mode(playlist, report, baseline, mode):
             1 for e in probe_targets
             if e["start"] in verified_starts and e["group"].casefold() in {"new backup", "new backups"}
         )
+    # If a newly discovered primary stream is definitively dead, its surviving
+    # alternate must not remain an orphan New Backups row. Promote the first
+    # verified alternate to New Channels; subsequent alternates can then refer
+    # to that surviving first-time identity. Existing primary rows are untouched.
+    if mode == "iptv":
+        excluded_groups = {"new channels", "new backup", "new backups", "backup", "backups", "review", "not playing", "adult", "test"}
+        represented_keys = set()
+        for entry in entries:
+            if entry["start"] in remove_starts:
+                continue
+            if entry["group"].casefold() not in excluded_groups:
+                represented_keys.update(bd_discovery.channel_identity_keys(entry["attrs"], entry["name"]))
+        for entry in entries:
+            if entry["start"] in remove_starts or entry["group"].casefold() not in {"new backup", "new backups"}:
+                continue
+            keys = bd_discovery.channel_identity_keys(entry["attrs"], entry["name"])
+            if keys and not (keys & represented_keys):
+                updated = update_lines.get(entry["start"], entry["extinf"])
+                update_lines[entry["start"]] = discovery.set_attr(updated, "group-title", "New Channels")
+                represented_keys.update(keys)
+
     remove_indices = set()
     by_start = {e["start"]: e for e in entries}
     review_hold_blocks = []
@@ -779,8 +800,7 @@ def final_mode(playlist, report, baseline, mode):
 
         represented = [
             identity_keys(entry) for entry in entries
-            if entry["group"].casefold() not in queue_groups
-            and entry["group"].casefold() not in {"review", "backup", "backups", "adult"}
+            if entry["group"].casefold() not in {"review", "backup", "backups", "adult"}
             and identity_keys(entry)
         ]
         new_channel_rows = [
