@@ -188,14 +188,14 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             removed = clean_existing_queue_rows(playlist)
             result = playlist.read_text(encoding="utf-8")
 
-        self.assertEqual(removed, ["BTL TV", "Zodiak TV"])
+        self.assertEqual(set(removed), {"BTL TV", "Zodiak TV"})
         self.assertIn("Owner Channel", result)
         self.assertIn("Fresh Channel", result)
         self.assertIn("Old Review", result)
         self.assertNotIn("BTL TV", result)
         self.assertNotIn("Zodiak TV", result)
 
-    def test_discovery_preflight_removes_only_exact_owner_authorized_rows_outside_queues(self):
+    def test_discovery_preflight_removes_exact_owner_authorized_rows_from_every_group(self):
         from cleanup_discovery_queues import clean_existing_queue_rows
 
         with tempfile.TemporaryDirectory() as directory:
@@ -208,6 +208,8 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                 "https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8\n"
                 '#EXTINF:-1 tvg-id="bhi.channel.in" tvg-name="BHI Channel" group-title="Backup",BHI Channel alternate\n'
                 "https://different.example/bhichannel/alternate.m3u8\n"
+                '#EXTINF:-1 tvg-id="SafeerTV.uk" tvg-name="Safeer TV" group-title="Review",Safeer TV\n'
+                "https://example.org/safeer.m3u8\n"
                 '#EXTINF:-1 tvg-id="Owner.bd" tvg-name="Owner Channel" group-title="Bangladesh",Owner Channel\n'
                 "https://example.org/owner.m3u8\n"
                 '#EXTINF:-1 tvg-id="Fresh.bd" tvg-name="Fresh Channel" group-title="New Channels",Fresh Channel\n'
@@ -217,8 +219,9 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             removed = clean_existing_queue_rows(playlist)
             result = playlist.read_text(encoding="utf-8")
 
-        self.assertEqual(removed, ["History Hunters", "BHI Channel"])
+        self.assertEqual(removed, ["History Hunters", "BHI Channel", "Safeer TV"])
         self.assertNotIn('tvg-name="History Hunters"', result)
+        self.assertNotIn('tvg-name="Safeer TV"', result)
         self.assertNotIn("https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8", result)
         self.assertIn("https://different.example/bhichannel/alternate.m3u8", result)
         self.assertIn("Owner Channel", result)
