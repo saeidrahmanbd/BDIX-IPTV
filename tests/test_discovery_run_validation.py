@@ -239,7 +239,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 for line in current.splitlines() if line.startswith("#EXTINF:")
             ]
             self.assertEqual(groups, ["New Channels", "New Backups"])
-            self.assertIn("duplicate primary candidates reclassified as alternate streams: 1", report.read_text(encoding="utf-8"))
+            self.assertIn("Duplicate primary candidates reclassified as alternate streams: 1", report.read_text(encoding="utf-8"))
 
     def test_iptv_new_backup_requires_an_already_represented_channel(self):
         import os
