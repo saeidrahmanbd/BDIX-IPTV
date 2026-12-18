@@ -11,8 +11,11 @@ Generated: **2026-12-18T20:19:24+06:00** (Asia/Dhaka)
 - Permanent denylist: E-Vidya 4–12, Friends TV, HSTV, and 31 additional channel IDs/names listed in the canonical permanent denylist.
 - Country-group threshold: **5** legitimate primary identities
 - Only new candidates are appended to the two discovery queues; every existing playlist entry remains unchanged.
-- New channels: **115**
-- New backups: **387**
+- New channel candidates before stream verification: **115**
+- New backup candidates before stream verification: **387**
+- Final New Channels queue rows after stream validation: **93**
+- Final New Backups queue rows after stream validation: **46**
+- Final Review queue rows after stream validation: **493**
 - Rejected/held candidates: **38420**
 - Country metadata and language from supplemental feeds are not trusted without BD/IN/PK identity evidence.
 
@@ -760,14 +763,15 @@ Generated: **2026-12-18T20:19:24+06:00** (Asia/Dhaka)
 - Mode: iptv
 - New discovery entries probed: 502
 - Verified live media responses: 80
-- Verified first-time identities retained in New Channels: 0
-- Verified alternate streams retained in New Backups: 0
+- Verified first-time identities retained in New Channels: 33
+- Verified alternate streams retained in New Backups: 46
 - Inconclusive candidates retained for manual review: 60
 - Inconclusive new International candidates excluded from automatic queues: 0
 - Unverified backup streams moved to Review: 247
+- Alternate streams awaiting promotion of their first-time primary moved to Review: 1
 - Definitively dead new candidates removed: 115
 - Duplicate newly discovered stream entries removed: 0
-- Duplicate primary candidates reclassified as alternate streams: 1
+- Duplicate primary candidates reclassified as alternate streams: 0
 - Existing country groups changed by discovery: 0
 - Logo references localized to authentic repository assets: 228
 - Candidates excluded without authentic local logos: 0
