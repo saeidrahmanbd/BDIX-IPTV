@@ -8204,6 +8204,7 @@
     ],
     "logos/atrescine-1080i-eda3519dde8025e95b00.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/atv-pakistan-1080p.png": [
@@ -10960,7 +10961,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/ebs-cinema-720p-cbd595f089.png": [
       "International-Playlist.m3u",
@@ -11947,16 +11949,20 @@
       "reports/logo-source-registry.json"
     ],
     "logos/freetv-movies-action-01cc08b3c6f41c348d8d.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/freetv-movies-comedy-fe97ef402f15909896ba.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/freetv-movies-drama-b4c1b86bf7ffa4b2e589.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/freetv-movies-family-b9f82106160c61d7081f.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/freetv-movies-feel-good-48d6dd0e672f2fa9e9fb.png": [
@@ -11965,16 +11971,20 @@
       "reports/logo-source-registry.json"
     ],
     "logos/freetv-movies-horror-a7bbdcbea23f374cc47a.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/freetv-movies-israeli-ebcef556485be362d526.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/freetv-movies-romantic-b7168cde031d5a0f50ca.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/freetv-movies-thriller-6ac5822f042fd35ad740.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/friends-tv.png": [
@@ -17492,18 +17502,22 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sony-channel-andes-1080p-ed6adfc67d.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/sony-channel-argentina-61a7ee5a9a86caa329e4.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sony-channel-brazil-61a7ee5a9a86caa329e4.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sony-channel-mexico-61a7ee5a9a86caa329e4.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sony-entertainment-television-10c5801e3c.png": [
@@ -20748,7 +20762,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/viju-tv1000-action-576p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/viju-tv1000-novella-d20d90b951.png": [
       "International-Playlist.m3u",
@@ -22394,6 +22409,7 @@
     ],
     "logos/atrescine-1080i-eda3519dde8025e95b00.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/atv-pakistan-1080p.png": [
@@ -25162,7 +25178,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/ebs-cinema-720p-cbd595f089.png": [
       "International-Playlist.m3u",
@@ -26152,16 +26169,20 @@
       "reports/logo-source-registry.json"
     ],
     "logos/freetv-movies-action-01cc08b3c6f41c348d8d.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/freetv-movies-comedy-fe97ef402f15909896ba.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/freetv-movies-drama-b4c1b86bf7ffa4b2e589.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/freetv-movies-family-b9f82106160c61d7081f.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/freetv-movies-feel-good-48d6dd0e672f2fa9e9fb.png": [
@@ -26170,16 +26191,20 @@
       "reports/logo-source-registry.json"
     ],
     "logos/freetv-movies-horror-a7bbdcbea23f374cc47a.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/freetv-movies-israeli-ebcef556485be362d526.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/freetv-movies-romantic-b7168cde031d5a0f50ca.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/freetv-movies-thriller-6ac5822f042fd35ad740.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/friends-tv.png": [
@@ -31719,18 +31744,22 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/sony-channel-andes-1080p-ed6adfc67d.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/sony-channel-argentina-61a7ee5a9a86caa329e4.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sony-channel-brazil-61a7ee5a9a86caa329e4.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sony-channel-mexico-61a7ee5a9a86caa329e4.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sony-entertainment-television-10c5801e3c.png": [
@@ -34984,7 +35013,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/viju-tv1000-action-576p.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/viju-tv1000-novella-d20d90b951.png": [
       "International-Playlist.m3u",
