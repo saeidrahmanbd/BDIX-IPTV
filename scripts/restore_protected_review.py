@@ -149,6 +149,11 @@ AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS = {
         "Review",
         "Sports",
     ),
+    "bbcworld": (
+        "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8",
+        "Review",
+        "International",
+    ),
     "tvoneuk": (
         "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tvoneuksni.stream/tracks-v1a1/mono.m3u8",
         "Review",
