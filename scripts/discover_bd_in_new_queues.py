@@ -74,6 +74,16 @@ SOURCES = (
     ("South Asia", "https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/main_working.m3u"),
     ("South Asia", "https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/extended_working.m3u"),
     ("South Asia", "https://raw.githubusercontent.com/SC-MX02/IPTV-BD/main/all_tv_playlist.m3u"),
+    # Additional public collections maintained independently of iptv-org.
+    # Provider-specific feeds can contribute new identities missed by country indexes.
+    ("Bangladesh", "https://raw.githubusercontent.com/amazeyourself/m3u/main/akashgo.m3u"),
+    ("India", "https://raw.githubusercontent.com/amazeyourself/m3u/main/ashokadigital.m3u"),
+    ("India", "https://raw.githubusercontent.com/amazeyourself/m3u/main/ektv.m3u"),
+    ("South Asia", "https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u"),
+    ("South Asia", "https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_COMPLETE.m3u"),
+    ("South Asia", "https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist.m3u"),
+    ("India", "https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist-hindi.m3u"),
+    ("India", "https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist-english-india.m3u"),
 )
 BAD_WORDS = {
     "vod", "catchup", "catch-up", "test", "demo", "proxy", "proxied",
