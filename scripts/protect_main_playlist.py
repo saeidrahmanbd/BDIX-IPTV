@@ -380,6 +380,15 @@ def verify(playlist: Path, state: Path):
             # enter Backup only when its represented primary identity remains
             # present; the sole orphan promotion is exact name+URL+target allowlisted.
             row_keys = identity_keys(row)
+            # A matching exact row must exist in the original New Backups queue;
+            # matching an allowlisted display name and URL alone is not authority
+            # to inject a new primary/Backup entry directly.
+            baseline_new_backup = any(
+                str(old.get("url", "")) == url
+                and str(old.get("group", "")).strip() == "New Backups"
+                and bool(identity_keys(old) & row_keys)
+                for old in before
+            )
             represented_primary = any(
                 candidate is not row
                 and candidate.get("group") in PRIMARY_GROUPS
@@ -387,7 +396,8 @@ def verify(playlist: Path, state: Path):
                 for candidate in after
             )
             new_backup_to_backup = (
-                row.get("group") == "Backup"
+                baseline_new_backup
+                and row.get("group") == "Backup"
                 and is_authorized_new_backup_to_backup_migration(
                     str(row.get("info", "")), url, "New Backups"
                 )
@@ -395,7 +405,8 @@ def verify(playlist: Path, state: Path):
                 and not str(row.get("number", "")).strip()
             )
             new_backup_primary = (
-                row.get("group") in PRIMARY_GROUPS
+                baseline_new_backup
+                and row.get("group") in PRIMARY_GROUPS
                 and authorized_new_backup_primary_promotion_target(
                     str(row.get("info", "")), url, "New Backups"
                 ) == row.get("group")
