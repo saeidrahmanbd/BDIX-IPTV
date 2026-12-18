@@ -6853,5 +6853,30 @@
     "status": "third_party_verified",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "notes": "Wikimedia Commons exact-logo search CC BY-SA 3.0 Source page: https://commons.wikimedia.org/wiki/File:BTV_logo_2026.png"
+  },
+  "IPTV-Playlist.m3u|BhagyamTV.in|Bhagyam TV KB|logos/bhagyam-tv-kb-258f995c0d17d0665eea.png": {
+    "status": "third_party_verified",
+    "source_url": "https://jiotvimages.cdn.jio.com/dare_images/images/aanadhamtvtamil.png",
+    "notes": "IPTV-org exact ID: BhagyamTV.in IPTV-org public logo dataset Source page: https://jiotvimages.cdn.jio.com/dare_images/images/aanadhamtvtamil.png"
+  },
+  "IPTV-Playlist.m3u|FriendsTV.in|Friends TV KB|logos/friends-tv-kb-4b6f3a5f67b82cbc585c.png": {
+    "status": "third_party_verified",
+    "source_url": "https://jiotvimages.cdn.jio.com/dare_images/images/Friends_TV.png",
+    "notes": "IPTV-org exact ID: FriendsTV.in IPTV-org public logo dataset Source page: https://jiotvimages.cdn.jio.com/dare_images/images/Friends_TV.png"
+  },
+  "IPTV-Playlist.m3u|NijamTV.in|Nijam TV KB|logos/nijam-tv-kb-dd26fe60e9ecb4ac23f8.png": {
+    "status": "third_party_verified",
+    "source_url": "https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png",
+    "notes": "IPTV-org exact ID: NijamTV.in IPTV-org public logo dataset Source page: https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png"
+  },
+  "IPTV-Playlist.m3u|ShriShyamTV.in|Shri Shyam TV KB|logos/shri-shyam-tv-kb-33c1ae12d522596a8f1a.png": {
+    "status": "third_party_verified",
+    "source_url": "https://papaji.freetvindia.com/media/channels/Shri_Shyam.png",
+    "notes": "IPTV-org exact ID: ShriShyamTV.in IPTV-org public logo dataset Source page: https://papaji.freetvindia.com/media/channels/Shri_Shyam.png"
+  },
+  "IPTV-Playlist.m3u|TheMovieClub.in|The Movie Club +2|logos/the-movie-club-plus-2-ff1bcbf7e8253e8e950b.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png",
+    "notes": "IPTV-org exact ID: TheMovieClub.in IPTV-org public logo dataset Source page: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png"
   }
 }

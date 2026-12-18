@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-18T16:50:03+00:00**
+Generated: **2026-12-18T16:57:16+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **3111d4ebc3bbce7f40deff56fee9645ba2c73eeda5733bd5f3c7e99a50ed8b33**
+- IPTV-Playlist.m3u SHA-256: **6a13fa67e82345f727adae91afb070d6cd4d799d44cb74bd36e677760bcc61c1**
 - International-Playlist.m3u SHA-256: **827af91bd33094f7266f045b76b557da53d9d25a46771e4886b045588c513cc7**
 
 ## Summary
@@ -16,9 +16,9 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **174**
-- Exact-byte duplicate asset clusters: **787**
-- Playlist references whose asset stem differs from the normalized channel name: **2499**
-- Unreferenced image assets immediately inside logos/: **981** (not deleted; other tooling or playlists may use them)
+- Exact-byte duplicate asset clusters: **788**
+- Playlist references whose asset stem differs from the normalized channel name: **2506**
+- Unreferenced image assets immediately inside logos/: **980** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -326,6 +326,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/bet-cinema.png, logos/international/bet-cinema.png, logos/unused/bet-cinema-98dee862af.png
 - logos/bet-comedy-movies.png, logos/international/bet-comedy-movies.png, logos/unused/bet-comedy-movies-b72988086f.png
 - logos/bet-visionaries.png, logos/international/bet-visionaries.png
+- logos/bhagyam-tv-kb-258f995c0d17d0665eea.png, logos/unused/bhagyam-tv-576p-132ad17dbe.png
 - logos/biz-cinema-1080p.png, logos/international/biz-cinema-1080p.png
 - logos/biz-music-720p-9f4c0c5b64.png, logos/international/biz-music-1080p.png
 - logos/black-1080p.png, logos/international/black-1080p.png
@@ -1661,6 +1662,11 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zee Yuva (576p) | zee-yuva-c04382249e3b0f6031f6.png | New Channels |
 | IPTV-Playlist.m3u | Zee Biskope (576p) | zee-biskope.png | New Channels |
 | IPTV-Playlist.m3u | Hare Krsna Music (1080p) | hare-krsna-music-83e4fc2956816434150e.png | New Channels |
+| IPTV-Playlist.m3u | CBN TV USA | cbn-tv-usa.png | New Channels |
+| IPTV-Playlist.m3u | Bhagyam TV KB | bhagyam-tv-kb-258f995c0d17d0665eea.png | New Channels |
+| IPTV-Playlist.m3u | Friends TV KB | friends-tv-kb-4b6f3a5f67b82cbc585c.png | New Channels |
+| IPTV-Playlist.m3u | Nijam TV KB | nijam-tv-kb-dd26fe60e9ecb4ac23f8.png | New Channels |
+| IPTV-Playlist.m3u | Shri Shyam TV KB | shri-shyam-tv-kb-33c1ae12d522596a8f1a.png | New Channels |
 | IPTV-Playlist.m3u | Duronto TV (1080p) | duronto-tv-2b3c7dd202.png | New Backups |
 | IPTV-Playlist.m3u | 7S Music (576p) | 7s-music.png | New Backups |
 | IPTV-Playlist.m3u | Aamar Bangla (720p) | aamar-bangla-42cb7ef19268183f3c72.png | New Backups |
@@ -1698,6 +1704,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | PTC Music (576p) | ptc-music.png | New Backups |
 | IPTV-Playlist.m3u | Shubh Cinema TV (576p) | shubh-cinema-tv.png | New Backups |
 | IPTV-Playlist.m3u | Star Movies HD (1080p) | star-movies-2087bb49.png | New Backups |
+| IPTV-Playlist.m3u | SportOutdoor.tv | sportoutdoor-tv-4702f178a0894458ed7e.png | New Backups |
+| IPTV-Playlist.m3u | The Movie Club +2 | the-movie-club-plus-2-ff1bcbf7e8253e8e950b.png | New Backups |
 | IPTV-Playlist.m3u | A-Plus TV | a-plus-tv.png | Review |
 | IPTV-Playlist.m3u | AMN TV | amn-tv.png | Review |
 | IPTV-Playlist.m3u | Ananda TV | ananda-tv.png | Review |

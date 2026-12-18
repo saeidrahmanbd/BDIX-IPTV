@@ -3177,17 +3177,17 @@ https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-a
 https://amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c5-amgplt0173/playlist.m3u8
 #EXTINF:-1 tvg-id="54" tvg-name="tharun movies" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",tharun movies
 https://streaming.livebox.co.in/Tharunmovieshls/live.m3u8
-#EXTINF:-1 tvg-id="CBNTVUSA.bd" tvg-country="BD" tvg-name="CBN TV USA" x-discovery-source-country="BD" group-title="New Channels",CBN TV USA
+#EXTINF:-1 tvg-id="CBNTVUSA.bd" tvg-country="BD" tvg-name="CBN TV USA" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cbn-tv-usa.png" group-title="New Channels",CBN TV USA
 https://live.cbntvusa.net/hls/cbntv/index.m3u8
-#EXTINF:-1 tvg-id="BhagyamTV.in" tvg-name="Bhagyam TV KB" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",Bhagyam TV KB
+#EXTINF:-1 tvg-id="BhagyamTV.in" tvg-name="Bhagyam TV KB" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bhagyam-tv-kb-258f995c0d17d0665eea.png" group-title="New Channels",Bhagyam TV KB
 https://ott.bhagyam.net/hls/bhagyamweb/index-1409148900-now.m3u8
-#EXTINF:-1 tvg-id="FriendsTV.in" tvg-name="Friends TV KB" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",Friends TV KB
+#EXTINF:-1 tvg-id="FriendsTV.in" tvg-name="Friends TV KB" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/friends-tv-kb-4b6f3a5f67b82cbc585c.png" group-title="New Channels",Friends TV KB
 https://server.playontv.in/friendstv/index.m3u8
-#EXTINF:-1 tvg-id="NijamTV.in" tvg-name="Nijam TV KB" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",Nijam TV KB
+#EXTINF:-1 tvg-id="NijamTV.in" tvg-name="Nijam TV KB" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nijam-tv-kb-dd26fe60e9ecb4ac23f8.png" group-title="New Channels",Nijam TV KB
 https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8
-#EXTINF:-1 tvg-id="ShriShyamTV.in" tvg-name="Shri Shyam TV KB" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",Shri Shyam TV KB
+#EXTINF:-1 tvg-id="ShriShyamTV.in" tvg-name="Shri Shyam TV KB" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/shri-shyam-tv-kb-33c1ae12d522596a8f1a.png" group-title="New Channels",Shri Shyam TV KB
 https://7xshreeshyam.akamaized.net/shreeshyamtv/index.m3u8
-#EXTINF:-1 tvg-id="btv.bd" tvg-country="BD" tvg-name="BTV HD" x-discovery-source-country="BD" group-title="New Channels",BTV HD
+#EXTINF:-1 tvg-id="btv.bd" tvg-country="BD" tvg-name="BTV HD" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-90ed0e0b994c0abc403a.png" group-title="New Channels",BTV HD
 http://85.11.189.178:8080/bTV/index.m3u8
 #EXTINF:-1 tvg-id="DurontoTV.bd@SD" tvg-name="Duronto TV (1080p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/duronto-tv-2b3c7dd202.png" tvg-country="BD" x-discovery-source-country="BD" group-title="New Backups",Duronto TV (1080p)
 https://livetv.shamon-cable.net:8443/Duronto/index.m3u8
@@ -3305,13 +3305,13 @@ https://cdn.pishow.tv/ott/live/1501/master.m3u8
 https://samitaorigin.tangotv.in/SHUBHCINEMA/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies HD (1080p)" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-movies-2087bb49.png" group-title="New Backups",Star Movies HD (1080p)
 http://ptuf.ridsys.in/riptv/live/STAR_MOVIES_HD/index.m3u8
-#EXTINF:-1 tvg-id="rtv.bd" tvg-country="BD" tvg-name="SportOutdoor.tv" x-discovery-source-country="BD" group-title="New Backups",SportOutdoor.tv
+#EXTINF:-1 tvg-id="rtv.bd" tvg-country="BD" tvg-name="SportOutdoor.tv" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sportoutdoor-tv-4702f178a0894458ed7e.png" group-title="New Backups",SportOutdoor.tv
 https://gto2000-sportoutdoortv-1-it.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TSPORTS.bd" tvg-country="BD" tvg-name="T Sports HD" x-discovery-source-country="BD" group-title="New Backups",T Sports HD
+#EXTINF:-1 tvg-id="TSPORTS.bd" tvg-country="BD" tvg-name="T Sports HD" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/t-sports.png" group-title="New Backups",T Sports HD
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
-#EXTINF:-1 tvg-id="SteelbirdMusic.in" tvg-country="IN" tvg-name="Steelbird Music" x-discovery-source-country="IN" group-title="New Backups",Steelbird Music
+#EXTINF:-1 tvg-id="SteelbirdMusic.in" tvg-country="IN" tvg-name="Steelbird Music" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/steelbird-music.png" group-title="New Backups",Steelbird Music
 http://cdn25.live247stream.com/steelbirdmusic/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TheMovieClub.in" tvg-country="IN" tvg-name="The Movie Club +2" x-discovery-source-country="IN" group-title="New Backups",The Movie Club +2
+#EXTINF:-1 tvg-id="TheMovieClub.in" tvg-country="IN" tvg-name="The Movie Club +2" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/the-movie-club-plus-2-ff1bcbf7e8253e8e950b.png" group-title="New Backups",The Movie Club +2
 https://cc-el8oh7stk6uz8.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-el8oh7stk6uz8/da024f5d-822c-45b6-b087-7bc55fa04ed9/3.m3u8
 #EXTINF:-1 tvg-id="54" tvg-name="Smarty" tvg-country="BD" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/smarty-a7738131045b33559825.png" group-title="Review",Smarty
 https://nomawnoijl.gpcdn.net/akash/smarty/playlist.m3u8

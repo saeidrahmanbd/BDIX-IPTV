@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "policy": "Planning only. No assets are deleted or moved. A candidate requires a same-named root-level exact-byte copy and no basename/path mention in scanned runtime text. Dynamic references may still exist.",
-  "exact_duplicate_groups": 787,
-  "exact_duplicate_files": 1477,
+  "exact_duplicate_groups": 788,
+  "exact_duplicate_files": 1478,
   "low_risk_review_candidates": [
     {
       "candidate": "logos/unused/best-action-tv-3ed202dc.png",
@@ -322,6 +322,17 @@
       ],
       "reasons": [
         "runtime basename/path mention in scripts/logo_source_catalog.py"
+      ]
+    },
+    {
+      "candidate": "logos/unused/bhagyam-tv-576p-132ad17dbe.png",
+      "sha256": "258f995c0d17d0665eea22c5f09c49a2047b3f74c14c6ce437a49a9b980802a9",
+      "duplicate_group": [
+        "logos/bhagyam-tv-kb-258f995c0d17d0665eea.png",
+        "logos/unused/bhagyam-tv-576p-132ad17dbe.png"
+      ],
+      "reasons": [
+        "no same-named root-level byte-identical counterpart"
       ]
     },
     {
