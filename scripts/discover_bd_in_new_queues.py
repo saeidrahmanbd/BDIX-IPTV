@@ -603,7 +603,7 @@ def prohibited_channel(
     return None
 
 def iptv_discovery_genre(a: dict[str, str], name: str, country: str | None = None) -> tuple[str | None, str]:
-    """Positive genre gate implementing the current IPTV owner policy."""
+    """Strict positive genre gate: India/Pakistan allow Movies, Music, Entertainment only."""
     fields = (
         "tvg-content", "tvg-genre", "tvg-category", "tvg-categories", "genre",
         "genres", "category", "categories", "group-title", "tvg-description",
@@ -616,44 +616,27 @@ def iptv_discovery_genre(a: dict[str, str], name: str, country: str | None = Non
     if IPTV_FORBIDDEN_CATEGORY_PATTERNS["news"].search(expanded):
         return None, "news is not eligible outside the four owner-approved International exceptions"
     if is_religious_context(a, name):
-        if is_islamic_religious_channel(a, name):
-            return "Religious", ""
-        return None, "religious channel is not confirmed Islamic"
-    if is_fashion_channel(a, name):
-        return "International", ""
-    if re.search(r"\b(?:sports?|cricket|football|soccer|tennis|kabaddi|wrestling|motorsport|eurosport|formula\s*1|basketball|volleyball|hockey|badminton|rugby|golf|boxing|mma|pickleball|racing|beinsports?)\b", expanded, re.I):
-        return "Sports", ""
-    if re.search(r"\b(?:kids?|children|childrens|cartoon|animation|animated|junior|nick\s*jr|nickelodeon|disney\s*(?:junior|channel)|baby\s*tv|pogo|hungama|sonic|discovery\s*kids|green\s*gold|sony\s*yay|doraemon)\b", expanded, re.I):
-        return "Kids", ""
-    documentary = bool(IPTV_DOCUMENTARY_MARKERS.search(expanded))
-    if documentary:
-        return "Documentaries", ""
-    if re.search(r"\b(?:knowledge)\b", expanded, re.I):
-        return None, "knowledge channel is not positively verified as documentary"
-    if re.search(r"\b(?:farming|agriculture|agri|krishi|horticulture|education|educational|business|finance|financial|lifestyle|adult|xxx|porn|erotic)\b", expanded, re.I):
-        return None, "non-permitted genre is not eligible for Indian/Pakistani discovery"
-    if (country or channel_country(a) or "").upper() == "IN":
-        languages = {
-            part.strip().casefold()
-            for part in re.split(r"[;,/|\s]+", str(a.get("tvg-language", "")))
-            if part.strip()
-        }
-        if languages & {"ben", "beng", "bn"} or re.search(r"\b(?:bangla|bengali)\b", expanded, re.I):
-            return "Indian Bangla", ""
+        return None, "religious channels are not eligible for India/Pakistan discovery"
+    if re.search(r"\\b(?:sports?|cricket|football|soccer|tennis|kabaddi|wrestling|motorsport|eurosport|formula\\s*1|basketball|volleyball|hockey|badminton|rugby|golf|boxing|mma|pickleball|racing|beinsports?)\\b", expanded, re.I):
+        return None, "sports channels are not eligible for India/Pakistan discovery"
+    if re.search(r"\\b(?:kids?|children|childrens|cartoon|animation|animated|junior|nick\\s*jr|nickelodeon|disney\\s*(?:junior|channel)|baby\\s*tv|pogo|hungama|sonic|discovery\\s*kids|green\\s*gold|sony\\s*yay|doraemon)\\b", expanded, re.I):
+        return None, "kids channels are not eligible for India/Pakistan discovery"
+    if IPTV_DOCUMENTARY_MARKERS.search(expanded) or re.search(r"\\bknowledge\\b", expanded, re.I):
+        return None, "documentary/knowledge channels are not eligible for India/Pakistan discovery"
+    if re.search(r"\\b(?:education|educational|business|finance|financial|farming|agriculture|agri|krishi|horticulture|lifestyle|fashion|adult|xxx|porn|erotic)\\b", expanded, re.I):
+        return None, "channel genre is outside the permitted Movies, Music and Entertainment categories"
     matches = []
-    if re.search(r"\b(?:movie|movies|film|films|cinema)\b", expanded, re.I):
+    if re.search(r"\\b(?:movie|movies|film|films|cinema)\\b", expanded, re.I):
         matches.append("Movies")
-    if re.search(r"\b(?:music|musical|songs?|concerts?|music video)\b", expanded, re.I):
+    if re.search(r"\\b(?:music|musical|songs?|concerts?|music video)\\b", expanded, re.I):
         matches.append("Music")
-    if re.search(r"\b(?:entertainment|general entertainment|drama|serials?|soap opera|variety)\b", expanded, re.I):
+    if re.search(r"\\b(?:entertainment|general entertainment|drama|serials?|soap opera|variety)\\b", expanded, re.I):
         matches.append("Entertainment")
     if len(matches) == 1:
         return matches[0], ""
     if len(matches) > 1:
         return None, "channel has mixed or ambiguous genre signals"
-    if is_diaspora_channel(a, name):
-        return "Entertainment", ""
-    return None, "genre is not positively verified as an eligible category"
+    return None, "genre is not positively verified as Movies, Music or Entertainment"
 
 def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=None):
     """Evaluate country-feed or supplemental South Asian candidates under owner rules."""
