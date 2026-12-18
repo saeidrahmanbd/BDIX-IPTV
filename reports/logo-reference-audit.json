@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5647,
-  "all_explicitly_referenced_logo_files": 3017,
-  "runtime_referenced_logo_files": 3015,
+  "all_explicitly_referenced_logo_files": 3014,
+  "runtime_referenced_logo_files": 3012,
   "playlist_referenced_logo_files": 2928,
-  "apparently_unreferenced_by_any_text_file": 2630,
-  "apparently_unreferenced_by_runtime_sources": 2632,
+  "apparently_unreferenced_by_any_text_file": 2633,
+  "apparently_unreferenced_by_runtime_sources": 2635,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -9994,7 +9994,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cool-tv-0c0edbae43d2be40eb55.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/corazon-tv.png": [
@@ -10921,9 +10920,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/ebs-musika-720p-cb7d702a48.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/ecovision-a29186221d.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -11830,7 +11826,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/folk-tv-3f6cf20901.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/folklore-tv-720p.png": [
@@ -13085,9 +13080,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/international/rock-tv-north-macedonia-1080p-not-24-7.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/international/rtv-glas-drine-404p-not-24-7.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -13370,7 +13362,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/jazz-tv-c92d659066f939f86dcd.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/jeevan-tv.png": [
@@ -13976,7 +13967,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/love-tv-de27ad2005.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/lrt-klasika-b5a707eccf.png": [
@@ -21080,9 +21070,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/ytv.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/yu-gi-oh-en-espanol-71af52bc29.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -24153,7 +24140,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cool-tv-0c0edbae43d2be40eb55.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/corazon-tv.png": [
@@ -25085,9 +25071,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/ebs-musika-720p-cb7d702a48.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/ecovision-a29186221d.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -25997,7 +25980,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/folk-tv-3f6cf20901.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/folklore-tv-720p.png": [
@@ -27259,9 +27241,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/international/rock-tv-north-macedonia-1080p-not-24-7.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/international/rtv-glas-drine-404p-not-24-7.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -27545,7 +27524,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/jazz-tv-c92d659066f939f86dcd.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/jeevan-tv.png": [
@@ -28153,7 +28131,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/love-tv-de27ad2005.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/lrt-klasika-b5a707eccf.png": [
@@ -35279,9 +35256,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/ytv.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/yu-gi-oh-en-espanol-71af52bc29.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -35582,6 +35556,7 @@
     "logos/duronto-tv.png",
     "logos/e-vidya-4.png",
     "logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png",
+    "logos/ebs-musika-720p-cb7d702a48.png",
     "logos/ekamra-nilach-akra.png",
     "logos/ekushey-tv.png",
     "logos/ellinikos-fm-720p.png",
@@ -36408,6 +36383,7 @@
     "logos/international/rawhide-united-states.png",
     "logos/international/rbk-tv-576p.png",
     "logos/international/rev-n-action-720p-geo-blocked.png",
+    "logos/international/rock-tv-north-macedonia-1080p-not-24-7.png",
     "logos/international/rodnoe-kino-576p.png",
     "logos/international/rotana-cinema-egypt-1080p-geo-blocked.png",
     "logos/international/rotana-cinema-ksa-1080p-geo-blocked.png",
@@ -38098,6 +38074,7 @@
     "logos/yet-tv-custom.png",
     "logos/yet-tv.png",
     "logos/young-bollywood.png",
+    "logos/ytv.png",
     "logos/yu-gi-oh-1080p.png",
     "logos/zb-bhakti.png",
     "logos/zee-bangla-backup-1.png",
