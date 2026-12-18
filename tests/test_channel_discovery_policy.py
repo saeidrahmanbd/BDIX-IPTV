@@ -195,6 +195,34 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertNotIn("BTL TV", result)
         self.assertNotIn("Zodiak TV", result)
 
+    def test_discovery_preflight_removes_only_exact_owner_authorized_rows_outside_queues(self):
+        from cleanup_discovery_queues import clean_existing_queue_rows
+
+        with tempfile.TemporaryDirectory() as directory:
+            playlist = Path(directory) / "IPTV-Playlist.m3u"
+            playlist.write_text(
+                "#EXTM3U\\n"
+                '#EXTINF:-1 tvg-id="HistoryHunters.us@HD" tvg-name="History Hunters" group-title="Documentaries",History Hunters\\n'
+                "https://example.org/history-hunters.m3u8\\n"
+                '#EXTINF:-1 tvg-id="bhi.channel.in" tvg-name="BHI Channel" group-title="Backup",BHI Channel\\n'
+                "https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8\\n"
+                '#EXTINF:-1 tvg-id="bhi.channel.in" tvg-name="BHI Channel" group-title="Backup",BHI Channel alternate\\n'
+                "https://different.example/bhichannel/alternate.m3u8\\n"
+                '#EXTINF:-1 tvg-id="Owner.bd" tvg-name="Owner Channel" group-title="Bangladesh",Owner Channel\\n'
+                "https://example.org/owner.m3u8\\n"
+                '#EXTINF:-1 tvg-id="Fresh.bd" tvg-name="Fresh Channel" group-title="New Channels",Fresh Channel\\n'
+                "https://example.org/fresh.m3u8\\n",
+                encoding="utf-8",
+            )
+            removed = clean_existing_queue_rows(playlist)
+            result = playlist.read_text(encoding="utf-8")
+
+        self.assertEqual(removed, ["History Hunters", "BHI Channel"])
+        self.assertNotIn("tvg-name=\\"History Hunters\\"", result)
+        self.assertNotIn("https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8", result)
+        self.assertIn("https://different.example/bhichannel/alternate.m3u8", result)
+        self.assertIn("Owner Channel", result)
+        self.assertIn("Fresh Channel", result)
     def test_indian_news_and_unverified_or_non_islamic_religious_channels_are_rejected(self):
         examples = [
             ("Sample News Channel", "News"),
