@@ -42,7 +42,10 @@ def metric(report: str, pattern: str, label: str) -> str:
     return match.group(1)
 
 def format_time(value: str) -> str:
-    parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    if value.endswith(" UTC"):
+        parsed = datetime.strptime(value, "%Y-%m-%d %H:%M UTC")
+    else:
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
     return parsed.strftime("%d %b %Y, %H:%M UTC")
 
 def build_block() -> str:
