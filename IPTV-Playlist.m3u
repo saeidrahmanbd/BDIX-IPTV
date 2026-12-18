@@ -3177,8 +3177,6 @@ https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-a
 https://amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c5-amgplt0173/playlist.m3u8
 #EXTINF:-1 tvg-id="54" tvg-name="tharun movies" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",tharun movies
 https://streaming.livebox.co.in/Tharunmovieshls/live.m3u8
-#EXTINF:-1 tvg-id="54" tvg-name="Smarty" tvg-country="BD" x-discovery-source-country="BD" group-title="Review",Smarty
-https://nomawnoijl.gpcdn.net/akash/smarty/playlist.m3u8
 #EXTINF:-1 tvg-id="DurontoTV.bd@SD" tvg-name="Duronto TV (1080p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/duronto-tv-2b3c7dd202.png" tvg-country="BD" x-discovery-source-country="BD" group-title="New Backups",Duronto TV (1080p)
 https://livetv.shamon-cable.net:8443/Duronto/index.m3u8
 #EXTINF:-1 tvg-id="7SMusic.in@SD" tvg-name="7S Music (576p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7s-music.png" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",7S Music (576p)
@@ -3295,6 +3293,8 @@ https://cdn.pishow.tv/ott/live/1501/master.m3u8
 https://samitaorigin.tangotv.in/SHUBHCINEMA/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies HD (1080p)
 http://ptuf.ridsys.in/riptv/live/STAR_MOVIES_HD/index.m3u8
+#EXTINF:-1 tvg-id="54" tvg-name="Smarty" tvg-country="BD" x-discovery-source-country="BD" group-title="Review",Smarty
+https://nomawnoijl.gpcdn.net/akash/smarty/playlist.m3u8
 #EXTINF:-1 tvg-id="8XM.pk@SD" tvg-name="8XM" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/8xm.png" channel-id="8XM.pk@SD" tvg-country="PK" tvg-language="urd" group-title="Review",8XM
 https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 #EXTINF:-1 tvg-id="9XJhakaas.in@SD" tvg-name="9X Jhakaas" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/9x-jhakaas.png" channel-id="9XJhakaas.in@SD" tvg-country="IN" tvg-language="mar" x-discovery-source-country="IN" group-title="Review",9X Jhakaas
