@@ -613,6 +613,7 @@ def probe_mode(playlist, report, baseline, mode):
     if mode == "iptv":
         excluded_groups = {"new channels", "new backup", "new backups", "backup", "backups", "review", "not playing", "adult", "test"}
         represented_keys = set()
+        promoted_starts = set()
         for entry in entries:
             if entry["start"] in remove_starts:
                 continue
@@ -625,6 +626,7 @@ def probe_mode(playlist, report, baseline, mode):
             if keys and not (keys & represented_keys):
                 updated = update_lines.get(entry["start"], entry["extinf"])
                 update_lines[entry["start"]] = discovery.set_attr(updated, "group-title", "New Channels")
+                promoted_starts.add(entry["start"])
                 represented_keys.update(keys)
 
         # A wider source pool can surface multiple independently reachable URLs
@@ -635,7 +637,7 @@ def probe_mode(playlist, report, baseline, mode):
         seen_new_primary_keys = set(represented_keys)
         target_starts = {target["start"] for target in targets}
         for entry in entries:
-            if entry["start"] in remove_starts or entry["start"] not in target_starts:
+            if entry["start"] in remove_starts or entry["start"] not in target_starts or entry["start"] in promoted_starts:
                 continue
             current_extinf = update_lines.get(entry["start"], entry["extinf"])
             current_group = attrs(current_extinf).get("group-title", "").strip().casefold()
