@@ -355,13 +355,13 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
 
     def test_existing_indian_sports_queue_rows_are_purged_but_bangladeshi_sports_are_kept(self):
         text = (
-            "#EXTM3U\\n"
-            '#EXTINF:-1 tvg-name="Sony Sports Ten 1" tvg-country="IN" group-title="New Channels",Sony Sports Ten 1\\n'
-            "https://example.org/sony-sports.m3u8\\n"
-            '#EXTINF:-1 tvg-name="Kabaddi 24x7" tvg-country="IN" group-title="New Backups",Kabaddi 24x7\\n'
-            "https://example.org/kabaddi.m3u8\\n"
-            '#EXTINF:-1 tvg-name="T Sports" tvg-country="BD" group-title="New Backups",T Sports\\n'
-            "https://example.org/t-sports.m3u8\\n"
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-name="Sony Sports Ten 1" tvg-country="IN" group-title="New Channels",Sony Sports Ten 1\n'
+            "https://example.org/sony-sports.m3u8\n"
+            '#EXTINF:-1 tvg-name="Kabaddi 24x7" tvg-country="IN" group-title="New Backups",Kabaddi 24x7\n'
+            "https://example.org/kabaddi.m3u8\n"
+            '#EXTINF:-1 tvg-name="T Sports" tvg-country="BD" group-title="New Backups",T Sports\n'
+            "https://example.org/t-sports.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
         self.assertEqual(set(removed), {"Sony Sports Ten 1", "Kabaddi 24x7"})
@@ -551,37 +551,37 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         ))
     def test_legacy_queue_purge_removes_known_indian_nonpermitted_categories_without_country_metadata(self):
         text = (
-            "#EXTM3U\\n"
-            '#EXTINF:-1 tvg-id="TV100.in@SD" group-title="New Channels",TV 100\\n'
-            "https://example.invalid/tv100.m3u8\\n"
-            '#EXTINF:-1 tvg-id="RPlus.in@SD" group-title="New Channels",R Plus\\n'
-            "https://example.invalid/rplus.m3u8\\n"
-            '#EXTINF:-1 tvg-id="SonyYay.in@SD" group-title="New Backups",Sony Yay!\\n'
-            "https://example.invalid/sonyyay.m3u8\\n"
-            '#EXTINF:-1 tvg-id="DishaTV.in@SD" group-title="New Backups",Disha TV\\n'
-            "https://example.invalid/disha.m3u8\\n"
-            '#EXTINF:-1 tvg-id="VTU.in@SD" group-title="New Backups",VTU\\n'
-            "https://example.invalid/vtu.m3u8\\n"
-            '#EXTINF:-1 tvg-id="DDKisan.in@SD" group-title="New Channels",DD Kisan (1080p)\\n'
-            "https://example.invalid/dd-kisan.m3u8\\n"
-            '#EXTINF:-1 tvg-id="Gyandarshan.in@SD" group-title="New Channels",Gyandarshan (720p)\\n'
-            "https://example.invalid/gyandarshan.m3u8\\n"
-            '#EXTINF:-1 tvg-id="KiteVicters.in@SD" group-title="New Channels",Kite Victers (720p)\\n'
-            "https://example.invalid/kite-victers.m3u8\\n"
-            '#EXTINF:-1 tvg-id="ShikshaTV.in@SD" group-title="New Channels",Shiksha TV (720p)\\n'
-            "https://example.invalid/shiksha.m3u8\\n"
-            '#EXTINF:-1 tvg-id="VyasChannel.in@SD" group-title="New Channels",Vyas Channel (576p)\\n'
-            "https://example.invalid/vyas.m3u8\\n"
-            '#EXTINF:-1 tvg-id="NickJr.in@SD" group-title="New Backups",Nick Jr. (India) (576p)\\n'
-            "https://example.invalid/nick-jr.m3u8\\n"
-            '#EXTINF:-1 tvg-id="DiscoveryChannel.in@HD" group-title="New Backups",Discovery Channel (India) HD (1080p)\\n'
-            "https://example.invalid/discovery.m3u8\\n"
-            '#EXTINF:-1 tvg-id="HistoryTV18.in@HD" group-title="New Backups",History TV18 HD (1080p)\\n'
-            "https://example.invalid/history.m3u8\\n"
-            '#EXTINF:-1 tvg-id="SafariTV.in@SD" group-title="New Backups",Safari TV (576p)\\n'
-            "https://example.invalid/safari.m3u8\\n"
-            '#EXTINF:-1 tvg-country="BD" tvg-id="Channel24.bd" group-title="New Channels",Channel 24\\n'
-            "https://example.invalid/channel24.m3u8\\n"
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-id="TV100.in@SD" group-title="New Channels",TV 100\n'
+            "https://example.invalid/tv100.m3u8\n"
+            '#EXTINF:-1 tvg-id="RPlus.in@SD" group-title="New Channels",R Plus\n'
+            "https://example.invalid/rplus.m3u8\n"
+            '#EXTINF:-1 tvg-id="SonyYay.in@SD" group-title="New Backups",Sony Yay!\n'
+            "https://example.invalid/sonyyay.m3u8\n"
+            '#EXTINF:-1 tvg-id="DishaTV.in@SD" group-title="New Backups",Disha TV\n'
+            "https://example.invalid/disha.m3u8\n"
+            '#EXTINF:-1 tvg-id="VTU.in@SD" group-title="New Backups",VTU\n'
+            "https://example.invalid/vtu.m3u8\n"
+            '#EXTINF:-1 tvg-id="DDKisan.in@SD" group-title="New Channels",DD Kisan (1080p)\n'
+            "https://example.invalid/dd-kisan.m3u8\n"
+            '#EXTINF:-1 tvg-id="Gyandarshan.in@SD" group-title="New Channels",Gyandarshan (720p)\n'
+            "https://example.invalid/gyandarshan.m3u8\n"
+            '#EXTINF:-1 tvg-id="KiteVicters.in@SD" group-title="New Channels",Kite Victers (720p)\n'
+            "https://example.invalid/kite-victers.m3u8\n"
+            '#EXTINF:-1 tvg-id="ShikshaTV.in@SD" group-title="New Channels",Shiksha TV (720p)\n'
+            "https://example.invalid/shiksha.m3u8\n"
+            '#EXTINF:-1 tvg-id="VyasChannel.in@SD" group-title="New Channels",Vyas Channel (576p)\n'
+            "https://example.invalid/vyas.m3u8\n"
+            '#EXTINF:-1 tvg-id="NickJr.in@SD" group-title="New Backups",Nick Jr. (India) (576p)\n'
+            "https://example.invalid/nick-jr.m3u8\n"
+            '#EXTINF:-1 tvg-id="DiscoveryChannel.in@HD" group-title="New Backups",Discovery Channel (India) HD (1080p)\n'
+            "https://example.invalid/discovery.m3u8\n"
+            '#EXTINF:-1 tvg-id="HistoryTV18.in@HD" group-title="New Backups",History TV18 HD (1080p)\n'
+            "https://example.invalid/history.m3u8\n"
+            '#EXTINF:-1 tvg-id="SafariTV.in@SD" group-title="New Backups",Safari TV (576p)\n'
+            "https://example.invalid/safari.m3u8\n"
+            '#EXTINF:-1 tvg-country="BD" tvg-id="Channel24.bd" group-title="New Channels",Channel 24\n'
+            "https://example.invalid/channel24.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
         self.assertEqual(set(removed), {
@@ -687,15 +687,15 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
 
     def test_pakistani_music_queue_is_kept_and_religious_or_foreign_rows_are_purged(self):
         text = (
-            "#EXTM3U\\n"
-            '#EXTINF:-1 tvg-name="ARY Music" tvg-country="PK" tvg-id="ARYMusic.pk" group-title="New Channels",ARY Music\\n'
-            "https://example.invalid/ary-music.m3u8\\n"
-            '#EXTINF:-1 tvg-name="Madani Channel" tvg-country="PK" tvg-id="MadaniChannel.pk" group-title="New Channels",Madani Channel\\n'
-            "https://example.invalid/madani.m3u8\\n"
-            '#EXTINF:-1 tvg-name="Gopal Bhar" tvg-country="IN" group-title="New Channels",Gopal Bhar\\n'
-            "https://example.invalid/gopal-bhar.m3u8\\n"
-            '#EXTINF:-1 tvg-name="Channel 24" tvg-id="Channel24.bd" tvg-country="BD" group-title="New Channels",Channel 24\\n'
-            "https://example.invalid/channel24.m3u8\\n"
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-name="ARY Music" tvg-country="PK" tvg-id="ARYMusic.pk" group-title="New Channels",ARY Music\n'
+            "https://example.invalid/ary-music.m3u8\n"
+            '#EXTINF:-1 tvg-name="Madani Channel" tvg-country="PK" tvg-id="MadaniChannel.pk" group-title="New Channels",Madani Channel\n'
+            "https://example.invalid/madani.m3u8\n"
+            '#EXTINF:-1 tvg-name="Gopal Bhar" tvg-country="IN" group-title="New Channels",Gopal Bhar\n'
+            "https://example.invalid/gopal-bhar.m3u8\n"
+            '#EXTINF:-1 tvg-name="Channel 24" tvg-id="Channel24.bd" tvg-country="BD" group-title="New Channels",Channel 24\n'
+            "https://example.invalid/channel24.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
         self.assertEqual(set(removed), {"Madani Channel", "Gopal Bhar"})
