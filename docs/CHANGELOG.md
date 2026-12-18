@@ -22,15 +22,36 @@ Removed channel identities (up to 10):
 - Sport Extra
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-17 — `International-Playlist.m3u`
+### 2026-12-18 — `International-Playlist.m3u`
 
-- New channel identities: **0**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- New channel identities: **23**
+- Channel identities removed: **7**
+- Stream URLs added / removed: **24 / 10**
 - Backup URL updates: **0**
-- Logo reference changes: **13**
-- Replaced channel identities: **0**
+- Logo reference changes: **0**
+- Replaced channel identities: **1**
 - Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- Jonmo Bhumi TV
+- Star Gold HD
+- Deewana HD
+- Heartland
+- Revolt
+- Warner Channel Mexico
+- Atrescine (1080i)
+- Ebony TV by Lionsgate (1080p) [Geo-blocked]
+- FreeTV Movies Action
+- FreeTV Movies Comedy
+
+Removed channel identities (up to 10):
+- YTV
+- Cool TV
+- Folk TV
+- Jazz TV [ ]
+- Love TV
+- Rock TV (North Macedonia) [ ]
+- EBS Musika
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
