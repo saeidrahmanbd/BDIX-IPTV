@@ -14,7 +14,7 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 
-from permanent_removals import AUTHORIZED_ORPHAN_BACKUP_REMOVALS, AUTHORIZED_DUPLICATE_BACKUP_REMOVALS, PERMANENTLY_REMOVED_NAMES, AUTHORIZED_PRIMARY_CHANNEL_REMOVALS
+from permanent_removals import AUTHORIZED_ORPHAN_BACKUP_REMOVALS, AUTHORIZED_DUPLICATE_BACKUP_REMOVALS, PERMANENTLY_REMOVED_NAMES, PERMANENTLY_REMOVED_IDS, AUTHORIZED_PRIMARY_CHANNEL_REMOVALS
 from stream_url_identity import stream_url_key
 from stream_credential_policy import classify_sensitive_stream_url
 from urllib.parse import urlsplit
@@ -455,7 +455,14 @@ def is_permanently_removed(info: str) -> bool:
     # Normalize punctuation and quality suffixes so harmless name variants cannot
     # reintroduce a channel that is explicitly authorized for permanent removal.
     name = normalize_name(display_name(info))
-    return name in {normalize_name(candidate) for candidate in PERMANENTLY_REMOVED_NAMES}
+    if name in {normalize_name(candidate) for candidate in PERMANENTLY_REMOVED_NAMES}:
+        return True
+    identifiers = {
+        value.strip().casefold().split("@", 1)[0]
+        for key, value in attrs(info).items()
+        if key in {"tvg-id", "channel-id"} and value.strip()
+    }
+    return bool(identifiers & PERMANENTLY_REMOVED_IDS)
 
 
 def canonical_url_base(url: str) -> str:
