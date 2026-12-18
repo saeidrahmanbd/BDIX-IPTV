@@ -1,8 +1,8 @@
 # Update Report
 
-_Last generated: **2026-12-18 16:23 UTC**_
+_Last generated: **2026-12-18 17:40 UTC**_
 
-Source playlist SHA-256: **501a7aeb84d4fd390ea574db3668a1c013e9301a2f8ee4b32071aafa12e5544f**
+Source playlist SHA-256: **fc29e49206ef233d370971625cba42d4f0f17cb34cde21d9bfe94f259aba99c9**
 
 ## Playlist Definitions
 - **IPTV-Playlist.m3u — Master Playlist:** primarily Bangladeshi, Indian, Pakistani, sports and selected international channels. Religious, kids and documentary channels are complementary categories.
@@ -10,7 +10,7 @@ Source playlist SHA-256: **501a7aeb84d4fd390ea574db3668a1c013e9301a2f8ee4b32071a
 
 | Metric | Current |
 |---|---:|
-| Streams | **2163** |
+| Streams | **2169** |
 | Active Channel Identities | **999** |
 | Active Primary Streams | **999** |
 | Bangladesh | **66** |
@@ -31,8 +31,8 @@ Source playlist SHA-256: **501a7aeb84d4fd390ea574db3668a1c013e9301a2f8ee4b32071a
 - Duplicate stream URLs: **STALE / UNKNOWN (last saved: 0)**
 - Metadata conflicts (canonical primary scope): **STALE / UNKNOWN (last saved: 0)**
 - Same-name / different-ID collisions (canonical primary scope): **STALE / UNKNOWN (last saved: 2)**
-- Cross-queue metadata identity variants: **29**
-- Cross-queue same-name / different-ID collisions: **61**
+- Cross-queue metadata identity variants: **31**
+- Cross-queue same-name / different-ID collisions: **63**
 - Duplicate primary identities: **STALE / UNKNOWN (last saved: 0)**
 - Primary channel-number collisions: **STALE / UNKNOWN (last saved: 0)**
 - Primary entries missing channel numbers: **STALE / UNKNOWN (last saved: 0)**
@@ -58,7 +58,7 @@ Source playlist SHA-256: **501a7aeb84d4fd390ea574db3668a1c013e9301a2f8ee4b32071a
 ## EPG
 - EPG IDs audited: **999**
 - Mapped: **535 (53.6%)**
-- Current/future programme coverage: **487/999 (48.7%)**
+- Current/future programme coverage: **490/999 (49.0%)**
 - No mapping: **464**
 - EPG metric scope: **IPTV-Playlist.m3u published-guide row (verified against both current playlist inventories)**
 - Programme coverage and freshness are measured from the published XMLTV; technical validation checks data integrity, not upstream licensing.
@@ -67,7 +67,7 @@ Source playlist SHA-256: **501a7aeb84d4fd390ea574db3668a1c013e9301a2f8ee4b32071a
 | Report | Last generated | Input freshness |
 |---|---|---|
 | Playlist audit | **2026-12-18T15:40:25.562983+00:00** | **STALE** |
-| EPG coverage / two-playlist inventory | **2026-12-18T16:23:19+00:00** | **CURRENT** |
+| EPG coverage / two-playlist inventory | **2026-12-18T17:39:57+00:00** | **CURRENT** |
 | Stream health | **2026-12-18T15:42:54+00:00** | **STALE** |
 | Pre-publish gate | **2026-12-18T15:40:27+00:00** | **STALE** |
 
