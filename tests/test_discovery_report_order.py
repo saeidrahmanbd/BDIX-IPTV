@@ -19,7 +19,7 @@ class DiscoveryReportOrderTests(unittest.TestCase):
         policy_tests = position("python -m unittest discover -s tests -p 'test_channel_discovery_policy.py'")
         discovery = position("python scripts/run_bd_discovery_with_policy.py")
         probe = position("python scripts/validate_discovery_run.py probe ")
-        group_reassembly = position("python scripts/iptv_group_order.py --normalize")
+        group_reassembly = position("- name: Reassemble reclassified discovery rows into contiguous permanent group blocks")
         final_validation = position("python scripts/validate_discovery_run.py finalize ")
         commit = position("- name: Commit discovery queue additions only")
 
