@@ -11,7 +11,7 @@ from discover_bd_in_new_queues import (
     PERMANENTLY_BANNED_CHANNEL_NAMES, PERMANENTLY_BANNED_CHANNEL_IDS, canonical_channel_name, SOURCES,
     evaluate, extinf, explicit_foreign_country, prohibited_channel, purge_forbidden_existing_queue_rows,
     is_indian_discovery_candidate, known_indian_forbidden_category, iptv_discovery_genre,
-    normalize_queue_logo, normalize_existing_queue_roles, channel_identity_keys, parse, queue_extinf, insert_queue_rows,
+    normalize_queue_logo, normalize_existing_queue_roles, channel_identity_keys, identity_id_conflicts, parse, queue_extinf, insert_queue_rows,
 )
 
 
@@ -29,13 +29,13 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "E-Vidya 12 (576p) (India)", "E-Vidya 4 (576p) (India)",
             "E-Vidya 5 (576p) (India)", "E-Vidya 6 (576p) (India)",
             "E-Vidya 7 (576p) (India)", "E-Vidya 8 (576p) (India)",
-            "E-Vidya 9 (576p) (India)", "Friends TV (1080p) (India)",
+            "E-Vidya 9 (576p) (India)", "Friends TV (1080p) (India)", "Friends TV KB",
             "Bangla Jago TV", "DD Bharati", "Food Food",
             "XXTreme Jobs Hindi", "Power Turk",
             "Safari TV Tamil (Not 24/7)", "CVR Health", "Vokta TV (720p)",
             "NM Media Channel HD (1080p) [Not 24/7]", "Zodiak TV (1080p)",
         ]
-        self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_NAMES), 47)
+        self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_NAMES), 48)
         self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_IDS), 36)
         for name in names:
             with self.subTest(name=name):
@@ -875,6 +875,26 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         candidate, reason = evaluate("India", attrs, "Fashion TV", "https://example.org/fashion/index.m3u8")
         self.assertIsNone(candidate)
         self.assertTrue(reason)
+    def test_named_non_islamic_religious_channels_are_rejected_even_without_genre_metadata(self):
+        examples = [
+            ("CBN TV USA", "CBNTVUSA.bd", "BD"),
+            ("Bhagyam TV KB", "BhagyamTV.in", "IN"),
+            ("Shri Shyam TV KB", "ShriShyamTV.in", "IN"),
+        ]
+        for name, channel_id, country in examples:
+            with self.subTest(name=name):
+                attrs = {"tvg-id": channel_id, "tvg-country": country}
+                reason = prohibited_channel(attrs, name, country, iptv_discovery=True)
+                self.assertIn("non-Islamic", reason)
+
+    def test_channel_id_only_overlap_with_different_display_name_is_not_a_backup(self):
+        existing = channel_identity_keys({"tvg-id": "rtv.bd"}, "RTV")
+        candidate = channel_identity_keys({"tvg-id": "rtv.bd"}, "SportOutdoor.tv")
+        self.assertTrue(identity_id_conflicts(candidate, existing))
+        legitimate_variant = channel_identity_keys({"tvg-id": "tsports.bd"}, "T Sports HD")
+        legitimate_existing = channel_identity_keys({"tvg-id": "tsports.bd"}, "T Sports")
+        self.assertFalse(identity_id_conflicts(legitimate_variant, legitimate_existing))
+
     def test_religious_channels_must_be_confirmed_islamic_for_all_source_countries(self):
         islamic = {"tvg-id": "QuranTV.bd", "tvg-country": "BD", "group-title": "Religious"}
         self.assertIsNone(prohibited_channel(islamic, "Quran TV", "BD", iptv_discovery=True))
