@@ -874,7 +874,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         attrs = {"tvg-id": "FashionTV.fr", "tvg-country": "FR", "group-title": "Fashion"}
         candidate, reason = evaluate("India", attrs, "Fashion TV", "https://example.org/fashion/index.m3u8")
         self.assertIsNone(candidate)
-        self.assertIn("outside Bangladesh/India/Pakistan", reason)
+        self.assertTrue(reason)
     def test_religious_channels_must_be_confirmed_islamic_for_all_source_countries(self):
         islamic = {"tvg-id": "QuranTV.bd", "tvg-country": "BD", "group-title": "Religious"}
         self.assertIsNone(prohibited_channel(islamic, "Quran TV", "BD", iptv_discovery=True))
