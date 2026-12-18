@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from discover_bd_in_new_queues import (
-    PERMANENTLY_BANNED_CHANNEL_NAMES, PERMANENTLY_BANNED_CHANNEL_IDS, canonical_channel_name,
+    PERMANENTLY_BANNED_CHANNEL_NAMES, PERMANENTLY_BANNED_CHANNEL_IDS, canonical_channel_name, SOURCES,
     evaluate, extinf, explicit_foreign_country, prohibited_channel, purge_forbidden_existing_queue_rows,
     is_indian_discovery_candidate, known_indian_forbidden_category,
     normalize_queue_logo, normalize_existing_queue_roles, channel_identity_keys, parse, queue_extinf,
@@ -31,9 +31,10 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "Bangla Jago TV", "DD Bharati", "Food Food",
             "XXTreme Jobs Hindi", "Power Turk",
             "Safari TV Tamil (Not 24/7)", "CVR Health", "Vokta TV (720p)",
+            "NM Media Channel HD (1080p) [Not 24/7]", "Zodiak TV (1080p)",
         ]
-        self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_NAMES), 45)
-        self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_IDS), 34)
+        self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_NAMES), 47)
+        self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_IDS), 36)
         for name in names:
             with self.subTest(name=name):
                 self.assertIn(canonical_channel_name(name), PERMANENTLY_BANNED_CHANNEL_NAMES)
@@ -57,6 +58,8 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             ("PowerTurkTV.tr@HD", "Power Turk alternate"),
             ("CVRHealth.in@SD", "Renamed CVR Health feed"),
             ("VoktaTV.bd@SD", "Renamed Vokta TV feed"),
+            ("NMMediaChannelHD.in@SD", "Renamed NM Media feed"),
+            ("ZodiakTV.in@SD", "Renamed Zodiak feed"),
             ("JaihindTV.in@SD", "Jaihind Malayalam news feed"),
         ]
         for channel_id, alias in examples:
@@ -864,6 +867,33 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "Disha TV", "BD", iptv_discovery=True
         ))
 
+
+
+    def test_supplemental_south_asia_feeds_are_used_without_trusting_feed_country(self):
+        self.assertIn(("South Asia", "https://iptv-org.github.io/iptv/regions/sas.m3u"), SOURCES)
+        self.assertIn(("South Asia", "https://iptv-org.github.io/iptv/languages/ben.m3u"), SOURCES)
+        self.assertIn(("South Asia", "https://iptv-org.github.io/iptv/languages/tam.m3u"), SOURCES)
+        attrs = {"tvg-id": "ExampleMovie.in@HD", "tvg-country": "IN", "group-title": "Movies"}
+        candidate, reason = evaluate("South Asia", attrs, "Example Movie Channel", "https://example.org/live/index.m3u8")
+        self.assertIsNotNone(candidate, reason)
+        candidate, reason = evaluate("South Asia", {"group-title": "Movies"}, "Unknown Movie Channel", "https://example.org/live/index.m3u8")
+        self.assertIsNone(candidate)
+        self.assertIn("country is unknown", reason)
+
+    def test_nm_media_and_zodiak_are_permanently_banned(self):
+        for channel_id, name in (
+            ("NMMediaChannelHD.in@SD", "NM Media Channel HD"),
+            ("ZodiakTV.in@SD", "Zodiak TV"),
+        ):
+            with self.subTest(channel_id=channel_id):
+                self.assertEqual(
+                    prohibited_channel({"tvg-id": channel_id, "channel-id": channel_id}, name, iptv_discovery=True),
+                    "permanently banned channel",
+                )
+        for playlist_name in ("IPTV-Playlist.m3u", "International-Playlist.m3u"):
+            playlist = (Path(__file__).resolve().parents[1] / playlist_name).read_text(encoding="utf-8")
+            self.assertNotIn("NMMediaChannelHD.in", playlist)
+            self.assertNotIn("ZodiakTV.in", playlist)
 
 
 if __name__ == "__main__":
