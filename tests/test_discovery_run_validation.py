@@ -205,7 +205,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             finally:
                 os.chdir(old_cwd)
 
-    def test_iptv_duplicate_new_primary_identity_is_reclassified_as_backup(self):
+    def test_iptv_duplicate_new_primary_identity_is_held_in_review_until_represented(self):
         import os
         import tempfile
         from unittest.mock import patch
@@ -238,8 +238,12 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 __import__("re").search(r'group-title="([^"]+)"', line).group(1)
                 for line in current.splitlines() if line.startswith("#EXTINF:")
             ]
-            self.assertEqual(groups, ["New Channels", "New Backups"])
-            self.assertIn("Duplicate primary candidates reclassified as alternate streams: 1", report.read_text(encoding="utf-8"))
+            self.assertEqual(groups, ["New Channels", "Review"])
+            self.assertIn('x-discovery-hold-reason="unrepresented-new-channel-alternate"', current)
+            self.assertIn(
+                "Alternate streams awaiting promotion of their first-time primary moved to Review: 1",
+                report.read_text(encoding="utf-8"),
+            )
 
     def test_iptv_new_backup_requires_an_already_represented_channel(self):
         import os
