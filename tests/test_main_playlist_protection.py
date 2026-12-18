@@ -494,6 +494,28 @@ class MainPlaylistProtectionTests(unittest.TestCase):
              ("Indian Music", "Balle Balle", url, "1024", "BalleBalle.in@HD")],
         )
 
+    def test_unrepresented_new_channel_alternate_review_hold_is_allowed(self):
+        with tempfile.TemporaryDirectory() as directory:
+            playlist = Path(directory) / "IPTV-Playlist.m3u"
+            state = Path(directory) / "state.json"
+            self.write(playlist, [("Bangladesh", "A", "https://a", "1", "a.bd")])
+            guard.snapshot(playlist, state)
+            text = playlist.read_text(encoding="utf-8")
+            text += (
+                '#EXTINF:-1 tvg-id="Alt.in" tvg-name="Alternate" group-title="Review" '
+                'x-discovery-hold-reason="unrepresented-new-channel-alternate",Alternate\\n'
+                'https://example.org/alternate.m3u8\\n'
+            )
+            playlist.write_text(text, encoding="utf-8")
+            guard.verify(playlist, state)
+
+    def test_unapproved_new_primary_row_is_blocked(self):
+        self.assert_guard_blocks(
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd")],
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd"),
+             ("Indian Movies", "Unapproved primary", "https://new.example/live.m3u8", "99", "unapproved.in")],
+        )
+
     def test_new_backup_cannot_move_to_backup_without_a_primary_identity(self):
         self.assert_guard_blocks(
             [("New Backups", "Bhojpuri Cinema", "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8", "", "BhojpuriCinema.in@SD")],
