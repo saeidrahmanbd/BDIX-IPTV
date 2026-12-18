@@ -19,21 +19,18 @@ QUEUES = {"Backup", "Review", "New Channels", "New Backups"}
 
 def parse_playlist(path: Path) -> tuple[int, int, Counter[str]]:
     rows = 0
-    primary_ids: set[str] = set()
+    primary_rows = 0
     groups: Counter[str] = Counter()
     for line in path.read_text(encoding="utf-8").splitlines():
         if not line.startswith("#EXTINF:"):
             continue
         rows += 1
         group_match = re.search(r'group-title="([^"]+)"', line)
-        id_match = re.search(r'tvg-id="([^"]*)"', line)
-        name = line.split(",", 1)[1].strip() if "," in line else f"unnamed-{rows}"
         group = group_match.group(1) if group_match else "(ungrouped)"
         groups[group] += 1
         if group not in QUEUES:
-            identity = id_match.group(1).strip() if id_match else ""
-            primary_ids.add(identity or f"name:{name.casefold()}")
-    return rows, len(primary_ids), groups
+            primary_rows += 1
+    return rows, primary_rows, groups
 
 def metric(report: str, pattern: str, label: str) -> str:
     match = re.search(pattern, report, re.I | re.M)
