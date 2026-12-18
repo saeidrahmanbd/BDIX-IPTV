@@ -1,11 +1,11 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-18T12:51:48+00:00**
-IPTV-Playlist.m3u SHA-256: **bf9bf10299917a64fc5a2fc60139843ac55659dede41dea4510c1e3c159cee52**
+Generated: **2026-12-18T13:32:16+00:00**
+IPTV-Playlist.m3u SHA-256: **0c84eb7d35febf0319524bd994d59f9881969dabde65323de767facfe93294bf**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
-- Flagged streams: **367**
+- Flagged streams: **366**
 
 | Channel | Group | Reason | Sanitized URL |
 |---|---|---|---|
@@ -316,7 +316,6 @@ These streams are not automatically removed. URL credentials, user information a
 | Zee Action | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/967.ts` |
 | Zee Anmol | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/203.ts` |
 | Zee Bangla | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/98881.ts` |
-| NM Media Channel HD (1080p) [Not 24/7] | New Channels | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/newmedia2924/index.m3u8` |
 | A Sports | Review | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/17.m3u8` |
 | Bangla Vision | Review | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/44.m3u8` |
 | beIN SPORTS 1 | Review | credential-bearing route pattern (values redacted) | `http://live.ftpbdlive.com:8080/live/REDACTED/REDACTED/30.m3u8` |
