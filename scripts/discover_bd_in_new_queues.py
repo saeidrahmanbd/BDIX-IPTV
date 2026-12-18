@@ -1,18 +1,12 @@
 # Owner-approved retry after discovery validator repair (2026-12-02).
 #!/usr/bin/env python3
-"""Discover Bangladesh/India/Pakistan candidates into manual-review queues.
+"""Discover qualified South Asian channel candidates into manual-review queues.
 
-Current IPTV policy: Bangladesh channels are broadly eligible; Indian Bangla
-channels are eligible when Bengali-language and not news; Indian/Pakistani
-Movies, Music and Entertainment are eligible, as are Sports, Kids and
-Documentaries. Religious channels require positive Islamic identity evidence.
-Fashion and the four owner-approved international news identities are eligible
-for International. South Asian diaspora channels are allowed regardless of
-broadcast country when their language/community identity is supported.
-Education, knowledge-only, business, agriculture, non-Islamic/uncertain
-religious, adult and unverified genres remain excluded. International-Playlist
-discovery has its own separate policy. Existing primary rows are not removed
-by discovery exclusions.
+Bangladesh channels remain broadly eligible. India and Pakistan retain their
+positive genre gate and owner exclusions. Supplemental South Asia/language feeds
+expand the search pool but cannot establish country: each candidate must resolve
+to BD, IN or PK from channel identity or explicit country metadata. Existing
+primary rows are not removed by discovery exclusions.
 """
 # Owner-authorized policy-alignment retry marker (2026-11-19).
 # [manual-new-channel-discovery] Fresh daily discovery trigger for 2026-11-20.
@@ -33,10 +27,27 @@ REPORT = Path("reports/iptv-channel-discovery.md")
 RETIRED_ENDPOINTS_FILE = Path("config/discovery-retired-endpoints.json")
 BD_TZ = ZoneInfo("Asia/Dhaka")
 RAW_LOGO_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
+# The country feeds remain the primary evidence sources. Supplemental South
+# Asia and language feeds widen the discovery pool; candidates from these feeds
+# are accepted only when their own ID/country metadata independently resolves
+# to BD, IN or PK. A feed label is never treated as proof of broadcast country.
 SOURCES = (
     ("Bangladesh", "https://iptv-org.github.io/iptv/countries/bd.m3u"),
     ("India", "https://iptv-org.github.io/iptv/countries/in.m3u"),
     ("Pakistan", "https://iptv-org.github.io/iptv/countries/pk.m3u"),
+    ("South Asia", "https://iptv-org.github.io/iptv/regions/sas.m3u"),
+    ("South Asia", "https://iptv-org.github.io/iptv/languages/ben.m3u"),
+    ("South Asia", "https://iptv-org.github.io/iptv/languages/hin.m3u"),
+    ("South Asia", "https://iptv-org.github.io/iptv/languages/urd.m3u"),
+    ("South Asia", "https://iptv-org.github.io/iptv/languages/pan.m3u"),
+    ("South Asia", "https://iptv-org.github.io/iptv/languages/tam.m3u"),
+    ("South Asia", "https://iptv-org.github.io/iptv/languages/tel.m3u"),
+    ("South Asia", "https://iptv-org.github.io/iptv/languages/mal.m3u"),
+    ("South Asia", "https://iptv-org.github.io/iptv/languages/kan.m3u"),
+    ("South Asia", "https://iptv-org.github.io/iptv/languages/guj.m3u"),
+    ("South Asia", "https://iptv-org.github.io/iptv/languages/mar.m3u"),
+    ("South Asia", "https://iptv-org.github.io/iptv/languages/ori.m3u"),
+    ("South Asia", "https://iptv-org.github.io/iptv/languages/asm.m3u"),
 )
 BAD_WORDS = {
     "vod", "catchup", "catch-up", "test", "demo", "proxy", "proxied",
@@ -257,6 +268,8 @@ PERMANENTLY_BANNED_CHANNEL_NAMES = {
         "CVR Health",
         "Vokta TV",
         "Pulari TV",
+        "NM Media Channel HD",
+        "Zodiak TV",
     )
 }
 # Stable base channel IDs (region/quality suffixes after "@" are ignored). This
@@ -305,6 +318,8 @@ PERMANENTLY_BANNED_CHANNEL_IDS = {
     "powerturktv.tr",
     "cvrhealth.in",
     "voktatv.bd",
+    "nmmediachannelhd.in",
+    "zodiaktv.in",
 }
 # A programme title is not a standalone linear TV channel. Keep this exact
 # denylist narrow so incomplete optional metadata alone never blocks a channel.
@@ -624,14 +639,25 @@ def iptv_discovery_genre(a: dict[str, str], name: str, country: str | None = Non
     return None, "genre is not positively verified as an eligible category"
 
 def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=None):
-    """Evaluate BD/IN/PK-feed candidates under current owner rules, including diaspora."""
-    if country not in COUNTRY_CODE:
+    """Evaluate country-feed or supplemental South Asian candidates under owner rules."""
+    if country not in COUNTRY_CODE and country != "South Asia":
         return None, "unknown source feed"
-    forbidden = prohibited_channel(a, name, country, discovery=True, iptv_discovery=True)
+    # Supplemental region/language feeds are discovery indexes only. Never use
+    # their region/language label as country evidence; require a BD/IN/PK ID
+    # or explicit tvg-country before accepting the candidate.
+    if country in COUNTRY_CODE:
+        fallback_country = country
+    else:
+        # Use only explicit BD/IN/PK metadata to establish the policy context
+        # for regional feeds; never infer a country from the feed label.
+        fallback_country = channel_country(a, None)
+        if fallback_country not in {"BD", "IN", "PK"}:
+            fallback_country = None
+    forbidden = prohibited_channel(a, name, fallback_country, discovery=True, iptv_discovery=True)
     if forbidden:
         return None, forbidden
 
-    resolved_country = channel_country(a, country)
+    resolved_country = channel_country(a, fallback_country)
     diaspora = is_diaspora_channel(a, name)
     fashion = is_fashion_channel(a, name)
     international_news = is_exceptional_international_news(a)
@@ -985,19 +1011,30 @@ def main() -> int:
     retired_data = json.loads(RETIRED_ENDPOINTS_FILE.read_text(encoding="utf-8"))
     retired_endpoint_families = set(retired_data.get("endpoint_keys", []))
     seen_endpoint_families = existing_endpoint_families | retired_endpoint_families
-    for country, source in SOURCES:
+    source_stats: Counter = Counter()
+    for source_country, source in SOURCES:
         try:
-            req = urllib.request.Request(source, headers={"User-Agent": "BDIX-IPTV-discovery/2.0"})
-            text = urllib.request.urlopen(req, timeout=45).read().decode("utf-8", "replace")
+            req = urllib.request.Request(source, headers={"User-Agent": "BDIX-IPTV-discovery/3.0"})
+            source_text = urllib.request.urlopen(req, timeout=45).read().decode("utf-8", "replace")
         except Exception as exc:
+            source_stats[f"{source_country}: unavailable"] += 1
             print(f"Source unavailable: {source}: {exc}")
             continue
-        for a, name, url in parse(text):
+        source_entries = parse(source_text)
+        source_stats[f"{source_country}: records"] += len(source_entries)
+        for a, name, url in source_entries:
             key = stream_url_key(url)
             endpoint_family = stream_endpoint_family_key(url)
-            normalized, reason = evaluate(country, a, name, url)
+            normalized, reason = evaluate(source_country, a, name, url)
             if normalized is not None and key not in seen_source_urls and endpoint_family not in seen_endpoint_families:
-                candidates.append((country, normalized, name, url))
+                resolved_country = channel_country(normalized, source_country if source_country in COUNTRY_CODE else None)
+                if resolved_country not in {"BD", "IN", "PK"}:
+                    rejected += 1
+                    reasons["supplemental feed lacks BD/IN/PK country evidence"] += 1
+                    continue
+                resolved_country_name = {"BD": "Bangladesh", "IN": "India", "PK": "Pakistan"}[resolved_country]
+                candidates.append((resolved_country_name, normalized, name, url))
+                source_stats[f"{source_country}: eligible unique streams"] += 1
                 seen_source_urls.add(key)
                 seen_endpoint_families.add(endpoint_family)
             else:
@@ -1052,10 +1089,10 @@ def main() -> int:
     report = [
         "# IPTV Channel Discovery", "",
         f"Generated: **{datetime.now(BD_TZ).isoformat(timespec='seconds')}** (Asia/Dhaka)", "",
-        "- Sources: Bangladesh + India + Pakistan iptv-org country feeds",
-        "- **Discovery scope: Bangladesh, India and Pakistan. Candidate country must resolve from corroborated ID, source-feed and declared-country evidence; conflicting or unresolved country evidence is held out of automatic queues.**",
-        "- Bangladesh channels of all genres are eligible. Indian and Pakistani candidates must be dedicated Music, Movies or Entertainment channels; News, Sports, Kids, Religious, Education/Knowledge, Business/Finance, Documentary/Wildlife and all other genres are prohibited.",
-        "- Existing queue rows purged, migrated, normalized or logo-modified: **0** (append-only guarantee)",
+        "- Sources: iptv-org Bangladesh/India/Pakistan country feeds, South Asia regional feed, and Bengali/Hindi/Urdu/Punjabi/Tamil/Telugu/Malayalam/Kannada/Gujarati/Marathi/Odia/Assamese language feeds.",
+        "- **Country feeds are primary; supplemental region/language feeds are candidate discovery indexes only. Every supplemental candidate must independently resolve to BD, IN or PK from channel ID or tvg-country.**",
+        "- Bangladesh channels of all genres are eligible. Indian and Pakistani candidates must meet the existing positive genre gate and exclusions; no prohibited category is relaxed.",
+        "- Existing playlist rows are preserved except exact identities on the permanent owner denylist, which are removed from review queues during discovery.",
         "- Existing playlist EXTINF/URL blocks, group assignments, channel numbers and relative order are preserved byte-for-byte.",
         "- New candidates use only authentic matching local /logos/ assets; otherwise the logo field is left blank.",
         "- Permanent denylist: E-Vidya 4–12, Friends TV, HSTV, and 31 additional channel IDs/names listed in the canonical permanent denylist.",
@@ -1064,7 +1101,11 @@ def main() -> int:
         f"- New channels: **{len(new_channels)}**",
         f"- New backups: **{len(new_backups)}**",
         f"- Rejected/held candidates: **{rejected}**",
-        "- Country metadata, channel IDs, language and logos are advisory at this stage; retain uncertain values for owner review and repair later.", "",
+        "- Country metadata and language from supplemental feeds are not trusted without BD/IN/PK identity evidence.",
+        "",
+        "## Source coverage", "",
+        *(f"- {source}: {count}" for source, count in sorted(source_stats.items())),
+        "",
         "## Rejection reasons", "",
         *(f"- {r}: {n}" for r, n in sorted(reasons.items())), "",
         "## New Channels", "",
