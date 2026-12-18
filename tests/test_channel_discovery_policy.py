@@ -172,17 +172,17 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             playlist = Path(directory) / "IPTV-Playlist.m3u"
             playlist.write_text(
-                "#EXTM3U\\n"
-                '#EXTINF:-1 tvg-id="Owner.bd" tvg-name="Owner Channel" tvg-country="BD" group-title="Bangladesh",Owner Channel\\n'
-                "https://example.org/owner.m3u8\\n"
-                '#EXTINF:-1 tvg-id="Fresh.bd" tvg-name="Fresh Channel" tvg-country="BD" group-title="New Channels",Fresh Channel\\n'
-                "https://example.org/fresh.m3u8\\n"
-                '#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-name="BTL TV" tvg-country="NL" x-discovery-source-country="BD" group-title="New Channels",BTL TV\\n'
-                "https://example.org/btl.m3u8\\n"
-                '#EXTINF:-1 tvg-id="ZodiakTV.in@SD" tvg-name="Zodiak TV" tvg-country="IN" group-title="New Backups",Zodiak TV\\n'
-                "https://example.org/zodiak.m3u8\\n"
-                '#EXTINF:-1 tvg-id="OldReview.bd" tvg-name="Old Review" group-title="Review",Old Review\\n'
-                "https://example.org/review.m3u8\\n",
+                "#EXTM3U\n"
+                '#EXTINF:-1 tvg-id="Owner.bd" tvg-name="Owner Channel" tvg-country="BD" group-title="Bangladesh",Owner Channel\n'
+                "https://example.org/owner.m3u8\n"
+                '#EXTINF:-1 tvg-id="Fresh.bd" tvg-name="Fresh Channel" tvg-country="BD" group-title="New Channels",Fresh Channel\n'
+                "https://example.org/fresh.m3u8\n"
+                '#EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-name="BTL TV" tvg-country="NL" x-discovery-source-country="BD" group-title="New Channels",BTL TV\n'
+                "https://example.org/btl.m3u8\n"
+                '#EXTINF:-1 tvg-id="ZodiakTV.in@SD" tvg-name="Zodiak TV" tvg-country="IN" group-title="New Backups",Zodiak TV\n'
+                "https://example.org/zodiak.m3u8\n"
+                '#EXTINF:-1 tvg-id="OldReview.bd" tvg-name="Old Review" group-title="Review",Old Review\n'
+                "https://example.org/review.m3u8\n",
                 encoding="utf-8",
             )
             removed = clean_existing_queue_rows(playlist)
