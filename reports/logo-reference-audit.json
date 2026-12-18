@@ -8843,6 +8843,7 @@
     ],
     "logos/bhagyam-tv-kb-258f995c0d17d0665eea.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bhi-channel.png": [
@@ -9405,7 +9406,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/cbn-tv-usa.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/cc-net-500387d0e2242b651988.png": [
       "IPTV-Playlist.m3u",
@@ -12281,6 +12283,7 @@
     ],
     "logos/friends-tv-kb-4b6f3a5f67b82cbc585c.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/friends-tv.png": [
@@ -15912,6 +15915,7 @@
     ],
     "logos/nijam-tv-kb-dd26fe60e9ecb4ac23f8.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/niki-junior-6ace81a2d5.png": [
@@ -17685,6 +17689,7 @@
     ],
     "logos/shri-shyam-tv-kb-33c1ae12d522596a8f1a.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/shubh-cinema-tv.png": [
@@ -19096,7 +19101,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/the-movie-club-plus-2-ff1bcbf7e8253e8e950b.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/the-movie-club.png": [
       "IPTV-Playlist.m3u",
@@ -23527,6 +23533,7 @@
     ],
     "logos/bhagyam-tv-kb-258f995c0d17d0665eea.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/bhi-channel.png": [
@@ -24090,7 +24097,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/cbn-tv-usa.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/cc-net-500387d0e2242b651988.png": [
       "IPTV-Playlist.m3u",
@@ -26977,6 +26985,7 @@
     ],
     "logos/friends-tv-kb-4b6f3a5f67b82cbc585c.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/friends-tv.png": [
@@ -30621,6 +30630,7 @@
     ],
     "logos/nijam-tv-kb-dd26fe60e9ecb4ac23f8.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/niki-junior-6ace81a2d5.png": [
@@ -32402,6 +32412,7 @@
     ],
     "logos/shri-shyam-tv-kb-33c1ae12d522596a8f1a.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/shubh-cinema-tv.png": [
@@ -33821,7 +33832,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/the-movie-club-plus-2-ff1bcbf7e8253e8e950b.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/the-movie-club.png": [
       "IPTV-Playlist.m3u",
