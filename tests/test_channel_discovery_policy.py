@@ -894,7 +894,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         # GitHub Pages and raw.githubusercontent.com may host unrelated
         # repositories under one hostname; assert independent collections,
         # not a brittle count of DNS hostnames.
-        self.assertEqual(len(SOURCES), 31)
+        self.assertEqual(len(SOURCES), 39)
         self.assertGreaterEqual(len({url.split("/")[3] for url in urls if "github.io/" in url}), 1)
         self.assertGreaterEqual(sum("raw.githubusercontent.com/" in url for url in urls), 3)
         self.assertTrue(any("nexonic-technologies.github.io" in url for url in urls))
@@ -904,6 +904,14 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertIn(("India", "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u"), SOURCES)
         self.assertIn(("Pakistan", "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pk.m3u"), SOURCES)
         self.assertIn(("India", "https://raw.githubusercontent.com/ttmttm/iptv_2026/master/streams/in.m3u"), SOURCES)
+        self.assertIn(("Bangladesh", "https://raw.githubusercontent.com/amazeyourself/m3u/main/akashgo.m3u"), SOURCES)
+        self.assertIn(("India", "https://raw.githubusercontent.com/amazeyourself/m3u/main/ashokadigital.m3u"), SOURCES)
+        self.assertIn(("India", "https://raw.githubusercontent.com/amazeyourself/m3u/main/ektv.m3u"), SOURCES)
+        self.assertIn(("South Asia", "https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u"), SOURCES)
+        self.assertIn(("South Asia", "https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_COMPLETE.m3u"), SOURCES)
+        self.assertIn(("South Asia", "https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist.m3u"), SOURCES)
+        self.assertIn(("India", "https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist-hindi.m3u"), SOURCES)
+        self.assertIn(("India", "https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist-english-india.m3u"), SOURCES)
         self.assertTrue(any("raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/" in url for url in urls))
         self.assertTrue(any("raw.githubusercontent.com/Rayyan98/my-curated-iptv/" in url for url in urls))
         self.assertTrue(any("raw.githubusercontent.com/SC-MX02/IPTV-BD/" in url for url in urls))
