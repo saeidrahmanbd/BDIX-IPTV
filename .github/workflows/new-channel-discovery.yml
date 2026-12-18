@@ -5,6 +5,7 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 # Owner-requested paired recovery verification: 2026-12-02.
 # Controlled recovery after orphan-backup validation repair: 2026-12-18.
 # Controlled post-merge discovery execution: 2026-12-18 [manual-new-channel-discovery].
+# Owner-authorized manual retry after same-day discovery guard skipped post-merge run: 2026-12-18.
 # Owner-requested full policy revalidation and qualified source sweep: 2026-12-18.
 # Controlled owner-requested recovery after guard-only push runs: 2026-12-18 [manual-new-channel-discovery].
 # Controlled post-Review-repair execution: 2026-12-07.
