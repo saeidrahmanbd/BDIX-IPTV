@@ -563,6 +563,8 @@ def probe_mode(playlist, report, baseline, mode):
             seen.add(urlkey)
     probe_targets = [e for e in targets if e["start"] not in remove_starts]
     results = {}
+    probe_host_status = Counter()
+    probe_host_examples = defaultdict(list)
     verified_starts = set()
     inconclusive_starts = set()
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
@@ -573,6 +575,10 @@ def probe_mode(playlist, report, baseline, mode):
     for e in probe_targets:
         status, reason = results[e["start"]]
         counts[f"stream status: {status}"] += 1
+        host = (urlparse(e["url"]).hostname or "unknown-host").casefold()
+        probe_host_status[(host, status)] += 1
+        if len(probe_host_examples[(host, status)]) < 3:
+            probe_host_examples[(host, status)].append(e["name"])
         if status == "dead":
             # Every probe target is a newly discovered URL. Definitive failures
             # are excluded from the New Channels/New Backups queues.
@@ -764,6 +770,12 @@ def probe_mode(playlist, report, baseline, mode):
         f"- Logo references localized to authentic repository assets: {counts['logos localized to repository assets']}",
         f"- Candidates excluded without authentic local logos: {counts['candidates excluded without authentic local logo']}",
         f"- Candidates retained without authentic local logos (no placeholder used): {counts['candidates retained without authentic local logo']}",
+        "",
+        "### Probe results by host",
+        *(
+            f"- {host}: {status}={count}; examples: {', '.join(probe_host_examples[(host, status)])}"
+            for (host, status), count in sorted(probe_host_status.items(), key=lambda item: (-item[1], item[0][0], item[0][1]))
+        ),
         "",
         "### Stream probe details",
         *(details[:100] if details else ["- No stream removals or uncertain responses to report."]),
