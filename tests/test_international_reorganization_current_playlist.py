@@ -11,16 +11,23 @@ import reorganize_international_playlist as reorg
 import validate_international_playlist as validator
 
 class CurrentInternationalReorganizationTests(unittest.TestCase):
+    def _preserve_published_attribution_for_threshold_test(self):
+        # Threshold tests must reach the threshold branch even just after midnight,
+        # when the published playlist still carries the previous Bangladesh date.
+        lines = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8-sig").splitlines()
+        return lines[1:8]
+
     def test_metadata_only_skips_structural_country_group_threshold(self):
         # IPTV maintenance must not reorganize or enforce International country groups.
-        with patch.object(validator.discovery, "country_group_threshold_issues", return_value=["synthetic threshold issue"]):
-            validator.main(["--metadata-only"])
+        with patch.object(validator, "expected_attribution", return_value=self._preserve_published_attribution_for_threshold_test()):
+            with patch.object(validator.discovery, "country_group_threshold_issues", return_value=["synthetic threshold issue"]):
+                validator.main(["--metadata-only"])
 
     def test_full_validation_still_enforces_country_group_threshold(self):
-        with patch.object(validator.discovery, "country_group_threshold_issues", return_value=["synthetic threshold issue"]):
-            with self.assertRaisesRegex(SystemExit, "Country-group threshold policy failed"):
-                validator.main([])
-
+        with patch.object(validator, "expected_attribution", return_value=self._preserve_published_attribution_for_threshold_test()):
+            with patch.object(validator.discovery, "country_group_threshold_issues", return_value=["synthetic threshold issue"]):
+                with self.assertRaisesRegex(SystemExit, "Country-group threshold policy failed"):
+                    validator.main([])
     def test_indian_travelxp_backup_is_not_promoted_to_primary_entertainment(self):
         attrs = {"tvg-id": "custom.bdix.travelxp", "tvg-country": "IN", "group-title": "Backup"}
         target, kind, reason = reorg.classify(attrs, "Travelxp", "Backup", "IN", promote_backup=True)
