@@ -41,9 +41,9 @@ Automatically generated from the current playlist files and latest published rep
 | Playlist entries / stream rows | 2,087 | 4,160 |
 | Primary entries (excluding queues) | 999 | 2,360 |
 | Backup | 456 | 507 |
-| Review | 492 | 1,185 |
+| Review | 493 | 1,185 |
 | New Channels | 93 | 91 |
-| New Backups | 47 | 17 |
+| New Backups | 46 | 17 |
 
 ### Master Playlist EPG & quality snapshot
 
