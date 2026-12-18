@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-18T16:27:19+00:00**
+Generated: **2026-12-18T16:43:09+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **0fa572e759b363e377b30ea16ee419568f4149a024a44e3b2aa67277bfff8f37**
+- IPTV-Playlist.m3u SHA-256: **3111d4ebc3bbce7f40deff56fee9645ba2c73eeda5733bd5f3c7e99a50ed8b33**
 - International-Playlist.m3u SHA-256: **827af91bd33094f7266f045b76b557da53d9d25a46771e4886b045588c513cc7**
 
 ## Summary
@@ -25,7 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| smarty-a7738131045b33559825.png | PNG | PNG | 1200×1200 | 1024×1024 | downscaled |
+| btv-90ed0e0b994c0abc403a.png | PNG | PNG | 1065×845 | 1024×812 | downscaled |
 
 ## Remaining extension mismatches
 

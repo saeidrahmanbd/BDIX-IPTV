@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T16:27:32.951390+00:00",
+  "generated_at_utc": "2026-12-18T16:43:22.050797+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,17 +11,17 @@
     "International-Playlist.m3u": 4160
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "0fa572e759b363e377b30ea16ee419568f4149a024a44e3b2aa67277bfff8f37",
+    "IPTV-Playlist.m3u": "3111d4ebc3bbce7f40deff56fee9645ba2c73eeda5733bd5f3c7e99a50ed8b33",
     "International-Playlist.m3u": "827af91bd33094f7266f045b76b557da53d9d25a46771e4886b045588c513cc7"
   },
   "status_counts": {
-    "needs_review": 5191,
-    "third_party_verified": 1132
+    "needs_review": 5190,
+    "third_party_verified": 1133
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
-      "needs_review": 2004,
-      "third_party_verified": 159
+      "needs_review": 2003,
+      "third_party_verified": 160
     },
     "International-Playlist.m3u": {
       "needs_review": 3187,
@@ -20186,11 +20186,11 @@
       "channel_name": "BTV",
       "tvg_id": "14",
       "channel_id": "",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-90ed0e0b994c0abc403a.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "reason": "Wikimedia Commons exact-logo search CC BY-SA 3.0 Source page: https://commons.wikimedia.org/wiki/File:BTV_logo_2026.png",
       "registry_conflict": ""
     },
     {

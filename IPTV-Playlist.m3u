@@ -3107,7 +3107,7 @@ http://103.175.73.12:8080/live/347/master.m3u8
 https://itvorigin.multitvsolution.com/idvo/discoverykidshindi.m3u8
 #EXTINF:-1 tvg-id="31" tvg-name="ARY News" tvg-country="BD" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ary-news.png" group-title="New Channels",ARY News
 https://owrcovcrpy.gpcdn.net/bpk-tv/1724/output/index.m3u8
-#EXTINF:-1 tvg-id="14" tvg-name="BTV" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",BTV
+#EXTINF:-1 tvg-id="14" tvg-name="BTV" tvg-country="BD" x-discovery-source-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-90ed0e0b994c0abc403a.png" group-title="New Channels",BTV
 https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/index.m3u8
 #EXTINF:-1 tvg-id="46" tvg-name="BuddyStar HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",BuddyStar HD
 https://nomawnoijl.gpcdn.net/akash/buddystar/playlist.m3u8

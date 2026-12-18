@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5714,
-  "all_explicitly_referenced_logo_files": 3113,
-  "runtime_referenced_logo_files": 3111,
-  "playlist_referenced_logo_files": 3029,
+  "logo_image_files": 5715,
+  "all_explicitly_referenced_logo_files": 3114,
+  "runtime_referenced_logo_files": 3112,
+  "playlist_referenced_logo_files": 3030,
   "apparently_unreferenced_by_any_text_file": 2601,
   "apparently_unreferenced_by_runtime_sources": 2603,
   "missing_explicit_logo_targets": [
@@ -7462,10 +7462,12 @@
     ],
     "logos/9x-jalwa-1-c0acfdc99219da48e945.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/9x-jalwa-2-c0acfdc99219da48e945.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/9x-jalwa.png": [
@@ -7485,6 +7487,7 @@
     ],
     "logos/9xm-1-9bc9547f22ecb588093a.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/9xm.png": [
@@ -9121,6 +9124,10 @@
     "logos/bta-tv-720p-4e7cddfa0e.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/btv-90ed0e0b994c0abc403a.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/btv-action.png": [
       "International-Playlist.m3u",
@@ -17530,6 +17537,7 @@
     ],
     "logos/satv-817fa04ef56ea0588b56.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/saudi-quran-168a35b98fb7c665bce6.png": [
@@ -17784,6 +17792,7 @@
     ],
     "logos/smarty-a7738131045b33559825.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/smithsonian-channel-e41164cabff3cd779219.png": [
@@ -21764,10 +21773,12 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-cinema-hd-1-efd7650d72161d3669a7.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-cinema-hd-2-efd7650d72161d3669a7.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-cinema.png": [
       "IPTV-Playlist.m3u",
@@ -22098,10 +22109,12 @@
     ],
     "logos/9x-jalwa-1-c0acfdc99219da48e945.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/9x-jalwa-2-c0acfdc99219da48e945.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/9x-jalwa.png": [
@@ -22121,6 +22134,7 @@
     ],
     "logos/9xm-1-9bc9547f22ecb588093a.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/9xm.png": [
@@ -23771,6 +23785,10 @@
     "logos/bta-tv-720p-4e7cddfa0e.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/btv-90ed0e0b994c0abc403a.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/btv-action.png": [
       "International-Playlist.m3u",
@@ -32211,6 +32229,7 @@
     ],
     "logos/satv-817fa04ef56ea0588b56.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/saudi-quran-168a35b98fb7c665bce6.png": [
@@ -32466,6 +32485,7 @@
     ],
     "logos/smarty-a7738131045b33559825.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/smithsonian-channel-e41164cabff3cd779219.png": [
@@ -36458,10 +36478,12 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-cinema-hd-1-efd7650d72161d3669a7.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-cinema-hd-2-efd7650d72161d3669a7.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-cinema.png": [
       "IPTV-Playlist.m3u",
