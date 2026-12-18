@@ -1,0 +1,61 @@
+name: Refresh README Repository Statistics
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - IPTV-Playlist.m3u
+      - International-Playlist.m3u
+      - reports/Update Report.md
+      - reports/epg-coverage.md
+      - reports/epg-publish-freshness.md
+      - scripts/update_readme_stats.py
+      - .github/workflows/readme-statistics.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    concurrency:
+      group: iptv-playlist-main-writer-v5
+      cancel-in-progress: false
+      queue: max
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Regenerate README statistics from current sources
+        run: python scripts/update_readme_stats.py
+      - name: Commit updated statistics when changed
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            git clean -fd
+            python scripts/update_readme_stats.py
+            git add README.md
+            if git diff --cached --quiet; then
+              echo "README statistics are already current."
+              exit 0
+            fi
+            git commit -m "Refresh README repository statistics"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "::warning::README push attempt $attempt raced with a newer main commit; retrying from latest main."
+            sleep 3
+          done
+          echo "::error::Could not publish README statistics after three fresh-main attempts."
+          exit 1
