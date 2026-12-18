@@ -535,7 +535,7 @@ def prohibited_channel(
     for candidate in (name, a.get("tvg-name", "")):
         if canonical_channel_name(candidate) in PERMANENTLY_BANNED_CHANNEL_NAMES:
             return "permanently banned channel"
-    if ids & EXCEPTIONAL_INTERNATIONAL_NEWS_IDS:
+    if ids & EXCEPTIONAL_INTERNATIONAL_NEWS_IDS and not iptv_discovery:
         return None
 
     if iptv_discovery:
@@ -661,7 +661,7 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
     diaspora = is_diaspora_channel(a, name)
     fashion = is_fashion_channel(a, name)
     international_news = is_exceptional_international_news(a)
-    if resolved_country not in {"BD", "IN", "PK"} and not international_news:
+    if resolved_country not in {"BD", "IN", "PK"}:
         return None, "country is unknown, conflicting, or outside Bangladesh/India/Pakistan"
 
     explicit_id_countries = {
