@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-12-18 16:42 UTC**  
+Run time: **2026-12-18 16:49 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -9,7 +9,7 @@ Historical mapping index: loaded 336 historical name mappings
 
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 2163 | 1 | 38 | 1 | 0 | 0 | 0 | 0 | 39 |
+| IPTV-Playlist.m3u | 2163 | 0 | 38 | 1 | 0 | 0 | 0 | 0 | 39 |
 | International-Playlist.m3u | 4160 | 0 | 11 | 10 | 374 | 397 | 0 | 0 | 21 |
 
 ## Repair log
@@ -27,7 +27,6 @@ Historical mapping index: loaded 336 historical name mappings
 | IPTV-Playlist.m3u | 2998 | Max Music (1080p) | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 3000 | MNTV Music (1080p) | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 3106 | 77.Discovery Kids | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 3110 | BTV | (missing) | btv-90ed0e0b994c0abc403a.png | [Wikimedia Commons exact-logo search](https://commons.wikimedia.org/wiki/File:BTV_logo_2026.png) | CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0 | replaced |
 | IPTV-Playlist.m3u | 3112 | BuddyStar HD | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 3114 | Cineedge HD | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 3116 | Crazy Ex | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
@@ -81,7 +80,7 @@ Historical mapping index: loaded 336 historical name mappings
 | International-Playlist.m3u | 6061 | TV 21 International | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 6085 | TVS Sports Bureau | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 6275 | Первый Музыкальный RU BY | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 8117 | 7 RadioVisione (720p) | (missing) | (none) | IPTV-org exact ID: 7RadioVisione.it |  | Download/validation failed: HTTP Error 523: <none> |
+| International-Playlist.m3u | 8117 | 7 RadioVisione (720p) | (missing) | (none) | IPTV-org exact ID: 7RadioVisione.it |  | Download/validation failed: HTTP Error 404: Not Found |
 | International-Playlist.m3u | 8117 | 7 RadioVisione (720p) | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 8119 | Abdulmajeed Abdullah (1080p) | (missing) | (none) | IPTV-org exact ID: AbdulmajeedAbdullah.sa |  | Download/validation failed: HTTP Error 403: Forbidden |
 | International-Playlist.m3u | 8119 | Abdulmajeed Abdullah (1080p) | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
