@@ -30,42 +30,6 @@
 
 Free M3U/M3U8 playlist references for compatible IPTV players, featuring Bangladeshi, Indian, Pakistani, sports and international channels. Streams come from external sources; BDIX-IPTV does not host or operate TV channels.
 
-<!-- REPOSITORY_STATS:START -->
-<a id="repository-snapshot"></a>
-## 📊 Live Repository Snapshot
-
-Automatically generated from the current playlist files and latest published reports. Playlist totals count M3U stream rows; primary entries exclude the four maintenance queues.
-
-| Metric | Master Playlist | International Playlist |
-|---|---:|---:|
-| Playlist entries / stream rows | 2,087 | 4,160 |
-| Primary entries (excluding queues) | 999 | 2,360 |
-| Backup | 456 | 507 |
-| Review | 493 | 1,185 |
-| New Channels | 93 | 91 |
-| New Backups | 46 | 17 |
-
-### Master Playlist EPG & quality snapshot
-
-| Metric | Latest reported value |
-|---|---:|
-| Channel IDs audited | 999 |
-| IDs with EPG mapping | 535/999 (53.6%) |
-| IDs with current/future programmes | 490/999 (49.0%) |
-| Local logo coverage | 99.9% |
-| Streams health-tested | 1700 |
-| Stream health failures | 252 |
-| Pre-publish quality gate | PASS |
-| EPG publish freshness | PASS |
-| EPG report generated | 18 Dec 2026, 13:24 UTC |
-| EPG freshness checked | 18 Dec 2026, 13:24 UTC |
-| Update report generated | 18 Dec 2026, 13:33 UTC |
-
-[Update Report](reports/Update%20Report.md) · [EPG Coverage & Mapping](reports/epg-coverage.md) · [EPG Publish Freshness](reports/epg-publish-freshness.md) · [Stream Health](reports/stream-health.md)
-
-> Statistics are snapshots, not uptime guarantees. Stream availability can change at any time. EPG mapping means a source mapping exists; programme coverage means current/future schedule data was found. Neither guarantees that every player displays a guide.
-<!-- REPOSITORY_STATS:END -->
-
 ## 📋 Choose a playlist
 
 | | **Master Playlist** | **International Playlist** |
@@ -252,7 +216,6 @@ A public XMLTV programme guide is published for **IPTV-Playlist.m3u only**. The 
 **XMLTV URL:**
 <https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml>
 
-### What to expect
 
 - **Coverage is partial.** The live snapshot above and the latest [EPG Coverage & Mapping Report](reports/epg-coverage.md) show how many Master Playlist channel IDs have mappings and current/future schedules. Do not assume every channel has guide data.
 - **Matching is by `tvg-id`.** The published guide uses each Master Playlist entry's `tvg-id` as its XMLTV channel ID, not the upstream provider's source ID. A channel can play while its guide remains empty.
@@ -260,7 +223,6 @@ A public XMLTV programme guide is published for **IPTV-Playlist.m3u only**. The 
 - **Publication is validated.** The EPG workflow checks structure, channel IDs, programme titles, intervals, freshness and coverage. If a candidate fails its publication checks, the last validated guide is retained.
 - **Refresh cadence:** the [EPG refresh workflow](.github/workflows/epg-refresh.yml) runs on its configured schedule and relevant input changes. Check the latest report and workflow run for the actual publication status.
 
-### If a channel's guide is empty
 
 1. Confirm the channel's `tvg-id` matches a channel ID in [`epg/epg.xml`](epg/epg.xml).
 2. Refresh the guide in your player.
@@ -270,7 +232,6 @@ A public XMLTV programme guide is published for **IPTV-Playlist.m3u only**. The 
 
 ---
 
-## 🧭 Playlist maintenance queues
 
 The Master Playlist keeps four clearly separated queues. They are not part of the normal channel lineup and are excluded from Xtream publication. They are retained for review and owner-controlled decisions.
 
@@ -303,7 +264,6 @@ A Windows companion for playlist editing, XMLTV management, stream diagnostics, 
 
 *Windows 10/11, 64-bit. The portable executable is unsigned; download only from the official GitHub release.*
 
-## ⚙️ Automated maintenance
 
 GitHub Actions and repository scripts maintain the playlists through controlled, auditable workflows:
 
