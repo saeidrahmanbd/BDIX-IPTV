@@ -901,17 +901,18 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
             re.sub(r"@.*$", "", str(a.get(key, "")).strip().casefold())
             for key in ("tvg-id", "channel-id") if a.get(key)
         }
-        # Only exact permanent IDs are enforced globally. Name-only bans
-        # remain queue-scoped below to avoid deleting an unrelated primary row
-        # that happens to share a display name with a blocked candidate.
-        permanently_banned = bool(normalized_ids & PERMANENTLY_BANNED_CHANNEL_IDS)
-        if permanently_banned:
-            removed.append(name or "(unnamed)")
-            continue
         is_discovery_queue = (
             group in queue_groups
             or bool(re.search(r'group-title="(?:New Channels|New Backups|New Backup)"', extinf_line, re.I))
         )
+        is_manual_review_queue = group in {"Review", "New Channels", "New Backups", "New Backup"}
+        # Permanent identity bans may be removed from manual-review queues,
+        # never from owner-curated primary or Backup groups.
+        permanently_banned = bool(normalized_ids & PERMANENTLY_BANNED_CHANNEL_IDS)
+        permanently_banned = permanently_banned or canonical_channel_name(name) in PERMANENTLY_BANNED_CHANNEL_NAMES
+        if is_manual_review_queue and permanently_banned:
+            removed.append(name or "(unnamed)")
+            continue
         if is_discovery_queue:
             queue_country = channel_country(a)
             reason = prohibited_channel(a, name, queue_country, discovery=True, iptv_discovery=True)
