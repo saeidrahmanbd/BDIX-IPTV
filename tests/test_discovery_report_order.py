@@ -94,7 +94,10 @@ class DiscoveryReportOrderTests(unittest.TestCase):
         self.assertIn("python -m unittest discover -s tests -p 'test_discovery_report_order.py'", source)
         self.assertIn("python -m unittest discover -s tests -p 'test_report_freshness.py'", source)
         self.assertNotIn("python scripts/country_verification.py validate IPTV-Playlist.m3u", source)
-        self.assertIn("path: reports/iptv-channel-discovery.md", source)
+        artifact_paths = source.split("      - name: Upload discovery report", 1)[1]
+        self.assertIn("path: |", artifact_paths)
+        self.assertIn("reports/iptv-channel-discovery.md", artifact_paths)
+        self.assertIn("reports/discovery-owner-protection-debug.json", artifact_paths)
 
 
 if __name__ == "__main__":
