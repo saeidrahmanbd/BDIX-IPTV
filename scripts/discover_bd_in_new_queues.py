@@ -222,8 +222,16 @@ def explicit_foreign_country(
         code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
         if (code := id_country(value))
     }
+    # A recognized BD/IN/PK channel ID is stronger than stale tvg-country
+    # metadata (e.g. an Indian .in stream mirrored with tvg-country="US").
     if {"BD", "IN", "PK"} & id_countries:
         return None
+    # Without a recognized South Asian channel ID, an explicit foreign
+    # tvg-country must not be overridden by a source-feed label. This catches
+    # out-of-scope rows such as BTL TV tagged as NL in a Bangladesh mirror.
+    declared = str(a.get("tvg-country", "")).strip().upper()
+    if declared.casefold() in ISO_CODES and declared not in {"BD", "IN", "PK"}:
+        return declared
     identity = f"{name} {a.get('tvg-name', '')}".casefold()
     if scope in {"BD", "IN", "PK"}:
         if "PK" in id_countries and scope != "PK":
@@ -233,9 +241,6 @@ def explicit_foreign_country(
         if "CA" in id_countries and re.search(r"\bqello\s*concerts?\b", identity):
             return "CA"
         return None
-    declared = str(a.get("tvg-country", "")).strip().upper()
-    if declared.casefold() in ISO_CODES and declared not in {"BD", "IN", "PK"}:
-        return declared
     foreign = sorted(code for code in id_countries if code not in {"BD", "IN", "PK"})
     return foreign[0] if foreign else None
 
