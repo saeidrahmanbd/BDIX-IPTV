@@ -205,6 +205,42 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             finally:
                 os.chdir(old_cwd)
 
+    def test_iptv_duplicate_new_primary_identity_is_reclassified_as_backup(self):
+        import os
+        import tempfile
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            playlist = root / "IPTV-Playlist.m3u"
+            baseline = root / "before.m3u"
+            report = root / "report.md"
+            prefix = '#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Backup"]\\n'
+            rows = (
+                '#EXTINF:-1 tvg-id="ChannelOne.bd" tvg-name="CNA Originals" tvg-country="BD" group-title="New Channels",CNA Originals\\n'
+                'https://one.example/cna.m3u8\\n'
+                '#EXTINF:-1 tvg-id="ChannelTwo.bd" tvg-name="CNA Originals" tvg-country="BD" group-title="New Channels",CNA Originals\\n'
+                'https://two.example/cna.m3u8\\n'
+            )
+            playlist.write_text(prefix + rows, encoding="utf-8")
+            baseline.write_text(prefix, encoding="utf-8")
+            report.write_text("# Report\\n", encoding="utf-8")
+            old_cwd = Path.cwd()
+            os.chdir(root)
+            try:
+                with patch("validate_discovery_run.probe_url", return_value=("verified", "HLS playlist response")):
+                    probe_mode(str(playlist), str(report), str(baseline), "iptv")
+            finally:
+                os.chdir(old_cwd)
+
+            current = playlist.read_text(encoding="utf-8")
+            groups = [
+                __import__("re").search(r'group-title="([^"]+)"', line).group(1)
+                for line in current.splitlines() if line.startswith("#EXTINF:")
+            ]
+            self.assertEqual(groups, ["New Channels", "New Backups"])
+            self.assertIn("duplicate primary candidates reclassified as alternate streams: 1", report.read_text(encoding="utf-8"))
+
     def test_iptv_new_backup_requires_an_already_represented_channel(self):
         import os
         import tempfile
