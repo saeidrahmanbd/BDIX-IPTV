@@ -147,6 +147,13 @@ class MainPlaylistProtectionTests(unittest.TestCase):
                 self.assertEqual(guard.authorized_backup_migration_target(info, url), target)
                 self.assertIsNone(guard.authorized_backup_migration_target(info, url + "?changed=1"))
 
+    def test_owner_approved_bbc_world_review_promotion_requires_exact_endpoint(self):
+        info = '#EXTINF:-1 tvg-name="BBC World" group-title="International",BBC World'
+        url = "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8"
+        self.assertEqual(guard.authorized_review_to_primary_target(info, url, "Review"), "International")
+        self.assertIsNone(guard.authorized_review_to_primary_target(info, url + "?changed=1", "Review"))
+        self.assertIsNone(guard.authorized_review_to_primary_target(info, url, "Backup"))
+
     def test_owner_approved_backup_migration_cannot_use_the_wrong_target_group(self):
         self.assert_guard_blocks(
             [("Backup", "B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "107", "B4UKadak.in@SD")],
