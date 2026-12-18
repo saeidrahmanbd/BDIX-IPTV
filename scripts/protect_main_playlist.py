@@ -2,6 +2,7 @@
 """Protect the owner-curated IPTV playlist during metadata-only maintenance."""
 from __future__ import annotations
 import json
+import hashlib
 import re
 import sys
 from collections import Counter, defaultdict
@@ -361,6 +362,7 @@ def verify(playlist: Path, state: Path):
                 f"New primary identity/name conflict for {identity!r}: {', '.join(sorted(new_names))}."
             )
 
+    unexpected_rows = []
     for url in set(actual) - set(expected):
         if actual[url] != 1:
             failures.append("A new discovery URL is duplicated.")
@@ -368,17 +370,73 @@ def verify(playlist: Path, state: Path):
             explicit_review_hold = (
                 row["group"] == "Review"
                 and re.search(
-                    r'\bx-discovery-hold-reason="(?:unverified-backup-stream|unverified-special-primary)"',
+                    r'\bx-discovery-hold-reason="(?:unverified-backup-stream|unverified-special-primary|unrepresented-new-channel-alternate)"',
                     str(row.get("info", "")),
                     re.I,
                 )
             )
-            if row["group"] not in DISCOVERY_GROUPS and not explicit_review_hold:
+            # The only newly-added rows permitted outside manual-review queues
+            # are exact, owner-approved New Backups migrations. An alternate may
+            # enter Backup only when its represented primary identity remains
+            # present; the sole orphan promotion is exact name+URL+target allowlisted.
+            row_keys = identity_keys(row)
+            represented_primary = any(
+                candidate is not row
+                and candidate.get("group") in PRIMARY_GROUPS
+                and bool(identity_keys(candidate) & row_keys)
+                for candidate in after
+            )
+            new_backup_to_backup = (
+                row.get("group") == "Backup"
+                and is_authorized_new_backup_to_backup_migration(
+                    str(row.get("info", "")), url, "New Backups"
+                )
+                and represented_primary
+                and not str(row.get("number", "")).strip()
+            )
+            new_backup_primary = (
+                row.get("group") in PRIMARY_GROUPS
+                and authorized_new_backup_primary_promotion_target(
+                    str(row.get("info", "")), url, "New Backups"
+                ) == row.get("group")
+                and str(row.get("number", "")).strip().isdigit()
+                and int(str(row.get("number", "")).strip()) > 0
+            )
+            if row["group"] not in DISCOVERY_GROUPS and not explicit_review_hold and not new_backup_to_backup and not new_backup_primary:
                 failures.append(f"New row outside manual queues: {row['name']} ({row['group']}).")
+                unexpected_rows.append({
+                    "name": str(row.get("name", "")),
+                    "group": str(row.get("group", "")),
+                    "ids": sorted(str(value) for value in row.get("ids", []) if value),
+                    "number": str(row.get("number", "")),
+                    "url_sha256": hashlib.sha256(url.encode("utf-8")).hexdigest(),
+                    "matching_baseline_identities": [
+                        {
+                            "name": str(old.get("name", "")),
+                            "group": str(old.get("group", "")),
+                            "url_sha256": hashlib.sha256(str(old.get("url", "")).encode("utf-8")).hexdigest(),
+                        }
+                        for old in before
+                        if identity_keys(old) & row_keys
+                    ],
+                })
             if explicit_review_hold and str(row.get("number", "")).strip():
                 failures.append(f"New Review hold must not have a channel number: {row['name']}.")
 
     if failures:
+        if unexpected_rows:
+            debug_path = Path("reports/discovery-owner-protection-debug.json")
+            debug_path.parent.mkdir(parents=True, exist_ok=True)
+            debug_path.write_text(
+                json.dumps({
+                    "baseline_rows": len(before),
+                    "current_rows": len(after),
+                    "baseline_url_occurrences_after_approved_removals": sum(expected.values()),
+                    "current_url_occurrences": sum(actual.values()),
+                    "unexpected_rows": unexpected_rows,
+                }, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
         for item in failures[:30]:
             print(f"::error::{item}", file=sys.stderr)
         raise SystemExit(f"IPTV owner-protection gate failed with {len(failures)} issue(s).")
