@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5660,
-  "all_explicitly_referenced_logo_files": 3029,
-  "runtime_referenced_logo_files": 3027,
+  "all_explicitly_referenced_logo_files": 3027,
+  "runtime_referenced_logo_files": 3025,
   "playlist_referenced_logo_files": 2941,
-  "apparently_unreferenced_by_any_text_file": 2631,
-  "apparently_unreferenced_by_runtime_sources": 2633,
+  "apparently_unreferenced_by_any_text_file": 2633,
+  "apparently_unreferenced_by_runtime_sources": 2635,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -15576,9 +15576,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/nm-media-channel-adf4a8ecc0dbe61589c3.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/nogoumfmtv-5286d22e76.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -21353,9 +21350,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
-    ],
-    "logos/zodiak-tv.png": [
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/zoo-moo-b735c650d58c9dd89dce.png": [
       "International-Playlist.m3u",
@@ -29815,9 +29809,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/nm-media-channel-adf4a8ecc0dbe61589c3.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/nogoumfmtv-5286d22e76.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -35617,9 +35608,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/zodiak-tv.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/zoo-moo-b735c650d58c9dd89dce.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -36902,6 +36890,7 @@
     "logos/nhk-world-japan.png",
     "logos/nick-bangla.png",
     "logos/nick.png",
+    "logos/nm-media-channel-adf4a8ecc0dbe61589c3.png",
     "logos/nolly-africa-1080p.png",
     "logos/nonstop-kung-fu-dk.png",
     "logos/nonstop-kung-fu-no.png",
@@ -38278,6 +38267,7 @@
     "logos/zee-tv.png",
     "logos/zillarbarta-news.png",
     "logos/zindagi-tv.png",
+    "logos/zodiak-tv.png",
     "logos/zoom-india-nepal.png",
     "logos/zoom-music.png"
   ],
