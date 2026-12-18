@@ -8146,6 +8146,8 @@ https://live.antenna-tv.com/novinki/index.m3u8
 https://live.antenna-tv.com/voennye/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAWesterns.ru@HD" tvg-name="ANTENNA Westerns" tvg-country="RU" channel-id="ANTENNAWesterns.ru@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/antenna-westerns-7527f02fedf9de42e957.png" group-title="New Channels" tvg-content="Movies",ANTENNA Westerns
 https://live.antenna-tv.com/vesterny/index.m3u8
+#EXTINF:-1 tvg-id="Atrescine.es@SD" tvg-name="Atrescine (1080i)" tvg-country="ES" channel-id="Atrescine.es@SD" group-title="New Channels" tvg-content="Movies",Atrescine (1080i)
+http://138.59.177.78:9999/play/a0fv/index.m3u8
 #EXTINF:-1 tvg-id="beINMovies1Premiere.qa@SD" tvg-name="beIN Movies 1 Premiere (720p)" tvg-country="QA" channel-id="beINMovies1Premiere.qa@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-movies-1-premiere-827407d05bfe7ea79622.png" group-title="New Channels" tvg-content="Movies",beIN Movies 1 Premiere (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
 #EXTINF:-1 tvg-id="beINMovies2Action.qa@SD" tvg-name="beIN Movies 2 Action (720p)" tvg-country="QA" channel-id="beINMovies2Action.qa@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bein-movies-2-action-b49ed71afed6ab0e0ec4.png" group-title="New Channels" tvg-content="Movies",beIN Movies 2 Action (720p)
@@ -8172,6 +8174,8 @@ https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8
 http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001
 #EXTINF:-1 tvg-id="CTV.in@SD" tvg-name="CTV (India) (1080p)" tvg-country="IN" channel-id="CTV.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ctv-india-962e9951b95522be8f59.png" group-title="New Channels" tvg-content="Music",CTV (India) (1080p)
 https://stream.ottlive.co.in/ctv/index.m3u8
+#EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us@SD" tvg-name="Ebony TV by Lionsgate (1080p) [Geo-blocked]" tvg-country="US" channel-id="EbonyTVbyLionsgate.us@SD" group-title="New Channels" tvg-content="Movies",Ebony TV by Lionsgate (1080p) [Geo-blocked]
+https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
 #EXTINF:-1 tvg-id="FarraPlay.py@SD" tvg-name="Farra Play (576p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/farra-play-576p.png" tvg-country="PY" channel-id="FarraPlay.py@SD" group-title="New Channels" tvg-content="Music",Farra Play (576p)
 https://stream.farra.com.py/live/farra_low.m3u8
 #EXTINF:-1 tvg-id="FilmMania.hu@Poland" tvg-name="Film Mania Poland" tvg-country="HU" channel-id="FilmMania.hu@Poland" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/film-mania-poland-2d4c70546eef48721541.png" group-title="New Channels" tvg-content="Movies",Film Mania Poland
@@ -8180,8 +8184,24 @@ https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608
 https://live.colatvromania.com/filmmania/manifest
 #EXTINF:-1 tvg-id="FreeTVMovies10Stars.il@SD" tvg-name="FreeTV Movies 10 Stars" tvg-country="IL" channel-id="FreeTVMovies10Stars.il@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/freetv-movies-10-stars-f8cc903ebf4925faa333.png" group-title="New Channels" tvg-content="Movies",FreeTV Movies 10 Stars
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesAction.il@SD" tvg-name="FreeTV Movies Action" tvg-country="IL" channel-id="FreeTVMoviesAction.il@SD" group-title="New Channels" tvg-content="Movies",FreeTV Movies Action
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesComedy.il@SD" tvg-name="FreeTV Movies Comedy" tvg-country="IL" channel-id="FreeTVMoviesComedy.il@SD" group-title="New Channels" tvg-content="Movies",FreeTV Movies Comedy
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesDrama.il@SD" tvg-name="FreeTV Movies Drama" tvg-country="IL" channel-id="FreeTVMoviesDrama.il@SD" group-title="New Channels" tvg-content="Movies",FreeTV Movies Drama
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesFamily.il@SD" tvg-name="FreeTV Movies Family" tvg-country="IL" channel-id="FreeTVMoviesFamily.il@SD" group-title="New Channels" tvg-content="Movies",FreeTV Movies Family
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il@SD" tvg-name="FreeTV Movies Feel Good" tvg-country="IL" channel-id="FreeTVMoviesFeelGood.il@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/freetv-movies-feel-good-48d6dd0e672f2fa9e9fb.png" group-title="New Channels" tvg-content="Movies",FreeTV Movies Feel Good
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesHorror.il@SD" tvg-name="FreeTV Movies Horror" tvg-country="IL" channel-id="FreeTVMoviesHorror.il@SD" group-title="New Channels" tvg-content="Movies",FreeTV Movies Horror
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesIsraeli.il@SD" tvg-name="FreeTV Movies Israeli" tvg-country="IL" channel-id="FreeTVMoviesIsraeli.il@SD" group-title="New Channels" tvg-content="Movies",FreeTV Movies Israeli
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_israeli_movies/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesRomantic.il@SD" tvg-name="FreeTV Movies Romantic" tvg-country="IL" channel-id="FreeTVMoviesRomantic.il@SD" group-title="New Channels" tvg-content="Movies",FreeTV Movies Romantic
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeTVMoviesThriller.il@SD" tvg-name="FreeTV Movies Thriller" tvg-country="IL" channel-id="FreeTVMoviesThriller.il@SD" group-title="New Channels" tvg-content="Movies",FreeTV Movies Thriller
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO2.br@SD" tvg-name="HBO 2 (Brazil) (720p)" tvg-country="BR" channel-id="HBO2.br@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2-brazil-ce01cee671720b3009e5.png" group-title="New Channels" tvg-content="Movies",HBO 2 (Brazil) (720p)
 https://streaming.sattvgo.com.br/HBO2/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO2CentralEurope.hu@HD" tvg-name="HBO 2 Central Europe HD (1080p) [Geo-blocked]" tvg-country="HU" channel-id="HBO2CentralEurope.hu@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2-central-europe-hd-1080p-geo-blocked-ffbdb056d7511d30d004.png" group-title="New Channels" tvg-content="Movies",HBO 2 Central Europe HD (1080p) [Geo-blocked]
@@ -8244,6 +8264,14 @@ https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
 #EXTINF:-1 tvg-id="RiahTV.us@HD" tvg-name="Riah TV (720p)" tvg-country="US" channel-id="RiahTV.us@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/riah-tv-3b5347a71a23317d2ec6.png" group-title="New Channels" tvg-content="Movies",Riah TV (720p)
 https://tv.riahstudio.com/live.m3u8
+#EXTINF:-1 tvg-id="SonyChannel.ar@SD" tvg-name="Sony Channel (Argentina) (1080p)" tvg-country="AR" channel-id="SonyChannel.ar@SD" group-title="New Channels" tvg-content="Movies",Sony Channel (Argentina) (1080p)
+http://138.121.15.230:9002/SONY/index.m3u8
+#EXTINF:-1 tvg-id="SonyChannel.br@SD" tvg-name="Sony Channel (Brazil) (720p)" tvg-country="BR" channel-id="SonyChannel.br@SD" group-title="New Channels" tvg-content="Movies",Sony Channel (Brazil) (720p)
+http://170.83.16.50/SONY_CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="SonyChannel.mx@SD" tvg-name="Sony Channel (Mexico) (720p)" tvg-country="MX" channel-id="SonyChannel.mx@SD" group-title="New Channels" tvg-content="Movies",Sony Channel (Mexico) (720p)
+https://streaming.onnethn.com/SONY_HD/index.m3u8
+#EXTINF:-1 tvg-id="SonyChannelAndes.us@SD" tvg-name="Sony Channel Andes (1080p)" tvg-country="US" channel-id="SonyChannelAndes.us@SD" group-title="New Channels" tvg-content="Movies",Sony Channel Andes (1080p)
+http://15.204.246.24:8080/SonyHD/index.m3u8
 #EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" tvg-name="Star Movies Middle East (720p)" tvg-country="AE" channel-id="StarMoviesMiddleEast.ae@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-movies-middle-east-365e6bc34ae927c48567.png" group-title="New Channels" tvg-content="Movies",Star Movies Middle East (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 #EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" tvg-name="TCM Middle East (1080p)" tvg-country="US" channel-id="TCMMiddleEast.us@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tcm-middle-east-07f82920ace821835ec2.png" group-title="New Channels" tvg-content="Movies",TCM Middle East (1080p)
@@ -8276,6 +8304,8 @@ https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
 http://185.121.1.163:8083/Kinoteatr/index.m3u8
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD" tvg-name="Nashe Novoe Kino" tvg-country="RU" tvg-language="rus" channel-id="NasheNovoeKino.ru@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nashe-novoe-kino-1486528d18.png" group-title="New Backups" tvg-content="Movies",Nashe Novoe Kino
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+#EXTINF:-1 tvg-id="SonyChannelAndes.us@HD" tvg-name="Sony Channel Andes (1080p)" tvg-country="US" channel-id="SonyChannelAndes.us@HD" group-title="New Backups" tvg-content="Movies",Sony Channel Andes (1080p)
+https://cdnbarinas.tvzamora.com/sony/index.m3u8
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="Sony Movies Latin America" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/sony-movies-latin-america-1080p.png" tvg-country="US" tvg-language="spa" channel-id="SonyMoviesLatinAmerica.us@SD" group-title="New Backups" tvg-content="Movies",Sony Movies Latin America
 https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 #EXTINF:-1 tvg-id="custom.viasat-kino-action-ua-movie" tvg-name="Viasat Kino Action" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/viasat-kino-action-576p.png" tvg-country="UA" tvg-language="eng;lat;rus" channel-id="custom.viasat-kino-action-ua-movie" group-title="New Backups" tvg-content="Movies",Viasat Kino Action
@@ -8284,3 +8314,5 @@ http://138.201.201.47/playlist.php?id=viasat_action
 http://138.201.201.47/playlist.php?id=viasat_comedy
 #EXTINF:-1 tvg-id="ViasatKinoWorld.ua@SD" tvg-name="Viasat Kino World" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/viasat-kino-world.png" tvg-country="UA" tvg-language="und" channel-id="ViasatKinoWorld.ua@SD" group-title="New Backups" tvg-content="Movies",Viasat Kino World
 http://138.201.201.47/playlist.php?id=viasat_world
+#EXTINF:-1 tvg-id="vijuTV1000action.ru@HD" tvg-name="viju TV1000 action" tvg-logo="logos/viju-tv1000-action-576p.png" tvg-country="RU" channel-id="vijuTV1000action.ru@HD" group-title="New Backups" tvg-content="Movies",viju TV1000 action
+http://edge01.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
