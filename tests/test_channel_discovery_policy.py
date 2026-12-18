@@ -924,21 +924,21 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         legitimate_existing = channel_identity_keys({"tvg-id": "tsports.bd"}, "T Sports")
         self.assertFalse(identity_id_conflicts(legitimate_variant, legitimate_existing))
 
-    def test_existing_queue_rows_with_primary_id_name_conflicts_are_purged(self):
+    def test_existing_queue_rows_with_identity_conflicts_are_preserved_for_manual_inspection(self):
         text = (
-            '#EXTM3U\n'
-            '#EXTINF:-1 tvg-id="rtv.bd" tvg-country="BD" group-title="Bangladesh",RTV\n'
-            'https://primary.example/rtv.m3u8\n'
-            '#EXTINF:-1 tvg-id="rtv.bd" tvg-country="BD" group-title="New Backups",SportOutdoor.tv\n'
-            'https://candidate.example/sportoutdoor.m3u8\n'
-            '#EXTINF:-1 tvg-id="tsports.bd" tvg-country="BD" group-title="Sports",T Sports\n'
-            'https://primary.example/tsports.m3u8\n'
-            '#EXTINF:-1 tvg-id="tsports.bd" tvg-country="BD" group-title="New Backups",T Sports HD\n'
-            'https://candidate.example/tsports-hd.m3u8\n'
+            '#EXTM3U\\n'
+            '#EXTINF:-1 tvg-id="rtv.bd" tvg-country="BD" group-title="Bangladesh",RTV\\n'
+            'https://primary.example/rtv.m3u8\\n'
+            '#EXTINF:-1 tvg-id="rtv.bd" tvg-country="BD" group-title="New Backups",SportOutdoor.tv\\n'
+            'https://candidate.example/sportoutdoor.m3u8\\n'
+            '#EXTINF:-1 tvg-id="tsports.bd" tvg-country="BD" group-title="Sports",T Sports\\n'
+            'https://primary.example/tsports.m3u8\\n'
+            '#EXTINF:-1 tvg-id="tsports.bd" tvg-country="BD" group-title="New Backups",T Sports HD\\n'
+            'https://candidate.example/tsports-hd.m3u8\\n'
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
-        self.assertIn("SportOutdoor.tv", removed)
-        self.assertNotIn("SportOutdoor.tv", filtered)
+        self.assertEqual(removed, [])
+        self.assertIn("SportOutdoor.tv", filtered)
         self.assertIn("T Sports HD", filtered)
 
     def test_religious_channels_must_be_confirmed_islamic_for_all_source_countries(self):
