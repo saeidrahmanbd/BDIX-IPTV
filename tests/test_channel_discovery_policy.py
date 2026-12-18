@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from discover_bd_in_new_queues import (
     PERMANENTLY_BANNED_CHANNEL_NAMES, PERMANENTLY_BANNED_CHANNEL_IDS, canonical_channel_name, SOURCES,
     evaluate, extinf, explicit_foreign_country, prohibited_channel, purge_forbidden_existing_queue_rows,
-    is_indian_discovery_candidate, known_indian_forbidden_category,
+    is_indian_discovery_candidate, known_indian_forbidden_category, iptv_discovery_genre,
     normalize_queue_logo, normalize_existing_queue_roles, channel_identity_keys, parse, queue_extinf,
 )
 
@@ -843,14 +843,34 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(found, expected)
 
 
-    def test_indian_bangla_non_news_and_diaspora_channels_are_allowed(self):
+    def test_indian_bangla_is_only_eligible_when_genre_is_permitted(self):
         bangla = {"tvg-id": "BanglaPlus.in", "tvg-country": "IN", "tvg-language": "ben", "group-title": "Entertainment"}
         candidate, reason = evaluate("India", bangla, "Bangla Plus", "https://example.org/bangla/index.m3u8")
         self.assertIsNotNone(candidate, reason)
+        not_genre = {**bangla, "group-title": "Indian Bangla"}
+        candidate, reason = evaluate("India", not_genre, "Bangla Plus", "https://example.org/bangla/index.m3u8")
+        self.assertIsNone(candidate)
+        self.assertIn("genre is not positively verified", reason)
         news = {**bangla, "group-title": "News"}
         candidate, reason = evaluate("India", news, "Bangla News", "https://example.org/bangla-news/index.m3u8")
         self.assertIsNone(candidate)
         self.assertIn("news", reason)
+
+    def test_india_and_pakistan_only_allow_movies_music_and_entertainment(self):
+        allowed = ("Movies", "Music", "Entertainment")
+        rejected = ("News", "Sports", "Kids", "Documentaries", "Religious", "Education", "Business", "Knowledge", "Fashion", "Indian Bangla")
+        for country, suffix in (("India", "in"), ("Pakistan", "pk")):
+            for genre in allowed:
+                with self.subTest(country=country, genre=genre):
+                    attrs = {"tvg-id": f"SampleChannel.{suffix}", "tvg-country": suffix.upper(), "group-title": genre}
+                    candidate, reason = evaluate(country, attrs, f"Sample {genre} Channel", "https://example.org/live/index.m3u8")
+                    self.assertIsNotNone(candidate, reason)
+            for genre in rejected:
+                with self.subTest(country=country, genre=genre):
+                    attrs = {"tvg-id": f"SampleChannel.{suffix}", "tvg-country": suffix.upper(), "group-title": genre}
+                    candidate, reason = evaluate(country, attrs, f"Sample {genre} Channel", "https://example.org/live/index.m3u8")
+                    self.assertIsNone(candidate)
+                    self.assertTrue(reason)
 
     def test_fashion_channels_are_allowed_in_international(self):
         attrs = {"tvg-id": "FashionTV.fr", "tvg-country": "FR", "group-title": "Fashion"}
