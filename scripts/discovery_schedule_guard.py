@@ -1020,7 +1020,15 @@ def watchdog(workflow_files: list[str]) -> int:
     # triggered by the pushed paths. Existing active/successful-job checks and
     # each target workflow's daily guard prevent duplicate writers.
     repository = os.environ["GITHUB_REPOSITORY"]
-    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN", "")
+    token = os.environ.get("GH_TOKEN", "").strip()
+    if not token:
+        print(
+            "::warning::Watchdog recovery was not attempted because "
+            "WATCHDOG_GH_TOKEN is not configured. Add a repository secret "
+            "with Actions write permission and access to this repository; "
+            "the workflow will not fall back to the restricted GitHub App token."
+        )
+        return 0
     target_date = today_in_bangladesh()
     client = GitHubActions(repository, token)
     # For workflow_run/schedule events, GITHUB_SHA resolves to the current
