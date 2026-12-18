@@ -986,18 +986,29 @@ def insert_queue_rows(current_lines, group, additions, registry):
                 closed.add(last)
             last, last_rank = key, rank[key]
 
-    if len(additions) % 2:
-        raise SystemExit(f"Queue additions for {group!r} are not complete EXTINF/URL pairs.")
     additions_blocks = []
-    for index in range(0, len(additions), 2):
-        block = additions[index:index + 2]
+    index = 0
+    while index < len(additions):
+        if not additions[index].startswith("#EXTINF:"):
+            raise SystemExit(f"Queue addition for {group!r} does not start with EXTINF; discovery write refused.")
+        end = index + 1
+        while end < len(additions) and not additions[end].startswith("#EXTINF:"):
+            end += 1
+        block = additions[index:end]
+        url_positions = [
+            offset for offset, line in enumerate(block)
+            if line.strip().lower().startswith(("http://", "https://"))
+        ]
+        if len(url_positions) != 1 or url_positions[0] != len(block) - 1:
+            raise SystemExit(f"Queue addition for {group!r} must contain exactly one final stream URL; discovery write refused.")
+        if any(not line.startswith("#EXTVLCOPT:") for line in block[1:-1]):
+            raise SystemExit(f"Queue addition for {group!r} contains an unsupported player directive; discovery write refused.")
         info = block[0]
-        if not info.startswith("#EXTINF:") or not block[1].strip().startswith(("http://", "https://")):
-            raise SystemExit(f"Queue addition for {group!r} is malformed; discovery write refused.")
         actual_group = (attrs(info).get("group-title") or "").strip()
         if actual_group != target_key:
             raise SystemExit(f"Queue addition targets {actual_group!r}, expected {group!r}.")
         additions_blocks.append(block)
+        index = end
 
     matching = [i for i, block in enumerate(blocks)
                 if (attrs(next(line for line in block if line.startswith("#EXTINF:"))).get("group-title") or "").strip() == target_key]
