@@ -4,7 +4,7 @@
   "logo_image_files": 5720,
   "all_explicitly_referenced_logo_files": 3119,
   "runtime_referenced_logo_files": 3117,
-  "playlist_referenced_logo_files": 3032,
+  "playlist_referenced_logo_files": 3029,
   "apparently_unreferenced_by_any_text_file": 2601,
   "apparently_unreferenced_by_runtime_sources": 2603,
   "missing_explicit_logo_targets": [
@@ -7547,7 +7547,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/aamar-bangla-42cb7ef19268183f3c72.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -7724,7 +7723,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/al-mahdi-tv-0df1ad3872fe2f9c36c9.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -8660,7 +8658,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/baraza-music-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -10484,7 +10481,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-bharati.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -10653,7 +10649,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/deadly-women.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -11834,7 +11829,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/fight-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -12913,7 +12907,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/highway-thru-hell-57465669971530cb4d6f.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -12958,7 +12951,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/history-hunters-2d7ea250f1724b0908df.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -13126,13 +13118,11 @@
       "reports/logo-source-registry.json"
     ],
     "logos/ibn-tv-0402a2fa0cdbea5e1616.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ibn-tv-africa-180192454973a1fd27fd.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -15664,7 +15654,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/nazara.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nba-antenaplay-3833b6e9a963454d77b3.png": [
@@ -16626,7 +16615,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/popflix-7fa330020296dc492f12.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -16788,7 +16776,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/pulari-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -17464,7 +17451,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/safeer-tv-815e5f4a5adbf5a281a5.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -19517,7 +19503,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/true-history-us.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -21777,7 +21762,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-bollymovies-1080p-geo-blocked-a580247e395485b35c28.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -21942,7 +21926,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/zoom-india-nepal.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zoom-tv.png": [
@@ -22216,7 +22199,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/aamar-bangla-42cb7ef19268183f3c72.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -22394,7 +22376,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/al-mahdi-tv-0df1ad3872fe2f9c36c9.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -23338,7 +23319,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/baraza-music-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -25169,7 +25149,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dd-bharati.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -25338,7 +25317,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/deadly-women.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -26526,7 +26504,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/fight-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -27610,7 +27587,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/highway-thru-hell-57465669971530cb4d6f.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -27655,7 +27631,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/history-hunters-2d7ea250f1724b0908df.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -27824,13 +27799,11 @@
       "reports/logo-source-registry.json"
     ],
     "logos/ibn-tv-0402a2fa0cdbea5e1616.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ibn-tv-africa-180192454973a1fd27fd.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -30369,7 +30342,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/nazara.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nba-antenaplay-3833b6e9a963454d77b3.png": [
@@ -31335,7 +31307,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/popflix-7fa330020296dc492f12.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -31497,7 +31468,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/pulari-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -32176,7 +32146,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/safeer-tv-815e5f4a5adbf5a281a5.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -34239,7 +34208,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/true-history-us.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -36502,7 +36470,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-bollymovies-1080p-geo-blocked-a580247e395485b35c28.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -36671,7 +36638,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/zoom-india-nepal.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zoom-tv.png": [
