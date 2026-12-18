@@ -2038,6 +2038,15 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertRegex(source, r"(?m)^  actions: write")
         self.assertRegex(source, r"(?m)^  contents: read")
         self.assertNotIn("contents: write", source)
+        # Use the workflow-scoped token with the declared Actions permission;
+        # do not depend on a separately maintained PAT/GitHub App secret.
+        self.assertIn("GH_TOKEN: ${{ github.token }}", source)
+        self.assertNotIn("secrets.WATCHDOG_GH_TOKEN", source)
+        # Watchdog tests deliberately simulate API failures. Their diagnostic
+        # output must never be parsed as real GitHub workflow-command annotations.
+        guard_script = (ROOT / "scripts" / "discovery_schedule_guard.py").read_text(encoding="utf-8")
+        self.assertNotIn("::error::", guard_script)
+        self.assertNotIn("::warning::", guard_script)
         self.assertEqual(len(re.findall(r"- cron:", source)), 12)
 
 
