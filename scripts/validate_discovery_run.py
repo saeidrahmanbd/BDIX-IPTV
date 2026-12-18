@@ -800,13 +800,15 @@ def final_mode(playlist, report, baseline, mode):
 
         represented = [
             identity_keys(entry) for entry in entries
-            if entry["group"].casefold() not in {"review", "backup", "backups", "adult"}
+            if entry["group"].casefold() not in queue_groups
+            and entry["group"].casefold() not in {"review", "backup", "backups", "adult"}
             and identity_keys(entry)
         ]
         new_channel_rows = [
             entry for entry in entries
             if entry["group"].casefold() == "new channels" and entry in new_entries
         ]
+        backup_represented = represented + [identity_keys(entry) for entry in new_channel_rows if identity_keys(entry)]
         backup_identity_issues = []
         for index, entry in enumerate(new_channel_rows):
             keys = identity_keys(entry)
@@ -823,7 +825,7 @@ def final_mode(playlist, report, baseline, mode):
         for entry in new_entries:
             if entry["group"].casefold() in {"new backup", "new backups"}:
                 keys = identity_keys(entry)
-                if not any(keys & other for other in represented):
+                if not any(keys & other for other in backup_represented):
                     backup_identity_issues.append(
                         f"New Backups row has no already-represented channel identity: {entry['name']}"
                     )
