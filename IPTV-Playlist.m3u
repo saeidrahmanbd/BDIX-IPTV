@@ -3103,8 +3103,6 @@ http://103.72.101.252:8080/live/1358.m3u8
 http://103.72.101.252:8080/live/414.m3u8
 #EXTINF:-1 tvg-id="ZeeBiskope.in@SD" tvg-country="IN" tvg-name="Zee Biskope (576p)" x-discovery-source-country="IN" group-title="New Channels",Zee Biskope (576p)
 http://103.175.73.12:8080/live/347/master.m3u8
-#EXTINF:-1 tvg-id="ZeeBiskope.in@SD" tvg-country="IN" tvg-name="Zee Biskope (576p)" x-discovery-source-country="IN" group-title="New Backups",Zee Biskope (576p)
-http://103.154.3.101:5001/live/559.m3u8
 #EXTINF:-1 tvg-id="DurontoTV.bd@SD" tvg-country="BD" tvg-name="Duronto TV (1080p)" x-discovery-source-country="BD" group-title="New Backups",Duronto TV (1080p)
 https://livetv.shamon-cable.net:8443/Duronto/index.m3u8
 #EXTINF:-1 tvg-id="7SMusic.in@SD" tvg-country="IN" tvg-name="7S Music (576p)" x-discovery-source-country="IN" group-title="New Backups",7S Music (576p)
@@ -4181,3 +4179,5 @@ http://51.75.127.199:3141/zeetv/index.m3u8
 http://103.72.101.252:8080/live/585.m3u8
 #EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="Zoom.in@Global" tvg-country="IN" tvg-name="Zoom Global (720p)" x-discovery-source-country="IN" group-title="Review",Zoom Global (720p)
 https://d14c63magvk61v.cloudfront.net/strm/channels/zoom/master.m3u8
+#EXTINF:-1 tvg-id="ZeeBiskope.in@SD" tvg-country="IN" tvg-name="Zee Biskope (576p)" x-discovery-source-country="IN" x-discovery-hold-reason="unrepresented-new-channel-alternate" group-title="Review",Zee Biskope (576p)
+http://103.154.3.101:5001/live/559.m3u8
