@@ -140,7 +140,7 @@ IPTV_NON_ISLAMIC_RELIGIOUS_MARKERS = re.compile(
     r"shiva|hanuman|ganesh|jain|jainism|sikh|gurbani|gurubani|buddhist|"
     r"buddhism|buddha|aastha|sadhna|sanskar|jinvani|satsang|jagran|"
     r"disha|darshana|shekinah|calvary|santvani|sharnam|sai\s*tv|sarv\s*dharm\s*sangam|"
-    r"amrit\s*gurbani)\b", re.I
+    r"amrit\s*gurbani|cbn(?:\s+tv)?|shri\s+shyam|bhagyam)\b", re.I
 )
 IPTV_DOCUMENTARY_MARKERS = re.compile(
     r"\b(?:documentar(?:y|ies)|wildlife|nature|history|science|discovery(?:\s+(?:channel|world|turbo))?|"
@@ -277,6 +277,7 @@ PERMANENTLY_BANNED_CHANNEL_NAMES = {
         "E-Vidya 8",
         "E-Vidya 9",
         "Friends TV",
+        "Friends TV KB",
         "HSTV",
         "4 SiDES TV",
         "DD India",
@@ -444,6 +445,14 @@ def channel_identity_keys(a: dict[str, str], name: str) -> set[str]:
         if channel_id:
             keys.add("id:" + channel_id)
     return keys
+
+def identity_id_conflicts(candidate_keys: set[str], known_keys: set[str]) -> bool:
+    """Do not treat a different display identity sharing only an ID as a backup."""
+    shared = candidate_keys & known_keys
+    return (
+        any(key.startswith("id:") for key in shared)
+        and not any(key.startswith("name:") for key in shared)
+    )
 
 
 def parse(text: str):
@@ -1127,6 +1136,11 @@ def main() -> int:
 
     for country, a, name, url in candidates:
         keys = channel_identity_keys(a, name)
+        known_keys = represented_identity_keys | planned_identity_keys
+        if identity_id_conflicts(keys, known_keys):
+            rejected += 1
+            reasons["channel ID conflicts with display name; identity not staged as a backup"] += 1
+            continue
         if keys & represented_identity_keys:
             new_backups.append((country, a, name, url))
         elif keys & planned_identity_keys:
