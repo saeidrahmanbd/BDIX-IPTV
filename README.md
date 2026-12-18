@@ -35,7 +35,7 @@ This project provides public playlist files; it does not provide IPTV subscripti
 
 | | **Master Playlist** | **International Playlist** |
 |---|---|---|
-| **Collection** | Bangladesh, India, Pakistan, sports and selected international channels, plus Kids, Religious and Documentary groups | A separate, broader collection of channels from multiple countries, including an Adult group |
+| **Collection** | Bangladesh, India, Pakistan, sports and selected international channels, plus Kids, Religious and Documentary groups | Country-based and genre-based collections from around the world, including an Adult group |
 | **Sports** | Included | Included |
 | **Adult** | Not included | Separate Adult group |
 | **Get it** | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
@@ -57,7 +57,7 @@ https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Pla
 <!-- CHANNEL_SHOWCASE:START -->
 ## 🖼️ Explore the Channel Collection
 
-A curated visual selection from the Master Playlist's principal groups. Featured artwork is checked against locally hosted logo files, and the remaining-channel counts are regenerated automatically from the current playlist.
+Explore a selection of channels from the Master Playlist, with locally hosted channel artwork.
 
 ### 🇧🇩 Bangladesh
 
@@ -173,7 +173,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 
 <table><tr>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-quran-al-kareem-tv.png" alt="Al Quran Al Kareem TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sunnah-tv.png" alt="Al Sunnah Al Nabawiyah channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/al-sunnah-tv-d39578df44305df801dd.png" alt="Al Sunnah Al Nabawiyah channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/iqra-bangla.png" alt="Iqra Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/peace-tv-bangla.png" alt="Peace TV Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/quran-tv.png" alt="Quran TV channel logo" width="128"></td>
@@ -210,7 +210,7 @@ The M3U/M3U8 playlists work with many IPTV applications and media players. Menu 
 
 ## 🗓️ Shared XMLTV EPG
 
-A public XMLTV programme guide is available for the **Master Playlist**. A channel needs a matching `tvg-id` and schedule data in the guide to display programme information.
+A public XMLTV programme guide is available for the **Master Playlist**. As of 18 December 2026, the guide contains matching channel IDs for **535 of 999 primary channels (53.6%)**. A matching ID does not guarantee that current programme schedules are available for every channel.
 
 ![Illustrative XMLTV program guide preview; program titles are examples, not live schedules](assets/epg-timeline.svg)
 
