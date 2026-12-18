@@ -94,7 +94,7 @@ def snapshot(playlist: Path, state: Path):
     payload = {
         "rows": [
             {"url": row["url"], "group": row["group"], "number": row["number"],
-             "ids": sorted(row["ids"]), "name": row["name"]}
+             "ids": sorted(row["ids"]), "name": row["name"], "info": row["info"]}
             for row in rows
         ],
         "category_registry": category_registry(playlist),
@@ -157,20 +157,28 @@ def verify(playlist: Path, state: Path):
     # Exact, owner-authorized removals from discovery queues are allowed only
     # when the stored name/IDs/group and URL match the central removal policy.
     for index, row in enumerate(before):
-        if str(row.get("group", "")).strip() not in {"New Channels", "New Backups"}:
-            continue
         identifiers = sorted(str(value) for value in row.get("ids", []) if value)
         id_attrs = " ".join(
             f'{key}="{identifiers[i]}"'
             for i, key in enumerate(("tvg-id", "channel-id"))
             if i < len(identifiers)
         )
-        info = (
+        info = str(row.get("info") or (
             f'#EXTINF:-1 {id_attrs} tvg-name="{row.get("name", "")}" '
             f'group-title="{row.get("group", "")}",{row.get("name", "")}'
-        )
+        ))
         if is_authorized_removal(info, str(row.get("url", ""))):
             allowed_indexes.add(index)
+            continue
+
+        if str(row.get("group", "")).strip() in DISCOVERY_GROUPS:
+            # Reuse the discovery writer's exact policy to distinguish a
+            # prohibited queue cleanup from accidental candidate loss.
+            from discover_bd_in_new_queues import purge_forbidden_existing_queue_rows
+            one_row = "#EXTM3U\\n" + info + "\\n" + str(row.get("url", "")) + "\\n"
+            _, removed = purge_forbidden_existing_queue_rows(one_row)
+            if removed:
+                allowed_indexes.add(index)
 
     expected_rows = [row for index, row in enumerate(before) if index not in allowed_indexes]
     expected = Counter(str(row["url"]) for row in expected_rows)
