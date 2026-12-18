@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T10:43:15+00:00",
+  "generated": "2026-12-18T12:51:48+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -2816,7 +2816,7 @@
         "custom.bbcworld"
       ],
       "groups": [
-        "Review"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -5497,7 +5497,7 @@
     },
     "deewanahd": {
       "names": [
-        "Deewana HD"
+        "Deewana"
       ],
       "ids": [
         "deewanahd.in"
@@ -10261,6 +10261,20 @@
       ],
       "groups": [
         "Indian Bangla"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "nmmediachannelhd": {
+      "names": [
+        "NM Media Channel HD (1080p) [Not 24/7]"
+      ],
+      "ids": [
+        "nmmediachannelhd.in@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -15617,6 +15631,20 @@
       ],
       "groups": [
         "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "zodiaktv": {
+      "names": [
+        "Zodiak TV (1080p)"
+      ],
+      "ids": [
+        "zodiaktv.in@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,

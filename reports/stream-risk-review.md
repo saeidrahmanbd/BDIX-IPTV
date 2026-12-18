@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-18T10:43:15+00:00**
-IPTV-Playlist.m3u SHA-256: **cabd3a959a0f9bb0643a7313bb583eb731c7910f67553aaaf199bac7e2acbc0c**
+Generated: **2026-12-18T12:51:48+00:00**
+IPTV-Playlist.m3u SHA-256: **bf9bf10299917a64fc5a2fc60139843ac55659dede41dea4510c1e3c159cee52**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -22,13 +22,14 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1700 |
-| Reachable | 1440 |
-| Failed this check | 260 |
+| Streams tested | 1702 |
+| Reachable | 1450 |
+| Failed this check | 252 |
 | Persistent failures (3+ consecutive) | 77 |
 
 ### Persistent failures
 
+- **BBC World** — International — consecutive failed days: **3** — HTTP 404
 - **8XM** — Review — consecutive failed days: **19** — HTTP 404
 - **A Sports** — Review — consecutive failed days: **10** — HTTP 404
 - **AMN TV** — Review — consecutive failed days: **22** — HTTP 404
@@ -40,7 +41,6 @@ Generated from the current playlist and latest available stream-health report. C
 - **Ananda TV** — Review — consecutive failed days: **10** — HTTP 404
 - **Asian TV** — Review — consecutive failed days: **10** — HTTP 404
 - **Asian TV** — Review — consecutive failed days: **10** — HTTP 404
-- **BBC World** — Review — consecutive failed days: **3** — HTTP 404
 - **Bangla TV** — Review — consecutive failed days: **10** — HTTP 404
 - **Bangla TV** — Review — consecutive failed days: **10** — HTTP 404
 - **Bangla Vision** — Review — consecutive failed days: **10** — HTTP 404
