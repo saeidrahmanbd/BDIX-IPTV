@@ -1050,9 +1050,9 @@ def insert_queue_rows(current_lines, group, additions, registry):
 
 
 def main() -> int:
-    # Preserve all valid existing rows byte-for-byte. Remove only discovery-queue
-    # rows that now violate the permanent denylist, country/genre policy, or
-    # primary channel identity; never rewrite unrelated primary/Backup/Review rows.
+    # Preserve all valid existing rows byte-for-byte. Remove only prohibited discovery-queue rows
+    # that fail the permanent denylist, country/genre policy or channel-type checks.
+    # Identity-only conflicts remain for manual inspection; primary/Backup/Review rows stay intact.
     original = PLAYLIST.read_text(encoding="utf-8-sig")
     original, purged_existing = purge_forbidden_existing_queue_rows(original)
     moved_to_channels: list[str] = []
