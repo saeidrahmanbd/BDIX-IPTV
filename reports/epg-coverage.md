@@ -1,139 +1,139 @@
 # EPG Coverage & Mapping Report
 
-Generated: **2026-12-17T08:14:34+00:00**
+Generated: **2026-12-18T13:24:30+00:00**
 
 This report audits active unique channel identities in IPTV-Playlist.m3u only. A source mapping is not counted as usable current/future coverage unless it has a valid programme interval and valid non-empty multilingual title data within the generator's -6-hour/+7-day window; English titles rank first, then Bengali, then other valid languages.
 The XMLTV guide is published at **epg/epg.xml**. The published guide uses the playlist's tvg-id as the XMLTV channel ID, not the upstream provider's source ID.
 
 ## Overall Coverage
 
-- Active unique playlist channel IDs audited: **1011**
-- IDs with an EPG source mapping: **540/1011 (53.4%)**
-- IDs with usable current/future source schedules (nonblank multilingual titles (English preferred, then Bengali, then other valid languages)): **495/1011 (49.0%)**
-- IDs with no EPG source mapping: **471**
+- Active unique playlist channel IDs audited: **999**
+- IDs with an EPG source mapping: **535/999 (53.6%)**
+- IDs with usable current/future source schedules (nonblank multilingual titles (English preferred, then Bengali, then other valid languages)): **490/999 (49.0%)**
+- IDs with no EPG source mapping: **464**
 
 ## Coverage by Playlist Group
 
 | Group | Active IDs | Mapped IDs | Current/future | No mapping |
 |---|---:|---:|---:|---:|
-| Bangladesh | 69 | 5 | 4 | 64 |
+| Bangladesh | 66 | 5 | 4 | 61 |
 | Documentaries | 64 | 50 | 43 | 14 |
-| Indian Bangla | 35 | 26 | 22 | 9 |
-| Indian Entertainment | 173 | 127 | 120 | 46 |
-| Indian Movies | 79 | 56 | 53 | 23 |
-| Indian Music | 68 | 54 | 49 | 14 |
-| International | 204 | 85 | 75 | 119 |
-| Kids | 65 | 40 | 37 | 25 |
-| Pakistani | 17 | 2 | 2 | 15 |
-| Religious | 54 | 8 | 8 | 46 |
-| Sports | 183 | 87 | 82 | 96 |
+| Indian Bangla | 34 | 25 | 23 | 9 |
+| Indian Entertainment | 171 | 127 | 121 | 44 |
+| Indian Movies | 80 | 57 | 52 | 23 |
+| Indian Music | 70 | 56 | 52 | 14 |
+| International | 201 | 83 | 72 | 118 |
+| Kids | 63 | 38 | 35 | 25 |
+| Pakistani | 16 | 2 | 2 | 14 |
+| Religious | 55 | 9 | 9 | 46 |
+| Sports | 179 | 83 | 77 | 96 |
 
 ## Source Status
 
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz — 946 channel IDs; 698 IDs with usable current/future programmes; 91798 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz — 54 channel IDs; 6 IDs with usable current/future programmes; 58 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz — 557 channel IDs; 529 IDs with usable current/future programmes; 20681 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz — 946 channel IDs; 698 IDs with usable current/future programmes; 86255 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz — 54 channel IDs; 5 IDs with usable current/future programmes; 43 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz — 557 channel IDs; 529 IDs with usable current/future programmes; 18675 eligible programme rows with valid non-empty titles in any language in the guide window
 - **FAILED** — https://www.free-epg.de/api/epg/pk.xml.gz — 0 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window; HTTP Error 503: Service Unavailable
-- **OK** — https://iptv-epg.org/files/epg-in.xml.gz — 411 channel IDs; 268 IDs with usable current/future programmes; 54517 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epg.lat/files/in.xml.gz — 946 channel IDs; 698 IDs with usable current/future programmes; 91798 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epg.lat/files/us.xml.gz — 4471 channel IDs; 4471 IDs with usable current/future programmes; 448531 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://www.free-epg.de/api/epg/in.xml.gz — 938 channel IDs; 795 IDs with usable current/future programmes; 57558 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-in.xml.gz — 411 channel IDs; 268 IDs with usable current/future programmes; 52381 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epg.lat/files/in.xml.gz — 946 channel IDs; 698 IDs with usable current/future programmes; 86255 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epg.lat/files/us.xml.gz — 4471 channel IDs; 4471 IDs with usable current/future programmes; 410295 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://www.free-epg.de/api/epg/in.xml.gz — 938 channel IDs; 795 IDs with usable current/future programmes; 61511 eligible programme rows with valid non-empty titles in any language in the guide window
 - **FAILED** — https://www.free-epg.de/api/epg/us.xml.gz — 0 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window; HTTP Error 503: Service Unavailable
-- **OK** — https://www.open-epg.com/files/india.xml.gz — 1178 channel IDs; 651 IDs with usable current/future programmes; 36025 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-ar.xml.gz — 183 channel IDs; 137 IDs with usable current/future programmes; 22857 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-bg.xml.gz — 116 channel IDs; 100 IDs with usable current/future programmes; 15300 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-br.xml.gz — 182 channel IDs; 138 IDs with usable current/future programmes; 24984 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-ca.xml.gz — 741 channel IDs; 738 IDs with usable current/future programmes; 105571 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-cl.xml.gz — 179 channel IDs; 135 IDs with usable current/future programmes; 22975 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-co.xml.gz — 179 channel IDs; 141 IDs with usable current/future programmes; 23233 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-cz.xml.gz — 258 channel IDs; 221 IDs with usable current/future programmes; 49670 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-de.xml.gz — 437 channel IDs; 381 IDs with usable current/future programmes; 67001 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-es.xml.gz — 295 channel IDs; 272 IDs with usable current/future programmes; 33367 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-fr.xml.gz — 485 channel IDs; 377 IDs with usable current/future programmes; 41669 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-gr.xml.gz — 151 channel IDs; 137 IDs with usable current/future programmes; 12829 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-hu.xml.gz — 152 channel IDs; 131 IDs with usable current/future programmes; 29684 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-it.xml.gz — 306 channel IDs; 263 IDs with usable current/future programmes; 33955 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-mx.xml.gz — 174 channel IDs; 136 IDs with usable current/future programmes; 17431 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-nl.xml.gz — 167 channel IDs; 137 IDs with usable current/future programmes; 35332 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-pe.xml.gz — 125 channel IDs; 100 IDs with usable current/future programmes; 13104 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-pl.xml.gz — 443 channel IDs; 397 IDs with usable current/future programmes; 89078 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-pt.xml.gz — 195 channel IDs; 148 IDs with usable current/future programmes; 29926 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-ro.xml.gz — 282 channel IDs; 256 IDs with usable current/future programmes; 43879 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-ru.xml.gz — 223 channel IDs; 198 IDs with usable current/future programmes; 44558 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-rs.xml.gz — 265 channel IDs; 239 IDs with usable current/future programmes; 26923 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-se.xml.gz — 90 channel IDs; 80 IDs with usable current/future programmes; 15842 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-tr.xml.gz — 107 channel IDs; 80 IDs with usable current/future programmes; 19201 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-gb.xml.gz — 924 channel IDs; 867 IDs with usable current/future programmes; 88276 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-at.xml.gz — 286 channel IDs; 261 IDs with usable current/future programmes; 42932 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-au.xml.gz — 485 channel IDs; 480 IDs with usable current/future programmes; 45868 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-cr.xml.gz — 84 channel IDs; 78 IDs with usable current/future programmes; 9105 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-pa.xml.gz — 121 channel IDs; 113 IDs with usable current/future programmes; 11532 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-py.xml.gz — 79 channel IDs; 70 IDs with usable current/future programmes; 9019 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-sg.xml.gz — 205 channel IDs; 149 IDs with usable current/future programmes; 26843 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://free-epg.de/api/epg/at.xml.gz — 286 channel IDs; 261 IDs with usable current/future programmes; 42932 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://free-epg.de/api/epg/cn.xml.gz — 698 channel IDs; 653 IDs with usable current/future programmes; 30225 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://free-epg.de/api/epg/cr.xml.gz — 84 channel IDs; 78 IDs with usable current/future programmes; 9104 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://www.open-epg.com/files/india.xml.gz — 1178 channel IDs; 767 IDs with usable current/future programmes; 37078 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-ar.xml.gz — 183 channel IDs; 137 IDs with usable current/future programmes; 22168 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-bg.xml.gz — 116 channel IDs; 100 IDs with usable current/future programmes; 12828 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-br.xml.gz — 182 channel IDs; 138 IDs with usable current/future programmes; 24227 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-ca.xml.gz — 741 channel IDs; 736 IDs with usable current/future programmes; 102244 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-cl.xml.gz — 179 channel IDs; 135 IDs with usable current/future programmes; 26263 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-co.xml.gz — 179 channel IDs; 141 IDs with usable current/future programmes; 26236 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-cz.xml.gz — 258 channel IDs; 213 IDs with usable current/future programmes; 43042 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-de.xml.gz — 437 channel IDs; 381 IDs with usable current/future programmes; 63956 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-es.xml.gz — 295 channel IDs; 272 IDs with usable current/future programmes; 31684 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-fr.xml.gz — 485 channel IDs; 377 IDs with usable current/future programmes; 40264 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-gr.xml.gz — 151 channel IDs; 137 IDs with usable current/future programmes; 12513 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-hu.xml.gz — 152 channel IDs; 131 IDs with usable current/future programmes; 28479 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-it.xml.gz — 306 channel IDs; 264 IDs with usable current/future programmes; 32582 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-mx.xml.gz — 174 channel IDs; 136 IDs with usable current/future programmes; 16323 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-nl.xml.gz — 167 channel IDs; 137 IDs with usable current/future programmes; 33951 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-pe.xml.gz — 125 channel IDs; 100 IDs with usable current/future programmes; 15220 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-pl.xml.gz — 443 channel IDs; 398 IDs with usable current/future programmes; 86313 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-pt.xml.gz — 195 channel IDs; 148 IDs with usable current/future programmes; 28609 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-ro.xml.gz — 282 channel IDs; 257 IDs with usable current/future programmes; 41938 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-ru.xml.gz — 223 channel IDs; 198 IDs with usable current/future programmes; 43761 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-rs.xml.gz — 265 channel IDs; 239 IDs with usable current/future programmes; 24752 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-se.xml.gz — 90 channel IDs; 80 IDs with usable current/future programmes; 15303 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-tr.xml.gz — 107 channel IDs; 80 IDs with usable current/future programmes; 18174 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-gb.xml.gz — 924 channel IDs; 867 IDs with usable current/future programmes; 85666 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-at.xml.gz — 286 channel IDs; 261 IDs with usable current/future programmes; 41001 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-au.xml.gz — 485 channel IDs; 481 IDs with usable current/future programmes; 44731 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-cr.xml.gz — 84 channel IDs; 78 IDs with usable current/future programmes; 8122 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-pa.xml.gz — 121 channel IDs; 113 IDs with usable current/future programmes; 10219 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-py.xml.gz — 79 channel IDs; 70 IDs with usable current/future programmes; 8528 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-sg.xml.gz — 205 channel IDs; 149 IDs with usable current/future programmes; 25788 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://free-epg.de/api/epg/at.xml.gz — 286 channel IDs; 261 IDs with usable current/future programmes; 41000 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://free-epg.de/api/epg/cn.xml.gz — 698 channel IDs; 656 IDs with usable current/future programmes; 22916 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://free-epg.de/api/epg/cr.xml.gz — 84 channel IDs; 78 IDs with usable current/future programmes; 8121 eligible programme rows with valid non-empty titles in any language in the guide window
 - **FAILED** — https://free-epg.de/api/epg/ee.xml.gz — 0 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window; HTTP Error 503: Service Unavailable
-- **OK** — https://free-epg.de/api/epg/pa.xml.gz — 121 channel IDs; 113 IDs with usable current/future programmes; 8208 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://free-epg.de/api/epg/sa.xml.gz — 138 channel IDs; 18 IDs with usable current/future programmes; 792 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://free-epg.de/api/epg/pa.xml.gz — 121 channel IDs; 113 IDs with usable current/future programmes; 10218 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://free-epg.de/api/epg/sa.xml.gz — 138 channel IDs; 18 IDs with usable current/future programmes; 810 eligible programme rows with valid non-empty titles in any language in the guide window
 - **NO_PROGRAMMES** — https://free-epg.de/api/epg/ua.xml.gz — 231 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://i.mjh.nz/SamsungTVPlus/in.xml — 204 channel IDs; 199 IDs with usable current/future programmes; 2011 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://i.mjh.nz/SamsungTVPlus/us.xml — 593 channel IDs; 591 IDs with usable current/future programmes; 4999 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://i.mjh.nz/SamsungTVPlus/gb.xml — 284 channel IDs; 284 IDs with usable current/future programmes; 2447 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml — 706 channel IDs; 649 IDs with usable current/future programmes; 59349 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://i.mjh.nz/SamsungTVPlus/in.xml — 204 channel IDs; 200 IDs with usable current/future programmes; 2046 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://i.mjh.nz/SamsungTVPlus/us.xml — 593 channel IDs; 591 IDs with usable current/future programmes; 4976 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://i.mjh.nz/SamsungTVPlus/gb.xml — 284 channel IDs; 284 IDs with usable current/future programmes; 2431 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml — 706 channel IDs; 649 IDs with usable current/future programmes; 53940 eligible programme rows with valid non-empty titles in any language in the guide window
 - **NO_PROGRAMMES** — https://m3u-edit.com/epg-source.php?file=india_tataplay.xml.gz — 717 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=IN1.xml.gz — 946 channel IDs; 698 IDs with usable current/future programmes; 66483 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=IN4.xml.gz — 557 channel IDs; 529 IDs with usable current/future programmes; 13138 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=BG1.xml.gz — 86 channel IDs; 67 IDs with usable current/future programmes; 4753 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=BEIN1.xml.gz — 80 channel IDs; 78 IDs with usable current/future programmes; 2734 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=FR1.xml.gz — 574 channel IDs; 411 IDs with usable current/future programmes; 24194 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=HU1.xml.gz — 193 channel IDs; 162 IDs with usable current/future programmes; 16648 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=ID1.xml.gz — 283 channel IDs; 156 IDs with usable current/future programmes; 10133 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=LT1.xml.gz — 89 channel IDs; 74 IDs with usable current/future programmes; 6150 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz — 703 channel IDs; 703 IDs with usable current/future programmes; 57137 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=UA1.xml.gz — 1219 channel IDs; 1138 IDs with usable current/future programmes; 80254 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://m3u-edit.com/epg-source.php?file=US2.xml.gz — 793 channel IDs; 777 IDs with usable current/future programmes; 44924 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=IN1.xml.gz — 946 channel IDs; 698 IDs with usable current/future programmes; 61258 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=IN4.xml.gz — 557 channel IDs; 21 IDs with usable current/future programmes; 983 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=BG1.xml.gz — 86 channel IDs; 67 IDs with usable current/future programmes; 3886 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=BEIN1.xml.gz — 80 channel IDs; 78 IDs with usable current/future programmes; 2341 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=FR1.xml.gz — 574 channel IDs; 411 IDs with usable current/future programmes; 22128 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=HU1.xml.gz — 193 channel IDs; 161 IDs with usable current/future programmes; 15168 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=ID1.xml.gz — 283 channel IDs; 157 IDs with usable current/future programmes; 9346 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=LT1.xml.gz — 89 channel IDs; 75 IDs with usable current/future programmes; 5668 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz — 703 channel IDs; 703 IDs with usable current/future programmes; 52250 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=UA1.xml.gz — 1219 channel IDs; 1137 IDs with usable current/future programmes; 69839 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://m3u-edit.com/epg-source.php?file=US2.xml.gz — 793 channel IDs; 777 IDs with usable current/future programmes; 39998 eligible programme rows with valid non-empty titles in any language in the guide window
 - **NO_PROGRAMMES** — https://m3u-edit.com/epg-source.php?file=india_dishtv.in.xml — 394 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml — 761 channel IDs; 760 IDs with usable current/future programmes; 85059 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml — 1503 channel IDs; 1321 IDs with usable current/future programmes; 73898 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml — 290 channel IDs; 254 IDs with usable current/future programmes; 7371 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/zee5.xml — 123 channel IDs; 108 IDs with usable current/future programmes; 23310 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/slingtv.xml — 6 channel IDs; 6 IDs with usable current/future programmes; 110 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://avkb.short.gy/epg.xml.gz — 1437 channel IDs; 535 IDs with usable current/future programmes; 27590 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://avkb.short.gy/jioepg.xml.gz — 1238 channel IDs; 1038 IDs with usable current/future programmes; 24087 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml — 762 channel IDs; 745 IDs with usable current/future programmes; 76951 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml — 1503 channel IDs; 1321 IDs with usable current/future programmes; 64807 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml — 293 channel IDs; 256 IDs with usable current/future programmes; 7112 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/zee5.xml — 123 channel IDs; 107 IDs with usable current/future programmes; 21811 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/slingtv.xml — 6 channel IDs; 6 IDs with usable current/future programmes; 133 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://avkb.short.gy/epg.xml.gz — 1437 channel IDs; 576 IDs with usable current/future programmes; 10349 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://avkb.short.gy/jioepg.xml.gz — 1232 channel IDs; 42 IDs with usable current/future programmes; 698 eligible programme rows with valid non-empty titles in any language in the guide window
 - **NO_PROGRAMMES** — https://avkb.short.gy/tsepg.xml.gz — 717 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz — 487 channel IDs; 383 IDs with usable current/future programmes; 30346 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://www.open-epg.com/files/unitedkingdom.xml.gz — 772 channel IDs; 752 IDs with usable current/future programmes; 21521 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz — 793 channel IDs; 778 IDs with usable current/future programmes; 65123 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://iptv-epg.org/files/epg-us.xml.gz — 12595 channel IDs; 12121 IDs with usable current/future programmes; 941960 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz — 912 channel IDs; 798 IDs with usable current/future programmes; 66720 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz — 345 channel IDs; 279 IDs with usable current/future programmes; 45079 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz — 696 channel IDs; 695 IDs with usable current/future programmes; 66617 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz — 751 channel IDs; 729 IDs with usable current/future programmes; 65470 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz — 1099 channel IDs; 817 IDs with usable current/future programmes; 80030 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz — 266 channel IDs; 250 IDs with usable current/future programmes; 21872 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz — 256 channel IDs; 240 IDs with usable current/future programmes; 19368 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz — 574 channel IDs; 411 IDs with usable current/future programmes; 36538 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz — 323 channel IDs; 304 IDs with usable current/future programmes; 21010 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz — 143 channel IDs; 132 IDs with usable current/future programmes; 10416 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz — 193 channel IDs; 162 IDs with usable current/future programmes; 16640 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz — 196 channel IDs; 152 IDs with usable current/future programmes; 15732 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz — 163 channel IDs; 131 IDs with usable current/future programmes; 11435 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz — 175 channel IDs; 162 IDs with usable current/future programmes; 13460 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz — 159 channel IDs; 157 IDs with usable current/future programmes; 22647 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz — 636 channel IDs; 588 IDs with usable current/future programmes; 90111 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz — 370 channel IDs; 355 IDs with usable current/future programmes; 36048 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz — 31 channel IDs; 30 IDs with usable current/future programmes; 4304 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz — 178 channel IDs; 140 IDs with usable current/future programmes; 14334 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz — 266 channel IDs; 41 IDs with usable current/future programmes; 3790 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz — 97 channel IDs; 92 IDs with usable current/future programmes; 8767 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz — 487 channel IDs; 383 IDs with usable current/future programmes; 27934 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://www.open-epg.com/files/unitedkingdom.xml.gz — 772 channel IDs; 752 IDs with usable current/future programmes; 29799 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz — 793 channel IDs; 777 IDs with usable current/future programmes; 60471 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://iptv-epg.org/files/epg-us.xml.gz — 12595 channel IDs; 12121 IDs with usable current/future programmes; 928024 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz — 912 channel IDs; 800 IDs with usable current/future programmes; 84740 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz — 345 channel IDs; 279 IDs with usable current/future programmes; 42850 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz — 696 channel IDs; 695 IDs with usable current/future programmes; 65244 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz — 751 channel IDs; 729 IDs with usable current/future programmes; 60934 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz — 1099 channel IDs; 790 IDs with usable current/future programmes; 61513 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz — 266 channel IDs; 249 IDs with usable current/future programmes; 20023 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz — 256 channel IDs; 240 IDs with usable current/future programmes; 17954 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz — 574 channel IDs; 411 IDs with usable current/future programmes; 34461 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz — 323 channel IDs; 304 IDs with usable current/future programmes; 19698 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz — 143 channel IDs; 132 IDs with usable current/future programmes; 13376 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz — 193 channel IDs; 161 IDs with usable current/future programmes; 15154 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz — 196 channel IDs; 152 IDs with usable current/future programmes; 14409 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz — 163 channel IDs; 131 IDs with usable current/future programmes; 10635 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz — 175 channel IDs; 162 IDs with usable current/future programmes; 12069 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz — 159 channel IDs; 157 IDs with usable current/future programmes; 21169 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz — 636 channel IDs; 588 IDs with usable current/future programmes; 84900 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz — 370 channel IDs; 356 IDs with usable current/future programmes; 33718 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz — 31 channel IDs; 30 IDs with usable current/future programmes; 4187 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz — 178 channel IDs; 140 IDs with usable current/future programmes; 13264 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz — 266 channel IDs; 41 IDs with usable current/future programmes; 3296 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz — 97 channel IDs; 92 IDs with usable current/future programmes; 7953 eligible programme rows with valid non-empty titles in any language in the guide window
 - **OK** — https://hum.tv/schedule/ — 1 channel IDs; 1 IDs with usable current/future programmes; 21 eligible programme rows with valid non-empty titles in any language in the guide window
 - **FAILED** — RTV official daily schedule (Bangladesh) — 0 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window; Could not obtain a current official RTV schedule over verified HTTPS (rtvbd.tv/schedule.php: HTTPError: Not Found; rtvonline.com: no daily schedule article link; rtvonline.com: no daily schedule article link; rtvonline.c
-- **OK** — https://migrate.btvlive.gov.bd/channel/BTV — 1 channel IDs; 1 IDs with usable current/future programmes; 72 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — Maasranga official weekly grid (undated) — 1 channel IDs; 1 IDs with usable current/future programmes; 180 eligible programme rows with valid non-empty titles in any language in the guide window
-- **OK** — ARY Digital official weekly schedule (Pakistan) — 1 channel IDs; 1 IDs with usable current/future programmes; 29 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — https://migrate.btvlive.gov.bd/channel/BTV — 1 channel IDs; 1 IDs with usable current/future programmes; 61 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — Maasranga official weekly grid (undated) — 1 channel IDs; 1 IDs with usable current/future programmes; 184 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — ARY Digital official weekly schedule (Pakistan) — 1 channel IDs; 1 IDs with usable current/future programmes; 28 eligible programme rows with valid non-empty titles in any language in the guide window
 - **FAILED** — M3U4U XMLTV (private Actions secret) — 0 channel IDs; 0 IDs with usable current/future programmes; 0 eligible programme rows with valid non-empty titles in any language in the guide window; details suppressed for private source
-- **OK** — iptv-org/epg (targeted build-time guide) — 39 channel IDs; 25 IDs with usable current/future programmes; 2608 eligible programme rows with valid non-empty titles in any language in the guide window
+- **OK** — iptv-org/epg (targeted build-time guide) — 42 channel IDs; 28 IDs with usable current/future programmes; 2729 eligible programme rows with valid non-empty titles in any language in the guide window
 
 ## Channels Requiring Attention
 
@@ -150,7 +150,6 @@ The table includes every active channel identity without usable current/future g
 | Bangladesh | Bangla TV | BanglaTV.bd | - | NO_GUIDE_HIT |
 | Bangladesh | Banglar Kontho 24 | BanglarKontho24.bd@SD | - | NO_GUIDE_HIT |
 | Bangladesh | Bijoy TV | BijoyTV.bd | - | NO_GUIDE_HIT |
-| Bangladesh | Biswa Bangla 24 | BiswaBangla24.us@SD | - | NO_GUIDE_HIT |
 | Bangladesh | Boishakhi TV | BoishakhiTV.bd | - | NO_GUIDE_HIT |
 | Bangladesh | BTV Chattogram | BTVChattogram.bd | - | NO_GUIDE_HIT |
 | Bangladesh | BTV News | BTVNews.bd | - | NO_GUIDE_HIT |
@@ -183,17 +182,16 @@ The table includes every active channel identity without usable current/future g
 | Bangladesh | Jago News 24 | JagoNews24.bd | - | NO_GUIDE_HIT |
 | Bangladesh | Jalsha Bangla BD | JalshaBanglaBD.bd | - | NO_GUIDE_HIT |
 | Bangladesh | Jamuna TV | JamunaTV.bd | - | NO_GUIDE_HIT |
+| Bangladesh | Jonmo Bhumi TV | JonmoBhumiTV.bd@SD | - | NO_GUIDE_HIT |
 | Bangladesh | Matribhumi TV | MatribhumiTV.bd | - | NO_GUIDE_HIT |
 | Bangladesh | ME TV | METV.bd | - | NO_GUIDE_HIT |
 | Bangladesh | Mohona TV | MohonaTV.bd | - | NO_GUIDE_HIT |
 | Bangladesh | Movie Bangla | MovieBangla.bd | - | NO_GUIDE_HIT |
 | Bangladesh | Music Bangla | MusicBangla.bd@SD | - | NO_GUIDE_HIT |
 | Bangladesh | My TV | MyTV.bd | - | NO_GUIDE_HIT |
-| Bangladesh | News 21 Bangla TV | News21BanglaTV.bd@SD | - | NO_GUIDE_HIT |
 | Bangladesh | News 24 | News24.bd | - | NO_GUIDE_HIT |
 | Bangladesh | Nexus TV | NexusTV.bd | - | NO_GUIDE_HIT |
 | Bangladesh | NRB TV | NRBTV.ca | - | NO_GUIDE_HIT |
-| Bangladesh | NTV | NTV.bd | - | NO_GUIDE_HIT |
 | Bangladesh | Probashi TV | ProbashiTV.bd | - | NO_GUIDE_HIT |
 | Bangladesh | Rajdhani TV | RajdhaniTV.bd | - | NO_GUIDE_HIT |
 | Bangladesh | SA TV | SATV.bd | - | NO_GUIDE_HIT |
@@ -203,7 +201,6 @@ The table includes every active channel identity without usable current/future g
 | Bangladesh | SRK | SRK.bd | - | NO_GUIDE_HIT |
 | Bangladesh | T Sports | TSports.bd | - | NO_GUIDE_HIT |
 | Bangladesh | TBN 24 USA | bd.tbn.24.usa.bd | - | NO_GUIDE_HIT |
-| Bangladesh | Thikana TV | ThikanaTV.us | - | NO_GUIDE_HIT |
 | Bangladesh | Time Television | TimeTelevision.us | - | NO_GUIDE_HIT |
 | Bangladesh | Vision 24 | vision.24.bd | - | NO_GUIDE_HIT |
 | Documentaries | 4K Travel | Travel.us | 4K.TRAVEL.TV.distro | MAPPED_NOT_CURRENTLY_FOUND |
@@ -227,10 +224,8 @@ The table includes every active channel identity without usable current/future g
 | Documentaries | PBS Arts | PBSArts.us | - | NO_GUIDE_HIT |
 | Documentaries | Travel XP Bangla | custom.travelxp.bangla | - | NO_GUIDE_HIT |
 | Documentaries | Wild Planet | WildPlanet.us | - | NO_GUIDE_HIT |
-| Indian Bangla | Aakaash Aath | AakaashAath.in@SD | AakaashAath.in | ts129 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Bangla | Prime TV | custom.tentvprime | PrimeTV.in | 1695 | Prime.TV.in | jtv1695 | ts1278 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Bangla | Tara TV | TaraTV.in | 1612 | MAPPED_NOT_CURRENTLY_FOUND |
-| Indian Bangla | ZB Cinema | ZBCinema.in | 3322 | jtv3322 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Bangla | Amar Bangla Ind | amarbangla.bd | - | NO_GUIDE_HIT |
 | Indian Bangla | B Prime Bangla | BPrimeBangla.in@SD | - | NO_GUIDE_HIT |
 | Indian Bangla | Bangla Plus | BanglaPlus.in | - | NO_GUIDE_HIT |
@@ -240,7 +235,6 @@ The table includes every active channel identity without usable current/future g
 | Indian Bangla | Sananda | SanandaTV.in | - | NO_GUIDE_HIT |
 | Indian Bangla | Sananda TV | custom.sananda-tv | - | NO_GUIDE_HIT |
 | Indian Bangla | SNB Cinema | SNBCinema.in | - | NO_GUIDE_HIT |
-| Indian Entertainment | DD Uttarakhand | DDUttarakhand.in@SD | DDUttarakhand.in | ts1213 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Entertainment | Pear TV | PearTV.in@SD | LIVETV_LIVETVCHANNEL_PEARS_TV | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Entertainment | Shemaroo Umang | ShemarooUmang.in@SD | ShemarooUmang.in | 143779 | SHEMAROO.UMANG.in | Shemaroo.Umang.in | jtv2078 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Entertainment | Suriyan TV | SuriyanTV.in@SD | ts1384 | MAPPED_NOT_CURRENTLY_FOUND |
@@ -270,10 +264,8 @@ The table includes every active channel identity without usable current/future g
 | Indian Entertainment | KCN Kasargod | KCNKasargod.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Kerala Vision | KeralaVision.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Maha Punjabi | MahaPunjabi.in@SD | - | NO_GUIDE_HIT |
-| Indian Entertainment | Malabar Channel Live | MalabarChannelLive.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Malabar Plus | MalabarPlus.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Malappuram Cable Vision | MalappuramCableVision.in@SD | - | NO_GUIDE_HIT |
-| Indian Entertainment | N Vision | NVision.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Nattuvartha | Nattuvartha.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Network Payyanur | NetworkPayyanur.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | New Vision | NewVisionHD.in@SD | - | NO_GUIDE_HIT |
@@ -293,9 +285,11 @@ The table includes every active channel identity without usable current/future g
 | Indian Entertainment | Vii MEDIA | ViiMEDIA.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Wayanad Vision | WayanadVision.in@SD | - | NO_GUIDE_HIT |
 | Indian Entertainment | Wayanad Vision Plus | WayanadVisionPlus.in@SD | - | NO_GUIDE_HIT |
+| Indian Movies | Bollygold | Bollygold.in@HD | IN4000600Q | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Movies | Ekamra Cinema | EkamraCinema.in | Ekamra.Cinema.in | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Movies | Ekamra Manoranjan | EkamraManoranjan.in | EkamraManoranjan.in | Ekamra.Manoranjan.in | ts1207 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Movies | Manoranjan Prime | ManoranjanPrime.in@SD | 154892 | 10000000075992492 | MAPPED_NOT_CURRENTLY_FOUND |
+| Indian Movies | Namma Bangalore | NammaBangalore.in@SD | 3237 | Namma.Bangalore.in | jtv3237 | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Movies | Asianet Cinema | AsianetCinema.in@SD | - | NO_GUIDE_HIT |
 | Indian Movies | Baiscope TV | BaiscopeTV.in | - | NO_GUIDE_HIT |
 | Indian Movies | Bollywood Classic | BollywoodClassic.in | - | NO_GUIDE_HIT |
@@ -321,14 +315,12 @@ The table includes every active channel identity without usable current/future g
 | Indian Movies | Wayanad Vision Movies | WayanadVisionMovies.in@SD | - | NO_GUIDE_HIT |
 | Indian Music | Ekamra Musiq | EkamraMusiq.in | Ekamra.Musiq.in | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Music | Mastiii | Mastiii.in@SD | Mastiii.in | 143308 | MAPPED_NOT_CURRENTLY_FOUND |
-| Indian Music | MH One Music | Mh1Music.in@SD | mh1.(Music).in | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Music | One Paschima | OnePaschima.in@SD | One.Paschima.in | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Music | Steelbird Music | SteelbirdMusic.in@SD | Steelbird.Music.in | MAPPED_NOT_CURRENTLY_FOUND |
 | Indian Music | 7X Punjabi | 7XPunjabi.in | - | NO_GUIDE_HIT |
 | Indian Music | Andy Haryana | AndyHaryana.in@SD | - | NO_GUIDE_HIT |
 | Indian Music | BritAsiaTV | BritAsiaTV | - | NO_GUIDE_HIT |
-| Indian Music | Channel Y | ChannelY | - | NO_GUIDE_HIT |
-| Indian Music | Deewana HD | DEEWANAHD.in | - | NO_GUIDE_HIT |
+| Indian Music | Deewana | DEEWANAHD.in | - | NO_GUIDE_HIT |
 | Indian Music | DS9 Music | custom.ds9music | - | NO_GUIDE_HIT |
 | Indian Music | Hindi Hits | HindiHits.in | - | NO_GUIDE_HIT |
 | Indian Music | NewStar | NewStar.in@SD | - | NO_GUIDE_HIT |
@@ -338,6 +330,7 @@ The table includes every active channel identity without usable current/future g
 | Indian Music | Rana Cable Music | custom.ranacablemusic | - | NO_GUIDE_HIT |
 | Indian Music | SGCN Music | custom.sgcnmusic | - | NO_GUIDE_HIT |
 | Indian Music | Totalmusic 2000s | Totalmusic2000s.uk | - | NO_GUIDE_HIT |
+| Indian Music | Vision Beats | VisionBeats.in@SD | - | NO_GUIDE_HIT |
 | International | Al Jazeera | AlJazeera.qa | ts190 | jtv494 | MAPPED_NOT_CURRENTLY_FOUND |
 | International | MBC | MBCBollywood.ae | MBC.Bollywood.ae | MAPPED_NOT_CURRENTLY_FOUND |
 | International | MN+ | MNPlus.mn@SD | 143548 | ts210 | jtv477 | MAPPED_NOT_CURRENTLY_FOUND |
@@ -347,6 +340,7 @@ The table includes every active channel identity without usable current/future g
 | International | Stingray Today's Latin Pop | StingrayTodaysLatinPop.ca | USBD3500009Y3 | MAPPED_NOT_CURRENTLY_FOUND |
 | International | TeleHit | TeleHit.mx@SD | Telehit.mx | MAPPED_NOT_CURRENTLY_FOUND |
 | International | Teleritmo | Teleritmo.us | TeleRitmo.us | MAPPED_NOT_CURRENTLY_FOUND |
+| International | Tensions TV | TensionsTV.intl | 6612 | MAPPED_NOT_CURRENTLY_FOUND |
 | International | Ócko | Ocko.cz | Ocko.cz@SD | MAPPED_NOT_CURRENTLY_FOUND |
 | International | 1Mus | 1Mus | - | NO_GUIDE_HIT |
 | International | 30A Music | 30AMusic.us | - | NO_GUIDE_HIT |
@@ -403,7 +397,6 @@ The table includes every active channel identity without usable current/future g
 | International | Mas23 TV | Mas23TV.pa@SD | - | NO_GUIDE_HIT |
 | International | Med Muzik | MedMuzik.tr@SD | - | NO_GUIDE_HIT |
 | International | Metaleitor TV | MetaleitorTV.us@SD | - | NO_GUIDE_HIT |
-| International | Mi Musica Popular | MiMusicaPopular.us@SD | - | NO_GUIDE_HIT |
 | International | Mi Musica Reggaeton | MiMusicaReggaeton.us@SD | - | NO_GUIDE_HIT |
 | International | Mi Musica Romantica | MiMusicaRomantica.us@SD | - | NO_GUIDE_HIT |
 | International | Mi Musica Salsa | MiMusicaSalsa.us@SD | - | NO_GUIDE_HIT |
@@ -458,7 +451,7 @@ The table includes every active channel identity without usable current/future g
 | International | Vevo Hip Hop & R&B | GBBD2300001C0 | - | NO_GUIDE_HIT |
 | International | Vevo Retro | custom.vevoretro | - | NO_GUIDE_HIT |
 | International | Viasat Kino (Romania) | custom.viasatkinoromania | - | NO_GUIDE_HIT |
-| International | Vision Beats | VisionBeats.in@SD | - | NO_GUIDE_HIT |
+| International | Video Mix TV | VideoMixTV.us@SD | - | NO_GUIDE_HIT |
 | International | VM Latino | VMLatino.cr@SD | - | NO_GUIDE_HIT |
 | International | Warner Channel Mexico | WarnerChannel.us@Mexico | - | NO_GUIDE_HIT |
 | International | ZICO TV | ZICOTV.rs@SD | - | NO_GUIDE_HIT |
@@ -500,7 +493,6 @@ The table includes every active channel identity without usable current/future g
 | Pakistani | AVT Khyber | AVTKhyber.pk@SD | - | NO_GUIDE_HIT |
 | Pakistani | Bol Entertainment | BolEntertainment.pk@SD | - | NO_GUIDE_HIT |
 | Pakistani | Falak TV | FalakTV.pk@SD | - | NO_GUIDE_HIT |
-| Pakistani | Green Entertainment | green.entertainment.pk | - | NO_GUIDE_HIT |
 | Pakistani | HUM Sitaray | HUMSitaray.pk | - | NO_GUIDE_HIT |
 | Pakistani | Jalwa TV | JalwaTV.pk@SD | - | NO_GUIDE_HIT |
 | Pakistani | Joo Music | JooMusic.pk | - | NO_GUIDE_HIT |
@@ -514,6 +506,7 @@ The table includes every active channel identity without usable current/future g
 | Religious | Al Istiqama | AlistiqamaTV.om | - | NO_GUIDE_HIT |
 | Religious | Al Quran Al Kareem TV | AlQuranAlKareemTV.sa | - | NO_GUIDE_HIT |
 | Religious | Al Sunnah Al Nabawiyah | custom.alsunnahalnabawiyah | - | NO_GUIDE_HIT |
+| Religious | Al Wafa Tarim TV | AlWafaTarim.ye | - | NO_GUIDE_HIT |
 | Religious | Al-Ataba Al-Alawiya Quran TV | custom.alatabaalalawiyaqurantv | - | NO_GUIDE_HIT |
 | Religious | Al-Mahdi TV | AlMahdiTV.us | - | NO_GUIDE_HIT |
 | Religious | Al-Zahra TV Turkic | AlZahraTVTurkic.sa | - | NO_GUIDE_HIT |
@@ -548,7 +541,6 @@ The table includes every active channel identity without usable current/future g
 | Religious | Qatar Quran TV | QatarQuranTV.qa | - | NO_GUIDE_HIT |
 | Religious | Quran | custom.quran | - | NO_GUIDE_HIT |
 | Religious | Quran TV | QuranTV.iq | - | NO_GUIDE_HIT |
-| Religious | Safeer TV | SafeerTV.uk | - | NO_GUIDE_HIT |
 | Religious | Salam Bangla | SalamBangla.in | - | NO_GUIDE_HIT |
 | Religious | Saudi Quran | saudi_quran | - | NO_GUIDE_HIT |
 | Religious | Saudi Sunnah | saudi_sunnah | - | NO_GUIDE_HIT |
@@ -559,6 +551,7 @@ The table includes every active channel identity without usable current/future g
 | Sports | Arena4 | Arena4.hu@SD | Arena4.hu | MAPPED_NOT_CURRENTLY_FOUND |
 | Sports | Game+ | GamePlus.ca@SD | GAMEPLUS.ca | MAPPED_NOT_CURRENTLY_FOUND |
 | Sports | L'Equipe | custom.lequipe | L'Equipe.fr | MAPPED_NOT_CURRENTLY_FOUND |
+| Sports | Sport1 (Czech Republic) | Sport1.cz@SD | SPORT1.cz | MAPPED_NOT_CURRENTLY_FOUND |
 | Sports | Vivacom Arena | custom.vivacomarena | Vivacom.Arena.bg | MAPPED_NOT_CURRENTLY_FOUND |
 | Sports | Win Sports | WinSports.co@SD | WinSports.co | MAPPED_NOT_CURRENTLY_FOUND |
 | Sports | 2TV Sport | custom.2tvsport | - | NO_GUIDE_HIT |
@@ -572,9 +565,10 @@ The table includes every active channel identity without usable current/future g
 | Sports | AYM Sports | M-Sports | - | NO_GUIDE_HIT |
 | Sports | Bahrain Sports 1 | BahrainSports1.bh | - | NO_GUIDE_HIT |
 | Sports | Bahrain Sports 2 | BahrainSports2.bh@SD | - | NO_GUIDE_HIT |
+| Sports | BEIN SPORTS 4 | custom.beinsports4 | - | NO_GUIDE_HIT |
+| Sports | BEIN SPORTS 5 | custom.beinsports5 | - | NO_GUIDE_HIT |
 | Sports | beIN SPORTS 6 | beINSports6.qa | - | NO_GUIDE_HIT |
 | Sports | beIN Sports 7 | BeINSPORTS7 | - | NO_GUIDE_HIT |
-| Sports | BEK TV Sports | BEKSportsWest.us | - | NO_GUIDE_HIT |
 | Sports | Bicolor+ Premium | BicolorPlusPremium.pe@SD | - | NO_GUIDE_HIT |
 | Sports | Claro Sports | ClaroSports.mx@SD | - | NO_GUIDE_HIT |
 | Sports | Cricbuzz | custom.cricbuzz | - | NO_GUIDE_HIT |
@@ -652,7 +646,6 @@ The table includes every active channel identity without usable current/future g
 | Sports | TyC Sports USA | TyCSportsUSA.ar@SD | - | NO_GUIDE_HIT |
 | Sports | Türkmenistan Sport | TurkmenistanSport.tm@SD | - | NO_GUIDE_HIT |
 | Sports | USA ACCN | custom.usaaccn | - | NO_GUIDE_HIT |
-| Sports | Vía X Sport | custom.vaxsport | - | NO_GUIDE_HIT |
 | Sports | W-Sport | WSport.za | - | NO_GUIDE_HIT |
 | Sports | Win+ Futbol | WinPlusFutbol.co@SD | - | NO_GUIDE_HIT |
 | Sports | X SPORT | custom.xsport | - | NO_GUIDE_HIT |
@@ -660,32 +653,32 @@ The table includes every active channel identity without usable current/future g
 
 ## Published Guide Validation
 
-- XMLTV channel IDs published: **540**
-- Active playlist IDs present in the published guide: **540/1011 (53.4%)**
-- Active playlist IDs with usable current/future programmes: **492/1011 (48.7%)**
-- Active playlist IDs with usable programmes anywhere in the guide window (-6h/+7d): **493/1011 (48.8%)**
-- Mapped playlist IDs present in the guide: **540/540 (100.0%)**
-- Mapped playlist IDs with usable current/future programmes: **492/540 (91.1%)**
-- Mapped playlist IDs with usable programmes anywhere in the guide window: **493/540 (91.3%)**
-- Eligible programme rows published in the guide window: **60252**
+- XMLTV channel IDs published: **535**
+- Active playlist IDs present in the published guide: **535/999 (53.6%)**
+- Active playlist IDs with usable current/future programmes: **486/999 (48.6%)**
+- Active playlist IDs with usable programmes anywhere in the guide window (-6h/+7d): **486/999 (48.6%)**
+- Mapped playlist IDs present in the guide: **535/535 (100.0%)**
+- Mapped playlist IDs with usable current/future programmes: **486/535 (90.8%)**
+- Mapped playlist IDs with usable programmes anywhere in the guide window: **486/535 (90.8%)**
+- Eligible programme rows published in the guide window: **56478**
 - Mapped playlist IDs missing from the published XMLTV channel list: **0**
 - Missing mapped playlist IDs: none
-- Published mapped IDs without usable current/future programmes: **48**
-- IDs without usable current/future programmes: AamarBangla.in, AaryaaTV.in, AlJazeera.qa, EkamraCinema.in, EkamraManoranjan.in, EkamraMusiq.in, GangaurTV.in@SD, Heartland.us@Eastern, HouseOfCrime.us, INFAST.nl, INWILD.nl, InterTV.it@SD, KTVBangla.in@SD, Kadak, MNPlus.mn@SD, ManoranjanPrime.in@SD, Mastiii.in@SD, MilanTV.it@SD, NTCTV.in@SD, NatureTime.us, OnePaschima.in@SD, Only.Music.in, PearTV.in@SD, PunjabPlus.in@SD, RTV.bd, SangeetMarathi.in@SD, ShemarooUmang.in@SD, SonarBangla.in@SD, Spondon.in@SD, SteelbirdMusic.in@SD, StingrayClassicRock.ca@SD, StingrayEuroHits.us, StingrayRememberthe80s.ca, StingrayTodaySKPOP.us, StingrayTodaysLatinPop.ca, SuriyaTV.in, SuriyanTV.in@SD, TaraTV.in, TheQIndia.us@SD, Travel.us, UltimateTV.in@SD, WheelWorld.us, ZBCinema.in, Zingabad.in@SD, ZooMoo.sg, custom.24hourfreemovies, custom.lequipe, custom.vivacomarena
+- Published mapped IDs without usable current/future programmes: **49**
+- IDs without usable current/future programmes: AamarBangla.in, AaryaaTV.in, AlJazeera.qa, Bollygold.in@HD, EkamraCinema.in, EkamraManoranjan.in, EkamraMusiq.in, GangaurTV.in@SD, Heartland.us@Eastern, HouseOfCrime.us, INFAST.nl, INWILD.nl, InterTV.it@SD, KTVBangla.in@SD, Kadak, MNPlus.mn@SD, ManoranjanPrime.in@SD, Mastiii.in@SD, NTCTV.in@SD, NammaBangalore.in@SD, NatureTime.us, OnePaschima.in@SD, Only.Music.in, PearTV.in@SD, PunjabPlus.in@SD, RTV.bd, ShemarooUmang.in@SD, SonarBangla.in@SD, Spondon.in@SD, SteelbirdMusic.in@SD, StingrayClassicRock.ca@SD, StingrayEuroHits.us, StingrayRememberthe80s.ca, StingrayTodaySKPOP.us, StingrayTodaysLatinPop.ca, SuriyaTV.in, SuriyanTV.in@SD, TaraTV.in, TensionsTV.intl, TheQIndia.us@SD, Travel.us, UltimateTV.in@SD, WheelWorld.us, Zingabad.in@SD, ZooMoo.sg, custom.24hourfreemovies, custom.lequipe, custom.vivacomarena, fight.pfl.com
 
 ## Source / Published Schedule Reconciliation
 
-- IDs with usable current/future source schedule data: **495/1011 (49.0%)**
-- IDs with usable current/future schedules in published XMLTV at report time: **492/1011 (48.7%)**
-- IDs with usable programmes in the published guide's common -6h/+7d window: **493/1011 (48.8%)**
+- IDs with usable current/future source schedule data: **490/999 (49.0%)**
+- IDs with usable current/future schedules in published XMLTV at report time: **486/999 (48.6%)**
+- IDs with usable programmes in the published guide's common -6h/+7d window: **486/999 (48.6%)**
 - Current/future source IDs without any usable published programme in that common window: **19**
-- Source-scheduled IDs without a usable published programme in the common window: Amar Bangla (`AamarBangla.in`), Aaryaa TV (`AaryaaTV.in`), Gangaur TV (`GangaurTV.in@SD`), Heartland (`Heartland.us@Eastern`), Inter TV (`InterTV.it@SD`), KTV Bangla (`KTVBangla.in@SD`), Kadak (`Kadak`), NTC TV (`NTCTV.in@SD`), Only Music (`Only.Music.in`), Punjab Plus (`PunjabPlus.in@SD`), Sangeet Marathi (`SangeetMarathi.in@SD`), Sonar Bangla (`SonarBangla.in@SD`), Spondon (`Spondon.in@SD`), Stingray Classic Rock (`StingrayClassicRock.ca@SD`), Stingray Remember the 80s (`StingrayRememberthe80s.ca`), Stingray Today's KPOP (`StingrayTodaySKPOP.us`), Suriya TV (`SuriyaTV.in`), Ultimate TV (`UltimateTV.in@SD`), 24 Hour Free Movies (`custom.24hourfreemovies`)
-- IDs with an in-window published programme but no current/future source match at the later scan: **17**
-- In-window published IDs not counted source-current/future: Aakaash Aath (`AakaashAath.in@SD`), Arena4 (`Arena4.hu@SD`), DD Uttarakhand (`DDUttarakhand.in@SD`), Documentary+ USA (`Documentary.us`), Duck TV (`DuckTV.us`), Game+ (`GamePlus.ca@SD`), Gulli Girl (`GulliGirl.ru@SD`), MBC (`MBCBollywood.ae`), MH One Music (`Mh1Music.in@SD`), NOST (`NOST.us@SD`), Ócko (`Ocko.cz`), TeleHit (`TeleHit.mx@SD`), Teleritmo (`Teleritmo.us`), Win Sports (`WinSports.co@SD`), Ocko Expres (`custom.ockoexpres`), Prime TV (`custom.tentvprime`), Utsav Plus (`ducktvPLUS.sk`)
-- Source-current/future IDs whose published programme is no longer current by report time: **20**
-- Source-current/future IDs no longer current in the published guide: Amar Bangla (`AamarBangla.in`), Aaryaa TV (`AaryaaTV.in`), Gangaur TV (`GangaurTV.in@SD`), Heartland (`Heartland.us@Eastern`), Inter TV (`InterTV.it@SD`), KTV Bangla (`KTVBangla.in@SD`), Kadak (`Kadak`), Milan TV (`MilanTV.it@SD`), NTC TV (`NTCTV.in@SD`), Only Music (`Only.Music.in`), Punjab Plus (`PunjabPlus.in@SD`), Sangeet Marathi (`SangeetMarathi.in@SD`), Sonar Bangla (`SonarBangla.in@SD`), Spondon (`Spondon.in@SD`), Stingray Classic Rock (`StingrayClassicRock.ca@SD`), Stingray Remember the 80s (`StingrayRememberthe80s.ca`), Stingray Today's KPOP (`StingrayTodaySKPOP.us`), Suriya TV (`SuriyaTV.in`), Ultimate TV (`UltimateTV.in@SD`), 24 Hour Free Movies (`custom.24hourfreemovies`)
-- Published current/future IDs not counted source-current/future: **17**
-- Published current/future IDs not counted source-current/future: Aakaash Aath (`AakaashAath.in@SD`), Arena4 (`Arena4.hu@SD`), DD Uttarakhand (`DDUttarakhand.in@SD`), Documentary+ USA (`Documentary.us`), Duck TV (`DuckTV.us`), Game+ (`GamePlus.ca@SD`), Gulli Girl (`GulliGirl.ru@SD`), MBC (`MBCBollywood.ae`), MH One Music (`Mh1Music.in@SD`), NOST (`NOST.us@SD`), Ócko (`Ocko.cz`), TeleHit (`TeleHit.mx@SD`), Teleritmo (`Teleritmo.us`), Win Sports (`WinSports.co@SD`), Ocko Expres (`custom.ockoexpres`), Prime TV (`custom.tentvprime`), Utsav Plus (`ducktvPLUS.sk`)
+- Source-scheduled IDs without a usable published programme in the common window: Amar Bangla (`AamarBangla.in`), Aaryaa TV (`AaryaaTV.in`), Gangaur TV (`GangaurTV.in@SD`), Heartland (`Heartland.us@Eastern`), Inter TV (`InterTV.it@SD`), KTV Bangla (`KTVBangla.in@SD`), Kadak (`Kadak`), NTC TV (`NTCTV.in@SD`), Only Music (`Only.Music.in`), Punjab Plus (`PunjabPlus.in@SD`), Sonar Bangla (`SonarBangla.in@SD`), Spondon (`Spondon.in@SD`), Stingray Classic Rock (`StingrayClassicRock.ca@SD`), Stingray Remember the 80s (`StingrayRememberthe80s.ca`), Stingray Today's KPOP (`StingrayTodaySKPOP.us`), Suriya TV (`SuriyaTV.in`), Ultimate TV (`UltimateTV.in@SD`), 24 Hour Free Movies (`custom.24hourfreemovies`), PFL (`fight.pfl.com`)
+- IDs with an in-window published programme but no current/future source match at the later scan: **15**
+- In-window published IDs not counted source-current/future: Arena4 (`Arena4.hu@SD`), Documentary+ USA (`Documentary.us`), Duck TV (`DuckTV.us`), Game+ (`GamePlus.ca@SD`), Gulli Girl (`GulliGirl.ru@SD`), MBC (`MBCBollywood.ae`), NOST (`NOST.us@SD`), Ócko (`Ocko.cz`), Sport1 (Czech Republic) (`Sport1.cz@SD`), TeleHit (`TeleHit.mx@SD`), Teleritmo (`Teleritmo.us`), Win Sports (`WinSports.co@SD`), Ocko Expres (`custom.ockoexpres`), Prime TV (`custom.tentvprime`), Utsav Plus (`ducktvPLUS.sk`)
+- Source-current/future IDs whose published programme is no longer current by report time: **19**
+- Source-current/future IDs no longer current in the published guide: Amar Bangla (`AamarBangla.in`), Aaryaa TV (`AaryaaTV.in`), Gangaur TV (`GangaurTV.in@SD`), Heartland (`Heartland.us@Eastern`), Inter TV (`InterTV.it@SD`), KTV Bangla (`KTVBangla.in@SD`), Kadak (`Kadak`), NTC TV (`NTCTV.in@SD`), Only Music (`Only.Music.in`), Punjab Plus (`PunjabPlus.in@SD`), Sonar Bangla (`SonarBangla.in@SD`), Spondon (`Spondon.in@SD`), Stingray Classic Rock (`StingrayClassicRock.ca@SD`), Stingray Remember the 80s (`StingrayRememberthe80s.ca`), Stingray Today's KPOP (`StingrayTodaySKPOP.us`), Suriya TV (`SuriyaTV.in`), Ultimate TV (`UltimateTV.in@SD`), 24 Hour Free Movies (`custom.24hourfreemovies`), PFL (`fight.pfl.com`)
+- Published current/future IDs not counted source-current/future: **15**
+- Published current/future IDs not counted source-current/future: Arena4 (`Arena4.hu@SD`), Documentary+ USA (`Documentary.us`), Duck TV (`DuckTV.us`), Game+ (`GamePlus.ca@SD`), Gulli Girl (`GulliGirl.ru@SD`), MBC (`MBCBollywood.ae`), NOST (`NOST.us@SD`), Ócko (`Ocko.cz`), Sport1 (Czech Republic) (`Sport1.cz@SD`), TeleHit (`TeleHit.mx@SD`), Teleritmo (`Teleritmo.us`), Win Sports (`WinSports.co@SD`), Ocko Expres (`custom.ockoexpres`), Prime TV (`custom.tentvprime`), Utsav Plus (`ducktvPLUS.sk`)
 
 
 ## Playlist EPG Headers
@@ -696,5 +689,5 @@ The table includes every active channel identity without usable current/future g
 
 ## Source Playlist Fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **da4781221807e142bfc7653a52d2851b6b398fef7e4f9160c5fea1130555fa74**
+- IPTV-Playlist.m3u SHA-256: **0c84eb7d35febf0319524bd994d59f9881969dabde65323de767facfe93294bf**
 
