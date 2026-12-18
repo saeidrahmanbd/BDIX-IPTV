@@ -613,6 +613,7 @@ def probe_mode(playlist, report, baseline, mode):
     if mode == "iptv":
         excluded_groups = {"new channels", "new backup", "new backups", "backup", "backups", "review", "not playing", "adult", "test"}
         represented_keys = set()
+        promoted_starts = set()
         for entry in entries:
             if entry["start"] in remove_starts:
                 continue
@@ -625,7 +626,32 @@ def probe_mode(playlist, report, baseline, mode):
             if keys and not (keys & represented_keys):
                 updated = update_lines.get(entry["start"], entry["extinf"])
                 update_lines[entry["start"]] = discovery.set_attr(updated, "group-title", "New Channels")
+                promoted_starts.add(entry["start"])
                 represented_keys.update(keys)
+
+        # A wider source pool can surface multiple independently reachable URLs
+        # for the same first-time channel identity. Keep the first verified row
+        # as New Channels and classify subsequent same-identity streams as
+        # New Backups. This is a safe alternate-stream relationship, not a
+        # second primary identity, and satisfies the queue identity contract.
+        seen_new_primary_keys = set(represented_keys)
+        target_starts = {target["start"] for target in targets}
+        for entry in entries:
+            if entry["start"] in remove_starts or entry["start"] not in target_starts or entry["start"] in promoted_starts:
+                continue
+            current_extinf = update_lines.get(entry["start"], entry["extinf"])
+            current_group = attrs(current_extinf).get("group-title", "").strip().casefold()
+            if current_group != "new channels":
+                continue
+            keys = bd_discovery.channel_identity_keys(entry["attrs"], entry["name"])
+            if keys & seen_new_primary_keys:
+                update_lines[entry["start"]] = discovery.set_attr(current_extinf, "group-title", "New Backups")
+                counts["duplicate primary candidates reclassified as alternate streams"] += 1
+                details.append(
+                    f"- Reclassified duplicate primary candidate {entry['name']} from New Channels to New Backups — the channel identity already has a primary candidate."
+                )
+            else:
+                seen_new_primary_keys.update(keys)
 
     remove_indices = set()
     by_start = {e["start"]: e for e in entries}
@@ -680,6 +706,7 @@ def probe_mode(playlist, report, baseline, mode):
         f"- Unverified backup streams moved to Review: {counts['unverified backup streams moved to Review']}",
         f"- Definitively dead new candidates removed: {counts['definitively dead new candidates removed']}",
         f"- Duplicate newly discovered stream entries removed: {counts['duplicate discovery entries removed']}",
+        f"- Duplicate primary candidates reclassified as alternate streams: {counts['duplicate primary candidates reclassified as alternate streams']}",
         "- Existing country groups changed by discovery: 0",
         f"- Logo references localized to authentic repository assets: {counts['logos localized to repository assets']}",
         f"- Candidates excluded without authentic local logos: {counts['candidates excluded without authentic local logo']}",
