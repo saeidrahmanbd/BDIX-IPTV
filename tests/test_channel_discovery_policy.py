@@ -870,6 +870,23 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
 
 
 
+    def test_discovery_uses_multiple_independent_source_collections(self):
+        urls = {url for _, url in SOURCES}
+        # GitHub Pages and raw.githubusercontent.com may host unrelated
+        # repositories under one hostname; assert independent collections,
+        # not a brittle count of DNS hostnames.
+        self.assertEqual(len(SOURCES), 23)
+        self.assertGreaterEqual(len({url.split("/")[3] for url in urls if "github.io/" in url}), 1)
+        self.assertGreaterEqual(sum("raw.githubusercontent.com/" in url for url in urls), 3)
+        self.assertTrue(any("nexonic-technologies.github.io" in url for url in urls))
+        self.assertTrue(any("raw.githubusercontent.com/Free-TV/IPTV/" in url for url in urls))
+        self.assertTrue(any("raw.githubusercontent.com/gnaidu05/iptv/" in url for url in urls))
+        # Keep country-specific and regional/language indexes alongside each other.
+        self.assertTrue(any(country == "Bangladesh" for country, _ in SOURCES))
+        self.assertTrue(any(country == "India" for country, _ in SOURCES))
+        self.assertTrue(any(country == "Pakistan" for country, _ in SOURCES))
+        self.assertTrue(any(country == "South Asia" for country, _ in SOURCES))
+
     def test_supplemental_south_asia_feeds_are_used_without_trusting_feed_country(self):
         self.assertIn(("South Asia", "https://iptv-org.github.io/iptv/regions/sas.m3u"), SOURCES)
         self.assertIn(("South Asia", "https://iptv-org.github.io/iptv/languages/ben.m3u"), SOURCES)
