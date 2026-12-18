@@ -19,7 +19,7 @@ MANUAL_REVIEW_GROUPS = {"review", "new channels", "new backups", "new backup"}
 
 def purge_authorized_nonqueue_removals(text: str) -> tuple[str, list[str]]:
     """Remove only exact owner-authorized removals outside manual discovery queues."""
-    lines = text.replace("\\r", "").splitlines()
+    lines = text.replace("\r", "").splitlines()
     first = next((i for i, line in enumerate(lines) if line.startswith("#EXTINF:")), len(lines))
     prefix = lines[:first]
     blocks = []
@@ -39,8 +39,7 @@ def purge_authorized_nonqueue_removals(text: str) -> tuple[str, list[str]]:
             removed.append(display_name(info) or "(unnamed)")
         else:
             kept.extend(block)
-    return "\\n".join(prefix + kept).rstrip() + "\\n", removed
-
+    return "\n".join(prefix + kept).rstrip() + "\n", removed
 
 def clean_existing_queue_rows(path: str | Path) -> list[str]:
     playlist = Path(path)
