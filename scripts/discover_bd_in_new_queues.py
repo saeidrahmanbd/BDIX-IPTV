@@ -84,6 +84,14 @@ SOURCES = (
     ("South Asia", "https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist.m3u"),
     ("India", "https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist-hindi.m3u"),
     ("India", "https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist-english-india.m3u"),
+    # Additional independently maintained feeds found in the December 2026
+    # source review. These remain candidate indexes: all country, identity,
+    # genre, denylist, URL and stream-verification rules still apply.
+    ("South Asia", "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u"),
+    ("Bangladesh", "https://raw.githubusercontent.com/Mrbotrx/BDXI_KB/main/playlists/Bangladesh.m3u8"),
+    ("India", "https://raw.githubusercontent.com/Mrbotrx/BDXI_KB/main/playlists/India.m3u8"),
+    ("South Asia", "https://raw.githubusercontent.com/Mrbotrx/BD-OTT-PLAYLIST/main/india/India_vip.m3u"),
+    ("South Asia", "https://raw.githubusercontent.com/tunnabri-ops/BDIX-IPTV/main/bdix/playlist.m3u"),
 )
 BAD_WORDS = {
     "vod", "catchup", "catch-up", "test", "demo", "proxy", "proxied",
@@ -445,8 +453,27 @@ def parse(text: str):
         if not line.startswith("#EXTINF:"):
             continue
         j = i + 1
+        player_options = []
         while j < len(lines):
             candidate = lines[j].strip()
+            if candidate.startswith("#EXTVLCOPT:"):
+                # Preserve only playback headers that are safe and commonly
+                # required by public HLS origins. Never import cookies, keys,
+                # arbitrary player directives, or DRM/Kodi properties.
+                option = candidate[len("#EXTVLCOPT:"):]
+                key, separator, value = option.partition("=")
+                key = key.strip().casefold()
+                value = value.strip()
+                if separator and key in {"http-referrer", "http-origin", "http-user-agent"} and value:
+                    if key in {"http-referrer", "http-origin"}:
+                        parsed = urlparse(value)
+                        valid = parsed.scheme in {"http", "https"} and bool(parsed.netloc)
+                    else:
+                        valid = len(value) <= 512 and not any(ord(ch) < 32 for ch in value)
+                    if valid and not any(item.split("=", 1)[0].casefold() == key for item in player_options):
+                        player_options.append(f"#EXTVLCOPT:{key}={value}")
+                j += 1
+                continue
             if not candidate or (candidate.startswith("#") and not candidate.startswith("#EXTINF:")):
                 j += 1
                 continue
@@ -454,6 +481,8 @@ def parse(text: str):
         if j >= len(lines) or not lines[j].strip().lower().startswith(("http://", "https://")):
             continue
         a = attrs(line)
+        if player_options:
+            a["_discovery-player-options"] = player_options
         _, display = split_extinf(line)
         name = (a.get("tvg-name") or display).strip()
         out.append((a, name, lines[j].strip()))
@@ -1117,10 +1146,14 @@ def main() -> int:
         raise SystemExit("Permanent playlist registry must already contain New Channels and New Backups; refusing to rewrite it.")
     new_channel_rows = []
     for country, a, name, url in new_channels:
-        new_channel_rows.extend([queue_extinf(a, name, "New Channels", country), url])
+        new_channel_rows.extend([queue_extinf(a, name, "New Channels", country)])
+        new_channel_rows.extend(a.get("_discovery-player-options", []))
+        new_channel_rows.append(url)
     new_backup_rows = []
     for country, a, name, url in new_backups:
-        new_backup_rows.extend([queue_extinf(a, name, "New Backups", country), url])
+        new_backup_rows.extend([queue_extinf(a, name, "New Backups", country)])
+        new_backup_rows.extend(a.get("_discovery-player-options", []))
+        new_backup_rows.append(url)
     # Modify only the two discovery queues; do not sort or normalize old records.
     lines = insert_queue_rows(lines, "New Channels", new_channel_rows, registry)
     lines = insert_queue_rows(lines, "New Backups", new_backup_rows, registry)
@@ -1133,6 +1166,8 @@ def main() -> int:
         "# IPTV Channel Discovery", "",
         f"Generated: **{datetime.now(BD_TZ).isoformat(timespec='seconds')}** (Asia/Dhaka)", "",
         f"- Sources: {len(SOURCES)} independent country, regional, language, and curated playlist feeds. Supplemental sources are candidate indexes only; country and genre policy is revalidated per channel.",
+        "- Source-provided VLC HTTP referrer/origin/user-agent options are preserved only when syntactically valid; cookies, arbitrary directives and DRM options are never imported.",
+        "- Automated stream probes remain mandatory. Verified streams are distinguished from inconclusive responses; manual playback review remains the owner's final decision.",
         "- **Country feeds are primary; supplemental region/language feeds are candidate discovery indexes only. Every supplemental candidate must independently resolve to BD, IN or PK from channel ID or tvg-country.**",
         "- Bangladesh channels of all genres are eligible. Indian and Pakistani candidates must meet the existing positive genre gate and exclusions; no prohibited category is relaxed.",
         "- Existing playlist rows are preserved except exact identities on the permanent owner denylist, which are removed from review queues during discovery.",
