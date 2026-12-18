@@ -13,7 +13,6 @@
 ![Public Access](https://img.shields.io/badge/Access-Public-238636?style=flat-square)
 ![M3U/M3U8](https://img.shields.io/badge/Format-M3U%20%2F%20M3U8-0969DA?style=flat-square)
 ![XMLTV EPG](https://img.shields.io/badge/Guide-XMLTV-8957E5?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/Maintenance-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u"><img src="https://img.shields.io/badge/▶_MAIN_PLAYLIST-0969DA?style=for-the-badge" alt="Download Master Playlist"></a>
 <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u"><img src="https://img.shields.io/badge/▶_INTERNATIONAL_PLAYLIST-8957E5?style=for-the-badge" alt="Download International Playlist"></a>
@@ -28,13 +27,15 @@
 
 ## 📺 About
 
-Free M3U/M3U8 playlist references for compatible IPTV players, featuring Bangladeshi, Indian, Pakistani, sports and international channels. Streams come from external sources; BDIX-IPTV does not host or operate TV channels.
+Free M3U/M3U8 playlists for compatible IPTV players, featuring channels from Bangladesh, India, Pakistan and around the world, including sports, movies, music, entertainment and more. Streams are provided by external sources; BDIX-IPTV does not host or operate TV channels.
+
+This project provides public playlist files; it does not provide IPTV subscriptions or viewing accounts. Channel availability depends on external stream providers.
 
 ## 📋 Choose a playlist
 
 | | **Master Playlist** | **International Playlist** |
 |---|---|---|
-| **Collection** | Bangladesh, India, Pakistan, sports and selected international channels; also includes Kids, Religious and Documentary groups | Complete superset: every Master Playlist channel, additional worldwide channels and an Adult group exclusive to this playlist |
+| **Collection** | Bangladesh, India, Pakistan, sports and selected international channels, plus Kids, Religious and Documentary groups | A separate, broader collection of channels from multiple countries, including an Adult group |
 | **Sports** | Included | Included |
 | **Adult** | Not included | Separate Adult group |
 | **Get it** | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
@@ -56,7 +57,7 @@ https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Pla
 <!-- CHANNEL_SHOWCASE:START -->
 ## 🖼️ Explore the Channel Collection
 
-A curated visual selection from the Master Playlist's principal groups. Featured artwork is checked against locally hosted logo files, and the remaining-channel counts are regenerated automatically from the current playlist.
+Explore a selection of channels from the Master Playlist, with locally hosted channel artwork.
 
 ### 🇧🇩 Bangladesh
 
@@ -209,7 +210,7 @@ The M3U/M3U8 playlists work with many IPTV applications and media players. Menu 
 
 ## 🗓️ Shared XMLTV EPG
 
-A public XMLTV programme guide is published for **IPTV-Playlist.m3u only**. The International playlist is deliberately outside the EPG target scope. A channel needs a matching `tvg-id` and usable schedule data to display programme information.
+A public XMLTV programme guide is available for the **Master Playlist**. A channel needs a matching `tvg-id` and schedule data in the guide to display programme information.
 
 ![Illustrative XMLTV program guide preview; program titles are examples, not live schedules](assets/epg-timeline.svg)
 
@@ -217,7 +218,7 @@ A public XMLTV programme guide is published for **IPTV-Playlist.m3u only**. The 
 <https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml>
 
 
-**EPG resources:** [Setup and troubleshooting guide](https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html) · [Coverage & Mapping Report](reports/epg-coverage.md) · [EPG Documentation](epg/README.md) · [EPG files](epg/)
+**EPG help:** [Setup and troubleshooting guide](https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html)
 
 ---
 
@@ -235,20 +236,20 @@ A Windows companion for playlist editing, XMLTV management, stream diagnostics, 
 
 ## 📚 More
 
-[Playlist guide](https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html) · [বাংলা গাইড](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html) · [Stream health report](reports/stream-health.md) · [EPG coverage report](reports/epg-coverage.md) · [Playlist audit](reports/iptv-playlist-audit.md) · [Documentation](docs/README.md) · [Contributing](docs/CONTRIBUTING.md) · [GitHub Actions](https://github.com/saeidrahmanbd/BDIX-IPTV/actions)
+[Playlist guide](https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html) · [বাংলা গাইড](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html) · [Sports IPTV guide](https://saeidrahmanbd.github.io/BDIX-IPTV/sports-iptv.html) · [XMLTV EPG guide](https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html) · [Documentation](docs/README.md) · [Contributing](docs/CONTRIBUTING.md)
 
 ## ❓ FAQ
 
 <details>
 <summary><strong>Why might a channel not play?</strong></summary>
 
-Streams are provided by external sources and may become unavailable, restricted or region-dependent. See the [stream health report](reports/stream-health.md) for recent test results.
+Streams are provided by external sources and may become unavailable, restricted or region-dependent. If a stream stops working, try again later or choose another available channel.
 </details>
 
 <details>
 <summary><strong>Why is the TV guide empty?</strong></summary>
 
-Not every channel has schedule data. The playlist's `tvg-id` must match an ID in the XMLTV guide. See the [EPG coverage report](reports/epg-coverage.md).
+Not every channel has programme information. The playlist's `tvg-id` must match an ID in the XMLTV guide, and schedule data must be available for that channel. See the [XMLTV EPG guide](https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html).
 </details>
 
 <details>
