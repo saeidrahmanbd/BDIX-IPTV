@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-12-18 17:07 UTC**  
+Run time: **2026-12-18 17:16 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -9,7 +9,7 @@ Historical mapping index: loaded 336 historical name mappings
 
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 2173 | 0 | 38 | 1 | 0 | 0 | 0 | 0 | 39 |
+| IPTV-Playlist.m3u | 2169 | 0 | 38 | 1 | 0 | 0 | 0 | 0 | 39 |
 | International-Playlist.m3u | 4160 | 0 | 11 | 10 | 374 | 397 | 0 | 0 | 21 |
 
 ## Repair log
@@ -57,8 +57,8 @@ Historical mapping index: loaded 336 historical name mappings
 | IPTV-Playlist.m3u | 3168 | Rv tv folk songs | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 3172 | SR MUSIC | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 3178 | tharun movies | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 3946 | Colors Gujarati (1080p) | (missing) | (none) | IPTV-org exact ID: ColorsGujarati.in |  | Download/validation failed: content-addressed logo filename collision: colors-gujarati-9c6989199ef5b1e2c96d.png |
-| IPTV-Playlist.m3u | 3946 | Colors Gujarati (1080p) | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| IPTV-Playlist.m3u | 3938 | Colors Gujarati (1080p) | (missing) | (none) | IPTV-org exact ID: ColorsGujarati.in |  | Download/validation failed: content-addressed logo filename collision: colors-gujarati-9c6989199ef5b1e2c96d.png |
+| IPTV-Playlist.m3u | 3938 | Colors Gujarati (1080p) | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 1831 | Asia Flix TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 1837 | Bigscreen TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 1955 | Sine Plus | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |

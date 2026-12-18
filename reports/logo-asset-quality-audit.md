@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-18T17:07:54+00:00**
+Generated: **2026-12-18T17:16:38+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **6a13fa67e82345f727adae91afb070d6cd4d799d44cb74bd36e677760bcc61c1**
+- IPTV-Playlist.m3u SHA-256: **fc29e49206ef233d370971625cba42d4f0f17cb34cde21d9bfe94f259aba99c9**
 - International-Playlist.m3u SHA-256: **827af91bd33094f7266f045b76b557da53d9d25a46771e4886b045588c513cc7**
 
 ## Summary
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **174**
 - Exact-byte duplicate asset clusters: **788**
-- Playlist references whose asset stem differs from the normalized channel name: **2506**
-- Unreferenced image assets immediately inside logos/: **980** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2502**
+- Unreferenced image assets immediately inside logos/: **984** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -1662,11 +1662,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zee Yuva (576p) | zee-yuva-c04382249e3b0f6031f6.png | New Channels |
 | IPTV-Playlist.m3u | Zee Biskope (576p) | zee-biskope.png | New Channels |
 | IPTV-Playlist.m3u | Hare Krsna Music (1080p) | hare-krsna-music-83e4fc2956816434150e.png | New Channels |
-| IPTV-Playlist.m3u | CBN TV USA | cbn-tv-usa.png | New Channels |
-| IPTV-Playlist.m3u | Bhagyam TV KB | bhagyam-tv-kb-258f995c0d17d0665eea.png | New Channels |
-| IPTV-Playlist.m3u | Friends TV KB | friends-tv-kb-4b6f3a5f67b82cbc585c.png | New Channels |
 | IPTV-Playlist.m3u | Nijam TV KB | nijam-tv-kb-dd26fe60e9ecb4ac23f8.png | New Channels |
-| IPTV-Playlist.m3u | Shri Shyam TV KB | shri-shyam-tv-kb-33c1ae12d522596a8f1a.png | New Channels |
 | IPTV-Playlist.m3u | Duronto TV (1080p) | duronto-tv-2b3c7dd202.png | New Backups |
 | IPTV-Playlist.m3u | 7S Music (576p) | 7s-music.png | New Backups |
 | IPTV-Playlist.m3u | Aamar Bangla (720p) | aamar-bangla-42cb7ef19268183f3c72.png | New Backups |

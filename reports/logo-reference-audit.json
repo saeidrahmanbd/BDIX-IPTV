@@ -4,7 +4,7 @@
   "logo_image_files": 5720,
   "all_explicitly_referenced_logo_files": 3120,
   "runtime_referenced_logo_files": 3118,
-  "playlist_referenced_logo_files": 3036,
+  "playlist_referenced_logo_files": 3032,
   "apparently_unreferenced_by_any_text_file": 2600,
   "apparently_unreferenced_by_runtime_sources": 2602,
   "missing_explicit_logo_targets": [
@@ -8842,7 +8842,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/bhagyam-tv-kb-258f995c0d17d0665eea.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -9406,7 +9405,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/cbn-tv-usa.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cc-net-500387d0e2242b651988.png": [
@@ -12282,7 +12280,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/friends-tv-kb-4b6f3a5f67b82cbc585c.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -17688,7 +17685,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/shri-shyam-tv-kb-33c1ae12d522596a8f1a.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -23532,7 +23528,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/bhagyam-tv-kb-258f995c0d17d0665eea.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -24097,7 +24092,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/cbn-tv-usa.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cc-net-500387d0e2242b651988.png": [
@@ -26984,7 +26978,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/friends-tv-kb-4b6f3a5f67b82cbc585c.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -32411,7 +32404,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/shri-shyam-tv-kb-33c1ae12d522596a8f1a.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
