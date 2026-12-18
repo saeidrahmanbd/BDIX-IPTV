@@ -7,49 +7,32 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-12-18 — `IPTV-Playlist.m3u`
 
-- New channel identities: **2**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **2 / 0**
+- New channel identities: **0**
+- Channel identities removed: **2**
+- Stream URLs added / removed: **0 / 2**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Added channel identities (up to 10):
+Removed channel identities (up to 10):
 - NM Media Channel HD (1080p) [Not 24/7]
 - Zodiak TV (1080p)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-18 — `International-Playlist.m3u`
 
-- New channel identities: **23**
-- Channel identities removed: **7**
-- Stream URLs added / removed: **24 / 10**
+- New channel identities: **0**
+- Channel identities removed: **2**
+- Stream URLs added / removed: **0 / 2**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
-- Replaced channel identities: **1**
+- Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Added channel identities (up to 10):
-- Jonmo Bhumi TV
-- Star Gold HD
-- Deewana HD
-- Heartland
-- Revolt
-- Warner Channel Mexico
-- Atrescine (1080i)
-- Ebony TV by Lionsgate (1080p) [Geo-blocked]
-- FreeTV Movies Action
-- FreeTV Movies Comedy
-
 Removed channel identities (up to 10):
-- YTV
-- Cool TV
-- Folk TV
-- Jazz TV [ ]
-- Love TV
-- Rock TV (North Macedonia) [ ]
-- EBS Musika
+- Zodiak TV
+- NM Media Channel
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
