@@ -99,8 +99,12 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                     self.assertTrue(all('group-title="Backup"' in line for line in rows if line not in primary))
                 attrs = {"tvg-id": channel_id, "channel-id": channel_id, "tvg-country": country, "group-title": "News"}
                 self.assertIsNone(prohibited_channel(attrs, name, iptv_discovery=True))
+                # Existing owner-curated International news rows remain protected in
+                # the playlist, but new IPTV discovery is restricted to BD/IN/PK
+                # and India/Pakistan news must never enter discovery queues.
                 candidate, reason = evaluate("India", attrs, name, "https://example.org/news/index.m3u8")
-                self.assertIsNotNone(candidate, reason)
+                self.assertIsNone(candidate)
+                self.assertIn("news", reason)
     def test_jaihind_tv_remains_removed_and_permanently_excluded(self):
         playlist = (Path(__file__).resolve().parents[1] / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
         self.assertNotIn('tvg-id="JaihindTV.in@SD"', playlist)
