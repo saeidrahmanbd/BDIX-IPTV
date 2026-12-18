@@ -1,18 +1,12 @@
 # Owner-approved retry after discovery validator repair (2026-12-02).
 #!/usr/bin/env python3
-"""Discover Bangladesh/India/Pakistan candidates into manual-review queues.
+"""Discover qualified South Asian channel candidates into manual-review queues.
 
-Current IPTV policy: Bangladesh channels are broadly eligible; Indian Bangla
-channels are eligible when Bengali-language and not news; Indian/Pakistani
-Movies, Music and Entertainment are eligible, as are Sports, Kids and
-Documentaries. Religious channels require positive Islamic identity evidence.
-Fashion and the four owner-approved international news identities are eligible
-for International. South Asian diaspora channels are allowed regardless of
-broadcast country when their language/community identity is supported.
-Education, knowledge-only, business, agriculture, non-Islamic/uncertain
-religious, adult and unverified genres remain excluded. International-Playlist
-discovery has its own separate policy. Existing primary rows are not removed
-by discovery exclusions.
+Bangladesh channels remain broadly eligible. India and Pakistan retain their
+positive genre gate and owner exclusions. Supplemental South Asia/language feeds
+expand the search pool but cannot establish country: each candidate must resolve
+to BD, IN or PK from channel identity or explicit country metadata. Existing
+primary rows are not removed by discovery exclusions.
 """
 # Owner-authorized policy-alignment retry marker (2026-11-19).
 # [manual-new-channel-discovery] Fresh daily discovery trigger for 2026-11-20.
@@ -651,7 +645,14 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
     # Supplemental region/language feeds are discovery indexes only. Never use
     # their region/language label as country evidence; require a BD/IN/PK ID
     # or explicit tvg-country before accepting the candidate.
-    fallback_country = country if country in COUNTRY_CODE else None
+    if country in COUNTRY_CODE:
+        fallback_country = country
+    else:
+        # Use only explicit BD/IN/PK metadata to establish the policy context
+        # for regional feeds; never infer a country from the feed label.
+        fallback_country = channel_country(a, None)
+        if fallback_country not in {"BD", "IN", "PK"}:
+            fallback_country = None
     forbidden = prohibited_channel(a, name, fallback_country, discovery=True, iptv_discovery=True)
     if forbidden:
         return None, forbidden
@@ -1031,7 +1032,8 @@ def main() -> int:
                     rejected += 1
                     reasons["supplemental feed lacks BD/IN/PK country evidence"] += 1
                     continue
-                candidates.append((resolved_country, normalized, name, url))
+                resolved_country_name = {"BD": "Bangladesh", "IN": "India", "PK": "Pakistan"}[resolved_country]
+                candidates.append((resolved_country_name, normalized, name, url))
                 source_stats[f"{source_country}: eligible unique streams"] += 1
                 seen_source_urls.add(key)
                 seen_endpoint_families.add(endpoint_family)
