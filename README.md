@@ -40,6 +40,9 @@ This project provides public playlist files; it does not provide IPTV subscripti
 | **Adult** | Not included | Separate Adult group |
 | **Get it** | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 
+<!-- REPOSITORY_STATS:START -->
+<!-- REPOSITORY_STATS:END -->
+
 ## 🔗 Direct playlist URLs
 
 Copy either URL into your IPTV player's **Add Playlist by URL** field:
