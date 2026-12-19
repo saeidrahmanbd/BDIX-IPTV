@@ -35,16 +35,15 @@ Removed channel identities (up to 10):
 ### 2026-12-19 — `International-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **2**
-- Stream URLs added / removed: **0 / 3**
+- Channel identities removed: **1**
+- Stream URLs added / removed: **0 / 1**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Removed channel identities (up to 10):
-- Pluto TV Comedias Romanticas
-- Magnificent Movies Network
+- Sony Channel Andes (1080p)
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
