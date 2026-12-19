@@ -16,14 +16,17 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from epg_coverage import EPG_LOCKS
-from generate_epg import playlist_entry_country_code
+from generate_epg import playlist_entry_country_code, playlist_id_country_code
 
 PLAYLISTS = (Path("IPTV-Playlist.m3u"),)
 MAPPING = Path("reports/epg-channel-mapping.csv")
 
 # New sources supplied for this repair. US feeds are intentionally omitted here;
 # they are useful for the generator but should not create India mappings.
+FREEEPG_GLOBAL_LITE_SOURCE = "https://www.free-epg.de/api/epg"
+
 SOURCES = [
+    FREEEPG_GLOBAL_LITE_SOURCE,
     "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz",
@@ -47,7 +50,7 @@ SOURCES = [
     "https://avkb.short.gy/tsepg.xml.gz",
 ]
 
-EXCLUDED_GROUPS = {"Backup", "Test", "Not Playing"}
+EXCLUDED_GROUPS = {"Backup", "Review", "New Channels", "New Backups", "Test", "Not Playing"}
 INDIAN_GROUPS = {"Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment"}
 GENERIC_NAME_KEYS = {
     "news", "movie", "movies", "music", "live", "entertainment", "kids",
@@ -93,10 +96,10 @@ def playlist_channels():
                 }
             elif current and line.strip().startswith(("http://", "https://")):
                 if current["tvg_id"] and current["group"] not in EXCLUDED_GROUPS:
-                    # Respect explicit territory variants; do not attach Indian
-                    # provider schedules to a UK/US/etc. regional channel merely
-                    # because its base broadcaster ID ends in .in.
-                    if current["country"] == "IN":
+                    # This pass now discovers India and Bangladesh identities.
+                    # Source-specific territory checks are applied before any ID
+                    # is added to a mapping below.
+                    if current["country"] in {"IN", "BD"}:
                         key = (current["tvg_id"], current["name"])
                         if key not in seen:
                             channels.append(current)
@@ -144,9 +147,21 @@ def apply_exact_source_matches(rows, channels, source_hits, locked_targets=None)
         if not key or key in GENERIC_NAME_KEYS:
             continue
 
+        target_country = str(channel.get("country") or playlist_id_country_code(target_id)).upper()
         matches = []
         for source, names in sorted(source_hits.items()):
             ids = sorted(names.get(key, set()))
+            if source == FREEEPG_GLOBAL_LITE_SOURCE:
+                # The global feed has no country-specific URL. Accept it for
+                # Bangladesh only when the XMLTV ID explicitly carries .bd.
+                if target_country != "BD":
+                    continue
+                ids = [source_id for source_id in ids if playlist_id_country_code(source_id) == "BD"]
+            else:
+                # Every other source in this pass is an India provider feed.
+                if target_country != "IN":
+                    continue
+                ids = [source_id for source_id in ids if playlist_id_country_code(source_id) in {"", "IN"}]
             if len(ids) == 1:
                 matches.append((source, ids[0]))
 
@@ -228,7 +243,7 @@ def main():
         writer.writerows(rows)
 
     print(
-        f"Additional India EPG mappings updated: {updated_channels} channels; "
+        f"Additional regional EPG mappings updated: {updated_channels} channels; "
         f"{added_ids} new provider IDs."
     )
 
