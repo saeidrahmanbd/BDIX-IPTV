@@ -470,3 +470,4 @@ jobs:
 
 # Recovery verification trigger: 2026-12-02
 # Trigger targeted recovery check: [manual-iptv-maintenance] run maintenance verification
+# [master-audit] 2026-12-19: rerun maintenance on the repaired current playlists and refreshed reports.
