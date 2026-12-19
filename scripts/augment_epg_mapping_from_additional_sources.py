@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Add conservative Indian EPG mappings from IPTV-Playlist.m3u only.
+"""Add conservative India and Bangladesh EPG mappings from IPTV-Playlist.m3u only.
 
-Only active Indian identities in IPTV-Playlist.m3u are considered; International-only
-identities never enter the public EPG mapping. A mapping is added or extended only when a
-normalized channel name has exactly one channel ID in a source. Existing IDs
-are preserved and new provider IDs/source URLs are appended. Strict identity
-locks are never modified.
+Indian identities are matched against India-focused provider feeds. Bangladesh
+identities are matched only against FreeEPG Global-Lite, and only when the
+normalized display name is unique and the source XMLTV channel ID carries .bd.
+International-only identities are excluded. Existing IDs are preserved, while
+strict identity locks and other-country mappings are never modified.
 """
 import csv
 import gzip
