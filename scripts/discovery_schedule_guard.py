@@ -183,6 +183,21 @@ def is_active_production_run(
     # Fail closed and reserve the writer slot until a fresh jobs snapshot exists.
     if not jobs and status in {"in_progress", "waiting"}:
         return True
+
+    # Direct schedule/dispatch/push runs own the workflow lifecycle. Reserve
+    # their slot while *any* job is active, including preparatory guards and
+    # policy tests; otherwise a watchdog checkpoint can dispatch a second
+    # writer while the first run is still validating. Completed/skipped
+    # preparatory jobs do not reserve the slot. Keep workflow_run callbacks
+    # narrower: those are downstream wrappers and only their required
+    # writer/probe job should block recovery.
+    if event in {"schedule", "workflow_dispatch", "push"} and any(
+        str(job.get("status") or "").casefold()
+        in {"queued", "pending", "waiting", "in_progress"}
+        for job in jobs
+    ):
+        return True
+
     if successful_required_job(jobs, str(workflow_file or "new-channel-discovery.yml")):
         return True
     required_job = REQUIRED_JOB_BY_WORKFLOW.get(str(workflow_file or ""), "discover")
