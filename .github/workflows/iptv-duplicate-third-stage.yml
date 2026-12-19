@@ -1,6 +1,13 @@
 name: IPTV Duplicate Third-Stage Verification
 
 on:
+  # Validate publication logic when this workflow or its verifier changes.
+  # Report-only commits do not match these paths, so this cannot loop.
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/iptv-duplicate-third-stage.yml"
+      - "scripts/iptv_duplicate_third_stage.py"
   workflow_dispatch:
   workflow_run:
     workflows: ["IPTV Manifest Fingerprint Audit"]
