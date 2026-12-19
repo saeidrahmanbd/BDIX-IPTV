@@ -41,10 +41,30 @@ jobs:
           git add reports/iptv-duplicate-third-stage.md reports/iptv-duplicate-third-stage.json
           if git diff --cached --quiet; then
             echo "No report changes to publish."
-          else
-            git commit -m "Publish third-stage IPTV duplicate verification"
-            git push origin HEAD:main
+            exit 0
           fi
+
+          git commit -m "Publish third-stage IPTV duplicate verification"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "Third-stage verification report published."
+              exit 0
+            fi
+
+            echo "::warning::Report push lost a race with another main-branch writer (attempt ${attempt}/3). Refreshing main and rerunning verification against the latest playlist."
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/iptv_duplicate_third_stage.py
+            git add reports/iptv-duplicate-third-stage.md reports/iptv-duplicate-third-stage.json
+            if git diff --cached --quiet; then
+              echo "A concurrent run already published the current verification report."
+              exit 0
+            fi
+            git commit -m "Publish third-stage IPTV duplicate verification"
+          done
+
+          echo "::error::Unable to publish third-stage verification after three fresh-main attempts."
+          exit 1
       - name: Upload structured evidence
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
