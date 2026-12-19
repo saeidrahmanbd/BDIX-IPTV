@@ -67,6 +67,12 @@ class LogoRepairSourceTests(unittest.TestCase):
         self.assertNotIn("friends-tv.png", logo_repair.BAD_ASSETS)
         self.assertNotIn("friends-tv.png", logo_repair.MISASSIGNED_LOCAL_LOGOS.get("friends tv", set()))
 
+        four_in_a_bed = logo_source_catalog.DIRECT_LOGO_HINTS["Four in a Bed"]
+        self.assertIn("metadata-static.plex.tv", four_in_a_bed["url"])
+        self.assertIn("watch.plex.tv/en-GB/live-tv/channel/four-in-a-bed", four_in_a_bed["page"])
+        self.assertIn("Four in a Bed", four_in_a_bed["source"])
+        self.assertIn("cover artwork", four_in_a_bed["license"])
+
         discovery = logo_source_catalog.DIRECT_LOGO_HINTS["Discovery Kids Brazil"]
         self.assertIn("Discovery_Kids_2021_2D_sin_wordmark.svg", discovery["url"])
         self.assertIn("commons.wikimedia.org/wiki/File:", discovery["page"])
@@ -80,7 +86,7 @@ class LogoRepairSourceTests(unittest.TestCase):
             "Tennis TV Classics", "Nick Jr East", "ID Investigation Discovery",
             "Trace Gospel Nigeria and East Africa", "Trace Gospel Southern Africa",
             "Travel Channel East", "DanceTV EDM Mainstage", "DanceTV Minimal Tech",
-            "Persiana Latino", "First Music Channel Russia", "Barbie and Friends", "Discovery Kids Brazil",
+            "Persiana Latino", "First Music Channel Russia", "Barbie and Friends", "Discovery Kids Brazil", "Four in a Bed",
         ]
         for name in names:
             with self.subTest(name=name):
