@@ -48,12 +48,12 @@ Automatically generated from the current playlist files and latest published rep
 
 | Metric | Master Playlist | International Playlist |
 |---|---:|---:|
-| Playlist entries / stream rows | 2,132 | 4,157 |
-| Primary entries (excluding queues) | 986 | 2,348 |
+| Playlist entries / stream rows | 2,132 | 4,171 |
+| Primary entries (excluding queues) | 986 | 2,355 |
 | Backup | 454 | 506 |
-| Review | 520 | 1,195 |
-| New Channels | 115 | 91 |
-| New Backups | 57 | 17 |
+| Review | 520 | 1,188 |
+| New Channels | 115 | 104 |
+| New Backups | 57 | 18 |
 
 ### Master Playlist EPG & quality snapshot
 
