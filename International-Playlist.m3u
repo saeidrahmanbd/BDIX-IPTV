@@ -8310,8 +8310,6 @@ https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
 http://185.121.1.163:8083/Kinoteatr/index.m3u8
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD" tvg-name="Nashe Novoe Kino" tvg-country="RU" tvg-language="rus" channel-id="NasheNovoeKino.ru@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nashe-novoe-kino-1486528d18.png" group-title="New Backups" tvg-content="Movies",Nashe Novoe Kino
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
-#EXTINF:-1 tvg-id="SonyChannelAndes.us@HD" tvg-name="Sony Channel Andes (1080p)" tvg-country="US" channel-id="SonyChannelAndes.us@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-channel-andes-1080p-ed6adfc67d.png" group-title="New Backups" tvg-content="Movies",Sony Channel Andes (1080p)
-https://cdnbarinas.tvzamora.com/sony/index.m3u8
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="Sony Movies Latin America" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/sony-movies-latin-america-1080p.png" tvg-country="US" tvg-language="spa" channel-id="SonyMoviesLatinAmerica.us@SD" group-title="New Backups" tvg-content="Movies",Sony Movies Latin America
 https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 #EXTINF:-1 tvg-id="custom.viasat-kino-action-ua-movie" tvg-name="Viasat Kino Action" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/viasat-kino-action-576p.png" tvg-country="UA" tvg-language="eng;lat;rus" channel-id="custom.viasat-kino-action-ua-movie" group-title="New Backups" tvg-content="Movies",Viasat Kino Action
