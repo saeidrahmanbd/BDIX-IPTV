@@ -112,6 +112,7 @@ class EpgConfigTests(unittest.TestCase):
 
     def test_added_public_discovery_feeds_are_available_to_mapping_and_generation(self):
         expected = [
+            "https://www.free-epg.de/api/epg",
             "https://epg.lat/files/in.xml.gz",
             "https://epg.lat/files/us.xml.gz",
             "https://www.free-epg.de/api/epg/in.xml.gz",
@@ -153,6 +154,7 @@ class EpgConfigTests(unittest.TestCase):
             "SOURCES",
         )
         discovery_expected = [
+            "https://www.free-epg.de/api/epg",
             "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
             "https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz",
             "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz",
