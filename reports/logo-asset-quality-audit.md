@@ -1,17 +1,17 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-19T07:32:22+00:00**
+Generated: **2026-12-19T07:34:07+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **8bca9ef2e5e6d7867261132223a71810507f3686f119d59fdfd5dc80756c5fd7**
-- International-Playlist.m3u SHA-256: **adcf1f46dd8fedb562405b194e45d94c16202201b360dac3d3e11192e007165f**
+- International-Playlist.m3u SHA-256: **280cbc4fe2d4d01cf4043523b045aef29fb63c63fde5f520c9c08ece118d39c2**
 
 ## Summary
 
-- Safe repairs applied this run: **0**
+- Safe repairs applied this run: **1**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
@@ -25,7 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| four-in-a-bed-f31d1bef18505e957377.png | PNG | PNG | 1024×576 | 420×236 | downscaled, re-encoded/compressed |
 
 ## Remaining extension mismatches
 

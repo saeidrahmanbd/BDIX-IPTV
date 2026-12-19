@@ -6938,5 +6938,10 @@
     "status": "third_party_verified",
     "source_url": "https://provider-static.plex.tv/epg/cms/production/94835898-1a4d-44ea-ae3d-e2d4eb2aa238/PLEX_Barbie_and_Friends_Horizontal_Cover_Art_HORRDX.jpg",
     "notes": "Plex's channel artwork file is explicitly titled Barbie and Friends and visibly contains the Barbie and Friends wordmark, Mattel mark, and programme characters; the exact FAST channel identity on Plex and partner platforms is corroborated by World Screen Plex-hosted Mattel channel cover artwork; source attribution only, no separate reuse licence asserted; copyright and trademark rights remain with Mattel and relevant distributors Source page: https://worldscreen.com/tvkids/full-lineup-of-mattel-fast-channels-now-available/"
+  },
+  "International-Playlist.m3u|FourinaBed.intl|Four in a Bed|logos/four-in-a-bed-f31d1bef18505e957377.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://metadata-static.plex.tv/1/gracenote/154456c9a67b9174aab5f38e770f860b.jpg",
+    "notes": "Plex's live TV channel page is explicitly named Four in a Bed; Plex-hosted Gracenote cover artwork visibly carries the exact Four in a Bed wordmark Plex-hosted Gracenote programme cover artwork; source attribution only, no separate reuse licence asserted; copyright and trademark rights remain with Channel 4 and relevant distributors Source page: https://watch.plex.tv/en-GB/live-tv/channel/four-in-a-bed"
   }
 }

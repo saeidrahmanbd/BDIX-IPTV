@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5732,
-  "all_explicitly_referenced_logo_files": 3130,
-  "runtime_referenced_logo_files": 3128,
-  "playlist_referenced_logo_files": 3042,
+  "logo_image_files": 5733,
+  "all_explicitly_referenced_logo_files": 3131,
+  "runtime_referenced_logo_files": 3129,
+  "playlist_referenced_logo_files": 3043,
   "apparently_unreferenced_by_any_text_file": 2602,
   "apparently_unreferenced_by_runtime_sources": 2604,
   "missing_explicit_logo_targets": [
@@ -102,6 +102,7 @@
     "logos/f/439.png",
     "logos/fake.png",
     "logos/foreign-movie.png",
+    "logos/four-in-a-bed-f31d1bef18505e957377.jpg",
     "logos/fr/GenerationsTV.fr.png",
     "logos/freetv-movies-action-01cc08b3c6f41c348d8d.webp",
     "logos/freetv-movies-comedy-fe97ef402f15909896ba.webp",
@@ -548,6 +549,9 @@
     ],
     "logos/foreign-movie.png": [
       "tests/test_international_protected_guard.py"
+    ],
+    "logos/four-in-a-bed-f31d1bef18505e957377.jpg": [
+      "reports/logo-source-registry.json"
     ],
     "logos/fr/GenerationsTV.fr.png": [
       "reports/logo-source-registry.json"
@@ -1029,6 +1033,7 @@
     "logos/ewehpt.png",
     "logos/ewwdxf.png",
     "logos/f/439.png",
+    "logos/four-in-a-bed-f31d1bef18505e957377.jpg",
     "logos/fr/GenerationsTV.fr.png",
     "logos/freetv-movies-action-01cc08b3c6f41c348d8d.webp",
     "logos/freetv-movies-comedy-fe97ef402f15909896ba.webp",
@@ -12255,6 +12260,9 @@
     ],
     "logos/formula-2-antenaplay-7a720128718520a08fe3.png": [
       "reports/logo-source-registry.json"
+    ],
+    "logos/four-in-a-bed-f31d1bef18505e957377.png": [
+      "International-Playlist.m3u"
     ],
     "logos/fox-sports-1.png": [
       "IPTV-Playlist.m3u",
@@ -26985,6 +26993,9 @@
     ],
     "logos/formula-2-antenaplay-7a720128718520a08fe3.png": [
       "reports/logo-source-registry.json"
+    ],
+    "logos/four-in-a-bed-f31d1bef18505e957377.png": [
+      "International-Playlist.m3u"
     ],
     "logos/fox-sports-1.png": [
       "IPTV-Playlist.m3u",

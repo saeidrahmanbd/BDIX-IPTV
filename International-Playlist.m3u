@@ -3406,7 +3406,7 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chun
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.fmtv-gb-music" channel-id="custom.fmtv-gb-music" tvg-language="spa" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fmtv-83c0af144c.png" tvg-country="GB" tvg-content="Music" group-title="United Kingdom" tvg-name="FMTV",FMTV
 https://s2.tvdatta.com:3307/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="FourinaBed.intl" channel-id="FourinaBed.intl" tvg-language="eng" tvg-country="GB" group-title="United Kingdom" tvg-name="Four in a Bed",Four in a Bed
+#EXTINF:-1 tvg-id="FourinaBed.intl" channel-id="FourinaBed.intl" tvg-language="eng" tvg-country="GB" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/four-in-a-bed-f31d1bef18505e957377.png" group-title="United Kingdom" tvg-name="Four in a Bed",Four in a Bed
 https://all3media-four-in-a-bed-1-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.501.uk" channel-id="Fox.501.uk" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fox-sports.png" tvg-country="GB" group-title="United Kingdom" tvg-name="Fox Sports 501",Fox Sports 501
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/4748.ts
