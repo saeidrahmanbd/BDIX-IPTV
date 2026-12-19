@@ -116,6 +116,11 @@ FORCED_CHANNEL_LOGOS = {
     "manoranjan grand": "manoranjan-grand.png",
     "zainabia channel": "zainabia-channel.png",  # user-supplied official channel logo
 }
+# Channel-specific misassignments: the same asset may remain valid for another
+# broadcaster, so never globally quarantine these filenames.
+MISASSIGNED_LOCAL_LOGOS = {
+    "barbie and friends": {"friends-tv.png"},
+}
 
 # Exact, source-attributed fallback URLs for unresolved channels. These are
 # only consulted after the repository-wide local logo search. Keep them here
@@ -1249,10 +1254,12 @@ def main():
             forced_wrong = bool(forced_logo and basename != forced_logo.casefold())
             # A fallback is disclosed as unofficial, but active fallbacks now enter an
             # exact-source replacement attempt. Review queues remain manually managed.
+            channel_specific_misassignment = basename in MISASSIGNED_LOCAL_LOGOS.get(key, set())
             flagged = (
                 broken or basename in BAD_ASSETS or basename in GENERIC_ASSETS
                 or bool(re.search(r"(?:placeholder|generic-logo)", basename))
-                or forced_wrong or (is_generated_fallback and not is_review_entry)
+                or forced_wrong or channel_specific_misassignment
+                or (is_generated_fallback and not is_review_entry)
             )
             if not (missing or flagged):
                 output.append(line)

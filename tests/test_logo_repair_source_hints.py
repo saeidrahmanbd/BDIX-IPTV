@@ -56,10 +56,16 @@ class LogoRepairSourceTests(unittest.TestCase):
 
     def test_barbie_and_discovery_kids_use_exact_regional_artwork(self):
         barbie = logo_source_catalog.DIRECT_LOGO_HINTS["Barbie and Friends"]
-        self.assertIn("samsungcloud.tv", barbie["url"])
-        self.assertIn("USBD490000209", barbie["url"])
-        self.assertIn("news.samsung.com", barbie["page"])
+        self.assertIn("provider-static.plex.tv", barbie["url"])
+        self.assertIn("PLEX_Barbie_and_Friends_Horizontal_Cover_Art", barbie["url"])
+        self.assertEqual(barbie["format"], "JPG")
+        self.assertIn("worldscreen.com", barbie["page"])
         self.assertIn("Mattel", barbie["source"])
+        self.assertIn("cover artwork", barbie["license"])
+
+        self.assertIn("friends-tv.png", logo_repair.MISASSIGNED_LOCAL_LOGOS["barbie and friends"])
+        self.assertNotIn("friends-tv.png", logo_repair.BAD_ASSETS)
+        self.assertNotIn("friends-tv.png", logo_repair.MISASSIGNED_LOCAL_LOGOS.get("friends tv", set()))
 
         discovery = logo_source_catalog.DIRECT_LOGO_HINTS["Discovery Kids Brazil"]
         self.assertIn("Discovery_Kids_2021_2D_sin_wordmark.svg", discovery["url"])

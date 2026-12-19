@@ -223,11 +223,11 @@ def find_page_logo(page_url, allow_og_image=False):
 # Exact station assets discovered on broadcaster/streaming-service pages.
 DIRECT_LOGO_HINTS = {
     "Barbie and Friends": {
-        "url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD490000209_20260414T005516SQUARE.png",
-        "format": "PNG",
-        "page": "https://news.samsung.com/us/samsung-mattel-brings-barbie-hot-wheels-action-mattel-jr-samsung-tv-plus/",
-        "source": "Samsung TV Plus official channel artwork served from Samsung's channel-logo CDN; exact Barbie and Friends channel ID USBD490000209; channel partnership confirmed by Samsung and Mattel",
-        "license": "Samsung TV Plus / Mattel channel artwork; source attribution only, original copyright and trademark rights remain with Mattel and Samsung",
+        "url": "https://provider-static.plex.tv/epg/cms/production/94835898-1a4d-44ea-ae3d-e2d4eb2aa238/PLEX_Barbie_and_Friends_Horizontal_Cover_Art_HORRDX.jpg",
+        "format": "JPG",
+        "page": "https://worldscreen.com/tvkids/full-lineup-of-mattel-fast-channels-now-available/",
+        "source": "Plex's channel artwork file is explicitly titled Barbie and Friends and visibly contains the Barbie and Friends wordmark, Mattel mark, and programme characters; the exact FAST channel identity on Plex and partner platforms is corroborated by World Screen",
+        "license": "Plex-hosted Mattel channel cover artwork; source attribution only, no separate reuse licence asserted; copyright and trademark rights remain with Mattel and relevant distributors",
         "license_url": "",
     },
     "Discovery Kids Brazil": {
