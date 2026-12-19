@@ -12,6 +12,7 @@ import generate_epg
 
 
 INDIA_FEED = "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz"
+FREEEPG_GLOBAL_LITE = "https://www.free-epg.de/api/epg"
 
 
 class EpgMappingRegionTests(unittest.TestCase):
@@ -72,6 +73,16 @@ class EpgMappingRegionTests(unittest.TestCase):
             with self.subTest(filename=filename):
                 url = f"https://m3u-edit.com/epg-source.php?file={filename}"
                 self.assertEqual(generate_epg.source_country_codes(url), {country})
+
+    def test_freeepg_global_lite_is_targeted_but_not_mislabelled_as_a_country_feed(self):
+        self.assertEqual(generate_epg.source_country_codes(FREEEPG_GLOBAL_LITE), set())
+        self.assertIn(FREEEPG_GLOBAL_LITE, generate_epg.TARGETED_DISCOVERY_SOURCES)
+        self.assertTrue(generate_epg.source_mapping_id_compatible(
+            "AnandaTV.bd", "AnandaTV.bd", FREEEPG_GLOBAL_LITE, {"AnandaTV.bd": "BD"}
+        ))
+        self.assertFalse(generate_epg.source_mapping_id_compatible(
+            "AnandaTV.bd", "AnandaTV.in", FREEEPG_GLOBAL_LITE, {"AnandaTV.bd": "BD"}
+        ))
 
     def test_global_provider_feeds_are_not_assigned_a_country(self):
         for filename in ("BEIN1.xml.gz", "PLEX1.xml.gz"):

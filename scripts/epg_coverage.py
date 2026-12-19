@@ -120,6 +120,8 @@ PLAYLIST_AUDIT_REPORT = Path("reports/epg-playlist-audit.md")
 SOURCE_AUDIT_REPORT = Path("reports/epg-source-audit.md")
 BANGLADESH_SOURCE_AUDIT_REPORT = Path("reports/bangladesh-epg-source-audit.md")
 SOURCES = [
+    # FreeEPG recommends Global-Lite for Bangladesh, which has no dedicated country guide.
+    "https://www.free-epg.de/api/epg",
     "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz",
@@ -272,6 +274,8 @@ def configured_sources():
 
 
 def source_label(src):
+    if src == "https://www.free-epg.de/api/epg":
+        return "FreeEPG Global-Lite XMLTV (Bangladesh exact-ID discovery)"
     if src == os.environ.get(PRIVATE_SOURCE_ENV, "").strip():
         return PRIVATE_SOURCE_LABEL
     if src == IPTV_ORG_LOCAL_SOURCE:
