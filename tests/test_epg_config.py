@@ -1187,16 +1187,11 @@ class EpgMappingAugmentationTests(unittest.TestCase):
         self.assertEqual(rows["Trace UK"]["epg_id"], "GBBD19000026B")
         self.assertEqual(rows["Trace UK"]["source"], source)
         self.assertEqual(rows["Trace UK"]["status"], "MAPPED")
-        # Both Popflix and Wipeout Xtra are active UK primary channels.
-        # Preserve only their exact verified Samsung UK IDs; do not use fuzzy
-        # name-derived IDs or treat these active rows as Review queue entries.
-        self.assertEqual(rows["Popflix"]["group"], "International")
-        self.assertEqual(rows["Popflix"]["tvg_id"], "GBAJ400045P5")
-        self.assertEqual(rows["Popflix"]["epg_id"], "GBAJ400045P5")
-        self.assertEqual(rows["Popflix"]["source"], source)
-        self.assertEqual(rows["Popflix"]["status"], "MAPPED")
-        # Wipeout Xtra was removed from the maintained primary playlist.
-        # Do not require a stale mapping row for an inactive channel.
+        # Popflix and Wipeout Xtra are no longer active primary identities.
+        # Their retired Samsung UK mappings must not be resurrected from the
+        # previous CSV or required by tests; the generator must emit active
+        # primary playlist identities only.
+        self.assertNotIn("Popflix", rows)
         self.assertNotIn("Wipeout Xtra Powered by Banijay", rows)
 
 
