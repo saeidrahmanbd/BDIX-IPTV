@@ -73,7 +73,6 @@ EPG_ALIASES = {
     "AmarBanglaDigital.in": ["jtv1962"],
     "EpicBhojpuriDigital.in": ["157803", "jtv3384"],
     "Vision.in@SD": ["Channel.Vision.in", "jtv1762"],
-    "custom.ddbharati": ["DD.bharati.in"],
     "custom.historytv18hindi": ["History.TV18.HD.Hindi.in"],
     "custom.beinsports1": ["beIN_SPORTS1_DIGITAL_Mono_EN.bein"],
     "custom.beinsports2": ["beIN_SPORTS2_DIGITAL_Mono_EN.bein"],
@@ -88,7 +87,6 @@ EPG_ALIASES = {
     "custom.sport1hungary": ["Sport1.hu"],
     "custom.sport2hungary": ["Sport2.hu"],
     "custom.willowextra": ["Willow.2.Xtra.us2"],
-    "custom.highwaythruhell": ["plex.tv.Highway.Thru.Hell.plex"],
     # Verified India EPG source identities for the 2026-11-22 playlist import.
     "DDKashir.in@SD": ["DD.Kashir.in", "577429", "142788", "LIVETV_LIVETVCHANNEL_DD_KASHIR", "jtv716", "716"],
     "ETVPlus.in@HD": ["ETV.PLUS.in", "577159", "143030", "LIVETV_LIVETVCHANNEL_ETV_PLUS", "jtv2956", "jtv692", "692"],
