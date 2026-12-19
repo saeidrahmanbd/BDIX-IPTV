@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-19T02:56:27+00:00**
+Generated: **2026-12-19T04:56:55+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **3f3093c9645b5490195ea3b1c70b47f822207bbaebda2c5a19c2b19481e3ae1e**
+- IPTV-Playlist.m3u SHA-256: **4742721a0afcbbf5456d202486174de394f60f97a46c68c9fac7ca308a532e14**
 - International-Playlist.m3u SHA-256: **4ba4429e8de87f7ae7ca5cf0e3c79e6ebcdcde453ab2c71e13f4706c8df6f082**
 
 ## Summary
@@ -1638,7 +1638,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zee Sarthak (576p) | zee-sarthak.png | New Channels |
 | IPTV-Playlist.m3u | Zee Yuva (576p) | zee-yuva-c04382249e3b0f6031f6.png | New Channels |
 | IPTV-Playlist.m3u | Movies Now HD (576p) | movies-now.png | New Channels |
-| IPTV-Playlist.m3u | Movies Now + (1080p) | movies-now-plus-0cafc6cc49572c25cbc8.png | New Backups |
+| IPTV-Playlist.m3u | Movies Now + (1080p) | movies-now-plus-0cafc6cc49572c25cbc8.png | New Channels |
 | IPTV-Playlist.m3u | Duronto TV (1080p) | duronto-tv-2b3c7dd202.png | New Backups |
 | IPTV-Playlist.m3u | 7S Music (576p) | 7s-music.png | New Backups |
 | IPTV-Playlist.m3u | All Time Movies (576p) | all-time-movies.png | New Backups |
