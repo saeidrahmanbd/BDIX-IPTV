@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-12-19 07:33 UTC**  
+Run time: **2026-12-19 07:42 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -10,7 +10,7 @@ Historical mapping index: loaded 336 historical name mappings
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | IPTV-Playlist.m3u | 2132 | 0 | 37 | 1 | 0 | 0 | 0 | 0 | 38 |
-| International-Playlist.m3u | 4171 | 1 | 10 | 10 | 374 | 397 | 0 | 0 | 20 |
+| International-Playlist.m3u | 4171 | 0 | 10 | 10 | 374 | 397 | 0 | 0 | 20 |
 
 ## Repair log
 
@@ -62,7 +62,6 @@ Historical mapping index: loaded 336 historical name mappings
 | International-Playlist.m3u | 1839 | Bigscreen TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 1949 | Sine Plus | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 3111 | Sky Sports GT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 3409 | Four in a Bed | (missing) | four-in-a-bed-f31d1bef18505e957377.jpg | [Plex's live TV channel page is explicitly named Four in a Bed; Plex-hosted Gracenote cover artwork visibly carries the exact Four in a Bed wordmark](https://watch.plex.tv/en-GB/live-tv/channel/four-in-a-bed) | Plex-hosted Gracenote programme cover artwork; source attribution only, no separate reuse licence asserted; copyright and trademark rights remain with Channel 4 and relevant distributors | replaced |
 | International-Playlist.m3u | 3833 | TVS Music Network | (missing) | (none) | Exact TVSMusicNetwork.us entry and matching logo reference in a public channel playlist |  | Download/validation failed: source response is not a valid supported image |
 | International-Playlist.m3u | 3833 | TVS Music Network | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 4209 | Armenia Premium | (missing) | (none) | Exact Armenia Premium channel listing |  | Download/validation failed: source response is not a valid supported image |

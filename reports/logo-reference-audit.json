@@ -12262,7 +12262,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/four-in-a-bed-f31d1bef18505e957377.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/fox-sports-1.png": [
       "IPTV-Playlist.m3u",
@@ -26995,7 +26996,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/four-in-a-bed-f31d1bef18505e957377.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/fox-sports-1.png": [
       "IPTV-Playlist.m3u",
