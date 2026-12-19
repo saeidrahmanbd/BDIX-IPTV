@@ -24254,9 +24254,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-19",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-18",
+      "last_ok_date": "2026-12-19",
       "last_failure_date": "2026-11-08",
       "consecutive_inconclusive": 0
     },
