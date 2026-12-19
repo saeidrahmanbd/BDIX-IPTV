@@ -2,8 +2,8 @@
 
 <div align="center">
 
-<img src="assets/BDIX-IPTV-Neon-Global-Channel-Hub.png"
-     alt="BDIX-IPTV: Bangladesh, India, Pakistan, sports and international IPTV playlists"
+<img src="assets/BDIX-IPTV Entertainment Hub.png"
+     alt="BDIX-IPTV Entertainment Hub — curated IPTV playlists for Bangladesh, India, Pakistan and international channels"
      width="100%">
 
 # BDIX-IPTV — Free IPTV M3U/M3U8 Playlists
