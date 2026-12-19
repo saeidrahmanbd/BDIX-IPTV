@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
+Generated: **2026-12-19T08:03:32+06:00** (Asia/Dhaka)
 
 - Sources: 44 independent country, regional, language, and curated playlist feeds. Supplemental sources are candidate indexes only; country and genre policy is revalidated per channel.
 - Source-provided VLC HTTP referrer/origin/user-agent options are preserved only when syntactically valid; cookies, arbitrary directives and DRM options are never imported.
@@ -14,23 +14,23 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - Country-group threshold: **5** legitimate primary identities
 - Only newly qualified candidates are appended; existing discovery-queue rows are rechecked against permanent bans, country/genre policy and channel type. Identity-only conflicts remain visible for manual inspection.
 - New channels: **75**
-- New backups: **132**
-- Rejected/held candidates: **81317**
+- New backups: **130**
+- Rejected/held candidates: **81291**
 - Country metadata and language from supplemental feeds are not trusted without BD/IN/PK identity evidence.
 
 ## Source coverage
 
 - Bangladesh [https://iptv-org.github.io/iptv/countries/bd.m3u]: eligible unique streams: 1
-- Bangladesh [https://iptv-org.github.io/iptv/countries/bd.m3u]: records: 36
+- Bangladesh [https://iptv-org.github.io/iptv/countries/bd.m3u]: records: 37
 - Bangladesh [https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/bd.m3u]: records: 12
 - Bangladesh [https://raw.githubusercontent.com/Mrbotrx/BDXI_KB/main/playlists/Bangladesh.m3u8]: records: 27
 - Bangladesh [https://raw.githubusercontent.com/amazeyourself/m3u/main/akashgo.m3u]: eligible unique streams: 2
 - Bangladesh [https://raw.githubusercontent.com/amazeyourself/m3u/main/akashgo.m3u]: records: 45
 - Bangladesh [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bd.m3u]: records: 38
 - India [https://iptv-org.github.io/iptv/countries/in.m3u]: eligible unique streams: 2
-- India [https://iptv-org.github.io/iptv/countries/in.m3u]: records: 820
-- India [https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/in.m3u]: eligible unique streams: 14
-- India [https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/in.m3u]: records: 546
+- India [https://iptv-org.github.io/iptv/countries/in.m3u]: records: 821
+- India [https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/in.m3u]: eligible unique streams: 13
+- India [https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/in.m3u]: records: 545
 - India [https://raw.githubusercontent.com/Mrbotrx/BDXI_KB/main/playlists/India.m3u8]: eligible unique streams: 1
 - India [https://raw.githubusercontent.com/Mrbotrx/BDXI_KB/main/playlists/India.m3u8]: records: 250
 - India [https://raw.githubusercontent.com/amazeyourself/m3u/main/ashokadigital.m3u]: records: 219
@@ -38,10 +38,10 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - India [https://raw.githubusercontent.com/amazeyourself/m3u/main/ektv.m3u]: records: 275
 - India [https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india-active.m3u]: eligible unique streams: 28
 - India [https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india-active.m3u]: records: 891
-- India [https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india.m3u]: eligible unique streams: 146
+- India [https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india.m3u]: eligible unique streams: 145
 - India [https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india.m3u]: records: 2283
 - India [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u]: eligible unique streams: 1
-- India [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u]: records: 1822
+- India [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u]: records: 1823
 - India [https://raw.githubusercontent.com/ttmttm/iptv_2026/master/streams/in.m3u]: eligible unique streams: 3
 - India [https://raw.githubusercontent.com/ttmttm/iptv_2026/master/streams/in.m3u]: records: 736
 - India [https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist-english-india.m3u]: records: 34
@@ -52,7 +52,7 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - Pakistan [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pk.m3u]: eligible unique streams: 1
 - Pakistan [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pk.m3u]: records: 126
 - South Asia [https://iptv-org.github.io/iptv/languages/asm.m3u]: records: 16
-- South Asia [https://iptv-org.github.io/iptv/languages/ben.m3u]: records: 93
+- South Asia [https://iptv-org.github.io/iptv/languages/ben.m3u]: records: 91
 - South Asia [https://iptv-org.github.io/iptv/languages/guj.m3u]: records: 23
 - South Asia [https://iptv-org.github.io/iptv/languages/hin.m3u]: records: 336
 - South Asia [https://iptv-org.github.io/iptv/languages/kan.m3u]: records: 29
@@ -62,11 +62,11 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - South Asia [https://iptv-org.github.io/iptv/languages/pan.m3u]: records: 75
 - South Asia [https://iptv-org.github.io/iptv/languages/tam.m3u]: records: 107
 - South Asia [https://iptv-org.github.io/iptv/languages/tel.m3u]: records: 67
-- South Asia [https://iptv-org.github.io/iptv/languages/urd.m3u]: records: 87
+- South Asia [https://iptv-org.github.io/iptv/languages/urd.m3u]: records: 86
 - South Asia [https://iptv-org.github.io/iptv/regions/sas.m3u]: records: 1162
-- South Asia [https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u]: records: 4506
+- South Asia [https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u]: records: 4476
 - South Asia [https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8]: records: 2181
-- South Asia [https://raw.githubusercontent.com/Mrbotrx/BD-OTT-PLAYLIST/main/india/India_vip.m3u]: records: 374
+- South Asia [https://raw.githubusercontent.com/Mrbotrx/BD-OTT-PLAYLIST/main/india/India_vip.m3u]: records: 382
 - South Asia [https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/extended_working.m3u]: eligible unique streams: 1
 - South Asia [https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/extended_working.m3u]: records: 6415
 - South Asia [https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/main_working.m3u]: eligible unique streams: 20
@@ -77,10 +77,10 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u]: records: 9683
 - South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_COMPLETE.m3u]: records: 24125
 - South Asia [https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u]: eligible unique streams: 1
-- South Asia [https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u]: records: 324
-- South Asia [https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u]: eligible unique streams: 4
-- South Asia [https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u]: records: 1417
-- South Asia [https://raw.githubusercontent.com/tunnabri-ops/BDIX-IPTV/main/bdix/playlist.m3u]: records: 309
+- South Asia [https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u]: records: 328
+- South Asia [https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u]: eligible unique streams: 2
+- South Asia [https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u]: records: 1409
+- South Asia [https://raw.githubusercontent.com/tunnabri-ops/BDIX-IPTV/main/bdix/playlist.m3u]: records: 308
 - South Asia [https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist.m3u]: eligible unique streams: 2
 - South Asia [https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist.m3u]: records: 2741
 
@@ -101,7 +101,7 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - channel country AL is outside Bangladesh/India/Pakistan: 81
 - channel country AM is outside Bangladesh/India/Pakistan: 27
 - channel country AO is outside Bangladesh/India/Pakistan: 12
-- channel country AR is outside Bangladesh/India/Pakistan: 551
+- channel country AR is outside Bangladesh/India/Pakistan: 552
 - channel country AT is outside Bangladesh/India/Pakistan: 153
 - channel country AU is outside Bangladesh/India/Pakistan: 275
 - channel country AW is outside Bangladesh/India/Pakistan: 43
@@ -122,12 +122,12 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - channel country BS is outside Bangladesh/India/Pakistan: 20
 - channel country BY is outside Bangladesh/India/Pakistan: 90
 - channel country BZ is outside Bangladesh/India/Pakistan: 22
-- channel country CA is outside Bangladesh/India/Pakistan: 753
+- channel country CA is outside Bangladesh/India/Pakistan: 752
 - channel country CD is outside Bangladesh/India/Pakistan: 43
-- channel country CG is outside Bangladesh/India/Pakistan: 12
+- channel country CG is outside Bangladesh/India/Pakistan: 11
 - channel country CH is outside Bangladesh/India/Pakistan: 146
 - channel country CI is outside Bangladesh/India/Pakistan: 48
-- channel country CL is outside Bangladesh/India/Pakistan: 615
+- channel country CL is outside Bangladesh/India/Pakistan: 614
 - channel country CM is outside Bangladesh/India/Pakistan: 60
 - channel country CN is outside Bangladesh/India/Pakistan: 539
 - channel country CO is outside Bangladesh/India/Pakistan: 339
@@ -164,30 +164,30 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - channel country GT is outside Bangladesh/India/Pakistan: 130
 - channel country GU is outside Bangladesh/India/Pakistan: 10
 - channel country GY is outside Bangladesh/India/Pakistan: 15
-- channel country HK is outside Bangladesh/India/Pakistan: 55
+- channel country HK is outside Bangladesh/India/Pakistan: 54
 - channel country HN is outside Bangladesh/India/Pakistan: 212
 - channel country HR is outside Bangladesh/India/Pakistan: 91
 - channel country HT is outside Bangladesh/India/Pakistan: 40
 - channel country HU is outside Bangladesh/India/Pakistan: 459
-- channel country ID is outside Bangladesh/India/Pakistan: 602
+- channel country ID is outside Bangladesh/India/Pakistan: 603
 - channel country IE is outside Bangladesh/India/Pakistan: 85
-- channel country IL is outside Bangladesh/India/Pakistan: 229
-- channel country IQ is outside Bangladesh/India/Pakistan: 284
+- channel country IL is outside Bangladesh/India/Pakistan: 227
+- channel country IQ is outside Bangladesh/India/Pakistan: 283
 - channel country IR is outside Bangladesh/India/Pakistan: 381
 - channel country IS is outside Bangladesh/India/Pakistan: 20
-- channel country IT is outside Bangladesh/India/Pakistan: 1890
+- channel country IT is outside Bangladesh/India/Pakistan: 1889
 - channel country JM is outside Bangladesh/India/Pakistan: 26
 - channel country JO is outside Bangladesh/India/Pakistan: 80
 - channel country JP is outside Bangladesh/India/Pakistan: 95
 - channel country KE is outside Bangladesh/India/Pakistan: 94
 - channel country KG is outside Bangladesh/India/Pakistan: 35
-- channel country KH is outside Bangladesh/India/Pakistan: 92
+- channel country KH is outside Bangladesh/India/Pakistan: 93
 - channel country KN is outside Bangladesh/India/Pakistan: 11
 - channel country KP is outside Bangladesh/India/Pakistan: 18
 - channel country KR is outside Bangladesh/India/Pakistan: 365
 - channel country KW is outside Bangladesh/India/Pakistan: 60
 - channel country KZ is outside Bangladesh/India/Pakistan: 123
-- channel country LA is outside Bangladesh/India/Pakistan: 51
+- channel country LA is outside Bangladesh/India/Pakistan: 50
 - channel country LB is outside Bangladesh/India/Pakistan: 154
 - channel country LC is outside Bangladesh/India/Pakistan: 6
 - channel country LK is outside Bangladesh/India/Pakistan: 103
@@ -199,7 +199,7 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - channel country MC is outside Bangladesh/India/Pakistan: 17
 - channel country MD is outside Bangladesh/India/Pakistan: 66
 - channel country ME is outside Bangladesh/India/Pakistan: 19
-- channel country MK is outside Bangladesh/India/Pakistan: 103
+- channel country MK is outside Bangladesh/India/Pakistan: 104
 - channel country ML is outside Bangladesh/India/Pakistan: 12
 - channel country MM is outside Bangladesh/India/Pakistan: 56
 - channel country MN is outside Bangladesh/India/Pakistan: 264
@@ -210,7 +210,7 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - channel country MV is outside Bangladesh/India/Pakistan: 45
 - channel country MW is outside Bangladesh/India/Pakistan: 4
 - channel country MX is outside Bangladesh/India/Pakistan: 499
-- channel country MY is outside Bangladesh/India/Pakistan: 58
+- channel country MY is outside Bangladesh/India/Pakistan: 59
 - channel country MZ is outside Bangladesh/India/Pakistan: 24
 - channel country NA is outside Bangladesh/India/Pakistan: 11
 - channel country NC is outside Bangladesh/India/Pakistan: 2
@@ -223,7 +223,7 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - channel country NZ is outside Bangladesh/India/Pakistan: 55
 - channel country OM is outside Bangladesh/India/Pakistan: 26
 - channel country PA is outside Bangladesh/India/Pakistan: 57
-- channel country PE is outside Bangladesh/India/Pakistan: 503
+- channel country PE is outside Bangladesh/India/Pakistan: 502
 - channel country PF is outside Bangladesh/India/Pakistan: 1
 - channel country PG is outside Bangladesh/India/Pakistan: 4
 - channel country PH is outside Bangladesh/India/Pakistan: 62
@@ -231,14 +231,14 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - channel country PR is outside Bangladesh/India/Pakistan: 90
 - channel country PS is outside Bangladesh/India/Pakistan: 86
 - channel country PT is outside Bangladesh/India/Pakistan: 205
-- channel country PY is outside Bangladesh/India/Pakistan: 163
-- channel country QA is outside Bangladesh/India/Pakistan: 236
+- channel country PY is outside Bangladesh/India/Pakistan: 162
+- channel country QA is outside Bangladesh/India/Pakistan: 238
 - channel country RO is outside Bangladesh/India/Pakistan: 602
 - channel country RS is outside Bangladesh/India/Pakistan: 125
-- channel country RU is outside Bangladesh/India/Pakistan: 1713
+- channel country RU is outside Bangladesh/India/Pakistan: 1695
 - channel country RW is outside Bangladesh/India/Pakistan: 35
-- channel country SA is outside Bangladesh/India/Pakistan: 303
-- channel country SD is outside Bangladesh/India/Pakistan: 15
+- channel country SA is outside Bangladesh/India/Pakistan: 304
+- channel country SD is outside Bangladesh/India/Pakistan: 14
 - channel country SE is outside Bangladesh/India/Pakistan: 436
 - channel country SG is outside Bangladesh/India/Pakistan: 144
 - channel country SI is outside Bangladesh/India/Pakistan: 21
@@ -258,15 +258,15 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - channel country TJ is outside Bangladesh/India/Pakistan: 46
 - channel country TM is outside Bangladesh/India/Pakistan: 49
 - channel country TN is outside Bangladesh/India/Pakistan: 12
-- channel country TR is outside Bangladesh/India/Pakistan: 827
+- channel country TR is outside Bangladesh/India/Pakistan: 826
 - channel country TT is outside Bangladesh/India/Pakistan: 41
 - channel country TV is outside Bangladesh/India/Pakistan: 2
 - channel country TW is outside Bangladesh/India/Pakistan: 105
 - channel country TZ is outside Bangladesh/India/Pakistan: 20
 - channel country UA is outside Bangladesh/India/Pakistan: 372
 - channel country UG is outside Bangladesh/India/Pakistan: 84
-- channel country UK is outside Bangladesh/India/Pakistan: 1057
-- channel country US is outside Bangladesh/India/Pakistan: 9070
+- channel country UK is outside Bangladesh/India/Pakistan: 1053
+- channel country US is outside Bangladesh/India/Pakistan: 9062
 - channel country UY is outside Bangladesh/India/Pakistan: 30
 - channel country UZ is outside Bangladesh/India/Pakistan: 46
 - channel country VA is outside Bangladesh/India/Pakistan: 3
@@ -280,17 +280,17 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - channel country ZW is outside Bangladesh/India/Pakistan: 5
 - channel genre is outside the permitted Movies, Music and Entertainment categories: 74
 - channel has mixed or ambiguous genre signals: 18
-- country is unknown, conflicting, or outside Bangladesh/India/Pakistan: 26160
+- country is unknown, conflicting, or outside Bangladesh/India/Pakistan: 26162
 - documentary/knowledge channels are not eligible for India/Pakistan discovery: 151
-- duplicate channel identity already staged in a discovery queue: 50
-- duplicate stream URL: 3614
+- duplicate channel identity already staged in a discovery queue: 48
+- duplicate stream URL: 3615
 - exceptional international news channel is excluded from automatic discovery: 19
-- genre is not positively verified as Movies, Music or Entertainment: 4163
-- kids channels are not eligible for India/Pakistan discovery: 222
+- genre is not positively verified as Movies, Music or Entertainment: 4165
+- kids channels are not eligible for India/Pakistan discovery: 226
 - known Indian prohibited MH One Prime channel is prohibited: 15
 - known Indian prohibited brand/category is prohibited: 268
 - non-Islamic religious channel is prohibited: 781
-- permanently banned channel: 708
+- permanently banned channel: 710
 - proxy/worker host: 72
 - religious channel is not confirmed Islamic: 1038
 - religious channels are not eligible for India/Pakistan discovery: 104
@@ -414,7 +414,6 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - Asianet Middle East (576p) (source feed: India) — https://mumt03.tangotv.in/ASIANETMIDDLEEAST/index.m3u8
 - Asianet Middle East (source feed: India) — https://samitaorigin.tangotv.in/ASIANETMIDDLEEAST/SAMITAORIGIN/index.m3u8
 - Asianet Movies HD (720p) (source feed: India) — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies1.smil/playlist.m3u8
-- B4U Bhojpuri (source feed: India) — https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8
 - B4U Movies (source feed: India) — https://cdn-2.pishow.tv/live/419/master.m3u8
 - B4U Music (576p) (source feed: India) — https://cdn-2.pishow.tv/live/415/master.m3u8
 - Bhojpuri Cinema (source feed: India) — https://cdn-4.pishow.tv/live/1033/master.m3u8
@@ -509,7 +508,6 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - Vendhar TV (576p) (source feed: India) — https://cdn-3.pishow.tv/live/1271/master.m3u8
 - Zee Action (576p) (source feed: India) — http://103.175.73.12:8080/live/270/master.m3u8
 - Zee Action (576p) (source feed: India) — https://fta.ektv.in/live/270/master.m3u8
-- Zee Bangla HD (1080p) (source feed: India) — https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8
 
 ## Existing queue policy cleanup
 
@@ -517,23 +515,23 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-12-19T00:16:11+06:00
+- Run timestamp: 2026-12-19T08:05:59+06:00
 - Mode: iptv
-- New discovery entries probed: 207
+- New discovery entries probed: 205
 - Verified live media responses: 57
 - Verified first-time identities retained in New Channels: 27
 - Verified alternate streams retained in New Backups: 30
-- Inconclusive candidates retained for manual review: 31
+- Inconclusive candidates retained for manual review: 33
 - Inconclusive new International candidates excluded from automatic queues: 0
-- Unverified backup streams moved to Review: 8
+- Unverified backup streams moved to Review: 6
 - Alternate streams awaiting promotion of their first-time primary moved to Review: 0
-- Definitively dead new candidates removed: 111
+- Definitively dead new candidates removed: 109
 - Duplicate newly discovered stream entries removed: 0
 - Duplicate primary candidates reclassified as alternate streams: 1
 - Existing country groups changed by discovery: 0
-- Logo references localized to authentic repository assets: 49
+- Logo references localized to authentic repository assets: 51
 - Candidates excluded without authentic local logos: 0
-- Candidates retained without authentic local logos (no placeholder used): 47
+- Candidates retained without authentic local logos (no placeholder used): 45
 
 ### Probe results by host
 - bozztv.com: dead=10; examples: Ananda TV (1080p), BTV Chattogram (1080p), Desh TV (1080p)
@@ -545,12 +543,12 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - mumt04.tangotv.in: dead=8; examples: E 24 (576p), Insync (576p), Mh 1 Music (576p)
 - 103.175.73.12: verified=7; examples: Asianet Middle East (576p), Epic Bharat (576p), Goldmines (576p)
 - 51.75.127.199: unknown=7; examples: Nakshatra Digital TV (576p), RS Bharat (576p), Sidharth Gold (576p)
-- mumt01.tangotv.in: dead=7; examples: Dabangg (576p), Punjabi Beats HD (720p), MH One Dil Se (576p)
 - samitaorigin.tangotv.in: verified=7; examples: Aakaash Aath, Asianet Middle East, Goldmines 2
 - 103.72.101.252: unknown=6; examples: Flowers TV (576p), Janapriyam TV (480p), Jaya Max (576p)
 - fta.ektv.in: dead=6; examples: Anmol Cinema, Anmol Cinema 2, Anmol TV (576p)
 - mumt03.tangotv.in: dead=6; examples: All Time Movies (576p), All Time Movies (576p), Asianet Middle East (576p)
 - mumbai-edge.smartplaytv.in: dead=5; examples: Jaya Plus (576p), ETV Cinema HD (1080p), ETV Music (1080p)
+- mumt01.tangotv.in: dead=5; examples: MH One Dil Se (576p), Pasand TV (576p), Punjabi Beats HD (576p)
 - 103.151.60.162: unknown=3; examples: Epic Parivar (576p), Star Kiran (576p), Movies Now HD (1080p)
 - cdn-uw2-prod.tsv2.amagi.tv: verified=3; examples: Bounce XL, Grit Xtra, ION Plus
 - drk6xq0vhn.gpcdn.net: dead=3; examples: Anmol TV (720p), Sony SAB (720p), &TV (720p)
@@ -565,6 +563,7 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - epiconvh.akamaized.net: verified=2; examples: Filamchi Bhojpuri (1080p), Epic TV (1080p)
 - fast-channels.sinclairstoryline.com: verified=2; examples: Charge!, Comet
 - live.yettelevision.com: unknown=2; examples: YET Max (720p), YET TV (720p)
+- mumt01.tangotv.in: unknown=2; examples: Dabangg (576p), Punjabi Beats HD (720p)
 - tvsen5.aynaott.com: dead=2; examples: Duronto TV (720p), T Sports (1080p)
 - vglivessai.akamaized.net: verified=2; examples: Spondon, Telugu One
 - view.rcserver.in: dead=2; examples: RC Music (720p), RC Music (720p)
@@ -603,7 +602,6 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - live.dinesh29.com.np: unknown=1; examples: Vijay Takkar (576p)
 - live.streamjo.com: verified=1; examples: EET TV (1080p) [Not 24/7]
 - livestream10.sunnxt.com: unknown=1; examples: Surya TV (1080p)
-- livetv.shamon-cable.net: unknown=1; examples: Zee Bangla HD (1080p)
 - mmn1-301f.kxcdn.com: dead=1; examples: Magnificent Movies Network
 - mtv.sunplex.live: dead=1; examples: MAASRANGA HD
 - mumt02.tangotv.in: unknown=1; examples: Brio TV (576p)
@@ -612,7 +610,6 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - nijamtv.indiamatrix.in: verified=1; examples: Nijam TV KB
 - oly-ftvpc.otteravision.com: verified=1; examples: Popcorn Central
 - origin-de-y376549.cdn.nextologies.com: dead=1; examples: Tamil Entertainment Television (1080p)
-- p-tr1.planetcast.in: unknown=1; examples: B4U Bhojpuri
 - playyonogames.in: unknown=1; examples: &prive HD (1080p)
 - ptuf.ridsys.in: verified=1; examples: Isai Aruvi (576p)
 - raw.githubusercontent.com: verified=1; examples: Asianet HD (720p)
@@ -634,7 +631,7 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - Kept Brio TV (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Kept Charge! in New Channels without tvg-logo — no authentic local repository asset was available.
 - Kept Clubbing TV UK in New Channels without tvg-logo — no authentic local repository asset was available.
-- Removed newly discovered Dabangg (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Retained Dabangg (576p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
 - Kept Dark Matter TV in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered Dhamaka Movies B4U (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
 - Kept EET TV (1080p) [Not 24/7] in New Channels without tvg-logo — no authentic local repository asset was available.
@@ -669,7 +666,7 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 - Retained &prive HD (1080p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
 - Kept &prive HD (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered Public TV (720p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Removed newly discovered Punjabi Beats HD (720p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Retained Punjabi Beats HD (720p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
 - Kept Qwest TV Jazz & Beyond in New Channels without tvg-logo — no authentic local repository asset was available.
 - Removed newly discovered RC Music (720p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
 - Kept Rev'n Action in New Channels without tvg-logo — no authentic local repository asset was available.
@@ -728,7 +725,7 @@ Generated: **2026-12-19T00:13:17+06:00** (Asia/Dhaka)
 
 ## Final validation
 
-- Run timestamp: 2026-12-19T00:16:11+06:00
+- Run timestamp: 2026-12-19T08:06:00+06:00
 - Validation status: PASS
 - New manual-review candidates retained: 96
 - New malformed EXTINF/URL pairs: 0
