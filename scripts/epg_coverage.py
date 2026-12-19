@@ -272,6 +272,8 @@ def configured_sources():
 
 
 def source_label(src):
+    if src == "https://www.free-epg.de/api/epg":
+        return "FreeEPG Global-Lite XMLTV (Bangladesh exact-ID discovery)"
     if src == os.environ.get(PRIVATE_SOURCE_ENV, "").strip():
         return PRIVATE_SOURCE_LABEL
     if src == IPTV_ORG_LOCAL_SOURCE:
