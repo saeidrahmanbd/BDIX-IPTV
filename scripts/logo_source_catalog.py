@@ -222,6 +222,22 @@ def find_page_logo(page_url, allow_og_image=False):
 
 # Exact station assets discovered on broadcaster/streaming-service pages.
 DIRECT_LOGO_HINTS = {
+    "Barbie and Friends": {
+        "url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD490000209_20260414T005516SQUARE.png",
+        "format": "PNG",
+        "page": "https://news.samsung.com/us/samsung-mattel-brings-barbie-hot-wheels-action-mattel-jr-samsung-tv-plus/",
+        "source": "Samsung TV Plus official channel artwork served from Samsung's channel-logo CDN; exact Barbie and Friends channel ID USBD490000209; channel partnership confirmed by Samsung and Mattel",
+        "license": "Samsung TV Plus / Mattel channel artwork; source attribution only, original copyright and trademark rights remain with Mattel and Samsung",
+        "license_url": "",
+    },
+    "Discovery Kids Brazil": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg",
+        "format": "SVG",
+        "page": "https://commons.wikimedia.org/wiki/File:Discovery_Kids_2021_2D_sin_wordmark.svg",
+        "source": "Wikimedia Commons file explicitly identified as the Latin America Discovery Kids logo since 2021; the Brazil feed uses the same regional Discovery Kids brand",
+        "license": "Wikimedia Commons PD-textlogo; trademark rights remain with Warner Bros. Discovery",
+        "license_url": "https://commons.wikimedia.org/wiki/Template:PD-textlogo",
+    },
     # Sky Sport LaLiga intentionally has no direct hint: the exact-looking TVCL SVG is community-uploaded, not broadcaster-issued.
     "TVS Music Network": {
         "url": "https://i.imgur.com/pXOyNEy.png",

@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from official_epg_sources import (
-    RTV_LIVE_SOURCE,
+    RTV_LIVE_SOURCE, RTV_LEGACY_SOURCES,
     ARY_DIGITAL_SOURCE, ARY_DIGITAL_CHANNEL_ID,
     _parse_ary_weekly_events, fetch_ary_digital_programmes,
     _RtvArticleLinkParser,
@@ -26,6 +26,12 @@ class RtvArticleLinkParserTests(unittest.TestCase):
         parser.feed(markup)
         parser.close()
         return parser.links
+
+    def test_rtv_link_parser_resolves_relative_urls_against_the_page_domain(self):
+        parser = _RtvArticleLinkParser("https://rtvbd.tv/")
+        parser.feed('<a href="/entertainment/rtv/403544">আরটিভিতে আজ যা দেখবেন</a>')
+        parser.close()
+        self.assertEqual(parser.links, ["https://rtvbd.tv/entertainment/rtv/403544"])
 
     def test_rtv_daily_schedule_link_with_bengali_date_in_anchor_text(self):
         links = self.parse_links(
@@ -113,6 +119,56 @@ class RtvArticleLinkParserTests(unittest.TestCase):
 
 
 class RtvWeeklyScheduleParsingTests(unittest.TestCase):
+    def test_current_apex_schedule_host_is_preferred_and_consumed_first(self):
+        from io import BytesIO
+        from unittest.mock import patch
+
+        self.assertEqual(
+            RTV_LEGACY_SOURCES,
+            ("https://rtvbd.tv/schedule.php", "https://www.rtvbd.tv/schedule.php"),
+        )
+        html = """
+        <div>sat</div>
+        <div>05:00 PM - R-Syudio</div>
+        <div>06:04 PM - ASIA-WEEKLY</div>
+        <div>07:35 PM - Dawater Ranna SC</div>
+        <div>sun</div>
+        <div>05:00 PM - Sisimpur Season-15</div>
+        <div>06:00 PM - Proshno Korun</div>
+        <div>07:30 PM - Dawater Ranna SC</div>
+        <div>mon</div>
+        <div>05:02 PM - Sisimpur Season-15</div>
+        <div>06:05 PM - Proshno Korun</div>
+        <div>07:30 PM - R- Investigation</div>
+        <div>tue</div>
+        <div>05:30 PM - Hat Bariye Dilam</div>
+        <div>06:00 PM - CHINA HOUR SESAION-03</div>
+        <div>07:32 PM - Xpert Chefs Studio</div>
+        <div>wed</div>
+        <div>05:05 PM - Okkhorer Golpo</div>
+        <div>06:06 PM - CHINA-FOCUS</div>
+        <div>07:30 PM - Ai Raat Tomar Amar</div>
+        <div>thu</div>
+        <div>05:30 PM - Krishi O Krishti</div>
+        <div>06:00 PM - China Buletin</div>
+        <div>07:30 PM - Music Station</div>
+        <div>fri</div>
+        <div>05:30 PM - Sisimpur Season-15</div>
+        <div>06:00 PM - Proshno Korun</div>
+        <div>07:30 PM - Ai Raat Tomar Amar</div>
+        """
+        now = datetime(2026, 11, 26, 3, 0, tzinfo=timezone.utc)
+        with patch(
+            "official_epg_sources.urllib.request.urlopen",
+            return_value=BytesIO(html.encode("utf-8")),
+        ) as open_url:
+            programmes = fetch_rtv_programmes(now)
+
+        self.assertEqual(open_url.call_count, 1)
+        self.assertIn("https://rtvbd.tv/schedule.php", open_url.call_args.args[0].full_url)
+        self.assertGreaterEqual(len(programmes), 10)
+        self.assertTrue(all(item["channel_id"] == "RTV.bd" for item in programmes))
+
     def test_official_weekday_schedule_layout_produces_dated_programmes(self):
         html = """
         <div>sat</div>

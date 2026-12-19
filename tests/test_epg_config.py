@@ -256,7 +256,7 @@ class EpgConfigTests(unittest.TestCase):
         self.assertTrue(programmes)
         self.assertEqual(
             urlopen.call_args_list[0].args[0].full_url,
-            "https://www.rtvbd.tv/schedule.php",
+            "https://rtvbd.tv/schedule.php",
         )
 
     def test_rtv_daily_schedule_is_used_when_weekly_page_has_no_schedule(self):
@@ -286,7 +286,7 @@ class EpgConfigTests(unittest.TestCase):
         self.assertEqual(
             [call.args[0].full_url for call in urlopen.call_args_list],
             [
-                "https://www.rtvbd.tv/schedule.php",
+                "https://rtvbd.tv/schedule.php",
                 "https://rtvonline.com/index.php/feed/atom/social-media",
                 "https://rtvonline.com/entertainment/rtv/413846",
             ],
@@ -324,7 +324,7 @@ class EpgConfigTests(unittest.TestCase):
         self.assertEqual(
             [call.args[0].full_url for call in urlopen.call_args_list],
             [
-                "https://www.rtvbd.tv/schedule.php",
+                "https://rtvbd.tv/schedule.php",
                 "https://rtvonline.com/index.php/feed/atom/social-media",
                 "https://rtvonline.com/entertainment/rtv/413846",
             ],
@@ -760,7 +760,7 @@ class EpgConfigTests(unittest.TestCase):
         self.assertIn(official_epg_sources.RTV_SOURCE, coverage_sources)
         self.assertIn(official_epg_sources.RTV_SOURCE, generator_sources)
         self.assertIn("https://rtvbd.tv/schedule.php", official_epg_sources.RTV_LEGACY_SOURCES)
-        self.assertIn("https://www.rtvbd.tv/schedule.php", official_epg_sources.RTV_LEGACY_SOURCES)
+        self.assertIn("https://rtvbd.tv/schedule.php", official_epg_sources.RTV_LEGACY_SOURCES)
         self.assertIn(official_epg_sources.BTV_SOURCE, coverage_sources)
         self.assertIn(official_epg_sources.BTV_SOURCE, generator_sources)
         self.assertEqual(literal(COV, "EPG_LOCKS")["BTVNational.bd"], ["BTVNational.bd"])
