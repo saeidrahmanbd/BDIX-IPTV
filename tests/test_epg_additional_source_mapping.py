@@ -1,10 +1,12 @@
 import sys
+import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from augment_epg_mapping_from_additional_sources import (
-    FREEEPG_GLOBAL_LITE_SOURCE, apply_exact_source_matches,
+    FREEEPG_GLOBAL_LITE_SOURCE, apply_exact_source_matches, playlist_channels,
 )
 
 
@@ -81,6 +83,27 @@ class AdditionalIndianSourceMappingTests(unittest.TestCase):
         self.assertEqual(updated[0]["status"], "MAPPED_ID_ONLY")
         self.assertEqual(added_ids, 1)
         self.assertEqual(updated_channels, 1)
+
+    def test_playlist_channel_discovery_includes_active_bd_and_in_groups_only(self):
+        content = "\n".join([
+            '#EXTM3U',
+            '#EXTINF:-1 tvg-id="AnandaTV.bd" tvg-name="Ananda TV" group-title="Bangladesh",Ananda TV',
+            'https://stream.example/ananda.m3u8',
+            '#EXTINF:-1 tvg-id="ColorsBangla.in" tvg-name="Colors Bangla" group-title="Indian Bangla",Colors Bangla',
+            'https://stream.example/colors.m3u8',
+            '#EXTINF:-1 tvg-id="ReviewChannel.bd" tvg-name="Review Channel" group-title="Review",Review Channel',
+            'https://stream.example/review.m3u8',
+            '#EXTINF:-1 tvg-id="UKChannel.uk" tvg-name="UK Channel" group-title="International",UK Channel',
+            'https://stream.example/uk.m3u8',
+        ])
+        with tempfile.TemporaryDirectory() as folder:
+            playlist = Path(folder) / "IPTV-Playlist.m3u"
+            playlist.write_text(content, encoding="utf-8")
+            with patch("augment_epg_mapping_from_additional_sources.PLAYLISTS", (playlist,)):
+                channels = playlist_channels()
+
+        self.assertEqual({item["tvg_id"] for item in channels}, {"AnandaTV.bd", "ColorsBangla.in"})
+        self.assertEqual({item["country"] for item in channels}, {"BD", "IN"})
 
     def test_freeepg_global_lite_adds_only_exact_bangladesh_suffix_ids(self):
         rows = [{
