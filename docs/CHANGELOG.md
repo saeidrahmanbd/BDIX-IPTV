@@ -5,36 +5,46 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-12-18 — `IPTV-Playlist.m3u`
+### 2026-12-19 — `IPTV-Playlist.m3u`
 
-- New channel identities: **4**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **6 / 0**
+- New channel identities: **2**
+- Channel identities removed: **22**
+- Stream URLs added / removed: **2 / 51**
 - Backup URL updates: **0**
-- Logo reference changes: **1**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- Nijam TV KB
-- BTV HD
-- Steelbird Music
-- The Movie Club +2
+- Dabangg (576p)
+- Punjabi Beats HD (720p)
+
+Removed channel identities (up to 10):
+- DD Bharati
+- Pulari TV
+- Fight TV
+- Baraza Music TV
+- Popflix
+- Deadly Women
+- Highway Thru Hell
+- History Hunters
+- True History
+- Al-Mahdi TV
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-18 — `International-Playlist.m3u`
+### 2026-12-19 — `International-Playlist.m3u`
 
 - New channel identities: **0**
 - Channel identities removed: **2**
-- Stream URLs added / removed: **0 / 2**
+- Stream URLs added / removed: **0 / 3**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Removed channel identities (up to 10):
-- Zodiak TV
-- NM Media Channel
+- Pluto TV Comedias Romanticas
+- Magnificent Movies Network
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
