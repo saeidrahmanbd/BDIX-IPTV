@@ -94,3 +94,4 @@ jobs:
             international-stream-health.yml \
             epg-refresh.yml \
             check-xtream.yml
+# Owner-triggered audit recovery check: 2026-12-19; retain the existing guarded watchdog path.
