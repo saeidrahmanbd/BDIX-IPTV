@@ -38,7 +38,7 @@ Removed channel identities (up to 10):
 - Channel identities removed: **0**
 - Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **13**
+- Logo reference changes: **1**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
