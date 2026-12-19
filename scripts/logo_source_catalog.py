@@ -238,6 +238,14 @@ DIRECT_LOGO_HINTS = {
         "license": "Wikimedia Commons PD-textlogo; trademark rights remain with Warner Bros. Discovery",
         "license_url": "https://commons.wikimedia.org/wiki/Template:PD-textlogo",
     },
+    "Four in a Bed": {
+        "url": "https://metadata-static.plex.tv/1/gracenote/154456c9a67b9174aab5f38e770f860b.jpg",
+        "format": "JPG",
+        "page": "https://watch.plex.tv/en-GB/live-tv/channel/four-in-a-bed",
+        "source": "Plex's live TV channel page is explicitly named Four in a Bed; Plex-hosted Gracenote cover artwork visibly carries the exact Four in a Bed wordmark",
+        "license": "Plex-hosted Gracenote programme cover artwork; source attribution only, no separate reuse licence asserted; copyright and trademark rights remain with Channel 4 and relevant distributors",
+        "license_url": "",
+    },
     # Sky Sport LaLiga intentionally has no direct hint: the exact-looking TVCL SVG is community-uploaded, not broadcaster-issued.
     "TVS Music Network": {
         "url": "https://i.imgur.com/pXOyNEy.png",
