@@ -21,8 +21,8 @@ from generate_epg import playlist_entry_country_code, playlist_id_country_code
 PLAYLISTS = (Path("IPTV-Playlist.m3u"),)
 MAPPING = Path("reports/epg-channel-mapping.csv")
 
-# New sources supplied for this repair. US feeds are intentionally omitted here;
-# they are useful for the generator but should not create India mappings.
+# India-focused provider feeds are used for Indian identities. FreeEPG Global-Lite
+# is the sole Bangladesh source here and has a strict source-ID .bd requirement.
 FREEEPG_GLOBAL_LITE_SOURCE = "https://www.free-epg.de/api/epg"
 
 SOURCES = [
