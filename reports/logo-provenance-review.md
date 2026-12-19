@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-18T15:43:07+00:00**
+Generated: **2026-12-19T00:20:21+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **fb5b3bdf1d5cac6496abff651a673e670bd83ed510d7f21ae3d10f5ec8cc853e**
-- International-Playlist.m3u SHA-256: **827af91bd33094f7266f045b76b557da53d9d25a46771e4886b045588c513cc7**
+- IPTV-Playlist.m3u SHA-256: **bbfcd5806851794191872c63a7ddaf261fa6158aa98b4a82fdae9e4b1dfcde79**
+- International-Playlist.m3u SHA-256: **c687958e6ba2cfef002d0c5c12311bd4c39d1afd91a944c513c6d04632a04779**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 148 | 0 | 1939 |
-| International-Playlist.m3u | 0 | 973 | 0 | 3187 |
+| IPTV-Playlist.m3u | 0 | 152 | 0 | 1978 |
+| International-Playlist.m3u | 0 | 973 | 0 | 3184 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **5126**
+- Logos needing attribution review: **5162**
 - Unofficial fallback logos: **0**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 5126 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 5162 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -34,14 +34,12 @@ Showing up to 40 of 5126 items. The complete inventory, including all status rea
 | IPTV-Playlist.m3u | &pictures (1080p) | Andpictures.in@SD | and-pictures.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | &pictures (720p) | Andpictures.in@SD | and-pictures.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | &pictures HD (1080p) | Andpictures.in@HD | and-pictures.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
-| IPTV-Playlist.m3u | &pictures HD (1080p) | Andpictures.in@HD | and-pictures.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | &prive HD (1080p) | AndpriveHD.in@SD | and-prive-hd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | &TV | AndTV.in@SD | tv.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | &TV (1080p) | AndTV.in@SD | and-tv-af1a6839d33bb0bcceb7.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | &TV (576p) | AndTV.in@SD | and-tv-af1a6839d33bb0bcceb7.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | &TV (576p) | AndTV.in@SD | and-tv-af1a6839d33bb0bcceb7.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | &TV International (1080p) | AndTV.in@International | and-tv-international-af1a6839d33bb0bcceb7.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
-| IPTV-Playlist.m3u | &xplor HD (1080p) | AndxplorHD.in@HD | and-xplor-hd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | &xplor HD (1080p) | AndxplorHD.in@HD | and-xplor-hd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | &xplor HD (1080p) | AndxplorHD.in@HD | and-xplor-hd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | &xplor HD (1080p) | AndxplorHD.in@SD | and-xplor-hd.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
@@ -55,6 +53,7 @@ Showing up to 40 of 5126 items. The complete inventory, including all status rea
 | IPTV-Playlist.m3u | 4 Kurd | custom.4kurd | 4kurd-fc0383f503.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 4 Music | 4Music.fr@SD | 4-music.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 4K Travel | Travel.us | 4k-travel.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
+| IPTV-Playlist.m3u | 77.Discovery Kids |  |  | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 7S Music | 7SMusic.in@SD | 7s-music.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 7S Music | 7SMusic.in@SD | 7s-music.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 7S Music | 7SMusic.in@SD | 7s-music.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
@@ -70,6 +69,7 @@ Showing up to 40 of 5126 items. The complete inventory, including all status rea
 | IPTV-Playlist.m3u | 9X Jalwa | 9XJalwa.in | jalwa.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 9X Jalwa | 9XJalwa.in | jalwa.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 9X Jalwa | 9XJalwa.in | jalwa.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
+| IPTV-Playlist.m3u | 9X Jalwa (1080p) | 9XJalwa.in@SD | 9x-jalwa.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 
 ## Shared logo assets across distinct channel identities
 
@@ -77,12 +77,14 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 
 | Local asset | Channel identity | tvg-id |
 |---|---|---|
+| 9x-tashan.png | 9x Tashan | 9XTashan.in |
+| 9x-tashan.png | 9X Tashan, 9X Tashan (1080p) | 9XTashan.in@SD |
+| al-jazeera.png | Al Jazeera | 12 |
+| al-jazeera.png | Al Jazeera | AlJazeera.qa |
 | amar-bangla.png | Amar Bangla | AamarBangla.in |
 | amar-bangla.png | Amar Bangla Ind | amarbangla.bd |
 | ananda-tv.png | Ananda TV | AnandaTV.bd |
 | ananda-tv.png | Ananda TV (480p) | AnandaTV.bd@SD |
-| and-flix-a306cf8dd79953fa0c3f.png | &flix HD (1080p) | Andflix.in@HD |
-| and-flix-a306cf8dd79953fa0c3f.png | &flix (1080p) | Andflix.in@SD |
 | and-pictures.png | &pictures HD (1080p) | Andpictures.in@HD |
 | and-pictures.png | &pictures (1080p), &pictures (720p) | Andpictures.in@SD |
 | and-tv-af1a6839d33bb0bcceb7.png | &TV HD (1080p) | AndTV.in@HD |
@@ -105,6 +107,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | b4u-kadak.png | Kadak | Kadak |
 | balle-balle.png | Balle Balle | BalleBalle.in@HD |
 | balle-balle.png | Balle Balle, Balle Balle (1080p) | BalleBalle.in@SD |
+| btv-90ed0e0b994c0abc403a.png | BTV | 14 |
+| btv-90ed0e0b994c0abc403a.png | BTV HD | btv.bd |
 | btv-national-2db28e10.png | BTV National | BTVNational.bd |
 | btv-national-2db28e10.png | BTV National (1080p) | BTVNational.bd@SD |
 | channel-118787e52776ee648504.png | Первый Музыкальный Канал Россия | custom.firstmusicchannelruhd |
@@ -148,6 +152,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | ekhon-tv.png | Ekhon TV | EkhonTV.bd@SD |
 | epic-bhojpuri.png | Epic Bhojpuri, Epic Bhojpuri (576p) | EpicBhojpuri.in@SD |
 | epic-bhojpuri.png | Epic Bhojpuri Digital | EpicBhojpuriDigital.in |
+| etv-music.png | ETV Music | ETVMusic.in |
+| etv-music.png | ETV Music (1080p) | ETVMusic.in@SD |
 | euro-sport-hd.png | Euro Sport 1 Romania | Eurosport1.fr@Romania |
 | euro-sport-hd.png | Euro Sport 2 Czechia | Eurosport2.fr@Czechia |
 | euro-sport-hd.png | Euro Sport 2 Romania | Eurosport2.fr@Romania |
@@ -160,6 +166,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | fox-sports.png | FOX Sports | fox.sports.com |
 | goldmines-action.png | Goldmines Action | GoldminesAction.in |
 | goldmines-action.png | Goldmines Action | GoldminesAction.in@SD |
+| goldmines-movies.png | Goldmines Movies | 51 |
 | goldmines-movies.png | Goldmines Movies, Goldmines Movies (720p) | GoldminesMovies.in@SD |
 | goldmines-movies.png | Goldmines Movies 2 | goldmines.movies.2.in |
 | golf-channel-73bed53091.png | Golf Channel | GolfChannel.cz@SD |
@@ -173,8 +180,14 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | hbo.png | HBO Sur 2 | custom.hbosur2 |
 | history-tv18.png | History TV18 HD | HistoryTV18.in@HD |
 | history-tv18.png | History TV18 Hindi | custom.historytv18hindi |
+| independent-tv.png | Independent TV | 5 |
+| independent-tv.png | Independent TV | IndependentTV.bd |
 | insync.png | Insync | Insync.in |
 | insync.png | Insync (576p) | Insync.in@SD |
+| isai-aruvi.png | Isai Aruvi, Isai Aruvi (576p) | IsaiAruvi.in@SD |
+| isai-aruvi.png | Isai Aruvi | KalaignarIsaiAruvi.in |
+| jamuna-tv.png | Jamuna TV | 3 |
+| jamuna-tv.png | Jamuna TV | JamunaTV.bd |
 | m-sports.png | AYM Sports | M-Sports |
 | m-sports.png | M Sports | MSports.pk@SD |
 | maasranga-tv.png | Maasranga TV | MaasrangaTV.bd |
@@ -183,8 +196,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | mahaa-max.png | Mahaa Max (1080p) | MahaaMax.in@SD |
 | mazhavil-manorama.png | Mazhavil Manorama HD (1080p) | MazhavilManorama.in@HD |
 | mazhavil-manorama.png | Mazhavil Manorama | MazhavilManorama.in@SD |
-| mnx.png | MNX HD (1080p) | MNX.in@HD |
-| mnx.png | MNX (576p) | MNX.in@SD |
 | movies-now-plus-0cafc6cc49572c25cbc8.png | Movies Now + (1080p) | MoviesNowPlus.in@HD |
 | movies-now-plus-0cafc6cc49572c25cbc8.png | Movies Now + (1080p) | MoviesNowPlus.in@SD |
 | mtv-india-hd-720p.png | MTV (India) HD (720p) | MTV.in@HD |
@@ -194,6 +205,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | mtv.png | MTV (1080p) | MTV.in@SD |
 | my-tv.png | My TV | MyTV.bd |
 | my-tv.png | MY TV | deshitv.bd |
+| news-24.png | News 24 HD | 8 |
+| news-24.png | News 24 | News24.bd |
 | nickelodeon-9bff2e9298cee7d7f2d6.png | Nickelodeon Arabia | custom.nickelodeonarabia |
 | nickelodeon-9bff2e9298cee7d7f2d6.png | Nickelodeon Germany | custom.nickelodeongermany |
 | nickelodeon-9bff2e9298cee7d7f2d6.png | Nickelodeon Latin America | custom.nickelodeonlatinamerica |
@@ -203,6 +216,10 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | ptc-punjabi.png | PTC Punjabi Canada | PTCPunjabiCanada.ca |
 | repaired-star-plus-166000bdde.png | Star Plus | StarPlus.in |
 | repaired-star-plus-166000bdde.png | Star Plus | StarPlus.in@HD |
+| rtv.png | RTV | RTV.bd |
+| rtv.png | RTV (480p) | RTV.bd@SD |
+| sangeet-bhojpuri.png | Sangeet Bhojpuri | SangeetBhojpuri.in |
+| sangeet-bhojpuri.png | Sangeet Bhojpuri, Sangeet Bhojpuri (1080p) | SangeetBhojpuri.in@SD |
 | setanta-sports-1-eurasia.png | Setanta Sport | SetantaSports.intl |
 | setanta-sports-1-eurasia.png | Setanta Sport Moldova | custom.setantasportmoldova |
 | setanta-sports-1-eurasia.png | Setanta Sport Premium UA | custom.setantasportpremiumua |
@@ -210,6 +227,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | setanta-sports-1-eurasia.png | Setanta Sports | custom.setantasports |
 | setanta-sports-1-eurasia.png | Setanta Sports 1 | custom.setantasports1 |
 | setanta-sports-1-eurasia.png | Setanta Sports 3 | custom.setantasports3 |
+| shubh-cinema-tv.png | Shubh Cinema TV | ShubhCinemaTV.in |
+| shubh-cinema-tv.png | Shubh Cinema TV (576p) | ShubhCinemaTV.in@SD |
 | sony-max-2.png | Sony Max 2 (576p) | SonyMax2.in@SD |
 | sony-max-2.png | Sony Max 2 | sony_max_2 |
 | sony-max.png | Sony Max, Sony Max HD (1080p) | SonyMax.in@HD |
@@ -245,8 +264,12 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | star-vijay-576p.png | Star Vijay (576p) | StarVijay.in@SD |
 | starplus-india.png | StarPlus (India) HD (1080p) | StarPlus.in@HD |
 | starplus-india.png | StarPlus (India) (576p) | StarPlus.in@SD |
+| steelbird-music.png | Steelbird Music | SteelbirdMusic.in |
+| steelbird-music.png | Steelbird Music | SteelbirdMusic.in@SD |
 | sunnah-tv.png | Makkah Live | MakkahLive.sa |
 | sunnah-tv.png | Al Sunnah Al Nabawiyah | custom.alsunnahalnabawiyah |
+| t-sports.png | T Sports HD | TSPORTS.bd |
+| t-sports.png | T Sports | TSports.bd |
 | ten-sports-pakistan-34682c032cf2dc5d12e9.png | Ten Sports | TenSports.pk |
 | ten-sports-pakistan-34682c032cf2dc5d12e9.png | Ten Sports Pakistan | TenSportsPakistan.pk@SD |
 | thanthi-one.png | Thanthi One | ThanthiOne.in |
@@ -269,12 +292,12 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | yrf-music.png | YRF Music (1080p) | YRFMusic.in@SD |
 | zee-action.png | Zee Action | ZeeAction.in |
 | zee-action.png | Zee Action (576p) | ZeeAction.in@SD |
-| zee-bangla.png | Zee Bangla, Zee Bangla HD (1080p) | ZeeBangla.in@HD |
+| zee-bangla.png | Zee Bangla, Zee Bangla HD (1080p), Zee Bangla HD (720p) | ZeeBangla.in@HD |
 | zee-bangla.png | Zee Bangla, Zee Bangla (1080p), Zee Bangla (576p) | ZeeBangla.in@SD |
 | zee-cinema.png | Zee Cinema, Zee Cinema HD (1080p) | ZeeCinema.in@HD |
 | zee-cinema.png | Zee Cinema (576p), Zee Cinema (720p) | ZeeCinema.in@SD |
 | zee-cinemalu-hd.png | Zee Cinemalu HD (1080p) | ZeeCinemalu.in@HD |
-| zee-cinemalu-hd.png | Zee Cinemalu (1080p), Zee Cinemalu (576p) | ZeeCinemalu.in@SD |
+| zee-cinemalu-hd.png | Zee Cinemalu (1080p) | ZeeCinemalu.in@SD |
 | zee-marathi.png | Zee Marathi, Zee Marathi HD (1080p) | ZeeMarathi.in@HD |
 | zee-marathi.png | Zee Marathi (576p) | ZeeMarathi.in@SD |
 | zee-tv-2fb6673cf7.png | Zee TV HD (1080p) | ZeeTV.in@HD |
