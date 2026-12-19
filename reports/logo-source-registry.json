@@ -6933,5 +6933,10 @@
     "status": "third_party_verified",
     "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg",
     "notes": "Wikimedia Commons file explicitly identified as the Latin America Discovery Kids logo since 2021; the Brazil feed uses the same regional Discovery Kids brand Wikimedia Commons PD-textlogo; trademark rights remain with Warner Bros. Discovery Source page: https://commons.wikimedia.org/wiki/File:Discovery_Kids_2021_2D_sin_wordmark.svg"
+  },
+  "IPTV-Playlist.m3u|custom.barbieandfriends|Barbie and Friends|logos/barbie-and-friends-0972d84e282c55e37f2a.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://provider-static.plex.tv/epg/cms/production/94835898-1a4d-44ea-ae3d-e2d4eb2aa238/PLEX_Barbie_and_Friends_Horizontal_Cover_Art_HORRDX.jpg",
+    "notes": "Plex's channel artwork file is explicitly titled Barbie and Friends and visibly contains the Barbie and Friends wordmark, Mattel mark, and programme characters; the exact FAST channel identity on Plex and partner platforms is corroborated by World Screen Plex-hosted Mattel channel cover artwork; source attribution only, no separate reuse licence asserted; copyright and trademark rights remain with Mattel and relevant distributors Source page: https://worldscreen.com/tvkids/full-lineup-of-mattel-fast-channels-now-available/"
   }
 }

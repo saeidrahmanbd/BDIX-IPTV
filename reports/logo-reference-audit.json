@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5731,
-  "all_explicitly_referenced_logo_files": 3129,
-  "runtime_referenced_logo_files": 3127,
-  "playlist_referenced_logo_files": 3041,
+  "logo_image_files": 5732,
+  "all_explicitly_referenced_logo_files": 3130,
+  "runtime_referenced_logo_files": 3128,
+  "playlist_referenced_logo_files": 3042,
   "apparently_unreferenced_by_any_text_file": 2602,
   "apparently_unreferenced_by_runtime_sources": 2604,
   "missing_explicit_logo_targets": [
@@ -42,6 +42,7 @@
     "logos/bad.png",
     "logos/bangladesh-news.png",
     "logos/bangladesh-religious-alternate.png",
+    "logos/barbie-and-friends-0972d84e282c55e37f2a.jpg",
     "logos/bg/VivacomArena.bg.png",
     "logos/blob/main/countries/france/eurosport-1-fr.png",
     "logos/blob/main/countries/france/mgg-tv-fr.png",
@@ -337,6 +338,9 @@
     ],
     "logos/bangladesh-religious-alternate.png": [
       "tests/test_international_protected_guard.py"
+    ],
+    "logos/barbie-and-friends-0972d84e282c55e37f2a.jpg": [
+      "reports/logo-source-registry.json"
     ],
     "logos/bg/VivacomArena.bg.png": [
       "reports/logo-source-registry.json"
@@ -982,6 +986,7 @@
     "logos/VelayatTV.ir.png",
     "logos/a/74/animal-planet.png",
     "logos/ajzsbi.png",
+    "logos/barbie-and-friends-0972d84e282c55e37f2a.jpg",
     "logos/bg/VivacomArena.bg.png",
     "logos/blob/main/countries/france/eurosport-1-fr.png",
     "logos/blob/main/countries/france/mgg-tv-fr.png",
@@ -8700,6 +8705,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/barbie-and-friends-0972d84e282c55e37f2a.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u"
+    ],
     "logos/battlestar-galactica.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -12313,7 +12322,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/friends-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -23412,6 +23420,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/barbie-and-friends-0972d84e282c55e37f2a.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u"
+    ],
     "logos/battlestar-galactica.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -27039,7 +27051,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/friends-tv.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"

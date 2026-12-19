@@ -2130,7 +2130,7 @@ http://168.228.44.241:9997/play/a07u/index.m3u8
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
 #EXTINF:-1 tvg-id="BangBangTV" channel-id="BangBangTV" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bang-bang-tv.png" tvg-country="US" group-title="Kids" tvg-name="Bang Bang TV",Bang Bang TV
 https://streams.sofast.tv/ptnr-yupptv/title-BANG-BANG-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6a98fce2-bf4c-4bfb-91f4-c43851bb3801/manifest.m3u8
-#EXTINF:-1 tvg-language="und" tvg-id="custom.barbie-and-friends" channel-id="custom.barbie-and-friends" tvg-country="US" group-title="Kids" tvg-name="Barbie and Friends",Barbie and Friends
+#EXTINF:-1 tvg-language="und" tvg-id="custom.barbie-and-friends" channel-id="custom.barbie-and-friends" tvg-country="US" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/barbie-and-friends-0972d84e282c55e37f2a.png" group-title="Kids" tvg-name="Barbie and Friends",Barbie and Friends
 https://d1xqdnwy1bo05f.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jh1ol665g3amg/barb.m3u8
 #EXTINF:-1 tvg-id="BeJoykids.it@HD" tvg-language="ita" channel-id="BeJoykids.it@HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bejoy-kids-823648ad26.png" tvg-country="IT" group-title="Kids" tvg-name="BeJoy.kids",BeJoy.kids
 https://stream.paroledivita.org/bejoy.m3u8

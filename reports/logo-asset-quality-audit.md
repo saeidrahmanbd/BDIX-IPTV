@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-19T07:19:02+00:00**
+Generated: **2026-12-19T07:23:53+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **4742721a0afcbbf5456d202486174de394f60f97a46c68c9fac7ca308a532e14**
-- International-Playlist.m3u SHA-256: **86006e659d4346be48512722fba61da08967a112b7bb2f73c1cc9e67d0a7faa7**
+- IPTV-Playlist.m3u SHA-256: **8bca9ef2e5e6d7867261132223a71810507f3686f119d59fdfd5dc80756c5fd7**
+- International-Playlist.m3u SHA-256: **adcf1f46dd8fedb562405b194e45d94c16202201b360dac3d3e11192e007165f**
 
 ## Summary
 
-- Safe repairs applied this run: **0**
+- Safe repairs applied this run: **1**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **174**
 - Exact-byte duplicate asset clusters: **789**
-- Playlist references whose asset stem differs from the normalized channel name: **2479**
+- Playlist references whose asset stem differs from the normalized channel name: **2478**
 - Unreferenced image assets immediately inside logos/: **986** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -25,7 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| barbie-and-friends-0972d84e282c55e37f2a.png | PNG | PNG | 1024×576 | 450×253 | downscaled, re-encoded/compressed |
 
 ## Remaining extension mismatches
 
@@ -1362,7 +1362,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | ADN TV+ | adn-tv.png | Kids |
 | IPTV-Playlist.m3u | Afarin TV | afarin-tv.png | Kids |
 | IPTV-Playlist.m3u | Baby Shark TV | baby-shark-tv.png | Kids |
-| IPTV-Playlist.m3u | Barbie and Friends | friends-tv.png | Kids |
 | IPTV-Playlist.m3u | Clan (RTVE) | clan-adcd13d9a5.png | Kids |
 | IPTV-Playlist.m3u | Discovery Kids | discovery-kids-latin-america-387f33e092.png | Kids |
 | IPTV-Playlist.m3u | Discovery Kids Brazil | discovery-kids.png | Kids |

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T07:19:20.183869+00:00",
+  "generated_at_utc": "2026-12-19T07:24:04.372944+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,17 +11,17 @@
     "International-Playlist.m3u": 4171
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "4742721a0afcbbf5456d202486174de394f60f97a46c68c9fac7ca308a532e14",
-    "International-Playlist.m3u": "86006e659d4346be48512722fba61da08967a112b7bb2f73c1cc9e67d0a7faa7"
+    "IPTV-Playlist.m3u": "8bca9ef2e5e6d7867261132223a71810507f3686f119d59fdfd5dc80756c5fd7",
+    "International-Playlist.m3u": "adcf1f46dd8fedb562405b194e45d94c16202201b360dac3d3e11192e007165f"
   },
   "status_counts": {
-    "needs_review": 5167,
-    "third_party_verified": 1136
+    "needs_review": 5166,
+    "third_party_verified": 1137
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
-      "needs_review": 1980,
-      "third_party_verified": 152
+      "needs_review": 1979,
+      "third_party_verified": 153
     },
     "International-Playlist.m3u": {
       "needs_review": 3187,
@@ -11411,11 +11411,11 @@
       "channel_name": "Barbie and Friends",
       "tvg_id": "custom.barbieandfriends",
       "channel_id": "custom.barbieandfriends",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/friends-tv.png",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/barbie-and-friends-0972d84e282c55e37f2a.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://provider-static.plex.tv/epg/cms/production/94835898-1a4d-44ea-ae3d-e2d4eb2aa238/PLEX_Barbie_and_Friends_Horizontal_Cover_Art_HORRDX.jpg",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Plex's channel artwork file is explicitly titled Barbie and Friends and visibly contains the Barbie and Friends wordmark, Mattel mark, and programme characters; the exact FAST channel identity on Plex and partner platforms is corroborated by World Screen Plex-hosted Mattel channel cover artwork; source attribution only, no separate reuse licence asserted; copyright and trademark rights remain with Mattel and relevant distributors Source page: https://worldscreen.com/tvkids/full-lineup-of-mattel-fast-channels-now-available/",
       "registry_conflict": ""
     },
     {
@@ -41545,7 +41545,7 @@
       "channel_name": "Barbie and Friends",
       "tvg_id": "custom.barbie-and-friends",
       "channel_id": "custom.barbie-and-friends",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/barbie-and-friends-0972d84e282c55e37f2a.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
