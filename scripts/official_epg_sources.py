@@ -21,12 +21,15 @@ RTV_HOME_SOURCES = (
     "https://rtvonline.com/index.php/feed/atom/social-media",
     "https://rtvonline.com/index.php/bangladesh",
     RTV_SOURCE,
+    # The broadcaster's current official site is hosted on rtvbd.tv.
+    "https://rtvbd.tv/",
 )
 RTV_LIVE_SOURCE = "https://www.rtvbd.tv/live.php"
 # Keep the apex host as a verified-HTTPS fallback when the www certificate chain is broken.
 RTV_LIVE_SOURCES = (RTV_LIVE_SOURCE, "https://rtvbd.tv/live.php")
-# The www host currently serves the public weekly schedule; retain the apex host as fallback.
-RTV_LEGACY_SOURCES = ("https://www.rtvbd.tv/schedule.php", "https://rtvbd.tv/schedule.php")
+# The broadcaster's current public weekly schedule is indexed at the apex host.
+# Prefer it; retain www as a verified-HTTPS compatibility fallback.
+RTV_LEGACY_SOURCES = ("https://rtvbd.tv/schedule.php", "https://www.rtvbd.tv/schedule.php")
 RTV_CHANNEL_ID = "RTV.bd"
 BTV_SOURCE = "https://migrate.btvlive.gov.bd/channel/BTV"
 BTV_CHANNEL_ID = "BTVNational.bd"
@@ -392,8 +395,9 @@ RTV_SKIP_TAGS = {"script", "style", "noscript", "svg"}
 class _RtvArticleLinkParser(HTMLParser):
     """Find the current daily schedule article linked from RTV's official homepage."""
 
-    def __init__(self):
+    def __init__(self, base_url=RTV_SOURCE):
         super().__init__(convert_charrefs=True)
+        self.base_url = base_url
         self.current_href = None
         self.current_text = []
         self.links = []
@@ -425,7 +429,7 @@ class _RtvArticleLinkParser(HTMLParser):
             or "আরটিভিতে আজকের আয়োজন" in label
         )
         if is_daily_schedule:
-            self.links.append(urljoin(RTV_SOURCE, self.current_href))
+            self.links.append(urljoin(self.base_url, self.current_href))
         self.current_href = None
         self.current_text = []
 
@@ -883,7 +887,7 @@ def fetch_rtv_programmes(now=None):
         try:
             with urllib.request.urlopen(request, timeout=30) as response:
                 homepage = response.read().decode("utf-8", errors="replace")
-            link_parser = _RtvArticleLinkParser()
+            link_parser = _RtvArticleLinkParser(homepage_url)
             link_parser.feed(homepage)
             link_parser.close()
             article_urls = sorted(
