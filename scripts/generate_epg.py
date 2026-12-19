@@ -37,7 +37,7 @@ FREEEPG_GLOBAL_LITE_SOURCE = "https://www.free-epg.de/api/epg"
 SOURCES = [
     # FreeEPG directs Bangladesh's own M3U to this Global-Lite XMLTV feed.
     # The mapping stage accepts only exact names paired with .bd channel IDs.
-    FREEEPG_GLOBAL_LITE_SOURCE,
+    "https://www.free-epg.de/api/epg",
     "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz",
@@ -346,7 +346,7 @@ def source_country_codes(source):
 
 
 TARGETED_DISCOVERY_SOURCES = {
-    FREEEPG_GLOBAL_LITE_SOURCE,
+    "https://www.free-epg.de/api/epg",
     "https://m3u-edit.com/epg-source.php?file=BG1.xml.gz",
     "https://m3u-edit.com/epg-source.php?file=BEIN1.xml.gz",
     "https://m3u-edit.com/epg-source.php?file=FR1.xml.gz",
