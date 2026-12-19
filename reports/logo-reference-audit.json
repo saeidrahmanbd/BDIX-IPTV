@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5720,
-  "all_explicitly_referenced_logo_files": 3119,
-  "runtime_referenced_logo_files": 3117,
+  "all_explicitly_referenced_logo_files": 3117,
+  "runtime_referenced_logo_files": 3115,
   "playlist_referenced_logo_files": 3029,
-  "apparently_unreferenced_by_any_text_file": 2601,
-  "apparently_unreferenced_by_runtime_sources": 2603,
+  "apparently_unreferenced_by_any_text_file": 2603,
+  "apparently_unreferenced_by_runtime_sources": 2605,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -920,7 +920,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/us/TrueHistory.us.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/us/UnsolvedMysteries.us.png": [
@@ -10377,6 +10376,9 @@
     "logos/d-music-e61046bc15.png": [
       "reports/logo-source-registry.json"
     ],
+    "logos/dabangg.png": [
+      "IPTV-Playlist.m3u"
+    ],
     "logos/dance-television-1080p.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -15653,9 +15655,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/nazara.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/nba-antenaplay-3833b6e9a963454d77b3.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -16778,6 +16777,9 @@
     "logos/pulari-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/punjabi-beats.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/punjabi-hits.png": [
       "IPTV-Playlist.m3u",
@@ -20104,10 +20106,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/verified-magnificent-movies-network-867c631f92.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/verified-marina-tv-1080p-6a5c00c3bc.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -20445,10 +20443,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-pluto-tv-cinema-orientale-465bc31763.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/verified-pluto-tv-comedias-romanticas-e08fb60661.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -21762,7 +21756,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-bollymovies-1080p-geo-blocked-a580247e395485b35c28.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/zee-bollymovies-australia-1080p-geo-blocked-a580247e395485b35c28.png": [
@@ -21924,9 +21917,6 @@
       "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
-    ],
-    "logos/zoom-india-nepal.png": [
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/zoom-tv.png": [
       "IPTV-Playlist.m3u",
@@ -25043,6 +25033,9 @@
     ],
     "logos/d-music-e61046bc15.png": [
       "reports/logo-source-registry.json"
+    ],
+    "logos/dabangg.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/dance-television-1080p.png": [
       "International-Playlist.m3u",
@@ -30341,9 +30334,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/nazara.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/nba-antenaplay-3833b6e9a963454d77b3.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -31470,6 +31460,9 @@
     "logos/pulari-tv.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/punjabi-beats.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/punjabi-hits.png": [
       "IPTV-Playlist.m3u",
@@ -34810,10 +34803,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/verified-magnificent-movies-network-867c631f92.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/verified-marina-tv-1080p-6a5c00c3bc.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -35151,10 +35140,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-pluto-tv-cinema-orientale-465bc31763.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/verified-pluto-tv-comedias-romanticas-e08fb60661.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -36470,7 +36455,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-bollymovies-1080p-geo-blocked-a580247e395485b35c28.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/zee-bollymovies-australia-1080p-geo-blocked-a580247e395485b35c28.png": [
@@ -36637,9 +36621,6 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/zoom-india-nepal.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/zoom-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -36736,7 +36717,6 @@
     "logos/cook-bake.png",
     "logos/cool-fm-98-9-720p.png",
     "logos/cp24.png",
-    "logos/dabangg.png",
     "logos/dazn-ringside.png",
     "logos/dd-kisan.png",
     "logos/dd-news.png",
@@ -37894,6 +37874,7 @@
     "logos/national-geographic-wild-india-hd-1080p.png",
     "logos/national-geographic-wild-india.png",
     "logos/naturetime-uk-1080p.png",
+    "logos/nazara.png",
     "logos/ndtv-24x7.png",
     "logos/ndtv-profit.png",
     "logos/ndtv.png",
@@ -38344,7 +38325,6 @@
     "logos/probashi-tv-news.png",
     "logos/ptv.png",
     "logos/punjab-plus-1080p.png",
-    "logos/punjabi-beats.png",
     "logos/qazsport.png",
     "logos/qmusic.png",
     "logos/qtv-3.png",
@@ -39215,7 +39195,9 @@
     "logos/velvet-golden-collection-1080p.png",
     "logos/velvet-scary-1080p.png",
     "logos/velvet-sovetskoe-kino-1080p.png",
+    "logos/verified-magnificent-movies-network-867c631f92.png",
     "logos/verified-nande-portetepe-tv-adb30ee16d.png",
+    "logos/verified-pluto-tv-comedias-romanticas-e08fb60661.png",
     "logos/verified-rakuten-tv-comedy-movies-germany-1080p-166043b571.png",
     "logos/verified-rakuten-tv-comedy-movies-italy-1080p-166043b571.png",
     "logos/verified-rakuten-tv-comedy-movies-uk-1080p-166043b571.png",
@@ -39264,6 +39246,7 @@
     "logos/zillarbarta-news.png",
     "logos/zindagi-tv.png",
     "logos/zodiak-tv.png",
+    "logos/zoom-india-nepal.png",
     "logos/zoom-music.png"
   ],
   "deletion_performed": false,
