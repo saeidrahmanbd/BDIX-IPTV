@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5730,
-  "all_explicitly_referenced_logo_files": 3128,
-  "runtime_referenced_logo_files": 3126,
-  "playlist_referenced_logo_files": 3040,
+  "logo_image_files": 5731,
+  "all_explicitly_referenced_logo_files": 3129,
+  "runtime_referenced_logo_files": 3127,
+  "playlist_referenced_logo_files": 3041,
   "apparently_unreferenced_by_any_text_file": 2602,
   "apparently_unreferenced_by_runtime_sources": 2604,
   "missing_explicit_logo_targets": [
@@ -90,6 +90,7 @@
     "logos/de/RTLSuper.de.png",
     "logos/diema.png",
     "logos/different-image.png",
+    "logos/discovery-kids-brazil-982bbdc860dce1332e1e.svg",
     "logos/dxqsmq.png",
     "logos/eea82b9c9355872e3b5d457aee38184c.png",
     "logos/epxndj.png",
@@ -500,6 +501,9 @@
     ],
     "logos/different-image.png": [
       "tests/test_logo_provenance.py"
+    ],
+    "logos/discovery-kids-brazil-982bbdc860dce1332e1e.svg": [
+      "reports/logo-source-registry.json"
     ],
     "logos/dxqsmq.png": [
       "scripts/logo_source_catalog.py",
@@ -1013,6 +1017,7 @@
     "logos/channel/logos/zingabad.png",
     "logos/de/KiKA.de.png",
     "logos/de/RTLSuper.de.png",
+    "logos/discovery-kids-brazil-982bbdc860dce1332e1e.svg",
     "logos/dxqsmq.png",
     "logos/eea82b9c9355872e3b5d457aee38184c.png",
     "logos/epxndj.png",
@@ -7841,6 +7846,7 @@
     ],
     "logos/amc-europe-poland-6da084f825659b4e7d0e.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/amc-europe-romania-576i-6da084f825659b4e7d0e.png": [
@@ -7852,6 +7858,7 @@
     ],
     "logos/amc-europe-spain-6da084f825659b4e7d0e.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/amc-europe-ukraine-6da084f825659b4e7d0e.png": [
@@ -9261,6 +9268,7 @@
     ],
     "logos/canal-hollywood-a2d09ebfe403beee9cc8.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/canal-plus-action-europe-czechia-f9ffc6ff7ad51470b031.png": [
@@ -10907,6 +10915,9 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/discovery-kids-brazil-982bbdc860dce1332e1e.png": [
+      "International-Playlist.m3u"
     ],
     "logos/discovery-kids-latin-america-387f33e092.png": [
       "IPTV-Playlist.m3u",
@@ -17791,26 +17802,32 @@
     ],
     "logos/sky-primafila-1-8a768d464f89e1bf4e80.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sky-primafila-10-8a768d464f89e1bf4e80.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sky-primafila-16-8a768d464f89e1bf4e80.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sky-primafila-2-8a768d464f89e1bf4e80.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sky-primafila-4-8a768d464f89e1bf4e80.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sky-primafila-5-8a768d464f89e1bf4e80.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sky-racing-1-77f56672d7.png": [
@@ -18945,6 +18962,7 @@
     ],
     "logos/tcm-spain-c0aec7177da27944288d.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tcm-west-bee455e5bdf9888ab9c7.png": [
@@ -22533,6 +22551,7 @@
     ],
     "logos/amc-europe-poland-6da084f825659b4e7d0e.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/amc-europe-romania-576i-6da084f825659b4e7d0e.png": [
@@ -22544,6 +22563,7 @@
     ],
     "logos/amc-europe-spain-6da084f825659b4e7d0e.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/amc-europe-ukraine-6da084f825659b4e7d0e.png": [
@@ -23962,6 +23982,7 @@
     ],
     "logos/canal-hollywood-a2d09ebfe403beee9cc8.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/canal-plus-action-europe-czechia-f9ffc6ff7ad51470b031.png": [
@@ -25613,6 +25634,9 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/discovery-kids-brazil-982bbdc860dce1332e1e.png": [
+      "International-Playlist.m3u"
     ],
     "logos/discovery-kids-latin-america-387f33e092.png": [
       "IPTV-Playlist.m3u",
@@ -32524,26 +32548,32 @@
     ],
     "logos/sky-primafila-1-8a768d464f89e1bf4e80.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sky-primafila-10-8a768d464f89e1bf4e80.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sky-primafila-16-8a768d464f89e1bf4e80.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sky-primafila-2-8a768d464f89e1bf4e80.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sky-primafila-4-8a768d464f89e1bf4e80.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sky-primafila-5-8a768d464f89e1bf4e80.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sky-racing-1-77f56672d7.png": [
@@ -33685,6 +33715,7 @@
     ],
     "logos/tcm-spain-c0aec7177da27944288d.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tcm-west-bee455e5bdf9888ab9c7.png": [

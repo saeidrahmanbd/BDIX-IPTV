@@ -6928,5 +6928,10 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/juCNJxd.png",
     "notes": "IPTV-org exact ID: TCM.es IPTV-org public logo dataset Source page: https://i.imgur.com/juCNJxd.png"
+  },
+  "International-Playlist.m3u|custom.discovery-kids-brazil|Discovery Kids Brazil|logos/discovery-kids-brazil-982bbdc860dce1332e1e.svg": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg",
+    "notes": "Wikimedia Commons file explicitly identified as the Latin America Discovery Kids logo since 2021; the Brazil feed uses the same regional Discovery Kids brand Wikimedia Commons PD-textlogo; trademark rights remain with Warner Bros. Discovery Source page: https://commons.wikimedia.org/wiki/File:Discovery_Kids_2021_2D_sin_wordmark.svg"
   }
 }

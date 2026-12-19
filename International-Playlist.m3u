@@ -2172,7 +2172,7 @@ http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8
 https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKids.in" tvg-name="Discovery Kids" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-kids-latin-america-387f33e092.png" channel-id="DiscoveryKids.in" tvg-country="IN" tvg-language="hin" group-title="Kids",Discovery Kids
 https://drk6xq0vhn.gpcdn.net/hls/discovery_kids.m3u8
-#EXTINF:-1 tvg-language="und" tvg-id="custom.discovery-kids-brazil" channel-id="custom.discovery-kids-brazil" tvg-country="BR" group-title="Kids" tvg-name="Discovery Kids Brazil",Discovery Kids Brazil
+#EXTINF:-1 tvg-language="und" tvg-id="custom.discovery-kids-brazil" channel-id="custom.discovery-kids-brazil" tvg-country="BR" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-kids-brazil-982bbdc860dce1332e1e.png" group-title="Kids" tvg-name="Discovery Kids Brazil",Discovery Kids Brazil
 http://45.228.234.30:16000/play/a01s/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Panregional" tvg-language="por;spa" channel-id="DiscoveryKidsLatinAmerica.us@Panregional" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-kids-latin-america-387f33e092.png" tvg-country="US" group-title="Kids" tvg-name="Discovery Kids Latin America",Discovery Kids Latin America
 http://181.224.200.5:2277/play/a00o/index.m3u8

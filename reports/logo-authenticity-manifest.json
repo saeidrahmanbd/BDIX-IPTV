@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T05:28:12.565010+00:00",
+  "generated_at_utc": "2026-12-19T07:10:46.041853+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -12,11 +12,11 @@
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "4742721a0afcbbf5456d202486174de394f60f97a46c68c9fac7ca308a532e14",
-    "International-Playlist.m3u": "a9bfb58fcfdd93e1760e7b75bea84103f854e170d3c7c8c833322d5843c532fd"
+    "International-Playlist.m3u": "86006e659d4346be48512722fba61da08967a112b7bb2f73c1cc9e67d0a7faa7"
   },
   "status_counts": {
-    "needs_review": 5168,
-    "third_party_verified": 1135
+    "needs_review": 5167,
+    "third_party_verified": 1136
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
@@ -24,8 +24,8 @@
       "third_party_verified": 152
     },
     "International-Playlist.m3u": {
-      "needs_review": 3188,
-      "third_party_verified": 983
+      "needs_review": 3187,
+      "third_party_verified": 984
     }
   },
   "entry_count": 6303,
@@ -41818,11 +41818,11 @@
       "channel_name": "Discovery Kids Brazil",
       "tvg_id": "custom.discovery-kids-brazil",
       "channel_id": "custom.discovery-kids-brazil",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-kids-brazil-982bbdc860dce1332e1e.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. Wikimedia Commons file explicitly identified as the Latin America Discovery Kids logo since 2021; the Brazil feed uses the same regional Discovery Kids brand Wikimedia Commons PD-textlogo; trademark rights remain with Warner Bros. Discovery Source page: https://commons.wikimedia.org/wiki/File:Discovery_Kids_2021_2D_sin_wordmark.svg",
       "registry_conflict": ""
     },
     {
