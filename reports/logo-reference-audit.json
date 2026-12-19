@@ -10377,7 +10377,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/dabangg.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/dance-television-1080p.png": [
       "International-Playlist.m3u",
@@ -16779,7 +16780,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/punjabi-beats.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/punjabi-hits.png": [
       "IPTV-Playlist.m3u",
@@ -25035,7 +25037,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/dabangg.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/dance-television-1080p.png": [
       "International-Playlist.m3u",
@@ -31462,7 +31465,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/punjabi-beats.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/punjabi-hits.png": [
       "IPTV-Playlist.m3u",
