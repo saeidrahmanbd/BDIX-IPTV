@@ -1,11 +1,11 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-19T11:00:40+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-19T11:08:59+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12223
-- Existing playlist records: 4157
+- Existing playlist records: 4156
 - Existing stream blocks preserved byte-for-byte and in their original relative order.
-- Exact source URLs already in playlist: 2324
+- Exact source URLs already in playlist: 2323
 - Duplicate URLs within source feed: 0
 - New eligible source records after URL/policy filtering: 92
 New International discovery accepts only clearly identified Movies and Music channels from any verified country. First-time eligible identities enter New Channels; verified alternate streams for represented identities enter New Backups. News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. No automatic promotion occurs; existing permanent, Review and Backup rows remain unchanged.
@@ -72,13 +72,13 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - non-Movie/Music genre is outside the discovery policy: 1480
 - non-real/test channel: 1
 - permanently banned channel: 13
-- source category is not Movies or Music: 6454
+- source category is not Movies or Music: 6455
 - test/VOD/non-TV name: 305
 - unsafe or tokenized URL: 167
 
 ## Stream verification
 
-- Run timestamp: 2026-12-19T11:01:21+06:00
+- Run timestamp: 2026-12-19T11:09:41+06:00
 - Mode: international
 - New discovery entries probed: 31
 - Verified live media responses: 15
@@ -149,9 +149,9 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2026-12-19T11:01:22+06:00
-- Validation status: FAIL
-- M3U entries parsed: 4172
+- Run timestamp: 2026-12-19T11:09:42+06:00
+- Validation status: PASS
+- M3U entries parsed: 4171
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
@@ -163,6 +163,3 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Discovery does not promote new candidates into permanent groups or Backup.
 - New Channels entries in this run: 13
 - New Backups entries in this run: 2
-
-### Blockers
-- official validator result: failure
