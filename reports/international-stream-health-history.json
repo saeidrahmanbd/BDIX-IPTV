@@ -41375,9 +41375,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-19",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-17",
+      "last_ok_date": "2026-12-19",
       "consecutive_inconclusive": 0
     },
     "2b1d5038450ba5e1eafb5b357781f67b02e9ed800da4b5cc9d78fbf0a83bd809": {
@@ -42916,9 +42916,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-19",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-16",
+      "last_ok_date": "2026-12-19",
       "consecutive_inconclusive": 0
     },
     "98022804e0bbeadc5630e26e82d91b807e68b2880f810d6d9ab04d17418817c0": {
