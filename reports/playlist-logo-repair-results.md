@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-12-19 07:10 UTC**  
+Run time: **2026-12-19 07:18 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -10,7 +10,7 @@ Historical mapping index: loaded 336 historical name mappings
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | IPTV-Playlist.m3u | 2132 | 0 | 37 | 1 | 0 | 0 | 0 | 0 | 38 |
-| International-Playlist.m3u | 4171 | 1 | 12 | 10 | 374 | 397 | 0 | 0 | 22 |
+| International-Playlist.m3u | 4171 | 0 | 12 | 10 | 374 | 397 | 0 | 0 | 22 |
 
 ## Repair log
 
@@ -63,7 +63,6 @@ Historical mapping index: loaded 336 historical name mappings
 | International-Playlist.m3u | 1949 | Sine Plus | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 2133 | Barbie and Friends | (missing) | (none) | Samsung TV Plus official channel artwork served from Samsung's channel-logo CDN; exact Barbie and Friends channel ID USBD490000209; channel partnership confirmed by Samsung and Mattel |  | Download/validation failed: source response is not a valid supported image |
 | International-Playlist.m3u | 2133 | Barbie and Friends | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 2175 | Discovery Kids Brazil | (missing) | discovery-kids-brazil-982bbdc860dce1332e1e.svg | [Wikimedia Commons file explicitly identified as the Latin America Discovery Kids logo since 2021; the Brazil feed uses the same regional Discovery Kids brand](https://commons.wikimedia.org/wiki/File:Discovery_Kids_2021_2D_sin_wordmark.svg) | Wikimedia Commons PD-textlogo; trademark rights remain with Warner Bros. Discovery — https://commons.wikimedia.org/wiki/Template:PD-textlogo | replaced |
 | International-Playlist.m3u | 3111 | Sky Sports GT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 3409 | Four in a Bed | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 3833 | TVS Music Network | (missing) | (none) | Exact TVSMusicNetwork.us entry and matching logo reference in a public channel playlist |  | Download/validation failed: source response is not a valid supported image |
@@ -80,7 +79,7 @@ Historical mapping index: loaded 336 historical name mappings
 | International-Playlist.m3u | 6055 | TV 21 International | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 6079 | TVS Sports Bureau | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 6269 | Первый Музыкальный RU BY | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 8111 | 7 RadioVisione (720p) | (missing) | (none) | IPTV-org exact ID: 7RadioVisione.it |  | Download/validation failed: HTTP Error 404: Not Found |
+| International-Playlist.m3u | 8111 | 7 RadioVisione (720p) | (missing) | (none) | IPTV-org exact ID: 7RadioVisione.it |  | Download/validation failed: HTTP Error 523: <none> |
 | International-Playlist.m3u | 8111 | 7 RadioVisione (720p) | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 8113 | Abdulmajeed Abdullah (1080p) | (missing) | (none) | IPTV-org exact ID: AbdulmajeedAbdullah.sa |  | Download/validation failed: HTTP Error 403: Forbidden |
 | International-Playlist.m3u | 8113 | Abdulmajeed Abdullah (1080p) | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
