@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-12-19 07:23 UTC**  
+Run time: **2026-12-19 07:32 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -9,8 +9,8 @@ Historical mapping index: loaded 336 historical name mappings
 
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 2132 | 1 | 37 | 1 | 0 | 0 | 0 | 0 | 38 |
-| International-Playlist.m3u | 4171 | 1 | 11 | 10 | 374 | 397 | 0 | 0 | 21 |
+| IPTV-Playlist.m3u | 2132 | 0 | 37 | 1 | 0 | 0 | 0 | 0 | 38 |
+| International-Playlist.m3u | 4171 | 0 | 11 | 10 | 374 | 397 | 0 | 0 | 21 |
 
 ## Repair log
 
@@ -19,7 +19,6 @@ Historical mapping index: loaded 336 historical name mappings
 | IPTV-Playlist.m3u | 1574 | TVS Music Network | (missing) | (none) | Exact TVSMusicNetwork.us entry and matching logo reference in a public channel playlist |  | Download/validation failed: source response is not a valid supported image |
 | IPTV-Playlist.m3u | 1574 | TVS Music Network | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 1672 | Heritage+ | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| IPTV-Playlist.m3u | 1760 | Barbie and Friends | friends-tv.png | barbie-and-friends-0972d84e282c55e37f2a.jpg | [Plex's channel artwork file is explicitly titled Barbie and Friends and visibly contains the Barbie and Friends wordmark, Mattel mark, and programme characters; the exact FAST channel identity on Plex and partner platforms is corroborated by World Screen](https://worldscreen.com/tvkids/full-lineup-of-mattel-fast-channels-now-available/) | Plex-hosted Mattel channel cover artwork; source attribution only, no separate reuse licence asserted; copyright and trademark rights remain with Mattel and relevant distributors | replaced |
 | IPTV-Playlist.m3u | 2912 | FilmRise Westerns | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 2918 | Max Movies (1080p) | (missing) | (none) | IPTV-org exact ID: MaxMovies.in |  | Download/validation failed: HTTP Error 404: Not Found |
 | IPTV-Playlist.m3u | 2918 | Max Movies (1080p) | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
@@ -62,7 +61,6 @@ Historical mapping index: loaded 336 historical name mappings
 | International-Playlist.m3u | 1833 | Asia Flix TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 1839 | Bigscreen TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 1949 | Sine Plus | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 2133 | Barbie and Friends | (missing) | barbie-and-friends-0972d84e282c55e37f2a.jpg | Reused repaired exact-name logo |  | replaced |
 | International-Playlist.m3u | 3111 | Sky Sports GT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 3409 | Four in a Bed | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 3833 | TVS Music Network | (missing) | (none) | Exact TVSMusicNetwork.us entry and matching logo reference in a public channel playlist |  | Download/validation failed: source response is not a valid supported image |
