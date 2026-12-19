@@ -15,7 +15,7 @@ Automatic corrections require four repeated title/duration matches, >=75% agreem
 
 ### Large source-offset proposals — manual review only
 
-- **DD Punjabi** (DDPunjabi.in@SD): source ID DD.PUNJABI.in has a proposed -24-hour displacement from 7/7 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+- **DD Punjabi** (DDPunjabi.in@SD): source ID DD.PUNJABI.in has a proposed -24-hour displacement from 5/5 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
 - **DD Saptagiri** (DDSaptagiri.in@SD): source ID DDSaptagiri.in from https://www.open-epg.com/files/india.xml.gz shifted by -5.5 hours after repeated cross-source agreement.
 - **DD Yadagiri** (DDYadagiri.in@SD): source ID DDYadagiri.in from https://www.open-epg.com/files/india.xml.gz shifted by -5.5 hours after repeated cross-source agreement.
 - **Dhoom Music** (DhoomMusic.in@SD): source ID DhoomMusic.in from https://www.open-epg.com/files/india.xml.gz shifted by -5.5 hours after repeated cross-source agreement.
@@ -31,10 +31,6 @@ Automatic corrections require four repeated title/duration matches, >=75% agreem
 ### Large source-offset proposals — manual review only
 
 - **Vasanth TV** (VasanthTV.in@SD): source ID Vasanth.TV.in has a proposed +24-hour displacement from 7/7 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
-
-### Large source-offset proposals — manual review only
-
-- **Vissa TV** (VissaTV.in@SD): source ID VISSA.TV.in has a proposed -24-hour displacement from 4/4 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
 - **Sun Bangla** (custom.sun-bangla-k1d4w): source ID SunBangla.in from https://www.open-epg.com/files/india.xml.gz shifted by -5.5 hours after repeated cross-source agreement.
 
 ## Feed-wide offset patterns
