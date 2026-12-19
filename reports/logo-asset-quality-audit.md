@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-19T07:58:46+00:00**
+Generated: **2026-12-19T23:52:53+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **8bca9ef2e5e6d7867261132223a71810507f3686f119d59fdfd5dc80756c5fd7**
+- IPTV-Playlist.m3u SHA-256: **e393505dd322b0199447af83be41f6688c0aacc899b206892662b804fe2d5978**
 - International-Playlist.m3u SHA-256: **280cbc4fe2d4d01cf4043523b045aef29fb63c63fde5f520c9c08ece118d39c2**
 
 ## Summary
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **174**
 - Exact-byte duplicate asset clusters: **789**
-- Playlist references whose asset stem differs from the normalized channel name: **2478**
-- Unreferenced image assets immediately inside logos/: **986** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2476**
+- Unreferenced image assets immediately inside logos/: **988** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -1605,7 +1605,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Abzy Dhakad (480p) | abzy-dhakad-7dca30448c8821ab3ced.png | New Channels |
 | IPTV-Playlist.m3u | Brio TV (576p) | brio-tv-1b13e8a3054610e87bac.png | New Channels |
 | IPTV-Playlist.m3u | Clubbing TV UK | clubbing-tv-uk-0506d64f69.png | New Channels |
-| IPTV-Playlist.m3u | Dabangg (576p) | dabangg.png | New Channels |
 | IPTV-Playlist.m3u | Dark Matter TV | dark-matter-tv-cea3c35c6e0c40fb3297.png | New Channels |
 | IPTV-Playlist.m3u | EET TV (1080p) [Not 24/7] | eet-tv-1080p-not-24-7-4e718d71b59f4efd09f7.png | New Channels |
 | IPTV-Playlist.m3u | Enterr 10 Rangeela (1080p) | enterr-10-rangeela-8380bfa472a03846386c.png | New Channels |
@@ -1621,7 +1620,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Nijam TV KB | nijam-tv-kb-dd26fe60e9ecb4ac23f8.png | New Channels |
 | IPTV-Playlist.m3u | One TV (720p) | one-tv-1dd83a89b4.png | New Channels |
 | IPTV-Playlist.m3u | &prive HD (1080p) | and-prive-hd.png | New Channels |
-| IPTV-Playlist.m3u | Punjabi Beats HD (720p) | punjabi-beats.png | New Channels |
 | IPTV-Playlist.m3u | Qwest TV Jazz & Beyond | qwest-tv-jazz-and-beyond-0f7bec4642.png | New Channels |
 | IPTV-Playlist.m3u | RS Bharat (576p) | rs-bharat.png | New Channels |
 | IPTV-Playlist.m3u | Sidharth Gold (576p) | sidharth-gold-576p.png | New Channels |
@@ -1638,7 +1636,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zee Sarthak (576p) | zee-sarthak.png | New Channels |
 | IPTV-Playlist.m3u | Zee Yuva (576p) | zee-yuva-c04382249e3b0f6031f6.png | New Channels |
 | IPTV-Playlist.m3u | Movies Now HD (576p) | movies-now.png | New Channels |
-| IPTV-Playlist.m3u | Movies Now + (1080p) | movies-now-plus-0cafc6cc49572c25cbc8.png | New Channels |
+| IPTV-Playlist.m3u | Movies Now + (1080p) | movies-now-plus-0cafc6cc49572c25cbc8.png | New Backups |
 | IPTV-Playlist.m3u | Duronto TV (1080p) | duronto-tv-2b3c7dd202.png | New Backups |
 | IPTV-Playlist.m3u | 7S Music (576p) | 7s-music.png | New Backups |
 | IPTV-Playlist.m3u | All Time Movies (576p) | all-time-movies.png | New Backups |
