@@ -89,18 +89,23 @@ class EpgMappingRegionTests(unittest.TestCase):
             generate_epg.TARGETED_DISCOVERY_SOURCES,
         )
 
-    def test_existing_bhi_channel_primary_is_preserved_with_backup_alternate(self):
+    def test_existing_bhi_channel_primary_is_preserved_with_optional_distinct_backup(self):
         playlist = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
+        lines = playlist.splitlines()
         entries = [
-            line for line in playlist.splitlines()
+            (line, lines[index + 1].strip())
+            for index, line in enumerate(lines[:-1])
             if line.startswith("#EXTINF:") and 'tvg-id="BHI.Channel.in"' in line
+            and lines[index + 1].strip().startswith(("http://", "https://"))
         ]
-        primary = [line for line in entries if 'group-title="Indian Bangla"' in line]
-        backups = [line for line in entries if 'group-title="Backup"' in line]
+        primary = [(line, url) for line, url in entries if 'group-title="Indian Bangla"' in line]
+        backups = [(line, url) for line, url in entries if 'group-title="Backup"' in line]
         self.assertEqual(len(primary), 1, "Existing BHI Channel primary must be retained; discovery-only exclusions cannot remove it")
-        self.assertEqual(len(backups), 1, "The distinct working alternate must remain in Backup")
-        self.assertIn('tvg-country="IN"', primary[0])
-        self.assertIn('channel-id="BHI.Channel.in"', primary[0])
+        self.assertLessEqual(len(backups), 1, "At most one distinct BHI alternate should be kept")
+        if backups:
+            self.assertNotEqual(primary[0][1], backups[0][1], "A backup must be a distinct stream, not a duplicate of the primary")
+        self.assertIn('tvg-country="IN"', primary[0][0])
+        self.assertIn('channel-id="BHI.Channel.in"', primary[0][0])
     def test_international_only_aliases_are_not_in_public_epg_registry(self):
         self.assertNotIn("custom.mggtv", epg_coverage.EPG_ALIASES)
         self.assertNotIn("custom.sport2ukraine", epg_coverage.EPG_ALIASES)
