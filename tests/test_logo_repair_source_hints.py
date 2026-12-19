@@ -54,6 +54,19 @@ class LogoRepairSourceTests(unittest.TestCase):
             "https://example.org/assets/channel-logo.png",
         )
 
+    def test_barbie_and_discovery_kids_use_exact_regional_artwork(self):
+        barbie = logo_source_catalog.DIRECT_LOGO_HINTS["Barbie and Friends"]
+        self.assertIn("samsungcloud.tv", barbie["url"])
+        self.assertIn("USBD490000209", barbie["url"])
+        self.assertIn("news.samsung.com", barbie["page"])
+        self.assertIn("Mattel", barbie["source"])
+
+        discovery = logo_source_catalog.DIRECT_LOGO_HINTS["Discovery Kids Brazil"]
+        self.assertIn("Discovery_Kids_2021_2D_sin_wordmark.svg", discovery["url"])
+        self.assertIn("commons.wikimedia.org/wiki/File:", discovery["page"])
+        self.assertIn("Latin America Discovery Kids logo", discovery["source"])
+        self.assertIn("PD-textlogo", discovery["license"])
+
     def test_new_missing_logo_sources_are_exact_and_attributed(self):
         direct = logo_source_catalog.DIRECT_LOGO_HINTS
         names = [
@@ -61,7 +74,7 @@ class LogoRepairSourceTests(unittest.TestCase):
             "Tennis TV Classics", "Nick Jr East", "ID Investigation Discovery",
             "Trace Gospel Nigeria and East Africa", "Trace Gospel Southern Africa",
             "Travel Channel East", "DanceTV EDM Mainstage", "DanceTV Minimal Tech",
-            "Persiana Latino", "First Music Channel Russia",
+            "Persiana Latino", "First Music Channel Russia", "Barbie and Friends", "Discovery Kids Brazil",
         ]
         for name in names:
             with self.subTest(name=name):
