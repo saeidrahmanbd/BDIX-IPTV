@@ -213,6 +213,30 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             push_run, client=client, workflow_file="iptv-maintenance.yml"
         ))
 
+    def test_in_progress_direct_run_blocks_while_any_preparatory_job_is_active(self):
+        client = guard.GitHubActions("owner/repo", "token")
+        cases = [
+            ("schedule", "international-channel-discovery.yml", "policy_tests"),
+            ("workflow_dispatch", "epg-refresh.yml", "daily_guard"),
+            ("push", "iptv-maintenance.yml", "daily_guard"),
+        ]
+        for event, workflow_file, active_job in cases:
+            with self.subTest(event=event, workflow_file=workflow_file):
+                run = {
+                    "id": 47791211300,
+                    "event": event,
+                    "status": "in_progress",
+                    "conclusion": None,
+                    "created_at": "2026-12-19T04:50:00Z",
+                }
+                client.workflow_run_jobs = lambda run_id, name=active_job: [
+                    {"name": name, "status": "in_progress", "conclusion": None},
+                ]
+                self.assertTrue(guard.is_active_production_run(run, client, workflow_file))
+                self.assertTrue(guard.run_blocks_retry(
+                    run, client=client, workflow_file=workflow_file
+                ))
+
     def test_in_progress_push_blocks_only_while_required_writer_job_is_active(self):
         client = guard.GitHubActions("owner/repo", "token")
         push_run = {
