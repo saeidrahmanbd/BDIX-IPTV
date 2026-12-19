@@ -1,14 +1,14 @@
 # IPTV Playlist Audit
-Generated: **2026-12-19T00:17:43.522867+00:00**
-Source playlist SHA-256: **bbfcd5806851794191872c63a7ddaf261fa6158aa98b4a82fdae9e4b1dfcde79**
+Generated: **2026-12-19T02:22:03.331978+00:00**
+Source playlist SHA-256: **3f3093c9645b5490195ea3b1c70b47f822207bbaebda2c5a19c2b19481e3ae1e**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **2130**
-- Unique channel IDs: **1295**
+- Playlist entries: **2132**
+- Unique channel IDs: **1297**
 - IDs with multiple streams: **364**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
@@ -21,7 +21,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Logo exceptions requiring repair: **3**
 - Missing logos in review queues (review only): **35**
 - External logo references (review only): **0**
-- Logo references checked: **2130**
+- Logo references checked: **2132**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **8**
 - Primary channel-number collisions: **0**
@@ -1787,7 +1787,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **2092**
+- Healthy/local references: **2094**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair

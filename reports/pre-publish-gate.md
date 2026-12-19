@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-19T00:17:45+00:00**
-Source playlist SHA-256: **bbfcd5806851794191872c63a7ddaf261fa6158aa98b4a82fdae9e4b1dfcde79**
+Generated: **2026-12-19T02:22:04+00:00**
+Source playlist SHA-256: **3f3093c9645b5490195ea3b1c70b47f822207bbaebda2c5a19c2b19481e3ae1e**
 
 Status: **PASS**
 
-- Current entries: **2130**
+- Current entries: **2132**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,8 +27,8 @@ Status: **PASS**
 - Orphan Backup entries: **0**
 - Active rows with incomplete required metadata: **2**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **430**
-- Raw resolution/geoblock name tags: **328**
+- Entries missing tvg-language: **432**
+- Raw resolution/geoblock name tags: **330**
 - Missing logos in active groups: **2**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **36**
 - External logo URLs: **0**
@@ -58,8 +58,8 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 ## Warnings / Manual Review
 
 - active entries with incomplete identity/country/logo metadata: 2
-- entries missing tvg-language: 430
-- raw resolution/geoblock tags in channel names: 328
+- entries missing tvg-language: 432
+- raw resolution/geoblock tags in channel names: 330
 - missing logos: 2
 - New queue candidates pending owner review: 70
 
@@ -126,6 +126,7 @@ None.
 - **Hare Krsna Music (1080p)** — New Channels
 - **Abzy Dhakad (480p)** — New Channels
 - **Brio TV (576p)** — New Channels
+- **Dabangg (576p)** — New Channels
 - **Enterr 10 Rangeela (1080p)** — New Channels
 - **Epic Parivar (576p)** — New Channels
 - **Filamchi Bhojpuri (1080p)** — New Channels
@@ -137,6 +138,7 @@ None.
 - **Nakshatra Digital TV (576p)** — New Channels
 - **One TV (720p)** — New Channels
 - **&prive HD (1080p)** — New Channels
+- **Punjabi Beats HD (720p)** — New Channels
 - **RS Bharat (576p)** — New Channels
 - **Sidharth Gold (576p)** — New Channels
 - **Sidharth TV (576p)** — New Channels
@@ -431,13 +433,13 @@ None.
 - **Star Jalsha HD (720p)** — Review
 - **Star Movies HD (1080p)** — Review
 - **Zee Bangla HD (720p)** — Review
-- **Movies Now HD (1080p)** — Review
-- **Movies Now HD (1080p)** — Review
-- **Movies Now + (1080p)** — Review
-- **Movies Now HD (1080p)** — Review
-- **Movies Now + (1080p)** — Review
-- **Movies Now + (1080p)** — Review
 - **Zee Bangla HD (1080p)** — Review
+- **Movies Now HD (1080p)** — Review
+- **Movies Now HD (1080p)** — Review
+- **Movies Now + (1080p)** — Review
+- **Movies Now HD (1080p)** — Review
+- **Movies Now + (1080p)** — Review
+- **Movies Now + (1080p)** — Review
 
 ## Queue validation
 

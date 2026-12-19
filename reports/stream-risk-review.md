@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-19T00:20:09+00:00**
-IPTV-Playlist.m3u SHA-256: **bbfcd5806851794191872c63a7ddaf261fa6158aa98b4a82fdae9e4b1dfcde79**
+Generated: **2026-12-19T02:24:33+00:00**
+IPTV-Playlist.m3u SHA-256: **3f3093c9645b5490195ea3b1c70b47f822207bbaebda2c5a19c2b19481e3ae1e**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -22,14 +22,14 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 2130 |
-| Reachable | 1539 |
-| Failed this check | 591 |
+| Streams tested | 2132 |
+| Reachable | 1535 |
+| Failed this check | 597 |
 | Persistent failures (3+ consecutive) | 80 |
 
 ### Persistent failures
 
-- **R Plus Gold** — Backup — consecutive failed days: **3** — HTTP 404
+- **R Plus Gold** — Backup — consecutive failed days: **3** — 206
 - **BBC World** — International — consecutive failed days: **4** — HTTP 404
 - **8XM** — Review — consecutive failed days: **20** — HTTP 404
 - **A Sports** — Review — consecutive failed days: **11** — HTTP 404

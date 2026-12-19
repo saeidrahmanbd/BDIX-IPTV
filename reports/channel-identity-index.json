@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T00:20:09+00:00",
+  "generated": "2026-12-19T02:24:33+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -5718,6 +5718,20 @@
       ],
       "groups": [
         "Sports"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "dabangg": {
+      "names": [
+        "Dabangg (576p)"
+      ],
+      "ids": [
+        "dabangg.in@sd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -12578,6 +12592,20 @@
       "streams": 4,
       "primary": 2,
       "backup": 2
+    },
+    "punjabibeatshd": {
+      "names": [
+        "Punjabi Beats HD (720p)"
+      ],
+      "ids": [
+        "punjabibeatshd.in@hd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "punjabihits": {
       "names": [
