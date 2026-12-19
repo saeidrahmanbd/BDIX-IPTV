@@ -6878,5 +6878,55 @@
     "status": "third_party_verified",
     "source_url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png",
     "notes": "IPTV-org exact ID: TheMovieClub.in IPTV-org public logo dataset Source page: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png"
+  },
+  "International-Playlist.m3u|AMCEurope.uk@Poland|AMC Europe Poland (720p)|logos/amc-europe-poland-6da084f825659b4e7d0e.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+    "notes": "IPTV-org exact ID: AMCEurope.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png"
+  },
+  "International-Playlist.m3u|AMCEurope.uk@Spain|AMC Europe Spain (720p)|logos/amc-europe-spain-6da084f825659b4e7d0e.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+    "notes": "IPTV-org exact ID: AMCEurope.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png"
+  },
+  "International-Playlist.m3u|CanalHollywood.es@SD|Canal Hollywood (1080p)|logos/canal-hollywood-a2d09ebfe403beee9cc8.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/HWD_logo.svg/960px-HWD_logo.svg.png",
+    "notes": "IPTV-org exact ID: CanalHollywood.es IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/HWD_logo.svg/960px-HWD_logo.svg.png"
+  },
+  "International-Playlist.m3u|SkyPrimafila1.it@SD|Sky Primafila 1 (1080p)|logos/sky-primafila-1-8a768d464f89e1bf4e80.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/tSH7Jo8.png",
+    "notes": "IPTV-org exact ID: SkyPrimafila1.it IPTV-org public logo dataset Source page: https://i.imgur.com/tSH7Jo8.png"
+  },
+  "International-Playlist.m3u|SkyPrimafila2.it@SD|Sky Primafila 2 (1080p)|logos/sky-primafila-2-8a768d464f89e1bf4e80.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/tSH7Jo8.png",
+    "notes": "IPTV-org exact ID: SkyPrimafila2.it IPTV-org public logo dataset Source page: https://i.imgur.com/tSH7Jo8.png"
+  },
+  "International-Playlist.m3u|SkyPrimafila4.it@SD|Sky Primafila 4 (1080p)|logos/sky-primafila-4-8a768d464f89e1bf4e80.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/tSH7Jo8.png",
+    "notes": "IPTV-org exact ID: SkyPrimafila4.it IPTV-org public logo dataset Source page: https://i.imgur.com/tSH7Jo8.png"
+  },
+  "International-Playlist.m3u|SkyPrimafila5.it@SD|Sky Primafila 5 (1080p)|logos/sky-primafila-5-8a768d464f89e1bf4e80.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/tSH7Jo8.png",
+    "notes": "IPTV-org exact ID: SkyPrimafila5.it IPTV-org public logo dataset Source page: https://i.imgur.com/tSH7Jo8.png"
+  },
+  "International-Playlist.m3u|SkyPrimafila10.it@SD|Sky Primafila 10 (1080p)|logos/sky-primafila-10-8a768d464f89e1bf4e80.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/tSH7Jo8.png",
+    "notes": "IPTV-org exact ID: SkyPrimafila10.it IPTV-org public logo dataset Source page: https://i.imgur.com/tSH7Jo8.png"
+  },
+  "International-Playlist.m3u|SkyPrimafila16.it@SD|Sky Primafila 16 (1080p)|logos/sky-primafila-16-8a768d464f89e1bf4e80.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/tSH7Jo8.png",
+    "notes": "IPTV-org exact ID: SkyPrimafila16.it IPTV-org public logo dataset Source page: https://i.imgur.com/tSH7Jo8.png"
+  },
+  "International-Playlist.m3u|TCM.es@SD|TCM (Spain) (1080p)|logos/tcm-spain-c0aec7177da27944288d.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/juCNJxd.png",
+    "notes": "IPTV-org exact ID: TCM.es IPTV-org public logo dataset Source page: https://i.imgur.com/juCNJxd.png"
   }
 }

@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-19T05:13:12+00:00**
+Generated: **2026-12-19T05:27:59+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **4742721a0afcbbf5456d202486174de394f60f97a46c68c9fac7ca308a532e14**
-- International-Playlist.m3u SHA-256: **14b9a5d695df66fe3d6cc3e3057e48435112d2a6501aa0defde07bab93f4223d**
+- International-Playlist.m3u SHA-256: **a9bfb58fcfdd93e1760e7b75bea84103f854e170d3c7c8c833322d5843c532fd**
 
 ## Summary
 
@@ -16,8 +16,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **174**
-- Exact-byte duplicate asset clusters: **788**
-- Playlist references whose asset stem differs from the normalized channel name: **2469**
+- Exact-byte duplicate asset clusters: **789**
+- Playlist references whose asset stem differs from the normalized channel name: **2479**
 - Unreferenced image assets immediately inside logos/: **986** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -274,7 +274,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/alternatv-55a3825bbb.png, logos/international/alternatv-720p-not-24-7.png
 - logos/amc-afghanistan-1080p.png, logos/international/amc-afghanistan-1080p.png
 - logos/amc-europe-bulgary-576p.png, logos/amc-europe-czech-republic.png, logos/amc-united-states-720p.png, logos/international/amc-europe-bulgary-576p.png, logos/international/amc-europe-czech-republic.png, logos/international/amc-united-states-1080p-geo-blocked.png, logos/international/amc-united-states-720p.png
-- logos/amc-europe-hungary-6da084f825659b4e7d0e.png, logos/amc-europe-romania-576i-6da084f825659b4e7d0e.png, logos/amc-europe-romania.png, logos/amc-europe-ukraine-6da084f825659b4e7d0e.png, logos/amc-latin-america-brazil-6da084f825659b4e7d0e.png, logos/international/amc-europe-romania.png, logos/international/amc-latin-america-1080p.png
+- logos/amc-europe-hungary-6da084f825659b4e7d0e.png, logos/amc-europe-poland-6da084f825659b4e7d0e.png, logos/amc-europe-romania-576i-6da084f825659b4e7d0e.png, logos/amc-europe-romania.png, logos/amc-europe-spain-6da084f825659b4e7d0e.png, logos/amc-europe-ukraine-6da084f825659b4e7d0e.png, logos/amc-latin-america-brazil-6da084f825659b4e7d0e.png, logos/international/amc-europe-romania.png, logos/international/amc-latin-america-1080p.png
 - logos/amc-latin-america-1080p-95485d9836.png, logos/unused/amc-europe-95485d9836.png, logos/unused/amc-latin-america-1080p-95485d9836.png
 - logos/amedia-hit-1080p.png, logos/international/amedia-hit-1080p.png
 - logos/amedia-premium-720p.png, logos/international/amedia-premium-720p.png
@@ -972,6 +972,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/repaired-star-plus-166000bdde.png, logos/starplus-1080p-a57bfc74af.png, logos/unused/starplus-1080p-a57bfc74af.png
 - logos/rtl-102-5-6840fce10f801947cffb.png, logos/rtl-102-5-tv-6840fce10f.png
 - logos/shemaroo-josh.png, logos/unused/shemaroo-josh-360p-28e43c141a.png
+- logos/sky-primafila-1-8a768d464f89e1bf4e80.png, logos/sky-primafila-10-8a768d464f89e1bf4e80.png, logos/sky-primafila-16-8a768d464f89e1bf4e80.png, logos/sky-primafila-2-8a768d464f89e1bf4e80.png, logos/sky-primafila-4-8a768d464f89e1bf4e80.png, logos/sky-primafila-5-8a768d464f89e1bf4e80.png
 - logos/sony-channel-andes-1080p-ed6adfc67d.png, logos/unused/sony-channel-andes-1080p-ed6adfc67d.png
 - logos/sony-channel-argentina-61a7ee5a9a86caa329e4.png, logos/sony-channel-brazil-61a7ee5a9a86caa329e4.png, logos/sony-channel-mexico-61a7ee5a9a86caa329e4.png
 - logos/sony-movies-latin-america-576p-bf6439568c.png, logos/unused/sony-movies-latin-america-576p-bf6439568c.png
@@ -3441,6 +3442,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Penthouse Reality TV | penthouse-reality-tv-c629c3d96199c74bb85b.png | Adult |
 | International-Playlist.m3u | Vivid TV Europe | vivid-tv-europe-284f3c1ed8fec64d2ef3.png | Adult |
 | International-Playlist.m3u | Alfa Dramas (720p) | alfa-dramas-22232d2644dc7bf410ad.png | New Channels |
+| International-Playlist.m3u | AMC Europe Poland (720p) | amc-europe-poland-6da084f825659b4e7d0e.png | New Channels |
+| International-Playlist.m3u | AMC Europe Spain (720p) | amc-europe-spain-6da084f825659b4e7d0e.png | New Channels |
 | International-Playlist.m3u | ANTENNA China & Hong Kong | antenna-china-and-hong-kong-93e41317519501c62ded.png | New Channels |
 | International-Playlist.m3u | ANTENNA Epics & Legends | antenna-epics-and-legends-806f6875a6ebe05a2cf6.png | New Channels |
 | International-Playlist.m3u | ANTENNA Mafia & Gangsters | antenna-mafia-and-gangsters-418c129dd8f9b0c63fe0.png | New Channels |
@@ -3450,6 +3453,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | beIN Movies 3 Drama (720p) | bein-movies-3-drama-d80df5065a8f4caa1626.png | New Channels |
 | International-Playlist.m3u | beIN Movies 4 Family (720p) | bein-movies-4-family-3bcedc6c94cc3fcd2823.png | New Channels |
 | International-Playlist.m3u | Busuioc TV (1080p) | busuioc-tv-22566afff171bef8190a.png | New Channels |
+| International-Playlist.m3u | Canal Hollywood (1080p) | canal-hollywood-a2d09ebfe403beee9cc8.png | New Channels |
 | International-Playlist.m3u | Celeb TV UK (1080p) | celeb-tv-uk-12cb2a94c10df05c4119.png | New Channels |
 | International-Playlist.m3u | Cine.Ar (1080p) | cine-ar-08ccac46a968c5f155d2.png | New Channels |
 | International-Playlist.m3u | Cinema 1 (540p) | cinema-1-d29a4b9447337b1c810f.png | New Channels |
@@ -3488,11 +3492,18 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Novosilky TV (720p) | novosilky-tv-6ef61fba74ca9ed61df5.png | New Channels |
 | International-Playlist.m3u | OSN Movies Hollywood (1080p) | osn-movies-hollywood-c43310d8839715d848ce.png | New Channels |
 | International-Playlist.m3u | Riah TV (720p) | riah-tv-3b5347a71a23317d2ec6.png | New Channels |
+| International-Playlist.m3u | Sky Primafila 1 (1080p) | sky-primafila-1-8a768d464f89e1bf4e80.png | New Channels |
+| International-Playlist.m3u | Sky Primafila 2 (1080p) | sky-primafila-2-8a768d464f89e1bf4e80.png | New Channels |
+| International-Playlist.m3u | Sky Primafila 4 (1080p) | sky-primafila-4-8a768d464f89e1bf4e80.png | New Channels |
+| International-Playlist.m3u | Sky Primafila 5 (1080p) | sky-primafila-5-8a768d464f89e1bf4e80.png | New Channels |
+| International-Playlist.m3u | Sky Primafila 10 (1080p) | sky-primafila-10-8a768d464f89e1bf4e80.png | New Channels |
+| International-Playlist.m3u | Sky Primafila 16 (1080p) | sky-primafila-16-8a768d464f89e1bf4e80.png | New Channels |
 | International-Playlist.m3u | Sony Channel (Argentina) (1080p) | sony-channel-argentina-61a7ee5a9a86caa329e4.png | New Channels |
 | International-Playlist.m3u | Sony Channel (Brazil) (720p) | sony-channel-brazil-61a7ee5a9a86caa329e4.png | New Channels |
 | International-Playlist.m3u | Sony Channel (Mexico) (720p) | sony-channel-mexico-61a7ee5a9a86caa329e4.png | New Channels |
 | International-Playlist.m3u | Sony Channel Andes (1080p) | sony-channel-andes-1080p-ed6adfc67d.png | New Channels |
 | International-Playlist.m3u | Star Movies Middle East (720p) | star-movies-middle-east-365e6bc34ae927c48567.png | New Channels |
+| International-Playlist.m3u | TCM (Spain) (1080p) | tcm-spain-c0aec7177da27944288d.png | New Channels |
 | International-Playlist.m3u | TCM Middle East (1080p) | tcm-middle-east-07f82920ace821835ec2.png | New Channels |
 | International-Playlist.m3u | Cinemax Asia [ ] | cinemax-asia-hd-1080p.png | New Backups |
 

@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5720,
-  "all_explicitly_referenced_logo_files": 3117,
-  "runtime_referenced_logo_files": 3115,
-  "playlist_referenced_logo_files": 3029,
-  "apparently_unreferenced_by_any_text_file": 2603,
-  "apparently_unreferenced_by_runtime_sources": 2605,
+  "logo_image_files": 5730,
+  "all_explicitly_referenced_logo_files": 3128,
+  "runtime_referenced_logo_files": 3126,
+  "playlist_referenced_logo_files": 3040,
+  "apparently_unreferenced_by_any_text_file": 2602,
+  "apparently_unreferenced_by_runtime_sources": 2604,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -1089,8 +1089,8 @@
     "logos/zee-cinema-hd-1-efd7650d72161d3669a7.svg",
     "logos/zee-cinema-hd-2-efd7650d72161d3669a7.svg"
   ],
-  "exact_duplicate_groups": 788,
-  "exact_duplicate_files": 1478,
+  "exact_duplicate_groups": 789,
+  "exact_duplicate_files": 1485,
   "exact_duplicates": [
     {
       "sha256": "00a4ffa0d7bcad1340e0bf42cd0a5652b04c140a61451be1b63eb7b6bea30e55",
@@ -3519,8 +3519,10 @@
       "sha256": "6da084f825659b4e7d0e462fee3275f3139e1c75415d6ca65e66022d446d90f0",
       "files": [
         "logos/amc-europe-hungary-6da084f825659b4e7d0e.png",
+        "logos/amc-europe-poland-6da084f825659b4e7d0e.png",
         "logos/amc-europe-romania-576i-6da084f825659b4e7d0e.png",
         "logos/amc-europe-romania.png",
+        "logos/amc-europe-spain-6da084f825659b4e7d0e.png",
         "logos/amc-europe-ukraine-6da084f825659b4e7d0e.png",
         "logos/amc-latin-america-brazil-6da084f825659b4e7d0e.png",
         "logos/international/amc-europe-romania.png",
@@ -4190,6 +4192,17 @@
       "files": [
         "logos/naturetime-au-89beb43c58.png",
         "logos/naturetime-france-89beb43c58ac620765c1.png"
+      ]
+    },
+    {
+      "sha256": "8a768d464f89e1bf4e80de9d6def409c3c0c0d1e080e7845ceb88a2792dfd74f",
+      "files": [
+        "logos/sky-primafila-1-8a768d464f89e1bf4e80.png",
+        "logos/sky-primafila-10-8a768d464f89e1bf4e80.png",
+        "logos/sky-primafila-16-8a768d464f89e1bf4e80.png",
+        "logos/sky-primafila-2-8a768d464f89e1bf4e80.png",
+        "logos/sky-primafila-4-8a768d464f89e1bf4e80.png",
+        "logos/sky-primafila-5-8a768d464f89e1bf4e80.png"
       ]
     },
     {
@@ -7826,12 +7839,20 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/amc-europe-poland-6da084f825659b4e7d0e.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/amc-europe-romania-576i-6da084f825659b4e7d0e.png": [
       "reports/logo-source-registry.json"
     ],
     "logos/amc-europe-romania.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/amc-europe-spain-6da084f825659b4e7d0e.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/amc-europe-ukraine-6da084f825659b4e7d0e.png": [
       "International-Playlist.m3u",
@@ -9237,6 +9258,10 @@
     "logos/canal-cine-dios.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/canal-hollywood-a2d09ebfe403beee9cc8.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/canal-plus-action-europe-czechia-f9ffc6ff7ad51470b031.png": [
       "International-Playlist.m3u",
@@ -14520,6 +14545,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/magnificent-movies-network.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
     "logos/magyar-mozi-tv-7fab31c3b8.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -17760,6 +17789,30 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/sky-primafila-1-8a768d464f89e1bf4e80.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/sky-primafila-10-8a768d464f89e1bf4e80.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/sky-primafila-16-8a768d464f89e1bf4e80.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/sky-primafila-2-8a768d464f89e1bf4e80.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/sky-primafila-4-8a768d464f89e1bf4e80.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/sky-primafila-5-8a768d464f89e1bf4e80.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/sky-racing-1-77f56672d7.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -18889,6 +18942,10 @@
     "logos/tcm-middle-east-07f82920ace821835ec2.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/tcm-spain-c0aec7177da27944288d.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/tcm-west-bee455e5bdf9888ab9c7.png": [
       "International-Playlist.m3u",
@@ -22474,12 +22531,20 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/amc-europe-poland-6da084f825659b4e7d0e.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/amc-europe-romania-576i-6da084f825659b4e7d0e.png": [
       "reports/logo-source-registry.json"
     ],
     "logos/amc-europe-romania.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/amc-europe-spain-6da084f825659b4e7d0e.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/amc-europe-ukraine-6da084f825659b4e7d0e.png": [
       "International-Playlist.m3u",
@@ -23894,6 +23959,10 @@
     "logos/canal-cine-dios.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/canal-hollywood-a2d09ebfe403beee9cc8.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/canal-plus-action-europe-czechia-f9ffc6ff7ad51470b031.png": [
       "International-Playlist.m3u",
@@ -29198,6 +29267,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/magnificent-movies-network.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
     "logos/magyar-mozi-tv-7fab31c3b8.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -32449,6 +32522,30 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/sky-primafila-1-8a768d464f89e1bf4e80.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/sky-primafila-10-8a768d464f89e1bf4e80.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/sky-primafila-16-8a768d464f89e1bf4e80.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/sky-primafila-2-8a768d464f89e1bf4e80.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/sky-primafila-4-8a768d464f89e1bf4e80.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/sky-primafila-5-8a768d464f89e1bf4e80.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/sky-racing-1-77f56672d7.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -33585,6 +33682,10 @@
     "logos/tcm-middle-east-07f82920ace821835ec2.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/tcm-spain-c0aec7177da27944288d.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
     ],
     "logos/tcm-west-bee455e5bdf9888ab9c7.png": [
       "International-Playlist.m3u",
@@ -37829,7 +37930,6 @@
     "logos/lotus-tv.png",
     "logos/mad.png",
     "logos/magentamusik-360-1080p.png",
-    "logos/magnificent-movies-network.png",
     "logos/makkal-tv.png",
     "logos/max4.png",
     "logos/mbc-drama.png",

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T05:15:53.476204+00:00",
+  "generated_at_utc": "2026-12-19T05:28:12.565010+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -12,11 +12,11 @@
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "4742721a0afcbbf5456d202486174de394f60f97a46c68c9fac7ca308a532e14",
-    "International-Playlist.m3u": "14b9a5d695df66fe3d6cc3e3057e48435112d2a6501aa0defde07bab93f4223d"
+    "International-Playlist.m3u": "a9bfb58fcfdd93e1760e7b75bea84103f854e170d3c7c8c833322d5843c532fd"
   },
   "status_counts": {
-    "needs_review": 5178,
-    "third_party_verified": 1125
+    "needs_review": 5168,
+    "third_party_verified": 1135
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
@@ -24,8 +24,8 @@
       "third_party_verified": 152
     },
     "International-Playlist.m3u": {
-      "needs_review": 3198,
-      "third_party_verified": 973
+      "needs_review": 3188,
+      "third_party_verified": 983
     }
   },
   "entry_count": 6303,
@@ -80441,11 +80441,11 @@
       "channel_name": "AMC Europe Poland (720p)",
       "tvg_id": "AMCEurope.uk@Poland",
       "channel_id": "AMCEurope.uk@Poland",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amc-europe-poland-6da084f825659b4e7d0e.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+      "reason": "IPTV-org exact ID: AMCEurope.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
       "registry_conflict": ""
     },
     {
@@ -80454,11 +80454,11 @@
       "channel_name": "AMC Europe Spain (720p)",
       "tvg_id": "AMCEurope.uk@Spain",
       "channel_id": "AMCEurope.uk@Spain",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amc-europe-spain-6da084f825659b4e7d0e.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+      "reason": "IPTV-org exact ID: AMCEurope.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
       "registry_conflict": ""
     },
     {
@@ -80792,11 +80792,11 @@
       "channel_name": "Canal Hollywood (1080p)",
       "tvg_id": "CanalHollywood.es@SD",
       "channel_id": "CanalHollywood.es@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-hollywood-a2d09ebfe403beee9cc8.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/HWD_logo.svg/960px-HWD_logo.svg.png",
+      "reason": "IPTV-org exact ID: CanalHollywood.es IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/HWD_logo.svg/960px-HWD_logo.svg.png",
       "registry_conflict": ""
     },
     {
@@ -81325,7 +81325,7 @@
       "channel_name": "Magnificent Movies Network",
       "tvg_id": "MagnificentMoviesNetwork.us@SD",
       "channel_id": "MagnificentMoviesNetwork.us@SD",
-      "logo": "logos/magnificent-movies-network.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/magnificent-movies-network.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -81533,11 +81533,11 @@
       "channel_name": "Sky Primafila 1 (1080p)",
       "tvg_id": "SkyPrimafila1.it@SD",
       "channel_id": "SkyPrimafila1.it@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-primafila-1-8a768d464f89e1bf4e80.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/tSH7Jo8.png",
+      "reason": "IPTV-org exact ID: SkyPrimafila1.it IPTV-org public logo dataset Source page: https://i.imgur.com/tSH7Jo8.png",
       "registry_conflict": ""
     },
     {
@@ -81546,11 +81546,11 @@
       "channel_name": "Sky Primafila 2 (1080p)",
       "tvg_id": "SkyPrimafila2.it@SD",
       "channel_id": "SkyPrimafila2.it@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-primafila-2-8a768d464f89e1bf4e80.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/tSH7Jo8.png",
+      "reason": "IPTV-org exact ID: SkyPrimafila2.it IPTV-org public logo dataset Source page: https://i.imgur.com/tSH7Jo8.png",
       "registry_conflict": ""
     },
     {
@@ -81559,11 +81559,11 @@
       "channel_name": "Sky Primafila 4 (1080p)",
       "tvg_id": "SkyPrimafila4.it@SD",
       "channel_id": "SkyPrimafila4.it@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-primafila-4-8a768d464f89e1bf4e80.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/tSH7Jo8.png",
+      "reason": "IPTV-org exact ID: SkyPrimafila4.it IPTV-org public logo dataset Source page: https://i.imgur.com/tSH7Jo8.png",
       "registry_conflict": ""
     },
     {
@@ -81572,11 +81572,11 @@
       "channel_name": "Sky Primafila 5 (1080p)",
       "tvg_id": "SkyPrimafila5.it@SD",
       "channel_id": "SkyPrimafila5.it@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-primafila-5-8a768d464f89e1bf4e80.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/tSH7Jo8.png",
+      "reason": "IPTV-org exact ID: SkyPrimafila5.it IPTV-org public logo dataset Source page: https://i.imgur.com/tSH7Jo8.png",
       "registry_conflict": ""
     },
     {
@@ -81585,11 +81585,11 @@
       "channel_name": "Sky Primafila 10 (1080p)",
       "tvg_id": "SkyPrimafila10.it@SD",
       "channel_id": "SkyPrimafila10.it@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-primafila-10-8a768d464f89e1bf4e80.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/tSH7Jo8.png",
+      "reason": "IPTV-org exact ID: SkyPrimafila10.it IPTV-org public logo dataset Source page: https://i.imgur.com/tSH7Jo8.png",
       "registry_conflict": ""
     },
     {
@@ -81598,11 +81598,11 @@
       "channel_name": "Sky Primafila 16 (1080p)",
       "tvg_id": "SkyPrimafila16.it@SD",
       "channel_id": "SkyPrimafila16.it@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-primafila-16-8a768d464f89e1bf4e80.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/tSH7Jo8.png",
+      "reason": "IPTV-org exact ID: SkyPrimafila16.it IPTV-org public logo dataset Source page: https://i.imgur.com/tSH7Jo8.png",
       "registry_conflict": ""
     },
     {
@@ -81676,11 +81676,11 @@
       "channel_name": "TCM (Spain) (1080p)",
       "tvg_id": "TCM.es@SD",
       "channel_id": "TCM.es@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tcm-spain-c0aec7177da27944288d.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/juCNJxd.png",
+      "reason": "IPTV-org exact ID: TCM.es IPTV-org public logo dataset Source page: https://i.imgur.com/juCNJxd.png",
       "registry_conflict": ""
     },
     {
@@ -81845,7 +81845,7 @@
       "channel_name": "HBO Latin America",
       "tvg_id": "HBOPlusLatinAmerica.us@SD",
       "channel_id": "HBOPlusLatinAmerica.us@SD",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-latin-america-e891377a8e.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -81897,7 +81897,7 @@
       "channel_name": "Rai Movie",
       "tvg_id": "RaiMovie.it@SD",
       "channel_id": "RaiMovie.it@SD",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rai-movie-07dee09914.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
