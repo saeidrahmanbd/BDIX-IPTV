@@ -227,3 +227,4 @@ jobs:
 # Trigger targeted recovery check: [manual-international-discovery] run discovery verification
 # Recovery verification trigger: [manual-international-discovery] after permanent queue restoration
 # [manual-international-discovery] Re-run after logo-independent candidate retention repair (2026-12-08).
+# Owner-requested recheck after correcting the orphan New Backups identity on 2026-12-19.
