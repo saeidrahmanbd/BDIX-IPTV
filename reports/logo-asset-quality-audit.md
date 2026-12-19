@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-19T04:56:55+00:00**
+Generated: **2026-12-19T05:13:12+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **4742721a0afcbbf5456d202486174de394f60f97a46c68c9fac7ca308a532e14**
-- International-Playlist.m3u SHA-256: **4ba4429e8de87f7ae7ca5cf0e3c79e6ebcdcde453ab2c71e13f4706c8df6f082**
+- International-Playlist.m3u SHA-256: **14b9a5d695df66fe3d6cc3e3057e48435112d2a6501aa0defde07bab93f4223d**
 
 ## Summary
 
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **174**
 - Exact-byte duplicate asset clusters: **788**
-- Playlist references whose asset stem differs from the normalized channel name: **2470**
-- Unreferenced image assets immediately inside logos/: **987** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2469**
+- Unreferenced image assets immediately inside logos/: **986** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -2237,6 +2237,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | SensaCine TV x Pluto | verified-sensacine-tv-x-pluto-2ec2049147.png | Germany |
 | International-Playlist.m3u | TV Bozsike Hamburg | tv-bozsike-hamburg-aad2e10d17.png | Germany |
 | International-Playlist.m3u | Volksmusik TV | volksmusik-tv-7b239333b5.png | Germany |
+| International-Playlist.m3u | Finest TV [ ] | finest-tv-a2a7f32059bd91379269.png | Germany |
 | International-Playlist.m3u | Baraza Music TV | baraza-music-tv.png | Greece |
 | International-Playlist.m3u | Baraza TV | baraza-tv-1080p.png | Greece |
 | International-Playlist.m3u | Baraza TV Deep House | baraza-tv-deep-house-720p.png | Greece |
@@ -2385,6 +2386,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Kawanua TV | kawanua-tv-720p-c2ddafde8d.png | Indonesia |
 | International-Playlist.m3u | Lingkar TV | verified-lingkar-tv-4df413ebfc.png | Indonesia |
 | International-Playlist.m3u | Music Information Channel | music-information-channel-720p.png | Indonesia |
+| International-Playlist.m3u | Izzah TV | izzah-tv-e578af7094d088aeb7f1.png | Indonesia |
 | International-Playlist.m3u | AlbKanale Music TV | albkanale-music-tv-hd-1080p.png | International |
 | International-Playlist.m3u | AMusic Channel | amusic-channel-480p-59acbdb4c0.png | International |
 | International-Playlist.m3u | CEACOM TV [ ] | ceacom-tv-0e4b08d706a12de51b6e.png | International |
@@ -2429,10 +2431,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Vox Kongo TV | vox-kongo-tv-0cfd390c7b.png | International |
 | International-Playlist.m3u | ZICO TV | zico-tv-cfebb586da.png | International |
 | International-Playlist.m3u | Hero [ ] | hero-720p-not-24-7.png | International |
-| International-Playlist.m3u | AS3 Sport TV | as3-sport-tv-9b8dc8f78a.png | International |
-| International-Playlist.m3u | BTA TV | bta-tv-720p-4e7cddfa0e.png | International |
-| International-Playlist.m3u | eSports Max TV | esports-max-tv.png | International |
-| International-Playlist.m3u | ShowVen TV | showven-tv-af7e6903a5.png | International |
 | International-Playlist.m3u | Next | verified-next-hd-480p-9c47e33564.png | International |
 | International-Playlist.m3u | 247 Box TV | 247-box-tv-35f4cc5ed3.png | Iran |
 | International-Playlist.m3u | AFN TV | afn-tv.png | Iran |
@@ -2812,16 +2810,18 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Latin Zone TV | latin-zone-tv-us.png | United States |
 | International-Playlist.m3u | Pluto TV Cine Clasico | verified-pluto-tv-cine-clasico-a06dc7e268.png | United States |
 | International-Playlist.m3u | Muz TV Uzbekistan | muz-tv-uzbekistan-218f3c70a9.png | Uzbekistan |
+| International-Playlist.m3u | AS3 Sport TV | as3-sport-tv-9b8dc8f78a.png | Venezuela |
+| International-Playlist.m3u | BTA TV | bta-tv-720p-4e7cddfa0e.png | Venezuela |
+| International-Playlist.m3u | eSports Max TV | esports-max-tv.png | Venezuela |
+| International-Playlist.m3u | ShowVen TV | showven-tv-af7e6903a5.png | Venezuela |
+| International-Playlist.m3u | KandelaTV | verified-kandelatv-480p-90ac12180c.png | Venezuela |
 | International-Playlist.m3u | Tra Vinh TV | verified-tra-vinh-tv-1080p-549e4e27d4.png | Vietnam |
 | International-Playlist.m3u | Vinh Long TV 3 | vinh-long-tv-3-31bea4254b.png | Vietnam |
 | International-Playlist.m3u | ATV USA | atv.png | Review |
-| International-Playlist.m3u | Izzah TV | izzah-tv-e578af7094d088aeb7f1.png | Review |
 | International-Playlist.m3u | Sindh TV | sindh-tv.png | Review |
 | International-Playlist.m3u | Biswa Bangla 24 | biswabangla-24-tv.png | Review |
-| International-Playlist.m3u | KandelaTV | verified-kandelatv-480p-90ac12180c.png | Review |
 | International-Playlist.m3u | BBC World | bbc-world-news.png | Review |
 | International-Playlist.m3u | Vía X Sport | x-sport.png | Review |
-| International-Playlist.m3u | Finest TV [ ] | finest-tv-a2a7f32059bd91379269.png | Review |
 | International-Playlist.m3u | Punjabi TV | punjabi-tv-9b4d7425b3.png | Review |
 | International-Playlist.m3u | Vissa TV | vissa-tv.png | Review |
 | International-Playlist.m3u | Raj Music Telugu | raj-musix-telugu-720p-e8fd0fb178.png | Review |
@@ -3495,7 +3495,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Star Movies Middle East (720p) | star-movies-middle-east-365e6bc34ae927c48567.png | New Channels |
 | International-Playlist.m3u | TCM Middle East (1080p) | tcm-middle-east-07f82920ace821835ec2.png | New Channels |
 | International-Playlist.m3u | Cinemax Asia [ ] | cinemax-asia-hd-1080p.png | New Backups |
-| International-Playlist.m3u | Sony Channel Andes (1080p) | sony-channel-andes-1080p-ed6adfc67d.png | New Backups |
 
 ## Policy
 
