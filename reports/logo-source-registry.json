@@ -6988,5 +6988,10 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/QdFKe21.png",
     "notes": "IPTV-org exact ID: VFilmPremiere.se IPTV-org public logo dataset Source page: https://i.imgur.com/QdFKe21.png"
+  },
+  "IPTV-Playlist.m3u||ANN News|logos/ann-news-bfd337f8ffbbba87a261.png": {
+    "status": "third_party_verified",
+    "source_url": "https://jiotvimages.cdn.jio.com/dare_images/images/annnewssrt.png",
+    "notes": "IPTV-org exact unique channel name: ANNNews.in IPTV-org public logo dataset Source page: https://jiotvimages.cdn.jio.com/dare_images/images/annnewssrt.png"
   }
 }

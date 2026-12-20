@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5742,
-  "all_explicitly_referenced_logo_files": 3141,
-  "runtime_referenced_logo_files": 3139,
-  "playlist_referenced_logo_files": 3052,
+  "logo_image_files": 5743,
+  "all_explicitly_referenced_logo_files": 3142,
+  "runtime_referenced_logo_files": 3140,
+  "playlist_referenced_logo_files": 3043,
   "apparently_unreferenced_by_any_text_file": 2601,
   "apparently_unreferenced_by_runtime_sources": 2603,
   "missing_explicit_logo_targets": [
@@ -8095,6 +8095,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/ann-news-bfd337f8ffbbba87a261.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/antenaplay-events-ba6a10c72b88250698f0.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -9080,7 +9084,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/bounce-xl-a43491785a4b109f2733.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -9642,7 +9645,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/charge-1080p.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -9987,7 +9989,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/circle.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -10139,7 +10140,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/clubbing-tv-uk-0506d64f69.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -10320,7 +10320,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/comet.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -10504,7 +10503,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dark-matter-tv-cea3c35c6e0c40fb3297.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -12356,7 +12354,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/frightflix-720p.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -12473,7 +12470,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/game-show-network-4a432d600ca6496684d9.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -12678,7 +12674,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/great-romance.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -12697,7 +12692,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/grit-xtra-90046628306ca700db13.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -13708,7 +13702,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ion-plus-61b9810e2ed07620833c.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ion-tv-uk.png": [
@@ -15769,7 +15762,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nbclx-6cc129598885bce0c832.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -15778,6 +15770,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nepal-1.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -16695,7 +16688,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/popcorn-central-f5290c33f5.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -16952,7 +16944,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/qwest-tv-jazz-and-beyond-0f7bec4642.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -17260,7 +17251,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/rev-n-action-49fb5573250bfb9d6c65.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -17705,7 +17695,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/shemaroo-bollywood.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -19186,7 +19175,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/the-asylum-27b20bcb486416e63912.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -19195,7 +19183,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/the-graham-norton-show-d8e28cde5a5fc8f7f370.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -19974,7 +19961,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/undercover-boss-global-7ce8104a694626c27241.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -21101,7 +21087,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-star-tamil-television-360p-eca1011501.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -21622,7 +21607,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/wipeout-xtra-bb60e91c54dfa50e4b68.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -21700,7 +21684,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/wu-tang-collection-180efd0d49.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -21747,12 +21730,10 @@
       "reports/logo-source-registry.json"
     ],
     "logos/xite-hits.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/xite-just-chill-be79594b42.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -21763,7 +21744,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/xite-reggae-vibes-1080p-157e5ece5e.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -22856,6 +22836,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/ann-news-bfd337f8ffbbba87a261.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/antenaplay-events-ba6a10c72b88250698f0.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -23848,7 +23832,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/bounce-xl-a43491785a4b109f2733.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -24411,7 +24394,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/charge-1080p.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -24756,7 +24738,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/circle.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -24908,7 +24889,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/clubbing-tv-uk-0506d64f69.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -25091,7 +25071,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/comet.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -25275,7 +25254,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dark-matter-tv-cea3c35c6e0c40fb3297.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -27135,7 +27113,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/frightflix-720p.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -27253,7 +27230,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/game-show-network-4a432d600ca6496684d9.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -27460,7 +27436,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/great-romance.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -27480,7 +27455,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/grit-xtra-90046628306ca700db13.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -28494,7 +28468,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ion-plus-61b9810e2ed07620833c.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ion-tv-uk.png": [
@@ -30561,7 +30534,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nbclx-6cc129598885bce0c832.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -30570,6 +30542,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nepal-1.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -31491,7 +31464,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/popcorn-central-f5290c33f5.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -31749,7 +31721,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/qwest-tv-jazz-and-beyond-0f7bec4642.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -32059,7 +32030,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/rev-n-action-49fb5573250bfb9d6c65.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -32504,7 +32474,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/shemaroo-bollywood.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -33994,7 +33963,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/the-asylum-27b20bcb486416e63912.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -34003,7 +33971,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/the-graham-norton-show-d8e28cde5a5fc8f7f370.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -34784,7 +34751,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/undercover-boss-global-7ce8104a694626c27241.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -35911,7 +35877,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/verified-star-tamil-television-360p-eca1011501.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -36433,7 +36398,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/wipeout-xtra-bb60e91c54dfa50e4b68.png": [
-      "IPTV-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -36511,7 +36475,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/wu-tang-collection-180efd0d49.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -36558,12 +36521,10 @@
       "reports/logo-source-registry.json"
     ],
     "logos/xite-hits.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/xite-just-chill-be79594b42.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -36574,7 +36535,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/xite-reggae-vibes-1080p-157e5ece5e.png": [
-      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
