@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5743,
-  "all_explicitly_referenced_logo_files": 3141,
-  "runtime_referenced_logo_files": 3139,
-  "playlist_referenced_logo_files": 3043,
-  "apparently_unreferenced_by_any_text_file": 2602,
-  "apparently_unreferenced_by_runtime_sources": 2604,
+  "logo_image_files": 5744,
+  "all_explicitly_referenced_logo_files": 3143,
+  "runtime_referenced_logo_files": 3141,
+  "playlist_referenced_logo_files": 3045,
+  "apparently_unreferenced_by_any_text_file": 2601,
+  "apparently_unreferenced_by_runtime_sources": 2603,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -1114,8 +1114,8 @@
     "logos/zee-cinema-hd-1-efd7650d72161d3669a7.svg",
     "logos/zee-cinema-hd-2-efd7650d72161d3669a7.svg"
   ],
-  "exact_duplicate_groups": 789,
-  "exact_duplicate_files": 1486,
+  "exact_duplicate_groups": 790,
+  "exact_duplicate_files": 1487,
   "exact_duplicates": [
     {
       "sha256": "00a4ffa0d7bcad1340e0bf42cd0a5652b04c140a61451be1b63eb7b6bea30e55",
@@ -1808,6 +1808,13 @@
         "logos/international/pluto-tv-kult-comedies.png",
         "logos/pluto-tv-kult-comedies.png",
         "logos/verified-pluto-tv-kult-comedies-2154cfb496.png"
+      ]
+    },
+    {
+      "sha256": "2268f0524a32f16013ac8bfa213d205fbfde3b3dba6f86afac5ccc0c8e7ab177",
+      "files": [
+        "logos/starz-2268f0524a32f16013ac.png",
+        "logos/starz-west-2268f0524a.png"
       ]
     },
     {
@@ -11291,6 +11298,9 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/ebs-musika-720p-cb7d702a48.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/ecovision-a29186221d.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -18545,6 +18555,10 @@
     "logos/start-air-a23adac07c.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/starz-2268f0524a32f16013ac.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/starz-comedy-b4f7a4d16e.png": [
@@ -26036,6 +26050,9 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/ebs-musika-720p-cb7d702a48.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/ecovision-a29186221d.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -33322,6 +33339,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/starz-2268f0524a32f16013ac.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/starz-comedy-b4f7a4d16e.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -36937,7 +36958,6 @@
     "logos/doyel-radio.png",
     "logos/duronto-tv.png",
     "logos/e-vidya-4.png",
-    "logos/ebs-musika-720p-cb7d702a48.png",
     "logos/ekamra-nilach-akra.png",
     "logos/ekushey-tv.png",
     "logos/ellinikos-fm-720p.png",

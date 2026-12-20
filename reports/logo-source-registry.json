@@ -6993,5 +6993,10 @@
     "status": "third_party_verified",
     "source_url": "https://jiotvimages.cdn.jio.com/dare_images/images/annnewssrt.png",
     "notes": "IPTV-org exact unique channel name: ANNNews.in IPTV-org public logo dataset Source page: https://jiotvimages.cdn.jio.com/dare_images/images/annnewssrt.png"
+  },
+  "International-Playlist.m3u|Starz.us@East|Starz (1080p)|logos/starz-2268f0524a32f16013ac.png": {
+    "status": "third_party_verified",
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Starz_2022.svg/960px-Starz_2022.svg.png",
+    "notes": "IPTV-org exact ID: Starz.us IPTV-org public logo dataset Source page: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Starz_2022.svg/960px-Starz_2022.svg.png"
   }
 }

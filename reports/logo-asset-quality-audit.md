@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-20T09:11:33+00:00**
+Generated: **2026-12-20T23:53:15+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **36dd9083efa37c0ea04bf1e1e7bbd8a038677ad54190f3fcca66196485bf9c63**
-- International-Playlist.m3u SHA-256: **c9e9ea038ce14c90ba442387fd58a4399e0826b892b6ff1f6d6241686010abc0**
+- IPTV-Playlist.m3u SHA-256: **b84da59bf8b46a9a342052106bbe1a343e9d12b8bfc92814280dd54dcfa8e09a**
+- International-Playlist.m3u SHA-256: **4814c40245545d3cf529b8846f501c030795ae76598753821d7c9d3868ef79c5**
 
 ## Summary
 
@@ -16,9 +16,9 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **174**
-- Exact-byte duplicate asset clusters: **789**
-- Playlist references whose asset stem differs from the normalized channel name: **2485**
-- Unreferenced image assets immediately inside logos/: **998** (not deleted; other tooling or playlists may use them)
+- Exact-byte duplicate asset clusters: **790**
+- Playlist references whose asset stem differs from the normalized channel name: **2487**
+- Unreferenced image assets immediately inside logos/: **997** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -982,6 +982,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/sport-2-hungary-620b031a4a546ae07880.png, logos/sport2-620b031a4a.png
 - logos/star-movies-2087bb49.png, logos/unused/star-movies-2087bb49.png
 - logos/star-movies-select-37627406.png, logos/unused/star-movies-select-37627406.png
+- logos/starz-2268f0524a32f16013ac.png, logos/starz-west-2268f0524a.png
 - logos/stingray-holiday-hits.png, logos/unused/stingray-holiday-hits-1080p-764177135c.png
 - logos/stingray-pop-adult.png, logos/unused/stingray-pop-adult-1080p-1a61a12a4a.png
 - logos/stingray-today-s-latin-pop-9bd52aa87fdb5f2fc7a2.png, logos/stingray-urban-beat-9bd52aa87f.png
@@ -1602,6 +1603,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Sony Entertainment Television (576p) | verified-sony-entertainment-television-fe9e40a5a2.png | New Channels |
 | IPTV-Playlist.m3u | Star Maa Music (576p) | star-maa-music.png | New Channels |
 | IPTV-Playlist.m3u | Hare Krsna Music (1080p) | hare-krsna-music-83e4fc2956816434150e.png | New Channels |
+| IPTV-Playlist.m3u | News 21 Bangla | news-21-bangla-tv.png | New Channels |
 | IPTV-Playlist.m3u | Abzy Dhakad (480p) | abzy-dhakad-7dca30448c8821ab3ced.png | New Channels |
 | IPTV-Playlist.m3u | Brio TV (576p) | brio-tv-1b13e8a3054610e87bac.png | New Channels |
 | IPTV-Playlist.m3u | EET TV (1080p) [Not 24/7] | eet-tv-1080p-not-24-7-4e718d71b59f4efd09f7.png | New Channels |
@@ -1665,7 +1667,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Goldmines Bollywood (576p) | goldmines-bollywood.png | New Backups |
 | IPTV-Playlist.m3u | Insync (576p) | insync.png | New Backups |
 | IPTV-Playlist.m3u | Isai Aruvi (576p) | isai-aruvi.png | New Backups |
-| IPTV-Playlist.m3u | Maha Punjabi (576p) | maha-punjabi.png | New Backups |
 | IPTV-Playlist.m3u | Movies Now HD (1080p) | movies-now.png | New Backups |
 | IPTV-Playlist.m3u | Movies Now + (1080p) | movies-now-plus-0cafc6cc49572c25cbc8.png | New Backups |
 | IPTV-Playlist.m3u | Movies Now HD (1080p) | movies-now.png | New Backups |
@@ -3461,6 +3462,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Clubland TV (576i) | clubland-tv-576i-2d6f410c0f8b839972c7.png | New Channels |
 | International-Playlist.m3u | CTV (India) (1080p) | ctv-india-962e9951b95522be8f59.png | New Channels |
 | International-Playlist.m3u | Ebony TV by Lionsgate (1080p) [Geo-blocked] | ebony-tv-by-lionsgate-1080p-f90858c31e.png | New Channels |
+| International-Playlist.m3u | EBS Musika (720p) | ebs-musika-720p-cb7d702a48.png | New Channels |
 | International-Playlist.m3u | Farra Play (576p) | farra-play-576p.png | New Channels |
 | International-Playlist.m3u | Film & Arts (1080p) | film-arts-1080p.png | New Channels |
 | International-Playlist.m3u | Film Mania Romania (480p) | film-mania-romania-2d4c70546eef48721541.png | New Channels |
@@ -3504,6 +3506,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Sony Channel (Mexico) (720p) | sony-channel-mexico-61a7ee5a9a86caa329e4.png | New Channels |
 | International-Playlist.m3u | Sony Channel Andes (1080p) | sony-channel-andes-1080p-ed6adfc67d.png | New Channels |
 | International-Playlist.m3u | Star Movies Middle East (720p) | star-movies-middle-east-365e6bc34ae927c48567.png | New Channels |
+| International-Playlist.m3u | Starz (1080p) | starz-2268f0524a32f16013ac.png | New Channels |
 | International-Playlist.m3u | TCM (Spain) (1080p) | tcm-spain-c0aec7177da27944288d.png | New Channels |
 | International-Playlist.m3u | TCM Cinema (720p) | tcm-cinema-db55a418d641b847b4f1.png | New Channels |
 | International-Playlist.m3u | TCM Middle East (1080p) | tcm-middle-east-07f82920ace821835ec2.png | New Channels |
