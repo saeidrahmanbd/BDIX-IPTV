@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T03:44:30.275313+00:00",
+  "generated_at_utc": "2026-12-20T03:47:04.035732+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -12,11 +12,11 @@
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "c6cc24598e4500147d6738f358594ca335d71805bb50cda19c428e021cd6fedd",
-    "International-Playlist.m3u": "7f4771f3b158f9c151e9e657d6924807b955fa497c79530f82532e923264262d"
+    "International-Playlist.m3u": "75c6cfe016c002753f32bdb00d99cbaaea38a98cb4add8143e626b83cc082777"
   },
   "status_counts": {
-    "needs_review": 5171,
-    "third_party_verified": 1137
+    "needs_review": 5162,
+    "third_party_verified": 1146
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
@@ -24,8 +24,8 @@
       "third_party_verified": 153
     },
     "International-Playlist.m3u": {
-      "needs_review": 3192,
-      "third_party_verified": 984
+      "needs_review": 3183,
+      "third_party_verified": 993
     }
   },
   "entry_count": 6308,
@@ -80389,7 +80389,7 @@
       "channel_name": "AMC Latin America (1080p)",
       "tvg_id": "AMCLatinAmerica.us@Panregional",
       "channel_id": "AMCLatinAmerica.us@Panregional",
-      "logo": "logos/international/amc-latin-america-1080p.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/amc-latin-america-1080p.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -80402,11 +80402,11 @@
       "channel_name": "AnimationVideoPhoto WebTV (720p)",
       "tvg_id": "AnimationVideoPhotoWebTV.fr@HD",
       "channel_id": "AnimationVideoPhotoWebTV.fr@HD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/animationvideophoto-webtv-85af7ee683e3b501eac2.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://direct.animationvideophoto.fr/logo/logo-webtv.png",
+      "reason": "IPTV-org exact ID: AnimationVideoPhotoWebTV.fr IPTV-org public logo dataset Source page: https://direct.animationvideophoto.fr/logo/logo-webtv.png",
       "registry_conflict": ""
     },
     {
@@ -80740,11 +80740,11 @@
       "channel_name": "Canal+ Box Office (720p)",
       "tvg_id": "CanalPlusBoxOffice.fr@French",
       "channel_id": "CanalPlusBoxOffice.fr@French",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/canal-plus-box-office-ab63d67e0c67ebd2e133.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/RPZFpcH.png",
+      "reason": "IPTV-org exact ID: CanalPlusBoxOffice.fr IPTV-org public logo dataset Source page: https://i.imgur.com/RPZFpcH.png",
       "registry_conflict": ""
     },
     {
@@ -80766,11 +80766,11 @@
       "channel_name": "Cine+ Emotion (1080p)",
       "tvg_id": "CinePlusEmotion.fr@SD",
       "channel_id": "CinePlusEmotion.fr@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cine-plus-emotion-145a9b0f73054e932606.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://i.imgur.com/upYjPvc.jpeg",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: CinePlusEmotion.fr IPTV-org public logo dataset Source page: https://i.imgur.com/upYjPvc.jpeg",
       "registry_conflict": ""
     },
     {
@@ -80896,7 +80896,7 @@
       "channel_name": "Film & Arts (1080p)",
       "tvg_id": "FilmArts.ar@Panregional",
       "channel_id": "FilmArts.ar@Panregional",
-      "logo": "logos/international/film-arts-1080p.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/film-arts-1080p.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -81585,11 +81585,11 @@
       "channel_name": "Sky Primafila 18 (1080p)",
       "tvg_id": "SkyPrimafila18.it@SD",
       "channel_id": "SkyPrimafila18.it@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-primafila-18-8a768d464f89e1bf4e80.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/tSH7Jo8.png",
+      "reason": "IPTV-org exact ID: SkyPrimafila18.it IPTV-org public logo dataset Source page: https://i.imgur.com/tSH7Jo8.png",
       "registry_conflict": ""
     },
     {
@@ -81676,11 +81676,11 @@
       "channel_name": "TCM Cinema (720p)",
       "tvg_id": "TCMCinema.fr@SD",
       "channel_id": "TCMCinema.fr@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tcm-cinema-db55a418d641b847b4f1.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/fT4XxM6.png",
+      "reason": "IPTV-org exact ID: TCMCinema.fr IPTV-org public logo dataset Source page: https://i.imgur.com/fT4XxM6.png",
       "registry_conflict": ""
     },
     {
@@ -81702,11 +81702,11 @@
       "channel_name": "Tribeca Channel (1080p) [Geo-blocked]",
       "tvg_id": "TribecaChannel.us@SD",
       "channel_id": "TribecaChannel.us@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tribeca-channel-1080p-geo-blocked-db11cc4ccbf843942e8d.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/JCpFAll.png",
+      "reason": "IPTV-org exact ID: TribecaChannel.us IPTV-org public logo dataset Source page: https://i.imgur.com/JCpFAll.png",
       "registry_conflict": ""
     },
     {
@@ -81715,11 +81715,11 @@
       "channel_name": "TV4 Film (720p)",
       "tvg_id": "TV4Film.se@SD",
       "channel_id": "TV4Film.se@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv4-film-c4e6ad842618015189ca.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/TV4_Film_Logo_2023.svg",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: TV4Film.se IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/a/ac/TV4_Film_Logo_2023.svg",
       "registry_conflict": ""
     },
     {
@@ -81767,11 +81767,11 @@
       "channel_name": "V Film Hits (1080p)",
       "tvg_id": "VFilmHits.se@SD",
       "channel_id": "VFilmHits.se@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/v-film-hits-3c077654fa73bb62d2c2.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/ga6EOsb.png",
+      "reason": "IPTV-org exact ID: VFilmHits.se IPTV-org public logo dataset Source page: https://i.imgur.com/ga6EOsb.png",
       "registry_conflict": ""
     },
     {
@@ -81780,11 +81780,11 @@
       "channel_name": "V Film Premiere (540p)",
       "tvg_id": "VFilmPremiere.se@SD",
       "channel_id": "VFilmPremiere.se@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/v-film-premiere-6e52e2ddd738a11f882e.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/QdFKe21.png",
+      "reason": "IPTV-org exact ID: VFilmPremiere.se IPTV-org public logo dataset Source page: https://i.imgur.com/QdFKe21.png",
       "registry_conflict": ""
     },
     {
@@ -81975,7 +81975,7 @@
       "channel_name": "Tamasha",
       "tvg_id": "Tamasha.ir@SD",
       "channel_id": "Tamasha.ir@SD",
-      "logo": "logos/tamasha.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tamasha.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",

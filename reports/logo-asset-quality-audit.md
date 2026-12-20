@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-20T03:41:23+00:00**
+Generated: **2026-12-20T03:46:46+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **c6cc24598e4500147d6738f358594ca335d71805bb50cda19c428e021cd6fedd**
-- International-Playlist.m3u SHA-256: **7f4771f3b158f9c151e9e657d6924807b955fa497c79530f82532e923264262d**
+- International-Playlist.m3u SHA-256: **75c6cfe016c002753f32bdb00d99cbaaea38a98cb4add8143e626b83cc082777**
 
 ## Summary
 
-- Safe repairs applied this run: **0**
+- Safe repairs applied this run: **1**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **174**
 - Exact-byte duplicate asset clusters: **789**
-- Playlist references whose asset stem differs from the normalized channel name: **2477**
+- Playlist references whose asset stem differs from the normalized channel name: **2486**
 - Unreferenced image assets immediately inside logos/: **988** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -25,7 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| animationvideophoto-webtv-85af7ee683e3b501eac2.png | PNG | PNG | 818×525 | 391×251 | downscaled, re-encoded/compressed |
 
 ## Remaining extension mismatches
 
@@ -972,7 +972,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/repaired-star-plus-166000bdde.png, logos/starplus-1080p-a57bfc74af.png, logos/unused/starplus-1080p-a57bfc74af.png
 - logos/rtl-102-5-6840fce10f801947cffb.png, logos/rtl-102-5-tv-6840fce10f.png
 - logos/shemaroo-josh.png, logos/unused/shemaroo-josh-360p-28e43c141a.png
-- logos/sky-primafila-1-8a768d464f89e1bf4e80.png, logos/sky-primafila-10-8a768d464f89e1bf4e80.png, logos/sky-primafila-16-8a768d464f89e1bf4e80.png, logos/sky-primafila-2-8a768d464f89e1bf4e80.png, logos/sky-primafila-4-8a768d464f89e1bf4e80.png, logos/sky-primafila-5-8a768d464f89e1bf4e80.png
+- logos/sky-primafila-1-8a768d464f89e1bf4e80.png, logos/sky-primafila-10-8a768d464f89e1bf4e80.png, logos/sky-primafila-16-8a768d464f89e1bf4e80.png, logos/sky-primafila-18-8a768d464f89e1bf4e80.png, logos/sky-primafila-2-8a768d464f89e1bf4e80.png, logos/sky-primafila-4-8a768d464f89e1bf4e80.png, logos/sky-primafila-5-8a768d464f89e1bf4e80.png
 - logos/sony-channel-andes-1080p-ed6adfc67d.png, logos/unused/sony-channel-andes-1080p-ed6adfc67d.png
 - logos/sony-channel-argentina-61a7ee5a9a86caa329e4.png, logos/sony-channel-brazil-61a7ee5a9a86caa329e4.png, logos/sony-channel-mexico-61a7ee5a9a86caa329e4.png
 - logos/sony-movies-latin-america-576p-bf6439568c.png, logos/unused/sony-movies-latin-america-576p-bf6439568c.png
@@ -3441,6 +3441,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | AMC Europe Poland (720p) | amc-europe-poland-6da084f825659b4e7d0e.png | New Channels |
 | International-Playlist.m3u | AMC Europe Spain (720p) | amc-europe-spain-6da084f825659b4e7d0e.png | New Channels |
 | International-Playlist.m3u | AMC Latin America (1080p) | amc-latin-america-1080p.png | New Channels |
+| International-Playlist.m3u | AnimationVideoPhoto WebTV (720p) | animationvideophoto-webtv-85af7ee683e3b501eac2.png | New Channels |
 | International-Playlist.m3u | ANTENNA China & Hong Kong | antenna-china-and-hong-kong-93e41317519501c62ded.png | New Channels |
 | International-Playlist.m3u | ANTENNA Epics & Legends | antenna-epics-and-legends-806f6875a6ebe05a2cf6.png | New Channels |
 | International-Playlist.m3u | ANTENNA Mafia & Gangsters | antenna-mafia-and-gangsters-418c129dd8f9b0c63fe0.png | New Channels |
@@ -3451,7 +3452,9 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | beIN Movies 4 Family (720p) | bein-movies-4-family-3bcedc6c94cc3fcd2823.png | New Channels |
 | International-Playlist.m3u | Busuioc TV (1080p) | busuioc-tv-22566afff171bef8190a.png | New Channels |
 | International-Playlist.m3u | Canal Hollywood (1080p) | canal-hollywood-a2d09ebfe403beee9cc8.png | New Channels |
+| International-Playlist.m3u | Canal+ Box Office (720p) | canal-plus-box-office-ab63d67e0c67ebd2e133.png | New Channels |
 | International-Playlist.m3u | Celeb TV UK (1080p) | celeb-tv-uk-12cb2a94c10df05c4119.png | New Channels |
+| International-Playlist.m3u | Cine+ Emotion (1080p) | cine-plus-emotion-145a9b0f73054e932606.png | New Channels |
 | International-Playlist.m3u | Cine.Ar (1080p) | cine-ar-08ccac46a968c5f155d2.png | New Channels |
 | International-Playlist.m3u | Cinema 1 (540p) | cinema-1-d29a4b9447337b1c810f.png | New Channels |
 | International-Playlist.m3u | Cinema 2 (540p) | cinema-2-be6b795dabc7517bdb76.png | New Channels |
@@ -3496,13 +3499,19 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Sky Primafila 5 (1080p) | sky-primafila-5-8a768d464f89e1bf4e80.png | New Channels |
 | International-Playlist.m3u | Sky Primafila 10 (1080p) | sky-primafila-10-8a768d464f89e1bf4e80.png | New Channels |
 | International-Playlist.m3u | Sky Primafila 16 (1080p) | sky-primafila-16-8a768d464f89e1bf4e80.png | New Channels |
+| International-Playlist.m3u | Sky Primafila 18 (1080p) | sky-primafila-18-8a768d464f89e1bf4e80.png | New Channels |
 | International-Playlist.m3u | Sony Channel (Argentina) (1080p) | sony-channel-argentina-61a7ee5a9a86caa329e4.png | New Channels |
 | International-Playlist.m3u | Sony Channel (Brazil) (720p) | sony-channel-brazil-61a7ee5a9a86caa329e4.png | New Channels |
 | International-Playlist.m3u | Sony Channel (Mexico) (720p) | sony-channel-mexico-61a7ee5a9a86caa329e4.png | New Channels |
 | International-Playlist.m3u | Sony Channel Andes (1080p) | sony-channel-andes-1080p-ed6adfc67d.png | New Channels |
 | International-Playlist.m3u | Star Movies Middle East (720p) | star-movies-middle-east-365e6bc34ae927c48567.png | New Channels |
 | International-Playlist.m3u | TCM (Spain) (1080p) | tcm-spain-c0aec7177da27944288d.png | New Channels |
+| International-Playlist.m3u | TCM Cinema (720p) | tcm-cinema-db55a418d641b847b4f1.png | New Channels |
 | International-Playlist.m3u | TCM Middle East (1080p) | tcm-middle-east-07f82920ace821835ec2.png | New Channels |
+| International-Playlist.m3u | Tribeca Channel (1080p) [Geo-blocked] | tribeca-channel-1080p-geo-blocked-db11cc4ccbf843942e8d.png | New Channels |
+| International-Playlist.m3u | TV4 Film (720p) | tv4-film-c4e6ad842618015189ca.png | New Channels |
+| International-Playlist.m3u | V Film Hits (1080p) | v-film-hits-3c077654fa73bb62d2c2.png | New Channels |
+| International-Playlist.m3u | V Film Premiere (540p) | v-film-premiere-6e52e2ddd738a11f882e.png | New Channels |
 | International-Playlist.m3u | Cinemax Asia [ ] | cinemax-asia-hd-1080p.png | New Backups |
 
 ## Policy
