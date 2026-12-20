@@ -164,6 +164,12 @@ def is_active_production_run(
     if status not in {"queued", "pending", "in_progress", "waiting"}:
         return False
 
+    # An explicitly requested manual dispatch reserves the serialized writer
+    # slot as soon as GitHub queues it, even before its job rows are indexed.
+    # Push/schedule/workflow_run wrappers must wait for the actual required job.
+    if event == "workflow_dispatch" and status in {"queued", "pending"}:
+        return True
+
     # Queued wrappers do not own the daily slot merely because GitHub created
     # them first. An earlier push may ultimately skip or fail its writer job.
 
