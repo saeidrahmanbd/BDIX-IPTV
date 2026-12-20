@@ -48489,10 +48489,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-20",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
       "consecutive_inconclusive": 0,
-      "last_ok_date": "2026-12-16"
+      "last_ok_date": "2026-12-20"
     },
     "f6660251fc6964ed7f9c820c236027d74f11d09797ea28b8aa133a42d2b39994": {
       "name": "MTV Classic LatAm",
@@ -51911,13 +51911,13 @@
       "tvg_id": "K7KeralamChannel.in@SD",
       "country": "IN",
       "original_group": "Indian Entertainment",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-20",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-19",
+      "last_ok_date": "2026-12-20",
       "last_failure_date": "2026-12-20"
     },
     "103886da3c31d3038c2ce3fb8e42050d0fd2d5477feede9dd87f3c78da7b5772": {
