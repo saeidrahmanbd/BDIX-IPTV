@@ -609,7 +609,10 @@ def prohibited_channel(
 
     resolved_country = channel_country(a, country)
     if iptv_discovery:
-        if is_religious_context(a, name):
+        # Bangladesh is explicitly unrestricted by genre. The religious-content
+        # confirmation gate applies only to Indian/Pakistani discovery, where
+        # religious channels are outside the owner's permitted genre allowlist.
+        if resolved_country in {"IN", "PK"} and is_religious_context(a, name):
             identity_text = " ".join((name, a.get("tvg-name", ""), a.get("tvg-id", ""), a.get("channel-id", ""), a.get("tvg-description", ""), a.get("description", "")))
             if IPTV_NON_ISLAMIC_RELIGIOUS_MARKERS.search(identity_text):
                 return "non-Islamic religious channel is prohibited"
