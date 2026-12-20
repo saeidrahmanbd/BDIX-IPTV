@@ -808,9 +808,9 @@ def probe_mode(playlist, report, baseline, mode):
         f"- Duplicate newly discovered stream entries removed: {counts['duplicate discovery entries removed']}",
         f"- Duplicate primary candidates reclassified as alternate streams: {counts['duplicate primary candidates reclassified as alternate streams']}",
         "- Existing country groups changed by discovery: 0",
-        f"- Logo references localized to authentic repository assets: {counts['logos localized to repository assets']}",
-        f"- Candidates excluded without authentic local logos: {counts['candidates excluded without authentic local logo']}",
-        f"- Candidates retained without authentic local logos (no placeholder used): {counts['candidates retained without authentic local logo']}",
+        f"- Probed entries localized to authentic repository logo assets (including entries later removed): {counts['logos localized to repository assets']}",
+        f"- Probed entries excluded without authentic local logos: {counts['candidates excluded without authentic local logo']}",
+        f"- Probed entries retained without authentic local logos (no placeholder used): {counts['candidates retained without authentic local logo']}",
         "",
         "### Probe results by host",
         *(
