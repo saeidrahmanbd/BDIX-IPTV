@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-20T02:28:48+00:00**
-Source playlist SHA-256: **e97fae29c244bc982ee9a87ab3f7547ecbc2b4cd89c4e4d91b145e07f4fa1238**
+Generated: **2026-12-20T03:41:25+00:00**
+Source playlist SHA-256: **c6cc24598e4500147d6738f358594ca335d71805bb50cda19c428e021cd6fedd**
 
 Status: **PASS**
 
@@ -153,7 +153,7 @@ None.
 - **Zee Sarthak (576p)** — New Channels
 - **Zee Yuva (576p)** — New Channels
 - **Movies Now HD (576p)** — New Channels
-- **Movies Now + (1080p)** — New Backups
+- **Movies Now + (1080p)** — New Channels
 - **Duronto TV (1080p)** — New Backups
 - **7S Music (576p)** — New Backups
 - **All Time Movies (576p)** — New Backups

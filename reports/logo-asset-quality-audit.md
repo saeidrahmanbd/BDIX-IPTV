@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-20T03:23:56+00:00**
+Generated: **2026-12-20T03:41:23+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **c6cc24598e4500147d6738f358594ca335d71805bb50cda19c428e021cd6fedd**
-- International-Playlist.m3u SHA-256: **b7e56d46abd527eee6dcf3ac3bfd486566532095974d43911812bb6c484eb70b**
+- International-Playlist.m3u SHA-256: **7f4771f3b158f9c151e9e657d6924807b955fa497c79530f82532e923264262d**
 
 ## Summary
 
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **174**
 - Exact-byte duplicate asset clusters: **789**
-- Playlist references whose asset stem differs from the normalized channel name: **2475**
-- Unreferenced image assets immediately inside logos/: **989** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2477**
+- Unreferenced image assets immediately inside logos/: **988** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -2046,6 +2046,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | ESPN 2 Argentina | espn-2-latin-america-884126da40.png | Argentina |
 | International-Playlist.m3u | ESPN Argentina | espn.png | Argentina |
 | International-Playlist.m3u | ESPN Premium | espn.png | Argentina |
+| International-Playlist.m3u | Cine Canal | cinecanal-1080p.png | Argentina |
 | International-Playlist.m3u | Folk Klub TV | folk-klub-tv-864bf9645b.png | Australia |
 | International-Playlist.m3u | Red Bull TV AU | red-bull-tv-au-4ec4c704c2.png | Austria |
 | International-Playlist.m3u | Red Bull TV BR | red-bull-tv-br-4ec4c704c2e362eb256f.png | Austria |
@@ -2808,13 +2809,12 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | XITE Summer | xite-celebrates-0178ee79a4.png | United States |
 | International-Playlist.m3u | Pluto TV Cine Clasico | verified-pluto-tv-cine-clasico-a06dc7e268.png | United States |
 | International-Playlist.m3u | Al-Mahdi TV | al-mahdi-tv-0df1ad3872fe2f9c36c9.png | United States |
+| International-Playlist.m3u | Latin Zone TV | latin-zone-tv-us.png | United States |
 | International-Playlist.m3u | Muz TV Uzbekistan | muz-tv-uzbekistan-218f3c70a9.png | Uzbekistan |
 | International-Playlist.m3u | Tra Vinh TV | verified-tra-vinh-tv-1080p-549e4e27d4.png | Vietnam |
 | International-Playlist.m3u | Vinh Long TV 3 | vinh-long-tv-3-31bea4254b.png | Vietnam |
-| International-Playlist.m3u | Cine Canal | cinecanal-1080p.png | Review |
 | International-Playlist.m3u | Boishakhi TV | boishakhi-tv.png | Review |
 | International-Playlist.m3u | K7 Keralam Channel | k7-keralam-channel-46beb3882d21a7547993.png | Review |
-| International-Playlist.m3u | Latin Zone TV | latin-zone-tv-us.png | Review |
 | International-Playlist.m3u | KandelaTV | verified-kandelatv-480p-90ac12180c.png | Review |
 | International-Playlist.m3u | ATV USA | atv.png | Review |
 | International-Playlist.m3u | Sindh TV | sindh-tv.png | Review |
@@ -3440,6 +3440,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Alfa Dramas (720p) | alfa-dramas-22232d2644dc7bf410ad.png | New Channels |
 | International-Playlist.m3u | AMC Europe Poland (720p) | amc-europe-poland-6da084f825659b4e7d0e.png | New Channels |
 | International-Playlist.m3u | AMC Europe Spain (720p) | amc-europe-spain-6da084f825659b4e7d0e.png | New Channels |
+| International-Playlist.m3u | AMC Latin America (1080p) | amc-latin-america-1080p.png | New Channels |
 | International-Playlist.m3u | ANTENNA China & Hong Kong | antenna-china-and-hong-kong-93e41317519501c62ded.png | New Channels |
 | International-Playlist.m3u | ANTENNA Epics & Legends | antenna-epics-and-legends-806f6875a6ebe05a2cf6.png | New Channels |
 | International-Playlist.m3u | ANTENNA Mafia & Gangsters | antenna-mafia-and-gangsters-418c129dd8f9b0c63fe0.png | New Channels |
@@ -3459,6 +3460,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | CTV (India) (1080p) | ctv-india-962e9951b95522be8f59.png | New Channels |
 | International-Playlist.m3u | Ebony TV by Lionsgate (1080p) [Geo-blocked] | ebony-tv-by-lionsgate-1080p-f90858c31e.png | New Channels |
 | International-Playlist.m3u | Farra Play (576p) | farra-play-576p.png | New Channels |
+| International-Playlist.m3u | Film & Arts (1080p) | film-arts-1080p.png | New Channels |
 | International-Playlist.m3u | Film Mania Romania (480p) | film-mania-romania-2d4c70546eef48721541.png | New Channels |
 | International-Playlist.m3u | HBO 2 (Brazil) (720p) | hbo-2-brazil-ce01cee671720b3009e5.png | New Channels |
 | International-Playlist.m3u | HBO 2 Central Europe HD (1080p) [Geo-blocked] | hbo-2-central-europe-hd-1080p-geo-blocked-ffbdb056d7511d30d004.png | New Channels |

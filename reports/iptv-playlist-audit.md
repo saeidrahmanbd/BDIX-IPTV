@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-20T02:28:47.560029+00:00**
-Source playlist SHA-256: **e97fae29c244bc982ee9a87ab3f7547ecbc2b4cd89c4e4d91b145e07f4fa1238**
+Generated: **2026-12-20T03:41:24.579631+00:00**
+Source playlist SHA-256: **c6cc24598e4500147d6738f358594ca335d71805bb50cda19c428e021cd6fedd**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -130,7 +130,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same normalized name: Maasranga TV [maasrangatv.bd] (Backup); Maasranga TV [maasrangatv.bd] (Bangladesh); Maasranga TV [maasrangatv.bd] (Review); Maasranga TV [maasrangatv.bd@sd] (Review); Maasranga TV (1080p) [maasrangatv.bd@sd] (Review)
 - Same normalized name: Mahaa Max [mahaamax.in] (Backup); Mahaa Max [mahaamax.in] (Indian Movies); Mahaa Max (1080p) [mahaamax.in@sd] (Review)
 - Same normalized name: Minimax [custom.minimax] (Kids); Minimax [minimax.pk@sd] (Kids)
-- Same normalized name: Movies Now + (1080p) [moviesnowplus.in@hd] (New Backups); Movies Now + (1080p) [moviesnowplus.in@sd] (Review)
+- Same normalized name: Movies Now + (1080p) [moviesnowplus.in@hd] (New Channels); Movies Now + (1080p) [moviesnowplus.in@sd] (Review)
 - Same normalized name: MY TV [deshitv.bd] (Review); My TV [mytv.bd] (Backup); My TV [mytv.bd] (Bangladesh); My TV [mytv.bd] (Review)
 - Same normalized name: NTV Europe [ntveurope.bd] (Backup); NTV Europe [ntveurope.bd] (Bangladesh); NTV Europe (576p) [ntveurope.bd@sd] (Review)
 - Same normalized name: ON Sports [onsports.vn@hd] (Sports); ON Sports+ [onsportsplus.vn@sd] (Sports)
