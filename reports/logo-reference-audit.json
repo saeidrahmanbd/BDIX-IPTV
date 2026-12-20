@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5743,
-  "all_explicitly_referenced_logo_files": 3142,
-  "runtime_referenced_logo_files": 3140,
+  "all_explicitly_referenced_logo_files": 3141,
+  "runtime_referenced_logo_files": 3139,
   "playlist_referenced_logo_files": 3043,
-  "apparently_unreferenced_by_any_text_file": 2601,
-  "apparently_unreferenced_by_runtime_sources": 2603,
+  "apparently_unreferenced_by_any_text_file": 2602,
+  "apparently_unreferenced_by_runtime_sources": 2604,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -8097,6 +8097,7 @@
     ],
     "logos/ann-news-bfd337f8ffbbba87a261.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/antenaplay-events-ba6a10c72b88250698f0.png": [
@@ -9084,7 +9085,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/bounce-xl-a43491785a4b109f2733.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/box-cinema-8da23c0fe28e1b10db68.png": [
@@ -10503,7 +10503,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dark-matter-tv-cea3c35c6e0c40fb3297.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/darshana-tv.png": [
@@ -12470,7 +12469,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/game-show-network-4a432d600ca6496684d9.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/game-show-network-east-4a432d600ca6496684d9.png": [
@@ -12692,7 +12690,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/grit-xtra-90046628306ca700db13.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/grjngo-western-movies-25eda1bffe.png": [
@@ -13699,9 +13696,6 @@
     "logos/inwonder.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/ion-plus-61b9810e2ed07620833c.png": [
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ion-tv-uk.png": [
@@ -15762,7 +15756,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nbclx-6cc129598885bce0c832.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ndtv-good-times.png": [
@@ -17251,7 +17244,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/rev-n-action-49fb5573250bfb9d6c65.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/revolt.png": [
@@ -19175,7 +19167,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/the-asylum-27b20bcb486416e63912.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/the-film-detective-720p.png": [
@@ -19961,7 +19952,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/undercover-boss-global-7ce8104a694626c27241.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/unidentified.png": [
@@ -21607,7 +21597,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/wipeout-xtra-bb60e91c54dfa50e4b68.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/wipeout-xtra-powered-by-banijay-efac5b764ded281d91b5.png": [
@@ -22838,6 +22827,7 @@
     ],
     "logos/ann-news-bfd337f8ffbbba87a261.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/antenaplay-events-ba6a10c72b88250698f0.png": [
@@ -23832,7 +23822,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/bounce-xl-a43491785a4b109f2733.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/box-cinema-8da23c0fe28e1b10db68.png": [
@@ -25254,7 +25243,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/dark-matter-tv-cea3c35c6e0c40fb3297.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/darshana-tv.png": [
@@ -27230,7 +27218,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/game-show-network-4a432d600ca6496684d9.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/game-show-network-east-4a432d600ca6496684d9.png": [
@@ -27455,7 +27442,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/grit-xtra-90046628306ca700db13.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/grjngo-western-movies-25eda1bffe.png": [
@@ -28465,9 +28451,6 @@
     "logos/inwonder.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/ion-plus-61b9810e2ed07620833c.png": [
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ion-tv-uk.png": [
@@ -30534,7 +30517,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nbclx-6cc129598885bce0c832.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ndtv-good-times.png": [
@@ -32030,7 +32012,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/rev-n-action-49fb5573250bfb9d6c65.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/revolt.png": [
@@ -33963,7 +33944,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/the-asylum-27b20bcb486416e63912.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/the-film-detective-720p.png": [
@@ -34751,7 +34731,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/undercover-boss-global-7ce8104a694626c27241.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/unidentified.png": [
@@ -36398,7 +36377,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/wipeout-xtra-bb60e91c54dfa50e4b68.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/wipeout-xtra-powered-by-banijay-efac5b764ded281d91b5.png": [
@@ -37992,6 +37970,7 @@
     "logos/international/zona-music-tv-1080p.png",
     "logos/international/zuraca-tv-720p.png",
     "logos/introuble-1080p.png",
+    "logos/ion-plus-61b9810e2ed07620833c.png",
     "logos/isaac-tv.png",
     "logos/ishtar-tv-sd-1080p.png",
     "logos/jalsha-movies-hd.png",
