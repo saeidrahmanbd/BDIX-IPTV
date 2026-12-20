@@ -1527,7 +1527,11 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                         channel_identity_keys(backup_minimax, "Minimax (Pakistan) (360p)"))
 
     def test_orphan_new_backup_moves_to_new_channels_and_backup_only_does_not_represent(self):
-        from discover_bd_in_new_queues import normalize_existing_queue_roles
+        from discover_bd_in_new_queues import channel_identity_keys, normalize_existing_queue_roles
+
+        movies_now = channel_identity_keys({"tvg-id": "MoviesNow.in"}, "Movies Now HD")
+        movies_now_plus = channel_identity_keys({"tvg-id": "MoviesNowPlus.in"}, "Movies Now + (1080p)")
+        self.assertFalse(movies_now & movies_now_plus, "A meaningful plus suffix must distinguish Movies Now+ from Movies Now.")
 
         fixture = "\n".join([
             "#EXTM3U",

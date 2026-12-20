@@ -431,6 +431,8 @@ def channel_identity_keys(a: dict[str, str], name: str) -> set[str]:
     clean = re.sub(r"\([^)]*\)|\[[^]]*\]", " ", str(name or ""))
     clean = re.sub(r"\b(?:\d{3,4}p|uhd|fhd|hd|sd|4k|hdr)\b", " ", clean, flags=re.I)
     clean = re.sub(r"\b(?:india|indian|bangladesh|pakistan|pakistani)\s*$", "", clean, flags=re.I)
+    # Preserve a meaningful plus suffix in brand/channel names (e.g. Movies Now+).
+    clean = clean.replace("+", " plus ")
     normalized = norm_name(clean)
     # Owner-confirmed same-feed aliases must share a channel identity so a
     # source changing its URL/hostname cannot reintroduce the duplicate.
@@ -864,7 +866,7 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
                 block[0] = set_group_title(block[0], "New Channels")
                 moved_to_channels.append(name)
                 kept_new_channel_keys.update(keys)
-        kept.extend(block)
+        kept.append(block)
 
     # Reclassified rows must remain in contiguous queue blocks. Preserve the
     # relative order of non-queue rows and entries within each queue.
@@ -883,7 +885,7 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
     remaining_blocks = [block for block in queue_tail if block_group(block) not in {"new channels", "new backup", "new backups"}]
     kept = prefix_blocks + channel_blocks + backup_blocks + remaining_blocks
 
-    result = "\\n".join(prefix + [line for block in kept for line in block]).rstrip() + "\\n"
+    result = "\n".join(prefix + [line for block in kept for line in block]).rstrip() + "\n"
     return result, moved_to_channels, moved_to_backups, removed_duplicates
 def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
     """Purge queue rows outside the new BD/IN/PK country and genre policy."""
