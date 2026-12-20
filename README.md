@@ -48,28 +48,28 @@ Automatically generated from the current playlist files and latest published rep
 
 | Metric | Master Playlist | International Playlist |
 |---|---:|---:|
-| Playlist entries / stream rows | 2,132 | 4,171 |
-| Primary entries (excluding queues) | 986 | 2,355 |
-| Backup | 454 | 506 |
-| Review | 520 | 1,188 |
-| New Channels | 115 | 104 |
-| New Backups | 57 | 18 |
+| Playlist entries / stream rows | 2,132 | 4,164 |
+| Primary entries (excluding queues) | 986 | 2,345 |
+| Backup | 454 | 500 |
+| Review | 520 | 1,197 |
+| New Channels | 114 | 104 |
+| New Backups | 58 | 18 |
 
 ### Master Playlist EPG & quality snapshot
 
 | Metric | Latest reported value |
 |---|---:|
-| Channel IDs audited | 999 |
-| IDs with EPG mapping | 535/999 (53.6%) |
-| IDs with current/future programmes | 492/999 (49.2%) |
+| Channel IDs audited | 986 |
+| IDs with EPG mapping | 529/986 (53.7%) |
+| IDs with current/future programmes | 481/986 (48.8%) |
 | Local logo coverage | 98.2% |
 | Streams health-tested | 2132 |
-| Stream health failures | 595 |
+| Stream health failures | 607 |
 | Pre-publish quality gate | PASS |
 | EPG publish freshness | PASS |
-| EPG report generated | 18 Dec 2026, 17:39 UTC |
-| EPG freshness checked | 18 Dec 2026, 17:39 UTC |
-| Update report generated | 19 Dec 2026, 02:51 UTC |
+| EPG report generated | 20 Dec 2026, 01:09 UTC |
+| EPG freshness checked | 20 Dec 2026, 01:09 UTC |
+| Update report generated | 20 Dec 2026, 02:32 UTC |
 
 [Update Report](reports/Update%20Report.md) · [EPG Coverage & Mapping](reports/epg-coverage.md) · [EPG Publish Freshness](reports/epg-publish-freshness.md) · [Stream Health](reports/stream-health.md)
 
