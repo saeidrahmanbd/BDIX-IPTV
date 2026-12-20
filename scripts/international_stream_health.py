@@ -14,6 +14,7 @@ import unicodedata
 from collections import Counter, defaultdict
 
 import reorganize_international_playlist as international_policy
+from stream_url_identity import stream_endpoint_family_key
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -25,6 +26,7 @@ PLAYLIST = Path("International-Playlist.m3u")
 MASTER_PLAYLIST = Path("IPTV-Playlist.m3u")
 HISTORY = Path("reports/international-stream-health-history.json")
 REPORT = Path("reports/international-stream-health.md")
+RETIRED_ENDPOINTS_FILE = Path("config/discovery-retired-endpoints.json")
 REVIEW = "Review"
 FAILURE_LIMIT = 3
 INCONCLUSIVE_REVIEW_LIMIT = 3
@@ -286,6 +288,27 @@ def load_history():
         "removed": x.get("removed", []) if isinstance(x, dict) and isinstance(x.get("removed"), list) else [],
     }
 
+
+def sync_retired_endpoint_families(history, path=None):
+    """Publish SHA-256 endpoint-family tombstones for discovery to exclude.
+
+    Only hashes are stored: signed URLs, credentials and query strings never
+    enter the shared retirement registry.
+    """
+    target = Path(path) if path is not None else RETIRED_ENDPOINTS_FILE
+    target.parent.mkdir(parents=True, exist_ok=True)
+    if target.is_file():
+        data = json.loads(target.read_text(encoding="utf-8"))
+    else:
+        data = {"version": 1, "description": "Endpoint-family hashes retired by International stream health; manual review is required to clear a tombstone.", "endpoint_keys": []}
+    hashes = set(data.get("endpoint_family_sha256", []))
+    for record in history.get("removed", []):
+        value = record.get("endpoint_family_sha256")
+        if isinstance(value, str) and re.fullmatch(r"[0-9a-f]{64}", value):
+            hashes.add(value)
+    data["endpoint_family_sha256"] = sorted(hashes)
+    target.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    return len(hashes)
 
 def validate_metadata_preservation(before_text, after_text, removed_urls):
     """Ensure health automation changes grouping only, never channel metadata."""
@@ -752,6 +775,7 @@ def apply_results(text, results, history, check_date, protected_master_urls=None
                 "name": name, "tvg_id": rec.get("tvg_id", ""),
                 "original_group": rec.get("original_group", ""),
                 "removed_date": check_date, "consecutive_failures": rec["consecutive_failures"],
+                "endpoint_family_sha256": hashlib.sha256(stream_endpoint_family_key(url).encode("utf-8")).hexdigest(),
             })
             events.append(event)
             continue
@@ -1138,6 +1162,7 @@ def main():
     validate_probe_batch(results)
     generated = datetime.now(timezone.utc).isoformat(timespec="seconds")
     updated, history, events = apply_results(text, results, load_history(), check_date)
+    retired_endpoint_hashes = sync_retired_endpoint_families(history)
     final_playlist_sha256 = hashlib.sha256(updated.encode("utf-8")).hexdigest()
     report = build_report(events, history, check_date, generated, len(blocks), final_playlist_sha256)
     accounting = validate_recovery_accounting(text, updated, events, report)
