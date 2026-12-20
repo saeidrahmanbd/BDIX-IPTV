@@ -547,36 +547,52 @@ def _own_country_claims(a: dict[str, str]) -> set[str]:
     return claims
 
 
-def url_identity_index(entries) -> dict[str, set[str]]:
-    """Map each exact stream URL to the country claims of every copy that carries one.
+def url_identity_index(entries) -> dict[str, dict[str, set[str]]]:
+    """Map each exact stream URL to its identity-bearing copies.
 
-    A URL with conflicting claims (two countries, or an ambiguous record with
-    two different ID suffixes) is poisoned with the sentinel "CONFLICT" so it
-    can never corroborate anything.
+    For each URL the index keeps the country claims (``countries``) and the
+    normalized display names (``names``) of every copy that carries its own
+    channel-level country claim. A URL whose copies conflict (two countries,
+    or an ambiguous record with two ID suffixes) is poisoned with the sentinel
+    "CONFLICT" in ``countries`` so it can corroborate nothing.
     """
-    index: dict[str, set[str]] = {}
-    for a, _name, url in entries:
+    index: dict[str, dict[str, set[str]]] = {}
+    for a, name, url in entries:
         key = stream_url_key(url)
         if not key:
             continue
         claims = _own_country_claims(a)
+        if not claims:
+            continue
+        entry = index.setdefault(key, {"countries": set(), "names": set()})
         if len(claims) > 1:
-            index.setdefault(key, set()).add("CONFLICT")
-        elif claims:
-            index.setdefault(key, set()).update(claims)
+            entry["countries"].add("CONFLICT")
+        else:
+            entry["countries"].update(claims)
+        entry["names"].add(norm(name))
     return index
 
 
-def with_url_corroboration(a: dict[str, str], url: str, index: dict[str, set[str]]) -> dict[str, str]:
-    """Return a copy of ``a`` that carries the stream's country when every identity-bearing copy agrees.
+def with_url_corroboration(a: dict[str, str], name: str, url: str, index) -> dict[str, str]:
+    """Return a copy of ``a`` that carries the stream's country only under two exact signals.
 
-    Exact stream URL identity only; names are never matched. A record that
-    already has its own channel-level claim is returned without any inferred
-    country. Any value of the internal key supplied by the source is discarded.
+    Both must hold: the stream URL is identical to an identity-bearing copy,
+    and that copy's normalized display name is identical to this record's.
+    Every identity-bearing copy of the URL must agree on one country. Names
+    are a required second condition, never sufficient on their own. A record
+    with its own country claim is returned without any inferred country, and
+    any value of the internal key supplied by the source is discarded.
     """
     record = {k: v for k, v in a.items() if k != URL_CORROBORATED_COUNTRY_KEY}
     if _own_country_claims(record):
         return record
+    entry = index.get(stream_url_key(url))
+    if not entry:
+        return record
+    countries = entry["countries"]
+    if len(countries) == 1 and "CONFLICT" not in countries and norm(name) in entry["names"]:
+        record[URL_CORROBORATED_COUNTRY_KEY] = next(iter(countries))
+    return record
     claims = index.get(stream_url_key(url), set())
     if len(claims) == 1 and "CONFLICT" not in claims:
         record[URL_CORROBORATED_COUNTRY_KEY] = next(iter(claims))
@@ -1166,8 +1182,9 @@ def main() -> int:
     source_order = {source: index for index, (_, source) in enumerate(SOURCES)}
     fetched_sources.sort(key=lambda item: source_order[item[1]])
     # Exact stream-URL identity across all successfully fetched feeds. A copy
-    # with no channel-level country inherits it only when every identity-bearing
-    # copy of the same URL agrees. Names are never matched.
+    # with no channel-level country inherits it only when the same URL has an
+    # identity-bearing copy with the same normalized name and no conflicting
+    # country. A name match is a required second condition, never sufficient alone.
     url_index = url_identity_index(
         (a, name, url)
         for _, _, source_entries, fetch_error in fetched_sources if not fetch_error
@@ -1183,7 +1200,7 @@ def main() -> int:
         for a, name, url in source_entries:
             key = stream_url_key(url)
             endpoint_family = stream_endpoint_family_key(url)
-            record = with_url_corroboration(a, url, url_index)
+            record = with_url_corroboration(a, name, url, url_index)
             normalized, reason = evaluate(source_country, record, name, url)
             if normalized is not None and key not in seen_source_urls and endpoint_family not in seen_endpoint_families:
                 resolved_country = channel_country(normalized, source_country if source_country in COUNTRY_CODE else None)
@@ -1276,7 +1293,7 @@ def main() -> int:
         "- Automated stream probes remain mandatory. Verified streams are distinguished from inconclusive responses; manual playback review remains the owner's final decision.",
         "- **Country feeds are primary; supplemental region/language feeds are candidate discovery indexes only. Every supplemental candidate must independently resolve to BD, IN or PK from channel ID or tvg-country.**",
         "- Bangladesh channels of all genres are eligible; religious channels must be positively verified as Islamic. Indian and Pakistani candidates must meet the existing positive genre gate and exclusions; no prohibited category is relaxed.",
-        "- Country comes only from channel-level evidence: a channel ID suffix, the channel's own tvg-country, or an identical stream URL whose every identity-bearing copy agrees. Feed labels, diaspora status and language never establish or override country.",
+        "- Country comes only from channel-level evidence: a channel ID suffix, the channel's own tvg-country, or an identical stream URL whose normalized name also matches and whose identity-bearing copies agree. Feed labels, diaspora status and language never establish or override country.",
         "- Existing primary, Backup and Review rows are preserved byte-for-byte; only policy-invalid rows in New Channels/New Backups are removed. Identity-only conflicts remain visible for manual inspection.",
 
         "- Existing playlist EXTINF/URL blocks, group assignments, channel numbers and relative order are preserved byte-for-byte.",

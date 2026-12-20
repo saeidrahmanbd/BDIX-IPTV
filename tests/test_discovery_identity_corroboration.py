@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import discover_bd_in_new_queues as discovery  # noqa: E402
 
 URL = "https://example.org/live/stream.m3u8"
+NAME = "Alpha"
 
 
 def ev(country, attrs, name, url=URL):
@@ -118,29 +119,37 @@ class StreamLevelCorroborationTests(unittest.TestCase):
 
     def test_identical_url_with_unanimous_identity_inherits_country(self):
         bare = {"tvg-genre": "Entertainment"}
-        index = self.index_for(({"tvg-id": "AlphaTV.bd"}, "Alpha", URL), (bare, "Alpha copy", URL))
-        record = discovery.with_url_corroboration(bare, URL, index)
-        result, reason = ev("India", record, "Alpha copy")
+        index = self.index_for(({"tvg-id": "AlphaTV.bd"}, "Alpha", URL), (bare, "Alpha", URL))
+        record = discovery.with_url_corroboration(bare, NAME, URL, index)
+        result, reason = ev("India", record, "Alpha")
         self.assertIsNotNone(result, reason)
         self.assertEqual(discovery.channel_country(result), "BD")
+
+    def test_identical_url_but_different_name_does_not_inherit_country(self):
+        # Exact URL alone is not enough: the display name must also match.
+        bare = {"tvg-genre": "Entertainment"}
+        index = self.index_for(({"tvg-id": "AlphaTV.bd"}, "Alpha", URL))
+        record = discovery.with_url_corroboration(bare, "Zylo Alpha", URL, index)
+        self.assertNotIn(discovery.URL_CORROBORATED_COUNTRY_KEY, record)
+        self.assertIsNone(discovery.channel_country(record))
 
     def test_conflicting_identity_on_the_same_url_blocks_inheritance(self):
         bare = {"tvg-genre": "Entertainment"}
         index = self.index_for(({"tvg-id": "AlphaTV.bd"}, "A", URL), ({"tvg-id": "AlphaTV.in"}, "A", URL), (bare, "A copy", URL))
-        record = discovery.with_url_corroboration(bare, URL, index)
+        record = discovery.with_url_corroboration(bare, NAME, URL, index)
         self.assertIsNone(discovery.channel_country(record))
 
     def test_ambiguous_copy_poisons_the_url(self):
         bare = {"tvg-genre": "Entertainment"}
         ambiguous = {"tvg-id": "AlphaTV.bd", "channel-id": "AlphaTV.in"}
         index = self.index_for((self.bd, "A", URL), (ambiguous, "A", URL), (bare, "A copy", URL))
-        record = discovery.with_url_corroboration(bare, URL, index)
+        record = discovery.with_url_corroboration(bare, NAME, URL, index)
         self.assertIsNone(discovery.channel_country(record))
 
     def test_foreign_identity_on_the_same_url_is_inherited_and_rejected(self):
         bare = {"tvg-genre": "Entertainment"}
         index = self.index_for(({"tvg-id": "AlphaTV.ca"}, "A", URL), (bare, "A copy", URL))
-        record = discovery.with_url_corroboration(bare, URL, index)
+        record = discovery.with_url_corroboration(bare, NAME, URL, index)
         result, reason = ev("India", record, "A copy")
         self.assertIsNone(result)
         self.assertIn("outside", reason)
@@ -148,33 +157,33 @@ class StreamLevelCorroborationTests(unittest.TestCase):
     def test_record_with_its_own_claim_is_never_overridden(self):
         own_foreign = {"tvg-country": "CA", "tvg-genre": "Entertainment"}
         index = self.index_for((self.bd, "A", URL), (own_foreign, "A copy", URL))
-        record = discovery.with_url_corroboration(own_foreign, URL, index)
+        record = discovery.with_url_corroboration(own_foreign, NAME, URL, index)
         self.assertNotIn(discovery.URL_CORROBORATED_COUNTRY_KEY, record)
         self.assertEqual(discovery.channel_country(record), "CA")
 
     def test_ambiguous_own_ids_are_not_rescued_by_another_copy(self):
         ambiguous = {"tvg-id": "AlphaTV.bd", "channel-id": "AlphaTV.in"}
         index = self.index_for((self.bd, "A", URL))
-        record = discovery.with_url_corroboration(ambiguous, URL, index)
+        record = discovery.with_url_corroboration(ambiguous, NAME, URL, index)
         self.assertNotIn(discovery.URL_CORROBORATED_COUNTRY_KEY, record)
         self.assertIsNone(discovery.channel_country(record))
 
     def test_source_supplied_internal_key_is_discarded(self):
         spoofed = {discovery.URL_CORROBORATED_COUNTRY_KEY: "BD", "tvg-genre": "Entertainment"}
-        record = discovery.with_url_corroboration(spoofed, "https://elsewhere.example/x.m3u8", {})
+        record = discovery.with_url_corroboration(spoofed, NAME, "https://elsewhere.example/x.m3u8", {})
         self.assertNotIn(discovery.URL_CORROBORATED_COUNTRY_KEY, record)
         self.assertIsNone(discovery.channel_country(record))
 
     def test_different_url_with_the_same_name_is_not_corroboration(self):
         bare = {"tvg-genre": "Entertainment"}
         index = self.index_for((self.bd, "Alpha", "https://other.example/alpha.m3u8"))
-        record = discovery.with_url_corroboration(bare, URL, index)
+        record = discovery.with_url_corroboration(bare, NAME, URL, index)
         self.assertIsNone(discovery.channel_country(record))
 
     def test_corroborated_key_is_not_written_into_the_queue_row(self):
         bare = {"tvg-genre": "Entertainment"}
         index = self.index_for((self.bd, "Alpha", URL))
-        record = discovery.with_url_corroboration(bare, URL, index)
+        record = discovery.with_url_corroboration(bare, NAME, URL, index)
         row = discovery.extinf(record, "Alpha", "New Channels", "Bangladesh")
         self.assertNotIn("_url-corroborated-country", row)
         self.assertIn('tvg-country="BD"', row)
@@ -189,7 +198,7 @@ class MainUsesCorroborationContractTests(unittest.TestCase):
     def test_main_builds_the_url_index_and_corroborates_before_evaluate(self):
         text = (ROOT / "scripts" / "discover_bd_in_new_queues.py").read_text(encoding="utf-8")
         self.assertIn("url_index = url_identity_index(", text)
-        self.assertIn("record = with_url_corroboration(a, url, url_index)", text)
+        self.assertIn("record = with_url_corroboration(a, name, url, url_index)", text)
         self.assertIn("normalized, reason = evaluate(source_country, record, name, url)", text)
 
 
