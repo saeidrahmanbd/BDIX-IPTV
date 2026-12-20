@@ -1531,12 +1531,12 @@ class DiscoveryRunValidationTests(unittest.TestCase):
 
         fixture = "\n".join([
             "#EXTM3U",
+            '#EXTINF:-1 tvg-id="BackupOnly.in" tvg-name="Backup Only" group-title="Backup",Backup Only',
+            "https://example.org/backup-only-primary.m3u8",
             '#EXTINF:-1 tvg-id="MoviesNow.in" tvg-name="Movies Now HD" group-title="New Channels",Movies Now HD',
             "https://example.org/movies-now.m3u8",
             '#EXTINF:-1 tvg-id="MoviesNowPlus.in" tvg-name="Movies Now + (1080p)" group-title="New Backups",Movies Now + (1080p)',
             "https://example.org/movies-now-plus.m3u8",
-            '#EXTINF:-1 tvg-id="BackupOnly.in" tvg-name="Backup Only" group-title="Backup",Backup Only',
-            "https://example.org/backup-only-primary.m3u8",
             '#EXTINF:-1 tvg-id="BackupOnly.in" tvg-name="Backup Only (720p)" group-title="New Backups",Backup Only (720p)',
             "https://example.org/backup-only-alt.m3u8",
         ]) + "\n"
