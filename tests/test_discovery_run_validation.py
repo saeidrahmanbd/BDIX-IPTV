@@ -22,6 +22,23 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         current = [before[0], before[2], before[1], before[3], before[4]]
         self.assertTrue(baseline_entries_preserved(before, current))
 
+    def test_reclassified_intake_queue_row_does_not_become_protected(self):
+        from validate_discovery_run import baseline_entries_preserved
+
+        before = [
+            {"group": "Bangladesh", "extinf": "A", "url": "https://x/a", "block": ("A", "https://x/a")},
+            {"group": "New Backups", "extinf": "B", "url": "https://x/b", "block": ("B", "https://x/b")},
+            {"group": "Backup", "extinf": "C", "url": "https://x/c", "block": ("C", "https://x/c")},
+            {"group": "Review", "extinf": "D", "url": "https://x/d", "block": ("D", "https://x/d")},
+        ]
+        current = [
+            before[0],
+            {"group": "Review", "extinf": "B with hold metadata", "url": "https://x/b", "block": ("B with hold metadata", "https://x/b")},
+            before[2],
+            before[3],
+        ]
+        self.assertTrue(baseline_entries_preserved(before, current))
+
     def test_owner_curated_row_mutation_still_blocks_discovery(self):
         from validate_discovery_run import baseline_entries_preserved
 
