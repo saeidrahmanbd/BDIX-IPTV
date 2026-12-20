@@ -182,3 +182,26 @@ The owner explicitly authorized this one-time curation of the current `IPTV-Play
 - The religious entries promoted or touched in this curation (Channel WIN, FGN Channel and Amozhgary TV) have positive Islamic programming evidence. Salam Bangla is verified as an Islamic channel and remains in `Religious` with its primary channel number. Non-Islamic religious channels remain prohibited; uncertain religious identities must stay out of the primary `Religious` group pending verification.
 
 The exact URL and group migrations are allowlisted in `scripts/restore_protected_review.py` and enforced by `scripts/protect_main_playlist.py`. The exception is limited to the exact identities and URLs above; future discoveries remain subject to the current owner eligibility policy.
+
+
+## Owner clarification — IPTV discovery allowlist and manual queues (2026-12-20)
+
+This is the current authoritative policy for new candidates in `IPTV-Playlist.m3u`
+and supersedes older conflicting descriptions above.
+
+- **Bangladesh:** all positively identified live-TV genres are eligible, including
+  news, sports, kids, religious and documentary channels. Do not apply India/Pakistan
+  genre exclusions or the Indian/Pakistani religious confirmation gate to Bangladesh.
+  Existing source, identity, URL and stream-quality safeguards remain active.
+- **India and Pakistan:** only positively verified, dedicated Movies, Music and
+  Entertainment channels are eligible. Reject News, Sports, Kids, Religious,
+  Education/Knowledge, Business/Finance, Farming/Agriculture, Documentary/Wildlife,
+  Lifestyle/Fashion, Adult and all other non-allowlisted or ambiguous genres.
+- **All other countries:** reject from automatic IPTV discovery. Regional/language
+  feeds are candidate indexes only and cannot establish country.
+- **Destinations:** first-time channel identities go only to `New Channels`;
+  alternate streams for already represented identities go only to `New Backups`.
+  Never auto-promote either queue. Newly discovered eligible candidates do not go
+  to `Review`; preserve existing `Review` entries and order.
+- Preserve existing primary, `Backup` and `Review` rows and every existing stream
+  URL. The owner manually tests queue candidates and decides any later promotion.
