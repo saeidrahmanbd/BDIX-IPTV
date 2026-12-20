@@ -431,6 +431,8 @@ def channel_identity_keys(a: dict[str, str], name: str) -> set[str]:
     clean = re.sub(r"\([^)]*\)|\[[^]]*\]", " ", str(name or ""))
     clean = re.sub(r"\b(?:\d{3,4}p|uhd|fhd|hd|sd|4k|hdr)\b", " ", clean, flags=re.I)
     clean = re.sub(r"\b(?:india|indian|bangladesh|pakistan|pakistani)\s*$", "", clean, flags=re.I)
+    # Preserve a meaningful plus suffix in brand/channel names (e.g. Movies Now+).
+    clean = clean.replace("+", " plus ")
     normalized = norm_name(clean)
     # Owner-confirmed same-feed aliases must share a channel identity so a
     # source changing its URL/hostname cannot reintroduce the duplicate.
