@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-19T07:58:49+00:00**
-Source playlist SHA-256: **8bca9ef2e5e6d7867261132223a71810507f3686f119d59fdfd5dc80756c5fd7**
+Generated: **2026-12-20T00:17:46+00:00**
+Source playlist SHA-256: **e97fae29c244bc982ee9a87ab3f7547ecbc2b4cd89c4e4d91b145e07f4fa1238**
 
 Status: **PASS**
 
@@ -28,9 +28,9 @@ Status: **PASS**
 - Active rows with incomplete required metadata: **2**
 - tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **432**
-- Raw resolution/geoblock name tags: **330**
+- Raw resolution/geoblock name tags: **328**
 - Missing logos in active groups: **2**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **36**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **37**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
@@ -59,9 +59,9 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 - active entries with incomplete identity/country/logo metadata: 2
 - entries missing tvg-language: 432
-- raw resolution/geoblock tags in channel names: 330
+- raw resolution/geoblock tags in channel names: 328
 - missing logos: 2
-- New queue candidates pending owner review: 70
+- New queue candidates pending owner review: 71
 
 ## Review-queue logo gaps
 
@@ -102,6 +102,7 @@ These entries have no verified local logo available yet. They remain in the revi
 - **SR MUSIC**
 - **tharun movies**
 - **Alien Nation by DUST**
+- **Bollywood 4U**
 - **Colors Gujarati (1080p)**
 
 ## Metadata conflicts
@@ -126,7 +127,6 @@ None.
 - **Hare Krsna Music (1080p)** — New Channels
 - **Abzy Dhakad (480p)** — New Channels
 - **Brio TV (576p)** — New Channels
-- **Dabangg (576p)** — New Channels
 - **Enterr 10 Rangeela (1080p)** — New Channels
 - **Epic Parivar (576p)** — New Channels
 - **Filamchi Bhojpuri (1080p)** — New Channels
@@ -138,7 +138,6 @@ None.
 - **Nakshatra Digital TV (576p)** — New Channels
 - **One TV (720p)** — New Channels
 - **&prive HD (1080p)** — New Channels
-- **Punjabi Beats HD (720p)** — New Channels
 - **RS Bharat (576p)** — New Channels
 - **Sidharth Gold (576p)** — New Channels
 - **Sidharth TV (576p)** — New Channels
@@ -154,7 +153,7 @@ None.
 - **Zee Sarthak (576p)** — New Channels
 - **Zee Yuva (576p)** — New Channels
 - **Movies Now HD (576p)** — New Channels
-- **Movies Now + (1080p)** — New Channels
+- **Movies Now + (1080p)** — New Backups
 - **Duronto TV (1080p)** — New Backups
 - **7S Music (576p)** — New Backups
 - **All Time Movies (576p)** — New Backups
@@ -484,6 +483,7 @@ None.
 - SR MUSIC country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
 - tharun movies country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
 - Alien Nation by DUST country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Bollywood 4U country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
 - Bounce XL country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
 - Charge! country not verified as BD/IN (name matches a known International/foreign channel)
 - Circle country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)

@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-19T07:58:47.993254+00:00**
-Source playlist SHA-256: **8bca9ef2e5e6d7867261132223a71810507f3686f119d59fdfd5dc80756c5fd7**
+Generated: **2026-12-20T00:17:45.353434+00:00**
+Source playlist SHA-256: **e97fae29c244bc982ee9a87ab3f7547ecbc2b4cd89c4e4d91b145e07f4fa1238**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -14,12 +14,12 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **2**
 - Cross-queue same-ID name variants (review): **27**
-- Cross-queue normalized-name/different-ID groups (review): **64**
+- Cross-queue normalized-name/different-ID groups (review): **65**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **19**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **3**
-- Missing logos in review queues (review only): **35**
+- Missing logos in review queues (review only): **36**
 - External logo references (review only): **0**
 - Logo references checked: **2132**
 - Duplicate primary identities: **0**
@@ -120,6 +120,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same normalized name: Ekhon TV [ekhontv.bd] (Backup); Ekhon TV [ekhontv.bd] (Bangladesh); Ekhon TV [ekhontv.bd] (Review); Ekhon TV [ekhontv.bd@sd] (Review)
 - Same normalized name: ETV Music [etvmusic.in] (Backup); ETV Music [etvmusic.in] (Indian Music); ETV Music (1080p) [etvmusic.in@sd] (New Backups)
 - Same normalized name: Goldmines Action [goldminesaction.in] (Backup); Goldmines Action [goldminesaction.in] (Indian Movies); Goldmines Action [goldminesaction.in@sd] (New Backups)
+- Same normalized name: Goldmines Bollywood [goldminesbollywood.in] (New Backups); Goldmines Bollywood [goldminesbollywood.in@sd] (Backup); Goldmines Bollywood [goldminesbollywood.in@sd] (Indian Movies); Goldmines Bollywood (576p) [goldminesbollywood.in@sd] (New Backups)
 - Same normalized name: Goldmines Movies [51] (New Backups); Goldmines Movies [goldminesmovies.in@sd] (Backup); Goldmines Movies [goldminesmovies.in@sd] (Indian Movies); Goldmines Movies [goldminesmovies.in@sd] (Review); Goldmines Movies (720p) [goldminesmovies.in@sd] (Review)
 - Same normalized name: G TV [gazitv.bd] (Backup); G TV [gazitv.bd] (Bangladesh); Gazi TV [gazitv.bd@sd] (Review)
 - Same normalized name: Independent TV [5] (Review); Independent TV [independenttv.bd] (Backup); Independent TV [independenttv.bd] (Bangladesh); Independent TV [independenttv.bd] (Review)
@@ -129,7 +130,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same normalized name: Maasranga TV [maasrangatv.bd] (Backup); Maasranga TV [maasrangatv.bd] (Bangladesh); Maasranga TV [maasrangatv.bd] (Review); Maasranga TV [maasrangatv.bd@sd] (Review); Maasranga TV (1080p) [maasrangatv.bd@sd] (Review)
 - Same normalized name: Mahaa Max [mahaamax.in] (Backup); Mahaa Max [mahaamax.in] (Indian Movies); Mahaa Max (1080p) [mahaamax.in@sd] (Review)
 - Same normalized name: Minimax [custom.minimax] (Kids); Minimax [minimax.pk@sd] (Kids)
-- Same normalized name: Movies Now + (1080p) [moviesnowplus.in@hd] (New Channels); Movies Now + (1080p) [moviesnowplus.in@sd] (Review)
+- Same normalized name: Movies Now + (1080p) [moviesnowplus.in@hd] (New Backups); Movies Now + (1080p) [moviesnowplus.in@sd] (Review)
 - Same normalized name: MY TV [deshitv.bd] (Review); My TV [mytv.bd] (Backup); My TV [mytv.bd] (Bangladesh); My TV [mytv.bd] (Review)
 - Same normalized name: NTV Europe [ntveurope.bd] (Backup); NTV Europe [ntveurope.bd] (Bangladesh); NTV Europe (576p) [ntveurope.bd@sd] (Review)
 - Same normalized name: ON Sports [onsports.vn@hd] (Sports); ON Sports+ [onsportsplus.vn@sd] (Sports)
@@ -1787,7 +1788,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **2094**
+- Healthy/local references: **2093**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1837,7 +1838,8 @@ These candidates have no verified local logo available yet; no external or place
 - **SR MUSIC** [201]
 - **tharun movies** [54]
 - **Alien Nation by DUST** []
-- missing: **38**
+- **Bollywood 4U** [bollywood4u]
+- missing: **39**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
