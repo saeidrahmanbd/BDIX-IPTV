@@ -830,7 +830,7 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
         url = next((line.strip() for line in block if line.strip().lower().startswith(("http://", "https://"))), "")
         keys = channel_identity_keys(a, name)
         details.append((block, a, name, group, url, keys))
-        if group.casefold() not in queue_groups and group.casefold() != "review":
+        if group.casefold() not in queue_groups | {"backup", "backups", "review", "not playing", "adult", "test"}:
             primary_keys.update(keys)
             if url:
                 primary_urls.add(stream_url_key(url))
@@ -1056,9 +1056,10 @@ def main() -> int:
     # Identity-only conflicts remain for manual inspection; primary/Backup/Review rows stay intact.
     original = PLAYLIST.read_text(encoding="utf-8-sig")
     original, purged_existing = purge_forbidden_existing_queue_rows(original)
-    moved_to_channels: list[str] = []
-    moved_to_backups: list[str] = []
-    removed_queue_duplicates: list[str] = []
+    original, normalized_to_channels, normalized_to_backups, normalized_duplicates = normalize_existing_queue_roles(original)
+    moved_to_channels: list[str] = list(normalized_to_channels)
+    moved_to_backups: list[str] = list(normalized_to_backups)
+    removed_queue_duplicates: list[str] = list(normalized_duplicates)
     entries = parse(original)
     existing_urls = {stream_url_key(u) for _, _, u in entries}
     queue_groups = {"new channels", "new backup", "new backups"}
