@@ -1754,3 +1754,37 @@ class DiscoveryRunValidationTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SharedUrlBaselinePreservationTests(unittest.TestCase):
+    """Regression: a protected row sharing a stream URL with an intake-queue row."""
+
+    @staticmethod
+    def _row(group, name, url, extra=""):
+        from validate_discovery_run import parse_playlist
+        text = f'#EXTINF:-1 tvg-id="{name.lower()}" group-title="{group}"{extra},{name}\n{url}\n'
+        _, entries, _ = parse_playlist("#EXTM3U\n" + text)
+        return entries[0]
+
+    def test_protected_row_before_reclassified_queue_row_with_shared_url_is_preserved(self):
+        from validate_discovery_run import baseline_entries_preserved
+        url = "https://example.org/shared.m3u8"
+        before = [self._row("New Channels", "Sports One", url), self._row("Sports", "Sports One", url)]
+        current = [self._row("Sports", "Sports One", url),
+                   self._row("Review", "Sports One", url, ' x-discovery-hold-reason="unverified-backup-stream"')]
+        self.assertTrue(baseline_entries_preserved(before, current))
+
+    def test_protected_row_first_then_reclassified_shared_url_queue_row_is_preserved(self):
+        from validate_discovery_run import baseline_entries_preserved
+        url = "https://example.org/shared.m3u8"
+        before = [self._row("Sports", "Sports One", url), self._row("New Backups", "Sports One", url)]
+        current = [self._row("Sports", "Sports One", url),
+                   self._row("Review", "Sports One", url, ' x-discovery-hold-reason="unverified-backup-stream"')]
+        self.assertTrue(baseline_entries_preserved(before, current))
+
+    def test_removed_protected_row_sharing_url_with_queue_row_is_still_blocked(self):
+        from validate_discovery_run import baseline_entries_preserved
+        url = "https://example.org/shared.m3u8"
+        before = [self._row("Sports", "Sports One", url), self._row("New Backups", "Sports One", url)]
+        current = [self._row("Review", "Sports One", url, ' x-discovery-hold-reason="unverified-backup-stream"')]
+        self.assertFalse(baseline_entries_preserved(before, current))
