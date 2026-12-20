@@ -307,7 +307,7 @@ def sync_retired_endpoint_families(history, path=None):
         if isinstance(value, str) and re.fullmatch(r"[0-9a-f]{64}", value):
             hashes.add(value)
     data["endpoint_family_sha256"] = sorted(hashes)
-    target.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    target.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return len(hashes)
 
 def validate_metadata_preservation(before_text, after_text, removed_urls):
