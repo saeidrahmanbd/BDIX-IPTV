@@ -494,7 +494,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             normalized = queue_extinf(attrs, "Broadcaster", "New Backups", "India", root)
             self.assertNotIn("tvg-logo=", normalized)
 
-    def test_bangladesh_discovery_channels_remain_unrestricted_except_unverified_religious(self):
+    def test_bangladesh_discovery_channels_are_unrestricted_by_genre(self):
         examples = [
             ("T Sports", "Sports"),
             ("Discovery Bangladesh", "Knowledge"),
@@ -502,6 +502,8 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             ("News Bangladesh", "News"),
             ("Kids Bangladesh", "Kids"),
             ("Islamic Bangladesh", "Religious"),
+            ("Religious Bangladesh", "Religious"),
+            ("Christian Bangla", "Religious"),
         ]
         for name, group in examples:
             with self.subTest(name=name, group=group):
@@ -509,11 +511,6 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                     {"group-title": group, "tvg-country": "BD", "tvg-id": "SampleChannel.bd"},
                     name, discovery=True, iptv_discovery=True,
                 ))
-        for name in ("Religious Bangladesh", "Christian Bangla"):
-            self.assertIsNotNone(prohibited_channel(
-                {"group-title": "Religious", "tvg-country": "BD", "tvg-id": "SampleChannel.bd"},
-                name, discovery=True, iptv_discovery=True,
-            ))
     def test_indian_education_aliases_are_rejected_even_with_misleading_genre_metadata(self):
         examples = [
             ("Vyas Channel", "General", {}),
@@ -936,9 +933,8 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         candidate, reason = evaluate("India", attrs, "Fashion TV", "https://example.org/fashion/index.m3u8")
         self.assertIsNone(candidate)
         self.assertTrue(reason)
-    def test_named_non_islamic_religious_channels_are_rejected_even_without_genre_metadata(self):
+    def test_named_non_islamic_religious_channels_are_rejected_for_india_even_without_genre_metadata(self):
         examples = [
-            ("CBN TV USA", "CBNTVUSA.bd", "BD"),
             ("Bhagyam TV KB", "BhagyamTV.in", "IN"),
             ("Shri Shyam TV KB", "ShriShyamTV.in", "IN"),
         ]
@@ -973,17 +969,17 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertIn("SportOutdoor.tv", filtered)
         self.assertIn("T Sports HD", filtered)
 
-    def test_religious_channels_must_be_confirmed_islamic_for_all_source_countries(self):
-        islamic = {"tvg-id": "QuranTV.bd", "tvg-country": "BD", "group-title": "Religious"}
-        self.assertIsNone(prohibited_channel(islamic, "Quran TV", "BD", iptv_discovery=True))
-        unverified = {"tvg-id": "UnknownReligious.bd", "tvg-country": "BD", "group-title": "Religious"}
-        self.assertIn("not confirmed Islamic", prohibited_channel(unverified, "Religious Bangladesh", "BD", iptv_discovery=True))
-        non_islamic = {"tvg-id": "ChristianTV.bd", "tvg-country": "BD", "group-title": "Religious"}
-        self.assertIn("non-Islamic", prohibited_channel(non_islamic, "Christian TV", "BD", iptv_discovery=True))
-        self.assertIsNotNone(prohibited_channel(
-            {"tvg-id": "DishaTV.bd", "tvg-country": "BD", "group-title": "Religious"},
-            "Disha TV", "BD", iptv_discovery=True
-        ))
+    def test_bangladesh_religious_channels_do_not_require_islamic_confirmation(self):
+        examples = (
+            ("Quran TV", "QuranTV.bd"),
+            ("Religious Bangladesh", "UnknownReligious.bd"),
+            ("Christian TV", "ChristianTV.bd"),
+            ("Disha TV", "DishaTV.bd"),
+        )
+        for name, channel_id in examples:
+            with self.subTest(name=name):
+                attrs = {"tvg-id": channel_id, "tvg-country": "BD", "group-title": "Religious"}
+                self.assertIsNone(prohibited_channel(attrs, name, "BD", iptv_discovery=True))
 
 
 
