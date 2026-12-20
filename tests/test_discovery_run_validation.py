@@ -39,6 +39,28 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         ]
         self.assertTrue(baseline_entries_preserved(before, current))
 
+    def test_duplicate_url_in_mutable_queue_does_not_hide_protected_row(self):
+        from validate_discovery_run import baseline_entries_preserved
+        protected = {
+            "extinf": '#EXTINF:-1 tvg-name="Curated" group-title="Bangladesh",Curated',
+            "url": "https://example.org/shared.m3u8",
+            "block": ('#EXTINF:-1 tvg-name="Curated" group-title="Bangladesh",Curated',
+                      "https://example.org/shared.m3u8"),
+            "group": "Bangladesh",
+        }
+        queued = {
+            "extinf": '#EXTINF:-1 tvg-name="Queued" group-title="New Backups",Queued',
+            "url": "https://example.org/shared.m3u8",
+            "block": ('#EXTINF:-1 tvg-name="Queued" group-title="New Backups",Queued',
+                      "https://example.org/shared.m3u8"),
+            "group": "New Backups",
+        }
+        reclassified = dict(queued)
+        reclassified["extinf"] = reclassified["extinf"].replace("New Backups", "Review")
+        reclassified["group"] = "Review"
+        reclassified["block"] = (reclassified["extinf"], reclassified["url"])
+        self.assertTrue(baseline_entries_preserved([protected, queued], [reclassified, protected]))
+
     def test_owner_curated_row_mutation_still_blocks_discovery(self):
         from validate_discovery_run import baseline_entries_preserved
 
