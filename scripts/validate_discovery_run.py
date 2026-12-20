@@ -82,10 +82,25 @@ def baseline_entries_preserved(before_entries, current_entries):
         entry for entry in before_entries
         if (entry.get("group") or "").strip().casefold() not in mutable_queues
     ]
-    protected_current = [
-        entry for entry in current_entries
-        if (entry.get("group") or "").strip().casefold() not in mutable_queues
-    ]
+    # A row that started in an intake queue may be reclassified to Review
+    # during probing. Exclude that same original queue occurrence by URL too;
+    # otherwise its new Review label makes it look like a newly inserted
+    # protected row and falsely trips the owner-curated baseline guard.
+    mutable_url_counts = Counter(
+        stream_url_key(entry.get("url", ""))
+        for entry in before_entries
+        if (entry.get("group") or "").strip().casefold() in mutable_queues
+    )
+    protected_current = []
+    for entry in current_entries:
+        group = (entry.get("group") or "").strip().casefold()
+        key = stream_url_key(entry.get("url", ""))
+        if group in mutable_queues:
+            continue
+        if mutable_url_counts[key] > 0:
+            mutable_url_counts[key] -= 1
+            continue
+        protected_current.append(entry)
     current_blocks = iter(
         entry.get("block", (entry["extinf"], entry["url"]))
         for entry in protected_current
