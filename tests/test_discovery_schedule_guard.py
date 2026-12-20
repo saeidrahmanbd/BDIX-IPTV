@@ -475,6 +475,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 "status": "queued",
                 "conclusion": None,
                 "created_at": "2026-11-06T18:30:00Z",
+                "jobs": [{"name": "discover", "status": "queued", "conclusion": None}],
             },
             {
                 "id": 12,
