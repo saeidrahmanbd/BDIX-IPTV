@@ -213,7 +213,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             push_run, client=client, workflow_file="iptv-maintenance.yml"
         ))
 
-    def test_in_progress_direct_run_blocks_while_any_preparatory_job_is_active(self):
+    def test_in_progress_direct_run_with_only_preflight_job_does_not_own_slot(self):
         client = guard.GitHubActions("owner/repo", "token")
         cases = [
             ("schedule", "international-channel-discovery.yml", "policy_tests"),
@@ -232,8 +232,8 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 client.workflow_run_jobs = lambda run_id, name=active_job: [
                     {"name": name, "status": "in_progress", "conclusion": None},
                 ]
-                self.assertTrue(guard.is_active_production_run(run, client, workflow_file))
-                self.assertTrue(guard.run_blocks_retry(
+                self.assertFalse(guard.is_active_production_run(run, client, workflow_file))
+                self.assertFalse(guard.run_blocks_retry(
                     run, client=client, workflow_file=workflow_file
                 ))
 
