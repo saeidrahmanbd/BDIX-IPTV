@@ -866,9 +866,25 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
                 kept_new_channel_keys.update(keys)
         kept.extend(block)
 
-    result = "\n".join(prefix + kept).rstrip() + "\n"
-    return result, moved_to_channels, moved_to_backups, removed_duplicates
+    # Reclassified rows must remain in contiguous queue blocks. Preserve the
+    # relative order of non-queue rows and entries within each queue.
+    def block_group(block: list[str]) -> str:
+        info = next((line for line in block if line.startswith("#EXTINF:")), "")
+        return (attrs(info).get("group-title") or "").strip().casefold() if info else ""
 
+    queue_start = next(
+        (index for index, block in enumerate(kept)
+         if block_group(block) in {"new channels", "new backup", "new backups", "review"}),
+        len(kept),
+    )
+    prefix_blocks, queue_tail = kept[:queue_start], kept[queue_start:]
+    channel_blocks = [block for block in queue_tail if block_group(block) == "new channels"]
+    backup_blocks = [block for block in queue_tail if block_group(block) in {"new backup", "new backups"}]
+    remaining_blocks = [block for block in queue_tail if block_group(block) not in {"new channels", "new backup", "new backups"}]
+    kept = prefix_blocks + channel_blocks + backup_blocks + remaining_blocks
+
+    result = "\\n".join(prefix + [line for block in kept for line in block]).rstrip() + "\\n"
+    return result, moved_to_channels, moved_to_backups, removed_duplicates
 def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
     """Purge queue rows outside the new BD/IN/PK country and genre policy."""
     lines = text.replace("\r", "").splitlines()
