@@ -219,8 +219,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("https://example.org/world-music.m3u8", current)
             self.assertIn('group-title="New Channels"', current)
             self.assertNotIn("tvg-logo=", current)
-            self.assertIn("- Candidates retained without authentic local logos (no placeholder used): 1", result)
-            self.assertNotIn("- Candidates excluded without authentic local logos: 1", result)
+            self.assertIn("- Probed entries retained without authentic local logos (no placeholder used): 1", result)
+            self.assertNotIn("- Probed entries excluded without authentic local logos: 1", result)
 
     def test_final_validation_allows_international_candidate_without_logo(self):
         import os
