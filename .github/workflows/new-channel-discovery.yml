@@ -33,6 +33,7 @@ on:
       - 'scripts/cleanup_discovery_queues.py'
       - 'scripts/run_bd_discovery_with_policy.py'
       - 'scripts/validate_discovery_run.py'
+      - 'scripts/discovery_schedule_guard.py'
       - 'scripts/stream_url_identity.py'
       - 'config/discovery-retired-endpoints.json'
       - 'scripts/protect_main_playlist.py'
