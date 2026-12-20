@@ -524,7 +524,10 @@ def probe_mode(playlist, report, baseline, mode):
     lines, entries, malformed = parse_playlist(text)
     _, before_entries, before_malformed = parse_playlist(before)
     if not baseline_entries_preserved(before_entries, entries):
-        append_section(report, "Stream verification", "- Run timestamp: " + now() + "\n- BLOCKER: a pre-existing EXTINF/URL block was modified or disappeared. Reordering complete blocks is allowed; publication is forbidden for content changes.")
+        message = "BLOCKER: a pre-existing EXTINF/URL block was modified or disappeared. Reordering complete blocks is allowed; publication is forbidden for content changes."
+        append_section(report, "Stream verification", "- Run timestamp: " + now() + "\n- " + message)
+        # The report artifact is not visible from the job log; state the reason there too.
+        print(message, file=sys.stderr)
         raise SystemExit(1)
     # Pre-existing malformed rows are historical playlist defects, not discovery
     # failures. Only malformed EXTINF/URL pairs introduced by this run block.
