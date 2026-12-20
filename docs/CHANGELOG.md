@@ -5,26 +5,36 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-12-19 — `IPTV-Playlist.m3u`
+### 2026-12-20 — `IPTV-Playlist.m3u`
 
-- New channel identities: **0**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- New channel identities: **1**
+- Channel identities removed: **2**
+- Stream URLs added / removed: **1 / 2**
 - Backup URL updates: **0**
-- Logo reference changes: **1**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- Goldmines Bollywood
+
+Removed channel identities (up to 10):
+- Dabangg (576p)
+- Punjabi Beats HD (720p)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-19 — `International-Playlist.m3u`
+### 2026-12-20 — `International-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- Channel identities removed: **1**
+- Stream URLs added / removed: **0 / 7**
 - Backup URL updates: **0**
 - Logo reference changes: **1**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Removed channel identities (up to 10):
+- Cadena Elite
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
