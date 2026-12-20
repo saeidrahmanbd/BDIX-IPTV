@@ -502,9 +502,6 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             ("Business Bangladesh", "Business"),
             ("News Bangladesh", "News"),
             ("Kids Bangladesh", "Kids"),
-            ("Islamic Bangladesh", "Religious"),
-            ("Religious Bangladesh", "Religious"),
-            ("Christian Bangla", "Religious"),
         ]
         for name, group in examples:
             with self.subTest(name=name, group=group):
@@ -970,17 +967,26 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertIn("SportOutdoor.tv", filtered)
         self.assertIn("T Sports HD", filtered)
 
-    def test_bangladesh_religious_channels_do_not_require_islamic_confirmation(self):
-        examples = (
+    def test_bangladesh_religious_channels_require_positive_islamic_identity(self):
+        # Bangladesh is eligible across genres, but religious channels must be
+        # positively Islamic. Non-Islamic and unconfirmed religious rows are rejected.
+        islamic = (
             ("Quran TV", "QuranTV.bd"),
-            ("Religious Bangladesh", "UnknownReligious.bd"),
-            ("Christian TV", "ChristianTV.bd"),
-            ("Disha TV", "DishaTV.bd"),
+            ("Islamic Bangladesh", "IslamicBangladesh.bd"),
         )
-        for name, channel_id in examples:
+        for name, channel_id in islamic:
             with self.subTest(name=name):
                 attrs = {"tvg-id": channel_id, "tvg-country": "BD", "group-title": "Religious"}
                 self.assertIsNone(prohibited_channel(attrs, name, "BD", iptv_discovery=True))
+        rejected = (
+            ("Christian TV", "ChristianTV.bd", "non-Islamic religious channel is prohibited"),
+            ("Disha TV", "DishaTV.bd", "non-Islamic religious channel is prohibited"),
+            ("Religious Bangladesh", "UnknownReligious.bd", "religious channel is not confirmed Islamic"),
+        )
+        for name, channel_id, reason in rejected:
+            with self.subTest(name=name):
+                attrs = {"tvg-id": channel_id, "tvg-country": "BD", "group-title": "Religious"}
+                self.assertEqual(prohibited_channel(attrs, name, "BD", iptv_discovery=True), reason)
 
 
 

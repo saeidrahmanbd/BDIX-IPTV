@@ -7,13 +7,13 @@ This policy is mandatory for every scheduled workflow, maintenance script, disco
 This is the authoritative policy for **IPTV-Playlist.m3u**. It supersedes all older dated rules below wherever they conflict. The separate `International-Playlist.m3u` retains its own policy.
 
 - **Bangladesh:** all channel genres are eligible, except religious channels must be positively verified as Islamic.
-- **Indian Bangla:** all Indian Bengali-language channels are eligible except news channels. Bengali diaspora channels are allowed.
+- **Indian Bangla:** all Indian Bengali-language channels are eligible except news channels. Bengali-language channels are not accepted through diaspora status alone; they need channel-level India or Bangladesh evidence.
 - **Indian Movies, Indian Music and Indian Entertainment:** all Indian languages are eligible.
 - **Pakistani:** music, movies and entertainment are eligible.
 - **Sports, Kids and Documentaries:** prominent channels are eligible, including Indian and Pakistani channels. Indian Kids and Sports are not prohibited categories. Documentary includes established nature, wildlife, history, science and documentary services.
 - **Religious:** Islamic channels only. Require positive Islamic identity/programming evidence. Non-Islamic or unverified religious channels must not be placed in the primary Religious group; preserve uncertain entries in Review pending verification.
 - **International:** notable news, movies and music are eligible. All Fashion channels are allowed and belong in International. The four exact owner-approved international news IDs remain exceptions to the Indian/Pakistani news exclusion.
-- **Diaspora and country metadata:** South Asian-language/community channels are allowed regardless of broadcast country when their language or community identity is supported. A supported `tvg-id` country suffix that agrees with the source/resolved identity takes precedence over stale conflicting `tvg-country` metadata (warn; do not silently rewrite it). Other foreign-country conflicts require diaspora, Fashion or an owner-approved International-news exception.
+- **Country evidence:** country comes only from channel-level evidence: a channel ID suffix (which takes precedence over a stale conflicting `tvg-country`, with a warning and no silent rewrite), the channel's own `tvg-country`, or an identical stream URL whose every identity-bearing copy agrees. Language, diaspora or community identity, Fashion status and feed labels never establish or override country. Foreign-country channels are excluded from discovery.
 - **Backup:** only alternate streams for an existing primary channel identity. Unpaired or unclassified streams belong in Review until their identity and eligibility are confirmed.
 - **Review, New Channels and New Backups:** remain unnumbered and excluded from Xtream publication. Review is a preservation queue, not a primary category.
 
@@ -26,7 +26,7 @@ Daily automation may:
 - Correct channel names, IDs, country/language metadata and other metadata when supported by reliable evidence.
 - Replace invalid/external logo references only with verified authentic repository-local assets.
 - Improve EPG identity mappings and report schedule gaps; the dedicated EPG workflow owns XMLTV generation/publication.
-- Discover eligible Bangladesh/India/Pakistan and supported diaspora channels, plus alternate streams, into the manual `New Channels` / `New Backups` queues.
+- Discover eligible Bangladesh/India/Pakistan channels with channel-level country evidence, plus alternate streams, into the manual `New Channels` / `New Backups` queues.
 - Keep streamable new candidates in those queues when country/language/name metadata or an authentic local logo is unresolved. These are warning-only manual-review items and must not stop discovery or block other valid candidates. Never invent metadata or use a placeholder logo.
 - Diagnose broken, blocked, restricted, fragile and inconclusive endpoints. Use reliable evidence to correct metadata or queue a discovered alternate in `New Backups`; stream access failures never authorize URL replacement.
 - Routine maintenance preserves existing `group-title`, `tvg-chno`, category position and relative row order. Only exact owner-approved Backup migrations and duplicate-feed moves to Backup declared in `restore_protected_review.py` are permitted. New discoveries may be appended only to the manual `New Channels` / `New Backups` queues.
@@ -190,8 +190,9 @@ This is the current authoritative policy for new candidates in `IPTV-Playlist.m3
 and supersedes older conflicting descriptions above.
 
 - **Bangladesh:** all positively identified live-TV genres are eligible, including
-  news, sports, kids, religious and documentary channels. Do not apply India/Pakistan
-  genre exclusions or the Indian/Pakistani religious confirmation gate to Bangladesh.
+  news, sports, kids and documentary channels. Religious channels are eligible only when
+  positively verified as Islamic; non-Islamic religious channels are rejected. Do not apply
+  India/Pakistan genre exclusions to Bangladesh.
   Existing source, identity, URL and stream-quality safeguards remain active.
 - **India and Pakistan:** only positively verified, dedicated Movies, Music and
   Entertainment channels are eligible. Reject News, Sports, Kids, Religious,
