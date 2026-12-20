@@ -25,16 +25,25 @@ Removed channel identities (up to 10):
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-20 — `International-Playlist.m3u`
 
-- New channel identities: **0**
-- Channel identities removed: **1**
-- Stream URLs added / removed: **0 / 7**
+- New channel identities: **11**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **12 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **1**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Removed channel identities (up to 10):
-- Cadena Elite
+Added channel identities (up to 10):
+- AMC Latin America (1080p)
+- AnimationVideoPhoto WebTV (720p)
+- Canal+ Box Office (720p)
+- Cine+ Emotion (1080p)
+- Film & Arts (1080p)
+- Sky Primafila 18 (1080p)
+- TCM Cinema (720p)
+- Tribeca Channel (1080p) [Geo-blocked]
+- TV4 Film (720p)
+- V Film Hits (1080p)
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
