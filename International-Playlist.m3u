@@ -4,7 +4,7 @@
 # Developed by: SAEID RAHMAN
 # Facebook: https://www.facebook.com/saeid.rahman.sr
 # Email: saeidrahman.mkt@gmail.com
-# Last Updated: 20-12-2026 (BD Time)
+# Last Updated: 21-12-2026 (BD Time)
 #=================================
 #PLAYLIST-STUDIO-NAME:"International Playlist"
 #PLAYLIST-STUDIO-CATEGORIES:["Argentina", "Australia", "Austria", "Bangladesh", "Brazil", "Bulgaria", "Canada", "Chile", "China", "Colombia", "Costa Rica", "Czech Republic", "Documentary & Wildlife", "Dominican Republic", "Estonia", "France", "Germany", "Greece", "Hungary", "Indian Bangla", "Indian Entertainment", "Indian Movies", "Indian Music", "Indonesia", "International", "Iran", "Iraq", "Italy", "Kids", "Lebanon", "Mexico", "Netherlands", "North Macedonia", "Pakistani", "Panama", "Paraguay", "Peru", "Poland", "Portugal", "Qatar", "Religious", "Romania", "Russia", "Saudi Arabia", "Singapore", "Slovakia", "Spain", "Sports", "Sweden", "Türkiye", "Ukraine", "United Arab Emirates", "United Kingdom", "United States", "Uzbekistan", "Venezuela", "Vietnam", "Review", "Backup", "Adult", "Fashion TV", "New Channels", "New Backups"]
@@ -8182,6 +8182,8 @@ http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001
 https://stream.ottlive.co.in/ctv/index.m3u8
 #EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us@SD" tvg-name="Ebony TV by Lionsgate (1080p) [Geo-blocked]" tvg-country="US" channel-id="EbonyTVbyLionsgate.us@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png" group-title="New Channels" tvg-content="Movies",Ebony TV by Lionsgate (1080p) [Geo-blocked]
 https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
+#EXTINF:-1 tvg-id="EBSMusika.us@SD" tvg-name="EBS Musika (720p)" tvg-country="US" channel-id="EBSMusika.us@SD" group-title="New Channels" tvg-content="Music",EBS Musika (720p)
+https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8
 #EXTINF:-1 tvg-id="FarraPlay.py@SD" tvg-name="Farra Play (576p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/farra-play-576p.png" tvg-country="PY" channel-id="FarraPlay.py@SD" group-title="New Channels" tvg-content="Music",Farra Play (576p)
 https://stream.farra.com.py/live/farra_low.m3u8
 #EXTINF:-1 tvg-id="FilmArts.ar@Panregional" tvg-name="Film & Arts (1080p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/film-arts-1080p.png" tvg-country="AR" channel-id="FilmArts.ar@Panregional" group-title="New Channels" tvg-content="Movies",Film & Arts (1080p)
@@ -8302,6 +8304,8 @@ https://streaming.onnethn.com/SONY_HD/index.m3u8
 http://15.204.246.24:8080/SonyHD/index.m3u8
 #EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" tvg-name="Star Movies Middle East (720p)" tvg-country="AE" channel-id="StarMoviesMiddleEast.ae@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-movies-middle-east-365e6bc34ae927c48567.png" group-title="New Channels" tvg-content="Movies",Star Movies Middle East (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
+#EXTINF:-1 tvg-id="Starz.us@East" tvg-name="Starz (1080p)" tvg-country="US" channel-id="Starz.us@East" group-title="New Channels" tvg-content="Movies",Starz (1080p)
+http://23.237.104.27:8080/USA_STARZ/index.m3u8
 #EXTINF:-1 tvg-id="TCM.es@SD" tvg-name="TCM (Spain) (1080p)" tvg-country="ES" channel-id="TCM.es@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tcm-spain-c0aec7177da27944288d.png" group-title="New Channels" tvg-content="Movies",TCM (Spain) (1080p)
 http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
 #EXTINF:-1 tvg-id="TCMCinema.fr@SD" tvg-name="TCM Cinema (720p)" tvg-country="FR" channel-id="TCMCinema.fr@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tcm-cinema-db55a418d641b847b4f1.png" group-title="New Channels" tvg-content="Movies",TCM Cinema (720p)
@@ -8352,6 +8356,8 @@ http://edge01.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8
 https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 #EXTINF:-1 tvg-id="Tamasha.ir@SD" tvg-name="Tamasha" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tamasha.png" tvg-country="IR" channel-id="Tamasha.ir@SD" group-title="New Backups" tvg-content="Movies",Tamasha
 http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8
+#EXTINF:-1 tvg-id="TCM.us@East" tvg-name="TCM [ ]" tvg-country="US" channel-id="TCM.us@East" group-title="New Backups" tvg-content="Movies",TCM [ ]
+http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
 #EXTINF:-1 tvg-id="custom.viasat-kino-action-ua-movie" tvg-name="Viasat Kino Action" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/viasat-kino-action-576p.png" tvg-country="UA" tvg-language="eng;lat;rus" channel-id="custom.viasat-kino-action-ua-movie" group-title="New Backups" tvg-content="Movies",Viasat Kino Action
 http://138.201.201.47/playlist.php?id=viasat_action
 #EXTINF:-1 tvg-id="ViasatKinoComedy.ua@SD" tvg-name="Viasat Kino Comedy" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/viasat-kino-comedy.png" tvg-country="UA" tvg-language="eng;lat;rus" channel-id="ViasatKinoComedy.ua@SD" group-title="New Backups" tvg-content="Movies",Viasat Kino Comedy
