@@ -1,15 +1,15 @@
 # IPTV Playlist Audit
-Generated: **2026-12-20T03:41:24.579631+00:00**
-Source playlist SHA-256: **c6cc24598e4500147d6738f358594ca335d71805bb50cda19c428e021cd6fedd**
+Generated: **2026-12-20T08:31:29.837500+00:00**
+Source playlist SHA-256: **36dd9083efa37c0ea04bf1e1e7bbd8a038677ad54190f3fcca66196485bf9c63**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **2132**
-- Unique channel IDs: **1297**
-- IDs with multiple streams: **364**
+- Playlist entries: **2111**
+- Unique channel IDs: **1294**
+- IDs with multiple streams: **365**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **2**
@@ -19,9 +19,9 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - IDs with multiple logo references: **19**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **3**
-- Missing logos in review queues (review only): **36**
+- Missing logos in review queues (review only): **35**
 - External logo references (review only): **0**
-- Logo references checked: **2132**
+- Logo references checked: **2111**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **8**
 - Primary channel-number collisions: **0**
@@ -37,7 +37,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **9**
 - Static route-selector parameters (not auth tokens): **1**
-- Embedded Xtream-style credential paths (redacted): **24**
+- Embedded Xtream-style credential paths (redacted): **25**
 - Sensitive routes quarantined in Review: **4**
 
 
@@ -130,7 +130,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same normalized name: Maasranga TV [maasrangatv.bd] (Backup); Maasranga TV [maasrangatv.bd] (Bangladesh); Maasranga TV [maasrangatv.bd] (Review); Maasranga TV [maasrangatv.bd@sd] (Review); Maasranga TV (1080p) [maasrangatv.bd@sd] (Review)
 - Same normalized name: Mahaa Max [mahaamax.in] (Backup); Mahaa Max [mahaamax.in] (Indian Movies); Mahaa Max (1080p) [mahaamax.in@sd] (Review)
 - Same normalized name: Minimax [custom.minimax] (Kids); Minimax [minimax.pk@sd] (Kids)
-- Same normalized name: Movies Now + (1080p) [moviesnowplus.in@hd] (New Channels); Movies Now + (1080p) [moviesnowplus.in@sd] (Review)
+- Same normalized name: Movies Now + (1080p) [moviesnowplus.in@hd] (New Channels); Movies Now + (1080p) [moviesnowplus.in@sd] (New Backups)
 - Same normalized name: MY TV [deshitv.bd] (Review); My TV [mytv.bd] (Backup); My TV [mytv.bd] (Bangladesh); My TV [mytv.bd] (Review)
 - Same normalized name: NTV Europe [ntveurope.bd] (Backup); NTV Europe [ntveurope.bd] (Bangladesh); NTV Europe (576p) [ntveurope.bd@sd] (Review)
 - Same normalized name: ON Sports [onsports.vn@hd] (Sports); ON Sports+ [onsportsplus.vn@sd] (Sports)
@@ -861,14 +861,13 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Global TV — Backup — https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
 - Global TV — Backup — https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
 - Global TV — Review — https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8
-### goldmines.in@sd (9 streams)
+### goldmines.in@sd (8 streams)
 - Goldmines — Indian Movies — https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
 - Goldmines — Backup — https://cdn.pishow.tv/ott/live/1459/master.m3u8
 - Goldmines — Backup — https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
 - Goldmines — Backup — https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
 - Goldmines (576p) — New Backups — http://103.175.73.12:8080/live/53/53_0.m3u8
 - Goldmines (576p) — New Backups — https://fta.ektv.in/live/53/53_0.m3u8
-- Goldmines — New Backups — https://tvsen6.aynaott.com/hKrngve2/index.m3u8
 - Goldmines — Review — https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
 - Goldmines (576p) — Review — https://trs1.aynaott.com/Goldmines/index.m3u8
 ### goldmines2.in@sd (3 streams)
@@ -1007,6 +1006,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### mahamovie.in@sd (2 streams)
 - Maha Movie — Indian Movies — https://cdn.pishow.tv/ott/live/10007/master.m3u8
 - Maha Movie — Backup — https://fta.ektv.in/live/48/48_0.m3u8
+### mahapunjabi.in@sd (2 streams)
+- Maha Punjabi — Indian Entertainment — https://cdn.pishow.tv/ott/live/1521/master.m3u8
+- Maha Punjabi (576p) — New Backups — https://fta.ektv.in/live/640/master.m3u8
 ### makkahtv.sa (2 streams)
 - Makkah TV — Religious — https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
 - Makkah TV — Backup — https://media2.streambrothers.com:1936/8122/8122/chunklist_w1247854077.m3u8
@@ -1094,13 +1096,13 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Movie Punjab — Backup — https://mumt01.tangotv.in/O5aw8Zn3MOVIEPUNJAB/index.m3u8
 ### moviesnow.in@hd (4 streams)
 - Movies Now HD (576p) — New Channels — http://27.124.71.27/Movies_Now/index.m3u8
-- Movies Now HD (1080p) — Review — http://103.135.253.32:8080/MOVIES-NOW/index.m3u8
-- Movies Now HD (1080p) — Review — http://103.151.60.162:2122/play/a02w/index.m3u8?hls
-- Movies Now HD (1080p) — Review — http://103.161.153.165:8000/play/mnh/index.m3u8
+- Movies Now HD (1080p) — New Backups — http://103.135.253.32:8080/MOVIES-NOW/index.m3u8
+- Movies Now HD (1080p) — New Backups — http://103.151.60.162:2122/play/a02w/index.m3u8?hls
+- Movies Now HD (1080p) — New Backups — http://103.161.153.165:8000/play/mnh/index.m3u8
 ### moviesnowplus.in@sd (3 streams)
-- Movies Now + (1080p) — Review — http://103.161.153.165:8000/play/a04o/index.m3u8
-- Movies Now + (1080p) — Review — http://116.90.120.151:8000/play/a0i4/index.m3u8
-- Movies Now + (1080p) — Review — http://149.71.34.166:8000/play/a05t/index.m3u8
+- Movies Now + (1080p) — New Backups — http://103.161.153.165:8000/play/a04o/index.m3u8
+- Movies Now + (1080p) — New Backups — http://116.90.120.151:8000/play/a0i4/index.m3u8
+- Movies Now + (1080p) — New Backups — http://149.71.34.166:8000/play/a05t/index.m3u8
 ### mtv.in@hd (2 streams)
 - MTV HD (1080p) — Review — http://149.71.34.166:8000/play/a00p/index.m3u8
 - MTV (India) HD (720p) — Review — http://51.75.127.199:3141/mtvhd/index.m3u8
@@ -1783,12 +1785,13 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 - **Zee Action** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/967.ts
 - **Zee Anmol** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/203.ts
 - **Zee Bangla** — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/98881.ts
+- **Nagorik HD** — New Channels — https://rgkkw.live/live/[REDACTED]/[REDACTED]/3802.ts
 - **T Sports HD** — New Backups — http://rgkkw.live/live/[REDACTED]/[REDACTED]/130714.ts
 - **TLC** — Review — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/36.ts
 
 ## Logo Integrity
 
-- Healthy/local references: **2093**
+- Healthy/local references: **2073**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1837,9 +1840,8 @@ These candidates have no verified local logo available yet; no external or place
 - **Rv tv folk songs** [854]
 - **SR MUSIC** [201]
 - **tharun movies** [54]
-- **Alien Nation by DUST** []
-- **Bollywood 4U** [bollywood4u]
-- missing: **39**
+- **Nagorik HD** []
+- missing: **38**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

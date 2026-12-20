@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-20T03:41:25+00:00**
-Source playlist SHA-256: **c6cc24598e4500147d6738f358594ca335d71805bb50cda19c428e021cd6fedd**
+Generated: **2026-12-20T08:31:31+00:00**
+Source playlist SHA-256: **36dd9083efa37c0ea04bf1e1e7bbd8a038677ad54190f3fcca66196485bf9c63**
 
 Status: **PASS**
 
-- Current entries: **2132**
+- Current entries: **2111**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,10 +27,10 @@ Status: **PASS**
 - Orphan Backup entries: **0**
 - Active rows with incomplete required metadata: **2**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **432**
-- Raw resolution/geoblock name tags: **328**
+- Entries missing tvg-language: **412**
+- Raw resolution/geoblock name tags: **329**
 - Missing logos in active groups: **2**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **37**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **36**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
@@ -58,10 +58,10 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 ## Warnings / Manual Review
 
 - active entries with incomplete identity/country/logo metadata: 2
-- entries missing tvg-language: 432
-- raw resolution/geoblock tags in channel names: 328
+- entries missing tvg-language: 412
+- raw resolution/geoblock tags in channel names: 329
 - missing logos: 2
-- New queue candidates pending owner review: 71
+- New queue candidates pending owner review: 46
 
 ## Review-queue logo gaps
 
@@ -101,8 +101,7 @@ These entries have no verified local logo available yet. They remain in the revi
 - **Rv tv folk songs**
 - **SR MUSIC**
 - **tharun movies**
-- **Alien Nation by DUST**
-- **Bollywood 4U**
+- **Nagorik HD**
 - **Colors Gujarati (1080p)**
 
 ## Metadata conflicts
@@ -135,7 +134,9 @@ None.
 - **Janapriyam TV (480p)** — New Channels
 - **Jaya Max (576p)** — New Channels
 - **Jaya TV (1080p)** — New Channels
+- **Movies Now + (1080p)** — New Channels
 - **Nakshatra Digital TV (576p)** — New Channels
+- **Nepal 1 (396p)** — New Channels
 - **One TV (720p)** — New Channels
 - **&prive HD (1080p)** — New Channels
 - **RS Bharat (576p)** — New Channels
@@ -143,7 +144,6 @@ None.
 - **Sidharth TV (576p)** — New Channels
 - **Star Kiran (576p)** — New Channels
 - **Star Suvarna Plus (576p)** — New Channels
-- **Star Tamil Television (360p)** — New Channels
 - **Surya TV (1080p)** — New Channels
 - **Vijay Takkar (576p)** — New Channels
 - **YET Max (720p)** — New Channels
@@ -153,7 +153,7 @@ None.
 - **Zee Sarthak (576p)** — New Channels
 - **Zee Yuva (576p)** — New Channels
 - **Movies Now HD (576p)** — New Channels
-- **Movies Now + (1080p)** — New Channels
+- **Movies Now HD (1080p)** — New Backups
 - **Duronto TV (1080p)** — New Backups
 - **7S Music (576p)** — New Backups
 - **All Time Movies (576p)** — New Backups
@@ -182,6 +182,12 @@ None.
 - **Goldmines Bollywood (576p)** — New Backups
 - **Insync (576p)** — New Backups
 - **Isai Aruvi (576p)** — New Backups
+- **Maha Punjabi (576p)** — New Backups
+- **Movies Now HD (1080p)** — New Backups
+- **Movies Now + (1080p)** — New Backups
+- **Movies Now HD (1080p)** — New Backups
+- **Movies Now + (1080p)** — New Backups
+- **Movies Now + (1080p)** — New Backups
 - **Pasand TV (576p)** — New Backups
 - **Pear TV (576p)** — New Backups
 - **Shemaroo Josh (720p)** — New Backups
@@ -433,12 +439,6 @@ None.
 - **Star Movies HD (1080p)** — Review
 - **Zee Bangla HD (720p)** — Review
 - **Zee Bangla HD (1080p)** — Review
-- **Movies Now HD (1080p)** — Review
-- **Movies Now HD (1080p)** — Review
-- **Movies Now + (1080p)** — Review
-- **Movies Now HD (1080p)** — Review
-- **Movies Now + (1080p)** — Review
-- **Movies Now + (1080p)** — Review
 
 ## Queue validation
 
@@ -482,37 +482,12 @@ None.
 - Rv tv folk songs country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
 - SR MUSIC country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
 - tharun movies country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Alien Nation by DUST country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Bollywood 4U country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Bounce XL country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Charge! country not verified as BD/IN (name matches a known International/foreign channel)
-- Circle country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Clubbing TV UK country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Comet country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Dark Matter TV country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- FrightFlix country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Game Show Network country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- ANN News country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Nagorik HD country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
 - Geo Kahani (576p) has provisional/unverified queue country PK
-- Grit Xtra country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- ION Plus country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- NBCLX country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Popcorn Central country not verified as BD/IN (name matches a known International/foreign channel)
-- Qwest TV Jazz & Beyond country not verified as BD/IN (name matches a known International/foreign channel)
-- Rev'n Action country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Shemaroo Bollywood country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Star Tamil Television (360p) country not verified as BD/IN (id carries a non-BD/IN/PK country suffix)
-- The Asylum country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- The Graham Norton Show country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Undercover Boss Global country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Wipeout Xtra country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Wu Tang Collection country not verified as BD/IN (name matches a known International/foreign channel)
-- XITE Hits country not verified as BD/IN (name matches a known International/foreign channel)
-- XITE Just Chill country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- XITE Reggae Vibes country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
 - GREAT! movies country not verified as BD/IN (name matches a known International/foreign channel)
 - MovieSphere country not verified as BD/IN (name matches a known International/foreign channel)
-- GREAT! romance country not verified as BD/IN (name matches a known International/foreign channel)
-- Stingray Remember the 80s country not verified as BD/IN (name matches a known International/foreign channel)
+- Star Gold HD country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
 
 ## Missing local logo files
 

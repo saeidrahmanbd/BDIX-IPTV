@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-20T03:44:23+00:00**
-IPTV-Playlist.m3u SHA-256: **c6cc24598e4500147d6738f358594ca335d71805bb50cda19c428e021cd6fedd**
+Generated: **2026-12-20T08:34:07+00:00**
+IPTV-Playlist.m3u SHA-256: **36dd9083efa37c0ea04bf1e1e7bbd8a038677ad54190f3fcca66196485bf9c63**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -13,7 +13,7 @@ Generated from the current playlist and latest available stream-health report. C
 - Signed endpoints with expired embedded expiry: **0**
 - Signed endpoints expiring within 72 hours: **0**
 - Signed endpoints with no parseable expiry: **0**
-- Xtream-style credential paths (credentials redacted): **24**
+- Xtream-style credential paths (credentials redacted): **25**
 - Proxy/worker-host routes: **0** (0 primary, 0 Backup)
 - /api/play/ relay routes: **0**
 - Expiry is parsed only from explicit Unix timestamps; opaque signatures remain UNKNOWN and are never guessed.
@@ -22,14 +22,14 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 2132 |
-| Reachable | 1507 |
-| Failed this check | 625 |
+| Streams tested | 2111 |
+| Reachable | 1502 |
+| Failed this check | 609 |
 | Persistent failures (3+ consecutive) | 98 |
 
 ### Persistent failures
 
-- **R Plus Gold** — Backup — consecutive failed days: **4** — 206
+- **R Plus Gold** — Backup — consecutive failed days: **4** — HTTP 404
 - **BBC World** — International — consecutive failed days: **5** — HTTP 404
 - **Hum TV** — Pakistani — consecutive failed days: **3** — HTTP 404
 - **&pictures (720p)** — Review — consecutive failed days: **3** — HTTP 404
@@ -204,6 +204,7 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | Zee Action | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/967.ts |
 | Zee Anmol | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/203.ts |
 | Zee Bangla | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
+| Nagorik HD | New Channels | rgkkw.live | /live/[REDACTED]/[REDACTED]/3802.ts |
 | T Sports HD | New Backups | rgkkw.live | /live/[REDACTED]/[REDACTED]/130714.ts |
 | TLC | Review | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/36.ts |
 
