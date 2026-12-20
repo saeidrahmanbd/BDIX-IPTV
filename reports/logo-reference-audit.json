@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5733,
-  "all_explicitly_referenced_logo_files": 3131,
-  "runtime_referenced_logo_files": 3129,
-  "playlist_referenced_logo_files": 3041,
-  "apparently_unreferenced_by_any_text_file": 2602,
-  "apparently_unreferenced_by_runtime_sources": 2604,
+  "all_explicitly_referenced_logo_files": 3129,
+  "runtime_referenced_logo_files": 3127,
+  "playlist_referenced_logo_files": 3040,
+  "apparently_unreferenced_by_any_text_file": 2604,
+  "apparently_unreferenced_by_runtime_sources": 2606,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -9242,8 +9242,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cadena-elite-dae12812df.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/cafe-film-38f2518256.png": [
@@ -10423,9 +10421,6 @@
     ],
     "logos/d-music-e61046bc15.png": [
       "reports/logo-source-registry.json"
-    ],
-    "logos/dabangg.png": [
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/dance-television-1080p.png": [
       "International-Playlist.m3u",
@@ -16835,9 +16830,6 @@
     ],
     "logos/pulari-tv.png": [
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/punjabi-beats.png": [
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/punjabi-hits.png": [
@@ -23963,8 +23955,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cadena-elite-dae12812df.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/cafe-film-38f2518256.png": [
@@ -25147,9 +25137,6 @@
     ],
     "logos/d-music-e61046bc15.png": [
       "reports/logo-source-registry.json"
-    ],
-    "logos/dabangg.png": [
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/dance-television-1080p.png": [
       "International-Playlist.m3u",
@@ -31586,9 +31573,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/punjabi-beats.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/punjabi-hits.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -36877,6 +36861,7 @@
     "logos/cook-bake.png",
     "logos/cool-fm-98-9-720p.png",
     "logos/cp24.png",
+    "logos/dabangg.png",
     "logos/dazn-ringside.png",
     "logos/dd-kisan.png",
     "logos/dd-news.png",
@@ -38484,6 +38469,7 @@
     "logos/probashi-tv-news.png",
     "logos/ptv.png",
     "logos/punjab-plus-1080p.png",
+    "logos/punjabi-beats.png",
     "logos/qazsport.png",
     "logos/qmusic.png",
     "logos/qtv-3.png",
