@@ -135,6 +135,8 @@ jobs:
             exit 1
           fi
       - name: Discover Bangladesh, India and Pakistan candidates into manual-review queues
+        env:
+          IPTV_DISCOVERY_BASELINE: /tmp/IPTV-Playlist.before.m3u
         run: python scripts/run_bd_discovery_with_policy.py
       - name: Validate exact permanent group order immediately after queue insertion
         run: python scripts/iptv_group_order.py
