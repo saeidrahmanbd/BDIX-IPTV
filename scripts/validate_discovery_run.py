@@ -69,9 +69,34 @@ def parse_playlist(text):
 
 
 def baseline_entries_preserved(before_entries, current_entries):
-    """Require old blocks byte-for-byte and in their original relative order."""
-    current_blocks = iter(entry.get("block", (entry["extinf"], entry["url"])) for entry in current_entries)
-    return all(any(candidate == entry.get("block", (entry["extinf"], entry["url"])) for candidate in current_blocks) for entry in before_entries)
+    """Require owner-curated blocks byte-for-byte and in their original relative order.
+
+    Discovery is explicitly allowed to reconcile the two mutable intake queues:
+    New Channels and New Backups. Primary groups, Backup and Review remain
+    protected. Queue-role reconciliation may move or reclassify old queue rows,
+    so treating those rows as immutable here would reject the workflow's own
+    documented cleanup before stream probing can begin.
+    """
+    mutable_queues = {"new channels", "new backup", "new backups"}
+    protected_before = [
+        entry for entry in before_entries
+        if (entry.get("group") or "").strip().casefold() not in mutable_queues
+    ]
+    protected_current = [
+        entry for entry in current_entries
+        if (entry.get("group") or "").strip().casefold() not in mutable_queues
+    ]
+    current_blocks = iter(
+        entry.get("block", (entry["extinf"], entry["url"]))
+        for entry in protected_current
+    )
+    return all(
+        any(
+            candidate == entry.get("block", (entry["extinf"], entry["url"]))
+            for candidate in current_blocks
+        )
+        for entry in protected_before
+    )
 
 
 def international_group_layout_issues(entries, baseline_entries=()):
