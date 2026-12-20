@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-12-20T02:06:15+00:00**
+Generated: **2026-12-20T02:31:16+00:00**
 IPTV-Playlist.m3u SHA-256: **e97fae29c244bc982ee9a87ab3f7547ecbc2b4cd89c4e4d91b145e07f4fa1238**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 2132 |
-| Reachable | 1485 |
-| Failed this check | 647 |
+| Reachable | 1525 |
+| Failed this check | 607 |
 | Persistent failures (3+ consecutive) | 98 |
 
 ### Persistent failures
@@ -53,7 +53,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Bijoy TV** — Review — consecutive failed days: **12** — HTTP 404
 - **Bijoy TV** — Review — consecutive failed days: **3** — HTTP 404
 - **Biswa Bangla 24** — Review — consecutive failed days: **4** — HTTP 404
-- **Biswa Bangla 24** — Review — consecutive failed days: **4** — Timeout
+- **Biswa Bangla 24** — Review — consecutive failed days: **4** — HTTP 404
 - **Boishakhi TV** — Review — consecutive failed days: **12** — HTTP 404
 - **Boishakhi TV** — Review — consecutive failed days: **12** — HTTP 404
 - **Bollywood** — Review — consecutive failed days: **20** — HTTP 404
@@ -114,7 +114,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **RTV** — Review — consecutive failed days: **3** — HTTP 404
 - **RTV** — Review — consecutive failed days: **12** — HTTP 404
 - **Real Madrid TV** — Review — consecutive failed days: **10** — HTTP 404
-- **Rupashi Bangla TV** — Review — consecutive failed days: **5** — Timeout
+- **Rupashi Bangla TV** — Review — consecutive failed days: **5** — HTTP 404
 - **SA TV** — Review — consecutive failed days: **12** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **3** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **12** — HTTP 404
