@@ -1526,6 +1526,28 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         self.assertTrue(channel_identity_keys(primary_minimax, "Minimax") &
                         channel_identity_keys(backup_minimax, "Minimax (Pakistan) (360p)"))
 
+    def test_orphan_new_backup_moves_to_new_channels_and_backup_only_does_not_represent(self):
+        from discover_bd_in_new_queues import normalize_existing_queue_roles
+
+        fixture = "\n".join([
+            "#EXTM3U",
+            '#EXTINF:-1 tvg-id="BackupOnly.in" tvg-name="Backup Only" group-title="Backup",Backup Only',
+            "https://example.org/backup-only-primary.m3u8",
+            '#EXTINF:-1 tvg-id="MoviesNow.in" tvg-name="Movies Now HD" group-title="New Channels",Movies Now HD',
+            "https://example.org/movies-now.m3u8",
+            '#EXTINF:-1 tvg-id="MoviesNowPlus.in" tvg-name="Movies Now + (1080p)" group-title="New Backups",Movies Now + (1080p)',
+            "https://example.org/movies-now-plus.m3u8",
+            '#EXTINF:-1 tvg-id="BackupOnly.in" tvg-name="Backup Only (720p)" group-title="New Backups",Backup Only (720p)',
+            "https://example.org/backup-only-alt.m3u8",
+        ]) + "\n"
+        normalized, moved_to_channels, moved_to_backups, removed = normalize_existing_queue_roles(fixture)
+        self.assertIn("Movies Now + (1080p)", moved_to_channels)
+        self.assertIn("Backup Only (720p)", moved_to_channels)
+        self.assertEqual(moved_to_backups, [])
+        self.assertEqual(removed, [])
+        self.assertEqual(normalized.count('group-title="New Channels"'), 3)
+        self.assertEqual(normalized.count('group-title="New Backups"'), 0)
+
     def test_current_iptv_new_backups_all_match_a_represented_primary(self):
         from discover_bd_in_new_queues import channel_identity_keys
 
