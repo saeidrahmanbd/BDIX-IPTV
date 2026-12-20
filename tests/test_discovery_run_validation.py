@@ -1636,14 +1636,25 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             for attrs, name, _url in rows
             if (attrs.get("group-title") or "").strip().casefold() not in excluded_primary_groups
         ]
+        # A same-run alternate is valid in New Backups when its matching
+        # first-time identity is still awaiting manual playback in New Channels.
+        # It is not a permanent primary yet, so include that queue only as the
+        # explicit same-run counterpart; Backup and Review never represent it.
+        queued_new_channels = [
+            channel_identity_keys(attrs, name)
+            for attrs, name, _url in rows
+            if (attrs.get("group-title") or "").strip().casefold() == "new channels"
+        ]
         new_backups = [
             (attrs, name) for attrs, name, _url in rows
             if (attrs.get("group-title") or "").strip().casefold() == "new backups"
         ]
         for attrs, name in new_backups:
             keys = channel_identity_keys(attrs, name)
-            self.assertTrue(any(keys & primary for primary in represented),
-                            msg=f"New Backups row lacks a represented identity: {name}")
+            represented_primary = any(keys & primary for primary in represented)
+            same_run_primary = any(keys & queued for queued in queued_new_channels)
+            self.assertTrue(represented_primary or same_run_primary,
+                            msg=f"New Backups row lacks a represented primary or same-run New Channels identity: {name}")
 
     def test_international_probe_excludes_inconclusive_new_candidate_instead_of_review(self):
         import tempfile
