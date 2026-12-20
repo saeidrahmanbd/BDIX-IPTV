@@ -138,6 +138,8 @@ jobs:
           fetch-depth: 0
       - name: Check whether this queued health revision is current
         id: revision
+        env:
+          MANUAL_HEALTH_RUN: ${{ contains(github.event.head_commit.message, '[manual-international-health]') }}
         shell: bash
         run: |
           set -euo pipefail
@@ -174,7 +176,10 @@ jobs:
           # not re-probe 4,000 streams when the published health report already
           # fingerprints the exact current International playlist. Scheduled
           # daily probes always run, even when the playlist bytes are unchanged.
-          if [[ "${GITHUB_EVENT_NAME}" != "schedule" ]]; then
+          # Explicit owner dispatches and [manual-international-health] push
+          # markers are deliberate production probes. Do not suppress them merely
+          # because the last report already matches the playlist fingerprint.
+          if [[ "${GITHUB_EVENT_NAME}" != "schedule" && "${GITHUB_EVENT_NAME}" != "workflow_dispatch" && "${MANUAL_HEALTH_RUN}" != "true" ]]; then
             if python - <<'PY'
           import hashlib
           import re
