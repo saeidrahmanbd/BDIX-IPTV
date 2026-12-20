@@ -1,6 +1,6 @@
 # IPTV Playlist Logo Repair Results
 
-Run time: **2026-12-20 03:46 UTC**  
+Run time: **2026-12-20 04:21 UTC**  
 Repository-first local logo search completed before external lookup.  
 IPTV-org data: loaded  
 Historical mapping index: loaded 336 historical name mappings
@@ -10,7 +10,7 @@ Historical mapping index: loaded 336 historical name mappings
 | Playlist | Entries | References changed | Active missing after | Review missing after | Adult missing metadata (untouched) | Adult entries skipped (all) | Generated fallbacks | Known generic/contaminated refs after | Unresolved repair targets |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | IPTV-Playlist.m3u | 2132 | 0 | 38 | 1 | 0 | 0 | 0 | 0 | 39 |
-| International-Playlist.m3u | 4176 | 9 | 10 | 10 | 374 | 397 | 0 | 0 | 20 |
+| International-Playlist.m3u | 4176 | 0 | 10 | 10 | 374 | 397 | 0 | 0 | 20 |
 
 ## Repair log
 
@@ -59,12 +59,12 @@ Historical mapping index: loaded 336 historical name mappings
 | IPTV-Playlist.m3u | 3004 | Bollywood 4U | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | IPTV-Playlist.m3u | 3875 | Colors Gujarati (1080p) | (missing) | (none) | IPTV-org exact ID: ColorsGujarati.in |  | Download/validation failed: content-addressed logo filename collision: colors-gujarati-9c6989199ef5b1e2c96d.png |
 | IPTV-Playlist.m3u | 3875 | Colors Gujarati (1080p) | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 1825 | Asia Flix TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 1831 | Bigscreen TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 1939 | Sine Plus | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 3109 | Sky Sports GT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 3831 | TVS Music Network | (missing) | (none) | Exact TVSMusicNetwork.us entry and matching logo reference in a public channel playlist |  | Download/validation failed: source response is not a valid supported image |
-| International-Playlist.m3u | 3831 | TVS Music Network | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 1827 | Asia Flix TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 1833 | Bigscreen TV | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 1941 | Sine Plus | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 3111 | Sky Sports GT | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
+| International-Playlist.m3u | 3833 | TVS Music Network | (missing) | (none) | Exact TVSMusicNetwork.us entry and matching logo reference in a public channel playlist |  | Download/validation failed: source response is not a valid supported image |
+| International-Playlist.m3u | 3833 | TVS Music Network | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 4209 | Armenia Premium | (missing) | (none) | Exact Armenia Premium channel listing |  | Download/validation failed: source response is not a valid supported image |
 | International-Playlist.m3u | 4209 | Armenia Premium | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 4423 | CCTV-9 | (missing) | (none) | IPTV-org exact ID: CCTV9.cn |  | Download/validation failed: source response is not a valid supported image |
@@ -81,21 +81,12 @@ Historical mapping index: loaded 336 historical name mappings
 | International-Playlist.m3u | 8097 | 7 RadioVisione (720p) | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 8099 | Abdulmajeed Abdullah (1080p) | (missing) | (none) | IPTV-org exact ID: AbdulmajeedAbdullah.sa |  | Download/validation failed: HTTP Error 403: Forbidden |
 | International-Playlist.m3u | 8099 | Abdulmajeed Abdullah (1080p) | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 8111 | AnimationVideoPhoto WebTV (720p) | (missing) | animationvideophoto-webtv-85af7ee683e3b501eac2.png | [IPTV-org exact ID: AnimationVideoPhotoWebTV.fr](https://direct.animationvideophoto.fr/logo/logo-webtv.png) | IPTV-org public logo dataset — https://github.com/iptv-org/database | replaced |
-| International-Playlist.m3u | 8163 | Canal+ Box Office (720p) | (missing) | canal-plus-box-office-ab63d67e0c67ebd2e133.png | [IPTV-org exact ID: CanalPlusBoxOffice.fr](https://i.imgur.com/RPZFpcH.png) | IPTV-org public logo dataset — https://github.com/iptv-org/database | replaced |
-| International-Playlist.m3u | 8167 | Cine+ Emotion (1080p) | (missing) | cine-plus-emotion-145a9b0f73054e932606.jpg | [IPTV-org exact ID: CinePlusEmotion.fr](https://i.imgur.com/upYjPvc.jpeg) | IPTV-org public logo dataset — https://github.com/iptv-org/database | replaced |
 | International-Playlist.m3u | 8267 | Mohammed Abdo (1080p) | (missing) | (none) | IPTV-org exact ID: MohammedAbdo.sa |  | Download/validation failed: HTTP Error 403: Forbidden |
 | International-Playlist.m3u | 8267 | Mohammed Abdo (1080p) | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 8277 | Sky Cinema Comedy (1080p) | (missing) | (none) | IPTV-org exact ID: SkyCinemaComedy.it |  | Download/validation failed: HTTP Error 404: Not Found |
 | International-Playlist.m3u | 8277 | Sky Cinema Comedy (1080p) | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
 | International-Playlist.m3u | 8279 | Sky Cinema Drama (1080p) | (missing) | (none) | IPTV-org exact ID: SkyCinemaDrama.it |  | Download/validation failed: HTTP Error 404: Not Found |
 | International-Playlist.m3u | 8279 | Sky Cinema Drama (1080p) | (missing) | (none) | none |  | No exact authentic logo source; logo left missing for manual review |
-| International-Playlist.m3u | 8293 | Sky Primafila 18 (1080p) | (missing) | sky-primafila-18-8a768d464f89e1bf4e80.png | [IPTV-org exact ID: SkyPrimafila18.it](https://i.imgur.com/tSH7Jo8.png) | IPTV-org public logo dataset — https://github.com/iptv-org/database | replaced |
-| International-Playlist.m3u | 8307 | TCM Cinema (720p) | (missing) | tcm-cinema-db55a418d641b847b4f1.png | [IPTV-org exact ID: TCMCinema.fr](https://i.imgur.com/fT4XxM6.png) | IPTV-org public logo dataset — https://github.com/iptv-org/database | replaced |
-| International-Playlist.m3u | 8311 | Tribeca Channel (1080p) [Geo-blocked] | (missing) | tribeca-channel-1080p-geo-blocked-db11cc4ccbf843942e8d.png | [IPTV-org exact ID: TribecaChannel.us](https://i.imgur.com/JCpFAll.png) | IPTV-org public logo dataset — https://github.com/iptv-org/database | replaced |
-| International-Playlist.m3u | 8313 | TV4 Film (720p) | (missing) | tv4-film-c4e6ad842618015189ca.svg | [IPTV-org exact ID: TV4Film.se](https://upload.wikimedia.org/wikipedia/commons/a/ac/TV4_Film_Logo_2023.svg) | IPTV-org public logo dataset — https://github.com/iptv-org/database | replaced |
-| International-Playlist.m3u | 8321 | V Film Hits (1080p) | (missing) | v-film-hits-3c077654fa73bb62d2c2.png | [IPTV-org exact ID: VFilmHits.se](https://i.imgur.com/ga6EOsb.png) | IPTV-org public logo dataset — https://github.com/iptv-org/database | replaced |
-| International-Playlist.m3u | 8323 | V Film Premiere (540p) | (missing) | v-film-premiere-6e52e2ddd738a11f882e.png | [IPTV-org exact ID: VFilmPremiere.se](https://i.imgur.com/QdFKe21.png) | IPTV-org public logo dataset — https://github.com/iptv-org/database | replaced |
 
 ## Quality rule
 

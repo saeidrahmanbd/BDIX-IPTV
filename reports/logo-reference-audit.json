@@ -8065,6 +8065,7 @@
     ],
     "logos/animationvideophoto-webtv-85af7ee683e3b501eac2.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/anjan-1080p-not-24-7-822f82bb20bc839d58a1.png": [
@@ -9321,6 +9322,7 @@
     ],
     "logos/canal-plus-box-office-ab63d67e0c67ebd2e133.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/canal-plus-sport-2-sk-430a3721ba.png": [
@@ -9761,7 +9763,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cine-plus-emotion-145a9b0f73054e932606.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/cine-plus-frisson-8ed92ebd854efc32930a.png": [
       "International-Playlist.m3u",
@@ -17856,6 +17859,7 @@
     ],
     "logos/sky-primafila-18-8a768d464f89e1bf4e80.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sky-primafila-2-8a768d464f89e1bf4e80.png": [
@@ -18995,6 +18999,7 @@
     ],
     "logos/tcm-cinema-db55a418d641b847b4f1.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tcm-latin-america-chile-f645084339.png": [
@@ -19609,6 +19614,7 @@
     ],
     "logos/tribeca-channel-1080p-geo-blocked-db11cc4ccbf843942e8d.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tropical-moon-urban-tv-bfad62c13e.png": [
@@ -19776,7 +19782,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tv4-film-c4e6ad842618015189ca.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/tv9-bangla-4c591a017a30e0e64877.png": [
       "International-Playlist.m3u",
@@ -20053,10 +20060,12 @@
     ],
     "logos/v-film-hits-3c077654fa73bb62d2c2.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/v-film-premiere-6e52e2ddd738a11f882e.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/v-gostyakh-u-skazki-ca96918097.png": [
@@ -22817,6 +22826,7 @@
     ],
     "logos/animationvideophoto-webtv-85af7ee683e3b501eac2.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/anjan-1080p-not-24-7-822f82bb20bc839d58a1.png": [
@@ -24080,6 +24090,7 @@
     ],
     "logos/canal-plus-box-office-ab63d67e0c67ebd2e133.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/canal-plus-sport-2-sk-430a3721ba.png": [
@@ -24521,7 +24532,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cine-plus-emotion-145a9b0f73054e932606.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/cine-plus-frisson-8ed92ebd854efc32930a.png": [
       "International-Playlist.m3u",
@@ -32647,6 +32659,7 @@
     ],
     "logos/sky-primafila-18-8a768d464f89e1bf4e80.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/sky-primafila-2-8a768d464f89e1bf4e80.png": [
@@ -33793,6 +33806,7 @@
     ],
     "logos/tcm-cinema-db55a418d641b847b4f1.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tcm-latin-america-chile-f645084339.png": [
@@ -34409,6 +34423,7 @@
     ],
     "logos/tribeca-channel-1080p-geo-blocked-db11cc4ccbf843942e8d.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/tropical-moon-urban-tv-bfad62c13e.png": [
@@ -34577,7 +34592,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/tv4-film-c4e6ad842618015189ca.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/tv9-bangla-4c591a017a30e0e64877.png": [
       "International-Playlist.m3u",
@@ -34854,10 +34870,12 @@
     ],
     "logos/v-film-hits-3c077654fa73bb62d2c2.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/v-film-premiere-6e52e2ddd738a11f882e.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/v-gostyakh-u-skazki-ca96918097.png": [
