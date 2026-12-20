@@ -12,7 +12,7 @@ primary rows are not removed by discovery exclusions.
 # [manual-new-channel-discovery] Fresh daily discovery trigger for 2026-11-20.
 
 from __future__ import annotations
-import json, re, unicodedata, urllib.request
+import json, os, re, unicodedata, urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from collections import Counter
 from datetime import datetime
@@ -1180,6 +1180,15 @@ def main() -> int:
     # Probe and validation remain mandatory before publication.
     new_channels = new_channels[:200]
     new_backups = new_backups[:400]
+
+    # The stream validator's immutable baseline must include the intentional
+    # policy cleanup/role normalization above, but must be captured before any
+    # newly discovered rows are inserted. Otherwise the validator mistakes
+    # permitted queue normalization for mutation of owner-curated playlist rows.
+    baseline_path = os.environ.get("IPTV_DISCOVERY_BASELINE", "").strip()
+    if baseline_path:
+        Path(baseline_path).parent.mkdir(parents=True, exist_ok=True)
+        Path(baseline_path).write_text(original.rstrip() + "\\n", encoding="utf-8")
 
     lines = original.replace("\r", "").splitlines()
     registry_indexes = [i for i, line in enumerate(lines)
