@@ -146,12 +146,6 @@ IPTV_DOCUMENTARY_MARKERS = re.compile(
     r"\b(?:documentar(?:y|ies)|wildlife|nature|history|science|discovery(?:\s+(?:channel|world|turbo))?|"
     r"national\s+geographic|nat\s*geo|animal\s+planet|history\s*tv)\b", re.I
 )
-SOUTH_ASIAN_LANGUAGE_CODES = {
-    "ben", "beng", "bn", "hin", "hi", "urd", "ur", "pan", "pun", "pa",
-    "tam", "ta", "tel", "te", "mal", "ml", "kan", "kn", "guj", "gu",
-    "mar", "mr", "ori", "or", "asm", "as", "snd", "sd", "nep", "ne",
-    "kas", "ks", "kok", "mai", "mni", "brx", "doi", "san", "sa",
-}
 DISCOVERY_EXTRA_CATEGORY_PATTERNS = {}
 
 def discovery_baseline_text(original: str) -> str:
@@ -511,56 +505,112 @@ def parse(text: str):
 
 
 def channel_country(a: dict[str, str], fallback: str | None = None) -> str | None:
-    """Resolve BD/IN from .bd/.in IDs, then source feed, then tvg-country."""
+    """Resolve a channel's country from channel-level identity metadata only.
+
+    Order of evidence, per docs/PLAYLIST-AUTOMATION-POLICY.md:
+    1. A channel ID country suffix (``name.bd@SD``). Two different suffixes are
+       ambiguous and resolve to None.
+    2. Otherwise the channel's own ``tvg-country``.
+    A conflicting ``tvg-country`` next to an ID suffix is stale metadata; the
+    ID wins and the conflict is still visible to ``evaluate``.
+
+    A source feed's label (``x-discovery-source-country``, or the ``fallback``
+    argument carried from the feed) is never proof of a channel's country: an
+    aggregator's "India" feed carries Pakistani, Bangladeshi and foreign
+    channels. The label is ignored entirely.
+    """
+    del fallback  # feed-level labels are deliberately ignored
     id_countries = {
         code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
         if (code := id_country(value))
     }
-    if "IN" in id_countries:
-        return "IN"
-    if "BD" in id_countries:
-        return "BD"
-    if "PK" in id_countries:
-        return "PK"
-    source = str(a.get("x-discovery-source-country", "") or fallback or "").strip().casefold()
-    if source in {"bangladesh", "bd"}:
-        return "BD"
-    if source in {"india", "in"}:
-        return "IN"
-    if source in {"pakistan", "pk"}:
-        return "PK"
-    declared = (a.get("tvg-country") or "").strip().upper()
-    if declared in {"BD", "IN", "PK"}:
+    if len(id_countries) > 1:
+        return None  # ambiguous: the channel's own IDs disagree
+    if id_countries:
+        (resolved,) = id_countries
+        return resolved
+    declared = str(a.get("tvg-country", "") or "").strip().upper()
+    if re.fullmatch(r"[A-Z]{2}", declared):
         return declared
+    # Stream-level corroboration is consulted only when the record makes no
+    # channel-level country claim of its own; see with_url_corroboration().
+    corroborated = str(a.get(URL_CORROBORATED_COUNTRY_KEY, "") or "").strip().upper()
+    if re.fullmatch(r"[A-Z]{2}", corroborated):
+        return corroborated
     return None
 
 
+# Internal key set only by with_url_corroboration(). Source playlists cannot
+# supply it: the helper strips any value found in a source record first.
+URL_CORROBORATED_COUNTRY_KEY = "_url-corroborated-country"
+
+
+def _own_country_claims(a: dict[str, str]) -> set[str]:
+    """Every channel-level country claim the record carries itself (IDs and tvg-country)."""
+    claims = {
+        code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
+        if (code := id_country(value))
+    }
+    declared = str(a.get("tvg-country", "") or "").strip().upper()
+    if re.fullmatch(r"[A-Z]{2}", declared):
+        claims.add(declared)
+    return claims
+
+
+def url_identity_index(entries) -> dict[str, dict[str, set[str]]]:
+    """Map each exact stream URL to its identity-bearing copies.
+
+    For each URL the index keeps the country claims (``countries``) and the
+    normalized display names (``names``) of every copy that carries its own
+    channel-level country claim. A URL whose copies conflict (two countries,
+    or an ambiguous record with two ID suffixes) is poisoned with the sentinel
+    "CONFLICT" in ``countries`` so it can corroborate nothing.
+    """
+    index: dict[str, dict[str, set[str]]] = {}
+    for a, name, url in entries:
+        key = stream_url_key(url)
+        if not key:
+            continue
+        claims = _own_country_claims(a)
+        if not claims:
+            continue
+        entry = index.setdefault(key, {"countries": set(), "names": set()})
+        if len(claims) > 1:
+            entry["countries"].add("CONFLICT")
+        else:
+            entry["countries"].update(claims)
+        entry["names"].add(norm(name))
+    return index
+
+
+def with_url_corroboration(a: dict[str, str], name: str, url: str, index) -> dict[str, str]:
+    """Return a copy of ``a`` that carries the stream's country only under two exact signals.
+
+    Both must hold: the stream URL is identical to an identity-bearing copy,
+    and that copy's normalized display name is identical to this record's.
+    Every identity-bearing copy of the URL must agree on one country. Names
+    are a required second condition, never sufficient on their own. A record
+    with its own country claim is returned without any inferred country, and
+    any value of the internal key supplied by the source is discarded.
+    """
+    record = {k: v for k, v in a.items() if k != URL_CORROBORATED_COUNTRY_KEY}
+    if _own_country_claims(record):
+        return record
+    entry = index.get(stream_url_key(url))
+    if not entry:
+        return record
+    countries = entry["countries"]
+    if len(countries) == 1 and "CONFLICT" not in countries and norm(name) in entry["names"]:
+        record[URL_CORROBORATED_COUNTRY_KEY] = next(iter(countries))
+    return record
+    claims = index.get(stream_url_key(url), set())
+    if len(claims) == 1 and "CONFLICT" not in claims:
+        record[URL_CORROBORATED_COUNTRY_KEY] = next(iter(claims))
+    return record
 
 def is_exceptional_international_news(a: dict[str, str]) -> bool:
     ids = {base_id(a.get(k, "")) for k in ("tvg-id", "channel-id") if a.get(k)}
     return bool(ids & EXCEPTIONAL_INTERNATIONAL_NEWS_IDS)
-
-
-def is_fashion_channel(a: dict[str, str], name: str) -> bool:
-    fields = ("tvg-genre", "tvg-category", "tvg-content", "group-title", "tvg-description", "description", "tvg-name")
-    values = " ".join([name] + [str(a.get(k, "")) for k in fields])
-    return bool(re.search(r"\b(?:fashion|fashiontv|fashion\s*tv|runway|style\s*channel)\b", values, re.I))
-
-
-def is_diaspora_channel(a: dict[str, str], name: str) -> bool:
-    languages = {
-        part.strip().casefold()
-        for part in re.split(r"[;,/|\s]+", str(a.get("tvg-language", "")))
-        if part.strip()
-    }
-    if languages & SOUTH_ASIAN_LANGUAGE_CODES:
-        return True
-    values = " ".join((name, a.get("tvg-name", ""), a.get("tvg-description", ""), a.get("description", "")))
-    return bool(re.search(
-        r"\b(?:bangla|bengali|punjabi|urdu|hindi|tamil|telugu|malayalam|kannada|"
-        r"gujarati|marathi|odia|assamese|sindhi|nepali|bhojpuri|konkani)\b",
-        values, re.I
-    ))
 
 
 def is_religious_context(a: dict[str, str], name: str) -> bool:
@@ -619,10 +669,11 @@ def prohibited_channel(
 
     resolved_country = channel_country(a, country)
     if iptv_discovery:
-        # Bangladesh is explicitly unrestricted by genre. The religious-content
-        # confirmation gate applies only to Indian/Pakistani discovery, where
-        # religious channels are outside the owner's permitted genre allowlist.
-        if resolved_country in {"IN", "PK"} and is_religious_context(a, name):
+        # Bangladesh is eligible across genres, but religious channels must be
+        # positively Islamic (docs/PLAYLIST-AUTOMATION-POLICY.md). India and
+        # Pakistan also reject religious channels outside the Movies/Music/
+        # Entertainment allowlist, so the same confirmation gate applies there.
+        if resolved_country in {"BD", "IN", "PK"} and is_religious_context(a, name):
             identity_text = " ".join((name, a.get("tvg-name", ""), a.get("tvg-id", ""), a.get("channel-id", ""), a.get("tvg-description", ""), a.get("description", "")))
             if IPTV_NON_ISLAMIC_RELIGIOUS_MARKERS.search(identity_text):
                 return "non-Islamic religious channel is prohibited"
@@ -732,8 +783,8 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
         return None, forbidden
 
     resolved_country = channel_country(a, fallback_country)
-    diaspora = is_diaspora_channel(a, name)
-    fashion = is_fashion_channel(a, name)
+    # Diaspora status, South Asian language, Fashion and feed labels never
+    # override country eligibility. Only channel-level country evidence counts.
     international_news = is_exceptional_international_news(a)
     if resolved_country not in {"BD", "IN", "PK"}:
         return None, "country is unknown, conflicting, or outside Bangladesh/India/Pakistan"
@@ -745,9 +796,11 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
     declared_country = str(a.get("tvg-country", "")).strip().upper()
     id_confirms_resolved_country = resolved_country in explicit_id_countries
     if re.fullmatch(r"[A-Z]{2}", declared_country) and declared_country != resolved_country:
-        if not (diaspora or fashion or international_news or id_confirms_resolved_country):
+        # A channel ID that agrees with the resolved country takes precedence
+        # over stale tvg-country metadata; any other conflict is rejected.
+        if not id_confirms_resolved_country:
             return None, f"country metadata conflict: declared {declared_country}, resolved {resolved_country}"
-    if explicit_id_countries - {resolved_country} and not (diaspora or fashion or international_news):
+    if explicit_id_countries - {resolved_country}:
         return None, "channel ID country conflicts with the resolved country"
 
     if resolved_country in {"IN", "PK"} or international_news:
@@ -1138,6 +1191,15 @@ def main() -> int:
     # Process results in configured source order for reproducible tie-breaking.
     source_order = {source: index for index, (_, source) in enumerate(SOURCES)}
     fetched_sources.sort(key=lambda item: source_order[item[1]])
+    # Exact stream-URL identity across all successfully fetched feeds. A copy
+    # with no channel-level country inherits it only when the same URL has an
+    # identity-bearing copy with the same normalized name and no conflicting
+    # country. A name match is a required second condition, never sufficient alone.
+    url_index = url_identity_index(
+        (a, name, url)
+        for _, _, source_entries, fetch_error in fetched_sources if not fetch_error
+        for a, name, url in source_entries
+    )
     for source_country, source, source_entries, fetch_error in fetched_sources:
         source_label = f"{source_country} [{source}]"
         if fetch_error:
@@ -1148,9 +1210,12 @@ def main() -> int:
         for a, name, url in source_entries:
             key = stream_url_key(url)
             endpoint_family = stream_endpoint_family_key(url)
-            normalized, reason = evaluate(source_country, a, name, url)
+            record = with_url_corroboration(a, name, url, url_index)
+            normalized, reason = evaluate(source_country, record, name, url)
             if normalized is not None and key not in seen_source_urls and endpoint_family not in seen_endpoint_families:
                 resolved_country = channel_country(normalized, source_country if source_country in COUNTRY_CODE else None)
+                if URL_CORROBORATED_COUNTRY_KEY in normalized:
+                    source_stats[f"{source_label}: country inherited from identical stream URL in another feed"] += 1
                 if resolved_country not in {"BD", "IN", "PK"}:
                     rejected += 1
                     reasons["supplemental feed lacks BD/IN/PK country evidence"] += 1
@@ -1237,7 +1302,8 @@ def main() -> int:
         "- Source-provided VLC HTTP referrer/origin/user-agent options are preserved only when syntactically valid; cookies, arbitrary directives and DRM options are never imported.",
         "- Automated stream probes remain mandatory. Verified streams are distinguished from inconclusive responses; manual playback review remains the owner's final decision.",
         "- **Country feeds are primary; supplemental region/language feeds are candidate discovery indexes only. Every supplemental candidate must independently resolve to BD, IN or PK from channel ID or tvg-country.**",
-        "- Bangladesh channels of all genres are eligible. Indian and Pakistani candidates must meet the existing positive genre gate and exclusions; no prohibited category is relaxed.",
+        "- Bangladesh channels of all genres are eligible; religious channels must be positively verified as Islamic. Indian and Pakistani candidates must meet the existing positive genre gate and exclusions; no prohibited category is relaxed.",
+        "- Country comes only from channel-level evidence: a channel ID suffix, the channel's own tvg-country, or an identical stream URL whose normalized name also matches and whose identity-bearing copies agree. Feed labels, diaspora status and language never establish or override country.",
         "- Existing primary, Backup and Review rows are preserved byte-for-byte; only policy-invalid rows in New Channels/New Backups are removed. Identity-only conflicts remain visible for manual inspection.",
 
         "- Existing playlist EXTINF/URL blocks, group assignments, channel numbers and relative order are preserved byte-for-byte.",

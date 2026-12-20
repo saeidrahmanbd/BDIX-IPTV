@@ -277,17 +277,18 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                     attrs, name, source, discovery=True, iptv_discovery=True
                 ))
 
-    def test_regional_diaspora_channel_with_ca_id_is_not_rejected_from_india_feed(self):
+    def test_regional_diaspora_channel_with_ca_id_is_excluded_from_india_feed(self):
+        # Owner policy (PR #647 / this repair): other countries are excluded from
+        # automatic discovery, and a source feed's label is never country proof.
+        # A CA-identified channel therefore cannot enter through an India feed.
         attrs = {
             "tvg-id": "GaundaPunjabTV.ca@SD", "tvg-country": "CA",
             "tvg-language": "pan", "group-title": "Entertainment",
             "x-discovery-source-country": "IN",
         }
-        self.assertIsNone(explicit_foreign_country(attrs, "Gaunda Punjab TV"))
-        self.assertTrue(is_indian_discovery_candidate(attrs, "Gaunda Punjab TV"))
-        self.assertIsNone(prohibited_channel(attrs, "Gaunda Punjab TV", "IN", discovery=True, iptv_discovery=True))
         candidate, reason = evaluate("India", attrs, "Gaunda Punjab TV", "https://example.org/punjabi/live.m3u8")
-        self.assertIsNotNone(candidate, reason)
+        self.assertIsNone(candidate)
+        self.assertIn("outside", reason)
     def test_indian_id_suffix_applies_indian_genre_restrictions_even_in_bd_source_feed(self):
         for channel_id, name, genre in [
             ("NationalGeographic.in@HD", "National Geographic", "Documentary"),
@@ -501,9 +502,6 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             ("Business Bangladesh", "Business"),
             ("News Bangladesh", "News"),
             ("Kids Bangladesh", "Kids"),
-            ("Islamic Bangladesh", "Religious"),
-            ("Religious Bangladesh", "Religious"),
-            ("Christian Bangla", "Religious"),
         ]
         for name, group in examples:
             with self.subTest(name=name, group=group):
@@ -650,13 +648,13 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "History TV18 HD (1080p)",
         })
         self.assertIn("Channel 24", filtered)
-    def test_iptv_evaluate_uses_india_source_country_despite_misleading_metadata(self):
+    def test_iptv_evaluate_does_not_let_an_india_feed_label_make_a_us_channel_eligible(self):
         attrs = {"tvg-country": "US", "tvg-id": "VyasChannel.us", "group-title": "General"}
         candidate, reason = evaluate(
             "India", attrs, "Vyas Channel", "https://example.org/vyas.m3u8"
         )
         self.assertIsNone(candidate)
-        self.assertIn("education", reason)
+        self.assertIn("outside", reason)
 
 
     def test_non_islamic_indian_religious_channels_are_rejected(self):
@@ -969,17 +967,26 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertIn("SportOutdoor.tv", filtered)
         self.assertIn("T Sports HD", filtered)
 
-    def test_bangladesh_religious_channels_do_not_require_islamic_confirmation(self):
-        examples = (
+    def test_bangladesh_religious_channels_require_positive_islamic_identity(self):
+        # Bangladesh is eligible across genres, but religious channels must be
+        # positively Islamic. Non-Islamic and unconfirmed religious rows are rejected.
+        islamic = (
             ("Quran TV", "QuranTV.bd"),
-            ("Religious Bangladesh", "UnknownReligious.bd"),
-            ("Christian TV", "ChristianTV.bd"),
-            ("Disha TV", "DishaTV.bd"),
+            ("Islamic Bangladesh", "IslamicBangladesh.bd"),
         )
-        for name, channel_id in examples:
+        for name, channel_id in islamic:
             with self.subTest(name=name):
                 attrs = {"tvg-id": channel_id, "tvg-country": "BD", "group-title": "Religious"}
                 self.assertIsNone(prohibited_channel(attrs, name, "BD", iptv_discovery=True))
+        rejected = (
+            ("Christian TV", "ChristianTV.bd", "non-Islamic religious channel is prohibited"),
+            ("Disha TV", "DishaTV.bd", "non-Islamic religious channel is prohibited"),
+            ("Religious Bangladesh", "UnknownReligious.bd", "religious channel is not confirmed Islamic"),
+        )
+        for name, channel_id, reason in rejected:
+            with self.subTest(name=name):
+                attrs = {"tvg-id": channel_id, "tvg-country": "BD", "group-title": "Religious"}
+                self.assertEqual(prohibited_channel(attrs, name, "BD", iptv_discovery=True), reason)
 
 
 

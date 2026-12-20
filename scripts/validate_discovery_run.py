@@ -630,23 +630,18 @@ def probe_mode(playlist, report, baseline, mode):
                     f"- Excluded inconclusive International candidate {e['name']} from {e['group']} — {reason}; no manual-review queue."
                 )
                 continue
-            if e["group"].casefold() in {"new backup", "new backups", "adult"}:
-                current = update_lines.get(e["start"], e["extinf"])
-                current = discovery.set_attr(current, "group-title", "Review")
-                hold_reason = ("unverified-backup-stream" if e["group"].casefold() in {"new backup", "new backups", "backup", "backups"} else "unverified-special-primary")
-                current = discovery.set_attr(current, "x-discovery-hold-reason", hold_reason)
-                update_lines[e["start"]] = current
-                if hold_reason == "unverified-backup-stream":
-                    counts["unverified backup streams moved to Review"] += 1
-                    details.append(f"- Moved unverified alternate stream {e['name']} from {e['group']} to Review — probe was inconclusive ({reason}).")
-                else:
-                    counts["unverified Adult primary streams moved to Review"] += 1
-                    details.append(f"- Moved unverified {e['group']} candidate {e['name']} to Review — probe was inconclusive ({reason}).")
-            else:
-                counts["inconclusive streams retained for manual review"] += 1
-                details.append(
-                    f"- Retained {e['name']} in {e['group']} for manual review — stream probe was inconclusive ({reason})."
-                )
+            if e["group"].casefold() == "adult":
+                # Unverified Adult candidates are not queued for manual testing.
+                remove_starts.add(e["start"])
+                counts["unverified Adult candidates excluded"] += 1
+                details.append(f"- Excluded unverified Adult candidate {e['name']} — probe was inconclusive ({reason}).")
+                continue
+            # New Channels and New Backups keep inconclusive rows for the owner's
+            # manual playback check. Discovery never places candidates in Review.
+            counts["inconclusive streams retained for manual review"] += 1
+            details.append(
+                f"- Retained {e['name']} in {e['group']} for manual review — stream probe was inconclusive ({reason})."
+            )
 
         logo_entry = dict(e)
         logo_entry["extinf"] = update_lines.get(e["start"], e["extinf"])
@@ -709,15 +704,38 @@ def probe_mode(playlist, report, baseline, mode):
                         f"- Reclassified duplicate primary candidate {entry['name']} from New Channels to New Backups — the channel already has a represented primary."
                     )
                 else:
-                    held = discovery.set_attr(current_extinf, "group-title", "Review")
-                    held = discovery.set_attr(held, "x-discovery-hold-reason", "unrepresented-new-channel-alternate")
-                    update_lines[entry["start"]] = held
-                    counts["new-channel alternates moved to Review"] += 1
+                    # Its first-time primary is queued in New Channels this run, so the
+                    # alternate belongs in New Backups. Orphans are excluded below.
+                    update_lines[entry["start"]] = discovery.set_attr(current_extinf, "group-title", "New Backups")
+                    counts["new-channel alternates classified as New Backups"] += 1
                     details.append(
-                        f"- Moved alternate candidate {entry['name']} from New Channels to Review — its first-time primary is still awaiting promotion."
+                        f"- Classified alternate candidate {entry['name']} as New Backups — its first-time primary is queued in New Channels this run."
                     )
             else:
                 seen_new_primary_keys.update(keys)
+
+    if mode == "iptv":
+        # A New Backups row survives only if its identity is represented by a
+        # surviving primary: a protected primary, or a New Channels row kept
+        # this run. Otherwise it would be an orphan alternate, so it is excluded.
+        non_primary_groups = {"new backup", "new backups", "backup", "backups", "review", "not playing", "adult", "test"}
+        surviving_primary_keys = set()
+        for entry in entries:
+            if entry["start"] in remove_starts:
+                continue
+            final_attrs = attrs(update_lines.get(entry["start"], entry["extinf"]))
+            if final_attrs.get("group-title", "").strip().casefold() not in non_primary_groups:
+                surviving_primary_keys.update(bd_discovery.channel_identity_keys(final_attrs, entry["name"]))
+        for e in probe_targets:
+            if e["start"] in remove_starts:
+                continue
+            final_attrs = attrs(update_lines.get(e["start"], e["extinf"]))
+            if final_attrs.get("group-title", "").strip().casefold() not in {"new backup", "new backups"}:
+                continue
+            if not bd_discovery.channel_identity_keys(final_attrs, e["name"]) & surviving_primary_keys:
+                remove_starts.add(e["start"])
+                counts["alternates without a surviving primary excluded"] += 1
+                details.append(f"- Excluded alternate candidate {e['name']} — no surviving primary identity in this run.")
 
     # Report the final post-reclassification queue groups for both IPTV and
     # International runs. Counting original groups, or limiting these counters
@@ -783,8 +801,9 @@ def probe_mode(playlist, report, baseline, mode):
         f"- Verified alternate streams retained in New Backups: {counts['verified alternate streams retained in New Backups']}",
         f"- Inconclusive candidates retained for manual review: {counts['inconclusive streams retained for manual review']}",
         f"- Inconclusive new International candidates excluded from automatic queues: {counts['inconclusive new International candidates excluded']}",
-        f"- Unverified backup streams moved to Review: {counts['unverified backup streams moved to Review']}",
-        f"- Alternate streams awaiting promotion of their first-time primary moved to Review: {counts['new-channel alternates moved to Review']}",
+        f"- Alternate streams classified as New Backups (primary queued this run): {counts['new-channel alternates classified as New Backups']}",
+        f"- Alternates excluded because no surviving primary identity remained: {counts['alternates without a surviving primary excluded']}",
+        f"- Unverified Adult candidates excluded: {counts['unverified Adult candidates excluded']}",
         f"- Definitively dead new candidates removed: {counts['definitively dead new candidates removed']}",
         f"- Duplicate newly discovered stream entries removed: {counts['duplicate discovery entries removed']}",
         f"- Duplicate primary candidates reclassified as alternate streams: {counts['duplicate primary candidates reclassified as alternate streams']}",

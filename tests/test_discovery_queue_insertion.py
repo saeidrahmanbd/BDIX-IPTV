@@ -115,10 +115,13 @@ class DiscoveryQueueInsertionTests(unittest.TestCase):
                 row("New Candidate", "new channels", "https://example.org/new.m3u8"),
                 REGISTRY,
             )
-    def test_bangladesh_allows_religious_genre_under_unrestricted_country_policy(self):
+    def test_bangladesh_religious_genre_requires_positive_islamic_identity(self):
         attrs = {"tvg-country": "BD", "tvg-genre": "Religious"}
-        result, reason = discovery.evaluate("Bangladesh", attrs, "Christian Faith Channel", "https://example.org/live.m3u8")
+        result, reason = discovery.evaluate("Bangladesh", attrs, "Islamic Bangla Channel", "https://example.org/live.m3u8")
         self.assertIsNotNone(result, reason)
+        result, reason = discovery.evaluate("Bangladesh", attrs, "Christian Faith Channel", "https://example.org/live.m3u8")
+        self.assertIsNone(result)
+        self.assertIn("non-Islamic", reason)
 
     def test_india_and_pakistan_reject_news(self):
         for country, code in (("India", "IN"), ("Pakistan", "PK")):
