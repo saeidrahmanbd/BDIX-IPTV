@@ -28,6 +28,13 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
     def test_dominican_republic_iso_code_maps_to_permanent_group_title(self):
         self.assertEqual(discovery.country_group("DO"), "Dominican Republic")
 
+    def test_retired_endpoint_hash_is_stable_and_opaque(self):
+        url = "https://example.org/live/movie.m3u8?token=secret"
+        digest = discovery.retired_endpoint_hash(url)
+        self.assertEqual(len(digest), 64)
+        self.assertEqual(digest, discovery.retired_endpoint_hash(url))
+        self.assertNotIn("secret", digest)
+
     def test_report_states_strict_worldwide_movies_music_only_policy(self):
         summary = discovery.INTERNATIONAL_DISCOVERY_POLICY_SUMMARY
         self.assertIn("any verified country", summary)
