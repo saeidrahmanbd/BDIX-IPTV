@@ -8,6 +8,35 @@ from discover_bd_in_new_queues import parse as parse_bd_playlist
 
 
 class DiscoveryRunValidationTests(unittest.TestCase):
+    def test_owner_curated_rows_survive_discovery_queue_reconciliation(self):
+        from validate_discovery_run import baseline_entries_preserved
+
+        before = [
+            {"group": "Bangladesh", "extinf": 'A', "url": "https://x/a", "block": ("A", "https://x/a")},
+            {"group": "New Channels", "extinf": 'B', "url": "https://x/b", "block": ("B", "https://x/b")},
+            {"group": "New Backups", "extinf": 'C', "url": "https://x/c", "block": ("C", "https://x/c")},
+            {"group": "Backup", "extinf": 'D', "url": "https://x/d", "block": ("D", "https://x/d")},
+            {"group": "Review", "extinf": 'E', "url": "https://x/e", "block": ("E", "https://x/e")},
+        ]
+        # Existing intake rows can be reclassified/reordered; curated rows cannot.
+        current = [before[0], before[2], before[1], before[3], before[4]]
+        self.assertTrue(baseline_entries_preserved(before, current))
+
+    def test_owner_curated_row_mutation_still_blocks_discovery(self):
+        from validate_discovery_run import baseline_entries_preserved
+
+        before = [
+            {"group": "Bangladesh", "extinf": 'A', "url": "https://x/a", "block": ("A", "https://x/a")},
+            {"group": "Backup", "extinf": 'B', "url": "https://x/b", "block": ("B", "https://x/b")},
+            {"group": "Review", "extinf": 'C', "url": "https://x/c", "block": ("C", "https://x/c")},
+        ]
+        current = [
+            before[0],
+            {"group": "Backup", "extinf": 'B changed', "url": "https://x/b", "block": ("B changed", "https://x/b")},
+            before[2],
+        ]
+        self.assertFalse(baseline_entries_preserved(before, current))
+
     def test_fashion_tv_is_excluded_for_every_country(self):
         import discover_international_channels as discovery
 
