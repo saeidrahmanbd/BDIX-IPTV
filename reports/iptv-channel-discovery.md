@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-12-20T05:28:08+06:00** (Asia/Dhaka)
+Generated: **2026-12-20T07:52:55+06:00** (Asia/Dhaka)
 
 - Sources: 44 independent country, regional, language, and curated playlist feeds. Supplemental sources are candidate indexes only; country and genre policy is revalidated per channel.
 - Source-provided VLC HTTP referrer/origin/user-agent options are preserved only when syntactically valid; cookies, arbitrary directives and DRM options are never imported.
@@ -26,9 +26,9 @@ Generated: **2026-12-20T05:28:08+06:00** (Asia/Dhaka)
 - Bangladesh [https://raw.githubusercontent.com/Mrbotrx/BDXI_KB/main/playlists/Bangladesh.m3u8]: records: 27
 - Bangladesh [https://raw.githubusercontent.com/amazeyourself/m3u/main/akashgo.m3u]: eligible unique streams: 2
 - Bangladesh [https://raw.githubusercontent.com/amazeyourself/m3u/main/akashgo.m3u]: records: 45
-- Bangladesh [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bd.m3u]: records: 38
+- Bangladesh [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bd.m3u]: records: 35
 - India [https://iptv-org.github.io/iptv/countries/in.m3u]: eligible unique streams: 2
-- India [https://iptv-org.github.io/iptv/countries/in.m3u]: records: 821
+- India [https://iptv-org.github.io/iptv/countries/in.m3u]: records: 822
 - India [https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/in.m3u]: eligible unique streams: 13
 - India [https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/in.m3u]: records: 544
 - India [https://raw.githubusercontent.com/Mrbotrx/BDXI_KB/main/playlists/India.m3u8]: eligible unique streams: 1
@@ -41,7 +41,7 @@ Generated: **2026-12-20T05:28:08+06:00** (Asia/Dhaka)
 - India [https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india.m3u]: eligible unique streams: 145
 - India [https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india.m3u]: records: 2283
 - India [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u]: eligible unique streams: 1
-- India [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u]: records: 1823
+- India [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u]: records: 1824
 - India [https://raw.githubusercontent.com/ttmttm/iptv_2026/master/streams/in.m3u]: eligible unique streams: 3
 - India [https://raw.githubusercontent.com/ttmttm/iptv_2026/master/streams/in.m3u]: records: 736
 - India [https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist-english-india.m3u]: records: 34
@@ -50,23 +50,23 @@ Generated: **2026-12-20T05:28:08+06:00** (Asia/Dhaka)
 - Pakistan [https://iptv-org.github.io/iptv/countries/pk.m3u]: records: 105
 - Pakistan [https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/pk.m3u]: records: 20
 - Pakistan [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pk.m3u]: eligible unique streams: 1
-- Pakistan [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pk.m3u]: records: 126
+- Pakistan [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/pk.m3u]: records: 124
 - South Asia [https://iptv-org.github.io/iptv/languages/asm.m3u]: records: 16
 - South Asia [https://iptv-org.github.io/iptv/languages/ben.m3u]: records: 91
 - South Asia [https://iptv-org.github.io/iptv/languages/guj.m3u]: records: 23
-- South Asia [https://iptv-org.github.io/iptv/languages/hin.m3u]: records: 336
+- South Asia [https://iptv-org.github.io/iptv/languages/hin.m3u]: records: 337
 - South Asia [https://iptv-org.github.io/iptv/languages/kan.m3u]: records: 29
 - South Asia [https://iptv-org.github.io/iptv/languages/mal.m3u]: records: 84
 - South Asia [https://iptv-org.github.io/iptv/languages/mar.m3u]: records: 22
 - South Asia [https://iptv-org.github.io/iptv/languages/ori.m3u]: records: 12
-- South Asia [https://iptv-org.github.io/iptv/languages/pan.m3u]: records: 75
+- South Asia [https://iptv-org.github.io/iptv/languages/pan.m3u]: records: 76
 - South Asia [https://iptv-org.github.io/iptv/languages/tam.m3u]: records: 107
 - South Asia [https://iptv-org.github.io/iptv/languages/tel.m3u]: records: 67
 - South Asia [https://iptv-org.github.io/iptv/languages/urd.m3u]: records: 86
-- South Asia [https://iptv-org.github.io/iptv/regions/sas.m3u]: records: 1162
+- South Asia [https://iptv-org.github.io/iptv/regions/sas.m3u]: records: 1163
 - South Asia [https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u]: records: 4571
 - South Asia [https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8]: records: 2194
-- South Asia [https://raw.githubusercontent.com/Mrbotrx/BD-OTT-PLAYLIST/main/india/India_vip.m3u]: records: 379
+- South Asia [https://raw.githubusercontent.com/Mrbotrx/BD-OTT-PLAYLIST/main/india/India_vip.m3u]: records: 378
 - South Asia [https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/extended_working.m3u]: eligible unique streams: 1
 - South Asia [https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/extended_working.m3u]: records: 6415
 - South Asia [https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/main_working.m3u]: eligible unique streams: 20
@@ -77,7 +77,7 @@ Generated: **2026-12-20T05:28:08+06:00** (Asia/Dhaka)
 - South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u]: records: 9797
 - South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_COMPLETE.m3u]: records: 24145
 - South Asia [https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u]: eligible unique streams: 1
-- South Asia [https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u]: records: 326
+- South Asia [https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u]: records: 327
 - South Asia [https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u]: eligible unique streams: 4
 - South Asia [https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u]: records: 1416
 - South Asia [https://raw.githubusercontent.com/tunnabri-ops/BDIX-IPTV/main/bdix/playlist.m3u]: records: 311
@@ -89,7 +89,7 @@ Generated: **2026-12-20T05:28:08+06:00** (Asia/Dhaka)
 - Indian business channel is prohibited: 140
 - Indian education channel is prohibited: 251
 - Indian knowledge channel is prohibited: 36
-- Indian news channel is prohibited: 4626
+- Indian news channel is prohibited: 4625
 - Pakistani news channel is prohibited: 215
 - bad word (vod/test/proxy/...): 2
 - channel ID conflicts with display name; identity not staged as a backup: 8
@@ -122,7 +122,7 @@ Generated: **2026-12-20T05:28:08+06:00** (Asia/Dhaka)
 - channel country BS is outside Bangladesh/India/Pakistan: 20
 - channel country BY is outside Bangladesh/India/Pakistan: 86
 - channel country BZ is outside Bangladesh/India/Pakistan: 22
-- channel country CA is outside Bangladesh/India/Pakistan: 749
+- channel country CA is outside Bangladesh/India/Pakistan: 750
 - channel country CD is outside Bangladesh/India/Pakistan: 43
 - channel country CG is outside Bangladesh/India/Pakistan: 11
 - channel country CH is outside Bangladesh/India/Pakistan: 146
@@ -150,7 +150,7 @@ Generated: **2026-12-20T05:28:08+06:00** (Asia/Dhaka)
 - channel country ET is outside Bangladesh/India/Pakistan: 6
 - channel country FI is outside Bangladesh/India/Pakistan: 135
 - channel country FO is outside Bangladesh/India/Pakistan: 10
-- channel country FR is outside Bangladesh/India/Pakistan: 860
+- channel country FR is outside Bangladesh/India/Pakistan: 861
 - channel country GB is outside Bangladesh/India/Pakistan: 112
 - channel country GE is outside Bangladesh/India/Pakistan: 77
 - channel country GF is outside Bangladesh/India/Pakistan: 3
@@ -265,7 +265,7 @@ Generated: **2026-12-20T05:28:08+06:00** (Asia/Dhaka)
 - channel country TZ is outside Bangladesh/India/Pakistan: 20
 - channel country UA is outside Bangladesh/India/Pakistan: 376
 - channel country UG is outside Bangladesh/India/Pakistan: 87
-- channel country UK is outside Bangladesh/India/Pakistan: 1061
+- channel country UK is outside Bangladesh/India/Pakistan: 1060
 - channel country US is outside Bangladesh/India/Pakistan: 9061
 - channel country UY is outside Bangladesh/India/Pakistan: 29
 - channel country UZ is outside Bangladesh/India/Pakistan: 46
@@ -280,21 +280,21 @@ Generated: **2026-12-20T05:28:08+06:00** (Asia/Dhaka)
 - channel country ZW is outside Bangladesh/India/Pakistan: 5
 - channel genre is outside the permitted Movies, Music and Entertainment categories: 74
 - channel has mixed or ambiguous genre signals: 18
-- country is unknown, conflicting, or outside Bangladesh/India/Pakistan: 26130
-- documentary/knowledge channels are not eligible for India/Pakistan discovery: 148
+- country is unknown, conflicting, or outside Bangladesh/India/Pakistan: 26131
+- documentary/knowledge channels are not eligible for India/Pakistan discovery: 152
 - duplicate channel identity already staged in a discovery queue: 50
-- duplicate stream URL: 3607
+- duplicate stream URL: 3603
 - exceptional international news channel is excluded from automatic discovery: 19
-- genre is not positively verified as Movies, Music or Entertainment: 4172
+- genre is not positively verified as Movies, Music or Entertainment: 4174
 - kids channels are not eligible for India/Pakistan discovery: 227
 - known Indian prohibited MH One Prime channel is prohibited: 15
 - known Indian prohibited brand/category is prohibited: 270
-- non-Islamic religious channel is prohibited: 780
+- non-Islamic religious channel is prohibited: 779
 - permanently banned channel: 713
 - proxy/worker host: 71
 - religious channel is not confirmed Islamic: 1044
-- religious channels are not eligible for India/Pakistan discovery: 102
-- sports channels are not eligible for India/Pakistan discovery: 231
+- religious channels are not eligible for India/Pakistan discovery: 101
+- sports channels are not eligible for India/Pakistan discovery: 230
 - tokenized URL: 79
 - unsupported stream path: 171
 
@@ -517,7 +517,7 @@ Generated: **2026-12-20T05:28:08+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-12-20T05:30:56+06:00
+- Run timestamp: 2026-12-20T07:55:35+06:00
 - Mode: iptv
 - New discovery entries probed: 207
 - Verified live media responses: 59
@@ -727,7 +727,7 @@ Generated: **2026-12-20T05:28:08+06:00** (Asia/Dhaka)
 
 ## Final validation
 
-- Run timestamp: 2026-12-20T05:30:56+06:00
+- Run timestamp: 2026-12-20T07:55:35+06:00
 - Validation status: PASS
 - New manual-review candidates retained: 96
 - New malformed EXTINF/URL pairs: 0
