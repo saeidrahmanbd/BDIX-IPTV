@@ -866,7 +866,7 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
                 block[0] = set_group_title(block[0], "New Channels")
                 moved_to_channels.append(name)
                 kept_new_channel_keys.update(keys)
-        kept.extend(block)
+        kept.append(block)
 
     # Reclassified rows must remain in contiguous queue blocks. Preserve the
     # relative order of non-queue rows and entries within each queue.
