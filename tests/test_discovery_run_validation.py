@@ -273,7 +273,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             finally:
                 os.chdir(old_cwd)
 
-    def test_iptv_duplicate_new_primary_identity_is_held_in_review_until_represented(self):
+    def test_iptv_duplicate_new_primary_identity_is_classified_as_new_backup_never_review(self):
         import os
         import tempfile
         from unittest.mock import patch
@@ -306,10 +306,10 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 __import__("re").search(r'group-title="([^"]+)"', line).group(1)
                 for line in current.splitlines() if line.startswith("#EXTINF:")
             ]
-            self.assertEqual(groups, ["New Channels", "Review"])
-            self.assertIn('x-discovery-hold-reason="unrepresented-new-channel-alternate"', current)
+            self.assertEqual(groups, ["New Channels", "New Backups"])
+            self.assertNotIn('group-title="Review"', current)
             self.assertIn(
-                "Alternate streams awaiting promotion of their first-time primary moved to Review: 1",
+                "Alternate streams classified as New Backups (primary queued this run): 1",
                 report.read_text(encoding="utf-8"),
             )
 
@@ -749,7 +749,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("Out-of-scope queue row: BTL TV", final_report)
             self.assertIn("explicit country NL is outside Bangladesh/India", final_report)
 
-    def test_iptv_inconclusive_backup_moves_to_review_without_splitting_groups_or_rewriting_owner_rows(self):
+    def test_iptv_inconclusive_orphan_backup_is_excluded_never_review_and_owner_rows_are_unchanged(self):
         import json
         import tempfile
         from unittest.mock import patch
@@ -814,17 +814,20 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             _, before_entries, _ = validation.parse_playlist(baseline_text)
             _, after_entries, _ = validation.parse_playlist(output)
             self.assertTrue(validation.baseline_entries_preserved(before_entries, after_entries))
+            # The orphan New Backups row has no primary identity, so it is excluded.
+            # Nothing new is written to Review, and owner rows are unchanged.
             self.assertEqual(
                 [entry["group"] for entry in after_entries],
-                ["Bangladesh", "Backup", "New Channels", "Review", "Review"],
+                ["Bangladesh", "Backup", "New Channels", "Review"],
             )
-            self.assertIn('x-discovery-hold-reason="unverified-backup-stream"', output)
+            self.assertNotIn("Travelxp", output)
+            self.assertNotIn("unverified-backup-stream", output)
             self.assertIn('tvg-name="Old Queue Row"', output)
             self.assertIn('tvg-name="Owner Backup"', output)
-            self.assertLess(output.index("Owner Review"), output.index('tvg-name="Travelxp"'))
+            self.assertIn("Owner Review", output)
             validation.iptv_group_order.validate_text(output)
             self.assertIn(
-                "Moved unverified alternate stream Travelxp from New Backups to Review",
+                "Excluded alternate candidate Travelxp — no surviving primary identity in this run.",
                 report.read_text(encoding="utf-8"),
             )
 
@@ -1567,7 +1570,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         self.assertNotIn("github.event_name == 'push' && github.actor != 'github-actions[bot]'", maintenance)
         self.assertIn("python -c 'import hashlib,json,os", maintenance)
         self.assertIn("github.event_name != 'push'", maintenance)
-        self.assertIn("github.event_name != 'push'", iptv_workflow)
+        # New Channel Discovery has no push trigger; the writer is scheduled or manual.
+        self.assertNotIn("  push:", iptv_workflow)
         self.assertIn("github.event_name != 'push'", international_workflow)
         self.assertIn("github.event_name != 'push'", health_workflow)
         # Health deliberately accepts successful writer-completion callbacks;
@@ -1740,7 +1744,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("Verified alternate streams retained in New Backups: 1", result)
 
 
-    def test_duplicate_new_candidate_alternate_is_held_in_review_until_primary_exists(self):
+    def test_duplicate_new_candidate_alternate_is_classified_as_new_backup_never_review(self):
         import tempfile
         from unittest.mock import patch
         import validate_discovery_run as validation
@@ -1768,10 +1772,9 @@ class DiscoveryRunValidationTests(unittest.TestCase):
 
             output = playlist.read_text(encoding="utf-8")
             self.assertIn('group-title="New Channels",Fresh TV', output)
-            self.assertIn('group-title="Review"', output)
-            self.assertIn('x-discovery-hold-reason="unrepresented-new-channel-alternate"', output)
-            self.assertNotIn('group-title="New Backups",Fresh TV', output)
-            self.assertIn("Alternate streams awaiting promotion of their first-time primary moved to Review: 1",
+            self.assertIn('group-title="New Backups",Fresh TV', output)
+            self.assertNotIn('group-title="Review"', output)
+            self.assertIn("Alternate streams classified as New Backups (primary queued this run): 1",
                           report.read_text(encoding="utf-8"))
 
 if __name__ == "__main__":

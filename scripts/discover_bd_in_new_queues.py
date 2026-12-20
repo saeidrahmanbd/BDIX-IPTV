@@ -501,30 +501,34 @@ def parse(text: str):
 
 
 def channel_country(a: dict[str, str], fallback: str | None = None) -> str | None:
-    """Resolve BD/IN from .bd/.in IDs, then source feed, then tvg-country."""
+    """Resolve a channel's country from channel-level identity metadata only.
+
+    Order of evidence, per docs/PLAYLIST-AUTOMATION-POLICY.md:
+    1. A channel ID country suffix (``name.bd@SD``). Two different suffixes are
+       ambiguous and resolve to None.
+    2. Otherwise the channel's own ``tvg-country``.
+    A conflicting ``tvg-country`` next to an ID suffix is stale metadata; the
+    ID wins and the conflict is still visible to ``evaluate``.
+
+    A source feed's label (``x-discovery-source-country``, or the ``fallback``
+    argument carried from the feed) is never proof of a channel's country: an
+    aggregator's "India" feed carries Pakistani, Bangladeshi and foreign
+    channels. The label is ignored entirely.
+    """
+    del fallback  # feed-level labels are deliberately ignored
     id_countries = {
         code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
         if (code := id_country(value))
     }
-    if "IN" in id_countries:
-        return "IN"
-    if "BD" in id_countries:
-        return "BD"
-    if "PK" in id_countries:
-        return "PK"
-    source = str(a.get("x-discovery-source-country", "") or fallback or "").strip().casefold()
-    if source in {"bangladesh", "bd"}:
-        return "BD"
-    if source in {"india", "in"}:
-        return "IN"
-    if source in {"pakistan", "pk"}:
-        return "PK"
-    declared = (a.get("tvg-country") or "").strip().upper()
-    if declared in {"BD", "IN", "PK"}:
+    if len(id_countries) > 1:
+        return None  # ambiguous: the channel's own IDs disagree
+    if id_countries:
+        (resolved,) = id_countries
+        return resolved
+    declared = str(a.get("tvg-country", "") or "").strip().upper()
+    if re.fullmatch(r"[A-Z]{2}", declared):
         return declared
     return None
-
-
 
 def is_exceptional_international_news(a: dict[str, str]) -> bool:
     ids = {base_id(a.get(k, "")) for k in ("tvg-id", "channel-id") if a.get(k)}

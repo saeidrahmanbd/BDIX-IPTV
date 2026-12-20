@@ -68,7 +68,6 @@ class MaintenanceReportOrderTests(unittest.TestCase):
 
     def test_guarded_workflows_serialize_the_full_run_before_daily_deduplication(self):
         expected = {
-            "new-channel-discovery.yml": "iptv-new-channel-discovery-run-v1",
             "epg-refresh.yml": "epg-refresh-run-v2",
         }
         for filename, group in expected.items():
@@ -76,6 +75,18 @@ class MaintenanceReportOrderTests(unittest.TestCase):
             match = re.search(r"(?m)^concurrency:\n  group:\s*([^\s#]+)", source)
             self.assertIsNotNone(match, f"{filename}: full workflow must serialize its daily guard")
             self.assertEqual(match.group(1), group)
+
+        # New Channel Discovery must not coalesce its whole run: a workflow-level
+        # group keeps only the newest pending run, so a later event could replace
+        # a queued manual retry. The guard and writer each queue instead.
+        iptv = (ROOT / ".github" / "workflows" / "new-channel-discovery.yml").read_text(encoding="utf-8")
+        top_level, jobs = iptv.split("\njobs:", 1)
+        self.assertNotIn("concurrency:", top_level)
+        guard_body = jobs.split("\n  discover:", 1)[0]
+        self.assertIn("group: iptv-new-channel-discovery-guard-v1", guard_body)
+        self.assertIn("queue: max", guard_body)
+        self.assertIn("cancel-in-progress: false", guard_body)
+        self.assertIn("group: iptv-playlist-main-writer-v5", jobs)
 
     def test_watchdog_uses_independent_schedule_checkpoints_and_manual_recovery(self):
         watchdog = (ROOT / ".github" / "workflows" / "discovery-schedule-watchdog.yml").read_text(encoding="utf-8")

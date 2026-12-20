@@ -277,17 +277,18 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                     attrs, name, source, discovery=True, iptv_discovery=True
                 ))
 
-    def test_regional_diaspora_channel_with_ca_id_is_not_rejected_from_india_feed(self):
+    def test_regional_diaspora_channel_with_ca_id_is_excluded_from_india_feed(self):
+        # Owner policy (PR #647 / this repair): other countries are excluded from
+        # automatic discovery, and a source feed's label is never country proof.
+        # A CA-identified channel therefore cannot enter through an India feed.
         attrs = {
             "tvg-id": "GaundaPunjabTV.ca@SD", "tvg-country": "CA",
             "tvg-language": "pan", "group-title": "Entertainment",
             "x-discovery-source-country": "IN",
         }
-        self.assertIsNone(explicit_foreign_country(attrs, "Gaunda Punjab TV"))
-        self.assertTrue(is_indian_discovery_candidate(attrs, "Gaunda Punjab TV"))
-        self.assertIsNone(prohibited_channel(attrs, "Gaunda Punjab TV", "IN", discovery=True, iptv_discovery=True))
         candidate, reason = evaluate("India", attrs, "Gaunda Punjab TV", "https://example.org/punjabi/live.m3u8")
-        self.assertIsNotNone(candidate, reason)
+        self.assertIsNone(candidate)
+        self.assertIn("outside", reason)
     def test_indian_id_suffix_applies_indian_genre_restrictions_even_in_bd_source_feed(self):
         for channel_id, name, genre in [
             ("NationalGeographic.in@HD", "National Geographic", "Documentary"),
@@ -650,13 +651,13 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "History TV18 HD (1080p)",
         })
         self.assertIn("Channel 24", filtered)
-    def test_iptv_evaluate_uses_india_source_country_despite_misleading_metadata(self):
+    def test_iptv_evaluate_does_not_let_an_india_feed_label_make_a_us_channel_eligible(self):
         attrs = {"tvg-country": "US", "tvg-id": "VyasChannel.us", "group-title": "General"}
         candidate, reason = evaluate(
             "India", attrs, "Vyas Channel", "https://example.org/vyas.m3u8"
         )
         self.assertIsNone(candidate)
-        self.assertIn("education", reason)
+        self.assertIn("outside", reason)
 
 
     def test_non_islamic_indian_religious_channels_are_rejected(self):

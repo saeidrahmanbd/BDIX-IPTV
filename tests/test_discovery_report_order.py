@@ -52,8 +52,14 @@ class DiscoveryReportOrderTests(unittest.TestCase):
 
     def test_discovery_push_retry_allows_explicit_marker_or_github_rerun(self):
         source = WORKFLOW.read_text(encoding="utf-8")
+        # The writer no longer starts from pushes: a push ran the guard for every
+        # change to these paths and produced guard-only runs. Manual retries use
+        # workflow_dispatch (or the watchdog's dispatch), which the guard treats
+        # as an explicit retry.
+        self.assertNotIn("  push:", source)
+        self.assertIn("  workflow_dispatch:", source)
         self.assertIn(
-            "github.event_name != 'push' || github.run_attempt > 1 || contains(github.event.head_commit.message, '[manual-new-channel-discovery]')",
+            "if: needs.daily_guard.outputs.should_run == 'true'",
             source,
         )
         international_workflow = (
@@ -75,21 +81,19 @@ class DiscoveryReportOrderTests(unittest.TestCase):
 
     def test_workflow_triggers_and_runs_the_relevant_discovery_regressions(self):
         source = WORKFLOW.read_text(encoding="utf-8")
-        for path in (
-            "tests/test_channel_discovery_policy.py",
-            "tests/test_country_verification.py",
-            "tests/test_discovery_run_validation.py",
-            "tests/test_discovery_report_order.py",
-            "tests/test_report_freshness.py",
-            "tests/test_stream_url_identity.py",
+        for pattern in (
+            "test_channel_discovery_policy.py",
+            "test_country_verification.py",
+            "test_discovery_run_validation.py",
+            "test_discovery_report_order.py",
+            "test_report_freshness.py",
+            "test_stream_url_identity.py",
         ):
-            self.assertIn(path, source)
+            self.assertIn(pattern, source)
 
         # The shared daily guard is tested by the central Test Suite. Changing
         # its implementation/tests must not start production playlist writers.
-        push_paths = source.split("  push:", 1)[1].split("  schedule:", 1)[0]
-        self.assertNotIn("tests/test_discovery_schedule_guard.py", push_paths)
-        self.assertNotIn("scripts/discovery_schedule_guard.py", push_paths)
+        self.assertNotIn("  push:", source)
 
         self.assertIn("python -m unittest discover -s tests -p 'test_discovery_report_order.py'", source)
         self.assertIn("python -m unittest discover -s tests -p 'test_report_freshness.py'", source)
