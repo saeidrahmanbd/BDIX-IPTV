@@ -885,7 +885,7 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
     remaining_blocks = [block for block in queue_tail if block_group(block) not in {"new channels", "new backup", "new backups"}]
     kept = prefix_blocks + channel_blocks + backup_blocks + remaining_blocks
 
-    result = "\\n".join(prefix + [line for block in kept for line in block]).rstrip() + "\\n"
+    result = "\n".join(prefix + [line for block in kept for line in block]).rstrip() + "\n"
     return result, moved_to_channels, moved_to_backups, removed_duplicates
 def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
     """Purge queue rows outside the new BD/IN/PK country and genre policy."""
