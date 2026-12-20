@@ -77,6 +77,7 @@ def consolidate_group_blocks(blocks, registry):
  return output
 
 def url_of(block): return next((x.strip() for x in block[1:] if x.strip().startswith(("http://","https://"))),"")
+def retired_endpoint_hash(url): return hashlib.sha256(stream_endpoint_family_key(url).encode("utf-8")).hexdigest() if url else ""
 def parse(text):
  p,b,c=[],[],None
  for line in text.replace("\r","").splitlines():
@@ -533,6 +534,7 @@ def main():
  existing_endpoint_families={stream_endpoint_family_key(url_of(b)) for b in existing if url_of(b)}
  retired_data=json.loads(RETIRED_ENDPOINTS_FILE.read_text(encoding="utf-8"))
  retired_endpoint_families=set(retired_data.get("endpoint_keys", []))
+ retired_endpoint_hashes=set(retired_data.get("endpoint_family_sha256", []))
  seen_endpoint_families=existing_endpoint_families | retired_endpoint_families
  existing_identity=existing_primary_index(existing)
  existing_primary=existing_primary_group_index(existing)
@@ -551,7 +553,7 @@ def main():
   if BAD_NAME_RE.search(name):rejected["test/VOD/non-TV name"]+=1; continue
   if not safe_url(url):rejected["unsafe or tokenized URL"]+=1; continue
   endpoint_family=stream_endpoint_family_key(url)
-  if stream_url_key(url) in existing_urls or endpoint_family in seen_endpoint_families:
+  if stream_url_key(url) in existing_urls or endpoint_family in seen_endpoint_families or retired_endpoint_hash(url) in retired_endpoint_hashes:
    exact_existing+=1; continue
   if stream_url_key(url) in seen:
    exact_source_duplicates+=1; continue

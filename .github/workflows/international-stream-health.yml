@@ -18,6 +18,7 @@ on:
       - 'International-Playlist.m3u'
       - 'scripts/international_stream_health.py'
       - 'scripts/discover_international_channels.py'
+      - 'config/discovery-retired-endpoints.json'
       - 'scripts/validate_international_playlist.py'
       - 'tests/test_international_threshold_baseline.py'
       - 'scripts/reorganize_international_playlist.py'
@@ -154,6 +155,7 @@ jobs:
             "xtream-main/worker.js" \
             "scripts/international_stream_health.py" \
             "scripts/discover_international_channels.py" \
+            "config/discovery-retired-endpoints.json" \
             "scripts/validate_international_playlist.py" \
             "scripts/reorganize_international_playlist.py" \
             "scripts/validate_international_health_output.py" \
@@ -240,7 +242,7 @@ jobs:
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add International-Playlist.m3u reports/international-stream-health.md reports/international-stream-health-history.json reports/international-playlist-audit.md
+          git add International-Playlist.m3u reports/international-stream-health.md reports/international-stream-health-history.json reports/international-playlist-audit.md config/discovery-retired-endpoints.json
           if git diff --cached --quiet; then
             echo "No International stream-health changes to publish."
             exit 0
