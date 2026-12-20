@@ -154,6 +154,16 @@ SOUTH_ASIAN_LANGUAGE_CODES = {
 }
 DISCOVERY_EXTRA_CATEGORY_PATTERNS = {}
 
+def discovery_baseline_text(original: str) -> str:
+    """Return the immutable pre-insertion baseline text.
+
+    The final line must end with a real newline. A literal backslash-n appended
+    to the last URL changes that protected row's URL, so the probe reports a
+    false "pre-existing block modified" blocker on an unchanged playlist.
+    """
+    return original.rstrip() + "\n"
+
+
 def canonical_channel_name(value: str) -> str:
     value = re.sub(r"\([^)]*\)|\[[^]]*\]", " ", str(value or ""))
     value = re.sub(r"\b(?:\d{3,4}p|uhd|fhd|hd|sd|4k|hdr)\b", " ", value, flags=re.IGNORECASE)
@@ -1188,7 +1198,7 @@ def main() -> int:
     baseline_path = os.environ.get("IPTV_DISCOVERY_BASELINE", "").strip()
     if baseline_path:
         Path(baseline_path).parent.mkdir(parents=True, exist_ok=True)
-        Path(baseline_path).write_text(original.rstrip() + "\\n", encoding="utf-8")
+        Path(baseline_path).write_text(discovery_baseline_text(original), encoding="utf-8")
 
     lines = original.replace("\r", "").splitlines()
     registry_indexes = [i for i, line in enumerate(lines)

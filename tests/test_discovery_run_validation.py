@@ -1776,3 +1776,33 @@ class DiscoveryRunValidationTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DiscoveryBaselineNewlineRegressionTests(unittest.TestCase):
+    """Regression: the writer's pre-insertion baseline must not corrupt the last protected URL."""
+
+    def test_baseline_text_ends_with_real_newline_not_literal_backslash_n(self):
+        from discover_bd_in_new_queues import discovery_baseline_text
+        text = discovery_baseline_text("#EXTM3U\n#EXTINF:-1 group-title=\"Review\",A\nhttps://x/a.m3u8\n")
+        self.assertTrue(text.endswith("https://x/a.m3u8\n"))
+        self.assertNotIn("\\n", text)
+
+    def test_unchanged_playlist_with_protected_last_row_passes_probe_baseline_check(self):
+        from discover_bd_in_new_queues import discovery_baseline_text
+        from validate_discovery_run import baseline_entries_preserved
+        original = ("#EXTM3U\n"
+                    "#EXTINF:-1 tvg-id=\"a\" group-title=\"Sports\",A\nhttps://x/a.m3u8\n"
+                    "#EXTINF:-1 tvg-id=\"r\" group-title=\"Review\",R\nhttp://149.71.34.166:8000/play/r/index.m3u8\n")
+        _, before, _ = parse_playlist(discovery_baseline_text(original))
+        _, current, _ = parse_playlist(original)
+        self.assertTrue(baseline_entries_preserved(before, current))
+
+    def test_literal_backslash_n_baseline_is_detected_as_modified_row(self):
+        # Documents the failure mode: the old writer produced this baseline.
+        from validate_discovery_run import baseline_entries_preserved
+        original = ("#EXTM3U\n#EXTINF:-1 group-title=\"Review\",R\n"
+                    "http://149.71.34.166:8000/play/r/index.m3u8\n")
+        corrupted = original.rstrip() + "\\n"
+        _, before, _ = parse_playlist(corrupted)
+        _, current, _ = parse_playlist(original)
+        self.assertFalse(baseline_entries_preserved(before, current))
