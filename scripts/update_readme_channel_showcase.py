@@ -182,12 +182,12 @@ def build_section(channels):
                 f"Expected 5 verified local logos for {group}, found {len(featured)}; "
                 f"unresolved curated selections: {', '.join(missing)}."
             )
-        lines.extend([f"### {label}", "", '<table><tr>'])
+        # GitHub strips style attributes; use a centered table and smaller logos for spacing.
+        lines.extend([f"### {label}", "", '<div align="center">', '<table><tr>'])
         for name, safe_url in featured:
             lines.append(
-                '<td align="center" valign="middle" width="16.66%" '
-                'style="padding:12px;">'
-                f'<img src="{safe_url}" alt="{name} channel logo" width="128"></td>'
+                '<td align="center" valign="middle" width="16.66%">'
+                f'<img src="{safe_url}" alt="{name} channel logo" width="104"></td>'
             )
         remaining = max(0, total - len(featured))
         if remaining:
@@ -196,7 +196,7 @@ def build_section(channels):
                 f'<strong>+{remaining}</strong><br>'
                 'more channels</td>'
             )
-        lines.extend(["</tr></table>", ""])
+        lines.extend(["</tr></table>", "</div>", ""])
     lines.extend([
         "[Browse all channel artwork](logos/)",
         END,
