@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T06:36:23+00:00",
+  "generated": "2026-12-21T06:57:39+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -143,8 +143,7 @@
     },
     "7smusic": {
       "names": [
-        "7S Music",
-        "7S Music (576p)"
+        "7S Music"
       ],
       "ids": [
         "7smusic.in@sd"
@@ -462,8 +461,7 @@
     },
     "alltimemovies": {
       "names": [
-        "All Time Movies",
-        "All Time Movies (576p)"
+        "All Time Movies"
       ],
       "ids": [
         "alltimemovies.in@sd"
@@ -894,7 +892,7 @@
     "asianet": {
       "names": [
         "Asianet",
-        "Asianet HD (720p)"
+        "Asianet HD"
       ],
       "ids": [
         "asianet.in"
@@ -909,8 +907,7 @@
     },
     "asianetcinema": {
       "names": [
-        "Asianet Cinema",
-        "Asianet Cinema (576p)"
+        "Asianet Cinema"
       ],
       "ids": [
         "asianetcinema.in@sd"
@@ -925,8 +922,7 @@
     },
     "asianetmiddleeast": {
       "names": [
-        "Asianet Middle East",
-        "Asianet Middle East (576p)"
+        "Asianet Middle East"
       ],
       "ids": [
         "asianetmiddleeast.in@sd"
@@ -1212,8 +1208,7 @@
     },
     "b4umovies": {
       "names": [
-        "B4U Movies",
-        "B4U Movies (576p)"
+        "B4U Movies"
       ],
       "ids": [
         "b4umovies.in@india"
@@ -1229,8 +1224,7 @@
     },
     "b4umusic": {
       "names": [
-        "B4U Music",
-        "B4U Music (576p)"
+        "B4U Music"
       ],
       "ids": [
         "b4umusic.in@india"
@@ -5265,8 +5259,7 @@
     },
     "dhoommusic": {
       "names": [
-        "Dhoom Music",
-        "Dhoom Music (576p)"
+        "Dhoom Music"
       ],
       "ids": [
         "dhoommusic.in@sd"
@@ -5535,8 +5528,7 @@
     },
     "durontotv": {
       "names": [
-        "Duronto TV",
-        "Duronto TV (1080p)"
+        "Duronto TV"
       ],
       "ids": [
         "durontotv.bd",
@@ -5596,7 +5588,7 @@
     },
     "eettv": {
       "names": [
-        "EET TV (1080p) [Not 24/7]"
+        "EET TV [Not 24/7]"
       ],
       "ids": [
         "eettv.in@sd"
@@ -5729,7 +5721,6 @@
     "epicbharat": {
       "names": [
         "Epic Bharat",
-        "Epic Bharat (576p)",
         "Epic Bharat Digital"
       ],
       "ids": [
@@ -5907,7 +5898,7 @@
     "etvcinema": {
       "names": [
         "ETV Cinema",
-        "ETV Cinema HD (1080p)"
+        "ETV Cinema HD"
       ],
       "ids": [
         "etvcinema.in"
@@ -5966,8 +5957,7 @@
     },
     "etvmusic": {
       "names": [
-        "ETV Music",
-        "ETV Music (1080p)"
+        "ETV Music"
       ],
       "ids": [
         "etvmusic.in"
@@ -6510,8 +6500,7 @@
     },
     "goldmines": {
       "names": [
-        "Goldmines",
-        "Goldmines (576p)"
+        "Goldmines"
       ],
       "ids": [
         "goldmines.in@sd"
@@ -6540,8 +6529,7 @@
     },
     "goldmines2": {
       "names": [
-        "Goldmines 2",
-        "Goldmines 2 (576p)"
+        "Goldmines 2"
       ],
       "ids": [
         "goldmines2.in@sd"
@@ -6572,8 +6560,7 @@
     },
     "goldminesbollywood": {
       "names": [
-        "Goldmines Bollywood",
-        "Goldmines Bollywood (576p)"
+        "Goldmines Bollywood"
       ],
       "ids": [
         "goldminesbollywood.in",
@@ -6851,7 +6838,7 @@
     },
     "harekrsnamusic": {
       "names": [
-        "Hare Krsna Music (1080p)"
+        "Hare Krsna Music"
       ],
       "ids": [
         "harekrsnamusic.in@sd"
@@ -7180,8 +7167,7 @@
     },
     "insync": {
       "names": [
-        "Insync",
-        "Insync (576p)"
+        "Insync"
       ],
       "ids": [
         "insync.in"
@@ -8344,7 +8330,7 @@
     },
     "marutammusic": {
       "names": [
-        "MNTV Music (1080p)"
+        "MNTV Music"
       ],
       "ids": [
         "marutammusic.in"
@@ -8877,7 +8863,7 @@
     },
     "moviesnow": {
       "names": [
-        "Movies Now HD (576p)"
+        "Movies Now HD"
       ],
       "ids": [
         "moviesnow.in@hd"
@@ -10089,8 +10075,7 @@
     },
     "pasandtv": {
       "names": [
-        "Pasand TV",
-        "Pasand TV (576p)"
+        "Pasand TV"
       ],
       "ids": [
         "pasandtv.in@sd"
@@ -10192,8 +10177,7 @@
     },
     "peartv": {
       "names": [
-        "Pear TV",
-        "Pear TV (576p)"
+        "Pear TV"
       ],
       "ids": [
         "peartv.in@sd"
@@ -10565,8 +10549,7 @@
     },
     "ptcmusic": {
       "names": [
-        "PTC Music",
-        "PTC Music (576p)"
+        "PTC Music"
       ],
       "ids": [
         "ptcmusic.in@sd"
@@ -10654,8 +10637,7 @@
     },
     "publicmovies": {
       "names": [
-        "Public Movies",
-        "Public Movies (576p)"
+        "Public Movies"
       ],
       "ids": [
         "publicmovies.in@sd"
@@ -11423,7 +11405,7 @@
     "sanatv": {
       "names": [
         "Sana TV",
-        "Sana TV (576p) [Not 24/7]"
+        "Sana TV [Not 24/7]"
       ],
       "ids": [
         "sanatv.in@sd"
@@ -11600,8 +11582,7 @@
     },
     "shemaroojosh": {
       "names": [
-        "Shemaroo Josh",
-        "Shemaroo Josh (720p)"
+        "Shemaroo Josh"
       ],
       "ids": [
         "shemaroojosh.in@sd"
@@ -11660,8 +11641,7 @@
     },
     "shubhcinematv": {
       "names": [
-        "Shubh Cinema TV",
-        "Shubh Cinema TV (576p)"
+        "Shubh Cinema TV"
       ],
       "ids": [
         "shubhcinematv.in"
@@ -14449,8 +14429,7 @@
     },
     "zeeaction": {
       "names": [
-        "Zee Action",
-        "Zee Action (576p)"
+        "Zee Action"
       ],
       "ids": [
         "zeeaction.in"
@@ -14481,7 +14460,7 @@
     "zeebangla": {
       "names": [
         "Zee Bangla",
-        "Zee Bangla HD (1080p)"
+        "Zee Bangla HD"
       ],
       "ids": [
         "zeebangla.in@hd",

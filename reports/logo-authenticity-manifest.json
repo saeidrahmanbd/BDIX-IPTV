@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T06:45:12.837333+00:00",
+  "generated_at_utc": "2026-12-21T06:57:46.546098+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,17 +11,17 @@
     "International-Playlist.m3u": 4187
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "d35a826cfcdb134da0d710113f41af35136bfb02abf6496970c5fd420f678e4b",
+    "IPTV-Playlist.m3u": "98d2e2dad067060f6f59710091621719226829d9a53d80608d07c27ca7fe504c",
     "International-Playlist.m3u": "db372d29e3b372dbd2fe07ec1c3e37f0d56d481fde53684af721dae3a3d43e2e"
   },
   "status_counts": {
-    "needs_review": 4705,
-    "third_party_verified": 1092
+    "needs_review": 4706,
+    "third_party_verified": 1091
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
-      "needs_review": 1522,
-      "third_party_verified": 88
+      "needs_review": 1523,
+      "third_party_verified": 87
     },
     "International-Playlist.m3u": {
       "needs_review": 3183,
@@ -1320,7 +1320,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 208,
-      "channel_name": "Zee Bangla HD (1080p)",
+      "channel_name": "Zee Bangla HD",
       "tvg_id": "ZeeBangla.in@HD",
       "channel_id": "ZeeBangla.in@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-bangla.png",
@@ -2373,7 +2373,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 370,
-      "channel_name": "Movies Now HD (576p)",
+      "channel_name": "Movies Now HD",
       "tvg_id": "MoviesNow.in@HD",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/movies-now.png",
@@ -3283,7 +3283,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 510,
-      "channel_name": "MNTV Music (1080p)",
+      "channel_name": "MNTV Music",
       "tvg_id": "MarutamMusic.in",
       "channel_id": "MarutamMusic.in",
       "logo": "",
@@ -18428,7 +18428,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2840,
-      "channel_name": "7S Music (576p)",
+      "channel_name": "7S Music",
       "tvg_id": "7SMusic.in@SD",
       "channel_id": "7SMusic.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7s-music.png",
@@ -18467,7 +18467,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2846,
-      "channel_name": "All Time Movies (576p)",
+      "channel_name": "All Time Movies",
       "tvg_id": "AllTimeMovies.in@SD",
       "channel_id": "AllTimeMovies.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/all-time-movies.png",
@@ -18493,7 +18493,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2850,
-      "channel_name": "Asianet Cinema (576p)",
+      "channel_name": "Asianet Cinema",
       "tvg_id": "AsianetCinema.in@SD",
       "channel_id": "AsianetCinema.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asianet-cinema-c13fe4ba5aedabe1fb3b.png",
@@ -18506,7 +18506,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2852,
-      "channel_name": "Asianet HD (720p)",
+      "channel_name": "Asianet HD",
       "tvg_id": "Asianet.in",
       "channel_id": "Asianet.in",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asianet-576p.png",
@@ -18532,7 +18532,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2856,
-      "channel_name": "Asianet Middle East (576p)",
+      "channel_name": "Asianet Middle East",
       "tvg_id": "AsianetMiddleEast.in@SD",
       "channel_id": "AsianetMiddleEast.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asianet-middle-east-576p.png",
@@ -18545,12 +18545,12 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2859,
-      "channel_name": "B4U Movies (576p)",
+      "channel_name": "B4U Movies",
       "tvg_id": "B4UMovies.in@India",
       "channel_id": "B4UMovies.in@India",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-movies.png",
       "status": "needs_review",
-      "registry_match": "none",
+      "registry_match": "exact-key",
       "source_url": "",
       "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
@@ -18558,7 +18558,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2861,
-      "channel_name": "B4U Music (576p)",
+      "channel_name": "B4U Music",
       "tvg_id": "B4UMusic.in@India",
       "channel_id": "B4UMusic.in@India",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-music.png",
@@ -18571,7 +18571,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2863,
-      "channel_name": "Dhoom Music (576p)",
+      "channel_name": "Dhoom Music",
       "tvg_id": "DhoomMusic.in@SD",
       "channel_id": "DhoomMusic.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dhoom-music-576p-ba62bd030a.png",
@@ -18584,7 +18584,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2865,
-      "channel_name": "Duronto TV (1080p)",
+      "channel_name": "Duronto TV",
       "tvg_id": "DurontoTV.bd",
       "channel_id": "DurontoTV.bd",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/duronto-tv-2b3c7dd202.png",
@@ -18597,7 +18597,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2867,
-      "channel_name": "Epic Bharat (576p)",
+      "channel_name": "Epic Bharat",
       "tvg_id": "EpicBharat.in@SD",
       "channel_id": "EpicBharat.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/epic-bharat.png",
@@ -18610,7 +18610,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2870,
-      "channel_name": "ETV Cinema HD (1080p)",
+      "channel_name": "ETV Cinema HD",
       "tvg_id": "ETVCinema.in",
       "channel_id": "ETVCinema.in",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-cinema-d51a1139909f2fa18eff.png",
@@ -18623,7 +18623,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2872,
-      "channel_name": "ETV Cinema HD (1080p)",
+      "channel_name": "ETV Cinema HD",
       "tvg_id": "ETVCinema.in",
       "channel_id": "ETVCinema.in",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-cinema-d51a1139909f2fa18eff.png",
@@ -18636,7 +18636,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2874,
-      "channel_name": "ETV Music (1080p)",
+      "channel_name": "ETV Music",
       "tvg_id": "ETVMusic.in",
       "channel_id": "ETVMusic.in",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-music.png",
@@ -18649,7 +18649,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2876,
-      "channel_name": "ETV Music (1080p)",
+      "channel_name": "ETV Music",
       "tvg_id": "ETVMusic.in",
       "channel_id": "ETVMusic.in",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-music.png",
@@ -18675,7 +18675,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2880,
-      "channel_name": "Goldmines (576p)",
+      "channel_name": "Goldmines",
       "tvg_id": "Goldmines.in@SD",
       "channel_id": "Goldmines.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png",
@@ -18688,7 +18688,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2883,
-      "channel_name": "Goldmines (576p)",
+      "channel_name": "Goldmines",
       "tvg_id": "Goldmines.in@SD",
       "channel_id": "Goldmines.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png",
@@ -18714,7 +18714,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2888,
-      "channel_name": "Goldmines 2 (576p)",
+      "channel_name": "Goldmines 2",
       "tvg_id": "Goldmines2.in@SD",
       "channel_id": "Goldmines2.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines-2.png",
@@ -18753,7 +18753,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2895,
-      "channel_name": "Goldmines Bollywood (576p)",
+      "channel_name": "Goldmines Bollywood",
       "tvg_id": "GoldminesBollywood.in@SD",
       "channel_id": "GoldminesBollywood.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines-bollywood.png",
@@ -18792,7 +18792,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2902,
-      "channel_name": "Insync (576p)",
+      "channel_name": "Insync",
       "tvg_id": "Insync.in",
       "channel_id": "Insync.in",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/insync.png",
@@ -18857,7 +18857,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2913,
-      "channel_name": "Pasand TV (576p)",
+      "channel_name": "Pasand TV",
       "tvg_id": "PasandTV.in@SD",
       "channel_id": "PasandTV.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pasand-tv.png",
@@ -18870,7 +18870,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2916,
-      "channel_name": "Pear TV (576p)",
+      "channel_name": "Pear TV",
       "tvg_id": "PearTV.in@SD",
       "channel_id": "PearTV.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pear-tv.png",
@@ -18883,7 +18883,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2919,
-      "channel_name": "PTC Music (576p)",
+      "channel_name": "PTC Music",
       "tvg_id": "PTCMusic.in@SD",
       "channel_id": "PTCMusic.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ptc-music.png",
@@ -18896,7 +18896,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2921,
-      "channel_name": "Public Movies (576p)",
+      "channel_name": "Public Movies",
       "tvg_id": "PublicMovies.in@SD",
       "channel_id": "PublicMovies.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/public-movies.png",
@@ -18909,7 +18909,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2923,
-      "channel_name": "Sana TV (576p) [Not 24/7]",
+      "channel_name": "Sana TV [Not 24/7]",
       "tvg_id": "SanaTV.in@SD",
       "channel_id": "SanaTV.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sana-tv.png",
@@ -18922,7 +18922,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2925,
-      "channel_name": "Shemaroo Josh (720p)",
+      "channel_name": "Shemaroo Josh",
       "tvg_id": "ShemarooJosh.in@SD",
       "channel_id": "ShemarooJosh.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/shemaroo-josh.png",
@@ -18935,7 +18935,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2927,
-      "channel_name": "Shubh Cinema TV (576p)",
+      "channel_name": "Shubh Cinema TV",
       "tvg_id": "ShubhCinemaTV.in",
       "channel_id": "ShubhCinemaTV.in",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/shubh-cinema-tv.png",
@@ -19078,7 +19078,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2949,
-      "channel_name": "Zee Action (576p)",
+      "channel_name": "Zee Action",
       "tvg_id": "ZeeAction.in",
       "channel_id": "ZeeAction.in",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-action.png",
@@ -19247,14 +19247,14 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2976,
-      "channel_name": "EET TV (1080p) [Not 24/7]",
+      "channel_name": "EET TV [Not 24/7]",
       "tvg_id": "EETTV.in@SD",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eet-tv-1080p-not-24-7-4e718d71b59f4efd09f7.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/rMldFW8.png",
-      "reason": "IPTV-org exact ID: EETTV.in IPTV-org public logo dataset Source page: https://i.imgur.com/rMldFW8.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -19286,7 +19286,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2982,
-      "channel_name": "Hare Krsna Music (1080p)",
+      "channel_name": "Hare Krsna Music",
       "tvg_id": "HareKrsnaMusic.in@SD",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hare-krsna-music-83e4fc2956816434150e.png",
@@ -19351,7 +19351,7 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2992,
-      "channel_name": "Nepal 1 (396p)",
+      "channel_name": "Nepal 1",
       "tvg_id": "",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nepal-1.png",

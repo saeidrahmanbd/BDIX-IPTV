@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-21T06:36:33+00:00**
+Generated: **2026-12-21T06:57:46+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **d35a826cfcdb134da0d710113f41af35136bfb02abf6496970c5fd420f678e4b**
-- International-Playlist.m3u SHA-256: **7bce530044dd7158b39585d99c7d96a193d823bae0133aea731dd254a1054d8a**
+- IPTV-Playlist.m3u SHA-256: **98d2e2dad067060f6f59710091621719226829d9a53d80608d07c27ca7fe504c**
+- International-Playlist.m3u SHA-256: **db372d29e3b372dbd2fe07ec1c3e37f0d56d481fde53684af721dae3a3d43e2e**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 88 | 0 | 1522 |
+| IPTV-Playlist.m3u | 0 | 87 | 0 | 1523 |
 | International-Playlist.m3u | 0 | 1004 | 0 | 3183 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4705**
+- Logos needing attribution review: **4706**
 - Unofficial fallback logos: **0**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4705 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4706 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ Showing up to 40 of 4705 items. The complete inventory, including all status rea
 | IPTV-Playlist.m3u | 7S Music | 7SMusic.in@SD | 7s-music.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 7S Music | 7SMusic.in@SD | 7s-music.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 7S Music | 7SMusic.in@SD | 7s-music.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
-| IPTV-Playlist.m3u | 7S Music (576p) | 7SMusic.in@SD | 7s-music.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
+| IPTV-Playlist.m3u | 7S Music | 7SMusic.in@SD | 7s-music.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 7X Punjabi | 7XPunjabi.in | 7x-punjabi.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 8XM | 8XM.pk@SD | 8xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 8XM | 8XM.pk@SD | 8xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
@@ -89,7 +89,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | channel-118787e52776ee648504.png | Матур ТВ | custom.maturtv |
 | discovery-kids-latin-america-387f33e092.png | Discovery Kids | DiscoveryKids.in |
 | discovery-kids-latin-america-387f33e092.png | Discovery Kids Latin America | DiscoveryKidsLatinAmerica.us@Panregional |
-| duronto-tv-2b3c7dd202.png | Duronto TV, Duronto TV (1080p) | DurontoTV.bd |
+| duronto-tv-2b3c7dd202.png | Duronto TV | DurontoTV.bd |
 | duronto-tv-2b3c7dd202.png | Duronto TV | DurontoTV.bd@SD |
 | epic-bhojpuri.png | Epic Bhojpuri | EpicBhojpuri.in@SD |
 | epic-bhojpuri.png | Epic Bhojpuri Digital | EpicBhojpuriDigital.in |
@@ -104,7 +104,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | goldmines-action.png | Goldmines Action | GoldminesAction.in |
 | goldmines-action.png | Goldmines Action | GoldminesAction.in@SD |
 | goldmines-bollywood.png | Goldmines Bollywood | GoldminesBollywood.in |
-| goldmines-bollywood.png | Goldmines Bollywood, Goldmines Bollywood (576p) | GoldminesBollywood.in@SD |
+| goldmines-bollywood.png | Goldmines Bollywood | GoldminesBollywood.in@SD |
 | goldmines-movies.png | Goldmines Movies | 51 |
 | goldmines-movies.png | Goldmines Movies | GoldminesMovies.in@SD |
 | goldmines-movies.png | Goldmines Movies 2 | goldmines.movies.2.in |
@@ -145,7 +145,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | tnt-sports-1.png | TNT Sports Premium | custom.tntsportspremium |
 | vision.png | Vision (India) | Vision.in@SD |
 | vision.png | Vision 24 | vision.24.bd |
-| zee-bangla.png | Zee Bangla, Zee Bangla HD (1080p) | ZeeBangla.in@HD |
+| zee-bangla.png | Zee Bangla, Zee Bangla HD | ZeeBangla.in@HD |
 | zee-bangla.png | Zee Bangla | ZeeBangla.in@SD |
 
 ## Review policy
