@@ -369,7 +369,6 @@ AUTHORIZED_NEW_CHANNEL_PROMOTIONS = {
 
 # Owner-approved exact New Channels promotions for the 2026-12-21 queue.
 AUTHORIZED_NEW_CHANNEL_PROMOTIONS.update({
-    "b4ubhojpuri": ("https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8", "Indian Entertainment"),
     "btv": ("http://85.11.189.178:8080/bTV/index.m3u8", "Bangladesh"),
     "goldmines": ("https://tvsen3.aynaott.com/VamXuQH8/index.m3u8", "Indian Movies"),
     "indywoodtv": ("https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8", "Indian Entertainment"),
@@ -382,7 +381,6 @@ AUTHORIZED_NEW_CHANNEL_PROMOTIONS.update({
     "news21bangla": ("http://103.190.133.68:1935/news21live/live/chunklist_w54225199.m3u8", "Bangladesh"),
     "news21banglatv": ("http://103.190.133.68:1935/news21live/live/playlist.m3u8", "Bangladesh"),
     "zbcinema": ("https://server.zillarbarta.com/ZBCINEMA/index.m3u8", "Indian Movies"),
-    "zeebangla": ("https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8", "Indian Bangla"),
 })
 
 def authorized_new_channel_promotion_target(info: str, url: str, original_group: str) -> str | None:
