@@ -532,14 +532,13 @@ def natural_key(value):
     return tuple((1, int(item)) if item.isdigit() else (0, item) for item in re.split(r"(\d+)", value))
 
 def reconcile_country_groups_only(playlist_path=PLAYLIST):
-    """Reconcile the five-identity rule without touching manual-review queues.
+    """Reconcile country thresholds and quarantine obsolete discovery queues.
 
     This narrow mode is used by International health after stream removals and
-    Review recovery. Full reorganization intentionally pauses when discovery
-    queues exist, but country-threshold validation must still be able to move
-    eligible primary rows between International and their dedicated country
-    groups. Backup, Review, Adult and discovery-queue rows are never counted or
-    modified.
+    Review recovery. It never counts queue rows as primary identities; legacy
+    New Channels/New Backups rows are moved intact to Review so the published
+    playlist cannot retain obsolete queue groups. Backup, Review and Adult rows
+    are never counted toward the five-identity threshold.
     """
     playlist_path = Path(playlist_path)
     if not playlist_path.is_file():
@@ -602,6 +601,15 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
     }
     changes = 0
     for index, block in enumerate(blocks):
+        if block and block[0].startswith("#EXTINF:"):
+            current_group = str(attrs(block[0]).get("group-title") or "").strip()
+            if current_group.casefold() in QUEUE_GROUPS:
+                pattern = re.compile(r'(\\bgroup-title=")[^"]*(")')
+                if not pattern.search(block[0]):
+                    raise SystemExit("Cannot safely quarantine a legacy International discovery queue row without group-title.")
+                block[0] = pattern.sub(lambda match: match.group(1) + "Review" + match.group(2), block[0], count=1)
+                changes += 1
+                continue
         code = row_codes.get(index)
         if not code or not block or not block[0].startswith("#EXTINF:"):
             continue
