@@ -1131,7 +1131,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         )
         self.assertEqual(decisions, [])
 
-    def test_inconclusive_new_international_candidate_is_excluded_not_queued(self):
+    def test_inconclusive_new_international_candidate_is_quarantined_in_review(self):
         import os
         import tempfile
         from unittest.mock import patch
@@ -1155,9 +1155,9 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                  patch.object(validation, "ensure_local_logo", side_effect=lambda entry: (entry["extinf"], False, True)):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "international")
             output = playlist.read_text(encoding="utf-8")
-            self.assertNotIn("Bangladesh Network One", output)
-            self.assertNotIn('group-title="New Channels"', output)
-            self.assertNotIn("https://example.org/bd-test.m3u8", output)
+            self.assertIn("Bangladesh Network One", output)
+            self.assertIn('group-title="Review"', output)
+            self.assertIn("https://example.org/bd-test.m3u8", output)
             previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
             os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
             try:
@@ -1656,7 +1656,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertTrue(represented_primary or same_run_primary,
                             msg=f"New Backups row lacks a represented primary or same-run New Channels identity: {name}")
 
-    def test_international_probe_excludes_inconclusive_new_candidate_instead_of_review(self):
+    def test_international_probe_quarantines_inconclusive_new_candidate_in_review(self):
         import tempfile
         from unittest.mock import patch
         import validate_discovery_run as validation
@@ -1678,8 +1678,9 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "international")
             output = playlist.read_text(encoding="utf-8")
-            self.assertNotIn("New Movie", output)
-            self.assertIn("no manual-review queue", report.read_text(encoding="utf-8"))
+            self.assertIn("New Movie", output)
+            self.assertIn('group-title="Review"', output)
+            self.assertIn("quarantined in Review", report.read_text(encoding="utf-8"))
 
 
     def test_dead_new_primary_promotes_verified_alternate_from_new_backups(self):
