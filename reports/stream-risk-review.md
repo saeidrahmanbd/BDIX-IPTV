@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-21T02:47:53+00:00**
-IPTV-Playlist.m3u SHA-256: **c99537cf2368b789530e8e45a4b27a5b0deae261ad0161fdc3eb25d4ae059523**
+Generated: **2026-12-21T06:12:57+00:00**
+IPTV-Playlist.m3u SHA-256: **db2357de50b61e9b09bd80d3791c643fe3be11680312c69dccc457634cc0edca**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -9,7 +9,7 @@ Generated from the current playlist and latest available stream-health report. C
 
 - /streamtest/ endpoints: **17**
 - Signed/token-query endpoints: **9**
-- Static route-selector parameters (not auth tokens): **1**
+- Static route-selector parameters (not auth tokens): **0**
 - Signed endpoints with expired embedded expiry: **0**
 - Signed endpoints expiring within 72 hours: **0**
 - Signed endpoints with no parseable expiry: **0**
@@ -22,21 +22,17 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 2114 |
-| Reachable | 1507 |
-| Failed this check | 607 |
-| Persistent failures (3+ consecutive) | 105 |
+| Streams tested | 1610 |
+| Reachable | 1451 |
+| Failed this check | 159 |
+| Persistent failures (3+ consecutive) | 92 |
 
 ### Persistent failures
 
-- **Oye Music** — Indian Music — consecutive failed days: **3** — HTTP 404
-- **BBC World** — International — consecutive failed days: **6** — HTTP 404
-- **Hum TV** — Pakistani — consecutive failed days: **4** — HTTP 404
 - **Sindh TV** — Pakistani — consecutive failed days: **3** — HTTP 404
-- **&pictures (720p)** — Review — consecutive failed days: **4** — HTTP 404
 - **8XM** — Review — consecutive failed days: **22** — HTTP 404
+- **A Sports** — Review — consecutive failed days: **4** — HTTP 404
 - **A Sports** — Review — consecutive failed days: **13** — HTTP 404
-- **AMN TV** — Review — consecutive failed days: **25** — HTTP 404
 - **ATN Bangla** — Review — consecutive failed days: **13** — HTTP 404
 - **ATN Bangla** — Review — consecutive failed days: **13** — HTTP 404
 - **ATN Music** — Review — consecutive failed days: **22** — HTTP 404
@@ -47,7 +43,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Asian TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Asian TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Asian TV** — Review — consecutive failed days: **4** — HTTP 404
-- **B4U Music (576p)** — Review — consecutive failed days: **3** — HTTP 404
+- **BBC World** — Review — consecutive failed days: **6** — HTTP 404
 - **Bangla TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Bangla TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Bangla Vision** — Review — consecutive failed days: **13** — HTTP 404
@@ -55,14 +51,11 @@ Generated from the current playlist and latest available stream-health report. C
 - **Bijoy TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Bijoy TV** — Review — consecutive failed days: **4** — HTTP 404
 - **Biswa Bangla 24** — Review — consecutive failed days: **5** — HTTP 404
-- **Biswa Bangla 24** — Review — consecutive failed days: **5** — HTTP 404
 - **Boishakhi TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Boishakhi TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Bollywood** — Review — consecutive failed days: **21** — HTTP 404
-- **CC NET** — Review — consecutive failed days: **13** — HTTP 404
 - **CCV** — Review — consecutive failed days: **14** — HTTP 404
 - **CNN** — Review — consecutive failed days: **13** — HTTP 404
-- **Captain (576p)** — Review — consecutive failed days: **3** — HTTP 404
 - **Channel 24** — Review — consecutive failed days: **13** — HTTP 404
 - **Channel I** — Review — consecutive failed days: **4** — HTTP 404
 - **Channel I** — Review — consecutive failed days: **13** — HTTP 404
@@ -70,7 +63,6 @@ Generated from the current playlist and latest available stream-health report. C
 - **DBC News** — Review — consecutive failed days: **4** — HTTP 404
 - **DD Girnar** — Review — consecutive failed days: **14** — HTTP 404
 - **Desh TV** — Review — consecutive failed days: **13** — HTTP 404
-- **Dhamaal (576p) [Geo-blocked]** — Review — consecutive failed days: **4** — HTTP 404
 - **Discovery** — Review — consecutive failed days: **6** — HTTP 404
 - **Discovery Family** — Review — consecutive failed days: **4** — HTTP 404
 - **Duronto TV** — Review — consecutive failed days: **13** — HTTP 404
@@ -85,6 +77,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Green TV** — Review — consecutive failed days: **20** — HTTP 404
 - **HBO 2** — Review — consecutive failed days: **6** — HTTP 404
 - **Hindi Hits** — Review — consecutive failed days: **22** — HTTP 404
+- **Hum TV** — Review — consecutive failed days: **4** — HTTP 404
 - **Independent TV** — Review — consecutive failed days: **12** — HTTP 404
 - **Iqra Bangla** — Review — consecutive failed days: **6** — HTTP 404
 - **Jalsha Movies** — Review — consecutive failed days: **11** — HTTP 404
@@ -99,9 +92,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Mix Hollywood** — Review — consecutive failed days: **14** — HTTP 404
 - **Mohona TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Mohona TV** — Review — consecutive failed days: **13** — HTTP 404
-- **Music India (576p) [Geo-blocked]** — Review — consecutive failed days: **3** — HTTP 404
 - **My TV** — Review — consecutive failed days: **13** — HTTP 404
-- **N Vision** — Review — consecutive failed days: **6** — HTTP 404
 - **NFL Network** — Review — consecutive failed days: **13** — HTTP 404
 - **NTV** — Review — consecutive failed days: **4** — HTTP 404
 - **NTV** — Review — consecutive failed days: **13** — HTTP 404
@@ -112,28 +103,24 @@ Generated from the current playlist and latest available stream-health report. C
 - **News 24** — Review — consecutive failed days: **4** — HTTP 404
 - **Nexus TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Nexus TV** — Review — consecutive failed days: **4** — HTTP 404
-- **Only Music** — Review — consecutive failed days: **3** — HTTP 404
+- **Only Music** — Review — consecutive failed days: **3** — Timeout
+- **Oye Music** — Review — consecutive failed days: **3** — HTTP 404
 - **PTV Sports** — Review — consecutive failed days: **4** — HTTP 404
 - **PTV Sports** — Review — consecutive failed days: **8** — HTTP 404
 - **PTV Sports** — Review — consecutive failed days: **8** — HTTP 404
-- **Public Music (576p)** — Review — consecutive failed days: **3** — HTTP 404
 - **RTV** — Review — consecutive failed days: **4** — HTTP 404
 - **RTV** — Review — consecutive failed days: **13** — HTTP 404
 - **Real Madrid TV** — Review — consecutive failed days: **11** — HTTP 404
-- **Rupashi Bangla TV** — Review — consecutive failed days: **6** — HTTP 404
 - **SA TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **4** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Star Sports 2** — Review — consecutive failed days: **13** — HTTP 404
 - **T Sports** — Review — consecutive failed days: **4** — HTTP 404
 - **T Sports** — Review — consecutive failed days: **13** — HTTP 404
-- **Thanima** — Review — consecutive failed days: **17** — HTTP 404
-- **Thanthi One (576p)** — Review — consecutive failed days: **3** — HTTP 404
 - **Untold Stories of the E R** — Review — consecutive failed days: **14** — HTTP 404
 - **Zee Bangla** — Review — consecutive failed days: **13** — HTTP 404
 - **Zee Bangla** — Review — consecutive failed days: **23** — HTTP 404
 - **beIN SPORTS** — Review — consecutive failed days: **13** — HTTP 404
-- **A Sports** — Sports — consecutive failed days: **4** — HTTP 404
 
 ## /streamtest/ Endpoints
 
@@ -171,8 +158,8 @@ Expiry is classified only when a numeric Unix timestamp is explicitly present (i
 | Wah Punjabi | Indian Music | yuppnimrestreammum.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | Colors Super | Indian Entertainment | d1rc86nwwc9fag.cloudfront.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | Zee Kannada | Indian Entertainment | yuppnimresmum.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
-| WOW Kidz Hindi | Review | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | WOW Kidz Tamil | Review | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
+| WOW Kidz Hindi | Review | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | WOW Kidz Telugu | Review | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 
 ## Static Route Selector Parameters
@@ -181,7 +168,7 @@ The exact token=scn marker is a static route selector, not a per-user authentica
 
 | Channel | Group | Host | Parameter |
 |---|---|---|---|
-| Colors Bangla Cinema | Review | 103.114.11.37:8081 | token=scn |
+| — | — | — | — |
 
 ## Xtream-Style Credential Paths
 
@@ -191,6 +178,7 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 |---|---|---|---|
 | Independent TV | Bangladesh | premiumtvs.space | /live/[REDACTED]/[REDACTED]/423.ts |
 | Somoy TV | Bangladesh | rgkkw.live | /live/[REDACTED]/[REDACTED]/422.ts |
+| Nagorik HD | Bangladesh | rgkkw.live | /live/[REDACTED]/[REDACTED]/3802.ts |
 | Colors Bangla | Indian Bangla | premiumtvs.space:80 | /live/[REDACTED]/[REDACTED]/98882.ts |
 | BEIN SPORTS 4 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78381.ts |
 | BEIN SPORTS 5 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78382.ts |
@@ -210,9 +198,8 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | Sony Max | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/151.ts |
 | Zee Action | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/967.ts |
 | Zee Anmol | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/203.ts |
-| Zee Bangla | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
-| Nagorik HD | New Channels | rgkkw.live | /live/[REDACTED]/[REDACTED]/3802.ts |
-| T Sports HD | New Backups | rgkkw.live | /live/[REDACTED]/[REDACTED]/130714.ts |
+| T Sports HD | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/130714.ts |
+| Zee Bangla | Review | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
 | TLC | Review | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/36.ts |
 
 ## Proxy / Worker-Host Routes
