@@ -120,7 +120,8 @@ PLAYLIST_AUDIT_REPORT = Path("reports/epg-playlist-audit.md")
 SOURCE_AUDIT_REPORT = Path("reports/epg-source-audit.md")
 BANGLADESH_SOURCE_AUDIT_REPORT = Path("reports/bangladesh-epg-source-audit.md")
 SOURCES = [
-    # FreeEPG recommends Global-Lite for Bangladesh, which has no dedicated country guide.
+    # FreeEPG directs Bangladesh's own M3U to this Global-Lite XMLTV feed.
+    # The mapping stage accepts only exact names paired with .bd channel IDs.
     "https://www.free-epg.de/api/epg",
     "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz",
@@ -160,7 +161,7 @@ SOURCES = [
     "https://iptv-epg.org/files/epg-se.xml.gz",
     "https://iptv-epg.org/files/epg-tr.xml.gz",
     "https://iptv-epg.org/files/epg-gb.xml.gz",
-    # Additional country feeds for the International group inside IPTV-Playlist.m3u.
+    # Additional country feeds from iptv-epg.org for active International groups.
     "https://iptv-epg.org/files/epg-at.xml.gz",
     "https://iptv-epg.org/files/epg-au.xml.gz",
     "https://iptv-epg.org/files/epg-cr.xml.gz",
@@ -239,6 +240,133 @@ SOURCES = [
     "https://maasranga.tv/full-width/program-time-schedule/",
     "https://arydigital.tv/schedule/",
 ]
+
+PRIVATE_SOURCE_ENV = "M3U4U_XMLTV_URL"
+PRIVATE_SOURCE_LABEL = "M3U4U XMLTV (private Actions secret)"
+
+
+def configured_sources():
+    """Add the personalized M3U4U feed only from a GitHub Actions secret."""
+    sources = list(SOURCES)
+    private_url = os.environ.get(PRIVATE_SOURCE_ENV, "").strip()
+    if not private_url:
+        return sources
+    parsed = urlparse(private_url)
+    if (
+        parsed.scheme.lower() != "https"
+        or (parsed.hostname or "").lower() not in {"m3u4u.com", "www.m3u4u.com"}
+        or not parsed.path.startswith(("/epg/", "/xml/"))
+    ):
+        print(f"Ignoring {PRIVATE_SOURCE_ENV}: use an HTTPS M3U4U XMLTV endpoint; the configured URL is not printed.")
+        return sources
+    if private_url not in sources:
+        sources.append(private_url)
+    return sources
+
+
+COUNTRY_GROUP_CODES = {
+    "argentina": "AR", "aruba": "AW", "austria": "AT", "brazil": "BR",
+    "bulgaria": "BG", "canada": "CA", "chile": "CL", "china": "CN",
+    "colombia": "CO", "costa rica": "CR", "czech republic": "CZ",
+    "dominican republic": "DO", "ecuador": "EC", "estonia": "EE",
+    "france": "FR", "germany": "DE", "greece": "GR", "hungary": "HU",
+    "iran": "IR", "italy": "IT", "lebanon": "LB", "mexico": "MX",
+    "netherlands": "NL", "panama": "PA", "paraguay": "PY", "peru": "PE",
+    "poland": "PL", "portugal": "PT", "romania": "RO", "russia": "RU",
+    "saudi arabia": "SA", "serbia": "RS", "singapore": "SG", "spain": "ES",
+    "turkey": "TR", "ukraine": "UA", "united kingdom": "GB",
+    "united states": "US", "uzbekistan": "UZ", "vietnam": "VN",
+    "indian bangla": "IN", "indian movies": "IN", "indian music": "IN",
+    "indian entertainment": "IN", "pakistani": "PK",
+}
+COUNTRY_CODE_ALIASES = {"UK": "GB"}
+# Recognized XMLTV country suffixes. Restrict suffix inference to real/used
+# country codes so display variants such as ".HD" are never treated as regions.
+PLAYLIST_ID_COUNTRY_CODES = {
+    "ae", "ar", "at", "au", "bd", "be", "bg", "br", "by", "ca", "ch", "cl",
+    "cn", "co", "cr", "cz", "de", "dk", "do", "ee", "es", "fi", "fr",
+    "gb", "gr", "hu", "id", "ie", "il", "in", "iq", "ir", "is", "it",
+    "jp", "kr", "kw", "lb", "lk", "lt", "lu", "lv", "ma", "mx", "my",
+    "ng", "nl", "no", "np", "nz", "om", "pa", "pe", "ph", "pk", "pl",
+    "pt", "qa", "ro", "rs", "ru", "sa", "se", "sg", "sk", "th", "tr", "tw",
+    "ua", "uk", "us", "uy", "uz", "vn", "za",
+}
+
+
+def normalize_country_code(value):
+    code = str(value or "").strip().upper()
+    if len(code) != 2 or not code.isalpha():
+        return ""
+    return COUNTRY_CODE_ALIASES.get(code, code)
+
+
+PLAYLIST_ID_QUALIFIER_COUNTRY_ALIASES = {
+    "czechia": "CZ", "bulgary": "BG", "belarus": "BY", "slovakia": "SK",
+    "nepal": "NP", "taiwan": "TW", "sweden": "SE", "denmark": "DK",
+    "norway": "NO", "india": "IN", "australia": "AU", "usa": "US",
+    "southafrica": "ZA", "newzealand": "NZ", "japan": "JP",
+    "southkorea": "KR", "hongkong": "HK", "malaysia": "MY",
+    "indonesia": "ID", "philippines": "PH", "ireland": "IE",
+    "finland": "FI", "iceland": "IS", "switzerland": "CH",
+    "belgium": "BE", "uae": "AE", "unitedarabemirates": "AE",
+    "thailand": "TH", "vietnam": "VN", "bangladesh": "BD",
+}
+
+
+def playlist_id_qualifier_country_code(value):
+    """Resolve a country/territory qualifier such as @UK or @Poland, not quality tags."""
+    token = re.sub(r"[^a-z0-9]+", "", str(value or "").casefold())
+    if not token:
+        return ""
+    if len(token) == 2 and token in PLAYLIST_ID_COUNTRY_CODES:
+        return normalize_country_code(token)
+    if token in PLAYLIST_ID_QUALIFIER_COUNTRY_ALIASES:
+        return normalize_country_code(PLAYLIST_ID_QUALIFIER_COUNTRY_ALIASES[token])
+    for name, code in COUNTRY_GROUP_CODES.items():
+        if token == re.sub(r"[^a-z0-9]+", "", name.casefold()):
+            return normalize_country_code(code)
+    return ""
+
+
+def playlist_id_country_code(tvg_id):
+    """Infer the broadcast territory from @qualifiers before falling back to the base ID suffix."""
+    value = re.sub(r"\s*\([^)]*\)\s*$", "", str(tvg_id or "").strip())
+    if "@" in value:
+        qualifier_code = playlist_id_qualifier_country_code(value.rsplit("@", 1)[1])
+        if qualifier_code:
+            return qualifier_code
+    match = re.search(r"\.([a-z]{2})(?:@[^@]*)?$", value, flags=re.I)
+    if not match or match.group(1).lower() not in PLAYLIST_ID_COUNTRY_CODES:
+        return ""
+    return normalize_country_code(match.group(1))
+
+
+def playlist_entry_country_code(tvg_id, tvg_country="", group=""):
+    """Resolve explicit country, territory qualifier, country group, then base tvg-id suffix."""
+    explicit = normalize_country_code(tvg_country)
+    if explicit:
+        return explicit
+    value = str(tvg_id or "").strip()
+    if "@" in value:
+        qualifier = playlist_id_qualifier_country_code(value.rsplit("@", 1)[1])
+        if qualifier:
+            return qualifier
+    group_code = COUNTRY_GROUP_CODES.get(str(group or "").strip().casefold(), "")
+    if group_code:
+        return normalize_country_code(group_code)
+    return playlist_id_country_code(value)
+
+
+def active_playlist_country_codes():
+    """Return country codes represented by active entries in IPTV-Playlist.m3u."""
+    countries = set()
+    for playlist_path in PLAYLISTS:
+        if not playlist_path.is_file():
+            continue
+        current = None
+        for line in playlist_path.read_text(encoding="utf-8-sig").splitlines():
+            if line.startswith("#EXTINF:"):
+                current = dict(re.findall(r'([\w-]+)="([^"]
 
 
 PRIVATE_SOURCE_ENV = "M3U4U_XMLTV_URL"
