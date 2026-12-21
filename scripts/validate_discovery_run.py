@@ -1088,14 +1088,25 @@ def final_mode(playlist, report, baseline, mode):
             errors.append(f"New International row must declare verified Movies/Music tvg-content: {entry['name']}")
         if verified_country not in discovery.ISO_CODES:
             errors.append(f"New International row has unknown country evidence: {entry['name']}")
+    ordering_ok = True
+    required = ["International permanent group order"]
     if mode == "international":
         errors.extend(international_group_layout_issues(new_entries, []))
-
-    if not ordering_ok and mode == "international" and not any(
-        error.startswith("International permanent group-order contract:")
-        for error in errors
-    ):
-        errors.append("International groups must follow the permanent International category registry order")
+        try:
+            baseline_order = international_group_order.load_order()
+            if category_registry[:len(baseline_order)] == baseline_order:
+                international_group_order.validate_order(category_registry, groups)
+            else:
+                expected_present_order = [group for group in category_registry if group in set(groups)]
+                ordering_ok = groups == expected_present_order
+        except SystemExit as exc:
+            ordering_ok = False
+            errors.append(f"International permanent group-order contract: {exc}")
+        if not ordering_ok and not any(
+            error.startswith("International permanent group-order contract:")
+            for error in errors
+        ):
+            errors.append("International groups must follow the permanent International category registry order")
     # Final validation evaluates only rows introduced since the baseline snapshot.
     candidates = new_entries
     missing_logo = 0
