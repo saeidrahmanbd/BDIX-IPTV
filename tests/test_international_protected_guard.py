@@ -105,7 +105,8 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertIn("http://news.example/cnn.m3u8", out)
         self.assertIn("http://orphan.example/hum.m3u8", out)
         self.assertIn("http://rtsh.example/1.m3u8", out)
-        self.assertIn('group-title="New Channels"', out)
+        self.assertNotIn('group-title="New Channels"', out)
+        self.assertIn('group-title="Review"', out)
 
     def test_health_review_entries_remain_in_review_after_reorganization(self):
         playlist = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n" + entry("World Cinema", "Review", "http://review.example/cinema.m3u8", 'tvg-country="US" tvg-content="Movies" tvg-logo="logos/world-cinema.png" ')
