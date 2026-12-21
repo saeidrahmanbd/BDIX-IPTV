@@ -16,7 +16,7 @@ https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
 https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.cinecanal" channel-id="custom.cinecanal" tvg-language="spa" tvg-logo="logos/cinecanal-1080p.png" tvg-country="AR" tvg-content="Movies" group-title="Argentina" tvg-name="Cine Canal",Cine Canal
 https://epg.pw/stream/21bedc2ca5ee8059d9421c35c4d8962ed8af45880e23656a79972d995157f21b.m3u8
-#EXTINF:-1 tvg-id="CineAr.ar@SD" channel-id="CineAr.ar@SD" tvg-logo="logos/cine-ar-08ccac46a968c5f155d2.png" tvg-country="AR" tvg-content="Movies" tvg-language="spa" group-title="Argentina" tvg-name="Cine.Ar",Cine.Ar
+#EXTINF:-1 tvg-id="CineAr.ar@SD" channel-id="CineAr.ar@SD" tvg-language="spa" tvg-logo="logos/cine-ar-08ccac46a968c5f155d2.png" tvg-country="AR" tvg-content="Movies" group-title="Argentina" tvg-name="Cine.Ar",Cine.Ar
 http://200.50.155.180:8010/play/a0h12/index.m3u8
 #EXTINF:-1 tvg-id="CosmosTv.ar@HD" channel-id="CosmosTv.ar@HD" tvg-language="und" tvg-logo="logos/cosmos-tv-7521381461.png" tvg-country="AR" tvg-content="Movies" group-title="Argentina" tvg-name="Cosmos Tv",Cosmos Tv
 https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
@@ -28,7 +28,7 @@ http://200.10.30.241:8000/play/a01r/index.m3u8
 http://45.170.130.224:8000/play/a04l/index.m3u8
 #EXTINF:-1 tvg-id="custom.espnpremium" channel-id="custom.espnpremium" tvg-language="spa" tvg-logo="logos/espn.png" tvg-country="AR" group-title="Argentina" tvg-name="ESPN Premium",ESPN Premium
 http://181.205.130.194:4000/play/a0fk
-#EXTINF:-1 tvg-id="FilmArts.ar@Panregional" channel-id="FilmArts.ar@Panregional" tvg-logo="logos/international/film-arts-1080p.png" tvg-country="AR" tvg-content="Movies" tvg-language="por;spa" group-title="Argentina" tvg-name="Film & Arts",Film & Arts
+#EXTINF:-1 tvg-id="FilmArts.ar@Panregional" channel-id="FilmArts.ar@Panregional" tvg-language="por;spa" tvg-logo="logos/international/film-arts-1080p.png" tvg-country="AR" tvg-content="Movies" group-title="Argentina" tvg-name="Film & Arts",Film & Arts
 http://200.115.120.1:8000/play/ca131/index.m3u8
 #EXTINF:-1 tvg-id="La100.ar@SD" tvg-language="spa" channel-id="La100.ar@SD" tvg-logo="logos/la-100-0086e5cf8c.png" tvg-country="AR" tvg-content="Music" group-title="Argentina" tvg-name="La 100",La 100
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
@@ -36,7 +36,7 @@ https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="custom.retroclub-ar-music" channel-id="custom.retroclub-ar-music" tvg-language="spa" tvg-logo="logos/retroclub-7d6ba4c51a.png" tvg-country="AR" tvg-content="Music" group-title="Argentina" tvg-name="Retroclub",Retroclub
 https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8
-#EXTINF:-1 tvg-id="SonyChannel.ar@SD" channel-id="SonyChannel.ar@SD" tvg-logo="logos/sony-channel-argentina-61a7ee5a9a86caa329e4.png" tvg-country="AR" tvg-content="Movies" tvg-language="und" group-title="Argentina" tvg-name="Sony Channel (Argentina)",Sony Channel (Argentina)
+#EXTINF:-1 tvg-id="SonyChannel.ar@SD" channel-id="SonyChannel.ar@SD" tvg-language="und" tvg-logo="logos/sony-channel-argentina-61a7ee5a9a86caa329e4.png" tvg-country="AR" tvg-content="Movies" group-title="Argentina" tvg-name="Sony Channel (Argentina)",Sony Channel (Argentina)
 http://138.121.15.230:9002/SONY/index.m3u8
 #EXTINF:-1 tvg-id="UrbanMix.latin" channel-id="UrbanMix.latin" tvg-language="spa" tvg-logo="logos/urban-mix-6ba5172c2e95cc342da5.png" tvg-country="AR" group-title="Argentina" tvg-name="Urban Mix",Urban Mix
 https://cloud.tvomix.com/URBANMIX/index.m3u8
@@ -232,7 +232,7 @@ https://appletree-mytimeau-samsung.amagi.tv/playlist.m3u8
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RSSports2.sports" channel-id="RSSports2.sports" tvg-language="por" tvg-logo="logos/rs-sports-2.png" tvg-country="BR" group-title="Brazil" tvg-name="RS Sports 2",RS Sports 2
 https://video07.logicahost.com.br/rssports02/rssports02/playlist.m3u8
-#EXTINF:-1 tvg-id="SonyChannel.br@SD" channel-id="SonyChannel.br@SD" tvg-logo="logos/sony-channel-brazil-61a7ee5a9a86caa329e4.png" tvg-country="BR" tvg-content="Movies" tvg-language="und" group-title="Brazil" tvg-name="Sony Channel (Brazil)",Sony Channel (Brazil)
+#EXTINF:-1 tvg-id="SonyChannel.br@SD" channel-id="SonyChannel.br@SD" tvg-language="und" tvg-logo="logos/sony-channel-brazil-61a7ee5a9a86caa329e4.png" tvg-country="BR" tvg-content="Movies" group-title="Brazil" tvg-name="Sony Channel (Brazil)",Sony Channel (Brazil)
 http://170.83.16.50/SONY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="TelecineAction.br@SD" tvg-language="por" channel-id="TelecineAction.br@SD" tvg-logo="logos/telecine-action-aff752fd7a.png" tvg-country="BR" tvg-content="Movies" group-title="Brazil" tvg-name="Telecine Action",Telecine Action
 http://46.151.196.223:14326/
@@ -364,9 +364,9 @@ https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master
 https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
 #EXTINF:-1 tvg-id="LaClave.cl@SD" tvg-language="spa" channel-id="LaClave.cl@SD" tvg-logo="logos/la-clave-1c64f51d20.png" tvg-country="CL" tvg-content="Music" group-title="Chile" tvg-name="La Clave",La Clave
 https://unlimited1-cl-isp.dps.live/laclavetv/laclavetv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="LaGranjaTV.cl@SD" channel-id="LaGranjaTV.cl@SD" tvg-logo="logos/la-granja-tv-720p-19f40bd590.png" tvg-country="CL" tvg-content="Music" tvg-language="spa" group-title="Chile" tvg-name="La Granja TV",La Granja TV
+#EXTINF:-1 tvg-id="LaGranjaTV.cl@SD" channel-id="LaGranjaTV.cl@SD" tvg-language="spa" tvg-logo="logos/la-granja-tv-720p-19f40bd590.png" tvg-country="CL" tvg-content="Music" group-title="Chile" tvg-name="La Granja TV",La Granja TV
 https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
-#EXTINF:-1 tvg-id="LibelulaChileTV.cl@HD" channel-id="LibelulaChileTV.cl@HD" tvg-logo="logos/libelulachile-tv-0057ba00751706c8d7dc.png" tvg-country="CL" tvg-content="Music" tvg-language="spa" group-title="Chile" tvg-name="LibelulaChile TV",LibelulaChile TV
+#EXTINF:-1 tvg-id="LibelulaChileTV.cl@HD" channel-id="LibelulaChileTV.cl@HD" tvg-language="spa" tvg-logo="logos/libelulachile-tv-0057ba00751706c8d7dc.png" tvg-country="CL" tvg-content="Music" group-title="Chile" tvg-name="LibelulaChile TV",LibelulaChile TV
 https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8
 #EXTINF:-1 tvg-id="Pauta.cl@SD" tvg-language="spa" channel-id="Pauta.cl@SD" tvg-logo="logos/pauta-06d3e13b2f.png" tvg-country="CL" tvg-content="Music" group-title="Chile" tvg-name="Pauta",Pauta
 https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/pautatv/pautatv.smil/playlist.m3u8
@@ -410,13 +410,13 @@ http://181.205.130.194:4000/play/a08n
 https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
 #EXTINF:-1 tvg-id="custom.mci-television-co-movie" channel-id="custom.mci-television-co-movie" tvg-language="eng;spa" tvg-logo="logos/mci-television-66d4f17df6.png" tvg-country="CO" tvg-content="Movies" group-title="Colombia" tvg-name="MCI Television",MCI Television
 https://video.ejeserver.com/live/mcitelevision.m3u8
-#EXTINF:-1 tvg-id="MemoriasdelCorazon.co@SD" channel-id="MemoriasdelCorazon.co@SD" tvg-logo="logos/memorias-del-corazon-0e5012525307561e4e18.png" tvg-country="CO" tvg-content="Music" tvg-language="spa" group-title="Colombia" tvg-name="Memorias del Corazon",Memorias del Corazon
+#EXTINF:-1 tvg-id="MemoriasdelCorazon.co@SD" channel-id="MemoriasdelCorazon.co@SD" tvg-language="spa" tvg-logo="logos/memorias-del-corazon-0e5012525307561e4e18.png" tvg-country="CO" tvg-content="Music" group-title="Colombia" tvg-name="Memorias del Corazon",Memorias del Corazon
 http://190.60.41.52:25000/play/a051/index.m3u8
-#EXTINF:-1 tvg-id="MemoriasTVClassic.co@SD" channel-id="MemoriasTVClassic.co@SD" tvg-logo="logos/memorias-tv-classic-e8b6c05541e571c70124.png" tvg-country="CO" tvg-content="Music" tvg-language="eng;spa" group-title="Colombia" tvg-name="Memorias TV Classic",Memorias TV Classic
+#EXTINF:-1 tvg-id="MemoriasTVClassic.co@SD" channel-id="MemoriasTVClassic.co@SD" tvg-language="eng;spa" tvg-logo="logos/memorias-tv-classic-e8b6c05541e571c70124.png" tvg-country="CO" tvg-content="Music" group-title="Colombia" tvg-name="Memorias TV Classic",Memorias TV Classic
 http://190.60.41.52:25000/play/a050/index.m3u8
-#EXTINF:-1 tvg-id="MemoriasTVFilm.co@SD" channel-id="MemoriasTVFilm.co@SD" tvg-logo="logos/memorias-tv-film-e792e655d52e18e1df61.png" tvg-country="CO" tvg-content="Movies" tvg-language="spa" group-title="Colombia" tvg-name="Memorias TV Film",Memorias TV Film
+#EXTINF:-1 tvg-id="MemoriasTVFilm.co@SD" channel-id="MemoriasTVFilm.co@SD" tvg-language="spa" tvg-logo="logos/memorias-tv-film-e792e655d52e18e1df61.png" tvg-country="CO" tvg-content="Movies" group-title="Colombia" tvg-name="Memorias TV Film",Memorias TV Film
 http://190.60.41.52:25000/play/a052/index.m3u8
-#EXTINF:-1 tvg-id="MemoriasTVTropical.co@SD" channel-id="MemoriasTVTropical.co@SD" tvg-logo="logos/memorias-tv-tropical-5ba1c194a467c71af963.png" tvg-country="CO" tvg-content="Music" tvg-language="spa" group-title="Colombia" tvg-name="Memorias TV Tropical",Memorias TV Tropical
+#EXTINF:-1 tvg-id="MemoriasTVTropical.co@SD" channel-id="MemoriasTVTropical.co@SD" tvg-language="spa" tvg-logo="logos/memorias-tv-tropical-5ba1c194a467c71af963.png" tvg-country="CO" tvg-content="Music" group-title="Colombia" tvg-name="Memorias TV Tropical",Memorias TV Tropical
 http://190.60.41.52:25000/play/a055/index.m3u8
 #EXTINF:-1 tvg-id="ParrandaVallenata.co@SD" tvg-language="spa" channel-id="ParrandaVallenata.co@SD" tvg-logo="logos/parranda-vallenata-a860ad16cd.png" tvg-country="CO" tvg-content="Music" group-title="Colombia" tvg-name="Parranda Vallenata",Parranda Vallenata
 https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
@@ -748,7 +748,7 @@ https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8
 https://5bf8041cb3fed.streamlock.net/PuertoTV/PuertoTV/playlist.m3u8
 #EXTINF:-1 tvg-id="FuegoTV.do@SD" tvg-language="spa" channel-id="FuegoTV.do@SD" tvg-logo="logos/fuego-tv-23f3f22378.png" tvg-country="DO" tvg-content="Music" group-title="Dominican Republic" tvg-name="Fuego TV",Fuego TV
 https://streamunoapp.com:3553/live/cromtvlive.m3u8
-#EXTINF:-1 tvg-id="MaimonTVCanal3.do@SD" channel-id="MaimonTVCanal3.do@SD" tvg-logo="logos/maimon-tv-canal-3-022efdea1e.png" tvg-country="DO" tvg-content="Music" tvg-language="und" group-title="Dominican Republic" tvg-name="Maimon TV Canal 3 [ ]",Maimon TV Canal 3 [ ]
+#EXTINF:-1 tvg-id="MaimonTVCanal3.do@SD" channel-id="MaimonTVCanal3.do@SD" tvg-language="und" tvg-logo="logos/maimon-tv-canal-3-022efdea1e.png" tvg-country="DO" tvg-content="Music" group-title="Dominican Republic" tvg-name="Maimon TV Canal 3 [ ]",Maimon TV Canal 3 [ ]
 https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8
 #EXTINF:-1 tvg-id="MakaoTV.do@SD" tvg-language="spa" channel-id="MakaoTV.do@SD" tvg-logo="logos/makao-tv-0781b48dfa.png" tvg-country="DO" tvg-content="Music" group-title="Dominican Republic" tvg-name="Makao TV",Makao TV
 https://live.obslivestream.com/makaomux/index.m3u8
@@ -788,15 +788,15 @@ https://4kuhls.persiana.live/hls/stream.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="AirConnectTV.fr@SD" channel-id="AirConnectTV.fr@SD" tvg-language="fra" tvg-logo="logos/air-connect-tv-cef44f78ab79a3607b88.png" tvg-country="FR" tvg-content="Music" group-title="France" tvg-name="Air Connect TV",Air Connect TV
 https://tv.airconnectradio.com/live.m3u8
-#EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr@HD" channel-id="AnimationVideoPhotoWebTV.fr@HD" tvg-logo="logos/animationvideophoto-webtv-85af7ee683e3b501eac2.png" tvg-country="FR" tvg-content="Movies" tvg-language="eng;fra" group-title="France" tvg-name="AnimationVideoPhoto WebTV",AnimationVideoPhoto WebTV
+#EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr@HD" channel-id="AnimationVideoPhotoWebTV.fr@HD" tvg-language="eng;fra" tvg-logo="logos/animationvideophoto-webtv-85af7ee683e3b501eac2.png" tvg-country="FR" tvg-content="Movies" group-title="France" tvg-name="AnimationVideoPhoto WebTV",AnimationVideoPhoto WebTV
 https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" channel-id="CanalPlusBoxOffice.fr@French" tvg-logo="logos/canal-plus-box-office-ab63d67e0c67ebd2e133.png" tvg-country="FR" tvg-content="Movies" tvg-language="fra" group-title="France" tvg-name="Canal+ Box Office",Canal+ Box Office
+#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" channel-id="CanalPlusBoxOffice.fr@French" tvg-language="fra" tvg-logo="logos/canal-plus-box-office-ab63d67e0c67ebd2e133.png" tvg-country="FR" tvg-content="Movies" group-title="France" tvg-name="Canal+ Box Office",Canal+ Box Office
 http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
 #EXTINF:-1 tvg-id="CineNanar.fr@SD" tvg-language="fra" channel-id="CineNanar.fr@SD" tvg-logo="logos/cine-nanar-1080p.png" tvg-country="FR" tvg-content="Movies" group-title="France" tvg-name="Cine Nanar",Cine Nanar
 https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CineWestern.fr@SD" tvg-language="und" channel-id="CineWestern.fr@SD" tvg-logo="logos/cine-western-france-1080p.png" tvg-country="FR" tvg-content="Movies" group-title="France" tvg-name="Cine Western (France)",Cine Western (France)
 https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="CinePlusEmotion.fr@SD" channel-id="CinePlusEmotion.fr@SD" tvg-logo="logos/cine-plus-emotion-145a9b0f73054e932606.png" tvg-country="FR" tvg-content="Movies" tvg-language="fra" group-title="France" tvg-name="Cine+ Emotion",Cine+ Emotion
+#EXTINF:-1 tvg-id="CinePlusEmotion.fr@SD" channel-id="CinePlusEmotion.fr@SD" tvg-language="fra" tvg-logo="logos/cine-plus-emotion-145a9b0f73054e932606.png" tvg-country="FR" tvg-content="Movies" group-title="France" tvg-name="Cine+ Emotion",Cine+ Emotion
 http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
 #EXTINF:-1 tvg-id="DBMTV.fr@SD" tvg-language="fra" channel-id="DBMTV.fr@SD" tvg-logo="logos/dbm-tv-1080p-002259b21f.png" tvg-country="FR" tvg-content="Music" group-title="France" tvg-name="DBM TV",DBM TV
 https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
@@ -836,7 +836,7 @@ https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/
 https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyOneHitsComedie.fr@HD" tvg-language="fra" channel-id="SonyOneHitsComedie.fr@HD" tvg-logo="logos/sony-one-hits-comedie.png" tvg-country="FR" tvg-content="Movies" group-title="France" tvg-name="Sony One Hits Comedie",Sony One Hits Comedie
 https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
-#EXTINF:-1 tvg-id="TCMCinema.fr@SD" channel-id="TCMCinema.fr@SD" tvg-logo="logos/tcm-cinema-db55a418d641b847b4f1.png" tvg-country="FR" tvg-content="Movies" tvg-language="eng;fra" group-title="France" tvg-name="TCM Cinema",TCM Cinema
+#EXTINF:-1 tvg-id="TCMCinema.fr@SD" channel-id="TCMCinema.fr@SD" tvg-language="eng;fra" tvg-logo="logos/tcm-cinema-db55a418d641b847b4f1.png" tvg-country="FR" tvg-content="Movies" group-title="France" tvg-name="TCM Cinema",TCM Cinema
 http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 #EXTINF:-1 tvg-id="TF1SeriesFilms.fr@SD" channel-id="TF1SeriesFilms.fr@SD" tvg-language="fra" tvg-logo="logos/tf1-series-films-6959599512.png" tvg-country="FR" tvg-content="Movies" group-title="France" tvg-name="TF1 Series Films",TF1 Series Films
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
@@ -996,6 +996,8 @@ https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_dat
 https://zweiapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="Action24.gr@SD" tvg-language="ell" channel-id="Action24.gr@SD" tvg-logo="logos/action-24-bd0edfe28d.png" tvg-country="GR" tvg-content="Movies" group-title="Greece" tvg-name="Action 24",Action 24
 http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
+#EXTINF:-1 tvg-id="AlfaDramas.gr@SD" channel-id="AlfaDramas.gr@SD" tvg-logo="logos/alfa-dramas-22232d2644dc7bf410ad.png" tvg-country="GR" tvg-content="Movies" group-title="Greece" tvg-name="Alfa Dramas",Alfa Dramas
+https://av.hellasnet.tv/rst/alf/index.m3u8
 #EXTINF:-1 tvg-id="Baraza Music TV" channel-id="Baraza Music TV" tvg-language="ell" tvg-logo="logos/baraza-music-tv.png" tvg-country="GR" tvg-content="Music" group-title="Greece" tvg-name="Baraza Music TV",Baraza Music TV
 https://eco.streams.ovh:8081/barazatv/index.m3u8
 #EXTINF:-1 tvg-id="BarazaTV.gr@SD" tvg-language="ell" channel-id="BarazaTV.gr@SD" tvg-logo="logos/baraza-tv-1080p.png" tvg-country="GR" tvg-content="Music" group-title="Greece" tvg-name="Baraza TV",Baraza TV
@@ -1004,7 +1006,7 @@ https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8
 https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/playlist.m3u8
 #EXTINF:-1 tvg-id="BarazaTVRelaxing.gr@SD" tvg-language="ell" channel-id="BarazaTVRelaxing.gr@SD" tvg-logo="logos/baraza-tv-relaxing-1080p-c1e9954245.png" tvg-country="GR" tvg-content="Music" group-title="Greece" tvg-name="Baraza TV Relaxing",Baraza TV Relaxing
 https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
-#EXTINF:-1 tvg-id="MessatidaTV.gr@SD" channel-id="MessatidaTV.gr@SD" tvg-logo="logos/messatida-tv-a5ca95c15e.png" tvg-country="GR" tvg-content="Music" tvg-language="ell" group-title="Greece" tvg-name="Messatida TV",Messatida TV
+#EXTINF:-1 tvg-id="MessatidaTV.gr@SD" channel-id="MessatidaTV.gr@SD" tvg-language="ell" tvg-logo="logos/messatida-tv-a5ca95c15e.png" tvg-country="GR" tvg-content="Music" group-title="Greece" tvg-name="Messatida TV",Messatida TV
 https://rtmp.streams.ovh:8081/mtv/index.m3u8
 #EXTINF:-1 tvg-id="NRG91.gr@SD" tvg-language="ell" channel-id="NRG91.gr@SD" tvg-logo="logos/nrg-91-49247ba4bc.png" tvg-country="GR" tvg-content="Music" group-title="Greece" tvg-name="NRG 91",NRG 91
 http://tv.nrg91.gr:1935/onweb/live/master.m3u8
@@ -1776,7 +1778,7 @@ https://mcncdndigital.com/balleballetv/index.m3u8
 https://hls.autopo.st/hls/britasiatv/index.m3u8
 #EXTINF:-1 tvg-id="ChannelY" channel-id="ChannelY" tvg-language="hin" tvg-logo="logos/channel-y-6ae6f1983c5d70e277de.png" tvg-country="IN" group-title="Indian Music" tvg-name="Channel Y",Channel Y
 http://cdn19.live247stream.com/channely/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="CTV.in@SD" channel-id="CTV.in@SD" tvg-logo="logos/ctv-india-962e9951b95522be8f59.png" tvg-country="IN" tvg-language="hin" group-title="Indian Music" tvg-name="CTV (India)",CTV (India)
+#EXTINF:-1 tvg-id="CTV.in@SD" channel-id="CTV.in@SD" tvg-language="hin" tvg-logo="logos/ctv-india-962e9951b95522be8f59.png" tvg-country="IN" group-title="Indian Music" tvg-name="CTV (India)",CTV (India)
 https://stream.ottlive.co.in/ctv/index.m3u8
 #EXTINF:-1 tvg-id="DEEWANAHD.in" channel-id="DEEWANAHD.in" tvg-language="hin" tvg-logo="logos/deewana-hd.png" tvg-country="IN" group-title="Indian Music" tvg-name="Deewana",Deewana
 https://183.giatvcdn.com/giatvplayout7/giatv-209592/index.m3u8
@@ -1896,7 +1898,7 @@ https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
 https://lnk5511.bstrm.net/live/687e3ff1679c8d4d68fab6c5/hd/manifest.mpd
 #EXTINF:-1 tvg-id="A2iMusic.sn@SD" tvg-language="fra;wol" channel-id="A2iMusic.sn@SD" tvg-logo="logos/a2i-music-b2b7a2a426.png" tvg-country="SN" tvg-content="Music" group-title="International" tvg-name="A2i Music",A2i Music
 https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="AflamTV.ma@SD" channel-id="AflamTV.ma@SD" tvg-logo="logos/aflam-tv-2574936b36f745c633f2.png" tvg-country="MA" tvg-content="Movies" tvg-language="ara;fra" group-title="International" tvg-name="Aflam TV",Aflam TV
+#EXTINF:-1 tvg-id="AflamTV.ma@SD" channel-id="AflamTV.ma@SD" tvg-language="ara;fra" tvg-logo="logos/aflam-tv-2574936b36f745c633f2.png" tvg-country="MA" tvg-content="Movies" group-title="International" tvg-name="Aflam TV",Aflam TV
 http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
 #EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@HD" tvg-language="sqi" channel-id="AlbKanaleMusicTV.al@HD" tvg-logo="logos/albkanale-music-tv-hd-1080p.png" tvg-country="AL" tvg-content="Music" group-title="International" tvg-name="AlbKanale Music TV",AlbKanale Music TV
 https://albportal.net/albkanalemusic.m3u8
@@ -1912,27 +1914,21 @@ https://master.tucableip.com/audiokisstv/index.m3u8
 https://bigscreentv.itunerworldwide.workers.dev/master.live.m3u8
 #EXTINF:-1 tvg-id="BOKTV.za@SD" tvg-language="afr;eng" channel-id="BOKTV.za@SD" tvg-logo="logos/boktv-f08b6a0f7b.png" tvg-country="ZA" tvg-content="Music" group-title="International" tvg-name="BOKTV",BOKTV
 https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
-#EXTINF:-1 tvg-id="BusuiocTV.md@SD" channel-id="BusuiocTV.md@SD" tvg-logo="logos/busuioc-tv-22566afff171bef8190a.png" tvg-country="MD" tvg-content="Music" tvg-language="ron" group-title="International" tvg-name="Busuioc TV",Busuioc TV
+#EXTINF:-1 tvg-id="BusuiocTV.md@SD" channel-id="BusuiocTV.md@SD" tvg-language="ron" tvg-logo="logos/busuioc-tv-22566afff171bef8190a.png" tvg-country="MD" tvg-content="Music" group-title="International" tvg-name="Busuioc TV",Busuioc TV
 https://live.busuioctv.md/hls/busuioctv/index.m3u8
 #EXTINF:-1 tvg-id="CEACOMTV.bo@SD" channel-id="CEACOMTV.bo@SD" tvg-language="und" tvg-logo="logos/ceacom-tv-0e4b08d706a12de51b6e.png" tvg-country="BO" tvg-content="Music" group-title="International" tvg-name="CEACOM TV [ ]",CEACOM TV [ ]
 https://eu1.servers10.com:8081/ceacom/index.m3u8
 #EXTINF:-1 tvg-id="Cinema.mn@SD" channel-id="Cinema.mn@SD" tvg-language="und" tvg-logo="logos/cinema-mongolia-1080p.png" tvg-country="MN" tvg-content="Movies" group-title="International" tvg-name="Cinema (Mongolia)",Cinema (Mongolia)
 https://cdn4.skygo.mn/live/disk1/CinemaTV/DASH-FTA/CinemaTV.mpd
-#EXTINF:-1 tvg-id="CinemaOne.ph@SD" channel-id="CinemaOne.ph@SD" tvg-logo="logos/cinema-one-642c18690b0b342cab92.png" tvg-country="PH" tvg-content="Movies" tvg-language="eng;tgl" group-title="International" tvg-name="Cinema One",Cinema One
+#EXTINF:-1 tvg-id="CinemaOne.ph@SD" channel-id="CinemaOne.ph@SD" tvg-language="eng;tgl" tvg-logo="logos/cinema-one-642c18690b0b342cab92.png" tvg-country="PH" tvg-content="Movies" group-title="International" tvg-name="Cinema One",Cinema One
 http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
 #EXTINF:-1 tvg-id="CMCTV.hr" tvg-language="hrv" channel-id="CMCTV.hr" tvg-logo="logos/cmc-tv.png" tvg-country="HR" tvg-content="Music" group-title="International" tvg-name="CMC TV",CMC TV
 https://stream.cmctv.hr:49998/cmc/live.m3u8
 #EXTINF:-1 tvg-id="custom.dm-sat-rs-music" channel-id="custom.dm-sat-rs-music" tvg-language="srp" tvg-logo="logos/dm-sat-576p.png" tvg-country="RS" tvg-content="Music" group-title="International" tvg-name="DM Sat",DM Sat
 https://shift03.isp.bg/DMSat/index.m3u8
-#EXTINF:-1 tvg-id="ducktv.sk@HD" tvg-language="und" channel-id="ducktv.sk@HD" tvg-logo="logos/ducktv-29035a178d.png" tvg-country="SK" group-title="International" tvg-name="ducktv",ducktv
-https://dash3.antik.sk/live/duck_tv/index.m3u8
-#EXTINF:-1 tvg-id="ducktvPLUS.sk@SD" tvg-language="slk" channel-id="ducktvPLUS.sk@SD" tvg-logo="logos/ducktv-plus-1064f9a62a.png" tvg-country="SK" group-title="International" tvg-name="ducktv PLUS",ducktv PLUS
-https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
-#EXTINF:-1 tvg-id="Dvojka.sk@SD" tvg-language="slk" channel-id="Dvojka.sk@SD" tvg-logo="logos/dvojka-b5d0731bb3.png" tvg-country="SK" group-title="International" tvg-name="Dvojka",Dvojka
-http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="FalastiniTV.ps@SD" tvg-language="ara" channel-id="FalastiniTV.ps@SD" tvg-logo="logos/falastini-tv-16a57187ca.png" tvg-country="PS" tvg-content="Music" group-title="International" tvg-name="Falastini TV",Falastini TV
 https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
-#EXTINF:-1 tvg-id="FarraPlay.py@SD" channel-id="FarraPlay.py@SD" tvg-logo="logos/international/farra-play-576p.png" tvg-country="PY" tvg-content="Music" tvg-language="spa" group-title="International" tvg-name="Farra Play",Farra Play
+#EXTINF:-1 tvg-id="FarraPlay.py@SD" channel-id="FarraPlay.py@SD" tvg-language="spa" tvg-logo="logos/international/farra-play-576p.png" tvg-country="PY" tvg-content="Music" group-title="International" tvg-name="Farra Play",Farra Play
 https://stream.farra.com.py/live/farra_low.m3u8
 #EXTINF:-1 tvg-id="FirstMusicChannel.by@SD" tvg-language="rus" channel-id="FirstMusicChannel.by@SD" tvg-logo="logos/first-music-channel-fcfb3caf85.png" tvg-country="BY" tvg-content="Music" group-title="International" tvg-name="First Music Channel",First Music Channel
 http://rtmp.one.by:1300
@@ -1984,7 +1980,7 @@ https://stream.eleden.com/livelax/ngrp:livelax_all/playlist.m3u8
 https://media.streambrothers.com:1936/8014/8014/playlist.m3u8
 #EXTINF:-1 tvg-id="LollywoodHDTV.cd@SD" channel-id="LollywoodHDTV.cd@SD" tvg-language="fra" tvg-logo="logos/verified-lollywood-hd-tv-d47e88603a.png" tvg-country="CD" tvg-content="Movies" group-title="International" tvg-name="Lollywood HD TV",Lollywood HD TV
 https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8
-#EXTINF:-1 tvg-id="LookThoongTV.la@SD" channel-id="LookThoongTV.la@SD" tvg-logo="logos/look-thoong-tv-2c41090ebcf122f4ded0.png" tvg-country="LA" tvg-content="Music" tvg-language="und" group-title="International" tvg-name="Look Thoong TV [ ]",Look Thoong TV [ ]
+#EXTINF:-1 tvg-id="LookThoongTV.la@SD" channel-id="LookThoongTV.la@SD" tvg-language="und" tvg-logo="logos/look-thoong-tv-2c41090ebcf122f4ded0.png" tvg-country="LA" tvg-content="Music" group-title="International" tvg-name="Look Thoong TV [ ]",Look Thoong TV [ ]
 https://livefta.malimarcdn.com/ftaedge00/lookthoongtv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="LRTKlasika.lt@SD" channel-id="LRTKlasika.lt@SD" tvg-language="lit" tvg-logo="logos/lrt-klasika-b5a707eccf.png" tvg-country="LT" tvg-content="Music" group-title="International" tvg-name="LRT Klasika",LRT Klasika
 https://stream-live.lrt.lt/klasika/master.m3u8
@@ -2036,8 +2032,6 @@ https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
 https://sineplusph.itunerworldwide.workers.dev/master.live.m3u8
 #EXTINF:-1 tvg-id="SkyFolkTV.mk@SD" tvg-language="mkd" channel-id="SkyFolkTV.mk@SD" tvg-logo="logos/sky-folk-tv-93e92c79b3.png" tvg-country="MK" tvg-content="Music" group-title="International" tvg-name="Sky Folk TV",Sky Folk TV
 https://eu.live.skyfolk.mk/live.m3u8
-#EXTINF:-1 tvg-id="Sport.sk@SD" tvg-language="slk" channel-id="Sport.sk@SD" tvg-logo="logos/sport-slovakia-ac4cd477e7.png" tvg-country="SK" group-title="International" tvg-name="Sport (Slovakia)",Sport (Slovakia)
-http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="StuBru.be@SD" tvg-language="nld" channel-id="StuBru.be@SD" tvg-logo="logos/stubru-fde7b5d5ea.png" tvg-country="BE" tvg-content="Music" group-title="International" tvg-name="StuBru",StuBru
 https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8
 #EXTINF:-1 tvg-id="TeleZoukla.mq@SD" tvg-language="fra" channel-id="TeleZoukla.mq@SD" tvg-logo="logos/tele-zoukla-ce2542fb5b.png" tvg-country="MQ" tvg-content="Music" group-title="International" tvg-name="Tele Zoukla",Tele Zoukla
@@ -2046,8 +2040,6 @@ https://vdo.pro-fhi.net:3228/stream/play.m3u8
 https://tezaurtv.md/stream/index.m3u8
 #EXTINF:-1 tvg-id="custom.the-retro-channel-pr-music" channel-id="custom.the-retro-channel-pr-music" tvg-language="eng;spa" tvg-logo="logos/the-retro-channel-1a8ccc02f4.png" tvg-country="PR" tvg-content="Music" group-title="International" tvg-name="The Retro Channel",The Retro Channel
 https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="TIGOSPORTS.sports" channel-id="TIGOSPORTS.sports" tvg-language="spa" tvg-logo="logos/tigo-sports-paraguay-35a2af98a0.png" tvg-country="PY" group-title="International" tvg-name="TIGO SPORTS",TIGO SPORTS
-http://45.228.234.30:16000/play/a03p/index.m3u8
 #EXTINF:-1 tvg-id="TjilTV.na@SD" tvg-language="afr;eng" channel-id="TjilTV.na@SD" tvg-logo="logos/tjil-tv-02ba031c66.png" tvg-country="NA" tvg-content="Music" group-title="International" tvg-name="Tjil TV",Tjil TV
 https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6EWJb/rewind-3600.m3u8
 #EXTINF:-1 tvg-id="TMA.gp@SD" tvg-language="fra" channel-id="TMA.gp@SD" tvg-logo="logos/tma-60ef97c49c.png" tvg-country="GP" tvg-content="Music" group-title="International" tvg-name="TMA",TMA
@@ -2076,8 +2068,6 @@ https://5caf24a595d94.streamlock.net:1937/8028/8028/playlist.m3u8
 https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
 #EXTINF:-1 tvg-id="ZICOTV.rs@SD" tvg-language="sqi" channel-id="ZICOTV.rs@SD" tvg-logo="logos/zico-tv-cfebb586da.png" tvg-country="RS" tvg-content="Music" group-title="International" tvg-name="ZICO TV",ZICO TV
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
-#EXTINF:-1 tvg-id="custom.radiobrunotv" tvg-name="Radio Bruno TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/radio-bruno-tv.png" tvg-chno="750" channel-id="custom.radiobrunotv" tvg-country="INT" tvg-language="ita" group-title="International",Radio Bruno TV
-http://stream7.xdevel.com/video0s975758-1051/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="247BoxTV.ir" channel-id="247BoxTV.ir" tvg-language="fas" tvg-logo="logos/247-box-tv-35f4cc5ed3.png" tvg-country="IR" group-title="Iran" tvg-name="247 Box TV",247 Box TV
 https://hls.247box.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AFNTV.ir@SD" tvg-language="fas" channel-id="AFNTV.ir@SD" tvg-logo="logos/afn-tv.png" tvg-country="IR" tvg-content="Music" group-title="Iran" tvg-name="AFN TV",AFN TV
@@ -2134,7 +2124,7 @@ https://newyork.zeuscdn724.com:443/H9/index.m3u8
 https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
 #EXTINF:-1 tvg-id="QuranTV.iq" channel-id="QuranTV.iq" tvg-language="ara" tvg-logo="logos/quran-tv.png" tvg-country="IQ" group-title="Iraq" tvg-name="Quran TV",Quran TV
 https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="7RadioVisione.it@HD" channel-id="7RadioVisione.it@HD" tvg-country="IT" tvg-content="Music" tvg-language="ita" group-title="Italy" tvg-name="7 RadioVisione",7 RadioVisione
+#EXTINF:-1 tvg-id="7RadioVisione.it@HD" channel-id="7RadioVisione.it@HD" tvg-language="ita" tvg-country="IT" tvg-content="Music" group-title="Italy" tvg-name="7 RadioVisione",7 RadioVisione
 https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="7080TV.it@SD" tvg-language="ita" channel-id="7080TV.it@SD" tvg-logo="logos/70-80-tv.png" tvg-country="IT" tvg-content="Music" group-title="Italy" tvg-name="70-80 TV",70-80 TV
 https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
@@ -2180,30 +2170,28 @@ https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S27134503/0f9AhuwKlhnZ/p
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist_video.m3u8
 #EXTINF:-1 tvg-id="RTL1025TV.it@SD" tvg-language="ita" channel-id="RTL1025TV.it@SD" tvg-logo="logos/rtl-102-5-tv-6840fce10f.png" tvg-country="IT" tvg-content="Music" group-title="Italy" tvg-name="RTL 102.5 TV",RTL 102.5 TV
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_video.m3u8
-#EXTINF:-1 tvg-id="SkyCinemaComedy.it@SD" channel-id="SkyCinemaComedy.it@SD" tvg-country="IT" tvg-content="Movies" tvg-language="und" group-title="Italy" tvg-name="Sky Cinema Comedy",Sky Cinema Comedy
+#EXTINF:-1 tvg-id="SkyCinemaComedy.it@SD" channel-id="SkyCinemaComedy.it@SD" tvg-language="und" tvg-country="IT" tvg-content="Movies" group-title="Italy" tvg-name="Sky Cinema Comedy",Sky Cinema Comedy
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
-#EXTINF:-1 tvg-id="SkyCinemaDrama.it@SD" channel-id="SkyCinemaDrama.it@SD" tvg-country="IT" tvg-content="Movies" tvg-language="und" group-title="Italy" tvg-name="Sky Cinema Drama",Sky Cinema Drama
+#EXTINF:-1 tvg-id="SkyCinemaDrama.it@SD" channel-id="SkyCinemaDrama.it@SD" tvg-language="und" tvg-country="IT" tvg-content="Movies" group-title="Italy" tvg-name="Sky Cinema Drama",Sky Cinema Drama
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila1.it@SD" channel-id="SkyPrimafila1.it@SD" tvg-logo="logos/sky-primafila-1-8a768d464f89e1bf4e80.png" tvg-country="IT" tvg-content="Movies" tvg-language="ita" group-title="Italy" tvg-name="Sky Primafila 1",Sky Primafila 1
+#EXTINF:-1 tvg-id="SkyPrimafila1.it@SD" channel-id="SkyPrimafila1.it@SD" tvg-language="ita" tvg-logo="logos/sky-primafila-1-8a768d464f89e1bf4e80.png" tvg-country="IT" tvg-content="Movies" group-title="Italy" tvg-name="Sky Primafila 1",Sky Primafila 1
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila2.it@SD" channel-id="SkyPrimafila2.it@SD" tvg-logo="logos/sky-primafila-2-8a768d464f89e1bf4e80.png" tvg-country="IT" tvg-content="Movies" tvg-language="ita" group-title="Italy" tvg-name="Sky Primafila 2",Sky Primafila 2
+#EXTINF:-1 tvg-id="SkyPrimafila2.it@SD" channel-id="SkyPrimafila2.it@SD" tvg-language="ita" tvg-logo="logos/sky-primafila-2-8a768d464f89e1bf4e80.png" tvg-country="IT" tvg-content="Movies" group-title="Italy" tvg-name="Sky Primafila 2",Sky Primafila 2
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila4.it@SD" channel-id="SkyPrimafila4.it@SD" tvg-logo="logos/sky-primafila-4-8a768d464f89e1bf4e80.png" tvg-country="IT" tvg-content="Movies" tvg-language="ita" group-title="Italy" tvg-name="Sky Primafila 4",Sky Primafila 4
+#EXTINF:-1 tvg-id="SkyPrimafila4.it@SD" channel-id="SkyPrimafila4.it@SD" tvg-language="ita" tvg-logo="logos/sky-primafila-4-8a768d464f89e1bf4e80.png" tvg-country="IT" tvg-content="Movies" group-title="Italy" tvg-name="Sky Primafila 4",Sky Primafila 4
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila5.it@SD" channel-id="SkyPrimafila5.it@SD" tvg-logo="logos/sky-primafila-5-8a768d464f89e1bf4e80.png" tvg-country="IT" tvg-content="Movies" tvg-language="ita" group-title="Italy" tvg-name="Sky Primafila 5",Sky Primafila 5
+#EXTINF:-1 tvg-id="SkyPrimafila5.it@SD" channel-id="SkyPrimafila5.it@SD" tvg-language="ita" tvg-logo="logos/sky-primafila-5-8a768d464f89e1bf4e80.png" tvg-country="IT" tvg-content="Movies" group-title="Italy" tvg-name="Sky Primafila 5",Sky Primafila 5
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila10.it@SD" channel-id="SkyPrimafila10.it@SD" tvg-logo="logos/sky-primafila-10-8a768d464f89e1bf4e80.png" tvg-country="IT" tvg-content="Movies" tvg-language="ita" group-title="Italy" tvg-name="Sky Primafila 10",Sky Primafila 10
+#EXTINF:-1 tvg-id="SkyPrimafila10.it@SD" channel-id="SkyPrimafila10.it@SD" tvg-language="ita" tvg-logo="logos/sky-primafila-10-8a768d464f89e1bf4e80.png" tvg-country="IT" tvg-content="Movies" group-title="Italy" tvg-name="Sky Primafila 10",Sky Primafila 10
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila16.it@SD" channel-id="SkyPrimafila16.it@SD" tvg-logo="logos/sky-primafila-16-8a768d464f89e1bf4e80.png" tvg-country="IT" tvg-content="Movies" tvg-language="ita" group-title="Italy" tvg-name="Sky Primafila 16",Sky Primafila 16
+#EXTINF:-1 tvg-id="SkyPrimafila16.it@SD" channel-id="SkyPrimafila16.it@SD" tvg-language="ita" tvg-logo="logos/sky-primafila-16-8a768d464f89e1bf4e80.png" tvg-country="IT" tvg-content="Movies" group-title="Italy" tvg-name="Sky Primafila 16",Sky Primafila 16
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
-#EXTINF:-1 tvg-id="SkyPrimafila18.it@SD" channel-id="SkyPrimafila18.it@SD" tvg-logo="logos/sky-primafila-18-8a768d464f89e1bf4e80.png" tvg-country="IT" tvg-content="Movies" tvg-language="ita" group-title="Italy" tvg-name="Sky Primafila 18",Sky Primafila 18
+#EXTINF:-1 tvg-id="SkyPrimafila18.it@SD" channel-id="SkyPrimafila18.it@SD" tvg-language="ita" tvg-logo="logos/sky-primafila-18-8a768d464f89e1bf4e80.png" tvg-country="IT" tvg-content="Movies" group-title="Italy" tvg-name="Sky Primafila 18",Sky Primafila 18
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
 #EXTINF:-1 tvg-id="SportOutdoorTV.it" channel-id="SportOutdoorTV.it" tvg-language="ita" tvg-logo="logos/sportoutdoor-tv-4702f178a0894458ed7e.png" tvg-country="IT" group-title="Italy" tvg-name="SportOutdoor tv",SportOutdoor tv
 https://gto2000-sportoutdoortv-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.v2beat" tvg-language="ita" channel-id="custom.v2beat" tvg-logo="logos/v2beat.png" tvg-country="IT" tvg-content="Music" group-title="Italy" tvg-name="V2BEAT",V2BEAT
 https://de1se01.v2beat.live/playlist.m3u8
-#EXTINF:-1 tvg-id="RadioItaliaTV.it@SD" tvg-name="Radio Italia TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/radio-italia-tv.png" tvg-chno="751" channel-id="RadioItaliaTV.it@SD" tvg-country="IT" tvg-language="ita" group-title="Italy",Radio Italia TV
-https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/stream03/streamPlaylist.m3u8
 #EXTINF:-1 tvg-id="ADNTVPlus.fr" channel-id="ADNTVPlus.fr" tvg-language="eng" tvg-logo="logos/adn-tv-plus-eb66676d396728cd4f8d.png" tvg-country="FR" group-title="Kids" tvg-name="ADN TV+",ADN TV+
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
 #EXTINF:-1 tvg-id="AmouYazidTV.dz@SD" tvg-language="ara;fra" channel-id="AmouYazidTV.dz@SD" tvg-logo="logos/amou-yazid-tv-cfe5c90833.png" tvg-country="DZ" group-title="Kids" tvg-name="Amou Yazid TV",Amou Yazid TV
@@ -2500,7 +2488,7 @@ http://168.196.127.137:6001/play/a08n/index.m3u8
 https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PopcornCentral.mx@SD" tvg-language="spa" channel-id="PopcornCentral.mx@SD" tvg-logo="logos/popcorn-central-f5290c33f5.png" tvg-country="MX" tvg-content="Movies" group-title="Mexico" tvg-name="Popcorn Central",Popcorn Central
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
-#EXTINF:-1 tvg-id="SonyChannel.mx@SD" channel-id="SonyChannel.mx@SD" tvg-logo="logos/sony-channel-mexico-61a7ee5a9a86caa329e4.png" tvg-country="MX" tvg-content="Movies" tvg-language="und" group-title="Mexico" tvg-name="Sony Channel (Mexico)",Sony Channel (Mexico)
+#EXTINF:-1 tvg-id="SonyChannel.mx@SD" channel-id="SonyChannel.mx@SD" tvg-language="und" tvg-logo="logos/sony-channel-mexico-61a7ee5a9a86caa329e4.png" tvg-country="MX" tvg-content="Movies" group-title="Mexico" tvg-name="Sony Channel (Mexico)",Sony Channel (Mexico)
 https://streaming.onnethn.com/SONY_HD/index.m3u8
 #EXTINF:-1 tvg-id="custom.tudnmx" channel-id="custom.tudnmx" tvg-language="spa" tvg-logo="logos/tudn-mx-ef81b44e4bdc20615179.png" tvg-country="MX" group-title="Mexico" tvg-name="TUDN MX",TUDN MX
 https://linear-357.frequency.stream/dist/vizio/357/hls/master/playlist.m3u8
@@ -2610,7 +2598,7 @@ https://k20.usastreams.com:8081/tvperuanisima/index.m3u8
 https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8
 #EXTINF:-1 tvg-id="4FunTV.pl@SD" channel-id="4FunTV.pl@SD" tvg-language="und" tvg-logo="logos/4-fun-tv.png" tvg-country="PL" tvg-content="Music" group-title="Poland" tvg-name="4 Fun TV [ ]",4 Fun TV [ ]
 https://stream.4fun.tv:8888/hls/4f.m3u8
-#EXTINF:-1 tvg-id="AMCEurope.uk@Poland" channel-id="AMCEurope.uk@Poland" tvg-logo="logos/amc-europe-poland-6da084f825659b4e7d0e.png" tvg-country="PL" tvg-content="Movies" tvg-language="und" group-title="Poland" tvg-name="AMC Europe Poland",AMC Europe Poland
+#EXTINF:-1 tvg-id="AMCEurope.uk@Poland" channel-id="AMCEurope.uk@Poland" tvg-language="und" tvg-logo="logos/amc-europe-poland-6da084f825659b4e7d0e.png" tvg-country="PL" tvg-content="Movies" group-title="Poland" tvg-name="AMC Europe Poland",AMC Europe Poland
 http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
 #EXTINF:-1 tvg-id="AXNBlack.us@Poland" tvg-language="und" channel-id="AXNBlack.us@Poland" tvg-logo="logos/axn-black-united-states-poland-5dd5d2539aab890ab087.png" tvg-country="PL" group-title="Poland" tvg-name="AXN Black (United States) Poland",AXN Black (United States) Poland
 http://185.227.34.179:8080/axn-black/index.m3u8
@@ -2626,7 +2614,7 @@ http://88.212.7.14/live/test_filmbox_plus_hun_atk_1200/playlist.m3u8
 http://88.212.7.14/live/filmbox_hungary/index.m3u8
 #EXTINF:-1 tvg-id="HBO2.pl@SD" channel-id="HBO2.pl@SD" tvg-language="und" tvg-logo="logos/hbo-2-poland-1080p.png" tvg-country="PL" tvg-content="Movies" group-title="Poland" tvg-name="HBO 2 (Poland)",HBO 2 (Poland)
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
-#EXTINF:-1 tvg-id="HBO3.pl@SD" channel-id="HBO3.pl@SD" tvg-logo="logos/hbo-3-poland-f9f96cec292020cfa7b9.png" tvg-country="PL" tvg-content="Movies" tvg-language="und" group-title="Poland" tvg-name="HBO 3 (Poland)",HBO 3 (Poland)
+#EXTINF:-1 tvg-id="HBO3.pl@SD" channel-id="HBO3.pl@SD" tvg-language="und" tvg-logo="logos/hbo-3-poland-f9f96cec292020cfa7b9.png" tvg-country="PL" tvg-content="Movies" group-title="Poland" tvg-name="HBO 3 (Poland)",HBO 3 (Poland)
 http://185.227.34.179:8080/hbo-3-hd/index.m3u8
 #EXTINF:-1 tvg-id="Now90s00s.uk@Poland" tvg-language="eng" channel-id="Now90s00s.uk@Poland" tvg-logo="logos/now-90s00s-0571db9df6.png" tvg-country="PL" tvg-content="Music" group-title="Poland" tvg-name="Now 90s00s",Now 90s00s
 https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
@@ -2654,13 +2642,13 @@ http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8
 https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.sporttv" channel-id="custom.sporttv" tvg-language="por" tvg-logo="logos/sport-tv-c190ab4c27.png" tvg-country="PT" group-title="Portugal" tvg-name="Sport TV",Sport TV
 http://media1.skifnet.by/sporttv/index.m3u8
-#EXTINF:-1 tvg-id="beINMovies1Premiere.qa@SD" channel-id="beINMovies1Premiere.qa@SD" tvg-logo="logos/bein-movies-1-premiere-827407d05bfe7ea79622.png" tvg-country="QA" tvg-content="Movies" tvg-language="ara" group-title="Qatar" tvg-name="beIN Movies 1 Premiere",beIN Movies 1 Premiere
+#EXTINF:-1 tvg-id="beINMovies1Premiere.qa@SD" channel-id="beINMovies1Premiere.qa@SD" tvg-language="ara" tvg-logo="logos/bein-movies-1-premiere-827407d05bfe7ea79622.png" tvg-country="QA" tvg-content="Movies" group-title="Qatar" tvg-name="beIN Movies 1 Premiere",beIN Movies 1 Premiere
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
-#EXTINF:-1 tvg-id="beINMovies2Action.qa@SD" channel-id="beINMovies2Action.qa@SD" tvg-logo="logos/bein-movies-2-action-b49ed71afed6ab0e0ec4.png" tvg-country="QA" tvg-content="Movies" tvg-language="ara" group-title="Qatar" tvg-name="beIN Movies 2 Action",beIN Movies 2 Action
+#EXTINF:-1 tvg-id="beINMovies2Action.qa@SD" channel-id="beINMovies2Action.qa@SD" tvg-language="ara" tvg-logo="logos/bein-movies-2-action-b49ed71afed6ab0e0ec4.png" tvg-country="QA" tvg-content="Movies" group-title="Qatar" tvg-name="beIN Movies 2 Action",beIN Movies 2 Action
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
-#EXTINF:-1 tvg-id="beINMovies3Drama.qa@SD" channel-id="beINMovies3Drama.qa@SD" tvg-logo="logos/bein-movies-3-drama-d80df5065a8f4caa1626.png" tvg-country="QA" tvg-content="Movies" tvg-language="ara" group-title="Qatar" tvg-name="beIN Movies 3 Drama",beIN Movies 3 Drama
+#EXTINF:-1 tvg-id="beINMovies3Drama.qa@SD" channel-id="beINMovies3Drama.qa@SD" tvg-language="ara" tvg-logo="logos/bein-movies-3-drama-d80df5065a8f4caa1626.png" tvg-country="QA" tvg-content="Movies" group-title="Qatar" tvg-name="beIN Movies 3 Drama",beIN Movies 3 Drama
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
-#EXTINF:-1 tvg-id="beINMovies4Family.qa@SD" channel-id="beINMovies4Family.qa@SD" tvg-logo="logos/bein-movies-4-family-3bcedc6c94cc3fcd2823.png" tvg-country="QA" tvg-content="Movies" tvg-language="ara" group-title="Qatar" tvg-name="beIN Movies 4 Family",beIN Movies 4 Family
+#EXTINF:-1 tvg-id="beINMovies4Family.qa@SD" channel-id="beINMovies4Family.qa@SD" tvg-language="ara" tvg-logo="logos/bein-movies-4-family-3bcedc6c94cc3fcd2823.png" tvg-country="QA" tvg-content="Movies" group-title="Qatar" tvg-name="beIN Movies 4 Family",beIN Movies 4 Family
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
 #EXTINF:-1 tvg-id="custom.beinsports.qa" channel-id="custom.beinsports.qa" tvg-language="ara" tvg-logo="logos/bein-sports.png" tvg-country="QA" group-title="Qatar" tvg-name="beIN SPORTS",beIN SPORTS
 https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
@@ -2750,6 +2738,8 @@ https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8
 https://hls01ns.antenaplay.ro/hls/emi-tv-sd/index.m3u8
 #EXTINF:-1 tvg-id="FavoritTV2.ro@SD" tvg-language="ron" channel-id="FavoritTV2.ro@SD" tvg-logo="logos/favorit-tv2-1080i-0489c243883b9b20cbf7.png" tvg-country="RO" tvg-content="Music" group-title="Romania" tvg-name="Favorit TV2",Favorit TV2
 http://91.235.165.117:8002/play/a00o/index.m3u8
+#EXTINF:-1 tvg-id="FilmMania.hu@Romania" channel-id="FilmMania.hu@Romania" tvg-logo="logos/film-mania-romania-2d4c70546eef48721541.png" tvg-country="RO" tvg-content="Movies" group-title="Romania" tvg-name="Film Mania Romania",Film Mania Romania
+https://live.colatvromania.com/filmmania/manifest
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Romania" tvg-language="und" channel-id="FILMBOXPlusComedy.pl@Romania" tvg-logo="logos/filmbox-plus-comedy-romania-a21ffa318d104db4573a.png" tvg-country="RO" tvg-content="Movies" group-title="Romania" tvg-name="FILMBOX+ Comedy Romania",FILMBOX+ Comedy Romania
 https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Romania" tvg-language="und" channel-id="FILMBOXPlusHits.pl@Romania" tvg-logo="logos/filmbox-plus-hits-romania-9c634ae1fdf2b10941fd.png" tvg-country="RO" tvg-content="Movies" group-title="Romania" tvg-name="FILMBOX+ Hits Romania",FILMBOX+ Hits Romania
@@ -2814,11 +2804,11 @@ https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8
 https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ViasatKino.ro@SD" tvg-language="und" channel-id="ViasatKino.ro@SD" tvg-logo="logos/viasat-kino-romania-576i-96dae76d5fcac63f6132.png" tvg-country="RO" tvg-content="Movies" group-title="Romania" tvg-name="Viasat Kino (Romania)",Viasat Kino (Romania)
 http://91.235.165.117:8001/play/a055/index.m3u8
-#EXTINF:-1 tvg-id="A1.ru@SD" channel-id="A1.ru@SD" tvg-logo="logos/a1-576p.png" tvg-country="RU" tvg-content="Music" tvg-language="eng;rus" group-title="Russia" tvg-name="A1",A1
+#EXTINF:-1 tvg-id="A1.ru@SD" channel-id="A1.ru@SD" tvg-language="eng;rus" tvg-logo="logos/a1-576p.png" tvg-country="RU" tvg-content="Music" group-title="Russia" tvg-name="A1",A1
 http://58.147.140.106:8000/play/a0ji/index.m3u8
 #EXTINF:-1 tvg-id="custom.astrakhanrusport" channel-id="custom.astrakhanrusport" tvg-language="rus" tvg-logo="logos/astrahan-ru-sport-8c965f341f.png" tvg-country="RU" group-title="Russia" tvg-name="Astrakhan RU Sport",Astrakhan RU Sport
 http://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
-#EXTINF:-1 tvg-id="Bollywood.ru@HD" channel-id="Bollywood.ru@HD" tvg-logo="logos/bollywood-hd-576p.png" tvg-country="RU" tvg-content="Movies" tvg-language="und" group-title="Russia" tvg-name="Bollywood",Bollywood
+#EXTINF:-1 tvg-id="Bollywood.ru@HD" channel-id="Bollywood.ru@HD" tvg-language="und" tvg-logo="logos/bollywood-hd-576p.png" tvg-country="RU" tvg-content="Movies" group-title="Russia" tvg-name="Bollywood",Bollywood
 http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGERock.ru@SD" tvg-language="rus" channel-id="BRIDGERock.ru@SD" tvg-logo="logos/bridge-rock-1abe531ff3.png" tvg-country="RU" tvg-content="Music" group-title="Russia" tvg-name="BRIDGE Rock",BRIDGE Rock
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
@@ -2838,7 +2828,7 @@ http://188.113.190.12/329/index.m3u8
 http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 tvg-id="KinoHit.ru@SD" tvg-language="rus" channel-id="KinoHit.ru@SD" tvg-logo="logos/kinohit-5a08ec1395.png" tvg-country="RU" tvg-content="Movies" group-title="Russia" tvg-name="KinoHit",KinoHit
 https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Kinoman.ru@SD" channel-id="Kinoman.ru@SD" tvg-logo="logos/kinoman-93efa0de1ebfafffddac.png" tvg-country="RU" tvg-content="Movies" tvg-language="rus" group-title="Russia" tvg-name="Kinoman",Kinoman
+#EXTINF:-1 tvg-id="Kinoman.ru@SD" channel-id="Kinoman.ru@SD" tvg-language="rus" tvg-logo="logos/kinoman-93efa0de1ebfafffddac.png" tvg-country="RU" tvg-content="Movies" group-title="Russia" tvg-name="Kinoman",Kinoman
 http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 tvg-id="Kinomix.ru@SD" tvg-language="rus" channel-id="Kinomix.ru@SD" tvg-logo="logos/kinomix-6b219cb733.png" tvg-country="RU" tvg-content="Movies" group-title="Russia" tvg-name="Kinomix",Kinomix
 http://93.170.254.17/Kinomiks/index.m3u8
@@ -2906,7 +2896,7 @@ https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8
 #EXTINF:-1 tvg-id="MajidAlMohandis.sa@SD" tvg-language="ara" channel-id="MajidAlMohandis.sa@SD" tvg-logo="logos/majid-al-mohandis-be4ee7c613.png" tvg-country="SA" tvg-content="Music" group-title="Saudi Arabia" tvg-name="Majid Al Mohandis",Majid Al Mohandis
 https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8
-#EXTINF:-1 tvg-id="MBCMax.sa@SD" channel-id="MBCMax.sa@SD" tvg-logo="logos/mbc-max-28093ba22efa2d3a6cc4.png" tvg-country="SA" tvg-content="Movies" tvg-language="ara;eng" group-title="Saudi Arabia" tvg-name="MBC Max",MBC Max
+#EXTINF:-1 tvg-id="MBCMax.sa@SD" channel-id="MBCMax.sa@SD" tvg-language="ara;eng" tvg-logo="logos/mbc-max-28093ba22efa2d3a6cc4.png" tvg-country="SA" tvg-content="Movies" group-title="Saudi Arabia" tvg-name="MBC Max",MBC Max
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
 #EXTINF:-1 tvg-id="MBCMood.sa@HD" tvg-language="ara" channel-id="MBCMood.sa@HD" tvg-logo="logos/mbc-mood-ce5185f523.png" tvg-country="SA" tvg-content="Music" group-title="Saudi Arabia" tvg-name="MBC Mood",MBC Mood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
@@ -2940,15 +2930,15 @@ http://45.228.234.30:16000/play/a008/index.m3u8
 https://amg01553-blueantmediaasi-zoomoonz-samsungnz-rdufn.amagi.tv/playlist/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="ActivaTV.es@SD" tvg-language="und" channel-id="ActivaTV.es@SD" tvg-logo="logos/activa-tv-720p-0492c146e8.png" tvg-country="ES" tvg-content="Music" group-title="Spain" tvg-name="Activa TV",Activa TV
 https://streamtv.mediasector.es/hls/activatv/index.m3u8
-#EXTINF:-1 tvg-id="AMCEurope.uk@Spain" channel-id="AMCEurope.uk@Spain" tvg-logo="logos/amc-europe-spain-6da084f825659b4e7d0e.png" tvg-country="ES" tvg-content="Movies" tvg-language="und" group-title="Spain" tvg-name="AMC Europe Spain",AMC Europe Spain
+#EXTINF:-1 tvg-id="AMCEurope.uk@Spain" channel-id="AMCEurope.uk@Spain" tvg-language="und" tvg-logo="logos/amc-europe-spain-6da084f825659b4e7d0e.png" tvg-country="ES" tvg-content="Movies" group-title="Spain" tvg-name="AMC Europe Spain",AMC Europe Spain
 http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
-#EXTINF:-1 tvg-id="Atrescine.es@SD" channel-id="Atrescine.es@SD" tvg-logo="logos/atrescine-1080i-eda3519dde8025e95b00.png" tvg-country="ES" tvg-content="Movies" tvg-language="spa" group-title="Spain" tvg-name="Atrescine",Atrescine
+#EXTINF:-1 tvg-id="Atrescine.es@SD" channel-id="Atrescine.es@SD" tvg-language="spa" tvg-logo="logos/atrescine-1080i-eda3519dde8025e95b00.png" tvg-country="ES" tvg-content="Movies" group-title="Spain" tvg-name="Atrescine",Atrescine
 http://138.59.177.78:9999/play/a0fv/index.m3u8
-#EXTINF:-1 tvg-id="BomCine.es@SD" channel-id="BomCine.es@SD" tvg-logo="logos/bom-cine-576p.png" tvg-country="ES" tvg-content="Movies" tvg-language="spa" group-title="Spain" tvg-name="Bom Cine",Bom Cine
+#EXTINF:-1 tvg-id="BomCine.es@SD" channel-id="BomCine.es@SD" tvg-language="spa" tvg-logo="logos/bom-cine-576p.png" tvg-country="ES" tvg-content="Movies" group-title="Spain" tvg-name="Bom Cine",Bom Cine
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:-1 tvg-id="Canal33Madrid.es@SD" channel-id="Canal33Madrid.es@SD" tvg-language="spa" tvg-logo="logos/canal-33-madrid-7b6e8f2c915bc665697e.png" tvg-country="ES" group-title="Spain" tvg-name="Canal 33 Madrid",Canal 33 Madrid
 https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalHollywood.es@SD" channel-id="CanalHollywood.es@SD" tvg-logo="logos/canal-hollywood-a2d09ebfe403beee9cc8.png" tvg-country="ES" tvg-content="Movies" tvg-language="und" group-title="Spain" tvg-name="Canal Hollywood",Canal Hollywood
+#EXTINF:-1 tvg-id="CanalHollywood.es@SD" channel-id="CanalHollywood.es@SD" tvg-language="und" tvg-logo="logos/canal-hollywood-a2d09ebfe403beee9cc8.png" tvg-country="ES" tvg-content="Movies" group-title="Spain" tvg-name="Canal Hollywood",Canal Hollywood
 http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
 #EXTINF:-1 tvg-id="CineFriki.es@SD" tvg-language="spa" channel-id="CineFriki.es@SD" tvg-logo="logos/cine-friki-1080p.png" tvg-country="ES" tvg-content="Movies" group-title="Spain" tvg-name="Cine Friki",Cine Friki
 https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
@@ -2970,9 +2960,9 @@ https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8
 https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
 #EXTINF:-1 tvg-id="SpektraTV.es@SD" tvg-language="eng;spa" channel-id="SpektraTV.es@SD" tvg-logo="logos/spektratv.png" tvg-country="ES" tvg-content="Music" group-title="Spain" tvg-name="SpektraTV",SpektraTV
 https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
-#EXTINF:-1 tvg-id="Squirrel.es@SD" channel-id="Squirrel.es@SD" tvg-logo="logos/squirrel-576p.png" tvg-country="ES" tvg-content="Movies" tvg-language="spa" group-title="Spain" tvg-name="Squirrel",Squirrel
+#EXTINF:-1 tvg-id="Squirrel.es@SD" channel-id="Squirrel.es@SD" tvg-language="spa" tvg-logo="logos/squirrel-576p.png" tvg-country="ES" tvg-content="Movies" group-title="Spain" tvg-name="Squirrel",Squirrel
 https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
-#EXTINF:-1 tvg-id="TCM.es@SD" channel-id="TCM.es@SD" tvg-logo="logos/tcm-spain-c0aec7177da27944288d.png" tvg-country="ES" tvg-content="Movies" tvg-language="und" group-title="Spain" tvg-name="TCM (Spain)",TCM (Spain)
+#EXTINF:-1 tvg-id="TCM.es@SD" channel-id="TCM.es@SD" tvg-language="und" tvg-logo="logos/tcm-spain-c0aec7177da27944288d.png" tvg-country="ES" tvg-content="Movies" group-title="Spain" tvg-name="TCM (Spain)",TCM (Spain)
 http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
 #EXTINF:-1 tvg-id="custom.topbarca" channel-id="custom.topbarca" tvg-language="eng" tvg-logo="logos/top-barca.png" tvg-country="ES" group-title="Spain" tvg-name="TOP Barca",TOP Barca
 https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
@@ -3400,11 +3390,11 @@ https://jmp2.uk/plu-6400c2a6cb41a40008dbe5bc.m3u8
 https://jmp2.uk/plu-6400c281dff38e00083f59da.m3u8
 #EXTINF:-1 tvg-id="StarTrekMovies.se@NO" channel-id="StarTrekMovies.se@NO" tvg-language="und" tvg-logo="logos/verified-star-trek-movies-no-f0b61eeff9.png" tvg-country="SE" tvg-content="Movies" group-title="Sweden" tvg-name="Star Trek Movies NO",Star Trek Movies NO
 https://jmp2.uk/plu-6400c228498393000878a9b7.m3u8
-#EXTINF:-1 tvg-id="TV4Film.se@SD" channel-id="TV4Film.se@SD" tvg-logo="logos/tv4-film-c4e6ad842618015189ca.png" tvg-country="SE" tvg-content="Movies" tvg-language="swe" group-title="Sweden" tvg-name="TV4 Film",TV4 Film
+#EXTINF:-1 tvg-id="TV4Film.se@SD" channel-id="TV4Film.se@SD" tvg-language="swe" tvg-logo="logos/tv4-film-c4e6ad842618015189ca.png" tvg-country="SE" tvg-content="Movies" group-title="Sweden" tvg-name="TV4 Film",TV4 Film
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8
-#EXTINF:-1 tvg-id="VFilmHits.se@SD" channel-id="VFilmHits.se@SD" tvg-logo="logos/v-film-hits-3c077654fa73bb62d2c2.png" tvg-country="SE" tvg-content="Movies" tvg-language="swe" group-title="Sweden" tvg-name="V Film Hits",V Film Hits
+#EXTINF:-1 tvg-id="VFilmHits.se@SD" channel-id="VFilmHits.se@SD" tvg-language="swe" tvg-logo="logos/v-film-hits-3c077654fa73bb62d2c2.png" tvg-country="SE" tvg-content="Movies" group-title="Sweden" tvg-name="V Film Hits",V Film Hits
 http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
-#EXTINF:-1 tvg-id="VFilmPremiere.se@SD" channel-id="VFilmPremiere.se@SD" tvg-logo="logos/v-film-premiere-6e52e2ddd738a11f882e.png" tvg-country="SE" tvg-content="Movies" tvg-language="swe" group-title="Sweden" tvg-name="V Film Premiere",V Film Premiere
+#EXTINF:-1 tvg-id="VFilmPremiere.se@SD" channel-id="VFilmPremiere.se@SD" tvg-language="swe" tvg-logo="logos/v-film-premiere-6e52e2ddd738a11f882e.png" tvg-country="SE" tvg-content="Movies" group-title="Sweden" tvg-name="V Film Premiere",V Film Premiere
 http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
 #EXTINF:-1 tvg-id="ViafreeMovies.se@SE" channel-id="ViafreeMovies.se@SE" tvg-language="dan;eng;nor;swe" tvg-logo="logos/verified-viafree-movies-b8132a8c29.png" tvg-country="SE" tvg-content="Movies" group-title="Sweden" tvg-name="Viafree Movies",Viafree Movies
 https://jmp2.uk/plu-62f64ec9eb1045000728cad6.m3u8
@@ -3438,7 +3428,7 @@ https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TRTMuzik.tr@SD" tvg-language="tur" channel-id="TRTMuzik.tr@SD" tvg-logo="logos/trt-muzik.png" tvg-country="TR" tvg-content="Music" group-title="Türkiye" tvg-name="TRT Muzik",TRT Muzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="AMCEurope.uk@Ukraine" channel-id="AMCEurope.uk@Ukraine" tvg-logo="logos/amc-europe-ukraine-6da084f825659b4e7d0e.png" tvg-country="UA" tvg-content="Movies" tvg-language="und" group-title="Ukraine" tvg-name="AMC Europe Ukraine",AMC Europe Ukraine
+#EXTINF:-1 tvg-id="AMCEurope.uk@Ukraine" channel-id="AMCEurope.uk@Ukraine" tvg-language="und" tvg-logo="logos/amc-europe-ukraine-6da084f825659b4e7d0e.png" tvg-country="UA" tvg-content="Movies" group-title="Ukraine" tvg-name="AMC Europe Ukraine",AMC Europe Ukraine
 https://allinonereborn2.online/xc/index.php?id=293286
 #EXTINF:-1 tvg-id="CinePlus.ua@SD" tvg-language="ukr" channel-id="CinePlus.ua@SD" tvg-logo="logos/cine-plus-54bc891b49.png" tvg-country="UA" tvg-content="Movies" group-title="Ukraine" tvg-name="Cine+",Cine+
 http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2gzMy90cmFja3MtdjJhMS9tb25vLm0zdTg%2FbGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1MjM2MiZzdD12bmp2elZKY2JtUndKMkFzY1l0UWpR&master=567
@@ -3474,15 +3464,15 @@ http://777905.live.tvstitch.com/playlist.m3u8?source=aHR0cDovLzE3Ni4xMjIuMTAzLjI
 https://streamer3.premio.link/alqamar/playlist.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkArabic.ae@SD" channel-id="CartoonNetworkArabic.ae@SD" tvg-language="ara" tvg-logo="logos/cartoon-network-arabic.png" tvg-country="AE" group-title="United Arab Emirates" tvg-name="Cartoon Network Arabic",Cartoon Network Arabic
 http://149.100.11.252:8000/play/a056/index.m3u8
-#EXTINF:-1 tvg-id="Cinema1.ae@SD" channel-id="Cinema1.ae@SD" tvg-logo="logos/cinema-1-d29a4b9447337b1c810f.png" tvg-country="AE" tvg-content="Movies" tvg-language="und" group-title="United Arab Emirates" tvg-name="Cinema 1",Cinema 1
+#EXTINF:-1 tvg-id="Cinema1.ae@SD" channel-id="Cinema1.ae@SD" tvg-language="und" tvg-logo="logos/cinema-1-d29a4b9447337b1c810f.png" tvg-country="AE" tvg-content="Movies" group-title="United Arab Emirates" tvg-name="Cinema 1",Cinema 1
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
-#EXTINF:-1 tvg-id="Cinema2.ae@SD" channel-id="Cinema2.ae@SD" tvg-logo="logos/cinema-2-be6b795dabc7517bdb76.png" tvg-country="AE" tvg-content="Movies" tvg-language="ara" group-title="United Arab Emirates" tvg-name="Cinema 2",Cinema 2
+#EXTINF:-1 tvg-id="Cinema2.ae@SD" channel-id="Cinema2.ae@SD" tvg-language="ara" tvg-logo="logos/cinema-2-be6b795dabc7517bdb76.png" tvg-country="AE" tvg-content="Movies" group-title="United Arab Emirates" tvg-name="Cinema 2",Cinema 2
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
-#EXTINF:-1 tvg-id="MBC2.ae@SD" channel-id="MBC2.ae@SD" tvg-logo="logos/mbc-2-ba9a4b51871c13cdc9d0.png" tvg-country="AE" tvg-content="Movies" tvg-language="und" group-title="United Arab Emirates" tvg-name="MBC 2",MBC 2
+#EXTINF:-1 tvg-id="MBC2.ae@SD" channel-id="MBC2.ae@SD" tvg-language="und" tvg-logo="logos/mbc-2-ba9a4b51871c13cdc9d0.png" tvg-country="AE" tvg-content="Movies" group-title="United Arab Emirates" tvg-name="MBC 2",MBC 2
 http://185.9.2.18/chid_375/index.m3u8
 #EXTINF:-1 tvg-id="MBCBollywood.ae" tvg-language="eng;hin;ara" channel-id="MBCBollywood.ae" tvg-logo="logos/mbc-bollywood.png" tvg-country="AE" tvg-content="Movies" group-title="United Arab Emirates" tvg-name="MBC Bollywood",MBC Bollywood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
-#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae@SD" channel-id="OSNMoviesHollywood.ae@SD" tvg-logo="logos/osn-movies-hollywood-c43310d8839715d848ce.png" tvg-country="AE" tvg-content="Movies" tvg-language="eng" group-title="United Arab Emirates" tvg-name="OSN Movies Hollywood",OSN Movies Hollywood
+#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae@SD" channel-id="OSNMoviesHollywood.ae@SD" tvg-language="eng" tvg-logo="logos/osn-movies-hollywood-c43310d8839715d848ce.png" tvg-country="AE" tvg-content="Movies" group-title="United Arab Emirates" tvg-name="OSN Movies Hollywood",OSN Movies Hollywood
 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
 #EXTINF:-1 tvg-id="PeaceTVBangla.ae" tvg-language="ben" channel-id="PeaceTVBangla.ae" tvg-logo="logos/peace-tv-bangla.png" tvg-country="AE" group-title="United Arab Emirates" tvg-name="Peace TV Bangla",Peace TV Bangla
 https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
@@ -3492,7 +3482,7 @@ https://pmchls.wns.live/hls/stream.m3u8
 https://pmcrohls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SpacetoonArabic.ae@SD" channel-id="SpacetoonArabic.ae@SD" tvg-language="ara" tvg-logo="logos/verified-spacetoon-arabic-576p-b1f9a1996f.png" tvg-country="AE" group-title="United Arab Emirates" tvg-name="Spacetoon Arabic",Spacetoon Arabic
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
-#EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" channel-id="StarMoviesMiddleEast.ae@SD" tvg-logo="logos/star-movies-middle-east-365e6bc34ae927c48567.png" tvg-country="AE" tvg-content="Movies" tvg-language="ara" group-title="United Arab Emirates" tvg-name="Star Movies Middle East",Star Movies Middle East
+#EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" channel-id="StarMoviesMiddleEast.ae@SD" tvg-language="ara" tvg-logo="logos/star-movies-middle-east-365e6bc34ae927c48567.png" tvg-country="AE" tvg-content="Movies" group-title="United Arab Emirates" tvg-name="Star Movies Middle East",Star Movies Middle East
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 #EXTINF:-1 tvg-id="AhlulbaytTV.uk" channel-id="AhlulbaytTV.uk" tvg-language="eng" tvg-logo="logos/international/ahlulbayttv.png" tvg-country="GB" group-title="United Kingdom" tvg-name="Ahlulbayt TV",Ahlulbayt TV
 https://cd198.anystream.uk:8082/hls/abtv3ng/1_2/index.m3u8
@@ -3504,7 +3494,7 @@ http://212.70.131.37:8000/play/a05k
 https://d2yn8dyffvmgy.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-2mt12zhezzrsh/AmericanIdol_GB.m3u8
 #EXTINF:-1 tvg-id="BBCDrama.uk" channel-id="BBCDrama.uk" tvg-language="eng" tvg-logo="logos/bbc-series-236c5b419c775b95cec1.png" tvg-country="GB" group-title="United Kingdom" tvg-name="BBC Series",BBC Series
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="CelebTVUK.uk@HD" channel-id="CelebTVUK.uk@HD" tvg-logo="logos/celeb-tv-uk-12cb2a94c10df05c4119.png" tvg-country="GB" tvg-content="Music" tvg-language="eng" group-title="United Kingdom" tvg-name="Celeb TV UK",Celeb TV UK
+#EXTINF:-1 tvg-id="CelebTVUK.uk@HD" channel-id="CelebTVUK.uk@HD" tvg-language="eng" tvg-logo="logos/celeb-tv-uk-12cb2a94c10df05c4119.png" tvg-country="GB" tvg-content="Music" group-title="United Kingdom" tvg-name="Celeb TV UK",Celeb TV UK
 https://tv.phil.rocks/live/stream.m3u8
 #EXTINF:-1 tvg-id="ChannelEurope.uk" channel-id="ChannelEurope.uk" tvg-language="ben" tvg-logo="logos/channel-europe-c8db0338dc.png" tvg-country="GB" group-title="United Kingdom" tvg-name="Channel Europe",Channel Europe
 https://stream.channeleuropetvboxlondon.co.uk/live/channeleurope/chunklist_w572284654.m3u8
@@ -3524,7 +3514,7 @@ https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/a
 https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.horseandcountry" channel-id="custom.horseandcountry" tvg-language="eng" tvg-logo="logos/horse-country.png" tvg-country="GB" group-title="United Kingdom" tvg-name="Horse & Country",Horse & Country
 https://hncfree-sportstribal.amagi.tv/hls/amagi_hls_data_sportstri-hncfree-sportstribal/CDN/playlist.m3u8
-#EXTINF:-1 tvg-id="iHypnosisTV.uk@SD" channel-id="iHypnosisTV.uk@SD" tvg-logo="logos/ihypnosis-tv-bfc59eddc7a2ceaadcde.png" tvg-country="GB" tvg-content="Music" tvg-language="ces;eng" group-title="United Kingdom" tvg-name="iHypnosis TV",iHypnosis TV
+#EXTINF:-1 tvg-id="iHypnosisTV.uk@SD" channel-id="iHypnosisTV.uk@SD" tvg-language="ces;eng" tvg-logo="logos/ihypnosis-tv-bfc59eddc7a2ceaadcde.png" tvg-country="GB" tvg-content="Music" group-title="United Kingdom" tvg-name="iHypnosis TV",iHypnosis TV
 https://tv.ihypnosis.org.uk/live/index.m3u8
 #EXTINF:-1 tvg-id="019de785-3c04-7852-b09a-dbcacbe4740e" channel-id="019de785-3c04-7852-b09a-dbcacbe4740e" tvg-language="eng" tvg-logo="logos/islam-tv.png" tvg-country="GB" group-title="United Kingdom" tvg-name="Islam TV",Islam TV
 https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
@@ -3596,7 +3586,7 @@ https://alt-al.otteravision.com/alt/al/al.m3u8
 https://iptv.almahditv.com/almahditv/playlist.m3u8
 #EXTINF:-1 tvg-id="AMC.us" channel-id="AMC.us" tvg-language="eng" tvg-logo="logos/amc.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="AMC",AMC
 https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/playlist.m3u8
-#EXTINF:-1 tvg-id="AMCLatinAmerica.us@Panregional" channel-id="AMCLatinAmerica.us@Panregional" tvg-logo="logos/international/amc-latin-america-1080p.png" tvg-country="US" tvg-content="Movies" tvg-language="por;spa" group-title="United States" tvg-name="AMC Latin America",AMC Latin America
+#EXTINF:-1 tvg-id="AMCLatinAmerica.us@Panregional" channel-id="AMCLatinAmerica.us@Panregional" tvg-language="por;spa" tvg-logo="logos/international/amc-latin-america-1080p.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="AMC Latin America",AMC Latin America
 http://138.121.15.230:9002/AMC/index.m3u8
 #EXTINF:-1 tvg-id="AMCSeriesLatinAmerica.us@Panregional" tvg-language="por;spa" channel-id="AMCSeriesLatinAmerica.us@Panregional" tvg-logo="logos/amc-series-latin-america-d1c2c877f0.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="AMC Series Latin America",AMC Series Latin America
 http://45.171.64.30:6060/play/a005/index.m3u8
@@ -3694,11 +3684,11 @@ https://d1mgh147xpmgs8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 http://15.204.246.24:8080/DHEHD/index.m3u8
 #EXTINF:-1 tvg-id="DryBarComedyPlus.us@SD" channel-id="DryBarComedyPlus.us@SD" tvg-language="eng" tvg-logo="logos/dry-bar-comedy-9b3c19d185f7d8898296.png" tvg-country="US" group-title="United States" tvg-name="Dry Bar Comedy",Dry Bar Comedy
 https://drybar-drybarcomedy-1-au.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us@SD" channel-id="EbonyTVbyLionsgate.us@SD" tvg-logo="logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png" tvg-country="US" tvg-content="Movies" tvg-language="und" group-title="United States" tvg-name="Ebony TV by Lionsgate [ ]",Ebony TV by Lionsgate [ ]
+#EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us@SD" channel-id="EbonyTVbyLionsgate.us@SD" tvg-language="und" tvg-logo="logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Ebony TV by Lionsgate [ ]",Ebony TV by Lionsgate [ ]
 https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
 #EXTINF:-1 tvg-id="EBSCinema.us@SD" tvg-language="amh" channel-id="EBSCinema.us@SD" tvg-logo="logos/ebs-cinema-720p-cbd595f089.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="EBS Cinema",EBS Cinema
 https://rpn.bozztv.com/ebstv/ebscinema/index.m3u8
-#EXTINF:-1 tvg-id="EBSMusika.us@SD" channel-id="EBSMusika.us@SD" tvg-logo="logos/ebs-musika-720p-cb7d702a48.png" tvg-country="US" tvg-content="Music" tvg-language="amh" group-title="United States" tvg-name="EBS Musika",EBS Musika
+#EXTINF:-1 tvg-id="EBSMusika.us@SD" channel-id="EBSMusika.us@SD" tvg-language="amh" tvg-logo="logos/ebs-musika-720p-cb7d702a48.png" tvg-country="US" tvg-content="Music" group-title="United States" tvg-name="EBS Musika",EBS Musika
 https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8
 #EXTINF:-1 tvg-id="019de785-3bbb-7b94-89d6-5aaa3a3706aa" channel-id="019de785-3bbb-7b94-89d6-5aaa3a3706aa" tvg-language="und" tvg-logo="logos/epix-tv.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="EPIX TV",EPIX TV
 https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8
@@ -3752,7 +3742,7 @@ http://45.171.64.30:6060/play/a00i/index.m3u8
 http://45.171.64.30:6060/play/a00k/index.m3u8
 #EXTINF:-1 tvg-id="HBOLatinAmerica.us@SD" tvg-language="spa" channel-id="HBOLatinAmerica.us@SD" tvg-logo="logos/hbo-latin-america-e891377a8e.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="HBO Latin America",HBO Latin America
 https://streaming.onnethn.com/HBO/playlist.m3u8
-#EXTINF:-1 tvg-id="HBOSignatureLatinAmerica.us@SD" channel-id="HBOSignatureLatinAmerica.us@SD" tvg-logo="logos/hbo-signature-latin-america-a831b11183c6ed49fb30.png" tvg-country="US" tvg-content="Movies" tvg-language="eng" group-title="United States" tvg-name="HBO Signature Latin America",HBO Signature Latin America
+#EXTINF:-1 tvg-id="HBOSignatureLatinAmerica.us@SD" channel-id="HBOSignatureLatinAmerica.us@SD" tvg-language="eng" tvg-logo="logos/hbo-signature-latin-america-a831b11183c6ed49fb30.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="HBO Signature Latin America",HBO Signature Latin America
 https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
 #EXTINF:-1 tvg-id="custom.hbosur2" channel-id="custom.hbosur2" tvg-language="spa" tvg-logo="logos/hbo.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="HBO Sur 2",HBO Sur 2
 http://45.188.229.33:8000/play/a12r/index.m3u8
@@ -3904,7 +3894,7 @@ https://amg01884-gac-amg01884c1-vizio-us-5495.playouts.now.amagi.tv/playlist.m3u
 https://cs.ebmcdn.net/eastbay-live-hs-1/fcps/mp4:fcps/playlist.m3u8
 #EXTINF:-1 tvg-id="Revolt.us" channel-id="Revolt.us" tvg-language="eng" tvg-logo="logos/revolt.png" tvg-country="US" group-title="United States" tvg-name="Revolt",Revolt
 http://23.237.104.106:8080/USA_REVOLT/index.m3u8
-#EXTINF:-1 tvg-id="RiahTV.us@HD" channel-id="RiahTV.us@HD" tvg-logo="logos/riah-tv-3b5347a71a23317d2ec6.png" tvg-country="US" tvg-content="Movies" tvg-language="eng" group-title="United States" tvg-name="Riah TV",Riah TV
+#EXTINF:-1 tvg-id="RiahTV.us@HD" channel-id="RiahTV.us@HD" tvg-language="eng" tvg-logo="logos/riah-tv-3b5347a71a23317d2ec6.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Riah TV",Riah TV
 https://tv.riahstudio.com/live.m3u8
 #EXTINF:-1 tvg-id="RJTV.us@SD" tvg-language="fas" channel-id="RJTV.us@SD" tvg-logo="logos/rjtv-ffd47b2211.png" tvg-country="US" tvg-content="Music" group-title="United States" tvg-name="RJTV",RJTV
 https://rjtvhls.wns.live/hls/stream.m3u8
@@ -3914,11 +3904,11 @@ https://jmp2.uk/plu-6086d3f420fc8500075f8dbf.m3u8
 https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
 #EXTINF:-1 tvg-id="ScaresbyShudder.us@SD" channel-id="ScaresbyShudder.us@SD" tvg-language="eng" tvg-logo="logos/verified-scares-by-shudder-1080p-87e2403895.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Scares by Shudder",Scares by Shudder
 https://wurlrainbowmedia.global.transmit.live/hls/68c49e4709574e8405506cb3/v1/amc_scaresbyshudder_1/lg_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="Showtime2.us@East" channel-id="Showtime2.us@East" tvg-logo="logos/showtime-2-b6bda94fc0c139bab7e8.png" tvg-country="US" tvg-content="Movies" tvg-language="eng" group-title="United States" tvg-name="Showtime 2",Showtime 2
+#EXTINF:-1 tvg-id="Showtime2.us@East" channel-id="Showtime2.us@East" tvg-language="eng" tvg-logo="logos/showtime-2-b6bda94fc0c139bab7e8.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Showtime 2",Showtime 2
 http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
-#EXTINF:-1 tvg-id="ShowtimeShowcase.us@East" channel-id="ShowtimeShowcase.us@East" tvg-logo="logos/showtime-showcase-e3b866a1bff6be254fed.png" tvg-country="US" tvg-content="Movies" tvg-language="eng" group-title="United States" tvg-name="Showtime Showcase",Showtime Showcase
+#EXTINF:-1 tvg-id="ShowtimeShowcase.us@East" channel-id="ShowtimeShowcase.us@East" tvg-language="eng" tvg-logo="logos/showtime-showcase-e3b866a1bff6be254fed.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Showtime Showcase",Showtime Showcase
 http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8
-#EXTINF:-1 tvg-id="SonyChannelAndes.us@SD" channel-id="SonyChannelAndes.us@SD" tvg-logo="logos/sony-channel-andes-1080p-ed6adfc67d.png" tvg-country="US" tvg-content="Movies" tvg-language="spa" group-title="United States" tvg-name="Sony Channel Andes",Sony Channel Andes
+#EXTINF:-1 tvg-id="SonyChannelAndes.us@SD" channel-id="SonyChannelAndes.us@SD" tvg-language="spa" tvg-logo="logos/sony-channel-andes-1080p-ed6adfc67d.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Sony Channel Andes",Sony Channel Andes
 http://15.204.246.24:8080/SonyHD/index.m3u8
 #EXTINF:-1 tvg-id="SonyMovies.us@SD" channel-id="SonyMovies.us@SD" tvg-language="und" tvg-logo="logos/verified-sony-movies-united-states-720p-328b3d63ae.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Sony Movies (United States)",Sony Movies (United States)
 https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
@@ -3934,13 +3924,13 @@ https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
 http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" channel-id="StarChannelLatinAmerica.us" tvg-language="spa" tvg-logo="logos/star-channel-latin-america-8eaa8f6d2cf40342914f.png" tvg-country="US" group-title="United States" tvg-name="Star Channel Latin America",Star Channel Latin America
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
-#EXTINF:-1 tvg-id="Starz.us@East" channel-id="Starz.us@East" tvg-logo="logos/starz-2268f0524a32f16013ac.png" tvg-country="US" tvg-content="Movies" tvg-language="eng;spa" group-title="United States" tvg-name="Starz",Starz
+#EXTINF:-1 tvg-id="Starz.us@East" channel-id="Starz.us@East" tvg-language="eng;spa" tvg-logo="logos/starz-2268f0524a32f16013ac.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Starz",Starz
 http://23.237.104.27:8080/USA_STARZ/index.m3u8
 #EXTINF:-1 tvg-id="StarzComedy.us@East" tvg-language="eng;spa" channel-id="StarzComedy.us@East" tvg-logo="logos/starz-comedy-b4f7a4d16e.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Starz Comedy",Starz Comedy
 http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
-#EXTINF:-1 tvg-id="StarzEdge.us@East" channel-id="StarzEdge.us@East" tvg-logo="logos/starz-edge-ee6f90634f6e60eccbd4.png" tvg-country="US" tvg-content="Movies" tvg-language="eng;spa" group-title="United States" tvg-name="Starz Edge",Starz Edge
+#EXTINF:-1 tvg-id="StarzEdge.us@East" channel-id="StarzEdge.us@East" tvg-language="eng;spa" tvg-logo="logos/starz-edge-ee6f90634f6e60eccbd4.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Starz Edge",Starz Edge
 http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
-#EXTINF:-1 tvg-id="StarzEncore.us@East" channel-id="StarzEncore.us@East" tvg-logo="logos/starz-encore-012150dbf9ce2aec3832.png" tvg-country="US" tvg-content="Movies" tvg-language="eng;spa" group-title="United States" tvg-name="Starz Encore",Starz Encore
+#EXTINF:-1 tvg-id="StarzEncore.us@East" channel-id="StarzEncore.us@East" tvg-language="eng;spa" tvg-logo="logos/starz-encore-012150dbf9ce2aec3832.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Starz Encore",Starz Encore
 http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8
 #EXTINF:-1 tvg-id="Starz.us@West" tvg-language="eng" channel-id="Starz.us@West" tvg-logo="logos/starz-west-2268f0524a.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Starz West",Starz West
 http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
@@ -3948,7 +3938,7 @@ http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/54947915-6504-4548-aaef-eabd451f8607/1.m3u8
 #EXTINF:-1 tvg-id="StoriesbyAMC.us@SD" tvg-language="eng" channel-id="StoriesbyAMC.us@SD" tvg-logo="logos/stories-by-amc-8d789c33f4.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Stories by AMC",Stories by AMC
 https://amc-amcpresents-1-us.xumo.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SundanceTV.us@East" channel-id="SundanceTV.us@East" tvg-logo="logos/sundance-tv-1080p-not-24-7-218eb5ff1f2b68bc9c2e.png" tvg-country="US" tvg-content="Movies" tvg-language="und" group-title="United States" tvg-name="Sundance TV [ ]",Sundance TV [ ]
+#EXTINF:-1 tvg-id="SundanceTV.us@East" channel-id="SundanceTV.us@East" tvg-language="und" tvg-logo="logos/sundance-tv-1080p-not-24-7-218eb5ff1f2b68bc9c2e.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Sundance TV [ ]",Sundance TV [ ]
 http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8
 #EXTINF:-1 tvg-id="SYFY.us@East" tvg-language="und" channel-id="SYFY.us@East" tvg-logo="logos/syfy.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="SYFY",SYFY
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
@@ -3956,7 +3946,7 @@ http://23.237.104.106:8080/USA_SYFY/index.m3u8
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="TCMLatinAmerica.us@South" tvg-language="und" channel-id="TCMLatinAmerica.us@South" tvg-logo="logos/tcm-latin-america-south-f645084339e78dc16106.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="TCM Latin America South",TCM Latin America South
 http://45.171.64.30:6060/play/a014/index.m3u8
-#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" channel-id="TCMMiddleEast.us@SD" tvg-logo="logos/tcm-middle-east-07f82920ace821835ec2.png" tvg-country="US" tvg-content="Movies" tvg-language="eng" group-title="United States" tvg-name="TCM Middle East",TCM Middle East
+#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" channel-id="TCMMiddleEast.us@SD" tvg-language="eng" tvg-logo="logos/tcm-middle-east-07f82920ace821835ec2.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="TCM Middle East",TCM Middle East
 http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 #EXTINF:-1 tvg-id="TCM.us@West" channel-id="TCM.us@West" tvg-language="und" tvg-logo="logos/tcm-west-bee455e5bdf9888ab9c7.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="TCM West [ ]",TCM West [ ]
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
@@ -3964,7 +3954,7 @@ https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5
 https://live.tele7music.ro/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="custom.the-country-network-us-music" channel-id="custom.the-country-network-us-music" tvg-language="eng" tvg-logo="logos/verified-the-country-network-1080p-2dfbfe325a.png" tvg-country="US" tvg-content="Music" group-title="United States" tvg-name="The Country Network",The Country Network
 https://amg00600-amg00600c1-thecountrynetwork-us-5497.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TheMovieChannel.us@East" channel-id="TheMovieChannel.us@East" tvg-logo="logos/the-movie-channel-7b8a1438f00e8bde779b.png" tvg-country="US" tvg-content="Movies" tvg-language="eng" group-title="United States" tvg-name="The Movie Channel",The Movie Channel
+#EXTINF:-1 tvg-id="TheMovieChannel.us@East" channel-id="TheMovieChannel.us@East" tvg-language="eng" tvg-logo="logos/the-movie-channel-7b8a1438f00e8bde779b.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="The Movie Channel",The Movie Channel
 http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8
 #EXTINF:-1 tvg-id="ThikanaTV.us" channel-id="ThikanaTV.us" tvg-language="ben" tvg-logo="logos/thikana.png" tvg-country="US" group-title="United States" tvg-name="Thikana TV",Thikana TV
 https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8
@@ -3972,7 +3962,7 @@ https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="TraceLatina.us" channel-id="TraceLatina.us" tvg-language="eng" tvg-logo="logos/trace-latina.png" tvg-country="US" tvg-content="Music" group-title="United States" tvg-name="Trace Latina",Trace Latina
 https://amg01131-tracetv-tracelatina-klowdtv-v10em.amagi.tv/playlist/amg01131-tracetv-tracelatina-klowdtv/playlist.m3u8
-#EXTINF:-1 tvg-id="TribecaChannel.us@SD" channel-id="TribecaChannel.us@SD" tvg-logo="logos/tribeca-channel-1080p-geo-blocked-db11cc4ccbf843942e8d.png" tvg-country="US" tvg-content="Movies" tvg-language="und" group-title="United States" tvg-name="Tribeca Channel [ ]",Tribeca Channel [ ]
+#EXTINF:-1 tvg-id="TribecaChannel.us@SD" channel-id="TribecaChannel.us@SD" tvg-language="und" tvg-logo="logos/tribeca-channel-1080p-geo-blocked-db11cc4ccbf843942e8d.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Tribeca Channel [ ]",Tribeca Channel [ ]
 https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSClassicMovies.us@SD" tvg-language="eng" channel-id="TVSClassicMovies.us@SD" tvg-logo="logos/verified-tvs-classic-movies-288p-0e8c5bec9e.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="TVS Classic Movies",TVS Classic Movies
 https://rpn.bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8
@@ -4048,9 +4038,9 @@ https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
 https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
 #EXTINF:-1 tvg-language="spa" tvg-id="KandelaTV.ve@SD" channel-id="KandelaTV.ve@SD" tvg-logo="logos/verified-kandelatv-480p-90ac12180c.png" tvg-country="VE" tvg-content="Music" group-title="Venezuela" tvg-name="KandelaTV",KandelaTV
 https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8
-#EXTINF:-1 tvg-id="LaPuraCremaTelevision.ve@SD" channel-id="LaPuraCremaTelevision.ve@SD" tvg-logo="logos/international/lapuracrema-television.png" tvg-country="VE" tvg-content="Music" tvg-language="spa" group-title="Venezuela" tvg-name="LaPuraCrema Television",LaPuraCrema Television
+#EXTINF:-1 tvg-id="LaPuraCremaTelevision.ve@SD" channel-id="LaPuraCremaTelevision.ve@SD" tvg-language="spa" tvg-logo="logos/international/lapuracrema-television.png" tvg-country="VE" tvg-content="Music" group-title="Venezuela" tvg-name="LaPuraCrema Television",LaPuraCrema Television
 https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
-#EXTINF:-1 tvg-id="MasNetworkTelevision.ve@SD" channel-id="MasNetworkTelevision.ve@SD" tvg-logo="logos/mas-network-television-1c7b0c628c967018b361.png" tvg-country="VE" tvg-content="Music" tvg-language="spa" group-title="Venezuela" tvg-name="Mas Network Television",Mas Network Television
+#EXTINF:-1 tvg-id="MasNetworkTelevision.ve@SD" channel-id="MasNetworkTelevision.ve@SD" tvg-language="spa" tvg-logo="logos/mas-network-television-1c7b0c628c967018b361.png" tvg-country="VE" tvg-content="Music" group-title="Venezuela" tvg-name="Mas Network Television",Mas Network Television
 https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8
 #EXTINF:-1 tvg-id="ShowVenTV.ve@SD" tvg-language="spa" channel-id="ShowVenTV.ve@SD" tvg-logo="logos/showven-tv-af7e6903a5.png" tvg-country="VE" tvg-content="Music" group-title="Venezuela" tvg-name="ShowVen TV",ShowVen TV
 https://cdnbarinas.tvzamora.com/showven/index.m3u8
@@ -4168,8 +4158,6 @@ https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 tvg-id="AlegriaTV.bo@SD" tvg-language="und" channel-id="AlegriaTV.bo@SD" tvg-logo="logos/alegria-tv-720p-d83a7253e3.png" tvg-country="BO" tvg-content="Music" group-title="Review" tvg-name="Alegria TV",Alegria TV
 https://lbgo.bozztv.com/ssh101/ssh101/confirmatv/playlist.m3u8
-#EXTINF:-1 tvg-id="AlfaDramas.gr@SD" channel-id="AlfaDramas.gr@SD" tvg-logo="logos/alfa-dramas-22232d2644dc7bf410ad.png" tvg-country="GR" tvg-content="Movies" group-title="Review" tvg-name="Alfa Dramas",Alfa Dramas
-https://av.hellasnet.tv/rst/alf/index.m3u8
 #EXTINF:-1 tvg-id="AllegroHD.ar@SD" tvg-language="ind" channel-id="AllegroHD.ar@SD" tvg-logo="logos/allegro-hd-1080p.png" tvg-country="AR" tvg-content="Music" group-title="Review" tvg-name="Allegro",Allegro
 http://158.172.155.130:8000/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-id="alphaCinema.ru@HD" tvg-language="und" channel-id="alphaCinema.ru@HD" tvg-logo="logos/alpha-cinema-1080p.png" tvg-country="RU" tvg-content="Movies" group-title="Review" tvg-name="alpha Cinema",alpha Cinema
@@ -4818,14 +4806,20 @@ http://stream.mcquack.net/412/index.m3u8
 https://linear-896.frequency.stream/dist/xumo/896/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.driveinmoviechannel" channel-id="custom.driveinmoviechannel" tvg-language="eng" tvg-logo="logos/tvs-drive-in-movie-576p-d0b4166233.png" tvg-country="IN" group-title="Review" tvg-name="Drive In Movie Channel",Drive In Movie Channel
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/manifest.m3u8?ads.channel=6594&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=MOVIES&ads.channel_name=DriveInMovieChannel&ads.language=ENG&ads.user=0
+#EXTINF:-1 tvg-id="ducktv.sk@HD" tvg-language="und" channel-id="ducktv.sk@HD" tvg-logo="logos/ducktv-29035a178d.png" tvg-country="SK" group-title="Review" tvg-name="ducktv",ducktv
+https://dash3.antik.sk/live/duck_tv/index.m3u8
 #EXTINF:-1 tvg-id="ducktv.sk@SD" tvg-language="und" channel-id="ducktv.sk@SD" tvg-logo="logos/ducktv-29035a178d.png" tvg-country="SK" group-title="Review" tvg-name="ducktv",ducktv
 https://jmp2.uk/stvp-ESBC4700001GR
+#EXTINF:-1 tvg-id="ducktvPLUS.sk@SD" tvg-language="slk" channel-id="ducktvPLUS.sk@SD" tvg-logo="logos/ducktv-plus-1064f9a62a.png" tvg-country="SK" group-title="Review" tvg-name="ducktv PLUS",ducktv PLUS
+https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
 #EXTINF:-1 tvg-id="DumDum.br@SD" tvg-language="und" channel-id="DumDum.br@SD" tvg-logo="logos/dumdum-8be5079872.png" tvg-country="BR" group-title="Review" tvg-name="DumDum",DumDum
 http://45.162.64.114/ZOOMOO_KIDS/index.m3u8
 #EXTINF:-1 tvg-id="DurontoTV.bd" channel-id="DurontoTV.bd" tvg-language="ben" tvg-logo="logos/duronto-tv-2b3c7dd202.png" tvg-country="BD" group-title="Review" tvg-name="Duronto TV",Duronto TV
 http://103.135.253.32:8080/DORONTU-TV/index.m3u8
 #EXTINF:-1 tvg-id="DurontoTV.bd" channel-id="DurontoTV.bd" tvg-language="ben" tvg-logo="logos/duronto-tv-2b3c7dd202.png" tvg-country="BD" group-title="Review" tvg-name="Duronto TV",Duronto TV
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/55.m3u8
+#EXTINF:-1 tvg-id="Dvojka.sk@SD" tvg-language="slk" channel-id="Dvojka.sk@SD" tvg-logo="logos/dvojka-b5d0731bb3.png" tvg-country="SK" group-title="Review" tvg-name="Dvojka",Dvojka
+http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="DWNews.de" channel-id="DWNews.de" tvg-language="eng" tvg-logo="logos/dw-news.png" tvg-country="DE" group-title="Review" tvg-name="DW News",DW News
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
 #EXTINF:-1 tvg-id="EBCForeignMovie.tw@SD" tvg-language="und" channel-id="EBCForeignMovie.tw@SD" tvg-logo="logos/ebc-foreign-movie.png" tvg-country="TW" tvg-content="Movies" group-title="Review" tvg-name="EBC Foreign Movie",EBC Foreign Movie
@@ -5020,8 +5014,6 @@ https://atlantida1.aquax1.cfd/cofyfilm/usergendxn8lzrnd.m3u8
 http://205.237.104.26:8080/stream/340/index.m3u8
 #EXTINF:-1 tvg-id="FilmMania.hu@Poland" channel-id="FilmMania.hu@Poland" tvg-logo="logos/film-mania-poland-2d4c70546eef48721541.png" tvg-country="PL" tvg-content="Movies" group-title="Review" tvg-name="Film Mania Poland",Film Mania Poland
 https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608
-#EXTINF:-1 tvg-id="FilmMania.hu@Romania" channel-id="FilmMania.hu@Romania" tvg-logo="logos/film-mania-romania-2d4c70546eef48721541.png" tvg-country="RO" tvg-content="Movies" group-title="Review" tvg-name="Film Mania Romania",Film Mania Romania
-https://live.colatvromania.com/filmmania/manifest
 #EXTINF:-1 tvg-id="Filmax.pk@SD" channel-id="Filmax.pk@SD" tvg-language="urd" tvg-logo="logos/filmax.png" tvg-country="PK" tvg-content="Movies" group-title="Review" tvg-name="Filmax",Filmax
 https://s3.ideationtec.live/Filmax/Filmax.m3u8
 #EXTINF:-1 tvg-id="Filmazia.pk@SD" tvg-language="und" channel-id="Filmazia.pk@SD" tvg-logo="logos/filmazia.png" tvg-country="PK" tvg-content="Movies" group-title="Review" tvg-name="Filmazia",Filmazia
@@ -6164,6 +6156,8 @@ http://stream.mcquack.net/392/index.m3u8
 http://stream.mcquack.net/393/index.m3u8
 #EXTINF:-1 tvg-id="custom.sport4" channel-id="custom.sport4" tvg-language="ukr" tvg-logo="logos/sport-4-19a83fa7a4.png" tvg-country="UA" group-title="Review" tvg-name="Sport 4",Sport 4
 http://stream.mcquack.net/394/index.m3u8
+#EXTINF:-1 tvg-id="Sport.sk@SD" tvg-language="slk" channel-id="Sport.sk@SD" tvg-logo="logos/sport-slovakia-ac4cd477e7.png" tvg-country="SK" group-title="Review" tvg-name="Sport (Slovakia)",Sport (Slovakia)
+http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="SportTV.by@SD" tvg-language="und" channel-id="SportTV.by@SD" tvg-logo="logos/sport-tv-c190ab4c27.png" tvg-country="BY" group-title="Review" tvg-name="Sport TV",Sport TV
 http://178.124.179.122:8080/SportTV/mpegts
 #EXTINF:-1 tvg-id="SportsTelevision.kp@HD" tvg-language="und" channel-id="SportsTelevision.kp@HD" tvg-logo="logos/sports-television-f26dbc030c.png" tvg-country="KP" group-title="Review" tvg-name="Sports Television",Sports Television
@@ -6306,6 +6300,8 @@ https://mumt07.tangotv.in/zHjX9OFlTHANTHIONE/index.m3u8
 https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
 #EXTINF:-1 tvg-id="Thrill.hk@SD" tvg-language="und" channel-id="Thrill.hk@SD" tvg-logo="logos/verified-thrill-540p-7464652cb0.png" tvg-country="HK" tvg-content="Movies" group-title="Review" tvg-name="Thrill",Thrill
 https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd
+#EXTINF:-1 tvg-id="TIGOSPORTS.sports" channel-id="TIGOSPORTS.sports" tvg-language="spa" tvg-logo="logos/tigo-sports-paraguay-35a2af98a0.png" tvg-country="PY" group-title="Review" tvg-name="TIGO SPORTS",TIGO SPORTS
+http://45.228.234.30:16000/play/a03p/index.m3u8
 #EXTINF:-1 tvg-id="TigoSports.py@SD" tvg-language="und" channel-id="TigoSports.py@SD" tvg-logo="logos/tigo-sports-paraguay-35a2af98a0.png" tvg-country="PY" group-title="Review" tvg-name="Tigo Sports (Paraguay)",Tigo Sports (Paraguay)
 http://45.134.141.161:2200/ARG/Tigo_Sports/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TiJi.ru@SD" tvg-language="und" channel-id="TiJi.ru@SD" tvg-logo="logos/tiji-7b36cffacd.png" tvg-country="RU" group-title="Review" tvg-name="TiJi",TiJi

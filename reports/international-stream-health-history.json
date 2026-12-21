@@ -32871,10 +32871,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
       "consecutive_inconclusive": 0,
-      "last_ok_date": "2026-12-14"
+      "last_ok_date": "2026-12-21"
     },
     "52169e77e94db7056a3e91c702e5b4f4bdd91422fb023c16c77edb8ddcb08c05": {
       "name": "Pluto TV Crime Drama",
@@ -66869,12 +66869,13 @@
       "country": "GR",
       "original_group": "Review",
       "auto_review": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_failure_date": "2026-12-21"
+      "last_failure_date": "2026-12-21",
+      "last_ok_date": "2026-12-21"
     },
     "5f2156fda0c15f65fed5eca770784781b882b6190112d06b2948c206ac4ce986": {
       "name": "AMC Europe Poland",
@@ -67230,12 +67231,13 @@
       "country": "RO",
       "original_group": "Review",
       "auto_review": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_failure_date": "2026-12-21"
+      "last_failure_date": "2026-12-21",
+      "last_ok_date": "2026-12-21"
     },
     "1d3d8738314eb7c3d4878b898e5fcb31f113bcc975b43b27a33db98b20e33d17": {
       "name": "HBO 2 (Brazil)",
