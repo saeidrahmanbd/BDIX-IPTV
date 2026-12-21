@@ -119,6 +119,7 @@ REPORT = Path("reports/epg-coverage.md")
 PLAYLIST_AUDIT_REPORT = Path("reports/epg-playlist-audit.md")
 SOURCE_AUDIT_REPORT = Path("reports/epg-source-audit.md")
 BANGLADESH_SOURCE_AUDIT_REPORT = Path("reports/bangladesh-epg-source-audit.md")
+# Canonical source registry is mirrored exactly in generate_epg.py.
 SOURCES = [
     # FreeEPG directs Bangladesh's own M3U to this Global-Lite XMLTV feed.
     # The mapping stage accepts only exact names paired with .bd channel IDs.
