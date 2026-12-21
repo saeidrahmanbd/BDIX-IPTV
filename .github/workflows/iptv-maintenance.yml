@@ -302,6 +302,9 @@ jobs:
             # discovery and stream-health workflows; maintenance does not rewrite it.
             python scripts/enforce_playlist_attribution.py International-Playlist.m3u
             python scripts/enforce_playlist_attribution.py IPTV-Playlist.m3u
+            # Quarantine legacy International discovery queues without promoting or dropping rows.
+            # The narrow mode preserves stream URLs and all EXTINF metadata, moving only group-title to Review.
+            python scripts/reorganize_international_playlist.py --country-groups-only
             # Canonicalize EXTINF before report-coupled tools so their fingerprints
             # describe the final playlist bytes. This changes attribute order only.
             python scripts/maintenance_helpers.py canonicalize-extinf

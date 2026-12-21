@@ -272,9 +272,13 @@ class MaintenanceReportOrderTests(unittest.TestCase):
                 self.assertIn("needs.daily_guard.outputs.should_run == 'true'", source)
                 self.assertIn(step, source)
 
-    def test_iptv_maintenance_does_not_reorganize_international_playlist(self):
+    def test_iptv_maintenance_only_quarantines_legacy_international_queues(self):
         workflow = WORKFLOW.read_text(encoding="utf-8")
-        self.assertNotIn("python scripts/reorganize_international_playlist.py", workflow)
+        command = "python scripts/reorganize_international_playlist.py --country-groups-only"
+        self.assertIn(command, workflow)
+        self.assertNotIn("python scripts/reorganize_international_playlist.py\n", workflow)
+        mutations = workflow[workflow.index("run_mutations() {"):workflow.index("\n          }", workflow.index("run_mutations() {"))]
+        self.assertLess(mutations.index(command), mutations.index("python scripts/validate_international_playlist.py --metadata-only"))
 
 
     def test_daily_pipeline_order_and_maintenance_ownership_are_consistent(self):
