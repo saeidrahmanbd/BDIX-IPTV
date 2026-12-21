@@ -16,8 +16,8 @@ LOGOS = Path("logos")
 RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
 ATTR_RE = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
 FIXED = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani"]
-TAIL = ["Review", "Backup", "Adult", "Fashion TV", "New Channels", "New Backups"]
-FORBIDDEN = {"international movies", "international music", "backups", "test", "new backup"}
+TAIL = ["Review", "Backup", "Adult", "Fashion TV"]
+FORBIDDEN = {"international movies", "international music", "backups", "test", "new backup", "new backups", "new channels"}
 BD_TZ = ZoneInfo("Asia/Dhaka")
 
 
@@ -104,7 +104,7 @@ def genre_group_policy_error(a, name, group):
     # Review, Backup and the two discovery queues are operational holding groups.
     if key == "fashion tv":
         return "" if discovery.FASHION_RE.search(name) else "Fashion TV group contains a non-Fashion TV channel"
-    if key in {"backup","review","adult","test","new channels","new backups"}:
+    if key in {"backup","review","adult","test"}:
         return ""
     fixed_country = {
         "bangladesh":"BD", "pakistani":"PK", "indian bangla":"IN",
@@ -220,61 +220,19 @@ def main(argv=None):
         if current is not None:
             baseline_blocks.append(current)
         baseline_pairs = Counter(tuple(block) for block in baseline_blocks)
-        # Existing New Channels must be first-time identities across the entire
-        # playlist. Existing New Backups must match a represented identity in
-        # a non-New-Backups group. Legacy violations are blocked, not silently
-        # moved or deleted by discovery.
-        queue_groups = {"new channels", "new backups"}
-        baseline_nonqueue = [
-            block for block in baseline_blocks
-            if (attrs(block[0]).get("group-title") or "").strip().casefold() not in queue_groups
-        ]
-        # Any non-queue identity blocks New Channels; only permanent
-        # Movies/Music primary groups can authorize New Backups.
-        baseline_identity_index = discovery.existing_primary_index(baseline_nonqueue)
-        baseline_represented = discovery.existing_primary_group_index(baseline_nonqueue)
-        baseline_new_channels_index = {}
-        for baseline_block in baseline_blocks:
-            baseline_attrs = attrs(baseline_block[0])
-            baseline_name = (baseline_attrs.get("tvg-name") or baseline_block[0].rsplit(",", 1)[-1]).strip()
-            baseline_group = (baseline_attrs.get("group-title") or "").strip().casefold()
-            if baseline_group == "new channels":
-                matches = discovery.matching_identity_records(
-                    baseline_identity_index, baseline_attrs, baseline_name
-                ) + discovery.matching_identity_records(
-                    baseline_new_channels_index, baseline_attrs, baseline_name
-                )
-                if matches:
-                    groups = sorted({
-                        (item.get("group-title") or "").strip() or "(missing group)"
-                        for item in matches
-                    })
-                    raise SystemExit(
-                        f"Existing New Channels identity overlaps another International group: "
-                        f"{baseline_name!r} ({', '.join(groups)}); owner reconciliation is required."
-                    )
-                for identity_key in discovery.identity_index_keys(baseline_attrs, baseline_name):
-                    baseline_new_channels_index.setdefault(identity_key, []).append(baseline_attrs)
-            elif baseline_group == "new backups":
-                matches = discovery.matching_identity_records(
-                    baseline_represented, baseline_attrs, baseline_name
-                )
-                if not matches:
-                    raise SystemExit(
-                        f"Existing New Backups identity has no represented International row: "
-                        f"{baseline_name!r}; owner reconciliation is required."
-                    )
-                if any((item.get("group-title") or "").strip().casefold() in {"adult", "test"}
-                       for item in matches):
-                    raise SystemExit(
-                        f"Existing New Backups identity conflicts with protected Adult/Test content: "
-                        f"{baseline_name!r}; owner reconciliation is required."
-                    )
-        current_pairs = Counter(tuple(block) for block in blocks)
-        # Discovery may insert queue rows, but existing blocks stay byte-for-byte and in relative order.
+        # Legacy queue rows may be reclassified, but their URLs must survive.
+        legacy_queue_groups = {"new channels", "new backups", "new backup"}
+        protected_baseline = [block for block in baseline_blocks
+            if (attrs(block[0]).get("group-title") or "").strip().casefold() not in legacy_queue_groups]
         current_cursor = iter(tuple(block) for block in blocks)
-        if not all(any(candidate == tuple(old) for candidate in current_cursor) for old in baseline_blocks):
-            raise SystemExit("An existing International EXTINF/URL block changed, disappeared or changed relative order.")
+        if not all(any(candidate == tuple(old) for candidate in current_cursor) for old in protected_baseline):
+            raise SystemExit("An existing non-queue International block changed, disappeared or changed relative order.")
+        current_urls = Counter(normalized_stream_url(block_url(block)) for block in blocks if block_url(block))
+        for old in baseline_blocks:
+            old_group = (attrs(old[0]).get("group-title") or "").strip().casefold()
+            old_url = block_url(old)
+            if old_group in legacy_queue_groups and old_url and current_urls[normalized_stream_url(old_url)] < 1:
+                raise SystemExit("A legacy discovery-queue stream URL disappeared during migration.")
     threshold_baseline_blocks = None
     if args.threshold_baseline:
         threshold_path = Path(args.threshold_baseline)
@@ -341,38 +299,28 @@ def main(argv=None):
             stream_for_policy = next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
             if not discovery.safe_url(stream_for_policy):
                 raise SystemExit(f"New International discovery row has an unsafe or tokenized URL: {name!r}.")
-            if group_key not in {"new channels", "new backups"}:
-                raise SystemExit(f"New International discovery row must use New Channels/New Backups: {group!r} ({name}).")
+            if group_key in {"new channels", "new backups", "new backup"}:
+                raise SystemExit(f"Obsolete International discovery queue remains after migration: {group!r} ({name}).")
             target, reason, code = new_discovery_policy_result(a, name)
             if target is None:
-                raise SystemExit(f"New International queue row violates worldwide Movies/Music policy: {name!r} ({reason or 'not eligible'}).")
+                raise SystemExit(f"New International discovery row violates country/genre policy: {name!r} ({reason or 'not eligible'}).")
             genre = discovery.infer_genre({**a, "group-title": "International"}, name)
             declared = (a.get("tvg-content") or "").strip()
             if genre not in {"Movies", "Music"} or declared.casefold() != genre.casefold():
-                raise SystemExit(f"New International queue row must declare verified Movies/Music tvg-content: {name!r}.")
+                raise SystemExit(f"New International discovery row must declare verified Movies/Music tvg-content: {name!r}.")
             if code not in discovery.ISO_CODES:
-                raise SystemExit(f"New International queue row has unknown country evidence: {name!r}.")
+                raise SystemExit(f"New International discovery row has unknown country evidence: {name!r}.")
             all_matches = discovery.matching_identity_records(known_identity_index, a, name)
-            if group_key == "new channels" and all_matches:
-                represented_groups = sorted({
-                    (item.get("group-title") or "").strip() or "(missing group)"
-                    for item in all_matches
-                })
-                raise SystemExit(
-                    f"New Channels identity already exists in another International group: "
-                    f"{name!r} ({', '.join(represented_groups)}); use New Backups only for a verified alternate."
-                )
-            if group_key == "new backups":
-                primary_matches = discovery.matching_identity_records(known_primary_index, a, name)
-                primary_matches += discovery.matching_identity_records(new_primary_index, a, name)
+            primary_matches = discovery.matching_identity_records(known_primary_index, a, name)
+            primary_matches += discovery.matching_identity_records(new_primary_index, a, name)
+            if group_key == "backup":
                 if not primary_matches:
-                    raise SystemExit(f"New Backups stream has no represented permanent Movies/Music primary identity: {name!r}.")
-                if any((item.get("group-title") or "").strip().casefold() in {"adult", "test"}
-                       for item in all_matches):
-                    raise SystemExit(f"New Backups stream conflicts with protected Adult/Test identity: {name!r}.")
+                    raise SystemExit(f"New Backup stream has no represented permanent primary identity: {name!r}.")
+            elif all_matches:
+                raise SystemExit(f"New primary identity already exists elsewhere; alternate belongs in Backup: {name!r}.")
             for identity_key in discovery.identity_index_keys(a, name):
                 known_identity_index.setdefault(identity_key, []).append(a)
-                if group_key == "new channels":
+                if group_key != "backup":
                     new_primary_index.setdefault(identity_key, []).append(a)
             genre_issue = genre_group_policy_error(a, name, group)
             if genre_issue:
