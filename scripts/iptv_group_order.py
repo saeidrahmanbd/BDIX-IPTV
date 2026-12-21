@@ -121,8 +121,15 @@ def validate_playlist(path=None):
 
 
 def validate_transition(before_text, after_text):
-    validate_text(before_text)
-    validate_text(after_text)
+    """Ensure discovery preserves its baseline registry and populated group order."""
+    before_registry = extract_registry(before_text)
+    after_registry = extract_registry(after_text)
+    if before_registry != after_registry:
+        raise SystemExit("IPTV discovery changed the Playlist Studio category registry.")
+    after_groups = extract_groups(after_text)
+    expected_present = [group for group in after_registry if group in set(after_groups)]
+    if after_groups != expected_present:
+        raise SystemExit("IPTV discovery changed the populated group order.")
     return True
 
 
