@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-21T06:56:55.353768+00:00**
-Source playlist SHA-256: **98d2e2dad067060f6f59710091621719226829d9a53d80608d07c27ca7fe504c**
+Generated: **2026-12-21T07:11:58.091288+00:00**
+Source playlist SHA-256: **fff1f0aa87fbf4b19f4deea2e34c814a99c09b396c8d0607673a894782b714c7**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -12,13 +12,13 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - IDs with multiple streams: **278**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **1**
-- Same-name / different-ID collisions: **6**
+- Same-name / different-ID collisions: **4**
 - Cross-queue same-ID name variants (review): **7**
 - Cross-queue normalized-name/different-ID groups (review): **12**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **4**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **9**
+- Logo exceptions requiring repair: **0**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1610**
@@ -104,9 +104,10 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - 9X Jalwa — Backup — https://fta.ektv.in/live/161/master.m3u8
 - 9X Jalwa — Backup — https://mumt03.tangotv.in/Dsly5z3H9XJALWA/index.m3u8
 - 9X Jalwa — Review — https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8
-### 9xjhakaas.in@sd (2 streams)
+### 9xjhakaas.in@sd (3 streams)
 - 9X Jhakaas — Indian Music — https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8
 - 9X Jhakaas — Backup — https://cdn.pishow.tv/ott/live/6/master.m3u8
+- 9X Jhakaas — Backup — https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/ec26ed6c-3d9d-47d3-ac70-d23e781adbdf/0.m3u8
 ### 9xm.in@sd (6 streams)
 - 9XM — Indian Music — https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8
 - 9XM — Backup — http://103.175.73.12:8080/live/155/155_0.m3u8
@@ -1105,10 +1106,11 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### srk.bd (2 streams)
 - SRK — Bangladesh — https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 - SRK — Backup — https://srktv.net/srktvhls/cdnlive_srktv.m3u8
-### starjalsha.in@hd (3 streams)
+### starjalsha.in@hd (4 streams)
 - Star Jalsha — Indian Bangla — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 - Star Jalsha — Backup — https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8
 - Star Jalsha — Backup — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/playlist.m3u8
+- Star Jalsha — Backup — https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
 ### starplus.in (2 streams)
 - Star Plus — Indian Entertainment — https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
 - Star Plus — Backup — http://38.96.178.205/STARPLUS/index.m3u8
@@ -1328,29 +1330,21 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1601**
+- Healthy/local references: **1610**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
 
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
-- **MNTV Music** [marutammusic.in] — Indian Music — missing — (missing logo reference)
-- **TVS Music Network** [tvsmusicnetwork.us@sd] — International — missing — (missing logo reference)
-- **Heritage+** [custom.heritage] — Documentaries — missing — (missing logo reference)
-- **FilmRise Westerns** [] — Review — missing — (missing logo reference)
-- **KC MUSIC** [190] — Review — missing — (missing logo reference)
-- **PUBLIC TV Folk music** [859] — Review — missing — (missing logo reference)
-- **Rv tv folk songs** [854] — Review — missing — (missing logo reference)
-- **tharun movies** [54] — Review — missing — (missing logo reference)
-- **SR MUSIC** [201] — Review — missing — (missing logo reference)
+None.
 
 ## Missing Logos in Discovery Queues
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **9**
+- missing: **0**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

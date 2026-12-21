@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-21T06:56:56+00:00**
-Source playlist SHA-256: **98d2e2dad067060f6f59710091621719226829d9a53d80608d07c27ca7fe504c**
+Generated: **2026-12-21T07:11:59+00:00**
+Source playlist SHA-256: **fff1f0aa87fbf4b19f4deea2e34c814a99c09b396c8d0607673a894782b714c7**
 
 Status: **PASS**
 
@@ -24,13 +24,13 @@ Status: **PASS**
 - Primary channel-number sequence issues (non-blocking; existing row order is protected): **8**
 - Numbered review entries: **0**
 - Same-ID metadata name conflicts: **5**
-- Orphan Backup entries: **5**
-- Active rows with incomplete required metadata: **16**
+- Orphan Backup entries: **3**
+- Active rows with incomplete required metadata: **11**
 - tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **27**
 - Raw resolution/geoblock name tags: **0**
-- Missing logos in active groups: **3**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **6**
+- Missing logos in active groups: **0**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
@@ -58,22 +58,16 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 ## Warnings / Manual Review
 
 - pre-existing duplicate primary identities preserved unchanged: 2
-- orphan Backup entries awaiting owner review: 5
-- active entries with incomplete identity/country/logo metadata: 16
+- orphan Backup entries awaiting owner review: 3
+- active entries with incomplete identity/country/logo metadata: 11
 - entries missing tvg-language: 27
 - same-ID metadata name conflicts: 5
-- missing logos: 3
 
 ## Review-queue logo gaps
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-- **FilmRise Westerns**
-- **KC MUSIC**
-- **PUBLIC TV Folk music**
-- **Rv tv folk songs**
-- **tharun movies**
-- **SR MUSIC**
+None.
 
 ## Metadata conflicts
 

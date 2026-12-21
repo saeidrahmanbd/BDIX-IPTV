@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T06:57:39+00:00",
+  "generated": "2026-12-21T07:12:49+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -240,9 +240,9 @@
         "Backup",
         "Indian Music"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "9xm": {
       "names": [
@@ -12306,9 +12306,9 @@
         "Backup",
         "Indian Bangla"
       ],
-      "streams": 3,
+      "streams": 4,
       "primary": 1,
-      "backup": 2
+      "backup": 3
     },
     "starmaa": {
       "names": [
