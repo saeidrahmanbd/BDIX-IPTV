@@ -696,6 +696,11 @@ def main():
         names_normalized += int(name != str(raw_name or "").strip())
         malformed_options += int(bool(options))
         target, kind, reason = classify(a, name, group, country)
+        # Retired International discovery queues are never primary groups.
+        # Keep their streams intact in Review until identity/stream evidence is
+        # independently confirmed; do not promote queue rows during migration.
+        if group.strip().casefold() in {"new channels", "new backups", "new backup"}:
+            target, reason = "Review", None
         if country not in {"BD", "IN", "PK"} and kind in {"Movies", "Music"}:
             # Preserve evidence-backed genre metadata required by foreign policy validation.
             a["tvg-content"] = kind
