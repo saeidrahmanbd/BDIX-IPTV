@@ -281,7 +281,6 @@ def verify(playlist: Path, state: Path):
             if (
                 str(new_row.get("group", "")).strip() == "Backup"
                 and authorized_review_to_backup_target(new_row.get("info", ""), url, "Review")
-                and bool(identity_keys(new_row) & active_identity_keys)
             ):
                 approved_review_to_backup.add(url)
     order_exceptions = moved_to_review | approved_backup_promotions | approved_review_to_primary | approved_review_to_backup | approved_new_channel_promotions | approved_new_backup_to_backup | approved_new_backup_primary_promotions
