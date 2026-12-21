@@ -933,7 +933,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         name = "Verified Cinema"
         single = url_identity_index([(attrs, name, url, "https://one-source.example/list.m3u")])
         unverified = with_url_corroboration(attrs, name, url, single)
-        candidate, reason = evaluate("India", unverified, name, url)
+        candidate, reason = evaluate("India", unverified, name, url, strict_country_provenance=True)
         self.assertIsNone(candidate)
         self.assertIn("not independently corroborated", reason)
 
@@ -942,7 +942,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             (attrs, name, url, "https://second-source.example/playlist.m3u"),
         ])
         verified = with_url_corroboration(attrs, name, url, independent)
-        candidate, reason = evaluate("India", verified, name, url)
+        candidate, reason = evaluate("India", verified, name, url, strict_country_provenance=True)
         self.assertIsNotNone(candidate, reason)
 
     def test_legacy_queue_rows_without_country_coded_ids_are_purged(self):
@@ -963,11 +963,12 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertIsNone(candidate)
         self.assertIn("outside Bangladesh/India/Pakistan", reason)
 
-    def test_bare_bd_country_metadata_also_requires_independent_corroboration(self):
-        attrs = {"tvg-country": "BD", "group-title": "News"}
-        candidate, reason = evaluate("Bangladesh", attrs, "Unverified BD News", "https://example.org/live.m3u8")
-        self.assertIsNone(candidate)
-        self.assertIn("not independently corroborated", reason)
+    def test_bangladesh_allows_country_metadata_across_genres_without_id_suffix(self):
+        for genre in ("News", "Sports", "Kids", "Education", "Business", "Knowledge"):
+            with self.subTest(genre=genre):
+                attrs = {"tvg-country": "BD", "group-title": genre}
+                candidate, reason = evaluate("Bangladesh", attrs, f"BD {genre}", "https://example.org/live.m3u8", strict_country_provenance=True)
+                self.assertIsNotNone(candidate, reason)
     def test_foreign_fashion_channel_is_not_eligible_for_south_asian_discovery(self):
         attrs = {"tvg-id": "FashionTV.fr", "tvg-country": "FR", "group-title": "Fashion"}
         candidate, reason = evaluate("India", attrs, "Fashion TV", "https://example.org/fashion/index.m3u8")
