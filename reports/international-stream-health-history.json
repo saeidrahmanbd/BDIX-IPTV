@@ -3092,11 +3092,11 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20",
+      "last_ok_date": "2026-12-21",
       "last_failure_date": "2026-12-04",
-      "consecutive_inconclusive": 1
+      "consecutive_inconclusive": 0
     },
     "77160bf3454311391c5b2776fce13b16ac705ba0735ce0765ae6e78ecabb942b": {
       "name": "Sangeet Bhojpuri",
@@ -3195,12 +3195,12 @@
       "tvg_id": "Tunes6.in@SD",
       "country": "IN",
       "original_group": "Indian Music",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20",
+      "last_ok_date": "2026-12-21",
       "last_failure_date": "2026-12-21",
       "consecutive_inconclusive": 0
     },
@@ -17427,9 +17427,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-14",
+      "last_ok_date": "2026-12-21",
       "consecutive_inconclusive": 0
     },
     "83a777ade317ff4971b5e743d05a84ecc34b7457633be4b9d6633fa0f17eba76": {
@@ -24275,11 +24275,11 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-19",
+      "last_ok_date": "2026-12-21",
       "last_failure_date": "2026-12-20",
-      "consecutive_inconclusive": 1
+      "consecutive_inconclusive": 0
     },
     "111d1e0ab8be3392c153e9f2a495cd6ed5639344069421c0e3dacef467938dcd": {
       "name": "TV2 Kids",
@@ -38492,10 +38492,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20",
-      "consecutive_inconclusive": 1
+      "last_ok_date": "2026-12-21",
+      "consecutive_inconclusive": 0
     },
     "ecb9934dd0fbb2c8212b1a4c3e9ebe08415b7833b50f0c01a24a24d02d1ab56a": {
       "name": "Love Nature",
@@ -43843,10 +43843,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20",
-      "consecutive_inconclusive": 1
+      "last_ok_date": "2026-12-21",
+      "consecutive_inconclusive": 0
     },
     "1d3be039162899a8667612f78ee5127be8269b799a0f96647eae7433ebea7f6c": {
       "name": "Meridiano TV",
@@ -51746,11 +51746,11 @@
       "original_group": "Review",
       "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 1,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20"
+      "last_ok_date": "2026-12-21"
     },
     "25d93e611a67ce61a8ca1691bcb7143b14ebb60692bfac6802decdd22f5e20fa": {
       "name": "Powran Media [ ]",
@@ -53734,11 +53734,11 @@
       "original_group": "Backup",
       "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 1,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20",
+      "last_ok_date": "2026-12-21",
       "last_failure_date": "2026-12-19"
     },
     "bad05197c153e105b7c91fbd42dfc1384f7c47728f5ea693f00719a3da9653b8": {
@@ -57720,12 +57720,12 @@
       "country": "BD",
       "original_group": "Backup",
       "auto_review": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20",
+      "last_ok_date": "2026-12-21",
       "last_failure_date": "2026-12-21"
     },
     "11b3d51c34dc3fb6b5e87ed934c1f64fc541604391f0ff6ec5064a7516cf84e6": {
@@ -58202,11 +58202,11 @@
       "original_group": "Backup",
       "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 1,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20"
+      "last_ok_date": "2026-12-21"
     },
     "8979bcc4642dcd985cda302790f89bdaa9ac560b332f32347a17495c644bbf91": {
       "name": "ESPN",
@@ -62635,11 +62635,11 @@
       "original_group": "Review",
       "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 1,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20"
+      "last_ok_date": "2026-12-21"
     },
     "96faf4fe6ea19c011ba04eca86c324b5cccac22c9e793cc474131d64647f1a71": {
       "name": "Star News",
@@ -66549,6 +66549,123 @@
       "tvg_id": "TCM.us@East",
       "country": "US",
       "original_group": "New Backups",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-21",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-21"
+    },
+    "8cb90b14250c2e2e8dc0e83e81a8ec457dd8957032301dfa64ac2448176f9914": {
+      "name": "Aflam TV (720p)",
+      "tvg_id": "AflamTV.ma@SD",
+      "country": "MA",
+      "original_group": "New Channels",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-21",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-21"
+    },
+    "8b98cc6d4dfb88494e4b98a9dfdf0554e96c4fe67b0435cac34495486d6724de": {
+      "name": "Cinema One (720p)",
+      "tvg_id": "CinemaOne.ph@SD",
+      "country": "PH",
+      "original_group": "New Channels",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-21",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-21"
+    },
+    "8873e33c03ba2fc44145e1a343ce59d0e87cf1737c31b1077c5b6a66f1564004": {
+      "name": "MBC 2 (1080p)",
+      "tvg_id": "MBC2.ae@SD",
+      "country": "AE",
+      "original_group": "New Channels",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-21",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-21"
+    },
+    "43d08513aa359df9f11405e2963a2c45db05e17c36e5b36fb521d7018b12d303": {
+      "name": "Showtime 2 (480p)",
+      "tvg_id": "Showtime2.us@East",
+      "country": "US",
+      "original_group": "New Channels",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-21",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-21"
+    },
+    "47551f519c60cabae82e68eb7e1a1be79326003ad8d5d90d890df3eb1930735c": {
+      "name": "Showtime Showcase (480p)",
+      "tvg_id": "ShowtimeShowcase.us@East",
+      "country": "US",
+      "original_group": "New Channels",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-21",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-21"
+    },
+    "6c312f11689d1dfc17cb3a5c6ebc33a75a28707843b77d7321759c6af540c53d": {
+      "name": "Starz Edge (480p)",
+      "tvg_id": "StarzEdge.us@East",
+      "country": "US",
+      "original_group": "New Channels",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-21",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-21"
+    },
+    "9432825dc33b056e69c8cebfbe304fc314250c975dd01fb1747c9569010565e1": {
+      "name": "Starz Encore (1080p)",
+      "tvg_id": "StarzEncore.us@East",
+      "country": "US",
+      "original_group": "New Channels",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-21",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-21"
+    },
+    "d12177c47a261279124a7522255385dc86c93188ab77eaa637137f39d90ea534": {
+      "name": "Sundance TV (1080p) [Not 24/7]",
+      "tvg_id": "SundanceTV.us@East",
+      "country": "US",
+      "original_group": "New Channels",
+      "auto_review": false,
+      "consecutive_failures": 0,
+      "consecutive_inconclusive": 0,
+      "last_checked_date": "2026-12-21",
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-21"
+    },
+    "5e7a8a5e6f76b3978eab1b7e9be8d00a525d876785d6796ba09cc752901b34c5": {
+      "name": "The Movie Channel (720p)",
+      "tvg_id": "TheMovieChannel.us@East",
+      "country": "US",
+      "original_group": "New Channels",
       "auto_review": false,
       "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
