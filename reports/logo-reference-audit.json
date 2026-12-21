@@ -368,7 +368,6 @@
       "scripts/repair_playlist_logos.py"
     ],
     "logos/blob/main/countries/india/the-q-in.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/blob/main/countries/international/bbc-world-news-int.png": [
@@ -678,7 +677,6 @@
       "scripts/repair_playlist_logos.py"
     ],
     "logos/main/countries/india/the-q-in.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/main/countries/international/beinsports/old/horizontal/bein-sports-xtra-hz-int.png": [
