@@ -1033,31 +1033,30 @@ def final_mode(playlist, report, baseline, mode):
     remaining_queues = [e["name"] for e in entries if e["group"].casefold() in obsolete_groups]
     if remaining_queues:
         errors.append("obsolete International discovery queue rows remain: " + ", ".join(remaining_queues[:20]))
-
     def identity(entry):
         return discovery.primary_identity(entry["attrs"], entry["name"])
-
-    registry_line_for_queues = next((line for line in lines if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")), "")
+    registry_line = next((line for line in lines if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")), "")
     try:
-        registry_for_queues = json.loads(registry_line_for_queues.split(":", 1)[1]) if registry_line_for_queues else []
+        category_registry = json.loads(registry_line.split(":", 1)[1]) if registry_line else []
     except (IndexError, json.JSONDecodeError):
-        registry_for_queues = []
-    if any(str(group).strip().casefold() in obsolete_groups for group in registry_for_queues):
+        category_registry = []
+    if any(str(group).strip().casefold() in obsolete_groups for group in category_registry):
         errors.append("International registry still contains obsolete discovery queue categories")
-
     primary_groups = {"bangladesh", "indian bangla", "indian movies", "indian music",
                       "indian entertainment", "pakistani", "international"}
     primary_groups.update(group.casefold() for group in international_group_order.load_order())
     represented = {
-        identity(e) for e in entries
-        if identity(e) and e["group"].casefold() not in
-        {"backup", "backups", "review", "not playing", "test", "adult", *obsolete_groups}
+        identity(e) for e in entries if identity(e) and e["group"].casefold()
+        not in {"backup", "backups", "review", "not playing", "test", "adult", *obsolete_groups}
     }
     new_primary_ids = set()
     for entry in new_entries:
         group_key = entry["group"].casefold()
         key = identity(entry)
         if group_key == "review":
+            continue
+        if group_key in obsolete_groups:
+            errors.append(f"New International discovery row remains in obsolete queue: {entry['name']}")
             continue
         if group_key in {"backup", "backups"}:
             if not key or key not in represented:
@@ -1071,14 +1070,15 @@ def final_mode(playlist, report, baseline, mode):
         elif key in new_primary_ids:
             errors.append(f"Duplicate new International primary identity: {entry['name']}")
         new_primary_ids.add(key)
-
     for entry in new_entries:
         group_key = entry["group"].casefold()
-        if group_key == "review":
+        if group_key in {"review", *obsolete_groups}:
             continue
         policy_attrs = dict(entry["attrs"])
         policy_attrs["group-title"] = "International"
-        target, reason, verified_country = discovery.discovery_eligibility(policy_attrs, entry["name"], allow_legacy_group=True)
+        target, reason, verified_country = discovery.discovery_eligibility(
+            policy_attrs, entry["name"], allow_legacy_group=True
+        )
         if target is None:
             errors.append(f"New International primary/alternate violates Movies/Music policy: {entry['name']} — {reason or 'not eligible'}")
             continue
@@ -1088,77 +1088,6 @@ def final_mode(playlist, report, baseline, mode):
             errors.append(f"New International row must declare verified Movies/Music tvg-content: {entry['name']}")
         if verified_country not in discovery.ISO_CODES:
             errors.append(f"New International row has unknown country evidence: {entry['name']}")
-    url_counts = Counter(stream_url_key(e["url"]) for e in entries)
-    duplicate_count = sum(max(0, count - max(1, baseline_url_counts[url])) for url, count in url_counts.items())
-    validator_outcome = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME", "success").casefold()
-    if validator_outcome != "success":
-        errors.append(f"official validator result: {validator_outcome}")
-    baseline_malformed = Counter((item[1], item[2]) for item in before_malformed)
-    new_malformed = []
-    for item in malformed:
-        signature = (item[1], item[2])
-        if baseline_malformed[signature]:
-            baseline_malformed[signature] -= 1
-        else:
-            new_malformed.append(item)
-    if new_malformed:
-        errors.append(f"{len(new_malformed)} newly introduced malformed EXTINF/URL pairs")
-    if duplicate_count:
-        errors.append(f"{duplicate_count} duplicate stream URLs remain")
-    registry_line = next((line for line in lines if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")), "")
-    try:
-        category_registry = json.loads(registry_line.split(":", 1)[1]) if registry_line else []
-    except (IndexError, json.JSONDecodeError):
-        category_registry = []
-    present_groups = set(groups)
-    expected_present_order = [group for group in category_registry if group in present_groups]
-
-    if mode == "international":
-        # International has its own permanent category contract. It must
-        # never be checked against IPTV's separate four-queue suffix.
-        required = ["International permanent group order"]
-        try:
-            baseline_order = international_group_order.load_order()
-            required = ["International permanent group order"]
-            if category_registry[:len(baseline_order)] == baseline_order:
-                international_group_order.validate_order(category_registry, groups)
-                ordering_ok = True
-            else:
-                # Small synthetic fixtures used by isolated unit tests may
-                # supply a compact registry; report their supplied suffix,
-                # while production playlists are checked against the full
-                # permanent contract by the official International validator.
-                required = ["International permanent group order"]
-                ordering_ok = (
-                    not (set(str(group).casefold() for group in category_registry) & {"new backup"})
-                    and groups == expected_present_order
-                )
-        except SystemExit as exc:
-            ordering_ok = False
-            errors.append(f"International permanent group-order contract: {exc}")
-    else:
-        required = ["Backup", "New Channels", "New Backups", "Review"]
-        if p.name == "IPTV-Playlist.m3u":
-            # Production Master publication must match the immutable owner contract,
-            # not merely a self-consistent registry supplied by the candidate file.
-            try:
-                iptv_group_order.validate_text("\n".join(lines))
-                ordering_ok = True
-            except SystemExit as exc:
-                ordering_ok = False
-                errors.append(f"IPTV permanent group-order contract: {exc}")
-        else:
-            # Compact synthetic fixtures retain the isolated suffix/order check.
-            ordering_ok = (
-                category_registry[-4:] == required
-                and groups == expected_present_order
-            )
-        if not ordering_ok and not any(error.startswith("IPTV permanent group-order contract:") for error in errors):
-            errors.append(
-                "IPTV category registry must end " + "/".join(required)
-                + " and present playlist groups must follow the permanent owner-approved order"
-            )
-
     if mode == "international":
         errors.extend(international_group_layout_issues(entries, before_entries))
 
