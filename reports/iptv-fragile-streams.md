@@ -1,7 +1,7 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-21T06:19:46+00:00**
-IPTV-Playlist.m3u SHA-256: **db2357de50b61e9b09bd80d3791c643fe3be11680312c69dccc457634cc0edca**
+Generated: **2026-12-21T06:36:23+00:00**
+IPTV-Playlist.m3u SHA-256: **d35a826cfcdb134da0d710113f41af35136bfb02abf6496970c5fd420f678e4b**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
@@ -76,6 +76,7 @@ These streams are not automatically removed. URL credentials, user information a
 | K7 Keralam Channel | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/keralam2742/index.m3u8` |
 | Kasargod Vision | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/kasaragodvsn/index.m3u8` |
 | KCN Kasargod | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/kcnksrgod/index.m3u8` |
+| Kerala Today TV | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/krlatoday/index.m3u8` |
 | Kerala Vision | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/243/master.m3u8` |
 | Maha Punjabi | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1521/master.m3u8` |
 | Malabar Plus | Indian Entertainment | credential-bearing route pattern (values redacted) | `http://cloud.logichost.in:1935/live/mplus/index.m3u8` |
@@ -219,6 +220,7 @@ These streams are not automatically removed. URL credentials, user information a
 | DD Haryana | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/580/master.m3u8` |
 | DD Himachal Pradesh | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/575/master.m3u8` |
 | DD Jharkhand | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1617/master.m3u8` |
+| DD Kashir | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/16/master.m3u8` |
 | DD Madhya Pradesh | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/31/master.m3u8` |
 | DD Malayalam | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/680/master.m3u8` |
 | DD National | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/11/master.m3u8` |
@@ -328,8 +330,6 @@ These streams are not automatically removed. URL credentials, user information a
 | Zee Action (576p) | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/270/master.m3u8` |
 | B4U Bhojpuri | Review | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/174/master.m3u8` |
 | Zee Bangla | Review | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/98881.ts` |
-| DD Kashir | Review | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/16/master.m3u8` |
-| Kerala Today TV | Review | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/krlatoday/index.m3u8` |
 | TLC | Review | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/36.ts` |
 | DD Girnar | Review | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/368/master.m3u8` |
 | Khushboo Bangla | Review | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1473/master.m3u8` |

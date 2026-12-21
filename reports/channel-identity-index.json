@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T06:19:46+00:00",
+  "generated": "2026-12-21T06:36:23+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -7,20 +7,6 @@
       ],
       "ids": [
         "019de785-3a0f-7a8d-aa40-1bc1d60c9817"
-      ],
-      "groups": [
-        "Review"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "019de785-3b53-76ae-be98-097222da30c8": {
-      "names": [
-        "TheQ"
-      ],
-      "ids": [
-        "019de785-3b53-76ae-be98-097222da30c8"
       ],
       "groups": [
         "Review"
@@ -1202,6 +1188,7 @@
         "b4ubhojpuri.in@sd"
       ],
       "groups": [
+        "Indian Movies",
         "Review"
       ],
       "streams": 3,
@@ -4857,12 +4844,12 @@
         "ddkashir.in@sd"
       ],
       "groups": [
-        "Indian Entertainment",
-        "Review"
+        "Backup",
+        "Indian Entertainment"
       ],
       "streams": 2,
-      "primary": 2,
-      "backup": 0
+      "primary": 1,
+      "backup": 1
     },
     "ddmadhyapradesh": {
       "names": [
@@ -7789,7 +7776,7 @@
         "keralatodaytv.in@sd"
       ],
       "groups": [
-        "Review"
+        "Indian Entertainment"
       ],
       "streams": 1,
       "primary": 1,
@@ -13176,11 +13163,12 @@
         "theqindia.us@sd"
       ],
       "groups": [
+        "Backup",
         "Indian Entertainment"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "thikanatv": {
       "names": [
@@ -14500,6 +14488,7 @@
         "zeebangla.in@sd"
       ],
       "groups": [
+        "Indian Bangla",
         "Review"
       ],
       "streams": 10,

@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-21T06:18:57.615305+00:00**
-Source playlist SHA-256: **db2357de50b61e9b09bd80d3791c643fe3be11680312c69dccc457634cc0edca**
+Generated: **2026-12-21T06:35:35.041092+00:00**
+Source playlist SHA-256: **d35a826cfcdb134da0d710113f41af35136bfb02abf6496970c5fd420f678e4b**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -8,24 +8,24 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 ## Summary
 
 - Playlist entries: **1610**
-- Unique channel IDs: **1039**
-- IDs with multiple streams: **277**
+- Unique channel IDs: **1038**
+- IDs with multiple streams: **278**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **1**
 - Same-name / different-ID collisions: **6**
 - Cross-queue same-ID name variants (review): **7**
 - Cross-queue normalized-name/different-ID groups (review): **12**
 - Cross-country backup collisions: **0**
-- IDs with multiple logo references: **3**
+- IDs with multiple logo references: **4**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **10**
+- Logo exceptions requiring repair: **9**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1610**
 - Duplicate primary identities: **2**
 - Potential near-duplicate primary name groups (review only): **9**
 - Primary channel-number collisions: **0**
-- Primary channel-number sequence issues (review only): **6**
+- Primary channel-number sequence issues (review only): **8**
 - Primary entries missing channel numbers: **0**
 - Primary entries missing tvg-country: **0**
 - Primary entries missing tvg-language: **6**
@@ -75,7 +75,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same ID rtv.bd: RTV [Backup]; RTV [Bangladesh]; RTV [Review]; SportOutdoor.tv [Backup]
 - Same ID sanatv.in@sd: Sana TV [Indian Entertainment]; Sana TV (576p) [Not 24/7] [Backup]
 - Same ID tsports.bd: T Sports [Bangladesh]; T Sports [Review]; T Sports HD [Backup]
-- Same ID zeebangla.in@hd: Zee Bangla [Review]; Zee Bangla HD (1080p) [Review]
+- Same ID zeebangla.in@hd: Zee Bangla [Review]; Zee Bangla HD (1080p) [Indian Bangla]
 
 - Same normalized name: Balle Balle [balleballe.in@hd] (Indian Music); Balle Balle [balleballe.in@sd] (Backup); Balle Balle [balleballe.in@sd] (Indian Music)
 - Same normalized name: Discovery [custom.discoveryhd] (Documentaries); Discovery [custom.discoveryhd] (Review); Discovery [discoverychannel.hu@sd] (Documentaries)
@@ -193,7 +193,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - ATN Bangla UK — Backup — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
 - ATN Bangla UK — Backup — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
 ### b4ubhojpuri.in@sd (3 streams)
-- B4U Bhojpuri — Review — https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8
+- B4U Bhojpuri — Indian Movies — https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8
 - B4U Bhojpuri — Review — https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8
 - B4U Bhojpuri — Review — https://fta.ektv.in/live/174/master.m3u8
 ### b4ukadak.in@sd (5 streams)
@@ -409,7 +409,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - DD Jharkhand — Backup — https://cdn.pishow.tv/ott/live/1617/master.m3u8
 ### ddkashir.in@sd (2 streams)
 - DD Kashir — Indian Entertainment — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8
-- DD Kashir — Review — https://cdn.pishow.tv/ott/live/16/master.m3u8
+- DD Kashir — Backup — https://cdn.pishow.tv/ott/live/16/master.m3u8
 ### ddmadhyapradesh.in@sd (3 streams)
 - DD Madhya Pradesh — Indian Entertainment — https://mumbai-edge.smartplaytv.in/ddmadhyapradesh/index.m3u8
 - DD Madhya Pradesh — Backup — https://cdn.pishow.tv/ott/live/31/master.m3u8
@@ -1138,6 +1138,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### themovieclub.in@hd (2 streams)
 - The Movie Club — Indian Movies — https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
 - The Movie Club — Backup — https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
+### theqindia.us@sd (2 streams)
+- The Q India — Indian Entertainment — http://103.175.73.12:8080/live/25/25_0.m3u8
+- The Q India — Backup — https://tvsen6.aynaott.com/3PjZZahm/index.m3u8
 ### thikanatv.us (3 streams)
 - Thikana TV — Review — https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
 - Thikana TV — Review — https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8
@@ -1188,8 +1191,8 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Zee Anmol — Indian Entertainment — https://drk6xq0vhn.gpcdn.net/hls/zee_anmol_h8tq4lm2rv6wz1p.m3u8
 - Zee Anmol — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/203.ts
 ### zeebangla.in@hd (9 streams)
+- Zee Bangla HD (1080p) — Indian Bangla — https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8
 - Zee Bangla — Review — http://103.16.24.4:8083/12.m3u8
-- Zee Bangla HD (1080p) — Review — https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8
 - Zee Bangla — Review — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/98881.ts
 - Zee Bangla — Review — https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
 - Zee Bangla — Review — https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628000.m3u8
@@ -1233,6 +1236,8 @@ None.
 ## Primary Channel-Number Sequence (Review Only)
 
 - **Channel 9** — expected channel number a number above 17, found 15
+- **B4U Movies** — expected channel number a number above 1020, found 107
+- **Kerala Vision** — expected channel number a number above 1021, found 341
 - **Sindh TV** — expected channel number a number above 1002, found 435
 - **ACC Digital Network** — expected channel number a number above 1006, found 441
 - **Türkmenistan Sport** — expected channel number a number above 602, found 597
@@ -1326,14 +1331,13 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1600**
+- Healthy/local references: **1601**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
 
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
-- **Nagorik HD** [nagoriktv.bd] — Bangladesh — missing — (missing logo reference)
 - **MNTV Music (1080p)** [marutammusic.in] — Indian Music — missing — (missing logo reference)
 - **TVS Music Network** [tvsmusicnetwork.us@sd] — International — missing — (missing logo reference)
 - **Heritage+** [custom.heritage] — Documentaries — missing — (missing logo reference)
@@ -1349,7 +1353,7 @@ Active playlist entries with missing or invalid logo references. These rows are 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **10**
+- missing: **9**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
