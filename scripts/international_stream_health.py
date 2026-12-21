@@ -654,11 +654,9 @@ def apply_results(text, results, history, check_date, protected_master_urls=None
                     rec["last_ok_date"] = check_date
                 elif state == "fail":
                     rec["last_failure_date"] = check_date
-                action = (
-                    "manual-queue-preserved"
-                    if current.casefold() in {"new channels", "new backup", "new backups"}
-                    else "manual-queue-review-preserved"
-                )
+                # Legacy queue rows are rendered into Review below, so the
+                # event must describe their effective published destination.
+                action = "manual-queue-review-preserved"
             elif protected_adult:
                 # Keep Adult-origin rows present and out of Review regardless of
                 # probe outcome. Health results remain diagnostic only.
