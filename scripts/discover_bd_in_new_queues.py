@@ -973,7 +973,10 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
                 start = i
         blocks.append(lines[start:])
     kept, removed = [], []
-    queue_groups = {"New Channels", "New Backup", "New Backups"}
+    # Only New Channels contains newly discovered identities. New Backups are
+    # alternate feeds for existing channel identities and must not inherit the
+    # country/genre allowlist used by automatic new-channel discovery.
+    queue_groups = {"New Channels"}
     for block in blocks:
         extinf_line = next((line for line in block if line.startswith("#EXTINF:")), "")
         if not extinf_line:
@@ -991,11 +994,8 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
             re.sub(r"@.*$", "", str(a.get(key, "")).strip().casefold())
             for key in ("tvg-id", "channel-id") if a.get(key)
         }
-        is_discovery_queue = (
-            group in queue_groups
-            or bool(re.search(r'group-title="(?:New Channels|New Backups|New Backup)"', extinf_line, re.I))
-        )
-        is_manual_review_queue = group in {"Review", "New Channels", "New Backups", "New Backup"}
+        is_discovery_queue = group.casefold() in {value.casefold() for value in queue_groups}
+        is_manual_review_queue = group.casefold() in {"review", "new channels", "new backups", "new backup"}
         # Permanent identity bans may be removed from manual-review queues,
         # never from owner-curated primary or Backup groups.
         permanently_banned = bool(normalized_ids & PERMANENTLY_BANNED_CHANNEL_IDS)
