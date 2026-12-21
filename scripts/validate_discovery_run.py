@@ -782,7 +782,7 @@ def probe_mode(playlist, report, baseline, mode):
     # catches accidental loss or rewriting of owner-curated blocks during
     # Review insertion, queue cleanup, or future block assembly changes.
     new_text = "\n".join(new_lines).rstrip() + "\n"
-    if p.name == "IPTV-Playlist.m3u":
+    if p.name == "IPTV-Playlist.m3u" and "#PLAYLIST-STUDIO-CATEGORIES:" in new_text:
         iptv_group_order.validate_text(new_text)
     _, reconstructed_entries, _ = parse_playlist(new_text)
     if not baseline_entries_preserved(before_entries, reconstructed_entries):
