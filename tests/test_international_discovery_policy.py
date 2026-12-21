@@ -1063,7 +1063,7 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
                                 "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
             existing = '#EXTINF:-1 tvg-id="shared.movie.us" tvg-name="Existing Review Movie" tvg-country="US" group-title="Review",Existing Review Movie\nhttps://example.org/review.m3u8\n'
-            candidate = '#EXTINF:-1 tvg-id="shared.movie.us" tvg-name="Source Alias Movie" tvg-country="US" tvg-content="Movies" group-title="New Channels",Source Alias Movie\nhttps://example.org/new.m3u8\n'
+            candidate = '#EXTINF:-1 tvg-id="shared.movie.us" tvg-name="Source Alias Movie" tvg-country="US" tvg-content="Movies" group-title="International",Source Alias Movie\nhttps://example.org/new.m3u8\n'
             baseline.write_text(header + existing, encoding="utf-8")
             playlist.write_text(header + existing + candidate, encoding="utf-8")
             with patch.object(intl_validator, "PLAYLIST", playlist):
@@ -1080,11 +1080,11 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
                                 "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
             existing = '#EXTINF:-1 tvg-id="review.movie.us" tvg-name="Review Movie" tvg-country="US" group-title="Review",Review Movie\nhttps://example.org/review.m3u8\n'
-            alternate = '#EXTINF:-1 tvg-id="review.movie.us" tvg-name="Review Movie" tvg-country="US" tvg-content="Movies" group-title="New Backups",Review Movie\nhttps://example.org/alternate.m3u8\n'
+            alternate = '#EXTINF:-1 tvg-id="review.movie.us" tvg-name="Review Movie" tvg-country="US" tvg-content="Movies" group-title="Backup",Review Movie\nhttps://example.org/alternate.m3u8\n'
             baseline.write_text(header + existing, encoding="utf-8")
             playlist.write_text(header + existing + alternate, encoding="utf-8")
             with patch.object(intl_validator, "PLAYLIST", playlist):
-                with self.assertRaisesRegex(SystemExit, "no represented permanent Movies/Music primary identity"):
+                with self.assertRaisesRegex(SystemExit, "New Backup stream has no represented permanent primary identity"):
                     intl_validator.main(["--baseline", str(baseline)])
 
     def test_baseline_validator_blocks_legacy_new_channels_duplicate_of_review_identity(self):
@@ -1097,12 +1097,12 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
                                  "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
             review = '#EXTINF:-1 tvg-id="same.movie.us" tvg-name="Same Movie" tvg-country="US" group-title="Review",Same Movie\nhttps://example.org/review.m3u8\n'
-            queued = '#EXTINF:-1 tvg-id="same.movie.us" tvg-name="Same Movie" tvg-country="US" tvg-content="Movies" group-title="New Channels",Same Movie\nhttps://example.org/queued.m3u8\n'
+            queued = '#EXTINF:-1 tvg-id="same.movie.us" tvg-name="Same Movie" tvg-country="US" tvg-content="Movies" group-title="International",Same Movie\nhttps://example.org/queued.m3u8\n'
             content = header + review + queued
             baseline.write_text(content, encoding="utf-8")
             playlist.write_text(content, encoding="utf-8")
             with patch.object(intl_validator, "PLAYLIST", playlist):
-                with self.assertRaisesRegex(SystemExit, "Existing New Channels identity overlaps"):
+                with self.assertRaisesRegex(SystemExit, "New primary identity already exists elsewhere"):
                     intl_validator.main(["--baseline", str(baseline)])
 
     def test_baseline_validator_rejects_existing_new_backup_represented_only_by_review(self):
@@ -1115,12 +1115,12 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
                                  "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
             review = '#EXTINF:-1 tvg-id="review.music.us" tvg-name="Review Music" tvg-country="US" group-title="Review",Review Music\nhttps://example.org/review.m3u8\n'
-            queued = '#EXTINF:-1 tvg-id="review.music.us" tvg-name="Review Music" tvg-country="US" tvg-content="Music" group-title="New Backups",Review Music\nhttps://example.org/alternate.m3u8\n'
+            queued = '#EXTINF:-1 tvg-id="review.music.us" tvg-name="Review Music" tvg-country="US" tvg-content="Music" group-title="Backup",Review Music\nhttps://example.org/alternate.m3u8\n'
             content = header + review + queued
             baseline.write_text(content, encoding="utf-8")
             playlist.write_text(content, encoding="utf-8")
             with patch.object(intl_validator, "PLAYLIST", playlist):
-                with self.assertRaisesRegex(SystemExit, "no represented International row"):
+                with self.assertRaisesRegex(SystemExit, "New Backup stream has no represented permanent primary identity"):
                     intl_validator.main(["--baseline", str(baseline)])
 
     def test_baseline_validator_accepts_new_backup_for_permanent_movie_primary(self):
@@ -1133,7 +1133,7 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
                                 "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
             primary = '#EXTINF:-1 tvg-id="us.movie.primary" tvg-name="US Movie Primary" tvg-country="US" tvg-content="Movies" group-title="United States",US Movie Primary\nhttps://example.org/primary.m3u8\n'
-            alternate = '#EXTINF:-1 tvg-id="us.movie.primary" tvg-name="US Movie Primary" tvg-country="US" tvg-content="Movies" group-title="New Backups",US Movie Primary\nhttps://example.org/alternate.m3u8\n'
+            alternate = '#EXTINF:-1 tvg-id="us.movie.primary" tvg-name="US Movie Primary" tvg-country="US" tvg-content="Movies" group-title="Backup",US Movie Primary\nhttps://example.org/alternate.m3u8\n'
             baseline.write_text(header + primary, encoding="utf-8")
             playlist.write_text(header + primary + alternate, encoding="utf-8")
             with patch.object(intl_validator, "PLAYLIST", playlist):
@@ -1148,7 +1148,7 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             registry = intl_validator.group_order_policy.load_order()
             header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(),
                                 "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
-            candidate = '#EXTINF:-1 tvg-id="orphan.movie.us" tvg-name="Orphan Movie" tvg-country="US" tvg-content="Movies" group-title="New Backups",Orphan Movie\nhttps://example.org/orphan.m3u8\n'
+            candidate = '#EXTINF:-1 tvg-id="orphan.movie.us" tvg-name="Orphan Movie" tvg-country="US" tvg-content="Movies" group-title="Backup",Orphan Movie\nhttps://example.org/orphan.m3u8\n'
             baseline.write_text(header, encoding="utf-8")
             playlist.write_text(header + candidate, encoding="utf-8")
             with patch.object(intl_validator, "PLAYLIST", playlist):
