@@ -172,7 +172,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
     def test_review_holds_create_group_at_registry_position_when_absent(self):
         lines = [
             "#EXTM3U",
-            '#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Backup"]',
+            '#PLAYLIST-STUDIO-CATEGORIES:["International","Review","Backup"]',
             '#EXTINF:-1 tvg-name="Backup" group-title="Backup",Backup',
             "https://example.org/backup.m3u8",
         ]
@@ -1224,7 +1224,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             registry = ["International", "Review", "Backup"]
             prefix = "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n"
             backup = (
-                '#EXTINF:-1 tvg-id="stargold.in" tvg-name="Star Gold" tvg-country="IN" tvg-content="Movies" group-title="New Backups",Star Gold\n'
+                '#EXTINF:-1 tvg-id="stargold.in" tvg-name="Star Gold" tvg-country="IN" tvg-content="Movies" group-title="Backup",Star Gold\n'
                 "https://example.org/star-gold-new.m3u8\n"
             )
             baseline.write_text(prefix, encoding="utf-8")
@@ -1302,8 +1302,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             report = root / "report.md"
             registry = ["International", "Review", "Backup"]
             prefix = "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n"
-            primary = '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-content="Music" tvg-logo="logos/world-music.svg" group-title="New Channels",World Music\nhttps://example.org/world-music.m3u8\n'
-            alternate = '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-content="Music" tvg-logo="logos/world-music.svg" group-title="New Backups",World Music\nhttps://backup.example.org/world-music.m3u8\n'
+            primary = '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-content="Music" tvg-logo="logos/world-music.svg" group-title="International",World Music\nhttps://example.org/world-music.m3u8\n'
+            alternate = '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-content="Music" tvg-logo="logos/world-music.svg" group-title="Backup",World Music\nhttps://backup.example.org/world-music.m3u8\n'
             playlist.write_text(prefix + primary + alternate, encoding="utf-8")
             baseline.write_text(prefix, encoding="utf-8")
             report.write_text("# Report\n", encoding="utf-8")
