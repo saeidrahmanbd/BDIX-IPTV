@@ -32890,10 +32890,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
       "consecutive_inconclusive": 0,
-      "last_ok_date": "2026-12-14"
+      "last_ok_date": "2026-12-21"
     },
     "8b420bc4c83806f7b2d69bf1473241ad34fdc2a50120f03c9429968b2a2a783e": {
       "name": "Pluto TV Crime Drama CA",
@@ -34503,12 +34503,12 @@
       "tvg_id": "DDKashir.in@SD",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20",
+      "last_ok_date": "2026-12-21",
       "last_failure_date": "2026-12-21",
       "consecutive_inconclusive": 0
     },
@@ -53757,13 +53757,13 @@
       "tvg_id": "OyeMusic.in",
       "country": "IN",
       "original_group": "Indian Music",
-      "auto_review": true,
-      "consecutive_failures": 3,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-21",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-18",
+      "last_ok_date": "2026-12-21",
       "last_failure_date": "2026-12-21"
     },
     "bcb87cf478778b6b758ef14c60d22b04a6dba4742f833d92a7b6d5b32a85aa55": {
