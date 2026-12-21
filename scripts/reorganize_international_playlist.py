@@ -546,16 +546,8 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
         raise SystemExit("International-Playlist.m3u is missing; refusing country-group reconciliation.")
     original = playlist_path.read_text(encoding="utf-8-sig")
     preamble, blocks = parse_playlist(original)
-    # Legacy discovery queues are no longer published categories. Preserve their
-    # streams and metadata, but move them to Review before threshold checks.
-    queue_rows_reviewed = 0
-    for block in blocks:
-        if block and block[0].startswith("#EXTINF:"):
-            current_group = str(attrs(block[0]).get("group-title") or "").strip()
-            if current_group.casefold() in QUEUE_GROUPS:
-                pattern = re.compile(r'(\bgroup-title=")[^"]*(")')
-                block[0] = pattern.sub(lambda match: match.group(1) + "Review" + match.group(2), block[0], count=1)
-                queue_rows_reviewed += 1
+    # Legacy discovery queues are not part of country-threshold reconciliation.
+    # Leave their identity-aware migration to the full reorganization path.
     registry_indices = [
         index for index, line in enumerate(preamble)
         if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")
@@ -608,7 +600,7 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
         code for code, names in identities.items()
         if len(names) >= discovery.COUNTRY_THRESHOLD
     }
-    changes = queue_rows_reviewed
+    changes = 0
     for index, block in enumerate(blocks):
         code = row_codes.get(index)
         if not code or not block or not block[0].startswith("#EXTINF:"):
@@ -696,11 +688,6 @@ def main():
         names_normalized += int(name != str(raw_name or "").strip())
         malformed_options += int(bool(options))
         target, kind, reason = classify(a, name, group, country)
-        # Retired International discovery queues are never primary groups.
-        # Keep their streams intact in Review until identity/stream evidence is
-        # independently confirmed; do not promote queue rows during migration.
-        if group.strip().casefold() in {"new channels", "new backups", "new backup"}:
-            target, reason = "Review", None
         if country not in {"BD", "IN", "PK"} and kind in {"Movies", "Music"}:
             # Preserve evidence-backed genre metadata required by foreign policy validation.
             a["tvg-content"] = kind
