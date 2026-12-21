@@ -37,6 +37,7 @@ SOURCES = [
     "https://epg.lat/files/in.xml.gz",
     "https://www.free-epg.de/api/epg/in.xml.gz",
     "https://www.open-epg.com/files/india.xml.gz",
+    "https://www.open-epg.com/files/pakistan.xml.gz",
     # Provider feeds already consumed by the XMLTV generator; scan their
     # channel catalogues too so active playlist IDs can acquire exact mappings.
     "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml",
