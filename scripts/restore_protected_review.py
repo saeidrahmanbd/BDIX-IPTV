@@ -133,6 +133,7 @@ AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS = {
 }
 
 AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS = {
+    "sindhtv": ("https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8", "Review", "Pakistani"),
     # Reachable streams with verified identities; restore them to their proper groups.
     "shikortvcanada": (
         "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/shikortv.stream/tracks-v1a1/mono.m3u8",
@@ -365,6 +366,25 @@ AUTHORIZED_NEW_CHANNEL_PROMOTIONS = {
     "thejunglebook": ("https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8", "Kids"),
 }
 
+
+# Owner-approved exact New Channels promotions for the 2026-12-21 queue.
+AUTHORIZED_NEW_CHANNEL_PROMOTIONS.update({
+    "b4ubhojpuri": ("https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8", "Indian Entertainment"),
+    "btv": ("http://85.11.189.178:8080/bTV/index.m3u8", "Bangladesh"),
+    "goldmines": ("https://tvsen3.aynaott.com/VamXuQH8/index.m3u8", "Indian Movies"),
+    "indywoodtv": ("https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8", "Indian Entertainment"),
+    "kappatv": ("https://cdn.pishow.tv/ott/live/1123/master.m3u8", "Indian Entertainment"),
+    "malabarchannellive": ("http://cloud.logichost.in:1935/live/malabarnews/index.m3u8", "Indian Entertainment"),
+    "mntvmusic": ("https://mntv.livebox.co.in/musichls/live.m3u8", "Indian Music"),
+    "moviesnow": ("http://27.124.71.27/Movies_Now/index.m3u8", "Indian Movies"),
+    "mtvlocal": ("https://mumbai-edge.smartplaytv.in/MTV/index.m3u8", "Indian Entertainment"),
+    "nagorik": ("https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/3802.ts", "Bangladesh"),
+    "news21bangla": ("http://103.190.133.68:1935/news21live/live/chunklist_w54225199.m3u8", "Bangladesh"),
+    "news21banglatv": ("http://103.190.133.68:1935/news21live/live/playlist.m3u8", "Bangladesh"),
+    "zbcinema": ("https://server.zillarbarta.com/ZBCINEMA/index.m3u8", "Indian Movies"),
+    "zeebangla": ("https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8", "Indian Bangla"),
+})
+
 def authorized_new_channel_promotion_target(info: str, url: str, original_group: str) -> str | None:
     """Authorize this owner-directed one-time New Channels -> primary migration."""
     if original_group.strip() != "New Channels":
@@ -379,6 +399,41 @@ def authorized_new_channel_promotion_target(info: str, url: str, original_group:
     return target_group
 
 
+
+
+# Exact New Channels -> Review quarantines for uncertain, prohibited, or duplicate candidates.
+AUTHORIZED_NEW_CHANNEL_TO_REVIEW_MIGRATIONS = {
+    "30atvclassicmovies": ["https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8"],
+    "californiamusicchannel": ["https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8"],
+    "classiccinema": ["https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8"],
+    "ddkashir": ["https://cdn.pishow.tv/ott/live/16/master.m3u8"],
+    "eettvnot247": ["https://live.streamjo.com/eetlive/eettv.m3u8"],
+    "filmriseclassictv": ["https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/master.m3u8"],
+    "filmrisewesterns": ["https://dz05z8iljgvbe.cloudfront.net/master.m3u8"],
+    "harekrsnamusic": ["https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8"],
+    "kcmusic": ["https://rtmp.bmlive.net/bms/kcmusic/index.m3u8"],
+    "keralatodaytv": ["https://live.skystream.in/live/krlatoday/index.m3u8"],
+    "maverickblackcinema": ["https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8"],
+    "mimusicapopular": ["http://190.60.32.178:8178/play/a07e/index.m3u8"],
+    "movieskpvmld": ["https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8"],
+    "nepal1396p": ["https://d1msejlow1t3l4.cloudfront.net/fta/nepal1/chunks.m3u8"],
+    "nijamtvkb": ["https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8"],
+    "pocketfilms": ["https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/6408f97591ee7861ab0d4839eefdbbee/0.m3u8","https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8"],
+    "ptvsports": ["https://live.msnetworks.net/ptv-sports/master.m3u8"],
+    "publictvfolkmusic": ["https://publictvtelugu.co.in/publictvfolkmusic_2/video.m3u8"],
+    "rvtvfolksongs": ["https://vvsolutions-server14.in/siticablemovies_31/video.m3u8"],
+    "tharunmovies": ["https://streaming.livebox.co.in/Tharunmovieshls/live.m3u8"],
+    "theq": ["https://tvsen6.aynaott.com/3PjZZahm/index.m3u8"],
+    "thikanatv": ["https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8","https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8","https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/thikanatv.stream/tracks-v1a1/mono.m3u8"],
+    "tlc": ["http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/36.ts"],
+    "zbcartoon": ["https://server.zillarbarta.com/zbcatun/video.m3u8"],
+}
+
+def is_authorized_new_channel_to_review_migration(info: str, url: str, original_group: str) -> bool:
+    if original_group.strip() != "New Channels" or group_of(info) != "Review":
+        return False
+    expected_urls = AUTHORIZED_NEW_CHANNEL_TO_REVIEW_MIGRATIONS.get(normalize_name(display_name(info)), [])
+    return any(stream_url_key(url) == stream_url_key(expected) for expected in expected_urls)
 
 # Exact owner-approved 2026-12-10 New Backups -> Backup migrations.
 AUTHORIZED_NEW_BACKUP_TO_BACKUP_MIGRATIONS = {
