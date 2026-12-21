@@ -1,6 +1,6 @@
 name: IPTV Playlist Update
 run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recovery' || github.workflow }}
-# IPTV-Playlist.m3u is owner-curated: existing rows are immutable; only metadata/logo/EPG repairs and new manual-queue rows are allowed.
+# IPTV-Playlist.m3u is owner-curated: structural changes are blocked except exact owner-authorized Backup replacements that pass live stream, identity and local-logo checks.
 # A queued run always reconciles against latest main; only changed workflow/guard code blocks execution.
 # Rebuild all playlist-owned audit, gate, stream-health, logo and dashboard snapshots.
 # Playlist-only maintenance. EPG generation/validation is owned by Refresh IPTV EPG.
