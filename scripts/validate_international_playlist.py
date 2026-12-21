@@ -220,6 +220,9 @@ def main(argv=None):
         if current is not None:
             baseline_blocks.append(current)
         baseline_pairs = Counter(tuple(block) for block in baseline_blocks)
+        baseline_queue_urls = Counter(normalized_stream_url(block_url(block)) for block in baseline_blocks
+            if (attrs(block[0]).get("group-title") or "").strip().casefold() in {"new channels", "new backups", "new backup"}
+            and block_url(block))
         # Legacy queue rows may be reclassified, but their URLs must survive.
         legacy_queue_groups = {"new channels", "new backups", "new backup"}
         protected_baseline = [block for block in baseline_blocks
@@ -271,6 +274,11 @@ def main(argv=None):
         if new_pair_counts[pair] > 0:
             new_pair_counts[pair] -= 1
             is_new = False
+        elif baseline_queue_urls and block_url(block):
+            migrated_url = normalized_stream_url(block_url(block))
+            if baseline_queue_urls[migrated_url] > 0:
+                baseline_queue_urls[migrated_url] -= 1
+                is_new = False
         info = block[0]
         a = attrs(info)
         name = (a.get("tvg-name") or info.rsplit(",", 1)[-1]).strip()
