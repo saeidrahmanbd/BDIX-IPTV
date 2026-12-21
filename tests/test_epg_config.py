@@ -700,6 +700,10 @@ class EpgConfigTests(unittest.TestCase):
             {"PK"},
         )
         self.assertEqual(
+            generate_epg.source_country_codes("https://www.open-epg.com/files/pakistan.xml.gz"),
+            {"PK"},
+        )
+        self.assertEqual(
             generate_epg.source_country_codes("https://free-epg.de/api/epg/cn.xml.gz"),
             {"CN"},
         )
