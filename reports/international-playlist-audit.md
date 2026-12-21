@@ -58,7 +58,7 @@
 - Indian Movies: 74
 - Indian Music: 64
 - Indonesia: 6
-- International: 87
+- International: 92
 - Iran: 21
 - Iraq: 7
 - Italy: 34
@@ -88,7 +88,7 @@
 - Uzbekistan: 5
 - Venezuela: 7
 - Vietnam: 11
-- Review: 1293
+- Review: 1288
 - Backup: 470
 - Adult: 392
 - Fashion TV: 1
