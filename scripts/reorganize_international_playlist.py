@@ -604,7 +604,7 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
         if block and block[0].startswith("#EXTINF:"):
             current_group = str(attrs(block[0]).get("group-title") or "").strip()
             if current_group.casefold() in QUEUE_GROUPS:
-                pattern = re.compile(r'(\\bgroup-title=")[^"]*(")')
+                pattern = re.compile(r'(\bgroup-title=")[^"]*(")')
                 if not pattern.search(block[0]):
                     raise SystemExit("Cannot safely quarantine a legacy International discovery queue row without group-title.")
                 block[0] = pattern.sub(lambda match: match.group(1) + "Review" + match.group(2), block[0], count=1)
