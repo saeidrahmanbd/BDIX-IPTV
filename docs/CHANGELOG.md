@@ -7,36 +7,27 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-12-21 — `IPTV-Playlist.m3u`
 
-- New channel identities: **4**
+- New channel identities: **0**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **4 / 0**
+- Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **1**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
-
-Added channel identities (up to 10):
-- Nick Bangla
-- WOW Kidz Tamil
-- WOW Kidz Hindi
-- WOW Kidz Telugu
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-21 — `International-Playlist.m3u`
 
-- New channel identities: **4**
+- New channel identities: **1**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **5 / 0**
+- Stream URLs added / removed: **1 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **1**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- BTV HD
-- News 21 Bangla
-- Steelbird Music
-- MNTV Music (1080p)
+- Kerala Today TV
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
