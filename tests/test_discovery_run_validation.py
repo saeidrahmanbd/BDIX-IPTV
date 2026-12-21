@@ -1576,7 +1576,9 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         self.assertIn("needs.daily_guard.outputs.should_run == 'true'", maintenance)
         self.assertNotIn("github.event_name == 'push' && github.actor != 'github-actions[bot]'", maintenance)
         self.assertIn("python -c 'import hashlib,json,os", maintenance)
-        self.assertIn("github.event_name != 'push'", maintenance)
+        # Maintenance now accepts merge pushes only when the Bangladesh-date daily guard passes.
+        self.assertIn("needs.daily_guard.outputs.should_run == 'true'", maintenance)
+        self.assertNotIn("github.event_name != 'push'", maintenance)
         # New Channel Discovery has no push trigger; the writer is scheduled or manual.
         self.assertNotIn("  push:", iptv_workflow)
         self.assertIn("github.event_name != 'push'", international_workflow)
