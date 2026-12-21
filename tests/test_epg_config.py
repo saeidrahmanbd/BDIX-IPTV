@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import generate_epg
+import epg_source_registry
 import epg_coverage
 import epg_source_cache
 import official_epg_sources
@@ -20,6 +21,8 @@ GEN = (ROOT / "scripts" / "generate_epg.py").read_text(encoding="utf-8")
 
 
 def literal(src, name):
+    if name == "SOURCES":
+        return list(epg_source_registry.SOURCES)
     for node in ast.walk(ast.parse(src)):
         if isinstance(node, ast.Assign) and any(getattr(t, "id", None) == name for t in node.targets):
             return ast.literal_eval(node.value)
