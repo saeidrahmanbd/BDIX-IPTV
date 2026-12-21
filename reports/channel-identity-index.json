@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T08:34:07+00:00",
+  "generated": "2026-12-21T00:20:15+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -7923,8 +7923,8 @@
         "New Backups",
         "Review"
       ],
-      "streams": 8,
-      "primary": 5,
+      "streams": 9,
+      "primary": 6,
       "backup": 3
     },
     "goldmines.movies.2": {
@@ -9698,18 +9698,16 @@
     },
     "mahapunjabi": {
       "names": [
-        "Maha Punjabi",
-        "Maha Punjabi (576p)"
+        "Maha Punjabi"
       ],
       "ids": [
         "mahapunjabi.in@sd"
       ],
       "groups": [
-        "Indian Entertainment",
-        "New Backups"
+        "Indian Entertainment"
       ],
-      "streams": 2,
-      "primary": 2,
+      "streams": 1,
+      "primary": 1,
       "backup": 0
     },
     "mahuaplay": {
@@ -11214,6 +11212,20 @@
       ],
       "groups": [
         "Indian Movies"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "news21bangla": {
+      "names": [
+        "News 21 Bangla"
+      ],
+      "ids": [
+        "news21bangla.bd"
+      ],
+      "groups": [
+        "New Channels"
       ],
       "streams": 1,
       "primary": 1,
@@ -14630,6 +14642,7 @@
         "Star Movies HD (1080p)"
       ],
       "ids": [
+        "starmovies.in",
         "starmovies.in@hd",
         "starmovies.in@sd"
       ],
@@ -14638,8 +14651,8 @@
         "New Backups",
         "Review"
       ],
-      "streams": 13,
-      "primary": 13,
+      "streams": 14,
+      "primary": 14,
       "backup": 0
     },
     "starmoviesselect": {
@@ -15628,13 +15641,15 @@
         "Time Television"
       ],
       "ids": [
+        "timetelevision.bd",
         "timetelevision.us"
       ],
       "groups": [
-        "Bangladesh"
+        "Bangladesh",
+        "New Backups"
       ],
-      "streams": 1,
-      "primary": 1,
+      "streams": 2,
+      "primary": 2,
       "backup": 0
     },
     "tinypop": {

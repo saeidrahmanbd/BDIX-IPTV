@@ -1,27 +1,27 @@
 # IPTV Playlist Audit
-Generated: **2026-12-20T08:31:29.837500+00:00**
-Source playlist SHA-256: **36dd9083efa37c0ea04bf1e1e7bbd8a038677ad54190f3fcca66196485bf9c63**
+Generated: **2026-12-21T00:17:52.061985+00:00**
+Source playlist SHA-256: **97a5b80bcbeec4398c7d1dd697d1093c8125d105948ff56ce5d1b51bb60575cc**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **2111**
-- Unique channel IDs: **1294**
-- IDs with multiple streams: **365**
+- Playlist entries: **2114**
+- Unique channel IDs: **1297**
+- IDs with multiple streams: **364**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **2**
 - Cross-queue same-ID name variants (review): **27**
-- Cross-queue normalized-name/different-ID groups (review): **65**
+- Cross-queue normalized-name/different-ID groups (review): **67**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **19**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **3**
 - Missing logos in review queues (review only): **35**
 - External logo references (review only): **0**
-- Logo references checked: **2111**
+- Logo references checked: **2114**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **8**
 - Primary channel-number collisions: **0**
@@ -145,6 +145,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same normalized name: Star Gold HD (1080p) [stargold.in@hd] (Review); Star Gold HD [stargoldhd] (Indian Movies)
 - Same normalized name: Star Gold Select [stargoldselect.in] (Indian Movies); Star Gold Select (576p) [stargoldselect.in@sd] (Review)
 - Same normalized name: Star Jalsha [starjalsha.in@hd] (Backup); Star Jalsha [starjalsha.in@hd] (Indian Bangla); Star Jalsha [starjalsha.in@hd] (Review); Star Jalsha (576p) [starjalsha.in@sd] (Review)
+- Same normalized name: Star Movies [starmovies.in] (New Backups); Star Movies [starmovies.in@hd] (International); Star Movies [starmovies.in@hd] (Review)
 - Same normalized name: Star Plus [starplus.in] (Backup); Star Plus [starplus.in] (Indian Entertainment); Star Plus [starplus.in@hd] (Review)
 - Same normalized name: Star Pravah [starpravah.in@hd] (Indian Entertainment); Star Pravah (576p) [starpravah.in@sd] (Review)
 - Same normalized name: Star Utsav Movies [starutsavmovies] (Indian Movies); Star Utsav Movies (576p) [starutsavmovies.in@sd] (Review)
@@ -152,6 +153,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Same normalized name: Steelbird Music [steelbirdmusic.in] (New Backups); Steelbird Music [steelbirdmusic.in@sd] (Indian Music)
 - Same normalized name: Thanthi One [thanthione.in] (Indian Entertainment); Thanthi One (576p) [thanthione.in@sd] (Review)
 - Same normalized name: The Movie Club +2 [themovieclub.in] (New Backups); The Movie Club +2 [themovieclub.in@plus2] (Indian Movies)
+- Same normalized name: Time Television [timetelevision.bd] (New Backups); Time Television [timetelevision.us] (Bangladesh)
 - Same normalized name: Wah Punjabi [wahpunjabi.in] (Indian Music); Wah Punjabi (576p) [wahpunjabi.in@sd] (Review)
 - Same normalized name: &xplor HD (1080p) [andxplorhd.in@hd] (Review); &xplor HD (1080p) [andxplorhd.in@sd] (Review)
 - Same normalized name: YRF Music [yrfmusic.in] (Backup); YRF Music [yrfmusic.in] (Indian Music); YRF Music (1080p) [yrfmusic.in@sd] (Review)
@@ -861,13 +863,14 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Global TV — Backup — https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
 - Global TV — Backup — https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
 - Global TV — Review — https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8
-### goldmines.in@sd (8 streams)
+### goldmines.in@sd (9 streams)
 - Goldmines — Indian Movies — https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
 - Goldmines — Backup — https://cdn.pishow.tv/ott/live/1459/master.m3u8
 - Goldmines — Backup — https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
 - Goldmines — Backup — https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
 - Goldmines (576p) — New Backups — http://103.175.73.12:8080/live/53/53_0.m3u8
 - Goldmines (576p) — New Backups — https://fta.ektv.in/live/53/53_0.m3u8
+- Goldmines — New Backups — https://tvsen6.aynaott.com/hKrngve2/index.m3u8
 - Goldmines — Review — https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
 - Goldmines (576p) — Review — https://trs1.aynaott.com/Goldmines/index.m3u8
 ### goldmines2.in@sd (3 streams)
@@ -1006,9 +1009,6 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### mahamovie.in@sd (2 streams)
 - Maha Movie — Indian Movies — https://cdn.pishow.tv/ott/live/10007/master.m3u8
 - Maha Movie — Backup — https://fta.ektv.in/live/48/48_0.m3u8
-### mahapunjabi.in@sd (2 streams)
-- Maha Punjabi — Indian Entertainment — https://cdn.pishow.tv/ott/live/1521/master.m3u8
-- Maha Punjabi (576p) — New Backups — https://fta.ektv.in/live/640/master.m3u8
 ### makkahtv.sa (2 streams)
 - Makkah TV — Religious — https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
 - Makkah TV — Backup — https://media2.streambrothers.com:1936/8122/8122/chunklist_w1247854077.m3u8
@@ -1791,7 +1791,7 @@ The exact token=scn query marker is a static route selector, not a per-user auth
 
 ## Logo Integrity
 
-- Healthy/local references: **2073**
+- Healthy/local references: **2076**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair

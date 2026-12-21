@@ -1,7 +1,7 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-20T08:34:07+00:00**
-IPTV-Playlist.m3u SHA-256: **36dd9083efa37c0ea04bf1e1e7bbd8a038677ad54190f3fcca66196485bf9c63**
+Generated: **2026-12-21T00:20:15+00:00**
+IPTV-Playlist.m3u SHA-256: **97a5b80bcbeec4398c7d1dd697d1093c8125d105948ff56ce5d1b51bb60575cc**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
@@ -318,6 +318,7 @@ These streams are not automatically removed. URL credentials, user information a
 | Colors Kannada Cinema (576p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1632.m3u8` |
 | J Movie (576p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/417.m3u8` |
 | Nagorik HD | New Channels | credential-bearing route pattern (values redacted) | `https://rgkkw.live/live/REDACTED/REDACTED/3802.ts` |
+| News 21 Bangla | New Channels | credential-bearing route pattern (values redacted) | `http://103.190.133.68:1935/news21live/live/chunklist_w54225199.m3u8` |
 | Filamchi Bhojpuri (1080p) | New Channels | credential-bearing route pattern (values redacted) | `https://epiconvh.akamaized.net/live/filamchi/master.m3u8` |
 | Flowers TV (576p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/634.m3u8` |
 | Janapriyam TV (480p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1455.m3u8` |
@@ -344,7 +345,6 @@ These streams are not automatically removed. URL credentials, user information a
 | Goldmines Bollywood (576p) | New Backups | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/52/52_0.m3u8` |
 | Insync (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/160/master.m3u8` |
 | Isai Aruvi (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://ptuf.ridsys.in/riptv/live/KALAIGNAR_ISAI_ARUVI/index.m3u8` |
-| Maha Punjabi (576p) | New Backups | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/640/master.m3u8` |
 | Pasand TV (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/708/master.m3u8` |
 | Pear TV (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/695/master.m3u8` |
 | Zee Action (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/270/master.m3u8` |

@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-20T08:31:31+00:00**
-Source playlist SHA-256: **36dd9083efa37c0ea04bf1e1e7bbd8a038677ad54190f3fcca66196485bf9c63**
+Generated: **2026-12-21T00:17:54+00:00**
+Source playlist SHA-256: **97a5b80bcbeec4398c7d1dd697d1093c8125d105948ff56ce5d1b51bb60575cc**
 
 Status: **PASS**
 
-- Current entries: **2111**
+- Current entries: **2114**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,8 +27,8 @@ Status: **PASS**
 - Orphan Backup entries: **0**
 - Active rows with incomplete required metadata: **2**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **412**
-- Raw resolution/geoblock name tags: **329**
+- Entries missing tvg-language: **414**
+- Raw resolution/geoblock name tags: **328**
 - Missing logos in active groups: **2**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **36**
 - External logo URLs: **0**
@@ -58,8 +58,8 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 ## Warnings / Manual Review
 
 - active entries with incomplete identity/country/logo metadata: 2
-- entries missing tvg-language: 412
-- raw resolution/geoblock tags in channel names: 329
+- entries missing tvg-language: 414
+- raw resolution/geoblock tags in channel names: 328
 - missing logos: 2
 - New queue candidates pending owner review: 46
 
@@ -182,7 +182,6 @@ None.
 - **Goldmines Bollywood (576p)** — New Backups
 - **Insync (576p)** — New Backups
 - **Isai Aruvi (576p)** — New Backups
-- **Maha Punjabi (576p)** — New Backups
 - **Movies Now HD (1080p)** — New Backups
 - **Movies Now + (1080p)** — New Backups
 - **Movies Now HD (1080p)** — New Backups

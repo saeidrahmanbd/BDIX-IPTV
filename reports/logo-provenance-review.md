@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-20T08:34:14+00:00**
+Generated: **2026-12-21T00:20:27+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **36dd9083efa37c0ea04bf1e1e7bbd8a038677ad54190f3fcca66196485bf9c63**
-- International-Playlist.m3u SHA-256: **c9e9ea038ce14c90ba442387fd58a4399e0826b892b6ff1f6d6241686010abc0**
+- IPTV-Playlist.m3u SHA-256: **97a5b80bcbeec4398c7d1dd697d1093c8125d105948ff56ce5d1b51bb60575cc**
+- International-Playlist.m3u SHA-256: **20b8a0688cd887b11d204b1ad8263962fe666c7cf7d38ab0730b371b33e97a08**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 144 | 0 | 1967 |
-| International-Playlist.m3u | 0 | 993 | 0 | 3183 |
+| IPTV-Playlist.m3u | 0 | 144 | 0 | 1970 |
+| International-Playlist.m3u | 0 | 994 | 0 | 3177 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **5150**
+- Logos needing attribution review: **5147**
 - Unofficial fallback logos: **0**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 5150 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 5147 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -207,6 +207,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | mtv.png | MTV (1080p) | MTV.in@SD |
 | my-tv.png | My TV | MyTV.bd |
 | my-tv.png | MY TV | deshitv.bd |
+| news-21-bangla-tv.png | News 21 Bangla | News21Bangla.bd |
+| news-21-bangla-tv.png | News 21 Bangla TV | News21BanglaTV.bd@SD |
 | news-24.png | News 24 HD | 8 |
 | news-24.png | News 24 | News24.bd |
 | nickelodeon-9bff2e9298cee7d7f2d6.png | Nickelodeon Arabia | custom.nickelodeonarabia |
@@ -257,6 +259,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | star-maa-movies.png | Star Maa Movies, Star Maa Movies (576p) | StarMaaMovies.in@SD |
 | star-maa.png | Star Maa HD (1080p) | StarMaa.in@HD |
 | star-maa.png | Star Maa, Star Maa (576p) | StarMaa.in@SD |
+| star-movies-2087bb49.png | Star Movies | StarMovies.in |
+| star-movies-2087bb49.png | Star Movies HD (1080p) | StarMovies.in@HD |
 | star-pravah.png | Star Pravah, Star Pravah HD (1080p) | StarPravah.in@HD |
 | star-pravah.png | Star Pravah (576p) | StarPravah.in@SD |
 | star-utsav-movies.png | Star Utsav Movies | StarUtsavMovies |
@@ -276,6 +280,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | ten-sports-pakistan-34682c032cf2dc5d12e9.png | Ten Sports Pakistan | TenSportsPakistan.pk@SD |
 | thanthi-one.png | Thanthi One | ThanthiOne.in |
 | thanthi-one.png | Thanthi One (576p) | ThanthiOne.in@SD |
+| time-television.png | Time Television | TimeTelevision.us |
+| time-television.png | Time Television | timetelevision.bd |
 | tnt-sports-1.png | TNT Sports 1 | 019de785-3a0f-7a8d-aa40-1bc1d60c9817 |
 | tnt-sports-1.png | TNT Sports Premium | custom.tntsportspremium |
 | verified-star-gold-hd-1080p-f2178a885b.png | Star Gold HD (1080p) | StarGold.in@HD |
