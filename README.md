@@ -73,9 +73,9 @@ Automatically generated from the current playlist files and latest published rep
 |---|---:|
 | Channel IDs audited | 986 |
 | IDs with EPG mapping | 529/986 (53.7%) |
-| IDs with current/future programmes | 476/986 (48.3%) |
+| IDs with current/future programmes | 480/986 (48.7%) |
 | Local logo coverage | 98.2% |
-| Streams health-tested | 2,114 |
+| Streams health-tested | 2114 |
 | Stream health failures | 607 |
 | Pre-publish quality gate | PASS |
 | EPG publish freshness | PASS |
