@@ -309,7 +309,7 @@ def main(argv=None):
             if not discovery.safe_url(stream_for_policy):
                 raise SystemExit(f"New International discovery row has an unsafe or tokenized URL: {name!r}.")
             if group_key in {"new channels", "new backups", "new backup"}:
-                raise SystemExit(f"Obsolete International discovery queue remains after migration: {group!r} ({name}).")
+                raise SystemExit(f"Obsolete International discovery queue group remains after migration: {group!r} ({name}).")
             target, reason, code = new_discovery_policy_result(a, name)
             if target is None:
                 raise SystemExit(f"New International discovery row violates country/genre policy: {name!r} ({reason or 'not eligible'}).")
