@@ -53,6 +53,39 @@ Free M3U/M3U8 playlists for compatible IPTV players, featuring channels from Ban
 | ⬇️ **Get it** | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 
 <!-- REPOSITORY_STATS:START -->
+<a id="repository-snapshot"></a>
+## 📊 Live Repository Snapshot
+
+Automatically generated from the current playlist files and latest published reports. Playlist totals count M3U stream rows; primary entries exclude the four maintenance queues.
+
+| Metric | Master Playlist | International Playlist |
+|---|---:|---:|
+| Playlist entries / stream rows | 1,610 | 4,187 |
+| Primary entries (excluding queues) | 985 | 2,340 |
+| Backup | 481 | 501 |
+| Review | 144 | 1,199 |
+| New Channels | 0 | 126 |
+| New Backups | 0 | 21 |
+
+### Master Playlist EPG & quality snapshot
+
+| Metric | Latest reported value |
+|---|---:|
+| Channel IDs audited | 986 |
+| IDs with EPG mapping | 529/986 (53.7%) |
+| IDs with current/future source schedules | 480/986 (48.7%) |
+| Local logo coverage | 99.4% |
+| Streams health-tested | 1610 |
+| Stream health failures | 134 |
+| Pre-publish quality gate | PASS |
+| EPG publish freshness | PASS |
+| EPG report generated | 21 Dec 2026, 03:07 UTC |
+| EPG freshness checked | 21 Dec 2026, 03:07 UTC |
+| Update report generated | 21 Dec 2026, 06:36 UTC |
+
+[Update Report](reports/Update%20Report.md) · [EPG Coverage & Mapping](reports/epg-coverage.md) · [EPG Publish Freshness](reports/epg-publish-freshness.md) · [Stream Health](reports/stream-health.md)
+
+> Statistics are snapshots, not uptime guarantees. Stream availability can change at any time. EPG mapping means a source mapping exists; programme coverage means current/future schedule data was found. Neither guarantees that every player displays a guide.
 <!-- REPOSITORY_STATS:END -->
 <a id="repository-snapshot"></a>
 
