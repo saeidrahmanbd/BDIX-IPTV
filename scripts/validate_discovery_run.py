@@ -627,7 +627,7 @@ def probe_mode(playlist, report, baseline, mode):
                 update_lines[e["start"]] = discovery.set_attr(e["extinf"], "group-title", "Review")
                 counts["inconclusive new International candidates quarantined in Review"] += 1
                 details.append(
-                    f"- Quarantined inconclusive International candidate {e['name']} in Review — {reason}."
+                    f"- quarantined in Review: inconclusive International candidate {e['name']} — {reason}."
                 )
                 continue
             if e["group"].casefold() == "adult":
