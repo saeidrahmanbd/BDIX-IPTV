@@ -294,6 +294,11 @@ PRESERVE_HD_SUFFIX_NAMES = {
     "btv hd",
     "nagorik hd",
     "movies now hd",
+    "zee bangla hd",
+    "star gold hd",
+    "asianet hd",
+    "etv cinema hd",
+    "t sports hd",
     "&pictures hd",
     "&xplor hd",
     "sony max hd",
@@ -325,7 +330,7 @@ def clean(s):
  # resolution tag from the normalizer and causes the publication gate to fail.
  s=re.sub(r"\s*\[(?:geo[\s-]?blocked)\]\s*$","",s,flags=re.I)
  s=re.sub(r"\s*\(\s*(?:\d{3,4}p|\d{3,4}i|UHD|FHD|HD\+?|SD)\s*\)\s*$","",s,flags=re.I)
- s=re.sub(r"\s+(?:\d{3,4}p|\d{3,4}i|4k(?:\s+hdr)?)\s*$","",s,flags=re.I)
+ s=re.sub(r"\s+(?:\d{3,4}p|\d{3,4}i|4k(?:\s+hdr)?|uhd|fhd|hd\+?|sd)\s*$","",s,flags=re.I)
  return s.strip()
 CASE={"ATN BANGLA UK":"ATN Bangla UK","SUN BANGLA":"Sun Bangla","Ekhone TV":"Ekhon TV","EKHONE TV":"Ekhon TV","Ekattor Tv":"Ekattor TV","Sony MAX":"Sony Max","Sony AATH":"Sony Aath","Sony Entertainment Television":"Sony Entertainment TV","Love nature":"Love Nature","Jtv Classic":"JTV Classic",
   "JTV BANGLA": "JTV Bangla",
