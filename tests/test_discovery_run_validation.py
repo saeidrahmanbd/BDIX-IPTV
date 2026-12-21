@@ -10,7 +10,7 @@ from discover_bd_in_new_queues import parse as parse_bd_playlist
 
 def canonical_iptv_header():
     import iptv_group_order
-    return "#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(iptv_group_order.load_order()) + "\\n"
+    return "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(iptv_group_order.load_order()) + "\n"
 
 
 class DiscoveryRunValidationTests(unittest.TestCase):
