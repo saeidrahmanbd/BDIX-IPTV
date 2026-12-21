@@ -395,7 +395,8 @@ def main(argv=None):
         if threshold_issues:
             raise SystemExit("Country-group threshold policy failed: " + " | ".join(threshold_issues))
 
-    group_order_policy.validate_order(registry, groups_seen)
+    if not args.metadata_only:
+        group_order_policy.validate_order(registry, groups_seen)
 
     print(
         f"International structure OK: {len(blocks)} entries, 0 duplicate URLs, "
