@@ -371,7 +371,7 @@ def verify(playlist: Path, state: Path):
                     failures.append(f"Existing channel number changed for {new['name']}.")
             elif not old_number and new_number:
                 valid_promotion_number = (
-                    (backup_promotion or new_channel_promotion or new_backup_primary_promotion)
+                    (backup_promotion or review_promotion or new_channel_promotion or new_backup_primary_promotion)
                     and new_number.isdigit() and int(new_number) > 0
                 )
                 # Existing primary rows are owner-curated: a blank channel number is
