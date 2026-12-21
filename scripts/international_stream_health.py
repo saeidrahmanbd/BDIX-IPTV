@@ -410,6 +410,10 @@ def render_playlist(preamble, blocks):
     # these rows safely, so preserve their complete metadata and stream URL but
     # quarantine them in Review for the dedicated reorganization workflow.
     legacy_queues = {"new channels", "new backups", "new backup"}
+    # Remove obsolete queue labels from the published category registry as well
+    # as remapping their rows; otherwise the group-order merger still rejects
+    # the legacy categories even though no row uses them anymore.
+    registry = [g for g in registry if str(g).strip().casefold() not in legacy_queues]
     for block in blocks:
         if group_of(block[0]).strip().casefold() in legacy_queues:
             block[0] = set_group(block[0], REVIEW)
