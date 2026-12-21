@@ -199,7 +199,7 @@ class MainUsesCorroborationContractTests(unittest.TestCase):
         text = (ROOT / "scripts" / "discover_bd_in_new_queues.py").read_text(encoding="utf-8")
         self.assertIn("url_index = url_identity_index(", text)
         self.assertIn("record = with_url_corroboration(a, name, url, url_index)", text)
-        self.assertIn("normalized, reason = evaluate(source_country, record, name, url)", text)
+        self.assertIn("normalized, reason = evaluate(source_country, record, name, url, strict_country_provenance=True)", text)
 
 
 if __name__ == "__main__":
