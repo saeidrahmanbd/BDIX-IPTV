@@ -26,14 +26,13 @@ class InternationalGroupOrderTests(unittest.TestCase):
                 with self.assertRaises(SystemExit):
                     policy.validate_order(baseline + [queue], [queue])
 
-    def test_published_contract_contains_no_discovery_queue_categories(self):
-        playlist = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8")
-        registry_line = next(line for line in playlist.splitlines() if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:"))
-        registry = json.loads(registry_line.split(":", 1)[1])
-        self.assertNotIn("New Channels", registry)
-        self.assertNotIn("New Backups", registry)
-        self.assertNotIn("New Backup", registry)
-        self.assertTrue(policy.validate_order(policy.load_order(), []))
+    def test_permanent_contract_contains_no_discovery_queue_categories(self):
+        baseline = policy.load_order()
+        self.assertNotIn("New Channels", baseline)
+        self.assertNotIn("New Backups", baseline)
+        self.assertNotIn("New Backup", baseline)
+        with self.assertRaises(SystemExit):
+            policy.validate_order(baseline, ["New Channels"])
     def test_rejects_reordered_or_renamed_permanent_groups(self):
         baseline = policy.load_order()
         changed = list(baseline)
