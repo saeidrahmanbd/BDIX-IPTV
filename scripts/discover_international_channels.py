@@ -1,3 +1,4 @@
+# Owner-approved production migration trigger: [manual-international-discovery] 2026-12-21.
 #!/usr/bin/env python3
 """Discover verified International candidates into manual-review queues.
 
