@@ -997,7 +997,15 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
             continue
         if is_discovery_queue:
             queue_country = channel_country(a)
-            reason = prohibited_channel(a, name, queue_country, discovery=True, iptv_discovery=True)
+            queue_id_countries = {
+                code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
+                if (code := id_country(value))
+            }
+            reason = None
+            if queue_country in {"BD", "IN", "PK"} and queue_country not in queue_id_countries:
+                reason = "country claim has no country-coded ID or fresh independent source corroboration"
+            if not reason:
+                reason = prohibited_channel(a, name, queue_country, discovery=True, iptv_discovery=True)
             if not reason and queue_country not in {"BD", "IN", "PK"}:
                 reason = "country is unknown or outside Bangladesh/India/Pakistan"
             if not reason and queue_country in {"IN", "PK"}:
