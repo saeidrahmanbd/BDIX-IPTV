@@ -231,7 +231,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "International-Playlist.m3u"
             baseline = root / "before.m3u"
             report = root / "report.md"
-            prefix = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Backup"]\n'
+            prefix = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["International","Review","Backup"]\n'
             candidate = (
                 '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" '
                 'tvg-country="US" tvg-content="Music" group-title="International",World Music\n'
