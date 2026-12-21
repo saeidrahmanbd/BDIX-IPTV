@@ -18,7 +18,7 @@ def assignments(path):
         for target in node.targets:
             if isinstance(target, ast.Name) and target.id in {"SOURCES", "EPG_ALIASES", "EPG_LOCKS"}:
                 found[target.id] = node.value
-    return found
+    return found, tree
 
 
 def literal(node, label):
@@ -28,13 +28,24 @@ def literal(node, label):
         raise SystemExit(f"ERROR: {label} must be a literal configuration: {exc}")
 
 
-def imports_canonical_registry(path):
-    tree = ast.parse(path.read_text(encoding="utf-8"), filename=str(path))
+def imports_canonical_registry(tree):
     return any(
         isinstance(node, ast.ImportFrom)
         and node.module == "epg_source_registry"
         and any(alias.name == "SOURCES" and alias.asname == "CANONICAL_SOURCES" for alias in node.names)
         for node in ast.walk(tree)
+    )
+
+
+def uses_canonical_sources(node):
+    return (
+        isinstance(node, ast.Call)
+        and isinstance(node.func, ast.Name)
+        and node.func.id == "list"
+        and len(node.args) == 1
+        and isinstance(node.args[0], ast.Name)
+        and node.args[0].id == "CANONICAL_SOURCES"
+        and not node.keywords
     )
 
 
@@ -48,18 +59,31 @@ def duplicate_dict_keys(node, label):
 
 
 def main():
-    coverage = assignments(COVERAGE)
-    registry = assignments(REGISTRY)
+    coverage, coverage_tree = assignments(COVERAGE)
+    generator, generator_tree = assignments(GENERATOR)
+    registry, _ = assignments(REGISTRY)
     if "SOURCES" not in registry:
         raise SystemExit("ERROR: canonical SOURCES is missing from epg_source_registry.py")
-    if not imports_canonical_registry(COVERAGE) or not imports_canonical_registry(GENERATOR):
-        raise SystemExit("ERROR: EPG coverage and generator must import the canonical source registry")
 
     canonical_sources = literal(registry["SOURCES"], "canonical SOURCES")
     if not isinstance(canonical_sources, (tuple, list)) or not canonical_sources:
         raise SystemExit("ERROR: canonical SOURCES must be a non-empty tuple/list")
+    if not all(isinstance(source, str) and source.strip() for source in canonical_sources):
+        raise SystemExit("ERROR: canonical SOURCES must contain non-empty strings")
     if len(canonical_sources) != len(set(canonical_sources)):
         raise SystemExit("ERROR: duplicate URLs in epg_source_registry.py SOURCES")
+
+    for label, values, tree in (
+        ("coverage", coverage, coverage_tree),
+        ("generator", generator, generator_tree),
+    ):
+        if "SOURCES" not in values:
+            raise SystemExit(f"ERROR: SOURCES is missing from {label} script")
+        if not imports_canonical_registry(tree) or not uses_canonical_sources(values["SOURCES"]):
+            raise SystemExit(
+                f"ERROR: {label} SOURCES must reference list(CANONICAL_SOURCES) "
+                "from epg_source_registry"
+            )
 
     for name in ("EPG_ALIASES", "EPG_LOCKS"):
         if name not in coverage:
