@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-21T09:46:00+00:00**
-IPTV-Playlist.m3u SHA-256: **e712ee671e6050c913edf9fdb18a3aa50c33d5ff238df856e3c8c935e45fad45**
+Generated: **2026-12-21T10:26:15+00:00**
+IPTV-Playlist.m3u SHA-256: **0df8e1d66ec411e8fa6529d378ed11e9a4011fa8b77130e8fd6ba8925b87b640**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -22,14 +22,14 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1608 |
-| Reachable | 1446 |
-| Failed this check | 162 |
+| Streams tested | 1590 |
+| Reachable | 1431 |
+| Failed this check | 159 |
 | Persistent failures (3+ consecutive) | 92 |
 
 ### Persistent failures
 
-- **Sindh TV** — Pakistani — consecutive failed days: **3** — HTTP 404
+- **Oye Music** — New Channels — consecutive failed days: **3** — 206
 - **8XM** — Review — consecutive failed days: **22** — HTTP 404
 - **A Sports** — Review — consecutive failed days: **4** — HTTP 404
 - **A Sports** — Review — consecutive failed days: **13** — HTTP 404
@@ -104,7 +104,6 @@ Generated from the current playlist and latest available stream-health report. C
 - **Nexus TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Nexus TV** — Review — consecutive failed days: **4** — HTTP 404
 - **Only Music** — Review — consecutive failed days: **3** — HTTP 404
-- **Oye Music** — Review — consecutive failed days: **3** — 206
 - **PTV Sports** — Review — consecutive failed days: **4** — HTTP 404
 - **PTV Sports** — Review — consecutive failed days: **8** — HTTP 404
 - **PTV Sports** — Review — consecutive failed days: **8** — HTTP 404
@@ -112,6 +111,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **RTV** — Review — consecutive failed days: **13** — HTTP 404
 - **Real Madrid TV** — Review — consecutive failed days: **11** — HTTP 404
 - **SA TV** — Review — consecutive failed days: **13** — HTTP 404
+- **Sindh TV** — Review — consecutive failed days: **3** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **4** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Star Sports 2** — Review — consecutive failed days: **13** — HTTP 404
@@ -158,8 +158,8 @@ Expiry is classified only when a numeric Unix timestamp is explicitly present (i
 | Wah Punjabi | Indian Music | yuppnimrestreammum.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | Colors Super | Indian Entertainment | d1rc86nwwc9fag.cloudfront.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | Zee Kannada | Indian Entertainment | yuppnimresmum.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
-| WOW Kidz Tamil | Review | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | WOW Kidz Hindi | Review | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
+| WOW Kidz Tamil | Review | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 | WOW Kidz Telugu | Review | yuppparoriglin.akamaized.net | hdnts | FUTURE | 2028-03-05T19:51:28+00:00 |
 
 ## Static Route Selector Parameters
@@ -177,8 +177,8 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | Channel | Group | Host | Redacted path |
 |---|---|---|---|
 | Independent TV | Bangladesh | premiumtvs.space | /live/[REDACTED]/[REDACTED]/423.ts |
-| Somoy TV | Bangladesh | rgkkw.live | /live/[REDACTED]/[REDACTED]/422.ts |
 | Nagorik HD | Bangladesh | rgkkw.live | /live/[REDACTED]/[REDACTED]/3802.ts |
+| Somoy TV | Bangladesh | rgkkw.live | /live/[REDACTED]/[REDACTED]/422.ts |
 | Colors Bangla | Indian Bangla | premiumtvs.space:80 | /live/[REDACTED]/[REDACTED]/98882.ts |
 | BEIN SPORTS 4 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78381.ts |
 | BEIN SPORTS 5 | Sports | foxbleu-cdn.com | /live/[REDACTED]/[REDACTED]/78382.ts |
@@ -196,11 +196,11 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | Nexus TV | Backup | premiumtvs.space | /live/[REDACTED]/[REDACTED]/411.ts |
 | Sony Entertainment | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/144.ts |
 | Sony Max | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/151.ts |
+| T Sports | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/130714.ts |
 | Zee Action | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/967.ts |
 | Zee Anmol | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/203.ts |
-| T Sports | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/130714.ts |
-| Zee Bangla | Review | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
-| TLC | Review | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/36.ts |
+| TLC | New Channels | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/36.ts |
+| Zee Bangla | New Channels | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
 
 ## Proxy / Worker-Host Routes
 
