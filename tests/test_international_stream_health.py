@@ -48,6 +48,20 @@ class InternationalStreamHealthTests(unittest.TestCase):
         )
         self.assertIn(f"International-Playlist.m3u SHA-256: **{digest}**", report)
 
+    def test_discovery_queue_provenance_survives_health_render_for_full_organizer(self):
+        import json
+        baseline = health.international_policy.group_order_policy.load_order()
+        preamble = ["#EXTM3U", "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(baseline)]
+        _, blocks = health.parse(row(name="Candidate Movie", group="New Channels"))
+        output = health.render_playlist(preamble, blocks)
+        info = next(line for line in output.splitlines() if line.startswith("#EXTINF:"))
+        self.assertIn('group-title="Review"', info)
+        self.assertIn('x-original-group="New Channels"', info)
+        self.assertNotIn("New Channels", next(
+            line for line in output.splitlines()
+            if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")
+        ))
+
     def test_new_country_group_is_appended_after_permanent_registry(self):
         import json
         baseline = health.international_policy.group_order_policy.load_order()
