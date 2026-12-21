@@ -405,14 +405,9 @@ def render_playlist(preamble, blocks):
     if REVIEW not in registry:
         pos = next((i for i, g in enumerate(registry) if g == "Backup"), len(registry))
         registry.insert(pos, REVIEW)
-    # Legacy discovery queues are no longer valid published groups. The
-    # health workflow does not have enough discovery-policy context to promote
-    # these rows safely, so preserve their complete metadata and stream URL but
-    # quarantine them in Review for the dedicated reorganization workflow.
+    # Legacy queues are preserved as Review holds until a full policy-aware
+    # reorganization pass can classify them. Health automation must never promote.
     legacy_queues = {"new channels", "new backups", "new backup"}
-    # Remove obsolete queue labels from the published category registry as well
-    # as remapping their rows; otherwise the group-order merger still rejects
-    # the legacy categories even though no row uses them anymore.
     registry = [g for g in registry if str(g).strip().casefold() not in legacy_queues]
     for block in blocks:
         if group_of(block[0]).strip().casefold() in legacy_queues:
