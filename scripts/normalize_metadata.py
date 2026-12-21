@@ -291,6 +291,9 @@ def norm(s):
 # These owner-curated channel brands intentionally include a trailing HD suffix.
 # Keep this explicit: generic source-resolution suffixes may still be normalized.
 PRESERVE_HD_SUFFIX_NAMES = {
+    "btv hd",
+    "nagorik hd",
+    "movies now hd",
     "&pictures hd",
     "&xplor hd",
     "sony max hd",
