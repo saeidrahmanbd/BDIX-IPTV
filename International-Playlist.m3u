@@ -2077,6 +2077,8 @@ https://5caf24a595d94.streamlock.net:1937/8028/8028/playlist.m3u8
 https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
 #EXTINF:-1 tvg-id="ZICOTV.rs@SD" tvg-language="sqi" channel-id="ZICOTV.rs@SD" tvg-logo="logos/zico-tv-cfebb586da.png" tvg-country="RS" tvg-content="Music" group-title="International" tvg-name="ZICO TV",ZICO TV
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
+#EXTINF:-1 tvg-id="RadioItaliaTV.it@SD" tvg-name="Radio Italia TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/radio-italia-tv.png" tvg-chno="751" channel-id="RadioItaliaTV.it@SD" tvg-country="IT" tvg-language="ita" group-title="International",Radio Italia TV
+https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/stream03/streamPlaylist.m3u8
 #EXTINF:-1 tvg-id="247BoxTV.ir" channel-id="247BoxTV.ir" tvg-language="fas" tvg-logo="logos/247-box-tv-35f4cc5ed3.png" tvg-country="IR" group-title="Iran" tvg-name="247 Box TV",247 Box TV
 https://hls.247box.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AFNTV.ir@SD" tvg-language="fas" channel-id="AFNTV.ir@SD" tvg-logo="logos/afn-tv.png" tvg-country="IR" tvg-content="Music" group-title="Iran" tvg-name="AFN TV",AFN TV
