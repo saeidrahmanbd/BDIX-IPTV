@@ -1294,6 +1294,8 @@ https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8?hdnts=st%3D17836
 https://live.skystream.in/live/kasaragodvsn/index.m3u8
 #EXTINF:-1 tvg-id="KaumudyTV.in@SD" tvg-language="hin" channel-id="KaumudyTV.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kaumudy-tv.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Kaumudy TV",Kaumudy TV
 https://oqgdrkxby4rm-hls-live.5centscdn.com/kaumudytv/live.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="KeralaTodayTV.in@SD" tvg-name="Kerala Today TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kerala-today-tv-ea3bd412028baff3c097.png" tvg-chno="1021" channel-id="KeralaTodayTV.in@SD" tvg-country="IN" tvg-language="mal" group-title="Indian Entertainment",Kerala Today TV
+https://live.skystream.in/live/krlatoday/index.m3u8
 #EXTINF:-1 tvg-id="KeralaVision.in@SD" tvg-language="mal" channel-id="KeralaVision.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kerala-vision.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Kerala Vision",Kerala Vision
 https://cdn.pishow.tv/ott/live/243/master.m3u8
 #EXTINF:-1 tvg-id="MadhimugamTV.in" channel-id="MadhimugamTV.in" tvg-language="tam" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/madhimugam-tv-576p-80c57e3e48.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Madhimugam TV",Madhimugam TV
