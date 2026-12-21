@@ -54,6 +54,7 @@ Free M3U/M3U8 playlists for compatible IPTV players, featuring channels from Ban
 
 <!-- REPOSITORY_STATS:START -->
 <a id="repository-snapshot"></a>
+<!-- REPOSITORY_STATS:END -->
 
 ## 🔗 Direct playlist URLs
 
