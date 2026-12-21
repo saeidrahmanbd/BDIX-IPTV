@@ -229,7 +229,7 @@ The M3U/M3U8 playlists work with many IPTV applications and media players. Menu 
 ## 🗓️ Shared XMLTV EPG
 
 > [!NOTE]
-> A public XMLTV programme guide is available for the **Master Playlist**. As of 18 December 2026, the guide contains matching channel IDs for **535 of 999 primary channels (53.6%)**. A matching ID does not guarantee that current programme schedules are available for every channel.
+> A public XMLTV programme guide is available for the **Master Playlist**. The latest generated coverage report (21 December 2026) records **529 of 986 active Master Playlist channel IDs mapped (53.7%)**; **476 IDs (48.3%)** had usable current/future programme data in the published guide at report time. A matching ID does not guarantee that current programme schedules are available for every channel. See the [latest EPG coverage report](reports/epg-coverage.md) for the detailed breakdown.
 
 <div align="center">
 <img src="assets/epg-timeline.svg" alt="Illustrative XMLTV program guide preview; program titles are examples, not live schedules" width="100%">
@@ -245,7 +245,7 @@ The M3U/M3U8 playlists work with many IPTV applications and media players. Menu 
 ## 🛠️ Playlist Studio 5.1
 
 <div align="center">
-<a href="https://github.com/saeidrahmanbd/BDIX-IPTV/releases/tag/v5.1"><img src="assets/Playlist-Studio-5.1.JPG" alt="Playlist Studio 5.1 Windows application" width="78%"></a>
+<a href="https://github.com/saeidrahmanbd/Playlist-Studio/releases/tag/v5.1"><img src="assets/Playlist-Studio-5.1.JPG" alt="Playlist Studio 5.1 Windows application" width="78%"></a>
 </div>
 
 A Windows companion for playlist editing, XMLTV management, stream diagnostics, Xtream/Stalker imports and playback.
