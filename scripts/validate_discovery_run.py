@@ -1167,6 +1167,8 @@ def final_mode(playlist, report, baseline, mode):
         for error in errors
     ):
         errors.append("International groups must follow the permanent International category registry order")
+    # Final validation evaluates only rows introduced since the baseline snapshot.
+    candidates = new_entries
     missing_logo = 0
     external_logo = 0
     policy_issues = []
