@@ -213,10 +213,13 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         workflow = WORKFLOW.read_text(encoding="utf-8")
         attempt = workflow.split("for attempt in 1 2 3 4 5", 1)[1]
         normalizer = "python scripts/iptv_group_order.py --normalize"
+        cleanup = "python scripts/cleanup_discovery_queues.py IPTV-Playlist.m3u"
         protection_snapshot = "python scripts/protect_main_playlist.py snapshot IPTV-Playlist.m3u"
         self.assertIn(normalizer, attempt)
-        self.assertLess(attempt.index(normalizer), attempt.index(protection_snapshot))
-        self.assertLess(attempt.index(normalizer), attempt.index("python scripts/maintenance_helpers.py snapshot-playlist"))
+        self.assertIn(cleanup, attempt)
+        self.assertLess(attempt.index(normalizer), attempt.index(cleanup))
+        self.assertLess(attempt.index(cleanup), attempt.index(protection_snapshot))
+        self.assertLess(attempt.index(cleanup), attempt.index("python scripts/maintenance_helpers.py snapshot-playlist"))
 
 
     def test_maintenance_writer_lock_is_job_scoped_not_workflow_scoped(self):
