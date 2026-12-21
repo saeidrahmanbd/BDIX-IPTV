@@ -420,13 +420,13 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
 
     def test_new_backups_are_not_subject_to_discovery_country_or_genre_filter(self):
         playlist = (
-            '#EXTM3U\\n'
+            '#EXTM3U\n'
             '#EXTINF:-1 tvg-id="SonySportsTen1.in" tvg-country="IN" group-title="New Channels",'
-            'Sony Sports Ten 1\\n'
-            'https://example.invalid/sony-sports-new.m3u8\\n'
+            'Sony Sports Ten 1\n'
+            'https://example.invalid/sony-sports-new.m3u8\n'
             '#EXTINF:-1 tvg-id="SonySportsTen1.in" tvg-country="IN" group-title="New Backups",'
-            'Sony Sports Ten 1 Alternate\\n'
-            'https://example.invalid/sony-sports-backup.m3u8\\n'
+            'Sony Sports Ten 1 Alternate\n'
+            'https://example.invalid/sony-sports-backup.m3u8\n'
         )
         filtered, removed = purge_forbidden_existing_queue_rows(playlist)
         self.assertEqual(removed, ["Sony Sports Ten 1"])
