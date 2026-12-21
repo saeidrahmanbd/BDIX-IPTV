@@ -427,9 +427,11 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "https://example.org/t-sports.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
-        self.assertEqual(set(removed), {"Sony Sports Ten 1", "Kabaddi 24x7"})
+        self.assertEqual(removed, ["Sony Sports Ten 1"])
         self.assertNotIn("Sony Sports Ten 1", filtered)
-        self.assertNotIn("Kabaddi 24x7", filtered)
+        # New Backups are alternates for existing identities, so Indian sports
+        # and other genres are not filtered by the new-channel discovery rule.
+        self.assertIn("Kabaddi 24x7", filtered)
         self.assertIn("T Sports", filtered)
     def test_existing_queue_roles_are_normalized_by_channel_identity(self):
         text = (
@@ -642,12 +644,16 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
         self.assertEqual(set(removed), {
-            "TV 100", "R Plus", "Disha TV", "VTU", "DD Kisan (1080p)",
+            "TV 100", "R Plus", "DD Kisan (1080p)",
             "Gyandarshan (720p)", "Kite Victers (720p)", "Shiksha TV (720p)",
-            "Vyas Channel (576p)", "Safari TV (576p)", "Sony Yay!",
-            "Nick Jr. (India) (576p)", "Discovery Channel (India) HD (1080p)",
-            "History TV18 HD (1080p)",
+            "Vyas Channel (576p)",
         })
+        # New Backups are existing-channel alternatives, even when their
+        # country/genre would be ineligible for a fresh discovery.
+        for retained in ("Sony Yay!", "Disha TV", "VTU", "Nick Jr. (India) (576p)",
+                         "Discovery Channel (India) HD (1080p)", "History TV18 HD (1080p)",
+                         "Safari TV (576p)"):
+            self.assertIn(retained, filtered)
         self.assertIn("Channel 24", filtered)
     def test_iptv_evaluate_does_not_let_an_india_feed_label_make_a_us_channel_eligible(self):
         attrs = {"tvg-country": "US", "tvg-id": "VyasChannel.us", "group-title": "General"}
