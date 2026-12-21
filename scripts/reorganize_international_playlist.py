@@ -704,7 +704,7 @@ def main():
         if country not in {"BD", "IN", "PK"} and kind in {"Movies", "Music"}:
             # Preserve evidence-backed genre metadata required by foreign policy validation.
             a["tvg-content"] = kind
-        is_protected = group.casefold() in PROTECTED_GROUPS
+        is_protected = source_group.casefold() in PROTECTED_GROUPS
         if reason and is_protected:
             preserved[reason] += 1
             target, kind, reason = "Backup", infer_kind(name, group, a), None
@@ -723,7 +723,7 @@ def main():
             "group": target, "original_group": source_group, "country": country, "kind": kind, "content_kind": kind,
             "url": url, "options": options, "extras": extras, "keep_logo": local_logo_ref,
             "was_backup": source_group.casefold() in BACKUP_GROUPS or is_protected,
-            "was_review": group.casefold() == "review",
+            "was_review": group.casefold() == "review" and not a.get("x-original-group"),
             "was_protected": is_protected,
             "identity": (a.get("tvg-id") or a.get("channel-id") or channel_key(name)).strip().casefold(),
         })
