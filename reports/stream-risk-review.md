@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-21T00:20:15+00:00**
-IPTV-Playlist.m3u SHA-256: **97a5b80bcbeec4398c7d1dd697d1093c8125d105948ff56ce5d1b51bb60575cc**
+Generated: **2026-12-21T02:25:25+00:00**
+IPTV-Playlist.m3u SHA-256: **c99537cf2368b789530e8e45a4b27a5b0deae261ad0161fdc3eb25d4ae059523**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 2114 |
-| Reachable | 1506 |
-| Failed this check | 608 |
+| Reachable | 1487 |
+| Failed this check | 627 |
 | Persistent failures (3+ consecutive) | 105 |
 
 ### Persistent failures
@@ -62,7 +62,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **CC NET** — Review — consecutive failed days: **13** — HTTP 404
 - **CCV** — Review — consecutive failed days: **14** — HTTP 404
 - **CNN** — Review — consecutive failed days: **13** — HTTP 404
-- **Captain (576p)** — Review — consecutive failed days: **3** — HTTP 404
+- **Captain (576p)** — Review — consecutive failed days: **3** — Timeout
 - **Channel 24** — Review — consecutive failed days: **13** — HTTP 404
 - **Channel I** — Review — consecutive failed days: **4** — HTTP 404
 - **Channel I** — Review — consecutive failed days: **13** — HTTP 404
@@ -112,11 +112,11 @@ Generated from the current playlist and latest available stream-health report. C
 - **News 24** — Review — consecutive failed days: **4** — HTTP 404
 - **Nexus TV** — Review — consecutive failed days: **13** — HTTP 404
 - **Nexus TV** — Review — consecutive failed days: **4** — HTTP 404
-- **Only Music** — Review — consecutive failed days: **3** — HTTP 404
+- **Only Music** — Review — consecutive failed days: **3** — Timeout
 - **PTV Sports** — Review — consecutive failed days: **4** — HTTP 404
 - **PTV Sports** — Review — consecutive failed days: **8** — HTTP 404
 - **PTV Sports** — Review — consecutive failed days: **8** — HTTP 404
-- **Public Music (576p)** — Review — consecutive failed days: **3** — HTTP 404
+- **Public Music (576p)** — Review — consecutive failed days: **3** — Timeout
 - **RTV** — Review — consecutive failed days: **4** — HTTP 404
 - **RTV** — Review — consecutive failed days: **13** — HTTP 404
 - **Real Madrid TV** — Review — consecutive failed days: **11** — HTTP 404
@@ -128,7 +128,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **T Sports** — Review — consecutive failed days: **4** — HTTP 404
 - **T Sports** — Review — consecutive failed days: **13** — HTTP 404
 - **Thanima** — Review — consecutive failed days: **17** — HTTP 404
-- **Thanthi One (576p)** — Review — consecutive failed days: **3** — HTTP 404
+- **Thanthi One (576p)** — Review — consecutive failed days: **3** — Timeout
 - **Untold Stories of the E R** — Review — consecutive failed days: **14** — HTTP 404
 - **Zee Bangla** — Review — consecutive failed days: **13** — HTTP 404
 - **Zee Bangla** — Review — consecutive failed days: **23** — HTTP 404
