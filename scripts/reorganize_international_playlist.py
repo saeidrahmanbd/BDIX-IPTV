@@ -656,7 +656,8 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
         "country_group_threshold_reconciliation": "PASS",
         "rows_reassigned": changes,
         "qualifying_countries": sorted(qualifying),
-        "protected_queues_untouched": True,
+        "legacy_queues_quarantined": True,
+        "protected_backup_review_adult_rows_preserved": True,
     }, ensure_ascii=False))
     return changes
 
