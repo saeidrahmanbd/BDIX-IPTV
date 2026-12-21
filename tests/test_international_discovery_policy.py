@@ -41,7 +41,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertNotIn("Adult", summary)
         self.assertIn("only clearly identified Movies and Music", summary)
         self.assertNotIn("accept all genres", summary)
-        self.assertIn("verified alternate streams for represented identities enter New Backups", summary)
+        self.assertIn("verified alternate streams for represented identities enter Backup", summary)
 
     def test_bd_in_pk_do_not_receive_non_movie_music_discovery_exemptions(self):
         cases = [
@@ -110,7 +110,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 self.assertIsNone(canonical)
                 self.assertIn("non-primary/holding", reason)
         target, _, reason = discovery.classify_discovery_identity({"tvg-id": "first.time.us"}, "First Time", all_index, primary_index)
-        self.assertEqual(target, "New Channels")
+        self.assertEqual(target, "permanent group")
         self.assertIsNone(reason)
 
     def test_infer_genre_recognizes_indian_and_international_movie_music_group_titles(self):
@@ -126,7 +126,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         all_index = discovery.existing_primary_index(blocks)
         primary_index = discovery.existing_primary_group_index(blocks)
         target, canonical, reason = discovery.classify_discovery_identity({"tvg-id": "primary.music.us"}, "Primary Music", all_index, primary_index)
-        self.assertEqual(target, "New Backups")
+        self.assertEqual(target, "Backup")
         self.assertEqual(canonical["tvg-name"], "Primary Music")
         self.assertIsNone(reason)
 
@@ -141,7 +141,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertIsNone(canonical)
         self.assertIn("non-Movies/Music", reason)
 
-    def test_ctv_and_busuioc_are_classified_as_music_and_queued_as_new_channels(self):
+    def test_ctv_and_busuioc_are_classified_as_music_for_permanent_placement(self):
         cases = [
             ("CTV (India)", "IN", "CTV.in"),
             ("Busuioc TV", "MD", "BusuiocTV.md"),
@@ -152,8 +152,8 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 target, reason, verified = discovery.discovery_eligibility(attrs, name)
                 self.assertEqual((target, reason, verified), ("International Music", None, country))
                 self.assertEqual(discovery.infer_genre(attrs, name), "Music")
-                self.assertEqual(discovery.discovery_queue_target(False), "New Channels")
-                self.assertEqual(discovery.discovery_queue_target(True), "New Backups")
+                self.assertEqual(discovery.discovery_queue_target(False), "permanent group")
+                self.assertEqual(discovery.discovery_queue_target(True), "Backup")
     def test_health_validation_preserves_legacy_non_movie_rows_but_rejects_new_ones(self):
         import json
         with tempfile.TemporaryDirectory() as tmp:
@@ -328,11 +328,12 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
 
     def test_discovery_workflow_is_append_only_and_validates_before_commit(self):
         workflow = Path(".github/workflows/international-channel-discovery.yml").read_text(encoding="utf-8")
-        self.assertNotIn("reorganize_international_playlist.py", workflow)
-        discovery = workflow.index("python scripts/discover_international_channels.py")
+        reorganize = workflow.index("python scripts/reorganize_international_playlist.py")
+        discovery_step = workflow.index("python scripts/discover_international_channels.py")
         validation = workflow.index("python scripts/validate_international_playlist.py --baseline")
         protected_check = workflow.index("python scripts/verify_international_protected.py verify")
-        self.assertLess(discovery, validation)
+        self.assertLess(discovery_step, reorganize)
+        self.assertLess(reorganize, validation)
         self.assertLess(validation, protected_check)
         lines = workflow.splitlines()
         commit_index = next(i for i, line in enumerate(lines) if line.strip() == "- name: Commit discovery changes")
