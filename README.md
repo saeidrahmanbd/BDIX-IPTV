@@ -53,6 +53,7 @@ Free M3U/M3U8 playlists for compatible IPTV players, featuring channels from Ban
 | ⬇️ **Get it** | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 
 <!-- REPOSITORY_STATS:START -->
+<!-- REPOSITORY_STATS:END -->
 <a id="repository-snapshot"></a>
 
 ## 🔗 Direct playlist URLs
