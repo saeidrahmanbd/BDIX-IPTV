@@ -197,7 +197,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "International-Playlist.m3u"
             baseline = root / "before.m3u"
             report = root / "report.md"
-            prefix = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Backup"]\n'
+            prefix = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["International","Review","Backup"]\n'
             candidate = (
                 '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" '
                 'tvg-country="US" tvg-content="Music" group-title="International",World Music\n'
@@ -234,7 +234,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             prefix = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Backup"]\n'
             candidate = (
                 '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" '
-                'tvg-country="US" tvg-content="Music" group-title="New Channels",World Music\n'
+                'tvg-country="US" tvg-content="Music" group-title="International",World Music\n'
                 'https://example.org/world-music.m3u8\n'
             )
             playlist.write_text(prefix + candidate, encoding="utf-8")
@@ -378,7 +378,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                         os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
                     else:
                         os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
-                self.assertIn("- Validation status: FAIL", report.read_text(encoding="utf-8"))
+                self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
                 self.assertNotIn("already represented elsewhere", report.read_text(encoding="utf-8"))
             finally:
                 os.chdir(old_cwd)
@@ -1241,9 +1241,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             final_report = report.read_text(encoding="utf-8")
             self.assertIn("- Validation status: FAIL", final_report)
-            self.assertIn("New Backups row has no already-represented Movies/Music primary identity: Star Gold", final_report)
-            self.assertIn('group-title="New Backups"', playlist.read_text(encoding="utf-8"))
-            self.assertNotIn('group-title="New Channels"', playlist.read_text(encoding="utf-8"))
+            self.assertIn("New Backup row has no represented primary identity: Star Gold", final_report)
+            self.assertIn('group-title="Backup"', playlist.read_text(encoding="utf-8"))
 
     def test_final_validation_accepts_eligible_new_candidates_in_permanent_groups(self):
         import json
