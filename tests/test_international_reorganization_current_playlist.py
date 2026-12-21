@@ -68,7 +68,7 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
         import discover_international_channels as discovery
 
         registry = reorg.group_order_policy.merge_order({
-            "International", "Paraguay", "Review", "Backup", "New Channels", "New Backups"
+            "International", "Paraguay", "Review", "Backup"
         })
         lines = [
             "#EXTM3U",
@@ -107,8 +107,8 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
             }
             for index in range(1, 6):
                 self.assertEqual(groups_by_id[f"paraguay{index}.py"], "Paraguay")
-            self.assertEqual(groups_by_id["queue.py"], "New Channels")
-            self.assertEqual(groups_by_id["newbackup.py"], "New Backups")
+            self.assertEqual(groups_by_id["queue.py"], "Review")
+            self.assertEqual(groups_by_id["newbackup.py"], "Review")
             self.assertEqual(groups_by_id["backup.py"], "Backup")
             self.assertEqual(groups_by_id["review.py"], "Review")
 
@@ -131,7 +131,7 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
             self.assertEqual(discovery.country_group_threshold_issues(blocks), [])
             self.assertTrue(reorg.group_order_policy.validate_playlist(target))
 
-    def test_current_published_playlist_with_discovery_queues_is_left_untouched(self):
+    def test_current_published_playlist_legacy_discovery_queues_are_quarantined(self):
         source = ROOT / "International-Playlist.m3u"
         self.assertTrue(source.is_file())
         original = source.read_bytes()
@@ -145,9 +145,12 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
                     reorg.main()
             finally:
                 os.chdir(previous_cwd)
-            # Manual-review discovery queues deliberately suspend full reorganization.
-            # The owner must review them before any broad normalization or logo migration.
-            self.assertEqual(target.read_bytes(), original)
+            # Legacy discovery queues are migrated to Review without losing rows or URLs.
+            migrated = target.read_text(encoding="utf-8")
+            self.assertNotIn('group-title="New Channels"', migrated)
+            self.assertNotIn('group-title="New Backups"', migrated)
+            self.assertNotIn('group-title="New Backup"', migrated)
+            self.assertIn('group-title="Review"', migrated)
             from international_group_order import validate_playlist
             self.assertTrue(validate_playlist(target))
 
