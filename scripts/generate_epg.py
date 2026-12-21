@@ -336,6 +336,8 @@ def source_country_codes(source):
         filename = Path(path).name
         if filename.startswith("india."):
             code = "IN"
+        elif filename.startswith("pakistan."):
+            code = "PK"
         elif filename.startswith("unitedkingdom."):
             code = "GB"
     elif host == "raw.githubusercontent.com" and "/jasonramg/iptv-epg/main/epg/" in path:

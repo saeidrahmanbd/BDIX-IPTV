@@ -1,7 +1,7 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-21T06:36:23+00:00**
-IPTV-Playlist.m3u SHA-256: **d35a826cfcdb134da0d710113f41af35136bfb02abf6496970c5fd420f678e4b**
+Generated: **2026-12-21T07:24:34+00:00**
+IPTV-Playlist.m3u SHA-256: **fff1f0aa87fbf4b19f4deea2e34c814a99c09b396c8d0607673a894782b714c7**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
@@ -311,23 +311,23 @@ These streams are not automatically removed. URL credentials, user information a
 | YRF Music | Backup | credential-bearing route pattern (values redacted) | `https://vidaa.kableone.com/hls/live/REDACTED/REDACTED/1.m3u8` |
 | Zee Action | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/967.ts` |
 | Zee Anmol | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/203.ts` |
-| 7S Music (576p) | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/771/master.m3u8` |
-| All Time Movies (576p) | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/54/54_0.m3u8` |
-| Asianet Middle East (576p) | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/697/master.m3u8` |
-| B4U Movies (576p) | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/43/43_0.m3u8` |
-| Epic Bharat (576p) | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/471/master.m3u8` |
-| Goldmines (576p) | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/53/53_0.m3u8` |
-| Goldmines (576p) | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/53/53_0.m3u8` |
-| Goldmines 2 (576p) | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/46/46_0.m3u8` |
-| Goldmines Bollywood (576p) | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/52/52_0.m3u8` |
+| 7S Music | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/771/master.m3u8` |
+| All Time Movies | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/54/54_0.m3u8` |
+| Asianet Middle East | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/697/master.m3u8` |
+| B4U Movies | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/43/43_0.m3u8` |
+| Epic Bharat | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/471/master.m3u8` |
+| Goldmines | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/53/53_0.m3u8` |
+| Goldmines | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/53/53_0.m3u8` |
+| Goldmines 2 | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/46/46_0.m3u8` |
+| Goldmines Bollywood | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/52/52_0.m3u8` |
 | Goldmines Movies | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/51/51_0.m3u8` |
-| Insync (576p) | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/160/master.m3u8` |
-| Pasand TV (576p) | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/708/master.m3u8` |
-| Pear TV (576p) | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/695/master.m3u8` |
-| PTC Music (576p) | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1501/master.m3u8` |
-| Public Movies (576p) | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/239/master.m3u8` |
+| Insync | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/160/master.m3u8` |
+| Pasand TV | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/708/master.m3u8` |
+| Pear TV | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/695/master.m3u8` |
+| PTC Music | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1501/master.m3u8` |
+| Public Movies | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/239/master.m3u8` |
 | T Sports HD | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live/live/REDACTED/REDACTED/130714.ts` |
-| Zee Action (576p) | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/270/master.m3u8` |
+| Zee Action | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/270/master.m3u8` |
 | B4U Bhojpuri | Review | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/174/master.m3u8` |
 | Zee Bangla | Review | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/98881.ts` |
 | TLC | Review | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/36.ts` |

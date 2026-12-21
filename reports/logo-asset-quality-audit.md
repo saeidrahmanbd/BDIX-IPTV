@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-21T06:44:56+00:00**
+Generated: **2026-12-21T07:23:45+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **d35a826cfcdb134da0d710113f41af35136bfb02abf6496970c5fd420f678e4b**
+- IPTV-Playlist.m3u SHA-256: **fff1f0aa87fbf4b19f4deea2e34c814a99c09b396c8d0607673a894782b714c7**
 - International-Playlist.m3u SHA-256: **db372d29e3b372dbd2fe07ec1c3e37f0d56d481fde53684af721dae3a3d43e2e**
 
 ## Summary
 
-- Safe repairs applied this run: **0**
+- Safe repairs applied this run: **0 (read-only mode)**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **176**
 - Exact-byte duplicate asset clusters: **790**
-- Playlist references whose asset stem differs from the normalized channel name: **2134**
+- Playlist references whose asset stem differs from the normalized channel name: **2111**
 - Unreferenced image assets immediately inside logos/: **1089** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -1087,7 +1087,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Prime TV | ten-tv-prime.png | Indian Bangla |
 | IPTV-Playlist.m3u | Sananda TV | sananda-tv-af0df4f34c.png | Indian Bangla |
 | IPTV-Playlist.m3u | Tara TV | tara-tv.png | Indian Bangla |
-| IPTV-Playlist.m3u | Zee Bangla HD (1080p) | zee-bangla.png | Indian Bangla |
 | IPTV-Playlist.m3u | Baiscope TV | baiscope-tv.png | Indian Movies |
 | IPTV-Playlist.m3u | Bollygold | nh-bollygold-dbedeff9.png | Indian Movies |
 | IPTV-Playlist.m3u | Bollywood Classic | bollywood-classic-hd.png | Indian Movies |
@@ -1101,7 +1100,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Thalaa TV | thalaa-tv.png | Indian Movies |
 | IPTV-Playlist.m3u | Tolly TV | tolly-tv.png | Indian Movies |
 | IPTV-Playlist.m3u | Vision (India) | vision.png | Indian Movies |
-| IPTV-Playlist.m3u | Movies Now HD (576p) | movies-now.png | Indian Movies |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Indian Music |
 | IPTV-Playlist.m3u | Aaryaa TV | aaryaa-tv.png | Indian Music |
 | IPTV-Playlist.m3u | Channel Y | channel-y-6ae6f1983c5d70e277de.png | Indian Music |
@@ -1353,6 +1351,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Crime Scene TV | crime-scene-tv.png | Documentaries |
 | IPTV-Playlist.m3u | Discovery | discovery-channel-82927394a8.png | Documentaries |
 | IPTV-Playlist.m3u | DocuBay TV | docubay-tv.png | Documentaries |
+| IPTV-Playlist.m3u | Heritage+ | heritage-plus.svg | Documentaries |
 | IPTV-Playlist.m3u | History TV18 Hindi | history-tv18.png | Documentaries |
 | IPTV-Playlist.m3u | Investigation Discovery | id-investigation-discovery-810c402cdf75a057dfe1.png | Documentaries |
 | IPTV-Playlist.m3u | Law & Crime | law-and-crime-f698aa08fe.png | Documentaries |
@@ -1586,42 +1585,20 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
-| IPTV-Playlist.m3u | 7S Music (576p) | 7s-music.png | Backup |
-| IPTV-Playlist.m3u | All Time Movies (576p) | all-time-movies.png | Backup |
-| IPTV-Playlist.m3u | Asianet Cinema (576p) | asianet-cinema-c13fe4ba5aedabe1fb3b.png | Backup |
-| IPTV-Playlist.m3u | Asianet HD (720p) | asianet-576p.png | Backup |
-| IPTV-Playlist.m3u | Asianet Middle East (576p) | asianet-middle-east-576p.png | Backup |
-| IPTV-Playlist.m3u | B4U Movies (576p) | b4u-movies.png | Backup |
-| IPTV-Playlist.m3u | B4U Music (576p) | b4u-music.png | Backup |
-| IPTV-Playlist.m3u | Dhoom Music (576p) | dhoom-music-576p-ba62bd030a.png | Backup |
-| IPTV-Playlist.m3u | Duronto TV (1080p) | duronto-tv-2b3c7dd202.png | Backup |
-| IPTV-Playlist.m3u | Epic Bharat (576p) | epic-bharat.png | Backup |
-| IPTV-Playlist.m3u | ETV Cinema HD (1080p) | etv-cinema-d51a1139909f2fa18eff.png | Backup |
-| IPTV-Playlist.m3u | ETV Cinema HD (1080p) | etv-cinema-d51a1139909f2fa18eff.png | Backup |
-| IPTV-Playlist.m3u | ETV Music (1080p) | etv-music.png | Backup |
-| IPTV-Playlist.m3u | ETV Music (1080p) | etv-music.png | Backup |
-| IPTV-Playlist.m3u | Goldmines (576p) | goldmines.png | Backup |
-| IPTV-Playlist.m3u | Goldmines (576p) | goldmines.png | Backup |
-| IPTV-Playlist.m3u | Goldmines 2 (576p) | goldmines-2.png | Backup |
-| IPTV-Playlist.m3u | Goldmines Bollywood (576p) | goldmines-bollywood.png | Backup |
-| IPTV-Playlist.m3u | Insync (576p) | insync.png | Backup |
-| IPTV-Playlist.m3u | Pasand TV (576p) | pasand-tv.png | Backup |
-| IPTV-Playlist.m3u | Pear TV (576p) | pear-tv.png | Backup |
-| IPTV-Playlist.m3u | PTC Music (576p) | ptc-music.png | Backup |
-| IPTV-Playlist.m3u | Public Movies (576p) | public-movies.png | Backup |
-| IPTV-Playlist.m3u | Sana TV (576p) [Not 24/7] | sana-tv.png | Backup |
-| IPTV-Playlist.m3u | Shemaroo Josh (720p) | shemaroo-josh.png | Backup |
-| IPTV-Playlist.m3u | Shubh Cinema TV (576p) | shubh-cinema-tv.png | Backup |
+| IPTV-Playlist.m3u | Duronto TV | duronto-tv-2b3c7dd202.png | Backup |
+| IPTV-Playlist.m3u | Pasand TV | pasand-tv.png | Backup |
+| IPTV-Playlist.m3u | Pear TV | pear-tv.png | Backup |
+| IPTV-Playlist.m3u | Sana TV [Not 24/7] | sana-tv.png | Backup |
+| IPTV-Playlist.m3u | Shubh Cinema TV | shubh-cinema-tv.png | Backup |
 | IPTV-Playlist.m3u | SportOutdoor.tv | sportoutdoor-tv-4702f178a0894458ed7e.png | Backup |
 | IPTV-Playlist.m3u | The Movie Club +2 | the-movie-club-plus-2-ff1bcbf7e8253e8e950b.png | Backup |
-| IPTV-Playlist.m3u | Zee Action (576p) | zee-action.png | Backup |
 | IPTV-Playlist.m3u | 30A TV Classic Movies | 30a-tv-classic-movies-0f29f1694e.png | Review |
 | IPTV-Playlist.m3u | California Music Channel | california-music-channel.png | Review |
-| IPTV-Playlist.m3u | EET TV (1080p) [Not 24/7] | eet-tv-1080p-not-24-7-4e718d71b59f4efd09f7.png | Review |
+| IPTV-Playlist.m3u | EET TV [Not 24/7] | eet-tv-1080p-not-24-7-4e718d71b59f4efd09f7.png | Review |
 | IPTV-Playlist.m3u | FilmRise Classic TV | filmrise-classic-tv-720p-0e9327c5d8.png | Review |
-| IPTV-Playlist.m3u | Hare Krsna Music (1080p) | hare-krsna-music-83e4fc2956816434150e.png | Review |
-| IPTV-Playlist.m3u | Nepal 1 (396p) | nepal-1.png | Review |
 | IPTV-Playlist.m3u | Nijam TV KB | nijam-tv-kb-dd26fe60e9ecb4ac23f8.png | Review |
+| IPTV-Playlist.m3u | PUBLIC TV Folk music | public-tv-folk-music.svg | Review |
+| IPTV-Playlist.m3u | Rv tv folk songs | rv-tv-folk-songs.svg | Review |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
 | IPTV-Playlist.m3u | Ananda TV | ananda-tv.png | Review |
 | IPTV-Playlist.m3u | Ananda TV | ananda-tv.png | Review |
