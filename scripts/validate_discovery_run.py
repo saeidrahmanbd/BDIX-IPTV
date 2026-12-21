@@ -622,12 +622,12 @@ def probe_mode(playlist, report, baseline, mode):
         else:
             inconclusive_starts.add(e["start"])
             if mode == "international":
-                # Only verified streams enter International discovery queues.
-                # Inconclusive streams are excluded and listed in the fresh report.
-                remove_starts.add(e["start"])
-                counts["inconclusive new International candidates excluded"] += 1
+                # Keep uncertain candidates available, but quarantine them from
+                # permanent groups and Backup until a later review/health pass.
+                update_lines[e["start"]] = discovery.set_attr(e["extinf"], "group-title", "Review")
+                counts["inconclusive new International candidates quarantined in Review"] += 1
                 details.append(
-                    f"- Excluded inconclusive International candidate {e['name']} from {e['group']} — {reason}; no manual-review queue."
+                    f"- Quarantined inconclusive International candidate {e['name']} in Review — {reason}."
                 )
                 continue
             if e["group"].casefold() == "adult":
