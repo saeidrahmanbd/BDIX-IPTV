@@ -154,7 +154,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_iptv_group_order.py'
           python -m unittest discover -s tests -p 'test_international_group_order.py'
           python scripts/iptv_group_order.py
-          python scripts/international_group_order.py
+          # International playlist structure is owned by its separate workflow; EPG refresh must not be blocked by its legacy discovery queues.
           python -m unittest discover -s tests -p 'test_epg_mapping_regions.py'
           python -m unittest discover -s tests -p 'test_language_policy.py'
           python -m unittest discover -s tests -p 'test_iptv_org_epg_targeting.py'
