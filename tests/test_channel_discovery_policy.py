@@ -945,6 +945,18 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         candidate, reason = evaluate("India", verified, name, url)
         self.assertIsNotNone(candidate, reason)
 
+    def test_legacy_queue_rows_without_country_coded_ids_are_purged(self):
+        queue = (
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-name="Foreign Movie" tvg-country="IN" group-title="New Channels",Foreign Movie\n'
+            "https://example.org/foreign.m3u8\n"
+            '#EXTINF:-1 tvg-id="ValidMovie.in" tvg-country="IN" group-title="New Channels",Valid Movie\n'
+            "https://example.org/valid.m3u8\n"
+        )
+        filtered, removed = purge_forbidden_existing_queue_rows(queue)
+        self.assertEqual(removed, ["Foreign Movie"])
+        self.assertNotIn("group-title=\"New Channels\",Foreign Movie", filtered)
+        self.assertIn("group-title=\"New Channels\",Valid Movie", filtered)
     def test_foreign_country_id_cannot_be_overridden_by_false_indian_metadata(self):
         attrs = {"tvg-id": "CaliforniaMusicChannel.us", "tvg-country": "IN", "group-title": "Music"}
         candidate, reason = evaluate("India", attrs, "California Music Channel", "https://example.org/live.m3u8")
