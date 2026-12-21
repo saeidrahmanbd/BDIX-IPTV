@@ -34,6 +34,8 @@ SOURCE_FETCH_WORKERS = 16
 
 FREEEPG_GLOBAL_LITE_SOURCE = "https://www.free-epg.de/api/epg"
 
+# Keep this canonical registry unique and synchronized with epg_coverage.py.
+# Duplicate feeds waste requests and can skew source-health accounting.
 SOURCES = [
     # FreeEPG directs Bangladesh's own M3U to this Global-Lite XMLTV feed.
     # The mapping stage accepts only exact names paired with .bd channel IDs.
