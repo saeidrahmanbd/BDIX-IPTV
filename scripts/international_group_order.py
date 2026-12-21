@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTRACT = ROOT / "config" / "international-group-order.json"
-FORBIDDEN_GROUPS = {"new backup"}
+FORBIDDEN_GROUPS = {"new backup", "new backups", "new channels"}
 
 
 def load_order():

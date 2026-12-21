@@ -12,41 +12,27 @@ import international_group_order as policy
 class InternationalGroupOrderTests(unittest.TestCase):
     def test_permanent_order_is_independent_and_existing_groups_are_prefix(self):
         baseline = policy.load_order()
-        self.assertEqual(len(baseline), 63)
+        self.assertEqual(len(baseline), 61)
         merged = policy.merge_order(set(baseline) | {"New Country"})
         self.assertEqual(merged[:len(baseline)], baseline)
         self.assertEqual(merged[-1], "New Country")
 
-    def test_international_contract_allows_its_own_queues_but_rejects_singular_new_backup(self):
+    def test_international_contract_rejects_all_legacy_discovery_queues(self):
         baseline = policy.load_order()
-        for queue in ("New Channels", "New Backups"):
+        for queue in ("New Channels", "New Backups", "New Backup"):
             with self.subTest(queue=queue):
-                self.assertEqual(policy.merge_order(set(baseline) | {queue}), baseline)
-                self.assertTrue(policy.validate_order(baseline, [queue]))
-        with self.assertRaises(SystemExit):
-            policy.merge_order(set(baseline) | {"New Backup"})
-        with self.assertRaises(SystemExit):
-            policy.validate_order(baseline + ["New Backup"], [])
+                with self.assertRaises(SystemExit):
+                    policy.merge_order(set(baseline) | {queue})
+                with self.assertRaises(SystemExit):
+                    policy.validate_order(baseline + [queue], [queue])
 
-    def test_published_international_registry_accepts_verified_discovery_queues(self):
-        playlist = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8")
-        registry_line = next(
-            line for line in playlist.splitlines()
-            if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")
-        )
-        registry = json.loads(registry_line.split(":", 1)[1])
-        self.assertIn("New Channels", registry)
-        self.assertIn("New Backups", registry)
-        self.assertNotIn("New Backup", registry)
-        self.assertNotRegex(playlist, r'group-title="New Backup"')
-        queue_rows = [
-            line for line in playlist.splitlines()
-            if line.startswith("#EXTINF:") and
-            re.search(r'group-title="New (?:Channels|Backups)"', line)
-        ]
-        self.assertTrue(all(re.search(r'tvg-content="(?:Movies|Music)"', line) for line in queue_rows))
-        self.assertTrue(policy.validate_playlist(ROOT / "International-Playlist.m3u"))
-
+    def test_permanent_contract_contains_no_discovery_queue_categories(self):
+        baseline = policy.load_order()
+        self.assertNotIn("New Channels", baseline)
+        self.assertNotIn("New Backups", baseline)
+        self.assertNotIn("New Backup", baseline)
+        with self.assertRaises(SystemExit):
+            policy.validate_order(baseline, ["New Channels"])
     def test_rejects_reordered_or_renamed_permanent_groups(self):
         baseline = policy.load_order()
         changed = list(baseline)

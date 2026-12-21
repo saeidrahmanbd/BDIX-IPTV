@@ -105,7 +105,8 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertIn("http://news.example/cnn.m3u8", out)
         self.assertIn("http://orphan.example/hum.m3u8", out)
         self.assertIn("http://rtsh.example/1.m3u8", out)
-        self.assertIn('group-title="New Channels"', out)
+        self.assertNotIn('group-title="New Channels"', out)
+        self.assertIn('group-title="Review"', out)
 
     def test_health_review_entries_remain_in_review_after_reorganization(self):
         playlist = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n" + entry("World Cinema", "Review", "http://review.example/cinema.m3u8", 'tvg-country="US" tvg-content="Movies" tvg-logo="logos/world-cinema.png" ')
@@ -344,7 +345,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertIn('group-title="Backup"', output)
         self.assertNotIn('group-title="Review"', output)
 
-    def test_legacy_international_queues_are_preserved_for_manual_review(self):
+    def test_legacy_international_queues_migrate_or_enter_review(self):
         header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
         rows = (
             entry("Foreign Movie", "New Channels", "http://us.example/movie.m3u8", 'tvg-logo="logos/foreign-movie.png" tvg-country="US" tvg-content="Movies" ')
@@ -359,50 +360,33 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             Path(tmp, "International-Playlist.m3u").write_text(header + rows, encoding="utf-8")
             Path(tmp, "reports").mkdir()
             Path(tmp, "logos").mkdir()
-            for logo_name in (
-                "foreign-movie.png", "bangladesh-news.png", "indian-sports.png",
-                "indian-education-tv.png", "indian-cartoon-kids.png",
-                "bangladesh-religious-alternate.png",
-            ):
+            for logo_name in ("foreign-movie.png", "bangladesh-news.png", "indian-sports.png", "indian-education-tv.png", "indian-cartoon-kids.png", "bangladesh-religious-alternate.png"):
                 Path(tmp, "logos", logo_name).write_bytes(b"logo")
-            result = subprocess.run(
-                [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
-                cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)),
-                capture_output=True, text=True,
-            )
+            result = subprocess.run([sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
+                cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)), capture_output=True, text=True)
             self.assertEqual(result.returncode, 0, result.stderr)
             out = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
-        self.assertNotIn('group-title="Review"', out)
+        self.assertNotIn('group-title="New Channels"', out)
+        self.assertNotIn('group-title="New Backups"', out)
+        self.assertIn('group-title="Backup"', out)
         self.assertIn("http://us.example/movie-alt.m3u8", out)
-        self.assertEqual(out, header + rows)
-        self.assertNotIn('group-title="Backup"', out)
+        self.assertIn('group-title="International"', out)
         for excluded in ("Bangladesh News", "Indian Sports", "Indian Education TV", "Indian Cartoon Kids", "Bangladesh Religious Alternate"):
             self.assertIn(excluded, out)
-        self.assertIn('group-title="New Channels"', out)
-        self.assertIn('group-title="New Backups"', out)
-        self.assertNotIn('group-title="Review"', out)
+        self.assertIn('group-title="Review"', out)
 
-    def test_policy_eligible_queue_without_local_logo_is_kept_in_new_channels(self):
-        row = entry(
-            "Foreign Movie", "New Channels", "http://movie.example/foreign.m3u8",
-            'tvg-country="US" tvg-content="Movies" '
-        )
+    def test_policy_eligible_queue_without_local_logo_is_quarantined_in_review(self):
+        row = entry("Foreign Movie", "New Channels", "http://movie.example/foreign.m3u8", 'tvg-country="US" tvg-content="Movies" ')
         with tempfile.TemporaryDirectory() as tmp:
-            Path(tmp, "International-Playlist.m3u").write_text(
-                "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n" + row, encoding="utf-8"
-            )
+            Path(tmp, "International-Playlist.m3u").write_text("#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n" + row, encoding="utf-8")
             Path(tmp, "reports").mkdir()
-            result = subprocess.run(
-                [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
-                cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)),
-                capture_output=True, text=True,
-            )
+            result = subprocess.run([sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
+                cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)), capture_output=True, text=True)
             self.assertEqual(result.returncode, 0, result.stderr)
             output = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
         self.assertIn("http://movie.example/foreign.m3u8", output)
-        self.assertIn('group-title="New Channels"', output)
-        self.assertNotIn('group-title="Review"', output)
-
+        self.assertNotIn('group-title="New Channels"', output)
+        self.assertIn('group-title="Review"', output)
     def test_adult_backup_orphan_is_restored_even_with_same_name_non_adult_primary(self):
         primary = entry(
             "Cine One", "International Movies", "http://movies.example/cine-one.m3u8",
@@ -489,15 +473,15 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
 
 
 class InternationalDiscoveryWorkflowWiringTests(unittest.TestCase):
-    def test_international_discovery_is_append_only_before_validation(self):
+    def test_international_discovery_migrates_queues_before_validation(self):
         workflow = (ROOT / ".github" / "workflows" / "international-channel-discovery.yml").read_text(encoding="utf-8")
-        self.assertNotIn("reorganize_international_playlist.py", workflow)
         discovery = workflow.index("python scripts/discover_international_channels.py")
+        reorganize = workflow.index("python scripts/reorganize_international_playlist.py")
         validation = workflow.index("python scripts/validate_international_playlist.py --baseline")
         protected_check = workflow.index("python scripts/verify_international_protected.py verify")
-        self.assertLess(discovery, validation)
+        self.assertLess(discovery, reorganize)
+        self.assertLess(reorganize, validation)
         self.assertLess(validation, protected_check)
-
 
 if __name__ == "__main__":
     unittest.main()
