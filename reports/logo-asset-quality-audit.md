@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-21T02:05:44+00:00**
+Generated: **2026-12-21T02:10:51+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **25d7f452d0916dcb11ed2e644c38e56ffc2f7fbf425ce2d2a46670abdda7bf72**
-- International-Playlist.m3u SHA-256: **20b8a0688cd887b11d204b1ad8263962fe666c7cf7d38ab0730b371b33e97a08**
+- International-Playlist.m3u SHA-256: **246007e03fc5c0de12812e13f069cc8df5cfef06e49a5e8843097cf7356def2f**
 
 ## Summary
 
-- Safe repairs applied this run: **0**
+- Safe repairs applied this run: **3**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
-- Raster/SVG assets with short side under 64 px: **174**
+- Raster/SVG assets with short side under 64 px: **176**
 - Exact-byte duplicate asset clusters: **790**
-- Playlist references whose asset stem differs from the normalized channel name: **2486**
+- Playlist references whose asset stem differs from the normalized channel name: **2495**
 - Unreferenced image assets immediately inside logos/: **1001** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -25,7 +25,9 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| showtime-showcase-e3b866a1bff6be254fed.png | PNG | PNG | 3200×2400 | 1024×768 | downscaled, re-encoded/compressed |
+| sundance-tv-1080p-not-24-7-218eb5ff1f2b68bc9c2e.png | PNG | PNG | 1621×199 | 1024×126 | downscaled, re-encoded/compressed |
+| the-movie-channel-7b8a1438f00e8bde779b.png | PNG | PNG | 3200×2400 | 1024×768 | downscaled, re-encoded/compressed |
 
 ## Remaining extension mismatches
 
@@ -179,6 +181,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | sports-grid.png | 141×42 | yes |
 | sportsgrid-bb9303e31f.png | 141×42 | no |
 | star-movies-middle-east-365e6bc34ae927c48567.png | 151×52 | no |
+| starz-edge-ee6f90634f6e60eccbd4.png | 100×35 | no |
+| starz-encore-012150dbf9ce2aec3832.png | 100×10 | no |
 | stingray-holiday-hits.png | 110×40 | yes |
 | ten-cricket.png | 132×32 | yes |
 | the-islamic-network-tin-tv-38993d50c3f58ec7219a.png | 71×62 | yes |
@@ -3436,6 +3440,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | LEO TV | leo-tv-bc74fabc68cff548f98b.png | Adult |
 | International-Playlist.m3u | Penthouse Reality TV | penthouse-reality-tv-c629c3d96199c74bb85b.png | Adult |
 | International-Playlist.m3u | Vivid TV Europe | vivid-tv-europe-284f3c1ed8fec64d2ef3.png | Adult |
+| International-Playlist.m3u | Aflam TV (720p) | aflam-tv-2574936b36f745c633f2.png | New Channels |
 | International-Playlist.m3u | Alfa Dramas (720p) | alfa-dramas-22232d2644dc7bf410ad.png | New Channels |
 | International-Playlist.m3u | AMC Europe Poland (720p) | amc-europe-poland-6da084f825659b4e7d0e.png | New Channels |
 | International-Playlist.m3u | AMC Europe Spain (720p) | amc-europe-spain-6da084f825659b4e7d0e.png | New Channels |
@@ -3457,6 +3462,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Cine.Ar (1080p) | cine-ar-08ccac46a968c5f155d2.png | New Channels |
 | International-Playlist.m3u | Cinema 1 (540p) | cinema-1-d29a4b9447337b1c810f.png | New Channels |
 | International-Playlist.m3u | Cinema 2 (540p) | cinema-2-be6b795dabc7517bdb76.png | New Channels |
+| International-Playlist.m3u | Cinema One (720p) | cinema-one-642c18690b0b342cab92.png | New Channels |
 | International-Playlist.m3u | Cinemax (Brazil) (720p) | cinemax-brazil-fcb28c1c04a19e784534.png | New Channels |
 | International-Playlist.m3u | Clubland TV (576i) | clubland-tv-576i-2d6f410c0f8b839972c7.png | New Channels |
 | International-Playlist.m3u | CTV (India) (1080p) | ctv-india-962e9951b95522be8f59.png | New Channels |
@@ -3484,6 +3490,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Look Thoong TV (720p) [Not 24/7] | look-thoong-tv-2c41090ebcf122f4ded0.png | New Channels |
 | International-Playlist.m3u | Maimon TV Canal 3 (720p) [Not 24/7] | maimon-tv-canal-3-022efdea1e.png | New Channels |
 | International-Playlist.m3u | Mas Network Television (720p) | mas-network-television-1c7b0c628c967018b361.png | New Channels |
+| International-Playlist.m3u | MBC 2 (1080p) | mbc-2-ba9a4b51871c13cdc9d0.png | New Channels |
 | International-Playlist.m3u | MBC Max (1080p) | mbc-max-28093ba22efa2d3a6cc4.png | New Channels |
 | International-Playlist.m3u | Memorias del Corazon (1080p) | memorias-del-corazon-0e5012525307561e4e18.png | New Channels |
 | International-Playlist.m3u | Memorias TV Classic (1080p) | memorias-tv-classic-e8b6c05541e571c70124.png | New Channels |
@@ -3493,6 +3500,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Novosilky TV (720p) | novosilky-tv-6ef61fba74ca9ed61df5.png | New Channels |
 | International-Playlist.m3u | OSN Movies Hollywood (1080p) | osn-movies-hollywood-c43310d8839715d848ce.png | New Channels |
 | International-Playlist.m3u | Riah TV (720p) | riah-tv-3b5347a71a23317d2ec6.png | New Channels |
+| International-Playlist.m3u | Showtime 2 (480p) | showtime-2-b6bda94fc0c139bab7e8.png | New Channels |
+| International-Playlist.m3u | Showtime Showcase (480p) | showtime-showcase-e3b866a1bff6be254fed.png | New Channels |
 | International-Playlist.m3u | Sky Primafila 1 (1080p) | sky-primafila-1-8a768d464f89e1bf4e80.png | New Channels |
 | International-Playlist.m3u | Sky Primafila 2 (1080p) | sky-primafila-2-8a768d464f89e1bf4e80.png | New Channels |
 | International-Playlist.m3u | Sky Primafila 4 (1080p) | sky-primafila-4-8a768d464f89e1bf4e80.png | New Channels |
@@ -3506,9 +3515,13 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Sony Channel Andes (1080p) | sony-channel-andes-1080p-ed6adfc67d.png | New Channels |
 | International-Playlist.m3u | Star Movies Middle East (720p) | star-movies-middle-east-365e6bc34ae927c48567.png | New Channels |
 | International-Playlist.m3u | Starz (1080p) | starz-2268f0524a32f16013ac.png | New Channels |
+| International-Playlist.m3u | Starz Edge (480p) | starz-edge-ee6f90634f6e60eccbd4.png | New Channels |
+| International-Playlist.m3u | Starz Encore (1080p) | starz-encore-012150dbf9ce2aec3832.png | New Channels |
+| International-Playlist.m3u | Sundance TV (1080p) [Not 24/7] | sundance-tv-1080p-not-24-7-218eb5ff1f2b68bc9c2e.png | New Channels |
 | International-Playlist.m3u | TCM (Spain) (1080p) | tcm-spain-c0aec7177da27944288d.png | New Channels |
 | International-Playlist.m3u | TCM Cinema (720p) | tcm-cinema-db55a418d641b847b4f1.png | New Channels |
 | International-Playlist.m3u | TCM Middle East (1080p) | tcm-middle-east-07f82920ace821835ec2.png | New Channels |
+| International-Playlist.m3u | The Movie Channel (720p) | the-movie-channel-7b8a1438f00e8bde779b.png | New Channels |
 | International-Playlist.m3u | Tribeca Channel (1080p) [Geo-blocked] | tribeca-channel-1080p-geo-blocked-db11cc4ccbf843942e8d.png | New Channels |
 | International-Playlist.m3u | TV4 Film (720p) | tv4-film-c4e6ad842618015189ca.png | New Channels |
 | International-Playlist.m3u | V Film Hits (1080p) | v-film-hits-3c077654fa73bb62d2c2.png | New Channels |
