@@ -1,7 +1,7 @@
 # IPTV Playlist Logo Repair Results — Current Status
 
-Generated: **2026-12-21T07:24:41+00:00**
-Source playlist SHA-256: **fff1f0aa87fbf4b19f4deea2e34c814a99c09b396c8d0607673a894782b714c7**
+Generated: **2026-12-21T08:12:56+00:00**
+Source playlist SHA-256: **92e9a9b6c31ed98b462e624f642f94aebe07eab7551d4da86c9957371b543f40**
 
 This is the current logo status. The 2026-10-17 repair history is preserved separately in `reports/playlist-logo-repair-history-2026-10-17.md`.
 
@@ -14,7 +14,7 @@ This is the current logo status. The 2026-10-17 repair history is preserved sepa
 | Third-party verified | **87** |
 | Generated fallback | **0** |
 | Needs review | **1523** |
-| Missing logo references | **0** |
+| Missing logo references | **1** |
 | External/non-repository logo references | **0** |
 
 ## Policy

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T07:24:41.034264+00:00",
+  "generated_at_utc": "2026-12-21T08:12:56.020455+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,7 +11,7 @@
     "International-Playlist.m3u": 4187
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "fff1f0aa87fbf4b19f4deea2e34c814a99c09b396c8d0607673a894782b714c7",
+    "IPTV-Playlist.m3u": "92e9a9b6c31ed98b462e624f642f94aebe07eab7551d4da86c9957371b543f40",
     "International-Playlist.m3u": "db372d29e3b372dbd2fe07ec1c3e37f0d56d481fde53684af721dae3a3d43e2e"
   },
   "status_counts": {
@@ -10852,7 +10852,7 @@
       "channel_name": "Heritage+",
       "tvg_id": "custom.heritage",
       "channel_id": "custom.heritage",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/heritage-plus.svg",
+      "logo": "",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",

@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-21T07:23:47+00:00**
-Source playlist SHA-256: **fff1f0aa87fbf4b19f4deea2e34c814a99c09b396c8d0607673a894782b714c7**
+Generated: **2026-12-21T08:11:33+00:00**
+Source playlist SHA-256: **92e9a9b6c31ed98b462e624f642f94aebe07eab7551d4da86c9957371b543f40**
 
 Status: **PASS**
 
@@ -25,11 +25,11 @@ Status: **PASS**
 - Numbered review entries: **0**
 - Same-ID metadata name conflicts: **5**
 - Orphan Backup entries: **3**
-- Active rows with incomplete required metadata: **11**
+- Active rows with incomplete required metadata: **12**
 - tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **27**
 - Raw resolution/geoblock name tags: **0**
-- Missing logos in active groups: **0**
+- Missing logos in active groups: **1**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
@@ -59,9 +59,10 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 - pre-existing duplicate primary identities preserved unchanged: 2
 - orphan Backup entries awaiting owner review: 3
-- active entries with incomplete identity/country/logo metadata: 11
+- active entries with incomplete identity/country/logo metadata: 12
 - entries missing tvg-language: 27
 - same-ID metadata name conflicts: 5
+- missing logos: 1
 
 ## Review-queue logo gaps
 
