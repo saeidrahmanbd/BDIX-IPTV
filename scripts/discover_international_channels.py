@@ -618,11 +618,6 @@ def main():
  registry=group_order_policy.merge_order(set(old_registry)|{g for g in group_names if g})
  if any(str(group).strip().casefold() in legacy for group in registry):
   raise SystemExit("Obsolete International queue category remains in registry; refusing publication.")
- registry_line=next((line for line in prefix if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")),None)
- if not registry_line:raise SystemExit("Permanent International category registry is missing; refusing publication.")
- try: old_registry=json.loads(registry_line.split(":",1)[1])
- except (IndexError,json.JSONDecodeError) as exc:raise SystemExit(f"Invalid International category registry: {exc}")
- if not isinstance(old_registry,list):raise SystemExit("Invalid International category registry; refusing publication.")
  rank={str(group).casefold():i for i,group in enumerate(registry)}
  normalized=[list(block) for block in existing]
  def insert_group_rows(group,rows):
