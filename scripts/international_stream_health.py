@@ -341,6 +341,11 @@ def validate_metadata_preservation(before_text, after_text, removed_urls):
         new_attrs = attrs(new_block[0])
         old_attrs.pop("group-title", None)
         new_attrs.pop("group-title", None)
+        # Internal queue provenance is a transient control marker, not channel
+        # metadata. It is consumed by the organizer and must not weaken checks
+        # for any user-facing metadata or logo attribute.
+        old_attrs.pop("x-original-group", None)
+        new_attrs.pop("x-original-group", None)
         if old_attrs != new_attrs:
             raise ValueError(f"Health automation changed channel metadata/logo for {name_of(old_block[0])!r}")
         old_payload = [line.strip() for line in old_block[1:] if line.strip()]
