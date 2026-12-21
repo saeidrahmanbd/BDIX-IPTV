@@ -289,7 +289,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "IPTV-Playlist.m3u"
             baseline = root / "before.m3u"
             report = root / "report.md"
-            prefix = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Backup"]\n'
+            prefix = canonical_iptv_header()
             rows = (
                 '#EXTINF:-1 tvg-id="ChannelOne.bd" tvg-name="CNA Originals" tvg-country="BD" group-title="New Channels",CNA Originals\n'
                 'https://one.example/cna.m3u8\n'
