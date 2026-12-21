@@ -41,6 +41,7 @@ on:
       - tests/test_cross_playlist_metadata_backfill.py
       - scripts/reconcile_backup_metadata_exact_id.py
       - scripts/permanent_removals.py
+      - scripts/cleanup_discovery_queues.py
       - scripts/country_verification.py
       - scripts/restore_protected_review.py
       - scripts/generate_logo_authenticity_manifest.py
@@ -333,6 +334,9 @@ jobs:
             # Normalize only group-block contiguity before protection snapshots.
             # Existing channel groups, numbers, stream URLs and within-group order remain unchanged.
             python scripts/iptv_group_order.py --normalize
+            # Remove only exact owner-authorized permanent removals and policy-invalid legacy queue rows
+            # before taking the protection baseline; otherwise a retired row can trip the post-mutation guard.
+            python scripts/cleanup_discovery_queues.py IPTV-Playlist.m3u
             python scripts/maintenance_helpers.py snapshot-playlist
             python scripts/maintenance_helpers.py snapshot
             python scripts/verify_international_protected.py snapshot
