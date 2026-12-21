@@ -367,7 +367,7 @@ https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 #EXTINF:-1 tvg-chno="1009" tvg-id="Goldmines.in@SD" tvg-name="Goldmines" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png" channel-id="Goldmines.in@SD" tvg-country="IN" tvg-language="hin" group-title="Indian Movies",Goldmines
 https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
-#EXTINF:-1 tvg-chno="1014" tvg-id="MoviesNow.in@HD" tvg-name="Movies Now HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/movies-now.png" tvg-country="IN" group-title="Indian Movies" tvg-language="eng",Movies Now HD
+#EXTINF:-1 tvg-chno="1014" tvg-id="MoviesNow.in@HD" tvg-name="Movies Now HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/movies-now.png" tvg-country="IN" channel-id="MoviesNow.in@HD" group-title="Indian Movies" tvg-language="eng",Movies Now HD
 http://27.124.71.27/Movies_Now/index.m3u8
 #EXTINF:-1 tvg-chno="1019" tvg-id="ZBCinema.in" tvg-name="ZB Cinema" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zb-cinema.png" channel-id="ZBCinema.in" tvg-country="IN" tvg-language="ben" group-title="Indian Movies",ZB Cinema
 https://server.zillarbarta.com/ZBCINEMA/index.m3u8
@@ -505,9 +505,9 @@ https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m.m3u8
 https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-chno="1000" tvg-id="7XPunjabi.in" tvg-name="7X Punjabi" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7x-punjabi.png" channel-id="7XPunjabi.in" tvg-country="IN" tvg-language="pan" group-title="Indian Music",7X Punjabi
 https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8
-#EXTINF:-1 channel-id="SteelbirdMusic.in" tvg-chno="1005" tvg-id="SteelbirdMusic.in" tvg-name="Steelbird Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/steelbird-music.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Indian Music",Steelbird Music
+#EXTINF:-1 channel-id="SteelbirdMusic.in" tvg-chno="1005" tvg-id="SteelbirdMusic.in" tvg-name="Steelbird Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/steelbird-music.png" tvg-country="IN" x-discovery-source-country="IN" tvg-language="pan" group-title="Indian Music",Steelbird Music
 http://cdn25.live247stream.com/steelbirdmusic/tv/playlist.m3u8
-#EXTINF:-1 channel-id="MarutamMusic.in" tvg-chno="1013" tvg-id="MarutamMusic.in" tvg-name="MNTV Music" tvg-country="IN" group-title="Indian Music",MNTV Music
+#EXTINF:-1 channel-id="MarutamMusic.in" tvg-chno="1013" tvg-id="MarutamMusic.in" tvg-name="MNTV Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mntv-music.svg" tvg-country="IN" tvg-language="tam" group-title="Indian Music",MNTV Music
 https://mntv.livebox.co.in/musichls/live.m3u8
 #EXTINF:-1 tvg-id="AndTV.in@SD" tvg-name="&TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv.png" tvg-chno="251" channel-id="AndTV.in@SD" tvg-country="IN" tvg-language="hin" group-title="Indian Entertainment",&TV
 https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
@@ -849,7 +849,7 @@ https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 https://stream.ottlive.co.in/zingabad/index.m3u8
 #EXTINF:-1 tvg-chno="1003" tvg-id="ManoranjanTV.in@SD" tvg-name="Manoranjan TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/manoranjan-tv.png" channel-id="ManoranjanTV.in@SD" tvg-country="IN" tvg-language="hin" group-title="Indian Entertainment",Manoranjan TV
 https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-chno="1010" tvg-id="IndywoodTV.in@SD" tvg-name="Indywood TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/indywood-tv.png" tvg-country="IN" tvg-language="English" group-title="Indian Entertainment",Indywood TV
+#EXTINF:-1 tvg-chno="1010" tvg-id="IndywoodTV.in@SD" tvg-name="Indywood TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/indywood-tv.png" tvg-country="IN" tvg-language="eng" channel-id="IndywoodTV.in@SD" group-title="Indian Entertainment",Indywood TV
 https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
 #EXTINF:-1 tvg-chno="1011" tvg-id="KappaTV.in@ALT1" tvg-name="Kappa TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kappa-tv.png" channel-id="KappaTV.in@ALT1" tvg-country="IN" tvg-language="mal" group-title="Indian Entertainment",Kappa TV
 https://cdn.pishow.tv/ott/live/1123/master.m3u8
@@ -1571,7 +1571,7 @@ https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TVM3.ch@SD" tvg-name="TVM3" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvm3-ch.png" tvg-chno="788" channel-id="TVM3.ch@SD" tvg-country="CH" tvg-language="fra" group-title="International",TVM3
 http://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
-#EXTINF:-1 tvg-id="TVSMusicNetwork.us@SD" tvg-name="TVS Music Network" tvg-chno="789" channel-id="TVSMusicNetwork.us@SD" tvg-country="US" tvg-language="eng" group-title="International",TVS Music Network
+#EXTINF:-1 tvg-id="TVSMusicNetwork.us@SD" tvg-name="TVS Music Network" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tvs-music-network.svg" tvg-chno="789" channel-id="TVSMusicNetwork.us@SD" tvg-country="US" tvg-language="eng" group-title="International",TVS Music Network
 https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8
 #EXTINF:-1 tvg-id="UniversalCinema.us@SD" tvg-name="Universal Cinema" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/universal-cinema-414d1fc054.png" tvg-chno="790" channel-id="UniversalCinema.us@SD" tvg-country="US" tvg-language="spa;eng" group-title="International",Universal Cinema
 http://45.167.1.138:8000/play/a06m
@@ -2835,23 +2835,23 @@ https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #EXTINF:-1 tvg-id="Zoom.in" tvg-name="Zoom" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" channel-id="Zoom.in" tvg-country="IN" tvg-language="hin" group-title="Backup",Zoom
 https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
-#EXTINF:-1 channel-id="7SMusic.in@SD" tvg-id="7SMusic.in@SD" tvg-name="7S Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7s-music.png" tvg-country="IN" tvg-language="Tamil" x-discovery-source-country="IN" group-title="Backup",7S Music
+#EXTINF:-1 channel-id="7SMusic.in@SD" tvg-id="7SMusic.in@SD" tvg-name="7S Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7s-music.png" tvg-country="IN" tvg-language="tam" x-discovery-source-country="IN" group-title="Backup",7S Music
 https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8
 #EXTINF:-1 tvg-language="tam" channel-id="7SMusic.in@SD" tvg-id="7SMusic.in@SD" tvg-name="7S Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7s-music.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",7S Music
 http://103.175.73.12:8080/live/771/master.m3u8
-#EXTINF:-1 tvg-name="9X Jhakaas" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/9x-jhakaas.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",9X Jhakaas
+#EXTINF:-1 tvg-id="9XJhakaas.in@SD" tvg-name="9X Jhakaas" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/9x-jhakaas.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",9X Jhakaas
 https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/ec26ed6c-3d9d-47d3-ac70-d23e781adbdf/0.m3u8
-#EXTINF:-1 channel-id="AakaashAath.in@SD" tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aakaash-aath.png" tvg-country="IN" tvg-language="Bengali" x-discovery-source-country="IN" group-title="Backup",Aakaash Aath
+#EXTINF:-1 channel-id="AakaashAath.in@SD" tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aakaash-aath.png" tvg-country="IN" tvg-language="ben" x-discovery-source-country="IN" group-title="Backup",Aakaash Aath
 https://samitaorigin.tangotv.in/AAKASHAATH/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-language="hin" channel-id="AllTimeMovies.in@SD" tvg-id="AllTimeMovies.in@SD" tvg-name="All Time Movies" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/all-time-movies.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",All Time Movies
 http://103.175.73.12:8080/live/54/54_0.m3u8
-#EXTINF:-1 channel-id="AsianetCinema.in@SD" tvg-id="AsianetCinema.in@SD" tvg-name="Asianet Cinema" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asianet-cinema-c13fe4ba5aedabe1fb3b.png" tvg-country="IN" tvg-language="Malayalam" x-discovery-source-country="IN" group-title="Backup",Asianet Cinema
+#EXTINF:-1 channel-id="AsianetCinema.in@SD" tvg-id="AsianetCinema.in@SD" tvg-name="Asianet Cinema" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asianet-cinema-c13fe4ba5aedabe1fb3b.png" tvg-country="IN" tvg-language="mal" x-discovery-source-country="IN" group-title="Backup",Asianet Cinema
 https://p-tr1.planetcast.in/asianet/master.m3u8
 #EXTINF:-1 tvg-language="mal" channel-id="AsianetCinema.in@SD" tvg-id="AsianetCinema.in@SD" tvg-name="Asianet Cinema" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asianet-cinema-c13fe4ba5aedabe1fb3b.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",Asianet Cinema
 https://d2de7cj2i2iwkc.cloudfront.net/asianet/master.m3u8
 #EXTINF:-1 tvg-language="mal" channel-id="Asianet.in" tvg-id="Asianet.in" tvg-name="Asianet HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asianet-576p.png" tvg-country="IN" group-title="Backup",Asianet HD
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/AsianetHD.m3u8
-#EXTINF:-1 channel-id="AsianetMiddleEast.in@SD" tvg-id="AsianetMiddleEast.in@SD" tvg-name="Asianet Middle East" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asianet-middle-east-576p.png" tvg-country="IN" tvg-language="Malayalam" x-discovery-source-country="IN" group-title="Backup",Asianet Middle East
+#EXTINF:-1 channel-id="AsianetMiddleEast.in@SD" tvg-id="AsianetMiddleEast.in@SD" tvg-name="Asianet Middle East" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asianet-middle-east-576p.png" tvg-country="IN" tvg-language="mal" x-discovery-source-country="IN" group-title="Backup",Asianet Middle East
 https://samitaorigin.tangotv.in/ASIANETMIDDLEEAST/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-language="mal" channel-id="AsianetMiddleEast.in@SD" tvg-id="AsianetMiddleEast.in@SD" tvg-name="Asianet Middle East" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asianet-middle-east-576p.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",Asianet Middle East
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -2875,7 +2875,7 @@ https://d9cjzj20aa5ed.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8
 https://d7exlqr5z2drf.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_ABHIRUCHI_H264-5_cloud-in/index.m3u8
 #EXTINF:-1 tvg-language="tel" channel-id="ETVMusic.in" tvg-id="ETVMusic.in" tvg-name="ETV Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-music.png" tvg-country="IN" group-title="Backup",ETV Music
 https://diy3vq1irs76a.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
-#EXTINF:-1 channel-id="Goldmines.in@SD" tvg-id="Goldmines.in@SD" tvg-name="Goldmines" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png" tvg-country="IN" tvg-language="Hindi" x-discovery-source-country="IN" group-title="Backup",Goldmines
+#EXTINF:-1 channel-id="Goldmines.in@SD" tvg-id="Goldmines.in@SD" tvg-name="Goldmines" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png" tvg-country="IN" tvg-language="hin" x-discovery-source-country="IN" group-title="Backup",Goldmines
 https://tvsen6.aynaott.com/hKrngve2/index.m3u8
 #EXTINF:-1 tvg-language="hin" channel-id="Goldmines.in@SD" tvg-id="Goldmines.in@SD" tvg-name="Goldmines" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",Goldmines
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -2883,12 +2883,12 @@ http://103.175.73.12:8080/live/53/53_0.m3u8
 #EXTINF:-1 tvg-language="hin" channel-id="Goldmines.in@SD" tvg-id="Goldmines.in@SD" tvg-name="Goldmines" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",Goldmines
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/53/53_0.m3u8
-#EXTINF:-1 channel-id="Goldmines2.in@SD" tvg-id="Goldmines2.in@SD" tvg-name="Goldmines 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines-2.png" tvg-country="IN" tvg-language="Hindi" x-discovery-source-country="IN" group-title="Backup",Goldmines 2
+#EXTINF:-1 channel-id="Goldmines2.in@SD" tvg-id="Goldmines2.in@SD" tvg-name="Goldmines 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines-2.png" tvg-country="IN" tvg-language="hin" x-discovery-source-country="IN" group-title="Backup",Goldmines 2
 https://samitaorigin.tangotv.in/GOLDMINES2/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-language="hin" channel-id="Goldmines2.in@SD" tvg-id="Goldmines2.in@SD" tvg-name="Goldmines 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines-2.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",Goldmines 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/46/46_0.m3u8
-#EXTINF:-1 tvg-id="GoldminesAction.in@SD" tvg-name="Goldmines Action" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines-action.png" tvg-country="IN" tvg-language="Hindi" x-discovery-source-country="IN" group-title="Backup",Goldmines Action
+#EXTINF:-1 tvg-id="GoldminesAction.in@SD" tvg-name="Goldmines Action" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines-action.png" tvg-country="IN" tvg-language="hin" x-discovery-source-country="IN" group-title="Backup",Goldmines Action
 https://samitaorigin.tangotv.in/GOLDMINESACTION/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="GoldminesBollywood.in" tvg-name="Goldmines Bollywood" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines-bollywood.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",Goldmines Bollywood
 https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8
@@ -2897,16 +2897,16 @@ https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8
 https://fta.ektv.in/live/52/52_0.m3u8
 #EXTINF:-1 tvg-id="51" tvg-name="Goldmines Movies" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines-movies.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",Goldmines Movies
 https://fta.ektv.in/live/51/51_0.m3u8
-#EXTINF:-1 channel-id="GTCPunjabi.in@SD" tvg-id="GTCPunjabi.in@SD" tvg-name="GTC Punjabi" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/gtc-punjabi.png" tvg-country="IN" tvg-language="Punjabi" x-discovery-source-country="IN" group-title="Backup",GTC Punjabi
+#EXTINF:-1 channel-id="GTCPunjabi.in@SD" tvg-id="GTCPunjabi.in@SD" tvg-name="GTC Punjabi" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/gtc-punjabi.png" tvg-country="IN" tvg-language="pan" x-discovery-source-country="IN" group-title="Backup",GTC Punjabi
 https://neotv.ottlive.co.in/gtcpunjabi/index.m3u8
 #EXTINF:-1 tvg-language="hin" channel-id="Insync.in" tvg-id="Insync.in" tvg-name="Insync" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/insync.png" tvg-country="IN" group-title="Backup",Insync
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 http://103.175.73.12:8080/live/160/master.m3u8
-#EXTINF:-1 channel-id="KeralaVision.in@SD" tvg-id="KeralaVision.in@SD" tvg-name="Kerala Vision" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kerala-vision.png" tvg-country="IN" tvg-language="Malayalam" x-discovery-source-country="IN" group-title="Backup",Kerala Vision
+#EXTINF:-1 channel-id="KeralaVision.in@SD" tvg-id="KeralaVision.in@SD" tvg-name="Kerala Vision" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kerala-vision.png" tvg-country="IN" tvg-language="mal" x-discovery-source-country="IN" group-title="Backup",Kerala Vision
 https://samitaorigin.tangotv.in/KERALAVISION/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 channel-id="MazhavilManorama.in@SD" tvg-id="MazhavilManorama.in@SD" tvg-name="Mazhavil Manorama" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mazhavil-manorama.png" tvg-country="IN" tvg-language="Malayalam" x-discovery-source-country="IN" group-title="Backup",Mazhavil Manorama
+#EXTINF:-1 channel-id="MazhavilManorama.in@SD" tvg-id="MazhavilManorama.in@SD" tvg-name="Mazhavil Manorama" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mazhavil-manorama.png" tvg-country="IN" tvg-language="mal" x-discovery-source-country="IN" group-title="Backup",Mazhavil Manorama
 https://samitaorigin.tangotv.in/MAZHAVILMANORAMAINT/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 channel-id="MHOneMovies.in@SD" tvg-id="MHOneMovies.in@SD" tvg-name="MH One Movies" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mh-one-movies.png" tvg-country="IN" tvg-language="Hindi" x-discovery-source-country="IN" group-title="Backup",MH One Movies
+#EXTINF:-1 channel-id="MHOneMovies.in@SD" tvg-id="MHOneMovies.in@SD" tvg-name="MH One Movies" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mh-one-movies.png" tvg-country="IN" tvg-language="hin" x-discovery-source-country="IN" group-title="Backup",MH One Movies
 https://samitaorigin.tangotv.in/MHONEMOVIE/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-name="MovieSphere" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/moviesphere.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",MovieSphere
 https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
@@ -2926,21 +2926,21 @@ https://galaxyott.live/hls/sanatv.m3u8
 https://airtelapp.shemaroo.com/shemarooChumbakTV/smil:shemarooChumbakTVadp.smil/playlist.m3u8
 #EXTINF:-1 tvg-language="guj" channel-id="ShubhCinemaTV.in" tvg-id="ShubhCinemaTV.in" tvg-name="Shubh Cinema TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/shubh-cinema-tv.png" tvg-country="IN" group-title="Backup",Shubh Cinema TV
 https://samitaorigin.tangotv.in/SHUBHCINEMA/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 channel-id="SiriKannada.in@SD" tvg-id="SiriKannada.in@SD" tvg-name="Siri Kannada" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/siri-kannada.png" tvg-country="IN" tvg-language="Kannada" x-discovery-source-country="IN" group-title="Backup",Siri Kannada
+#EXTINF:-1 channel-id="SiriKannada.in@SD" tvg-id="SiriKannada.in@SD" tvg-name="Siri Kannada" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/siri-kannada.png" tvg-country="IN" tvg-language="kan" x-discovery-source-country="IN" group-title="Backup",Siri Kannada
 https://samitaorigin.tangotv.in/SIRIKANNADA/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 channel-id="SonyAath.in@SD" tvg-id="SonyAath.in@SD" tvg-name="Sony Aath" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-aath.png" tvg-country="IN" tvg-language="Bengali" x-discovery-source-country="IN" group-title="Backup",Sony Aath
+#EXTINF:-1 channel-id="SonyAath.in@SD" tvg-id="SonyAath.in@SD" tvg-name="Sony Aath" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-aath.png" tvg-country="IN" tvg-language="ben" x-discovery-source-country="IN" group-title="Backup",Sony Aath
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
-#EXTINF:-1 channel-id="Spondon.in@SD" tvg-id="Spondon.in@SD" tvg-name="Spondon" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/spondon.png" tvg-country="IN" tvg-language="Assamese" x-discovery-source-country="IN" group-title="Backup",Spondon
+#EXTINF:-1 channel-id="Spondon.in@SD" tvg-id="Spondon.in@SD" tvg-name="Spondon" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/spondon.png" tvg-country="IN" tvg-language="asm" x-discovery-source-country="IN" group-title="Backup",Spondon
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f13c5ec-ea4e-4a11-aebe-c03654daf4bd/index.m3u8
 #EXTINF:-1 tvg-id="rtv.bd" tvg-name="SportOutdoor.tv" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sportoutdoor-tv-4702f178a0894458ed7e.png" tvg-country="BD" x-discovery-source-country="BD" group-title="Backup",SportOutdoor.tv
 https://gto2000-sportoutdoortv-1-it.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Star Jalsha" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-jalsha.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",Star Jalsha
+#EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-name="Star Jalsha" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-jalsha.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",Star Jalsha
 https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
 #EXTINF:-1 tvg-id="StarMovies.in" tvg-name="Star Movies" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-movies-2087bb49.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",Star Movies
 http://tv.cloudcdn.me:80/live.ts?channelId=198&uid=4166&deviceMac=00%3A1A%3A79%3AF3%3A9F%3AF5
 #EXTINF:-1 tvg-id="TSPORTS.bd" tvg-name="T Sports HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/t-sports.png" tvg-country="BD" x-discovery-source-country="BD" group-title="Backup",T Sports HD
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
-#EXTINF:-1 channel-id="TeluguOne.in@HD" tvg-id="TeluguOne.in@HD" tvg-name="Telugu One" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/telugu-one.png" tvg-country="IN" tvg-language="Telugu" x-discovery-source-country="IN" group-title="Backup",Telugu One
+#EXTINF:-1 channel-id="TeluguOne.in@HD" tvg-id="TeluguOne.in@HD" tvg-name="Telugu One" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/telugu-one.png" tvg-country="IN" tvg-language="tel" x-discovery-source-country="IN" group-title="Backup",Telugu One
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4eda1f4a-c0ee-4273-adfe-17afc51977fc/playlist.m3u8
 #EXTINF:-1 tvg-id="TheMovieClub.in" tvg-name="The Movie Club +2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/the-movie-club-plus-2-ff1bcbf7e8253e8e950b.png" tvg-country="IN" x-discovery-source-country="IN" group-title="Backup",The Movie Club +2
 https://cc-el8oh7stk6uz8.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-el8oh7stk6uz8/da024f5d-822c-45b6-b087-7bc55fa04ed9/3.m3u8
@@ -2977,11 +2977,11 @@ https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
 https://live.streamjo.com/eetlive/eettv.m3u8
 #EXTINF:-1 tvg-name="FilmRise Classic TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/filmrise-classic-tv-720p-0e9327c5d8.png" tvg-country="IN" group-title="Review",FilmRise Classic TV
 https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/master.m3u8
-#EXTINF:-1 tvg-name="FilmRise Westerns" tvg-country="IN" group-title="Review",FilmRise Westerns
+#EXTINF:-1 tvg-name="FilmRise Westerns" tvg-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/filmrise-westerns.svg" group-title="Review",FilmRise Westerns
 https://dz05z8iljgvbe.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="HareKrsnaMusic.in@SD" tvg-name="Hare Krsna Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hare-krsna-music-83e4fc2956816434150e.png" tvg-country="IN" group-title="Review",Hare Krsna Music
 https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8
-#EXTINF:-1 tvg-id="190" tvg-name="KC MUSIC" tvg-country="IN" group-title="Review",KC MUSIC
+#EXTINF:-1 tvg-id="190" tvg-name="KC MUSIC" tvg-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kc-music.svg" group-title="Review",KC MUSIC
 https://rtmp.bmlive.net/bms/kcmusic/index.m3u8
 #EXTINF:-1 tvg-name="Maverick Black Cinema" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/maverick-black-cinema-1080p-8369c6f55f.png" tvg-country="IN" group-title="Review",Maverick Black Cinema
 https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8
@@ -2999,11 +2999,11 @@ https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca14134
 https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8
 #EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-name="PTV Sports" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ptv-sports.png" channel-id="PTVSports.pk@SD" tvg-country="PK" tvg-language="urd" group-title="Review",PTV Sports
 https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-id="859" tvg-name="PUBLIC TV Folk music" tvg-country="IN" group-title="Review",PUBLIC TV Folk music
+#EXTINF:-1 tvg-id="859" tvg-name="PUBLIC TV Folk music" tvg-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/public-tv-folk-music.svg" group-title="Review",PUBLIC TV Folk music
 https://publictvtelugu.co.in/publictvfolkmusic_2/video.m3u8
-#EXTINF:-1 tvg-id="854" tvg-name="Rv tv folk songs" tvg-country="IN" group-title="Review",Rv tv folk songs
+#EXTINF:-1 tvg-id="854" tvg-name="Rv tv folk songs" tvg-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rv-tv-folk-songs.svg" group-title="Review",Rv tv folk songs
 https://vvsolutions-server14.in/siticablemovies_31/video.m3u8
-#EXTINF:-1 tvg-id="54" tvg-name="tharun movies" tvg-country="IN" group-title="Review",tharun movies
+#EXTINF:-1 tvg-id="54" tvg-name="tharun movies" tvg-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tharun-movies.svg" group-title="Review",tharun movies
 https://streaming.livebox.co.in/Tharunmovieshls/live.m3u8
 #EXTINF:-1 tvg-id="ThikanaTV.us" tvg-name="Thikana TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/thikana.png" channel-id="ThikanaTV.us" tvg-country="US" tvg-language="ben" group-title="Review",Thikana TV
 https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
@@ -3213,7 +3213,7 @@ https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
 https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="SomoyNewsTV.bd" tvg-name="Somoy TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/somoy-tv.png" channel-id="SomoyNewsTV.bd" tvg-country="BD" tvg-language="ben" group-title="Review",Somoy TV
 https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8
-#EXTINF:-1 tvg-id="201" tvg-name="SR MUSIC" tvg-country="IN" x-discovery-source-country="IN" group-title="Review",SR MUSIC
+#EXTINF:-1 tvg-id="201" tvg-name="SR MUSIC" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sr-music.svg" group-title="Review",SR MUSIC
 http://srnet.bmlive.net:1935/srmusic/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="StarSports2.in" tvg-name="Star Sports 2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-2.png" channel-id="StarSports2.in" tvg-country="IN" tvg-language="eng" group-title="Review",Star Sports 2
 https://tvsen7.aynaott.com/ssport2hd/index.m3u8
@@ -3237,3 +3237,5 @@ https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?h
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="WOWKidz.in@Telugu" tvg-name="WOW Kidz Telugu" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/wow-kidz-telugu.png" channel-id="WOWKidz.in@Telugu" tvg-country="IN" tvg-language="tel" group-title="Review",WOW Kidz Telugu
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+
+
