@@ -1090,6 +1090,11 @@ def final_mode(playlist, report, baseline, mode):
             errors.append(f"New International row has unknown country evidence: {entry['name']}")
     ordering_ok = True
     required = ["International permanent group order"]
+    baseline_url_counts = Counter(stream_url_key(e["url"]) for e in before_entries)
+    url_counts = Counter(stream_url_key(e["url"]) for e in entries)
+    duplicate_count = sum(max(0, count - max(1, baseline_url_counts[url])) for url, count in url_counts.items())
+    if duplicate_count:
+        errors.append(f"{duplicate_count} duplicate stream URLs remain")
     if mode == "international":
         errors.extend(international_group_layout_issues(new_entries, []))
         try:
