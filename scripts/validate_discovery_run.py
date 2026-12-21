@@ -782,11 +782,12 @@ def probe_mode(playlist, report, baseline, mode):
     # catches accidental loss or rewriting of owner-curated blocks during
     # Review insertion, queue cleanup, or future block assembly changes.
     new_text = "\n".join(new_lines).rstrip() + "\n"
-    if p.name == "IPTV-Playlist.m3u" and "#PLAYLIST-STUDIO-CATEGORIES:" in new_text:
-        # Minimal validation fixtures may carry a reduced registry. Enforce the
-        # canonical contract only when the playlist declares the exact contract.
-        if iptv_group_order.extract_registry(new_text) == iptv_group_order.load_order():
-            iptv_group_order.validate_text(new_text)
+    if p.name == "IPTV-Playlist.m3u":
+        if "#PLAYLIST-STUDIO-CATEGORIES:" in new_text:
+            # Minimal validation fixtures may carry a reduced registry. Enforce the
+            # canonical contract only when the playlist declares the exact contract.
+            if iptv_group_order.extract_registry(new_text) == iptv_group_order.load_order():
+                iptv_group_order.validate_text(new_text)
     _, reconstructed_entries, _ = parse_playlist(new_text)
     if not baseline_entries_preserved(before_entries, reconstructed_entries):
         append_section(
