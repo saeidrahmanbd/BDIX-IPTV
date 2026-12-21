@@ -405,15 +405,20 @@ def render_playlist(preamble, blocks):
     if REVIEW not in registry:
         pos = next((i for i, g in enumerate(registry) if g == "Backup"), len(registry))
         registry.insert(pos, REVIEW)
+    # Legacy discovery queues are no longer valid published groups. The
+    # health workflow does not have enough discovery-policy context to promote
+    # these rows safely, so preserve their complete metadata and stream URL but
+    # quarantine them in Review for the dedicated reorganization workflow.
+    legacy_queues = {"new channels", "new backups", "new backup"}
+    for block in blocks:
+        if group_of(block[0]).strip().casefold() in legacy_queues:
+            block[0] = set_group(block[0], REVIEW)
     # Preserve the permanent International registry exactly. Newly materialized
-    # country groups are appended after the complete baseline, never inserted
-    # ahead of International or into another owner's fixed group sequence.
+    # country groups are appended after the complete baseline.
     present_groups = {group_of(block[0]) for block in blocks if group_of(block[0])}
     registry = international_policy.group_order_policy.merge_order(set(registry) | present_groups)
     preamble[idx] = "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry, ensure_ascii=False)
-    # Preserve existing row order within each group. Only rows whose group
-    # changed through an explicitly authorized Review recovery move to the
-    # registered destination group; no global alphabetical rewrite is done.
+    # Preserve existing row order within each group; no global alphabetical rewrite.
     grouped = {group: [] for group in registry}
     for block in blocks:
         grouped.setdefault(group_of(block[0]), []).append(block)
