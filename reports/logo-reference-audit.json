@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5744,
-  "all_explicitly_referenced_logo_files": 3143,
-  "runtime_referenced_logo_files": 3141,
-  "playlist_referenced_logo_files": 3045,
-  "apparently_unreferenced_by_any_text_file": 2601,
-  "apparently_unreferenced_by_runtime_sources": 2603,
+  "all_explicitly_referenced_logo_files": 3141,
+  "runtime_referenced_logo_files": 3139,
+  "playlist_referenced_logo_files": 3041,
+  "apparently_unreferenced_by_any_text_file": 2603,
+  "apparently_unreferenced_by_runtime_sources": 2605,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -11271,10 +11271,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/e40-1080p.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/eawaz-tv-a2548114adfcef81a306.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -11299,7 +11295,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/ebs-musika-720p-cb7d702a48.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/ecovision-a29186221d.png": [
       "International-Playlist.m3u",
@@ -12229,8 +12226,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/fmh-movies-0d9b9c72dc198e5613eb.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/fmtv-83c0af144c.png": [
@@ -12565,10 +12560,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/go-tv-720p.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/go3-sport-1-67d7ab5ff2.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -12686,8 +12677,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/green-entertainment-d659ccd3fc622bfcc99a.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/green-gold-tv.png": [
@@ -18559,6 +18548,7 @@
     ],
     "logos/starz-2268f0524a32f16013ac.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/starz-comedy-b4f7a4d16e.png": [
@@ -26023,10 +26013,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/e40-1080p.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/eawaz-tv-a2548114adfcef81a306.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -26051,7 +26037,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/ebs-musika-720p-cb7d702a48.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/ecovision-a29186221d.png": [
       "International-Playlist.m3u",
@@ -26984,8 +26971,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/fmh-movies-0d9b9c72dc198e5613eb.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/fmtv-83c0af144c.png": [
@@ -27321,10 +27306,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
-    "logos/go-tv-720p.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/go3-sport-1-67d7ab5ff2.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -27444,8 +27425,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/green-entertainment-d659ccd3fc622bfcc99a.png": [
-      "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/green-gold-tv.png": [
@@ -33341,6 +33320,7 @@
     ],
     "logos/starz-2268f0524a32f16013ac.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/starz-comedy-b4f7a4d16e.png": [
@@ -36958,6 +36938,7 @@
     "logos/doyel-radio.png",
     "logos/duronto-tv.png",
     "logos/e-vidya-4.png",
+    "logos/e40-1080p.png",
     "logos/ekamra-nilach-akra.png",
     "logos/ekushey-tv.png",
     "logos/ellinikos-fm-720p.png",
@@ -36979,6 +36960,7 @@
     "logos/gangaur.png",
     "logos/geo-news.png",
     "logos/global-tv.png",
+    "logos/go-tv-720p.png",
     "logos/god-stands-tv-urdu.png",
     "logos/golf-sports.png",
     "logos/good-news-today.png",

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T00:20:27.768025+00:00",
+  "generated_at_utc": "2026-12-21T02:05:54.329280+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,7 +11,7 @@
     "International-Playlist.m3u": 4171
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "97a5b80bcbeec4398c7d1dd697d1093c8125d105948ff56ce5d1b51bb60575cc",
+    "IPTV-Playlist.m3u": "25d7f452d0916dcb11ed2e644c38e56ffc2f7fbf425ce2d2a46670abdda7bf72",
     "International-Playlist.m3u": "20b8a0688cd887b11d204b1ad8263962fe666c7cf7d38ab0730b371b33e97a08"
   },
   "status_counts": {
@@ -20326,6 +20326,19 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 3133,
+      "channel_name": "Star Movies",
+      "tvg_id": "StarMovies.in",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-movies-2087bb49.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 3135,
       "channel_name": "9X Jhakaas",
       "tvg_id": "",
       "channel_id": "",
@@ -20338,7 +20351,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3135,
+      "line": 3137,
       "channel_name": "Aakaash Aath",
       "tvg_id": "AakaashAath.in@SD",
       "channel_id": "",
@@ -20351,7 +20364,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3137,
+      "line": 3139,
       "channel_name": "Asianet HD (720p)",
       "tvg_id": "Asianet.in@HD",
       "channel_id": "",
@@ -20364,7 +20377,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3139,
+      "line": 3141,
       "channel_name": "Asianet Middle East (576p)",
       "tvg_id": "AsianetMiddleEast.in@SD",
       "channel_id": "",
@@ -20377,7 +20390,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3142,
+      "line": 3144,
       "channel_name": "Asianet Middle East",
       "tvg_id": "AsianetMiddleEast.in@SD",
       "channel_id": "",
@@ -20390,7 +20403,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3144,
+      "line": 3146,
       "channel_name": "Epic Bharat (576p)",
       "tvg_id": "EpicBharat.in@SD",
       "channel_id": "",
@@ -20403,7 +20416,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3147,
+      "line": 3149,
       "channel_name": "Epic TV (1080p)",
       "tvg_id": "EpicTV.in@SD",
       "channel_id": "",
@@ -20416,7 +20429,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3149,
+      "line": 3151,
       "channel_name": "Epic TV Digital (1080p)",
       "tvg_id": "EpicTV.in@Digital",
       "channel_id": "",
@@ -20429,7 +20442,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3151,
+      "line": 3153,
       "channel_name": "Goldmines (576p)",
       "tvg_id": "Goldmines.in@SD",
       "channel_id": "",
@@ -20442,21 +20455,8 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3154,
+      "line": 3156,
       "channel_name": "Goldmines (576p)",
-      "tvg_id": "Goldmines.in@SD",
-      "channel_id": "",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
-      "registry_conflict": ""
-    },
-    {
-      "playlist": "IPTV-Playlist.m3u",
-      "line": 3157,
-      "channel_name": "Goldmines",
       "tvg_id": "Goldmines.in@SD",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png",
@@ -20469,6 +20469,19 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 3159,
+      "channel_name": "Goldmines",
+      "tvg_id": "Goldmines.in@SD",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 3161,
       "channel_name": "Goldmines 2 (576p)",
       "tvg_id": "Goldmines2.in@SD",
       "channel_id": "",
@@ -20481,7 +20494,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3162,
+      "line": 3164,
       "channel_name": "Goldmines 2",
       "tvg_id": "Goldmines2.in@SD",
       "channel_id": "",
@@ -20494,7 +20507,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3164,
+      "line": 3166,
       "channel_name": "Goldmines Action",
       "tvg_id": "GoldminesAction.in@SD",
       "channel_id": "",
@@ -20507,7 +20520,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3166,
+      "line": 3168,
       "channel_name": "Goldmines Bollywood (576p)",
       "tvg_id": "GoldminesBollywood.in@SD",
       "channel_id": "",
@@ -20520,7 +20533,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3169,
+      "line": 3171,
       "channel_name": "Goldmines Bollywood",
       "tvg_id": "GoldminesBollywood.in",
       "channel_id": "",
@@ -20533,7 +20546,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3171,
+      "line": 3173,
       "channel_name": "GTC Punjabi",
       "tvg_id": "GTCPunjabi.in@SD",
       "channel_id": "",
@@ -20546,7 +20559,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3173,
+      "line": 3175,
       "channel_name": "Insync (576p)",
       "tvg_id": "Insync.in@SD",
       "channel_id": "",
@@ -20559,7 +20572,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3176,
+      "line": 3178,
       "channel_name": "Isai Aruvi (576p)",
       "tvg_id": "IsaiAruvi.in@SD",
       "channel_id": "",
@@ -20572,7 +20585,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3178,
+      "line": 3180,
       "channel_name": "Kerala Vision",
       "tvg_id": "KeralaVision.in@SD",
       "channel_id": "",
@@ -20585,7 +20598,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3180,
+      "line": 3182,
       "channel_name": "Mazhavil Manorama",
       "tvg_id": "MazhavilManorama.in@SD",
       "channel_id": "",
@@ -20598,24 +20611,11 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3182,
+      "line": 3184,
       "channel_name": "Movies Now HD (1080p)",
       "tvg_id": "MoviesNow.in@HD",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/movies-now.png",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
-      "registry_conflict": ""
-    },
-    {
-      "playlist": "IPTV-Playlist.m3u",
-      "line": 3184,
-      "channel_name": "Movies Now + (1080p)",
-      "tvg_id": "MoviesNowPlus.in@SD",
-      "channel_id": "",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/movies-now-plus-0cafc6cc49572c25cbc8.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -20625,10 +20625,10 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 3186,
-      "channel_name": "Movies Now HD (1080p)",
-      "tvg_id": "MoviesNow.in@HD",
+      "channel_name": "Movies Now + (1080p)",
+      "tvg_id": "MoviesNowPlus.in@SD",
       "channel_id": "",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/movies-now.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/movies-now-plus-0cafc6cc49572c25cbc8.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -20638,10 +20638,10 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 3188,
-      "channel_name": "Movies Now + (1080p)",
-      "tvg_id": "MoviesNowPlus.in@SD",
+      "channel_name": "Movies Now HD (1080p)",
+      "tvg_id": "MoviesNow.in@HD",
       "channel_id": "",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/movies-now-plus-0cafc6cc49572c25cbc8.png",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/movies-now.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
@@ -20664,6 +20664,19 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 3192,
+      "channel_name": "Movies Now + (1080p)",
+      "tvg_id": "MoviesNowPlus.in@SD",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/movies-now-plus-0cafc6cc49572c25cbc8.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 3194,
       "channel_name": "Pasand TV (576p)",
       "tvg_id": "PasandTV.in@SD",
       "channel_id": "",
@@ -20676,7 +20689,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3195,
+      "line": 3197,
       "channel_name": "Pear TV (576p)",
       "tvg_id": "PearTV.in@SD",
       "channel_id": "",
@@ -20689,7 +20702,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3198,
+      "line": 3200,
       "channel_name": "Sana TV (576p) [Not 24/7]",
       "tvg_id": "SanaTV.in@SD",
       "channel_id": "",
@@ -20702,7 +20715,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3200,
+      "line": 3202,
       "channel_name": "Shemaroo Josh (720p)",
       "tvg_id": "ShemarooJosh.in@SD",
       "channel_id": "",
@@ -20715,7 +20728,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3202,
+      "line": 3204,
       "channel_name": "Siri Kannada",
       "tvg_id": "SiriKannada.in@SD",
       "channel_id": "",
@@ -20728,7 +20741,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3204,
+      "line": 3206,
       "channel_name": "Sony Aath",
       "tvg_id": "SonyAath.in@SD",
       "channel_id": "",
@@ -20741,7 +20754,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3206,
+      "line": 3208,
       "channel_name": "Spondon",
       "tvg_id": "Spondon.in@SD",
       "channel_id": "",
@@ -20754,7 +20767,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3208,
+      "line": 3210,
       "channel_name": "Star Gold HD",
       "tvg_id": "",
       "channel_id": "",
@@ -20767,7 +20780,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3210,
+      "line": 3212,
       "channel_name": "Star Gold Select HD",
       "tvg_id": "",
       "channel_id": "",
@@ -20780,24 +20793,11 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3212,
+      "line": 3214,
       "channel_name": "Star Jalsha",
       "tvg_id": "",
       "channel_id": "",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-jalsha.png",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
-      "registry_conflict": ""
-    },
-    {
-      "playlist": "IPTV-Playlist.m3u",
-      "line": 3214,
-      "channel_name": "Star Movies",
-      "tvg_id": "StarMovies.in",
-      "channel_id": "",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-movies-2087bb49.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
