@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5772,
-  "all_explicitly_referenced_logo_files": 3113,
-  "runtime_referenced_logo_files": 3111,
+  "all_explicitly_referenced_logo_files": 3110,
+  "runtime_referenced_logo_files": 3108,
   "playlist_referenced_logo_files": 2966,
-  "apparently_unreferenced_by_any_text_file": 2659,
-  "apparently_unreferenced_by_runtime_sources": 2661,
+  "apparently_unreferenced_by_any_text_file": 2662,
+  "apparently_unreferenced_by_runtime_sources": 2664,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -12045,18 +12045,12 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/filmrise-classic-tv-720p-0e9327c5d8.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/filmrise-forensic-files-720p-56ce9d346d.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/filmrise-western-720p-7d3f145be0.png": [
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/filmrise-westerns.png": [
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/filmuadrama-1080p.png": [
@@ -13276,9 +13270,6 @@
     ],
     "logos/international/cuckold.png": [
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/international/euro-indie-music-chart-tv-360p.png": [
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/famatv-1080p-not-24-7.png": [
@@ -26504,18 +26495,12 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
-    "logos/filmrise-classic-tv-720p-0e9327c5d8.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/filmrise-forensic-files-720p-56ce9d346d.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/filmrise-western-720p-7d3f145be0.png": [
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/filmrise-westerns.png": [
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/filmuadrama-1080p.png": [
@@ -27743,9 +27728,6 @@
     ],
     "logos/international/cuckold.png": [
       "International-Playlist.m3u",
-      "reports/logo-authenticity-manifest.json"
-    ],
-    "logos/international/euro-indie-music-chart-tv-360p.png": [
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/famatv-1080p-not-24-7.png": [
@@ -36392,7 +36374,9 @@
     "logos/fast-sports.png",
     "logos/filamchi-bhojpuri.png",
     "logos/filmbox.png",
+    "logos/filmrise-classic-tv-720p-0e9327c5d8.png",
     "logos/filmrise-westerns-converted-3aa5e13d29.png",
+    "logos/filmrise-westerns.png",
     "logos/filmua-live-b70299cedc.png",
     "logos/fm-plus-tv-720p.png",
     "logos/france-24.png",
@@ -36772,6 +36756,7 @@
     "logos/international/etv-beats-1080p.png",
     "logos/international/etv-cinema-396p.png",
     "logos/international/etv-plus-396p.png",
+    "logos/international/euro-indie-music-chart-tv-360p.png",
     "logos/international/europa-plus-tv-1080p.png",
     "logos/international/evrokino-hd-1080p.png",
     "logos/international/exa-tv.png",
