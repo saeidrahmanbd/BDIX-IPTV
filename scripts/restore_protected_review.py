@@ -403,6 +403,8 @@ def authorized_new_channel_promotion_target(info: str, url: str, original_group:
 
 # Exact New Channels -> Review quarantines for uncertain, prohibited, or duplicate candidates.
 AUTHORIZED_NEW_CHANNEL_TO_REVIEW_MIGRATIONS = {
+    "b4ubhojpuri": ["https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8"],
+    "zeebangla": ["https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8"],
     "30atvclassicmovies": ["https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8"],
     "californiamusicchannel": ["https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8"],
     "classiccinema": ["https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8"],
