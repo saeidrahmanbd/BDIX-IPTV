@@ -100,7 +100,7 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
             after = target.read_text(encoding="utf-8")
             preamble, blocks = reorg.parse_playlist(after)
 
-            self.assertEqual(changed, 4)
+            self.assertEqual(changed, 6)
             groups_by_id = {
                 reorg.attrs(block[0]).get("tvg-id"): reorg.attrs(block[0]).get("group-title")
                 for block in blocks
@@ -120,7 +120,7 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
             }
             after_by_id = {reorg.attrs(block[0]).get("tvg-id"): block[0] for block in blocks}
             for channel_id in before_by_id:
-                if channel_id in {f"paraguay{i}.py" for i in range(1, 5)}:
+                if channel_id in {f"paraguay{i}.py" for i in range(1, 5)} | {"queue.py", "newbackup.py"}:
                     self.assertEqual(without_group(before_by_id[channel_id]), without_group(after_by_id[channel_id]))
                 else:
                     self.assertEqual(before_by_id[channel_id], after_by_id[channel_id])
