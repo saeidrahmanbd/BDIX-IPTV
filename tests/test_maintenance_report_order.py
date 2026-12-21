@@ -404,7 +404,7 @@ class MaintenanceReportOrderTests(unittest.TestCase):
 
     def test_maintenance_pushes_obey_daily_guard_instead_of_commit_message_marker(self):
         workflow = WORKFLOW.read_text(encoding="utf-8")
-        maintain = workflow.split("\\n  maintain:\\n", 1)[1].split("\\n  # Report/dashboard recovery", 1)[0]
+        maintain = workflow.split("\n  maintain:\n", 1)[1].split("\n  # Report/dashboard recovery", 1)[0]
         condition = next(line.strip() for line in maintain.splitlines() if line.strip().startswith("if:"))
         self.assertIn("needs.daily_guard.outputs.should_run == 'true'", condition)
         self.assertNotIn("github.event_name == 'push' && startsWith", condition)
