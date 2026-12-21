@@ -421,12 +421,16 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
     def test_new_backups_are_not_subject_to_discovery_country_or_genre_filter(self):
         playlist = (
             '#EXTM3U\\n'
+            '#EXTINF:-1 tvg-id="SportsChannel.us" tvg-country="US" group-title="New Channels",'
+            'Sports Channel New Discovery\\n'
+            'https://example.invalid/sports-channel-new.m3u8\\n'
             '#EXTINF:-1 tvg-id="SportsChannel.us" tvg-country="US" group-title="New Backups",'
             'Sports Channel Alternate\\n'
             'https://example.invalid/sports-channel-backup.m3u8\\n'
         )
         filtered, removed = purge_forbidden_existing_queue_rows(playlist)
-        self.assertEqual(removed, [])
+        self.assertEqual(removed, ["Sports Channel New Discovery"])
+        self.assertNotIn('group-title="New Channels",Sports Channel New Discovery', filtered)
         self.assertIn('group-title="New Backups",Sports Channel Alternate', filtered)
 
     def test_existing_indian_sports_queue_rows_are_purged_but_bangladeshi_sports_are_kept(self):
