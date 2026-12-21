@@ -358,15 +358,27 @@ def playlist_entry_country_code(tvg_id, tvg_country="", group=""):
 
 
 def active_playlist_country_codes():
-    """Return country codes represented by active entries in IPTV-Playlist.m3u."""
+    """Return country codes represented by active entries in the configured playlists."""
     countries = set()
     for playlist_path in PLAYLISTS:
         if not playlist_path.is_file():
             continue
-        current = None
         for line in playlist_path.read_text(encoding="utf-8-sig").splitlines():
-            if line.startswith("#EXTINF:"):
-                current = dict(re.findall(r'([\w-]+)="([^"]
+            if not line.startswith("#EXTINF:"):
+                continue
+            attrs = dict(re.findall(r'([\\w-]+)="([^"]*)"', line))
+            group = attrs.get("group-title", "").strip()
+            tvg_country = attrs.get("tvg-country", "").strip()
+            tvg_id = attrs.get("tvg-id", "").strip()
+            country = normalize_country_code(tvg_country) if tvg_country else ""
+            if not country and tvg_id:
+                country = playlist_id_country_code(tvg_id)
+            if not country and group:
+                group_code = COUNTRY_GROUP_CODES.get(group.casefold(), "")
+                country = normalize_country_code(group_code) if group_code else ""
+            if country:
+                countries.add(country)
+    return countries
 
 
 PRIVATE_SOURCE_ENV = "M3U4U_XMLTV_URL"
