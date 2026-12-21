@@ -600,20 +600,16 @@ def main():
    planned_identity.setdefault(identity_key,[]).append(staged_attrs)
    if not is_backup:
     planned_primary.setdefault(identity_key,[]).append(staged_attrs)
- # International discovery publishes to permanent registry groups, Review, or Backup.
- # Legacy queue labels are forbidden. Reclassify existing legacy queue rows only
- # through the conservative reorganization stage in the workflow; they remain
- # preserved in Review until that stage proves a safe permanent destination.
+ # Publish to the permanent International category registry plus Review and Backup.
  existing_group_names=[attrs(b[0]).get("group-title","").strip() for b in existing]
- legacy={"new channels","new backup","new backups"}
- if any(group.casefold() in legacy for group in existing_group_names):
-  raise SystemExit("Legacy International discovery queues must be reorganized before discovery; refusing publication.")
  registry_line=next((line for line in prefix if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")),None)
  if not registry_line:raise SystemExit("Permanent International category registry is missing; refusing publication.")
  try: old_registry=json.loads(registry_line.split(":",1)[1])
  except (IndexError,json.JSONDecodeError) as exc:raise SystemExit(f"Invalid International category registry: {exc}")
  if not isinstance(old_registry,list):raise SystemExit("Invalid International category registry; refusing publication.")
- old_registry=[g for g in old_registry if str(g).strip().casefold() not in legacy]
+ legacy={"new channels","new backup","new backups"}
+ if any(str(group).strip().casefold() in legacy for group in old_registry):
+  raise SystemExit("Legacy International registry categories must be removed by the pre-discovery migration; refusing publication.")
  group_names=existing_group_names+[attrs(row[0]).get("group-title","").strip() for row in additions]
  registry=group_order_policy.merge_order(set(old_registry)|{g for g in group_names if g})
  if any(str(group).strip().casefold() in legacy for group in registry):
