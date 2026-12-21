@@ -263,6 +263,15 @@ def verify(playlist: Path, state: Path):
             target = authorized_new_backup_primary_promotion_target(new_row.get("info", ""), url, "New Backups")
             if target and str(new_row.get("group", "")).strip() == target:
                 approved_new_backup_primary_promotions.add(url)
+    approved_review_to_primary = set()
+    for old_row in expected_rows:
+        url = str(old_row["url"])
+        if str(old_row.get("group", "")).strip() != "Review":
+            continue
+        for new_row in after_by_url.get(url, []):
+            target = authorized_review_to_primary_target(new_row.get("info", ""), url, "Review")
+            if target and str(new_row.get("group", "")).strip() == target:
+                approved_review_to_primary.add(url)
     approved_review_to_backup = set()
     for old_row in expected_rows:
         url = str(old_row["url"])
@@ -275,7 +284,7 @@ def verify(playlist: Path, state: Path):
                 and bool(identity_keys(new_row) & active_identity_keys)
             ):
                 approved_review_to_backup.add(url)
-    order_exceptions = moved_to_review | approved_backup_promotions | approved_review_to_backup | approved_new_channel_promotions | approved_new_backup_to_backup | approved_new_backup_primary_promotions
+    order_exceptions = moved_to_review | approved_backup_promotions | approved_review_to_primary | approved_review_to_backup | approved_new_channel_promotions | approved_new_backup_to_backup | approved_new_backup_primary_promotions
     old_order = [
         str(row["url"]) for row in expected_rows
         if str(row["url"]) not in order_exceptions
