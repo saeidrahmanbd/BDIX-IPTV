@@ -258,9 +258,9 @@ def classify(a, name, group, country, promote_backup=False):
     joined = f"{name} {a.get('tvg-name', '')} {a.get('tvg-id', '')} {a.get('channel-id', '')} {a.get('group-title', '')}"
     if re.search(r"\b(?:radio station|radio|fm radio|am radio)\b", joined, re.I) or group_key == "radio":
         return None, None, "test/VOD/non-TV name"
-    if group_key in QUEUE_GROUPS:
-        # Discovery queues are manual-review destinations, never migration sources.
-        return group, infer_kind(name, group, a), None
+    # Legacy queue rows must reach the policy-aware migration block below.
+    # New Channels require country/genre and local-logo evidence; New Backups
+    # require a matching primary or are quarantined in Review.
 
     # Known religious identities must never be relabelled as Music by provider metadata.
     # Other already-curated owner groups remain protected; new/International candidates
@@ -546,6 +546,16 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
         raise SystemExit("International-Playlist.m3u is missing; refusing country-group reconciliation.")
     original = playlist_path.read_text(encoding="utf-8-sig")
     preamble, blocks = parse_playlist(original)
+    # Legacy discovery queues are no longer published categories. Preserve their
+    # streams and metadata, but move them to Review before threshold checks.
+    queue_rows_reviewed = 0
+    for block in blocks:
+        if block and block[0].startswith("#EXTINF:"):
+            current_group = str(attrs(block[0]).get("group-title") or "").strip()
+            if current_group.casefold() in QUEUE_GROUPS:
+                pattern = re.compile(r'(\\bgroup-title=")[^"]*(")')
+                block[0] = pattern.sub(lambda match: match.group(1) + "Review" + match.group(2), block[0], count=1)
+                queue_rows_reviewed += 1
     registry_indices = [
         index for index, line in enumerate(preamble)
         if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")
@@ -559,6 +569,11 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
         raise SystemExit(f"Invalid International category registry: {exc}") from exc
     if not isinstance(registry, list):
         raise SystemExit("International category registry must be a list.")
+
+    registry = [
+        group for group in registry
+        if str(group).strip().casefold() not in QUEUE_GROUPS
+    ]
 
     country_labels = {
         ("pakistani" if code == "PK" else discovery.country_group(code).casefold()): code
@@ -593,7 +608,7 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
         code for code, names in identities.items()
         if len(names) >= discovery.COUNTRY_THRESHOLD
     }
-    changes = 0
+    changes = queue_rows_reviewed
     for index, block in enumerate(blocks):
         code = row_codes.get(index)
         if not code or not block or not block[0].startswith("#EXTINF:"):
