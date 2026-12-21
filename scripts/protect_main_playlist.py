@@ -8,7 +8,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from restore_protected_review import authorized_primary_group_migration_target, authorized_backup_migration_target, authorized_review_to_primary_target, authorized_new_channel_promotion_target, authorized_new_backup_primary_promotion_target, is_authorized_new_backup_to_backup_migration, is_authorized_primary_to_review_migration, is_authorized_removal
+from restore_protected_review import authorized_primary_group_migration_target, authorized_backup_migration_target, authorized_review_to_primary_target, authorized_new_channel_promotion_target, authorized_new_backup_primary_promotion_target, is_authorized_new_backup_to_backup_migration, is_authorized_new_channel_to_review_migration, is_authorized_primary_to_review_migration, is_authorized_removal
 from stream_credential_policy import classify_sensitive_stream_url
 
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
@@ -172,6 +172,16 @@ def verify(playlist: Path, state: Path):
             f'group-title="{group}",{row.get("name", "")}'
         ))
         if is_authorized_removal(info, str(row.get("url", ""))):
+            allowed_indexes.add(index)
+            continue
+
+        if group == "New Channels" and any(
+            str(current.get("url", "")) == str(row.get("url", ""))
+            and is_authorized_new_channel_to_review_migration(
+                str(current.get("info", "")), str(row.get("url", "")), group
+            )
+            for current in after
+        ):
             allowed_indexes.add(index)
             continue
 

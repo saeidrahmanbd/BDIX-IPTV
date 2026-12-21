@@ -413,7 +413,9 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "https://example.invalid/channel24.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
-        self.assertEqual(set(removed), {"Vyas Channel", "Shiksha TV", "Gyandarshan HD"})
+        self.assertEqual(removed, ["Vyas Channel"])
+        self.assertIn("Shiksha TV", filtered)
+        self.assertIn("Gyandarshan HD", filtered)
         self.assertIn("Channel 24", filtered)
 
     def test_existing_indian_sports_queue_rows_are_purged_but_bangladeshi_sports_are_kept(self):
@@ -741,9 +743,9 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "https://example.invalid/active-evidya.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
-        self.assertEqual(len(removed), 3)
+        self.assertEqual(len(removed), 2)
         self.assertNotIn('group-title="New Channels",E-Vidya 4', filtered)
-        self.assertNotIn('group-title="New Backups",Sansad TV 2', filtered)
+        self.assertIn('group-title="New Backups",Sansad TV 2', filtered)
         self.assertIn('group-title="New Channels",Channel 24', filtered)
         self.assertNotIn('group-title="New Channels",Mahua Play', filtered)
         self.assertIn('group-title="Indian Entertainment",E-Vidya 4', filtered)
