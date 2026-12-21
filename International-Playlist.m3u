@@ -2201,7 +2201,7 @@ http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
 https://gto2000-sportoutdoortv-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.v2beat" tvg-language="ita" channel-id="custom.v2beat" tvg-logo="logos/v2beat.png" tvg-country="IT" tvg-content="Music" group-title="Italy" tvg-name="V2BEAT",V2BEAT
 https://de1se01.v2beat.live/playlist.m3u8
-#EXTINF:-1 tvg-id="custom.radiobrunotv" tvg-name="Radio Bruno TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/radio-bruno-tv.png" tvg-chno="750" channel-id="custom.radiobrunotv" tvg-country="INT" tvg-language="ita" group-title="Italy",Radio Bruno TV
+#EXTINF:-1 tvg-id="custom.radiobrunotv" tvg-name="Radio Bruno TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/radio-bruno-tv.png" tvg-chno="750" channel-id="custom.radiobrunotv" tvg-country="IT" tvg-language="ita" group-title="Italy",Radio Bruno TV
 http://stream7.xdevel.com/video0s975758-1051/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ADNTVPlus.fr" channel-id="ADNTVPlus.fr" tvg-language="eng" tvg-logo="logos/adn-tv-plus-eb66676d396728cd4f8d.png" tvg-country="FR" group-title="Kids" tvg-name="ADN TV+",ADN TV+
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
