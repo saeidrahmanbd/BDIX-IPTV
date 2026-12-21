@@ -1,6 +1,6 @@
 # Update Report
 
-_Last generated: **2026-12-21 02:48 UTC**_
+_Last generated: **2026-12-21 03:07 UTC**_
 
 Source playlist SHA-256: **c99537cf2368b789530e8e45a4b27a5b0deae261ad0161fdc3eb25d4ae059523**
 
@@ -17,8 +17,8 @@ Source playlist SHA-256: **c99537cf2368b789530e8e45a4b27a5b0deae261ad0161fdc3eb2
 | India | **353** |
 | Backup Stream Entries | **454** |
 | IPTV Local Logos | **98.2%** |
-| IPTV EPG Programme Coverage | **PENDING** |
-| IPTV EPG Mapping | **PENDING** |
+| IPTV EPG Programme Coverage | **48%** |
+| IPTV EPG Mapping | **53.7%** |
 | Stream Health Tested | **2114** |
 | Stream Health Failures | **607** |
 | Persistent Failures | **105** |
@@ -56,18 +56,18 @@ Source playlist SHA-256: **c99537cf2368b789530e8e45a4b27a5b0deae261ad0161fdc3eb2
 - **Backup Stream Entries** count playlist rows, not independent CDN/origin infrastructures. Backup independence is reviewed separately.
 
 ## EPG
-- EPG IDs audited: **PENDING — guide not current**
-- Mapped: **PENDING — no current validated guide**
-- Current/future programme coverage: **PENDING — no current validated guide**
-- No mapping: **PENDING — guide not current**
-- EPG metric scope: **IPTV-Playlist.m3u published-guide row (awaiting a valid, fresh published guide)**
+- EPG IDs audited: **986**
+- Mapped: **529 (53.7%)**
+- Current/future programme coverage: **476/986 (48.3%)**
+- No mapping: **457**
+- EPG metric scope: **IPTV-Playlist.m3u published-guide row (verified against both current playlist inventories)**
 - Programme coverage and freshness are measured from the published XMLTV; technical validation checks data integrity, not upstream licensing.
 
 ## Freshness
 | Report | Last generated | Input freshness |
 |---|---|---|
 | Playlist audit | **2026-12-21T02:45:12.736119+00:00** | **CURRENT** |
-| EPG coverage / two-playlist inventory | **2026-12-21T01:18:43+00:00** | **PENDING — guide missing or freshness not PASS** |
+| EPG coverage / two-playlist inventory | **2026-12-21T03:07:44+00:00** | **CURRENT** |
 | Stream health | **2026-12-21T02:47:53+00:00** | **CURRENT** |
 | Pre-publish gate | **2026-12-21T02:45:14+00:00** | **CURRENT** |
 
