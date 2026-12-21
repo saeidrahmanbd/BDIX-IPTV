@@ -1,14 +1,14 @@
 # International Playlist Organization Audit
 
-- Entries before: 4187
+- Entries before: 4185
 - Entries after: 4185
 - Channel names normalized: 0
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1749
-- Pre-existing Review rows preserved: **1269**
+- Backup, Review and protected holding rows examined: 1748
+- Pre-existing Review rows preserved: **1268**
 - Protected/legacy rows quarantined in Review: **1**
 - Matching alternate streams retained in Backup: 470
 - True orphan Backup rows evaluated: 8
@@ -26,7 +26,6 @@
 
 ## Removal summary
 
-- test/VOD/non-TV name: 2
 
 ## Protected Backup/Review/Not Playing entries preserved (policy would have removed them)
 
@@ -41,7 +40,7 @@
 - Brazil: 15
 - Bulgaria: 21
 - Canada: 37
-- Chile: 12
+- Chile: 13
 - China: 7
 - Colombia: 18
 - Costa Rica: 10
@@ -58,7 +57,7 @@
 - Indian Movies: 74
 - Indian Music: 64
 - Indonesia: 6
-- International: 92
+- International: 87
 - Iran: 21
 - Iraq: 7
 - Italy: 34
@@ -88,7 +87,7 @@
 - Uzbekistan: 5
 - Venezuela: 7
 - Vietnam: 11
-- Review: 1288
+- Review: 1292
 - Backup: 470
 - Adult: 392
 - Fashion TV: 1
