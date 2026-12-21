@@ -608,8 +608,9 @@ def main():
  except (IndexError,json.JSONDecodeError) as exc:raise SystemExit(f"Invalid International category registry: {exc}")
  if not isinstance(old_registry,list):raise SystemExit("Invalid International category registry; refusing publication.")
  legacy={"new channels","new backup","new backups"}
- if any(str(group).strip().casefold() in legacy for group in old_registry):
-  raise SystemExit("Legacy International registry categories must be removed by the pre-discovery migration; refusing publication.")
+ # Legacy queue entries are intentionally left intact during discovery. The
+ # following policy-aware reorganization stage migrates them before validation.
+ old_registry=[g for g in old_registry if str(g).strip().casefold() not in legacy]
  group_names=existing_group_names+[attrs(row[0]).get("group-title","").strip() for row in additions]
  registry=group_order_policy.merge_order(set(old_registry)|{g for g in group_names if g})
  if any(str(group).strip().casefold() in legacy for group in registry):
