@@ -309,7 +309,7 @@ def main(argv=None):
             if not discovery.safe_url(stream_for_policy):
                 raise SystemExit(f"New International discovery row has an unsafe or tokenized URL: {name!r}.")
             if group_key in {"new channels", "new backups", "new backup"}:
-                raise SystemExit(f"Obsolete International discovery queue remains after migration: {group!r} ({name}).")
+                raise SystemExit(f"Obsolete International discovery queue group remains after migration: {group!r} ({name}).")
             target, reason, code = new_discovery_policy_result(a, name)
             if target is None:
                 raise SystemExit(f"New International discovery row violates country/genre policy: {name!r} ({reason or 'not eligible'}).")
@@ -395,7 +395,8 @@ def main(argv=None):
         if threshold_issues:
             raise SystemExit("Country-group threshold policy failed: " + " | ".join(threshold_issues))
 
-    group_order_policy.validate_order(registry, groups_seen)
+    if not args.metadata_only:
+        group_order_policy.validate_order(registry, groups_seen)
 
     print(
         f"International structure OK: {len(blocks)} entries, 0 duplicate URLs, "

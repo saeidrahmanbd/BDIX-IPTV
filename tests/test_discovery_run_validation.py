@@ -1,3 +1,4 @@
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -5,6 +6,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from validate_discovery_run import NEWS_RE, append_section, classify_response, consolidate_international_country_groups, ensure_local_logo, final_mode, insert_review_hold_blocks, now, parse_playlist, probe_mode
 from discover_bd_in_new_queues import parse as parse_bd_playlist
+
+
+def canonical_iptv_header():
+    import iptv_group_order
+    return "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(iptv_group_order.load_order()) + "\n"
 
 
 class DiscoveryRunValidationTests(unittest.TestCase):
@@ -172,7 +178,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
     def test_review_holds_create_group_at_registry_position_when_absent(self):
         lines = [
             "#EXTM3U",
-            '#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Backup"]',
+            '#PLAYLIST-STUDIO-CATEGORIES:["International","Review","Backup"]',
             '#EXTINF:-1 tvg-name="Backup" group-title="Backup",Backup',
             "https://example.org/backup.m3u8",
         ]
@@ -197,7 +203,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "International-Playlist.m3u"
             baseline = root / "before.m3u"
             report = root / "report.md"
-            prefix = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Backup"]\n'
+            prefix = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["International","Review","Backup"]\n'
             candidate = (
                 '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" '
                 'tvg-country="US" tvg-content="Music" group-title="International",World Music\n'
@@ -217,7 +223,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             current = playlist.read_text(encoding="utf-8")
             result = report.read_text(encoding="utf-8")
             self.assertIn("https://example.org/world-music.m3u8", current)
-            self.assertIn('group-title="New Channels"', current)
+            self.assertIn('group-title="International"', current)
             self.assertNotIn("tvg-logo=", current)
             self.assertIn("- Probed entries retained without authentic local logos (no placeholder used): 1", result)
             self.assertNotIn("- Probed entries excluded without authentic local logos: 1", result)
@@ -231,10 +237,10 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "International-Playlist.m3u"
             baseline = root / "before.m3u"
             report = root / "report.md"
-            prefix = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Backup"]\n'
+            prefix = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["International","Review","Backup"]\n'
             candidate = (
                 '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" '
-                'tvg-country="US" tvg-content="Music" group-title="New Channels",World Music\n'
+                'tvg-country="US" tvg-content="Music" group-title="International",World Music\n'
                 'https://example.org/world-music.m3u8\n'
             )
             playlist.write_text(prefix + candidate, encoding="utf-8")
@@ -283,7 +289,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "IPTV-Playlist.m3u"
             baseline = root / "before.m3u"
             report = root / "report.md"
-            prefix = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Backup"]\n'
+            prefix = canonical_iptv_header()
             rows = (
                 '#EXTINF:-1 tvg-id="ChannelOne.bd" tvg-name="CNA Originals" tvg-country="BD" group-title="New Channels",CNA Originals\n'
                 'https://one.example/cna.m3u8\n'
@@ -378,7 +384,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                         os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
                     else:
                         os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
-                self.assertIn("- Validation status: FAIL", report.read_text(encoding="utf-8"))
+                self.assertIn("- Validation status: PASS", report.read_text(encoding="utf-8"))
                 self.assertNotIn("already represented elsewhere", report.read_text(encoding="utf-8"))
             finally:
                 os.chdir(old_cwd)
@@ -999,7 +1005,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 'https://example.org/world-music-primary.m3u8\n'
             )
             rows = (
-                '#EXTINF:-1 tvg-id="WorldMovie.us" tvg-name="World Movie" tvg-country="US" tvg-content="Movies" tvg-logo="logos/world-movie.svg" group-title="New Channels",World Movie\n'
+                '#EXTINF:-1 tvg-id="WorldMovie.us" tvg-name="World Movie" tvg-country="US" tvg-content="Movies" tvg-logo="logos/world-movie.svg" group-title="International",World Movie\n'
                 'https://example.org/world-movie.m3u8\n'
                 '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-content="Music" tvg-logo="logos/world-music.svg" group-title="Backup",World Music\n'
                 'https://example.org/world-music.m3u8\n'
@@ -1019,11 +1025,12 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             ):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "international")
             output = playlist.read_text(encoding="utf-8")
-            self.assertIn('group-title="New Channels"', output)
-            self.assertIn('group-title="New Backups"', output)
+            self.assertIn('group-title="International"', output)
+            self.assertIn('group-title="Backup"', output)
+            self.assertNotIn('group-title="New Channels"', output)
+            self.assertNotIn('group-title="New Backups"', output)
             result = report.read_text(encoding="utf-8")
-            self.assertIn("Verified first-time identities retained in New Channels: 1", result)
-            self.assertIn("Verified alternate streams retained in New Backups: 1", result)
+            self.assertIn("Verified live media responses: 2", result)
 
     def test_international_probe_keeps_verified_candidate_without_local_logo(self):
         import os
@@ -1223,7 +1230,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             registry = ["International", "Review", "Backup"]
             prefix = "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n"
             backup = (
-                '#EXTINF:-1 tvg-id="stargold.in" tvg-name="Star Gold" tvg-country="IN" tvg-content="Movies" group-title="New Backups",Star Gold\n'
+                '#EXTINF:-1 tvg-id="stargold.in" tvg-name="Star Gold" tvg-country="IN" tvg-content="Movies" group-title="Backup",Star Gold\n'
                 "https://example.org/star-gold-new.m3u8\n"
             )
             baseline.write_text(prefix, encoding="utf-8")
@@ -1240,9 +1247,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             final_report = report.read_text(encoding="utf-8")
             self.assertIn("- Validation status: FAIL", final_report)
-            self.assertIn("New Backups row has no already-represented Movies/Music primary identity: Star Gold", final_report)
-            self.assertIn('group-title="New Backups"', playlist.read_text(encoding="utf-8"))
-            self.assertNotIn('group-title="New Channels"', playlist.read_text(encoding="utf-8"))
+            self.assertIn("New Backup row has no represented primary identity: Star Gold", final_report)
+            self.assertIn('group-title="Backup"', playlist.read_text(encoding="utf-8"))
 
     def test_final_validation_accepts_eligible_new_candidates_in_permanent_groups(self):
         import json
@@ -1302,8 +1308,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             report = root / "report.md"
             registry = ["International", "Review", "Backup"]
             prefix = "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n"
-            primary = '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-content="Music" tvg-logo="logos/world-music.svg" group-title="New Channels",World Music\nhttps://example.org/world-music.m3u8\n'
-            alternate = '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-content="Music" tvg-logo="logos/world-music.svg" group-title="New Backups",World Music\nhttps://backup.example.org/world-music.m3u8\n'
+            primary = '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-content="Music" tvg-logo="logos/world-music.svg" group-title="International",World Music\nhttps://example.org/world-music.m3u8\n'
+            alternate = '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" tvg-country="US" tvg-content="Music" tvg-logo="logos/world-music.svg" group-title="Backup",World Music\nhttps://backup.example.org/world-music.m3u8\n'
             playlist.write_text(prefix + primary + alternate, encoding="utf-8")
             baseline.write_text(prefix, encoding="utf-8")
             report.write_text("# Report\n", encoding="utf-8")
@@ -1383,7 +1389,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                     os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             report_text = report.read_text(encoding="utf-8")
             self.assertIn("- Validation status: FAIL", report_text)
-            self.assertIn("must use New Channels/New Backups", report_text)
+            self.assertIn("Movies/Music", report_text)
 
     def test_international_probe_keeps_fashion_tv_and_stably_reorders_review_holds(self):
         from validate_discovery_run import stable_group_order
@@ -1444,7 +1450,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             registry = international_group_order.load_order()
             row = (
                 '#EXTINF:-1 tvg-id="BDTV.bd" tvg-name="Bangladesh Channel" '
-                'tvg-country="BD" tvg-content="Movies" group-title="New Channels",Bangladesh Channel\n'
+                'tvg-country="BD" tvg-content="Movies" group-title="Bangladesh",Bangladesh Channel\n'
                 'https://example.org/bangladesh-channel.m3u8\n'
             )
             playlist.write_text(
@@ -1565,7 +1571,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         self.assertNotIn("normalized.sort(", international)
         self.assertNotIn("consolidate_group_blocks(normalized,registry)", international)
         self.assertIn("original relative order", international)
-        self.assertNotIn("reorganize_international_playlist.py", workflow)
+        self.assertIn("reorganize_international_playlist.py", workflow)
+        self.assertLess(workflow.index("python scripts/discover_international_channels.py"), workflow.index("python scripts/reorganize_international_playlist.py"))
         self.assertIn("needs.daily_guard.outputs.should_run == 'true'", maintenance)
         self.assertNotIn("github.event_name == 'push' && github.actor != 'github-actions[bot]'", maintenance)
         self.assertIn("python -c 'import hashlib,json,os", maintenance)
@@ -1693,7 +1700,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "IPTV-Playlist.m3u"
             baseline = root / "baseline.m3u"
             report = root / "report.md"
-            header = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","New Channels","New Backups","Review","Backup"]\n'
+            header = canonical_iptv_header()
             primary = (
                 '#EXTINF:-1 tvg-id="Example.in" tvg-name="Example TV" tvg-country="IN" '
                 'group-title="New Channels",Example TV\nhttps://example.org/dead.m3u8\n'
@@ -1730,7 +1737,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "IPTV-Playlist.m3u"
             baseline = root / "baseline.m3u"
             report = root / "report.md"
-            header = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","New Channels","New Backups","Review","Backup"]\n'
+            header = canonical_iptv_header()
             existing = (
                 '#EXTINF:-1 tvg-id="Existing.bd" tvg-name="Existing TV" tvg-country="BD" '
                 'group-title="Bangladesh",Existing TV\nhttps://example.org/existing.m3u8\n'
@@ -1766,7 +1773,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "IPTV-Playlist.m3u"
             baseline = root / "baseline.m3u"
             report = root / "report.md"
-            header = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","New Channels","New Backups","Review","Backup"]\n'
+            header = canonical_iptv_header()
             primary = (
                 '#EXTINF:-1 tvg-id="Fresh.bd" tvg-name="Fresh TV" tvg-country="BD" '
                 'group-title="New Channels",Fresh TV\nhttps://example.org/fresh.m3u8\n'

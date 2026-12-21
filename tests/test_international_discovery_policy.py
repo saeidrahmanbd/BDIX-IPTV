@@ -1098,9 +1098,8 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
                                  "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
             review = '#EXTINF:-1 tvg-id="same.movie.us" tvg-name="Same Movie" tvg-country="US" group-title="Review",Same Movie\nhttps://example.org/review.m3u8\n'
             queued = '#EXTINF:-1 tvg-id="same.movie.us" tvg-name="Same Movie" tvg-country="US" tvg-content="Movies" group-title="International",Same Movie\nhttps://example.org/queued.m3u8\n'
-            content = header + review + queued
-            baseline.write_text(content, encoding="utf-8")
-            playlist.write_text(content, encoding="utf-8")
+            baseline.write_text(header + review, encoding="utf-8")
+            playlist.write_text(header + queued + review, encoding="utf-8")
             with patch.object(intl_validator, "PLAYLIST", playlist):
                 with self.assertRaisesRegex(SystemExit, "New primary identity already exists elsewhere"):
                     intl_validator.main(["--baseline", str(baseline)])
@@ -1117,8 +1116,8 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             review = '#EXTINF:-1 tvg-id="review.music.us" tvg-name="Review Music" tvg-country="US" group-title="Review",Review Music\nhttps://example.org/review.m3u8\n'
             queued = '#EXTINF:-1 tvg-id="review.music.us" tvg-name="Review Music" tvg-country="US" tvg-content="Music" group-title="Backup",Review Music\nhttps://example.org/alternate.m3u8\n'
             content = header + review + queued
-            baseline.write_text(content, encoding="utf-8")
-            playlist.write_text(content, encoding="utf-8")
+            baseline.write_text(header + review, encoding="utf-8")
+            playlist.write_text(header + review + queued, encoding="utf-8")
             with patch.object(intl_validator, "PLAYLIST", playlist):
                 with self.assertRaisesRegex(SystemExit, "New Backup stream has no represented permanent primary identity"):
                     intl_validator.main(["--baseline", str(baseline)])
@@ -1152,7 +1151,7 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             baseline.write_text(header, encoding="utf-8")
             playlist.write_text(header + candidate, encoding="utf-8")
             with patch.object(intl_validator, "PLAYLIST", playlist):
-                with self.assertRaisesRegex(SystemExit, "no represented permanent Movies/Music primary identity"):
+                with self.assertRaisesRegex(SystemExit, "New Backup stream has no represented permanent primary identity"):
                     intl_validator.main(["--baseline", str(baseline)])
 
 if __name__ == "__main__":

@@ -39,6 +39,8 @@ jobs:
           python-version: '3.12'
       - name: Install repository-declared test dependencies
         run: python -m pip install --disable-pip-version-check -r docs/requirements.txt
+      - name: Normalize referenced logo formats before repository invariants
+        run: python scripts/convert_referenced_logos_to_png.py
       - name: Run complete repository unittest suite
         id: legacy-tests
         continue-on-error: true

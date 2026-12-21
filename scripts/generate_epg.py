@@ -34,6 +34,9 @@ SOURCE_FETCH_WORKERS = 16
 
 FREEEPG_GLOBAL_LITE_SOURCE = "https://www.free-epg.de/api/epg"
 
+# Keep this canonical registry unique and synchronized with epg_coverage.py.
+# Both lists are checked for exact ordering and set equality in CI.
+# Duplicate feeds waste requests and can skew source-health accounting.
 SOURCES = [
     # FreeEPG directs Bangladesh's own M3U to this Global-Lite XMLTV feed.
     # The mapping stage accepts only exact names paired with .bd channel IDs.
@@ -42,6 +45,7 @@ SOURCES = [
     "https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz",
     "https://www.free-epg.de/api/epg/pk.xml.gz",
+    "https://www.open-epg.com/files/pakistan.xml.gz",
     "https://iptv-epg.org/files/epg-in.xml.gz",
     # Additional regional sources also used by the mapping-discovery pass.
     "https://epg.lat/files/in.xml.gz",
@@ -49,7 +53,6 @@ SOURCES = [
     "https://www.free-epg.de/api/epg/in.xml.gz",
     "https://www.free-epg.de/api/epg/us.xml.gz",
     "https://www.open-epg.com/files/india.xml.gz",
-    "https://www.open-epg.com/files/pakistan.xml.gz",
     # Supplemental country guides for international playlist regions improve schedule coverage.
     "https://iptv-epg.org/files/epg-ar.xml.gz",
     "https://iptv-epg.org/files/epg-bg.xml.gz",

@@ -405,15 +405,19 @@ def render_playlist(preamble, blocks):
     if REVIEW not in registry:
         pos = next((i for i, g in enumerate(registry) if g == "Backup"), len(registry))
         registry.insert(pos, REVIEW)
+    # Legacy queues are preserved as Review holds until a full policy-aware
+    # reorganization pass can classify them. Health automation must never promote.
+    legacy_queues = {"new channels", "new backups", "new backup"}
+    registry = [g for g in registry if str(g).strip().casefold() not in legacy_queues]
+    for block in blocks:
+        if group_of(block[0]).strip().casefold() in legacy_queues:
+            block[0] = set_group(block[0], REVIEW)
     # Preserve the permanent International registry exactly. Newly materialized
-    # country groups are appended after the complete baseline, never inserted
-    # ahead of International or into another owner's fixed group sequence.
+    # country groups are appended after the complete baseline.
     present_groups = {group_of(block[0]) for block in blocks if group_of(block[0])}
     registry = international_policy.group_order_policy.merge_order(set(registry) | present_groups)
     preamble[idx] = "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry, ensure_ascii=False)
-    # Preserve existing row order within each group. Only rows whose group
-    # changed through an explicitly authorized Review recovery move to the
-    # registered destination group; no global alphabetical rewrite is done.
+    # Preserve existing row order within each group; no global alphabetical rewrite.
     grouped = {group: [] for group in registry}
     for block in blocks:
         grouped.setdefault(group_of(block[0]), []).append(block)
@@ -650,11 +654,9 @@ def apply_results(text, results, history, check_date, protected_master_urls=None
                     rec["last_ok_date"] = check_date
                 elif state == "fail":
                     rec["last_failure_date"] = check_date
-                action = (
-                    "manual-queue-preserved"
-                    if current.casefold() in {"new channels", "new backup", "new backups"}
-                    else "manual-queue-review-preserved"
-                )
+                # Legacy queue rows are rendered into Review below, so the
+                # event must describe their effective published destination.
+                action = "manual-queue-review-preserved"
             elif protected_adult:
                 # Keep Adult-origin rows present and out of Review regardless of
                 # probe outcome. Health results remain diagnostic only.

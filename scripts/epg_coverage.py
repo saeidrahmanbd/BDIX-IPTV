@@ -119,13 +119,16 @@ REPORT = Path("reports/epg-coverage.md")
 PLAYLIST_AUDIT_REPORT = Path("reports/epg-playlist-audit.md")
 SOURCE_AUDIT_REPORT = Path("reports/epg-source-audit.md")
 BANGLADESH_SOURCE_AUDIT_REPORT = Path("reports/bangladesh-epg-source-audit.md")
+# Canonical source registry is mirrored exactly in generate_epg.py.
 SOURCES = [
-    # FreeEPG recommends Global-Lite for Bangladesh, which has no dedicated country guide.
+    # FreeEPG directs Bangladesh's own M3U to this Global-Lite XMLTV feed.
+    # The mapping stage accepts only exact names paired with .bd channel IDs.
     "https://www.free-epg.de/api/epg",
     "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz",
     "https://www.free-epg.de/api/epg/pk.xml.gz",
+    "https://www.open-epg.com/files/pakistan.xml.gz",
     "https://iptv-epg.org/files/epg-in.xml.gz",
     # Additional regional sources also used by the mapping-discovery pass.
     "https://epg.lat/files/in.xml.gz",
@@ -159,7 +162,7 @@ SOURCES = [
     "https://iptv-epg.org/files/epg-se.xml.gz",
     "https://iptv-epg.org/files/epg-tr.xml.gz",
     "https://iptv-epg.org/files/epg-gb.xml.gz",
-    # Additional country feeds for the International group inside IPTV-Playlist.m3u.
+    # Additional country feeds from iptv-epg.org for active International groups.
     "https://iptv-epg.org/files/epg-at.xml.gz",
     "https://iptv-epg.org/files/epg-au.xml.gz",
     "https://iptv-epg.org/files/epg-cr.xml.gz",
