@@ -592,6 +592,22 @@ AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
     "ptvsports": "Backup",
 })
 
+# Owner-approved 2026-12-21 orphan Backup promotions. Exact stream URL + normalized identity required.
+AUTHORIZED_BACKUP_MIGRATIONS.update({
+    "goldminesaction": ("https://samitaorigin.tangotv.in/GOLDMINESACTION/SAMITAORIGIN/index.m3u8", "Indian Movies"),
+    "goldminesbollywood": ("https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8", "Indian Movies"),
+    "goldminesmovies": ("https://fta.ektv.in/live/51/51_0.m3u8", "Indian Movies"),
+    "starmovies": ("http://tv.cloudcdn.me:80/live.ts?channelId=198&uid=4166&deviceMac=00%3A1A%3A79%3AF3%3A9F%3AF5", "International"),
+    "themovieclub2": ("https://cc-el8oh7stk6uz8.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-el8oh7stk6uz8/da024f5d-822c-45b6-b087-7bc55fa04ed9/3.m3u8", "Indian Movies"),
+})
+AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
+    "goldminesaction": "Backup",
+    "goldminesbollywood": "Backup",
+    "goldminesmovies": "Backup",
+    "starmovies": "Backup",
+    "themovieclub2": "Backup",
+})
+
 def authorized_backup_migration_target(info: str | dict[str, str], url: str) -> str | None:
     """Return the target group only for an explicitly allowlisted name + exact URL."""
     key = normalize_name(display_name(info))
