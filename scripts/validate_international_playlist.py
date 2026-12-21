@@ -203,6 +203,7 @@ def main(argv=None):
         return next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
 
     baseline_pairs = Counter()
+    baseline_queue_urls = Counter()
     baseline_blocks = []
     if args.baseline:
         baseline_path = Path(args.baseline)
@@ -220,7 +221,7 @@ def main(argv=None):
         if current is not None:
             baseline_blocks.append(current)
         baseline_pairs = Counter(tuple(block) for block in baseline_blocks)
-        baseline_queue_urls = Counter(normalized_stream_url(block_url(block)) for block in baseline_blocks
+        baseline_queue_urls.update(normalized_stream_url(block_url(block)) for block in baseline_blocks
             if (attrs(block[0]).get("group-title") or "").strip().casefold() in {"new channels", "new backups", "new backup"}
             and block_url(block))
         # Legacy queue rows may be reclassified, but their URLs must survive.
