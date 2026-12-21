@@ -412,11 +412,11 @@ def render_playlist(preamble, blocks):
     for block in blocks:
         source_group = group_of(block[0]).strip()
         if source_group.casefold() in legacy_queues:
-            marker = re.compile(r'(\\bx-original-group=")[^"]*(")')
+            marker = re.compile(r'(\bx-original-group=")[^"]*(")')
             if marker.search(block[0]):
                 block[0] = marker.sub(lambda m: m.group(1) + source_group + m.group(2), block[0], count=1)
             else:
-                block[0] = re.sub(r"^(#EXTINF:\\S+)", lambda m: m.group(1) + f' x-original-group="{source_group}"', block[0], count=1)
+                block[0] = re.sub(r"^(#EXTINF:\S+)", lambda m: m.group(1) + f' x-original-group="{source_group}"', block[0], count=1)
             block[0] = set_group(block[0], REVIEW)
     registry = [g for g in registry if str(g).strip().casefold() not in legacy_queues]
     # Preserve the permanent International registry exactly. Newly materialized
