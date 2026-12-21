@@ -54,17 +54,21 @@ class MainPlaylistGroupOrderTests(unittest.TestCase):
     def test_maintenance_reconciles_latest_main_before_regression_tests(self):
         workflow = (ROOT / ".github" / "workflows" / "iptv-maintenance.yml").read_text(encoding="utf-8")
         reconcile = workflow.index("      - name: Reconcile latest main before maintenance regression tests")
-        normalize = workflow.index("      - name: Normalize both playlists before maintenance regression tests")
+        normalize = workflow.index("      - name: Normalize IPTV group blocks before maintenance regression tests")
         self.assertLess(reconcile, normalize)
         self.assertIn("git reset --hard FETCH_HEAD", workflow[reconcile:normalize])
 
-    def test_maintenance_runs_group_normalization_before_regression_tests(self):
+    def test_maintenance_defers_international_validation_until_after_queue_migration(self):
         workflow = (ROOT / ".github" / "workflows" / "iptv-maintenance.yml").read_text(encoding="utf-8")
-        normalize_step = workflow.index("      - name: Normalize both playlists before maintenance regression tests")
+        normalize_step = workflow.index("      - name: Normalize IPTV group blocks before maintenance regression tests")
         tests_step = workflow.index("      - name: Run code-level maintenance and report-freshness tests")
+        run_mutations = workflow.index("          run_mutations() {")
+        migration = workflow.index("python scripts/reorganize_international_playlist.py --country-groups-only", run_mutations)
+        final_validation = workflow.index("python scripts/international_group_order.py", migration)
         self.assertLess(normalize_step, tests_step)
         self.assertIn("python scripts/iptv_group_order.py --normalize", workflow[normalize_step:tests_step])
-
+        self.assertNotIn("python scripts/international_group_order.py", workflow[normalize_step:run_mutations])
+        self.assertLess(migration, final_validation)
     def test_discovery_publication_uses_the_canonical_master_contract(self):
         validator = (ROOT / "scripts" / "validate_discovery_run.py").read_text(encoding="utf-8")
         self.assertIn("import iptv_group_order as iptv_group_order", validator)
