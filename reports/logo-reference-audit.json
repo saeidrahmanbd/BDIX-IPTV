@@ -12842,7 +12842,8 @@
     ],
     "logos/heritage-plus.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/hersphere-1080p-geo-blocked-bfaee8d861d4a239eea1.png": [
       "reports/logo-source-registry.json"
@@ -16827,6 +16828,7 @@
     ],
     "logos/radio-bruno-tv.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-ibiza-tv-8295672707edc5478b02.png": [
@@ -16834,6 +16836,7 @@
     ],
     "logos/radio-italia-tv.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -17202,6 +17205,7 @@
     ],
     "logos/rouge-tv-5bb327e21ce347ceaa99.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/rs-sports-2.png": [
@@ -27318,7 +27322,8 @@
     ],
     "logos/heritage-plus.png": [
       "IPTV-Playlist.m3u",
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/hersphere-1080p-geo-blocked-bfaee8d861d4a239eea1.png": [
       "reports/logo-source-registry.json"
@@ -31316,6 +31321,7 @@
     ],
     "logos/radio-bruno-tv.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-ibiza-tv-8295672707edc5478b02.png": [
@@ -31323,6 +31329,7 @@
     ],
     "logos/radio-italia-tv.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -31693,6 +31700,7 @@
     ],
     "logos/rouge-tv-5bb327e21ce347ceaa99.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/rs-sports-2.png": [
