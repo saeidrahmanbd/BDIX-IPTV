@@ -1245,10 +1245,11 @@ def final_mode(playlist, report, baseline, mode):
     ]
     if mode == "international":
         body += [
-            "- First-time verified identities remain in New Channels; verified alternates for represented identities remain in New Backups.",
-            "- Discovery does not promote new candidates into permanent groups or Backup.",
-            "- New Channels entries in this run: " + str(sum(1 for e in new_entries if e["group"].casefold() == "new channels")),
-            "- New Backups entries in this run: " + str(sum(1 for e in new_entries if e["group"].casefold() == "new backups")),
+            "- Verified first-time identities are assigned to permanent country/genre groups; verified alternates are assigned to Backup.",
+            "- Inconclusive new streams are retained in Review; definitive dead streams are excluded.",
+            "- New permanent-group entries in this run: " + str(sum(1 for e in new_entries if e["group"].casefold() not in {"backup", "backups", "review"})),
+            "- New Backup entries in this run: " + str(sum(1 for e in new_entries if e["group"].casefold() in {"backup", "backups"})),
+            "- New Review entries in this run: " + str(sum(1 for e in new_entries if e["group"].casefold() == "review")),
         ]
     if errors:
         body += ["", "### Blockers", *(f"- {e}" for e in errors[:100])]
