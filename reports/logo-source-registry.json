@@ -7043,5 +7043,10 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/kvypSE7.png",
     "notes": "IPTV-org exact ID: TheMovieChannel.us IPTV-org public logo dataset Source page: https://i.imgur.com/kvypSE7.png"
+  },
+  "IPTV-Playlist.m3u|NagorikTV.bd|Nagorik HD|logos/nagorik-90b5d16aaf7a36bb4df6.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/aRDvQpl.png",
+    "notes": "IPTV-org exact ID: NagorikTV.bd IPTV-org public logo dataset Source page: https://i.imgur.com/aRDvQpl.png"
   }
 }

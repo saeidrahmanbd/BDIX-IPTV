@@ -133,7 +133,7 @@ https://app.ncare.live/live-orgin/timetvusa.stream/playlist.m3u8
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/vision24.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 channel-id="btv.bd" tvg-chno="1008" tvg-id="btv.bd" tvg-name="BTV HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-90ed0e0b994c0abc403a.png" tvg-country="BD" group-title="Bangladesh",BTV HD
 http://85.11.189.178:8080/bTV/index.m3u8
-#EXTINF:-1 channel-id="NagorikTV.bd" tvg-id="NagorikTV.bd" tvg-chno="1016" tvg-name="Nagorik HD" tvg-country="BD" group-title="Bangladesh",Nagorik HD
+#EXTINF:-1 channel-id="NagorikTV.bd" tvg-id="NagorikTV.bd" tvg-chno="1016" tvg-name="Nagorik HD" tvg-country="BD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nagorik-90b5d16aaf7a36bb4df6.png" group-title="Bangladesh",Nagorik HD
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/3802.ts
 #EXTINF:-1 channel-id="News21Bangla.bd" tvg-chno="1017" tvg-id="News21Bangla.bd" tvg-name="News 21 Bangla" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/news-21-bangla-tv.png" tvg-country="BD" group-title="Bangladesh",News 21 Bangla
 http://103.190.133.68:1935/news21live/live/chunklist_w54225199.m3u8

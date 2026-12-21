@@ -1,17 +1,17 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-21T06:18:56+00:00**
+Generated: **2026-12-21T06:22:18+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **db2357de50b61e9b09bd80d3791c643fe3be11680312c69dccc457634cc0edca**
-- International-Playlist.m3u SHA-256: **8250d4fa91f58be937b83a1116d8276e64602eac7c4713fb0aa516efc185f3a7**
+- IPTV-Playlist.m3u SHA-256: **d9d65666f40214d06d82a81b6757928810c883e5ef3e848f14e6d60957575469**
+- International-Playlist.m3u SHA-256: **277081e903a83e3ef05fe6ae1c9e86765d9a595cad53e0a148663e7b7d0c74a6**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **1**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
@@ -25,7 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| — | — | — | — | — | none |
+| nagorik-90b5d16aaf7a36bb4df6.png | PNG | PNG | 1601×1784 | 919×1024 | downscaled |
 
 ## Remaining extension mismatches
 

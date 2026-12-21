@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5753,
-  "all_explicitly_referenced_logo_files": 3100,
-  "runtime_referenced_logo_files": 3098,
-  "playlist_referenced_logo_files": 2957,
-  "apparently_unreferenced_by_any_text_file": 2653,
-  "apparently_unreferenced_by_runtime_sources": 2655,
+  "logo_image_files": 5754,
+  "all_explicitly_referenced_logo_files": 3104,
+  "runtime_referenced_logo_files": 3102,
+  "playlist_referenced_logo_files": 2961,
+  "apparently_unreferenced_by_any_text_file": 2650,
+  "apparently_unreferenced_by_runtime_sources": 2652,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -9155,6 +9155,7 @@
     ],
     "logos/btv-90ed0e0b994c0abc403a.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -15440,6 +15441,11 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/nagorik-90b5d16aaf7a36bb4df6.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/nagorik-tv-90b5d16aaf.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -15681,6 +15687,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nick-bangla-26fef2ac19.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -21414,6 +21421,18 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/wow-kidz-tamil-converted-ff1aeb7aa9.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/wow-kidz-telugu.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/wow-kidz.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
     "logos/wu-tang-collection-180efd0d49.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -21949,13 +21968,11 @@
     "logos/a-plus.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/a-spor-537eb67565.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -22242,6 +22259,7 @@
     "logos/amar-bangla-digital.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/amar-bangla.png": [
@@ -23567,6 +23585,7 @@
     ],
     "logos/btv-90ed0e0b994c0abc403a.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
@@ -25946,6 +25965,7 @@
     "logos/espn.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json",
       "tests/test_international_discovery_policy.py",
       "tests/test_international_protected_guard.py"
@@ -27481,6 +27501,7 @@
     "logos/hum-tv.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
+      "README.md",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/hungama.png": [
@@ -29873,6 +29894,11 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/nagorik-90b5d16aaf7a36bb4df6.png": [
+      "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/nagorik-tv-90b5d16aaf.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -30115,6 +30141,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/nick-bangla-26fef2ac19.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
@@ -35867,6 +35894,18 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/wow-kidz-tamil-converted-ff1aeb7aa9.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/wow-kidz-telugu.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/wow-kidz.png": [
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
     "logos/wu-tang-collection-180efd0d49.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -36053,7 +36092,6 @@
     "logos/zee-bangla.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
-      "README.md",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
       "scripts/migrate_external_logos_fixed.py"
@@ -38820,9 +38858,6 @@
     "logos/willow.png",
     "logos/win-tv.png",
     "logos/wow-kidz-tamil-868776711e.png",
-    "logos/wow-kidz-tamil-converted-ff1aeb7aa9.png",
-    "logos/wow-kidz-telugu.png",
-    "logos/wow-kidz.png",
     "logos/xplor.png",
     "logos/xplore-tv-us.png",
     "logos/xtrema-cartoons.png",

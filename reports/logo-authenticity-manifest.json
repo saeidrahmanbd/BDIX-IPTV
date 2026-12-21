@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T06:19:52.787812+00:00",
+  "generated_at_utc": "2026-12-21T06:22:36.098182+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,17 +11,17 @@
     "International-Playlist.m3u": 4186
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "db2357de50b61e9b09bd80d3791c643fe3be11680312c69dccc457634cc0edca",
-    "International-Playlist.m3u": "8250d4fa91f58be937b83a1116d8276e64602eac7c4713fb0aa516efc185f3a7"
+    "IPTV-Playlist.m3u": "d9d65666f40214d06d82a81b6757928810c883e5ef3e848f14e6d60957575469",
+    "International-Playlist.m3u": "277081e903a83e3ef05fe6ae1c9e86765d9a595cad53e0a148663e7b7d0c74a6"
   },
   "status_counts": {
-    "needs_review": 4704,
-    "third_party_verified": 1092
+    "needs_review": 4703,
+    "third_party_verified": 1093
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
-      "needs_review": 1522,
-      "third_party_verified": 88
+      "needs_review": 1521,
+      "third_party_verified": 89
     },
     "International-Playlist.m3u": {
       "needs_review": 3182,
@@ -855,11 +855,11 @@
       "channel_name": "Nagorik HD",
       "tvg_id": "NagorikTV.bd",
       "channel_id": "NagorikTV.bd",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nagorik-90b5d16aaf7a36bb4df6.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/aRDvQpl.png",
+      "reason": "IPTV-org exact ID: NagorikTV.bd IPTV-org public logo dataset Source page: https://i.imgur.com/aRDvQpl.png",
       "registry_conflict": ""
     },
     {
@@ -22006,7 +22006,7 @@
       "channel_name": "Nagorik HD",
       "tvg_id": "NagorikTV.bd",
       "channel_id": "NagorikTV.bd",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nagorik-90b5d16aaf7a36bb4df6.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",
