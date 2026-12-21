@@ -1,17 +1,17 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-21T02:10:51+00:00**
+Generated: **2026-12-21T02:18:18+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **25d7f452d0916dcb11ed2e644c38e56ffc2f7fbf425ce2d2a46670abdda7bf72**
-- International-Playlist.m3u SHA-256: **246007e03fc5c0de12812e13f069cc8df5cfef06e49a5e8843097cf7356def2f**
+- International-Playlist.m3u SHA-256: **f27e139996094d3bd8047a8ac1ad0ada38c7b9cb56d35adb9f2e8d42b5c522aa**
 
 ## Summary
 
-- Safe repairs applied this run: **3**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
@@ -25,9 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| showtime-showcase-e3b866a1bff6be254fed.png | PNG | PNG | 3200×2400 | 1024×768 | downscaled, re-encoded/compressed |
-| sundance-tv-1080p-not-24-7-218eb5ff1f2b68bc9c2e.png | PNG | PNG | 1621×199 | 1024×126 | downscaled, re-encoded/compressed |
-| the-movie-channel-7b8a1438f00e8bde779b.png | PNG | PNG | 3200×2400 | 1024×768 | downscaled, re-encoded/compressed |
+| — | — | — | — | — | none |
 
 ## Remaining extension mismatches
 
