@@ -3,10 +3,10 @@
 """Discover qualified South Asian channel candidates into manual-review queues.
 
 Bangladesh channels remain broadly eligible. India and Pakistan retain their
-positive genre gate and owner exclusions. Supplemental South Asia/language feeds
-expand the search pool but cannot establish country. Each candidate needs a
-country-coded channel ID or matching exact URL/name/country evidence on two
-independent source hosts. Existing primary rows are not removed by discovery exclusions.
+positive genre gate and owner exclusions. Supplemental South Asia/language feeds expand the search pool but cannot
+establish country. India/Pakistan candidates need a country-coded ID or matching
+exact URL/name/country evidence on two independent source hosts. Bangladesh
+candidates remain eligible across genres. Existing primary rows are preserved.
 """
 # Owner-authorized policy-alignment retry marker (2026-11-19).
 # [manual-new-channel-discovery] Fresh daily discovery trigger for 2026-11-20.
@@ -1205,10 +1205,9 @@ def main() -> int:
     # Process results in configured source order for reproducible tie-breaking.
     source_order = {source: index for index, (_, source) in enumerate(SOURCES)}
     fetched_sources.sort(key=lambda item: source_order[item[1]])
-    # Exact stream-URL identity across all successfully fetched feeds. A copy
-    # with no channel-level country inherits it only when the same URL has an
-    # identity-bearing copy with the same normalized name and no conflicting
-    # country. A name match is a required second condition, never sufficient alone.
+    # Exact stream-URL identity across all successfully fetched feeds. A country
+    # claim is corroborated only by the same normalized name and exact URL,
+    # with no conflicting identity-bearing copy; country-coded IDs are strongest.
     url_index = url_identity_index(
         (a, name, url, source)
         for _, source, source_entries, fetch_error in fetched_sources if not fetch_error
@@ -1317,7 +1316,7 @@ def main() -> int:
         "- Automated stream probes remain mandatory. Verified streams are distinguished from inconclusive responses; manual playback review remains the owner's final decision.",
         "- **Country feeds are primary; supplemental region/language feeds are candidate discovery indexes only. Every supplemental candidate must independently resolve to BD, IN or PK from channel ID or tvg-country.**",
         "- Bangladesh channels of all genres are eligible; religious channels must be positively verified as Islamic. Indian and Pakistani candidates must meet the existing positive genre gate and exclusions; no prohibited category is relaxed.",
-        "- Country requires a country-coded channel ID or the same exact stream URL/name/country claim on at least two distinct source hosts. Bare tvg-country claims, feed labels, diaspora status and language never establish country.",
+        "- India/Pakistan country claims require a country-coded channel ID or the same exact stream URL/name/country claim on at least two distinct source hosts. Bangladesh may rely on its own tvg-country metadata; feed labels, diaspora status and language never establish country.",
         "- Existing primary, Backup and Review rows are preserved byte-for-byte; only policy-invalid rows in New Channels/New Backups are removed. Identity-only conflicts remain visible for manual inspection.",
 
         "- Existing playlist EXTINF/URL blocks, group assignments, channel numbers and relative order are preserved byte-for-byte.",
@@ -1329,7 +1328,7 @@ def main() -> int:
         f"- New channels: **{len(new_channels)}**",
         f"- New backups: **{len(new_backups)}**",
         f"- Rejected/held candidates: **{rejected}**",
-        "- Country metadata and language from supplemental feeds are not trusted without a country-coded ID or independent exact-stream corroboration.",
+        "- Supplemental India/Pakistan candidates need a country-coded ID or independent exact-stream corroboration; Bangladesh candidates retain the all-genres allowance.",
         "",
         "## Source coverage", "",
         *(f"- {source}: {count}" for source, count in sorted(source_stats.items())),
