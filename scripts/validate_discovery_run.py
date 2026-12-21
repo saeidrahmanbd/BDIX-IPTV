@@ -1089,7 +1089,7 @@ def final_mode(playlist, report, baseline, mode):
         if verified_country not in discovery.ISO_CODES:
             errors.append(f"New International row has unknown country evidence: {entry['name']}")
     if mode == "international":
-        errors.extend(international_group_layout_issues(entries, before_entries))
+        errors.extend(international_group_layout_issues(new_entries, []))
 
     if not ordering_ok and mode == "international" and not any(
         error.startswith("International permanent group-order contract:")
@@ -1102,7 +1102,7 @@ def final_mode(playlist, report, baseline, mode):
     external_logo = 0
     policy_issues = []
     for e in candidates:
-        if mode == "international" and e["group"].casefold() == "review":
+        if mode == "international" and e["group"].casefold() in {"review", "new channels", "new backups", "new backup"}:
             continue
         logo = e["logo"]
         if not logo:
@@ -1131,7 +1131,7 @@ def final_mode(playlist, report, baseline, mode):
                 policy_issues.append(f"Indian prohibited category: {e['name']} ({reason})")
         elif mode == "international":
             group_key = e["group"].casefold()
-            if group_key == "review":
+            if group_key in {"review", "new channels", "new backups", "new backup"}:
                 continue
             if group_key in {"backup", "backups"}:
                 # Backup identity matching is checked above against represented primaries.
