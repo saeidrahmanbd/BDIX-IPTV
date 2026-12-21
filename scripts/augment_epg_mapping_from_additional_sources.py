@@ -29,7 +29,7 @@ FREEEPG_PAKISTAN_SOURCE = "https://www.free-epg.de/api/epg/pk.xml.gz"
 
 SOURCES = [
     "https://www.free-epg.de/api/epg",
-    FREEEPG_PAKISTAN_SOURCE,
+    "https://www.free-epg.de/api/epg/pk.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz",
