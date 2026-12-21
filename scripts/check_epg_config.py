@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Fail early when EPG source lists or channel aliases drift or contain duplicates."""
+"""Fail early when the canonical EPG source registry or channel aliases drift."""
 import ast
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 COVERAGE = ROOT / "scripts" / "epg_coverage.py"
 GENERATOR = ROOT / "scripts" / "generate_epg.py"
+REGISTRY = ROOT / "scripts" / "epg_source_registry.py"
 
 
 def assignments(path):
@@ -27,6 +28,16 @@ def literal(node, label):
         raise SystemExit(f"ERROR: {label} must be a literal configuration: {exc}")
 
 
+def imports_canonical_registry(path):
+    tree = ast.parse(path.read_text(encoding="utf-8"), filename=str(path))
+    return any(
+        isinstance(node, ast.ImportFrom)
+        and node.module == "epg_source_registry"
+        and any(alias.name == "SOURCES" and alias.asname == "CANONICAL_SOURCES" for alias in node.names)
+        for node in ast.walk(tree)
+    )
+
+
 def duplicate_dict_keys(node, label):
     if not isinstance(node, ast.Dict):
         raise SystemExit(f"ERROR: {label} must be a dictionary literal")
@@ -38,25 +49,17 @@ def duplicate_dict_keys(node, label):
 
 def main():
     coverage = assignments(COVERAGE)
-    generator = assignments(GENERATOR)
-    for label, values in (("coverage", coverage), ("generator", generator)):
-        for required in ("SOURCES",):
-            if required not in values:
-                raise SystemExit(f"ERROR: {required} is missing from {label} script")
+    registry = assignments(REGISTRY)
+    if "SOURCES" not in registry:
+        raise SystemExit("ERROR: canonical SOURCES is missing from epg_source_registry.py")
+    if not imports_canonical_registry(COVERAGE) or not imports_canonical_registry(GENERATOR):
+        raise SystemExit("ERROR: EPG coverage and generator must import the canonical source registry")
 
-    coverage_sources = literal(coverage["SOURCES"], "coverage SOURCES")
-    generator_sources = literal(generator["SOURCES"], "generator SOURCES")
-    if len(coverage_sources) != len(set(coverage_sources)):
-        raise SystemExit("ERROR: duplicate URLs in epg_coverage.py SOURCES")
-    if len(generator_sources) != len(set(generator_sources)):
-        raise SystemExit("ERROR: duplicate URLs in generate_epg.py SOURCES")
-    if coverage_sources != generator_sources:
-        only_coverage = sorted(set(coverage_sources) - set(generator_sources))
-        only_generator = sorted(set(generator_sources) - set(coverage_sources))
-        raise SystemExit(
-            "ERROR: EPG source lists differ. "
-            f"Only coverage={only_coverage}; only generator={only_generator}"
-        )
+    canonical_sources = literal(registry["SOURCES"], "canonical SOURCES")
+    if not isinstance(canonical_sources, (tuple, list)) or not canonical_sources:
+        raise SystemExit("ERROR: canonical SOURCES must be a non-empty tuple/list")
+    if len(canonical_sources) != len(set(canonical_sources)):
+        raise SystemExit("ERROR: duplicate URLs in epg_source_registry.py SOURCES")
 
     for name in ("EPG_ALIASES", "EPG_LOCKS"):
         if name not in coverage:
@@ -71,7 +74,7 @@ def main():
 
     print(
         "EPG configuration check passed: "
-        f"{len(coverage_sources)} synchronized source feeds, "
+        f"{len(canonical_sources)} canonical source feeds, "
         f"{len(literal(coverage['EPG_ALIASES'], 'EPG_ALIASES'))} unique aliases, "
         f"{len(literal(coverage['EPG_LOCKS'], 'EPG_LOCKS'))} unique locks."
     )
