@@ -1038,10 +1038,10 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             report = root / "report.md"
             prefix = (
                 "#EXTM3U\n"
-                '#PLAYLIST-STUDIO-CATEGORIES:["International","Review","New Channels","New Backups","Backup"]\n'
+                '#PLAYLIST-STUDIO-CATEGORIES:["International","Review","Backup"]\n'
             )
             row = (
-                '#EXTINF:-1 tvg-id="NoLogoMovie.us" tvg-name="No Logo Movie" tvg-country="US" tvg-content="Movies" group-title="New Channels",No Logo Movie\n'
+                '#EXTINF:-1 tvg-id="NoLogoMovie.us" tvg-name="No Logo Movie" tvg-country="US" tvg-content="Movies" group-title="International",No Logo Movie\n'
                 'https://example.org/no-logo-movie.m3u8\n'
             )
             playlist.write_text(prefix + row, encoding="utf-8")
@@ -1054,9 +1054,9 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "international")
             output = playlist.read_text(encoding="utf-8")
             self.assertIn("No Logo Movie", output)
-            self.assertIn('group-title="New Channels"', output)
+            self.assertIn('group-title="International"', output)
             self.assertNotIn("tvg-logo=", output)
-            self.assertIn("Kept No Logo Movie in New Channels without tvg-logo", report.read_text(encoding="utf-8"))
+            self.assertIn("Kept No Logo Movie in International without tvg-logo", report.read_text(encoding="utf-8"))
             previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
             os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
             try:
@@ -1220,7 +1220,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "International-Playlist.m3u"
             baseline = root / "baseline.m3u"
             report = root / "report.md"
-            registry = ["International", "Review", "New Channels", "New Backups", "Backup"]
+            registry = ["International", "Review", "Backup"]
             prefix = "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n"
             backup = (
                 '#EXTINF:-1 tvg-id="stargold.in" tvg-name="Star Gold" tvg-country="IN" tvg-content="Movies" group-title="New Backups",Star Gold\n'
@@ -1288,7 +1288,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("New permanent-group entries in this run: 5", final_report)
 
 
-    def test_final_validation_accepts_verified_primary_and_alternate_in_independent_queues(self):
+    def test_final_validation_accepts_verified_primary_and_alternate_in_permanent_group_and_backup(self):
         import json
         import os
         import tempfile
@@ -1388,7 +1388,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
     def test_international_probe_keeps_fashion_tv_and_stably_reorders_review_holds(self):
         from validate_discovery_run import stable_group_order
 
-        registry = ["Fashion TV", "Review", "New Channels", "New Backups", "Backup"]
+        registry = ["Fashion TV", "Review", "Backup"]
         lines = [
             "#EXTM3U",
             "#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(registry),
