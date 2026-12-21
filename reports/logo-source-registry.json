@@ -7048,5 +7048,10 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/aRDvQpl.png",
     "notes": "IPTV-org exact ID: NagorikTV.bd IPTV-org public logo dataset Source page: https://i.imgur.com/aRDvQpl.png"
+  },
+  "International-Playlist.m3u|RougeTV.ch@SD|Rouge TV|logos/rouge-tv-5bb327e21ce347ceaa99.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/hx3exCH.png",
+    "notes": "IPTV-org exact ID: RougeTV.ch IPTV-org public logo dataset Source page: https://i.imgur.com/hx3exCH.png"
   }
 }
