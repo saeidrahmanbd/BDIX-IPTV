@@ -558,56 +558,43 @@ def _own_country_claims(a: dict[str, str]) -> set[str]:
 
 
 def url_identity_index(entries) -> dict[str, dict[str, set[str]]]:
-    """Map each exact stream URL to its identity-bearing copies.
-
-    For each URL the index keeps the country claims (``countries``) and the
-    normalized display names (``names``) of every copy that carries its own
-    channel-level country claim. A URL whose copies conflict (two countries,
-    or an ambiguous record with two ID suffixes) is poisoned with the sentinel
-    "CONFLICT" in ``countries`` so it can corroborate nothing.
-    """
+    """Index exact URL/name/country matches and distinct independent source hosts."""
     index: dict[str, dict[str, set[str]]] = {}
-    for a, name, url in entries:
+    for item in entries:
+        a, name, url = item[:3]
+        source = item[3] if len(item) > 3 else ""
         key = stream_url_key(url)
         if not key:
             continue
         claims = _own_country_claims(a)
         if not claims:
             continue
-        entry = index.setdefault(key, {"countries": set(), "names": set()})
+        entry = index.setdefault(key, {"countries": set(), "names": set(), "sources": set()})
         if len(claims) > 1:
             entry["countries"].add("CONFLICT")
         else:
-            entry["countries"].update(claims)
+            country = next(iter(claims))
+            entry["countries"].add(country)
+            host = urlparse(source).netloc.casefold()
+            if host:
+                entry["sources"].add(f"{country}:{host}")
         entry["names"].add(norm(name))
     return index
 
 
 def with_url_corroboration(a: dict[str, str], name: str, url: str, index) -> dict[str, str]:
-    """Return a copy of ``a`` that carries the stream's country only under two exact signals.
-
-    Both must hold: the stream URL is identical to an identity-bearing copy,
-    and that copy's normalized display name is identical to this record's.
-    Every identity-bearing copy of the URL must agree on one country. Names
-    are a required second condition, never sufficient on their own. A record
-    with its own country claim is returned without any inferred country, and
-    any value of the internal key supplied by the source is discarded.
-    """
+    """Mark country metadata corroborated by the same URL/name on two source hosts."""
     record = {k: v for k, v in a.items() if k != URL_CORROBORATED_COUNTRY_KEY}
-    if _own_country_claims(record):
-        return record
     entry = index.get(stream_url_key(url))
     if not entry:
         return record
     countries = entry["countries"]
     if len(countries) == 1 and "CONFLICT" not in countries and norm(name) in entry["names"]:
-        record[URL_CORROBORATED_COUNTRY_KEY] = next(iter(countries))
+        country = next(iter(countries))
+        hosts = {x.split(":", 1)[1] for x in entry["sources"] if x.startswith(country + ":")}
+        if len(hosts) >= 2:
+            record[URL_CORROBORATED_COUNTRY_KEY] = country
     return record
-    claims = index.get(stream_url_key(url), set())
-    if len(claims) == 1 and "CONFLICT" not in claims:
-        record[URL_CORROBORATED_COUNTRY_KEY] = next(iter(claims))
-    return record
-
 def is_exceptional_international_news(a: dict[str, str]) -> bool:
     ids = {base_id(a.get(k, "")) for k in ("tvg-id", "channel-id") if a.get(k)}
     return bool(ids & EXCEPTIONAL_INTERNATIONAL_NEWS_IDS)
@@ -788,6 +775,17 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
     international_news = is_exceptional_international_news(a)
     if resolved_country not in {"BD", "IN", "PK"}:
         return None, "country is unknown, conflicting, or outside Bangladesh/India/Pakistan"
+
+    # Bare tvg-country claims are vulnerable to mislabelled public aggregators.
+    # Require a country-coded channel ID or the exact URL/name/country on two
+    # distinct source hosts. Feed labels never count as country evidence.
+    id_country_claims = {
+        code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
+        if (code := id_country(value))
+    }
+    corroborated_country = str(a.get(URL_CORROBORATED_COUNTRY_KEY, "")).upper()
+    if resolved_country not in id_country_claims and corroborated_country != resolved_country:
+        return None, f"{resolved_country} country claim is not independently corroborated by a country-coded ID or matching streams on two source hosts"
 
     explicit_id_countries = {
         code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
@@ -1196,8 +1194,8 @@ def main() -> int:
     # identity-bearing copy with the same normalized name and no conflicting
     # country. A name match is a required second condition, never sufficient alone.
     url_index = url_identity_index(
-        (a, name, url)
-        for _, _, source_entries, fetch_error in fetched_sources if not fetch_error
+        (a, name, url, source)
+        for _, source, source_entries, fetch_error in fetched_sources if not fetch_error
         for a, name, url in source_entries
     )
     for source_country, source, source_entries, fetch_error in fetched_sources:
