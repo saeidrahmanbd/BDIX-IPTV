@@ -8,27 +8,39 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 ### 2026-12-21 — `IPTV-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **2**
-- Stream URLs added / removed: **0 / 2**
+- Channel identities removed: **14**
+- Stream URLs added / removed: **0 / 18**
 - Backup URL updates: **0**
-- Logo reference changes: **11**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Removed channel identities (up to 10):
-- Movies Now HD
-- Nepal 1
+- Match! Premier
+- Euro Indie Music Chart TV
+- Latin Zone TV
+- Music TV Granada
+- Vantage Music
+- Музыка 1 International
+- 30A TV Classic Movies
+- Classic Cinema
+- FilmRise Classic TV
+- FilmRise Westerns
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-21 — `International-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- Channel identities removed: **2**
+- Stream URLs added / removed: **0 / 2**
 - Backup URL updates: **0**
 - Logo reference changes: **3770**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Removed channel identities (up to 10):
+- Radio Italia TV
+- Radio Bruno TV
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
