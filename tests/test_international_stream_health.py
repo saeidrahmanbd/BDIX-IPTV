@@ -690,7 +690,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertEqual(output.count('group-title="Review"'), 2)
         self.assertNotIn('group-title="New Channels"', output)
         self.assertNotIn('group-title="New Backups"', output)
-        self.assertEqual([event["action"] for event in events], ["manual-queue-preserved", "manual-queue-preserved"])
+        self.assertEqual([event["action"] for event in events], ["manual-queue-review-preserved", "manual-queue-review-preserved"])
 
     def test_verified_review_row_from_new_channel_queue_is_not_auto_promoted(self):
         source = self.playlist(row(name="World Movie", group="Review", extra='tvg-content="Movies" '))
