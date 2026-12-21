@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-21T09:20:19+00:00**
-Source playlist SHA-256: **618f4ff025ea94c11ac5b69576c63a14a3d232cc50b7673c0b9ccf4436eb5320**
+Generated: **2026-12-21T09:45:08+00:00**
+Source playlist SHA-256: **e712ee671e6050c913edf9fdb18a3aa50c33d5ff238df856e3c8c935e45fad45**
 
 Status: **PASS**
 
@@ -23,13 +23,13 @@ Status: **PASS**
 - Primary entries missing channel numbers: **0**
 - Primary channel-number sequence issues (non-blocking; existing row order is protected): **8**
 - Numbered review entries: **0**
-- Same-ID metadata name conflicts: **1**
-- Orphan Backup entries: **2**
+- Same-ID metadata name conflicts: **0**
+- Orphan Backup entries: **0**
 - Active rows with incomplete required metadata: **1**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **16**
+- Entries missing tvg-language: **0**
 - Raw resolution/geoblock name tags: **0**
-- Missing logos in active groups: **0**
+- Missing logos in active groups: **1**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
@@ -57,10 +57,8 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- orphan Backup entries awaiting owner review: 2
 - active entries with incomplete identity/country/logo metadata: 1
-- entries missing tvg-language: 16
-- same-ID metadata name conflicts: 1
+- missing logos: 1
 
 ## Review-queue logo gaps
 
@@ -70,7 +68,7 @@ None.
 
 ## Metadata conflicts
 
-- **rtv.bd** — RTV [Bangladesh]; RTV [Backup]; RTV [Backup]; SportOutdoor tv [Backup]
+None.
 
 ## Raw name tags
 
