@@ -11,7 +11,7 @@ URL_RE = re.compile(r'(tvg-logo=")([^"]+\.svg)(")', re.IGNORECASE)
 
 text = PLAYLIST.read_text(encoding="utf-8")
 matches = list(URL_RE.finditer(text))
-sources = sorted({url for _, url, _ in matches})
+sources = sorted({match.group(2) for match in matches})
 if not sources:
     raise SystemExit("No playlist-referenced SVG logos found; refusing an empty conversion.")
 
