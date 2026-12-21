@@ -25,9 +25,13 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
 
     def test_full_validation_still_enforces_country_group_threshold(self):
         with patch.object(validator, "expected_attribution", return_value=self._preserve_published_attribution_for_threshold_test()):
-            with patch.object(validator.discovery, "country_group_threshold_issues", return_value=["synthetic threshold issue"]):
-                with self.assertRaisesRegex(SystemExit, "Country-group threshold policy failed"):
-                    validator.main([])
+            # Isolate the threshold assertion from the separate legacy-queue
+            # blocker in the currently published fixture.
+            allowed = set(validator.FORBIDDEN) - {"new channels", "new backups", "new backup"}
+            with patch.object(validator, "FORBIDDEN", allowed):
+                with patch.object(validator.discovery, "country_group_threshold_issues", return_value=["synthetic threshold issue"]):
+                    with self.assertRaisesRegex(SystemExit, "Country-group threshold policy failed"):
+                        validator.main([])
     def test_indian_travelxp_backup_is_not_promoted_to_primary_entertainment(self):
         attrs = {"tvg-id": "custom.bdix.travelxp", "tvg-country": "IN", "group-title": "Backup"}
         target, kind, reason = reorg.classify(attrs, "Travelxp", "Backup", "IN", promote_backup=True)
@@ -68,7 +72,7 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
         import discover_international_channels as discovery
 
         registry = reorg.group_order_policy.merge_order({
-            "International", "Paraguay", "Review", "Backup", "New Channels", "New Backups"
+            "International", "Paraguay", "Review", "Backup"
         })
         lines = [
             "#EXTM3U",
@@ -100,15 +104,15 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
             after = target.read_text(encoding="utf-8")
             preamble, blocks = reorg.parse_playlist(after)
 
-            self.assertEqual(changed, 4)
+            self.assertEqual(changed, 6)
             groups_by_id = {
                 reorg.attrs(block[0]).get("tvg-id"): reorg.attrs(block[0]).get("group-title")
                 for block in blocks
             }
             for index in range(1, 6):
                 self.assertEqual(groups_by_id[f"paraguay{index}.py"], "Paraguay")
-            self.assertEqual(groups_by_id["queue.py"], "New Channels")
-            self.assertEqual(groups_by_id["newbackup.py"], "New Backups")
+            self.assertEqual(groups_by_id["queue.py"], "Review")
+            self.assertEqual(groups_by_id["newbackup.py"], "Review")
             self.assertEqual(groups_by_id["backup.py"], "Backup")
             self.assertEqual(groups_by_id["review.py"], "Review")
 
@@ -120,7 +124,7 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
             }
             after_by_id = {reorg.attrs(block[0]).get("tvg-id"): block[0] for block in blocks}
             for channel_id in before_by_id:
-                if channel_id in {f"paraguay{i}.py" for i in range(1, 5)}:
+                if channel_id in {f"paraguay{i}.py" for i in range(1, 5)} | {"queue.py", "newbackup.py"}:
                     self.assertEqual(without_group(before_by_id[channel_id]), without_group(after_by_id[channel_id]))
                 else:
                     self.assertEqual(before_by_id[channel_id], after_by_id[channel_id])
@@ -131,7 +135,7 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
             self.assertEqual(discovery.country_group_threshold_issues(blocks), [])
             self.assertTrue(reorg.group_order_policy.validate_playlist(target))
 
-    def test_current_published_playlist_with_discovery_queues_is_left_untouched(self):
+    def test_current_published_playlist_legacy_discovery_queues_are_quarantined(self):
         source = ROOT / "International-Playlist.m3u"
         self.assertTrue(source.is_file())
         original = source.read_bytes()
@@ -145,9 +149,12 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
                     reorg.main()
             finally:
                 os.chdir(previous_cwd)
-            # Manual-review discovery queues deliberately suspend full reorganization.
-            # The owner must review them before any broad normalization or logo migration.
-            self.assertEqual(target.read_bytes(), original)
+            # Legacy discovery queues are migrated to Review without losing rows or URLs.
+            migrated = target.read_text(encoding="utf-8")
+            self.assertNotIn('group-title="New Channels"', migrated)
+            self.assertNotIn('group-title="New Backups"', migrated)
+            self.assertNotIn('group-title="New Backup"', migrated)
+            self.assertIn('group-title="Review"', migrated)
             from international_group_order import validate_playlist
             self.assertTrue(validate_playlist(target))
 

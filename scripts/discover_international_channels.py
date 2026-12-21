@@ -561,9 +561,8 @@ def main():
   base,reason,code=discovery_eligibility(a,name)
   if base is None:rejected[reason]+=1; continue
   seen.add(stream_url_key(url)); seen_endpoint_families.add(endpoint_family); candidates.append((a,name,url,norm(name),base,code))
- # First-time identities are staged in New Channels. A newly staged primary is
- # represented immediately, so a verified alternate discovered in the same scan
- # is routed to New Backups rather than creating a second primary identity.
+ # First-time verified identities are assigned directly to permanent categories.
+ # Additional verified streams are Backup rows only when the identity has a primary.
  additions=[]; new_rows=[]; backup_rows=[]; per_group=Counter(); per_country=Counter()
  planned_identity={k:list(v) for k,v in existing_identity.items()}
  planned_primary={k:list(v) for k,v in existing_primary.items()}
@@ -601,16 +600,21 @@ def main():
    planned_identity.setdefault(identity_key,[]).append(staged_attrs)
    if not is_backup:
     planned_primary.setdefault(identity_key,[]).append(staged_attrs)
- # The independent International contract explicitly includes New Channels and New Backups.
+ # Publish to the permanent International category registry plus Review and Backup.
  existing_group_names=[attrs(b[0]).get("group-title","").strip() for b in existing]
- registry=category_registry(existing_group_names+[attrs(row[0]).get("group-title","").strip() for row in additions])
- if any(str(group).strip().casefold()=="new backup" for group in registry):
-  raise SystemExit("Singular 'New Backup' is not an approved International queue; refusing publication.")
  registry_line=next((line for line in prefix if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")),None)
  if not registry_line:raise SystemExit("Permanent International category registry is missing; refusing publication.")
  try: old_registry=json.loads(registry_line.split(":",1)[1])
  except (IndexError,json.JSONDecodeError) as exc:raise SystemExit(f"Invalid International category registry: {exc}")
  if not isinstance(old_registry,list):raise SystemExit("Invalid International category registry; refusing publication.")
+ legacy={"new channels","new backup","new backups"}
+ # Legacy queue entries are intentionally left intact during discovery. The
+ # following policy-aware reorganization stage migrates them before validation.
+ old_registry=[g for g in old_registry if str(g).strip().casefold() not in legacy]
+ group_names=existing_group_names+[attrs(row[0]).get("group-title","").strip() for row in additions]
+ registry=group_order_policy.merge_order(set(old_registry)|{g for g in group_names if g})
+ if any(str(group).strip().casefold() in legacy for group in registry):
+  raise SystemExit("Obsolete International queue category remains in registry; refusing publication.")
  rank={str(group).casefold():i for i,group in enumerate(registry)}
  normalized=[list(block) for block in existing]
  def insert_group_rows(group,rows):
@@ -631,7 +635,7 @@ def main():
  for row in additions:by_group[attrs(row[0]).get("group-title","").strip()].append(row)
  for group in sorted(by_group,key=lambda value:rank[value.casefold()]):
   insert_group_rows(group,by_group[group])
- # Do not consolidate or sort legacy rows: only the two new queue groups may receive insertions.
+ # Existing rows are retained in original order; new rows enter their permanent category blocks.
  out=list(prefix)
  registry_json=json.dumps(registry,ensure_ascii=False,separators=(",",":"))
  out=[("#PLAYLIST-STUDIO-CATEGORIES:"+registry_json) if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:") else line for line in out]
@@ -653,5 +657,5 @@ def main():
  report += ["","## Backup alternates",""]+[f"- **{n}** — {c} — {u}" for n,c,u in backup_rows]
  report += ["","## Rejections",""]+[f"- {k}: {v}" for k,v in sorted(rejected.items())]
  REPORT.write_text("\n".join(report)+"\n",encoding="utf-8")
- print(f"International discovery complete: new_channels={len(new_rows)} new_backups={len(backup_rows)}")
+ print(f"International discovery complete: new_primary={len(new_rows)} backups={len(backup_rows)}")
 if __name__=="__main__":raise SystemExit(main())
