@@ -200,7 +200,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             prefix = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["New Channels","New Backups","Review","Backup"]\n'
             candidate = (
                 '#EXTINF:-1 tvg-id="WorldMusic.us" tvg-name="World Music" '
-                'tvg-country="US" tvg-content="Music" group-title="New Channels",World Music\n'
+                'tvg-country="US" tvg-content="Music" group-title="International",World Music\n'
                 'https://example.org/world-music.m3u8\n'
             )
             playlist.write_text(prefix + candidate, encoding="utf-8")
