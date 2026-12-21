@@ -246,7 +246,7 @@ def authorized_review_to_primary_target(
 
 AUTHORIZED_REVIEW_TO_BACKUP_MIGRATIONS = {
     "ddkashir": "https://cdn.pishow.tv/ott/live/16/master.m3u8",
-    "theq": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8",
+    "theqindia": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8",
 }
 
 
