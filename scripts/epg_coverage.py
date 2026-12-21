@@ -126,6 +126,7 @@ SOURCES = [
     "https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz",
     "https://www.free-epg.de/api/epg/pk.xml.gz",
+    "https://www.open-epg.com/files/pakistan.xml.gz",
     "https://iptv-epg.org/files/epg-in.xml.gz",
     # Additional regional sources also used by the mapping-discovery pass.
     "https://epg.lat/files/in.xml.gz",
