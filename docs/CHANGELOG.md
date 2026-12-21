@@ -5,45 +5,69 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-12-20 — `IPTV-Playlist.m3u`
+### 2026-12-21 — `IPTV-Playlist.m3u`
 
-- New channel identities: **1**
-- Channel identities removed: **2**
-- Stream URLs added / removed: **1 / 2**
+- New channel identities: **10**
+- Channel identities removed: **26**
+- Stream URLs added / removed: **10 / 26**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- Goldmines Bollywood
+- ANN News
+- Nagorik HD
+- News 21 Bangla
+- Nepal 1 (396p)
+- Time Television
+- Star Movies
+- 9X Jhakaas
+- Star Gold HD
+- Star Gold Select HD
+- Star Jalsha
 
 Removed channel identities (up to 10):
-- Dabangg (576p)
-- Punjabi Beats HD (720p)
+- Alien Nation by DUST
+- Bounce XL
+- Charge!
+- Circle
+- Clubbing TV UK
+- Comet
+- Dark Matter TV
+- FrightFlix
+- Game Show Network
+- Grit Xtra
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-20 — `International-Playlist.m3u`
+### 2026-12-21 — `International-Playlist.m3u`
 
 - New channel identities: **11**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **12 / 0**
+- Channel identities removed: **5**
+- Stream URLs added / removed: **13 / 8**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- AMC Latin America (1080p)
-- AnimationVideoPhoto WebTV (720p)
-- Canal+ Box Office (720p)
-- Cine+ Emotion (1080p)
-- Film & Arts (1080p)
-- Sky Primafila 18 (1080p)
-- TCM Cinema (720p)
-- Tribeca Channel (1080p) [Geo-blocked]
-- TV4 Film (720p)
-- V Film Hits (1080p)
+- Aflam TV (720p)
+- Cinema One (720p)
+- EBS Musika (720p)
+- MBC 2 (1080p)
+- Showtime 2 (480p)
+- Showtime Showcase (480p)
+- Starz (1080p)
+- Starz Edge (480p)
+- Starz Encore (1080p)
+- Sundance TV (1080p) [Not 24/7]
+
+Removed channel identities (up to 10):
+- E40
+- Discovery Family
+- Green Entertainment
+- FMH Movies
+- GO TV
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
