@@ -213,7 +213,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             push_run, client=client, workflow_file="iptv-maintenance.yml"
         ))
 
-    def test_in_progress_direct_run_blocks_while_any_preparatory_job_is_active(self):
+    def test_in_progress_direct_run_with_only_preflight_job_does_not_own_slot(self):
         client = guard.GitHubActions("owner/repo", "token")
         cases = [
             ("schedule", "international-channel-discovery.yml", "policy_tests"),
@@ -232,8 +232,8 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 client.workflow_run_jobs = lambda run_id, name=active_job: [
                     {"name": name, "status": "in_progress", "conclusion": None},
                 ]
-                self.assertTrue(guard.is_active_production_run(run, client, workflow_file))
-                self.assertTrue(guard.run_blocks_retry(
+                self.assertFalse(guard.is_active_production_run(run, client, workflow_file))
+                self.assertFalse(guard.run_blocks_retry(
                     run, client=client, workflow_file=workflow_file
                 ))
 
@@ -475,6 +475,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
                 "status": "queued",
                 "conclusion": None,
                 "created_at": "2026-11-06T18:30:00Z",
+                "jobs": [{"name": "discover", "status": "queued", "conclusion": None}],
             },
             {
                 "id": 12,
@@ -2166,6 +2167,92 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
 
         self.assertFalse(guard.is_active_production_run(
             run, FakeClient(), "epg-refresh.yml", refresh_jobs=True
+        ))
+
+    def test_skipped_and_failed_discovery_attempts_do_not_own_daily_slot(self):
+        # Exact production failure pattern: several same-day wrappers completed,
+        # but each required discover job was skipped or failed. None published
+        # candidates, so the next run must be allowed to execute discovery.
+        prior_runs = [
+            {"id": 50579718453, "event": "push", "status": "completed",
+             "conclusion": "success", "created_at": "2026-12-20T04:14:44Z"},
+            {"id": 50579997713, "event": "push", "status": "completed",
+             "conclusion": "failure", "created_at": "2026-12-20T04:17:50Z"},
+            {"id": 50580534229, "event": "push", "status": "completed",
+             "conclusion": "success", "created_at": "2026-12-20T04:23:57Z"},
+            {"id": 50581561548, "event": "push", "status": "completed",
+             "conclusion": "failure", "created_at": "2026-12-20T04:35:52Z"},
+            {"id": 50581971588, "event": "push", "status": "completed",
+             "conclusion": "success", "created_at": "2026-12-20T04:41:32Z"},
+        ]
+        jobs = {
+            50579718453: [
+                {"name": "daily_guard", "status": "completed", "conclusion": "success"},
+                {"name": "discover", "status": "completed", "conclusion": "skipped"},
+            ],
+            50579997713: [
+                {"name": "daily_guard", "status": "completed", "conclusion": "success"},
+                {"name": "discover", "status": "completed", "conclusion": "failure"},
+            ],
+            50580534229: [
+                {"name": "daily_guard", "status": "completed", "conclusion": "success"},
+                {"name": "discover", "status": "completed", "conclusion": "skipped"},
+            ],
+            50581561548: [
+                {"name": "daily_guard", "status": "completed", "conclusion": "success"},
+                {"name": "discover", "status": "completed", "conclusion": "failure"},
+            ],
+            50581971588: [
+                {"name": "daily_guard", "status": "completed", "conclusion": "success"},
+                {"name": "discover", "status": "completed", "conclusion": "skipped"},
+            ],
+        }
+
+        class FakeClient:
+            def workflow_run_jobs(self, run_id, *, refresh=False):
+                return jobs[run_id]
+
+        current = {
+            "id": 50582000000, "event": "push", "status": "in_progress",
+            "created_at": "2026-12-20T04:50:00Z",
+        }
+        self.assertTrue(guard.should_current_run_execute(
+            prior_runs + [current], current["id"], date(2026, 12, 20),
+            FakeClient(), event="push", workflow_file="new-channel-discovery.yml",
+        ))
+
+    def test_queued_guard_only_wrapper_does_not_own_discovery_slot(self):
+        queued = {
+            "id": 50582000001, "event": "push", "status": "queued",
+            "created_at": "2026-12-20T04:51:00Z",
+        }
+
+        class FakeClient:
+            def workflow_run_jobs(self, run_id, *, refresh=False):
+                return [
+                    {"name": "daily_guard", "status": "queued", "conclusion": None},
+                    {"name": "discover", "status": "completed", "conclusion": "skipped"},
+                ]
+
+        self.assertFalse(guard.is_active_production_run(
+            queued, FakeClient(), "new-channel-discovery.yml"
+        ))
+
+    def test_queued_required_discovery_job_reserves_slot(self):
+        queued = {
+            "id": 50582000002, "event": "push", "status": "queued",
+            "created_at": "2026-12-20T04:52:00Z",
+        }
+
+        class FakeClient:
+            def workflow_run_jobs(self, run_id, *, refresh=False):
+                return [
+                    {"name": "daily_guard", "status": "completed", "conclusion": "success"},
+                    {"name": "discover", "status": "queued", "conclusion": None},
+                ]
+
+        self.assertTrue(guard.is_active_production_run(
+            queued, FakeClient(), "new-channel-discovery.yml"
         ))
 
 if __name__ == "__main__":

@@ -8,7 +8,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from restore_protected_review import authorized_primary_group_migration_target, authorized_backup_migration_target, authorized_review_to_primary_target, authorized_new_channel_promotion_target, authorized_new_backup_primary_promotion_target, is_authorized_new_backup_to_backup_migration, is_authorized_primary_to_review_migration, is_authorized_removal
+from restore_protected_review import authorized_primary_group_migration_target, authorized_backup_migration_target, authorized_review_to_primary_target, authorized_review_to_backup_target, authorized_new_channel_promotion_target, authorized_new_backup_primary_promotion_target, is_authorized_new_backup_to_backup_migration, is_authorized_new_channel_to_review_migration, is_authorized_primary_to_review_migration, is_authorized_removal
 from stream_credential_policy import classify_sensitive_stream_url
 
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
@@ -175,6 +175,16 @@ def verify(playlist: Path, state: Path):
             allowed_indexes.add(index)
             continue
 
+        if group == "New Channels" and any(
+            str(current.get("url", "")) == str(row.get("url", ""))
+            and is_authorized_new_channel_to_review_migration(
+                str(current.get("info", "")), str(row.get("url", "")), group
+            )
+            for current in after
+        ):
+            allowed_indexes.add(index)
+            continue
+
         if group in DISCOVERY_GROUPS:
             # Reuse the discovery writer's exact policy to distinguish a
             # prohibited queue cleanup from accidental candidate loss.
@@ -253,7 +263,27 @@ def verify(playlist: Path, state: Path):
             target = authorized_new_backup_primary_promotion_target(new_row.get("info", ""), url, "New Backups")
             if target and str(new_row.get("group", "")).strip() == target:
                 approved_new_backup_primary_promotions.add(url)
-    order_exceptions = moved_to_review | approved_backup_promotions | approved_new_channel_promotions | approved_new_backup_to_backup | approved_new_backup_primary_promotions
+    approved_review_to_primary = set()
+    for old_row in expected_rows:
+        url = str(old_row["url"])
+        if str(old_row.get("group", "")).strip() != "Review":
+            continue
+        for new_row in after_by_url.get(url, []):
+            target = authorized_review_to_primary_target(new_row.get("info", ""), url, "Review")
+            if target and str(new_row.get("group", "")).strip() == target:
+                approved_review_to_primary.add(url)
+    approved_review_to_backup = set()
+    for old_row in expected_rows:
+        url = str(old_row["url"])
+        if str(old_row.get("group", "")).strip() != "Review":
+            continue
+        for new_row in after_by_url.get(url, []):
+            if (
+                str(new_row.get("group", "")).strip() == "Backup"
+                and authorized_review_to_backup_target(new_row.get("info", ""), url, "Review")
+            ):
+                approved_review_to_backup.add(url)
+    order_exceptions = moved_to_review | approved_backup_promotions | approved_review_to_primary | approved_review_to_backup | approved_new_channel_promotions | approved_new_backup_to_backup | approved_new_backup_primary_promotions
     old_order = [
         str(row["url"]) for row in expected_rows
         if str(row["url"]) not in order_exceptions
@@ -291,6 +321,11 @@ def verify(playlist: Path, state: Path):
             promotion_target = authorized_backup_migration_target(new.get("info", ""), url)
             primary_reclassification = authorized_primary_group_migration_target(new.get("info", ""), url, old_group) == new_group
             review_promotion = old_group == "Review" and authorized_review_to_primary_target(new.get("info", ""), url, old_group) == new_group
+            review_to_backup = (
+                old_group == "Review" and new_group == "Backup"
+                and authorized_review_to_backup_target(new.get("info", ""), url, old_group)
+                and bool(identity_keys(new) & active_identity_keys)
+            )
             backup_promotion = old_group == "Backup" and new_group in PRIMARY_GROUPS and promotion_target == new_group
             duplicate_backup = (
                 old_group in PRIMARY_GROUPS and new_group == "Backup"
@@ -325,7 +360,7 @@ def verify(playlist: Path, state: Path):
                 and old_group == "Documentary & Wildlife"
                 and new_group == "Documentaries"
             )
-            migration_allowed = primary_reclassification or review_promotion or backup_promotion or duplicate_backup or new_channel_promotion or new_backup_to_backup or new_backup_primary_promotion or backup_to_review or authorized_primary_to_review or category_rename_migration
+            migration_allowed = primary_reclassification or review_promotion or review_to_backup or backup_promotion or duplicate_backup or new_channel_promotion or new_backup_to_backup or new_backup_primary_promotion or backup_to_review or authorized_primary_to_review or category_rename_migration
             if old_group != new_group and not migration_allowed:
                 failures.append(f"Unapproved existing group change for {new['name']}: {old_group} -> {new_group}.")
             old_number = str(old.get("number", "")).strip()
@@ -344,7 +379,7 @@ def verify(playlist: Path, state: Path):
                     failures.append(f"Existing channel number changed for {new['name']}.")
             elif not old_number and new_number:
                 valid_promotion_number = (
-                    (backup_promotion or new_channel_promotion or new_backup_primary_promotion)
+                    (backup_promotion or review_promotion or new_channel_promotion or new_backup_primary_promotion)
                     and new_number.isdigit() and int(new_number) > 0
                 )
                 # Existing primary rows are owner-curated: a blank channel number is

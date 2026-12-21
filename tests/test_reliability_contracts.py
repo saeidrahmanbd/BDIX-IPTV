@@ -72,6 +72,17 @@ class ReliabilityFoundationTests(unittest.TestCase):
                         recovery_body = writer_jobs.split("\n  dashboard_recovery:", 1)[1]
                         self.assertNotIn("iptv-playlist-main-writer-v5", recovery_body)
                     continue
+                if item["id"] == "iptv_new_channel_discovery":
+                    # Guard and writer queue separately (never a coalescing
+                    # workflow-level group that drops pending manual retries).
+                    self.assertNotIn("concurrency:", top_level)
+                    guard_body = writer_jobs.split("\n  discover:", 1)[0]
+                    self.assertIn("group: iptv-new-channel-discovery-guard-v1", guard_body)
+                    self.assertIn("queue: max", guard_body)
+                    self.assertIn("group: iptv-playlist-main-writer-v5", writer_jobs)
+                    self.assertIn("cancel-in-progress: false", writer_jobs)
+                    self.assertIn("queue: max", writer_jobs)
+                    continue
                 self.assertIn("concurrency:", top_level)
                 if item["id"] == "epg_refresh":
                     # EPG publishes only XMLTV/reports and validates playlist fingerprints

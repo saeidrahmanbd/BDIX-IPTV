@@ -1,4 +1,5 @@
 name: IPTV New Channel Discovery
+# Owner-authorized queue reclassification validator repair: 2026-12-20.
 # False-positive test-annotation repair and watchdog token verification: 2026-12-18.
 # Owner-authorized multi-source discovery sweep after PR #635; orphan Smarty queue repair verification: 2026-12-18.
 # Owner-authorized source-expansion verification after PR #634: 2026-12-18.
@@ -8,42 +9,16 @@ run-name: ${{ github.event.inputs.watchdog_recovery == 'true' && 'Watchdog recov
 # Owner-requested paired recovery verification: 2026-12-02.
 # Controlled recovery after orphan-backup validation repair: 2026-12-18.
 # Controlled post-merge discovery execution: 2026-12-18 [manual-new-channel-discovery].
+# Owner-authorized retry after queued-writer reservation and trigger-scope correction: 2026-12-20 [manual-new-channel-discovery].
+# Explicit retry after guard-only push attempts 778/779; execute the discovery writer once: 2026-12-20.
 # Owner-authorized manual retry after same-day discovery guard skipped post-merge run: 2026-12-18.
 # Owner-requested full policy revalidation and qualified source sweep: 2026-12-18.
 # Controlled owner-requested recovery after guard-only push runs: 2026-12-18 [manual-new-channel-discovery].
 # Controlled post-Review-repair execution: 2026-12-07.
 
-# Serialize the full run, including the daily guard. GitHub keeps one active
-# run and one newest pending run, so rapid pushes cannot build a stale queue.
-concurrency:
-  group: iptv-new-channel-discovery-run-v1
-  cancel-in-progress: false
-
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/new-channel-discovery.yml'
-      - 'config/iptv-group-order.json'
-      - 'scripts/iptv_group_order.py'
-      - 'tests/test_main_playlist_group_order.py'
-      - 'tests/test_iptv_group_order.py'
-      - 'scripts/discover_bd_in_new_queues.py'
-      - 'scripts/cleanup_discovery_queues.py'
-      - 'scripts/run_bd_discovery_with_policy.py'
-      - 'scripts/validate_discovery_run.py'
-      - 'scripts/stream_url_identity.py'
-      - 'config/discovery-retired-endpoints.json'
-      - 'scripts/protect_main_playlist.py'
-      - 'tests/test_main_playlist_protection.py'
-      - 'scripts/country_verification.py'
-      - 'scripts/discover_bd_in_new_queues.py'
-      - 'tests/test_channel_discovery_policy.py'
-      - 'tests/test_country_verification.py'
-      - 'tests/test_discovery_run_validation.py'
-      - 'tests/test_discovery_report_order.py'
-      - 'tests/test_report_freshness.py'
-      - 'tests/test_stream_url_identity.py'
+  # No push trigger: a push ran the guard on every change to these paths and
+  # produced guard-only runs that reported success without a writer.
   schedule:
     - cron: '8 23 * * *' # 05:08 Asia/Dhaka (UTC+6)
   workflow_dispatch:
@@ -61,6 +36,10 @@ permissions:
 jobs:
   daily_guard:
     runs-on: ubuntu-latest
+    concurrency:
+      group: iptv-new-channel-discovery-guard-v1
+      cancel-in-progress: false
+      queue: max
     permissions:
       actions: write
       contents: read
@@ -82,7 +61,11 @@ jobs:
 
   discover:
     needs: daily_guard
-    if: needs.daily_guard.outputs.should_run == 'true' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[manual-new-channel-discovery]'))
+    outputs:
+      probe_completed: ${{ steps.mark_probe.outputs.done }}
+      final_completed: ${{ steps.mark_final.outputs.done }}
+      publication_completed: ${{ steps.mark_publication.outputs.done }}
+    if: needs.daily_guard.outputs.should_run == 'true'
     concurrency:
       group: iptv-playlist-main-writer-v5
       cancel-in-progress: false
@@ -134,6 +117,8 @@ jobs:
             exit 1
           fi
       - name: Discover Bangladesh, India and Pakistan candidates into manual-review queues
+        env:
+          IPTV_DISCOVERY_BASELINE: /tmp/IPTV-Playlist.before.m3u
         run: python scripts/run_bd_discovery_with_policy.py
       - name: Validate exact permanent group order immediately after queue insertion
         run: python scripts/iptv_group_order.py
@@ -141,11 +126,18 @@ jobs:
         run: |
           python scripts/enforce_playlist_attribution.py IPTV-Playlist.m3u
           python scripts/validate_discovery_run.py probe IPTV-Playlist.m3u reports/iptv-channel-discovery.md /tmp/IPTV-Playlist.before.m3u iptv
+      - name: Mark probe completed
+        id: mark_probe
+        run: echo "done=true" >> "$GITHUB_OUTPUT"
       - name: Reassemble reclassified discovery rows into contiguous permanent group blocks
         run: python scripts/iptv_group_order.py --normalize
       - name: Record final discovery validation
         if: always()
         run: python scripts/validate_discovery_run.py finalize IPTV-Playlist.m3u reports/iptv-channel-discovery.md /tmp/IPTV-Playlist.before.m3u iptv
+      - name: Mark final validation completed
+        id: mark_final
+        if: success()
+        run: echo "done=true" >> "$GITHUB_OUTPUT"
       - name: Verify owner-curated rows before publishing discovery queues
         run: python scripts/protect_main_playlist.py verify IPTV-Playlist.m3u /tmp/iptv-owner-protection.json
       - name: Validate permanent IPTV group order before publishing discovery queues
@@ -184,6 +176,10 @@ jobs:
           done
           echo '::error::Push failed after three attempts.'
           exit 1
+      - name: Mark publication completed
+        id: mark_publication
+        if: success()
+        run: echo "done=true" >> "$GITHUB_OUTPUT"
       - name: Upload discovery report
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -194,3 +190,21 @@ jobs:
             reports/discovery-owner-protection-debug.json
           if-no-files-found: warn
           retention-days: 14
+  verify_outcome:
+    needs: [daily_guard, discover]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          sparse-checkout: scripts/discovery_run_outcome.py
+          sparse-checkout-cone-mode: false
+      - name: Fail unless the discovery writer, probe and publication executed
+        env:
+          GUARD_RESULT: ${{ needs.daily_guard.result }}
+          SHOULD_RUN: ${{ needs.daily_guard.outputs.should_run }}
+          WRITER_RESULT: ${{ needs.discover.result }}
+          PROBE_COMPLETED: ${{ needs.discover.outputs.probe_completed }}
+          FINAL_COMPLETED: ${{ needs.discover.outputs.final_completed }}
+          PUBLICATION_COMPLETED: ${{ needs.discover.outputs.publication_completed }}
+        run: python scripts/discovery_run_outcome.py

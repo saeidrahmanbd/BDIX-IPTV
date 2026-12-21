@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Add conservative India and Bangladesh EPG mappings from IPTV-Playlist.m3u only.
+"""Add conservative India, Bangladesh and Pakistan EPG mappings from IPTV-Playlist.m3u only.
 
 Indian identities are matched against India-focused provider feeds. Bangladesh
-identities are matched only against FreeEPG Global-Lite, and only when the
-normalized display name is unique and the source XMLTV channel ID carries .bd.
+identities are matched only against FreeEPG Global-Lite and exact .bd IDs.
+Pakistani identities are matched only against the dedicated FreeEPG Pakistan
+feed and exact .pk IDs. All matches require a unique normalized display name.
 International-only identities are excluded. Existing IDs are preserved, while
 strict identity locks and other-country mappings are never modified.
 """
@@ -24,9 +25,11 @@ MAPPING = Path("reports/epg-channel-mapping.csv")
 # India-focused provider feeds are used for Indian identities. FreeEPG Global-Lite
 # is the sole Bangladesh source here and has a strict source-ID .bd requirement.
 FREEEPG_GLOBAL_LITE_SOURCE = "https://www.free-epg.de/api/epg"
+FREEEPG_PAKISTAN_SOURCE = "https://www.free-epg.de/api/epg/pk.xml.gz"
 
 SOURCES = [
     "https://www.free-epg.de/api/epg",
+    "https://www.free-epg.de/api/epg/pk.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz",
@@ -34,6 +37,7 @@ SOURCES = [
     "https://epg.lat/files/in.xml.gz",
     "https://www.free-epg.de/api/epg/in.xml.gz",
     "https://www.open-epg.com/files/india.xml.gz",
+    "https://www.open-epg.com/files/pakistan.xml.gz",
     # Provider feeds already consumed by the XMLTV generator; scan their
     # channel catalogues too so active playlist IDs can acquire exact mappings.
     "https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml",
@@ -99,7 +103,7 @@ def playlist_channels():
                     # This pass now discovers India and Bangladesh identities.
                     # Source-specific territory checks are applied before any ID
                     # is added to a mapping below.
-                    if current["country"] in {"IN", "BD"}:
+                    if current["country"] in {"IN", "BD", "PK"}:
                         key = (current["tvg_id"], current["name"])
                         if key not in seen:
                             channels.append(current)
@@ -157,8 +161,13 @@ def apply_exact_source_matches(rows, channels, source_hits, locked_targets=None)
                 if target_country != "BD":
                     continue
                 ids = [source_id for source_id in ids if playlist_id_country_code(source_id) == "BD"]
+            elif source == FREEEPG_PAKISTAN_SOURCE:
+                # The dedicated Pakistan feed is restricted to exact .pk IDs.
+                if target_country != "PK":
+                    continue
+                ids = [source_id for source_id in ids if playlist_id_country_code(source_id) == "PK"]
             else:
-                # Every other source in this pass is an India provider feed.
+                # India provider feeds are restricted to India identities.
                 if target_country != "IN":
                     continue
                 ids = [source_id for source_id in ids if playlist_id_country_code(source_id) in {"", "IN"}]

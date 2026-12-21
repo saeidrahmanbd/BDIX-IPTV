@@ -353,6 +353,26 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertIn('group-title="New Channels"', output)
         self.assertEqual(events[0]["action"], "manual-queue-preserved")
 
+    def test_retirement_writes_hashed_endpoint_tombstone_without_exposing_url(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        url = "https://example.test/live/retired.m3u8?token=do-not-persist"
+        source = self.playlist(row(name="Retired Movie", url=url))
+        output, history = source, {}
+        for day in range(7, 10):
+            output, history, events = apply(output, "fail", history, f"2026-11-{day:02d}")
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "retired.json"
+            path.write_text(json.dumps({"version": 1, "endpoint_keys": ["legacy.example/path"]}), encoding="utf-8")
+            count = health.sync_retired_endpoint_families(history, path)
+            data = json.loads(path.read_text(encoding="utf-8"))
+            digest = data["endpoint_family_sha256"][0]
+            self.assertEqual(count, 1)
+            self.assertEqual(len(digest), 64)
+            self.assertNotIn("do-not-persist", path.read_text(encoding="utf-8"))
+            self.assertEqual(data["endpoint_keys"], ["legacy.example/path"])
+
     def test_third_consecutive_daily_failure_removes_row(self):
         output, history = self.playlist(row()), {}
         for day in range(7, 10):

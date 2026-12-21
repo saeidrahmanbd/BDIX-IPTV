@@ -69,9 +69,28 @@ def parse_playlist(text):
 
 
 def baseline_entries_preserved(before_entries, current_entries):
-    """Require old blocks byte-for-byte and in their original relative order."""
-    current_blocks = iter(entry.get("block", (entry["extinf"], entry["url"])) for entry in current_entries)
-    return all(any(candidate == entry.get("block", (entry["extinf"], entry["url"])) for candidate in current_blocks) for entry in before_entries)
+    """Require every owner-curated EXTINF/URL block to survive byte-for-byte and in order.
+
+    Intake-queue rows are mutable and may be removed or reclassified during
+    discovery. Match protected baseline blocks directly against the complete
+    current sequence instead of filtering current rows by URL: URL-only
+    filtering can accidentally consume a protected row when an intake row
+    shares its URL.
+    """
+    mutable_queues = {"new channels", "new backup", "new backups"}
+    protected_blocks = [
+        entry.get("block", (entry["extinf"], entry["url"]))
+        for entry in before_entries
+        if (entry.get("group") or "").strip().casefold() not in mutable_queues
+    ]
+    current_blocks = iter(
+        entry.get("block", (entry["extinf"], entry["url"]))
+        for entry in current_entries
+    )
+    return all(
+        any(candidate == expected for candidate in current_blocks)
+        for expected in protected_blocks
+    )
 
 
 def international_group_layout_issues(entries, baseline_entries=()):
@@ -505,7 +524,10 @@ def probe_mode(playlist, report, baseline, mode):
     lines, entries, malformed = parse_playlist(text)
     _, before_entries, before_malformed = parse_playlist(before)
     if not baseline_entries_preserved(before_entries, entries):
-        append_section(report, "Stream verification", "- Run timestamp: " + now() + "\n- BLOCKER: a pre-existing EXTINF/URL block was modified or disappeared. Reordering complete blocks is allowed; publication is forbidden for content changes.")
+        message = "BLOCKER: a pre-existing EXTINF/URL block was modified or disappeared. Reordering complete blocks is allowed; publication is forbidden for content changes."
+        append_section(report, "Stream verification", "- Run timestamp: " + now() + "\n- " + message)
+        # The report artifact is not visible from the job log; state the reason there too.
+        print(message, file=sys.stderr)
         raise SystemExit(1)
     # Pre-existing malformed rows are historical playlist defects, not discovery
     # failures. Only malformed EXTINF/URL pairs introduced by this run block.
@@ -600,31 +622,26 @@ def probe_mode(playlist, report, baseline, mode):
         else:
             inconclusive_starts.add(e["start"])
             if mode == "international":
-                # Only verified streams enter International discovery queues.
-                # Inconclusive streams are excluded and listed in the fresh report.
-                remove_starts.add(e["start"])
-                counts["inconclusive new International candidates excluded"] += 1
+                # Keep uncertain candidates available, but quarantine them from
+                # permanent groups and Backup until a later review/health pass.
+                update_lines[e["start"]] = discovery.set_attr(e["extinf"], "group-title", "Review")
+                counts["inconclusive new International candidates quarantined in Review"] += 1
                 details.append(
-                    f"- Excluded inconclusive International candidate {e['name']} from {e['group']} — {reason}; no manual-review queue."
+                    f"- Quarantined inconclusive International candidate {e['name']} in Review — {reason}."
                 )
                 continue
-            if e["group"].casefold() in {"new backup", "new backups", "adult"}:
-                current = update_lines.get(e["start"], e["extinf"])
-                current = discovery.set_attr(current, "group-title", "Review")
-                hold_reason = ("unverified-backup-stream" if e["group"].casefold() in {"new backup", "new backups", "backup", "backups"} else "unverified-special-primary")
-                current = discovery.set_attr(current, "x-discovery-hold-reason", hold_reason)
-                update_lines[e["start"]] = current
-                if hold_reason == "unverified-backup-stream":
-                    counts["unverified backup streams moved to Review"] += 1
-                    details.append(f"- Moved unverified alternate stream {e['name']} from {e['group']} to Review — probe was inconclusive ({reason}).")
-                else:
-                    counts["unverified Adult primary streams moved to Review"] += 1
-                    details.append(f"- Moved unverified {e['group']} candidate {e['name']} to Review — probe was inconclusive ({reason}).")
-            else:
-                counts["inconclusive streams retained for manual review"] += 1
-                details.append(
-                    f"- Retained {e['name']} in {e['group']} for manual review — stream probe was inconclusive ({reason})."
-                )
+            if e["group"].casefold() == "adult":
+                # Unverified Adult candidates are not queued for manual testing.
+                remove_starts.add(e["start"])
+                counts["unverified Adult candidates excluded"] += 1
+                details.append(f"- Excluded unverified Adult candidate {e['name']} — probe was inconclusive ({reason}).")
+                continue
+            # New Channels and New Backups keep inconclusive rows for the owner's
+            # manual playback check. Discovery never places candidates in Review.
+            counts["inconclusive streams retained for manual review"] += 1
+            details.append(
+                f"- Retained {e['name']} in {e['group']} for manual review — stream probe was inconclusive ({reason})."
+            )
 
         logo_entry = dict(e)
         logo_entry["extinf"] = update_lines.get(e["start"], e["extinf"])
@@ -687,15 +704,38 @@ def probe_mode(playlist, report, baseline, mode):
                         f"- Reclassified duplicate primary candidate {entry['name']} from New Channels to New Backups — the channel already has a represented primary."
                     )
                 else:
-                    held = discovery.set_attr(current_extinf, "group-title", "Review")
-                    held = discovery.set_attr(held, "x-discovery-hold-reason", "unrepresented-new-channel-alternate")
-                    update_lines[entry["start"]] = held
-                    counts["new-channel alternates moved to Review"] += 1
+                    # Its first-time primary is queued in New Channels this run, so the
+                    # alternate belongs in New Backups. Orphans are excluded below.
+                    update_lines[entry["start"]] = discovery.set_attr(current_extinf, "group-title", "New Backups")
+                    counts["new-channel alternates classified as New Backups"] += 1
                     details.append(
-                        f"- Moved alternate candidate {entry['name']} from New Channels to Review — its first-time primary is still awaiting promotion."
+                        f"- Classified alternate candidate {entry['name']} as New Backups — its first-time primary is queued in New Channels this run."
                     )
             else:
                 seen_new_primary_keys.update(keys)
+
+    if mode == "iptv":
+        # A New Backups row survives only if its identity is represented by a
+        # surviving primary: a protected primary, or a New Channels row kept
+        # this run. Otherwise it would be an orphan alternate, so it is excluded.
+        non_primary_groups = {"new backup", "new backups", "backup", "backups", "review", "not playing", "adult", "test"}
+        surviving_primary_keys = set()
+        for entry in entries:
+            if entry["start"] in remove_starts:
+                continue
+            final_attrs = attrs(update_lines.get(entry["start"], entry["extinf"]))
+            if final_attrs.get("group-title", "").strip().casefold() not in non_primary_groups:
+                surviving_primary_keys.update(bd_discovery.channel_identity_keys(final_attrs, entry["name"]))
+        for e in probe_targets:
+            if e["start"] in remove_starts:
+                continue
+            final_attrs = attrs(update_lines.get(e["start"], e["extinf"]))
+            if final_attrs.get("group-title", "").strip().casefold() not in {"new backup", "new backups"}:
+                continue
+            if not bd_discovery.channel_identity_keys(final_attrs, e["name"]) & surviving_primary_keys:
+                remove_starts.add(e["start"])
+                counts["alternates without a surviving primary excluded"] += 1
+                details.append(f"- Excluded alternate candidate {e['name']} — no surviving primary identity in this run.")
 
     # Report the final post-reclassification queue groups for both IPTV and
     # International runs. Counting original groups, or limiting these counters
@@ -761,15 +801,16 @@ def probe_mode(playlist, report, baseline, mode):
         f"- Verified alternate streams retained in New Backups: {counts['verified alternate streams retained in New Backups']}",
         f"- Inconclusive candidates retained for manual review: {counts['inconclusive streams retained for manual review']}",
         f"- Inconclusive new International candidates excluded from automatic queues: {counts['inconclusive new International candidates excluded']}",
-        f"- Unverified backup streams moved to Review: {counts['unverified backup streams moved to Review']}",
-        f"- Alternate streams awaiting promotion of their first-time primary moved to Review: {counts['new-channel alternates moved to Review']}",
+        f"- Alternate streams classified as New Backups (primary queued this run): {counts['new-channel alternates classified as New Backups']}",
+        f"- Alternates excluded because no surviving primary identity remained: {counts['alternates without a surviving primary excluded']}",
+        f"- Unverified Adult candidates excluded: {counts['unverified Adult candidates excluded']}",
         f"- Definitively dead new candidates removed: {counts['definitively dead new candidates removed']}",
         f"- Duplicate newly discovered stream entries removed: {counts['duplicate discovery entries removed']}",
         f"- Duplicate primary candidates reclassified as alternate streams: {counts['duplicate primary candidates reclassified as alternate streams']}",
         "- Existing country groups changed by discovery: 0",
-        f"- Logo references localized to authentic repository assets: {counts['logos localized to repository assets']}",
-        f"- Candidates excluded without authentic local logos: {counts['candidates excluded without authentic local logo']}",
-        f"- Candidates retained without authentic local logos (no placeholder used): {counts['candidates retained without authentic local logo']}",
+        f"- Probed entries localized to authentic repository logo assets (including entries later removed): {counts['logos localized to repository assets']}",
+        f"- Probed entries excluded without authentic local logos: {counts['candidates excluded without authentic local logo']}",
+        f"- Probed entries retained without authentic local logos (no placeholder used): {counts['candidates retained without authentic local logo']}",
         "",
         "### Probe results by host",
         *(
@@ -983,12 +1024,15 @@ def final_mode(playlist, report, baseline, mode):
     for e in entries:
         if e["group"] and e["group"] not in groups:
             groups.append(e["group"])
-    queue_names = {"new channels", "new backup", "new backups"}
-    candidates = new_entries
     errors = []
     protected_guard_outcome = os.environ.get("PROTECTED_GUARD_OUTCOME", "success").casefold()
     if protected_guard_outcome != "success":
         errors.append(f"protected stream guard result: {protected_guard_outcome}")
+
+    obsolete_groups = {"new channels", "new backup", "new backups"}
+    remaining_queues = [e["name"] for e in entries if e["group"].casefold() in obsolete_groups]
+    if remaining_queues:
+        errors.append("obsolete International discovery queue rows remain: " + ", ".join(remaining_queues[:20]))
 
     def identity(entry):
         return discovery.primary_identity(entry["attrs"], entry["name"])
@@ -998,64 +1042,52 @@ def final_mode(playlist, report, baseline, mode):
         registry_for_queues = json.loads(registry_line_for_queues.split(":", 1)[1]) if registry_line_for_queues else []
     except (IndexError, json.JSONDecodeError):
         registry_for_queues = []
-    if any(str(group).strip().casefold() == "new backup" for group in registry_for_queues):
-        errors.append("International registry contains the invalid singular New Backup group")
+    if any(str(group).strip().casefold() in obsolete_groups for group in registry_for_queues):
+        errors.append("International registry still contains obsolete discovery queue categories")
 
-    represented_for_backup = {
+    primary_groups = {"bangladesh", "indian bangla", "indian movies", "indian music",
+                      "indian entertainment", "pakistani", "international"}
+    primary_groups.update(group.casefold() for group in international_group_order.load_order())
+    represented = {
         identity(e) for e in entries
-        if identity(e)
-        and e["group"].casefold() not in {
-            "backup", "backups", "review", "not playing", "test", "adult",
-            "new backup", "new backups", "fashion tv"
-        }
-        and discovery.infer_genre(e["attrs"], e["name"]) in {"Movies", "Music"}
-    }
-    baseline_primary_ids = {
-        identity(e) for e in before_entries
-        if identity(e) and e["group"].casefold() not in {
-            "backup", "backups", "review", "not playing", "test", "adult", "new backup", "new backups"
-        }
+        if identity(e) and e["group"].casefold() not in
+        {"backup", "backups", "review", "not playing", "test", "adult", *obsolete_groups}
     }
     new_primary_ids = set()
-    same_run_primary_ids = {
-        identity(entry) for entry in new_entries
-        if entry["group"].casefold() == "new channels" and identity(entry)
-    }
     for entry in new_entries:
         group_key = entry["group"].casefold()
         key = identity(entry)
-        if group_key == "new channels":
-            if not key:
-                errors.append(f"New Channels row has no stable channel identity: {entry['name']}")
-            elif key in baseline_primary_ids:
-                errors.append(f"New Channels identity is already represented: {entry['name']}")
-            elif key in new_primary_ids:
-                errors.append(f"Duplicate primary identity in New Channels: {entry['name']}")
-            if key:
-                new_primary_ids.add(key)
-        elif group_key == "new backups":
-            if not key or (key not in represented_for_backup and key not in same_run_primary_ids):
-                errors.append(f"New Backups row has no already-represented Movies/Music primary identity: {entry['name']}")
-        else:
-            errors.append(
-                f"New International discovery must use New Channels/New Backups, not {entry['group']!r}: {entry['name']}"
-            )
+        if group_key == "review":
+            continue
+        if group_key in {"backup", "backups"}:
+            if not key or key not in represented:
+                errors.append(f"New Backup row has no represented primary identity: {entry['name']}")
+            continue
+        if group_key not in primary_groups:
+            errors.append(f"New International discovery row has an unapproved destination: {entry['name']} in {entry['group']}")
+            continue
+        if not key:
+            errors.append(f"New International primary has no stable channel identity: {entry['name']}")
+        elif key in new_primary_ids:
+            errors.append(f"Duplicate new International primary identity: {entry['name']}")
+        new_primary_ids.add(key)
 
     for entry in new_entries:
-        if entry["group"].casefold() != "new channels":
+        group_key = entry["group"].casefold()
+        if group_key == "review":
             continue
         policy_attrs = dict(entry["attrs"])
-        policy_attrs["group-title"] = ""
-        target, reason, verified_country = discovery.discovery_eligibility(policy_attrs, entry["name"])
+        policy_attrs["group-title"] = "International"
+        target, reason, verified_country = discovery.discovery_eligibility(policy_attrs, entry["name"], allow_legacy_group=True)
         if target is None:
-            errors.append(f"New International primary violates Movies/Music-only policy: {entry['name']} — {reason}")
+            errors.append(f"New International primary/alternate violates Movies/Music policy: {entry['name']} — {reason or 'not eligible'}")
             continue
         genre = discovery.infer_genre(policy_attrs, entry["name"])
         declared_genre = (entry["attrs"].get("tvg-content") or "").strip()
-        if declared_genre.casefold() != genre.casefold():
-            errors.append(f"New International primary must declare verified tvg-content={genre}: {entry['name']}")
+        if genre not in {"Movies", "Music"} or declared_genre.casefold() != genre.casefold():
+            errors.append(f"New International row must declare verified Movies/Music tvg-content: {entry['name']}")
         if verified_country not in discovery.ISO_CODES:
-            errors.append(f"New International primary has unknown country evidence: {entry['name']}")
+            errors.append(f"New International row has unknown country evidence: {entry['name']}")
     url_counts = Counter(stream_url_key(e["url"]) for e in entries)
     duplicate_count = sum(max(0, count - max(1, baseline_url_counts[url])) for url, count in url_counts.items())
     validator_outcome = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME", "success").casefold()
@@ -1139,6 +1171,8 @@ def final_mode(playlist, report, baseline, mode):
     external_logo = 0
     policy_issues = []
     for e in candidates:
+        if mode == "international" and e["group"].casefold() == "review":
+            continue
         logo = e["logo"]
         if not logo:
             # A missing authentic logo is reported, but never replaced with a
@@ -1166,23 +1200,25 @@ def final_mode(playlist, report, baseline, mode):
                 policy_issues.append(f"Indian prohibited category: {e['name']} ({reason})")
         elif mode == "international":
             group_key = e["group"].casefold()
-            if group_key == "new channels":
+            if group_key == "review":
+                continue
+            if group_key in {"backup", "backups"}:
+                # Backup identity matching is checked above against represented primaries.
                 policy_attrs = dict(attrs)
-                policy_attrs["group-title"] = ""
-                target, reason, _ = discovery.discovery_eligibility(policy_attrs, e["name"])
+                policy_attrs["group-title"] = "International"
+                target, reason, _ = discovery.discovery_eligibility(policy_attrs, e["name"], allow_legacy_group=True)
+                if target is None:
+                    policy_issues.append(f"International Backup candidate violates discovery policy: {e['name']} ({reason or 'not eligible'})")
+            else:
+                policy_attrs = dict(attrs)
+                policy_attrs["group-title"] = "International"
+                target, reason, _ = discovery.discovery_eligibility(policy_attrs, e["name"], allow_legacy_group=True)
                 if target is None:
                     policy_issues.append(f"Movies/Music discovery policy: {e['name']} ({reason or 'not eligible'})")
                 else:
                     genre = discovery.infer_genre(policy_attrs, e["name"])
                     if (attrs.get("tvg-content") or "").strip().casefold() != genre.casefold():
-                        policy_issues.append(f"New Channels row has incorrect or missing genre metadata: {e['name']}")
-            elif group_key == "new backups":
-                # Represented-primary enforcement is handled once in the queue validator above.
-                continue
-            else:
-                policy_issues.append(
-                    f"New International discovery row is outside New Channels/New Backups: {e['name']} in {e['group']}"
-                )
+                        policy_issues.append(f"International primary has incorrect or missing genre metadata: {e['name']}")
     if mode == "international":
         _, threshold_blocks = discovery.parse(text)
         # Discovery is append-only: unchanged legacy threshold violations in
@@ -1211,10 +1247,11 @@ def final_mode(playlist, report, baseline, mode):
     ]
     if mode == "international":
         body += [
-            "- First-time verified identities remain in New Channels; verified alternates for represented identities remain in New Backups.",
-            "- Discovery does not promote new candidates into permanent groups or Backup.",
-            "- New Channels entries in this run: " + str(sum(1 for e in new_entries if e["group"].casefold() == "new channels")),
-            "- New Backups entries in this run: " + str(sum(1 for e in new_entries if e["group"].casefold() == "new backups")),
+            "- Verified first-time identities are assigned to permanent country/genre groups; verified alternates are assigned to Backup.",
+            "- Inconclusive new streams are retained in Review; definitive dead streams are excluded.",
+            "- New permanent-group entries in this run: " + str(sum(1 for e in new_entries if e["group"].casefold() not in {"backup", "backups", "review"})),
+            "- New Backup entries in this run: " + str(sum(1 for e in new_entries if e["group"].casefold() in {"backup", "backups"})),
+            "- New Review entries in this run: " + str(sum(1 for e in new_entries if e["group"].casefold() == "review")),
         ]
     if errors:
         body += ["", "### Blockers", *(f"- {e}" for e in errors[:100])]

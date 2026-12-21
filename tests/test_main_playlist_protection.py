@@ -154,6 +154,55 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         self.assertIsNone(guard.authorized_review_to_primary_target(info, url + "?changed=1", "Review"))
         self.assertIsNone(guard.authorized_review_to_primary_target(info, url, "Backup"))
 
+    def test_owner_approved_discovery_review_restorations_require_exact_identity_and_endpoint(self):
+        cases = [
+            ("B4U Bhojpuri", "Indian Movies", "https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8"),
+            ("Kerala Today TV", "Indian Entertainment", "https://live.skystream.in/live/krlatoday/index.m3u8"),
+            ("Zee Bangla HD (1080p)", "Indian Bangla", "https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8"),
+        ]
+        for name, target, url in cases:
+            info = f'#EXTINF:-1 tvg-name="{name}" group-title="{target}",{name}'
+            with self.subTest(name=name):
+                self.assertEqual(guard.authorized_review_to_primary_target(info, url, "Review"), target)
+                self.assertIsNone(guard.authorized_review_to_primary_target(info, url + "?changed=1", "Review"))
+        self.run_guard(
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd"),
+             ("Review", "B4U Bhojpuri", cases[0][2], "", "B4UBhojpuri.in@SD"),
+             ("Review", "Kerala Today TV", cases[1][2], "", "KeralaTodayTV.in@SD"),
+             ("Review", "Zee Bangla HD (1080p)", cases[2][2], "", "ZeeBangla.in@HD")],
+            [("Bangladesh", "A", "https://a.example/live.m3u8", "1", "a.bd"),
+             ("Indian Bangla", "Zee Bangla HD (1080p)", cases[2][2], "1022", "ZeeBangla.in@HD"),
+             ("Indian Movies", "B4U Bhojpuri", cases[0][2], "1020", "B4UBhojpuri.in@SD"),
+             ("Indian Entertainment", "Kerala Today TV", cases[1][2], "1021", "KeralaTodayTV.in@SD")],
+        )
+
+    def test_owner_approved_review_duplicates_can_move_to_backup_only_for_primary_identities(self):
+        cases = [
+            ("DD Kashir", "DDKashir.in@SD", "https://cdn.pishow.tv/ott/live/16/master.m3u8"),
+            ("The Q India", "TheQIndia.us@SD", "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8"),
+        ]
+        before = [
+            ("Indian Entertainment", "DD Kashir", "https://primary.example/ddkashir.m3u8", "294", "DDKashir.in@SD"),
+            ("Indian Entertainment", "The Q India", "https://primary.example/theq.m3u8", "405", "TheQIndia.us@SD"),
+            ("Review", "DD Kashir", cases[0][2], "", cases[0][1]),
+            ("Review", "The Q India", cases[1][2], "", cases[1][1]),
+        ]
+        after = before[:2] + [
+            ("Backup", "DD Kashir", cases[0][2], "", cases[0][1]),
+            ("Backup", "The Q India", cases[1][2], "", cases[1][1]),
+        ]
+        for name, channel_id, url in cases:
+            info = f'#EXTINF:-1 tvg-id="{channel_id}" channel-id="{channel_id}" tvg-name="{name}" group-title="Backup",{name}'
+            self.assertTrue(guard.authorized_review_to_backup_target(info, url, "Review"))
+            self.assertFalse(guard.authorized_review_to_backup_target(info, url + "?changed=1", "Review"))
+        self.run_guard(before, after)
+
+    def test_review_to_backup_requires_matching_primary_identity(self):
+        self.assert_guard_blocks(
+            [("Review", "The Q India", "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8", "", "TheQIndia.us@SD")],
+            [("Backup", "The Q India", "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8", "", "TheQIndia.us@SD")],
+        )
+
     def test_owner_approved_backup_migration_cannot_use_the_wrong_target_group(self):
         self.assert_guard_blocks(
             [("Backup", "B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "107", "B4UKadak.in@SD")],

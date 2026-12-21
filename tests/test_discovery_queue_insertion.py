@@ -115,3 +115,30 @@ class DiscoveryQueueInsertionTests(unittest.TestCase):
                 row("New Candidate", "new channels", "https://example.org/new.m3u8"),
                 REGISTRY,
             )
+    def test_bangladesh_religious_genre_requires_positive_islamic_identity(self):
+        attrs = {"tvg-country": "BD", "tvg-genre": "Religious"}
+        result, reason = discovery.evaluate("Bangladesh", attrs, "Islamic Bangla Channel", "https://example.org/live.m3u8")
+        self.assertIsNotNone(result, reason)
+        result, reason = discovery.evaluate("Bangladesh", attrs, "Christian Faith Channel", "https://example.org/live.m3u8")
+        self.assertIsNone(result)
+        self.assertIn("non-Islamic", reason)
+
+    def test_india_and_pakistan_reject_news(self):
+        for country, code in (("India", "IN"), ("Pakistan", "PK")):
+            with self.subTest(country=country):
+                result, reason = discovery.evaluate(country, {"tvg-country": code, "tvg-genre": "News"}, f"{country} News", "https://example.org/live.m3u8")
+                self.assertIsNone(result)
+                self.assertIn("news", reason.lower())
+
+    def test_india_and_pakistan_accept_only_the_three_allowed_genres(self):
+        cases = (("India", "IN", "Movies"), ("India", "IN", "Music"), ("India", "IN", "Entertainment"), ("Pakistan", "PK", "Movies"), ("Pakistan", "PK", "Music"), ("Pakistan", "PK", "Entertainment"))
+        for country, code, genre in cases:
+            with self.subTest(country=country, genre=genre):
+                result, reason = discovery.evaluate(country, {"tvg-country": code, "tvg-genre": genre}, f"{genre} Channel", "https://example.org/live.m3u8")
+                self.assertIsNotNone(result, reason)
+
+    def test_other_country_is_not_eligible_from_south_asia_feed(self):
+        result, reason = discovery.evaluate("South Asia", {"tvg-country": "LK", "tvg-genre": "Movies"}, "Sri Lanka Cinema", "https://example.org/live.m3u8")
+        self.assertIsNone(result)
+        self.assertIn("country", reason.lower())
+

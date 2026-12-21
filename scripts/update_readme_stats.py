@@ -76,7 +76,7 @@ def build_block() -> str:
         "| Metric | Latest reported value |", "|---|---:|",
         f"| Channel IDs audited | {epg_audited} |",
         f"| IDs with EPG mapping | {epg_mapped} |",
-        f"| IDs with current/future programmes | {epg_covered} |",
+        f"| IDs with current/future source schedules | {epg_covered} |",
         f"| Local logo coverage | {logo} |",
         f"| Streams health-tested | {tested} |",
         f"| Stream health failures | {failures} |",

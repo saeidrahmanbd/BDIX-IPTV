@@ -6943,5 +6943,110 @@
     "status": "third_party_verified",
     "source_url": "https://metadata-static.plex.tv/1/gracenote/154456c9a67b9174aab5f38e770f860b.jpg",
     "notes": "Plex's live TV channel page is explicitly named Four in a Bed; Plex-hosted Gracenote cover artwork visibly carries the exact Four in a Bed wordmark Plex-hosted Gracenote programme cover artwork; source attribution only, no separate reuse licence asserted; copyright and trademark rights remain with Channel 4 and relevant distributors Source page: https://watch.plex.tv/en-GB/live-tv/channel/four-in-a-bed"
+  },
+  "International-Playlist.m3u|AnimationVideoPhotoWebTV.fr@HD|AnimationVideoPhoto WebTV (720p)|logos/animationvideophoto-webtv-85af7ee683e3b501eac2.png": {
+    "status": "third_party_verified",
+    "source_url": "https://direct.animationvideophoto.fr/logo/logo-webtv.png",
+    "notes": "IPTV-org exact ID: AnimationVideoPhotoWebTV.fr IPTV-org public logo dataset Source page: https://direct.animationvideophoto.fr/logo/logo-webtv.png"
+  },
+  "International-Playlist.m3u|CanalPlusBoxOffice.fr@French|Canal+ Box Office (720p)|logos/canal-plus-box-office-ab63d67e0c67ebd2e133.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/RPZFpcH.png",
+    "notes": "IPTV-org exact ID: CanalPlusBoxOffice.fr IPTV-org public logo dataset Source page: https://i.imgur.com/RPZFpcH.png"
+  },
+  "International-Playlist.m3u|CinePlusEmotion.fr@SD|Cine+ Emotion (1080p)|logos/cine-plus-emotion-145a9b0f73054e932606.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/upYjPvc.jpeg",
+    "notes": "IPTV-org exact ID: CinePlusEmotion.fr IPTV-org public logo dataset Source page: https://i.imgur.com/upYjPvc.jpeg"
+  },
+  "International-Playlist.m3u|SkyPrimafila18.it@SD|Sky Primafila 18 (1080p)|logos/sky-primafila-18-8a768d464f89e1bf4e80.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/tSH7Jo8.png",
+    "notes": "IPTV-org exact ID: SkyPrimafila18.it IPTV-org public logo dataset Source page: https://i.imgur.com/tSH7Jo8.png"
+  },
+  "International-Playlist.m3u|TCMCinema.fr@SD|TCM Cinema (720p)|logos/tcm-cinema-db55a418d641b847b4f1.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/fT4XxM6.png",
+    "notes": "IPTV-org exact ID: TCMCinema.fr IPTV-org public logo dataset Source page: https://i.imgur.com/fT4XxM6.png"
+  },
+  "International-Playlist.m3u|TribecaChannel.us@SD|Tribeca Channel (1080p) [Geo-blocked]|logos/tribeca-channel-1080p-geo-blocked-db11cc4ccbf843942e8d.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/JCpFAll.png",
+    "notes": "IPTV-org exact ID: TribecaChannel.us IPTV-org public logo dataset Source page: https://i.imgur.com/JCpFAll.png"
+  },
+  "International-Playlist.m3u|TV4Film.se@SD|TV4 Film (720p)|logos/tv4-film-c4e6ad842618015189ca.svg": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/TV4_Film_Logo_2023.svg",
+    "notes": "IPTV-org exact ID: TV4Film.se IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/a/ac/TV4_Film_Logo_2023.svg"
+  },
+  "International-Playlist.m3u|VFilmHits.se@SD|V Film Hits (1080p)|logos/v-film-hits-3c077654fa73bb62d2c2.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/ga6EOsb.png",
+    "notes": "IPTV-org exact ID: VFilmHits.se IPTV-org public logo dataset Source page: https://i.imgur.com/ga6EOsb.png"
+  },
+  "International-Playlist.m3u|VFilmPremiere.se@SD|V Film Premiere (540p)|logos/v-film-premiere-6e52e2ddd738a11f882e.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/QdFKe21.png",
+    "notes": "IPTV-org exact ID: VFilmPremiere.se IPTV-org public logo dataset Source page: https://i.imgur.com/QdFKe21.png"
+  },
+  "IPTV-Playlist.m3u||ANN News|logos/ann-news-bfd337f8ffbbba87a261.png": {
+    "status": "third_party_verified",
+    "source_url": "https://jiotvimages.cdn.jio.com/dare_images/images/annnewssrt.png",
+    "notes": "IPTV-org exact unique channel name: ANNNews.in IPTV-org public logo dataset Source page: https://jiotvimages.cdn.jio.com/dare_images/images/annnewssrt.png"
+  },
+  "International-Playlist.m3u|Starz.us@East|Starz (1080p)|logos/starz-2268f0524a32f16013ac.png": {
+    "status": "third_party_verified",
+    "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Starz_2022.svg/960px-Starz_2022.svg.png",
+    "notes": "IPTV-org exact ID: Starz.us IPTV-org public logo dataset Source page: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Starz_2022.svg/960px-Starz_2022.svg.png"
+  },
+  "International-Playlist.m3u|AflamTV.ma@SD|Aflam TV (720p)|logos/aflam-tv-2574936b36f745c633f2.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/XqQxO9J.png",
+    "notes": "IPTV-org exact ID: AflamTV.ma IPTV-org public logo dataset Source page: https://i.imgur.com/XqQxO9J.png"
+  },
+  "International-Playlist.m3u|CinemaOne.ph@SD|Cinema One (720p)|logos/cinema-one-642c18690b0b342cab92.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/Cinema_One_2013_logo.svg/960px-Cinema_One_2013_logo.svg.png",
+    "notes": "IPTV-org exact ID: CinemaOne.ph IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/Cinema_One_2013_logo.svg/960px-Cinema_One_2013_logo.svg.png"
+  },
+  "International-Playlist.m3u|MBC2.ae@SD|MBC 2 (1080p)|logos/mbc-2-ba9a4b51871c13cdc9d0.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/n9mSHuP.png",
+    "notes": "IPTV-org exact ID: MBC2.ae IPTV-org public logo dataset Source page: https://i.imgur.com/n9mSHuP.png"
+  },
+  "International-Playlist.m3u|Showtime2.us@East|Showtime 2 (480p)|logos/showtime-2-b6bda94fc0c139bab7e8.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png",
+    "notes": "IPTV-org exact ID: Showtime2.us IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png"
+  },
+  "International-Playlist.m3u|ShowtimeShowcase.us@East|Showtime Showcase (480p)|logos/showtime-showcase-e3b866a1bff6be254fed.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/CLyGvZZ.png",
+    "notes": "IPTV-org exact ID: ShowtimeShowcase.us IPTV-org public logo dataset Source page: https://i.imgur.com/CLyGvZZ.png"
+  },
+  "International-Playlist.m3u|StarzEdge.us@East|Starz Edge (480p)|logos/starz-edge-ee6f90634f6e60eccbd4.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/MvH3Cz2.png",
+    "notes": "IPTV-org exact ID: StarzEdge.us IPTV-org public logo dataset Source page: https://i.imgur.com/MvH3Cz2.png"
+  },
+  "International-Playlist.m3u|StarzEncore.us@East|Starz Encore (1080p)|logos/starz-encore-012150dbf9ce2aec3832.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/5ieoKO1.png",
+    "notes": "IPTV-org exact ID: StarzEncore.us IPTV-org public logo dataset Source page: https://i.imgur.com/5ieoKO1.png"
+  },
+  "International-Playlist.m3u|SundanceTV.us@East|Sundance TV (1080p) [Not 24/7]|logos/sundance-tv-1080p-not-24-7-218eb5ff1f2b68bc9c2e.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Sundance_TV_Logo.png",
+    "notes": "IPTV-org exact ID: SundanceTV.us IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/2/20/Sundance_TV_Logo.png"
+  },
+  "International-Playlist.m3u|TheMovieChannel.us@East|The Movie Channel (720p)|logos/the-movie-channel-7b8a1438f00e8bde779b.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/kvypSE7.png",
+    "notes": "IPTV-org exact ID: TheMovieChannel.us IPTV-org public logo dataset Source page: https://i.imgur.com/kvypSE7.png"
+  },
+  "IPTV-Playlist.m3u|NagorikTV.bd|Nagorik HD|logos/nagorik-90b5d16aaf7a36bb4df6.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/aRDvQpl.png",
+    "notes": "IPTV-org exact ID: NagorikTV.bd IPTV-org public logo dataset Source page: https://i.imgur.com/aRDvQpl.png"
   }
 }

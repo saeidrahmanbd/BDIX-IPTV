@@ -43,5 +43,15 @@
     "tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M",
     "tvsen7.aynaott.com/ssport2hd",
     "vods2.aynaott.com/gseriesDrama"
+  ],
+  "endpoint_family_sha256": [
+    "0c5cab1811cad7093dec5ab06e044000f1c51ab3fccf0886a685dc3e6b06f648",
+    "1e1208dc01efa79424f810ec744d3967f505022d50093e8757f05a2beead4a05",
+    "23ba32e67fbc2e41caae223ea7f4ea7500b25613e0ba6effaee82f4987293b5d",
+    "3bfa82e0abd803cf765a724fec60fa2f9f9cd8d1b69adf417edf362b3d3f113c",
+    "9bd7221176c8ac26ce85d8e56130961e536d2ecabccf7fde9253cad8a07ba5b5",
+    "af028b8e59487f8d9c4b905de4b4a001b9f5b0d152b2122c741fb0f2d7406156",
+    "b70b8eebf6b122a1e2189b4de41a38cbcbabec93cdb36ccca6cdf70899b07a00",
+    "f2108f710e03c050a57ea4c7b7f7053c4cd4f66abb9057a41362cf000234fa0b"
   ]
 }

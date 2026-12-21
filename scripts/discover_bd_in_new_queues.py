@@ -3,16 +3,16 @@
 """Discover qualified South Asian channel candidates into manual-review queues.
 
 Bangladesh channels remain broadly eligible. India and Pakistan retain their
-positive genre gate and owner exclusions. Supplemental South Asia/language feeds
-expand the search pool but cannot establish country: each candidate must resolve
-to BD, IN or PK from channel identity or explicit country metadata. Existing
-primary rows are not removed by discovery exclusions.
+positive genre gate and owner exclusions. Supplemental South Asia/language feeds expand the search pool but cannot
+establish country. India/Pakistan candidates need a country-coded ID or matching
+exact URL/name/country evidence on two independent source hosts. Bangladesh
+candidates remain eligible across genres. Existing primary rows are preserved.
 """
 # Owner-authorized policy-alignment retry marker (2026-11-19).
 # [manual-new-channel-discovery] Fresh daily discovery trigger for 2026-11-20.
 
 from __future__ import annotations
-import json, re, unicodedata, urllib.request
+import json, os, re, unicodedata, urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from collections import Counter
 from datetime import datetime
@@ -68,8 +68,8 @@ SOURCES = (
     # of availability. Strict genre, identity and live-stream checks still apply.
     ("India", "https://raw.githubusercontent.com/ttmttm/iptv_2026/master/streams/in.m3u"),
     # Additional independently maintained regional sources. Their labels are
-    # deliberately South Asia: country is accepted only from each row's own
-    # country metadata or stable country-coded channel ID.
+    # deliberately South Asia: country is accepted only from a stable country-coded
+    # channel ID or independent exact-stream corroboration.
     ("South Asia", "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u"),
     ("South Asia", "https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/main_working.m3u"),
     ("South Asia", "https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/extended_working.m3u"),
@@ -146,13 +146,17 @@ IPTV_DOCUMENTARY_MARKERS = re.compile(
     r"\b(?:documentar(?:y|ies)|wildlife|nature|history|science|discovery(?:\s+(?:channel|world|turbo))?|"
     r"national\s+geographic|nat\s*geo|animal\s+planet|history\s*tv)\b", re.I
 )
-SOUTH_ASIAN_LANGUAGE_CODES = {
-    "ben", "beng", "bn", "hin", "hi", "urd", "ur", "pan", "pun", "pa",
-    "tam", "ta", "tel", "te", "mal", "ml", "kan", "kn", "guj", "gu",
-    "mar", "mr", "ori", "or", "asm", "as", "snd", "sd", "nep", "ne",
-    "kas", "ks", "kok", "mai", "mni", "brx", "doi", "san", "sa",
-}
 DISCOVERY_EXTRA_CATEGORY_PATTERNS = {}
+
+def discovery_baseline_text(original: str) -> str:
+    """Return the immutable pre-insertion baseline text.
+
+    The final line must end with a real newline. A literal backslash-n appended
+    to the last URL changes that protected row's URL, so the probe reports a
+    false "pre-existing block modified" blocker on an unchanged playlist.
+    """
+    return original.rstrip() + "\n"
+
 
 def canonical_channel_name(value: str) -> str:
     value = re.sub(r"\([^)]*\)|\[[^]]*\]", " ", str(value or ""))
@@ -431,6 +435,8 @@ def channel_identity_keys(a: dict[str, str], name: str) -> set[str]:
     clean = re.sub(r"\([^)]*\)|\[[^]]*\]", " ", str(name or ""))
     clean = re.sub(r"\b(?:\d{3,4}p|uhd|fhd|hd|sd|4k|hdr)\b", " ", clean, flags=re.I)
     clean = re.sub(r"\b(?:india|indian|bangladesh|pakistan|pakistani)\s*$", "", clean, flags=re.I)
+    # Preserve a meaningful plus suffix in brand/channel names (e.g. Movies Now+).
+    clean = clean.replace("+", " plus ")
     normalized = norm_name(clean)
     # Owner-confirmed same-feed aliases must share a channel identity so a
     # source changing its URL/hostname cannot reintroduce the duplicate.
@@ -499,56 +505,107 @@ def parse(text: str):
 
 
 def channel_country(a: dict[str, str], fallback: str | None = None) -> str | None:
-    """Resolve BD/IN from .bd/.in IDs, then source feed, then tvg-country."""
+    """Resolve a channel's country from channel-level identity metadata only.
+
+    Order of evidence, per docs/PLAYLIST-AUTOMATION-POLICY.md:
+    1. A channel ID country suffix (``name.bd@SD``). Two different suffixes are
+       ambiguous and resolve to None.
+    2. Otherwise the channel's own ``tvg-country``.
+    A conflicting ``tvg-country`` next to an ID suffix is stale metadata; the
+    ID wins and the conflict is still visible to ``evaluate``.
+
+    A source feed's label (``x-discovery-source-country``, or the ``fallback``
+    argument carried from the feed) is never proof of a channel's country: an
+    aggregator's "India" feed carries Pakistani, Bangladeshi and foreign
+    channels. The label is ignored entirely.
+    """
+    del fallback  # feed-level labels are deliberately ignored
     id_countries = {
         code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
         if (code := id_country(value))
     }
-    if "IN" in id_countries:
-        return "IN"
-    if "BD" in id_countries:
-        return "BD"
-    if "PK" in id_countries:
-        return "PK"
-    source = str(a.get("x-discovery-source-country", "") or fallback or "").strip().casefold()
-    if source in {"bangladesh", "bd"}:
-        return "BD"
-    if source in {"india", "in"}:
-        return "IN"
-    if source in {"pakistan", "pk"}:
-        return "PK"
-    declared = (a.get("tvg-country") or "").strip().upper()
-    if declared in {"BD", "IN", "PK"}:
+    if len(id_countries) > 1:
+        return None  # ambiguous: the channel's own IDs disagree
+    if id_countries:
+        (resolved,) = id_countries
+        return resolved
+    declared = str(a.get("tvg-country", "") or "").strip().upper()
+    if re.fullmatch(r"[A-Z]{2}", declared):
         return declared
+    # Stream-level corroboration is consulted only when the record makes no
+    # channel-level country claim of its own; see with_url_corroboration().
+    corroborated = str(a.get(URL_CORROBORATED_COUNTRY_KEY, "") or "").strip().upper()
+    if re.fullmatch(r"[A-Z]{2}", corroborated):
+        return corroborated
     return None
 
 
+# Internal key set only by with_url_corroboration(). Source playlists cannot
+# supply it: the helper strips any value found in a source record first.
+URL_CORROBORATED_COUNTRY_KEY = "_url-corroborated-country"
 
+
+def _own_country_claims(a: dict[str, str]) -> set[str]:
+    """Every channel-level country claim the record carries itself (IDs and tvg-country)."""
+    claims = {
+        code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
+        if (code := id_country(value))
+    }
+    declared = str(a.get("tvg-country", "") or "").strip().upper()
+    if re.fullmatch(r"[A-Z]{2}", declared):
+        claims.add(declared)
+    return claims
+
+
+def url_identity_index(entries) -> dict[str, dict[str, set[str]]]:
+    """Index exact URL/name/country matches and distinct independent source hosts."""
+    index: dict[str, dict[str, set[str]]] = {}
+    for item in entries:
+        a, name, url = item[:3]
+        source = item[3] if len(item) > 3 else ""
+        key = stream_url_key(url)
+        if not key:
+            continue
+        claims = _own_country_claims(a)
+        if not claims:
+            continue
+        entry = index.setdefault(key, {"countries": set(), "names": set(), "sources": set(), "id_countries": set()})
+        if len(claims) > 1:
+            entry["countries"].add("CONFLICT")
+        else:
+            country = next(iter(claims))
+            entry["countries"].add(country)
+            id_claims = {
+                code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
+                if (code := id_country(value))
+            }
+            entry["id_countries"].update(id_claims)
+            host = urlparse(source).netloc.casefold()
+            if host:
+                entry["sources"].add(f"{country}:{host}")
+        entry["names"].add(norm(name))
+    return index
+
+
+def with_url_corroboration(a: dict[str, str], name: str, url: str, index) -> dict[str, str]:
+    """Attach independent country evidence for an exact stream/name match."""
+    record = {k: v for k, v in a.items() if k != URL_CORROBORATED_COUNTRY_KEY}
+    entry = index.get(stream_url_key(url))
+    if not entry:
+        return record
+    countries = entry["countries"]
+    if len(countries) != 1 or "CONFLICT" in countries or norm(name) not in entry["names"]:
+        return record
+    country = next(iter(countries))
+    hosts = {x.split(":", 1)[1] for x in entry["sources"] if x.startswith(country + ":")}
+    if country in entry.get("id_countries", set()) or len(hosts) >= 2:
+        own_claims = _own_country_claims(record)
+        if not own_claims or own_claims == {country}:
+            record[URL_CORROBORATED_COUNTRY_KEY] = country
+    return record
 def is_exceptional_international_news(a: dict[str, str]) -> bool:
     ids = {base_id(a.get(k, "")) for k in ("tvg-id", "channel-id") if a.get(k)}
     return bool(ids & EXCEPTIONAL_INTERNATIONAL_NEWS_IDS)
-
-
-def is_fashion_channel(a: dict[str, str], name: str) -> bool:
-    fields = ("tvg-genre", "tvg-category", "tvg-content", "group-title", "tvg-description", "description", "tvg-name")
-    values = " ".join([name] + [str(a.get(k, "")) for k in fields])
-    return bool(re.search(r"\b(?:fashion|fashiontv|fashion\s*tv|runway|style\s*channel)\b", values, re.I))
-
-
-def is_diaspora_channel(a: dict[str, str], name: str) -> bool:
-    languages = {
-        part.strip().casefold()
-        for part in re.split(r"[;,/|\s]+", str(a.get("tvg-language", "")))
-        if part.strip()
-    }
-    if languages & SOUTH_ASIAN_LANGUAGE_CODES:
-        return True
-    values = " ".join((name, a.get("tvg-name", ""), a.get("tvg-description", ""), a.get("description", "")))
-    return bool(re.search(
-        r"\b(?:bangla|bengali|punjabi|urdu|hindi|tamil|telugu|malayalam|kannada|"
-        r"gujarati|marathi|odia|assamese|sindhi|nepali|bhojpuri|konkani)\b",
-        values, re.I
-    ))
 
 
 def is_religious_context(a: dict[str, str], name: str) -> bool:
@@ -607,7 +664,11 @@ def prohibited_channel(
 
     resolved_country = channel_country(a, country)
     if iptv_discovery:
-        if is_religious_context(a, name):
+        # Bangladesh is eligible across genres, but religious channels must be
+        # positively Islamic (docs/PLAYLIST-AUTOMATION-POLICY.md). India and
+        # Pakistan also reject religious channels outside the Movies/Music/
+        # Entertainment allowlist, so the same confirmation gate applies there.
+        if resolved_country in {"BD", "IN", "PK"} and is_religious_context(a, name):
             identity_text = " ".join((name, a.get("tvg-name", ""), a.get("tvg-id", ""), a.get("channel-id", ""), a.get("tvg-description", ""), a.get("description", "")))
             if IPTV_NON_ISLAMIC_RELIGIOUS_MARKERS.search(identity_text):
                 return "non-Islamic religious channel is prohibited"
@@ -697,7 +758,7 @@ def iptv_discovery_genre(a: dict[str, str], name: str, country: str | None = Non
         return None, "channel has mixed or ambiguous genre signals"
     return None, "genre is not positively verified as Movies, Music or Entertainment"
 
-def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=None):
+def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=None, *, strict_country_provenance: bool = False):
     """Evaluate country-feed or supplemental South Asian candidates under owner rules."""
     if country not in COUNTRY_CODE and country != "South Asia":
         return None, "unknown source feed"
@@ -717,11 +778,22 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
         return None, forbidden
 
     resolved_country = channel_country(a, fallback_country)
-    diaspora = is_diaspora_channel(a, name)
-    fashion = is_fashion_channel(a, name)
+    # Diaspora status, South Asian language, Fashion and feed labels never
+    # override country eligibility. Only channel-level country evidence counts.
     international_news = is_exceptional_international_news(a)
     if resolved_country not in {"BD", "IN", "PK"}:
         return None, "country is unknown, conflicting, or outside Bangladesh/India/Pakistan"
+
+    # Bare tvg-country claims are vulnerable to mislabelled public aggregators.
+    # Require a country-coded channel ID or the exact URL/name/country on two
+    # distinct source hosts. Feed labels never count as country evidence.
+    id_country_claims = {
+        code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
+        if (code := id_country(value))
+    }
+    corroborated_country = str(a.get(URL_CORROBORATED_COUNTRY_KEY, "")).upper()
+    if strict_country_provenance and resolved_country in {"IN", "PK"} and resolved_country not in id_country_claims and corroborated_country != resolved_country:
+        return None, f"{resolved_country} country claim is not independently corroborated by a country-coded ID or matching streams on two source hosts"
 
     explicit_id_countries = {
         code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
@@ -730,9 +802,11 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
     declared_country = str(a.get("tvg-country", "")).strip().upper()
     id_confirms_resolved_country = resolved_country in explicit_id_countries
     if re.fullmatch(r"[A-Z]{2}", declared_country) and declared_country != resolved_country:
-        if not (diaspora or fashion or international_news or id_confirms_resolved_country):
+        # A channel ID that agrees with the resolved country takes precedence
+        # over stale tvg-country metadata; any other conflict is rejected.
+        if not id_confirms_resolved_country:
             return None, f"country metadata conflict: declared {declared_country}, resolved {resolved_country}"
-    if explicit_id_countries - {resolved_country} and not (diaspora or fashion or international_news):
+    if explicit_id_countries - {resolved_country}:
         return None, "channel ID country conflicts with the resolved country"
 
     if resolved_country in {"IN", "PK"} or international_news:
@@ -830,7 +904,7 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
         url = next((line.strip() for line in block if line.strip().lower().startswith(("http://", "https://"))), "")
         keys = channel_identity_keys(a, name)
         details.append((block, a, name, group, url, keys))
-        if group.casefold() not in queue_groups and group.casefold() != "review":
+        if group.casefold() not in queue_groups | {"backup", "backups", "review", "not playing", "adult", "test"}:
             primary_keys.update(keys)
             if url:
                 primary_urls.add(stream_url_key(url))
@@ -864,11 +938,27 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
                 block[0] = set_group_title(block[0], "New Channels")
                 moved_to_channels.append(name)
                 kept_new_channel_keys.update(keys)
-        kept.extend(block)
+        kept.append(block)
 
-    result = "\n".join(prefix + kept).rstrip() + "\n"
+    # Reclassified rows must remain in contiguous queue blocks. Preserve the
+    # relative order of non-queue rows and entries within each queue.
+    def block_group(block: list[str]) -> str:
+        info = next((line for line in block if line.startswith("#EXTINF:")), "")
+        return (attrs(info).get("group-title") or "").strip().casefold() if info else ""
+
+    queue_start = next(
+        (index for index, block in enumerate(kept)
+         if block_group(block) in {"new channels", "new backup", "new backups", "review"}),
+        len(kept),
+    )
+    prefix_blocks, queue_tail = kept[:queue_start], kept[queue_start:]
+    channel_blocks = [block for block in queue_tail if block_group(block) == "new channels"]
+    backup_blocks = [block for block in queue_tail if block_group(block) in {"new backup", "new backups"}]
+    remaining_blocks = [block for block in queue_tail if block_group(block) not in {"new channels", "new backup", "new backups"}]
+    kept = prefix_blocks + channel_blocks + backup_blocks + remaining_blocks
+
+    result = "\n".join(prefix + [line for block in kept for line in block]).rstrip() + "\n"
     return result, moved_to_channels, moved_to_backups, removed_duplicates
-
 def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
     """Purge queue rows outside the new BD/IN/PK country and genre policy."""
     lines = text.replace("\r", "").splitlines()
@@ -883,7 +973,10 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
                 start = i
         blocks.append(lines[start:])
     kept, removed = [], []
-    queue_groups = {"New Channels", "New Backup", "New Backups"}
+    # Only New Channels contains newly discovered identities. New Backups are
+    # alternate feeds for existing channel identities and must not inherit the
+    # country/genre allowlist used by automatic new-channel discovery.
+    queue_groups = {"New Channels"}
     for block in blocks:
         extinf_line = next((line for line in block if line.startswith("#EXTINF:")), "")
         if not extinf_line:
@@ -901,11 +994,8 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
             re.sub(r"@.*$", "", str(a.get(key, "")).strip().casefold())
             for key in ("tvg-id", "channel-id") if a.get(key)
         }
-        is_discovery_queue = (
-            group in queue_groups
-            or bool(re.search(r'group-title="(?:New Channels|New Backups|New Backup)"', extinf_line, re.I))
-        )
-        is_manual_review_queue = group in {"Review", "New Channels", "New Backups", "New Backup"}
+        is_discovery_queue = group.casefold() in {value.casefold() for value in queue_groups}
+        is_manual_review_queue = group.casefold() in {"review", "new channels", "new backups", "new backup"}
         # Permanent identity bans may be removed from manual-review queues,
         # never from owner-curated primary or Backup groups.
         permanently_banned = bool(normalized_ids & PERMANENTLY_BANNED_CHANNEL_IDS)
@@ -915,7 +1005,15 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
             continue
         if is_discovery_queue:
             queue_country = channel_country(a)
-            reason = prohibited_channel(a, name, queue_country, discovery=True, iptv_discovery=True)
+            queue_id_countries = {
+                code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
+                if (code := id_country(value))
+            }
+            reason = None
+            if queue_country in {"IN", "PK"} and queue_country not in queue_id_countries:
+                reason = "India/Pakistan queue row has no country-coded ID or fresh independent source corroboration"
+            if not reason:
+                reason = prohibited_channel(a, name, queue_country, discovery=True, iptv_discovery=True)
             if not reason and queue_country not in {"BD", "IN", "PK"}:
                 reason = "country is unknown or outside Bangladesh/India/Pakistan"
             if not reason and queue_country in {"IN", "PK"}:
@@ -1056,9 +1154,10 @@ def main() -> int:
     # Identity-only conflicts remain for manual inspection; primary/Backup/Review rows stay intact.
     original = PLAYLIST.read_text(encoding="utf-8-sig")
     original, purged_existing = purge_forbidden_existing_queue_rows(original)
-    moved_to_channels: list[str] = []
-    moved_to_backups: list[str] = []
-    removed_queue_duplicates: list[str] = []
+    original, normalized_to_channels, normalized_to_backups, normalized_duplicates = normalize_existing_queue_roles(original)
+    moved_to_channels: list[str] = list(normalized_to_channels)
+    moved_to_backups: list[str] = list(normalized_to_backups)
+    removed_queue_duplicates: list[str] = list(normalized_duplicates)
     entries = parse(original)
     existing_urls = {stream_url_key(u) for _, _, u in entries}
     queue_groups = {"new channels", "new backup", "new backups"}
@@ -1106,6 +1205,14 @@ def main() -> int:
     # Process results in configured source order for reproducible tie-breaking.
     source_order = {source: index for index, (_, source) in enumerate(SOURCES)}
     fetched_sources.sort(key=lambda item: source_order[item[1]])
+    # Exact stream-URL identity across all successfully fetched feeds. A country
+    # claim is corroborated only by the same normalized name and exact URL,
+    # with no conflicting identity-bearing copy; country-coded IDs are strongest.
+    url_index = url_identity_index(
+        (a, name, url, source)
+        for _, source, source_entries, fetch_error in fetched_sources if not fetch_error
+        for a, name, url in source_entries
+    )
     for source_country, source, source_entries, fetch_error in fetched_sources:
         source_label = f"{source_country} [{source}]"
         if fetch_error:
@@ -1116,9 +1223,12 @@ def main() -> int:
         for a, name, url in source_entries:
             key = stream_url_key(url)
             endpoint_family = stream_endpoint_family_key(url)
-            normalized, reason = evaluate(source_country, a, name, url)
+            record = with_url_corroboration(a, name, url, url_index)
+            normalized, reason = evaluate(source_country, record, name, url, strict_country_provenance=True)
             if normalized is not None and key not in seen_source_urls and endpoint_family not in seen_endpoint_families:
                 resolved_country = channel_country(normalized, source_country if source_country in COUNTRY_CODE else None)
+                if URL_CORROBORATED_COUNTRY_KEY in normalized:
+                    source_stats[f"{source_label}: country inherited from identical stream URL in another feed"] += 1
                 if resolved_country not in {"BD", "IN", "PK"}:
                     rejected += 1
                     reasons["supplemental feed lacks BD/IN/PK country evidence"] += 1
@@ -1159,6 +1269,15 @@ def main() -> int:
     new_channels = new_channels[:200]
     new_backups = new_backups[:400]
 
+    # The stream validator's immutable baseline must include the intentional
+    # policy cleanup/role normalization above, but must be captured before any
+    # newly discovered rows are inserted. Otherwise the validator mistakes
+    # permitted queue normalization for mutation of owner-curated playlist rows.
+    baseline_path = os.environ.get("IPTV_DISCOVERY_BASELINE", "").strip()
+    if baseline_path:
+        Path(baseline_path).parent.mkdir(parents=True, exist_ok=True)
+        Path(baseline_path).write_text(discovery_baseline_text(original), encoding="utf-8")
+
     lines = original.replace("\r", "").splitlines()
     registry_indexes = [i for i, line in enumerate(lines)
                         if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")]
@@ -1196,7 +1315,8 @@ def main() -> int:
         "- Source-provided VLC HTTP referrer/origin/user-agent options are preserved only when syntactically valid; cookies, arbitrary directives and DRM options are never imported.",
         "- Automated stream probes remain mandatory. Verified streams are distinguished from inconclusive responses; manual playback review remains the owner's final decision.",
         "- **Country feeds are primary; supplemental region/language feeds are candidate discovery indexes only. Every supplemental candidate must independently resolve to BD, IN or PK from channel ID or tvg-country.**",
-        "- Bangladesh channels of all genres are eligible. Indian and Pakistani candidates must meet the existing positive genre gate and exclusions; no prohibited category is relaxed.",
+        "- Bangladesh channels of all genres are eligible; religious channels must be positively verified as Islamic. Indian and Pakistani candidates must meet the existing positive genre gate and exclusions; no prohibited category is relaxed.",
+        "- India/Pakistan country claims require a country-coded channel ID or the same exact stream URL/name/country claim on at least two distinct source hosts. Bangladesh may rely on its own tvg-country metadata; feed labels, diaspora status and language never establish country.",
         "- Existing primary, Backup and Review rows are preserved byte-for-byte; only policy-invalid rows in New Channels/New Backups are removed. Identity-only conflicts remain visible for manual inspection.",
 
         "- Existing playlist EXTINF/URL blocks, group assignments, channel numbers and relative order are preserved byte-for-byte.",
@@ -1208,7 +1328,7 @@ def main() -> int:
         f"- New channels: **{len(new_channels)}**",
         f"- New backups: **{len(new_backups)}**",
         f"- Rejected/held candidates: **{rejected}**",
-        "- Country metadata and language from supplemental feeds are not trusted without BD/IN/PK identity evidence.",
+        "- Supplemental India/Pakistan candidates need a country-coded ID or independent exact-stream corroboration; Bangladesh candidates retain the all-genres allowance.",
         "",
         "## Source coverage", "",
         *(f"- {source}: {count}" for source, count in sorted(source_stats.items())),

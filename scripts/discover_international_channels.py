@@ -1,8 +1,9 @@
+# Owner-approved production migration trigger: [manual-international-discovery] 2026-12-21.
 #!/usr/bin/env python3
 """Discover verified International candidates into manual-review queues.
 
 Only dedicated Movies and Music channels from every verified country are eligible.
-First-time identities enter New Channels; verified alternates enter New Backups.
+First-time identities enter permanent groups; verified alternates enter Backup.
 Existing playlist rows remain byte-for-byte and in their original relative order.
 """
 # Owner-authorized policy-alignment retry marker (2026-11-19).
@@ -26,7 +27,7 @@ SOURCE_URL="https://iptv-org.github.io/iptv/index.category.m3u"; RAW_BASE="https
 COUNTRY_THRESHOLD=5; MAX_NEW_CHANNELS=50; MAX_NEW_BACKUPS=50; MAX_NEW_PER_GROUP=25; MAX_SOURCE_BYTES=50*1024*1024; MAX_LOGO_BYTES=2*1024*1024
 INTERNATIONAL_DISCOVERY_POLICY_SUMMARY = (
  "New International discovery accepts only clearly identified Movies and Music channels from any verified country. "
- "First-time eligible identities enter New Channels; verified alternate streams for represented identities enter New Backups. "
+ "First-time eligible identities enter permanent groups; verified alternate streams for represented identities enter Backup. "
  "News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. "
  "No automatic promotion occurs; existing permanent, Review and Backup rows remain unchanged."
 )
@@ -77,6 +78,7 @@ def consolidate_group_blocks(blocks, registry):
  return output
 
 def url_of(block): return next((x.strip() for x in block[1:] if x.strip().startswith(("http://","https://"))),"")
+def retired_endpoint_hash(url): return hashlib.sha256(stream_endpoint_family_key(url).encode("utf-8")).hexdigest() if url else ""
 def parse(text):
  p,b,c=[],[],None
  for line in text.replace("\r","").splitlines():
@@ -441,7 +443,7 @@ def existing_international_target(a,name,country_groups):
   return primary_target(target,code,country_groups),None,infer_genre(policy_a,name)
 def discovery_queue_target(is_represented):
  """Return the only permitted destination for a new primary or alternate."""
- return "New Backups" if is_represented else "New Channels"
+ return "Backup" if is_represented else "permanent group"
 
 
 def identity_index_keys(a,name):
@@ -504,7 +506,7 @@ def classify_discovery_identity(a, name, all_index, primary_index):
     for item in all_matches
    }, key=str.casefold)
    return None, None, "identity exists only in non-primary/holding or non-Movies/Music group(s): " + ", ".join(groups)
-  return "New Channels", a, None
+  return "permanent group", a, None
  matched_names = {
   norm(item.get("tvg-name", "")) for item in all_matches
   if norm(item.get("tvg-name", ""))
@@ -519,7 +521,7 @@ def classify_discovery_identity(a, name, all_index, primary_index):
   return None, None, "protected Adult identity collision"
  if "test" in matched_groups:
   return None, None, "test identity collision"
- return "New Backups", primary_matches[0], None
+ return "Backup", primary_matches[0], None
 
 
 def main():
@@ -533,6 +535,7 @@ def main():
  existing_endpoint_families={stream_endpoint_family_key(url_of(b)) for b in existing if url_of(b)}
  retired_data=json.loads(RETIRED_ENDPOINTS_FILE.read_text(encoding="utf-8"))
  retired_endpoint_families=set(retired_data.get("endpoint_keys", []))
+ retired_endpoint_hashes=set(retired_data.get("endpoint_family_sha256", []))
  seen_endpoint_families=existing_endpoint_families | retired_endpoint_families
  existing_identity=existing_primary_index(existing)
  existing_primary=existing_primary_group_index(existing)
@@ -551,7 +554,7 @@ def main():
   if BAD_NAME_RE.search(name):rejected["test/VOD/non-TV name"]+=1; continue
   if not safe_url(url):rejected["unsafe or tokenized URL"]+=1; continue
   endpoint_family=stream_endpoint_family_key(url)
-  if stream_url_key(url) in existing_urls or endpoint_family in seen_endpoint_families:
+  if stream_url_key(url) in existing_urls or endpoint_family in seen_endpoint_families or retired_endpoint_hash(url) in retired_endpoint_hashes:
    exact_existing+=1; continue
   if stream_url_key(url) in seen:
    exact_source_duplicates+=1; continue
@@ -570,7 +573,12 @@ def main():
   if identity_error:
    rejected[identity_error]+=1
    continue
-  is_backup=target=="New Backups"
+  is_backup=target=="Backup"
+  if not is_backup:
+   target, target_reason, _ = existing_international_target(a,name,qualified_country_groups(country_primary_ids))
+   if target is None:
+    rejected[target_reason or "candidate has no permanent destination"]+=1
+    continue
   if is_backup:
    if len(backup_rows)>=MAX_NEW_BACKUPS:continue
    cname=canonical.get("tvg-name",name).strip(); ccode=country_code(canonical)
@@ -640,9 +648,9 @@ def main():
  PLAYLIST.write_text("\n".join(out).rstrip()+"\n",encoding="utf-8")
  REPORT.parent.mkdir(parents=True,exist_ok=True)
  report=["# International Channel Discovery","",f"- Last scan: {datetime.now(BD_TZ).isoformat(timespec='seconds')} (Asia/Dhaka)",f"- Source: `{SOURCE_URL}`",f"- Source records parsed: {len(source)}",f"- Existing playlist records: {len(existing)}",
-  "- Existing stream blocks preserved byte-for-byte and in their original relative order.",f"- Exact source URLs already in playlist: {exact_existing}",f"- Duplicate URLs within source feed: {exact_source_duplicates}",f"- New eligible source records after URL/policy filtering: {len(candidates)}",INTERNATIONAL_DISCOVERY_POLICY_SUMMARY,"- Verified first-time identities are staged only in New Channels; verified alternates for represented identities are staged only in New Backups.","- No new candidate is automatically promoted into a permanent group or Backup.","- Ambiguous, unknown-country, dead, inconclusive and prohibited candidates remain out of automatic queues and are reported as rejected/held.","Only authentic local /logos/ assets are assigned to new candidates; no remote, invented, or placeholder artwork is used.",f"- New primary identities staged in New Channels: {len(new_rows)}",f"- Verified alternate streams staged in New Backups: {len(backup_rows)}","","## New Channels",""]
+  "- Existing stream blocks preserved byte-for-byte and in their original relative order.",f"- Exact source URLs already in playlist: {exact_existing}",f"- Duplicate URLs within source feed: {exact_source_duplicates}",f"- New eligible source records after URL/policy filtering: {len(candidates)}",INTERNATIONAL_DISCOVERY_POLICY_SUMMARY,"- Verified first-time identities are assigned to permanent groups; verified alternates for represented identities are assigned to Backup.","- No discovery queue is used; candidates are classified directly into permanent groups or Backup.","- Ambiguous, unknown-country, dead, inconclusive and prohibited candidates remain out of automatic queues and are reported as rejected/held.","Only authentic local /logos/ assets are assigned to new candidates; no remote, invented, or placeholder artwork is used.",f"- New primary identities assigned to permanent groups: {len(new_rows)}",f"- Verified alternate streams assigned to Backup: {len(backup_rows)}","","## New primary identities",""]
  report += [f"- **{n}** — {g} — {c} — {u}" for n,g,c,u in new_rows]
- report += ["","## New Backups",""]+[f"- **{n}** — {c} — {u}" for n,c,u in backup_rows]
+ report += ["","## Backup alternates",""]+[f"- **{n}** — {c} — {u}" for n,c,u in backup_rows]
  report += ["","## Rejections",""]+[f"- {k}: {v}" for k,v in sorted(rejected.items())]
  REPORT.write_text("\n".join(report)+"\n",encoding="utf-8")
  print(f"International discovery complete: new_channels={len(new_rows)} new_backups={len(backup_rows)}")

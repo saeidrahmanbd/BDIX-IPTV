@@ -18,6 +18,7 @@ on:
       - 'International-Playlist.m3u'
       - 'scripts/international_stream_health.py'
       - 'scripts/discover_international_channels.py'
+      - 'config/discovery-retired-endpoints.json'
       - 'scripts/validate_international_playlist.py'
       - 'tests/test_international_threshold_baseline.py'
       - 'scripts/reorganize_international_playlist.py'
@@ -137,6 +138,8 @@ jobs:
           fetch-depth: 0
       - name: Check whether this queued health revision is current
         id: revision
+        env:
+          MANUAL_HEALTH_RUN: ${{ contains(github.event.head_commit.message, '[manual-international-health]') }}
         shell: bash
         run: |
           set -euo pipefail
@@ -154,6 +157,7 @@ jobs:
             "xtream-main/worker.js" \
             "scripts/international_stream_health.py" \
             "scripts/discover_international_channels.py" \
+            "config/discovery-retired-endpoints.json" \
             "scripts/validate_international_playlist.py" \
             "scripts/reorganize_international_playlist.py" \
             "scripts/validate_international_health_output.py" \
@@ -172,7 +176,10 @@ jobs:
           # not re-probe 4,000 streams when the published health report already
           # fingerprints the exact current International playlist. Scheduled
           # daily probes always run, even when the playlist bytes are unchanged.
-          if [[ "${GITHUB_EVENT_NAME}" != "schedule" ]]; then
+          # Explicit owner dispatches and [manual-international-health] push
+          # markers are deliberate production probes. Do not suppress them merely
+          # because the last report already matches the playlist fingerprint.
+          if [[ "${GITHUB_EVENT_NAME}" != "schedule" && "${GITHUB_EVENT_NAME}" != "workflow_dispatch" && "${MANUAL_HEALTH_RUN}" != "true" ]]; then
             if python - <<'PY'
           import hashlib
           import re
@@ -240,7 +247,7 @@ jobs:
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add International-Playlist.m3u reports/international-stream-health.md reports/international-stream-health-history.json reports/international-playlist-audit.md
+          git add International-Playlist.m3u reports/international-stream-health.md reports/international-stream-health-history.json reports/international-playlist-audit.md config/discovery-retired-endpoints.json
           if git diff --cached --quiet; then
             echo "No International stream-health changes to publish."
             exit 0

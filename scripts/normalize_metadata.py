@@ -225,6 +225,10 @@ LOGOS={
   "MTV": "mtv-india-hd-720p.png",
   "Enter10 Bangla": "enterr10-bangla.png"
 }
+LANGUAGE_OVERRIDES = {
+ "Steelbird Music": "pan",
+ "MNTV Music": "tam",
+}
 FORCED_LOGOS = {
  "Bollygold": "nh-bollygold-dbedeff9.png",
  "Manoranjan Grand": "manoranjan-grand.png",
@@ -291,6 +295,14 @@ def norm(s):
 # These owner-curated channel brands intentionally include a trailing HD suffix.
 # Keep this explicit: generic source-resolution suffixes may still be normalized.
 PRESERVE_HD_SUFFIX_NAMES = {
+    "btv hd",
+    "nagorik hd",
+    "movies now hd",
+    "zee bangla hd",
+    "star gold hd",
+    "asianet hd",
+    "etv cinema hd",
+    "t sports hd",
     "&pictures hd",
     "&xplor hd",
     "sony max hd",
@@ -385,6 +397,8 @@ for r in rows:
   if cid:
    m=set_attr(m,"tvg-id",cid); m=set_attr(m,"channel-id",cid)
   m=set_attr(m,"tvg-name",name)
+  if not a.get("tvg-language") and name in LANGUAGE_OVERRIDES:
+   m=set_attr(m,"tvg-language",LANGUAGE_OVERRIDES[name])
   forced_logo=FORCED_LOGOS.get(name)
   if forced_logo:
    desired=local_logo_ref(forced_logo)

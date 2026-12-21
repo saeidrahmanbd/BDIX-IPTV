@@ -30,6 +30,9 @@ class NormalizeMetadataSuffixTests(unittest.TestCase):
         clean = load_clean()
         self.assertEqual(clean("Sony Max SD"), "Sony Max SD")
         self.assertEqual(clean("Sony Max HD"), "Sony Max HD")
+        self.assertEqual(clean("Zee Bangla HD"), "Zee Bangla HD")
+        self.assertEqual(clean("BTV HD"), "BTV HD")
+        self.assertEqual(clean("Star Gold HD"), "Star Gold HD")
 
     def test_generic_resolution_suffixes_are_still_removed(self):
         clean = load_clean()

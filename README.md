@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/BDIX-IPTV Entertainment Hub.png"
+<img src="assets/BDIX-IPTV%20Entertainment%20Hub.png"
      alt="BDIX-IPTV Entertainment Hub — curated IPTV playlists for Bangladesh, India, Pakistan and international channels"
      width="100%">
 
@@ -18,10 +18,21 @@
 <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u"><img src="https://img.shields.io/badge/▶_INTERNATIONAL_PLAYLIST-8957E5?style=for-the-badge" alt="Download International Playlist"></a>
 <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml"><img src="https://img.shields.io/badge/🗓_XMLTV_EPG-238636?style=for-the-badge" alt="Open XMLTV EPG"></a>
 
-[🌐 Website](https://saeidrahmanbd.github.io/BDIX-IPTV/) · [📖 Playlist Guide](https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html) · [🏅 Sports IPTV](https://saeidrahmanbd.github.io/BDIX-IPTV/sports-iptv.html) · [🗓️ XMLTV EPG Guide](https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html) · [🇧🇩 বাংলা গাইড](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html) · [FAQ](#faq)
+<img src="assets/section-divider.svg" alt="" width="100%" height="6">
 
-[![GitHub Stars](https://img.shields.io/github/stars/saeidrahmanbd/BDIX-IPTV?style=flat-square&label=Stars)](https://github.com/saeidrahmanbd/BDIX-IPTV/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/saeidrahmanbd/BDIX-IPTV/main?style=flat-square)](https://github.com/saeidrahmanbd/BDIX-IPTV/commits/main)
+<table>
+<tr>
+<td align="center">🌐 <a href="https://saeidrahmanbd.github.io/BDIX-IPTV/">Website</a></td>
+<td align="center">📖 <a href="https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html">Playlist Guide</a></td>
+<td align="center">🏅 <a href="https://saeidrahmanbd.github.io/BDIX-IPTV/sports-iptv.html">Sports IPTV</a></td>
+<td align="center">🗓️ <a href="https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html">XMLTV EPG Guide</a></td>
+<td align="center">🇧🇩 <a href="https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html">বাংলা গাইড</a></td>
+<td align="center">❓ <a href="#faq">FAQ</a></td>
+</tr>
+</table>
+
+[![GitHub Stars](https://img.shields.io/github/stars/saeidrahmanbd/BDIX-IPTV?style=flat-square&label=Stars&logo=github&color=f5c542)](https://github.com/saeidrahmanbd/BDIX-IPTV/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/saeidrahmanbd/BDIX-IPTV/main?style=flat-square&color=0969DA)](https://github.com/saeidrahmanbd/BDIX-IPTV/commits/main)
 
 </div>
 
@@ -29,16 +40,17 @@
 
 Free M3U/M3U8 playlists for compatible IPTV players, featuring channels from Bangladesh, India, Pakistan and around the world, including sports, movies, music, entertainment and more. Streams are provided by external sources; BDIX-IPTV does not host or operate TV channels.
 
-This project provides public playlist files; it does not provide IPTV subscriptions or viewing accounts. Channel availability depends on external stream providers.
+> [!NOTE]
+> This project provides public playlist files; it does not provide IPTV subscriptions or viewing accounts. Channel availability depends on external stream providers.
 
 ## 📋 Choose a playlist
 
-| | **Master Playlist** | **International Playlist** |
+| | <img src="https://img.shields.io/badge/MASTER_PLAYLIST-0969DA?style=for-the-badge" alt="Master Playlist"> | <img src="https://img.shields.io/badge/INTERNATIONAL_PLAYLIST-8957E5?style=for-the-badge" alt="International Playlist"> |
 |---|---|---|
-| **Collection** | Bangladesh, India, Pakistan, sports and selected international channels, plus Kids, Religious and Documentary groups | Country-based and genre-based collections from around the world, including an Adult group |
-| **Sports** | Included | Included |
-| **Adult** | Not included | Separate Adult group |
-| **Get it** | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
+| 📚 **Collection** | Bangladesh, India, Pakistan, sports and selected international channels, plus Kids, Religious and Documentary groups | Country-based and genre-based collections from around the world, including an Adult group |
+| 🏅 **Sports** | ✅ Included | ✅ Included |
+| 🔞 **Adult** | ⛔ Not included | 🔒 Separate Adult group |
+| ⬇️ **Get it** | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 
 <!-- REPOSITORY_STATS:START -->
 <a id="repository-snapshot"></a>
@@ -48,33 +60,34 @@ Automatically generated from the current playlist files and latest published rep
 
 | Metric | Master Playlist | International Playlist |
 |---|---:|---:|
-| Playlist entries / stream rows | 2,132 | 4,171 |
-| Primary entries (excluding queues) | 986 | 2,355 |
-| Backup | 454 | 506 |
-| Review | 520 | 1,188 |
-| New Channels | 115 | 104 |
-| New Backups | 57 | 18 |
+| Playlist entries / stream rows | 1,610 | 4,187 |
+| Primary entries (excluding queues) | 985 | 2,340 |
+| Backup | 481 | 501 |
+| Review | 144 | 1,199 |
+| New Channels | 0 | 126 |
+| New Backups | 0 | 21 |
 
 ### Master Playlist EPG & quality snapshot
 
 | Metric | Latest reported value |
 |---|---:|
-| Channel IDs audited | 999 |
-| IDs with EPG mapping | 535/999 (53.6%) |
-| IDs with current/future programmes | 492/999 (49.2%) |
-| Local logo coverage | 98.2% |
-| Streams health-tested | 2132 |
-| Stream health failures | 595 |
+| Channel IDs audited | 986 |
+| IDs with EPG mapping | 529/986 (53.7%) |
+| IDs with current/future source schedules | 480/986 (48.7%) |
+| Local logo coverage | 99.4% |
+| Streams health-tested | 1610 |
+| Stream health failures | 138 |
 | Pre-publish quality gate | PASS |
 | EPG publish freshness | PASS |
-| EPG report generated | 18 Dec 2026, 17:39 UTC |
-| EPG freshness checked | 18 Dec 2026, 17:39 UTC |
-| Update report generated | 19 Dec 2026, 02:51 UTC |
+| EPG report generated | 21 Dec 2026, 03:07 UTC |
+| EPG freshness checked | 21 Dec 2026, 03:07 UTC |
+| Update report generated | 21 Dec 2026, 06:57 UTC |
 
 [Update Report](reports/Update%20Report.md) · [EPG Coverage & Mapping](reports/epg-coverage.md) · [EPG Publish Freshness](reports/epg-publish-freshness.md) · [Stream Health](reports/stream-health.md)
 
 > Statistics are snapshots, not uptime guarantees. Stream availability can change at any time. EPG mapping means a source mapping exists; programme coverage means current/future schedule data was found. Neither guarantees that every player displays a guide.
 <!-- REPOSITORY_STATS:END -->
+<a id="repository-snapshot"></a>
 
 ## 🔗 Direct playlist URLs
 
@@ -112,8 +125,8 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aakaash-aath.png" alt="Aakaash Aath channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-bangla.png" alt="DD Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-jalsha.png" alt="Star Jalsha channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-bangla.png" alt="Zee Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" alt="Amar Bangla channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla-digital.png" alt="Amar Bangla Digital channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%"><strong>+29</strong><br>more channels</td>
 </tr></table>
 
@@ -125,7 +138,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/goldmines.png" alt="Goldmines channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-max.png" alt="Sony Max channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-cinema.png" alt="Zee Cinema channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+75</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+77</strong><br>more channels</td>
 </tr></table>
 
 ### 🇮🇳 Indian Music
@@ -136,7 +149,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mastiii.png" alt="Mastiii channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/music-india.png" alt="Music India channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" alt="Zoom channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+65</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+64</strong><br>more channels</td>
 </tr></table>
 
 ### 🇮🇳 Indian Entertainment
@@ -147,7 +160,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-star-plus-166000bdde.png" alt="Star Plus channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-zee-tv-b659c984ad.png" alt="Zee TV channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv.png" alt="&TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+164</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+169</strong><br>more channels</td>
 </tr></table>
 
 ### 🇵🇰 Pakistani
@@ -169,18 +182,18 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-sports-1-hindi.png" alt="Star Sports 1 Hindi channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/2tv-1080p.png" alt="2TV Sport channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/30a-golf-kingdom.png" alt="30A Golf Kingdom channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+173</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+171</strong><br>more channels</td>
 </tr></table>
 
 ### 🌐 International
 
 <table><tr>
-<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bbc-world-news.png" alt="BBC World channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" alt="HBO 2 channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-movies-563051ab.png" alt="Sony Movies channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-urban.png" alt="Trace Urban channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/1mus.png" alt="1Mus channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+193</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/24-hour-free-movies-720p-2a4fdea7cd.png" alt="24 Hour Free Movies channel logo" width="128"></td>
+<td align="center" valign="middle" width="16.66%"><strong>+190</strong><br>more channels</td>
 </tr></table>
 
 ### 🌿 Documentaries
@@ -213,17 +226,19 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/iqra-bangla.png" alt="Iqra Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/peace-tv-bangla.png" alt="Peace TV Bangla channel logo" width="128"></td>
 <td align="center" valign="middle" width="16.66%" style="padding:12px;"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/quran-tv.png" alt="Quran TV channel logo" width="128"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+47</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+45</strong><br>more channels</td>
 </tr></table>
 
 [Browse all channel artwork](logos/)
 <!-- CHANNEL_SHOWCASE:END -->
 
----
+<img src="assets/section-divider.svg" alt="" width="100%" height="6">
 
 ## 🚀 Get started
 
-![Quick Start: choose a playlist, add it to a compatible IPTV player, and configure the XMLTV guide](assets/quickstart-flow.svg)
+<div align="center">
+<img src="assets/quickstart-flow.svg" alt="Quick Start: choose a playlist, add it to a compatible IPTV player, and configure the XMLTV guide" width="100%">
+</div>
 
 1. Copy the playlist URL above.
 2. Add it to a compatible IPTV app using **Add Playlist by URL**.
@@ -237,42 +252,58 @@ The M3U/M3U8 playlists work with many IPTV applications and media players. Menu 
 
 | Player | Platform | Setup |
 |---|---|---|
-| [TiviMate](https://tivimate.com/) | Android TV | Add the Master playlist as an M3U playlist, then add the XMLTV URL separately in EPG settings. The International playlist is not EPG-enabled. |
-| XCIPTV | Android | Add the Master playlist URL and configure the XMLTV source if your version supports external EPG. International-only entries are not included in the guide. |
-| [OTT Navigator](https://faq.ott-nav.com/) | Android | Add an M3U playlist by URL, then configure the XMLTV source in EPG settings. |
-| [IPTV Smarters](https://www.iptvsmarters.com/) | Multiple platforms | Use the M3U playlist option and enter the playlist URL; EPG configuration depends on the app version. |
-| [VLC](https://www.videolan.org/vlc/) | Desktop and mobile | Open the network playlist URL. XMLTV guide support is limited and may require a separate player. |
-| [Kodi](https://kodi.tv/) | Multiple platforms | Use a compatible IPTV/PVR add-on and provide the M3U and XMLTV URLs in its settings. |
+| ▶️ [**TiviMate**](https://tivimate.com/) | 📺 Android TV | Add the Master playlist as an M3U playlist, then add the XMLTV URL separately in EPG settings. The International playlist is not EPG-enabled. |
+| ▶️ **XCIPTV** | 📱 Android | Add the Master playlist URL and configure the XMLTV source if your version supports external EPG. International-only entries are not included in the guide. |
+| ▶️ [**OTT Navigator**](https://faq.ott-nav.com/) | 📱 Android | Add an M3U playlist by URL, then configure the XMLTV source in EPG settings. |
+| ▶️ [**IPTV Smarters**](https://www.iptvsmarters.com/) | 🌍 Multiple platforms | Use the M3U playlist option and enter the playlist URL; EPG configuration depends on the app version. |
+| ▶️ [**VLC**](https://www.videolan.org/vlc/) | 💻 Desktop and mobile | Open the network playlist URL. XMLTV guide support is limited and may require a separate player. |
+| ▶️ [**Kodi**](https://kodi.tv/) | 🌍 Multiple platforms | Use a compatible IPTV/PVR add-on and provide the M3U and XMLTV URLs in its settings. |
 
 ## 🗓️ Shared XMLTV EPG
 
-A public XMLTV programme guide is available for the **Master Playlist**. As of 18 December 2026, the guide contains matching channel IDs for **535 of 999 primary channels (53.6%)**. A matching ID does not guarantee that current programme schedules are available for every channel.
+> [!NOTE]
+> A public XMLTV programme guide is available for the **Master Playlist**. The latest generated coverage report (21 December 2026) records **529 of 986 active Master Playlist channel IDs mapped (53.7%)**; **476 IDs (48.3%)** had usable current/future programme data in the published guide at report time. A matching ID does not guarantee that current programme schedules are available for every channel. See the [latest EPG coverage report](reports/epg-coverage.md) for the detailed breakdown.
 
-![Illustrative XMLTV program guide preview; program titles are examples, not live schedules](assets/epg-timeline.svg)
+<div align="center">
+<img src="assets/epg-timeline.svg" alt="Illustrative XMLTV program guide preview; program titles are examples, not live schedules" width="100%">
+</div>
 
 **XMLTV URL:**
 <https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml>
 
-
 **EPG help:** [Setup and troubleshooting guide](https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html)
 
----
-
+<img src="assets/section-divider.svg" alt="" width="100%" height="6">
 
 ## 🛠️ Playlist Studio 5.1
 
-[<img src="assets/Playlist-Studio-5.1.JPG" alt="Playlist Studio 5.1 Windows application" width="78%">](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/tag/v5.1)
+<div align="center">
+<a href="https://github.com/saeidrahmanbd/Playlist-Studio/releases/tag/v5.1"><img src="assets/Playlist-Studio-5.1.JPG" alt="Playlist Studio 5.1 Windows application" width="78%"></a>
+</div>
 
 A Windows companion for playlist editing, XMLTV management, stream diagnostics, Xtream/Stalker imports and playback.
 
 [Project page](https://github.com/saeidrahmanbd/Playlist-Studio) · [Download v5.1](https://github.com/saeidrahmanbd/BDIX-IPTV/releases/tag/v5.1) · [Build guide](docs/PLAYLIST-STUDIO.md)
 
-*Windows 10/11, 64-bit. The portable executable is unsigned; download only from the official GitHub release.*
-
+> [!WARNING]
+> Windows 10/11, 64-bit. The portable executable is unsigned; download only from the official GitHub release.
 
 ## 📚 More
 
-[Playlist guide](https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html) · [বাংলা গাইড](https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html) · [Sports IPTV guide](https://saeidrahmanbd.github.io/BDIX-IPTV/sports-iptv.html) · [XMLTV EPG guide](https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html) · [Documentation](docs/README.md) · [Contributing](docs/CONTRIBUTING.md)
+<div align="center">
+<table>
+<tr>
+<td align="center">📖 <a href="https://saeidrahmanbd.github.io/BDIX-IPTV/playlists.html">Playlist guide</a></td>
+<td align="center">🇧🇩 <a href="https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html">বাংলা গাইড</a></td>
+<td align="center">🏅 <a href="https://saeidrahmanbd.github.io/BDIX-IPTV/sports-iptv.html">Sports IPTV guide</a></td>
+<td align="center">🗓️ <a href="https://saeidrahmanbd.github.io/BDIX-IPTV/epg-guide.html">XMLTV EPG guide</a></td>
+<td align="center">📁 <a href="docs/README.md">Documentation</a></td>
+<td align="center">🤝 <a href="docs/CONTRIBUTING.md">Contributing</a></td>
+</tr>
+</table>
+</div>
+
+<a id="faq"></a>
 
 ## ❓ FAQ
 
@@ -310,11 +341,11 @@ Not every channel has programme information. The playlist's `tvg-id` must match 
 
 Original project code and documentation are available under the [MIT License](LICENSE), to the extent owned by the maintainer. Third-party names, logos, trademarks, program information and stream references remain subject to their respective owners' rights and terms. Users are responsible for complying with applicable laws and third-party service terms.
 
----
+<img src="assets/section-divider.svg" alt="" width="100%" height="6">
 
 <div align="center">
 
-**Enjoying BDIX-IPTV?** [Give the repository a star](https://github.com/saeidrahmanbd/BDIX-IPTV/stargazers).
+**Enjoying BDIX-IPTV?** [⭐ Give the repository a star](https://github.com/saeidrahmanbd/BDIX-IPTV/stargazers).
 
 [🌐 Website](https://saeidrahmanbd.github.io/BDIX-IPTV/)
 

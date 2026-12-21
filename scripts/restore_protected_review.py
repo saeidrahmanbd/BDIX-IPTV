@@ -133,6 +133,11 @@ AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS = {
 }
 
 AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS = {
+    # Owner-approved identity restorations from the December 2026 discovery audit.
+    "b4ubhojpuri": ("https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8", "Review", "Indian Movies"),
+    "keralatodaytv": ("https://live.skystream.in/live/krlatoday/index.m3u8", "Review", "Indian Entertainment"),
+    "zeebangla": ("https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8", "Review", "Indian Bangla"),
+    "sindhtv": ("https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8", "Review", "Pakistani"),
     # Reachable streams with verified identities; restore them to their proper groups.
     "shikortvcanada": (
         "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/shikortv.stream/tracks-v1a1/mono.m3u8",
@@ -237,6 +242,26 @@ def authorized_review_to_primary_target(
     ):
         return None
     return target_group
+
+
+AUTHORIZED_REVIEW_TO_BACKUP_MIGRATIONS = {
+    "ddkashir": "https://cdn.pishow.tv/ott/live/16/master.m3u8",
+    "theqindia": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8",
+}
+
+
+def authorized_review_to_backup_target(
+    info: str, url: str, original_group: str
+) -> bool:
+    """Authorize only exact Review-to-Backup alternates for represented identities."""
+    key = normalize_name(display_name(info))
+    expected_url = AUTHORIZED_REVIEW_TO_BACKUP_MIGRATIONS.get(key)
+    return bool(
+        original_group.strip() == "Review"
+        and group_of(info) == "Backup"
+        and expected_url
+        and stream_url_key(url) == stream_url_key(expected_url)
+    )
 
 
 
@@ -365,6 +390,23 @@ AUTHORIZED_NEW_CHANNEL_PROMOTIONS = {
     "thejunglebook": ("https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8", "Kids"),
 }
 
+
+# Owner-approved exact New Channels promotions for the 2026-12-21 queue.
+AUTHORIZED_NEW_CHANNEL_PROMOTIONS.update({
+    "btv": ("http://85.11.189.178:8080/bTV/index.m3u8", "Bangladesh"),
+    "goldmines": ("https://tvsen3.aynaott.com/VamXuQH8/index.m3u8", "Indian Movies"),
+    "indywoodtv": ("https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8", "Indian Entertainment"),
+    "kappatv": ("https://cdn.pishow.tv/ott/live/1123/master.m3u8", "Indian Entertainment"),
+    "malabarchannellive": ("http://cloud.logichost.in:1935/live/malabarnews/index.m3u8", "Indian Entertainment"),
+    "mntvmusic": ("https://mntv.livebox.co.in/musichls/live.m3u8", "Indian Music"),
+    "moviesnow": ("http://27.124.71.27/Movies_Now/index.m3u8", "Indian Movies"),
+    "mtvlocal": ("https://mumbai-edge.smartplaytv.in/MTV/index.m3u8", "Indian Entertainment"),
+    "nagorik": ("https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/3802.ts", "Bangladesh"),
+    "news21bangla": ("http://103.190.133.68:1935/news21live/live/chunklist_w54225199.m3u8", "Bangladesh"),
+    "news21banglatv": ("http://103.190.133.68:1935/news21live/live/playlist.m3u8", "Bangladesh"),
+    "zbcinema": ("https://server.zillarbarta.com/ZBCINEMA/index.m3u8", "Indian Movies"),
+})
+
 def authorized_new_channel_promotion_target(info: str, url: str, original_group: str) -> str | None:
     """Authorize this owner-directed one-time New Channels -> primary migration."""
     if original_group.strip() != "New Channels":
@@ -380,6 +422,43 @@ def authorized_new_channel_promotion_target(info: str, url: str, original_group:
 
 
 
+
+# Exact New Channels -> Review quarantines for uncertain, prohibited, or duplicate candidates.
+AUTHORIZED_NEW_CHANNEL_TO_REVIEW_MIGRATIONS = {
+    "b4ubhojpuri": ["https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8"],
+    "zeebangla": ["https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8"],
+    "30atvclassicmovies": ["https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8"],
+    "californiamusicchannel": ["https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8"],
+    "classiccinema": ["https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8"],
+    "ddkashir": ["https://cdn.pishow.tv/ott/live/16/master.m3u8"],
+    "eettvnot247": ["https://live.streamjo.com/eetlive/eettv.m3u8"],
+    "filmriseclassictv": ["https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/master.m3u8"],
+    "filmrisewesterns": ["https://dz05z8iljgvbe.cloudfront.net/master.m3u8"],
+    "harekrsnamusic": ["https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8"],
+    "kcmusic": ["https://rtmp.bmlive.net/bms/kcmusic/index.m3u8"],
+    "keralatodaytv": ["https://live.skystream.in/live/krlatoday/index.m3u8"],
+    "maverickblackcinema": ["https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8"],
+    "mimusicapopular": ["http://190.60.32.178:8178/play/a07e/index.m3u8"],
+    "movieskpvmld": ["https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8"],
+    "nepal1396p": ["https://d1msejlow1t3l4.cloudfront.net/fta/nepal1/chunks.m3u8"],
+    "nijamtvkb": ["https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8"],
+    "pocketfilms": ["https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/6408f97591ee7861ab0d4839eefdbbee/0.m3u8","https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8"],
+    "ptvsports": ["https://live.msnetworks.net/ptv-sports/master.m3u8"],
+    "publictvfolkmusic": ["https://publictvtelugu.co.in/publictvfolkmusic_2/video.m3u8"],
+    "rvtvfolksongs": ["https://vvsolutions-server14.in/siticablemovies_31/video.m3u8"],
+    "tharunmovies": ["https://streaming.livebox.co.in/Tharunmovieshls/live.m3u8"],
+    "theq": ["https://tvsen6.aynaott.com/3PjZZahm/index.m3u8"],
+    "thikanatv": ["https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8","https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8","https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/thikanatv.stream/tracks-v1a1/mono.m3u8"],
+    "tlc": ["http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/36.ts"],
+    "zbcartoon": ["https://server.zillarbarta.com/zbcatun/video.m3u8"],
+}
+
+def is_authorized_new_channel_to_review_migration(info: str, url: str, original_group: str) -> bool:
+    if original_group.strip() != "New Channels" or group_of(info) != "Review":
+        return False
+    expected_urls = AUTHORIZED_NEW_CHANNEL_TO_REVIEW_MIGRATIONS.get(normalize_name(display_name(info)), [])
+    return any(stream_url_key(url) == stream_url_key(expected) for expected in expected_urls)
+
 # Exact owner-approved 2026-12-10 New Backups -> Backup migrations.
 AUTHORIZED_NEW_BACKUP_TO_BACKUP_MIGRATIONS = {
     "bhojpuricinema": "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8",
@@ -390,17 +469,70 @@ AUTHORIZED_NEW_BACKUP_TO_BACKUP_MIGRATIONS = {
     "themovieclub": "https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8",
 }
 
-# One unpaired New Backups identity is promoted to its true primary group.
+# Exact URLs currently queued for New Backups -> Backup migration.
+# Multiple alternate endpoints may share one canonical channel identity.
+AUTHORIZED_NEW_BACKUP_TO_BACKUP_MIGRATIONS.update({
+    "7smusic": ["https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8","http://103.175.73.12:8080/live/771/master.m3u8"],
+    "9xjhakaas": ["https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/ec26ed6c-3d9d-47d3-ac70-d23e781adbdf/0.m3u8"],
+    "aakaashaath": ["https://samitaorigin.tangotv.in/AAKASHAATH/SAMITAORIGIN/index.m3u8"],
+    "alltimemovies": ["http://103.175.73.12:8080/live/54/54_0.m3u8"],
+    "asianetcinema": ["https://p-tr1.planetcast.in/asianet/master.m3u8","https://d2de7cj2i2iwkc.cloudfront.net/asianet/master.m3u8"],
+    "asianet": ["https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/AsianetHD.m3u8"],
+    "asianetmiddleeast": ["https://samitaorigin.tangotv.in/ASIANETMIDDLEEAST/SAMITAORIGIN/index.m3u8","http://103.175.73.12:8080/live/697/master.m3u8"],
+    "b4umovies": ["http://103.175.73.12:8080/live/43/43_0.m3u8"],
+    "b4umusic": ["https://mumbai-edge.smartplaytv.in/B4uMusic/index.m3u8"],
+    "dhoommusic": ["https://da86m1sqpm3o0.cloudfront.net/28072023/smil:dhoom.smil/playlist.m3u8"],
+    "durontotv": ["https://livetv.shamon-cable.net:8443/Duronto/index.m3u8"],
+    "epicbharat": ["http://103.175.73.12:8080/live/471/master.m3u8"],
+    "etvcinema": ["https://d19no2mbkwydgn.cloudfront.net/v1/9f4a4268999d4404bcc570f313620c28/airtAOW5A.m3u8","https://d9cjzj20aa5ed.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264-5_cloud_in/index.m3u8"],
+    "etvmusic": ["https://d7exlqr5z2drf.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_ABHIRUCHI_H264-5_cloud-in/index.m3u8","https://diy3vq1irs76a.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8"],
+    "goldmines": ["https://tvsen6.aynaott.com/hKrngve2/index.m3u8","http://103.175.73.12:8080/live/53/53_0.m3u8","https://fta.ektv.in/live/53/53_0.m3u8"],
+    "goldmines2": ["https://samitaorigin.tangotv.in/GOLDMINES2/SAMITAORIGIN/index.m3u8","https://fta.ektv.in/live/46/46_0.m3u8"],
+    "goldminesaction": ["https://samitaorigin.tangotv.in/GOLDMINESACTION/SAMITAORIGIN/index.m3u8"],
+    "goldminesbollywood": ["https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8","https://fta.ektv.in/live/52/52_0.m3u8"],
+    "goldminesmovies": ["https://fta.ektv.in/live/51/51_0.m3u8"],
+    "gtcpunjabi": ["https://neotv.ottlive.co.in/gtcpunjabi/index.m3u8"],
+    "insync": ["http://103.175.73.12:8080/live/160/master.m3u8"],
+    "keralavision": ["https://samitaorigin.tangotv.in/KERALAVISION/SAMITAORIGIN/index.m3u8"],
+    "mazhavilmanorama": ["https://samitaorigin.tangotv.in/MAZHAVILMANORAMAINT/SAMITAORIGIN/index.m3u8"],
+    "mhonemovies": ["https://samitaorigin.tangotv.in/MHONEMOVIE/SAMITAORIGIN/index.m3u8"],
+    "moviesphere": ["https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8"],
+    "pasandtv": ["http://103.175.73.12:8080/live/708/master.m3u8"],
+    "peartv": ["http://103.175.73.12:8080/live/695/master.m3u8"],
+    "ptcmusic": ["https://cdn.pishow.tv/ott/live/1501/master.m3u8"],
+    "publicmovies": ["http://103.175.73.12:8080/live/239/master.m3u8"],
+    "sanatvnot247": ["https://galaxyott.live/hls/sanatv.m3u8"],
+    "shemaroojosh": ["https://airtelapp.shemaroo.com/shemarooChumbakTV/smil:shemarooChumbakTVadp.smil/playlist.m3u8"],
+    "shubhcinematv": ["https://samitaorigin.tangotv.in/SHUBHCINEMA/SAMITAORIGIN/index.m3u8"],
+    "sirikannada": ["https://samitaorigin.tangotv.in/SIRIKANNADA/SAMITAORIGIN/index.m3u8"],
+    "sonyaath": ["https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8"],
+    "spondon": ["https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f13c5ec-ea4e-4a11-aebe-c03654daf4bd/index.m3u8"],
+    "sportoutdoortv": ["https://gto2000-sportoutdoortv-1-it.samsung.wurl.tv/playlist.m3u8"],
+    "starjalsha": ["https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8"],
+    "starmovies": ["http://tv.cloudcdn.me:80/live.ts?channelId=198&uid=4166&deviceMac=00%3A1A%3A79%3AF3%3A9F%3AF5"],
+    "tsports": ["http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts"],
+    "teluguone": ["https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4eda1f4a-c0ee-4273-adfe-17afc51977fc/playlist.m3u8"],
+    "themovieclub2": ["https://cc-el8oh7stk6uz8.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-el8oh7stk6uz8/da024f5d-822c-45b6-b087-7bc55fa04ed9/3.m3u8"],
+    "timetelevision": ["https://cdn.streamcast.xyz/timetv/index.m3u8"],
+    "zeeaction": ["http://103.175.73.12:8080/live/270/master.m3u8"],
+})
+
+# Unpaired New Backups identities are promoted only on exact identity + URL.
 AUTHORIZED_NEW_BACKUP_ORPHAN_PROMOTIONS = {
     "balleballe": ("https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8", "Indian Music"),
+    "steelbirdmusic": ("http://cdn25.live247stream.com/steelbirdmusic/tv/playlist.m3u8", "Indian Music"),
 }
 
 def is_authorized_new_backup_to_backup_migration(info: str, url: str, original_group: str) -> bool:
     """Allow only exact owner-approved New Backups alternates to enter Backup."""
     if original_group.strip() != "New Backups" or group_of(info) != "Backup":
         return False
-    expected_url = AUTHORIZED_NEW_BACKUP_TO_BACKUP_MIGRATIONS.get(normalize_name(display_name(info)))
-    return bool(expected_url and stream_url_key(url) == stream_url_key(expected_url))
+    expected_urls = AUTHORIZED_NEW_BACKUP_TO_BACKUP_MIGRATIONS.get(normalize_name(display_name(info)))
+    if not expected_urls:
+        return False
+    if isinstance(expected_urls, str):
+        expected_urls = [expected_urls]
+    return any(stream_url_key(url) == stream_url_key(expected) for expected in expected_urls)
 
 
 def authorized_new_backup_primary_promotion_target(info: str, url: str, original_group: str) -> str | None:
@@ -415,6 +547,29 @@ def authorized_new_backup_primary_promotion_target(info: str, url: str, original
         return None
     return target_group
 
+
+# Owner-directed 2026-12-21 orphan Backup promotions. Each exact endpoint is
+# promoted once; remaining alternatives stay in Backup and inherit the active identity.
+AUTHORIZED_BACKUP_MIGRATIONS.update({
+    "7xpunjabi": [
+        ("https://cdn2.in/7xPunjabihls/live.m3u8", "Indian Music"),
+        ("https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8", "Indian Music"),
+    ],
+    "espn": ("http://212.5.144.156:8080/espn/index.m3u8", "Sports"),
+    "humtv": ("https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8", "Pakistani"),
+    "manoranjantv": [
+        ("https://fta.ektv.in/live/23/master.m3u8", "Indian Entertainment"),
+        ("https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8", "Indian Entertainment"),
+    ],
+    "sonyaath": ("https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8", "Indian Bangla"),
+})
+AUTHORIZED_MIGRATION_SOURCE_GROUPS.update({
+    "7xpunjabi": "Backup",
+    "espn": "Backup",
+    "humtv": "Backup",
+    "manoranjantv": "Backup",
+    "sonyaath": "Backup",
+})
 
 # Owner-approved 2026-12-17 orphan Backup reconciliation.
 # Exact normalized channel identity + exact URL are required by the protection guard.

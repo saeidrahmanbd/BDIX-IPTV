@@ -161,11 +161,17 @@ def is_active_production_run(
         return False
     event = str(run.get("event") or "").casefold()
     status = str(run.get("status") or "").casefold()
-    if status in {"queued", "pending"} and event in {"schedule", "workflow_dispatch", "push"}:
-        # A real production event already waiting to start reserves the slot.
-        return True
     if status not in {"queued", "pending", "in_progress", "waiting"}:
         return False
+
+    # An explicitly requested manual dispatch reserves the serialized writer
+    # slot as soon as GitHub queues it, even before its job rows are indexed.
+    # Push/schedule/workflow_run wrappers must wait for the actual required job.
+    if event == "workflow_dispatch" and status in {"queued", "pending"}:
+        return True
+
+    # Queued wrappers do not own the daily slot merely because GitHub created
+    # them first. An earlier push may ultimately skip or fail its writer job.
 
     # A wrapper workflow can remain in_progress while its actual writer/probe
     # job is skipped (for example, a push event whose job-level condition is
@@ -184,28 +190,20 @@ def is_active_production_run(
     if not jobs and status in {"in_progress", "waiting"}:
         return True
 
-    # Direct schedule/dispatch/push runs own the workflow lifecycle. Reserve
-    # their slot while *any* job is active, including preparatory guards and
-    # policy tests; otherwise a watchdog checkpoint can dispatch a second
-    # writer while the first run is still validating. Completed/skipped
-    # preparatory jobs do not reserve the slot. Keep workflow_run callbacks
-    # narrower: those are downstream wrappers and only their required
-    # writer/probe job should block recovery.
-    if event in {"schedule", "workflow_dispatch", "push"} and any(
-        str(job.get("status") or "").casefold()
+    # The daily guard and preflight steps are not the daily obligation.
+    # They may complete while the required writer is skipped or fails.
+    # Workflow-level concurrency serializes wrappers; only the required job
+    # being queued/active or having succeeded owns the daily slot.
+    required_job = REQUIRED_JOB_BY_WORKFLOW.get(str(workflow_file or ""), "discover")
+    if any(
+        str(job.get("name") or "").casefold() == required_job.casefold()
+        and str(job.get("status") or "").casefold()
         in {"queued", "pending", "waiting", "in_progress"}
         for job in jobs
     ):
         return True
 
-    if successful_required_job(jobs, str(workflow_file or "new-channel-discovery.yml")):
-        return True
-    required_job = REQUIRED_JOB_BY_WORKFLOW.get(str(workflow_file or ""), "discover")
-    return any(
-        str(job.get("name") or "").casefold() == required_job.casefold()
-        and str(job.get("status") or "").casefold() in {"queued", "pending", "waiting", "in_progress"}
-        for job in jobs
-    )
+    return successful_required_job(jobs, str(workflow_file or "new-channel-discovery.yml"))
 
 
 def successful_required_job(jobs: list[dict[str, Any]], workflow_file: str) -> bool:
