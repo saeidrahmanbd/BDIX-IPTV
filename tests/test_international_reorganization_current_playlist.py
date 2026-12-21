@@ -25,9 +25,13 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
 
     def test_full_validation_still_enforces_country_group_threshold(self):
         with patch.object(validator, "expected_attribution", return_value=self._preserve_published_attribution_for_threshold_test()):
-            with patch.object(validator.discovery, "country_group_threshold_issues", return_value=["synthetic threshold issue"]):
-                with self.assertRaisesRegex(SystemExit, "Country-group threshold policy failed"):
-                    validator.main([])
+            # Isolate the threshold assertion from the separate legacy-queue
+            # blocker in the currently published fixture.
+            allowed = set(validator.FORBIDDEN) - {"new channels", "new backups", "new backup"}
+            with patch.object(validator, "FORBIDDEN", allowed):
+                with patch.object(validator.discovery, "country_group_threshold_issues", return_value=["synthetic threshold issue"]):
+                    with self.assertRaisesRegex(SystemExit, "Country-group threshold policy failed"):
+                        validator.main([])
     def test_indian_travelxp_backup_is_not_promoted_to_primary_entertainment(self):
         attrs = {"tvg-id": "custom.bdix.travelxp", "tvg-country": "IN", "group-title": "Backup"}
         target, kind, reason = reorg.classify(attrs, "Travelxp", "Backup", "IN", promote_backup=True)
