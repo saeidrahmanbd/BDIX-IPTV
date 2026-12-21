@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-21T06:22:18+00:00**
+Generated: **2026-12-21T06:31:18+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **d9d65666f40214d06d82a81b6757928810c883e5ef3e848f14e6d60957575469**
-- International-Playlist.m3u SHA-256: **277081e903a83e3ef05fe6ae1c9e86765d9a595cad53e0a148663e7b7d0c74a6**
+- IPTV-Playlist.m3u SHA-256: **d35a826cfcdb134da0d710113f41af35136bfb02abf6496970c5fd420f678e4b**
+- International-Playlist.m3u SHA-256: **7bce530044dd7158b39585d99c7d96a193d823bae0133aea731dd254a1054d8a**
 
 ## Summary
 
-- Safe repairs applied this run: **1**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **176**
 - Exact-byte duplicate asset clusters: **790**
-- Playlist references whose asset stem differs from the normalized channel name: **2133**
+- Playlist references whose asset stem differs from the normalized channel name: **2134**
 - Unreferenced image assets immediately inside logos/: **1089** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -25,7 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| nagorik-90b5d16aaf7a36bb4df6.png | PNG | PNG | 1601×1784 | 919×1024 | downscaled |
+| — | — | — | — | — | none |
 
 ## Remaining extension mismatches
 
@@ -1087,6 +1087,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Prime TV | ten-tv-prime.png | Indian Bangla |
 | IPTV-Playlist.m3u | Sananda TV | sananda-tv-af0df4f34c.png | Indian Bangla |
 | IPTV-Playlist.m3u | Tara TV | tara-tv.png | Indian Bangla |
+| IPTV-Playlist.m3u | Zee Bangla HD (1080p) | zee-bangla.png | Indian Bangla |
 | IPTV-Playlist.m3u | Baiscope TV | baiscope-tv.png | Indian Movies |
 | IPTV-Playlist.m3u | Bollygold | nh-bollygold-dbedeff9.png | Indian Movies |
 | IPTV-Playlist.m3u | Bollywood Classic | bollywood-classic-hd.png | Indian Movies |
@@ -1142,6 +1143,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | K7 Keralam Channel | k7-keralam-channel-46beb3882d21a7547993.png | Indian Entertainment |
 | IPTV-Playlist.m3u | Kairali TV | kairali-tv.png | Indian Entertainment |
 | IPTV-Playlist.m3u | Kalaignar TV | kalaignar-tv-82de1b8f.png | Indian Entertainment |
+| IPTV-Playlist.m3u | Kerala Today TV | kerala-today-tv-ea3bd412028baff3c097.png | Indian Entertainment |
 | IPTV-Playlist.m3u | MBC TV | mbc-tv.png | Indian Entertainment |
 | IPTV-Playlist.m3u | MTV India | mtv-india-hd-720p.png | Indian Entertainment |
 | IPTV-Playlist.m3u | NTC TV | ntc-tv.png | Indian Entertainment |
@@ -1613,13 +1615,11 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | SportOutdoor.tv | sportoutdoor-tv-4702f178a0894458ed7e.png | Backup |
 | IPTV-Playlist.m3u | The Movie Club +2 | the-movie-club-plus-2-ff1bcbf7e8253e8e950b.png | Backup |
 | IPTV-Playlist.m3u | Zee Action (576p) | zee-action.png | Backup |
-| IPTV-Playlist.m3u | Zee Bangla HD (1080p) | zee-bangla.png | Review |
 | IPTV-Playlist.m3u | 30A TV Classic Movies | 30a-tv-classic-movies-0f29f1694e.png | Review |
 | IPTV-Playlist.m3u | California Music Channel | california-music-channel.png | Review |
 | IPTV-Playlist.m3u | EET TV (1080p) [Not 24/7] | eet-tv-1080p-not-24-7-4e718d71b59f4efd09f7.png | Review |
 | IPTV-Playlist.m3u | FilmRise Classic TV | filmrise-classic-tv-720p-0e9327c5d8.png | Review |
 | IPTV-Playlist.m3u | Hare Krsna Music (1080p) | hare-krsna-music-83e4fc2956816434150e.png | Review |
-| IPTV-Playlist.m3u | Kerala Today TV | kerala-today-tv-ea3bd412028baff3c097.png | Review |
 | IPTV-Playlist.m3u | Nepal 1 (396p) | nepal-1.png | Review |
 | IPTV-Playlist.m3u | Nijam TV KB | nijam-tv-kb-dd26fe60e9ecb4ac23f8.png | Review |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
@@ -1934,6 +1934,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Kalaignar TV | kalaignar-tv-82de1b8f.png | Indian Entertainment |
 | International-Playlist.m3u | Kappa TV | kappa-tv.png | Indian Entertainment |
 | International-Playlist.m3u | Kaumudy TV | kaumudy-tv.png | Indian Entertainment |
+| International-Playlist.m3u | Kerala Today TV | kerala-today-tv-ea3bd412028baff3c097.png | Indian Entertainment |
 | International-Playlist.m3u | Madhimugam TV | madhimugam-tv-576p-80c57e3e48.png | Indian Entertainment |
 | International-Playlist.m3u | Mango Mobile TV | mango-mobile-tv.png | Indian Entertainment |
 | International-Playlist.m3u | Manoranjan TV | manoranjan-tv.png | Indian Entertainment |
