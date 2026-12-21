@@ -352,7 +352,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertEqual(history["entries"][key]["original_group"], "New Channels")
         output, history, events = apply(output, "ok", history, "2026-11-08", status=200, reason="Media bytes received")
         self.assertIn('group-title="Review"', output)
-        self.assertEqual(events[0]["action"], "review-hold-preserved")
+        self.assertEqual(events[0]["action"], "manual-queue-review-preserved")
 
     def test_retirement_writes_hashed_endpoint_tombstone_without_exposing_url(self):
         import json
@@ -685,7 +685,7 @@ class InternationalStreamHealthTests(unittest.TestCase):
             self.assertNotIn('group-title="New Backups"', output)
             self.assertIn("https://example.test/new-primary.m3u8", output)
             self.assertIn("https://example.test/new-alternate.m3u8", output)
-            self.assertEqual([event["action"] for event in events], ["review-hold-preserved", "review-hold-preserved"])
+            self.assertEqual([event["action"] for event in events], ["manual-queue-review-preserved", "manual-queue-review-preserved"])
         output, history, events = apply(output, "ok", history, "2026-11-11", status=200, reason="Media bytes received")
         self.assertEqual(output.count('group-title="Review"'), 2)
         self.assertNotIn('group-title="New Channels"', output)
