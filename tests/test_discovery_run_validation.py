@@ -217,7 +217,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             current = playlist.read_text(encoding="utf-8")
             result = report.read_text(encoding="utf-8")
             self.assertIn("https://example.org/world-music.m3u8", current)
-            self.assertIn('group-title="New Channels"', current)
+            self.assertIn('group-title="International"', current)
             self.assertNotIn("tvg-logo=", current)
             self.assertIn("- Probed entries retained without authentic local logos (no placeholder used): 1", result)
             self.assertNotIn("- Probed entries excluded without authentic local logos: 1", result)
