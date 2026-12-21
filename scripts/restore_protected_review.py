@@ -133,6 +133,10 @@ AUTHORIZED_PRIMARY_TO_REVIEW_MIGRATIONS = {
 }
 
 AUTHORIZED_REVIEW_TO_PRIMARY_MIGRATIONS = {
+    # Owner-approved identity restorations from the December 2026 discovery audit.
+    "b4ubhojpuri": ("https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8", "Review", "Indian Movies"),
+    "keralatodaytv": ("https://live.skystream.in/live/krlatoday/index.m3u8", "Review", "Indian Entertainment"),
+    "zeebangla": ("https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8", "Review", "Indian Bangla"),
     "sindhtv": ("https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8", "Review", "Pakistani"),
     # Reachable streams with verified identities; restore them to their proper groups.
     "shikortvcanada": (
@@ -238,6 +242,26 @@ def authorized_review_to_primary_target(
     ):
         return None
     return target_group
+
+
+AUTHORIZED_REVIEW_TO_BACKUP_MIGRATIONS = {
+    "ddkashir": "https://cdn.pishow.tv/ott/live/16/master.m3u8",
+    "theqindia": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8",
+}
+
+
+def authorized_review_to_backup_target(
+    info: str, url: str, original_group: str
+) -> bool:
+    """Authorize only exact Review-to-Backup alternates for represented identities."""
+    key = normalize_name(display_name(info))
+    expected_url = AUTHORIZED_REVIEW_TO_BACKUP_MIGRATIONS.get(key)
+    return bool(
+        original_group.strip() == "Review"
+        and group_of(info) == "Backup"
+        and expected_url
+        and stream_url_key(url) == stream_url_key(expected_url)
+    )
 
 
 
