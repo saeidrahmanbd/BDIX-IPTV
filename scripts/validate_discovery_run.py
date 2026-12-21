@@ -1171,6 +1171,8 @@ def final_mode(playlist, report, baseline, mode):
     external_logo = 0
     policy_issues = []
     for e in candidates:
+        if mode == "international" and e["group"].casefold() == "review":
+            continue
         logo = e["logo"]
         if not logo:
             # A missing authentic logo is reported, but never replaced with a
