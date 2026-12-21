@@ -764,7 +764,14 @@ def main():
             remaining_backup_rows.append(row)
             continue
         channel_id = (row["a"].get("tvg-id") or row["a"].get("channel-id") or "").strip().casefold()
-        match = find_primary_match(row, identity_primary, primary_ids, ambiguous_primary_ids)
+        match = find_primary_match(row, identity_primary, primary_ids, ambiguous_primary_ids) or next(
+            (
+                candidate for candidate in primary
+                if candidate["country"] == row["country"] and candidate["key"] == row["key"]
+                and candidate["group"] != "Review"
+            ),
+            None,
+        )
         if is_adult_channel(row["a"], row["name"], row["original_group"]):
             # Explicitly Adult-coded Backup rows belong in Adult even when a
             # matching Adult primary exists; keep both stream URLs but normalize
@@ -925,7 +932,14 @@ def main():
         if row.get("was_review"):
             emit(row, "Review", as_backup=True)
             continue
-        match = find_primary_match(row, identity_primary, primary_ids, ambiguous_primary_ids)
+        match = find_primary_match(row, identity_primary, primary_ids, ambiguous_primary_ids) or next(
+            (
+                candidate for candidate in primary
+                if candidate["country"] == row["country"] and candidate["key"] == row["key"]
+                and candidate["group"] != "Review"
+            ),
+            None,
+        )
         if match:
             retain_matching_backup_alternate(row, match)
             emit(row, "Backup", as_backup=True)
