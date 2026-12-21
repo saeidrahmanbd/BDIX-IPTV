@@ -9,6 +9,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from epg_mapping_policy import mapping_id_region_compatible
 import epg_coverage
 import generate_epg
+import augment_epg_mapping_from_additional_sources as augment_epg
 
 
 INDIA_FEED = "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz"
@@ -124,6 +125,33 @@ class EpgMappingRegionTests(unittest.TestCase):
     def test_coverage_and_generator_share_the_same_region_policy(self):
         self.assertIs(epg_coverage.mapping_id_region_compatible, mapping_id_region_compatible)
         self.assertIs(generate_epg.mapping_id_region_compatible, mapping_id_region_compatible)
+
+    def test_pakistan_freeepg_mapping_requires_exact_pk_source_ids(self):
+        source = augment_epg.FREEEPG_PAKISTAN_SOURCE
+        rows = [{
+            "group": "Pakistani", "channel": "Geo News", "tvg_id": "GeoNews.pk",
+            "epg_id": "", "source": "", "status": "NO_GUIDE_HIT", "note": "",
+        }]
+        channels = [{"tvg_id": "GeoNews.pk", "name": "Geo News", "group": "Pakistani", "country": "PK"}]
+        hits = {source: {"geonews": {"GeoNews.pk"}}}
+        updated, added, changed = augment_epg.apply_exact_source_matches(rows, channels, hits)
+        self.assertEqual((added, changed), (1, 1))
+        self.assertEqual(updated[0]["epg_id"], "GeoNews.pk")
+        self.assertIn(source, updated[0]["source"])
+
+    def test_pakistan_freeepg_mapping_rejects_indian_or_unqualified_ids(self):
+        source = augment_epg.FREEEPG_PAKISTAN_SOURCE
+        for source_id in ("GeoNews.in", "12345"):
+            with self.subTest(source_id=source_id):
+                rows = [{
+                    "group": "Pakistani", "channel": "Geo News", "tvg_id": "GeoNews.pk",
+                    "epg_id": "", "source": "", "status": "NO_GUIDE_HIT", "note": "",
+                }]
+                channels = [{"tvg_id": "GeoNews.pk", "name": "Geo News", "group": "Pakistani", "country": "PK"}]
+                hits = {source: {"geonews": {source_id}}}
+                updated, added, changed = augment_epg.apply_exact_source_matches(rows, channels, hits)
+                self.assertEqual((added, changed), (0, 0))
+                self.assertEqual(updated[0]["epg_id"], "")
 
 
 if __name__ == "__main__":
