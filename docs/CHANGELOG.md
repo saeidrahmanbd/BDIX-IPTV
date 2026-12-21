@@ -7,37 +7,25 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-12-21 — `IPTV-Playlist.m3u`
 
-- New channel identities: **10**
-- Channel identities removed: **26**
-- Stream URLs added / removed: **10 / 26**
+- New channel identities: **0**
+- Channel identities removed: **318**
+- Stream URLs added / removed: **0 / 507**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Added channel identities (up to 10):
-- ANN News
-- Nagorik HD
-- News 21 Bangla
-- Nepal 1 (396p)
-- Time Television
-- Star Movies
-- 9X Jhakaas
-- Star Gold HD
-- Star Gold Select HD
-- Star Jalsha
-
 Removed channel identities (up to 10):
-- Alien Nation by DUST
-- Bounce XL
-- Charge!
-- Circle
-- Clubbing TV UK
-- Comet
-- Dark Matter TV
-- FrightFlix
-- Game Show Network
-- Grit Xtra
+- ME TV
+- Periyar Vision
+- BritAsiaTV
+- Steelbird Music
+- Motorvision
+- MTV Live
+- Dua Channel
+- Hadi TV Dua
+- BTV World (1080p)
+- 7X Music (576p)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-21 — `International-Playlist.m3u`
