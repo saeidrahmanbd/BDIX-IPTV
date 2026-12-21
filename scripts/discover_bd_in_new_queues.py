@@ -569,12 +569,17 @@ def url_identity_index(entries) -> dict[str, dict[str, set[str]]]:
         claims = _own_country_claims(a)
         if not claims:
             continue
-        entry = index.setdefault(key, {"countries": set(), "names": set(), "sources": set()})
+        entry = index.setdefault(key, {"countries": set(), "names": set(), "sources": set(), "id_countries": set()})
         if len(claims) > 1:
             entry["countries"].add("CONFLICT")
         else:
             country = next(iter(claims))
             entry["countries"].add(country)
+            id_claims = {
+                code for value in (a.get("tvg-id", ""), a.get("channel-id", ""))
+                if (code := id_country(value))
+            }
+            entry["id_countries"].update(id_claims)
             host = urlparse(source).netloc.casefold()
             if host:
                 entry["sources"].add(f"{country}:{host}")
@@ -583,16 +588,19 @@ def url_identity_index(entries) -> dict[str, dict[str, set[str]]]:
 
 
 def with_url_corroboration(a: dict[str, str], name: str, url: str, index) -> dict[str, str]:
-    """Mark country metadata corroborated by the same URL/name on two source hosts."""
+    """Attach independent country evidence for an exact stream/name match."""
     record = {k: v for k, v in a.items() if k != URL_CORROBORATED_COUNTRY_KEY}
     entry = index.get(stream_url_key(url))
     if not entry:
         return record
     countries = entry["countries"]
-    if len(countries) == 1 and "CONFLICT" not in countries and norm(name) in entry["names"]:
-        country = next(iter(countries))
-        hosts = {x.split(":", 1)[1] for x in entry["sources"] if x.startswith(country + ":")}
-        if len(hosts) >= 2:
+    if len(countries) != 1 or "CONFLICT" in countries or norm(name) not in entry["names"]:
+        return record
+    country = next(iter(countries))
+    hosts = {x.split(":", 1)[1] for x in entry["sources"] if x.startswith(country + ":")}
+    if country in entry.get("id_countries", set()) or len(hosts) >= 2:
+        own_claims = _own_country_claims(record)
+        if not own_claims or own_claims == {country}:
             record[URL_CORROBORATED_COUNTRY_KEY] = country
     return record
 def is_exceptional_international_news(a: dict[str, str]) -> bool:
@@ -750,7 +758,7 @@ def iptv_discovery_genre(a: dict[str, str], name: str, country: str | None = Non
         return None, "channel has mixed or ambiguous genre signals"
     return None, "genre is not positively verified as Movies, Music or Entertainment"
 
-def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=None):
+def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=None, *, strict_country_provenance: bool = False):
     """Evaluate country-feed or supplemental South Asian candidates under owner rules."""
     if country not in COUNTRY_CODE and country != "South Asia":
         return None, "unknown source feed"
@@ -784,7 +792,7 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
         if (code := id_country(value))
     }
     corroborated_country = str(a.get(URL_CORROBORATED_COUNTRY_KEY, "")).upper()
-    if resolved_country not in id_country_claims and corroborated_country != resolved_country:
+    if strict_country_provenance and resolved_country in {"IN", "PK"} and resolved_country not in id_country_claims and corroborated_country != resolved_country:
         return None, f"{resolved_country} country claim is not independently corroborated by a country-coded ID or matching streams on two source hosts"
 
     explicit_id_countries = {
@@ -1002,8 +1010,8 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
                 if (code := id_country(value))
             }
             reason = None
-            if queue_country in {"BD", "IN", "PK"} and queue_country not in queue_id_countries:
-                reason = "country claim has no country-coded ID or fresh independent source corroboration"
+            if queue_country in {"IN", "PK"} and queue_country not in queue_id_countries:
+                reason = "India/Pakistan queue row has no country-coded ID or fresh independent source corroboration"
             if not reason:
                 reason = prohibited_channel(a, name, queue_country, discovery=True, iptv_discovery=True)
             if not reason and queue_country not in {"BD", "IN", "PK"}:
@@ -1217,7 +1225,7 @@ def main() -> int:
             key = stream_url_key(url)
             endpoint_family = stream_endpoint_family_key(url)
             record = with_url_corroboration(a, name, url, url_index)
-            normalized, reason = evaluate(source_country, record, name, url)
+            normalized, reason = evaluate(source_country, record, name, url, strict_country_provenance=True)
             if normalized is not None and key not in seen_source_urls and endpoint_family not in seen_endpoint_families:
                 resolved_country = channel_country(normalized, source_country if source_country in COUNTRY_CODE else None)
                 if URL_CORROBORATED_COUNTRY_KEY in normalized:
