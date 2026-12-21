@@ -1044,7 +1044,7 @@ def final_mode(playlist, report, baseline, mode):
         errors.append("International registry still contains obsolete discovery queue categories")
     primary_groups = {"bangladesh", "indian bangla", "indian movies", "indian music",
                       "indian entertainment", "pakistani", "international"}
-    primary_groups.update(group.casefold() for group in international_group_order.load_order())
+    primary_groups.update(group.casefold() for group in category_registry)
     represented = {
         identity(e) for e in entries if identity(e) and e["group"].casefold()
         not in {"backup", "backups", "review", "not playing", "test", "adult", *obsolete_groups}
