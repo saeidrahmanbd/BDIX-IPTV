@@ -135,11 +135,13 @@ jobs:
           python scripts/verify_international_protected.py snapshot
       - name: Discover only Movies/Music channels and eligible backup streams
         run: python scripts/discover_international_channels.py
+      - name: Migrate legacy discovery queues into permanent groups, Backup or Review
+        run: python scripts/reorganize_international_playlist.py
       - name: Enforce required playlist attribution
         run: python scripts/enforce_playlist_attribution.py International-Playlist.m3u
       - name: Verify newly discovered streams and local logos
         run: python scripts/validate_discovery_run.py probe International-Playlist.m3u reports/international-channel-discovery.md /tmp/International-Playlist.before.m3u international
-      - name: Validate International New Channels/New Backups placement and preservation
+      - name: Validate permanent-group/Backup placement, Review quarantine and preservation
         id: validate_international_playlist
         run: python scripts/validate_international_playlist.py --baseline /tmp/International-Playlist.before.m3u
       - name: Verify protected International stream URLs survived reorganization
