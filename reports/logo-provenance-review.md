@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-21T08:46:58+00:00**
+Generated: **2026-12-21T09:04:53+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **92e9a9b6c31ed98b462e624f642f94aebe07eab7551d4da86c9957371b543f40**
-- International-Playlist.m3u SHA-256: **db372d29e3b372dbd2fe07ec1c3e37f0d56d481fde53684af721dae3a3d43e2e**
+- IPTV-Playlist.m3u SHA-256: **c0b653fdab9f8956481f90fa6ec524cd6b579d96316300bcd6a4a6034148bf88**
+- International-Playlist.m3u SHA-256: **b7e79f41b598f5d7674817f478d08a7e9f9fcd42c1c9408e354c2dac829fbfdd**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 87 | 0 | 1523 |
+| IPTV-Playlist.m3u | 0 | 86 | 0 | 1522 |
 | International-Playlist.m3u | 0 | 1004 | 0 | 3183 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4706**
+- Logos needing attribution review: **4705**
 - Unofficial fallback logos: **0**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4706 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4705 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -101,11 +101,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | fashion-tv-aa7f9461cf.png | FashionTV Secrets | FashionTVSecrets.fr@HD |
 | fox-sports.png | Fox Sports 501 | Fox.501.uk |
 | fox-sports.png | FOX Sports | fox.sports.com |
-| goldmines-action.png | Goldmines Action | GoldminesAction.in |
-| goldmines-action.png | Goldmines Action | GoldminesAction.in@SD |
-| goldmines-bollywood.png | Goldmines Bollywood | GoldminesBollywood.in |
-| goldmines-bollywood.png | Goldmines Bollywood | GoldminesBollywood.in@SD |
-| goldmines-movies.png | Goldmines Movies | 51 |
 | goldmines-movies.png | Goldmines Movies | GoldminesMovies.in@SD |
 | goldmines-movies.png | Goldmines Movies 2 | goldmines.movies.2.in |
 | golf-channel-73bed53091.png | Golf Channel | GolfChannel.cz@SD |
@@ -137,8 +132,6 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | sport2-620b031a4a.png | Sport 2 (Hungary) | custom.sport2hungary |
 | sunnah-tv.png | Makkah Live | MakkahLive.sa |
 | sunnah-tv.png | Al Sunnah Al Nabawiyah | custom.alsunnahalnabawiyah |
-| t-sports.png | T Sports HD | TSPORTS.bd |
-| t-sports.png | T Sports | TSports.bd |
 | time-television.png | Time Television | TimeTelevision.us |
 | time-television.png | Time Television | timetelevision.bd |
 | tnt-sports-1.png | TNT Sports 1 | 019de785-3a0f-7a8d-aa40-1bc1d60c9817 |

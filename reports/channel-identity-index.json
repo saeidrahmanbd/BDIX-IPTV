@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T08:46:46+00:00",
+  "generated": "2026-12-21T09:04:44+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -112,20 +112,6 @@
       "streams": 1,
       "primary": 1,
       "backup": 0
-    },
-    "51": {
-      "names": [
-        "Goldmines Movies"
-      ],
-      "ids": [
-        "51"
-      ],
-      "groups": [
-        "Backup"
-      ],
-      "streams": 1,
-      "primary": 0,
-      "backup": 1
     },
     "54": {
       "names": [
@@ -891,8 +877,7 @@
     },
     "asianet": {
       "names": [
-        "Asianet",
-        "Asianet HD"
+        "Asianet"
       ],
       "ids": [
         "asianet.in"
@@ -2999,7 +2984,8 @@
     },
     "custom.discoveryhd": {
       "names": [
-        "Discovery"
+        "Discovery",
+        "Discovery (International)"
       ],
       "ids": [
         "custom.discoveryhd"
@@ -3556,7 +3542,7 @@
     },
     "custom.minimax": {
       "names": [
-        "Minimax"
+        "Minimax (Hungary)"
       ],
       "ids": [
         "custom.minimax"
@@ -5303,7 +5289,7 @@
     },
     "discoverychannel": {
       "names": [
-        "Discovery"
+        "Discovery (Hungary)"
       ],
       "ids": [
         "discoverychannel.hu@sd"
@@ -5897,8 +5883,7 @@
     },
     "etvcinema": {
       "names": [
-        "ETV Cinema",
-        "ETV Cinema HD"
+        "ETV Cinema"
       ],
       "ids": [
         "etvcinema.in"
@@ -6510,8 +6495,8 @@
         "Indian Movies"
       ],
       "streams": 8,
-      "primary": 2,
-      "backup": 6
+      "primary": 1,
+      "backup": 7
     },
     "goldmines.movies.2": {
       "names": [
@@ -6547,8 +6532,7 @@
         "Goldmines Action"
       ],
       "ids": [
-        "goldminesaction.in",
-        "goldminesaction.in@sd"
+        "goldminesaction.in"
       ],
       "groups": [
         "Backup",
@@ -6563,7 +6547,6 @@
         "Goldmines Bollywood"
       ],
       "ids": [
-        "goldminesbollywood.in",
         "goldminesbollywood.in@sd"
       ],
       "groups": [
@@ -6587,9 +6570,9 @@
         "Indian Movies",
         "Review"
       ],
-      "streams": 5,
+      "streams": 6,
       "primary": 2,
-      "backup": 3
+      "backup": 4
     },
     "golfchannel": {
       "names": [
@@ -7676,12 +7659,11 @@
       ],
       "groups": [
         "Backup",
-        "Indian Entertainment",
-        "Indian Music"
+        "Indian Entertainment"
       ],
       "streams": 3,
-      "primary": 2,
-      "backup": 1
+      "primary": 1,
+      "backup": 2
     },
     "kartoonchannel": {
       "names": [
@@ -8659,7 +8641,7 @@
     },
     "minimax": {
       "names": [
-        "Minimax"
+        "Minimax (Pakistan)"
       ],
       "ids": [
         "minimax.pk@sd"
@@ -8856,20 +8838,6 @@
       ],
       "groups": [
         "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "moviesnow": {
-      "names": [
-        "Movies Now HD"
-      ],
-      "ids": [
-        "moviesnow.in@hd"
-      ],
-      "groups": [
-        "Indian Movies"
       ],
       "streams": 1,
       "primary": 1,
@@ -11230,7 +11198,7 @@
     "rtv": {
       "names": [
         "RTV",
-        "SportOutdoor.tv"
+        "SportOutdoor tv"
       ],
       "ids": [
         "rtv.bd"
@@ -11404,8 +11372,7 @@
     },
     "sanatv": {
       "names": [
-        "Sana TV",
-        "Sana TV [Not 24/7]"
+        "Sana TV"
       ],
       "ids": [
         "sanatv.in@sd"
@@ -12343,7 +12310,6 @@
         "Star Movies"
       ],
       "ids": [
-        "starmovies.in",
         "starmovies.in@hd"
       ],
       "groups": [
@@ -13109,7 +13075,6 @@
         "The Movie Club +2"
       ],
       "ids": [
-        "themovieclub.in",
         "themovieclub.in@hd",
         "themovieclub.in@plus2"
       ],
@@ -13408,8 +13373,7 @@
     },
     "tsports": {
       "names": [
-        "T Sports",
-        "T Sports HD"
+        "T Sports"
       ],
       "ids": [
         "tsports.bd"

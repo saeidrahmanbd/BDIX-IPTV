@@ -1,7 +1,7 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-21T08:46:46+00:00**
-IPTV-Playlist.m3u SHA-256: **92e9a9b6c31ed98b462e624f642f94aebe07eab7551d4da86c9957371b543f40**
+Generated: **2026-12-21T09:04:44+00:00**
+IPTV-Playlist.m3u SHA-256: **c0b653fdab9f8956481f90fa6ec524cd6b579d96316300bcd6a4a6034148bf88**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
@@ -163,7 +163,7 @@ These streams are not automatically removed. URL credentials, user information a
 | Totalmusic | International | credential-bearing route pattern (values redacted) | `https://cdn.global.elektamedia.com/live/REDACTED/REDACTED/SA_LIVE_hls_enc/master.m3u8` |
 | Totalmusic 80s | International | credential-bearing route pattern (values redacted) | `https://cdn.global.elektamedia.com/live/REDACTED/REDACTED/SA_LIVE_hls_enc/master.m3u8` |
 | CGTN Documentary | Documentaries | credential-bearing route pattern (values redacted) | `https://english-livebkali.cgtn.com/live/doccgtn_1.m3u8` |
-| Discovery | Documentaries | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/discovery_hungary/index.m3u8` |
+| Discovery (Hungary) | Documentaries | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/discovery_hungary/index.m3u8` |
 | DocuBox | Documentaries | credential-bearing route pattern (values redacted) | `https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8` |
 | History2 | Documentaries | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/test_h2/playlist.m3u8` |
 | Love Nature | Documentaries | credential-bearing route pattern (values redacted) | `https://cdn1.logichost.in/ajmantv/live/playlist.m3u8` |
@@ -172,7 +172,7 @@ These streams are not automatically removed. URL credentials, user information a
 | KiKA | Kids | credential-bearing route pattern (values redacted) | `https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8` |
 | Kölyökklub | Kids | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/kolyokklub_atk/index.m3u8` |
 | MBC 3 USA | Kids | credential-bearing route pattern (values redacted) | `https://shd-gcp-live.edgenextcdn.net/live/REDACTED/REDACTED/index.m3u8` |
-| Minimax | Kids | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/minimax_hun/index.m3u8` |
+| Minimax (Hungary) | Kids | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/minimax_hun/index.m3u8` |
 | Minimax CEE | Kids | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/test_minimax/playlist.m3u8` |
 | Nick Jr CEE | Kids | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/nick_junior_hun/index.m3u8` |
 | Nicktoons CEE | Kids | credential-bearing route pattern (values redacted) | `http://88.212.15.50/live/test_nicktoons/playlist.m3u8` |
@@ -326,7 +326,7 @@ These streams are not automatically removed. URL credentials, user information a
 | Pear TV | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/695/master.m3u8` |
 | PTC Music | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1501/master.m3u8` |
 | Public Movies | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/239/master.m3u8` |
-| T Sports HD | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live/live/REDACTED/REDACTED/130714.ts` |
+| T Sports | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live/live/REDACTED/REDACTED/130714.ts` |
 | Zee Action | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/270/master.m3u8` |
 | B4U Bhojpuri | Review | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/174/master.m3u8` |
 | Zee Bangla | Review | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/98881.ts` |

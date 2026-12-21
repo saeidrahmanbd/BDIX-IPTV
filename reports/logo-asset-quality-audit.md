@@ -1,24 +1,24 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-21T08:45:57+00:00**
+Generated: **2026-12-21T09:03:55+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **92e9a9b6c31ed98b462e624f642f94aebe07eab7551d4da86c9957371b543f40**
-- International-Playlist.m3u SHA-256: **db372d29e3b372dbd2fe07ec1c3e37f0d56d481fde53684af721dae3a3d43e2e**
+- IPTV-Playlist.m3u SHA-256: **c0b653fdab9f8956481f90fa6ec524cd6b579d96316300bcd6a4a6034148bf88**
+- International-Playlist.m3u SHA-256: **b7e79f41b598f5d7674817f478d08a7e9f9fcd42c1c9408e354c2dac829fbfdd**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **176**
 - Exact-byte duplicate asset clusters: **790**
-- Playlist references whose asset stem differs from the normalized channel name: **2110**
-- Unreferenced image assets immediately inside logos/: **1090** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2111**
+- Unreferenced image assets immediately inside logos/: **1100** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
 ## Safe repairs applied
@@ -1107,7 +1107,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Deewana | deewana-hd.png | Indian Music |
 | IPTV-Playlist.m3u | Dhool TV | dhool-tv.png | Indian Music |
 | IPTV-Playlist.m3u | Kadak | b4u-kadak.png | Indian Music |
-| IPTV-Playlist.m3u | Kappa TV | kappa-tv.png | Indian Music |
 | IPTV-Playlist.m3u | MH One Music | mh-1-music.png | Indian Music |
 | IPTV-Playlist.m3u | Oli TV | oli-tv.png | Indian Music |
 | IPTV-Playlist.m3u | Peppers TV | peppers-tv.png | Indian Music |
@@ -1349,7 +1348,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | 4K Travel | 4k-travel.png | Documentaries |
 | IPTV-Playlist.m3u | Crime & Justice | crime-and-justice.png | Documentaries |
 | IPTV-Playlist.m3u | Crime Scene TV | crime-scene-tv.png | Documentaries |
-| IPTV-Playlist.m3u | Discovery | discovery-channel-82927394a8.png | Documentaries |
+| IPTV-Playlist.m3u | Discovery (International) | discovery.png | Documentaries |
+| IPTV-Playlist.m3u | Discovery (Hungary) | discovery-channel-82927394a8.png | Documentaries |
 | IPTV-Playlist.m3u | DocuBay TV | docubay-tv.png | Documentaries |
 | IPTV-Playlist.m3u | History TV18 Hindi | history-tv18.png | Documentaries |
 | IPTV-Playlist.m3u | Investigation Discovery | id-investigation-discovery-810c402cdf75a057dfe1.png | Documentaries |
@@ -1381,7 +1381,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Lego Channel | lego-channel-1080p.png | Kids |
 | IPTV-Playlist.m3u | LooLoo Kids TV | looloo-kids-tv-db6956ffa1f60c1b4d8b.png | Kids |
 | IPTV-Playlist.m3u | MeTV Toons | me-tv-toons-us.png | Kids |
-| IPTV-Playlist.m3u | Minimax | minimax-pakistan-a7981ff0af.png | Kids |
+| IPTV-Playlist.m3u | Minimax (Hungary) | minimax.png | Kids |
 | IPTV-Playlist.m3u | Nick Jr CEE | nick-jr-poland-a865fd62c7.png | Kids |
 | IPTV-Playlist.m3u | Nickelodeon Arabia | nickelodeon-9bff2e9298cee7d7f2d6.png | Kids |
 | IPTV-Playlist.m3u | Nickelodeon Germany | nickelodeon-9bff2e9298cee7d7f2d6.png | Kids |
@@ -1436,6 +1436,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | TV One UK | tv-one-uk.png | Religious |
 | IPTV-Playlist.m3u | Velayat TV | velayat-tv-034bd57f211fa6933b92.png | Religious |
 | IPTV-Playlist.m3u | Zainabia Channel | zainabia-channel.png | Religious |
+| IPTV-Playlist.m3u | Kappa TV | kappa-tv.png | Backup |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
@@ -1587,17 +1588,17 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Duronto TV | duronto-tv-2b3c7dd202.png | Backup |
 | IPTV-Playlist.m3u | Pasand TV | pasand-tv.png | Backup |
 | IPTV-Playlist.m3u | Pear TV | pear-tv.png | Backup |
-| IPTV-Playlist.m3u | Sana TV [Not 24/7] | sana-tv.png | Backup |
+| IPTV-Playlist.m3u | Sana TV | sana-tv.png | Backup |
 | IPTV-Playlist.m3u | Shubh Cinema TV | shubh-cinema-tv.png | Backup |
-| IPTV-Playlist.m3u | SportOutdoor.tv | sportoutdoor-tv-4702f178a0894458ed7e.png | Backup |
-| IPTV-Playlist.m3u | The Movie Club +2 | the-movie-club-plus-2-ff1bcbf7e8253e8e950b.png | Backup |
+| IPTV-Playlist.m3u | SportOutdoor tv | sportoutdoor-tv-4702f178a0894458ed7e.png | Backup |
+| IPTV-Playlist.m3u | Star Movies | star-movies-india-hd-1080p.png | Backup |
 | IPTV-Playlist.m3u | 30A TV Classic Movies | 30a-tv-classic-movies-0f29f1694e.png | Review |
 | IPTV-Playlist.m3u | California Music Channel | california-music-channel.png | Review |
 | IPTV-Playlist.m3u | EET TV [Not 24/7] | eet-tv-1080p-not-24-7-4e718d71b59f4efd09f7.png | Review |
 | IPTV-Playlist.m3u | FilmRise Classic TV | filmrise-classic-tv-720p-0e9327c5d8.png | Review |
 | IPTV-Playlist.m3u | Nijam TV KB | nijam-tv-kb-dd26fe60e9ecb4ac23f8.png | Review |
-| IPTV-Playlist.m3u | PUBLIC TV Folk music | public-tv-folk-music.svg | Review |
-| IPTV-Playlist.m3u | Rv tv folk songs | rv-tv-folk-songs.svg | Review |
+| IPTV-Playlist.m3u | PUBLIC TV Folk music | public-tv-folk-music.png | Review |
+| IPTV-Playlist.m3u | Rv tv folk songs | rv-tv-folk-songs.png | Review |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
 | IPTV-Playlist.m3u | Ananda TV | ananda-tv.png | Review |
 | IPTV-Playlist.m3u | Ananda TV | ananda-tv.png | Review |
@@ -2896,6 +2897,93 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Hum TV | hum-tv.png | Review |
 | International-Playlist.m3u | Hum TV | hum-tv.png | Review |
 | International-Playlist.m3u | Sananda TV | sananda-tv-af0df4f34c.png | Review |
+| International-Playlist.m3u | Aflam TV (720p) | aflam-tv-2574936b36f745c633f2.png | Review |
+| International-Playlist.m3u | Alfa Dramas (720p) | alfa-dramas-22232d2644dc7bf410ad.png | Review |
+| International-Playlist.m3u | AMC Europe Poland (720p) | amc-europe-poland-6da084f825659b4e7d0e.png | Review |
+| International-Playlist.m3u | AMC Europe Spain (720p) | amc-europe-spain-6da084f825659b4e7d0e.png | Review |
+| International-Playlist.m3u | AMC Latin America (1080p) | amc-latin-america-1080p.png | Review |
+| International-Playlist.m3u | AnimationVideoPhoto WebTV (720p) | animationvideophoto-webtv-85af7ee683e3b501eac2.png | Review |
+| International-Playlist.m3u | ANTENNA China & Hong Kong | antenna-china-and-hong-kong-93e41317519501c62ded.png | Review |
+| International-Playlist.m3u | ANTENNA Epics & Legends | antenna-epics-and-legends-806f6875a6ebe05a2cf6.png | Review |
+| International-Playlist.m3u | ANTENNA Mafia & Gangsters | antenna-mafia-and-gangsters-418c129dd8f9b0c63fe0.png | Review |
+| International-Playlist.m3u | ANTENNA Monsters & Zombies | antenna-monsters-and-zombies-81f4518a5ffaf8ff000f.png | Review |
+| International-Playlist.m3u | beIN Movies 1 Premiere (720p) | bein-movies-1-premiere-827407d05bfe7ea79622.png | Review |
+| International-Playlist.m3u | beIN Movies 2 Action (720p) | bein-movies-2-action-b49ed71afed6ab0e0ec4.png | Review |
+| International-Playlist.m3u | beIN Movies 3 Drama (720p) | bein-movies-3-drama-d80df5065a8f4caa1626.png | Review |
+| International-Playlist.m3u | beIN Movies 4 Family (720p) | bein-movies-4-family-3bcedc6c94cc3fcd2823.png | Review |
+| International-Playlist.m3u | Busuioc TV (1080p) | busuioc-tv-22566afff171bef8190a.png | Review |
+| International-Playlist.m3u | Canal Hollywood (1080p) | canal-hollywood-a2d09ebfe403beee9cc8.png | Review |
+| International-Playlist.m3u | Canal+ Box Office (720p) | canal-plus-box-office-ab63d67e0c67ebd2e133.png | Review |
+| International-Playlist.m3u | Celeb TV UK (1080p) | celeb-tv-uk-12cb2a94c10df05c4119.png | Review |
+| International-Playlist.m3u | Cine+ Emotion (1080p) | cine-plus-emotion-145a9b0f73054e932606.png | Review |
+| International-Playlist.m3u | Cine.Ar (1080p) | cine-ar-08ccac46a968c5f155d2.png | Review |
+| International-Playlist.m3u | Cinema 1 (540p) | cinema-1-d29a4b9447337b1c810f.png | Review |
+| International-Playlist.m3u | Cinema 2 (540p) | cinema-2-be6b795dabc7517bdb76.png | Review |
+| International-Playlist.m3u | Cinema One (720p) | cinema-one-642c18690b0b342cab92.png | Review |
+| International-Playlist.m3u | Cinemax (Brazil) (720p) | cinemax-brazil-fcb28c1c04a19e784534.png | Review |
+| International-Playlist.m3u | Clubland TV (576i) | clubland-tv-576i-2d6f410c0f8b839972c7.png | Review |
+| International-Playlist.m3u | CTV (India) (1080p) | ctv-india-962e9951b95522be8f59.png | Review |
+| International-Playlist.m3u | Ebony TV by Lionsgate (1080p) [Geo-blocked] | ebony-tv-by-lionsgate-1080p-f90858c31e.png | Review |
+| International-Playlist.m3u | EBS Musika (720p) | ebs-musika-720p-cb7d702a48.png | Review |
+| International-Playlist.m3u | Farra Play (576p) | farra-play-576p.png | Review |
+| International-Playlist.m3u | Film & Arts (1080p) | film-arts-1080p.png | Review |
+| International-Playlist.m3u | Film Mania Romania (480p) | film-mania-romania-2d4c70546eef48721541.png | Review |
+| International-Playlist.m3u | HBO 2 (Brazil) (720p) | hbo-2-brazil-ce01cee671720b3009e5.png | Review |
+| International-Playlist.m3u | HBO 2 Central Europe HD (1080p) [Geo-blocked] | hbo-2-central-europe-hd-1080p-geo-blocked-ffbdb056d7511d30d004.png | Review |
+| International-Playlist.m3u | HBO 3 (Poland) (1080p) | hbo-3-poland-f9f96cec292020cfa7b9.png | Review |
+| International-Playlist.m3u | HBO 3 Central Europe HD (1080p) [Geo-blocked] | hbo-3-central-europe-hd-1080p-geo-blocked-f9f96cec292020cfa7b9.png | Review |
+| International-Playlist.m3u | HBO (Brazil) HD (720p) | hbo-brazil-f7ef5b3f2cd5d724db12.png | Review |
+| International-Playlist.m3u | HBO Central Europe HD (1080p) [Geo-blocked] | hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png | Review |
+| International-Playlist.m3u | HBO Mundi (720p) | hbo-mundi-973615502094b80eac18.png | Review |
+| International-Playlist.m3u | HBO Pop (720p) | hbo-pop-d6528beac08081f59222.png | Review |
+| International-Playlist.m3u | HBO Signature Latin America (1080p) | hbo-signature-latin-america-a831b11183c6ed49fb30.png | Review |
+| International-Playlist.m3u | HEi Now (1080p) | hei-now-10360941af.png | Review |
+| International-Playlist.m3u | iHypnosis TV (360p) | ihypnosis-tv-bfc59eddc7a2ceaadcde.png | Review |
+| International-Playlist.m3u | Karaoke Channel | karaoke-channel-fc8d0a4ac46513a101ab.png | Review |
+| International-Playlist.m3u | Kinoman (576p) | kinoman-93efa0de1ebfafffddac.png | Review |
+| International-Playlist.m3u | La Granja TV (1080p) | la-granja-tv-720p-19f40bd590.png | Review |
+| International-Playlist.m3u | LaPuraCrema Television (1080p) | lapuracrema-television.png | Review |
+| International-Playlist.m3u | LibelulaChile TV (720p) | libelulachile-tv-0057ba00751706c8d7dc.png | Review |
+| International-Playlist.m3u | Look Thoong TV (720p) [Not 24/7] | look-thoong-tv-2c41090ebcf122f4ded0.png | Review |
+| International-Playlist.m3u | Maimon TV Canal 3 (720p) [Not 24/7] | maimon-tv-canal-3-022efdea1e.png | Review |
+| International-Playlist.m3u | Mas Network Television (720p) | mas-network-television-1c7b0c628c967018b361.png | Review |
+| International-Playlist.m3u | MBC 2 (1080p) | mbc-2-ba9a4b51871c13cdc9d0.png | Review |
+| International-Playlist.m3u | MBC Max (1080p) | mbc-max-28093ba22efa2d3a6cc4.png | Review |
+| International-Playlist.m3u | Memorias del Corazon (1080p) | memorias-del-corazon-0e5012525307561e4e18.png | Review |
+| International-Playlist.m3u | Memorias TV Classic (1080p) | memorias-tv-classic-e8b6c05541e571c70124.png | Review |
+| International-Playlist.m3u | Memorias TV Film (1080p) | memorias-tv-film-e792e655d52e18e1df61.png | Review |
+| International-Playlist.m3u | Memorias TV Tropical (1080p) | memorias-tv-tropical-5ba1c194a467c71af963.png | Review |
+| International-Playlist.m3u | Messatida TV (720p) | messatida-tv-a5ca95c15e.png | Review |
+| International-Playlist.m3u | Novosilky TV (720p) | novosilky-tv-6ef61fba74ca9ed61df5.png | Review |
+| International-Playlist.m3u | OSN Movies Hollywood (1080p) | osn-movies-hollywood-c43310d8839715d848ce.png | Review |
+| International-Playlist.m3u | Riah TV (720p) | riah-tv-3b5347a71a23317d2ec6.png | Review |
+| International-Playlist.m3u | Showtime 2 (480p) | showtime-2-b6bda94fc0c139bab7e8.png | Review |
+| International-Playlist.m3u | Showtime Showcase (480p) | showtime-showcase-e3b866a1bff6be254fed.png | Review |
+| International-Playlist.m3u | Sky Primafila 1 (1080p) | sky-primafila-1-8a768d464f89e1bf4e80.png | Review |
+| International-Playlist.m3u | Sky Primafila 2 (1080p) | sky-primafila-2-8a768d464f89e1bf4e80.png | Review |
+| International-Playlist.m3u | Sky Primafila 4 (1080p) | sky-primafila-4-8a768d464f89e1bf4e80.png | Review |
+| International-Playlist.m3u | Sky Primafila 5 (1080p) | sky-primafila-5-8a768d464f89e1bf4e80.png | Review |
+| International-Playlist.m3u | Sky Primafila 10 (1080p) | sky-primafila-10-8a768d464f89e1bf4e80.png | Review |
+| International-Playlist.m3u | Sky Primafila 16 (1080p) | sky-primafila-16-8a768d464f89e1bf4e80.png | Review |
+| International-Playlist.m3u | Sky Primafila 18 (1080p) | sky-primafila-18-8a768d464f89e1bf4e80.png | Review |
+| International-Playlist.m3u | Sony Channel (Argentina) (1080p) | sony-channel-argentina-61a7ee5a9a86caa329e4.png | Review |
+| International-Playlist.m3u | Sony Channel (Brazil) (720p) | sony-channel-brazil-61a7ee5a9a86caa329e4.png | Review |
+| International-Playlist.m3u | Sony Channel (Mexico) (720p) | sony-channel-mexico-61a7ee5a9a86caa329e4.png | Review |
+| International-Playlist.m3u | Sony Channel Andes (1080p) | sony-channel-andes-1080p-ed6adfc67d.png | Review |
+| International-Playlist.m3u | Star Movies Middle East (720p) | star-movies-middle-east-365e6bc34ae927c48567.png | Review |
+| International-Playlist.m3u | Starz (1080p) | starz-2268f0524a32f16013ac.png | Review |
+| International-Playlist.m3u | Starz Edge (480p) | starz-edge-ee6f90634f6e60eccbd4.png | Review |
+| International-Playlist.m3u | Starz Encore (1080p) | starz-encore-012150dbf9ce2aec3832.png | Review |
+| International-Playlist.m3u | Sundance TV (1080p) [Not 24/7] | sundance-tv-1080p-not-24-7-218eb5ff1f2b68bc9c2e.png | Review |
+| International-Playlist.m3u | TCM (Spain) (1080p) | tcm-spain-c0aec7177da27944288d.png | Review |
+| International-Playlist.m3u | TCM Cinema (720p) | tcm-cinema-db55a418d641b847b4f1.png | Review |
+| International-Playlist.m3u | TCM Middle East (1080p) | tcm-middle-east-07f82920ace821835ec2.png | Review |
+| International-Playlist.m3u | The Movie Channel (720p) | the-movie-channel-7b8a1438f00e8bde779b.png | Review |
+| International-Playlist.m3u | Tribeca Channel (1080p) [Geo-blocked] | tribeca-channel-1080p-geo-blocked-db11cc4ccbf843942e8d.png | Review |
+| International-Playlist.m3u | TV4 Film (720p) | tv4-film-c4e6ad842618015189ca.png | Review |
+| International-Playlist.m3u | V Film Hits (1080p) | v-film-hits-3c077654fa73bb62d2c2.png | Review |
+| International-Playlist.m3u | V Film Premiere (540p) | v-film-premiere-6e52e2ddd738a11f882e.png | Review |
+| International-Playlist.m3u | Cinemax Asia [ ] | cinemax-asia-hd-1080p.png | Review |
 | International-Playlist.m3u | Kappa TV (Music) | kappa-tv-music-53d014bd887255130e2c.png | Backup |
 | International-Playlist.m3u | Channel 52 | channel-52.png | Backup |
 | International-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
@@ -3053,93 +3141,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | LEO TV | leo-tv-bc74fabc68cff548f98b.png | Adult |
 | International-Playlist.m3u | Penthouse Reality TV | penthouse-reality-tv-c629c3d96199c74bb85b.png | Adult |
 | International-Playlist.m3u | Vivid TV Europe | vivid-tv-europe-284f3c1ed8fec64d2ef3.png | Adult |
-| International-Playlist.m3u | Aflam TV (720p) | aflam-tv-2574936b36f745c633f2.png | New Channels |
-| International-Playlist.m3u | Alfa Dramas (720p) | alfa-dramas-22232d2644dc7bf410ad.png | New Channels |
-| International-Playlist.m3u | AMC Europe Poland (720p) | amc-europe-poland-6da084f825659b4e7d0e.png | New Channels |
-| International-Playlist.m3u | AMC Europe Spain (720p) | amc-europe-spain-6da084f825659b4e7d0e.png | New Channels |
-| International-Playlist.m3u | AMC Latin America (1080p) | amc-latin-america-1080p.png | New Channels |
-| International-Playlist.m3u | AnimationVideoPhoto WebTV (720p) | animationvideophoto-webtv-85af7ee683e3b501eac2.png | New Channels |
-| International-Playlist.m3u | ANTENNA China & Hong Kong | antenna-china-and-hong-kong-93e41317519501c62ded.png | New Channels |
-| International-Playlist.m3u | ANTENNA Epics & Legends | antenna-epics-and-legends-806f6875a6ebe05a2cf6.png | New Channels |
-| International-Playlist.m3u | ANTENNA Mafia & Gangsters | antenna-mafia-and-gangsters-418c129dd8f9b0c63fe0.png | New Channels |
-| International-Playlist.m3u | ANTENNA Monsters & Zombies | antenna-monsters-and-zombies-81f4518a5ffaf8ff000f.png | New Channels |
-| International-Playlist.m3u | beIN Movies 1 Premiere (720p) | bein-movies-1-premiere-827407d05bfe7ea79622.png | New Channels |
-| International-Playlist.m3u | beIN Movies 2 Action (720p) | bein-movies-2-action-b49ed71afed6ab0e0ec4.png | New Channels |
-| International-Playlist.m3u | beIN Movies 3 Drama (720p) | bein-movies-3-drama-d80df5065a8f4caa1626.png | New Channels |
-| International-Playlist.m3u | beIN Movies 4 Family (720p) | bein-movies-4-family-3bcedc6c94cc3fcd2823.png | New Channels |
-| International-Playlist.m3u | Busuioc TV (1080p) | busuioc-tv-22566afff171bef8190a.png | New Channels |
-| International-Playlist.m3u | Canal Hollywood (1080p) | canal-hollywood-a2d09ebfe403beee9cc8.png | New Channels |
-| International-Playlist.m3u | Canal+ Box Office (720p) | canal-plus-box-office-ab63d67e0c67ebd2e133.png | New Channels |
-| International-Playlist.m3u | Celeb TV UK (1080p) | celeb-tv-uk-12cb2a94c10df05c4119.png | New Channels |
-| International-Playlist.m3u | Cine+ Emotion (1080p) | cine-plus-emotion-145a9b0f73054e932606.png | New Channels |
-| International-Playlist.m3u | Cine.Ar (1080p) | cine-ar-08ccac46a968c5f155d2.png | New Channels |
-| International-Playlist.m3u | Cinema 1 (540p) | cinema-1-d29a4b9447337b1c810f.png | New Channels |
-| International-Playlist.m3u | Cinema 2 (540p) | cinema-2-be6b795dabc7517bdb76.png | New Channels |
-| International-Playlist.m3u | Cinema One (720p) | cinema-one-642c18690b0b342cab92.png | New Channels |
-| International-Playlist.m3u | Cinemax (Brazil) (720p) | cinemax-brazil-fcb28c1c04a19e784534.png | New Channels |
-| International-Playlist.m3u | Clubland TV (576i) | clubland-tv-576i-2d6f410c0f8b839972c7.png | New Channels |
-| International-Playlist.m3u | CTV (India) (1080p) | ctv-india-962e9951b95522be8f59.png | New Channels |
-| International-Playlist.m3u | Ebony TV by Lionsgate (1080p) [Geo-blocked] | ebony-tv-by-lionsgate-1080p-f90858c31e.png | New Channels |
-| International-Playlist.m3u | EBS Musika (720p) | ebs-musika-720p-cb7d702a48.png | New Channels |
-| International-Playlist.m3u | Farra Play (576p) | farra-play-576p.png | New Channels |
-| International-Playlist.m3u | Film & Arts (1080p) | film-arts-1080p.png | New Channels |
-| International-Playlist.m3u | Film Mania Romania (480p) | film-mania-romania-2d4c70546eef48721541.png | New Channels |
-| International-Playlist.m3u | HBO 2 (Brazil) (720p) | hbo-2-brazil-ce01cee671720b3009e5.png | New Channels |
-| International-Playlist.m3u | HBO 2 Central Europe HD (1080p) [Geo-blocked] | hbo-2-central-europe-hd-1080p-geo-blocked-ffbdb056d7511d30d004.png | New Channels |
-| International-Playlist.m3u | HBO 3 (Poland) (1080p) | hbo-3-poland-f9f96cec292020cfa7b9.png | New Channels |
-| International-Playlist.m3u | HBO 3 Central Europe HD (1080p) [Geo-blocked] | hbo-3-central-europe-hd-1080p-geo-blocked-f9f96cec292020cfa7b9.png | New Channels |
-| International-Playlist.m3u | HBO (Brazil) HD (720p) | hbo-brazil-f7ef5b3f2cd5d724db12.png | New Channels |
-| International-Playlist.m3u | HBO Central Europe HD (1080p) [Geo-blocked] | hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png | New Channels |
-| International-Playlist.m3u | HBO Mundi (720p) | hbo-mundi-973615502094b80eac18.png | New Channels |
-| International-Playlist.m3u | HBO Pop (720p) | hbo-pop-d6528beac08081f59222.png | New Channels |
-| International-Playlist.m3u | HBO Signature Latin America (1080p) | hbo-signature-latin-america-a831b11183c6ed49fb30.png | New Channels |
-| International-Playlist.m3u | HEi Now (1080p) | hei-now-10360941af.png | New Channels |
-| International-Playlist.m3u | iHypnosis TV (360p) | ihypnosis-tv-bfc59eddc7a2ceaadcde.png | New Channels |
-| International-Playlist.m3u | Karaoke Channel | karaoke-channel-fc8d0a4ac46513a101ab.png | New Channels |
-| International-Playlist.m3u | Kinoman (576p) | kinoman-93efa0de1ebfafffddac.png | New Channels |
-| International-Playlist.m3u | La Granja TV (1080p) | la-granja-tv-720p-19f40bd590.png | New Channels |
-| International-Playlist.m3u | LaPuraCrema Television (1080p) | lapuracrema-television.png | New Channels |
-| International-Playlist.m3u | LibelulaChile TV (720p) | libelulachile-tv-0057ba00751706c8d7dc.png | New Channels |
-| International-Playlist.m3u | Look Thoong TV (720p) [Not 24/7] | look-thoong-tv-2c41090ebcf122f4ded0.png | New Channels |
-| International-Playlist.m3u | Maimon TV Canal 3 (720p) [Not 24/7] | maimon-tv-canal-3-022efdea1e.png | New Channels |
-| International-Playlist.m3u | Mas Network Television (720p) | mas-network-television-1c7b0c628c967018b361.png | New Channels |
-| International-Playlist.m3u | MBC 2 (1080p) | mbc-2-ba9a4b51871c13cdc9d0.png | New Channels |
-| International-Playlist.m3u | MBC Max (1080p) | mbc-max-28093ba22efa2d3a6cc4.png | New Channels |
-| International-Playlist.m3u | Memorias del Corazon (1080p) | memorias-del-corazon-0e5012525307561e4e18.png | New Channels |
-| International-Playlist.m3u | Memorias TV Classic (1080p) | memorias-tv-classic-e8b6c05541e571c70124.png | New Channels |
-| International-Playlist.m3u | Memorias TV Film (1080p) | memorias-tv-film-e792e655d52e18e1df61.png | New Channels |
-| International-Playlist.m3u | Memorias TV Tropical (1080p) | memorias-tv-tropical-5ba1c194a467c71af963.png | New Channels |
-| International-Playlist.m3u | Messatida TV (720p) | messatida-tv-a5ca95c15e.png | New Channels |
-| International-Playlist.m3u | Novosilky TV (720p) | novosilky-tv-6ef61fba74ca9ed61df5.png | New Channels |
-| International-Playlist.m3u | OSN Movies Hollywood (1080p) | osn-movies-hollywood-c43310d8839715d848ce.png | New Channels |
-| International-Playlist.m3u | Riah TV (720p) | riah-tv-3b5347a71a23317d2ec6.png | New Channels |
-| International-Playlist.m3u | Showtime 2 (480p) | showtime-2-b6bda94fc0c139bab7e8.png | New Channels |
-| International-Playlist.m3u | Showtime Showcase (480p) | showtime-showcase-e3b866a1bff6be254fed.png | New Channels |
-| International-Playlist.m3u | Sky Primafila 1 (1080p) | sky-primafila-1-8a768d464f89e1bf4e80.png | New Channels |
-| International-Playlist.m3u | Sky Primafila 2 (1080p) | sky-primafila-2-8a768d464f89e1bf4e80.png | New Channels |
-| International-Playlist.m3u | Sky Primafila 4 (1080p) | sky-primafila-4-8a768d464f89e1bf4e80.png | New Channels |
-| International-Playlist.m3u | Sky Primafila 5 (1080p) | sky-primafila-5-8a768d464f89e1bf4e80.png | New Channels |
-| International-Playlist.m3u | Sky Primafila 10 (1080p) | sky-primafila-10-8a768d464f89e1bf4e80.png | New Channels |
-| International-Playlist.m3u | Sky Primafila 16 (1080p) | sky-primafila-16-8a768d464f89e1bf4e80.png | New Channels |
-| International-Playlist.m3u | Sky Primafila 18 (1080p) | sky-primafila-18-8a768d464f89e1bf4e80.png | New Channels |
-| International-Playlist.m3u | Sony Channel (Argentina) (1080p) | sony-channel-argentina-61a7ee5a9a86caa329e4.png | New Channels |
-| International-Playlist.m3u | Sony Channel (Brazil) (720p) | sony-channel-brazil-61a7ee5a9a86caa329e4.png | New Channels |
-| International-Playlist.m3u | Sony Channel (Mexico) (720p) | sony-channel-mexico-61a7ee5a9a86caa329e4.png | New Channels |
-| International-Playlist.m3u | Sony Channel Andes (1080p) | sony-channel-andes-1080p-ed6adfc67d.png | New Channels |
-| International-Playlist.m3u | Star Movies Middle East (720p) | star-movies-middle-east-365e6bc34ae927c48567.png | New Channels |
-| International-Playlist.m3u | Starz (1080p) | starz-2268f0524a32f16013ac.png | New Channels |
-| International-Playlist.m3u | Starz Edge (480p) | starz-edge-ee6f90634f6e60eccbd4.png | New Channels |
-| International-Playlist.m3u | Starz Encore (1080p) | starz-encore-012150dbf9ce2aec3832.png | New Channels |
-| International-Playlist.m3u | Sundance TV (1080p) [Not 24/7] | sundance-tv-1080p-not-24-7-218eb5ff1f2b68bc9c2e.png | New Channels |
-| International-Playlist.m3u | TCM (Spain) (1080p) | tcm-spain-c0aec7177da27944288d.png | New Channels |
-| International-Playlist.m3u | TCM Cinema (720p) | tcm-cinema-db55a418d641b847b4f1.png | New Channels |
-| International-Playlist.m3u | TCM Middle East (1080p) | tcm-middle-east-07f82920ace821835ec2.png | New Channels |
-| International-Playlist.m3u | The Movie Channel (720p) | the-movie-channel-7b8a1438f00e8bde779b.png | New Channels |
-| International-Playlist.m3u | Tribeca Channel (1080p) [Geo-blocked] | tribeca-channel-1080p-geo-blocked-db11cc4ccbf843942e8d.png | New Channels |
-| International-Playlist.m3u | TV4 Film (720p) | tv4-film-c4e6ad842618015189ca.png | New Channels |
-| International-Playlist.m3u | V Film Hits (1080p) | v-film-hits-3c077654fa73bb62d2c2.png | New Channels |
-| International-Playlist.m3u | V Film Premiere (540p) | v-film-premiere-6e52e2ddd738a11f882e.png | New Channels |
-| International-Playlist.m3u | Cinemax Asia [ ] | cinemax-asia-hd-1080p.png | New Backups |
 
 ## Policy
 
