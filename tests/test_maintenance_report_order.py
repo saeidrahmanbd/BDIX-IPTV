@@ -402,6 +402,15 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         )
 
 
+    def test_maintenance_pushes_obey_daily_guard_instead_of_commit_message_marker(self):
+        workflow = WORKFLOW.read_text(encoding="utf-8")
+        maintain = workflow.split("\n  maintain:\n", 1)[1].split("\n  # Report/dashboard recovery", 1)[0]
+        condition = next(line.strip() for line in maintain.splitlines() if line.strip().startswith("if:"))
+        self.assertIn("needs.daily_guard.outputs.should_run == 'true'", condition)
+        self.assertNotIn("github.event_name == 'push' && startsWith", condition)
+        self.assertIn("github.actor == 'github-actions[bot]'", condition)
+        self.assertIn("startsWith(github.event.head_commit.message, 'Run IPTV playlist maintenance')", condition)
+
     def test_maintenance_retries_concurrent_main_pushes_safely(self):
         workflow = WORKFLOW.read_text(encoding="utf-8")
         run = workflow[workflow.index("- name: Run maintenance"):workflow.index("- name: Publish fresh dashboard diagnostics")]
