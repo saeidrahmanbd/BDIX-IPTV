@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-12-21T09:04:44+00:00**
+Generated: **2026-12-21T09:21:07+00:00**
 Stream URL inventory SHA-256: **111aecace693021771152287e5a876ed4d4cbeb7c02504f8bef5d1d234c789e7**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **1608**
-- Reachable: **1451**
-- Failed this check: **157**
+- Reachable: **1448**
+- Failed this check: **160**
 - Persistent failures (3+ consecutive): **92**
-- Intermittent failures: **66**
+- Intermittent failures: **69**
 - Primary tested: **982**
 - Backup tested: **483**
 - Review-queue entries tested: **143**
@@ -23,8 +23,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Only HTTP 404 and 410 count as definitive failures; all other HTTP statuses and network/authentication errors are inconclusive.
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
-- HTTP 404/410 (definitive): **115**
-- Inconclusive HTTP/network failure: **42**
+- HTTP 404/410 (definitive): **117**
+- Inconclusive HTTP/network failure: **43**
 
 ## Persistent Failures
 
@@ -129,6 +129,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **9X Jhakaas** — Backup — streak 0 days — HTTP 504
 - **9XM** — Backup — streak 0 days — HTTP 502
 - **9XM** — Backup — streak 0 days — HTTP 502
+- **ATN Bangla UK** — Backup — streak 0 days — HTTP 500
 - **Aakaash Aath** — Backup — streak 0 days — HTTP 403
 - **All Time Movies** — Backup — streak 0 days — HTTP 404
 - **Amrita TV** — Backup — streak 0 days — HTTP 403
@@ -154,6 +155,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Sangeet Marathi** — Backup — streak 0 days — HTTP 403
 - **Shanson TV** — Backup — streak 0 days — HTTP 403
 - **Shubh Cinema TV** — Backup — streak 0 days — HTTP 403
+- **Suriyan TV** — Backup — streak 0 days — HTTP 503
 - **The Q India** — Backup — streak 0 days — HTTP 404
 - **BTV Chattogram** — Bangladesh — streak 0 days — HTTP 404
 - **Travel XP Bangla** — Documentaries — streak 0 days — 200
@@ -174,10 +176,9 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **9X Jhakaas** — Indian Music — streak 0 days — HTTP 502
 - **9X Tashan** — Indian Music — streak 0 days — HTTP 502
 - **Andy Haryana** — Indian Music — streak 0 days — HTTP 403
-- **Music Box Sexy** — International — streak 0 days — Timeout
 - **Teleritmo** — International — streak 0 days — HTTP 403
 - **Sindh TV** — Pakistani — streak 3 days — HTTP 404
-- **Al Sunnah Al Nabawiyah** — Religious — streak 0 days — HTTP 500
+- **Huda TV** — Religious — streak 0 days — HTTP 500
 - **Madani Channel Bangla** — Religious — streak 0 days — HTTP 403
 - **8XM** — Review — streak 22 days — HTTP 404
 - **9X Jalwa** — Review — streak 0 days — HTTP 404
@@ -263,7 +264,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **PTV Sports** — Review — streak 4 days — HTTP 404
 - **PTV Sports** — Review — streak 8 days — HTTP 404
 - **PTV Sports** — Review — streak 8 days — HTTP 404
-- **Paramount Network** — Review — streak 0 days — Timeout
+- **Paramount Network** — Review — streak 0 days — HTTP 404
 - **RTV** — Review — streak 4 days — HTTP 404
 - **RTV** — Review — streak 13 days — HTTP 404
 - **Real Madrid TV** — Review — streak 11 days — HTTP 404
@@ -280,6 +281,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Zee Bangla** — Review — streak 13 days — HTTP 404
 - **Zee Bangla** — Review — streak 23 days — HTTP 404
 - **beIN SPORTS** — Review — streak 13 days — HTTP 404
+- **M Sports** — Sports — streak 0 days — Timeout
+- **Sony Sports Ten 3** — Sports — streak 0 days — HTTP 404
 
 ## Near-Duplicate URL Families
 

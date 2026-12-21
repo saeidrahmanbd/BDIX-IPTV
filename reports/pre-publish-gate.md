@@ -1,14 +1,14 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-21T09:03:57+00:00**
-Source playlist SHA-256: **c0b653fdab9f8956481f90fa6ec524cd6b579d96316300bcd6a4a6034148bf88**
+Generated: **2026-12-21T09:20:19+00:00**
+Source playlist SHA-256: **618f4ff025ea94c11ac5b69576c63a14a3d232cc50b7673c0b9ccf4436eb5320**
 
 Status: **PASS**
 
 - Current entries: **1608**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
-- Primary streams intentionally removed by known-bad or Indian genre policy: **1**
+- Primary streams intentionally removed by known-bad or Indian genre policy: **0**
 - Primary streams quarantined: **0**
 - Review entries reclassified: **0**
 - Review entries promoted: **0**
@@ -25,18 +25,18 @@ Status: **PASS**
 - Numbered review entries: **0**
 - Same-ID metadata name conflicts: **1**
 - Orphan Backup entries: **2**
-- Active rows with incomplete required metadata: **2**
+- Active rows with incomplete required metadata: **1**
 - tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **16**
 - Raw resolution/geoblock name tags: **0**
-- Missing logos in active groups: **1**
+- Missing logos in active groups: **0**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
-- Entries removed this run: **2**
-- Entries modified this run: **6**
+- Entries removed this run: **0**
+- Entries modified this run: **0**
 
 ## Protected-queue policy
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
@@ -58,10 +58,9 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 ## Warnings / Manual Review
 
 - orphan Backup entries awaiting owner review: 2
-- active entries with incomplete identity/country/logo metadata: 2
+- active entries with incomplete identity/country/logo metadata: 1
 - entries missing tvg-language: 16
 - same-ID metadata name conflicts: 1
-- missing logos: 1
 
 ## Review-queue logo gaps
 
