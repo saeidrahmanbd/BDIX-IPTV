@@ -341,6 +341,11 @@ def validate_metadata_preservation(before_text, after_text, removed_urls):
         new_attrs = attrs(new_block[0])
         old_attrs.pop("group-title", None)
         new_attrs.pop("group-title", None)
+        # Internal queue provenance is a transient control marker, not channel
+        # metadata. It is consumed by the organizer and must not weaken checks
+        # for any user-facing metadata or logo attribute.
+        old_attrs.pop("x-original-group", None)
+        new_attrs.pop("x-original-group", None)
         if old_attrs != new_attrs:
             raise ValueError(f"Health automation changed channel metadata/logo for {name_of(old_block[0])!r}")
         old_payload = [line.strip() for line in old_block[1:] if line.strip()]
@@ -405,13 +410,20 @@ def render_playlist(preamble, blocks):
     if REVIEW not in registry:
         pos = next((i for i, g in enumerate(registry) if g == "Backup"), len(registry))
         registry.insert(pos, REVIEW)
-    # Legacy queues are preserved as Review holds until a full policy-aware
-    # reorganization pass can classify them. Health automation must never promote.
+    # Keep queue provenance through the health pass. The full policy-aware
+    # organizer runs immediately afterwards and needs the original queue class
+    # to distinguish first-time candidates from alternate streams.
     legacy_queues = {"new channels", "new backups", "new backup"}
-    registry = [g for g in registry if str(g).strip().casefold() not in legacy_queues]
     for block in blocks:
-        if group_of(block[0]).strip().casefold() in legacy_queues:
+        source_group = group_of(block[0]).strip()
+        if source_group.casefold() in legacy_queues:
+            marker = re.compile(r'(\bx-original-group=")[^"]*(")')
+            if marker.search(block[0]):
+                block[0] = marker.sub(lambda m: m.group(1) + source_group + m.group(2), block[0], count=1)
+            else:
+                block[0] = re.sub(r"^(#EXTINF:\S+)", lambda m: m.group(1) + f' x-original-group="{source_group}"', block[0], count=1)
             block[0] = set_group(block[0], REVIEW)
+    registry = [g for g in registry if str(g).strip().casefold() not in legacy_queues]
     # Preserve the permanent International registry exactly. Newly materialized
     # country groups are appended after the complete baseline.
     present_groups = {group_of(block[0]) for block in blocks if group_of(block[0])}

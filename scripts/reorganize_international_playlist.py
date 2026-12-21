@@ -438,7 +438,7 @@ def classify(a, name, group, country, promote_backup=False):
 
 def set_extinf(block, name, group, country, content_kind, keep_logo, is_queue=False):
     left, _ = split_info(block[0])
-    for key in ("group-title", "tvg-name", "tvg-logo", "tvg-content", "tvg-country", "tvg-chno", "http-user-agent", "http-referrer"):
+    for key in ("group-title", "tvg-name", "tvg-logo", "tvg-content", "tvg-country", "tvg-chno", "http-user-agent", "http-referrer", "x-original-group"):
         left = re.sub(rf'\s+{re.escape(key)}="[^"]*"', "", left)
     fields = [left.rstrip()]
     if isinstance(keep_logo, str) and keep_logo.startswith("logos/"):
@@ -686,7 +686,11 @@ def main():
         if channel_key(name) == "rajdhanitv":
             name = "Rajdhani TV"
         group = a.get("group-title", "").strip()
-        country = country_code(a, group, name)
+        # Health monitoring temporarily moves discovery queues to Review. Recover
+        # their explicit provenance so this full organizer can still apply the
+        # correct primary-vs-alternate migration policy.
+        source_group = (a.get("x-original-group") or group).strip()
+        country = country_code(a, source_group, name)
         url = url_of(block)
         if not url:
             removed["missing stream URL"] += 1
@@ -696,11 +700,11 @@ def main():
             continue
         names_normalized += int(name != str(raw_name or "").strip())
         malformed_options += int(bool(options))
-        target, kind, reason = classify(a, name, group, country)
+        target, kind, reason = classify(a, name, source_group, country)
         if country not in {"BD", "IN", "PK"} and kind in {"Movies", "Music"}:
             # Preserve evidence-backed genre metadata required by foreign policy validation.
             a["tvg-content"] = kind
-        is_protected = group.casefold() in PROTECTED_GROUPS
+        is_protected = source_group.casefold() in PROTECTED_GROUPS
         if reason and is_protected:
             preserved[reason] += 1
             target, kind, reason = "Backup", infer_kind(name, group, a), None
@@ -716,10 +720,10 @@ def main():
                   and not re.match(r"#EXTVLCOPT:http-(?:user-agent|referrer)=", line.strip(), re.I)]
         staged.append({
             "block": block, "a": a, "name": name, "key": channel_key(name),
-            "group": target, "original_group": group, "country": country, "kind": kind, "content_kind": kind,
+            "group": target, "original_group": source_group, "country": country, "kind": kind, "content_kind": kind,
             "url": url, "options": options, "extras": extras, "keep_logo": local_logo_ref,
-            "was_backup": group.casefold() in BACKUP_GROUPS or is_protected,
-            "was_review": group.casefold() == "review",
+            "was_backup": source_group.casefold() in BACKUP_GROUPS or is_protected,
+            "was_review": group.casefold() == "review" and not a.get("x-original-group"),
             "was_protected": is_protected,
             "identity": (a.get("tvg-id") or a.get("channel-id") or channel_key(name)).strip().casefold(),
         })
