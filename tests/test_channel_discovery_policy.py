@@ -823,7 +823,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
     def test_existing_indian_kids_keep_playback_review_assignments(self):
         playlist = (Path(__file__).resolve().parents[1] / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
         expected_primary = ["Disney Channel", "Green Gold TV"]
-        expected_review = ["WOW Kidz Hindi", "WOW Kidz Tamil", "WOW Kidz Telugu"]
+        removed_review = ["WOW Kidz Hindi", "WOW Kidz Tamil", "WOW Kidz Telugu"]
 
         for name in expected_primary:
             with self.subTest(name=name):
@@ -832,20 +832,19 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                     rf'tvg-name="{re.escape(name)}".*group-title="Kids"|group-title="Kids".*tvg-name="{re.escape(name)}"',
                 )
 
-        for name in expected_review:
+        for name in removed_review:
             with self.subTest(name=name):
                 rows = [
                     line for line in playlist.splitlines()
                     if line.startswith("#EXTINF:") and f'tvg-name="{name}"' in line
                 ]
-                self.assertEqual(len(rows), 1)
-                self.assertIn('group-title="Review"', rows[0])
-                self.assertNotRegex(rows[0], r'tvg-chno="')
+                # No verified active feed is currently retained; don't revive a
+                # stale Review row merely to satisfy a historical fixture.
+                self.assertEqual(rows, [])
 
-        # Genre eligibility does not override the playback gate. These remain
-        # eligible Indian kids identities, but their current streams are held
-        # in Review until playback can be verified.
-        for name in expected_primary + expected_review:
+        # Discovery eligibility is independent of whether a verified stream is
+        # currently available in the maintained playlist.
+        for name in expected_primary + removed_review:
             attrs = {"tvg-id": "SampleChannel.in", "tvg-country": "IN", "group-title": "Kids"}
             self.assertIsNone(prohibited_channel(attrs, name))
             self.assertIsNone(prohibited_channel(attrs, name, iptv_discovery=True))
