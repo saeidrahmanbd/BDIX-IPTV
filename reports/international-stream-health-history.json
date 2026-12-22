@@ -12764,13 +12764,13 @@
       "tvg_id": "TraditionalTV.ro@SD",
       "country": "RO",
       "original_group": "Romania",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-22",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-19",
-      "consecutive_inconclusive": 3
+      "last_ok_date": "2026-12-22",
+      "consecutive_inconclusive": 0
     },
     "e5a7f82089392d9e08525e525bd6000c162755613ee7d94f201602555fb9a5b6": {
       "name": "TV AS",
@@ -42729,12 +42729,12 @@
       "tvg_id": "LollywoodHDTV.cd@SD",
       "country": "CD",
       "original_group": "International",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-22",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-19",
+      "last_ok_date": "2026-12-22",
       "consecutive_inconclusive": 0,
       "last_failure_date": "2026-12-22"
     },
@@ -56053,13 +56053,13 @@
       "tvg_id": "BiswaBangla24.us@SD",
       "country": "US",
       "original_group": "United States",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 6,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-22",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-16"
+      "last_ok_date": "2026-12-22"
     },
     "4a7a362134c2d4f5157f8ef33b7afbb6cab814f48cc724211e76797605c61fad": {
       "name": "Brat TV",
