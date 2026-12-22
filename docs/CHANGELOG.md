@@ -9,9 +9,9 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 
 - New channel identities: **0**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- Stream URLs added / removed: **0 / 1**
 - Backup URL updates: **0**
-- Logo reference changes: **1**
+- Logo reference changes: **5**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
@@ -19,17 +19,12 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 ### 2026-12-22 — `International-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **3**
-- Stream URLs added / removed: **0 / 6**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **3769**
+- Logo reference changes: **5**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
-
-Removed channel identities (up to 10):
-- ATV USA
-- MWD Documentary
-- Sindh TV
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
