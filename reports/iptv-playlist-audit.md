@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-22T03:32:26.113565+00:00**
-Source playlist SHA-256: **a8adf3f162e152242542f5cbc2e5c8a62b920b9ac85cb89b7ec6dd85c9fe6d2b**
+Generated: **2026-12-22T03:36:49.354080+00:00**
+Source playlist SHA-256: **9c0c96527e88b5ecf501727f81eefa26c47156267990c347cc55327171739be2**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -18,7 +18,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
-- Logo exceptions requiring repair: **1**
+- Logo exceptions requiring repair: **0**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1590**
@@ -1341,21 +1341,21 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1589**
+- Healthy/local references: **1590**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
 
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
-- **Heritage+** [custom.heritage] — Documentaries — missing — (missing logo reference)
+None.
 
 ## Missing Logos in Discovery Queues
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **1**
+- missing: **0**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

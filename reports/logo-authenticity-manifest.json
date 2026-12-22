@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T03:34:42.053809+00:00",
+  "generated_at_utc": "2026-12-22T03:37:43.684300+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,7 +11,7 @@
     "International-Playlist.m3u": 4179
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "cf6afa9240147ad00e650a2e42a2d8170bb9f02785d65c50d5cf1ebd5f45eefe",
+    "IPTV-Playlist.m3u": "9c0c96527e88b5ecf501727f81eefa26c47156267990c347cc55327171739be2",
     "International-Playlist.m3u": "185f1f0cc218b4fb4b3c5766e4f189def0f295d8142a3afbc909326ffa52adf8"
   },
   "status_counts": {
@@ -8576,7 +8576,7 @@
       "line": 1325,
       "channel_name": "EET TV",
       "tvg_id": "EETTV.in@SD",
-      "channel_id": "",
+      "channel_id": "EETTV.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eet-tv-1080p-not-24-7-4e718d71b59f4efd09f7.png",
       "status": "needs_review",
       "registry_match": "none",
