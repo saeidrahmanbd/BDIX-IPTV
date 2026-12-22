@@ -113,7 +113,7 @@ footer a{color:#d9e7f8}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.playlist-card:hover,.portal-tool:hover,.contact-card:hover{transform:none}}
 
 /* Branded repository artwork and channel showcase */
-.portal-hero{min-height:390px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;background:linear-gradient(90deg,rgba(7,20,42,.96) 0%,rgba(7,27,54,.88) 48%,rgba(7,30,54,.34) 100%),url("../assets/bdix-iptv-hero.webp") center/cover no-repeat}
+.portal-hero{min-height:390px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;background:linear-gradient(90deg,rgba(7,20,42,.96) 0%,rgba(7,27,54,.88) 48%,rgba(7,30,54,.34) 100%),url("assets/hero.svg") center/cover no-repeat}
 .channel-showcase{display:grid;grid-template-columns:minmax(260px,.8fr) minmax(0,1.2fr);align-items:center;gap:28px;margin-top:28px;padding:22px 28px;border:1px solid #dce6ef;border-radius:22px;background:linear-gradient(135deg,#fff 0%,#f1f6fc 100%);box-shadow:0 10px 30px #142d4b0a}
 .showcase-copy h2{margin:0;color:#172a45;font-size:clamp(1.45rem,2.5vw,2rem);line-height:1.2;letter-spacing:-.035em}
 .showcase-copy p{max-width:430px;margin:10px 0 16px;color:#607086}
