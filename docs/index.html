@@ -13,7 +13,8 @@
   <link rel="alternate" hreflang="en" href="https://saeidrahmanbd.github.io/BDIX-IPTV/">
   <link rel="alternate" hreflang="bn" href="https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html">
   <link rel="alternate" hreflang="x-default" href="https://saeidrahmanbd.github.io/BDIX-IPTV/">
-  <link rel="stylesheet" href="home.css?v=20261222-7">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261222-8">
+  <link rel="stylesheet" href="home.css?v=20261222-8">
   <meta name="theme-color" content="#091a33">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BDIX-IPTV">
@@ -183,15 +184,67 @@
 </header>
 
 <main id="main">
+  <section class="hero-banner" aria-label="BDIX-IPTV banner">
+    <img src="../assets/BDIX-IPTV-banner.png" alt="BDIX-IPTV Bangladesh, India and Pakistan IPTV hub featuring live TV, movies, entertainment, documentaries and organized M3U playlists" fetchpriority="high" decoding="async">
+  </section>
   <section class="portal-hero" aria-labelledby="page-title">
     <div class="eyebrow">BANGLADESH · INDIA · PAKISTAN · WORLDWIDE</div>
-    <h1 id="page-title">Bangla TV &amp; Multi-Country IPTV Playlists</h1>
-    <p>Explore curated M3U/M3U8 playlists for Bangla TV, Master Playlist entertainment and sports. Choose a playlist and add its URL to your IPTV player.</p>
+    <h1 id="page-title">Bangla TV &amp; Master Playlist</h1>
+    <p>Explore curated M3U/M3U8 playlists for Bangla TV, multi-country entertainment and sports. Choose a playlist and add its URL to your IPTV player.</p>
     <div class="portal-actions">
       <a class="button primary" href="#playlists">Choose a playlist <span aria-hidden="true">↓</span></a>
       <a class="button portal-secondary" href="playlists.html">How to set up</a>
     </div>
     <div class="portal-meta"><span>M3U / M3U8</span><span>Compatible with popular IPTV players</span><span>Public XMLTV EPG for Master Playlist</span></div>
+  </section>
+
+  <section id="playlists" aria-labelledby="playlist-heading">
+    <div class="section-heading">
+      <div>
+        <span class="section-kicker">PLAYLIST COLLECTIONS</span>
+        <h2 id="playlist-heading">Choose Your IPTV Playlist</h2>
+        <p class="lead">Select a collection, open the M3U file or copy its URL into your IPTV player.</p>
+      </div>
+    </div>
+
+    <div class="playlist-grid">
+      <article class="playlist-card playlist-card-bd">
+        <div class="playlist-card-top">
+          <div class="playlist-icon" aria-hidden="true">🇧🇩 🇮🇳</div>
+          <span class="collection-label label-bd">MAIN COLLECTION</span>
+        </div>
+        <h3>Master Playlist</h3>
+        <button class="file-name file-name-copy" type="button" data-copy-url="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u" aria-label="Copy Master Playlist URL">IPTV-Playlist.m3u</button>
+        <p class="playlist-description">A versatile core collection featuring Bangladesh, India, Pakistan, sports and selected international channels, complemented by religious, kids and documentary categories.</p>
+        <div class="playlist-actions">
+          <a class="button playlist-open" href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u">Open M3U Playlist <span aria-hidden="true">↗</span></a>
+          <button class="copy-button" type="button" data-copy-url="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u">Copy URL</button>
+        </div>
+        <div class="url-display">
+          <span class="url-label">DIRECT PLAYLIST URL</span>
+          <code>raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u</code>
+        </div>
+      </article>
+
+      <article class="playlist-card playlist-card-global">
+        <div class="playlist-card-top">
+          <div class="playlist-icon" aria-hidden="true">🌍</div>
+          <span class="collection-label label-global">INTERNATIONAL</span>
+        </div>
+        <h3>International IPTV</h3>
+        <button class="file-name file-name-copy" type="button" data-copy-url="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u" aria-label="Copy International Playlist URL">International-Playlist.m3u</button>
+        <p class="playlist-description">An expanded worldwide IPTV collection featuring eligible channels organized into country-based categories, with an Adult category exclusive to this playlist. Country and genre rules guide channel selection.</p>
+        <div class="playlist-actions">
+          <a class="button playlist-open" href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u">Open M3U Playlist <span aria-hidden="true">↗</span></a>
+          <button class="copy-button" type="button" data-copy-url="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u">Copy URL</button>
+        </div>
+        <div class="url-display">
+          <span class="url-label">DIRECT PLAYLIST URL</span>
+          <code>raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u</code>
+        </div>
+      </article>
+    </div>
+    <p class="copy-status" aria-live="polite" id="copy-status"></p>
   </section>
 
   <section class="channel-showcase" aria-labelledby="channel-showcase-heading">
@@ -215,7 +268,7 @@
       <article class="channel-group-card">
         <h3>🇮🇳 Indian Bangla</h3>
         <div class="channel-logo-grid">
-          <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aakaash-aath.png" alt="Aakaash Aath channel logo" loading="lazy" decoding="async"></div>
+          <div class="channel-logo channel-logo-dark"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aakaash-aath.png" alt="Aakaash Aath channel logo" loading="lazy" decoding="async"></div>
           <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-bangla.png" alt="DD Bangla channel logo" loading="lazy" decoding="async"></div>
           <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-jalsha.png" alt="Star Jalsha channel logo" loading="lazy" decoding="async"></div>
           <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-bangla.png" alt="Zee Bangla channel logo" loading="lazy" decoding="async"></div>
@@ -249,10 +302,10 @@
         <h3>🇮🇳 Indian Entertainment</h3>
         <div class="channel-logo-grid">
           <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asianet-576p.png" alt="Asianet channel logo" loading="lazy" decoding="async"></div>
-          <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/colors-3cfc323d7c.png" alt="Colors channel logo" loading="lazy" decoding="async"></div>
+          <div class="channel-logo channel-logo-dark"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/colors-3cfc323d7c.png" alt="Colors channel logo" loading="lazy" decoding="async"></div>
           <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-star-plus-166000bdde.png" alt="Star Plus channel logo" loading="lazy" decoding="async"></div>
           <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-zee-tv-b659c984ad.png" alt="Zee TV channel logo" loading="lazy" decoding="async"></div>
-          <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv.png" alt="&TV channel logo" loading="lazy" decoding="async"></div>
+          <div class="channel-logo channel-logo-dark"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv.png" alt="&TV channel logo" loading="lazy" decoding="async"></div>
           <a class="channel-more" href="playlists.html" aria-label="Browse Indian Entertainment and 166 more channels"><strong>+166</strong><span>more channels</span></a>
         </div>
       </article>
@@ -285,7 +338,7 @@
           <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-movies-563051ab.png" alt="Sony Movies channel logo" loading="lazy" decoding="async"></div>
           <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-urban.png" alt="Trace Urban channel logo" loading="lazy" decoding="async"></div>
           <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/1mus.png" alt="1Mus channel logo" loading="lazy" decoding="async"></div>
-          <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/24-hour-free-movies-720p-2a4fdea7cd.png" alt="24 Hour Free Movies channel logo" loading="lazy" decoding="async"></div>
+          <div class="channel-logo channel-logo-dark"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/24-hour-free-movies-720p-2a4fdea7cd.png" alt="24 Hour Free Movies channel logo" loading="lazy" decoding="async"></div>
           <a class="channel-more" href="playlists.html" aria-label="Browse International and 152 more channels"><strong>+152</strong><span>more channels</span></a>
         </div>
       </article>
@@ -306,7 +359,7 @@
           <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-channel-india.png" alt="Disney Channel channel logo" loading="lazy" decoding="async"></div>
           <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disney-jr.png" alt="Disney Jr channel logo" loading="lazy" decoding="async"></div>
           <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/green-gold-tv.png" alt="Green Gold TV channel logo" loading="lazy" decoding="async"></div>
-          <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/adn-tv.png" alt="ADN TV+ channel logo" loading="lazy" decoding="async"></div>
+          <div class="channel-logo channel-logo-dark"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/adn-tv.png" alt="ADN TV+ channel logo" loading="lazy" decoding="async"></div>
           <div class="channel-logo"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/afarin-tv.png" alt="Afarin TV channel logo" loading="lazy" decoding="async"></div>
           <a class="channel-more" href="playlists.html" aria-label="Browse Kids and 54 more channels"><strong>+54</strong><span>more channels</span></a>
         </div>
@@ -324,55 +377,6 @@
       </article>
     </div>
     <a class="showcase-all" href="playlists.html">Browse all channel groups <span aria-hidden="true">↗</span></a>
-  </section>
-
-  <section id="playlists" aria-labelledby="playlist-heading">
-    <div class="section-heading">
-      <div>
-        <span class="section-kicker">PLAYLIST COLLECTIONS</span>
-        <h2 id="playlist-heading">Choose Your IPTV Playlist</h2>
-        <p class="lead">Select a collection, open the M3U file or copy its URL into your IPTV player.</p>
-      </div>
-    </div>
-
-    <div class="playlist-grid">
-      <article class="playlist-card playlist-card-bd">
-        <div class="playlist-card-top">
-          <div class="playlist-icon" aria-hidden="true">🇧🇩 🇮🇳</div>
-          <span class="collection-label label-bd">MAIN COLLECTION</span>
-        </div>
-        <h3>Multi-Country IPTV</h3>
-        <button class="file-name file-name-copy" type="button" data-copy-url="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u" aria-label="Copy Master Playlist URL">IPTV-Playlist.m3u</button>
-        <p class="playlist-description">A versatile core collection featuring Bangladesh, India, Pakistan, sports and selected international channels, complemented by religious, kids and documentary categories.</p>
-        <div class="playlist-actions">
-          <a class="button playlist-open" href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u">Open M3U Playlist <span aria-hidden="true">↗</span></a>
-          <button class="copy-button" type="button" data-copy-url="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u">Copy URL</button>
-        </div>
-        <div class="url-display">
-          <span class="url-label">DIRECT PLAYLIST URL</span>
-          <code>raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u</code>
-        </div>
-      </article>
-
-      <article class="playlist-card playlist-card-global">
-        <div class="playlist-card-top">
-          <div class="playlist-icon" aria-hidden="true">🌍</div>
-          <span class="collection-label label-global">INTERNATIONAL</span>
-        </div>
-        <h3>International IPTV</h3>
-        <button class="file-name file-name-copy" type="button" data-copy-url="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u" aria-label="Copy International Playlist URL">International-Playlist.m3u</button>
-        <p class="playlist-description">An expanded worldwide IPTV collection featuring eligible channels organized into country-based categories, with an Adult category exclusive to this playlist. Country and genre rules guide channel selection.</p>
-        <div class="playlist-actions">
-          <a class="button playlist-open" href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u">Open M3U Playlist <span aria-hidden="true">↗</span></a>
-          <button class="copy-button" type="button" data-copy-url="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u">Copy URL</button>
-        </div>
-        <div class="url-display">
-          <span class="url-label">DIRECT PLAYLIST URL</span>
-          <code>raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u</code>
-        </div>
-      </article>
-    </div>
-    <p class="copy-status" aria-live="polite" id="copy-status"></p>
   </section>
 
   <section class="portal-tools" aria-label="Explore BDIX-IPTV resources">
