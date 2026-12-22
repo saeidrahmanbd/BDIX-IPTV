@@ -84,7 +84,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/g-tv.png" alt="G TV channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/somoy-tv.png" alt="Somoy TV channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asian-tv.png" alt="Asian TV channel logo" width="104"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+60</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+61</strong><br>more channels</td>
 </tr></table>
 </div>
 
@@ -94,10 +94,10 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <table><tr>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-bangla.png" alt="DD Bangla channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-jalsha.png" alt="Star Jalsha channel logo" width="104"></td>
+<td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-bangla.png" alt="Zee Bangla channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" alt="Amar Bangla channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla-digital.png" alt="Amar Bangla Digital channel logo" width="104"></td>
-<td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b-prime-bangla.png" alt="B Prime Bangla channel logo" width="104"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+28</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+29</strong><br>more channels</td>
 </tr></table>
 </div>
 
@@ -123,7 +123,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mastiii.png" alt="Mastiii channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/music-india.png" alt="Music India channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" alt="Zoom channel logo" width="104"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+61</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+67</strong><br>more channels</td>
 </tr></table>
 </div>
 
@@ -136,7 +136,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-star-plus-166000bdde.png" alt="Star Plus channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/repaired-zee-tv-b659c984ad.png" alt="Zee TV channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tv.png" alt="&TV channel logo" width="104"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+167</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+170</strong><br>more channels</td>
 </tr></table>
 </div>
 
@@ -149,7 +149,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ktn-tv-811221a8174dfa2fb737.png" alt="KTN TV channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hum-tv.png" alt="Hum TV channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/8xm.png" alt="8XM channel logo" width="104"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+10</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+11</strong><br>more channels</td>
 </tr></table>
 </div>
 
