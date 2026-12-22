@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-12-22T03:10:38+00:00**
+Generated: **2026-12-22T03:25:04+00:00**
 IPTV-Playlist.m3u SHA-256: **7244a58301a970fc21929556b77fd57fc4bb183c686e751330265fd672fa346c**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1590 |
-| Reachable | 1398 |
-| Failed this check | 192 |
+| Reachable | 1408 |
+| Failed this check | 182 |
 | Persistent failures (3+ consecutive) | 93 |
 
 ### Persistent failures
@@ -50,7 +50,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Bangla Vision** — Review — consecutive failed days: **14** — HTTP 404
 - **Bijoy TV** — Review — consecutive failed days: **14** — HTTP 404
 - **Bijoy TV** — Review — consecutive failed days: **5** — HTTP 404
-- **Biswa Bangla 24** — Review — consecutive failed days: **6** — HTTP 500
+- **Biswa Bangla 24** — Review — consecutive failed days: **6** — HTTP 404
 - **Boishakhi TV** — Review — consecutive failed days: **14** — HTTP 404
 - **Boishakhi TV** — Review — consecutive failed days: **14** — HTTP 404
 - **Bollywood** — Review — consecutive failed days: **22** — HTTP 404
