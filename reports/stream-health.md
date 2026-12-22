@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-12-22T01:34:25+00:00**
+Generated: **2026-12-22T03:03:42+00:00**
 Stream URL inventory SHA-256: **de2f76c83f924b15a676f29ada7344c25752180e3e6319cc10fea38203908b6f**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **1590**
-- Reachable: **1405**
-- Failed this check: **185**
+- Reachable: **1404**
+- Failed this check: **186**
 - Persistent failures (3+ consecutive): **93**
-- Intermittent failures: **92**
+- Intermittent failures: **93**
 - Primary tested: **970**
 - Backup tested: **469**
 - Review-queue entries tested: **151**
@@ -23,8 +23,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Only HTTP 404 and 410 count as definitive failures; all other HTTP statuses and network/authentication errors are inconclusive.
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
-- HTTP 404/410 (definitive): **129**
-- Inconclusive HTTP/network failure: **56**
+- HTTP 404/410 (definitive): **127**
+- Inconclusive HTTP/network failure: **59**
 
 ## Persistent Failures
 
@@ -137,27 +137,25 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Kerala Vision** — Backup — streak 0 days — HTTP 403
 - **Mazhavil Manorama** — Backup — streak 0 days — HTTP 403
 - **Mazhavil Manorama** — Backup — streak 0 days — HTTP 403
+- **Medina Live** — Backup — streak 0 days — HTTP 500
 - **Mi Musica Salsa** — Backup — streak 0 days — Timeout
 - **Punjabi TV** — Backup — streak 0 days — HTTP 403
 - **Raj Musix Telugu** — Backup — streak 0 days — HTTP 403
 - **Sangeet Marathi** — Backup — streak 0 days — HTTP 403
-- **Shanson TV** — Backup — streak 0 days — HTTP 403
 - **Shubh Cinema TV** — Backup — streak 0 days — HTTP 403
 - **Zee TV** — Backup — streak 1 days — HTTP 404
-- **Zoom** — Backup — streak 0 days — HTTP 404
 - **beIN SPORTS 3** — Backup — streak 0 days — Connection
 - **beIN SPORTS 6** — Backup — streak 0 days — Connection
-- **ATN Bangla UK** — Bangladesh — streak 0 days — HTTP 500
 - **Banglar Kontho 24** — Bangladesh — streak 1 days — HTTP 404
-- **Channel S UK** — Bangladesh — streak 0 days — HTTP 500
 - **Love Nature** — Documentaries — streak 0 days — TLS
 - **Asianet Middle East** — Indian Entertainment — streak 0 days — HTTP 403
 - **C Malayalam TV** — Indian Entertainment — streak 1 days — HTTP 404
 - **Fakt Marathi** — Indian Entertainment — streak 0 days — HTTP 403
 - **Kairali Arabia** — Indian Entertainment — streak 0 days — HTTP 403
-- **Malappuram Cable Vision** — Indian Entertainment — streak 1 days — HTTP 404
+- **NTV Malayalam** — Indian Entertainment — streak 0 days — Connection
 - **Rang Rangoli** — Indian Entertainment — streak 1 days — HTTP 404
 - **Siri Kannada** — Indian Entertainment — streak 0 days — HTTP 403
+- **Sun Surya** — Indian Entertainment — streak 0 days — HTTP 403
 - **Thanthi One** — Indian Entertainment — streak 0 days — HTTP 403
 - **Vissa TV** — Indian Entertainment — streak 0 days — HTTP 403
 - **Asianet Cinema** — Indian Movies — streak 0 days — Connection
@@ -177,6 +175,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Disney Channel** — Kids — streak 0 days — HTTP 403
 - **Izzah TV** — Religious — streak 1 days — HTTP 404
 - **Madani Channel Bangla** — Religious — streak 0 days — HTTP 403
+- **Makkah Live** — Religious — streak 0 days — HTTP 500
 - **8XM** — Review — streak 23 days — HTTP 404
 - **9X Jalwa** — Review — streak 1 days — HTTP 404
 - **9X Jalwa** — Review — streak 0 days — HTTP 502
@@ -305,7 +304,9 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **ESPN** — Sports — streak 0 days — HTTP 403
 - **ESPN 7** — Sports — streak 0 days — HTTP 403
 - **KTV Sport** — Sports — streak 0 days — HTTP 403
-- **Sportivnyy** — Sports — streak 0 days — HTTP 503
+- **MRTV Sports** — Sports — streak 0 days — Timeout
+- **ON Sports+** — Sports — streak 0 days — 200
+- **RightNow TV** — Sports — streak 0 days — Connection
 - **TIGO SPORTS** — Sports — streak 1 days — HTTP 404
 - **TNT Sports Premium** — Sports — streak 0 days — HTTP 403
 - **Win+ Futbol** — Sports — streak 0 days — Timeout
