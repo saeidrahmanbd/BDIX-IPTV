@@ -4,7 +4,6 @@ Bangladesh,ATN Bangla UK,ATNBanglaUK.uk,ATNBanglaUK.uk@SD,iptv-org/epg (targeted
 Bangladesh,Ananda TV,AnandaTV.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Asian TV,AsianTV.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Ayna TV,AynaTV.bd@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-Bangladesh,BTV Chattogram,BTVChattogram.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,BTV National,BTVNational.bd,BTVNational.bd,https://migrate.btvlive.gov.bd/channel/BTV,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,BTV News,BTVNews.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Bangladesh,Bangla TV,BanglaTV.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -505,7 +504,6 @@ International,Cumbia Mix,CumbiaMix.ar@HD,,,NO_GUIDE_HIT,Auto-maintained; verify 
 International,DBM TV,DBMTV.fr@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,DW News,DWNews.de,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Dance TV,DanceTV.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,Euro Indie Music Chart TV,custom.euroindiemusiccharttv,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,FILMBOX+ Emotion Bulgaria,FILMBOXPlusEmotion.pl,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,FILMBOX+ Festival,FILMBOXPlusFestival.pl,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,FON Music,FONMusic.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -536,7 +534,6 @@ International,Impact TV Dance,ImpactTVDance.ro@SD,,,NO_GUIDE_HIT,Auto-maintained
 International,Impact TV Manele,ImpactTVManele.ro@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Kiss Kiss Italia TV,ATV,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Kiss TV,KissTV.ro@SD,KissTV.ro | Kiss.TV.ro,https://iptv-epg.org/files/epg-ro.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,Latin Zone TV,custom.latinzonetv,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,M1,M1.ua@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,M2,M2.ua@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,M20 Music,M20Music.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -564,7 +561,6 @@ International,Music Box Hits,MusicBoxHits.cz@SD,Music.Box.Hits.cz,https://epgsha
 International,Music Box Sexy,MusicBoxSexy.cz@SD,Music.Box.Sexy.cz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Music Information Channel,MusicInformationChannel.id@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Music Reload,custom.musicreload,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,Music TV Granada,MusicTVGranada.es@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Music Time,custom.musictime,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Muz TV Uzbekistan,MuzTVUzbekistan.uz@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Muz-TV,MuzTV.ru@SD,MuzTV.ru@SD,iptv-org/epg (targeted build-time guide),MAPPED,Auto-maintained; verify ambiguous/name matches manually.
@@ -642,7 +638,6 @@ International,V Classic TV,VClassicTV.cl@SD,,,NO_GUIDE_HIT,Auto-maintained; veri
 International,V2 Beat,custom.v2beat,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,VIVA Russia,custom.vivarussia,Viva.Russia.cz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,VM Latino,VMLatino.cr@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,Vantage Music,VantageMusic.ee@HD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Vevo 70s & 80s,Vevo70s80s.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Vevo 90s & 00s,Vevo90s00s.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Vevo Hip Hop & R&B,GBBD2300001C0,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -659,7 +654,6 @@ International,XITE Hits UK,XITEHits.nl@UK,XITEHits.nl@UK,iptv-org/epg (targeted 
 International,ZICO TV,ZICOTV.rs@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Ócko,Ocko.cz,Ocko.cz@SD,,MAPPED_NOT_CURRENTLY_FOUND,Auto-maintained; verify ambiguous/name matches manually.
 International,Матур ТВ,custom.maturtv,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,Музыка 1 International,Muzyka1.ru@International,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Музыка Кино International,MuzykaKino.ru@International,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Первый Музыкальный RU BY,RUBY.intl,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Первый Музыкальный Канал Россия,custom.firstmusicchannelruhd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -761,7 +755,6 @@ Religious,Eslah TV,EslahTV.af,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/n
 Religious,FGN Channel,FGNChannel.in,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Religious,Hadi TV 1,HadiTV1.pk,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Religious,Huda TV,HudaTV.eg,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-Religious,Hyder TV,HyderTV.ca@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Religious,Iqra Bangla,IqraBangla.uk,IQRABANGLA.uk | IQRA.BANGLA.uk,https://iptv-epg.org/files/epg-gb.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 Religious,Iqraa TV,IqraaTV,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Religious,Islam Channel Bangla,custom.islamchannelbangla,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -773,7 +766,6 @@ Religious,Madani TV,MadaniTV.sa,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous
 Religious,Makkah Live,MakkahLive.sa,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Religious,Makkah TV,MakkahTV.sa,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Religious,Medina Live,MedinaLive.bd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-Religious,Muslim Network TV,MuslimNetworkTV.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Religious,Noor TV UK,NoorTV.uk,NoorTV.uk,https://iptv-epg.org/files/epg-gb.xml.gz | https://www.open-epg.com/files/unitedkingdom.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 Religious,Paighan TV,PaighanTV.pk@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Religious,Peace TV Bangla,PeaceTVBangla.ae,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -868,7 +860,6 @@ Sports,MTRSPT1,custom.mtrspt,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/na
 Sports,MVMT Culture,MVMT Culture,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Sports,MadeinBO TV,MadeinBOTV.it@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 Sports,Major League Cricket,major.league.cricket.com,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-Sports,Match! Premier,MatchPremier.ru@SD,MatchPremier.ru@SD,iptv-org/epg (targeted build-time guide),MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 Sports,Max Sport 2,custom.maxsport2,MAX.Sport.2.bg,https://m3u-edit.com/epg-source.php?file=BG1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 Sports,Max Sport 3,custom.maxsport3,MAX.Sport.3.bg,https://m3u-edit.com/epg-source.php?file=BG1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 Sports,Max Sport 4,custom.maxsport4,MAX.Sport.4.bg,https://m3u-edit.com/epg-source.php?file=BG1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
