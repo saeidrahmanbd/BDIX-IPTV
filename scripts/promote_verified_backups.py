@@ -12,7 +12,12 @@ import sys
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-from restore_protected_review import authorized_backup_migration_target
+try:
+    # Support both direct script execution (scripts/ on sys.path) and package imports
+    # used by the maintenance regression suite (scripts.promote_verified_backups).
+    from .restore_protected_review import authorized_backup_migration_target
+except ImportError:  # pragma: no cover - exercised by direct workflow invocation
+    from restore_protected_review import authorized_backup_migration_target
 
 PLAYLIST = Path("IPTV-Playlist.m3u")
 ATTR = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
