@@ -8,24 +8,24 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 ### 2026-12-22 — `IPTV-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **25**
-- Stream URLs added / removed: **0 / 26**
+- Channel identities removed: **34**
+- Stream URLs added / removed: **0 / 35**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Removed channel identities (up to 10):
-- BTV HD
-- News 21 Bangla
-- Amar Bangla Ind
-- Drive In Movie Channel
-- Rana Cable Music
-- Steelbird Music
-- Totalmusic 2000s
-- BSTV
-- beIN SPORTS XTRA en Español
-- Eliminatorias CONCACAF
+- CBN TV USA
+- Cinemax 2
+- Cinemax East
+- Cinemax MoreMax
+- Cinemax West
+- DBM TV
+- EET TV
+- HBO
+- HBO Sur 2
+- HBO+ Latin America
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-22 — `International-Playlist.m3u`
