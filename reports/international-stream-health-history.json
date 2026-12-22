@@ -43841,10 +43841,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-22",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-21",
-      "consecutive_inconclusive": 1
+      "last_ok_date": "2026-12-22",
+      "consecutive_inconclusive": 0
     },
     "1d3be039162899a8667612f78ee5127be8269b799a0f96647eae7433ebea7f6c": {
       "name": "Meridiano TV",
@@ -58200,11 +58200,11 @@
       "original_group": "Backup",
       "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 1,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-22",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-21"
+      "last_ok_date": "2026-12-22"
     },
     "8979bcc4642dcd985cda302790f89bdaa9ac560b332f32347a17495c644bbf91": {
       "name": "ESPN",
