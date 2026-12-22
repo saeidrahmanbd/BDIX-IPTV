@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-22T06:03:01+00:00**
-Source playlist SHA-256: **d754c62789b28b2ac58cd692b13c660e7c70eef336da094701e82af1be9206fd**
+Generated: **2026-12-22T06:40:07+00:00**
+Source playlist SHA-256: **96f7562f66b058d117e9f45a50ccfedbaa83d2523141ac82cc4263008a9da8d5**
 
 Status: **PASS**
 
-- Current entries: **1597**
+- Current entries: **1536**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -21,10 +21,10 @@ Status: **PASS**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
 - Permanently banned channel entries across all IPTV groups: **0**
 - Primary entries missing channel numbers: **0**
-- Primary channel-number sequence issues (non-blocking; existing row order is protected): **41**
+- Primary channel-number sequence issues (non-blocking; existing row order is protected): **43**
 - Numbered review entries: **0**
-- Same-ID metadata name conflicts: **1**
-- Orphan Backup entries: **0**
+- Same-ID metadata name conflicts: **2**
+- Orphan Backup entries: **2**
 - Active rows with incomplete required metadata: **0**
 - tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **0**
@@ -42,7 +42,7 @@ Status: **PASS**
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
 
 ## Channel-Number Sequence Review
-Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **41**.
+Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **43**.
 
 ## Blocking Reasons
 No hard safety blockers detected.
@@ -57,8 +57,8 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- same-ID metadata name conflicts: 1
-- New queue candidates pending owner review: 6
+- orphan Backup entries awaiting owner review: 2
+- same-ID metadata name conflicts: 2
 
 ## Review-queue logo gaps
 
@@ -68,6 +68,7 @@ None.
 
 ## Metadata conflicts
 
+- **espn2.us@hd** — ESPN 2 [Sports]; ESPN2 [Backup]
 - **zeebangla.in@hd** — Zee Bangla HD [Indian Bangla]; Zee Bangla [Backup]; Zee Bangla [Backup]
 
 ## Raw name tags
@@ -76,12 +77,7 @@ None.
 
 ## Queue validation
 
-- PTV Sports has provisional/unverified queue country PK
-- SportOutdoor tv has provisional/unverified queue country IT
-- Thikana TV has provisional/unverified queue country US
-- Thikana TV has provisional/unverified queue country US
-- Thikana TV has provisional/unverified queue country US
-- TLC has provisional/unverified queue country US
+Queue country checks completed.
 
 ## Missing local logo files
 

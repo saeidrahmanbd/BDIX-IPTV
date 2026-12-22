@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T06:03:50+00:00",
+  "generated": "2026-12-22T06:40:53+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -115,7 +115,7 @@
     },
     "54": {
       "names": [
-        "tharun movies"
+        "Tharun movies"
       ],
       "ids": [
         "54"
@@ -271,7 +271,7 @@
       ],
       "groups": [
         "Backup",
-        "Indian Entertainment",
+        "Indian Bangla",
         "Review"
       ],
       "streams": 4,
@@ -542,20 +542,6 @@
       ],
       "groups": [
         "Religious"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "amarbangla": {
-      "names": [
-        "Amar Bangla Ind"
-      ],
-      "ids": [
-        "amarbangla.bd"
-      ],
-      "groups": [
-        "Indian Bangla"
       ],
       "streams": 1,
       "primary": 1,
@@ -902,11 +888,12 @@
       ],
       "groups": [
         "Backup",
-        "Indian Movies"
+        "Indian Movies",
+        "Review"
       ],
       "streams": 3,
-      "primary": 1,
-      "backup": 2
+      "primary": 2,
+      "backup": 1
     },
     "asianetmiddleeast": {
       "names": [
@@ -1188,7 +1175,7 @@
       ],
       "groups": [
         "Backup",
-        "Indian Entertainment"
+        "Indian Movies"
       ],
       "streams": 5,
       "primary": 1,
@@ -1321,8 +1308,8 @@
         "Indian Music"
       ],
       "streams": 7,
-      "primary": 2,
-      "backup": 5
+      "primary": 1,
+      "backup": 6
     },
     "banglaplus": {
       "names": [
@@ -1417,12 +1404,12 @@
         "beinsports6.qa"
       ],
       "groups": [
-        "Backup",
+        "Review",
         "Sports"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "beinsports7": {
       "names": [
@@ -1575,7 +1562,7 @@
         "biswabangla24.us@sd"
       ],
       "groups": [
-        "Review"
+        "Bangladesh"
       ],
       "streams": 1,
       "primary": 1,
@@ -1709,34 +1696,6 @@
       "primary": 1,
       "backup": 0
     },
-    "bstv": {
-      "names": [
-        "BSTV"
-      ],
-      "ids": [
-        "bstv.pk"
-      ],
-      "groups": [
-        "Pakistani"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "btv": {
-      "names": [
-        "BTV HD"
-      ],
-      "ids": [
-        "btv.bd"
-      ],
-      "groups": [
-        "Bangladesh"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "btvchattogram": {
       "names": [
         "BTV Chattogram"
@@ -1785,20 +1744,6 @@
       ],
       "ids": [
         "californiamusicchannel.us@sd"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "cbntvusa": {
-      "names": [
-        "CBN TV USA"
-      ],
-      "ids": [
-        "cbntvusa.us"
       ],
       "groups": [
         "International"
@@ -1888,8 +1833,8 @@
       "groups": [
         "Review"
       ],
-      "streams": 2,
-      "primary": 2,
+      "streams": 1,
+      "primary": 1,
       "backup": 0
     },
     "channel24": {
@@ -2006,7 +1951,7 @@
         "channely"
       ],
       "groups": [
-        "Indian Music"
+        "Indian Entertainment"
       ],
       "streams": 1,
       "primary": 1,
@@ -2049,34 +1994,6 @@
       ],
       "groups": [
         "Sports"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "cinemax": {
-      "names": [
-        "Cinemax West"
-      ],
-      "ids": [
-        "cinemax.us@west"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "cinemaxeast": {
-      "names": [
-        "Cinemax East"
-      ],
-      "ids": [
-        "cinemaxeast"
-      ],
-      "groups": [
-        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -2754,12 +2671,12 @@
         "custom.beinsports3"
       ],
       "groups": [
-        "Backup",
+        "Review",
         "Sports"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "custom.beinsports4": {
       "names": [
@@ -2769,7 +2686,7 @@
         "custom.beinsports4"
       ],
       "groups": [
-        "Sports"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -2783,21 +2700,7 @@
         "custom.beinsports5"
       ],
       "groups": [
-        "Sports"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "custom.beinsportsxtraenespanol": {
-      "names": [
-        "beIN SPORTS XTRA en Español"
-      ],
-      "ids": [
-        "custom.beinsportsxtraenespanol"
-      ],
-      "groups": [
-        "Sports"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -2851,34 +2754,6 @@
       ],
       "ids": [
         "custom.cinemarussia"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "custom.cinemax2cz": {
-      "names": [
-        "Cinemax 2"
-      ],
-      "ids": [
-        "custom.cinemax2cz"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "custom.cinemaxmoremax": {
-      "names": [
-        "Cinemax MoreMax"
-      ],
-      "ids": [
-        "custom.cinemaxmoremax"
       ],
       "groups": [
         "International"
@@ -3085,20 +2960,6 @@
       "primary": 1,
       "backup": 0
     },
-    "custom.driveinmoviechannel": {
-      "names": [
-        "Drive In Movie Channel"
-      ],
-      "ids": [
-        "custom.driveinmoviechannel"
-      ],
-      "groups": [
-        "Indian Movies"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "custom.ds9music": {
       "names": [
         "DS9 Music"
@@ -3108,20 +2969,6 @@
       ],
       "groups": [
         "Indian Music"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "custom.eliminatoriasconcacaf": {
-      "names": [
-        "Eliminatorias CONCACAF"
-      ],
-      "ids": [
-        "custom.eliminatoriasconcacaf"
-      ],
-      "groups": [
-        "Sports"
       ],
       "streams": 1,
       "primary": 1,
@@ -3195,12 +3042,12 @@
         "custom.espn7"
       ],
       "groups": [
-        "Backup",
+        "Review",
         "Sports"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "custom.eurosport1": {
       "names": [
@@ -3208,20 +3055,6 @@
       ],
       "ids": [
         "custom.eurosport1"
-      ],
-      "groups": [
-        "Sports"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "custom.eurosport1hungary": {
-      "names": [
-        "Eurosport 1 Hungary"
-      ],
-      "ids": [
-        "custom.eurosport1hungary"
       ],
       "groups": [
         "Sports"
@@ -3311,26 +3144,11 @@
       ],
       "groups": [
         "Backup",
-        "International",
         "Review"
       ],
-      "streams": 3,
-      "primary": 2,
-      "backup": 1
-    },
-    "custom.hbosur2": {
-      "names": [
-        "HBO Sur 2"
-      ],
-      "ids": [
-        "custom.hbosur2"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "custom.heritage": {
       "names": [
@@ -3425,7 +3243,7 @@
         "custom.jtvclassic"
       ],
       "groups": [
-        "Indian Movies"
+        "Indian Bangla"
       ],
       "streams": 1,
       "primary": 1,
@@ -3571,20 +3389,6 @@
       "primary": 1,
       "backup": 0
     },
-    "custom.minimax": {
-      "names": [
-        "Minimax (Hungary)"
-      ],
-      "ids": [
-        "custom.minimax"
-      ],
-      "groups": [
-        "Kids"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "custom.mixhollywood": {
       "names": [
         "Mix Hollywood"
@@ -3711,20 +3515,6 @@
       "primary": 1,
       "backup": 0
     },
-    "custom.nickelodeongermany": {
-      "names": [
-        "Nickelodeon Germany"
-      ],
-      "ids": [
-        "custom.nickelodeongermany"
-      ],
-      "groups": [
-        "Kids"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "custom.nickelodeonlatinamerica": {
       "names": [
         "Nickelodeon Latin America"
@@ -3818,7 +3608,7 @@
         "custom.paramountnetwork"
       ],
       "groups": [
-        "Review"
+        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -3875,20 +3665,6 @@
       ],
       "groups": [
         "Sports"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "custom.ranacablemusic": {
-      "names": [
-        "Rana Cable Music"
-      ],
-      "ids": [
-        "custom.ranacablemusic"
-      ],
-      "groups": [
-        "Indian Music"
       ],
       "streams": 1,
       "primary": 1,
@@ -4119,34 +3895,6 @@
       "primary": 1,
       "backup": 0
     },
-    "custom.sport1hungary": {
-      "names": [
-        "Sport 1 (Hungary)"
-      ],
-      "ids": [
-        "custom.sport1hungary"
-      ],
-      "groups": [
-        "Sports"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "custom.sport2hungary": {
-      "names": [
-        "Sport 2 (Hungary)"
-      ],
-      "ids": [
-        "custom.sport2hungary"
-      ],
-      "groups": [
-        "Sports"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "custom.sport5": {
       "names": [
         "Sport5"
@@ -4337,21 +4085,7 @@
         "custom.tlc"
       ],
       "groups": [
-        "New Channels"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "custom.tntsportspremium": {
-      "names": [
-        "TNT Sports Premium"
-      ],
-      "ids": [
-        "custom.tntsportspremium"
-      ],
-      "groups": [
-        "Sports"
+        "Documentaries"
       ],
       "streams": 1,
       "primary": 1,
@@ -4498,20 +4232,6 @@
       "primary": 1,
       "backup": 1
     },
-    "custom.vevoretro": {
-      "names": [
-        "Vevo Retro"
-      ],
-      "ids": [
-        "custom.vevoretro"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "custom.viasatkinoromania": {
       "names": [
         "Viasat Kino (Romania)"
@@ -4563,20 +4283,6 @@
       ],
       "groups": [
         "Sports"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "custom.xite90sthrowback": {
-      "names": [
-        "XITE 90s Throwback"
-      ],
-      "ids": [
-        "custom.xite90sthrowback"
-      ],
-      "groups": [
-        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -4669,20 +4375,6 @@
       "primary": 3,
       "backup": 0
     },
-    "dbmtv": {
-      "names": [
-        "DBM TV"
-      ],
-      "ids": [
-        "dbmtv.fr@sd"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "ddarunprabha": {
       "names": [
         "DD Arun Prabha"
@@ -4735,12 +4427,12 @@
         "ddbihar.in@sd"
       ],
       "groups": [
-        "Indian Entertainment",
-        "Review"
+        "Backup",
+        "Indian Entertainment"
       ],
       "streams": 2,
-      "primary": 2,
-      "backup": 0
+      "primary": 1,
+      "backup": 1
     },
     "ddchandana": {
       "names": [
@@ -5195,12 +4887,12 @@
         "deshbanglatv.bd@sd"
       ],
       "groups": [
-        "Backup",
-        "Bangladesh"
+        "Bangladesh",
+        "Review"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "deshebideshe": {
       "names": [
@@ -5554,7 +5246,7 @@
       ],
       "groups": [
         "Backup",
-        "Kids",
+        "Bangladesh",
         "Review"
       ],
       "streams": 4,
@@ -5599,20 +5291,6 @@
       ],
       "groups": [
         "Kids"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "eettv": {
-      "names": [
-        "EET TV"
-      ],
-      "ids": [
-        "eettv.in@sd"
-      ],
-      "groups": [
-        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -5870,6 +5548,7 @@
     },
     "espn2": {
       "names": [
+        "ESPN 2",
         "ESPN2"
       ],
       "ids": [
@@ -6620,20 +6299,6 @@
       "primary": 1,
       "backup": 0
     },
-    "golfchannellatinamerica": {
-      "names": [
-        "Golf Channel Latin America"
-      ],
-      "ids": [
-        "golfchannellatinamerica.us@sd"
-      ],
-      "groups": [
-        "Sports"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "grandcinema": {
       "names": [
         "Grand Cinema"
@@ -6865,48 +6530,6 @@
       "primary": 1,
       "backup": 0
     },
-    "hboasia": {
-      "names": [
-        "HBO"
-      ],
-      "ids": [
-        "hboasia.sg@sd"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "hbopluslatinamerica": {
-      "names": [
-        "HBO+ Latin America"
-      ],
-      "ids": [
-        "hbopluslatinamerica.us"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "heartland": {
-      "names": [
-        "Heartland"
-      ],
-      "ids": [
-        "heartland.us@eastern"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "hidost": {
       "names": [
         "Hi Dost!"
@@ -6993,20 +6616,6 @@
       "primary": 1,
       "backup": 0
     },
-    "htv": {
-      "names": [
-        "HTV"
-      ],
-      "ids": [
-        "htv.us@sd"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "hudatv": {
       "names": [
         "Huda TV"
@@ -7060,7 +6669,7 @@
         "hydertv.ca@sd"
       ],
       "groups": [
-        "Review"
+        "Religious"
       ],
       "streams": 1,
       "primary": 1,
@@ -7360,7 +6969,7 @@
         "izzahtv.id@sd"
       ],
       "groups": [
-        "Religious"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -7791,12 +7400,12 @@
         "khushboobangla.in@sd"
       ],
       "groups": [
-        "Indian Bangla",
-        "Review"
+        "Backup",
+        "Indian Bangla"
       ],
       "streams": 2,
-      "primary": 2,
-      "backup": 0
+      "primary": 1,
+      "backup": 1
     },
     "kika": {
       "names": [
@@ -7863,7 +7472,7 @@
         "ktvsport.kw@sd"
       ],
       "groups": [
-        "Sports"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -7919,12 +7528,12 @@
         "lovenature.us"
       ],
       "groups": [
-        "Backup",
-        "Documentaries"
+        "Documentaries",
+        "Review"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "lovetheplanet": {
       "names": [
@@ -8427,20 +8036,6 @@
       "primary": 1,
       "backup": 0
     },
-    "mbcbollywood": {
-      "names": [
-        "MBC"
-      ],
-      "ids": [
-        "mbcbollywood.ae"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "mbctv": {
       "names": [
         "MBC TV"
@@ -8607,7 +8202,7 @@
         "mimusicareggaeton.us@sd"
       ],
       "groups": [
-        "International"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -8621,7 +8216,7 @@
         "mimusicaromantica.us@sd"
       ],
       "groups": [
-        "International"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -8635,12 +8230,12 @@
         "mimusicasalsa.us@sd"
       ],
       "groups": [
-        "Backup",
-        "International"
+        "International",
+        "Review"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "minimax": {
       "names": [
@@ -8975,62 +8570,6 @@
       "primary": 1,
       "backup": 2
     },
-    "musicboxclassic": {
-      "names": [
-        "Music Box Classic"
-      ],
-      "ids": [
-        "musicboxclassic.cz@sd"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "musicboxdance": {
-      "names": [
-        "Music Box Dance"
-      ],
-      "ids": [
-        "musicboxdance.cz@sd"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "musicboxhits": {
-      "names": [
-        "Music Box Hits"
-      ],
-      "ids": [
-        "musicboxhits.cz@sd"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "musicboxsexy": {
-      "names": [
-        "Music Box Sexy"
-      ],
-      "ids": [
-        "musicboxsexy.cz@sd"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "musicindia": {
       "names": [
         "Music India"
@@ -9068,7 +8607,7 @@
         "muslimnetworktv.us"
       ],
       "groups": [
-        "Review"
+        "Religious"
       ],
       "streams": 1,
       "primary": 1,
@@ -9386,23 +8925,9 @@
       "primary": 1,
       "backup": 0
     },
-    "news21bangla": {
-      "names": [
-        "News 21 Bangla"
-      ],
-      "ids": [
-        "news21bangla.bd"
-      ],
-      "groups": [
-        "Bangladesh"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "news21banglatv": {
       "names": [
-        "News 21 Bangla TV"
+        "News 21 Bangla"
       ],
       "ids": [
         "news21banglatv.bd@sd"
@@ -9545,20 +9070,6 @@
       "primary": 1,
       "backup": 0
     },
-    "nijamtv": {
-      "names": [
-        "Nijam TV KB"
-      ],
-      "ids": [
-        "nijamtv.in"
-      ],
-      "groups": [
-        "New Channels"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "nk tv bangla": {
       "names": [
         "NK TV Bangla"
@@ -9593,62 +9104,6 @@
       ],
       "ids": [
         "nost.us@sd"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "now70s": {
-      "names": [
-        "NOW 70s"
-      ],
-      "ids": [
-        "now70s.us"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "now80s": {
-      "names": [
-        "NOW 80s"
-      ],
-      "ids": [
-        "now80s.us"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "now90s": {
-      "names": [
-        "Now 90s"
-      ],
-      "ids": [
-        "now90s.us"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "now90s00s": {
-      "names": [
-        "NOW 90s & 00s"
-      ],
-      "ids": [
-        "now90s00s.uk@poland"
       ],
       "groups": [
         "International"
@@ -9696,7 +9151,6 @@
         "ntv.in"
       ],
       "groups": [
-        "Indian Entertainment",
         "Review"
       ],
       "streams": 4,
@@ -9717,20 +9171,6 @@
       "streams": 2,
       "primary": 1,
       "backup": 1
-    },
-    "number1damar": {
-      "names": [
-        "Number 1 Damar"
-      ],
-      "ids": [
-        "number1damar.tr@sd"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
     },
     "number1dance": {
       "names": [
@@ -9897,12 +9337,11 @@
       ],
       "groups": [
         "Backup",
-        "Indian Movies",
-        "Review"
+        "Indian Movies"
       ],
       "streams": 3,
-      "primary": 2,
-      "backup": 1
+      "primary": 1,
+      "backup": 2
     },
     "outersphere": {
       "names": [
@@ -9983,20 +9422,6 @@
       ],
       "groups": [
         "Religious"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "paniktv": {
-      "names": [
-        "Panik TV"
-      ],
-      "ids": [
-        "paniktv.gr@sd"
-      ],
-      "groups": [
-        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -10313,11 +9738,12 @@
         "pocketfilms.in"
       ],
       "groups": [
-        "Review"
+        "Backup",
+        "Indian Movies"
       ],
       "streams": 2,
-      "primary": 2,
-      "backup": 0
+      "primary": 1,
+      "backup": 1
     },
     "pogo": {
       "names": [
@@ -10572,13 +9998,13 @@
         "ptvsports.pk@sd"
       ],
       "groups": [
-        "New Channels",
+        "Backup",
         "Review",
         "Sports"
       ],
       "streams": 5,
-      "primary": 5,
-      "backup": 0
+      "primary": 4,
+      "backup": 1
     },
     "publicmovies": {
       "names": [
@@ -11123,7 +10549,7 @@
       ],
       "groups": [
         "Backup",
-        "Kids"
+        "Indian Bangla"
       ],
       "streams": 6,
       "primary": 1,
@@ -11605,7 +11031,7 @@
         "sindhtv.pk@sd"
       ],
       "groups": [
-        "Pakistani"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -12069,40 +11495,12 @@
       "primary": 1,
       "backup": 0
     },
-    "sport1": {
-      "names": [
-        "Sport1 (Czech Republic)"
-      ],
-      "ids": [
-        "sport1.cz@sd"
-      ],
-      "groups": [
-        "Sports"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "sport1.intl": {
       "names": [
         "Sport 1"
       ],
       "ids": [
         "sport1.intl"
-      ],
-      "groups": [
-        "Sports"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "sport2": {
-      "names": [
-        "Sport2 (Czech Republic)"
-      ],
-      "ids": [
-        "sport2.cz@sd"
       ],
       "groups": [
         "Sports"
@@ -12147,7 +11545,7 @@
         "sportoutdoortv.it"
       ],
       "groups": [
-        "New Channels"
+        "Sports"
       ],
       "streams": 1,
       "primary": 1,
@@ -12205,20 +11603,6 @@
       ],
       "groups": [
         "Indian Entertainment"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "starchannellatinamerica": {
-      "names": [
-        "Star Channel Latin America"
-      ],
-      "ids": [
-        "starchannellatinamerica.us"
-      ],
-      "groups": [
-        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -12480,54 +11864,12 @@
       "primary": 1,
       "backup": 0
     },
-    "steelbirdmusic": {
-      "names": [
-        "Steelbird Music"
-      ],
-      "ids": [
-        "steelbirdmusic.in"
-      ],
-      "groups": [
-        "Indian Music"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "stingrayclassicrock": {
-      "names": [
-        "Stingray Classic Rock"
-      ],
-      "ids": [
-        "stingrayclassicrock.ca@sd"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "stingraydjazz": {
       "names": [
         "Stingray DJAZZ"
       ],
       "ids": [
         "stingraydjazz.ca@sd"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "stingrayeurohits": {
-      "names": [
-        "Stingray Euro Hits"
-      ],
-      "ids": [
-        "stingrayeurohits.us"
       ],
       "groups": [
         "International"
@@ -12545,20 +11887,6 @@
       ],
       "groups": [
         "Documentaries"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "stingrayrememberthe80s": {
-      "names": [
-        "Stingray Remember the 80s"
-      ],
-      "ids": [
-        "stingrayrememberthe80s.ca"
-      ],
-      "groups": [
-        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -12974,20 +12302,6 @@
       "primary": 1,
       "backup": 0
     },
-    "tensionstv.intl": {
-      "names": [
-        "Tensions TV"
-      ],
-      "ids": [
-        "tensionstv.intl"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "tensports": {
       "names": [
         "Ten Sports"
@@ -13085,7 +12399,7 @@
         "thendraltv.in@sd"
       ],
       "groups": [
-        "Indian Entertainment"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -13114,7 +12428,7 @@
         "thikanatv.us"
       ],
       "groups": [
-        "New Channels"
+        "Review"
       ],
       "streams": 3,
       "primary": 3,
@@ -13128,7 +12442,7 @@
         "tigosports.sports"
       ],
       "groups": [
-        "Sports"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -13143,11 +12457,12 @@
         "timetelevision.us"
       ],
       "groups": [
+        "Backup",
         "Bangladesh"
       ],
       "streams": 2,
-      "primary": 2,
-      "backup": 0
+      "primary": 1,
+      "backup": 1
     },
     "tinypop": {
       "names": [
@@ -13234,20 +12549,6 @@
       "streams": 2,
       "primary": 1,
       "backup": 1
-    },
-    "totalmusic2000s": {
-      "names": [
-        "Totalmusic 2000s"
-      ],
-      "ids": [
-        "totalmusic2000s.uk"
-      ],
-      "groups": [
-        "Indian Music"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
     },
     "totalmusic80s": {
       "names": [
@@ -13503,20 +12804,6 @@
       "primary": 1,
       "backup": 0
     },
-    "tycsportsusa": {
-      "names": [
-        "TyC Sports USA"
-      ],
-      "ids": [
-        "tycsportsusa.ar@sd"
-      ],
-      "groups": [
-        "Sports"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "ubangla": {
       "names": [
         "U Bangla"
@@ -13760,34 +13047,6 @@
       "streams": 3,
       "primary": 1,
       "backup": 2
-    },
-    "vevo70s80s": {
-      "names": [
-        "Vevo 70s & 80s"
-      ],
-      "ids": [
-        "vevo70s80s.us"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "vevo90s00s": {
-      "names": [
-        "Vevo 90s & 00s"
-      ],
-      "ids": [
-        "vevo90s00s.us"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
     },
     "vevolatino": {
       "names": [
@@ -14107,7 +13366,7 @@
         "winplusfutbol.co@sd"
       ],
       "groups": [
-        "Sports"
+        "Review"
       ],
       "streams": 1,
       "primary": 1,
@@ -14197,36 +13456,6 @@
       "primary": 1,
       "backup": 0
     },
-    "wowkidz": {
-      "names": [
-        "WOW Kidz Hindi",
-        "WOW Kidz Telugu"
-      ],
-      "ids": [
-        "wowkidz.in@hindi",
-        "wowkidz.in@telugu"
-      ],
-      "groups": [
-        "Review"
-      ],
-      "streams": 2,
-      "primary": 2,
-      "backup": 0
-    },
-    "wowkidztamil": {
-      "names": [
-        "WOW Kidz Tamil"
-      ],
-      "ids": [
-        "wowkidztamil.in"
-      ],
-      "groups": [
-        "Review"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
     "wsport": {
       "names": [
         "W-Sport"
@@ -14250,34 +13479,6 @@
       ],
       "groups": [
         "Sports"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "xite": {
-      "names": [
-        "XITE"
-      ],
-      "ids": [
-        "xite.nl"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
-      "backup": 0
-    },
-    "xitehits": {
-      "names": [
-        "XITE Hits UK"
-      ],
-      "ids": [
-        "xitehits.nl@uk"
-      ],
-      "groups": [
-        "International"
       ],
       "streams": 1,
       "primary": 1,
@@ -14334,7 +13535,7 @@
         "zbcartoon.in"
       ],
       "groups": [
-        "New Channels"
+        "Indian Bangla"
       ],
       "streams": 1,
       "primary": 1,
@@ -14348,7 +13549,7 @@
         "zbcinema.in"
       ],
       "groups": [
-        "Indian Movies"
+        "Indian Bangla"
       ],
       "streams": 1,
       "primary": 1,
@@ -14424,7 +13625,7 @@
         "zeebanglacinema.in@sd"
       ],
       "groups": [
-        "Indian Movies"
+        "Indian Bangla"
       ],
       "streams": 1,
       "primary": 1,
@@ -14480,25 +13681,11 @@
         "zeetv.in@sd"
       ],
       "groups": [
-        "Backup",
-        "Indian Entertainment"
+        "Indian Entertainment",
+        "Review"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
-    },
-    "zicotv": {
-      "names": [
-        "ZICO TV"
-      ],
-      "ids": [
-        "zicotv.rs@sd"
-      ],
-      "groups": [
-        "International"
-      ],
-      "streams": 1,
-      "primary": 1,
+      "primary": 2,
       "backup": 0
     },
     "zing": {
