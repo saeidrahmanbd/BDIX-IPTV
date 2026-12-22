@@ -136,7 +136,7 @@ footer a{color:#d9e7f8}
 .hero-banner img{display:block;width:100%;height:auto;object-fit:contain}
 @media(max-width:640px){
   .hero-banner{border-radius:16px}
-  .hero-banner img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 18%;background:#071a36}
+  .hero-banner img{width:100%;height:auto;object-fit:contain;background:#071a36}
   main{padding:22px 16px 56px}
   .section-heading{align-items:flex-start}
   .section-heading .lead{font-size:.96rem;line-height:1.65}
