@@ -1,18 +1,18 @@
 # International Playlist Organization Audit
 
-- Entries before: 4185
-- Entries after: 4185
+- Entries before: 4178
+- Entries after: 4178
 - Channel names normalized: 0
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1748
-- Pre-existing Review rows preserved: **1268**
+- Backup, Review and protected holding rows examined: 1779
+- Pre-existing Review rows preserved: **1306**
 - Protected/legacy rows quarantined in Review: **1**
-- Matching alternate streams retained in Backup: 470
-- True orphan Backup rows evaluated: 8
-- Eligible orphan Backup rows promoted to primary: 0
+- Matching alternate streams retained in Backup: 462
+- True orphan Backup rows evaluated: 9
+- Eligible orphan Backup rows promoted to primary: 1
 - Clearly identified Adult orphans restored to Adult: 0
 - Ineligible/unclassified orphan Backup rows retained: 8
 - Unverified orphan Backup rows quarantined in Review: **8**
@@ -36,9 +36,9 @@
 - Argentina: 19
 - Australia: 7
 - Austria: 8
-- Bangladesh: 69
+- Bangladesh: 66
 - Brazil: 15
-- Bulgaria: 21
+- Bulgaria: 20
 - Canada: 37
 - Chile: 13
 - China: 7
@@ -46,20 +46,20 @@
 - Costa Rica: 10
 - Czech Republic: 26
 - Documentary & Wildlife: 115
-- Dominican Republic: 14
+- Dominican Republic: 13
 - Estonia: 8
 - France: 32
 - Germany: 75
 - Greece: 10
 - Hungary: 13
 - Indian Bangla: 36
-- Indian Entertainment: 247
-- Indian Movies: 74
-- Indian Music: 64
-- Indonesia: 6
-- International: 92
+- Indian Entertainment: 234
+- Indian Movies: 73
+- Indian Music: 63
+- Indonesia: 1
+- International: 89
 - Iran: 21
-- Iraq: 7
+- Iraq: 2
 - Italy: 34
 - Kids: 128
 - Lebanon: 6
@@ -72,22 +72,22 @@
 - Portugal: 8
 - Qatar: 12
 - Religious: 27
-- Romania: 42
+- Romania: 41
 - Russia: 43
 - Saudi Arabia: 12
 - Singapore: 7
-- Spain: 21
-- Sports: 164
+- Spain: 22
+- Sports: 160
 - Sweden: 52
 - Türkiye: 13
 - Ukraine: 16
 - United Arab Emirates: 12
 - United Kingdom: 40
-- United States: 228
+- United States: 226
 - Uzbekistan: 5
 - Venezuela: 7
-- Vietnam: 11
-- Review: 1287
-- Backup: 470
+- Vietnam: 9
+- Review: 1329
+- Backup: 462
 - Adult: 392
 - Fashion TV: 1

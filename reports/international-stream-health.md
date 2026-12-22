@@ -1,18 +1,18 @@
 # International Stream Health
 
-- Generated: **2026-12-21T10:59:11+00:00**
-- Bangladesh check date: **2026-12-21**
-- International-Playlist.m3u SHA-256: **72b9a99c255dcadbacaf28dd900037a2ab739522118b92414d4f5528c08e23b3**
+- Generated: **2026-12-22T00:08:43+00:00**
+- Bangladesh check date: **2026-12-22**
+- International-Playlist.m3u SHA-256: **95a98061b6b889ebc3b7ec0ed2ffb83bfb7287aa6fdd9c8441dad9428eb53b64**
 - Playlist rows checked: **4185**
-- Reachable media streams: **2950**
-- Definitive failures today: **94**
-- Inconclusive checks: **1141**
-- Newly moved to Review: **0**
-- Moved to Review after three consecutive inconclusive days: **0**
-- Restored from Review to primary/Backup: **5**
-- Removed after three consecutive failed days: **0**
-- Master-owned streams retained in Review after three failures: **0**
-- Automatically flagged rows still under Review: **457**
+- Reachable media streams: **2894**
+- Definitive failures today: **98**
+- Inconclusive checks: **1193**
+- Newly moved to Review: **46**
+- Moved to Review after three consecutive inconclusive days: **9**
+- Restored from Review to primary/Backup: **1**
+- Removed after three consecutive failed days: **7**
+- Master-owned streams retained in Review after three failures: **1**
+- Automatically flagged rows still under Review: **495**
 
 ## Rules
 
@@ -27,93 +27,135 @@
 
 ## Newly marked Review
 
-None.
+- **Banglar Kontho 24** — prior group: Bangladesh — HTTP 404
+- **BTV Chattogram** — prior group: Bangladesh — HTTP 404
+- **Channel I** — prior group: Bangladesh — HTTP 404
+- **JA TV** — prior group: Bangladesh — Timeout
+- **TV Rodina** — prior group: Bulgaria — HTTP 403
+- **Colimdo TV** — prior group: Dominican Republic — HTTP 404
+- **Baiscope TV** — prior group: Indian Entertainment — HTTP 404
+- **C Malayalam TV** — prior group: Indian Entertainment — HTTP 404
+- **Ekamra Bharat Odia** — prior group: Indian Entertainment — HTTP 404
+- **Ekamra Manoranjan** — prior group: Indian Entertainment — HTTP 404
+- **Ekamra Musiq** — prior group: Indian Entertainment — HTTP 404
+- **Kerala Today TV** — prior group: Indian Entertainment — HTTP 404
+- **Malappuram Cable Vision** — prior group: Indian Entertainment — HTTP 404
+- **One Paschima** — prior group: Indian Entertainment — HTTP 404
+- **Parvasi TV** — prior group: Indian Entertainment — HTTP 404
+- **Periyar Vision** — prior group: Indian Entertainment — Timeout
+- **Powran Media [ ]** — prior group: Indian Entertainment — HTTP 403
+- **Rang Rangoli** — prior group: Indian Entertainment — HTTP 404
+- **TheQ** — prior group: Indian Entertainment — HTTP 404
+- **Ekamra Cinema** — prior group: Indian Movies — HTTP 404
+- **Tunes 6** — prior group: Indian Music — HTTP 404
+- **Izzah TV** — prior group: Indonesia — HTTP 404
+- **Lingkar TV** — prior group: Indonesia — HTTP 404
+- **Farra Play** — prior group: International — HTTP 404
+- **Lollywood HD TV** — prior group: International — HTTP 404
+- **LRT Klasika** — prior group: International — HTTP 404
+- **LRT Opus** — prior group: International — HTTP 404
+- **Next** — prior group: International — HTTP 404
+- **TIGO SPORTS** — prior group: International — HTTP 404
+- **Al Iraqia Sport** — prior group: Iraq — HTTP 404
+- **Traditional TV** — prior group: Romania — HTTP 503
+- **ESPN 4 (Brazil)** — prior group: Sports — Connection
+- **ESPN (Brazil)** — prior group: Sports — Connection
+- **ESPN (United States)** — prior group: Sports — Timeout
+- **Real Madrid TV** — prior group: Sports — HTTP 404
+- **MTV (United States)** — prior group: United States — HTTP 404
+- **Pluto TV Cine Clasico** — prior group: United States — HTTP 401
+- **HTVC Movies** — prior group: Vietnam — HTTP 404
+- **Vinh Long TV 3** — prior group: Vietnam — HTTP 404
+- **9X Jalwa** — prior group: Backup — HTTP 404
+- **Aakaash Aath** — prior group: Backup — HTTP 404
+- **All Time Movies** — prior group: Backup — HTTP 404
+- **Goldmines Bollywood** — prior group: Backup — HTTP 404
+- **RTV** — prior group: Backup — HTTP 404
+- **RTV** — prior group: Backup — HTTP 404
+- **Zee TV** — prior group: Backup — HTTP 404
 
 ## Failed streams still under Review
 
-- **BTV Chattogram** — 0/3 consecutive days — HTTP 404
-- **Channel I** — 0/3 consecutive days — HTTP 404
-- **ME TV** — 0/3 consecutive days — HTTP 404
-- **Tele Dominicana TV** — 0/3 consecutive days — HTTP 404
-- **Alfa Dramas** — 0/3 consecutive days — HTTP 404
-- **Kerala Today TV** — 0/3 consecutive days — HTTP 404
-- **Parvasi TV** — 0/3 consecutive days — HTTP 404
-- **TheQ** — 0/3 consecutive days — HTTP 404
-- **Tunes 6** — 0/3 consecutive days — HTTP 404
-- **CEACOM TV [ ]** — 0/3 consecutive days — HTTP 404
-- **Hero [ ]** — 0/3 consecutive days — HTTP 404
-- **TMA** — 0/3 consecutive days — HTTP 404
-- **Bom Cine** — 0/3 consecutive days — HTTP 404
-- **Squirrel** — 0/3 consecutive days — HTTP 404
-- **Cinemax Classics** — 0/3 consecutive days — HTTP 404
-- **CMT** — 0/3 consecutive days — HTTP 404
-- **MTV (United States)** — 0/3 consecutive days — HTTP 404
-- **Paramount Network** — 0/3 consecutive days — HTTP 404
-- **SYFY** — 0/3 consecutive days — HTTP 404
-- **KandelaTV** — 0/3 consecutive days — HTTP 404
+- **Banglar Kontho 24** — 1/3 consecutive days — HTTP 404
+- **BTV Chattogram** — 1/3 consecutive days — HTTP 404
+- **Channel I** — 1/3 consecutive days — HTTP 404
+- **Colimdo TV** — 1/3 consecutive days — HTTP 404
+- **Baiscope TV** — 1/3 consecutive days — HTTP 404
+- **C Malayalam TV** — 1/3 consecutive days — HTTP 404
+- **Ekamra Bharat Odia** — 1/3 consecutive days — HTTP 404
+- **Ekamra Manoranjan** — 1/3 consecutive days — HTTP 404
+- **Ekamra Musiq** — 1/3 consecutive days — HTTP 404
+- **Kerala Today TV** — 1/3 consecutive days — HTTP 404
+- **Malappuram Cable Vision** — 1/3 consecutive days — HTTP 404
+- **One Paschima** — 1/3 consecutive days — HTTP 404
+- **Parvasi TV** — 1/3 consecutive days — HTTP 404
+- **Rang Rangoli** — 1/3 consecutive days — HTTP 404
+- **TheQ** — 1/3 consecutive days — HTTP 404
+- **Ekamra Cinema** — 1/3 consecutive days — HTTP 404
+- **Tunes 6** — 1/3 consecutive days — HTTP 404
+- **Izzah TV** — 1/3 consecutive days — HTTP 404
+- **Lingkar TV** — 1/3 consecutive days — HTTP 404
+- **Farra Play** — 1/3 consecutive days — HTTP 404
+- **Lollywood HD TV** — 1/3 consecutive days — HTTP 404
+- **LRT Klasika** — 1/3 consecutive days — HTTP 404
+- **LRT Opus** — 1/3 consecutive days — HTTP 404
+- **Next** — 1/3 consecutive days — HTTP 404
+- **TIGO SPORTS** — 1/3 consecutive days — HTTP 404
+- **Al Iraqia Sport** — 1/3 consecutive days — HTTP 404
+- **Real Madrid TV** — 1/3 consecutive days — HTTP 404
+- **MTV (United States)** — 1/3 consecutive days — HTTP 404
+- **HTVC Movies** — 1/3 consecutive days — HTTP 404
+- **Vinh Long TV 3** — 1/3 consecutive days — HTTP 404
 - **1HD Music Television** — 0/3 consecutive days — HTTP 404
-- **A Sports** — 3/3 consecutive days — HTTP 404
-- **Abdulmajeed Abdullah** — 1/3 consecutive days — HTTP 404
-- **ATV USA** — 3/3 consecutive days — HTTP 404
-- **aur LIFE** — 0/3 consecutive days — HTTP 404
-- **Aurora Media Films** — 1/3 consecutive days — HTTP 404
-- **BBC World** — 4/3 consecutive days — HTTP 404
+- **Abdulmajeed Abdullah** — 2/3 consecutive days — HTTP 404
+- **Aurora Media Films** — 2/3 consecutive days — HTTP 404
+- **B4U Kadak** — 1/3 consecutive days — HTTP 404
 - **Bollywood** — 0/3 consecutive days — HTTP 404
-- **CCTV-5+** — 5/3 consecutive days — HTTP 404
-- **Channel 9** — 0/3 consecutive days — HTTP 404
-- **Cine Familiar** — 0/3 consecutive days — HTTP 404
-- **Cine Hispano** — 0/3 consecutive days — HTTP 404
-- **Cine Premium** — 0/3 consecutive days — HTTP 404
-- **Cinecanal** — 2/3 consecutive days — HTTP 404
-- **City Eden Birma Play [ ]** — 0/3 consecutive days — HTTP 404
-- **City Eden Classic Music** — 0/3 consecutive days — HTTP 404
-- **City Eden KinoAction [ ]** — 0/3 consecutive days — HTTP 404
-- **City Eden KinoArt** — 0/3 consecutive days — HTTP 404
-- **City Eden KinoAsia [ ]** — 0/3 consecutive days — HTTP 404
-- **City Eden KinoDetektiv** — 0/3 consecutive days — HTTP 404
-- **City Eden KinoDrama** — 0/3 consecutive days — HTTP 404
-- **City Eden KinoFantastika** — 0/3 consecutive days — HTTP 404
-- **City Eden KinoKlassika** — 0/3 consecutive days — HTTP 404
-- **City Eden KinoKomediya** — 0/3 consecutive days — HTTP 404
-- **City Eden KinoMistika** — 0/3 consecutive days — HTTP 404
-- **City Eden Play** — 0/3 consecutive days — HTTP 404
-- **City Eden Sirtaki TV [ ]** — 0/3 consecutive days — HTTP 404
-- **Cooking Channel** — 0/3 consecutive days — HTTP 404
-- **Deepto TV** — 0/3 consecutive days — HTTP 404
-- **Destination America** — 0/3 consecutive days — HTTP 404
-- **Discovery Kids Latin America** — 1/3 consecutive days — HTTP 404
+- **CCTV-5+** — 6/3 consecutive days — HTTP 404
+- **Channel 9** — 1/3 consecutive days — HTTP 404
+- **City Eden Birma Play [ ]** — 1/3 consecutive days — HTTP 404
+- **City Eden Classic Music** — 1/3 consecutive days — HTTP 404
+- **City Eden KinoAction [ ]** — 1/3 consecutive days — HTTP 404
+- **City Eden KinoArt** — 1/3 consecutive days — HTTP 404
+- **City Eden KinoAsia [ ]** — 1/3 consecutive days — HTTP 404
+- **City Eden KinoDetektiv** — 1/3 consecutive days — HTTP 404
+- **City Eden KinoDrama** — 1/3 consecutive days — HTTP 404
+- **City Eden KinoFantastika** — 1/3 consecutive days — HTTP 404
+- **City Eden KinoKlassika** — 1/3 consecutive days — HTTP 404
+- **City Eden KinoKomediya** — 1/3 consecutive days — HTTP 404
+- **City Eden KinoMistika** — 1/3 consecutive days — HTTP 404
+- **City Eden Play** — 1/3 consecutive days — HTTP 404
+- **City Eden Sirtaki TV [ ]** — 1/3 consecutive days — HTTP 404
+- **DD Rajasthan** — 1/3 consecutive days — HTTP 404
+- **Deepto TV** — 1/3 consecutive days — HTTP 404
+- **Discovery Kids Latin America** — 2/3 consecutive days — HTTP 404
 - **Evrokino** — 0/3 consecutive days — HTTP 404
-- **FMTV** — 1/3 consecutive days — HTTP 404
-- **FX TV** — 0/3 consecutive days — HTTP 404
-- **Galactica TV** — 0/3 consecutive days — HTTP 404
-- **Goldmines** — 0/3 consecutive days — HTTP 404
-- **HEi Now** — 1/3 consecutive days — HTTP 404
-- **Hum TV** — 4/3 consecutive days — HTTP 404
+- **FMTV** — 2/3 consecutive days — HTTP 404
+- **Goldmines** — 1/3 consecutive days — HTTP 404
+- **HEi Now** — 2/3 consecutive days — HTTP 404
 - **Illusion+** — 0/3 consecutive days — HTTP 404
-- **JA TV** — 1/3 consecutive days — HTTP 404
+- **JA TV** — 2/3 consecutive days — HTTP 404
+- **Karibena** — 0/3 consecutive days — HTTP 404
 - **Kozoom TV** — 0/3 consecutive days — HTTP 404
 - **Magnificent Movies Network** — 0/3 consecutive days — HTTP 404
+- **Mazhavil Manorama** — 1/3 consecutive days — HTTP 404
 - **MBC Mood** — 0/3 consecutive days — HTTP 404
-- **ME TV** — 0/3 consecutive days — HTTP 404
-- **ME TV** — 0/3 consecutive days — HTTP 404
-- **ME TV** — 0/3 consecutive days — HTTP 404
-- **MNTV Music** — 1/3 consecutive days — HTTP 404
-- **Mohammed Abdo** — 1/3 consecutive days — HTTP 404
-- **MWD Documentary** — 2/3 consecutive days — HTTP 404
+- **MNTV Music** — 2/3 consecutive days — HTTP 404
+- **Mohammed Abdo** — 2/3 consecutive days — HTTP 404
 - **My Cinema Europe** — 0/3 consecutive days — HTTP 404
-- **Novosilky TV** — 1/3 consecutive days — HTTP 404
-- **Reino Infantil** — 1/3 consecutive days — HTTP 404
-- **Sindh TV** — 3/3 consecutive days — HTTP 404
+- **Novosilky TV** — 2/3 consecutive days — HTTP 404
+- **Reino Infantil** — 2/3 consecutive days — HTTP 404
 - **START Air** — 0/3 consecutive days — HTTP 404
-- **TNT Sports 1** — 1/3 consecutive days — HTTP 404
+- **TNT Sports 1** — 2/3 consecutive days — HTTP 404
 - **Zee Cinema APAC** — 0/3 consecutive days — HTTP 404
 - **Zee Telugu** — 0/3 consecutive days — HTTP 404
-- **9X Jalwa** — 0/3 consecutive days — HTTP 404
-- **Aakaash Aath** — 0/3 consecutive days — HTTP 404
-- **All Time Movies** — 0/3 consecutive days — HTTP 404
-- **Goldmines Bollywood** — 0/3 consecutive days — HTTP 404
-- **RTV** — 0/3 consecutive days — HTTP 404
-- **RTV** — 0/3 consecutive days — HTTP 404
+- **9X Jalwa** — 1/3 consecutive days — HTTP 404
+- **Aakaash Aath** — 1/3 consecutive days — HTTP 404
+- **All Time Movies** — 1/3 consecutive days — HTTP 404
+- **Goldmines Bollywood** — 1/3 consecutive days — HTTP 404
+- **RTV** — 1/3 consecutive days — HTTP 404
+- **RTV** — 1/3 consecutive days — HTTP 404
+- **Zee TV** — 1/3 consecutive days — HTTP 404
 - **Day With A Pornstar** — 0/3 consecutive days — HTTP 404
 - **Ero Xxx** — 0/3 consecutive days — HTTP 404
 - **Hustler** — 0/3 consecutive days — HTTP 404
@@ -128,11 +170,7 @@ None.
 
 ## Recovered streams
 
-- **ducktv** — restored to **International**
-- **ducktv PLUS** — restored to **International**
-- **Dvojka** — restored to **International**
-- **Sport (Slovakia)** — restored to **International**
-- **TIGO SPORTS** — restored to **International**
+- **Onda 15 TV** — restored to **Spain**
 
 ## Successfully probed; retained in Review by policy
 
@@ -187,7 +225,6 @@ None.
 - **ATN Bangla UK** — probe succeeded; retained in **Review** under playlist policy
 - **AXN Latin America Andes** — probe succeeded; retained in **Review** under playlist policy
 - **Ayna TV** — probe succeeded; retained in **Review** under playlist policy
-- **B4U Kadak** — probe succeeded; retained in **Review** under playlist policy
 - **B4U Music** — probe succeeded; retained in **Review** under playlist policy
 - **B+ TV** — probe succeeded; retained in **Review** under playlist policy
 - **Balle Balle** — probe succeeded; retained in **Review** under playlist policy
@@ -195,7 +232,6 @@ None.
 - **BBC Top Gear Finland** — probe succeeded; retained in **Review** under playlist policy
 - **beIN SPORTS** — probe succeeded; retained in **Review** under playlist policy
 - **beIN SPORTS 2** — probe succeeded; retained in **Review** under playlist policy
-- **beIN SPORTS 6** — probe succeeded; retained in **Review** under playlist policy
 - **beIN SPORTS XTRA** — probe succeeded; retained in **Review** under playlist policy
 - **beIN SPORTS XTRA** — probe succeeded; retained in **Review** under playlist policy
 - **Bein Sports xtra** — probe succeeded; retained in **Review** under playlist policy
@@ -207,13 +243,11 @@ None.
 - **BRIDGE** — probe succeeded; retained in **Review** under playlist policy
 - **Cape Town TV** — probe succeeded; retained in **Review** under playlist policy
 - **CB24 TV** — probe succeeded; retained in **Review** under playlist policy
-- **Channel 9** — probe succeeded; retained in **Review** under playlist policy
 - **Channel I** — probe succeeded; retained in **Review** under playlist policy
 - **Channel S** — probe succeeded; retained in **Review** under playlist policy
 - **Channel S** — probe succeeded; retained in **Review** under playlist policy
 - **Chroma TV** — probe succeeded; retained in **Review** under playlist policy
 - **Cinemax Asia [ ]** — probe succeeded; retained in **Review** under playlist policy
-- **Cinemax Latin America** — probe succeeded; retained in **Review** under playlist policy
 - **Circle** — probe succeeded; retained in **Review** under playlist policy
 - **Claro Sports** — probe succeeded; retained in **Review** under playlist policy
 - **Colors Cineplex Bollywood** — probe succeeded; retained in **Review** under playlist policy
@@ -229,20 +263,19 @@ None.
 - **DD Kashir** — probe succeeded; retained in **Review** under playlist policy
 - **DD National** — probe succeeded; retained in **Review** under playlist policy
 - **DD Punjabi** — probe succeeded; retained in **Review** under playlist policy
-- **DD Rajasthan** — probe succeeded; retained in **Review** under playlist policy
 - **DD Saptagiri** — probe succeeded; retained in **Review** under playlist policy
 - **DD Urdu** — probe succeeded; retained in **Review** under playlist policy
 - **De Pelicula Latin America** — probe succeeded; retained in **Review** under playlist policy
 - **De Pelicula Plus** — probe succeeded; retained in **Review** under playlist policy
 - **Deen TV** — probe succeeded; retained in **Review** under playlist policy
-- **Deepto TV** — probe succeeded; retained in **Review** under playlist policy
 - **Destination America** — probe succeeded; retained in **Review** under playlist policy
 - **Disney Channel India** — probe succeeded; retained in **Review** under playlist policy
 - **Dove Channel** — probe succeeded; retained in **Review** under playlist policy
 - **ducktv** — probe succeeded; retained in **Review** under playlist policy
+- **ducktv PLUS** — probe succeeded; retained in **Review** under playlist policy
+- **Dvojka** — probe succeeded; retained in **Review** under playlist policy
 - **DW News** — probe succeeded; retained in **Review** under playlist policy
 - **Epic Bhojpuri** — probe succeeded; retained in **Review** under playlist policy
-- **ESPN** — probe succeeded; retained in **Review** under playlist policy
 - **ESPN** — probe succeeded; retained in **Review** under playlist policy
 - **ESPN** — probe succeeded; retained in **Review** under playlist policy
 - **ESPN** — probe succeeded; retained in **Review** under playlist policy
@@ -274,13 +307,12 @@ None.
 - **FreeTV Movies Thriller** — probe succeeded; retained in **Review** under playlist policy
 - **FTV (Bolivia)** — probe succeeded; retained in **Review** under playlist policy
 - **FX TV** — probe succeeded; retained in **Review** under playlist policy
+- **Galactica TV** — probe succeeded; retained in **Review** under playlist policy
 - **Game+** — probe succeeded; retained in **Review** under playlist policy
 - **Get Factual** — probe succeeded; retained in **Review** under playlist policy
 - **Goldmines** — probe succeeded; retained in **Review** under playlist policy
 - **GROOVE** — probe succeeded; retained in **Review** under playlist policy
 - **Harmony Gospel Music TV** — probe succeeded; retained in **Review** under playlist policy
-- **HBO Latin America** — probe succeeded; retained in **Review** under playlist policy
-- **HBO Xtreme Latin America** — probe succeeded; retained in **Review** under playlist policy
 - **Heritage+** — probe succeeded; retained in **Review** under playlist policy
 - **History2** — probe succeeded; retained in **Review** under playlist policy
 - **History Hit** — probe succeeded; retained in **Review** under playlist policy
@@ -290,11 +322,9 @@ None.
 - **Islamic TV** — probe succeeded; retained in **Review** under playlist policy
 - **Island Luck TV** — probe succeeded; retained in **Review** under playlist policy
 - **JapanimTV** — probe succeeded; retained in **Review** under playlist policy
-- **JimJam Europe** — probe succeeded; retained in **Review** under playlist policy
 - **Kairali TV** — probe succeeded; retained in **Review** under playlist policy
 - **Kalaignar Murasu** — probe succeeded; retained in **Review** under playlist policy
 - **Karaoke Channel** — probe succeeded; retained in **Review** under playlist policy
-- **Karibena** — probe succeeded; retained in **Review** under playlist policy
 - **KC2** — probe succeeded; retained in **Review** under playlist policy
 - **KCM** — probe succeeded; retained in **Review** under playlist policy
 - **Kinoteatr** — probe succeeded; retained in **Review** under playlist policy
@@ -310,6 +340,8 @@ None.
 - **Manoranjan Prime** — probe succeeded; retained in **Review** under playlist policy
 - **Mazhavil Manorama** — probe succeeded; retained in **Review** under playlist policy
 - **MBC Mood** — probe succeeded; retained in **Review** under playlist policy
+- **ME TV** — probe succeeded; retained in **Review** under playlist policy
+- **ME TV** — probe succeeded; retained in **Review** under playlist policy
 - **Monterrico TV** — probe succeeded; retained in **Review** under playlist policy
 - **MTV Local** — probe succeeded; retained in **Review** under playlist policy
 - **Music Reload** — probe succeeded; retained in **Review** under playlist policy
@@ -328,9 +360,6 @@ None.
 - **Peace TV English** — probe succeeded; retained in **Review** under playlist policy
 - **Pear TV** — probe succeeded; retained in **Review** under playlist policy
 - **Plim Plim** — probe succeeded; retained in **Review** under playlist policy
-- **Pluto TV Cine Comedia (United States) LatAm** — probe succeeded; retained in **Review** under playlist policy
-- **Pluto TV Comedy Movies** — probe succeeded; retained in **Review** under playlist policy
-- **Pluto TV Crime Drama** — probe succeeded; retained in **Review** under playlist policy
 - **Polimer TV** — probe succeeded; retained in **Review** under playlist policy
 - **PowerTürk TV** — probe succeeded; retained in **Review** under playlist policy
 - **Q TV** — probe succeeded; retained in **Review** under playlist policy
@@ -350,13 +379,12 @@ None.
 - **Sananda TV** — probe succeeded; retained in **Review** under playlist policy
 - **Sansad TV 2** — probe succeeded; retained in **Review** under playlist policy
 - **Sci-Fi World** — probe succeeded; retained in **Review** under playlist policy
-- **Shanson TV** — probe succeeded; retained in **Review** under playlist policy
 - **Sonar Bangla** — probe succeeded; retained in **Review** under playlist policy
 - **Sony KAL** — probe succeeded; retained in **Review** under playlist policy
-- **Sony Movies Latin America** — probe succeeded; retained in **Review** under playlist policy
 - **Sony Pal** — probe succeeded; retained in **Review** under playlist policy
 - **Sony Wah** — probe succeeded; retained in **Review** under playlist policy
 - **Space Series** — probe succeeded; retained in **Review** under playlist policy
+- **Sport (Slovakia)** — probe succeeded; retained in **Review** under playlist policy
 - **Sports Television** — probe succeeded; retained in **Review** under playlist policy
 - **Star Utsav** — probe succeeded; retained in **Review** under playlist policy
 - **Star Utsav Movies** — probe succeeded; retained in **Review** under playlist policy
@@ -377,7 +405,6 @@ None.
 - **Trace Sport Stars** — probe succeeded; retained in **Review** under playlist policy
 - **Travelxp** — probe succeeded; retained in **Review** under playlist policy
 - **TRT Cocuk** — probe succeeded; retained in **Review** under playlist policy
-- **TRT Diyanet Cocuk** — probe succeeded; retained in **Review** under playlist policy
 - **True History** — probe succeeded; retained in **Review** under playlist policy
 - **Turkmenistan Sport** — probe succeeded; retained in **Review** under playlist policy
 - **TV Direct 13** — probe succeeded; retained in **Review** under playlist policy
@@ -397,9 +424,6 @@ None.
 - **Unchained TV** — probe succeeded; retained in **Review** under playlist policy
 - **Unsolved Mysteries** — probe succeeded; retained in **Review** under playlist policy
 - **V Classic TV** — probe succeeded; retained in **Review** under playlist policy
-- **Viasat Kino Action** — probe succeeded; retained in **Review** under playlist policy
-- **Viasat Kino Comedy** — probe succeeded; retained in **Review** under playlist policy
-- **Viasat Kino World** — probe succeeded; retained in **Review** under playlist policy
 - **viju TV1000 action** — probe succeeded; retained in **Review** under playlist policy
 - **viju+ Sport** — probe succeeded; retained in **Review** under playlist policy
 - **VIVA Russia** — probe succeeded; retained in **Review** under playlist policy
@@ -411,52 +435,56 @@ None.
 - **Первый Музыкальный RU BY** — probe succeeded; retained in **Review** under playlist policy
 ## Removed after three consecutive failed days
 
-None.
+- **A Sports** — former group: **Pakistani**
+- **ATV USA** — former group: **Bangladesh**
+- **BBC World** — former group: **United Kingdom**
+- **Cinecanal** — former group: **Backup**
+- **Hum TV** — former group: **Backup**
+- **MWD Documentary** — former group: **Documentary & Wildlife**
+- **Sindh TV** — former group: **Pakistani**
 
 ## Inconclusive reason summary
 
-- **Timeout** — 314
-- **HTTP 403** — 307
-- **HTTP 503** — 134
-- **HTTP 401** — 83
+- **HTTP 403** — 341
+- **Timeout** — 273
+- **HTTP 503** — 156
+- **HTTP 401** — 81
 - **HTTP 444** — 80
-- **TLS** — 52
-- **DNS** — 50
-- **Connection** — 36
-- **HTTP 400** — 21
-- **HTTP 500** — 12
-- **Other** — 11
+- **TLS** — 53
+- **DNS** — 49
+- **Connection** — 42
+- **Network** — 27
+- **HTTP 400** — 22
+- **Other** — 19
+- **HTTP 500** — 13
 - **HTTP 504** — 10
 - **Empty response; not proof of a dead stream** — 6
 - **HTML/JSON response may be an access restriction, not media** — 6
 - **HLS nesting limit; media status unconfirmed** — 3
 - **HTTP 441** — 3
 - **HTTP 530** — 3
-- **HTTP 451** — 2
-- **Network** — 2
-- **HTTP 502** — 1
 - **HTTP 421** — 1
 - **HLS manifest has no accessible media resources** — 1
 - **HTTP 567** — 1
 - **HTTP 512** — 1
 - **HTTP 416** — 1
+- **HTTP 451** — 1
 
 ### HTTP status breakdown
 
 - **HTTP 200** — 7
 - **HTTP 204** — 1
 - **HTTP 206** — 8
-- **HTTP 400** — 21
-- **HTTP 401** — 83
-- **HTTP 403** — 307
+- **HTTP 400** — 22
+- **HTTP 401** — 81
+- **HTTP 403** — 341
 - **HTTP 416** — 1
 - **HTTP 421** — 1
 - **HTTP 441** — 3
 - **HTTP 444** — 80
-- **HTTP 451** — 2
-- **HTTP 500** — 12
-- **HTTP 502** — 1
-- **HTTP 503** — 134
+- **HTTP 451** — 1
+- **HTTP 500** — 13
+- **HTTP 503** — 156
 - **HTTP 504** — 10
 - **HTTP 512** — 1
 - **HTTP 530** — 3
@@ -464,47 +492,69 @@ None.
 
 ## Inconclusive checks
 
-- **G TV** — HTTP 500 — HTTP 500
+- **AlternaTV [ ]** — Timeout
+- **Cine Canal** — Timeout
+- **Ekhon TV** — HTTP 500 — HTTP 500
 - **JA TV** — Timeout
-- **Time Television** — HTTP 500 — HTTP 500
+- **MUSIC BANGLA** — HTTP 500 — HTTP 500
 - **TV Rodina** — HTTP 403 — HTTP 403
+- **TNT Sports Premium** — HTTP 403 — HTTP 403
 - **Harbin Movie Channel** — DNS
-- **Cine by Pluto TV** — HTTP 401 — HTTP 401
-- **Cine Sci-Fi by Pluto TV** — HTTP 401 — HTTP 401
-- **Finest TV [ ]** — Timeout
-- **Pluto TV Christmas tutto l'anno** — HTTP 401 — HTTP 401
-- **Hosanna TV** — TLS
-- **Periyar Vision** — HTTP 403 — HTTP 403
-- **Powran Media [ ]** — HTTP 503 — HTTP 503
-- **Sun Surya** — HTTP 403 — HTTP 403
+- **Ranchenato TV** — Timeout
+- **FUTV** — Timeout
+- **Discovery Channel (United States)** — HTTP 403 — HTTP 403
+- **History (United States)** — HTTP 403 — HTTP 403
+- **Investigation Discovery (United States)** — HTTP 403 — HTTP 403
+- **National Geographic (United States)** — HTTP 403 — HTTP 403
+- **Maimon TV Canal 3 [ ]** — Network
+- **Big Magic** — HTTP 200 — Empty response; not proof of a dead stream
+- **Periyar Vision** — Timeout
+- **Powran Media [ ]** — HTTP 403 — HTTP 403
+- **Asianet Cinema** — Connection
 - **7X Punjabi** — TLS
 - **9X Jalwa** — Timeout
 - **9X Jhakaas** — Timeout
 - **9X Tashan** — Timeout
 - **9XM** — Timeout
-- **Izzah TV** — Timeout
-- **Lollywood HD TV** — HTTP 502 — HTTP 502
-- **NogoumFMTV** — HTTP 403 — HTTP 403
 - **Hadi TV Dua** — Timeout
-- **R101 TV** — HTTP 451 — HTTP 451
-- **Boomerang** — Timeout
+- **Disney Channel** — HTTP 403 — HTTP 403
+- **Nick Jr. (United States)** — HTTP 403 — HTTP 403
+- **TVCARiB Kids & Teens** — Other
+- **Arabica TV** — Connection
+- **BEIN SPORTS 4** — Connection
+- **BEIN SPORTS 5** — Connection
 - **Dua Channel** — Timeout
+- **Traditional TV** — HTTP 503 — HTTP 503
+- **Kinomix** — Timeout
+- **Muzhskoy** — Other
+- **XPTV1** — TLS
 - **ESPN 4 (Brazil)** — Connection
+- **ESPN 7** — HTTP 403 — HTTP 403
 - **ESPN (Brazil)** — Connection
 - **ESPN (United States)** — Timeout
+- **Horse TV** — Other
 - **KTV Sport** — HTTP 403 — HTTP 403
-- **KTV Sport Plus** — Other
-- **IFC** — Timeout
-- **MTV Live** — Timeout
+- **Nautical Channel** — Other
+- **Right Now TV** — Other
+- **Swerve Sports** — Other
+- **Win+ Futbol** — Timeout
+- **Cine Terror BR** — Timeout
+- **Game Show Network East** — Other
+- **Great Entertainment Television** — Other
+- **HBCU-GO Sports** — Other
+- **HBO Signature Latin America** — HTTP 403 — HTTP 403
+- **High Vision TV** — Network
+- **Mi Musica Reggaeton** — Timeout
+- **Mi Musica Romantica** — Timeout
+- **Mi Musica Salsa** — Timeout
 - **Pluto TV Cine Clasico** — HTTP 401 — HTTP 401
-- **Pluto TV Filmes de Luta** — HTTP 401 — HTTP 401
-- **CinemaWorld Vietnam** — HTTP 200 — Empty response; not proof of a dead stream
+- **ShowVen TV** — HTTP 403 — HTTP 403
 - **00s Replay** — HTTP 401 — HTTP 401
 - **4 Fun Dance** — Timeout
 - **4ever Cinema** — HTTP 403 — HTTP 403
 - **4ever Music** — HTTP 403 — HTTP 403
 - **7S Music** — HTTP 403 — HTTP 403
-- **8XM** — Timeout
+- **8XM** — Network
 - **9X Jalwa** — HTTP 403 — HTTP 403
 - **9XM** — HTTP 403 — HTTP 403
 - **15+ Music** — DNS
@@ -514,9 +564,9 @@ None.
 - **90s Throwback** — HTTP 401 — HTTP 401
 - **312 Kino** — Timeout
 - **&pictures** — Timeout
-- **&pictures** — Timeout
+- **&pictures** — Network
 - **&TV International** — HTTP 500 — HTTP 500
-- **&xplor** — Timeout
+- **&xplor** — Network
 - **A1** — Timeout
 - **A1** — HTTP 403 — HTTP 403
 - **A Sports** — Timeout
@@ -540,7 +590,6 @@ None.
 - **AMC Latin America Brazil** — Connection
 - **Amedia Hit** — HTTP 403 — HTTP 403
 - **Amedia Premium** — Timeout
-- **American Heroes Channel** — Timeout
 - **American Heroes Channel** — HTTP 444 — HTTP 444
 - **AMN TV** — Timeout
 - **Amrita TV** — HTTP 403 — HTTP 403
@@ -549,11 +598,6 @@ None.
 - **Aneflix Live** — Other
 - **Animal Planet** — HTTP 444 — HTTP 444
 - **Animal Planet Latin America** — HTTP 403 — HTTP 403
-- **ANTENNA Amoral** — Timeout
-- **ANTENNA Disaster Movies** — Timeout
-- **ANTENNA Fantasy** — Timeout
-- **ANTENNA Mafia & Gangsters** — Timeout
-- **ANTENNA Westerns** — Timeout
 - **Antenne Vorarlberg [ ]** — Connection
 - **Apna Channel** — HTTP 400 — HTTP 400
 - **Arena Sport 1** — HTTP 503 — HTTP 503
@@ -570,6 +614,7 @@ None.
 - **Asianet Middle East** — HTTP 403 — HTTP 403
 - **ATN Bangla** — Timeout
 - **ATV (Pakistan)** — HTTP 400 — HTTP 400
+- **aur LIFE** — Timeout
 - **AVT Khyber** — HTTP 400 — HTTP 400
 - **AXN Black (United States)** — Timeout
 - **AXN Movies (Spain)** — DNS
@@ -592,6 +637,7 @@ None.
 - **Battlestar Galactica** — HTTP 401 — HTTP 401
 - **beIN SPORTS 1** — Timeout
 - **beIN SPORTS 2** — Timeout
+- **beIN SPORTS 6** — Connection
 - **beIN SPORTS Arabic** — Timeout
 - **beIN SPORTS XTRA** — Timeout
 - **BEK Sports West** — HTTP 421 — HTTP 421
@@ -663,13 +709,16 @@ None.
 - **Cine34 [ ]** — DNS
 - **Cine Adrenalina** — HTTP 401 — HTTP 401
 - **Cine Amor** — HTTP 401 — HTTP 401
+- **Cine Familiar** — HTTP 403 — HTTP 403
+- **Cine Hispano** — HTTP 403 — HTTP 403
 - **Cine Premiere** — HTTP 401 — HTTP 401
+- **Cine Premium** — HTTP 403 — HTTP 403
 - **Cine Terror** — HTTP 401 — HTTP 401
 - **Cine Terror LatAm** — HTTP 401 — HTTP 401
 - **Cine+ Classic** — Timeout
 - **Cine+ Frisson** — Timeout
 - **Cinecanal Panregional** — HTTP 403 — HTTP 403
-- **CineLatino** — Timeout
+- **CineLatino** — Network
 - **Cinema** — Timeout
 - **Cinema (Russia)** — Timeout
 - **CineMaraton** — HTTP 403 — HTTP 403
@@ -679,6 +728,7 @@ None.
 - **Cinemax Asia** — Timeout
 - **Cinemax Asia** — Connection
 - **Cinemax Central Europe** — Timeout
+- **Cinemax Latin America** — HTTP 403 — HTTP 403
 - **City Eden KinoSemya [ ]** — HTTP 503 — HTTP 503
 - **Classic Movie Westerns** — HTTP 401 — HTTP 401
 - **Classic Movies Channel** — HTTP 401 — HTTP 401
@@ -689,14 +739,14 @@ None.
 - **CMT Equal Play** — HTTP 401 — HTTP 401
 - **CND Film Middle School Channel** — HTTP 403 — HTTP 403
 - **Colors** — Timeout
-- **Colors Bangla** — Timeout
+- **Colors Bangla** — HTTP 403 — HTTP 403
 - **Colors Bangla** — Timeout
 - **Colors Bangla** — Timeout
 - **Colors Bangla Cinema** — Timeout
-- **Colors Bangla Cinema** — Timeout
+- **Colors Bangla Cinema** — HTTP 403 — HTTP 403
 - **Colors Cineplex** — Timeout
-- **Colors Cineplex** — Timeout
-- **Colors Infinity** — Timeout
+- **Colors Cineplex** — HTTP 403 — HTTP 403
+- **Colors Infinity** — HTTP 403 — HTTP 403
 - **Colors Rishtey** — HTTP 444 — HTTP 444
 - **Cooking Channel** — HTTP 444 — HTTP 444
 - **Corazon TV** — Timeout
@@ -765,13 +815,15 @@ None.
 - **Enterr10 Bangla** — Timeout
 - **Epic Bharat Digital** — HTTP 403 — HTTP 403
 - **Epic Music** — Timeout
-- **Epic Parivar** — Timeout
+- **Epic Parivar** — HTTP 403 — HTTP 403
 - **Epic TV Digital** — HTTP 403 — HTTP 403
 - **Epix** — HTTP 444 — HTTP 444
 - **Epix Hits** — HTTP 444 — HTTP 444
 - **Eska Rock TV** — Timeout
 - **Eska TV** — Timeout
 - **Eska TV Extra** — Timeout
+- **ESPN** — HTTP 403 — HTTP 403
+- **ESPN** — HTTP 403 — HTTP 403
 - **ESPN 2 Latin America** — HTTP 403 — HTTP 403
 - **ESPN 3** — Connection
 - **ESPN 3 Latin America** — HTTP 403 — HTTP 403
@@ -833,7 +885,7 @@ None.
 - **Food Food** — HTTP 403 — HTTP 403
 - **Food Network** — HTTP 444 — HTTP 444
 - **Formula 1 AntenaPlay** — HTTP 403 — HTTP 403
-- **Fox Sports** — Timeout
+- **Fox Sports** — Network
 - **France 4** — Connection
 - **Fuse** — HTTP 444 — HTTP 444
 - **Futbol TV** — HTTP 206 — HLS nesting limit; media status unconfirmed
@@ -878,11 +930,14 @@ None.
 - **HBO East** — HTTP 444 — HTTP 444
 - **HBO Hits** — Timeout
 - **HBO Hits Asia** — Connection
+- **HBO Latin America** — HTTP 403 — HTTP 403
+- **HBO Latin America** — HTTP 403 — HTTP 403
 - **HBO Mundi** — HTTP 403 — HTTP 403
 - **HBO Mundi Latin America** — HTTP 403 — HTTP 403
 - **HBO Pop** — HTTP 403 — HTTP 403
 - **HBO Signature** — HTTP 444 — HTTP 444
 - **HBO Signature Asia** — Connection
+- **HBO Xtreme Latin America** — HTTP 403 — HTTP 403
 - **HBO Xtreme Latin America** — HTTP 403 — HTTP 403
 - **HBO Zone** — HTTP 444 — HTTP 444
 - **History** — HTTP 444 — HTTP 444
@@ -890,7 +945,7 @@ None.
 - **History Channel** — HTTP 444 — HTTP 444
 - **Hit** — HTTP 403 — HTTP 403
 - **Hits 360 TV [ ]** — Timeout
-- **HITS Movies** — Timeout
+- **HITS Movies** — HTTP 403 — HTTP 403
 - **HMTV (Nigeria)** — HTTP 204 — Empty response; not proof of a dead stream
 - **Hollywood** — Timeout
 - **Hollywood Ukraine** — Timeout
@@ -903,11 +958,12 @@ None.
 - **Jaihind TV** — HTTP 403 — HTTP 403
 - **Jalsha Movies** — Timeout
 - **Jalsha Movies** — Timeout
-- **Jalwa TV** — Timeout
+- **Jalwa TV** — Network
 - **Jamuna TV** — Timeout
 - **Jiangsu Movie Channel** — Timeout
 - **Jiangxi Movie Channel** — HTTP 403 — HTTP 403
 - **Jilin Movie Channel** — HTTP 567 — HTTP 567
+- **JimJam Europe** — HTTP 403 — HTTP 403
 - **Juice TV [ ]** — DNS
 - **kabel eins Doku** — HTTP 441 — HTTP 441
 - **Kairali Arabia** — HTTP 403 — HTTP 403
@@ -937,7 +993,7 @@ None.
 - **Kinowood** — HTTP 403 — HTTP 403
 - **Klasik [ ]** — TLS
 - **KN Music TV** — HTTP 403 — HTTP 403
-- **Komsan TV [ ]** — DNS
+- **Komsan TV [ ]** — Timeout
 - **Konul Music TV** — HTTP 403 — HTTP 403
 - **KpopTV Play** — TLS
 - **Kral Pop TV** — HTTP 403 — HTTP 403
@@ -948,6 +1004,7 @@ None.
 - **LaXitosa Panama [ ]** — TLS
 - **Lifetime Movies** — HTTP 444 — HTTP 444
 - **Live Music Channel** — Connection
+- **Love Nature** — TLS
 - **LRT Plius** — HTTP 403 — HTTP 403
 - **LTN Family** — Timeout
 - **M1 (Ukraine)** — Timeout
@@ -995,8 +1052,8 @@ None.
 - **Military History** — HTTP 444 — HTTP 444
 - **Military History** — HTTP 403 — HTTP 403
 - **Mini Disco [ ]** — HTTP 403 — HTTP 403
-- **MNX** — Timeout
-- **MNX** — Timeout
+- **MNX** — Network
+- **MNX** — Network
 - **Molahits TV** — Other
 - **Montones TV** — DNS
 - **Mooz Dance HD [ ]** — HTTP 403 — HTTP 403
@@ -1006,9 +1063,9 @@ None.
 - **Movieplex** — HTTP 444 — HTTP 444
 - **Movies Now** — Timeout
 - **Movies Now** — Timeout
-- **Movies Now** — Timeout
-- **Movies Now** — Timeout
-- **Movies Now** — Timeout
+- **Movies Now** — HTTP 403 — HTTP 403
+- **Movies Now** — Network
+- **Movies Now** — Network
 - **Movies!** — HTTP 403 — HTTP 403
 - **MovieSmart Turk** — HTTP 512 — HTTP 512
 - **MovieSphere CA** — HTTP 401 — HTTP 401
@@ -1069,14 +1126,13 @@ None.
 - **o2tv** — Timeout
 - **O! International** — HTTP 503 — HTTP 503
 - **Okko Futbol** — HTTP 400 — HTTP 400
-- **Onda 15 TV** — Timeout
 - **Ondambiental TV** — HTTP 403 — HTTP 403
 - **One Adria** — HTTP 403 — HTTP 403
 - **OSN Movies Action** — Connection
 - **Ostrosyuzhetnoye** — HTTP 403 — HTTP 403
 - **Outdoor Channel** — DNS
 - **Paighan TV** — Connection
-- **Pakapaka** — Timeout
+- **Pakapaka** — Network
 - **Pantalla Clasica EC [ ]** — TLS
 - **Paramount Movie Channel** — HTTP 401 — HTTP 401
 - **Paramount+ Picks** — HTTP 401 — HTTP 401
@@ -1103,6 +1159,8 @@ None.
 - **Pluto TV Cine Inspirador** — HTTP 401 — HTTP 401
 - **Pluto TV Cine Romance LatAm** — HTTP 401 — HTTP 401
 - **Pluto TV Cine Suspenso** — HTTP 401 — HTTP 401
+- **Pluto TV Comedy Movies** — HTTP 401 — HTTP 401
+- **Pluto TV Crime Drama** — HTTP 401 — HTTP 401
 - **Pluto TV Crime Drama CA** — HTTP 401 — HTTP 401
 - **Pluto TV Crime Movies** — HTTP 401 — HTTP 401
 - **Pluto TV Cult Films (United States)** — HTTP 401 — HTTP 401
@@ -1146,6 +1204,7 @@ None.
 - **Qmusic** — HTTP 403 — HTTP 403
 - **QTV-3** — Timeout
 - **Quiero Musica en mi Idioma** — HTTP 403 — HTTP 403
+- **R Plus Gold** — Timeout
 - **Raj Music Telugu** — HTTP 403 — HTTP 403
 - **Raj TV** — HTTP 400 — HTTP 400
 - **Rakuten TV Action Movies Austria** — HTTP 504 — HTTP 504
@@ -1164,7 +1223,7 @@ None.
 - **RTL Super** — HTTP 441 — HTTP 441
 - **RTV** — Timeout
 - **RTV (Bangladesh)** — Timeout
-- **RTV Glas Drine [ ]** — Timeout
+- **RTV Glas Drine [ ]** — Network
 - **Rupashi Bangla TV** — Timeout
 - **Russian Extreme Ultra** — Connection
 - **Russian MusicBox** — HTTP 403 — HTTP 403
@@ -1187,7 +1246,7 @@ None.
 - **Shemaroo Bollywood** — HTTP 500 — HTTP 500
 - **Shemaroo Bollywood** — HTTP 500 — HTTP 500
 - **Shemaroo Filmi Gaane** — HTTP 403 — HTTP 403
-- **Shiksha TV** — Timeout
+- **Shiksha TV** — Network
 - **Shokiruyushchee** — HTTP 403 — HTTP 403
 - **Shot TV** — HTTP 403 — HTTP 403
 - **Shubh Cinema TV** — HTTP 403 — HTTP 403
@@ -1205,26 +1264,27 @@ None.
 - **Somoy TV** — Timeout
 - **SONGTV Russia** — Timeout
 - **Sonic** — Timeout
-- **Sony Aath** — Timeout
+- **Sony Aath** — HTTP 403 — HTTP 403
 - **Sony Aath** — Timeout
 - **Sony Aath** — Timeout
 - **Sony Aath** — Timeout
 - **Sony Aath** — TLS
 - **Sony BBC Earth** — Timeout
-- **Sony Entertainment Television** — Timeout
-- **Sony Entertainment Television** — Timeout
+- **Sony Entertainment Television** — HTTP 403 — HTTP 403
+- **Sony Entertainment Television** — HTTP 403 — HTTP 403
 - **Sony KAL** — HTTP 416 — HTTP 416
 - **Sony Max** — Timeout
-- **Sony Max** — Timeout
-- **Sony Max** — Timeout
+- **Sony Max** — HTTP 403 — HTTP 403
+- **Sony Max** — Network
 - **Sony Max** — HTTP 444 — HTTP 444
 - **Sony Max** — Timeout
 - **Sony Movies** — HTTP 400 — HTTP 400
 - **Sony Movies** — HTTP 444 — HTTP 444
 - **Sony Movies (Brazil)** — Timeout
 - **Sony Movies Latin America** — Timeout
+- **Sony Movies Latin America** — HTTP 403 — HTTP 403
 - **Sony Pal** — HTTP 403 — HTTP 403
-- **Sony Pix** — Timeout
+- **Sony Pix** — Network
 - **Sony Sports Ten 1** — Timeout
 - **Sony Sports Ten 2** — Timeout
 - **Sony Sports Ten 3** — Timeout
@@ -1247,37 +1307,37 @@ None.
 - **Star Cinema** — HTTP 403 — HTTP 403
 - **Star Cinema** — HTTP 403 — HTTP 403
 - **Star Gold** — Timeout
-- **Star Gold** — Timeout
-- **Star Gold 2** — Timeout
-- **Star Gold Romance** — Timeout
-- **Star Gold Select** — Timeout
+- **Star Gold** — Network
+- **Star Gold 2** — Network
+- **Star Gold Romance** — Network
+- **Star Gold Select** — Network
 - **Star Jalsha** — Timeout
+- **Star Jalsha** — HTTP 403 — HTTP 403
 - **Star Jalsha** — Timeout
-- **Star Jalsha** — Timeout
-- **Star Kiran** — Timeout
+- **Star Kiran** — HTTP 403 — HTTP 403
 - **Star Movies** — Timeout
 - **Star Movies** — Timeout
-- **Star Movies (India)** — Timeout
+- **Star Movies (India)** — Network
 - **Star Movies (Portugal)** — Timeout
 - **Star Movies (Slovenia)** — Connection
 - **Star Movies Select** — Timeout
-- **Star Movies Select** — Timeout
+- **Star Movies Select** — Network
 - **Star News** — Timeout
 - **Star Plus** — Timeout
 - **Star Plus Televizija [ ]** — DNS
-- **Star Sports 2** — Timeout
+- **Star Sports 2** — HTTP 403 — HTTP 403
 - **Star Sports 2** — Timeout
 - **Star Sports 2 Telugu** — Timeout
 - **Star Sports 3** — Timeout
 - **Star Sports Select 1** — Timeout
-- **Star Sports Select 1** — Timeout
+- **Star Sports Select 1** — HTTP 403 — HTTP 403
 - **Star Sports Select 1** — Timeout
 - **Star Sports Select 2** — Timeout
 - **Star Tamil Television** — Timeout
 - **StarPlus (India)** — Timeout
 - **Stryk TV** — DNS
 - **Sun Bangla** — Timeout
-- **Sun TV** — HTTP 403 — HTTP 403
+- **Sun TV** — HTTP 400 — HTTP 400
 - **Sundance TV (Poland)** — Timeout
 - **Suspilne. Sport** — HTTP 403 — HTTP 403
 - **T Sports** — Timeout
@@ -1327,9 +1387,9 @@ None.
 - **Trace Urban Southern Africa** — HTTP 403 — HTTP 403
 - **Trace Vanilla Islands** — HTTP 403 — HTTP 403
 - **Travel Channel East** — HTTP 444 — HTTP 444
-- **Travelxp** — Timeout
+- **Travelxp** — HTTP 403 — HTTP 403
 - **Tropical Moon Cumbia TV** — Timeout
-- **TRT Cocuk** — Other
+- **TRT Diyanet Cocuk** — Other
 - **TSN 1** — HTTP 403 — HTTP 403
 - **TSN 2** — HTTP 403 — HTTP 403
 - **TSN 3** — HTTP 403 — HTTP 403
@@ -1399,24 +1459,24 @@ None.
 - **XITE Siempre Latino** — DNS
 - **Yes Movies Action** — HTTP 403 — HTTP 403
 - **Zee 24 Ghanta** — Timeout
-- **Zee Bangla** — Timeout
+- **Zee Bangla** — HTTP 403 — HTTP 403
 - **Zee Bangla** — Timeout
 - **Zee Bangla Sonar** — Timeout
 - **Zee Bangla Sonar** — Timeout
 - **Zee Cine Classic** — HTTP 403 — HTTP 403
 - **Zee Cinema** — Timeout
-- **Zee Cinema** — Timeout
-- **Zee Cinema** — Timeout
+- **Zee Cinema** — HTTP 403 — HTTP 403
+- **Zee Cinema** — HTTP 403 — HTTP 403
 - **Zee Comedy Nation** — HTTP 403 — HTTP 403
 - **Zee Dil Se** — HTTP 403 — HTTP 403
 - **Zee Horror Nights** — HTTP 403 — HTTP 403
 - **Zee South Flix** — HTTP 403 — HTTP 403
-- **Zee Talkies** — Timeout
+- **Zee Talkies** — Network
 - **Zee Tamil** — HTTP 403 — HTTP 403
 - **Zee Tamil [ ]** — HTTP 403 — HTTP 403
-- **Zee Thirai** — Timeout
+- **Zee Thirai** — Network
 - **Zee TV** — Timeout
-- **Zee TV** — Timeout
+- **Zee TV** — HTTP 403 — HTTP 403
 - **Zee TV** — Timeout
 - **Zoom** — HTTP 206 — HTML/JSON response may be an access restriction, not media
 - **Zoom** — HTTP 206 — HTML/JSON response may be an access restriction, not media
@@ -1424,47 +1484,51 @@ None.
 - **¡Viva Latino!** — HTTP 403 — HTTP 403
 - **9X Jalwa** — HTTP 504 — HTTP 504
 - **9XM** — Timeout
+- **beIN SPORTS 3** — Connection
+- **SA TV** — HTTP 500 — HTTP 500
 - **Steelbird Music** — TLS
-- **Suriyan TV** — HTTP 503 — HTTP 503
-- **AJ Applegate** — HTTP 403 — HTTP 403
 - **Alba 2** — HTTP 444 — HTTP 444
 - **Alba 3** — HTTP 444 — HTTP 444
 - **Alba 4** — HTTP 444 — HTTP 444
 - **Alura Jenson** — HTTP 403 — HTTP 403
-- **Amateur** — HTTP 403 — HTTP 403
-- **Anal Teen Angels** — HTTP 403 — HTTP 403
 - **AsiaN** — HTTP 444 — HTTP 444
 - **Babes TV** — HTTP 444 — HTTP 444
 - **Babes TV Russia** — HTTP 444 — HTTP 444
 - **Bang U** — HTTP 444 — HTTP 444
-- **BDSM** — HTTP 403 — HTTP 403
+- **Big Tits** — HTTP 403 — HTTP 403
 - **Blonde** — HTTP 444 — HTTP 444
-- **Brazzzers 1** — HTTP 403 — HTTP 403
-- **Bridgette B** — HTTP 403 — HTTP 403
+- **Brand New Amateurs** — HTTP 403 — HTTP 403
+- **Brazzers Europe** — HTTP 403 — HTTP 403
+- **Brazzers Extra** — HTTP 403 — HTTP 403
+- **Brazzers Rated** — HTTP 403 — HTTP 403
 - **Brunette** — HTTP 444 — HTTP 444
-- **Cherie Deville** — HTTP 403 — HTTP 403
 - **Cuckold** — HTTP 444 — HTTP 444
-- **Cum Perfection** — HTTP 403 — HTTP 403
 - **Elsa Jean** — HTTP 403 — HTTP 403
-- **Evil Angel** — HTTP 503 — HTTP 503
 - **Evil Angel** — HTTP 503 — HTTP 503
 - **Evolved Fights** — HTTP 503 — HTTP 503
 - **Exxxotica TV** — HTTP 444 — HTTP 444
 - **Fake Taxi 3** — HTTP 403 — HTTP 403
 - **Fap TV 6** — HTTP 444 — HTTP 444
 - **Gay 2** — HTTP 403 — HTTP 403
-- **Gay 3** — HTTP 403 — HTTP 403
 - **Gloryhole** — HTTP 503 — HTTP 503
-- **Hardcore** — HTTP 403 — HTTP 403
-- **Hilary Scott** — HTTP 503 — HTTP 503
-- **Holly Hendrix** — HTTP 503 — HTTP 503
+- **Group** — HTTP 503 — HTTP 503
+- **Group 2** — HTTP 503 — HTTP 503
+- **Hardcore** — HTTP 503 — HTTP 503
+- **Hookup Hotshot** — HTTP 503 — HTTP 503
 - **Jasmine Jae** — HTTP 403 — HTTP 403
-- **Kelly Divine** — HTTP 503 — HTTP 503
+- **Karma RX** — HTTP 503 — HTTP 503
 - **Kelsie Monroe** — HTTP 503 — HTTP 503
+- **Kenzie Reeves** — HTTP 503 — HTTP 503
 - **Latina** — HTTP 444 — HTTP 444
 - **LEO TV** — HTTP 444 — HTTP 444
+- **Lisa Ann** — HTTP 403 — HTTP 403
 - **Live Cams** — HTTP 444 — HTTP 444
+- **Luna Star** — HTTP 403 — HTTP 403
 - **Metro** — HTTP 403 — HTTP 403
+- **Mia Khalifa** — HTTP 403 — HTTP 403
+- **Mia Khalifa** — HTTP 403 — HTTP 403
+- **Milfs** — HTTP 403 — HTTP 403
+- **Mom Lovers** — HTTP 403 — HTTP 403
 - **Nicolette Shea** — HTTP 403 — HTTP 403
 - **Penthouse After Midnight** — HTTP 444 — HTTP 444
 - **Penthouse Black** — HTTP 444 — HTTP 444
@@ -1473,41 +1537,39 @@ None.
 - **Penthouse Reality TV** — HTTP 444 — HTTP 444
 - **Penthouse TV** — HTTP 444 — HTTP 444
 - **Pink Erotic 1** — HTTP 444 — HTTP 444
-- **Pink Erotic 3** — HTTP 403 — HTTP 403
 - **Pink Erotic 5** — HTTP 403 — HTTP 403
 - **Pink Erotic 5** — HTTP 444 — HTTP 444
-- **Pink Erotic 6** — HTTP 403 — HTTP 403
-- **PORNBOX 4K: BAEB** — HTTP 503 — HTTP 503
-- **PORNBOX 4K: CUM** — HTTP 503 — HTTP 503
-- **PORNBOX 4K: JAYS POV** — HTTP 503 — HTTP 503
+- **PORNBOX 4K: GIRL CUM** — HTTP 503 — HTTP 503
 - **PORNBOX 4K: LUBED PORN** — HTTP 503 — HTTP 503
 - **PORNBOX 4K: NANNY SPY** — HTTP 503 — HTTP 503
 - **PORNBOX 4K: SPANK MONSTER** — HTTP 503 — HTTP 503
-- **PORNBOX 4K: SPY FAM** — HTTP 403 — HTTP 403
+- **PORNBOX 4K: SPY FAM** — HTTP 503 — HTTP 503
 - **PORNBOX 4K: TINY** — HTTP 503 — HTTP 503
-- **PORNBOX GAY: BOY FUN** — HTTP 503 — HTTP 503
-- **PORNBOX: 1111 CUSTOMS** — HTTP 403 — HTTP 403
+- **PORNBOX GAY: BEEFCAKE HUNTER** — HTTP 503 — HTTP 503
 - **PORNBOX: ADULT TIME** — HTTP 503 — HTTP 503
-- **PORNBOX: ALL GROUP SEX** — HTTP 503 — HTTP 503
+- **PORNBOX: ALEX LEGEND** — HTTP 503 — HTTP 503
 - **PORNBOX: AMATEUR EURO** — HTTP 503 — HTTP 503
 - **PORNBOX: ASIAN FOOTJOB** — HTTP 503 — HTTP 503
 - **PORNBOX: ATK GIRLFRIENDS** — HTTP 503 — HTTP 503
 - **PORNBOX: AV TAXI** — HTTP 503 — HTTP 503
+- **PORNBOX: BABES** — HTTP 503 — HTTP 503
 - **PORNBOX: BANG BROS NETWORK** — HTTP 503 — HTTP 503
-- **PORNBOX: BIG BOOTY CITY** — HTTP 503 — HTTP 503
 - **PORNBOX: BLACKED** — HTTP 503 — HTTP 503
+- **PORNBOX: BLOW ME POV** — HTTP 503 — HTTP 503
+- **PORNBOX: BOX OF PORN** — HTTP 503 — HTTP 503
 - **PORNBOX: BRATTY SIS** — HTTP 503 — HTTP 503
-- **PORNBOX: BRAZZERS** — HTTP 503 — HTTP 503
 - **PORNBOX: BUMS BUS** — HTTP 503 — HTTP 503
+- **PORNBOX: CASTING COUCH** — HTTP 503 — HTTP 503
 - **PORNBOX: DAGFS** — HTTP 503 — HTTP 503
 - **PORNBOX: DDF BUSTY** — HTTP 503 — HTTP 503
 - **PORNBOX: DEEPER** — HTTP 503 — HTTP 503
 - **PORNBOX: DIGITAL PLAYGROUND** — HTTP 503 — HTTP 503
-- **PORNBOX: DOGFART NETWORK** — HTTP 503 — HTTP 503
+- **PORNBOX: DOG HOUSE** — HTTP 503 — HTTP 503
 - **PORNBOX: DORCEL CLUB** — HTTP 503 — HTTP 503
 - **PORNBOX: DREAMROOM** — HTTP 503 — HTTP 503
+- **PORNBOX: EXOTIC** — HTTP 503 — HTTP 503
 - **PORNBOX: FAKE HOSTEL** — HTTP 503 — HTTP 503
-- **PORNBOX: FAKE TAXI** — HTTP 503 — HTTP 503
+- **PORNBOX: FAMILY STROKES** — HTTP 503 — HTTP 503
 - **PORNBOX: FAMILY SWAP XXX** — HTTP 503 — HTTP 503
 - **PORNBOX: FILTHY KINGS** — HTTP 503 — HTTP 503
 - **PORNBOX: FIRST ANAL QUEST** — HTTP 503 — HTTP 503
@@ -1517,91 +1579,109 @@ None.
 - **PORNBOX: HENTAINED** — HTTP 503 — HTTP 503
 - **PORNBOX: HER LIMIT** — HTTP 503 — HTTP 503
 - **PORNBOX: HOLED** — HTTP 503 — HTTP 503
+- **PORNBOX: HORNY DREAM BABEZ** — HTTP 503 — HTTP 503
 - **PORNBOX: HORNY HOSTEL** — HTTP 503 — HTTP 503
 - **PORNBOX: HOT WIFE XXX** — HTTP 503 — HTTP 503
-- **PORNBOX: HUSSIE PASS** — HTTP 503 — HTTP 503
+- **PORNBOX: INTERRACIAL PASS** — HTTP 503 — HTTP 503
+- **PORNBOX: JOI BABES** — HTTP 503 — HTTP 503
 - **PORNBOX: KINKY FAMILY** — HTTP 503 — HTTP 503
-- **PORNBOX: KINKY INLAWS** — HTTP 503 — HTTP 503
 - **PORNBOX: KINKY SPA** — HTTP 503 — HTTP 503
+- **PORNBOX: LETHAL TEENS** — HTTP 503 — HTTP 503
 - **PORNBOX: LETS DOE IT** — HTTP 503 — HTTP 503
+- **PORNBOX: LIFE SELECTOR** — HTTP 503 — HTTP 503
 - **PORNBOX: LOVE HER FEET** — HTTP 503 — HTTP 503
-- **PORNBOX: LOVE HOME PORN** — HTTP 503 — HTTP 503
 - **PORNBOX: LUBED** — HTTP 503 — HTTP 503
 - **PORNBOX: LW PRODUCTIONS** — HTTP 503 — HTTP 503
 - **PORNBOX: MAMACITAZ** — HTTP 503 — HTTP 503
 - **PORNBOX: MANO JOB** — HTTP 503 — HTTP 503
-- **PORNBOX: MASSAGE ROOMS** — HTTP 503 — HTTP 503
+- **PORNBOX: MAX J** — HTTP 503 — HTTP 503
 - **PORNBOX: MOFOS** — HTTP 503 — HTTP 503
+- **PORNBOX: MOM TEACH SEX** — HTTP 403 — HTTP 403
 - **PORNBOX: MOM XXX** — HTTP 503 — HTTP 503
+- **PORNBOX: MY 18 TEENS** — HTTP 503 — HTTP 503
 - **PORNBOX: MY DIRTY HOBBY** — HTTP 503 — HTTP 503
 - **PORNBOX: MY FAMILY PIES** — HTTP 503 — HTTP 503
 - **PORNBOX: MY LIFE IN MIAMI** — HTTP 503 — HTTP 503
+- **PORNBOX: MY PERVY FAMILY** — HTTP 403 — HTTP 403
 - **PORNBOX: MYLF** — HTTP 503 — HTTP 503
 - **PORNBOX: NEW SENSATIONS** — HTTP 503 — HTTP 503
 - **PORNBOX: NF BUSTY** — HTTP 503 — HTTP 503
 - **PORNBOX: NUBILE FILMS** — HTTP 503 — HTTP 503
 - **PORNBOX: PASSION** — HTTP 503 — HTTP 503
-- **PORNBOX: PERV MOM** — HTTP 503 — HTTP 503
+- **PORNBOX: PERV CITY** — HTTP 503 — HTTP 503
+- **PORNBOX: PERV MOM** — HTTP 403 — HTTP 403
 - **PORNBOX: POOKSI** — HTTP 503 — HTTP 503
+- **PORNBOX: PORN WORLD HARDCORE** — HTTP 503 — HTTP 503
 - **PORNBOX: PORNHOCHIC** — HTTP 503 — HTTP 503
-- **PORNBOX: POV MASTERS** — HTTP 403 — HTTP 403
+- **PORNBOX: POV MASTERS** — HTTP 503 — HTTP 503
 - **PORNBOX: PRIVATE** — HTTP 503 — HTTP 503
 - **PORNBOX: PRIVATE SOCIETY** — HTTP 503 — HTTP 503
-- **PORNBOX: PUBA** — HTTP 503 — HTTP 503
+- **PORNBOX: PUBA** — HTTP 403 — HTTP 403
+- **PORNBOX: PUBLIC AGENT** — HTTP 503 — HTTP 503
 - **PORNBOX: PURE MATURE** — HTTP 503 — HTTP 503
 - **PORNBOX: RAW ATTACK** — HTTP 503 — HTTP 503
+- **PORNBOX: REALITY JUNKIES** — HTTP 503 — HTTP 503
 - **PORNBOX: REALITY KINGS** — HTTP 503 — HTTP 503
-- **PORNBOX: SHAGGING MOMS** — HTTP 503 — HTTP 503
 - **PORNBOX: SHE IS NERDY** — HTTP 503 — HTTP 503
 - **PORNBOX: SLIM** — HTTP 503 — HTTP 503
-- **PORNBOX: SOFIE MARIE XXX** — HTTP 503 — HTTP 503
+- **PORNBOX: SOFIE MARIE XXX** — HTTP 403 — HTTP 403
+- **PORNBOX: STROKIES** — HTTP 503 — HTTP 503
 - **PORNBOX: SUGAR BABES TV** — HTTP 503 — HTTP 503
 - **PORNBOX: SWEETHEART PORN** — HTTP 503 — HTTP 503
 - **PORNBOX: THE WHITE BOXXX** — HTTP 503 — HTTP 503
-- **PORNBOX: TWISTY** — HTTP 403 — HTTP 403
-- **Princess Cum** — HTTP 503 — HTTP 503
+- **PORNBOX: TRUE AMATEURS** — HTTP 503 — HTTP 503
+- **PORNBOX: TWISTY** — HTTP 503 — HTTP 503
 - **Pure Babes** — HTTP 444 — HTTP 444
+- **Pure Taboo** — HTTP 503 — HTTP 503
 - **Rated** — HTTP 503 — HTTP 503
-- **Rated 3** — HTTP 503 — HTTP 503
+- **Rated 3** — HTTP 403 — HTTP 403
+- **Real Wife Stories** — HTTP 503 — HTTP 503
 - **Reality Kings** — HTTP 503 — HTTP 503
 - **Reality Kings** — HTTP 503 — HTTP 503
-- **Riley Reid** — HTTP 403 — HTTP 403
+- **Riley Reid** — HTTP 503 — HTTP 503
 - **ShopLyfter** — HTTP 503 — HTTP 503
-- **STARS EXCLUSIVE: ADRIANA CHECHIK** — HTTP 403 — HTTP 403
+- **STARS EXCLUSIVE: ABELLA DANGER** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: ALINA LOPEZ** — HTTP 503 — HTTP 503
-- **STARS EXCLUSIVE: ANGELA WHITE** — HTTP 403 — HTTP 403
-- **STARS EXCLUSIVE: ARIANA MARIE** — HTTP 403 — HTTP 403
-- **STARS EXCLUSIVE: AUGUST AMES** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: ANGELA WHITE** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: ARIANA MARIE** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: AUTUMN FALLS** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: BLAKE BLOSSOM** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: BRANDI LOVE** — HTTP 503 — HTTP 503
-- **STARS EXCLUSIVE: ELSA JEAN** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: DANI DANIELS** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: EMILY WILLIS** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: EVA LOVIA** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: JESSA RHODES** — HTTP 503 — HTTP 503
-- **STARS EXCLUSIVE: LENA PAUL** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: LANA RHOADES** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: LISA ANN** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: MADISON IVY** — HTTP 503 — HTTP 503
 - **STARS EXCLUSIVE: MIA MALKOVA** — HTTP 503 — HTTP 503
-- **STARS EXCLUSIVE: UMA JOLIE** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: NICOLE ANISTON** — HTTP 503 — HTTP 503
+- **STARS EXCLUSIVE: VALENTINA NAPPI** — HTTP 503 — HTTP 503
 - **Strap on** — HTTP 503 — HTTP 503
-- **Swallowed** — HTTP 503 — HTTP 503
-- **Teen Red TV** — HTTP 503 — HTTP 503
+- **Tiny** — HTTP 503 — HTTP 503
+- **Trans** — HTTP 503 — HTTP 503
 - **True Anal** — HTTP 503 — HTTP 503
-- **Uniform** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: BIGTITTYGOTHEGG** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: CARLACUTE** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: CHERRY GRACE** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: CHESSIE RAE** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: DIANA DANIELS** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: ELLA KOJIRO** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: KRISS KISS** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: LEAH MEOW** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: LUXURYGIRL** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: MIKANIKA69** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: MINI DIVA** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: NOFACEGIRL** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: MOLLYREDWOLF** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: NOTSOAMATEUR** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: NYNA FERRAGNI** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: PAMSNUSNU** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: PURPLE BITCH** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: SECRETCRUSH** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: REISLIN** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: SHAIDEN ROUGE** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: SOLAZOLA** — HTTP 503 — HTTP 503
-- **VERIFIED AMATEURS: TINNA ANGEL** — HTTP 503 — HTTP 503
+- **VERIFIED AMATEURS: TESSA WINTERS** — HTTP 503 — HTTP 503
 - **VERIFIED AMATEURS: YINYLEON** — HTTP 503 — HTTP 503
-- **Veronica Avluv** — HTTP 403 — HTTP 403
 - **Violet Myers** — HTTP 503 — HTTP 503
 - **Vivid TV Europe** — HTTP 444 — HTTP 444
 - **Vixen** — HTTP 444 — HTTP 444
+- **Wank It Now** — HTTP 503 — HTTP 503
