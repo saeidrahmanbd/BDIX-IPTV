@@ -109,7 +109,7 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
                     self.assertEqual(attrs.get("tvg-language"), "spa")
                     self.assertTrue(attrs.get("tvg-logo", "").endswith("/" + logo_filename))
 
-    def test_heritage_plus_has_verified_english_language_without_unverified_logo(self):
+    def test_heritage_plus_uses_custom_channel_artwork_and_verified_english_language(self):
         rows = playlist_rows(ROOT / "IPTV-Playlist.m3u")
         matches = [
             row for row in rows
@@ -119,7 +119,7 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         ]
         self.assertEqual(len(matches), 1)
         self.assertEqual(matches[0]["attrs"].get("tvg-language"), "eng")
-        self.assertFalse(matches[0]["attrs"].get("tvg-logo"))
+        self.assertEqual(matches[0]["attrs"].get("tvg-logo"), "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/heritage-plus-custom.svg")
         self.assertEqual(matches[0]["attrs"].get("tvg-chno"), "839")
 
     def test_main_playlist_has_no_empty_logo_attributes(self):
