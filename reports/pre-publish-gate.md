@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-22T03:02:56+00:00**
-Source playlist SHA-256: **1dd1ca5d6812e3d1b86d9a64f982cb457fc5f398a8fa303c8f698ee838868a11**
+Generated: **2026-12-22T03:09:53+00:00**
+Source playlist SHA-256: **7244a58301a970fc21929556b77fd57fc4bb183c686e751330265fd672fa346c**
 
 Status: **PASS**
 
@@ -13,19 +13,19 @@ Status: **PASS**
 - Review entries reclassified: **0**
 - Review entries promoted: **0**
 - Review entries deleted: **0**
-- Duplicate primary identities (all): **0**
+- Duplicate primary identities (all): **2**
 - New/changed duplicate primary identities (blocking): **0**
-- Pre-existing duplicate primary identities preserved unchanged: **0**
+- Pre-existing duplicate primary identities preserved unchanged: **2**
 - Duplicate primary channel numbers (all): **0**
 - New/changed duplicate primary channel numbers (blocking): **0**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
 - Permanently banned channel entries across all IPTV groups: **0**
-- Primary entries missing channel numbers: **4**
-- Primary channel-number sequence issues (non-blocking; existing row order is protected): **21**
-- Numbered review entries: **10**
-- Same-ID metadata name conflicts: **0**
-- Orphan Backup entries: **11**
-- Active rows with incomplete required metadata: **4**
+- Primary entries missing channel numbers: **0**
+- Primary channel-number sequence issues (non-blocking; existing row order is protected): **24**
+- Numbered review entries: **0**
+- Same-ID metadata name conflicts: **1**
+- Orphan Backup entries: **0**
+- Active rows with incomplete required metadata: **7**
 - tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **0**
 - Raw resolution/geoblock name tags: **0**
@@ -42,7 +42,7 @@ Status: **PASS**
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
 
 ## Channel-Number Sequence Review
-Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **21**.
+Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **24**.
 
 ## Blocking Reasons
 No hard safety blockers detected.
@@ -57,11 +57,10 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- orphan Backup entries awaiting owner review: 11
-- active entries with incomplete identity/country/logo metadata: 4
-- primary entries missing tvg-chno: 4
-- Backup/Review/discovery entries still numbered: 10
-- New queue candidates pending owner review: 9
+- pre-existing duplicate primary identities preserved unchanged: 2
+- active entries with incomplete identity/country/logo metadata: 7
+- same-ID metadata name conflicts: 1
+- New queue candidates pending owner review: 6
 
 ## Review-queue logo gaps
 
@@ -71,7 +70,7 @@ None.
 
 ## Metadata conflicts
 
-None.
+- **zeebangla.in@hd** — Zee Bangla HD [Indian Bangla]; Zee Bangla [Indian Bangla]; Zee Bangla [Backup]; Zee Bangla [Backup]
 
 ## Raw name tags
 
@@ -80,10 +79,7 @@ None.
 ## Queue validation
 
 - PTV Sports has provisional/unverified queue country PK
-- PUBLIC TV Folk music country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
-- Rv tv folk songs country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
 - SportOutdoor tv has provisional/unverified queue country missing
-- tharun movies country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
 - Thikana TV has provisional/unverified queue country US
 - Thikana TV has provisional/unverified queue country US
 - Thikana TV has provisional/unverified queue country US

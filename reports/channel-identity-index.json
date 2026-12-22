@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T03:03:42+00:00",
+  "generated": "2026-12-22T03:10:38+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -121,7 +121,7 @@
         "54"
       ],
       "groups": [
-        "New Channels"
+        "Indian Movies"
       ],
       "streams": 1,
       "primary": 1,
@@ -164,7 +164,7 @@
         "854"
       ],
       "groups": [
-        "New Channels"
+        "Indian Music"
       ],
       "streams": 1,
       "primary": 1,
@@ -178,7 +178,7 @@
         "859"
       ],
       "groups": [
-        "New Channels"
+        "Indian Music"
       ],
       "streams": 1,
       "primary": 1,
@@ -208,11 +208,12 @@
       ],
       "groups": [
         "Backup",
+        "Indian Music",
         "Review"
       ],
       "streams": 5,
-      "primary": 3,
-      "backup": 2
+      "primary": 4,
+      "backup": 1
     },
     "9xjhakaas": {
       "names": [
@@ -222,12 +223,12 @@
         "9xjhakaas.in@sd"
       ],
       "groups": [
-        "Backup",
+        "Indian Music",
         "Review"
       ],
       "streams": 3,
-      "primary": 2,
-      "backup": 1
+      "primary": 3,
+      "backup": 0
     },
     "9xm": {
       "names": [
@@ -254,11 +255,12 @@
       ],
       "groups": [
         "Backup",
+        "Indian Music",
         "Review"
       ],
       "streams": 6,
-      "primary": 2,
-      "backup": 4
+      "primary": 3,
+      "backup": 3
     },
     "aakaashaath": {
       "names": [
@@ -269,11 +271,12 @@
       ],
       "groups": [
         "Backup",
+        "Indian Entertainment",
         "Review"
       ],
       "streams": 4,
-      "primary": 1,
-      "backup": 3
+      "primary": 2,
+      "backup": 2
     },
     "aamarbangla": {
       "names": [
@@ -4676,12 +4679,12 @@
         "ddbihar.in@sd"
       ],
       "groups": [
-        "Backup",
+        "Indian Entertainment",
         "Review"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "ddchandana": {
       "names": [
@@ -8248,8 +8251,7 @@
       ],
       "groups": [
         "Backup",
-        "Indian Entertainment",
-        "New Channels"
+        "Indian Entertainment"
       ],
       "streams": 3,
       "primary": 2,
@@ -9868,7 +9870,7 @@
         "oyemusic.in"
       ],
       "groups": [
-        "New Channels"
+        "Indian Music"
       ],
       "streams": 1,
       "primary": 1,
@@ -10241,12 +10243,11 @@
         "pocketfilms.in"
       ],
       "groups": [
-        "Backup",
-        "Indian Movies"
+        "Review"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "pogo": {
       "names": [
@@ -11534,7 +11535,7 @@
         "sindhtv.pk@sd"
       ],
       "groups": [
-        "Review"
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -13057,8 +13058,7 @@
         "timetelevision.us"
       ],
       "groups": [
-        "Bangladesh",
-        "New Channels"
+        "Bangladesh"
       ],
       "streams": 2,
       "primary": 2,
@@ -14322,13 +14322,13 @@
         "zeebangla.in@sd"
       ],
       "groups": [
+        "Backup",
         "Indian Bangla",
-        "New Channels",
         "Review"
       ],
       "streams": 6,
-      "primary": 6,
-      "backup": 0
+      "primary": 4,
+      "backup": 2
     },
     "zeebanglacinema": {
       "names": [

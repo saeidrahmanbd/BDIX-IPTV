@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-22T03:03:42+00:00**
-IPTV-Playlist.m3u SHA-256: **1dd1ca5d6812e3d1b86d9a64f982cb457fc5f398a8fa303c8f698ee838868a11**
+Generated: **2026-12-22T03:10:38+00:00**
+IPTV-Playlist.m3u SHA-256: **7244a58301a970fc21929556b77fd57fc4bb183c686e751330265fd672fa346c**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,12 +23,13 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1590 |
-| Reachable | 1404 |
-| Failed this check | 186 |
+| Reachable | 1398 |
+| Failed this check | 192 |
 | Persistent failures (3+ consecutive) | 93 |
 
 ### Persistent failures
 
+- **Sindh TV** — Pakistani — consecutive failed days: **4** — HTTP 404
 - **8XM** — Review — consecutive failed days: **23** — HTTP 404
 - **A Sports** — Review — consecutive failed days: **5** — HTTP 404
 - **A Sports** — Review — consecutive failed days: **14** — HTTP 404
@@ -49,7 +50,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Bangla Vision** — Review — consecutive failed days: **14** — HTTP 404
 - **Bijoy TV** — Review — consecutive failed days: **14** — HTTP 404
 - **Bijoy TV** — Review — consecutive failed days: **5** — HTTP 404
-- **Biswa Bangla 24** — Review — consecutive failed days: **6** — HTTP 404
+- **Biswa Bangla 24** — Review — consecutive failed days: **6** — HTTP 500
 - **Boishakhi TV** — Review — consecutive failed days: **14** — HTTP 404
 - **Boishakhi TV** — Review — consecutive failed days: **14** — HTTP 404
 - **Bollywood** — Review — consecutive failed days: **22** — HTTP 404
@@ -112,7 +113,6 @@ Generated from the current playlist and latest available stream-health report. C
 - **Real Madrid TV** — Review — consecutive failed days: **12** — HTTP 404
 - **SA TV** — Review — consecutive failed days: **14** — HTTP 404
 - **SR MUSIC** — Review — consecutive failed days: **3** — HTTP 404
-- **Sindh TV** — Review — consecutive failed days: **4** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **5** — HTTP 404
 - **Somoy TV** — Review — consecutive failed days: **14** — HTTP 404
 - **Star Sports 2** — Review — consecutive failed days: **14** — HTTP 404
@@ -200,8 +200,8 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | T Sports | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/130714.ts |
 | Zee Action | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/967.ts |
 | Zee Anmol | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/203.ts |
+| Zee Bangla | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
 | TLC | New Channels | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/36.ts |
-| Zee Bangla | New Channels | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/98881.ts |
 
 ## Proxy / Worker-Host Routes
 
