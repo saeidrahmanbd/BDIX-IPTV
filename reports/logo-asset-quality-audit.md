@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-22T07:31:10+00:00**
+Generated: **2026-12-22T07:51:58+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **75e723944c5c8f5c22dbc78dcac33f19a3e30289c1b66db0b4ee693064b127e9**
-- International-Playlist.m3u SHA-256: **9afe5ed6142f24c0c564ff7a3f041f68cbd24bd33eb47a1d4d41a62d81a8e7ed**
+- International-Playlist.m3u SHA-256: **14e14d50424f781e7bc7e3c7aaedba89f8df00ecba0f07213653501616b05fa5**
 
 ## Summary
 
@@ -222,7 +222,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | weertfm-tv-720p-ddd45e23b0.png | 87×58 | no |
 | zapadoslovenska-tv-efb593b5ad.png | 56×56 | no |
 | zitata-tv-54a6d4cfe7.png | 257×55 | no |
-| venus-media-45f5ee4041.png | 143×60 | no |
+| venus-media-45f5ee4041.png | 143×60 | yes |
 | verified-jiangxi-movie-channel-af3d68dc09.png | 80×50 | no |
 | verified-kineko-1080p-9b52409008.png | 185×32 | no |
 | verified-kino-2-1080p-b91131ba52.png | 186×62 | no |

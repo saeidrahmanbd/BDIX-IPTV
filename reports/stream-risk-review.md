@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-12-22T07:31:59+00:00**
+Generated: **2026-12-22T07:52:47+00:00**
 IPTV-Playlist.m3u SHA-256: **75e723944c5c8f5c22dbc78dcac33f19a3e30289c1b66db0b4ee693064b127e9**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
@@ -23,13 +23,13 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1536 |
-| Reachable | 1357 |
-| Failed this check | 179 |
+| Reachable | 1356 |
+| Failed this check | 180 |
 | Persistent failures (3+ consecutive) | 92 |
 
 ### Persistent failures
 
-- **Biswa Bangla 24** — Bangladesh — consecutive failed days: **6** — HTTP 500
+- **Biswa Bangla 24** — Bangladesh — consecutive failed days: **6** — 200
 - **8XM** — Review — consecutive failed days: **23** — HTTP 404
 - **A Sports** — Review — consecutive failed days: **5** — HTTP 404
 - **A Sports** — Review — consecutive failed days: **14** — HTTP 404
