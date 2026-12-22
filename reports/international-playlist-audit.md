@@ -7,8 +7,8 @@
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1740
-- Pre-existing Review rows preserved: **1268**
+- Backup, Review and protected holding rows examined: 1738
+- Pre-existing Review rows preserved: **1266**
 - Protected/legacy rows quarantined in Review: **1**
 - Matching alternate streams retained in Backup: 462
 - True orphan Backup rows evaluated: 8
@@ -57,11 +57,11 @@
 - Indian Movies: 74
 - Indian Music: 64
 - Indonesia: 1
-- International: 91
+- International: 96
 - Iran: 21
 - Iraq: 7
 - Italy: 34
-- Kids: 128
+- Kids: 129
 - Lebanon: 6
 - Mexico: 18
 - Netherlands: 11
@@ -87,7 +87,7 @@
 - Uzbekistan: 5
 - Venezuela: 7
 - Vietnam: 11
-- Review: 1291
+- Review: 1285
 - Backup: 462
 - Adult: 392
 - Fashion TV: 1
