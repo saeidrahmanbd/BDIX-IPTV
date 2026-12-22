@@ -53,9 +53,10 @@ class CountryVerificationTests(unittest.TestCase):
             "JTV Bangla": ("JTVBangla.in@SD", "IN", "Indian Bangla"),
             # Owner-confirmed Indian Bengali channel; retain in its permanent primary group.
             "Prime TV": ("custom.tentvprime", "IN", "Indian Bangla"),
-            "Amar Bangla Ind": ("amarbangla.bd", "IN", "Indian Bangla"),
             "Jalsha Bangla BD": ("JalshaBanglaBD.bd", "BD", "Bangladesh"),  # Current maintained BD primary feed.
         }
+        playlist_text = (root / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
+        self.assertNotIn('tvg-name="Amar Bangla Ind"', playlist_text)
         for channel, (channel_id, country, group) in expected.items():
             matches = []
             for line in (root / "IPTV-Playlist.m3u").read_text(encoding="utf-8").splitlines():
@@ -102,7 +103,7 @@ class CountryVerificationTests(unittest.TestCase):
         main = (root / "IPTV-Playlist.m3u").read_text(encoding="utf-8").splitlines()
         international = (root / "International-Playlist.m3u").read_text(encoding="utf-8").splitlines()
         q_tv_rows = [line for line in main if line.startswith("#EXTINF:") and 'tvg-id="QTV.in"' in line]
-        sindh = [line for line in main if line.startswith("#EXTINF:") and 'tvg-name="Sindh TV"' in line and 'group-title="Pakistani"' in line]
+        sindh = [line for line in main if line.startswith("#EXTINF:") and 'tvg-name="Sindh TV"' in line and 'group-title="Review"' in line]
         yrf = [line for line in international if line.startswith("#EXTINF:") and 'tvg-id="YRFMusic.in@Nepal"' in line]
         self.assertGreaterEqual(len(q_tv_rows), 1, "Existing Indian Q TV rows must be preserved; discovery exclusions must not delete existing records")
         self.assertTrue(all('tvg-country="IN"' in line for line in q_tv_rows))

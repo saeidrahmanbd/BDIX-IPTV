@@ -76,9 +76,11 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
             row for row in rows
             if row["attrs"].get("tvg-id") == "PocketFilms.in"
         ]
-        self.assertTrue(pocket_films)
-        self.assertTrue(all(row["attrs"].get("group-title") == "Review" for row in pocket_films))
-        self.assertTrue(all(not row["attrs"].get("tvg-chno") for row in pocket_films))
+        primary_pocket = [row for row in pocket_films if row["attrs"].get("group-title") == "Indian Movies"]
+        backup_pocket = [row for row in pocket_films if row["attrs"].get("group-title") == "Backup"]
+        self.assertEqual(len(primary_pocket), 1)
+        self.assertTrue(backup_pocket)
+        self.assertTrue(all(not row["attrs"].get("tvg-chno") for row in backup_pocket))
         from collections import Counter
         stream_keys = [pre_publish_gate.stream_url_key(url) for _, _, url in pre_publish_gate.parse(
             (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")

@@ -85,8 +85,6 @@ EPG_ALIASES = {
     "custom.maxsport4": ["MAX.Sport.4.bg"],
     "custom.spiler1": ["Spíler1.TV.hu"],
     "custom.spiler2": ["Spíler2.TV.hu"],
-    "custom.sport1hungary": ["Sport1.hu"],
-    "custom.sport2hungary": ["Sport2.hu"],
     "custom.willowextra": ["Willow.2.Xtra.us2"],
     # Verified India EPG source identities for the 2026-11-22 playlist import.
     "DDKashir.in@SD": ["DD.Kashir.in", "577429", "142788", "LIVETV_LIVETVCHANNEL_DD_KASHIR", "jtv716", "716"],
