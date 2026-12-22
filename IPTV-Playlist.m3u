@@ -92,7 +92,7 @@ https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/tra
 https://mtv.sunplex.live/MAASRANGA/index.m3u8
 #EXTINF:-1 tvg-id="MatribhumiTV.bd" tvg-name="Matribhumi TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/matri-bhumi-tv.png" tvg-chno="45" channel-id="MatribhumiTV.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Matribhumi TV
 https://live.playmax.live/matribhumi/index.m3u8
-#EXTINF:-1 tvg-id="MeTV.bd" tvg-name="Me TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/me-tv.svg" tvg-chno="1043" channel-id="MeTV.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Me TV
+#EXTINF:-1 tvg-id="MeTV.bd" tvg-name="Me TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/me-tv.png" tvg-chno="1043" channel-id="MeTV.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Me TV
 http://103.175.242.10:8080/metv/index.m3u8
 #EXTINF:-1 tvg-id="MohonaTV.bd" tvg-name="Mohona TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mohona-tv-a1da8879e5.png" tvg-chno="47" channel-id="MohonaTV.bd" tvg-country="BD" tvg-language="ben" group-title="Bangladesh",Mohona TV
 https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
@@ -232,7 +232,7 @@ https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
 https://jmp2.uk/stvp-IN4000600Q
 #EXTINF:-1 tvg-id="BollywoodClassic.in" tvg-name="Bollywood Classic" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bollywood-classic-hd.png" tvg-chno="111" channel-id="BollywoodClassic.in" tvg-country="IN" tvg-language="hin" group-title="Indian Movies",Bollywood Classic
 https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
-#EXTINF:-1 tvg-id="BollywoodHD.in" tvg-name="Bollywood HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bollywood-hd.svg" tvg-chno="1041" channel-id="BollywoodHD.in" tvg-country="IN" tvg-language="hin" group-title="Indian Movies",Bollywood HD
+#EXTINF:-1 tvg-id="BollywoodHD.in" tvg-name="Bollywood HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bollywood-hd.png" tvg-chno="1041" channel-id="BollywoodHD.in" tvg-country="IN" tvg-language="hin" group-title="Indian Movies",Bollywood HD
 http://185.121.1.163:8083/Bollywood/index.m3u8
 #EXTINF:-1 tvg-id="CCTVKunnamkulam.in@SD" tvg-name="CCTV Kunnamkulam" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv-kunnamkulam-62fa6fc277ae8c5e526d.png" tvg-chno="112" channel-id="CCTVKunnamkulam.in@SD" tvg-country="IN" tvg-language="mal" x-discovery-source-country="IN" group-title="Indian Movies",CCTV Kunnamkulam
 https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/playlist.m3u8
@@ -876,7 +876,7 @@ https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
 https://vodzong.mjunoon.tv:8087/streamtest/AVTKhyber-114/playlist.m3u8
 #EXTINF:-1 tvg-id="BolEntertainment.pk@SD" tvg-name="Bol Entertainment" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bol-entertainment.png" tvg-chno="426" channel-id="BolEntertainment.pk@SD" tvg-country="PK" tvg-language="urd" group-title="Pakistani",Bol Entertainment
 https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8
-#EXTINF:-1 tvg-id="BSTV.pk" tvg-name="BSTV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bstv-pakistan.svg" tvg-chno="1042" channel-id="BSTV.pk" tvg-country="PK" tvg-language="urd" group-title="Pakistani",BSTV
+#EXTINF:-1 tvg-id="BSTV.pk" tvg-name="BSTV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bstv-pakistan.png" tvg-chno="1042" channel-id="BSTV.pk" tvg-country="PK" tvg-language="urd" group-title="Pakistani",BSTV
 https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="FalakTV.pk@SD" tvg-name="Falak TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/falak-tv.png" tvg-chno="427" channel-id="FalakTV.pk@SD" tvg-country="PK" tvg-language="urd" group-title="Pakistani",Falak TV
 https://falak.rst.ae/index.m3u8
@@ -1290,7 +1290,7 @@ https://streams2.sofast.tv/ptnr-yupptv/title-BEST_THRILLER_YUPPTV/v1/master/611d
 https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="CaliforniaMusicChannel.us@SD" tvg-name="California Music Channel" tvg-chno="1039" channel-id="CaliforniaMusicChannel.us@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/california-music-channel.png" tvg-country="US" tvg-language="eng" group-title="International",California Music Channel
 https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="CBNTVUSA.us" tvg-name="CBN TV USA" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cbn-tv-usa.svg" tvg-chno="1040" channel-id="CBNTVUSA.us" tvg-country="US" tvg-language="ben" group-title="International",CBN TV USA
+#EXTINF:-1 tvg-id="CBNTVUSA.us" tvg-name="CBN TV USA" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cbn-tv-usa.png" tvg-chno="1040" channel-id="CBNTVUSA.us" tvg-country="US" tvg-language="ben" group-title="International",CBN TV USA
 https://live.cbntvusa.net/hls/cbntv/index.m3u8
 #EXTINF:-1 tvg-id="custom.cinenanar" tvg-name="Cine Nanar" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/cine-nanar-1080p.png" tvg-chno="638" channel-id="custom.cinenanar" tvg-country="FR" tvg-language="fra" group-title="International",Cine Nanar
 https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
@@ -1676,7 +1676,7 @@ https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/
 https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8
 #EXTINF:-1 tvg-id="Getfactual.us" tvg-name="Get Factual" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/get-factual.png" tvg-chno="838" channel-id="Getfactual.us" tvg-country="US" tvg-language="eng" group-title="Documentaries",Get Factual
 https://d1nhni5l2n8hjt.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rzh07me7cf8x7/gf.m3u8
-#EXTINF:-1 tvg-id="custom.heritage" tvg-name="Heritage+" tvg-chno="839" channel-id="custom.heritage" tvg-country="INT" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/heritage-plus-custom.svg" group-title="Documentaries",Heritage+
+#EXTINF:-1 tvg-id="custom.heritage" tvg-name="Heritage+" tvg-chno="839" channel-id="custom.heritage" tvg-country="INT" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/heritage-plus-custom.png" group-title="Documentaries",Heritage+
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e4523706-f2a8-4b0f-b081-40fe59a46f81/manifest.m3u8
 #EXTINF:-1 tvg-id="custom.history2" tvg-name="History2" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/history2-f33d5987d7729a805ebd.png" tvg-chno="845" channel-id="custom.history2" tvg-country="INT" tvg-language="und" group-title="Documentaries",History2
 http://88.212.15.50/live/test_h2/playlist.m3u8
