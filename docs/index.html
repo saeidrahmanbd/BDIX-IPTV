@@ -13,7 +13,7 @@
   <link rel="alternate" hreflang="en" href="https://saeidrahmanbd.github.io/BDIX-IPTV/">
   <link rel="alternate" hreflang="bn" href="https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html">
   <link rel="alternate" hreflang="x-default" href="https://saeidrahmanbd.github.io/BDIX-IPTV/">
-  <link rel="stylesheet" href="home.css?v=20261222-4">
+  <link rel="stylesheet" href="home.css?v=20261222-5">
   <meta name="theme-color" content="#091a33">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BDIX-IPTV">
@@ -107,7 +107,7 @@
   </script>
 
   <script type="application/ld+json">
-  {
+{
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
@@ -116,7 +116,7 @@
       "name": "Where can I find a Bangladesh IPTV M3U playlist?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Visit the BDIX-IPTV playlist guide to choose between the Master Playlist and the expanded International Playlist, a worldwide collection featuring country-based channel groups and an Adult category exclusive to it."
+        "text": "Visit the playlist guide to choose either the Master IPTV playlist or the separate International playlist. Both provide organized M3U/M3U8 channel references for compatible IPTV players."
       }
     },
     {
@@ -132,23 +132,7 @@
       "name": "Does BDIX-IPTV host live TV channels?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "BDIX-IPTV brings together organized M3U/M3U8 playlist references, channel information and viewing resources for compatible IPTV players. Playback is delivered by the respective stream providers and can vary with provider, network, region and player."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does BDIX-IPTV provide an XMLTV EPG?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. The Master IPTV playlist uses the public XMLTV programme guide. The International playlist is not an EPG target. Schedules appear only where matching master channel IDs and programme data are available."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the difference between the main and International playlists?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "IPTV-Playlist.m3u is the Master Playlist, bringing together Bangladesh, India, Pakistan, sports and selected international channels, complemented by religious, kids and documentary categories. International-Playlist.m3u is the complete superset: it contains every Master Playlist channel, adds eligible worldwide channels and includes an Adult category exclusive to the International Playlist. See the playlist guide for both direct URLs."
+        "text": "BDIX-IPTV provides organized M3U/M3U8 playlist references, channel information and viewing resources for compatible IPTV players. Playback is delivered by the respective stream providers and can vary by provider, network, region and player."
       }
     },
     {
@@ -156,7 +140,23 @@
       "name": "Does the main IPTV playlist include sports channels?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. The main IPTV-Playlist.m3u includes a dedicated Sports group, with examples such as T Sports, Star Sports, Sony Sports Ten, beIN SPORTS, ESPN and Sky Sports Cricket. The International playlist also has a Sports group, including DD Sports, Goal TV, Kabaddi 24x7, Star Sports 1 Hindi and Star Sports 2 Telugu, and an Adult group. The collection changes over time and external stream availability may vary."
+        "text": "Yes. The Master playlist includes a dedicated Sports group. The International playlist also includes sports channels as part of its broader multi-country collection. Channel selections and external stream availability can change."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does BDIX-IPTV provide an XMLTV EPG?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The public XMLTV programme guide is provided for the Master IPTV playlist. The International playlist is not an EPG target. Schedules appear only where matching Master channel IDs and programme data are available."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between the main and International playlists?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "IPTV-Playlist.m3u is the Master playlist, with Bangladesh, India, Pakistan, sports and selected international channels. International-Playlist.m3u includes the Master playlist channels plus additional international selections. The two playlists are maintained separately; see the playlist guide for their direct URLs."
       }
     }
   ]
@@ -185,7 +185,7 @@
 <main id="main">
   <section class="portal-hero" aria-labelledby="page-title">
     <div class="eyebrow">BANGLADESH · INDIA · PAKISTAN · WORLDWIDE</div>
-    <h1 id="page-title">Your IPTV. Your Channels.</h1>
+    <h1 id="page-title">Bangla TV &amp; Multi-Country IPTV Playlists</h1>
     <p>Explore curated M3U/M3U8 playlists for Bangla TV, multi-country entertainment and sports. Choose a playlist and add its URL to your IPTV player.</p>
     <div class="portal-actions">
       <a class="button primary" href="#playlists">Choose a playlist <span aria-hidden="true">↓</span></a>
@@ -201,9 +201,12 @@
       <p>Browse organized channel collections, discover project features and follow ongoing playlist improvements.</p>
       <a href="playlists.html">Explore the playlist guide <span aria-hidden="true">↗</span></a>
     </div>
-    <a class="showcase-art" href="playlists.html" aria-label="Explore the BDIX-IPTV channel showcase">
-      <img src="assets/iptv-project-showcase.svg" alt="BDIX-IPTV project showcase illustration with channel categories and IPTV features" loading="lazy" decoding="async">
-    </a>
+    <div class="showcase-art" aria-label="Playlist coverage: Bangladesh, India, Pakistan and worldwide channels">
+      <div class="showcase-country"><span aria-hidden="true">🇧🇩</span><strong>Bangladesh</strong><small>Bangla TV &amp; local channels</small></div>
+      <div class="showcase-country"><span aria-hidden="true">🇮🇳</span><strong>India</strong><small>Regional &amp; entertainment</small></div>
+      <div class="showcase-country"><span aria-hidden="true">🇵🇰</span><strong>Pakistan</strong><small>Multi-genre selections</small></div>
+      <div class="showcase-country"><span aria-hidden="true">🌐</span><strong>Worldwide</strong><small>International channels</small></div>
+    </div>
   </section>
 
   <section id="playlists" aria-labelledby="playlist-heading">
@@ -269,10 +272,10 @@
 
   <section id="faq" aria-labelledby="faq-heading">
     <span class="section-kicker">HELP &amp; COMMON QUESTIONS</span>
-    <h2 id="faq-heading">Bangladesh IPTV playlist — frequently asked questions</h2>
+    <h2 id="faq-heading">Bangla TV &amp; IPTV playlists — frequently asked questions</h2>
     <details>
       <summary>Where can I find a Bangladesh IPTV M3U playlist?</summary>
-      <p>Visit the <a href="playlists.html">BDIX-IPTV playlist guide</a> to copy the main multi-country M3U URL or the separate International playlist URL.</p>
+      <p>Visit the <a href="playlists.html">playlist guide</a> to choose either the <strong>Master IPTV playlist</strong> or the separate <strong>International playlist</strong>. Both provide organized M3U/M3U8 channel references for compatible IPTV players.</p>
     </details>
     <details>
       <summary>How do I add an M3U URL to an IPTV player?</summary>
@@ -280,19 +283,19 @@
     </details>
     <details>
       <summary>Does BDIX-IPTV host live TV channels?</summary>
-      <p>BDIX-IPTV brings together organized M3U/M3U8 playlist references, channel information and viewing resources for compatible IPTV players. Playback is delivered by the respective stream providers and can vary with provider, network, region and player.</p>
+      <p>BDIX-IPTV provides organized M3U/M3U8 playlist references, channel information and viewing resources for compatible IPTV players. Playback is delivered by the respective stream providers and can vary by provider, network, region and player.</p>
     </details>
     <details>
       <summary>Does the main IPTV playlist include sports channels?</summary>
-      <p>Yes. Both IPTV-Playlist.m3u and International-Playlist.m3u include dedicated Sports groups. The International Playlist offers expanded multi-country coverage, with country-based channel categories and an Adult group exclusive to it. Channel selections change over time and external stream availability may vary.</p>
+      <p>Yes. The <strong>Master playlist</strong> includes a dedicated Sports group. The <strong>International playlist</strong> also includes sports channels as part of its broader multi-country collection. Channel selections and external stream availability can change.</p>
     </details>
     <details>
       <summary>Does BDIX-IPTV provide an XMLTV EPG?</summary>
-      <p>Yes. The Master IPTV playlist uses the public <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml">XMLTV programme guide</a>. The International playlist is not an EPG target. Schedules appear only where matching master channel IDs and programme data are available.</p>
+      <p>Yes. The public <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml">XMLTV programme guide</a> is provided for the <strong>Master IPTV playlist</strong>. The <strong>International playlist</strong> is not an EPG target. Schedules appear only where matching Master channel IDs and programme data are available.</p>
     </details>
     <details>
       <summary>What is the difference between the main and International playlists?</summary>
-      <p>The main playlist is a multi-country collection organized by country and genre. The International playlist is a separate companion collection with its own channel-selection rules. See the <a href="playlists.html">playlist guide</a> for both direct URLs.</p>
+      <p><code>IPTV-Playlist.m3u</code> is the <strong>Master playlist</strong>, with Bangladesh, India, Pakistan, sports and selected international channels. <code>International-Playlist.m3u</code> includes the Master playlist channels plus additional international selections. The two playlists are maintained separately; see the <a href="playlists.html">playlist guide</a> for their direct URLs.</p>
     </details>
   </section>
   <section id="contact" class="contact-section" aria-labelledby="contact-heading">
