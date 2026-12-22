@@ -1,15 +1,15 @@
 # IPTV Playlist Audit
-Generated: **2026-12-22T04:14:06.871127+00:00**
-Source playlist SHA-256: **ca2e8f47817fd71a120de5456c80959b652c5928d033b0252b8052832c9c6df0**
+Generated: **2026-12-22T04:25:24.495052+00:00**
+Source playlist SHA-256: **38f7f33424d1d3e35d1bf2b3527772edef0f88a437bb90867ab92abd9ca4d672**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1590**
-- Unique channel IDs: **1025**
-- IDs with multiple streams: **281**
+- Playlist entries: **1599**
+- Unique channel IDs: **1029**
+- IDs with multiple streams: **284**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **1**
 - Same-name / different-ID collisions: **0**
@@ -21,15 +21,15 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Logo exceptions requiring repair: **1**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1590**
+- Logo references checked: **1599**
 - Duplicate primary identities: **2**
 - Potential near-duplicate primary name groups (review only): **11**
 - Primary channel-number collisions: **0**
-- Primary channel-number sequence issues (review only): **24**
+- Primary channel-number sequence issues (review only): **27**
 - Primary entries missing channel numbers: **0**
 - Primary entries missing tvg-country: **0**
 - Primary entries missing tvg-language: **0**
-- Malformed EXTINF entries: **0**
+- Malformed EXTINF entries: **1**
 - Category block-order issues: **0**
 - Category registry issues: **0**
 - Alphabetical ordering issues: **17**
@@ -250,6 +250,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### channel1.bd (2 streams)
 - Channel 1 — Bangladesh — http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8
 - Channel 1 — Backup — https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd.m3u8
+### channel16.bd (2 streams)
+- Channel 16 — Backup — https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
+- Channel 16 — Review — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8
 ### channel52.bd (3 streams)
 - Channel 52 — Bangladesh — https://tvsen6.aynaott.com/channel52/index.m3u8
 - Channel 52 — Backup — http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8
@@ -464,9 +467,10 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### deshtv.bd (2 streams)
 - Desh TV — Bangladesh — http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8
 - Desh TV — Review — https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8
-### desichannel.in (2 streams)
+### desichannel.in (3 streams)
 - Desi Channel — Indian Entertainment — https://livestream.unlimitedcdn.com/agm-dc/desi-channel/index.m3u8
 - Desi Channel — Backup — https://desichannel.kableone.com/desichannel/master.m3u8
+- Desi Channel — Backup — https://livestream.unlimitedcdn.com/agm-dc/desi-channel/tracks-v1a1/mono.m3u8
 ### dhoommusic.in@sd (6 streams)
 - Dhoom Music — Indian Bangla — https://fta.ektv.in/live/378/master.m3u8
 - Dhoom Music — Backup — http://103.175.73.12:8080/live/378/378_0.m3u8
@@ -579,12 +583,13 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Global TV — Backup — https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
 - Global TV — Review — https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
 - Global TV — Review — https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8
-### goldmines.in@sd (8 streams)
+### goldmines.in@sd (9 streams)
 - Goldmines — Indian Movies — https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
 - Goldmines — Backup — https://cdn.pishow.tv/ott/live/1459/master.m3u8
 - Goldmines — Backup — https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
 - Goldmines — Backup — https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
 - Goldmines — Backup — http://103.175.73.12:8080/live/53/53_0.m3u8
+- Goldmines — Backup — 
 - Goldmines — Backup — https://fta.ektv.in/live/53/53_0.m3u8
 - Goldmines — Review — https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
 - Goldmines — Review — https://tvsen6.aynaott.com/hKrngve2/index.m3u8
@@ -1100,6 +1105,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### srk.bd (2 streams)
 - SRK — Bangladesh — https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 - SRK — Backup — https://srktv.net/srktvhls/cdnlive_srktv.m3u8
+### stargoldselect.in (2 streams)
+- Star Gold Select — Indian Movies — http://103.213.31.99/iptvlivestream/netSTARGOLDSELECTHD1500.stream/playlist.m3u8
+- Star Gold Select — Backup — https://livetv.shamon-cable.net:8443/StarGoldSelect/index.m3u8
 ### starjalsha.in@hd (4 streams)
 - Star Jalsha — Indian Bangla — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 - Star Jalsha — Backup — https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8
@@ -1174,6 +1182,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Vendhar TV — Indian Entertainment — https://mumt04.tangotv.in/m18aqlK4VENDHARTV/index.m3u8
 - Vendhar TV — Backup — https://cdn.pishow.tv/ott/live/1271/master.m3u8
 - Vendhar TV — Backup — https://fta.ektv.in/live/223/master.m3u8
+### visionbeats.in@sd (2 streams)
+- Vision Beats — Indian Music — http://a-edge.bliscdn.com/Visionbeats/index.m3u8
+- Vision Beats — Backup — http://a-edge.bliscdn.com/Visionbeats/tracks-v1a1/mono.m3u8
 ### wildearth.za (2 streams)
 - WildEarth — Documentaries — https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 - WildEarth — Backup — https://wildearth-plex.amagi.tv/master.m3u8
@@ -1234,9 +1245,11 @@ None.
 
 - **BTV National** — expected channel number a number above 1008, found 12
 - **Channel 9** — expected channel number a number above 17, found 15
+- **Mohona TV** — expected channel number a number above 1043, found 47
 - **News 24** — expected channel number a number above 1018, found 51
 - **Star Jalsha** — expected channel number a number above 1004, found 95
 - **B4U Movies** — expected channel number a number above 1020, found 107
+- **CCTV Kunnamkulam** — expected channel number a number above 1041, found 112
 - **Zee Action** — expected channel number a number above 1019, found 178
 - **9XM** — expected channel number a number above 1000, found 186
 - **Mastiii** — expected channel number a number above 1026, found 208
@@ -1247,19 +1260,20 @@ None.
 - **Malabar Plus** — expected channel number a number above 1012, found 343
 - **Mazhavil Manorama** — expected channel number a number above 1003, found 347
 - **Nattuvartha** — expected channel number a number above 1015, found 351
+- **Falak TV** — expected channel number a number above 1042, found 427
 - **Jalwa TV** — expected channel number a number above 1002, found 430
 - **ACC Digital Network** — expected channel number a number above 1006, found 441
 - **ESPN 3** — expected channel number a number above 1001, found 474
 - **Türkmenistan Sport** — expected channel number a number above 602, found 597
 - **4 Kurd** — expected channel number a number above 622, found 618
-- **Cine Nanar** — expected channel number a number above 1039, found 638
+- **Cine Nanar** — expected channel number a number above 1040, found 638
 - **FashionBox** — expected channel number a number above 1037, found 657
 - **Ócko** — expected channel number a number above 812, found 731
 - **Discovery (International)** — expected channel number a number above 832, found 831
 
 ## Malformed EXTINF Entries
 
-None.
+- line 2408: missing stream URL
 
 ## Ordering
 
@@ -1341,7 +1355,7 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1589**
+- Healthy/local references: **1598**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair

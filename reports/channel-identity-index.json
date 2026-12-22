@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T04:14:57+00:00",
+  "generated": "2026-12-22T04:26:12+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -1652,6 +1652,20 @@
       "primary": 1,
       "backup": 0
     },
+    "bollywoodhd": {
+      "names": [
+        "Bollywood HD"
+      ],
+      "ids": [
+        "bollywoodhd.in"
+      ],
+      "groups": [
+        "Indian Movies"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "bollywoodmasala": {
       "names": [
         "Bollywood Masala"
@@ -1690,6 +1704,20 @@
       ],
       "groups": [
         "Indian Bangla"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "bstv": {
+      "names": [
+        "BSTV"
+      ],
+      "ids": [
+        "bstv.pk"
+      ],
+      "groups": [
+        "Pakistani"
       ],
       "streams": 1,
       "primary": 1,
@@ -1757,6 +1785,20 @@
       ],
       "ids": [
         "californiamusicchannel.us@sd"
+      ],
+      "groups": [
+        "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "cbntvusa": {
+      "names": [
+        "CBN TV USA"
+      ],
+      "ids": [
+        "cbntvusa.us"
       ],
       "groups": [
         "International"
@@ -1844,11 +1886,12 @@
         "channel16.bd"
       ],
       "groups": [
+        "Backup",
         "Review"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "channel24": {
       "names": [
@@ -5215,9 +5258,9 @@
         "Backup",
         "Indian Entertainment"
       ],
-      "streams": 2,
+      "streams": 3,
       "primary": 1,
-      "backup": 1
+      "backup": 2
     },
     "dhooltv": {
       "names": [
@@ -8451,6 +8494,20 @@
       ],
       "groups": [
         "International"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "metv": {
+      "names": [
+        "Me TV"
+      ],
+      "ids": [
+        "metv.bd"
+      ],
+      "groups": [
+        "Bangladesh"
       ],
       "streams": 1,
       "primary": 1,
@@ -12176,11 +12233,12 @@
         "stargoldselect.in"
       ],
       "groups": [
+        "Backup",
         "Indian Movies"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "starjalsha": {
       "names": [
@@ -13824,11 +13882,12 @@
         "visionbeats.in@sd"
       ],
       "groups": [
+        "Backup",
         "Indian Music"
       ],
-      "streams": 1,
+      "streams": 2,
       "primary": 1,
-      "backup": 0
+      "backup": 1
     },
     "vissatv": {
       "names": [
