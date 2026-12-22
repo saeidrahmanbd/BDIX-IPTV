@@ -1,6 +1,6 @@
 # Logo Provenance Review
 
-Generated: **2026-12-22T03:37:43+00:00**
+Generated: **2026-12-22T03:46:50+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
@@ -8,7 +8,7 @@ Unattributed logos are **not provenance-passed**; they remain pending review. Th
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **9c0c96527e88b5ecf501727f81eefa26c47156267990c347cc55327171739be2**
-- International-Playlist.m3u SHA-256: **185f1f0cc218b4fb4b3c5766e4f189def0f295d8142a3afbc909326ffa52adf8**
+- International-Playlist.m3u SHA-256: **134bb837a3933789cda89b0c6312fa703b0c6c8ec2e8861bc2daaea2574addef**
 
 ## Provenance status by playlist
 
