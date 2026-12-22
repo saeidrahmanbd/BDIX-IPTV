@@ -1,5 +1,32 @@
 # BDIX-IPTV SEO Audit & Search Visibility
 
+## SEO audit — 2026-12-22
+
+### Evidence captured from the owner's dashboards
+
+- Google Search Console (last 28 days, captured 22 December): 4 clicks, 24 impressions, 16.7% average CTR and 23.7 average position. The Insights comparison showed clicks down 93% and impressions down 95% versus the previous period. These are dashboard observations, not proof of a technical penalty.
+- Search queries with impressions included "iptv bangladesh github", "iptv github bangladesh", "m3u playlist link bangladesh", "bd iptv" and "bangladesh m3u github".
+- Search Console page rows showed the playlist guide at 2 clicks / 13 impressions and homepage at 2 / 8; Playlist Studio and Bangla IPTV had impressions but no clicks in the captured report.
+- GitHub repository traffic (last 14 days): 24,104 clones, 3,178 unique cloners, 2,207 views and 866 unique visitors. Referring sites included github.com (777 views), Google (179), Bing (19), the GitHub Pages site (35) and chatgpt.com (13). Popular content included the repository overview (1,109 views), Master playlist (324) and International playlist (115).
+- These measurements use different reporting windows and definitions. Clones are not website visits or necessarily distinct human users; do not combine them into a single conversion rate.
+
+### Repository and website checks
+
+- Live homepage crawl confirms that the site currently exposes its six-page landing-page navigation and describes the Master Playlist, International Playlist and Master-only XMLTV EPG.
+- The repository still has six canonical landing pages in both sitemap formats, unique page metadata, structured data and SEO validation / IndexNow workflows.
+- Updated the homepage sitemap `lastmod` from 2026-12-17 to 2026-12-22 to match the homepage content/metadata update visible in the repository. Other page dates were left unchanged because no corresponding page-content edit was verified in this audit.
+- Removed a duplicate `repository-snapshot` HTML anchor from the README.
+- The project-level `docs/robots.txt` remains unable to serve as the host-root `https://saeidrahmanbd.github.io/robots.txt`. A separate user-site Pages repository or host-level configuration is required.
+- Search Console's sitemap processing and URL indexing still require account-side verification. IndexNow acceptance, when successful, means a notification was received; it does not guarantee crawling, indexing or ranking.
+
+### Prioritized next actions
+
+1. In Search Console, inspect the homepage and playlist guide, confirm the submitted sitemap is processed, and request indexing only after confirming the live canonical page is correct.
+2. Improve the distinction between homepage brand/project intent and the playlist guide's direct-download / setup intent; keep query terms natural and avoid repetitive keyword insertion.
+3. Build relevant, genuine references from IPTV player documentation, Bangladesh technology communities and project directories. Avoid paid link schemes or automated backlink blasts.
+4. Track clicks, impressions, query groups and landing pages over a consistent 28-day window. Do not interpret the current small sample as a stable ranking trend.
+5. Recheck Bing Webmaster Tools and IndexNow notifications separately from Google indexing.
+
 This document records the repository's search-engine setup, the public pages intended for indexing, and the off-site actions that help people discover the project. It is an operational checklist, not a claim that the site currently ranks for particular keywords.
 
 ## Latest SEO follow-up — 2026-12-17
