@@ -31,6 +31,19 @@ API = "https://www.googleapis.com/pagespeedonline/v5/runPagespeed"
 OUT = Path("pagespeed-results")
 STAMP = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H-%M-%SZ")
 
+class DailyQuotaExceeded(RuntimeError):
+    """The PageSpeed API daily request quota has been exhausted."""
+
+
+def is_daily_quota_error(message: str) -> bool:
+    text = message.lower()
+    return (
+        "queries per day" in text
+        or "quota exceeded for quota metric 'queries'" in text
+        or ("pagespeedonline.googleapis.com" in text and "quota" in text)
+    )
+
+
 def request_psi(url: str, strategy: str) -> dict:
     query = urlencode({"url": url, "strategy": strategy, "category": "performance"})
     request = Request(API + "?" + query, headers={"User-Agent": "BDIX-IPTV-PageSpeed-Monitor/1.0"})
@@ -40,7 +53,12 @@ def request_psi(url: str, strategy: str) -> dict:
             with urlopen(request, timeout=120) as response:
                 return json.loads(response.read().decode("utf-8"))
         except HTTPError as exc:
-            last_error = f"HTTP {exc.code}: {exc.read().decode('utf-8', 'replace')[:600]}"
+            body = exc.read().decode("utf-8", "replace")[:1200]
+            last_error = f"HTTP {exc.code}: {body[:600]}"
+            if exc.code == 429 and is_daily_quota_error(body):
+                raise DailyQuotaExceeded(
+                    f"PageSpeed daily API quota exhausted (HTTP 429): {body[:600]}"
+                ) from exc
             if exc.code not in (429, 500, 502, 503, 504):
                 break
         except (URLError, TimeoutError, json.JSONDecodeError) as exc:
@@ -87,11 +105,29 @@ def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     rows = []
     failures = []
+    quota_exhausted = False
     for slug, url in PAGES.items():
         for strategy in STRATEGIES:
+            if quota_exhausted:
+                rows.append({"page": slug, "url": url, "device": strategy,
+                             "field_source": "Not measured: daily API quota exhausted",
+                             "lcp": "—", "inp": "—", "cls": "—",
+                             "field_status": "Unavailable: daily API quota exhausted",
+                             "lab_performance": "—", "lab_lcp": "—", "lab_cls": "—", "lab_tbt": "—"})
+                continue
+
             print(f"PageSpeed Insights: {slug} / {strategy}", flush=True)
             try:
                 data = request_psi(url, strategy)
+            except DailyQuotaExceeded as exc:
+                quota_exhausted = True
+                rows.append({"page": slug, "url": url, "device": strategy,
+                             "field_source": "Daily API quota exhausted",
+                             "lcp": "—", "inp": "—", "cls": "—",
+                             "field_status": "Unavailable: daily API quota exhausted",
+                             "lab_performance": "—", "lab_lcp": "—", "lab_cls": "—", "lab_tbt": "—"})
+                print(f"Daily PageSpeed quota exhausted; remaining requests will be skipped: {exc}", flush=True)
+                continue
             except Exception as exc:
                 failures.append(str(exc))
                 rows.append({"page": slug, "url": url, "device": strategy, "field_source": "Request failed",
@@ -169,6 +205,14 @@ def main() -> None:
             "page", "device", "field_source", "lcp", "inp", "cls", "field_status",
             "lab_performance", "lab_lcp", "lab_cls", "lab_tbt"
         )) + " |")
+    if quota_exhausted:
+        lines.extend([
+            "",
+            "## Measurement limitation",
+            "",
+            "The Google PageSpeed Insights API daily request quota was exhausted. The collector stopped issuing requests immediately and marked all remaining page/device combinations as not measured. This is an external measurement limitation, not a website performance result.",
+            "No performance score or Core Web Vitals result should be inferred for rows marked unavailable.",
+        ])
     if failures:
         lines.extend(["", "## Request errors", ""] + [f"- {item}" for item in failures])
     report = "\n".join(lines) + "\n"
@@ -180,7 +224,9 @@ def main() -> None:
             stream.write(report)
     print(report)
     if failures:
-        raise SystemExit(f"{len(failures)} PageSpeed request(s) failed; partial report retained as an artifact.")
+        raise SystemExit(f"{len(failures)} non-quota PageSpeed request(s) failed; partial report retained as an artifact.")
+    if quota_exhausted:
+        print("Measurement incomplete because the PageSpeed daily quota is exhausted; partial report retained.", flush=True)
 
 if __name__ == "__main__":
     main()
