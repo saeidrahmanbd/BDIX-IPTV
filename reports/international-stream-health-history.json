@@ -18877,13 +18877,13 @@
       "tvg_id": "LRTKlasika.lt@SD",
       "country": "LT",
       "original_group": "International",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-22",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-21",
+      "last_ok_date": "2026-12-22",
       "last_failure_date": "2026-12-22"
     },
     "1b7d086cc3588b630d57121d8d4de9b6de9063c9d97b7a0cbebcd37ef73ddec7": {
@@ -18891,13 +18891,13 @@
       "tvg_id": "LRTOpus.lt@SD",
       "country": "LT",
       "original_group": "International",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-22",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-21",
+      "last_ok_date": "2026-12-22",
       "last_failure_date": "2026-12-22"
     },
     "59024c7413d374aea3717e32f942a666516c6f78614dca07bb78c38ef21c7a35": {
@@ -40112,10 +40112,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-22",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-21",
-      "consecutive_inconclusive": 1
+      "last_ok_date": "2026-12-22",
+      "consecutive_inconclusive": 0
     },
     "e365b3d52428091702393fb967df9ae74d1418d2c4ed8bccc4da95707429e357": {
       "name": "Shanson TV",
@@ -41592,12 +41592,13 @@
       "country": "PY",
       "original_group": "Review",
       "auto_review": false,
-      "consecutive_failures": 2,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-22",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_failure_date": "2026-12-22"
+      "last_failure_date": "2026-12-22",
+      "last_ok_date": "2026-12-22"
     },
     "2e90a0ec571da126270e6a8ab0e4bbee87219cdba4886d8d727a082639ff0f84": {
       "name": "Infinita TV",
@@ -46596,15 +46597,14 @@
       "name": "BBC World",
       "tvg_id": "custom.bbcworld",
       "country": "GB",
-      "original_group": "United Kingdom",
-      "auto_review": true,
-      "consecutive_failures": 5,
+      "original_group": "Review",
+      "auto_review": false,
+      "consecutive_failures": 1,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-22",
       "last_status": "fail",
-      "removed": true,
-      "last_failure_date": "2026-12-22",
-      "removed_date": "2026-12-22"
+      "removed": false,
+      "last_failure_date": "2026-12-22"
     },
     "8e71ff13033bfa7ca8d7907fb3ff4de7d7e7ba2ca3a531e45922c280f4a18415": {
       "name": "Blues TV",
