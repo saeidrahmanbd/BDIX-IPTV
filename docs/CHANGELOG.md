@@ -28,19 +28,20 @@ Removed channel identities (up to 10):
 - FilmRise Westerns
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-21 — `International-Playlist.m3u`
+### 2026-12-22 — `International-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **2**
-- Stream URLs added / removed: **0 / 2**
+- Channel identities removed: **3**
+- Stream URLs added / removed: **0 / 6**
 - Backup URL updates: **0**
-- Logo reference changes: **3770**
+- Logo reference changes: **3769**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Removed channel identities (up to 10):
-- Radio Italia TV
-- Radio Bruno TV
+- ATV USA
+- MWD Documentary
+- Sindh TV
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
