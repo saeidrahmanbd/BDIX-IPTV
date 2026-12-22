@@ -1,6 +1,6 @@
 # Bangladesh EPG Source Audit
 
-Generated: **2026-12-21T03:07:44+00:00**
+Generated: **2026-12-22T04:03:36+00:00**
 
 - Active Bangladesh playlist identities: **71**
 - Identities with a retained source mapping: **5**
@@ -24,7 +24,7 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 |---|---|---:|---:|---:|---|
 | NO_PROGRAMMES | FreeEPG Global-Lite XMLTV (Bangladesh exact-ID discovery) | 355 | 0 | 0 | - |
 | FAILED | RTV official daily schedule (Bangladesh) | 0 | 0 | 0 | Could not obtain a current official RTV schedule over verified HTTPS (rtvbd.tv/schedule.php: HTTPError: Not Found; rtvonline.com: no daily schedule article link; rtvonline.com: no daily schedule article link; rtvonline.c |
-| OK | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | 69 | - |
+| OK | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | 71 | - |
 | FAILED | M3U4U XMLTV (private Actions secret) | 0 | 0 | 0 | details suppressed for private source |
 
 ## Unmapped Bangladesh identities
@@ -35,16 +35,14 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 | Ananda TV | AnandaTV.bd | NO_GUIDE_HIT |
 | Asian TV | AsianTV.bd | NO_GUIDE_HIT |
 | ATN Bangla | ATNBangla.bd | NO_GUIDE_HIT |
-| ATV USA | ATVUSA.us@SD | NO_GUIDE_HIT |
 | Ayna TV | AynaTV.bd@SD | NO_GUIDE_HIT |
 | Bangla TV | BanglaTV.bd | NO_GUIDE_HIT |
 | Banglar Kontho 24 | BanglarKontho24.bd@SD | NO_GUIDE_HIT |
 | Bijoy TV | BijoyTV.bd | NO_GUIDE_HIT |
 | Boishakhi TV | BoishakhiTV.bd | NO_GUIDE_HIT |
-| BTV Chattogram | BTVChattogram.bd | NO_GUIDE_HIT |
+| BTV HD | btv.bd | NO_GUIDE_HIT |
 | BTV News | BTVNews.bd | NO_GUIDE_HIT |
 | Channel 1 | Channel1.bd | NO_GUIDE_HIT |
-| Channel 16 | Channel16.bd | NO_GUIDE_HIT |
 | Channel 52 | Channel52.bd | NO_GUIDE_HIT |
 | Channel 9 | Channel9.bd | NO_GUIDE_HIT |
 | Channel Europe | ChannelEurope.uk | NO_GUIDE_HIT |
@@ -70,19 +68,20 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 | Independent TV | IndependentTV.bd | NO_GUIDE_HIT |
 | iON TV UK | IONTV.uk@SD | NO_GUIDE_HIT |
 | Islamic TV | IslamicTV.bd | NO_GUIDE_HIT |
-| JA TV | JATV.bd | NO_GUIDE_HIT |
 | Jago News 24 | JagoNews24.bd | NO_GUIDE_HIT |
 | Jalsha Bangla BD | JalshaBanglaBD.bd | NO_GUIDE_HIT |
 | Jamuna TV | JamunaTV.bd | NO_GUIDE_HIT |
 | Jonmo Bhumi TV | JonmoBhumiTV.bd@SD | NO_GUIDE_HIT |
 | Madani Channel Bangla | MadaniChannelBangla.bd@SD | NO_GUIDE_HIT |
 | Matribhumi TV | MatribhumiTV.bd | NO_GUIDE_HIT |
-| ME TV | METV.bd | NO_GUIDE_HIT |
 | Medina Live | MedinaLive.bd | NO_GUIDE_HIT |
 | Mohona TV | MohonaTV.bd | NO_GUIDE_HIT |
 | Movie Bangla | MovieBangla.bd | NO_GUIDE_HIT |
 | Music Bangla | MusicBangla.bd@SD | NO_GUIDE_HIT |
 | My TV | MyTV.bd | NO_GUIDE_HIT |
+| Nagorik HD | NagorikTV.bd | NO_GUIDE_HIT |
+| News 21 Bangla | News21Bangla.bd | NO_GUIDE_HIT |
+| News 21 Bangla TV | News21BanglaTV.bd@SD | NO_GUIDE_HIT |
 | News 24 | News24.bd | NO_GUIDE_HIT |
 | Nexus TV | NexusTV.bd | NO_GUIDE_HIT |
 | NRB TV | NRBTV.ca | NO_GUIDE_HIT |
@@ -96,6 +95,7 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 | T Sports | TSports.bd | NO_GUIDE_HIT |
 | TBN 24 USA | bd.tbn.24.usa.bd | NO_GUIDE_HIT |
 | Time Television | TimeTelevision.us | NO_GUIDE_HIT |
+| Time Television | timetelevision.bd | NO_GUIDE_HIT |
 | Vision 24 | vision.24.bd | NO_GUIDE_HIT |
 
 ## Matching and source notes
