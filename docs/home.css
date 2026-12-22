@@ -16,7 +16,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(13,30,54,.97);border-bot
 .navlinks a{color:#d9e5f5;text-decoration:none;font-size:.88rem;font-weight:600;padding:8px 10px;border-radius:9px;transition:background .18s,color .18s}
 .navlinks a:hover{background:#ffffff14;color:#fff}
 main{max-width:1180px;margin:0 auto;padding:38px 24px 76px}
-.portal-hero{position:relative;isolation:isolate;min-height:440px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;overflow:hidden;background:linear-gradient(90deg,rgba(5,19,43,.94) 0%,rgba(5,23,49,.88) 54%,rgba(5,24,48,.28) 100%),url("../assets/bdix-iptv-hero.webp") center/cover no-repeat;color:#fff}
+.portal-hero{position:relative;isolation:isolate;min-height:440px;padding:clamp(30px,5vw,68px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;overflow:hidden;border-radius:24px;background:linear-gradient(90deg,rgba(5,19,43,.94) 0%,rgba(5,23,49,.88) 48%,rgba(5,24,48,.30) 100%),url("https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/BDIX-IPTV-banner.png") center/cover no-repeat;color:#fff}
 .portal-hero:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(0deg,rgba(4,15,34,.25),transparent 38%)}
 .portal-hero .eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0;padding:7px 12px;border:1px solid #ffffff28;border-radius:999px;background:#ffffff12;color:#bceee4;font-size:.72rem;line-height:1.2;font-weight:800;letter-spacing:.14em}
 .portal-hero h1{max-width:790px;margin:18px 0 12px;color:#fff;font-size:clamp(2.55rem,6vw,4.6rem);line-height:1.06;letter-spacing:-.055em;font-weight:850}
@@ -130,4 +130,4 @@ footer a{color:#d9e7f8}
 .channel-more span{font-size:.68rem;line-height:1.2}
 .showcase-all{display:flex;justify-content:center;gap:8px;margin:20px auto 0;color:#126b83;font-weight:800;text-decoration:none}
 @media(max-width:820px){.channel-group-grid{grid-template-columns:1fr}.channel-logo-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
-@media(max-width:560px){.portal-hero{min-height:390px;background-position:54% center}.channel-showcase{padding:17px}.channel-group-card{padding:12px}.channel-logo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.channel-logo,.channel-more{min-height:76px}.channel-logo img{height:56px}}
+@media(max-width:560px){.portal-hero{min-height:420px;padding:28px 22px;background-position:55% center;border-radius:18px}.channel-showcase{padding:17px}.channel-group-card{padding:12px}.channel-logo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.channel-logo,.channel-more{min-height:76px}.channel-logo img{height:56px}}
