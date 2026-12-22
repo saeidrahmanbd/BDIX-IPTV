@@ -5324,13 +5324,13 @@
       "tvg_id": "SonyKALHindi.us",
       "country": "US",
       "original_group": "Indian Entertainment",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-22",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "consecutive_inconclusive": 4,
-      "last_ok_date": "2026-12-18"
+      "consecutive_inconclusive": 0,
+      "last_ok_date": "2026-12-22"
     },
     "91297ad9fe9435b3a2ee1c7d600ef32a77a97df47266b90219713a35166de604": {
       "name": "Sooriyan TV",
@@ -52055,13 +52055,13 @@
       "tvg_id": "PeriyarVision.in@SD",
       "country": "IN",
       "original_group": "Indian Entertainment",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 3,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-22",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-19"
+      "last_ok_date": "2026-12-22"
     },
     "086304d84b65e5dc5c138afd0803865f4a863f25c2955fd1320565c2cec3c12c": {
       "name": "South Vision",
