@@ -39,6 +39,22 @@ class ActiveChannelNumberingTests(unittest.TestCase):
         self.assertLess(updated.index(",Alpha"), updated.index(",Zeta"))
         self.assertLess(updated.index(",Zeta"), updated.index(",Movie"))
 
+    def test_numeric_leading_names_sort_before_alphabetic_names(self):
+        sample = (
+            '#EXTM3U\n'
+            '#EXTINF:-1 tvg-id="one" tvg-name="One Paschima" group-title="Indian Music",One Paschima\n'
+            'https://stream.example/one.m3u8\n'
+            '#EXTINF:-1 tvg-id="seven" tvg-name="7S Music" group-title="Indian Music",7S Music\n'
+            'https://stream.example/seven.m3u8\n'
+            '#EXTINF:-1 tvg-id="eight" tvg-name="8XM" group-title="Pakistani",8XM\n'
+            'https://stream.example/eight.m3u8\n'
+            '#EXTINF:-1 tvg-id="alpha" tvg-name="A Plus" group-title="Pakistani",A Plus\n'
+            'https://stream.example/alpha.m3u8\n'
+        )
+        updated, _ = normalize_playlist_text(sample)
+        self.assertLess(updated.index(",7S Music"), updated.index(",One Paschima"))
+        self.assertLess(updated.index(",8XM"), updated.index(",A Plus"))
+
     def test_review_and_discovery_queues_are_unnumbered(self):
         updated, _ = normalize_playlist_text(self.sample)
         self.assertLess(updated.index(",Queue B"), updated.index(",New B"))
