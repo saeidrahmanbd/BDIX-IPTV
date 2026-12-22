@@ -70,11 +70,11 @@ FEATURED_CHANNELS = {
         "Hum TV"
     ],
     "International": [
-        "BBC World",
-        "CNN",
-        "HBO 2",
         "Sony Movies",
-        "Trace Urban"
+        "Paramount Network",
+        "Universal Cinema",
+        "AMC Thrillers",
+        "Action Hollywood Movies"
     ],
     "Documentaries": [
         "Animal Planet",
@@ -98,11 +98,11 @@ FEATURED_CHANNELS = {
         "Quran TV"
     ],
     "Sports": [
-        "beIN SPORTS",
         "ESPN",
-        "Sony Sports Ten 1",
+        "beIN SPORTS 1",
         "Star Sports 1 Hindi",
-        "T Sports"
+        "Sony Sports Ten 1",
+        "T Sports 7"
     ]
 }
 
