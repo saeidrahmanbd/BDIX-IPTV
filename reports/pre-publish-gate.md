@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-22T06:40:07+00:00**
-Source playlist SHA-256: **96f7562f66b058d117e9f45a50ccfedbaa83d2523141ac82cc4263008a9da8d5**
+Generated: **2026-12-22T06:58:09+00:00**
+Source playlist SHA-256: **3845c36f3a5796de2985a2a8492bf3e753aeec420a60d6199377d676d66d8c80**
 
 Status: **PASS**
 
@@ -24,7 +24,7 @@ Status: **PASS**
 - Primary channel-number sequence issues (non-blocking; existing row order is protected): **43**
 - Numbered review entries: **0**
 - Same-ID metadata name conflicts: **2**
-- Orphan Backup entries: **2**
+- Orphan Backup entries: **1**
 - Active rows with incomplete required metadata: **0**
 - tvg-id/channel-id inconsistencies: **0**
 - Entries missing tvg-language: **0**
@@ -57,7 +57,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- orphan Backup entries awaiting owner review: 2
+- orphan Backup entries awaiting owner review: 1
 - same-ID metadata name conflicts: 2
 
 ## Review-queue logo gaps

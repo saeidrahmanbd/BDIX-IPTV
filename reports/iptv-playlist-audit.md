@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-22T06:40:06.582894+00:00**
-Source playlist SHA-256: **96f7562f66b058d117e9f45a50ccfedbaa83d2523141ac82cc4263008a9da8d5**
+Generated: **2026-12-22T06:58:08.702630+00:00**
+Source playlist SHA-256: **3845c36f3a5796de2985a2a8492bf3e753aeec420a60d6199377d676d66d8c80**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -32,7 +32,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **14**
+- Alphabetical ordering issues: **15**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **6**
@@ -329,7 +329,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Fuel TV — Sports — https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
 - Fuel TV — Backup — https://amg01074-fueltv-fueltvemeaen-sportstribal-n7krp.amagi.tv/ts-eu-w1-n2/playlist/amg01074-fueltv-fueltvemeaen-sportstribal/playlist.m3u8
 ### custom.hbo2 (2 streams)
-- HBO 2 — Backup — http://45.228.234.30:16000/play/a009/index.m3u8
+- HBO 2 — International — http://45.228.234.30:16000/play/a009/index.m3u8
 - HBO 2 — Review — https://tvsen3.aynaott.com/u3NjUrny/index.m3u8
 ### custom.islamchannelbangla (2 streams)
 - Islam Channel Bangla — Religious — https://live-islamtv-bangla.simplestreamcdn.com/out/v1/islamchannel/islamtv-bangla/hls-ts/index.m3u8
@@ -1294,6 +1294,7 @@ Category block order: OK.
 - **International** — **4 Kurd** appears after **360TuneBox**
 - **International** — **V2 Beat** appears after **V Classic TV**
 - **International** — **Ócko** appears after **Wild West TV**
+- **International** — **HBO 2** appears after **Первый Музыкальный Канал Россия**
 - **Documentaries** — **History2** appears after **History TV18 Hindi**
 - **Documentaries** — **Love Nature** appears after **Xplore**
 - **Religious** — **Muslim Network TV** appears after **Zainabia Channel**
