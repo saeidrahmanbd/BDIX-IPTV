@@ -28,6 +28,7 @@ def attrs(info: str) -> dict[str, str]:
 
 def natural_key(value: str):
     value = unicodedata.normalize("NFKD", str(value or "")).casefold().strip()
+    value = re.sub(r"\\s+(?=\\d)", "", value)
     return tuple(int(part) if part.isdigit() else part for part in re.split(r"(\d+)", value))
 
 
