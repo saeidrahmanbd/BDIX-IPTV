@@ -1878,11 +1878,11 @@ https://albportal.net/albkanalemusic.m3u8
 https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8
 #EXTINF:-1 tvg-id="custom.amusic-channel-ng-music" channel-id="custom.amusic-channel-ng-music" tvg-language="eng" tvg-logo="logos/amusic-channel-480p-59acbdb4c0.png" tvg-country="NG" tvg-content="Music" group-title="International" tvg-name="AMusic Channel",AMusic Channel
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_021/Stream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asia-flix-tv-custom.svg" tvg-id="custom.asia-flix-tv-ph-movie" channel-id="custom.asia-flix-tv-ph-movie" tvg-language="tgl" tvg-country="PH" tvg-content="Movies" group-title="International" tvg-name="Asia Flix TV",Asia Flix TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/asia-flix-tv-custom.png" tvg-id="custom.asia-flix-tv-ph-movie" channel-id="custom.asia-flix-tv-ph-movie" tvg-language="tgl" tvg-country="PH" tvg-content="Movies" group-title="International" tvg-name="Asia Flix TV",Asia Flix TV
 https://asiaflixtvph.itunerworldwide.workers.dev/master.live.m3u8
 #EXTINF:-1 tvg-id="Audiokiss.bo@SD" tvg-language="spa" channel-id="Audiokiss.bo@SD" tvg-logo="logos/audiokiss-1080p.png" tvg-country="BO" tvg-content="Music" group-title="International" tvg-name="Audiokiss",Audiokiss
 https://master.tucableip.com/audiokisstv/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bigscreen-tv-custom.svg" tvg-id="custom.bigscreen-tv-ph-movie" channel-id="custom.bigscreen-tv-ph-movie" tvg-language="und" tvg-country="PH" tvg-content="Movies" group-title="International" tvg-name="Bigscreen TV",Bigscreen TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bigscreen-tv-custom.png" tvg-id="custom.bigscreen-tv-ph-movie" channel-id="custom.bigscreen-tv-ph-movie" tvg-language="und" tvg-country="PH" tvg-content="Movies" group-title="International" tvg-name="Bigscreen TV",Bigscreen TV
 https://bigscreentv.itunerworldwide.workers.dev/master.live.m3u8
 #EXTINF:-1 tvg-id="BOKTV.za@SD" tvg-language="afr;eng" channel-id="BOKTV.za@SD" tvg-logo="logos/boktv-f08b6a0f7b.png" tvg-country="ZA" tvg-content="Music" group-title="International" tvg-name="BOKTV",BOKTV
 https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
@@ -1998,7 +1998,7 @@ https://stream.rtl.lu/data/live/tele/rtlgold/playlist.m3u8
 https://w6oy7x7jlxrg-hls-live.5centscdn.com/MandETV/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="SilkWayCinema.kz@SD" tvg-language="kaz;rus" channel-id="SilkWayCinema.kz@SD" tvg-logo="logos/silk-way-cinema-d08f775e0b.png" tvg-country="KZ" tvg-content="Movies" group-title="International" tvg-name="Silk Way Cinema",Silk Way Cinema
 https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sine-plus-custom.svg" tvg-id="custom.sine-plus-ph-movie" channel-id="custom.sine-plus-ph-movie" tvg-language="tgl" tvg-country="PH" tvg-content="Movies" group-title="International" tvg-name="Sine Plus",Sine Plus
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sine-plus-custom.png" tvg-id="custom.sine-plus-ph-movie" channel-id="custom.sine-plus-ph-movie" tvg-language="tgl" tvg-country="PH" tvg-content="Movies" group-title="International" tvg-name="Sine Plus",Sine Plus
 https://sineplusph.itunerworldwide.workers.dev/master.live.m3u8
 #EXTINF:-1 tvg-id="SkyFolkTV.mk@SD" tvg-language="mkd" channel-id="SkyFolkTV.mk@SD" tvg-logo="logos/sky-folk-tv-93e92c79b3.png" tvg-country="MK" tvg-content="Music" group-title="International" tvg-name="Sky Folk TV",Sky Folk TV
 https://eu.live.skyfolk.mk/live.m3u8
@@ -2092,7 +2092,7 @@ https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
 https://bucharest.zeuscdn724.com/lb0/H1/index.m3u8
 #EXTINF:-1 tvg-id="HadiTVDua.pk" channel-id="HadiTVDua.pk" tvg-language="ara" tvg-logo="logos/hadi-tv-1-38c0fcb267a0bae57a0e.png" tvg-country="PK" group-title="Iraq" tvg-name="Hadi TV Dua",Hadi TV Dua
 https://newyork.zeuscdn724.com:443/H9/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7-radiovisione-custom.svg" tvg-id="7RadioVisione.it@HD" channel-id="7RadioVisione.it@HD" tvg-language="ita" tvg-country="IT" tvg-content="Music" group-title="Italy" tvg-name="7 RadioVisione",7 RadioVisione
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7-radiovisione-custom.png" tvg-id="7RadioVisione.it@HD" channel-id="7RadioVisione.it@HD" tvg-language="ita" tvg-country="IT" tvg-content="Music" group-title="Italy" tvg-name="7 RadioVisione",7 RadioVisione
 https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="7080TV.it@SD" tvg-language="ita" channel-id="7080TV.it@SD" tvg-logo="logos/70-80-tv.png" tvg-country="IT" tvg-content="Music" group-title="Italy" tvg-name="70-80 TV",70-80 TV
 https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
@@ -3178,7 +3178,7 @@ http://rr2.vip2ip.com/~301736870633659706B394B427A6F/29837/hls/pl.m3u8
 http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 tvg-id="skysports1.nz" channel-id="skysports1.nz" tvg-language="eng" tvg-logo="logos/sky-sports-8cf9998ce00b62692a58.png" tvg-country="NZ" group-title="Sports" tvg-name="SKY SPORTS",SKY SPORTS
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/581307.ts
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-sports-gt-custom.svg" tvg-id="custom.skysportsgt" channel-id="custom.skysportsgt" tvg-language="und" group-title="Sports" tvg-name="Sky Sports GT",Sky Sports GT
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sky-sports-gt-custom.png" tvg-id="custom.skysportsgt" channel-id="custom.skysportsgt" tvg-language="und" group-title="Sports" tvg-name="Sky Sports GT",Sky Sports GT
 http://45.171.64.30:2000/play/a08m/index.m3u8
 #EXTINF:-1 tvg-id="sn.tv.com" channel-id="sn.tv.com" tvg-language="som" tvg-logo="logos/sn-tv.png" tvg-country="GB" group-title="Sports" tvg-name="SN TV",SN TV
 https://linear-502.frequency.stream/dist/plex/502/hls/master/playlist.m3u8
