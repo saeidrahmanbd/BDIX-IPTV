@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-12-22T03:25:03+00:00**
+Generated: **2026-12-22T03:33:16+00:00**
 Stream URL inventory SHA-256: **de2f76c83f924b15a676f29ada7344c25752180e3e6319cc10fea38203908b6f**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **1590**
-- Reachable: **1408**
-- Failed this check: **182**
+- Reachable: **1406**
+- Failed this check: **184**
 - Persistent failures (3+ consecutive): **93**
-- Intermittent failures: **89**
+- Intermittent failures: **91**
 - Primary tested: **982**
 - Backup tested: **465**
 - Review-queue entries tested: **143**
@@ -23,7 +23,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Only HTTP 404 and 410 count as definitive failures; all other HTTP statuses and network/authentication errors are inconclusive.
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
-- HTTP 404/410 (definitive): **127**
+- HTTP 404/410 (definitive): **129**
 - Inconclusive HTTP/network failure: **55**
 
 ## Persistent Failures
@@ -140,7 +140,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Mi Musica Salsa** — Backup — streak 0 days — Timeout
 - **Punjabi TV** — Backup — streak 0 days — HTTP 403
 - **Raj Musix Telugu** — Backup — streak 0 days — HTTP 403
-- **SA TV** — Backup — streak 0 days — HTTP 500
 - **Sangeet Marathi** — Backup — streak 0 days — HTTP 403
 - **Shanson TV** — Backup — streak 0 days — HTTP 403
 - **Shubh Cinema TV** — Backup — streak 0 days — HTTP 403
@@ -148,6 +147,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **beIN SPORTS 3** — Backup — streak 0 days — Connection
 - **beIN SPORTS 6** — Backup — streak 0 days — Connection
 - **Banglar Kontho 24** — Bangladesh — streak 1 days — HTTP 404
+- **G TV** — Bangladesh — streak 0 days — HTTP 500
 - **Love Nature** — Documentaries — streak 0 days — TLS
 - **Asianet Middle East** — Indian Entertainment — streak 0 days — HTTP 403
 - **Fakt Marathi** — Indian Entertainment — streak 0 days — HTTP 403
@@ -172,6 +172,9 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Mi Musica Reggaeton** — International — streak 0 days — Timeout
 - **Mi Musica Romantica** — International — streak 0 days — Timeout
 - **Teleritmo** — International — streak 0 days — HTTP 403
+- **Thikana TV** — New Channels — streak 0 days — HTTP 404
+- **Thikana TV** — New Channels — streak 0 days — HTTP 404
+- **Thikana TV** — New Channels — streak 0 days — HTTP 404
 - **Sindh TV** — Pakistani — streak 4 days — HTTP 404
 - **Izzah TV** — Religious — streak 1 days — HTTP 404
 - **Madani Channel Bangla** — Religious — streak 0 days — HTTP 403
@@ -302,7 +305,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **ESPN 7** — Sports — streak 0 days — HTTP 403
 - **KTV Sport** — Sports — streak 0 days — HTTP 403
 - **MRTV Sports** — Sports — streak 0 days — Timeout
-- **Sony Sports Ten 3** — Sports — streak 0 days — HTTP 404
 - **TIGO SPORTS** — Sports — streak 1 days — HTTP 404
 - **TNT Sports Premium** — Sports — streak 0 days — HTTP 403
 - **Win+ Futbol** — Sports — streak 0 days — Timeout
