@@ -468,7 +468,7 @@ def natural_sort_key(value):
     value = unicodedata.normalize("NFKD", value).casefold().strip()
     # Treat spaced and unspaced numeric suffixes consistently (e.g. Sport 4 / Sport5).
     value = re.sub(r"\s+(?=\d)", "", value)
-    return [int(part) if part.isdigit() else part for part in re.split(r"(\d+)", value)]
+    return [(0, int(part)) if part.isdigit() else (1, part) for part in re.split(r"(\d+)", value) if part]
 for group in category_transitions:
     # Backup, Review and discovery queues are manually maintained review groups.
     # Their internal order must not block automated maintenance.
