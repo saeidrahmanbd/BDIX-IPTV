@@ -29,7 +29,7 @@ def attrs(info: str) -> dict[str, str]:
 def natural_key(value: str):
     value = unicodedata.normalize("NFKD", str(value or "")).casefold().strip()
     value = re.sub(r"\s+(?=\d)", "", value)
-    return tuple(int(part) if part.isdigit() else part for part in re.split(r"(\d+)", value))
+    return tuple((0, int(part)) if part.isdigit() else (1, part) for part in re.split(r"(\d+)", value) if part)
 
 
 def display_name(record: list[str]) -> str:
