@@ -1,11 +1,11 @@
 # Bangladesh EPG Source Audit
 
-Generated: **2026-12-22T04:03:36+00:00**
+Generated: **2026-12-22T05:17:27+00:00**
 
-- Active Bangladesh playlist identities: **71**
+- Active Bangladesh playlist identities: **72**
 - Identities with a retained source mapping: **5**
 - Identities with usable current/future schedules: **4**
-- Identities without a source mapping: **66**
+- Identities without a source mapping: **67**
 
 This report distinguishes a feed's overall channel count from an exact/explicit match to a Bangladesh playlist identity. Source availability alone does not count as Bangladesh coverage.
 Scope note: the Bangladesh denominator includes active rows whose group-title is Bangladesh OR whose tvg-id has a .bd country suffix, even when that row is currently placed in another group. The Bangladesh row in reports/epg-coverage.md is grouped strictly by group-title, so its denominator can differ; the two figures measure different scopes.
@@ -24,7 +24,7 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 |---|---|---:|---:|---:|---|
 | NO_PROGRAMMES | FreeEPG Global-Lite XMLTV (Bangladesh exact-ID discovery) | 355 | 0 | 0 | - |
 | FAILED | RTV official daily schedule (Bangladesh) | 0 | 0 | 0 | Could not obtain a current official RTV schedule over verified HTTPS (rtvbd.tv/schedule.php: HTTPError: Not Found; rtvonline.com: no daily schedule article link; rtvonline.com: no daily schedule article link; rtvonline.c |
-| OK | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | 71 | - |
+| OK | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | 72 | - |
 | FAILED | M3U4U XMLTV (private Actions secret) | 0 | 0 | 0 | details suppressed for private source |
 
 ## Unmapped Bangladesh identities
@@ -74,6 +74,7 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 | Jonmo Bhumi TV | JonmoBhumiTV.bd@SD | NO_GUIDE_HIT |
 | Madani Channel Bangla | MadaniChannelBangla.bd@SD | NO_GUIDE_HIT |
 | Matribhumi TV | MatribhumiTV.bd | NO_GUIDE_HIT |
+| Me TV | MeTV.bd | NO_GUIDE_HIT |
 | Medina Live | MedinaLive.bd | NO_GUIDE_HIT |
 | Mohona TV | MohonaTV.bd | NO_GUIDE_HIT |
 | Movie Bangla | MovieBangla.bd | NO_GUIDE_HIT |
