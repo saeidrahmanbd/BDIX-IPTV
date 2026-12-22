@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T04:26:12+00:00",
+  "generated": "2026-12-22T04:56:21+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -1886,12 +1886,11 @@
         "channel16.bd"
       ],
       "groups": [
-        "Backup",
         "Review"
       ],
       "streams": 2,
-      "primary": 1,
-      "backup": 1
+      "primary": 2,
+      "backup": 0
     },
     "channel24": {
       "names": [
@@ -8311,8 +8310,8 @@
         "Indian Entertainment"
       ],
       "streams": 3,
-      "primary": 2,
-      "backup": 1
+      "primary": 1,
+      "backup": 2
     },
     "marqueesportsnetwork": {
       "names": [
@@ -12140,6 +12139,20 @@
       "primary": 1,
       "backup": 0
     },
+    "sportoutdoortv": {
+      "names": [
+        "SportOutdoor tv"
+      ],
+      "ids": [
+        "sportoutdoortv.it"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
     "sportsfirsttv": {
       "names": [
         "Sports First TV"
@@ -14399,8 +14412,8 @@
         "Indian Bangla",
         "Review"
       ],
-      "streams": 6,
-      "primary": 4,
+      "streams": 5,
+      "primary": 3,
       "backup": 2
     },
     "zeebanglacinema": {

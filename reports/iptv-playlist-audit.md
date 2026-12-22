@@ -1,17 +1,17 @@
 # IPTV Playlist Audit
-Generated: **2026-12-22T04:25:24.495052+00:00**
-Source playlist SHA-256: **38f7f33424d1d3e35d1bf2b3527772edef0f88a437bb90867ab92abd9ca4d672**
+Generated: **2026-12-22T04:55:32.723841+00:00**
+Source playlist SHA-256: **d754c62789b28b2ac58cd692b13c660e7c70eef336da094701e82af1be9206fd**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1599**
-- Unique channel IDs: **1029**
+- Playlist entries: **1597**
+- Unique channel IDs: **1030**
 - IDs with multiple streams: **284**
 - Duplicate stream URLs: **0**
-- Metadata conflicts: **1**
+- Metadata conflicts: **0**
 - Same-name / different-ID collisions: **0**
 - Cross-queue same-ID name variants (review): **3**
 - Cross-queue normalized-name/different-ID groups (review): **5**
@@ -21,18 +21,18 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Logo exceptions requiring repair: **1**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1599**
-- Duplicate primary identities: **2**
-- Potential near-duplicate primary name groups (review only): **11**
+- Logo references checked: **1597**
+- Duplicate primary identities: **0**
+- Potential near-duplicate primary name groups (review only): **12**
 - Primary channel-number collisions: **0**
-- Primary channel-number sequence issues (review only): **27**
+- Primary channel-number sequence issues (review only): **41**
 - Primary entries missing channel numbers: **0**
 - Primary entries missing tvg-country: **0**
 - Primary entries missing tvg-language: **0**
-- Malformed EXTINF entries: **1**
+- Malformed EXTINF entries: **0**
 - Category block-order issues: **0**
 - Category registry issues: **0**
-- Alphabetical ordering issues: **17**
+- Alphabetical ordering issues: **0**
 - Suspicious URL credentials/syntax: **0**
 - Unverified provider playback routes (review only): **0**
 - Signed/tokenized stream URLs: **9**
@@ -68,13 +68,13 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 
 - Same ID custom.discoveryhd: Discovery [Review]; Discovery (International) [Documentaries]
 - Same ID nagoriktv.bd: Nagorik HD [Bangladesh]; Nagorik TV [Review]
-- Same ID zeebangla.in@hd: Zee Bangla [Backup]; Zee Bangla [Indian Bangla]; Zee Bangla [Review]; Zee Bangla HD [Indian Bangla]
+- Same ID zeebangla.in@hd: Zee Bangla [Backup]; Zee Bangla [Review]; Zee Bangla HD [Indian Bangla]
 
 - Same normalized name: Balle Balle [balleballe.in@hd] (Indian Music); Balle Balle [balleballe.in@sd] (Backup); Balle Balle [balleballe.in@sd] (Indian Music)
 - Same normalized name: Duronto TV [durontotv.bd] (Backup); Duronto TV [durontotv.bd] (Kids); Duronto TV [durontotv.bd] (Review); Duronto TV [durontotv.bd@sd] (Review)
 - Same normalized name: ON Sports [onsports.vn@hd] (Sports); ON Sports+ [onsportsplus.vn@sd] (Sports)
 - Same normalized name: Time Television [timetelevision.bd] (Bangladesh); Time Television [timetelevision.us] (Bangladesh)
-- Same normalized name: Zee Bangla [zeebangla.in@hd] (Backup); Zee Bangla [zeebangla.in@hd] (Indian Bangla); Zee Bangla [zeebangla.in@hd] (Review); Zee Bangla [zeebangla.in@sd] (Review)
+- Same normalized name: Zee Bangla [zeebangla.in@hd] (Backup); Zee Bangla [zeebangla.in@hd] (Review); Zee Bangla [zeebangla.in@sd] (Indian Bangla)
 
 ## Duplicate IDs
 
@@ -251,7 +251,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Channel 1 — Bangladesh — http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8
 - Channel 1 — Backup — https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd.m3u8
 ### channel16.bd (2 streams)
-- Channel 16 — Backup — https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
+- Channel 16 — Review — https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
 - Channel 16 — Review — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8
 ### channel52.bd (3 streams)
 - Channel 52 — Bangladesh — https://tvsen6.aynaott.com/channel52/index.m3u8
@@ -583,13 +583,12 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Global TV — Backup — https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
 - Global TV — Review — https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
 - Global TV — Review — https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8
-### goldmines.in@sd (9 streams)
+### goldmines.in@sd (8 streams)
 - Goldmines — Indian Movies — https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
 - Goldmines — Backup — https://cdn.pishow.tv/ott/live/1459/master.m3u8
 - Goldmines — Backup — https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
 - Goldmines — Backup — https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
 - Goldmines — Backup — http://103.175.73.12:8080/live/53/53_0.m3u8
-- Goldmines — Backup — 
 - Goldmines — Backup — https://fta.ektv.in/live/53/53_0.m3u8
 - Goldmines — Review — https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
 - Goldmines — Review — https://tvsen6.aynaott.com/hKrngve2/index.m3u8
@@ -734,7 +733,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Manoranjan Prime — Backup — https://mumt06.tangotv.in/qYyB8fXVMANORANJANPRIME/index.m3u8
 ### manoranjantv.in@sd (3 streams)
 - Manoranjan TV — Indian Entertainment — https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
-- Manoranjan TV — Indian Entertainment — https://fta.ektv.in/live/23/master.m3u8
+- Manoranjan TV — Backup — https://fta.ektv.in/live/23/master.m3u8
 - Manoranjan TV — Backup — https://cdn.pishow.tv/ott/live/1013/master.m3u8
 ### matribhumitv.bd (3 streams)
 - Matribhumi TV — Bangladesh — https://live.playmax.live/matribhumi/index.m3u8
@@ -1200,9 +1199,8 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### zeeanmol.in (2 streams)
 - Zee Anmol — Indian Entertainment — https://drk6xq0vhn.gpcdn.net/hls/zee_anmol_h8tq4lm2rv6wz1p.m3u8
 - Zee Anmol — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/203.ts
-### zeebangla.in@hd (5 streams)
+### zeebangla.in@hd (4 streams)
 - Zee Bangla HD — Indian Bangla — https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8
-- Zee Bangla — Indian Bangla — http://103.16.24.4:8083/12.m3u8
 - Zee Bangla — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/98881.ts
 - Zee Bangla — Backup — https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_a5dz1rb8wt4mk7p.m3u8
 - Zee Bangla — Review — https://tvsen6.aynaott.com/ZeeBangla/index.m3u8
@@ -1218,8 +1216,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 
 ## Duplicate Primary Identities
 
-- **manoranjantv.in@sd** — Manoranjan TV [Indian Entertainment] — https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8; Manoranjan TV [Indian Entertainment] — https://fta.ektv.in/live/23/master.m3u8
-- **zeebangla.in@hd** — Zee Bangla HD [Indian Bangla] — https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8; Zee Bangla [Indian Bangla] — http://103.16.24.4:8083/12.m3u8
+None.
 
 ## Potential Near-Duplicate Primary Names (Review Only)
 
@@ -1234,6 +1231,7 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Sport (Slovakia) [sport.sk@sd] (Sports); Sport TV [custom.sporttv] (Sports)
 - Sport 1 [sport1.intl] (Sports); Sport 1 (Hungary) [custom.sport1hungary] (Sports); Sport1 (Czech Republic) [sport1.cz@sd] (Sports)
 - Sport 2 [sport2.intl] (Sports); Sport 2 (Hungary) [custom.sport2hungary] (Sports); Sport2 (Czech Republic) [sport2.cz@sd] (Sports)
+- Zee Bangla [zeebangla.in@sd] (Indian Bangla); Zee Bangla HD [zeebangla.in@hd] (Indian Bangla)
 
 These are review suggestions only. The audit does not merge identities, change channel order, or remove streams.
 
@@ -1244,17 +1242,24 @@ None.
 ## Primary Channel-Number Sequence (Review Only)
 
 - **BTV National** — expected channel number a number above 1008, found 12
-- **Channel 9** — expected channel number a number above 17, found 15
 - **Mohona TV** — expected channel number a number above 1043, found 47
 - **News 24** — expected channel number a number above 1018, found 51
+- **Time Television** — expected channel number a number above 1023, found 65
 - **Star Jalsha** — expected channel number a number above 1004, found 95
+- **Zee Bangla HD** — expected channel number a number above 1024, found 1022
 - **B4U Movies** — expected channel number a number above 1020, found 107
 - **CCTV Kunnamkulam** — expected channel number a number above 1041, found 112
+- **The Movie Club** — expected channel number a number above 1025, found 173
 - **Zee Action** — expected channel number a number above 1019, found 178
-- **9XM** — expected channel number a number above 1000, found 186
+- **9XM** — expected channel number a number above 1029, found 186
 - **Mastiii** — expected channel number a number above 1026, found 208
 - **Music India** — expected channel number a number above 1013, found 212
+- **Peppers TV** — expected channel number a number above 1030, found 219
+- **Punjabi Hits** — expected channel number a number above 1031, found 224
+- **Saga Music** — expected channel number a number above 1032, found 232
 - **Sun Music** — expected channel number a number above 1005, found 240
+- **Alankar TV** — expected channel number a number above 1033, found 252
+- **DD Chandana** — expected channel number a number above 1034, found 287
 - **Jonack** — expected channel number a number above 1010, found 333
 - **Kasargod Vision** — expected channel number a number above 1011, found 338
 - **Malabar Plus** — expected channel number a number above 1012, found 343
@@ -1262,39 +1267,30 @@ None.
 - **Nattuvartha** — expected channel number a number above 1015, found 351
 - **Falak TV** — expected channel number a number above 1042, found 427
 - **Jalwa TV** — expected channel number a number above 1002, found 430
+- **Tag TV** — expected channel number a number above 1038, found 436
 - **ACC Digital Network** — expected channel number a number above 1006, found 441
-- **ESPN 3** — expected channel number a number above 1001, found 474
-- **Türkmenistan Sport** — expected channel number a number above 602, found 597
-- **4 Kurd** — expected channel number a number above 622, found 618
+- **ESPN2** — expected channel number a number above 1001, found 479
+- **ESPN 3** — expected channel number a number above 479, found 474
+- **L'Equipe** — expected channel number a number above 512, found 511
+- **M Sports** — expected channel number a number above 514, found 513
+- **Sport 1 (Hungary)** — expected channel number a number above 575, found 571
+- **Sport 2 (Hungary)** — expected channel number a number above 576, found 573
+- **Sport (Slovakia)** — expected channel number a number above 577, found 569
 - **Cine Nanar** — expected channel number a number above 1040, found 638
 - **FashionBox** — expected channel number a number above 1037, found 657
-- **Ócko** — expected channel number a number above 812, found 731
+- **Ócko** — expected channel number a number above 735, found 731
+- **V Classic TV** — expected channel number a number above 795, found 794
 - **Discovery (International)** — expected channel number a number above 832, found 831
+- **History & Warfare Now** — expected channel number a number above 845, found 841
 
 ## Malformed EXTINF Entries
 
-- line 2408: missing stream URL
+None.
 
 ## Ordering
 
 Category block order: OK.
-- **Bangladesh** — **Channel 9** appears after **Channel 52**
-- **Bangladesh** — **Time Television** appears after **Vision 24**
-- **Indian Bangla** — **Zee Bangla** appears after **Zee Bangla HD**
-- **Indian Movies** — **tharun movies** appears after **Zee Cinema**
-- **Indian Music** — **9X Jalwa** appears after **Zoom**
-- **Indian Entertainment** — **Aakaash Aath** appears after **Zingabad**
-- **Pakistani** — **Sindh TV** appears after **Waseb TV**
-- **Sports** — **ESPN2** appears after **ESPN 7**
-- **Sports** — **L1 Max** appears after **L'Equipe**
-- **Sports** — **M4 Sport** appears after **M Sports**
-- **Sports** — **Sport 1** appears after **Sport (Slovakia)**
-- **Sports** — **Sport1 (Czech Republic)** appears after **Sport TV**
-- **Sports** — **Türkmenistan Sport** appears after **TyC Sports USA**
-- **International** — **4 Kurd** appears after **360TuneBox**
-- **International** — **V2 Beat** appears after **V Classic TV**
-- **International** — **Ócko** appears after **ZICO TV**
-- **Documentaries** — **History2** appears after **History TV18 Hindi**
+Primary-category alphabetical/channel-number order: OK.
 Backup/Review/New Channels/New Backups internal order is preserved for manual review and is intentionally not auto-enforced.
 
 ## Suspicious URLs
@@ -1355,25 +1351,25 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1598**
+- Healthy/local references: **1596**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
 
 Active playlist entries with missing or invalid logo references. These rows are listed for diagnosis; the audit never invents or substitutes artwork.
 
-- **Heritage+** [custom.heritage] — Documentaries — missing — (missing logo reference)
+- **CBN TV USA** [cbntvusa.us] — International — corrupt-image — https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cbn-tv-usa.png
 
 ## Missing Logos in Discovery Queues
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
 None.
-- missing: **1**
+- missing: **0**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
-- corrupt-image: **0**
+- corrupt-image: **1**
 - unvalidated-image: **0**
 - other: **0**
 

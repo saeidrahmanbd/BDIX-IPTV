@@ -1,19 +1,19 @@
 # Stream Health Report
 
-Generated: **2026-12-22T04:26:12+00:00**
-Stream URL inventory SHA-256: **147ae067d1672b02f2c1dbaf1faf85230ce456f700f309b91c50c615d0c1b989**
+Generated: **2026-12-22T04:56:20+00:00**
+Stream URL inventory SHA-256: **1f1fe266017165566e13722bbc61126ff2395a70b9409a5c1e321e4ffc91f1b6**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
 A successful HTTP response confirms endpoint reachability, not guaranteed video/audio playback. HTTP 401/403 can reflect authentication, entitlement, or geographic restrictions; results from a GitHub-hosted runner should not be treated as proof of Bangladesh/India-local playback availability.
 
 ## Summary
 
-- Streams tested: **1598**
-- Reachable: **1409**
-- Failed this check: **189**
-- Persistent failures (3+ consecutive): **93**
-- Intermittent failures: **96**
-- Primary tested: **986**
+- Streams tested: **1597**
+- Reachable: **1422**
+- Failed this check: **175**
+- Persistent failures (3+ consecutive): **92**
+- Intermittent failures: **83**
+- Primary tested: **985**
 - Backup tested: **469**
 - Review-queue entries tested: **143**
 - Near-duplicate URL families: **6**
@@ -23,8 +23,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Only HTTP 404 and 410 count as definitive failures; all other HTTP statuses and network/authentication errors are inconclusive.
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
-- HTTP 404/410 (definitive): **129**
-- Inconclusive HTTP/network failure: **60**
+- HTTP 404/410 (definitive): **122**
+- Inconclusive HTTP/network failure: **53**
 
 ## Persistent Failures
 
@@ -119,7 +119,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **T Sports** — Review — consecutive failed days: **14** — HTTP 404
 - **Untold Stories of the E R** — Review — consecutive failed days: **15** — HTTP 404
 - **Zee Bangla** — Review — consecutive failed days: **14** — HTTP 404
-- **Zee Bangla** — Review — consecutive failed days: **24** — HTTP 404
 - **beIN SPORTS** — Review — consecutive failed days: **14** — HTTP 404
 
 ## Failed This Check
@@ -138,49 +137,39 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Mazhavil Manorama** — Backup — streak 0 days — HTTP 403
 - **Mazhavil Manorama** — Backup — streak 0 days — HTTP 403
 - **Mi Musica Salsa** — Backup — streak 0 days — Timeout
-- **Oli TV** — Backup — streak 0 days — HTTP 403
+- **Movie Bangla** — Backup — streak 0 days — HTTP 500
 - **Punjabi TV** — Backup — streak 0 days — HTTP 403
 - **Raj Musix Telugu** — Backup — streak 0 days — HTTP 403
 - **Sangeet Marathi** — Backup — streak 0 days — HTTP 403
+- **Shanson TV** — Backup — streak 0 days — HTTP 403
 - **Shubh Cinema TV** — Backup — streak 0 days — HTTP 403
 - **Zee TV** — Backup — streak 1 days — HTTP 404
 - **beIN SPORTS 3** — Backup — streak 0 days — Connection
 - **beIN SPORTS 6** — Backup — streak 0 days — Connection
-- **Banglar Kontho 24** — Bangladesh — streak 1 days — HTTP 404
 - **Love Nature** — Documentaries — streak 0 days — TLS
 - **Asianet Middle East** — Indian Entertainment — streak 0 days — HTTP 403
 - **Fakt Marathi** — Indian Entertainment — streak 0 days — HTTP 403
 - **Kairali Arabia** — Indian Entertainment — streak 0 days — HTTP 403
 - **NTV Malayalam** — Indian Entertainment — streak 0 days — HTTP 404
-- **Rang Rangoli** — Indian Entertainment — streak 1 days — HTTP 404
 - **Siri Kannada** — Indian Entertainment — streak 0 days — HTTP 403
 - **Sun Surya** — Indian Entertainment — streak 0 days — HTTP 403
 - **Thanthi One** — Indian Entertainment — streak 0 days — HTTP 403
+- **Thendral TV** — Indian Entertainment — streak 0 days — HTTP 404
 - **Vissa TV** — Indian Entertainment — streak 0 days — HTTP 403
 - **Asianet Cinema** — Indian Movies — streak 0 days — Connection
-- **Baiscope TV** — Indian Movies — streak 1 days — HTTP 404
-- **Ekamra Cinema** — Indian Movies — streak 1 days — HTTP 404
-- **Ekamra Manoranjan** — Indian Movies — streak 1 days — HTTP 404
 - **Goldmines 2** — Indian Movies — streak 0 days — HTTP 403
 - **Goldmines Action** — Indian Movies — streak 0 days — HTTP 403
 - **MH One Movies** — Indian Movies — streak 0 days — HTTP 403
 - **Mahaa Max** — Indian Movies — streak 0 days — HTTP 403
 - **Andy Haryana** — Indian Music — streak 0 days — HTTP 403
-- **Ekamra Musiq** — Indian Music — streak 1 days — HTTP 404
-- **Oli TV** — Indian Music — streak 0 days — HTTP 403
-- **One Paschima** — Indian Music — streak 1 days — HTTP 404
 - **Mi Musica Reggaeton** — International — streak 0 days — Timeout
 - **Mi Musica Romantica** — International — streak 0 days — Timeout
-- **Sony Movies Latin America** — International — streak 0 days — HTTP 403
-- **Star Channel Latin America** — International — streak 0 days — HTTP 403
 - **Teleritmo** — International — streak 0 days — HTTP 403
-- **Warner Channel Mexico** — International — streak 0 days — HTTP 403
-- **Disney Channel** — Kids — streak 0 days — HTTP 403
 - **Thikana TV** — New Channels — streak 0 days — HTTP 404
 - **Thikana TV** — New Channels — streak 0 days — HTTP 404
 - **Thikana TV** — New Channels — streak 0 days — HTTP 404
 - **Sindh TV** — Pakistani — streak 4 days — HTTP 404
-- **Izzah TV** — Religious — streak 1 days — Timeout
+- **Izzah TV** — Religious — streak 1 days — HTTP 404
 - **Madani Channel Bangla** — Religious — streak 0 days — HTTP 403
 - **8XM** — Review — streak 23 days — HTTP 404
 - **9X Jalwa** — Review — streak 1 days — HTTP 404
@@ -254,7 +243,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Hum TV** — Review — streak 5 days — HTTP 404
 - **Independent TV** — Review — streak 13 days — HTTP 404
 - **Iqra Bangla** — Review — streak 7 days — HTTP 404
-- **JA TV** — Review — streak 2 days — HTTP 404
 - **Jalsha Movies** — Review — streak 12 days — HTTP 404
 - **Jalsha Movies** — Review — streak 12 days — HTTP 404
 - **Jalsha Movies** — Review — streak 12 days — HTTP 404
@@ -302,13 +290,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **The Q India** — Review — streak 1 days — HTTP 404
 - **Untold Stories of the E R** — Review — streak 15 days — HTTP 404
 - **Zee Bangla** — Review — streak 14 days — HTTP 404
-- **Zee Bangla** — Review — streak 24 days — HTTP 404
 - **beIN SPORTS** — Review — streak 14 days — HTTP 404
 - **BEIN SPORTS 4** — Sports — streak 0 days — Connection
 - **BEIN SPORTS 5** — Sports — streak 0 days — Connection
-- **ESPN** — Sports — streak 0 days — HTTP 403
 - **ESPN 7** — Sports — streak 0 days — HTTP 403
-- **Golf Channel Latin America** — Sports — streak 0 days — HTTP 403
 - **KTV Sport** — Sports — streak 0 days — HTTP 403
 - **TIGO SPORTS** — Sports — streak 1 days — HTTP 404
 - **TNT Sports Premium** — Sports — streak 0 days — HTTP 403
