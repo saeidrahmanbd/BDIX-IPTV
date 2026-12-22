@@ -7053,10 +7053,5 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/hx3exCH.png",
     "notes": "IPTV-org exact ID: RougeTV.ch IPTV-org public logo dataset Source page: https://i.imgur.com/hx3exCH.png"
-  },
-  "IPTV-Playlist.m3u|custom.heritage|Heritage+|logos/generated-fallback-heritage-plus.svg": {
-    "status": "generated_fallback",
-    "source_url": "",
-    "notes": "Unofficial fallback artwork generated after exact local and attributable online logo lookup failed; not an official broadcaster logo."
   }
 }
