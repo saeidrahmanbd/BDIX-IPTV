@@ -119,7 +119,7 @@ class PlaylistMetadataRepairTests(unittest.TestCase):
         ]
         self.assertEqual(len(matches), 1)
         self.assertEqual(matches[0]["attrs"].get("tvg-language"), "eng")
-        self.assertEqual(matches[0]["attrs"].get("tvg-logo"), "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/heritage-plus-custom.svg")
+        self.assertEqual(matches[0]["attrs"].get("tvg-logo"), "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/heritage-plus-custom.png")
         self.assertEqual(matches[0]["attrs"].get("tvg-chno"), "839")
 
     def test_main_playlist_has_no_empty_logo_attributes(self):
