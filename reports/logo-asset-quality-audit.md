@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-22T03:32:25+00:00**
+Generated: **2026-12-22T03:34:31+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **a8adf3f162e152242542f5cbc2e5c8a62b920b9ac85cb89b7ec6dd85c9fe6d2b**
-- International-Playlist.m3u SHA-256: **dba83f6b1d7492f9350b9d7a7fa255be850fa9d43730bae1c8b44b7d14587e3c**
+- IPTV-Playlist.m3u SHA-256: **cf6afa9240147ad00e650a2e42a2d8170bb9f02785d65c50d5cf1ebd5f45eefe**
+- International-Playlist.m3u SHA-256: **185f1f0cc218b4fb4b3c5766e4f189def0f295d8142a3afbc909326ffa52adf8**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **177**
 - Exact-byte duplicate asset clusters: **790**
-- Playlist references whose asset stem differs from the normalized channel name: **2047**
+- Playlist references whose asset stem differs from the normalized channel name: **2048**
 - Unreferenced image assets immediately inside logos/: **1102** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -1352,6 +1352,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Discovery (Hungary) | discovery-channel-82927394a8.png | Documentaries |
 | IPTV-Playlist.m3u | Discovery (International) | discovery.png | Documentaries |
 | IPTV-Playlist.m3u | DocuBay TV | docubay-tv.png | Documentaries |
+| IPTV-Playlist.m3u | Heritage+ | heritage-plus.png | Documentaries |
 | IPTV-Playlist.m3u | History TV18 Hindi | history-tv18.png | Documentaries |
 | IPTV-Playlist.m3u | Investigation Discovery | id-investigation-discovery-810c402cdf75a057dfe1.png | Documentaries |
 | IPTV-Playlist.m3u | Law & Crime | law-and-crime-f698aa08fe.png | Documentaries |
