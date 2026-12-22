@@ -2,6 +2,8 @@
 
 ## SEO audit — 2026-12-22
 
+**Scope note:** Google sitemap submission, sitemap re-indexing and repeated Google indexing requests are explicitly excluded from the active improvement plan at the owner's direction.
+
 ### Evidence captured from the owner's dashboards
 
 - Google Search Console (last 28 days, captured 22 December): 4 clicks, 24 impressions, 16.7% average CTR and 23.7 average position. The Insights comparison showed clicks down 93% and impressions down 95% versus the previous period. These are dashboard observations, not proof of a technical penalty.
@@ -21,11 +23,11 @@
 
 ### Prioritized next actions
 
-1. In Search Console, inspect the homepage and playlist guide, confirm the submitted sitemap is processed, and request indexing only after confirming the live canonical page is correct.
-2. Improve the distinction between homepage brand/project intent and the playlist guide's direct-download / setup intent; keep query terms natural and avoid repetitive keyword insertion.
-3. Build relevant, genuine references from IPTV player documentation, Bangladesh technology communities and project directories. Avoid paid link schemes or automated backlink blasts.
-4. Track clicks, impressions, query groups and landing pages over a consistent 28-day window. Do not interpret the current small sample as a stable ranking trend.
-5. Recheck Bing Webmaster Tools and IndexNow notifications separately from Google indexing.
+1. Do not repeat Google sitemap submissions or indexing requests as part of routine maintenance; the owner has confirmed this route repeatedly fails. Keep it outside this SEO workstream.
+2. Improve the distinction between homepage Bangladesh IPTV / Bangla TV intent and the playlist guide's direct M3U URL / setup intent; keep query terms natural and avoid repetitive keyword insertion.
+3. Build relevant, genuine references from IPTV player documentation, Bangladesh technology communities and project directories. Avoid paid link schemes, link exchanges at scale or automated backlink blasts.
+4. Track clicks, impressions, query groups and landing pages over a consistent 28-day window. Treat the current low-volume sample as directional, not a stable ranking trend.
+5. Maintain Bing Webmaster Tools and IndexNow for supported discovery updates, but do not treat notification acceptance as a ranking or indexing guarantee.
 
 This document records the repository's search-engine setup, the public pages intended for indexing, and the off-site actions that help people discover the project. It is an operational checklist, not a claim that the site currently ranks for particular keywords.
 
@@ -237,3 +239,32 @@ The workflow stores raw PageSpeed JSON, a CSV summary and a Markdown report as a
 Field thresholds are LCP ≤2.5 s, INP ≤200 ms and CLS ≤0.10 for good; LCP ≤4 s, INP ≤500 ms and CLS ≤0.25 for needs improvement. If CrUX has insufficient traffic, the report says field data is unavailable rather than inferring a pass from lab tests.
 
 The PageSpeed Insights API is used at low volume (12 requests per run); Google documents the endpoint and mobile/desktop request patterns in its [Core Web Vitals measurement guide](https://developers.google.com/codelabs/chrome-web-vitals-psi-crux).
+
+
+## On-page SEO improvement — 2026-12-22
+
+- Refined the homepage title, description, social titles/descriptions, H1 and introductory copy to target the observed Bangladesh IPTV / Bangla TV M3U intent while clearly distinguishing the two collections.
+- Refined the playlist guide title, description, social metadata and CollectionPage description around its distinct purpose: direct M3U URLs, playlist comparison and player setup.
+- Updated the playlist guide's structured-data `dateModified` because its visible title and introductory content were changed.
+- Kept canonical URLs, hreflang relationships, existing structured data, page navigation, playlist URLs and stream/EPG claims intact.
+- Did not modify or submit the XML sitemap. No Google indexing request was made.
+- Repository About description/topics cannot be edited through the currently available GitHub actions; do not claim those settings were changed.
+
+### Search intent map
+
+| Page | Primary intent | Supporting intent |
+|---|---|---|
+| Homepage | Bangladesh IPTV M3U / Bangla TV | BDIX-IPTV project and collections |
+| Playlist guide | Bangladesh IPTV M3U playlist URL | Direct links, playlist comparison, player setup |
+| Bangla guide | বাংলা IPTV M3U / বাংলা টিভি | Bengali-language setup and playlist details |
+| Sports guide | Sports IPTV M3U | Sports group, channel categories, setup |
+| EPG guide | IPTV XMLTV EPG | tvg-id matching, schedule troubleshooting |
+| Playlist Studio | Windows M3U editor | M3U8 management, EPG and stream diagnostics |
+
+### Next non-sitemap work
+
+1. Improve genuine external references and community discovery; prioritize relevant player documentation, project directories and helpful technical tutorials.
+2. Verify Bing crawling and IndexNow notifications independently of Google sitemap workflows.
+3. Review page performance on mobile and reduce unnecessary assets or render-blocking resources only when measurements identify a problem.
+4. Track query-level CTR and landing-page performance over comparable periods; revise snippets only when sufficient impressions exist.
+5. Keep page claims aligned with the live playlists and the Master-only XMLTV EPG scope.

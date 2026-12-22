@@ -38,7 +38,7 @@
 
 ## 📺 About
 
-Free M3U/M3U8 playlists for compatible IPTV players, featuring channels from Bangladesh, India, Pakistan and around the world, including sports, movies, music, entertainment and more. Streams are provided by external sources; BDIX-IPTV does not host or operate TV channels.
+BDIX-IPTV is a public Bangladesh IPTV M3U/M3U8 playlist project for compatible IPTV players. Its Master and International collections organize channel references from Bangladesh, India, Pakistan and other countries, including sports, movies, music and entertainment. Streams are supplied by external sources; BDIX-IPTV does not host or operate TV channels.
 
 > [!NOTE]
 > This project provides public playlist files; it does not provide IPTV subscriptions or viewing accounts. Channel availability depends on external stream providers.
