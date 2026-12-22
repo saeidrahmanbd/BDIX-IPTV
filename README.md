@@ -170,12 +170,12 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 
 <div align="center">
 <table><tr>
+<td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2.png" alt="HBO 2 channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sony-movies-563051ab.png" alt="Sony Movies channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/trace-urban.png" alt="Trace Urban channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/1mus.png" alt="1Mus channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/24-hour-free-movies-720p-2a4fdea7cd.png" alt="24 Hour Free Movies channel logo" width="104"></td>
-<td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/30a-music-720p-950f250b00.png" alt="30A Music channel logo" width="104"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+151</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+152</strong><br>more channels</td>
 </tr></table>
 </div>
 
