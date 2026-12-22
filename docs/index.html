@@ -13,7 +13,8 @@
   <link rel="alternate" hreflang="en" href="https://saeidrahmanbd.github.io/BDIX-IPTV/">
   <link rel="alternate" hreflang="bn" href="https://saeidrahmanbd.github.io/BDIX-IPTV/bangla-iptv.html">
   <link rel="alternate" hreflang="x-default" href="https://saeidrahmanbd.github.io/BDIX-IPTV/">
-  <link rel="stylesheet" href="home.css?v=20261222-3">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="home.css?v=20261222-4">
   <meta name="theme-color" content="#091a33">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BDIX-IPTV">
@@ -184,14 +185,17 @@
 
 <main id="main">
   <section class="portal-hero" aria-labelledby="page-title">
+    <div class="hero-copy">
     <div class="eyebrow">BANGLADESH · INDIA · PAKISTAN · WORLDWIDE</div>
-    <h1 id="page-title">Your IPTV. Your Channels.</h1>
+    <h1 id="page-title">Bangla TV &amp; Multi-Country <span>IPTV Playlists</span></h1>
     <p>Explore curated M3U/M3U8 playlists for Bangla TV, multi-country entertainment and sports. Choose a playlist and add its URL to your IPTV player.</p>
     <div class="portal-actions">
       <a class="button primary" href="#playlists">Choose a playlist <span aria-hidden="true">↓</span></a>
       <a class="button portal-secondary" href="playlists.html">How to set up</a>
     </div>
     <div class="portal-meta"><span>M3U / M3U8</span><span>Compatible with popular IPTV players</span><span>Public XMLTV EPG for Master Playlist</span></div>
+    </div>
+    <svg class="hero-art" viewBox="0 0 420 324" aria-hidden="true" focusable="false"><defs><linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#0f9d88"/></linearGradient></defs><rect x="8" y="8" width="404" height="288" rx="22" fill="#07162b"/><rect x="20" y="20" width="380" height="264" rx="14" fill="#0e2442"/><rect x="34" y="34" width="222" height="126" rx="10" fill="url(#screen)"/><circle cx="145" cy="97" r="27" fill="#ffffff" fill-opacity=".92"/><path d="M137 83l23 14-23 14z" fill="#0c6e74"/><rect x="44" y="44" width="46" height="20" rx="6" fill="#e5484d"/><text x="53" y="58" font-size="11" font-weight="800" fill="#fff">LIVE</text><rect x="268" y="34" width="118" height="38" rx="8" fill="#17365c"/><rect x="276" y="42" width="22" height="22" rx="6" fill="#2f9e74"/><text x="306" y="58" font-size="13" font-weight="700" fill="#e8f2fb">Sports</text><rect x="268" y="78" width="118" height="38" rx="8" fill="#17365c"/><rect x="276" y="86" width="22" height="22" rx="6" fill="#d95a52"/><text x="306" y="102" font-size="13" font-weight="700" fill="#e8f2fb">Bangla</text><rect x="268" y="122" width="118" height="38" rx="8" fill="#17365c"/><rect x="276" y="130" width="22" height="22" rx="6" fill="#7661cf"/><text x="306" y="146" font-size="13" font-weight="700" fill="#e8f2fb">Kids</text><text x="34" y="184" font-size="10" font-weight="800" fill="#8de5d3">PROGRAMME GUIDE</text><rect x="34" y="194" width="96" height="21" rx="5" fill="#1b3b63"/><rect x="138" y="194" width="150" height="21" rx="5" fill="#1f8f87"/><rect x="296" y="194" width="90" height="21" rx="5" fill="#1b3b63"/><rect x="34" y="222" width="140" height="21" rx="5" fill="#1b3b63"/><rect x="182" y="222" width="82" height="21" rx="5" fill="#1f8f87"/><rect x="272" y="222" width="114" height="21" rx="5" fill="#1b3b63"/><rect x="34" y="250" width="72" height="21" rx="5" fill="#1b3b63"/><rect x="114" y="250" width="128" height="21" rx="5" fill="#1f8f87"/><rect x="250" y="250" width="136" height="21" rx="5" fill="#1b3b63"/><path d="M168 188v90" stroke="#f5c542" stroke-width="2"/><rect x="186" y="296" width="48" height="18" rx="3" fill="#07162b"/><rect x="140" y="312" width="140" height="9" rx="4" fill="#07162b"/></svg>
   </section>
 
   <section id="playlists" aria-labelledby="playlist-heading">
@@ -255,12 +259,22 @@
     <div class="portal-status-links"><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/tree/main/reports">View reports ↗</a><a href="https://github.com/saeidrahmanbd/BDIX-IPTV/actions">Automation status ↗</a><a href="https://github.com/saeidrahmanbd/BDIX-IPTV">GitHub repository ↗</a></div>
   </section>
 
+  <section id="setup" aria-labelledby="setup-heading">
+    <span class="section-kicker">QUICK START</span>
+    <h2 id="setup-heading">How to use an IPTV M3U playlist</h2>
+    <ol class="setup-steps">
+      <li><strong>Copy a playlist URL</strong><span>Choose the Master or International playlist above and copy its direct M3U link.</span></li>
+      <li><strong>Add it to your player</strong><span>Use the add-playlist-by-URL option in TiviMate, OTT Navigator, IPTV Smarters, VLC, Kodi or another M3U-compatible player.</span></li>
+      <li><strong>Add the programme guide</strong><span>For the Master Playlist, add the <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml">XMLTV EPG URL</a>. <a href="epg-guide.html">Read the EPG setup guide</a>.</span></li>
+    </ol>
+  </section>
+
   <section id="faq" aria-labelledby="faq-heading">
     <span class="section-kicker">HELP &amp; COMMON QUESTIONS</span>
     <h2 id="faq-heading">Bangladesh IPTV playlist — frequently asked questions</h2>
     <details>
       <summary>Where can I find a Bangladesh IPTV M3U playlist?</summary>
-      <p>Visit the <a href="playlists.html">BDIX-IPTV playlist guide</a> to copy the main multi-country M3U URL or the separate International playlist URL.</p>
+      <p>Visit the <a href="playlists.html">BDIX-IPTV playlist guide</a> to choose between the Master Playlist and the expanded International Playlist, a worldwide collection featuring country-based channel groups and an Adult category exclusive to it.</p>
     </details>
     <details>
       <summary>How do I add an M3U URL to an IPTV player?</summary>
@@ -272,15 +286,15 @@
     </details>
     <details>
       <summary>Does the main IPTV playlist include sports channels?</summary>
-      <p>Yes. Both IPTV-Playlist.m3u and International-Playlist.m3u include dedicated Sports groups. The International Playlist offers expanded multi-country coverage, with country-based channel categories and an Adult group exclusive to it. Channel selections change over time and external stream availability may vary.</p>
+      <p>Yes. The main IPTV-Playlist.m3u includes a dedicated Sports group, with examples such as T Sports, Star Sports, Sony Sports Ten, beIN SPORTS, ESPN and Sky Sports Cricket. The International playlist also has a Sports group, including DD Sports, Goal TV, Kabaddi 24x7, Star Sports 1 Hindi and Star Sports 2 Telugu, and an Adult group. The collection changes over time and external stream availability may vary.</p>
     </details>
     <details>
       <summary>Does BDIX-IPTV provide an XMLTV EPG?</summary>
-      <p>Yes. The Master IPTV playlist uses the public <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/epg/epg.xml">XMLTV programme guide</a>. The International playlist is not an EPG target. Schedules appear only where matching master channel IDs and programme data are available.</p>
+      <p>Yes. The Master IPTV playlist uses the public XMLTV programme guide. The International playlist is not an EPG target. Schedules appear only where matching master channel IDs and programme data are available.</p>
     </details>
     <details>
       <summary>What is the difference between the main and International playlists?</summary>
-      <p>The main playlist is a multi-country collection organized by country and genre. The International playlist is a separate companion collection with its own channel-selection rules. See the <a href="playlists.html">playlist guide</a> for both direct URLs.</p>
+      <p>IPTV-Playlist.m3u is the Master Playlist, bringing together Bangladesh, India, Pakistan, sports and selected international channels, complemented by religious, kids and documentary categories. International-Playlist.m3u is the complete superset: it contains every Master Playlist channel, adds eligible worldwide channels and includes an Adult category exclusive to the International Playlist. See the <a href="playlists.html">playlist guide</a> for both direct URLs.</p>
     </details>
   </section>
   <section id="contact" class="contact-section" aria-labelledby="contact-heading">

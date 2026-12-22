@@ -6,6 +6,8 @@ on:
     paths:
       - "docs/*.html"
       - docs/site.css
+      - docs/home.css
+      - docs/favicon.svg
       - "docs/assets/**"
       - docs/sitemap.xml
       - docs/sitemap.txt
