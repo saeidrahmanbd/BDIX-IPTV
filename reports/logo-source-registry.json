@@ -7053,5 +7053,35 @@
     "status": "third_party_verified",
     "source_url": "https://i.imgur.com/hx3exCH.png",
     "notes": "IPTV-org exact ID: RougeTV.ch IPTV-org public logo dataset Source page: https://i.imgur.com/hx3exCH.png"
+  },
+  "IPTV-Playlist.m3u|DeshBanglaTV.bd@SD|Desh Bangla TV|logos/desh-bangla-tv.png": {
+    "status": "needs_review",
+    "source_url": "",
+    "notes": "User-supplied replacement artwork provided in this conversation; the repository-local PNG was visually verified against the supplied reference image. No external source URL is claimed. Provenance remains marked for review."
+  },
+  "IPTV-Playlist.m3u|MeTV.bd|Me TV|logos/me-tv.png": {
+    "status": "needs_review",
+    "source_url": "",
+    "notes": "User-supplied replacement artwork provided in this conversation; the repository-local PNG was visually verified against the supplied reference image. No external source URL is claimed. Provenance remains marked for review."
+  },
+  "IPTV-Playlist.m3u|SonySportsTen1.in@HD|Sony Sports Ten 1|logos/sony-sports-ten-1.png": {
+    "status": "needs_review",
+    "source_url": "",
+    "notes": "User-supplied replacement artwork provided in this conversation; the repository-local PNG was visually verified against the supplied reference image. No external source URL is claimed. Provenance remains marked for review."
+  },
+  "International-Playlist.m3u|DeshBanglaTV.bd@SD|Desh Bangla TV|logos/desh-bangla-tv.png": {
+    "status": "needs_review",
+    "source_url": "",
+    "notes": "User-supplied replacement artwork provided in this conversation; the repository-local PNG was visually verified against the supplied reference image. No external source URL is claimed. Provenance remains marked for review."
+  },
+  "International-Playlist.m3u|METV.bd|ME TV|logos/me-tv.png": {
+    "status": "needs_review",
+    "source_url": "",
+    "notes": "User-supplied replacement artwork provided in this conversation; the repository-local PNG was visually verified against the supplied reference image. No external source URL is claimed. Provenance remains marked for review."
+  },
+  "International-Playlist.m3u|SonySportsTen1.in@HD|Sony Sports Ten 1|logos/sony-sports-ten-1.png": {
+    "status": "needs_review",
+    "source_url": "",
+    "notes": "User-supplied replacement artwork provided in this conversation; the repository-local PNG was visually verified against the supplied reference image. No external source URL is claimed. Provenance remains marked for review."
   }
 }
