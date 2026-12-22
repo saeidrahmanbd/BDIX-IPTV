@@ -1322,7 +1322,7 @@ https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
 https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
 #EXTINF:-1 tvg-id="DWNews.de" tvg-name="DW News" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dw-news.png" tvg-chno="655" channel-id="DWNews.de" tvg-country="DE" tvg-language="eng" group-title="International",DW News
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eet-tv-1080p-not-24-7-4e718d71b59f4efd09f7.png" tvg-id="EETTV.in@SD" tvg-chno="1037" tvg-name="EET TV" tvg-language="und" tvg-country="IN" group-title="International",EET TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/eet-tv-1080p-not-24-7-4e718d71b59f4efd09f7.png" tvg-id="EETTV.in@SD" channel-id="EETTV.in@SD" tvg-chno="1037" tvg-name="EET TV" tvg-language="und" tvg-country="IN" group-title="International",EET TV
 https://live.streamjo.com/eetlive/eettv.m3u8
 #EXTINF:-1 tvg-id="FashionBox.nl@SD" tvg-name="FashionBox" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fashion-tv-aa7f9461cf.png" tvg-chno="657" channel-id="FashionBox.nl@SD" tvg-country="NL" tvg-language="eng" group-title="International",FashionBox
 https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
