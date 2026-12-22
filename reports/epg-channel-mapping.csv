@@ -496,7 +496,6 @@ International,Avang TV,AvangTV.us@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambi
 International,BIZ Cinema,custom.bizcinema,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Best Action TV,BestActionTV.intl,IN4000517J | 6459,https://i.mjh.nz/SamsungTVPlus/in.xml | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Best Thriller TV,BestThrillerTV.intl,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,CBN TV USA,CBNTVUSA.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,CMC TV,custom.cmctv,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,CMC-USA,CMCUSACountryMusicChannel.us@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,California Music Channel,CaliforniaMusicChannel.us@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -505,18 +504,12 @@ International,Cine Romantico,custom.cineromantico,USBA3800001E0,https://i.mjh.nz
 International,Cine Western (France),custom.cinewesternfrance,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,CineWow,custom.cinewow,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Cinema (Russia),custom.cinemarussia,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,Cinemax 2,custom.cinemax2cz,CINEMAX2.cz | Cinemax.2.cz,https://iptv-epg.org/files/epg-cz.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,Cinemax East,CINEMAXEAST,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,Cinemax MoreMax,custom.cinemaxmoremax,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,Cinemax West,Cinemax.us@West,Cinemax.us@West,iptv-org/epg (targeted build-time guide),MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Claro Musica TV,ClaroMusicaTV.co@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Classique TV,ClassiqueTV.br,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Cowboy Movie Channel,custom.cowboymoviechannel,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Cumbia Mix,CumbiaMix.ar@HD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,DBM TV,DBMTV.fr@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,DW News,DWNews.de,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Dance TV,DanceTV.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,EET TV,EETTV.in@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,FILMBOX+ Emotion Bulgaria,FILMBOXPlusEmotion.pl,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,FILMBOX+ Festival,FILMBOXPlusFestival.pl,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,FON Music,FONMusic.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -533,14 +526,9 @@ International,Global Fashion Channel,GlobalFashionChannel.us@SD,,,NO_GUIDE_HIT,A
 International,Grand Cinema,GrandCinema.tr@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Gravitas Movies,GravitasMovies.us,USBD700011RE | plex.tv.Gravitas.Movies.plex | GravitasMovies.us,https://i.mjh.nz/SamsungTVPlus/us.xml | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | https://iptv-epg.org/files/epg-us.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Grjngo Western Movies,GrjngoWesternMovies.de,plex.tv.Grjngo.-.Western.Movies.plex,https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,HBO,HBOAsia.sg@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,HBO 2,custom.hbo2,X/USA-DITV-DEFAULT/DITV/USA/12084/10241 | HBO2.HD.us2,https://epg.lat/files/us.xml.gz | https://m3u-edit.com/epg-source.php?file=US2.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,HBO Sur 2,custom.hbosur2,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,HBO+ Latin America,HBOPlusLatinAmerica.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,HTV,HTV.us@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Hallmark Movies & More,HallmarkMoviesMore.us@SD,plex.tv.Hallmark.Movies.&.More.plex,https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Hallmark Mystery,HallmarkMystery.us@East,Hallmark.Mystery.HD.us2,https://m3u-edit.com/epg-source.php?file=US2.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,Heartland,Heartland.us@Eastern,USBB2900003O3 | plex.tv.Heartland.plex,https://i.mjh.nz/SamsungTVPlus/us.xml | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Hollywood,custom.hollywoodhd,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Horror TV,HorrorTV.intl,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Impact TV Dance,ImpactTVDance.ro@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -550,7 +538,6 @@ International,Kiss TV,KissTV.ro@SD,KissTV.ro | Kiss.TV.ro,https://iptv-epg.org/f
 International,M1,M1.ua@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,M2,M2.ua@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,M20 Music,M20Music.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,MBC,MBCBollywood.ae,MBC.Bollywood.ae,,MAPPED_NOT_CURRENTLY_FOUND,Auto-maintained; verify ambiguous/name matches manually.
 International,MN+,MNPlus.mn@SD,143548 | ts210 | jtv477,,MAPPED_NOT_CURRENTLY_FOUND,Auto-maintained; verify ambiguous/name matches manually.
 International,Made in Hollywood,MadeInHollywood.us@SD,plex.tv.Made.In.Hollywood.plex | MadeInHollywood.us,https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | https://iptv-epg.org/files/epg-us.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Madras FM TV,MadrasFMTV.gp@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -566,10 +553,6 @@ International,MovieSphere,MovieSphere.us,USBD17000117B | plex.tv.MOVIESPHERE.ple
 International,MovieSphere Gold,MovieSphereGold.us,MovieSphere.Gold.us2 | MovieSphereGold.us,https://m3u-edit.com/epg-source.php?file=US2.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz | https://iptv-epg.org/files/epg-us.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Movies Action,MoviesAction.sa,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Movies Thriller,MoviesThriller.sa@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,Music Box Classic,MusicBoxClassic.cz@SD,Music.Box.Classic.cz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,Music Box Dance,MusicBoxDance.cz@SD,Music.Box.Dance.cz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,Music Box Hits,MusicBoxHits.cz@SD,Music.Box.Hits.cz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,Music Box Sexy,MusicBoxSexy.cz@SD,Music.Box.Sexy.cz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Music Information Channel,MusicInformationChannel.id@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Music Reload,custom.musicreload,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Music Time,custom.musictime,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -578,11 +561,7 @@ International,Muz-TV,MuzTV.ru@SD,MuzTV.ru@SD,iptv-org/epg (targeted build-time g
 International,My Cinema,My Cinema,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,MyTime Movie Network,MyTimeMovieNetworkEast.us@SD,USBC3900018K6 | plex.tv.MyTime.Movie.Network.plex,https://i.mjh.nz/SamsungTVPlus/us.xml | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,NOST,NOST.us@SD,NOST.us,,MAPPED_NOT_CURRENTLY_FOUND,Auto-maintained; verify ambiguous/name matches manually.
-International,NOW 70s,NOW70s.us,NOW70s.uk | NOW.70s.uk,https://iptv-epg.org/files/epg-gb.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,NOW 80s,NOW80s.us,NOW80s.uk | NOW.80s.uk,https://iptv-epg.org/files/epg-gb.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,NOW 90s & 00s,Now90s00s.uk@Poland,NOW.90s00s.uk,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Navahang TV,NavahangTV.fi@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,Now 90s,Now90s.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Number 1 Dance,Number1Dance.tr@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Ocko Black,OckoBlack.cz@SD,OckoBlack.cz@SD,iptv-org/epg (targeted build-time guide),MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Ocko Expres,custom.ockoexpres,OckoExpres.cz@SD,,MAPPED_NOT_CURRENTLY_FOUND,Auto-maintained; verify ambiguous/name matches manually.
@@ -590,7 +569,6 @@ International,Ocko Star,OckoStar.cz@SD,OckoStar.cz@SD,iptv-org/epg (targeted bui
 International,Oxygen Music,OxygenMusic.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,P2M TV,P2MTV.fr@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,PMC Royale,PMCRoyale.ae,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,Panik TV,PanikTV.gr@SD,PanikTV.gr | Panik.TV.gr,https://iptv-epg.org/files/epg-gr.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Persiana Folk,PersianaFolk.fr@HD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Persiana Kore,PersianaKore.ir,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Persiana Nostalgia,PersianaNostalgia.fr@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -613,13 +591,9 @@ International,Sky Folk TV,SkyFolkTV.mk@SD,,,NO_GUIDE_HIT,Auto-maintained; verify
 International,Sony Movies,SonyMovies.in,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Sony Movies Latin America,SonyMoviesLatinAmerica.us@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Star Action,StarzEncoreAction.intl,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,Star Channel Latin America,StarChannelLatinAmerica.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Star Movies,StarMovies.in@HD,STAR.MOVIES.in | 577102 | 577114 | 140069 | 143829 | LIVETV_LIVETVCHANNEL_STAR_MOVIES_HD | 1104,https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz | https://www.free-epg.de/api/epg/in.xml.gz | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml | https://m3u-edit.com/epg-source.php?file=IN4.xml.gz | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | https://avkb.short.gy/epg.xml.gz | https://avkb.short.gy/jioepg.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Starz West,Starz.us@West,Starz.us@West,iptv-org/epg (targeted build-time guide),MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,Stingray Classic Rock,StingrayClassicRock.ca@SD,StingrayClassicRock.ca | Stingray.Classic.Rock.ca2,https://iptv-epg.org/files/epg-ca.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Stingray DJAZZ,StingrayDJAZZ.ca@SD,StingrayDJazz.ca | plex.tv.Stingray.DJAZZ.plex,https://iptv-epg.org/files/epg-ca.xml.gz | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,Stingray Euro Hits,StingrayEuroHits.us,US4700002UF,,MAPPED_NOT_CURRENTLY_FOUND,Auto-maintained; verify ambiguous/name matches manually.
-International,Stingray Remember the 80s,StingrayRememberthe80s.ca,StingrayRememberthe80s.ca | Stingray.Remember.the.’80s.ca2,https://iptv-epg.org/files/epg-ca.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Stingray Today's KPOP,StingrayTodaySKPOP.us,USBD3500016NH,https://i.mjh.nz/SamsungTVPlus/us.xml,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Stingray Today's Latin Pop,StingrayTodaysLatinPop.ca,USBD3500009Y3,,MAPPED_NOT_CURRENTLY_FOUND,Auto-maintained; verify ambiguous/name matches manually.
 International,Supermusica TV,SupermusicaTV.co@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
@@ -634,7 +608,6 @@ International,Telecine Fun,custom.telecinefun,TelecineFun.br | Telecine.Fun.br,h
 International,Telecine Premium,custom.telecinepremium,TelecinePremium.br | Telecine.Premium.br,https://iptv-epg.org/files/epg-br.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Telecine Touch,custom.telecinetouch,TelecineTouch.br | Telecine.Touch.br,https://iptv-epg.org/files/epg-br.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Teleritmo,Teleritmo.us,TeleRitmo.us,,MAPPED_NOT_CURRENTLY_FOUND,Auto-maintained; verify ambiguous/name matches manually.
-International,Tensions TV,TensionsTV.intl,6612,https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Totalmusic,Totalmusic.uk,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Totalmusic 80s,Totalmusic80s.uk@HD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Trace Latina,TraceLatina.us,plex.tv.TRACE.Latina.plex,https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
@@ -648,20 +621,13 @@ International,V Classic TV,VClassicTV.cl@SD,,,NO_GUIDE_HIT,Auto-maintained; veri
 International,V2 Beat,custom.v2beat,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,VIVA Russia,custom.vivarussia,Viva.Russia.cz,https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,VM Latino,VMLatino.cr@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,Vevo 70s & 80s,Vevo70s80s.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
-International,Vevo 90s & 00s,Vevo90s00s.us,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Vevo Hip Hop & R&B,GBBD2300001C0,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Vevo Latino,VevoLatino.us@SD,USBC3600015GF | Vevo.Latino.us2,https://i.mjh.nz/SamsungTVPlus/us.xml | https://m3u-edit.com/epg-source.php?file=US2.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
 International,Vevo Pop,VevoPop.us,USBC3600008WY | Vevo.Pop.us2,https://i.mjh.nz/SamsungTVPlus/us.xml | https://m3u-edit.com/epg-source.php?file=US2.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,Vevo Retro,custom.vevoretro,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Viasat Kino (Romania),custom.viasatkinoromania,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Video Mix TV,VideoMixTV.us@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Warner Channel Mexico,WarnerChannel.us@Mexico,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Wild West TV,WildWestTV.us,US4500003B0 | plex.tv.Wild.West.TV.plex | WildWestTV.us,https://i.mjh.nz/SamsungTVPlus/us.xml | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | https://iptv-epg.org/files/epg-us.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,XITE,XITE.nl,XITE.nl,https://iptv-epg.org/files/epg-nl.xml.gz | https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,XITE 90s Throwback,custom.xite90sthrowback,plex.tv.XITE.90s.Throwback.plex,https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz,MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,XITE Hits UK,XITEHits.nl@UK,XITEHits.nl@UK,iptv-org/epg (targeted build-time guide),MAPPED,Auto-maintained; verify ambiguous/name matches manually.
-International,ZICO TV,ZICOTV.rs@SD,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Ócko,Ocko.cz,Ocko.cz@SD,,MAPPED_NOT_CURRENTLY_FOUND,Auto-maintained; verify ambiguous/name matches manually.
 International,Матур ТВ,custom.maturtv,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
 International,Музыка Кино International,MuzykaKino.ru@International,,,NO_GUIDE_HIT,Auto-maintained; verify ambiguous/name matches manually.
