@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-22T03:18:58+00:00**
+Generated: **2026-12-22T03:22:24+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **7244a58301a970fc21929556b77fd57fc4bb183c686e751330265fd672fa346c**
-- International-Playlist.m3u SHA-256: **45b868fb6ff964a83d7efc30755bfda92ce67fc955e506fd4782c18ab31ffd5d**
+- International-Playlist.m3u SHA-256: **f8f2162932c0849d253196be117abda12c3c1a573f3ccbad18696d69b2a9ee14**
 
 ## Summary
 
@@ -17,7 +17,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **177**
 - Exact-byte duplicate asset clusters: **790**
-- Playlist references whose asset stem differs from the normalized channel name: **2047**
+- Playlist references whose asset stem differs from the normalized channel name: **2048**
 - Unreferenced image assets immediately inside logos/: **1102** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **0**
 
@@ -2480,6 +2480,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Bangla Vision | banglavision.png | Review |
 | International-Playlist.m3u | Bangla Vision | banglavision.png | Review |
 | International-Playlist.m3u | Banglar Kontho 24 | banglar-kontho.png | Review |
+| International-Playlist.m3u | BBC World | bbc-world-news.png | Review |
 | International-Playlist.m3u | beIN SPORTS Arabic | bein-sports.png | Review |
 | International-Playlist.m3u | Best Action TV | best-action-tv-3ed202dc.png | Review |
 | International-Playlist.m3u | Best Thriller TV | best-thriller-tv-47df1c4bac665b41849e.png | Review |
