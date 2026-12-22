@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-12-22T04:56:20+00:00**
+Generated: **2026-12-22T06:03:50+00:00**
 Stream URL inventory SHA-256: **1f1fe266017165566e13722bbc61126ff2395a70b9409a5c1e321e4ffc91f1b6**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **1597**
-- Reachable: **1422**
-- Failed this check: **175**
+- Reachable: **1408**
+- Failed this check: **189**
 - Persistent failures (3+ consecutive): **92**
-- Intermittent failures: **83**
+- Intermittent failures: **98**
 - Primary tested: **985**
 - Backup tested: **469**
 - Review-queue entries tested: **143**
@@ -23,8 +23,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Only HTTP 404 and 410 count as definitive failures; all other HTTP statuses and network/authentication errors are inconclusive.
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
-- HTTP 404/410 (definitive): **122**
-- Inconclusive HTTP/network failure: **53**
+- HTTP 404/410 (definitive): **123**
+- Inconclusive HTTP/network failure: **66**
 
 ## Persistent Failures
 
@@ -49,7 +49,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Bangla Vision** — Review — consecutive failed days: **14** — HTTP 404
 - **Bijoy TV** — Review — consecutive failed days: **14** — HTTP 404
 - **Bijoy TV** — Review — consecutive failed days: **5** — HTTP 404
-- **Biswa Bangla 24** — Review — consecutive failed days: **6** — HTTP 404
+- **Biswa Bangla 24** — Review — consecutive failed days: **6** — 200
 - **Boishakhi TV** — Review — consecutive failed days: **14** — HTTP 404
 - **Boishakhi TV** — Review — consecutive failed days: **14** — HTTP 404
 - **Bollywood** — Review — consecutive failed days: **22** — HTTP 404
@@ -126,7 +126,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **7S Music** — Backup — streak 0 days — HTTP 403
 - **9X Jalwa** — Backup — streak 0 days — HTTP 403
 - **Aakaash Aath** — Backup — streak 0 days — HTTP 403
+- **Amar Bangla Digital** — Backup — streak 0 days — HTTP 404
 - **Amrita TV** — Backup — streak 0 days — HTTP 403
+- **Ananda TV** — Backup — streak 0 days — Timeout
+- **Channel S UK** — Backup — streak 0 days — HTTP 500
 - **Dangal 2** — Backup — streak 0 days — HTTP 403
 - **Desh Bangla TV** — Backup — streak 2 days — HTTP 404
 - **ESPN** — Backup — streak 0 days — HTTP 403
@@ -137,20 +140,28 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Mazhavil Manorama** — Backup — streak 0 days — HTTP 403
 - **Mazhavil Manorama** — Backup — streak 0 days — HTTP 403
 - **Mi Musica Salsa** — Backup — streak 0 days — Timeout
-- **Movie Bangla** — Backup — streak 0 days — HTTP 500
+- **Mon Bangla** — Backup — streak 0 days — Timeout
 - **Punjabi TV** — Backup — streak 0 days — HTTP 403
 - **Raj Musix Telugu** — Backup — streak 0 days — HTTP 403
 - **Sangeet Marathi** — Backup — streak 0 days — HTTP 403
 - **Shanson TV** — Backup — streak 0 days — HTTP 403
 - **Shubh Cinema TV** — Backup — streak 0 days — HTTP 403
+- **Sony Max** — Backup — streak 0 days — 200
+- **Zee Action** — Backup — streak 0 days — 200
+- **Zee Anmol** — Backup — streak 0 days — HTTP 502
 - **Zee TV** — Backup — streak 1 days — HTTP 404
 - **beIN SPORTS 3** — Backup — streak 0 days — Connection
 - **beIN SPORTS 6** — Backup — streak 0 days — Connection
+- **SRK** — Bangladesh — streak 0 days — HTTP 404
 - **Love Nature** — Documentaries — streak 0 days — TLS
+- **Amar Bangla** — Indian Bangla — streak 0 days — Timeout
+- **Amar Bangla Digital** — Indian Bangla — streak 0 days — Timeout
+- **Mon Bangla** — Indian Bangla — streak 0 days — Timeout
+- **Sananda TV** — Indian Bangla — streak 0 days — Timeout
+- **ZB Music** — Indian Bangla — streak 0 days — Timeout
 - **Asianet Middle East** — Indian Entertainment — streak 0 days — HTTP 403
 - **Fakt Marathi** — Indian Entertainment — streak 0 days — HTTP 403
 - **Kairali Arabia** — Indian Entertainment — streak 0 days — HTTP 403
-- **NTV Malayalam** — Indian Entertainment — streak 0 days — HTTP 404
 - **Siri Kannada** — Indian Entertainment — streak 0 days — HTTP 403
 - **Sun Surya** — Indian Entertainment — streak 0 days — HTTP 403
 - **Thanthi One** — Indian Entertainment — streak 0 days — HTTP 403
@@ -161,13 +172,17 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Goldmines Action** — Indian Movies — streak 0 days — HTTP 403
 - **MH One Movies** — Indian Movies — streak 0 days — HTTP 403
 - **Mahaa Max** — Indian Movies — streak 0 days — HTTP 403
+- **ZB Cinema** — Indian Movies — streak 0 days — Timeout
 - **Andy Haryana** — Indian Music — streak 0 days — HTTP 403
+- **DS9 Music** — Indian Music — streak 0 days — HTTP 404
 - **Mi Musica Reggaeton** — International — streak 0 days — Timeout
 - **Mi Musica Romantica** — International — streak 0 days — Timeout
+- **Telecine Action** — International — streak 0 days — Connection
 - **Teleritmo** — International — streak 0 days — HTTP 403
 - **Thikana TV** — New Channels — streak 0 days — HTTP 404
 - **Thikana TV** — New Channels — streak 0 days — HTTP 404
 - **Thikana TV** — New Channels — streak 0 days — HTTP 404
+- **ZB Cartoon** — New Channels — streak 0 days — Timeout
 - **Sindh TV** — Pakistani — streak 4 days — HTTP 404
 - **Izzah TV** — Religious — streak 1 days — HTTP 404
 - **Madani Channel Bangla** — Religious — streak 0 days — HTTP 403
@@ -203,7 +218,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Bangla Vision** — Review — streak 14 days — HTTP 404
 - **Bijoy TV** — Review — streak 14 days — HTTP 404
 - **Bijoy TV** — Review — streak 5 days — HTTP 404
-- **Biswa Bangla 24** — Review — streak 6 days — HTTP 404
 - **Boishakhi TV** — Review — streak 14 days — HTTP 404
 - **Boishakhi TV** — Review — streak 14 days — HTTP 404
 - **Bollywood** — Review — streak 22 days — HTTP 404
