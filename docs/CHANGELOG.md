@@ -5,27 +5,21 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-12-21 — `IPTV-Playlist.m3u`
+### 2026-12-22 — `IPTV-Playlist.m3u`
 
-- New channel identities: **0**
-- Channel identities removed: **14**
-- Stream URLs added / removed: **0 / 18**
+- New channel identities: **4**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **9 / 0**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Removed channel identities (up to 10):
-- Match! Premier
-- Euro Indie Music Chart TV
-- Latin Zone TV
-- Music TV Granada
-- Vantage Music
-- Музыка 1 International
-- 30A TV Classic Movies
-- Classic Cinema
-- FilmRise Classic TV
-- FilmRise Westerns
+Added channel identities (up to 10):
+- Me TV
+- Bollywood HD
+- BSTV
+- CBN TV USA
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-22 — `International-Playlist.m3u`
