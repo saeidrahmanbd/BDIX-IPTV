@@ -262,6 +262,25 @@
     <p class="small">For a copyable URL and setup instructions, use the playlist cards at the top of this page. The project maintains the playlist files, channel organization and supporting metadata, connecting compatible players with their respective stream sources. If you need to edit a downloaded playlist rather than simply load it, see the <a href="playlist-studio.html">Windows M3U editor</a>.</p>
   </section>
 
+  <section id="playlist-maintenance" aria-labelledby="maintenance-heading">
+    <span class="section-kicker">PLAYLIST STRUCTURE &amp; MAINTENANCE</span>
+    <h2 id="maintenance-heading">What is included in a maintained IPTV M3U playlist?</h2>
+    <p>An M3U playlist is more than a list of stream addresses. Each entry can carry metadata that helps an IPTV player identify a channel, place it in a group and associate it with programme information.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Playlist element</th><th>Purpose</th><th>What to know</th></tr></thead>
+        <tbody>
+          <tr><td>Channel name</td><td>Identifies the entry in the player.</td><td>Names may be normalized for consistent display; they do not verify who operates a stream.</td></tr>
+          <tr><td>Group title</td><td>Organizes channels into browsable categories.</td><td>Groups describe the playlist's organization, not guaranteed programme availability.</td></tr>
+          <tr><td>Stream address</td><td>Points the player to an external source.</td><td>Sources can change, fail or restrict access by region, network or provider.</td></tr>
+          <tr><td>tvg-id</td><td>Connects a playlist entry with an XMLTV channel identifier.</td><td>A matching ID and available programme records are both needed for guide data.</td></tr>
+          <tr><td>Logo reference</td><td>Provides channel artwork in compatible players.</td><td>Artwork is descriptive metadata; it does not confirm stream ownership or operation.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>When you want the latest published channel list, refresh the playlist URL in your player. If you need to inspect or edit metadata in a local M3U file, use <a href="playlist-studio.html">Playlist Studio for Windows</a>. For programme schedules, follow the <a href="epg-guide.html">XMLTV EPG setup guide</a>.</p>
+  </section>
+
   <section id="troubleshooting" aria-labelledby="troubleshooting-heading">
     <span class="section-kicker">PLAYBACK HELP</span>
     <h2 id="troubleshooting-heading">Troubleshooting an M3U playlist</h2>
@@ -297,10 +316,6 @@
     <details>
       <summary>How do I add the M3U playlist to an IPTV player?</summary>
       <p>Copy the direct M3U URL, open a player that supports remote M3U playlists, choose its add-playlist-by-URL option, paste the link and refresh the channel list. The exact menu names and supported features depend on the application and device.</p>
-    </details>
-    <details>
-      <summary>Where can I find an IPTV URL list for Bangladesh?</summary>
-      <p>Copy the direct <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u">main Bangladesh and multi-country IPTV M3U URL</a> or the <a href="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u">International playlist URL</a> into a compatible player to explore the organized channel collections.</p>
     </details>
     <details>
       <summary>Does the playlist include an XMLTV EPG?</summary>
