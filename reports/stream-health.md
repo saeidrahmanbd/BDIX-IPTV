@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-12-22T10:34:06+00:00**
+Generated: **2026-12-22T12:06:06+00:00**
 Stream URL inventory SHA-256: **7d0012e97268a29a7c426138cac1547a884f18938fd3bf8cb75944478e279d48**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **1536**
-- Reachable: **1349**
-- Failed this check: **187**
+- Reachable: **1362**
+- Failed this check: **174**
 - Persistent failures (3+ consecutive): **92**
-- Intermittent failures: **96**
+- Intermittent failures: **82**
 - Primary tested: **925**
 - Backup tested: **467**
 - Review-queue entries tested: **144**
@@ -23,12 +23,12 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Only HTTP 404 and 410 count as definitive failures; all other HTTP statuses and network/authentication errors are inconclusive.
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
-- HTTP 404/410 (definitive): **124**
-- Inconclusive HTTP/network failure: **63**
+- HTTP 404/410 (definitive): **122**
+- Inconclusive HTTP/network failure: **52**
 
 ## Persistent Failures
 
-- **Biswa Bangla 24** — Bangladesh — consecutive failed days: **6** — 200
+- **Biswa Bangla 24** — Bangladesh — consecutive failed days: **6** — HTTP 404
 - **8XM** — Review — consecutive failed days: **23** — HTTP 404
 - **A Sports** — Review — consecutive failed days: **5** — HTTP 404
 - **A Sports** — Review — consecutive failed days: **14** — HTTP 404
@@ -127,7 +127,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **9X Jalwa** — Backup — streak 0 days — HTTP 403
 - **Aakaash Aath** — Backup — streak 0 days — HTTP 403
 - **Amrita TV** — Backup — streak 0 days — HTTP 403
-- **Channel S** — Backup — streak 0 days — HTTP 500
 - **Dangal 2** — Backup — streak 0 days — HTTP 403
 - **ESPN** — Backup — streak 0 days — HTTP 403
 - **Enterr10 Bangla** — Backup — streak 0 days — HTTP 403
@@ -136,21 +135,18 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Kerala Vision** — Backup — streak 0 days — HTTP 403
 - **Mazhavil Manorama** — Backup — streak 0 days — HTTP 403
 - **Mazhavil Manorama** — Backup — streak 0 days — HTTP 403
-- **Oli TV** — Backup — streak 0 days — HTTP 403
-- **Peace TV Bangla** — Backup — streak 0 days — HTTP 404
 - **Punjabi TV** — Backup — streak 0 days — HTTP 403
 - **Raj Musix Telugu** — Backup — streak 0 days — HTTP 403
 - **Rajdhani TV** — Backup — streak 0 days — TLS
 - **Rajdhani TV** — Backup — streak 0 days — TLS
 - **Sangeet Marathi** — Backup — streak 0 days — HTTP 403
+- **Shanson TV** — Backup — streak 0 days — HTTP 403
 - **Shubh Cinema TV** — Backup — streak 0 days — HTTP 403
 - **Sony Max** — Backup — streak 0 days — 200
-- **Suriyan TV** — Backup — streak 0 days — HTTP 503
+- **Biswa Bangla 24** — Bangladesh — streak 6 days — HTTP 404
 - **SRK** — Bangladesh — streak 0 days — HTTP 404
 - **Asianet Middle East** — Indian Entertainment — streak 0 days — HTTP 403
 - **Fakt Marathi** — Indian Entertainment — streak 0 days — HTTP 403
-- **Gangaur TV** — Indian Entertainment — streak 0 days — Timeout
-- **KCN Kasargod** — Indian Entertainment — streak 0 days — HTTP 404
 - **Kairali Arabia** — Indian Entertainment — streak 0 days — HTTP 403
 - **Siri Kannada** — Indian Entertainment — streak 0 days — HTTP 403
 - **Sun Surya** — Indian Entertainment — streak 0 days — HTTP 403
@@ -161,12 +157,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **MH One Movies** — Indian Movies — streak 0 days — HTTP 403
 - **Mahaa Max** — Indian Movies — streak 0 days — HTTP 403
 - **Andy Haryana** — Indian Music — streak 0 days — HTTP 403
-- **KC MUSIC** — Indian Music — streak 0 days — HTTP 404
-- **Oli TV** — Indian Music — streak 0 days — HTTP 403
-- **Sony Movies Latin America** — International — streak 0 days — HTTP 403
+- **PUBLIC TV Folk music** — Indian Music — streak 0 days — HTTP 404
 - **Teleritmo** — International — streak 0 days — HTTP 403
-- **Warner Channel Mexico** — International — streak 0 days — HTTP 403
-- **Disney Channel** — Kids — streak 0 days — HTTP 403
 - **Madani Channel Bangla** — Religious — streak 0 days — HTTP 403
 - **8XM** — Review — streak 23 days — HTTP 404
 - **9X Jalwa** — Review — streak 1 days — HTTP 404
@@ -194,8 +186,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Asian TV** — Review — streak 5 days — HTTP 404
 - **Asianet Cinema** — Review — streak 0 days — HTTP 401
 - **BBC World** — Review — streak 7 days — HTTP 404
-- **BEIN SPORTS 4** — Review — streak 0 days — Connection
-- **BEIN SPORTS 5** — Review — streak 0 days — Connection
 - **BTV Chattogram** — Review — streak 1 days — HTTP 404
 - **Bangla TV** — Review — streak 14 days — HTTP 404
 - **Bangla TV** — Review — streak 14 days — HTTP 404
@@ -297,7 +287,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **TIGO SPORTS** — Review — streak 1 days — HTTP 404
 - **TNT Sports 1** — Review — streak 2 days — HTTP 404
 - **The Q India** — Review — streak 1 days — HTTP 404
-- **Thendral TV** — Review — streak 0 days — HTTP 404
 - **Thikana TV** — Review — streak 0 days — HTTP 404
 - **Thikana TV** — Review — streak 0 days — HTTP 404
 - **Thikana TV** — Review — streak 0 days — HTTP 404
@@ -306,10 +295,8 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Zee Bangla** — Review — streak 14 days — HTTP 404
 - **Zee TV** — Review — streak 1 days — HTTP 404
 - **beIN SPORTS** — Review — streak 14 days — HTTP 404
-- **beIN SPORTS 3** — Review — streak 0 days — Connection
-- **beIN SPORTS 6** — Review — streak 0 days — Connection
-- **ESPN** — Sports — streak 0 days — HTTP 403
-- **MRTV Sports** — Sports — streak 0 days — Timeout
+- **ON Sports** — Sports — streak 0 days — HTTP 401
+- **ON Sports+** — Sports — streak 0 days — HTTP 401
 
 ## Near-Duplicate URL Families
 

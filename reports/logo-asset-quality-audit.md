@@ -1,6 +1,6 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-22T10:33:14+00:00**
+Generated: **2026-12-22T12:05:18+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
@@ -13,8 +13,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 - Safe repairs applied this run: **0 (read-only mode)**
 - File-format/extension mismatches remaining: **0**
-- Raster assets still oversized (max side > 1024px): **0**
-- Raster assets over 153600 bytes: **2**
+- Raster assets still oversized (max side > 1024px): **1**
+- Raster assets over 153600 bytes: **4**
 - Raster/SVG assets with short side under 64 px: **178**
 - Exact-byte duplicate asset clusters: **790**
 - Playlist references whose asset stem differs from the normalized channel name: **2024**
@@ -37,14 +37,16 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Dimensions | Bytes | Active reference |
 |---|---|---|---|
-| — | — | — | — |
+| me-tv.png | 1154×1154 | 287125 | yes |
 
 ## Remaining large assets
 
 | Asset | Dimensions | Bytes | Active reference |
 |---|---|---|---|
+| desh-bangla-tv.png | 447×447 | 160429 | yes |
 | famatv-9f148af63b823030a3ad.png | 512×202 | 423696 | no |
 | famatv-1080p-not-24-7.png | 221×87 | 401832 | no |
+| me-tv.png | 1154×1154 | 287125 | yes |
 
 ## Technical read/repair errors
 
