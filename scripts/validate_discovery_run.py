@@ -1055,9 +1055,13 @@ def final_mode(playlist, report, baseline, mode):
             }
             if declared not in {"BD", "IN", "PK"} or (
                 len(id_countries) != 1 or not id_countries.issubset({"BD", "IN", "PK"})
-                or (declared and declared not in id_countries)
+                or declared not in id_countries
             ):
                 country_warning += 1
+                if entry["group"].casefold() in {"new channels", "new backup", "new backups"}:
+                    errors.append(
+                        f"new discovery candidate lacks matching independently country-coded identity: {entry['name']}"
+                    )
 
         queue_policy_issues = []
         queue_groups = {"new channels", "new backup", "new backups"}
