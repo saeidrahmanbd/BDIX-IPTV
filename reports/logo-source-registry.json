@@ -7083,5 +7083,35 @@
     "status": "needs_review",
     "source_url": "",
     "notes": "User-supplied replacement artwork provided in this conversation; the repository-local PNG was visually verified against the supplied reference image. No external source URL is claimed. Provenance remains marked for review."
+  },
+  "IPTV-Playlist.m3u|StarNews.bd@SD|Star News (1080p)|logos/star-news-d2ebe2c9db7489d967a9.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d5/Star_News_Bangladesh_Logo.svg/1280px-Star_News_Bangladesh_Logo.svg.png",
+    "notes": "IPTV-org exact ID: StarNews.bd IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/en/thumb/d/d5/Star_News_Bangladesh_Logo.svg/1280px-Star_News_Bangladesh_Logo.svg.png"
+  },
+  "IPTV-Playlist.m3u|ZeeBollymovies.in@SD|Zee Bollymovies (1080p) [Geo-blocked]|logos/zee-bollymovies-1080p-geo-blocked-2cc1a2864bff9d372b6f.png": {
+    "status": "third_party_verified",
+    "source_url": "https://framerusercontent.com/images/mqfJ18x4jYe0GbZUbxSHsbnWU.png?scale-down-to=512",
+    "notes": "IPTV-org exact ID: ZeeBollymovies.in IPTV-org public logo dataset Source page: https://framerusercontent.com/images/mqfJ18x4jYe0GbZUbxSHsbnWU.png?scale-down-to=512"
+  },
+  "IPTV-Playlist.m3u|AsianetMovies.in@HD|Asianet Movies HD (1080p)|logos/asianet-movies-593a6aefddbb52e258aa.png": {
+    "status": "third_party_verified",
+    "source_url": "https://dtil.tmsimg.com/assets/s142677_ld_h15_aa.png?lock=720x540",
+    "notes": "IPTV-org exact ID: AsianetMovies.in IPTV-org public logo dataset Source page: https://dtil.tmsimg.com/assets/s142677_ld_h15_aa.png?lock=720x540"
+  },
+  "IPTV-Playlist.m3u|ETVCinema.in@HD|ETV Cinema HD (1080p)|logos/etv-cinema-a1df39e7c63dd2ca46b9.png": {
+    "status": "third_party_verified",
+    "source_url": "https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540",
+    "notes": "IPTV-org exact ID: ETVCinema.in IPTV-org public logo dataset Source page: https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540"
+  },
+  "IPTV-Playlist.m3u|RajTV.in@SD|Raj TV (576p)|logos/raj-tv-a23c1ba9b54b44808cc4.png": {
+    "status": "third_party_verified",
+    "source_url": "https://dtil.tmsimg.com/assets/s143715_ld_h15_aa.png?lock=720x540",
+    "notes": "IPTV-org exact ID: RajTV.in IPTV-org public logo dataset Source page: https://dtil.tmsimg.com/assets/s143715_ld_h15_aa.png?lock=720x540"
+  },
+  "IPTV-Playlist.m3u|StarMoviesSelect.in@HD|Star Movies Select HD (1080p)|logos/star-movies-select-9c8c97bcaa5bea5230b8.png": {
+    "status": "third_party_verified",
+    "source_url": "https://dtil.tmsimg.com/assets/s158863_ld_h15_aa.png?lock=720x540",
+    "notes": "IPTV-org exact ID: StarMoviesSelect.in IPTV-org public logo dataset Source page: https://dtil.tmsimg.com/assets/s158863_ld_h15_aa.png?lock=720x540"
   }
 }
