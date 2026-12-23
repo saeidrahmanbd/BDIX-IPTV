@@ -30,7 +30,9 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
         # IPTV maintenance must not reorganize or enforce International country groups.
         with patch.object(validator, "expected_attribution", return_value=self._preserve_published_attribution_for_threshold_test()):
             with patch.object(validator.discovery, "country_group_threshold_issues", return_value=["synthetic threshold issue"]):
-                self._run_validator_without_master_parity(["--metadata-only"])
+                # Exercise the real published Master/International relationship:
+                # metadata-only mode must accept legitimate cross-playlist grouping.
+                validator.main(["--metadata-only"])
 
     def test_full_validation_still_enforces_country_group_threshold(self):
         with patch.object(validator, "expected_attribution", return_value=self._preserve_published_attribution_for_threshold_test()):
