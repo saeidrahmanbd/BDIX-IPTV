@@ -202,7 +202,16 @@ def merge_new_rows_preserving_baseline(baseline_text: str, organized_text: str) 
     if any(not group for group in baseline_groups + new_groups):
         raise SystemExit("Cannot merge International discovery rows with missing group-title.")
     all_groups = set(baseline_groups) | set(new_groups)
-    category_order = group_order_policy.merge_order(all_groups)
+    registry_lines = [line for line in baseline_preamble if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")]
+    if len(registry_lines) != 1:
+        raise SystemExit("Immutable International baseline must contain exactly one category registry.")
+    try:
+        baseline_registry = json.loads(registry_lines[0].split(":", 1)[1])
+    except (IndexError, json.JSONDecodeError) as exc:
+        raise SystemExit(f"Immutable International baseline has an invalid category registry: {exc}")
+    if not isinstance(baseline_registry, list):
+        raise SystemExit("Immutable International baseline category registry must be a list.")
+    category_order = group_order_policy.merge_order(set(baseline_registry) | all_groups)
     baseline_seen = []
     for group in baseline_groups:
         if not baseline_seen or baseline_seen[-1] != group:
