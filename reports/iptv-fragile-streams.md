@@ -1,11 +1,11 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-23T03:05:35+00:00**
-IPTV-Playlist.m3u SHA-256: **d32f81c8109a516e17caa93ee9054e306918df89191afb505dab73500bf06139**
+Generated: **2026-12-23T03:27:38+00:00**
+IPTV-Playlist.m3u SHA-256: **6166fa961919acec46d7e8c51594f553a992730cf6423199ff2b7304496c5f38**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
-- Flagged streams: **313**
+- Flagged streams: **368**
 
 | Channel | Group | Reason | Sanitized URL |
 |---|---|---|---|
@@ -311,6 +311,61 @@ These streams are not automatically removed. URL credentials, user information a
 | Zee Anmol | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/203.ts` |
 | Zee Bangla | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/98881.ts` |
 | B4U Kadak | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/227/master.m3u8` |
+| CC NET (1080p) | New Channels | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/ccnet7082/index.m3u8` |
+| Colors Gujarati Cinema (360p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1324.m3u8` |
+| Colors Kannada Cinema (576p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1632.m3u8` |
+| Filamchi Bhojpuri (1080p) | New Channels | credential-bearing route pattern (values redacted) | `https://epiconvh.akamaized.net/live/filamchi/master.m3u8` |
+| &flix HD (1080p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1322.m3u8` |
+| Flowers TV (576p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/634.m3u8` |
+| Janapriyam TV (480p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1455.m3u8` |
+| Jaya Max (576p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/420.m3u8` |
+| Jaya TV (1080p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/419.m3u8` |
+| J Movie (576p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/417.m3u8` |
+| One TV (720p) | New Channels | credential-bearing route pattern (values redacted) | `http://137.59.86.218:1935/live/onetv/playlist.m3u8` |
+| Sony Max 1 (720p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.159.180.34:5001/live/3418.m3u8` |
+| Thanima (1080p) | New Channels | credential-bearing route pattern (values redacted) | `https://live.skystream.in/live/thanimatvtvm/index.m3u8` |
+| Zee Cinemalu (576p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/413.m3u8` |
+| Zee Sarthak (576p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/722.m3u8` |
+| Zee Talkies HD (1080p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1358.m3u8` |
+| Zee Yuva (576p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/414.m3u8` |
+| Zee Biskope (576p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/347/master.m3u8` |
+| Zee Biskope (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.154.3.101:5001/live/559.m3u8` |
+| Zee Tamil HD (1080p) | New Backups | credential-bearing route pattern (values redacted) | `https://d2o8pibksxtln6.cloudfront.net/live/REDACTED/REDACTED/hls/Zee_Tamil_HD.m3u8` |
+| News 21 Bangla | New Backups | credential-bearing route pattern (values redacted) | `http://103.190.133.68:1935/news21live/live/chunklist_w54225199.m3u8` |
+| 9x Jalwa (1) | New Backups | credential-bearing route pattern (values redacted) | `https://m-c01-j2apps.s.llnwi.net/live/0781.9XJalwa.in_480p/index.m3u8?Live-TV%E2%84%A2=` |
+| 9x Tashan | New Backups | credential-bearing route pattern (values redacted) | `https://m-c01-j2apps.s.llnwi.net/live/0730.9XTashan.in.m3u8?Live-TV%E2%84%A2=` |
+| Bhojpuri Cinema (576p) | New Backups | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1033/master.m3u8` |
+| Colors (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1368.m3u8` |
+| Colors Bangla (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1369.m3u8` |
+| Colors Bangla HD (1080p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/756.m3u8` |
+| Colors Bangla Cinema (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1657.m3u8` |
+| Colors Cineplex Bollywood (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1763.m3u8` |
+| Colors Cineplex Superhits (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1450.m3u8` |
+| Colors Gujarati (1080p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/196.m3u8` |
+| Colors Kannada (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1370.m3u8` |
+| Colors Kannada HD (1080p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/757.m3u8` |
+| Colors Marathi (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1326.m3u8` |
+| Colors Marathi HD (1080p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/755.m3u8` |
+| Colors Super (1080p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/785.m3u8` |
+| Colors Tamil HD (1080p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/429.m3u8` |
+| E 24 | New Backups | credential-bearing route pattern (values redacted) | `https://live-e24.dailyhunt.in/eternowsa/live/amlst:E24_,b256,b512,b1024,b1824,.smil/playlist.m3u8` |
+| Epic Bhojpuri (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/3384.m3u8` |
+| Isai Aruvi | New Backups | credential-bearing route pattern (values redacted) | `http://103.199.161.254/Content/isaiaruvi/Live/Channel(IsaiAruvi)/index.m3u8` |
+| Isai Aruvi (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://ptuf.ridsys.in/riptv/live/KALAIGNAR_ISAI_ARUVI/index.m3u8` |
+| Mazhavil Manorama HD (1080p) | New Backups | credential-bearing route pattern (values redacted) | `https://cdn-7.pishow.tv/live/1129/master.m3u8` |
+| MTV (1080p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/248.m3u8` |
+| &pictures HD (1080p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/185.m3u8` |
+| Raj TV (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/707.m3u8` |
+| Songdew TV (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1411.m3u8` |
+| Sony Max 1 | New Backups | credential-bearing route pattern (values redacted) | `http://27.116.22.53:5001/live/3418.m3u8` |
+| Star Movies HD (1080p) | New Backups | credential-bearing route pattern (values redacted) | `http://ptuf.ridsys.in/riptv/live/STAR_MOVIES_HD/index.m3u8` |
+| Suriyan TV (576p) | New Backups | credential-bearing route pattern (values redacted) | `https://stream.sscloud7.com/live/suriyantv/index.m3u8` |
+| Zee Action (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/270/270_0.m3u8` |
+| Zee Action (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/488.m3u8` |
+| Zee Cinema HD (1080p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/165.m3u8` |
+| Zee Marathi HD (1080p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1360.m3u8` |
+| Zee Marathi (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/445.m3u8` |
+| Zing! (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/585.m3u8` |
 | beIN SPORTS 3 | Review | credential-bearing route pattern (values redacted) | `http://foxbleu-cdn.com/live/REDACTED/REDACTED/89342.ts` |
 | BEIN SPORTS 4 | Review | credential-bearing route pattern (values redacted) | `http://foxbleu-cdn.com/live/REDACTED/REDACTED/78381.ts` |
 | BEIN SPORTS 5 | Review | credential-bearing route pattern (values redacted) | `http://foxbleu-cdn.com/live/REDACTED/REDACTED/78382.ts` |

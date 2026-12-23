@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-23T03:04:49+00:00**
-Source playlist SHA-256: **d32f81c8109a516e17caa93ee9054e306918df89191afb505dab73500bf06139**
+Generated: **2026-12-23T03:25:25+00:00**
+Source playlist SHA-256: **6166fa961919acec46d7e8c51594f553a992730cf6423199ff2b7304496c5f38**
 
 Status: **PASS**
 
-- Current entries: **1536**
+- Current entries: **1949**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,10 +27,10 @@ Status: **PASS**
 - Orphan Backup entries: **1**
 - Active rows with incomplete required metadata: **0**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **0**
-- Raw resolution/geoblock name tags: **0**
+- Entries missing tvg-language: **413**
+- Raw resolution/geoblock name tags: **349**
 - Missing logos in active groups: **0**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **413**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
@@ -58,13 +58,428 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 ## Warnings / Manual Review
 
 - orphan Backup entries awaiting owner review: 1
+- entries missing tvg-language: 413
 - same-ID metadata name conflicts: 2
+- raw resolution/geoblock tags in channel names: 349
+- New queue candidates pending owner review: 43
 
 ## Review-queue logo gaps
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-None.
+- **77.Discovery Kids**
+- **ANN News**
+- **ARY News**
+- **BTV HD**
+- **BTV World (1080p)**
+- **BuddyStar HD**
+- **Cineedge HD**
+- **Crazy Ex**
+- **Crimes**
+- **Delicious**
+- **Ekattor HD**
+- **Fighters**
+- **Flash Guys HD**
+- **Funny Junior HD**
+- **Intelligence**
+- **Joy**
+- **Kids Stars**
+- **Lucky Family**
+- **Luxell HD**
+- **Nikki**
+- **Originals**
+- **Party Universe**
+- **Rupashi Bangla TV (720p)**
+- **Screem**
+- **Sports Legends**
+- **Sports Range**
+- **Star News (1080p)**
+- **Superrix HD**
+- **Thunder**
+- **True Stories**
+- **Uniques HD**
+- **7X Music (576p)**
+- **Aaj Entertainment (1080p)**
+- **Abzy Dhakad (480p)**
+- **ARY Musik (1080p)**
+- **Bflix Movies (576p)**
+- **Box Cinema (1080p)**
+- **Brio TV (576p)**
+- **BS Film (576p)**
+- **CC NET (1080p)**
+- **Cine Jomjomat (1080p)**
+- **Colors Gujarati Cinema (360p)**
+- **Colors Kannada Cinema (576p)**
+- **Disney International HD**
+- **EET TV (1080p) [Not 24/7]**
+- **Enterr 10 Rangeela (1080p)**
+- **Epic Parivar (576p)**
+- **Express Entertainment (1080p)**
+- **Filamchi Bhojpuri (1080p)**
+- **Filmax (576p)**
+- **Filmazia (576p)**
+- **&flix HD (1080p)**
+- **Flowers TV (576p)**
+- **Geo Kahani (576p)**
+- **Hare Krsna Music (1080p)**
+- **Janapriyam TV (480p)**
+- **Jaya Max (576p)**
+- **Jaya TV (1080p)**
+- **J Movie (576p)**
+- **Mango Mobile TV (1080p)**
+- **Max Movies (1080p)**
+- **Max Music (1080p)**
+- **MNX HD (1080p)**
+- **Movies Now + (1080p)**
+- **Nakshatra Digital TV (576p)**
+- **Nepal 1 (396p)**
+- **Nijam TV KB**
+- **N Vision (1080p)**
+- **One TV (720p)**
+- **Pashto 1 (1080p)**
+- **Periyar Vision (1080p)**
+- **&pictures HD (1080p)**
+- **Play Entertainment (576p)**
+- **Powran Media (720p) [Not 24/7]**
+- **Pravah Picture HD (1080p)**
+- **&prive HD (1080p)**
+- **Romedy Now (576p)**
+- **RS Bharat (576p)**
+- **SAB TV (1080p)**
+- **Shemaroo Filmi Gaane ᶠᴴᴰ**
+- **Sidharth Gold (576p)**
+- **Sidharth TV (576p)**
+- **Sony Entertainment Television (576p)**
+- **Sony Max 1 (720p)**
+- **Star Gold 2 HD (1080p)**
+- **Star Gold Romance (576p)**
+- **Star Gold Thrills (576p)**
+- **Star Kiran (576p)**
+- **Star Maa Gold (576p)**
+- **Star Maa Music (576p)**
+- **Star Suvarna (576p)**
+- **Star Suvarna Plus (576p)**
+- **Steelbird Music**
+- **Sun TV HD (1080p)**
+- **Surya TV (1080p)**
+- **Thanima (1080p)**
+- **Vijay Takkar (576p)**
+- **&xplor HD (1080p)**
+- **YET Max (720p)**
+- **YET TV (720p)**
+- **Zee Bangla Sonar (576p)**
+- **Zee Bollymovies (1080p) [Geo-blocked]**
+- **Zee Bollywood (576p)**
+- **Zee Cine Classic ᶠᴴᴰ**
+- **Zee Cinemalu (576p)**
+- **Zee Comedy Nation ᶠᴴᴰ**
+- **Zee Dil Se (1080p)**
+- **Zee Horror Nights (1080p)**
+- **Zee Keralam HD (1080p)**
+- **Zee Power HD (1080p)**
+- **Zee Punjabi (576p)**
+- **Zee Sarthak (576p)**
+- **Zee South Flix (1080p)**
+- **Zee Talkies HD (1080p)**
+- **Zee Yuva (576p)**
+- **Abzy Movies (480p)**
+- **Colors Bangla Cinema**
+- **Movies Now HD (576p)**
+- **Zee Biskope (576p)**
+- **Zee Tamil HD (720p)**
+- **Zee Telugu HD (720p)**
+- **Abzy Movies (504p)**
+- **Colors Bangla Cinema (576p)**
+- **Movies Now HD (1080p)**
+- **Zee Biskope (576p)**
+- **Zee Tamil HD (1080p)**
+- **Zee Telugu HD (1080p)**
+- **Al Jazeera**
+- **Amar Bangla**
+- **Ananda TV (480p)**
+- **Asian TV (720p)**
+- **ATN Bangla (720p)**
+- **BTV**
+- **BTV National (1080p)**
+- **Channel 9 (1080p)**
+- **Channel I (1080p)**
+- **DBC News (480p)**
+- **DBC News (1080p)**
+- **Deepto TV (1080p)**
+- **Duronto TV (720p)**
+- **Duronto TV (720p)**
+- **Ekattor TV (1080p)**
+- **Ekhon TV (1080p)**
+- **Independent TV**
+- **Jamuna TV**
+- **Maasranga TV (720p)**
+- **Maasranga TV (1080p)**
+- **Madani Channel Bangla (1080p)**
+- **MY TV**
+- **News 21 Bangla**
+- **News 24 HD**
+- **NTV Europe (576p)**
+- **RTV (480p)**
+- **RTV (720p)**
+- **Sangsad TV**
+- **SATV HD**
+- **Somoy News TV (1080p)**
+- **Star News (1080p)**
+- **7X Music (360p)**
+- **9x Jalwa (2)**
+- **9X Jalwa HD**
+- **9x Jalwa (1)**
+- **9X Jhakaas (1080p)**
+- **9X Jhakaas (1080p)**
+- **9xM (1)**
+- **9XM**
+- **9X Tashan (1080p)**
+- **9X Tashan (1080p)**
+- **9x Tashan**
+- **Aakaash Aath (576p)**
+- **All Time Movies (576p)**
+- **Anmol Cinema (576p)**
+- **Asianet (576p)**
+- **Asianet HD (1080p)**
+- **Asianet Movies HD (1080p)**
+- **Asianet Movies (576p)**
+- **Asianet Movies HD (1080p)**
+- **B4U Bhojpuri (1080p)**
+- **B4U Kadak (1080p)**
+- **B4U Kadak (1080p)**
+- **B4U Kadak (1080p) [Not 24/7]**
+- **B4U Movies (1080p)**
+- **B4U Movies (720p)**
+- **B4U Movies (1080p) [Geo-blocked]**
+- **B4U Movies (1080p)**
+- **B4U Movies (1080p)**
+- **B4U Movies India (1080p)**
+- **B4U Music (576p)**
+- **B4U Music (576p)**
+- **B4U Music (1080p)**
+- **B4U Music (1080p)**
+- **B4U Music (1080p)**
+- **B4U Music (576p)**
+- **Balle Balle (1080p)**
+- **Bhojpuri Cinema (720p)**
+- **Bhojpuri Cinema (576p)**
+- **Big Magic (576p)**
+- **Bol Entertainment (1080p)**
+- **BS Film (576p)**
+- **Colors HD (1080p)**
+- **Colors HD (1080p)**
+- **Colors (576p)**
+- **Colors HD (1080p)**
+- **Colors (576p)**
+- **Colors HD**
+- **Colors HD (1080p)**
+- **Colors Bangla HD (1080p)**
+- **Colors Bangla HD (1080p)**
+- **Colors Bangla (576p)**
+- **Colors Bangla HD (1080p)**
+- **Colors Bangla (576p)**
+- **Colors Bangla Cinema (576p)**
+- **Colors Bangla Cinema (576p)**
+- **Colors Bangla Cinema (576p)**
+- **Colors Cineplex HD (1080p)**
+- **Colors Cineplex HD (1080p)**
+- **Colors Cineplex HD (1080p)**
+- **Colors Cineplex HD (1080p)**
+- **Colors Cineplex HD (1080p)**
+- **Colors Cineplex (1080p)**
+- **Colors Cineplex Bollywood (576p)**
+- **Colors Cineplex Bollywood (576p)**
+- **Colors Cineplex Bollywood (576p)**
+- **Colors Cineplex Bollywood (576p)**
+- **Colors Cineplex Superhits (576p)**
+- **Colors Cineplex Superhits (576p)**
+- **Colors Cineplex Superhits (576p)**
+- **Colors Gujarati (1080p)**
+- **Colors Gujarati Cinema (576p)**
+- **Colors Infinity HD (1080p)**
+- **Colors Infinity HD (1080p)**
+- **Colors Infinity HD (1080p)**
+- **Colors Infinity (576p)**
+- **Colors Infinity HD (1080p)**
+- **Colors Kannada (576p)**
+- **Colors Kannada HD (1080p)**
+- **Colors Kannada (576p)**
+- **Colors Kannada Cinema (576p)**
+- **Colors Marathi (576p)**
+- **Colors Marathi HD (1080p)**
+- **Colors Marathi (576p)**
+- **Colors Super (1080p)**
+- **Colors Tamil HD (1080p)**
+- **Colors Tamil (576p)**
+- **Dangal 2 (720p)**
+- **DD Malayalam (576p)**
+- **Deewana HD (540p)**
+- **E 24**
+- **E 24 (576p)**
+- **Epic Bhojpuri (576p)**
+- **Epic Music (720p)**
+- **Epic Music (576p)**
+- **Epic TV Digital (1080p)**
+- **ETV Cinema HD (1080p)**
+- **ETV Cinema HD (1080p)**
+- **ETV Plus HD (1080p)**
+- **ETV Telugu HD (1080p)**
+- **&flix (1080p)**
+- **Goldmines (576p)**
+- **Goldmines Movies (720p)**
+- **Isai Aruvi**
+- **Isai Aruvi (576p)**
+- **Mahaa Max (1080p)**
+- **Manoranjan Movies (720p)**
+- **Manoranjan TV (720p)**
+- **Mastiii (576p)**
+- **Mastiii (1080p)**
+- **Mazhavil Manorama HD (1080p)**
+- **MNX (576p)**
+- **Movies Now HD (1080p)**
+- **Movies Now + (1080p)**
+- **Movies Now HD (1080p)**
+- **Movies Now + (1080p)**
+- **Movies Now + (1080p)**
+- **MTV (1080p)**
+- **MTV HD (1080p)**
+- **MTV (India) HD (720p)**
+- **Music India (576p) [Geo-blocked]**
+- **&pictures HD (1080p)**
+- **&pictures (1080p)**
+- **&pictures (720p)**
+- **Pravah Picture HD (1080p)**
+- **PTC Punjabi (720p)**
+- **Public Music (576p)**
+- **Raj TV (576p)**
+- **Raj TV (1080p)**
+- **Romedy Now (1080p)**
+- **Sangeet Bhojpuri (1080p)**
+- **Sangeet Bhojpuri**
+- **Shemaroo Josh (720p)**
+- **Shemaroo Umang (720p)**
+- **Siri Kannada (576p)**
+- **Songdew TV (576p)**
+- **Sony Aath (576p)**
+- **Sony Aath (1080p)**
+- **Sony Max HD (1080p)**
+- **Sony Max HD (1080p)**
+- **Sony Max HD (1080p)**
+- **Sony Max 1**
+- **Sony Max 2 (576p)**
+- **Sony Pal (576p)**
+- **Sony Pix HD (1080p)**
+- **Sony SAB (576p)**
+- **Sony SAB HD (1080p)**
+- **Spondon (1080p)**
+- **Star Bharat HD (1080p)**
+- **Star Gold HD (1080p)**
+- **Star Gold HD (1080p)**
+- **Star Gold HD**
+- **Star Gold (576p)**
+- **Star Gold HD (1080p)**
+- **Star Gold HD (1080p)**
+- **Star Gold 2 (576p)**
+- **Star Gold 2 (576p)**
+- **Star Gold 2 HD (1080p)**
+- **Star Gold Romance (576p)**
+- **Star Gold Select HD**
+- **Star Gold Select HD (1080p)**
+- **Star Gold Select (576p)**
+- **Star Gold Select HD (1080p)**
+- **Star Gold Select HD (1080p)**
+- **Star Gold Thrills (576p)**
+- **Star Jalsha HD (1080p)**
+- **Star Jalsha (576p)**
+- **Star Jalsha (576p)**
+- **Star Jalsha HD (720p)**
+- **Star Jalsha HD (1080p)**
+- **Star Jalsha HD (720p)**
+- **Star Maa (576p)**
+- **Star Maa HD (1080p)**
+- **Star Maa Gold (576p)**
+- **Star Maa Gold (576p)**
+- **Star Maa Movies (576p)**
+- **Star Maa Movies HD (1080p)**
+- **Star Maa Music (576p)**
+- **Star Movies (India) HD (1080p)**
+- **Star Movies (India) HD (1080p)**
+- **Star Movies HD (1080p)**
+- **Star Movies (India) HD (1080p)**
+- **Star Movies (India) HD (1080p)**
+- **Star Movies HD (1080p)**
+- **Star Movies (India) (576p)**
+- **Star Movies (India) HD (1080p)**
+- **Star Movies HD (1080p)**
+- **Star Movies HD (1080p)**
+- **Star Movies HD (1080p)**
+- **Star Movies Select HD (1080p)**
+- **Star Movies Select HD (1080p)**
+- **Star Movies Select HD (1080p)**
+- **Star Movies Select HD (1080p)**
+- **Star Movies Select HD (1080p)**
+- **StarPlus HD (1080p)**
+- **StarPlus HD (1080i)**
+- **StarPlus (India) (576p)**
+- **StarPlus (India) HD (1080p)**
+- **StarPlus HD (1080p)**
+- **Star Pravah (576p)**
+- **Star Pravah HD (1080p)**
+- **Star Suvarna (576p)**
+- **Star Utsav (576p)**
+- **Star Utsav (576p)**
+- **Star Utsav Movies (576p)**
+- **Star Utsav Movies (576p)**
+- **Star Utsav Movies (576p)**
+- **Star Vijay HD (1080p)**
+- **Star Vijay (576p)**
+- **Star Vijay HD (1080p)**
+- **Steelbird Music (720p) [Not 24/7]**
+- **Sun TV HD (1080p)**
+- **Suriyan TV (576p)**
+- **Thanthi One (576p)**
+- **Thanthi One (576p)**
+- **&TV (576p)**
+- **&TV (576p)**
+- **&TV HD (1080p)**
+- **&TV (1080p)**
+- **Vissa TV (576p)**
+- **Wah Punjabi (576p)**
+- **&xplor HD (1080p)**
+- **&xplor HD (1080p)**
+- **&xplor HD (1080p)**
+- **YRF Music (1080p)**
+- **Zee Action (576p)**
+- **Zee Action (576p)**
+- **Zee Bangla (576p)**
+- **Zee Bangla HD (1080p)**
+- **Zee Bangla HD (1080p)**
+- **Zee Bangla HD (720p)**
+- **Zee Bangla HD (1080p)**
+- **Zee Bangla (1080p)**
+- **Zee Bangla HD (720p)**
+- **Zee Bangla Sonar (576p)**
+- **Zee Bangla Sonar (576p)**
+- **Zee Bollywood (580p)**
+- **Zee Cinema HD (1080p)**
+- **Zee Cinema HD (1080p)**
+- **Zee Cinema HD (1080p)**
+- **Zee Cinema HD (1)**
+- **Zee Cinema (576p)**
+- **Zee Cinema (720p)**
+- **Zee Cinema HD (2)**
+- **Zee Cinemalu HD (1080p)**
+- **Zee Cinemalu (1080p)**
+- **Zee Marathi HD (1080p)**
+- **Zee Marathi (576p)**
+- **Zee Marathi HD (1080p)**
+- **Zee Power HD (1080p)**
+- **Zee Talkies HD (1080p)**
+- **Zee Telugu HD (576p)**
+- **Zee TV HD (1080p)**
+- **Zee TV (576p)**
+- **Zee TV (576p)**
+- **Zing! (576p)**
 
 ## Metadata conflicts
 
@@ -73,11 +488,401 @@ None.
 
 ## Raw name tags
 
-None.
+- **BTV World (1080p)** — New Channels
+- **Rupashi Bangla TV (720p)** — New Channels
+- **Star News (1080p)** — New Channels
+- **7X Music (576p)** — New Channels
+- **Aaj Entertainment (1080p)** — New Channels
+- **Abzy Dhakad (480p)** — New Channels
+- **ARY Musik (1080p)** — New Channels
+- **Bflix Movies (576p)** — New Channels
+- **Box Cinema (1080p)** — New Channels
+- **Brio TV (576p)** — New Channels
+- **BS Film (576p)** — New Channels
+- **CC NET (1080p)** — New Channels
+- **Cine Jomjomat (1080p)** — New Channels
+- **Colors Gujarati Cinema (360p)** — New Channels
+- **Colors Kannada Cinema (576p)** — New Channels
+- **Enterr 10 Rangeela (1080p)** — New Channels
+- **Epic Parivar (576p)** — New Channels
+- **Express Entertainment (1080p)** — New Channels
+- **Filamchi Bhojpuri (1080p)** — New Channels
+- **Filmax (576p)** — New Channels
+- **Filmazia (576p)** — New Channels
+- **&flix HD (1080p)** — New Channels
+- **Flowers TV (576p)** — New Channels
+- **Geo Kahani (576p)** — New Channels
+- **Hare Krsna Music (1080p)** — New Channels
+- **Janapriyam TV (480p)** — New Channels
+- **Jaya Max (576p)** — New Channels
+- **Jaya TV (1080p)** — New Channels
+- **J Movie (576p)** — New Channels
+- **Mango Mobile TV (1080p)** — New Channels
+- **Max Movies (1080p)** — New Channels
+- **Max Music (1080p)** — New Channels
+- **MNX HD (1080p)** — New Channels
+- **Movies Now + (1080p)** — New Channels
+- **Nakshatra Digital TV (576p)** — New Channels
+- **Nepal 1 (396p)** — New Channels
+- **N Vision (1080p)** — New Channels
+- **One TV (720p)** — New Channels
+- **Pashto 1 (1080p)** — New Channels
+- **Periyar Vision (1080p)** — New Channels
+- **&pictures HD (1080p)** — New Channels
+- **Play Entertainment (576p)** — New Channels
+- **Pravah Picture HD (1080p)** — New Channels
+- **&prive HD (1080p)** — New Channels
+- **Romedy Now (576p)** — New Channels
+- **RS Bharat (576p)** — New Channels
+- **SAB TV (1080p)** — New Channels
+- **Sidharth Gold (576p)** — New Channels
+- **Sidharth TV (576p)** — New Channels
+- **Sony Entertainment Television (576p)** — New Channels
+- **Sony Max 1 (720p)** — New Channels
+- **Star Gold 2 HD (1080p)** — New Channels
+- **Star Gold Romance (576p)** — New Channels
+- **Star Gold Thrills (576p)** — New Channels
+- **Star Kiran (576p)** — New Channels
+- **Star Maa Gold (576p)** — New Channels
+- **Star Maa Music (576p)** — New Channels
+- **Star Suvarna (576p)** — New Channels
+- **Star Suvarna Plus (576p)** — New Channels
+- **Sun TV HD (1080p)** — New Channels
+- **Surya TV (1080p)** — New Channels
+- **Thanima (1080p)** — New Channels
+- **Vijay Takkar (576p)** — New Channels
+- **&xplor HD (1080p)** — New Channels
+- **YET Max (720p)** — New Channels
+- **YET TV (720p)** — New Channels
+- **Zee Bangla Sonar (576p)** — New Channels
+- **Zee Bollymovies (1080p) [Geo-blocked]** — New Channels
+- **Zee Bollywood (576p)** — New Channels
+- **Zee Cinemalu (576p)** — New Channels
+- **Zee Dil Se (1080p)** — New Channels
+- **Zee Horror Nights (1080p)** — New Channels
+- **Zee Keralam HD (1080p)** — New Channels
+- **Zee Power HD (1080p)** — New Channels
+- **Zee Punjabi (576p)** — New Channels
+- **Zee Sarthak (576p)** — New Channels
+- **Zee South Flix (1080p)** — New Channels
+- **Zee Talkies HD (1080p)** — New Channels
+- **Zee Yuva (576p)** — New Channels
+- **Abzy Movies (480p)** — New Channels
+- **Movies Now HD (576p)** — New Channels
+- **Zee Biskope (576p)** — New Channels
+- **Zee Tamil HD (720p)** — New Channels
+- **Zee Telugu HD (720p)** — New Channels
+- **Abzy Movies (504p)** — New Backups
+- **Colors Bangla Cinema (576p)** — New Backups
+- **Movies Now HD (1080p)** — New Backups
+- **Zee Biskope (576p)** — New Backups
+- **Zee Tamil HD (1080p)** — New Backups
+- **Zee Telugu HD (1080p)** — New Backups
+- **Ananda TV (480p)** — New Backups
+- **Asian TV (720p)** — New Backups
+- **ATN Bangla (720p)** — New Backups
+- **BTV National (1080p)** — New Backups
+- **Channel 9 (1080p)** — New Backups
+- **Channel I (1080p)** — New Backups
+- **DBC News (480p)** — New Backups
+- **DBC News (1080p)** — New Backups
+- **Deepto TV (1080p)** — New Backups
+- **Duronto TV (720p)** — New Backups
+- **Duronto TV (720p)** — New Backups
+- **Ekattor TV (1080p)** — New Backups
+- **Ekhon TV (1080p)** — New Backups
+- **Maasranga TV (720p)** — New Backups
+- **Maasranga TV (1080p)** — New Backups
+- **Madani Channel Bangla (1080p)** — New Backups
+- **NTV Europe (576p)** — New Backups
+- **RTV (480p)** — New Backups
+- **RTV (720p)** — New Backups
+- **Somoy News TV (1080p)** — New Backups
+- **Star News (1080p)** — New Backups
+- **7X Music (360p)** — New Backups
+- **9X Jhakaas (1080p)** — New Backups
+- **9X Jhakaas (1080p)** — New Backups
+- **9X Tashan (1080p)** — New Backups
+- **9X Tashan (1080p)** — New Backups
+- **Aakaash Aath (576p)** — New Backups
+- **All Time Movies (576p)** — New Backups
+- **Anmol Cinema (576p)** — New Backups
+- **Asianet (576p)** — New Backups
+- **Asianet HD (1080p)** — New Backups
+- **Asianet Movies HD (1080p)** — New Backups
+- **Asianet Movies (576p)** — New Backups
+- **Asianet Movies HD (1080p)** — New Backups
+- **B4U Bhojpuri (1080p)** — New Backups
+- **B4U Kadak (1080p)** — New Backups
+- **B4U Kadak (1080p)** — New Backups
+- **B4U Movies (1080p)** — New Backups
+- **B4U Movies (720p)** — New Backups
+- **B4U Movies (1080p) [Geo-blocked]** — New Backups
+- **B4U Movies (1080p)** — New Backups
+- **B4U Movies (1080p)** — New Backups
+- **B4U Movies India (1080p)** — New Backups
+- **B4U Music (576p)** — New Backups
+- **B4U Music (576p)** — New Backups
+- **B4U Music (1080p)** — New Backups
+- **B4U Music (1080p)** — New Backups
+- **B4U Music (1080p)** — New Backups
+- **B4U Music (576p)** — New Backups
+- **Balle Balle (1080p)** — New Backups
+- **Bhojpuri Cinema (720p)** — New Backups
+- **Bhojpuri Cinema (576p)** — New Backups
+- **Big Magic (576p)** — New Backups
+- **Bol Entertainment (1080p)** — New Backups
+- **BS Film (576p)** — New Backups
+- **Colors HD (1080p)** — New Backups
+- **Colors HD (1080p)** — New Backups
+- **Colors (576p)** — New Backups
+- **Colors HD (1080p)** — New Backups
+- **Colors (576p)** — New Backups
+- **Colors HD (1080p)** — New Backups
+- **Colors Bangla HD (1080p)** — New Backups
+- **Colors Bangla HD (1080p)** — New Backups
+- **Colors Bangla (576p)** — New Backups
+- **Colors Bangla HD (1080p)** — New Backups
+- **Colors Bangla (576p)** — New Backups
+- **Colors Bangla Cinema (576p)** — New Backups
+- **Colors Bangla Cinema (576p)** — New Backups
+- **Colors Bangla Cinema (576p)** — New Backups
+- **Colors Cineplex HD (1080p)** — New Backups
+- **Colors Cineplex HD (1080p)** — New Backups
+- **Colors Cineplex HD (1080p)** — New Backups
+- **Colors Cineplex HD (1080p)** — New Backups
+- **Colors Cineplex HD (1080p)** — New Backups
+- **Colors Cineplex (1080p)** — New Backups
+- **Colors Cineplex Bollywood (576p)** — New Backups
+- **Colors Cineplex Bollywood (576p)** — New Backups
+- **Colors Cineplex Bollywood (576p)** — New Backups
+- **Colors Cineplex Bollywood (576p)** — New Backups
+- **Colors Cineplex Superhits (576p)** — New Backups
+- **Colors Cineplex Superhits (576p)** — New Backups
+- **Colors Cineplex Superhits (576p)** — New Backups
+- **Colors Gujarati (1080p)** — New Backups
+- **Colors Gujarati Cinema (576p)** — New Backups
+- **Colors Infinity HD (1080p)** — New Backups
+- **Colors Infinity HD (1080p)** — New Backups
+- **Colors Infinity HD (1080p)** — New Backups
+- **Colors Infinity (576p)** — New Backups
+- **Colors Infinity HD (1080p)** — New Backups
+- **Colors Kannada (576p)** — New Backups
+- **Colors Kannada HD (1080p)** — New Backups
+- **Colors Kannada (576p)** — New Backups
+- **Colors Kannada Cinema (576p)** — New Backups
+- **Colors Marathi (576p)** — New Backups
+- **Colors Marathi HD (1080p)** — New Backups
+- **Colors Marathi (576p)** — New Backups
+- **Colors Super (1080p)** — New Backups
+- **Colors Tamil HD (1080p)** — New Backups
+- **Colors Tamil (576p)** — New Backups
+- **Dangal 2 (720p)** — New Backups
+- **DD Malayalam (576p)** — New Backups
+- **Deewana HD (540p)** — New Backups
+- **E 24 (576p)** — New Backups
+- **Epic Bhojpuri (576p)** — New Backups
+- **Epic Music (720p)** — New Backups
+- **Epic Music (576p)** — New Backups
+- **Epic TV Digital (1080p)** — New Backups
+- **ETV Cinema HD (1080p)** — New Backups
+- **ETV Cinema HD (1080p)** — New Backups
+- **ETV Plus HD (1080p)** — New Backups
+- **ETV Telugu HD (1080p)** — New Backups
+- **&flix (1080p)** — New Backups
+- **Goldmines (576p)** — New Backups
+- **Goldmines Movies (720p)** — New Backups
+- **Isai Aruvi (576p)** — New Backups
+- **Mahaa Max (1080p)** — New Backups
+- **Manoranjan Movies (720p)** — New Backups
+- **Manoranjan TV (720p)** — New Backups
+- **Mastiii (576p)** — New Backups
+- **Mastiii (1080p)** — New Backups
+- **Mazhavil Manorama HD (1080p)** — New Backups
+- **MNX (576p)** — New Backups
+- **Movies Now HD (1080p)** — New Backups
+- **Movies Now + (1080p)** — New Backups
+- **Movies Now HD (1080p)** — New Backups
+- **Movies Now + (1080p)** — New Backups
+- **Movies Now + (1080p)** — New Backups
+- **MTV (1080p)** — New Backups
+- **MTV HD (1080p)** — New Backups
+- **MTV (India) HD (720p)** — New Backups
+- **Music India (576p) [Geo-blocked]** — New Backups
+- **&pictures HD (1080p)** — New Backups
+- **&pictures (1080p)** — New Backups
+- **&pictures (720p)** — New Backups
+- **Pravah Picture HD (1080p)** — New Backups
+- **PTC Punjabi (720p)** — New Backups
+- **Public Music (576p)** — New Backups
+- **Raj TV (576p)** — New Backups
+- **Raj TV (1080p)** — New Backups
+- **Romedy Now (1080p)** — New Backups
+- **Sangeet Bhojpuri (1080p)** — New Backups
+- **Shemaroo Josh (720p)** — New Backups
+- **Shemaroo Umang (720p)** — New Backups
+- **Siri Kannada (576p)** — New Backups
+- **Songdew TV (576p)** — New Backups
+- **Sony Aath (576p)** — New Backups
+- **Sony Aath (1080p)** — New Backups
+- **Sony Max HD (1080p)** — New Backups
+- **Sony Max HD (1080p)** — New Backups
+- **Sony Max HD (1080p)** — New Backups
+- **Sony Max 2 (576p)** — New Backups
+- **Sony Pal (576p)** — New Backups
+- **Sony Pix HD (1080p)** — New Backups
+- **Sony SAB (576p)** — New Backups
+- **Sony SAB HD (1080p)** — New Backups
+- **Spondon (1080p)** — New Backups
+- **Star Bharat HD (1080p)** — New Backups
+- **Star Gold HD (1080p)** — New Backups
+- **Star Gold HD (1080p)** — New Backups
+- **Star Gold (576p)** — New Backups
+- **Star Gold HD (1080p)** — New Backups
+- **Star Gold HD (1080p)** — New Backups
+- **Star Gold 2 (576p)** — New Backups
+- **Star Gold 2 (576p)** — New Backups
+- **Star Gold 2 HD (1080p)** — New Backups
+- **Star Gold Romance (576p)** — New Backups
+- **Star Gold Select HD (1080p)** — New Backups
+- **Star Gold Select (576p)** — New Backups
+- **Star Gold Select HD (1080p)** — New Backups
+- **Star Gold Select HD (1080p)** — New Backups
+- **Star Gold Thrills (576p)** — New Backups
+- **Star Jalsha HD (1080p)** — New Backups
+- **Star Jalsha (576p)** — New Backups
+- **Star Jalsha (576p)** — New Backups
+- **Star Jalsha HD (720p)** — New Backups
+- **Star Jalsha HD (1080p)** — New Backups
+- **Star Jalsha HD (720p)** — New Backups
+- **Star Maa (576p)** — New Backups
+- **Star Maa HD (1080p)** — New Backups
+- **Star Maa Gold (576p)** — New Backups
+- **Star Maa Gold (576p)** — New Backups
+- **Star Maa Movies (576p)** — New Backups
+- **Star Maa Movies HD (1080p)** — New Backups
+- **Star Maa Music (576p)** — New Backups
+- **Star Movies (India) HD (1080p)** — New Backups
+- **Star Movies (India) HD (1080p)** — New Backups
+- **Star Movies HD (1080p)** — New Backups
+- **Star Movies (India) HD (1080p)** — New Backups
+- **Star Movies (India) HD (1080p)** — New Backups
+- **Star Movies HD (1080p)** — New Backups
+- **Star Movies (India) (576p)** — New Backups
+- **Star Movies (India) HD (1080p)** — New Backups
+- **Star Movies HD (1080p)** — New Backups
+- **Star Movies HD (1080p)** — New Backups
+- **Star Movies HD (1080p)** — New Backups
+- **Star Movies Select HD (1080p)** — New Backups
+- **Star Movies Select HD (1080p)** — New Backups
+- **Star Movies Select HD (1080p)** — New Backups
+- **Star Movies Select HD (1080p)** — New Backups
+- **Star Movies Select HD (1080p)** — New Backups
+- **StarPlus HD (1080p)** — New Backups
+- **StarPlus HD (1080i)** — New Backups
+- **StarPlus (India) (576p)** — New Backups
+- **StarPlus (India) HD (1080p)** — New Backups
+- **StarPlus HD (1080p)** — New Backups
+- **Star Pravah (576p)** — New Backups
+- **Star Pravah HD (1080p)** — New Backups
+- **Star Suvarna (576p)** — New Backups
+- **Star Utsav (576p)** — New Backups
+- **Star Utsav (576p)** — New Backups
+- **Star Utsav Movies (576p)** — New Backups
+- **Star Utsav Movies (576p)** — New Backups
+- **Star Utsav Movies (576p)** — New Backups
+- **Star Vijay HD (1080p)** — New Backups
+- **Star Vijay (576p)** — New Backups
+- **Star Vijay HD (1080p)** — New Backups
+- **Sun TV HD (1080p)** — New Backups
+- **Suriyan TV (576p)** — New Backups
+- **Thanthi One (576p)** — New Backups
+- **Thanthi One (576p)** — New Backups
+- **&TV (576p)** — New Backups
+- **&TV (576p)** — New Backups
+- **&TV HD (1080p)** — New Backups
+- **&TV (1080p)** — New Backups
+- **Vissa TV (576p)** — New Backups
+- **Wah Punjabi (576p)** — New Backups
+- **&xplor HD (1080p)** — New Backups
+- **&xplor HD (1080p)** — New Backups
+- **&xplor HD (1080p)** — New Backups
+- **YRF Music (1080p)** — New Backups
+- **Zee Action (576p)** — New Backups
+- **Zee Action (576p)** — New Backups
+- **Zee Bangla (576p)** — New Backups
+- **Zee Bangla HD (1080p)** — New Backups
+- **Zee Bangla HD (1080p)** — New Backups
+- **Zee Bangla HD (720p)** — New Backups
+- **Zee Bangla HD (1080p)** — New Backups
+- **Zee Bangla (1080p)** — New Backups
+- **Zee Bangla HD (720p)** — New Backups
+- **Zee Bangla Sonar (576p)** — New Backups
+- **Zee Bangla Sonar (576p)** — New Backups
+- **Zee Bollywood (580p)** — New Backups
+- **Zee Cinema HD (1080p)** — New Backups
+- **Zee Cinema HD (1080p)** — New Backups
+- **Zee Cinema HD (1080p)** — New Backups
+- **Zee Cinema (576p)** — New Backups
+- **Zee Cinema (720p)** — New Backups
+- **Zee Cinemalu HD (1080p)** — New Backups
+- **Zee Cinemalu (1080p)** — New Backups
+- **Zee Marathi HD (1080p)** — New Backups
+- **Zee Marathi (576p)** — New Backups
+- **Zee Marathi HD (1080p)** — New Backups
+- **Zee Power HD (1080p)** — New Backups
+- **Zee Talkies HD (1080p)** — New Backups
+- **Zee Telugu HD (576p)** — New Backups
+- **Zee TV HD (1080p)** — New Backups
+- **Zee TV (576p)** — New Backups
+- **Zee TV (576p)** — New Backups
+- **Zing! (576p)** — New Backups
 
 ## Queue validation
 
-Queue country checks completed.
+- 77.Discovery Kids country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- ANN News country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- ARY News country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- BuddyStar HD country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Cineedge HD country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Crazy Ex country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Crimes country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Delicious country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Ekattor HD country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Fighters country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Flash Guys HD country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Funny Junior HD country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Intelligence country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Joy country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Kids Stars country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Lucky Family country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Luxell HD country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Nikki country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Originals country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Party Universe country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Screem country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Sports Legends country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Sports Range country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Superrix HD country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Thunder country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- True Stories country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Uniques HD country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Aaj Entertainment (1080p) has provisional/unverified queue country PK
+- ARY Musik (1080p) has provisional/unverified queue country PK
+- BS Film (576p) has provisional/unverified queue country PK
+- Express Entertainment (1080p) has provisional/unverified queue country PK
+- Filmax (576p) has provisional/unverified queue country PK
+- Filmazia (576p) has provisional/unverified queue country PK
+- Geo Kahani (576p) has provisional/unverified queue country PK
+- Pashto 1 (1080p) has provisional/unverified queue country PK
+- Play Entertainment (576p) has provisional/unverified queue country PK
+- SAB TV (1080p) has provisional/unverified queue country PK
+- Colors Bangla Cinema country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
+- Al Jazeera country not verified as BD/IN (name matches a known International/foreign channel)
+- Amar Bangla country not verified as BD/IN (repository mapping is ambiguous between BD and IN)
+- Bol Entertainment (1080p) has provisional/unverified queue country PK
+- BS Film (576p) has provisional/unverified queue country PK
+- Star Gold HD country not verified as BD/IN (id missing/malformed and no unambiguous repository mapping)
 
 ## Missing local logo files
 

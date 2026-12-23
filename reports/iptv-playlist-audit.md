@@ -1,27 +1,27 @@
 # IPTV Playlist Audit
-Generated: **2026-12-23T03:04:48.337334+00:00**
-Source playlist SHA-256: **d32f81c8109a516e17caa93ee9054e306918df89191afb505dab73500bf06139**
+Generated: **2026-12-23T03:25:24.307477+00:00**
+Source playlist SHA-256: **6166fa961919acec46d7e8c51594f553a992730cf6423199ff2b7304496c5f38**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1536**
-- Unique channel IDs: **971**
-- IDs with multiple streams: **283**
+- Playlist entries: **1949**
+- Unique channel IDs: **1172**
+- IDs with multiple streams: **368**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **0**
-- Cross-queue same-ID name variants (review): **3**
-- Cross-queue normalized-name/different-ID groups (review): **5**
+- Cross-queue same-ID name variants (review): **21**
+- Cross-queue normalized-name/different-ID groups (review): **51**
 - Cross-country backup collisions: **0**
 - IDs with multiple logo references: **1**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **0**
-- Missing logos in review queues (review only): **0**
+- Missing logos in review queues (review only): **413**
 - External logo references (review only): **0**
-- Logo references checked: **1536**
+- Logo references checked: **1949**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **7**
 - Primary channel-number collisions: **0**
@@ -66,15 +66,79 @@ Canonical registry matches the permanent IPTV category order.
 
 These diagnostics include canonical and review groups. Name/ID differences can be legitimate; this section does not merge identities, remove entries, or print stream URLs.
 
+- Same ID 9xjalwa.in: 9X Jalwa [Backup]; 9X Jalwa [Indian Music]; 9X Jalwa [Review]; 9x Jalwa (1) [New Backups]; 9x Jalwa (2) [New Backups]
+- Same ID b4ukadak.in@sd: B4U Kadak [Backup]; B4U Kadak [Indian Movies]; B4U Kadak (1080p) [New Backups]; B4U Kadak (1080p) [Not 24/7] [New Backups]
+- Same ID b4umovies.in@india: B4U Movies [Backup]; B4U Movies [Indian Movies]; B4U Movies (1080p) [New Backups]; B4U Movies (1080p) [Geo-blocked] [New Backups]; B4U Movies (720p) [New Backups]; B4U Movies India (1080p) [New Backups]
+- Same ID colors.in@hd: Colors [Indian Entertainment]; Colors HD [New Backups]; Colors HD (1080p) [New Backups]
+- Same ID colorsbangla.in@hd: Colors Bangla [Indian Bangla]; Colors Bangla HD (1080p) [New Backups]
 - Same ID custom.discoveryhd: Discovery [Review]; Discovery (International) [Documentaries]
+- Same ID etvplus.in@hd: ETV Plus [Indian Entertainment]; ETV Plus HD (1080p) [New Backups]
+- Same ID etvtelugu.in@hd: ETV Telugu [Indian Entertainment]; ETV Telugu HD (1080p) [New Backups]
+- Same ID mtv.in@hd: MTV (India) HD (720p) [New Backups]; MTV HD (1080p) [New Backups]
+- Same ID mtv.in@sd: MTV (1080p) [New Backups]; MTV India [Indian Entertainment]
+- Same ID musicindia.in@sd: Music India [Backup]; Music India [Indian Music]; Music India (576p) [Geo-blocked] [New Backups]
 - Same ID nagoriktv.bd: Nagorik HD [Bangladesh]; Nagorik TV [Review]
-- Same ID zeebangla.in@hd: Zee Bangla [Backup]; Zee Bangla [Review]; Zee Bangla HD [Indian Bangla]
+- Same ID starjalsha.in@hd: Star Jalsha [Backup]; Star Jalsha [Indian Bangla]; Star Jalsha HD (1080p) [New Backups]; Star Jalsha HD (720p) [New Backups]
+- Same ID starmovies.in@hd: Star Movies [Backup]; Star Movies [International]; Star Movies (India) HD (1080p) [New Backups]; Star Movies HD (1080p) [New Backups]
+- Same ID starmoviesselect.in@hd: Star Movies Select [Indian Movies]; Star Movies Select HD (1080p) [New Backups]
+- Same ID starplus.in@hd: StarPlus (India) HD (1080p) [New Backups]; StarPlus HD (1080i) [New Backups]; StarPlus HD (1080p) [New Backups]
+- Same ID starpravah.in@hd: Star Pravah [Indian Entertainment]; Star Pravah HD (1080p) [New Backups]
+- Same ID zeebangla.in@hd: Zee Bangla [Backup]; Zee Bangla [Review]; Zee Bangla HD [Indian Bangla]; Zee Bangla HD (1080p) [New Backups]; Zee Bangla HD (720p) [New Backups]
+- Same ID zeecinema.in: Zee Cinema HD (1) [New Backups]; Zee Cinema HD (2) [New Backups]
+- Same ID zeecinema.in@hd: Zee Cinema [Indian Movies]; Zee Cinema HD (1080p) [New Backups]
+- Same ID zeemarathi.in@hd: Zee Marathi [Indian Entertainment]; Zee Marathi HD (1080p) [New Backups]
 
-- Same normalized name: Balle Balle [balleballe.in@hd] (Backup); Balle Balle [balleballe.in@sd] (Backup); Balle Balle [balleballe.in@sd] (Indian Music)
-- Same normalized name: Duronto TV [durontotv.bd] (Backup); Duronto TV [durontotv.bd] (Bangladesh); Duronto TV [durontotv.bd] (Review); Duronto TV [durontotv.bd@sd] (Review)
+- Same normalized name: 9x Tashan [9xtashan.in] (New Backups); 9X Tashan [9xtashan.in@sd] (Backup); 9X Tashan [9xtashan.in@sd] (Indian Music); 9X Tashan [9xtashan.in@sd] (Review); 9X Tashan (1080p) [9xtashan.in@sd] (New Backups)
+- Same normalized name: Al Jazeera [12] (New Backups); Al Jazeera [aljazeera.qa] (Backup); Al Jazeera [aljazeera.qa] (International)
+- Same normalized name: Ananda TV [anandatv.bd] (Backup); Ananda TV [anandatv.bd] (Bangladesh); Ananda TV [anandatv.bd] (Review); Ananda TV (480p) [anandatv.bd@sd] (New Backups)
+- Same normalized name: Asianet [asianet.in] (Backup); Asianet [asianet.in] (Indian Entertainment); Asianet (576p) [asianet.in@sd] (New Backups)
+- Same normalized name: ATN Bangla [atnbangla.bd] (Bangladesh); ATN Bangla [atnbangla.bd] (Review); ATN Bangla (720p) [atnbangla.bd@sd] (New Backups)
+- Same normalized name: Balle Balle [balleballe.in@hd] (Backup); Balle Balle [balleballe.in@sd] (Backup); Balle Balle [balleballe.in@sd] (Indian Music); Balle Balle (1080p) [balleballe.in@sd] (New Backups)
+- Same normalized name: BTV National [btvnational.bd] (Bangladesh); BTV National (1080p) [btvnational.bd@sd] (New Backups)
+- Same normalized name: Channel 9 [channel9.bd] (Backup); Channel 9 [channel9.bd] (Bangladesh); Channel 9 [channel9.bd] (Review); Channel 9 (1080p) [channel9.bd@sd] (New Backups)
+- Same normalized name: Channel I [channeli.bd] (Backup); Channel I [channeli.bd] (Bangladesh); Channel I [channeli.bd] (Review); Channel I (1080p) [channeli.bd@sd] (New Backups)
+- Same normalized name: Colors [colors.in@hd] (Indian Entertainment); Colors (576p) [colors.in@sd] (New Backups)
+- Same normalized name: Colors Bangla [colorsbangla.in@hd] (Indian Bangla); Colors Bangla (576p) [colorsbangla.in@sd] (New Backups)
+- Same normalized name: Colors Cineplex (1080p) [colorscineplex.in@sd] (New Backups); Colors Cineplex [colorscineplex.uk] (Backup); Colors Cineplex [colorscineplex.uk] (Indian Movies)
+- Same normalized name: Colors Cineplex Bollywood [colorscineplexbollywood.in] (Indian Movies); Colors Cineplex Bollywood (576p) [colorscineplexbollywood.in@sd] (New Backups)
+- Same normalized name: Colors Cineplex Superhits [colorscineplexsuperhits.in] (Indian Movies); Colors Cineplex Superhits (576p) [colorscineplexsuperhits.in@sd] (New Backups)
+- Same normalized name: Colors Infinity (576p) [colorsinfinity.in@sd] (New Backups); Colors Infinity [custom.colorsinfinity] (Indian Entertainment)
+- Same normalized name: Colors Super [colorssuper.in] (Indian Entertainment); Colors Super (1080p) [colorssuper.in@sd] (New Backups)
+- Same normalized name: DBC News [dbcnews.bd] (Bangladesh); DBC News [dbcnews.bd] (Review); DBC News (1080p) [dbcnews.bd@sd] (New Backups); DBC News (480p) [dbcnews.bd@sd] (New Backups)
+- Same normalized name: Deepto TV [deeptotv.bd] (Backup); Deepto TV [deeptotv.bd] (Bangladesh); Deepto TV [deeptotv.bd] (Review); Deepto TV (1080p) [deeptotv.bd@sd] (New Backups)
+- Same normalized name: Duronto TV [durontotv.bd] (Backup); Duronto TV [durontotv.bd] (Bangladesh); Duronto TV [durontotv.bd] (Review); Duronto TV [durontotv.bd@sd] (Review); Duronto TV (720p) [durontotv.bd@sd] (New Backups)
+- Same normalized name: E 24 [e24.in] (New Backups); E24 [e24.in] (Backup); E24 [e24.in] (Indian Entertainment); E 24 (576p) [e24.in@sd] (New Backups)
+- Same normalized name: Ekattor TV [ekattortv.bd] (Bangladesh); Ekattor TV [ekattortv.bd] (Review); Ekattor TV (1080p) [ekattortv.bd@sd] (New Backups)
+- Same normalized name: Ekhon TV [ekhontv.bd] (Bangladesh); Ekhon TV [ekhontv.bd] (Review); Ekhon TV (1080p) [ekhontv.bd@sd] (New Backups)
+- Same normalized name: Independent TV [5] (New Backups); Independent TV [independenttv.bd] (Backup); Independent TV [independenttv.bd] (Bangladesh); Independent TV [independenttv.bd] (Review)
+- Same normalized name: Isai Aruvi [isaiaruvi.in@sd] (Indian Music); Isai Aruvi (576p) [isaiaruvi.in@sd] (New Backups); Isai Aruvi [kalaignarisaiaruvi.in] (New Backups)
+- Same normalized name: Jamuna TV [3] (New Backups); Jamuna TV [jamunatv.bd] (Bangladesh); Jamuna TV [jamunatv.bd] (Review)
+- Same normalized name: Maasranga TV [maasrangatv.bd] (Backup); Maasranga TV [maasrangatv.bd] (Bangladesh); Maasranga TV [maasrangatv.bd] (Review); Maasranga TV (1080p) [maasrangatv.bd@sd] (New Backups); Maasranga TV (720p) [maasrangatv.bd@sd] (New Backups)
+- Same normalized name: Mahaa Max [mahaamax.in] (Backup); Mahaa Max [mahaamax.in] (Indian Movies); Mahaa Max (1080p) [mahaamax.in@sd] (New Backups)
+- Same normalized name: Movies Now + (1080p) [moviesnowplus.in@hd] (New Channels); Movies Now + (1080p) [moviesnowplus.in@sd] (New Backups)
+- Same normalized name: MY TV [deshitv.bd] (New Backups); My TV [mytv.bd] (Backup); My TV [mytv.bd] (Bangladesh); My TV [mytv.bd] (Review)
+- Same normalized name: NTV Europe [ntveurope.bd] (Backup); NTV Europe [ntveurope.bd] (Bangladesh); NTV Europe (576p) [ntveurope.bd@sd] (New Backups)
 - Same normalized name: ON Sports [onsports.vn@hd] (Sports); ON Sports+ [onsportsplus.vn@sd] (Sports)
+- Same normalized name: RTV [rtv.bd] (Backup); RTV [rtv.bd] (Bangladesh); RTV [rtv.bd] (Review); RTV (480p) [rtv.bd@sd] (New Backups); RTV (720p) [rtv.bd@sd] (New Backups)
+- Same normalized name: Sangeet Bhojpuri [sangeetbhojpuri.in] (New Backups); Sangeet Bhojpuri [sangeetbhojpuri.in@sd] (Backup); Sangeet Bhojpuri [sangeetbhojpuri.in@sd] (Indian Music); Sangeet Bhojpuri (1080p) [sangeetbhojpuri.in@sd] (New Backups)
+- Same normalized name: Sangsad TV [sangsadtv.bd] (Bangladesh); Sangsad TV [sangsadtv.bd@sd] (New Backups)
+- Same normalized name: Sony Max 2 [sony_max_2] (Indian Movies); Sony Max 2 (576p) [sonymax2.in@sd] (New Backups)
+- Same normalized name: Sony SAB [sony_sab_hd] (Indian Entertainment); Sony SAB (576p) [sonysab.in@sd] (New Backups)
+- Same normalized name: Star Gold HD (1080p) [stargold.in@hd] (New Backups); Star Gold HD [stargoldhd] (Indian Movies)
+- Same normalized name: Star Gold Select [stargoldselect.in] (Backup); Star Gold Select [stargoldselect.in] (Indian Movies); Star Gold Select (576p) [stargoldselect.in@sd] (New Backups)
+- Same normalized name: Star Jalsha [starjalsha.in@hd] (Backup); Star Jalsha [starjalsha.in@hd] (Indian Bangla); Star Jalsha (576p) [starjalsha.in@sd] (New Backups)
+- Same normalized name: Star Pravah [starpravah.in@hd] (Indian Entertainment); Star Pravah (576p) [starpravah.in@sd] (New Backups)
+- Same normalized name: Star Utsav Movies [starutsavmovies] (Indian Movies); Star Utsav Movies (576p) [starutsavmovies.in@sd] (New Backups)
+- Same normalized name: Star Vijay [starvijay.in] (Indian Entertainment); Star Vijay (576p) [starvijay.in@sd] (New Backups)
+- Same normalized name: Thanthi One [thanthione.in] (Indian Entertainment); Thanthi One (576p) [thanthione.in@sd] (New Backups)
 - Same normalized name: Time Television [timetelevision.bd] (Bangladesh); Time Television [timetelevision.us] (Backup)
-- Same normalized name: Zee Bangla [zeebangla.in@hd] (Backup); Zee Bangla [zeebangla.in@hd] (Review); Zee Bangla [zeebangla.in@sd] (Indian Bangla)
+- Same normalized name: Wah Punjabi [wahpunjabi.in] (Indian Music); Wah Punjabi (576p) [wahpunjabi.in@sd] (New Backups)
+- Same normalized name: &xplor HD (1080p) [andxplorhd.in@hd] (New Backups); &xplor HD (1080p) [andxplorhd.in@hd] (New Channels); &xplor HD (1080p) [andxplorhd.in@sd] (New Backups)
+- Same normalized name: YRF Music [yrfmusic.in] (Backup); YRF Music [yrfmusic.in] (Indian Music); YRF Music (1080p) [yrfmusic.in@sd] (New Backups)
+- Same normalized name: Zee Action [zeeaction.in] (Backup); Zee Action [zeeaction.in] (Indian Movies); Zee Action (576p) [zeeaction.in@sd] (New Backups)
+- Same normalized name: Zee Bangla [zeebangla.in@hd] (Backup); Zee Bangla [zeebangla.in@hd] (Review); Zee Bangla [zeebangla.in@sd] (Indian Bangla); Zee Bangla (1080p) [zeebangla.in@sd] (New Backups); Zee Bangla (576p) [zeebangla.in@sd] (New Backups)
+- Same normalized name: Zee Cinema [zeecinema.in@hd] (Indian Movies); Zee Cinema (576p) [zeecinema.in@sd] (New Backups); Zee Cinema (720p) [zeecinema.in@sd] (New Backups)
+- Same normalized name: Zee Marathi [zeemarathi.in@hd] (Indian Entertainment); Zee Marathi (576p) [zeemarathi.in@sd] (New Backups)
 
 ## Duplicate IDs
 
@@ -84,17 +148,24 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - 7S Music — Backup — https://mumt03.tangotv.in/Dsly5z3H7SMUSIC/index.m3u8
 - 7S Music — Backup — https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8
 - 7S Music — Backup — http://103.175.73.12:8080/live/771/master.m3u8
+### 7xmusic.in@sd (2 streams)
+- 7X Music (576p) — New Channels — http://51.75.127.199:3141/7xmusic/index.m3u8
+- 7X Music (360p) — New Backups — https://cdn2.in/7xPunjabihls/live.m3u8
 ### 8xm.pk@sd (2 streams)
 - 8XM — Pakistani — https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
 - 8XM — Review — https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
-### 9xjalwa.in (5 streams)
+### 9xjalwa.in (7 streams)
 - 9X Jalwa — Indian Music — https://fta.ektv.in/live/161/master.m3u8
 - 9X Jalwa — Backup — https://mumt03.tangotv.in/Dsly5z3H9XJALWA/index.m3u8
+- 9x Jalwa (2) — New Backups — http://d2q8p4pe5spbak.cloudfront.net/bpk-tv/9XJalwa/9XJalwa.isml/9XJalwa-audio_208482_und=208000-video=877600.m3u8
+- 9x Jalwa (1) — New Backups — https://m-c01-j2apps.s.llnwi.net/live/0781.9XJalwa.in_480p/index.m3u8?Live-TV™
 - 9X Jalwa — Review — https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8
 - 9X Jalwa — Review — https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
 - 9X Jalwa — Review — https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/70fca4d1-156e-4c03-baa4-9a4b602e33d5/0.m3u8
-### 9xjhakaas.in@sd (3 streams)
+### 9xjhakaas.in@sd (5 streams)
 - 9X Jhakaas — Indian Music — https://cdn.pishow.tv/ott/live/6/master.m3u8
+- 9X Jhakaas (1080p) — New Backups — https://9xjio.wiseplayout.com/9X_Jhakaas/master.m3u8
+- 9X Jhakaas (1080p) — New Backups — https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
 - 9X Jhakaas — Review — https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8
 - 9X Jhakaas — Review — https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/ec26ed6c-3d9d-47d3-ac70-d23e781adbdf/0.m3u8
 ### 9xm.in@sd (6 streams)
@@ -104,25 +175,32 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - 9XM — Backup — https://streams.tangotv.in/9XM/ORIGIN/index.m3u8
 - 9XM — Review — https://wiselp.wiseplayout.com/9XM/HD1080/HD1080.m3u8
 - 9XM — Review — https://wiselp.wiseplayout.com/9XM/master.m3u8
-### 9xtashan.in@sd (6 streams)
+### 9xtashan.in@sd (8 streams)
 - 9X Tashan — Indian Music — https://cdn.pishow.tv/ott/live/1613/master.m3u8
 - 9X Tashan — Backup — https://fta.ektv.in/live/178/master.m3u8
 - 9X Tashan — Backup — https://mumt01.tangotv.in/O5aw8Zn39XTASHAN/index.m3u8
 - 9X Tashan — Backup — https://streams.tangotv.in/9XTASHAN/ORIGIN/index.m3u8
+- 9X Tashan (1080p) — New Backups — https://9xjio.wiseplayout.com/9X_Tashan/master.m3u8
+- 9X Tashan (1080p) — New Backups — https://amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv/playlist/amg01281-9xmediapvtltd-9xtashan-samsungin/playlist.m3u8
 - 9X Tashan — Review — https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
 - 9X Tashan — Review — https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8
-### aakaashaath.in@sd (4 streams)
+### aakaashaath.in@sd (5 streams)
 - Aakaash Aath — Indian Bangla — https://cdn.pishow.tv/ott/live/969/master.m3u8
 - Aakaash Aath — Backup — https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8
 - Aakaash Aath — Backup — https://samitaorigin.tangotv.in/AAKASHAATH/SAMITAORIGIN/index.m3u8
+- Aakaash Aath (576p) — New Backups — http://tvsen5.aynascope.net/Wm9Lv2RjZGT6/index.m3u8
 - Aakaash Aath — Review — https://tvsen5.aynaott.com/Wm9Lv2RjZGT6/index.m3u8
+### abzymovies.in@sd (2 streams)
+- Abzy Movies (480p) — New Channels — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/db8d4eca72d64748a00d0631debf542d/index.m3u8
+- Abzy Movies (504p) — New Backups — http://57.129.53.130:21001/ABZY_Movies/master.m3u8
 ### aljazeera.qa (2 streams)
 - Al Jazeera — International — https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 - Al Jazeera — Backup — https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8
-### alltimemovies.in@sd (4 streams)
+### alltimemovies.in@sd (5 streams)
 - All Time Movies — Indian Movies — https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8
 - All Time Movies — Backup — https://fta.ektv.in/live/54/54_0.m3u8
 - All Time Movies — Backup — http://103.175.73.12:8080/live/54/54_0.m3u8
+- All Time Movies (576p) — New Backups — https://trs1.aynaott.com/Dhinchaak/index.m3u8
 - All Time Movies — Review — https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8
 ### amarbangladigital.in (2 streams)
 - Amar Bangla Digital — Indian Bangla — http://115.187.41.216:8080/hls/amardigital/index.m3u8
@@ -138,6 +216,21 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Ananda TV — Review — https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
 - Ananda TV — Review — https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/tracks-v1a1/mono.ts.m3u8
 - Ananda TV — Review — https://tvsen6.aynaott.com/LeUAsthsyhhsrerytik/index.m3u8
+### andpictures.in@hd (2 streams)
+- &pictures HD (1080p) — New Channels — http://103.135.253.32:8080/PICTURE-HD/index.m3u8
+- &pictures HD (1080p) — New Backups — http://103.72.101.252:8080/live/185.m3u8
+### andpictures.in@sd (2 streams)
+- &pictures (1080p) — New Backups — https://playyonogames.in/z5/stream.m3u8?id=0-9-tvpictureshd
+- &pictures (720p) — New Backups — https://tvsen3.aynaott.com/jzT482XQ/index.m3u8
+### andtv.in@sd (4 streams)
+- &TV — Indian Entertainment — https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
+- &TV (576p) — New Backups — http://103.151.60.162:2122/play/a020/index.m3u8?hls
+- &TV (576p) — New Backups — http://103.229.254.25:7001/play/a09v/index.m3u8
+- &TV (1080p) — New Backups — https://amg01117-amg01117c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8
+### andxplorhd.in@hd (3 streams)
+- &xplor HD (1080p) — New Channels — http://149.71.34.166:8000/play/a001/index.m3u8
+- &xplor HD (1080p) — New Backups — http://51.75.127.199:3141/andxplorehd/index.m3u8
+- &xplor HD (1080p) — New Backups — http://66.102.126.10:8000/play/a028/index.m3u8
 ### animalplanet.in@sd (4 streams)
 - Animal Planet — Documentaries — https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8
 - Animal Planet — Backup — http://27.124.71.27/Animal_Planet/index.m3u8
@@ -147,6 +240,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Anjan TV — Indian Entertainment — https://cdn.pishow.tv/ott/live/993/master.m3u8
 - Anjan TV — Backup — https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8
 - Anjan TV — Backup — https://mumt06.tangotv.in/qYyB8fXVANJANTV/index.m3u8
+### anmolcinema.in@sd (2 streams)
+- Anmol Cinema — Indian Movies — http://103.175.73.12:8080/live/271/271_0.m3u8
+- Anmol Cinema (576p) — New Backups — http://116.90.120.151:8000/play/a0j6/index.m3u8
 ### aryqtv.pk (2 streams)
 - ARY QTV — Religious — https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4d793457/ARYQTVH264_1080p.m3u8
 - ARY QTV — Backup — https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4d793457/ARYQTVH264_720p.m3u8
@@ -163,8 +259,15 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Asianet Middle East — Backup — https://fta.ektv.in/live/697/master.m3u8
 - Asianet Middle East — Backup — https://samitaorigin.tangotv.in/ASIANETMIDDLEEAST/SAMITAORIGIN/index.m3u8
 - Asianet Middle East — Backup — http://103.175.73.12:8080/live/697/master.m3u8
-### asiantv.bd (4 streams)
+### asianetmovies.in@hd (2 streams)
+- Asianet Movies HD (1080p) — New Backups — http://149.71.34.166:8000/play/a06e/index.m3u8
+- Asianet Movies HD (1080p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/asianetmovieshd/master.m3u8
+### asianetmovies.in@sd (2 streams)
+- Asianet Movies — Indian Movies — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
+- Asianet Movies (576p) — New Backups — http://51.75.127.199:3141/asianetmovies/index.m3u8
+### asiantv.bd (5 streams)
 - Asian TV — Bangladesh — https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8
+- Asian TV (720p) — New Backups — https://mtlivestream.site/asian/ytlive/index.m3u8
 - Asian TV — Review — https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8
 - Asian TV — Review — https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/tracks-v1a1/mono.ts.m3u8
 - Asian TV — Review — https://tvsen6.aynaott.com/pKb5kxftjhdfhxdfh/index.m3u8
@@ -179,24 +282,34 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - ATN Bangla UK — Bangladesh — https://app.ncare.live/live-orgin/atnbanglauk-off.stream/playlist.m3u8
 - ATN Bangla UK — Backup — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
 - ATN Bangla UK — Backup — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
-### b4ubhojpuri.in@sd (3 streams)
+### b4ubhojpuri.in@sd (4 streams)
 - B4U Bhojpuri — Indian Movies — https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8
 - B4U Bhojpuri — Backup — https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8
 - B4U Bhojpuri — Backup — https://fta.ektv.in/live/174/master.m3u8
-### b4ukadak.in@sd (5 streams)
+- B4U Bhojpuri (1080p) — New Backups — https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
+### b4ukadak.in@sd (8 streams)
 - B4U Kadak — Indian Movies — http://103.175.73.12:8080/live/44/44_0.m3u8
 - B4U Kadak — Backup — https://fta.ektv.in/live/44/44_0.m3u8
 - B4U Kadak — Backup — https://mumt06.tangotv.in/qYyB8fXVB4UKADAK/index.m3u8
 - B4U Kadak — Backup — https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8
 - B4U Kadak — Backup — https://cdn.pishow.tv/ott/live/227/master.m3u8
-### b4umovies.in@india (6 streams)
+- B4U Kadak (1080p) — New Backups — https://amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv/playlist.m3u8
+- B4U Kadak (1080p) — New Backups — https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8
+- B4U Kadak (1080p) [Not 24/7] — New Backups — https://cdnb4u.wiseplayout.com/B4U_Kadak/master.m3u8
+### b4umovies.in@india (12 streams)
 - B4U Movies — Indian Movies — https://cdn.pishow.tv/ott/live/419/master.m3u8
 - B4U Movies — Backup — https://drk6xq0vhn.gpcdn.net/hls/b4u_movies.m3u8
 - B4U Movies — Backup — https://fta.ektv.in/live/43/43_0.m3u8
 - B4U Movies — Backup — http://103.175.73.12:8080/live/43/43_0.m3u8
 - B4U Movies — Backup — https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8
 - B4U Movies — Backup — https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8
-### b4umusic.in@india (8 streams)
+- B4U Movies (1080p) — New Backups — http://103.135.253.32:8080/B4U-MOVIES/index.m3u8
+- B4U Movies (720p) — New Backups — http://103.213.31.109:90/B4UMovies/playlist.m3u8
+- B4U Movies (1080p) [Geo-blocked] — New Backups — https://amg00877-b4unew-amg00877c2-lg-in-5260.playouts.now.amagi.tv/playlist.m3u8
+- B4U Movies (1080p) — New Backups — https://amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv/playlist.m3u8
+- B4U Movies (1080p) — New Backups — https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8
+- B4U Movies India (1080p) — New Backups — https://cdnb4u.wiseplayout.com/B4U_Movies/master.m3u8
+### b4umusic.in@india (14 streams)
 - B4U Music — Indian Music — https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8
 - B4U Music — Backup — http://103.175.73.12:8080/live/157/157_0.m3u8
 - B4U Music — Backup — http://103.175.73.12:8080/live/157/master.m3u8
@@ -205,13 +318,20 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - B4U Music — Backup — https://fta.ektv.in/live/157/master.m3u8
 - B4U Music — Backup — https://mumt04.tangotv.in/m18aqlK4B4UMUSIC/index.m3u8
 - B4U Music — Backup — https://mumbai-edge.smartplaytv.in/B4uMusic/index.m3u8
-### balleballe.in@sd (6 streams)
+- B4U Music (576p) — New Backups — http://103.213.31.109:90/B4UMusic/playlist.m3u8
+- B4U Music (576p) — New Backups — http://66.102.126.10:8000/play/a01e/index.m3u8
+- B4U Music (1080p) — New Backups — https://amg00877-b4unew-amg00877c3-xiaomi-in-5474.playouts.now.amagi.tv/720p/index.m3u8
+- B4U Music (1080p) — New Backups — https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8
+- B4U Music (1080p) — New Backups — https://cdnb4u.wiseplayout.com/B4U_Music/master.m3u8
+- B4U Music (576p) — New Backups — https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8
+### balleballe.in@sd (7 streams)
 - Balle Balle — Indian Music — https://mcncdndigital.com/balleballetv/index.m3u8
 - Balle Balle — Backup — https://cdn.pishow.tv/ott/live/987/master.m3u8
 - Balle Balle — Backup — https://fta.ektv.in/live/365/master.m3u8
 - Balle Balle — Backup — https://mcncdndigital.com/worldpunjabitv/index.m3u8
 - Balle Balle — Backup — https://mumt04.tangotv.in/m18aqlK4BALLEBALLE/index.m3u8
 - Balle Balle — Backup — https://streams.tangotv.in/BALLEBALLE/ORIGIN/index.m3u8
+- Balle Balle (1080p) — New Backups — https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/balle-balle/index.m3u8?ads.vf=b8WZfP1_RIy
 ### banglatv.bd (3 streams)
 - Bangla TV — Bangladesh — https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8
 - Bangla TV — Review — https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8
@@ -229,13 +349,18 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - beIN SPORTS XTRA — Backup — https://bein-esp-xumo.amagi.tv/playlist.m3u8
 - beIN SPORTS XTRA — Backup — https://bein-xtra-bein.amagi.tv/playlist.m3u8
 - beIN SPORTS XTRA — Backup — https://d9ssxzmclhfo4.cloudfront.net/bein_sports.m3u8
-### bhojpuricinema.in@sd (6 streams)
+### bhojpuricinema.in@sd (8 streams)
 - Bhojpuri Cinema — Indian Movies — https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
 - Bhojpuri Cinema — Backup — https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8
 - Bhojpuri Cinema — Backup — https://fta.ektv.in/live/646/master.m3u8
 - Bhojpuri Cinema — Backup — https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_720p/chunks.m3u8
 - Bhojpuri Cinema — Backup — https://mumt05.tangotv.in/87NeALx2BHOJPURICINEMA/index.m3u8
 - Bhojpuri Cinema — Backup — https://streams.tangotv.in/BHOJPURICINEMA/ORIGIN/index.m3u8
+- Bhojpuri Cinema (720p) — New Backups — http://103.213.31.109:90/BhojpuriCinema/playlist.m3u8
+- Bhojpuri Cinema (576p) — New Backups — https://cdn.pishow.tv/ott/live/1033/master.m3u8
+### bigmagic.in@sd (2 streams)
+- Big Magic — Indian Entertainment — http://103.175.73.12:8080/live/13/13_0.m3u8
+- Big Magic (576p) — New Backups — http://51.75.127.199:3141/bigmagic/index.m3u8
 ### bijoytv.bd (3 streams)
 - Bijoy TV — Bangladesh — https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
 - Bijoy TV — Review — https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8
@@ -244,9 +369,15 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Boishakhi TV — Bangladesh — https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 - Boishakhi TV — Review — https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
 - Boishakhi TV — Review — https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/tracks-v1a1/mono.ts.m3u8
+### bolentertainment.pk@sd (2 streams)
+- Bol Entertainment — Pakistani — https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8
+- Bol Entertainment (1080p) — New Backups — https://ml-pull-dvc-myco.io:2096/BOL_ENTERTAINMENT/index.m3u8
 ### bollywoodmasala.in@sd (2 streams)
 - Bollywood Masala — Indian Entertainment — https://lamhas.net/bollywoodmasala/index.m3u8
 - Bollywood Masala — Backup — https://sofast-lg.vgcdn.net/sofastplayout/751631cf-7a0d-356e-676e-b84cfec03391_0_HLS/manifest.m3u8
+### bsfilm.pk@sd (2 streams)
+- BS Film (576p) — New Channels — https://lbgo.bozztv.com/ssh101/ssh101/bsfilm/playlist.m3u8
+- BS Film (576p) — New Backups — https://live20.bozztv.com/akamaissh101/ssh101/bsfilm/playlist.m3u8
 ### channel1.bd (2 streams)
 - Channel 1 — Bangladesh — http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8
 - Channel 1 — Backup — https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd.m3u8
@@ -275,12 +406,73 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Channel S UK — Bangladesh — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8
 - Channel S UK — Backup — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/chsukoff.stream/live-orgin/chsukoff.stream/chunks.m3u8
 - Channel S UK — Backup — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/chsukoff.stream/playlist.m3u8
+### colors.in@hd (6 streams)
+- Colors — Indian Entertainment — https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8
+- Colors HD (1080p) — New Backups — http://103.135.253.32:8080/Color-HD/index.m3u8
+- Colors HD (1080p) — New Backups — http://103.151.60.162:2122/play/a02q/index.m3u8?hls
+- Colors HD (1080p) — New Backups — http://149.71.34.166:8000/play/a00c/index.m3u8
+- Colors HD — New Backups — http://59.103.38.46:8000/play/a00b/index.m3u8
+- Colors HD (1080p) — New Backups — http://66.102.126.10:8000/play/a00a/index.m3u8
+### colors.in@sd (2 streams)
+- Colors (576p) — New Backups — http://103.72.101.252:8080/live/1368.m3u8
+- Colors (576p) — New Backups — http://51.75.127.199:3141/colorssd/index.m3u8
+### colorsbangla.in@hd (4 streams)
+- Colors Bangla — Indian Bangla — http://premiumtvs.space:80/live/[REDACTED]/[REDACTED]/98882.ts
+- Colors Bangla HD (1080p) — New Backups — http://103.135.253.32:8080/COLORS-BANGLA-HD/index.m3u8
+- Colors Bangla HD (1080p) — New Backups — http://103.165.93.31:8095/colorsBangla/index.m3u8
+- Colors Bangla HD (1080p) — New Backups — http://103.72.101.252:8080/live/756.m3u8
+### colorsbangla.in@sd (2 streams)
+- Colors Bangla (576p) — New Backups — http://103.72.101.252:8080/live/1369.m3u8
+- Colors Bangla (576p) — New Backups — http://51.75.127.199:3141/colorsbanglasd/index.m3u8
+### colorsbanglacinema.in@sd (4 streams)
+- Colors Bangla Cinema (576p) — New Backups — http://103.135.253.32:8080/COLORS-BANGLA-CINEMA/index.m3u8
+- Colors Bangla Cinema (576p) — New Backups — http://103.151.60.162:2122/play/a02m/index.m3u8?hls
+- Colors Bangla Cinema (576p) — New Backups — http://103.72.101.252:8080/live/1657.m3u8
+- Colors Bangla Cinema (576p) — New Backups — http://51.75.127.199:3141/colorsbanglacinema/index.m3u8
+### colorscineplex.in@hd (5 streams)
+- Colors Cineplex HD (1080p) — New Backups — http://103.135.253.32:8080/COLOR-CINEPLEX/index.m3u8
+- Colors Cineplex HD (1080p) — New Backups — http://103.151.60.162:2122/play/a02s/index.m3u8?hls
+- Colors Cineplex HD (1080p) — New Backups — http://149.71.34.166:8000/play/a00b/index.m3u8
+- Colors Cineplex HD (1080p) — New Backups — http://51.75.127.199:3141/colorscineplexhd/index.m3u8
+- Colors Cineplex HD (1080p) — New Backups — http://66.102.126.10:8000/play/a076/index.m3u8
 ### colorscineplex.uk (2 streams)
 - Colors Cineplex — Indian Movies — https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
 - Colors Cineplex — Backup — https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
-### colorstamil.in@sd (2 streams)
+### colorscineplexbollywood.in@sd (4 streams)
+- Colors Cineplex Bollywood (576p) — New Backups — http://103.72.101.252:8080/live/1763.m3u8
+- Colors Cineplex Bollywood (576p) — New Backups — http://202.70.146.135:8000/play/a058/index.m3u8
+- Colors Cineplex Bollywood (576p) — New Backups — http://51.75.127.199:3141/colorscineplexbollywood/index.m3u8
+- Colors Cineplex Bollywood (576p) — New Backups — https://nonprod-sports-cohort.jiocinema.com/bpk-tv/JC_ColorsCineplexBollywood/JCHLS/index.m3u8
+### colorscineplexsuperhits.in@sd (3 streams)
+- Colors Cineplex Superhits (576p) — New Backups — http://103.72.101.252:8080/live/1450.m3u8
+- Colors Cineplex Superhits (576p) — New Backups — http://51.75.127.199:3141/colorscineplexsuperhit/index.m3u8
+- Colors Cineplex Superhits (576p) — New Backups — https://nonprod-sports-cohort.jiocinema.com/bpk-tv/JC_ColorsCineplexSuperhit/JCHLS/index.m3u8
+### colorsgujarati.in@sd (2 streams)
+- Colors Gujarati — Indian Entertainment — https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ColorsGujarati.m3u8
+- Colors Gujarati (1080p) — New Backups — http://103.72.101.252:8080/live/196.m3u8
+### colorsgujaraticinema.in@sd (2 streams)
+- Colors Gujarati Cinema (360p) — New Channels — http://103.72.101.252:8080/live/1324.m3u8
+- Colors Gujarati Cinema (576p) — New Backups — http://51.75.127.199:3141/colorsgujaraticinema/index.m3u8
+### colorsinfinity.in@hd (4 streams)
+- Colors Infinity HD (1080p) — New Backups — http://103.151.60.162:2122/play/a02r/index.m3u8?hls
+- Colors Infinity HD (1080p) — New Backups — http://149.71.34.166:8002/play/a01d/index.m3u8
+- Colors Infinity HD (1080p) — New Backups — http://51.75.127.199:3141/colorsinfinityhd/index.m3u8
+- Colors Infinity HD (1080p) — New Backups — http://66.102.126.10:8000/play/a014/index.m3u8
+### colorskannada.in@sd (3 streams)
+- Colors Kannada — Indian Entertainment — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8
+- Colors Kannada (576p) — New Backups — http://103.72.101.252:8080/live/1370.m3u8
+- Colors Kannada (576p) — New Backups — http://51.75.127.199:3141/colorskannadasd/index.m3u8
+### colorskannadacinema.in@sd (2 streams)
+- Colors Kannada Cinema (576p) — New Channels — http://103.72.101.252:8080/live/1632.m3u8
+- Colors Kannada Cinema (576p) — New Backups — http://51.75.127.199:3141/colorskannadacinema/index.m3u8
+### colorsmarathi.in@sd (3 streams)
+- Colors Marathi — Indian Entertainment — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
+- Colors Marathi (576p) — New Backups — http://103.72.101.252:8080/live/1326.m3u8
+- Colors Marathi (576p) — New Backups — http://51.75.127.199:3141/colorsmarathisd/index.m3u8
+### colorstamil.in@sd (3 streams)
 - Colors Tamil — Indian Entertainment — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8
 - Colors Tamil — Backup — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/chunklist_b2628000.m3u8
+- Colors Tamil (576p) — New Backups — http://51.75.127.199:3141/colorstamil/index.m3u8
 ### cricketgold.au@sd (4 streams)
 - Cricket Gold — Sports — https://d1nj4u39ja4cn0.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/418.m3u8
 - Cricket Gold — Backup — https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -343,12 +535,13 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### custom.v2beat (2 streams)
 - V2 Beat — International — https://de1se01.v2beat.live/playlist.m3u8
 - V2 Beat — Backup — https://abr.de1se01.v2beat.live/live/live6/chunks.m3u8
-### dangal2.in@sd (5 streams)
+### dangal2.in@sd (6 streams)
 - Dangal 2 — Indian Entertainment — https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
 - Dangal 2 — Backup — http://103.175.73.12:8080/live/18/18_0.m3u8
 - Dangal 2 — Backup — https://fta.ektv.in/live/18/master.m3u8
 - Dangal 2 — Backup — https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8
 - Dangal 2 — Backup — https://streams.tangotv.in/DANGAL2/ORIGIN/index.m3u8
+- Dangal 2 (720p) — New Backups — http://103.213.31.109:90/Dangal2/playlist.m3u8
 ### dangaltv.in@sd (6 streams)
 - Dangal — Indian Entertainment — https://live-dangal.akamaized.net/liveabr/playlist.m3u8
 - Dangal — Backup — https://cdn.pishow.tv/ott/live/1141/master.m3u8
@@ -360,6 +553,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - DBC News — Bangladesh — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/tracks-v1a1/mono.m3u8
 - DBC News — Review — https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
 - DBC News — Review — https://tvsen6.aynaott.com/pF66Tkzxfnunutnusu/index.m3u8
+### dbcnews.bd@sd (2 streams)
+- DBC News (480p) — New Backups — http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8
+- DBC News (1080p) — New Backups — https://owrcovcrpy.gpcdn.net/bpk-tv/1728/output/index.m3u8
 ### ddassam.in@sd (2 streams)
 - DD Assam — Indian Entertainment — https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
 - DD Assam — Backup — https://fta.ektv.in/live/672/master.m3u8
@@ -400,9 +596,10 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - DD Madhya Pradesh — Indian Entertainment — https://mumbai-edge.smartplaytv.in/ddmadhyapradesh/index.m3u8
 - DD Madhya Pradesh — Backup — https://cdn.pishow.tv/ott/live/31/master.m3u8
 - DD Madhya Pradesh — Backup — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b5256b391a7c4ae6977535b73fd6f591/index.m3u8
-### ddmalayalam.in@sd (2 streams)
+### ddmalayalam.in@sd (3 streams)
 - DD Malayalam — Indian Entertainment — https://d2lk5u59tns74c.cloudfront.net/out/v1/c313674ffced4c9a90f1bba436df2b9b/index.m3u8
 - DD Malayalam — Backup — https://fta.ektv.in/live/680/master.m3u8
+- DD Malayalam (576p) — New Backups — https://mumt02.tangotv.in/DDMALAYALAM/index.m3u8
 ### ddnational.in@sd (4 streams)
 - DD National — Indian Entertainment — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8
 - DD National — Backup — https://cdn.pishow.tv/ott/live/11/master.m3u8
@@ -484,11 +681,16 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Duronto TV — Bangladesh — https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8
 - Duronto TV — Backup — https://livetv.shamon-cable.net:8443/Duronto/index.m3u8
 - Duronto TV — Review — https://tvsen6.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.m3u8
-### e24.in (4 streams)
+### durontotv.bd@sd (3 streams)
+- Duronto TV (720p) — New Backups — https://trs1.aynaott.com/duronto/index.m3u8
+- Duronto TV (720p) — New Backups — https://tvsen4.aynaott.com/durontotv/index.m3u8
+- Duronto TV — Review — https://box.bbaria.net/DurontoTV/index.m3u8
+### e24.in (5 streams)
 - E24 — Indian Entertainment — https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
 - E24 — Backup — http://103.175.73.12:8080/live/159/159_0.m3u8
 - E24 — Backup — https://fta.ektv.in/live/159/master.m3u8
 - E24 — Backup — https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8
+- E 24 — New Backups — https://live-e24.dailyhunt.in/eternowsa/live/amlst:E24_,b256,b512,b1024,b1824,.smil/playlist.m3u8
 ### ekattortv.bd (3 streams)
 - Ekattor TV — Bangladesh — https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
 - Ekattor TV — Review — https://tvsen6.aynaott.com/EWDrV5Qskaeryhajhjhjh/index.m3u8
@@ -513,18 +715,24 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Epic Bharat — Backup — https://epiconvh.akamaized.net/live/nazara/master.m3u8
 - Epic Bharat — Backup — https://fta.ektv.in/live/471/master.m3u8
 - Epic Bharat — Backup — http://103.175.73.12:8080/live/471/master.m3u8
-### epicbhojpuri.in@sd (2 streams)
+### epicbhojpuri.in@sd (3 streams)
 - Epic Bhojpuri — Indian Movies — https://mumt01.tangotv.in/O5aw8Zn3EPICBHOJPURI/index.m3u8
 - Epic Bhojpuri — Backup — https://fta.ektv.in/live/467/master.m3u8
+- Epic Bhojpuri (576p) — New Backups — http://103.72.101.252:8080/live/3384.m3u8
 ### epicbhojpuridigital.in (2 streams)
 - Epic Bhojpuri Digital — Indian Movies — https://cc-8hy4a26pz2uos.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/playlist.m3u8
 - Epic Bhojpuri Digital — Backup — https://cc-8hy4a26pz2uos.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/45b71b91-51a1-4cfd-a422-c7f32efbf377/3.m3u8
-### epicmusic.in@sd (5 streams)
+### epicmusic.in@sd (7 streams)
 - Epic Music — Indian Music — https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8
 - Epic Music — Backup — https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
 - Epic Music — Backup — https://fta.ektv.in/live/469/master.m3u8
 - Epic Music — Backup — https://jmp2.uk/stvp-IN8000196E
 - Epic Music — Backup — https://streams.tangotv.in/EPICMUSIC/ORIGIN/index.m3u8
+- Epic Music (720p) — New Backups — http://103.213.31.109:90/ShowBox/playlist.m3u8
+- Epic Music (576p) — New Backups — http://66.102.126.10:8000/play/a01i/index.m3u8
+### epictv.in@digital (2 streams)
+- Epic TV Digital — Indian Entertainment — https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf
+- Epic TV Digital (1080p) — New Backups — https://cc-czbq30x55knit.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-czbq30x55knit/DIYC/PMSL/IN10/Epic_TV_IN_B/Epic_TV_IN_B.m3u8
 ### espn.us (3 streams)
 - ESPN — Sports — http://212.5.144.156:8080/espn/index.m3u8
 - ESPN — Backup — http://181.205.130.194:4000/play/a07j
@@ -540,6 +748,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - ETV Cinema — Backup — https://d1z9okhs5q5o80.cloudfront.net/e8903f8e970841deb594cc7c7f11bc8a/etv6N316.m3u8
 - ETV Cinema — Backup — https://d19no2mbkwydgn.cloudfront.net/v1/9f4a4268999d4404bcc570f313620c28/airtAOW5A.m3u8
 - ETV Cinema — Backup — https://d9cjzj20aa5ed.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264-5_cloud_in/index.m3u8
+### etvcinema.in@hd (2 streams)
+- ETV Cinema HD (1080p) — New Backups — https://d1q7j6ha51ro6f.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264-3_cloud_in/index.m3u8
+- ETV Cinema HD (1080p) — New Backups — https://d27zlkxhgwrfgo.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264_cloud_in/index.m3u8
 ### etvcomedy.in (2 streams)
 - ETV Comedy — Indian Entertainment — https://cc-wie8j8y69d2uy.akamaized.net/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8
 - ETV Comedy — Backup — https://cc-wie8j8y69d2uy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8
@@ -551,6 +762,12 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - ETV Music — Backup — https://d3q3jhzdhmsx48.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
 - ETV Music — Backup — https://d7exlqr5z2drf.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_ABHIRUCHI_H264-5_cloud-in/index.m3u8
 - ETV Music — Backup — https://diy3vq1irs76a.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
+### etvplus.in@hd (2 streams)
+- ETV Plus — Indian Entertainment — https://d1qqzrxc7kpb0u.cloudfront.net/v1/50e3ae620bd6496cb3ac4294c877c36a/airtTA6RA.m3u8
+- ETV Plus HD (1080p) — New Backups — https://d12ee3o8yfkkhd.cloudfront.net/c6a4b411295f47f48c908d2ac0605bad/index.m3u8
+### etvtelugu.in@hd (2 streams)
+- ETV Telugu — Indian Entertainment — https://d1qkhu31k9gfli.cloudfront.net/v1/a801314f85894ba289029d23aae579a7/airt16KSW.m3u8
+- ETV Telugu HD (1080p) — New Backups — https://d27zlkxhgwrfgo.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_HD_H264_cloud_in/index.m3u8
 ### faktmarathi.in@sd (3 streams)
 - Fakt Marathi — Indian Entertainment — https://mumt07.tangotv.in/zHjX9OFlFAKTMARATHI/index.m3u8
 - Fakt Marathi — Backup — https://cdn.pishow.tv/ott/live/10002/master.m3u8
@@ -579,13 +796,14 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Global TV — Backup — https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
 - Global TV — Review — https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
 - Global TV — Review — https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8
-### goldmines.in@sd (8 streams)
+### goldmines.in@sd (9 streams)
 - Goldmines — Indian Movies — https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
 - Goldmines — Backup — https://cdn.pishow.tv/ott/live/1459/master.m3u8
 - Goldmines — Backup — https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
 - Goldmines — Backup — https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
 - Goldmines — Backup — http://103.175.73.12:8080/live/53/53_0.m3u8
 - Goldmines — Backup — https://fta.ektv.in/live/53/53_0.m3u8
+- Goldmines (576p) — New Backups — https://trs1.aynaott.com/Goldmines/index.m3u8
 - Goldmines — Review — https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
 - Goldmines — Review — https://tvsen6.aynaott.com/hKrngve2/index.m3u8
 ### goldmines2.in@sd (3 streams)
@@ -603,12 +821,13 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Goldmines Bollywood — Backup — https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8
 - Goldmines Bollywood — Backup — https://fta.ektv.in/live/52/52_0.m3u8
 - Goldmines Bollywood — Review — https://tvsen6.aynaott.com/55xNrLdf/index.m3u8
-### goldminesmovies.in@sd (6 streams)
+### goldminesmovies.in@sd (7 streams)
 - Goldmines Movies — Indian Movies — https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8
 - Goldmines Movies — Backup — http://103.175.73.12:8080/live/51/51_0.m3u8
 - Goldmines Movies — Backup — https://cdn.pishow.tv/ott/live/1461/master.m3u8
 - Goldmines Movies — Backup — https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8
 - Goldmines Movies — Backup — https://fta.ektv.in/live/51/51_0.m3u8
+- Goldmines Movies (720p) — New Backups — http://103.213.31.109:90/GoldminesMovies/playlist.m3u8
 - Goldmines Movies — Review — https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8
 ### greatromance.uk (2 streams)
 - GREAT! Romance — International — https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8
@@ -645,6 +864,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Iqra Bangla — Religious — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8
 - Iqra Bangla — Backup — https://cd198.anystream.uk:9092/iqapp/iq53la/chunks.m3u8
 - Iqra Bangla — Review — https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8
+### isaiaruvi.in@sd (2 streams)
+- Isai Aruvi — Indian Music — https://segment.yuppcdn.net/140622/isaiaruvi/playlist.m3u8
+- Isai Aruvi (576p) — New Backups — http://ptuf.ridsys.in/riptv/live/KALAIGNAR_ISAI_ARUVI/index.m3u8
 ### islamictv.bd (3 streams)
 - Islamic TV — Religious — https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8
 - Islamic TV — Backup — http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8
@@ -706,6 +928,12 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Maasranga TV — Backup — https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8
 - Maasranga TV — Review — https://tvsen5.aynaott.com/maasrangatv/index.m3u8
 - Maasranga TV — Review — https://tvsen6.aynaott.com/maasrangatv/index.m3u8
+### maasrangatv.bd@sd (2 streams)
+- Maasranga TV (720p) — New Backups — http://tvsen5.aynascope.net/maasrangatv/index.m3u8
+- Maasranga TV (1080p) — New Backups — https://owrcovcrpy.gpcdn.net/bpk-tv/1722/output/index.m3u8
+### madanichannelbangla.bd@sd (2 streams)
+- Madani Channel Bangla — Religious — https://tvsen7.aynaott.com/MadaniTV/index.m3u8
+- Madani Channel Bangla (1080p) — New Backups — https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
 ### mahaamax.in (3 streams)
 - Mahaa Max — Indian Movies — https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8
 - Mahaa Max — Backup — https://cdn.pishow.tv/ott/live/1147/master.m3u8
@@ -720,17 +948,23 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Manoranjan Grand — Indian Entertainment — https://mumt06.tangotv.in/qYyB8fXVMANORANJANGRAND/index.m3u8
 - Manoranjan Grand — Backup — https://cdn.pishow.tv/ott/live/1011/master.m3u8
 - Manoranjan Grand — Backup — https://streams.tangotv.in/MANORANJANGRAND/ORIGIN/index.m3u8
-### manoranjanmovies.in@sd (2 streams)
+### manoranjanmovies.in@sd (3 streams)
 - Manoranjan Movies — Indian Movies — https://mumt04.tangotv.in/m18aqlK4MANORANJANMOVIES/index.m3u8
 - Manoranjan Movies — Backup — https://fta.ektv.in/live/47/47_0.m3u8
+- Manoranjan Movies (720p) — New Backups — http://103.213.31.109:90/ManoranjanMovies/playlist.m3u8
 ### manoranjanprime.in@sd (3 streams)
 - Manoranjan Prime — Indian Movies — https://cdn.pishow.tv/ott/live/1474/master.m3u8
 - Manoranjan Prime — Backup — http://103.175.73.12:8080/live/345/345_0.m3u8
 - Manoranjan Prime — Backup — https://mumt06.tangotv.in/qYyB8fXVMANORANJANPRIME/index.m3u8
-### manoranjantv.in@sd (3 streams)
+### manoranjantv.in@sd (4 streams)
 - Manoranjan TV — Indian Entertainment — https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
 - Manoranjan TV — Backup — https://fta.ektv.in/live/23/master.m3u8
 - Manoranjan TV — Backup — https://cdn.pishow.tv/ott/live/1013/master.m3u8
+- Manoranjan TV (720p) — New Backups — http://103.213.31.109:90/ManoranjanTv/playlist.m3u8
+### mastiii.in@sd (3 streams)
+- Mastiii — Indian Music — https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
+- Mastiii (576p) — New Backups — https://mumt02.tangotv.in/MASTIII/index.m3u8
+- Mastiii (1080p) — New Backups — https://sablive-ddpb.akamaized.net/mastii/playlist.m3u8
 ### matribhumitv.bd (3 streams)
 - Matribhumi TV — Bangladesh — https://live.playmax.live/matribhumi/index.m3u8
 - Matribhumi TV — Backup — http://live.playmax.live/matribhumi/index.m3u8
@@ -786,19 +1020,35 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### moviepunjab.in@sd (2 streams)
 - Movie Punjab — Indian Movies — https://samitaorigin.tangotv.in/MOVIEPUNJAB/SAMITAORIGIN/index.m3u8
 - Movie Punjab — Backup — https://mumt01.tangotv.in/O5aw8Zn3MOVIEPUNJAB/index.m3u8
+### moviesnow.in@hd (4 streams)
+- Movies Now HD (576p) — New Channels — http://27.124.71.27/Movies_Now/index.m3u8
+- Movies Now HD (1080p) — New Backups — http://103.135.253.32:8080/MOVIES-NOW/index.m3u8
+- Movies Now HD (1080p) — New Backups — http://103.151.60.162:2122/play/a02w/index.m3u8?hls
+- Movies Now HD (1080p) — New Backups — http://103.161.153.165:8000/play/mnh/index.m3u8
+### moviesnowplus.in@sd (3 streams)
+- Movies Now + (1080p) — New Backups — http://103.161.153.165:8000/play/a04o/index.m3u8
+- Movies Now + (1080p) — New Backups — http://116.90.120.151:8000/play/a0i4/index.m3u8
+- Movies Now + (1080p) — New Backups — http://149.71.34.166:8000/play/a05t/index.m3u8
 ### moviesphere.us (2 streams)
 - MovieSphere — International — https://mediapackage-ms-source.fullscreen.nz/index.m3u8
 - MovieSphere — Backup — https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
+### mtv.in@hd (2 streams)
+- MTV HD (1080p) — New Backups — http://149.71.34.166:8000/play/a00p/index.m3u8
+- MTV (India) HD (720p) — New Backups — http://51.75.127.199:3141/mtvhd/index.m3u8
+### mtv.in@sd (2 streams)
+- MTV India — Indian Entertainment — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
+- MTV (1080p) — New Backups — http://103.72.101.252:8080/live/248.m3u8
 ### musicbangla.bd@sd (3 streams)
 - Music Bangla — Bangladesh — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/tracks-v1a1/mono.m3u8
 - Music Bangla — Backup — http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8
 - Music Bangla — Backup — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8
-### musicindia.in@sd (5 streams)
+### musicindia.in@sd (6 streams)
 - Music India — Indian Music — https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8
 - Music India — Backup — http://103.175.73.12:8080/live/158/158_0.m3u8
 - Music India — Backup — https://cdn.pishow.tv/ott/live/226/master.m3u8
 - Music India — Backup — https://fta.ektv.in/live/158/master.m3u8
 - Music India — Backup — https://mumt05.tangotv.in/87NeALx2MUSICINDIA/index.m3u8
+- Music India (576p) [Geo-blocked] — New Backups — https://tvsen3.aynaott.com/Ydvf4ppw/index.m3u8
 ### mytv.bd (3 streams)
 - My TV — Bangladesh — http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/index.m3u8
 - My TV — Backup — https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
@@ -894,6 +1144,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### powerturkakustik.tr@sd (2 streams)
 - Power Türk Akustik — International — https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 - Power Türk Akustik — Backup — https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+### pravahpicture.in@hd (2 streams)
+- Pravah Picture HD (1080p) — New Channels — http://149.71.34.166:8000/play/a06f/index.m3u8
+- Pravah Picture HD (1080p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/starpravahpicturehd/master.m3u8
 ### probashitv.bd (2 streams)
 - Probashi TV — Bangladesh — http://158.69.24.53:8080/probashi_tv/index.m3u8
 - Probashi TV — Backup — http://158.69.24.53:8080/probashi_tv/tracks-v1a1/mono.m3u8
@@ -905,11 +1158,12 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - PTC Music — Backup — https://fta.ektv.in/live/181/master.m3u8
 - PTC Music — Backup — https://mumt04.tangotv.in/m18aqlK4PTCMUSIC/index.m3u8
 - PTC Music — Backup — https://cdn.pishow.tv/ott/live/1501/master.m3u8
-### ptcpunjabi.in@sd (4 streams)
+### ptcpunjabi.in@sd (5 streams)
 - PTC Punjabi — Indian Entertainment — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3e22a9c278db4e3eb779afd42e41b0a6/index.m3u8
 - PTC Punjabi — Backup — https://cdn.pishow.tv/ott/live/1604/master.m3u8
 - PTC Punjabi — Backup — https://mumt04.tangotv.in/m18aqlK4PTCPUNJABI/index.m3u8
 - PTC Punjabi — Backup — https://streams.tangotv.in/PTCPUNJABI/ORIGIN/index.m3u8
+- PTC Punjabi (720p) — New Backups — http://103.213.31.109:90/ActionCinema/playlist.m3u8
 ### ptcpunjabigold.in@sd (4 streams)
 - PTC Punjabi Gold — Indian Entertainment — https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/index.m3u8
 - PTC Punjabi Gold — Backup — https://fta.ektv.in/live/176/master.m3u8
@@ -925,10 +1179,11 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Public Movies — Indian Movies — https://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/index.m3u8
 - Public Movies — Backup — https://fta.ektv.in/live/239/master.m3u8
 - Public Movies — Backup — http://103.175.73.12:8080/live/239/master.m3u8
-### publicmusic.in@sd (3 streams)
+### publicmusic.in@sd (4 streams)
 - Public Music — Indian Music — https://mumt04.tangotv.in/m18aqlK4PUBLICMUSIC/index.m3u8
 - Public Music — Backup — https://cdn.pishow.tv/ott/live/441/master.m3u8
 - Public Music — Backup — https://fta.ektv.in/live/240/master.m3u8
+- Public Music (576p) — New Backups — https://mumbai-edge.smartplaytv.in/publicmusickannada/index.m3u8
 ### punjabihits.in (3 streams)
 - Punjabi Hits — Indian Music — https://stream.ottlive.co.in/punjabihits/index.m3u8
 - Punjabi Hits — Backup — https://legitpro.co.in/punjabihits/punjabihits/index.m3u8
@@ -962,6 +1217,10 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### rajmusixtelugu.in@sd (2 streams)
 - Raj Musix Telugu — Indian Music — https://cdn.pishow.tv/ott/live/1213/master.m3u8
 - Raj Musix Telugu — Backup — https://mumt07.tangotv.in/zHjX9OFlRAJMUSIXTELUGU/index.m3u8
+### rajtv.in@sd (3 streams)
+- Raj TV — Indian Entertainment — https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
+- Raj TV (576p) — New Backups — http://103.72.101.252:8080/live/707.m3u8
+- Raj TV (1080p) — New Backups — https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/b8640d6b-d131-4401-9451-944e1e65fe79/0.m3u8
 ### ramdhenu.in@sd (2 streams)
 - Ramdhenu — Indian Music — https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/mpegts
 - Ramdhenu — Backup — https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8
@@ -976,6 +1235,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### retromusictv.cz (2 streams)
 - Retro Music TV — International — https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
 - Retro Music TV — Backup — http://stream.mediawork.cz/retrotv//retrotvHQ1/playlist.m3u8
+### romedynow.in@sd (2 streams)
+- Romedy Now (576p) — New Channels — http://103.157.248.140:8000/play/a015/index.m3u8
+- Romedy Now (1080p) — New Backups — http://51.75.127.199:3141/romedynow/index.m3u8
 ### rongeentv.in@sd (6 streams)
 - Rongeen TV — Indian Bangla — https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
 - Rongeen TV — Backup — https://fta.ektv.in/live/202/master.m3u8
@@ -996,6 +1258,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - RTV — Review — https://tvsen6.aynaott.com/rtv/index.m3u8
 - RTV — Review — https://tvsen5.aynaott.com/ba47dHpDk3Se/index.m3u8
 - RTV — Review — https://tvsen5.aynaott.com/RtvHD/index.m3u8
+### rtv.bd@sd (2 streams)
+- RTV (480p) — New Backups — http://tvn3.chowdhury-shaheb.com/rtv/index.m3u8
+- RTV (720p) — New Backups — http://tvsen5.aynascope.net/RtvHD/index.m3u8
 ### rupasibangla.in@sd (4 streams)
 - Ruposhi Bangla — Indian Bangla — https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/index.m3u8
 - Ruposhi Bangla — Backup — http://103.175.73.12:8080/live/664/664_0.m3u8
@@ -1021,10 +1286,11 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Sangeet Bangla — Backup — https://cdn.pishow.tv/ott/live/1143/master.m3u8
 - Sangeet Bangla — Backup — https://fta.ektv.in/live/379/master.m3u8
 - Sangeet Bangla — Review — https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
-### sangeetbhojpuri.in@sd (3 streams)
+### sangeetbhojpuri.in@sd (4 streams)
 - Sangeet Bhojpuri — Indian Music — https://cdn.pishow.tv/ott/live/1293/master.m3u8
 - Sangeet Bhojpuri — Backup — https://fta.ektv.in/live/349/master.m3u8
 - Sangeet Bhojpuri — Backup — https://mumt01.tangotv.in/O5aw8Zn3SANGEETBHOJPURI/index.m3u8
+- Sangeet Bhojpuri (1080p) — New Backups — http://103.213.31.109:90/SangeetBhojpuri/playlist.m3u8
 ### sangeetmarathi.in@sd (3 streams)
 - Sangeet Marathi — Indian Music — https://cdn.pishow.tv/ott/live/1229/master.m3u8
 - Sangeet Marathi — Backup — https://fta.ektv.in/live/712/master.m3u8
@@ -1040,31 +1306,34 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### sharjahradioquran.ae (2 streams)
 - Sharjah Radio Quran — Religious — https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
 - Sharjah Radio Quran — Backup — http://66.45.232.131:9994/;stream.mp3
-### shemaroojosh.in@sd (4 streams)
+### shemaroojosh.in@sd (5 streams)
 - Shemaroo Josh — Indian Movies — https://cdn.pishow.tv/ott/live/337/master.m3u8
 - Shemaroo Josh — Backup — https://fta.ektv.in/live/21/master.m3u8
 - Shemaroo Josh — Backup — https://mumt04.tangotv.in/m18aqlK4SHEMAROOJOSH/index.m3u8
 - Shemaroo Josh — Backup — https://airtelapp.shemaroo.com/shemarooChumbakTV/smil:shemarooChumbakTVadp.smil/playlist.m3u8
+- Shemaroo Josh (720p) — New Backups — http://103.213.31.109:90/ChumbakTv/playlist.m3u8
 ### shemarootv.in@sd (5 streams)
 - Shemaroo TV — Indian Entertainment — https://cdn.pishow.tv/ott/live/230/master.m3u8
 - Shemaroo TV — Backup — https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8
 - Shemaroo TV — Backup — https://fta.ektv.in/live/274/master.m3u8
 - Shemaroo TV — Backup — https://mumt06.tangotv.in/qYyB8fXVSHEMAROOTV/index.m3u8
 - Shemaroo TV — Backup — https://streams.tangotv.in/SHEMAROOTV/ORIGIN/index.m3u8
-### shemarooumang.in@sd (4 streams)
+### shemarooumang.in@sd (5 streams)
 - Shemaroo Umang — Indian Entertainment — https://airtelapp.shemaroo.com/shemarooumang/smil:shemarooumangadp.smil/playlist.m3u8
 - Shemaroo Umang — Backup — https://fta.ektv.in/live/258/master.m3u8
 - Shemaroo Umang — Backup — https://mumt04.tangotv.in/m18aqlK4SHEMAROOUMANG/index.m3u8
 - Shemaroo Umang — Backup — https://streams.tangotv.in/SHEMAROOUMANG/ORIGIN/index.m3u8
+- Shemaroo Umang (720p) — New Backups — http://103.213.31.109:90/ShemarooUmang/playlist.m3u8
 ### shubhcinematv.in (5 streams)
 - Shubh Cinema TV — Indian Movies — https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8
 - Shubh Cinema TV — Backup — https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index_8.m3u8
 - Shubh Cinema TV — Backup — https://fta.ektv.in/live/49/49_0.m3u8
 - Shubh Cinema TV — Backup — https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8
 - Shubh Cinema TV — Backup — https://samitaorigin.tangotv.in/SHUBHCINEMA/SAMITAORIGIN/index.m3u8
-### sirikannada.in@sd (2 streams)
+### sirikannada.in@sd (3 streams)
 - Siri Kannada — Indian Entertainment — https://mumt03.tangotv.in/Dsly5z3HSIRIKANNADA/index.m3u8
 - Siri Kannada — Backup — https://samitaorigin.tangotv.in/SIRIKANNADA/SAMITAORIGIN/index.m3u8
+- Siri Kannada (576p) — New Backups — https://mumt02.tangotv.in/SIRIKANNADAALLTIME/index.m3u8
 ### somoynewstv.bd (3 streams)
 - Somoy TV — Bangladesh — https://rgkkw.live/live/[REDACTED]/[REDACTED]/422.ts
 - Somoy TV — Review — https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8
@@ -1072,51 +1341,154 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### sonarbangla.in@sd (2 streams)
 - Sonar Bangla — Indian Bangla — https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 - Sonar Bangla — Backup — https://mumt04.tangotv.in/m18aqlK4SONARBANGLA/index.m3u8
+### songdewtv.in@sd (2 streams)
+- Songdew TV — Indian Music — https://yuppnimrestreammum.akamaized.net/181224/smil:songdewtv.smil/playlist.m3u8?hdnts=[REDACTED]
+- Songdew TV (576p) — New Backups — http://103.72.101.252:8080/live/1411.m3u8
 ### sony_entertainmaint_hd (3 streams)
 - Sony Entertainment — Indian Entertainment — https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8
 - Sony Entertainment — Backup — http://38.96.178.205/SONYHD/index.m3u8
 - Sony Entertainment — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/144.ts
-### sonyaath.in@sd (2 streams)
+### sonyaath.in@sd (4 streams)
 - Sony Aath — Indian Bangla — https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
 - Sony Aath — Backup — https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
+- Sony Aath (576p) — New Backups — http://103.165.93.31:8095/sonyAath/index.m3u8
+- Sony Aath (1080p) — New Backups — http://27.124.71.27/Sony_Aath/index.m3u8
 ### sonykalhindi.us (2 streams)
 - Sony KAL — Indian Entertainment — https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 - Sony KAL — Backup — https://e77bef9b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2FfU29ueUtBTF9ITFM/playlist.m3u8
+### sonymax.in@hd (3 streams)
+- Sony Max HD (1080p) — New Backups — http://103.135.253.32:8080/Sony-Max-HD/index.m3u8
+- Sony Max HD (1080p) — New Backups — http://103.151.60.162:2122/play/a014/index.m3u8?hls
+- Sony Max HD (1080p) — New Backups — http://103.185.24.134:3001/SonyMAX/index.m3u8
 ### sonymax.in@sd (4 streams)
 - Sony Max — Indian Movies — https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 - Sony Max — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/151.ts
 - Sony Max — Backup — https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8
 - Sony Max — Backup — https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s.m3u8
+### sonymax1.in@sd (2 streams)
+- Sony Max 1 (720p) — New Channels — http://103.159.180.34:5001/live/3418.m3u8
+- Sony Max 1 — New Backups — http://27.116.22.53:5001/live/3418.m3u8
+### sonypal.in@sd (2 streams)
+- Sony Pal — Indian Entertainment — http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass
+- Sony Pal (576p) — New Backups — http://59.103.38.46:8000/play/a0ac/index.m3u8
 ### sonysportsten2.in@hd (2 streams)
 - Sony Sports Ten 2 — Sports — https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
 - Sony Sports Ten 2 — Backup — http://103.16.24.4:8083/6.m3u8
 ### southstation.in (2 streams)
 - South Station — Indian Movies — https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
 - South Station — Backup — https://jmp2.uk/stvp-IN3800008CX
-### spondon.in@sd (3 streams)
+### spondon.in@sd (4 streams)
 - Spondon — Indian Entertainment — https://mumt05.tangotv.in/87NeALx2SPONDON/index.m3u8
 - Spondon — Backup — https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8
 - Spondon — Backup — https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f13c5ec-ea4e-4a11-aebe-c03654daf4bd/index.m3u8
+- Spondon (1080p) — New Backups — https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8
 ### srk.bd (2 streams)
 - SRK — Bangladesh — https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 - SRK — Backup — https://srktv.net/srktvhls/cdnlive_srktv.m3u8
+### stargold.in@hd (4 streams)
+- Star Gold HD (1080p) — New Backups — http://103.135.253.32:8080/STAR-GOLD-HD/index.m3u8
+- Star Gold HD (1080p) — New Backups — http://103.185.24.134:3001/Star-Gold/index.m3u8
+- Star Gold HD (1080p) — New Backups — http://66.102.126.10:8000/play/a00f/index.m3u8
+- Star Gold HD (1080p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/stargoldhd/master.m3u8
+### stargold2.in@hd (2 streams)
+- Star Gold 2 HD (1080p) — New Channels — http://103.151.60.162:2122/play/a01v/index.m3u8?hls
+- Star Gold 2 HD (1080p) — New Backups — http://66.102.126.10:8000/play/a077/index.m3u8
+### stargold2.in@sd (2 streams)
+- Star Gold 2 (576p) — New Backups — http://51.75.127.199:3141/stargold2/index.m3u8
+- Star Gold 2 (576p) — New Backups — http://66.102.126.10:8000/play/a00g/index.m3u8
+### stargoldromance.in@sd (2 streams)
+- Star Gold Romance (576p) — New Channels — http://66.102.126.10:8000/play/a00r/index.m3u8
+- Star Gold Romance (576p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/stargoldromance/master.m3u8
 ### stargoldselect.in (2 streams)
 - Star Gold Select — Indian Movies — http://103.213.31.99/iptvlivestream/netSTARGOLDSELECTHD1500.stream/playlist.m3u8
 - Star Gold Select — Backup — https://livetv.shamon-cable.net:8443/StarGoldSelect/index.m3u8
-### starjalsha.in@hd (4 streams)
+### stargoldselect.in@hd (3 streams)
+- Star Gold Select HD (1080p) — New Backups — http://149.71.34.166:8000/play/a01d/index.m3u8
+- Star Gold Select HD (1080p) — New Backups — http://51.75.127.199:3141/stargoldselecthd/index.m3u8
+- Star Gold Select HD (1080p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/stargold2hd/master.m3u8
+### stargoldthrills.in@sd (2 streams)
+- Star Gold Thrills (576p) — New Channels — http://103.157.248.140:8000/play/a00b/index.m3u8
+- Star Gold Thrills (576p) — New Backups — http://116.90.120.149:8000/play/a0c0/index.m3u8
+### starjalsha.in@hd (8 streams)
 - Star Jalsha — Indian Bangla — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 - Star Jalsha — Backup — https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8
 - Star Jalsha — Backup — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/playlist.m3u8
 - Star Jalsha — Backup — https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
-### starmovies.in@hd (2 streams)
+- Star Jalsha HD (1080p) — New Backups — http://103.135.253.32:8080/STAR-JALSHA-HD/index.m3u8
+- Star Jalsha HD (720p) — New Backups — http://tvsen7.aynascope.net/sjhdbd/index.m3u8
+- Star Jalsha HD (1080p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/starjalshahd/master.m3u8
+- Star Jalsha HD (720p) — New Backups — https://tvsen4.aynaott.com/n64PH4YL/index.m3u8
+### starjalsha.in@sd (2 streams)
+- Star Jalsha (576p) — New Backups — http://103.151.60.162:2122/play/a00w/index.m3u8?hls
+- Star Jalsha (576p) — New Backups — http://51.75.127.199:3141/starjalsha/index.m3u8
+### starmaa.in@sd (2 streams)
+- Star Maa — Indian Entertainment — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628000.m3u8
+- Star Maa (576p) — New Backups — http://51.75.127.199:3141/starmaa/index.m3u8
+### starmaagold.in@sd (3 streams)
+- Star Maa Gold (576p) — New Channels — http://103.121.6.5:8000/play/a063/index.m3u8
+- Star Maa Gold (576p) — New Backups — http://51.75.127.199:3141/starmaagold/index.m3u8
+- Star Maa Gold (576p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/maagold/master.m3u8
+### starmaamovies.in@sd (2 streams)
+- Star Maa Movies — Indian Movies — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
+- Star Maa Movies (576p) — New Backups — http://51.75.127.199:3141/starmaamovies/index.m3u8
+### starmaamusic.in@sd (2 streams)
+- Star Maa Music (576p) — New Channels — http://51.75.127.199:3141/starmaamusic/index.m3u8
+- Star Maa Music (576p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/maamusic/master.m3u8
+### starmovies.in@hd (12 streams)
 - Star Movies — International — http://rgkkw.live/live/[REDACTED]/[REDACTED]/98842.ts
 - Star Movies — Backup — http://tv.cloudcdn.me:80/live.ts?channelId=198&uid=4166&deviceMac=00%3A1A%3A79%3AF3%3A9F%3AF5
+- Star Movies (India) HD (1080p) — New Backups — http://103.135.253.32:8080/STAR-MOVIES/index.m3u8
+- Star Movies (India) HD (1080p) — New Backups — http://103.151.60.162:2122/play/a02k/index.m3u8?hls
+- Star Movies HD (1080p) — New Backups — http://103.157.248.140:8000/play/a01t/index.m3u8
+- Star Movies (India) HD (1080p) — New Backups — http://103.185.24.134:3001/Star-Movies/index.m3u8
+- Star Movies (India) HD (1080p) — New Backups — http://116.90.120.149:8000/play/a13a/index.m3u8
+- Star Movies HD (1080p) — New Backups — http://149.71.34.166:8000/play/a01f/index.m3u8
+- Star Movies (India) HD (1080p) — New Backups — http://51.75.127.199:3141/starmovieshd/index.m3u8
+- Star Movies HD (1080p) — New Backups — http://66.102.126.10:8000/play/a021/index.m3u8
+- Star Movies HD (1080p) — New Backups — http://ptuf.ridsys.in/riptv/live/STAR_MOVIES_HD/index.m3u8
+- Star Movies HD (1080p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/starmovieshd/master.m3u8
+### starmoviesselect.in@hd (6 streams)
+- Star Movies Select — Indian Movies — https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
+- Star Movies Select HD (1080p) — New Backups — http://103.151.60.162:2122/play/a02l/index.m3u8?hls
+- Star Movies Select HD (1080p) — New Backups — http://149.71.34.166:8000/play/a01g/index.m3u8
+- Star Movies Select HD (1080p) — New Backups — http://51.75.127.199:3141/starmoviesselecthd/index.m3u8
+- Star Movies Select HD (1080p) — New Backups — http://66.102.126.10:8000/play/a020/index.m3u8
+- Star Movies Select HD (1080p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/starmoviesselecthd/master.m3u8
+### starnews.bd@sd (2 streams)
+- Star News (1080p) — New Channels — http://103.135.253.32:8080/Star-News/index.m3u8
+- Star News (1080p) — New Backups — https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8
 ### starplus.in (2 streams)
 - Star Plus — Indian Entertainment — https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
 - Star Plus — Backup — http://38.96.178.205/STARPLUS/index.m3u8
-### suriyantv.in@sd (2 streams)
+### starplus.in@hd (4 streams)
+- StarPlus HD (1080p) — New Backups — http://149.71.34.166:8000/play/a01h/index.m3u8
+- StarPlus HD (1080i) — New Backups — http://202.70.146.135:8000/play/a009/index.m3u8
+- StarPlus (India) HD (1080p) — New Backups — http://66.102.126.10:8000/play/a008/index.m3u8
+- StarPlus HD (1080p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/starplushd/master.m3u8
+### starpravah.in@hd (2 streams)
+- Star Pravah — Indian Entertainment — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8
+- Star Pravah HD (1080p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/starpravahhd/master.m3u8
+### starsuvarna.in@sd (2 streams)
+- Star Suvarna (576p) — New Channels — http://51.75.127.199:3141/starsuvarna/index.m3u8
+- Star Suvarna (576p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/suvarna/master.m3u8
+### starutsav.in@sd (3 streams)
+- Star Utsav — Indian Entertainment — http://163.61.226.31:9981/stream/channelid/894286890?profile=pass
+- Star Utsav (576p) — New Backups — http://149.71.34.166:8000/play/a04y/index.m3u8
+- Star Utsav (576p) — New Backups — http://51.75.127.199:3141/starutsav/index.m3u8
+### starutsavmovies.in@sd (3 streams)
+- Star Utsav Movies (576p) — New Backups — http://149.71.34.166:8000/play/a059/index.m3u8
+- Star Utsav Movies (576p) — New Backups — http://51.75.127.199:3141/starutsavmovies/index.m3u8
+- Star Utsav Movies (576p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/starutsavmovies/master.m3u8
+### starvijay.in@hd (2 streams)
+- Star Vijay HD (1080p) — New Backups — http://149.71.34.166:8000/play/a06i/index.m3u8
+- Star Vijay HD (1080p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/starvijayhd/master.m3u8
+### suntv.in@hd (2 streams)
+- Sun TV HD (1080p) — New Channels — http://103.151.60.162:2122/play/a02a/index.m3u8?hls
+- Sun TV HD (1080p) — New Backups — https://d2px1d6ssc60fw.cloudfront.net/SunTV/SunTV-HDR10-IN-index.m3u8
+### suriyantv.in@sd (3 streams)
 - Suriyan TV — Indian Entertainment — https://stream.ottlive.co.in/suriyantvtamil/index.m3u8
 - Suriyan TV — Backup — https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8
+- Suriyan TV (576p) — New Backups — https://stream.sscloud7.com/live/suriyantv/index.m3u8
 ### tabbarhits.in (3 streams)
 - Tabbar Hits — Indian Music — https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/index.m3u8
 - Tabbar Hits — Backup — https://livingindiaottlive.akamaized.net/tabbarhits/index.m3u8
@@ -1134,6 +1506,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### thalaatv.in@hd (2 streams)
 - Thalaa TV — Indian Movies — https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2069c593-3c07-4d62-9d44-746be5c3a5d6/manifest.m3u8
 - Thalaa TV — Backup — https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8
+### thanthione.in@sd (2 streams)
+- Thanthi One (576p) — New Backups — https://mumbai-edge.smartplaytv.in/thanthione/index.m3u8
+- Thanthi One (576p) — New Backups — https://mumt02.tangotv.in/THANTHIONE/index.m3u8
 ### themovieclub.in@hd (2 streams)
 - The Movie Club — Indian Movies — https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
 - The Movie Club — Backup — https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
@@ -1180,6 +1555,9 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### visionbeats.in@sd (2 streams)
 - Vision Beats — Indian Music — http://a-edge.bliscdn.com/Visionbeats/index.m3u8
 - Vision Beats — Backup — http://a-edge.bliscdn.com/Visionbeats/tracks-v1a1/mono.m3u8
+### vissatv.in@sd (2 streams)
+- Vissa TV — Indian Entertainment — https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8
+- Vissa TV (576p) — New Backups — https://mumt02.tangotv.in/VISSATV/index.m3u8
 ### wildearth.za (2 streams)
 - WildEarth — Documentaries — https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 - WildEarth — Backup — https://wildearth-plex.amagi.tv/master.m3u8
@@ -1192,17 +1570,75 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Zee Action — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/967.ts
 - Zee Action — Backup — https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w.m3u8
 - Zee Action — Backup — http://103.175.73.12:8080/live/270/master.m3u8
+### zeeaction.in@sd (2 streams)
+- Zee Action (576p) — New Backups — http://103.175.73.12:8080/live/270/270_0.m3u8
+- Zee Action (576p) — New Backups — http://103.72.101.252:8080/live/488.m3u8
 ### zeeanmol.in (2 streams)
 - Zee Anmol — Indian Entertainment — https://drk6xq0vhn.gpcdn.net/hls/zee_anmol_h8tq4lm2rv6wz1p.m3u8
 - Zee Anmol — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/203.ts
-### zeebangla.in@hd (4 streams)
+### zeebangla.in@hd (9 streams)
 - Zee Bangla HD — Indian Bangla — https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8
 - Zee Bangla — Backup — http://rgkkw.live:80/live/[REDACTED]/[REDACTED]/98881.ts
 - Zee Bangla — Backup — https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_a5dz1rb8wt4mk7p.m3u8
+- Zee Bangla HD (1080p) — New Backups — http://103.151.60.162:2122/play/a02p/index.m3u8?hls
+- Zee Bangla HD (1080p) — New Backups — http://103.165.93.31:8095/zeeBangla/index.m3u8
+- Zee Bangla HD (720p) — New Backups — http://217.20.112.199:8080/maamovies/index.m3u8
+- Zee Bangla HD (1080p) — New Backups — http://51.75.127.199:3141/zeebanglahd/index.m3u8
+- Zee Bangla HD (720p) — New Backups — https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
 - Zee Bangla — Review — https://tvsen6.aynaott.com/ZeeBangla/index.m3u8
-### zeetv.in@sd (2 streams)
+### zeebangla.in@sd (3 streams)
+- Zee Bangla — Indian Bangla — http://103.16.24.4:8083/12.m3u8
+- Zee Bangla (576p) — New Backups — http://103.151.60.162:2122/play/a011/index.m3u8?hls
+- Zee Bangla (1080p) — New Backups — https://playyonogames.in/z5/stream.m3u8?id=0-9-zeebangla
+### zeebanglasonar.in@sd (3 streams)
+- Zee Bangla Sonar (576p) — New Channels — http://103.135.253.32:8080/ZEE-BANGLA-CINEMA/index.m3u8
+- Zee Bangla Sonar (576p) — New Backups — http://103.185.24.134:3001/ZEE-BANGLA-CINEMA/index.m3u8
+- Zee Bangla Sonar (576p) — New Backups — https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/ColorsHD.m3u8
+### zeebiskope.in@sd (2 streams)
+- Zee Biskope (576p) — New Channels — http://103.175.73.12:8080/live/347/master.m3u8
+- Zee Biskope (576p) — New Backups — http://103.154.3.101:5001/live/559.m3u8
+### zeebollywood.in@sd (2 streams)
+- Zee Bollywood (576p) — New Channels — http://149.71.34.166:8000/play/a01q/index.m3u8
+- Zee Bollywood (580p) — New Backups — https://s3.itcnbd.live/channel/a5979fd53c01d1b2.m3u8
+### zeecinema.in (2 streams)
+- Zee Cinema HD (1) — New Backups — http://z5amshls.akamaized.net/zcinemahd/tracks-v1a1/index.m3u8
+- Zee Cinema HD (2) — New Backups — https://y5w8j4a9.ssl.hwcdn.net/zcinemahd/index.m3u8
+### zeecinema.in@hd (4 streams)
+- Zee Cinema — Indian Movies — https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
+- Zee Cinema HD (1080p) — New Backups — http://103.135.253.32:8080/ZEE-CINEMA/index.m3u8
+- Zee Cinema HD (1080p) — New Backups — http://103.151.60.162:2122/play/a024/index.m3u8?hls
+- Zee Cinema HD (1080p) — New Backups — http://103.72.101.252:8080/live/165.m3u8
+### zeecinema.in@sd (2 streams)
+- Zee Cinema (576p) — New Backups — https://d1g8wgjurz8via.cloudfront.net/bpk-tv/NGCHD/default/NGCHD.m3u8
+- Zee Cinema (720p) — New Backups — https://trs1.aynaott.com/ZeeCinemaHD/index.m3u8
+### zeecinemalu.in@sd (2 streams)
+- Zee Cinemalu (576p) — New Channels — http://103.72.101.252:8080/live/413.m3u8
+- Zee Cinemalu (1080p) — New Backups — https://playyonogames.in/z5/stream.m3u8?id=0-9-zeecinemalu
+### zeemarathi.in@hd (3 streams)
+- Zee Marathi — Indian Entertainment — https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeMarathiHD.m3u8
+- Zee Marathi HD (1080p) — New Backups — http://103.72.101.252:8080/live/1360.m3u8
+- Zee Marathi HD (1080p) — New Backups — http://51.75.127.199:3141/zeemarathihd/index.m3u8
+### zeepower.in@hd (2 streams)
+- Zee Power HD (1080p) — New Channels — http://116.90.120.149:8000/play/a11p/index.m3u8
+- Zee Power HD (1080p) — New Backups — http://51.75.127.199:3141/zeepowerhd/index.m3u8
+### zeetalkies.in@hd (2 streams)
+- Zee Talkies HD (1080p) — New Channels — http://103.72.101.252:8080/live/1358.m3u8
+- Zee Talkies HD (1080p) — New Backups — http://51.75.127.199:3141/zeetalkieshd/index.m3u8
+### zeetamil.in@hd (2 streams)
+- Zee Tamil HD (720p) — New Channels — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8
+- Zee Tamil HD (1080p) — New Backups — https://d2o8pibksxtln6.cloudfront.net/live/media/Zee_Tamil_HD/hls/Zee_Tamil_HD.m3u8
+### zeetelugu.in@hd (3 streams)
+- Zee Telugu HD (720p) — New Channels — https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ZEETELUGUHD.m3u8
+- Zee Telugu HD (1080p) — New Backups — http://51.75.127.199:3141/zeeteluguhd/index.m3u8
+- Zee Telugu HD (576p) — New Backups — https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8
+### zeetv.in@sd (4 streams)
 - Zee TV — Indian Entertainment — https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
+- Zee TV (576p) — New Backups — http://103.151.60.162:2122/play/a01u/index.m3u8?hls
+- Zee TV (576p) — New Backups — http://51.75.127.199:3141/zeetv/index.m3u8
 - Zee TV — Review — http://41.205.93.154/ZEE-TV/index.m3u8
+### zing.in@sd (2 streams)
+- Zing — Indian Music — https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m.m3u8
+- Zing! (576p) — New Backups — http://103.72.101.252:8080/live/585.m3u8
 ### zoom.in (5 streams)
 - Zoom — Indian Music — https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
 - Zoom — Backup — http://138.121.15.230:9002/ZOOM/index.m3u8
@@ -1368,8 +1804,420 @@ None.
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
-None.
-- missing: **0**
+- **77.Discovery Kids** []
+- **ANN News** []
+- **ARY News** [31]
+- **BTV HD** [btv.bd]
+- **BTV World (1080p)** [btvworld.bd@sd]
+- **BuddyStar HD** [46]
+- **Cineedge HD** [28]
+- **Crazy Ex** [34]
+- **Crimes** [48]
+- **Delicious** [42]
+- **Ekattor HD** [6]
+- **Fighters** [53]
+- **Flash Guys HD** [40]
+- **Funny Junior HD** [47]
+- **Intelligence** [50]
+- **Joy** [45]
+- **Kids Stars** [56]
+- **Lucky Family** [55]
+- **Luxell HD** [43]
+- **Nikki** [44]
+- **Originals** [27]
+- **Party Universe** [41]
+- **Rupashi Bangla TV (720p)** [rupashibanglatv.bd@sd]
+- **Screem** [38]
+- **Sports Legends** [39]
+- **Sports Range** [51]
+- **Star News (1080p)** [starnews.bd@sd]
+- **Superrix HD** [33]
+- **Thunder** [52]
+- **True Stories** [49]
+- **Uniques HD** [30]
+- **7X Music (576p)** [7xmusic.in@sd]
+- **Aaj Entertainment (1080p)** [aajentertainment.pk@sd]
+- **Abzy Dhakad (480p)** [abzydhakad.in@sd]
+- **ARY Musik (1080p)** [arymusik.pk@sd]
+- **Bflix Movies (576p)** [bflixmovies.in@sd]
+- **Box Cinema (1080p)** [boxcinema.in@sd]
+- **Brio TV (576p)** [briotv.in@sd]
+- **BS Film (576p)** [bsfilm.pk@sd]
+- **CC NET (1080p)** [ccnet.in@sd]
+- **Cine Jomjomat (1080p)** [cinejomjomat.in@sd]
+- **Colors Gujarati Cinema (360p)** [colorsgujaraticinema.in@sd]
+- **Colors Kannada Cinema (576p)** [colorskannadacinema.in@sd]
+- **Disney International HD** [disneyinternationalhd.in]
+- **EET TV (1080p) [Not 24/7]** [eettv.in@sd]
+- **Enterr 10 Rangeela (1080p)** [enterr10rangeela.in@sd]
+- **Epic Parivar (576p)** [epicparivar.in@sd]
+- **Express Entertainment (1080p)** [expressentertainment.pk@sd]
+- **Filamchi Bhojpuri (1080p)** [filamchibhojpuri.in@sd]
+- **Filmax (576p)** [filmax.pk@sd]
+- **Filmazia (576p)** [filmazia.pk@sd]
+- **&flix HD (1080p)** [andflix.in@hd]
+- **Flowers TV (576p)** [flowerstv.in@sd]
+- **Geo Kahani (576p)** [geokahani.pk@sd]
+- **Hare Krsna Music (1080p)** [harekrsnamusic.in@sd]
+- **Janapriyam TV (480p)** [janapriyamtv.in@sd]
+- **Jaya Max (576p)** [jayamax.in@sd]
+- **Jaya TV (1080p)** [jayatv.in@hd]
+- **J Movie (576p)** [jmovie.in@sd]
+- **Mango Mobile TV (1080p)** [mangomobiletv.in@hd]
+- **Max Movies (1080p)** [maxmovies.in@hd]
+- **Max Music (1080p)** [maxmusic.in@hd]
+- **MNX HD (1080p)** [mnx.in@hd]
+- **Movies Now + (1080p)** [moviesnowplus.in@hd]
+- **Nakshatra Digital TV (576p)** [nakshatradigitaltv.in@sd]
+- **Nepal 1 (396p)** []
+- **Nijam TV KB** [nijamtv.in]
+- **N Vision (1080p)** [nvision.in@sd]
+- **One TV (720p)** [onetv.in]
+- **Pashto 1 (1080p)** [pashto1.pk@sd]
+- **Periyar Vision (1080p)** [periyarvision.in@sd]
+- **&pictures HD (1080p)** [andpictures.in@hd]
+- **Play Entertainment (576p)** [playentertainment.pk@sd]
+- **Powran Media (720p) [Not 24/7]** [powranmedia.in@sd]
+- **Pravah Picture HD (1080p)** [pravahpicture.in@hd]
+- **&prive HD (1080p)** [andprivehd.in@sd]
+- **Romedy Now (576p)** [romedynow.in@sd]
+- **RS Bharat (576p)** [rsbharat.in@sd]
+- **SAB TV (1080p)** [sabtv.pk@sd]
+- **Shemaroo Filmi Gaane ᶠᴴᴰ** [shemaroofilmigaane.in]
+- **Sidharth Gold (576p)** [sidharthgold.in@sd]
+- **Sidharth TV (576p)** [sidharthtv.in@sd]
+- **Sony Entertainment Television (576p)** [sonyentertainmenttelevision.in@sd]
+- **Sony Max 1 (720p)** [sonymax1.in@sd]
+- **Star Gold 2 HD (1080p)** [stargold2.in@hd]
+- **Star Gold Romance (576p)** [stargoldromance.in@sd]
+- **Star Gold Thrills (576p)** [stargoldthrills.in@sd]
+- **Star Kiran (576p)** [starkiran.in@sd]
+- **Star Maa Gold (576p)** [starmaagold.in@sd]
+- **Star Maa Music (576p)** [starmaamusic.in@sd]
+- **Star Suvarna (576p)** [starsuvarna.in@sd]
+- **Star Suvarna Plus (576p)** [starsuvarnaplus.in@sd]
+- **Steelbird Music** [(no tvg-id)]
+- **Sun TV HD (1080p)** [suntv.in@hd]
+- **Surya TV (1080p)** [suryatv.in@sd]
+- **Thanima (1080p)** [thanima.in@sd]
+- **Vijay Takkar (576p)** [vijaytakkar.in@sd]
+- **&xplor HD (1080p)** [andxplorhd.in@hd]
+- **YET Max (720p)** [yetmax.in@hd]
+- **YET TV (720p)** [yettv.in@hd]
+- **Zee Bangla Sonar (576p)** [zeebanglasonar.in@sd]
+- **Zee Bollymovies (1080p) [Geo-blocked]** [zeebollymovies.in@sd]
+- **Zee Bollywood (576p)** [zeebollywood.in@sd]
+- **Zee Cine Classic ᶠᴴᴰ** [zeecineclassic.in]
+- **Zee Cinemalu (576p)** [zeecinemalu.in@sd]
+- **Zee Comedy Nation ᶠᴴᴰ** [zeecomedynation.in]
+- **Zee Dil Se (1080p)** [zeedilse.in@hd]
+- **Zee Horror Nights (1080p)** [zeehorrornights.in@hd]
+- **Zee Keralam HD (1080p)** [zeekeralam.in@hd]
+- **Zee Power HD (1080p)** [zeepower.in@hd]
+- **Zee Punjabi (576p)** [zeepunjabi.in@sd]
+- **Zee Sarthak (576p)** [zeesarthak.in@sd]
+- **Zee South Flix (1080p)** [zeesouthflix.in@hd]
+- **Zee Talkies HD (1080p)** [zeetalkies.in@hd]
+- **Zee Yuva (576p)** [zeeyuva.in@sd]
+- **Abzy Movies (480p)** [abzymovies.in@sd]
+- **Colors Bangla Cinema** []
+- **Movies Now HD (576p)** [moviesnow.in@hd]
+- **Zee Biskope (576p)** [zeebiskope.in@sd]
+- **Zee Tamil HD (720p)** [zeetamil.in@hd]
+- **Zee Telugu HD (720p)** [zeetelugu.in@hd]
+- **Abzy Movies (504p)** [abzymovies.in@sd]
+- **Colors Bangla Cinema (576p)** [colorsbanglacinema.in@sd]
+- **Movies Now HD (1080p)** [moviesnow.in@hd]
+- **Zee Biskope (576p)** [zeebiskope.in@sd]
+- **Zee Tamil HD (1080p)** [zeetamil.in@hd]
+- **Zee Telugu HD (1080p)** [zeetelugu.in@hd]
+- **Al Jazeera** [12]
+- **Amar Bangla** []
+- **Ananda TV (480p)** [anandatv.bd@sd]
+- **Asian TV (720p)** [asiantv.bd]
+- **ATN Bangla (720p)** [atnbangla.bd@sd]
+- **BTV** [14]
+- **BTV National (1080p)** [btvnational.bd@sd]
+- **Channel 9 (1080p)** [channel9.bd@sd]
+- **Channel I (1080p)** [channeli.bd@sd]
+- **DBC News (480p)** [dbcnews.bd@sd]
+- **DBC News (1080p)** [dbcnews.bd@sd]
+- **Deepto TV (1080p)** [deeptotv.bd@sd]
+- **Duronto TV (720p)** [durontotv.bd@sd]
+- **Duronto TV (720p)** [durontotv.bd@sd]
+- **Ekattor TV (1080p)** [ekattortv.bd@sd]
+- **Ekhon TV (1080p)** [ekhontv.bd@sd]
+- **Independent TV** [5]
+- **Jamuna TV** [3]
+- **Maasranga TV (720p)** [maasrangatv.bd@sd]
+- **Maasranga TV (1080p)** [maasrangatv.bd@sd]
+- **Madani Channel Bangla (1080p)** [madanichannelbangla.bd@sd]
+- **MY TV** [deshitv.bd]
+- **News 21 Bangla** []
+- **News 24 HD** [8]
+- **NTV Europe (576p)** [ntveurope.bd@sd]
+- **RTV (480p)** [rtv.bd@sd]
+- **RTV (720p)** [rtv.bd@sd]
+- **Sangsad TV** [sangsadtv.bd@sd]
+- **SATV HD** [18]
+- **Somoy News TV (1080p)** [somoynewstv.bd@sd]
+- **Star News (1080p)** [starnews.bd@sd]
+- **7X Music (360p)** [7xmusic.in@sd]
+- **9x Jalwa (2)** [9xjalwa.in]
+- **9X Jalwa HD** []
+- **9x Jalwa (1)** [9xjalwa.in]
+- **9X Jhakaas (1080p)** [9xjhakaas.in@sd]
+- **9X Jhakaas (1080p)** [9xjhakaas.in@sd]
+- **9xM (1)** [9xm.in]
+- **9XM** []
+- **9X Tashan (1080p)** [9xtashan.in@sd]
+- **9X Tashan (1080p)** [9xtashan.in@sd]
+- **9x Tashan** [9xtashan.in]
+- **Aakaash Aath (576p)** [aakaashaath.in@sd]
+- **All Time Movies (576p)** [alltimemovies.in@sd]
+- **Anmol Cinema (576p)** [anmolcinema.in@sd]
+- **Asianet (576p)** [asianet.in@sd]
+- **Asianet HD (1080p)** [asianet.in@hd]
+- **Asianet Movies HD (1080p)** [asianetmovies.in@hd]
+- **Asianet Movies (576p)** [asianetmovies.in@sd]
+- **Asianet Movies HD (1080p)** [asianetmovies.in@hd]
+- **B4U Bhojpuri (1080p)** [b4ubhojpuri.in@sd]
+- **B4U Kadak (1080p)** [b4ukadak.in@sd]
+- **B4U Kadak (1080p)** [b4ukadak.in@sd]
+- **B4U Kadak (1080p) [Not 24/7]** [b4ukadak.in@sd]
+- **B4U Movies (1080p)** [b4umovies.in@india]
+- **B4U Movies (720p)** [b4umovies.in@india]
+- **B4U Movies (1080p) [Geo-blocked]** [b4umovies.in@india]
+- **B4U Movies (1080p)** [b4umovies.in@india]
+- **B4U Movies (1080p)** [b4umovies.in@india]
+- **B4U Movies India (1080p)** [b4umovies.in@india]
+- **B4U Music (576p)** [b4umusic.in@india]
+- **B4U Music (576p)** [b4umusic.in@india]
+- **B4U Music (1080p)** [b4umusic.in@india]
+- **B4U Music (1080p)** [b4umusic.in@india]
+- **B4U Music (1080p)** [b4umusic.in@india]
+- **B4U Music (576p)** [b4umusic.in@india]
+- **Balle Balle (1080p)** [balleballe.in@sd]
+- **Bhojpuri Cinema (720p)** [bhojpuricinema.in@sd]
+- **Bhojpuri Cinema (576p)** [bhojpuricinema.in@sd]
+- **Big Magic (576p)** [bigmagic.in@sd]
+- **Bol Entertainment (1080p)** [bolentertainment.pk@sd]
+- **BS Film (576p)** [bsfilm.pk@sd]
+- **Colors HD (1080p)** [colors.in@hd]
+- **Colors HD (1080p)** [colors.in@hd]
+- **Colors (576p)** [colors.in@sd]
+- **Colors HD (1080p)** [colors.in@hd]
+- **Colors (576p)** [colors.in@sd]
+- **Colors HD** [colors.in@hd]
+- **Colors HD (1080p)** [colors.in@hd]
+- **Colors Bangla HD (1080p)** [colorsbangla.in@hd]
+- **Colors Bangla HD (1080p)** [colorsbangla.in@hd]
+- **Colors Bangla (576p)** [colorsbangla.in@sd]
+- **Colors Bangla HD (1080p)** [colorsbangla.in@hd]
+- **Colors Bangla (576p)** [colorsbangla.in@sd]
+- **Colors Bangla Cinema (576p)** [colorsbanglacinema.in@sd]
+- **Colors Bangla Cinema (576p)** [colorsbanglacinema.in@sd]
+- **Colors Bangla Cinema (576p)** [colorsbanglacinema.in@sd]
+- **Colors Cineplex HD (1080p)** [colorscineplex.in@hd]
+- **Colors Cineplex HD (1080p)** [colorscineplex.in@hd]
+- **Colors Cineplex HD (1080p)** [colorscineplex.in@hd]
+- **Colors Cineplex HD (1080p)** [colorscineplex.in@hd]
+- **Colors Cineplex HD (1080p)** [colorscineplex.in@hd]
+- **Colors Cineplex (1080p)** [colorscineplex.in@sd]
+- **Colors Cineplex Bollywood (576p)** [colorscineplexbollywood.in@sd]
+- **Colors Cineplex Bollywood (576p)** [colorscineplexbollywood.in@sd]
+- **Colors Cineplex Bollywood (576p)** [colorscineplexbollywood.in@sd]
+- **Colors Cineplex Bollywood (576p)** [colorscineplexbollywood.in@sd]
+- **Colors Cineplex Superhits (576p)** [colorscineplexsuperhits.in@sd]
+- **Colors Cineplex Superhits (576p)** [colorscineplexsuperhits.in@sd]
+- **Colors Cineplex Superhits (576p)** [colorscineplexsuperhits.in@sd]
+- **Colors Gujarati (1080p)** [colorsgujarati.in@sd]
+- **Colors Gujarati Cinema (576p)** [colorsgujaraticinema.in@sd]
+- **Colors Infinity HD (1080p)** [colorsinfinity.in@hd]
+- **Colors Infinity HD (1080p)** [colorsinfinity.in@hd]
+- **Colors Infinity HD (1080p)** [colorsinfinity.in@hd]
+- **Colors Infinity (576p)** [colorsinfinity.in@sd]
+- **Colors Infinity HD (1080p)** [colorsinfinity.in@hd]
+- **Colors Kannada (576p)** [colorskannada.in@sd]
+- **Colors Kannada HD (1080p)** [colorskannada.in@hd]
+- **Colors Kannada (576p)** [colorskannada.in@sd]
+- **Colors Kannada Cinema (576p)** [colorskannadacinema.in@sd]
+- **Colors Marathi (576p)** [colorsmarathi.in@sd]
+- **Colors Marathi HD (1080p)** [colorsmarathi.in@hd]
+- **Colors Marathi (576p)** [colorsmarathi.in@sd]
+- **Colors Super (1080p)** [colorssuper.in@sd]
+- **Colors Tamil HD (1080p)** [colorstamil.in@hd]
+- **Colors Tamil (576p)** [colorstamil.in@sd]
+- **Dangal 2 (720p)** [dangal2.in@sd]
+- **DD Malayalam (576p)** [ddmalayalam.in@sd]
+- **Deewana HD (540p)** [deewanahd.in@sd]
+- **E 24** [e24.in]
+- **E 24 (576p)** [e24.in@sd]
+- **Epic Bhojpuri (576p)** [epicbhojpuri.in@sd]
+- **Epic Music (720p)** [epicmusic.in@sd]
+- **Epic Music (576p)** [epicmusic.in@sd]
+- **Epic TV Digital (1080p)** [epictv.in@digital]
+- **ETV Cinema HD (1080p)** [etvcinema.in@hd]
+- **ETV Cinema HD (1080p)** [etvcinema.in@hd]
+- **ETV Plus HD (1080p)** [etvplus.in@hd]
+- **ETV Telugu HD (1080p)** [etvtelugu.in@hd]
+- **&flix (1080p)** [andflix.in@sd]
+- **Goldmines (576p)** [goldmines.in@sd]
+- **Goldmines Movies (720p)** [goldminesmovies.in@sd]
+- **Isai Aruvi** [kalaignarisaiaruvi.in]
+- **Isai Aruvi (576p)** [isaiaruvi.in@sd]
+- **Mahaa Max (1080p)** [mahaamax.in@sd]
+- **Manoranjan Movies (720p)** [manoranjanmovies.in@sd]
+- **Manoranjan TV (720p)** [manoranjantv.in@sd]
+- **Mastiii (576p)** [mastiii.in@sd]
+- **Mastiii (1080p)** [mastiii.in@sd]
+- **Mazhavil Manorama HD (1080p)** [mazhavilmanorama.in@hd]
+- **MNX (576p)** [mnx.in@sd]
+- **Movies Now HD (1080p)** [moviesnow.in@hd]
+- **Movies Now + (1080p)** [moviesnowplus.in@sd]
+- **Movies Now HD (1080p)** [moviesnow.in@hd]
+- **Movies Now + (1080p)** [moviesnowplus.in@sd]
+- **Movies Now + (1080p)** [moviesnowplus.in@sd]
+- **MTV (1080p)** [mtv.in@sd]
+- **MTV HD (1080p)** [mtv.in@hd]
+- **MTV (India) HD (720p)** [mtv.in@hd]
+- **Music India (576p) [Geo-blocked]** [musicindia.in@sd]
+- **&pictures HD (1080p)** [andpictures.in@hd]
+- **&pictures (1080p)** [andpictures.in@sd]
+- **&pictures (720p)** [andpictures.in@sd]
+- **Pravah Picture HD (1080p)** [pravahpicture.in@hd]
+- **PTC Punjabi (720p)** [ptcpunjabi.in@sd]
+- **Public Music (576p)** [publicmusic.in@sd]
+- **Raj TV (576p)** [rajtv.in@sd]
+- **Raj TV (1080p)** [rajtv.in@sd]
+- **Romedy Now (1080p)** [romedynow.in@sd]
+- **Sangeet Bhojpuri (1080p)** [sangeetbhojpuri.in@sd]
+- **Sangeet Bhojpuri** [sangeetbhojpuri.in]
+- **Shemaroo Josh (720p)** [shemaroojosh.in@sd]
+- **Shemaroo Umang (720p)** [shemarooumang.in@sd]
+- **Siri Kannada (576p)** [sirikannada.in@sd]
+- **Songdew TV (576p)** [songdewtv.in@sd]
+- **Sony Aath (576p)** [sonyaath.in@sd]
+- **Sony Aath (1080p)** [sonyaath.in@sd]
+- **Sony Max HD (1080p)** [sonymax.in@hd]
+- **Sony Max HD (1080p)** [sonymax.in@hd]
+- **Sony Max HD (1080p)** [sonymax.in@hd]
+- **Sony Max 1** [sonymax1.in@sd]
+- **Sony Max 2 (576p)** [sonymax2.in@sd]
+- **Sony Pal (576p)** [sonypal.in@sd]
+- **Sony Pix HD (1080p)** [sonypix.in@hd]
+- **Sony SAB (576p)** [sonysab.in@sd]
+- **Sony SAB HD (1080p)** [sonysab.in@hd]
+- **Spondon (1080p)** [spondon.in@sd]
+- **Star Bharat HD (1080p)** [starbharat.in@hd]
+- **Star Gold HD (1080p)** [stargold.in@hd]
+- **Star Gold HD (1080p)** [stargold.in@hd]
+- **Star Gold HD** []
+- **Star Gold (576p)** [stargold.in@sd]
+- **Star Gold HD (1080p)** [stargold.in@hd]
+- **Star Gold HD (1080p)** [stargold.in@hd]
+- **Star Gold 2 (576p)** [stargold2.in@sd]
+- **Star Gold 2 (576p)** [stargold2.in@sd]
+- **Star Gold 2 HD (1080p)** [stargold2.in@hd]
+- **Star Gold Romance (576p)** [stargoldromance.in@sd]
+- **Star Gold Select HD** []
+- **Star Gold Select HD (1080p)** [stargoldselect.in@hd]
+- **Star Gold Select (576p)** [stargoldselect.in@sd]
+- **Star Gold Select HD (1080p)** [stargoldselect.in@hd]
+- **Star Gold Select HD (1080p)** [stargoldselect.in@hd]
+- **Star Gold Thrills (576p)** [stargoldthrills.in@sd]
+- **Star Jalsha HD (1080p)** [starjalsha.in@hd]
+- **Star Jalsha (576p)** [starjalsha.in@sd]
+- **Star Jalsha (576p)** [starjalsha.in@sd]
+- **Star Jalsha HD (720p)** [starjalsha.in@hd]
+- **Star Jalsha HD (1080p)** [starjalsha.in@hd]
+- **Star Jalsha HD (720p)** [starjalsha.in@hd]
+- **Star Maa (576p)** [starmaa.in@sd]
+- **Star Maa HD (1080p)** [starmaa.in@hd]
+- **Star Maa Gold (576p)** [starmaagold.in@sd]
+- **Star Maa Gold (576p)** [starmaagold.in@sd]
+- **Star Maa Movies (576p)** [starmaamovies.in@sd]
+- **Star Maa Movies HD (1080p)** [starmaamovies.in@hd]
+- **Star Maa Music (576p)** [starmaamusic.in@sd]
+- **Star Movies (India) HD (1080p)** [starmovies.in@hd]
+- **Star Movies (India) HD (1080p)** [starmovies.in@hd]
+- **Star Movies HD (1080p)** [starmovies.in@hd]
+- **Star Movies (India) HD (1080p)** [starmovies.in@hd]
+- **Star Movies (India) HD (1080p)** [starmovies.in@hd]
+- **Star Movies HD (1080p)** [starmovies.in@hd]
+- **Star Movies (India) (576p)** [starmovies.in@sd]
+- **Star Movies (India) HD (1080p)** [starmovies.in@hd]
+- **Star Movies HD (1080p)** [starmovies.in@hd]
+- **Star Movies HD (1080p)** [starmovies.in@hd]
+- **Star Movies HD (1080p)** [starmovies.in@hd]
+- **Star Movies Select HD (1080p)** [starmoviesselect.in@hd]
+- **Star Movies Select HD (1080p)** [starmoviesselect.in@hd]
+- **Star Movies Select HD (1080p)** [starmoviesselect.in@hd]
+- **Star Movies Select HD (1080p)** [starmoviesselect.in@hd]
+- **Star Movies Select HD (1080p)** [starmoviesselect.in@hd]
+- **StarPlus HD (1080p)** [starplus.in@hd]
+- **StarPlus HD (1080i)** [starplus.in@hd]
+- **StarPlus (India) (576p)** [starplus.in@sd]
+- **StarPlus (India) HD (1080p)** [starplus.in@hd]
+- **StarPlus HD (1080p)** [starplus.in@hd]
+- **Star Pravah (576p)** [starpravah.in@sd]
+- **Star Pravah HD (1080p)** [starpravah.in@hd]
+- **Star Suvarna (576p)** [starsuvarna.in@sd]
+- **Star Utsav (576p)** [starutsav.in@sd]
+- **Star Utsav (576p)** [starutsav.in@sd]
+- **Star Utsav Movies (576p)** [starutsavmovies.in@sd]
+- **Star Utsav Movies (576p)** [starutsavmovies.in@sd]
+- **Star Utsav Movies (576p)** [starutsavmovies.in@sd]
+- **Star Vijay HD (1080p)** [starvijay.in@hd]
+- **Star Vijay (576p)** [starvijay.in@sd]
+- **Star Vijay HD (1080p)** [starvijay.in@hd]
+- **Steelbird Music (720p) [Not 24/7]** [steelbirdmusic.in@sd]
+- **Sun TV HD (1080p)** [suntv.in@hd]
+- **Suriyan TV (576p)** [suriyantv.in@sd]
+- **Thanthi One (576p)** [thanthione.in@sd]
+- **Thanthi One (576p)** [thanthione.in@sd]
+- **&TV (576p)** [andtv.in@sd]
+- **&TV (576p)** [andtv.in@sd]
+- **&TV HD (1080p)** [andtv.in@hd]
+- **&TV (1080p)** [andtv.in@sd]
+- **Vissa TV (576p)** [vissatv.in@sd]
+- **Wah Punjabi (576p)** [wahpunjabi.in@sd]
+- **&xplor HD (1080p)** [andxplorhd.in@hd]
+- **&xplor HD (1080p)** [andxplorhd.in@hd]
+- **&xplor HD (1080p)** [andxplorhd.in@sd]
+- **YRF Music (1080p)** [yrfmusic.in@sd]
+- **Zee Action (576p)** [zeeaction.in@sd]
+- **Zee Action (576p)** [zeeaction.in@sd]
+- **Zee Bangla (576p)** [zeebangla.in@sd]
+- **Zee Bangla HD (1080p)** [zeebangla.in@hd]
+- **Zee Bangla HD (1080p)** [zeebangla.in@hd]
+- **Zee Bangla HD (720p)** [zeebangla.in@hd]
+- **Zee Bangla HD (1080p)** [zeebangla.in@hd]
+- **Zee Bangla (1080p)** [zeebangla.in@sd]
+- **Zee Bangla HD (720p)** [zeebangla.in@hd]
+- **Zee Bangla Sonar (576p)** [zeebanglasonar.in@sd]
+- **Zee Bangla Sonar (576p)** [zeebanglasonar.in@sd]
+- **Zee Bollywood (580p)** [zeebollywood.in@sd]
+- **Zee Cinema HD (1080p)** [zeecinema.in@hd]
+- **Zee Cinema HD (1080p)** [zeecinema.in@hd]
+- **Zee Cinema HD (1080p)** [zeecinema.in@hd]
+- **Zee Cinema HD (1)** [zeecinema.in]
+- **Zee Cinema (576p)** [zeecinema.in@sd]
+- **Zee Cinema (720p)** [zeecinema.in@sd]
+- **Zee Cinema HD (2)** [zeecinema.in]
+- **Zee Cinemalu HD (1080p)** [zeecinemalu.in@hd]
+- **Zee Cinemalu (1080p)** [zeecinemalu.in@sd]
+- **Zee Marathi HD (1080p)** [zeemarathi.in@hd]
+- **Zee Marathi (576p)** [zeemarathi.in@sd]
+- **Zee Marathi HD (1080p)** [zeemarathi.in@hd]
+- **Zee Power HD (1080p)** [zeepower.in@hd]
+- **Zee Talkies HD (1080p)** [zeetalkies.in@hd]
+- **Zee Telugu HD (576p)** [zeetelugu.in@hd]
+- **Zee TV HD (1080p)** [zeetv.in@hd]
+- **Zee TV (576p)** [zeetv.in@sd]
+- **Zee TV (576p)** [zeetv.in@sd]
+- **Zing! (576p)** [zing.in@sd]
+- missing: **413**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
