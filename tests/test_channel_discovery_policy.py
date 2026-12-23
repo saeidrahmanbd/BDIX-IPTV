@@ -413,10 +413,10 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "https://example.invalid/channel24.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
-        self.assertEqual(removed, ["Vyas Channel"])
+        self.assertEqual(removed, ["Vyas Channel", "Channel 24"])
         self.assertIn("Shiksha TV", filtered)
         self.assertIn("Gyandarshan HD", filtered)
-        self.assertIn("Channel 24", filtered)
+        self.assertNotIn("Channel 24", filtered)
 
     def test_new_backups_are_not_subject_to_discovery_country_or_genre_filter(self):
         playlist = (
@@ -982,11 +982,11 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
 
     def test_bangladesh_metadata_only_legacy_queue_row_is_purged(self):
         queue = (
-            "#EXTM3U\\n"
-            '#EXTINF:-1 tvg-name="False BD Claim" tvg-country="BD" group-title="New Channels",False BD Claim\\n'
-            "https://example.org/false-bd.m3u8\\n"
-            '#EXTINF:-1 tvg-id="Valid.bd" tvg-country="BD" group-title="New Channels",Valid BD\\n'
-            "https://example.org/valid-bd.m3u8\\n"
+            "#EXTM3U\n"
+            '#EXTINF:-1 tvg-name="False BD Claim" tvg-country="BD" group-title="New Channels",False BD Claim\n'
+            "https://example.org/false-bd.m3u8\n"
+            '#EXTINF:-1 tvg-id="Valid.bd" tvg-country="BD" group-title="New Channels",Valid BD\n'
+            "https://example.org/valid-bd.m3u8\n"
         )
         filtered, removed = purge_forbidden_existing_queue_rows(queue)
         self.assertEqual(removed, ["False BD Claim"])
@@ -1042,15 +1042,15 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
 
     def test_existing_queue_rows_with_identity_conflicts_are_preserved_for_manual_inspection(self):
         text = (
-            '#EXTM3U\\n'
-            '#EXTINF:-1 tvg-id="rtv.bd" tvg-country="BD" group-title="Bangladesh",RTV\\n'
-            'https://primary.example/rtv.m3u8\\n'
-            '#EXTINF:-1 tvg-id="rtv.bd" tvg-country="BD" group-title="New Backups",SportOutdoor.tv\\n'
-            'https://candidate.example/sportoutdoor.m3u8\\n'
-            '#EXTINF:-1 tvg-id="tsports.bd" tvg-country="BD" group-title="Sports",T Sports\\n'
-            'https://primary.example/tsports.m3u8\\n'
-            '#EXTINF:-1 tvg-id="tsports.bd" tvg-country="BD" group-title="New Backups",T Sports HD\\n'
-            'https://candidate.example/tsports-hd.m3u8\\n'
+            '#EXTM3U\n'
+            '#EXTINF:-1 tvg-id="rtv.bd" tvg-country="BD" group-title="Bangladesh",RTV\n'
+            'https://primary.example/rtv.m3u8\n'
+            '#EXTINF:-1 tvg-id="rtv.bd" tvg-country="BD" group-title="New Backups",SportOutdoor.tv\n'
+            'https://candidate.example/sportoutdoor.m3u8\n'
+            '#EXTINF:-1 tvg-id="tsports.bd" tvg-country="BD" group-title="Sports",T Sports\n'
+            'https://primary.example/tsports.m3u8\n'
+            '#EXTINF:-1 tvg-id="tsports.bd" tvg-country="BD" group-title="New Backups",T Sports HD\n'
+            'https://candidate.example/tsports-hd.m3u8\n'
         )
         filtered, removed = purge_forbidden_existing_queue_rows(text)
         self.assertEqual(removed, [])
