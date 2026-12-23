@@ -178,6 +178,54 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         self.assertEqual(updated[2:4], lines[2:4])
         self.assertEqual(updated[-2:], lines[-2:])
 
+    def test_international_probe_queue_reclassification_keeps_review_and_backup_contiguous(self):
+        from validate_discovery_run import consolidate_international_queue_blocks
+
+        registry = ["Primary", "Review", "Backup", "Adult"]
+        prefix = (
+            "#EXTM3U\n"
+            + "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n"
+        )
+        primary = (
+            '#EXTINF:-1 tvg-name="Primary" group-title="Primary",Primary\n'
+            "https://example.org/primary.m3u8\n"
+        )
+        old_review = (
+            '#EXTINF:-1 tvg-name="Old Review" group-title="Review",Old Review\n'
+            "https://example.org/old-review.m3u8\n"
+        )
+        old_backup = (
+            '#EXTINF:-1 tvg-name="Old Backup" group-title="Backup",Old Backup\n'
+            "https://example.org/old-backup.m3u8\n"
+        )
+        adult = (
+            '#EXTINF:-1 tvg-name="Adult" group-title="Adult",Adult\n'
+            "https://example.org/adult.m3u8\n"
+        )
+        new_review = (
+            '#EXTINF:-1 tvg-name="New Review" group-title="Review",New Review\n'
+            "https://example.org/new-review.m3u8\n"
+        )
+        new_backup = (
+            '#EXTINF:-1 tvg-name="New Backup" group-title="Backup",New Backup\n'
+            "https://example.org/new-backup.m3u8\n"
+        )
+        baseline_text = prefix + primary + old_review + old_backup + adult
+        baseline_entries = parse_playlist(baseline_text)[1]
+        interleaved = prefix + primary + new_review + old_review + new_backup + old_backup + adult
+
+        updated = consolidate_international_queue_blocks(interleaved.splitlines(), baseline_entries)
+        output = "\n".join(updated) + "\n"
+        groups = [
+            __import__("re").search(r'group-title="([^"]+)"', line).group(1)
+            for line in updated if line.startswith("#EXTINF:")
+        ]
+        self.assertEqual(groups, ["Primary", "Review", "Review", "Backup", "Backup", "Adult"])
+        self.assertLess(output.index("old-review.m3u8"), output.index("new-review.m3u8"))
+        self.assertLess(output.index("old-backup.m3u8"), output.index("new-backup.m3u8"))
+        for original in (primary, old_review, old_backup, adult):
+            self.assertIn(original, output)
+
     def test_review_holds_join_existing_group_instead_of_creating_a_split_block(self):
         import json
 
