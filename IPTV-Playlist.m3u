@@ -2804,10 +2804,6 @@ https://cdn.pishow.tv/ott/live/227/master.m3u8
 https://d2lk5u59tns74c.cloudfront.net/out/v1/4fe6ab07a13543d6bdb2ec63b3e2df44/index.m3u8
 #EXTINF:-1 tvg-id="CineJomjomat.in@SD" tvg-country="IN" tvg-name="Cine Jomjomat (1080p)" x-discovery-source-country="IN" group-title="New Channels",Cine Jomjomat (1080p)
 https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8
-#EXTINF:-1 tvg-id="DisneyInternationalHD.in" tvg-country="IN" tvg-name="Disney International HD" x-discovery-source-country="IN" group-title="New Channels",Disney International HD
-http://58.147.140.106:8000/play/a0bi/index.m3u8
-#EXTINF:-1 tvg-id="EETTV.in@SD" tvg-country="IN" tvg-name="EET TV (1080p) [Not 24/7]" x-discovery-source-country="IN" group-title="New Channels",EET TV (1080p) [Not 24/7]
-https://live.streamjo.com/eetlive/eettv.m3u8
 #EXTINF:-1 tvg-id="FilamchiBhojpuri.in@SD" tvg-country="IN" tvg-name="Filamchi Bhojpuri (1080p)" x-discovery-source-country="IN" group-title="New Channels",Filamchi Bhojpuri (1080p)
 https://epiconvh.akamaized.net/live/filamchi/master.m3u8
 #EXTINF:-1 tvg-id="MangoMobileTV.in@HD" tvg-country="IN" tvg-name="Mango Mobile TV (1080p)" x-discovery-source-country="IN" group-title="New Channels",Mango Mobile TV (1080p)
