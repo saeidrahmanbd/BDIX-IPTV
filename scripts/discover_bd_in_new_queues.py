@@ -319,6 +319,10 @@ PERMANENTLY_BANNED_CHANNEL_NAMES = {
         "Pulari TV",
         "NM Media Channel HD",
         "Zodiak TV",
+        "77.Discovery Kids",
+        "ANN News",
+        "ARY News",
+        "Sports Legends",
     )
 }
 # Stable base channel IDs (region/quality suffixes after "@" are ignored). This
@@ -792,7 +796,7 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
         if (code := id_country(value))
     }
     corroborated_country = str(a.get(URL_CORROBORATED_COUNTRY_KEY, "")).upper()
-    if strict_country_provenance and resolved_country in {"IN", "PK"} and resolved_country not in id_country_claims and corroborated_country != resolved_country:
+    if strict_country_provenance and resolved_country not in id_country_claims and corroborated_country != resolved_country:
         return None, f"{resolved_country} country claim is not independently corroborated by a country-coded ID or matching streams on two source hosts"
 
     explicit_id_countries = {
