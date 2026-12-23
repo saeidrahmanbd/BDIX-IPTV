@@ -25,6 +25,23 @@ class ProtectedQueueStateComparisonTests(unittest.TestCase):
         self.assertEqual(promoted, [])
         self.assertEqual(removed, [])
 
+    def test_exact_verified_backup_replacement_is_not_a_protected_queue_promotion(self):
+        url = "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8"
+        before = [protected_row("Backup", "B4U Kadak", url, "B4UKadak.in@SD")]
+        after = [protected_row("Indian Entertainment", "B4U Kadak", url, "B4UKadak.in@SD")]
+        reclassified, promoted, removed = gate.protected_queue_changes(before, after)
+        self.assertEqual(reclassified, [])
+        self.assertEqual(promoted, [])
+        self.assertEqual(removed, [])
+
+    def test_policy_invalid_new_channel_queue_removal_is_authorized(self):
+        url = "https://example.test/abp-news.m3u8"
+        before = [protected_row("New Channels", "ABP News", url, "ABPNews.in")]
+        # The policy purge uses the same exact discovery preflight rules.
+        _, promoted, removed = gate.protected_queue_changes(before, [])
+        self.assertEqual(promoted, [])
+        self.assertEqual(removed, [])
+
     def test_real_backup_to_primary_promotion_remains_blocked(self):
         url = "https://example.test/alternate.m3u8"
         before = [protected_row("Backup", "Channel A", url, "channel.a")]
