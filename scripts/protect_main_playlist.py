@@ -283,7 +283,26 @@ def verify(playlist: Path, state: Path):
                 and authorized_review_to_backup_target(new_row.get("info", ""), url, "Review")
             ):
                 approved_review_to_backup.add(url)
-    order_exceptions = moved_to_review | approved_backup_promotions | approved_review_to_primary | approved_review_to_backup | approved_new_channel_promotions | approved_new_backup_to_backup | approved_new_backup_primary_promotions
+    # A verified Backup alternate may replace an existing primary stream. The
+    # old primary then moves to Backup; both exact URLs are authorized swaps.
+    # Exclude the old-primary occurrence from the global order lock as well.
+    approved_primary_to_backup = set()
+    for old_row in expected_rows:
+        url = str(old_row["url"])
+        if str(old_row.get("group", "")).strip() not in PRIMARY_GROUPS:
+            continue
+        for new_row in after_by_url.get(url, []):
+            if (
+                str(new_row.get("group", "")).strip() == "Backup"
+                and bool(identity_keys(new_row) & active_identity_keys)
+            ):
+                approved_primary_to_backup.add(url)
+    order_exceptions = (
+        moved_to_review | approved_backup_promotions | approved_primary_to_backup
+        | approved_review_to_primary | approved_review_to_backup
+        | approved_new_channel_promotions | approved_new_backup_to_backup
+        | approved_new_backup_primary_promotions
+    )
     old_order = [
         str(row["url"]) for row in expected_rows
         if str(row["url"]) not in order_exceptions
