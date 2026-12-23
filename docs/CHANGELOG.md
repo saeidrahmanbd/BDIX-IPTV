@@ -8,47 +8,35 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 ### 2026-12-23 — `IPTV-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **60**
-- Stream URLs added / removed: **0 / 76**
+- Channel identities removed: **28**
+- Stream URLs added / removed: **0 / 28**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Removed channel identities (up to 10):
-- Abzy Dhakad (480p)
-- Brio TV (576p)
-- CC NET (1080p)
-- Cine Jomjomat (1080p)
-- Disney International HD
-- EET TV (1080p) [Not 24/7]
-- Enterr 10 Rangeela (1080p)
-- Epic Parivar (576p)
-- Filamchi Bhojpuri (1080p)
-- Filmax (576p)
+- 77.Discovery Kids
+- ANN News
+- ARY News
+- BuddyStar HD
+- Cineedge HD
+- Crazy Ex
+- Crimes
+- Delicious
+- Ekattor HD
+- Fighters
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-23 — `International-Playlist.m3u`
 
-- New channel identities: **12**
+- New channel identities: **0**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **49 / 0**
+- Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **3764**
+- Logo reference changes: **3811**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
-
-Added channel identities (up to 10):
-- Real Music TV
-- Zee Aflam [ ]
-- Vevo '70s
-- Vevo '80s
-- Vevo '90s
-- Vevo Country
-- Vevo Retro Rock
-- Vevo True School Hip-Hop
-- Kinopokaz
-- Rodnoe Kino
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
