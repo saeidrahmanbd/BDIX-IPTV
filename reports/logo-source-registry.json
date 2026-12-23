@@ -7133,5 +7133,15 @@
     "status": "generated_fallback",
     "source_url": "",
     "notes": "Unofficial fallback artwork generated after exact local and attributable online logo lookup failed; not an official broadcaster logo. Channel-specific custom design for Bigscreen TV's Movies stream."
+  },
+  "International-Playlist.m3u|SkyCinemaComedy.it@SD|Sky Cinema Comedy|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/generated-fallback-sky-cinema-comedy.png": {
+    "status": "generated_fallback",
+    "source_url": "",
+    "notes": "Unofficial fallback artwork created as a channel-specific text wordmark; unofficial fallback, not an official broadcaster logo. Wikimedia Commons reference reviewed for channel identity only: https://commons.wikimedia.org/wiki/File:Sky_Cinema_Comedy_-_Logo_2021.png"
+  },
+  "International-Playlist.m3u|SkyCinemaDrama.it@SD|Sky Cinema Drama|https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/generated-fallback-sky-cinema-drama.png": {
+    "status": "generated_fallback",
+    "source_url": "",
+    "notes": "Unofficial fallback artwork created as a channel-specific text wordmark; unofficial fallback, not an official broadcaster logo. Wikimedia Commons reference reviewed for channel identity only: https://commons.wikimedia.org/wiki/File:Sky_Cinema_Drama_-_Logo_2021.png"
   }
 }

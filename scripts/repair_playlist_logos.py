@@ -86,6 +86,13 @@ GENERIC_ASSETS = {
     "4-sides-tv-6a436fa007.png",
 }
 BAD_ASSETS = {name.casefold() for name in BAD_ASSETS}
+# Exact owner-approved fallback exceptions. Retained only with matching asset
+# and fully disclosed provenance; the unattended repair process never creates them.
+OWNER_APPROVED_GENERATED_FALLBACKS = {
+    ("international-playlist.m3u", "skycinecomedy.it@sd", "sky cinema comedy"): "generated-fallback-sky-cinema-comedy.png",
+    ("international-playlist.m3u", "skycinedrama.it@sd", "sky cinema drama"): "generated-fallback-sky-cinema-drama.png",
+}
+
 GENERIC_ASSETS = {name.casefold() for name in GENERIC_ASSETS}
 
 # This alternate was visually inspected in /logos/unused and is clean.
@@ -943,8 +950,6 @@ def is_valid_local_logo_reference(value, allow_generated_fallback=False):
     blocked_prefixes = ("nvisionbd-", "placeholder-", "generic-", "unknown-", "unidentified-")
     if not allow_generated_fallback:
         blocked_prefixes = blocked_prefixes + ("generated-fallback-",)
-    elif basename.startswith("generated-fallback-") and not basename.endswith(".svg"):
-        return False
     if basename.startswith(blocked_prefixes) or re.search(r"(?:placeholder|generic-logo)", basename) or basename in BAD_ASSETS or basename in GENERIC_ASSETS:
         return False
     if value.startswith("logos/"):
@@ -959,6 +964,30 @@ def is_valid_local_logo_reference(value, allow_generated_fallback=False):
     except (OSError, RuntimeError, ValueError):
         return False
     return candidate.is_file() and file_is_valid(candidate)
+
+
+def is_owner_approved_generated_fallback(playlist, meta, channel, logo, registry):
+    """Allow only exact owner-approved generated assets with valid disclosure/provenance."""
+    playlist_key = str(playlist or "").casefold()
+    channel_id = (meta.get("tvg-id") or meta.get("channel-id") or "").strip()
+    approved_name = OWNER_APPROVED_GENERATED_FALLBACKS.get(
+        (playlist_key, channel_id.casefold(), str(channel or "").strip().casefold())
+    )
+    filename = Path(urllib.parse.urlparse(str(logo or "")).path).name.casefold()
+    if not approved_name or filename != approved_name.casefold():
+        return False
+    if not is_valid_local_logo_reference(logo, allow_generated_fallback=True):
+        return False
+    record, match = logo_provenance.resolve_provenance(
+        registry, playlist, channel_id, str(channel or "").strip(), logo
+    )
+    verdict = logo_provenance.classify_logo(record, match, logo)
+    return (
+        verdict.get("status") == logo_provenance.FALLBACK_STATUS
+        and verdict.get("is_generated_fallback")
+        and verdict.get("fallback_is_disclosed")
+        and not verdict.get("problems")
+    )
 
 
 def find_registered_logo(playlist_name, meta, channel):
@@ -1204,6 +1233,11 @@ def main():
         history_index = {}
         history_status = "unavailable: " + str(exc)[:140]
 
+    try:
+        current_registry = json.loads(REGISTRY_PATH.read_text(encoding="utf-8")) if REGISTRY_PATH.exists() else {}
+    except (OSError, UnicodeError, json.JSONDecodeError):
+        current_registry = {}
+
     fixes_cache = {}
     report_rows = []
     registry_updates = {}
@@ -1236,6 +1270,9 @@ def main():
             is_adult_entry = is_adult_playlist_entry(playlist, group_name, channel_id, key)
             if is_adult_entry:
                 adult_ignored += 1
+                output.append(line)
+                continue
+            if is_owner_approved_generated_fallback(playlist, attrs, channel, current, current_registry):
                 output.append(line)
                 continue
             # Existing repository-relative references are upgraded in place to the
@@ -1382,8 +1419,10 @@ def main():
                     adult_missing_after += 1
                 continue
             name = Path(urllib.parse.urlparse(logo).path).name.casefold() if logo else ""
-            allow_fallback = bool(name.startswith("generated-fallback-") and (LOGOS / urllib.parse.unquote(name)).is_file())
-            if not logo or not is_valid_local_logo_reference(logo, allow_generated_fallback=allow_fallback):
+            approved_fallback = is_owner_approved_generated_fallback(
+                playlist, meta, meta_label or meta.get("tvg-name", ""), logo, current_registry
+            )
+            if not logo or not is_valid_local_logo_reference(logo, allow_generated_fallback=approved_fallback):
                 missing_after += 1
                 if meta_group == "review":
                     review_missing_after += 1
@@ -1391,7 +1430,8 @@ def main():
                     active_missing_after += 1
             if (
                 name in BAD_ASSETS or name in GENERIC_ASSETS
-                or name.startswith(("nvisionbd-", "placeholder-", "generated-fallback-", "generic-", "unknown-", "unidentified-"))
+                or name.startswith(("nvisionbd-", "placeholder-", "generic-", "unknown-", "unidentified-"))
+                or (name.startswith("generated-fallback-") and not approved_fallback)
                 or bool(re.search(r"(?:placeholder|generic-logo)", name))
             ):
                 flagged_after += 1
