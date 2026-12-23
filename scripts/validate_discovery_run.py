@@ -1056,7 +1056,7 @@ def final_mode(playlist, report, baseline, mode):
             if declared not in {"BD", "IN", "PK"} or (
                 len(id_countries) != 1 or not id_countries.issubset({"BD", "IN", "PK"})
                 or (declared and declared not in id_countries)
-            )):
+            ):
                 country_warning += 1
 
         queue_policy_issues = []
