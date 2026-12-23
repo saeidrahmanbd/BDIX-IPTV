@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-23T10:17:54+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-23T10:26:19+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12166
 - Existing playlist records: 4172
@@ -102,7 +102,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2026-12-23T10:19:18+06:00
+- Run timestamp: 2026-12-23T10:27:34+06:00
 - Mode: international
 - New discovery entries probed: 55
 - Verified live media responses: 44
@@ -164,12 +164,12 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2026-12-23T10:19:19+06:00
-- Validation status: FAIL
+- Run timestamp: 2026-12-23T10:27:34+06:00
+- Validation status: PASS
 - M3U entries parsed: 4221
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
-- International permanent group order ordering: failed
+- International permanent group order ordering: passed
 - Discovery entries missing a logo (left blank rather than using a placeholder): 4
 - Non-local discovery logo references: 0
 - Geography/content policy issues: 0
@@ -179,8 +179,3 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - New permanent-group entries in this run: 8
 - New Backup entries in this run: 36
 - New Review entries in this run: 5
-
-### Blockers
-- International discovery queue group is split across playlist rows: Review
-- International discovery queue group is split across playlist rows: Backup
-- International permanent group-order contract: International playlist group sequence does not match its own registry.

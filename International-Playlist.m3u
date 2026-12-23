@@ -1008,6 +1008,8 @@ http://tv.nrg91.gr:1935/onweb/live/master.m3u8
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
 #EXTINF:-1 tvg-id="PlayTV.gr@SD" tvg-language="und" channel-id="PlayTV.gr@SD" tvg-logo="logos/play-tv-greece-65a1382367.png" tvg-country="GR" tvg-content="Music" group-title="Greece" tvg-name="Play TV (Greece)",Play TV (Greece)
 http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8
+#EXTINF:-1 tvg-id="RealMusicTV.gr@SD" channel-id="RealMusicTV.gr@SD" tvg-country="GR" tvg-content="Music" group-title="Greece" tvg-name="Real Music TV",Real Music TV
+https://webtv.topwebhost.gr:3302/stream/play.m3u8
 #EXTINF:-1 tvg-id="AMCEurope.uk@Hungary" tvg-language="und" channel-id="AMCEurope.uk@Hungary" tvg-logo="logos/amc-europe-hungary-6da084f825659b4e7d0e.png" tvg-country="HU" tvg-content="Movies" group-title="Hungary" tvg-name="AMC Europe Hungary",AMC Europe Hungary
 http://88.212.7.14/live/amc_hun/index.m3u8
 #EXTINF:-1 tvg-id="AXNCEE.es@Hungary" tvg-language="bul;ces;eng;hun;pol" channel-id="AXNCEE.es@Hungary" tvg-logo="logos/axn-cee.png" tvg-country="HU" group-title="Hungary" tvg-name="AXN CEE",AXN CEE
@@ -3490,6 +3492,8 @@ https://pmcrohls.wns.live/hls/stream.m3u8
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 #EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" channel-id="StarMoviesMiddleEast.ae@SD" tvg-language="ara" tvg-logo="logos/star-movies-middle-east-365e6bc34ae927c48567.png" tvg-country="AE" tvg-content="Movies" group-title="United Arab Emirates" tvg-name="Star Movies Middle East",Star Movies Middle East
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
+#EXTINF:-1 tvg-id="ZeeAflam.ae@SD" channel-id="ZeeAflam.ae@SD" tvg-country="AE" tvg-content="Movies" group-title="United Arab Emirates" tvg-name="Zee Aflam [ ]",Zee Aflam [ ]
+https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME
 #EXTINF:-1 tvg-id="AhlulbaytTV.uk" channel-id="AhlulbaytTV.uk" tvg-language="eng" tvg-logo="logos/international/ahlulbayttv.png" tvg-country="GB" group-title="United Kingdom" tvg-name="Ahlulbayt TV",Ahlulbayt TV
 https://cd198.anystream.uk:8082/hls/abtv3ng/1_2/index.m3u8
 #EXTINF:-1 tvg-id="AlbUKTV.uk" channel-id="AlbUKTV.uk" tvg-language="sqi;eng" tvg-logo="logos/alb-uk-tv-d01f11c9284a724ed69f.png" tvg-country="GB" group-title="United Kingdom" tvg-name="Alb UK TV",Alb UK TV
@@ -4024,6 +4028,18 @@ https://video1.getstreamhosting.com:1936/8152/8152/playlist.m3u8
 https://d33m2dcwuwzaia.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4g0r3vai0va2v/XITE_Celebrates.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.service_id=CABD17000043J
 #EXTINF:-1 tvg-id="YoungHollywood.us@SD" tvg-language="eng" channel-id="YoungHollywood.us@SD" tvg-logo="logos/young-hollywood.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Young Hollywood",Young Hollywood
 https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Vevo70s.us@SD" channel-id="Vevo70s.us@SD" tvg-logo="logos/international/vevo-70s-1080p.png" tvg-country="US" tvg-content="Music" group-title="United States" tvg-name="Vevo '70s",Vevo '70s
+https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8
+#EXTINF:-1 tvg-id="Vevo80s.us@SD" channel-id="Vevo80s.us@SD" tvg-logo="logos/international/vevo-80s-1080p.png" tvg-country="US" tvg-content="Music" group-title="United States" tvg-name="Vevo '80s",Vevo '80s
+https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8
+#EXTINF:-1 tvg-id="Vevo90s.us@SD" channel-id="Vevo90s.us@SD" tvg-logo="logos/international/vevo-90s-1080p.png" tvg-country="US" tvg-content="Music" group-title="United States" tvg-name="Vevo '90s",Vevo '90s
+https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8
+#EXTINF:-1 tvg-id="VevoCountry.us@SD" channel-id="VevoCountry.us@SD" tvg-logo="logos/international/vevo-country-1080p.png" tvg-country="US" tvg-content="Music" group-title="United States" tvg-name="Vevo Country",Vevo Country
+https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8
+#EXTINF:-1 tvg-id="VevoRetroRock.us@SD" channel-id="VevoRetroRock.us@SD" tvg-logo="logos/international/vevo-retro-rock-1080p.png" tvg-country="US" tvg-content="Music" group-title="United States" tvg-name="Vevo Retro Rock",Vevo Retro Rock
+https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8
+#EXTINF:-1 tvg-id="VevoTrueSchoolHipHop.us@SD" channel-id="VevoTrueSchoolHipHop.us@SD" tvg-logo="logos/international/vevo-true-school-hip-hop.png" tvg-country="US" tvg-content="Music" group-title="United States" tvg-name="Vevo True School Hip-Hop",Vevo True School Hip-Hop
+https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
 #EXTINF:-1 tvg-id="custom.biz-cinema-uz-movie" channel-id="custom.biz-cinema-uz-movie" tvg-language="uzb" tvg-logo="logos/biz-cinema-1080p.png" tvg-country="UZ" tvg-content="Movies" group-title="Uzbekistan" tvg-name="BIZ Cinema",BIZ Cinema
 https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="custom.biz-music-uz-music" channel-id="custom.biz-music-uz-music" tvg-language="uzb" tvg-logo="logos/biz-music-720p-9f4c0c5b64.png" tvg-country="UZ" tvg-content="Music" group-title="Uzbekistan" tvg-name="BIZ Music",BIZ Music
@@ -6642,6 +6658,16 @@ https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 http://stream.mcquack.net/285/index.m3u8
 #EXTINF:-1 tvg-id="RUBY.intl" channel-id="RUBY.intl" tvg-language="rus" tvg-country="BY" group-title="Review" tvg-name="Первый Музыкальный RU BY",Первый Музыкальный RU BY
 http://rtmp.one.by:2200
+#EXTINF:-1 tvg-id="ZonaMusicTV.cr@SD" channel-id="ZonaMusicTV.cr@SD" tvg-logo="logos/international/zona-music-tv-1080p.png" tvg-country="CR" tvg-content="Music" group-title="Review" tvg-name="Zona Music TV",Zona Music TV
+https://acceso.radiosportstv.online:3022/stream/play.m3u8
+#EXTINF:-1 tvg-id="StarzEncoreSpanish.us@East" channel-id="StarzEncoreSpanish.us@East" tvg-country="US" tvg-content="Movies" group-title="Review" tvg-name="Starz Encore Spanish",Starz Encore Spanish
+http://168.228.44.241:9998/play/a0e1/index.m3u8
+#EXTINF:-1 tvg-id="HBOSignatureLatinAmerica.us@SD" channel-id="HBOSignatureLatinAmerica.us@SD" tvg-logo="logos/hbo-signature-latin-america-a831b11183c6ed49fb30.png" tvg-country="US" group-title="Review" tvg-name="HBO Signature Latin America",HBO Signature Latin America
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8
+#EXTINF:-1 tvg-id="Kinopokaz.ru@SD" channel-id="Kinopokaz.ru@SD" tvg-logo="logos/kinopokaz.png" tvg-country="RU" group-title="Review" tvg-name="Kinopokaz",Kinopokaz
+http://31.148.48.15/Kinopokaz/index.m3u8
+#EXTINF:-1 tvg-id="RodnoeKino.ru@SD" channel-id="RodnoeKino.ru@SD" tvg-logo="logos/rodnoe-kino-576p.png" tvg-country="RU" group-title="Review" tvg-name="Rodnoe Kino",Rodnoe Kino
+http://31.148.48.15/Rodnoe_kino/index.m3u8
 #EXTINF:-1 tvg-id="7SMusic.in@SD" channel-id="7SMusic.in@SD" tvg-language="tam" tvg-logo="logos/7s-music.png" tvg-country="IN" group-title="Backup" tvg-name="7S Music",7S Music
 https://fta.ektv.in/live/771/master.m3u8
 #EXTINF:-1 tvg-id="9XJalwa.in" channel-id="9XJalwa.in" tvg-language="hin" tvg-logo="logos/9x-jalwa.png" tvg-country="IN" group-title="Backup" tvg-name="9X Jalwa",9X Jalwa
@@ -7566,6 +7592,78 @@ https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.1-international-ru-music" channel-id="custom.1-international-ru-music" tvg-language="rus" tvg-logo="logos/1-international.png" tvg-country="RU" group-title="Backup" tvg-name="Музыка 1 International",Музыка 1 International
 https://kino-1.catcast.tv/content/37742/index.m3u8
+#EXTINF:-1 tvg-id="AMCEurope.uk@Poland" channel-id="AMCEurope.uk@Poland" tvg-logo="logos/amc-europe-poland-6da084f825659b4e7d0e.png" tvg-country="PL" group-title="Backup" tvg-name="AMC Europe Poland",AMC Europe Poland
+http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
+#EXTINF:-1 tvg-id="AMCEurope.uk@Spain" channel-id="AMCEurope.uk@Spain" tvg-logo="logos/amc-europe-spain-6da084f825659b4e7d0e.png" tvg-country="ES" group-title="Backup" tvg-name="AMC Europe Spain",AMC Europe Spain
+http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
+#EXTINF:-1 tvg-id="B4UBhojpuri.in@SD" channel-id="B4UBhojpuri.in@SD" tvg-logo="logos/b4u-bhojpuri.png" tvg-country="IN" group-title="Backup" tvg-name="B4U Bhojpuri",B4U Bhojpuri
+https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8
+#EXTINF:-1 tvg-id="beINMovies1Premiere.qa@SD" channel-id="beINMovies1Premiere.qa@SD" tvg-logo="logos/bein-movies-1-premiere-827407d05bfe7ea79622.png" tvg-country="QA" group-title="Backup" tvg-name="beIN Movies 1 Premiere",beIN Movies 1 Premiere
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies2Action.qa@SD" channel-id="beINMovies2Action.qa@SD" tvg-logo="logos/bein-movies-2-action-b49ed71afed6ab0e0ec4.png" tvg-country="QA" group-title="Backup" tvg-name="beIN Movies 2 Action",beIN Movies 2 Action
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies3Drama.qa@SD" channel-id="beINMovies3Drama.qa@SD" tvg-logo="logos/bein-movies-3-drama-d80df5065a8f4caa1626.png" tvg-country="QA" group-title="Backup" tvg-name="beIN Movies 3 Drama",beIN Movies 3 Drama
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+#EXTINF:-1 tvg-id="beINMovies4Family.qa@SD" channel-id="beINMovies4Family.qa@SD" tvg-logo="logos/bein-movies-4-family-3bcedc6c94cc3fcd2823.png" tvg-country="QA" group-title="Backup" tvg-name="beIN Movies 4 Family",beIN Movies 4 Family
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
+#EXTINF:-1 tvg-id="CanalHollywood.es@SD" channel-id="CanalHollywood.es@SD" tvg-logo="logos/canal-hollywood-a2d09ebfe403beee9cc8.png" tvg-country="ES" group-title="Backup" tvg-name="Canal Hollywood",Canal Hollywood
+http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" channel-id="CanalPlusBoxOffice.fr@French" tvg-logo="logos/canal-plus-box-office-ab63d67e0c67ebd2e133.png" tvg-country="FR" group-title="Backup" tvg-name="Canal+ Box Office",Canal+ Box Office
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
+#EXTINF:-1 tvg-id="CinePlusEmotion.fr@SD" channel-id="CinePlusEmotion.fr@SD" tvg-logo="logos/cine-plus-emotion-145a9b0f73054e932606.png" tvg-country="FR" group-title="Backup" tvg-name="Cine+ Emotion",Cine+ Emotion
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
+#EXTINF:-1 tvg-id="Cinema1.ae@SD" channel-id="Cinema1.ae@SD" tvg-logo="logos/cinema-1-d29a4b9447337b1c810f.png" tvg-country="AE" group-title="Backup" tvg-name="Cinema 1",Cinema 1
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
+#EXTINF:-1 tvg-id="Cinema2.ae@SD" channel-id="Cinema2.ae@SD" tvg-logo="logos/cinema-2-be6b795dabc7517bdb76.png" tvg-country="AE" group-title="Backup" tvg-name="Cinema 2",Cinema 2
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
+#EXTINF:-1 tvg-id="CMT.us@East" channel-id="CMT.us@East" tvg-logo="logos/cmt.png" tvg-country="US" group-title="Backup" tvg-name="CMT",CMT
+http://edge02.cdn.omxx.net/live/en/us/unit/cmt/index.m3u8
+#EXTINF:-1 tvg-id="HTV.us@SD" channel-id="HTV.us@SD" tvg-logo="logos/htv-e3435cf5aa.png" tvg-country="US" group-title="Backup" tvg-name="HTV",HTV
+http://190.121.140.222:8081/HTV/index.m3u8
+#EXTINF:-1 tvg-id="MBCMax.sa@SD" channel-id="MBCMax.sa@SD" tvg-logo="logos/mbc-max-28093ba22efa2d3a6cc4.png" tvg-country="SA" group-title="Backup" tvg-name="MBC Max",MBC Max
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae@SD" channel-id="OSNMoviesHollywood.ae@SD" tvg-logo="logos/osn-movies-hollywood-c43310d8839715d848ce.png" tvg-country="AE" group-title="Backup" tvg-name="OSN Movies Hollywood",OSN Movies Hollywood
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#EXTINF:-1 tvg-id="RaiMovie.it@SD" channel-id="RaiMovie.it@SD" tvg-logo="logos/rai-movie-07dee09914.png" tvg-country="IT" group-title="Backup" tvg-name="Rai Movie",Rai Movie
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8
+#EXTINF:-1 tvg-id="ShowVenTV.ve@SD" channel-id="ShowVenTV.ve@SD" tvg-logo="logos/showven-tv-af7e6903a5.png" tvg-country="VE" group-title="Backup" tvg-name="ShowVen TV",ShowVen TV
+http://200.59.191.177:8000/play/a0lf/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaComedy.it@SD" channel-id="SkyCinemaComedy.it@SD" tvg-country="IT" group-title="Backup" tvg-name="Sky Cinema Comedy",Sky Cinema Comedy
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
+#EXTINF:-1 tvg-id="SkyCinemaDrama.it@SD" channel-id="SkyCinemaDrama.it@SD" tvg-country="IT" group-title="Backup" tvg-name="Sky Cinema Drama",Sky Cinema Drama
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila1.it@SD" channel-id="SkyPrimafila1.it@SD" tvg-logo="logos/sky-primafila-1-8a768d464f89e1bf4e80.png" tvg-country="IT" group-title="Backup" tvg-name="Sky Primafila 1",Sky Primafila 1
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila2.it@SD" channel-id="SkyPrimafila2.it@SD" tvg-logo="logos/sky-primafila-2-8a768d464f89e1bf4e80.png" tvg-country="IT" group-title="Backup" tvg-name="Sky Primafila 2",Sky Primafila 2
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila4.it@SD" channel-id="SkyPrimafila4.it@SD" tvg-logo="logos/sky-primafila-4-8a768d464f89e1bf4e80.png" tvg-country="IT" group-title="Backup" tvg-name="Sky Primafila 4",Sky Primafila 4
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila5.it@SD" channel-id="SkyPrimafila5.it@SD" tvg-logo="logos/sky-primafila-5-8a768d464f89e1bf4e80.png" tvg-country="IT" group-title="Backup" tvg-name="Sky Primafila 5",Sky Primafila 5
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila10.it@SD" channel-id="SkyPrimafila10.it@SD" tvg-logo="logos/sky-primafila-10-8a768d464f89e1bf4e80.png" tvg-country="IT" group-title="Backup" tvg-name="Sky Primafila 10",Sky Primafila 10
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila16.it@SD" channel-id="SkyPrimafila16.it@SD" tvg-logo="logos/sky-primafila-16-8a768d464f89e1bf4e80.png" tvg-country="IT" group-title="Backup" tvg-name="Sky Primafila 16",Sky Primafila 16
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila18.it@SD" channel-id="SkyPrimafila18.it@SD" tvg-logo="logos/sky-primafila-18-8a768d464f89e1bf4e80.png" tvg-country="IT" group-title="Backup" tvg-name="Sky Primafila 18",Sky Primafila 18
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
+#EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" channel-id="StarMoviesMiddleEast.ae@SD" tvg-logo="logos/star-movies-middle-east-365e6bc34ae927c48567.png" tvg-country="AE" group-title="Backup" tvg-name="Star Movies Middle East",Star Movies Middle East
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
+#EXTINF:-1 tvg-id="SYFY.us@East" channel-id="SYFY.us@East" tvg-logo="logos/syfy.png" tvg-country="US" group-title="Backup" tvg-name="SYFY",SYFY
+http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8
+#EXTINF:-1 tvg-id="Tamasha.ir@SD" channel-id="Tamasha.ir@SD" tvg-logo="logos/tamasha.png" tvg-country="IR" group-title="Backup" tvg-name="Tamasha",Tamasha
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8
+#EXTINF:-1 tvg-id="TCM.es@SD" channel-id="TCM.es@SD" tvg-logo="logos/tcm-spain-c0aec7177da27944288d.png" tvg-country="ES" group-title="Backup" tvg-name="TCM (Spain)",TCM (Spain)
+http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
+#EXTINF:-1 tvg-id="TCM.us@East" channel-id="TCM.us@East" tvg-logo="logos/international/tcm-720p-geo-blocked.png" tvg-country="US" group-title="Backup" tvg-name="TCM [ ]",TCM [ ]
+http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
+#EXTINF:-1 tvg-id="TCMCinema.fr@SD" channel-id="TCMCinema.fr@SD" tvg-logo="logos/tcm-cinema-db55a418d641b847b4f1.png" tvg-country="FR" group-title="Backup" tvg-name="TCM Cinema",TCM Cinema
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" channel-id="TCMMiddleEast.us@SD" tvg-logo="logos/tcm-middle-east-07f82920ace821835ec2.png" tvg-country="US" group-title="Backup" tvg-name="TCM Middle East",TCM Middle East
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
+#EXTINF:-1 tvg-id="vijuTV1000action.ru@HD" channel-id="vijuTV1000action.ru@HD" tvg-logo="logos/viju-tv1000-action-576p.png" tvg-country="RU" group-title="Backup" tvg-name="viju TV1000 action",viju TV1000 action
+http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
+#EXTINF:-1 tvg-id="vijuTV1000russkoe.ru@SD" channel-id="vijuTV1000russkoe.ru@SD" tvg-logo="logos/international/viju-tv1000-russkoe.png" tvg-country="RU" group-title="Backup" tvg-name="viju TV1000 russkoe",viju TV1000 russkoe
+http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="custom.24-7-xxx-abella-danger" channel-id="custom.24-7-xxx-abella-danger" tvg-language="und" group-title="Adult" tvg-name="Abella Danger",Abella Danger
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791450.ts
 #EXTINF:-1 tvg-id="custom.24-7-xxx-aj-applegate" channel-id="custom.24-7-xxx-aj-applegate" tvg-language="und" group-title="Adult" tvg-name="AJ Applegate",AJ Applegate
