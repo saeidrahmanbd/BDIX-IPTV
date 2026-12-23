@@ -1,6 +1,6 @@
 # BDIX-IPTV Automation Reliability Architecture
 
-**Status:** Phase 1 foundation proposal  
+**Status:** Phase 2 shadow-mode implementation; production dispatch remains disabled  
 **Timezone:** `Asia/Dhaka`  
 **Scope:** Scheduling, execution tracking, recovery, verification and alerting. This project does not authorize playlist-policy changes.
 
