@@ -765,12 +765,13 @@ def probe_mode(playlist, report, baseline, mode):
                 counts["unverified Adult candidates excluded"] += 1
                 details.append(f"- Excluded unverified Adult candidate {e['name']} — probe was inconclusive ({reason}).")
                 continue
-            # New Channels and New Backups keep inconclusive rows for the owner's
-            # manual playback check. Discovery never places candidates in Review.
-            counts["inconclusive streams retained for manual review"] += 1
+            # Owner rule: only verified playable streams may enter discovery queues.
+            remove_starts.add(e["start"])
+            counts["unverified candidates excluded"] += 1
             details.append(
-                f"- Retained {e['name']} in {e['group']} for manual review — stream probe was inconclusive ({reason})."
+                f"- Excluded {e['name']} from {e['group']} — playback was not verified ({reason})."
             )
+            continue
 
         logo_entry = dict(e)
         logo_entry["extinf"] = update_lines.get(e["start"], e["extinf"])
