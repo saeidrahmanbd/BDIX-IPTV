@@ -170,6 +170,67 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 playlist.write_text(header + new_queue_row, encoding="utf-8")
                 with self.assertRaises(SystemExit):
                     intl_validator.main(["--baseline", str(baseline)])
+    def test_new_international_review_alternate_matching_primary_is_accepted(self):
+        import json
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "before.m3u"
+            registry = intl_validator.group_order_policy.load_order()
+            header = "\n".join([
+                "#EXTM3U",
+                *intl_validator.expected_attribution(),
+                "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry),
+            ]) + "\n"
+            primary = (
+                '#EXTINF:-1 tvg-id="HBOSignatureLatinAmerica.us@SD" '
+                'tvg-name="HBO Signature Latin America" tvg-country="US" '
+                'tvg-content="Movies" group-title="United States",HBO Signature Latin America\n'
+                'https://primary.example/hbo-signature.m3u8\n'
+            )
+            review_alternate = (
+                '#EXTINF:-1 tvg-id="HBOSignatureLatinAmerica.us@SD" '
+                'tvg-name="HBO Signature Latin America" tvg-country="US" '
+                'tvg-content="Movies" group-title="Review",HBO Signature Latin America\n'
+                'https://alternate.example/hbo-signature.m3u8\n'
+            )
+            baseline.write_text(header + primary, encoding="utf-8")
+            playlist.write_text(header + primary + review_alternate, encoding="utf-8")
+            with patch.object(intl_validator, "PLAYLIST", playlist):
+                intl_validator.main(["--baseline", str(baseline)])
+
+    def test_international_review_candidate_cannot_authorize_a_new_backup(self):
+        import json
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "before.m3u"
+            registry = intl_validator.group_order_policy.load_order()
+            header = "\n".join([
+                "#EXTM3U",
+                *intl_validator.expected_attribution(),
+                "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry),
+            ]) + "\n"
+            review_candidate = (
+                '#EXTINF:-1 tvg-id="FirstTimeMovie.us@SD" tvg-name="First Time Movie" '
+                'tvg-country="US" tvg-content="Movies" group-title="Review",First Time Movie\n'
+                'https://candidate.example/first-time.m3u8\n'
+            )
+            unrepresented_backup = (
+                '#EXTINF:-1 tvg-id="FirstTimeMovie.us@SD" tvg-name="First Time Movie" '
+                'tvg-country="US" tvg-content="Movies" group-title="Backup",First Time Movie\n'
+                'https://backup.example/first-time.m3u8\n'
+            )
+            baseline.write_text(header, encoding="utf-8")
+            playlist.write_text(header + review_candidate + unrepresented_backup, encoding="utf-8")
+            with patch.object(intl_validator, "PLAYLIST", playlist):
+                with self.assertRaisesRegex(
+                    SystemExit, "New Backup stream has no represented permanent primary identity"
+                ):
+                    intl_validator.main(["--baseline", str(baseline)])
+
     def test_safe_url_rejects_proxy_and_worker_routes(self):
         self.assertFalse(discovery.safe_url("https://rundle.tv/proxy5.php?src=https://origin.example/live.m3u8"))
         self.assertFalse(discovery.safe_url("https://relay.example/worker/live.m3u8"))

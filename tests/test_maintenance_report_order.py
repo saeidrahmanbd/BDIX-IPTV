@@ -9,6 +9,12 @@ ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW = ROOT / ".github" / "workflows" / "iptv-maintenance.yml"
 sys.path.insert(0, str(ROOT / "scripts"))
 from playlist_order_policy import should_check_alphabetical_order
+from discover_bd_in_new_queues import purge_forbidden_existing_queue_rows
+from restore_protected_review import (
+    count_unapproved_removed_url_occurrences,
+    parse as parse_protected_playlist,
+    url_of,
+)
 
 
 class MaintenanceReportOrderTests(unittest.TestCase):
@@ -208,6 +214,47 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         self.assertIn("python scripts/fetch_iptv_org_epg.py", refresh)
         self.assertIn("git add -f epg/epg.xml", refresh)
         self.assertIn("workflow_dispatch:", refresh)
+
+    
+    def test_audit_change_guard_uses_the_same_narrow_queue_preflight_policy(self):
+        audit = (ROOT / "scripts" / "audit_playlist.py").read_text(encoding="utf-8")
+        self.assertIn(
+            "from discover_bd_in_new_queues import purge_forbidden_existing_queue_rows",
+            audit,
+        )
+        self.assertIn(
+            "old_text, _ = purge_forbidden_existing_queue_rows(old_text)",
+            audit,
+        )
+
+        # The exact invalid New Channels row removed by preflight is excluded
+        # from the audit baseline; a valid New Channels row is still protected.
+        source = "\n".join([
+            "#EXTM3U",
+            '#EXTINF:-1 tvg-id="VyasChannel.in" tvg-name="Vyas Channel" '
+            'tvg-country="IN" tvg-content="Education" group-title="New Channels",Vyas Channel',
+            "https://example.org/vyas.m3u8",
+            '#EXTINF:-1 tvg-id="Channel24.bd" tvg-name="Channel 24" '
+            'tvg-country="BD" group-title="New Channels",Channel 24',
+            "https://example.org/channel24.m3u8",
+        ]) + "\n"
+        cleaned, removed = purge_forbidden_existing_queue_rows(source)
+        self.assertEqual(removed, ["Vyas Channel"])
+        _, cleaned_records = parse_protected_playlist(cleaned)
+        baseline_entries = [(row[0], url_of(row)) for row in cleaned_records]
+
+        # The preflighted baseline and its unchanged current playlist pass.
+        self.assertEqual(
+            count_unapproved_removed_url_occurrences(baseline_entries, baseline_entries),
+            0,
+        )
+        # Removing a still-valid queue row remains a hard failure.
+        channel24 = next(row for row in baseline_entries if row[1].endswith("/channel24.m3u8"))
+        remaining = [row for row in baseline_entries if row is not channel24]
+        self.assertEqual(
+            count_unapproved_removed_url_occurrences(baseline_entries, remaining),
+            1,
+        )
 
     def test_maintenance_normalizes_group_blocks_before_owner_protection_snapshot(self):
         workflow = WORKFLOW.read_text(encoding="utf-8")
