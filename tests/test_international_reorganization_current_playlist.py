@@ -11,6 +11,15 @@ import reorganize_international_playlist as reorg
 import validate_international_playlist as validator
 
 class CurrentInternationalReorganizationTests(unittest.TestCase):
+    def _published_international_baseline(self):
+        # Existing duplicate URLs are legacy rows and must be compared with
+        # the published baseline, not accidentally treated as newly introduced.
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        baseline = Path(directory.name) / "International-Playlist.pre-test.m3u"
+        baseline.write_bytes((ROOT / "International-Playlist.m3u").read_bytes())
+        return baseline
+
     def _run_validator_without_master_parity(self, args):
         # These tests assert metadata-only/threshold behavior. Master parity is
         # covered by dedicated tests and should not mask the assertion here.
@@ -28,21 +37,27 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
 
     def test_metadata_only_skips_structural_country_group_threshold(self):
         # IPTV maintenance must not reorganize or enforce International country groups.
+        baseline = self._published_international_baseline()
         with patch.object(validator, "expected_attribution", return_value=self._preserve_published_attribution_for_threshold_test()):
             with patch.object(validator.discovery, "country_group_threshold_issues", return_value=["synthetic threshold issue"]):
                 # Exercise the real published Master/International relationship:
                 # metadata-only mode must accept legitimate cross-playlist grouping.
-                validator.main(["--metadata-only"])
+                # The baseline also exempts six known legacy duplicate URLs.
+                validator.main(["--metadata-only", "--baseline", str(baseline)])
 
     def test_full_validation_still_enforces_country_group_threshold(self):
+        baseline = self._published_international_baseline()
         with patch.object(validator, "expected_attribution", return_value=self._preserve_published_attribution_for_threshold_test()):
-            # Isolate the threshold assertion from the separate legacy-queue
-            # blocker in the currently published fixture.
+            # Keep legacy duplicate URLs grandfathered while this test targets
+            # only the country-group threshold branch.
             allowed = set(validator.FORBIDDEN) - {"new channels", "new backups", "new backup"}
             with patch.object(validator, "FORBIDDEN", allowed):
                 with patch.object(validator.discovery, "country_group_threshold_issues", return_value=["synthetic threshold issue"]):
                     with self.assertRaisesRegex(SystemExit, "Country-group threshold policy failed"):
-                        self._run_validator_without_master_parity([])
+                        self._run_validator_without_master_parity([
+                            "--baseline", str(baseline),
+                            "--threshold-baseline", str(baseline),
+                        ])
     def test_discovery_merge_preserves_existing_international_blocks_byte_for_byte(self):
         import json
 
