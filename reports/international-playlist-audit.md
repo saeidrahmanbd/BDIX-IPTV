@@ -1,16 +1,16 @@
 # International Playlist Organization Audit
 
-- Entries before: 4172
-- Entries after: 4172
+- Entries before: 4221
+- Entries after: 4221
 - Channel names normalized: 0
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1736
-- Pre-existing Review rows preserved: **1264**
+- Backup, Review and protected holding rows examined: 1777
+- Pre-existing Review rows preserved: **1269**
 - Protected/legacy rows quarantined in Review: **1**
-- Matching alternate streams retained in Backup: 462
+- Matching alternate streams retained in Backup: 498
 - True orphan Backup rows evaluated: 8
 - Eligible orphan Backup rows promoted to primary: 0
 - Clearly identified Adult orphans restored to Adult: 0
@@ -50,14 +50,14 @@
 - Estonia: 8
 - France: 31
 - Germany: 74
-- Greece: 10
+- Greece: 11
 - Hungary: 13
 - Indian Bangla: 36
 - Indian Entertainment: 245
 - Indian Movies: 74
 - Indian Music: 64
 - Indonesia: 6
-- International: 87
+- International: 91
 - Iran: 20
 - Iraq: 7
 - Italy: 34
@@ -81,13 +81,13 @@
 - Sweden: 52
 - Türkiye: 13
 - Ukraine: 16
-- United Arab Emirates: 12
+- United Arab Emirates: 13
 - United Kingdom: 40
-- United States: 227
+- United States: 233
 - Uzbekistan: 5
 - Venezuela: 6
 - Vietnam: 11
-- Review: 1287
-- Backup: 462
+- Review: 1288
+- Backup: 498
 - Adult: 392
 - Fashion TV: 1
