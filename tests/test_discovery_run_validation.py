@@ -906,7 +906,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             )
             baseline.write_text(baseline_text, encoding="utf-8")
             report.write_text("# Report\n", encoding="utf-8")
-            with patch.object(validation, "probe_url", side_effect=lambda url: ("verified", "HLS playlist response") if "old-queue" in url else ("unknown", "HTTP 403")):
+            with patch.object(validation, "probe_url", side_effect=lambda url: ("verified", "HLS playlist response") if "owner-queue" in url else ("unknown", "HTTP 403")):
                 with patch.object(
                     validation,
                     "ensure_local_logo",
