@@ -64,8 +64,8 @@ Automatically generated from the current playlist files and latest published rep
 | Primary entries (excluding queues) | 925 | 2,447 |
 | Backup | 467 | 499 |
 | Review | 144 | 1,286 |
-| New Channels | 1 | 0 |
-| New Backups | 10 | 0 |
+| New Channels | 2 | 0 |
+| New Backups | 9 | 0 |
 
 ### Master Playlist EPG & quality snapshot
 
@@ -75,12 +75,12 @@ Automatically generated from the current playlist files and latest published rep
 | IDs with EPG mapping | PENDING |
 | IDs with current/future source schedules | PENDING |
 | Local logo coverage | 100.0% |
-| Streams health-tested | 1,547 |
-| Stream health failures | 159 |
+| Streams health-tested | 1547 |
+| Stream health failures | 163 |
 | Pre-publish quality gate | PASS |
 | EPG publish freshness | STALE INPUTS |
-| EPG report generated | 23 Dec 2026, 06:24 UTC (stale input) |
-| EPG freshness checked | 23 Dec 2026, 06:24 UTC (stale input) |
+| EPG report generated | 23 Dec 2026, 06:24 UTC |
+| EPG freshness checked | 23 Dec 2026, 06:24 UTC |
 | Update report generated | 23 Dec 2026, 07:11 UTC |
 
 [Update Report](reports/Update%20Report.md) · [EPG Coverage & Mapping](reports/epg-coverage.md) · [EPG Publish Freshness](reports/epg-publish-freshness.md) · [Stream Health](reports/stream-health.md)
