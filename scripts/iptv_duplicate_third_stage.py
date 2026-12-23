@@ -231,7 +231,7 @@ def main():
        "No playlist entries are modified."]}
     OUT.parent.mkdir(parents=True,exist_ok=True)
     OUT.write_text(json.dumps(payload,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
-    lines=["# Third-stage verification: 53 flagged stream entries","",f"- Generated UTC: {payload['generated_utc']}",
+    lines=[f"# Third-stage verification: {len(results)} stream entries","",f"- Generated UTC: {payload['generated_utc']}",
       f"- Playlist blob SHA: {payload['playlist_blob_sha']}",f"- Entries verified: **{len(results)}**",
       f"- Pair comparisons: **{len(pairs)}**","", "## Probe outcomes","",
       "| Outcome | Entries |","|---|---:|"]+[f"| {k} | {v} |" for k,v in sorted(counts.items())]
