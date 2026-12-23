@@ -2804,56 +2804,10 @@ https://cdn.pishow.tv/ott/live/227/master.m3u8
 http://85.11.189.178:8080/bTV/index.m3u8
 #EXTINF:-1 tvg-id="BTVWorld.bd@SD" tvg-name="BTV World (1080p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-world.png" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",BTV World (1080p)
 https://www.btvlive.gov.bd/streams/ef8b8bbc-98b7-4ba7-a49d-a0adaf259d35/ES/d96eb7f4-83c2-4472-9597-3568390a8ebf/d96eb7f4-83c2-4472-9597-3568390a8ebf_3_playlist.m3u8
-#EXTINF:-1 tvg-id="46" tvg-name="BuddyStar HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",BuddyStar HD
-https://nomawnoijl.gpcdn.net/akash/buddystar/playlist.m3u8
-#EXTINF:-1 tvg-id="28" tvg-name="Cineedge HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Cineedge HD
-https://nomawnoijl.gpcdn.net/akash/cineedge/playlist.m3u8
-#EXTINF:-1 tvg-id="34" tvg-name="Crazy Ex" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Crazy Ex
-https://nomawnoijl.gpcdn.net/akash/crazy_ex/playlist.m3u8
-#EXTINF:-1 tvg-id="48" tvg-name="Crimes" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Crimes
-https://nomawnoijl.gpcdn.net/akash/crimes/playlist.m3u8
-#EXTINF:-1 tvg-id="42" tvg-name="Delicious" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Delicious
-https://nomawnoijl.gpcdn.net/akash/delicious/playlist.m3u8
-#EXTINF:-1 tvg-id="6" tvg-name="Ekattor HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Ekattor HD
-https://owrcovcrpy.gpcdn.net/bpk-tv/1705/output/index.m3u8
-#EXTINF:-1 tvg-id="53" tvg-name="Fighters" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Fighters
-https://nomawnoijl.gpcdn.net/akash/fighter/playlist.m3u8
-#EXTINF:-1 tvg-id="40" tvg-name="Flash Guys HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Flash Guys HD
-https://nomawnoijl.gpcdn.net/akash/flashguys/playlist.m3u8
-#EXTINF:-1 tvg-id="47" tvg-name="Funny Junior HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Funny Junior HD
-https://nomawnoijl.gpcdn.net/akash/funnyjunior/playlist.m3u8
-#EXTINF:-1 tvg-id="50" tvg-name="Intelligence" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Intelligence
-https://nomawnoijl.gpcdn.net/akash/intelligence/playlist.m3u8
-#EXTINF:-1 tvg-id="45" tvg-name="Joy" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Joy
-https://nomawnoijl.gpcdn.net/akash/joy/playlist.m3u8
-#EXTINF:-1 tvg-id="56" tvg-name="Kids Stars" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Kids Stars
-https://nomawnoijl.gpcdn.net/akash/kidsstars/playlist.m3u8
-#EXTINF:-1 tvg-id="55" tvg-name="Lucky Family" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Lucky Family
-https://nomawnoijl.gpcdn.net/akash/luckyfamily/playlist.m3u8
-#EXTINF:-1 tvg-id="43" tvg-name="Luxell HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Luxell HD
-https://nomawnoijl.gpcdn.net/akash/luxell/playlist.m3u8
-#EXTINF:-1 tvg-id="44" tvg-name="Nikki" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Nikki
-https://nomawnoijl.gpcdn.net/akash/nikky/playlist.m3u8
-#EXTINF:-1 tvg-id="27" tvg-name="Originals" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Originals
-https://nomawnoijl.gpcdn.net/akash/originals/playlist.m3u8
-#EXTINF:-1 tvg-id="41" tvg-name="Party Universe" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Party Universe
-https://nomawnoijl.gpcdn.net/akash/partyuniverse/playlist.m3u8
 #EXTINF:-1 tvg-id="RupashiBanglaTV.bd@SD" tvg-name="Rupashi Bangla TV (720p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rupashi-bangla-tv.png" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Rupashi Bangla TV (720p)
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="38" tvg-name="Screem" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Screem
-https://nomawnoijl.gpcdn.net/akash/screem/playlist.m3u8
-#EXTINF:-1 tvg-id="51" tvg-name="Sports Range" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Sports Range
-https://nomawnoijl.gpcdn.net/akash/sportrange/playlist.m3u8
 #EXTINF:-1 tvg-id="StarNews.bd@SD" tvg-name="Star News (1080p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-news-d2ebe2c9db7489d967a9.png" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Star News (1080p)
 http://103.135.253.32:8080/Star-News/index.m3u8
-#EXTINF:-1 tvg-id="33" tvg-name="Superrix HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Superrix HD
-https://nomawnoijl.gpcdn.net/akash/superrix/playlist.m3u8
-#EXTINF:-1 tvg-id="52" tvg-name="Thunder" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Thunder
-https://nomawnoijl.gpcdn.net/akash/thunder/playlist.m3u8
-#EXTINF:-1 tvg-id="49" tvg-name="True Stories" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",True Stories
-https://nomawnoijl.gpcdn.net/akash/truestories/playlist.m3u8
-#EXTINF:-1 tvg-id="30" tvg-name="Uniques HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Uniques HD
-https://nomawnoijl.gpcdn.net/akash/uniques/playlist.m3u8
 #EXTINF:-1 tvg-id="7XMusic.in@SD" tvg-name="7X Music (576p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7x-music.png" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",7X Music (576p)
 http://51.75.127.199:3141/7xmusic/index.m3u8
 #EXTINF:-1 tvg-id="AajEntertainment.pk@SD" tvg-name="Aaj Entertainment (1080p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aaj-entertainment.png" tvg-country="PK" x-discovery-source-country="PK" group-title="New Channels",Aaj Entertainment (1080p)
