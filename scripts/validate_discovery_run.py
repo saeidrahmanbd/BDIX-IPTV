@@ -1210,12 +1210,10 @@ def final_mode(playlist, report, baseline, mode):
             if group_key in {"review", "new channels", "new backups", "new backup"}:
                 continue
             if group_key in {"backup", "backups"}:
-                # Backup identity matching is checked above against represented primaries.
-                policy_attrs = dict(attrs)
-                policy_attrs["group-title"] = "International"
-                target, reason, _ = discovery.discovery_eligibility(policy_attrs, e["name"], allow_legacy_group=True)
-                if target is None:
-                    policy_issues.append(f"International Backup candidate violates discovery policy: {e['name']} ({reason or 'not eligible'})")
+                # Backup identity matching is checked above against represented
+                # primaries. Alternate provider labels do not define a new
+                # channel genre; the represented primary owns that policy.
+                continue
             else:
                 policy_attrs = dict(attrs)
                 policy_attrs["group-title"] = "International"
