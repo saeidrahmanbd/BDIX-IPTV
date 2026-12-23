@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-23T09:23:14+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-23T09:28:47+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12166
 - Existing playlist records: 4172
@@ -102,7 +102,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2026-12-23T09:24:26+06:00
+- Run timestamp: 2026-12-23T09:30:08+06:00
 - Mode: international
 - New discovery entries probed: 55
 - Verified live media responses: 44
@@ -113,7 +113,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Alternate streams classified as New Backups (primary queued this run): 0
 - Alternates excluded because no surviving primary identity remained: 0
 - Unverified Adult candidates excluded: 0
-- Definitively dead new candidates removed: 5
+- Definitively dead new candidates removed: 6
 - Duplicate newly discovered stream entries removed: 0
 - Duplicate primary candidates reclassified as alternate streams: 0
 - Existing country groups changed by discovery: 0
@@ -134,7 +134,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - 43.252.18.195: dead=1; examples: D Music [ ]
 - acceso.radiosportstv.online: unknown=1; examples: Zona Music TV
 - amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv: verified=1; examples: Zee Aflam [ ]
-- app.ncare.live: unknown=1; examples: ATN Music
+- app.ncare.live: dead=1; examples: ATN Music
 - bantel-cdn1.iptvperu.tv: unknown=1; examples: HBO Signature Latin America
 - cdn4.mjunoon.tv: dead=1; examples: 8XM
 - d29u7uq3k6xqk0.cloudfront.net: verified=1; examples: Vevo '90s
@@ -146,7 +146,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - webtv.topwebhost.gr: verified=1; examples: Real Music TV
 
 ### Stream probe details
-- quarantined in Review: inconclusive International candidate ATN Music — not confirmed dead or live: HTTP 500; access/availability could not be confirmed.
+- Excluded newly discovered ATN Music from Bangladesh — HTTP 404 confirmed by 3 independent attempts.
 - quarantined in Review: inconclusive International candidate Zona Music TV — not confirmed dead or live: connection could not be confirmed: URLError.
 - Kept Real Music TV in Greece without tvg-logo — no authentic local repository asset was available.
 - Excluded newly discovered D Music [ ] from International — HTTP 404 confirmed by 3 independent attempts.
@@ -164,9 +164,9 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2026-12-23T09:24:27+06:00
+- Run timestamp: 2026-12-23T09:30:08+06:00
 - Validation status: FAIL
-- M3U entries parsed: 4222
+- M3U entries parsed: 4221
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: failed
@@ -178,7 +178,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Inconclusive new streams are retained in Review; definitive dead streams are excluded.
 - New permanent-group entries in this run: 8
 - New Backup entries in this run: 36
-- New Review entries in this run: 6
+- New Review entries in this run: 5
 
 ### Blockers
 - New International primary/alternate violates Movies/Music policy: AMC Europe Poland — channel is not clearly Movies or Music
