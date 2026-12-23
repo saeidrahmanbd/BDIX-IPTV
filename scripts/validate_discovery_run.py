@@ -1129,6 +1129,11 @@ def final_mode(playlist, report, baseline, mode):
         group_key = entry["group"].casefold()
         if group_key in {"review", *obsolete_groups}:
             continue
+        if group_key in {"backup", "backups"}:
+            # Backup rows are alternates, not independent channel discoveries.
+            # Their identity must already match a represented permanent primary
+            # (checked above); the primary owns the country/genre policy.
+            continue
         policy_attrs = dict(entry["attrs"])
         policy_attrs["group-title"] = "International"
         target, reason, verified_country = discovery.discovery_eligibility(
