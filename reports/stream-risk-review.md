@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-23T04:32:30+00:00**
-IPTV-Playlist.m3u SHA-256: **5553a33b1df6768ab5689d07352ccc7cf7f3950b2b20c14b612a5f5e822396d9**
+Generated: **2026-12-23T05:00:15+00:00**
+IPTV-Playlist.m3u SHA-256: **673d8f92848bd06980c9a46b1fa1290bf229346fe054532b14423b57cfa708ad**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -22,9 +22,9 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1949 |
-| Reachable | 1341 |
-| Failed this check | 608 |
+| Streams tested | 1869 |
+| Reachable | 1384 |
+| Failed this check | 485 |
 | Persistent failures (3+ consecutive) | 93 |
 
 ### Persistent failures
@@ -54,7 +54,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Bollywood** — Review — consecutive failed days: **23** — HTTP 404
 - **CCV** — Review — consecutive failed days: **16** — HTTP 404
 - **CNN** — Review — consecutive failed days: **15** — HTTP 404
-- **Channel 16** — Review — consecutive failed days: **4** — Timeout
+- **Channel 16** — Review — consecutive failed days: **4** — HTTP 404
 - **Channel 24** — Review — consecutive failed days: **15** — HTTP 404
 - **Channel I** — Review — consecutive failed days: **6** — HTTP 404
 - **Channel I** — Review — consecutive failed days: **15** — HTTP 404
@@ -185,9 +185,9 @@ Credentials are intentionally redacted; only the host and safe route pattern are
 | Sony Sports Ten 3 | Sports | rgkkw.live:8080 | /live/[REDACTED]/[REDACTED]/98863.ts |
 | Star Sports Select 2 | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/148801.ts |
 | Ten Sports | Sports | rgkkw.live | /live/[REDACTED]/[REDACTED]/98.ts |
-| Star Movies | International | rgkkw.live | /live/[REDACTED]/[REDACTED]/98842.ts |
 | TLC | Documentaries | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/36.ts |
 | Travel XP Bangla | Documentaries | premiumtvs.space | /live/[REDACTED]/[REDACTED]/20622.ts |
+| Star Movies | Backup | rgkkw.live | /live/[REDACTED]/[REDACTED]/98842.ts |
 | Nexus TV | Backup | premiumtvs.space | /live/[REDACTED]/[REDACTED]/411.ts |
 | Sony Entertainment | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/144.ts |
 | Sony Max | Backup | rgkkw.live:80 | /live/[REDACTED]/[REDACTED]/151.ts |
