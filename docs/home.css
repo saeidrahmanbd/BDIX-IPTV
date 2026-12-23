@@ -2,7 +2,7 @@
 :root{color-scheme:light;--ink:#15243b;--muted:#607086;--line:#e2e8f0;--paper:#fff;--canvas:#f5f8fc;--navy:#10233f;--blue:#2563eb;--teal:#0f8b78;--radius:20px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:#1d5ecb;text-underline-offset:3px}
 a:hover{color:#12449a}
 button{font:inherit}
