@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-23T06:43:17+00:00**
-Source playlist SHA-256: **2556a09c5d1e9fe568784cfcc76957053616cc9a3427fd8cc690d6e7a219b1e1**
+Generated: **2026-12-23T07:10:22+00:00**
+Source playlist SHA-256: **b10953f4602af05b69e654e55afe917fbfaeee93077b9fda82591be3e8c3bb21**
 
 Status: **PASS**
 
@@ -9,7 +9,7 @@ Status: **PASS**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
-- Primary streams quarantined: **1**
+- Primary streams quarantined: **0**
 - Review entries reclassified: **0**
 - Review entries promoted: **0**
 - Review entries deleted: **0**
@@ -30,13 +30,13 @@ Status: **PASS**
 - Entries missing tvg-language: **11**
 - Raw resolution/geoblock name tags: **11**
 - Missing logos in active groups: **0**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **11**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
-- Entries removed this run: **10**
-- Entries modified this run: **2**
+- Entries removed this run: **0**
+- Entries modified this run: **0**
 
 ## Protected-queue policy
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
@@ -66,17 +66,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-- **Abzy Movies (480p)**
-- **Madani Channel Bangla (1080p)**
-- **9X Jhakaas (1080p)**
-- **9X Tashan (1080p)**
-- **Bhojpuri Cinema (576p)**
-- **Epic TV Digital (1080p)**
-- **Isai Aruvi (576p)**
-- **Star Movies HD (1080p)**
-- **Zee Action (576p)**
-- **Zee Bangla HD (720p)**
-- **Zee Telugu HD (576p)**
+None.
 
 ## Metadata conflicts
 

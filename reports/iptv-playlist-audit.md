@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-23T06:43:16.725818+00:00**
-Source playlist SHA-256: **2556a09c5d1e9fe568784cfcc76957053616cc9a3427fd8cc690d6e7a219b1e1**
+Generated: **2026-12-23T07:10:20.974447+00:00**
+Source playlist SHA-256: **b10953f4602af05b69e654e55afe917fbfaeee93077b9fda82591be3e8c3bb21**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -16,10 +16,10 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Cross-queue same-ID name variants (review): **4**
 - Cross-queue normalized-name/different-ID groups (review): **6**
 - Cross-country backup collisions: **0**
-- IDs with multiple logo references: **1**
+- IDs with multiple logo references: **2**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **0**
-- Missing logos in review queues (review only): **11**
+- Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1547**
 - Duplicate primary identities: **0**
@@ -1375,7 +1375,7 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1536**
+- Healthy/local references: **1547**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1388,18 +1388,8 @@ None.
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
-- **Abzy Movies (480p)** [abzymovies.in@sd]
-- **Madani Channel Bangla (1080p)** [madanichannelbangla.bd@sd]
-- **9X Jhakaas (1080p)** [9xjhakaas.in@sd]
-- **9X Tashan (1080p)** [9xtashan.in@sd]
-- **Bhojpuri Cinema (576p)** [bhojpuricinema.in@sd]
-- **Epic TV Digital (1080p)** [epictv.in@digital]
-- **Isai Aruvi (576p)** [isaiaruvi.in@sd]
-- **Star Movies HD (1080p)** [starmovies.in@hd]
-- **Zee Action (576p)** [zeeaction.in@sd]
-- **Zee Bangla HD (720p)** [zeebangla.in@hd]
-- **Zee Telugu HD (576p)** [zeetelugu.in@hd]
-- missing: **11**
+None.
+- missing: **0**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**
