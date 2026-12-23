@@ -310,23 +310,27 @@ def main(argv=None):
                 raise SystemExit(f"New International discovery row has an unsafe or tokenized URL: {name!r}.")
             if group_key in {"new channels", "new backups", "new backup"}:
                 raise SystemExit(f"Obsolete International discovery queue group remains after migration: {group!r} ({name}).")
-            target, reason, code = new_discovery_policy_result(a, name)
-            if target is None:
-                raise SystemExit(f"New International discovery row violates country/genre policy: {name!r} ({reason or 'not eligible'}).")
-            genre = discovery.infer_genre({**a, "group-title": "International"}, name)
-            declared = (a.get("tvg-content") or "").strip()
-            if genre not in {"Movies", "Music"} or declared.casefold() != genre.casefold():
-                raise SystemExit(f"New International discovery row must declare verified Movies/Music tvg-content: {name!r}.")
-            if code not in discovery.ISO_CODES:
-                raise SystemExit(f"New International discovery row has unknown country evidence: {name!r}.")
             all_matches = discovery.matching_identity_records(known_identity_index, a, name)
             primary_matches = discovery.matching_identity_records(known_primary_index, a, name)
             primary_matches += discovery.matching_identity_records(new_primary_index, a, name)
             if group_key == "backup":
                 if not primary_matches:
                     raise SystemExit(f"New Backup stream has no represented permanent primary identity: {name!r}.")
-            elif all_matches:
-                raise SystemExit(f"New primary identity already exists elsewhere; alternate belongs in Backup: {name!r}.")
+                # A verified alternate inherits the identity and content policy
+                # of its represented primary. Do not infer genre from an
+                # alternate's provider label (e.g. AMC/SYFY package names).
+            else:
+                if all_matches:
+                    raise SystemExit(f"New primary identity already exists elsewhere; alternate belongs in Backup: {name!r}.")
+                target, reason, code = new_discovery_policy_result(a, name)
+                if target is None:
+                    raise SystemExit(f"New International discovery row violates country/genre policy: {name!r} ({reason or 'not eligible'}).")
+                genre = discovery.infer_genre({**a, "group-title": "International"}, name)
+                declared = (a.get("tvg-content") or "").strip()
+                if genre not in {"Movies", "Music"} or declared.casefold() != genre.casefold():
+                    raise SystemExit(f"New International discovery row must declare verified Movies/Music tvg-content: {name!r}.")
+                if code not in discovery.ISO_CODES:
+                    raise SystemExit(f"New International discovery row has unknown country evidence: {name!r}.")
             for identity_key in discovery.identity_index_keys(a, name):
                 known_identity_index.setdefault(identity_key, []).append(a)
                 if group_key != "backup":
