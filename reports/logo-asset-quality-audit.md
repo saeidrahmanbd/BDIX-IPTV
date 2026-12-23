@@ -1,6 +1,6 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-23T09:24:19+00:00**
+Generated: **2026-12-23T09:47:38+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
@@ -19,7 +19,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Exact-byte duplicate asset clusters: **791**
 - Playlist references whose asset stem differs from the normalized channel name: **2074**
 - Unreferenced image assets immediately inside logos/: **1201** (not deleted; other tooling or playlists may use them)
-- Technical read/repair errors: **2**
+- Technical read/repair errors: **1**
 
 ## Safe repairs applied
 
@@ -51,7 +51,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | Asset | Detected format | Error |
 |---|---|---|
 | logos/cbn-tv-usa.png |  | cannot identify image file 'logos/cbn-tv-usa.png' |
-| logos/generated-fallback-sky-cinema-drama.png |  | cannot identify image file 'logos/generated-fallback-sky-cinema-drama.png' |
 
 ## Small assets requiring visual review
 
