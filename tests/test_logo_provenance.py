@@ -1,6 +1,7 @@
 """Regression tests for logo provenance classification (the The Movie Club +2 failure)."""
 import json
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -280,6 +281,64 @@ class NormalizeRegistryTests(unittest.TestCase):
         before = json.dumps(registry, sort_keys=True)
         prov.normalize_registry(registry)
         self.assertEqual(json.dumps(registry, sort_keys=True), before)
+
+
+
+
+class OwnerApprovedSkyCinemaFallbackTests(unittest.TestCase):
+    SPECS = (
+        ("Sky Cinema Comedy", "SkyCinemaComedy.it@SD", "generated-fallback-sky-cinema-comedy.png",
+         "https://commons.wikimedia.org/wiki/File:Sky_Cinema_Comedy_-_Logo_2021.png"),
+        ("Sky Cinema Drama", "SkyCinemaDrama.it@SD", "generated-fallback-sky-cinema-drama.png",
+         "https://commons.wikimedia.org/wiki/File:Sky_Cinema_Drama_-_Logo_2021.png"),
+    )
+
+    def test_current_sky_cinema_rows_have_local_pngs_and_disclosed_fallback_provenance(self):
+        playlist_text = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8")
+        registry = json.loads((ROOT / "reports/logo-source-registry.json").read_text(encoding="utf-8"))
+        for channel, channel_id, filename, commons_url in self.SPECS:
+            with self.subTest(channel=channel):
+                logo_url = repair.raw_url(filename)
+                matching = []
+                for line in playlist_text.splitlines():
+                    if not line.startswith("#EXTINF:") or f'tvg-name="{channel}"' not in line:
+                        continue
+                    meta = dict(re.findall(r'([\w-]+)="([^"]*)"', line))
+                    matching.append(meta)
+                self.assertEqual(len(matching), 2)
+                self.assertTrue(all(meta.get("tvg-logo") == logo_url for meta in matching))
+                asset = ROOT / "logos" / filename
+                self.assertTrue(asset.is_file())
+                self.assertTrue(asset.read_bytes().startswith(b"\x89PNG\r\n\x1a\n"))
+                key = f"International-Playlist.m3u|{channel_id}|{channel}|{logo_url}"
+                self.assertIn(key, registry)
+                record, match = prov.resolve_provenance(
+                    registry, "International-Playlist.m3u", channel_id, channel, logo_url
+                )
+                verdict = prov.classify_logo(record, match, logo_url)
+                self.assertEqual(verdict["status"], "generated_fallback")
+                self.assertTrue(verdict["fallback_is_disclosed"])
+                self.assertEqual(verdict["problems"], [])
+                self.assertIn("unofficial fallback", record["notes"].casefold())
+                self.assertIn("not an official broadcaster logo", record["notes"].casefold())
+                self.assertIn(commons_url, record["notes"])
+
+    def test_repair_script_retains_only_exact_disclosed_owner_approved_fallbacks(self):
+        registry = json.loads((ROOT / "reports/logo-source-registry.json").read_text(encoding="utf-8"))
+        for channel, channel_id, filename, _commons_url in self.SPECS:
+            with self.subTest(channel=channel):
+                logo_url = repair.raw_url(filename)
+                meta = {"tvg-id": channel_id, "channel-id": channel_id}
+                self.assertTrue(repair.is_owner_approved_generated_fallback(
+                    "International-Playlist.m3u", meta, channel, logo_url, registry
+                ))
+                self.assertFalse(repair.is_owner_approved_generated_fallback(
+                    "International-Playlist.m3u", meta, channel + " HD", logo_url, registry
+                ))
+                self.assertFalse(repair.is_owner_approved_generated_fallback(
+                    "International-Playlist.m3u", meta, channel, logo_url, {}
+                ))
+
 
 
 if __name__ == "__main__":
