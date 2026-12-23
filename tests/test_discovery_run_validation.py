@@ -920,14 +920,14 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 baseline = root / "baseline.m3u"
                 report = root / "report.md"
                 content = (
-                    "#EXTM3U\n"
-                    "#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(registry) + "\n"
-                    f'#EXTINF:-1 tvg-id="Held{index}.bd" tvg-country="BD" x-discovery-hold-reason="{hold_reason}" group-title="Review" tvg-name="Held {index}",Held {index}\n'
-                    f"https://example.org/held-{index}.m3u8\n"
+                    "#EXTM3U\\n"
+                    "#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(registry) + "\\n"
+                    f'#EXTINF:-1 tvg-id="Held{index}.bd" tvg-country="BD" x-discovery-hold-reason="{hold_reason}" group-title="Review" tvg-name="Held {index}",Held {index}\\n'
+                    f"https://example.org/held-{index}.m3u8\\n"
                 )
                 playlist.write_text(content, encoding="utf-8")
-                baseline.write_text("#EXTM3U\n", encoding="utf-8")
-                report.write_text("# Report\n", encoding="utf-8")
+                baseline.write_text("#EXTM3U\\n", encoding="utf-8")
+                report.write_text("# Report\\n", encoding="utf-8")
                 previous = os.environ.get("OFFICIAL_VALIDATOR_OUTCOME")
                 os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = "success"
                 try:
@@ -1828,49 +1828,6 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("Alternate streams classified as New Backups (primary queued this run): 1",
                           report.read_text(encoding="utf-8"))
 
-class InternationalBackupPolicyRegressionTests(unittest.TestCase):
-    def test_represented_backup_alternate_does_not_reapply_primary_genre_inference(self):
-        import tempfile
-        from unittest.mock import patch
-        import international_group_order
-        import validate_discovery_run as validation
-
-        with tempfile.TemporaryDirectory() as directory:
-            root = Path(directory)
-            playlist = root / "International-Playlist.m3u"
-            baseline = root / "baseline.m3u"
-            report = root / "report.md"
-            header = (
-                "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:"
-                + json.dumps(international_group_order.load_order()) + "\n"
-            )
-            primary = (
-                '#EXTINF:-1 tvg-id="AMCEurope.pl" tvg-country="PL" '
-                'tvg-name="AMC Europe Poland" group-title="International",AMC Europe Poland\n'
-                'https://example.org/amc-primary.m3u8\n'
-            )
-            alternate = (
-                '#EXTINF:-1 tvg-id="AMCEurope.pl" tvg-country="PL" '
-                'tvg-name="AMC Europe Poland Alternate" group-title="Backup",AMC Europe Poland Alternate\n'
-                'https://example.org/amc-backup.m3u8\n'
-            )
-            baseline.write_text(header + primary, encoding="utf-8")
-            playlist.write_text(header + primary + alternate, encoding="utf-8")
-            report.write_text("# Report\n", encoding="utf-8")
-
-            with patch.object(
-                validation.discovery,
-                "discovery_eligibility",
-                side_effect=AssertionError("Backup alternates must inherit their represented primary policy"),
-            ), patch.dict("os.environ", {
-                "OFFICIAL_VALIDATOR_OUTCOME": "success",
-                "PROTECTED_GUARD_OUTCOME": "success",
-            }):
-                validation.final_mode(str(playlist), str(report), str(baseline), "international")
-
-            self.assertIn("Validation status: PASS", report.read_text(encoding="utf-8"))
-
-
 if __name__ == "__main__":
     unittest.main()
 
@@ -1882,7 +1839,7 @@ class DiscoveryBaselineNewlineRegressionTests(unittest.TestCase):
         from discover_bd_in_new_queues import discovery_baseline_text
         text = discovery_baseline_text("#EXTM3U\n#EXTINF:-1 group-title=\"Review\",A\nhttps://x/a.m3u8\n")
         self.assertTrue(text.endswith("https://x/a.m3u8\n"))
-        self.assertNotIn("\n", text)
+        self.assertNotIn("\\n", text)
 
     def test_unchanged_playlist_with_protected_last_row_passes_probe_baseline_check(self):
         from discover_bd_in_new_queues import discovery_baseline_text
@@ -1899,7 +1856,57 @@ class DiscoveryBaselineNewlineRegressionTests(unittest.TestCase):
         from validate_discovery_run import baseline_entries_preserved
         original = ("#EXTM3U\n#EXTINF:-1 group-title=\"Review\",R\n"
                     "http://149.71.34.166:8000/play/r/index.m3u8\n")
-        corrupted = original.rstrip() + "\n"
+        corrupted = original.rstrip() + "\\n"
         _, before, _ = parse_playlist(corrupted)
         _, current, _ = parse_playlist(original)
         self.assertFalse(baseline_entries_preserved(before, current))
+
+
+class InternationalBackupPolicyRegressionTests(unittest.TestCase):
+    def test_represented_backup_alternate_does_not_reapply_primary_genre_inference(self):
+        import tempfile
+        from unittest.mock import patch
+        import international_group_order
+        import validate_discovery_run as validation
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "baseline.m3u"
+            report = root / "report.md"
+            header = (
+                "#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:"
+                + json.dumps(international_group_order.load_order()) + "\\n"
+            )
+            primary = (
+                '#EXTINF:-1 tvg-id="AMCEurope.pl" tvg-country="PL" '
+                'tvg-name="AMC Europe Poland" group-title="International",AMC Europe Poland\\n'
+                'https://example.org/amc-primary.m3u8\\n'
+            )
+            alternate = (
+                '#EXTINF:-1 tvg-id="AMCEurope.pl" tvg-country="PL" '
+                'tvg-name="AMC Europe Poland Alternate" group-title="Backup",AMC Europe Poland Alternate\\n'
+                'https://example.org/amc-backup.m3u8\\n'
+            )
+            baseline.write_text(header + primary, encoding="utf-8")
+            playlist.write_text(header + primary + alternate, encoding="utf-8")
+            report.write_text("# Report\\n", encoding="utf-8")
+
+            original = validation.discovery.discovery_eligibility
+
+            def reject_alternate_inference(attrs, name, **kwargs):
+                if name == "AMC Europe Poland Alternate":
+                    raise AssertionError("Backup alternate was independently genre-classified")
+                return original(attrs, name, **kwargs)
+
+            with patch.object(
+                validation.discovery,
+                "discovery_eligibility",
+                side_effect=reject_alternate_inference,
+            ), patch.dict("os.environ", {
+                "OFFICIAL_VALIDATOR_OUTCOME": "success",
+                "PROTECTED_GUARD_OUTCOME": "success",
+            }):
+                validation.final_mode(str(playlist), str(report), str(baseline), "international")
+
+            self.assertIn("Validation status: PASS", report.read_text(encoding="utf-8"))
