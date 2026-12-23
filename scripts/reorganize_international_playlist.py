@@ -9,7 +9,7 @@ import re
 import unicodedata
 import urllib.parse
 import sys
-from collections import Counter
+import os
 import discover_international_channels as discovery
 import discover_bd_in_new_queues as bd_policy
 import international_group_order as group_order_policy
