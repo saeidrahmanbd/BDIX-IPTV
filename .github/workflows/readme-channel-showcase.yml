@@ -50,7 +50,10 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             git clean -fd
-            python scripts/update_readme_channel_showcase.py
+            if [ "$GITHUB_EVENT_NAME" != "workflow_run" ]; then
+              python scripts/update_readme_channel_showcase.py
+            fi
+            python scripts/update_readme_stats.py
             git add README.md
             if git diff --cached --quiet; then
               echo "README showcase is already current."
