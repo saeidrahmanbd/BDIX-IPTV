@@ -721,7 +721,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertNotIn("Fresh Candidate", output)
             self.assertIn('tvg-name="Old Queue Row"', output)
             self.assertEqual(probe.call_count, 2)
-            logo_repair.assert_not_called()
+            logo_repair.assert_called_once()
             self.assertIn("inconclusive candidates excluded from discovery queues: 1", report.read_text(encoding="utf-8").casefold())
 
     def test_final_iptv_validation_ignores_country_logo_and_preexisting_playlist_duplicates(self):
