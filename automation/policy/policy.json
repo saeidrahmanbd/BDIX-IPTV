@@ -9,7 +9,7 @@
       "allowed_changes": ["evidence_based_metadata_repair","authentic_local_logo_repair","append_discovery_to_manual_queues"],
       "manual_queues": ["New Channels","New Backups"],
       "owner_controlled_queues": ["Backup","Review","New Channels","New Backups"],
-      "discovery": {"countries":["BD","IN"],"uncertain_country_or_logo":"warning_only","queue_visibility_in_xtream":false},
+      "discovery": {"countries":["BD","IN","PK"],"genres":{"BD":["all"],"IN":["music","movies","entertainment"],"PK":["music","movies","entertainment"]},"country_evidence":"country-coded-channel-id-or-exact-stream-name-country-match-on-two-independent-source-hosts","stream_requirement":"automated_probe_must_verify_playable_media_before_queue_insertion","uncertain_country_or_logo":"country_uncertain_reject; logo_uncertain_warning_only","queue_visibility_in_xtream":false},
       "stream_failure_action": "diagnostic_only",
       "existing_row_promotion_or_demotion": "forbidden"
     },
