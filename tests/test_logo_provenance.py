@@ -1,6 +1,7 @@
 """Regression tests for logo provenance classification (the The Movie Club +2 failure)."""
 import json
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -323,30 +324,20 @@ class OwnerApprovedSkyCinemaFallbackTests(unittest.TestCase):
                 self.assertIn(commons_url, record["notes"])
 
     def test_repair_script_retains_only_exact_disclosed_owner_approved_fallbacks(self):
-        original_cwd = os.getcwd()
-        with tempfile.TemporaryDirectory() as directory:
-            try:
-                os.chdir(directory)
-                Path("logos").mkdir()
-                for channel, channel_id, filename, _commons_url in self.SPECS:
-                    write_png(Path("logos") / filename)
-                    logo_url = repair.raw_url(filename)
-                    registry = {
-                        f"International-Playlist.m3u|{channel_id}|{channel}|{logo_url}":
-                            prov.canonical_fallback_record()
-                    }
-                    meta = {"tvg-id": channel_id, "channel-id": channel_id}
-                    self.assertTrue(repair.is_owner_approved_generated_fallback(
-                        "International-Playlist.m3u", meta, channel, logo_url, registry
-                    ))
-                    self.assertFalse(repair.is_owner_approved_generated_fallback(
-                        "International-Playlist.m3u", meta, channel + " HD", logo_url, registry
-                    ))
-                    self.assertFalse(repair.is_owner_approved_generated_fallback(
-                        "International-Playlist.m3u", meta, channel, logo_url, {}
-                    ))
-            finally:
-                os.chdir(original_cwd)
+        registry = json.loads((ROOT / "reports/logo-source-registry.json").read_text(encoding="utf-8"))
+        for channel, channel_id, filename, _commons_url in self.SPECS:
+            with self.subTest(channel=channel):
+                logo_url = repair.raw_url(filename)
+                meta = {"tvg-id": channel_id, "channel-id": channel_id}
+                self.assertTrue(repair.is_owner_approved_generated_fallback(
+                    "International-Playlist.m3u", meta, channel, logo_url, registry
+                ))
+                self.assertFalse(repair.is_owner_approved_generated_fallback(
+                    "International-Playlist.m3u", meta, channel + " HD", logo_url, registry
+                ))
+                self.assertFalse(repair.is_owner_approved_generated_fallback(
+                    "International-Playlist.m3u", meta, channel, logo_url, {}
+                ))
 
 
 
