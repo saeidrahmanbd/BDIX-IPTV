@@ -1828,6 +1828,49 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("Alternate streams classified as New Backups (primary queued this run): 1",
                           report.read_text(encoding="utf-8"))
 
+class InternationalBackupPolicyRegressionTests(unittest.TestCase):
+    def test_represented_backup_alternate_does_not_reapply_primary_genre_inference(self):
+        import tempfile
+        from unittest.mock import patch
+        import international_group_order
+        import validate_discovery_run as validation
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            playlist = root / "International-Playlist.m3u"
+            baseline = root / "baseline.m3u"
+            report = root / "report.md"
+            header = (
+                "#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:"
+                + json.dumps(international_group_order.load_order()) + "\\n"
+            )
+            primary = (
+                '#EXTINF:-1 tvg-id="AMCEurope.pl" tvg-country="PL" '
+                'tvg-name="AMC Europe Poland" group-title="International",AMC Europe Poland\\n'
+                'https://example.org/amc-primary.m3u8\\n'
+            )
+            alternate = (
+                '#EXTINF:-1 tvg-id="AMCEurope.pl" tvg-country="PL" '
+                'tvg-name="AMC Europe Poland Alternate" group-title="Backup",AMC Europe Poland Alternate\\n'
+                'https://example.org/amc-backup.m3u8\\n'
+            )
+            baseline.write_text(header + primary, encoding="utf-8")
+            playlist.write_text(header + primary + alternate, encoding="utf-8")
+            report.write_text("# Report\\n", encoding="utf-8")
+
+            with patch.object(
+                validation.discovery,
+                "discovery_eligibility",
+                side_effect=AssertionError("Backup alternates must inherit their represented primary policy"),
+            ), patch.dict("os.environ", {
+                "OFFICIAL_VALIDATOR_OUTCOME": "success",
+                "PROTECTED_GUARD_OUTCOME": "success",
+            }):
+                validation.final_mode(str(playlist), str(report), str(baseline), "international")
+
+            self.assertIn("Validation status: PASS", report.read_text(encoding="utf-8"))
+
+
 if __name__ == "__main__":
     unittest.main()
 
