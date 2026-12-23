@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Refresh the README statistics block from current playlists and generated reports."""
 from __future__ import annotations
+import hashlib
 import re
 from collections import Counter
 from datetime import datetime
@@ -51,9 +52,20 @@ def build_block() -> str:
     update = UPDATE_REPORT.read_text(encoding="utf-8")
     epg = EPG_REPORT.read_text(encoding="utf-8")
     freshness = FRESHNESS_REPORT.read_text(encoding="utf-8")
-    epg_audited = metric(epg, r"Active unique playlist channel IDs audited:\s*\*\*(\d+)\*\*", "EPG audited IDs")
-    epg_mapped = metric(epg, r"IDs with an EPG source mapping:\s*\*\*([^*]+)\*\*", "EPG mapped IDs")
-    epg_covered = metric(epg, r"IDs with usable current/future source schedules[^:]*:\s*\*\*([^*]+)\*\*", "EPG programme coverage")
+    fingerprint = re.search(
+        r"(?m)^- IPTV-Playlist\\.m3u SHA-256:\\s*\\*\\*([a-f0-9]{64})\\*\\*\\s*$",
+        epg,
+        re.I,
+    )
+    freshness_status = metric(freshness, r"Status:\\s*\\*\\*([^*]+)\\*\\*", "EPG freshness status")
+    epg_current = bool(
+        fingerprint
+        and fingerprint.group(1).lower() == hashlib.sha256(MASTER.read_bytes()).hexdigest()
+        and freshness_status == "PASS"
+    )
+    epg_audited = metric(epg, r"Active unique playlist channel IDs audited:\\s*\\*(\\d+)\\*", "EPG audited IDs") if epg_current else "PENDING"
+    epg_mapped = metric(epg, r"IDs with an EPG source mapping:\\s*\\*\\*([^*]+)\\*\\*", "EPG mapped IDs") if epg_current else "PENDING"
+    epg_covered = metric(epg, r"IDs with usable current/future source schedules[^:]*:\\s*\\*\\*([^*]+)\\*\\*", "EPG programme coverage") if epg_current else "PENDING"
     logo = metric(update, r"IPTV Local Logos\s*\|\s*\*\*([^*]+)\*\*", "local logo coverage")
     tested = metric(update, r"Stream Health Tested\s*\|\s*\*\*([^*]+)\*\*", "streams tested")
     failures = metric(update, r"Stream Health Failures\s*\|\s*\*\*([^*]+)\*\*", "stream health failures")
