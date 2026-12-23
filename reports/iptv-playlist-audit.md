@@ -1,15 +1,15 @@
 # IPTV Playlist Audit
-Generated: **2026-12-23T04:58:19.509245+00:00**
-Source playlist SHA-256: **673d8f92848bd06980c9a46b1fa1290bf229346fe054532b14423b57cfa708ad**
+Generated: **2026-12-23T05:36:35.536071+00:00**
+Source playlist SHA-256: **a45072cf4bd7a08a4ffce50036e28ffb48f3570266cd39aae9d22e8410055022**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1869**
-- Unique channel IDs: **1117**
-- IDs with multiple streams: **351**
+- Playlist entries: **1824**
+- Unique channel IDs: **1080**
+- IDs with multiple streams: **345**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
 - Same-name / different-ID collisions: **0**
@@ -19,9 +19,9 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - IDs with multiple logo references: **15**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **0**
-- Missing logos in review queues (review only): **29**
+- Missing logos in review queues (review only): **2**
 - External logo references (review only): **0**
-- Logo references checked: **1869**
+- Logo references checked: **1824**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **7**
 - Primary channel-number collisions: **0**
@@ -147,9 +147,6 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - 7S Music — Backup — https://mumt03.tangotv.in/Dsly5z3H7SMUSIC/index.m3u8
 - 7S Music — Backup — https://mumbai-edge.smartplaytv.in/7SMusic/index.m3u8
 - 7S Music — Backup — http://103.175.73.12:8080/live/771/master.m3u8
-### 7xmusic.in@sd (2 streams)
-- 7X Music (576p) — New Channels — http://51.75.127.199:3141/7xmusic/index.m3u8
-- 7X Music (360p) — New Backups — https://cdn2.in/7xPunjabihls/live.m3u8
 ### 8xm.pk@sd (2 streams)
 - 8XM — Pakistani — https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
 - 8XM — Review — https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
@@ -371,9 +368,6 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### bollywoodmasala.in@sd (2 streams)
 - Bollywood Masala — Indian Entertainment — https://lamhas.net/bollywoodmasala/index.m3u8
 - Bollywood Masala — Backup — https://sofast-lg.vgcdn.net/sofastplayout/751631cf-7a0d-356e-676e-b84cfec03391_0_HLS/manifest.m3u8
-### bsfilm.pk@sd (2 streams)
-- BS Film (576p) — New Channels — https://lbgo.bozztv.com/ssh101/ssh101/bsfilm/playlist.m3u8
-- BS Film (576p) — New Backups — https://live20.bozztv.com/akamaissh101/ssh101/bsfilm/playlist.m3u8
 ### channel1.bd (2 streams)
 - Channel 1 — Bangladesh — http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8
 - Channel 1 — Backup — https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd.m3u8
@@ -446,9 +440,6 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### colorsgujarati.in@sd (2 streams)
 - Colors Gujarati — Indian Entertainment — https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ColorsGujarati.m3u8
 - Colors Gujarati (1080p) — New Backups — http://103.72.101.252:8080/live/196.m3u8
-### colorsgujaraticinema.in@sd (2 streams)
-- Colors Gujarati Cinema (360p) — New Channels — http://103.72.101.252:8080/live/1324.m3u8
-- Colors Gujarati Cinema (576p) — New Backups — http://51.75.127.199:3141/colorsgujaraticinema/index.m3u8
 ### colorsinfinity.in@hd (4 streams)
 - Colors Infinity HD (1080p) — New Backups — http://103.151.60.162:2122/play/a02r/index.m3u8?hls
 - Colors Infinity HD (1080p) — New Backups — http://149.71.34.166:8002/play/a01d/index.m3u8
@@ -458,9 +449,6 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Colors Kannada — Indian Entertainment — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8
 - Colors Kannada (576p) — New Backups — http://103.72.101.252:8080/live/1370.m3u8
 - Colors Kannada (576p) — New Backups — http://51.75.127.199:3141/colorskannadasd/index.m3u8
-### colorskannadacinema.in@sd (2 streams)
-- Colors Kannada Cinema (576p) — New Channels — http://103.72.101.252:8080/live/1632.m3u8
-- Colors Kannada Cinema (576p) — New Backups — http://51.75.127.199:3141/colorskannadacinema/index.m3u8
 ### colorsmarathi.in@sd (3 streams)
 - Colors Marathi — Indian Entertainment — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
 - Colors Marathi (576p) — New Backups — http://103.72.101.252:8080/live/1326.m3u8
@@ -953,8 +941,8 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Manoranjan Prime — Backup — http://103.175.73.12:8080/live/345/345_0.m3u8
 - Manoranjan Prime — Backup — https://mumt06.tangotv.in/qYyB8fXVMANORANJANPRIME/index.m3u8
 ### manoranjantv.in@sd (4 streams)
-- Manoranjan TV — Indian Entertainment — https://fta.ektv.in/live/23/master.m3u8
-- Manoranjan TV — Backup — https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
+- Manoranjan TV — Indian Entertainment — https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
+- Manoranjan TV — Backup — https://fta.ektv.in/live/23/master.m3u8
 - Manoranjan TV — Backup — https://cdn.pishow.tv/ott/live/1013/master.m3u8
 - Manoranjan TV (720p) — New Backups — http://103.213.31.109:90/ManoranjanTv/playlist.m3u8
 ### mastiii.in@sd (3 streams)
@@ -1399,9 +1387,6 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 ### starmaamovies.in@sd (2 streams)
 - Star Maa Movies — Indian Movies — https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 - Star Maa Movies (576p) — New Backups — http://51.75.127.199:3141/starmaamovies/index.m3u8
-### starmaamusic.in@sd (2 streams)
-- Star Maa Music (576p) — New Channels — http://51.75.127.199:3141/starmaamusic/index.m3u8
-- Star Maa Music (576p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/maamusic/master.m3u8
 ### starmovies.in@hd (12 streams)
 - Star Movies — International — http://tv.cloudcdn.me:80/live.ts?channelId=198&uid=4166&deviceMac=00%3A1A%3A79%3AF3%3A9F%3AF5
 - Star Movies — Backup — http://rgkkw.live/live/[REDACTED]/[REDACTED]/98842.ts
@@ -1422,9 +1407,6 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Star Movies Select HD (1080p) — New Backups — http://51.75.127.199:3141/starmoviesselecthd/index.m3u8
 - Star Movies Select HD (1080p) — New Backups — http://66.102.126.10:8000/play/a020/index.m3u8
 - Star Movies Select HD (1080p) — New Backups — https://live.dinesh29.com.np/stream/jiotvplus/starmoviesselecthd/master.m3u8
-### starnews.bd@sd (2 streams)
-- Star News (1080p) — New Channels — http://103.135.253.32:8080/Star-News/index.m3u8
-- Star News (1080p) — New Backups — https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8
 ### starplus.in (2 streams)
 - Star Plus — Indian Entertainment — https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
 - Star Plus — Backup — http://38.96.178.205/STARPLUS/index.m3u8
@@ -1736,7 +1718,7 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1840**
+- Healthy/local references: **1822**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1749,36 +1731,9 @@ None.
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
-- **77.Discovery Kids** []
-- **BuddyStar HD** [46]
-- **Cineedge HD** [28]
-- **Crazy Ex** [34]
-- **Crimes** [48]
-- **Delicious** [42]
-- **Ekattor HD** [6]
-- **Fighters** [53]
-- **Flash Guys HD** [40]
-- **Funny Junior HD** [47]
-- **Intelligence** [50]
-- **Joy** [45]
-- **Kids Stars** [56]
-- **Lucky Family** [55]
-- **Luxell HD** [43]
-- **Nikki** [44]
-- **Originals** [27]
-- **Party Universe** [41]
-- **Screem** [38]
-- **Sports Legends** [39]
-- **Sports Range** [51]
-- **Superrix HD** [33]
-- **Thunder** [52]
-- **True Stories** [49]
-- **Uniques HD** [30]
-- **Max Movies (1080p)** [maxmovies.in@hd]
-- **Max Music (1080p)** [maxmusic.in@hd]
 - **Colors Gujarati (1080p)** [colorsgujarati.in@sd]
 - **DD Malayalam (576p)** [ddmalayalam.in@sd]
-- missing: **29**
+- missing: **2**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

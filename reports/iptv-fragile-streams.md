@@ -1,11 +1,11 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-23T05:00:15+00:00**
-IPTV-Playlist.m3u SHA-256: **673d8f92848bd06980c9a46b1fa1290bf229346fe054532b14423b57cfa708ad**
+Generated: **2026-12-23T05:38:26+00:00**
+IPTV-Playlist.m3u SHA-256: **a45072cf4bd7a08a4ffce50036e28ffb48f3570266cd39aae9d22e8410055022**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
-- Flagged streams: **353**
+- Flagged streams: **350**
 
 | Channel | Group | Reason | Sanitized URL |
 |---|---|---|---|
@@ -99,7 +99,6 @@ These streams are not automatically removed. URL credentials, user information a
 | The Q India | Indian Entertainment | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/25/25_0.m3u8` |
 | Vanitha TV | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/393/master.m3u8` |
 | Zee Kannada | Indian Entertainment | sensitive query parameter (value redacted) | `https://yuppnimresmum.akamaized.net/28072023/smil:zeekannadahd.smil/playlist.m3u8?hdnts=REDACTED` |
-| Manoranjan TV | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/23/master.m3u8` |
 | Arena4 | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/arena4/index.m3u8` |
 | Bahrain Sports 1 | Sports | credential-bearing route pattern (values redacted) | `https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8` |
 | Bahrain Sports 2 | Sports | credential-bearing route pattern (values redacted) | `https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8` |
@@ -171,6 +170,7 @@ These streams are not automatically removed. URL credentials, user information a
 | FGN Channel | Religious | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/856/856_0.m3u8` |
 | Medina Live | Religious | credential-bearing route pattern (values redacted) | `https://cdn-globecast.akamaized.net/live/REDACTED/REDACTED/hls_roku/index.m3u8` |
 | Qatar Quran TV | Religious | credential-bearing route pattern (values redacted) | `https://qatartv.akamaized.net/hls/live/REDACTED/REDACTED/master.m3u8` |
+| Manoranjan TV | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/23/master.m3u8` |
 | Star Movies | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live/live/REDACTED/REDACTED/98842.ts` |
 | 7S Music | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/771/master.m3u8` |
 | 7S Music | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/771/master.m3u8` |
@@ -311,9 +311,6 @@ These streams are not automatically removed. URL credentials, user information a
 | Zee Anmol | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/203.ts` |
 | Zee Bangla | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/98881.ts` |
 | B4U Kadak | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/227/master.m3u8` |
-| Colors Gujarati Cinema (360p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1324.m3u8` |
-| Colors Kannada Cinema (576p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/1632.m3u8` |
-| J Movie (576p) | New Channels | credential-bearing route pattern (values redacted) | `http://103.72.101.252:8080/live/417.m3u8` |
 | Zee Biskope (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.154.3.101:5001/live/559.m3u8` |
 | Zee Tamil HD (1080p) | New Backups | credential-bearing route pattern (values redacted) | `https://d2o8pibksxtln6.cloudfront.net/live/REDACTED/REDACTED/hls/Zee_Tamil_HD.m3u8` |
 | News 21 Bangla | New Backups | credential-bearing route pattern (values redacted) | `http://103.190.133.68:1935/news21live/live/chunklist_w54225199.m3u8` |

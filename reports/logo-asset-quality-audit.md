@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-23T05:24:41+00:00**
+Generated: **2026-12-23T05:36:33+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **673d8f92848bd06980c9a46b1fa1290bf229346fe054532b14423b57cfa708ad**
-- International-Playlist.m3u SHA-256: **5058f96a4e9a439cad0046fda400c1502bc9ae05d462ed55c18dcb97670295ad**
+- IPTV-Playlist.m3u SHA-256: **a45072cf4bd7a08a4ffce50036e28ffb48f3570266cd39aae9d22e8410055022**
+- International-Playlist.m3u SHA-256: **05af29a3cad35b64d11db15262ef989ea4d75d66a5c727ef8294a49f00b1167a**
 
 ## Summary
 
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **178**
 - Exact-byte duplicate asset clusters: **791**
-- Playlist references whose asset stem differs from the normalized channel name: **2314**
-- Unreferenced image assets immediately inside logos/: **1089** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2298**
+- Unreferenced image assets immediately inside logos/: **1094** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **2**
 
 ## Safe repairs applied
@@ -1411,8 +1411,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Velayat TV | velayat-tv-034bd57f211fa6933b92.png | Religious |
 | IPTV-Playlist.m3u | Zainabia Channel | zainabia-channel.png | Religious |
 | IPTV-Playlist.m3u | Muslim Network TV | muslim-network-tv-f5461dea18e8b5cad104.png | Religious |
-| IPTV-Playlist.m3u | Channel 52 | channel-52.png | Backup |
 | IPTV-Playlist.m3u | Manoranjan TV | manoranjan-tv.png | Backup |
+| IPTV-Playlist.m3u | Channel 52 | channel-52.png | Backup |
 | IPTV-Playlist.m3u | Star Movies | star-movies-india-hd-1080p.png | Backup |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | IPTV-Playlist.m3u | Amrita TV | amrita-tv.png | Backup |
@@ -1556,22 +1556,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
-| IPTV-Playlist.m3u | BTV World (1080p) | btv-world.png | New Channels |
-| IPTV-Playlist.m3u | Rupashi Bangla TV (720p) | rupashi-bangla-tv.png | New Channels |
-| IPTV-Playlist.m3u | Star News (1080p) | star-news-d2ebe2c9db7489d967a9.png | New Channels |
-| IPTV-Playlist.m3u | 7X Music (576p) | 7x-music.png | New Channels |
-| IPTV-Playlist.m3u | Aaj Entertainment (1080p) | aaj-entertainment.png | New Channels |
-| IPTV-Playlist.m3u | Bflix Movies (576p) | bflix-movies.png | New Channels |
-| IPTV-Playlist.m3u | Box Cinema (1080p) | box-cinema-8da23c0fe28e1b10db68.png | New Channels |
-| IPTV-Playlist.m3u | BS Film (576p) | bs-film.png | New Channels |
-| IPTV-Playlist.m3u | Colors Gujarati Cinema (360p) | colors-gujarati-cinema-576p.png | New Channels |
-| IPTV-Playlist.m3u | Colors Kannada Cinema (576p) | colors-kannada-cinema-576p.png | New Channels |
-| IPTV-Playlist.m3u | Express Entertainment (1080p) | express-entertainment.png | New Channels |
-| IPTV-Playlist.m3u | Hare Krsna Music (1080p) | hare-krsna-music-83e4fc2956816434150e.png | New Channels |
-| IPTV-Playlist.m3u | J Movie (576p) | j-movie-8aed829753036ce7c511.png | New Channels |
-| IPTV-Playlist.m3u | Play Entertainment (576p) | play-entertainment.png | New Channels |
-| IPTV-Playlist.m3u | Sony Entertainment Television (576p) | verified-sony-entertainment-television-fe9e40a5a2.png | New Channels |
-| IPTV-Playlist.m3u | Star Maa Music (576p) | star-maa-music.png | New Channels |
 | IPTV-Playlist.m3u | Abzy Movies (480p) | abzy-movies-595c80dbb4e8d3c24c1b.png | New Channels |
 | IPTV-Playlist.m3u | Abzy Movies (504p) | abzy-movies-595c80dbb4e8d3c24c1b.png | New Backups |
 | IPTV-Playlist.m3u | Colors Bangla Cinema (576p) | colors-bangla-cinema.png | New Backups |
