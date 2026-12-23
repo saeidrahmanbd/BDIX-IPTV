@@ -22,6 +22,28 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(actual[:len(baseline)], baseline)
         self.assertEqual(actual[len(baseline):], ["Newly Approved Country"])
 
+    def test_international_superset_recognizes_inherited_master_channels(self):
+        master = [
+            ['#EXTINF:-1 tvg-id="custom.historytv18hindi" tvg-name="History TV18 Hindi" tvg-country="IN" group-title="Documentaries",History TV18 Hindi',
+             "https://example.org/history-master.m3u8"],
+        ]
+        international = [
+            ['#EXTINF:-1 tvg-id="custom.historytv18hindi" tvg-name="History TV18 Hindi" tvg-country="IN" group-title="Documentary & Wildlife",History TV18 Hindi',
+             "https://example.org/history-international.m3u8"],
+        ]
+        self.assertEqual(
+            intl_validator.expected_international_group("Documentaries"),
+            "Documentary & Wildlife",
+        )
+        self.assertEqual(
+            intl_validator.missing_master_primary_identities(master, international),
+            [],
+        )
+        self.assertEqual(
+            intl_validator.missing_master_primary_identities(master, []),
+            ["History TV18 Hindi"],
+        )
+
     def test_turkiye_country_name_matches_permanent_group_title(self):
         self.assertEqual(discovery.country_group("TR"), "Türkiye")
 
@@ -158,12 +180,14 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         import json
         with tempfile.TemporaryDirectory() as tmp:
             playlist = Path(tmp) / "International-Playlist.m3u"
+            master = Path(tmp) / "IPTV-Playlist.m3u"
+            master.write_text("#EXTM3U\\n", encoding="utf-8")
             baseline = Path(tmp) / "before.m3u"
             registry = intl_validator.group_order_policy.load_order()
             header = "\n".join(["#EXTM3U", *intl_validator.expected_attribution(), "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry)]) + "\n"
             legacy = '#EXTINF:-1 tvg-id="AS3SportTV.us" tvg-name="AS3 Sport TV" tvg-country="US" tvg-content="Sports" group-title="International",AS3 Sport TV\nhttps://example.org/as3-sport.m3u8\n'
             playlist.write_text(header + legacy, encoding="utf-8")
-            with patch.object(intl_validator, "PLAYLIST", playlist):
+            with patch.object(intl_validator, "PLAYLIST", playlist), patch.object(intl_validator, "MASTER_PLAYLIST", master):
                 intl_validator.main([])
                 baseline.write_text(header, encoding="utf-8")
                 new_queue_row = '#EXTINF:-1 tvg-id="NewSport.us" tvg-name="New Sports Channel" tvg-country="US" tvg-content="Sports" group-title="New Channels",New Sports Channel\nhttps://example.org/new-sports.m3u8\n'
