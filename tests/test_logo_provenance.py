@@ -6,6 +6,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from PIL import Image
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -293,6 +294,17 @@ class OwnerApprovedSkyCinemaFallbackTests(unittest.TestCase):
          "https://commons.wikimedia.org/wiki/File:Sky_Cinema_Drama_-_Logo_2021.png"),
     )
 
+    def test_fallback_payload_validator_rejects_signature_only_corrupt_png(self):
+        with tempfile.TemporaryDirectory() as directory:
+            corrupt = Path(directory) / "corrupt.png"
+            corrupt.write_bytes(b"\x89PNG\r\n\x1a\n" + b"x" * 512)
+            self.assertFalse(repair.is_fully_decodable_png(corrupt))
+
+    def test_both_owner_approved_sky_cinema_fallbacks_decode_completely(self):
+        for _channel, _channel_id, filename, _commons_url in self.SPECS:
+            with self.subTest(filename=filename):
+                self.assertTrue(repair.is_fully_decodable_png(ROOT / "logos" / filename))
+
     def test_current_sky_cinema_rows_have_local_pngs_and_disclosed_fallback_provenance(self):
         playlist_text = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8")
         registry = json.loads((ROOT / "reports/logo-source-registry.json").read_text(encoding="utf-8"))
@@ -307,9 +319,7 @@ class OwnerApprovedSkyCinemaFallbackTests(unittest.TestCase):
                     matching.append(meta)
                 self.assertEqual(len(matching), 2)
                 self.assertTrue(all(meta.get("tvg-logo") == logo_url for meta in matching))
-                asset = ROOT / "logos" / filename
-                self.assertTrue(asset.is_file())
-                self.assertTrue(asset.read_bytes().startswith(b"\x89PNG\r\n\x1a\n"))
+                self.assertTrue(repair.is_fully_decodable_png(ROOT / "logos" / filename))
                 key = f"International-Playlist.m3u|{channel_id}|{channel}|{logo_url}"
                 self.assertIn(key, registry)
                 record, match = prov.resolve_provenance(
@@ -338,7 +348,6 @@ class OwnerApprovedSkyCinemaFallbackTests(unittest.TestCase):
                 self.assertFalse(repair.is_owner_approved_generated_fallback(
                     "International-Playlist.m3u", meta, channel, logo_url, {}
                 ))
-
 
 
 if __name__ == "__main__":

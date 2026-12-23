@@ -20,6 +20,8 @@ import unicodedata
 import urllib.error
 import urllib.parse
 
+from PIL import Image
+
 import logo_provenance
 import logo_source_catalog as source
 
@@ -695,6 +697,20 @@ def file_is_valid(path):
     return False
 
 
+def is_fully_decodable_png(path):
+    """Strictly decode PNGs only where an owner-approved fallback needs it."""
+    try:
+        with Image.open(path) as image:
+            if image.format != "PNG" or image.width < 1 or image.height < 1:
+                return False
+            image.verify()
+        with Image.open(path) as image:
+            image.load()
+        return True
+    except Exception:
+        return False
+
+
 def asset_key(path):
     stem = path.stem.casefold()
     # All Nvision-branded asset files are prohibited, including "official"
@@ -977,6 +993,8 @@ def is_owner_approved_generated_fallback(playlist, meta, channel, logo, registry
     if not approved_name or filename != approved_name.casefold():
         return False
     if not is_valid_local_logo_reference(logo, allow_generated_fallback=True):
+        return False
+    if not is_fully_decodable_png(LOGOS / urllib.parse.unquote(filename)):
         return False
     record, match = logo_provenance.resolve_provenance(
         registry, playlist, channel_id, str(channel or "").strip(), logo
