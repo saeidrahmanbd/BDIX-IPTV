@@ -907,10 +907,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn('tvg-name="Owner Backup"', output)
             self.assertIn("Owner Review", output)
             validation.iptv_group_order.validate_text(output)
-            self.assertIn(
-                "Excluded alternate candidate Travelxp — no surviving primary identity in this run.",
-                report.read_text(encoding="utf-8"),
-            )
+            self.assertIn("Excluded Travelxp from New Backups — playback was not verified (HTTP 403).", report.read_text(encoding="utf-8"))
 
     def test_insert_review_holds_uses_permanent_registry_rank_when_review_is_empty(self):
         import json
