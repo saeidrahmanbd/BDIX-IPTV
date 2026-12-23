@@ -20,6 +20,19 @@ def block(name, group="International", code="IT"):
 
 
 class InternationalThresholdBaselineTests(unittest.TestCase):
+    def setUp(self):
+        # The temporary validator fixtures below intentionally contain only
+        # International rows; isolate them from the repository's live Master.
+        self._master_fixture_dir = tempfile.TemporaryDirectory()
+        self.addCleanup(self._master_fixture_dir.cleanup)
+        self._master_fixture = Path(self._master_fixture_dir.name) / "IPTV-Playlist.m3u"
+        self._master_fixture.write_text("#EXTM3U\\n", encoding="utf-8")
+        self._master_playlist_patch = patch.object(
+            validator, "MASTER_PLAYLIST", self._master_fixture
+        )
+        self._master_playlist_patch.start()
+        self.addCleanup(self._master_playlist_patch.stop)
+
     def test_unchanged_legacy_threshold_violation_does_not_block_discovery(self):
         baseline = [block(f"Italy Movie {i}", "International") for i in range(1, 6)]
         baseline += [block(f"Italy Movie {i}", "Italy") for i in range(6, 26)]

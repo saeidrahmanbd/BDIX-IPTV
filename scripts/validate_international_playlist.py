@@ -352,7 +352,7 @@ def main(argv=None):
         inherited_master_matches = master_matches_for_row(master_index, a, name)
         inherited_from_master = bool(inherited_master_matches)
         if inherited_from_master:
-            if is_new:
+            if is_new and not args.metadata_only:
                 master_groups = {
                     str(record.get("group-title") or "").strip()
                     for record in inherited_master_matches
@@ -366,8 +366,9 @@ def main(argv=None):
                         f"{name!r} (expected {expected_group!r}, got {group!r})."
                     )
             # Master rows are owner-curated existing content, not new International
-            # discovery candidates. Do not apply the discovery-only Movies/Music
-            # policy to a channel merely because it is being copied to the superset.
+            # discovery candidates. Their group taxonomy may legitimately differ
+            # in International; metadata-only maintenance must never enforce exact
+            # group equality or reorganize the complementary playlist.
             is_new = False
         # IPTV maintenance is intentionally metadata-only for the
         # International playlist. Legacy/forbidden group titles are structural

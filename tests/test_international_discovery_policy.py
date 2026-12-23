@@ -14,6 +14,20 @@ import repair_international_playlist as legacy_repair
 
 
 class InternationalDiscoveryPolicyTests(unittest.TestCase):
+    def setUp(self):
+        # These tests build isolated International fixtures. Keep the production
+        # Master/International parity gate enabled, but give fixture tests an
+        # intentionally empty Master playlist unless a test supplies its own.
+        self._master_fixture_dir = tempfile.TemporaryDirectory()
+        self.addCleanup(self._master_fixture_dir.cleanup)
+        self._master_fixture = Path(self._master_fixture_dir.name) / "IPTV-Playlist.m3u"
+        self._master_fixture.write_text("#EXTM3U\\n", encoding="utf-8")
+        self._master_playlist_patch = patch.object(
+            intl_validator, "MASTER_PLAYLIST", self._master_fixture
+        )
+        self._master_playlist_patch.start()
+        self.addCleanup(self._master_playlist_patch.stop)
+
     def test_discovery_registry_uses_permanent_international_order_and_only_appends(self):
         baseline = reorg.group_order_policy.load_order()
         actual = discovery.category_registry(
@@ -1089,6 +1103,18 @@ class LegacyInternationalRepairPolicyTests(unittest.TestCase):
 
 
 class CountrySpecificDiscoveryTests(unittest.TestCase):
+    def setUp(self):
+        # Validator fixtures in this class test discovery policy, not parity
+        # against the live repository playlists.
+        self._master_fixture_dir = tempfile.TemporaryDirectory()
+        self.addCleanup(self._master_fixture_dir.cleanup)
+        self._master_fixture = Path(self._master_fixture_dir.name) / "IPTV-Playlist.m3u"
+        self._master_fixture.write_text("#EXTM3U\\n", encoding="utf-8")
+        self._master_playlist_patch = patch.object(
+            intl_validator, "MASTER_PLAYLIST", self._master_fixture
+        )
+        self._master_playlist_patch.start()
+        self.addCleanup(self._master_playlist_patch.stop)
     def eligible(self, name, genre, country, tvg_id):
         attrs = {"group-title": genre, "tvg-country": country, "tvg-id": tvg_id}
         return discovery.discovery_eligibility(attrs, name)
