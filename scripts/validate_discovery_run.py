@@ -938,7 +938,7 @@ def probe_mode(playlist, report, baseline, mode):
         f"- Verified live media responses: {counts['verified streams']}",
         f"- Verified first-time identities retained in New Channels: {counts['verified primary identities retained in New Channels']}",
         f"- Verified alternate streams retained in New Backups: {counts['verified alternate streams retained in New Backups']}",
-        f"- Inconclusive candidates retained for manual review: {counts['inconclusive streams retained for manual review']}",
+        f"- Inconclusive candidates excluded from discovery queues: {counts['unverified candidates excluded']}",
         f"- Inconclusive new International candidates excluded from automatic queues: {counts['inconclusive new International candidates excluded']}",
         f"- Alternate streams classified as New Backups (primary queued this run): {counts['new-channel alternates classified as New Backups']}",
         f"- Alternates excluded because no surviving primary identity remained: {counts['alternates without a surviving primary excluded']}",
