@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-23T04:12:30+00:00**
+Generated: **2026-12-23T04:29:43+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **5553a33b1df6768ab5689d07352ccc7cf7f3950b2b20c14b612a5f5e822396d9**
-- International-Playlist.m3u SHA-256: **8edb139b6191f3da38c24f39f7ef8c33d2438923d410f8d0c57db2b2c4db4f90**
+- International-Playlist.m3u SHA-256: **99859a1248ad40e670fbd71ea07487a75c7e9aacdd89037c1bbbb55c4fa5bb0a**
 
 ## Summary
 
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **178**
 - Exact-byte duplicate asset clusters: **791**
-- Playlist references whose asset stem differs from the normalized channel name: **2381**
-- Unreferenced image assets immediately inside logos/: **1060** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2386**
+- Unreferenced image assets immediately inside logos/: **1058** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **2**
 
 ## Safe repairs applied
@@ -129,7 +129,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | rts-muzika-576p.png | 512×62 | no |
 | tra-vinh-tv-1080p.png | 124×32 | no |
 | vevo-retro-rock-1080p.png | 428×48 | yes |
-| vevo-true-school-hip-hop.png | 428×36 | no |
+| vevo-true-school-hip-hop.png | 428×36 | yes |
 | international-dusk.png | 120×50 | no |
 | izzah-tv-e578af7094d088aeb7f1.png | 131×36 | yes |
 | jalwa-tv.png | 208×60 | yes |
@@ -3280,6 +3280,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Zoom | zoom-tv.png | Review |
 | International-Playlist.m3u | Zoom | zoom-tv.png | Review |
 | International-Playlist.m3u | ¡Viva Latino! | verified-viva-latino-1080p-6de6ba7d8f.png | Review |
+| International-Playlist.m3u | Zona Music TV | zona-music-tv-1080p.png | Review |
 | International-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | International-Playlist.m3u | 9X Jalwa | jalwa.png | Backup |
 | International-Playlist.m3u | Amrita TV | amrita-tv.png | Backup |
@@ -3411,6 +3412,10 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Viasat Serial | verified-viasat-serial-f54ca1d451.png | Backup |
 | International-Playlist.m3u | Zee Anmol TV | zee-anmol-tv-8dee2e0662c005044da0.png | Backup |
 | International-Playlist.m3u | Zoom | zoom-tv.png | Backup |
+| International-Playlist.m3u | Canal+ Box Office | canal-plus-box-office-ab63d67e0c67ebd2e133.png | Backup |
+| International-Playlist.m3u | Cine+ Emotion | cine-plus-emotion-145a9b0f73054e932606.png | Backup |
+| International-Playlist.m3u | ShowVen TV | showven-tv-af7e6903a5.png | Backup |
+| International-Playlist.m3u | TCM [ ] | tcm-720p-geo-blocked.png | Backup |
 | International-Playlist.m3u | Babes TV | babes-tv-f7abeef358bfccf8c0f8.png | Adult |
 | International-Playlist.m3u | LEO TV | leo-tv-bc74fabc68cff548f98b.png | Adult |
 | International-Playlist.m3u | Penthouse Reality TV | penthouse-reality-tv-c629c3d96199c74bb85b.png | Adult |
