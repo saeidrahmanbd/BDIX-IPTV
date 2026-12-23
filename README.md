@@ -60,8 +60,8 @@ Automatically generated from the current playlist files and latest published rep
 
 | Metric | Master Playlist | International Playlist |
 |---|---:|---:|
-| Playlist entries / stream rows | 1,547 | 4,226 |
-| Primary entries (excluding queues) | 925 | 2,441 |
+| Playlist entries / stream rows | 1,547 | 4,232 |
+| Primary entries (excluding queues) | 925 | 2,447 |
 | Backup | 467 | 499 |
 | Review | 144 | 1,286 |
 | New Channels | 1 | 0 |
