@@ -28,15 +28,24 @@ Removed channel identities (up to 10):
 - HBO+ Latin America
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-22 — `International-Playlist.m3u`
+### 2026-12-23 — `International-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- Channel identities removed: **7**
+- Stream URLs added / removed: **0 / 7**
 - Backup URL updates: **0**
-- Logo reference changes: **3769**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Removed channel identities (up to 10):
+- Abdulmajeed Abdullah
+- Aurora Media Films
+- FMTV
+- Mohammed Abdo
+- Novosilky TV
+- Reino Infantil
+- TNT Sports 1
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
