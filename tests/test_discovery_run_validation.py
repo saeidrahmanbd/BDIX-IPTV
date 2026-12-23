@@ -183,39 +183,39 @@ class DiscoveryRunValidationTests(unittest.TestCase):
 
         registry = ["Primary", "Review", "Backup", "Adult"]
         prefix = (
-            "#EXTM3U\\n"
-            + "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\\n"
+            "#EXTM3U\n"
+            + "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n"
         )
         primary = (
-            '#EXTINF:-1 tvg-name="Primary" group-title="Primary",Primary\\n'
-            "https://example.org/primary.m3u8\\n"
+            '#EXTINF:-1 tvg-name="Primary" group-title="Primary",Primary\n'
+            "https://example.org/primary.m3u8\n"
         )
         old_review = (
-            '#EXTINF:-1 tvg-name="Old Review" group-title="Review",Old Review\\n'
-            "https://example.org/old-review.m3u8\\n"
+            '#EXTINF:-1 tvg-name="Old Review" group-title="Review",Old Review\n'
+            "https://example.org/old-review.m3u8\n"
         )
         old_backup = (
-            '#EXTINF:-1 tvg-name="Old Backup" group-title="Backup",Old Backup\\n'
-            "https://example.org/old-backup.m3u8\\n"
+            '#EXTINF:-1 tvg-name="Old Backup" group-title="Backup",Old Backup\n'
+            "https://example.org/old-backup.m3u8\n"
         )
         adult = (
-            '#EXTINF:-1 tvg-name="Adult" group-title="Adult",Adult\\n'
-            "https://example.org/adult.m3u8\\n"
+            '#EXTINF:-1 tvg-name="Adult" group-title="Adult",Adult\n'
+            "https://example.org/adult.m3u8\n"
         )
         new_review = (
-            '#EXTINF:-1 tvg-name="New Review" group-title="Review",New Review\\n'
-            "https://example.org/new-review.m3u8\\n"
+            '#EXTINF:-1 tvg-name="New Review" group-title="Review",New Review\n'
+            "https://example.org/new-review.m3u8\n"
         )
         new_backup = (
-            '#EXTINF:-1 tvg-name="New Backup" group-title="Backup",New Backup\\n'
-            "https://example.org/new-backup.m3u8\\n"
+            '#EXTINF:-1 tvg-name="New Backup" group-title="Backup",New Backup\n'
+            "https://example.org/new-backup.m3u8\n"
         )
         baseline_text = prefix + primary + old_review + old_backup + adult
         baseline_entries = parse_playlist(baseline_text)[1]
         interleaved = prefix + primary + new_review + old_review + new_backup + old_backup + adult
 
         updated = consolidate_international_queue_blocks(interleaved.splitlines(), baseline_entries)
-        output = "\\n".join(updated) + "\\n"
+        output = "\n".join(updated) + "\n"
         groups = [
             __import__("re").search(r'group-title="([^"]+)"', line).group(1)
             for line in updated if line.startswith("#EXTINF:")
