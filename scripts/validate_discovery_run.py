@@ -458,6 +458,53 @@ def append_section(report_path, heading, body):
     p.write_text(original + "\n\n## " + heading + "\n\n" + body.rstrip() + "\n", encoding="utf-8")
 
 
+def consolidate_iptv_queue_blocks(lines):
+    """Keep mutable discovery queues contiguous after stream-probe reclassification.
+
+    Only New Channels/New Backups rows are regrouped. Every non-queue block
+    remains byte-identical and in its original relative order.
+    """
+    first = next((i for i, line in enumerate(lines) if line.startswith("#EXTINF:")), len(lines))
+    prefix, blocks, current = list(lines[:first]), [], None
+    for line in lines[first:]:
+        if line.startswith("#EXTINF:"):
+            if current is not None:
+                blocks.append(current)
+            current = [line]
+        elif current is None:
+            prefix.append(line)
+        else:
+            current.append(line)
+    if current is not None:
+        blocks.append(current)
+
+    queue_names = {"new channels", "new backup", "new backups"}
+    queue_blocks = {"new channels": [], "new backups": []}
+    non_queue = []
+    first_queue_index = None
+    for block in blocks:
+        info = next((line for line in block if line.startswith("#EXTINF:")), "")
+        group = attrs(info).get("group-title", "").strip()
+        key = group.casefold()
+        if key in queue_names:
+            if first_queue_index is None:
+                first_queue_index = len(non_queue)
+            if key == "new channels":
+                queue_blocks["new channels"].append(block)
+            else:
+                if group != "New Backups":
+                    block[0] = discovery.set_attr(block[0], "group-title", "New Backups")
+                queue_blocks["new backups"].append(block)
+        else:
+            non_queue.append(block)
+
+    if first_queue_index is None:
+        return lines
+    grouped = queue_blocks["new channels"] + queue_blocks["new backups"]
+    rebuilt = non_queue[:first_queue_index] + grouped + non_queue[first_queue_index:]
+    return prefix + [line for block in rebuilt for line in block]
+
+
 def insert_review_hold_blocks(lines, review_hold_blocks):
     """Insert new Review holds into the existing contiguous Review block.
 
@@ -776,6 +823,8 @@ def probe_mode(playlist, report, baseline, mode):
     new_lines = [update_lines.get(i, line) for i, line in enumerate(lines) if i not in remove_indices]
     if review_hold_blocks:
         new_lines = insert_review_hold_blocks(new_lines, review_hold_blocks)
+    if mode == "iptv":
+        new_lines = consolidate_iptv_queue_blocks(new_lines)
     if mode == "international":
         new_lines = reconcile_international_registry(new_lines)
     # Re-check the reconstructed playlist, not just the input snapshot. This
