@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5797,
-  "all_explicitly_referenced_logo_files": 3150,
-  "runtime_referenced_logo_files": 3148,
-  "playlist_referenced_logo_files": 3031,
-  "apparently_unreferenced_by_any_text_file": 2647,
-  "apparently_unreferenced_by_runtime_sources": 2649,
+  "logo_image_files": 5800,
+  "all_explicitly_referenced_logo_files": 3163,
+  "runtime_referenced_logo_files": 3161,
+  "playlist_referenced_logo_files": 3044,
+  "apparently_unreferenced_by_any_text_file": 2637,
+  "apparently_unreferenced_by_runtime_sources": 2639,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -186,6 +186,7 @@
     "logos/radio-bd-com/zenith.png",
     "logos/rajdhani-alt.png",
     "logos/real-channel.png",
+    "logos/real-music-tv-ffffffc864efb8ada4cf.jpg",
     "logos/registry-only.png",
     "logos/report.png",
     "logos/russia-movie.png",
@@ -838,6 +839,9 @@
       "tests/test_logo_provenance.py",
       "tests/test_validate_logo_references.py"
     ],
+    "logos/real-music-tv-ffffffc864efb8ada4cf.jpg": [
+      "reports/logo-source-registry.json"
+    ],
     "logos/registry-only.png": [
       "tests/test_logo_reference_audit.py"
     ],
@@ -1099,6 +1103,7 @@
     "logos/radio-bd-com/wc-music.png",
     "logos/radio-bd-com/zenith.png",
     "logos/rajdhani-alt.png",
+    "logos/real-music-tv-ffffffc864efb8ada4cf.jpg",
     "logos/tcm-middle-east-07f82920ace821835ec2.svg",
     "logos/tensions-tv.png",
     "logos/the-movie-club-plus-2-ff1bcbf7e8253e8e950b.jpg",
@@ -13546,6 +13551,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/international/tcm-720p-geo-blocked.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
     "logos/international/telehit-musica.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -13590,6 +13599,22 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/international/vevo-70s-1080p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/vevo-80s-1080p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/vevo-90s-1080p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/vevo-country-1080p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
     "logos/international/vevo-hip-hop-1080p.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -13599,6 +13624,10 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/vevo-retro-rock-1080p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/vevo-true-school-hip-hop.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -13619,6 +13648,14 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/viju-premiere-hd-1080p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/viju-tv1000-russkoe.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/zona-music-tv-1080p.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -14103,6 +14140,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
+    ],
+    "logos/kinopokaz.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/kinosemja-576p.png": [
       "International-Playlist.m3u",
@@ -17078,6 +17119,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/real-music-tv-ffffffc864efb8ada4cf.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/real-wild.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -17253,6 +17297,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
+    ],
+    "logos/rodnoe-kino-576p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/roja-movies.png": [
       "IPTV-Playlist.m3u",
@@ -18516,6 +18564,10 @@
     "logos/starz-encore-012150dbf9ce2aec3832.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/starz-encore-spanish-87f0f5a799d4299312c2.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/starz-kids-and-family-6c2cde1a69.png": [
@@ -21781,6 +21833,10 @@
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/zee-aflam-f209c56a0649c7526438.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/zee-anmol-tv-8dee2e0662c005044da0.png": [
@@ -28259,6 +28315,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/international/tcm-720p-geo-blocked.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
     "logos/international/telehit-musica.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -28303,6 +28363,22 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/international/vevo-70s-1080p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/vevo-80s-1080p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/vevo-90s-1080p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/vevo-country-1080p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
     "logos/international/vevo-hip-hop-1080p.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
@@ -28312,6 +28388,10 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/vevo-retro-rock-1080p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/vevo-true-school-hip-hop.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -28332,6 +28412,14 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/international/viju-premiere-hd-1080p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/viju-tv1000-russkoe.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/international/zona-music-tv-1080p.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -28818,6 +28906,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
+    ],
+    "logos/kinopokaz.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/kinosemja-576p.png": [
       "International-Playlist.m3u",
@@ -31812,6 +31904,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/real-music-tv-ffffffc864efb8ada4cf.png": [
+      "International-Playlist.m3u"
+    ],
     "logos/real-wild.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -31991,6 +32086,10 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
+    ],
+    "logos/rodnoe-kino-576p.png": [
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/roja-movies.png": [
       "IPTV-Playlist.m3u",
@@ -33267,6 +33366,10 @@
     "logos/starz-encore-012150dbf9ce2aec3832.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
+      "reports/logo-source-registry.json"
+    ],
+    "logos/starz-encore-spanish-87f0f5a799d4299312c2.png": [
+      "International-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/starz-kids-and-family-6c2cde1a69.png": [
@@ -36545,6 +36648,10 @@
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
+    "logos/zee-aflam-f209c56a0649c7526438.png": [
+      "International-Playlist.m3u",
+      "reports/logo-source-registry.json"
+    ],
     "logos/zee-anmol-tv-8dee2e0662c005044da0.png": [
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
@@ -37818,7 +37925,6 @@
     "logos/international/swastik-stories-1080p.png",
     "logos/international/sx3-1080p-geo-blocked.png",
     "logos/international/tamasha.png",
-    "logos/international/tcm-720p-geo-blocked.png",
     "logos/international/tcm-west-720p-geo-blocked.png",
     "logos/international/teenage-mutant-ninja-turtles-720p.png",
     "logos/international/telecine-action.png",
@@ -37871,11 +37977,6 @@
     "logos/international/velvet-golden-collection-1080p.png",
     "logos/international/velvet-scary-1080p.png",
     "logos/international/velvet-sovetskoe-kino-1080p.png",
-    "logos/international/vevo-70s-1080p.png",
-    "logos/international/vevo-80s-1080p.png",
-    "logos/international/vevo-90s-1080p.png",
-    "logos/international/vevo-country-1080p.png",
-    "logos/international/vevo-true-school-hip-hop.png",
     "logos/international/viafree-movies-dk.png",
     "logos/international/viafree-movies-no.png",
     "logos/international/viafree-movies.png",
@@ -37888,7 +37989,6 @@
     "logos/international/vijay-takkar-apac-1080p.png",
     "logos/international/viju-tv1000-576p.png",
     "logos/international/viju-tv1000-action-576p.png",
-    "logos/international/viju-tv1000-russkoe.png",
     "logos/international/vintage-music-720p.png",
     "logos/international/vip-tv-720p.png",
     "logos/international/viva-latino-1080p.png",
@@ -37913,7 +38013,6 @@
     "logos/international/zee-tv-converted-4946c72750.png",
     "logos/international/zfm-zoetermeer-tv-720p.png",
     "logos/international/zo-r-tv-576p.png",
-    "logos/international/zona-music-tv-1080p.png",
     "logos/international/zuraca-tv-720p.png",
     "logos/introuble-1080p.png",
     "logos/ion-plus-61b9810e2ed07620833c.png",
@@ -37942,7 +38041,6 @@
     "logos/kino-nova.png",
     "logos/kino-tv-hd.png",
     "logos/kinoliving-1080p.png",
-    "logos/kinopokaz.png",
     "logos/kinosat-576p.png",
     "logos/kinowood-1080p.png",
     "logos/kite-victers.png",
@@ -38521,7 +38619,6 @@
     "logos/repaired-green-tv-d4fdf1175a.png",
     "logos/repaired-star-gold-de06c8e974.png",
     "logos/republic-bangla.png",
-    "logos/rodnoe-kino-576p.png",
     "logos/rohi.png",
     "logos/rtv-bangladesh-720p.png",
     "logos/rumba-tv-3182ea7301.png",

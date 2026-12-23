@@ -7113,5 +7113,20 @@
     "status": "third_party_verified",
     "source_url": "https://dtil.tmsimg.com/assets/s158863_ld_h15_aa.png?lock=720x540",
     "notes": "IPTV-org exact ID: StarMoviesSelect.in IPTV-org public logo dataset Source page: https://dtil.tmsimg.com/assets/s158863_ld_h15_aa.png?lock=720x540"
+  },
+  "International-Playlist.m3u|RealMusicTV.gr@SD|Real Music TV|logos/real-music-tv-ffffffc864efb8ada4cf.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://i.ibb.co/0t1KZR0/331060270-1228498987772287-4242923007504860527-n.jpg",
+    "notes": "IPTV-org exact ID: RealMusicTV.gr IPTV-org public logo dataset Source page: https://i.ibb.co/0t1KZR0/331060270-1228498987772287-4242923007504860527-n.jpg"
+  },
+  "International-Playlist.m3u|ZeeAflam.ae@SD|Zee Aflam [ ]|logos/zee-aflam-f209c56a0649c7526438.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/ZxknutA.png",
+    "notes": "IPTV-org exact ID: ZeeAflam.ae IPTV-org public logo dataset Source page: https://i.imgur.com/ZxknutA.png"
+  },
+  "International-Playlist.m3u|StarzEncoreSpanish.us@East|Starz Encore Spanish|logos/starz-encore-spanish-87f0f5a799d4299312c2.png": {
+    "status": "third_party_verified",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Starz_Encore_Espa%C3%B1ol_Logo_2022.svg/960px-Starz_Encore_Espa%C3%B1ol_Logo_2022.svg.png",
+    "notes": "IPTV-org exact ID: StarzEncoreSpanish.us IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Starz_Encore_Espa%C3%B1ol_Logo_2022.svg/960px-Starz_Encore_Espa%C3%B1ol_Logo_2022.svg.png"
   }
 }
