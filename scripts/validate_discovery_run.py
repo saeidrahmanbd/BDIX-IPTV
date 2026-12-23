@@ -285,8 +285,8 @@ def probe_url(url, delays=PROBE_DELAYS, sleep=time.sleep):
     - Alternating Range/no-Range attempts separate range-handling defects from
       genuinely missing streams.
     - "dead" is returned only when every attempt returned a definitive dead
-      status. Any inconclusive attempt keeps the candidate for review instead of
-      deleting it, so transient failures can no longer remove a live channel.
+      status. Any inconclusive attempt is excluded from discovery queues. Only a verified
+      playable response can be published as a new candidate.
     """
     results = []
     for index, delay in enumerate(delays):
@@ -1053,8 +1053,8 @@ def final_mode(playlist, report, baseline, mode):
                 for value in (entry["attrs"].get("tvg-id", ""), entry["attrs"].get("channel-id", ""))
                 if (match := re.search(r"\.([a-z]{2})(?:@|$)", value.strip(), re.I))
             }
-            if declared not in {"BD", "IN"} or (id_countries and (
-                len(id_countries) != 1 or not id_countries.issubset({"BD", "IN"})
+            if declared not in {"BD", "IN", "PK"} or (
+                len(id_countries) != 1 or not id_countries.issubset({"BD", "IN", "PK"})
                 or (declared and declared not in id_countries)
             )):
                 country_warning += 1
