@@ -352,18 +352,19 @@ def main(argv=None):
         inherited_master_matches = master_matches_for_row(master_index, a, name)
         inherited_from_master = bool(inherited_master_matches)
         if inherited_from_master:
-            master_groups = {
-                str(record.get("group-title") or "").strip()
-                for record in inherited_master_matches
-            }
-            if len(master_groups) != 1:
-                raise SystemExit(f"Ambiguous Master Playlist group for inherited International identity: {name!r}.")
-            expected_group = expected_international_group(next(iter(master_groups)))
-            if group != expected_group:
-                raise SystemExit(
-                    f"Inherited Master identity is in the wrong International group: "
-                    f"{name!r} (expected {expected_group!r}, got {group!r})."
-                )
+            if is_new:
+                master_groups = {
+                    str(record.get("group-title") or "").strip()
+                    for record in inherited_master_matches
+                }
+                if len(master_groups) != 1:
+                    raise SystemExit(f"Ambiguous Master Playlist group for inherited International identity: {name!r}.")
+                expected_group = expected_international_group(next(iter(master_groups)))
+                if group != expected_group:
+                    raise SystemExit(
+                        f"Inherited Master identity is in the wrong International group: "
+                        f"{name!r} (expected {expected_group!r}, got {group!r})."
+                    )
             # Master rows are owner-curated existing content, not new International
             # discovery candidates. Do not apply the discovery-only Movies/Music
             # policy to a channel merely because it is being copied to the superset.
