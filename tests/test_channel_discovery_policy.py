@@ -8,7 +8,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from discover_bd_in_new_queues import (
-    PERMANENTLY_BANNED_CHANNEL_NAMES, PERMANENTLY_BANNED_CHANNEL_IDS, canonical_channel_name, SOURCES,
+    PERMANENTLY_BANNED_CHANNEL_NAMES, PERMANENTLY_BANNED_CHANNEL_IDS, DISCOVERY_COUNTRY_REVIEW_HOLD_NAMES, canonical_channel_name, SOURCES,
     evaluate, extinf, explicit_foreign_country, prohibited_channel, purge_forbidden_existing_queue_rows,
     is_indian_discovery_candidate, known_indian_forbidden_category, iptv_discovery_genre,
     normalize_queue_logo, normalize_existing_queue_roles, channel_identity_keys, identity_id_conflicts, parse, queue_extinf, insert_queue_rows,
@@ -37,7 +37,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "NM Media Channel HD (1080p) [Not 24/7]",
             "BTV HD", "Zodiak TV (1080p)",
         ]
-        self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_NAMES), 53)
+        self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_NAMES), 54)
         self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_IDS), 36)
         for name in names:
             with self.subTest(name=name):
@@ -949,6 +949,20 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                     candidate, reason = evaluate(country, attrs, f"Sample {genre} Channel", "https://example.org/live/index.m3u8")
                     self.assertIsNone(candidate)
                     self.assertTrue(reason)
+
+    def test_unverified_country_identity_candidates_are_held(self):
+        for name in ("Steelbird Music", "Colors Bangla Cinema", "Amar Bangla", "News 21 Bangla"):
+            with self.subTest(name=name):
+                country = "BD" if name == "News 21 Bangla" else "IN"
+                candidate, reason = evaluate(
+                    "Bangladesh" if country == "BD" else "India",
+                    {"tvg-country": country},
+                    name,
+                    "https://example.org/live/index.m3u8",
+                    strict_country_provenance=True,
+                )
+                self.assertIsNone(candidate)
+                self.assertIn("held from automatic discovery", reason)
 
     def test_bare_country_metadata_requires_independent_exact_stream_corroboration(self):
         url = "https://stream.example/live/index.m3u8"
