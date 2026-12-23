@@ -260,8 +260,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             '#EXTINF:-1 tvg-name="Adult" group-title="Adult",Adult\n'
             "https://example.org/adult.m3u8\n"
         )
-        # This new candidate was originally in Primary and was reclassified to
-        # Review after probing. Its URL happens to duplicate a legacy Review URL.
+        # The row was originally in a primary group and was reclassified after
+        # probing. Its URL happens to duplicate a legacy Review URL.
         new_review = (
             '#EXTINF:-1 tvg-name="New Review" group-title="Review",New Review\n'
             + duplicate_url + "\n"
@@ -282,8 +282,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             groups,
             ["Primary", "Other", "Review", "Review", "Review", "Backup", "Adult"],
         )
-        self.assertLess(output.index("old-review-a.m3u8") if "old-review-a.m3u8" in output else output.index("Old Review A"),
-                        output.index("New Review"))
+        self.assertLess(output.index("Old Review A"), output.index("New Review"))
+        self.assertLess(output.index("Old Review B"), output.index("New Review"))
         self.assertIn(new_review.strip(), output)
         self.assertIn(old_review_a.strip(), output)
         self.assertIn(old_review_b.strip(), output)
