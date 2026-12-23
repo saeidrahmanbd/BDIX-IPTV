@@ -2800,12 +2800,6 @@ https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
 #EXTINF:-1 tvg-id="B4UKadak.in@SD" tvg-name="B4U Kadak" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-kadak.png" channel-id="B4UKadak.in@SD" tvg-country="IN" tvg-language="hin" group-title="Backup",B4U Kadak
 https://cdn.pishow.tv/ott/live/227/master.m3u8
-#EXTINF:-1 tvg-name="77.Discovery Kids" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",77.Discovery Kids
-https://itvorigin.multitvsolution.com/idvo/discoverykidshindi.m3u8
-#EXTINF:-1 tvg-name="ANN News" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ann-news-bfd337f8ffbbba87a261.png" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",ANN News
-https://5dd3981940faa.streamlock.net/annnewsbox/annnewsbox/playlist.m3u8
-#EXTINF:-1 tvg-id="31" tvg-name="ARY News" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ary-news.png" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",ARY News
-https://owrcovcrpy.gpcdn.net/bpk-tv/1724/output/index.m3u8
 #EXTINF:-1 tvg-id="btv.bd" tvg-name="BTV HD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-90ed0e0b994c0abc403a.png" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",BTV HD
 http://85.11.189.178:8080/bTV/index.m3u8
 #EXTINF:-1 tvg-id="BTVWorld.bd@SD" tvg-name="BTV World (1080p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/btv-world.png" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",BTV World (1080p)
@@ -2848,8 +2842,6 @@ https://nomawnoijl.gpcdn.net/akash/partyuniverse/playlist.m3u8
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="38" tvg-name="Screem" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Screem
 https://nomawnoijl.gpcdn.net/akash/screem/playlist.m3u8
-#EXTINF:-1 tvg-id="39" tvg-name="Sports Legends" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Sports Legends
-https://nomawnoijl.gpcdn.net/akash/sportslegends/playlist.m3u8
 #EXTINF:-1 tvg-id="51" tvg-name="Sports Range" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Sports Range
 https://nomawnoijl.gpcdn.net/akash/sportrange/playlist.m3u8
 #EXTINF:-1 tvg-id="StarNews.bd@SD" tvg-name="Star News (1080p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/star-news-d2ebe2c9db7489d967a9.png" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Star News (1080p)
@@ -2879,8 +2871,6 @@ http://103.72.101.252:8080/live/1324.m3u8
 http://103.72.101.252:8080/live/1632.m3u8
 #EXTINF:-1 tvg-id="ExpressEntertainment.pk@SD" tvg-name="Express Entertainment (1080p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/express-entertainment.png" tvg-country="PK" x-discovery-source-country="PK" group-title="New Channels",Express Entertainment (1080p)
 https://ml-pull-dvc-myco.io:2096/EXPRESS_ENTERTAINMENT/index.m3u8
-#EXTINF:-1 tvg-id="HareKrsnaMusic.in@SD" tvg-name="Hare Krsna Music (1080p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hare-krsna-music-83e4fc2956816434150e.png" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",Hare Krsna Music (1080p)
-https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8
 #EXTINF:-1 tvg-id="JMovie.in@SD" tvg-name="J Movie (576p)" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/j-movie-8aed829753036ce7c511.png" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",J Movie (576p)
 http://103.72.101.252:8080/live/417.m3u8
 #EXTINF:-1 tvg-id="MaxMovies.in@HD" tvg-name="Max Movies (1080p)" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",Max Movies (1080p)
