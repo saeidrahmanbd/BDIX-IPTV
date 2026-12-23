@@ -1,11 +1,11 @@
 # IPTV Fragile Stream Review
 
-Generated: **2026-12-23T06:02:37+00:00**
-IPTV-Playlist.m3u SHA-256: **be121f5f24a28cb74d24a8d7b6d6459ca8196894251b04ab59c8c91231071d9e**
+Generated: **2026-12-23T06:44:06+00:00**
+IPTV-Playlist.m3u SHA-256: **2556a09c5d1e9fe568784cfcc76957053616cc9a3427fd8cc690d6e7a219b1e1**
 
 These streams are not automatically removed. URL credentials, user information and secret query values are redacted; the remaining route shape is shown for review.
 
-- Flagged streams: **313**
+- Flagged streams: **317**
 
 | Channel | Group | Reason | Sanitized URL |
 |---|---|---|---|
@@ -99,6 +99,7 @@ These streams are not automatically removed. URL credentials, user information a
 | The Q India | Indian Entertainment | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/25/25_0.m3u8` |
 | Vanitha TV | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/393/master.m3u8` |
 | Zee Kannada | Indian Entertainment | sensitive query parameter (value redacted) | `https://yuppnimresmum.akamaized.net/28072023/smil:zeekannadahd.smil/playlist.m3u8?hdnts=REDACTED` |
+| Manoranjan TV | Indian Entertainment | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/23/master.m3u8` |
 | Arena4 | Sports | credential-bearing route pattern (values redacted) | `http://88.212.7.14/live/arena4/index.m3u8` |
 | Bahrain Sports 1 | Sports | credential-bearing route pattern (values redacted) | `https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8` |
 | Bahrain Sports 2 | Sports | credential-bearing route pattern (values redacted) | `https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8` |
@@ -170,7 +171,6 @@ These streams are not automatically removed. URL credentials, user information a
 | FGN Channel | Religious | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/856/856_0.m3u8` |
 | Medina Live | Religious | credential-bearing route pattern (values redacted) | `https://cdn-globecast.akamaized.net/live/REDACTED/REDACTED/hls_roku/index.m3u8` |
 | Qatar Quran TV | Religious | credential-bearing route pattern (values redacted) | `https://qatartv.akamaized.net/hls/live/REDACTED/REDACTED/master.m3u8` |
-| Manoranjan TV | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/23/master.m3u8` |
 | Star Movies | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live/live/REDACTED/REDACTED/98842.ts` |
 | 7S Music | Backup | credential-bearing route pattern (values redacted) | `https://fta.ektv.in/live/771/master.m3u8` |
 | 7S Music | Backup | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/771/master.m3u8` |
@@ -311,6 +311,10 @@ These streams are not automatically removed. URL credentials, user information a
 | Zee Anmol | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/203.ts` |
 | Zee Bangla | Backup | credential-bearing route pattern (values redacted) | `http://rgkkw.live:80/live/REDACTED/REDACTED/98881.ts` |
 | B4U Kadak | Backup | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/227/master.m3u8` |
+| Bhojpuri Cinema (576p) | New Backups | credential-bearing route pattern (values redacted) | `https://cdn.pishow.tv/ott/live/1033/master.m3u8` |
+| Isai Aruvi (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://ptuf.ridsys.in/riptv/live/KALAIGNAR_ISAI_ARUVI/index.m3u8` |
+| Star Movies HD (1080p) | New Backups | credential-bearing route pattern (values redacted) | `http://ptuf.ridsys.in/riptv/live/STAR_MOVIES_HD/index.m3u8` |
+| Zee Action (576p) | New Backups | credential-bearing route pattern (values redacted) | `http://103.175.73.12:8080/live/270/270_0.m3u8` |
 | beIN SPORTS 3 | Review | credential-bearing route pattern (values redacted) | `http://foxbleu-cdn.com/live/REDACTED/REDACTED/89342.ts` |
 | BEIN SPORTS 4 | Review | credential-bearing route pattern (values redacted) | `http://foxbleu-cdn.com/live/REDACTED/REDACTED/78381.ts` |
 | BEIN SPORTS 5 | Review | credential-bearing route pattern (values redacted) | `http://foxbleu-cdn.com/live/REDACTED/REDACTED/78382.ts` |
