@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - IPTV-Playlist.m3u
+      - International-Playlist.m3u
       - scripts/update_readme_channel_showcase.py
       - scripts/update_readme_stats.py
       - .github/workflows/readme-channel-showcase.yml
