@@ -527,20 +527,23 @@ def consolidate_international_queue_blocks(lines, baseline_entries):
     if current is not None:
         blocks.append(current)
 
-    baseline_counts = Counter(
-        stream_url_key(entry["url"]) for entry in baseline_entries if entry.get("url")
+    # Identify pre-existing rows by their complete EXTINF/options/URL block,
+    # not by URL alone. A newly discovered row can reuse a URL already present
+    # elsewhere in the owner-curated playlist; URL-count matching would then
+    # mistake that new Review/Backup row for a baseline row and leave it in its
+    # original primary-group position, splitting the protected Review block.
+    baseline_block_counts = Counter(
+        tuple(entry.get("block", (entry["extinf"], entry["url"])))
+        for entry in baseline_entries
     )
-    consumed = Counter()
+    consumed_blocks = Counter()
     mutable = {"review": [], "backup": []}
     retained = []
     for block in blocks:
-        info = next((line for line in block if line.startswith("#EXTINF:")), "")
-        url = next((line.strip() for line in block[1:]
-                    if line.strip().startswith(("http://", "https://"))), "")
-        key = stream_url_key(url) if url else ""
-        is_baseline = bool(key and consumed[key] < baseline_counts[key])
+        block_signature = tuple(block)
+        is_baseline = consumed_blocks[block_signature] < baseline_block_counts[block_signature]
         if is_baseline:
-            consumed[key] += 1
+            consumed_blocks[block_signature] += 1
         group_key = attrs(info).get("group-title", "").strip().casefold()
         if group_key in mutable and not is_baseline:
             mutable[group_key].append(block)
