@@ -1,6 +1,6 @@
 # Stream Health Report
 
-Generated: **2026-12-23T00:19:01+00:00**
+Generated: **2026-12-23T00:53:55+00:00**
 Stream URL inventory SHA-256: **7d0012e97268a29a7c426138cac1547a884f18938fd3bf8cb75944478e279d48**
 
 Probe environment: **GitHub-hosted ubuntu-latest runner**.
@@ -9,10 +9,10 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 ## Summary
 
 - Streams tested: **1536**
-- Reachable: **1373**
-- Failed this check: **163**
+- Reachable: **1372**
+- Failed this check: **164**
 - Persistent failures (3+ consecutive): **93**
-- Intermittent failures: **70**
+- Intermittent failures: **71**
 - Primary tested: **925**
 - Backup tested: **467**
 - Review-queue entries tested: **144**
@@ -24,7 +24,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - Streaks count consecutive Bangladesh calendar days; repeated runs on one date count once, and a missed day resets the streak.
 
 - HTTP 404/410 (definitive): **107**
-- Inconclusive HTTP/network failure: **56**
+- Inconclusive HTTP/network failure: **57**
 
 ## Persistent Failures
 
@@ -145,7 +145,6 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Shemaroo TV** — Backup — streak 1 days — HTTP 404
 - **Shemaroo TV** — Backup — streak 1 days — HTTP 404
 - **Shubh Cinema TV** — Backup — streak 0 days — HTTP 403
-- **Zoom** — Backup — streak 0 days — HTTP 504
 - **Desh Bangla TV** — Bangladesh — streak 1 days — HTTP 404
 - **Nagorik HD** — Bangladesh — streak 0 days — TLS
 - **SRK** — Bangladesh — streak 1 days — HTTP 404
@@ -153,6 +152,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Asianet Middle East** — Indian Entertainment — streak 0 days — HTTP 403
 - **Citi Channel Online** — Indian Entertainment — streak 1 days — HTTP 404
 - **Fakt Marathi** — Indian Entertainment — streak 0 days — HTTP 403
+- **Gangaur TV** — Indian Entertainment — streak 0 days — Timeout
 - **Kairali Arabia** — Indian Entertainment — streak 0 days — HTTP 403
 - **NTC TV** — Indian Entertainment — streak 0 days — Timeout
 - **Siri Kannada** — Indian Entertainment — streak 0 days — HTTP 403
@@ -284,6 +284,7 @@ A successful HTTP response confirms endpoint reachability, not guaranteed video/
 - **Zee TV** — Review — streak 2 days — HTTP 404
 - **beIN SPORTS** — Review — streak 15 days — HTTP 404
 - **KTV Sport Plus** — Sports — streak 0 days — HTTP 403
+- **MRTV Sports** — Sports — streak 0 days — Timeout
 - **Major League Cricket** — Sports — streak 1 days — HTTP 404
 - **SKY SPORTS** — Sports — streak 0 days — TLS
 - **Star Sports Select 2** — Sports — streak 0 days — TLS
