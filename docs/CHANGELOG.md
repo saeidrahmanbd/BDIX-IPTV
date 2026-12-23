@@ -7,45 +7,48 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-12-23 — `IPTV-Playlist.m3u`
 
-- New channel identities: **279**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **400 / 0**
-- Backup URL updates: **0**
-- Logo reference changes: **0**
-- Replaced channel identities: **0**
-- Duplicate URL occurrences removed: **0**
-
-Added channel identities (up to 10):
-- 77.Discovery Kids
-- ANN News
-- ARY News
-- BTV HD
-- BTV World (1080p)
-- BuddyStar HD
-- Cineedge HD
-- Crazy Ex
-- Crimes
-- Delicious
-
-<!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-23 — `International-Playlist.m3u`
-
 - New channel identities: **0**
-- Channel identities removed: **7**
-- Stream URLs added / removed: **0 / 7**
+- Channel identities removed: **60**
+- Stream URLs added / removed: **0 / 76**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
 Removed channel identities (up to 10):
-- Abdulmajeed Abdullah
-- Aurora Media Films
-- FMTV
-- Mohammed Abdo
-- Novosilky TV
-- Reino Infantil
-- TNT Sports 1
+- Abzy Dhakad (480p)
+- Brio TV (576p)
+- CC NET (1080p)
+- Cine Jomjomat (1080p)
+- Disney International HD
+- EET TV (1080p) [Not 24/7]
+- Enterr 10 Rangeela (1080p)
+- Epic Parivar (576p)
+- Filamchi Bhojpuri (1080p)
+- Filmax (576p)
+
+<!-- playlist-changelog:International-Playlist.m3u -->
+### 2026-12-23 — `International-Playlist.m3u`
+
+- New channel identities: **12**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **49 / 0**
+- Backup URL updates: **0**
+- Logo reference changes: **3764**
+- Replaced channel identities: **0**
+- Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- Real Music TV
+- Zee Aflam [ ]
+- Vevo '70s
+- Vevo '80s
+- Vevo '90s
+- Vevo Country
+- Vevo Retro Rock
+- Vevo True School Hip-Hop
+- Kinopokaz
+- Rodnoe Kino
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
