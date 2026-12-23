@@ -1,6 +1,6 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-23T03:40:29+00:00**
+Generated: **2026-12-23T03:43:30+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
@@ -11,7 +11,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 ## Summary
 
-- Safe repairs applied this run: **2**
+- Safe repairs applied this run: **0 (read-only mode)**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
@@ -25,8 +25,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Format before | Format after | Dimensions before | Dimensions after | Repair |
 |---|---|---|---:|---:|---|
-| asianet-movies-593a6aefddbb52e258aa.png | PNG | PNG | 720×540 | 620×465 | downscaled, re-encoded/compressed |
-| star-news-d2ebe2c9db7489d967a9.png | PNG | PNG | 1280×299 | 1024×239 | downscaled |
+| — | — | — | — | — | none |
 
 ## Remaining extension mismatches
 

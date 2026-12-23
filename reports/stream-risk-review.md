@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-23T03:35:17+00:00**
-IPTV-Playlist.m3u SHA-256: **6166fa961919acec46d7e8c51594f553a992730cf6423199ff2b7304496c5f38**
+Generated: **2026-12-23T03:45:40+00:00**
+IPTV-Playlist.m3u SHA-256: **5553a33b1df6768ab5689d07352ccc7cf7f3950b2b20c14b612a5f5e822396d9**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1949 |
-| Reachable | 1353 |
-| Failed this check | 596 |
+| Reachable | 1384 |
+| Failed this check | 565 |
 | Persistent failures (3+ consecutive) | 93 |
 
 ### Persistent failures
@@ -54,7 +54,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Bollywood** — Review — consecutive failed days: **23** — HTTP 404
 - **CCV** — Review — consecutive failed days: **16** — HTTP 404
 - **CNN** — Review — consecutive failed days: **15** — HTTP 404
-- **Channel 16** — Review — consecutive failed days: **4** — Timeout
+- **Channel 16** — Review — consecutive failed days: **4** — HTTP 404
 - **Channel 24** — Review — consecutive failed days: **15** — HTTP 404
 - **Channel I** — Review — consecutive failed days: **6** — HTTP 404
 - **Channel I** — Review — consecutive failed days: **15** — HTTP 404
