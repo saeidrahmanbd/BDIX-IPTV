@@ -148,6 +148,36 @@ class DiscoveryRunValidationTests(unittest.TestCase):
     def test_discovery_report_timestamps_use_bangladesh_offset(self):
         self.assertTrue(now().endswith("+06:00"))
 
+    def test_iptv_probe_reclassification_keeps_discovery_queues_contiguous(self):
+        from validate_discovery_run import consolidate_iptv_queue_blocks
+
+        lines = [
+            "#EXTM3U",
+            '#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","New Channels","New Backups","Review"]',
+            '#EXTINF:-1 tvg-name="Primary" group-title="Bangladesh",Primary',
+            "https://example.org/primary.m3u8",
+            '#EXTINF:-1 tvg-name="New A" group-title="New Channels",New A',
+            "https://example.org/new-a.m3u8",
+            '#EXTINF:-1 tvg-name="Backup A" group-title="New Backups",Backup A',
+            "https://example.org/backup-a.m3u8",
+            '#EXTINF:-1 tvg-name="New B" group-title="New Channels",New B',
+            "https://example.org/new-b.m3u8",
+            '#EXTINF:-1 tvg-name="Review" group-title="Review",Review',
+            "https://example.org/review.m3u8",
+        ]
+        updated = consolidate_iptv_queue_blocks(lines)
+        groups = [
+            __import__("re").search(r'group-title="([^"]+)"', line).group(1)
+            for line in updated if line.startswith("#EXTINF:")
+        ]
+        self.assertEqual(groups, ["Bangladesh", "New Channels", "New Channels", "New Backups", "Review"])
+        self.assertLess(updated.index("https://example.org/new-a.m3u8"),
+                        updated.index("https://example.org/new-b.m3u8"))
+        self.assertLess(updated.index("https://example.org/new-b.m3u8"),
+                        updated.index("https://example.org/backup-a.m3u8"))
+        self.assertEqual(updated[2:4], lines[2:4])
+        self.assertEqual(updated[-2:], lines[-2:])
+
     def test_review_holds_join_existing_group_instead_of_creating_a_split_block(self):
         import json
 
