@@ -176,6 +176,40 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                 self.assertEqual(discovery.infer_genre(attrs, name), "Music")
                 self.assertEqual(discovery.discovery_queue_target(False), "permanent group")
                 self.assertEqual(discovery.discovery_queue_target(True), "Backup")
+    def test_new_international_copy_of_master_documentary_is_not_discovery_candidate(self):
+        import json
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist = root / "International-Playlist.m3u"
+            master = root / "IPTV-Playlist.m3u"
+            baseline = root / "before.m3u"
+            registry = intl_validator.group_order_policy.load_order()
+            header = "\n".join([
+                "#EXTM3U",
+                *intl_validator.expected_attribution(),
+                "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry),
+            ]) + "\n"
+            master_row = (
+                '#EXTINF:-1 tvg-id="custom.historytv18hindi" '
+                'tvg-name="History TV18 Hindi" tvg-country="IN" '
+                'tvg-content="Documentary" group-title="Documentaries",History TV18 Hindi\n'
+                'https://example.org/history-master.m3u8\n'
+            )
+            international_row = (
+                '#EXTINF:-1 tvg-id="custom.historytv18hindi" '
+                'tvg-name="History TV18 Hindi" tvg-country="IN" '
+                'tvg-content="Documentary" group-title="Documentary & Wildlife",History TV18 Hindi\n'
+                'https://example.org/history-international.m3u8\n'
+            )
+            master.write_text("#EXTM3U\n" + master_row, encoding="utf-8")
+            playlist.write_text(header + international_row, encoding="utf-8")
+            baseline.write_text(header, encoding="utf-8")
+            with patch.object(intl_validator, "PLAYLIST", playlist), patch.object(intl_validator, "MASTER_PLAYLIST", master):
+                # India documentary discovery is not permitted, but this exact
+                # channel is already owner-curated in the Master Playlist.
+                intl_validator.main(["--baseline", str(baseline)])
+
     def test_health_validation_preserves_legacy_non_movie_rows_but_rejects_new_ones(self):
         import json
         with tempfile.TemporaryDirectory() as tmp:
