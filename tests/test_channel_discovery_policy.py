@@ -1011,6 +1011,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         examples = [
             ("Bhagyam TV KB", "BhagyamTV.in", "IN"),
             ("Shri Shyam TV KB", "ShriShyamTV.in", "IN"),
+            ("Hare Krsna Music", "HareKrsnaMusic.in", "IN"),
         ]
         for name, channel_id, country in examples:
             with self.subTest(name=name):
