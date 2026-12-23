@@ -44061,13 +44061,14 @@
       "tvg_id": "PocketFilms.in@SD",
       "country": "IN",
       "original_group": "Backup",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
       "last_failure_date": "2026-11-12",
-      "consecutive_inconclusive": 29
+      "consecutive_inconclusive": 0,
+      "last_ok_date": "2026-12-23"
     },
     "8f99aaf129e3221131acb2520456da828357cb53cce7e4c60eb337f09aced18d": {
       "name": "Bol Entertainment",
@@ -60580,12 +60581,13 @@
       "tvg_id": "PocketFilms.in",
       "country": "IN",
       "original_group": "Indian Movies",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 23,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "inconclusive",
-      "removed": false
+      "last_status": "ok",
+      "removed": false,
+      "last_ok_date": "2026-12-23"
     },
     "16ed495ca7da6b9c35393cd0d815c8d4b045b52481a1f810960f86a02415351a": {
       "name": "Gaunda Punjab TV",
