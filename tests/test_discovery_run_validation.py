@@ -1698,6 +1698,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             "https://example.org/backup-only-primary.m3u8",
             '#EXTINF:-1 tvg-id="MoviesNow.in" tvg-name="Movies Now HD" group-title="New Channels",Movies Now HD',
             "https://example.org/movies-now.m3u8",
+            '#EXTINF:-1 tvg-id="MoviesNow.in" tvg-name="Movies Now HD (720p)" group-title="New Backups",Movies Now HD (720p)',
+            "https://example.org/movies-now-alternate.m3u8",
             '#EXTINF:-1 tvg-id="MoviesNowPlus.in" tvg-name="Movies Now + (1080p)" group-title="New Backups",Movies Now + (1080p)',
             "https://example.org/movies-now-plus.m3u8",
             '#EXTINF:-1 tvg-id="BackupOnly.in" tvg-name="Backup Only (720p)" group-title="New Backups",Backup Only (720p)',
@@ -1706,10 +1708,43 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         normalized, moved_to_channels, moved_to_backups, removed = normalize_existing_queue_roles(fixture)
         self.assertIn("Movies Now + (1080p)", moved_to_channels)
         self.assertIn("Backup Only (720p)", moved_to_channels)
-        self.assertEqual(moved_to_backups, [])
+        self.assertIn("Movies Now HD (720p)", moved_to_backups)
         self.assertEqual(removed, [])
         self.assertEqual(normalized.count('group-title="New Channels"'), 3)
-        self.assertEqual(normalized.count('group-title="New Backups"'), 0)
+        self.assertEqual(normalized.count('group-title="New Backups"'), 1)
+
+
+    def test_policy_cleanup_reclassifies_and_revalidates_orphaned_backup_candidates(self):
+        from discover_bd_in_new_queues import purge_forbidden_existing_queue_rows
+
+        fixture = "\n".join([
+            "#EXTM3U",
+            '#EXTINF:-1 tvg-country="IN" tvg-name="Colors Bangla Cinema" group-title="New Channels",Colors Bangla Cinema',
+            "https://example.org/colors-candidate-without-country-id.m3u8",
+            '#EXTINF:-1 tvg-id="ColorsBanglaCinema.in@SD" tvg-country="IN" tvg-name="Colors Bangla Cinema (576p)" group-title="New Backups",Colors Bangla Cinema (576p)',
+            "https://example.org/colors-alternate-one.m3u8",
+            '#EXTINF:-1 tvg-id="ColorsBanglaCinema.in@SD" tvg-country="IN" tvg-name="Colors Bangla Cinema (576p)" group-title="New Backups",Colors Bangla Cinema (576p)',
+            "https://example.org/colors-alternate-two.m3u8",
+        ]) + "\n"
+
+        cleaned, removed = purge_forbidden_existing_queue_rows(fixture)
+        rows = parse_bd_playlist(cleaned)
+        colors_rows = [
+            (attrs, name, url) for attrs, name, url in rows
+            if "colorsbanglacinema" in " ".join((attrs.get("tvg-id", ""), name)).casefold()
+        ]
+        new_channels = [row for row in colors_rows if row[0].get("group-title") == "New Channels"]
+        new_backups = [row for row in colors_rows if row[0].get("group-title") == "New Backups"]
+
+        # The metadata-deficient original identity is rejected. The first
+        # country-coded alternative is rechecked as the new manual candidate;
+        # the second distinct URL remains an alternate for that candidate.
+        self.assertEqual(len(new_channels), 1)
+        self.assertEqual(new_channels[0][2], "https://example.org/colors-alternate-one.m3u8")
+        self.assertEqual(len(new_backups), 1)
+        self.assertEqual(new_backups[0][2], "https://example.org/colors-alternate-two.m3u8")
+        self.assertEqual(removed, ["Colors Bangla Cinema"])
+        self.assertNotIn("colors-candidate-without-country-id", cleaned)
 
     def test_current_iptv_new_backups_all_match_a_represented_primary(self):
         from discover_bd_in_new_queues import channel_identity_keys
