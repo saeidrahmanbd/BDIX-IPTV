@@ -722,7 +722,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn('tvg-name="Old Queue Row"', output)
             self.assertEqual(probe.call_count, 1)
             logo_repair.assert_not_called()
-            self.assertIn("unverified candidates excluded", report.read_text(encoding="utf-8").casefold())
+            self.assertIn("inconclusive candidates excluded from discovery queues: 1", report.read_text(encoding="utf-8").casefold())
 
     def test_final_iptv_validation_ignores_country_logo_and_preexisting_playlist_duplicates(self):
         import os
@@ -742,7 +742,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 'https://example.org/old-duplicate.m3u8\n'
             )
             fresh = (
-                '#EXTINF:-1 tvg-id="Fresh.in" group-title="New Channels" tvg-name="Fresh Candidate",Fresh Candidate\n'
+                '#EXTINF:-1 tvg-id="Fresh.in" tvg-country="IN" group-title="New Channels" tvg-name="Fresh Candidate",Fresh Candidate\n'
                 'https://example.org/fresh-candidate.m3u8\n'
             )
             prefix = "#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:" + __import__("json").dumps(registry) + "\n"
