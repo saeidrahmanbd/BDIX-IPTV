@@ -23,16 +23,16 @@ The reliability layer does not authorize content changes to either `IPTV-Playlis
 
 The machine-readable source of expected schedules and stable identifiers is `automation/reliability/workflow_registry.json`.
 
-All six current production schedules were verified against their workflow files on 2026-11-16:
+The registry below is the machine-readable schedule contract; its non-health entries were reconciled with the current workflow files on 2026-12-23:
 
 | Stable ID | Workflow | Bangladesh time | UTC cron | Required job |
 |---|---|---:|---|---|
-| `iptv_new_channel_discovery` | IPTV New Channel Discovery | 05:00 | `0 23 * * *` | `discover` |
-| `international_channel_discovery` | International Channel Discovery | 05:10 | `10 23 * * *` | `discover` |
-| `playlist_logo_localization` | Playlist Logo Repair and Localization | 05:25 | `25 23 * * *` | `localize` |
+| `iptv_new_channel_discovery` | IPTV New Channel Discovery | 05:08 | `8 23 * * *` | `discover` |
+| `international_channel_discovery` | International Channel Discovery | 05:18 | `18 23 * * *` | `discover` |
+| `playlist_logo_localization` | Playlist Logo Repair and Localization | 05:28 | `28 23 * * *` | `localize` |
 | `international_stream_health` | International Stream Health | 05:35 | `35 23 * * *` | `check` |
-| `iptv_playlist_maintenance` | IPTV Playlist Update | 05:50 | `50 23 * * *` | `maintain` |
-| `epg_refresh` | Refresh IPTV EPG | 06:10 | `10 0 * * *` | `refresh` |
+| `iptv_playlist_maintenance` | IPTV Playlist Update | 05:48 | `48 23 * * *` | `maintain` |
+| `epg_refresh` | Refresh IPTV EPG | 06:08 | `8 0 * * *` | `refresh` |
 
 The job identifiers above are GitHub Actions job IDs, not display names. Future completion contracts must use stable machine-readable fields and must not depend on mutable step display names.
 
