@@ -10,7 +10,8 @@ from country_verification import reference_from_playlists,verify_country
 from stream_url_identity import stream_url_key
 from discover_bd_in_new_queues import prohibited_channel, PERMANENTLY_BANNED_CHANNEL_IDS, purge_forbidden_existing_queue_rows
 from logo_asset_naming import is_blocked_logo_basename
-from restore_protected_review import is_authorized_removal, is_authorized_duplicate_backup, authorized_backup_migration_target
+from restore_protected_review import is_authorized_removal, is_authorized_duplicate_backup
+from promote_verified_backups import is_authorized_promotion
 P=Path("IPTV-Playlist.m3u"); R=Path("reports/pre-publish-gate.md")
 EXCLUDE={"Backup","Review","Not Playing","New Channels","New Backups","New Backup"}; REVIEW_QUEUES={"New Channels","New Backups","New Backup"}
 LOCAL_BASE="logos/"; RAW_BASE="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"; ATTR=re.compile(r'([\w-]+)="([^"]*)"')
@@ -168,7 +169,7 @@ def protected_queue_changes(old_entries,current_entries):
             )
             authorized_backup_promotion = (
                 state["group"] == "Backup"
-                and authorized_backup_migration_target(current_info, url) == current_group
+                and is_authorized_promotion(current_info, url, current_group)
             )
             if not (exact_duplicate_backup or authorized_backup_promotion):
                 promoted.append((state["name"],url,state["group"]))
