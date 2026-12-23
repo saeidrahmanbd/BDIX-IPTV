@@ -7,8 +7,8 @@
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1777
-- Pre-existing Review rows preserved: **1269**
+- Backup, Review and protected holding rows examined: 1773
+- Pre-existing Review rows preserved: **1265**
 - Protected/legacy rows quarantined in Review: **1**
 - Matching alternate streams retained in Backup: 498
 - True orphan Backup rows evaluated: 8
@@ -48,7 +48,7 @@
 - Documentary & Wildlife: 115
 - Dominican Republic: 13
 - Estonia: 8
-- France: 31
+- France: 32
 - Germany: 74
 - Greece: 11
 - Hungary: 13
@@ -57,8 +57,8 @@
 - Indian Movies: 74
 - Indian Music: 64
 - Indonesia: 6
-- International: 91
-- Iran: 20
+- International: 87
+- Iran: 21
 - Iraq: 7
 - Italy: 34
 - Kids: 129
@@ -83,7 +83,7 @@
 - Ukraine: 16
 - United Arab Emirates: 13
 - United Kingdom: 40
-- United States: 233
+- United States: 235
 - Uzbekistan: 5
 - Venezuela: 6
 - Vietnam: 11
