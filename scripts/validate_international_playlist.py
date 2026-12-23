@@ -12,6 +12,7 @@ import discover_international_channels as discovery
 import international_group_order as group_order_policy
 
 PLAYLIST = Path("International-Playlist.m3u")
+MASTER_PLAYLIST = Path("IPTV-Playlist.m3u")
 LOGOS = Path("logos")
 RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
 ATTR_RE = re.compile(r'([A-Za-z0-9_-]+)="([^"]*)"')
@@ -158,6 +159,67 @@ def genre_group_policy_error(a, name, group):
     return ""
 
 
+def parse_channel_blocks(text):
+    """Parse complete EXTINF blocks without rewriting any row content."""
+    blocks, current = [], None
+    for line in text.replace("\r", "").splitlines():
+        if line.startswith("#EXTINF:"):
+            if current is not None:
+                blocks.append(current)
+            current = [line]
+        elif current is not None:
+            current.append(line)
+    if current is not None:
+        blocks.append(current)
+    return blocks
+
+
+def master_primary_blocks(path=None):
+    """Return owner-curated Master rows; intake and backup queues are not superset requirements."""
+    path = Path(path) if path else MASTER_PLAYLIST
+    if not path.is_file():
+        raise SystemExit("Master Playlist is missing; cannot validate the International superset.")
+    excluded = {"backup", "review", "new channels", "new backups", "test"}
+    return [
+        block for block in parse_channel_blocks(path.read_text(encoding="utf-8-sig"))
+        if attrs(block[0]).get("group-title", "").strip().casefold() not in excluded
+    ]
+
+
+def master_identity_index(blocks):
+    return discovery.existing_primary_index(blocks)
+
+
+def master_matches_for_row(index, a, name):
+    """Prefer stable provider IDs; use normalized name only when no ID match exists."""
+    for field in ("tvg-id", "channel-id"):
+        value = str(a.get(field) or "").strip().casefold()
+        if value:
+            matches = index.get("id:" + value, [])
+            if matches:
+                return matches
+    normalized = discovery.norm(name or a.get("tvg-name", ""))
+    return index.get(normalized, []) if normalized else []
+
+
+def expected_international_group(master_group):
+    """Map the one differently named complementary Master category."""
+    group = str(master_group or "").strip()
+    return "Documentary & Wildlife" if group == "Documentaries" else group
+
+
+def missing_master_primary_identities(master_blocks, international_blocks):
+    """Return Master channel identities not represented anywhere in International."""
+    intl_index = discovery.existing_primary_index(international_blocks)
+    missing = []
+    for block in master_blocks:
+        a = attrs(block[0])
+        name = (a.get("tvg-name") or block[0].rsplit(",", 1)[-1]).strip()
+        if not master_matches_for_row(intl_index, a, name):
+            missing.append(name)
+    return missing
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Validate International playlist structure and policy.")
     parser.add_argument("--metadata-only", action="store_true", help="Skip country/genre eligibility while IPTV maintenance leaves International structure untouched.")
@@ -198,6 +260,9 @@ def main(argv=None):
         blocks.append(current)
     if not blocks:
         raise SystemExit("Playlist contains no channel entries.")
+
+    master_blocks = master_primary_blocks()
+    master_index = master_identity_index(master_blocks)
 
     def block_url(block):
         return next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
@@ -284,6 +349,25 @@ def main(argv=None):
         a = attrs(info)
         name = (a.get("tvg-name") or info.rsplit(",", 1)[-1]).strip()
         group = a.get("group-title", "").strip()
+        inherited_master_matches = master_matches_for_row(master_index, a, name)
+        inherited_from_master = bool(inherited_master_matches)
+        if inherited_from_master:
+            master_groups = {
+                str(record.get("group-title") or "").strip()
+                for record in inherited_master_matches
+            }
+            if len(master_groups) != 1:
+                raise SystemExit(f"Ambiguous Master Playlist group for inherited International identity: {name!r}.")
+            expected_group = expected_international_group(next(iter(master_groups)))
+            if group != expected_group:
+                raise SystemExit(
+                    f"Inherited Master identity is in the wrong International group: "
+                    f"{name!r} (expected {expected_group!r}, got {group!r})."
+                )
+            # Master rows are owner-curated existing content, not new International
+            # discovery candidates. Do not apply the discovery-only Movies/Music
+            # policy to a channel merely because it is being copied to the superset.
+            is_new = False
         # IPTV maintenance is intentionally metadata-only for the
         # International playlist. Legacy/forbidden group titles are structural
         # policy and belong to the dedicated International reorganization
@@ -359,7 +443,7 @@ def main(argv=None):
                 # candidates. A Review hold is not evidence of a primary feed.
                 if group_key not in {"backup", "review"}:
                     new_primary_index.setdefault(identity_key, []).append(a)
-            genre_issue = genre_group_policy_error(a, name, group)
+            genre_issue = "" if inherited_from_master else genre_group_policy_error(a, name, group)
             if genre_issue:
                 raise SystemExit(
                     f"Channel violates country/content policy in genre group {group!r}: "
@@ -422,6 +506,13 @@ def main(argv=None):
         threshold_issues = discovery.country_group_threshold_issues(blocks, threshold_baseline)
         if threshold_issues:
             raise SystemExit("Country-group threshold policy failed: " + " | ".join(threshold_issues))
+
+    missing_master = missing_master_primary_identities(master_blocks, blocks)
+    if missing_master:
+        sample = ", ".join(missing_master[:12])
+        raise SystemExit(
+            f"International Playlist is missing {len(missing_master)} Master channel identity/identities: {sample}"
+        )
 
     if not args.metadata_only:
         group_order_policy.validate_order(registry, groups_seen)
