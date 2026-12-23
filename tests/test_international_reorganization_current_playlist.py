@@ -58,6 +58,37 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
                             "--baseline", str(baseline),
                             "--threshold-baseline", str(baseline),
                         ])
+    def test_duplicate_url_baseline_allows_only_preexisting_duplicate_occurrences(self):
+        repeated = "https://example.org/legacy-duplicate.m3u8"
+        newly_repeated = "https://example.org/new-duplicate.m3u8"
+        with tempfile.TemporaryDirectory() as directory:
+            baseline = Path(directory) / "baseline.m3u"
+            baseline.write_text(
+                "#EXTM3U\\n"
+                '#EXTINF:-1 tvg-id="legacy-a" group-title="Review",Legacy A\\n'
+                + repeated + "\\n"
+                + '#EXTINF:-1 tvg-id="legacy-b" group-title="Review",Legacy B\\n'
+                + repeated + "\\n",
+                encoding="utf-8",
+            )
+            counts = validator.stream_url_counts_from_m3u(baseline)
+        self.assertEqual(
+            validator.newly_introduced_duplicate_urls(
+                [validator.normalized_stream_url(repeated)] * 2,
+                counts,
+            ),
+            [],
+        )
+        introduced = validator.newly_introduced_duplicate_urls(
+            [validator.normalized_stream_url(repeated)] * 2
+            + [validator.normalized_stream_url(newly_repeated)] * 2,
+            counts,
+        )
+        self.assertEqual(
+            introduced,
+            [validator.normalized_stream_url(newly_repeated)],
+        )
+
     def test_discovery_merge_preserves_existing_international_blocks_byte_for_byte(self):
         import json
 
