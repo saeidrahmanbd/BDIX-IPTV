@@ -22,6 +22,7 @@ PRIMARY_EXCEPTIONS = {"Backup", "Review", "Not Playing", "New Channels", "New Ba
 from playlist_order_policy import should_check_alphabetical_order
 from country_verification import queue_errors as review_queue_country_errors, reference_from_playlists
 from restore_protected_review import count_unapproved_removed_url_occurrences, protected_primary_url_changes
+from discover_bd_in_new_queues import purge_forbidden_existing_queue_rows
 from stream_url_identity import stream_url_key
 from stream_credential_policy import (
     classify_sensitive_stream_url, is_static_scn_route_selector,
@@ -658,6 +659,11 @@ def run_change_guard():
         # No historical playlist is available; skip only the change guard.
         return
 
+    # Match the exact preflight policy used before the maintenance protection
+    # snapshots. Only rows the discovery policy itself rejects from New Channels
+    # (and permanently banned manual-review rows) are excluded from this baseline.
+    # Valid queue rows and every owner-curated active row remain in the guard.
+    old_text, _ = purge_forbidden_existing_queue_rows(old_text)
     old_entries = parse(old_text)
     # Use the allowlist-aware removal count, but retain the complete prior URL
     # inventory for the separate additions limit.

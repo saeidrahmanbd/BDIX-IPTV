@@ -319,6 +319,28 @@ def main(argv=None):
                 # A verified alternate inherits the identity and content policy
                 # of its represented primary. Do not infer genre from an
                 # alternate's provider label (e.g. AMC/SYFY package names).
+            elif group_key == "review":
+                # Probe-inconclusive candidates are deliberately held in Review.
+                # They must still satisfy the full discovery policy, but an
+                # existing primary identity is expected for many such alternates
+                # and is not grounds to reject the quarantine placement.
+                target, reason, review_code = new_discovery_policy_result(a, name)
+                if target is None:
+                    raise SystemExit(f"New International Review row violates country/genre policy: {name!r} ({reason or 'not eligible'}).")
+                genre = discovery.infer_genre({**a, "group-title": "International"}, name)
+                declared = (a.get("tvg-content") or "").strip()
+                if genre not in {"Movies", "Music"} or declared.casefold() != genre.casefold():
+                    raise SystemExit(f"New International Review row must declare verified Movies/Music tvg-content: {name!r}.")
+                if review_code not in discovery.ISO_CODES:
+                    raise SystemExit(f"New International Review row has unknown country evidence: {name!r}.")
+                represented_countries = {
+                    discovery.country_code(primary)
+                    for primary in primary_matches
+                    if discovery.country_code(primary) in discovery.ISO_CODES
+                }
+                if represented_countries and represented_countries != {review_code}:
+                    raise SystemExit(f"New International Review row conflicts with the represented primary country: {name!r}.")
+                code = review_code
             else:
                 if all_matches:
                     raise SystemExit(f"New primary identity already exists elsewhere; alternate belongs in Backup: {name!r}.")
@@ -333,7 +355,9 @@ def main(argv=None):
                     raise SystemExit(f"New International discovery row has unknown country evidence: {name!r}.")
             for identity_key in discovery.identity_index_keys(a, name):
                 known_identity_index.setdefault(identity_key, []).append(a)
-                if group_key != "backup":
+                # Only permanent country/genre rows may authorize future Backup
+                # candidates. A Review hold is not evidence of a primary feed.
+                if group_key not in {"backup", "review"}:
                     new_primary_index.setdefault(identity_key, []).append(a)
             genre_issue = genre_group_policy_error(a, name, group)
             if genre_issue:
