@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-23T08:46:24+00:00**
+Generated: **2026-12-23T09:24:19+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **7e5d5411d46374167469af5d47c22b34067365f87195bd67bf4586fd13ab0414**
-- International-Playlist.m3u SHA-256: **be1c741961b24bbe7fe51ac29c0e6b792c10aa25dcc590e0877169671fb885f0**
+- International-Playlist.m3u SHA-256: **418fda9a1e02ea61d6fad55e3dbdd09e2d190dc9e8160eb6a85bac2ed972e485**
 
 ## Summary
 
@@ -18,7 +18,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster/SVG assets with short side under 64 px: **178**
 - Exact-byte duplicate asset clusters: **791**
 - Playlist references whose asset stem differs from the normalized channel name: **2074**
-- Unreferenced image assets immediately inside logos/: **1202** (not deleted; other tooling or playlists may use them)
+- Unreferenced image assets immediately inside logos/: **1201** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **2**
 
 ## Safe repairs applied
@@ -50,8 +50,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 
 | Asset | Detected format | Error |
 |---|---|---|
-| logos/bigscreen-tv-custom.png |  | cannot identify image file 'logos/bigscreen-tv-custom.png' |
 | logos/cbn-tv-usa.png |  | cannot identify image file 'logos/cbn-tv-usa.png' |
+| logos/generated-fallback-sky-cinema-drama.png |  | cannot identify image file 'logos/generated-fallback-sky-cinema-drama.png' |
 
 ## Small assets requiring visual review
 

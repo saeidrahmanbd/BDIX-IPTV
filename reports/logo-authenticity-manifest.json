@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T08:46:34.870058+00:00",
+  "generated_at_utc": "2026-12-23T09:24:33.731237+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -12,12 +12,12 @@
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "7e5d5411d46374167469af5d47c22b34067365f87195bd67bf4586fd13ab0414",
-    "International-Playlist.m3u": "be1c741961b24bbe7fe51ac29c0e6b792c10aa25dcc590e0877169671fb885f0"
+    "International-Playlist.m3u": "418fda9a1e02ea61d6fad55e3dbdd09e2d190dc9e8160eb6a85bac2ed972e485"
   },
   "status_counts": {
-    "needs_review": 4815,
+    "needs_review": 4811,
     "third_party_verified": 962,
-    "generated_fallback": 1
+    "generated_fallback": 5
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
@@ -25,9 +25,9 @@
       "third_party_verified": 78
     },
     "International-Playlist.m3u": {
-      "needs_review": 3347,
+      "needs_review": 3343,
       "third_party_verified": 884,
-      "generated_fallback": 1
+      "generated_fallback": 5
     }
   },
   "entry_count": 5778,
@@ -34267,11 +34267,11 @@
       "channel_name": "Sky Cinema Comedy",
       "tvg_id": "SkyCinemaComedy.it@SD",
       "channel_id": "SkyCinemaComedy.it@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/generated-fallback-sky-cinema-comedy.png",
+      "status": "generated_fallback",
+      "registry_match": "exact-key",
       "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "reason": "Unofficial fallback artwork created as a channel-specific text wordmark; unofficial fallback, not an official broadcaster logo. Wikimedia Commons reference reviewed for channel identity only: https://commons.wikimedia.org/wiki/File:Sky_Cinema_Comedy_-_Logo_2021.png",
       "registry_conflict": ""
     },
     {
@@ -34280,11 +34280,11 @@
       "channel_name": "Sky Cinema Drama",
       "tvg_id": "SkyCinemaDrama.it@SD",
       "channel_id": "SkyCinemaDrama.it@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/generated-fallback-sky-cinema-drama.png",
+      "status": "generated_fallback",
+      "registry_match": "exact-key",
       "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "reason": "Unofficial fallback artwork created as a channel-specific text wordmark; unofficial fallback, not an official broadcaster logo. Wikimedia Commons reference reviewed for channel identity only: https://commons.wikimedia.org/wiki/File:Sky_Cinema_Drama_-_Logo_2021.png",
       "registry_conflict": ""
     },
     {
@@ -68691,11 +68691,11 @@
       "channel_name": "Sky Cinema Comedy",
       "tvg_id": "SkyCinemaComedy.it@SD",
       "channel_id": "SkyCinemaComedy.it@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/generated-fallback-sky-cinema-comedy.png",
+      "status": "generated_fallback",
+      "registry_match": "exact-key",
       "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "reason": "Unofficial fallback artwork created as a channel-specific text wordmark; unofficial fallback, not an official broadcaster logo. Wikimedia Commons reference reviewed for channel identity only: https://commons.wikimedia.org/wiki/File:Sky_Cinema_Comedy_-_Logo_2021.png",
       "registry_conflict": ""
     },
     {
@@ -68704,11 +68704,11 @@
       "channel_name": "Sky Cinema Drama",
       "tvg_id": "SkyCinemaDrama.it@SD",
       "channel_id": "SkyCinemaDrama.it@SD",
-      "logo": "",
-      "status": "needs_review",
-      "registry_match": "none",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/generated-fallback-sky-cinema-drama.png",
+      "status": "generated_fallback",
+      "registry_match": "exact-key",
       "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "reason": "Unofficial fallback artwork created as a channel-specific text wordmark; unofficial fallback, not an official broadcaster logo. Wikimedia Commons reference reviewed for channel identity only: https://commons.wikimedia.org/wiki/File:Sky_Cinema_Drama_-_Logo_2021.png",
       "registry_conflict": ""
     },
     {
