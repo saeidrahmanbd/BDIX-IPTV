@@ -540,6 +540,7 @@ def consolidate_international_queue_blocks(lines, baseline_entries):
     mutable = {"review": [], "backup": []}
     retained = []
     for block in blocks:
+        info = next((line for line in block if line.startswith("#EXTINF:")), "")
         block_signature = tuple(block)
         is_baseline = consumed_blocks[block_signature] < baseline_block_counts[block_signature]
         if is_baseline:
