@@ -689,7 +689,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         self.assertFalse(localized)
         self.assertTrue(unavailable)
 
-    def test_iptv_discovery_keeps_new_indian_candidate_with_missing_country_and_no_logo(self):
+    def test_iptv_discovery_excludes_inconclusive_new_candidate(self):
         import tempfile
         from unittest.mock import patch
         import validate_discovery_run as validation
@@ -718,14 +718,11 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 ) as logo_repair:
                     validation.probe_mode(str(playlist), str(report), str(baseline), "iptv")
             output = playlist.read_text(encoding="utf-8")
-            self.assertIn('group-title="New Channels"', output)
-            self.assertIn('tvg-name="Fresh Candidate"', output)
+            self.assertNotIn("Fresh Candidate", output)
             self.assertIn('tvg-name="Old Queue Row"', output)
-            self.assertIn('tvg-id="Fresh.in"', output)
-            self.assertIn('x-discovery-source-country="BD"', output)
             self.assertEqual(probe.call_count, 1)
-            logo_repair.assert_called_once()
-            self.assertIn("manual review", report.read_text(encoding="utf-8").casefold())
+            logo_repair.assert_not_called()
+            self.assertIn("unverified candidates excluded", report.read_text(encoding="utf-8").casefold())
 
     def test_final_iptv_validation_ignores_country_logo_and_preexisting_playlist_duplicates(self):
         import os
