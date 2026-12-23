@@ -2,8 +2,9 @@
 #!/usr/bin/env python3
 """Discover qualified South Asian channel candidates into manual-review queues.
 
-Bangladesh channels remain broadly eligible. India and Pakistan retain their
-positive genre gate and owner exclusions. Supplemental South Asia/language feeds expand the search pool but cannot
+Bangladesh channels remain genre-unrestricted but require independent country
+identity. India and Pakistan require both independent country identity and their
+positive genre gate. Supplemental South Asia/language feeds expand the search pool but cannot
 establish country. India/Pakistan candidates need a country-coded ID or matching
 exact URL/name/country evidence on two independent source hosts. Bangladesh
 candidates remain eligible across genres. Existing primary rows are preserved.
@@ -137,7 +138,7 @@ IPTV_ISLAMIC_MARKERS = re.compile(
 IPTV_NON_ISLAMIC_RELIGIOUS_MARKERS = re.compile(
     r"\b(?:christian|christ|church|gospel|bible|jesus|catholic|protestant|"
     r"evangelical|pastor|sermon|hindu|hinduism|sanatan|bhakti|krishna|ram|"
-    r"shiva|hanuman|ganesh|jain|jainism|sikh|gurbani|gurubani|buddhist|"
+    r"shiva|hanuman|ganesh|krsna|jain|jainism|sikh|gurbani|gurubani|buddhist|"
     r"buddhism|buddha|aastha|sadhna|sanskar|jinvani|satsang|jagran|"
     r"disha|darshana|shekinah|calvary|santvani|sharnam|sai\s*tv|sarv\s*dharm\s*sangam|"
     r"amrit\s*gurbani|cbn(?:\s+tv)?|shri\s+shyam|bhagyam)\b", re.I
