@@ -1100,10 +1100,13 @@ def final_mode(playlist, report, baseline, mode):
     primary_groups = {"bangladesh", "indian bangla", "indian movies", "indian music",
                       "indian entertainment", "pakistani", "international"}
     primary_groups.update(group.casefold() for group in category_registry)
-    represented = {
-        identity(e) for e in entries if identity(e) and e["group"].casefold()
+    represented = [
+        discovery.identity_index_keys(e["attrs"], e["name"])
+        for e in entries
+        if discovery.identity_index_keys(e["attrs"], e["name"])
+        and e["group"].casefold()
         not in {"backup", "backups", "review", "not playing", "test", "adult", *obsolete_groups}
-    }
+    ]
     new_primary_ids = set()
     for entry in new_entries:
         group_key = entry["group"].casefold()
@@ -1114,7 +1117,8 @@ def final_mode(playlist, report, baseline, mode):
             errors.append(f"New International discovery row remains in obsolete queue: {entry['name']}")
             continue
         if group_key in {"backup", "backups"}:
-            if not key or key not in represented:
+            backup_keys = discovery.identity_index_keys(entry["attrs"], entry["name"])
+            if not backup_keys or not any(backup_keys & primary_keys for primary_keys in represented):
                 errors.append(f"New Backup row has no represented primary identity: {entry['name']}")
             continue
         if group_key not in primary_groups:
@@ -1128,6 +1132,11 @@ def final_mode(playlist, report, baseline, mode):
     for entry in new_entries:
         group_key = entry["group"].casefold()
         if group_key in {"review", *obsolete_groups}:
+            continue
+        if group_key in {"backup", "backups"}:
+            # Backup rows are alternates, not independent channel discoveries.
+            # Their identity must already match a represented permanent primary
+            # (checked above); the primary owns the country/genre policy.
             continue
         policy_attrs = dict(entry["attrs"])
         policy_attrs["group-title"] = "International"
@@ -1205,12 +1214,10 @@ def final_mode(playlist, report, baseline, mode):
             if group_key in {"review", "new channels", "new backups", "new backup"}:
                 continue
             if group_key in {"backup", "backups"}:
-                # Backup identity matching is checked above against represented primaries.
-                policy_attrs = dict(attrs)
-                policy_attrs["group-title"] = "International"
-                target, reason, _ = discovery.discovery_eligibility(policy_attrs, e["name"], allow_legacy_group=True)
-                if target is None:
-                    policy_issues.append(f"International Backup candidate violates discovery policy: {e['name']} ({reason or 'not eligible'})")
+                # Backup identity matching is checked above against represented
+                # primaries. Alternate provider labels do not define a new
+                # channel genre; the represented primary owns that policy.
+                continue
             else:
                 policy_attrs = dict(attrs)
                 policy_attrs["group-title"] = "International"
