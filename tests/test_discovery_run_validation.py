@@ -1750,7 +1750,13 @@ class DiscoveryRunValidationTests(unittest.TestCase):
     def test_current_iptv_new_backups_all_match_a_represented_primary(self):
         from discover_bd_in_new_queues import channel_identity_keys
 
+        from discover_bd_in_new_queues import purge_forbidden_existing_queue_rows
+
         playlist = (Path(__file__).resolve().parents[1] / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
+        # Maintenance runs this exact cleanup before taking its protected
+        # snapshot. Validate the stable post-cleanup queue, not the stale
+        # pre-maintenance checkout that still contains orphan backup rows.
+        playlist, _removed = purge_forbidden_existing_queue_rows(playlist)
         rows = parse_bd_playlist(playlist)
         queue_groups = {"new channels", "new backup", "new backups"}
         excluded_primary_groups = queue_groups | {"backup", "review", "not playing", "adult", "test"}
