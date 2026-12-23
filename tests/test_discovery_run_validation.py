@@ -226,6 +226,68 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         for original in (primary, old_review, old_backup, adult):
             self.assertIn(original, output)
 
+    def test_international_review_reclassification_with_duplicate_baseline_url_stays_contiguous(self):
+        from validate_discovery_run import consolidate_international_queue_blocks
+        import re
+
+        registry = ["Primary", "Other", "Review", "Backup", "Adult"]
+        prefix = (
+            "#EXTM3U\n"
+            + "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry) + "\n"
+        )
+        duplicate_url = "https://example.org/legacy-duplicate.m3u8"
+        primary = (
+            '#EXTINF:-1 tvg-name="Primary" group-title="Primary",Primary\n'
+            "https://example.org/primary.m3u8\n"
+        )
+        other = (
+            '#EXTINF:-1 tvg-name="Other" group-title="Other",Other\n'
+            "https://example.org/other.m3u8\n"
+        )
+        old_review_a = (
+            '#EXTINF:-1 tvg-name="Old Review A" group-title="Review",Old Review A\n'
+            + duplicate_url + "\n"
+        )
+        old_review_b = (
+            '#EXTINF:-1 tvg-name="Old Review B" group-title="Review",Old Review B\n'
+            + duplicate_url + "\n"
+        )
+        old_backup = (
+            '#EXTINF:-1 tvg-name="Old Backup" group-title="Backup",Old Backup\n'
+            "https://example.org/old-backup.m3u8\n"
+        )
+        adult = (
+            '#EXTINF:-1 tvg-name="Adult" group-title="Adult",Adult\n'
+            "https://example.org/adult.m3u8\n"
+        )
+        # This new candidate was originally in Primary and was reclassified to
+        # Review after probing. Its URL happens to duplicate a legacy Review URL.
+        new_review = (
+            '#EXTINF:-1 tvg-name="New Review" group-title="Review",New Review\n'
+            + duplicate_url + "\n"
+        )
+        baseline = prefix + primary + other + old_review_a + old_review_b + old_backup + adult
+        baseline_entries = parse_playlist(baseline)[1]
+        interleaved = prefix + primary + new_review + other + old_review_a + old_review_b + old_backup + adult
+
+        updated = consolidate_international_queue_blocks(
+            interleaved.splitlines(), baseline_entries
+        )
+        output = "\n".join(updated) + "\n"
+        groups = [
+            re.search(r'group-title="([^"]+)"', line).group(1)
+            for line in updated if line.startswith("#EXTINF:")
+        ]
+        self.assertEqual(
+            groups,
+            ["Primary", "Other", "Review", "Review", "Review", "Backup", "Adult"],
+        )
+        self.assertLess(output.index("old-review-a.m3u8") if "old-review-a.m3u8" in output else output.index("Old Review A"),
+                        output.index("New Review"))
+        self.assertIn(new_review.strip(), output)
+        self.assertIn(old_review_a.strip(), output)
+        self.assertIn(old_review_b.strip(), output)
+
     def test_review_holds_join_existing_group_instead_of_creating_a_split_block(self):
         import json
 
