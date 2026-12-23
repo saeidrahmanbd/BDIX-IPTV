@@ -8018,12 +8018,12 @@
       "tvg_id": "custom.conexion-positiva-television-cr-music",
       "country": "CR",
       "original_group": "Costa Rica",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-22",
+      "last_ok_date": "2026-12-23",
       "consecutive_inconclusive": 0,
       "last_failure_date": "2026-12-23"
     },
@@ -19199,12 +19199,12 @@
       "tvg_id": "PlayTV.cm@SD",
       "country": "CM",
       "original_group": "International",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-22",
+      "last_ok_date": "2026-12-23",
       "last_failure_date": "2026-12-23",
       "consecutive_inconclusive": 0
     },
@@ -19266,12 +19266,12 @@
       "tvg_id": "ScorchTV.tt@SD",
       "country": "TT",
       "original_group": "International",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-22",
+      "last_ok_date": "2026-12-23",
       "consecutive_inconclusive": 0,
       "last_failure_date": "2026-12-23"
     },
@@ -20151,13 +20151,13 @@
       "tvg_id": "DiscoveryChannel.us@East",
       "country": "US",
       "original_group": "Documentary & Wildlife",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20",
-      "consecutive_inconclusive": 3
+      "last_ok_date": "2026-12-23",
+      "consecutive_inconclusive": 0
     },
     "6bfaf3485c017e52bbb19e66b4218afbb053fd733975dbf0acf4bd7374d80917": {
       "name": "Discovery Channel East",
@@ -20551,13 +20551,13 @@
       "tvg_id": "History.us@East",
       "country": "US",
       "original_group": "Documentary & Wildlife",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20",
-      "consecutive_inconclusive": 3
+      "last_ok_date": "2026-12-23",
+      "consecutive_inconclusive": 0
     },
     "bc2ee61d384786a6a981d27da144bc5f8275ad98aeabcb678d5e97d4c7718706": {
       "name": "History Asia",
@@ -20746,13 +20746,13 @@
       "tvg_id": "InvestigationDiscovery.us@East",
       "country": "US",
       "original_group": "Documentary & Wildlife",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20",
-      "consecutive_inconclusive": 3
+      "last_ok_date": "2026-12-23",
+      "consecutive_inconclusive": 0
     },
     "e4f9186ef5f842268f12acf46526092c79f3ef9287e2ea46437237a8ab6df9fc": {
       "name": "INWILD",
@@ -21119,13 +21119,13 @@
       "tvg_id": "NationalGeographic.us@East",
       "country": "US",
       "original_group": "Documentary & Wildlife",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20",
-      "consecutive_inconclusive": 3
+      "last_ok_date": "2026-12-23",
+      "consecutive_inconclusive": 0
     },
     "2131461fbc03ffd67b627f9108b3e73d09cad029c31e29fc661d908fd6adb73d": {
       "name": "National Geographic (United States) HD East",
@@ -23478,13 +23478,13 @@
       "tvg_id": "NickJr.us@East",
       "country": "US",
       "original_group": "Kids",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20",
-      "consecutive_inconclusive": 3
+      "last_ok_date": "2026-12-23",
+      "consecutive_inconclusive": 0
     },
     "93508b72002830b47f8ab5d3fcd36ad821b4307059ffa322c44db06f1354a016": {
       "name": "Nick Jr. Latin America",
@@ -26087,11 +26087,11 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
       "last_failure_date": "2026-11-12",
-      "last_ok_date": "2026-12-22",
-      "consecutive_inconclusive": 1
+      "last_ok_date": "2026-12-23",
+      "consecutive_inconclusive": 0
     },
     "1c28a7a7a73512ea1248b164f962eeb1bef16127fc73adf0ea55b28515691f31": {
       "name": "Glory Kickboxing Poland",
@@ -33779,9 +33779,9 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-11-17",
+      "last_ok_date": "2026-12-23",
       "consecutive_inconclusive": 0
     },
     "433e23ba0273e9fc68aff0ed3ed4602eca772fd93dd87091b1ef762f686c9e6d": {
@@ -43853,10 +43853,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-22",
-      "consecutive_inconclusive": 1
+      "last_ok_date": "2026-12-23",
+      "consecutive_inconclusive": 0
     },
     "1d3be039162899a8667612f78ee5127be8269b799a0f96647eae7433ebea7f6c": {
       "name": "Meridiano TV",
@@ -51760,11 +51760,11 @@
       "original_group": "Review",
       "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 1,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-22"
+      "last_ok_date": "2026-12-23"
     },
     "25d93e611a67ce61a8ca1691bcb7143b14ebb60692bfac6802decdd22f5e20fa": {
       "name": "Powran Media [ ]",
@@ -53286,13 +53286,13 @@
       "tvg_id": "DisneyChannel.in@HD",
       "country": "IN",
       "original_group": "Kids",
-      "auto_review": true,
+      "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 3,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-20"
+      "last_ok_date": "2026-12-23"
     },
     "4cdf7b3da4cd9ffd758efd9dff81087d7b6408121cacb1f3fe228a6d471d3c49": {
       "name": "Eurosport",
@@ -53826,13 +53826,13 @@
       "tvg_id": "IzzahTV.id@SD",
       "country": "ID",
       "original_group": "Indonesia",
-      "auto_review": true,
-      "consecutive_failures": 2,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-21",
+      "last_ok_date": "2026-12-23",
       "last_failure_date": "2026-12-23"
     },
     "35c860f0ab3c2b4c059285ba8ba6e7c5995e3ab1aaaf5da7f48bdea76e6bbd4a": {
@@ -54274,14 +54274,14 @@
       "tvg_id": "AlIraqiaSport.sports",
       "country": "IQ",
       "original_group": "Iraq",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
       "last_failure_date": "2026-12-23",
-      "last_ok_date": "2026-12-22"
+      "last_ok_date": "2026-12-23"
     },
     "7dc3812d6a5a73776c87823df3654010312d8cc772066d30f586a9e0c366073c": {
       "name": "Al-Ataba Al-Alawiya Quran TV",
@@ -57736,12 +57736,12 @@
       "country": "BD",
       "original_group": "Backup",
       "auto_review": false,
-      "consecutive_failures": 2,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-21",
+      "last_ok_date": "2026-12-23",
       "last_failure_date": "2026-12-23"
     },
     "11b3d51c34dc3fb6b5e87ed934c1f64fc541604391f0ff6ec5064a7516cf84e6": {
@@ -58218,11 +58218,11 @@
       "original_group": "Backup",
       "auto_review": false,
       "consecutive_failures": 0,
-      "consecutive_inconclusive": 1,
+      "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-22"
+      "last_ok_date": "2026-12-23"
     },
     "8979bcc4642dcd985cda302790f89bdaa9ac560b332f32347a17495c644bbf91": {
       "name": "ESPN",
@@ -65161,13 +65161,13 @@
       "tvg_id": "custom.tom-and-jerry",
       "country": "DO",
       "original_group": "Kids",
-      "auto_review": true,
-      "consecutive_failures": 1,
+      "auto_review": false,
+      "consecutive_failures": 0,
       "consecutive_inconclusive": 0,
       "last_checked_date": "2026-12-23",
-      "last_status": "fail",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-22",
+      "last_ok_date": "2026-12-23",
       "last_failure_date": "2026-12-23"
     },
     "fcdcb0d79599d370dbd43774a0a41ffc422825d4f984dab05b25e1b4e410342f": {

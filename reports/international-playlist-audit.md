@@ -7,12 +7,12 @@
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1750
-- Pre-existing Review rows preserved: **1277**
+- Backup, Review and protected holding rows examined: 1737
+- Pre-existing Review rows preserved: **1265**
 - Protected/legacy rows quarantined in Review: **1**
-- Matching alternate streams retained in Backup: 461
-- True orphan Backup rows evaluated: 10
-- Eligible orphan Backup rows promoted to primary: 2
+- Matching alternate streams retained in Backup: 462
+- True orphan Backup rows evaluated: 8
+- Eligible orphan Backup rows promoted to primary: 0
 - Clearly identified Adult orphans restored to Adult: 0
 - Ineligible/unclassified orphan Backup rows retained: 8
 - Unverified orphan Backup rows quarantined in Review: **8**
@@ -43,9 +43,9 @@
 - Chile: 13
 - China: 7
 - Colombia: 18
-- Costa Rica: 9
+- Costa Rica: 10
 - Czech Republic: 26
-- Documentary & Wildlife: 111
+- Documentary & Wildlife: 115
 - Dominican Republic: 13
 - Estonia: 8
 - France: 31
@@ -56,12 +56,12 @@
 - Indian Entertainment: 244
 - Indian Movies: 74
 - Indian Music: 64
-- Indonesia: 1
-- International: 93
+- Indonesia: 6
+- International: 91
 - Iran: 20
-- Iraq: 2
+- Iraq: 7
 - Italy: 34
-- Kids: 127
+- Kids: 129
 - Lebanon: 6
 - Mexico: 18
 - Netherlands: 11
@@ -87,7 +87,7 @@
 - Uzbekistan: 5
 - Venezuela: 6
 - Vietnam: 11
-- Review: 1300
-- Backup: 461
+- Review: 1284
+- Backup: 462
 - Adult: 392
 - Fashion TV: 1
