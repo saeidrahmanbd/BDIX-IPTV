@@ -291,6 +291,22 @@ def verify(playlist: Path, state: Path):
     # A verified Backup alternate may replace an existing primary stream. The
     # old primary then moves to Backup; both exact URLs are authorized swaps.
     # Exclude the old-primary occurrence from the global order lock as well.
+    approved_primary_group_migrations = set()
+    for old_row in expected_rows:
+        url = str(old_row["url"])
+        old_group = str(old_row.get("group", "")).strip()
+        if old_group not in PRIMARY_GROUPS:
+            continue
+        for new_row in after_by_url.get(url, []):
+            new_group = str(new_row.get("group", "")).strip()
+            if (
+                new_group in PRIMARY_GROUPS
+                and authorized_primary_group_migration_target(
+                    new_row.get("info", ""), url, old_group
+                ) == new_group
+            ):
+                approved_primary_group_migrations.add(url)
+
     approved_primary_to_backup = set()
     for old_row in expected_rows:
         url = str(old_row["url"])
@@ -303,8 +319,8 @@ def verify(playlist: Path, state: Path):
             ):
                 approved_primary_to_backup.add(url)
     order_exceptions = (
-        moved_to_review | approved_backup_promotions | approved_primary_to_backup
-        | approved_review_to_primary | approved_review_to_backup
+        moved_to_review | approved_backup_promotions | approved_primary_group_migrations
+        | approved_primary_to_backup | approved_review_to_primary | approved_review_to_backup
         | approved_new_channel_promotions | approved_new_backup_to_backup
         | approved_new_backup_primary_promotions
     )
