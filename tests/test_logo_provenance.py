@@ -6,6 +6,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from PIL import Image
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -286,6 +287,29 @@ class NormalizeRegistryTests(unittest.TestCase):
 
 
 class OwnerApprovedSkyCinemaFallbackTests(unittest.TestCase):
+    SPECS = (
+        ("Sky Cinema Comedy", "SkyCinemaComedy.it@SD", "generated-fallback-sky-cinema-comedy.png",
+         "https://commons.wikimedia.org/wiki/File:Sky_Cinema_Comedy_-_Logo_2021.png"),
+        ("Sky Cinema Drama", "SkyCinemaDrama.it@SD", "generated-fallback-sky-cinema-drama.png",
+         "https://commons.wikimedia.org/wiki/File:Sky_Cinema_Drama_-_Logo_2021.png"),
+    )
+
+    def test_png_file_validator_rejects_signature_only_corrupt_payloads(self):
+        with tempfile.TemporaryDirectory() as directory:
+            corrupt = Path(directory) / "corrupt.png"
+            corrupt.write_bytes(b"\\x89PNG\\r\\n\\x1a\\n" + b"x" * 512)
+            self.assertFalse(repair.file_is_valid(corrupt))
+
+    def test_both_owner_approved_sky_cinema_fallbacks_decode_completely(self):
+        for _channel, _channel_id, filename, _commons_url in self.SPECS:
+            path = ROOT / "logos" / filename
+            with self.subTest(filename=filename):
+                self.assertTrue(path.is_file())
+                with Image.open(path) as image:
+                    self.assertEqual(image.format, "PNG")
+                    image.verify()
+                self.assertTrue(repair.file_is_valid(path))
+
     SPECS = (
         ("Sky Cinema Comedy", "SkyCinemaComedy.it@SD", "generated-fallback-sky-cinema-comedy.png",
          "https://commons.wikimedia.org/wiki/File:Sky_Cinema_Comedy_-_Logo_2021.png"),
