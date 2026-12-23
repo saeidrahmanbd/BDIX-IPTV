@@ -951,7 +951,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
                     self.assertTrue(reason)
 
     def test_unverified_country_identity_candidates_are_held(self):
-        for name in ("Steelbird Music", "Colors Bangla Cinema", "Amar Bangla", "News 21 Bangla"):
+        for name in ("Steelbird Music", "Colors Bangla Cinema", "Amar Bangla", "News 21 Bangla", "Disney International HD", "EET TV"):
             with self.subTest(name=name):
                 country = "BD" if name == "News 21 Bangla" else "IN"
                 candidate, reason = evaluate(
