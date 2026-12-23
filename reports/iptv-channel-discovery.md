@@ -1,23 +1,23 @@
 # IPTV Channel Discovery
 
-Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
+Generated: **2026-12-23T12:07:02+06:00** (Asia/Dhaka)
 
 - Sources: 44 independent country, regional, language, and curated playlist feeds. Supplemental sources are candidate indexes only; country and genre policy is revalidated per channel.
 - Source-provided VLC HTTP referrer/origin/user-agent options are preserved only when syntactically valid; cookies, arbitrary directives and DRM options are never imported.
-- Automated stream probes remain mandatory. Verified streams are distinguished from inconclusive responses; manual playback review remains the owner's final decision.
-- **Country feeds are primary; supplemental region/language feeds are candidate discovery indexes only. Every supplemental candidate must independently resolve to BD, IN or PK from channel ID or tvg-country.**
+- Automated playback verification is mandatory before queue insertion. Only positively verified playable media may enter New Channels or New Backups; dead, inconclusive, blocked, or timed-out probes are excluded.
+- **Every new candidate, including Bangladesh candidates, requires independent country proof: a country-coded channel ID or the same exact stream URL/name/country claim on at least two independent source hosts. A tvg-country label or source-feed label alone is never proof.**
 - Bangladesh channels of all genres are eligible; religious channels must be positively verified as Islamic. Indian and Pakistani candidates must meet the existing positive genre gate and exclusions; no prohibited category is relaxed.
-- India/Pakistan country claims require a country-coded channel ID or the same exact stream URL/name/country claim on at least two distinct source hosts. Bangladesh may rely on its own tvg-country metadata; feed labels, diaspora status and language never establish country.
-- Existing primary, Backup and Review rows are preserved byte-for-byte; only policy-invalid rows in New Channels/New Backups are removed. Identity-only conflicts remain visible for manual inspection.
+- Bangladesh candidates are genre-unrestricted; India and Pakistan candidates are restricted to Movies, Music and Entertainment. All three countries use the same independent country-proof rule; feed labels, tvg-country metadata, diaspora status and language alone never establish country.
+- Existing primary, Backup and Review rows are preserved byte-for-byte. Legacy discovery-queue rows without independently verified country identity or compliant channel type are removed; unverified new streams are excluded.
 - Existing playlist EXTINF/URL blocks, group assignments, channel numbers and relative order are preserved byte-for-byte.
 - New candidates use only authentic matching local /logos/ assets; otherwise the logo field is left blank.
 - Permanent denylist: E-Vidya 4–12, Friends TV, HSTV, and 31 additional channel IDs/names listed in the canonical permanent denylist.
 - Country-group threshold: **5** legitimate primary identities
-- Only newly qualified candidates are appended; existing discovery-queue rows are rechecked against permanent bans, country/genre policy and channel type. Identity-only conflicts remain visible for manual inspection.
-- New channels: **141**
-- New backups: **389**
-- Rejected/held candidates: **81344**
-- Supplemental India/Pakistan candidates need a country-coded ID or independent exact-stream corroboration; Bangladesh candidates retain the all-genres allowance.
+- Only newly qualified, country-verified, policy-compliant and playback-verified candidates are appended. Existing New Channels rows are rechecked against permanent bans, country identity, genre policy and channel type before the baseline is protected.
+- New channels: **112**
+- New backups: **383**
+- Rejected/held candidates: **81380**
+- Bangladesh allows all genres; India and Pakistan allow only Movies, Music and Entertainment. Country proof is mandatory for every country.
 
 ## Source coverage
 
@@ -26,7 +26,6 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - Bangladesh [https://iptv-org.github.io/iptv/countries/bd.m3u]: records: 37
 - Bangladesh [https://nexonic-technologies.github.io/nexonic-iptv/playlists/countries/bd.m3u]: records: 11
 - Bangladesh [https://raw.githubusercontent.com/Mrbotrx/BDXI_KB/main/playlists/Bangladesh.m3u8]: records: 27
-- Bangladesh [https://raw.githubusercontent.com/amazeyourself/m3u/main/akashgo.m3u]: eligible unique streams: 34
 - Bangladesh [https://raw.githubusercontent.com/amazeyourself/m3u/main/akashgo.m3u]: records: 45
 - Bangladesh [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bd.m3u]: country inherited from identical stream URL in another feed: 1
 - Bangladesh [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/bd.m3u]: eligible unique streams: 1
@@ -46,8 +45,8 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - India [https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india.m3u]: country inherited from identical stream URL in another feed: 314
 - India [https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india.m3u]: eligible unique streams: 314
 - India [https://raw.githubusercontent.com/gnaidu05/iptv/main/playlists/india.m3u]: records: 2288
-- India [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u]: country inherited from identical stream URL in another feed: 6
-- India [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u]: eligible unique streams: 6
+- India [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u]: country inherited from identical stream URL in another feed: 5
+- India [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u]: eligible unique streams: 5
 - India [https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u]: records: 1823
 - India [https://raw.githubusercontent.com/ttmttm/iptv_2026/master/streams/in.m3u]: country inherited from identical stream URL in another feed: 17
 - India [https://raw.githubusercontent.com/ttmttm/iptv_2026/master/streams/in.m3u]: eligible unique streams: 17
@@ -86,33 +85,34 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - South Asia [https://raw.githubusercontent.com/SC-MX02/IPTV-BD/main/all_tv_playlist.m3u]: country inherited from identical stream URL in another feed: 71
 - South Asia [https://raw.githubusercontent.com/SC-MX02/IPTV-BD/main/all_tv_playlist.m3u]: eligible unique streams: 71
 - South Asia [https://raw.githubusercontent.com/SC-MX02/IPTV-BD/main/all_tv_playlist.m3u]: records: 18359
-- South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u]: country inherited from identical stream URL in another feed: 8
-- South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u]: eligible unique streams: 8
+- South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u]: country inherited from identical stream URL in another feed: 7
+- South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u]: eligible unique streams: 7
 - South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u]: records: 9650
 - South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_COMPLETE.m3u]: country inherited from identical stream URL in another feed: 8
-- South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_COMPLETE.m3u]: eligible unique streams: 9
+- South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_COMPLETE.m3u]: eligible unique streams: 8
 - South Asia [https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_COMPLETE.m3u]: records: 24259
 - South Asia [https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u]: country inherited from identical stream URL in another feed: 2
 - South Asia [https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u]: eligible unique streams: 2
 - South Asia [https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u]: records: 326
 - South Asia [https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u]: country inherited from identical stream URL in another feed: 1
-- South Asia [https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u]: eligible unique streams: 2
+- South Asia [https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u]: eligible unique streams: 1
 - South Asia [https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u]: records: 1386
-- South Asia [https://raw.githubusercontent.com/tunnabri-ops/BDIX-IPTV/main/bdix/playlist.m3u]: records: 308
+- South Asia [https://raw.githubusercontent.com/tunnabri-ops/BDIX-IPTV/main/bdix/playlist.m3u]: records: 309
 - South Asia [https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist.m3u]: country inherited from identical stream URL in another feed: 4
 - South Asia [https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist.m3u]: eligible unique streams: 4
 - South Asia [https://raw.githubusercontent.com/wizakorhd/iptv/main/playlist.m3u]: records: 2851
 
 ## Rejection reasons
 
+- BD country claim is not independently corroborated by a country-coded ID or matching streams on two source hosts: 32
 - IN country claim is not independently corroborated by a country-coded ID or matching streams on two source hosts: 1
 - Indian business channel is prohibited: 167
 - Indian education channel is prohibited: 295
 - Indian knowledge channel is prohibited: 36
-- Indian news channel is prohibited: 5009
-- Pakistani news channel is prohibited: 222
+- Indian news channel is prohibited: 4999
+- Pakistani news channel is prohibited: 212
 - bad word (vod/test/proxy/...): 5
-- channel ID conflicts with display name; identity not staged as a backup: 23
+- channel ID conflicts with display name; identity not staged as a backup: 22
 - channel country AD is outside Bangladesh/India/Pakistan: 3
 - channel country AE is outside Bangladesh/India/Pakistan: 364
 - channel country AF is outside Bangladesh/India/Pakistan: 78
@@ -129,7 +129,7 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - channel country BB is outside Bangladesh/India/Pakistan: 4
 - channel country BE is outside Bangladesh/India/Pakistan: 89
 - channel country BF is outside Bangladesh/India/Pakistan: 9
-- channel country BG is outside Bangladesh/India/Pakistan: 193
+- channel country BG is outside Bangladesh/India/Pakistan: 191
 - channel country BH is outside Bangladesh/India/Pakistan: 26
 - channel country BI is outside Bangladesh/India/Pakistan: 10
 - channel country BJ is outside Bangladesh/India/Pakistan: 32
@@ -187,8 +187,8 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - channel country HN is outside Bangladesh/India/Pakistan: 210
 - channel country HR is outside Bangladesh/India/Pakistan: 88
 - channel country HT is outside Bangladesh/India/Pakistan: 40
-- channel country HU is outside Bangladesh/India/Pakistan: 479
-- channel country ID is outside Bangladesh/India/Pakistan: 608
+- channel country HU is outside Bangladesh/India/Pakistan: 478
+- channel country ID is outside Bangladesh/India/Pakistan: 604
 - channel country IE is outside Bangladesh/India/Pakistan: 92
 - channel country IL is outside Bangladesh/India/Pakistan: 270
 - channel country IQ is outside Bangladesh/India/Pakistan: 283
@@ -210,7 +210,7 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - channel country LB is outside Bangladesh/India/Pakistan: 154
 - channel country LC is outside Bangladesh/India/Pakistan: 6
 - channel country LK is outside Bangladesh/India/Pakistan: 104
-- channel country LT is outside Bangladesh/India/Pakistan: 50
+- channel country LT is outside Bangladesh/India/Pakistan: 48
 - channel country LU is outside Bangladesh/India/Pakistan: 54
 - channel country LV is outside Bangladesh/India/Pakistan: 35
 - channel country LY is outside Bangladesh/India/Pakistan: 14
@@ -261,7 +261,7 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - channel country SE is outside Bangladesh/India/Pakistan: 502
 - channel country SG is outside Bangladesh/India/Pakistan: 147
 - channel country SI is outside Bangladesh/India/Pakistan: 21
-- channel country SK is outside Bangladesh/India/Pakistan: 159
+- channel country SK is outside Bangladesh/India/Pakistan: 158
 - channel country SL is outside Bangladesh/India/Pakistan: 3
 - channel country SM is outside Bangladesh/India/Pakistan: 6
 - channel country SN is outside Bangladesh/India/Pakistan: 38
@@ -283,7 +283,7 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - channel country TW is outside Bangladesh/India/Pakistan: 105
 - channel country TZ is outside Bangladesh/India/Pakistan: 21
 - channel country UA is outside Bangladesh/India/Pakistan: 375
-- channel country UG is outside Bangladesh/India/Pakistan: 85
+- channel country UG is outside Bangladesh/India/Pakistan: 80
 - channel country UK is outside Bangladesh/India/Pakistan: 1076
 - channel country US is outside Bangladesh/India/Pakistan: 9155
 - channel country UY is outside Bangladesh/India/Pakistan: 30
@@ -299,19 +299,19 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - channel country ZW is outside Bangladesh/India/Pakistan: 5
 - channel genre is outside the permitted Movies, Music and Entertainment categories: 62
 - channel has mixed or ambiguous genre signals: 19
-- country is unknown, conflicting, or outside Bangladesh/India/Pakistan: 25198
+- country is unknown, conflicting, or outside Bangladesh/India/Pakistan: 25157
 - documentary/knowledge channels are not eligible for India/Pakistan discovery: 142
-- duplicate channel identity already staged in a discovery queue: 14
-- duplicate stream URL: 3949
+- duplicate channel identity already staged in a discovery queue: 12
+- duplicate stream URL: 3944
 - exceptional international news channel is excluded from automatic discovery: 19
-- genre is not positively verified as Movies, Music or Entertainment: 4303
+- genre is not positively verified as Movies, Music or Entertainment: 4285
 - kids channels are not eligible for India/Pakistan discovery: 209
 - known Indian prohibited MH One Prime channel is prohibited: 17
 - known Indian prohibited brand/category is prohibited: 298
-- non-Islamic religious channel is prohibited: 717
-- permanently banned channel: 715
+- non-Islamic religious channel is prohibited: 763
+- permanently banned channel: 800
 - proxy/worker host: 91
-- religious channel is not confirmed Islamic: 989
+- religious channel is not confirmed Islamic: 964
 - religious channels are not eligible for India/Pakistan discovery: 104
 - sports channels are not eligible for India/Pakistan discovery: 282
 - tokenized URL: 79
@@ -319,39 +319,11 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 
 ## New Channels
 
-- 77.Discovery Kids (source feed: Bangladesh) — https://itvorigin.multitvsolution.com/idvo/discoverykidshindi.m3u8
-- ANN News (source feed: Bangladesh) — https://5dd3981940faa.streamlock.net/annnewsbox/annnewsbox/playlist.m3u8
-- ARY News (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1724/output/index.m3u8
-- BTV HD (source feed: Bangladesh) — http://85.11.189.178:8080/bTV/index.m3u8
 - BTV World (1080p) (source feed: Bangladesh) — https://www.btvlive.gov.bd/streams/ef8b8bbc-98b7-4ba7-a49d-a0adaf259d35/ES/d96eb7f4-83c2-4472-9597-3568390a8ebf/d96eb7f4-83c2-4472-9597-3568390a8ebf_3_playlist.m3u8
-- BuddyStar HD (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/buddystar/playlist.m3u8
-- Cineedge HD (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/cineedge/playlist.m3u8
-- Crazy Ex (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/crazy_ex/playlist.m3u8
-- Crimes (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/crimes/playlist.m3u8
-- Delicious (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/delicious/playlist.m3u8
-- Ekattor HD (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1705/output/index.m3u8
-- Fighters (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/fighter/playlist.m3u8
-- Flash Guys HD (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/flashguys/playlist.m3u8
-- Funny Junior HD (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/funnyjunior/playlist.m3u8
-- Intelligence (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/intelligence/playlist.m3u8
-- Joy (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/joy/playlist.m3u8
-- Kids Stars (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/kidsstars/playlist.m3u8
-- Lucky Family (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/luckyfamily/playlist.m3u8
-- Luxell HD (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/luxell/playlist.m3u8
 - MAASRANGA HD (source feed: Bangladesh) — http://mtv.sunplex.live/MAASRANGA-TV/index.m3u8
-- Nikki (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/nikky/playlist.m3u8
-- Originals (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/originals/playlist.m3u8
-- Party Universe (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/partyuniverse/playlist.m3u8
 - Rupashi Bangla TV (720p) (source feed: Bangladesh) — https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8
-- Screem (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/screem/playlist.m3u8
 - Somoy News TV (1080p) (source feed: Bangladesh) — https://bozztv.com/rongo/rongo-somoy/index.m3u8
-- Sports Legends (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/sportslegends/playlist.m3u8
-- Sports Range (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/sportrange/playlist.m3u8
 - Star News (1080p) (source feed: Bangladesh) — http://103.135.253.32:8080/Star-News/index.m3u8
-- Superrix HD (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/superrix/playlist.m3u8
-- Thunder (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/thunder/playlist.m3u8
-- True Stories (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/truestories/playlist.m3u8
-- Uniques HD (source feed: Bangladesh) — https://nomawnoijl.gpcdn.net/akash/uniques/playlist.m3u8
 - 7X Music (576p) (source feed: India) — http://51.75.127.199:3141/7xmusic/index.m3u8
 - Aaj Entertainment (1080p) (source feed: Pakistan) — https://ml-pull-dvc-myco.io:2096/AAJ_ENTERTAINMENT/index.m3u8
 - Abzy Dhakad (480p) (source feed: India) — https://d2lk5u59tns74c.cloudfront.net/out/v1/4fe6ab07a13543d6bdb2ec63b3e2df44/index.m3u8
@@ -382,7 +354,6 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - &flix HD (1080p) (source feed: India) — http://103.72.101.252:8080/live/1322.m3u8
 - Flowers TV (576p) (source feed: India) — http://103.72.101.252:8080/live/634.m3u8
 - Geo Kahani (576p) (source feed: Pakistan) — http://116.90.120.151:8000/play/a023/index.m3u8
-- Hare Krsna Music (1080p) (source feed: India) — https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8
 - Ishara TV (1080p) (source feed: India) — https://epiconvh.akamaized.net/live/ishaara/master.m3u8
 - Jaihind TV (576p) (source feed: India) — https://mumt03.tangotv.in/JAIHIND/index.m3u8
 - Janapriyam TV (480p) (source feed: India) — http://103.72.101.252:8080/live/1455.m3u8
@@ -463,7 +434,6 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 
 ## New Backups
 
-- Al Jazeera (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1721/output/index.m3u8
 - Amar Bangla (source feed: Bangladesh) — http://103.172.152.218:8086/0.ts
 - Ananda TV (480p) (source feed: Bangladesh) — http://103.99.249.139/anandatv/index.m3u8
 - Ananda TV (1080p) (source feed: Bangladesh) — https://bozztv.com/rongo/rongo-AnandaTV/index.m3u8
@@ -473,7 +443,6 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - Bangla TV (720p) (source feed: Bangladesh) — https://tvsen6.aynaott.com/banglatv/index.m3u8
 - Bijoy TV (720p) (source feed: Bangladesh) — https://tvsen6.aynaott.com/bijoytv/index.m3u8
 - Boishakhi TV (720p) (source feed: Bangladesh) — https://tvsen6.aynaott.com/boishakhitv/index.m3u8
-- BTV (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/index.m3u8
 - BTV National (1080p) (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/1709.m3u8
 - BTV News (720p) (source feed: Bangladesh) — https://tvsen6.aynaott.com/BTVNews/index.m3u8
 - Channel 9 (1080p) (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1729/output/index.m3u8
@@ -490,9 +459,7 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - Ekushey TV (720p) (source feed: Bangladesh) — https://tvsen6.aynaott.com/etv/index.m3u8
 - Global TV (720p) (source feed: Bangladesh) — https://tvsen6.aynaott.com/globaltvhd/index.m3u8
 - Independent TV (1080p) (source feed: Bangladesh) — https://bozztv.com/rongo/rongo-IndependentTV/index.m3u8
-- Independent TV (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1704/output/index.m3u8
 - Jamuna TV (1080p) (source feed: Bangladesh) — https://bozztv.com/rongo/rongo-JamunaTelevision/index.m3u8
-- Jamuna TV (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1701/output/index.m3u8
 - Maasranga TV (720p) (source feed: Bangladesh) — http://tvsen5.aynascope.net/maasrangatv/index.m3u8
 - Maasranga TV (1080p) (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1722/output/index.m3u8
 - Madani Channel Bangla (1080p) (source feed: Bangladesh) — https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
@@ -501,14 +468,12 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - My TV (720p) (source feed: Bangladesh) — https://tvsen6.aynaott.com/mytv/index.m3u8
 - News 21 Bangla (source feed: Bangladesh) — http://103.190.133.68:1935/news21live/live/chunklist_w54225199.m3u8
 - News 24 (1080p) (source feed: Bangladesh) — https://bozztv.com/rongo/rongo-News24HD/index.m3u8
-- News 24 HD (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1708/output/index.m3u8
 - NTV Europe (576p) (source feed: Bangladesh) — http://tvsen5.aynascope.net/ntveurope/index.m3u8
 - RTV (480p) (source feed: Bangladesh) — http://tvn3.chowdhury-shaheb.com/rtv/index.m3u8
 - RTV (720p) (source feed: Bangladesh) — http://tvsen5.aynascope.net/RtvHD/index.m3u8
 - RTV (1080p) (source feed: Bangladesh) — https://bozztv.com/rongo/rongo-RTV/index.m3u8
 - Sangsad TV (1080p) (source feed: Bangladesh) — https://bozztv.com/rongo/rongo-SangsadTV/index.m3u8
 - Sangsad TV (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1713/output/index.m3u8
-- SATV HD (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1720/output/index.m3u8
 - SA TV (720p) (source feed: Bangladesh) — https://tvsen6.aynaott.com/satv/index.m3u8
 - Somoy News TV (1080p) (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1702/output/index.m3u8
 - Star News (1080p) (source feed: Bangladesh) — https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8
@@ -859,38 +824,38 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-12-23T09:17:42+06:00
+- Run timestamp: 2026-12-23T12:18:20+06:00
 - Mode: iptv
-- New discovery entries probed: 530
-- Verified live media responses: 30
-- Verified first-time identities retained in New Channels: 18
+- New discovery entries probed: 495
+- Verified live media responses: 27
+- Verified first-time identities retained in New Channels: 15
 - Verified alternate streams retained in New Backups: 12
-- Inconclusive candidates retained for manual review: 388
+- Inconclusive candidates excluded from discovery queues: 356
 - Inconclusive new International candidates excluded from automatic queues: 0
 - Alternate streams classified as New Backups (primary queued this run): 0
-- Alternates excluded because no surviving primary identity remained: 5
+- Alternates excluded because no surviving primary identity remained: 0
 - Unverified Adult candidates excluded: 0
+- Unverified candidates excluded before manual-queue insertion: 356
 - Definitively dead new candidates removed: 112
 - Duplicate newly discovered stream entries removed: 0
-- Duplicate primary candidates reclassified as alternate streams: 6
+- Duplicate primary candidates reclassified as alternate streams: 0
 - Existing country groups changed by discovery: 0
-- Probed entries localized to authentic repository logo assets (including entries later removed): 249
+- Probed entries localized to authentic repository logo assets (including entries later removed): 17
 - Probed entries excluded without authentic local logos: 0
-- Probed entries retained without authentic local logos (no placeholder used): 169
+- Probed entries retained without authentic local logos (no placeholder used): 10
 
 ### Probe results by host
 - 51.75.127.199: unknown=54; examples: 7X Music (576p), Nakshatra Digital TV (576p), RS Bharat (576p)
 - 103.72.101.252: unknown=35; examples: Colors Gujarati Cinema (360p), Colors Kannada Cinema (576p), &flix HD (1080p)
-- nomawnoijl.gpcdn.net: unknown=23; examples: BuddyStar HD, Cineedge HD, Crazy Ex
 - 103.151.60.162: unknown=22; examples: Bflix Movies (576p), Epic Parivar (576p), Sony Entertainment Television (576p)
 - live.dinesh29.com.np: unknown=21; examples: Vijay Takkar (576p), Asianet HD (1080p), Asianet Movies HD (1080p)
 - 149.71.34.166: unknown=18; examples: MNX HD (1080p), Pravah Picture HD (1080p), &xplor HD (1080p)
-- owrcovcrpy.gpcdn.net: unknown=18; examples: ARY News, Ekattor HD, Al Jazeera
 - 103.135.253.32: unknown=16; examples: Star News (1080p), Colors Bangla Cinema (576p), Movies Now + (1080p)
 - 66.102.126.10: unknown=13; examples: Star Gold Romance (576p), B4U Music (576p), Colors HD (1080p)
 - 103.213.31.109: unknown=12; examples: B4U Movies (720p), B4U Music (576p), Bhojpuri Cinema (720p)
 - cdn-1.pishow.tv: dead=11; examples: Dhamaal (576p), Dhamaka Movies B4U (576p), DD National SD (576p)
 - cdn-3.pishow.tv: dead=10; examples: MK Tunes (720p) [Not 24/7], MK TV (720p) [Not 24/7], Public TV (720p)
+- owrcovcrpy.gpcdn.net: unknown=10; examples: BTV National (1080p), Channel 9 (1080p), Channel I (1080p)
 - bozztv.com: dead=9; examples: Somoy News TV (1080p), Ananda TV (1080p), Desh TV (1080p)
 - cdn-2.pishow.tv: dead=9; examples: B4U Kadak, B4U Movies, B4U Music (576p)
 - mumt01.tangotv.in: dead=9; examples: Dabangg (576p), Maiboli (576p), Punjabi Beats HD (720p)
@@ -960,8 +925,6 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - 27.124.71.27: verified=1; examples: Movies Now HD (576p)
 - 57.129.53.130: unknown=1; examples: Abzy Movies (504p)
 - 58.147.140.106: verified=1; examples: Disney International HD
-- 5dd3981940faa.streamlock.net: verified=1; examples: ANN News
-- 85.11.189.178: verified=1; examples: BTV HD
 - amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv: unknown=1; examples: Zee Comedy Nation ᶠᴴᴰ
 - amg00862-amg00862c6-amgplt0173.playout.now3.amagi.tv: unknown=1; examples: Zee Dil Se (1080p)
 - amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv: unknown=1; examples: Zee Horror Nights (1080p)
@@ -991,7 +954,6 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - d14c63magvk61v.cloudfront.net: unknown=1; examples: YRF Music (1080p)
 - d1msejlow1t3l4.cloudfront.net: verified=1; examples: Nepal 1 (396p)
 - d1q7j6ha51ro6f.cloudfront.net: unknown=1; examples: ETV Cinema HD (1080p)
-- d1y1fq5zo7b6pt.cloudfront.net: verified=1; examples: Hare Krsna Music (1080p)
 - d2lk5u59tns74c.cloudfront.net: verified=1; examples: Abzy Dhakad (480p)
 - d2o8pibksxtln6.cloudfront.net: unknown=1; examples: Zee Tamil HD (1080p)
 - d2px1d6ssc60fw.cloudfront.net: unknown=1; examples: Sun TV HD (1080p)
@@ -1004,7 +966,6 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - da86m1sqpm3o0.cloudfront.net: verified=1; examples: Zee Tamil HD (720p)
 - epiconvh.akamaized.net: verified=1; examples: Filamchi Bhojpuri (1080p)
 - ipcloud.live: unknown=1; examples: N Vision (1080p)
-- itvorigin.multitvsolution.com: unknown=1; examples: 77.Discovery Kids
 - jk3lz82elw79-hls-live.5centscdn.com: dead=1; examples: Geo Kahani (360p)
 - lbgo.bozztv.com: unknown=1; examples: BS Film (576p)
 - listas-m3u8.github.io: verified=1; examples: Zee Telugu HD (720p)
@@ -1033,120 +994,127 @@ Generated: **2026-12-23T09:05:36+06:00** (Asia/Dhaka)
 - z5amshls.akamaized.net: unknown=1; examples: Zee Cinema HD (1)
 
 ### Stream probe details
-- Retained 77.Discovery Kids in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
-- Kept 77.Discovery Kids in New Channels without tvg-logo — no authentic local repository asset was available.
-- Kept ANN News in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained ARY News in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept BTV HD in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained BTV World (1080p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: TimeoutError).
-- Retained BuddyStar HD in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept BuddyStar HD in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Cineedge HD in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Cineedge HD in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Crazy Ex in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Crazy Ex in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Crimes in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Crimes in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Delicious in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Delicious in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Ekattor HD in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Ekattor HD in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Fighters in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Fighters in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Flash Guys HD in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Flash Guys HD in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Funny Junior HD in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Funny Junior HD in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Intelligence in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Intelligence in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Joy in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Joy in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Kids Stars in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Kids Stars in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Lucky Family in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Lucky Family in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Luxell HD in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Luxell HD in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded BTV World (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
 - Removed newly discovered MAASRANGA HD from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Retained Nikki in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Nikki in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Originals in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Originals in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Party Universe in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Party Universe in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Rupashi Bangla TV (720p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: TimeoutError).
-- Retained Screem in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Screem in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded Rupashi Bangla TV (720p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
 - Removed newly discovered Somoy News TV (1080p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Retained Sports Legends in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Sports Legends in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Sports Range in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Sports Range in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Star News (1080p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
-- Retained Superrix HD in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Superrix HD in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Thunder in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Thunder in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained True Stories in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept True Stories in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Uniques HD in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Uniques HD in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained 7X Music (576p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
-- Kept 7X Music (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Aaj Entertainment (1080p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Star News (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded 7X Music (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Aaj Entertainment (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Kept Abzy Dhakad (480p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Abzy Movies (504p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
-- Kept Abzy Movies (504p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained ARY Musik (1080p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Abzy Movies (504p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded ARY Musik (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
 - Removed newly discovered Asianet Plus (1080p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Retained Bflix Movies (576p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Retained Box Cinema (1080p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
-- Kept Box Cinema (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Brio TV (576p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
-- Kept Brio TV (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained BS Film (576p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Bflix Movies (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Box Cinema (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Brio TV (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded BS Film (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Removed newly discovered Captain (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Retained CC NET (1080p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: TimeoutError).
-- Kept CC NET (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Colors Bangla Cinema (576p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
-- Retained Colors Gujarati Cinema (360p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
-- Retained Colors Kannada Cinema (576p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded CC NET (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
+- Excluded Colors Bangla Cinema (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Colors Gujarati Cinema (360p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Colors Kannada Cinema (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Removed newly discovered Dabangg (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
 - Removed newly discovered Dhamaal (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
 - Removed newly discovered Dhamaka Movies B4U (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
 - Kept EET TV (1080p) [Not 24/7] in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Enterr 10 Rangeela (1080p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
-- Kept Enterr 10 Rangeela (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Epic Parivar (576p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Kept Epic Parivar (576p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Express Entertainment (1080p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
-- Retained Filmax (576p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Retained Filmazia (576p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
-- Retained &flix HD (1080p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
-- Kept &flix HD (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Flowers TV (576p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
-- Retained Geo Kahani (576p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
-- Kept Hare Krsna Music (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded Enterr 10 Rangeela (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Epic Parivar (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Express Entertainment (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Filmax (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Filmazia (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded &flix HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Flowers TV (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Geo Kahani (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Removed newly discovered Ishara TV (1080p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
 - Removed newly discovered Jaihind TV (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Retained Janapriyam TV (480p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
-- Kept Janapriyam TV (480p) in New Channels without tvg-logo — no authentic local repository asset was available.
-- Retained Jaya Max (576p) in New Channels for manual review — stream probe was inconclusive (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Janapriyam TV (480p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Jaya Max (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Removed newly discovered Jaya Plus (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Jaya TV (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded J Movie (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered Maiboli (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Max Movies (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Max Music (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered MK Tunes (720p) [Not 24/7] from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered MK TV (720p) [Not 24/7] from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded MNX HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered MoviePlex (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Movies Now + (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Movies Now HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Nakshatra Digital TV (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered NH BollyGold (1080p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Kept Nijam TV KB in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded N Vision (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
+- Excluded One TV (720p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Pashto 1 (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Periyar Vision (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 503; access/availability could not be confirmed).
+- Excluded &pictures HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Play Entertainment (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Powran Media (720p) [Not 24/7] from New Channels — playback was not verified (not confirmed dead or live: HTTP 503; access/availability could not be confirmed).
+- Excluded Pravah Picture HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded &prive HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Removed newly discovered Public TV (720p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered Punjabi Beats HD (720p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Removed newly discovered RC Music (720p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Romedy Now (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded RS Bharat (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded SAB TV (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Shemaroo Filmi Gaane ᶠᴴᴰ from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Removed newly discovered ShowBox from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Sidharth Gold (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Sidharth TV (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Sony Entertainment Television (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Sony Max 1 (720p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Star Gold 2 HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Star Gold Romance (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Star Gold Thrills (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Star Kiran (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Star Maa Gold (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Star Maa Music (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Star Suvarna (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Star Suvarna Plus (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Sun TV HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Surya TV (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Thanima (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
+- Removed newly discovered Vijay Super (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
+- Excluded Vijay Takkar (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
+- Excluded &xplor HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded YET Max (720p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded YET TV (720p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Bangla Sonar (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Biskope (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Bollymovies (1080p) [Geo-blocked] from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Bollywood (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Cine Classic ᶠᴴᴰ from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Zee Cinemalu (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Comedy Nation ᶠᴴᴰ from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Zee Dil Se (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Zee Horror Nights (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Zee Keralam HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Power HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
+- Excluded Zee Punjabi (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 
 ## Final validation
 
-- Run timestamp: 2026-12-23T09:17:42+06:00
-- Validation status: PASS
-- New manual-review candidates retained: 413
+- Run timestamp: 2026-12-23T12:18:20+06:00
+- Validation status: FAIL
+- New manual-review candidates retained: 27
 - New malformed EXTINF/URL pairs: 0
 - New duplicate stream URL occurrences: 0
-- New candidates missing an authentic local logo: 413 (warning only)
+- New candidates missing an authentic local logo: 27 (warning only)
 - New candidates with non-local logo references: 0 (warning only)
-- New candidates with country metadata requiring manual review: 12 (warning only)
+- New candidates with country metadata requiring manual review: 5 (warning only)
 - New candidates outside New Channels/New Backups or approved Review holds: 0
 - Out-of-scope/prohibited Indian rows remaining in New Channels/New Backups: 0
 - Discovery queue rows with non-local/broken logos: 0
 - New Backup identity/duplicate-primary issues: 0
 - Existing unrelated playlist defects and incomplete nonessential country metadata do not block discovery.
 - International discovery retains only verified Movies/Music first-time identities in New Channels and verified alternates in New Backups; dead or inconclusive new streams are excluded. Existing permanent groups and legacy Review rows are preserved.
+
+### Blockers
+- new discovery candidate lacks matching independently country-coded identity: Nepal 1 (396p)
+- new discovery candidate lacks matching independently country-coded identity: Steelbird Music
+- new discovery candidate lacks matching independently country-coded identity: Colors Bangla Cinema
+- new discovery candidate lacks matching independently country-coded identity: Amar Bangla
+- new discovery candidate lacks matching independently country-coded identity: News 21 Bangla
