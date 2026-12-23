@@ -11,7 +11,6 @@ import argparse
 from pathlib import Path
 from datetime import datetime, timezone
 import hashlib
-import io
 import html
 import json
 import re
@@ -675,7 +674,6 @@ def is_adult_playlist_entry(playlist, group_name, channel_id, channel_key):
 
 
 def file_is_valid(path):
-    """Return True only when an image's actual payload can be decoded safely."""
     try:
         raw = path.read_bytes()
         if source.is_blocked_image(raw):
@@ -684,17 +682,9 @@ def file_is_valid(path):
             return False
         suffix = path.suffix.lower()
         if suffix == ".png":
-            if not raw.startswith(b"\\x89PNG\\r\\n\\x1a\\n"):
-                return False
-            # A PNG signature alone is not proof of a usable image. Decode and
-            # verify the complete payload so truncated/corrupt chunks are rejected.
-            with Image.open(io.BytesIO(raw)) as image:
-                if image.format != "PNG" or image.width < 1 or image.height < 1:
-                    return False
-                image.verify()
-            return True
+            return raw.startswith(b"\x89PNG\r\n\x1a\n")
         if suffix in (".jpg", ".jpeg"):
-            return raw.startswith(b"\\xff\\xd8\\xff")
+            return raw.startswith(b"\xff\xd8\xff")
         if suffix == ".webp":
             return raw[:4] == b"RIFF" and raw[8:12] == b"WEBP"
         if suffix == ".svg":
@@ -702,9 +692,23 @@ def file_is_valid(path):
             return "<svg" in text.lower() and "CHANNEL MARK" not in text.upper() and "<script" not in text.lower()
         if suffix == ".avif":
             return b"ftypavif" in raw[:40] or b"ftypavis" in raw[:40]
-    except Exception:
+    except OSError:
         return False
     return False
+
+
+def is_fully_decodable_png(path):
+    """Strictly decode PNGs only where an owner-approved fallback needs it."""
+    try:
+        with Image.open(path) as image:
+            if image.format != "PNG" or image.width < 1 or image.height < 1:
+                return False
+            image.verify()
+        with Image.open(path) as image:
+            image.load()
+        return True
+    except Exception:
+        return False
 
 
 def asset_key(path):
@@ -989,6 +993,8 @@ def is_owner_approved_generated_fallback(playlist, meta, channel, logo, registry
     if not approved_name or filename != approved_name.casefold():
         return False
     if not is_valid_local_logo_reference(logo, allow_generated_fallback=True):
+        return False
+    if not is_fully_decodable_png(LOGOS / urllib.parse.unquote(filename)):
         return False
     record, match = logo_provenance.resolve_provenance(
         registry, playlist, channel_id, str(channel or "").strip(), logo
