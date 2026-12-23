@@ -1,111 +1,111 @@
 # EPG Source Health Audit
 
-Generated: **2026-12-23T07:44:40+00:00**
+Generated: **2026-12-23T08:53:10+00:00**
 
 This is a runtime availability and schedule-coverage report, not a permission gate. The source-review register is advisory and does not block discovery, mapping, generation, or publication.
 
 | Status | Source | Channel IDs | Current/future IDs | Eligible programme rows | Error / note |
 |---|---|---:|---:|---:|---|
 | NO_PROGRAMMES | FreeEPG Global-Lite XMLTV (Bangladesh exact-ID discovery) | 355 | 0 | 0 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz | 946 | 700 | 93858 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz | 54 | 6 | 58 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz | 557 | 527 | 20803 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz | 946 | 700 | 92711 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_IN2.xml.gz | 54 | 5 | 56 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz | 557 | 527 | 20772 | - |
 | FAILED | https://www.free-epg.de/api/epg/pk.xml.gz | 0 | 0 | 0 | HTTP Error 503: Service Unavailable |
-| OK | https://www.open-epg.com/files/pakistan.xml.gz | 14 | 14 | 251 | - |
-| OK | https://iptv-epg.org/files/epg-in.xml.gz | 268 | 268 | 54170 | - |
-| OK | https://epg.lat/files/in.xml.gz | 946 | 700 | 93858 | - |
-| OK | https://epg.lat/files/us.xml.gz | 4521 | 4521 | 446346 | - |
-| OK | https://www.free-epg.de/api/epg/in.xml.gz | 795 | 795 | 57494 | - |
+| OK | https://www.open-epg.com/files/pakistan.xml.gz | 14 | 14 | 242 | - |
+| OK | https://iptv-epg.org/files/epg-in.xml.gz | 268 | 268 | 53713 | - |
+| OK | https://epg.lat/files/in.xml.gz | 946 | 700 | 92711 | - |
+| OK | https://epg.lat/files/us.xml.gz | 4521 | 4521 | 441545 | - |
+| OK | https://www.free-epg.de/api/epg/in.xml.gz | 795 | 795 | 66620 | - |
 | FAILED | https://www.free-epg.de/api/epg/us.xml.gz | 0 | 0 | 0 | HTTP Error 503: Service Unavailable |
-| OK | https://www.open-epg.com/files/india.xml.gz | 1178 | 705 | 39156 | - |
-| OK | https://iptv-epg.org/files/epg-ar.xml.gz | 137 | 137 | 22811 | - |
-| OK | https://iptv-epg.org/files/epg-bg.xml.gz | 103 | 102 | 16472 | - |
-| OK | https://iptv-epg.org/files/epg-br.xml.gz | 138 | 138 | 25966 | - |
-| OK | https://iptv-epg.org/files/epg-ca.xml.gz | 738 | 738 | 105320 | - |
-| OK | https://iptv-epg.org/files/epg-cl.xml.gz | 135 | 135 | 27172 | - |
-| OK | https://iptv-epg.org/files/epg-co.xml.gz | 141 | 141 | 27075 | - |
-| OK | https://iptv-epg.org/files/epg-cz.xml.gz | 221 | 221 | 49559 | - |
-| OK | https://iptv-epg.org/files/epg-de.xml.gz | 385 | 381 | 64289 | - |
-| OK | https://iptv-epg.org/files/epg-es.xml.gz | 272 | 271 | 33236 | - |
-| OK | https://iptv-epg.org/files/epg-fr.xml.gz | 376 | 376 | 41568 | - |
-| OK | https://iptv-epg.org/files/epg-hu.xml.gz | 131 | 131 | 29474 | - |
-| OK | https://iptv-epg.org/files/epg-it.xml.gz | 263 | 263 | 34323 | - |
-| OK | https://iptv-epg.org/files/epg-mx.xml.gz | 136 | 136 | 17126 | - |
-| OK | https://iptv-epg.org/files/epg-nl.xml.gz | 136 | 136 | 33552 | - |
-| OK | https://iptv-epg.org/files/epg-pe.xml.gz | 100 | 100 | 15946 | - |
-| OK | https://iptv-epg.org/files/epg-pl.xml.gz | 398 | 398 | 86899 | - |
-| OK | https://iptv-epg.org/files/epg-pt.xml.gz | 146 | 146 | 29332 | - |
-| OK | https://iptv-epg.org/files/epg-ro.xml.gz | 257 | 257 | 44005 | - |
-| OK | https://iptv-epg.org/files/epg-ru.xml.gz | 198 | 198 | 34299 | - |
-| OK | https://iptv-epg.org/files/epg-tr.xml.gz | 80 | 80 | 20165 | - |
-| OK | https://iptv-epg.org/files/epg-gb.xml.gz | 865 | 865 | 86971 | - |
-| OK | https://iptv-epg.org/files/epg-at.xml.gz | 261 | 261 | 40754 | - |
-| OK | https://iptv-epg.org/files/epg-au.xml.gz | 481 | 481 | 47516 | - |
-| OK | https://iptv-epg.org/files/epg-cr.xml.gz | 78 | 78 | 9165 | - |
-| OK | https://iptv-epg.org/files/epg-pa.xml.gz | 113 | 113 | 12172 | - |
-| OK | https://iptv-epg.org/files/epg-sg.xml.gz | 150 | 148 | 27111 | - |
-| OK | https://free-epg.de/api/epg/at.xml.gz | 261 | 261 | 40754 | - |
-| OK | https://free-epg.de/api/epg/cn.xml.gz | 695 | 628 | 32053 | - |
-| OK | https://free-epg.de/api/epg/cr.xml.gz | 78 | 78 | 9163 | - |
-| OK | https://free-epg.de/api/epg/pa.xml.gz | 113 | 112 | 8177 | - |
+| OK | https://www.open-epg.com/files/india.xml.gz | 1178 | 704 | 38053 | - |
+| OK | https://iptv-epg.org/files/epg-ar.xml.gz | 137 | 137 | 22659 | - |
+| OK | https://iptv-epg.org/files/epg-bg.xml.gz | 103 | 102 | 16317 | - |
+| OK | https://iptv-epg.org/files/epg-br.xml.gz | 138 | 138 | 25806 | - |
+| OK | https://iptv-epg.org/files/epg-ca.xml.gz | 738 | 738 | 104932 | - |
+| OK | https://iptv-epg.org/files/epg-cl.xml.gz | 135 | 135 | 26987 | - |
+| OK | https://iptv-epg.org/files/epg-co.xml.gz | 141 | 141 | 26921 | - |
+| OK | https://iptv-epg.org/files/epg-cz.xml.gz | 221 | 221 | 49269 | - |
+| OK | https://iptv-epg.org/files/epg-de.xml.gz | 385 | 381 | 63884 | - |
+| OK | https://iptv-epg.org/files/epg-es.xml.gz | 272 | 271 | 33041 | - |
+| OK | https://iptv-epg.org/files/epg-fr.xml.gz | 376 | 376 | 41194 | - |
+| OK | https://iptv-epg.org/files/epg-hu.xml.gz | 131 | 131 | 29261 | - |
+| OK | https://iptv-epg.org/files/epg-it.xml.gz | 263 | 263 | 34131 | - |
+| OK | https://iptv-epg.org/files/epg-mx.xml.gz | 136 | 136 | 16957 | - |
+| OK | https://iptv-epg.org/files/epg-nl.xml.gz | 136 | 136 | 33360 | - |
+| OK | https://iptv-epg.org/files/epg-pe.xml.gz | 100 | 100 | 15843 | - |
+| OK | https://iptv-epg.org/files/epg-pl.xml.gz | 398 | 398 | 86312 | - |
+| OK | https://iptv-epg.org/files/epg-pt.xml.gz | 146 | 146 | 29088 | - |
+| OK | https://iptv-epg.org/files/epg-ro.xml.gz | 257 | 257 | 43645 | - |
+| OK | https://iptv-epg.org/files/epg-ru.xml.gz | 198 | 198 | 33983 | - |
+| OK | https://iptv-epg.org/files/epg-tr.xml.gz | 80 | 80 | 20017 | - |
+| OK | https://iptv-epg.org/files/epg-gb.xml.gz | 865 | 865 | 86594 | - |
+| OK | https://iptv-epg.org/files/epg-at.xml.gz | 261 | 261 | 40502 | - |
+| OK | https://iptv-epg.org/files/epg-au.xml.gz | 481 | 481 | 47166 | - |
+| OK | https://iptv-epg.org/files/epg-cr.xml.gz | 78 | 78 | 9052 | - |
+| OK | https://iptv-epg.org/files/epg-pa.xml.gz | 113 | 113 | 12015 | - |
+| OK | https://iptv-epg.org/files/epg-sg.xml.gz | 150 | 148 | 26908 | - |
+| OK | https://free-epg.de/api/epg/at.xml.gz | 261 | 261 | 40487 | - |
+| OK | https://free-epg.de/api/epg/cn.xml.gz | 695 | 628 | 31342 | - |
+| OK | https://free-epg.de/api/epg/cr.xml.gz | 78 | 78 | 9052 | - |
+| OK | https://free-epg.de/api/epg/pa.xml.gz | 113 | 113 | 12015 | - |
 | OK | https://free-epg.de/api/epg/sa.xml.gz | 18 | 18 | 792 | - |
-| NO_PROGRAMMES | https://free-epg.de/api/epg/ua.xml.gz | 231 | 0 | 0 | - |
-| OK | https://i.mjh.nz/SamsungTVPlus/in.xml | 204 | 199 | 2073 | - |
-| OK | https://i.mjh.nz/SamsungTVPlus/us.xml | 593 | 592 | 5020 | - |
-| OK | https://i.mjh.nz/SamsungTVPlus/gb.xml | 284 | 283 | 2587 | - |
-| OK | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml | 649 | 649 | 60571 | - |
+| NO_PROGRAMMES | https://free-epg.de/api/epg/ua.xml.gz | 1 | 0 | 0 | - |
+| OK | https://i.mjh.nz/SamsungTVPlus/in.xml | 204 | 199 | 2088 | - |
+| OK | https://i.mjh.nz/SamsungTVPlus/us.xml | 593 | 592 | 5015 | - |
+| OK | https://i.mjh.nz/SamsungTVPlus/gb.xml | 284 | 283 | 2568 | - |
+| OK | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml | 649 | 649 | 59547 | - |
 | NO_PROGRAMMES | https://m3u-edit.com/epg-source.php?file=india_tataplay.xml.gz | 717 | 0 | 0 | - |
-| OK | https://m3u-edit.com/epg-source.php?file=IN1.xml.gz | 946 | 700 | 68396 | - |
-| OK | https://m3u-edit.com/epg-source.php?file=IN4.xml.gz | 557 | 528 | 13752 | - |
-| OK | https://m3u-edit.com/epg-source.php?file=BG1.xml.gz | 86 | 69 | 4821 | - |
-| OK | https://m3u-edit.com/epg-source.php?file=BEIN1.xml.gz | 80 | 78 | 3069 | - |
-| OK | https://m3u-edit.com/epg-source.php?file=FR1.xml.gz | 574 | 407 | 24475 | - |
-| OK | https://m3u-edit.com/epg-source.php?file=HU1.xml.gz | 193 | 167 | 17816 | - |
-| OK | https://m3u-edit.com/epg-source.php?file=ID1.xml.gz | 283 | 158 | 10301 | - |
-| OK | https://m3u-edit.com/epg-source.php?file=LT1.xml.gz | 89 | 75 | 6044 | - |
-| OK | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | 703 | 703 | 57237 | - |
-| OK | https://m3u-edit.com/epg-source.php?file=UA1.xml.gz | 1219 | 1097 | 79252 | - |
-| OK | https://m3u-edit.com/epg-source.php?file=US2.xml.gz | 793 | 777 | 45195 | - |
+| OK | https://m3u-edit.com/epg-source.php?file=IN1.xml.gz | 946 | 700 | 67246 | - |
+| OK | https://m3u-edit.com/epg-source.php?file=IN4.xml.gz | 557 | 528 | 12932 | - |
+| OK | https://m3u-edit.com/epg-source.php?file=BG1.xml.gz | 86 | 69 | 4741 | - |
+| OK | https://m3u-edit.com/epg-source.php?file=BEIN1.xml.gz | 80 | 78 | 3017 | - |
+| OK | https://m3u-edit.com/epg-source.php?file=FR1.xml.gz | 574 | 407 | 24009 | - |
+| OK | https://m3u-edit.com/epg-source.php?file=HU1.xml.gz | 193 | 167 | 17533 | - |
+| OK | https://m3u-edit.com/epg-source.php?file=ID1.xml.gz | 283 | 158 | 10116 | - |
+| OK | https://m3u-edit.com/epg-source.php?file=LT1.xml.gz | 89 | 75 | 5942 | - |
+| OK | https://m3u-edit.com/epg-source.php?file=PLEX1.xml.gz | 703 | 703 | 56342 | - |
+| OK | https://m3u-edit.com/epg-source.php?file=UA1.xml.gz | 1219 | 1097 | 77590 | - |
+| OK | https://m3u-edit.com/epg-source.php?file=US2.xml.gz | 793 | 777 | 44345 | - |
 | NO_PROGRAMMES | https://m3u-edit.com/epg-source.php?file=india_dishtv.in.xml | 394 | 0 | 0 | - |
 | OK | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml | 757 | 754 | 85340 | - |
-| OK | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | 1329 | 1323 | 75444 | - |
-| OK | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml | 293 | 2 | 155 | - |
-| OK | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/zee5.xml | 108 | 107 | 13217 | - |
-| OK | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/slingtv.xml | 6 | 6 | 103 | - |
-| OK | https://avkb.short.gy/epg.xml.gz | 1437 | 683 | 16635 | - |
-| OK | https://avkb.short.gy/jioepg.xml.gz | 1212 | 70 | 1726 | - |
+| OK | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml | 1329 | 1323 | 73463 | - |
+| OK | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml | 293 | 255 | 6980 | - |
+| OK | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/zee5.xml | 108 | 107 | 13051 | - |
+| OK | https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/slingtv.xml | 6 | 6 | 98 | - |
+| OK | https://avkb.short.gy/epg.xml.gz | 1437 | 683 | 15608 | - |
+| OK | https://avkb.short.gy/jioepg.xml.gz | 1212 | 70 | 1622 | - |
 | NO_PROGRAMMES | https://avkb.short.gy/tsepg.xml.gz | 717 | 0 | 0 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz | 487 | 383 | 31096 | - |
-| OK | https://www.open-epg.com/files/unitedkingdom.xml.gz | 774 | 753 | 33483 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz | 793 | 778 | 65282 | - |
-| OK | https://iptv-epg.org/files/epg-us.xml.gz | 12217 | 12213 | 938497 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz | 912 | 799 | 67026 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz | 345 | 279 | 45222 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz | 696 | 695 | 66051 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz | 751 | 729 | 63115 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz | 1100 | 816 | 79118 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz | 266 | 251 | 21503 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz | 256 | 240 | 19334 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz | 574 | 408 | 36844 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz | 143 | 132 | 10452 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz | 193 | 167 | 17798 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz | 196 | 145 | 15887 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz | 163 | 131 | 11482 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz | 175 | 161 | 13097 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz | 159 | 157 | 16461 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz | 636 | 589 | 88539 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz | 370 | 356 | 36052 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz | 31 | 31 | 4577 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz | 178 | 140 | 14485 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz | 266 | 244 | 23652 | - |
-| OK | https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz | 97 | 92 | 8824 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz | 487 | 383 | 30692 | - |
+| OK | https://www.open-epg.com/files/unitedkingdom.xml.gz | 774 | 753 | 32842 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz | 793 | 778 | 64438 | - |
+| OK | https://iptv-epg.org/files/epg-us.xml.gz | 12217 | 12140 | 940088 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz | 912 | 798 | 66133 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz | 345 | 279 | 44829 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz | 696 | 695 | 66046 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz | 751 | 729 | 62275 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz | 1100 | 816 | 78030 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz | 266 | 251 | 21273 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz | 256 | 240 | 19078 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz | 574 | 408 | 36388 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz | 143 | 132 | 10287 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz | 193 | 167 | 17528 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz | 196 | 145 | 15650 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz | 163 | 131 | 11332 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz | 175 | 161 | 12886 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz | 159 | 157 | 16222 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz | 636 | 589 | 87598 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz | 370 | 356 | 35559 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz | 31 | 31 | 4523 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz | 178 | 140 | 14273 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz | 266 | 244 | 23327 | - |
+| OK | https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz | 97 | 92 | 8713 | - |
 | OK | https://hum.tv/schedule/ | 1 | 1 | 21 | - |
 | FAILED | RTV official daily schedule (Bangladesh) | 0 | 0 | 0 | Could not obtain a current official RTV schedule over verified HTTPS (rtvbd.tv/schedule.php: HTTPError: Not Found; rtvonline.com: no daily schedule article link; rtvonline.com: no daily schedule article link; rtvonline.c |
-| OK | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | 73 | - |
-| OK | Maasranga official weekly grid (undated) | 1 | 1 | 179 | - |
+| OK | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | 72 | - |
+| OK | Maasranga official weekly grid (undated) | 1 | 1 | 181 | - |
 | OK | ARY Digital official weekly schedule (Pakistan) | 1 | 1 | 29 | - |
 | FAILED | M3U4U XMLTV (private Actions secret) | 0 | 0 | 0 | details suppressed for private source |
-| OK | iptv-org/epg (targeted build-time guide) | 37 | 24 | 2770 | - |
+| OK | iptv-org/epg (targeted build-time guide) | 33 | 21 | 2356 | - |
 
 ## Source handling notes
 
