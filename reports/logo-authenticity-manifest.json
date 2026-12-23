@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T08:25:39.818172+00:00",
+  "generated_at_utc": "2026-12-23T08:40:10.713418+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -12,11 +12,12 @@
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "7e5d5411d46374167469af5d47c22b34067365f87195bd67bf4586fd13ab0414",
-    "International-Playlist.m3u": "4c752dbea9eef7d88cafc5f86f05055e18cd52933bfa03a76c27b5a01295931c"
+    "International-Playlist.m3u": "be1c741961b24bbe7fe51ac29c0e6b792c10aa25dcc590e0877169671fb885f0"
   },
   "status_counts": {
-    "needs_review": 4816,
-    "third_party_verified": 962
+    "needs_review": 4815,
+    "third_party_verified": 962,
+    "generated_fallback": 1
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
@@ -24,8 +25,9 @@
       "third_party_verified": 78
     },
     "International-Playlist.m3u": {
-      "needs_review": 3348,
-      "third_party_verified": 884
+      "needs_review": 3347,
+      "third_party_verified": 884,
+      "generated_fallback": 1
     }
   },
   "entry_count": 5778,
@@ -32575,11 +32577,11 @@
       "channel_name": "Bigscreen TV",
       "tvg_id": "custom.bigscreen-tv-ph-movie",
       "channel_id": "custom.bigscreen-tv-ph-movie",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bigscreen-tv-custom.png",
-      "status": "needs_review",
-      "registry_match": "none",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bigscreen-tv-custom-converted-2ff154a875.png",
+      "status": "generated_fallback",
+      "registry_match": "exact-key",
       "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "reason": "Unofficial fallback artwork generated after exact local and attributable online logo lookup failed; not an official broadcaster logo. Channel-specific custom design for Bigscreen TV's Movies stream.",
       "registry_conflict": ""
     },
     {

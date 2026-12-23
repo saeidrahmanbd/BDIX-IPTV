@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-23T08:24:45+00:00**
+Generated: **2026-12-23T08:39:54+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **7e5d5411d46374167469af5d47c22b34067365f87195bd67bf4586fd13ab0414**
-- International-Playlist.m3u SHA-256: **4c752dbea9eef7d88cafc5f86f05055e18cd52933bfa03a76c27b5a01295931c**
+- International-Playlist.m3u SHA-256: **be1c741961b24bbe7fe51ac29c0e6b792c10aa25dcc590e0877169671fb885f0**
 
 ## Summary
 
@@ -2018,7 +2018,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | AlbKanale Music TV | albkanale-music-tv-hd-1080p.png | International |
 | International-Playlist.m3u | AMusic Channel | amusic-channel-480p-59acbdb4c0.png | International |
 | International-Playlist.m3u | Asia Flix TV | asia-flix-tv-custom.png | International |
-| International-Playlist.m3u | Bigscreen TV | bigscreen-tv-custom.png | International |
+| International-Playlist.m3u | Bigscreen TV | bigscreen-tv-custom-converted-2ff154a875.png | International |
 | International-Playlist.m3u | Busuioc TV | busuioc-tv-22566afff171bef8190a.png | International |
 | International-Playlist.m3u | CEACOM TV [ ] | ceacom-tv-0e4b08d706a12de51b6e.png | International |
 | International-Playlist.m3u | CMC TV | cmc-tv.png | International |
