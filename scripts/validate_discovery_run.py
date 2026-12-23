@@ -943,6 +943,7 @@ def probe_mode(playlist, report, baseline, mode):
         f"- Alternate streams classified as New Backups (primary queued this run): {counts['new-channel alternates classified as New Backups']}",
         f"- Alternates excluded because no surviving primary identity remained: {counts['alternates without a surviving primary excluded']}",
         f"- Unverified Adult candidates excluded: {counts['unverified Adult candidates excluded']}",
+        f"- Unverified candidates excluded before manual-queue insertion: {counts['unverified candidates excluded']}",
         f"- Definitively dead new candidates removed: {counts['definitively dead new candidates removed']}",
         f"- Duplicate newly discovered stream entries removed: {counts['duplicate discovery entries removed']}",
         f"- Duplicate primary candidates reclassified as alternate streams: {counts['duplicate primary candidates reclassified as alternate streams']}",
