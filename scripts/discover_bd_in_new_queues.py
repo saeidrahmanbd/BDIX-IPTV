@@ -325,6 +325,7 @@ PERMANENTLY_BANNED_CHANNEL_NAMES = {
         "ANN News",
         "ARY News",
         "Sports Legends",
+        "Nepal 1",
     )
 }
 # Stable base channel IDs (region/quality suffixes after "@" are ignored). This
@@ -376,6 +377,18 @@ PERMANENTLY_BANNED_CHANNEL_IDS = {
     "nmmediachannelhd.in",
     "zodiaktv.in",
 }
+# These identities appeared in discovery without sufficient channel-level country proof.
+# Hold them out until source records carry a country-coded ID or independent exact-stream proof.
+# This is discovery-only; existing owner-curated primary and Backup rows are untouched.
+DISCOVERY_COUNTRY_REVIEW_HOLD_NAMES = {
+    canonical_channel_name(name) for name in (
+        "Steelbird Music",
+        "Colors Bangla Cinema",
+        "Amar Bangla",
+        "News 21 Bangla",
+    )
+}
+
 # A programme title is not a standalone linear TV channel. Keep this exact
 # denylist narrow so incomplete optional metadata alone never blocks a channel.
 NON_CHANNEL_PROGRAM_NAMES = {canonical_channel_name("Gopal Bhar")}
@@ -768,6 +781,8 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
     """Evaluate country-feed or supplemental South Asian candidates under owner rules."""
     if country not in COUNTRY_CODE and country != "South Asia":
         return None, "unknown source feed"
+    if canonical_channel_name(name) in DISCOVERY_COUNTRY_REVIEW_HOLD_NAMES:
+        return None, "held from automatic discovery until country identity is independently verified"
     # Supplemental region/language feeds are discovery indexes only. Their labels
     # and tvg-country metadata may supply a provisional policy context, but
     # strict discovery acceptance still requires a country-coded ID or exact
