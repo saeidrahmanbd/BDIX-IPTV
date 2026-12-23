@@ -122,7 +122,7 @@ jobs:
         run: python scripts/run_bd_discovery_with_policy.py
       - name: Validate exact permanent group order immediately after queue insertion
         run: python scripts/iptv_group_order.py
-      - name: Probe newly discovered streams; exclude every unverified or inconclusive candidate
+      - name: Re-probe all discovery queue streams; exclude every unverified or inconclusive candidate
         run: |
           python scripts/enforce_playlist_attribution.py IPTV-Playlist.m3u
           python scripts/validate_discovery_run.py probe IPTV-Playlist.m3u reports/iptv-channel-discovery.md /tmp/IPTV-Playlist.before.m3u iptv
