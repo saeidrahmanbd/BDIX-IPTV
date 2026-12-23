@@ -89,8 +89,8 @@ BAD_ASSETS = {name.casefold() for name in BAD_ASSETS}
 # Exact owner-approved fallback exceptions. Retained only with matching asset
 # and fully disclosed provenance; the unattended repair process never creates them.
 OWNER_APPROVED_GENERATED_FALLBACKS = {
-    ("international-playlist.m3u", "skycinecomedy.it@sd", "sky cinema comedy"): "generated-fallback-sky-cinema-comedy.png",
-    ("international-playlist.m3u", "skycinedrama.it@sd", "sky cinema drama"): "generated-fallback-sky-cinema-drama.png",
+    ("international-playlist.m3u", "skycinemacomedy.it@sd", "sky cinema comedy"): "generated-fallback-sky-cinema-comedy.png",
+    ("international-playlist.m3u", "skycinemadrama.it@sd", "sky cinema drama"): "generated-fallback-sky-cinema-drama.png",
 }
 
 GENERIC_ASSETS = {name.casefold() for name in GENERIC_ASSETS}
