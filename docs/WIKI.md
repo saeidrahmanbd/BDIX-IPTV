@@ -76,17 +76,17 @@ All times below are Bangladesh time (`Asia/Dhaka`). GitHub Actions cron expressi
 
 | Bangladesh time | Workflow | UTC cron | Scope |
 |---|---|---|---|
-| 05:00 | IPTV New Channel Discovery | `0 23 * * *` (previous UTC day) | Discover eligible Bangladesh/India candidates into the owner-review queues |
-| 05:10 | International Channel Discovery | `10 23 * * *` (previous UTC day) | Discover and organize eligible International playlist channels |
-| 05:25 | Playlist Logo Repair and Localization | `25 23 * * *` (previous UTC day) | Repair authentic repository-local logos for both playlists |
+| 05:08 | IPTV New Channel Discovery | `8 23 * * *` (previous UTC day) | Discover eligible Bangladesh/India candidates into the owner-review queues |
+| 05:18 | International Channel Discovery | `18 23 * * *` (previous UTC day) | Discover and organize eligible International playlist channels |
+| 05:28 | Playlist Logo Repair and Localization | `28 23 * * *` (previous UTC day) | Repair authentic repository-local logos for both playlists |
 | 05:35 | International Stream Health | `35 23 * * *` (previous UTC day) | Probe International streams, recover Review entries and enforce the three-day failure policy |
-| 05:50 | IPTV Playlist Update | `50 23 * * *` (previous UTC day) | Owner-safe IPTV metadata/report maintenance and policy-based International maintenance |
-| 06:10 | Refresh IPTV EPG | `10 0 * * *` | Audit IPTV master mappings and regenerate, validate and publish XMLTV for IPTV-Playlist.m3u only |
+| 05:48 | IPTV Playlist Update | `48 23 * * *` (previous UTC day) | Owner-safe IPTV metadata/report maintenance and policy-based International maintenance |
+| 06:08 | Refresh IPTV EPG | `8 0 * * *` | Audit IPTV master mappings and regenerate, validate and publish XMLTV for IPTV-Playlist.m3u only |
 | 06:30 | Xtream health check | `30 0 * * *` | Check the configured Xtream gateway and related deployment health |
 
 ### Recovery checkpoints
 
-The Discovery Schedule Watchdog checks for missing or failed daily work at 05:15, 05:30, 05:45, 06:00, 06:15, 06:30, 06:45, 06:55, 07:15, 08:15, 09:15 and 10:15 Bangladesh time. It dispatches only work that its daily guard identifies as missing or failed. It also rechecks after completion events from the production workflows. These are recovery checks, not extra scheduled full maintenance runs when the required work has already succeeded.
+The Discovery Schedule Watchdog recovery checkpoints are 05:25, 05:35, 05:50, 06:00, 06:15, 06:50, 07:30, 09:00 and 12:00 Bangladesh time. It dispatches only work that its daily guard identifies as missing or failed. It also rechecks after completion events from the production workflows. These are recovery checks, not extra scheduled full maintenance runs when the required work has already succeeded.
 
 The International Stream Health workflow also listens for completion of `IPTV Playlist Update` as a secondary recovery trigger. The EPG workflow listens for maintenance completion and relevant playlist, mapping or EPG-code changes so that it can rebuild after upstream changes. Per-day guards and concurrency controls prevent duplicate daily work.
 
