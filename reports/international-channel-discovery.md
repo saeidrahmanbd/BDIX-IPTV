@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-23T09:48:58+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-23T10:17:54+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12166
 - Existing playlist records: 4172
@@ -102,7 +102,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2026-12-23T09:50:13+06:00
+- Run timestamp: 2026-12-23T10:19:18+06:00
 - Mode: international
 - New discovery entries probed: 55
 - Verified live media responses: 44
@@ -164,7 +164,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2026-12-23T09:50:13+06:00
+- Run timestamp: 2026-12-23T10:19:19+06:00
 - Validation status: FAIL
 - M3U entries parsed: 4221
 - Malformed EXTINF/URL pairs: 0
@@ -172,7 +172,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - International permanent group order ordering: failed
 - Discovery entries missing a logo (left blank rather than using a placeholder): 4
 - Non-local discovery logo references: 0
-- Geography/content policy issues: 21
+- Geography/content policy issues: 0
 - Existing non-discovery entries were not removed by the stream-validation step.
 - Verified first-time identities are assigned to permanent country/genre groups; verified alternates are assigned to Backup.
 - Inconclusive new streams are retained in Review; definitive dead streams are excluded.
@@ -181,63 +181,6 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - New Review entries in this run: 5
 
 ### Blockers
-- New International primary/alternate violates Movies/Music policy: AMC Europe Poland — channel is not clearly Movies or Music
-- New International primary/alternate violates Movies/Music policy: AMC Europe Spain — channel is not clearly Movies or Music
-- New International primary/alternate violates Movies/Music policy: B4U Bhojpuri — channel is not clearly dedicated to Movies or Music
-- New International row must declare verified Movies/Music tvg-content: beIN Movies 1 Premiere
-- New International row must declare verified Movies/Music tvg-content: beIN Movies 2 Action
-- New International row must declare verified Movies/Music tvg-content: beIN Movies 3 Drama
-- New International row must declare verified Movies/Music tvg-content: beIN Movies 4 Family
-- New International primary/alternate violates Movies/Music policy: Canal Hollywood — channel is not clearly Movies or Music
-- New International primary/alternate violates Movies/Music policy: Canal+ Box Office — channel is not clearly Movies or Music
-- New International primary/alternate violates Movies/Music policy: Cine+ Emotion — channel is not clearly Movies or Music
-- New International row must declare verified Movies/Music tvg-content: Cinema 1
-- New International row must declare verified Movies/Music tvg-content: Cinema 2
-- New International primary/alternate violates Movies/Music policy: CMT — channel is not clearly Movies or Music
-- New International primary/alternate violates Movies/Music policy: HTV — channel is not clearly Movies or Music
-- New International primary/alternate violates Movies/Music policy: MBC Max — channel is not clearly Movies or Music
-- New International row must declare verified Movies/Music tvg-content: OSN Movies Hollywood
-- New International row must declare verified Movies/Music tvg-content: Rai Movie
-- New International primary/alternate violates Movies/Music policy: ShowVen TV — channel is not clearly Movies or Music
-- New International row must declare verified Movies/Music tvg-content: Sky Cinema Comedy
-- New International row must declare verified Movies/Music tvg-content: Sky Cinema Drama
-- New International primary/alternate violates Movies/Music policy: Sky Primafila 1 — channel is not clearly Movies or Music
-- New International primary/alternate violates Movies/Music policy: Sky Primafila 2 — channel is not clearly Movies or Music
-- New International primary/alternate violates Movies/Music policy: Sky Primafila 4 — channel is not clearly Movies or Music
-- New International primary/alternate violates Movies/Music policy: Sky Primafila 5 — channel is not clearly Movies or Music
-- New International primary/alternate violates Movies/Music policy: Sky Primafila 10 — channel is not clearly Movies or Music
-- New International primary/alternate violates Movies/Music policy: Sky Primafila 16 — channel is not clearly Movies or Music
-- New International primary/alternate violates Movies/Music policy: Sky Primafila 18 — channel is not clearly Movies or Music
-- New International row must declare verified Movies/Music tvg-content: Star Movies Middle East
-- New International primary/alternate violates Movies/Music policy: SYFY — channel is not clearly Movies or Music
-- New International primary/alternate violates Movies/Music policy: Tamasha — channel is not clearly Movies or Music
-- New International row must declare verified Movies/Music tvg-content: TCM (Spain)
-- New International row must declare verified Movies/Music tvg-content: TCM [ ]
-- New International row must declare verified Movies/Music tvg-content: TCM Cinema
-- New International row must declare verified Movies/Music tvg-content: TCM Middle East
-- New International primary/alternate violates Movies/Music policy: viju TV1000 action — channel is not clearly Movies or Music
-- New International primary/alternate violates Movies/Music policy: viju TV1000 russkoe — channel is not clearly Movies or Music
-- International discovery queue group is split across playlist rows: Backup
 - International discovery queue group is split across playlist rows: Review
+- International discovery queue group is split across playlist rows: Backup
 - International permanent group-order contract: International playlist group sequence does not match its own registry.
-- International Backup candidate violates discovery policy: AMC Europe Poland (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: AMC Europe Spain (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: B4U Bhojpuri (channel is not clearly dedicated to Movies or Music)
-- International Backup candidate violates discovery policy: Canal Hollywood (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: Canal+ Box Office (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: Cine+ Emotion (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: CMT (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: HTV (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: MBC Max (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: ShowVen TV (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: Sky Primafila 1 (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: Sky Primafila 2 (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: Sky Primafila 4 (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: Sky Primafila 5 (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: Sky Primafila 10 (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: Sky Primafila 16 (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: Sky Primafila 18 (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: SYFY (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: Tamasha (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: viju TV1000 action (channel is not clearly Movies or Music)
-- International Backup candidate violates discovery policy: viju TV1000 russkoe (channel is not clearly Movies or Music)
