@@ -54,20 +54,53 @@ BDIX-IPTV is a public Bangladesh IPTV M3U/M3U8 playlist project for compatible I
 
 <!-- REPOSITORY_STATS:START -->
 <a id="repository-snapshot"></a>
+## 📊 Live Repository Snapshot
+
+Automatically generated from the current playlist files and latest published reports. Playlist totals count M3U stream rows; primary entries exclude the four maintenance queues.
+
+| Metric | Master Playlist | International Playlist |
+|---|---:|---:|
+| Playlist entries / stream rows | 1,547 | 4,221 |
+| Primary entries (excluding queues) | 925 | 2,436 |
+| Backup | 467 | 499 |
+| Review | 144 | 1,286 |
+| New Channels | 1 | 0 |
+| New Backups | 10 | 0 |
+
+### Master Playlist EPG & quality snapshot
+
+| Metric | Latest reported value |
+|---|---:|
+| Channel IDs audited | PENDING |
+| IDs with EPG mapping | PENDING |
+| IDs with current/future source schedules | PENDING |
+| Local logo coverage | 99.3% |
+| Streams health-tested | 1,547 |
+| Stream health failures | 159 |
+| Pre-publish quality gate | PASS |
+| EPG publish freshness | STALE INPUTS |
+| EPG report generated | 23 Dec 2026, 06:24 UTC |
+| EPG freshness checked | 23 Dec 2026, 06:24 UTC |
+| Update report generated | 23 Dec 2026, 06:44 UTC |
+
+[Update Report](reports/Update%20Report.md) · [EPG Coverage & Mapping](reports/epg-coverage.md) · [EPG Publish Freshness](reports/epg-publish-freshness.md) · [Stream Health](reports/stream-health.md)
+
+> Statistics are snapshots, not uptime guarantees. Stream availability can change at any time. EPG mapping means a source mapping exists; programme coverage means current/future schedule data was found. Neither guarantees that every player displays a guide.
+<!-- REPOSITORY_STATS:END -->
 
 ## 🔗 Direct playlist URLs
 
 Copy either URL into your IPTV player's **Add Playlist by URL** field:
 
 **Master Playlist**
-```text
+\`\`\`text
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u
-```
+\`\`\`
 
 **International Playlist**
-```text
+\`\`\`text
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u
-```
+\`\`\`
 
 <!-- CHANNEL_SHOWCASE:START -->
 ## 🖼️ Explore the Channel Collection
