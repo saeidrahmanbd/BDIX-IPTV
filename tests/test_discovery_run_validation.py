@@ -840,14 +840,14 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist = root / "IPTV-Playlist.m3u"
             baseline = root / "baseline.m3u"
             report = root / "report.md"
-            prefix = "#EXTM3U\\n"
+            prefix = "#EXTM3U\n"
             legacy = (
-                '#EXTINF:-1 tvg-id="Legacy.bd" tvg-country="BD" group-title="New Channels",Legacy TV\\n'
-                "https://example.org/legacy-queue.m3u8\\n"
+                '#EXTINF:-1 tvg-id="Legacy.bd" tvg-country="BD" group-title="New Channels",Legacy TV\n'
+                "https://example.org/legacy-queue.m3u8\n"
             )
             playlist.write_text(prefix + legacy, encoding="utf-8")
             baseline.write_text(prefix + legacy, encoding="utf-8")
-            report.write_text("# Report\\n", encoding="utf-8")
+            report.write_text("# Report\n", encoding="utf-8")
             with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")):
                 validation.probe_mode(str(playlist), str(report), str(baseline), "iptv")
             self.assertNotIn("Legacy TV", playlist.read_text(encoding="utf-8"))
