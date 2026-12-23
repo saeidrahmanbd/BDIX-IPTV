@@ -1,6 +1,6 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-23T09:28:47+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-23T09:37:33+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12166
 - Existing playlist records: 4172
@@ -102,7 +102,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2026-12-23T09:30:08+06:00
+- Run timestamp: 2026-12-23T09:38:57+06:00
 - Mode: international
 - New discovery entries probed: 55
 - Verified live media responses: 44
@@ -164,7 +164,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2026-12-23T09:30:08+06:00
+- Run timestamp: 2026-12-23T09:38:58+06:00
 - Validation status: FAIL
 - M3U entries parsed: 4221
 - Malformed EXTINF/URL pairs: 0
@@ -217,8 +217,8 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - New International row must declare verified Movies/Music tvg-content: TCM Middle East
 - New International primary/alternate violates Movies/Music policy: viju TV1000 action — channel is not clearly Movies or Music
 - New International primary/alternate violates Movies/Music policy: viju TV1000 russkoe — channel is not clearly Movies or Music
-- International discovery queue group is split across playlist rows: Review
 - International discovery queue group is split across playlist rows: Backup
+- International discovery queue group is split across playlist rows: Review
 - International permanent group-order contract: International playlist group sequence does not match its own registry.
 - International Backup candidate violates discovery policy: AMC Europe Poland (channel is not clearly Movies or Music)
 - International Backup candidate violates discovery policy: AMC Europe Spain (channel is not clearly Movies or Music)
