@@ -710,7 +710,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             playlist.write_text("#EXTM3U\n" + existing + fresh, encoding="utf-8")
             baseline.write_text("#EXTM3U\n" + existing, encoding="utf-8")
             report.write_text("# Report\n", encoding="utf-8")
-            with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")) as probe:
+            with patch.object(validation, "probe_url", side_effect=lambda url: ("verified", "HLS playlist response") if "old-queue" in url else ("unknown", "HTTP 403")) as probe:
                 with patch.object(
                     validation,
                     "ensure_local_logo",
@@ -720,7 +720,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             output = playlist.read_text(encoding="utf-8")
             self.assertNotIn("Fresh Candidate", output)
             self.assertIn('tvg-name="Old Queue Row"', output)
-            self.assertEqual(probe.call_count, 1)
+            self.assertEqual(probe.call_count, 2)
             logo_repair.assert_not_called()
             self.assertIn("inconclusive candidates excluded from discovery queues: 1", report.read_text(encoding="utf-8").casefold())
 
@@ -830,6 +830,29 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("Out-of-scope queue row: BTL TV", final_report)
             self.assertIn("explicit country NL is outside Bangladesh/India", final_report)
 
+    def test_legacy_inconclusive_new_channel_queue_row_is_removed_on_recheck(self):
+        import tempfile
+        from unittest.mock import patch
+        import validate_discovery_run as validation
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            playlist = root / "IPTV-Playlist.m3u"
+            baseline = root / "baseline.m3u"
+            report = root / "report.md"
+            prefix = "#EXTM3U\\n"
+            legacy = (
+                '#EXTINF:-1 tvg-id="Legacy.bd" tvg-country="BD" group-title="New Channels",Legacy TV\\n'
+                "https://example.org/legacy-queue.m3u8\\n"
+            )
+            playlist.write_text(prefix + legacy, encoding="utf-8")
+            baseline.write_text(prefix + legacy, encoding="utf-8")
+            report.write_text("# Report\\n", encoding="utf-8")
+            with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")):
+                validation.probe_mode(str(playlist), str(report), str(baseline), "iptv")
+            self.assertNotIn("Legacy TV", playlist.read_text(encoding="utf-8"))
+            self.assertIn("playback was not verified", report.read_text(encoding="utf-8").casefold())
+
     def test_iptv_inconclusive_orphan_backup_is_excluded_never_review_and_owner_rows_are_unchanged(self):
         import json
         import tempfile
@@ -883,7 +906,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             )
             baseline.write_text(baseline_text, encoding="utf-8")
             report.write_text("# Report\n", encoding="utf-8")
-            with patch.object(validation, "probe_url", return_value=("unknown", "HTTP 403")):
+            with patch.object(validation, "probe_url", side_effect=lambda url: ("verified", "HLS playlist response") if "old-queue" in url else ("unknown", "HTTP 403")):
                 with patch.object(
                     validation,
                     "ensure_local_logo",
