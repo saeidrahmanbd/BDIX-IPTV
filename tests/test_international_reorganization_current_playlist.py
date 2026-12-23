@@ -64,14 +64,15 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             baseline = Path(directory) / "baseline.m3u"
             baseline.write_text(
-                "#EXTM3U\\n"
-                '#EXTINF:-1 tvg-id="legacy-a" group-title="Review",Legacy A\\n'
-                + repeated + "\\n"
-                + '#EXTINF:-1 tvg-id="legacy-b" group-title="Review",Legacy B\\n'
-                + repeated + "\\n",
+                "#EXTM3U\n"
+                '#EXTINF:-1 tvg-id="legacy-a" group-title="Review",Legacy A\n'
+                + repeated + "\n"
+                + '#EXTINF:-1 tvg-id="legacy-b" group-title="Review",Legacy B\n'
+                + repeated + "\n",
                 encoding="utf-8",
             )
             counts = validator.stream_url_counts_from_m3u(baseline)
+        self.assertEqual(counts[validator.normalized_stream_url(repeated)], 2)
         self.assertEqual(
             validator.newly_introduced_duplicate_urls(
                 [validator.normalized_stream_url(repeated)] * 2,
