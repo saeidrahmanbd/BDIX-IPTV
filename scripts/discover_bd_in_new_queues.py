@@ -1015,8 +1015,10 @@ def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
                 if (code := id_country(value))
             }
             reason = None
-            if queue_country in {"IN", "PK"} and queue_country not in queue_id_countries:
-                reason = "India/Pakistan queue row has no country-coded ID or fresh independent source corroboration"
+            if queue_country not in queue_id_countries:
+                reason = "discovery queue row lacks an independently country-coded channel ID; legacy country metadata is not proof"
+            elif len(queue_id_countries) != 1 or queue_country not in queue_id_countries:
+                reason = "discovery queue row has conflicting channel-ID country evidence"
             if not reason:
                 reason = prohibited_channel(a, name, queue_country, discovery=True, iptv_discovery=True)
             if not reason and queue_country not in {"BD", "IN", "PK"}:
