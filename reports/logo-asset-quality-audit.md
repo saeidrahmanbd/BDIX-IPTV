@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-23T06:59:22+00:00**
+Generated: **2026-12-23T07:04:06+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **b10953f4602af05b69e654e55afe917fbfaeee93077b9fda82591be3e8c3bb21**
-- International-Playlist.m3u SHA-256: **dd8b9459a19b65ad062c9ff5e0334114068f5a15644b473479be001ebb00ac60**
+- International-Playlist.m3u SHA-256: **313a82538abe25c72f115af0f1a86144c64255c2797b8a09348b08b4703ea7a1**
 
 ## Summary
 
@@ -17,7 +17,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **178**
 - Exact-byte duplicate asset clusters: **791**
-- Playlist references whose asset stem differs from the normalized channel name: **2040**
+- Playlist references whose asset stem differs from the normalized channel name: **2043**
 - Unreferenced image assets immediately inside logos/: **1128** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **2**
 
@@ -2003,6 +2003,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Songdew TV | songdew-tv.png | Indian Music |
 | International-Playlist.m3u | Ultimate TV | ultimate-tv.png | Indian Music |
 | International-Playlist.m3u | Vaanavil TV | vaanavil-tv.png | Indian Music |
+| International-Playlist.m3u | PUBLIC TV Folk music | public-tv-folk-music.png | Indian Music |
+| International-Playlist.m3u | Rv tv folk songs | rv-tv-folk-songs.png | Indian Music |
 | International-Playlist.m3u | Al Wafa Tarim TV | al-wafa-tarim-tv-1751aa129e150565dedc.png | Indonesia |
 | International-Playlist.m3u | Izzah TV | izzah-tv-e578af7094d088aeb7f1.png | Indonesia |
 | International-Playlist.m3u | Kawanua TV | kawanua-tv-720p-c2ddafde8d.png | Indonesia |
@@ -2054,6 +2056,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | VIP TV | verified-vip-tv-720p-7d6305f8d2.png | International |
 | International-Playlist.m3u | Vox Kongo TV | vox-kongo-tv-0cfd390c7b.png | International |
 | International-Playlist.m3u | ZICO TV | zico-tv-cfebb586da.png | International |
+| International-Playlist.m3u | Radio Bruno TV | radio-bruno-tv.png | International |
 | International-Playlist.m3u | 247 Box TV | 247-box-tv-35f4cc5ed3.png | Iran |
 | International-Playlist.m3u | AFN TV | afn-tv.png | Iran |
 | International-Playlist.m3u | Meta Film TV | meta-film-tv.png | Iran |

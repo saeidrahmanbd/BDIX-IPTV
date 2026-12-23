@@ -7613,6 +7613,7 @@
     ],
     "logos/abzy-movies-595c80dbb4e8d3c24c1b.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/acc-digital-network-dedd5c8f7f.png": [
@@ -13944,6 +13945,7 @@
     ],
     "logos/kc-music.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kc2-25d1b8d7d416d7d4607d.png": [
@@ -16701,6 +16703,7 @@
     ],
     "logos/public-tv-folk-music.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/pulari-tv.png": [
@@ -16831,6 +16834,7 @@
     ],
     "logos/radio-bruno-tv.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-ibiza-tv-8295672707edc5478b02.png": [
@@ -17339,6 +17343,7 @@
     ],
     "logos/rv-tv-folk-songs.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ryan-and-friends-a5fae48e0c.png": [
@@ -18990,6 +18995,7 @@
     ],
     "logos/tharun-movies.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/that-s-80s-4af0c9b2e64d5ffc483a.png": [
@@ -22059,6 +22065,7 @@
     ],
     "logos/abzy-movies-595c80dbb4e8d3c24c1b.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/acc-digital-network-dedd5c8f7f.png": [
@@ -28452,6 +28459,7 @@
     ],
     "logos/kc-music.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/kc2-25d1b8d7d416d7d4607d.png": [
@@ -31226,6 +31234,7 @@
     ],
     "logos/public-tv-folk-music.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/pulari-tv.png": [
@@ -31358,6 +31367,7 @@
     ],
     "logos/radio-bruno-tv.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/radio-ibiza-tv-8295672707edc5478b02.png": [
@@ -31870,6 +31880,7 @@
     ],
     "logos/rv-tv-folk-songs.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ryan-and-friends-a5fae48e0c.png": [
@@ -33539,6 +33550,7 @@
     ],
     "logos/tharun-movies.png": [
       "IPTV-Playlist.m3u",
+      "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/that-s-80s-4af0c9b2e64d5ffc483a.png": [
