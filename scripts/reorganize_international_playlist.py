@@ -229,7 +229,7 @@ def merge_new_rows_preserving_baseline(baseline_text: str, organized_text: str) 
     if len(registry_indexes) != 1:
         raise SystemExit("Immutable International baseline must contain exactly one category registry.")
     header[registry_indexes[0]] = registry_line
-    return "\\n".join(header + [line for block in merged_blocks for line in block]).rstrip() + "\\n"
+    return "\n".join(header + [line for block in merged_blocks for line in block]).rstrip() + "\n"
 
 
 def url_of(block):
