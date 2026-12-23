@@ -178,7 +178,7 @@ def protected_queue_changes(old_entries,current_entries):
             # exact policy purge used by discovery preflight; Backup and Review
             # remain protected from generic deletion.
             if state["group"] in REVIEW_QUEUES:
-                one_row = "#EXTM3U\\n" + state["info"] + "\\n" + url + "\\n"
+                one_row = "#EXTM3U\n" + state["info"] + "\n" + url + "\n"
                 _, policy_removed = purge_forbidden_existing_queue_rows(one_row)
                 if policy_removed:
                     continue
