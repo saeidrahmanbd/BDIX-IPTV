@@ -49,18 +49,18 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
             '#EXTINF:-1 tvg-id="old-b" tvg-name="Old B" group-title="Backup",Old B',
             "https://example.org/old-b.m3u8",
         ]
-        baseline = "\\n".join(header + old_a + old_b) + "\\n"
-        organized = "\\n".join(header + [
+        baseline = "\n".join(header + old_a + old_b) + "\n"
+        organized = "\n".join(header + [
             '#EXTINF:-1 tvg-id="old-b" tvg-name="Old B HD" group-title="Backup",Old B HD',
             "https://example.org/old-b.m3u8",
             '#EXTINF:-1 tvg-id="new-c" tvg-name="New Cinema" tvg-country="BR" tvg-content="Movies" group-title="International",New Cinema',
             "https://example.org/new-cinema.m3u8",
             '#EXTINF:-1 tvg-id="old-a" tvg-name="Old A HD" group-title="International",Old A HD',
             "https://example.org/old-a.m3u8",
-        ]) + "\\n"
+        ]) + "\n"
         merged = reorg.merge_new_rows_preserving_baseline(baseline, organized)
-        self.assertIn("\\n".join(old_a), merged)
-        self.assertIn("\\n".join(old_b), merged)
+        self.assertIn("\n".join(old_a), merged)
+        self.assertIn("\n".join(old_b), merged)
         self.assertLess(merged.index("https://example.org/old-a.m3u8"),
                         merged.index("https://example.org/old-b.m3u8"))
         self.assertIn("https://example.org/new-cinema.m3u8", merged)
