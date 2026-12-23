@@ -985,12 +985,23 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertIsNone(candidate)
         self.assertIn("outside Bangladesh/India/Pakistan", reason)
 
-    def test_bangladesh_allows_country_metadata_across_genres_without_id_suffix(self):
+    def test_bangladesh_country_metadata_alone_is_not_proof_but_country_id_is(self):
         for genre in ("News", "Sports", "Kids", "Education", "Business", "Knowledge"):
             with self.subTest(genre=genre):
                 attrs = {"tvg-country": "BD", "group-title": genre}
                 candidate, reason = evaluate("Bangladesh", attrs, f"BD {genre}", "https://example.org/live.m3u8", strict_country_provenance=True)
+                self.assertIsNone(candidate)
+                self.assertIn("not independently corroborated", reason)
+                verified = {**attrs, "tvg-id": "VerifiedChannel.bd"}
+                candidate, reason = evaluate("Bangladesh", verified, f"BD {genre}", "https://example.org/live.m3u8", strict_country_provenance=True)
                 self.assertIsNotNone(candidate, reason)
+
+    def test_mislabelled_bd_candidates_without_bd_identity_are_rejected(self):
+        for name, channel_id in (("77.Discovery Kids", "DiscoveryKids.in"), ("ANN News", "ANNNews.in"), ("ARY News", "ARYNews.pk"), ("Sports Legends", "SportsLegends.us")):
+            with self.subTest(name=name):
+                attrs = {"tvg-country": "BD", "tvg-id": channel_id, "group-title": "Entertainment"}
+                candidate, reason = evaluate("Bangladesh", attrs, name, "https://example.org/live.m3u8", strict_country_provenance=True)
+                self.assertIsNone(candidate)
     def test_foreign_fashion_channel_is_not_eligible_for_south_asian_discovery(self):
         attrs = {"tvg-id": "FashionTV.fr", "tvg-country": "FR", "group-title": "Fashion"}
         candidate, reason = evaluate("India", attrs, "Fashion TV", "https://example.org/fashion/index.m3u8")
