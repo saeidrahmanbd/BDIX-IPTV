@@ -81,6 +81,20 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         ]
         self.run_guard(before, after)
 
+    def test_verified_backup_replacement_allows_old_primary_to_move_to_backup(self):
+        url = "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8"
+        before = [
+            ("Indian Entertainment", "B4U Kadak", "https://primary.example/b4u.m3u8", "107", "B4UKadak.in@SD"),
+            ("Backup", "B4U Kadak", url, "", "B4UKadak.in@SD"),
+            ("Sports", "Sports One", "https://sports.example/live.m3u8", "301", "sports.one"),
+        ]
+        after = [
+            ("Indian Entertainment", "B4U Kadak", url, "107", "B4UKadak.in@SD"),
+            ("Sports", "Sports One", "https://sports.example/live.m3u8", "301", "sports.one"),
+            ("Backup", "B4U Kadak", "https://primary.example/b4u.m3u8", "", "B4UKadak.in@SD"),
+        ]
+        self.run_guard(before, after)
+
     def test_owner_approved_backup_migrations_require_exact_url_and_target_group(self):
         cases = [
             ("B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "Indian Entertainment"),
