@@ -656,6 +656,99 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             [pending_dispatch, current], 33, self.today, event="workflow_dispatch"
         ))
 
+    def test_late_schedule_does_not_repeat_successful_watchdog_recovery(self):
+        workflow_file = "new-channel-discovery.yml"
+        watchdog = {
+            "id": 40,
+            "event": "workflow_dispatch",
+            "display_title": "Watchdog recovery",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-11-07T01:50:00Z",
+            "jobs": [{
+                "name": "discover",
+                "status": "completed",
+                "conclusion": "success",
+                "steps": [{
+                    "name": guard.REQUIRED_STEP_BY_WORKFLOW[workflow_file],
+                    "conclusion": "success",
+                }],
+            }],
+        }
+        scheduled = {
+            "id": 41,
+            "event": "schedule",
+            "status": "in_progress",
+            "conclusion": None,
+            "created_at": "2026-11-07T02:05:00Z",
+        }
+        self.assertFalse(guard.should_current_run_execute(
+            [watchdog, scheduled], 41, self.today, event="schedule", workflow_file=workflow_file
+        ))
+
+    def test_late_schedule_is_not_suppressed_by_owner_manual_dispatch(self):
+        workflow_file = "new-channel-discovery.yml"
+        manual = {
+            "id": 42,
+            "event": "workflow_dispatch",
+            "display_title": "IPTV New Channel Discovery",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-11-07T01:50:00Z",
+            "jobs": [{
+                "name": "discover",
+                "status": "completed",
+                "conclusion": "success",
+                "steps": [{
+                    "name": guard.REQUIRED_STEP_BY_WORKFLOW[workflow_file],
+                    "conclusion": "success",
+                }],
+            }],
+        }
+        scheduled = {
+            "id": 43,
+            "event": "schedule",
+            "status": "in_progress",
+            "conclusion": None,
+            "created_at": "2026-11-07T02:05:00Z",
+        }
+        self.assertTrue(guard.should_current_run_execute(
+            [manual, scheduled], 43, self.today, event="schedule", workflow_file=workflow_file
+        ))
+
+    def test_late_epg_schedule_does_not_repeat_same_revision_watchdog_recovery(self):
+        workflow_file = "epg-refresh.yml"
+        watchdog = {
+            "id": 44,
+            "event": "workflow_dispatch",
+            "display_title": "Watchdog recovery",
+            "status": "completed",
+            "conclusion": "success",
+            "created_at": "2026-11-07T02:10:00Z",
+            "head_sha": "same-revision",
+            "jobs": [{
+                "name": "refresh",
+                "status": "completed",
+                "conclusion": "success",
+                "steps": [{
+                    "name": guard.REQUIRED_STEP_BY_WORKFLOW[workflow_file],
+                    "conclusion": "success",
+                }],
+            }],
+        }
+        scheduled = {
+            "id": 45,
+            "event": "schedule",
+            "status": "in_progress",
+            "conclusion": None,
+            "created_at": "2026-11-07T02:15:00Z",
+            "head_sha": "same-revision",
+        }
+        with patch.object(guard, "epg_publication_matches_inputs", return_value=True):
+            self.assertFalse(guard.should_current_run_execute(
+                [watchdog, scheduled], 45, self.today, event="schedule", workflow_file=workflow_file
+            ))
+
     def test_no_run_for_date_fails_closed(self):
         self.assertIsNone(guard.first_run_id([]))
         self.assertFalse(guard.should_current_run_execute([], 40, self.today))
