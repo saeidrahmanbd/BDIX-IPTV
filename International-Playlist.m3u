@@ -1942,8 +1942,6 @@ https://shift03.isp.bg/DMSat/index.m3u8
 https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
 #EXTINF:-1 tvg-id="FirstMusicChannel.by@SD" tvg-language="rus" channel-id="FirstMusicChannel.by@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/first-music-channel-fcfb3caf85.png" tvg-country="BY" tvg-content="Music" group-title="International" tvg-name="First Music Channel",First Music Channel
 http://rtmp.one.by:1300
-#EXTINF:-1 tvg-id="custom.firstmusicchannelruhd" channel-id="custom.firstmusicchannelruhd" tvg-language="rus" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-118787e52776ee648504.png" tvg-country="RU" tvg-content="Music" group-title="International" tvg-name="Первый Музыкальный Канал Россия",First Music Channel Russia
-http://rtmp.one.by:2300
 #EXTINF:-1 tvg-id="FunVision.be@SD" tvg-language="fra" channel-id="FunVision.be@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fun-vision-439c5e1af9.png" tvg-country="BE" tvg-content="Music" group-title="International" tvg-name="Fun Vision",Fun Vision
 https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
 #EXTINF:-1 tvg-id="FUSIONTV.mq@SD" tvg-language="fra" channel-id="FUSIONTV.mq@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fusion-tv-cf93fce641.png" tvg-country="MQ" tvg-content="Music" group-title="International" tvg-name="Fusion TV",Fusion TV
@@ -2822,6 +2820,8 @@ https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8
 https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.viasatkinoromania" tvg-language="ron" channel-id="custom.viasatkinoromania" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/viasat-kino-romania.png" tvg-country="RO" tvg-content="Movies" group-title="Romania" tvg-name="Viasat Kino (Romania)",Viasat Kino (Romania)
 http://91.235.165.117:8001/play/a055/index.m3u8
+#EXTINF:-1 tvg-id="custom.firstmusicchannelruhd" channel-id="custom.firstmusicchannelruhd" tvg-language="rus" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-118787e52776ee648504.png" tvg-country="RU" tvg-content="Music" group-title="Russia" tvg-name="Первый Музыкальный Канал Россия",First Music Channel Russia
+http://rtmp.one.by:2300
 #EXTINF:-1 tvg-id="A1.ru@SD" channel-id="A1.ru@SD" tvg-language="eng;rus" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/a1-576p.png" tvg-country="RU" tvg-content="Music" group-title="Russia" tvg-name="A1",A1
 http://58.147.140.106:8000/play/a0ji/index.m3u8
 #EXTINF:-1 tvg-id="custom.astrakhanrusport" channel-id="custom.astrakhanrusport" tvg-language="rus" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/astrahan-ru-sport-8c965f341f.png" tvg-country="RU" group-title="Russia" tvg-name="Astrakhan RU Sport",Astrakhan RU Sport

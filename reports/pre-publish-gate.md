@@ -1,15 +1,15 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-23T08:17:25+00:00**
-Source playlist SHA-256: **29f2018268b47f3cdc4d630f78740df1899748470359757e331b0e4626a1fff4**
+Generated: **2026-12-23T08:24:48+00:00**
+Source playlist SHA-256: **7e5d5411d46374167469af5d47c22b34067365f87195bd67bf4586fd13ab0414**
 
 Status: **PASS**
 
-- Current entries: **1547**
+- Current entries: **1546**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
-- Primary streams quarantined: **0**
+- Primary streams quarantined: **1**
 - Review entries reclassified: **0**
 - Review entries promoted: **0**
 - Review entries deleted: **0**
@@ -27,16 +27,16 @@ Status: **PASS**
 - Orphan Backup entries: **1**
 - Active rows with incomplete required metadata: **0**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **11**
-- Raw resolution/geoblock name tags: **11**
+- Entries missing tvg-language: **10**
+- Raw resolution/geoblock name tags: **10**
 - Missing logos in active groups: **0**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
-- Entries removed this run: **0**
-- Entries modified this run: **0**
+- Entries removed this run: **1**
+- Entries modified this run: **2**
 
 ## Protected-queue policy
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
@@ -58,9 +58,9 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 ## Warnings / Manual Review
 
 - orphan Backup entries awaiting owner review: 1
-- entries missing tvg-language: 11
+- entries missing tvg-language: 10
 - same-ID metadata name conflicts: 1
-- raw resolution/geoblock tags in channel names: 11
+- raw resolution/geoblock tags in channel names: 10
 
 ## Review-queue logo gaps
 
@@ -75,7 +75,6 @@ None.
 ## Raw name tags
 
 - **Abzy Movies (480p)** — New Channels
-- **Zee Telugu HD (576p)** — New Channels
 - **Madani Channel Bangla (1080p)** — New Backups
 - **9X Jhakaas (1080p)** — New Backups
 - **9X Tashan (1080p)** — New Backups
