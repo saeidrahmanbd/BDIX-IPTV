@@ -377,7 +377,7 @@ jobs:
             # Reports: each is written exactly once, from the final playlist bytes.
             # A one-off [skip-stream-health] commit marker preserves the existing health snapshot
             # and avoids probes when the owner explicitly requests a non-health maintenance pass.
-            if git log -1 --format=%B | grep -Fq '[skip-stream-health]'; then
+            if git log -n 3 --format=%B | grep -Fq '[skip-stream-health]'; then
               echo '::notice::Stream-health probing skipped by explicit commit marker; existing health report preserved.'
             else
               python scripts/stream_health.py
