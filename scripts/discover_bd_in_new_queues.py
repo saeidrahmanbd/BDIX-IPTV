@@ -284,6 +284,7 @@ PERMANENTLY_BANNED_CHANNEL_NAMES = {
         "Friends TV",
         "Friends TV KB",
         "HSTV",
+        "BTV HD",
         "4 SiDES TV",
         "DD India",
         "Global Punjab",
