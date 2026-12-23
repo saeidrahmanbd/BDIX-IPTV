@@ -1712,9 +1712,17 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         self.assertEqual(normalized.count('group-title="New Backups"'), 0)
 
     def test_current_iptv_new_backups_all_match_a_represented_primary(self):
-        from discover_bd_in_new_queues import channel_identity_keys
+        from discover_bd_in_new_queues import (
+            channel_identity_keys,
+            normalize_existing_queue_roles,
+            purge_forbidden_existing_queue_rows,
+        )
 
         playlist = (Path(__file__).resolve().parents[1] / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
+        # Mirror the production discovery writer's preflight and role-normalization
+        # sequence before asserting that the resulting New Backups queue is represented.
+        playlist, _purged = purge_forbidden_existing_queue_rows(playlist)
+        playlist, _to_channels, _to_backups, _duplicates = normalize_existing_queue_roles(playlist)
         rows = parse_bd_playlist(playlist)
         queue_groups = {"new channels", "new backup", "new backups"}
         excluded_primary_groups = queue_groups | {"backup", "review", "not playing", "adult", "test"}
