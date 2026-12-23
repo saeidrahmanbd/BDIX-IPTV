@@ -14,9 +14,28 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 
-from permanent_removals import AUTHORIZED_ORPHAN_BACKUP_REMOVALS, AUTHORIZED_DUPLICATE_BACKUP_REMOVALS, PERMANENTLY_REMOVED_NAMES, PERMANENTLY_REMOVED_IDS, AUTHORIZED_PRIMARY_CHANNEL_REMOVALS
-from stream_url_identity import stream_url_key
-from stream_credential_policy import classify_sensitive_stream_url
+try:
+    # Package imports are used by the regression suite; direct imports are used
+    # when GitHub Actions executes this file as a standalone script.
+    from .permanent_removals import (
+        AUTHORIZED_ORPHAN_BACKUP_REMOVALS,
+        AUTHORIZED_DUPLICATE_BACKUP_REMOVALS,
+        PERMANENTLY_REMOVED_NAMES,
+        PERMANENTLY_REMOVED_IDS,
+        AUTHORIZED_PRIMARY_CHANNEL_REMOVALS,
+    )
+    from .stream_url_identity import stream_url_key
+    from .stream_credential_policy import classify_sensitive_stream_url
+except ImportError:  # pragma: no cover - direct workflow execution
+    from permanent_removals import (
+        AUTHORIZED_ORPHAN_BACKUP_REMOVALS,
+        AUTHORIZED_DUPLICATE_BACKUP_REMOVALS,
+        PERMANENTLY_REMOVED_NAMES,
+        PERMANENTLY_REMOVED_IDS,
+        AUTHORIZED_PRIMARY_CHANNEL_REMOVALS,
+    )
+    from stream_url_identity import stream_url_key
+    from stream_credential_policy import classify_sensitive_stream_url
 from urllib.parse import urlsplit
 
 SNAPSHOT = Path("/tmp/iptv-protected-review.m3u")

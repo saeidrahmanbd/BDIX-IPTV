@@ -9,6 +9,7 @@ import re
 import unicodedata
 import urllib.parse
 import sys
+import os
 import discover_international_channels as discovery
 import discover_bd_in_new_queues as bd_policy
 import international_group_order as group_order_policy
@@ -161,6 +162,84 @@ def parse_playlist(text):
     if current is not None:
         blocks.append(current)
     return preamble, blocks
+
+def merge_new_rows_preserving_baseline(baseline_text: str, organized_text: str) -> str:
+    """Keep every pre-run block byte-identical; merge only newly discovered rows.
+
+    The organizer may normalize or reclassify legacy rows internally. Those
+    transformations are discarded for pre-existing URLs. Only rows whose URLs
+    were absent from the immutable baseline are taken from its output.
+    """
+    baseline_preamble, baseline_blocks = parse_playlist(baseline_text)
+    _, organized_blocks = parse_playlist(organized_text)
+    baseline_counts = Counter(
+        stream_url_key(url_of(block)) for block in baseline_blocks if url_of(block)
+    )
+    remaining = baseline_counts.copy()
+    new_blocks = []
+    for block in organized_blocks:
+        url = url_of(block)
+        key = stream_url_key(url) if url else ""
+        if key and remaining[key] > 0:
+            remaining[key] -= 1
+        else:
+            new_blocks.append(block)
+    missing = {key: count for key, count in remaining.items() if count}
+    if missing:
+        raise SystemExit(
+            "Immutable International baseline rows were removed or had their URLs changed; "
+            "refusing to publish organizer output."
+        )
+
+    baseline_groups = [
+        str(attrs(split_info(block[0])[0]).get("group-title") or "").strip()
+        for block in baseline_blocks
+    ]
+    new_groups = [
+        str(attrs(split_info(block[0])[0]).get("group-title") or "").strip()
+        for block in new_blocks
+    ]
+    if any(not group for group in baseline_groups + new_groups):
+        raise SystemExit("Cannot merge International discovery rows with missing group-title.")
+    all_groups = set(baseline_groups) | set(new_groups)
+    registry_lines = [line for line in baseline_preamble if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")]
+    if len(registry_lines) != 1:
+        raise SystemExit("Immutable International baseline must contain exactly one category registry.")
+    try:
+        baseline_registry = json.loads(registry_lines[0].split(":", 1)[1])
+    except (IndexError, json.JSONDecodeError) as exc:
+        raise SystemExit(f"Immutable International baseline has an invalid category registry: {exc}")
+    if not isinstance(baseline_registry, list):
+        raise SystemExit("Immutable International baseline category registry must be a list.")
+    category_order = group_order_policy.merge_order(set(baseline_registry) | all_groups)
+    baseline_seen = []
+    for group in baseline_groups:
+        if not baseline_seen or baseline_seen[-1] != group:
+            if group in baseline_seen:
+                raise SystemExit(f"Immutable International baseline already has a split group: {group}")
+            baseline_seen.append(group)
+    group_order_policy.validate_order(category_order, baseline_seen)
+
+    base_by_group = defaultdict(list)
+    new_by_group = defaultdict(list)
+    for group, block in zip(baseline_groups, baseline_blocks):
+        base_by_group[group].append(block)
+    for group, block in zip(new_groups, new_blocks):
+        new_by_group[group].append(block)
+
+    merged_blocks = []
+    for group in category_order:
+        merged_blocks.extend(base_by_group.get(group, []))
+        merged_blocks.extend(new_by_group.get(group, []))
+
+    header = list(baseline_preamble)
+    registry_line = "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(category_order, ensure_ascii=False)
+    registry_indexes = [i for i, line in enumerate(header) if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")]
+    if len(registry_indexes) != 1:
+        raise SystemExit("Immutable International baseline must contain exactly one category registry.")
+    header[registry_indexes[0]] = registry_line
+    return "\n".join(header + [line for block in merged_blocks for line in block]).rstrip() + "\n"
+
 
 def url_of(block):
     return next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
@@ -962,6 +1041,11 @@ def main():
         raise SystemExit("Playlist name header is missing; refusing to write.")
     header.insert(name_index + 1, "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(category_order, ensure_ascii=False))
     new_text = "\n".join(header + [line for row in output for line in row["block"]]) + "\n"
+
+    baseline_path = Path(os.environ.get("INTERNATIONAL_DISCOVERY_BASELINE", ""))
+    if str(baseline_path) and baseline_path.is_file():
+        baseline_text = baseline_path.read_text(encoding="utf-8-sig")
+        new_text = merge_new_rows_preserving_baseline(baseline_text, new_text)
 
     _, final_blocks = parse_playlist(new_text)
     final_urls, groups_seen, group_counts = [], [], Counter()

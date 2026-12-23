@@ -32,6 +32,41 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
                 with patch.object(validator.discovery, "country_group_threshold_issues", return_value=["synthetic threshold issue"]):
                     with self.assertRaisesRegex(SystemExit, "Country-group threshold policy failed"):
                         validator.main([])
+    def test_discovery_merge_preserves_existing_international_blocks_byte_for_byte(self):
+        import json
+
+        registry = reorg.group_order_policy.merge_order({"International", "Backup"})
+        header = [
+            "#EXTM3U",
+            "#PLAYLIST-STUDIO-NAME:International",
+            "#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(registry, ensure_ascii=False),
+        ]
+        old_a = [
+            '#EXTINF:-1 tvg-id="old-a" tvg-name="Old A" group-title="International",Old A',
+            "https://example.org/old-a.m3u8",
+        ]
+        old_b = [
+            '#EXTINF:-1 tvg-id="old-b" tvg-name="Old B" group-title="Backup",Old B',
+            "https://example.org/old-b.m3u8",
+        ]
+        baseline = "\n".join(header + old_a + old_b) + "\n"
+        organized = "\n".join(header + [
+            '#EXTINF:-1 tvg-id="old-b" tvg-name="Old B HD" group-title="Backup",Old B HD',
+            "https://example.org/old-b.m3u8",
+            '#EXTINF:-1 tvg-id="new-c" tvg-name="New Cinema" tvg-country="BR" tvg-content="Movies" group-title="International",New Cinema',
+            "https://example.org/new-cinema.m3u8",
+            '#EXTINF:-1 tvg-id="old-a" tvg-name="Old A HD" group-title="International",Old A HD',
+            "https://example.org/old-a.m3u8",
+        ]) + "\n"
+        merged = reorg.merge_new_rows_preserving_baseline(baseline, organized)
+        self.assertIn("\n".join(old_a), merged)
+        self.assertIn("\n".join(old_b), merged)
+        self.assertLess(merged.index("https://example.org/old-a.m3u8"),
+                        merged.index("https://example.org/old-b.m3u8"))
+        self.assertIn("https://example.org/new-cinema.m3u8", merged)
+        self.assertNotIn("Old A HD", merged)
+        self.assertNotIn("Old B HD", merged)
+
     def test_indian_travelxp_backup_is_not_promoted_to_primary_entertainment(self):
         attrs = {"tvg-id": "custom.bdix.travelxp", "tvg-country": "IN", "group-title": "Backup"}
         target, kind, reason = reorg.classify(attrs, "Travelxp", "Backup", "IN", promote_backup=True)
