@@ -8,9 +8,9 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from country_verification import reference_from_playlists,verify_country
 from stream_url_identity import stream_url_key
-from discover_bd_in_new_queues import prohibited_channel, PERMANENTLY_BANNED_CHANNEL_IDS
+from discover_bd_in_new_queues import prohibited_channel, PERMANENTLY_BANNED_CHANNEL_IDS, purge_forbidden_existing_queue_rows
 from logo_asset_naming import is_blocked_logo_basename
-from restore_protected_review import is_authorized_removal, is_authorized_duplicate_backup
+from restore_protected_review import is_authorized_removal, is_authorized_duplicate_backup, authorized_backup_migration_target
 P=Path("IPTV-Playlist.m3u"); R=Path("reports/pre-publish-gate.md")
 EXCLUDE={"Backup","Review","Not Playing","New Channels","New Backups","New Backup"}; REVIEW_QUEUES={"New Channels","New Backups","New Backup"}
 LOCAL_BASE="logos/"; RAW_BASE="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"; ATTR=re.compile(r'([\w-]+)="([^"]*)"')
@@ -159,15 +159,28 @@ def protected_queue_changes(old_entries,current_entries):
                 for value in (current_attrs.get("tvg-id",""),current_attrs.get("channel-id",""))
                 if value.strip()
             }
+            current_group = current_attrs.get("group-title", "").strip()
             exact_duplicate_backup=(
                 state["group"]=="Backup"
                 and is_authorized_duplicate_backup(state["info"],url)
-                and current_attrs.get("group-title","").strip() not in EXCLUDE
+                and current_group not in EXCLUDE
                 and bool(old_ids & current_ids)
             )
-            if not exact_duplicate_backup:
+            authorized_backup_promotion = (
+                state["group"] == "Backup"
+                and authorized_backup_migration_target(current_info, url) == current_group
+            )
+            if not (exact_duplicate_backup or authorized_backup_promotion):
                 promoted.append((state["name"],url,state["group"]))
         elif not cur and url not in current_by_url and not state["authorized_removal"]:
+            # New Channels is a mutable discovery queue. Permit only the same
+            # exact policy purge used by discovery preflight; Backup and Review
+            # remain protected from generic deletion.
+            if state["group"] in REVIEW_QUEUES:
+                one_row = "#EXTM3U\\n" + state["info"] + "\\n" + url + "\\n"
+                _, policy_removed = purge_forbidden_existing_queue_rows(one_row)
+                if policy_removed:
+                    continue
             removed.append((state["name"],url,state["group"]))
     return reclassified,promoted,removed
 
