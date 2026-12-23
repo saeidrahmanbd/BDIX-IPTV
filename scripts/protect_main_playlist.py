@@ -283,6 +283,11 @@ def verify(playlist: Path, state: Path):
                 and authorized_review_to_backup_target(new_row.get("info", ""), url, "Review")
             ):
                 approved_review_to_backup.add(url)
+    active_identity_keys = set()
+    for row in after:
+        if row.get("group") in PRIMARY_GROUPS:
+            active_identity_keys.update(identity_keys(row))
+
     # A verified Backup alternate may replace an existing primary stream. The
     # old primary then moves to Backup; both exact URLs are authorized swaps.
     # Exclude the old-primary occurrence from the global order lock as well.
@@ -318,11 +323,6 @@ def verify(playlist: Path, state: Path):
             failures.append("The one-time migration did not produce canonical category block order.")
     elif new_order != old_order:
         failures.append("Pre-existing stream rows were reordered or removed.")
-
-    active_identity_keys = set()
-    for row in after:
-        if row.get("group") in PRIMARY_GROUPS:
-            active_identity_keys.update(identity_keys(row))
 
     old_by_url, new_by_url = defaultdict(list), defaultdict(list)
     for row in expected_rows:
