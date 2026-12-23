@@ -53,19 +53,19 @@ def build_block() -> str:
     epg = EPG_REPORT.read_text(encoding="utf-8")
     freshness = FRESHNESS_REPORT.read_text(encoding="utf-8")
     fingerprint = re.search(
-        r"(?m)^- IPTV-Playlist\\.m3u SHA-256:\\s*\\*\\*([a-f0-9]{64})\\*\\*\\s*$",
+        r"(?m)^- IPTV-Playlist\.m3u SHA-256:\s*\*\*([a-f0-9]{64})\*\*\s*$",
         epg,
         re.I,
     )
-    freshness_status = metric(freshness, r"Status:\\s*\\*\\*([^*]+)\\*\\*", "EPG freshness status")
+    freshness_status = metric(freshness, r"Status:\s*\*\*([^*]+)\*\*", "EPG freshness status")
     epg_current = bool(
         fingerprint
         and fingerprint.group(1).lower() == hashlib.sha256(MASTER.read_bytes()).hexdigest()
         and freshness_status == "PASS"
     )
-    epg_audited = metric(epg, r"Active unique playlist channel IDs audited:\\s*\\*(\\d+)\\*", "EPG audited IDs") if epg_current else "PENDING"
-    epg_mapped = metric(epg, r"IDs with an EPG source mapping:\\s*\\*\\*([^*]+)\\*\\*", "EPG mapped IDs") if epg_current else "PENDING"
-    epg_covered = metric(epg, r"IDs with usable current/future source schedules[^:]*:\\s*\\*\\*([^*]+)\\*\\*", "EPG programme coverage") if epg_current else "PENDING"
+    epg_audited = metric(epg, r"Active unique playlist channel IDs audited:\s*\*\*(\d+)\*\*", "EPG audited IDs") if epg_current else "PENDING"
+    epg_mapped = metric(epg, r"IDs with an EPG source mapping:\s*\*\*([^*]+)\*\*", "EPG mapped IDs") if epg_current else "PENDING"
+    epg_covered = metric(epg, r"IDs with usable current/future source schedules[^:]*:\s*\*\*([^*]+)\*\*", "EPG programme coverage") if epg_current else "PENDING"
     logo = metric(update, r"IPTV Local Logos\s*\|\s*\*\*([^*]+)\*\*", "local logo coverage")
     tested = metric(update, r"Stream Health Tested\s*\|\s*\*\*([^*]+)\*\*", "streams tested")
     failures = metric(update, r"Stream Health Failures\s*\|\s*\*\*([^*]+)\*\*", "stream health failures")
@@ -73,7 +73,7 @@ def build_block() -> str:
     update_time = metric(update, r"_Last generated:\s*\*\*([^*]+)\*\*", "Update Report timestamp")
     epg_time = metric(epg, r"Generated:\s*\*\*([^*]+)\*\*", "EPG report timestamp")
     fresh_time = metric(freshness, r"Checked:\s*\*\*([^*]+)\*\*", "EPG freshness timestamp")
-    fresh_status = metric(freshness, r"Status:\s*\*\*([^*]+)\*\*", "EPG freshness status")
+    fresh_status = freshness_status if epg_current else ("STALE INPUTS" if freshness_status == "PASS" else freshness_status)
     lines = [
         "<a id=\"repository-snapshot\"></a>", "## 📊 Live Repository Snapshot", "",
         "Automatically generated from the current playlist files and latest published reports. Playlist totals count M3U stream rows; primary entries exclude the four maintenance queues.", "",
