@@ -76,12 +76,12 @@ Automatically generated from the current playlist files and latest published rep
 | IDs with current/future source schedules | 456/925 (49.3%) |
 | Local logo coverage | 100.0% |
 | Streams health-tested | 1547 |
-| Stream health failures | 179 |
+| Stream health failures | 166 |
 | Pre-publish quality gate | PASS |
 | EPG publish freshness | PASS |
 | EPG report generated | 23 Dec 2026, 07:44 UTC |
 | EPG freshness checked | 23 Dec 2026, 07:44 UTC |
-| Update report generated | 23 Dec 2026, 07:44 UTC |
+| Update report generated | 23 Dec 2026, 08:18 UTC |
 
 [Update Report](reports/Update%20Report.md) · [EPG Coverage & Mapping](reports/epg-coverage.md) · [EPG Publish Freshness](reports/epg-publish-freshness.md) · [Stream Health](reports/stream-health.md)
 
