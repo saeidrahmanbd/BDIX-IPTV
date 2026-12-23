@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Third-stage, read-only verification of the 53 previously flagged stream entries."""
+"""Third-stage, read-only verification of entries flagged by the first-stage audit."""
 from __future__ import annotations
 import concurrent.futures, hashlib, json, re, socket, ssl, time
 from collections import defaultdict, Counter
