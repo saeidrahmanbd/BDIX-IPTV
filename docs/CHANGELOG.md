@@ -7,28 +7,31 @@ Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
 ### 2026-12-23 — `IPTV-Playlist.m3u`
 
-- New channel identities: **2**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **10 / 0**
-- Backup URL updates: **0**
-- Logo reference changes: **0**
-- Replaced channel identities: **0**
-- Duplicate URL occurrences removed: **0**
-
-Added channel identities (up to 10):
-- Abzy Movies (480p)
-- Zee Telugu HD (576p)
-
-<!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-23 — `International-Playlist.m3u`
-
 - New channel identities: **0**
 - Channel identities removed: **0**
 - Stream URLs added / removed: **0 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **3811**
+- Logo reference changes: **10**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+<!-- playlist-changelog:International-Playlist.m3u -->
+### 2026-12-23 — `International-Playlist.m3u`
+
+- New channel identities: **5**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **5 / 0**
+- Backup URL updates: **0**
+- Logo reference changes: **3666**
+- Replaced channel identities: **0**
+- Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- Tharun movies
+- KC MUSIC
+- PUBLIC TV Folk music
+- Rv tv folk songs
+- Radio Bruno TV
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
