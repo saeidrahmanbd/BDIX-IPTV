@@ -34,9 +34,10 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "Bangla Jago TV", "DD Bharati", "Food Food",
             "XXTreme Jobs Hindi", "Power Turk",
             "Safari TV Tamil (Not 24/7)", "CVR Health", "Vokta TV (720p)",
-            "NM Media Channel HD (1080p) [Not 24/7]", "Zodiak TV (1080p)",
+            "NM Media Channel HD (1080p) [Not 24/7]",
+            "BTV HD", "Zodiak TV (1080p)",
         ]
-        self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_NAMES), 52)
+        self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_NAMES), 53)
         self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_IDS), 36)
         for name in names:
             with self.subTest(name=name):
