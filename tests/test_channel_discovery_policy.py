@@ -36,7 +36,7 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
             "Safari TV Tamil (Not 24/7)", "CVR Health", "Vokta TV (720p)",
             "NM Media Channel HD (1080p) [Not 24/7]", "Zodiak TV (1080p)",
         ]
-        self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_NAMES), 48)
+        self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_NAMES), 52)
         self.assertEqual(len(PERMANENTLY_BANNED_CHANNEL_IDS), 36)
         for name in names:
             with self.subTest(name=name):
@@ -979,6 +979,19 @@ class ChannelDiscoveryPolicyTests(unittest.TestCase):
         self.assertEqual(removed, ["Foreign Movie"])
         self.assertNotIn("group-title=\"New Channels\",Foreign Movie", filtered)
         self.assertIn("group-title=\"New Channels\",Valid Movie", filtered)
+
+    def test_bangladesh_metadata_only_legacy_queue_row_is_purged(self):
+        queue = (
+            "#EXTM3U\\n"
+            '#EXTINF:-1 tvg-name="False BD Claim" tvg-country="BD" group-title="New Channels",False BD Claim\\n'
+            "https://example.org/false-bd.m3u8\\n"
+            '#EXTINF:-1 tvg-id="Valid.bd" tvg-country="BD" group-title="New Channels",Valid BD\\n'
+            "https://example.org/valid-bd.m3u8\\n"
+        )
+        filtered, removed = purge_forbidden_existing_queue_rows(queue)
+        self.assertEqual(removed, ["False BD Claim"])
+        self.assertNotIn("False BD Claim", filtered)
+        self.assertIn("Valid BD", filtered)
     def test_foreign_country_id_cannot_be_overridden_by_false_indian_metadata(self):
         attrs = {"tvg-id": "CaliforniaMusicChannel.us", "tvg-country": "IN", "group-title": "Music"}
         candidate, reason = evaluate("India", attrs, "California Music Channel", "https://example.org/live.m3u8")
