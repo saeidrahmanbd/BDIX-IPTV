@@ -911,7 +911,6 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
 
     kept, moved_to_channels, moved_to_backups, removed_duplicates = [], [], [], []
     kept_new_channel_keys = set()
-    kept_new_channel_urls = set()
     for block, a, name, group, url, keys in details:
         group_key = group.casefold()
         if group_key == "new channels":
@@ -934,20 +933,11 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
                 block[0] = set_group_title(block[0], "New Backups")
             else:
                 if keys & kept_new_channel_keys:
-                    # A distinct URL is an alternate for the same-run new
-                    # channel identity, not a duplicate channel candidate.
-                    if url and stream_url_key(url) in kept_new_channel_urls:
-                        removed_duplicates.append(name)
-                        continue
-                    block[0] = set_group_title(block[0], "New Backups")
-                    if group_key != "new backups":
-                        moved_to_backups.append(name)
-                else:
-                    block[0] = set_group_title(block[0], "New Channels")
-                    moved_to_channels.append(name)
-                    kept_new_channel_keys.update(keys)
-                    if url:
-                        kept_new_channel_urls.add(stream_url_key(url))
+                    removed_duplicates.append(name)
+                    continue
+                block[0] = set_group_title(block[0], "New Channels")
+                moved_to_channels.append(name)
+                kept_new_channel_keys.update(keys)
         kept.append(block)
 
     # Reclassified rows must remain in contiguous queue blocks. Preserve the
@@ -969,7 +959,7 @@ def normalize_existing_queue_roles(text: str) -> tuple[str, list[str], list[str]
 
     result = "\n".join(prefix + [line for block in kept for line in block]).rstrip() + "\n"
     return result, moved_to_channels, moved_to_backups, removed_duplicates
-def _purge_forbidden_existing_queue_rows_once(text: str) -> tuple[str, list[str]]:
+def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
     """Purge queue rows outside the new BD/IN/PK country and genre policy."""
     lines = text.replace("\r", "").splitlines()
     first = next((i for i, line in enumerate(lines) if line.startswith("#EXTINF:")), len(lines))
@@ -1037,27 +1027,6 @@ def _purge_forbidden_existing_queue_rows_once(text: str) -> tuple[str, list[str]
         kept.extend(block)
     result = "\n".join(prefix + kept).rstrip() + "\n"
     return result, removed
-
-
-def purge_forbidden_existing_queue_rows(text: str) -> tuple[str, list[str]]:
-    """Converge queue roles and revalidate candidates until no orphan remains.
-
-    A rejected New Channels candidate can leave its alternate rows orphaned.
-    Reconcile those rows back to New Channels one at a time, then apply the
-    same country/genre policy. An eligible alternate becomes the manual
-    candidate and the remaining distinct URLs stay in New Backups.
-    """
-    current = text
-    removed: list[str] = []
-    max_passes = max(2, len(text.splitlines()) + 1)
-    for _ in range(max_passes):
-        normalized, _to_channels, _to_backups, _duplicates = normalize_existing_queue_roles(current)
-        cleaned, rejected = _purge_forbidden_existing_queue_rows_once(normalized)
-        removed.extend(rejected)
-        if cleaned == current:
-            return cleaned, removed
-        current = cleaned
-    raise RuntimeError("Discovery queue cleanup did not converge; refusing to write an unstable playlist.")
 
 
 def extinf(a: dict[str, str], name: str, group: str, country: str) -> str:
