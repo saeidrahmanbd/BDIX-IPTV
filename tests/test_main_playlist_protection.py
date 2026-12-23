@@ -95,6 +95,20 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         ]
         self.run_guard(before, after)
 
+    def test_exact_authorized_primary_group_migration_is_exempt_from_relative_order_lock(self):
+        url = "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98842.ts"
+        before = [
+            ("Indian Movies", "Star Movies", url, "110", "StarMovies.in"),
+            ("Bangladesh", "Channel A", "https://example.org/channel-a.m3u8", "1", "channel.a"),
+            ("Sports", "Sports One", "https://example.org/sports.m3u8", "301", "sports.one"),
+        ]
+        after = [
+            ("Bangladesh", "Channel A", "https://example.org/channel-a.m3u8", "1", "channel.a"),
+            ("International", "Star Movies", url, "110", "StarMovies.in"),
+            ("Sports", "Sports One", "https://example.org/sports.m3u8", "301", "sports.one"),
+        ]
+        self.run_guard(before, after)
+
     def test_owner_approved_backup_migrations_require_exact_url_and_target_group(self):
         cases = [
             ("B4U Kadak", "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8", "Indian Entertainment"),
