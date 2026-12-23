@@ -98,6 +98,11 @@ def local_logo_verified(info: str) -> bool:
     return bool(name and (Path("logos") / name).is_file())
 
 
+def is_authorized_promotion(info: str, url: str, target_group: str) -> bool:
+    """Expose the promotion writer's exact URL/name allowlist to final validation."""
+    return authorized_backup_migration_target(info, url) == str(target_group or "").strip()
+
+
 def serialize(preamble, records):
     return "\n".join(preamble + [line for record in records for line in record]).rstrip() + "\n"
 
