@@ -386,6 +386,8 @@ DISCOVERY_COUNTRY_REVIEW_HOLD_NAMES = {
         "Colors Bangla Cinema",
         "Amar Bangla",
         "News 21 Bangla",
+        "Disney International HD",
+        "EET TV",
     )
 }
 
