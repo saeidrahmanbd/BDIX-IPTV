@@ -767,14 +767,15 @@ def evaluate(country: str, a: dict[str, str], name: str, url: str, reference=Non
     """Evaluate country-feed or supplemental South Asian candidates under owner rules."""
     if country not in COUNTRY_CODE and country != "South Asia":
         return None, "unknown source feed"
-    # Supplemental region/language feeds are discovery indexes only. Never use
-    # their region/language label as country evidence; require a BD/IN/PK ID
-    # or explicit tvg-country before accepting the candidate.
+    # Supplemental region/language feeds are discovery indexes only. Their labels
+    # and tvg-country metadata may supply a provisional policy context, but
+    # strict discovery acceptance still requires a country-coded ID or exact
+    # stream/name/country corroboration from two independent source hosts.
     if country in COUNTRY_CODE:
         fallback_country = country
     else:
-        # Use only explicit BD/IN/PK metadata to establish the policy context
-        # for regional feeds; never infer a country from the feed label.
+        # Use explicit BD/IN/PK metadata only as a provisional policy context;
+        # strict_country_provenance below decides whether proof is sufficient.
         fallback_country = channel_country(a, None)
         if fallback_country not in {"BD", "IN", "PK"}:
             fallback_country = None
