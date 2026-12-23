@@ -501,8 +501,13 @@ def should_current_run_execute(
         prior_scheduled = sorted(
             (
                 run for run in others
-                if str(run.get("event") or "").casefold() == "schedule"
-                and parse_github_timestamp(run.get("created_at") or current["created_at"]) <= current_created
+                if (
+                    str(run.get("event") or "").casefold() == "schedule"
+                    and parse_github_timestamp(run.get("created_at") or current["created_at"]) <= current_created
+                ) or (
+                    str(run.get("event") or "").casefold() == "workflow_dispatch"
+                    and str(run.get("display_title") or "").strip().casefold() == "watchdog recovery"
+                )
             ),
             key=lambda run: (parse_github_timestamp(run["created_at"]), int(run["id"])),
         )
@@ -515,6 +520,10 @@ def should_current_run_execute(
             (
                 run for run in others
                 if str(run.get("event") or "").casefold() == "schedule"
+                or (
+                    str(run.get("event") or "").casefold() == "workflow_dispatch"
+                    and str(run.get("display_title") or "").strip().casefold() == "watchdog recovery"
+                )
             ),
             key=lambda run: (parse_github_timestamp(run["created_at"]), int(run["id"])),
         )
