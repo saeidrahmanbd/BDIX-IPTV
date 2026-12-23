@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-23T04:58:18+00:00**
+Generated: **2026-12-23T05:14:26+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **673d8f92848bd06980c9a46b1fa1290bf229346fe054532b14423b57cfa708ad**
-- International-Playlist.m3u SHA-256: **e135d6ff828a9d673297300ce2d453ddda149a97c56a29714950d81cd240d866**
+- International-Playlist.m3u SHA-256: **ecc59af506c67fe12819fbbd0d858636839df5369b60305782af5086dd2ee0b2**
 
 ## Summary
 
@@ -2640,6 +2640,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Al-Mahdi TV | al-mahdi-tv-0df1ad3872fe2f9c36c9.png | United States |
 | International-Playlist.m3u | AMG TV | amg-tv-4656f416cc2805b30c1a.png | United States |
 | International-Playlist.m3u | AMG TV Classic | amg-tv-classic.png | United States |
+| International-Playlist.m3u | Avang TV | avang-tv-17ceaac657.png | United States |
 | International-Playlist.m3u | Bein ESP | bein-sports-xtra-en-espanol.png | United States |
 | International-Playlist.m3u | Biswa Bangla 24 | biswabangla-24-tv.png | United States |
 | International-Playlist.m3u | Brat TV | brat-tv-fc708f3f7f.png | United States |
@@ -2742,7 +2743,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | ANTENNA Monsters & Zombies | antenna-monsters-and-zombies-81f4518a5ffaf8ff000f.png | Review |
 | International-Playlist.m3u | Apna Channel | apna-channel.png | Review |
 | International-Playlist.m3u | Asian Sony Max 2 | sony-max-2.png | Review |
-| International-Playlist.m3u | Avang TV | avang-tv-17ceaac657.png | Review |
 | International-Playlist.m3u | Ayna TV | ayna-tv.png | Review |
 | International-Playlist.m3u | B+ TV | b-plus-tv-68b069d563dceee7ee57.png | Review |
 | International-Playlist.m3u | Bangla TV | bangla-tv-9e5f3366c8.png | Review |
