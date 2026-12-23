@@ -505,6 +505,88 @@ def consolidate_iptv_queue_blocks(lines):
     return prefix + [line for block in rebuilt for line in block]
 
 
+def consolidate_international_queue_blocks(lines, baseline_entries):
+    """Append only this run's new Review/Backup rows to their contiguous groups.
+
+    Existing baseline blocks are never rewritten or reordered. Probe results can
+    reclassify newly discovered primary rows into Review or Backup in-place;
+    move those new blocks to the end of the matching existing group so they do
+    not split the permanent category blocks.
+    """
+    first = next((i for i, line in enumerate(lines) if line.startswith("#EXTINF:")), len(lines))
+    prefix, blocks, current = list(lines[:first]), [], None
+    for line in lines[first:]:
+        if line.startswith("#EXTINF:"):
+            if current is not None:
+                blocks.append(current)
+            current = [line]
+        elif current is None:
+            prefix.append(line)
+        else:
+            current.append(line)
+    if current is not None:
+        blocks.append(current)
+
+    baseline_counts = Counter(
+        stream_url_key(entry["url"]) for entry in baseline_entries if entry.get("url")
+    )
+    consumed = Counter()
+    mutable = {"review": [], "backup": []}
+    retained = []
+    for block in blocks:
+        info = next((line for line in block if line.startswith("#EXTINF:")), "")
+        url = next((line.strip() for line in block[1:]
+                    if line.strip().startswith(("http://", "https://"))), "")
+        key = stream_url_key(url) if url else ""
+        is_baseline = bool(key and consumed[key] < baseline_counts[key])
+        if is_baseline:
+            consumed[key] += 1
+        group_key = attrs(info).get("group-title", "").strip().casefold()
+        if group_key in mutable and not is_baseline:
+            mutable[group_key].append(block)
+        else:
+            retained.append(block)
+
+    registry_line = next(
+        (line for line in prefix if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")),
+        "",
+    )
+    try:
+        registry = json.loads(registry_line.split(":", 1)[1]) if registry_line else []
+    except (IndexError, json.JSONDecodeError):
+        registry = []
+    ranks = {str(group).strip().casefold(): index for index, group in enumerate(registry)}
+
+    for group_key in ("review", "backup"):
+        additions = mutable[group_key]
+        if not additions:
+            continue
+        existing = [
+            index for index, block in enumerate(retained)
+            if attrs(next((line for line in block if line.startswith("#EXTINF:")), "")).get(
+                "group-title", ""
+            ).strip().casefold() == group_key
+        ]
+        if existing:
+            insert_at = existing[-1] + 1
+        else:
+            if group_key not in ranks:
+                raise SystemExit(f"International {group_key.title()} group is absent from its registry.")
+            insert_at = len(retained)
+            for index, block in enumerate(retained):
+                other = attrs(next((line for line in block if line.startswith("#EXTINF:")), "")).get(
+                    "group-title", ""
+                ).strip().casefold()
+                if other not in ranks:
+                    raise SystemExit(f"Unregistered International group {other!r}; refusing queue placement.")
+                if ranks[other] > ranks[group_key]:
+                    insert_at = index
+                    break
+        retained[insert_at:insert_at] = additions
+
+    return prefix + [line for block in retained for line in block]
+
+
 def insert_review_hold_blocks(lines, review_hold_blocks):
     """Insert new Review holds into the existing contiguous Review block.
 
@@ -827,6 +909,7 @@ def probe_mode(playlist, report, baseline, mode):
         new_lines = consolidate_iptv_queue_blocks(new_lines)
     if mode == "international":
         new_lines = reconcile_international_registry(new_lines)
+        new_lines = consolidate_international_queue_blocks(new_lines, before_entries)
     # Re-check the reconstructed playlist, not just the input snapshot. This
     # catches accidental loss or rewriting of owner-curated blocks during
     # Review insertion, queue cleanup, or future block assembly changes.
