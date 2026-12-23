@@ -1,18 +1,18 @@
 # International Playlist Organization Audit
 
-- Entries before: 4179
-- Entries after: 4179
+- Entries before: 4172
+- Entries after: 4172
 - Channel names normalized: 0
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1738
-- Pre-existing Review rows preserved: **1266**
+- Backup, Review and protected holding rows examined: 1750
+- Pre-existing Review rows preserved: **1277**
 - Protected/legacy rows quarantined in Review: **1**
-- Matching alternate streams retained in Backup: 462
-- True orphan Backup rows evaluated: 8
-- Eligible orphan Backup rows promoted to primary: 0
+- Matching alternate streams retained in Backup: 461
+- True orphan Backup rows evaluated: 10
+- Eligible orphan Backup rows promoted to primary: 2
 - Clearly identified Adult orphans restored to Adult: 0
 - Ineligible/unclassified orphan Backup rows retained: 8
 - Unverified orphan Backup rows quarantined in Review: **8**
@@ -36,38 +36,38 @@
 - Argentina: 19
 - Australia: 7
 - Austria: 8
-- Bangladesh: 68
+- Bangladesh: 69
 - Brazil: 15
 - Bulgaria: 20
 - Canada: 37
 - Chile: 13
 - China: 7
 - Colombia: 18
-- Costa Rica: 10
+- Costa Rica: 9
 - Czech Republic: 26
-- Documentary & Wildlife: 115
+- Documentary & Wildlife: 111
 - Dominican Republic: 13
 - Estonia: 8
-- France: 32
-- Germany: 75
+- France: 31
+- Germany: 74
 - Greece: 10
 - Hungary: 13
 - Indian Bangla: 36
-- Indian Entertainment: 245
+- Indian Entertainment: 244
 - Indian Movies: 74
 - Indian Music: 64
 - Indonesia: 1
-- International: 96
-- Iran: 21
-- Iraq: 7
+- International: 93
+- Iran: 20
+- Iraq: 2
 - Italy: 34
-- Kids: 129
+- Kids: 127
 - Lebanon: 6
 - Mexico: 18
 - Netherlands: 11
 - Pakistani: 26
 - Panama: 5
-- Peru: 8
+- Peru: 7
 - Poland: 15
 - Portugal: 8
 - Qatar: 12
@@ -77,7 +77,7 @@
 - Saudi Arabia: 12
 - Singapore: 7
 - Spain: 22
-- Sports: 160
+- Sports: 159
 - Sweden: 52
 - Türkiye: 13
 - Ukraine: 16
@@ -85,9 +85,9 @@
 - United Kingdom: 40
 - United States: 227
 - Uzbekistan: 5
-- Venezuela: 7
+- Venezuela: 6
 - Vietnam: 11
-- Review: 1285
-- Backup: 462
+- Review: 1300
+- Backup: 461
 - Adult: 392
 - Fashion TV: 1
