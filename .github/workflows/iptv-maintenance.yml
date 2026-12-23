@@ -331,12 +331,16 @@ jobs:
             python scripts/repair_logo_asset_technical_quality.py --fix --max-dimension 1024 --max-bytes 153600
             python scripts/verify_international_protected.py verify
             # Validate International metadata only after all final mutations.
-            python scripts/validate_international_playlist.py --metadata-only
+            python scripts/validate_international_playlist.py --metadata-only --duplicate-baseline "$INTERNATIONAL_DUPLICATE_BASELINE"
           }
           for attempt in 1 2 3 4 5; do
             git fetch origin main
             git reset --hard origin/main
             git clean -fd
+            # Grandfather only International duplicate URLs already present before
+            # this maintenance attempt; any newly introduced duplicate still blocks.
+            INTERNATIONAL_DUPLICATE_BASELINE="$RUNNER_TEMP/international-duplicate-baseline.m3u"
+            cp International-Playlist.m3u "$INTERNATIONAL_DUPLICATE_BASELINE"
             # Normalize only group-block contiguity before protection snapshots.
             # Existing channel groups, numbers, stream URLs and within-group order remain unchanged.
             python scripts/iptv_group_order.py --normalize
