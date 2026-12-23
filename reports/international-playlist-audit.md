@@ -7,8 +7,8 @@
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1737
-- Pre-existing Review rows preserved: **1265**
+- Backup, Review and protected holding rows examined: 1736
+- Pre-existing Review rows preserved: **1264**
 - Protected/legacy rows quarantined in Review: **1**
 - Matching alternate streams retained in Backup: 462
 - True orphan Backup rows evaluated: 8
@@ -53,11 +53,11 @@
 - Greece: 10
 - Hungary: 13
 - Indian Bangla: 36
-- Indian Entertainment: 244
+- Indian Entertainment: 245
 - Indian Movies: 74
 - Indian Music: 64
 - Indonesia: 6
-- International: 91
+- International: 87
 - Iran: 20
 - Iraq: 7
 - Italy: 34
@@ -87,7 +87,7 @@
 - Uzbekistan: 5
 - Venezuela: 6
 - Vietnam: 11
-- Review: 1284
+- Review: 1287
 - Backup: 462
 - Adult: 392
 - Fashion TV: 1
