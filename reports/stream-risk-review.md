@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-23T07:11:08+00:00**
-IPTV-Playlist.m3u SHA-256: **b10953f4602af05b69e654e55afe917fbfaeee93077b9fda82591be3e8c3bb21**
+Generated: **2026-12-23T07:28:23+00:00**
+IPTV-Playlist.m3u SHA-256: **29f2018268b47f3cdc4d630f78740df1899748470359757e331b0e4626a1fff4**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1547 |
-| Reachable | 1384 |
-| Failed this check | 163 |
+| Reachable | 1368 |
+| Failed this check | 179 |
 | Persistent failures (3+ consecutive) | 93 |
 
 ### Persistent failures
@@ -103,7 +103,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **News 24** — Review — consecutive failed days: **6** — HTTP 404
 - **Nexus TV** — Review — consecutive failed days: **15** — HTTP 404
 - **Nexus TV** — Review — consecutive failed days: **6** — HTTP 404
-- **Only Music** — Review — consecutive failed days: **5** — HTTP 404
+- **Only Music** — Review — consecutive failed days: **5** — Timeout
 - **PTV Sports** — Review — consecutive failed days: **6** — HTTP 404
 - **PTV Sports** — Review — consecutive failed days: **10** — HTTP 404
 - **PTV Sports** — Review — consecutive failed days: **10** — HTTP 404

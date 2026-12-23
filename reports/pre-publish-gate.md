@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-23T07:10:22+00:00**
-Source playlist SHA-256: **b10953f4602af05b69e654e55afe917fbfaeee93077b9fda82591be3e8c3bb21**
+Generated: **2026-12-23T07:27:11+00:00**
+Source playlist SHA-256: **29f2018268b47f3cdc4d630f78740df1899748470359757e331b0e4626a1fff4**
 
 Status: **PASS**
 
@@ -75,6 +75,7 @@ None.
 ## Raw name tags
 
 - **Abzy Movies (480p)** — New Channels
+- **Zee Telugu HD (576p)** — New Channels
 - **Madani Channel Bangla (1080p)** — New Backups
 - **9X Jhakaas (1080p)** — New Backups
 - **9X Tashan (1080p)** — New Backups
@@ -84,7 +85,6 @@ None.
 - **Star Movies HD (1080p)** — New Backups
 - **Zee Action (576p)** — New Backups
 - **Zee Bangla HD (720p)** — New Backups
-- **Zee Telugu HD (576p)** — New Backups
 
 ## Queue validation
 

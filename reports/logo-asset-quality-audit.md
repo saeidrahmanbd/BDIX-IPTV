@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-23T07:10:19+00:00**
+Generated: **2026-12-23T07:27:09+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **b10953f4602af05b69e654e55afe917fbfaeee93077b9fda82591be3e8c3bb21**
-- International-Playlist.m3u SHA-256: **30efa061a5d85c0d043ccde3de0d683bc1cde973bd13d837ea5395f6a28a62c9**
+- IPTV-Playlist.m3u SHA-256: **29f2018268b47f3cdc4d630f78740df1899748470359757e331b0e4626a1fff4**
+- International-Playlist.m3u SHA-256: **61e6b2a00a5046e5eb576ae2595b0655bb1dd5aff0ff11fd64f3804075cfd920**
 
 ## Summary
 
@@ -17,7 +17,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **178**
 - Exact-byte duplicate asset clusters: **791**
-- Playlist references whose asset stem differs from the normalized channel name: **2070**
+- Playlist references whose asset stem differs from the normalized channel name: **2075**
 - Unreferenced image assets immediately inside logos/: **1202** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **2**
 
@@ -1557,6 +1557,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Abzy Movies (480p) | abzy-movies-595c80dbb4e8d3c24c1b.png | New Channels |
+| IPTV-Playlist.m3u | Zee Telugu HD (576p) | zee-telugu.png | New Channels |
 | IPTV-Playlist.m3u | Madani Channel Bangla (1080p) | madani-channel-bangla.png | New Backups |
 | IPTV-Playlist.m3u | 9X Jhakaas (1080p) | 9x-jhakaas.png | New Backups |
 | IPTV-Playlist.m3u | 9X Tashan (1080p) | 9x-tashan.png | New Backups |
@@ -1566,7 +1567,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Star Movies HD (1080p) | star-movies-2087bb49.png | New Backups |
 | IPTV-Playlist.m3u | Zee Action (576p) | zee-action.png | New Backups |
 | IPTV-Playlist.m3u | Zee Bangla HD (720p) | zee-bangla.png | New Backups |
-| IPTV-Playlist.m3u | Zee Telugu HD (576p) | zee-telugu.png | New Backups |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
@@ -1762,15 +1762,17 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Court TV | court-tv-f02bea9403.png | Documentary & Wildlife |
 | International-Playlist.m3u | Crime & Justice | crime-and-justice.png | Documentary & Wildlife |
 | International-Playlist.m3u | Crime Scene TV | crime-scene-tv.png | Documentary & Wildlife |
+| International-Playlist.m3u | Discovery (Hungary) | discovery-channel-82927394a8.png | Documentary & Wildlife |
 | International-Playlist.m3u | Discovery (International) | discovery.png | Documentary & Wildlife |
 | International-Playlist.m3u | Discovery Channel (Czech Republic) | discovery-channel-czech-republic-1c5cac427a.png | Documentary & Wildlife |
-| International-Playlist.m3u | Discovery (Hungary) | discovery-channel-82927394a8.png | Documentary & Wildlife |
 | International-Playlist.m3u | Discovery Channel (Italy) | discovery-channel-italy-bf08bd4c8d.png | Documentary & Wildlife |
 | International-Playlist.m3u | Discovery Channel (United States) | discovery-channel-united-states-6d42cd67796a2a723561.png | Documentary & Wildlife |
 | International-Playlist.m3u | Discovery Channel Latin America | discovery-channel-latin-america-6d42cd67796a2a723561.png | Documentary & Wildlife |
 | International-Playlist.m3u | Escape TV | escape-tv.png | Documentary & Wildlife |
+| International-Playlist.m3u | History TV18 Hindi | history-tv18.png | Documentary & Wildlife |
 | International-Playlist.m3u | Life+Style | life-plus-style-259a601564e8bc147e54.png | Documentary & Wildlife |
 | International-Playlist.m3u | Mystery TV | mystery-tv.png | Documentary & Wildlife |
+| International-Playlist.m3u | Nature Time | naturetime.png | Documentary & Wildlife |
 | International-Playlist.m3u | PowerNation TV | verified-powernation-tv-1080p-f53c35e7fc.png | Documentary & Wildlife |
 | International-Playlist.m3u | Travel Channel | travel-channel.png | Documentary & Wildlife |
 | International-Playlist.m3u | Watch Mojo | watch-mojo-eu.png | Documentary & Wildlife |
@@ -1945,6 +1947,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Punjabi TV | punjabi-tv-9b4d7425b3.png | Indian Entertainment |
 | International-Playlist.m3u | Puthuyugam TV | puthuyugam-tv.png | Indian Entertainment |
 | International-Playlist.m3u | Raj TV | raj-tv.png | Indian Entertainment |
+| International-Playlist.m3u | RK TV | rk-tv-a1dc3f858f40faafe983.png | Indian Entertainment |
 | International-Playlist.m3u | Roja TV | roja-tv.png | Indian Entertainment |
 | International-Playlist.m3u | Rongeen TV | rongeen-tv.png | Indian Entertainment |
 | International-Playlist.m3u | SADA TV | sada-tv.png | Indian Entertainment |
@@ -2112,6 +2115,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Nick Jr CEE | nick-jr-poland-a865fd62c7.png | Kids |
 | International-Playlist.m3u | Nickelodeon Arabia | nickelodeon-9bff2e9298cee7d7f2d6.png | Kids |
 | International-Playlist.m3u | Nickelodeon Latin America | nickelodeon-9bff2e9298cee7d7f2d6.png | Kids |
+| International-Playlist.m3u | Nicktoons | nicktoons-us.png | Kids |
 | International-Playlist.m3u | Nicktoons CEE | nicktoons-cis-8af9304b51.png | Kids |
 | International-Playlist.m3u | Ninja Kidz TV | ninja-kidz-tv-de42a39fa0.png | Kids |
 | International-Playlist.m3u | Peques TV | peques-tv-9c5f8f9d84.png | Kids |
@@ -2178,6 +2182,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | BEIN SPORTS 4 | bein-sports-4-int.png | Qatar |
 | International-Playlist.m3u | BEIN SPORTS 5 | bein-sports-5-int.png | Qatar |
 | International-Playlist.m3u | Qatar Quran TV | qatar-quran-tv-abd79078b30c00731308.png | Qatar |
+| International-Playlist.m3u | Al Quran Al Kareem TV | al-quran-al-kareem-tv.png | Religious |
 | International-Playlist.m3u | Al Sunnah Al Nabawiyah | sunnah-tv.png | Religious |
 | International-Playlist.m3u | Al-Ataba Al-Alawiya Quran TV | al-ataba-al-alawiya-quran-tv-aed574e01676be422f78.png | Religious |
 | International-Playlist.m3u | Al-Zahra TV Turkic | al-zahra-tv-turkic.png | Religious |
@@ -2197,7 +2202,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Makkah TV | makkah-tv.png | Religious |
 | International-Playlist.m3u | Peace TV | peace-tv-english.png | Religious |
 | International-Playlist.m3u | Peace TV English | peace-tv-english.png | Religious |
-| International-Playlist.m3u | Al Quran Al Kareem TV | al-quran-al-kareem-tv.png | Religious |
+| International-Playlist.m3u | Takbeer TV UK | takbeer-tv-uk-4f036ac57fbe44b152f2.png | Religious |
 | International-Playlist.m3u | The Islamic Network (TIN TV) | the-islamic-network-tin-tv-38993d50c3f58ec7219a.png | Religious |
 | International-Playlist.m3u | TV One UK | tv-one-uk.png | Religious |
 | International-Playlist.m3u | Zainabia Channel | zainabia-channel.png | Religious |
