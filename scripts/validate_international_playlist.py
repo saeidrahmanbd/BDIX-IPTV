@@ -54,6 +54,29 @@ def normalized_stream_url(url):
     )
 
 
+def stream_url_counts_from_m3u(path):
+    """Count normalized stream URL occurrences in a baseline M3U file."""
+    source = Path(path)
+    if not source.is_file():
+        raise SystemExit(f"Duplicate-URL baseline snapshot is missing: {source}")
+    counts = Counter()
+    for line in source.read_text(encoding="utf-8-sig").replace("\r", "").splitlines():
+        value = line.strip()
+        if value.startswith(("http://", "https://")):
+            counts[normalized_stream_url(value)] += 1
+    return counts
+
+
+def newly_introduced_duplicate_urls(urls, baseline_counts=None):
+    """Return duplicate URLs whose occurrence count exceeds the supplied baseline."""
+    baseline_counts = baseline_counts or Counter()
+    current_counts = Counter(urls)
+    return [
+        url for url, count in current_counts.items()
+        if count > 1 and count > baseline_counts[url]
+    ]
+
+
 def new_discovery_policy_result(a, name):
     """Validate a new row using source-policy context, not its permanent destination group."""
     policy_attrs = dict(a)
@@ -225,6 +248,7 @@ def main(argv=None):
     parser.add_argument("--metadata-only", action="store_true", help="Skip country/genre eligibility while IPTV maintenance leaves International structure untouched.")
     parser.add_argument("--baseline", help="Pre-discovery snapshot; enforce discovery policy only on new rows.")
     parser.add_argument("--threshold-baseline", help="Pre-health snapshot; allow unchanged legacy country-threshold issues but block new or worsened ones.")
+    parser.add_argument("--duplicate-baseline", help="Pre-maintenance M3U snapshot; grandfather only duplicate URL occurrences already present before this run.")
     args = parser.parse_args(argv)
 
     if not PLAYLIST.is_file():
@@ -490,9 +514,16 @@ def main(argv=None):
         if root not in target.parents or not target.is_file():
             broken_logos.append((name, logo))
 
-    url_counts = Counter(urls)
-    baseline_url_counts = Counter(normalized_stream_url(block_url(pair)) for pair, count in baseline_pairs.items() for _ in range(count) if block_url(pair))
-    duplicates = [url for url, count in url_counts.items() if count > baseline_url_counts[url] and count > 1]
+    if args.duplicate_baseline:
+        baseline_url_counts = stream_url_counts_from_m3u(args.duplicate_baseline)
+    else:
+        baseline_url_counts = Counter(
+            normalized_stream_url(block_url(pair))
+            for pair, count in baseline_pairs.items()
+            for _ in range(count)
+            if block_url(pair)
+        )
+    duplicates = newly_introduced_duplicate_urls(urls, baseline_url_counts)
     if duplicates:
         raise SystemExit(f"Duplicate stream URL records: {len(duplicates)}.")
     if broken_logos:
