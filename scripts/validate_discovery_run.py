@@ -678,14 +678,19 @@ def probe_mode(playlist, report, baseline, mode):
 
     baseline_urls = {stream_url_key(e["url"]) for e in before_entries}
     queues = {"new channels", "new backup", "new backups"}
-    # Probe only URLs absent from the exact pre-run snapshot. Existing rows
-    # must remain byte-for-byte unchanged and in their original relative order.
+    # Re-probe every mutable discovery-queue row, including legacy rows from
+    # the baseline, plus any newly introduced row. New Channels/New Backups are
+    # mutable intake queues (unlike owner-curated primary, Backup and Review
+    # rows), so an inconclusive legacy stream must be removed rather than
+    # grandfathered into the queue indefinitely.
     baseline_url_counts = Counter(stream_url_key(e["url"]) for e in before_entries)
     consumed_urls = Counter()
     targets = []
     for entry in entries:
         key = stream_url_key(entry["url"])
-        if consumed_urls[key] < baseline_url_counts[key]:
+        if (entry.get("group") or "").strip().casefold() in queues:
+            targets.append(entry)
+        elif consumed_urls[key] < baseline_url_counts[key]:
             consumed_urls[key] += 1
         else:
             targets.append(entry)
