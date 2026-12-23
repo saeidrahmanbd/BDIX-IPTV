@@ -1100,10 +1100,13 @@ def final_mode(playlist, report, baseline, mode):
     primary_groups = {"bangladesh", "indian bangla", "indian movies", "indian music",
                       "indian entertainment", "pakistani", "international"}
     primary_groups.update(group.casefold() for group in category_registry)
-    represented = {
-        identity(e) for e in entries if identity(e) and e["group"].casefold()
+    represented = [
+        discovery.identity_index_keys(e["attrs"], e["name"])
+        for e in entries
+        if discovery.identity_index_keys(e["attrs"], e["name"])
+        and e["group"].casefold()
         not in {"backup", "backups", "review", "not playing", "test", "adult", *obsolete_groups}
-    }
+    ]
     new_primary_ids = set()
     for entry in new_entries:
         group_key = entry["group"].casefold()
@@ -1114,7 +1117,8 @@ def final_mode(playlist, report, baseline, mode):
             errors.append(f"New International discovery row remains in obsolete queue: {entry['name']}")
             continue
         if group_key in {"backup", "backups"}:
-            if not key or key not in represented:
+            backup_keys = discovery.identity_index_keys(entry["attrs"], entry["name"])
+            if not backup_keys or not any(backup_keys & primary_keys for primary_keys in represented):
                 errors.append(f"New Backup row has no represented primary identity: {entry['name']}")
             continue
         if group_key not in primary_groups:
