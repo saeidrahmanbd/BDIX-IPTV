@@ -167,11 +167,11 @@ class NeverReviewAndSurvivalTests(unittest.TestCase):
 
     HEADER = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["Bangladesh","New Channels","New Backups","Review","Backup"]\n'
 
-    def test_inconclusive_new_channel_is_retained_in_new_channels_not_review(self):
+    def test_inconclusive_new_channel_is_excluded_from_discovery_queue(self):
         row = ('#EXTINF:-1 tvg-id="Fresh.bd" tvg-name="Fresh TV" tvg-country="BD" '
                'group-title="New Channels",Fresh TV\nhttps://example.org/fresh.m3u8\n')
         output, _ = self._probe(self.HEADER + row, self.HEADER, ("unknown", "HTTP 403"))
-        self.assertIn('group-title="New Channels",Fresh TV', output)
+        self.assertNotIn("Fresh TV", output)
         self.assertNotIn('group-title="Review"', output)
 
     def test_definitively_dead_candidate_is_removed_and_never_reaches_review(self):
