@@ -2801,6 +2801,846 @@ https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
 #EXTINF:-1 tvg-id="B4UKadak.in@SD" tvg-name="B4U Kadak" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-kadak.png" channel-id="B4UKadak.in@SD" tvg-country="IN" tvg-language="hin" group-title="Backup",B4U Kadak
 https://cdn.pishow.tv/ott/live/227/master.m3u8
+#EXTINF:-1 tvg-country="BD" tvg-name="77.Discovery Kids" x-discovery-source-country="BD" group-title="New Channels",77.Discovery Kids
+https://itvorigin.multitvsolution.com/idvo/discoverykidshindi.m3u8
+#EXTINF:-1 tvg-country="BD" tvg-name="ANN News" x-discovery-source-country="BD" group-title="New Channels",ANN News
+https://5dd3981940faa.streamlock.net/annnewsbox/annnewsbox/playlist.m3u8
+#EXTINF:-1 tvg-id="31" tvg-name="ARY News" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",ARY News
+https://owrcovcrpy.gpcdn.net/bpk-tv/1724/output/index.m3u8
+#EXTINF:-1 tvg-id="btv.bd" tvg-country="BD" tvg-name="BTV HD" x-discovery-source-country="BD" group-title="New Channels",BTV HD
+http://85.11.189.178:8080/bTV/index.m3u8
+#EXTINF:-1 tvg-id="BTVWorld.bd@SD" tvg-country="BD" tvg-name="BTV World (1080p)" x-discovery-source-country="BD" group-title="New Channels",BTV World (1080p)
+https://www.btvlive.gov.bd/streams/ef8b8bbc-98b7-4ba7-a49d-a0adaf259d35/ES/d96eb7f4-83c2-4472-9597-3568390a8ebf/d96eb7f4-83c2-4472-9597-3568390a8ebf_3_playlist.m3u8
+#EXTINF:-1 tvg-id="46" tvg-name="BuddyStar HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",BuddyStar HD
+https://nomawnoijl.gpcdn.net/akash/buddystar/playlist.m3u8
+#EXTINF:-1 tvg-id="28" tvg-name="Cineedge HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Cineedge HD
+https://nomawnoijl.gpcdn.net/akash/cineedge/playlist.m3u8
+#EXTINF:-1 tvg-id="34" tvg-name="Crazy Ex" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Crazy Ex
+https://nomawnoijl.gpcdn.net/akash/crazy_ex/playlist.m3u8
+#EXTINF:-1 tvg-id="48" tvg-name="Crimes" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Crimes
+https://nomawnoijl.gpcdn.net/akash/crimes/playlist.m3u8
+#EXTINF:-1 tvg-id="42" tvg-name="Delicious" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Delicious
+https://nomawnoijl.gpcdn.net/akash/delicious/playlist.m3u8
+#EXTINF:-1 tvg-id="6" tvg-name="Ekattor HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Ekattor HD
+https://owrcovcrpy.gpcdn.net/bpk-tv/1705/output/index.m3u8
+#EXTINF:-1 tvg-id="53" tvg-name="Fighters" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Fighters
+https://nomawnoijl.gpcdn.net/akash/fighter/playlist.m3u8
+#EXTINF:-1 tvg-id="40" tvg-name="Flash Guys HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Flash Guys HD
+https://nomawnoijl.gpcdn.net/akash/flashguys/playlist.m3u8
+#EXTINF:-1 tvg-id="47" tvg-name="Funny Junior HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Funny Junior HD
+https://nomawnoijl.gpcdn.net/akash/funnyjunior/playlist.m3u8
+#EXTINF:-1 tvg-id="50" tvg-name="Intelligence" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Intelligence
+https://nomawnoijl.gpcdn.net/akash/intelligence/playlist.m3u8
+#EXTINF:-1 tvg-id="45" tvg-name="Joy" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Joy
+https://nomawnoijl.gpcdn.net/akash/joy/playlist.m3u8
+#EXTINF:-1 tvg-id="56" tvg-name="Kids Stars" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Kids Stars
+https://nomawnoijl.gpcdn.net/akash/kidsstars/playlist.m3u8
+#EXTINF:-1 tvg-id="55" tvg-name="Lucky Family" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Lucky Family
+https://nomawnoijl.gpcdn.net/akash/luckyfamily/playlist.m3u8
+#EXTINF:-1 tvg-id="43" tvg-name="Luxell HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Luxell HD
+https://nomawnoijl.gpcdn.net/akash/luxell/playlist.m3u8
+#EXTINF:-1 tvg-id="44" tvg-name="Nikki" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Nikki
+https://nomawnoijl.gpcdn.net/akash/nikky/playlist.m3u8
+#EXTINF:-1 tvg-id="27" tvg-name="Originals" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Originals
+https://nomawnoijl.gpcdn.net/akash/originals/playlist.m3u8
+#EXTINF:-1 tvg-id="41" tvg-name="Party Universe" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Party Universe
+https://nomawnoijl.gpcdn.net/akash/partyuniverse/playlist.m3u8
+#EXTINF:-1 tvg-id="RupashiBanglaTV.bd@SD" tvg-country="BD" tvg-name="Rupashi Bangla TV (720p)" x-discovery-source-country="BD" group-title="New Channels",Rupashi Bangla TV (720p)
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="38" tvg-name="Screem" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Screem
+https://nomawnoijl.gpcdn.net/akash/screem/playlist.m3u8
+#EXTINF:-1 tvg-id="39" tvg-name="Sports Legends" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Sports Legends
+https://nomawnoijl.gpcdn.net/akash/sportslegends/playlist.m3u8
+#EXTINF:-1 tvg-id="51" tvg-name="Sports Range" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Sports Range
+https://nomawnoijl.gpcdn.net/akash/sportrange/playlist.m3u8
+#EXTINF:-1 tvg-id="StarNews.bd@SD" tvg-country="BD" tvg-name="Star News (1080p)" x-discovery-source-country="BD" group-title="New Channels",Star News (1080p)
+http://103.135.253.32:8080/Star-News/index.m3u8
+#EXTINF:-1 tvg-id="33" tvg-name="Superrix HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Superrix HD
+https://nomawnoijl.gpcdn.net/akash/superrix/playlist.m3u8
+#EXTINF:-1 tvg-id="52" tvg-name="Thunder" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Thunder
+https://nomawnoijl.gpcdn.net/akash/thunder/playlist.m3u8
+#EXTINF:-1 tvg-id="49" tvg-name="True Stories" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",True Stories
+https://nomawnoijl.gpcdn.net/akash/truestories/playlist.m3u8
+#EXTINF:-1 tvg-id="30" tvg-name="Uniques HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Channels",Uniques HD
+https://nomawnoijl.gpcdn.net/akash/uniques/playlist.m3u8
+#EXTINF:-1 tvg-id="7XMusic.in@SD" tvg-country="IN" tvg-name="7X Music (576p)" x-discovery-source-country="IN" group-title="New Channels",7X Music (576p)
+http://51.75.127.199:3141/7xmusic/index.m3u8
+#EXTINF:-1 tvg-id="AajEntertainment.pk@SD" tvg-country="PK" tvg-name="Aaj Entertainment (1080p)" x-discovery-source-country="PK" group-title="New Channels",Aaj Entertainment (1080p)
+https://ml-pull-dvc-myco.io:2096/AAJ_ENTERTAINMENT/index.m3u8
+#EXTINF:-1 tvg-id="AbzyDhakad.in@SD" tvg-country="IN" tvg-name="Abzy Dhakad (480p)" x-discovery-source-country="IN" group-title="New Channels",Abzy Dhakad (480p)
+https://d2lk5u59tns74c.cloudfront.net/out/v1/4fe6ab07a13543d6bdb2ec63b3e2df44/index.m3u8
+#EXTINF:-1 tvg-id="ARYMusik.pk@SD" tvg-country="PK" tvg-name="ARY Musik (1080p)" x-discovery-source-country="PK" group-title="New Channels",ARY Musik (1080p)
+#EXTVLCOPT:http-referrer=https://live.arydigital.tv/
+https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8
+#EXTINF:-1 tvg-id="BflixMovies.in@SD" tvg-country="IN" tvg-name="Bflix Movies (576p)" x-discovery-source-country="IN" group-title="New Channels",Bflix Movies (576p)
+http://103.151.60.162:2122/play/a01e/index.m3u8?hls
+#EXTINF:-1 tvg-id="BoxCinema.in@SD" tvg-country="IN" tvg-name="Box Cinema (1080p)" x-discovery-source-country="IN" group-title="New Channels",Box Cinema (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+https://d3s7x6kmqcnb6b.cloudfront.net/d/distro001a/QK2TKFREGRYXDI8IJGHW/hls3/now,-1m/m.m3u8?ads.vf=l_Bw4LbbQO8
+#EXTINF:-1 tvg-id="BrioTV.in@SD" tvg-country="IN" tvg-name="Brio TV (576p)" x-discovery-source-country="IN" group-title="New Channels",Brio TV (576p)
+https://mumt02.tangotv.in/BRIOTV/index.m3u8
+#EXTINF:-1 tvg-id="BSFilm.pk@SD" tvg-country="PK" tvg-name="BS Film (576p)" x-discovery-source-country="PK" group-title="New Channels",BS Film (576p)
+https://lbgo.bozztv.com/ssh101/ssh101/bsfilm/playlist.m3u8
+#EXTINF:-1 tvg-id="CCNET.in@SD" tvg-country="IN" tvg-name="CC NET (1080p)" x-discovery-source-country="IN" group-title="New Channels",CC NET (1080p)
+https://live.skystream.in/live/ccnet7082/index.m3u8
+#EXTINF:-1 tvg-id="CineJomjomat.in@SD" tvg-country="IN" tvg-name="Cine Jomjomat (1080p)" x-discovery-source-country="IN" group-title="New Channels",Cine Jomjomat (1080p)
+https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8
+#EXTINF:-1 tvg-id="ColorsGujaratiCinema.in@SD" tvg-country="IN" tvg-name="Colors Gujarati Cinema (360p)" x-discovery-source-country="IN" group-title="New Channels",Colors Gujarati Cinema (360p)
+http://103.72.101.252:8080/live/1324.m3u8
+#EXTINF:-1 tvg-id="ColorsKannadaCinema.in@SD" tvg-country="IN" tvg-name="Colors Kannada Cinema (576p)" x-discovery-source-country="IN" group-title="New Channels",Colors Kannada Cinema (576p)
+http://103.72.101.252:8080/live/1632.m3u8
+#EXTINF:-1 tvg-id="DisneyInternationalHD.in" tvg-country="IN" tvg-name="Disney International HD" x-discovery-source-country="IN" group-title="New Channels",Disney International HD
+http://58.147.140.106:8000/play/a0bi/index.m3u8
+#EXTINF:-1 tvg-id="EETTV.in@SD" tvg-country="IN" tvg-name="EET TV (1080p) [Not 24/7]" x-discovery-source-country="IN" group-title="New Channels",EET TV (1080p) [Not 24/7]
+https://live.streamjo.com/eetlive/eettv.m3u8
+#EXTINF:-1 tvg-id="Enterr10Rangeela.in@SD" tvg-country="IN" tvg-name="Enterr 10 Rangeela (1080p)" x-discovery-source-country="IN" group-title="New Channels",Enterr 10 Rangeela (1080p)
+http://103.185.24.134:3001/SUN-BANGLA-HD/index.m3u8
+#EXTINF:-1 tvg-id="EpicParivar.in@SD" tvg-country="IN" tvg-name="Epic Parivar (576p)" x-discovery-source-country="IN" group-title="New Channels",Epic Parivar (576p)
+http://103.151.60.162:2122/play/a01p/index.m3u8?hls
+#EXTINF:-1 tvg-id="ExpressEntertainment.pk@SD" tvg-country="PK" tvg-name="Express Entertainment (1080p)" x-discovery-source-country="PK" group-title="New Channels",Express Entertainment (1080p)
+https://ml-pull-dvc-myco.io:2096/EXPRESS_ENTERTAINMENT/index.m3u8
+#EXTINF:-1 tvg-id="FilamchiBhojpuri.in@SD" tvg-country="IN" tvg-name="Filamchi Bhojpuri (1080p)" x-discovery-source-country="IN" group-title="New Channels",Filamchi Bhojpuri (1080p)
+https://epiconvh.akamaized.net/live/filamchi/master.m3u8
+#EXTINF:-1 tvg-id="Filmax.pk@SD" tvg-country="PK" tvg-name="Filmax (576p)" x-discovery-source-country="PK" group-title="New Channels",Filmax (576p)
+https://s3.ideationtec.live/Filmax/Filmax.m3u8
+#EXTINF:-1 tvg-id="Filmazia.pk@SD" tvg-country="PK" tvg-name="Filmazia (576p)" x-discovery-source-country="PK" group-title="New Channels",Filmazia (576p)
+http://103.250.28.74:8000/play/a02k/index.m3u8
+#EXTINF:-1 tvg-id="Andflix.in@HD" tvg-country="IN" tvg-name="&flix HD (1080p)" x-discovery-source-country="IN" group-title="New Channels",&flix HD (1080p)
+http://103.72.101.252:8080/live/1322.m3u8
+#EXTINF:-1 tvg-id="FlowersTV.in@SD" tvg-country="IN" tvg-name="Flowers TV (576p)" x-discovery-source-country="IN" group-title="New Channels",Flowers TV (576p)
+http://103.72.101.252:8080/live/634.m3u8
+#EXTINF:-1 tvg-id="GeoKahani.pk@SD" tvg-country="PK" tvg-name="Geo Kahani (576p)" x-discovery-source-country="PK" group-title="New Channels",Geo Kahani (576p)
+http://116.90.120.151:8000/play/a023/index.m3u8
+#EXTINF:-1 tvg-id="HareKrsnaMusic.in@SD" tvg-country="IN" tvg-name="Hare Krsna Music (1080p)" x-discovery-source-country="IN" group-title="New Channels",Hare Krsna Music (1080p)
+https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8
+#EXTINF:-1 tvg-id="JanapriyamTV.in@SD" tvg-country="IN" tvg-name="Janapriyam TV (480p)" x-discovery-source-country="IN" group-title="New Channels",Janapriyam TV (480p)
+http://103.72.101.252:8080/live/1455.m3u8
+#EXTINF:-1 tvg-id="JayaMax.in@SD" tvg-country="IN" tvg-name="Jaya Max (576p)" x-discovery-source-country="IN" group-title="New Channels",Jaya Max (576p)
+http://103.72.101.252:8080/live/420.m3u8
+#EXTINF:-1 tvg-id="JayaTV.in@HD" tvg-country="IN" tvg-name="Jaya TV (1080p)" x-discovery-source-country="IN" group-title="New Channels",Jaya TV (1080p)
+http://103.72.101.252:8080/live/419.m3u8
+#EXTINF:-1 tvg-id="JMovie.in@SD" tvg-country="IN" tvg-name="J Movie (576p)" x-discovery-source-country="IN" group-title="New Channels",J Movie (576p)
+http://103.72.101.252:8080/live/417.m3u8
+#EXTINF:-1 tvg-id="MangoMobileTV.in@HD" tvg-country="IN" tvg-name="Mango Mobile TV (1080p)" x-discovery-source-country="IN" group-title="New Channels",Mango Mobile TV (1080p)
+https://amg01911-mangotv-amg01911c1-xiaomi-in-1270.playouts.now.amagi.tv/playlist/amg01911-mangomassmedia-mangotv-xiaomiin/playlist.m3u8
+#EXTINF:-1 tvg-id="MaxMovies.in@HD" tvg-country="IN" tvg-name="Max Movies (1080p)" x-discovery-source-country="IN" group-title="New Channels",Max Movies (1080p)
+https://live.maxtn.in/maxmovies/maxmovies/index.m3u8
+#EXTINF:-1 tvg-id="MaxMusic.in@HD" tvg-country="IN" tvg-name="Max Music (1080p)" x-discovery-source-country="IN" group-title="New Channels",Max Music (1080p)
+https://live.maxtn.in/maxmusic/maxmusic/index.m3u8
+#EXTINF:-1 tvg-id="MNX.in@HD" tvg-country="IN" tvg-name="MNX HD (1080p)" x-discovery-source-country="IN" group-title="New Channels",MNX HD (1080p)
+http://149.71.34.166:8000/play/a05u/index.m3u8
+#EXTINF:-1 tvg-id="MoviesNowPlus.in@HD" tvg-country="IN" tvg-name="Movies Now + (1080p)" x-discovery-source-country="IN" group-title="New Channels",Movies Now + (1080p)
+http://103.135.253.32:8080/MN-PLUS/index.m3u8
+#EXTINF:-1 tvg-id="NakshatraDigitalTV.in@SD" tvg-country="IN" tvg-name="Nakshatra Digital TV (576p)" x-discovery-source-country="IN" group-title="New Channels",Nakshatra Digital TV (576p)
+http://51.75.127.199:3141/nakshatradigitaltv/index.m3u8
+#EXTINF:-1 tvg-country="IN" tvg-name="Nepal 1 (396p)" x-discovery-source-country="IN" group-title="New Channels",Nepal 1 (396p)
+https://d1msejlow1t3l4.cloudfront.net/fta/nepal1/chunks.m3u8
+#EXTINF:-1 tvg-id="NijamTV.in" tvg-name="Nijam TV KB" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",Nijam TV KB
+https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8
+#EXTINF:-1 tvg-id="NVision.in@SD" tvg-country="IN" tvg-name="N Vision (1080p)" x-discovery-source-country="IN" group-title="New Channels",N Vision (1080p)
+https://ipcloud.live/nvision/nvisionhd/index.m3u8
+#EXTINF:-1 tvg-id="OneTV.in" tvg-country="IN" tvg-name="One TV (720p)" x-discovery-source-country="IN" group-title="New Channels",One TV (720p)
+http://137.59.86.218:1935/live/onetv/playlist.m3u8
+#EXTINF:-1 tvg-id="Pashto1.pk@SD" tvg-country="PK" tvg-name="Pashto 1 (1080p)" x-discovery-source-country="PK" group-title="New Channels",Pashto 1 (1080p)
+http://103.250.28.74:8000/play/a00t/index.m3u8
+#EXTINF:-1 tvg-id="PeriyarVision.in@SD" tvg-country="IN" tvg-name="Periyar Vision (1080p)" x-discovery-source-country="IN" group-title="New Channels",Periyar Vision (1080p)
+https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
+#EXTINF:-1 tvg-id="Andpictures.in@HD" tvg-country="IN" tvg-name="&pictures HD (1080p)" x-discovery-source-country="IN" group-title="New Channels",&pictures HD (1080p)
+http://103.135.253.32:8080/PICTURE-HD/index.m3u8
+#EXTINF:-1 tvg-id="PlayEntertainment.pk@SD" tvg-country="PK" tvg-name="Play Entertainment (576p)" x-discovery-source-country="PK" group-title="New Channels",Play Entertainment (576p)
+http://103.250.28.74:8000/play/a050/index.m3u8
+#EXTINF:-1 tvg-id="PowranMedia.in@SD" tvg-country="IN" tvg-name="Powran Media (720p) [Not 24/7]" x-discovery-source-country="IN" group-title="New Channels",Powran Media (720p) [Not 24/7]
+https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
+#EXTINF:-1 tvg-id="PravahPicture.in@HD" tvg-country="IN" tvg-name="Pravah Picture HD (1080p)" x-discovery-source-country="IN" group-title="New Channels",Pravah Picture HD (1080p)
+http://149.71.34.166:8000/play/a06f/index.m3u8
+#EXTINF:-1 tvg-id="AndpriveHD.in@SD" tvg-country="IN" tvg-name="&prive HD (1080p)" x-discovery-source-country="IN" group-title="New Channels",&prive HD (1080p)
+#EXTVLCOPT:http-referrer=https://onezoo.net
+https://playyonogames.in/z5/stream.m3u8?id=0-9-9z5543514
+#EXTINF:-1 tvg-id="RomedyNow.in@SD" tvg-country="IN" tvg-name="Romedy Now (576p)" x-discovery-source-country="IN" group-title="New Channels",Romedy Now (576p)
+http://103.157.248.140:8000/play/a015/index.m3u8
+#EXTINF:-1 tvg-id="RSBharat.in@SD" tvg-country="IN" tvg-name="RS Bharat (576p)" x-discovery-source-country="IN" group-title="New Channels",RS Bharat (576p)
+http://51.75.127.199:3141/rsbharat/index.m3u8
+#EXTINF:-1 tvg-id="SABTV.pk@SD" tvg-country="PK" tvg-name="SAB TV (1080p)" x-discovery-source-country="PK" group-title="New Channels",SAB TV (1080p)
+https://ml-pull-dvc-myco.io:2096/SAB_ENTERTAINMENT/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="ShemarooFilmiGaane.in" tvg-country="IN" tvg-name="Shemaroo Filmi Gaane ᶠᴴᴰ" x-discovery-source-country="IN" group-title="New Channels",Shemaroo Filmi Gaane ᶠᴴᴰ
+https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8
+#EXTINF:-1 tvg-id="SidharthGold.in@SD" tvg-country="IN" tvg-name="Sidharth Gold (576p)" x-discovery-source-country="IN" group-title="New Channels",Sidharth Gold (576p)
+http://51.75.127.199:3141/sidharthgold/index.m3u8
+#EXTINF:-1 tvg-id="SidharthTV.in@SD" tvg-country="IN" tvg-name="Sidharth TV (576p)" x-discovery-source-country="IN" group-title="New Channels",Sidharth TV (576p)
+http://51.75.127.199:3141/sidharthtv/index.m3u8
+#EXTINF:-1 tvg-id="SonyEntertainmentTelevision.in@SD" tvg-country="IN" tvg-name="Sony Entertainment Television (576p)" x-discovery-source-country="IN" group-title="New Channels",Sony Entertainment Television (576p)
+http://103.151.60.162:2122/play/a015/index.m3u8?hls
+#EXTINF:-1 tvg-id="SonyMax1.in@SD" tvg-country="IN" tvg-name="Sony Max 1 (720p)" x-discovery-source-country="IN" group-title="New Channels",Sony Max 1 (720p)
+http://103.159.180.34:5001/live/3418.m3u8
+#EXTINF:-1 tvg-id="StarGold2.in@HD" tvg-country="IN" tvg-name="Star Gold 2 HD (1080p)" x-discovery-source-country="IN" group-title="New Channels",Star Gold 2 HD (1080p)
+http://103.151.60.162:2122/play/a01v/index.m3u8?hls
+#EXTINF:-1 tvg-id="StarGoldRomance.in@SD" tvg-country="IN" tvg-name="Star Gold Romance (576p)" x-discovery-source-country="IN" group-title="New Channels",Star Gold Romance (576p)
+http://66.102.126.10:8000/play/a00r/index.m3u8
+#EXTINF:-1 tvg-id="StarGoldThrills.in@SD" tvg-country="IN" tvg-name="Star Gold Thrills (576p)" x-discovery-source-country="IN" group-title="New Channels",Star Gold Thrills (576p)
+#EXTVLCOPT:http-referrer=http://www.jiotv.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://103.157.248.140:8000/play/a00b/index.m3u8
+#EXTINF:-1 tvg-id="StarKiran.in@SD" tvg-country="IN" tvg-name="Star Kiran (576p)" x-discovery-source-country="IN" group-title="New Channels",Star Kiran (576p)
+http://103.151.60.162:2122/play/a032/index.m3u8?hls
+#EXTINF:-1 tvg-id="StarMaaGold.in@SD" tvg-country="IN" tvg-name="Star Maa Gold (576p)" x-discovery-source-country="IN" group-title="New Channels",Star Maa Gold (576p)
+http://103.121.6.5:8000/play/a063/index.m3u8
+#EXTINF:-1 tvg-id="StarMaaMusic.in@SD" tvg-country="IN" tvg-name="Star Maa Music (576p)" x-discovery-source-country="IN" group-title="New Channels",Star Maa Music (576p)
+http://51.75.127.199:3141/starmaamusic/index.m3u8
+#EXTINF:-1 tvg-id="StarSuvarna.in@SD" tvg-country="IN" tvg-name="Star Suvarna (576p)" x-discovery-source-country="IN" group-title="New Channels",Star Suvarna (576p)
+http://51.75.127.199:3141/starsuvarna/index.m3u8
+#EXTINF:-1 tvg-id="StarSuvarnaPlus.in@SD" tvg-country="IN" tvg-name="Star Suvarna Plus (576p)" x-discovery-source-country="IN" group-title="New Channels",Star Suvarna Plus (576p)
+http://51.75.127.199:3141/starsuvarnaplus/index.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="Steelbird Music" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",Steelbird Music
+http://cdn25.live247stream.com/steelbirdmusic/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="SunTV.in@HD" tvg-country="IN" tvg-name="Sun TV HD (1080p)" x-discovery-source-country="IN" group-title="New Channels",Sun TV HD (1080p)
+http://103.151.60.162:2122/play/a02a/index.m3u8?hls
+#EXTINF:-1 tvg-id="SuryaTV.in@SD" tvg-country="IN" tvg-name="Surya TV (1080p)" x-discovery-source-country="IN" group-title="New Channels",Surya TV (1080p)
+https://livestream10.sunnxt.com/DolbyVision/SuryaTV_HDR/SuryaTV_HDR_Endpoints/SuryaTV-HDR10-IN-index.m3u8
+#EXTINF:-1 tvg-id="Thanima.in@SD" tvg-country="IN" tvg-name="Thanima (1080p)" x-discovery-source-country="IN" group-title="New Channels",Thanima (1080p)
+https://live.skystream.in/live/thanimatvtvm/index.m3u8
+#EXTINF:-1 tvg-id="VijayTakkar.in@SD" tvg-country="IN" tvg-name="Vijay Takkar (576p)" x-discovery-source-country="IN" group-title="New Channels",Vijay Takkar (576p)
+https://live.dinesh29.com.np/stream/jiotvplus/vijaytakkar/master.m3u8
+#EXTINF:-1 tvg-id="AndxplorHD.in@HD" tvg-country="IN" tvg-name="&xplor HD (1080p)" x-discovery-source-country="IN" group-title="New Channels",&xplor HD (1080p)
+http://149.71.34.166:8000/play/a001/index.m3u8
+#EXTINF:-1 tvg-id="YETMax.in@HD" tvg-country="IN" tvg-name="YET Max (720p)" x-discovery-source-country="IN" group-title="New Channels",YET Max (720p)
+https://live.yettelevision.com:5443/LiveApp/streams/yettv2.m3u8
+#EXTINF:-1 tvg-id="YETTV.in@HD" tvg-country="IN" tvg-name="YET TV (720p)" x-discovery-source-country="IN" group-title="New Channels",YET TV (720p)
+https://live.yettelevision.com:5443/LiveApp/streams/yettv.m3u8
+#EXTINF:-1 tvg-id="ZeeBanglaSonar.in@SD" tvg-country="IN" tvg-name="Zee Bangla Sonar (576p)" x-discovery-source-country="IN" group-title="New Channels",Zee Bangla Sonar (576p)
+http://103.135.253.32:8080/ZEE-BANGLA-CINEMA/index.m3u8
+#EXTINF:-1 tvg-id="ZeeBollymovies.in@SD" tvg-country="IN" tvg-name="Zee Bollymovies (1080p) [Geo-blocked]" x-discovery-source-country="IN" group-title="New Channels",Zee Bollymovies (1080p) [Geo-blocked]
+https://amg17931-zee-amg17931c8-samsung-th-6526.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ZeeBollywood.in@SD" tvg-country="IN" tvg-name="Zee Bollywood (576p)" x-discovery-source-country="IN" group-title="New Channels",Zee Bollywood (576p)
+http://149.71.34.166:8000/play/a01q/index.m3u8
+#EXTINF:-1 tvg-id="ZeeCineClassic.in" tvg-country="IN" tvg-name="Zee Cine Classic ᶠᴴᴰ" x-discovery-source-country="IN" group-title="New Channels",Zee Cine Classic ᶠᴴᴰ
+https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-id="ZeeCinemalu.in@SD" tvg-country="IN" tvg-name="Zee Cinemalu (576p)" x-discovery-source-country="IN" group-title="New Channels",Zee Cinemalu (576p)
+http://103.72.101.252:8080/live/413.m3u8
+#EXTINF:-1 tvg-id="ZeeComedyNation.in" tvg-country="IN" tvg-name="Zee Comedy Nation ᶠᴴᴰ" x-discovery-source-country="IN" group-title="New Channels",Zee Comedy Nation ᶠᴴᴰ
+https://amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c5-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-id="ZeeDilSe.in@HD" tvg-country="IN" tvg-name="Zee Dil Se (1080p)" x-discovery-source-country="IN" group-title="New Channels",Zee Dil Se (1080p)
+https://amg00862-amg00862c6-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c6-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-id="ZeeHorrorNights.in@HD" tvg-country="IN" tvg-name="Zee Horror Nights (1080p)" x-discovery-source-country="IN" group-title="New Channels",Zee Horror Nights (1080p)
+https://amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c7-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-id="ZeeKeralam.in@HD" tvg-country="IN" tvg-name="Zee Keralam HD (1080p)" x-discovery-source-country="IN" group-title="New Channels",Zee Keralam HD (1080p)
+http://51.75.127.199:3141/zeekeralamhd/index.m3u8
+#EXTINF:-1 tvg-id="ZeePower.in@HD" tvg-country="IN" tvg-name="Zee Power HD (1080p)" x-discovery-source-country="IN" group-title="New Channels",Zee Power HD (1080p)
+http://116.90.120.149:8000/play/a11p/index.m3u8
+#EXTINF:-1 tvg-id="ZeePunjabi.in@SD" tvg-country="IN" tvg-name="Zee Punjabi (576p)" x-discovery-source-country="IN" group-title="New Channels",Zee Punjabi (576p)
+http://51.75.127.199:3141/zeepunjabi/index.m3u8
+#EXTINF:-1 tvg-id="ZeeSarthak.in@SD" tvg-country="IN" tvg-name="Zee Sarthak (576p)" x-discovery-source-country="IN" group-title="New Channels",Zee Sarthak (576p)
+http://103.72.101.252:8080/live/722.m3u8
+#EXTINF:-1 tvg-id="ZeeSouthFlix.in@HD" tvg-country="IN" tvg-name="Zee South Flix (1080p)" x-discovery-source-country="IN" group-title="New Channels",Zee South Flix (1080p)
+https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8
+#EXTINF:-1 tvg-id="ZeeTalkies.in@HD" tvg-country="IN" tvg-name="Zee Talkies HD (1080p)" x-discovery-source-country="IN" group-title="New Channels",Zee Talkies HD (1080p)
+http://103.72.101.252:8080/live/1358.m3u8
+#EXTINF:-1 tvg-id="ZeeYuva.in@SD" tvg-country="IN" tvg-name="Zee Yuva (576p)" x-discovery-source-country="IN" group-title="New Channels",Zee Yuva (576p)
+http://103.72.101.252:8080/live/414.m3u8
+#EXTINF:-1 tvg-id="AbzyMovies.in@SD" tvg-country="IN" tvg-name="Abzy Movies (480p)" x-discovery-source-country="IN" group-title="New Channels",Abzy Movies (480p)
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/db8d4eca72d64748a00d0631debf542d/index.m3u8
+#EXTINF:-1 tvg-country="IN" tvg-name="Colors Bangla Cinema" x-discovery-source-country="IN" group-title="New Channels",Colors Bangla Cinema
+https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8
+#EXTINF:-1 tvg-id="MoviesNow.in@HD" tvg-country="IN" tvg-name="Movies Now HD (576p)" x-discovery-source-country="IN" group-title="New Channels",Movies Now HD (576p)
+http://27.124.71.27/Movies_Now/index.m3u8
+#EXTINF:-1 tvg-id="ZeeBiskope.in@SD" tvg-country="IN" tvg-name="Zee Biskope (576p)" x-discovery-source-country="IN" group-title="New Channels",Zee Biskope (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+http://103.175.73.12:8080/live/347/master.m3u8
+#EXTINF:-1 tvg-id="ZeeTamil.in@HD" tvg-country="IN" tvg-name="Zee Tamil HD (720p)" x-discovery-source-country="IN" group-title="New Channels",Zee Tamil HD (720p)
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ZeeTelugu.in@HD" tvg-country="IN" tvg-name="Zee Telugu HD (720p)" x-discovery-source-country="IN" group-title="New Channels",Zee Telugu HD (720p)
+https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ZEETELUGUHD.m3u8
+#EXTINF:-1 tvg-id="AbzyMovies.in@SD" tvg-country="IN" tvg-name="Abzy Movies (504p)" x-discovery-source-country="IN" group-title="New Backups",Abzy Movies (504p)
+http://57.129.53.130:21001/ABZY_Movies/master.m3u8
+#EXTINF:-1 tvg-id="ColorsBanglaCinema.in@SD" tvg-country="IN" tvg-name="Colors Bangla Cinema (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Bangla Cinema (576p)
+http://103.135.253.32:8080/COLORS-BANGLA-CINEMA/index.m3u8
+#EXTINF:-1 tvg-id="MoviesNow.in@HD" tvg-country="IN" tvg-name="Movies Now HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Movies Now HD (1080p)
+http://103.135.253.32:8080/MOVIES-NOW/index.m3u8
+#EXTINF:-1 tvg-id="ZeeBiskope.in@SD" tvg-country="IN" tvg-name="Zee Biskope (576p)" x-discovery-source-country="IN" group-title="New Backups",Zee Biskope (576p)
+http://103.154.3.101:5001/live/559.m3u8
+#EXTINF:-1 tvg-id="ZeeTamil.in@HD" tvg-country="IN" tvg-name="Zee Tamil HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee Tamil HD (1080p)
+https://d2o8pibksxtln6.cloudfront.net/live/media/Zee_Tamil_HD/hls/Zee_Tamil_HD.m3u8
+#EXTINF:-1 tvg-id="ZeeTelugu.in@HD" tvg-country="IN" tvg-name="Zee Telugu HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee Telugu HD (1080p)
+http://51.75.127.199:3141/zeeteluguhd/index.m3u8
+#EXTINF:-1 tvg-id="12" tvg-name="Al Jazeera" tvg-country="BD" x-discovery-source-country="BD" group-title="New Backups",Al Jazeera
+https://owrcovcrpy.gpcdn.net/bpk-tv/1721/output/index.m3u8
+#EXTINF:-1 tvg-country="BD" tvg-name="Amar Bangla" x-discovery-source-country="BD" group-title="New Backups",Amar Bangla
+http://103.172.152.218:8086/0.ts
+#EXTINF:-1 tvg-id="AnandaTV.bd@SD" tvg-country="BD" tvg-name="Ananda TV (480p)" x-discovery-source-country="BD" group-title="New Backups",Ananda TV (480p)
+http://103.99.249.139/anandatv/index.m3u8
+#EXTINF:-1 tvg-id="AsianTV.bd" tvg-country="BD" tvg-name="Asian TV (720p)" x-discovery-source-country="BD" group-title="New Backups",Asian TV (720p)
+https://mtlivestream.site/asian/ytlive/index.m3u8
+#EXTINF:-1 tvg-id="ATNBangla.bd@SD" tvg-country="BD" tvg-name="ATN Bangla (720p)" x-discovery-source-country="BD" group-title="New Backups",ATN Bangla (720p)
+http://tvsen5.aynascope.net/atnbangla/index.m3u8
+#EXTINF:-1 tvg-id="14" tvg-name="BTV" tvg-country="BD" x-discovery-source-country="BD" group-title="New Backups",BTV
+https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/index.m3u8
+#EXTINF:-1 tvg-id="BTVNational.bd@SD" tvg-country="BD" tvg-name="BTV National (1080p)" x-discovery-source-country="BD" group-title="New Backups",BTV National (1080p)
+https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/1709.m3u8
+#EXTINF:-1 tvg-id="Channel9.bd@SD" tvg-country="BD" tvg-name="Channel 9 (1080p)" x-discovery-source-country="BD" group-title="New Backups",Channel 9 (1080p)
+https://owrcovcrpy.gpcdn.net/bpk-tv/1729/output/index.m3u8
+#EXTINF:-1 tvg-id="ChannelI.bd@SD" tvg-country="BD" tvg-name="Channel I (1080p)" x-discovery-source-country="BD" group-title="New Backups",Channel I (1080p)
+https://owrcovcrpy.gpcdn.net/bpk-tv/1723/output/index.m3u8
+#EXTINF:-1 tvg-id="DBCNews.bd@SD" tvg-country="BD" tvg-name="DBC News (480p)" x-discovery-source-country="BD" group-title="New Backups",DBC News (480p)
+http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8
+#EXTINF:-1 tvg-id="DBCNews.bd@SD" tvg-country="BD" tvg-name="DBC News (1080p)" x-discovery-source-country="BD" group-title="New Backups",DBC News (1080p)
+https://owrcovcrpy.gpcdn.net/bpk-tv/1728/output/index.m3u8
+#EXTINF:-1 tvg-id="DeeptoTV.bd@SD" tvg-country="BD" tvg-name="Deepto TV (1080p)" x-discovery-source-country="BD" group-title="New Backups",Deepto TV (1080p)
+https://owrcovcrpy.gpcdn.net/bpk-tv/1711/output/index.m3u8
+#EXTINF:-1 tvg-id="DurontoTV.bd@SD" tvg-country="BD" tvg-name="Duronto TV (720p)" x-discovery-source-country="BD" group-title="New Backups",Duronto TV (720p)
+https://trs1.aynaott.com/duronto/index.m3u8
+#EXTINF:-1 tvg-id="DurontoTV.bd@SD" tvg-country="BD" tvg-name="Duronto TV (720p)" x-discovery-source-country="BD" group-title="New Backups",Duronto TV (720p)
+https://tvsen4.aynaott.com/durontotv/index.m3u8
+#EXTINF:-1 tvg-id="EkattorTV.bd@SD" tvg-country="BD" tvg-name="Ekattor TV (1080p)" x-discovery-source-country="BD" group-title="New Backups",Ekattor TV (1080p)
+https://owrcovcrpy.gpcdn.net/bpk-tv/1705/output/1705.m3u8
+#EXTINF:-1 tvg-id="EkhonTV.bd@SD" tvg-country="BD" tvg-name="Ekhon TV (1080p)" x-discovery-source-country="BD" group-title="New Backups",Ekhon TV (1080p)
+https://tplay.live/out/bangladesh/ekhontv.index.m3u8
+#EXTINF:-1 tvg-id="5" tvg-name="Independent TV" tvg-country="BD" x-discovery-source-country="BD" group-title="New Backups",Independent TV
+https://owrcovcrpy.gpcdn.net/bpk-tv/1704/output/index.m3u8
+#EXTINF:-1 tvg-id="3" tvg-name="Jamuna TV" tvg-country="BD" x-discovery-source-country="BD" group-title="New Backups",Jamuna TV
+https://owrcovcrpy.gpcdn.net/bpk-tv/1701/output/index.m3u8
+#EXTINF:-1 tvg-id="MaasrangaTV.bd@SD" tvg-country="BD" tvg-name="Maasranga TV (720p)" x-discovery-source-country="BD" group-title="New Backups",Maasranga TV (720p)
+http://tvsen5.aynascope.net/maasrangatv/index.m3u8
+#EXTINF:-1 tvg-id="MaasrangaTV.bd@SD" tvg-country="BD" tvg-name="Maasranga TV (1080p)" x-discovery-source-country="BD" group-title="New Backups",Maasranga TV (1080p)
+https://owrcovcrpy.gpcdn.net/bpk-tv/1722/output/index.m3u8
+#EXTINF:-1 tvg-id="MadaniChannelBangla.bd@SD" tvg-country="BD" tvg-name="Madani Channel Bangla (1080p)" x-discovery-source-country="BD" group-title="New Backups",Madani Channel Bangla (1080p)
+https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
+#EXTINF:-1 tvg-id="deshitv.bd" tvg-country="BD" tvg-name="MY TV" x-discovery-source-country="BD" group-title="New Backups",MY TV
+https://mytvbangla.com/0.m3u8
+#EXTINF:-1 tvg-country="BD" tvg-name="News 21 Bangla" x-discovery-source-country="BD" group-title="New Backups",News 21 Bangla
+http://103.190.133.68:1935/news21live/live/chunklist_w54225199.m3u8
+#EXTINF:-1 tvg-id="8" tvg-name="News 24 HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Backups",News 24 HD
+https://owrcovcrpy.gpcdn.net/bpk-tv/1708/output/index.m3u8
+#EXTINF:-1 tvg-id="NTVEurope.bd@SD" tvg-country="BD" tvg-name="NTV Europe (576p)" x-discovery-source-country="BD" group-title="New Backups",NTV Europe (576p)
+http://tvsen5.aynascope.net/ntveurope/index.m3u8
+#EXTINF:-1 tvg-id="RTV.bd@SD" tvg-country="BD" tvg-name="RTV (480p)" x-discovery-source-country="BD" group-title="New Backups",RTV (480p)
+http://tvn3.chowdhury-shaheb.com/rtv/index.m3u8
+#EXTINF:-1 tvg-id="RTV.bd@SD" tvg-country="BD" tvg-name="RTV (720p)" x-discovery-source-country="BD" group-title="New Backups",RTV (720p)
+http://tvsen5.aynascope.net/RtvHD/index.m3u8
+#EXTINF:-1 tvg-id="SangsadTV.bd@SD" tvg-country="BD" tvg-name="Sangsad TV" x-discovery-source-country="BD" group-title="New Backups",Sangsad TV
+https://owrcovcrpy.gpcdn.net/bpk-tv/1713/output/index.m3u8
+#EXTINF:-1 tvg-id="18" tvg-name="SATV HD" tvg-country="BD" x-discovery-source-country="BD" group-title="New Backups",SATV HD
+https://owrcovcrpy.gpcdn.net/bpk-tv/1720/output/index.m3u8
+#EXTINF:-1 tvg-id="SomoyNewsTV.bd@SD" tvg-country="BD" tvg-name="Somoy News TV (1080p)" x-discovery-source-country="BD" group-title="New Backups",Somoy News TV (1080p)
+https://owrcovcrpy.gpcdn.net/bpk-tv/1702/output/index.m3u8
+#EXTINF:-1 tvg-id="StarNews.bd@SD" tvg-country="BD" tvg-name="Star News (1080p)" x-discovery-source-country="BD" group-title="New Backups",Star News (1080p)
+https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8
+#EXTINF:-1 tvg-id="7XMusic.in@SD" tvg-country="IN" tvg-name="7X Music (360p)" x-discovery-source-country="IN" group-title="New Backups",7X Music (360p)
+https://cdn2.in/7xPunjabihls/live.m3u8
+#EXTINF:-1 tvg-id="9XJalwa.in" tvg-name="9x Jalwa (2)" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",9x Jalwa (2)
+http://d2q8p4pe5spbak.cloudfront.net/bpk-tv/9XJalwa/9XJalwa.isml/9XJalwa-audio_208482_und=208000-video=877600.m3u8
+#EXTINF:-1 tvg-country="IN" tvg-name="9X Jalwa HD" x-discovery-source-country="IN" group-title="New Backups",9X Jalwa HD
+https://b.jsrdn.com/strm/channels/9xjalwa/master.m3u8
+#EXTINF:-1 tvg-id="9XJalwa.in" tvg-name="9x Jalwa (1)" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",9x Jalwa (1)
+https://m-c01-j2apps.s.llnwi.net/live/0781.9XJalwa.in_480p/index.m3u8?Live-TV™
+#EXTINF:-1 tvg-id="9XJhakaas.in@SD" tvg-country="IN" tvg-name="9X Jhakaas (1080p)" x-discovery-source-country="IN" group-title="New Backups",9X Jhakaas (1080p)
+https://9xjio.wiseplayout.com/9X_Jhakaas/master.m3u8
+#EXTINF:-1 tvg-id="9XJhakaas.in@SD" tvg-country="IN" tvg-name="9X Jhakaas (1080p)" x-discovery-source-country="IN" group-title="New Backups",9X Jhakaas (1080p)
+https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="9XM.in" tvg-name="9xM (1)" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",9xM (1)
+http://d2q8p4pe5spbak.cloudfront.net/bpk-tv/9XM/9XM.isml/9XM-audio_208482_und=208000-video=877600.m3u8?Live-TV™
+#EXTINF:-1 tvg-country="IN" tvg-name="9XM" x-discovery-source-country="IN" group-title="New Backups",9XM
+https://9xjio.wiseplayout.com/9XM/master.m3u8
+#EXTINF:-1 tvg-id="9XTashan.in@SD" tvg-country="IN" tvg-name="9X Tashan (1080p)" x-discovery-source-country="IN" group-title="New Backups",9X Tashan (1080p)
+https://9xjio.wiseplayout.com/9X_Tashan/master.m3u8
+#EXTINF:-1 tvg-id="9XTashan.in@SD" tvg-country="IN" tvg-name="9X Tashan (1080p)" x-discovery-source-country="IN" group-title="New Backups",9X Tashan (1080p)
+https://amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv/playlist/amg01281-9xmediapvtltd-9xtashan-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="9XTashan.in" tvg-name="9x Tashan" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",9x Tashan
+https://m-c01-j2apps.s.llnwi.net/live/0730.9XTashan.in.m3u8?Live-TV™
+#EXTINF:-1 tvg-id="AakaashAath.in@SD" tvg-country="IN" tvg-name="Aakaash Aath (576p)" x-discovery-source-country="IN" group-title="New Backups",Aakaash Aath (576p)
+http://tvsen5.aynascope.net/Wm9Lv2RjZGT6/index.m3u8
+#EXTINF:-1 tvg-id="AllTimeMovies.in@SD" tvg-country="IN" tvg-name="All Time Movies (576p)" x-discovery-source-country="IN" group-title="New Backups",All Time Movies (576p)
+https://trs1.aynaott.com/Dhinchaak/index.m3u8
+#EXTINF:-1 tvg-id="AnmolCinema.in@SD" tvg-country="IN" tvg-name="Anmol Cinema (576p)" x-discovery-source-country="IN" group-title="New Backups",Anmol Cinema (576p)
+http://116.90.120.151:8000/play/a0j6/index.m3u8
+#EXTINF:-1 tvg-id="Asianet.in@SD" tvg-country="IN" tvg-name="Asianet (576p)" x-discovery-source-country="IN" group-title="New Backups",Asianet (576p)
+http://51.75.127.199:3141/asianet/index.m3u8
+#EXTINF:-1 tvg-id="Asianet.in@HD" tvg-country="IN" tvg-name="Asianet HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Asianet HD (1080p)
+https://live.dinesh29.com.np/stream/jiotvplus/asianethd/master.m3u8
+#EXTINF:-1 tvg-id="AsianetMovies.in@HD" tvg-country="IN" tvg-name="Asianet Movies HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Asianet Movies HD (1080p)
+http://149.71.34.166:8000/play/a06e/index.m3u8
+#EXTINF:-1 tvg-id="AsianetMovies.in@SD" tvg-country="IN" tvg-name="Asianet Movies (576p)" x-discovery-source-country="IN" group-title="New Backups",Asianet Movies (576p)
+http://51.75.127.199:3141/asianetmovies/index.m3u8
+#EXTINF:-1 tvg-id="AsianetMovies.in@HD" tvg-country="IN" tvg-name="Asianet Movies HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Asianet Movies HD (1080p)
+https://live.dinesh29.com.np/stream/jiotvplus/asianetmovieshd/master.m3u8
+#EXTINF:-1 tvg-id="B4UBhojpuri.in@SD" tvg-country="IN" tvg-name="B4U Bhojpuri (1080p)" x-discovery-source-country="IN" group-title="New Backups",B4U Bhojpuri (1080p)
+https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
+#EXTINF:-1 tvg-id="B4UKadak.in@SD" tvg-country="IN" tvg-name="B4U Kadak (1080p)" x-discovery-source-country="IN" group-title="New Backups",B4U Kadak (1080p)
+https://amg00877-b4unew-amg00877c4-xiaomi-in-5473.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="B4UKadak.in@SD" tvg-country="IN" tvg-name="B4U Kadak (1080p)" x-discovery-source-country="IN" group-title="New Backups",B4U Kadak (1080p)
+https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8
+#EXTINF:-1 tvg-id="B4UKadak.in@SD" tvg-country="IN" tvg-name="B4U Kadak (1080p) [Not 24/7]" x-discovery-source-country="IN" group-title="New Backups",B4U Kadak (1080p) [Not 24/7]
+https://cdnb4u.wiseplayout.com/B4U_Kadak/master.m3u8
+#EXTINF:-1 tvg-id="B4UMovies.in@India" tvg-country="IN" tvg-name="B4U Movies (1080p)" x-discovery-source-country="IN" group-title="New Backups",B4U Movies (1080p)
+http://103.135.253.32:8080/B4U-MOVIES/index.m3u8
+#EXTINF:-1 tvg-id="B4UMovies.in@India" tvg-country="IN" tvg-name="B4U Movies (720p)" x-discovery-source-country="IN" group-title="New Backups",B4U Movies (720p)
+http://103.213.31.109:90/B4UMovies/playlist.m3u8
+#EXTINF:-1 tvg-id="B4UMovies.in@India" tvg-country="IN" tvg-name="B4U Movies (1080p) [Geo-blocked]" x-discovery-source-country="IN" group-title="New Backups",B4U Movies (1080p) [Geo-blocked]
+https://amg00877-b4unew-amg00877c2-lg-in-5260.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="B4UMovies.in@India" tvg-country="IN" tvg-name="B4U Movies (1080p)" x-discovery-source-country="IN" group-title="New Backups",B4U Movies (1080p)
+https://amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="B4UMovies.in@India" tvg-country="IN" tvg-name="B4U Movies (1080p)" x-discovery-source-country="IN" group-title="New Backups",B4U Movies (1080p)
+https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8
+#EXTINF:-1 tvg-id="B4UMovies.in@India" tvg-country="IN" tvg-name="B4U Movies India (1080p)" x-discovery-source-country="IN" group-title="New Backups",B4U Movies India (1080p)
+https://cdnb4u.wiseplayout.com/B4U_Movies/master.m3u8
+#EXTINF:-1 tvg-id="B4UMusic.in@India" tvg-country="IN" tvg-name="B4U Music (576p)" x-discovery-source-country="IN" group-title="New Backups",B4U Music (576p)
+http://103.213.31.109:90/B4UMusic/playlist.m3u8
+#EXTINF:-1 tvg-id="B4UMusic.in@India" tvg-country="IN" tvg-name="B4U Music (576p)" x-discovery-source-country="IN" group-title="New Backups",B4U Music (576p)
+http://66.102.126.10:8000/play/a01e/index.m3u8
+#EXTINF:-1 tvg-id="B4UMusic.in@India" tvg-country="IN" tvg-name="B4U Music (1080p)" x-discovery-source-country="IN" group-title="New Backups",B4U Music (1080p)
+https://amg00877-b4unew-amg00877c3-xiaomi-in-5474.playouts.now.amagi.tv/720p/index.m3u8
+#EXTINF:-1 tvg-id="B4UMusic.in@India" tvg-country="IN" tvg-name="B4U Music (1080p)" x-discovery-source-country="IN" group-title="New Backups",B4U Music (1080p)
+https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8
+#EXTINF:-1 tvg-id="B4UMusic.in@India" tvg-country="IN" tvg-name="B4U Music (1080p)" x-discovery-source-country="IN" group-title="New Backups",B4U Music (1080p)
+https://cdnb4u.wiseplayout.com/B4U_Music/master.m3u8
+#EXTINF:-1 tvg-id="B4UMusic.in@India" tvg-country="IN" tvg-name="B4U Music (576p)" x-discovery-source-country="IN" group-title="New Backups",B4U Music (576p)
+https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8
+#EXTINF:-1 tvg-id="BalleBalle.in@SD" tvg-country="IN" tvg-name="Balle Balle (1080p)" x-discovery-source-country="IN" group-title="New Backups",Balle Balle (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/balle-balle/index.m3u8?ads.vf=b8WZfP1_RIy
+#EXTINF:-1 tvg-id="BhojpuriCinema.in@SD" tvg-country="IN" tvg-name="Bhojpuri Cinema (720p)" x-discovery-source-country="IN" group-title="New Backups",Bhojpuri Cinema (720p)
+http://103.213.31.109:90/BhojpuriCinema/playlist.m3u8
+#EXTINF:-1 tvg-id="BhojpuriCinema.in@SD" tvg-country="IN" tvg-name="Bhojpuri Cinema (576p)" x-discovery-source-country="IN" group-title="New Backups",Bhojpuri Cinema (576p)
+https://cdn.pishow.tv/ott/live/1033/master.m3u8
+#EXTINF:-1 tvg-id="BigMagic.in@SD" tvg-country="IN" tvg-name="Big Magic (576p)" x-discovery-source-country="IN" group-title="New Backups",Big Magic (576p)
+http://51.75.127.199:3141/bigmagic/index.m3u8
+#EXTINF:-1 tvg-id="BolEntertainment.pk@SD" tvg-country="PK" tvg-name="Bol Entertainment (1080p)" x-discovery-source-country="PK" group-title="New Backups",Bol Entertainment (1080p)
+https://ml-pull-dvc-myco.io:2096/BOL_ENTERTAINMENT/index.m3u8
+#EXTINF:-1 tvg-id="BSFilm.pk@SD" tvg-country="PK" tvg-name="BS Film (576p)" x-discovery-source-country="PK" group-title="New Backups",BS Film (576p)
+https://live20.bozztv.com/akamaissh101/ssh101/bsfilm/playlist.m3u8
+#EXTINF:-1 tvg-id="Colors.in@HD" tvg-country="IN" tvg-name="Colors HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors HD (1080p)
+http://103.135.253.32:8080/Color-HD/index.m3u8
+#EXTINF:-1 tvg-id="Colors.in@HD" tvg-country="IN" tvg-name="Colors HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors HD (1080p)
+http://103.151.60.162:2122/play/a02q/index.m3u8?hls
+#EXTINF:-1 tvg-id="Colors.in@SD" tvg-country="IN" tvg-name="Colors (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors (576p)
+http://103.72.101.252:8080/live/1368.m3u8
+#EXTINF:-1 tvg-id="Colors.in@HD" tvg-country="IN" tvg-name="Colors HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors HD (1080p)
+http://149.71.34.166:8000/play/a00c/index.m3u8
+#EXTINF:-1 tvg-id="Colors.in@SD" tvg-country="IN" tvg-name="Colors (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors (576p)
+http://51.75.127.199:3141/colorssd/index.m3u8
+#EXTINF:-1 tvg-id="Colors.in@HD" tvg-country="IN" tvg-name="Colors HD" x-discovery-source-country="IN" group-title="New Backups",Colors HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://59.103.38.46:8000/play/a00b/index.m3u8
+#EXTINF:-1 tvg-id="Colors.in@HD" tvg-country="IN" tvg-name="Colors HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors HD (1080p)
+http://66.102.126.10:8000/play/a00a/index.m3u8
+#EXTINF:-1 tvg-id="ColorsBangla.in@HD" tvg-country="IN" tvg-name="Colors Bangla HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Bangla HD (1080p)
+http://103.135.253.32:8080/COLORS-BANGLA-HD/index.m3u8
+#EXTINF:-1 tvg-id="ColorsBangla.in@HD" tvg-country="IN" tvg-name="Colors Bangla HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Bangla HD (1080p)
+http://103.165.93.31:8095/colorsBangla/index.m3u8
+#EXTINF:-1 tvg-id="ColorsBangla.in@SD" tvg-country="IN" tvg-name="Colors Bangla (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Bangla (576p)
+http://103.72.101.252:8080/live/1369.m3u8
+#EXTINF:-1 tvg-id="ColorsBangla.in@HD" tvg-country="IN" tvg-name="Colors Bangla HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Bangla HD (1080p)
+http://103.72.101.252:8080/live/756.m3u8
+#EXTINF:-1 tvg-id="ColorsBangla.in@SD" tvg-country="IN" tvg-name="Colors Bangla (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Bangla (576p)
+http://51.75.127.199:3141/colorsbanglasd/index.m3u8
+#EXTINF:-1 tvg-id="ColorsBanglaCinema.in@SD" tvg-country="IN" tvg-name="Colors Bangla Cinema (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Bangla Cinema (576p)
+http://103.151.60.162:2122/play/a02m/index.m3u8?hls
+#EXTINF:-1 tvg-id="ColorsBanglaCinema.in@SD" tvg-country="IN" tvg-name="Colors Bangla Cinema (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Bangla Cinema (576p)
+http://103.72.101.252:8080/live/1657.m3u8
+#EXTINF:-1 tvg-id="ColorsBanglaCinema.in@SD" tvg-country="IN" tvg-name="Colors Bangla Cinema (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Bangla Cinema (576p)
+http://51.75.127.199:3141/colorsbanglacinema/index.m3u8
+#EXTINF:-1 tvg-id="ColorsCineplex.in@HD" tvg-country="IN" tvg-name="Colors Cineplex HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Cineplex HD (1080p)
+http://103.135.253.32:8080/COLOR-CINEPLEX/index.m3u8
+#EXTINF:-1 tvg-id="ColorsCineplex.in@HD" tvg-country="IN" tvg-name="Colors Cineplex HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Cineplex HD (1080p)
+http://103.151.60.162:2122/play/a02s/index.m3u8?hls
+#EXTINF:-1 tvg-id="ColorsCineplex.in@HD" tvg-country="IN" tvg-name="Colors Cineplex HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Cineplex HD (1080p)
+http://149.71.34.166:8000/play/a00b/index.m3u8
+#EXTINF:-1 tvg-id="ColorsCineplex.in@HD" tvg-country="IN" tvg-name="Colors Cineplex HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Cineplex HD (1080p)
+http://51.75.127.199:3141/colorscineplexhd/index.m3u8
+#EXTINF:-1 tvg-id="ColorsCineplex.in@HD" tvg-country="IN" tvg-name="Colors Cineplex HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Cineplex HD (1080p)
+http://66.102.126.10:8000/play/a076/index.m3u8
+#EXTINF:-1 tvg-id="ColorsCineplex.in@SD" tvg-country="IN" tvg-name="Colors Cineplex (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Cineplex (1080p)
+https://nonprod-sports-cohort.jiocinema.com/bpk-tv/JC_ColorsCineplexHD/JCHLS/index.m3u8
+#EXTINF:-1 tvg-id="ColorsCineplexBollywood.in@SD" tvg-country="IN" tvg-name="Colors Cineplex Bollywood (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Cineplex Bollywood (576p)
+http://103.72.101.252:8080/live/1763.m3u8
+#EXTINF:-1 tvg-id="ColorsCineplexBollywood.in@SD" tvg-country="IN" tvg-name="Colors Cineplex Bollywood (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Cineplex Bollywood (576p)
+http://202.70.146.135:8000/play/a058/index.m3u8
+#EXTINF:-1 tvg-id="ColorsCineplexBollywood.in@SD" tvg-country="IN" tvg-name="Colors Cineplex Bollywood (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Cineplex Bollywood (576p)
+http://51.75.127.199:3141/colorscineplexbollywood/index.m3u8
+#EXTINF:-1 tvg-id="ColorsCineplexBollywood.in@SD" tvg-country="IN" tvg-name="Colors Cineplex Bollywood (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Cineplex Bollywood (576p)
+https://nonprod-sports-cohort.jiocinema.com/bpk-tv/JC_ColorsCineplexBollywood/JCHLS/index.m3u8
+#EXTINF:-1 tvg-id="ColorsCineplexSuperhits.in@SD" tvg-country="IN" tvg-name="Colors Cineplex Superhits (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Cineplex Superhits (576p)
+http://103.72.101.252:8080/live/1450.m3u8
+#EXTINF:-1 tvg-id="ColorsCineplexSuperhits.in@SD" tvg-country="IN" tvg-name="Colors Cineplex Superhits (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Cineplex Superhits (576p)
+http://51.75.127.199:3141/colorscineplexsuperhit/index.m3u8
+#EXTINF:-1 tvg-id="ColorsCineplexSuperhits.in@SD" tvg-country="IN" tvg-name="Colors Cineplex Superhits (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Cineplex Superhits (576p)
+https://nonprod-sports-cohort.jiocinema.com/bpk-tv/JC_ColorsCineplexSuperhit/JCHLS/index.m3u8
+#EXTINF:-1 tvg-id="ColorsGujarati.in@SD" tvg-country="IN" tvg-name="Colors Gujarati (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Gujarati (1080p)
+http://103.72.101.252:8080/live/196.m3u8
+#EXTINF:-1 tvg-id="ColorsGujaratiCinema.in@SD" tvg-country="IN" tvg-name="Colors Gujarati Cinema (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Gujarati Cinema (576p)
+http://51.75.127.199:3141/colorsgujaraticinema/index.m3u8
+#EXTINF:-1 tvg-id="ColorsInfinity.in@HD" tvg-country="IN" tvg-name="Colors Infinity HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Infinity HD (1080p)
+http://103.151.60.162:2122/play/a02r/index.m3u8?hls
+#EXTINF:-1 tvg-id="ColorsInfinity.in@HD" tvg-country="IN" tvg-name="Colors Infinity HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Infinity HD (1080p)
+http://149.71.34.166:8002/play/a01d/index.m3u8
+#EXTINF:-1 tvg-id="ColorsInfinity.in@HD" tvg-country="IN" tvg-name="Colors Infinity HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Infinity HD (1080p)
+http://51.75.127.199:3141/colorsinfinityhd/index.m3u8
+#EXTINF:-1 tvg-id="ColorsInfinity.in@SD" tvg-country="IN" tvg-name="Colors Infinity (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Infinity (576p)
+http://51.75.127.199:3141/colorsinfinitysd/index.m3u8
+#EXTINF:-1 tvg-id="ColorsInfinity.in@HD" tvg-country="IN" tvg-name="Colors Infinity HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Infinity HD (1080p)
+http://66.102.126.10:8000/play/a014/index.m3u8
+#EXTINF:-1 tvg-id="ColorsKannada.in@SD" tvg-country="IN" tvg-name="Colors Kannada (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Kannada (576p)
+http://103.72.101.252:8080/live/1370.m3u8
+#EXTINF:-1 tvg-id="ColorsKannada.in@HD" tvg-country="IN" tvg-name="Colors Kannada HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Kannada HD (1080p)
+http://103.72.101.252:8080/live/757.m3u8
+#EXTINF:-1 tvg-id="ColorsKannada.in@SD" tvg-country="IN" tvg-name="Colors Kannada (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Kannada (576p)
+http://51.75.127.199:3141/colorskannadasd/index.m3u8
+#EXTINF:-1 tvg-id="ColorsKannadaCinema.in@SD" tvg-country="IN" tvg-name="Colors Kannada Cinema (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Kannada Cinema (576p)
+http://51.75.127.199:3141/colorskannadacinema/index.m3u8
+#EXTINF:-1 tvg-id="ColorsMarathi.in@SD" tvg-country="IN" tvg-name="Colors Marathi (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Marathi (576p)
+http://103.72.101.252:8080/live/1326.m3u8
+#EXTINF:-1 tvg-id="ColorsMarathi.in@HD" tvg-country="IN" tvg-name="Colors Marathi HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Marathi HD (1080p)
+http://103.72.101.252:8080/live/755.m3u8
+#EXTINF:-1 tvg-id="ColorsMarathi.in@SD" tvg-country="IN" tvg-name="Colors Marathi (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Marathi (576p)
+http://51.75.127.199:3141/colorsmarathisd/index.m3u8
+#EXTINF:-1 tvg-id="ColorsSuper.in@SD" tvg-country="IN" tvg-name="Colors Super (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Super (1080p)
+http://103.72.101.252:8080/live/785.m3u8
+#EXTINF:-1 tvg-id="ColorsTamil.in@HD" tvg-country="IN" tvg-name="Colors Tamil HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Colors Tamil HD (1080p)
+http://103.72.101.252:8080/live/429.m3u8
+#EXTINF:-1 tvg-id="ColorsTamil.in@SD" tvg-country="IN" tvg-name="Colors Tamil (576p)" x-discovery-source-country="IN" group-title="New Backups",Colors Tamil (576p)
+http://51.75.127.199:3141/colorstamil/index.m3u8
+#EXTINF:-1 tvg-id="Dangal2.in@SD" tvg-country="IN" tvg-name="Dangal 2 (720p)" x-discovery-source-country="IN" group-title="New Backups",Dangal 2 (720p)
+http://103.213.31.109:90/Dangal2/playlist.m3u8
+#EXTINF:-1 tvg-id="DDMalayalam.in@SD" tvg-country="IN" tvg-name="DD Malayalam (576p)" x-discovery-source-country="IN" group-title="New Backups",DD Malayalam (576p)
+https://mumt02.tangotv.in/DDMALAYALAM/index.m3u8
+#EXTINF:-1 tvg-id="DeewanaHD.in@SD" tvg-country="IN" tvg-name="Deewana HD (540p)" x-discovery-source-country="IN" group-title="New Backups",Deewana HD (540p)
+https://live20.bozztv.com/giatvplayout7/giatv-209592/index.m3u8
+#EXTINF:-1 tvg-id="E24.in" tvg-country="IN" tvg-name="E 24" x-discovery-source-country="IN" group-title="New Backups",E 24
+https://live-e24.dailyhunt.in/eternowsa/live/amlst:E24_,b256,b512,b1024,b1824,.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="E24.in@SD" tvg-country="IN" tvg-name="E 24 (576p)" x-discovery-source-country="IN" group-title="New Backups",E 24 (576p)
+https://trs1.aynaott.com/e24/index.m3u8
+#EXTINF:-1 tvg-id="EpicBhojpuri.in@SD" tvg-country="IN" tvg-name="Epic Bhojpuri (576p)" x-discovery-source-country="IN" group-title="New Backups",Epic Bhojpuri (576p)
+http://103.72.101.252:8080/live/3384.m3u8
+#EXTINF:-1 tvg-id="EpicMusic.in@SD" tvg-country="IN" tvg-name="Epic Music (720p)" x-discovery-source-country="IN" group-title="New Backups",Epic Music (720p)
+http://103.213.31.109:90/ShowBox/playlist.m3u8
+#EXTINF:-1 tvg-id="EpicMusic.in@SD" tvg-country="IN" tvg-name="Epic Music (576p)" x-discovery-source-country="IN" group-title="New Backups",Epic Music (576p)
+http://66.102.126.10:8000/play/a01i/index.m3u8
+#EXTINF:-1 tvg-id="EpicTV.in@Digital" tvg-country="IN" tvg-name="Epic TV Digital (1080p)" x-discovery-source-country="IN" group-title="New Backups",Epic TV Digital (1080p)
+https://cc-czbq30x55knit.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-czbq30x55knit/DIYC/PMSL/IN10/Epic_TV_IN_B/Epic_TV_IN_B.m3u8
+#EXTINF:-1 tvg-id="ETVCinema.in@HD" tvg-country="IN" tvg-name="ETV Cinema HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",ETV Cinema HD (1080p)
+https://d1q7j6ha51ro6f.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264-3_cloud_in/index.m3u8
+#EXTINF:-1 tvg-id="ETVCinema.in@HD" tvg-country="IN" tvg-name="ETV Cinema HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",ETV Cinema HD (1080p)
+https://d27zlkxhgwrfgo.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264_cloud_in/index.m3u8
+#EXTINF:-1 tvg-id="ETVPlus.in@HD" tvg-country="IN" tvg-name="ETV Plus HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",ETV Plus HD (1080p)
+https://d12ee3o8yfkkhd.cloudfront.net/c6a4b411295f47f48c908d2ac0605bad/index.m3u8
+#EXTINF:-1 tvg-id="ETVTelugu.in@HD" tvg-country="IN" tvg-name="ETV Telugu HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",ETV Telugu HD (1080p)
+https://d27zlkxhgwrfgo.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_HD_H264_cloud_in/index.m3u8
+#EXTINF:-1 tvg-id="Andflix.in@SD" tvg-country="IN" tvg-name="&flix (1080p)" x-discovery-source-country="IN" group-title="New Backups",&flix (1080p)
+#EXTVLCOPT:http-referrer=https://onezoo.net
+https://playyonogames.in/z5/stream.m3u8?id=0-9-channel_2105335046
+#EXTINF:-1 tvg-id="Goldmines.in@SD" tvg-country="IN" tvg-name="Goldmines (576p)" x-discovery-source-country="IN" group-title="New Backups",Goldmines (576p)
+https://trs1.aynaott.com/Goldmines/index.m3u8
+#EXTINF:-1 tvg-id="GoldminesMovies.in@SD" tvg-country="IN" tvg-name="Goldmines Movies (720p)" x-discovery-source-country="IN" group-title="New Backups",Goldmines Movies (720p)
+http://103.213.31.109:90/GoldminesMovies/playlist.m3u8
+#EXTINF:-1 tvg-id="KalaignarIsaiAruvi.in" tvg-name="Isai Aruvi" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",Isai Aruvi
+http://103.199.161.254/Content/isaiaruvi/Live/Channel(IsaiAruvi)/index.m3u8
+#EXTINF:-1 tvg-id="IsaiAruvi.in@SD" tvg-country="IN" tvg-name="Isai Aruvi (576p)" x-discovery-source-country="IN" group-title="New Backups",Isai Aruvi (576p)
+http://ptuf.ridsys.in/riptv/live/KALAIGNAR_ISAI_ARUVI/index.m3u8
+#EXTINF:-1 tvg-id="MahaaMax.in@SD" tvg-country="IN" tvg-name="Mahaa Max (1080p)" x-discovery-source-country="IN" group-title="New Backups",Mahaa Max (1080p)
+https://d8wpu6ewxtzy0.cloudfront.net/mahaamaxx/index.m3u8
+#EXTINF:-1 tvg-id="ManoranjanMovies.in@SD" tvg-country="IN" tvg-name="Manoranjan Movies (720p)" x-discovery-source-country="IN" group-title="New Backups",Manoranjan Movies (720p)
+http://103.213.31.109:90/ManoranjanMovies/playlist.m3u8
+#EXTINF:-1 tvg-id="ManoranjanTV.in@SD" tvg-country="IN" tvg-name="Manoranjan TV (720p)" x-discovery-source-country="IN" group-title="New Backups",Manoranjan TV (720p)
+http://103.213.31.109:90/ManoranjanTv/playlist.m3u8
+#EXTINF:-1 tvg-id="Mastiii.in@SD" tvg-country="IN" tvg-name="Mastiii (576p)" x-discovery-source-country="IN" group-title="New Backups",Mastiii (576p)
+https://mumt02.tangotv.in/MASTIII/index.m3u8
+#EXTINF:-1 tvg-id="Mastiii.in@SD" tvg-country="IN" tvg-name="Mastiii (1080p)" x-discovery-source-country="IN" group-title="New Backups",Mastiii (1080p)
+https://sablive-ddpb.akamaized.net/mastii/playlist.m3u8
+#EXTINF:-1 tvg-id="MazhavilManorama.in@HD" tvg-country="IN" tvg-name="Mazhavil Manorama HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Mazhavil Manorama HD (1080p)
+https://cdn-7.pishow.tv/live/1129/master.m3u8
+#EXTINF:-1 tvg-id="MNX.in@SD" tvg-country="IN" tvg-name="MNX (576p)" x-discovery-source-country="IN" group-title="New Backups",MNX (576p)
+http://59.103.38.46:8000/play/a052/index.m3u8
+#EXTINF:-1 tvg-id="MoviesNow.in@HD" tvg-country="IN" tvg-name="Movies Now HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Movies Now HD (1080p)
+http://103.151.60.162:2122/play/a02w/index.m3u8?hls
+#EXTINF:-1 tvg-id="MoviesNowPlus.in@SD" tvg-country="IN" tvg-name="Movies Now + (1080p)" x-discovery-source-country="IN" group-title="New Backups",Movies Now + (1080p)
+http://103.161.153.165:8000/play/a04o/index.m3u8
+#EXTINF:-1 tvg-id="MoviesNow.in@HD" tvg-country="IN" tvg-name="Movies Now HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Movies Now HD (1080p)
+http://103.161.153.165:8000/play/mnh/index.m3u8
+#EXTINF:-1 tvg-id="MoviesNowPlus.in@SD" tvg-country="IN" tvg-name="Movies Now + (1080p)" x-discovery-source-country="IN" group-title="New Backups",Movies Now + (1080p)
+http://116.90.120.151:8000/play/a0i4/index.m3u8
+#EXTINF:-1 tvg-id="MoviesNowPlus.in@SD" tvg-country="IN" tvg-name="Movies Now + (1080p)" x-discovery-source-country="IN" group-title="New Backups",Movies Now + (1080p)
+http://149.71.34.166:8000/play/a05t/index.m3u8
+#EXTINF:-1 tvg-id="MTV.in@SD" tvg-country="IN" tvg-name="MTV (1080p)" x-discovery-source-country="IN" group-title="New Backups",MTV (1080p)
+http://103.72.101.252:8080/live/248.m3u8
+#EXTINF:-1 tvg-id="MTV.in@HD" tvg-country="IN" tvg-name="MTV HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",MTV HD (1080p)
+http://149.71.34.166:8000/play/a00p/index.m3u8
+#EXTINF:-1 tvg-id="MTV.in@HD" tvg-country="IN" tvg-name="MTV (India) HD (720p)" x-discovery-source-country="IN" group-title="New Backups",MTV (India) HD (720p)
+http://51.75.127.199:3141/mtvhd/index.m3u8
+#EXTINF:-1 tvg-id="MusicIndia.in@SD" tvg-country="IN" tvg-name="Music India (576p) [Geo-blocked]" x-discovery-source-country="IN" group-title="New Backups",Music India (576p) [Geo-blocked]
+https://tvsen3.aynaott.com/Ydvf4ppw/index.m3u8
+#EXTINF:-1 tvg-id="Andpictures.in@HD" tvg-country="IN" tvg-name="&pictures HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",&pictures HD (1080p)
+http://103.72.101.252:8080/live/185.m3u8
+#EXTINF:-1 tvg-id="Andpictures.in@SD" tvg-country="IN" tvg-name="&pictures (1080p)" x-discovery-source-country="IN" group-title="New Backups",&pictures (1080p)
+#EXTVLCOPT:http-referrer=https://onezoo.net
+https://playyonogames.in/z5/stream.m3u8?id=0-9-tvpictureshd
+#EXTINF:-1 tvg-id="Andpictures.in@SD" tvg-country="IN" tvg-name="&pictures (720p)" x-discovery-source-country="IN" group-title="New Backups",&pictures (720p)
+https://tvsen3.aynaott.com/jzT482XQ/index.m3u8
+#EXTINF:-1 tvg-id="PravahPicture.in@HD" tvg-country="IN" tvg-name="Pravah Picture HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Pravah Picture HD (1080p)
+https://live.dinesh29.com.np/stream/jiotvplus/starpravahpicturehd/master.m3u8
+#EXTINF:-1 tvg-id="PTCPunjabi.in@SD" tvg-country="IN" tvg-name="PTC Punjabi (720p)" x-discovery-source-country="IN" group-title="New Backups",PTC Punjabi (720p)
+http://103.213.31.109:90/ActionCinema/playlist.m3u8
+#EXTINF:-1 tvg-id="PublicMusic.in@SD" tvg-country="IN" tvg-name="Public Music (576p)" x-discovery-source-country="IN" group-title="New Backups",Public Music (576p)
+https://mumbai-edge.smartplaytv.in/publicmusickannada/index.m3u8
+#EXTINF:-1 tvg-id="RajTV.in@SD" tvg-country="IN" tvg-name="Raj TV (576p)" x-discovery-source-country="IN" group-title="New Backups",Raj TV (576p)
+http://103.72.101.252:8080/live/707.m3u8
+#EXTINF:-1 tvg-id="RajTV.in@SD" tvg-country="IN" tvg-name="Raj TV (1080p)" x-discovery-source-country="IN" group-title="New Backups",Raj TV (1080p)
+https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/b8640d6b-d131-4401-9451-944e1e65fe79/0.m3u8
+#EXTINF:-1 tvg-id="RomedyNow.in@SD" tvg-country="IN" tvg-name="Romedy Now (1080p)" x-discovery-source-country="IN" group-title="New Backups",Romedy Now (1080p)
+http://51.75.127.199:3141/romedynow/index.m3u8
+#EXTINF:-1 tvg-id="SangeetBhojpuri.in@SD" tvg-country="IN" tvg-name="Sangeet Bhojpuri (1080p)" x-discovery-source-country="IN" group-title="New Backups",Sangeet Bhojpuri (1080p)
+http://103.213.31.109:90/SangeetBhojpuri/playlist.m3u8
+#EXTINF:-1 tvg-id="SangeetBhojpuri.in" tvg-name="Sangeet Bhojpuri" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",Sangeet Bhojpuri
+https://m-c01-j2apps.s.llnwi.net/hls/0432.SangeetBhojpuri.in_480p/index.m3u8
+#EXTINF:-1 tvg-id="ShemarooJosh.in@SD" tvg-country="IN" tvg-name="Shemaroo Josh (720p)" x-discovery-source-country="IN" group-title="New Backups",Shemaroo Josh (720p)
+http://103.213.31.109:90/ChumbakTv/playlist.m3u8
+#EXTINF:-1 tvg-id="ShemarooUmang.in@SD" tvg-country="IN" tvg-name="Shemaroo Umang (720p)" x-discovery-source-country="IN" group-title="New Backups",Shemaroo Umang (720p)
+http://103.213.31.109:90/ShemarooUmang/playlist.m3u8
+#EXTINF:-1 tvg-id="SiriKannada.in@SD" tvg-country="IN" tvg-name="Siri Kannada (576p)" x-discovery-source-country="IN" group-title="New Backups",Siri Kannada (576p)
+https://mumt02.tangotv.in/SIRIKANNADAALLTIME/index.m3u8
+#EXTINF:-1 tvg-id="SongdewTV.in@SD" tvg-country="IN" tvg-name="Songdew TV (576p)" x-discovery-source-country="IN" group-title="New Backups",Songdew TV (576p)
+http://103.72.101.252:8080/live/1411.m3u8
+#EXTINF:-1 tvg-id="SonyAath.in@SD" tvg-country="IN" tvg-name="Sony Aath (576p)" x-discovery-source-country="IN" group-title="New Backups",Sony Aath (576p)
+http://103.165.93.31:8095/sonyAath/index.m3u8
+#EXTINF:-1 tvg-id="SonyAath.in@SD" tvg-country="IN" tvg-name="Sony Aath (1080p)" x-discovery-source-country="IN" group-title="New Backups",Sony Aath (1080p)
+http://27.124.71.27/Sony_Aath/index.m3u8
+#EXTINF:-1 tvg-id="SonyMax.in@HD" tvg-country="IN" tvg-name="Sony Max HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Sony Max HD (1080p)
+http://103.135.253.32:8080/Sony-Max-HD/index.m3u8
+#EXTINF:-1 tvg-id="SonyMax.in@HD" tvg-country="IN" tvg-name="Sony Max HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Sony Max HD (1080p)
+http://103.151.60.162:2122/play/a014/index.m3u8?hls
+#EXTINF:-1 tvg-id="SonyMax.in@HD" tvg-country="IN" tvg-name="Sony Max HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Sony Max HD (1080p)
+http://103.185.24.134:3001/SonyMAX/index.m3u8
+#EXTINF:-1 tvg-id="SonyMax1.in@SD" tvg-country="IN" tvg-name="Sony Max 1" x-discovery-source-country="IN" group-title="New Backups",Sony Max 1
+http://27.116.22.53:5001/live/3418.m3u8
+#EXTINF:-1 tvg-id="SonyMax2.in@SD" tvg-country="IN" tvg-name="Sony Max 2 (576p)" x-discovery-source-country="IN" group-title="New Backups",Sony Max 2 (576p)
+http://149.71.34.166:8000/play/a00z/index.m3u8
+#EXTINF:-1 tvg-id="SonyPal.in@SD" tvg-country="IN" tvg-name="Sony Pal (576p)" x-discovery-source-country="IN" group-title="New Backups",Sony Pal (576p)
+http://59.103.38.46:8000/play/a0ac/index.m3u8
+#EXTINF:-1 tvg-id="SonyPix.in@HD" tvg-country="IN" tvg-name="Sony Pix HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Sony Pix HD (1080p)
+http://103.151.60.162:2122/play/a01d/index.m3u8?hls
+#EXTINF:-1 tvg-id="SonySAB.in@SD" tvg-country="IN" tvg-name="Sony SAB (576p)" x-discovery-source-country="IN" group-title="New Backups",Sony SAB (576p)
+http://103.151.60.162:2122/play/a01q/index.m3u8?hls
+#EXTINF:-1 tvg-id="SonySAB.in@HD" tvg-country="IN" tvg-name="Sony SAB HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Sony SAB HD (1080p)
+http://116.90.120.149:8000/play/a128/index.m3u8
+#EXTINF:-1 tvg-id="Spondon.in@SD" tvg-country="IN" tvg-name="Spondon (1080p)" x-discovery-source-country="IN" group-title="New Backups",Spondon (1080p)
+https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8
+#EXTINF:-1 tvg-id="StarBharat.in@HD" tvg-country="IN" tvg-name="Star Bharat HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Bharat HD (1080p)
+https://live.dinesh29.com.np/stream/jiotvplus/starbharathd/master.m3u8
+#EXTINF:-1 tvg-id="StarGold.in@HD" tvg-country="IN" tvg-name="Star Gold HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Gold HD (1080p)
+http://103.135.253.32:8080/STAR-GOLD-HD/index.m3u8
+#EXTINF:-1 tvg-id="StarGold.in@HD" tvg-country="IN" tvg-name="Star Gold HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Gold HD (1080p)
+http://103.185.24.134:3001/Star-Gold/index.m3u8
+#EXTINF:-1 tvg-country="IN" tvg-name="Star Gold HD" x-discovery-source-country="IN" group-title="New Backups",Star Gold HD
+http://103.229.254.25:7001/play/a0dd/index.m3u8
+#EXTINF:-1 tvg-id="StarGold.in@SD" tvg-country="IN" tvg-name="Star Gold (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Gold (576p)
+http://51.75.127.199:3141/stargold/index.m3u8
+#EXTINF:-1 tvg-id="StarGold.in@HD" tvg-country="IN" tvg-name="Star Gold HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Gold HD (1080p)
+http://66.102.126.10:8000/play/a00f/index.m3u8
+#EXTINF:-1 tvg-id="StarGold.in@HD" tvg-country="IN" tvg-name="Star Gold HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Gold HD (1080p)
+https://live.dinesh29.com.np/stream/jiotvplus/stargoldhd/master.m3u8
+#EXTINF:-1 tvg-id="StarGold2.in@SD" tvg-country="IN" tvg-name="Star Gold 2 (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Gold 2 (576p)
+http://51.75.127.199:3141/stargold2/index.m3u8
+#EXTINF:-1 tvg-id="StarGold2.in@SD" tvg-country="IN" tvg-name="Star Gold 2 (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Gold 2 (576p)
+http://66.102.126.10:8000/play/a00g/index.m3u8
+#EXTINF:-1 tvg-id="StarGold2.in@HD" tvg-country="IN" tvg-name="Star Gold 2 HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Gold 2 HD (1080p)
+http://66.102.126.10:8000/play/a077/index.m3u8
+#EXTINF:-1 tvg-id="StarGoldRomance.in@SD" tvg-country="IN" tvg-name="Star Gold Romance (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Gold Romance (576p)
+https://live.dinesh29.com.np/stream/jiotvplus/stargoldromance/master.m3u8
+#EXTINF:-1 tvg-country="IN" tvg-name="Star Gold Select HD" x-discovery-source-country="IN" group-title="New Backups",Star Gold Select HD
+http://103.229.254.25:7001/play/a032/index.m3u8
+#EXTINF:-1 tvg-id="StarGoldSelect.in@HD" tvg-country="IN" tvg-name="Star Gold Select HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Gold Select HD (1080p)
+http://149.71.34.166:8000/play/a01d/index.m3u8
+#EXTINF:-1 tvg-id="StarGoldSelect.in@SD" tvg-country="IN" tvg-name="Star Gold Select (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Gold Select (576p)
+http://51.75.127.199:3141/stargoldselect/index.m3u8
+#EXTINF:-1 tvg-id="StarGoldSelect.in@HD" tvg-country="IN" tvg-name="Star Gold Select HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Gold Select HD (1080p)
+http://51.75.127.199:3141/stargoldselecthd/index.m3u8
+#EXTINF:-1 tvg-id="StarGoldSelect.in@HD" tvg-country="IN" tvg-name="Star Gold Select HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Gold Select HD (1080p)
+https://live.dinesh29.com.np/stream/jiotvplus/stargold2hd/master.m3u8
+#EXTINF:-1 tvg-id="StarGoldThrills.in@SD" tvg-country="IN" tvg-name="Star Gold Thrills (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Gold Thrills (576p)
+http://116.90.120.149:8000/play/a0c0/index.m3u8
+#EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-country="IN" tvg-name="Star Jalsha HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Jalsha HD (1080p)
+http://103.135.253.32:8080/STAR-JALSHA-HD/index.m3u8
+#EXTINF:-1 tvg-id="StarJalsha.in@SD" tvg-country="IN" tvg-name="Star Jalsha (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Jalsha (576p)
+http://103.151.60.162:2122/play/a00w/index.m3u8?hls
+#EXTINF:-1 tvg-id="StarJalsha.in@SD" tvg-country="IN" tvg-name="Star Jalsha (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Jalsha (576p)
+http://51.75.127.199:3141/starjalsha/index.m3u8
+#EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-country="IN" tvg-name="Star Jalsha HD (720p)" x-discovery-source-country="IN" group-title="New Backups",Star Jalsha HD (720p)
+http://tvsen7.aynascope.net/sjhdbd/index.m3u8
+#EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-country="IN" tvg-name="Star Jalsha HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Jalsha HD (1080p)
+https://live.dinesh29.com.np/stream/jiotvplus/starjalshahd/master.m3u8
+#EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-country="IN" tvg-name="Star Jalsha HD (720p)" x-discovery-source-country="IN" group-title="New Backups",Star Jalsha HD (720p)
+https://tvsen4.aynaott.com/n64PH4YL/index.m3u8
+#EXTINF:-1 tvg-id="StarMaa.in@SD" tvg-country="IN" tvg-name="Star Maa (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Maa (576p)
+http://51.75.127.199:3141/starmaa/index.m3u8
+#EXTINF:-1 tvg-id="StarMaa.in@HD" tvg-country="IN" tvg-name="Star Maa HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Maa HD (1080p)
+https://live.dinesh29.com.np/stream/jiotvplus/maahd/master.m3u8
+#EXTINF:-1 tvg-id="StarMaaGold.in@SD" tvg-country="IN" tvg-name="Star Maa Gold (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Maa Gold (576p)
+http://51.75.127.199:3141/starmaagold/index.m3u8
+#EXTINF:-1 tvg-id="StarMaaGold.in@SD" tvg-country="IN" tvg-name="Star Maa Gold (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Maa Gold (576p)
+https://live.dinesh29.com.np/stream/jiotvplus/maagold/master.m3u8
+#EXTINF:-1 tvg-id="StarMaaMovies.in@SD" tvg-country="IN" tvg-name="Star Maa Movies (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Maa Movies (576p)
+http://51.75.127.199:3141/starmaamovies/index.m3u8
+#EXTINF:-1 tvg-id="StarMaaMovies.in@HD" tvg-country="IN" tvg-name="Star Maa Movies HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Maa Movies HD (1080p)
+https://live.dinesh29.com.np/stream/jiotvplus/maamovieshd/master.m3u8
+#EXTINF:-1 tvg-id="StarMaaMusic.in@SD" tvg-country="IN" tvg-name="Star Maa Music (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Maa Music (576p)
+https://live.dinesh29.com.np/stream/jiotvplus/maamusic/master.m3u8
+#EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies (India) HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies (India) HD (1080p)
+http://103.135.253.32:8080/STAR-MOVIES/index.m3u8
+#EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies (India) HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies (India) HD (1080p)
+http://103.151.60.162:2122/play/a02k/index.m3u8?hls
+#EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies HD (1080p)
+http://103.157.248.140:8000/play/a01t/index.m3u8
+#EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies (India) HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies (India) HD (1080p)
+http://103.185.24.134:3001/Star-Movies/index.m3u8
+#EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies (India) HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies (India) HD (1080p)
+http://116.90.120.149:8000/play/a13a/index.m3u8
+#EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies HD (1080p)
+http://149.71.34.166:8000/play/a01f/index.m3u8
+#EXTINF:-1 tvg-id="StarMovies.in@SD" tvg-country="IN" tvg-name="Star Movies (India) (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies (India) (576p)
+http://51.75.127.199:3141/starmovies/index.m3u8
+#EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies (India) HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies (India) HD (1080p)
+http://51.75.127.199:3141/starmovieshd/index.m3u8
+#EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies HD (1080p)
+http://66.102.126.10:8000/play/a021/index.m3u8
+#EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies HD (1080p)
+http://ptuf.ridsys.in/riptv/live/STAR_MOVIES_HD/index.m3u8
+#EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-country="IN" tvg-name="Star Movies HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies HD (1080p)
+https://live.dinesh29.com.np/stream/jiotvplus/starmovieshd/master.m3u8
+#EXTINF:-1 tvg-id="StarMoviesSelect.in@HD" tvg-country="IN" tvg-name="Star Movies Select HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies Select HD (1080p)
+http://103.151.60.162:2122/play/a02l/index.m3u8?hls
+#EXTINF:-1 tvg-id="StarMoviesSelect.in@HD" tvg-country="IN" tvg-name="Star Movies Select HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies Select HD (1080p)
+http://149.71.34.166:8000/play/a01g/index.m3u8
+#EXTINF:-1 tvg-id="StarMoviesSelect.in@HD" tvg-country="IN" tvg-name="Star Movies Select HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies Select HD (1080p)
+http://51.75.127.199:3141/starmoviesselecthd/index.m3u8
+#EXTINF:-1 tvg-id="StarMoviesSelect.in@HD" tvg-country="IN" tvg-name="Star Movies Select HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies Select HD (1080p)
+http://66.102.126.10:8000/play/a020/index.m3u8
+#EXTINF:-1 tvg-id="StarMoviesSelect.in@HD" tvg-country="IN" tvg-name="Star Movies Select HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Movies Select HD (1080p)
+https://live.dinesh29.com.np/stream/jiotvplus/starmoviesselecthd/master.m3u8
+#EXTINF:-1 tvg-id="StarPlus.in@HD" tvg-country="IN" tvg-name="StarPlus HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",StarPlus HD (1080p)
+http://149.71.34.166:8000/play/a01h/index.m3u8
+#EXTINF:-1 tvg-id="StarPlus.in@HD" tvg-country="IN" tvg-name="StarPlus HD (1080i)" x-discovery-source-country="IN" group-title="New Backups",StarPlus HD (1080i)
+http://202.70.146.135:8000/play/a009/index.m3u8
+#EXTINF:-1 tvg-id="StarPlus.in@SD" tvg-country="IN" tvg-name="StarPlus (India) (576p)" x-discovery-source-country="IN" group-title="New Backups",StarPlus (India) (576p)
+http://51.75.127.199:3141/starplus/index.m3u8
+#EXTINF:-1 tvg-id="StarPlus.in@HD" tvg-country="IN" tvg-name="StarPlus (India) HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",StarPlus (India) HD (1080p)
+http://66.102.126.10:8000/play/a008/index.m3u8
+#EXTINF:-1 tvg-id="StarPlus.in@HD" tvg-country="IN" tvg-name="StarPlus HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",StarPlus HD (1080p)
+https://live.dinesh29.com.np/stream/jiotvplus/starplushd/master.m3u8
+#EXTINF:-1 tvg-id="StarPravah.in@SD" tvg-country="IN" tvg-name="Star Pravah (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Pravah (576p)
+http://51.75.127.199:3141/starpravah/index.m3u8
+#EXTINF:-1 tvg-id="StarPravah.in@HD" tvg-country="IN" tvg-name="Star Pravah HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Pravah HD (1080p)
+https://live.dinesh29.com.np/stream/jiotvplus/starpravahhd/master.m3u8
+#EXTINF:-1 tvg-id="StarSuvarna.in@SD" tvg-country="IN" tvg-name="Star Suvarna (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Suvarna (576p)
+https://live.dinesh29.com.np/stream/jiotvplus/suvarna/master.m3u8
+#EXTINF:-1 tvg-id="StarUtsav.in@SD" tvg-country="IN" tvg-name="Star Utsav (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Utsav (576p)
+http://149.71.34.166:8000/play/a04y/index.m3u8
+#EXTINF:-1 tvg-id="StarUtsav.in@SD" tvg-country="IN" tvg-name="Star Utsav (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Utsav (576p)
+http://51.75.127.199:3141/starutsav/index.m3u8
+#EXTINF:-1 tvg-id="StarUtsavMovies.in@SD" tvg-country="IN" tvg-name="Star Utsav Movies (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Utsav Movies (576p)
+http://149.71.34.166:8000/play/a059/index.m3u8
+#EXTINF:-1 tvg-id="StarUtsavMovies.in@SD" tvg-country="IN" tvg-name="Star Utsav Movies (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Utsav Movies (576p)
+http://51.75.127.199:3141/starutsavmovies/index.m3u8
+#EXTINF:-1 tvg-id="StarUtsavMovies.in@SD" tvg-country="IN" tvg-name="Star Utsav Movies (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Utsav Movies (576p)
+https://live.dinesh29.com.np/stream/jiotvplus/starutsavmovies/master.m3u8
+#EXTINF:-1 tvg-id="StarVijay.in@HD" tvg-country="IN" tvg-name="Star Vijay HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Vijay HD (1080p)
+http://149.71.34.166:8000/play/a06i/index.m3u8
+#EXTINF:-1 tvg-id="StarVijay.in@SD" tvg-country="IN" tvg-name="Star Vijay (576p)" x-discovery-source-country="IN" group-title="New Backups",Star Vijay (576p)
+http://51.75.127.199:3141/starvijay/index.m3u8
+#EXTINF:-1 tvg-id="StarVijay.in@HD" tvg-country="IN" tvg-name="Star Vijay HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Star Vijay HD (1080p)
+https://live.dinesh29.com.np/stream/jiotvplus/starvijayhd/master.m3u8
+#EXTINF:-1 tvg-id="SteelbirdMusic.in@SD" tvg-country="IN" tvg-name="Steelbird Music (720p) [Not 24/7]" x-discovery-source-country="IN" group-title="New Backups",Steelbird Music (720p) [Not 24/7]
+https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
+#EXTINF:-1 tvg-id="SunTV.in@HD" tvg-country="IN" tvg-name="Sun TV HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Sun TV HD (1080p)
+https://d2px1d6ssc60fw.cloudfront.net/SunTV/SunTV-HDR10-IN-index.m3u8
+#EXTINF:-1 tvg-id="SuriyanTV.in@SD" tvg-country="IN" tvg-name="Suriyan TV (576p)" x-discovery-source-country="IN" group-title="New Backups",Suriyan TV (576p)
+https://stream.sscloud7.com/live/suriyantv/index.m3u8
+#EXTINF:-1 tvg-id="ThanthiOne.in@SD" tvg-country="IN" tvg-name="Thanthi One (576p)" x-discovery-source-country="IN" group-title="New Backups",Thanthi One (576p)
+https://mumbai-edge.smartplaytv.in/thanthione/index.m3u8
+#EXTINF:-1 tvg-id="ThanthiOne.in@SD" tvg-country="IN" tvg-name="Thanthi One (576p)" x-discovery-source-country="IN" group-title="New Backups",Thanthi One (576p)
+https://mumt02.tangotv.in/THANTHIONE/index.m3u8
+#EXTINF:-1 tvg-id="AndTV.in@SD" tvg-country="IN" tvg-name="&TV (576p)" x-discovery-source-country="IN" group-title="New Backups",&TV (576p)
+http://103.151.60.162:2122/play/a020/index.m3u8?hls
+#EXTINF:-1 tvg-id="AndTV.in@SD" tvg-country="IN" tvg-name="&TV (576p)" x-discovery-source-country="IN" group-title="New Backups",&TV (576p)
+http://103.229.254.25:7001/play/a09v/index.m3u8
+#EXTINF:-1 tvg-id="AndTV.in@HD" tvg-country="IN" tvg-name="&TV HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",&TV HD (1080p)
+http://202.70.146.135:8000/play/a06c/index.m3u8
+#EXTINF:-1 tvg-id="AndTV.in@SD" tvg-country="IN" tvg-name="&TV (1080p)" x-discovery-source-country="IN" group-title="New Backups",&TV (1080p)
+https://amg01117-amg01117c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="VissaTV.in@SD" tvg-country="IN" tvg-name="Vissa TV (576p)" x-discovery-source-country="IN" group-title="New Backups",Vissa TV (576p)
+https://mumt02.tangotv.in/VISSATV/index.m3u8
+#EXTINF:-1 tvg-id="WahPunjabi.in@SD" tvg-country="IN" tvg-name="Wah Punjabi (576p)" x-discovery-source-country="IN" group-title="New Backups",Wah Punjabi (576p)
+http://51.75.127.199:3141/wahpunjabi/index.m3u8
+#EXTINF:-1 tvg-id="AndxplorHD.in@HD" tvg-country="IN" tvg-name="&xplor HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",&xplor HD (1080p)
+http://51.75.127.199:3141/andxplorehd/index.m3u8
+#EXTINF:-1 tvg-id="AndxplorHD.in@HD" tvg-country="IN" tvg-name="&xplor HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",&xplor HD (1080p)
+http://66.102.126.10:8000/play/a028/index.m3u8
+#EXTINF:-1 tvg-id="AndxplorHD.in@SD" tvg-country="IN" tvg-name="&xplor HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",&xplor HD (1080p)
+#EXTVLCOPT:http-referrer=https://onezoo.net
+https://playyonogames.in/z5/stream.m3u8?id=0-9-209
+#EXTINF:-1 tvg-id="YRFMusic.in@SD" tvg-country="IN" tvg-name="YRF Music (1080p)" x-discovery-source-country="IN" group-title="New Backups",YRF Music (1080p)
+https://d14c63magvk61v.cloudfront.net/strm/channels/yrfmusic/master.m3u8
+#EXTINF:-1 tvg-id="ZeeAction.in@SD" tvg-country="IN" tvg-name="Zee Action (576p)" x-discovery-source-country="IN" group-title="New Backups",Zee Action (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+http://103.175.73.12:8080/live/270/270_0.m3u8
+#EXTINF:-1 tvg-id="ZeeAction.in@SD" tvg-country="IN" tvg-name="Zee Action (576p)" x-discovery-source-country="IN" group-title="New Backups",Zee Action (576p)
+http://103.72.101.252:8080/live/488.m3u8
+#EXTINF:-1 tvg-id="ZeeBangla.in@SD" tvg-country="IN" tvg-name="Zee Bangla (576p)" x-discovery-source-country="IN" group-title="New Backups",Zee Bangla (576p)
+http://103.151.60.162:2122/play/a011/index.m3u8?hls
+#EXTINF:-1 tvg-id="ZeeBangla.in@HD" tvg-country="IN" tvg-name="Zee Bangla HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee Bangla HD (1080p)
+http://103.151.60.162:2122/play/a02p/index.m3u8?hls
+#EXTINF:-1 tvg-id="ZeeBangla.in@HD" tvg-country="IN" tvg-name="Zee Bangla HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee Bangla HD (1080p)
+http://103.165.93.31:8095/zeeBangla/index.m3u8
+#EXTINF:-1 tvg-id="ZeeBangla.in@HD" tvg-country="IN" tvg-name="Zee Bangla HD (720p)" x-discovery-source-country="IN" group-title="New Backups",Zee Bangla HD (720p)
+http://217.20.112.199:8080/maamovies/index.m3u8
+#EXTINF:-1 tvg-id="ZeeBangla.in@HD" tvg-country="IN" tvg-name="Zee Bangla HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee Bangla HD (1080p)
+http://51.75.127.199:3141/zeebanglahd/index.m3u8
+#EXTINF:-1 tvg-id="ZeeBangla.in@SD" tvg-country="IN" tvg-name="Zee Bangla (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee Bangla (1080p)
+#EXTVLCOPT:http-referrer=https://onezoo.net
+https://playyonogames.in/z5/stream.m3u8?id=0-9-zeebangla
+#EXTINF:-1 tvg-id="ZeeBangla.in@HD" tvg-country="IN" tvg-name="Zee Bangla HD (720p)" x-discovery-source-country="IN" group-title="New Backups",Zee Bangla HD (720p)
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
+#EXTINF:-1 tvg-id="ZeeBanglaSonar.in@SD" tvg-country="IN" tvg-name="Zee Bangla Sonar (576p)" x-discovery-source-country="IN" group-title="New Backups",Zee Bangla Sonar (576p)
+http://103.185.24.134:3001/ZEE-BANGLA-CINEMA/index.m3u8
+#EXTINF:-1 tvg-id="ZeeBanglaSonar.in@SD" tvg-country="IN" tvg-name="Zee Bangla Sonar (576p)" x-discovery-source-country="IN" group-title="New Backups",Zee Bangla Sonar (576p)
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/ColorsHD.m3u8
+#EXTINF:-1 tvg-id="ZeeBollywood.in@SD" tvg-country="IN" tvg-name="Zee Bollywood (580p)" x-discovery-source-country="IN" group-title="New Backups",Zee Bollywood (580p)
+https://s3.itcnbd.live/channel/a5979fd53c01d1b2.m3u8
+#EXTINF:-1 tvg-id="ZeeCinema.in@HD" tvg-country="IN" tvg-name="Zee Cinema HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee Cinema HD (1080p)
+http://103.135.253.32:8080/ZEE-CINEMA/index.m3u8
+#EXTINF:-1 tvg-id="ZeeCinema.in@HD" tvg-country="IN" tvg-name="Zee Cinema HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee Cinema HD (1080p)
+http://103.151.60.162:2122/play/a024/index.m3u8?hls
+#EXTINF:-1 tvg-id="ZeeCinema.in@HD" tvg-country="IN" tvg-name="Zee Cinema HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee Cinema HD (1080p)
+http://103.72.101.252:8080/live/165.m3u8
+#EXTINF:-1 tvg-id="ZeeCinema.in" tvg-name="Zee Cinema HD (1)" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",Zee Cinema HD (1)
+http://z5amshls.akamaized.net/zcinemahd/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-id="ZeeCinema.in@SD" tvg-country="IN" tvg-name="Zee Cinema (576p)" x-discovery-source-country="IN" group-title="New Backups",Zee Cinema (576p)
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/NGCHD/default/NGCHD.m3u8
+#EXTINF:-1 tvg-id="ZeeCinema.in@SD" tvg-country="IN" tvg-name="Zee Cinema (720p)" x-discovery-source-country="IN" group-title="New Backups",Zee Cinema (720p)
+https://trs1.aynaott.com/ZeeCinemaHD/index.m3u8
+#EXTINF:-1 tvg-id="ZeeCinema.in" tvg-name="Zee Cinema HD (2)" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",Zee Cinema HD (2)
+https://y5w8j4a9.ssl.hwcdn.net/zcinemahd/index.m3u8
+#EXTINF:-1 tvg-id="ZeeCinemalu.in@HD" tvg-country="IN" tvg-name="Zee Cinemalu HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee Cinemalu HD (1080p)
+http://51.75.127.199:3141/zeecinemaluhd/index.m3u8
+#EXTINF:-1 tvg-id="ZeeCinemalu.in@SD" tvg-country="IN" tvg-name="Zee Cinemalu (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee Cinemalu (1080p)
+#EXTVLCOPT:http-referrer=https://onezoo.net
+https://playyonogames.in/z5/stream.m3u8?id=0-9-zeecinemalu
+#EXTINF:-1 tvg-id="ZeeMarathi.in@HD" tvg-country="IN" tvg-name="Zee Marathi HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee Marathi HD (1080p)
+http://103.72.101.252:8080/live/1360.m3u8
+#EXTINF:-1 tvg-id="ZeeMarathi.in@SD" tvg-country="IN" tvg-name="Zee Marathi (576p)" x-discovery-source-country="IN" group-title="New Backups",Zee Marathi (576p)
+http://103.72.101.252:8080/live/445.m3u8
+#EXTINF:-1 tvg-id="ZeeMarathi.in@HD" tvg-country="IN" tvg-name="Zee Marathi HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee Marathi HD (1080p)
+http://51.75.127.199:3141/zeemarathihd/index.m3u8
+#EXTINF:-1 tvg-id="ZeePower.in@HD" tvg-country="IN" tvg-name="Zee Power HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee Power HD (1080p)
+http://51.75.127.199:3141/zeepowerhd/index.m3u8
+#EXTINF:-1 tvg-id="ZeeTalkies.in@HD" tvg-country="IN" tvg-name="Zee Talkies HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee Talkies HD (1080p)
+http://51.75.127.199:3141/zeetalkieshd/index.m3u8
+#EXTINF:-1 tvg-id="ZeeTelugu.in@HD" tvg-country="IN" tvg-name="Zee Telugu HD (576p)" x-discovery-source-country="IN" group-title="New Backups",Zee Telugu HD (576p)
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8
+#EXTINF:-1 tvg-id="ZeeTV.in@HD" tvg-country="IN" tvg-name="Zee TV HD (1080p)" x-discovery-source-country="IN" group-title="New Backups",Zee TV HD (1080p)
+http://103.135.253.32:8080/ZEE-TV/index.m3u8
+#EXTINF:-1 tvg-id="ZeeTV.in@SD" tvg-country="IN" tvg-name="Zee TV (576p)" x-discovery-source-country="IN" group-title="New Backups",Zee TV (576p)
+http://103.151.60.162:2122/play/a01u/index.m3u8?hls
+#EXTINF:-1 tvg-id="ZeeTV.in@SD" tvg-country="IN" tvg-name="Zee TV (576p)" x-discovery-source-country="IN" group-title="New Backups",Zee TV (576p)
+http://51.75.127.199:3141/zeetv/index.m3u8
+#EXTINF:-1 tvg-id="Zing.in@SD" tvg-country="IN" tvg-name="Zing! (576p)" x-discovery-source-country="IN" group-title="New Backups",Zing! (576p)
+http://103.72.101.252:8080/live/585.m3u8
 #EXTINF:-1 tvg-id="8XM.pk@SD" tvg-name="8XM" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/8xm.png" channel-id="8XM.pk@SD" tvg-country="PK" tvg-language="urd" group-title="Review",8XM
 https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 #EXTINF:-1 tvg-id="9XJalwa.in" tvg-name="9X Jalwa" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/jalwa.png" channel-id="9XJalwa.in" tvg-country="IN" tvg-language="hin" group-title="Review",9X Jalwa
