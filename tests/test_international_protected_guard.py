@@ -73,7 +73,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
     def test_playlist_url_counts_supply_baseline_for_health_reorganization(self):
         shared = "https://example.test/shared.m3u8"
         source = (
-            "#EXTM3U\\n"
+            "#EXTM3U\n"
             + entry("History TV18 Hindi", "Documentary & Wildlife", shared)
             + entry("history", "Review", shared)
         )
