@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T06:46:11.410635+00:00",
+  "generated_at_utc": "2026-12-24T08:54:35.755271+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -12,7 +12,7 @@
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "bf92f818bb9c502211e12f59394f7914fc468634c417d6488100d2163191cff0",
-    "International-Playlist.m3u": "7bc2ea828448ac8c675017108bb336a4adc12a70ee1fcde7f00e498d14eb0114"
+    "International-Playlist.m3u": "3f026cfc33fb97f98f43b5ad0462aa09cc9f1f48da4f597923cbdcb8f78db7b4"
   },
   "status_counts": {
     "needs_review": 4815,
@@ -33965,19 +33965,6 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 2133,
-      "channel_name": "Hadi TV Dua",
-      "tvg_id": "HadiTVDua.pk",
-      "channel_id": "HadiTVDua.pk",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hadi-tv-1-38c0fcb267a0bae57a0e.png",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
-      "registry_conflict": ""
-    },
-    {
-      "playlist": "International-Playlist.m3u",
-      "line": 2135,
       "channel_name": "Ishtar TV",
       "tvg_id": "IshtarTV.iq@SD",
       "channel_id": "IshtarTV.iq@SD",
@@ -33990,7 +33977,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2137,
+      "line": 2135,
       "channel_name": "Quran TV",
       "tvg_id": "QuranTV.iq",
       "channel_id": "QuranTV.iq",
@@ -34003,7 +33990,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2139,
+      "line": 2137,
       "channel_name": "7 RadioVisione",
       "tvg_id": "7RadioVisione.it@HD",
       "channel_id": "7RadioVisione.it@HD",
@@ -34016,7 +34003,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2141,
+      "line": 2139,
       "channel_name": "70-80 TV",
       "tvg_id": "7080TV.it@SD",
       "channel_id": "7080TV.it@SD",
@@ -34029,7 +34016,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2143,
+      "line": 2141,
       "channel_name": "Company TV",
       "tvg_id": "CompanyTV.it@SD",
       "channel_id": "CompanyTV.it@SD",
@@ -34042,7 +34029,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2145,
+      "line": 2143,
       "channel_name": "Deejay TV",
       "tvg_id": "DeejayTV.it",
       "channel_id": "DeejayTV.it",
@@ -34055,7 +34042,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2147,
+      "line": 2145,
       "channel_name": "Euro Indie Music Chart TV",
       "tvg_id": "EuroIndieMusicChartTV.it@SD",
       "channel_id": "EuroIndieMusicChartTV.it@SD",
@@ -34068,7 +34055,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2149,
+      "line": 2147,
       "channel_name": "Kiss Kiss Italia TV",
       "tvg_id": "ATV",
       "channel_id": "ATV",
@@ -34081,7 +34068,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2151,
+      "line": 2149,
       "channel_name": "Kiss Kiss Napoli TV",
       "tvg_id": "KissKissNapoliTV.it@SD",
       "channel_id": "KissKissNapoliTV.it@SD",
@@ -34094,7 +34081,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2153,
+      "line": 2151,
       "channel_name": "Kiss Kiss TV",
       "tvg_id": "KissKissTV.it@SD",
       "channel_id": "KissKissTV.it@SD",
@@ -34107,7 +34094,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2155,
+      "line": 2153,
       "channel_name": "La7 Cinema",
       "tvg_id": "La7Cinema.it@HD",
       "channel_id": "La7Cinema.it@HD",
@@ -34120,7 +34107,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2157,
+      "line": 2155,
       "channel_name": "m2o TV",
       "tvg_id": "m2oTV.it@SD",
       "channel_id": "m2oTV.it@SD",
@@ -34133,7 +34120,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2159,
+      "line": 2157,
       "channel_name": "R101 TV",
       "tvg_id": "R101TV.it",
       "channel_id": "R101TV.it",
@@ -34146,7 +34133,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2161,
+      "line": 2159,
       "channel_name": "Radiofreccia",
       "tvg_id": "Radiofreccia.it@SD",
       "channel_id": "Radiofreccia.it@SD",
@@ -34159,7 +34146,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2163,
+      "line": 2161,
       "channel_name": "RadioItaliaTV",
       "tvg_id": "RadioItaliaTV.it",
       "channel_id": "RadioItaliaTV.it",
@@ -34172,7 +34159,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2165,
+      "line": 2163,
       "channel_name": "Rai Movie",
       "tvg_id": "RaiMovie.it@HD",
       "channel_id": "RaiMovie.it@HD",
@@ -34185,7 +34172,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2167,
+      "line": 2165,
       "channel_name": "RDS Social TV",
       "tvg_id": "RDSSocialTV.it",
       "channel_id": "RDSSocialTV.it",
@@ -34198,7 +34185,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2169,
+      "line": 2167,
       "channel_name": "RTL 102.5",
       "tvg_id": "RTL1025TV.it",
       "channel_id": "RTL1025TV.it",
@@ -34211,7 +34198,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2171,
+      "line": 2169,
       "channel_name": "RTL 102.5 Best",
       "tvg_id": "RTL1025Best.it@SD",
       "channel_id": "RTL1025Best.it@SD",
@@ -34224,7 +34211,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2173,
+      "line": 2171,
       "channel_name": "RTL 102.5 Bro&Sis",
       "tvg_id": "RTL1025BroSis.it@SD",
       "channel_id": "RTL1025BroSis.it@SD",
@@ -34237,7 +34224,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2175,
+      "line": 2173,
       "channel_name": "RTL 102.5 Caliente",
       "tvg_id": "RTL1025Caliente.it@SD",
       "channel_id": "RTL1025Caliente.it@SD",
@@ -34250,7 +34237,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2177,
+      "line": 2175,
       "channel_name": "RTL 102.5 Disco",
       "tvg_id": "RTL1025Disco.it@SD",
       "channel_id": "RTL1025Disco.it@SD",
@@ -34263,7 +34250,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2179,
+      "line": 2177,
       "channel_name": "RTL 102.5 Napule",
       "tvg_id": "RTL1025Napule.it@SD",
       "channel_id": "RTL1025Napule.it@SD",
@@ -34276,7 +34263,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2181,
+      "line": 2179,
       "channel_name": "RTL 102.5 Traffic",
       "tvg_id": "RTL1025Traffic.it@SD",
       "channel_id": "RTL1025Traffic.it@SD",
@@ -34289,7 +34276,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2183,
+      "line": 2181,
       "channel_name": "RTL 102.5 TV",
       "tvg_id": "RTL1025TV.it@SD",
       "channel_id": "RTL1025TV.it@SD",
@@ -34302,7 +34289,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2185,
+      "line": 2183,
       "channel_name": "Sky Cinema Comedy",
       "tvg_id": "SkyCinemaComedy.it@SD",
       "channel_id": "SkyCinemaComedy.it@SD",
@@ -34315,7 +34302,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2187,
+      "line": 2185,
       "channel_name": "Sky Cinema Drama",
       "tvg_id": "SkyCinemaDrama.it@SD",
       "channel_id": "SkyCinemaDrama.it@SD",
@@ -34328,7 +34315,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2189,
+      "line": 2187,
       "channel_name": "Sky Primafila 1",
       "tvg_id": "SkyPrimafila1.it@SD",
       "channel_id": "SkyPrimafila1.it@SD",
@@ -34341,7 +34328,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2191,
+      "line": 2189,
       "channel_name": "Sky Primafila 2",
       "tvg_id": "SkyPrimafila2.it@SD",
       "channel_id": "SkyPrimafila2.it@SD",
@@ -34354,7 +34341,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2193,
+      "line": 2191,
       "channel_name": "Sky Primafila 4",
       "tvg_id": "SkyPrimafila4.it@SD",
       "channel_id": "SkyPrimafila4.it@SD",
@@ -34367,7 +34354,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2195,
+      "line": 2193,
       "channel_name": "Sky Primafila 5",
       "tvg_id": "SkyPrimafila5.it@SD",
       "channel_id": "SkyPrimafila5.it@SD",
@@ -34380,7 +34367,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2197,
+      "line": 2195,
       "channel_name": "Sky Primafila 10",
       "tvg_id": "SkyPrimafila10.it@SD",
       "channel_id": "SkyPrimafila10.it@SD",
@@ -34393,7 +34380,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2199,
+      "line": 2197,
       "channel_name": "Sky Primafila 16",
       "tvg_id": "SkyPrimafila16.it@SD",
       "channel_id": "SkyPrimafila16.it@SD",
@@ -34406,7 +34393,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2201,
+      "line": 2199,
       "channel_name": "Sky Primafila 18",
       "tvg_id": "SkyPrimafila18.it@SD",
       "channel_id": "SkyPrimafila18.it@SD",
@@ -34419,7 +34406,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2203,
+      "line": 2201,
       "channel_name": "SportOutdoor tv",
       "tvg_id": "SportOutdoorTV.it",
       "channel_id": "SportOutdoorTV.it",
@@ -34432,7 +34419,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2205,
+      "line": 2203,
       "channel_name": "V2 Beat",
       "tvg_id": "custom.v2beat",
       "channel_id": "custom.v2beat",
@@ -34445,7 +34432,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2207,
+      "line": 2205,
       "channel_name": "ADN TV+",
       "tvg_id": "ADNTVPlus.fr",
       "channel_id": "ADNTVPlus.fr",
@@ -34458,7 +34445,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2209,
+      "line": 2207,
       "channel_name": "Amou Yazid TV",
       "tvg_id": "AmouYazidTV.dz@SD",
       "channel_id": "AmouYazidTV.dz@SD",
@@ -34471,7 +34458,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2211,
+      "line": 2209,
       "channel_name": "Aqlvoy",
       "tvg_id": "Aqlvoy.uz@SD",
       "channel_id": "Aqlvoy.uz@SD",
@@ -34484,7 +34471,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2213,
+      "line": 2211,
       "channel_name": "Atfal & Mawaheb TV",
       "tvg_id": "AtfalMawahebTV.sa@SD",
       "channel_id": "AtfalMawahebTV.sa@SD",
@@ -34497,7 +34484,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2215,
+      "line": 2213,
       "channel_name": "Baby Shark TV",
       "tvg_id": "BabySharkTV.us",
       "channel_id": "BabySharkTV.us",
@@ -34510,7 +34497,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2217,
+      "line": 2215,
       "channel_name": "Baby Time",
       "tvg_id": "BabyTime.ru@SD",
       "channel_id": "BabyTime.ru@SD",
@@ -34523,7 +34510,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2219,
+      "line": 2217,
       "channel_name": "BabyFirst",
       "tvg_id": "BabyFirst.us@US",
       "channel_id": "BabyFirst.us@US",
@@ -34536,7 +34523,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2221,
+      "line": 2219,
       "channel_name": "BabyFirst Spanish",
       "tvg_id": "custom.babyfirst-spanish",
       "channel_id": "custom.babyfirst-spanish",
@@ -34549,7 +34536,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2223,
+      "line": 2221,
       "channel_name": "Balapan",
       "tvg_id": "Balapan.kz@HD",
       "channel_id": "Balapan.kz@HD",
@@ -34562,7 +34549,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2225,
+      "line": 2223,
       "channel_name": "Bang Bang TV",
       "tvg_id": "BangBangTV",
       "channel_id": "BangBangTV",
@@ -34575,7 +34562,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2227,
+      "line": 2225,
       "channel_name": "Barbie and Friends",
       "tvg_id": "custom.barbieandfriends",
       "channel_id": "custom.barbieandfriends",
@@ -34588,7 +34575,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2229,
+      "line": 2227,
       "channel_name": "BeJoy.kids",
       "tvg_id": "BeJoykids.it@HD",
       "channel_id": "BeJoykids.it@HD",
@@ -34601,7 +34588,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2231,
+      "line": 2229,
       "channel_name": "Boing (Italy)",
       "tvg_id": "Boing.it@HD",
       "channel_id": "Boing.it@HD",
@@ -34614,7 +34601,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2233,
+      "line": 2231,
       "channel_name": "Bolajon",
       "tvg_id": "Bolajon.uz@SD",
       "channel_id": "Bolajon.uz@SD",
@@ -34627,7 +34614,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2235,
+      "line": 2233,
       "channel_name": "Boomerang",
       "tvg_id": "Boomerang.us@SD",
       "channel_id": "Boomerang.us@SD",
@@ -34640,7 +34627,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2237,
+      "line": 2235,
       "channel_name": "Boomerang",
       "tvg_id": "custom.boomerang",
       "channel_id": "custom.boomerang",
@@ -34653,7 +34640,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2239,
+      "line": 2237,
       "channel_name": "Caillou",
       "tvg_id": "Caillou.fr@SD",
       "channel_id": "Caillou.fr@SD",
@@ -34666,7 +34653,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2241,
+      "line": 2239,
       "channel_name": "Camp Spoopy",
       "tvg_id": "CampSpoopy.us@SD",
       "channel_id": "CampSpoopy.us@SD",
@@ -34679,7 +34666,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2243,
+      "line": 2241,
       "channel_name": "Carousel +4",
       "tvg_id": "Carousel.ru@Plus4",
       "channel_id": "Carousel.ru@Plus4",
@@ -34692,7 +34679,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2245,
+      "line": 2243,
       "channel_name": "Cartoon Network CEE Czech Republic",
       "tvg_id": "CartoonNetworkCEE.uk@CzechRepublic",
       "channel_id": "CartoonNetworkCEE.uk@CzechRepublic",
@@ -34705,7 +34692,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2247,
+      "line": 2245,
       "channel_name": "Cartoon Network CEE Ukraine",
       "tvg_id": "CartoonNetworkCEE.uk@Ukraine",
       "channel_id": "CartoonNetworkCEE.uk@Ukraine",
@@ -34718,7 +34705,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2249,
+      "line": 2247,
       "channel_name": "Cartoon Network Latin America South Atlantic",
       "tvg_id": "CartoonNetworkLatinAmerica.us@SouthAtlantic",
       "channel_id": "CartoonNetworkLatinAmerica.us@SouthAtlantic",
@@ -34731,7 +34718,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2251,
+      "line": 2249,
       "channel_name": "Cartoonito",
       "tvg_id": "Cartoonito.it@HD",
       "channel_id": "Cartoonito.it@HD",
@@ -34744,7 +34731,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2253,
+      "line": 2251,
       "channel_name": "Cartoonito CEE Czechia",
       "tvg_id": "CartoonitoCEE.uk@Czechia",
       "channel_id": "CartoonitoCEE.uk@Czechia",
@@ -34757,7 +34744,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2255,
+      "line": 2253,
       "channel_name": "Cartoonito Latin America",
       "tvg_id": "custom.cartoonitolatinamerica",
       "channel_id": "custom.cartoonitolatinamerica",
@@ -34770,7 +34757,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2257,
+      "line": 2255,
       "channel_name": "CCTV-14",
       "tvg_id": "CCTV14.cn@HD",
       "channel_id": "CCTV14.cn@HD",
@@ -34783,7 +34770,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2259,
+      "line": 2257,
       "channel_name": "Chikitoonz",
       "tvg_id": "Chikitoonz.pe@SD",
       "channel_id": "Chikitoonz.pe@SD",
@@ -34796,7 +34783,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2261,
+      "line": 2259,
       "channel_name": "Clan (RTVE)",
       "tvg_id": "custom.clanrtve",
       "channel_id": "custom.clanrtve",
@@ -34809,7 +34796,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2263,
+      "line": 2261,
       "channel_name": "CT Decko",
       "tvg_id": "CTDecko.cz@SD",
       "channel_id": "CTDecko.cz@SD",
@@ -34822,7 +34809,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2265,
+      "line": 2263,
       "channel_name": "Detskiy",
       "tvg_id": "Detskiy.ru@SD",
       "channel_id": "Detskiy.ru@SD",
@@ -34835,7 +34822,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2267,
+      "line": 2265,
       "channel_name": "Discovery Kids Brazil",
       "tvg_id": "custom.discoverykidsbrazil",
       "channel_id": "custom.discoverykidsbrazil",
@@ -34844,6 +34831,19 @@
       "registry_match": "none",
       "source_url": "",
       "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 2267,
+      "channel_name": "Discovery Kids Latin America",
+      "tvg_id": "DiscoveryKidsLatinAmerica.us@Panregional",
+      "channel_id": "DiscoveryKidsLatinAmerica.us@Panregional",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-kids-latin-america-387f33e092.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+      "reason": "IPTV-org exact ID: DiscoveryKidsLatinAmerica.us IPTV-org public logo dataset Source page: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
       "registry_conflict": ""
     },
     {
@@ -34862,19 +34862,6 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 2271,
-      "channel_name": "Discovery Kids Latin America",
-      "tvg_id": "DiscoveryKidsLatinAmerica.us@Panregional",
-      "channel_id": "DiscoveryKidsLatinAmerica.us@Panregional",
-      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/discovery-kids-latin-america-387f33e092.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
-      "reason": "IPTV-org exact ID: DiscoveryKidsLatinAmerica.us IPTV-org public logo dataset Source page: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
-      "registry_conflict": ""
-    },
-    {
-      "playlist": "International-Playlist.m3u",
-      "line": 2273,
       "channel_name": "Discovery Kids Latin America Colombia",
       "tvg_id": "DiscoveryKidsLatinAmerica.us@Colombia",
       "channel_id": "DiscoveryKidsLatinAmerica.us@Colombia",
@@ -34887,7 +34874,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2275,
+      "line": 2273,
       "channel_name": "Disney Channel",
       "tvg_id": "DisneyChannel.in@HD",
       "channel_id": "DisneyChannel.in@HD",
@@ -34900,7 +34887,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2277,
+      "line": 2275,
       "channel_name": "Disney Channel (Bulgaria)",
       "tvg_id": "DisneyChannel.bg@SD",
       "channel_id": "DisneyChannel.bg@SD",
@@ -34913,7 +34900,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2279,
+      "line": 2277,
       "channel_name": "Disney Channel (Czech Republic)",
       "tvg_id": "DisneyChannel.cz@SD",
       "channel_id": "DisneyChannel.cz@SD",
@@ -34926,7 +34913,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2281,
+      "line": 2279,
       "channel_name": "Disney Channel (Hungary)",
       "tvg_id": "DisneyChannel.hu@SD",
       "channel_id": "DisneyChannel.hu@SD",
@@ -34939,7 +34926,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2283,
+      "line": 2281,
       "channel_name": "Disney Channel (Poland)",
       "tvg_id": "DisneyChannel.pl@HD",
       "channel_id": "DisneyChannel.pl@HD",
@@ -34952,7 +34939,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2285,
+      "line": 2283,
       "channel_name": "Disney Channel Latin America Center",
       "tvg_id": "DisneyChannelLatinAmerica.ar@Center",
       "channel_id": "DisneyChannelLatinAmerica.ar@Center",
@@ -34965,7 +34952,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2287,
+      "line": 2285,
       "channel_name": "Disney Channel Latin America Mexico",
       "tvg_id": "DisneyChannelLatinAmerica.ar@Mexico",
       "channel_id": "DisneyChannelLatinAmerica.ar@Mexico",
@@ -34978,7 +34965,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2289,
+      "line": 2287,
       "channel_name": "Disney Jr",
       "tvg_id": "DisneyJr.us",
       "channel_id": "DisneyJr.us",
@@ -34991,7 +34978,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2291,
+      "line": 2289,
       "channel_name": "Disney Jr. Latin America",
       "tvg_id": "DisneyJrLatinAmerica.ar@North",
       "channel_id": "DisneyJrLatinAmerica.ar@North",
@@ -35004,7 +34991,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2293,
+      "line": 2291,
       "channel_name": "Disney Junior (Czech Republic)",
       "tvg_id": "DisneyJunior.cz@SD",
       "channel_id": "DisneyJunior.cz@SD",
@@ -35017,7 +35004,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2295,
+      "line": 2293,
       "channel_name": "Disney XD",
       "tvg_id": "DisneyXD.us",
       "channel_id": "DisneyXD.us",
@@ -35030,7 +35017,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2297,
+      "line": 2295,
       "channel_name": "Duck TV",
       "tvg_id": "DuckTV.us",
       "channel_id": "DuckTV.us",
@@ -35043,7 +35030,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2299,
+      "line": 2297,
       "channel_name": "EBS Kids",
       "tvg_id": "EBSKids.kr@SD",
       "channel_id": "EBSKids.kr@SD",
@@ -35056,7 +35043,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2301,
+      "line": 2299,
       "channel_name": "Epic Kids",
       "tvg_id": "EpicKids.in@Digital",
       "channel_id": "EpicKids.in@Digital",
@@ -35069,7 +35056,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2303,
+      "line": 2301,
       "channel_name": "ETV 2",
       "tvg_id": "ETV2.ee@SD",
       "channel_id": "ETV2.ee@SD",
@@ -35082,7 +35069,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2305,
+      "line": 2303,
       "channel_name": "FunBox",
       "tvg_id": "FunBox.cl@SD",
       "channel_id": "FunBox.cl@SD",
@@ -35095,7 +35082,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2307,
+      "line": 2305,
       "channel_name": "Gulli",
       "tvg_id": "Gulli.fr@SD",
       "channel_id": "Gulli.fr@SD",
@@ -35108,7 +35095,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2309,
+      "line": 2307,
       "channel_name": "Gulli Girl",
       "tvg_id": "GulliGirl.ru@SD",
       "channel_id": "GulliGirl.ru@SD",
@@ -35121,7 +35108,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2311,
+      "line": 2309,
       "channel_name": "HappyKids",
       "tvg_id": "HappyKids.us@SD",
       "channel_id": "HappyKids.us@SD",
@@ -35134,7 +35121,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2313,
+      "line": 2311,
       "channel_name": "Hooray Kids",
       "tvg_id": "custom.hooraykids",
       "channel_id": "custom.hooraykids",
@@ -35147,7 +35134,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2315,
+      "line": 2313,
       "channel_name": "Iunior TV",
       "tvg_id": "IuniorTV.it@SD",
       "channel_id": "IuniorTV.it@SD",
@@ -35160,7 +35147,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2317,
+      "line": 2315,
       "channel_name": "JimJam",
       "tvg_id": "JimJam.hu@SD",
       "channel_id": "JimJam.hu@SD",
@@ -35173,7 +35160,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2319,
+      "line": 2317,
       "channel_name": "Kartoon Channel!",
       "tvg_id": "KartoonChannel.us",
       "channel_id": "KartoonChannel.us",
@@ -35186,7 +35173,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2321,
+      "line": 2319,
       "channel_name": "KidsFlix",
       "tvg_id": "KidsFlix.us@SD",
       "channel_id": "KidsFlix.us@SD",
@@ -35199,7 +35186,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2323,
+      "line": 2321,
       "channel_name": "KiKA",
       "tvg_id": "KiKA.de",
       "channel_id": "KiKA.de",
@@ -35212,7 +35199,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2325,
+      "line": 2323,
       "channel_name": "Kölyökklub",
       "tvg_id": "Kolyokklub.hu@SD",
       "channel_id": "Kolyokklub.hu@SD",
@@ -35225,7 +35212,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2327,
+      "line": 2325,
       "channel_name": "Lale",
       "tvg_id": "Lale.ua@SD",
       "channel_id": "Lale.ua@SD",
@@ -35238,7 +35225,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2329,
+      "line": 2327,
       "channel_name": "Lego Channel",
       "tvg_id": "LegoChannel.us@SD",
       "channel_id": "LegoChannel.us@SD",
@@ -35251,7 +35238,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2331,
+      "line": 2329,
       "channel_name": "LooLoo Kids TV",
       "tvg_id": "custom.loolookidstv",
       "channel_id": "custom.loolookidstv",
@@ -35264,7 +35251,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2333,
+      "line": 2331,
       "channel_name": "Mattel Jr",
       "tvg_id": "custom.matteljr",
       "channel_id": "custom.matteljr",
@@ -35277,7 +35264,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2335,
+      "line": 2333,
       "channel_name": "MBC 3 USA",
       "tvg_id": "MBC3USA.us@SD",
       "channel_id": "MBC3USA.us@SD",
@@ -35290,7 +35277,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2337,
+      "line": 2335,
       "channel_name": "MeTV Toons",
       "tvg_id": "MeTVToons.us",
       "channel_id": "MeTVToons.us",
@@ -35303,7 +35290,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2339,
+      "line": 2337,
       "channel_name": "Minika Cocuk",
       "tvg_id": "MinikaCocuk.tr@SD",
       "channel_id": "MinikaCocuk.tr@SD",
@@ -35316,7 +35303,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2341,
+      "line": 2339,
       "channel_name": "Minika Go",
       "tvg_id": "MinikaGo.tr@SD",
       "channel_id": "MinikaGo.tr@SD",
@@ -35329,7 +35316,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2343,
+      "line": 2341,
       "channel_name": "Minimax (Hungary)",
       "tvg_id": "Minimax.hu@SD",
       "channel_id": "Minimax.hu@SD",
@@ -35342,7 +35329,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2345,
+      "line": 2343,
       "channel_name": "Minimax CEE",
       "tvg_id": "MinimaxCEE.cz@SD",
       "channel_id": "MinimaxCEE.cz@SD",
@@ -35355,7 +35342,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2347,
+      "line": 2345,
       "channel_name": "Moonbug Kids",
       "tvg_id": "MoonbugKids.uk",
       "channel_id": "MoonbugKids.uk",
@@ -35368,7 +35355,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2349,
+      "line": 2347,
       "channel_name": "Mr Bean Animated",
       "tvg_id": "MrBeanAnimated.uk",
       "channel_id": "MrBeanAnimated.uk",
@@ -35381,7 +35368,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2351,
+      "line": 2349,
       "channel_name": "Nick Jr",
       "tvg_id": "custom.nickjr",
       "channel_id": "custom.nickjr",
@@ -35394,7 +35381,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2353,
+      "line": 2351,
       "channel_name": "Nick Jr CEE",
       "tvg_id": "custom.nickjrcee",
       "channel_id": "custom.nickjrcee",
@@ -35407,7 +35394,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2355,
+      "line": 2353,
       "channel_name": "Nick Jr. (Czech Republic)",
       "tvg_id": "NickJr.cz@SD",
       "channel_id": "NickJr.cz@SD",
@@ -35420,7 +35407,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2357,
+      "line": 2355,
       "channel_name": "Nick Jr. (Italy)",
       "tvg_id": "NickJr.it@SD",
       "channel_id": "NickJr.it@SD",
@@ -35433,7 +35420,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2359,
+      "line": 2357,
       "channel_name": "Nick Jr. (United States)",
       "tvg_id": "NickJr.us@East",
       "channel_id": "NickJr.us@East",
@@ -35446,7 +35433,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2361,
+      "line": 2359,
       "channel_name": "Nickelodeon (Brazil)",
       "tvg_id": "Nickelodeon.br@SD",
       "channel_id": "Nickelodeon.br@SD",
@@ -35459,7 +35446,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2363,
+      "line": 2361,
       "channel_name": "Nickelodeon (Czech Republic)",
       "tvg_id": "Nickelodeon.cz@SD",
       "channel_id": "Nickelodeon.cz@SD",
@@ -35472,7 +35459,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2365,
+      "line": 2363,
       "channel_name": "Nickelodeon (Germany)",
       "tvg_id": "Nickelodeon.de@SD",
       "channel_id": "Nickelodeon.de@SD",
@@ -35485,7 +35472,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2367,
+      "line": 2365,
       "channel_name": "Nickelodeon (Hungary)",
       "tvg_id": "Nickelodeon.hu@SD",
       "channel_id": "Nickelodeon.hu@SD",
@@ -35498,7 +35485,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2369,
+      "line": 2367,
       "channel_name": "Nickelodeon Arabia",
       "tvg_id": "custom.nickelodeonarabia",
       "channel_id": "custom.nickelodeonarabia",
@@ -35511,7 +35498,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2371,
+      "line": 2369,
       "channel_name": "Nickelodeon CIS",
       "tvg_id": "NickelodeonCIS.kz@SD",
       "channel_id": "NickelodeonCIS.kz@SD",
@@ -35524,7 +35511,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2373,
+      "line": 2371,
       "channel_name": "Nickelodeon Latin America",
       "tvg_id": "custom.nickelodeonlatinamerica",
       "channel_id": "custom.nickelodeonlatinamerica",
@@ -35537,7 +35524,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2375,
+      "line": 2373,
       "channel_name": "Nicktoons",
       "tvg_id": "custom.nicktoons",
       "channel_id": "custom.nicktoons",
@@ -35550,7 +35537,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2377,
+      "line": 2375,
       "channel_name": "Nicktoons (Hungary)",
       "tvg_id": "Nicktoons.hu@SD",
       "channel_id": "Nicktoons.hu@SD",
@@ -35563,7 +35550,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2379,
+      "line": 2377,
       "channel_name": "Nicktoons CEE",
       "tvg_id": "custom.nicktoonscee",
       "channel_id": "custom.nicktoonscee",
@@ -35576,7 +35563,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2381,
+      "line": 2379,
       "channel_name": "Nicktoons CIS",
       "tvg_id": "NicktoonsCIS.ru@SD",
       "channel_id": "NicktoonsCIS.ru@SD",
@@ -35589,7 +35576,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2383,
+      "line": 2381,
       "channel_name": "Ninja Kidz TV",
       "tvg_id": "NinjaKidzTV.us@SD",
       "channel_id": "NinjaKidzTV.us@SD",
@@ -35602,7 +35589,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2385,
+      "line": 2383,
       "channel_name": "ON Kids",
       "tvg_id": "ONKids.vn@SD",
       "channel_id": "ONKids.vn@SD",
@@ -35615,7 +35602,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2387,
+      "line": 2385,
       "channel_name": "PBS Kids",
       "tvg_id": "PBSKids.us@SD",
       "channel_id": "PBSKids.us@SD",
@@ -35628,7 +35615,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2389,
+      "line": 2387,
       "channel_name": "Peques TV",
       "tvg_id": "PequesTV.pe@SD",
       "channel_id": "PequesTV.pe@SD",
@@ -35641,7 +35628,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2391,
+      "line": 2389,
       "channel_name": "Plim Plim",
       "tvg_id": "custom.plim-plim",
       "channel_id": "custom.plim-plim",
@@ -35654,7 +35641,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2393,
+      "line": 2391,
       "channel_name": "Pogo",
       "tvg_id": "Pogo.in",
       "channel_id": "Pogo.in",
@@ -35667,7 +35654,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2395,
+      "line": 2393,
       "channel_name": "Polsat JimJam",
       "tvg_id": "PolsatJimJam.pl@SD",
       "channel_id": "PolsatJimJam.pl@SD",
@@ -35680,7 +35667,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2397,
+      "line": 2395,
       "channel_name": "POP",
       "tvg_id": "Pop.uk",
       "channel_id": "Pop.uk",
@@ -35693,7 +35680,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2399,
+      "line": 2397,
       "channel_name": "Powerkids Kartoon Channel",
       "tvg_id": "PowerkidsKartoonChannel.us",
       "channel_id": "PowerkidsKartoonChannel.us",
@@ -35706,7 +35693,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2401,
+      "line": 2399,
       "channel_name": "RetroCrush",
       "tvg_id": "RetroCrush.us",
       "channel_id": "RetroCrush.us",
@@ -35719,7 +35706,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2403,
+      "line": 2401,
       "channel_name": "RiC",
       "tvg_id": "RiC.de@SD",
       "channel_id": "RiC.de@SD",
@@ -35732,7 +35719,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2405,
+      "line": 2403,
       "channel_name": "Ryan and Friends",
       "tvg_id": "RyanandFriends.us@SD",
       "channel_id": "RyanandFriends.us@SD",
@@ -35745,7 +35732,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2407,
+      "line": 2405,
       "channel_name": "Ryzhiy",
       "tvg_id": "Ryzhiy.ru@SD",
       "channel_id": "Ryzhiy.ru@SD",
@@ -35758,7 +35745,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2409,
+      "line": 2407,
       "channel_name": "Semillitas TV",
       "tvg_id": "custom.semillitastv",
       "channel_id": "custom.semillitastv",
@@ -35771,7 +35758,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2411,
+      "line": 2409,
       "channel_name": "Skwad Play",
       "tvg_id": "SkwadPlay.us@SD",
       "channel_id": "SkwadPlay.us@SD",
@@ -35784,7 +35771,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2413,
+      "line": 2411,
       "channel_name": "Smotrim 100% Detskoe",
       "tvg_id": "Smotrim100Detskoe.ru@SD",
       "channel_id": "Smotrim100Detskoe.ru@SD",
@@ -35797,7 +35784,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2415,
+      "line": 2413,
       "channel_name": "Smurf TV",
       "tvg_id": "SmurfTV.us",
       "channel_id": "SmurfTV.us",
@@ -35810,7 +35797,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2417,
+      "line": 2415,
       "channel_name": "Sonic The Hedgehog",
       "tvg_id": "custom.sonicthehedgehog",
       "channel_id": "custom.sonicthehedgehog",
@@ -35823,7 +35810,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2419,
+      "line": 2417,
       "channel_name": "Sony Yay!",
       "tvg_id": "SonyYay.in",
       "channel_id": "SonyYay.in",
@@ -35836,7 +35823,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2421,
+      "line": 2419,
       "channel_name": "Starz Kids & Family",
       "tvg_id": "StarzKidsFamily.us@East",
       "channel_id": "StarzKidsFamily.us@East",
@@ -35849,7 +35836,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2423,
+      "line": 2421,
       "channel_name": "Strawberry Shortcake",
       "tvg_id": "StrawberryShortcake.us",
       "channel_id": "StrawberryShortcake.us",
@@ -35862,7 +35849,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2425,
+      "line": 2423,
       "channel_name": "Super Simple Songs",
       "tvg_id": "SuperSimpleSongs.us@SD",
       "channel_id": "SuperSimpleSongs.us@SD",
@@ -35875,7 +35862,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2427,
+      "line": 2425,
       "channel_name": "Super!",
       "tvg_id": "Super.it@SD",
       "channel_id": "Super.it@SD",
@@ -35888,7 +35875,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2429,
+      "line": 2427,
       "channel_name": "Tamyr",
       "tvg_id": "Tamyr.ru@SD",
       "channel_id": "Tamyr.ru@SD",
@@ -35901,7 +35888,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2431,
+      "line": 2429,
       "channel_name": "The Jungle Book",
       "tvg_id": "TheJungleBook.in@SD",
       "channel_id": "TheJungleBook.in@SD",
@@ -35914,7 +35901,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2433,
+      "line": 2431,
       "channel_name": "TiJi",
       "tvg_id": "custom.tiji",
       "channel_id": "custom.tiji",
@@ -35927,7 +35914,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2435,
+      "line": 2433,
       "channel_name": "Tiny Pop",
       "tvg_id": "TinyPop.uk",
       "channel_id": "TinyPop.uk",
@@ -35940,7 +35927,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2437,
+      "line": 2435,
       "channel_name": "Tom and Jerry",
       "tvg_id": "custom.tom-and-jerry",
       "channel_id": "custom.tom-and-jerry",
@@ -35953,7 +35940,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2439,
+      "line": 2437,
       "channel_name": "Tooku",
       "tvg_id": "Tooku.ru",
       "channel_id": "Tooku.ru",
@@ -35966,7 +35953,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2441,
+      "line": 2439,
       "channel_name": "Toon Goggles Junior",
       "tvg_id": "ToonGogglesJunior.us",
       "channel_id": "ToonGogglesJunior.us",
@@ -35979,7 +35966,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2443,
+      "line": 2441,
       "channel_name": "Toonami Aftermath",
       "tvg_id": "ToonamiAftermath.us@East",
       "channel_id": "ToonamiAftermath.us@East",
@@ -35992,7 +35979,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2445,
+      "line": 2443,
       "channel_name": "Tooncast",
       "tvg_id": "Tooncast.us",
       "channel_id": "Tooncast.us",
@@ -36005,7 +35992,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2447,
+      "line": 2445,
       "channel_name": "Tooncast SouthAmerica",
       "tvg_id": "Tooncast.us@SouthAmerica",
       "channel_id": "Tooncast.us@SouthAmerica",
@@ -36018,7 +36005,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2449,
+      "line": 2447,
       "channel_name": "TraLaLa TV",
       "tvg_id": "TraLaLaTV.ro@SD",
       "channel_id": "TraLaLaTV.ro@SD",
@@ -36031,7 +36018,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2451,
+      "line": 2449,
       "channel_name": "TV2 Kids",
       "tvg_id": "TV2Kids.hu@SD",
       "channel_id": "TV2Kids.hu@SD",
@@ -36044,7 +36031,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2453,
+      "line": 2451,
       "channel_name": "TVC Arabic Kids",
       "tvg_id": "custom.tvcarabickids",
       "channel_id": "custom.tvcarabickids",
@@ -36057,7 +36044,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2455,
+      "line": 2453,
       "channel_name": "TVCARiB Kids & Teens",
       "tvg_id": "TVCARiBKidsTeens.sx",
       "channel_id": "TVCARiBKidsTeens.sx",
@@ -36070,7 +36057,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2457,
+      "line": 2455,
       "channel_name": "TVOKids",
       "tvg_id": "TVOKids.ca@SD",
       "channel_id": "TVOKids.ca@SD",
@@ -36083,7 +36070,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2459,
+      "line": 2457,
       "channel_name": "V gostyakh u skazki",
       "tvg_id": "Vgostyakhuskazki.ru@SD",
       "channel_id": "Vgostyakhuskazki.ru@SD",
@@ -36096,7 +36083,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2461,
+      "line": 2459,
       "channel_name": "Xtrema Cartoons",
       "tvg_id": "XtremaCartoons.ar@SD",
       "channel_id": "XtremaCartoons.ar@SD",
@@ -36109,7 +36096,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2463,
+      "line": 2461,
       "channel_name": "Yu-Gi-Oh!",
       "tvg_id": "YuGiOh.us@SD",
       "channel_id": "YuGiOh.us@SD",
@@ -36122,7 +36109,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2465,
+      "line": 2463,
       "channel_name": "Yu-Gi-Oh! en espanol",
       "tvg_id": "YuGiOhenespanol.us@SD",
       "channel_id": "YuGiOhenespanol.us@SD",
@@ -36135,7 +36122,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2467,
+      "line": 2465,
       "channel_name": "Aghani Aghani TV",
       "tvg_id": "AghaniAghaniTV.lb@SD",
       "channel_id": "AghaniAghaniTV.lb@SD",
@@ -36148,7 +36135,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2469,
+      "line": 2467,
       "channel_name": "Arabica TV",
       "tvg_id": "custom.arabica-tv",
       "channel_id": "custom.arabica-tv",
@@ -36161,7 +36148,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2471,
+      "line": 2469,
       "channel_name": "mfm",
       "tvg_id": "mfm.lb@HD",
       "channel_id": "mfm.lb@HD",
@@ -36174,7 +36161,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2473,
+      "line": 2471,
       "channel_name": "MTV Lebanon",
       "tvg_id": "MTVLebanon.lb@SD",
       "channel_id": "MTVLebanon.lb@SD",
@@ -36187,7 +36174,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2475,
+      "line": 2473,
       "channel_name": "One TV",
       "tvg_id": "OneTV.lb@SD",
       "channel_id": "OneTV.lb@SD",
@@ -36200,7 +36187,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2477,
+      "line": 2475,
       "channel_name": "OneFM",
       "tvg_id": "OneFM.lb@SD",
       "channel_id": "OneFM.lb@SD",
@@ -36213,7 +36200,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2479,
+      "line": 2477,
       "channel_name": "AYM Sports",
       "tvg_id": "M-Sports",
       "channel_id": "M-Sports",
@@ -36226,7 +36213,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2481,
+      "line": 2479,
       "channel_name": "Bandamax",
       "tvg_id": "Bandamax.mx@SD",
       "channel_id": "Bandamax.mx@SD",
@@ -36239,7 +36226,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2483,
+      "line": 2481,
       "channel_name": "CineLatino",
       "tvg_id": "CineLatino.mx@SD",
       "channel_id": "CineLatino.mx@SD",
@@ -36252,7 +36239,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2485,
+      "line": 2483,
       "channel_name": "Claro Cinema",
       "tvg_id": "ClaroCinema.mx@SD",
       "channel_id": "ClaroCinema.mx@SD",
@@ -36265,7 +36252,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2487,
+      "line": 2485,
       "channel_name": "Claro Sports 1",
       "tvg_id": "custom.clarosports1",
       "channel_id": "custom.clarosports1",
@@ -36278,7 +36265,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2489,
+      "line": 2487,
       "channel_name": "Conecta TV",
       "tvg_id": "ConectaTV.mx@SD",
       "channel_id": "ConectaTV.mx@SD",
@@ -36291,7 +36278,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2491,
+      "line": 2489,
       "channel_name": "De Pelicula Latin America",
       "tvg_id": "DePeliculaLatinAmerica.mx@SD",
       "channel_id": "DePeliculaLatinAmerica.mx@SD",
@@ -36304,7 +36291,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2493,
+      "line": 2491,
       "channel_name": "Filmex [ ]",
       "tvg_id": "Filmex.mx@SD",
       "channel_id": "Filmex.mx@SD",
@@ -36317,7 +36304,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2495,
+      "line": 2493,
       "channel_name": "Filmex Clasico [ ]",
       "tvg_id": "FilmexClasico.mx@SD",
       "channel_id": "FilmexClasico.mx@SD",
@@ -36330,7 +36317,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2497,
+      "line": 2495,
       "channel_name": "Lobo TV",
       "tvg_id": "LoboTV.mx@SD",
       "channel_id": "LoboTV.mx@SD",
@@ -36343,7 +36330,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2499,
+      "line": 2497,
       "channel_name": "Lucha Plus",
       "tvg_id": "Lucha Plus",
       "channel_id": "Lucha Plus",
@@ -36356,7 +36343,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2501,
+      "line": 2499,
       "channel_name": "MultiPremier",
       "tvg_id": "MultiPremier.mx@SD",
       "channel_id": "MultiPremier.mx@SD",
@@ -36369,7 +36356,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2503,
+      "line": 2501,
       "channel_name": "MyTime Movie Network",
       "tvg_id": "MyTimeMovieNetworkEast.us@SD",
       "channel_id": "MyTimeMovieNetworkEast.us@SD",
@@ -36382,7 +36369,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2505,
+      "line": 2503,
       "channel_name": "Popcorn Central",
       "tvg_id": "PopcornCentral.mx@SD",
       "channel_id": "PopcornCentral.mx@SD",
@@ -36395,7 +36382,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2507,
+      "line": 2505,
       "channel_name": "Sony Channel (Mexico)",
       "tvg_id": "SonyChannel.mx@SD",
       "channel_id": "SonyChannel.mx@SD",
@@ -36408,7 +36395,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2509,
+      "line": 2507,
       "channel_name": "TUDN MX",
       "tvg_id": "custom.tudnmx",
       "channel_id": "custom.tudnmx",
@@ -36421,7 +36408,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2511,
+      "line": 2509,
       "channel_name": "Vision Television",
       "tvg_id": "VisionTelevision.mx@SD",
       "channel_id": "VisionTelevision.mx@SD",
@@ -36434,7 +36421,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2513,
+      "line": 2511,
       "channel_name": "Warner Channel Mexico",
       "tvg_id": "WarnerChannel.us@Mexico",
       "channel_id": "WarnerChannel.us@Mexico",
@@ -36447,7 +36434,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2515,
+      "line": 2513,
       "channel_name": "360TuneBox",
       "tvg_id": "360TuneBox.nl@SD",
       "channel_id": "360TuneBox.nl@SD",
@@ -36460,7 +36447,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2517,
+      "line": 2515,
       "channel_name": "BEATTV",
       "tvg_id": "BEATTV.nl@SD",
       "channel_id": "BEATTV.nl@SD",
@@ -36473,7 +36460,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2519,
+      "line": 2517,
       "channel_name": "Dance TV",
       "tvg_id": "DanceTV.us",
       "channel_id": "DanceTV.us",
@@ -36486,7 +36473,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2521,
+      "line": 2519,
       "channel_name": "FashionBox",
       "tvg_id": "FashionBox.nl@SD",
       "channel_id": "FashionBox.nl@SD",
@@ -36499,7 +36486,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2523,
+      "line": 2521,
       "channel_name": "FomixTV",
       "tvg_id": "custom.fomixtv-nl-music",
       "channel_id": "custom.fomixtv-nl-music",
@@ -36512,7 +36499,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2525,
+      "line": 2523,
       "channel_name": "Qmusic",
       "tvg_id": "custom.qmusic",
       "channel_id": "custom.qmusic",
@@ -36525,7 +36512,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2527,
+      "line": 2525,
       "channel_name": "RadioNL TV",
       "tvg_id": "RadioNLTV.nl@SD",
       "channel_id": "RadioNLTV.nl@SD",
@@ -36538,7 +36525,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2529,
+      "line": 2527,
       "channel_name": "TMF",
       "tvg_id": "TMF.nl@HDFAST",
       "channel_id": "TMF.nl@HDFAST",
@@ -36551,7 +36538,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2531,
+      "line": 2529,
       "channel_name": "XITE",
       "tvg_id": "XITE.nl",
       "channel_id": "XITE.nl",
@@ -36564,7 +36551,7 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2533,
+      "line": 2531,
       "channel_name": "XITE 90s Throwback",
       "tvg_id": "custom.xite90sthrowback",
       "channel_id": "custom.xite90sthrowback",
@@ -36577,11 +36564,24 @@
     },
     {
       "playlist": "International-Playlist.m3u",
-      "line": 2535,
+      "line": 2533,
       "channel_name": "XITE Hits",
       "tvg_id": "XITEHits.nl",
       "channel_id": "XITEHits.nl",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/xite-hits.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "International-Playlist.m3u",
+      "line": 2535,
+      "channel_name": "Hadi TV Dua",
+      "tvg_id": "HadiTVDua.pk",
+      "channel_id": "HadiTVDua.pk",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hadi-tv-1-38c0fcb267a0bae57a0e.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",

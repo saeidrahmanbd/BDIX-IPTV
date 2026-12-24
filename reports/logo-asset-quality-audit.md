@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-24T06:45:58+00:00**
+Generated: **2026-12-24T08:54:26+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **bf92f818bb9c502211e12f59394f7914fc468634c417d6488100d2163191cff0**
-- International-Playlist.m3u SHA-256: **7bc2ea828448ac8c675017108bb336a4adc12a70ee1fcde7f00e498d14eb0114**
+- International-Playlist.m3u SHA-256: **3f026cfc33fb97f98f43b5ad0462aa09cc9f1f48da4f597923cbdcb8f78db7b4**
 
 ## Summary
 
@@ -2071,7 +2071,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Afarin TV | afarin-tv.png | Iraq |
 | International-Playlist.m3u | Amozhgary TV | amozhgary-tv-7ce77ef6727231d4a13b.png | Iraq |
 | International-Playlist.m3u | Hadi TV 1 | hadi-tv-1-38c0fcb267a0bae57a0e.png | Iraq |
-| International-Playlist.m3u | Hadi TV Dua | hadi-tv-1-38c0fcb267a0bae57a0e.png | Iraq |
 | International-Playlist.m3u | Ishtar TV | verified-ishtar-tv-sd-1080p-e96abfb835.png | Iraq |
 | International-Playlist.m3u | Quran TV | quran-tv.png | Iraq |
 | International-Playlist.m3u | 70-80 TV | 70-80-tv.png | Italy |
@@ -2145,6 +2144,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | FashionBox | fashion-tv-aa7f9461cf.png | Netherlands |
 | International-Playlist.m3u | RadioNL TV | radionl-tv-74c47e0f78.png | Netherlands |
 | International-Playlist.m3u | XITE 90s Throwback | 90s-throwback.png | Netherlands |
+| International-Playlist.m3u | Hadi TV Dua | hadi-tv-1-38c0fcb267a0bae57a0e.png | Pakistani |
 | International-Playlist.m3u | Ary Digital | arydigital.png | Pakistani |
 | International-Playlist.m3u | ARY Q TV | ary-q-tv.png | Pakistani |
 | International-Playlist.m3u | Falak TV | falak-tv.png | Pakistani |
