@@ -1977,12 +1977,12 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             header = canonical_iptv_header()
             candidate = (
                 '#EXTINF:-1 tvg-id="colorsbangla" tvg-name="Colors Bangla" tvg-country="IN" '
-                'group-title="New Channels",Colors Bangla\\n'
-                'https://example.org/colors-bangla.m3u8\\n'
+                'group-title="New Channels",Colors Bangla\n'
+                'https://example.org/colors-bangla.m3u8\n'
             )
             baseline.write_text(header, encoding="utf-8")
             playlist.write_text(header + candidate, encoding="utf-8")
-            report.write_text("# Report\\n", encoding="utf-8")
+            report.write_text("# Report\n", encoding="utf-8")
 
             with patch.dict(os.environ, {
                 "OFFICIAL_VALIDATOR_OUTCOME": "success",
