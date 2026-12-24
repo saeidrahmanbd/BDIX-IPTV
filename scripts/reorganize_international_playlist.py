@@ -163,12 +163,17 @@ def parse_playlist(text):
         blocks.append(current)
     return preamble, blocks
 
-def merge_new_rows_preserving_baseline(baseline_text: str, organized_text: str) -> str:
-    """Keep every pre-run block byte-identical; merge only newly discovered rows.
+def merge_new_rows_preserving_baseline(
+    baseline_text: str, organized_text: str, discovery_input_text: str | None = None
+) -> str:
+    """Restore the immutable baseline and merge only rows introduced by discovery.
 
-    The organizer may normalize or reclassify legacy rows internally. Those
-    transformations are discarded for pre-existing URLs. Only rows whose URLs
-    were absent from the immutable baseline are taken from its output.
+    When the post-discovery/pre-organization snapshot is supplied, its URL
+    difference from the baseline is the authoritative candidate allow-list.
+    Organizer output may legitimately omit or rewrite legacy rows while
+    classifying them; those edits are discarded and the original baseline
+    blocks are restored byte-for-byte. Only candidate URLs present in both the
+    discovery snapshot and organizer output can be appended.
     """
     baseline_preamble, baseline_blocks = parse_playlist(baseline_text)
     _, organized_blocks = parse_playlist(organized_text)
@@ -176,19 +181,31 @@ def merge_new_rows_preserving_baseline(baseline_text: str, organized_text: str) 
         stream_url_key(url_of(block)) for block in baseline_blocks if url_of(block)
     )
     remaining = baseline_counts.copy()
+    candidate_counts = None
+    if discovery_input_text is not None:
+        _, discovery_blocks = parse_playlist(discovery_input_text)
+        candidate_counts = Counter(
+            stream_url_key(url_of(block)) for block in discovery_blocks if url_of(block)
+        )
+        for key, count in baseline_counts.items():
+            candidate_counts[key] = max(0, candidate_counts[key] - count)
+
     new_blocks = []
     for block in organized_blocks:
         url = url_of(block)
         key = stream_url_key(url) if url else ""
         if key and remaining[key] > 0:
             remaining[key] -= 1
-        else:
+        elif key and (candidate_counts is None or candidate_counts[key] > 0):
             new_blocks.append(block)
+            if candidate_counts is not None:
+                candidate_counts[key] -= 1
+
     missing = {key: count for key, count in remaining.items() if count}
-    if missing:
+    if missing and candidate_counts is None:
         raise SystemExit(
             "Immutable International baseline rows were removed or had their URLs changed; "
-            "refusing to publish organizer output."
+            "refusing to publish organizer output without a discovery-input allow-list."
         )
 
     baseline_groups = [
@@ -1045,7 +1062,17 @@ def main():
     baseline_path = Path(os.environ.get("INTERNATIONAL_DISCOVERY_BASELINE", ""))
     if str(baseline_path) and baseline_path.is_file():
         baseline_text = baseline_path.read_text(encoding="utf-8-sig")
-        new_text = merge_new_rows_preserving_baseline(baseline_text, new_text)
+        discovery_input_value = os.environ.get("INTERNATIONAL_DISCOVERY_INPUT", "").strip()
+        discovery_input_path = Path(discovery_input_value) if discovery_input_value else None
+        if discovery_input_path is not None and not discovery_input_path.is_file():
+            raise SystemExit("International discovery-input snapshot is missing; refusing an unscoped merge.")
+        discovery_input_text = (
+            discovery_input_path.read_text(encoding="utf-8-sig")
+            if discovery_input_path is not None else None
+        )
+        new_text = merge_new_rows_preserving_baseline(
+            baseline_text, new_text, discovery_input_text
+        )
 
     _, final_blocks = parse_playlist(new_text)
     final_urls, groups_seen, group_counts = [], [], Counter()
