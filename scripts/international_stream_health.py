@@ -625,6 +625,12 @@ def apply_results(text, results, history, check_date, protected_master_urls=None
         for block in blocks
         if len(entry_urls := urls(block)) == 1
     )
+    active_urls = {
+        entry_urls[0]
+        for block in blocks
+        if group_of(block[0]).casefold() != REVIEW.casefold()
+        and len(entry_urls := urls(block)) == 1
+    }
     if protected_master_urls is None:
         protected_master_urls = master_primary_stream_urls()
     protected_master_urls = set(protected_master_urls)
@@ -748,12 +754,18 @@ def apply_results(text, results, history, check_date, protected_master_urls=None
                 action = "owner-review-preserved"
             elif state == "ok":
                 if current.casefold() == REVIEW.casefold():
-                    original = rec.get("original_group", "")
-                    target = _review_recovery_target(info, original, primary_keys, country_ids)
-                    if target and target.casefold() != REVIEW.casefold():
-                        info = set_group(info, target)
-                        current = target
-                        action = "restored-to-backup" if target == "Backup" else "restored-to-primary"
+                    if url in active_urls:
+                        # Never promote a Review row onto a URL that is already
+                        # advertised by another active row. Keep it in Review
+                        # until that active row is removed or the URL changes.
+                        action = "shared-url-retained-in-review"
+                    else:
+                        original = rec.get("original_group", "")
+                        target = _review_recovery_target(info, original, primary_keys, country_ids)
+                        if target and target.casefold() != REVIEW.casefold():
+                            info = set_group(info, target)
+                            current = target
+                            action = "restored-to-backup" if target == "Backup" else "restored-to-primary"
                 rec["consecutive_failures"] = 0
                 rec["consecutive_inconclusive"] = 0
                 rec["auto_review"] = False
