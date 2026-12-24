@@ -688,8 +688,8 @@ class InternationalStreamHealthTests(unittest.TestCase):
     def test_structural_validator_allows_one_review_duplicate_but_not_two_active_rows(self):
         shared = "https://example.test/shared-bbc-earth.m3u8"
         source = (
-            "#EXTM3U\\n"
-            '#PLAYLIST-STUDIO-CATEGORIES:["International Movies","Review","New Channels","New Backups","Backup"]\\n'
+            "#EXTM3U\n"
+            '#PLAYLIST-STUDIO-CATEGORIES:["International Movies","Review","New Channels","New Backups","Backup"]\n'
             + row(name="BBC Earth", group="International Movies", url=shared)
             + row(name="BBC Earth US", group="Review", url=shared, extra='tvg-country="GB" ')
         )
