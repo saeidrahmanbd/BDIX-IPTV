@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = ROOT / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 import verify_international_protected as guard  # noqa: E402
+import reorganize_international_playlist as organizer  # noqa: E402
 
 
 def entry(name, group, url, extra=""):
@@ -69,6 +70,21 @@ class ProtectedGuardTests(unittest.TestCase):
 
 
 class ReorganizePreservesProtectedTests(unittest.TestCase):
+    def test_discovery_merge_restores_baseline_and_only_appends_scoped_candidates(self):
+        header = '#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:["International","Backup"]\\n'
+        baseline = header + entry("Legacy Movie", "International", "https://example.org/legacy.m3u8")
+        discovery_input = baseline + entry("New Movie", "New Channels", "https://example.org/new.m3u8")
+        # The organizer drops/re-writes a legacy row while retaining the new candidate.
+        organized = header + entry("Legacy Movie", "Review", "https://example.org/rewritten.m3u8") + entry(
+            "New Movie", "International", "https://example.org/new.m3u8"
+        )
+        merged = organizer.merge_new_rows_preserving_baseline(baseline, organized, discovery_input)
+        self.assertIn("https://example.org/legacy.m3u8", merged)
+        self.assertNotIn("https://example.org/rewritten.m3u8", merged)
+        self.assertIn("https://example.org/new.m3u8", merged)
+        self.assertEqual(merged.count("https://example.org/legacy.m3u8"), 1)
+        self.assertEqual(merged.count("https://example.org/new.m3u8"), 1)
+
     def test_ndtv_good_times_is_classified_as_indian_entertainment_not_news(self):
         playlist = (
             "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
