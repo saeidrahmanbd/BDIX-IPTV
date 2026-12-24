@@ -620,6 +620,11 @@ def apply_results(text, results, history, check_date, protected_master_urls=None
     pre, blocks = parse(text)
     if len(results) != len(blocks):
         raise ValueError("Probe-result count differs from playlist-entry count")
+    url_counts = Counter(
+        entry_urls[0]
+        for block in blocks
+        if len(entry_urls := urls(block)) == 1
+    )
     if protected_master_urls is None:
         protected_master_urls = master_primary_stream_urls()
     protected_master_urls = set(protected_master_urls)
@@ -762,7 +767,8 @@ def apply_results(text, results, history, check_date, protected_master_urls=None
                 if current.casefold() != REVIEW.casefold():
                     rec["original_group"] = current
                     rec["auto_review"] = True
-                    info = set_original_group(info, current)
+                    if url_counts.get(url, 0) > 1:
+                        info = set_original_group(info, current)
                     info = set_group(info, REVIEW)
                     current = REVIEW
                     action = "moved-to-review"
