@@ -281,3 +281,4 @@ jobs:
 # [manual-international-health] Run after default baseline duplicate counting repair 2026-12-24.
 # [manual-international-health] Run after shared-URL recovery correction 2026-12-24.
 # [manual-international-health] Verify Master group preservation after reconciliation fix 2026-12-24.
+# [manual-international-health] Final production validation after Master group preservation 2026-12-24.
