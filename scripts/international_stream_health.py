@@ -338,6 +338,8 @@ def validate_metadata_preservation(before_text, after_text, removed_urls):
 
     before = by_url(before_blocks)
     after = by_url(after_blocks)
+    if set(after) - set(before):
+        raise ValueError("Health automation unexpectedly added stream rows")
     actually_removed = {stream_url for stream_url in before if not after.get(stream_url)}
     if actually_removed != set(removed_urls):
         raise ValueError("Removed stream rows do not match the three-day retirement decisions")
