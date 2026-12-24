@@ -15,10 +15,14 @@ def row(name="Test Movie", group="International Movies", url="https://example.te
     )
 
 
-def apply(text, state, history, day, status=404, reason="HTTP 404", protected_master_urls=None):
+def apply(text, state, history, day, status=404, reason="HTTP 404", protected_master_urls=None, protected_master_identity_keys=None):
     _, blocks = health.parse(text)
     values = [{"state": state, "status": status, "reason": reason} for _ in blocks]
-    return health.apply_results(text, values, history, day, protected_master_urls=protected_master_urls)
+    return health.apply_results(
+        text, values, history, day,
+        protected_master_urls=protected_master_urls,
+        protected_master_identity_keys=protected_master_identity_keys,
+    )
 
 
 class InternationalStreamHealthTests(unittest.TestCase):
@@ -238,6 +242,27 @@ class InternationalStreamHealthTests(unittest.TestCase):
         self.assertEqual(events[0]["action"], "master-stream-retained-in-review")
         self.assertFalse(history["entries"][key]["removed"])
         self.assertEqual(history["removed"], [])
+    def test_master_identity_is_never_retired_when_stream_url_differs(self):
+        url = "https://example.test/live/master-owned-alternate.m3u8"
+        source = self.playlist(row(name="Master-owned channel", group="Review", url=url))
+        info = health.parse(source)[1][0][0]
+        key = health.stream_key(info, url)
+        history = {"entries": {key: {
+            "name": "Master-owned channel", "tvg_id": "testmovie.us", "country": "US",
+            "original_group": "International Movies", "auto_review": True,
+            "consecutive_failures": 2, "consecutive_inconclusive": 0,
+            "last_checked_date": "2026-11-07", "last_status": "fail", "removed": False,
+        }}, "removed": []}
+        output, history, events = apply(
+            source, "fail", history, "2026-11-08",
+            protected_master_identity_keys={"id:testmovie.us", "name:masterownedchannel"},
+        )
+        self.assertIn(url, output)
+        self.assertIn('group-title="Review"', output)
+        self.assertEqual(events[0]["action"], "master-stream-retained-in-review")
+        self.assertFalse(history["entries"][key]["removed"])
+        self.assertEqual(history["removed"], [])
+
     def test_first_failure_moves_to_review_and_preserves_metadata(self):
         output, history, events = apply(self.playlist(row()), "fail", {}, "2026-11-07")
         self.assertIn('group-title="Review"', output)
