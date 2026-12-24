@@ -279,3 +279,4 @@ jobs:
 # [manual-international-health] Post-repair production verification 2026-12-24.
 # [manual-international-health] Re-run after baseline duplicate preservation repair 2026-12-24.
 # [manual-international-health] Run after default baseline duplicate counting repair 2026-12-24.
+# [manual-international-health] Run after shared-URL recovery correction 2026-12-24.
