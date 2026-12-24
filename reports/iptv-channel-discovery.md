@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-12-24T05:28:00+06:00** (Asia/Dhaka)
+Generated: **2026-12-24T05:54:55+06:00** (Asia/Dhaka)
 
 - Sources: 44 independent country, regional, language, and curated playlist feeds. Supplemental sources are candidate indexes only; country and genre policy is revalidated per channel.
 - Source-provided VLC HTTP referrer/origin/user-agent options are preserved only when syntactically valid; cookies, arbitrary directives and DRM options are never imported.
@@ -803,7 +803,7 @@ Generated: **2026-12-24T05:28:00+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-12-24T05:39:22+06:00
+- Run timestamp: 2026-12-24T06:06:58+06:00
 - Mode: iptv
 - New discovery entries probed: 485
 - Verified live media responses: 23
@@ -978,7 +978,7 @@ Generated: **2026-12-24T05:28:00+06:00** (Asia/Dhaka)
 - Kept Abzy Dhakad (480p) in New Channels without tvg-logo — no authentic local repository asset was available.
 - Excluded ARY Musik (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
 - Removed newly discovered Asianet Plus (1080p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
-- Excluded Bflix Movies (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Bflix Movies (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Box Cinema (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Brio TV (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded BS Film (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
@@ -990,7 +990,7 @@ Generated: **2026-12-24T05:28:00+06:00** (Asia/Dhaka)
 - Removed newly discovered Dhamaal (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
 - Removed newly discovered Dhamaka Movies B4U (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
 - Excluded Enterr 10 Rangeela (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Epic Parivar (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Epic Parivar (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Express Entertainment (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Filmax (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
 - Excluded Filmazia (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
@@ -1035,18 +1035,18 @@ Generated: **2026-12-24T05:28:00+06:00** (Asia/Dhaka)
 - Removed newly discovered ShowBox from New Channels — HTTP 404 confirmed by 3 independent attempts.
 - Excluded Sidharth Gold (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Sidharth TV (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Sony Entertainment Television (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Sony Entertainment Television (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Sony Max 1 (720p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Kept SRK TV ᴴᴰ in New Channels without tvg-logo — no authentic local repository asset was available.
-- Excluded Star Gold 2 HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Star Gold 2 HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Star Gold Romance (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Star Gold Thrills (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
-- Excluded Star Kiran (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Star Kiran (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Star Maa Gold (576p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
 - Excluded Star Maa Music (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Star Suvarna (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Star Suvarna Plus (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Excluded Sun TV HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
+- Excluded Sun TV HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Surya TV (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 403; access/availability could not be confirmed).
 - Excluded Thanima (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
 - Removed newly discovered Vijay Super (576p) from New Channels — HTTP 404 confirmed by 3 independent attempts.
@@ -1071,7 +1071,7 @@ Generated: **2026-12-24T05:28:00+06:00** (Asia/Dhaka)
 
 ## Final validation
 
-- Run timestamp: 2026-12-24T05:39:22+06:00
+- Run timestamp: 2026-12-24T06:06:58+06:00
 - Validation status: FAIL
 - New manual-review candidates retained: 13
 - New malformed EXTINF/URL pairs: 0
