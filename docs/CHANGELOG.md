@@ -25,15 +25,19 @@ Removed channel identities (up to 10):
 - Zee Tamil HD (720p)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-23 — `International-Playlist.m3u`
+### 2026-12-24 — `International-Playlist.m3u`
 
-- New channel identities: **0**
+- New channel identities: **2**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+- Stream URLs added / removed: **3 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **4**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- VH010 Robot Music Television
+- D Music [ ]
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
