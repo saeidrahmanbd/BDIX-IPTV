@@ -18,15 +18,14 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         master_keys = discovery.identity_index_keys(
             {"tvg-id": "cumbia.mix.ar", "tvg-name": "Cumbia Mix"}, "Cumbia Mix"
         )
-        rows = [
-            entry("Cumbia Mix", "International", "http://cumbia.example/live.m3u8",
-                  'tvg-id="cumbia.mix.ar" tvg-country="AR" tvg-content="Music" ')
+        blocks = [
+            ['#EXTINF:-1 tvg-id="cumbia.mix.ar" tvg-name="Cumbia Mix" tvg-country="AR" tvg-content="Music" group-title="International",Cumbia Mix',
+             "http://cumbia.example/live.m3u8"]
         ] + [
-            entry(f"Argentina Music {i}", "International", f"http://ar.example/{i}.m3u8",
-                  'tvg-country="AR" tvg-content="Music" ')
+            [f'#EXTINF:-1 tvg-name="Argentina Music {i}" tvg-country="AR" tvg-content="Music" group-title="International",Argentina Music {i}',
+             f"http://ar.example/{i}.m3u8"]
             for i in range(1, 5)
         ]
-        blocks = [item.splitlines() for item in rows]
         self.assertTrue(discovery.country_group_threshold_issues(blocks))
         self.assertEqual(
             discovery.country_group_threshold_issues(blocks, master_international_keys=master_keys),
