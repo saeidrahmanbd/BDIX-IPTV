@@ -66,15 +66,15 @@ def set_group(info, group):
 
 def set_original_group(info, group):
     """Retain the source group when health moves a row into Review."""
-    p = re.compile(r'(\\bx-original-group=\")[^\"]*(\")')
+    p = re.compile(r'(\bx-original-group=")[^"]*(")')
     if p.search(info):
         return p.sub(lambda m: m.group(1) + group + m.group(2), info, count=1)
     return re.sub(
-        r"^(#EXTINF:\\S+)",
+        r"^(#EXTINF:\S+)",
         lambda m: m.group(1) + f' x-original-group="{group}"',
         info,
         count=1,
-    )
+)
 
 
 def parse(text):
@@ -792,6 +792,7 @@ def apply_results(text, results, history, check_date, protected_master_urls=None
                 if current.casefold() != REVIEW.casefold() and streak >= INCONCLUSIVE_REVIEW_LIMIT:
                     rec["original_group"] = current
                     rec["auto_review"] = True
+                    info = set_original_group(info, current)
                     info = set_group(info, REVIEW)
                     current = REVIEW
                     action = "moved-to-review-after-inconclusive-streak"
