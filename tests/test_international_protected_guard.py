@@ -281,7 +281,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             master_path = Path(tmp, "IPTV-Playlist.m3u")
             playlist_path = Path(tmp, "International-Playlist.m3u")
-            master_path.write_text("#EXTM3U\\n" + master, encoding="utf-8")
+            master_path.write_text("#EXTM3U\n" + master, encoding="utf-8")
             playlist_path.write_text(header + country_rows + cumbia, encoding="utf-8")
             old_master = organizer.MASTER_PLAYLIST
             try:
