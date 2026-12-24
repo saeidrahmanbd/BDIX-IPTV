@@ -678,6 +678,23 @@ class InternationalStreamHealthTests(unittest.TestCase):
         normalized = self.playlist(info)
         health.validate_metadata_preservation(source, normalized, set())
 
+    def test_metadata_preservation_supports_shared_url_for_primary_and_review_rows(self):
+        shared = "https://example.test/shared-bbc-earth.m3u8"
+        primary = row(name="BBC Earth", group="International Movies", url=shared)
+        review = row(name="BBC Earth US", group="Review", url=shared, extra='tvg-country="GB" ')
+        source = self.playlist(primary + review)
+        health.validate_metadata_preservation(source, source, set())
+
+    def test_structural_validator_allows_one_review_duplicate_but_not_two_active_rows(self):
+        shared = "https://example.test/shared-bbc-earth.m3u8"
+        source = (
+            "#EXTM3U\n"
+            '#PLAYLIST-STUDIO-CATEGORIES:["International Movies","Review","New Channels","New Backups","Backup"]\n'
+            + row(name="BBC Earth", group="International Movies", url=shared)
+            + row(name="BBC Earth US", group="Review", url=shared, extra='tvg-country="GB" ')
+        )
+        self.assertTrue(health.validate_rendered_playlist(source))
+
     def test_structural_validator_rejects_duplicate_stream_urls(self):
         source = (
             "#EXTM3U\n"
