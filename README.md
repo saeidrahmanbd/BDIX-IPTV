@@ -52,41 +52,7 @@ BDIX-IPTV is a public Bangladesh IPTV M3U/M3U8 playlist project for compatible I
 | 🔞 **Adult** | ⛔ Not included | 🔒 Separate Adult group |
 | ⬇️ **Get it** | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u) | [Download M3U](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u) |
 
-<!-- REPOSITORY_STATS:START -->
-<a id="repository-snapshot"></a>
-## 📊 Live Repository Snapshot
 
-Automatically generated from the current playlist files and latest published reports. Playlist totals count M3U stream rows; primary entries exclude the four maintenance queues.
-
-| Metric | Master Playlist | International Playlist |
-|---|---:|---:|
-| Playlist entries / stream rows | 1,549 | 4,235 |
-| Primary entries (excluding queues) | 925 | 2,448 |
-| Backup | 467 | 500 |
-| Review | 144 | 1,287 |
-| New Channels | 2 | 0 |
-| New Backups | 11 | 0 |
-
-### Master Playlist EPG & quality snapshot
-
-| Metric | Latest reported value |
-|---|---:|
-| Channel IDs audited | 925 |
-| IDs with EPG mapping | 508/925 (54.9%) |
-| IDs with current/future source schedules | 459/925 (49.6%) |
-| Local logo coverage | 100.0% |
-| Streams health-tested | 1549 |
-| Stream health failures | 181 |
-| Pre-publish quality gate | PASS |
-| EPG publish freshness | PASS |
-| EPG report generated | 24 Dec 2026, 04:37 UTC |
-| EPG freshness checked | 24 Dec 2026, 04:37 UTC |
-| Update report generated | 24 Dec 2026, 06:37 UTC |
-
-[Update Report](reports/Update%20Report.md) · [EPG Coverage & Mapping](reports/epg-coverage.md) · [EPG Publish Freshness](reports/epg-publish-freshness.md) · [Stream Health](reports/stream-health.md)
-
-> Statistics are snapshots, not uptime guarantees. Stream availability can change at any time. EPG mapping means a source mapping exists; programme coverage means current/future schedule data was found. Neither guarantees that every player displays a guide.
-<!-- REPOSITORY_STATS:END -->
 
 ## 🔗 Direct playlist URLs
 
