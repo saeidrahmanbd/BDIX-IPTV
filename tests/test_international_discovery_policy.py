@@ -93,6 +93,20 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             ["History TV18 Hindi"],
         )
 
+    def test_international_superset_counts_master_identity_retained_in_review(self):
+        master = [
+            ['#EXTINF:-1 tvg-id="custom.radiobrunotv" tvg-name="Radio Bruno TV" tvg-country="INT" group-title="International",Radio Bruno TV',
+             "https://example.org/radio-bruno.m3u8"],
+        ]
+        international = [
+            ['#EXTINF:-1 tvg-id="custom.radiobrunotv" tvg-name="Radio Bruno TV" tvg-country="INT" group-title="Review",Radio Bruno TV',
+             "https://example.org/radio-bruno.m3u8"],
+        ]
+        self.assertEqual(
+            intl_validator.missing_master_primary_identities(master, international),
+            [],
+        )
+
     def test_turkiye_country_name_matches_permanent_group_title(self):
         self.assertEqual(discovery.country_group("TR"), "Türkiye")
 
