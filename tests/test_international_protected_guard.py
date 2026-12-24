@@ -70,6 +70,26 @@ class ProtectedGuardTests(unittest.TestCase):
 
 
 class ReorganizePreservesProtectedTests(unittest.TestCase):
+    def test_owner_approved_sky_cinema_fallback_logos_remain_accepted(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            old_logos = organizer.LOGOS
+            try:
+                organizer.LOGOS = Path(tmp)
+                approved = Path(tmp) / "generated-fallback-sky-cinema-comedy.png"
+                approved.write_bytes(b"owner-approved channel artwork")
+                blocked = Path(tmp) / "generated-fallback-unrelated-channel.png"
+                blocked.write_bytes(b"generic placeholder")
+                self.assertEqual(
+                    organizer.local_logo_path("logos/generated-fallback-sky-cinema-comedy.png"),
+                    approved,
+                )
+                self.assertIsNone(
+                    organizer.local_logo_path("logos/generated-fallback-unrelated-channel.png")
+                )
+            finally:
+                organizer.LOGOS = old_logos
+
+
     def test_discovery_merge_restores_baseline_and_only_appends_scoped_candidates(self):
         header = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["International","Backup"]\n'
         baseline = header + entry("Legacy Movie", "International", "https://example.org/legacy.m3u8")

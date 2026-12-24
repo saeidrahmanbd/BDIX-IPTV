@@ -276,7 +276,17 @@ def local_logo_path(logo):
         path.resolve().relative_to(LOGOS.resolve())
     except (OSError, RuntimeError, ValueError):
         return None
-    if not path.is_file() or discovery.is_blocked_logo_basename(path.name):
+    # These two channel-specific fallback assets were explicitly owner-approved
+    # and retained in the repository. Keep the generic-placeholder blocklist
+    # strict for every other generated-fallback basename.
+    approved_legacy = {
+        "generated-fallback-sky-cinema-comedy.png",
+        "generated-fallback-sky-cinema-drama.png",
+    }
+    if not path.is_file() or (
+        discovery.is_blocked_logo_basename(path.name)
+        and path.name.casefold() not in approved_legacy
+    ):
         return None
     return path
 
