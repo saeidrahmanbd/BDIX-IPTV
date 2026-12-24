@@ -113,6 +113,29 @@ def master_primary_stream_urls(master_text=None):
     }
 
 
+def master_primary_identity_keys(master_text=None):
+    """Return stable IDs and normalized names for every Master primary identity."""
+    if master_text is None:
+        if not MASTER_PLAYLIST.is_file():
+            return set()
+        master_text = MASTER_PLAYLIST.read_text(encoding="utf-8-sig")
+    _, master_blocks = parse(master_text)
+    excluded = {"backup", "review", "new channels", "new backup", "new backups"}
+    keys = set()
+    for block in master_blocks:
+        a = attrs(block[0])
+        if group_of(block[0]).casefold() in excluded:
+            continue
+        for field in ("tvg-id", "channel-id"):
+            value = str(a.get(field) or "").strip().casefold()
+            if value:
+                keys.add("id:" + value)
+        normalized = norm_name(name_of(block[0]))
+        if normalized:
+            keys.add("name:" + normalized)
+    return keys
+
+
 def norm_name(s):
     s = unicodedata.normalize("NFKD", str(s or "")).casefold()
     s = "".join(c for c in s if not unicodedata.combining(c))
@@ -616,7 +639,7 @@ def _review_recovery_target(info: str, original_group: str,
     return target
 
 
-def apply_results(text, results, history, check_date, protected_master_urls=None):
+def apply_results(text, results, history, check_date, protected_master_urls=None, protected_master_identity_keys=None):
     pre, blocks = parse(text)
     if len(results) != len(blocks):
         raise ValueError("Probe-result count differs from playlist-entry count")
@@ -634,6 +657,9 @@ def apply_results(text, results, history, check_date, protected_master_urls=None
     if protected_master_urls is None:
         protected_master_urls = master_primary_stream_urls()
     protected_master_urls = set(protected_master_urls)
+    if protected_master_identity_keys is None:
+        protected_master_identity_keys = master_primary_identity_keys()
+    protected_master_identity_keys = set(protected_master_identity_keys)
     today = date.fromisoformat(check_date)
     yesterday = (today - timedelta(days=1)).isoformat()
     entries = history.setdefault("entries", {})
@@ -648,7 +674,15 @@ def apply_results(text, results, history, check_date, protected_master_urls=None
         info, url = block[0], entry_urls[0]
         key, a, current = stream_key(info, url), attrs(info), group_of(info)
         name = name_of(info)
-        master_owned = url in protected_master_urls
+        row_identity_keys = {
+            "id:" + str(a.get(field) or "").strip().casefold()
+            for field in ("tvg-id", "channel-id")
+            if str(a.get(field) or "").strip()
+        }
+        normalized_identity = norm_name(name)
+        if normalized_identity:
+            row_identity_keys.add("name:" + normalized_identity)
+        master_owned = url in protected_master_urls or bool(row_identity_keys & protected_master_identity_keys)
         state = result.get("state", "inconclusive")
         if state not in {"ok", "fail", "inconclusive"}:
             state = "inconclusive"
