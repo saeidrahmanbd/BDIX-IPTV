@@ -1963,6 +1963,38 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("Alternate streams classified as New Backups (primary queued this run): 1",
                           report.read_text(encoding="utf-8"))
 
+    def test_unverified_country_identity_in_manual_new_channels_queue_is_warning_not_blocker(self):
+        import os
+        import tempfile
+        from unittest.mock import patch
+        import validate_discovery_run as validation
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            playlist = root / "IPTV-Playlist.m3u"
+            baseline = root / "baseline.m3u"
+            report = root / "report.md"
+            header = canonical_iptv_header()
+            candidate = (
+                '#EXTINF:-1 tvg-id="colorsbangla" tvg-name="Colors Bangla" tvg-country="IN" '
+                'group-title="New Channels",Colors Bangla\\n'
+                'https://example.org/colors-bangla.m3u8\\n'
+            )
+            baseline.write_text(header, encoding="utf-8")
+            playlist.write_text(header + candidate, encoding="utf-8")
+            report.write_text("# Report\\n", encoding="utf-8")
+
+            with patch.dict(os.environ, {
+                "OFFICIAL_VALIDATOR_OUTCOME": "success",
+                "PROTECTED_GUARD_OUTCOME": "success",
+            }):
+                validation.final_mode(str(playlist), str(report), str(baseline), "iptv")
+
+            result = report.read_text(encoding="utf-8")
+            self.assertIn("Validation status: PASS", result)
+            self.assertIn("country metadata requiring manual review: 1", result)
+            self.assertIn("New Channels", result)
+
 if __name__ == "__main__":
     unittest.main()
 
