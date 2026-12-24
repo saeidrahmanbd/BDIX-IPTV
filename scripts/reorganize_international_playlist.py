@@ -261,6 +261,20 @@ def merge_new_rows_preserving_baseline(
 def url_of(block):
     return next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
 
+def validate_no_new_duplicate_urls(final_urls, baseline_url_counts=None):
+    """Reject duplicates introduced by this run while preserving baseline duplicates."""
+    baseline_url_counts = baseline_url_counts or {}
+    final_counts = Counter(final_urls)
+    introduced = {
+        key: count - max(1, int(baseline_url_counts.get(key, 0)))
+        for key, count in final_counts.items()
+        if count > max(1, int(baseline_url_counts.get(key, 0)))
+    }
+    if introduced:
+        sample = ", ".join(f"{key} (+{count})" for key, count in list(introduced.items())[:5])
+        raise SystemExit(f"New duplicate stream URLs introduced by reorganization: {sample}")
+    return True
+
 def local_logo_path(logo):
     logo = str(logo or "").strip()
     if logo.startswith(RAW_BASE):
@@ -1070,8 +1084,13 @@ def main():
     new_text = "\n".join(header + [line for row in output for line in row["block"]]) + "\n"
 
     baseline_path = Path(os.environ.get("INTERNATIONAL_DISCOVERY_BASELINE", ""))
+    baseline_url_counts = Counter()
     if str(baseline_path) and baseline_path.is_file():
         baseline_text = baseline_path.read_text(encoding="utf-8-sig")
+        _, baseline_blocks = parse_playlist(baseline_text)
+        baseline_url_counts = Counter(
+            stream_url_key(url_of(block)) for block in baseline_blocks if url_of(block)
+        )
         discovery_input_value = os.environ.get("INTERNATIONAL_DISCOVERY_INPUT", "").strip()
         discovery_input_path = Path(discovery_input_value) if discovery_input_value else None
         if discovery_input_path is not None and not discovery_input_path.is_file():
@@ -1107,8 +1126,7 @@ def main():
             raise SystemExit(f"Obsolete International discovery queue group remains: {group!r} ({name})")
         final_urls.append(stream_url_key(url))
         group_counts[group] += 1
-    if len(final_urls) != len(set(final_urls)):
-        raise SystemExit("Duplicate stream URLs remain after reorganization.")
+    validate_no_new_duplicate_urls(final_urls, baseline_url_counts)
     group_order_policy.validate_order(category_order, groups_seen)
 
     PLAYLIST.write_text(new_text, encoding="utf-8")
