@@ -70,6 +70,24 @@ class ProtectedGuardTests(unittest.TestCase):
 
 
 class ReorganizePreservesProtectedTests(unittest.TestCase):
+    def test_reorganization_preserves_existing_duplicate_urls_but_rejects_new_ones(self):
+        baseline = {"https://example.test/shared.m3u8": 2, "https://example.test/unique.m3u8": 1}
+        final = [
+            "https://example.test/shared.m3u8",
+            "https://example.test/shared.m3u8",
+            "https://example.test/unique.m3u8",
+            "https://example.test/new.m3u8",
+        ]
+        self.assertTrue(organizer.validate_no_new_duplicate_urls(final, baseline))
+        with self.assertRaisesRegex(SystemExit, "New duplicate stream URLs introduced"):
+            organizer.validate_no_new_duplicate_urls(
+                final + ["https://example.test/new.m3u8"], baseline
+            )
+        with self.assertRaisesRegex(SystemExit, "New duplicate stream URLs introduced"):
+            organizer.validate_no_new_duplicate_urls(
+                final + ["https://example.test/unique.m3u8"], baseline
+            )
+
     def test_owner_approved_sky_cinema_fallback_logos_remain_accepted(self):
         with tempfile.TemporaryDirectory() as tmp:
             old_logos = organizer.LOGOS
