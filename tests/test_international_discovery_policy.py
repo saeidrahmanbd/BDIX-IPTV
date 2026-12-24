@@ -27,7 +27,7 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             key for key, records in index.items()
             if any(record.get("group-title", "").casefold() == "international" for record in records)
         }
-        self.assertIn("master alias", international_keys)
+        self.assertIn("masteralias", international_keys)
         self.assertIn("id:provider.channel.one", international_keys)
         self.assertNotIn("id:provider.channel.two", international_keys)
 
