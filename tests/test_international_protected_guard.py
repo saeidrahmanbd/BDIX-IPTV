@@ -71,7 +71,7 @@ class ProtectedGuardTests(unittest.TestCase):
 
 class ReorganizePreservesProtectedTests(unittest.TestCase):
     def test_discovery_merge_restores_baseline_and_only_appends_scoped_candidates(self):
-        header = '#EXTM3U\\n#PLAYLIST-STUDIO-CATEGORIES:["International","Backup"]\\n'
+        header = '#EXTM3U\n#PLAYLIST-STUDIO-CATEGORIES:["International","Backup"]\n'
         baseline = header + entry("Legacy Movie", "International", "https://example.org/legacy.m3u8")
         discovery_input = baseline + entry("New Movie", "New Channels", "https://example.org/new.m3u8")
         # The organizer drops/re-writes a legacy row while retaining the new candidate.
