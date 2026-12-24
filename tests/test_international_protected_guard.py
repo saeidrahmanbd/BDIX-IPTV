@@ -195,7 +195,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertIn('tvg-logo="logos/world-cinema.png"', out)
 
     def test_existing_curated_groups_are_preserved_by_discovery_policy(self):
-        header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
+        header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(organizer.group_order_policy.load_order()) + "\n"
         rows = (
             entry("Racing Victoria", "Australia", "http://au.example/racing.m3u8", 'tvg-country="AU" ')
             + entry("FS1 Salzburg", "Austria", "http://at.example/fs1.m3u8", 'tvg-country="AT" ')
