@@ -13,9 +13,11 @@ import os
 import discover_international_channels as discovery
 import discover_bd_in_new_queues as bd_policy
 import international_group_order as group_order_policy
+import validate_international_playlist as international_validator
 from stream_url_identity import stream_url_key
 
 PLAYLIST = Path("International-Playlist.m3u")
+MASTER_PLAYLIST = Path("IPTV-Playlist.m3u")
 LOGOS = Path("logos")
 RAW_BASE = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/"
 FIXED = ["Bangladesh", "Indian Bangla", "Indian Movies", "Indian Music", "Indian Entertainment", "Pakistani"]
@@ -700,6 +702,12 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
     }
     identities = defaultdict(set)
     row_codes = {}
+    master_targets = {}
+    master_blocks = (
+        international_validator.master_primary_blocks(MASTER_PLAYLIST)
+        if MASTER_PLAYLIST.is_file() else []
+    )
+    master_index = international_validator.master_identity_index(master_blocks)
     for index, block in enumerate(blocks):
         if not block or not block[0].startswith("#EXTINF:"):
             continue
@@ -707,6 +715,30 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
         group = str(a.get("group-title") or "").strip()
         group_key = group.casefold()
         name = clean_name(a.get("tvg-name") or split_info(block[0])[1])
+
+        # Master-owned identities must retain their exact complementary group.
+        # Country metadata alone must never move an owner-curated International
+        # row (for example Cumbia Mix) into a country group.
+        master_matches = international_validator.master_matches_for_row(master_index, a, name)
+        if master_matches:
+            master_groups = {
+                international_validator.expected_international_group(record.get("group-title"))
+                for record in master_matches
+            }
+            if len(master_groups) != 1:
+                raise SystemExit(
+                    f"Ambiguous Master Playlist group for inherited International identity: {name!r}."
+                )
+            master_target = next(iter(master_groups))
+            master_targets[index] = master_target
+            master_country_code = country_labels.get(master_target.casefold())
+            if master_country_code and discovery.counts_toward_country_group(master_target, master_country_code):
+                identity = discovery.primary_identity(a, name)
+                if identity:
+                    identities[master_country_code].add(identity)
+                    row_codes[index] = master_country_code
+            continue
+
         if group_key in country_labels:
             code = country_labels[group_key]
         elif group_key == "international":
@@ -737,10 +769,23 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
                 block[0] = pattern.sub(lambda match: match.group(1) + "Review" + match.group(2), block[0], count=1)
                 changes += 1
                 continue
-        code = row_codes.get(index)
-        if not code or not block or not block[0].startswith("#EXTINF:"):
+        if not block or not block[0].startswith("#EXTINF:"):
             continue
         current = str(attrs(block[0]).get("group-title") or "").strip()
+        master_target = master_targets.get(index)
+        if master_target:
+            if master_target != current:
+                pattern = re.compile(r'(\\bgroup-title=\")[^\"]*(\")')
+                if not pattern.search(block[0]):
+                    raise SystemExit(
+                        f"Cannot safely restore Master group for {clean_name(attrs(block[0]).get('tvg-name') or split_info(block[0])[1])!r}."
+                    )
+                block[0] = pattern.sub(lambda match: match.group(1) + master_target + match.group(2), block[0], count=1)
+                changes += 1
+            continue
+        code = row_codes.get(index)
+        if not code:
+            continue
         current_key = current.casefold()
         if current_key == "international" and code in qualifying:
             target = "Pakistani" if code == "PK" else discovery.country_group(code)
