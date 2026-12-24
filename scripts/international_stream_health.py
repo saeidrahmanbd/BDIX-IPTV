@@ -74,7 +74,7 @@ def set_original_group(info, group):
         lambda m: m.group(1) + f' x-original-group="{group}"',
         info,
         count=1,
-)
+    )
 
 
 def parse(text):
