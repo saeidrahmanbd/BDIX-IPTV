@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-24T05:14:29+00:00**
+Generated: **2026-12-24T05:43:37+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **bf92f818bb9c502211e12f59394f7914fc468634c417d6488100d2163191cff0**
-- International-Playlist.m3u SHA-256: **beb935bab4358582d425612d20784ed5fe4083cf7bb23e9640ec43841a9b1f2a**
+- International-Playlist.m3u SHA-256: **7bc2ea828448ac8c675017108bb336a4adc12a70ee1fcde7f00e498d14eb0114**
 
 ## Summary
 
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **178**
 - Exact-byte duplicate asset clusters: **792**
-- Playlist references whose asset stem differs from the normalized channel name: **2076**
-- Unreferenced image assets immediately inside logos/: **1201** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2077**
+- Unreferenced image assets immediately inside logos/: **1200** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **1**
 
 ## Safe repairs applied
@@ -347,7 +347,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/bonanza-ca.png, logos/bonanza.png, logos/international/bonanza-ca.png, logos/international/bonanza.png
 - logos/boom-tv-1080p-fdb4a495cb.png, logos/international/boom-tv-1080p.png
 - logos/boreal-cd9844f465.png, logos/international/boreal-720p-not-24-7.png
-- logos/botflix-radioo-90c6a6f9a4.png, logos/international/botflix-tv-1080p.png
+- logos/botflix-radioo-90c6a6f9a4.png, logos/international/botflix-tv-1080p.png, logos/vh010-robot-music-television-90c6a6f9a405167d936f.png
 - logos/box-tv.png, logos/international/box-tv.png
 - logos/bravo-farsi-tv-360p.png, logos/international/bravo-farsi-tv-360p.png
 - logos/bridge-33debed2b6.png, logos/international/bridge.png
@@ -3105,6 +3105,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Viasat Serial | verified-viasat-serial-f54ca1d451.png | Backup |
 | International-Playlist.m3u | Zee Anmol TV | zee-anmol-tv-8dee2e0662c005044da0.png | Backup |
 | International-Playlist.m3u | Zoom | zoom-tv.png | Backup |
+| International-Playlist.m3u | Harbin Movie Channel | harbin-movie-channel-41537a954e.png | Backup |
 | International-Playlist.m3u | Babes TV | babes-tv-f7abeef358bfccf8c0f8.png | Adult |
 | International-Playlist.m3u | LEO TV | leo-tv-bc74fabc68cff548f98b.png | Adult |
 | International-Playlist.m3u | Penthouse Reality TV | penthouse-reality-tv-c629c3d96199c74bb85b.png | Adult |

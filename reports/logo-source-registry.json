@@ -7148,5 +7148,10 @@
     "status": "third_party_verified",
     "source_url": "https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnail_backgrounds_01b5b56aa2e80823f23cc9d708141d1a_goplay_srk_tv_landscape.jpg",
     "notes": "IPTV-org exact ID: SRKTV.in IPTV-org public logo dataset Source page: https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnail_backgrounds_01b5b56aa2e80823f23cc9d708141d1a_goplay_srk_tv_landscape.jpg"
+  },
+  "International-Playlist.m3u|VH010RobotMusicTelevision.us@HD|VH010 Robot Music Television|logos/vh010-robot-music-television-90c6a6f9a405167d936f.webp": {
+    "status": "third_party_verified",
+    "source_url": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+    "notes": "IPTV-org exact ID: VH010RobotMusicTelevision.us IPTV-org public logo dataset Source page: https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"
   }
 }
