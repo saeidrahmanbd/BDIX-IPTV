@@ -192,7 +192,10 @@ jobs:
           retention-days: 14
   verify_outcome:
     needs: [daily_guard, discover]
-    if: always()
+    # A successful daily guard may intentionally skip a duplicate writer.
+    # Only validate publication when this run was authorized to execute, but
+    # still surface a genuine guard failure as a workflow failure.
+    if: always() && (needs.daily_guard.result != 'success' || needs.daily_guard.outputs.should_run == 'true')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
