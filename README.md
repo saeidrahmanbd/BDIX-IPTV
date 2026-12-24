@@ -60,10 +60,10 @@ Automatically generated from the current playlist files and latest published rep
 
 | Metric | Master Playlist | International Playlist |
 |---|---:|---:|
-| Playlist entries / stream rows | 1,549 | 4,232 |
-| Primary entries (excluding queues) | 925 | 2,447 |
-| Backup | 467 | 499 |
-| Review | 144 | 1,286 |
+| Playlist entries / stream rows | 1,549 | 4,235 |
+| Primary entries (excluding queues) | 925 | 2,448 |
+| Backup | 467 | 500 |
+| Review | 144 | 1,287 |
 | New Channels | 2 | 0 |
 | New Backups | 11 | 0 |
 
@@ -81,7 +81,7 @@ Automatically generated from the current playlist files and latest published rep
 | EPG publish freshness | PASS |
 | EPG report generated | 24 Dec 2026, 04:37 UTC |
 | EPG freshness checked | 24 Dec 2026, 04:37 UTC |
-| Update report generated | 24 Dec 2026, 05:13 UTC |
+| Update report generated | 24 Dec 2026, 05:18 UTC |
 
 [Update Report](reports/Update%20Report.md) · [EPG Coverage & Mapping](reports/epg-coverage.md) · [EPG Publish Freshness](reports/epg-publish-freshness.md) · [Stream Health](reports/stream-health.md)
 
