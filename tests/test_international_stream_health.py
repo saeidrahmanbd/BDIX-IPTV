@@ -62,6 +62,18 @@ class InternationalStreamHealthTests(unittest.TestCase):
             if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")
         ))
 
+    def test_health_quarantine_marks_original_group_for_shared_review_url(self):
+        shared = "https://example.test/live/history.m3u8"
+        primary = row(name="History TV18 Hindi", group="Documentary & Wildlife", url=shared).replace(
+            'tvg-id="testmovie.us"', 'tvg-id="history.primary"'
+        )
+        review = row(name="history", group="Review", url=shared).replace(
+            'tvg-id="testmovie.us"', 'tvg-id="history.review"'
+        )
+        updated, _, _ = apply(self.playlist(primary + review), "fail", {}, "2026-12-24")
+        self.assertIn('x-original-group="Documentary & Wildlife"', updated)
+        self.assertTrue(health.validate_rendered_playlist(updated))
+
     def test_new_country_group_is_appended_after_permanent_registry(self):
         import json
         baseline = health.international_policy.group_order_policy.load_order()
