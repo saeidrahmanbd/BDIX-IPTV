@@ -72,16 +72,16 @@ Automatically generated from the current playlist files and latest published rep
 | Metric | Latest reported value |
 |---|---:|
 | Channel IDs audited | 925 |
-| IDs with EPG mapping | 504/925 (54.5%) |
-| IDs with current/future source schedules | 460/925 (49.7%) |
+| IDs with EPG mapping | 508/925 (54.9%) |
+| IDs with current/future source schedules | 462/925 (49.9%) |
 | Local logo coverage | 100.0% |
 | Streams health-tested | 1546 |
-| Stream health failures | 171 |
+| Stream health failures | 223 |
 | Pre-publish quality gate | PASS |
 | EPG publish freshness | PASS |
-| EPG report generated | 23 Dec 2026, 08:53 UTC |
-| EPG freshness checked | 23 Dec 2026, 08:53 UTC |
-| Update report generated | 23 Dec 2026, 09:24 UTC |
+| EPG report generated | 24 Dec 2026, 01:09 UTC |
+| EPG freshness checked | 24 Dec 2026, 01:09 UTC |
+| Update report generated | 24 Dec 2026, 03:14 UTC |
 
 [Update Report](reports/Update%20Report.md) · [EPG Coverage & Mapping](reports/epg-coverage.md) · [EPG Publish Freshness](reports/epg-publish-freshness.md) · [Stream Health](reports/stream-health.md)
 
