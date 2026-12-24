@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-12-24T06:24:58+06:00** (Asia/Dhaka)
+Generated: **2026-12-24T06:53:06+06:00** (Asia/Dhaka)
 
 - Sources: 44 independent country, regional, language, and curated playlist feeds. Supplemental sources are candidate indexes only; country and genre policy is revalidated per channel.
 - Source-provided VLC HTTP referrer/origin/user-agent options are preserved only when syntactically valid; cookies, arbitrary directives and DRM options are never imported.
@@ -803,25 +803,25 @@ Generated: **2026-12-24T06:24:58+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-12-24T06:36:21+06:00
+- Run timestamp: 2026-12-24T07:04:26+06:00
 - Mode: iptv
 - New discovery entries probed: 485
-- Verified live media responses: 23
-- Verified first-time identities retained in New Channels: 12
+- Verified live media responses: 22
+- Verified first-time identities retained in New Channels: 11
 - Verified alternate streams retained in New Backups: 11
-- Inconclusive candidates excluded from discovery queues: 348
+- Inconclusive candidates excluded from discovery queues: 349
 - Inconclusive new International candidates excluded from automatic queues: 0
 - Alternate streams classified as New Backups (primary queued this run): 0
 - Alternates excluded because no surviving primary identity remained: 0
 - Unverified Adult candidates excluded: 0
-- Unverified candidates excluded before manual-queue insertion: 348
+- Unverified candidates excluded before manual-queue insertion: 349
 - Definitively dead new candidates removed: 114
 - Duplicate newly discovered stream entries removed: 0
 - Duplicate primary candidates reclassified as alternate streams: 0
 - Existing country groups changed by discovery: 0
 - Probed entries localized to authentic repository logo assets (including entries later removed): 14
 - Probed entries excluded without authentic local logos: 0
-- Probed entries retained without authentic local logos (no placeholder used): 8
+- Probed entries retained without authentic local logos (no placeholder used): 7
 
 ### Probe results by host
 - 51.75.127.199: unknown=53; examples: 7X Music (576p), Nakshatra Digital TV (576p), RS Bharat (576p)
@@ -880,6 +880,7 @@ Generated: **2026-12-24T06:24:58+06:00** (Asia/Dhaka)
 - ptuf.ridsys.in: verified=2; examples: Isai Aruvi (576p), Star Movies HD (1080p)
 - raw.githubusercontent.com: verified=2; examples: Zee Bangla HD (720p), Zee Telugu HD (576p)
 - sablive-ddpb.akamaized.net: unknown=2; examples: Maiboli (720p), Mastiii (1080p)
+- stream.onecloudlive.in: unknown=2; examples: Periyar Vision (1080p), Powran Media (720p) [Not 24/7]
 - tvn3.chowdhury-shaheb.com: unknown=2; examples: DBC News (480p), RTV (480p)
 - tvsen4.aynaott.com: unknown=2; examples: Duronto TV (720p), Star Jalsha HD (720p)
 - tvsen5.aynaott.com: dead=2; examples: Duronto TV (720p), T Sports (1080p)
@@ -954,8 +955,6 @@ Generated: **2026-12-24T06:24:58+06:00** (Asia/Dhaka)
 - s3.itcnbd.live: unknown=1; examples: Zee Bollywood (580p)
 - srktv.net: verified=1; examples: SRK TV ᴴᴰ
 - stream.d6-pro.com: dead=1; examples: Tunes 6 (720p)
-- stream.onecloudlive.in: unknown=1; examples: Powran Media (720p) [Not 24/7]
-- stream.onecloudlive.in: verified=1; examples: Periyar Vision (1080p)
 - stream.sscloud7.com: unknown=1; examples: Suriyan TV (576p)
 - streaming.madanichannel.tv: verified=1; examples: Madani Channel Bangla (1080p)
 - streams.tangotv.in: dead=1; examples: All Time Movies (576p)
@@ -1019,7 +1018,7 @@ Generated: **2026-12-24T06:24:58+06:00** (Asia/Dhaka)
 - Excluded N Vision (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
 - Excluded One TV (720p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Pashto 1 (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
-- Kept Periyar Vision (1080p) in New Channels without tvg-logo — no authentic local repository asset was available.
+- Excluded Periyar Vision (1080p) from New Channels — playback was not verified (not confirmed dead or live: HTTP 503; access/availability could not be confirmed).
 - Excluded &pictures HD (1080p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Play Entertainment (576p) from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: URLError).
 - Excluded Powran Media (720p) [Not 24/7] from New Channels — playback was not verified (not confirmed dead or live: connection could not be confirmed: TimeoutError).
@@ -1071,12 +1070,12 @@ Generated: **2026-12-24T06:24:58+06:00** (Asia/Dhaka)
 
 ## Final validation
 
-- Run timestamp: 2026-12-24T06:36:21+06:00
+- Run timestamp: 2026-12-24T07:04:27+06:00
 - Validation status: FAIL
-- New manual-review candidates retained: 13
+- New manual-review candidates retained: 12
 - New malformed EXTINF/URL pairs: 0
 - New duplicate stream URL occurrences: 0
-- New candidates missing an authentic local logo: 13 (warning only)
+- New candidates missing an authentic local logo: 12 (warning only)
 - New candidates with non-local logo references: 0 (warning only)
 - New candidates with country metadata requiring manual review: 1 (warning only)
 - New candidates outside New Channels/New Backups or approved Review holds: 0
