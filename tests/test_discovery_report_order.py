@@ -95,6 +95,10 @@ class DiscoveryReportOrderTests(unittest.TestCase):
         # its implementation/tests must not start production playlist writers.
         self.assertNotIn("  push:", source)
 
+        self.assertIn(
+            "if: always() && (needs.daily_guard.result != 'success' || needs.daily_guard.outputs.should_run == 'true')",
+            source,
+        )
         self.assertIn("python -m unittest discover -s tests -p 'test_discovery_report_order.py'", source)
         self.assertIn("python -m unittest discover -s tests -p 'test_report_freshness.py'", source)
         self.assertNotIn("python scripts/country_verification.py validate IPTV-Playlist.m3u", source)
