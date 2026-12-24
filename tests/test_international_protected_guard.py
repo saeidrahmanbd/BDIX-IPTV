@@ -268,7 +268,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
 
 
     def test_country_reconciliation_preserves_master_owned_international_group(self):
-        header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
+        header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(organizer.group_order_policy.load_order()) + "\n"
         master = entry("Cumbia Mix", "International", "http://master.example/cumbia.m3u8",
                        'tvg-id="cumbiamix.ar" tvg-country="AR" tvg-content="Music" ')
         country_rows = "".join(
