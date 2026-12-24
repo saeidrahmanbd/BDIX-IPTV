@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-12-24T07:39:01+06:00** (Asia/Dhaka)
+Generated: **2026-12-24T09:03:08+06:00** (Asia/Dhaka)
 
 - Sources: 44 independent country, regional, language, and curated playlist feeds. Supplemental sources are candidate indexes only; country and genre policy is revalidated per channel.
 - Source-provided VLC HTTP referrer/origin/user-agent options are preserved only when syntactically valid; cookies, arbitrary directives and DRM options are never imported.
@@ -803,7 +803,7 @@ Generated: **2026-12-24T07:39:01+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-12-24T07:50:24+06:00
+- Run timestamp: 2026-12-24T09:14:20+06:00
 - Mode: iptv
 - New discovery entries probed: 485
 - Verified live media responses: 22
@@ -1070,7 +1070,7 @@ Generated: **2026-12-24T07:39:01+06:00** (Asia/Dhaka)
 
 ## Final validation
 
-- Run timestamp: 2026-12-24T07:50:24+06:00
+- Run timestamp: 2026-12-24T09:14:20+06:00
 - Validation status: FAIL
 - New manual-review candidates retained: 12
 - New malformed EXTINF/URL pairs: 0
