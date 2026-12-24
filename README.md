@@ -81,7 +81,7 @@ Automatically generated from the current playlist files and latest published rep
 | EPG publish freshness | PASS |
 | EPG report generated | 24 Dec 2026, 04:37 UTC |
 | EPG freshness checked | 24 Dec 2026, 04:37 UTC |
-| Update report generated | 24 Dec 2026, 04:37 UTC |
+| Update report generated | 24 Dec 2026, 05:08 UTC |
 
 [Update Report](reports/Update%20Report.md) · [EPG Coverage & Mapping](reports/epg-coverage.md) · [EPG Publish Freshness](reports/epg-publish-freshness.md) · [Stream Health](reports/stream-health.md)
 
