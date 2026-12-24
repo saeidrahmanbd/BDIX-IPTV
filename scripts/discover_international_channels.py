@@ -413,7 +413,17 @@ def country_group_threshold_issues(blocks, baseline_blocks=None, master_internat
   if dedicated[code] and total<COUNTRY_THRESHOLD:
    issues.append(f"Country group {label!r} has only {total} unique primary channel names; it must be consolidated into International until it reaches {COUNTRY_THRESHOLD}.")
   if international[code] and total>=COUNTRY_THRESHOLD:
-   issues.append(f"International still contains {len(international[code])} channel name(s) from {label!r}, which has {total} unique primary channel names; promote them into the country group or move alternate streams to Backup.")
+   names = sorted(
+    name_of(block) for block in blocks
+    if (attrs(block[0]).get("group-title") or "").strip().casefold() == "international"
+    and country_code(attrs(block[0])) == code
+    and primary_identity(attrs(block[0]), name_of(block))
+   )
+   issues.append(
+    f"International still contains {len(international[code])} channel name(s) from {label!r}, "
+    f"which has {total} unique primary channel names; promote them into the country group "
+    f"or move alternate streams to Backup. Remaining names: {', '.join(names)}."
+   )
  if baseline_blocks is None:
   return issues
  baseline_issues=set(country_group_threshold_issues(baseline_blocks, master_international_keys=master_international_keys))
