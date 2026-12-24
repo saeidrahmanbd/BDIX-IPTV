@@ -240,3 +240,4 @@ jobs:
 # [manual-international-discovery] Post-health tombstone enforcement production verification 2026-12-20.
 # [manual-international-discovery] Post-repair production verification 2026-12-24.
 # [manual-international-discovery] Re-run after baseline duplicate preservation repair 2026-12-24.
+# [manual-international-discovery] Run after default baseline duplicate counting repair 2026-12-24.
