@@ -283,3 +283,4 @@ jobs:
 # [manual-international-health] Verify Master group preservation after reconciliation fix 2026-12-24.
 # [manual-international-health] Final production validation after Master group preservation 2026-12-24.
 # [manual-international-health] Re-run after Master threshold exemption 2026-12-24.
+# [manual-international-health] Re-run after exact Master identity index exemption 2026-12-24.

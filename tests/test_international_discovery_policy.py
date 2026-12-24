@@ -14,6 +14,23 @@ import repair_international_playlist as legacy_repair
 
 
 class InternationalDiscoveryPolicyTests(unittest.TestCase):
+    def test_master_index_keys_cover_id_first_and_name_fallback_matches(self):
+        master_rows = [
+            {"tvg-id": "provider.channel.one", "tvg-name": "Master Alias", "group-title": "International"},
+            {"tvg-id": "provider.channel.two", "tvg-name": "Master Exact", "group-title": "Pakistani"},
+        ]
+        index = discovery.existing_primary_index([
+            ['#EXTINF:-1 tvg-id="provider.channel.one" tvg-name="Master Alias" group-title="International",Master Alias', "http://one"],
+            ['#EXTINF:-1 tvg-id="provider.channel.two" tvg-name="Master Exact" group-title="Pakistani",Master Exact', "http://two"],
+        ])
+        international_keys = {
+            key for key, records in index.items()
+            if any(record.get("group-title", "").casefold() == "international" for record in records)
+        }
+        self.assertIn("masteralias", international_keys)
+        self.assertIn("id:provider.channel.one", international_keys)
+        self.assertNotIn("id:provider.channel.two", international_keys)
+
     def test_master_owned_international_rows_do_not_trigger_country_threshold_promotion(self):
         master_keys = discovery.identity_index_keys(
             {"tvg-id": "cumbia.mix.ar", "tvg-name": "Cumbia Mix"}, "Cumbia Mix"
