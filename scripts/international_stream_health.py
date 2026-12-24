@@ -311,48 +311,54 @@ def sync_retired_endpoint_families(history, path=None):
     return len(hashes)
 
 def validate_metadata_preservation(before_text, after_text, removed_urls):
-    """Ensure health automation changes grouping only, never channel metadata."""
+    """Ensure health automation changes grouping only, never channel metadata.
+
+    A stream URL may intentionally be shared by a primary row and a quarantined
+    Review identity. Compare URL occurrences as multisets and pair each retained
+    row by its complete non-group metadata and stream payload.
+    """
     _, before_blocks = parse(before_text)
     _, after_blocks = parse(after_text)
 
     def by_url(blocks):
-        result = {}
+        result = defaultdict(list)
         for block in blocks:
             stream_urls = urls(block)
             if len(stream_urls) != 1:
                 raise ValueError(f"Expected one stream URL for {name_of(block[0])!r}")
-            stream_url = stream_urls[0]
-            if stream_url in result:
-                raise ValueError(f"Duplicate stream URL in playlist: {stream_url}")
-            result[stream_url] = block
-        return result
+            result[stream_urls[0]].append(block)
+        return dict(result)
+
+    def metadata_signature(block):
+        values = attrs(block[0])
+        values.pop("group-title", None)
+        values.pop("x-original-group", None)
+        payload = tuple(line.strip() for line in block[1:] if line.strip())
+        return tuple(sorted(values.items())), payload
 
     before = by_url(before_blocks)
     after = by_url(after_blocks)
-    if set(after) - set(before):
-        raise ValueError("Health automation unexpectedly added stream rows")
-    actually_removed = set(before) - set(after)
+    actually_removed = {stream_url for stream_url in before if not after.get(stream_url)}
     if actually_removed != set(removed_urls):
         raise ValueError("Removed stream rows do not match the three-day retirement decisions")
 
-    for stream_url, new_block in after.items():
-        old_block = before[stream_url]
-        old_attrs = attrs(old_block[0])
-        new_attrs = attrs(new_block[0])
-        old_attrs.pop("group-title", None)
-        new_attrs.pop("group-title", None)
-        # Internal queue provenance is a transient control marker, not channel
-        # metadata. It is consumed by the organizer and must not weaken checks
-        # for any user-facing metadata or logo attribute.
-        old_attrs.pop("x-original-group", None)
-        new_attrs.pop("x-original-group", None)
-        if old_attrs != new_attrs:
-            raise ValueError(f"Health automation changed channel metadata/logo for {name_of(old_block[0])!r}")
-        old_payload = [line.strip() for line in old_block[1:] if line.strip()]
-        new_payload = [line.strip() for line in new_block[1:] if line.strip()]
-        if old_payload != new_payload:
-            raise ValueError(f"Health automation changed stream directives/URL for {name_of(old_block[0])!r}")
-
+    for stream_url, old_blocks in before.items():
+        new_blocks = after.get(stream_url, [])
+        expected_count = 0 if stream_url in removed_urls else len(old_blocks)
+        if len(new_blocks) != expected_count:
+            raise ValueError(f"Health automation changed the number of rows sharing stream URL: {stream_url}")
+        unmatched = list(old_blocks)
+        for new_block in new_blocks:
+            signature = metadata_signature(new_block)
+            match_index = next(
+                (index for index, old_block in enumerate(unmatched)
+                 if metadata_signature(old_block) == signature),
+                None,
+            )
+            if match_index is None:
+                old_name = name_of(old_blocks[0][0]) if old_blocks else stream_url
+                raise ValueError(f"Health automation changed channel metadata/logo or stream directives for {old_name!r}")
+            unmatched.pop(match_index)
 
 def validate_rendered_playlist(playlist_text):
     """Validate safe playlist structure and the canonical International category order."""
@@ -374,7 +380,7 @@ def validate_rendered_playlist(playlist_text):
         if REVIEW not in registry:
             raise ValueError("Review must remain in the permanent International registry")
 
-    seen_urls = set()
+    seen_urls = {}
     seen_groups = []
     rank = {group: index for index, group in enumerate(registry)}
     for block in blocks:
@@ -386,9 +392,18 @@ def validate_rendered_playlist(playlist_text):
         stream_urls = urls(block)
         if len(stream_urls) != 1:
             raise ValueError(f"Expected one HTTP(S) URL for {name_of(block[0])!r}; found {len(stream_urls)}")
-        if stream_urls[0] in seen_urls:
+        stream_url = stream_urls[0]
+        previous_groups = seen_urls.setdefault(stream_url, [])
+        # Permit one active row plus one distinct Review-queue row to share a
+        # provider URL. Review is excluded from player views; two active rows,
+        # two Review rows, or three total rows remain a hard duplicate error.
+        if previous_groups and (
+            len(previous_groups) >= 2
+            or (group == REVIEW and REVIEW in previous_groups)
+            or (group != REVIEW and any(previous != REVIEW for previous in previous_groups))
+        ):
             raise ValueError(f"Duplicate stream URL for {name_of(block[0])!r}")
-        seen_urls.add(stream_urls[0])
+        previous_groups.append(group)
 
     expected_groups = [group for group in registry if group in set(seen_groups)]
     if seen_groups != expected_groups:
