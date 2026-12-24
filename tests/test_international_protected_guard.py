@@ -195,7 +195,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertIn('tvg-logo="logos/world-cinema.png"', out)
 
     def test_existing_curated_groups_are_preserved_by_discovery_policy(self):
-        header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
+        header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(organizer.group_order_policy.load_order()) + "\n"
         rows = (
             entry("Racing Victoria", "Australia", "http://au.example/racing.m3u8", 'tvg-country="AU" ')
             + entry("FS1 Salzburg", "Austria", "http://at.example/fs1.m3u8", 'tvg-country="AT" ')
@@ -266,6 +266,34 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertIn('"Belarus"', output)
         self.assertIn('"International"', output)
 
+
+    def test_country_reconciliation_preserves_master_owned_international_group(self):
+        header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(organizer.group_order_policy.load_order()) + "\n"
+        master = entry("Cumbia Mix", "International", "http://master.example/cumbia.m3u8",
+                       'tvg-id="cumbiamix.ar" tvg-country="AR" tvg-content="Music" ')
+        country_rows = "".join(
+            entry(f"Argentina Music {i}", "Argentina", f"http://ar.example/{i}.m3u8",
+                  'tvg-country="AR" tvg-content="Music" ')
+            for i in range(1, 6)
+        )
+        cumbia = entry("Cumbia Mix", "Argentina", "http://intl.example/cumbia.m3u8",
+                       'tvg-id="cumbiamix.ar" tvg-country="AR" tvg-content="Music" ')
+        with tempfile.TemporaryDirectory() as tmp:
+            master_path = Path(tmp, "IPTV-Playlist.m3u")
+            playlist_path = Path(tmp, "International-Playlist.m3u")
+            master_path.write_text("#EXTM3U\n" + master, encoding="utf-8")
+            playlist_path.write_text(header + country_rows + cumbia, encoding="utf-8")
+            old_master = organizer.MASTER_PLAYLIST
+            try:
+                organizer.MASTER_PLAYLIST = master_path
+                organizer.reconcile_country_groups_only(playlist_path)
+            finally:
+                organizer.MASTER_PLAYLIST = old_master
+            output = playlist_path.read_text(encoding="utf-8")
+        self.assertIn('tvg-name="Cumbia Mix"', output)
+        cumbia_line = next(line for line in output.splitlines() if 'tvg-name="Cumbia Mix"' in line)
+        self.assertIn('group-title="International"', cumbia_line)
+        self.assertEqual(output.count('group-title="Argentina"'), 5)
 
     def test_existing_country_group_below_five_primary_identities_moves_to_international(self):
         header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
