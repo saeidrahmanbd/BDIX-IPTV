@@ -845,6 +845,14 @@ def main():
     # Migrate legacy discovery queues under the normal eligibility and identity safeguards.
     staged, removed, preserved = [], Counter(), Counter()
     names_normalized = malformed_options = invalid_logos = 0
+    # Master is the owner-curated source of truth. Build its identity index
+    # before classification so inherited rows cannot be discarded by broad
+    # name/genre heuristics during full reorganization.
+    master_blocks = (
+        international_validator.master_primary_blocks(MASTER_PLAYLIST)
+        if MASTER_PLAYLIST.is_file() else []
+    )
+    master_index = international_validator.master_identity_index(master_blocks)
 
     for block in blocks:
         if not block or not block[0].startswith("#EXTINF:"):
@@ -876,6 +884,21 @@ def main():
         names_normalized += int(name != str(raw_name or "").strip())
         malformed_options += int(bool(options))
         target, kind, reason = classify(a, name, source_group, country)
+        master_matches = international_validator.master_matches_for_row(master_index, a, name)
+        if master_matches:
+            master_groups = {
+                international_validator.expected_international_group(record.get("group-title"))
+                for record in master_matches
+            }
+            if len(master_groups) != 1:
+                raise SystemExit(
+                    f"Ambiguous Master Playlist group for inherited International identity: {name!r}."
+                )
+            # Preserve every Master identity in its complementary International
+            # category. Discovery-only genre restrictions and broad classifier
+            # exclusions must never delete owner-curated inherited rows.
+            target = next(iter(master_groups))
+            reason = None
         if country not in {"BD", "IN", "PK"} and kind in {"Movies", "Music"}:
             # Preserve evidence-backed genre metadata required by foreign policy validation.
             a["tvg-content"] = kind
