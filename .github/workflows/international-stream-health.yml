@@ -276,3 +276,4 @@ jobs:
           retention-days: 30
 # Recovery verification trigger: [manual-international-health] 2026-12-02
 # Trigger targeted recovery check: [manual-international-health] run stream-health verification
+# [manual-international-health] Post-repair production verification 2026-12-24.
