@@ -695,6 +695,16 @@ class InternationalStreamHealthTests(unittest.TestCase):
         )
         self.assertTrue(health.validate_rendered_playlist(source))
 
+    def test_structural_validator_allows_review_pair_after_primary_quarantine(self):
+        shared = "https://example.test/shared-bbc-earth.m3u8"
+        source = (
+            "#EXTM3U\n"
+            '#PLAYLIST-STUDIO-CATEGORIES:["International Movies","Review","New Channels","New Backups","Backup"]\n'
+            + row(name="BBC Earth US", group="Review", url=shared, extra='x-original-group="International Movies" ')
+            + row(name="BBC Earth", group="Review", url=shared)
+        )
+        self.assertTrue(health.validate_rendered_playlist(source))
+
     def test_structural_validator_rejects_duplicate_stream_urls(self):
         source = (
             "#EXTM3U\n"
