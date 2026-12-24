@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T00:38:47+00:00",
+  "generated": "2026-12-24T03:47:50+00:00",
   "channels": {
     "019de785-3a0f-7a8d-aa40-1bc1d60c9817": {
       "names": [
@@ -141,6 +141,20 @@
       "streams": 5,
       "primary": 1,
       "backup": 4
+    },
+    "7xmusic": {
+      "names": [
+        "7X Music (360p)"
+      ],
+      "ids": [
+        "7xmusic.in@sd"
+      ],
+      "groups": [
+        "New Channels"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
     },
     "7xpunjabi": {
       "names": [
@@ -13699,6 +13713,20 @@
       ],
       "groups": [
         "Indian Entertainment"
+      ],
+      "streams": 1,
+      "primary": 1,
+      "backup": 0
+    },
+    "zeetelugu": {
+      "names": [
+        "Zee Telugu HD (576p)"
+      ],
+      "ids": [
+        "zeetelugu.in@hd"
+      ],
+      "groups": [
+        "New Backups"
       ],
       "streams": 1,
       "primary": 1,

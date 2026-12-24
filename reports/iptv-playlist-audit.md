@@ -1,14 +1,14 @@
 # IPTV Playlist Audit
-Generated: **2026-12-24T00:37:37.717083+00:00**
-Source playlist SHA-256: **85eb8eb62b7e01c10d62f9e33d35056b4b0826426d7878eff91a4eebe9ea5362**
+Generated: **2026-12-24T03:47:00.763752+00:00**
+Source playlist SHA-256: **bf92f818bb9c502211e12f59394f7914fc468634c417d6488100d2163191cff0**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
 
 ## Summary
 
-- Playlist entries: **1546**
-- Unique channel IDs: **972**
+- Playlist entries: **1549**
+- Unique channel IDs: **974**
 - IDs with multiple streams: **286**
 - Duplicate stream URLs: **0**
 - Metadata conflicts: **0**
@@ -21,7 +21,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - Logo exceptions requiring repair: **0**
 - Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
-- Logo references checked: **1546**
+- Logo references checked: **1549**
 - Duplicate primary identities: **0**
 - Potential near-duplicate primary name groups (review only): **7**
 - Primary channel-number collisions: **0**
@@ -743,8 +743,8 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Manoranjan Prime — Backup — http://103.175.73.12:8080/live/345/345_0.m3u8
 - Manoranjan Prime — Backup — https://mumt06.tangotv.in/qYyB8fXVMANORANJANPRIME/index.m3u8
 ### manoranjantv.in@sd (3 streams)
-- Manoranjan TV — Indian Entertainment — https://fta.ektv.in/live/23/master.m3u8
-- Manoranjan TV — Backup — https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
+- Manoranjan TV — Indian Entertainment — https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
+- Manoranjan TV — Backup — https://fta.ektv.in/live/23/master.m3u8
 - Manoranjan TV — Backup — https://cdn.pishow.tv/ott/live/1013/master.m3u8
 ### matribhumitv.bd (3 streams)
 - Matribhumi TV — Bangladesh — https://live.playmax.live/matribhumi/index.m3u8
@@ -1375,7 +1375,7 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1546**
+- Healthy/local references: **1549**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair

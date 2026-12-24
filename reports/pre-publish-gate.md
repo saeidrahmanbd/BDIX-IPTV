@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-24T00:37:39+00:00**
-Source playlist SHA-256: **85eb8eb62b7e01c10d62f9e33d35056b4b0826426d7878eff91a4eebe9ea5362**
+Generated: **2026-12-24T03:47:01+00:00**
+Source playlist SHA-256: **bf92f818bb9c502211e12f59394f7914fc468634c417d6488100d2163191cff0**
 
 Status: **PASS**
 
-- Current entries: **1546**
+- Current entries: **1549**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,15 +27,15 @@ Status: **PASS**
 - Orphan Backup entries: **1**
 - Active rows with incomplete required metadata: **0**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **10**
-- Raw resolution/geoblock name tags: **10**
+- Entries missing tvg-language: **13**
+- Raw resolution/geoblock name tags: **12**
 - Missing logos in active groups: **0**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
-- Entries removed this run: **0**
+- Entries removed this run: **9**
 - Entries modified this run: **2**
 
 ## Protected-queue policy
@@ -58,9 +58,9 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 ## Warnings / Manual Review
 
 - orphan Backup entries awaiting owner review: 1
-- entries missing tvg-language: 10
+- entries missing tvg-language: 13
 - same-ID metadata name conflicts: 1
-- raw resolution/geoblock tags in channel names: 10
+- raw resolution/geoblock tags in channel names: 12
 
 ## Review-queue logo gaps
 
@@ -75,6 +75,7 @@ None.
 ## Raw name tags
 
 - **Abzy Movies (480p)** — New Channels
+- **7X Music (360p)** — New Channels
 - **Madani Channel Bangla (1080p)** — New Backups
 - **9X Jhakaas (1080p)** — New Backups
 - **9X Tashan (1080p)** — New Backups
@@ -84,6 +85,7 @@ None.
 - **Star Movies HD (1080p)** — New Backups
 - **Zee Action (576p)** — New Backups
 - **Zee Bangla HD (720p)** — New Backups
+- **Zee Telugu HD (576p)** — New Backups
 
 ## Queue validation
 
