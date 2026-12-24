@@ -5,18 +5,27 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-12-23 — `IPTV-Playlist.m3u`
+### 2026-12-24 — `IPTV-Playlist.m3u`
 
-- New channel identities: **0**
-- Channel identities removed: **1**
-- Stream URLs added / removed: **0 / 1**
+- New channel identities: **11**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **11 / 0**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **9**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Removed channel identities (up to 10):
-- Zee Telugu HD (576p)
+Added channel identities (up to 10):
+- Abzy Dhakad (480p)
+- Cine Jomjomat (1080p)
+- Filamchi Bhojpuri (1080p)
+- Mango Mobile TV (1080p)
+- Nijam TV KB
+- SRK TV ᴴᴰ
+- 7X Music (360p)
+- Zee Tamil HD (720p)
+- Zee Telugu HD (720p)
+- Colors Bangla
 
 <!-- playlist-changelog:International-Playlist.m3u -->
 ### 2026-12-23 — `International-Playlist.m3u`
