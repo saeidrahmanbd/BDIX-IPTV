@@ -287,6 +287,12 @@ def main(argv=None):
 
     master_blocks = master_primary_blocks()
     master_index = master_identity_index(master_blocks)
+    master_international_keys = set()
+    for master_block in master_blocks:
+        master_attrs = attrs(master_block[0])
+        master_name = (master_attrs.get("tvg-name") or master_block[0].rsplit(",", 1)[-1]).strip()
+        if expected_international_group(master_attrs.get("group-title")).casefold() == "international":
+            master_international_keys.update(discovery.identity_index_keys(master_attrs, master_name))
 
     def block_url(block):
         return next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
@@ -536,7 +542,9 @@ def main(argv=None):
     # structural and belongs to the dedicated International reorganization run.
     if not args.metadata_only:
         threshold_baseline = threshold_baseline_blocks if threshold_baseline_blocks is not None else (baseline_blocks if args.baseline else None)
-        threshold_issues = discovery.country_group_threshold_issues(blocks, threshold_baseline)
+        threshold_issues = discovery.country_group_threshold_issues(
+            blocks, threshold_baseline, master_international_keys
+        )
         if threshold_issues:
             raise SystemExit("Country-group threshold policy failed: " + " | ".join(threshold_issues))
 
