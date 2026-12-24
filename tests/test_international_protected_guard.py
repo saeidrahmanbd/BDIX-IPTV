@@ -70,6 +70,21 @@ class ProtectedGuardTests(unittest.TestCase):
 
 
 class ReorganizePreservesProtectedTests(unittest.TestCase):
+    def test_playlist_url_counts_supply_baseline_for_health_reorganization(self):
+        shared = "https://example.test/shared.m3u8"
+        source = (
+            "#EXTM3U\\n"
+            + entry("History TV18 Hindi", "Documentary & Wildlife", shared)
+            + entry("history", "Review", shared)
+        )
+        counts = organizer.playlist_url_counts(source)
+        self.assertEqual(counts[organizer.stream_url_key(shared)], 2)
+        self.assertTrue(
+            organizer.validate_no_new_duplicate_urls([organizer.stream_url_key(shared)] * 2, counts)
+        )
+        with self.assertRaisesRegex(SystemExit, "New duplicate stream URLs introduced"):
+            organizer.validate_no_new_duplicate_urls([organizer.stream_url_key(shared)] * 3, counts)
+
     def test_reorganization_preserves_existing_duplicate_urls_but_rejects_new_ones(self):
         baseline = {"https://example.test/shared.m3u8": 2, "https://example.test/unique.m3u8": 1}
         final = [
