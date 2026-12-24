@@ -106,6 +106,10 @@ class ReliabilityFoundationTests(unittest.TestCase):
                     # These workflows receive no-op workflow_run callbacks as well as real push events.
                     # Queue all events so callbacks cannot replace a pending production push.
                     pass
+                elif item["id"] == "international_stream_health":
+                    # Health probes are expensive and must preserve each requested run;
+                    # their own queue is separate from the shared playlist-writer queue.
+                    self.assertIn("queue: max", top_level)
                 else:
                     # Other workflows intentionally coalesce to one newest pending run.
                     self.assertNotIn("queue: max", top_level)
