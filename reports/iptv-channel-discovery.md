@@ -1,6 +1,6 @@
 # IPTV Channel Discovery
 
-Generated: **2026-12-24T06:53:06+06:00** (Asia/Dhaka)
+Generated: **2026-12-24T07:39:01+06:00** (Asia/Dhaka)
 
 - Sources: 44 independent country, regional, language, and curated playlist feeds. Supplemental sources are candidate indexes only; country and genre policy is revalidated per channel.
 - Source-provided VLC HTTP referrer/origin/user-agent options are preserved only when syntactically valid; cookies, arbitrary directives and DRM options are never imported.
@@ -16,7 +16,7 @@ Generated: **2026-12-24T06:53:06+06:00** (Asia/Dhaka)
 - Only newly qualified, country-verified, policy-compliant and playback-verified candidates are appended. Existing New Channels rows are rechecked against permanent bans, country identity, genre policy and channel type before the baseline is protected.
 - New channels: **107**
 - New backups: **368**
-- Rejected/held candidates: **81498**
+- Rejected/held candidates: **81492**
 - Bangladesh allows all genres; India and Pakistan allow only Movies, Music and Entertainment. Country proof is mandatory for every country.
 
 ## Source coverage
@@ -75,7 +75,7 @@ Generated: **2026-12-24T06:53:06+06:00** (Asia/Dhaka)
 - South Asia [https://iptv-org.github.io/iptv/regions/sas.m3u]: records: 1161
 - South Asia [https://nexonic-technologies.github.io/nexonic-iptv/playlists/verified.m3u]: records: 4700
 - South Asia [https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8]: records: 2194
-- South Asia [https://raw.githubusercontent.com/Mrbotrx/BD-OTT-PLAYLIST/main/india/India_vip.m3u]: records: 374
+- South Asia [https://raw.githubusercontent.com/Mrbotrx/BD-OTT-PLAYLIST/main/india/India_vip.m3u]: records: 368
 - South Asia [https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/extended_working.m3u]: country inherited from identical stream URL in another feed: 8
 - South Asia [https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/extended_working.m3u]: eligible unique streams: 8
 - South Asia [https://raw.githubusercontent.com/Rayyan98/my-curated-iptv/main/real_data/extended_working.m3u]: records: 6415
@@ -282,7 +282,7 @@ Generated: **2026-12-24T06:53:06+06:00** (Asia/Dhaka)
 - channel country TZ is outside Bangladesh/India/Pakistan: 20
 - channel country UA is outside Bangladesh/India/Pakistan: 370
 - channel country UG is outside Bangladesh/India/Pakistan: 81
-- channel country UK is outside Bangladesh/India/Pakistan: 1075
+- channel country UK is outside Bangladesh/India/Pakistan: 1074
 - channel country US is outside Bangladesh/India/Pakistan: 9207
 - channel country UY is outside Bangladesh/India/Pakistan: 30
 - channel country UZ is outside Bangladesh/India/Pakistan: 46
@@ -300,14 +300,14 @@ Generated: **2026-12-24T06:53:06+06:00** (Asia/Dhaka)
 - country is unknown, conflicting, or outside Bangladesh/India/Pakistan: 25068
 - documentary/knowledge channels are not eligible for India/Pakistan discovery: 169
 - duplicate channel identity already staged in a discovery queue: 11
-- duplicate stream URL: 3913
+- duplicate stream URL: 3910
 - exceptional international news channel is excluded from automatic discovery: 19
-- genre is not positively verified as Movies, Music or Entertainment: 4275
+- genre is not positively verified as Movies, Music or Entertainment: 4274
 - held from automatic discovery until country identity is independently verified: 84
 - kids channels are not eligible for India/Pakistan discovery: 194
 - known Indian prohibited MH One Prime channel is prohibited: 17
 - known Indian prohibited brand/category is prohibited: 298
-- non-Islamic religious channel is prohibited: 765
+- non-Islamic religious channel is prohibited: 764
 - permanently banned channel: 799
 - proxy/worker host: 90
 - religious channel is not confirmed Islamic: 965
@@ -803,7 +803,7 @@ Generated: **2026-12-24T06:53:06+06:00** (Asia/Dhaka)
 
 ## Stream verification
 
-- Run timestamp: 2026-12-24T07:04:26+06:00
+- Run timestamp: 2026-12-24T07:50:24+06:00
 - Mode: iptv
 - New discovery entries probed: 485
 - Verified live media responses: 22
@@ -1070,7 +1070,7 @@ Generated: **2026-12-24T06:53:06+06:00** (Asia/Dhaka)
 
 ## Final validation
 
-- Run timestamp: 2026-12-24T07:04:27+06:00
+- Run timestamp: 2026-12-24T07:50:24+06:00
 - Validation status: FAIL
 - New manual-review candidates retained: 12
 - New malformed EXTINF/URL pairs: 0
