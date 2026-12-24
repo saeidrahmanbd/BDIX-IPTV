@@ -775,7 +775,7 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
         master_target = master_targets.get(index)
         if master_target:
             if master_target != current:
-                pattern = re.compile(r'(\\bgroup-title=\")[^\"]*(\")')
+                pattern = re.compile(r'(\bgroup-title=")[^"]*(")')
                 if not pattern.search(block[0]):
                     raise SystemExit(
                         f"Cannot safely restore Master group for {clean_name(attrs(block[0]).get('tvg-name') or split_info(block[0])[1])!r}."
