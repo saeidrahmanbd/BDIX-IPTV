@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-23T08:25:39+00:00**
+Generated: **2026-12-24T00:38:59+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **7e5d5411d46374167469af5d47c22b34067365f87195bd67bf4586fd13ab0414**
-- International-Playlist.m3u SHA-256: **4c752dbea9eef7d88cafc5f86f05055e18cd52933bfa03a76c27b5a01295931c**
+- IPTV-Playlist.m3u SHA-256: **85eb8eb62b7e01c10d62f9e33d35056b4b0826426d7878eff91a4eebe9ea5362**
+- International-Playlist.m3u SHA-256: **beb935bab4358582d425612d20784ed5fe4083cf7bb23e9640ec43841a9b1f2a**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
 | IPTV-Playlist.m3u | 0 | 78 | 0 | 1468 |
-| International-Playlist.m3u | 0 | 884 | 0 | 3348 |
+| International-Playlist.m3u | 0 | 884 | 5 | 3343 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4816**
-- Unofficial fallback logos: **0**
+- Logos needing attribution review: **4811**
+- Unofficial fallback logos: **5**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4816 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4811 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|

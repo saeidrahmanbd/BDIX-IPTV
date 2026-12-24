@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-23T08:24:48+00:00**
-Source playlist SHA-256: **7e5d5411d46374167469af5d47c22b34067365f87195bd67bf4586fd13ab0414**
+Generated: **2026-12-24T00:37:39+00:00**
+Source playlist SHA-256: **85eb8eb62b7e01c10d62f9e33d35056b4b0826426d7878eff91a4eebe9ea5362**
 
 Status: **PASS**
 
@@ -35,7 +35,7 @@ Status: **PASS**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
-- Entries removed this run: **1**
+- Entries removed this run: **0**
 - Entries modified this run: **2**
 
 ## Protected-queue policy

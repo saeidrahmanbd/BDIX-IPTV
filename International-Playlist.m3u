@@ -2328,7 +2328,7 @@ http://88.212.7.14/live/kolyokklub_atk/index.m3u8
 https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
 #EXTINF:-1 tvg-id="LegoChannel.us@SD" channel-id="LegoChannel.us@SD" tvg-language="eng" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/lego-channel-1080p.png" tvg-country="US" group-title="Kids" tvg-name="Lego Channel",Lego Channel
 https://dltiqboxjw21d.cloudfront.net/index.m3u8
-#EXTINF:-1 tvg-language="und" tvg-id="custom.loolookidstv" channel-id="custom.loolookidstv" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/looloo-kids-tv-db6956ffa1f60c1b4d8b.png" group-title="Kids" tvg-name="LooLoo Kids TV" tvg-country="INT",LooLoo Kids TV
+#EXTINF:-1 tvg-language="deu;ron" tvg-id="custom.loolookidstv" channel-id="custom.loolookidstv" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/looloo-kids-tv-db6956ffa1f60c1b4d8b.png" group-title="Kids" tvg-name="LooLoo Kids TV" tvg-country="INT",LooLoo Kids TV
 https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8
 #EXTINF:-1 tvg-language="und" tvg-id="custom.matteljr" channel-id="custom.matteljr" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mattel-jr-fbdeef4fd77c18e5f64e.png" tvg-country="INT" group-title="Kids" tvg-name="Mattel Jr",Mattel Jr
 https://dc6v647pwrp79.cloudfront.net/matjr.m3u8
