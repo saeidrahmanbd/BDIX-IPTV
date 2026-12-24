@@ -233,7 +233,21 @@ def expected_international_group(master_group):
 
 def missing_master_primary_identities(master_blocks, international_blocks):
     """Return Master channel identities not represented anywhere in International."""
-    intl_index = discovery.existing_primary_index(international_blocks)
+    # A health-quarantined Master identity remains represented in International
+    # when it is retained in Review. The superset contract is identity presence,
+    # not active-playback status; do not re-add a reviewed stream as primary.
+    intl_index = defaultdict(list)
+    for block in international_blocks:
+        a = attrs(block[0])
+        name = (a.get("tvg-name") or block[0].rsplit(",", 1)[-1]).strip()
+        record = {"name": name, "attrs": a, "group-title": a.get("group-title", "")}
+        for field in ("tvg-id", "channel-id"):
+            value = str(a.get(field) or "").strip().casefold()
+            if value:
+                intl_index["id:" + value].append(record)
+        normalized = discovery.norm(name)
+        if normalized:
+            intl_index[normalized].append(record)
     missing = []
     for block in master_blocks:
         a = attrs(block[0])
