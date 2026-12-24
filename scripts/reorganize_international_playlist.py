@@ -261,6 +261,13 @@ def merge_new_rows_preserving_baseline(
 def url_of(block):
     return next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
 
+def playlist_url_counts(text):
+    """Count canonical stream URLs in a playlist snapshot."""
+    _, blocks = parse_playlist(text)
+    return Counter(
+        stream_url_key(url_of(block)) for block in blocks if url_of(block)
+    )
+
 def validate_no_new_duplicate_urls(final_urls, baseline_url_counts=None):
     """Reject duplicates introduced by this run while preserving baseline duplicates."""
     baseline_url_counts = baseline_url_counts or {}
@@ -787,6 +794,9 @@ def main():
         raise SystemExit("International-Playlist.m3u is missing; refusing to create it.")
     original = PLAYLIST.read_text(encoding="utf-8-sig")
     preamble, blocks = parse_playlist(original)
+    # For health/manual reorganization, compare against the exact current input.
+    # Discovery supplies an earlier immutable snapshot below and overrides this.
+    baseline_url_counts = playlist_url_counts(original)
     # Migrate legacy discovery queues under the normal eligibility and identity safeguards.
     staged, removed, preserved = [], Counter(), Counter()
     names_normalized = malformed_options = invalid_logos = 0
@@ -1084,13 +1094,9 @@ def main():
     new_text = "\n".join(header + [line for row in output for line in row["block"]]) + "\n"
 
     baseline_path = Path(os.environ.get("INTERNATIONAL_DISCOVERY_BASELINE", ""))
-    baseline_url_counts = Counter()
     if str(baseline_path) and baseline_path.is_file():
         baseline_text = baseline_path.read_text(encoding="utf-8-sig")
-        _, baseline_blocks = parse_playlist(baseline_text)
-        baseline_url_counts = Counter(
-            stream_url_key(url_of(block)) for block in baseline_blocks if url_of(block)
-        )
+        baseline_url_counts = playlist_url_counts(baseline_text)
         discovery_input_value = os.environ.get("INTERNATIONAL_DISCOVERY_INPUT", "").strip()
         discovery_input_path = Path(discovery_input_value) if discovery_input_value else None
         if discovery_input_path is not None and not discovery_input_path.is_file():
