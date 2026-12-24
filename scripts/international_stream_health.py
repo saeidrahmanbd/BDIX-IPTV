@@ -395,17 +395,22 @@ def validate_rendered_playlist(playlist_text):
         if len(stream_urls) != 1:
             raise ValueError(f"Expected one HTTP(S) URL for {name_of(block[0])!r}; found {len(stream_urls)}")
         stream_url = stream_urls[0]
-        previous_groups = seen_urls.setdefault(stream_url, [])
-        # Permit one active row plus one distinct Review-queue row to share a
-        # provider URL. Review is excluded from player views; two active rows,
-        # two Review rows, or three total rows remain a hard duplicate error.
-        if previous_groups and (
-            len(previous_groups) >= 2
-            or (group == REVIEW and REVIEW in previous_groups)
-            or (group != REVIEW and any(previous != REVIEW for previous in previous_groups))
-        ):
-            raise ValueError(f"Duplicate stream URL for {name_of(block[0])!r}")
-        previous_groups.append(group)
+        previous_rows = seen_urls.setdefault(stream_url, [])
+        original_group = attrs(block[0]).get("x-original-group", "").strip()
+        # Permit one active row plus one Review-queue row to share a provider
+        # URL. Also permit two Review rows only when exactly one is a newly
+        # quarantined former primary (marked with x-original-group); this is a
+        # legitimate first-day health transition, not two owner-curated rows.
+        if previous_rows:
+            if len(previous_rows) >= 2:
+                raise ValueError(f"Duplicate stream URL for {name_of(block[0])!r}")
+            previous = previous_rows[0]
+            if group == REVIEW and previous["group"] == REVIEW:
+                if bool(original_group) == bool(previous["original_group"]):
+                    raise ValueError(f"Duplicate stream URL for {name_of(block[0])!r}")
+            elif group != REVIEW and previous["group"] != REVIEW:
+                raise ValueError(f"Duplicate stream URL for {name_of(block[0])!r}")
+        previous_rows.append({"group": group, "original_group": original_group})
 
     expected_groups = [group for group in registry if group in set(seen_groups)]
     if seen_groups != expected_groups:
