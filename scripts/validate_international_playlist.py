@@ -287,12 +287,17 @@ def main(argv=None):
 
     master_blocks = master_primary_blocks()
     master_index = master_identity_index(master_blocks)
-    master_international_keys = set()
-    for master_block in master_blocks:
-        master_attrs = attrs(master_block[0])
-        master_name = (master_attrs.get("tvg-name") or master_block[0].rsplit(",", 1)[-1]).strip()
-        if expected_international_group(master_attrs.get("group-title")).casefold() == "international":
-            master_international_keys.update(discovery.identity_index_keys(master_attrs, master_name))
+    # Reuse the exact identity index used by Master matching. This keeps
+    # threshold exemptions aligned with master_matches_for_row's ID-first,
+    # normalized-name fallback semantics.
+    master_international_keys = {
+        key
+        for key, records in master_index.items()
+        if any(
+            expected_international_group(record.get("group-title")).casefold() == "international"
+            for record in records
+        )
+    }
 
     def block_url(block):
         return next((line.strip() for line in block[1:] if line.strip().startswith(("http://", "https://"))), "")
