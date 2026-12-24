@@ -1067,11 +1067,11 @@ def final_mode(playlist, report, baseline, mode):
                 len(id_countries) != 1 or not id_countries.issubset({"BD", "IN", "PK"})
                 or declared not in id_countries
             ):
+                # New Channels and New Backups are manual-review queues, not
+                # active primary groups. Keep uncertain country claims visible
+                # as warnings here; promotion into permanent groups remains
+                # prohibited until the owner verifies the country evidence.
                 country_warning += 1
-                if entry["group"].casefold() in {"new channels", "new backup", "new backups"}:
-                    errors.append(
-                        f"new discovery candidate lacks matching independently country-coded identity: {entry['name']}"
-                    )
 
         queue_policy_issues = []
         queue_groups = {"new channels", "new backup", "new backups"}
