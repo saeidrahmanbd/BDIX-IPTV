@@ -7,7 +7,6 @@ on:
       - IPTV-Playlist.m3u
       - International-Playlist.m3u
       - scripts/update_readme_channel_showcase.py
-      - scripts/update_readme_stats.py
       - .github/workflows/readme-channel-showcase.yml
   workflow_run:
     workflows: ["Refresh IPTV EPG"]
@@ -37,8 +36,6 @@ jobs:
       - name: Regenerate channel showcase
         if: ${{ github.event_name != 'workflow_run' }}
         run: python scripts/update_readme_channel_showcase.py
-      - name: Refresh repository snapshot from current playlist and reports
-        run: python scripts/update_readme_stats.py
       - name: Commit updated README when changed
         shell: bash
         run: |
@@ -54,13 +51,12 @@ jobs:
             if [ "$GITHUB_EVENT_NAME" != "workflow_run" ]; then
               python scripts/update_readme_channel_showcase.py
             fi
-            python scripts/update_readme_stats.py
             git add README.md
             if git diff --cached --quiet; then
               echo "README showcase is already current."
               exit 0
             fi
-            git commit -m "Refresh README repository snapshot and channel showcase"
+            git commit -m "Refresh README channel showcase"
             if git push origin HEAD:main; then
               exit 0
             fi
