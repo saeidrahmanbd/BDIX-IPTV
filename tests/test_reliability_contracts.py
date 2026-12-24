@@ -51,14 +51,14 @@ class ReliabilityFoundationTests(unittest.TestCase):
         self.assertEqual(production, canonical)
         self.assertEqual(preview, canonical)
 
-    def test_readme_statistics_markers_are_unique_and_balanced(self):
+    def test_removed_repository_snapshot_is_not_regenerated(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        start = "<!-- REPOSITORY_STATS:START -->"
-        end = "<!-- REPOSITORY_STATS:END -->"
-        self.assertEqual(readme.count(start), 1)
-        self.assertEqual(readme.count(end), 1)
-        self.assertLess(readme.index(start), readme.index(end))
-        self.assertIn("epg_current", (ROOT / "scripts" / "update_readme_stats.py").read_text(encoding="utf-8"))
+        self.assertNotIn("<!-- REPOSITORY_STATS:START -->", readme)
+        self.assertNotIn("<!-- REPOSITORY_STATS:END -->", readme)
+        self.assertNotIn("Live Repository Snapshot", readme)
+        self.assertNotIn("Master Playlist EPG & quality snapshot", readme)
+        workflow = (WORKFLOWS / "readme-channel-showcase.yml").read_text(encoding="utf-8")
+        self.assertNotIn("update_readme_stats.py", workflow)
 
     def test_every_registered_workflow_coalesces_duplicates_and_queues_distinct_writers(self):
         data = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
