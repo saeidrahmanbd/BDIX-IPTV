@@ -10389,6 +10389,7 @@
     ],
     "logos/d-music-e61046bc15.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/dance-tv.png": [
@@ -20981,7 +20982,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/vh010-robot-music-television-90c6a6f9a405167d936f.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/vh1.png": [
       "International-Playlist.m3u",
@@ -24737,6 +24739,7 @@
     ],
     "logos/d-music-e61046bc15.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/dance-tv.png": [
@@ -35401,7 +35404,8 @@
       "reports/logo-source-registry.json"
     ],
     "logos/vh010-robot-music-television-90c6a6f9a405167d936f.png": [
-      "International-Playlist.m3u"
+      "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/vh1.png": [
       "International-Playlist.m3u",
