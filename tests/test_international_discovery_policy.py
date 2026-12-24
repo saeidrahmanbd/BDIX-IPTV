@@ -26,9 +26,10 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
                   'tvg-country="AR" tvg-content="Music" ')
             for i in range(1, 5)
         ]
-        self.assertTrue(discovery.country_group_threshold_issues(rows))
+        blocks = [item.splitlines() for item in rows]
+        self.assertTrue(discovery.country_group_threshold_issues(blocks))
         self.assertEqual(
-            discovery.country_group_threshold_issues(rows, master_international_keys=master_keys),
+            discovery.country_group_threshold_issues(blocks, master_international_keys=master_keys),
             [],
         )
 
