@@ -62,6 +62,31 @@ class InternationalStreamHealthTests(unittest.TestCase):
             if line.startswith("#PLAYLIST-STUDIO-CATEGORIES:")
         ))
 
+    def test_successful_review_row_stays_in_review_when_url_is_already_active(self):
+        shared = "https://example.test/live/history.m3u8"
+        primary = row(name="History TV18 Hindi", group="Documentary & Wildlife", url=shared).replace(
+            'tvg-id="testmovie.us"', 'tvg-id="history.primary"'
+        )
+        review = row(name="history", group="Review", url=shared).replace(
+            'tvg-id="testmovie.us"', 'tvg-id="history.review"'
+        )
+        review_info = health.parse(review)[1][0][0]
+        key = health.stream_key(review_info, shared)
+        history = {"entries": {key: {
+            "name": "history", "tvg_id": "history.review", "country": "US",
+            "original_group": "Documentary & Wildlife", "auto_review": True,
+            "consecutive_failures": 1, "consecutive_inconclusive": 0,
+            "last_checked_date": "2026-12-23", "last_status": "fail", "removed": False,
+        }}, "removed": []}
+        updated, _, events = apply(
+            self.playlist(primary + review), "ok", history, "2026-12-24",
+            status=200, reason="Media bytes received",
+        )
+        self.assertEqual(updated.count('group-title="Documentary & Wildlife"'), 1)
+        self.assertEqual(updated.count('group-title="Review"'), 1)
+        self.assertEqual(events[1]["action"], "shared-url-retained-in-review")
+        self.assertTrue(health.validate_rendered_playlist(updated))
+
     def test_health_quarantine_marks_original_group_for_shared_review_url(self):
         shared = "https://example.test/live/history.m3u8"
         primary = row(name="History TV18 Hindi", group="Documentary & Wildlife", url=shared).replace(
