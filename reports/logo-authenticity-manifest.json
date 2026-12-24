@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T03:18:32.049161+00:00",
+  "generated_at_utc": "2026-12-24T03:45:25.550027+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -7,22 +7,22 @@
     "needs_review": "Authenticity is undocumented, the source is ambiguous, or the logo is missing."
   },
   "counts_by_playlist": {
-    "IPTV-Playlist.m3u": 1546,
+    "IPTV-Playlist.m3u": 1558,
     "International-Playlist.m3u": 4232
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "85eb8eb62b7e01c10d62f9e33d35056b4b0826426d7878eff91a4eebe9ea5362",
+    "IPTV-Playlist.m3u": "a91ee4fceef4ea5fd5c4fa6e40910fc87ffe39008ba2f3a469dee891f4206882",
     "International-Playlist.m3u": "beb935bab4358582d425612d20784ed5fe4083cf7bb23e9640ec43841a9b1f2a"
   },
   "status_counts": {
-    "needs_review": 4811,
-    "third_party_verified": 962,
+    "needs_review": 4820,
+    "third_party_verified": 965,
     "generated_fallback": 5
   },
   "status_counts_by_playlist": {
     "IPTV-Playlist.m3u": {
-      "needs_review": 1468,
-      "third_party_verified": 78
+      "needs_review": 1477,
+      "third_party_verified": 81
     },
     "International-Playlist.m3u": {
       "needs_review": 3343,
@@ -30,7 +30,7 @@
       "generated_fallback": 5
     }
   },
-  "entry_count": 5778,
+  "entry_count": 5790,
   "entries": [
     {
       "playlist": "IPTV-Playlist.m3u",
@@ -18144,6 +18144,136 @@
     {
       "playlist": "IPTV-Playlist.m3u",
       "line": 2805,
+      "channel_name": "Abzy Dhakad (480p)",
+      "tvg_id": "AbzyDhakad.in@SD",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/abzy-dhakad-7dca30448c8821ab3ced.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/5ORC4tn.png",
+      "reason": "IPTV-org exact ID: AbzyDhakad.in IPTV-org public logo dataset Source page: https://i.imgur.com/5ORC4tn.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 2807,
+      "channel_name": "Cine Jomjomat (1080p)",
+      "tvg_id": "CineJomjomat.in@SD",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cine-jomjomat.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 2809,
+      "channel_name": "Filamchi Bhojpuri (1080p)",
+      "tvg_id": "FilamchiBhojpuri.in@SD",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/filamchi-bhojpuri.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 2811,
+      "channel_name": "Mango Mobile TV (1080p)",
+      "tvg_id": "MangoMobileTV.in@HD",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mango-mobile-tv.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 2813,
+      "channel_name": "Nijam TV KB",
+      "tvg_id": "NijamTV.in",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/nijam-tv-kb-dd26fe60e9ecb4ac23f8.png",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png",
+      "reason": "IPTV-org exact ID: NijamTV.in IPTV-org public logo dataset Source page: https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 2815,
+      "channel_name": "SRK TV ᴴᴰ",
+      "tvg_id": "SRKTV.in",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/srk-tv-f30ff7145477e90b31d8.png",
+      "status": "third_party_verified",
+      "registry_match": "same-asset-stem-format-conversion",
+      "source_url": "https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnail_backgrounds_01b5b56aa2e80823f23cc9d708141d1a_goplay_srk_tv_landscape.jpg",
+      "reason": "Verified source attribution retained for the same local asset stem after file-format conversion. IPTV-org exact ID: SRKTV.in IPTV-org public logo dataset Source page: https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnail_backgrounds_01b5b56aa2e80823f23cc9d708141d1a_goplay_srk_tv_landscape.jpg",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 2817,
+      "channel_name": "7X Music (360p)",
+      "tvg_id": "7XMusic.in@SD",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7x-music-360p.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 2819,
+      "channel_name": "Zee Biskope (576p)",
+      "tvg_id": "ZeeBiskope.in@SD",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-biskope.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 2822,
+      "channel_name": "Zee Tamil HD (720p)",
+      "tvg_id": "ZeeTamil.in@HD",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-tamil.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 2824,
+      "channel_name": "Zee Telugu HD (720p)",
+      "tvg_id": "ZeeTelugu.in@HD",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-telugu-hd-720p.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 2826,
       "channel_name": "Madani Channel Bangla (1080p)",
       "tvg_id": "MadaniChannelBangla.bd@SD",
       "channel_id": "",
@@ -18156,7 +18286,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2807,
+      "line": 2828,
       "channel_name": "9X Jhakaas (1080p)",
       "tvg_id": "9XJhakaas.in@SD",
       "channel_id": "",
@@ -18169,7 +18299,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2809,
+      "line": 2830,
       "channel_name": "9X Tashan (1080p)",
       "tvg_id": "9XTashan.in@SD",
       "channel_id": "",
@@ -18182,7 +18312,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2811,
+      "line": 2832,
       "channel_name": "Bhojpuri Cinema (576p)",
       "tvg_id": "BhojpuriCinema.in@SD",
       "channel_id": "",
@@ -18195,7 +18325,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2813,
+      "line": 2834,
       "channel_name": "Epic TV Digital (1080p)",
       "tvg_id": "EpicTV.in@Digital",
       "channel_id": "",
@@ -18208,7 +18338,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2815,
+      "line": 2836,
       "channel_name": "Isai Aruvi (576p)",
       "tvg_id": "IsaiAruvi.in@SD",
       "channel_id": "",
@@ -18221,7 +18351,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2817,
+      "line": 2838,
       "channel_name": "Star Movies HD (1080p)",
       "tvg_id": "StarMovies.in@HD",
       "channel_id": "",
@@ -18234,7 +18364,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2819,
+      "line": 2840,
       "channel_name": "Zee Action (576p)",
       "tvg_id": "ZeeAction.in@SD",
       "channel_id": "",
@@ -18247,7 +18377,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2822,
+      "line": 2843,
       "channel_name": "Zee Bangla HD (720p)",
       "tvg_id": "ZeeBangla.in@HD",
       "channel_id": "",
@@ -18260,7 +18390,33 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2824,
+      "line": 2845,
+      "channel_name": "Colors Bangla",
+      "tvg_id": "",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/colors-bangla.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 2847,
+      "channel_name": "Zee Telugu HD (576p)",
+      "tvg_id": "ZeeTelugu.in@HD",
+      "channel_id": "",
+      "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-telugu-hd-720p.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "registry_conflict": ""
+    },
+    {
+      "playlist": "IPTV-Playlist.m3u",
+      "line": 2849,
       "channel_name": "8XM",
       "tvg_id": "8XM.pk@SD",
       "channel_id": "8XM.pk@SD",
@@ -18273,7 +18429,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2826,
+      "line": 2851,
       "channel_name": "9X Jalwa",
       "tvg_id": "9XJalwa.in",
       "channel_id": "9XJalwa.in",
@@ -18286,7 +18442,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2828,
+      "line": 2853,
       "channel_name": "9X Jalwa",
       "tvg_id": "9XJalwa.in",
       "channel_id": "9XJalwa.in",
@@ -18299,7 +18455,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2830,
+      "line": 2855,
       "channel_name": "9X Jalwa",
       "tvg_id": "9XJalwa.in",
       "channel_id": "9XJalwa.in",
@@ -18312,7 +18468,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2832,
+      "line": 2857,
       "channel_name": "9X Jhakaas",
       "tvg_id": "9XJhakaas.in@SD",
       "channel_id": "9XJhakaas.in@SD",
@@ -18325,7 +18481,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2834,
+      "line": 2859,
       "channel_name": "9X Jhakaas",
       "tvg_id": "9XJhakaas.in@SD",
       "channel_id": "9XJhakaas.in@SD",
@@ -18338,7 +18494,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2836,
+      "line": 2861,
       "channel_name": "9X Tashan",
       "tvg_id": "9XTashan.in@SD",
       "channel_id": "9XTashan.in@SD",
@@ -18351,7 +18507,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2838,
+      "line": 2863,
       "channel_name": "9X Tashan",
       "tvg_id": "9XTashan.in@SD",
       "channel_id": "9XTashan.in@SD",
@@ -18364,7 +18520,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2840,
+      "line": 2865,
       "channel_name": "9XM",
       "tvg_id": "9XM.in@SD",
       "channel_id": "9XM.in@SD",
@@ -18377,7 +18533,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2842,
+      "line": 2867,
       "channel_name": "9XM",
       "tvg_id": "9XM.in@SD",
       "channel_id": "9XM.in@SD",
@@ -18390,7 +18546,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2844,
+      "line": 2869,
       "channel_name": "A Sports",
       "tvg_id": "ASports.pk",
       "channel_id": "ASports.pk",
@@ -18403,7 +18559,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2846,
+      "line": 2871,
       "channel_name": "A Sports",
       "tvg_id": "ASports.pk",
       "channel_id": "ASports.pk",
@@ -18416,7 +18572,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2848,
+      "line": 2873,
       "channel_name": "Aakaash Aath",
       "tvg_id": "AakaashAath.in@SD",
       "channel_id": "AakaashAath.in@SD",
@@ -18429,7 +18585,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2850,
+      "line": 2875,
       "channel_name": "All Time Movies",
       "tvg_id": "AllTimeMovies.in@SD",
       "channel_id": "AllTimeMovies.in@SD",
@@ -18442,7 +18598,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2852,
+      "line": 2877,
       "channel_name": "Ananda TV",
       "tvg_id": "AnandaTV.bd",
       "channel_id": "AnandaTV.bd",
@@ -18455,7 +18611,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2854,
+      "line": 2879,
       "channel_name": "Ananda TV",
       "tvg_id": "AnandaTV.bd",
       "channel_id": "AnandaTV.bd",
@@ -18468,7 +18624,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2856,
+      "line": 2881,
       "channel_name": "Ananda TV",
       "tvg_id": "AnandaTV.bd",
       "channel_id": "AnandaTV.bd",
@@ -18481,7 +18637,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2858,
+      "line": 2883,
       "channel_name": "Asian TV",
       "tvg_id": "AsianTV.bd",
       "channel_id": "AsianTV.bd",
@@ -18494,7 +18650,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2860,
+      "line": 2885,
       "channel_name": "Asian TV",
       "tvg_id": "AsianTV.bd",
       "channel_id": "AsianTV.bd",
@@ -18507,7 +18663,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2862,
+      "line": 2887,
       "channel_name": "Asian TV",
       "tvg_id": "AsianTV.bd",
       "channel_id": "AsianTV.bd",
@@ -18520,7 +18676,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2864,
+      "line": 2889,
       "channel_name": "Asianet Cinema",
       "tvg_id": "AsianetCinema.in@SD",
       "channel_id": "AsianetCinema.in@SD",
@@ -18533,7 +18689,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2866,
+      "line": 2891,
       "channel_name": "ATN Bangla",
       "tvg_id": "ATNBangla.bd",
       "channel_id": "ATNBangla.bd",
@@ -18546,7 +18702,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2868,
+      "line": 2893,
       "channel_name": "ATN Bangla",
       "tvg_id": "ATNBangla.bd",
       "channel_id": "ATNBangla.bd",
@@ -18559,7 +18715,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2870,
+      "line": 2895,
       "channel_name": "ATN Music",
       "tvg_id": "ATNMusic.bd@SD",
       "channel_id": "ATNMusic.bd@SD",
@@ -18572,7 +18728,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2872,
+      "line": 2897,
       "channel_name": "ATN News",
       "tvg_id": "ATNNews.bd",
       "channel_id": "ATNNews.bd",
@@ -18585,7 +18741,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2874,
+      "line": 2899,
       "channel_name": "ATV USA",
       "tvg_id": "ATVUSA.us@SD",
       "channel_id": "ATVUSA.us@SD",
@@ -18598,7 +18754,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2876,
+      "line": 2901,
       "channel_name": "Bangla TV",
       "tvg_id": "BanglaTV.bd",
       "channel_id": "BanglaTV.bd",
@@ -18611,7 +18767,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2878,
+      "line": 2903,
       "channel_name": "Bangla TV",
       "tvg_id": "BanglaTV.bd",
       "channel_id": "BanglaTV.bd",
@@ -18624,7 +18780,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2880,
+      "line": 2905,
       "channel_name": "Bangla Vision",
       "tvg_id": "BanglaVision.bd",
       "channel_id": "BanglaVision.bd",
@@ -18637,7 +18793,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2882,
+      "line": 2907,
       "channel_name": "Bangla Vision",
       "tvg_id": "BanglaVision.bd",
       "channel_id": "BanglaVision.bd",
@@ -18650,7 +18806,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2884,
+      "line": 2909,
       "channel_name": "BBC World",
       "tvg_id": "custom.bbcworld",
       "channel_id": "custom.bbcworld",
@@ -18663,7 +18819,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2886,
+      "line": 2911,
       "channel_name": "beIN SPORTS",
       "tvg_id": "custom.beinsports.qa",
       "channel_id": "custom.beinsports.qa",
@@ -18676,7 +18832,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2888,
+      "line": 2913,
       "channel_name": "beIN SPORTS 3",
       "tvg_id": "custom.beinsports3",
       "channel_id": "custom.beinsports3",
@@ -18689,7 +18845,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2890,
+      "line": 2915,
       "channel_name": "BEIN SPORTS 4",
       "tvg_id": "custom.beinsports4",
       "channel_id": "custom.beinsports4",
@@ -18702,7 +18858,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2892,
+      "line": 2917,
       "channel_name": "BEIN SPORTS 5",
       "tvg_id": "custom.beinsports5",
       "channel_id": "custom.beinsports5",
@@ -18715,7 +18871,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2894,
+      "line": 2919,
       "channel_name": "beIN SPORTS 6",
       "tvg_id": "beINSports6.qa",
       "channel_id": "beINSports6.qa",
@@ -18728,7 +18884,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2896,
+      "line": 2921,
       "channel_name": "Bijoy TV",
       "tvg_id": "BijoyTV.bd",
       "channel_id": "BijoyTV.bd",
@@ -18741,7 +18897,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2898,
+      "line": 2923,
       "channel_name": "Bijoy TV",
       "tvg_id": "BijoyTV.bd",
       "channel_id": "BijoyTV.bd",
@@ -18754,7 +18910,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2900,
+      "line": 2925,
       "channel_name": "Boishakhi TV",
       "tvg_id": "BoishakhiTV.bd",
       "channel_id": "BoishakhiTV.bd",
@@ -18767,7 +18923,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2902,
+      "line": 2927,
       "channel_name": "Boishakhi TV",
       "tvg_id": "BoishakhiTV.bd",
       "channel_id": "BoishakhiTV.bd",
@@ -18780,7 +18936,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2904,
+      "line": 2929,
       "channel_name": "Bollywood",
       "tvg_id": "Bollywood.ru@HD",
       "channel_id": "Bollywood.ru@HD",
@@ -18793,7 +18949,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2906,
+      "line": 2931,
       "channel_name": "BTV Chattogram",
       "tvg_id": "BTVChattogram.bd",
       "channel_id": "BTVChattogram.bd",
@@ -18806,7 +18962,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2908,
+      "line": 2933,
       "channel_name": "CCV",
       "tvg_id": "CCV.in@SD",
       "channel_id": "CCV.in@SD",
@@ -18819,7 +18975,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2910,
+      "line": 2935,
       "channel_name": "Channel 16",
       "tvg_id": "Channel16.bd",
       "channel_id": "Channel16.bd",
@@ -18832,7 +18988,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2912,
+      "line": 2937,
       "channel_name": "Channel 24",
       "tvg_id": "Channel24.bd",
       "channel_id": "Channel24.bd",
@@ -18845,7 +19001,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2914,
+      "line": 2939,
       "channel_name": "Channel 9",
       "tvg_id": "Channel9.bd",
       "channel_id": "Channel9.bd",
@@ -18858,7 +19014,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2916,
+      "line": 2941,
       "channel_name": "Channel I",
       "tvg_id": "ChannelI.bd",
       "channel_id": "ChannelI.bd",
@@ -18871,7 +19027,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2918,
+      "line": 2943,
       "channel_name": "Channel I",
       "tvg_id": "ChannelI.bd",
       "channel_id": "ChannelI.bd",
@@ -18884,7 +19040,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2920,
+      "line": 2945,
       "channel_name": "Channel I",
       "tvg_id": "ChannelI.bd",
       "channel_id": "ChannelI.bd",
@@ -18897,7 +19053,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2922,
+      "line": 2947,
       "channel_name": "CNN",
       "tvg_id": "CNN.us",
       "channel_id": "CNN.us",
@@ -18910,7 +19066,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2924,
+      "line": 2949,
       "channel_name": "DBC News",
       "tvg_id": "DBCNews.bd",
       "channel_id": "DBCNews.bd",
@@ -18923,7 +19079,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2926,
+      "line": 2951,
       "channel_name": "DBC News",
       "tvg_id": "DBCNews.bd",
       "channel_id": "DBCNews.bd",
@@ -18936,7 +19092,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2928,
+      "line": 2953,
       "channel_name": "DD Girnar",
       "tvg_id": "DDGirnar.in@SD",
       "channel_id": "DDGirnar.in@SD",
@@ -18949,7 +19105,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2930,
+      "line": 2955,
       "channel_name": "Deepto TV",
       "tvg_id": "DeeptoTV.bd",
       "channel_id": "DeeptoTV.bd",
@@ -18962,7 +19118,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2932,
+      "line": 2957,
       "channel_name": "Desh Bangla TV",
       "tvg_id": "DeshBanglaTV.bd@SD",
       "channel_id": "DeshBanglaTV.bd@SD",
@@ -18975,7 +19131,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2934,
+      "line": 2959,
       "channel_name": "Desh TV",
       "tvg_id": "DeshTV.bd",
       "channel_id": "DeshTV.bd",
@@ -18988,7 +19144,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2936,
+      "line": 2961,
       "channel_name": "Discovery",
       "tvg_id": "custom.discoveryhd",
       "channel_id": "custom.discoveryhd",
@@ -19001,7 +19157,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2938,
+      "line": 2963,
       "channel_name": "Discovery Family",
       "tvg_id": "custom.discoveryfamily",
       "channel_id": "custom.discoveryfamily",
@@ -19014,7 +19170,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2940,
+      "line": 2965,
       "channel_name": "Duronto TV",
       "tvg_id": "DurontoTV.bd",
       "channel_id": "DurontoTV.bd",
@@ -19027,7 +19183,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2942,
+      "line": 2967,
       "channel_name": "Duronto TV",
       "tvg_id": "DurontoTV.bd@SD",
       "channel_id": "DurontoTV.bd@SD",
@@ -19040,7 +19196,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2944,
+      "line": 2969,
       "channel_name": "Ekattor TV",
       "tvg_id": "EkattorTV.bd",
       "channel_id": "EkattorTV.bd",
@@ -19053,7 +19209,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2946,
+      "line": 2971,
       "channel_name": "Ekattor TV",
       "tvg_id": "EkattorTV.bd",
       "channel_id": "EkattorTV.bd",
@@ -19066,7 +19222,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2948,
+      "line": 2973,
       "channel_name": "Ekhon TV",
       "tvg_id": "EkhonTV.bd",
       "channel_id": "EkhonTV.bd",
@@ -19079,7 +19235,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2950,
+      "line": 2975,
       "channel_name": "Ekhon TV",
       "tvg_id": "EkhonTV.bd",
       "channel_id": "EkhonTV.bd",
@@ -19092,7 +19248,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2952,
+      "line": 2977,
       "channel_name": "Ekushey TV",
       "tvg_id": "EkusheyTV.bd",
       "channel_id": "EkusheyTV.bd",
@@ -19105,7 +19261,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2954,
+      "line": 2979,
       "channel_name": "Ekushey TV",
       "tvg_id": "EkusheyTV.bd",
       "channel_id": "EkusheyTV.bd",
@@ -19118,7 +19274,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2956,
+      "line": 2981,
       "channel_name": "ESPN 7",
       "tvg_id": "custom.espn7",
       "channel_id": "custom.espn7",
@@ -19131,7 +19287,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2958,
+      "line": 2983,
       "channel_name": "Global TV",
       "tvg_id": "GlobalTV.bd",
       "channel_id": "GlobalTV.bd",
@@ -19144,7 +19300,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2960,
+      "line": 2985,
       "channel_name": "Global TV",
       "tvg_id": "GlobalTV.bd",
       "channel_id": "GlobalTV.bd",
@@ -19157,7 +19313,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2962,
+      "line": 2987,
       "channel_name": "Goldmines",
       "tvg_id": "Goldmines.in@SD",
       "channel_id": "Goldmines.in@SD",
@@ -19170,7 +19326,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2964,
+      "line": 2989,
       "channel_name": "Goldmines",
       "tvg_id": "Goldmines.in@SD",
       "channel_id": "Goldmines.in@SD",
@@ -19183,7 +19339,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2966,
+      "line": 2991,
       "channel_name": "Goldmines Bollywood",
       "tvg_id": "GoldminesBollywood.in@SD",
       "channel_id": "GoldminesBollywood.in@SD",
@@ -19196,7 +19352,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2968,
+      "line": 2993,
       "channel_name": "Goldmines Movies",
       "tvg_id": "GoldminesMovies.in@SD",
       "channel_id": "GoldminesMovies.in@SD",
@@ -19209,7 +19365,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2970,
+      "line": 2995,
       "channel_name": "Green Entertainment",
       "tvg_id": "green.entertainment.pk",
       "channel_id": "green.entertainment.pk",
@@ -19222,7 +19378,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2972,
+      "line": 2997,
       "channel_name": "Green TV",
       "tvg_id": "GreenTV.bd@SD",
       "channel_id": "GreenTV.bd@SD",
@@ -19235,7 +19391,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2974,
+      "line": 2999,
       "channel_name": "Hindi Hits",
       "tvg_id": "HindiHits.in",
       "channel_id": "HindiHits.in",
@@ -19248,7 +19404,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2976,
+      "line": 3001,
       "channel_name": "Hum TV",
       "tvg_id": "HumTV.pk",
       "channel_id": "HumTV.pk",
@@ -19261,7 +19417,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2978,
+      "line": 3003,
       "channel_name": "Independent TV",
       "tvg_id": "IndependentTV.bd",
       "channel_id": "IndependentTV.bd",
@@ -19274,7 +19430,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2980,
+      "line": 3005,
       "channel_name": "Iqra Bangla",
       "tvg_id": "IqraBangla.uk",
       "channel_id": "IqraBangla.uk",
@@ -19287,7 +19443,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2982,
+      "line": 3007,
       "channel_name": "Izzah TV",
       "tvg_id": "IzzahTV.id@SD",
       "channel_id": "IzzahTV.id@SD",
@@ -19300,7 +19456,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2984,
+      "line": 3009,
       "channel_name": "JA TV",
       "tvg_id": "JATV.bd",
       "channel_id": "JATV.bd",
@@ -19313,7 +19469,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2986,
+      "line": 3011,
       "channel_name": "Jalsha Movies",
       "tvg_id": "JalshaMovies.in@SD",
       "channel_id": "JalshaMovies.in@SD",
@@ -19326,7 +19482,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2988,
+      "line": 3013,
       "channel_name": "Jalsha Movies",
       "tvg_id": "JalshaMovies.in@SD",
       "channel_id": "JalshaMovies.in@SD",
@@ -19339,7 +19495,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2990,
+      "line": 3015,
       "channel_name": "Jalsha Movies",
       "tvg_id": "JalshaMovies.in@SD",
       "channel_id": "JalshaMovies.in@SD",
@@ -19352,7 +19508,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2992,
+      "line": 3017,
       "channel_name": "Jamuna TV",
       "tvg_id": "JamunaTV.bd",
       "channel_id": "JamunaTV.bd",
@@ -19365,7 +19521,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2994,
+      "line": 3019,
       "channel_name": "Jamuna TV",
       "tvg_id": "JamunaTV.bd",
       "channel_id": "JamunaTV.bd",
@@ -19378,7 +19534,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2996,
+      "line": 3021,
       "channel_name": "Kalika TV",
       "tvg_id": "KalikaTV.in@SD",
       "channel_id": "KalikaTV.in@SD",
@@ -19391,7 +19547,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 2998,
+      "line": 3023,
       "channel_name": "Kerala Today TV",
       "tvg_id": "KeralaTodayTV.in@SD",
       "channel_id": "KeralaTodayTV.in@SD",
@@ -19404,7 +19560,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3000,
+      "line": 3025,
       "channel_name": "KTV Sport",
       "tvg_id": "KTVSport.kw@SD",
       "channel_id": "KTVSport.kw@SD",
@@ -19417,7 +19573,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3002,
+      "line": 3027,
       "channel_name": "Love Nature",
       "tvg_id": "LoveNature.us",
       "channel_id": "LoveNature.us",
@@ -19430,7 +19586,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3004,
+      "line": 3029,
       "channel_name": "Maasranga TV",
       "tvg_id": "MaasrangaTV.bd",
       "channel_id": "MaasrangaTV.bd",
@@ -19443,7 +19599,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3006,
+      "line": 3031,
       "channel_name": "Maasranga TV",
       "tvg_id": "MaasrangaTV.bd",
       "channel_id": "MaasrangaTV.bd",
@@ -19456,7 +19612,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3008,
+      "line": 3033,
       "channel_name": "Marquee Sports Network",
       "tvg_id": "MarqueeSportsNetwork.us",
       "channel_id": "MarqueeSportsNetwork.us",
@@ -19469,7 +19625,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3010,
+      "line": 3035,
       "channel_name": "Mi Musica Reggaeton",
       "tvg_id": "MiMusicaReggaeton.us@SD",
       "channel_id": "MiMusicaReggaeton.us@SD",
@@ -19482,7 +19638,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3012,
+      "line": 3037,
       "channel_name": "Mi Musica Romantica",
       "tvg_id": "MiMusicaRomantica.us@SD",
       "channel_id": "MiMusicaRomantica.us@SD",
@@ -19495,7 +19651,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3014,
+      "line": 3039,
       "channel_name": "Mi Musica Salsa",
       "tvg_id": "MiMusicaSalsa.us@SD",
       "channel_id": "MiMusicaSalsa.us@SD",
@@ -19508,7 +19664,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3016,
+      "line": 3041,
       "channel_name": "Mix Hollywood",
       "tvg_id": "custom.mixhollywood",
       "channel_id": "custom.mixhollywood",
@@ -19521,7 +19677,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3018,
+      "line": 3043,
       "channel_name": "Mohona TV",
       "tvg_id": "MohonaTV.bd",
       "channel_id": "MohonaTV.bd",
@@ -19534,7 +19690,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3020,
+      "line": 3045,
       "channel_name": "Mohona TV",
       "tvg_id": "MohonaTV.bd",
       "channel_id": "MohonaTV.bd",
@@ -19547,7 +19703,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3022,
+      "line": 3047,
       "channel_name": "Mohona TV",
       "tvg_id": "MohonaTV.bd",
       "channel_id": "MohonaTV.bd",
@@ -19560,7 +19716,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3024,
+      "line": 3049,
       "channel_name": "My TV",
       "tvg_id": "MyTV.bd",
       "channel_id": "MyTV.bd",
@@ -19573,7 +19729,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3026,
+      "line": 3051,
       "channel_name": "Nagorik TV",
       "tvg_id": "NagorikTV.bd",
       "channel_id": "NagorikTV.bd",
@@ -19586,7 +19742,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3028,
+      "line": 3053,
       "channel_name": "Nagorik TV",
       "tvg_id": "NagorikTV.bd",
       "channel_id": "NagorikTV.bd",
@@ -19599,7 +19755,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3030,
+      "line": 3055,
       "channel_name": "NAN TV",
       "tvg_id": "NANTV.bd@SD",
       "channel_id": "NANTV.bd@SD",
@@ -19612,7 +19768,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3032,
+      "line": 3057,
       "channel_name": "News 24",
       "tvg_id": "News24.bd",
       "channel_id": "News24.bd",
@@ -19625,7 +19781,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3034,
+      "line": 3059,
       "channel_name": "News 24",
       "tvg_id": "News24.bd",
       "channel_id": "News24.bd",
@@ -19638,7 +19794,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3036,
+      "line": 3061,
       "channel_name": "Nexus TV",
       "tvg_id": "NexusTV.bd",
       "channel_id": "NexusTV.bd",
@@ -19651,7 +19807,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3038,
+      "line": 3063,
       "channel_name": "Nexus TV",
       "tvg_id": "NexusTV.bd",
       "channel_id": "NexusTV.bd",
@@ -19664,7 +19820,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3040,
+      "line": 3065,
       "channel_name": "NFL Network",
       "tvg_id": "custom.nflnetwork",
       "channel_id": "custom.nflnetwork",
@@ -19677,7 +19833,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3042,
+      "line": 3067,
       "channel_name": "Nick Bangla",
       "tvg_id": "NickBangla.bd",
       "channel_id": "NickBangla.bd",
@@ -19690,7 +19846,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3044,
+      "line": 3069,
       "channel_name": "NTV",
       "tvg_id": "NTV.bd",
       "channel_id": "NTV.bd",
@@ -19703,7 +19859,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3046,
+      "line": 3071,
       "channel_name": "NTV",
       "tvg_id": "NTV.bd",
       "channel_id": "NTV.bd",
@@ -19716,7 +19872,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3048,
+      "line": 3073,
       "channel_name": "NTV",
       "tvg_id": "NTV.bd",
       "channel_id": "NTV.bd",
@@ -19729,7 +19885,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3050,
+      "line": 3075,
       "channel_name": "NTV Malayalam",
       "tvg_id": "NTV.in",
       "channel_id": "NTV.in",
@@ -19742,7 +19898,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3052,
+      "line": 3077,
       "channel_name": "Only Music",
       "tvg_id": "Only.Music.in",
       "channel_id": "Only.Music.in",
@@ -19755,7 +19911,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3054,
+      "line": 3079,
       "channel_name": "PTV Sports",
       "tvg_id": "PTVSports.pk@SD",
       "channel_id": "PTVSports.pk@SD",
@@ -19768,7 +19924,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3056,
+      "line": 3081,
       "channel_name": "PTV Sports",
       "tvg_id": "PTVSports.pk@SD",
       "channel_id": "PTVSports.pk@SD",
@@ -19781,7 +19937,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3058,
+      "line": 3083,
       "channel_name": "PTV Sports",
       "tvg_id": "PTVSports.pk@SD",
       "channel_id": "PTVSports.pk@SD",
@@ -19794,7 +19950,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3060,
+      "line": 3085,
       "channel_name": "Real Madrid TV",
       "tvg_id": "custom.realmadridtv",
       "channel_id": "custom.realmadridtv",
@@ -19807,7 +19963,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3062,
+      "line": 3087,
       "channel_name": "RTV",
       "tvg_id": "RTV.bd",
       "channel_id": "RTV.bd",
@@ -19820,7 +19976,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3064,
+      "line": 3089,
       "channel_name": "RTV",
       "tvg_id": "RTV.bd",
       "channel_id": "RTV.bd",
@@ -19833,7 +19989,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3066,
+      "line": 3091,
       "channel_name": "RTV",
       "tvg_id": "RTV.bd",
       "channel_id": "RTV.bd",
@@ -19846,7 +20002,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3068,
+      "line": 3093,
       "channel_name": "SA TV",
       "tvg_id": "SATV.bd",
       "channel_id": "SATV.bd",
@@ -19859,7 +20015,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3070,
+      "line": 3095,
       "channel_name": "SA TV",
       "tvg_id": "SATV.bd",
       "channel_id": "SATV.bd",
@@ -19872,7 +20028,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3072,
+      "line": 3097,
       "channel_name": "Sangeet Bangla",
       "tvg_id": "SangeetBangla.in@SD",
       "channel_id": "SangeetBangla.in@SD",
@@ -19885,7 +20041,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3074,
+      "line": 3099,
       "channel_name": "Sindh TV",
       "tvg_id": "SindhTV.pk@SD",
       "channel_id": "SindhTV.pk@SD",
@@ -19898,7 +20054,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3076,
+      "line": 3101,
       "channel_name": "Somoy TV",
       "tvg_id": "SomoyNewsTV.bd",
       "channel_id": "SomoyNewsTV.bd",
@@ -19911,7 +20067,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3078,
+      "line": 3103,
       "channel_name": "Somoy TV",
       "tvg_id": "SomoyNewsTV.bd",
       "channel_id": "SomoyNewsTV.bd",
@@ -19924,7 +20080,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3080,
+      "line": 3105,
       "channel_name": "SR MUSIC",
       "tvg_id": "201",
       "channel_id": "201",
@@ -19937,7 +20093,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3082,
+      "line": 3107,
       "channel_name": "Star Sports 2",
       "tvg_id": "StarSports2.in",
       "channel_id": "StarSports2.in",
@@ -19950,7 +20106,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3084,
+      "line": 3109,
       "channel_name": "T Sports",
       "tvg_id": "TSports.bd",
       "channel_id": "TSports.bd",
@@ -19963,7 +20119,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3086,
+      "line": 3111,
       "channel_name": "T Sports",
       "tvg_id": "TSports.bd",
       "channel_id": "TSports.bd",
@@ -19976,7 +20132,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3088,
+      "line": 3113,
       "channel_name": "The Q India",
       "tvg_id": "TheQIndia.us@SD",
       "channel_id": "TheQIndia.us@SD",
@@ -19989,7 +20145,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3090,
+      "line": 3115,
       "channel_name": "Thendral TV",
       "tvg_id": "ThendralTV.in@SD",
       "channel_id": "ThendralTV.in@SD",
@@ -20002,7 +20158,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3092,
+      "line": 3117,
       "channel_name": "Thikana TV",
       "tvg_id": "ThikanaTV.us",
       "channel_id": "ThikanaTV.us",
@@ -20015,7 +20171,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3094,
+      "line": 3119,
       "channel_name": "Thikana TV",
       "tvg_id": "ThikanaTV.us",
       "channel_id": "ThikanaTV.us",
@@ -20028,7 +20184,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3096,
+      "line": 3121,
       "channel_name": "Thikana TV",
       "tvg_id": "ThikanaTV.us",
       "channel_id": "ThikanaTV.us",
@@ -20041,7 +20197,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3098,
+      "line": 3123,
       "channel_name": "TIGO SPORTS",
       "tvg_id": "TIGOSPORTS.sports",
       "channel_id": "TIGOSPORTS.sports",
@@ -20054,7 +20210,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3100,
+      "line": 3125,
       "channel_name": "TNT Sports 1",
       "tvg_id": "019de785-3a0f-7a8d-aa40-1bc1d60c9817",
       "channel_id": "019de785-3a0f-7a8d-aa40-1bc1d60c9817",
@@ -20067,7 +20223,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3102,
+      "line": 3127,
       "channel_name": "Untold Stories of the E R",
       "tvg_id": "custom.untoldstoriesoftheer",
       "channel_id": "custom.untoldstoriesoftheer",
@@ -20080,7 +20236,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3104,
+      "line": 3129,
       "channel_name": "Win+ Futbol",
       "tvg_id": "WinPlusFutbol.co@SD",
       "channel_id": "WinPlusFutbol.co@SD",
@@ -20093,7 +20249,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3106,
+      "line": 3131,
       "channel_name": "Zee Bangla",
       "tvg_id": "ZeeBangla.in@HD",
       "channel_id": "ZeeBangla.in@HD",
@@ -20106,7 +20262,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3108,
+      "line": 3133,
       "channel_name": "Zee TV",
       "tvg_id": "ZeeTV.in@SD",
       "channel_id": "ZeeTV.in@SD",
@@ -20119,7 +20275,7 @@
     },
     {
       "playlist": "IPTV-Playlist.m3u",
-      "line": 3110,
+      "line": 3135,
       "channel_name": "HBO 2",
       "tvg_id": "custom.hbo2",
       "channel_id": "custom.hbo2",

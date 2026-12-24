@@ -7143,5 +7143,10 @@
     "status": "generated_fallback",
     "source_url": "",
     "notes": "Unofficial fallback artwork created as a channel-specific text wordmark; unofficial fallback, not an official broadcaster logo. Wikimedia Commons reference reviewed for channel identity only: https://commons.wikimedia.org/wiki/File:Sky_Cinema_Drama_-_Logo_2021.png"
+  },
+  "IPTV-Playlist.m3u|SRKTV.in|SRK TV ᴴᴰ|logos/srk-tv-f30ff7145477e90b31d8.jpg": {
+    "status": "third_party_verified",
+    "source_url": "https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnail_backgrounds_01b5b56aa2e80823f23cc9d708141d1a_goplay_srk_tv_landscape.jpg",
+    "notes": "IPTV-org exact ID: SRKTV.in IPTV-org public logo dataset Source page: https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnail_backgrounds_01b5b56aa2e80823f23cc9d708141d1a_goplay_srk_tv_landscape.jpg"
   }
 }

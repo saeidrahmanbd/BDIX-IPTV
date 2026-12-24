@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
-  "logo_image_files": 5801,
-  "all_explicitly_referenced_logo_files": 3091,
-  "runtime_referenced_logo_files": 3089,
-  "playlist_referenced_logo_files": 2897,
-  "apparently_unreferenced_by_any_text_file": 2710,
-  "apparently_unreferenced_by_runtime_sources": 2712,
+  "logo_image_files": 5803,
+  "all_explicitly_referenced_logo_files": 3096,
+  "runtime_referenced_logo_files": 3094,
+  "playlist_referenced_logo_files": 2904,
+  "apparently_unreferenced_by_any_text_file": 2707,
+  "apparently_unreferenced_by_runtime_sources": 2709,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -196,6 +196,7 @@
     "logos/sample.svg",
     "logos/script.png",
     "logos/shikor-tv-canada.svg",
+    "logos/srk-tv-f30ff7145477e90b31d8.jpg",
     "logos/station.png",
     "logos/tcm-middle-east-07f82920ace821835ec2.svg",
     "logos/ten-tv-prime.svg",
@@ -871,6 +872,9 @@
     "logos/shikor-tv-canada.svg": [
       "tests/test_logo_format_conversion.py"
     ],
+    "logos/srk-tv-f30ff7145477e90b31d8.jpg": [
+      "reports/logo-source-registry.json"
+    ],
     "logos/station.png": [
       "tests/test_metadata_normalization_logo_paths.py"
     ],
@@ -1103,6 +1107,7 @@
     "logos/radio-bd-com/zenith.png",
     "logos/rajdhani-alt.png",
     "logos/real-music-tv-ffffffc864efb8ada4cf.jpg",
+    "logos/srk-tv-f30ff7145477e90b31d8.jpg",
     "logos/tcm-middle-east-07f82920ace821835ec2.svg",
     "logos/tensions-tv.png",
     "logos/the-movie-club-plus-2-ff1bcbf7e8253e8e950b.jpg",
@@ -1117,8 +1122,8 @@
     "logos/zee-cinema-hd-1-efd7650d72161d3669a7.svg",
     "logos/zee-cinema-hd-2-efd7650d72161d3669a7.svg"
   ],
-  "exact_duplicate_groups": 791,
-  "exact_duplicate_files": 1489,
+  "exact_duplicate_groups": 792,
+  "exact_duplicate_files": 1490,
   "exact_duplicates": [
     {
       "sha256": "00a4ffa0d7bcad1340e0bf42cd0a5652b04c140a61451be1b63eb7b6bea30e55",
@@ -3192,6 +3197,13 @@
         "logos/international/star-movies-india-hd-1080p.png",
         "logos/star-movies-india-hd-1080p.png",
         "logos/verified-star-movies-india-hd-1080p-5e3c4d8df5.png"
+      ]
+    },
+    {
+      "sha256": "5f2f7fd99735240465c960abc402680a3d746efd33443ecd6559a954135ae610",
+      "files": [
+        "logos/7x-music-360p.png",
+        "logos/international/7x-music-360p.png"
       ]
     },
     {
@@ -7499,6 +7511,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/7x-music-360p.png": [
+      "IPTV-Playlist.m3u"
+    ],
     "logos/7x-punjabi.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -7599,6 +7614,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/abzy-dhakad-7dca30448c8821ab3ced.png": [
+      "IPTV-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/abzy-movies-595c80dbb4e8d3c24c1b.png": [
@@ -9702,6 +9718,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cine-jomjomat.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -10140,6 +10157,7 @@
       "scripts/migrate_external_logos_fixed.py"
     ],
     "logos/colors-bangla.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
@@ -11777,6 +11795,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
+    ],
+    "logos/filamchi-bhojpuri.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/film-4-0f821d9e4807ae4e85ef.png": [
       "IPTV-Playlist.m3u",
@@ -14514,6 +14535,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/mango-mobile-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -15752,6 +15774,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/nijam-tv-kb-dd26fe60e9ecb4ac23f8.png": [
+      "IPTV-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/niki-junior-6ace81a2d5.png": [
@@ -18083,6 +18106,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
+    ],
+    "logos/srk-tv-f30ff7145477e90b31d8.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/srk.png": [
       "IPTV-Playlist.m3u",
@@ -21514,6 +21540,9 @@
       "reports/logo-source-registry.json",
       "scripts/migrate_external_logos_fixed.py"
     ],
+    "logos/zee-biskope.png": [
+      "IPTV-Playlist.m3u"
+    ],
     "logos/zee-bollymovies-1080p-geo-blocked-2cc1a2864bff9d372b6f.png": [
       "reports/logo-source-registry.json"
     ],
@@ -21583,8 +21612,12 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-tamil.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/zee-telugu-hd-720p.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/zee-telugu.png": [
       "International-Playlist.m3u",
@@ -21792,6 +21825,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
+    "logos/7x-music-360p.png": [
+      "IPTV-Playlist.m3u"
+    ],
     "logos/7x-punjabi.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -21898,6 +21934,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/abzy-dhakad-7dca30448c8821ab3ced.png": [
+      "IPTV-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/abzy-movies-595c80dbb4e8d3c24c1b.png": [
@@ -24033,6 +24070,7 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/cine-jomjomat.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -24473,6 +24511,7 @@
       "scripts/migrate_external_logos_fixed.py"
     ],
     "logos/colors-bangla.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json",
@@ -26123,6 +26162,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
+    ],
+    "logos/filamchi-bhojpuri.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/film-4-0f821d9e4807ae4e85ef.png": [
       "IPTV-Playlist.m3u",
@@ -28879,6 +28921,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/mango-mobile-tv.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
     ],
@@ -30123,6 +30166,7 @@
       "reports/logo-source-registry.json"
     ],
     "logos/nijam-tv-kb-dd26fe60e9ecb4ac23f8.png": [
+      "IPTV-Playlist.m3u",
       "reports/logo-source-registry.json"
     ],
     "logos/niki-junior-6ace81a2d5.png": [
@@ -32476,6 +32520,9 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
+    ],
+    "logos/srk-tv-f30ff7145477e90b31d8.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/srk.png": [
       "IPTV-Playlist.m3u",
@@ -35924,6 +35971,9 @@
       "reports/logo-source-registry.json",
       "scripts/migrate_external_logos_fixed.py"
     ],
+    "logos/zee-biskope.png": [
+      "IPTV-Playlist.m3u"
+    ],
     "logos/zee-bollymovies-1080p-geo-blocked-2cc1a2864bff9d372b6f.png": [
       "reports/logo-source-registry.json"
     ],
@@ -35995,8 +36045,12 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/zee-tamil.png": [
+      "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json"
+    ],
+    "logos/zee-telugu-hd-720p.png": [
+      "IPTV-Playlist.m3u"
     ],
     "logos/zee-telugu.png": [
       "International-Playlist.m3u",
@@ -36206,7 +36260,6 @@
     "logos/fashiontv-paris-l-original-1080p-ccf00a0d8f.png",
     "logos/fast-sports.png",
     "logos/fifa-plus-united-states-68fe723cf8e2f7593bac.png",
-    "logos/filamchi-bhojpuri.png",
     "logos/film4.png",
     "logos/filmbox.png",
     "logos/filmrise-classic-tv-720p-0e9327c5d8.png",
@@ -38763,7 +38816,6 @@
     "logos/zb-bhakti.png",
     "logos/zee-bangla-backup-1.png",
     "logos/zee-bangla-hd-backup-1.png",
-    "logos/zee-biskope.png",
     "logos/zee-bollywood.png",
     "logos/zee-cafe.png",
     "logos/zee-cine-classic-1080p.png",
@@ -38774,7 +38826,6 @@
     "logos/zee-marathi-hd-720p.png",
     "logos/zee-sarthak.png",
     "logos/zee-talkies-hd-1080p.png",
-    "logos/zee-telugu-hd-720p.png",
     "logos/zee-tv.png",
     "logos/zillarbarta-news.png",
     "logos/zindagi-tv.png",

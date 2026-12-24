@@ -1,12 +1,12 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-24T03:18:22+00:00**
+Generated: **2026-12-24T03:45:12+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **85eb8eb62b7e01c10d62f9e33d35056b4b0826426d7878eff91a4eebe9ea5362**
+- IPTV-Playlist.m3u SHA-256: **a91ee4fceef4ea5fd5c4fa6e40910fc87ffe39008ba2f3a469dee891f4206882**
 - International-Playlist.m3u SHA-256: **beb935bab4358582d425612d20784ed5fe4083cf7bb23e9640ec43841a9b1f2a**
 
 ## Summary
@@ -16,9 +16,9 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **178**
-- Exact-byte duplicate asset clusters: **791**
-- Playlist references whose asset stem differs from the normalized channel name: **2074**
-- Unreferenced image assets immediately inside logos/: **1201** (not deleted; other tooling or playlists may use them)
+- Exact-byte duplicate asset clusters: **792**
+- Playlist references whose asset stem differs from the normalized channel name: **2085**
+- Unreferenced image assets immediately inside logos/: **1196** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **1**
 
 ## Safe repairs applied
@@ -254,6 +254,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - logos/70-80-tv.png, logos/international/70-80-tv.png, logos/unused/70-80-tv-1080p-695580bbbc.png
 - logos/70s-cinema.png, logos/international/70s-cinema.png, logos/unused/70s-cinema-b7f73be9be.png
 - logos/7s-music.png, logos/unused/7s-music-576p-afe002c8aa.png
+- logos/7x-music-360p.png, logos/international/7x-music-360p.png
 - logos/80s-rewind.png, logos/international/80s-rewind.png
 - logos/9.png, logos/unused/9.png
 - logos/90s-throwback.png, logos/international/90s-throwback.png
@@ -1556,6 +1557,16 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Abzy Movies (480p) | abzy-movies-595c80dbb4e8d3c24c1b.png | New Channels |
+| IPTV-Playlist.m3u | Abzy Dhakad (480p) | abzy-dhakad-7dca30448c8821ab3ced.png | New Channels |
+| IPTV-Playlist.m3u | Cine Jomjomat (1080p) | cine-jomjomat.png | New Channels |
+| IPTV-Playlist.m3u | Filamchi Bhojpuri (1080p) | filamchi-bhojpuri.png | New Channels |
+| IPTV-Playlist.m3u | Mango Mobile TV (1080p) | mango-mobile-tv.png | New Channels |
+| IPTV-Playlist.m3u | Nijam TV KB | nijam-tv-kb-dd26fe60e9ecb4ac23f8.png | New Channels |
+| IPTV-Playlist.m3u | SRK TV ᴴᴰ | srk-tv-f30ff7145477e90b31d8.png | New Channels |
+| IPTV-Playlist.m3u | 7X Music (360p) | 7x-music-360p.png | New Channels |
+| IPTV-Playlist.m3u | Zee Biskope (576p) | zee-biskope.png | New Channels |
+| IPTV-Playlist.m3u | Zee Tamil HD (720p) | zee-tamil.png | New Channels |
+| IPTV-Playlist.m3u | Zee Telugu HD (720p) | zee-telugu-hd-720p.png | New Channels |
 | IPTV-Playlist.m3u | Madani Channel Bangla (1080p) | madani-channel-bangla.png | New Backups |
 | IPTV-Playlist.m3u | 9X Jhakaas (1080p) | 9x-jhakaas.png | New Backups |
 | IPTV-Playlist.m3u | 9X Tashan (1080p) | 9x-tashan.png | New Backups |
@@ -1565,6 +1576,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Star Movies HD (1080p) | star-movies-2087bb49.png | New Backups |
 | IPTV-Playlist.m3u | Zee Action (576p) | zee-action.png | New Backups |
 | IPTV-Playlist.m3u | Zee Bangla HD (720p) | zee-bangla.png | New Backups |
+| IPTV-Playlist.m3u | Zee Telugu HD (576p) | zee-telugu-hd-720p.png | New Backups |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
