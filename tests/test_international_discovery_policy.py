@@ -14,6 +14,24 @@ import repair_international_playlist as legacy_repair
 
 
 class InternationalDiscoveryPolicyTests(unittest.TestCase):
+    def test_master_owned_international_rows_do_not_trigger_country_threshold_promotion(self):
+        master_keys = discovery.identity_index_keys(
+            {"tvg-id": "cumbia.mix.ar", "tvg-name": "Cumbia Mix"}, "Cumbia Mix"
+        )
+        blocks = [
+            ['#EXTINF:-1 tvg-id="cumbia.mix.ar" tvg-name="Cumbia Mix" tvg-country="AR" tvg-content="Music" group-title="International",Cumbia Mix',
+             "http://cumbia.example/live.m3u8"]
+        ] + [
+            [f'#EXTINF:-1 tvg-name="Argentina Music {i}" tvg-country="AR" tvg-content="Music" group-title="International",Argentina Music {i}',
+             f"http://ar.example/{i}.m3u8"]
+            for i in range(1, 5)
+        ]
+        self.assertTrue(discovery.country_group_threshold_issues(blocks))
+        self.assertEqual(
+            discovery.country_group_threshold_issues(blocks, master_international_keys=master_keys),
+            [],
+        )
+
     def setUp(self):
         # These tests build isolated International fixtures. Keep the production
         # Master/International parity gate enabled, but give fixture tests an

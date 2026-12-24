@@ -386,16 +386,20 @@ def qualified_country_groups(existing_ids, added_ids=None):
   if len(set(existing_ids.get(code,set()))|set(added_ids.get(code,set())))>=COUNTRY_THRESHOLD:
    groups.add(code)
  return groups
-def country_group_threshold_issues(blocks, baseline_blocks=None):
- """Report threshold violations introduced by this run, not unrelated legacy defects."""
+def country_group_threshold_issues(blocks, baseline_blocks=None, master_international_keys=None):
+ """Report threshold violations while respecting Master-owned International identities."""
  labels={("pakistani" if code=="PK" else country_group(code).casefold()):code
           for code in ISO_CODES if code not in {"BD","IN"}}
+ master_international_keys = set(master_international_keys or ())
  identities=defaultdict(set); dedicated=defaultdict(set); international=defaultdict(set)
  for block in blocks:
   a=attrs(block[0]); group=(a.get("group-title") or "").strip().casefold()
   if group in labels:
    code=labels[group]; bucket=dedicated
   elif group=="international":
+   name=name_of(block)
+   if master_international_keys.intersection(identity_index_keys(a,name)):
+    continue
    code=country_code(a); bucket=international
   else:
    continue
@@ -412,7 +416,7 @@ def country_group_threshold_issues(blocks, baseline_blocks=None):
    issues.append(f"International still contains {len(international[code])} channel name(s) from {label!r}, which has {total} unique primary channel names; promote them into the country group or move alternate streams to Backup.")
  if baseline_blocks is None:
   return issues
- baseline_issues=set(country_group_threshold_issues(baseline_blocks))
+ baseline_issues=set(country_group_threshold_issues(baseline_blocks, master_international_keys=master_international_keys))
  return [issue for issue in issues if issue not in baseline_issues]
 
 def primary_target(base,code,country_groups):
