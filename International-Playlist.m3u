@@ -2130,7 +2130,7 @@ https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 https://app-live.org/live/3268334b/index.m3u8
 #EXTINF:-1 tvg-id="HadiTV1.pk" channel-id="HadiTV1.pk" tvg-language="eng;urd" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hadi-tv-1-38c0fcb267a0bae57a0e.png" tvg-country="IQ" group-title="Iraq" tvg-name="Hadi TV 1",Hadi TV 1
 https://bucharest.zeuscdn724.com/lb0/H1/index.m3u8
-#EXTINF:-1 tvg-id="HadiTVDua.pk" channel-id="HadiTVDua.pk" tvg-language="ara" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hadi-tv-1-38c0fcb267a0bae57a0e.png" tvg-country="PK" group-title="Iraq" tvg-name="Hadi TV Dua",Hadi TV Dua
+#EXTINF:-1 tvg-id="HadiTVDua.pk" channel-id="HadiTVDua.pk" tvg-language="ara" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hadi-tv-1-38c0fcb267a0bae57a0e.png" tvg-country="PK" group-title="Pakistani" tvg-name="Hadi TV Dua",Hadi TV Dua
 https://newyork.zeuscdn724.com:443/H9/index.m3u8
 #EXTINF:-1 tvg-id="IshtarTV.iq@SD" channel-id="IshtarTV.iq@SD" tvg-language="acm;aii;ara" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/verified-ishtar-tv-sd-1080p-e96abfb835.png" tvg-country="IQ" tvg-content="Music" group-title="Iraq" tvg-name="Ishtar TV",Ishtar TV
 https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
