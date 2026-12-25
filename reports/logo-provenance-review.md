@@ -1,6 +1,6 @@
 # Logo Provenance Review
 
-Generated: **2026-12-24T03:47:58+00:00**
+Generated: **2026-12-25T00:20:29+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
@@ -8,25 +8,25 @@ Unattributed logos are **not provenance-passed**; they remain pending review. Th
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **bf92f818bb9c502211e12f59394f7914fc468634c417d6488100d2163191cff0**
-- International-Playlist.m3u SHA-256: **beb935bab4358582d425612d20784ed5fe4083cf7bb23e9640ec43841a9b1f2a**
+- International-Playlist.m3u SHA-256: **aaf6459a132c4dacab29919789a0ddea72b4972ad71841976ceb230a3d5715c4**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
 | IPTV-Playlist.m3u | 0 | 78 | 0 | 1471 |
-| International-Playlist.m3u | 0 | 884 | 5 | 3343 |
+| International-Playlist.m3u | 0 | 884 | 5 | 3341 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4814**
+- Logos needing attribution review: **4812**
 - Unofficial fallback logos: **5**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4814 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4812 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|

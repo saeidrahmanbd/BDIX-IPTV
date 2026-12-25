@@ -1,6 +1,6 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-24T03:47:01+00:00**
+Generated: **2026-12-25T00:19:32+00:00**
 Source playlist SHA-256: **bf92f818bb9c502211e12f59394f7914fc468634c417d6488100d2163191cff0**
 
 Status: **PASS**
@@ -9,7 +9,7 @@ Status: **PASS**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
-- Primary streams quarantined: **1**
+- Primary streams quarantined: **0**
 - Review entries reclassified: **0**
 - Review entries promoted: **0**
 - Review entries deleted: **0**
@@ -35,8 +35,8 @@ Status: **PASS**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
-- Entries removed this run: **9**
-- Entries modified this run: **2**
+- Entries removed this run: **0**
+- Entries modified this run: **0**
 
 ## Protected-queue policy
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
