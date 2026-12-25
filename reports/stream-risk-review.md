@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-12-25T03:26:55+00:00**
+Generated: **2026-12-25T03:31:18+00:00**
 IPTV-Playlist.m3u SHA-256: **bf92f818bb9c502211e12f59394f7914fc468634c417d6488100d2163191cff0**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1549 |
-| Reachable | 1368 |
-| Failed this check | 181 |
+| Reachable | 1365 |
+| Failed this check | 184 |
 | Persistent failures (3+ consecutive) | 95 |
 
 ### Persistent failures
@@ -35,7 +35,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **A Sports** — Review — consecutive failed days: **17** — HTTP 404
 - **ATN Bangla** — Review — consecutive failed days: **17** — HTTP 404
 - **ATN Bangla** — Review — consecutive failed days: **17** — HTTP 404
-- **ATN Music** — Review — consecutive failed days: **26** — HTTP 404
+- **ATN Music** — Review — consecutive failed days: **26** — HTTP 500
 - **ATN News** — Review — consecutive failed days: **17** — HTTP 404
 - **Ananda TV** — Review — consecutive failed days: **17** — HTTP 404
 - **Ananda TV** — Review — consecutive failed days: **17** — HTTP 404
