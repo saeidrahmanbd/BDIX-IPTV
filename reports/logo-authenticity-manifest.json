@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T11:11:48.616502+00:00",
+  "generated_at_utc": "2026-12-26T14:39:39.970472+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -12,11 +12,11 @@
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "bf92f818bb9c502211e12f59394f7914fc468634c417d6488100d2163191cff0",
-    "International-Playlist.m3u": "5d498d6549863a89417e141a3972902401f3814c755d842a60a0975703145c09"
+    "International-Playlist.m3u": "43e445519f390fd5f36be40b90c33475d05110503cd7b180dbc5f30e59f6f129"
   },
   "status_counts": {
-    "needs_review": 4811,
-    "third_party_verified": 962,
+    "needs_review": 4815,
+    "third_party_verified": 958,
     "generated_fallback": 5
   },
   "status_counts_by_playlist": {
@@ -25,8 +25,8 @@
       "third_party_verified": 78
     },
     "International-Playlist.m3u": {
-      "needs_review": 3340,
-      "third_party_verified": 884,
+      "needs_review": 3344,
+      "third_party_verified": 880,
       "generated_fallback": 5
     }
   },
@@ -24879,8 +24879,8 @@
       "playlist": "International-Playlist.m3u",
       "line": 735,
       "channel_name": "Heritage+",
-      "tvg_id": "",
-      "channel_id": "",
+      "tvg_id": "custom.heritage",
+      "channel_id": "custom.heritage",
       "logo": "logos/heritage-plus.png",
       "status": "needs_review",
       "registry_match": "none",
@@ -24905,8 +24905,8 @@
       "playlist": "International-Playlist.m3u",
       "line": 739,
       "channel_name": "History2",
-      "tvg_id": "",
-      "channel_id": "",
+      "tvg_id": "custom.history2",
+      "channel_id": "custom.history2",
       "logo": "logos/history2-f33d5987d7729a805ebd.png",
       "status": "needs_review",
       "registry_match": "none",
@@ -25230,8 +25230,8 @@
       "playlist": "International-Playlist.m3u",
       "line": 789,
       "channel_name": "Law & Crime",
-      "tvg_id": "",
-      "channel_id": "",
+      "tvg_id": "custom.lawcrime",
+      "channel_id": "custom.lawcrime",
       "logo": "logos/law-and-crime-f698aa08fe.png",
       "status": "needs_review",
       "registry_match": "none",
@@ -25581,13 +25581,13 @@
       "playlist": "International-Playlist.m3u",
       "line": 843,
       "channel_name": "PBS America",
-      "tvg_id": "",
-      "channel_id": "",
+      "tvg_id": "PBSAmerica.uk",
+      "channel_id": "PBSAmerica.uk",
       "logo": "logos/pbs-america-68e054f781ae6c662f9e.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/PBS_America_2022.svg/960px-PBS_America_2022.svg.png",
-      "reason": "IPTV-org exact unique channel name: PBSAmerica.uk IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/PBS_America_2022.svg/960px-PBS_America_2022.svg.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -25893,13 +25893,13 @@
       "playlist": "International-Playlist.m3u",
       "line": 891,
       "channel_name": "Unsolved Mysteries",
-      "tvg_id": "",
-      "channel_id": "",
+      "tvg_id": "UnsolvedMysteries.us",
+      "channel_id": "UnsolvedMysteries.us",
       "logo": "logos/unsolved-mysteries-00a4ffa0d7bcad1340e0.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/De3khrX.png",
-      "reason": "IPTV-org exact unique channel name: UnsolvedMysteries.us IPTV-org public logo dataset Source page: https://i.imgur.com/De3khrX.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -26101,8 +26101,8 @@
       "playlist": "International-Playlist.m3u",
       "line": 923,
       "channel_name": "Xplore",
-      "tvg_id": "",
-      "channel_id": "",
+      "tvg_id": "custom.xplore",
+      "channel_id": "custom.xplore",
       "logo": "logos/xplore-b53d74b3c122cf03662f.png",
       "status": "needs_review",
       "registry_match": "none",
@@ -41870,13 +41870,13 @@
       "playlist": "International-Playlist.m3u",
       "line": 3349,
       "channel_name": "TVM3",
-      "tvg_id": "",
-      "channel_id": "",
+      "tvg_id": "TVM3.ch@SD",
+      "channel_id": "TVM3.ch@SD",
       "logo": "logos/tvm3-8bc6c9e124cce9475673.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/zNJlFMg.png",
-      "reason": "IPTV-org exact unique channel name: TVM3.ch IPTV-org public logo dataset Source page: https://i.imgur.com/zNJlFMg.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -43014,13 +43014,13 @@
       "playlist": "International-Playlist.m3u",
       "line": 3525,
       "channel_name": "TVM 3",
-      "tvg_id": "",
-      "channel_id": "",
+      "tvg_id": "TVM3.ch@SD",
+      "channel_id": "TVM3.ch@SD",
       "logo": "logos/tvm-3-8bc6c9e124cce9475673.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/zNJlFMg.png",
-      "reason": "IPTV-org exact unique channel name: TVM3.ch IPTV-org public logo dataset Source page: https://i.imgur.com/zNJlFMg.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
