@@ -830,7 +830,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         self.assertIn(".github/workflows/new-channel-discovery.yml", workflow)
         self.assertIn(".github/workflows/international-channel-discovery.yml", workflow)
 
-    def test_watchdog_dispatch_budget_resets_only_for_a_new_main_revision(self):
+    def test_watchdog_dispatch_budget_does_not_reset_for_a_new_main_revision(self):
         runs = [
             {"event": "workflow_dispatch", "display_title": "Watchdog recovery", "head_sha": "old-revision"},
             {"event": "workflow_dispatch", "display_title": "Watchdog recovery", "head_sha": "old-revision"},
