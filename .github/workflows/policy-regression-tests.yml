@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/iptv-maintenance.yml'
+      - '.github/workflows/**'
       - '.github/workflows/new-channel-discovery.yml'
       - 'scripts/discover_international_channels.py'
       - 'scripts/discovery_schedule_guard.py'
