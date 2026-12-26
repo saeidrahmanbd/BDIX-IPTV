@@ -456,7 +456,7 @@ jobs:
           python-version: '3.12'
       - name: Install dashboard recovery dependencies
         run: python -m pip install --disable-pip-version-check -r docs/requirements.txt
-      - name: Rebuild dashboard diagnostics after blocked maintenance
+      - name: Publish fresh dashboard diagnostics after blocked maintenance
         shell: bash
         run: |
           set -euo pipefail
