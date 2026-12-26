@@ -812,10 +812,10 @@ class EpgConfigTests(unittest.TestCase):
         international = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8-sig")
         self.assertIn('tvg-id="Vision.in@SD"', iptv)
         self.assertIn('tvg-id="custom.willowextra"', iptv)
-        # BBC World was intentionally removed from both playlists; its stale custom
-        # alias must not be treated as an active channel or EPG mapping target.
-        self.assertNotIn('tvg-id="custom.bbcworld"', iptv)
-        # International is a strict superset of the active master playlist.
+        # BBC World remains in the active master playlist, but is not mirrored
+        # into International and must not receive an unsupported custom EPG alias.
+        self.assertIn('tvg-id="custom.bbcworld"', iptv)
+        # International is a strict superset of eligible active master channels.
         self.assertIn('tvg-id="custom.willowextra"', international)
         self.assertNotIn('tvg-id="custom.bbcworld"', international)
 
