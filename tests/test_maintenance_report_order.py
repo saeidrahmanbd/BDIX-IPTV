@@ -428,11 +428,14 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         self.assertNotIn("python scripts/strip_queue_channel_numbers.py IPTV-Playlist.m3u", mutations)
         self.assertNotIn("python scripts/renumber_active_channels.py IPTV-Playlist.m3u", mutations)
 
-    def test_blocked_maintenance_dashboard_recovery_never_writes_playlist_bytes(self):
+    def test_blocked_maintenance_dashboard_recovery_is_artifact_only(self):
         workflow = WORKFLOW.read_text(encoding="utf-8")
-        recovery = workflow[workflow.index("Publish fresh dashboard diagnostics after blocked maintenance"):]
+        recovery = workflow[workflow.index("Publish fresh dashboard diagnostics after blocked maintenance"): ]
+        self.assertIn("python scripts/refresh_dashboard_diagnostics.py", recovery)
+        self.assertIn("actions/upload-artifact", recovery)
+        self.assertNotIn("git push origin HEAD:main", recovery)
+        self.assertNotIn("git add reports/ assets/dashboard.svg", recovery)
         self.assertNotIn("git add IPTV-Playlist.m3u International-Playlist.m3u", recovery)
-        self.assertIn("git diff --exit-code -- IPTV-Playlist.m3u International-Playlist.m3u", recovery)
         recovery_script = (ROOT / "scripts" / "refresh_dashboard_diagnostics.py").read_text(encoding="utf-8")
         self.assertNotIn('run_script("scripts/iptv_metadata_backfill.py")', recovery_script)
         self.assertNotIn('run_script("scripts/backfill_cross_playlist_metadata.py")', recovery_script)
