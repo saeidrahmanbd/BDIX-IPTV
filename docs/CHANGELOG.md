@@ -25,19 +25,28 @@ Removed channel identities (up to 10):
 - Zee Tamil HD (720p)
 
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-24 — `International-Playlist.m3u`
+### 2026-12-26 — `International-Playlist.m3u`
 
-- New channel identities: **2**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **3 / 0**
+- New channel identities: **4**
+- Channel identities removed: **5**
+- Stream URLs added / removed: **7 / 7**
 - Backup URL updates: **0**
-- Logo reference changes: **0**
+- Logo reference changes: **3809**
 - Replaced channel identities: **0**
-- Duplicate URL occurrences removed: **0**
+- Duplicate URL occurrences removed: **6**
 
 Added channel identities (up to 10):
-- VH010 Robot Music Television
-- D Music [ ]
+- EBC Movie
+- now Baogu Movies
+- Videoland Movie
+- Celestial Classic Movies
+
+Removed channel identities (up to 10):
+- BBC World
+- HEi Now
+- Parvasi TV
+- Real Madrid TV
+- TIGO SPORTS
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
