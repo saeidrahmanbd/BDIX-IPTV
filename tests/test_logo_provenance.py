@@ -318,7 +318,10 @@ class OwnerApprovedSkyCinemaFallbackTests(unittest.TestCase):
                     meta = dict(re.findall(r'([\w-]+)="([^"]*)"', line))
                     matching.append(meta)
                 self.assertEqual(len(matching), 2)
-                self.assertTrue(all(meta.get("tvg-logo") == logo_url for meta in matching))
+                # Playlist rows intentionally use repository-local relative logo paths;
+                # provenance registry keys use the equivalent canonical raw GitHub URL.
+                allowed_logo_refs = {f"logos/{filename}", logo_url}
+                self.assertTrue(all(meta.get("tvg-logo") in allowed_logo_refs for meta in matching))
                 self.assertTrue(repair.is_fully_decodable_png(ROOT / "logos" / filename))
                 key = f"International-Playlist.m3u|{channel_id}|{channel}|{logo_url}"
                 self.assertIn(key, registry)
