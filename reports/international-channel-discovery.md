@@ -1,20 +1,20 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-27T05:38:55+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-27T05:52:00+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
 - Source records parsed: 12199
-- Existing playlist records: 4229
+- Existing playlist records: 4237
 - Existing stream blocks preserved byte-for-byte and in their original relative order.
-- Exact source URLs already in playlist: 2287
+- Exact source URLs already in playlist: 2295
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 97
+- New eligible source records after URL/policy filtering: 89
 New International discovery accepts only clearly identified Movies and Music channels from any verified country. First-time eligible identities enter permanent groups; verified alternate streams for represented identities enter Backup. News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. No automatic promotion occurs; existing permanent, Review and Backup rows remain unchanged.
 - Verified first-time identities are assigned to permanent groups; verified alternates for represented identities are assigned to Backup.
 - No discovery queue is used; candidates are classified directly into permanent groups or Backup.
 - Ambiguous, unknown-country, dead, inconclusive and prohibited candidates remain out of automatic queues and are reported as rejected/held.
 Only authentic local /logos/ assets are assigned to new candidates; no remote, invented, or placeholder artwork is used.
 - New primary identities assigned to permanent groups: 4
-- Verified alternate streams assigned to Backup: 12
+- Verified alternate streams assigned to Backup: 4
 
 ## New primary identities
 
@@ -25,18 +25,10 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Backup alternates
 
-- **Cinecanal Pacific** — US — http://38.250.174.39:8199/play/a03c/index.m3u8
 - **EBC Movie** — TW — http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie
-- **Indiyskoye Kino** — RU — http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
 - **now Baogu Movies** — HK — http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
-- **TCM Middle East** — US — http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 - **Videoland Movie** — TW — http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie
-- **Zee Aflam [ ]** — AE — http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8
 - **8XM** — PK — https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
-- **Balle Balle** — IN — https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8
-- **M6 Music** — FR — http://edge02.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8
-- **Vantage Music** — EE — https://hls.lulzy.eu/vmusic_1080/index.m3u8
-- **Vantage Rock** — EE — https://hls.lulzy.eu/vrock_1080/index.m3u8
 
 ## Rejections
 
@@ -63,10 +55,10 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Stream verification
 
-- Run timestamp: 2026-12-27T05:39:47+06:00
+- Run timestamp: 2026-12-27T05:53:23+06:00
 - Mode: international
-- New discovery entries probed: 16
-- Verified live media responses: 8
+- New discovery entries probed: 8
+- Verified live media responses: 0
 - Verified first-time identities retained in New Channels: 0
 - Verified alternate streams retained in New Backups: 0
 - Inconclusive candidates excluded from discovery queues: 0
@@ -85,15 +77,10 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ### Probe results by host
 - 70.39.201.210: dead=3; examples: EBC Movie, now Baogu Movies, Videoland Movie
-- edge02.cdn.omxx.net: verified=3; examples: M6 Music, TCM Middle East, Zee Aflam [ ]
-- hls.lulzy.eu: verified=2; examples: Vantage Music, Vantage Rock
 - 15.204.196.147: dead=1; examples: Az Cinema
-- 185.121.1.163: verified=1; examples: Indiyskoye Kino
 - 38.188.186.47: dead=1; examples: Mi Musica Hits
-- 38.250.174.39: verified=1; examples: Cinecanal Pacific
 - app.ncare.live: dead=1; examples: ATN Music
 - cdn4.mjunoon.tv: dead=1; examples: 8XM
-- mcncdndigital.com: verified=1; examples: Balle Balle
 - rpn.bozztv.com: dead=1; examples: TVS Film Noir Network
 
 ### Stream probe details
@@ -108,7 +95,7 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2026-12-27T05:39:48+06:00
+- Run timestamp: 2026-12-27T05:53:25+06:00
 - Validation status: PASS
 - M3U entries parsed: 4237
 - Malformed EXTINF/URL pairs: 0
@@ -121,5 +108,5 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 - Verified first-time identities are assigned to permanent country/genre groups; verified alternates are assigned to Backup.
 - Inconclusive new streams are retained in Review; definitive dead streams are excluded.
 - New permanent-group entries in this run: 0
-- New Backup entries in this run: 8
+- New Backup entries in this run: 0
 - New Review entries in this run: 0
