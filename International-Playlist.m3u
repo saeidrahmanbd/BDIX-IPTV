@@ -3398,7 +3398,7 @@ https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
 https://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8
 #EXTINF:-1 tvg-id="MuzykaKino.ru@International" tvg-language="rus" channel-id="MuzykaKino.ru@International" tvg-logo="logos/international-d9e7991e3a0043d4afe0.png" tvg-country="RU" tvg-content="Music" group-title="International" tvg-name="Музыка Кино International",Музыка Кино International
 https://kino-1.catcast.tv/content/37739/index.m3u8
-#EXTINF:-1 tvg-id="RUBY.intl" channel-id="RUBY.intl" tvg-language="rus" tvg-country="BY" group-title="International" tvg-name="Первый Музыкальный RU BY",Первый Музыкальный RU BY
+#EXTINF:-1 tvg-id="RUBY.intl" channel-id="RUBY.intl" tvg-language="rus" tvg-country="BY" tvg-logo="logos/first-music-channel-russia-1080p.png" group-title="International" tvg-name="Первый Музыкальный RU BY",Первый Музыкальный RU BY
 http://rtmp.one.by:2200
 #EXTINF:-1 x-discovery-hold-reason="unverified-backup-stream" tvg-id="M1.ua@SD" tvg-language="und" channel-id="M1.ua@SD" tvg-logo="logos/m1-ukraine-1080p.png" tvg-country="UA" tvg-content="Music" group-title="International" tvg-name="M1 (Ukraine)",M1 (Ukraine)
 http://dtv.vol.net.ua/M1-HD/index.m3u8
