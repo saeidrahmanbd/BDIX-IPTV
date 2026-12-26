@@ -1,6 +1,6 @@
 # Stream Risk Review
 
-Generated: **2026-12-26T06:41:17+00:00**
+Generated: **2026-12-26T06:50:59+00:00**
 IPTV-Playlist.m3u SHA-256: **bf92f818bb9c502211e12f59394f7914fc468634c417d6488100d2163191cff0**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1549 |
-| Reachable | 1367 |
-| Failed this check | 182 |
+| Reachable | 1361 |
+| Failed this check | 188 |
 | Persistent failures (3+ consecutive) | 101 |
 
 ### Persistent failures
@@ -119,7 +119,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Star Sports 2** — Review — consecutive failed days: **18** — HTTP 404
 - **T Sports** — Review — consecutive failed days: **9** — HTTP 404
 - **T Sports** — Review — consecutive failed days: **18** — HTTP 404
-- **TIGO SPORTS** — Review — consecutive failed days: **5** — Network
+- **TIGO SPORTS** — Review — consecutive failed days: **5** — Timeout
 - **TNT Sports 1** — Review — consecutive failed days: **6** — HTTP 404
 - **Untold Stories of the E R** — Review — consecutive failed days: **19** — HTTP 404
 - **Zee Bangla** — Review — consecutive failed days: **18** — HTTP 404
