@@ -74,6 +74,7 @@ class CountryVerificationTests(unittest.TestCase):
         feed_country_exceptions = {
             "GTCPunjabi.in@UK": "GB",
             "YRFMusic.in@Nepal": "NP",
+            "amarbangla.bd": "IN",
         }
         for playlist in ("IPTV-Playlist.m3u", "International-Playlist.m3u"):
             for line in (root / playlist).read_text(encoding="utf-8").splitlines():
