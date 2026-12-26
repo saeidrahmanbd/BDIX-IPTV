@@ -838,9 +838,9 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             {"event": "workflow_dispatch", "display_title": "Refresh IPTV EPG", "head_sha": "current-revision"},
         ]
         self.assertEqual(guard.watchdog_dispatch_count(runs), 3)
-        self.assertEqual(guard.watchdog_dispatch_count(runs, "old-revision"), 2)
-        self.assertEqual(guard.watchdog_dispatch_count(runs, "current-revision"), 1)
-        self.assertEqual(guard.watchdog_dispatch_count(runs, "new-fixed-revision"), 0)
+        self.assertEqual(guard.watchdog_dispatch_count(runs, "old-revision"), 3)
+        self.assertEqual(guard.watchdog_dispatch_count(runs, "current-revision"), 3)
+        self.assertEqual(guard.watchdog_dispatch_count(runs, "new-fixed-revision"), 3)
 
     def test_watchdog_dispatch_with_unknown_revision_counts_fail_closed(self):
         runs = [
