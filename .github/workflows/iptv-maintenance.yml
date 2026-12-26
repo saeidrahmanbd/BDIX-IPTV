@@ -460,35 +460,20 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for attempt in 1 2 3; do
-            echo "::notice::Rebuilding dashboard diagnostics from the latest committed two-playlist state (attempt ${attempt})."
-            git fetch origin main
-            git reset --hard origin/main
-            git clean -fd
-            python scripts/refresh_dashboard_diagnostics.py
-            git reset
-            # Recovery may publish reports/dashboard only; never stage playlist bytes.
-            if ! git diff --exit-code -- IPTV-Playlist.m3u International-Playlist.m3u; then
-              echo "::error::Dashboard recovery modified a playlist; refusing to publish."
-              exit 1
-            fi
-            git add reports/ assets/dashboard.svg
-            if git diff --cached --quiet; then
-              echo "Dashboard diagnostics already match current committed playlist inputs."
-              exit 0
-            fi
-            git commit -m 'Refresh IPTV dashboard diagnostics'
-            if git push origin HEAD:main; then
-              echo "Fresh dashboard diagnostics published; any BLOCK status remains visible."
-              exit 0
-            fi
-            echo "::warning::Dashboard diagnostic push conflicted with a newer main commit; regenerating against latest main."
-            sleep 3
-          done
-          echo "::error::Could not publish fresh dashboard diagnostics after 3 attempts."
-          exit 1
+          python scripts/refresh_dashboard_diagnostics.py
+          # Recovery diagnostics are artifacts, never commits to main. This
+          # prevents a failed writer from creating a new revision and reopening
+          # the watchdog's daily retry budget.
+      - name: Upload dashboard recovery diagnostics
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: iptv-dashboard-recovery-${{ github.run_number }}
+          path: |
+            reports/
+            assets/dashboard.svg
+          if-no-files-found: warn
+          retention-days: 14
 
 # Recovery verification trigger: 2026-12-02
 # Trigger targeted recovery check: [manual-iptv-maintenance] run maintenance verification
