@@ -6,13 +6,13 @@
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
-- Additional same-channel streams moved to Backup: 648
-- Backup, Review and protected holding rows examined: 1040
-- Pre-existing Review rows preserved: **889**
+- Additional same-channel streams moved to Backup: 667
+- Backup, Review and protected holding rows examined: 1002
+- Pre-existing Review rows preserved: **882**
 - Protected/legacy rows quarantined in Review: **0**
 - Matching alternate streams retained in Backup: 111
-- True orphan Backup rows evaluated: 10
-- Eligible orphan Backup rows promoted to primary: 1
+- True orphan Backup rows evaluated: 9
+- Eligible orphan Backup rows promoted to primary: 0
 - Clearly identified Adult orphans restored to Adult: 0
 - Ineligible/unclassified orphan Backup rows retained: 9
 - Unverified orphan Backup rows quarantined in Review: **9**
@@ -27,7 +27,7 @@
 ## Removal summary
 
 - ambiguous channel ID moved to Review: 14
-- duplicate channel stream moved to Backup: 648
+- duplicate channel stream moved to Backup: 667
 
 ## Protected Backup/Review/Not Playing entries preserved (policy would have removed them)
 
@@ -54,35 +54,35 @@
 - Greece: 11
 - Hungary: 11
 - Indian Bangla: 43
-- Indian Entertainment: 227
-- Indian Movies: 81
-- Indian Music: 70
-- International: 255
-- Iran: 17
+- Indian Entertainment: 228
+- Indian Movies: 84
+- Indian Music: 72
+- International: 261
+- Iran: 18
 - Italy: 29
-- Kids: 141
-- Lebanon: 5
+- Kids: 140
+- Lebanon: 6
 - Mexico: 15
 - Netherlands: 7
 - Pakistani: 20
 - Peru: 6
 - Poland: 14
 - Qatar: 7
-- Religious: 54
+- Religious: 55
 - Romania: 29
 - Russia: 48
 - Saudi Arabia: 9
 - Singapore: 6
 - Spain: 22
-- Sports: 217
+- Sports: 218
 - Sweden: 52
 - Türkiye: 6
 - Ukraine: 13
 - United Arab Emirates: 9
 - United Kingdom: 28
-- United States: 179
+- United States: 180
 - Venezuela: 6
 - Vietnam: 10
-- Review: 946
-- Backup: 759
+- Review: 911
+- Backup: 778
 - Adult: 392
