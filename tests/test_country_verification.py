@@ -71,12 +71,9 @@ class CountryVerificationTests(unittest.TestCase):
     def test_primary_country_and_indian_bangla_group_consistency(self):
         root = Path(__file__).resolve().parent.parent
         # Explicitly regionalized UK feed; the broadcaster has a UK edition.
-        # Amar Bangla's legacy provider ID retains a .bd suffix, but its exact
-        # channel identity is independently verified as an Indian Bengali service.
         feed_country_exceptions = {
             "GTCPunjabi.in@UK": "GB",
             "YRFMusic.in@Nepal": "NP",
-            "amarbangla.bd": "IN",
         }
         for playlist in ("IPTV-Playlist.m3u", "International-Playlist.m3u"):
             for line in (root / playlist).read_text(encoding="utf-8").splitlines():
