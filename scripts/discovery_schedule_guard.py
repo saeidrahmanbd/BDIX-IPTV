@@ -941,28 +941,19 @@ MAX_WATCHDOG_DISPATCHES_PER_DAY = 2
 def watchdog_dispatch_count(
     runs: list[dict[str, Any]], current_revision: str | None = None
 ) -> int:
-    """Count only workflow_dispatch runs explicitly marked by the watchdog.
+    """Count watchdog recovery dispatches across all revisions for this day.
 
-    GitHub attributes API-created dispatches to the token owner, so actor is not
-    a reliable signal. The watchdog sets a dedicated input; run-name exposes it
-    as display_title, which distinguishes recovery dispatches from owner-manual
-    runs without weakening the daily circuit breaker.
+    A commit changes code, not the daily recovery budget. This prevents
+    diagnostic commits from reopening the circuit breaker. Manual dispatches
+    remain excluded by the dedicated run-name marker.
     """
-    count = 0
-    for run in runs:
-        if (
-            str(run.get("event") or "").casefold() != "workflow_dispatch"
-            or str(run.get("display_title") or "").strip().casefold() != "watchdog recovery"
-        ):
-            continue
-        run_revision = str(run.get("head_sha") or "").strip()
-        # The retry budget applies to one code revision. A corrected main
-        # revision must be eligible for recovery after older-code attempts fail.
-        # Unknown SHAs remain counted so missing metadata cannot grant retries.
-        if current_revision and run_revision and run_revision != current_revision:
-            continue
-        count += 1
-    return count
+    del current_revision  # Retained for backwards-compatible callers.
+    return sum(
+        1
+        for run in runs
+        if str(run.get("event") or "").casefold() == "workflow_dispatch"
+        and str(run.get("display_title") or "").strip().casefold() == "watchdog recovery"
+    )
 
 
 def active_blocking_writer(client, workflow_file: str, target_date: date) -> str | None:
