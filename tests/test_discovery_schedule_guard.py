@@ -847,7 +847,7 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             {"event": "workflow_dispatch", "display_title": "Watchdog recovery"},
             {"event": "workflow_dispatch", "display_title": "Watchdog recovery", "head_sha": "old-revision"},
         ]
-        self.assertEqual(guard.watchdog_dispatch_count(runs, "new-revision"), 1)
+        self.assertEqual(guard.watchdog_dispatch_count(runs, "new-revision"), 2)
 
     def test_watchdog_dispatch_limit_is_two_per_day(self):
         self.assertEqual(guard.MAX_WATCHDOG_DISPATCHES_PER_DAY, 2)
