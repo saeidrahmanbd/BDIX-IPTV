@@ -732,7 +732,7 @@ http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
 https://d1nhni5l2n8hjt.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rzh07me7cf8x7/gf.m3u8
 #EXTINF:-1 tvg-id="Getfactual.us@UK" tvg-language="eng" channel-id="Getfactual.us@UK" tvg-logo="logos/get-factual.png" tvg-country="GB" group-title="Documentary & Wildlife" tvg-name="Get.factual",Get.factual
 https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
-#EXTINF:-1 tvg-logo="logos/heritage-plus.png" group-title="Documentary & Wildlife" tvg-name="Heritage+",Heritage+
+#EXTINF:-1 tvg-id="custom.heritage" channel-id="custom.heritage" tvg-language="eng" tvg-logo="logos/heritage-plus.png" tvg-country="INT" group-title="Documentary & Wildlife" tvg-name="Heritage+",Heritage+
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e4523706-f2a8-4b0f-b081-40fe59a46f81/manifest.m3u8
 #EXTINF:-1 tvg-id="custom.highwaythruhell" channel-id="custom.highwaythruhell" tvg-language="eng" tvg-logo="logos/highway-thru-hell-57465669971530cb4d6f.png" tvg-country="CA" group-title="Documentary & Wildlife" tvg-name="Highway Thru Hell",Highway Thru Hell
 https://amg00627-amg00627c15-rakuten-uk-4803.playouts.now.amagi.tv/playlist.m3u8
@@ -1230,7 +1230,7 @@ http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8
 http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="AakaashAath.in@SD" tvg-language="ben" channel-id="AakaashAath.in@SD" tvg-logo="logos/aakaash-aath.png" tvg-country="IN" group-title="Indian Bangla" tvg-name="Aakaash Aath",Aakaash Aath
 https://cdn.pishow.tv/ott/live/969/master.m3u8
-#EXTINF:-1 tvg-id="amarbangla.bd" channel-id="amarbangla.bd" tvg-language="ben" tvg-logo="logos/amar-bangla.png" tvg-country="BD" group-title="Indian Bangla" tvg-name="Amar Bangla",Amar Bangla
+#EXTINF:-1 tvg-id="amarbangla.bd" channel-id="amarbangla.bd" tvg-language="ben" tvg-logo="logos/amar-bangla.png" tvg-country="BD" group-title="Bangladesh" tvg-name="Amar Bangla",Amar Bangla
 http://103.172.152.218:8086/0.ts
 #EXTINF:-1 tvg-id="AamarBangla.in" channel-id="AamarBangla.in" tvg-language="ben" tvg-logo="logos/amar-bangla.png" tvg-country="IN" group-title="Indian Bangla" tvg-name="Amar Bangla",Amar Bangla
 http://115.187.41.216:8080/hls/amarbangla/index.m3u8
