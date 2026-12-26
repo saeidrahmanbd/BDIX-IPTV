@@ -812,10 +812,12 @@ class EpgConfigTests(unittest.TestCase):
         international = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8-sig")
         self.assertIn('tvg-id="Vision.in@SD"', iptv)
         self.assertIn('tvg-id="custom.willowextra"', iptv)
-        self.assertIn('tvg-id="custom.bbcworld"', iptv)
+        # BBC World was intentionally removed from both playlists; its stale custom
+        # alias must not be treated as an active channel or EPG mapping target.
+        self.assertNotIn('tvg-id="custom.bbcworld"', iptv)
         # International is a strict superset of the active master playlist.
         self.assertIn('tvg-id="custom.willowextra"', international)
-        self.assertIn('tvg-id="custom.bbcworld"', international)
+        self.assertNotIn('tvg-id="custom.bbcworld"', international)
 
     def test_shared_source_cache_reuses_download_without_exposing_private_url(self):
         with tempfile.TemporaryDirectory() as tmp:
