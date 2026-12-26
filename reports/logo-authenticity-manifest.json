@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T14:39:39.970472+00:00",
+  "generated_at_utc": "2026-12-26T14:43:44.560955+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -11,8 +11,8 @@
     "International-Playlist.m3u": 4229
   },
   "source_sha256_by_playlist": {
-    "IPTV-Playlist.m3u": "bf92f818bb9c502211e12f59394f7914fc468634c417d6488100d2163191cff0",
-    "International-Playlist.m3u": "43e445519f390fd5f36be40b90c33475d05110503cd7b180dbc5f30e59f6f129"
+    "IPTV-Playlist.m3u": "1be043c2896605559c256a4ad35f45f4bb4fc6d2687678a8331fe70b5bd39a4f",
+    "International-Playlist.m3u": "f285f1e7d5a2dd6821bdcc4c16421251e352fa35cfd91199a99af3f4f4e74113"
   },
   "status_counts": {
     "needs_review": 4815,
@@ -42210,7 +42210,7 @@
       "channel_name": "Первый Музыкальный RU BY",
       "tvg_id": "RUBY.intl",
       "channel_id": "RUBY.intl",
-      "logo": "",
+      "logo": "logos/first-music-channel-russia-1080p.png",
       "status": "needs_review",
       "registry_match": "none",
       "source_url": "",

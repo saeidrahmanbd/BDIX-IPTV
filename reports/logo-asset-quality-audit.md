@@ -1,23 +1,23 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-26T14:38:35+00:00**
+Generated: **2026-12-26T14:42:39+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **bf92f818bb9c502211e12f59394f7914fc468634c417d6488100d2163191cff0**
-- International-Playlist.m3u SHA-256: **43e445519f390fd5f36be40b90c33475d05110503cd7b180dbc5f30e59f6f129**
+- IPTV-Playlist.m3u SHA-256: **1be043c2896605559c256a4ad35f45f4bb4fc6d2687678a8331fe70b5bd39a4f**
+- International-Playlist.m3u SHA-256: **f285f1e7d5a2dd6821bdcc4c16421251e352fa35cfd91199a99af3f4f4e74113**
 
 ## Summary
 
-- Safe repairs applied this run: **0 (read-only mode)**
+- Safe repairs applied this run: **0**
 - File-format/extension mismatches remaining: **0**
 - Raster assets still oversized (max side > 1024px): **0**
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **178**
 - Exact-byte duplicate asset clusters: **792**
-- Playlist references whose asset stem differs from the normalized channel name: **2073**
+- Playlist references whose asset stem differs from the normalized channel name: **2074**
 - Unreferenced image assets immediately inside logos/: **1206** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **1**
 
@@ -2258,6 +2258,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Warner Channel Mexico | warner-channel-mexico.png | International |
 | International-Playlist.m3u | Wild West TV | wild-west-tv-15cb4b83f39765e8658f.png | International |
 | International-Playlist.m3u | Матур ТВ | channel-118787e52776ee648504.png | International |
+| International-Playlist.m3u | Первый Музыкальный RU BY | first-music-channel-russia-1080p.png | International |
 | International-Playlist.m3u | M1 (Ukraine) | verified-m1-ukraine-1080p-ba792a5bcf.png | International |
 | International-Playlist.m3u | Music Information Channel | music-information-channel-720p.png | International |
 | International-Playlist.m3u | Rock TV (Romania) | rock-tv-romania-9784455c18.png | International |
