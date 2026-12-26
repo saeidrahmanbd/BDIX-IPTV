@@ -4,7 +4,7 @@
 # Developed by: SAEID RAHMAN
 # Facebook: https://www.facebook.com/saeid.rahman.sr
 # Email: saeidrahman.mkt@gmail.com
-# Last Updated: 26-12-2026 (BD Time)
+# Last Updated: 27-12-2026 (BD Time)
 #=================================
 #PLAYLIST-STUDIO-NAME:"International Playlist"
 #PLAYLIST-STUDIO-CATEGORIES:["Argentina", "Australia", "Austria", "Bangladesh", "Brazil", "Bulgaria", "Canada", "Chile", "China", "Colombia", "Costa Rica", "Czech Republic", "Documentary & Wildlife", "Dominican Republic", "Estonia", "France", "Germany", "Greece", "Hungary", "Indian Bangla", "Indian Entertainment", "Indian Movies", "Indian Music", "Indonesia", "International", "Iran", "Iraq", "Italy", "Kids", "Lebanon", "Mexico", "Netherlands", "North Macedonia", "Pakistani", "Panama", "Paraguay", "Peru", "Poland", "Portugal", "Qatar", "Religious", "Romania", "Russia", "Saudi Arabia", "Singapore", "Slovakia", "Spain", "Sports", "Sweden", "Türkiye", "Ukraine", "United Arab Emirates", "United Kingdom", "United States", "Uzbekistan", "Venezuela", "Vietnam", "Review", "Backup", "Adult", "Fashion TV"]
@@ -7682,6 +7682,22 @@ http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/203.ts
 https://lotus.stingray.com/manifest/zenlife-zen001-montreal/webapp/master.m3u8
 #EXTINF:-1 tvg-id="custom.1-international-ru-music" channel-id="custom.1-international-ru-music" tvg-language="rus" tvg-logo="logos/1-international.png" tvg-country="RU" group-title="Backup" tvg-name="Музыка 1 International",Музыка 1 International
 https://kino-1.catcast.tv/content/37742/index.m3u8
+#EXTINF:-1 tvg-id="BalleBalle.in@HD" channel-id="BalleBalle.in@HD" tvg-logo="logos/balle-balle.png" tvg-country="IN" group-title="Backup" tvg-name="Balle Balle",Balle Balle
+https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="Cinecanal.us@Pacific" channel-id="Cinecanal.us@Pacific" tvg-logo="logos/cinecanal-pacific-1080p.png" tvg-country="US" group-title="Backup" tvg-name="Cinecanal Pacific",Cinecanal Pacific
+http://38.250.174.39:8199/play/a03c/index.m3u8
+#EXTINF:-1 tvg-id="IndiyskoyeKino.ru@SD" channel-id="IndiyskoyeKino.ru@SD" tvg-logo="logos/indiyskoye-kino-7582f40712.png" tvg-country="RU" group-title="Backup" tvg-name="Indiyskoye Kino",Indiyskoye Kino
+http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
+#EXTINF:-1 tvg-id="M6Music.fr@SD" channel-id="M6Music.fr@SD" tvg-logo="logos/m6-music-20701275e5.png" tvg-country="FR" group-title="Backup" tvg-name="M6 Music",M6 Music
+http://edge02.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8
+#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" channel-id="TCMMiddleEast.us@SD" tvg-logo="logos/tcm-middle-east-07f82920ace821835ec2.png" tvg-country="US" group-title="Backup" tvg-name="TCM Middle East",TCM Middle East
+http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+#EXTINF:-1 tvg-id="VantageMusic.ee@HD" channel-id="VantageMusic.ee@HD" tvg-logo="logos/international/vantage-music-720p-geo-blocked.png" tvg-country="EE" group-title="Backup" tvg-name="Vantage Music",Vantage Music
+https://hls.lulzy.eu/vmusic_1080/index.m3u8
+#EXTINF:-1 tvg-id="VantageRock.ee@HD" channel-id="VantageRock.ee@HD" tvg-logo="logos/vantage-rock-720p-65f9597043.png" tvg-country="EE" group-title="Backup" tvg-name="Vantage Rock",Vantage Rock
+https://hls.lulzy.eu/vrock_1080/index.m3u8
+#EXTINF:-1 tvg-id="ZeeAflam.ae@SD" channel-id="ZeeAflam.ae@SD" tvg-logo="logos/zee-aflam-f209c56a0649c7526438.png" tvg-country="AE" group-title="Backup" tvg-name="Zee Aflam [ ]",Zee Aflam [ ]
+http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8
 #EXTINF:-1 tvg-id="custom.24-7-xxx-abella-danger" channel-id="custom.24-7-xxx-abella-danger" tvg-language="und" group-title="Adult" tvg-name="Abella Danger",Abella Danger
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/791450.ts
 #EXTINF:-1 tvg-id="custom.24-7-xxx-aj-applegate" channel-id="custom.24-7-xxx-aj-applegate" tvg-language="und" group-title="Adult" tvg-name="AJ Applegate",AJ Applegate
