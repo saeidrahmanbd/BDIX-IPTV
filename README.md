@@ -59,14 +59,16 @@ BDIX-IPTV is a public Bangladesh IPTV M3U/M3U8 playlist project for compatible I
 Copy either URL into your IPTV player's **Add Playlist by URL** field:
 
 **Master Playlist**
-\`\`\`text
+
+```text
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u
-\`\`\`
+```
 
 **International Playlist**
-\`\`\`text
+
+```text
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u
-\`\`\`
+```
 
 <!-- CHANNEL_SHOWCASE:START -->
 ## 🖼️ Explore the Channel Collection
