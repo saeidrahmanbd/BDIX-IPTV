@@ -90,6 +90,13 @@ AUTHORIZED_BACKUP_MIGRATIONS = {
     # Channel identity AND exact stream URL are required; a changed endpoint is
     # not automatically promoted.
     "7xpunjabi": ("https://cdn2.in/7xPunjabihls/live.m3u8", "Indian Music"),
+    "7smusic": ("https://fta.ektv.in/live/771/master.m3u8", "Indian Music"),
+    "beinsports1": ("http://s.only4.tv/5588/index.m3u8", "Sports"),
+    "beinsports2": ("http://190.83.9.222:8000/play/ca129", "Sports"),
+    "ptvsports": ("https://live.msnetworks.net/ptv-sports/master.m3u8", "Sports"),
+    "sananda": ("http://115.187.41.216:8080/hls/sanandatv/index.m3u8", "Indian Bangla"),
+    "tsports": ("http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts", "Sports"),
+    "zeebangla": ("http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/98881.ts", "Indian Bangla"),
     "banglacinema": ("http://103.151.60.162:2122/play/a02m/index.m3u8", "Indian Movies"),
     "fashionone": ("https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8", "International"),
     "ptvsports": ("http://103.135.253.32:8080/PTV-SPORTS/tracks-v1a1/mono.m3u8", "Pakistani"),
