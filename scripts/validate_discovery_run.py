@@ -1244,10 +1244,14 @@ def final_mode(playlist, report, baseline, mode):
         if target is None:
             errors.append(f"New International primary/alternate violates Movies/Music policy: {entry['name']} — {reason or 'not eligible'}")
             continue
-        genre = discovery.infer_genre(policy_attrs, entry["name"])
-        declared_genre = (entry["attrs"].get("tvg-content") or "").strip()
-        if genre not in {"Movies", "Music"} or declared_genre.casefold() != genre.casefold():
-            errors.append(f"New International row must declare verified Movies/Music tvg-content: {entry['name']}")
+        if target == "Fashion TV":
+            if entry["group"].casefold() != "fashion tv":
+                errors.append(f"New Fashion TV identity must be placed in Fashion TV: {entry['name']}")
+        else:
+            genre = discovery.infer_genre(policy_attrs, entry["name"])
+            declared_genre = (entry["attrs"].get("tvg-content") or "").strip()
+            if genre not in {"Movies", "Music"} or declared_genre.casefold() != genre.casefold():
+                errors.append(f"New International row must declare verified Movies/Music tvg-content: {entry['name']}")
         if verified_country not in discovery.ISO_CODES:
             errors.append(f"New International row has unknown country evidence: {entry['name']}")
     ordering_ok = True
