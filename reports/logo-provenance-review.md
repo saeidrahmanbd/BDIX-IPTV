@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-26T14:43:44+00:00**
+Generated: **2026-12-27T07:13:00+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **1be043c2896605559c256a4ad35f45f4bb4fc6d2687678a8331fe70b5bd39a4f**
-- International-Playlist.m3u SHA-256: **f285f1e7d5a2dd6821bdcc4c16421251e352fa35cfd91199a99af3f4f4e74113**
+- IPTV-Playlist.m3u SHA-256: **348b942fc411c788b39555021f5e160873453c8b40e42fc6ff1c52e3108332c0**
+- International-Playlist.m3u SHA-256: **ad318263d336e85ffbefa9a304009d3400342f2d28ec8ead6e3457a510071673**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 78 | 0 | 1471 |
-| International-Playlist.m3u | 0 | 880 | 5 | 3344 |
+| IPTV-Playlist.m3u | 0 | 78 | 0 | 1470 |
+| International-Playlist.m3u | 0 | 882 | 5 | 3349 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4815**
+- Logos needing attribution review: **4819**
 - Unofficial fallback logos: **5**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4815 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4819 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ Showing up to 40 of 4815 items. The complete inventory, including all status rea
 | IPTV-Playlist.m3u | 7S Music | 7SMusic.in@SD | 7s-music.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 7S Music | 7SMusic.in@SD | 7s-music.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 7S Music | 7SMusic.in@SD | 7s-music.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
-| IPTV-Playlist.m3u | 7X Music (360p) | 7XMusic.in@SD | 7x-music-360p.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
+| IPTV-Playlist.m3u | 7X Music | 7XMusic.in@SD | 7x-music-360p.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 7X Punjabi | 7XPunjabi.in | 7x-punjabi.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 8XM | 8XM.pk@SD | 8xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
 | IPTV-Playlist.m3u | 8XM | 8XM.pk@SD | 8xm.png | No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof. |
@@ -119,9 +119,7 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | time-television.png | Time Television | timetelevision.bd |
 | vision.png | Vision (India) | Vision.in@SD |
 | vision.png | Vision 24 | vision.24.bd |
-| zee-action.png | Zee Action | ZeeAction.in |
-| zee-action.png | Zee Action (576p) | ZeeAction.in@SD |
-| zee-bangla.png | Zee Bangla, Zee Bangla HD, Zee Bangla HD (720p) | ZeeBangla.in@HD |
+| zee-bangla.png | Zee Bangla, Zee Bangla HD | ZeeBangla.in@HD |
 | zee-bangla.png | Zee Bangla | ZeeBangla.in@SD |
 
 ## Review policy

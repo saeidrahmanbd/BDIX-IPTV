@@ -208,8 +208,6 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/38.m3u8
 #EXTINF:-1 tvg-id="SRK.bd" channel-id="SRK.bd" tvg-language="ben" tvg-logo="logos/srk.png" tvg-country="BD" group-title="Bangladesh" tvg-name="SRK",SRK
 https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="TSports.bd" channel-id="TSports.bd" tvg-language="ben" tvg-logo="logos/t-sports.png" tvg-country="BD" group-title="Bangladesh" tvg-name="T Sports",T Sports
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8
 #EXTINF:-1 tvg-id="bd.tbn.24.usa.bd" channel-id="bd.tbn.24.usa.bd" tvg-language="ben" tvg-logo="logos/tbn-24.png" tvg-country="BD" group-title="Bangladesh" tvg-name="TBN 24 USA",TBN 24 USA
 http://cdn01.palki.tv/live/TBN24-M/index.m3u8
 #EXTINF:-1 tvg-id="TimeTelevision.us" channel-id="TimeTelevision.us" tvg-language="ben" tvg-logo="logos/time-television.png" tvg-country="US" group-title="Bangladesh" tvg-name="Time Television",Time Television
@@ -230,8 +228,6 @@ http://live.playmax.live/matribhumi/index.m3u8
 https://live.playmax.live/matribhumi/index.m3u8
 #EXTINF:-1 tvg-id="NagorikTV.bd" channel-id="NagorikTV.bd" tvg-language="ben" tvg-logo="logos/nagorik-tv-90b5d16aaf.png" tvg-country="BD" group-title="Bangladesh" tvg-name="Nagorik TV",Nagorik TV
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/48.m3u8
-#EXTINF:-1 tvg-id="TSports.bd" channel-id="TSports.bd" tvg-language="ben" tvg-logo="logos/t-sports.png" tvg-country="BD" group-title="Bangladesh" tvg-name="T Sports",T Sports
-http://27.124.71.27/T-Sports/index.m3u8
 #EXTINF:-1 tvg-id="AnandaTV.bd" channel-id="AnandaTV.bd" tvg-language="ben" tvg-logo="logos/ananda-tv.png" tvg-country="BD" group-title="Bangladesh" tvg-name="Ananda TV",Ananda TV
 http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="AnandaTV.bd" channel-id="AnandaTV.bd" tvg-language="ben" tvg-logo="logos/ananda-tv.png" tvg-country="BD" group-title="Bangladesh" tvg-name="Ananda TV",Ananda TV
@@ -386,8 +382,12 @@ https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
 #EXTINF:-1 tvg-id="SRK.bd" channel-id="SRK.bd" tvg-language="ben" tvg-logo="logos/srk.png" tvg-country="BD" group-title="Bangladesh" tvg-name="SRK",SRK
 https://srktv.net/srktvhls/cdnlive_srktv.m3u8
-#EXTINF:-1 tvg-id="TSports.bd" channel-id="TSports.bd" tvg-language="ben" tvg-logo="logos/t-sports.png" tvg-country="BD" group-title="Bangladesh" tvg-name="T Sports",T Sports
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8
+#EXTINF:-1 tvg-id="ThikanaTV.us" channel-id="ThikanaTV.us" tvg-language="ben" tvg-logo="logos/thikana.png" tvg-country="US" group-title="Bangladesh" tvg-name="Thikana TV",Thikana TV
+https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8
+#EXTINF:-1 tvg-id="ThikanaTV.us" channel-id="ThikanaTV.us" tvg-language="ben" tvg-logo="logos/thikana.png" tvg-country="US" group-title="Bangladesh" tvg-name="Thikana TV",Thikana TV
+https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
+#EXTINF:-1 tvg-id="ThikanaTV.us" channel-id="ThikanaTV.us" tvg-language="ben" tvg-logo="logos/thikana.png" tvg-country="US" group-title="Bangladesh" tvg-name="Thikana TV",Thikana TV
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/thikanatv.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="PlusMaisUm.br@HD" channel-id="PlusMaisUm.br@HD" tvg-language="por" tvg-logo="logos/plus-maisum-44a49d02ed438fcd1607.png" tvg-country="BR" tvg-content="Movies" group-title="Brazil" tvg-name="+MaisUm",+MaisUm
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="AdrenalinaPuraTV.us@Brazil" channel-id="AdrenalinaPuraTV.us@Brazil" tvg-language="und" tvg-logo="logos/adrenalina-pura-tv-brazil.png" tvg-country="BR" tvg-content="Movies" group-title="Brazil" tvg-name="Adrenalina Pura TV Brazil",Adrenalina Pura TV Brazil
@@ -784,7 +784,7 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8
 #EXTINF:-1 tvg-id="lawandcrime.us" channel-id="lawandcrime.us" tvg-language="eng" tvg-logo="logos/law-and-crime-f698aa08fe.png" tvg-country="US" group-title="Documentary & Wildlife" tvg-name="Law & Crime",Law & Crime
 http://fortv.cc:8080/live/yd6H5yb2kK/nrkVd2ex3X/328196.ts
-#EXTINF:-1 tvg-id="custom.lawcrime" channel-id="custom.lawcrime" tvg-language="eng;spa" tvg-logo="logos/law-and-crime-f698aa08fe.png" group-title="Documentary & Wildlife" tvg-name="Law & Crime",Law & Crime
+#EXTINF:-1 tvg-id="custom.lawcrime" channel-id="custom.lawcrime" tvg-language="eng;spa" tvg-logo="logos/law-and-crime-f698aa08fe.png" tvg-country="US" group-title="Documentary & Wildlife" tvg-name="Law & Crime",Law & Crime
 https://a-cdn.klowdtv.com/live3/law_720p/chunks.m3u8
 #EXTINF:-1 tvg-id="LifeStyle.us" channel-id="LifeStyle.us" tvg-language="eng" tvg-logo="logos/life-plus-style-259a601564e8bc147e54.png" tvg-country="US" group-title="Documentary & Wildlife" tvg-name="Life+Style",Life+Style
 https://d1si3n1st4nkgb.cloudfront.net/10502/89001001/hls/master.m3u8?ads.xumo_channelId=89001001&ads.xumo_streamId=89001001&ads.caid=Indigenius&ads.csid=samsungtvplus_in_lifeplusstyle_ssai&ads.sfid=&ads.afid=Indigenius&ads.xumo_platform=samsung&ads._fw_is_lat=%7BTARGETOPT%7D&ads._fw_us_privacy=1---&ads._fw_coppa=0&ads._fw_did=%7BPSID%7D&ads._fw_content_category=IAB1-7&ads._fw_content_genre=television&ads._fw_content_language=en&ads._fw_content_rating=tv-pg&ads._fw_deviceMake=samsung&ads._fw_gdpr=1&ads._fw_gdpr_consent=%7BTC_STRING%7D&ads._fw_h_x_country=IN&ads.appVersion=&ads.appName=%7BAPP_NAME%7D&ads.xumo_contentId=1101&ads.xumo_contentName=Indigenius&ads.xumo_providerId=1101&ads.xumo_providerName=Indigenius&ads.xumo_adsystem=mediatailor&ads.xumo_channelName=lifeplusstyle_in&ads.tpcl=MIDROLL&ads._fw_app_store_url=%7BAPP_DOMAIN%7D
@@ -2188,6 +2188,8 @@ http://103.151.60.162:2122/play/a01u/index.m3u8?hls
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/52.m3u8
 #EXTINF:-1 tvg-id="ZeeTV.in@SD" channel-id="ZeeTV.in@SD" tvg-language="hin" tvg-logo="logos/repaired-zee-tv-b659c984ad.png" tvg-country="IN" group-title="Indian Entertainment" tvg-name="Zee TV",Zee TV
 https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="NTV.in" tvg-name="NTV Malayalam" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ntv-malayalam.png" channel-id="NTV.in" tvg-country="IN" tvg-language="mal" group-title="Indian Entertainment",NTV Malayalam
+https://stream.logichost.in/NTV/live/chunklist_w1420234415.m3u8
 #EXTINF:-1 tvg-id="AllTimeMovies.in@SD" tvg-language="hin" channel-id="AllTimeMovies.in@SD" tvg-logo="logos/all-time-movies.png" tvg-country="IN" group-title="Indian Movies" tvg-name="All Time Movies",All Time Movies
 https://fta.ektv.in/live/54/54_0.m3u8
 #EXTINF:-1 tvg-id="AnmolCinema.in@SD" tvg-language="hin" channel-id="AnmolCinema.in@SD" tvg-logo="logos/anmol-cinema-514724e20ade5c771e1e.png" tvg-country="IN" group-title="Indian Movies" tvg-name="Anmol Cinema",Anmol Cinema
@@ -2780,7 +2782,7 @@ https://mumt04.tangotv.in/m18aqlK4B4UMUSIC/index.m3u8
 https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="BalleBalle.in@SD" channel-id="BalleBalle.in@SD" tvg-language="pan" tvg-logo="logos/balle-balle.png" tvg-country="IN" group-title="Indian Music" tvg-name="Balle Balle",Balle Balle
 https://fta.ektv.in/live/365/master.m3u8
-#EXTINF:-1 tvg-id="BalleBalle.in@HD" channel-id="BalleBalle.in@HD" tvg-logo="logos/balle-balle.png" tvg-country="IN" group-title="Indian Music" tvg-name="Balle Balle",Balle Balle
+#EXTINF:-1 tvg-id="BalleBalle.in@HD" channel-id="BalleBalle.in@HD" tvg-logo="logos/balle-balle.png" tvg-country="IN" tvg-language="hin" group-title="Indian Music" tvg-name="Balle Balle",Balle Balle
 https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="BalleBalle.in@SD" tvg-language="hin" channel-id="BalleBalle.in@SD" tvg-logo="logos/balle-balle.png" tvg-country="IN" group-title="Indian Music" tvg-name="Balle Balle",Balle Balle
 https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
@@ -3088,8 +3090,6 @@ https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8
 https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="ATV" channel-id="ATV" tvg-language="ita" tvg-logo="logos/atv.png" tvg-country="IT" group-title="International" tvg-name="Kiss Kiss Italia TV",Kiss Kiss Italia TV
 https://59253971be783.streamlock.net/KKTV01/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="KissTV.ro@SD" tvg-language="ron" channel-id="KissTV.ro@SD" tvg-logo="logos/kiss-tv-b367c9e71e.png" tvg-country="RO" tvg-content="Music" group-title="International" tvg-name="Kiss TV",Kiss TV
-https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
 #EXTINF:-1 tvg-id="KlapeiTambureTV.hr@SD" tvg-language="hrv" channel-id="KlapeiTambureTV.hr@SD" tvg-logo="logos/klape-i-tambure-tv-302ab07bf9.png" tvg-country="HR" tvg-content="Music" group-title="International" tvg-name="Klape i Tambure TV",Klape i Tambure TV
 https://stream.cmctv.hr:49998/kit/live.m3u8
 #EXTINF:-1 tvg-id="Klara.be@SD" tvg-language="nld" channel-id="Klara.be@SD" tvg-logo="logos/klara-7de9b52b13.png" tvg-country="BE" tvg-content="Music" group-title="International" tvg-name="Klara",Klara
@@ -3130,8 +3130,6 @@ https://hls.maahtv.live/hls/stream.m3u8
 https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-language="fra" tvg-id="MadrasFMTV.gp@SD" channel-id="MadrasFMTV.gp@SD" tvg-logo="logos/madras-fm-tv.png" tvg-country="GP" group-title="International" tvg-name="Madras FM TV",Madras FM TV
 https://edge12.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8
-#EXTINF:-1 tvg-id="MagicTV.ro@SD" tvg-language="und" channel-id="MagicTV.ro@SD" tvg-logo="logos/magic-tv-romania-b0daf58fd7.png" tvg-country="RO" tvg-content="Music" group-title="International" tvg-name="Magic TV",Magic TV
-https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
 #EXTINF:-1 tvg-id="Mas23TV.pa@SD" tvg-language="spa" channel-id="Mas23TV.pa@SD" tvg-logo="logos/mas23-tv-e8228c1913.png" tvg-country="PA" tvg-content="Music" group-title="International" tvg-name="Mas23 TV",Mas23 TV
 https://movil.ejeserver.com/live/mas23tv.m3u8
 #EXTINF:-1 tvg-id="custom.max-tv-az-music" channel-id="custom.max-tv-az-music" tvg-language="aze" tvg-logo="logos/max-tv-a516dc8e242f6bcb5f47.png" tvg-country="AZ" tvg-content="Music" group-title="International" tvg-name="MAX TV",MAX TV
@@ -4112,10 +4110,6 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
 #EXTINF:-1 tvg-id="custom.beinsports.qa" channel-id="custom.beinsports.qa" tvg-language="ara" tvg-logo="logos/bein-sports.png" tvg-country="QA" group-title="Qatar" tvg-name="beIN SPORTS",beIN SPORTS
 https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="custom.beinsports4" channel-id="custom.beinsports4" tvg-language="ara" tvg-logo="logos/bein-sports-4-int.png" tvg-country="QA" group-title="Qatar" tvg-name="BEIN SPORTS 4",BEIN SPORTS 4
-http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78381.ts
-#EXTINF:-1 tvg-id="custom.beinsports5" channel-id="custom.beinsports5" tvg-language="ara" tvg-logo="logos/bein-sports-5-int.png" tvg-country="QA" group-title="Qatar" tvg-name="BEIN SPORTS 5",BEIN SPORTS 5
-http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78382.ts
 #EXTINF:-1 tvg-id="AhlulbaytTV.uk" channel-id="AhlulbaytTV.uk" tvg-language="eng" tvg-logo="logos/international/ahlulbayttv.png" tvg-country="GB" group-title="Religious" tvg-name="Ahlulbayt TV",Ahlulbayt TV
 https://cd198.anystream.uk:8082/hls/abtv3ng/1_2/index.m3u8
 #EXTINF:-1 tvg-id="AlistiqamaTV.om" channel-id="AlistiqamaTV.om" tvg-language="ara" tvg-logo="logos/al-istiqama.png" tvg-country="OM" group-title="Religious" tvg-name="Al Istiqama",Al Istiqama
@@ -4260,6 +4254,10 @@ https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/tracks-v4a1/mono.m3u8
 https://vodzong.mjunoon.tv:8087/streamtest/SaudiQuran-142/playlist.m3u8
 #EXTINF:-1 tvg-id="QuranTV.iq" channel-id="QuranTV.iq" tvg-language="ara" tvg-logo="logos/quran-tv.png" tvg-country="IQ" group-title="Religious" tvg-name="Quran TV",Quran TV
 https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpublish/shqurantv_source/chunks.m3u8
+#EXTINF:-1 tvg-id="KissTV.ro@SD" tvg-language="ron" channel-id="KissTV.ro@SD" tvg-logo="logos/kiss-tv-b367c9e71e.png" tvg-country="RO" tvg-content="Music" group-title="Romania" tvg-name="Kiss TV",Kiss TV
+https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
+#EXTINF:-1 tvg-id="MagicTV.ro@SD" tvg-language="und" channel-id="MagicTV.ro@SD" tvg-logo="logos/magic-tv-romania-b0daf58fd7.png" tvg-country="RO" tvg-content="Music" group-title="Romania" tvg-name="Magic TV",Magic TV
+https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
 #EXTINF:-1 tvg-id="AtomicAcademyTV.ro@SD" tvg-language="ron" channel-id="AtomicAcademyTV.ro@SD" tvg-logo="logos/atomic-academy-tv-480p.png" tvg-country="RO" tvg-content="Music" group-title="Romania" tvg-name="Atomic Academy TV",Atomic Academy TV
 https://atomic.streamnet.ro/academia.m3u8
 #EXTINF:-1 tvg-id="BoomTV.ro@HD" tvg-language="und" channel-id="BoomTV.ro@HD" tvg-logo="logos/boom-tv-1080p-fdb4a495cb.png" tvg-country="RO" tvg-content="Music" group-title="Romania" tvg-name="Boom TV",Boom TV
@@ -4488,6 +4486,16 @@ https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/a
 https://cloud.tvomix.com/TVOMIX/index.m3u8
 #EXTINF:-1 tvg-id="XPTV1.es@SD" tvg-language="eng" channel-id="XPTV1.es@SD" tvg-logo="logos/xptv1-b2a3b31756.png" tvg-country="ES" tvg-content="Music" group-title="Spain" tvg-name="XPTV1",XPTV1
 https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
+#EXTINF:-1 tvg-id="TSports.bd" channel-id="TSports.bd" tvg-language="ben" tvg-logo="logos/t-sports.png" tvg-country="BD" group-title="Sports" tvg-name="T Sports",T Sports
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/10.m3u8
+#EXTINF:-1 tvg-id="TSports.bd" channel-id="TSports.bd" tvg-language="ben" tvg-logo="logos/t-sports.png" tvg-country="BD" group-title="Sports" tvg-name="T Sports",T Sports
+http://27.124.71.27/T-Sports/index.m3u8
+#EXTINF:-1 tvg-id="TSports.bd" channel-id="TSports.bd" tvg-language="ben" tvg-logo="logos/t-sports.png" tvg-country="BD" group-title="Sports" tvg-name="T Sports",T Sports
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8
+#EXTINF:-1 tvg-id="custom.beinsports4" channel-id="custom.beinsports4" tvg-language="ara" tvg-logo="logos/bein-sports-4-int.png" tvg-country="QA" group-title="Sports" tvg-name="BEIN SPORTS 4",BEIN SPORTS 4
+http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78381.ts
+#EXTINF:-1 tvg-id="custom.beinsports5" channel-id="custom.beinsports5" tvg-language="ara" tvg-logo="logos/bein-sports-5-int.png" tvg-country="QA" group-title="Sports" tvg-name="BEIN SPORTS 5",BEIN SPORTS 5
+http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78382.ts
 #EXTINF:-1 tvg-id="custom.2tvsport" channel-id="custom.2tvsport" tvg-language="kat" tvg-logo="logos/2tv-1080p.png" tvg-country="GE" group-title="Sports" tvg-name="2TV Sport",2TV Sport
 https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
 #EXTINF:-1 tvg-id="custom.30agolfkingdom" tvg-language="eng" channel-id="custom.30agolfkingdom" tvg-logo="logos/30a-golf-kingdom.png" tvg-country="US" group-title="Sports" tvg-name="30A Golf Kingdom",30A Golf Kingdom
@@ -5572,8 +5580,6 @@ https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5
 https://amg00600-amg00600c1-thecountrynetwork-us-5497.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheMovieChannel.us@East" channel-id="TheMovieChannel.us@East" tvg-language="eng" tvg-logo="logos/the-movie-channel-7b8a1438f00e8bde779b.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="The Movie Channel",The Movie Channel
 http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8
-#EXTINF:-1 tvg-id="ThikanaTV.us" channel-id="ThikanaTV.us" tvg-language="ben" tvg-logo="logos/thikana.png" tvg-country="US" group-title="United States" tvg-name="Thikana TV",Thikana TV
-https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.totalmusicdance" channel-id="custom.totalmusicdance" tvg-language="eng" tvg-logo="logos/totalmusic-dance-1080p-47a0a56822.png" tvg-country="US" tvg-content="Music" group-title="United States" tvg-name="Totalmusic Dance",Totalmusic Dance
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="TribecaChannel.us@SD" channel-id="TribecaChannel.us@SD" tvg-language="und" tvg-logo="logos/tribeca-channel-1080p-geo-blocked-db11cc4ccbf843942e8d.png" tvg-country="US" tvg-content="Movies" group-title="United States" tvg-name="Tribeca Channel [ ]",Tribeca Channel [ ]
@@ -7188,8 +7194,6 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9d
 http://149.62.177.107:9999/TF1_Series_Films/index.m3u8
 #EXTINF:-1 tvg-id="019de785-3b53-76ae-be98-097222da30c8" channel-id="019de785-3b53-76ae-be98-097222da30c8" tvg-language="hin" tvg-logo="logos/theq-72843bf660ba42245c28.png" tvg-country="IN" group-title="Review" tvg-name="TheQ",TheQ
 https://tvsen6.aynaott.com/3PjZZahm/index.m3u8
-#EXTINF:-1 tvg-id="ThikanaTV.us" channel-id="ThikanaTV.us" tvg-language="ben" tvg-logo="logos/thikana.png" tvg-country="US" group-title="Review" tvg-name="Thikana TV",Thikana TV
-https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
 #EXTINF:-1 tvg-id="Thrill.hk@SD" tvg-language="und" channel-id="Thrill.hk@SD" tvg-logo="logos/verified-thrill-540p-7464652cb0.png" tvg-country="HK" tvg-content="Movies" group-title="Review" tvg-name="Thrill",Thrill
 https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd
 #EXTINF:-1 tvg-id="TigoSports.py@SD" tvg-language="und" channel-id="TigoSports.py@SD" tvg-logo="logos/tigo-sports-paraguay-35a2af98a0.png" tvg-country="PY" group-title="Review" tvg-name="Tigo Sports (Paraguay)",Tigo Sports (Paraguay)
@@ -7460,8 +7464,6 @@ http://116.90.120.149:8000/play/a11q/index.m3u8
 https://acceso.radiosportstv.online:3022/stream/play.m3u8
 #EXTINF:-1 tvg-id="VivaLatino.ua@SD" tvg-language="ukr" channel-id="VivaLatino.ua@SD" tvg-logo="logos/verified-viva-latino-1080p-6de6ba7d8f.png" tvg-country="UA" tvg-content="Music" group-title="Review" tvg-name="¡Viva Latino!",¡Viva Latino!
 http://stream.mcquack.net/285/index.m3u8
-#EXTINF:-1 tvg-id="NTV.in" tvg-name="NTV Malayalam" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ntv-malayalam.png" channel-id="NTV.in" tvg-country="IN" tvg-language="mal" group-title="Review",NTV Malayalam
-https://stream.logichost.in/NTV/live/chunklist_w1420234415.m3u8
 #EXTINF:-1 tvg-id="AMCEurope.uk@Poland" channel-id="AMCEurope.uk@Poland" tvg-logo="logos/amc-europe-poland-6da084f825659b4e7d0e.png" tvg-country="PL" group-title="Backup" tvg-name="AMC Europe Poland",AMC Europe Poland
 http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
 #EXTINF:-1 tvg-id="AMCEurope.uk@Spain" channel-id="AMCEurope.uk@Spain" tvg-logo="logos/amc-europe-spain-6da084f825659b4e7d0e.png" tvg-country="ES" group-title="Backup" tvg-name="AMC Europe Spain",AMC Europe Spain
@@ -7658,8 +7660,6 @@ http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 #EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" channel-id="TCMMiddleEast.us@SD" tvg-logo="logos/tcm-middle-east-07f82920ace821835ec2.png" tvg-country="US" group-title="Backup" tvg-name="TCM Middle East",TCM Middle East
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
-#EXTINF:-1 tvg-id="ThikanaTV.us" channel-id="ThikanaTV.us" tvg-language="ben" tvg-logo="logos/thikana.png" tvg-country="US" group-title="Backup" tvg-name="Thikana TV",Thikana TV
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/thikanatv.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TraceBrazuca.fr@HD" tvg-language="und" channel-id="TraceBrazuca.fr@HD" tvg-logo="logos/verified-trace-brazuca-hd-9cefc38510.png" tvg-country="FR" group-title="Backup" tvg-name="Trace Brazuca",Trace Brazuca
 https://amg01131-tracetv-amg01131c4-stirr-us-4390.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TropicalMoonUrbanTV.pa@SD" channel-id="TropicalMoonUrbanTV.pa@SD" tvg-logo="logos/tropical-moon-urban-tv-bfad62c13e.png" tvg-country="PA" group-title="Backup" tvg-name="Tropical Moon Urban TV [ ]",Tropical Moon Urban TV [ ]
