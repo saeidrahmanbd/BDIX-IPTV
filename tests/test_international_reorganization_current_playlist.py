@@ -153,7 +153,7 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             Path(directory, "International-Playlist.m3u").write_text("\n".join(lines) + "\n", encoding="utf-8")
             baseline = Path(directory) / "baseline.m3u"
-            baseline.write_text("\\n".join(lines) + "\\n", encoding="utf-8")
+            baseline.write_text("\n".join(lines) + "\n", encoding="utf-8")
             result = subprocess.run(
                 [sys.executable, str(ROOT / "scripts" / "reorganize_international_playlist.py"), "--country-groups-only"],
                 cwd=directory, capture_output=True, text=True,
