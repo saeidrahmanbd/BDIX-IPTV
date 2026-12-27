@@ -5,48 +5,34 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-12-24 — `IPTV-Playlist.m3u`
+### 2026-12-27 — `IPTV-Playlist.m3u`
 
 - New channel identities: **0**
-- Channel identities removed: **7**
-- Stream URLs added / removed: **0 / 8**
+- Channel identities removed: **0**
+- Stream URLs added / removed: **0 / 1**
 - Backup URL updates: **0**
-- Logo reference changes: **12**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-Removed channel identities (up to 10):
-- Abzy Dhakad (480p)
-- Cine Jomjomat (1080p)
-- Filamchi Bhojpuri (1080p)
-- Mango Mobile TV (1080p)
-- Nijam TV KB
-- SRK TV ᴴᴰ
-- Zee Tamil HD (720p)
-
 <!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-26 — `International-Playlist.m3u`
+### 2026-12-27 — `International-Playlist.m3u`
 
-- New channel identities: **4**
-- Channel identities removed: **5**
-- Stream URLs added / removed: **7 / 7**
+- New channel identities: **2**
+- Channel identities removed: **2**
+- Stream URLs added / removed: **9 / 2**
 - Backup URL updates: **0**
-- Logo reference changes: **3809**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
-- Duplicate URL occurrences removed: **6**
+- Duplicate URL occurrences removed: **0**
 
 Added channel identities (up to 10):
-- EBC Movie
-- now Baogu Movies
-- Videoland Movie
-- Celestial Classic Movies
+- Balle Balle
+- SR MUSIC
 
 Removed channel identities (up to 10):
-- BBC World
-- HEi Now
-- Parvasi TV
-- Real Madrid TV
-- TIGO SPORTS
+- Eliminatorias CONCACAF
+- Farra Play
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
