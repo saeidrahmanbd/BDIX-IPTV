@@ -17,6 +17,20 @@ def entry(name, group, url, extra=""):
     return f'#EXTINF:-1 tvg-id="{name}.xx" tvg-name="{name}" {extra}group-title="{group}",{name}\n{url}\n'
 
 
+def run_reorganizer(command, *, cwd, env=None, **kwargs):
+    """Run the organizer against a separate immutable snapshot of the fixture."""
+    work = Path(cwd)
+    playlist = work / "International-Playlist.m3u"
+    baseline = work / "baseline.pre-run.m3u"
+    if not baseline.exists():
+        baseline.write_bytes(playlist.read_bytes())
+    child_env = dict(os.environ)
+    if env:
+        child_env.update(env)
+    child_env["INTERNATIONAL_RECONCILE_BASELINE"] = str(baseline)
+    return subprocess.run(command, cwd=cwd, env=child_env, **kwargs)
+
+
 class ProtectedGuardTests(unittest.TestCase):
     def run_guard(self, before, after, command_after=None):
         with tempfile.TemporaryDirectory() as tmp:
