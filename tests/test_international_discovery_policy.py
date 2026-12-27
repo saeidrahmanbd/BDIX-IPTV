@@ -714,6 +714,15 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertIn("India excludes", intl_validator.genre_group_policy_error({"tvg-country":"IN","tvg-id":"NDTV.in"}, "NDTV 24x7", "Indian Entertainment"))
         self.assertTrue(intl_validator.genre_group_policy_error({"tvg-country":"US"}, "World Music", "Fashion TV"))
         self.assertEqual(reorg.classify({"tvg-country":"US"}, "Fashion TV", "Fashion TV", "US")[0], "Fashion TV")
+        from unittest.mock import patch
+        with patch.object(reorg, "local_logo_path", return_value="logos/fashion-tv.png"):
+            self.assertEqual(
+                reorg.classify(
+                    {"tvg-country":"FR", "tvg-logo":"https://example.org/fashion.png"},
+                    "Fashion TV", "New Channels", "FR",
+                )[0],
+                "Fashion TV",
+            )
         self.assertEqual(discovery.discovery_eligibility({"tvg-country":"US","group-title":"Fashion"}, "Fashion TV")[0], "Fashion TV")
     def test_ineligible_international_discovery_candidates_are_rejected(self):
         attrs={"tvg-id":"Sports.us","tvg-country":"US","group-title":"International"}
