@@ -82,24 +82,18 @@ class DiscoveryRunValidationTests(unittest.TestCase):
         ]
         self.assertFalse(baseline_entries_preserved(before, current))
 
-    def test_fashion_tv_is_excluded_for_every_country(self):
+    def test_fashion_tv_is_permitted_for_every_verified_country(self):
         import discover_international_channels as discovery
 
-        target, reason, code = discovery.discovery_eligibility(
-            {"tvg-id": "fashiontv.ru", "tvg-country": "RU", "group-title": "Fashion"},
-            "FashionTV Russia",
-        )
-        self.assertIsNone(target)
-        self.assertTrue(reason)
-        self.assertEqual(code, "RU")
-
-        target, reason, code = discovery.discovery_eligibility(
-            {"tvg-id": "fashiontv.in", "tvg-country": "IN", "group-title": "Fashion"},
-            "FashionTV India",
-        )
-        self.assertIsNone(target)
-        self.assertTrue(reason)
-        self.assertEqual(code, "IN")
+        for country in ("RU", "IN", "FR"):
+            with self.subTest(country=country):
+                target, reason, code = discovery.discovery_eligibility(
+                    {"tvg-id": f"fashiontv.{country.lower()}", "tvg-country": country, "group-title": "Fashion"},
+                    "Fashion TV",
+                )
+                self.assertEqual(target, "Fashion TV")
+                self.assertIsNone(reason)
+                self.assertEqual(code, country)
 
     def test_international_group_layout_preserves_protected_backup_order_and_sorts_mutable_groups(self):
         from validate_discovery_run import international_group_layout_issues
