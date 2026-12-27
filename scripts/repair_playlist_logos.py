@@ -652,7 +652,7 @@ def strip_invalid_review_logo_reference(line, group_name, logo):
         return line, False
     if not str(logo or "").startswith("logos/") or is_valid_local_logo_reference(logo):
         return line, False
-    updated = re.sub(r'\\s+tvg-logo="[^"]*"', "", line, count=1)
+    updated = re.sub(r'\s+tvg-logo="[^"]*"', "", line, count=1)
     return updated, updated != line
 
 
