@@ -228,7 +228,7 @@ jobs:
           python scripts/reorganize_international_playlist.py
           # Full reorganization pauses while manual discovery queues exist.
           # Still reconcile the five-identity rule without editing those queues.
-          python scripts/reorganize_international_playlist.py --country-groups-only
+          INTERNATIONAL_RECONCILE_BASELINE=/tmp/International-Playlist.pre-health.m3u python scripts/reorganize_international_playlist.py --country-groups-only
           python scripts/enforce_playlist_attribution.py International-Playlist.m3u
           python scripts/validate_international_playlist.py --threshold-baseline /tmp/International-Playlist.pre-health.m3u
       - name: Reconcile recovery report with final policy groups and validate output
