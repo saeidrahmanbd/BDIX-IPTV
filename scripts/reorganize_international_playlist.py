@@ -921,7 +921,28 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST, baseline_text=None):
     return changes
 
 
+DISCOVERY_BASELINE_ENV = "INTERNATIONAL_DISCOVERY_BASELINE"
+DISCOVERY_INPUT_ENV = "INTERNATIONAL_DISCOVERY_INPUT"
+UNPROTECTED_REFUSAL = ("Full International reorganization requires an immutable pre-run baseline. " f"Set {RECONCILE_BASELINE_ENV}, or set both {DISCOVERY_BASELINE_ENV} and {DISCOVERY_INPUT_ENV}. No playlist was written.")
+
+
+def resolve_full_mode_protection():
+    reconcile_path = os.environ.get(RECONCILE_BASELINE_ENV, "").strip()
+    discovery_path = os.environ.get(DISCOVERY_BASELINE_ENV, "").strip()
+    input_path = os.environ.get(DISCOVERY_INPUT_ENV, "").strip()
+    if discovery_path:
+        if not input_path:
+            raise SystemExit(f"{DISCOVERY_BASELINE_ENV} is set without {DISCOVERY_INPUT_ENV}; no playlist was written.")
+        load_protection_baseline(discovery_path, DISCOVERY_BASELINE_ENV)
+        load_protection_baseline(input_path, DISCOVERY_INPUT_ENV, require_entries=False)
+    if reconcile_path:
+        load_protection_baseline(reconcile_path, RECONCILE_BASELINE_ENV)
+    if not reconcile_path and not discovery_path:
+        raise SystemExit(UNPROTECTED_REFUSAL)
+
+
 def main():
+    resolve_full_mode_protection()
     if not PLAYLIST.is_file():
         raise SystemExit("International-Playlist.m3u is missing; refusing to create it.")
     original = PLAYLIST.read_text(encoding="utf-8-sig")
