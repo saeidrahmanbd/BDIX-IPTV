@@ -11,6 +11,28 @@ import reorganize_international_playlist as reorg
 import validate_international_playlist as validator
 
 class CurrentInternationalReorganizationTests(unittest.TestCase):
+    def test_full_reorganization_refuses_missing_baseline_without_writing(self):
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / "International-Playlist.m3u"
+            target.write_text("#EXTM3U\\n#PLAYLIST-STUDIO-NAME:International\\n", encoding="utf-8")
+            before = target.read_bytes()
+            with patch.object(reorg, "PLAYLIST", target):
+                with patch.dict(os.environ, {}, clear=False):
+                    os.environ.pop(reorg.RECONCILE_BASELINE_ENV, None)
+                    os.environ.pop(reorg.DISCOVERY_BASELINE_ENV, None)
+                    os.environ.pop(reorg.DISCOVERY_INPUT_ENV, None)
+                    with self.assertRaisesRegex(SystemExit, "immutable pre-run baseline"):
+                        reorg.main()
+            self.assertEqual(target.read_bytes(), before)
+
+    def test_country_reconciliation_refuses_missing_baseline_without_writing(self):
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / "International-Playlist.m3u"
+            target.write_text("#EXTM3U\\n", encoding="utf-8")
+            before = target.read_bytes()
+            with self.assertRaisesRegex(SystemExit, "immutable International playlist baseline"):
+                reorg.reconcile_country_groups_only(target)
+            self.assertEqual(target.read_bytes(), before)
     def _published_international_baseline(self):
         # Existing duplicate URLs are legacy rows and must be compared with
         # the published baseline, not accidentally treated as newly introduced.
