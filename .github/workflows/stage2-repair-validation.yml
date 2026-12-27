@@ -2,6 +2,10 @@ name: Stage 2 isolated repair validation
 run-name: Stage 2 validation on ${{ github.ref_name }}
 
 on:
+  push:
+    branches: [stage2/repair-on-current-main]
+    paths:
+      - '.github/workflows/stage2-repair-validation.yml'
   workflow_dispatch:
 
 permissions:
