@@ -152,9 +152,12 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
         ])
         with tempfile.TemporaryDirectory() as directory:
             Path(directory, "International-Playlist.m3u").write_text("\n".join(lines) + "\n", encoding="utf-8")
+            baseline = Path(directory) / "baseline.m3u"
+            baseline.write_text("\\n".join(lines) + "\\n", encoding="utf-8")
             result = subprocess.run(
                 [sys.executable, str(ROOT / "scripts" / "reorganize_international_playlist.py"), "--country-groups-only"],
                 cwd=directory, capture_output=True, text=True,
+                env={**os.environ, "INTERNATIONAL_RECONCILE_BASELINE": str(baseline)},
             )
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
             self.assertIn('"rows_reassigned": 4', result.stdout)
@@ -193,7 +196,7 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
             target = Path(directory) / "International-Playlist.m3u"
             target.write_text("\n".join(lines) + "\n", encoding="utf-8")
             before = target.read_text(encoding="utf-8")
-            changed = reorg.reconcile_country_groups_only(target)
+            changed = reorg.reconcile_country_groups_only(target, baseline_text=before)
             after = target.read_text(encoding="utf-8")
             preamble, blocks = reorg.parse_playlist(after)
 
