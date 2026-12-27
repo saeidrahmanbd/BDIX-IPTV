@@ -238,11 +238,14 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             target = Path(directory) / "International-Playlist.m3u"
             target.write_bytes(original)
+            baseline = Path(directory) / "baseline.m3u"
+            baseline.write_bytes(original)
             previous_cwd = Path.cwd()
             try:
                 os.chdir(target.parent)
                 with patch.object(reorg, "PLAYLIST", target):
-                    reorg.main()
+                    with patch.dict(os.environ, {reorg.RECONCILE_BASELINE_ENV: str(baseline)}):
+                        reorg.main()
             finally:
                 os.chdir(previous_cwd)
             # Legacy discovery queues are migrated to Review without losing rows or URLs.
