@@ -294,6 +294,9 @@ jobs:
           # run LAST in the mutation block so their report matches the final bytes.
           # ------------------------------------------------------------------
           run_mutations() {
+            # Immutable snapshot must precede every playlist mutator.
+            cp International-Playlist.m3u /tmp/International-Playlist.maint-pre.m3u
+            chmod 0444 /tmp/International-Playlist.maint-pre.m3u
             python scripts/normalize_metadata.py
             # Credential-bearing routes stay in owner-selected groups; audit/risk reports flag them for manual review.
             # IPTV is owner-curated: never assign or change existing channel numbers.
@@ -310,7 +313,7 @@ jobs:
             python scripts/enforce_playlist_attribution.py IPTV-Playlist.m3u
             # Quarantine legacy International discovery queues without promoting or dropping rows.
             # The narrow mode preserves stream URLs and all EXTINF metadata, moving only group-title to Review.
-            python scripts/reorganize_international_playlist.py --country-groups-only
+            INTERNATIONAL_RECONCILE_BASELINE=/tmp/International-Playlist.maint-pre.m3u python scripts/reorganize_international_playlist.py --country-groups-only
             # Canonicalize EXTINF before report-coupled tools so their fingerprints
             # describe the final playlist bytes. This changes attribute order only.
             python scripts/maintenance_helpers.py canonicalize-extinf
