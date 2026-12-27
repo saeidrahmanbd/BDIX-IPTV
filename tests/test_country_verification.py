@@ -23,16 +23,27 @@ class CountryVerificationTests(unittest.TestCase):
         self.assertEqual((verdict.country, verdict.basis), ("PK", "id"))
         self.assertFalse(cv.verify_country({"tvg-id": "ARYMusic.pk"}, "ARY Music", feed_country="IN").ok)
 
-    def test_amar_bangla_legacy_provider_id_is_verified_as_indian(self):
+    def test_legacy_bangladesh_id_is_not_accepted_as_indian_amar_bangla(self):
         attrs = {
             "tvg-id": "amarbangla.bd",
             "channel-id": "amarbangla.bd",
             "tvg-country": "IN",
         }
-        verdict = cv.verify_country(attrs, "Amar Bangla Ind", feed_country="IN")
-        self.assertEqual((verdict.country, verdict.basis), ("IN", "curated-exact-id-override"))
-        self.assertFalse(cv.verify_country(attrs, "Different Channel", feed_country="IN").ok)
-        self.assertFalse(cv.verify_country(attrs, "Amar Bangla Ind", feed_country="BD").ok)
+        self.assertFalse(cv.verify_country(attrs, "Amar Bangla", feed_country="IN").ok)
+
+    def test_current_amar_bangla_channels_are_verified_as_indian(self):
+        for channel_id, name in (
+            ("AamarBangla.in", "Amar Bangla"),
+            ("AmarBanglaDigital.in", "Amar Bangla Digital"),
+        ):
+            attrs = {
+                "tvg-id": channel_id,
+                "channel-id": channel_id,
+                "tvg-country": "IN",
+                "tvg-language": "ben",
+            }
+            verdict = cv.verify_country(attrs, name, feed_country="IN")
+            self.assertEqual(verdict.country, "IN", name)
 
     def test_prime_tv_custom_id_is_verified_as_indian(self):
         a = {
@@ -53,6 +64,8 @@ class CountryVerificationTests(unittest.TestCase):
             "JTV Bangla": ("JTVBangla.in@SD", "IN", "Indian Bangla"),
             # Owner-confirmed Indian Bengali channel; retain in its permanent primary group.
             "Prime TV": ("custom.tentvprime", "IN", "Indian Bangla"),
+            "Amar Bangla": ("AamarBangla.in", "IN", "Indian Bangla"),
+            "Amar Bangla Digital": ("AmarBanglaDigital.in", "IN", "Indian Bangla"),
             "Jalsha Bangla BD": ("JalshaBanglaBD.bd", "BD", "Bangladesh"),  # Current maintained BD primary feed.
         }
         playlist_text = (root / "IPTV-Playlist.m3u").read_text(encoding="utf-8")
@@ -61,7 +74,9 @@ class CountryVerificationTests(unittest.TestCase):
             matches = []
             for line in (root / "IPTV-Playlist.m3u").read_text(encoding="utf-8").splitlines():
                 if line.startswith("#EXTINF:") and f'tvg-name="{channel}"' in line:
-                    matches.append(line)
+                    attrs = cv.attrs(line)
+                    if attrs.get("group-title") not in cv.NON_PRIMARY_GROUPS:
+                        matches.append(line)
             self.assertEqual(len(matches), 1, channel)
             self.assertIn(f'tvg-id="{channel_id}"', matches[0])
             self.assertIn(f'channel-id="{channel_id}"', matches[0])
@@ -74,7 +89,6 @@ class CountryVerificationTests(unittest.TestCase):
         feed_country_exceptions = {
             "GTCPunjabi.in@UK": "GB",
             "YRFMusic.in@Nepal": "NP",
-            "amarbangla.bd": "IN",
         }
         for playlist in ("IPTV-Playlist.m3u", "International-Playlist.m3u"):
             for line in (root / playlist).read_text(encoding="utf-8").splitlines():
