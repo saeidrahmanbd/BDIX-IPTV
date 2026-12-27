@@ -496,6 +496,10 @@ def classify(a, name, group, country, promote_backup=False):
             return "Review", None, None
         if target == "Adult":
             return "Adult", None, None
+        if target == "Fashion TV":
+            if local_logo_path(a.get("tvg-logo", "")) is None:
+                return "Review", None, None
+            return "Fashion TV", None, None
         genre = discovery.infer_genre(queue_attrs, name)
         kind = "movie" if genre == "Movies" else "music" if genre == "Music" else None
         if not kind or local_logo_path(a.get("tvg-logo", "")) is None:
