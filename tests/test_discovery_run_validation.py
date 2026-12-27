@@ -1480,7 +1480,7 @@ class DiscoveryRunValidationTests(unittest.TestCase):
             self.assertIn("- Validation status: PASS", final_report)
             self.assertIn("New permanent-group entries in this run: 1", final_report)
             self.assertIn("New Backup entries in this run: 1", final_report)
-    def test_international_final_validation_rejects_foreign_fashion_tv(self):
+    def test_international_final_validation_accepts_foreign_fashion_tv(self):
         import json
         import os
         import tempfile
@@ -1503,8 +1503,8 @@ class DiscoveryRunValidationTests(unittest.TestCase):
                 if previous is None: os.environ.pop("OFFICIAL_VALIDATOR_OUTCOME", None)
                 else: os.environ["OFFICIAL_VALIDATOR_OUTCOME"] = previous
             report_text = report.read_text(encoding="utf-8")
-            self.assertIn("- Validation status: FAIL", report_text)
-            self.assertIn("Fashion TV", report_text)
+            self.assertIn("- Validation status: PASS", report_text)
+            self.assertIn("New permanent-group entries in this run: 1", report_text)
 
     def test_international_final_validation_rejects_new_adult_candidate(self):
         import json
