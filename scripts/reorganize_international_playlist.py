@@ -856,7 +856,7 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST, baseline_text=None):
         if current.casefold() in {"review", "adult"}:
             continue
         if index in demoted and current.casefold() not in BACKUP_GROUPS:
-            block[0] = re.sub(r'(\\bgroup-title=")[^"]*(")', r'\\1Backup\\2', block[0], count=1)
+            block[0] = re.sub(r'(\\bgroup-title=")[^"]*(")', lambda match: match.group(1) + "Backup" + match.group(2), block[0], count=1)
             changes += 1
             continue
         master_target = master_targets.get(index)
