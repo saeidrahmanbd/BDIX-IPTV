@@ -225,7 +225,7 @@ jobs:
           # Re-evaluate the five-identity threshold after streams are retired or
           # Review rows are restored; keep eligible orphan Backup reconciliation
           # and country grouping in the same International-only automation path.
-          python scripts/reorganize_international_playlist.py
+          INTERNATIONAL_RECONCILE_BASELINE=/tmp/International-Playlist.pre-health.m3u python scripts/reorganize_international_playlist.py
           # Full reorganization pauses while manual discovery queues exist.
           # Still reconcile the five-identity rule without editing those queues.
           INTERNATIONAL_RECONCILE_BASELINE=/tmp/International-Playlist.pre-health.m3u python scripts/reorganize_international_playlist.py --country-groups-only
