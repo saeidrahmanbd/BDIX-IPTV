@@ -787,37 +787,20 @@ class EpgConfigTests(unittest.TestCase):
         self.assertNotIn("EPGPW_SOURCE_IDS", COV + GEN)
         self.assertNotIn("normalize_epgpw_source", COV + GEN)
 
-    def test_strict_unmapped_aliases_use_region_compatible_schedule_sources(self):
+    def test_inactive_master_review_identities_are_not_epg_alias_targets(self):
         aliases = epg_coverage.EPG_ALIASES
-        self.assertTrue(
-            epg_coverage.source_region_compatible(
-                "IN", aliases["Vision.in@SD"][0],
-                "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
-            )
-        )
-        self.assertTrue(
-            epg_coverage.source_region_compatible(
-                "US", aliases["custom.willowextra"][0],
-                "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
-            )
-        )
+        self.assertNotIn("Vision.in@SD", aliases)
+        self.assertNotIn("custom.willowextra", aliases)
         self.assertNotIn("custom.bbcworld", aliases)
-        self.assertFalse(
-            epg_coverage.source_region_compatible(
-                "GB", "BBC.World.News.id",
-                "https://epgshare01.online/epgshare01/epg_ripper_GB1.xml.gz",
-            )
-        )
         iptv = (ROOT / "IPTV-Playlist.m3u").read_text(encoding="utf-8-sig")
+        for channel_id in ("Vision.in@SD", "custom.willowextra"):
+            row = next(line for line in iptv.splitlines() if line.startswith("#EXTINF:") and f'tvg-id="{channel_id}"' in line)
+            self.assertIn('group-title="Review"', row)
+        # The International playlist can retain its independent active services;
+        # the EPG builder is intentionally scoped to active Master identities.
         international = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8-sig")
-        self.assertIn('tvg-id="Vision.in@SD"', iptv)
-        self.assertIn('tvg-id="custom.willowextra"', iptv)
-        # BBC World remains in the active master playlist, but is not mirrored
-        # into International and must not receive an unsupported custom EPG alias.
-        self.assertIn('tvg-id="custom.bbcworld"', iptv)
-        # International is a strict superset of eligible active master channels.
+        self.assertIn('tvg-id="Vision.in@SD"', international)
         self.assertIn('tvg-id="custom.willowextra"', international)
-        self.assertNotIn('tvg-id="custom.bbcworld"', international)
 
     def test_shared_source_cache_reuses_download_without_exposing_private_url(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -857,7 +840,8 @@ class EpgConfigTests(unittest.TestCase):
     def test_new_aliases(self):
         al = literal(COV, "EPG_ALIASES")
         self.assertEqual(al["ZBMusic.in@HD"], ["jtv3319"])
-        self.assertEqual(al["Vision.in@SD"], ["Channel.Vision.in", "jtv1762"])
+        self.assertNotIn("Vision.in@SD", al)
+        self.assertNotIn("custom.willowextra", al)
         self.assertNotIn("Hungama.in@SD", al)
         self.assertNotIn("TraceUrban.fr@InternationalHD", al)
         self.assertNotIn("ZBBhakti.in@HD", al)
