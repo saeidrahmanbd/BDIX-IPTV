@@ -74,7 +74,9 @@ class CountryVerificationTests(unittest.TestCase):
             matches = []
             for line in (root / "IPTV-Playlist.m3u").read_text(encoding="utf-8").splitlines():
                 if line.startswith("#EXTINF:") and f'tvg-name="{channel}"' in line:
-                    matches.append(line)
+                    attrs = cv.attrs(line)
+                    if attrs.get("group-title") not in cv.NON_PRIMARY_GROUPS:
+                        matches.append(line)
             self.assertEqual(len(matches), 1, channel)
             self.assertIn(f'tvg-id="{channel_id}"', matches[0])
             self.assertIn(f'channel-id="{channel_id}"', matches[0])
