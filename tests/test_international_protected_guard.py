@@ -286,7 +286,8 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             old_master = organizer.MASTER_PLAYLIST
             try:
                 organizer.MASTER_PLAYLIST = master_path
-                organizer.reconcile_country_groups_only(playlist_path)
+                baseline_text = playlist_path.read_text(encoding="utf-8-sig")
+                organizer.reconcile_country_groups_only(playlist_path, baseline_text=baseline_text)
             finally:
                 organizer.MASTER_PLAYLIST = old_master
             output = playlist_path.read_text(encoding="utf-8")
