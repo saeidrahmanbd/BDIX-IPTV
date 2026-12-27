@@ -360,6 +360,29 @@ class LogoRepairSourceTests(unittest.TestCase):
             )
         )
 
+    def test_invalid_relative_logo_is_removed_only_from_protected_review_queues(self):
+        line = (
+            '#EXTINF:-1 tvg-id="review.channel" tvg-name="Review Channel" '
+            'tvg-logo="logos/missing-review-logo.png" group-title="Review",Review Channel'
+        )
+        with patch.object(logo_repair, "is_valid_local_logo_reference", return_value=False):
+            updated, removed = logo_repair.strip_invalid_review_logo_reference(
+                line, "Review", "logos/missing-review-logo.png"
+            )
+        self.assertTrue(removed)
+        self.assertNotIn("tvg-logo=", updated)
+        self.assertIn('group-title="Review"', updated)
+        self.assertIn('tvg-id="review.channel"', updated)
+
+    def test_invalid_relative_logo_is_not_removed_from_primary_groups(self):
+        line = '#EXTINF:-1 tvg-id="primary.channel" tvg-name="Primary" tvg-logo="logos/missing.png" group-title="Sports",Primary'
+        with patch.object(logo_repair, "is_valid_local_logo_reference", return_value=False):
+            updated, removed = logo_repair.strip_invalid_review_logo_reference(
+                line, "Sports", "logos/missing.png"
+            )
+        self.assertFalse(removed)
+        self.assertEqual(updated, line)
+
     def test_existing_logo_replacement_preserves_noncanonical_attribute_order(self):
         line = (
             '#EXTINF:-1 group-title="International" tvg-language="eng" '
