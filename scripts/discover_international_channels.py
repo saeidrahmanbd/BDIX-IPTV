@@ -28,7 +28,7 @@ COUNTRY_THRESHOLD=5; MAX_NEW_CHANNELS=50; MAX_NEW_BACKUPS=50; MAX_NEW_PER_GROUP=
 INTERNATIONAL_DISCOVERY_POLICY_SUMMARY = (
  "New International discovery accepts only clearly identified Movies and Music channels from any verified country. "
  "First-time eligible identities enter permanent groups; verified alternate streams for represented identities enter Backup. "
- "News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. "
+ "Fashion channels are always permitted in International. News, Sports, Kids, Religious, Documentary/Wildlife, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. "
  "No automatic promotion occurs; existing permanent, Review and Backup rows remain unchanged."
 )
 FIXED_GROUPS=["Bangladesh","Indian Bangla","Indian Movies","Indian Music","Indian Entertainment","Pakistani"]
@@ -229,10 +229,13 @@ def discovery_eligibility(a,name,allow_legacy_group=False):
   if code not in ISO_CODES: return None,"country is unknown or ambiguous",code
   if is_adult_channel(a,name): return None,"Adult channels are outside the Movies/Music-only discovery policy",code
   text_blob=" ".join((name,a.get("tvg-name",""),a.get("tvg-id",""),a.get("channel-id",""),a.get("group-title",""),a.get("tvg-content","")))
-  if FASHION_RE.search(text_blob): return None,"Fashion TV is outside the Movies/Music-only discovery policy",code
   if NEWS_NAME_RE.search(text_blob) or NEWS_BRAND_RE.search(text_blob): return None,"News is outside the Movies/Music-only discovery policy",code
   if RELIGIOUS_RE.search(text_blob) or ISLAMIC_RE.search(text_blob) or KIDS_NAME_RE.search(text_blob) or SPORTS_NAME_RE.search(text_blob) or DOC_NAME_RE.search(text_blob):
    return None,"non-Movie/Music genre is outside the discovery policy",code
+  if FASHION_RE.search(text_blob):
+   if NEWS_NAME_RE.search(text_blob) or NEWS_BRAND_RE.search(text_blob) or SERIES_OUT_OF_SCOPE_RE.search(text_blob):
+    return None,"fashion candidate also has a prohibited News/TV-series identity",code
+   return "Fashion TV",None,code
   base,reason,_=policy(a,name,allow_legacy_group=allow_legacy_group)
   if reason and base is None: return None,reason,code
   genre=infer_genre(a,name)
