@@ -637,6 +637,25 @@ def render_updated_playlist(output_lines, original_text):
     return body + (newline * trailing_newlines)
 
 
+def strip_invalid_review_logo_reference(line, group_name, logo):
+    """Drop a broken repository-relative logo from a protected queue row.
+
+    Review/Backup entries may retain missing logo metadata for manual review,
+    but a broken relative path must not be published as if it were a usable
+    repository asset. Valid local logos are upgraded by the caller.
+    """
+    protected = {
+        "backup", "review", "not playing", "not playing...", "not playing…",
+        "new channels", "new backups", "new backup",
+    }
+    if str(group_name or "").strip().casefold() not in protected:
+        return line, False
+    if not str(logo or "").startswith("logos/") or is_valid_local_logo_reference(logo):
+        return line, False
+    updated = re.sub(r'\\s+tvg-logo="[^"]*"', "", line, count=1)
+    return updated, updated != line
+
+
 def clean_channel(value):
     value = str(value or "").strip()
     value = re.sub(r"\s*\[[^\]]*\]", " ", value)
@@ -1301,6 +1320,18 @@ def main():
             missing = not current
             broken = not is_valid_local_logo_reference(current)
             is_review_entry = group_name in {"backup", "review", "not playing", "not playing...", "not playing…", "new channels", "new backups", "new backup"}
+            if is_review_entry and current.startswith("logos/") and broken:
+                cleaned_line, removed = strip_invalid_review_logo_reference(line, group_name, current)
+                if removed:
+                    output.append(cleaned_line)
+                    changed += 1
+                    unresolved += 1
+                    report_rows.append((
+                        playlist, line_number, channel, basename, "",
+                        "protected review-queue cleanup", "", "",
+                        "Removed invalid relative logo reference; retained row for manual review",
+                    ))
+                    continue
             is_generated_fallback = basename.startswith("generated-fallback-")
             if args.fallback_only and (not is_generated_fallback or is_review_entry):
                 output.append(line)
