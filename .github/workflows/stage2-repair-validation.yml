@@ -1,0 +1,89 @@
+name: Stage 2 isolated repair validation
+run-name: Stage 2 validation on ${{ github.ref_name }}
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: stage2-isolated-validation-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout isolated repair branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Record source revision
+        run: |
+          mkdir -p stage2-validation
+          git rev-parse HEAD | tee stage2-validation/source-sha.txt
+          git status --short | tee stage2-validation/working-tree.txt
+
+      - name: Compile repository Python
+        run: python -m compileall -q scripts automation tests
+
+      - name: Run full regression suite
+        id: tests
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          python -m unittest discover -s tests 2>&1 | tee stage2-validation/unittest.log
+
+      - name: Validate International playlist
+        id: international
+        continue-on-error: true
+        run: python scripts/validate_international_playlist.py --metadata-only 2>&1 | tee stage2-validation/international-validator.log
+
+      - name: Validate country metadata
+        id: country
+        continue-on-error: true
+        run: python scripts/country_verification.py validate 2>&1 | tee stage2-validation/country-validator.log
+
+      - name: Validate International health output
+        id: health
+        continue-on-error: true
+        run: python scripts/validate_international_health_output.py 2>&1 | tee stage2-validation/health-validator.log
+
+      - name: Validate workflow references
+        id: workflow_refs
+        continue-on-error: true
+        run: python scripts/validate_workflow_references.py 2>&1 | tee stage2-validation/workflow-references.log
+
+      - name: Summarize validation
+        if: always()
+        run: |
+          {
+            echo '# Stage 2 isolated validation'
+            echo
+            echo '- Commit: '$(git rev-parse HEAD)
+            echo '- Full tests: ${{ steps.tests.outcome }}'
+            echo '- International playlist: ${{ steps.international.outcome }}'
+            echo '- Country metadata: ${{ steps.country.outcome }}'
+            echo '- Health output: ${{ steps.health.outcome }}'
+            echo '- Workflow references: ${{ steps.workflow_refs.outcome }}'
+            echo
+            echo 'This run is read-only and does not publish playlists, EPG, reports or website content.'
+          } > stage2-validation/summary.md
+
+      - name: Upload validation evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: stage2-validation-${{ github.run_number }}
+          path: stage2-validation/
+          if-no-files-found: error
+          retention-days: 30
