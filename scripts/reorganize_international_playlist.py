@@ -950,6 +950,9 @@ def main():
     # For health/manual reorganization, compare against the exact current input.
     # Discovery supplies an earlier immutable snapshot below and overrides this.
     baseline_url_counts = playlist_url_counts(original)
+    protection_path = os.environ.get(RECONCILE_BASELINE_ENV, "").strip() or os.environ.get(DISCOVERY_BASELINE_ENV, "").strip()
+    protection_text = load_protection_baseline(protection_path, RECONCILE_BASELINE_ENV if os.environ.get(RECONCILE_BASELINE_ENV) else DISCOVERY_BASELINE_ENV)
+    reconcile_primary_keys = existing_primary_stream_keys(protection_text)
     # Migrate legacy discovery queues under the normal eligibility and identity safeguards.
     staged, removed, preserved = [], Counter(), Counter()
     names_normalized = malformed_options = invalid_logos = 0
@@ -1031,6 +1034,7 @@ def main():
             "was_backup": source_group.casefold() in BACKUP_GROUPS or is_protected,
             "was_review": group.casefold() == "review" and not a.get("x-original-group"),
             "was_protected": is_protected,
+            "existing_primary": stream_url_key(url) in reconcile_primary_keys,
             "identity": (a.get("tvg-id") or a.get("channel-id") or channel_key(name)).strip().casefold(),
         })
 
@@ -1191,8 +1195,12 @@ def main():
     identity_primary = {}
     for row in primary:
         identity_primary.setdefault((row["country"], row["key"]), row)
-    output, seen_urls, seen_channels = [], set(), set()
+    output, seen_urls = [], set()
     seen_primary_ids = {}
+    existing_primary_rows = [row for row in primary if row.get("existing_primary")]
+    seen_channels = {(row["country"], row["key"]) for row in existing_primary_rows}
+    for row in existing_primary_rows:
+        register_primary_id(seen_primary_ids, row)
 
     def emit(row, group, as_backup=False):
         url_key = stream_url_key(row["url"])
@@ -1204,6 +1212,9 @@ def main():
         if group in {"Adult", "Review"}:
             # Quarantined rows never become Backup merely because two uncertain
             # candidates share a name or tvg-id; Backup requires a real primary.
+            target = group
+        elif row.get("existing_primary") and not as_backup:
+            # A committed primary is immutable during routine reconciliation.
             target = group
         elif not as_backup:
             if ident in seen_channels:
