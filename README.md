@@ -175,7 +175,7 @@ A curated visual selection from the Master Playlist's principal groups. Featured
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/universal-cinema-414d1fc054.png" alt="Universal Cinema channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amc-triller.png" alt="AMC Thrillers channel logo" width="104"></td>
 <td align="center" valign="middle" width="16.66%"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/action-hollywood-movies.png" alt="Action Hollywood Movies channel logo" width="104"></td>
-<td align="center" valign="middle" width="16.66%"><strong>+150</strong><br>more channels</td>
+<td align="center" valign="middle" width="16.66%"><strong>+151</strong><br>more channels</td>
 </tr></table>
 </div>
 
