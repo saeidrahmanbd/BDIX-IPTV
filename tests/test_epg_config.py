@@ -796,11 +796,10 @@ class EpgConfigTests(unittest.TestCase):
         for channel_id in ("Vision.in@SD", "custom.willowextra"):
             row = next(line for line in iptv.splitlines() if line.startswith("#EXTINF:") and f'tvg-id="{channel_id}"' in line)
             self.assertIn('group-title="Review"', row)
-        # The International playlist can retain its independent active services;
-        # the EPG builder is intentionally scoped to active Master identities.
-        international = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8-sig")
-        self.assertIn('tvg-id="Vision.in@SD"', international)
-        self.assertIn('tvg-id="custom.willowextra"', international)
+        # The International playlist may independently retain or retire these
+        # services: its health automation removes timed-out rows, so presence
+        # there is live state, not policy. The EPG builder is scoped to active
+        # Master identities, which the alias assertions above enforce.
 
     def test_shared_source_cache_reuses_download_without_exposing_private_url(self):
         with tempfile.TemporaryDirectory() as tmp:
