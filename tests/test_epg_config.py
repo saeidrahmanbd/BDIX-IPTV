@@ -915,7 +915,8 @@ class EpgConfigTests(unittest.TestCase):
         ):
             self.assertNotIn(redundant_source, workflow)
         self.assertIn("needs.daily_guard.outputs.should_run == 'true'", workflow)
-        self.assertIn("github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success'", workflow)
+        self.assertIn("needs.verify_upstream.outputs.verified == 'true'", workflow)
+        self.assertIn("  verify_upstream:", workflow)
         self.assertIn("!startsWith(github.event.head_commit.message, '[master-audit]')", workflow)
         self.assertIn("!startsWith(github.event.head_commit.message, 'Run IPTV playlist maintenance')", workflow)
         self.assertIn("push:", workflow)

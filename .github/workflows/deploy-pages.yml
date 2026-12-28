@@ -25,8 +25,44 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  verify_upstream:
+    if: ${{ github.event_name == 'workflow_run' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      verified: ${{ steps.contract.outputs.verified }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          sparse-checkout: scripts/verify_workflow_run.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Verify the actual EPG publication completed
+        id: contract
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          UPSTREAM_WORKFLOW: ${{ github.event.workflow_run.name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "$UPSTREAM_WORKFLOW" in
+            "Refresh IPTV EPG")
+              python scripts/verify_workflow_run.py --job refresh --step "Regenerate, validate and publish XMLTV"
+              ;;
+            *)
+              echo "verified=false" >> "$GITHUB_OUTPUT"
+              echo "::notice::No Pages publication contract is defined for $UPSTREAM_WORKFLOW"
+              ;;
+          esac
   build:
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'push' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main') }}
+    needs: verify_upstream
+    if: ${{ always() && (github.event_name == 'workflow_dispatch' || github.event_name == 'push' || (needs.verify_upstream.outputs.verified == 'true' && github.event.workflow_run.head_branch == 'main')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -118,7 +154,6 @@ jobs:
 
 
   deploy:
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'push' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main') }}
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 15
