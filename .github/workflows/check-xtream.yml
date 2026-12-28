@@ -13,8 +13,9 @@ on:
     paths:
       - ".github/workflows/check-xtream.yml"
       - "xtream-main/**"
+      - "IPTV-Playlist.m3u"
   schedule:
-    - cron: "31 0 * * *" # 06:31 Asia/Dhaka (UTC+6); playlist/deploy changes also trigger checks
+    - cron: "31 0 * * *" # 06:31 Asia/Dhaka (UTC+6); playlist changes also trigger checks
   workflow_dispatch:
     inputs:
       watchdog_recovery:
@@ -33,6 +34,29 @@ permissions:
   contents: read
 
 jobs:
+  verify_upstream:
+    if: ${{ github.event_name == 'workflow_run' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      verified: ${{ steps.contract.outputs.verified }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          sparse-checkout: scripts/verify_workflow_run.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Verify actual Xtream deployment and live API check
+        id: contract
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/verify_workflow_run.py --job deploy-main --step "Verify main IPTV Xtream login"
   daily_guard:
     runs-on: ubuntu-latest
     outputs:
@@ -50,9 +74,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/xtream_check_guard.py
   check:
-    needs: daily_guard
+    needs: [daily_guard, verify_upstream]
     # Scheduled and manual checks always run; chained runs only after a successful upstream run.
-    if: ${{ needs.daily_guard.outputs.should_run == 'true' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success') }}
+    if: ${{ always() && needs.daily_guard.outputs.should_run == 'true' && (github.event_name != 'workflow_run' || needs.verify_upstream.outputs.verified == 'true') }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
