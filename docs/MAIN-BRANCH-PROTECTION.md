@@ -16,7 +16,7 @@ Rulesets:
 - Require a pull request before merging.
 - Require the following GitHub Actions job checks:
   - `python-tests` — Test Suite.
-  - `validate` — Stage 2 validation.
+  - `stage2-validation` — Stage 2 isolated repair validation.
   - `regression` — Playlist Policy Regression Tests.
   - `legacy-regression` — Automation V2 Legacy Regression Audit.
 - Require branches to be up to date before merging.
