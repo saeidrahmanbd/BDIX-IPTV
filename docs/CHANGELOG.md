@@ -5,26 +5,47 @@
 Playlist updates across `IPTV-Playlist.m3u` and `International-Playlist.m3u` are recorded here automatically.
 
 <!-- playlist-changelog:IPTV-Playlist.m3u -->
-### 2026-12-27 — `IPTV-Playlist.m3u`
+### 2026-12-28 — `IPTV-Playlist.m3u`
 
-- New channel identities: **0**
+- New channel identities: **9**
 - Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 1**
+- Stream URLs added / removed: **13 / 0**
 - Backup URL updates: **0**
 - Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
 
-<!-- playlist-changelog:International-Playlist.m3u -->
-### 2026-12-27 — `International-Playlist.m3u`
+Added channel identities (up to 10):
+- Steelbird Music ᴴᴰ
+- Balle Balle HD (1080p)
+- Enterr 10 Bangla
+- ETV Beats
+- ETV Plus
+- ETV Telugu
+- Khushboo Bangla
+- Pasand TV
+- Spondon
 
-- New channel identities: **0**
-- Channel identities removed: **0**
-- Stream URLs added / removed: **0 / 0**
+<!-- playlist-changelog:International-Playlist.m3u -->
+### 2026-12-28 — `International-Playlist.m3u`
+
+- New channel identities: **1**
+- Channel identities removed: **5**
+- Stream URLs added / removed: **2 / 7**
 - Backup URL updates: **0**
-- Logo reference changes: **3**
+- Logo reference changes: **0**
 - Replaced channel identities: **0**
 - Duplicate URL occurrences removed: **0**
+
+Added channel identities (up to 10):
+- Zee Bollywood
+
+Removed channel identities (up to 10):
+- MNTV Music
+- Zainabia Channel
+- Willow Extra
+- City TV (Bulgaria)
+- NAN TV
 
 ## [5.1] — Playlist Studio (2026-11-11)
 
