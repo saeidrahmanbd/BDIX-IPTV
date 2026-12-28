@@ -4,6 +4,38 @@ Automatic corrections require four repeated title/duration matches, >=75% agreem
 
 ## Detected corrections
 
+
+### Large source-offset proposals — manual review only
+
+- **DD Bangla** (DDBangla.in@SD): source ID DD.Bangla.in has a proposed -24-hour displacement from 4/4 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+
+### Large source-offset proposals — manual review only
+
+- **DD Bihar** (DDBihar.in@SD): source ID DD.BIHAR.in has a proposed -24-hour displacement from 4/5 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+
+### Large source-offset proposals — manual review only
+
+- **DD Tamil** (DDTamil.in@SD): source ID DD.TAMIL.in has a proposed -24-hour displacement from 4/4 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+
+### Large source-offset proposals — manual review only
+
+- **DD Yadagiri** (DDYadagiri.in@SD): source ID DD.YADAGIRI.in has a proposed -24-hour displacement from 5/5 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+
+### Large source-offset proposals — manual review only
+
+- **Mazhavil Manorama** (MazhavilManorama.in@SD): source ID MAZHAVIL.MANORAMA.in has a proposed -24-hour displacement from 4/4 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+
+### Large source-offset proposals — manual review only
+
+- **Star Utsav** (StarUtsav.in@SD): source ID STAR.UTSAV.in has a proposed -24-hour displacement from 4/4 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+
+### Large source-offset proposals — manual review only
+
+- **Vasanth TV** (VasanthTV.in@SD): source ID VASANTH.TV.in has a proposed -24-hour displacement from 5/5 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+
+### Large source-offset proposals — manual review only
+
+- **Vissa TV** (VissaTV.in@SD): source ID VISSA.TV.in has a proposed -24-hour displacement from 6/6 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
 - No source offsets met the strict automatic-correction threshold.
 
 Detected source-ID corrections: **0**
