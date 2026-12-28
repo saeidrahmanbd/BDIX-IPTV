@@ -296,7 +296,7 @@ class EpgConfigTests(unittest.TestCase):
             [call.args[0].full_url for call in urlopen.call_args_list],
             [
                 "https://rtvbd.tv/schedule.php",
-                "https://rtvonline.com/index.php/feed/atom/social-media",
+                "https://rtvonline.com/entertainment/rtv",
                 "https://rtvonline.com/entertainment/rtv/413846",
             ],
         )
@@ -334,7 +334,7 @@ class EpgConfigTests(unittest.TestCase):
             [call.args[0].full_url for call in urlopen.call_args_list],
             [
                 "https://rtvbd.tv/schedule.php",
-                "https://rtvonline.com/index.php/feed/atom/social-media",
+                "https://rtvonline.com/entertainment/rtv",
                 "https://rtvonline.com/entertainment/rtv/413846",
             ],
         )
