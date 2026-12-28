@@ -83,6 +83,8 @@ class WorkflowRunContractTests(unittest.TestCase):
                 for workflow_name, command in expected:
                     self.assertIn(workflow_name, source)
                     self.assertIn(command, source)
+        pages = (root / ".github" / "workflows" / "deploy-pages.yml").read_text(encoding="utf-8")
+        self.assertIn("if: ${{ always() && needs.build.result == 'success' }}", pages)
 
     @patch("scripts.verify_workflow_run.load_jobs")
     def test_accepts_completed_work(self, load_jobs):
