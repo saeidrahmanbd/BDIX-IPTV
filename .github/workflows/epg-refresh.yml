@@ -56,6 +56,53 @@ permissions:
   contents: write
 
 jobs:
+  verify_upstream:
+    if: ${{ github.event_name == 'workflow_run' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      verified: ${{ steps.contract.outputs.verified }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          sparse-checkout: scripts/verify_workflow_run.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - name: Verify the actual upstream writer or probe completed
+        id: contract
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          UPSTREAM_WORKFLOW: ${{ github.event.workflow_run.name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "$UPSTREAM_WORKFLOW" in
+            "IPTV Playlist Update")
+              python scripts/verify_workflow_run.py --job maintain --step "Run maintenance"
+              ;;
+            "IPTV New Channel Discovery")
+              python scripts/verify_workflow_run.py --job discover --step "Commit discovery queue additions only"
+              ;;
+            "International Channel Discovery")
+              python scripts/verify_workflow_run.py --job discover --step "Commit discovery changes"
+              ;;
+            "International Stream Health")
+              python scripts/verify_workflow_run.py --job check --step "Probe all International streams" --step "Commit health results"
+              ;;
+            "Refresh IPTV EPG")
+              python scripts/verify_workflow_run.py --job refresh --step "Regenerate, validate and publish XMLTV"
+              ;;
+            *)
+              echo "verified=false" >> "$GITHUB_OUTPUT"
+              echo "::notice::No publication contract is defined for $UPSTREAM_WORKFLOW"
+              ;;
+          esac
   daily_guard:
     runs-on: ubuntu-latest
     permissions:
@@ -76,10 +123,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/discovery_schedule_guard.py guard epg-refresh.yml
   refresh:
-    needs: daily_guard
+    needs: [daily_guard, verify_upstream]
     # The scheduled run follows the daily discovery job; manual dispatch is
     # available for an owner-requested immediate refresh.
-    if: ${{ always() && ((github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success') || (github.event_name == 'push' && !startsWith(github.event.head_commit.message, '[master-audit]') && !startsWith(github.event.head_commit.message, 'Run IPTV playlist maintenance') && !startsWith(github.event.head_commit.message, 'Synchronize IPTV generated reports')) || (github.event_name != 'push' && github.event_name != 'workflow_run' && needs.daily_guard.outputs.should_run == 'true')) }}
+    if: ${{ always() && ((github.event_name == 'workflow_run' && needs.verify_upstream.outputs.verified == 'true') || (github.event_name == 'push' && !startsWith(github.event.head_commit.message, '[master-audit]') && !startsWith(github.event.head_commit.message, 'Run IPTV playlist maintenance') && !startsWith(github.event.head_commit.message, 'Synchronize IPTV generated reports')) || (github.event_name != 'push' && github.event_name != 'workflow_run' && needs.daily_guard.outputs.should_run == 'true')) }}
     # EPG generation only writes XMLTV and derived reports, never either M3U.
     # The publish loop rebases and revalidates the primary playlist fingerprint before push;
     # if a playlist changed during generation, it refuses the stale candidate.
