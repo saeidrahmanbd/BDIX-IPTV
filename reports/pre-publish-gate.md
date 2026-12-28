@@ -1,15 +1,15 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-27T07:11:40+00:00**
-Source playlist SHA-256: **348b942fc411c788b39555021f5e160873453c8b40e42fc6ff1c52e3108332c0**
+Generated: **2026-12-28T00:17:40+00:00**
+Source playlist SHA-256: **ad721b8f5b2c142901f62df7f1d929ae89e69470e93dbd991b592a2348a31c66**
 
 Status: **PASS**
 
-- Current entries: **1548**
+- Current entries: **1561**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
-- Primary streams quarantined: **2**
+- Primary streams quarantined: **1**
 - Review entries reclassified: **0**
 - Review entries promoted: **0**
 - Review entries deleted: **0**
@@ -21,28 +21,28 @@ Status: **PASS**
 - Pre-existing duplicate primary channel numbers preserved unchanged: **0**
 - Permanently banned channel entries across all IPTV groups: **0**
 - Primary entries missing channel numbers: **0**
-- Primary channel-number sequence issues (non-blocking; existing row order is protected): **44**
+- Primary channel-number sequence issues (non-blocking; existing row order is protected): **45**
 - Numbered review entries: **0**
 - Same-ID metadata name conflicts: **0**
-- Orphan Backup entries: **1**
+- Orphan Backup entries: **0**
 - Active rows with incomplete required metadata: **0**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **0**
-- Raw resolution/geoblock name tags: **9**
+- Entries missing tvg-language: **13**
+- Raw resolution/geoblock name tags: **1**
 - Missing logos in active groups: **0**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **12**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
-- Entries removed this run: **0**
-- Entries modified this run: **5**
+- Entries removed this run: **12**
+- Entries modified this run: **2**
 
 ## Protected-queue policy
 New Channels and New Backups are discovery queues. Backup and Review remain protected, and Review entries are retained for future rechecks. No automatic migration, promotion, regrouping or renumbering of existing rows is authorized; existing row order, group assignments, channel numbers and stream URLs are protected. Review, New Channels and New Backups are excluded from Xtream.
 
 ## Channel-Number Sequence Review
-Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **44**.
+Existing playlist row order is preserved; numbering sequence discrepancies are reported for review and do not trigger automatic reordering. Issues found: **45**.
 
 ## Blocking Reasons
 No hard safety blockers detected.
@@ -57,14 +57,25 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- orphan Backup entries awaiting owner review: 1
-- raw resolution/geoblock tags in channel names: 9
+- entries missing tvg-language: 13
+- raw resolution/geoblock tags in channel names: 1
 
 ## Review-queue logo gaps
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-None.
+- **Steelbird Music ᴴᴰ**
+- **B4U Bhojpuri**
+- **Balle Balle HD (1080p)**
+- **DD Mizoram**
+- **Enterr 10 Bangla**
+- **ETV Beats**
+- **ETV Plus**
+- **ETV Telugu**
+- **Khushboo Bangla**
+- **Mahaa Max**
+- **Pasand TV**
+- **Spondon**
 
 ## Metadata conflicts
 
@@ -72,15 +83,7 @@ None.
 
 ## Raw name tags
 
-- **9X Jhakaas (1080p)** — Review
-- **9X Tashan (1080p)** — Review
-- **Abzy Movies (480p)** — Review
-- **Bhojpuri Cinema (576p)** — Review
-- **Epic TV Digital (1080p)** — Review
-- **Isai Aruvi (576p)** — Review
-- **Madani Channel Bangla (1080p)** — Review
-- **Star Movies HD (1080p)** — Review
-- **Zee Telugu HD (576p)** — Review
+- **Balle Balle HD (1080p)** — New Backups
 
 ## Queue validation
 

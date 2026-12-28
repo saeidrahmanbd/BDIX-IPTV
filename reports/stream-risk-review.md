@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-27T07:12:53+00:00**
-IPTV-Playlist.m3u SHA-256: **348b942fc411c788b39555021f5e160873453c8b40e42fc6ff1c52e3108332c0**
+Generated: **2026-12-28T00:18:31+00:00**
+IPTV-Playlist.m3u SHA-256: **ad721b8f5b2c142901f62df7f1d929ae89e69470e93dbd991b592a2348a31c66**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -22,113 +22,114 @@ Generated from the current playlist and latest available stream-health report. C
 
 | Metric | Count |
 |---|---:|
-| Streams tested | 1548 |
-| Reachable | 1348 |
-| Failed this check | 200 |
-| Persistent failures (3+ consecutive) | 100 |
+| Streams tested | 1561 |
+| Reachable | 1371 |
+| Failed this check | 190 |
+| Persistent failures (3+ consecutive) | 101 |
 
 ### Persistent failures
 
-- **8XM** — Review — consecutive failed days: **28** — HTTP 404
-- **A Sports** — Review — consecutive failed days: **10** — HTTP 404
-- **A Sports** — Review — consecutive failed days: **19** — HTTP 404
-- **ATN Bangla** — Review — consecutive failed days: **19** — HTTP 404
-- **ATN Bangla** — Review — consecutive failed days: **19** — HTTP 404
-- **ATN Music** — Review — consecutive failed days: **28** — HTTP 404
-- **ATN News** — Review — consecutive failed days: **19** — HTTP 404
-- **Ananda TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Ananda TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Ananda TV** — Review — consecutive failed days: **10** — HTTP 404
-- **Animal Planet** — Review — consecutive failed days: **4** — HTTP 404
-- **Asian TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Asian TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Asian TV** — Review — consecutive failed days: **10** — HTTP 404
-- **BBC World** — Review — consecutive failed days: **12** — HTTP 404
-- **Bangla TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Bangla TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Bangla Vision** — Review — consecutive failed days: **19** — HTTP 404
-- **Bangla Vision** — Review — consecutive failed days: **19** — HTTP 404
-- **Bijoy TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Bijoy TV** — Review — consecutive failed days: **10** — HTTP 404
-- **Boishakhi TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Boishakhi TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Bollywood** — Review — consecutive failed days: **27** — HTTP 404
-- **CCV** — Review — consecutive failed days: **20** — HTTP 404
-- **CNN** — Review — consecutive failed days: **19** — HTTP 404
-- **Channel 24** — Review — consecutive failed days: **19** — HTTP 404
-- **Channel I** — Review — consecutive failed days: **10** — HTTP 404
-- **Channel I** — Review — consecutive failed days: **19** — HTTP 404
-- **DBC News** — Review — consecutive failed days: **19** — HTTP 404
-- **DBC News** — Review — consecutive failed days: **10** — HTTP 404
-- **Desh TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Discovery** — Review — consecutive failed days: **12** — HTTP 404
-- **Discovery Family** — Review — consecutive failed days: **10** — HTTP 404
-- **Duronto TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Duronto TV** — Review — consecutive failed days: **31** — HTTP 404
-- **Ekattor TV** — Review — consecutive failed days: **10** — HTTP 404
-- **Ekattor TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Ekhon TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Ekushey TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Ekushey TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Global TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Green Entertainment** — Review — consecutive failed days: **10** — HTTP 404
-- **Green TV** — Review — consecutive failed days: **26** — HTTP 404
-- **HBO 2** — Review — consecutive failed days: **12** — HTTP 404
-- **Hindi Hits** — Review — consecutive failed days: **28** — HTTP 404
-- **Hum TV** — Review — consecutive failed days: **10** — HTTP 404
-- **Independent TV** — Review — consecutive failed days: **18** — HTTP 404
-- **Iqra Bangla** — Review — consecutive failed days: **12** — HTTP 404
-- **Jalsha Movies** — Review — consecutive failed days: **17** — HTTP 404
-- **Jalsha Movies** — Review — consecutive failed days: **17** — HTTP 404
-- **Jalsha Movies** — Review — consecutive failed days: **17** — HTTP 404
-- **Jamuna TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Jamuna TV** — Review — consecutive failed days: **10** — HTTP 404
-- **Kalika TV** — Review — consecutive failed days: **23** — HTTP 404
-- **Maasranga TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Maasranga TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Marquee Sports Network** — Review — consecutive failed days: **19** — HTTP 404
-- **Mix Hollywood** — Review — consecutive failed days: **20** — HTTP 404
-- **Mohona TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Mohona TV** — Review — consecutive failed days: **19** — HTTP 404
-- **My TV** — Review — consecutive failed days: **19** — HTTP 404
-- **NFL Network** — Review — consecutive failed days: **19** — HTTP 404
-- **NTV** — Review — consecutive failed days: **10** — HTTP 404
-- **NTV** — Review — consecutive failed days: **19** — HTTP 404
-- **NTV** — Review — consecutive failed days: **19** — HTTP 404
-- **Nagorik TV** — Review — consecutive failed days: **17** — HTTP 404
-- **Nagorik TV** — Review — consecutive failed days: **17** — HTTP 404
-- **News 24** — Review — consecutive failed days: **19** — HTTP 404
-- **News 24** — Review — consecutive failed days: **10** — HTTP 404
-- **Nexus TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Nexus TV** — Review — consecutive failed days: **10** — HTTP 404
-- **PTV Sports** — Review — consecutive failed days: **10** — HTTP 404
-- **PTV Sports** — Review — consecutive failed days: **14** — HTTP 404
-- **PTV Sports** — Review — consecutive failed days: **14** — HTTP 404
-- **RTV** — Review — consecutive failed days: **10** — HTTP 404
-- **RTV** — Review — consecutive failed days: **19** — HTTP 404
-- **Real Madrid TV** — Review — consecutive failed days: **17** — HTTP 404
-- **SA TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Sananda** — Review — consecutive failed days: **4** — HTTP 404
-- **Sindh TV** — Review — consecutive failed days: **9** — HTTP 404
-- **Somoy TV** — Review — consecutive failed days: **10** — HTTP 404
-- **Somoy TV** — Review — consecutive failed days: **19** — HTTP 404
-- **Star Sports 2** — Review — consecutive failed days: **19** — HTTP 404
-- **Sun Bangla** — Review — consecutive failed days: **4** — HTTP 404
-- **Swerve Sports** — Review — consecutive failed days: **4** — HTTP 404
-- **T Sports** — Review — consecutive failed days: **4** — HTTP 404
-- **T Sports** — Review — consecutive failed days: **10** — HTTP 404
-- **T Sports** — Review — consecutive failed days: **19** — HTTP 404
-- **TIGO SPORTS** — Review — consecutive failed days: **6** — HTTP 404
-- **TNT Sports 1** — Review — consecutive failed days: **7** — HTTP 404
-- **Untold Stories of the E R** — Review — consecutive failed days: **20** — HTTP 404
-- **Willow Extra** — Review — consecutive failed days: **4** — HTTP 404
-- **Zainabia Channel** — Review — consecutive failed days: **3** — HTTP 404
-- **Zee Bangla** — Review — consecutive failed days: **19** — HTTP 404
-- **Zee TV** — Review — consecutive failed days: **6** — HTTP 404
-- **beIN SPORTS** — Review — consecutive failed days: **19** — HTTP 404
-- **beIN SPORTS 1** — Review — consecutive failed days: **4** — HTTP 404
-- **beIN SPORTS 2** — Review — consecutive failed days: **4** — HTTP 404
-- **beIN SPORTS 3** — Review — consecutive failed days: **4** — HTTP 404
+- **8XM** — Review — consecutive failed days: **29** — HTTP 404
+- **A Sports** — Review — consecutive failed days: **11** — HTTP 404
+- **A Sports** — Review — consecutive failed days: **20** — HTTP 404
+- **ATN Bangla** — Review — consecutive failed days: **20** — HTTP 404
+- **ATN Bangla** — Review — consecutive failed days: **20** — HTTP 404
+- **ATN Music** — Review — consecutive failed days: **29** — HTTP 404
+- **ATN News** — Review — consecutive failed days: **20** — HTTP 404
+- **Ananda TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Ananda TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Ananda TV** — Review — consecutive failed days: **11** — HTTP 404
+- **Animal Planet** — Review — consecutive failed days: **5** — HTTP 404
+- **Asian TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Asian TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Asian TV** — Review — consecutive failed days: **11** — HTTP 404
+- **BBC World** — Review — consecutive failed days: **13** — HTTP 404
+- **Bangla TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Bangla TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Bangla Vision** — Review — consecutive failed days: **20** — HTTP 404
+- **Bangla Vision** — Review — consecutive failed days: **20** — HTTP 404
+- **Bijoy TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Bijoy TV** — Review — consecutive failed days: **11** — HTTP 404
+- **Boishakhi TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Boishakhi TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Bollywood** — Review — consecutive failed days: **28** — HTTP 404
+- **CCV** — Review — consecutive failed days: **21** — HTTP 404
+- **CNN** — Review — consecutive failed days: **20** — HTTP 404
+- **Channel 24** — Review — consecutive failed days: **20** — HTTP 404
+- **Channel I** — Review — consecutive failed days: **11** — HTTP 404
+- **Channel I** — Review — consecutive failed days: **20** — HTTP 404
+- **DBC News** — Review — consecutive failed days: **20** — HTTP 404
+- **DBC News** — Review — consecutive failed days: **11** — HTTP 404
+- **Desh TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Discovery** — Review — consecutive failed days: **13** — HTTP 404
+- **Discovery Family** — Review — consecutive failed days: **11** — HTTP 404
+- **Duronto TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Duronto TV** — Review — consecutive failed days: **32** — HTTP 404
+- **Ekattor TV** — Review — consecutive failed days: **11** — HTTP 404
+- **Ekattor TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Ekhon TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Ekushey TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Ekushey TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Global TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Green Entertainment** — Review — consecutive failed days: **11** — HTTP 404
+- **Green TV** — Review — consecutive failed days: **27** — HTTP 404
+- **HBO 2** — Review — consecutive failed days: **13** — HTTP 404
+- **Hindi Hits** — Review — consecutive failed days: **29** — HTTP 404
+- **Hum TV** — Review — consecutive failed days: **11** — HTTP 404
+- **Independent TV** — Review — consecutive failed days: **19** — HTTP 404
+- **Iqra Bangla** — Review — consecutive failed days: **13** — HTTP 404
+- **Izzah TV** — Review — consecutive failed days: **3** — HTTP 404
+- **Jalsha Movies** — Review — consecutive failed days: **18** — HTTP 404
+- **Jalsha Movies** — Review — consecutive failed days: **18** — HTTP 404
+- **Jalsha Movies** — Review — consecutive failed days: **18** — HTTP 404
+- **Jamuna TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Jamuna TV** — Review — consecutive failed days: **11** — HTTP 404
+- **Kalika TV** — Review — consecutive failed days: **24** — HTTP 404
+- **Maasranga TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Maasranga TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Marquee Sports Network** — Review — consecutive failed days: **20** — HTTP 404
+- **Mix Hollywood** — Review — consecutive failed days: **21** — HTTP 404
+- **Mohona TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Mohona TV** — Review — consecutive failed days: **20** — HTTP 404
+- **My TV** — Review — consecutive failed days: **20** — HTTP 404
+- **NAN TV** — Review — consecutive failed days: **3** — HTTP 404
+- **NFL Network** — Review — consecutive failed days: **20** — HTTP 404
+- **NTV** — Review — consecutive failed days: **11** — HTTP 404
+- **NTV** — Review — consecutive failed days: **20** — HTTP 404
+- **NTV** — Review — consecutive failed days: **20** — HTTP 404
+- **Nagorik TV** — Review — consecutive failed days: **18** — HTTP 404
+- **Nagorik TV** — Review — consecutive failed days: **18** — HTTP 404
+- **News 24** — Review — consecutive failed days: **20** — HTTP 404
+- **News 24** — Review — consecutive failed days: **11** — HTTP 404
+- **Nexus TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Nexus TV** — Review — consecutive failed days: **11** — HTTP 404
+- **PTV Sports** — Review — consecutive failed days: **11** — HTTP 404
+- **PTV Sports** — Review — consecutive failed days: **15** — HTTP 404
+- **PTV Sports** — Review — consecutive failed days: **15** — HTTP 404
+- **RTV** — Review — consecutive failed days: **11** — HTTP 404
+- **RTV** — Review — consecutive failed days: **20** — HTTP 404
+- **Real Madrid TV** — Review — consecutive failed days: **18** — HTTP 404
+- **SA TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Sananda** — Review — consecutive failed days: **5** — HTTP 404
+- **Sindh TV** — Review — consecutive failed days: **10** — HTTP 404
+- **Somoy TV** — Review — consecutive failed days: **11** — HTTP 404
+- **Somoy TV** — Review — consecutive failed days: **20** — HTTP 404
+- **Star Sports 2** — Review — consecutive failed days: **20** — HTTP 404
+- **Sun Bangla** — Review — consecutive failed days: **5** — HTTP 404
+- **Swerve Sports** — Review — consecutive failed days: **5** — HTTP 404
+- **T Sports** — Review — consecutive failed days: **5** — HTTP 404
+- **T Sports** — Review — consecutive failed days: **11** — HTTP 404
+- **T Sports** — Review — consecutive failed days: **20** — HTTP 404
+- **TNT Sports 1** — Review — consecutive failed days: **8** — HTTP 404
+- **Untold Stories of the E R** — Review — consecutive failed days: **21** — HTTP 404
+- **Willow Extra** — Review — consecutive failed days: **5** — HTTP 404
+- **Zainabia Channel** — Review — consecutive failed days: **4** — HTTP 404
+- **Zee Bangla** — Review — consecutive failed days: **20** — HTTP 404
+- **Zee TV** — Review — consecutive failed days: **7** — HTTP 404
+- **beIN SPORTS** — Review — consecutive failed days: **20** — HTTP 404
+- **beIN SPORTS 1** — Review — consecutive failed days: **5** — HTTP 404
+- **beIN SPORTS 2** — Review — consecutive failed days: **5** — HTTP 404
+- **beIN SPORTS 3** — Review — consecutive failed days: **5** — HTTP 404
 
 ## /streamtest/ Endpoints
 
