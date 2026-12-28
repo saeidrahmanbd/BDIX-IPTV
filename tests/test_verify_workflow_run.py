@@ -1,6 +1,7 @@
 import json
 import os
 import tempfile
+from pathlib import Path
 import unittest
 from unittest.mock import patch
 
@@ -41,6 +42,47 @@ class WorkflowRunContractTests(unittest.TestCase):
         ok, message = verify(self.event([]), "probe", ["Probe streams"])
         self.assertFalse(ok)
         self.assertIn("did not complete", message)
+
+    def test_workflow_run_consumers_verify_their_actual_upstream_work(self):
+        root = Path(__file__).resolve().parents[1]
+        contracts = {
+            "changelog.yml": [
+                ('"IPTV Playlist Update"', '--job maintain --step "Run maintenance"'),
+            ],
+            "check-xtream.yml": [
+                ('"Deploy Xtream Gateway"', '--job deploy-main --step "Verify main IPTV Xtream login"'),
+            ],
+            "epg-refresh.yml": [
+                ('"IPTV Playlist Update"', '--job maintain --step "Run maintenance"'),
+            ],
+            "playlist-logo-localization.yml": [
+                ('IPTV Playlist Update', '--job maintain --step "Run maintenance"'),
+                ('IPTV New Channel Discovery', '--job discover --step "Commit discovery queue additions only"'),
+                ('International Channel Discovery', '--job discover --step "Commit discovery changes"'),
+                ('International Stream Health', '--job check --step "Probe all International streams" --step "Commit health results"'),
+            ],
+            "readme-channel-showcase.yml": [
+                ('"Refresh IPTV EPG"', '--job refresh --step "Regenerate, validate and publish XMLTV"'),
+            ],
+            "test-suite.yml": [
+                ('"IPTV Playlist Update"', '--job maintain --step "Run maintenance"'),
+                ('"IPTV New Channel Discovery"', '--job discover --step "Commit discovery queue additions only"'),
+            ],
+            "deploy-pages.yml": [
+                ('"Refresh IPTV EPG"', '--job refresh --step "Regenerate, validate and publish XMLTV"'),
+            ],
+            "iptv-duplicate-third-stage.yml": [
+                ('"IPTV Manifest Fingerprint Audit"', '--job audit --step "Run read-only manifest and segment comparison" --step "Publish report safely against latest main"'),
+            ],
+        }
+        for filename, expected in contracts.items():
+            source = (root / ".github" / "workflows" / filename).read_text(encoding="utf-8")
+            with self.subTest(workflow=filename):
+                self.assertIn("  verify_upstream:", source)
+                self.assertIn("needs.verify_upstream.outputs.verified == 'true'", source)
+                for workflow_name, command in expected:
+                    self.assertIn(workflow_name, source)
+                    self.assertIn(command, source)
 
     @patch("scripts.verify_workflow_run.load_jobs")
     def test_accepts_completed_work(self, load_jobs):
