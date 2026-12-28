@@ -1,18 +1,18 @@
 # International Playlist Organization Audit
 
-- Entries before: 4236
-- Entries after: 4236
+- Entries before: 4231
+- Entries after: 4231
 - Channel names normalized: 0
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
-- Additional same-channel streams moved to Backup: 671
-- Backup, Review and protected holding rows examined: 1005
-- Pre-existing Review rows preserved: **880**
+- Additional same-channel streams moved to Backup: 641
+- Backup, Review and protected holding rows examined: 1054
+- Pre-existing Review rows preserved: **891**
 - Protected/legacy rows quarantined in Review: **0**
-- Matching alternate streams retained in Backup: 116
-- True orphan Backup rows evaluated: 9
-- Eligible orphan Backup rows promoted to primary: 0
+- Matching alternate streams retained in Backup: 124
+- True orphan Backup rows evaluated: 10
+- Eligible orphan Backup rows promoted to primary: 1
 - Clearly identified Adult orphans restored to Adult: 0
 - Ineligible/unclassified orphan Backup rows retained: 9
 - Unverified orphan Backup rows quarantined in Review: **9**
@@ -27,7 +27,7 @@
 ## Removal summary
 
 - ambiguous channel ID moved to Review: 14
-- duplicate channel stream moved to Backup: 671
+- duplicate channel stream moved to Backup: 641
 
 ## Protected Backup/Review/Not Playing entries preserved (policy would have removed them)
 
@@ -47,20 +47,20 @@
 - Costa Rica: 7
 - Czech Republic: 19
 - Documentary & Wildlife: 149
-- Dominican Republic: 13
-- Estonia: 8
+- Dominican Republic: 14
+- Estonia: 6
 - France: 21
-- Germany: 72
+- Germany: 71
 - Greece: 11
 - Hungary: 11
-- Indian Bangla: 42
-- Indian Entertainment: 231
-- Indian Movies: 84
-- Indian Music: 74
-- International: 257
-- Iran: 18
+- Indian Bangla: 39
+- Indian Entertainment: 229
+- Indian Movies: 83
+- Indian Music: 72
+- International: 256
+- Iran: 17
 - Italy: 29
-- Kids: 140
+- Kids: 139
 - Lebanon: 6
 - Mexico: 15
 - Netherlands: 7
@@ -68,21 +68,21 @@
 - Peru: 6
 - Poland: 14
 - Qatar: 5
-- Religious: 55
+- Religious: 53
 - Romania: 31
 - Russia: 48
 - Saudi Arabia: 9
 - Singapore: 6
 - Spain: 22
-- Sports: 221
+- Sports: 216
 - Sweden: 52
 - Türkiye: 6
 - Ukraine: 13
 - United Arab Emirates: 9
 - United Kingdom: 28
-- United States: 180
-- Venezuela: 6
+- United States: 179
+- Venezuela: 5
 - Vietnam: 10
-- Review: 909
-- Backup: 787
+- Review: 948
+- Backup: 765
 - Adult: 392
