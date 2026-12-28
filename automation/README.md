@@ -1,6 +1,6 @@
 # Automation V2 — paused
 
-<badge>PAUSED — NOT PRODUCTION</badge>
+**STATUS: PAUSED — NOT PRODUCTION**
 
 **Status date:** 2026-12-28
 
