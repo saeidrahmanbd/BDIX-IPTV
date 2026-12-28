@@ -86,18 +86,6 @@ jobs:
             "IPTV Playlist Update")
               python scripts/verify_workflow_run.py --job maintain --step "Run maintenance"
               ;;
-            "IPTV New Channel Discovery")
-              python scripts/verify_workflow_run.py --job discover --step "Commit discovery queue additions only"
-              ;;
-            "International Channel Discovery")
-              python scripts/verify_workflow_run.py --job discover --step "Commit discovery changes"
-              ;;
-            "International Stream Health")
-              python scripts/verify_workflow_run.py --job check --step "Probe all International streams" --step "Commit health results"
-              ;;
-            "Refresh IPTV EPG")
-              python scripts/verify_workflow_run.py --job refresh --step "Regenerate, validate and publish XMLTV"
-              ;;
             *)
               echo "verified=false" >> "$GITHUB_OUTPUT"
               echo "::notice::No publication contract is defined for $UPSTREAM_WORKFLOW"
