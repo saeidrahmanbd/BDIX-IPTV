@@ -6,11 +6,11 @@
 - Malformed HTTP options moved into VLC directives: 0
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
-- Additional same-channel streams moved to Backup: 660
-- Backup, Review and protected holding rows examined: 1019
-- Pre-existing Review rows preserved: **886**
+- Additional same-channel streams moved to Backup: 0
+- Backup, Review and protected holding rows examined: 1018
+- Pre-existing Review rows preserved: **884**
 - Protected/legacy rows quarantined in Review: **0**
-- Matching alternate streams retained in Backup: 124
+- Matching alternate streams retained in Backup: 125
 - True orphan Backup rows evaluated: 9
 - Eligible orphan Backup rows promoted to primary: 0
 - Clearly identified Adult orphans restored to Adult: 0
@@ -26,8 +26,6 @@
 
 ## Removal summary
 
-- ambiguous channel ID moved to Review: 14
-- duplicate channel stream moved to Backup: 660
 
 ## Protected Backup/Review/Not Playing entries preserved (policy would have removed them)
 
@@ -37,7 +35,7 @@
 - Argentina: 17
 - Australia: 6
 - Austria: 8
-- Bangladesh: 72
+- Bangladesh: 151
 - Brazil: 7
 - Bulgaria: 18
 - Canada: 30
@@ -46,35 +44,35 @@
 - Colombia: 15
 - Costa Rica: 7
 - Czech Republic: 19
-- Documentary & Wildlife: 149
+- Documentary & Wildlife: 167
 - Dominican Republic: 14
 - Estonia: 8
 - France: 21
 - Germany: 72
 - Greece: 11
 - Hungary: 11
-- Indian Bangla: 42
-- Indian Entertainment: 230
-- Indian Movies: 84
-- Indian Music: 73
-- International: 256
+- Indian Bangla: 118
+- Indian Entertainment: 366
+- Indian Movies: 192
+- Indian Music: 157
+- International: 321
 - Iran: 18
 - Italy: 29
-- Kids: 139
+- Kids: 158
 - Lebanon: 6
 - Mexico: 15
 - Netherlands: 7
-- Pakistani: 20
+- Pakistani: 30
 - Peru: 6
 - Poland: 14
 - Qatar: 5
-- Religious: 54
+- Religious: 71
 - Romania: 31
 - Russia: 48
 - Saudi Arabia: 9
 - Singapore: 6
 - Spain: 22
-- Sports: 219
+- Sports: 283
 - Sweden: 52
 - Türkiye: 6
 - Ukraine: 13
@@ -83,6 +81,6 @@
 - United States: 179
 - Venezuela: 5
 - Vietnam: 10
-- Review: 915
-- Backup: 784
+- Review: 898
+- Backup: 125
 - Adult: 392
