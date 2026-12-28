@@ -1,3 +1,5 @@
+import sys as _sys, pathlib as _pathlib  # playlist safety guard
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent)); import playlist_guard  # noqa: E402,F401
 # [manual-new-channel-discovery] Retry expanded production discovery after guard-only skip (2026-12-18).
 # [manual-new-channel-discovery] Run the expanded source sweep after the permanent denylist repair (2026-12-18).
 import re

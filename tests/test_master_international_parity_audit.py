@@ -1,4 +1,6 @@
 """Regression tests for read-only master/International stream-parity auditing."""
+import sys as _sys, pathlib as _pathlib  # playlist safety guard
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent)); import playlist_guard  # noqa: E402,F401
 import importlib.util
 from pathlib import Path
 

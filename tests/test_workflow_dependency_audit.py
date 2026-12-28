@@ -5,6 +5,8 @@ assertions turn the dependency audit into a regression gate: a renamed job or
 step that the watchdog depends on, a dangling `needs`, or a new unlocked push
 to main fails the suite instead of silently weakening recovery or serialization.
 """
+import sys as _sys, pathlib as _pathlib  # playlist safety guard
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent)); import playlist_guard  # noqa: E402,F401
 import re
 import sys
 import unittest

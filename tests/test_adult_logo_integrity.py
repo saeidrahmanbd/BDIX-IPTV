@@ -5,6 +5,8 @@ relative-to-raw logo normalisation, so their references keep the relative form.
 This test never edits them; it proves each relative reference still names an
 existing PNG, so protection cannot hide a broken logo.
 """
+import sys as _sys, pathlib as _pathlib  # playlist safety guard
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent)); import playlist_guard  # noqa: E402,F401
 import re
 import unittest
 from pathlib import Path

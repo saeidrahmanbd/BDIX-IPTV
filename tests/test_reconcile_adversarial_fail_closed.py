@@ -8,8 +8,11 @@ from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import reorganize_international_playlist as organizer  # noqa: E402
+import playlist_guard  # noqa: E402
+from playlist_guard import IsolatedPlaylistTestCase  # noqa: E402
 
 HEADER = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(organizer.group_order_policy.load_order()) + "\n"
 
@@ -23,23 +26,6 @@ def five_belarus(group="International"):
         entry(f"Belarus Music {i}", group, f"http://by.example/{i}.m3u8", 'tvg-country="BY" tvg-content="Music" ')
         for i in range(1, 6)
     )
-
-
-class IsolatedPlaylistTestCase(unittest.TestCase):
-    # Every test writes only inside a temp dir; the real repo playlist is never touched.
-    def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory()
-        self.dir = Path(self.tmp.name)
-        self.old_playlist = organizer.PLAYLIST
-        self.old_master = organizer.MASTER_PLAYLIST
-        organizer.PLAYLIST = self.dir / "International-Playlist.m3u"
-        organizer.MASTER_PLAYLIST = self.dir / "IPTV-Playlist.m3u"
-        organizer.MASTER_PLAYLIST.write_text("#EXTM3U\n", encoding="utf-8")
-
-    def tearDown(self):
-        organizer.PLAYLIST = self.old_playlist
-        organizer.MASTER_PLAYLIST = self.old_master
-        self.tmp.cleanup()
 
 
 class BaselineFailClosedTests(IsolatedPlaylistTestCase):

@@ -4,6 +4,8 @@ Channel numbers are preserved verbatim and need not equal row position, so the
 review-only check flags only malformed numbers and order inversions within a
 group. Gaps and unnumbered alternate feeds are not sequence errors.
 """
+import sys as _sys, pathlib as _pathlib  # playlist safety guard
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent)); import playlist_guard  # noqa: E402,F401
 import os
 import subprocess
 import sys
