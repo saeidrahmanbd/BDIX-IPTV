@@ -206,8 +206,8 @@ jobs:
           python -m unittest discover -s tests -p 'test_report_freshness.py'
           python -m unittest discover -s tests -p 'test_dashboard_freshness.py'
       - name: Regenerate, validate and publish XMLTV
-        id: epg_publish
         if: steps.superseded_guard.outputs.skip != 'true'
+        id: epg_publish
         shell: bash
         env:
           M3U4U_XMLTV_URL: ${{ secrets.M3U4U_XMLTV_URL }}
