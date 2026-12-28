@@ -1,4 +1,6 @@
 """Regression tests for maintenance order and workflow ownership boundaries."""
+import sys as _sys, pathlib as _pathlib  # playlist safety guard
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent)); import playlist_guard  # noqa: E402,F401
 import json
 import re
 import sys
@@ -65,7 +67,8 @@ class MaintenanceReportOrderTests(unittest.TestCase):
 
     def test_epg_report_writer_does_not_hold_playlist_lock(self):
         source = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
-        top_level, refresh_job = source.split("\njobs:", 1)
+        top_level, jobs = source.split("\njobs:", 1)
+        refresh_job = jobs.split("\n  # assets/dashboard.svg and reports", 1)[0]
         self.assertIn("group: epg-refresh-run-v2", top_level)
         self.assertIn("cancel-in-progress: false", top_level)
         self.assertNotIn("queue: max", top_level)

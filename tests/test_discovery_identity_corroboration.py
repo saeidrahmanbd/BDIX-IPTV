@@ -3,6 +3,8 @@
 These tests call pure functions only. They never fetch a source, probe a stream,
 dispatch a workflow or write a production playlist.
 """
+import sys as _sys, pathlib as _pathlib  # playlist safety guard
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent)); import playlist_guard  # noqa: E402,F401
 import sys
 import unittest
 from pathlib import Path

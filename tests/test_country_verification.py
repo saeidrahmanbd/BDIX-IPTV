@@ -1,3 +1,5 @@
+import sys as _sys, pathlib as _pathlib  # playlist safety guard
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent)); import playlist_guard  # noqa: E402,F401
 # Production workflow retry marker: repaired playlist and discovery policy are ready for controlled verification.
 import sys
 import unittest

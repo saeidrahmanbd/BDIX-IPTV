@@ -496,6 +496,10 @@ def classify(a, name, group, country, promote_backup=False):
             return "Review", None, None
         if target == "Adult":
             return "Adult", None, None
+        if target == "Fashion TV":
+            if local_logo_path(a.get("tvg-logo", "")) is None:
+                return "Review", None, None
+            return "Fashion TV", None, None
         genre = discovery.infer_genre(queue_attrs, name)
         kind = "movie" if genre == "Movies" else "music" if genre == "Music" else None
         if not kind or local_logo_path(a.get("tvg-logo", "")) is None:
@@ -656,11 +660,53 @@ def retain_matching_backup_alternate(row, primary):
     return row
 
 
+RECONCILE_BASELINE_ENV = "INTERNATIONAL_RECONCILE_BASELINE"
+COUNTRY_GROUPS_REFUSAL = ("Country-group reconciliation requires a separate immutable International playlist baseline. " f"Set {RECONCILE_BASELINE_ENV} to a pre-run snapshot. No playlist was written.")
+
+
+def load_protection_baseline(path_text, env_name, require_entries=True):
+    path = Path(path_text)
+    if not path.is_file():
+        raise SystemExit(f"{env_name} points to a missing file; no playlist was written.")
+    try:
+        text = path.read_text(encoding="utf-8-sig")
+    except (OSError, UnicodeDecodeError) as error:
+        raise SystemExit(f"{env_name} snapshot is unreadable ({error}); no playlist was written.")
+    if not text.strip() or not text.lstrip().startswith("#EXTM3U"):
+        raise SystemExit(f"{env_name} is not a valid M3U snapshot; no playlist was written.")
+    try:
+        if PLAYLIST.is_file() and PLAYLIST.samefile(path):
+            raise SystemExit(f"{env_name} must be a separate pre-run copy; no playlist was written.")
+    except OSError:
+        pass
+    if require_entries and not any(url_of(b) for b in parse_playlist(text)[1]):
+        raise SystemExit(f"{env_name} contains no channel entries; no playlist was written.")
+    return text
+
+
+def existing_primary_stream_keys(text):
+    _, blocks = parse_playlist(text)
+    excluded = BACKUP_GROUPS | {"review", "adult"} | QUEUE_GROUPS
+    return {stream_url_key(url_of(b)) for b in blocks if b and b[0].startswith("#EXTINF:") and url_of(b) and attrs(b[0]).get("group-title", "").strip().casefold() not in excluded}
+
+
+def existing_backup_stream_keys(text):
+    _, blocks = parse_playlist(text)
+    return {stream_url_key(url_of(b)) for b in blocks if b and b[0].startswith("#EXTINF:") and url_of(b) and attrs(b[0]).get("group-title", "").strip().casefold() in BACKUP_GROUPS}
+
+
+def resolve_country_groups_protection():
+    path = os.environ.get(RECONCILE_BASELINE_ENV, "").strip()
+    if not path:
+        raise SystemExit(COUNTRY_GROUPS_REFUSAL)
+    return load_protection_baseline(path, RECONCILE_BASELINE_ENV)
+
+
 def natural_key(value):
     value = unicodedata.normalize("NFKD", str(value or "")).casefold()
     return tuple((1, int(item)) if item.isdigit() else (0, item) for item in re.split(r"(\d+)", value))
 
-def reconcile_country_groups_only(playlist_path=PLAYLIST):
+def reconcile_country_groups_only(playlist_path=PLAYLIST, baseline_text=None):
     """Reconcile country thresholds and quarantine obsolete discovery queues.
 
     This narrow mode is used by International health after stream removals and
@@ -670,10 +716,14 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
     are never counted toward the five-identity threshold.
     """
     playlist_path = Path(playlist_path)
+    if baseline_text is None:
+        raise SystemExit(COUNTRY_GROUPS_REFUSAL)
     if not playlist_path.is_file():
         raise SystemExit("International-Playlist.m3u is missing; refusing country-group reconciliation.")
     original = playlist_path.read_text(encoding="utf-8-sig")
     preamble, blocks = parse_playlist(original)
+    committed_primary_keys = existing_primary_stream_keys(baseline_text)
+    committed_backup_keys = existing_backup_stream_keys(baseline_text)
     # Legacy discovery queues are not part of country-threshold reconciliation.
     # Leave their identity-aware migration to the full reorganization path.
     registry_indices = [
@@ -715,6 +765,8 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
         group = str(a.get("group-title") or "").strip()
         group_key = group.casefold()
         name = clean_name(a.get("tvg-name") or split_info(block[0])[1])
+        if group_key in {"review", "adult"}:
+            continue
 
         # Master-owned identities must retain their exact complementary group.
         # Country metadata alone must never move an owner-curated International
@@ -758,6 +810,35 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
         code for code, names in identities.items()
         if len(names) >= discovery.COUNTRY_THRESHOLD
     }
+    baseline_url_totals = Counter(stream_url_key(url_of(b)) for b in parse_playlist(baseline_text)[1] if url_of(b))
+    current_url_totals = Counter(stream_url_key(url_of(b)) for b in blocks if url_of(b))
+    if any(total > max(1, baseline_url_totals[key]) for key, total in current_url_totals.items()):
+        raise SystemExit("New exact duplicate stream URL in country-group reconciliation; refusing to write.")
+    master_stream_keys = {stream_url_key(url_of(b)) for b in master_blocks if url_of(b)}
+    committed = committed_primary_keys | committed_backup_keys
+    seen = set()
+    demoted = set()
+    for index, block in enumerate(blocks):
+        if not block or not block[0].startswith("#EXTINF:"):
+            continue
+        a = attrs(block[0]); group = str(a.get("group-title") or "").strip().casefold()
+        if group in BACKUP_GROUPS or group in {"review", "adult"} or group in QUEUE_GROUPS:
+            continue
+        key = stream_url_key(url_of(block))
+        if index not in row_codes and index not in master_targets:
+            continue
+        name = clean_name(a.get("tvg-name") or split_info(block[0])[1])
+        identity = discovery.primary_identity(a, name)
+        if key in committed:
+            if identity and index in row_codes: seen.add((row_codes[index], identity))
+            continue
+        if index in master_targets:
+            if key not in master_stream_keys: demoted.add(index)
+            continue
+        if identity:
+            identity_key = (row_codes[index], identity)
+            if identity_key in seen: demoted.add(index)
+            else: seen.add(identity_key)
     changes = 0
     for index, block in enumerate(blocks):
         if block and block[0].startswith("#EXTINF:"):
@@ -772,6 +853,15 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
         if not block or not block[0].startswith("#EXTINF:"):
             continue
         current = str(attrs(block[0]).get("group-title") or "").strip()
+        if current.casefold() in {"review", "adult"}:
+            continue
+        if index in demoted and current.casefold() not in BACKUP_GROUPS:
+            pattern = re.compile(r'(\bgroup-title=")[^"]*(")')
+            if not pattern.search(block[0]):
+                raise SystemExit("Cannot safely demote a duplicate-source row without group-title; no playlist was written.")
+            block[0] = pattern.sub(lambda match: match.group(1) + "Backup" + match.group(2), block[0], count=1)
+            changes += 1
+            continue
         master_target = master_targets.get(index)
         if master_target:
             if master_target != current:
@@ -834,7 +924,28 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST):
     return changes
 
 
+DISCOVERY_BASELINE_ENV = "INTERNATIONAL_DISCOVERY_BASELINE"
+DISCOVERY_INPUT_ENV = "INTERNATIONAL_DISCOVERY_INPUT"
+UNPROTECTED_REFUSAL = ("Full International reorganization requires an immutable pre-run baseline. " f"Set {RECONCILE_BASELINE_ENV}, or set both {DISCOVERY_BASELINE_ENV} and {DISCOVERY_INPUT_ENV}. No playlist was written.")
+
+
+def resolve_full_mode_protection():
+    reconcile_path = os.environ.get(RECONCILE_BASELINE_ENV, "").strip()
+    discovery_path = os.environ.get(DISCOVERY_BASELINE_ENV, "").strip()
+    input_path = os.environ.get(DISCOVERY_INPUT_ENV, "").strip()
+    if discovery_path:
+        if not input_path:
+            raise SystemExit(f"{DISCOVERY_BASELINE_ENV} is set without {DISCOVERY_INPUT_ENV}; no playlist was written.")
+        load_protection_baseline(discovery_path, DISCOVERY_BASELINE_ENV)
+        load_protection_baseline(input_path, DISCOVERY_INPUT_ENV, require_entries=False)
+    if reconcile_path:
+        load_protection_baseline(reconcile_path, RECONCILE_BASELINE_ENV)
+    if not reconcile_path and not discovery_path:
+        raise SystemExit(UNPROTECTED_REFUSAL)
+
+
 def main():
+    resolve_full_mode_protection()
     if not PLAYLIST.is_file():
         raise SystemExit("International-Playlist.m3u is missing; refusing to create it.")
     original = PLAYLIST.read_text(encoding="utf-8-sig")
@@ -842,6 +953,9 @@ def main():
     # For health/manual reorganization, compare against the exact current input.
     # Discovery supplies an earlier immutable snapshot below and overrides this.
     baseline_url_counts = playlist_url_counts(original)
+    protection_path = os.environ.get(RECONCILE_BASELINE_ENV, "").strip() or os.environ.get(DISCOVERY_BASELINE_ENV, "").strip()
+    protection_text = load_protection_baseline(protection_path, RECONCILE_BASELINE_ENV if os.environ.get(RECONCILE_BASELINE_ENV) else DISCOVERY_BASELINE_ENV)
+    reconcile_primary_keys = existing_primary_stream_keys(protection_text)
     # Migrate legacy discovery queues under the normal eligibility and identity safeguards.
     staged, removed, preserved = [], Counter(), Counter()
     names_normalized = malformed_options = invalid_logos = 0
@@ -923,6 +1037,7 @@ def main():
             "was_backup": source_group.casefold() in BACKUP_GROUPS or is_protected,
             "was_review": group.casefold() == "review" and not a.get("x-original-group"),
             "was_protected": is_protected,
+            "existing_primary": stream_url_key(url) in reconcile_primary_keys,
             "identity": (a.get("tvg-id") or a.get("channel-id") or channel_key(name)).strip().casefold(),
         })
 
@@ -1083,8 +1198,12 @@ def main():
     identity_primary = {}
     for row in primary:
         identity_primary.setdefault((row["country"], row["key"]), row)
-    output, seen_urls, seen_channels = [], set(), set()
+    output, seen_urls = [], set()
     seen_primary_ids = {}
+    existing_primary_rows = [row for row in primary if row.get("existing_primary")]
+    seen_channels = {(row["country"], row["key"]) for row in existing_primary_rows}
+    for row in existing_primary_rows:
+        register_primary_id(seen_primary_ids, row)
 
     def emit(row, group, as_backup=False):
         url_key = stream_url_key(row["url"])
@@ -1096,6 +1215,9 @@ def main():
         if group in {"Adult", "Review"}:
             # Quarantined rows never become Backup merely because two uncertain
             # candidates share a name or tvg-id; Backup requires a real primary.
+            target = group
+        elif row.get("existing_primary") and not as_backup:
+            # A committed primary is immutable during routine reconciliation.
             target = group
         elif not as_backup:
             if ident in seen_channels:
@@ -1253,6 +1375,6 @@ if __name__ == "__main__":
     if "--country-groups-only" in sys.argv[1:]:
         # Reconciliation reports the number of reassigned rows for diagnostics;
         # that count is not a process failure code (e.g. 4 rows != exit status 4).
-        reconcile_country_groups_only()
+        reconcile_country_groups_only(PLAYLIST, baseline_text=resolve_country_groups_protection())
         raise SystemExit(0)
     main()

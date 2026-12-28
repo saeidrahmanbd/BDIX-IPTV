@@ -1,3 +1,5 @@
+import sys as _sys, pathlib as _pathlib  # playlist safety guard
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent)); import playlist_guard  # noqa: E402,F401
 import os
 import sys
 import tempfile
@@ -11,6 +13,28 @@ import reorganize_international_playlist as reorg
 import validate_international_playlist as validator
 
 class CurrentInternationalReorganizationTests(unittest.TestCase):
+    def test_full_reorganization_refuses_missing_baseline_without_writing(self):
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / "International-Playlist.m3u"
+            target.write_text("#EXTM3U\\n#PLAYLIST-STUDIO-NAME:International\\n", encoding="utf-8")
+            before = target.read_bytes()
+            with patch.object(reorg, "PLAYLIST", target):
+                with patch.dict(os.environ, {}, clear=False):
+                    os.environ.pop(reorg.RECONCILE_BASELINE_ENV, None)
+                    os.environ.pop(reorg.DISCOVERY_BASELINE_ENV, None)
+                    os.environ.pop(reorg.DISCOVERY_INPUT_ENV, None)
+                    with self.assertRaisesRegex(SystemExit, "immutable pre-run baseline"):
+                        reorg.main()
+            self.assertEqual(target.read_bytes(), before)
+
+    def test_country_reconciliation_refuses_missing_baseline_without_writing(self):
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / "International-Playlist.m3u"
+            target.write_text("#EXTM3U\\n", encoding="utf-8")
+            before = target.read_bytes()
+            with self.assertRaisesRegex(SystemExit, "immutable International playlist baseline"):
+                reorg.reconcile_country_groups_only(target)
+            self.assertEqual(target.read_bytes(), before)
     def _published_international_baseline(self):
         # Existing duplicate URLs are legacy rows and must be compared with
         # the published baseline, not accidentally treated as newly introduced.
@@ -152,9 +176,12 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
         ])
         with tempfile.TemporaryDirectory() as directory:
             Path(directory, "International-Playlist.m3u").write_text("\n".join(lines) + "\n", encoding="utf-8")
+            baseline = Path(directory) / "baseline.m3u"
+            baseline.write_text("\n".join(lines) + "\n", encoding="utf-8")
             result = subprocess.run(
                 [sys.executable, str(ROOT / "scripts" / "reorganize_international_playlist.py"), "--country-groups-only"],
                 cwd=directory, capture_output=True, text=True,
+                env={**os.environ, "INTERNATIONAL_RECONCILE_BASELINE": str(baseline)},
             )
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
             self.assertIn('"rows_reassigned": 4', result.stdout)
@@ -193,7 +220,7 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
             target = Path(directory) / "International-Playlist.m3u"
             target.write_text("\n".join(lines) + "\n", encoding="utf-8")
             before = target.read_text(encoding="utf-8")
-            changed = reorg.reconcile_country_groups_only(target)
+            changed = reorg.reconcile_country_groups_only(target, baseline_text=before)
             after = target.read_text(encoding="utf-8")
             preamble, blocks = reorg.parse_playlist(after)
 
@@ -235,11 +262,14 @@ class CurrentInternationalReorganizationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             target = Path(directory) / "International-Playlist.m3u"
             target.write_bytes(original)
+            baseline = Path(directory) / "baseline.m3u"
+            baseline.write_bytes(original)
             previous_cwd = Path.cwd()
             try:
                 os.chdir(target.parent)
                 with patch.object(reorg, "PLAYLIST", target):
-                    reorg.main()
+                    with patch.dict(os.environ, {reorg.RECONCILE_BASELINE_ENV: str(baseline)}):
+                        reorg.main()
             finally:
                 os.chdir(previous_cwd)
             # Legacy discovery queues are migrated to Review without losing rows or URLs.

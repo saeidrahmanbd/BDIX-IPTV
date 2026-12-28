@@ -1,3 +1,5 @@
+import sys as _sys, pathlib as _pathlib  # playlist safety guard
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent)); import playlist_guard  # noqa: E402,F401
 #!/usr/bin/env python3
 import sys
 import tempfile
@@ -693,7 +695,6 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
             ({"group-title":"Religious","tvg-country":"PK","tvg-id":"Faith.pk"}, "Faith TV"),
             ({"group-title":"Kids","tvg-country":"IN","tvg-id":"Pogo.in"}, "Pogo"),
             ({"group-title":"Sports","tvg-country":"IN","tvg-id":"StarSports.in"}, "Star Sports"),
-            ({"group-title":"Fashion","tvg-country":"ES","tvg-id":"Fashion.es"}, "Fashion TV"),
             ({"group-title":"Entertainment","tvg-country":"BD","tvg-id":"Entertainment.bd"}, "Drama Entertainment"),
         ]
         for attrs, name in rejected:
@@ -715,7 +716,16 @@ class InternationalDiscoveryPolicyTests(unittest.TestCase):
         self.assertIn("India excludes", intl_validator.genre_group_policy_error({"tvg-country":"IN","tvg-id":"NDTV.in"}, "NDTV 24x7", "Indian Entertainment"))
         self.assertTrue(intl_validator.genre_group_policy_error({"tvg-country":"US"}, "World Music", "Fashion TV"))
         self.assertEqual(reorg.classify({"tvg-country":"US"}, "Fashion TV", "Fashion TV", "US")[0], "Fashion TV")
-        self.assertIsNone(discovery.discovery_eligibility({"tvg-country":"US","group-title":"Fashion"}, "Fashion TV")[0])
+        from unittest.mock import patch
+        with patch.object(reorg, "local_logo_path", return_value="logos/fashion-tv.png"):
+            self.assertEqual(
+                reorg.classify(
+                    {"tvg-country":"FR", "tvg-logo":"https://example.org/fashion.png"},
+                    "Fashion TV", "New Channels", "FR",
+                )[0],
+                "Fashion TV",
+            )
+        self.assertEqual(discovery.discovery_eligibility({"tvg-country":"US","group-title":"Fashion"}, "Fashion TV")[0], "Fashion TV")
     def test_ineligible_international_discovery_candidates_are_rejected(self):
         attrs={"tvg-id":"Sports.us","tvg-country":"US","group-title":"International"}
         self.assertIsNone(discovery.discovery_eligibility(attrs,"World Sports")[0])
@@ -1204,12 +1214,16 @@ class CountrySpecificDiscoveryTests(unittest.TestCase):
             ("Business TV", "Business", "IN", "Business.in"),
             ("Farming TV", "Farming", "IN", "Farming.in"),
             ("World Sports", "Sports", "US", "WorldSports.us"),
-            ("Fashion TV", "Fashion", "FR", "FashionTV.fr"),
         ]
         for name, genre, country, ident in cases:
             target, reason, _ = self.eligible(name, genre, country, ident)
             self.assertIsNone(target)
             self.assertTrue(reason)
+
+        fashion_target, fashion_reason, fashion_country = self.eligible("Fashion TV", "Fashion", "FR", "FashionTV.fr")
+        self.assertEqual(fashion_target, "Fashion TV")
+        self.assertIsNone(fashion_reason)
+        self.assertEqual(fashion_country, "FR")
 
     def test_unknown_country_is_not_promoted(self):
         target, reason, code = self.eligible("Cinema Channel", "Movies", "ZZ", "Cinema.zz")

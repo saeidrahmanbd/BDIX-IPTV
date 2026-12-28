@@ -108,6 +108,8 @@ def foreign_movie_music_error(a, name, country_code):
         return f"country identity mismatch (expected {code}, verified {verified_code})"
     if target == "Adult":
         return ""
+    if target == "Fashion TV":
+        return ""
     genre = discovery.infer_genre(policy_attrs, name)
     if genre not in {"Movies", "Music"}:
         return "not a dedicated Movies/Music channel"
@@ -127,7 +129,7 @@ def genre_group_policy_error(a, name, group):
     key=(group or "").strip().casefold()
     # Review, Backup and the two discovery queues are operational holding groups.
     if key == "fashion tv":
-        return "" if discovery.FASHION_RE.search(name) else "Fashion TV group contains a non-Fashion TV channel"
+        return "" if discovery.FASHION_RE.search(" ".join((name, a.get("tvg-name", ""), a.get("tvg-id", "")))) else "Fashion TV group contains a non-Fashion TV channel"
     if key in {"backup","review","adult","test"}:
         return ""
     fixed_country = {

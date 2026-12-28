@@ -134,6 +134,9 @@ jobs:
       queue: max
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    outputs:
+      revision_current: ${{ steps.revision.outputs.current }}
+      probe_outcome: ${{ steps.probe.outcome }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -217,6 +220,7 @@ jobs:
         if: steps.revision.outputs.current == 'true'
         run: cp International-Playlist.m3u /tmp/International-Playlist.pre-health.m3u
       - name: Probe all International streams and apply three-day policy
+        id: probe
         if: steps.revision.outputs.current == 'true'
         run: python scripts/international_stream_health.py
       - name: Reconcile country groups after health removals and Review recovery
@@ -225,10 +229,10 @@ jobs:
           # Re-evaluate the five-identity threshold after streams are retired or
           # Review rows are restored; keep eligible orphan Backup reconciliation
           # and country grouping in the same International-only automation path.
-          python scripts/reorganize_international_playlist.py
+          INTERNATIONAL_RECONCILE_BASELINE=/tmp/International-Playlist.pre-health.m3u python scripts/reorganize_international_playlist.py
           # Full reorganization pauses while manual discovery queues exist.
           # Still reconcile the five-identity rule without editing those queues.
-          python scripts/reorganize_international_playlist.py --country-groups-only
+          INTERNATIONAL_RECONCILE_BASELINE=/tmp/International-Playlist.pre-health.m3u python scripts/reorganize_international_playlist.py --country-groups-only
           python scripts/enforce_playlist_attribution.py International-Playlist.m3u
           python scripts/validate_international_playlist.py --threshold-baseline /tmp/International-Playlist.pre-health.m3u
       - name: Reconcile recovery report with final policy groups and validate output
@@ -277,6 +281,35 @@ jobs:
           path: reports/international-stream-health.md
           if-no-files-found: warn
           retention-days: 30
+
+  # Turns the per-job results into one explicit verdict. A requested probe that
+  # did not run, or a failed guard/check/probe, makes this run red even though
+  # GitHub would otherwise show the wrapper as green. Intentional skips
+  # (duplicate Bangladesh date, push without marker, superseded revision,
+  # PR-only policy) are reported as skipped and stay green.
+  # No checkout of writable state and no writer lock: it only reads job results.
+  finalize:
+    needs: [daily_guard, policy_tests, check]
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          sparse-checkout: |
+            /scripts/international_health_outcome.py
+          sparse-checkout-cone-mode: false
+      - name: Classify International health run outcome
+        env:
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          POLICY_RESULT: ${{ needs.policy_tests.result }}
+          GUARD_RESULT: ${{ needs.daily_guard.result }}
+          SHOULD_RUN: ${{ needs.daily_guard.outputs.should_run }}
+          CHECK_RESULT: ${{ needs.check.result }}
+          REVISION_CURRENT: ${{ needs.check.outputs.revision_current }}
+          PROBE_OUTCOME: ${{ needs.check.outputs.probe_outcome }}
+        run: python scripts/international_health_outcome.py
 # Recovery verification trigger: [manual-international-health] 2026-12-02
 # Trigger targeted recovery check: [manual-international-health] run stream-health verification
 # [manual-international-health] Post-repair production verification 2026-12-24.

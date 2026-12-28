@@ -1,3 +1,5 @@
+import sys as _sys, pathlib as _pathlib  # playlist safety guard
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent)); import playlist_guard  # noqa: E402,F401
 from pathlib import Path
 import sys
 import tempfile
@@ -100,7 +102,8 @@ class EPGPublicationSafetyTests(unittest.TestCase):
         refresh = (ROOT / ".github/workflows/epg-refresh.yml").read_text(encoding="utf-8")
         self.assertNotIn("LAST_GOOD_EPG_COMMIT", refresh)
         self.assertIn("HAVE_PUBLISHED_FALLBACK=false", refresh)
-        top_level, refresh_job = refresh.split("\njobs:", 1)
+        top_level, jobs = refresh.split("\njobs:", 1)
+        refresh_job = jobs.split("\n  # assets/dashboard.svg and reports", 1)[0]
         self.assertIn("group: epg-refresh-run-v2", top_level)
         self.assertIn("cancel-in-progress: false", top_level)
         self.assertNotIn("queue: max", top_level)
@@ -123,24 +126,30 @@ class EPGPublicationSafetyTests(unittest.TestCase):
         self.assertIn("MIN_CHANNEL_RETENTION = 0.95", gate)
         self.assertIn("old[\"window_channels\"]", gate)
 
-    def test_epg_dashboard_is_generated_after_rebase_to_avoid_concurrent_snapshot_conflicts(self):
+    def test_epg_dashboard_is_published_by_a_locked_job_after_the_refresh(self):
         refresh = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
-        self.assertGreater(
-            refresh.rfind("python scripts/generate_dashboard.py"),
-            refresh.rfind("git rebase origin/main"),
+        jobs = refresh.split("\njobs:", 1)[1]
+        refresh_job, dashboard_job = jobs.split("\n  # assets/dashboard.svg and reports", 1)
+        # The guide job must not write the shared dashboard any more.
+        self.assertNotIn("python scripts/generate_dashboard.py", refresh_job)
+        self.assertNotIn("assets/dashboard.svg", refresh_job)
+        # The dashboard job needs refresh, holds the shared lock and queues.
+        self.assertIn("needs: [daily_guard, refresh]", dashboard_job)
+        self.assertIn("group: iptv-playlist-main-writer-v5", dashboard_job)
+        self.assertIn("queue: max", dashboard_job)
+        # It checks out main only after acquiring the lock, then regenerates.
+        self.assertIn("ref: main", dashboard_job)
+        self.assertLess(
+            dashboard_job.index("git reset --hard origin/main"),
+            dashboard_job.index("python scripts/generate_dashboard.py"),
         )
 
-    def test_fresh_epg_dashboard_retry_regenerates_from_latest_main_without_rebase(self):
+    def test_fresh_epg_path_does_not_publish_a_dashboard_from_the_guide_job(self):
         refresh = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
         fast_path = refresh.split("A fresh EPG already exists", 1)[1].split("HAVE_PUBLISHED_FALLBACK=false", 1)[0]
-        self.assertIn("git reset --hard origin/main", fast_path)
-        self.assertIn("python scripts/validate_report_freshness.py --mode epg", fast_path)
-        self.assertIn("python scripts/generate_dashboard.py", fast_path)
-        self.assertNotIn("git rebase origin/main", fast_path)
-        self.assertLess(
-            fast_path.index("git reset --hard origin/main"),
-            fast_path.index("python scripts/generate_dashboard.py"),
-        )
+        self.assertNotIn("git push", fast_path)
+        self.assertNotIn("generate_dashboard.py", fast_path)
+        self.assertIn("exit 0", fast_path)
 
     def test_refresh_rejects_candidates_when_epg_inputs_change_during_build(self):
         refresh = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")

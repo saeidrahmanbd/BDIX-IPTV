@@ -1,3 +1,5 @@
+import sys as _sys, pathlib as _pathlib  # playlist safety guard
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent)); import playlist_guard  # noqa: E402,F401
 import json
 import os
 import subprocess
@@ -15,6 +17,20 @@ import reorganize_international_playlist as organizer  # noqa: E402
 
 def entry(name, group, url, extra=""):
     return f'#EXTINF:-1 tvg-id="{name}.xx" tvg-name="{name}" {extra}group-title="{group}",{name}\n{url}\n'
+
+
+def run_reorganizer(command, *, cwd, env=None, **kwargs):
+    """Run the organizer against a separate immutable snapshot of the fixture."""
+    work = Path(cwd)
+    playlist = work / "International-Playlist.m3u"
+    baseline = work / "baseline.pre-run.m3u"
+    if not baseline.exists():
+        baseline.write_bytes(playlist.read_bytes())
+    child_env = dict(os.environ)
+    if env:
+        child_env.update(env)
+    child_env["INTERNATIONAL_RECONCILE_BASELINE"] = str(baseline)
+    return subprocess.run(command, cwd=cwd, env=child_env, **kwargs)
 
 
 class ProtectedGuardTests(unittest.TestCase):
@@ -148,7 +164,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "International-Playlist.m3u").write_text(playlist, encoding="utf-8")
             Path(tmp, "reports").mkdir()
-            result = subprocess.run(
+            result = run_reorganizer(
                 [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)),
                 capture_output=True, text=True,
@@ -167,7 +183,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             Path(tmp, "International-Playlist.m3u").write_text(playlist, encoding="utf-8")
             Path(tmp, "reports").mkdir()
             env = dict(os.environ, PYTHONPATH=str(SCRIPTS))
-            r = subprocess.run([sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
+            r = run_reorganizer([sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                                cwd=ROOT if False else tmp, env=env, capture_output=True, text=True)
             self.assertEqual(r.returncode, 0, r.stderr)
             out = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
@@ -184,7 +200,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             Path(tmp, "reports").mkdir()
             Path(tmp, "logos").mkdir()
             Path(tmp, "logos", "world-cinema.png").write_bytes(b"logo")
-            result = subprocess.run(
+            result = run_reorganizer(
                 [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)), capture_output=True, text=True,
             )
@@ -210,7 +226,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "International-Playlist.m3u").write_text(header + rows, encoding="utf-8")
             Path(tmp, "reports").mkdir()
-            result = subprocess.run(
+            result = run_reorganizer(
                 [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)),
                 capture_output=True, text=True,
@@ -232,7 +248,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "International-Playlist.m3u").write_text(header + legacy, encoding="utf-8")
             Path(tmp, "reports").mkdir()
-            r = subprocess.run([sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")], cwd=tmp,
+            r = run_reorganizer([sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")], cwd=tmp,
                                env=dict(os.environ, PYTHONPATH=str(SCRIPTS)), capture_output=True, text=True)
             self.assertEqual(r.returncode, 0, r.stderr)
             out = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
@@ -253,7 +269,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "International-Playlist.m3u").write_text(header + four + duplicate_backup + five, encoding="utf-8")
             Path(tmp, "reports").mkdir()
-            result = subprocess.run(
+            result = run_reorganizer(
                 [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)), capture_output=True, text=True,
             )
@@ -286,7 +302,8 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             old_master = organizer.MASTER_PLAYLIST
             try:
                 organizer.MASTER_PLAYLIST = master_path
-                organizer.reconcile_country_groups_only(playlist_path)
+                baseline_text = playlist_path.read_text(encoding="utf-8-sig")
+                organizer.reconcile_country_groups_only(playlist_path, baseline_text=baseline_text)
             finally:
                 organizer.MASTER_PLAYLIST = old_master
             output = playlist_path.read_text(encoding="utf-8")
@@ -310,7 +327,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "International-Playlist.m3u").write_text(header + four + five, encoding="utf-8")
             Path(tmp, "reports").mkdir()
-            result = subprocess.run(
+            result = run_reorganizer(
                 [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)),
                 capture_output=True, text=True,
@@ -335,7 +352,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "International-Playlist.m3u").write_text(header + four, encoding="utf-8")
             Path(tmp, "reports").mkdir()
-            result = subprocess.run(
+            result = run_reorganizer(
                 [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)), capture_output=True, text=True,
             )
@@ -343,7 +360,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             four_output = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
 
             Path(tmp, "International-Playlist.m3u").write_text(header + five, encoding="utf-8")
-            result = subprocess.run(
+            result = run_reorganizer(
                 [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)), capture_output=True, text=True,
             )
@@ -375,7 +392,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
                 header + four_primary + orphan + same_channel_alternate, encoding="utf-8"
             )
             Path(tmp, "reports").mkdir()
-            result = subprocess.run(
+            result = run_reorganizer(
                 [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)), capture_output=True, text=True,
             )
@@ -400,7 +417,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "International-Playlist.m3u").write_text(header + adult_orphan, encoding="utf-8")
             Path(tmp, "reports").mkdir()
-            result = subprocess.run(
+            result = run_reorganizer(
                 [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)), capture_output=True, text=True,
             )
@@ -429,7 +446,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             Path(tmp, "reports").mkdir()
             Path(tmp, "logos").mkdir()
             Path(tmp, "logos", "espn.png").write_bytes(b"logo")
-            result = subprocess.run(
+            result = run_reorganizer(
                 [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)),
                 capture_output=True, text=True,
@@ -459,7 +476,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             Path(tmp, "logos").mkdir()
             for logo_name in ("foreign-movie.png", "bangladesh-news.png", "indian-sports.png", "indian-education-tv.png", "indian-cartoon-kids.png", "bangladesh-religious-alternate.png"):
                 Path(tmp, "logos", logo_name).write_bytes(b"logo")
-            result = subprocess.run([sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
+            result = run_reorganizer([sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)), capture_output=True, text=True)
             self.assertEqual(result.returncode, 0, result.stderr)
             out = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
@@ -478,7 +495,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             Path(tmp, "International-Playlist.m3u").write_text("#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n" + row, encoding="utf-8")
             Path(tmp, "reports").mkdir()
-            result = subprocess.run([sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
+            result = run_reorganizer([sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)), capture_output=True, text=True)
             self.assertEqual(result.returncode, 0, result.stderr)
             output = Path(tmp, "International-Playlist.m3u").read_text(encoding="utf-8")
@@ -500,7 +517,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
                 encoding="utf-8",
             )
             Path(tmp, "reports").mkdir()
-            result = subprocess.run(
+            result = run_reorganizer(
                 [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)),
                 capture_output=True, text=True,
@@ -533,7 +550,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             Path(tmp, "logos").mkdir()
             Path(tmp, "logos", "1-international.png").write_bytes(b"logo")
             Path(tmp, "logos", "russia-movie.png").write_bytes(b"logo")
-            result = subprocess.run(
+            result = run_reorganizer(
                 [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)),
                 capture_output=True, text=True,
@@ -559,7 +576,7 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
                 "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n" + row, encoding="utf-8"
             )
             Path(tmp, "reports").mkdir()
-            result = subprocess.run(
+            result = run_reorganizer(
                 [sys.executable, str(SCRIPTS / "reorganize_international_playlist.py")],
                 cwd=tmp, env=dict(os.environ, PYTHONPATH=str(SCRIPTS)),
                 capture_output=True, text=True,

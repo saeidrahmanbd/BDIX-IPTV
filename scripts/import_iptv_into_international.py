@@ -2,7 +2,9 @@
 """One-time import of IPTV primary playlist rows into International before reorganization."""
 from pathlib import Path
 import json
+import os
 import sys
+import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -52,7 +54,21 @@ def main():
     merged = header + [line for block in source_rows + existing_rows for line in block]
     TARGET.write_text("\n".join(merged) + "\n", encoding="utf-8")
     organizer.PLAYLIST = TARGET
-    organizer.main()
+    fd, baseline_name = tempfile.mkstemp(prefix="international-import-baseline-", suffix=".m3u")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as baseline_file:
+            baseline_file.write(target_text)
+        previous_baseline = os.environ.get(organizer.RECONCILE_BASELINE_ENV)
+        os.environ[organizer.RECONCILE_BASELINE_ENV] = baseline_name
+        try:
+            organizer.main()
+        finally:
+            if previous_baseline is None:
+                os.environ.pop(organizer.RECONCILE_BASELINE_ENV, None)
+            else:
+                os.environ[organizer.RECONCILE_BASELINE_ENV] = previous_baseline
+    finally:
+        Path(baseline_name).unlink(missing_ok=True)
     # Reapply the canonical dated heading after every import/reorganization.
     from enforce_playlist_attribution import enforce
     enforce(TARGET)

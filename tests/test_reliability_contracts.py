@@ -1,3 +1,5 @@
+import sys as _sys, pathlib as _pathlib  # playlist safety guard
+_sys.path.insert(0, str(_pathlib.Path(__file__).resolve().parent)); import playlist_guard  # noqa: E402,F401
 import json
 import re
 import sqlite3
@@ -98,8 +100,11 @@ class ReliabilityFoundationTests(unittest.TestCase):
                     # after rebasing; it must not hold the shared playlist-writer lock.
                     self.assertIn("cancel-in-progress: false", top_level)
                     self.assertNotIn("queue: max", top_level)
-                    self.assertNotIn("group: iptv-playlist-main-writer-v5", writer_jobs)
-                    self.assertIn("validate_report_freshness.py --mode epg", writer_jobs)
+                    refresh_body = writer_jobs.split("\n  # assets/dashboard.svg and reports", 1)[0]
+                    self.assertNotIn("group: iptv-playlist-main-writer-v5", refresh_body)
+                    self.assertIn("validate_report_freshness.py --mode epg", refresh_body)
+                    # The dashboard snapshot moved to a locked job that runs after it.
+                    self.assertIn("group: iptv-playlist-main-writer-v5", writer_jobs.split("\n  # assets/dashboard.svg and reports", 1)[1])
                     continue
                 self.assertIn("cancel-in-progress: false", top_level)
                 if item["id"] in {"playlist_logo_localization", "iptv_playlist_maintenance"}:
