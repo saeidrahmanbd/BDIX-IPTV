@@ -24300,11 +24300,11 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-28",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
-      "last_ok_date": "2026-12-26",
+      "last_ok_date": "2026-12-28",
       "last_failure_date": "2026-12-20",
-      "consecutive_inconclusive": 2
+      "consecutive_inconclusive": 0
     },
     "111d1e0ab8be3392c153e9f2a495cd6ed5639344069421c0e3dacef467938dcd": {
       "name": "TV2 Kids",
