@@ -1027,6 +1027,13 @@ def is_owner_approved_generated_fallback(playlist, meta, channel, logo, registry
     )
 
 
+def retain_approved_fallback_line(line, logo):
+    """Keep an owner-approved fallback row; upgrade only a relative logos/ reference."""
+    if str(logo or "").startswith("logos/"):
+        return set_logo(line, absolute_logo_reference(logo))
+    return line
+
+
 def find_registered_logo(playlist_name, meta, channel):
     try:
         registry = json.loads(REGISTRY_PATH.read_text(encoding="utf-8")) if REGISTRY_PATH.exists() else {}
@@ -1310,7 +1317,10 @@ def main():
                 output.append(line)
                 continue
             if is_owner_approved_generated_fallback(playlist, attrs, channel, current, current_registry):
-                output.append(line)
+                # The approved fallback itself is kept unchanged, but its reference form
+                # is normalised like every other local logo: relative logos/ becomes the
+                # canonical raw URL. Leaving it relative fails logo validation.
+                output.append(retain_approved_fallback_line(line, current))
                 continue
             # Existing repository-relative references are upgraded in place to the
             # absolute raw URL when the asset they name is still valid.

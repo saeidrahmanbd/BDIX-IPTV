@@ -318,10 +318,15 @@ class OwnerApprovedSkyCinemaFallbackTests(unittest.TestCase):
                     meta = dict(re.findall(r'([\w-]+)="([^"]*)"', line))
                     matching.append(meta)
                 self.assertEqual(len(matching), 2)
-                # Playlist rows intentionally use repository-local relative logo paths;
-                # provenance registry keys use the equivalent canonical raw GitHub URL.
-                allowed_logo_refs = {f"logos/{filename}", logo_url}
-                self.assertTrue(all(meta.get("tvg-logo") in allowed_logo_refs for meta in matching))
+                # The committed playlist keeps the repair workflow's output: a relative
+                # logos/ path is normalised to the canonical raw URL on every run.
+                # Compare the normalised form, which is what logo validation sees.
+                normalised = [
+                    repair.absolute_logo_reference(meta["tvg-logo"])
+                    if meta.get("tvg-logo", "").startswith("logos/") else meta.get("tvg-logo")
+                    for meta in matching
+                ]
+                self.assertTrue(all(logo == logo_url for logo in normalised), normalised)
                 self.assertTrue(repair.is_fully_decodable_png(ROOT / "logos" / filename))
                 key = f"International-Playlist.m3u|{channel_id}|{channel}|{logo_url}"
                 self.assertIn(key, registry)
@@ -351,6 +356,86 @@ class OwnerApprovedSkyCinemaFallbackTests(unittest.TestCase):
                 self.assertFalse(repair.is_owner_approved_generated_fallback(
                     "International-Playlist.m3u", meta, channel, logo_url, {}
                 ))
+
+
+
+# Exact rows from the failed run's playlist (International-Playlist.m3u at 8e9de6a):
+# the owner-approved Sky Cinema fallbacks, in International and in Backup.
+FAILED_RUN_APPROVED_FALLBACK_ROWS = [
+    '#EXTINF:-1 tvg-id="SkyCinemaComedy.it@SD" channel-id="SkyCinemaComedy.it@SD" tvg-language="und" tvg-logo="logos/generated-fallback-sky-cinema-comedy.png" tvg-country="IT" tvg-content="Movies" group-title="Italy" tvg-name="Sky Cinema Comedy",Sky Cinema Comedy',
+    "http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8",
+    '#EXTINF:-1 tvg-id="SkyCinemaDrama.it@SD" channel-id="SkyCinemaDrama.it@SD" tvg-language="und" tvg-logo="logos/generated-fallback-sky-cinema-drama.png" tvg-country="IT" tvg-content="Movies" group-title="Italy" tvg-name="Sky Cinema Drama",Sky Cinema Drama',
+    "http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8",
+    '#EXTINF:-1 tvg-id="SkyCinemaComedy.it@SD" channel-id="SkyCinemaComedy.it@SD" tvg-logo="logos/generated-fallback-sky-cinema-comedy.png" tvg-country="IT" group-title="Backup" tvg-name="Sky Cinema Comedy",Sky Cinema Comedy',
+    "http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8",
+    '#EXTINF:-1 tvg-id="SkyCinemaDrama.it@SD" channel-id="SkyCinemaDrama.it@SD" tvg-logo="logos/generated-fallback-sky-cinema-drama.png" tvg-country="IT" group-title="Backup" tvg-name="Sky Cinema Drama",Sky Cinema Drama',
+    "http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8",
+]
+
+
+class ApprovedFallbackReferenceTests(unittest.TestCase):
+    """Regression for the 2026-12-27 logo localization failure (run 52046088399).
+
+    The four approved Sky Cinema fallback rows were returned byte-for-byte, so they
+    kept repository-relative logos/ references, which logo validation rejects.
+    """
+
+    def _text(self, lines):
+        return "#EXTM3U\n" + "\n".join(lines) + "\n"
+
+    def _repaired(self):
+        out = []
+        for i in range(0, len(FAILED_RUN_APPROVED_FALLBACK_ROWS), 2):
+            line, url = FAILED_RUN_APPROVED_FALLBACK_ROWS[i], FAILED_RUN_APPROVED_FALLBACK_ROWS[i + 1]
+            current = re.search(r'tvg-logo="([^"]*)"', line).group(1)
+            out.append(repair.retain_approved_fallback_line(line, current))
+            out.append(url)
+        return out
+
+    def test_failed_rows_reproduce_the_relative_reference_failure(self):
+        import validate_logo_references as validator  # noqa: E402
+        result = validator.validate_playlist(
+            "International-Playlist.m3u", self._text(FAILED_RUN_APPROVED_FALLBACK_ROWS), {}, root=ROOT
+        )
+        self.assertEqual(result["summary"]["relative_logo_refs"], 4)
+
+    def test_helper_upgrades_each_failed_row_to_its_canonical_raw_url(self):
+        repaired = self._repaired()
+        for i in range(0, len(repaired), 2):
+            with self.subTest(row=repaired[i].split(",")[-1]):
+                logo = re.search(r'tvg-logo="([^"]*)"', repaired[i]).group(1)
+                self.assertEqual(logo, repair.raw_url(logo.rsplit("/", 1)[-1]))
+                self.assertTrue(logo.startswith(repair.RAW_BASE))
+
+    def test_helper_keeps_group_identity_name_and_stream_url_of_each_row(self):
+        before = FAILED_RUN_APPROVED_FALLBACK_ROWS
+        after = self._repaired()
+        for i in range(0, len(before), 2):
+            with self.subTest(row=before[i].split(",")[-1]):
+                self.assertEqual(re.search(r'group-title="([^"]*)"', after[i]).group(1),
+                                 re.search(r'group-title="([^"]*)"', before[i]).group(1))
+                self.assertEqual(re.search(r'tvg-id="([^"]*)"', after[i]).group(1),
+                                 re.search(r'tvg-id="([^"]*)"', before[i]).group(1))
+                self.assertEqual(after[i].split(",")[-1], before[i].split(",")[-1])
+                self.assertEqual(after[i + 1], before[i + 1])  # stream URL untouched
+
+    def test_repaired_failed_rows_pass_logo_reference_validation(self):
+        import validate_logo_references as validator  # noqa: E402
+        registry = json.loads((ROOT / "reports/logo-source-registry.json").read_text(encoding="utf-8"))
+        result = validator.validate_playlist(
+            "International-Playlist.m3u", self._text(self._repaired()), registry, root=ROOT
+        )
+        self.assertEqual(result["summary"]["relative_logo_refs"], 0)
+        self.assertEqual(result["summary"]["invalid_or_blocked_refs"], 0, result["invalid"])
+        self.assertEqual(result["summary"]["non_png_refs"], 0)
+
+    def test_helper_leaves_rows_without_a_relative_reference_byte_identical(self):
+        raw = ('#EXTINF:-1 tvg-id="SkyCinemaComedy.it@SD" tvg-logo="'
+               + repair.raw_url("generated-fallback-sky-cinema-comedy.png")
+               + '" group-title="Backup" tvg-name="Sky Cinema Comedy",Sky Cinema Comedy')
+        self.assertEqual(repair.retain_approved_fallback_line(raw, repair.raw_url("generated-fallback-sky-cinema-comedy.png")), raw)
+        no_logo = '#EXTINF:-1 tvg-id="SkyCinemaComedy.it@SD" group-title="Backup",Sky Cinema Comedy'
+        self.assertEqual(repair.retain_approved_fallback_line(no_logo, ""), no_logo)
 
 
 if __name__ == "__main__":
