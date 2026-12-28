@@ -201,6 +201,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_epg_source_rights.py'
           python -m unittest discover -s tests -p 'test_official_epg_sources.py'
           python -m unittest discover -s tests -p 'test_critical_epg_source_monitor.py'
+          python -m unittest discover -s tests -p 'test_epg_private_source_diagnostics.py'
           python -m unittest discover -s tests -p 'test_epg_timing_offsets.py'
           python -m unittest discover -s tests -p 'test_report_freshness.py'
           python -m unittest discover -s tests -p 'test_dashboard_freshness.py'
