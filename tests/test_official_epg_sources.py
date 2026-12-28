@@ -71,7 +71,7 @@ class RtvArticleLinkParserTests(unittest.TestCase):
         )
         self.assertEqual(links, [])
 
-    def test_daily_schedule_discovered_from_social_media_listing(self):
+    def test_daily_schedule_discovered_from_current_entertainment_listing(self):
         from io import BytesIO
         from unittest.mock import patch
         from urllib.error import URLError
@@ -108,9 +108,9 @@ class RtvArticleLinkParserTests(unittest.TestCase):
             programmes = fetch_rtv_programmes(now)
 
         self.assertEqual(open_url.call_count, 3)
-        self.assertIn(
-            "feed/atom/social-media",
+        self.assertEqual(
             open_url.call_args_list[1].args[0].full_url,
+            "https://rtvonline.com/entertainment/rtv",
         )
         self.assertGreaterEqual(len(programmes), 8)
         self.assertTrue(all(item["channel_id"] == "RTV.bd" for item in programmes))

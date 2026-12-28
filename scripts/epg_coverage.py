@@ -171,7 +171,12 @@ def source_label(src):
 
 def source_error(src, exc):
     if source_label(src) == PRIVATE_SOURCE_LABEL:
-        return "details suppressed for private source"
+        # Expose only the HTTP status/class for private endpoints. Never print
+        # the secret URL, redirect target, response body, or credentials.
+        code = getattr(exc, "code", None)
+        if isinstance(code, int):
+            return f"{type(exc).__name__} HTTP {code}"
+        return type(exc).__name__
     return str(exc)[:220]
 
 

@@ -10,11 +10,12 @@ permissions:
   contents: read
 
 concurrency:
-  group: stage2-isolated-validation-${{ github.event.pull_request.number || github.ref }}
+  group: stage2-isolated-validation-${{ github.event.pull_request.number || github.ref }}-${{ github.sha }}
   cancel-in-progress: false
 
 jobs:
   validate:
+    name: stage2-validation
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:

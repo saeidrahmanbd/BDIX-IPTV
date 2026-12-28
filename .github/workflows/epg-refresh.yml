@@ -29,6 +29,7 @@ on:
       - reports/epg-channel-mapping.csv
       - scripts/*epg*.py
       - scripts/official_epg_sources.py
+      - scripts/audit_critical_epg_sources.py
       - scripts/generate_dashboard.py
       - tests/test_*epg*.py
   schedule:
@@ -184,7 +185,7 @@ jobs:
         if: steps.superseded_guard.outputs.skip != 'true'
         run: |
           set -euo pipefail
-          python -m py_compile scripts/epg_coverage.py scripts/epg_source_cache.py scripts/generate_epg.py scripts/run_generate_epg.py scripts/fetch_iptv_org_epg.py scripts/augment_epg_mapping_from_additional_sources.py scripts/augment_epg_mapping_from_iptv_org.py scripts/update_epg_published_coverage.py scripts/epg_publish_gate_v2.py scripts/validate_epg_freshness.py scripts/validate_report_freshness.py scripts/epg_refresh_needed.py scripts/check_epg_source_rights.py scripts/generate_dashboard.py scripts/iptv_group_order.py scripts/international_group_order.py
+          python -m py_compile scripts/audit_critical_epg_sources.py scripts/epg_coverage.py scripts/epg_source_cache.py scripts/generate_epg.py scripts/run_generate_epg.py scripts/fetch_iptv_org_epg.py scripts/augment_epg_mapping_from_additional_sources.py scripts/augment_epg_mapping_from_iptv_org.py scripts/update_epg_published_coverage.py scripts/epg_publish_gate_v2.py scripts/validate_epg_freshness.py scripts/validate_report_freshness.py scripts/epg_refresh_needed.py scripts/check_epg_source_rights.py scripts/generate_dashboard.py scripts/iptv_group_order.py scripts/international_group_order.py
           python -m unittest discover -s tests -p 'test_epg_refresh_needed.py'
           python -m unittest discover -s tests -p 'test_epg_config.py'
           python -m unittest discover -s tests -p 'test_main_playlist_group_order.py'
@@ -199,11 +200,14 @@ jobs:
           python -m unittest discover -s tests -p 'test_epg_publication_safety.py'
           python -m unittest discover -s tests -p 'test_epg_source_rights.py'
           python -m unittest discover -s tests -p 'test_official_epg_sources.py'
+          python -m unittest discover -s tests -p 'test_critical_epg_source_monitor.py'
+          python -m unittest discover -s tests -p 'test_epg_private_source_diagnostics.py'
           python -m unittest discover -s tests -p 'test_epg_timing_offsets.py'
           python -m unittest discover -s tests -p 'test_report_freshness.py'
           python -m unittest discover -s tests -p 'test_dashboard_freshness.py'
       - name: Regenerate, validate and publish XMLTV
         if: steps.superseded_guard.outputs.skip != 'true'
+        id: epg_publish
         shell: bash
         env:
           M3U4U_XMLTV_URL: ${{ secrets.M3U4U_XMLTV_URL }}
@@ -335,6 +339,9 @@ jobs:
           done
           echo '::error::Could not publish EPG after 3 attempts.'
           exit 1
+      - name: Monitor critical EPG source health
+        if: steps.superseded_guard.outputs.skip != 'true' && steps.epg_publish.outcome == 'success'
+        run: python scripts/audit_critical_epg_sources.py reports/epg-source-audit.md
       - name: Upload EPG freshness diagnostic
         if: always() && steps.superseded_guard.outputs.skip != 'true'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
