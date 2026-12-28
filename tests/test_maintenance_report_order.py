@@ -379,7 +379,7 @@ class MaintenanceReportOrderTests(unittest.TestCase):
         ):
             self.assertNotIn(redundant_source, epg)
         self.assertIn("needs.daily_guard.outputs.should_run == 'true'", epg)
-        self.assertIn("github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success'", epg)
+        self.assertIn("github.event_name == 'workflow_run' && needs.verify_upstream.outputs.verified == 'true'", epg)
         self.assertIn("!startsWith(github.event.head_commit.message, '[master-audit]')", epg)
         self.assertIn("!startsWith(github.event.head_commit.message, 'Run IPTV playlist maintenance')", epg)
 
