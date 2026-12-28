@@ -1,14 +1,14 @@
 # International Channel Discovery
 
-- Last scan: 2026-12-28T05:52:02+06:00 (Asia/Dhaka)
+- Last scan: 2026-12-29T05:41:18+06:00 (Asia/Dhaka)
 - Source: `https://iptv-org.github.io/iptv/index.category.m3u`
-- Source records parsed: 12149
-- Existing playlist records: 4238
+- Source records parsed: 11793
+- Existing playlist records: 4231
 - Existing stream blocks preserved byte-for-byte and in their original relative order.
-- Exact source URLs already in playlist: 2279
+- Exact source URLs already in playlist: 2244
 - Duplicate URLs within source feed: 0
-- New eligible source records after URL/policy filtering: 93
-New International discovery accepts only clearly identified Movies and Music channels from any verified country. First-time eligible identities enter permanent groups; verified alternate streams for represented identities enter Backup. News, Sports, Kids, Religious, Documentary/Wildlife, Fashion, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. No automatic promotion occurs; existing permanent, Review and Backup rows remain unchanged.
+- New eligible source records after URL/policy filtering: 77
+New International discovery accepts only clearly identified Movies and Music channels from any verified country. First-time eligible identities enter permanent groups; verified alternate streams for represented identities enter Backup. Fashion channels are always permitted in International. News, Sports, Kids, Religious, Documentary/Wildlife, general entertainment, TV-series and ambiguous or unverified genre candidates are rejected. No automatic promotion occurs; existing permanent, Review and Backup rows remain unchanged.
 - Verified first-time identities are assigned to permanent groups; verified alternates for represented identities are assigned to Backup.
 - No discovery queue is used; candidates are classified directly into permanent groups or Backup.
 - Ambiguous, unknown-country, dead, inconclusive and prohibited candidates remain out of automatic queues and are reported as rejected/held.
@@ -30,30 +30,30 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Rejections
 
-- Fashion TV is outside the Movies/Music-only discovery policy: 1
 - Indian news channel is prohibited: 291
 - Indian religious channel is prohibited: 122
-- News is outside the Movies/Music-only discovery policy: 770
+- News is outside the Movies/Music-only discovery policy: 756
 - Pakistani news channel is prohibited: 17
 - Pakistani religious channel is prohibited: 15
 - TV series is not a dedicated Movie/Music channel: 24
-- channel is not clearly Movies or Music: 47
-- channel is not clearly dedicated to Movies or Music: 40
-- country is unknown or ambiguous: 13
-- general entertainment is not a dedicated Movie/Music channel: 64
+- channel is not clearly Movies or Music: 43
+- channel is not clearly dedicated to Movies or Music: 37
+- country is unknown or ambiguous: 11
+- general entertainment is not a dedicated Movie/Music channel: 55
+- identity exists only in non-primary/holding or non-Movies/Music group(s): Backup, Indian Entertainment: 1
 - identity exists only in non-primary/holding or non-Movies/Music group(s): Backup, Review: 1
-- identity exists only in non-primary/holding or non-Movies/Music group(s): Review: 38
+- identity exists only in non-primary/holding or non-Movies/Music group(s): Review: 25
 - known Indian prohibited brand/category is prohibited: 19
-- non-Movie/Music genre is outside the discovery policy: 1516
+- non-Movie/Music genre is outside the discovery policy: 1369
 - non-real/test channel: 1
 - permanently banned channel: 16
-- source category is not Movies or Music: 6454
+- source category is not Movies or Music: 6324
 - test/VOD/non-TV name: 306
-- unsafe or tokenized URL: 109
+- unsafe or tokenized URL: 110
 
 ## Stream verification
 
-- Run timestamp: 2026-12-28T05:53:03+06:00
+- Run timestamp: 2026-12-29T05:42:18+06:00
 - Mode: international
 - New discovery entries probed: 6
 - Verified live media responses: 0
@@ -91,9 +91,9 @@ Only authentic local /logos/ assets are assigned to new candidates; no remote, i
 
 ## Final validation
 
-- Run timestamp: 2026-12-28T05:53:04+06:00
+- Run timestamp: 2026-12-29T05:42:20+06:00
 - Validation status: PASS
-- M3U entries parsed: 4238
+- M3U entries parsed: 4231
 - Malformed EXTINF/URL pairs: 0
 - Duplicate stream URLs: 0
 - International permanent group order ordering: passed
