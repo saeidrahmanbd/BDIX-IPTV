@@ -15,6 +15,7 @@ concurrency:
 
 jobs:
   validate:
+    name: stage2-validation
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
