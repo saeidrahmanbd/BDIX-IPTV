@@ -102,6 +102,7 @@
     "logos/external.png",
     "logos/f/439.png",
     "logos/fake.png",
+    "logos/fashion-tv.png",
     "logos/foreign-movie.png",
     "logos/four-in-a-bed-f31d1bef18505e957377.jpg",
     "logos/fr/GenerationsTV.fr.png",
@@ -159,6 +160,7 @@
     "logos/main/misc/vod/rakuten-viki-vod.png",
     "logos/mas-network-television-1c7b0c628c967018b361.jpg",
     "logos/mei-ah-movie-channel-1080p-427874b362.png",
+    "logos/missing-adult.png",
     "logos/missing-review-logo.png",
     "logos/missing.png",
     "logos/missing.svg",
@@ -556,6 +558,9 @@
     "logos/fake.png": [
       "tests/test_validate_logo_references.py"
     ],
+    "logos/fashion-tv.png": [
+      "tests/test_international_discovery_policy.py"
+    ],
     "logos/foreign-movie.png": [
       "tests/test_international_protected_guard.py"
     ],
@@ -752,6 +757,9 @@
     ],
     "logos/mei-ah-movie-channel-1080p-427874b362.png": [
       "scripts/migrate_external_logos_fixed.py"
+    ],
+    "logos/missing-adult.png": [
+      "tests/test_master_adult_protection.py"
     ],
     "logos/missing-review-logo.png": [
       "tests/test_logo_repair_source_hints.py"
@@ -9537,6 +9545,7 @@
     ],
     "logos/celestial-classic-movies-f719f9755a6a12a554e7.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/celestial-movies-ed30baf6b6d7f3161498.png": [
@@ -11197,6 +11206,7 @@
     ],
     "logos/ebc-movie-84145ada2f3f905bdcb1.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png": [
@@ -11337,6 +11347,7 @@
     ],
     "logos/enterr-10-bangla-756683ca42ed0e4edc69.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/enterr-10-rangeela-8380bfa472a03846386c.png": [
@@ -11603,7 +11614,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/etv-telugu.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/eu-music-1080p-bd9e22bbe8.png": [
       "International-Playlist.m3u",
@@ -15862,6 +15874,7 @@
     ],
     "logos/now-baogu-movies-de81201ebf0f14cbd994.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/now-rock.png": [
@@ -21040,6 +21053,7 @@
     ],
     "logos/videoland-movie-1abe1d6ea64582fcd6ef.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/vii-media-f846eef4fa28daa1283a.png": [
@@ -22205,7 +22219,8 @@
       "International-Playlist.m3u",
       "README.md",
       "docs/index.html",
-      "reports/logo-authenticity-manifest.json"
+      "reports/logo-authenticity-manifest.json",
+      "tests/test_amar_bangla_identity.py"
     ],
     "logos/amc-afghanistan-1080p.png": [
       "International-Playlist.m3u",
@@ -23882,6 +23897,7 @@
     ],
     "logos/celestial-classic-movies-f719f9755a6a12a554e7.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/celestial-movies-ed30baf6b6d7f3161498.png": [
@@ -25555,6 +25571,7 @@
     ],
     "logos/ebc-movie-84145ada2f3f905bdcb1.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png": [
@@ -25695,6 +25712,7 @@
     ],
     "logos/enterr-10-bangla-756683ca42ed0e4edc69.png": [
       "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/enterr-10-rangeela-8380bfa472a03846386c.png": [
@@ -25965,7 +25983,8 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/etv-telugu.png": [
-      "IPTV-Playlist.m3u"
+      "IPTV-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json"
     ],
     "logos/eu-music-1080p-bd9e22bbe8.png": [
       "International-Playlist.m3u",
@@ -30252,6 +30271,7 @@
     ],
     "logos/now-baogu-movies-de81201ebf0f14cbd994.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/now-rock.png": [
@@ -35465,6 +35485,7 @@
     ],
     "logos/videoland-movie-1abe1d6ea64582fcd6ef.png": [
       "International-Playlist.m3u",
+      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/vii-media-f846eef4fa28daa1283a.png": [
