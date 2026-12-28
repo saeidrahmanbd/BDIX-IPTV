@@ -2773,29 +2773,29 @@ https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #EXTINF:-1 tvg-id="Zoom.in" tvg-name="Zoom" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zoom-tv.png" channel-id="Zoom.in" tvg-country="IN" tvg-language="hin" group-title="Backup",Zoom
 https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
-#EXTINF:-1 tvg-id="SteelbirdMusic.in" tvg-name="Steelbird Music ᴴᴰ" tvg-country="IN" x-discovery-source-country="IN" group-title="New Channels",Steelbird Music ᴴᴰ
+#EXTINF:-1 tvg-id="SteelbirdMusic.in" tvg-name="Steelbird Music ᴴᴰ" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/steelbird-music.png" group-title="New Channels",Steelbird Music ᴴᴰ
 https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
-#EXTINF:-1 tvg-id="B4UBhojpuri.in@SD" tvg-name="B4U Bhojpuri" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",B4U Bhojpuri
+#EXTINF:-1 tvg-id="B4UBhojpuri.in@SD" tvg-name="B4U Bhojpuri" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/b4u-bhojpuri.png" group-title="New Backups",B4U Bhojpuri
 https://streams.tangotv.in/B4UBHOJPURI/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="BalleBalle.in@HD" tvg-name="Balle Balle HD (1080p)" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",Balle Balle HD (1080p)
+#EXTINF:-1 tvg-id="BalleBalle.in@HD" tvg-name="Balle Balle HD (1080p)" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/balle-balle.png" group-title="New Backups",Balle Balle HD (1080p)
 https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="DDMizoram.in" tvg-name="DD Mizoram" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",DD Mizoram
+#EXTINF:-1 tvg-id="DDMizoram.in" tvg-name="DD Mizoram" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dd-mizoram.png" group-title="New Backups",DD Mizoram
 https://fta.ektv.in/live/381/master.m3u8
-#EXTINF:-1 tvg-id="Enterr10Bangla.in" tvg-name="Enterr 10 Bangla" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",Enterr 10 Bangla
+#EXTINF:-1 tvg-id="Enterr10Bangla.in" tvg-name="Enterr 10 Bangla" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/enterr-10-bangla-756683ca42ed0e4edc69.png" group-title="New Backups",Enterr 10 Bangla
 https://fta.ektv.in/live/658/master.m3u8
-#EXTINF:-1 tvg-id="ETVBeats.in" tvg-name="ETV Beats" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",ETV Beats
+#EXTINF:-1 tvg-id="ETVBeats.in" tvg-name="ETV Beats" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-beats-1080p-aa1d38c3fd.png" group-title="New Backups",ETV Beats
 https://amg00871-amg00871c3-amgplt0173.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00871-amg00871c3-amgplt0173/playlist.m3u8
-#EXTINF:-1 tvg-id="ETVPlus.in" tvg-name="ETV Plus" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",ETV Plus
+#EXTINF:-1 tvg-id="ETVPlus.in" tvg-name="ETV Plus" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-plus.png" group-title="New Backups",ETV Plus
 https://d2qbg25361k63d.cloudfront.net/7d95c8f44ab14e1196e5c2df9189b33a/etvL76H6_5.m3u8
-#EXTINF:-1 tvg-id="ETVTelugu.in" tvg-name="ETV Telugu" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",ETV Telugu
+#EXTINF:-1 tvg-id="ETVTelugu.in" tvg-name="ETV Telugu" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/etv-telugu.png" group-title="New Backups",ETV Telugu
 https://d10e3zmc81rrji.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_HD_H264-4_cloud_in/index.m3u8
-#EXTINF:-1 tvg-id="KhushbooBangla.in" tvg-name="Khushboo Bangla" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",Khushboo Bangla
+#EXTINF:-1 tvg-id="KhushbooBangla.in" tvg-name="Khushboo Bangla" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/khushboo-bangla.png" group-title="New Backups",Khushboo Bangla
 https://fta.ektv.in/live/375/master.m3u8
-#EXTINF:-1 tvg-id="MahaaMax.in" tvg-name="Mahaa Max" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",Mahaa Max
+#EXTINF:-1 tvg-id="MahaaMax.in" tvg-name="Mahaa Max" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mahaa-max.png" group-title="New Backups",Mahaa Max
 https://samitaorigin.tangotv.in/MAHAAMAX/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="PasandTV.in" tvg-name="Pasand TV" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",Pasand TV
+#EXTINF:-1 tvg-id="PasandTV.in" tvg-name="Pasand TV" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pasand-tv.png" group-title="New Backups",Pasand TV
 https://fta.ektv.in/live/708/master.m3u8
-#EXTINF:-1 tvg-id="Spondon.in" tvg-name="Spondon" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",Spondon
+#EXTINF:-1 tvg-id="Spondon.in" tvg-name="Spondon" tvg-country="IN" x-discovery-source-country="IN" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/spondon.png" group-title="New Backups",Spondon
 https://stream.ottlive.co.in/spondon/index.m3u8
 #EXTINF:-1 tvg-id="TheMovieClub.in@HD" tvg-name="The Movie Club" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/the-movie-club.png" tvg-country="IN" x-discovery-source-country="IN" group-title="New Backups",The Movie Club
 https://d2tiq0lnb179mp.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gp7rpz72nscfl/TMC_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf&pb_type=pb-gp7rpz72nscfl_cloudfront

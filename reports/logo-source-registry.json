@@ -7153,5 +7153,30 @@
     "status": "third_party_verified",
     "source_url": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
     "notes": "IPTV-org exact ID: VH010RobotMusicTelevision.us IPTV-org public logo dataset Source page: https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp"
+  },
+  "IPTV-Playlist.m3u|Enterr10Bangla.in|Enterr 10 Bangla|logos/enterr-10-bangla-756683ca42ed0e4edc69.png": {
+    "status": "third_party_verified",
+    "source_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ENTERR10_BANGLA/images/LOGO_HD/image.png",
+    "notes": "IPTV-org exact ID: Enterr10Bangla.in IPTV-org public logo dataset Source page: https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ENTERR10_BANGLA/images/LOGO_HD/image.png"
+  },
+  "International-Playlist.m3u|CelestialClassicMovies.hk@SD|Celestial Classic Movies|logos/celestial-classic-movies-f719f9755a6a12a554e7.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/1VhXilw.png",
+    "notes": "IPTV-org exact ID: CelestialClassicMovies.hk IPTV-org public logo dataset Source page: https://i.imgur.com/1VhXilw.png"
+  },
+  "International-Playlist.m3u|EBCMovie.tw@SD|EBC Movie|logos/ebc-movie-84145ada2f3f905bdcb1.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/wCHFqoD.png",
+    "notes": "IPTV-org exact ID: EBCMovie.tw IPTV-org public logo dataset Source page: https://i.imgur.com/wCHFqoD.png"
+  },
+  "International-Playlist.m3u|nowBaoguMovies.hk@SD|now Baogu Movies|logos/now-baogu-movies-de81201ebf0f14cbd994.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/3BnztrM.png",
+    "notes": "IPTV-org exact ID: nowBaoguMovies.hk IPTV-org public logo dataset Source page: https://i.imgur.com/3BnztrM.png"
+  },
+  "International-Playlist.m3u|VideolandMovie.tw@SD|Videoland Movie|logos/videoland-movie-1abe1d6ea64582fcd6ef.png": {
+    "status": "third_party_verified",
+    "source_url": "https://i.imgur.com/nrurO3e.png",
+    "notes": "IPTV-org exact ID: VideolandMovie.tw IPTV-org public logo dataset Source page: https://i.imgur.com/nrurO3e.png"
   }
 }

@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-28T00:17:37+00:00**
+Generated: **2026-12-28T05:58:46+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **ad721b8f5b2c142901f62df7f1d929ae89e69470e93dbd991b592a2348a31c66**
-- International-Playlist.m3u SHA-256: **844afeb3ca3da7b5170f039d97f5165e1907e38cba143d8fd4ccfc76d8719181**
+- IPTV-Playlist.m3u SHA-256: **184f3f9bef6661bc23282a7844c81e0af427f75129c6b50e1415725167bb2ccc**
+- International-Playlist.m3u SHA-256: **a66e4a36e88832dab913cad1fef38fd44118581893da1b13ee06ebc4f7439164**
 
 ## Summary
 
@@ -17,8 +17,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 - Raster assets over 153600 bytes: **2**
 - Raster/SVG assets with short side under 64 px: **178**
 - Exact-byte duplicate asset clusters: **792**
-- Playlist references whose asset stem differs from the normalized channel name: **2064**
-- Unreferenced image assets immediately inside logos/: **1207** (not deleted; other tooling or playlists may use them)
+- Playlist references whose asset stem differs from the normalized channel name: **2066**
+- Unreferenced image assets immediately inside logos/: **1206** (not deleted; other tooling or playlists may use them)
 - Technical read/repair errors: **1**
 
 ## Safe repairs applied
@@ -1552,6 +1552,8 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
 | IPTV-Playlist.m3u | Zoom | zoom-tv.png | Backup |
+| IPTV-Playlist.m3u | Balle Balle HD (1080p) | balle-balle.png | New Backups |
+| IPTV-Playlist.m3u | Pasand TV | pasand-tv.png | New Backups |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
 | IPTV-Playlist.m3u | 9X Jalwa | jalwa.png | Review |
