@@ -1,7 +1,7 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-28T00:17:40+00:00**
-Source playlist SHA-256: **ad721b8f5b2c142901f62df7f1d929ae89e69470e93dbd991b592a2348a31c66**
+Generated: **2026-12-28T06:07:52+00:00**
+Source playlist SHA-256: **67819ed64e05eb40e565ff612f944bd860327ab81da19c1ee733f5bfeeae9af0**
 
 Status: **PASS**
 
@@ -30,12 +30,12 @@ Status: **PASS**
 - Entries missing tvg-language: **13**
 - Raw resolution/geoblock name tags: **1**
 - Missing logos in active groups: **0**
-- Missing logos deferred in review groups (Review/New Channels/New Backups): **12**
+- Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
-- Entries removed this run: **12**
+- Entries removed this run: **0**
 - Entries modified this run: **2**
 
 ## Protected-queue policy
@@ -64,18 +64,7 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 These entries have no verified local logo available yet. They remain in the review queue without an external or placeholder logo.
 
-- **Steelbird Music ᴴᴰ**
-- **B4U Bhojpuri**
-- **Balle Balle HD (1080p)**
-- **DD Mizoram**
-- **Enterr 10 Bangla**
-- **ETV Beats**
-- **ETV Plus**
-- **ETV Telugu**
-- **Khushboo Bangla**
-- **Mahaa Max**
-- **Pasand TV**
-- **Spondon**
+None.
 
 ## Metadata conflicts
 

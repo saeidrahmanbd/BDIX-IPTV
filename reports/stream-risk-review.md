@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-28T00:18:31+00:00**
-IPTV-Playlist.m3u SHA-256: **ad721b8f5b2c142901f62df7f1d929ae89e69470e93dbd991b592a2348a31c66**
+Generated: **2026-12-28T06:08:43+00:00**
+IPTV-Playlist.m3u SHA-256: **67819ed64e05eb40e565ff612f944bd860327ab81da19c1ee733f5bfeeae9af0**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1561 |
-| Reachable | 1371 |
-| Failed this check | 190 |
+| Reachable | 1382 |
+| Failed this check | 179 |
 | Persistent failures (3+ consecutive) | 101 |
 
 ### Persistent failures
@@ -75,7 +75,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **Green TV** — Review — consecutive failed days: **27** — HTTP 404
 - **HBO 2** — Review — consecutive failed days: **13** — HTTP 404
 - **Hindi Hits** — Review — consecutive failed days: **29** — HTTP 404
-- **Hum TV** — Review — consecutive failed days: **11** — HTTP 404
+- **Hum TV** — Review — consecutive failed days: **11** — 206
 - **Independent TV** — Review — consecutive failed days: **19** — HTTP 404
 - **Iqra Bangla** — Review — consecutive failed days: **13** — HTTP 404
 - **Izzah TV** — Review — consecutive failed days: **3** — HTTP 404
