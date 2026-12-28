@@ -83,8 +83,10 @@ jobs:
     # EPG generation only writes XMLTV and derived reports, never either M3U.
     # The publish loop rebases and revalidates the primary playlist fingerprint before push;
     # if a playlist changed during generation, it refuses the stale candidate.
-    # EPG publishes with an input-SHA guard and a rebase loop below. The shared
-    # job-level writer lock serializes this publication with all other main writers.
+    # EPG publishes with an input-SHA guard and a rebase loop below. The guide is
+    # deliberately outside the shared writer lock so obsolete EPG runs coalesce
+    # without blocking playlist writers. Dashboard snapshots, which are shared with
+    # iptv-maintenance, are published by the publish_dashboard job under the lock.
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
@@ -180,34 +182,8 @@ jobs:
           # validated guide when the exact playlist inputs are already published.
           # Manual dispatch intentionally forces a full rebuild.
           if [[ "${GITHUB_EVENT_NAME}" == "schedule" || "${GITHUB_EVENT_NAME}" == "workflow_run" ]] && python scripts/epg_refresh_needed.py --max-age-hours 8; then
-            echo '::notice::A fresh EPG already exists for the current playlists; refreshing dashboard and maintenance snapshots without rebuilding XMLTV.'
-            # Dashboard files are derived outputs and frequently overlap with
-            # playlist-maintenance commits. Never rebase a stale snapshot commit:
-            # reset to current main, verify the published EPG still matches its
-            # inputs, then regenerate snapshots on that exact tree for each try.
-            for attempt in 1 2 3; do
-              git fetch origin main
-              git reset --hard origin/main
-              if ! python scripts/validate_report_freshness.py --mode epg; then
-                echo '::error::Published EPG no longer matches current inputs; a full refresh is required.'
-                exit 1
-              fi
-              python scripts/generate_dashboard.py
-              python scripts/validate_report_freshness.py --mode epg
-              git add assets/dashboard.svg 'reports/Update Report.md' reports/maintenance-report.md
-              if git diff --cached --quiet; then
-                echo 'EPG and dashboard snapshots are already current.'
-                exit 0
-              fi
-              git commit -m 'Refresh EPG dashboard snapshots'
-              if git push origin HEAD:main; then
-                exit 0
-              fi
-              echo "::warning::Dashboard push attempt ${attempt} failed; refreshing from latest main and regenerating snapshots."
-              sleep 3
-            done
-            echo '::error::Could not publish dashboard snapshots after 3 attempts.'
-            exit 1
+            echo '::notice::A fresh EPG already exists for the current playlists; no XMLTV rebuild is needed. The publish_dashboard job refreshes snapshots under the shared writer lock.'
+            exit 0
           fi
 
           HAVE_PUBLISHED_FALLBACK=false
@@ -313,15 +289,9 @@ jobs:
               echo '::error::EPG inputs changed during generation; the newest queued refresh must publish instead.'
               exit 1
             fi
-            # Generate dashboard snapshots from the rebased reports and playlists,
-            # then amend them into this commit. This keeps dashboard files out of
-            # the rebase conflict window with concurrent maintenance workflows.
-            python scripts/generate_dashboard.py
-            python scripts/validate_report_freshness.py --mode epg
-            git add assets/dashboard.svg 'reports/Update Report.md' reports/maintenance-report.md
-            if ! git diff --cached --quiet; then
-              git commit --amend --no-edit
-            fi
+            # Dashboard snapshots are not written here. The publish_dashboard job
+            # regenerates them under the shared writer lock from main after this
+            # publication lands, so no snapshot can race iptv-maintenance.
             if git push origin HEAD:main; then
               exit 0
             fi
@@ -340,3 +310,52 @@ jobs:
           retention-days: 7
 # Recovery verification trigger: [manual-epg-refresh] 2026-12-02
 # Trigger targeted recovery check: [manual-epg-refresh] run EPG publication verification
+
+  # assets/dashboard.svg and reports/maintenance-report.md are shared outputs:
+  # iptv-maintenance writes them under iptv-playlist-main-writer-v5. This job
+  # holds the same lock, checks out main only after acquiring it, regenerates the
+  # snapshot from that exact committed state, and retries against newer main. It
+  # runs after refresh so the EPG reports it summarises are already published.
+  publish_dashboard:
+    needs: [daily_guard, refresh]
+    if: ${{ always() && needs.daily_guard.result == 'success' && (needs.refresh.result == 'success' || needs.refresh.result == 'failure') }}
+    concurrency:
+      group: iptv-playlist-main-writer-v5
+      cancel-in-progress: false
+      queue: max
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - name: Publish dashboard snapshot from current main under the writer lock
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/generate_dashboard.py
+            git add assets/dashboard.svg 'reports/Update Report.md' reports/maintenance-report.md
+            if git diff --cached --quiet; then
+              echo 'Dashboard snapshot is already current.'
+              exit 0
+            fi
+            git commit -m 'Refresh EPG dashboard snapshots'
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "::warning::Dashboard push attempt ${attempt} failed; regenerating from latest main."
+            sleep 3
+          done
+          echo '::error::Could not publish dashboard snapshot after 3 attempts.'
+          exit 1

@@ -22,6 +22,9 @@ SHARED_WRITER = "iptv-playlist-main-writer-v5"
 # touch IPTV-Playlist.m3u or International-Playlist.m3u. Adding a new name here
 # requires a reviewed reason; a new playlist writer must join the shared lock.
 UNLOCKED_MAIN_PUSHERS = {
+    # EPG guide publication: outside the shared lock by owner design so obsolete
+    # EPG runs coalesce without blocking playlist writers. It pushes EPG outputs
+    # only; dashboard snapshots are published by publish_dashboard under the lock.
     ("epg-refresh.yml", "refresh"),
     ("epg-bangladesh-source-probe.yml", "probe"),
     ("iptv-duplicate-third-stage.yml", "verify"),
@@ -151,6 +154,29 @@ class WorkflowDependencyTests(unittest.TestCase):
                     self.fail(f"{wf}:{name} pushes to main without the shared writer lock")
         for pair in UNLOCKED_MAIN_PUSHERS:
             self.assertIn(pair, pushers | {pair}, f"allowlisted pusher {pair} no longer exists; remove it")
+
+    def test_every_dashboard_snapshot_writer_holds_the_shared_writer_lock(self):
+        # assets/dashboard.svg is a shared output: a snapshot committed without
+        # the lock can be built from playlist state another writer is changing.
+        writers = set()
+        for wf, jobs in self.jobs.items():
+            for name, job in jobs.items():
+                if re.search(r"git add[^\n]*assets/dashboard\.svg", job["body"]):
+                    writers.add((wf, name))
+        self.assertEqual(writers, {("epg-refresh.yml", "publish_dashboard"), ("iptv-maintenance.yml", "maintain")})
+        for wf, name in writers:
+            job = self.jobs[wf][name]
+            self.assertEqual(job["concurrency"], SHARED_WRITER, f"{wf}:{name} writes the dashboard without the shared lock")
+            self.assertIn("queue: max", job["body"], f"{wf}:{name} must queue, not be replaced, while waiting for the lock")
+
+    def test_epg_guide_stays_outside_the_lock_and_dashboard_is_locked(self):
+        refresh = self.jobs["epg-refresh.yml"]["refresh"]
+        self.assertIsNone(refresh["concurrency"])
+        self.assertIsNone(re.search(r"git add[^\n]*assets/dashboard\.svg", refresh["body"]))
+        dashboard = self.jobs["epg-refresh.yml"]["publish_dashboard"]
+        self.assertEqual(dashboard["concurrency"], SHARED_WRITER)
+        self.assertIn("queue: max", dashboard["body"])
+        self.assertEqual(dashboard["needs"], ["daily_guard", "refresh"])
 
     def test_playlist_writers_never_run_concurrently_with_each_other(self):
         groups = {}

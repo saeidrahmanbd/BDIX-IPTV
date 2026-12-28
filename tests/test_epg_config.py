@@ -957,7 +957,8 @@ class EpgConfigTests(unittest.TestCase):
 
     def test_epg_refresh_coalesces_obsolete_runs_without_blocking_playlist_writers(self):
         workflow = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
-        top_level, refresh_job = workflow.split("\njobs:", 1)
+        top_level, jobs = workflow.split("\njobs:", 1)
+        refresh_job = jobs.split("\n  # assets/dashboard.svg and reports", 1)[0]
         self.assertNotIn("group: iptv-epg-refresh-${{ github.ref }}", workflow)
         self.assertIn("group: epg-refresh-run-v2", top_level)
         self.assertIn("cancel-in-progress: false", top_level)
