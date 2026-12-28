@@ -1,6 +1,6 @@
 # IPTV Playlist Audit
-Generated: **2026-12-28T00:17:39.227789+00:00**
-Source playlist SHA-256: **ad721b8f5b2c142901f62df7f1d929ae89e69470e93dbd991b592a2348a31c66**
+Generated: **2026-12-28T06:07:51.937161+00:00**
+Source playlist SHA-256: **67819ed64e05eb40e565ff612f944bd860327ab81da19c1ee733f5bfeeae9af0**
 
 Non-destructive audit of channel identity, metadata consistency, duplicate identities, and logo integrity.
 Scope note: Metadata conflicts and same-name/different-ID counts below cover canonical primary entries; cross-queue variants are shown separately as review diagnostics.
@@ -19,7 +19,7 @@ Scope note: Metadata conflicts and same-name/different-ID counts below cover can
 - IDs with multiple logo references: **2**
 - Protected primary-entry changes: **0**
 - Logo exceptions requiring repair: **0**
-- Missing logos in review queues (review only): **12**
+- Missing logos in review queues (review only): **0**
 - External logo references (review only): **0**
 - Logo references checked: **1561**
 - Duplicate primary identities: **0**
@@ -754,8 +754,8 @@ These diagnostics include canonical and review groups. Name/ID differences can b
 - Manoranjan Prime — Backup — http://103.175.73.12:8080/live/345/345_0.m3u8
 - Manoranjan Prime — Backup — https://mumt06.tangotv.in/qYyB8fXVMANORANJANPRIME/index.m3u8
 ### manoranjantv.in@sd (3 streams)
-- Manoranjan TV — Indian Entertainment — https://fta.ektv.in/live/23/master.m3u8
-- Manoranjan TV — Backup — https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
+- Manoranjan TV — Indian Entertainment — https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
+- Manoranjan TV — Backup — https://fta.ektv.in/live/23/master.m3u8
 - Manoranjan TV — Backup — https://cdn.pishow.tv/ott/live/1013/master.m3u8
 ### matribhumitv.bd (3 streams)
 - Matribhumi TV — Review — https://live.playmax.live/matribhumi/index.m3u8
@@ -1387,7 +1387,7 @@ None.
 
 ## Logo Integrity
 
-- Healthy/local references: **1549**
+- Healthy/local references: **1561**
 - External references (review only): **0**
 
 ## Logo Exceptions Requiring Repair
@@ -1400,19 +1400,8 @@ None.
 
 These candidates have no verified local logo available yet; no external or placeholder logo has been assigned.
 
-- **Steelbird Music ᴴᴰ** [steelbirdmusic.in]
-- **B4U Bhojpuri** [b4ubhojpuri.in@sd]
-- **Balle Balle HD (1080p)** [balleballe.in@hd]
-- **DD Mizoram** [ddmizoram.in]
-- **Enterr 10 Bangla** [enterr10bangla.in]
-- **ETV Beats** [etvbeats.in]
-- **ETV Plus** [etvplus.in]
-- **ETV Telugu** [etvtelugu.in]
-- **Khushboo Bangla** [khushboobangla.in]
-- **Mahaa Max** [mahaamax.in]
-- **Pasand TV** [pasandtv.in]
-- **Spondon** [spondon.in]
-- missing: **12**
+None.
+- missing: **0**
 - broken-local: **0**
 - unsupported-format: **0**
 - invalid-dimensions: **0**

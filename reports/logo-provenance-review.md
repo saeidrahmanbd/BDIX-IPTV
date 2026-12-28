@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-28T00:18:37+00:00**
+Generated: **2026-12-28T06:08:50+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **ad721b8f5b2c142901f62df7f1d929ae89e69470e93dbd991b592a2348a31c66**
-- International-Playlist.m3u SHA-256: **844afeb3ca3da7b5170f039d97f5165e1907e38cba143d8fd4ccfc76d8719181**
+- IPTV-Playlist.m3u SHA-256: **67819ed64e05eb40e565ff612f944bd860327ab81da19c1ee733f5bfeeae9af0**
+- International-Playlist.m3u SHA-256: **4ee6e453a2f679210b60ab3ff504a13bced669e7e04d15d624f961493aab5917**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
-| IPTV-Playlist.m3u | 0 | 77 | 0 | 1484 |
-| International-Playlist.m3u | 0 | 880 | 5 | 3346 |
+| IPTV-Playlist.m3u | 0 | 78 | 0 | 1483 |
+| International-Playlist.m3u | 0 | 884 | 5 | 3342 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4830**
+- Logos needing attribution review: **4825**
 - Unofficial fallback logos: **5**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4830 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4825 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
@@ -81,6 +81,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | atv.png | ATV USA | ATVUSA.us@SD |
 | b4u-kadak.png | B4U Kadak | B4UKadak.in@SD |
 | b4u-kadak.png | Kadak | Kadak |
+| balle-balle.png | Balle Balle HD (1080p) | BalleBalle.in@HD |
+| balle-balle.png | Balle Balle | BalleBalle.in@SD |
 | channel-118787e52776ee648504.png | Первый Музыкальный Канал Россия | custom.firstmusicchannelruhd |
 | channel-118787e52776ee648504.png | Матур ТВ | custom.maturtv |
 | discovery-kids-latin-america-387f33e092.png | Discovery Kids | DiscoveryKids.in |
@@ -89,6 +91,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | duronto-tv-2b3c7dd202.png | Duronto TV | DurontoTV.bd@SD |
 | epic-bhojpuri.png | Epic Bhojpuri | EpicBhojpuri.in@SD |
 | epic-bhojpuri.png | Epic Bhojpuri Digital | EpicBhojpuriDigital.in |
+| etv-beats-1080p-aa1d38c3fd.png | ETV Beats | ETVBeats.in |
+| etv-beats-1080p-aa1d38c3fd.png | ETV Beats | ETVBeats.in@HD |
 | fashion-tv-aa7f9461cf.png | FashionBox | FashionBox.nl@SD |
 | fashion-tv-aa7f9461cf.png | FashionTV | FashionTV.ru@SD |
 | fashion-tv-aa7f9461cf.png | FashionTV Paris L'Original | FashionTVParisLOriginal.fr@SD |
@@ -100,10 +104,14 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | gtc-punjabi.png | GTC Punjabi | GTCPunjabi.in@SD |
 | gtc-punjabi.png | GTC Punjabi UK | GTCPunjabi.in@UK |
 | gtc-punjabi.png | GTC Punjabi US | GTCPunjabi.in@US |
+| khushboo-bangla.png | Khushboo Bangla | KhushbooBangla.in |
+| khushboo-bangla.png | Khushboo Bangla | KhushbooBangla.in@SD |
 | m-sports.png | AYM Sports | M-Sports |
 | m-sports.png | M Sports | MSports.pk@SD |
 | nickelodeon-9bff2e9298cee7d7f2d6.png | Nickelodeon Arabia | custom.nickelodeonarabia |
 | nickelodeon-9bff2e9298cee7d7f2d6.png | Nickelodeon Latin America | custom.nickelodeonlatinamerica |
+| pasand-tv.png | Pasand TV | PasandTV.in |
+| pasand-tv.png | Pasand TV | PasandTV.in@SD |
 | ptc-punjabi.png | PTC Punjabi | PTCPunjabi.in@SD |
 | ptc-punjabi.png | PTC Punjabi Canada | PTCPunjabiCanada.ca |
 | setanta-sports-1-eurasia.png | Setanta Sport | SetantaSports.intl |
@@ -113,6 +121,8 @@ The same local file is referenced by more than one playlist tvg-id below. Review
 | setanta-sports-1-eurasia.png | Setanta Sports | custom.setantasports |
 | setanta-sports-1-eurasia.png | Setanta Sports 1 | custom.setantasports1 |
 | setanta-sports-1-eurasia.png | Setanta Sports 3 | custom.setantasports3 |
+| spondon.png | Spondon | Spondon.in |
+| spondon.png | Spondon | Spondon.in@SD |
 | sunnah-tv.png | Makkah Live | MakkahLive.sa |
 | sunnah-tv.png | Al Sunnah Al Nabawiyah | custom.alsunnahalnabawiyah |
 | time-television.png | Time Television | TimeTelevision.us |
