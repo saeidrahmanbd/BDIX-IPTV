@@ -796,11 +796,10 @@ class EpgConfigTests(unittest.TestCase):
         for channel_id in ("Vision.in@SD", "custom.willowextra"):
             row = next(line for line in iptv.splitlines() if line.startswith("#EXTINF:") and f'tvg-id="{channel_id}"' in line)
             self.assertIn('group-title="Review"', row)
-        # The International playlist can retain its independent active services;
-        # the EPG builder is intentionally scoped to active Master identities.
-        international = (ROOT / "International-Playlist.m3u").read_text(encoding="utf-8-sig")
-        self.assertIn('tvg-id="Vision.in@SD"', international)
-        self.assertIn('tvg-id="custom.willowextra"', international)
+        # The International playlist may independently retain or retire these
+        # services: its health automation removes timed-out rows, so presence
+        # there is live state, not policy. The EPG builder is scoped to active
+        # Master identities, which the alias assertions above enforce.
 
     def test_shared_source_cache_reuses_download_without_exposing_private_url(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -958,7 +957,8 @@ class EpgConfigTests(unittest.TestCase):
 
     def test_epg_refresh_coalesces_obsolete_runs_without_blocking_playlist_writers(self):
         workflow = (ROOT / ".github" / "workflows" / "epg-refresh.yml").read_text(encoding="utf-8")
-        top_level, refresh_job = workflow.split("\njobs:", 1)
+        top_level, jobs = workflow.split("\njobs:", 1)
+        refresh_job = jobs.split("\n  # assets/dashboard.svg and reports", 1)[0]
         self.assertNotIn("group: iptv-epg-refresh-${{ github.ref }}", workflow)
         self.assertIn("group: epg-refresh-run-v2", top_level)
         self.assertIn("cancel-in-progress: false", top_level)
