@@ -15,9 +15,11 @@ ARY_DIGITAL_CHANNEL_ID = "ary.digital.pk"
 RTV_SOURCE = "https://rtvonline.com/home/"
 # The current site surfaces its dated daily schedule article on this section page;
 # retain the legacy homepage as a fallback for layout changes.
-# The current daily schedule article is consistently listed on RTV's social-media
-# category page; the older Bangladesh section/homepage often omit its link.
+# RTV's current "আরটিভি" entertainment section lists the dated daily schedule
+# article at /entertainment/rtv/<article-id>. Try that live listing first;
+# retain older category/homepage routes as fallbacks.
 RTV_HOME_SOURCES = (
+    "https://rtvonline.com/entertainment/rtv",
     "https://rtvonline.com/index.php/feed/atom/social-media",
     "https://rtvonline.com/index.php/bangladesh",
     RTV_SOURCE,
