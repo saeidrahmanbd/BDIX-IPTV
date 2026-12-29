@@ -323,10 +323,24 @@ def _report_bangladesh_date(text: str) -> date | None:
     return parsed.astimezone(BD_TZ).date()
 
 
+def stream_url_inventory_sha256(playlist_text: str) -> str:
+    """Hash sorted exact HTTP(S) stream URLs, excluding mutable M3U metadata."""
+    stream_urls = sorted(
+        line.strip() for line in playlist_text.splitlines()
+        if line.strip().startswith(("http://", "https://"))
+    )
+    return hashlib.sha256("\n".join(stream_urls).encode("utf-8")).hexdigest()
+
+
 def international_health_publication_matches_inputs(
     root: str | Path = ".", target_date: date | None = None
 ) -> bool:
-    """Require the health report to describe today's exact International playlist."""
+    """Require today's health report to match the current stream URL inventory.
+
+    New reports use the URL-only fingerprint so logo/metadata edits do not make
+    a valid probe stale. Legacy reports retain strict full-file verification
+    until the next successful health publication writes the inventory hash.
+    """
     root = Path(root)
     report_path = root / "reports" / "international-stream-health.md"
     playlist_path = root / "International-Playlist.m3u"
@@ -336,21 +350,30 @@ def international_health_publication_matches_inputs(
             return False
         generated_date = _report_bangladesh_date(report)
         checked = re.search(r"Bangladesh check date: \*\*(\d{4}-\d{2}-\d{2})\*\*", report)
-        fingerprint = re.search(
+        inventory = re.search(
+            r"Stream URL inventory SHA-256: \*\*([0-9a-f]{64})\*\*",
+            report, re.I,
+        )
+        legacy = re.search(
             r"International-Playlist\.m3u SHA-256: \*\*([0-9a-f]{64})\*\*",
             report, re.I,
         )
-        if not generated_date or not checked or not fingerprint:
+        if not generated_date or not checked or not (inventory or legacy):
             return False
         if target_date is not None and (
             generated_date != target_date or checked.group(1) != target_date.isoformat()
         ):
             return False
-        actual = hashlib.sha256(playlist_path.read_bytes()).hexdigest()
-        return actual.casefold() == fingerprint.group(1).casefold()
+        playlist_text = playlist_path.read_text(encoding="utf-8-sig")
+        if inventory:
+            actual = stream_url_inventory_sha256(playlist_text)
+            expected = inventory.group(1)
+        else:
+            actual = hashlib.sha256(playlist_path.read_bytes()).hexdigest()
+            expected = legacy.group(1)
+        return actual.casefold() == expected.casefold()
     except (OSError, UnicodeError, ValueError):
         return False
-
 
 def maintenance_publication_matches_inputs(root: str | Path = ".", target_date: date | None = None, run_id: int | None = None) -> bool:
     """Require a fresh maintenance report and, for watchdog ownership, its exact run marker."""

@@ -54,6 +54,15 @@ class InternationalStreamHealthTests(unittest.TestCase):
         )
         self.assertIn(f"International-Playlist.m3u SHA-256: **{digest}**", report)
 
+    def test_health_report_records_stream_url_inventory_fingerprint(self):
+        playlist_text = self.playlist(row())
+        digest = health.stream_url_inventory_sha256(playlist_text)
+        report = health.build_report(
+            [], {"entries": {}}, "2026-11-08", "2026-11-08T00:00:00+00:00", 1,
+            "b" * 64, digest,
+        )
+        self.assertIn(f"Stream URL inventory SHA-256: **{digest}**", report)
+
     def test_discovery_queue_provenance_survives_health_render_for_full_organizer(self):
         import json
         baseline = health.international_policy.group_order_policy.load_order()
