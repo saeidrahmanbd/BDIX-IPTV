@@ -302,16 +302,6 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             old_master = organizer.MASTER_PLAYLIST
             try:
                 organizer.MASTER_PLAYLIST = master_path
-                master_rows = organizer.international_validator.master_primary_blocks(master_path)
-                master_index = organizer.international_validator.master_identity_index(master_rows)
-                review_attrs = organizer.attrs(
-                    next(block[0] for block in organizer.parse_playlist(inherited_review)[1])
-                )
-                self.assertTrue(
-                    organizer.international_validator.master_matches_for_row(
-                        master_index, review_attrs, "Aakaash Aath"
-                    )
-                )
                 baseline_text = playlist_path.read_text(encoding="utf-8-sig")
                 organizer.reconcile_country_groups_only(playlist_path, baseline_text=baseline_text)
             finally:
@@ -346,6 +336,16 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             old_master = organizer.MASTER_PLAYLIST
             try:
                 organizer.MASTER_PLAYLIST = master_path
+                master_rows = organizer.international_validator.master_primary_blocks(master_path)
+                master_index = organizer.international_validator.master_identity_index(master_rows)
+                review_attrs = organizer.attrs(
+                    next(block[0] for block in organizer.parse_playlist(inherited_review)[1])
+                )
+                self.assertTrue(
+                    organizer.international_validator.master_matches_for_row(
+                        master_index, review_attrs, "Aakaash Aath"
+                    )
+                )
                 baseline_text = playlist_path.read_text(encoding="utf-8-sig")
                 organizer.reconcile_country_groups_only(playlist_path, baseline_text=baseline_text)
             finally:
