@@ -1,10 +1,10 @@
 # Bangladesh EPG Source Audit
 
-Generated: **2026-12-28T11:54:39+00:00**
+Generated: **2026-12-29T01:09:54+00:00**
 
 - Active Bangladesh playlist identities: **66**
 - Identities with a retained source mapping: **5**
-- Identities with usable current/future schedules: **3**
+- Identities with usable current/future schedules: **5**
 - Identities without a source mapping: **61**
 
 This report distinguishes a feed's overall channel count from an exact/explicit match to a Bangladesh playlist identity. Source availability alone does not count as Bangladesh coverage.
@@ -15,6 +15,7 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 | Source label | Matched Bangladesh IDs | IDs with usable current/future schedules | Source health | Error / note |
 |---|---:|---:|---|---|
 | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | OK | - |
+| iptv-org/epg (targeted build-time guide) | 2 | 2 | OK | - |
 | Maasranga official weekly grid (undated) | 1 | 1 | OK | - |
 | RTV official daily schedule (Bangladesh) | 1 | 1 | OK | - |
 
@@ -23,8 +24,8 @@ Scope note: the Bangladesh denominator includes active rows whose group-title is
 | Status | Source | Source channel IDs | Source IDs with current/future programmes | Eligible programme rows | Error / note |
 |---|---|---:|---:|---:|---|
 | NO_PROGRAMMES | FreeEPG Global-Lite XMLTV (Bangladesh exact-ID discovery) | 355 | 0 | 0 | - |
-| OK | RTV official daily schedule (Bangladesh) | 1 | 1 | 5 | - |
-| OK | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | 42 | - |
+| OK | RTV official daily schedule (Bangladesh) | 1 | 1 | 7 | - |
+| OK | https://migrate.btvlive.gov.bd/channel/BTV | 1 | 1 | 45 | - |
 | FAILED | M3U4U XMLTV (private Actions secret) | 0 | 0 | 0 | HTTPError HTTP 404 |
 
 ## Unmapped Bangladesh identities
