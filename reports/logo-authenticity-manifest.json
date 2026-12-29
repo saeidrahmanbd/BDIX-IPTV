@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T08:37:56.172722+00:00",
+  "generated_at_utc": "2026-12-29T08:48:55.918223+00:00",
   "status_definitions": {
     "official_verified": "Verified asset from the broadcaster's official source.",
     "third_party_verified": "Authentic asset confirmed from a reliable, attributable third-party source.",
@@ -12,11 +12,11 @@
   },
   "source_sha256_by_playlist": {
     "IPTV-Playlist.m3u": "dd490f7524641870c2506d06e2077a23478efe1beb859d8eb38fe42edcc9367f",
-    "International-Playlist.m3u": "9264832a64678deee27ba6b25bc0a843de343a0799c73bed8ea94fcb1288f994"
+    "International-Playlist.m3u": "bcd1adfd6e81536b4ecd8e8a49e28b2b7440cee85d91e3be9c3013183abbcb99"
   },
   "status_counts": {
-    "needs_review": 4821,
-    "third_party_verified": 958,
+    "needs_review": 4854,
+    "third_party_verified": 925,
     "generated_fallback": 5
   },
   "status_counts_by_playlist": {
@@ -25,8 +25,8 @@
       "third_party_verified": 78
     },
     "International-Playlist.m3u": {
-      "needs_review": 3337,
-      "third_party_verified": 880,
+      "needs_review": 3370,
+      "third_party_verified": 847,
       "generated_fallback": 5
     }
   },
@@ -20341,7 +20341,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 11,
-      "channel_name": "AlternaTV [ ]",
+      "channel_name": "AlternaTV",
       "tvg_id": "AlternaTV.ar@SD",
       "channel_id": "AlternaTV.ar@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/alternatv-720p-not-24-7.png",
@@ -20484,14 +20484,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 33,
-      "channel_name": "Primired [ ]",
+      "channel_name": "Primired",
       "tvg_id": "Primired.ar@HD",
       "channel_id": "Primired.ar@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/primired-3765286e12e8e3917886.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://primired.vercel.app/imgs/primired-logo.png",
-      "reason": "IPTV-org exact ID: Primired.ar IPTV-org public logo dataset Source page: https://primired.vercel.app/imgs/primired-logo.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -24904,7 +24904,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 713,
-      "channel_name": "FilmRise Forensic Files [ ]",
+      "channel_name": "FilmRise Forensic Files",
       "tvg_id": "FilmRiseForensicFiles.us@SD",
       "channel_id": "FilmRiseForensicFiles.us@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/filmrise-forensic-files-720p-56ce9d346d.png",
@@ -26438,14 +26438,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 949,
-      "channel_name": "Maimon TV Canal 3 [ ]",
+      "channel_name": "Maimon TV Canal 3",
       "tvg_id": "MaimonTVCanal3.do@SD",
       "channel_id": "MaimonTVCanal3.do@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/maimon-tv-canal-3-022efdea1e.png",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/twldaaC.png",
+      "reason": "IPTV-org exact ID: MaimonTVCanal3.do IPTV-org public logo dataset Source page: https://i.imgur.com/twldaaC.png",
       "registry_conflict": ""
     },
     {
@@ -27166,14 +27166,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 1061,
-      "channel_name": "Finest TV [ ]",
+      "channel_name": "Finest TV",
       "tvg_id": "FinestTV.de@SD",
       "channel_id": "FinestTV.de@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/finest-tv-a2a7f32059bd91379269.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/1uoP10V.png",
-      "reason": "IPTV-org exact ID: FinestTV.de IPTV-org public logo dataset Source page: https://i.imgur.com/1uoP10V.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -32808,14 +32808,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 1929,
-      "channel_name": "Powran Media [ ]",
+      "channel_name": "Powran Media",
       "tvg_id": "PowranMedia.in@SD",
       "channel_id": "PowranMedia.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/powran-media-d326e8b214151a457ce1.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.ibb.co/XrBb1DNZ/1000153157.png",
-      "reason": "IPTV-org exact ID: PowranMedia.in IPTV-org public logo dataset Source page: https://i.ibb.co/XrBb1DNZ/1000153157.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -39451,14 +39451,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 2951,
-      "channel_name": "CEACOM TV [ ]",
+      "channel_name": "CEACOM TV",
       "tvg_id": "CEACOMTV.bo@SD",
       "channel_id": "CEACOMTV.bo@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ceacom-tv-0e4b08d706a12de51b6e.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/hutdRfk.png",
-      "reason": "IPTV-org exact ID: CEACOMTV.bo IPTV-org public logo dataset Source page: https://i.imgur.com/hutdRfk.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -39685,7 +39685,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 2987,
-      "channel_name": "Dance TV [ ]",
+      "channel_name": "Dance TV",
       "tvg_id": "DanceTV.ar@SD",
       "channel_id": "DanceTV.ar@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dance-tv.png",
@@ -40348,14 +40348,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 3089,
-      "channel_name": "Isango TV [ ]",
+      "channel_name": "Isango TV",
       "tvg_id": "IsangoTV.rw@SD",
       "channel_id": "IsangoTV.rw@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/isango-tv-bfb00cb121a2a18769fc.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/EfsHaMQ.png",
-      "reason": "IPTV-org exact ID: IsangoTV.rw IPTV-org public logo dataset Source page: https://i.imgur.com/EfsHaMQ.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -40621,14 +40621,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 3131,
-      "channel_name": "Look Thoong TV [ ]",
+      "channel_name": "Look Thoong TV",
       "tvg_id": "LookThoongTV.la@SD",
       "channel_id": "LookThoongTV.la@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/look-thoong-tv-2c41090ebcf122f4ded0.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/eT7iE34.png",
-      "reason": "IPTV-org exact ID: LookThoongTV.la IPTV-org public logo dataset Source page: https://i.imgur.com/eT7iE34.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -40946,7 +40946,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 3181,
-      "channel_name": "Mooz Dance HD [ ]",
+      "channel_name": "Mooz Dance HD",
       "tvg_id": "MoozDance.ro@HD",
       "channel_id": "MoozDance.ro@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/verified-mooz-dance-48b14945f4.png",
@@ -41206,7 +41206,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 3221,
-      "channel_name": "My Cinema [ ]",
+      "channel_name": "My Cinema",
       "tvg_id": "MyCinema.id@SD",
       "channel_id": "MyCinema.id@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/my-cinema.png",
@@ -42636,7 +42636,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 3441,
-      "channel_name": "TV Duga+ [ ]",
+      "channel_name": "TV Duga+",
       "tvg_id": "TVDugaPlus.rs@SD",
       "channel_id": "TVDugaPlus.rs@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/tv-duga-480p-not-24-7.png",
@@ -45951,27 +45951,27 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 3951,
-      "channel_name": "Filmex [ ]",
+      "channel_name": "Filmex",
       "tvg_id": "Filmex.mx@SD",
       "channel_id": "Filmex.mx@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/filmex-517bec3e445ceabe7eda.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/Hiz2OyC.png",
-      "reason": "IPTV-org exact ID: Filmex.mx IPTV-org public logo dataset Source page: https://i.imgur.com/Hiz2OyC.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
       "playlist": "International-Playlist.m3u",
       "line": 3953,
-      "channel_name": "Filmex Clasico [ ]",
+      "channel_name": "Filmex Clasico",
       "tvg_id": "FilmexClasico.mx@SD",
       "channel_id": "FilmexClasico.mx@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/filmex-clasico-0d11a8a4ec49831c5269.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/D3dj4mv.png",
-      "reason": "IPTV-org exact ID: FilmexClasico.mx IPTV-org public logo dataset Source page: https://i.imgur.com/D3dj4mv.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -46614,7 +46614,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 4053,
-      "channel_name": "4 Fun TV [ ]",
+      "channel_name": "4 Fun TV",
       "tvg_id": "4FunTV.pl@SD",
       "channel_id": "4FunTV.pl@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/4-fun-tv.png",
@@ -48213,14 +48213,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 4299,
-      "channel_name": "City Eden Birma Play [ ]",
+      "channel_name": "City Eden Birma Play",
       "tvg_id": "CityEdenBirmaPlay.ru@HD",
       "channel_id": "CityEdenBirmaPlay.ru@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/city-eden-birma-play-c04db7f6eee0d229f6ab.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/38Q5L5W.png",
-      "reason": "IPTV-org exact ID: CityEdenBirmaPlay.ru IPTV-org public logo dataset Source page: https://i.imgur.com/38Q5L5W.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -48239,14 +48239,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 4303,
-      "channel_name": "City Eden KinoAction [ ]",
+      "channel_name": "City Eden KinoAction",
       "tvg_id": "CityEdenKinoAction.ru@HD",
       "channel_id": "CityEdenKinoAction.ru@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/city-eden-kinoaction-bb30b4455ea5c1f77fb2.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/uuzuvD0.png",
-      "reason": "IPTV-org exact ID: CityEdenKinoAction.ru IPTV-org public logo dataset Source page: https://i.imgur.com/uuzuvD0.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -48265,14 +48265,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 4307,
-      "channel_name": "City Eden KinoAsia [ ]",
+      "channel_name": "City Eden KinoAsia",
       "tvg_id": "CityEdenKinoAsia.ru@HD",
       "channel_id": "CityEdenKinoAsia.ru@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/city-eden-kinoasia-45616170d3c345b302f4.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/gaket4B.png",
-      "reason": "IPTV-org exact ID: CityEdenKinoAsia.ru IPTV-org public logo dataset Source page: https://i.imgur.com/gaket4B.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -48369,14 +48369,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 4323,
-      "channel_name": "City Eden Sirtaki TV [ ]",
+      "channel_name": "City Eden Sirtaki TV",
       "tvg_id": "CityEdenSirtakiTV.ru@HD",
       "channel_id": "CityEdenSirtakiTV.ru@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/city-eden-sirtaki-tv-00cefab928f6517f0261.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/V3MTfyc.png",
-      "reason": "IPTV-org exact ID: CityEdenSirtakiTV.ru IPTV-org public logo dataset Source page: https://i.imgur.com/V3MTfyc.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -48967,7 +48967,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 4415,
-      "channel_name": "Cinemax Asia [ ]",
+      "channel_name": "Cinemax Asia",
       "tvg_id": "CinemaxAsia.sg@SD",
       "channel_id": "CinemaxAsia.sg@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinemax-asia-hd-1080p.png",
@@ -54011,14 +54011,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5191,
-      "channel_name": "Zee Aflam [ ]",
+      "channel_name": "Zee Aflam",
       "tvg_id": "ZeeAflam.ae@SD",
       "channel_id": "ZeeAflam.ae@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-aflam-f209c56a0649c7526438.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/ZxknutA.png",
-      "reason": "IPTV-org exact ID: ZeeAflam.ae IPTV-org public logo dataset Source page: https://i.imgur.com/ZxknutA.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -54349,7 +54349,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5243,
-      "channel_name": "wedotv Movies UK [ ]",
+      "channel_name": "wedotv Movies UK",
       "tvg_id": "wedotvMovies.ch@UK",
       "channel_id": "wedotvMovies.ch@UK",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/wedotv-movies-uk-1080p-geo-blocked-8f25b43a88699e0befe3.png",
@@ -54804,7 +54804,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5313,
-      "channel_name": "Cinevault 80s [ ]",
+      "channel_name": "Cinevault 80s",
       "tvg_id": "Cinevault80s.us@SD",
       "channel_id": "Cinevault80s.us@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinevault-80s-720p.png",
@@ -54986,7 +54986,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5341,
-      "channel_name": "Ebony TV by Lionsgate [ ]",
+      "channel_name": "Ebony TV by Lionsgate",
       "tvg_id": "EbonyTVbyLionsgate.us@SD",
       "channel_id": "EbonyTVbyLionsgate.us@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png",
@@ -56000,14 +56000,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5497,
-      "channel_name": "Pure Flix TV [ ]",
+      "channel_name": "Pure Flix TV",
       "tvg_id": "PureFlixTV.us@SD",
       "channel_id": "PureFlixTV.us@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pure-flix-tv-9faa41b4c022e0898b19.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://www.tablotv.com/wp-content/uploads/2025/05/PureFlixTV_black.png",
-      "reason": "IPTV-org exact ID: PureFlixTV.us IPTV-org public logo dataset Source page: https://www.tablotv.com/wp-content/uploads/2025/05/PureFlixTV_black.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -56156,14 +56156,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5521,
-      "channel_name": "Spirit TV [ ]",
+      "channel_name": "Spirit TV",
       "tvg_id": "SpiritTV.us@SD",
       "channel_id": "SpiritTV.us@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/spirit-tv-d31d5ceac43a41e19e74.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/yCp6vXz.png",
-      "reason": "IPTV-org exact ID: SpiritTV.us IPTV-org public logo dataset Source page: https://i.imgur.com/yCp6vXz.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -56260,7 +56260,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5537,
-      "channel_name": "Sundance TV [ ]",
+      "channel_name": "Sundance TV",
       "tvg_id": "SundanceTV.us@East",
       "channel_id": "SundanceTV.us@East",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/sundance-tv-1080p-not-24-7-218eb5ff1f2b68bc9c2e.png",
@@ -56286,14 +56286,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5541,
-      "channel_name": "TCM [ ]",
+      "channel_name": "TCM",
       "tvg_id": "TCM.us@East",
       "channel_id": "TCM.us@East",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tcm-bee455e5bdf9888ab9c7.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
-      "reason": "IPTV-org exact ID: TCM.us IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -56325,14 +56325,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5547,
-      "channel_name": "TCM West [ ]",
+      "channel_name": "TCM West",
       "tvg_id": "TCM.us@West",
       "channel_id": "TCM.us@West",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tcm-west-bee455e5bdf9888ab9c7.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
-      "reason": "IPTV-org exact ID: TCM.us IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -56377,7 +56377,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5555,
-      "channel_name": "Tribeca Channel [ ]",
+      "channel_name": "Tribeca Channel",
       "tvg_id": "TribecaChannel.us@SD",
       "channel_id": "TribecaChannel.us@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tribeca-channel-1080p-geo-blocked-db11cc4ccbf843942e8d.png",
@@ -57768,14 +57768,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5769,
-      "channel_name": "Antenne Vorarlberg [ ]",
+      "channel_name": "Antenne Vorarlberg",
       "tvg_id": "AntenneVorarlberg.at@SD",
       "channel_id": "AntenneVorarlberg.at@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/antenne-vorarlberg-cf1a891bb6a5feca87ad.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/GW750Zc.png",
-      "reason": "IPTV-org exact ID: AntenneVorarlberg.at IPTV-org public logo dataset Source page: https://i.imgur.com/GW750Zc.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -58418,7 +58418,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5869,
-      "channel_name": "BRIDGE Dance [ ]",
+      "channel_name": "BRIDGE Dance",
       "tvg_id": "BRIDGEDance.ru@SD",
       "channel_id": "BRIDGEDance.ru@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bridge-dance-720p-geo-blocked-28be35859700d79948e2.png",
@@ -58457,7 +58457,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5875,
-      "channel_name": "BRIDGE Jazz [ ]",
+      "channel_name": "BRIDGE Jazz",
       "tvg_id": "BRIDGEJazz.ru@SD",
       "channel_id": "BRIDGEJazz.ru@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bridge-jazz-720p-geo-blocked-87f95b66247ee3252561.png",
@@ -58470,7 +58470,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5877,
-      "channel_name": "BRIDGE Rap [ ]",
+      "channel_name": "BRIDGE Rap",
       "tvg_id": "BRIDGERap.ru@SD",
       "channel_id": "BRIDGERap.ru@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bridge-rap-720p-geo-blocked-94129cc28e94aba754b1.png",
@@ -58483,7 +58483,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5879,
-      "channel_name": "BRIDGE RNB [ ]",
+      "channel_name": "BRIDGE RNB",
       "tvg_id": "BRIDGERNB.ru@SD",
       "channel_id": "BRIDGERNB.ru@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bridge-rnb-720p-geo-blocked-410ab5ee562a58b296a5.png",
@@ -58496,7 +58496,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5881,
-      "channel_name": "BRIDGE Soul [ ]",
+      "channel_name": "BRIDGE Soul",
       "tvg_id": "BRIDGESoul.ru@SD",
       "channel_id": "BRIDGESoul.ru@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bridge-soul-720p-geo-blocked-c10cf0f5a0d9ec8ed59f.png",
@@ -58509,7 +58509,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5883,
-      "channel_name": "BRIDGE Symphony [ ]",
+      "channel_name": "BRIDGE Symphony",
       "tvg_id": "BRIDGESymphony.ru@SD",
       "channel_id": "BRIDGESymphony.ru@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bridge-symphony-720p-geo-blocked-7dfe8cd859b9019ac8ed.png",
@@ -58522,7 +58522,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5885,
-      "channel_name": "BRIDGE Vostok [ ]",
+      "channel_name": "BRIDGE Vostok",
       "tvg_id": "BRIDGEVostok.ru@SD",
       "channel_id": "BRIDGEVostok.ru@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/bridge-vostok-720p-geo-blocked-3303d8b63b70e3ee2f46.png",
@@ -58899,7 +58899,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5943,
-      "channel_name": "CCTV-6 [ ]",
+      "channel_name": "CCTV-6",
       "tvg_id": "CCTV6.cn@SD",
       "channel_id": "CCTV6.cn@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cctv-6-hd-1080p-341f1954fa.png",
@@ -59029,7 +59029,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 5963,
-      "channel_name": "Cine34 [ ]",
+      "channel_name": "Cine34",
       "tvg_id": "Cine34.it@SD",
       "channel_id": "Cine34.it@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cine34-hd-1080p.png",
@@ -59289,7 +59289,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6003,
-      "channel_name": "Cinemax Asia [ ]",
+      "channel_name": "Cinemax Asia",
       "tvg_id": "CinemaxAsia.sg@HD",
       "channel_id": "CinemaxAsia.sg@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/cinemax-asia-hd-1080p.png",
@@ -59341,14 +59341,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6011,
-      "channel_name": "City Eden KinoSemya [ ]",
+      "channel_name": "City Eden KinoSemya",
       "tvg_id": "CityEdenKinoSemya.ru@HD",
       "channel_id": "CityEdenKinoSemya.ru@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/city-eden-kinosemya-7d6b349e5394ffc4c260.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/YoWOZMx.png",
-      "reason": "IPTV-org exact ID: CityEdenKinoSemya.ru IPTV-org public logo dataset Source page: https://i.imgur.com/YoWOZMx.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -59575,14 +59575,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6047,
-      "channel_name": "D Music [ ]",
+      "channel_name": "D Music",
       "tvg_id": "DMusic.kh@SD",
       "channel_id": "DMusic.kh@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/d-music-e61046bc15.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/D_music-Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "reason": "Wikimedia Commons exact-logo search CC BY-SA 4.0 Source page: https://commons.wikimedia.org/wiki/File:D_music-Logo.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -59705,20 +59705,20 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6067,
-      "channel_name": "Detskoe kino [ ]",
+      "channel_name": "Detskoe kino",
       "tvg_id": "Detskoekino.ru@International",
       "channel_id": "Detskoekino.ru@International",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/detskoe-kino-ab814c82bbcd50f64200.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/dJqFRhQ.png",
-      "reason": "IPTV-org exact ID: Detskoekino.ru IPTV-org public logo dataset Source page: https://i.imgur.com/dJqFRhQ.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
       "playlist": "International-Playlist.m3u",
       "line": 6069,
-      "channel_name": "Dhamaal [ ]",
+      "channel_name": "Dhamaal",
       "tvg_id": "Dhamaal.in@SD",
       "channel_id": "Dhamaal.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dhamaal.png",
@@ -59757,7 +59757,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6075,
-      "channel_name": "Disco Mix [ ]",
+      "channel_name": "Disco Mix",
       "tvg_id": "DiscoMix.ro@SD",
       "channel_id": "DiscoMix.ro@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/disco-mix-576p.png",
@@ -60719,7 +60719,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6223,
-      "channel_name": "Famatv [ ]",
+      "channel_name": "Famatv",
       "tvg_id": "Famatv.pt@SD",
       "channel_id": "Famatv.pt@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/famatv-9f148af63b823030a3ad.png",
@@ -61135,14 +61135,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6287,
-      "channel_name": "FILMBOX+ One Ukraine & Baltics [ ]",
+      "channel_name": "FILMBOX+ One Ukraine & Baltics",
       "tvg_id": "FILMBOXPlusOne.pl@UkraineBaltics",
       "channel_id": "FILMBOXPlusOne.pl@UkraineBaltics",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/filmbox-plus-one-ukraine-and-baltics-98de98aaefe0226a4a96.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
-      "reason": "IPTV-org exact ID: FILMBOXPlusOne.pl IPTV-org public logo dataset Source page: https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -61486,14 +61486,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6341,
-      "channel_name": "Galaxy TV [ ]",
+      "channel_name": "Galaxy TV",
       "tvg_id": "GalaxyTV.ug@SD",
       "channel_id": "GalaxyTV.ug@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/galaxy-tv-de6e9f102086aef6c97c.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/P5OABe5.png",
-      "reason": "IPTV-org exact ID: GalaxyTV.ug IPTV-org public logo dataset Source page: https://i.imgur.com/P5OABe5.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -61551,14 +61551,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6351,
-      "channel_name": "Ghost TV [ ]",
+      "channel_name": "Ghost TV",
       "tvg_id": "GhostTV.br@SD",
       "channel_id": "GhostTV.br@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ghost-tv-232701c5195e3e93b7e7.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/ZVO8GVI.png",
-      "reason": "IPTV-org exact ID: GhostTV.br IPTV-org public logo dataset Source page: https://i.imgur.com/ZVO8GVI.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -61785,7 +61785,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6387,
-      "channel_name": "HBO 2 Central Europe HD [ ]",
+      "channel_name": "HBO 2 Central Europe HD",
       "tvg_id": "HBO2CentralEurope.hu@HD",
       "channel_id": "HBO2CentralEurope.hu@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-2-central-europe-hd-1080p-geo-blocked-ffbdb056d7511d30d004.png",
@@ -61798,7 +61798,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6389,
-      "channel_name": "HBO 3 Central Europe HD [ ]",
+      "channel_name": "HBO 3 Central Europe HD",
       "tvg_id": "HBO3CentralEurope.hu@HD",
       "channel_id": "HBO3CentralEurope.hu@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-3-central-europe-hd-1080p-geo-blocked-f9f96cec292020cfa7b9.png",
@@ -61850,7 +61850,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6397,
-      "channel_name": "HBO Asia SD [ ]",
+      "channel_name": "HBO Asia SD",
       "tvg_id": "HBOAsia.sg@SD",
       "channel_id": "HBOAsia.sg@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-asia-sd.png",
@@ -61876,7 +61876,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6401,
-      "channel_name": "HBO Central Europe HD [ ]",
+      "channel_name": "HBO Central Europe HD",
       "tvg_id": "HBOCentralEurope.hu@HD",
       "channel_id": "HBOCentralEurope.hu@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png",
@@ -62071,7 +62071,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6431,
-      "channel_name": "Hero [ ]",
+      "channel_name": "Hero",
       "tvg_id": "Hero.fi@SD",
       "channel_id": "Hero.fi@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/hero-720p-not-24-7.png",
@@ -62162,7 +62162,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6445,
-      "channel_name": "Hits 360 TV [ ]",
+      "channel_name": "Hits 360 TV",
       "tvg_id": "Hits360TV.do@SD",
       "channel_id": "Hits360TV.do@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hits-360-tv-8c164fc95c9429d1a704.png",
@@ -62409,14 +62409,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6483,
-      "channel_name": "Juice TV [ ]",
+      "channel_name": "Juice TV",
       "tvg_id": "JuiceTV.nz@SD",
       "channel_id": "JuiceTV.nz@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/juice-tv-830eccfd5c68004843df.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/WaaaW0w.png",
-      "reason": "IPTV-org exact ID: JuiceTV.nz IPTV-org public logo dataset Source page: https://i.imgur.com/WaaaW0w.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -62435,7 +62435,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6487,
-      "channel_name": "Kantipur Max [ ]",
+      "channel_name": "Kantipur Max",
       "tvg_id": "KantipurMax.np@SD",
       "channel_id": "KantipurMax.np@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/kantipur-max-aa9dcce37bc9ecc63583.png",
@@ -62825,14 +62825,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6547,
-      "channel_name": "Klasik [ ]",
+      "channel_name": "Klasik",
       "tvg_id": "Klasik.hr@SD",
       "channel_id": "Klasik.hr@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/klasik-b928ced42a84864bc3c6.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/C90BYlb.png",
-      "reason": "IPTV-org exact ID: Klasik.hr IPTV-org public logo dataset Source page: https://i.imgur.com/C90BYlb.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -62851,7 +62851,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6551,
-      "channel_name": "Komsan TV [ ]",
+      "channel_name": "Komsan TV",
       "tvg_id": "KomsanTV.kh@SD",
       "channel_id": "KomsanTV.kh@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/komsan-tv-not-24-7.png",
@@ -62929,14 +62929,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6563,
-      "channel_name": "La 98.1 TV [ ]",
+      "channel_name": "La 98.1 TV",
       "tvg_id": "La981TV.hn@SD",
       "channel_id": "La981TV.hn@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/la-98-1-tv-fe804f21561133d620da.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/7380kTN.png",
-      "reason": "IPTV-org exact ID: La981TV.hn IPTV-org public logo dataset Source page: https://i.imgur.com/7380kTN.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -62955,14 +62955,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6567,
-      "channel_name": "La Urban TV [ ]",
+      "channel_name": "La Urban TV",
       "tvg_id": "LaUrbanTV.es@SD",
       "channel_id": "LaUrbanTV.es@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/la-urban-tv-15ef41e1b04da724cd06.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/hythjEn.png",
-      "reason": "IPTV-org exact ID: LaUrbanTV.es IPTV-org public logo dataset Source page: https://i.imgur.com/hythjEn.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -62981,14 +62981,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6571,
-      "channel_name": "LaXitosa Panama [ ]",
+      "channel_name": "LaXitosa Panama",
       "tvg_id": "LaXitosaPanama.pa@SD",
       "channel_id": "LaXitosaPanama.pa@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/laxitosa-panama-a860b4d28106add5e92b.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/Pt4F9Xz.png",
-      "reason": "IPTV-org exact ID: LaXitosaPanama.pa IPTV-org public logo dataset Source page: https://i.imgur.com/Pt4F9Xz.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -63527,7 +63527,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6655,
-      "channel_name": "Mini Disco [ ]",
+      "channel_name": "Mini Disco",
       "tvg_id": "MiniDisco.ru@SD",
       "channel_id": "MiniDisco.ru@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mini-disco-720p-geo-blocked-ac56728cc66d3805c726.png",
@@ -63943,14 +63943,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6719,
-      "channel_name": "Music [ ]",
+      "channel_name": "Music",
       "tvg_id": "Music.kg@SD",
       "channel_id": "Music.kg@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/music-d1c3c5c0df7404d1bb75.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://www.utrk.kg/img/stream/45.png",
-      "reason": "IPTV-org exact ID: Music.kg IPTV-org public logo dataset Source page: https://www.utrk.kg/img/stream/45.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -64567,7 +64567,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6815,
-      "channel_name": "Pantalla Clasica EC [ ]",
+      "channel_name": "Pantalla Clasica EC",
       "tvg_id": "PantallaClasicaEC.ec@SD",
       "channel_id": "PantallaClasicaEC.ec@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/pantalla-clasica-ec-0ebb35a01dacbc6e3a85.png",
@@ -65594,33 +65594,33 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6973,
-      "channel_name": "Rotana Cinema Egypt [ ]",
+      "channel_name": "Rotana Cinema Egypt",
       "tvg_id": "RotanaCinemaEgypt.eg@SD",
       "channel_id": "RotanaCinemaEgypt.eg@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rotana-cinema-egypt-2f3fea24741b6067671e.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/dGlKoLW.png",
-      "reason": "IPTV-org exact ID: RotanaCinemaEgypt.eg IPTV-org public logo dataset Source page: https://i.imgur.com/dGlKoLW.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
       "playlist": "International-Playlist.m3u",
       "line": 6975,
-      "channel_name": "Rotana Cinema KSA [ ]",
+      "channel_name": "Rotana Cinema KSA",
       "tvg_id": "RotanaCinemaKSA.sa@SD",
       "channel_id": "RotanaCinemaKSA.sa@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rotana-cinema-ksa-7d593b9f93819c244020.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/pGgp38I.png",
-      "reason": "IPTV-org exact ID: RotanaCinemaKSA.sa IPTV-org public logo dataset Source page: https://i.imgur.com/pGgp38I.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
       "playlist": "International-Playlist.m3u",
       "line": 6977,
-      "channel_name": "Rotana Khalijia [ ]",
+      "channel_name": "Rotana Khalijia",
       "tvg_id": "RotanaKhalijia.sa@SD",
       "channel_id": "RotanaKhalijia.sa@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/rotana-khalijia-1080p-geo-blocked-88647d9b7912f252541f.png",
@@ -65685,7 +65685,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 6987,
-      "channel_name": "RTV Glas Drine [ ]",
+      "channel_name": "RTV Glas Drine",
       "tvg_id": "RTVGlasDrine.ba@SD",
       "channel_id": "RTVGlasDrine.ba@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/rtv-glas-drine-404p-not-24-7.png",
@@ -66426,7 +66426,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 7101,
-      "channel_name": "Star Plus Televizija [ ]",
+      "channel_name": "Star Plus Televizija",
       "tvg_id": "StarPlusTelevizija.mk@SD",
       "channel_id": "StarPlusTelevizija.mk@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/star-plus-televizija-1080p-not-24-7.png",
@@ -66686,14 +66686,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 7141,
-      "channel_name": "TCM [ ]",
+      "channel_name": "TCM",
       "tvg_id": "TCM.us@East",
       "channel_id": "TCM.us@East",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tcm-bee455e5bdf9888ab9c7.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
-      "reason": "IPTV-org exact ID: TCM.us IPTV-org public logo dataset Source page: https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -67583,7 +67583,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 7279,
-      "channel_name": "TZiK [ ]",
+      "channel_name": "TZiK",
       "tvg_id": "TZiK.fr@SD",
       "channel_id": "TZiK.fr@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/tzik-not-24-7.png",
@@ -67635,7 +67635,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 7287,
-      "channel_name": "Vallenato Internacional [ ]",
+      "channel_name": "Vallenato Internacional",
       "tvg_id": "VallenatoInternacional.us@SD",
       "channel_id": "VallenatoInternacional.us@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/vallenato-internacional-720p-not-24-7.png",
@@ -67674,7 +67674,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 7293,
-      "channel_name": "Vantage Music [ ]",
+      "channel_name": "Vantage Music",
       "tvg_id": "VantageMusic.ee@HD",
       "channel_id": "VantageMusic.ee@HD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/vantage-music-720p-geo-blocked.png",
@@ -67739,7 +67739,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 7303,
-      "channel_name": "Verba [ ]",
+      "channel_name": "Verba",
       "tvg_id": "Verba.ru@SD",
       "channel_id": "Verba.ru@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/verba-2420678bdf9edfc83305.png",
@@ -68480,7 +68480,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 7417,
-      "channel_name": "Zee Tamil [ ]",
+      "channel_name": "Zee Tamil",
       "tvg_id": "ZeeTamil.in@SD",
       "channel_id": "ZeeTamil.in@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-tamil.png",
@@ -69052,7 +69052,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 7505,
-      "channel_name": "HBO Asia SD [ ]",
+      "channel_name": "HBO Asia SD",
       "tvg_id": "HBOAsia.sg@SD",
       "channel_id": "HBOAsia.sg@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/hbo-asia-sd.png",
@@ -69845,7 +69845,7 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 7627,
-      "channel_name": "TCM [ ]",
+      "channel_name": "TCM",
       "tvg_id": "TCM.us@East",
       "channel_id": "TCM.us@East",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/international/tcm-720p-geo-blocked.png",
@@ -69910,14 +69910,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 7637,
-      "channel_name": "Tropical Moon Urban TV [ ]",
+      "channel_name": "Tropical Moon Urban TV",
       "tvg_id": "TropicalMoonUrbanTV.pa@SD",
       "channel_id": "TropicalMoonUrbanTV.pa@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tropical-moon-urban-tv-bfad62c13e.png",
-      "status": "needs_review",
-      "registry_match": "none",
-      "source_url": "",
-      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
+      "status": "third_party_verified",
+      "registry_match": "exact-key",
+      "source_url": "https://i.imgur.com/WcM7BP5.png",
+      "reason": "IPTV-org exact ID: TropicalMoonUrbanTV.pa IPTV-org public logo dataset Source page: https://i.imgur.com/WcM7BP5.png",
       "registry_conflict": ""
     },
     {
@@ -70079,14 +70079,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 7663,
-      "channel_name": "Zee Aflam [ ]",
+      "channel_name": "Zee Aflam",
       "tvg_id": "ZeeAflam.ae@SD",
       "channel_id": "ZeeAflam.ae@SD",
       "logo": "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/zee-aflam-f209c56a0649c7526438.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://i.imgur.com/ZxknutA.png",
-      "reason": "IPTV-org exact ID: ZeeAflam.ae IPTV-org public logo dataset Source page: https://i.imgur.com/ZxknutA.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {
@@ -71301,14 +71301,14 @@
     {
       "playlist": "International-Playlist.m3u",
       "line": 7851,
-      "channel_name": "HerSphere [ ]",
+      "channel_name": "HerSphere",
       "tvg_id": "HerSphere.us@SD",
       "channel_id": "HerSphere.us@SD",
       "logo": "logos/hersphere-bfaee8d861d4a239eea1.png",
-      "status": "third_party_verified",
-      "registry_match": "exact-key",
-      "source_url": "https://provider-static.plex.tv/epg/cms/production/3ed082aa-5659-4fd0-8775-22613a65f924/HerSphere_1500x1000_Logo_Dark.png",
-      "reason": "IPTV-org exact ID: HerSphere.us IPTV-org public logo dataset Source page: https://provider-static.plex.tv/epg/cms/production/3ed082aa-5659-4fd0-8775-22613a65f924/HerSphere_1500x1000_Logo_Dark.png",
+      "status": "needs_review",
+      "registry_match": "none",
+      "source_url": "",
+      "reason": "No unambiguous provenance record matches this exact logo asset; a similar channel name alone is not proof.",
       "registry_conflict": ""
     },
     {

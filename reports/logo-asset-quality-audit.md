@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-29T08:37:38+00:00**
+Generated: **2026-12-29T08:48:41+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **dd490f7524641870c2506d06e2077a23478efe1beb859d8eb38fe42edcc9367f**
-- International-Playlist.m3u SHA-256: **9264832a64678deee27ba6b25bc0a843de343a0799c73bed8ea94fcb1288f994**
+- International-Playlist.m3u SHA-256: **bcd1adfd6e81536b4ecd8e8a49e28b2b7440cee85d91e3be9c3013183abbcb99**
 
 ## Summary
 
@@ -1636,7 +1636,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | IPTV-Playlist.m3u | Zainabia Channel | zainabia-channel.png | Review |
 | IPTV-Playlist.m3u | Zee Telugu HD | zee-telugu-hd-720p.png | Review |
 | IPTV-Playlist.m3u | Zee TV | repaired-zee-tv-b659c984ad.png | Review |
-| International-Playlist.m3u | AlternaTV [ ] | alternatv-720p-not-24-7.png | Argentina |
+| International-Playlist.m3u | AlternaTV | alternatv-720p-not-24-7.png | Argentina |
 | International-Playlist.m3u | Chamame TV | chamame-tv.png | Argentina |
 | International-Playlist.m3u | Cine Canal | cinecanal-1080p.png | Argentina |
 | International-Playlist.m3u | Cosmos Tv | cosmos-tv-7521381461.png | Argentina |
@@ -1836,7 +1836,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Bonches Latinos TV | bonches-latinos-tv-13532cdbc14365247a92.png | Dominican Republic |
 | International-Playlist.m3u | Colimdo TV | colimdo-tv-e106271533.png | Dominican Republic |
 | International-Playlist.m3u | Fuego TV | fuego-tv-23f3f22378.png | Dominican Republic |
-| International-Playlist.m3u | Maimon TV Canal 3 [ ] | maimon-tv-canal-3-022efdea1e.png | Dominican Republic |
+| International-Playlist.m3u | Maimon TV Canal 3 | maimon-tv-canal-3-022efdea1e.png | Dominican Republic |
 | International-Playlist.m3u | Makao TV | makao-tv-0781b48dfa.png | Dominican Republic |
 | International-Playlist.m3u | Mega Cine TV | mega-cine-tv-bafa760f60.png | Dominican Republic |
 | International-Playlist.m3u | Siembra TV (Dominican Republic) | siembra-tv-dominican-republic-d39394bc42.png | Dominican Republic |
@@ -1866,7 +1866,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Cine Thrillers by Pluto TV | cine-thrillers-by-pluto-tv.png | Germany |
 | International-Playlist.m3u | Cine Western by Pluto TV | cine-western-by-pluto-tv.png | Germany |
 | International-Playlist.m3u | Eurosport 1 Germany | eurosport.png | Germany |
-| International-Playlist.m3u | Finest TV [ ] | finest-tv-a2a7f32059bd91379269.png | Germany |
+| International-Playlist.m3u | Finest TV | finest-tv-a2a7f32059bd91379269.png | Germany |
 | International-Playlist.m3u | Graham Norton Germany | the-graham-norton-show-d8e28cde5a5fc8f7f370.png | Germany |
 | International-Playlist.m3u | Medium (Germany) | verified-medium-germany-cb25255168.png | Germany |
 | International-Playlist.m3u | Pluto TV 90's Classics | verified-pluto-tv-90-s-classics-8e429c8c3f.png | Germany |
@@ -2154,7 +2154,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Bigscreen TV | bigscreen-tv-custom-converted-2ff154a875.png | International |
 | International-Playlist.m3u | Busuioc TV | busuioc-tv-22566afff171bef8190a.png | International |
 | International-Playlist.m3u | California Music Channel | california-music-channel.png | International |
-| International-Playlist.m3u | CEACOM TV [ ] | ceacom-tv-0e4b08d706a12de51b6e.png | International |
+| International-Playlist.m3u | CEACOM TV | ceacom-tv-0e4b08d706a12de51b6e.png | International |
 | International-Playlist.m3u | Claro Musica TV | claro-musica-tv-1080p.png | International |
 | International-Playlist.m3u | Classique TV | classique-tv-360p-6f1c2ec605.png | International |
 | International-Playlist.m3u | CMC TV | cmc-tv.png | International |
@@ -2162,7 +2162,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Corazon TV | corazon-tv.png | International |
 | International-Playlist.m3u | Cowboy Movie Channel | cowboy-movie-channel.png | International |
 | International-Playlist.m3u | Dance TV | dance-tv.png | International |
-| International-Playlist.m3u | Dance TV [ ] | dance-tv.png | International |
+| International-Playlist.m3u | Dance TV | dance-tv.png | International |
 | International-Playlist.m3u | Falastini TV | falastini-tv-16a57187ca.png | International |
 | International-Playlist.m3u | Fashion TV | fashion-tv-aa7f9461cf.png | International |
 | International-Playlist.m3u | Fashion TV | fashion-tv-aa7f9461cf.png | International |
@@ -2183,7 +2183,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Impact TV Dance | impact-tv-dance-9f5145f233.png | International |
 | International-Playlist.m3u | Impact TV Manele | impact-tv-manele-23a4b49edec345e8a6de.png | International |
 | International-Playlist.m3u | Infinita TV | infinita-tv-1080p-0108680fa6.png | International |
-| International-Playlist.m3u | Isango TV [ ] | isango-tv-bfb00cb121a2a18769fc.png | International |
+| International-Playlist.m3u | Isango TV | isango-tv-bfb00cb121a2a18769fc.png | International |
 | International-Playlist.m3u | Ishtar TV | verified-ishtar-tv-sd-1080p-e96abfb835.png | International |
 | International-Playlist.m3u | Itage TV | itage-tv-480p-453d42d446.png | International |
 | International-Playlist.m3u | Ivoire Channel | ivoire-channel-3c9ebec26d.png | International |
@@ -2193,7 +2193,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Kuriakos Kids | verified-kuriakos-kids-1080p-1324fbe131.png | International |
 | International-Playlist.m3u | Lingkar TV | verified-lingkar-tv-4df413ebfc.png | International |
 | International-Playlist.m3u | Lollywood HD TV | verified-lollywood-hd-tv-d47e88603a.png | International |
-| International-Playlist.m3u | Look Thoong TV [ ] | look-thoong-tv-2c41090ebcf122f4ded0.png | International |
+| International-Playlist.m3u | Look Thoong TV | look-thoong-tv-2c41090ebcf122f4ded0.png | International |
 | International-Playlist.m3u | M1 | m-1-293aae8997.png | International |
 | International-Playlist.m3u | M1 (Ukraine) | verified-m1-ukraine-1080p-ba792a5bcf.png | International |
 | International-Playlist.m3u | Maah TV | maah-tv-8ab855a0a8.png | International |
@@ -2203,7 +2203,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Metaleitor TV | metaleitor-tv-c73eb9b874.png | International |
 | International-Playlist.m3u | Metropoli Medios TV | metropoli-medios-tv-266701e2d9.png | International |
 | International-Playlist.m3u | MN+ | mn-plus.png | International |
-| International-Playlist.m3u | Mooz Dance HD [ ] | verified-mooz-dance-48b14945f4.png | International |
+| International-Playlist.m3u | Mooz Dance HD | verified-mooz-dance-48b14945f4.png | International |
 | International-Playlist.m3u | MovieBox | verified-moviebox-1080p-971b4799f7.png | International |
 | International-Playlist.m3u | MovieSphere Gold | moviesphere-gold-wfxt-fda6a3a097.png | International |
 | International-Playlist.m3u | Music Information Channel | music-information-channel-720p.png | International |
@@ -2251,7 +2251,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Tropical Moon Urban TV | tropical-moon-urban-tv-bfad62c13e.png | International |
 | International-Playlist.m3u | TRT Müzik | trt-muzik.png | International |
 | International-Playlist.m3u | TV Cidade | tv-cidade-0e0b8f944f.png | International |
-| International-Playlist.m3u | TV Duga+ [ ] | tv-duga-480p-not-24-7.png | International |
+| International-Playlist.m3u | TV Duga+ | tv-duga-480p-not-24-7.png | International |
 | International-Playlist.m3u | Urbano TV | urbano-tv-bc3c78e42d.png | International |
 | International-Playlist.m3u | Urbano TV | urbano-tv-bc3c78e42d.png | International |
 | International-Playlist.m3u | V2 Beat | v2beat.png | International |
@@ -2364,7 +2364,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | La Fabulosa TV | la-fabulosa-tv-5b68a4aa4f.png | Peru |
 | International-Playlist.m3u | Miel TV | miel-tv-f7dc000ca4.png | Peru |
 | International-Playlist.m3u | TV Peruanisima | tv-peruanisima-29248f0b01.png | Peru |
-| International-Playlist.m3u | 4 Fun TV [ ] | 4-fun-tv.png | Poland |
+| International-Playlist.m3u | 4 Fun TV | 4-fun-tv.png | Poland |
 | International-Playlist.m3u | FILMBOX+ Comedy Magyar | filmbox-plus-comedy-magyar-a21ffa318d104db4573a.png | Poland |
 | International-Playlist.m3u | FILMBOX+ Love & Crime Magyar | filmbox-plus-love-and-crime-magyar-a83544bb95059ece2b89.png | Poland |
 | International-Playlist.m3u | FILMBOX+ One Magyar | filmbox-plus-one-magyar-98de98aaef.png | Poland |
@@ -2447,7 +2447,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Tequila Music TV | tequila-music-tv-f31787c376.png | Romania |
 | International-Playlist.m3u | Traditional TV | traditional-tv-2d093e74ee.png | Romania |
 | International-Playlist.m3u | TV AS | tv-as-81959ea5ae.png | Romania |
-| International-Playlist.m3u | City Eden Sirtaki TV [ ] | city-eden-sirtaki-tv-00cefab928f6517f0261.png | Russia |
+| International-Playlist.m3u | City Eden Sirtaki TV | city-eden-sirtaki-tv-00cefab928f6517f0261.png | Russia |
 | International-Playlist.m3u | Kinopokaz | verified-kinopokaz-ad1d4126d2.png | Russia |
 | International-Playlist.m3u | Kinoseriya | verified-kinoseriya-1080p-d0c120abfd.png | Russia |
 | International-Playlist.m3u | Muz Soyuz | verified-muz-soyuz-576p-aee2903b69.png | Russia |
@@ -2459,7 +2459,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | TV Johaniter | tv-johaniter-30060a15cbcdc7b5d166.png | Russia |
 | International-Playlist.m3u | viju TV1000 action | verified-viju-tv1000-action-576p-50e3ea4ac6.png | Russia |
 | International-Playlist.m3u | Channel 5 (Singapore) | channel-5-singapore-1422175e52b727166395.png | Singapore |
-| International-Playlist.m3u | Cinemax Asia [ ] | cinemax-asia-hd-1080p.png | Singapore |
+| International-Playlist.m3u | Cinemax Asia | cinemax-asia-hd-1080p.png | Singapore |
 | International-Playlist.m3u | Activa TV | activa-tv-720p-0492c146e8.png | Spain |
 | International-Playlist.m3u | Atrescine | atrescine-1080i-eda3519dde8025e95b00.png | Spain |
 | International-Playlist.m3u | Molahits TV | verified-molahits-tv-720p-ab91e83f1b.png | Spain |
@@ -2634,7 +2634,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Nolly Africa | verified-nolly-africa-1080p-3701600320.png | United Kingdom |
 | International-Playlist.m3u | Safeer TV | safeer-tv-815e5f4a5adbf5a281a5.png | United Kingdom |
 | International-Playlist.m3u | V2BEAT TV | v2beat-tv-3e2b4ecb78.png | United Kingdom |
-| International-Playlist.m3u | wedotv Movies UK [ ] | wedotv-movies-uk-1080p-geo-blocked-8f25b43a88699e0befe3.png | United Kingdom |
+| International-Playlist.m3u | wedotv Movies UK | wedotv-movies-uk-1080p-geo-blocked-8f25b43a88699e0befe3.png | United Kingdom |
 | International-Playlist.m3u | 30A TV Classic Movies | 30a-tv-classic-movies-0f29f1694e.png | United States |
 | International-Playlist.m3u | ABN Bible Movies Channel | abn-bible-movies-channel-720p-cc14fe65bb.png | United States |
 | International-Playlist.m3u | Ace TV | ace-tv-4e1e9439edac46b8673d.png | United States |
@@ -2647,7 +2647,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Concert Channel | concert-channel-720p.png | United States |
 | International-Playlist.m3u | Cornhole TV | cornhole-tv-59e160c38f6f7ef93699.png | United States |
 | International-Playlist.m3u | Cowboy Channel | cowboy-channel.png | United States |
-| International-Playlist.m3u | Ebony TV by Lionsgate [ ] | ebony-tv-by-lionsgate-1080p-f90858c31e.png | United States |
+| International-Playlist.m3u | Ebony TV by Lionsgate | ebony-tv-by-lionsgate-1080p-f90858c31e.png | United States |
 | International-Playlist.m3u | EPIX TV | epix-tv.png | United States |
 | International-Playlist.m3u | Estrella TV | estrella-tv-f92611fda25cc9bfdc9f.png | United States |
 | International-Playlist.m3u | Fight TV | fight-tv.png | United States |
@@ -2683,18 +2683,18 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Pluto TV Terror Trash | verified-pluto-tv-terror-trash-fab3e51373.png | United States |
 | International-Playlist.m3u | Popstar! TV | popstar-tv-51fa7058c77125c1aa08.png | United States |
 | International-Playlist.m3u | Positiv TV | positiv-tv-c4135ba999c378214d1a.png | United States |
-| International-Playlist.m3u | Pure Flix TV [ ] | pure-flix-tv-9faa41b4c022e0898b19.png | United States |
+| International-Playlist.m3u | Pure Flix TV | pure-flix-tv-9faa41b4c022e0898b19.png | United States |
 | International-Playlist.m3u | Riah TV | riah-tv-3b5347a71a23317d2ec6.png | United States |
 | International-Playlist.m3u | Runtime | verified-runtime-720p-39cd2ffb76.png | United States |
 | International-Playlist.m3u | Scares by Shudder | verified-scares-by-shudder-1080p-87e2403895.png | United States |
 | International-Playlist.m3u | Sony Channel Andes | sony-channel-andes-1080p-ed6adfc67d.png | United States |
 | International-Playlist.m3u | Sony Movies (United States) | verified-sony-movies-united-states-720p-328b3d63ae.png | United States |
-| International-Playlist.m3u | Spirit TV [ ] | spirit-tv-d31d5ceac43a41e19e74.png | United States |
+| International-Playlist.m3u | Spirit TV | spirit-tv-d31d5ceac43a41e19e74.png | United States |
 | International-Playlist.m3u | Star Channel Latin America | star-channel-latin-america-8eaa8f6d2cf40342914f.png | United States |
-| International-Playlist.m3u | Sundance TV [ ] | sundance-tv-1080p-not-24-7-218eb5ff1f2b68bc9c2e.png | United States |
+| International-Playlist.m3u | Sundance TV | sundance-tv-1080p-not-24-7-218eb5ff1f2b68bc9c2e.png | United States |
 | International-Playlist.m3u | The Country Network | verified-the-country-network-1080p-2dfbfe325a.png | United States |
 | International-Playlist.m3u | The Movie Channel | the-movie-channel-7b8a1438f00e8bde779b.png | United States |
-| International-Playlist.m3u | Tribeca Channel [ ] | tribeca-channel-1080p-geo-blocked-db11cc4ccbf843942e8d.png | United States |
+| International-Playlist.m3u | Tribeca Channel | tribeca-channel-1080p-geo-blocked-db11cc4ccbf843942e8d.png | United States |
 | International-Playlist.m3u | TVS Classic Movies | verified-tvs-classic-movies-288p-0e8c5bec9e.png | United States |
 | International-Playlist.m3u | TVS Western Movie | verified-tvs-western-movie-270p-bf23cd0076.png | United States |
 | International-Playlist.m3u | Vevo Pop Germany | vevo-pop.png | United States |
@@ -2739,13 +2739,13 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Bollywood HD Russia | bollywood-hd-russia-576p.png | Review |
 | International-Playlist.m3u | Box Kids TV | box-kids-tv-0afc6e1914.png | Review |
 | International-Playlist.m3u | Bravo Farsi TV | bravo-farsi-tv-360p.png | Review |
-| International-Playlist.m3u | BRIDGE Dance [ ] | bridge-dance-720p-geo-blocked-28be35859700d79948e2.png | Review |
-| International-Playlist.m3u | BRIDGE Jazz [ ] | bridge-jazz-720p-geo-blocked-87f95b66247ee3252561.png | Review |
-| International-Playlist.m3u | BRIDGE Rap [ ] | bridge-rap-720p-geo-blocked-94129cc28e94aba754b1.png | Review |
-| International-Playlist.m3u | BRIDGE RNB [ ] | bridge-rnb-720p-geo-blocked-410ab5ee562a58b296a5.png | Review |
-| International-Playlist.m3u | BRIDGE Soul [ ] | bridge-soul-720p-geo-blocked-c10cf0f5a0d9ec8ed59f.png | Review |
-| International-Playlist.m3u | BRIDGE Symphony [ ] | bridge-symphony-720p-geo-blocked-7dfe8cd859b9019ac8ed.png | Review |
-| International-Playlist.m3u | BRIDGE Vostok [ ] | bridge-vostok-720p-geo-blocked-3303d8b63b70e3ee2f46.png | Review |
+| International-Playlist.m3u | BRIDGE Dance | bridge-dance-720p-geo-blocked-28be35859700d79948e2.png | Review |
+| International-Playlist.m3u | BRIDGE Jazz | bridge-jazz-720p-geo-blocked-87f95b66247ee3252561.png | Review |
+| International-Playlist.m3u | BRIDGE Rap | bridge-rap-720p-geo-blocked-94129cc28e94aba754b1.png | Review |
+| International-Playlist.m3u | BRIDGE RNB | bridge-rnb-720p-geo-blocked-410ab5ee562a58b296a5.png | Review |
+| International-Playlist.m3u | BRIDGE Soul | bridge-soul-720p-geo-blocked-c10cf0f5a0d9ec8ed59f.png | Review |
+| International-Playlist.m3u | BRIDGE Symphony | bridge-symphony-720p-geo-blocked-7dfe8cd859b9019ac8ed.png | Review |
+| International-Playlist.m3u | BRIDGE Vostok | bridge-vostok-720p-geo-blocked-3303d8b63b70e3ee2f46.png | Review |
 | International-Playlist.m3u | Canal 3 KMK TV | canal-3-kmk-tv-720p.png | Review |
 | International-Playlist.m3u | Canal+ Action Europe | canal-plus-action-europe-f9ffc6ff7ad51470b031.png | Review |
 | International-Playlist.m3u | Canal+ Action Europe Czechia | canal-plus-action-europe-czechia-f9ffc6ff7ad51470b031.png | Review |
@@ -2763,18 +2763,18 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Cartoon Network | cartoon-network-india-720p.png | Review |
 | International-Playlist.m3u | Cartoon Network HD+ | cartoon-network-hd-plus-0af84f2a76.png | Review |
 | International-Playlist.m3u | CB24 TV | cb24-tv.png | Review |
-| International-Playlist.m3u | CCTV-6 [ ] | cctv-6-hd-1080p-341f1954fa.png | Review |
+| International-Playlist.m3u | CCTV-6 | cctv-6-hd-1080p-341f1954fa.png | Review |
 | International-Playlist.m3u | Channel 16 | channel-16.png | Review |
 | International-Playlist.m3u | Channel 24 | channel-24.png | Review |
 | International-Playlist.m3u | Chinola TV | chinola-tv-73b6331ca0.png | Review |
 | International-Playlist.m3u | Chroma TV | chroma-tv.png | Review |
 | International-Playlist.m3u | Cine34 | cine34-hd-1080p.png | Review |
-| International-Playlist.m3u | Cine34 [ ] | cine34-hd-1080p.png | Review |
+| International-Playlist.m3u | Cine34 | cine34-hd-1080p.png | Review |
 | International-Playlist.m3u | Cine+ Classic | cine-plus-classic-bc41b278d8f839451504.png | Review |
 | International-Playlist.m3u | Cine+ Frisson | cine-plus-frisson-8ed92ebd854efc32930a.png | Review |
 | International-Playlist.m3u | Cinemax Asia | cinemax-asia-hd-1080p.png | Review |
 | International-Playlist.m3u | Cinemax Asia | cinemax-asia-hd-1080p.png | Review |
-| International-Playlist.m3u | Cinemax Asia [ ] | cinemax-asia-hd-1080p.png | Review |
+| International-Playlist.m3u | Cinemax Asia | cinemax-asia-hd-1080p.png | Review |
 | International-Playlist.m3u | Classic Movies Channel | classic-movies-channel.png | Review |
 | International-Playlist.m3u | Clubbing TV France | clubbing-tv-france.png | Review |
 | International-Playlist.m3u | Clubland TV | clubland-tv-576i-2d6f410c0f8b839972c7.png | Review |
@@ -2829,33 +2829,33 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | FILMBOX+ Love & Crime Bulgaria | filmbox-plus-love-and-crime-bulgaria-a83544bb95059ece2b89.png | Review |
 | International-Playlist.m3u | FILMBOX+ One Bulgaria | filmbox-plus-one-bulgaria-98de98aaefe0226a4a96.png | Review |
 | International-Playlist.m3u | FILMBOX+ One Nederland | filmbox-plus-one-nederland-98de98aaefe0226a4a96.png | Review |
-| International-Playlist.m3u | FILMBOX+ One Ukraine & Baltics [ ] | filmbox-plus-one-ukraine-and-baltics-98de98aaefe0226a4a96.png | Review |
+| International-Playlist.m3u | FILMBOX+ One Ukraine & Baltics | filmbox-plus-one-ukraine-and-baltics-98de98aaefe0226a4a96.png | Review |
 | International-Playlist.m3u | Folklore TV | folklore-tv-720p.png | Review |
 | International-Playlist.m3u | Futbol TV | futbol-tv-068fcbdde9.png | Review |
 | International-Playlist.m3u | FX TV | fx-tv-b13cf07a73ace766a527.png | Review |
 | International-Playlist.m3u | Galactica TV | galactica-tv.png | Review |
-| International-Playlist.m3u | Galaxy TV [ ] | galaxy-tv-de6e9f102086aef6c97c.png | Review |
+| International-Playlist.m3u | Galaxy TV | galaxy-tv-de6e9f102086aef6c97c.png | Review |
 | International-Playlist.m3u | GAZI TV | gazi-tv.png | Review |
 | International-Playlist.m3u | GAZI TV | gazi-tv.png | Review |
 | International-Playlist.m3u | Gex TV | gex-tv-eb7ee59ee5.png | Review |
-| International-Playlist.m3u | Ghost TV [ ] | ghost-tv-232701c5195e3e93b7e7.png | Review |
+| International-Playlist.m3u | Ghost TV | ghost-tv-232701c5195e3e93b7e7.png | Review |
 | International-Playlist.m3u | God Stands Kids Club TV | god-stands-kids-club-tv.png | Review |
 | International-Playlist.m3u | God Stands Kids Club TV Arabic | god-stands-kids-club-tv-arabic.png | Review |
 | International-Playlist.m3u | God Stands Kids Club TV Chinese | god-stands-kids-club-tv-chinese.png | Review |
 | International-Playlist.m3u | God Stands Kids Club TV Urdu | god-stands-kids-club-tv-urdu.png | Review |
 | International-Playlist.m3u | H!t Music Channel | h-t-music-channel-480p.png | Review |
 | International-Playlist.m3u | Harmony Gospel Music TV | harmony-gospel-music-tv-d6f16022d1.png | Review |
-| International-Playlist.m3u | HBO 2 Central Europe HD [ ] | hbo-2-central-europe-hd-1080p-geo-blocked-ffbdb056d7511d30d004.png | Review |
-| International-Playlist.m3u | HBO 3 Central Europe HD [ ] | hbo-3-central-europe-hd-1080p-geo-blocked-f9f96cec292020cfa7b9.png | Review |
+| International-Playlist.m3u | HBO 2 Central Europe HD | hbo-2-central-europe-hd-1080p-geo-blocked-ffbdb056d7511d30d004.png | Review |
+| International-Playlist.m3u | HBO 3 Central Europe HD | hbo-3-central-europe-hd-1080p-geo-blocked-f9f96cec292020cfa7b9.png | Review |
 | International-Playlist.m3u | HBO Asia | hbo-asia-sd.png | Review |
-| International-Playlist.m3u | HBO Asia SD [ ] | hbo-asia-sd.png | Review |
-| International-Playlist.m3u | HBO Central Europe HD [ ] | hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png | Review |
+| International-Playlist.m3u | HBO Asia SD | hbo-asia-sd.png | Review |
+| International-Playlist.m3u | HBO Central Europe HD | hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png | Review |
 | International-Playlist.m3u | HBO Hits Asia | hbo-hits-asia-hd-1080p.png | Review |
 | International-Playlist.m3u | HBO Signature Asia | hbo-signature-asia-hd-1080p.png | Review |
-| International-Playlist.m3u | Hero [ ] | hero-720p-not-24-7.png | Review |
+| International-Playlist.m3u | Hero | hero-720p-not-24-7.png | Review |
 | International-Playlist.m3u | History Channel | history-channel-fbda2cde53313f8bbb9b.png | Review |
 | International-Playlist.m3u | Hit | hit-hd-1080p.png | Review |
-| International-Playlist.m3u | Hits 360 TV [ ] | hits-360-tv-8c164fc95c9429d1a704.png | Review |
+| International-Playlist.m3u | Hits 360 TV | hits-360-tv-8c164fc95c9429d1a704.png | Review |
 | International-Playlist.m3u | Illusion+ | illusion-plus-8d8f90fef7.png | Review |
 | International-Playlist.m3u | InRating TV | inrating-tv-8cb7b5db72.png | Review |
 | International-Playlist.m3u | Island Luck TV | island-luck-tv-4c5519f8b505909327b5.png | Review |
@@ -2865,7 +2865,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Jiangsu Movie Channel | verified-jiangsu-movie-channel-576p-455ec43607.png | Review |
 | International-Playlist.m3u | Jiangxi Movie Channel | verified-jiangxi-movie-channel-af3d68dc09.png | Review |
 | International-Playlist.m3u | Jilin Movie Channel | verified-jilin-movie-channel-ec13d25815.png | Review |
-| International-Playlist.m3u | Juice TV [ ] | juice-tv-830eccfd5c68004843df.png | Review |
+| International-Playlist.m3u | Juice TV | juice-tv-830eccfd5c68004843df.png | Review |
 | International-Playlist.m3u | Karaoke Channel | karaoke-channel-fc8d0a4ac46513a101ab.png | Review |
 | International-Playlist.m3u | Kawanua TV | kawanua-tv-720p-c2ddafde8d.png | Review |
 | International-Playlist.m3u | Kerala Today TV | kerala-today-tv-ea3bd412028baff3c097.png | Review |
@@ -2881,14 +2881,14 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Kinouzhas | verified-kinouzhas-576p-9428b415cc.png | Review |
 | International-Playlist.m3u | Kinowood | verified-kinowood-1080p-0e8cd8d071.png | Review |
 | International-Playlist.m3u | KN Music TV | kn-music-tv-ad8cb6ea77.png | Review |
-| International-Playlist.m3u | Komsan TV [ ] | komsan-tv-not-24-7.png | Review |
+| International-Playlist.m3u | Komsan TV | komsan-tv-not-24-7.png | Review |
 | International-Playlist.m3u | Konul Music TV | konul-music-tv-40b05f1d627fd4ad7bd9.png | Review |
 | International-Playlist.m3u | Kozoom TV | kozoom-tv-43858e0b25.png | Review |
 | International-Playlist.m3u | Kral Pop TV | kral-pop-tv-720p-bd49bfe47b.png | Review |
 | International-Playlist.m3u | Kung Fu+ | kung-fu-plus-c4d45f88d717a1110487.png | Review |
-| International-Playlist.m3u | La 98.1 TV [ ] | la-98-1-tv-fe804f21561133d620da.png | Review |
+| International-Playlist.m3u | La 98.1 TV | la-98-1-tv-fe804f21561133d620da.png | Review |
 | International-Playlist.m3u | La Kalle | verified-la-kalle-1080p-f69c4ca5ea.png | Review |
-| International-Playlist.m3u | La Urban TV [ ] | la-urban-tv-15ef41e1b04da724cd06.png | Review |
+| International-Playlist.m3u | La Urban TV | la-urban-tv-15ef41e1b04da724cd06.png | Review |
 | International-Playlist.m3u | LAFF TV | laff-tv.png | Review |
 | International-Playlist.m3u | Live Music Channel | live-music-channel-f7ff6ec731.png | Review |
 | International-Playlist.m3u | LoL TV | lol-tv.png | Review |
@@ -2906,7 +2906,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Mei Ah Movie Channel | mei-ah-movie-channel.png | Review |
 | International-Playlist.m3u | Metropolitana del Cuzco | verified-metropolitana-del-cuzco-178dc363d4.png | Review |
 | International-Playlist.m3u | Mezzo | verified-mezzo-576p-cd14529869.png | Review |
-| International-Playlist.m3u | Mini Disco [ ] | mini-disco-720p-geo-blocked-ac56728cc66d3805c726.png | Review |
+| International-Playlist.m3u | Mini Disco | mini-disco-720p-geo-blocked-ac56728cc66d3805c726.png | Review |
 | International-Playlist.m3u | Molahits TV | verified-molahits-tv-720p-ab91e83f1b.png | Review |
 | International-Playlist.m3u | Monterrico TV | monterrico-tv-872574f770.png | Review |
 | International-Playlist.m3u | Montones TV | montones-tv-af126eccd7.png | Review |
@@ -2998,9 +2998,9 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Red Bull TV | red-bull-tv.png | Review |
 | International-Playlist.m3u | Rock & Pop | rock-and-pop-a4fa7a4b05.png | Review |
 | International-Playlist.m3u | Rodnoe Kino | verified-rodnoe-kino-576p-31ab024ee6.png | Review |
-| International-Playlist.m3u | Rotana Khalijia [ ] | rotana-khalijia-1080p-geo-blocked-88647d9b7912f252541f.png | Review |
+| International-Playlist.m3u | Rotana Khalijia | rotana-khalijia-1080p-geo-blocked-88647d9b7912f252541f.png | Review |
 | International-Playlist.m3u | RTV (Bangladesh) | verified-rtv-bangladesh-720p-6421f55b0f.png | Review |
-| International-Playlist.m3u | RTV Glas Drine [ ] | rtv-glas-drine-404p-not-24-7.png | Review |
+| International-Playlist.m3u | RTV Glas Drine | rtv-glas-drine-404p-not-24-7.png | Review |
 | International-Playlist.m3u | Rupashi Bangla TV | rupashi-bangla-tv.png | Review |
 | International-Playlist.m3u | Russkiy Detektiv | verified-russkiy-detektiv-576p-b1bbbdcb93.png | Review |
 | International-Playlist.m3u | Russkiy Illusion | verified-russkiy-illusion-576p-931b454110.png | Review |
@@ -3018,7 +3018,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Squirrel | verified-squirrel-576p-fb5faf833c.png | Review |
 | International-Playlist.m3u | Star Movies (Portugal) | verified-star-movies-portugal-117de92eba.png | Review |
 | International-Playlist.m3u | Star Movies (Slovenia) | verified-star-movies-slovenia-4e0111a47b.png | Review |
-| International-Playlist.m3u | Star Plus Televizija [ ] | star-plus-televizija-1080p-not-24-7.png | Review |
+| International-Playlist.m3u | Star Plus Televizija | star-plus-televizija-1080p-not-24-7.png | Review |
 | International-Playlist.m3u | Star Tamil Television | verified-star-tamil-television-360p-eca1011501.png | Review |
 | International-Playlist.m3u | Stryk TV | stryk-tv-c41744b651.png | Review |
 | International-Playlist.m3u | Sun TV | sun-tv.png | Review |
@@ -3038,10 +3038,10 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Tv Carigso | tv-carigso-ecb6aadbb964b9acf232.png | Review |
 | International-Playlist.m3u | TV Direct 13 | tv-direct-13-72a5fe5d30c7deb43e9e.png | Review |
 | International-Playlist.m3u | TV Rodina | tv-rodina-1f4bcd15a1f648008535.png | Review |
-| International-Playlist.m3u | TZiK [ ] | tzik-not-24-7.png | Review |
+| International-Playlist.m3u | TZiK | tzik-not-24-7.png | Review |
 | International-Playlist.m3u | Unchained TV | unchained-tv-f197e989303df8595618.png | Review |
-| International-Playlist.m3u | Vallenato Internacional [ ] | vallenato-internacional-720p-not-24-7.png | Review |
-| International-Playlist.m3u | Vantage Music [ ] | vantage-music-720p-geo-blocked.png | Review |
+| International-Playlist.m3u | Vallenato Internacional | vallenato-internacional-720p-not-24-7.png | Review |
+| International-Playlist.m3u | Vantage Music | vantage-music-720p-geo-blocked.png | Review |
 | International-Playlist.m3u | Velvet. European Movies | verified-velvet-european-movies-1080p-6b58e5de0a.png | Review |
 | International-Playlist.m3u | Velvet. Golden Collection | verified-velvet-golden-collection-1080p-675e0e5a91.png | Review |
 | International-Playlist.m3u | Velvet. Scary | verified-velvet-scary-1080p-b99f89331d.png | Review |
@@ -3075,7 +3075,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Fight TV | fight-tv.png | Backup |
 | International-Playlist.m3u | Harbin Movie Channel | harbin-movie-channel-41537a954e.png | Backup |
 | International-Playlist.m3u | HBO Asia | hbo-asia-sd.png | Backup |
-| International-Playlist.m3u | HBO Asia SD [ ] | hbo-asia-sd.png | Backup |
+| International-Playlist.m3u | HBO Asia SD | hbo-asia-sd.png | Backup |
 | International-Playlist.m3u | Jeevan TV | jeevan-tv.png | Backup |
 | International-Playlist.m3u | Madhimugam TV | madhimugam-tv-576p-80c57e3e48.png | Backup |
 | International-Playlist.m3u | NOW 80s | now-80-s.png | Backup |
@@ -3087,9 +3087,9 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Sport1 (Czech Republic) | sport1-d42479c518.png | Backup |
 | International-Playlist.m3u | Sport2 (Czech Republic) | sport2-620b031a4a.png | Backup |
 | International-Playlist.m3u | Star Movies Select | verified-star-movies-select-2b1d079564.png | Backup |
-| International-Playlist.m3u | TCM [ ] | tcm-720p-geo-blocked.png | Backup |
+| International-Playlist.m3u | TCM | tcm-720p-geo-blocked.png | Backup |
 | International-Playlist.m3u | Trace Brazuca | verified-trace-brazuca-hd-9cefc38510.png | Backup |
-| International-Playlist.m3u | Tropical Moon Urban TV [ ] | tropical-moon-urban-tv-bfad62c13e.png | Backup |
+| International-Playlist.m3u | Tropical Moon Urban TV | tropical-moon-urban-tv-bfad62c13e.png | Backup |
 | International-Playlist.m3u | Vantage Music | vantage-music-720p-geo-blocked.png | Backup |
 | International-Playlist.m3u | Viasat Serial | verified-viasat-serial-f54ca1d451.png | Backup |
 | International-Playlist.m3u | Zee Anmol TV | zee-anmol-tv-8dee2e0662c005044da0.png | Backup |
