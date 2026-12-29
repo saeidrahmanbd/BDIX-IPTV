@@ -1,42 +1,86 @@
-# International Playlist Non-Stream Audit
+# International Playlist Organization Audit
 
-- Audit date: 2026-12-29
-- Playlist: `International-Playlist.m3u`
-- Entries: 4,222
-- Stream URL rows: 4,222
-- Missing URL rows: 0
-- Multiple URL rows per entry: 0
-- Exact duplicate stream URLs: 0
-- Malformed EXTINF records: 0
-- Duplicate EXTINF attributes: 0
-- Unexpected non-URL lines inside channel blocks: 0
-- Empty `[ ]` placeholders: 0 (83 channel names cleaned in PR #748)
-- Stream URL preservation: verified; all 4,222 URL lines remain byte-for-byte identical and in their original order.
+- Entries before: 4222
+- Entries after: 4222
+- Channel names normalized: 6
+- Malformed HTTP options moved into VLC directives: 0
+- Invalid/external logo references removed: 0
+- Exact duplicate URLs omitted: 0
+- Additional same-channel streams moved to Backup: 0
+- Backup, Review and protected holding rows examined: 1011
+- Pre-existing Review rows preserved: **880**
+- Protected/legacy rows quarantined in Review: **0**
+- Matching alternate streams retained in Backup: 122
+- True orphan Backup rows evaluated: 9
+- Eligible orphan Backup rows promoted to primary: 0
+- Clearly identified Adult orphans restored to Adult: 0
+- Ineligible/unclassified orphan Backup rows retained: 9
+- Unverified orphan Backup rows quarantined in Review: **9**
+- Bangladesh and Pakistan use fixed country groups and accept all genres; India uses fixed Indian groups, excludes News/Religious/Education/Knowledge/Business/Finance/Farming, and permits Kids/Sports.
+- All other countries are Movies/Music only. A dedicated non-fixed country group requires at least five unique primary identities; Backup and Review never count.
+- Legacy Fashion TV and Adult entries remain protected; new Fashion TV discoveries are not eligible. Ineligible, ambiguous and unknown-country rows are quarantined in Review.
+- Matching alternates remain in Backup only when their identity matches a non-Review primary; true orphan Backup candidates must pass the current country/genre policy before promotion.
+- Adult rows are preserved in Adult; clearly identified Adult orphans are restored to Adult rather than filtered by foreign genre rules.
+- No discovery queues are used: first-time candidates enter permanent groups directly and alternates enter Backup.
+- Retained stream URLs are preserved; playback/availability was not tested.
 
-## Metadata status
+## Removal summary
 
-The following values were backfilled in PR #749 using exact, unique `tvg-id` matches against `IPTV-Playlist.m3u`:
-- 24 `tvg-country` values, including the source's explicit `INT` values.
-- 1 `tvg-language` value: Zee Telugu → `tel`.
 
-Remaining gaps after those corrections:
-- Missing `tvg-country`: 419
-- Missing `tvg-language`: 146
-- Missing `tvg-logo`: 382
+## Protected Backup/Review/Not Playing entries preserved (policy would have removed them)
 
-No unique exact normalized local-logo filename matches were found for the 382 missing-logo entries. No artwork was guessed, downloaded, or assigned.
 
-## Name and identity review
+## Category counts
 
-- 18 names contain possible quality/resolution tokens. These require individual identity checks; suffixes such as HD/HD+ may be part of the official channel name and were not removed.
-- Repeated `tvg-id` values can represent multiple feeds or variants. No rows were merged or deleted based solely on repeated IDs.
-- No country, language, or logo values were inferred from channel-name guesses.
-- No group assignments, channel numbers, protected Review/Backup/Adult rows, or stream URLs were changed in the metadata correction.
-
-## Validation scope
-
-The playlist was checked for entry structure, URL cardinality, duplicate URL strings, malformed EXTINF records, duplicate attributes, and stray non-URL lines within entries. Playback/availability was not tested by this metadata-only audit.
-
-## Remaining work
-
-Resolve missing country/language/logo values only from authoritative identity evidence or verified artwork. Review the 18 possible quality labels individually. Keep unresolved fields absent rather than fabricating metadata.
+- Argentina: 17
+- Australia: 6
+- Austria: 8
+- Bangladesh: 149
+- Brazil: 7
+- Bulgaria: 18
+- Canada: 30
+- Chile: 13
+- China: 7
+- Colombia: 15
+- Costa Rica: 7
+- Czech Republic: 19
+- Documentary & Wildlife: 167
+- Dominican Republic: 14
+- Estonia: 8
+- France: 21
+- Germany: 72
+- Greece: 11
+- Hungary: 11
+- Indian Bangla: 118
+- Indian Entertainment: 365
+- Indian Movies: 192
+- Indian Music: 157
+- International: 319
+- Iran: 18
+- Italy: 29
+- Kids: 159
+- Lebanon: 6
+- Mexico: 15
+- Netherlands: 7
+- Pakistani: 30
+- Peru: 5
+- Poland: 14
+- Qatar: 5
+- Religious: 71
+- Romania: 31
+- Russia: 48
+- Saudi Arabia: 9
+- Singapore: 6
+- Spain: 22
+- Sports: 284
+- Sweden: 52
+- Türkiye: 6
+- Ukraine: 13
+- United Arab Emirates: 9
+- United Kingdom: 28
+- United States: 179
+- Venezuela: 6
+- Vietnam: 10
+- Review: 895
+- Backup: 122
+- Adult: 392
