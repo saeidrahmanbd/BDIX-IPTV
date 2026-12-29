@@ -55,7 +55,7 @@
 - Indian Entertainment: 365
 - Indian Movies: 192
 - Indian Music: 157
-- International: 320
+- International: 319
 - Iran: 18
 - Italy: 29
 - Kids: 159
@@ -81,6 +81,6 @@
 - United States: 179
 - Venezuela: 6
 - Vietnam: 10
-- Review: 894
+- Review: 895
 - Backup: 122
 - Adult: 392

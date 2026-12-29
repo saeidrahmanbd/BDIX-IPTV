@@ -2988,8 +2988,6 @@ https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
 https://op-group1-swiftservehd-1.dens.tv/h/h250/index.m3u8
 #EXTINF:-1 tvg-id="custom.dm-sat-rs-music" channel-id="custom.dm-sat-rs-music" tvg-language="srp" tvg-logo="logos/dm-sat-576p.png" tvg-country="RS" tvg-content="Music" group-title="International" tvg-name="DM Sat",DM Sat
 https://shift03.isp.bg/DMSat/index.m3u8
-#EXTINF:-1 tvg-id="Dvojka.sk@SD" tvg-language="slk" channel-id="Dvojka.sk@SD" tvg-logo="logos/dvojka-b5d0731bb3.png" tvg-country="SK" group-title="International" tvg-name="Dvojka",Dvojka
-http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="DWNews.de" channel-id="DWNews.de" tvg-language="eng" tvg-logo="logos/dw-news.png" tvg-country="DE" group-title="International" tvg-name="DW News",DW News
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
 #EXTINF:-1 tvg-id="FalastiniTV.ps@SD" tvg-language="ara" channel-id="FalastiniTV.ps@SD" tvg-logo="logos/falastini-tv-16a57187ca.png" tvg-country="PS" tvg-content="Music" group-title="International" tvg-name="Falastini TV",Falastini TV
@@ -3100,6 +3098,8 @@ https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8
 https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8
 #EXTINF:-1 tvg-id="K100.is@SD" tvg-language="isl" channel-id="K100.is@SD" tvg-logo="logos/k100-10dd3a8482.png" tvg-country="IS" tvg-content="Music" group-title="International" tvg-name="K100",K100
 https://k100streymi.mbl.is/beint/k100/index.m3u8
+#EXTINF:-1 tvg-id="KawanuaTV.id@SD" channel-id="KawanuaTV.id@SD" tvg-language="ind" tvg-logo="logos/kawanua-tv-720p-c2ddafde8d.png" tvg-country="ID" group-title="International" tvg-name="Kawanua TV",Kawanua TV
+http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="KayhanTV.af@SD" tvg-language="pus" channel-id="KayhanTV.af@SD" tvg-logo="logos/kayhan-tv-720p-470680d85f.png" tvg-country="AF" tvg-content="Music" group-title="International" tvg-name="Kayhan TV",Kayhan TV
 https://playout395.livestreamingcdn.com/live/Stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="Kinoteatr.uz@SD" tvg-language="uzb" channel-id="Kinoteatr.uz@SD" tvg-logo="logos/kinoteatr-c903e540cd.png" tvg-country="UZ" tvg-content="Movies" group-title="International" tvg-name="Kinoteatr",Kinoteatr
@@ -3110,8 +3110,6 @@ https://59253971be783.streamlock.net/KKTV01/livestream/playlist.m3u8
 https://stream.cmctv.hr:49998/kit/live.m3u8
 #EXTINF:-1 tvg-id="Klara.be@SD" tvg-language="nld" channel-id="Klara.be@SD" tvg-logo="logos/klara-7de9b52b13.png" tvg-country="BE" tvg-content="Music" group-title="International" tvg-name="Klara",Klara
 https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8
-#EXTINF:-1 tvg-id="KuriakosKids.pt@SD" channel-id="KuriakosKids.pt@SD" tvg-language="por" tvg-logo="logos/verified-kuriakos-kids-1080p-1324fbe131.png" tvg-country="PT" group-title="International" tvg-name="Kuriakos Kids",Kuriakos Kids
-https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="KuriakosMusic.pt@SD" tvg-language="por" channel-id="KuriakosMusic.pt@SD" tvg-logo="logos/kuriakos-music-c86ebafd5c.png" tvg-country="PT" tvg-content="Music" group-title="International" tvg-name="Kuriakos Music",Kuriakos Music
 http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="LaElegidaTelevision.uy@SD" tvg-language="spa" channel-id="LaElegidaTelevision.uy@SD" tvg-logo="logos/la-elegida-television-1e044baf68.png" tvg-country="UY" tvg-content="Music" group-title="International" tvg-name="La Elegida Television",La Elegida Television
@@ -6128,6 +6126,8 @@ https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772a
 https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
 #EXTINF:-1 tvg-id="DumDum.br@SD" tvg-language="und" channel-id="DumDum.br@SD" tvg-logo="logos/dumdum-8be5079872.png" tvg-country="BR" group-title="Review" tvg-name="DumDum",DumDum
 http://45.162.64.114/ZOOMOO_KIDS/index.m3u8
+#EXTINF:-1 tvg-id="Dvojka.sk@SD" tvg-language="slk" channel-id="Dvojka.sk@SD" tvg-logo="logos/dvojka-b5d0731bb3.png" tvg-country="SK" group-title="Review" tvg-name="Dvojka",Dvojka
+http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="EBCForeignMovie.tw@SD" tvg-language="und" channel-id="EBCForeignMovie.tw@SD" tvg-logo="logos/ebc-foreign-movie.png" tvg-country="TW" tvg-content="Movies" group-title="Review" tvg-name="EBC Foreign Movie",EBC Foreign Movie
 http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="EKids.bg@SD" tvg-language="bul" channel-id="EKids.bg@SD" tvg-logo="logos/ekids-a496dce1a5deb826a721.png" tvg-country="BG" group-title="Review" tvg-name="EKids",EKids
@@ -6492,8 +6492,6 @@ http://stream.mcquack.net/144/index.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Karibena.pe@SD" tvg-language="spa" channel-id="Karibena.pe@SD" tvg-logo="logos/karibena-5efc355713.png" tvg-country="PE" tvg-content="Music" group-title="Review" tvg-name="Karibena",Karibena
 http://187.102.210.46/KARIBENA/index.m3u8
-#EXTINF:-1 tvg-id="KawanuaTV.id@SD" channel-id="KawanuaTV.id@SD" tvg-language="ind" tvg-logo="logos/kawanua-tv-720p-c2ddafde8d.png" tvg-country="ID" group-title="Review" tvg-name="Kawanua TV",Kawanua TV
-http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="Kay2HD.pk@SD" tvg-language="und" channel-id="Kay2HD.pk@SD" tvg-logo="logos/kay2.png" tvg-country="PK" group-title="Review" tvg-name="Kay2",Kay2
 http://103.250.28.74:8000/play/a027/index.m3u8
 #EXTINF:-1 tvg-id="KC2.rw" channel-id="KC2.rw" tvg-language="eng;kin;fra" tvg-logo="logos/kc2-25d1b8d7d416d7d4607d.png" tvg-country="RW" group-title="Review" tvg-name="KC2",KC2
@@ -6560,6 +6558,8 @@ https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8
 https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
 #EXTINF:-1 tvg-id="KungFuPlus.intl" channel-id="KungFuPlus.intl" tvg-language="eng" tvg-logo="logos/kung-fu-plus-c4d45f88d717a1110487.png" group-title="Review" tvg-name="Kung Fu+",Kung Fu+
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/06862a07-6a92-4b4d-abc3-5fea131713b5/manifest.m3u8
+#EXTINF:-1 tvg-id="KuriakosKids.pt@SD" channel-id="KuriakosKids.pt@SD" tvg-language="por" tvg-logo="logos/verified-kuriakos-kids-1080p-1324fbe131.png" tvg-country="PT" group-title="Review" tvg-name="Kuriakos Kids",Kuriakos Kids
+https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="La981TV.hn@SD" tvg-language="und" channel-id="La981TV.hn@SD" tvg-logo="logos/la-98-1-tv-fe804f21561133d620da.png" tvg-country="HN" tvg-content="Music" group-title="Review" tvg-name="La 98.1 TV [ ]",La 98.1 TV [ ]
 https://6019dcac4147f.streamlock.net:9443/la98/Invosa/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.la-kalle-co-music" tvg-language="spa" channel-id="custom.la-kalle-co-music" tvg-logo="logos/verified-la-kalle-1080p-f69c4ca5ea.png" tvg-country="CO" group-title="Review" tvg-name="La Kalle",La Kalle
