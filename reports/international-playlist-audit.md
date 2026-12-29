@@ -8,14 +8,14 @@
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
 - Backup, Review and protected holding rows examined: 1010
-- Pre-existing Review rows preserved: **880**
+- Pre-existing Review rows preserved: **879**
 - Protected/legacy rows quarantined in Review: **0**
 - Matching alternate streams retained in Backup: 122
-- True orphan Backup rows evaluated: 8
+- True orphan Backup rows evaluated: 9
 - Eligible orphan Backup rows promoted to primary: 0
 - Clearly identified Adult orphans restored to Adult: 0
-- Ineligible/unclassified orphan Backup rows retained: 8
-- Unverified orphan Backup rows quarantined in Review: **8**
+- Ineligible/unclassified orphan Backup rows retained: 9
+- Unverified orphan Backup rows quarantined in Review: **9**
 - Bangladesh and Pakistan use fixed country groups and accept all genres; India uses fixed Indian groups, excludes News/Religious/Education/Knowledge/Business/Finance/Farming, and permits Kids/Sports.
 - All other countries are Movies/Music only. A dedicated non-fixed country group requires at least five unique primary identities; Backup and Review never count.
 - Legacy Fashion TV and Adult entries remain protected; new Fashion TV discoveries are not eligible. Ineligible, ambiguous and unknown-country rows are quarantined in Review.
@@ -55,7 +55,7 @@
 - Indian Entertainment: 365
 - Indian Movies: 192
 - Indian Music: 157
-- International: 320
+- International: 319
 - Iran: 18
 - Italy: 29
 - Kids: 159
@@ -81,6 +81,6 @@
 - United States: 179
 - Venezuela: 6
 - Vietnam: 10
-- Review: 893
+- Review: 894
 - Backup: 122
 - Adult: 392
