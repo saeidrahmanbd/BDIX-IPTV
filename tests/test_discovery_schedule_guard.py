@@ -80,6 +80,51 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             self.assertTrue(guard.maintenance_publication_matches_inputs(root, date(2026, 11, 29), 904))
             self.assertFalse(guard.maintenance_publication_matches_inputs(root, date(2026, 11, 29), 903))
 
+    def test_international_health_fingerprint_ignores_metadata_but_detects_url_changes(self):
+        import hashlib
+        import tempfile
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "reports").mkdir()
+            url = "https://example.test/live/channel.m3u8"
+            playlist = f'#EXTM3U\\n#EXTINF:-1 tvg-logo="logos/old.png",Channel\\n{url}\\n'
+            (root / "International-Playlist.m3u").write_text(playlist, encoding="utf-8")
+            digest = guard.stream_url_inventory_sha256(playlist)
+            report = "\\n".join([
+                "Generated: **2026-11-29T00:15:00+00:00**",
+                "Bangladesh check date: **2026-11-29**",
+                f"International-Playlist.m3u SHA-256: **{hashlib.sha256(playlist.encode()).hexdigest()}**",
+                f"Stream URL inventory SHA-256: **{digest}**",
+            ])
+            (root / "reports" / "international-stream-health.md").write_text(report, encoding="utf-8")
+            target = date(2026, 11, 29)
+            self.assertTrue(guard.international_health_publication_matches_inputs(root, target))
+            metadata_changed = playlist.replace("logos/old.png", "logos/new.png")
+            (root / "International-Playlist.m3u").write_text(metadata_changed, encoding="utf-8")
+            self.assertTrue(guard.international_health_publication_matches_inputs(root, target))
+            url_changed = metadata_changed.replace(url, "https://example.test/live/replacement.m3u8")
+            (root / "International-Playlist.m3u").write_text(url_changed, encoding="utf-8")
+            self.assertFalse(guard.international_health_publication_matches_inputs(root, target))
+
+    def test_legacy_international_health_report_keeps_full_file_validation(self):
+        import hashlib
+        import tempfile
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "reports").mkdir()
+            playlist = '#EXTM3U\\n#EXTINF:-1,Channel\\nhttps://example.test/live/channel.m3u8\\n'
+            (root / "International-Playlist.m3u").write_text(playlist, encoding="utf-8")
+            digest = hashlib.sha256(playlist.encode()).hexdigest()
+            report = (
+                "Generated: **2026-11-29T00:15:00+00:00**\\n"
+                "Bangladesh check date: **2026-11-29**\\n"
+                f"International-Playlist.m3u SHA-256: **{digest}**\\n"
+            )
+            (root / "reports" / "international-stream-health.md").write_text(report, encoding="utf-8")
+            self.assertTrue(guard.international_health_publication_matches_inputs(root, date(2026, 11, 29)))
+            (root / "International-Playlist.m3u").write_text(playlist.replace("Channel", "Renamed"), encoding="utf-8")
+            self.assertFalse(guard.international_health_publication_matches_inputs(root, date(2026, 11, 29)))
+
     def test_successful_but_stale_maintenance_run_does_not_satisfy_watchdog(self):
         run = {
             "id": 903, "event": "schedule", "status": "completed", "conclusion": "success",
