@@ -2,11 +2,11 @@
   "schema_version": 3,
   "scan_scope": "all explicit text references, separately classified runtime inputs and playlist references, plus exact byte-identical image hashes; dynamic references may be missed",
   "logo_image_files": 5809,
-  "all_explicitly_referenced_logo_files": 3097,
-  "runtime_referenced_logo_files": 3095,
+  "all_explicitly_referenced_logo_files": 3095,
+  "runtime_referenced_logo_files": 3093,
   "playlist_referenced_logo_files": 2893,
-  "apparently_unreferenced_by_any_text_file": 2712,
-  "apparently_unreferenced_by_runtime_sources": 2714,
+  "apparently_unreferenced_by_any_text_file": 2714,
+  "apparently_unreferenced_by_runtime_sources": 2716,
   "missing_explicit_logo_targets": [
     "logos/../../outside.png",
     "logos/../elsewhere/inside-repo.png",
@@ -9544,7 +9544,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/celestial-classic-movies-f719f9755a6a12a554e7.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/celestial-movies-ed30baf6b6d7f3161498.png": [
@@ -11204,7 +11203,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ebc-movie-84145ada2f3f905bdcb1.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png": [
@@ -14634,9 +14632,6 @@
       "reports/logo-authenticity-manifest.json",
       "scripts/migrate_external_logos_fixed.py"
     ],
-    "logos/matribhumi-tv-2bb36a4f0f.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/mattel-jr-fbdeef4fd77c18e5f64e.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -15870,7 +15865,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/now-baogu-movies-de81201ebf0f14cbd994.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/now-rock.png": [
@@ -21049,7 +21043,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/videoland-movie-1abe1d6ea64582fcd6ef.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/vii-media-f846eef4fa28daa1283a.png": [
@@ -21292,9 +21285,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
-    ],
-    "logos/win-plus-sport-2572a553db0144fba4e9.png": [
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/win-sports-632d301f5a.png": [
       "IPTV-Playlist.m3u",
@@ -23891,7 +23881,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/celestial-classic-movies-f719f9755a6a12a554e7.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/celestial-movies-ed30baf6b6d7f3161498.png": [
@@ -25564,7 +25553,6 @@
       "reports/logo-authenticity-manifest.json"
     ],
     "logos/ebc-movie-84145ada2f3f905bdcb1.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/ebony-tv-by-lionsgate-1080p-f90858c31e.png": [
@@ -29022,9 +29010,6 @@
       "reports/logo-authenticity-manifest.json",
       "scripts/migrate_external_logos_fixed.py"
     ],
-    "logos/matribhumi-tv-2bb36a4f0f.png": [
-      "reports/logo-authenticity-manifest.json"
-    ],
     "logos/mattel-jr-fbdeef4fd77c18e5f64e.png": [
       "IPTV-Playlist.m3u",
       "International-Playlist.m3u",
@@ -30262,7 +30247,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/now-baogu-movies-de81201ebf0f14cbd994.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/now-rock.png": [
@@ -35476,7 +35460,6 @@
       "reports/logo-source-registry.json"
     ],
     "logos/videoland-movie-1abe1d6ea64582fcd6ef.png": [
-      "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
     ],
     "logos/vii-media-f846eef4fa28daa1283a.png": [
@@ -35721,9 +35704,6 @@
       "International-Playlist.m3u",
       "reports/logo-authenticity-manifest.json",
       "reports/logo-source-registry.json"
-    ],
-    "logos/win-plus-sport-2572a553db0144fba4e9.png": [
-      "reports/logo-authenticity-manifest.json"
     ],
     "logos/win-sports-632d301f5a.png": [
       "IPTV-Playlist.m3u",
@@ -37371,6 +37351,7 @@
     "logos/magentamusik-360-1080p.png",
     "logos/makkah-live-1a0eb3b2d86c8c2581d7.png",
     "logos/makkal-tv.png",
+    "logos/matribhumi-tv-2bb36a4f0f.png",
     "logos/max4.png",
     "logos/mbc-drama.png",
     "logos/mcm-pop-580p.png",
@@ -38822,6 +38803,7 @@
     "logos/wifm-100-9.png",
     "logos/willow-sports.png",
     "logos/willow.png",
+    "logos/win-plus-sport-2572a553db0144fba4e9.png",
     "logos/win-tv.png",
     "logos/wow-kidz-tamil-868776711e.png",
     "logos/wow-kidz-tamil-converted-ff1aeb7aa9.png",
