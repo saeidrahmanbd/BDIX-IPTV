@@ -316,13 +316,13 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(organizer.group_order_policy.load_order()) + "\n"
         master = (
             '#EXTINF:-1 tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath" '
-            'tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Aakaash Aath\\n'
-            'https://master.example/aakaash.m3u8\\n'
+            'tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Aakaash Aath\'
+            'https://master.example/aakaash.m3u8\'
         )
         inherited_review = (
             '#EXTINF:-1 tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath" '
-            'tvg-country="IN" tvg-language="ben" group-title="Review",Aakaash Aath\\n'
-            'https://master.example/aakaash.m3u8\\n'
+            'tvg-country="IN" tvg-language="ben" group-title="Review",Aakaash Aath\'
+            'https://master.example/aakaash.m3u8\'
         )
         unrelated_review = entry(
             "Unrelated Review", "Review", "https://review.example/unrelated.m3u8",
