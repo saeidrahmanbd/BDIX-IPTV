@@ -1,11 +1,11 @@
 # Pre-Publish Safety Gate
 
-Generated: **2026-12-28T06:07:52+00:00**
-Source playlist SHA-256: **67819ed64e05eb40e565ff612f944bd860327ab81da19c1ee733f5bfeeae9af0**
+Generated: **2026-12-29T00:17:38+00:00**
+Source playlist SHA-256: **1c640cbe4dfde0cb8b52695e6e2cb0f4265100d9098dc03ac0d23fe5f8bdd132**
 
 Status: **PASS**
 
-- Current entries: **1561**
+- Current entries: **1562**
 - Duplicate stream URLs: **0**
 - Primary streams removed: **0**
 - Primary streams intentionally removed by known-bad or Indian genre policy: **0**
@@ -27,15 +27,15 @@ Status: **PASS**
 - Orphan Backup entries: **0**
 - Active rows with incomplete required metadata: **0**
 - tvg-id/channel-id inconsistencies: **0**
-- Entries missing tvg-language: **13**
-- Raw resolution/geoblock name tags: **1**
+- Entries missing tvg-language: **14**
+- Raw resolution/geoblock name tags: **2**
 - Missing logos in active groups: **0**
 - Missing logos deferred in review groups (Review/New Channels/New Backups): **0**
 - External logo URLs: **0**
 - Incorrect/placeholder/generic logos: **0**
 - Missing referenced local logo files: **0**
 - Entries added this run: **0**
-- Entries removed this run: **0**
+- Entries removed this run: **12**
 - Entries modified this run: **2**
 
 ## Protected-queue policy
@@ -57,8 +57,8 @@ No permanently banned channel IDs/names or MH One Prime legacy entries remain in
 
 ## Warnings / Manual Review
 
-- entries missing tvg-language: 13
-- raw resolution/geoblock tags in channel names: 1
+- entries missing tvg-language: 14
+- raw resolution/geoblock tags in channel names: 2
 
 ## Review-queue logo gaps
 
@@ -72,6 +72,7 @@ None.
 
 ## Raw name tags
 
+- **Rupashi Bangla TV (720p)** — New Channels
 - **Balle Balle HD (1080p)** — New Backups
 
 ## Queue validation
