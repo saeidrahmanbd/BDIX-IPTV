@@ -302,6 +302,16 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
             old_master = organizer.MASTER_PLAYLIST
             try:
                 organizer.MASTER_PLAYLIST = master_path
+                master_rows = organizer.international_validator.master_primary_blocks(master_path)
+                master_index = organizer.international_validator.master_identity_index(master_rows)
+                review_attrs = organizer.attrs(
+                    next(block[0] for block in organizer.parse_playlist(inherited_review)[1])
+                )
+                self.assertTrue(
+                    organizer.international_validator.master_matches_for_row(
+                        master_index, review_attrs, "Aakaash Aath"
+                    )
+                )
                 baseline_text = playlist_path.read_text(encoding="utf-8-sig")
                 organizer.reconcile_country_groups_only(playlist_path, baseline_text=baseline_text)
             finally:
@@ -314,13 +324,15 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
 
     def test_country_reconciliation_restores_review_master_identity_to_owner_group(self):
         header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(organizer.group_order_policy.load_order()) + "\n"
-        master = entry(
-            "Aakaash Aath", "Indian Bangla", "https://master.example/aakaash.m3u8",
-            'tvg-id="AakaashAath.in@SD" tvg-country="IN" tvg-language="ben" ',
+        master = (
+            '#EXTINF:-1 tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath" '
+            'tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Aakaash Aath\\n'
+            'https://master.example/aakaash.m3u8\\n'
         )
-        inherited_review = entry(
-            "Aakaash Aath", "Review", "https://master.example/aakaash.m3u8",
-            'tvg-id="AakaashAath.in@SD" tvg-country="IN" tvg-language="ben" ',
+        inherited_review = (
+            '#EXTINF:-1 tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath" '
+            'tvg-country="IN" tvg-language="ben" group-title="Review",Aakaash Aath\\n'
+            'https://master.example/aakaash.m3u8\\n'
         )
         unrelated_review = entry(
             "Unrelated Review", "Review", "https://review.example/unrelated.m3u8",
