@@ -1,7 +1,7 @@
 # Stream Risk Review
 
-Generated: **2026-12-29T00:18:22+00:00**
-IPTV-Playlist.m3u SHA-256: **1c640cbe4dfde0cb8b52695e6e2cb0f4265100d9098dc03ac0d23fe5f8bdd132**
+Generated: **2026-12-29T08:25:41+00:00**
+IPTV-Playlist.m3u SHA-256: **dd490f7524641870c2506d06e2077a23478efe1beb859d8eb38fe42edcc9367f**
 
 Generated from the current playlist and latest available stream-health report. Credential-bearing routes are kept out of active groups by the quarantine rule; values remain redacted in this report.
 
@@ -23,8 +23,8 @@ Generated from the current playlist and latest available stream-health report. C
 | Metric | Count |
 |---|---:|
 | Streams tested | 1562 |
-| Reachable | 1365 |
-| Failed this check | 197 |
+| Reachable | 1357 |
+| Failed this check | 205 |
 | Persistent failures (3+ consecutive) | 103 |
 
 ### Persistent failures
@@ -125,7 +125,7 @@ Generated from the current playlist and latest available stream-health report. C
 - **TNT Sports 1** — Review — consecutive failed days: **9** — HTTP 404
 - **Untold Stories of the E R** — Review — consecutive failed days: **22** — HTTP 404
 - **Willow Extra** — Review — consecutive failed days: **6** — HTTP 404
-- **Zainabia Channel** — Review — consecutive failed days: **5** — HTTP 404
+- **Zainabia Channel** — Review — consecutive failed days: **5** — 206
 - **Zee Bangla** — Review — consecutive failed days: **21** — HTTP 404
 - **Zee TV** — Review — consecutive failed days: **8** — HTTP 404
 - **beIN SPORTS** — Review — consecutive failed days: **21** — HTTP 404

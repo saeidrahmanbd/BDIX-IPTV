@@ -1,32 +1,32 @@
 # Logo Provenance Review
 
-Generated: **2026-12-29T00:18:29+00:00**
+Generated: **2026-12-29T08:25:53+00:00**
 
 This report tracks source documentation, not visual correctness. A needs_review entry means the exact asset source is missing or ambiguous; it does not by itself prove the logo is wrong. generated_fallback means explicitly unofficial fallback artwork.
 Unattributed logos are **not provenance-passed**; they remain pending review. This status is separate from technical image integrity and the pre-publish safety gate.
 
 ## Source playlist fingerprints
 
-- IPTV-Playlist.m3u SHA-256: **1c640cbe4dfde0cb8b52695e6e2cb0f4265100d9098dc03ac0d23fe5f8bdd132**
-- International-Playlist.m3u SHA-256: **5e03246b81f451ffbc864b878377d0c98e884fb26282dd92b660c7e756d18b93**
+- IPTV-Playlist.m3u SHA-256: **dd490f7524641870c2506d06e2077a23478efe1beb859d8eb38fe42edcc9367f**
+- International-Playlist.m3u SHA-256: **3fc0e2129fc73be8df4af6e9617445ef39e3eb9e4d85d386b5f71cfb8ac960fb**
 
 ## Provenance status by playlist
 
 | Playlist | Official verified | Third-party verified | Unofficial fallback | Needs review |
 |---|---:|---:|---:|---:|
 | IPTV-Playlist.m3u | 0 | 78 | 0 | 1484 |
-| International-Playlist.m3u | 0 | 884 | 5 | 3342 |
+| International-Playlist.m3u | 0 | 880 | 5 | 3337 |
 
 ## Overall provenance status
 
 - Status: **REVIEW REQUIRED**
-- Logos needing attribution review: **4826**
+- Logos needing attribution review: **4821**
 - Unofficial fallback logos: **5**
 - needs_review is unresolved provenance, not proof that an image is incorrect; it must not be presented as a provenance pass.
 
 ## First items requiring source attribution
 
-Showing up to 40 of 4826 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
+Showing up to 40 of 4821 items. The complete inventory, including all status reasons and recorded source URLs, is in reports/logo-authenticity-manifest.json.
 
 | Playlist | Channel | tvg-id | Local asset | Why it needs review |
 |---|---|---|---|---|
