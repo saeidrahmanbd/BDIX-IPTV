@@ -864,7 +864,9 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST, baseline_text=None):
         if not block or not block[0].startswith("#EXTINF:"):
             continue
         current = str(attrs(block[0]).get("group-title") or "").strip()
-        if current.casefold() in {"review", "adult"}:
+        if current.casefold() == "adult" or (
+            current.casefold() == "review" and index not in master_targets
+        ):
             continue
         if index in demoted and current.casefold() not in BACKUP_GROUPS:
             pattern = re.compile(r'(\bgroup-title=")[^"]*(")')
