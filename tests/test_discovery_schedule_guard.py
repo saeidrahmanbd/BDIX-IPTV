@@ -87,10 +87,10 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
             root = Path(directory)
             (root / "reports").mkdir()
             url = "https://example.test/live/channel.m3u8"
-            playlist = f'#EXTM3U\\n#EXTINF:-1 tvg-logo="logos/old.png",Channel\\n{url}\\n'
+            playlist = f'#EXTM3U\n#EXTINF:-1 tvg-logo="logos/old.png",Channel\n{url}\n'
             (root / "International-Playlist.m3u").write_text(playlist, encoding="utf-8")
             digest = guard.stream_url_inventory_sha256(playlist)
-            report = "\\n".join([
+            report = "\n".join([
                 "Generated: **2026-11-29T00:15:00+00:00**",
                 "Bangladesh check date: **2026-11-29**",
                 f"International-Playlist.m3u SHA-256: **{hashlib.sha256(playlist.encode()).hexdigest()}**",
@@ -112,13 +112,13 @@ class DiscoveryScheduleGuardTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "reports").mkdir()
-            playlist = '#EXTM3U\\n#EXTINF:-1,Channel\\nhttps://example.test/live/channel.m3u8\\n'
+            playlist = '#EXTM3U\n#EXTINF:-1,Channel\nhttps://example.test/live/channel.m3u8\n'
             (root / "International-Playlist.m3u").write_text(playlist, encoding="utf-8")
             digest = hashlib.sha256(playlist.encode()).hexdigest()
             report = (
-                "Generated: **2026-11-29T00:15:00+00:00**\\n"
-                "Bangladesh check date: **2026-11-29**\\n"
-                f"International-Playlist.m3u SHA-256: **{digest}**\\n"
+                "Generated: **2026-11-29T00:15:00+00:00**\n"
+                "Bangladesh check date: **2026-11-29**\n"
+                f"International-Playlist.m3u SHA-256: **{digest}**\n"
             )
             (root / "reports" / "international-stream-health.md").write_text(report, encoding="utf-8")
             self.assertTrue(guard.international_health_publication_matches_inputs(root, date(2026, 11, 29)))
