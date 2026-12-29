@@ -317,12 +317,12 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         master = (
             '#EXTINF:-1 tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath" '
             'tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Aakaash Aath\n'
-            'https://master.example/aakaash.m3u8\'
+            'https://master.example/aakaash.m3u8\n'
         )
         inherited_review = (
             '#EXTINF:-1 tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath" '
             'tvg-country="IN" tvg-language="ben" group-title="Review",Aakaash Aath\n'
-            'https://master.example/aakaash.m3u8\'
+            'https://master.example/aakaash.m3u8\n'
         )
         unrelated_review = entry(
             "Unrelated Review", "Review", "https://review.example/unrelated.m3u8",
