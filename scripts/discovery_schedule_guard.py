@@ -329,7 +329,7 @@ def stream_url_inventory_sha256(playlist_text: str) -> str:
         line.strip() for line in playlist_text.splitlines()
         if line.strip().startswith(("http://", "https://"))
     )
-    return hashlib.sha256("\\n".join(stream_urls).encode("utf-8")).hexdigest()
+    return hashlib.sha256("\n".join(stream_urls).encode("utf-8")).hexdigest()
 
 
 def international_health_publication_matches_inputs(
@@ -349,13 +349,13 @@ def international_health_publication_matches_inputs(
         if not playlist_path.is_file():
             return False
         generated_date = _report_bangladesh_date(report)
-        checked = re.search(r"Bangladesh check date: \\*\\*(\\d{4}-\\d{2}-\\d{2})\\*\\*", report)
+        checked = re.search(r"Bangladesh check date: \*\*(\d{4}-\d{2}-\d{2})\*\*", report)
         inventory = re.search(
-            r"Stream URL inventory SHA-256: \\*\\*([0-9a-f]{64})\\*\\*",
+            r"Stream URL inventory SHA-256: \*\*([0-9a-f]{64})\*\*",
             report, re.I,
         )
         legacy = re.search(
-            r"International-Playlist\\.m3u SHA-256: \\*\\*([0-9a-f]{64})\\*\\*",
+            r"International-Playlist\.m3u SHA-256: \*\*([0-9a-f]{64})\*\*",
             report, re.I,
         )
         if not generated_date or not checked or not (inventory or legacy):
