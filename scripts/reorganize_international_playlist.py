@@ -765,7 +765,7 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST, baseline_text=None):
         group = str(a.get("group-title") or "").strip()
         group_key = group.casefold()
         name = clean_name(a.get("tvg-name") or split_info(block[0])[1])
-        if group_key in {"review", "adult"}:
+        if group_key == "adult":
             continue
 
         # Master-owned identities must retain their exact complementary group.
@@ -789,6 +789,12 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST, baseline_text=None):
                 if identity:
                     identities[master_country_code].add(identity)
                     row_codes[index] = master_country_code
+            continue
+
+        # Review is normally excluded from country thresholds, but a row that
+        # exactly matches a Master primary identity must still be eligible for
+        # restoration to its owner-defined complementary group.
+        if group_key == "review":
             continue
 
         if group_key in country_labels:
@@ -822,7 +828,12 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST, baseline_text=None):
         if not block or not block[0].startswith("#EXTINF:"):
             continue
         a = attrs(block[0]); group = str(a.get("group-title") or "").strip().casefold()
-        if group in BACKUP_GROUPS or group in {"review", "adult"} or group in QUEUE_GROUPS:
+        if (
+            group in BACKUP_GROUPS
+            or group == "adult"
+            or group in QUEUE_GROUPS
+            or (group == "review" and index not in master_targets)
+        ):
             continue
         key = stream_url_key(url_of(block))
         if index not in row_codes and index not in master_targets:
@@ -853,7 +864,9 @@ def reconcile_country_groups_only(playlist_path=PLAYLIST, baseline_text=None):
         if not block or not block[0].startswith("#EXTINF:"):
             continue
         current = str(attrs(block[0]).get("group-title") or "").strip()
-        if current.casefold() in {"review", "adult"}:
+        if current.casefold() == "adult" or (
+            current.casefold() == "review" and index not in master_targets
+        ):
             continue
         if index in demoted and current.casefold() not in BACKUP_GROUPS:
             pattern = re.compile(r'(\bgroup-title=")[^"]*(")')

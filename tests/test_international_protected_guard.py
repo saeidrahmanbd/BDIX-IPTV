@@ -312,6 +312,50 @@ class ReorganizePreservesProtectedTests(unittest.TestCase):
         self.assertIn('group-title="International"', cumbia_line)
         self.assertEqual(output.count('group-title="Argentina"'), 5)
 
+    def test_country_reconciliation_restores_review_master_identity_to_owner_group(self):
+        header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n#PLAYLIST-STUDIO-CATEGORIES:" + json.dumps(organizer.group_order_policy.load_order()) + "\n"
+        master = (
+            '#EXTINF:-1 tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath" '
+            'tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Aakaash Aath\n'
+            'https://master.example/aakaash.m3u8\n'
+        )
+        inherited_review = (
+            '#EXTINF:-1 tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath" '
+            'tvg-country="IN" tvg-language="ben" group-title="Review",Aakaash Aath\n'
+            'https://master.example/aakaash.m3u8\n'
+        )
+        unrelated_review = entry(
+            "Unrelated Review", "Review", "https://review.example/unrelated.m3u8",
+            'tvg-country="US" ',
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            master_path = Path(tmp, "IPTV-Playlist.m3u")
+            playlist_path = Path(tmp, "International-Playlist.m3u")
+            master_path.write_text("#EXTM3U\n" + master, encoding="utf-8")
+            playlist_path.write_text(header + inherited_review + unrelated_review, encoding="utf-8")
+            old_master = organizer.MASTER_PLAYLIST
+            try:
+                organizer.MASTER_PLAYLIST = master_path
+                master_rows = organizer.international_validator.master_primary_blocks(master_path)
+                master_index = organizer.international_validator.master_identity_index(master_rows)
+                review_attrs = organizer.attrs(
+                    next(block[0] for block in organizer.parse_playlist(inherited_review)[1])
+                )
+                self.assertTrue(
+                    organizer.international_validator.master_matches_for_row(
+                        master_index, review_attrs, "Aakaash Aath"
+                    )
+                )
+                baseline_text = playlist_path.read_text(encoding="utf-8-sig")
+                organizer.reconcile_country_groups_only(playlist_path, baseline_text=baseline_text)
+            finally:
+                organizer.MASTER_PLAYLIST = old_master
+            output = playlist_path.read_text(encoding="utf-8")
+        aakaash_line = next(line for line in output.splitlines() if 'tvg-name="Aakaash Aath"' in line)
+        unrelated_line = next(line for line in output.splitlines() if 'tvg-name="Unrelated Review"' in line)
+        self.assertIn('group-title="Indian Bangla"', aakaash_line)
+        self.assertIn('group-title="Review"', unrelated_line)
+
     def test_existing_country_group_below_five_primary_identities_moves_to_international(self):
         header = "#EXTM3U\n#PLAYLIST-STUDIO-NAME: Test\n"
         four = "".join(
