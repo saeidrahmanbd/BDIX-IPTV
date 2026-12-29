@@ -7,7 +7,7 @@ Automatic corrections require four repeated title/duration matches, >=75% agreem
 
 ### Large source-offset proposals — manual review only
 
-- **DD Tamil** (DDTamil.in@SD): source ID 142797 has a proposed -48-hour displacement from 16/16 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
+- **DD Tamil** (DDTamil.in@SD): source ID 142797 has a proposed -48-hour displacement from 4/4 independent programme signatures. This exceeds the plausible ±14-hour timezone limit; timestamps were **not changed**.
 - No source offsets met the strict automatic-correction threshold.
 
 Detected source-ID corrections: **0**
