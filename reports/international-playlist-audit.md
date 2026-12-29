@@ -7,12 +7,12 @@
 - Invalid/external logo references removed: 0
 - Exact duplicate URLs omitted: 0
 - Additional same-channel streams moved to Backup: 0
-- Backup, Review and protected holding rows examined: 1012
-- Pre-existing Review rows preserved: **881**
+- Backup, Review and protected holding rows examined: 1011
+- Pre-existing Review rows preserved: **880**
 - Protected/legacy rows quarantined in Review: **0**
-- Matching alternate streams retained in Backup: 121
-- True orphan Backup rows evaluated: 10
-- Eligible orphan Backup rows promoted to primary: 1
+- Matching alternate streams retained in Backup: 122
+- True orphan Backup rows evaluated: 9
+- Eligible orphan Backup rows promoted to primary: 0
 - Clearly identified Adult orphans restored to Adult: 0
 - Ineligible/unclassified orphan Backup rows retained: 9
 - Unverified orphan Backup rows quarantined in Review: **9**
@@ -55,7 +55,7 @@
 - Indian Entertainment: 365
 - Indian Movies: 192
 - Indian Music: 157
-- International: 319
+- International: 320
 - Iran: 18
 - Italy: 29
 - Kids: 159
@@ -81,6 +81,6 @@
 - United States: 179
 - Venezuela: 6
 - Vietnam: 10
-- Review: 896
-- Backup: 121
+- Review: 894
+- Backup: 122
 - Adult: 392
