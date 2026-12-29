@@ -1179,7 +1179,7 @@ def stream_url_inventory_sha256(playlist_text):
         line.strip() for line in playlist_text.splitlines()
         if line.strip().startswith(("http://", "https://"))
     )
-    return hashlib.sha256("\\n".join(stream_urls).encode("utf-8")).hexdigest()
+    return hashlib.sha256("\n".join(stream_urls).encode("utf-8")).hexdigest()
 
 
 def build_report(events, history, check_date, generated, total, playlist_sha256=None, stream_inventory_sha256=None):
