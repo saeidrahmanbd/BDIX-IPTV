@@ -1,13 +1,13 @@
 # Logo Asset Technical Quality Audit
 
-Generated: **2026-12-29T08:48:41+00:00**
+Generated: **2026-12-29T09:00:01+00:00**
 
 This audit checks technical image encoding, dimensions, exact-byte duplicate assets, filename conventions and playlist references. Identical bytes or a non-slug filename are review signals, not proof that a logo is wrong.
 
 ## Source playlist fingerprints
 
 - IPTV-Playlist.m3u SHA-256: **dd490f7524641870c2506d06e2077a23478efe1beb859d8eb38fe42edcc9367f**
-- International-Playlist.m3u SHA-256: **bcd1adfd6e81536b4ecd8e8a49e28b2b7440cee85d91e3be9c3013183abbcb99**
+- International-Playlist.m3u SHA-256: **7834783e120c83e5f0e5a7eb3fc578b103450ac49782788e69efb00fde1e2308**
 
 ## Summary
 
@@ -2187,10 +2187,10 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Ishtar TV | verified-ishtar-tv-sd-1080p-e96abfb835.png | International |
 | International-Playlist.m3u | Itage TV | itage-tv-480p-453d42d446.png | International |
 | International-Playlist.m3u | Ivoire Channel | ivoire-channel-3c9ebec26d.png | International |
+| International-Playlist.m3u | Kawanua TV | kawanua-tv-720p-c2ddafde8d.png | International |
 | International-Playlist.m3u | Kayhan TV | kayhan-tv-720p-470680d85f.png | International |
 | International-Playlist.m3u | Kiss Kiss Italia TV | atv.png | International |
 | International-Playlist.m3u | Klape i Tambure TV | klape-i-tambure-tv-302ab07bf9.png | International |
-| International-Playlist.m3u | Kuriakos Kids | verified-kuriakos-kids-1080p-1324fbe131.png | International |
 | International-Playlist.m3u | Lingkar TV | verified-lingkar-tv-4df413ebfc.png | International |
 | International-Playlist.m3u | Lollywood HD TV | verified-lollywood-hd-tv-d47e88603a.png | International |
 | International-Playlist.m3u | Look Thoong TV | look-thoong-tv-2c41090ebcf122f4ded0.png | International |
@@ -2203,7 +2203,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Metaleitor TV | metaleitor-tv-c73eb9b874.png | International |
 | International-Playlist.m3u | Metropoli Medios TV | metropoli-medios-tv-266701e2d9.png | International |
 | International-Playlist.m3u | MN+ | mn-plus.png | International |
-| International-Playlist.m3u | Mooz Dance HD | verified-mooz-dance-48b14945f4.png | International |
+| International-Playlist.m3u | Mooz Dance | verified-mooz-dance-48b14945f4.png | International |
 | International-Playlist.m3u | MovieBox | verified-moviebox-1080p-971b4799f7.png | International |
 | International-Playlist.m3u | MovieSphere Gold | moviesphere-gold-wfxt-fda6a3a097.png | International |
 | International-Playlist.m3u | Music Information Channel | music-information-channel-720p.png | International |
@@ -2845,11 +2845,11 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | God Stands Kids Club TV Urdu | god-stands-kids-club-tv-urdu.png | Review |
 | International-Playlist.m3u | H!t Music Channel | h-t-music-channel-480p.png | Review |
 | International-Playlist.m3u | Harmony Gospel Music TV | harmony-gospel-music-tv-d6f16022d1.png | Review |
-| International-Playlist.m3u | HBO 2 Central Europe HD | hbo-2-central-europe-hd-1080p-geo-blocked-ffbdb056d7511d30d004.png | Review |
-| International-Playlist.m3u | HBO 3 Central Europe HD | hbo-3-central-europe-hd-1080p-geo-blocked-f9f96cec292020cfa7b9.png | Review |
+| International-Playlist.m3u | HBO 2 Central Europe | hbo-2-central-europe-hd-1080p-geo-blocked-ffbdb056d7511d30d004.png | Review |
+| International-Playlist.m3u | HBO 3 Central Europe | hbo-3-central-europe-hd-1080p-geo-blocked-f9f96cec292020cfa7b9.png | Review |
 | International-Playlist.m3u | HBO Asia | hbo-asia-sd.png | Review |
-| International-Playlist.m3u | HBO Asia SD | hbo-asia-sd.png | Review |
-| International-Playlist.m3u | HBO Central Europe HD | hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png | Review |
+| International-Playlist.m3u | HBO Asia | hbo-asia-sd.png | Review |
+| International-Playlist.m3u | HBO Central Europe | hbo-central-europe-hd-1080p-geo-blocked-e891377a8ea33453abed.png | Review |
 | International-Playlist.m3u | HBO Hits Asia | hbo-hits-asia-hd-1080p.png | Review |
 | International-Playlist.m3u | HBO Signature Asia | hbo-signature-asia-hd-1080p.png | Review |
 | International-Playlist.m3u | Hero | hero-720p-not-24-7.png | Review |
@@ -2867,7 +2867,6 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Jilin Movie Channel | verified-jilin-movie-channel-ec13d25815.png | Review |
 | International-Playlist.m3u | Juice TV | juice-tv-830eccfd5c68004843df.png | Review |
 | International-Playlist.m3u | Karaoke Channel | karaoke-channel-fc8d0a4ac46513a101ab.png | Review |
-| International-Playlist.m3u | Kawanua TV | kawanua-tv-720p-c2ddafde8d.png | Review |
 | International-Playlist.m3u | Kerala Today TV | kerala-today-tv-ea3bd412028baff3c097.png | Review |
 | International-Playlist.m3u | Kids Zone | verified-kids-zone-720p-7bb8e15fad.png | Review |
 | International-Playlist.m3u | Kineko | verified-kineko-1080p-9b52409008.png | Review |
@@ -2886,6 +2885,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Kozoom TV | kozoom-tv-43858e0b25.png | Review |
 | International-Playlist.m3u | Kral Pop TV | kral-pop-tv-720p-bd49bfe47b.png | Review |
 | International-Playlist.m3u | Kung Fu+ | kung-fu-plus-c4d45f88d717a1110487.png | Review |
+| International-Playlist.m3u | Kuriakos Kids | verified-kuriakos-kids-1080p-1324fbe131.png | Review |
 | International-Playlist.m3u | La 98.1 TV | la-98-1-tv-fe804f21561133d620da.png | Review |
 | International-Playlist.m3u | La Kalle | verified-la-kalle-1080p-f69c4ca5ea.png | Review |
 | International-Playlist.m3u | La Urban TV | la-urban-tv-15ef41e1b04da724cd06.png | Review |
@@ -3075,7 +3075,7 @@ This audit checks technical image encoding, dimensions, exact-byte duplicate ass
 | International-Playlist.m3u | Fight TV | fight-tv.png | Backup |
 | International-Playlist.m3u | Harbin Movie Channel | harbin-movie-channel-41537a954e.png | Backup |
 | International-Playlist.m3u | HBO Asia | hbo-asia-sd.png | Backup |
-| International-Playlist.m3u | HBO Asia SD | hbo-asia-sd.png | Backup |
+| International-Playlist.m3u | HBO Asia | hbo-asia-sd.png | Backup |
 | International-Playlist.m3u | Jeevan TV | jeevan-tv.png | Backup |
 | International-Playlist.m3u | Madhimugam TV | madhimugam-tv-576p-80c57e3e48.png | Backup |
 | International-Playlist.m3u | NOW 80s | now-80-s.png | Backup |
