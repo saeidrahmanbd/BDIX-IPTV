@@ -17391,10 +17391,10 @@
       "auto_review": false,
       "consecutive_failures": 0,
       "last_checked_date": "2026-12-29",
-      "last_status": "inconclusive",
+      "last_status": "ok",
       "removed": false,
       "consecutive_inconclusive": 0,
-      "last_ok_date": "2026-12-27"
+      "last_ok_date": "2026-12-29"
     },
     "359ca701511a36ff91dc01ecdcfd38c63df5911b15d827d1e17d346e6fb14ec5": {
       "name": "Pluto TV Cine Clasico",
