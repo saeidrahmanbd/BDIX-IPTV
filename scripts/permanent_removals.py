@@ -120,6 +120,13 @@ AUTHORIZED_DUPLICATE_BACKUP_REMOVALS = {
     "ddrajasthan.in@sd": "https://d2lk5u59tns74c.cloudfront.net/out/v1/5b6bbbf682b741ecbe279f75a4a9a3e6/index.m3u8",
 }
 
+# Exact discovery-queue removal confirmed dead by three independent probes.
+# Both queue group, stable channel ID and exact endpoint must match; this does not
+# authorize removal of any other feed for this identity.
+AUTHORIZED_DEAD_DISCOVERY_QUEUE_REMOVALS = {
+    "steelbirdmusic.in": ("https://cdn2.in/SteelbirdMusicTVhls/live.m3u8", "New Channels"),
+}
+
 # Exact owner-authorized primary-channel removals. Each entry requires the
 # channel ID, original group, and exact stream URL to match. Each entry requires the
 # channel ID, original group, and exact stream URL to match.

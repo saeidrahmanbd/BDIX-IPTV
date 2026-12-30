@@ -646,5 +646,22 @@ class MainPlaylistProtectionTests(unittest.TestCase):
         )
 
 
+    def test_exact_probe_confirmed_dead_discovery_queue_row_can_be_removed(self):
+        url = "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8"
+        before = [
+            ("New Channels", "Steelbird Music ᴴᴰ", url, "", "SteelbirdMusic.in"),
+            ("Bangladesh", "Owner Channel", "https://owner.example/live.m3u8", "1", "owner.bd"),
+        ]
+        after = [before[1]]
+        self.run_guard(before, after)
+
+    def test_dead_discovery_queue_removal_allowlist_is_exact(self):
+        info = '#EXTINF:-1 tvg-id="SteelbirdMusic.in" tvg-name="Steelbird Music" group-title="New Channels",Steelbird Music'
+        url = "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8"
+        self.assertTrue(guard.is_authorized_removal(info, url))
+        self.assertFalse(guard.is_authorized_removal(info, url + "?token=changed"))
+        self.assertFalse(guard.is_authorized_removal(info.replace('New Channels','New Backups'), url))
+        self.assertFalse(guard.is_authorized_removal(info.replace('SteelbirdMusic.in','other.in'), url))
+
 if __name__ == "__main__":
     unittest.main()

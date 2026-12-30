@@ -23,6 +23,7 @@ try:
         PERMANENTLY_REMOVED_NAMES,
         PERMANENTLY_REMOVED_IDS,
         AUTHORIZED_PRIMARY_CHANNEL_REMOVALS,
+        AUTHORIZED_DEAD_DISCOVERY_QUEUE_REMOVALS,
     )
     from .stream_url_identity import stream_url_key
     from .stream_credential_policy import classify_sensitive_stream_url
@@ -33,6 +34,7 @@ except ImportError:  # pragma: no cover - direct workflow execution
         PERMANENTLY_REMOVED_NAMES,
         PERMANENTLY_REMOVED_IDS,
         AUTHORIZED_PRIMARY_CHANNEL_REMOVALS,
+        AUTHORIZED_DEAD_DISCOVERY_QUEUE_REMOVALS,
     )
     from stream_url_identity import stream_url_key
     from stream_credential_policy import classify_sensitive_stream_url
@@ -733,9 +735,29 @@ def is_authorized_primary_channel_removal(info: str, url: str) -> bool:
         for channel_id in channel_ids
     )
 
+def is_authorized_dead_discovery_queue_removal(info: str, url: str) -> bool:
+    """Allow only the exact queue row independently confirmed dead by discovery probes."""
+    a = attrs(info)
+    group = a.get("group-title", "").strip()
+    identifiers = {
+        value.strip().casefold()
+        for key, value in a.items()
+        if key in {"tvg-id", "channel-id"} and value.strip()
+    }
+    candidate_url = stream_url_key(url)
+    return any(
+        channel_id in identifiers
+        and group == expected_group
+        and candidate_url == stream_url_key(expected_url)
+        for channel_id, (expected_url, expected_group)
+        in AUTHORIZED_DEAD_DISCOVERY_QUEUE_REMOVALS.items()
+    )
+
+
 def is_authorized_removal(info: str, url: str) -> bool:
     return (
         is_authorized_primary_channel_removal(info, url)
+        or is_authorized_dead_discovery_queue_removal(info, url)
         or is_permanently_removed(info)
         or is_authorized_duplicate_backup(info, url)
         or is_authorized_orphan_backup_removal(info, url)
