@@ -1,6 +1,6 @@
 # Update Report
 
-_Last generated: **2026-12-30 01:07 UTC**_
+_Last generated: **2026-12-30 03:44 UTC**_
 
 Source playlist SHA-256: **18b4d7a36abc4c288e9388055ffa5b68e62622a589418733bd2561737a7d8ce8**
 
@@ -67,7 +67,7 @@ Source playlist SHA-256: **18b4d7a36abc4c288e9388055ffa5b68e62622a589418733bd256
 | Report | Last generated | Input freshness |
 |---|---|---|
 | Playlist audit | **2026-12-30T00:18:23.180093+00:00** | **CURRENT** |
-| EPG coverage / two-playlist inventory | **2026-12-30T01:06:24+00:00** | **CURRENT** |
+| EPG coverage / two-playlist inventory | **2026-12-30T03:42:08+00:00** | **CURRENT** |
 | Stream health | **2026-12-30T00:19:17+00:00** | **CURRENT** |
 | Pre-publish gate | **2026-12-30T00:18:24+00:00** | **CURRENT** |
 
